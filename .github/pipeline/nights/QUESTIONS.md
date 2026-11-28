@@ -2505,3 +2505,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P939L09 القبض → انقبض (ل for ن) and خاطرة → خاطره (ة for ه); P939L13 اخاة → اخاه; P939L22 ابهرام → لبهرام (ا for ل; قال لـ, and يا سيدي follows).
 - Kept as printed and noted: المركب treated as feminine throughout; ريح with masculine خرج; تلك البحر; repeated كان (وكان … كان الامجد); printed marks شيءٌ (after ayyu), ملكةِ (vocative), تاجرُ رقيقِ, الرسالةِ (subject, kasra printed); verse حَيْلَةُ and الْمَرْأُ as pointed; masaka bi-; شان, شيأ, واملؤا.
 - Nights 235 and 236 are complete and unpublished; the next firing publishes Night 235. Nothing waits on the owner.
+
+## Night 235 (P941L14–P944L03, published 2026-11-28, unattended)
+- Library label: `Night 235 · Qamar al-Zamān, continued`.
+- Misprints corrected (emend.json): P941L22 امرة → امره; P943L14 علية → عليه (ة for ه on the pronoun suffix, as in Nights 231–234).
+- Kept as printed and noted as doubtful: P942L08 طبل طبلك وزمر زمرك (pointed active; passive also possible); P942L22 وانزل معها (read passive unzila); P943L11 والله لا تهلك قبل موتي (rendered "By God, no! You shall perish before I die!", taking لا as a standalone "no"; a lost word is the other possibility); P943L15 وتلفه (pointed talaffahu, "rolled him"; perhaps a slip for تلقّفه); P943L22 ماه for ماء; P943L22 يمشي under an ink blot (يمضي possible). بالقرب (P942L02) read bi-al-qirabi, "with the waterskins", since يملأوها needs an antecedent. ثانى pointed ثَانِىَ (accusative of time). Ships treated as feminine, as in Night 234.
+- Night 236 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.

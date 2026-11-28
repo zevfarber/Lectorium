@@ -95,3 +95,8 @@ Decided meanwhile: published with the pinned numbering (2437b, 2455 on "Grado", 
 
 ## 2026-11-28 · cid-tiradas-144-149a · v. 3360 [venidos] and Pidal's footnote "mismos"
 Pidal prints [venidos] in italics (his restoration) at the end of v. 3360, but his footnote glosses "mismos, ripio, igual que en 847", a word not in the printed line. The page does not say whether mismos is the manuscript's reading he replaced. Decided meanwhile: the established text follows the print ([venidos]); the unit's note quotes the footnote and says the relation is uncertain. Pidal's 1908–11 *Cantar de mio Cid* (texto, gramática y vocabulario) would settle it; it is not among this work's source files.
+
+## 2026-11-28 · cid-tiradas-149-149b · readings left open (Run 4)
+1. Readings without a settling Pidal note, each marked uncertain in its note: 3421 subject of dé (Ojarra and Yéñego, or the king); 3432 bien vos di vagar; 3433 line-end mio counted as stressed mió for the assonance; 3456 pora tod el mejor; 3462 qué dixiestes o qué no; 3464 entençión 'dispute'; 3473–74 the Çid declining to name the place; 3475 Aosadas as assent; 3481 begas de Carrión (no note); 3489 todo lo so; 3492 capiello; 3499 de buena parte; 3503 the king as subject of priso. Decided meanwhile: the readings given in the notes stand.
+2. Footnote words quoted as printed where the print is odd: 3425 recibia, 3485 judisio (italic s, not z); 3505 negocios (the letter is blotted, could be read negocies). Decided meanwhile: quoted as printed / as the clear reading.
+3. 3414 "Çd" (the i dropped in print) kept in the text as printed; the note says it is Çid. Owner may prefer to restore the letter and re-pin.

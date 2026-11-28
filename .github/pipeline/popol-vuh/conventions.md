@@ -147,6 +147,13 @@ Ximénez's paragraphs and headings.
 | at ahau (022) | you lord | lord (as 011, 019) | my lord, Your Majesty |
 | qui cabichal | the-two-of-them | the two of them (014, 020–022) | their companions |
 | chacatah- | brought-low | brought low | defeated |
+| pacol (023) | avengers(?) | the avengers (?) | — |
+| Nicah Ha, Nicah, Cazam Ah, Chatam Vleu (023) | Middle House, Middle, Living Cane, Chatam Earth | names kept; glossed once in apposition (Middle of the House, Middle, Living Cane, Levelled Earth (?)) | translating the names throughout |
+| ahꜩa, ahtucur (023) | of-evil(?), of-owls | the ones of evil (?), the ones of the owl | Itza, Tucur as peoples (Brasseur's guess, in the note only) |
+| xcabauilax (023) | it-was-made-god | were worshipped as gods | deified |
+| pom (023) | copal | copal | incense |
+| vchumilal cah (023) | its-stars sky | the stars of the sky | — |
+| cachbil (023) | their-companions | their companions | — |
 
 ## Notes (`n`)
 

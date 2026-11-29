@@ -2557,3 +2557,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Low-confidence verdicts:** P961L08 العبيد الها (a mix of the two passes' readings); P961L11 شدّ روحك وقوّ قلبك (heavy print); P961L15 المعدّ; P965L06 آخِرُ (a short stroke over the alif was read as a worn madda); P965L07 نغمات; P960L09 ولوكان (set solid).
 - Night labels: 243 P959L17, 244 P961L17, 245 P963L18, each on its own line (h). The run set `h` on P959L17, which pass 1 had left off.
 - Nights 242–244 are complete and unpublished; the next firing publishes Night 242. Nothing waits on the owner.
+
+## Night 242 (P957L05–P959L16, published 2026-11-29, unattended)
+- Library label: `Night 242 · Niʿma and Nuʿm, continued`. Title/titleEn as Night 241.
+- Misprints corrected (emend.json): P957L11 الدياز → الديار; P957L18 اله → انه ("he is my son"; الا "nay" noted as the other single-letter reading); P958L01 العلبمة → العلبة; P958L07, P958L08 ولدة → ولده (pronoun suffix); P958L22 هذة → هذه; P959L15 الاهواة → الاهواه (set solid, kept so). **For the owner, when convenient — the least certain one:** P959L03 يابرائها → بابرائها (qūmī bi-ibrāʾihā, "see to her cure"); the vocative yā gives no sense, but the correction is a guess at one letter. Decided meanwhile: corrected, print's reading in the note. To revert, drop the P959L03 entry from emend.json and re-draft that unit.
+- Doubtful, kept as printed and noted: P958L10 فلما رأته ذلك (pronoun plus demonstrative); P959L01 فتعاطيت, first person where the old woman means Nuʿm took the medicine. Middle Arabic noted: ووصف دواؤك (nominative for accusative), يهنّيك, شهر after kam, نظر with a direct object, الالف دينار, ناولها لنعمة. Printed forms kept: دآخل (madda), إمير, شيأ.
+- Nights 243–244 are complete and unpublished; the next firing publishes Night 243. Nothing waits on the owner.

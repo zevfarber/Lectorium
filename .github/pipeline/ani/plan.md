@@ -40,7 +40,7 @@
 | ani-133 | Spell 133 | Budge pp. 138–142 | published |
 | ani-134 | Spell 134 | Budge pp. 142–146 | published |
 | ani-124 | Spell 124 | Budge pp. 146–150 | published |
-| ani-086-077 | Spells 86 and 77 | Budge pp. 150–154 | todo |
+| ani-086-077 | Spells 86 and 77 | Budge pp. 150–154 | established |
 | ani-078-a | Spell 78, part 1 of 3 | Budge pp. 154–158 | todo |
 | ani-078-b | Spell 78, part 2 of 3 | Budge pp. 159–162 | todo |
 | ani-078-c | Spell 78, part 3 of 3 | Budge pp. 163–166 | todo |

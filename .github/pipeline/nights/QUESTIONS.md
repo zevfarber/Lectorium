@@ -2537,3 +2537,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P950L20 يزيدلن → يزيدان (dual after wa-humā); P951L03 استاذلي → استاذني (imperative). **For the owner, when convenient — the least certain one:** P951L09 وقالت لها قل دعونا لكم البارحة, print قل corrected to قد ("we have prayed for you"). The print's habitual قل = qāla is possible but leaves the quotation with no speaker; the drafter and the reviewer both judged qad clear. Decided meanwhile: corrected, with the print's reading in the note. To revert, drop the P951L09 entry from emend.json and re-draft that unit.
 - Doubtful, kept as printed and noted: P951L01 ترفه (pointed turaffiha, "give ease to"; ترى and ترفد named as candidates). Middle Arabic noted: واتمنّي (atamannā with ي), يجي, الفقرا, يدعون indicative after ḥattā.
 - Night 240 (lost opening) and 241 are complete and unpublished; the next firing publishes Night 240. Nothing waits on the owner.
+
+## Night 240 (P954L01–P954L11, published 2026-11-29, unattended)
+- Library label: `Night 240 · Niʿma and Nuʿm, continued`. Title/titleEn as Night 239.
+- **Lost opening, marked as a gap.** The night's formula and opening stood on vol. 2 pp. 42–43 (PDF 974–975), missing from the scan; the first unit begins "[…]" and carries `"gap": "Opening of Night 240 (before P954L01): not in the scan"`, with a matching entry in root `gaps.json` (as for Nights 220 and 231). The note says cautiously that Niʿma is holding an unnamed man answerable for Nuʿm; who that man is was on the lost pages.
+- Misprint corrected (emend.json): P954L06 ونأمرة → ونأمره (ة for ه on the pronoun suffix, as in Nights 231–236).
+- Read as printed and noted: وبيني وبينك الحجّاج taken as "al-Ḥajjāj will judge between us" (likeliest, not certain); لابدان set solid (lā budda an); فتّش على "search for"; شهر زاد in two words.
+- Night 241 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.

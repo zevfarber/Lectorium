@@ -53,4 +53,4 @@
 | cid-tiradas-149-149b | The new marriages granted; Minaya's challenge; the combats set; the Cid takes leave | tiradas 149–149, lines 3409–3507 | published |
 | cid-tiradas-150-150a | Babieca and the king; the champions wait at Carrión | tiradas 150–150, lines 3508–3570 | published |
 | cid-tiradas-150-150b | The lists; Pero Vermúdez defeats Fernando | tiradas 150–150, lines 3571–3645 | published |
-| cid-tiradas-151-152 | Martín Antolínez and Muño Gustioz win; the second marriages; the end | tiradas 151–152, lines 3646–3730 | todo |
+| cid-tiradas-151-152 | Martín Antolínez and Muño Gustioz win; the second marriages; the end | tiradas 151–152, lines 3646–3730 | established |

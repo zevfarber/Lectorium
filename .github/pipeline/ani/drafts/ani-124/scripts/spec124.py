@@ -26,7 +26,7 @@ UNITS = [
  ]},
 # 2 said by
 {'p': True,
- 'l': "said · by · Osiris · the-scribe · Ani · true-of-voice",
+ 'l': "said · by · the-Osiris · the-scribe · Ani · true-of-voice",
  'i': "Said by the Osiris, the scribe Ani, true of voice:",
  'n': "ḏd in N 'said by N' brings in the speech. The papyrus writes ḏd in in red (the cobra-and-hand ligature, then the reed and water n) and the name in black. Wsir sš ꜣny mꜣꜥ-ḫrw is the usual formula, 'the Osiris, the scribe Ani, true of voice': sš is the scribe's palette (Y3) alone, and mꜣꜥ-ḫrw is here the plinth (Aa11) over the oar with no sickle printed. Budge sets his 'Saith' under in, not under ḏd.",
  'words': [
@@ -38,9 +38,9 @@ UNITS = [
   (11, 'mꜣꜥ-ḫrw', 'maa-kheru', MK, 'mꜣꜥ-ḫrw:0-1'),
  ]},
 # 3 my ba has built
-{'l': "(statement) · has-built · for-me · my-ba · a-dwelling(?) · in · Busiris",
- 'i': "My ba has built a dwelling (?) for me in Busiris,",
- 'n': "Budge prints qet - nà as one group; it is split here into qd 'build' and n·i 'for me'. qd is the man building a wall (A35, approximate), which writes the word alone, with U15, the flat sign this type sets after many verbs, as a classifier: a sḏm·f after iw, with bꜣ·i 'my ba' as its subject and n·i (water n and the seated man) as the dative. bꜣ·i is the jabiru bꜣ with the small pot (R7) at its foot and ·i; Budge prints a footnote mark ¹ beside the bird, but no footnote belongs to it. The thing built is ḫnt: the nose sign (D19, approximate), which writes ḫnt, with t and the house plan (O1) as classifier. A building is meant, but the word is not known in this spelling and the reading is doubtful (Budge: 'a dwelling-place'). ḏdw is Busiris (Djedu), two djed pillars, the chick w and the town sign: the town of Osiris in the Delta.",
+{'l': "(iw) · builds · for-me · my-ba · a-dwelling(?) · in · Busiris",
+ 'i': "My ba builds a dwelling (?) for me in Busiris,",
+ 'n': "Budge prints qet - nà as one group; it is split here into qd 'build' and n·i 'for me'. qd is the man building a wall (A35, approximate), which writes the word alone, with U15, the flat sign this type sets after many verbs, as a classifier: a sḏm·f after iw, which states what is so, a present ('builds') rather than a past, with bꜣ·i 'my ba' as its subject and n·i (water n and the seated man) as the dative. bꜣ·i is the jabiru bꜣ with the small pot (R7) at its foot and ·i; Budge prints a footnote mark ¹ beside the bird, but no footnote belongs to it. The thing built is ḫnt: the nose sign (D19, approximate), which writes ḫnt, with t and the house plan (O1) as classifier. A building is meant, but the word is not known in this spelling and the reading is doubtful (Budge: 'a dwelling-place'). ḏdw is Busiris (Djedu), two djed pillars, the chick w and the town sign: the town of Osiris in the Delta.",
  'words': [
   (12, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   ((13, 0, 2), 'qd', 'qed', 'l:qd d', 'qd:0-1', {'q': '0-1'}),
@@ -70,7 +70,7 @@ UNITS = [
   (24, 'irw·i', 'irui', 'p:ir c:r p:w d d s:·i', 'irw:0-4 ·i:5'),
  ]},
 # 6 dom palm
-{'l': "(statement) · my-dom-palm · (is)-as · Min · over-it",
+{'l': "(iw) · my-dom-palm · (is)-as · Min · over-it",
  'i': "and my dom palm is like Min over it (?).",
  'n': "mꜣmꜣ·i 'my dom palm' is the sickle on the vulture twice (U1 with G1: each time mꜣ with ꜣ as complement), a tree (M1, approximate) as classifier and ·i; Budge's numeral 3 stands before the tree, and the word keeps line 2. m mnw 'as Min' is the m of predication, 'is as'. mnw is Min's emblem (R22) with the sign R12 under it and the seated god. ḥr·s is the face ḥr with r and the bolt ·s 'it': feminine, so it looks back to ꜣḥt 'the fields'. The comparison is not clear: the tall palm standing over the field may be likened to Min, the god of fertility, whose figure stands upright; the sense is doubtful.",
  'words': [
@@ -106,9 +106,9 @@ UNITS = [
 # 9 offerings of the Unknowing Ones
 {'l': "the-offerings · (and)-food · of · the-Unknowing-Ones(?) · (are)-in-it",
  'i': "The offerings and food of the Unknowing Ones (?) are in it.",
- 'n': "ḥtpt 'offerings' is the offering table ḥtp (R4) with t and p as complements and a loaf (X4, approximate) with plural strokes as classifiers; kꜣw 'food' is the raised arms kꜣ (D28) with two strokes. n is the genitive 'of'. Budge prints àu and χemu as two words; they are joined here as iḫmw 'those who do not know', from ḫm 'not know', spelled as in iḫmw-sk 'the Imperishable Stars' with the reed and chick at the front: then ḫ, the flat sign m (Aa15), w, a six-rayed star (N14, approximate) and plural strokes. The star shows that stars are meant, but the second half of the name (sk 'perishing' or wrd 'weariness') is not written, and Budge reads 'not destroyed'. im·f 'in it' is m with ·f in the form it takes before a suffix; what 'it' is (the dwelling of line 2?) is not clear. The whole sentence is doubtful.",
+ 'n': "ḥtpw 'offerings' is the offering table ḥtp (R4) with t and p as complements and a loaf (X4, approximate) with plural strokes as classifiers: the plural of ḥtp 'offering', its w not written (Budge: ḥetepau), as in Spell 147; kꜣw 'food' is the raised arms kꜣ (D28) with two strokes. n is the genitive 'of'. Budge prints àu and χemu as two words; they are joined here as iḫmw 'those who do not know', from ḫm 'not know', spelled as in iḫmw-sk 'the Imperishable Stars' with the reed and chick at the front: then ḫ, the flat sign m (Aa15), w, a six-rayed star (N14, approximate) and plural strokes. The star shows that stars are meant, but the second half of the name (sk 'perishing' or wrd 'weariness') is not written, and Budge reads 'not destroyed'. im·f 'in it' is m with ·f in the form it takes before a suffix; what 'it' is (the dwelling of line 2?) is not clear. The whole sentence is doubtful.",
  'words': [
-  (41, 'ḥtpt', 'hetepet', 'p:ḥtp c:t c:p d d', 'ḥtpt:0-4'),
+  (41, 'ḥtpw', 'hetepu', 'p:ḥtp c:t c:p d d', 'ḥtp:0-4'),
   (42, 'kꜣw', 'kau', 'l:kꜣ d d', 'kꜣ:0-2'),
   (43, 'n', 'en', 'p:n', 'ny:0'),
   ([44, 45], 'iḫmw', 'ikhemu', 'p:i p:w p:ḫ p:m p:w d d', 'iḫmw:0-6', {'q': '0-1-2:3-4-5:6'}),
@@ -154,13 +154,13 @@ UNITS = [
   (67, 'ḥꜥpy', 'Hapy', 'p:ḥ p:ꜥ p:p p:y d d d', 'ḥꜥpy:0-6'),
  ]},
 # 13 the barks bring them
-{'l': "it-is · the-Sektet-bark · (and)-the-Mandjet-bark · (that)-bring · to-me · them · eat · I · them · under · the-smꜣmw-trees(?)",
- 'i': "It is the Sektet-bark and the Mandjet-bark that bring them to me, and I eat them under the trees (?).",
- 'n': "The papyrus writes ꜥnḏt; read mꜥnḏt. The papyrus writes in n·t; read in n·i. in 'it is' (reed and water n) puts the two barks first: in X sḏm, 'it is X who …'. sktt, the evening bark of the sun, is s, then a twisted sign that has the shape of the ḥ-cord but stands for sk, as this type prints it elsewhere, the basket k, t, t and a boat (P3, approximate). In the morning bark the m is left out: the sign ꜥnḏ (V26, approximate), d, t, t and the boat. Budge prints àn - n[à] as one word, with '(sic)' by its last sign; it is split here into in, the pot in (W25, approximate) with water n, the participle 'who bring', and n·i 'to me', where a t stands in the place of the seated man: the next words, 'and I eat them', need 'me', and Budge reads it so. st 'them' is the dependent pronoun, written first with the bolt and then with the folded cloth s. ẖr 'under' is the block ẖr (T28) with r and two strokes; Budge's numeral 7 stands before it. smꜣmw is the bolt, the sickle on the vulture (mꜣ with ꜣ), m, w and a plant (M2, approximate) with plural strokes: a kind of tree not known in this spelling (Budge: 'the trees'); doubtful. The two barks carry the sun by day and by night, and the dead man's food comes with them.",
+{'l': "it-is · the-Sektet-bark · (and)-the-Adjet-bark · (that)-bring · to-me · them · eat · I · them · under · the-smꜣmw-trees(?)",
+ 'i': "It is the Sektet-bark and the Adjet-bark that bring them to me, and I eat them under the trees (?).",
+ 'n': "The papyrus writes in n·t; read in n·i. in 'it is' (reed and water n) puts the two barks first: in X sḏm, 'it is X who …'. sktt, the evening bark of the sun, is s, then a twisted sign that has the shape of the ḥ-cord but stands for sk, as this type prints it elsewhere, the basket k, t, t and a boat (P3, approximate). ꜥḏt, the morning bark, is the netting-needle sign ꜥḏ (V26, approximate) with the hand d, t twice and the boat, as the published parts read it in Spell 15 and in the Hymn to Ra (Budge: āṭet); the same bark is often named mꜥnḏt, but no m is written, and the reading follows the signs. Budge prints àn - n[à] as one word, with '(sic)' by its last sign; it is split here into in, the pot in (W25, approximate) with water n, the participle 'who bring', and n·i 'to me', where a t stands in the place of the seated man: the next words, 'and I eat them', need 'me', and Budge reads it so. st 'them' is the dependent pronoun, written first with the bolt and then with the folded cloth s. ẖr 'under' is the block ẖr (T28) with r and two strokes; Budge's numeral 7 stands before it. smꜣmw is the bolt, the sickle on the vulture (mꜣ with ꜣ), m, w and a plant (M2, approximate) with plural strokes: a kind of tree not known in this spelling (Budge: 'the trees'); doubtful. The two barks carry the sun by day and by night, and the dead man's food comes with them.",
  'words': [
   (68, 'in', 'in', 'p:i p:n', 'in:0-1'),
   (69, 'sktt', 'Seketet', 'c:s p:sk c:k p:t p:t d', 'sktt:0-5'),
-  (70, 'mꜥnḏt', 'Manedjet', 'p:ꜥnḏ c:d p:t c:t d', 'mꜥnḏt:0-4'),
+  (70, 'ꜥḏt', 'Adjet', 'p:ꜥḏ c:d p:t c:t d', 'ꜥḏt:0-4'),
   ((71, 0, 2), 'in', 'in', 'p:in c:n', 'ini:0-1', {'q': '0-1'}),
   ((71, 2, 4), 'n·i', 'eni', 'p:n s:·t', 'n:0 ·i:1', {'q': '0:1'}),
   (72, 'st', 'set', 'p:z p:t d', 'st:0-2'),
@@ -170,7 +170,7 @@ UNITS = [
   (76, 'smꜣmw', 'semamu', 'p:z p:mꜣ c:ꜣ p:m p:w d d', 'smꜣmw:0-6'),
  ]},
 # 14 I know the branches
-{'l': "(statement)-I · know · I · the-branches · beautiful",
+{'l': "(iw)-I · know · I · the-branches · beautiful",
  'i': "I know their beautiful branches.",
  'n': "iw·i rḫ·kwi 'I know': iw with ·i, then rḫ (r, the placenta ḫ, Y1a) in the stative with ·kwi (the basket k, the chick w and the seated man), the usual way of saying 'I know'. rmnw is r, the gaming board mn (Y5), n, the pot nw with w, and two curved branches (M3, approximate) with plural strokes as classifiers: rmn is 'shoulder, arm', and with the branch it is used of the limbs of a tree; 'their' is not written. nfrw 'beautiful' is the heart-and-windpipe nfr (F35) with f and r, and w for the plural, after its noun.",
  'words': [
@@ -180,9 +180,9 @@ UNITS = [
   (80, 'nfrw', 'neferu', 'p:nfr c:f c:r p:w d', 'nfr:0-4'),
  ]},
 # 15 so may there be done for me
-{'l': "so · doing · for-me · glorifying-me · the-White-Crown · there",
- 'i': "So may there be done for me my glorifying (?), with the White Crown there,",
- 'n': "iḫ is the reed, the placenta ḫ, a low flat bar with a small knob (coded Aa13, approximate) and Y1a: the particle 'so, then', which brings in a wish or a consequence (Budge: 'How'); Budge's numeral 8 stands before it. Budge's àrit - nà is split here into irt, the eye ir with t, and n·i 'for me'. irt is taken as the infinitive of iri 'do, make', 'the doing for me of …'; a passive is also possible, and the construction is doubtful. sꜣḫ·i is the bolt, ḫ and the crested ibis ꜣḫ (G25, approximate) with Y1a, and ·i: sꜣḫ 'glorify, make into an effective spirit', with ·i as its object. ḥḏt 'the White Crown' is the mace ḥḏ (T3) with t and the crown itself (S1) as classifier, and im 'there' (reed and owl m) follows it: 'the White Crown (is) there'. The White Crown of Upper Egypt is part of the crown of Osiris.",
+{'l': "so · doing · for-me · (that)-glorify · I · the-White-Crown · there",
+ 'i': "So let it be done for me that I may glorify (?) the White Crown there,",
+ 'n': "iḫ is the reed, the placenta ḫ, a low flat bar with a small knob (coded Aa13, approximate) and Y1a: the particle 'so, then', which brings in a wish or a consequence (Budge: 'How'); Budge's numeral 8 stands before it. Budge's àrit - nà is split here into irt, the eye ir with t, and n·i 'for me'. irt is taken as the infinitive of iri 'do, make', 'the doing for me of …'; a passive is also possible, and the construction is doubtful. sꜣḫ·i is the bolt, ḫ and the crested ibis ꜣḫ (G25, approximate) with Y1a, and ·i: sꜣḫ 'glorify, make into an effective spirit', taken as a sḏm·f, 'that I may glorify', with ḥḏt 'the White Crown' as its object: the mace ḥḏ (T3) with t and the crown itself (S1) as classifier; im 'there' (reed and owl m) closes the clause. sꜣḫ·i may also be the infinitive with ·i as its object, 'my glorifying', and ḥḏt im a clause of its own, 'the White Crown (is) there'; Budge's 'I make myself glorious' is a third way, and none is sure. The White Crown of Upper Egypt is part of the crown of Osiris.",
  'words': [
   (81, 'iḫ', 'ikh', 'p:i p:ḫ d d', 'iḫ:0-3'),
   ((82, 0, 2), 'irt', 'iret', 'p:ir p:t', 'ir:0-1', {'q': '0:1'}),
@@ -203,7 +203,7 @@ UNITS = [
 # 17 O doorkeeper
 {'l': "O · doorkeeper · of · (him-who)-pacifies · the-Two-Lands · bring · to-me · those · of · making · offerings",
  'i': "O doorkeeper of him who pacifies the Two Lands, bring me those who make the offerings!",
- 'n': "i 'O' is the reed with the man with hand to mouth; Budge's numeral 9 stands before it. Budge prints àri and āa as two words; they are joined here as iry-ꜥꜣ 'doorkeeper' (the reed, r, two strokes and the seated guardian A47; the column ꜥꜣ (O29, approximate) with U15), as in Spells 146 and 147. n is the genitive. sḥtp is s with the offering table ḥtp (R4), t and p: the participle of the causative sḥtp 'make content, appease'. tꜣwy 'the Two Lands' is the land sign twice, each with a small wedge (N21, approximate), and the seated god, which marks the whole phrase as the epithet of a god, most likely Osiris. in n·i 'bring to me' is split from Budge's àn - nà: the imperative of ini 'bring', with the dative. nw 'those' is the low sign nw (U19, approximate, as the published parts read it) with the pot nw and w: the demonstrative standing alone as a noun, described by n ir ḥtpwt 'of making offerings'. ir is the eye alone; ḥtpwt is the offering table with t, p, t, a loaf (X4, approximate) and plural strokes.",
+ 'n': "i 'O' is the reed with the man with hand to mouth; Budge's numeral 9 stands before it. Budge prints àri and āa as two words; they are joined here as iry-ꜥꜣ 'doorkeeper' (the reed, r, two strokes and the seated guardian A47; the column ꜥꜣ (O29, approximate) with U15), as in Spells 146 and 147. n is the genitive. sḥtp is s with the offering table ḥtp (R4), t and p: the participle of the causative sḥtp 'make content, appease'. tꜣwy 'the Two Lands' is the land sign twice, each with a small wedge (N21, approximate), and the seated god, which marks the whole phrase as the epithet of a god, most likely Osiris. in n·i 'bring to me' is split from Budge's àn - nà: the imperative of ini 'bring', with the dative. nw 'those' is the low sign nw (U19, approximate, as the published parts read it) with the pot nw and w: the demonstrative nw 'these, those' (the house's nn, also written nnw), standing alone as a noun, described by n ir ḥtpwt 'of making offerings'. ir is the eye alone; ḥtpwt is the offering table with t, p, t, a loaf (X4, approximate) and plural strokes.",
  'words': [
   (88, 'i', 'i', 'p:i d', 'i:0-1'),
   ([89, 90], 'iry-ꜥꜣ', 'iry-aa', 'p:i p:r p:y d p:ꜥꜣ d', 'iry-ꜥꜣ:0-5'),
@@ -212,7 +212,7 @@ UNITS = [
   (93, 'tꜣwy', 'tawy', 'l:tꜣ d d d d', 'tꜣ:0-4'),
   ((94, 0, 2), 'in', 'in', 'p:in c:n', 'ini:0-1', {'q': '0-1'}),
   ((94, 2, 4), 'n·i', 'eni', NI[0], NI[1], {'q': '0:1'}),
-  (95, 'nw', 'nu', 'p:nw c:nw c:w', 'nw:0-2'),
+  (95, 'nw', 'nu', 'p:nw c:nw c:w', 'nn:0-2'),
   (96, 'n', 'en', 'p:n', 'ny:0'),
   (97, 'ir', 'ir', 'p:ir', 'ir:0'),
   (98, 'ḥtpwt', 'heteput', 'p:ḥtp c:t c:p p:t d d', 'ḥtpt:0-5'),
@@ -229,7 +229,7 @@ UNITS = [
 # 19 spirits open their arms
 {'l': "open · to-me · the-spirits · arms · before · the-Ennead · of-the-gods",
  'i': "that the spirits may open their arms to me before the Ennead of the gods,",
- 'n': "Budge's un - nà is split into wn 'open' (the hare wn (E34) with n as complement, the door-leaf (O31) and U15 as classifiers), a sḏm·f still governed by di·k, and n·i 'to me'. ꜣḫw 'the spirits' is the crested ibis ꜣḫ with ḫ and w and the seated figure with a flail (A52, approximate) with a stroke. rmnw 'arms' is the word of line 7, here with a long arm-like sign (D41, approximate) as classifier; 'their' is not written (Budge supplies '[their]'). ḫr is the block ẖr (T28) with r and the man with hand to mouth: taken as ḫr 'before', of persons; the classifier is unexpected, the reading is doubtful, and Budge reads a verb, 'may speak'. psḏt 'the Ennead' is the nine strokes psḏ (X6) with t; nṯrw is the flag nṯr with a single stroke, read as the plural, as Budge reads it.",
+ 'n': "Budge's un - nà is split into wn 'open' (the hare wn (E34) with n as complement, the door-leaf (O31) and U15 as classifiers), a sḏm·f still governed by di·k, and n·i 'to me'. ꜣḫw 'the spirits' is the crested ibis ꜣḫ with ḫ and w and the seated figure with a flail (A52, approximate) with a stroke. rmnw 'arms' is the word of line 7, here with a long arm-like sign (D41, approximate) as classifier; 'their' is not written (Budge supplies '[their]'). ḫr is the block ẖr (T28), standing for ḫ as this type also writes the preposition ḫr in Spell 18, with r and the man with hand to mouth: taken as ḫr 'before', of persons; the classifier is unexpected, the reading is doubtful, and Budge reads a verb, 'may speak'. psḏt 'the Ennead' is the nine strokes psḏ (X6) with t; nṯrw is the flag nṯr with a single stroke, read as the plural, as Budge reads it.",
  'words': [
   ((102, 0, 4), 'wn', 'wen', 'p:wn c:n d d', 'wn:0-3', {'q': '0:1-2:3'}),
   ((102, 4, 6), 'n·i', 'eni', NI[0], NI[1], {'q': '0:1'}),
@@ -240,7 +240,7 @@ UNITS = [
   (107, 'nṯrw', 'netjeru', 'l:nṯr d', 'nṯr:0-1'),
  ]},
 # 20 the Henmemet speak with Ani
-{'l': "speak · the-Henmemet · with · Osiris · Ani",
+{'l': "speak · the-Henmemet · with · the-Osiris · Ani",
  'i': "and that the Henmemet may speak with the Osiris Ani.",
  'n': "ḏdw is the tall tapering upright (U28, approximate), standing for ḏ as in this type's other spellings of the word, the hand d, the chick w, the man with hand to mouth and a stroke; Budge's numeral 11 stands before it. It is taken as ḏd 'speak', a sḏm·f under di·k, with the w that this spelling carries; Budge reads a noun, 'the words of'. ḥnmmt is the sun with falling rays (N8, approximate), which writes ḥnmm, with m, m, t and a kneeling man and a seated woman (B1) as classifiers: the Henmemet, beings who live in the light of the sun (Budge prints hamemet, with no dot). ḥnꜥ 'with' is ḥ, n and U15 for ꜥ. Wsir ꜣny as usual, without sš.",
  'words': [
@@ -265,9 +265,9 @@ UNITS = [
   (120, 'ꜥḫmyw', 'akhemyu', 'p:ꜥ p:ḫ p:m p:y p:y p:w d d', 'ꜥḫm:0-7'),
  ]},
 # 22 as for every god
-{'l': "as-for · god · every · goddess · every · whom-he-passes(?) · (they-are) · for · the-doing · (of)-Osiris · the-scribe · Ani · true-of-voice",
- 'i': "As for every god and every goddess whom he passes (?), they are for the Osiris, the scribe Ani, true of voice, to deal with (?),",
- 'n': "ir 'as for' (reed and r) puts the subject first. nṯr nb 'every god' is the flag nṯr with the seated god, and the basket nb; nṯrt nbt 'every goddess' is the flag with t and r as complements (the late spelling), t, the rearing cobra and a stroke, and nb with t. ḏꜣt·f is the tall upright ḏꜣ (U28, approximate) with ꜣ, t and ·f, with two strokes after it: ḏꜣi 'cross, pass', taken as the relative form, 'whom he passes', its t agreeing with the goddess (Budge: 'he passeth'); 'who oppose him', from ḏꜣi in its other sense, is also possible. iw r ir is iw with no subject written, the preposition r and the eye ir alone: taken as the infinitive, with the Osiris Ani as its subject, 'they are for the doing of the Osiris Ani', that is, they are handed over to him. The whole sentence is doubtful.",
+{'l': "as-for · god · every · goddess · every · whom-he-passes(?) · (iw)-(they) · to · make · the-Osiris · the-scribe · Ani · true-of-voice",
+ 'i': "As for every god and every goddess whom he passes (?), they are to make the Osiris, the scribe Ani, true of voice (?)",
+ 'n': "ir 'as for' (reed and r) puts the subject first. nṯr nb 'every god' is the flag nṯr with the seated god, and the basket nb; nṯrt nbt 'every goddess' is the flag with t and r as complements (the late spelling), t, the rearing cobra and a stroke, and nb with t. ḏꜣt·f is the tall upright ḏꜣ (U28, approximate) with ꜣ, t and ·f, with two strokes after it: ḏꜣi 'cross, pass', taken as the relative form, 'whom he passes', its t agreeing with the goddess (Budge: 'he passeth'); 'who oppose him', from ḏꜣi in its other sense, is also possible. iw r ir is iw with no subject written (the gods and goddesses are understood), the preposition r and the eye ir alone, the infinitive of iri 'make' with its t not written: iw … r with an infinitive, 'they are to do'. Its object is the Osiris Ani, and mꜣꜥ-ḫrw after the name is taken as what he is made, 'to make the Osiris Ani true of voice', that is, to vindicate him. mꜣꜥ-ḫrw may also be only the usual epithet after his name, and then the Osiris Ani is the subject of ir, 'they are for the doing of the Osiris Ani', handed over to him. The whole sentence is doubtful.",
  'words': [
   (121, 'ir', 'ir', 'p:i p:r', 'ir:0-1'),
   (122, 'nṯr', 'netjer', 'l:nṯr d', 'nṯr:0-1'),
@@ -326,12 +326,12 @@ UNITS = [
   (157, 'wrw', 'weru', 'p:wr c:r p:w d d', 'wr:0-4'),
  ]},
 # 26 the portion of Ani
-{'l': "(statement) · the-portion · of-Osiris · the-scribe · Ani · true-of-voice · (is)-among · bread · (and)-beer · made · (for)-your-mouths",
+{'l': "(iw) · the-portion · of-the-Osiris · the-scribe · Ani · true-of-voice · (is)-among · bread · (and)-beer · made · (for)-your-mouths",
  'i': "The portion of the Osiris, the scribe Ani, true of voice, is among the bread and beer made for your mouths.",
- 'n': "iw opens an adverbial sentence. ḫrt 'what belongs to one, portion' is the block ẖr (T28) with r, t, a flat roll (Y1) and plural strokes (Budge: 'the provisions of'). Ani's name has the seated figure with a flail (A52) as classifier; a thin rule printed under the water n is not a sign. m-m 'among' is written here with a reed before the two owls and the arm (Budge: àmmā), as m is written im before a suffix; Budge's numeral 16 stands before it. t 'bread' is t with a loaf in a cup (W10, approximate), a long loaf (X4, approximate) and plural strokes; ḥnqt 'beer' is spelled as in line 5. ir 'made' is the eye alone, the passive participle of iri. rꜣ·tn 'your mouths' is the mouth with its stroke and ·tn (said -ten); no preposition 'for' is written before it. 'You' are the gods of the council.",
+ 'n': "iw opens an adverbial sentence. ẖrt 'what belongs to one, portion' is the block ẖr (T28) with r, t, a flat roll (Y1) and plural strokes (Budge: 'the provisions of'). Ani's name has the seated figure with a flail (A52) as classifier; a thin rule printed under the water n is not a sign. m-m 'among' is written here with a reed before the two owls and the arm (Budge: àmmā), as m is written im before a suffix; Budge's numeral 16 stands before it. t 'bread' is t with a loaf in a cup (W10, approximate), a long loaf (X4, approximate) and plural strokes; ḥnqt 'beer' is spelled as in line 5. ir 'made' is the eye alone, the passive participle of iri. rꜣ·tn 'your mouths' is the mouth with its stroke and ·tn (said -ten); no preposition 'for' is written before it. 'You' are the gods of the council.",
  'words': [
   (158, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
-  (159, 'ḫrt', 'kheret', 'p:ẖr c:r p:t d d', 'ḫrt:0-4'),
+  (159, 'ẖrt', 'kheret', 'p:ẖr c:r p:t d d', 'ẖrt:0-4'),
   (160, 'wsir', 'Osiris', WSIR, 'wsir:0-2'),
   (161, 'sš', 'sesh', 'l:sš', 'sš:0'),
   (162, 'ꜣny', 'Ani', ANI, 'ꜣny:0-5'),
@@ -406,7 +406,7 @@ UNITS = [
 # 32 he tells me the words of people
 {'l': "says · he · to-me · the-words · of-people",
  'i': "He tells me the words of people;",
- 'n': "The papyrus writes rṯ; read rmṯ 'people': the m is left out. ḏd·f n·i 'he says to me' is the cobra and the hand (printed as one ligature) with ·f, and the dative n·i. ḏdw 'words' is the spelling of line 11 (the tall upright for ḏ, d, w, the man with hand to mouth and a stroke), here the noun, the object of ḏd. rmṯ is r and the tethering rope ṯ (V13, approximate), with a kneeling man and a seated woman (B1, approximate) and a stroke as the classifiers of people, men and women.",
+ 'n': "ḏd·f n·i 'he says to me' is the cobra and the hand (printed as one ligature) with ·f, and the dative n·i. ḏdw 'words' is the spelling of line 11 (the tall upright for ḏ, d, w, the man with hand to mouth and a stroke), here the noun, the object of ḏd. rmṯ 'people' is r and the tethering rope ṯ (V13, approximate), the usual short writing of the word, with no m (as in the Hymn to Osiris and Spell 125), with a kneeling man and a seated woman (B1, approximate) and a stroke as the classifiers of people, men and women.",
  'words': [
   (200, 'ḏd·f', 'djedef', 'p:ḏ p:d s:·f', 'ḏd:0-1 ·f:2'),
   (201, 'n·i', 'eni', NI[0], NI[1]),
@@ -425,7 +425,7 @@ UNITS = [
   (208, 'nṯrw', 'netjeru', 'l:nṯr d d', 'nṯr:0-2'),
  ]},
 # 34 I have come
-{'l': "have-come · I · Osiris · Ani · true-of-voice · at-peace · as · one-equipped",
+{'l': "have-come · I · the-Osiris · Ani · true-of-voice · at-peace · as · one-equipped",
  'i': "I have come, the Osiris Ani, true of voice, in peace, as one who is equipped,",
  'n': "ii·n·i 'I have come' is the pair of reeds ii (M18) with i and two strokes as complements, the walking legs, n and ·i: the sḏm·n·f of ii. The name stands after the verb, in apposition to 'I'; sš is not written here, and Ani has the kneeling man (A1) as classifier. ḥtp is the offering table alone: 'at peace', taken as a stative or a noun used as an adverb. m ꜥpr 'as one equipped' is the flat sign m (Aa15) and the bag on a cord ꜥpr (Aa20) with r and a flat bar with a knob (Aa13, approximate; Y1 possible) as classifier.",
  'words': [

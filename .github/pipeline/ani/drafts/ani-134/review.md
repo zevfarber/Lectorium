@@ -81,3 +81,59 @@ There are no major findings. The changes are 11 minor and 17 style.
     - i: also written in (U5);
     - ḏꜣyw: also feminine ḏꜣyt (U9);
     - psḏ: also the noun psḏt 'radiance' (U2).
+
+## Pass 2
+
+I re-read all 33 units (numbered as in Pass 1) against the packet, the established file, conventions.md, the model, ani-133 and the published parts. I checked every gloss.json entry against the units, the grammar and the packet's Budge spellings. Sign codes and order are untouched. After editing, these checks pass by script:
+- both files load, with the same shape (indent 1, no `s`/`t`);
+- the sign sequence equals the established file's (899 glyphs), and rubric flags match it sign for sign;
+- every `q` indexes its word exactly, morph `g` covers every glyph once, no det has a tr, and no other role has an empty one;
+- every word whose sign sequence is published elsewhere matches the house coding. The one exception is U5 in (lemma i), kept as Pass 1 kept it;
+- every morph lemma is in known-lemmas.json or gloss.json, and gloss.json has no unused key and no new key that is already known;
+- every `__broaden__` value is the known entry, copied whole, + " · " + the new sense.
+
+Units: 0 major, 4 minor, 3 style. Gloss: 2 major, 9 minor, 5 style.
+
+### Changes — units.json
+- U6 · n · minor · The note dismissed ḫm 'not know' ("poor sense against a bark"). But 'who do not know the bark of Ra' is grammatical, with ḫm taking a direct object, and it makes sense. · The note now gives that reading as possible. It says why 'destroy (?)' is preferred: the enemy classifier and the slaughter around it.
+- U8 · l, i, n · minor · Three problems:
+  - Pass 1's "hinder parts" does not follow the house, which renders ḫpdt (017-c) as "hindquarters(?)".
+  - The note did not cite that known word, which has the same first three signs and supports the noun reading.
+  - It also said the passive's subject is not written, without weighing ꜥwt as that subject.
+
+  What was done:
+  - l is now "your-hindquarters(?)" and i is now "your hindquarters (?) (go) …".
+  - The note cites ḫpdt (017-c).
+  - The note adds that ꜥwt may be the subject ('small cattle are put upon the earth').
+- U14 · n · minor · gr was labelled "the adjective-verb". gr 'be silent' is an ordinary verb. · The note now calls it a sḏm·f (or the stative) with idn as its subject after it, and gives the imperative 'be silent!' as possible.
+- U24 · i · minor · "standing, with the White Crown on its head" is Budge's sentence ("standing with the white crown upon his head"), and 'with' is not written. · i is now "Words to be said over a great falcon standing, the White Crown on its head,".
+- U15 · i, n · style · i and the note had "mighty in dread", but l and the note's own pattern have 'mighty of …'. The house has "great of dread" (043-089-091-092). · Both now have "mighty of dread".
+- U26 · glyph role (N35 in ḥknw), n · style · N35 was coded phon n before the pot nw, which gave two n's in the tr chunks of a one-n reading. It is the complement of nw, as the house codes it (015-d). Pass 1 refused this. I overrule that, because comp is the code for a sign that repeats a consonant of the multiliteral sign after it. · Now comp n. The note says "water n as complement of the pot nw".
+- U18 · glyph role (G14 in mwt·f) · style · It was coded log, with the complement t after it. The house codes G14 + t as phon mwt (14 places, against 3 log). · Now phon.
+
+### Changes — gloss.json
+- inrty · major · The entry had "Budge: Anrut-f / Inerty". Budge prints Ànreti (packet w87). Also, "the two-stone one" was invented, and "the one who comes from it" was pinned to the line. · The entry is now "Inerty, a place (?) written with two house signs as classifiers; perhaps 'the Two Rocks', from inr 'stone' with the dual ending (?) (place name; not otherwise known; Budge: Ànreti)".
+- ḫpd (broaden) · major · The broadening added a verb 'fall down, sink', which contradicts the noun taken in U8, and it was pinned to the line ("ḫpdw·tn 'you fall'"). · It now adds "also hindquarters (?) (noun; plural ḫpdw; compare ḫpdt …; Budge: χepṭu, read by him as a verb)".
+- ḥknw (broaden) · minor · "an unguent" is Budge's word ("with unguents"). · Now "a second word of the same spelling: ḥknw-oil, one of the sacred oils used for anointing (noun m.)".
+- idn · minor · "substitute" is Budge's word ("becometh the substitute"), and the entry had no Budge spelling. · Now "deputy, one who stands in for another (noun m.; also written idnw; from the verb idn 'stand in for' (?); written with the ear sign; Budge: àṭen)".
+- ḫmi · minor · The entry had three problems:
+  - "lay waste" is invented;
+  - "3ae-inf." is not shown by any writing;
+  - it did not say that the sense comes from Budge.
+
+  · The entry is now "to destroy (?) (verb; … reading and sense uncertain, the sense taken from Budge: χemi)".
+- m-ꜥb · minor · "In the midst of" is not this preposition's sense, and the etymology "ꜥb 'proximity'" was invented. · Now "together with, in the company of (compound preposition, from m 'in'; Budge: em āb)".
+- ꜣšr · minor · The entry was pinned to the line ("as in roast ducks"), and it called ꜣšrt a "participle". · Now "to roast (verb 3-lit.); ꜣšrt, roast meat, a roast (noun f.) (Budge: aśert)".
+- ꜣpd · minor · "Duck as food offering" pinned the entry to the rubric. · Now "bird, fowl, duck (noun m.; plural ꜣpdw; written with a duck as classifier; Budge: apṭ)".
+- ḏꜣyw (broaden, added) · minor · The known entry gives only the masculine, and U9 uses the feminine ḏꜣyt. · Added "also ḏꜣyt, female opponents (noun f. plural; Budge: t'ait)".
+- st (broaden, added) · minor · U29 sy is the 3rd feminine singular dependent pronoun. The known entry covers only "it, them", written s-t or s. · Added "also sy, she, her, it (3rd person feminine singular dependent pronoun; written s with two strokes y)".
+- ḥsi (broaden, added) · minor · In U22 ḥs is the noun 'favour' (l "favour"), but the known entry has only the verb and ḥsy. · Added "also ḥswt, favour, praise (noun f.; also written ḥs, without its ending)".
+- dšrw, bik, bnꜥnꜥn · style · Each was missing Budge's spelling. Also, dšrw's "red blood" duplicated its own "blood", and bnꜥnꜥn's "wash, splash" were guesses. · Budge's spelling is added as he prints it (ṭeśe[r]u, bàk, benānān). bnꜥnꜥn is now "to bathe (?) … the sense taken from Budge".
+- psḏ, smꜣyw (broaden) · style · Both are reworded to the house form. psḏt is marked as not the Ennead, and smꜣyt now has its Budge spelling, samait.
+
+### Refused
+- ·ti broadening: the known entry already has the 3rd feminine singular written ·ṯi. Not added.
+- i broadening (written in): the sense, the vocative, is covered. The spelling is explained by U5's occurrence gloss and note. Not added.
+- U10 prt·f, second X1 comp t, and U12 "cut them down": I agree with Pass 1's refusals.
+- U29 "The one who does it (?)" against l "does · he · it": the note says that the construction is unclear and that i is loose. Kept.
+- U15 is ṯn pw: other analyses are possible ('you are this god' needs an independent pronoun, so it is ruled out). The rendering is tentative and says so. Kept.

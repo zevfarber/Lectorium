@@ -79,3 +79,77 @@ For the glosser:
 - total changes: 14 (17 field edits; no `t` and no `mt` changed)
 - refused: 12
 - for the owner: the tz'onoj split in 008, 012 and 020–023 (ruling 1); the U10 quotation marks if the establishment is reopened (ruling 2).
+
+## Pass 2
+
+I re-read all 38 units fresh after pass 1's 17 field edits: K'iche' against `l` word by word, `l` against `i`, every note's labels against the forms, the couplets, and every mt (no `mt` was changed in pass 1). I checked all 62 entries of gloss.json and its 2 `__broaden__` entries against the units, the pass-1 rulings, novel-forms.json, known-forms.json and popol-vuh-glossary.json, by script and by hand. For each of the 185 known forms I read the published entry against this part's use, and compared its modern forms with this part's mt by script. I read Brasseur 1861 (OCR l. 29364–29760) again only to verify the quotations in the gloss. No modern translation was opened or recalled.
+
+I made the edits with one script: `json.load`, exact replacements each asserted unique (some gloss entries rewritten whole), `json.dump(ensure_ascii=False, indent=1)`. The script asserted that:
+- no `t` and no `mt` changed;
+- every mt still has as many entries as WORD_RE finds tokens;
+- the gloss keys are exactly novel-forms.json's 62 plus `__broaden__`;
+- every novel entry's modern form is an mt of that token (case ignored);
+- every broadening begins with the published entry copied whole plus " · ", and its new modern form is an mt of the token here;
+- after the broadenings, every mt of every known form is a modern form in its (published or broadened) entry.
+
+### Checks run
+- **Units after pass 1.** The edits read cleanly in context: U2 'ice', U6 'met with (?)', U15 completive, U20 Cakchequeleb, U23 nicvach, U24 pet + -enac and the dropped 'custom', U33 'the god', U37 k- + il. One leftover: U23's `i` still had "devised", where pass 1's note now reads 'divined, set forth (?)' after Brasseur's 'énigmatiquement proposée' (units change 1). Nothing else was found.
+- **Gloss: modern forms.** All 62 novel entries agree with the mt. One known form's mt is in no published modern form: xuꜩonoh xutz'onoj (U20) against xutzonoj (ruling 1). Broadened (gloss change 22).
+- **Gloss: pass-1 rulings carried in.** nicvach root: not carried (xnicvachixic had a prefix nik-, change 1). pet + -enac: not carried (tenac, change 2). Completive xqui tunic: now in tunic's entry (change 10). Cabauil 'the god': the published cabauil 'god, deity' covers it, so no broadening. Brasseur's Cakchequeleb at U20: now in ꜫaꜫchequeleb's entry (change 5). xutz'onoj: change 22.
+- **Brasseur quotations in the gloss.** These hold: 'tremblottantes', 'déchirement', 'tristesse', 'à la dérobée', 'aisselle', 'qu'elles m'embrassent', 'peu-à-peu', 'ne tardèrent pas', 'tout doucement', 'ceinture', 'pour être ouvert', 'tenté', 'énigmatiquement proposée', 'jeûne perpétuel', 'mit sous le joug', 'la vie', 's'arrachèrent', 'arrangez', 'piquez', 'coudes', 'offrez le sacrifice', 'où l'on écrasa'. Wrong: chocobeh's 'en écoutant' (his text has 'en entendant', change 3).
+- **The two glosser broadenings.** The prefixes of toloc and xchatah are the published entries, copied whole. The new readings agree with the units. xchatah's example dropped a vi (change 18).
+
+### Units: changes (unit · field · severity · what was wrong · what was done)
+1. **U23 · i · minor.** "when Tohil devised it (?)" was left over from before pass 1's change 8. The note now reads xnicvachixic as 'it was divined, set forth (?)' and says that the English follows Brasseur's 'énigmatiquement proposée'. "Devised" is neither. Changed to "when Tohil set it forth (?)". `l` keeps "it-was-nicvachix(?)".
+
+### Units: findings refused
+1. **Placeholders in `l` beside guesses in `i`** (U4 its-catat(?) / 'anguish (?)', U23 nicvachix(?), U27 chatah(?), yokotah(?), comahil(?)). Kept. The drafter does this throughout for words that are not understood: `l` shows that the word is unknown, and `i` and the note give Brasseur's guess as a guess.
+2. **U15 i "not now will they be joined"** against `l` "they-were-joined". Kept, as pass 1 found. The note gives the completive and Brasseur's sense for the English.
+
+### Gloss: changes (key · severity · what was wrong · what was done)
+1. **xnicvachixic · minor.** The morphology was "x- + nik- + wach + -ix + -ik", with an invented prefix. This is the pass-1 error (change 8). It now reads "x- completive + nikwach, the root of nikwachinel 'diviner' (built on wach; uncertain), + -ix passive + -ik", with the sense 'was divined, set forth' to match U23.
+2. **tenac · minor.** It read "the ending of a perfect after pe 'come'". The ruling is pet + -enac, and tenac is only the second half of the divided petenac. It now says so, with Brasseur's petenak.
+3. **chocobeh · minor.** It quoted Brasseur as 'en écoutant'. His text has 'en entendant' (U16's note quotes it correctly). Corrected.
+4. **caꜫchequeleb · minor.** It said "name of a people, kept as written", against the toggle Kaqchikeleb' (pass 1, refused 2). It now follows the published cacchequeleb: "the Kaqchikel people; with plural -eb', written with ca + the tresillo (Brasseur Cakchequeleb); given as 025's Cacchiqueleb".
+5. **ꜫaꜫchequeleb · style.** The entry said nothing on Brasseur. It now says he prints Cakchequeleb here and does not mark the play. The meaning is "the Kaqchikel people", in the published form.
+6. **ico · minor.** The morphology was "ik'ow 'pass' without -ik", but ico lacks the w of ik'ow, not an -ik. It now reads "written without its w where more words follow in the clause (… xe icouic at the clause's end)", as U19's note.
+7. **taha · minor.** The grammar was misnamed "imperative". It is chi + the verb, the optative, used as a command (U32 l "(chi) make-ready(?)"). Corrected.
+8. **ꜩiza · minor.** The same "imperative" error. Corrected, and the line-bound remark "the first letter is doubtful" is now "doubtful reading", with Brasseur's tziza.
+9. **zaquirizai · minor.** The morphology was "-is causative + -ai", against U36's note (-iza causative + -i). It is now "-isa causative + -i, the -isai of nimarisai".
+10. **tunic · style.** The example "chi cah qui tunic 'they will want to be joined'" dropped the Ma of the question. It is now "ma chi cah qui tunic 'will they not want to be joined'", and the completive mana camic tah xqui tunic is added (pass-1 ruling).
+11. **xucula · minor.** The entry read "(?) there was a meeting … kul 'meet' + -a", with a suffix -a. U6's note has culu 'meet' with a for its last u, and its l and i have 'it met (?)' and 'was it not met with (?)'. Rewritten to match.
+12. **tihouoc · style.** "the letters are cramped in the hand" was bound to the line. It is now "doubtful reading".
+13. **ꜭhumil · style.** "plain ch elsewhere in the part" was bound to the part. It is now "where chumil and vchumilal have plain ch".
+14. **zoꜩila · style.** "the house Zotzila Ja" mixed English and modern spelling. It is now "sotz' 'bat' + -il + -a, as Sotz'i Ja; name of a house".
+15. **cahboc · style.** "offer, give up" lost what is offered (U33 'offer your blood (?)'). It is now "offer (one's blood) in sacrifice", with Brasseur's qahb-oc and his full phrase.
+16. **rilic · style.** "r- 'it'" is now "r- 'its'", the ergative/possessive the entry itself translates ('its seeing').
+17. **hunelic · style.** The morphology "jun + -el + -ik" was the glosser's own and is not in the notes. It is now "perhaps".
+18. **xchatah (broaden) · style.** The example misquoted the line (xchatah vi xiocotah nima amac). It now reads "xavi chila xchatah vi, xiocotah vi nima amac".
+19. **culic (new broaden) · minor.** The published entry has "not understood". U5 reads culic as 'their coming' (inferred, pass 1 change 2). Added: "kulik — (inferred) their coming; k- 'their' (before a vowel) + ul 'arrive here' + -ik …".
+20. **tique (new broaden) · minor.** The published entry is 019's 'full, heaped (?)'. U30's coh tique vi is 'where we shall be planted', taken with tik 'plant' (utikarib'al) after Brasseur. The glosser left it out, though the drafter listed it. Added, inferred.
+21. **camic (new broaden) · minor.** The published entry has only 'died, dying'. U15's mana camic tah is 'not now'. Added: "kamik — now; the adverb of wakamik … not 'died'".
+22. **xuꜩonoh (new broaden) · minor.** The published modern form xutzonoj is not this part's mt, xutz'onoj (ruling 1). Added: "xutz'onoj — he asked for it; … with the tz' of ꜩonoh". **For the owner:** when 008.58, 012.39 and 020.26 are brought to tz' (ruling 1), the entry should become the tz' segment alone.
+
+### Gloss: findings refused
+1. **cabauil** not broadened. The published 'god, deity' covers U33's 'the god' (ruling 3), and the capital is the text's.
+2. **quin** (U14, 'me' as the object) not broadened. The published "kin — I; k- + in" is the same absolutive in.
+3. **vbic, vxe, xurico, rah, cha, ca, qui, la, vah, chique, cah, chi, cochoch, quil, vcamic, ꜫaꜫal, xoc, culuba, culu, cul, co, ꜭohe, chirech, xcotix, xchacatah, canoc, huzu, coh** not broadened. The published entries already cover this part's use: vbic 'thither'; vxe' 'its foot, base'; xuriqo 'he found it' (no doer); raj 'want'; cha the quotative; ka the unclear particle; ki the particle in questions; la the unexplained particle; waj 'you (pl.) want'; chiqe / chike; qaj / kaj; chi' 'mouth'; qochoch; qil / kil; uk'amik 'taking'; q'aq'al 'glory'; xoq' 'cried'; kulub'a 'receive'; kulu 'meet'; kul 'it comes'; k'o; k'oje; chirech 'to him'; xkotix 'was cut out'; xchakataj; kanoq; jusuk; koj 'we (shall)'.
+4. **icoꜫih "the morning star"** in the meaning. Kept. The house rule avoids 'morning star' as the name in `i`, and the published iꜭoꜫih entry glosses it the same way.
+5. **vatah "(inferred) to eat"** with taj inside the form. Kept. The morphology says so, and it matches U24.
+6. **"plain c in the manuscript" remarks** (quecal, caluh, vcama, camouan, amaquel, xco). Kept. They describe the form's own spelling, not one line.
+7. **The other novel entries.** Kept. Each modern form agrees with the mt, the sense and doubt agree with `l`, `i` and the note, and the morphology holds.
+8. **The published petenac** ("root pe 'come' + -enaq") against ruling pet + -enac. Not touched, since it is published. **For the owner:** correct it at the next glossary pass.
+
+### Counts (pass 2)
+- Units:
+  - major: 0
+  - minor: 1 (change 1)
+  - style: 0
+  - 1 field edit; no `t` or `mt` changed
+- Gloss:
+  - major: 0
+  - minor: 13 (changes 1–4, 6–9, 11, 19–22)
+  - style: 9 (changes 5, 10, 12–18)
+  - 4 broadenings added (6 in all)
+- Refused: 2 for the units, 8 for the gloss
+- For the owner: the xuꜩonoh entry once ruling 1's published fix is made; the published petenac morphology.

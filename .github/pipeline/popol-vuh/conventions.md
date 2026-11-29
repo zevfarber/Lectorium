@@ -199,6 +199,14 @@ Ximénez's paragraphs and headings.
 | Acaroc (020, 025, 026) | Alas | Alas! (025's prayer opening "Ah" excepted) | — |
 | xe che, xe caam (016, 026) | under tree, under vine | beneath the trees, beneath the vines | — |
 | ꜩuum, vꜩumal (026) | skin, its-skin | skins (mt tz'u'm, utz'umal; the double u is the glottal stop) | hides |
+| xe qui toloc, xe pu qui mezquel; vxe vtoloc, vxe vmezquel; chu toloc, chu mezquel (027) | under their-girdle(?), under their-armpit | beneath their girdles (?), beneath their armpits; at the girdle (?), at the armpit (mt tolok, meskel) | ribs, sides, breast in `i` |
+| tunic; caluh (027) | joining; embrace(?) | to be joined; to embrace (?) | unite oneself |
+| ꜫaꜫal tepeval; ꜫaꜫal cahauarem (027) | glory, majesty; glory, lordship | glory and majesty; glory and lordship (mt q'aq'al tepewal); vcamic ꜫaꜫal tepeval 'the taking of glory and majesty' (not Brasseur's 'death') | splendour, sovereignty |
+| Zoꜩila Ha (027) | Zotzila House | the house of the Zotzila (mt Sotz'ila Ja) | Zotzil (Brasseur's lineage name, note only) |
+| Ꜫaꜫchequeleb (027) | Q'aq'chequeleb | the Cacchiqueleb (mt Q'aq'chekeleb'; the pun on ꜫaꜫ in the note) | — |
+| Icoꜫih, Raxa Icoꜫih (027) | Ik'oq'ih, Green Ik'oq'ih | Ik'oq'ih, Green Ik'oq'ih (mt Ik'oq'ij, as 025's Iꜭoꜫih) | morning star as a name |
+| camovabal (027) | thanksgiving | your thanksgiving (mt k'amowab'al) | — |
+| Cabauil (capitalised, 027) | god | the god (as 001.25) | God |
 
 ## Notes (`n`)
 

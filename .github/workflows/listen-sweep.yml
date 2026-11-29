@@ -1,0 +1,98 @@
+name: Listening sweep
+
+# Library-wide listening check (2026-11-29). Ten shards each take a share of the texts, transcribe
+# every sentence clip with Whisper large-v3 and record what was heard against what the voice was
+# given (.github/listen/sweep.py). Results and the summary (STATUS.md) go to the `listen-results`
+# branch; the site on main is never touched. A clip is checked once per version (git blob id), so
+# the scheduled runs finish the backlog and then keep checking new and re-made clips.
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/listen/sweep-request.json'
+      - '.github/listen/sweep.py'
+      - '.github/workflows/listen-sweep.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listen-sweep
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - name: Checkout main (story files and scripts; clips are fetched per text)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /*.json
+            /audio/_off.json
+          sparse-checkout-cone-mode: false
+
+      - name: Checkout results branch
+        run: |
+          git config --global user.name "lectorium-listener"
+          git config --global user.email "listener@users.noreply.github.com"
+          git clone --depth 1 --branch listen-results \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ../results
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Whisper model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3-ct2
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet faster-whisper pypinyin
+
+      - name: Listen
+        run: python3 .github/listen/sweep.py --shard ${{ matrix.shard }} --shards 10 --results ../results --minutes 320
+
+  status:
+    needs: sweep
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /*.json
+            /audio/_off.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Summarize
+        run: |
+          git config --global user.name "lectorium-listener"
+          git config --global user.email "listener@users.noreply.github.com"
+          git clone --depth 1 --branch listen-results \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ../results
+          python3 .github/listen/status.py ../results
+          cd ../results && git add -A
+          git diff --cached --quiet || git commit -q -m "status"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:listen-results && break; sleep 5; git pull -q --rebase origin listen-results; done

@@ -35,7 +35,7 @@ both Brasseur g — c is the hand, see below); `vcaal` (Br. u qaal).
 - 0074 `vtiqueric`: v + the h-like t with its i-dot + `queric`; Brasseur `u tiqeric`. (023's log quoted the opening
   as `vtiquiric`; the image has e.)
 - 0074 `xꜩucux`: the last vowel looks like a (`xꜩucax`); a/u ambiguous in this hand, Brasseur `x-tzukux` followed
-  (passive of ꜩucuh, as 016 `ꜩucux`). Doubtful.
+  (passive of ꜩucuh; `ꜩucux` is in the glossary). Doubtful.
 - `Cucumaꜩ` (0074, 0075 twice): plain c at the start, not the q-shaped letter of the pilot's `Ꜫucumaꜩ`; the 0074
   occurrence looks like `cacumaꜩ` (a/u), the two on 0075 are clearly `cucumaꜩ`. Printed `Cucumaꜩ` throughout, as
   written (cf. 023 `quih` against house ꜫih); the modern toggle gives Q'ukumatz.
@@ -47,14 +47,14 @@ both Brasseur g — c is the hand, see below); `vcaal` (Br. u qaal).
 - 0074 `zaquil calal`: plain c (Br. calal). `xqui canaizah` (Br. canaizah).
 - 0074 `quih, ic, chumil`: q-shaped + `uih` (as 023); `ic` written `jc`.
 - 0074 `va camol recha`: MS `vacamolre|cha`; Brasseur `va gamol r'echa`. Plain c, printed as written.
-- 0074 `vtiu`: v + h-like t + iu (Br. Utiu), as 007 `vtiu`. `quel` (Br. Qel). `xbiyh`: MS `xbyh` with the mark over
+- 0074 `vtiu`: v + h-like t + iu (Br. Utiu), as in an earlier part (`ri yac, vtiu`). `quel` (Br. Qel). `xbiyh`: MS `xbyh` with the mark over
   y, printed biyh as in earlier parts. `vꜩihel`: tz ligature, Brasseur `u tzihel`.
 - 0075 `Xcut vbeel Paxil` and `xcut vbeel cuma chicop`: written `vbeel` both times; Brasseur `u bee'` the first time,
   `u beel` the second. Printed `vbeel` both. Doubtful.
-- 0075 `riy echa`: MS `ry` with the mark, then `echa`; Brasseur `riy echa`; as 003 `riy`.
+- 0075 `riy echa`: MS `ry` with the mark, then `echa`; Brasseur `riy echa`; `riy` occurs once in earlier parts.
 - 0075 `vꜩilah` (×2), `ꜩaꜩ` (×2), `Ꜩaꜩ` (0076): the tz ligature (Br. utzilah, tzatz).
-- 0075 `chi quz`: q-shaped + u + the z-form ʒ; Brasseur `guz`. Printed qu as the q-shaped letter where Brasseur has
-  g is elsewhere ꜫ — but here the letter is followed by u, so kept `quz` as written. Doubtful (drafter: q'us?).
+- 0075 `chi quz`: q-shaped + u + the z-form ʒ; Brasseur `guz`. Elsewhere a q-shaped letter where Brasseur
+  has g is printed ꜫ, but here it is followed by u, so `quz` is kept as written. Doubtful (drafter: q'us?).
 - 0075 `tulul`: written with the h-like t (`hulul`); Brasseur `tulul`.
 - 0075 `Ꜭo vi echa`: g-shaped cuatrillo (Br. Qo-vi).
 - 0075 `vcaal` plain c (Br. u qaal). `ruꜭha`: MS `rugha` (g-shaped + h, the ꜭh of `xeꜭha`); Brasseur `r'ucha`.

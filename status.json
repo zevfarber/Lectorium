@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 36,
+"texts": 37,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -27,21 +27,21 @@
 "Ge'ez (Classical Ethiopic)": {
 "texts": 87,
 "clips": 2456,
-"checked": 4,
-"flagged": 4,
+"checked": 0,
+"flagged": 0,
 "texts_done": 0,
 "texts_clean": 0,
 "groups": [
-"listened"
+"no-listener"
 ]
 },
 "Classical Chinese": {
 "texts": 101,
 "clips": 1291,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 820,
+"flagged": 54,
+"texts_done": 75,
+"texts_clean": 49,
 "groups": [
 "listened"
 ]
@@ -49,10 +49,10 @@
 "German": {
 "texts": 221,
 "clips": 12723,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 11884,
+"flagged": 1049,
+"texts_done": 208,
+"texts_clean": 153,
 "groups": [
 "listened"
 ]
@@ -60,10 +60,10 @@
 "French": {
 "texts": 9,
 "clips": 759,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 759,
+"flagged": 3,
+"texts_done": 9,
+"texts_clean": 6,
 "groups": [
 "listened"
 ]
@@ -82,10 +82,10 @@
 "Old East Slavic": {
 "texts": 11,
 "clips": 177,
-"checked": 4,
-"flagged": 4,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 86,
+"flagged": 10,
+"texts_done": 6,
+"texts_clean": 4,
 "groups": [
 "listened"
 ]
@@ -194,7 +194,7 @@
 ]
 },
 "Old Spanish": {
-"texts": 50,
+"texts": 51,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 244,
+"texts": 246,
 "clips": 14657,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 4839,
+"flagged": 41,
+"texts_done": 41,
+"texts_clean": 22,
 "groups": [
 "listened",
 "no-audio"
@@ -241,16 +241,16 @@
 "Hebrew": {
 "texts": 6,
 "clips": 107,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"checked": 107,
+"flagged": 3,
+"texts_done": 6,
+"texts_clean": 3,
 "groups": [
 "listened"
 ]
 },
 "Classical K'iche'": {
-"texts": 26,
+"texts": 27,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -285,9 +285,9 @@
 "Korean": {
 "texts": 1,
 "clips": 21,
-"checked": 4,
-"flagged": 0,
-"texts_done": 0,
+"checked": 21,
+"flagged": 1,
+"texts_done": 1,
 "texts_clean": 0,
 "groups": [
 "listened"
@@ -536,1108 +536,592 @@
 "group": "no-audio"
 },
 {
+"id": "ani-124",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "kebra-nagast-ch1",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 8,
-"group": "listened",
-"checked": 4,
-"flagged": 4,
-"broken": 0,
-"worst": 6.636,
-"mean": 2.771,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch2-8",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 46,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch9-12",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch13-16",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 45,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch17-20",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 33,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch21-22",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 22,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch23",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 20,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch24",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch25-26",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch27",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 33,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch28",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 23,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch29",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 21,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch30",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 41,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch31-32",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 30,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch33-34",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 43,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch35",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 30,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch36",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 35,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch37",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 17,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch38-39",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 36,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch40",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 27,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch41",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 49,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch42",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 43,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch43",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 44,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch44",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 27,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch45",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 31,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch46-48",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 37,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch49-50",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 27,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch51-52",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 33,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch53",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch54",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 42,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch55-56",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 29,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch57-58",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch59",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 15,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch60a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 41,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch60b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch61",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 35,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch62-63",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 27,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch64-65",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 35,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch66",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 18,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch67",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 38,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch68a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 18,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch68b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 23,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch69",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 29,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch70",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 44,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch71",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 6,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch72",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 54,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch73-75",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 36,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch76a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 26,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch76b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 39,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch77",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 28,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch78-79",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch80",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 25,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch81",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 25,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch82",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 44,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch83-86",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 30,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch87",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 35,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch88",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 18,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch89",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch90",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 36,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch91",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 36,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch92-93",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 20,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch94",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 16,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch95",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 27,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch96a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 17,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch96b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch97",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 20,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch98a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch98b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 26,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch99",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 7,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch100a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 24,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch100b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 28,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch101",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 11,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch102",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 39,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch103",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 12,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch104",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 33,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch105",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 8,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch106a",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 14,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch106b",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 12,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch106c",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 12,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch107",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 15,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch108",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 19,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch109-110",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 29,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch111",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 19,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch112",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 16,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch113-115",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 32,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-ch116-117",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 25,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "kebra-nagast-colophon",
 "language": "Ge'ez (Classical Ethiopic)",
 "clips": 62,
-"group": "listened",
-"checked": 0,
-"flagged": 0,
-"broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"group": "no-listener"
 },
 {
 "id": "daodejing-ch01",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 4,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
 "worst": 0.0,
 "mean": 0.0,
-"done": false
+"done": true
 },
 {
 "id": "daodejing-ch02",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.022,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "daodejing-ch03",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch04",
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch05",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch06",
@@ -1656,24 +1140,24 @@
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.033,
+"done": true
 },
 {
 "id": "daodejing-ch08",
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch09",
@@ -1692,12 +1176,12 @@
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 9,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.5,
+"mean": 0.083,
+"done": true
 },
 {
 "id": "daodejing-ch11",
@@ -1716,72 +1200,72 @@
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.042,
+"done": true
 },
 {
 "id": "daodejing-ch13",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch14",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.064,
+"done": true
 },
 {
 "id": "daodejing-ch15",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 6,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.078,
+"done": true
 },
 {
 "id": "daodejing-ch16",
 "language": "Classical Chinese",
 "clips": 11,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 11,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.035,
+"done": true
 },
 {
 "id": "daodejing-ch17",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 6,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.5,
+"mean": 0.139,
+"done": true
 },
 {
 "id": "daodejing-ch18",
@@ -1800,24 +1284,24 @@
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch20",
 "language": "Classical Chinese",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 5,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.667,
+"mean": 0.112,
+"done": true
 },
 {
 "id": "daodejing-ch21",
@@ -1836,24 +1320,24 @@
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 7,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.101,
+"done": true
 },
 {
 "id": "daodejing-ch23",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "daodejing-ch24",
@@ -1884,72 +1368,72 @@
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 4,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.375,
+"mean": 0.116,
+"done": true
 },
 {
 "id": "daodejing-ch27",
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch28",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.077,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "daodejing-ch29",
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch30",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 7,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.048,
+"done": true
 },
 {
 "id": "daodejing-ch31",
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.043,
+"done": true
 },
 {
 "id": "daodejing-ch32",
@@ -1968,108 +1452,108 @@
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch34",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.034,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "daodejing-ch35",
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.048,
+"done": true
 },
 {
 "id": "daodejing-ch36",
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.028,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "daodejing-ch37",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.072,
+"done": true
 },
 {
 "id": "daodejing-ch38",
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch39",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.026,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "daodejing-ch40",
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch41",
 "language": "Classical Chinese",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.033,
+"done": true
 },
 {
 "id": "daodejing-ch42",
@@ -2088,12 +1572,12 @@
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch44",
@@ -2112,24 +1596,24 @@
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 6,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.062,
+"done": true
 },
 {
 "id": "daodejing-ch46",
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch47",
@@ -2160,72 +1644,72 @@
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.074,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "daodejing-ch50",
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.053,
+"mean": 0.026,
+"done": true
 },
 {
 "id": "daodejing-ch51",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch52",
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "daodejing-ch53",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.067,
+"done": true
 },
 {
 "id": "daodejing-ch54",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "daodejing-ch55",
@@ -2244,60 +1728,60 @@
 "language": "Classical Chinese",
 "clips": 10,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 10,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.033,
+"done": true
 },
 {
 "id": "daodejing-ch57",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.058,
+"done": true
 },
 {
 "id": "daodejing-ch58",
 "language": "Classical Chinese",
 "clips": 10,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 10,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.375,
+"mean": 0.062,
+"done": true
 },
 {
 "id": "daodejing-ch59",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.03,
+"done": true
 },
 {
 "id": "daodejing-ch60",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.029,
+"done": true
 },
 {
 "id": "daodejing-ch61",
@@ -2316,12 +1800,12 @@
 "language": "Classical Chinese",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "daodejing-ch63",
@@ -2340,156 +1824,156 @@
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "daodejing-ch65",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.033,
+"done": true
 },
 {
 "id": "daodejing-ch66",
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch67",
 "language": "Classical Chinese",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.091,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "daodejing-ch68",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch69",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 4,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.167,
+"mean": 0.042,
+"done": true
 },
 {
 "id": "daodejing-ch70",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch71",
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch72",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch73",
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch74",
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.033,
+"done": true
 },
 {
 "id": "daodejing-ch75",
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.074,
+"mean": 0.074,
+"done": true
 },
 {
 "id": "daodejing-ch76",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 4,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.062,
+"done": true
 },
 {
 "id": "daodejing-ch77",
@@ -2508,36 +1992,36 @@
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch79",
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.025,
+"done": true
 },
 {
 "id": "daodejing-ch80",
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 4,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.222,
+"mean": 0.06,
+"done": true
 },
 {
 "id": "daodejing-ch81",
@@ -2556,36 +2040,36 @@
 "language": "Classical Chinese",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "analects-02",
 "language": "Classical Chinese",
 "clips": 39,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 39,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "analects-03",
 "language": "Classical Chinese",
 "clips": 36,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 36,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "analects-04",
@@ -2616,12 +2100,12 @@
 "language": "Classical Chinese",
 "clips": 36,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 36,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.025,
+"done": true
 },
 {
 "id": "analects-07",
@@ -2640,12 +2124,12 @@
 "language": "Classical Chinese",
 "clips": 33,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 33,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "analects-09",
@@ -2664,24 +2148,24 @@
 "language": "Classical Chinese",
 "clips": 61,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 61,
+"flagged": 10,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.051,
+"done": true
 },
 {
 "id": "analects-11",
 "language": "Classical Chinese",
 "clips": 62,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 62,
+"flagged": 7,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.5,
+"mean": 0.054,
+"done": true
 },
 {
 "id": "analects-12",
@@ -2700,24 +2184,24 @@
 "language": "Classical Chinese",
 "clips": 52,
 "group": "listened",
-"checked": 0,
+"checked": 52,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "analects-14",
 "language": "Classical Chinese",
 "clips": 75,
 "group": "listened",
-"checked": 0,
+"checked": 75,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "analects-15",
@@ -2748,11 +2232,11 @@
 "language": "Classical Chinese",
 "clips": 54,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 18,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.5,
+"mean": 0.067,
 "done": false
 },
 {
@@ -2760,12 +2244,12 @@
 "language": "Classical Chinese",
 "clips": 28,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 28,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 2.5,
+"mean": 0.107,
+"done": true
 },
 {
 "id": "analects-19",
@@ -2784,216 +2268,216 @@
 "language": "Classical Chinese",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.045,
+"done": true
 },
 {
 "id": "froschkoenig",
 "language": "German",
 "clips": 52,
 "group": "listened",
-"checked": 4,
+"checked": 52,
 "flagged": 0,
 "broken": 0,
-"worst": 0.006,
-"mean": 0.002,
-"done": false
+"worst": 0.06,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "katze-und-maus",
 "language": "German",
 "clips": 42,
 "group": "listened",
-"checked": 0,
+"checked": 42,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "marienkind",
 "language": "German",
 "clips": 70,
 "group": "listened",
-"checked": 0,
+"checked": 70,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.117,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "fuerchten-lernen",
 "language": "German",
 "clips": 170,
 "group": "listened",
-"checked": 0,
+"checked": 170,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.095,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "geislein",
 "language": "German",
 "clips": 48,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 48,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.625,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "struwwelpeter-vorspruch",
 "language": "German",
 "clips": 5,
 "group": "listened",
-"checked": 0,
+"checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.02,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "struwwelpeter-titelgedicht",
 "language": "German",
 "clips": 4,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 4,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.231,
+"mean": 0.064,
+"done": true
 },
 {
 "id": "boeser-friederich",
 "language": "German",
 "clips": 15,
 "group": "listened",
-"checked": 0,
+"checked": 15,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.062,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "feuerzeug",
 "language": "German",
 "clips": 23,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 23,
+"flagged": 4,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.057,
+"done": true
 },
 {
 "id": "schwarze-buben",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.019,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "wilder-jaeger",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.078,
+"mean": 0.023,
+"done": true
 },
 {
 "id": "daumenlutscher",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.053,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "suppen-kaspar",
 "language": "German",
 "clips": 12,
 "group": "listened",
-"checked": 0,
+"checked": 12,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "zappel-philipp",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "hanns-guck-in-die-luft",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 17,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.191,
+"mean": 0.027,
+"done": true
 },
 {
 "id": "fliegender-robert",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "petit-chaperon-rouge",
 "language": "French",
 "clips": 40,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 40,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.214,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "beowulf-prologue",
@@ -3264,24 +2748,24 @@
 "language": "Old East Slavic",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.12,
+"mean": 0.063,
+"done": true
 },
 {
 "id": "slovo-part1",
 "language": "Old East Slavic",
 "clips": 21,
 "group": "listened",
-"checked": 4,
-"flagged": 4,
+"checked": 21,
+"flagged": 8,
 "broken": 0,
 "worst": 0.937,
-"mean": 0.931,
-"done": false
+"mean": 0.261,
+"done": true
 },
 {
 "id": "slovo-part2",
@@ -3300,12 +2784,12 @@
 "language": "Old East Slavic",
 "clips": 14,
 "group": "listened",
-"checked": 0,
+"checked": 14,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.133,
+"mean": 0.086,
+"done": true
 },
 {
 "id": "slovo-part4",
@@ -3324,12 +2808,12 @@
 "language": "Old East Slavic",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.195,
+"mean": 0.086,
+"done": true
 },
 {
 "id": "slovo-part6",
@@ -3348,12 +2832,12 @@
 "language": "Old East Slavic",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.128,
+"mean": 0.078,
+"done": true
 },
 {
 "id": "slovo-part8",
@@ -3384,12 +2868,12 @@
 "language": "Old East Slavic",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.059,
+"done": true
 },
 {
 "id": "gita-ch01",
@@ -6314,1215 +5798,1221 @@
 "group": "no-audio"
 },
 {
+"id": "cid-tiradas-151-152",
+"language": "Old Spanish",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "treue-johannes",
 "language": "German",
 "clips": 104,
 "group": "listened",
-"checked": 0,
+"checked": 104,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.068,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "gute-handel",
 "language": "German",
 "clips": 62,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 62,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.193,
+"mean": 0.027,
+"done": true
 },
 {
 "id": "wunderliche-spielmann",
 "language": "German",
 "clips": 44,
 "group": "listened",
-"checked": 0,
+"checked": 44,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "zwoelf-brueder",
 "language": "German",
 "clips": 73,
 "group": "listened",
-"checked": 0,
+"checked": 73,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "lumpengesindel",
 "language": "German",
 "clips": 23,
 "group": "listened",
-"checked": 0,
+"checked": 23,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.02,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "bruederchen-schwesterchen",
 "language": "German",
 "clips": 95,
 "group": "listened",
-"checked": 0,
+"checked": 95,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.029,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "rapunzel",
 "language": "German",
 "clips": 56,
 "group": "listened",
-"checked": 0,
+"checked": 56,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "drei-maennlein-walde",
 "language": "German",
 "clips": 86,
 "group": "listened",
-"checked": 0,
+"checked": 86,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.047,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "drei-spinnerinnen",
 "language": "German",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.114,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "hansel-und-grethel",
 "language": "German",
 "clips": 127,
 "group": "listened",
-"checked": 0,
+"checked": 127,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.064,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "drei-schlangenblaetter",
 "language": "German",
 "clips": 52,
 "group": "listened",
-"checked": 0,
+"checked": 52,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.039,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "weisse-schlange",
 "language": "German",
 "clips": 58,
 "group": "listened",
-"checked": 0,
+"checked": 58,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.025,
+"mean": 0.003,
+"done": true
 },
 {
 "id": "strohhalm-kohle-bohne",
 "language": "German",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.056,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "fischer-un-syner-fru",
 "language": "German",
 "clips": 143,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 143,
+"flagged": 129,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.833,
+"mean": 0.307,
+"done": true
 },
 {
 "id": "schneiderlein",
 "language": "German",
 "clips": 132,
 "group": "listened",
-"checked": 0,
+"checked": 132,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.119,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "aschenputtel",
 "language": "German",
 "clips": 110,
 "group": "listened",
-"checked": 0,
+"checked": 110,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.003,
+"done": true
 },
 {
 "id": "raethsel",
 "language": "German",
 "clips": 47,
 "group": "listened",
-"checked": 0,
+"checked": 47,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "maeuschen-voegelchen-bratwurst",
 "language": "German",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.027,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "frau-holle",
 "language": "German",
 "clips": 43,
 "group": "listened",
-"checked": 0,
+"checked": 43,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.068,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "sieben-raben",
 "language": "German",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "rothkaeppchen",
 "language": "German",
 "clips": 61,
 "group": "listened",
-"checked": 0,
+"checked": 61,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.046,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "bremer-stadtmusikanten",
 "language": "German",
 "clips": 44,
 "group": "listened",
-"checked": 0,
+"checked": 44,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.057,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "singende-knochen",
 "language": "German",
 "clips": 29,
 "group": "listened",
-"checked": 0,
+"checked": 29,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.076,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "teufel-drei-goldenen-haaren",
 "language": "German",
 "clips": 115,
 "group": "listened",
-"checked": 0,
+"checked": 115,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.068,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "laeuschen-floehchen",
 "language": "German",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.075,
+"mean": 0.031,
+"done": true
 },
 {
 "id": "maedchen-ohne-haende",
 "language": "German",
 "clips": 88,
 "group": "listened",
-"checked": 0,
+"checked": 88,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.045,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "gescheidte-hans",
 "language": "German",
 "clips": 149,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 149,
+"flagged": 14,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.444,
+"mean": 0.045,
+"done": true
 },
 {
 "id": "drei-sprachen",
 "language": "German",
 "clips": 37,
 "group": "listened",
-"checked": 0,
+"checked": 37,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.045,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "kluge-else",
 "language": "German",
 "clips": 50,
 "group": "listened",
-"checked": 0,
+"checked": 50,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.074,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "schneider-im-himmel",
 "language": "German",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.114,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "tischchen-deck-dich",
 "language": "German",
 "clips": 161,
 "group": "listened",
-"checked": 0,
+"checked": 161,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.128,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "daumesdick",
 "language": "German",
 "clips": 97,
 "group": "listened",
-"checked": 0,
+"checked": 97,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.087,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "hochzeit-frau-fuechsin",
 "language": "German",
 "clips": 43,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 43,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.176,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "wichtelmaenner",
 "language": "German",
 "clips": 42,
 "group": "listened",
-"checked": 0,
+"checked": 42,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.057,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "raeuberbraeutigam",
 "language": "German",
 "clips": 65,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 65,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.191,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "herr-korbes",
 "language": "German",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.03,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "herr-gevatter",
 "language": "German",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.091,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "frau-trude",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.032,
+"mean": 0.003,
+"done": true
 },
 {
 "id": "gevatter-tod",
 "language": "German",
 "clips": 51,
 "group": "listened",
-"checked": 0,
+"checked": 51,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.051,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "daumerlings-wanderschaft",
 "language": "German",
 "clips": 72,
 "group": "listened",
-"checked": 0,
+"checked": 72,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.069,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "fitchers-vogel",
 "language": "German",
 "clips": 52,
 "group": "listened",
-"checked": 0,
+"checked": 52,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "machandelboom",
 "language": "German",
 "clips": 139,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 139,
+"flagged": 114,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.792,
+"mean": 0.307,
+"done": true
 },
 {
 "id": "alte-sultan",
 "language": "German",
 "clips": 34,
 "group": "listened",
-"checked": 0,
+"checked": 34,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "sechs-schwaene",
 "language": "German",
 "clips": 78,
 "group": "listened",
-"checked": 0,
+"checked": 78,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "dornroeschen",
 "language": "German",
 "clips": 42,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 42,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.167,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "fundevogel",
 "language": "German",
 "clips": 43,
 "group": "listened",
-"checked": 0,
+"checked": 43,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.062,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "koenig-drosselbart",
 "language": "German",
 "clips": 71,
 "group": "listened",
-"checked": 0,
+"checked": 71,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.07,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "sneewittchen",
 "language": "German",
 "clips": 146,
 "group": "listened",
-"checked": 0,
+"checked": 146,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "ranzen-huetlein-hoernlein",
 "language": "German",
 "clips": 81,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 81,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.196,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "rumpelstilzchen",
 "language": "German",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.023,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "liebste-roland",
 "language": "German",
 "clips": 56,
 "group": "listened",
-"checked": 0,
+"checked": 56,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.038,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "goldene-vogel",
 "language": "German",
 "clips": 127,
 "group": "listened",
-"checked": 0,
+"checked": 127,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "hund-und-sperling",
 "language": "German",
 "clips": 55,
 "group": "listened",
-"checked": 0,
+"checked": 55,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.123,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "frieder-und-catherlieschen",
 "language": "German",
 "clips": 116,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 116,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.161,
+"mean": 0.032,
+"done": true
 },
 {
 "id": "zwei-brueder",
 "language": "German",
 "clips": 304,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 304,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.179,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "buerle",
 "language": "German",
 "clips": 90,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 90,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.162,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "bienenkoenigin",
 "language": "German",
 "clips": 29,
 "group": "listened",
-"checked": 0,
+"checked": 29,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.092,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "drei-federn",
 "language": "German",
 "clips": 45,
 "group": "listened",
-"checked": 0,
+"checked": 45,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.084,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "goldene-gans",
 "language": "German",
 "clips": 53,
 "group": "listened",
-"checked": 0,
+"checked": 53,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.032,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "allerleirauh",
 "language": "German",
 "clips": 87,
 "group": "listened",
-"checked": 0,
+"checked": 87,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.079,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "haesichenbraut",
 "language": "German",
 "clips": 26,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 26,
+"flagged": 12,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.538,
+"mean": 0.17,
+"done": true
 },
 {
 "id": "zwoelf-jaeger",
 "language": "German",
 "clips": 45,
 "group": "listened",
-"checked": 0,
+"checked": 45,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "gaudeif-un-meester",
 "language": "German",
 "clips": 33,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 33,
+"flagged": 28,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.63,
+"mean": 0.277,
+"done": true
 },
 {
 "id": "jorinde-joringel",
 "language": "German",
 "clips": 46,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 46,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.206,
+"mean": 0.025,
+"done": true
 },
 {
 "id": "drei-glueckskinder",
 "language": "German",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.024,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "sechse-ganze-welt",
 "language": "German",
 "clips": 80,
 "group": "listened",
-"checked": 0,
+"checked": 80,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.106,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "wolf-und-mensch",
 "language": "German",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.076,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "wolf-und-fuchs",
 "language": "German",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.034,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "fuchs-frau-gevatterin",
 "language": "German",
 "clips": 13,
 "group": "listened",
-"checked": 0,
+"checked": 13,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.017,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "fuchs-und-katze",
 "language": "German",
 "clips": 15,
 "group": "listened",
-"checked": 0,
+"checked": 15,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.033,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "nelke",
 "language": "German",
 "clips": 65,
 "group": "listened",
-"checked": 0,
+"checked": 65,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.138,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "kluge-grethel",
 "language": "German",
 "clips": 39,
 "group": "listened",
-"checked": 0,
+"checked": 39,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.041,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "grossvater-und-enkel",
 "language": "German",
 "clips": 11,
 "group": "listened",
-"checked": 0,
+"checked": 11,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.021,
+"mean": 0.002,
+"done": true
 },
 {
 "id": "wassernixe",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.024,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "tod-des-huehnchens",
 "language": "German",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.027,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "bruder-lustig",
 "language": "German",
 "clips": 180,
 "group": "listened",
-"checked": 0,
+"checked": 180,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "spielhansl",
 "language": "German",
 "clips": 63,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 63,
+"flagged": 54,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.649,
+"mean": 0.272,
+"done": true
 },
 {
 "id": "hans-im-glueck",
 "language": "German",
 "clips": 94,
 "group": "listened",
-"checked": 0,
+"checked": 94,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.057,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "hans-heirathet",
 "language": "German",
 "clips": 18,
 "group": "listened",
-"checked": 0,
+"checked": 18,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "goldkinder",
 "language": "German",
 "clips": 87,
 "group": "listened",
-"checked": 0,
+"checked": 87,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.034,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "der-fuchs-und-die-gaense",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.106,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "arme-und-reiche",
 "language": "German",
 "clips": 75,
 "group": "listened",
-"checked": 0,
+"checked": 75,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "loeweneckerchen",
 "language": "German",
 "clips": 118,
 "group": "listened",
-"checked": 0,
+"checked": 118,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.113,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "gaensemagd",
 "language": "German",
 "clips": 81,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 81,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.3,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "junge-riese",
 "language": "German",
 "clips": 130,
 "group": "listened",
-"checked": 0,
+"checked": 130,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.091,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "erdmaenneken",
 "language": "German",
 "clips": 119,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 119,
+"flagged": 96,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.618,
+"mean": 0.254,
+"done": true
 },
 {
 "id": "koenig-goldenen-berg",
 "language": "German",
 "clips": 131,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 131,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.196,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "rabe",
 "language": "German",
 "clips": 96,
 "group": "listened",
-"checked": 0,
+"checked": 96,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.089,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "kluge-bauerntochter",
 "language": "German",
 "clips": 59,
 "group": "listened",
-"checked": 0,
+"checked": 59,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "alte-hildebrand",
 "language": "German",
 "clips": 49,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 49,
+"flagged": 17,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.339,
+"mean": 0.139,
+"done": true
 },
 {
 "id": "drei-vuegelkens",
 "language": "German",
 "clips": 64,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 64,
+"flagged": 48,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.667,
+"mean": 0.253,
+"done": true
 },
 {
 "id": "wasser-des-lebens",
 "language": "German",
 "clips": 89,
 "group": "listened",
-"checked": 0,
+"checked": 89,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.038,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "doctor-allwissend",
 "language": "German",
 "clips": 39,
 "group": "listened",
-"checked": 0,
+"checked": 39,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "geist-im-glas",
 "language": "German",
 "clips": 76,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 76,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "teufels-russiger-bruder",
 "language": "German",
 "clips": 55,
 "group": "listened",
-"checked": 0,
+"checked": 55,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "baerenhaeuter",
 "language": "German",
 "clips": 83,
 "group": "listened",
-"checked": 0,
+"checked": 83,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "zaunkoenig-und-baer",
 "language": "German",
 "clips": 51,
 "group": "listened",
-"checked": 0,
+"checked": 51,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.045,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "suesser-brei",
 "language": "German",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.009,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "klugen-leute",
 "language": "German",
 "clips": 73,
 "group": "listened",
-"checked": 0,
+"checked": 73,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.096,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "unke",
 "language": "German",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "der-arme-muellerbursch-und-das-kaetzchen",
 "language": "German",
 "clips": 65,
 "group": "listened",
-"checked": 0,
+"checked": 11,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.024,
+"mean": 0.008,
 "done": false
 },
 {
@@ -7530,216 +7020,216 @@
 "language": "German",
 "clips": 189,
 "group": "listened",
-"checked": 0,
+"checked": 189,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "hans-mein-igel",
 "language": "German",
 "clips": 115,
 "group": "listened",
-"checked": 0,
+"checked": 115,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.098,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "das-todtenhemdchen",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
+"checked": 10,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.019,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "jude-im-dorn",
 "language": "German",
 "clips": 78,
 "group": "listened",
-"checked": 0,
+"checked": 78,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.114,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "gelernte-jaeger",
 "language": "German",
 "clips": 111,
 "group": "listened",
-"checked": 0,
+"checked": 111,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.08,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "der-dreschflegel-vom-himmel",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "de-beiden-kuenigeskinner",
 "language": "German",
 "clips": 179,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 179,
+"flagged": 158,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.815,
+"mean": 0.319,
+"done": true
 },
 {
 "id": "klugen-schneiderlein",
 "language": "German",
 "clips": 60,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 60,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.279,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "klare-sonne-bringts-an-den-tag",
 "language": "German",
 "clips": 27,
 "group": "listened",
-"checked": 0,
+"checked": 27,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.045,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "blaue-licht",
 "language": "German",
 "clips": 87,
 "group": "listened",
-"checked": 0,
+"checked": 87,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.06,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "das-eigensinnige-kind",
 "language": "German",
 "clips": 6,
 "group": "listened",
-"checked": 0,
+"checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.03,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "drei-feldscherer",
 "language": "German",
 "clips": 61,
 "group": "listened",
-"checked": 0,
+"checked": 61,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.085,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "sieben-schwaben",
 "language": "German",
 "clips": 48,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 48,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.438,
+"mean": 0.043,
+"done": true
 },
 {
 "id": "die-drei-handwerksburschen",
 "language": "German",
 "clips": 60,
 "group": "listened",
-"checked": 0,
+"checked": 60,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "vor-nichts-fuerchtet",
 "language": "German",
 "clips": 99,
 "group": "listened",
-"checked": 0,
+"checked": 99,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.039,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "krautesel",
 "language": "German",
 "clips": 124,
 "group": "listened",
-"checked": 0,
+"checked": 124,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.053,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "alte-im-wald",
 "language": "German",
 "clips": 40,
 "group": "listened",
-"checked": 0,
+"checked": 40,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "drei-brueder",
 "language": "German",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.021,
+"mean": 0.003,
+"done": true
 },
 {
 "id": "der-teufel-und-seine-grossmutter",
@@ -7770,36 +7260,36 @@
 "language": "German",
 "clips": 93,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 93,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.175,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "faule-spinnerin",
 "language": "German",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.057,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "vier-kunstreichen-brueder",
 "language": "German",
 "clips": 70,
 "group": "listened",
-"checked": 0,
+"checked": 70,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "einaeuglein-zweiaeuglein",
@@ -7818,36 +7308,36 @@
 "language": "German",
 "clips": 24,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 24,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.278,
+"mean": 0.055,
+"done": true
 },
 {
 "id": "der-fuchs-und-das-pferd",
 "language": "German",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.107,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "die-zertanzten-schuhe",
 "language": "German",
 "clips": 65,
 "group": "listened",
-"checked": 0,
+"checked": 65,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.067,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "sechs-diener",
@@ -7866,216 +7356,216 @@
 "language": "German",
 "clips": 94,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 94,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.214,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "eisenhans",
 "language": "German",
 "clips": 159,
 "group": "listened",
-"checked": 0,
+"checked": 159,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.044,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "drei-schwatten-princessinnen",
 "language": "German",
 "clips": 42,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 42,
+"flagged": 35,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.56,
+"mean": 0.291,
+"done": true
 },
 {
 "id": "knoist-un-sine-dre-suehne",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 8,
+"flagged": 6,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.41,
+"mean": 0.24,
+"done": true
 },
 {
 "id": "maeken-von-brakel",
 "language": "German",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 4,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.382,
+"mean": 0.209,
+"done": true
 },
 {
 "id": "hausgesinde",
 "language": "German",
 "clips": 10,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 10,
+"flagged": 6,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.424,
+"mean": 0.218,
+"done": true
 },
 {
 "id": "laemmchen-und-fischchen",
 "language": "German",
 "clips": 29,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 29,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.023,
+"done": true
 },
 {
 "id": "simeliberg",
 "language": "German",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.059,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "up-reisen-gohn",
 "language": "German",
 "clips": 27,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 27,
+"flagged": 24,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.566,
+"mean": 0.293,
+"done": true
 },
 {
 "id": "das-eselein",
 "language": "German",
 "clips": 58,
 "group": "listened",
-"checked": 0,
+"checked": 58,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "der-undankbare-sohn",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.139,
+"mean": 0.029,
+"done": true
 },
 {
 "id": "die-ruebe",
 "language": "German",
 "clips": 50,
 "group": "listened",
-"checked": 0,
+"checked": 50,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.028,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "junggegluehte-maennlein",
 "language": "German",
 "clips": 23,
 "group": "listened",
-"checked": 0,
+"checked": 23,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "herrn-und-teufels-gethier",
 "language": "German",
 "clips": 18,
 "group": "listened",
-"checked": 0,
+"checked": 18,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.039,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "der-hahnenbalken",
 "language": "German",
 "clips": 13,
 "group": "listened",
-"checked": 0,
+"checked": 13,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.019,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "die-alte-bettelfrau",
 "language": "German",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "die-drei-faulen",
 "language": "German",
 "clips": 12,
 "group": "listened",
-"checked": 0,
+"checked": 12,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.054,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "hirtenbueblein",
 "language": "German",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "sternthaler",
@@ -8094,48 +7584,48 @@
 "language": "German",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.033,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "die-brautschau",
 "language": "German",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.07,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "die-schlickerlinge",
 "language": "German",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.109,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "der-sperling-und-seine-vier-kinder",
 "language": "German",
 "clips": 37,
 "group": "listened",
-"checked": 0,
+"checked": 37,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "das-maerchen-vom-schlauraffenland",
@@ -8154,24 +7644,24 @@
 "language": "German",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.22,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "raethselmaerchen",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.112,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "schneeweisschen-und-rosenroth",
@@ -8190,48 +7680,48 @@
 "language": "German",
 "clips": 14,
 "group": "listened",
-"checked": 0,
+"checked": 14,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.019,
+"mean": 0.002,
+"done": true
 },
 {
 "id": "der-glaeserne-sarg",
 "language": "German",
 "clips": 88,
 "group": "listened",
-"checked": 0,
+"checked": 88,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "der-faule-heinz",
 "language": "German",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.03,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "der-vogel-greif",
 "language": "German",
 "clips": 155,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 155,
+"flagged": 123,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 1.0,
+"mean": 0.253,
+"done": true
 },
 {
 "id": "der-starke-hans",
@@ -8250,36 +7740,36 @@
 "language": "German",
 "clips": 11,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 11,
+"flagged": 10,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.519,
+"mean": 0.314,
+"done": true
 },
 {
 "id": "die-hagere-liese",
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "das-waldhaus",
 "language": "German",
 "clips": 76,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 76,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.154,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "lieb-und-leid-theilen",
@@ -8298,204 +7788,204 @@
 "language": "German",
 "clips": 62,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 62,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.344,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "die-scholle",
 "language": "German",
 "clips": 13,
 "group": "listened",
-"checked": 0,
+"checked": 13,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.13,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "rohrdommel-und-wiedehopf",
 "language": "German",
 "clips": 13,
 "group": "listened",
-"checked": 0,
+"checked": 13,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.1,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "die-eule",
 "language": "German",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "der-mond",
 "language": "German",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.029,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "die-lebenszeit",
 "language": "German",
 "clips": 37,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 37,
+"flagged": 6,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.048,
+"done": true
 },
 {
 "id": "die-boten-des-todes",
 "language": "German",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.032,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "meister-pfriem",
 "language": "German",
 "clips": 73,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 73,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.16,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "die-gaensehirtin-am-brunnen",
 "language": "German",
 "clips": 192,
 "group": "listened",
-"checked": 0,
+"checked": 192,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.117,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "die-ungleichen-kinder-evas",
 "language": "German",
 "clips": 49,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 49,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.3,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "die-nixe-im-teich",
 "language": "German",
 "clips": 97,
 "group": "listened",
-"checked": 0,
+"checked": 97,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.032,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "die-geschenke-des-kleinen-volkes",
 "language": "German",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.142,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "der-riese-und-der-schneider",
 "language": "German",
 "clips": 39,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 39,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.354,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "der-nagel",
 "language": "German",
 "clips": 12,
 "group": "listened",
-"checked": 0,
+"checked": 12,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.02,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "der-arme-junge-im-grab",
 "language": "German",
 "clips": 60,
 "group": "listened",
-"checked": 0,
+"checked": 60,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "die-wahre-braut",
 "language": "German",
 "clips": 114,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 114,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.156,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "hase-und-igel",
 "language": "German",
 "clips": 63,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 63,
+"flagged": 52,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.552,
+"mean": 0.24,
+"done": true
 },
 {
 "id": "spindel-weberschiffchen-und-nadel",
@@ -8514,215 +8004,215 @@
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.042,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "die-brosamen-auf-dem-tisch",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 8,
+"flagged": 8,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.478,
+"mean": 0.331,
+"done": true
 },
 {
 "id": "das-meerhaeschen",
 "language": "German",
 "clips": 59,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 59,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "der-meisterdieb",
 "language": "German",
 "clips": 144,
 "group": "listened",
-"checked": 0,
+"checked": 144,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.13,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "der-trommler",
 "language": "German",
 "clips": 214,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 214,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.245,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "die-kornaehre",
 "language": "German",
 "clips": 12,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 12,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.375,
+"mean": 0.041,
+"done": true
 },
 {
 "id": "der-grabhuegel",
 "language": "German",
 "clips": 76,
 "group": "listened",
-"checked": 0,
+"checked": 76,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.037,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "oll-rinkrank",
 "language": "German",
 "clips": 47,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 47,
+"flagged": 46,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 4.375,
+"mean": 0.466,
+"done": true
 },
 {
 "id": "die-krystallkugel",
 "language": "German",
 "clips": 51,
 "group": "listened",
-"checked": 0,
+"checked": 51,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.096,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "jungfrau-maleen",
 "language": "German",
 "clips": 104,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 104,
+"flagged": 5,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.765,
+"mean": 0.034,
+"done": true
 },
 {
 "id": "der-stiefel-von-bueffelleder",
 "language": "German",
 "clips": 68,
 "group": "listened",
-"checked": 0,
+"checked": 68,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.075,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "der-goldene-schluessel",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.042,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "der-heilige-joseph-im-walde",
 "language": "German",
 "clips": 53,
 "group": "listened",
-"checked": 0,
+"checked": 53,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.049,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "die-zwoelf-apostel",
 "language": "German",
 "clips": 18,
 "group": "listened",
-"checked": 0,
+"checked": 18,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.147,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "die-rose",
 "language": "German",
 "clips": 8,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 8,
+"flagged": 6,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.408,
+"mean": 0.202,
+"done": true
 },
 {
 "id": "armuth-und-demuth-fuehren-zum-himmel",
 "language": "German",
 "clips": 21,
 "group": "listened",
-"checked": 0,
+"checked": 21,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.054,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "gottes-speise",
 "language": "German",
 "clips": 11,
 "group": "listened",
-"checked": 0,
+"checked": 11,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.075,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "die-drei-gruenen-zweige",
 "language": "German",
 "clips": 46,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.051,
+"mean": 0.009,
 "done": false
 },
 {
@@ -8742,36 +8232,36 @@
 "language": "German",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.021,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "die-himmlische-hochzeit",
 "language": "German",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.027,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "die-haselruthe",
 "language": "German",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.014,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "secret-history-01-06",
@@ -9186,12 +8676,12 @@
 "language": "Arabic",
 "clips": 34,
 "group": "listened",
-"checked": 0,
+"checked": 34,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.075,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-frame-02",
@@ -10530,96 +10020,96 @@
 "language": "French",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.132,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "belle-au-bois-dormant",
 "language": "French",
 "clips": 126,
 "group": "listened",
-"checked": 0,
+"checked": 126,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.147,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "barbe-bleue",
 "language": "French",
 "clips": 88,
 "group": "listened",
-"checked": 4,
+"checked": 88,
 "flagged": 0,
 "broken": 0,
-"worst": 0.043,
-"mean": 0.014,
-"done": false
+"worst": 0.114,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "maitre-chat",
 "language": "French",
 "clips": 72,
 "group": "listened",
-"checked": 0,
+"checked": 72,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.121,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "les-fees",
 "language": "French",
 "clips": 45,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 45,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.323,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "cendrillon",
 "language": "French",
 "clips": 110,
 "group": "listened",
-"checked": 0,
+"checked": 110,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.094,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "riquet-a-la-houppe",
 "language": "French",
 "clips": 94,
 "group": "listened",
-"checked": 0,
+"checked": 94,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.132,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "petit-poucet",
 "language": "French",
 "clips": 167,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 167,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.171,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "iliad-001",
@@ -12306,48 +11796,48 @@
 "language": "Arabic",
 "clips": 184,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 184,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.35,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-03",
 "language": "Arabic",
 "clips": 101,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 101,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-04",
 "language": "Arabic",
 "clips": 117,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 117,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.194,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-05",
 "language": "Arabic",
 "clips": 179,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 179,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-06",
@@ -12366,36 +11856,36 @@
 "language": "Arabic",
 "clips": 155,
 "group": "listened",
-"checked": 0,
+"checked": 155,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.114,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-08",
 "language": "Arabic",
 "clips": 108,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 108,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.294,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-09",
 "language": "Arabic",
 "clips": 200,
 "group": "listened",
-"checked": 0,
+"checked": 200,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-10",
@@ -12450,24 +11940,24 @@
 "language": "Arabic",
 "clips": 90,
 "group": "listened",
-"checked": 0,
+"checked": 90,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-15",
 "language": "Arabic",
 "clips": 134,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 134,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-16",
@@ -12486,11 +11976,11 @@
 "language": "Arabic",
 "clips": 104,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 97,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.211,
+"mean": 0.01,
 "done": false
 },
 {
@@ -12498,12 +11988,12 @@
 "language": "Arabic",
 "clips": 176,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 176,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.434,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-19",
@@ -12522,24 +12012,24 @@
 "language": "Arabic",
 "clips": 123,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 123,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-21",
 "language": "Arabic",
 "clips": 166,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 166,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-22",
@@ -12558,12 +12048,12 @@
 "language": "Arabic",
 "clips": 141,
 "group": "listened",
-"checked": 0,
+"checked": 141,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.11,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-24",
@@ -12582,36 +12072,36 @@
 "language": "Arabic",
 "clips": 251,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 251,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-26",
 "language": "Arabic",
 "clips": 103,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 103,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.3,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "nights-27",
 "language": "Arabic",
 "clips": 147,
 "group": "listened",
-"checked": 0,
+"checked": 147,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-28",
@@ -12666,11 +12156,11 @@
 "language": "Arabic",
 "clips": 258,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 230,
+"flagged": 4,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.333,
+"mean": 0.021,
 "done": false
 },
 {
@@ -12678,12 +12168,12 @@
 "language": "Arabic",
 "clips": 207,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 207,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.195,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-34",
@@ -12714,12 +12204,12 @@
 "language": "Arabic",
 "clips": 107,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 107,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "nights-37",
@@ -12738,12 +12228,12 @@
 "language": "Arabic",
 "clips": 140,
 "group": "listened",
-"checked": 0,
+"checked": 140,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.082,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-39",
@@ -12762,12 +12252,12 @@
 "language": "Arabic",
 "clips": 126,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 126,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.222,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-41",
@@ -12786,12 +12276,12 @@
 "language": "Arabic",
 "clips": 108,
 "group": "listened",
-"checked": 0,
+"checked": 108,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.147,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-43",
@@ -12810,11 +12300,11 @@
 "language": "Arabic",
 "clips": 54,
 "group": "listened",
-"checked": 0,
+"checked": 14,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.057,
+"mean": 0.015,
 "done": false
 },
 {
@@ -12846,12 +12336,12 @@
 "language": "Arabic",
 "clips": 94,
 "group": "listened",
-"checked": 0,
+"checked": 94,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.106,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-48",
@@ -12882,48 +12372,48 @@
 "language": "Arabic",
 "clips": 161,
 "group": "listened",
-"checked": 0,
+"checked": 161,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.145,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-51",
 "language": "Arabic",
 "clips": 213,
 "group": "listened",
-"checked": 0,
+"checked": 213,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-52",
 "language": "Arabic",
 "clips": 69,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 69,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.278,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-53",
 "language": "Arabic",
 "clips": 99,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 99,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 1.0,
+"mean": 0.026,
+"done": true
 },
 {
 "id": "nights-54",
@@ -12954,36 +12444,36 @@
 "language": "Arabic",
 "clips": 61,
 "group": "listened",
-"checked": 0,
+"checked": 61,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.067,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-57",
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 38,
+"flagged": 8,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 1.51,
+"mean": 0.243,
+"done": true
 },
 {
 "id": "nights-58",
 "language": "Arabic",
 "clips": 48,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 48,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.188,
+"mean": 0.027,
+"done": true
 },
 {
 "id": "nights-59",
@@ -13002,11 +12492,11 @@
 "language": "Arabic",
 "clips": 62,
 "group": "listened",
-"checked": 0,
+"checked": 58,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.133,
+"mean": 0.019,
 "done": false
 },
 {
@@ -13026,11 +12516,11 @@
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.114,
+"mean": 0.02,
 "done": false
 },
 {
@@ -13134,12 +12624,12 @@
 "language": "Arabic",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.094,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-72",
@@ -13206,24 +12696,24 @@
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-78",
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.06,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-79",
@@ -13266,23 +12756,23 @@
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-83",
 "language": "Arabic",
 "clips": 43,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 39,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.167,
+"mean": 0.018,
 "done": false
 },
 {
@@ -13302,12 +12792,12 @@
 "language": "Arabic",
 "clips": 23,
 "group": "listened",
-"checked": 0,
+"checked": 23,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.033,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-86",
@@ -13458,12 +12948,12 @@
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-99",
@@ -13566,12 +13056,12 @@
 "language": "Arabic",
 "clips": 57,
 "group": "listened",
-"checked": 0,
+"checked": 57,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.098,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-108",
@@ -13614,12 +13104,12 @@
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-112",
@@ -13710,12 +13200,12 @@
 "language": "Arabic",
 "clips": 37,
 "group": "listened",
-"checked": 0,
+"checked": 37,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.047,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-120",
@@ -13926,12 +13416,12 @@
 "language": "Arabic",
 "clips": 175,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 175,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.155,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-138",
@@ -14154,12 +13644,12 @@
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.067,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-157",
@@ -14562,11 +14052,11 @@
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.027,
+"mean": 0.013,
 "done": false
 },
 {
@@ -15002,6 +14492,18 @@
 "group": "no-audio"
 },
 {
+"id": "nights-243",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-244",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -15090,72 +14592,72 @@
 "language": "Hebrew",
 "clips": 18,
 "group": "listened",
-"checked": 4,
-"flagged": 0,
+"checked": 18,
+"flagged": 1,
 "broken": 0,
-"worst": 0.083,
-"mean": 0.058,
-"done": false
+"worst": 0.159,
+"mean": 0.061,
+"done": true
 },
 {
 "id": "avot-ch2",
 "language": "Hebrew",
 "clips": 16,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 16,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.196,
+"mean": 0.05,
+"done": true
 },
 {
 "id": "avot-ch3",
 "language": "Hebrew",
 "clips": 18,
 "group": "listened",
-"checked": 0,
+"checked": 18,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.106,
+"mean": 0.048,
+"done": true
 },
 {
 "id": "avot-ch4",
 "language": "Hebrew",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.118,
+"mean": 0.054,
+"done": true
 },
 {
 "id": "avot-ch5",
 "language": "Hebrew",
 "clips": 22,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 22,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.18,
+"mean": 0.053,
+"done": true
 },
 {
 "id": "avot-ch6",
 "language": "Hebrew",
 "clips": 11,
 "group": "listened",
-"checked": 0,
+"checked": 11,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.086,
+"mean": 0.042,
+"done": true
 },
 {
 "id": "popol-vuh-001",
@@ -15314,6 +14816,12 @@
 "group": "no-audio"
 },
 {
+"id": "popol-vuh-027",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "bardo-thodol-001",
 "language": "Classical Tibetan",
 "clips": 0,
@@ -15402,12 +14910,12 @@
 "language": "Korean",
 "clips": 21,
 "group": "listened",
-"checked": 4,
-"flagged": 0,
+"checked": 21,
+"flagged": 1,
 "broken": 0,
-"worst": 0.143,
-"mean": 0.079,
-"done": false
+"worst": 0.2,
+"mean": 0.056,
+"done": true
 }
 ]
 }

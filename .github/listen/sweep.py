@@ -27,8 +27,10 @@ from listen_check import units as lc_units, error_rate, spoken_text  # noqa: E40
 LISTENED = [
     ("Hebrew", "he"), ("French", "fr"), ("German", "de"), ("Korean", "ko"),
     ("Classical Chinese", "zh"), ("Old East Slavic", "ru"), ("Arabic", "ar"),
-    ("Sanskrit", "sa"), ("Ge'ez (Classical Ethiopic)", "am"),
+    ("Sanskrit", "sa"),
 ]
+# Tried and dropped 2026-11-29: Ge'ez read by the Amharic voice — Whisper's Amharic writes long runs of
+# invented syllables for every clip (trial errors 89%–660%), so it cannot judge the clips at all.
 LANG = dict(LISTENED)
 ORDER = {name: k for k, (name, _) in enumerate(LISTENED)}
 
@@ -148,6 +150,11 @@ def main():
             if time.time() > deadline:
                 break
             said = given.get(str(i))
+            if said and said.lstrip().startswith("{"):   # a request with custom pronunciations: its "text" is what is read
+                try:
+                    said = json.loads(said).get("text") or said
+                except ValueError:
+                    pass
             if not said and i < len(story["sentences"]):
                 said = spoken_text(story["sentences"][i])
             row = {"blob": blobs[sid][i], "voice": voice, "said": said or "", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}

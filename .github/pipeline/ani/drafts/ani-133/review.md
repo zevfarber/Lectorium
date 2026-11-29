@@ -91,3 +91,80 @@ There are no major findings. The changes are 9 minor and 12 style.
   - nm, 'repeat (?)'.
 
   Known senses this part lacks: sn 'smell', smꜣw, nwḥ 'tow-rope', ꜥnḫ 'ear', ḥꜣ (verb), sr 'set in order', ḥpt 'oar', mḥ 'cubit', š (unidentified word), mḥtt (vessel).
+
+## Pass 2
+
+I re-read all 34 units (numbered as in Pass 1) against the packet, the established file, conventions.md, the model and the published parts, and checked every gloss.json entry against the text, the grammar and the packet's Budge spellings. Sign codes and order are untouched. After editing, these checks pass by script:
+- both files load;
+- the sign sequence equals the established file's (1071 glyphs);
+- every `q` indexes its word exactly, and every unsplit word carries the established q;
+- morph `g` covers every glyph once;
+- no det has a tr, and no other role has an empty one;
+- there are no `s`/`t` fields;
+- every `ln` matches its first word's line;
+- the 6 restored glyphs (the N35 of n in U11, the five signs of sḏmt·n·f in U22) match the established file;
+- rubric flags match the established file word by word, except nt in U28 (kept, see Refused).
+
+Every morph lemma is in known-lemmas.json or gloss.json. gloss.json has no key the units do not use, no new key that is already known, and every `__broaden__` key is a known lemma whose value begins with the known entry, copied whole, + " · " (checked by script). Each broadening adds a sense the known entry lacks, so none is dropped. sḏm·w (U26 ir·w) is a known key, so it needs no entry. U24 now uses the known key nṯri (see below), which adds no gloss key.
+
+### Changes — units.json
+- U33 · glyph role/tr, n · minor · In mꜣꜣ·n·tw·f, X1 and Z7 (the tw of the passive) were coded suff "·t" / "w". tw is not a suffix pronoun. The house codes the tw of sḏm·tw·f as phon t + phon w in all 54 published places. · Now X1 phon t, Z7 phon w. The note names "the tw of the passive" and says that i gives the sḏm·n·f as the resulting state ('he is seen').
+- U24 · morph, n · minor · nṯr 'divine', the predicate of an adjectival sentence, had the lemma nṯr. Its glossary entry is only 'god', so the morph gloss would contradict l and i. · The lemma is now the known nṯri ('to be divine … nṯry, divine'). The note says that this is the adjective-verb, with its y not written.
+- U31 · n, morph · minor · Three problems:
+  - im·k irt was called "the negative imperative". With a suffix, imi is the negative verb 'you are not to …', as the known imi entry has it.
+  - irt was called the negatival complement without comment. For iri that form is usually ir, and the t is the infinitive's spelling.
+  - Budge's maat ('show') for the eye + t was not mentioned.
+
+  What was done:
+  - The note is corrected and says all three things.
+  - m 'or (?)' now has an occurrence gloss ("or (?) (here taken as linking two nouns; sense uncertain)"), so that the glossary's 'in, from' does not contradict l.
+- U15 · l, i, n · minor · ip was rendered 'allot', which is Budge's 'apportioned' and not in the lemma ('count, reckon, assess'). l had a passive ("be-allotted"), but the note makes ip an infinitive after r. · l is now "so-that · assessing(?) · food(?) · his" and i is "so that his food (?) may be assessed". The note says "ip 'count, assess', the infinitive after r … its subject is not written, so i gives it as a passive".
+- U20 · n · minor · irty departs from Budge's maa (packet w175), and the note did not say so. · Added "(Budge reads maa here; the two eyes with no sickle or vulture write irty)".
+- U30 · n · minor · The note glossed mꜣꜣ as 'sees' / 'Ra sees him', but l and i have 'will see'. · Now "'will see', the sḏm·f looking to the outcome of the rite like sqdd·f", and "'Ra will see him'".
+- U7 · n · minor · "(Budge takes it as a causative, 'make to devour')" implied that sꜥm is not a causative. It is the causative of ꜥm in form. · Now "the causative of ꜥm in form, though not in sense (Budge renders it as a causative …)".
+- U7 · l · style · "(of)-your-booth(?)" did not follow the word order (ibw·k). · Now "(of)-booth(?) · your".
+- U22 · l · style · "not · repeated(?)" did not match the n + sḏm·f the note names, or i's "nor repeat". · Now "not · repeats(?)".
+- U22 · n · style · In štꜣ, the chick w was listed without saying it is not read. · Added "(not read)".
+- U27 · l · style · Two problems: "washed" for twr is Budge's word for swꜥb, and i has "cleansed"; "and-with" showed an unwritten "and" (cf. pass 1, U17). · Now "purified · cleansed · with · natron · (and)-with · incense".
+- U24 · n, i · style · Three problems:
+  - m-m: the arm was listed without saying it is not read.
+  - "ḥtp is the offering-table with t and p, the raised arms kꜣ with a stroke" ran two words together.
+  - i "what he desires" did not match l "what-he-loves".
+
+  What was done: added "(not read)"; the note now reads "…; kꜣ is the raised arms with a stroke"; i is now "with what he loves".
+- U18 · i · style · A vocative without "O" ("Osiris, scribe Ani, true of voice: may you wake"). The house vocative is "O Osiris Ani" (015-b, 015-c, 074), as in U20 here. · Now "O Osiris, scribe Ani, true of voice, may you wake, …".
+- U8 · n · style · wiꜣ was described as "the boat with the boat classifier". · Now "the chick w, the reed i, the vulture ꜣ and the boat classifier".
+- U29 · n · style · Same fault: "the boat with a stroke". · Now "with the boat classifier and a stroke".
+- U10 · n · style · iwt·k "the chick w (not read)", but the chick is coded comp w, the complement of iw, and it is read. · Now "the chick w as complement of iw".
+- U3 · n · style · sḏfꜣw "a noun from sḏfꜣ" had no form label. · Now "the passive participle of sḏfꜣ …, plural and used as a noun".
+- U26 · n · style · ir·w had no form label. · Now "the passive sḏm·f, with the w the passive sometimes shows" (as in U14).
+- U11, U21 (ḥꜣ, sr), U26 (š), U28 (mḥtt) · morph gloss · style · The occurrence glosses carried Budge's English ('splendours', 'colour', 'a stone plaque') or phrasing pinned to the passage ("naming something the image bears of the sun-disk"). · Rewritten in the same terms as the broadened entries below. Budge's wording stays in the notes, where it is attributed. Where the sense rests on Budge alone (ḥꜣ, sr), the gloss says "taken from Budge".
+- about · style · "it asks that the Osiris Ani share his voyage …" took the statements as wishes, which is Budge's 'May he …'. The units render them as statements. · Now "it says that the Osiris Ani shares his voyage, sees and hears what is right, and keeps the secrets he has seen".
+
+### Changes — gloss.json
+- hꜣy · minor · The entry still gave the interjection 'hey!' that pass 1 removed, and "Budge: ḥai, hai", but the packet has hai both times (w103, w213). · Now "hꜣy — cries of joy, jubilation (noun; Budge: hai)".
+- sḏfꜣ · minor · Two problems: "causative 4-lit." misnames the class (s + the 3-lit. root ḏfꜣ, i.e. causative 3-lit.); "(?)" and "sense doubtful" described this passage, not the verb. · Now "to provide, supply, endow (verb, causative 3-lit.; from the root of ḏfꜣw 'provisions'; Budge: set'efau)". The doubt stays in U3.
+- bqsw · style · "not otherwise known, taken from its pillar classifier" described this writing. · Now "spine, backbone (?) (noun m.; sense doubtful; Budge: beqsu)".
+- ibw · minor · "as of purification (?) … sense doubtful" doubted a known word (the booth, or tent of purification). The doubt belongs to this line. · Now "booth, tent, shelter; the tent of purification of the embalmers (noun m.; Budge: àbu)". U7 keeps its (?).
+- swꜥb, siqr · style · "stative swꜥb·ṯi" and "infinitive siqr" were pinned to the line. siqr had no verb class. · Removed. siqr is now "causative 3-lit. of iqr 'be excellent'". Budge's spellings seāb / seàqer are added from the packet.
+- wpw-ḥr · style · "wpw 'apart'" is an invented gloss. · Now "from wpi 'part, separate' + ḥr 'face'".
+- __broaden__ nwḥ · style · "the rope of the sun's bark" was pinned. · Now "· also rope, cord, tow-rope (noun m.; plural nwḥw)".
+- __broaden__ ḥꜣ · minor · Two problems: "sense guessed from the context" was pinned; 'turn back, come back' is in fact Budge's 'cometh back'. · Now "· also a verb written with the head as classifier, perhaps 'turn back, come back' (?) (verb; sense uncertain, taken from Budge: ḥa)".
+- __broaden__ sr · minor · Two problems: 'arrange' is Budge's 'arranging'; "the first sign uncertain" described this writing. · Now "· a third word, of uncertain reading, perhaps 'set in order' (?) (verb; sense taken from Budge: seru)".
+- __broaden__ š · minor · The entry carried Budge's 'colour'. · Now "· also an unidentified word written with the pool sign (?) (reading and sense unknown; Budge: śe)".
+- __broaden__ smꜣw · minor · "something borne by an image of the sun-disk" was pinned. · Now "· also a second word, sense unknown (?) (noun; written with the sign smꜣ; Budge: samau)".
+- __broaden__ mḥtt · minor · "a vessel or plaque on which an image is drawn" was pinned, and 'plaque' is Budge's. · Now "· a second word of the same spelling: a vessel (?) (noun f.; written with a jar as classifier; sense unknown; Budge: meḥtet)".
+
+### Refused
+- U28 nt without the rubric flag: kept as pass 1 left it.
+  - The established file's own note on w275 says "Rubric true for the sickle onward only", and the section note says the overline breaks "over the N35 + X1 marked '(sic)'". The established flag is word-level, and it cannot express a break inside Budge's word.
+  - The build does not compare rubric flags. hooks.py `assemble` copies `rubric` from the units, and `validate` / `words_checks` check signs, q, morph, roles and tr only.
+  - U28's note already says that nt stands in a break of the overline and is not marked red.
+- U26 ir·w with the known key sḏm·w: kept. The key is known (the house verb-form entry), so it needs no gloss entry.
+- tp-ꜥ 'formerly' in the gloss: kept. The temporal use is part of the compound, and it does not contradict U4.
+- ·sn O34 suff "·z", and O34 tr z in general: house coding (52 of 61 ·sn). Kept.
+- U2 psḏt W24 det, U3 ḫr U15 det, U32 sꜣw·sn U15 det: unexplained signs coded det, as in pass 1's refusals and the house. Kept.
+- U4 rr·f V10 tr r: the established code is approximate. The note says so, and the known rr entry covers the verb. Kept.
+- U30 sqdd·f 'he will sail' as a geminated sḏm·f: as in 015-d (house). Kept.
+- U13 "The papyrus writes hꜣy with walking legs …; read hꜣy": a wrong classifier, which the convention corrects in the reading. Pass 1's test of hꜣi stands. Kept.
+- All other pass-1 decisions and refusals were re-examined and stand. Budge-isms: none in l, i, about or part. I re-checked by script triumph/saith/homage/thee/thou/thy/behold/netherworld/divine boat/hail/cometh/tarry/motionless/apportion/allot/jaw-bone/splendour/urertu/prince/distinguished.

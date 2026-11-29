@@ -2524,3 +2524,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No misprints corrected. Kept as printed and noted as doubtful: P947L20 فى المغنى (read al-maghnā "singing"; al-ghināʾ or al-mughannā possible); verse P948L01 اَفْنَى as pointed (the sense wants ufnī "I destroy"). Also noted: يا سيداي, فمصيركما تجتمعان (no an), بحيوتي (ḥayawātī with dagger alif), كلواحد solid, إسمك, maḍā ʿalayhimā sinīna.
 - Names Niʿma, Nuʿm, Saʿd and Tawfīq are pointed as diptotes (Nuʿm and Saʿd could also be triptote). Decided meanwhile.
 - Nights 238–241 are complete and unpublished; the next firing publishes Night 238 (Night 239 has a lost ending, 240 a lost opening — gaps as for 230/231). Nothing waits on the owner.
+
+## Night 238 (P948L17–P950L17, published 2026-11-29, unattended)
+- Library label: `Night 238 · Niʿma and Nuʿm, continued`. Title/titleEn as Night 237.
+- No misprints corrected. Kept as printed and noted as doubtful: P949L06 لاجامع ولامسجد مثل دار نعمة (read as lā of generic negation, "no mosque at all is like Niʿma's house"; the other reading noted); P950L02 ولاتخلّي (taken as 2fs prohibition; 3fs statement noted); P949L01–02 والمحال read al-miḥāl "guile"; P949L13 بهتت read passive buhitat. P949L19 نُعما is fully declined here (diptote elsewhere), noted.
+- Middle Arabic noted, not changed: كُلْ to a woman; توصوا plural for dual; انه لايمنعني; وتصلّي without -na; sawfa answer without fa-. The Qurʾān words on P949L22 (25:70) copied with the print's pointing.
+- Nights 239–241 are complete and unpublished; the next firing publishes Night 239 (its ending is on the missing pp. 952–953: publish with the gap as for Night 230). Nothing waits on the owner.

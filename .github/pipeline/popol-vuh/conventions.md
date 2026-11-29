@@ -182,6 +182,23 @@ Ximénez's paragraphs and headings.
 | Iꜭoꜫih (025) | Ik'oq'ih | Ik'oq'ih, the great star | morning star as a name |
 | relebal ꜫih (025) | its-going-out-place sun | where the sun comes out, the east | — |
 | zelavachin / zelevachin (012, 025) | waiting-watching (?) | waiting and watching (?) | peering |
+| Tulan Zuiva, Vvcub Pec, Vvcub Zivan (026) | Tulan Zuiva, Seven Cave, Seven Ravine | Tulan Zuiva, Vucub Pec, Vucub Zivan (note: 'Seven Caves, Seven Ravines'; mt Tulan Suiwa, Wuqub' Pek, Wuqub' Siwan) | Seven Caves in `i`; Tollan |
+| Tohil, Auilix, Hacauiꜩ, Nicahtacah (026) | names kept | Tohil, Auilix, Hacauitz, Nicahtacah (mt Tojil, Awilix, Jakawitz, Nikajtakaj; Acauiꜩ → Hacauitz in `i`) | Avilix, Hacavitz, glossing the names |
+| camol re cabauil; xucamo (026) | receivers of god; he-received-it | to receive gods; received (mt k'amol, xuk'amo) | — |
+| ꜫaꜫ (026) | fire | fire (mt q'aq') | — |
+| zacboch (026) | hail | hail (mt saqb'och) | — |
+| teu (026) | cold | the cold (as Teuh Ha) | frost |
+| ꜭhabal (025, 026) | speech | speech | language, tongue |
+| ca ꜩucuh, ca coon; iꜩucun (026) | our-provider, our-sustainer(?); your-provider | our provider, our sustainer (?); the one you provide for (?) (mt tzuquj, koon, itzuqun; 025's ꜩucun, qui coon) | nourisher |
+| vꜫexvach, natabal (026) | its-substitute-face(?), remembrance | the stand-in (?), the remembrance | representative, shadow |
+| vzamahel Xibalba; ri Xibalba (026) | its-messenger Xibalba; the Xibalba | the messenger of Xibalba; the one from Xibalba | demon (Ximénez's Latin gloss, note only) |
+| vxic zoꜩ (026) | its-wing(?) bat | the wings (?) of a bat | — |
+| Yaqui vinac (026) | Yaqui people | the Yaqui people (mt Yaki winaq) | Nahuas, Toltecs (Brasseur, note only) |
+| oxib chi Quiche; roxichal Queche (026) | three (chi) K'iche'; its-three-together K'iche' | the three K'iche' | — |
+| ahquixb / ahquix / ahcab / ahcah (026) | as written | the Ahquix and the Ahcahb (as 025) | sacrificers in `i` |
+| Acaroc (020, 025, 026) | Alas | Alas! (025's prayer opening "Ah" excepted) | — |
+| xe che, xe caam (016, 026) | under tree, under vine | beneath the trees, beneath the vines | — |
+| ꜩuum, vꜩumal (026) | skin, its-skin | skins (mt tz'u'm, utz'umal; the double u is the glottal stop) | hides |
 
 ## Notes (`n`)
 

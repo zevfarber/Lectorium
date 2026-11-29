@@ -154,6 +154,20 @@ Ximénez's paragraphs and headings.
 | pom (023) | copal | copal | incense |
 | vchumilal cah (023) | its-stars sky | the stars of the sky | — |
 | cachbil (023) | their-companions | their companions | — |
+| ꜫana hal, zaqui hal (024) | yellow ear, white ear | the yellow ears and the white ears (of maize) | — |
+| Paxil, Cayala (024) | names kept | Paxil, Cayala (mt Paxil, Kayala) | — |
+| yac, vtiu, quel, hoh (024) | fox(?), coyote, parakeet(?), crow | the fox (?), the coyote, the parakeet (?), the crow | — |
+| Balam Quiꜩe, Balam Acab, Mahucutah, Iqui Balam (024) | names kept | Balam Quitze, Balam Acab, Mahucutah, Iqui Balam (mt B'alam Kitze, B'alam Aq'ab', Majukutaj, Iki B'alam) | — |
+| Cucumaꜩ (plain c, 024) | Quetzal-Serpent | Q'ucumatz (mt Q'ukumatz; the note says so) | — |
+| ca nabe chuch, cahau (024) | our-first mother, father | our first mothers and fathers | — |
+| xa puz, xa naual (024) | only sacred-power, only wonder-power | only by sacred power, only by spirit power (as 001; not 022's 'sacrifice') | — |
+| xe naohinic, xe bizon (001, 024) | they-pondered, they-worried | they pondered, they worried | deliberated |
+| camo; camouanic, camouah (024) | thanks; giving-thanks, they-thanked | thanks; gave thanks | — |
+| loꜫolah (024) | precious | precious | — |
+| tinamit (024) | citadel | the citadel | town |
+| echa (024) | food | food | — |
+| vpam cah, vpam vleu (024) | its-inside sky, its-inside earth | the womb of the sky, the womb of the earth | — |
+| vxecah / xecah (024) | the-world / foot-of-sky | the world beneath the sky | — |
 
 ## Notes (`n`)
 

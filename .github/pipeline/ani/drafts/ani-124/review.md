@@ -59,3 +59,40 @@ There are 3 major, 6 minor and 7 style changes.
   - dhn, used as the noun 'brow' (U28). The known entry is only the verb.
 - nn (U16) and ẖrt (U25) are now used. Both are already known.
 - The new lemmas are unchanged by this pass: dšr, iḥy, iḫ, iḫmw, mrwt, mꜣmꜣ, r-mꜣꜥ, skꜣ, smꜣmw, tmꜣmw, ḫnt, ꜥrꜥt.
+
+## Pass 2
+
+I read gloss.json in full against the text, the grammar and known-lemmas.json, and gave units.json a fresh second pass. That pass covered l, i, notes and roles, and every change made in pass 1.
+
+The edits are by script. `scripts/p2edit.py` makes one-shot replacements in spec124.py, followed by build124. `scripts/p2gloss.py` rewrites the gloss entries and checks two things: that every `__broaden__` value begins with the known entry copied exactly, and that the set of gloss keys equals the set of new lemmas. check124.py reports `problems 0`. Every lemma in units.json that is not in known-lemmas has exactly one gloss entry, and no gloss key or broaden key is unused.
+
+`r3 build ani ani-124` reports BUILT, 36 units, and `r3 validate ani ani-124` reports PASS. The only WARNs are 29 × "n names a modern translator", raised on units 2–34 by the name "Budge". They are not real: Budge is the 1895 edition the text is read from, and the notes cite his transliteration and English as a check, as every published part does. No wording of his is borrowed (checked in pass 1 and again here).
+
+There are 0 major, 9 minor and 4 style changes.
+
+### Changes — units.json
+- U20 · n · minor · ꜥḫm was explained as "the image of a god, often a sacred falcon", with no falcon printed. · The note now says that other copies write the word with a falcon on a standard and that none is printed here.
+- U13 · n · minor · "rmn … with the branch it is used of the limbs of a tree" stated as known a sense that comes only from Budge's 'branches'. · The note now says that the tree sense is taken here from Budge and is not otherwise met in these parts.
+- U26 · n · style · Ihy was identified outright, although the name is spelled with an unusual w. · The note now says "most likely Ihy … here in an unusual spelling with w".
+- U21 · i · style · i ended without punctuation, although the sentence runs on into U22. · A comma was added.
+- I re-checked the pass 1 changes and they stand: ꜥḏt (U12), nn (U16), the r + infinitive reading (U21), ḥtpw (U8), sꜣḫ·i (U14), ẖrt (U25), rmṯ (U31) and "(iw)"/"the-Osiris".
+
+### Changes — gloss.json
+- ḫnt · minor · "(noun f.; …)": the gender is not shown by anything but the t. · Rewritten: "a dwelling or building (?) (noun; written with the nose sign ḫnt, t and the house plan; reading and sense doubtful; Budge: χent, 'dwelling-place')".
+- iḫmw · minor · "as in iḫmw-sk, the name of a class of stars" was pinned to that one name. · Now "the first part of star names such as iḫmw-sk", and the entry keeps "sense doubtful".
+- mrwt · minor · The entry was pinned to this line: "mrwt·f 'the love of him'". · Now general: "love (noun f.; from mri 'to love'; with a suffix, the love felt for someone or by someone; Budge: mertu)".
+- r-mꜣꜥ · minor · Its etymology "r 'at' + mꜣꜥ 'side'" was invented (no noun mꜣꜥ 'side' is known in the parts). · Now "beside, next to (?) (compound preposition with r; doubtful; Budge: erma)".
+- __broaden__ nw · minor · This entry was stale: after pass 1 the lemma is nn. The known nn entry gives the demonstrative only "before its noun". · Dropped. nn is broadened instead with "the demonstrative also written nw, and standing alone as a noun: nw n X 'those of X'".
+- __broaden__ ḫrt · minor · This entry was stale: the lemma is now ẖrt, which is known and covers "what belongs to someone". · Dropped. No broadening is needed.
+- __broaden__ ꜥḫm · minor · "often a sacred falcon … plural ꜥḫmyw" took this line's spelling for the lemma's. · Now "a second word of the same spelling: image of a god, divine image (noun m.; plural ꜥḫmw; often written with a falcon on a standard; Budge: āχem)".
+- __broaden__ dhn, rmn, ḥr · minor · The added senses were pinned to this line ("dhn·f 'his brow'", "rmnw 'branches', 'arms'", "ḥr itn 'by the Disk'"). The "arms" in rmn repeated what the known entry already has. · They now read:
+  - dhn: "also brow, forehead (noun; usually dhnt)";
+  - rmn: "also, with a branch as classifier, the boughs of a tree (?) (plural rmnw; Budge: ermennu, 'branches')";
+  - ḥr: "also 'by, through' (of the way by which one goes in or out)".
+- skꜣ, dšr, smꜣmw, iḫ, ꜥrꜥt, tmꜣmw, mꜣmꜣ · style · Budge's spellings were missing, and some entries had small grammar labels added ("verb 3-lit."). · Budge's forms were added (seka, ṭeśer, semamu, àχ, ārāut, temamu, mama) and the entries were tidied. The senses are unchanged. ꜥrꜥt now names the brow of a god or king and the crown. iḫ says "usually before a sḏm·f".
+
+### Refused
+- iḥy "son of Hathor" · I kept it. The entry describes the god in general, and the doubt about whether this spelling names him sits in the U26 note.
+- mꜣmꜣ "dom palm" · I kept it with (?). This is the word's usual sense, and the note says that the comparison with Min is doubtful.
+- U18 · ḫr written with T28 and given the glyph tr ẖr · I kept it. This matches the house (Spell 18), and since pass 1 the note says that the sign stands for ḫ.
+- The 29 build/validate WARNs on "Budge" · Not real (see above). Nothing was changed.

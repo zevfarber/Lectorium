@@ -27,8 +27,8 @@
 | popol-vuh-022 | The dancers before the lords; the death of Huncame and Vucub Came | fols. 30r–31v | published |
 | popol-vuh-023 | The twins' sentence on Xibalba; their fathers honoured; sun and moon | fols. 31v–32v | published |
 | popol-vuh-024 | The maize of Paxil; the first four men are made | fols. 32v–34r | published |
-| popol-vuh-025 |  | LoC images 0077–0079 | todo |
-| popol-vuh-026 |  | LoC images 0084–0086 | todo |
+| popol-vuh-025 | The first men's sight is dimmed; their wives; the tribes in the east pray for the dawn | fols. 34r–35r | established |
+| popol-vuh-026 |  | LoC images 0079–0082 | todo |
 | popol-vuh-027 |  | LoC images 0087–0089 | todo |
 | popol-vuh-028 |  | LoC images 0090–0092 | todo |
 | popol-vuh-029 |  | LoC images 0093–0095 | todo |

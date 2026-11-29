@@ -2544,3 +2544,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprint corrected (emend.json): P954L06 ونأمرة → ونأمره (ة for ه on the pronoun suffix, as in Nights 231–236).
 - Read as printed and noted: وبيني وبينك الحجّاج taken as "al-Ḥajjāj will judge between us" (likeliest, not certain); لابدان set solid (lā budda an); فتّش على "search for"; شهر زاد in two words.
 - Night 241 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.
+
+## Night 241 (P954L12–P957L04, published 2026-11-29, unattended)
+- Library label: `Night 241 · Niʿma and Nuʿm, continued`. Title/titleEn as Night 240.
+- Misprints corrected (emend.json): P955L20 اخلب → اخذ (damaged type, "set about"); P955L22 والل → والد; P956L03 وفرفها → وفرشها; P956L20 ذكان → دكان; P955L02 عليها → عليه (the physicians come in to Niʿma; ماله follows). The last was first kept as doubtful by the drafter; the reviewer judged it clear (an extra alif, nothing feminine in view). Decided meanwhile: corrected. To revert, drop the P955L02 entry and re-draft unit 9.
+- Kept as printed and noted as doubtful: P956L03 وملأً (printed hamza and tanwīn make a noun; the sense wants the verb malaʾa, translated "and filled it"); ملوطة pointed mallūṭa (vowels a guess); feminine pronoun for دكان (Lane: either gender). Middle Arabic noted: دينارا after عشرة آلاف, اريد ان ولدك يسافر, لانها كان يعرفها, فاستوي, اشارت لـ.
+- Night 242 is not yet complete; the next firing transcribes PDF 980–987. Nothing waits on the owner.

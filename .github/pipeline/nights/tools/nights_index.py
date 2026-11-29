@@ -208,7 +208,10 @@ PRINTED_AS = {70: 69}   # night -> wrong ordinal the print carries (accepted, 20
 # (2026-11-28) Likewise Night 231: vol. 2 pp. 20-21 (PDF 952-953) are missing from the scan,
 # and they held the end of Night 230 and the formula and opening of Night 231. Night 230 ends
 # at the foot of p. 19 (P929L22) with its ending lost; Night 231 begins at the head of p. 22 (P932L01).
-LOST_OPENINGS = {"P914L01": 220, "P932L01": 231}
+# (2026-11-29) Likewise Night 240: vol. 2 pp. 42-43 (PDF 974-975) are missing from the scan, and
+# they held the end of Night 239 and the formula and opening of Night 240. Night 239 ends at the
+# foot of p. 41 (P951L23) with its ending lost; Night 240 begins at the head of p. 44 (P954L01).
+LOST_OPENINGS = {"P914L01": 220, "P932L01": 231, "P954L01": 240}
 # Archived lines that belong to no night: a night ends before them (2026-11-27). The vol. 1
 # colophon: the "rest of the tale is in the second quarter" heading and the editor's afterword.
 NOT_STORY = {"P909L06": "end of vol. 1: continuation heading and editor's colophon, P909L06-P910L21"}

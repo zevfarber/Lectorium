@@ -168,6 +168,20 @@ Ximénez's paragraphs and headings.
 | echa (024) | food | food | — |
 | vpam cah, vpam vleu (024) | its-inside sky, its-inside earth | the womb of the sky, the womb of the earth | — |
 | vxecah / xecah (024) | the-world / foot-of-sky | the world beneath the sky | — |
+| culel, quixoquil (025) | their-spouses (?), their-wives | their spouses, their wives (culel 'spouse' is inferred; mt kulel) | — |
+| amac; chuti amac, nima amac (025) | nation; small nations, great nations | the nations; the small nations and the great nations (mt amaq') | tribes |
+| vca amac (025) | its-branch(?) nation | the branches (?) of the nations | — |
+| nim ha (025) | great houses | the great houses | — |
+| chinamit, chob chinamit (025) | clan, division clan | the clans, the divisions of the clans | — |
+| Ahquix, Ahcahb (025) | names kept | Ahquix, Ahcahb (Brasseur's 'sacrificers' in the note only) | — |
+| the four wives' names (025) | names kept | not translated | — |
+| ꜫeca vinac, zaqui vinac (025) | black people, white people | black people and white people | — |
+| ahloꜫ, ahnim, ahxob (025) | lovers, obeyers, reverers | loving, obedient and reverent | — |
+| chi be ꜫih, chi be zac (025) | (chi) goes sun, (chi) goes light | as long as the sun goes, as long as the light goes | — |
+| Chipi Nanavac, Raxa Nanavac (025) | Youngest Nanavac, Green Nanavac | Youngest Nanavac, Green Nanavac | — |
+| Iꜭoꜫih (025) | Ik'oq'ih | Ik'oq'ih, the great star | morning star as a name |
+| relebal ꜫih (025) | its-going-out-place sun | where the sun comes out, the east | — |
+| zelavachin / zelevachin (012, 025) | waiting-watching (?) | waiting and watching (?) | peering |
 
 ## Notes (`n`)
 

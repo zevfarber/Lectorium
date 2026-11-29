@@ -29,8 +29,8 @@
 | popol-vuh-024 | The maize of Paxil; the first four men are made | fols. 32v–34r | published |
 | popol-vuh-025 | The first men's sight is dimmed; their wives; the tribes in the east pray for the dawn | fols. 34r–35r | published |
 | popol-vuh-026 | The first men wait for the dawn; the gods received at Tulan; the gift of fire | fols. 35r–36v | published |
-| popol-vuh-027 |  | LoC images 0082–0085 | todo |
-| popol-vuh-028 |  | LoC images 0090–0092 | todo |
+| popol-vuh-027 | The peoples beg for fire; Tohil's price; the departure from Tulan | fols. 36v–38r | established |
+| popol-vuh-028 |  | LoC images 0085–0089 | todo |
 | popol-vuh-029 |  | LoC images 0093–0095 | todo |
 | popol-vuh-030 |  | LoC images 0096–0098 | todo |
 | popol-vuh-031 |  | LoC images 0099–0101 | todo |

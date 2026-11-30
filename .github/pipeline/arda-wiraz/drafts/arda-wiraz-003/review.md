@@ -78,3 +78,36 @@ murdagān ← mwltkʾn; mēnōgān ← mynwdʾn; āwurd ← ʾwlt'; dīd ← HZY
 ### Left open
 HLMW (letters of khelmû); LBME and the sense of drust dil tō; plhyht (frahixt) not checked shape by shape;
 ʾmšwspndʾn (the extra letter taken from Haug's ô); ʾmwrdt against Haug's Amerôdaḍ; Dāitīg vs Dāidīg.
+
+## Pass 2
+
+Fresh pass over units.json (all pass-1 checks again, pass-1 changes re-read) and every entry of gloss.json
+(61 new + 2 broadened). Every lowercased form of `t` is in glossary-base.json or gloss.json; no gloss key is
+extra or already in the base (čagād, drōd, hu-puxt keyed as corrected in pass 1). No entry states a
+transliteration or is pinned to a line; broadened entries keep the base entry whole before " · ". t/w counts
+equal in all 15 units; sents 3.1–3.24 once.
+
+### Changes (unit/entry · field · severity · what was wrong · what was done)
+
+- gloss xāst · lemma · minor · present stem missing; the entry must not be confused with xwāstan, xwāh- 'to seek' already in the base · "xāstan, xēz- — to rise, get up …; not xwāstan 'to seek'".
+- gloss āxēzīd · lemma · minor · present stem missing · "āxēzīdan, āxēz- — to rise, arise (past: 'arose')".
+- gloss angārd · lemma · minor · present stem missing · "angārdan, angār- — to reckon, recite (past: 'recited')".
+- gloss xwamn · meaning · minor · carried (?) and "the letters are not sure": the units carry no (?) for xwamn (the sense is sure, pass 1), and entries never speak of the spelling · "xwamn — sleep, dream".
+- gloss spitāmān · grammar · minor · called "(plural)"; the -ān here is 'of, belonging to', as in wištāspān · "(Spitām + -ān 'of, belonging to')".
+- 3.6 · i · style · pass 1's "come back whole" added "back", which is not in the text · "You have come whole".
+- gloss gōw · grammar · style · command not marked as singular (cf. āwarēd, plural) · "command to one person".
+- gloss hē · grammar · style · person not named · "'you are', 2 sg.".
+- gloss __broaden__ āwarēd · usage · style · new reading worded unlike the base's dahēd · "imperative, 'bring!' (to several people)".
+- gloss __broaden__ nibišt · lemma · style · present stem missing, as given in the base's nibištag · "nibištan, nibēs- 'to write'".
+
+Counts: major 0 · minor 5 · style 5.
+
+### Checked and kept
+- dīdan, wēn-; griftan, gīr-; dādan, dah-; rāyēnīdan, rāyēn-; framūdan, framāy-; būdan, baw- (bawād 'wish form'); guftan, gōw-: stems right.
+- dādan, framūdan as "(infinitive)": matches the note on 3.15–3.17.
+- dil (?) and xwardīg (?): (?) as in the units.
+- pursišn (purs- + -išn), stāyišn (stāy- + -išn): -išn on the present stem, right.
+- u-t, tō-iz, čē-t, aziš: attached pronoun / particle named right.
+- amahraspandān under Amahraspand, with plural named: kept. ohrmazd, hordād, amurdād, srōš-ahlaw, činwad, dāitīg: names, kept as drafted.
+- frahixt, frazānag, dānāg, dibīr, gōwizār, rōšn: meanings match `l`/`i`.
+- Units: no further residue of Haug's English found in `l`/`i`; labels in notes re-checked (bawād wish form, āwarēd plural command, -yh 2 sg., čiyōn-išān doer). 3.15–3.17 `i` "their" for -š 'him': generic plural in English, kept.

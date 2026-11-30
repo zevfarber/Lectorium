@@ -88,7 +88,13 @@ The usual transliteration, one group per word of `t`:
   | rôêshman | LOYŠE | sar | | khalelûn- | HLLWN- | šustan, šōy- |
   | dakyâ | DKYA | pāk | | khelmûn- | HLMWN- | xuftan, xufs- |
   | shedkûn- | ŠBKWN- | hištan, hil- | | sheḍûn- | ŠDLWN- | frēstādan, frēst- |
-  | mâlman | MLE (?) | purr | |  |  |  |
+  | mâlman | MLE (?) | purr | | khadîtûn- | HZYTWN- | dīdan, wēn- |
+  | lakhvâr | LAWHL | abāz | | lak | LK | tō |
+  | lakîch | LKc | tō-iz | | hômanyîh | HWEyh | hē |
+  | afat | APt | u-t | | gadman | GDE | xwarrah |
+  | lipamman | LBME (?) | dil | | vakhdûn- | OHDWN- | griftan, gīr- |
+  | maman (whatever) | MNM | čē | | mamanat | MNMt | čē-t |
+  | khelmû | HLMW (?) | xwamn | |  |  |  |
 
   A verb's word-sign takes Persian endings in small letters: -t / -st past (YHWWNt būd, YTYBWNst nišast),
   -d 3 pl. (YMRRWNd gōwēnd), -yt 3 sg. and 2 pl. (OZLWNyt šawēd), -m 1 sg., -ym 1 pl., -ʾt (YKOYMWNʾt ēstād).
@@ -117,7 +123,7 @@ Two layers as everywhere. Verb-final order kept in `l`; attached pronouns shown 
 rāy, kū, -īh, -išn, -īhā, -tar. Notes point out word-signs a reader of Hebrew or Aramaic will recognise,
 once each across the work (already done: ŠM, PWN, MYA, ZHBA, TWRA, KLYTA, BBA, ANŠWTA, MNDOM, MRYA, AYŠ, ŠDYA,
 GBRA, MNW, NPŠE, LKWM, ŠPYL, LGLE, YDE, AL, L; chapter 2: AHTE, AH, OBYDWN-, YNSBWN-, YWM, YDBHWN-, LOYŠE,
-HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-).
+HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-; chapter 3: HZYTWN-, LAWHL, LK, GDE, LBME, OHDWN-).
 
 House renderings: ahlaw "righteous"; druwand "wicked"; Gannāg Mēnōg "the Foul Spirit" (`i`: "the Evil
 Spirit"); gizistag "accursed"; dēn "religion"; yazdān "the gods"; mēnōg "spirit, spirit world"; dušox "hell";

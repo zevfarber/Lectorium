@@ -11,3 +11,13 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - drāyīd is written dlʾyyt, taken from Haug's letters and not checked letter by letter in the type. stahm is written sthmb' and taxt-gāh tʾht-gʾs, both from Haug's letters.
 - kālā (§2.5) and bōy-wizārag (§2.32) are kept in Haug's reading, marked (?). pad ān ī xūb (§2.24) is marked (?).
 - âs is read may "wine" (mdy) by the standard dictionary's system, and the note says so. Worth checking with someone who reads Pahlavi.
+
+## 2026-11-30 · readings left open in chapter 3
+- khelmû "sleep" (§3.3) is read xwamn and written HLMW (?). Haug's footnote says the manuscripts disagree, and he printed the group the Destur proposed. The sense is sure but the letters are not.
+- lipamman (§3.13) is read dil and written LBME (?), because H18 has dil here. What "drust dil tō" means is unclear; l and i carry (?).
+- frasâkht (§3.23) is read frahixt (plhyht) "educated". This is today's reading of the same letters, not checked letter by letter in the type.
+- ameshôspendân (§3.21) is written ʾmšwspndʾn from Haug's ô, against ʾmhrspndʾn in §3.8. t is amahraspandān in both.
+- Amurdād is written ʾmwrdt, the dictionary spelling. Letter for letter, Haug's Amerôdaḍ would give ʾmlwdt.
+- Čakād was voiced to Čagād, but Dāitīg was left unvoiced as a name from Avestan. Undecided whether it should be Dāidīg.
+- Several dictionary spellings come from the system, not from a letter-by-letter check of the type: ckʾt, dʾytyk, cynwt, pwhl, ʾwhrmzd, hwrwdt, ʾhycyt, lʾdynyt, pytʾmbl, dpywl, plcʾnk, gw-wcʾl.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

@@ -82,7 +82,7 @@ Counts: major 1 · minor 26 · style 9.
 | rôêshman | LOYŠE | sar |
 | khalelûn- | HLLWN- | šustan, šōy- |
 | dakyâ | DKYA | pāk |
-| khelmûn- | HLMWN- | xuftan, xusp- |
+| khelmûn- | HLMWN- | xuftan, xufs- |
 | shedkûn- | ŠBKWN- | hištan, hil- |
 | sheḍûn- | ŠDLWN- | frēstādan, frēst- |
 | mâlman | MLE (best reading) | purr |
@@ -99,3 +99,44 @@ None repeats a sign already in conventions.md.
 
 ast ← AYT'; guft ← gwpt'; māzdēsnān ← mʾzdysnʾn'; nihād ← HNHTWNʾt; hunsandīh ← hwnsndyh; abespārēm ← ʾpspʾlym;
 abē-čim ← ʾpy-cym; may ← mdy; ōwōn ← ʾwgwn; nēkīh ← nywkyh.
+
+## Pass 2
+
+Fresh pass over units.json (all pass-1 checks again, pass-1 changes re-read) and every entry of gloss.json
+(107 new + 1 broadened). Gloss keys match the new forms of `t` exactly (none missing, none extra, none already in
+glossary-base.json; ǰām keyed as corrected in pass 1). No entry states a transliteration or is pinned to a line;
+(?) carried for kālā and bōy-wizārag as in the units. t/w counts equal in all 22 units; sents 2.1–2.36 once.
+
+### Changes (unit/entry · field · severity · what was wrong · what was done)
+
+- 2.34–2.36 (2.36) · l · minor · "in any manner" is Haug's phrase ("in any manner"), and not literal · "in any kind" (as the note glosses it).
+- 2.24 · n · style · pass 1 left a stray "(?)" after "not clear" in the note · removed; doubt stays marked in `l` and `i`.
+- review.md pass-1 word-sign table · style · khelmûn- HLMWN- given as "xuftan, xusp-"; the dictionary's present stem is xufs- · "xuftan, xufs-". No unit or note states the stem; gloss uses xufs-.
+- gloss mānēd · lemma · minor · lemma given as the bare stem "mān-", not infinitive + stem as the entry format requires · "māndan, mān-".
+- gloss drāyīd, ōftēnēnd, frēstēd, abespārēm, framūd, paymōxt, bōyēnīd, ayādēnīd, xuft, srūd, wistard, šust, hišt · lemma · minor · present stem missing · added: drāy-, ōftēn-, frēst-, abespār-, framāy-, paymōz-, bōyēn-, ayādēn-, xufs-, sray-, wistar-, šōy-, hil-.
+- gloss farroxīh · meaning · minor · "fame" belongs to nām in the phrase, not to farroxīh · removed.
+- gloss zīwišn, dārišn, xwarišn · grammar · minor · -išn said to be added to the infinitive ("from zīstan + -išn"); it goes on the present stem · "zīw-, the present stem of zīwistan … + -išn", likewise dār-, xwar-.
+- gloss wāž · meaning · minor · given only as "the grace"; the word is 'word' and the low-voiced prayer at meals · "word; the prayer said under the breath before and after eating, grace".
+- gloss zamān · meaning · style · "before his time" is Haug's phrase (removed from `i` in pass 1) · "'before the time', of an early death".
+- gloss kunēd · usage · style · the form occurs only in ma kunēd · "; ma kunēd 'do not do'" added.
+- gloss kun · grammar · style · imperative not marked as singular (cf. dahēd, plural) · "'do!', to one person".
+- gloss pērāmōn · meaning · style · given only as a noun; it is chiefly 'around, about' · "around, about; surroundings (pad pērāmōn ī 'around')".
+- gloss hēč · usage · style · used here with nē · "(with nē: 'none, in no way')".
+- gloss rōz-šabān · grammar · style · plural not named · "; plural".
+- gloss gāhān · meaning · style · "plural of gāh 'hymn'" too general · "plural of gāh 'a Gāthā'".
+
+Counts: major 0 · minor 6 (the stems line covers 13 entries) · style 9.
+
+### Checked and kept
+- wištāspān: name as lemma with -ān 'of, belonging to', matching the note on 2.29. Kept.
+- gāhān: matches the note on 2.33 after the change above.
+- mānēd: present 3 sg., 'it remains' is right for 2.19 (subject ēn nām farroxīh); only the lemma was fixed.
+- mad under āmadan: kept; 'came' fits, and the units' note says "a past of 'come' beside āmad".
+- yašt as both past of yaštan and noun 'worship': both uses occur (2.3 noun; 2.28, 2.33, 2.35 past). Kept.
+- dahēd broadening (imperative plural, 2.22 be dahēd): right. Kept.
+- frāz 'next to, after': matches `i` in 2.13 (the units treat it as the sense, not as doubtful). Kept.
+- 2.27 `l` "the-souls remembered" for causative ayādēnīd: the note explains the causative; refused as a change.
+
+### Left unsure
+MLE (purr) letters; kālā; bōy-wizārag; pad ān ī xūb; drāyīd's spelling dlʾyyt (from Haug's Roman, not confirmed
+letter by letter in the type); ōftēnīdan as a lemma (stem ōftēn- is sure from the form).

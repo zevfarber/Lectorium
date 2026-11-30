@@ -2582,3 +2582,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Drafted as a misprint, then reverted to the print by the review:** P965L18 واستدعت اخته الخليفة. Read as "his sister, the caliph's" (apposition to the pronoun); a stray ه (اخت الخليفة) or الخليفة as object are also possible, so under rule 5b it is doubtful and kept, with the candidates in the note. For the owner, when convenient: if you read it as a clear misprint, add `{"ref": "P965L18", "print": "اخته", "read": "اخت", "night": 245}` to emend.json and re-draft that unit.
 - Doubtful, kept as printed and noted: P964L08 انكما متعا بانّ فلان (vocalised muttiʿā / fulānun); P965L03 لشرب (li-shurbin; li-yashraba or fa-shariba likely meant); verse P965L05 زَوْجِي فَعَلَّ بَهَا (printed pointing kept; rūḥī / fa-ḍanna bihā noted as conjecture).
 - Nights 246–247 are complete and unpublished; the next firing publishes Night 246. Nothing waits on the owner.
+
+## Night 246 (P967L01–P969L02, published 2026-11-30, unattended)
+- Library label: `Night 246 · Niʿma and Nuʿm ends / Qamar al-Zamān, continued` (the tale ends at P968L23; Bahrām's listeners al-Amjad and al-Asʿad close the night). Title/titleEn kept as Night 245.
+- Emended (emend.json): P967L12 الماوك→الملوك; P968L14 امرة→امره.
+- Doubtful, kept as printed with a note: P968L01 فوقها ('stand … on them', the feet, or a misprint for فوقفا); P967L08 precomposed إمير read amīr; P968L20 وحظِّ with a single kasra.
+- Review flag, left as is: hādim al-ladhdhāt wa-mufarriq al-jamāʿāt rendered 'the Destroyer of Delights and the Sunderer of Companies', as in Nights 34, 137, 145; a literal rendering, but close to older English versions. If the owner wants a series-wide alternative, that is an attended change.
+- Local note: this run's clone had a stale `main` unrelated to origin/main (history rewritten upstream); the run worked on a branch from origin/main and pushed to main normally.
+- Night 247 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.

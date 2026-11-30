@@ -2575,3 +2575,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Misprints kept as printed, for the publishing run under rule 5b:** P969L10 بغساكره (for بعساكره); P967L12, P969L10 الماوك (for الملوك); P971L14 للمكة (for للملكة); P968L14 امرة; P973L08 بهه (likely بها); P973L23 العيور (for الغيور, no dot printed).
 - **Low-confidence verdicts:** P966L07 يَاوَاحِدًا (no word space visible after يا); P967L18 وَالدَّهْرُ; P967L22 قف (smudged; print may read تف). Small verse marks on p. 966 (vowel on ثلثة; tanwin on هَدِيرُ) could not be resolved and are archived as the adjudicator read them.
 - Night labels: 246 P967L01, 247 P969L03, 248 P970L18, each on its own line (h set by the run). Nights 245–247 are complete and unpublished; the next firing publishes Night 245. Nothing waits on the owner.
+
+## Night 245 (P963L18–P966L22, published 2026-11-30, unattended)
+- Library label: `Night 245 · Niʿma and Nuʿm, continued`. Title/titleEn as Night 244.
+- Misprints corrected (emend.json): P964L10 بالنعمات → بالنغمات (dot of the ghayn, cf. بالنغمات P964L16); P966L17 زماهما → رماهما ("fate shot them with its calamities").
+- **Drafted as a misprint, then reverted to the print by the review:** P965L18 واستدعت اخته الخليفة. Read as "his sister, the caliph's" (apposition to the pronoun); a stray ه (اخت الخليفة) or الخليفة as object are also possible, so under rule 5b it is doubtful and kept, with the candidates in the note. For the owner, when convenient: if you read it as a clear misprint, add `{"ref": "P965L18", "print": "اخته", "read": "اخت", "night": 245}` to emend.json and re-draft that unit.
+- Doubtful, kept as printed and noted: P964L08 انكما متعا بانّ فلان (vocalised muttiʿā / fulānun); P965L03 لشرب (li-shurbin; li-yashraba or fa-shariba likely meant); verse P965L05 زَوْجِي فَعَلَّ بَهَا (printed pointing kept; rūḥī / fa-ḍanna bihā noted as conjecture).
+- Nights 246–247 are complete and unpublished; the next firing publishes Night 246. Nothing waits on the owner.

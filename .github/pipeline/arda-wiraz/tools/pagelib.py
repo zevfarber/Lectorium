@@ -24,10 +24,13 @@ def _peaks(k, distance, height):
     return sorted(keep)
 
 
-def detect(leaf, a=None):
+def detect(leaf, a=None, add=()):
     """-> {'x0': int, 'lines': [{'base': y, 'blocks': [[xa, xb], ...]}]}; blocks are in READING order
     (right to left), x measured from x0. Every printed line on the page is returned — Pahlavi, the Roman
-    reading under it, and the footnotes; the cut file says which lines are the Pahlavi of a part."""
+    reading under it, and the footnotes; the cut file says which lines are the Pahlavi of a part.
+    `add`: baselines (page y) of lines too short for the detector (a paragraph's last few words before the
+    ornament); they are merged into the list in page order, so line numbers below them shift by one each.
+    A cut file names them per leaf as "add": [y, ...] (2026-11-30); a leaf without "add" is unchanged."""
     a = page(leaf) if a is None else a
     h, w = a.shape
     x0, x1 = int(.03 * w), int(.975 * w)
@@ -35,8 +38,7 @@ def detect(leaf, a=None):
     ink = (a[ya:yb, x0:x1] < 120).sum(axis=1).astype(float)
     k = np.convolve(ink, np.ones(14), 'same')
     lines = []
-    for p in _peaks(k, 80, 0.25 * k.max()):
-        base = ya + int(p)
+    for base in sorted(set([ya + int(p) for p in _peaks(k, 80, 0.25 * k.max())] + [int(y) for y in add])):
         s, e = base - UP, base + DOWN
         if s < 0 or e > h:
             continue
@@ -59,11 +61,11 @@ def detect(leaf, a=None):
     return {'x0': x0, 'lines': lines}
 
 
-def sheets(leaf, outdir, per=9):
+def sheets(leaf, outdir, per=9, add=()):
     """Numbered sheets for a firing to read: every line as a strip, its word shapes boxed and numbered from the
     right (0 = first in reading order), the line number at the left edge. Returns the files written."""
     a = page(leaf)
-    d = detect(leaf, a)
+    d = detect(leaf, a, add)
     im = Image.fromarray(a.astype('uint8'))
     x0 = d['x0']
     x1 = int(.975 * a.shape[1])

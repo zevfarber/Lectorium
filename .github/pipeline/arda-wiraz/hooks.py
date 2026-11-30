@@ -156,8 +156,8 @@ def _cut_sequence(p):
         d0 = pagelib.detect(int(e['leaf']))
         seq += [(e['id'], int(e['leaf']), e['base'], blk, d0['x0']) for blk in e['blocks']]
     for leaf in sorted(spec, key=int):
-        d = pagelib.detect(int(leaf))
         e = spec[leaf]
+        d = pagelib.detect(int(leaf), add=e.get('add', []))
         num = {tuple(int(x) for x in k.split(',')): v for k, v in e.get('num', {}).items()}
         drop = {tuple(int(x) for x in k.split(',')) for k in e.get('drop', [])}
         for li in e['lines']:

@@ -23,6 +23,10 @@ Nothing is drafted in an establishing firing. LOG line: leaves, sentences, anyth
 Lines and shapes are the numbers on the sheets (line L0 at the top; shapes counted from the right, 0 first).
 `lines` lists only the Pahlavi lines of this part, never the headings, the Roman lines or the footnotes.
 `drop` lists rings and paragraph ornaments. Shapes follow their sentence number across line and page ends.
+A short line (a paragraph's last word or two before the ⁘) can fall below the detector's threshold and be
+missing from the sheet (2026-11-30, chapter 2). Find its baseline (page y) and give it to the leaf as
+`"add": [y, …]`; make the sheets with `python3 tools/sheet.py <leaf>+y+y` so the line numbers you read
+include it. A leaf without `add` numbers its lines exactly as before.
 
 ## ACTION draft — the three roles
 `R3 packet arda-wiraz <id>` writes `drafts/<id>/packet.md`: the pinned Roman sentences, every spelling already

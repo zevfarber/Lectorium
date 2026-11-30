@@ -79,3 +79,53 @@ For the glosser:
 - style: 9 (changes 1, 2, 3, 6, 7, 8, 8a, 12, 14)
 - total changes: 16 (19 field edits, including the about; 1 is an mt entry; no `t` changed)
 - refused: 8
+
+## Pass 2
+
+After pass 1's 19 field edits I re-read all 50 units fresh: K'iche' against `l` word by word, `l` against `i`, every note's labels against the forms, the couplets, and every mt. I re-ran the mt comparison against 001–028 by script. I checked all 74 entries of gloss.json and its 8 `__broaden__` entries against the units, the pass-1 rulings, novel-forms.json, known-forms.json and popol-vuh-glossary.json, by script and by hand. For every known form in this part, I compared its mt with the modern forms of its published (or broadened) entry by script (case ignored). I re-checked the Brasseur quotations in the gloss against the OCR (l. 30200–30960). No modern translation was opened or recalled.
+
+I made the edits with one script: `json.load`, exact replacements each asserted unique, `json.dump(ensure_ascii=False, indent=1)` for both files. The script asserted that:
+- no `t` changed, and every mt length still matches WORD_RE;
+- the gloss keys are exactly novel-forms.json's 74 plus `__broaden__`;
+- every novel entry's modern form is an mt of that token;
+- every broadening begins with the published entry copied whole plus " · ".
+
+### Checks run
+- **Units after pass 1.** The edits read cleanly in context: U10's note on the probable xquiz, U13's saqkuch and the two-bird Brasseur note, U21's active xꜭha, U22's 'its-godhead' and the phantom, U38's 'they left' and Oloman, U40's single place. The mt comparison still finds only xquil xqil (pass-1 ruling 7). One label I had passed over: U36 analysed cachelic with "chel 'come out' (028's chel)", but 028's chel is the optative ch- + el, which cannot sit inside ca- … -ic (change 1). Nothing else is new in l, i, n or mt.
+- **Gloss: modern forms.** 73 of 74 novel entries agreed with the mt. zaccuch still had saqk'uch (change 2). Every known form's mt is covered by its published entry or a broadening; mata's Mata differs only in case.
+- **Gloss: pass-1 rulings carried in.** xꜭha needs no broadening; the glosser added none, and the published 'said' covers it. xꜭiz: the possible xquiz was not mentioned (change 3). saqkuch: not carried (change 2). cot: carried Brasseur's 'l'aigle' as if he had mapped the word (change 9). v cabavilal: 'godhead, the gods of', consistent with l 'its-godhead'.
+- **Gloss: morphology and invented forms.** zacbizan was cut as zac + "bizan", a segment invented for an unknown word (change 5). rahquixb and rahcahb called the Ahquix and Ahcahb "title of lords", which no published entry says (change 6). coꜫ gave its c- as 'their', which the unit does not say and which would double qui ꜭux (change 7). cachelic repeated the chel label of U36 (change 1). The xquil broadening had the rule backwards ("q- 'we' (qa- before a vowel)") (change 10). The rest hold, including the -ichal collectives, the -inac perfects, -on (caton, xcamon), -ax (xauax), -ir (xabahir), -em (quicotem) and the ru- of rucaam.
+- **Gloss: general to the form.** Entries cite their own phrase as an example, as the published glossary does. cabavilal's "with the separate v" and bixah's "toggle xki b'ixaj" describe the line's spelling but are true of every occurrence, so they stay.
+- **Brasseur quotations in the gloss.** These hold: 'ils ouvrirent le paquet', 'ils dansaient avec majesté', x-c'ogeh, 'ils gémirent', 'achevèrent de se lever', zakquch, 'prosternés', 'fangeuse', 'humide', 'se leva', 'sa chaleur n'avait point de force', 'comme (une image dans) un miroir', 'l'ensemble de ce qui est dieu', 'Frotteur de Feu', qox, 'en vie', qaton, tagahal, 'ils multiplièrent', Ka-mucu, 'nous voyons', 'bien vrai', 'mais eux, où sont-ils', 'voilà d'où nous sommes sortis ensemble', 'la parenté de notre face (fruit ou race)', 'une partie de la nation', 'quelque différence du nom', u halqat, 'One Toh, One Rain' (his 'un Toh ou une Pluie'), 'demeure de chauve-souris', ahpop, king and heir, 'ils furent plantés tous ensemble', qolehe, 'leur séjour', 'leur demeure', C'og, p'atziak, 'quand nous nous séparâmes', 'leurs bras se cramponnèrent aux branches'. Wrong: chela gave ch'ela the meaning 'before the sun showed itself', which is his French for the whole phrase (change 4); cot's 'l'aigle' (change 9).
+- **The eight broadenings.** All eight old parts are the published entries copied whole (checked by script). New readings: quiya 'many (?)', cot 'eagle', hach 'part', vca 'arm (?)', xvachin 'appeared', xquil 'we saw' and mata 'would not, if not' agree with the units. xic 'wing (?)' only restates the published third reading, "xik — wing; noun (qui xic 'their wings')", so it is dropped (change 11). No broadening is missing: oquic / xoc 'cry', quiz, xucut 'showed', caꜩ (both readings), chac, catat and humah 'all alike' are already in the published entries.
+
+### Units: changes (unit · field · severity · what was wrong · what was done)
+1. **U36 · n · minor.** cachelic was "ca- 'our' + chel 'come out' (028's chel) + -ic", but 028's chel is the optative ch- + el. Now "ca- 'our' + chel + -ic, apparently from el 'come out' (028's chel is ch- + el)". The gloss entry follows (gloss change 8).
+
+### Gloss: changes (entry · severity · what was wrong · what was done)
+2. **zaccuch · minor.** saqk'uch, against the unit's saqkuch (pass-1 change 4). Now saqkuch, with the ejective not restored and Brasseur's zakquch named as his.
+3. **xꜭiz · minor.** Did not carry pass-1 ruling 5. Adds: the hand may read xquiz, the published spelling of the same word.
+4. **chela · minor.** Gave Brasseur's French for the whole phrase as the meaning of ch'ela. Now names his ch'ela and his 'avant que le soleil se manifestât' for the whole phrase.
+5. **zacbizan · minor.** "zac 'white, light' + bizan" invented a segment. Now "begins with zac 'white, light'", as the other two entries say.
+6. **rahquixb, rahcahb · style.** "title of lords" is not in any published entry. Now "the title Ahquix" / "the title Ahcahb".
+7. **coꜫ · minor.** "c- 'their'" was an unstated analysis that would double qui ꜭux. Now "c- + oꜫ 'weep'", as the unit.
+8. **cachelic · minor.** The same chel label as U36. Now "chel + -ic, apparently from el 'come out'".
+9. **cot (broadening) · minor.** "after Brasseur ('l'aigle')" made him map cot to the eagle. Now: the modern kot, and his 'l'aigle et le milan' does not say which word is which.
+10. **xquil (broadening) · style.** "q- 'we' (qa- before a vowel)" had the rule backwards. Now "qa- written q- before a vowel".
+11. **xic (broadening) · minor.** It restated the published "xik — wing; noun (qui xic 'their wings')". Dropped.
+12. **oliman · style.** Added "compare Oloman, one of the peoples of the east" (025; pass-1 change 11).
+
+### Findings refused
+1. **ꜩoꜩiha "ꜩoꜩ 'bat' + ha 'house'"** stated without a (?). Kept: both parts are published words (011 ꜩoꜩ tzotz, ha 'house'), and Brasseur's 'demeure de chauve-souris' agrees; the entry keeps the name in the English.
+2. **rucaam "ru-, the long form of the 'he' prefix".** Kept: it matches the unit and is a description of the letters, not a claim about another form.
+3. **quiya broadening "(?) many"** with "the reading is doubtful" both. Kept: redundant, not wrong.
+4. **cabavilal and bixah toggle remarks.** Kept: each is true of every occurrence of the form.
+5. **ꜩiyac "(inferred) hanging moss"** without 028's '(?)'. Kept: "inferred" marks the same doubt, and the entry says the reading is doubtful.
+
+### For QUESTIONS.md
+Nothing new beyond pass 1's three items (the log's vꜭha slip; the probable xquiz for pinned xꜭiz in ¶5; Amac Dan's D, for information).
+
+### Counts (pass 2)
+- units: minor 1 (change 1); no `t` or mt changed
+- gloss: major 0, minor 8 (changes 2, 3, 4, 5, 7, 8, 9, 11), style 3 (changes 6, 10, 12); 11 changes in all, one of them a broadening dropped (74 novel entries, 7 broadenings remain)
+- refused: 5

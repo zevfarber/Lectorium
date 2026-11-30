@@ -216,6 +216,20 @@ Ximénez's paragraphs and headings.
 | caꜫha (028) | caq'ha(?) | a great caq'ha (?) (word kept; Brasseur 'maison de feu' / 'pyramid' and 'red house' only in the note; mt kaq'ja) | pyramid, red house in `i` |
 | Zaquiribal (028) | Dawning-place | the Place of Dawning | — |
 | Amac Tan, Amac Vquincat (028) | names kept | Amac Tan, Amac Vquincat (mt Amaq' Tan, Amaq' Ukinkat) | — |
+| zacbizan, zacbizani, zacbizanic (029) | zacbizan(?) | danced (?) (Brasseur's 'danser' in the note; mt saqb'isan…) | dance as certain |
+| cat, cato, caton; catan, vcatanal (029) | burned; hot, his-heat | burned (their copal); hot, his heat (mt k'at, k'ato, k'aton, k'atan, uk'atanal) | — |
+| xabahir, xabahiric (029) | turned-to-stone | were turned to stone (mt xab'ajir, xab'ajirik) | petrified |
+| v cabavilal (029) | its-godhead | the gods of (the puma, the jaguar …) (mt u k'ab'awilal) | divinity |
+| Zaqui Coxol (029) | Zaqui Coxol | Zaqui Coxol (name kept; Brasseur's 'White Fire-Rubber' in the note; mt Saqi Koxol) | translating the name |
+| Queleꜩu (029) | Queletzu | the bird called Queletzu (mt Keletzu) | — |
+| caꜩ cachac (song); caꜩ, qui chac (narrative) (029) | our-elder-brothers, our-younger-brothers; their-… | our elder brothers and our younger brothers; their … (mt qatz qachaq'; katz ki chaq') | kinsmen |
+| Camacu (029) | Camacu | the song called Camacu (Brasseur's 'we see' in the note; mt Kamaku) | — |
+| Yolcuat Quiꜩalcuat (029) | Yolcuat Quitzalcuat | Yolcuat Quitzalcuat (Brasseur's Quetzalcoatl in the note) | Quetzalcoatl in `i` |
+| Amac Dan (029) | Amac Dan | Amac Tan (house, 028; mt Amaq' Dan by the letters) | — |
+| Huntoh (029) | Huntoh | Huntoh (mt Juntoj; Brasseur's 'One Rain' in the note) | — |
+| Ꜩoꜩiha Chimalcan (029) | Tzotziha Chimalcan | Tzotziha Chimalcan (name kept; mt Tzotzija Chimalkan; 027's Chamalcan) | Bat House in `i` |
+| Ahpozoꜩil, Ahpoxa (029) | names kept | Ahpozotzil, Ahpoxa (mt Ajposotzil, Ajpoxa) | — |
+| coxichal; qui cahichal (029) | the-three-of-them; their-four-together | the three of them; the four of them (mt koxichal, kajichal) | — |
 
 ## Notes (`n`)
 

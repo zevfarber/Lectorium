@@ -2623,3 +2623,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No misprints emended. Doubtful, kept as printed with a note: P979L07 ينحزم (inḥazama, 'be baled up', a late form) and متّجر (printed shadda, muttajar); P979L18 بينزل (spoken bi- present, or ب for ف in فينزل); P980L03 يا والدي said by the father to his son (a parent addressing a child by the parent's own title; a slip for يا ولدي possible); P980L05 تعود read as the noun taʿawwud, subject of يحتاج.
 - P979L19 يموت الفتى … نساءه is a saying not marked as verse in the print; vocalised as prose, noted.
 - Night 252 is not yet complete (archive ends at P981); the next firing transcribes. Nothing waits on the owner.
+
+## Night 252 (P981L13–P983L18, published 2026-11-30, unattended)
+- Library label: `Night 252 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–251.
+- Emended (emend.json): P982L05 بقابل→يقابل (dot slip, as the line before); P982L14 بزياتة→بزيادة (ت for د; 'excess of water', the need to relieve himself); P982L18 لملتقاة→لملتقاه (ة for the pronoun, as on P982L13 and as Nights 100–171 corrected it); P983L16 جمعيا→جميعا (letters transposed).
+- Doubtful, kept as printed with a note: P983L10 متعوّد على تعود البيت (read taʿawwud; قعود البيت 'sitting at home' possible); P983L11 ليس للراحة قيمة عندي (taken as 'ease is beyond price to me'); P982L10 علق read ʿallaqa (Form II, 'hung', with the jewel as object).
+- Maḥmūd al-Balkhī is introduced as outwardly Muslim, inwardly a Magian, who 'desired boys' and is smitten with ʿAlāʾ al-Dīn. Nothing explicit is described, so it was translated plainly and nothing was omitted. If the tale later describes acts, the omit rule (publish-runbook 0a) applies there.
+- Glossary: the review found the existing keys مَحْمُودَ (called a diptote, 'Mahmoud') and الْبَيْعَ ('for sale', 'second object') wrong for this night; Night 252 senses were appended rather than the entries overwritten, since Night 7 and others use them. The owner may want مَحْمُودَ rewritten outright.
+- Nights 253–254 are complete and unpublished; the next firing publishes Night 253. Nothing waits on the owner.

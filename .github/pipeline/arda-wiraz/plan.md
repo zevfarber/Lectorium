@@ -6,7 +6,7 @@
 |---|---|---|---|
 | arda-wiraz-001 | Chapter 1 · The choosing of Wirāz | pp. 3–8 | published |
 | arda-wiraz-002 | Chapter 2 · The drink and the seven sisters | pp. 8–12 | published |
-| arda-wiraz-003 | Chapter 3 · The soul returns |  | todo |
+| arda-wiraz-003 | Chapter 3 · The soul returns | pp. 13–16 | established |
 | arda-wiraz-004 | Chapter 4 · The bridge |  | todo |
 | arda-wiraz-005 | Chapters 5–6 · The crossing and the scales |  | todo |
 | arda-wiraz-006 | Chapters 7–10 · Stars, moon, sun and the highest heaven |  | todo |

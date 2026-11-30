@@ -2631,3 +2631,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Maḥmūd al-Balkhī is introduced as outwardly Muslim, inwardly a Magian, who 'desired boys' and is smitten with ʿAlāʾ al-Dīn. Nothing explicit is described, so it was translated plainly and nothing was omitted. If the tale later describes acts, the omit rule (publish-runbook 0a) applies there.
 - Glossary: the review found the existing keys مَحْمُودَ (called a diptote, 'Mahmoud') and الْبَيْعَ ('for sale', 'second object') wrong for this night; Night 252 senses were appended rather than the entries overwritten, since Night 7 and others use them. The owner may want مَحْمُودَ rewritten outright.
 - Nights 253–254 are complete and unpublished; the next firing publishes Night 253. Nothing waits on the owner.
+
+## Night 253 (P983L19–P986L03, published 2026-11-30, unattended)
+- Library label: `Night 253 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–252.
+- Emended (emend.json), all ة for ه: P985L09 مرادة→مراده; P985L10 and P985L11 ولدة→ولده; P985L11 and P985L18 هذة→هذه; P985L16 لولدة→لولده.
+- Doubtful, kept as printed with a note: P984L01 فقال لهما / فيهما (duals where لها 'to her' and فيها 'in it' are meant; possibly slips); P985L03 يا جيدي (read jīdī, sense taken as يا سيدي 'my lord'); P985L04 فقال لهم to a single muleteer; P983L22 اِتسافر with printed kasra (read as interrogative i-tusāfiru; a spoken itsāfir is named in the note); P985L20 حموله; P985L21 ما تحظى (Maḥmūd addressing himself).
+- Glossary: the existing key غَابَةَ glossed the word as a misprint for غَايَةَ (a Night 2 reading the frame files have since corrected); it was rewritten to 'forest, wood' for Night 253 (and Night 223's الغابة is a separate key). Done deliberately; recorded here and in the LOG.
+- Maḥmūd al-Balkhī tells himself he will win the boy only in the wilderness, with no informer or watcher; nothing explicit, translated plainly, nothing omitted.
+- Night 254 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.

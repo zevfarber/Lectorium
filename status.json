@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 37,
+"texts": 38,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -38,10 +38,10 @@
 "Classical Chinese": {
 "texts": 101,
 "clips": 1291,
-"checked": 820,
-"flagged": 54,
-"texts_done": 75,
-"texts_clean": 49,
+"checked": 1291,
+"flagged": 76,
+"texts_done": 101,
+"texts_clean": 62,
 "groups": [
 "listened"
 ]
@@ -49,10 +49,10 @@
 "German": {
 "texts": 221,
 "clips": 12723,
-"checked": 11884,
-"flagged": 1049,
-"texts_done": 208,
-"texts_clean": 153,
+"checked": 12723,
+"flagged": 1136,
+"texts_done": 221,
+"texts_clean": 163,
 "groups": [
 "listened"
 ]
@@ -82,10 +82,10 @@
 "Old East Slavic": {
 "texts": 11,
 "clips": 177,
-"checked": 86,
-"flagged": 10,
-"texts_done": 6,
-"texts_clean": 4,
+"checked": 177,
+"flagged": 17,
+"texts_done": 11,
+"texts_clean": 5,
 "groups": [
 "listened"
 ]
@@ -93,9 +93,9 @@
 "Sanskrit": {
 "texts": 18,
 "clips": 758,
-"checked": 4,
-"flagged": 2,
-"texts_done": 0,
+"checked": 683,
+"flagged": 312,
+"texts_done": 16,
 "texts_clean": 0,
 "groups": [
 "listened"
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 246,
+"texts": 249,
 "clips": 14657,
-"checked": 4839,
-"flagged": 41,
-"texts_done": 41,
-"texts_clean": 22,
+"checked": 13833,
+"flagged": 72,
+"texts_done": 194,
+"texts_clean": 151,
 "groups": [
 "listened",
 "no-audio"
@@ -250,7 +250,7 @@
 ]
 },
 "Classical K'iche'": {
-"texts": 27,
+"texts": 28,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -537,6 +537,12 @@
 },
 {
 "id": "ani-124",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-086-077",
 "language": "Middle Egyptian",
 "clips": 0,
 "group": "no-audio"
@@ -1128,12 +1134,12 @@
 "language": "Classical Chinese",
 "clips": 1,
 "group": "listened",
-"checked": 0,
+"checked": 1,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch07",
@@ -1164,12 +1170,12 @@
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.05,
+"done": true
 },
 {
 "id": "daodejing-ch10",
@@ -1188,12 +1194,12 @@
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.028,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "daodejing-ch12",
@@ -1272,12 +1278,12 @@
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "daodejing-ch19",
@@ -1308,12 +1314,12 @@
 "language": "Classical Chinese",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch22",
@@ -1344,24 +1350,24 @@
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "daodejing-ch25",
 "language": "Classical Chinese",
 "clips": 12,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 12,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "daodejing-ch26",
@@ -1440,12 +1446,12 @@
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.038,
+"done": true
 },
 {
 "id": "daodejing-ch33",
@@ -1560,12 +1566,12 @@
 "language": "Classical Chinese",
 "clips": 3,
 "group": "listened",
-"checked": 0,
+"checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.019,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "daodejing-ch43",
@@ -1584,12 +1590,12 @@
 "language": "Classical Chinese",
 "clips": 5,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 5,
+"flagged": 4,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.21,
+"done": true
 },
 {
 "id": "daodejing-ch45",
@@ -1620,24 +1626,24 @@
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch48",
 "language": "Classical Chinese",
 "clips": 6,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 6,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.042,
+"done": true
 },
 {
 "id": "daodejing-ch49",
@@ -1716,12 +1722,12 @@
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 9,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.086,
+"done": true
 },
 {
 "id": "daodejing-ch56",
@@ -1788,12 +1794,12 @@
 "language": "Classical Chinese",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch62",
@@ -1812,12 +1818,12 @@
 "language": "Classical Chinese",
 "clips": 4,
 "group": "listened",
-"checked": 0,
+"checked": 4,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.018,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "daodejing-ch64",
@@ -1980,12 +1986,12 @@
 "language": "Classical Chinese",
 "clips": 2,
 "group": "listened",
-"checked": 0,
+"checked": 2,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.0,
+"mean": 0.0,
+"done": true
 },
 {
 "id": "daodejing-ch78",
@@ -2028,12 +2034,12 @@
 "language": "Classical Chinese",
 "clips": 8,
 "group": "listened",
-"checked": 0,
+"checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.143,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "analects-01",
@@ -2076,24 +2082,24 @@
 "language": "Classical Chinese",
 "clips": 31,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 31,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.167,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "analects-05",
 "language": "Classical Chinese",
 "clips": 39,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 39,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.167,
+"mean": 0.023,
+"done": true
 },
 {
 "id": "analects-06",
@@ -2112,12 +2118,12 @@
 "language": "Classical Chinese",
 "clips": 50,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 50,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.375,
+"mean": 0.029,
+"done": true
 },
 {
 "id": "analects-08",
@@ -2136,12 +2142,12 @@
 "language": "Classical Chinese",
 "clips": 45,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 45,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "analects-10",
@@ -2172,12 +2178,12 @@
 "language": "Classical Chinese",
 "clips": 55,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 55,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "analects-13",
@@ -2208,36 +2214,36 @@
 "language": "Classical Chinese",
 "clips": 59,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 59,
+"flagged": 4,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 1.0,
+"mean": 0.048,
+"done": true
 },
 {
 "id": "analects-16",
 "language": "Classical Chinese",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.054,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "analects-17",
 "language": "Classical Chinese",
 "clips": 54,
 "group": "listened",
-"checked": 18,
-"flagged": 2,
+"checked": 54,
+"flagged": 3,
 "broken": 0,
 "worst": 0.5,
-"mean": 0.067,
-"done": false
+"mean": 0.033,
+"done": true
 },
 {
 "id": "analects-18",
@@ -2256,12 +2262,12 @@
 "language": "Classical Chinese",
 "clips": 33,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 33,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.194,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "analects-20",
@@ -2772,12 +2778,12 @@
 "language": "Old East Slavic",
 "clips": 15,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 15,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.167,
+"mean": 0.096,
+"done": true
 },
 {
 "id": "slovo-part3",
@@ -2796,12 +2802,12 @@
 "language": "Old East Slavic",
 "clips": 13,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 13,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.233,
+"mean": 0.097,
+"done": true
 },
 {
 "id": "slovo-part5",
@@ -2820,12 +2826,12 @@
 "language": "Old East Slavic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 30,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.07,
+"done": true
 },
 {
 "id": "slovo-part7",
@@ -2844,24 +2850,24 @@
 "language": "Old East Slavic",
 "clips": 11,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 11,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.271,
+"mean": 0.097,
+"done": true
 },
 {
 "id": "slovo-part9",
 "language": "Old East Slavic",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.114,
+"mean": 0.057,
+"done": true
 },
 {
 "id": "slovo-part10",
@@ -2880,36 +2886,36 @@
 "language": "Sanskrit",
 "clips": 53,
 "group": "listened",
-"checked": 4,
-"flagged": 2,
+"checked": 53,
+"flagged": 28,
 "broken": 0,
 "worst": 0.556,
-"mean": 0.278,
-"done": false
+"mean": 0.19,
+"done": true
 },
 {
 "id": "gita-ch02",
 "language": "Sanskrit",
 "clips": 79,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 79,
+"flagged": 37,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.556,
+"mean": 0.159,
+"done": true
 },
 {
 "id": "gita-ch03",
 "language": "Sanskrit",
 "clips": 47,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 47,
+"flagged": 19,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.239,
+"mean": 0.141,
+"done": true
 },
 {
 "id": "gita-ch04",
@@ -2928,144 +2934,144 @@
 "language": "Sanskrit",
 "clips": 31,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 31,
+"flagged": 15,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.155,
+"done": true
 },
 {
 "id": "gita-ch06",
 "language": "Sanskrit",
 "clips": 52,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 52,
+"flagged": 20,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.324,
+"mean": 0.142,
+"done": true
 },
 {
 "id": "gita-ch07",
 "language": "Sanskrit",
 "clips": 31,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 31,
+"flagged": 11,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.246,
+"mean": 0.146,
+"done": true
 },
 {
 "id": "gita-ch08",
 "language": "Sanskrit",
 "clips": 30,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 30,
+"flagged": 8,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.138,
+"done": true
 },
 {
 "id": "gita-ch09",
 "language": "Sanskrit",
 "clips": 35,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 35,
+"flagged": 15,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.299,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "gita-ch10",
 "language": "Sanskrit",
 "clips": 45,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 45,
+"flagged": 26,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.319,
+"mean": 0.169,
+"done": true
 },
 {
 "id": "gita-ch11",
 "language": "Sanskrit",
 "clips": 66,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 66,
+"flagged": 32,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.556,
+"mean": 0.165,
+"done": true
 },
 {
 "id": "gita-ch12",
 "language": "Sanskrit",
 "clips": 22,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 22,
+"flagged": 12,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.169,
+"done": true
 },
 {
 "id": "gita-ch13",
 "language": "Sanskrit",
 "clips": 35,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 35,
+"flagged": 17,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.243,
+"mean": 0.146,
+"done": true
 },
 {
 "id": "gita-ch14",
 "language": "Sanskrit",
 "clips": 30,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 30,
+"flagged": 16,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.25,
+"mean": 0.156,
+"done": true
 },
 {
 "id": "gita-ch15",
 "language": "Sanskrit",
 "clips": 20,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 20,
+"flagged": 5,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.197,
+"mean": 0.13,
+"done": true
 },
 {
 "id": "gita-ch16",
 "language": "Sanskrit",
 "clips": 25,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 25,
+"flagged": 10,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.235,
+"mean": 0.132,
+"done": true
 },
 {
 "id": "gita-ch17",
@@ -3084,12 +3090,12 @@
 "language": "Sanskrit",
 "clips": 82,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 82,
+"flagged": 41,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.556,
+"mean": 0.157,
+"done": true
 },
 {
 "id": "kalpasutra-001",
@@ -7008,12 +7014,12 @@
 "language": "German",
 "clips": 65,
 "group": "listened",
-"checked": 11,
+"checked": 65,
 "flagged": 0,
 "broken": 0,
-"worst": 0.024,
-"mean": 0.008,
-"done": false
+"worst": 0.041,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "beiden-wanderer",
@@ -7236,24 +7242,24 @@
 "language": "German",
 "clips": 60,
 "group": "listened",
-"checked": 0,
+"checked": 60,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.085,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "ferenand-getrue",
 "language": "German",
 "clips": 108,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 108,
+"flagged": 83,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.842,
+"mean": 0.264,
+"done": true
 },
 {
 "id": "eisenofen",
@@ -7296,12 +7302,12 @@
 "language": "German",
 "clips": 118,
 "group": "listened",
-"checked": 0,
+"checked": 118,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.005,
+"done": true
 },
 {
 "id": "schoene-katrinelje",
@@ -7344,12 +7350,12 @@
 "language": "German",
 "clips": 136,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 136,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.211,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "weisse-und-schwarze-braut",
@@ -7572,12 +7578,12 @@
 "language": "German",
 "clips": 11,
 "group": "listened",
-"checked": 0,
+"checked": 11,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.031,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "der-gestohlene-heller",
@@ -7632,12 +7638,12 @@
 "language": "German",
 "clips": 25,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 25,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.161,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "das-dietmarsische-luegenmaerchen",
@@ -7668,12 +7674,12 @@
 "language": "German",
 "clips": 121,
 "group": "listened",
-"checked": 0,
+"checked": 121,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.073,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "der-kluge-knecht",
@@ -7728,12 +7734,12 @@
 "language": "German",
 "clips": 105,
 "group": "listened",
-"checked": 0,
+"checked": 105,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.034,
+"mean": 0.006,
+"done": true
 },
 {
 "id": "das-buerle-im-himmel",
@@ -7776,12 +7782,12 @@
 "language": "German",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.06,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "der-zaunkoenig",
@@ -7992,12 +7998,12 @@
 "language": "German",
 "clips": 51,
 "group": "listened",
-"checked": 0,
+"checked": 51,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.089,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "der-bauer-und-der-teufel",
@@ -8208,24 +8214,24 @@
 "language": "German",
 "clips": 46,
 "group": "listened",
-"checked": 19,
+"checked": 46,
 "flagged": 0,
 "broken": 0,
 "worst": 0.051,
 "mean": 0.009,
-"done": false
+"done": true
 },
 {
 "id": "muttergottesglaeschen",
 "language": "German",
 "clips": 7,
 "group": "listened",
-"checked": 0,
+"checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.015,
+"mean": 0.004,
+"done": true
 },
 {
 "id": "das-alte-muetterchen",
@@ -8688,12 +8694,12 @@
 "language": "Arabic",
 "clips": 114,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 114,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.345,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "ovid-met-001",
@@ -11784,12 +11790,12 @@
 "language": "Arabic",
 "clips": 71,
 "group": "listened",
-"checked": 4,
+"checked": 71,
 "flagged": 0,
 "broken": 0,
-"worst": 0.032,
-"mean": 0.008,
-"done": false
+"worst": 0.069,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-02",
@@ -11844,12 +11850,12 @@
 "language": "Arabic",
 "clips": 69,
 "group": "listened",
-"checked": 0,
+"checked": 69,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.124,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-07",
@@ -11892,48 +11898,48 @@
 "language": "Arabic",
 "clips": 174,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 174,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-11",
 "language": "Arabic",
 "clips": 104,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 104,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.154,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-12",
 "language": "Arabic",
 "clips": 147,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 147,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.222,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-13",
 "language": "Arabic",
 "clips": 241,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 241,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.267,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-14",
@@ -11964,24 +11970,24 @@
 "language": "Arabic",
 "clips": 213,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 213,
+"flagged": 3,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.256,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-17",
 "language": "Arabic",
 "clips": 104,
 "group": "listened",
-"checked": 97,
+"checked": 104,
 "flagged": 1,
 "broken": 0,
 "worst": 0.211,
 "mean": 0.01,
-"done": false
+"done": true
 },
 {
 "id": "nights-18",
@@ -12000,12 +12006,12 @@
 "language": "Arabic",
 "clips": 152,
 "group": "listened",
-"checked": 0,
+"checked": 152,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-20",
@@ -12036,12 +12042,12 @@
 "language": "Arabic",
 "clips": 186,
 "group": "listened",
-"checked": 0,
+"checked": 186,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.09,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-23",
@@ -12060,12 +12066,12 @@
 "language": "Arabic",
 "clips": 164,
 "group": "listened",
-"checked": 0,
+"checked": 164,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.133,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-25",
@@ -12108,60 +12114,60 @@
 "language": "Arabic",
 "clips": 174,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 174,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.182,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-29",
 "language": "Arabic",
 "clips": 130,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 130,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.2,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-30",
 "language": "Arabic",
 "clips": 146,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 146,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.444,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-31",
 "language": "Arabic",
 "clips": 234,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 234,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.211,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-32",
 "language": "Arabic",
 "clips": 258,
 "group": "listened",
-"checked": 230,
-"flagged": 4,
+"checked": 258,
+"flagged": 5,
 "broken": 0,
 "worst": 0.333,
 "mean": 0.021,
-"done": false
+"done": true
 },
 {
 "id": "nights-33",
@@ -12180,24 +12186,24 @@
 "language": "Arabic",
 "clips": 127,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 127,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.171,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-35",
 "language": "Arabic",
 "clips": 168,
 "group": "listened",
-"checked": 0,
+"checked": 168,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.1,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-36",
@@ -12216,12 +12222,12 @@
 "language": "Arabic",
 "clips": 162,
 "group": "listened",
-"checked": 0,
+"checked": 162,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-38",
@@ -12240,12 +12246,12 @@
 "language": "Arabic",
 "clips": 123,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 123,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-40",
@@ -12264,12 +12270,12 @@
 "language": "Arabic",
 "clips": 138,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 138,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.154,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-42",
@@ -12288,48 +12294,48 @@
 "language": "Arabic",
 "clips": 71,
 "group": "listened",
-"checked": 0,
+"checked": 71,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-44",
 "language": "Arabic",
 "clips": 54,
 "group": "listened",
-"checked": 14,
+"checked": 54,
 "flagged": 0,
 "broken": 0,
-"worst": 0.057,
-"mean": 0.015,
-"done": false
+"worst": 0.081,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-45",
 "language": "Arabic",
 "clips": 83,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 83,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.164,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-46",
 "language": "Arabic",
 "clips": 58,
 "group": "listened",
-"checked": 0,
+"checked": 58,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.066,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-47",
@@ -12348,24 +12354,24 @@
 "language": "Arabic",
 "clips": 46,
 "group": "listened",
-"checked": 0,
+"checked": 46,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.073,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-49",
 "language": "Arabic",
 "clips": 97,
 "group": "listened",
-"checked": 0,
+"checked": 97,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.1,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-50",
@@ -12420,24 +12426,24 @@
 "language": "Arabic",
 "clips": 54,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 54,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.333,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-55",
 "language": "Arabic",
 "clips": 90,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 90,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.231,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-56",
@@ -12480,144 +12486,144 @@
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 38,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.178,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-60",
 "language": "Arabic",
 "clips": 62,
 "group": "listened",
-"checked": 58,
+"checked": 62,
 "flagged": 0,
 "broken": 0,
 "worst": 0.133,
-"mean": 0.019,
-"done": false
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-61",
 "language": "Arabic",
 "clips": 53,
 "group": "listened",
-"checked": 0,
+"checked": 53,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.132,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "nights-62",
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 19,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
 "worst": 0.114,
-"mean": 0.02,
-"done": false
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-63",
 "language": "Arabic",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-64",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.074,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-65",
 "language": "Arabic",
 "clips": 23,
 "group": "listened",
-"checked": 0,
+"checked": 23,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-66",
 "language": "Arabic",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-67",
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.049,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-68",
 "language": "Arabic",
 "clips": 22,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 22,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.5,
+"mean": 0.039,
+"done": true
 },
 {
 "id": "nights-69",
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.036,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-70",
 "language": "Arabic",
 "clips": 17,
 "group": "listened",
-"checked": 0,
+"checked": 17,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-71",
@@ -12636,60 +12642,60 @@
 "language": "Arabic",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-73",
 "language": "Arabic",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.094,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-74",
 "language": "Arabic",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.034,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-75",
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-76",
 "language": "Arabic",
 "clips": 29,
 "group": "listened",
-"checked": 0,
+"checked": 29,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.097,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-77",
@@ -12720,36 +12726,36 @@
 "language": "Arabic",
 "clips": 41,
 "group": "listened",
-"checked": 0,
+"checked": 41,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-80",
 "language": "Arabic",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.133,
+"mean": 0.023,
+"done": true
 },
 {
 "id": "nights-81",
 "language": "Arabic",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.026,
+"done": true
 },
 {
 "id": "nights-82",
@@ -12768,24 +12774,24 @@
 "language": "Arabic",
 "clips": 43,
 "group": "listened",
-"checked": 39,
+"checked": 43,
 "flagged": 1,
 "broken": 0,
 "worst": 0.167,
 "mean": 0.018,
-"done": false
+"done": true
 },
 {
 "id": "nights-84",
 "language": "Arabic",
 "clips": 49,
 "group": "listened",
-"checked": 0,
+"checked": 49,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.068,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-85",
@@ -12804,144 +12810,144 @@
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.047,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-87",
 "language": "Arabic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.058,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-88",
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-89",
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 25,
+"flagged": 2,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.283,
+"mean": 0.03,
+"done": true
 },
 {
 "id": "nights-90",
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.082,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "nights-91",
 "language": "Arabic",
 "clips": 27,
 "group": "listened",
-"checked": 0,
+"checked": 27,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.056,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-92",
 "language": "Arabic",
 "clips": 63,
 "group": "listened",
-"checked": 0,
+"checked": 63,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.062,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-93",
 "language": "Arabic",
 "clips": 51,
 "group": "listened",
-"checked": 0,
+"checked": 51,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.089,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-94",
 "language": "Arabic",
 "clips": 40,
 "group": "listened",
-"checked": 0,
+"checked": 40,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.095,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-95",
 "language": "Arabic",
 "clips": 79,
 "group": "listened",
-"checked": 0,
+"checked": 79,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.102,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-96",
 "language": "Arabic",
 "clips": 70,
 "group": "listened",
-"checked": 0,
+"checked": 70,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.129,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-97",
 "language": "Arabic",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.122,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-98",
@@ -12960,96 +12966,96 @@
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.051,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-100",
 "language": "Arabic",
 "clips": 65,
 "group": "listened",
-"checked": 0,
+"checked": 65,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-101",
 "language": "Arabic",
 "clips": 47,
 "group": "listened",
-"checked": 0,
+"checked": 47,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.051,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-102",
 "language": "Arabic",
 "clips": 106,
 "group": "listened",
-"checked": 0,
+"checked": 106,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-103",
 "language": "Arabic",
 "clips": 53,
 "group": "listened",
-"checked": 0,
+"checked": 53,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.093,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-104",
 "language": "Arabic",
 "clips": 54,
 "group": "listened",
-"checked": 0,
+"checked": 54,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.068,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-105",
 "language": "Arabic",
 "clips": 55,
 "group": "listened",
-"checked": 0,
+"checked": 55,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-106",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.072,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-107",
@@ -13068,35 +13074,35 @@
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.064,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-109",
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.042,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-110",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 23,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.058,
+"mean": 0.015,
 "done": false
 },
 {
@@ -13116,84 +13122,84 @@
 "language": "Arabic",
 "clips": 27,
 "group": "listened",
-"checked": 0,
+"checked": 27,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.054,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-113",
 "language": "Arabic",
 "clips": 37,
 "group": "listened",
-"checked": 0,
+"checked": 37,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.069,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-114",
 "language": "Arabic",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.041,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-115",
 "language": "Arabic",
 "clips": 48,
 "group": "listened",
-"checked": 0,
+"checked": 48,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-116",
 "language": "Arabic",
 "clips": 28,
 "group": "listened",
-"checked": 0,
+"checked": 28,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-117",
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.063,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-118",
 "language": "Arabic",
 "clips": 39,
 "group": "listened",
-"checked": 0,
+"checked": 39,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.082,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-119",
@@ -13212,204 +13218,204 @@
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.046,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-121",
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.069,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-122",
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.145,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-123",
 "language": "Arabic",
 "clips": 42,
 "group": "listened",
-"checked": 0,
+"checked": 42,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.054,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-124",
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.077,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-125",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.046,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-126",
 "language": "Arabic",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.085,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-127",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-128",
 "language": "Arabic",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.052,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-129",
 "language": "Arabic",
 "clips": 34,
 "group": "listened",
-"checked": 0,
+"checked": 34,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.08,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-130",
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-131",
 "language": "Arabic",
 "clips": 77,
 "group": "listened",
-"checked": 0,
+"checked": 77,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.131,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-132",
 "language": "Arabic",
 "clips": 50,
 "group": "listened",
-"checked": 0,
+"checked": 50,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-133",
 "language": "Arabic",
 "clips": 80,
 "group": "listened",
-"checked": 0,
+"checked": 80,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.056,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-134",
 "language": "Arabic",
 "clips": 187,
 "group": "listened",
-"checked": 0,
+"checked": 187,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-135",
 "language": "Arabic",
 "clips": 70,
 "group": "listened",
-"checked": 0,
+"checked": 70,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-136",
 "language": "Arabic",
 "clips": 93,
 "group": "listened",
-"checked": 0,
+"checked": 93,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-137",
@@ -13440,23 +13446,23 @@
 "language": "Arabic",
 "clips": 56,
 "group": "listened",
-"checked": 0,
+"checked": 56,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.099,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-140",
 "language": "Arabic",
 "clips": 129,
 "group": "listened",
-"checked": 0,
+"checked": 42,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
+"worst": 0.082,
+"mean": 0.015,
 "done": false
 },
 {
@@ -13464,84 +13470,84 @@
 "language": "Arabic",
 "clips": 64,
 "group": "listened",
-"checked": 0,
+"checked": 64,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.082,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-142",
 "language": "Arabic",
 "clips": 186,
 "group": "listened",
-"checked": 0,
+"checked": 186,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-143",
 "language": "Arabic",
 "clips": 148,
 "group": "listened",
-"checked": 0,
+"checked": 148,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-144",
 "language": "Arabic",
 "clips": 150,
 "group": "listened",
-"checked": 0,
+"checked": 150,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.147,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-145",
 "language": "Arabic",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.091,
+"mean": 0.023,
+"done": true
 },
 {
 "id": "nights-146",
 "language": "Arabic",
 "clips": 136,
 "group": "listened",
-"checked": 0,
+"checked": 136,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.075,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-147",
 "language": "Arabic",
 "clips": 54,
 "group": "listened",
-"checked": 0,
+"checked": 54,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.111,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-148",
@@ -13560,36 +13566,36 @@
 "language": "Arabic",
 "clips": 180,
 "group": "listened",
-"checked": 0,
+"checked": 180,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.129,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-150",
 "language": "Arabic",
 "clips": 109,
 "group": "listened",
-"checked": 0,
+"checked": 109,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.121,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-151",
 "language": "Arabic",
 "clips": 41,
 "group": "listened",
-"checked": 0,
+"checked": 41,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-152",
@@ -13608,36 +13614,36 @@
 "language": "Arabic",
 "clips": 82,
 "group": "listened",
-"checked": 0,
+"checked": 82,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.136,
+"mean": 0.027,
+"done": true
 },
 {
 "id": "nights-154",
 "language": "Arabic",
 "clips": 71,
 "group": "listened",
-"checked": 0,
+"checked": 71,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.103,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-155",
 "language": "Arabic",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.073,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-156",
@@ -13656,48 +13662,48 @@
 "language": "Arabic",
 "clips": 45,
 "group": "listened",
-"checked": 0,
+"checked": 45,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.095,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-158",
 "language": "Arabic",
 "clips": 27,
 "group": "listened",
-"checked": 0,
+"checked": 27,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.065,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-159",
 "language": "Arabic",
 "clips": 48,
 "group": "listened",
-"checked": 0,
+"checked": 48,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.085,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-160",
 "language": "Arabic",
 "clips": 27,
 "group": "listened",
-"checked": 0,
+"checked": 27,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.051,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-161",
@@ -13728,60 +13734,60 @@
 "language": "Arabic",
 "clips": 55,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 55,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.159,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-164",
 "language": "Arabic",
 "clips": 76,
 "group": "listened",
-"checked": 0,
+"checked": 76,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-165",
 "language": "Arabic",
 "clips": 38,
 "group": "listened",
-"checked": 0,
+"checked": 38,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.115,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-166",
 "language": "Arabic",
 "clips": 43,
 "group": "listened",
-"checked": 0,
+"checked": 43,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.077,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-167",
 "language": "Arabic",
 "clips": 51,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 51,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.276,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-168",
@@ -13800,36 +13806,36 @@
 "language": "Arabic",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.121,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-170",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.138,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-171",
 "language": "Arabic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.085,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-172",
@@ -13848,84 +13854,84 @@
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.037,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-174",
 "language": "Arabic",
 "clips": 14,
 "group": "listened",
-"checked": 0,
+"checked": 14,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.035,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-175",
 "language": "Arabic",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.074,
+"mean": 0.02,
+"done": true
 },
 {
 "id": "nights-176",
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.042,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-177",
 "language": "Arabic",
 "clips": 34,
 "group": "listened",
-"checked": 0,
+"checked": 34,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.073,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-178",
 "language": "Arabic",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.116,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "nights-179",
 "language": "Arabic",
 "clips": 41,
 "group": "listened",
-"checked": 0,
+"checked": 41,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.125,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-180",
@@ -13944,36 +13950,36 @@
 "language": "Arabic",
 "clips": 19,
 "group": "listened",
-"checked": 0,
+"checked": 19,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.089,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-182",
 "language": "Arabic",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.072,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-183",
 "language": "Arabic",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.092,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-184",
@@ -13992,96 +13998,96 @@
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-186",
 "language": "Arabic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.045,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-187",
 "language": "Arabic",
 "clips": 32,
 "group": "listened",
-"checked": 0,
+"checked": 32,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.047,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-188",
 "language": "Arabic",
 "clips": 35,
 "group": "listened",
-"checked": 0,
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.062,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-189",
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.049,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-190",
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 2,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": 0.027,
-"mean": 0.013,
-"done": false
+"worst": 0.069,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-191",
 "language": "Arabic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.087,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-192",
 "language": "Arabic",
 "clips": 42,
 "group": "listened",
-"checked": 0,
+"checked": 42,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.088,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-193",
@@ -14100,12 +14106,12 @@
 "language": "Arabic",
 "clips": 31,
 "group": "listened",
-"checked": 0,
+"checked": 31,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.024,
+"done": true
 },
 {
 "id": "nights-195",
@@ -14124,12 +14130,12 @@
 "language": "Arabic",
 "clips": 21,
 "group": "listened",
-"checked": 0,
+"checked": 21,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.05,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "nights-197",
@@ -14148,36 +14154,36 @@
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.038,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-199",
 "language": "Arabic",
 "clips": 13,
 "group": "listened",
-"checked": 0,
+"checked": 13,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.064,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-200",
 "language": "Arabic",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-201",
@@ -14208,48 +14214,48 @@
 "language": "Arabic",
 "clips": 18,
 "group": "listened",
-"checked": 0,
+"checked": 18,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.031,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "nights-204",
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-205",
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.078,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "nights-206",
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.043,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-207",
@@ -14268,12 +14274,12 @@
 "language": "Arabic",
 "clips": 43,
 "group": "listened",
-"checked": 0,
+"checked": 43,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.015,
+"done": true
 },
 {
 "id": "nights-209",
@@ -14310,12 +14316,12 @@
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.062,
+"mean": 0.022,
+"done": true
 },
 {
 "id": "nights-214",
@@ -14499,6 +14505,24 @@
 },
 {
 "id": "nights-244",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-245",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-246",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-247",
 "language": "Arabic",
 "clips": 0,
 "group": "no-audio"
@@ -14817,6 +14841,12 @@
 },
 {
 "id": "popol-vuh-027",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "popol-vuh-028",
 "language": "Classical K'iche'",
 "clips": 0,
 "group": "no-audio"

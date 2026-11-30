@@ -1,7 +1,7 @@
 TOP = {
  "titleEn": "Book of the Dead of Ani — Spell 78, the divine falcon (part 1 of 3)",
- "part": "Spell 78 — taking the form of a divine falcon, part 1 of 3 (Plates 25–26)",
- "about": "Spell 78 follows the swallow and the golden falcon of Spells 86 and 77 on Plate 25 and runs on over Plate 26: a spell for taking the form of a divine falcon, so that the dead man may go about the world below as a messenger of the gods. In this first part Ani calls on a great god to let him go to Busiris, to make the gods of the Duat fear him and to keep harm from him; he says he is one of the spirits who live in the radiance, made before Isis and Horus were born, and that Horus has made him his ba, to carry his affairs to Osiris in the Duat. This is part 1 of 3, ending in the middle of the spell. Budge's type is uncertain in many signs and several sentences can be read in more than one way; the notes say where a reading is doubtful.",
+ "part": "Spell 78 — taking the form of a divine falcon, part 1 of 3: the plea to the great god, and the spirit made before Isis and Horus (Plates 25–26)",
+ "about": "Spell 78 follows the swallow and the golden falcon of Spells 86 and 77 on Plate 25 and runs on over Plate 26: a spell for taking the form of a divine falcon, the form of Horus and of the sun. In this first part Ani calls on a great god to come to Busiris and show him the ways, and asks that the gods of the Duat fear him and that harm be kept from him; he says he is one of the spirits who live in the radiance, made before Isis and Horus were born, and that Horus has made him his ba, to carry his affairs to Osiris in the Duat. This is part 1 of 3, ending in the middle of the spell. Budge's type is uncertain in many signs and several sentences can be read in more than one way; the notes say where a reading is doubtful.",
 }
 
 WSIR = 'p:ir p:ws d'            # D4 Q1 A40
@@ -11,7 +11,7 @@ NI = ('n·i', 'eni', 'p:n s:·i', 'n:0 ·i:1')
 SND = ('snḏ', 'senedj', 'p:snḏ d', 'snḏ:0-1')
 QMA = 'c:q c:ꜣ p:qmꜣ c:m d d'   # N29 G1 T14 Aa15 M15 Y1a
 SFSFT = 'p:š p:f p:š p:f p:t d d d s:·i'
-ABA = 'p:ꜥbꜣ d c:ꜣ d s:·z s:n d'   # O26 N29 G1 U15 O34 N35 Z2
+ABA = 'p:ꜥbꜣ d c:ꜣ c:ꜥ s:·z s:n d'   # O26 N29 G1 U15 O34 N35 Z2
 ARWT = 'p:ꜥ p:r p:t p:w d d s:·z s:n d'
 AXW = 'p:ꜣḫ c:ḫ d'              # G25 Aa1 A52
 HNAF = ('p:ḥ p:n p:ꜥ s:·f', 'ḥnꜥ:0-2 ·f:3')
@@ -19,11 +19,9 @@ HNAF = ('p:ḥ p:n p:ꜥ s:·f', 'ḥnꜥ:0-2 ·f:3')
 HINTS = {
  'nkn': "harm, injury (noun; nkn·i 'harm to me'; Budge: neken)",
  'ꜣfw': "a verb of going about (?), not identified (Budge: afu, 'walk (?)')",
- 'kfi': "to uncover, strip off (?) (verb; here of weariness; Budge: kef, 'clothe')",
  'ḫpyw': "travellers, those who go about (?) (noun pl., perhaps from ḫpi 'travel'; Budge: χepiu, 'chiefs')",
- 'sḏmi': "to make strong, give strength (?) (verb, not otherwise known; Budge: set'ami); perhaps sḏm 'listen'",
  'wnb': "flower, blossom (noun; wnbw irt·f 'the blossoms of his eye', sense obscure; Budge: unbu, 'eyelashes')",
- 'fnt': "worm, snake (noun; fntw 'the worms'; Budge: fentu)",
+ 'fnṯ': "worm, snake (noun; fnṯw 'the worms', here written with t; Budge: fentu)",
  'snḫḫ': "to grow old (?) (verb, not otherwise known; with the old man as classifier; Budge: seneχeχ)",
 }
 
@@ -40,7 +38,7 @@ UNITS = [
   (3, 'ḫprw', 'kheperu', 'p:ḫpr c:r p:w d d d', 'ḫprw:0-5'),
   (4, 'm', 'em', 'p:m', 'm:0'),
   (5, 'bik', 'bik', 'p:b p:i p:k d', 'bik:0-3'),
-  (6, 'nṯry', 'netjeri', 'p:nṯr c:t c:r p:y', 'nṯri:0-3'),
+  (6, 'nṯry', 'netjery', 'p:nṯr c:t c:r p:y', 'nṯri:0-3'),
  ]},
 # 2 said by
 {'p': True,
@@ -68,9 +66,9 @@ UNITS = [
 # 4 show me the ways
 {'l': "make-known(?) · to-me · the-ways · go-round(?)-you · for-me · my-seat",
  'i': "Show (?) me the ways, and go round (?) my seat for me.",
- 'n': "Budge prints ser-nà and reret-k-nà as single groups; each is split here into a verb and n·i 'to me, for me', as in Spells 86 and 77. sr is a low sign with a knob on a stalk at its left end and an upturned right end, which the readers could not identify (coded U15, approximate), given here the value sr that Budge's ser needs, with r and Y1a: taken as an imperative of sr 'make known, foretell', 'make known to me', with Budge's sense 'arrange' possible; doubtful. wꜣwt 'the ways' is the road with shrubs (N31, approximate) with t and plural strokes. rrt·k is a long flat loop (V10, approximate), the sign of going round, with r, t, the walking legs and ·k: rr 'go round', as in Spells 17 and 132, here with a t that its sḏm·f does not take, so the form is not clear (Budge: 'make thou me to go round'). st·i 'my seat, my throne' is the seat (Q1) with t, a small open rectangle (O1, approximate) and a stroke, and ·i; no n is written (Budge: nest-à, 'my thrones'). The sense of the whole is doubtful.",
+ 'n': "Budge prints ser-nà and reret-k-nà as single groups; each is split here into a verb and n·i 'to me, for me', as in Spells 86 and 77. sr is a low sign with a knob on a stalk at its left end and an upturned right end, which the readers could not identify (coded U15, approximate), taken for s as in Spell 44, where the same group with r and Y1a is read sr 'make known': taken here as an imperative of sr 'make known, foretell', 'make known to me', with Budge's sense 'arrange' possible; doubtful. wꜣwt 'the ways' is the road with shrubs (N31, approximate) with t and plural strokes. rrt·k is a long flat loop (V10, approximate), the sign of going round, with r, t, the walking legs and ·k: rr 'go round', as in Spells 17 and 132, here with a t that its sḏm·f does not take, so the form is not clear (Budge: 'make thou me to go round'). st·i 'my seat, my throne' is the seat (Q1) with t, a small open rectangle (O1, approximate) and a stroke, and ·i; no n is written (Budge: nest-à, 'my thrones'). The sense of the whole is doubtful.",
  'words': [
-  ((17, 0, 3), 'sr', 'ser', 'p:sr c:r d', 'sr:0-2', {'q': '0:1-2'}),
+  ((17, 0, 3), 'sr', 'ser', 'p:s p:r d', 'sr:0-2', {'q': '0:1-2'}),
   ((17, 3, 5),) + NI + ({'q': '0:1'},),
   (18, 'wꜣwt', 'waut', 'l:wꜣt c:t d', 'wꜣt:0-2'),
   ((19, 0, 5), 'rrt·k', 'reretek', 'p:r p:r p:t d s:·k', 'rr:0-3 ·k:4', {'q': '0:1-2:3-4'}),
@@ -87,19 +85,19 @@ UNITS = [
  ]},
 # 6 so give fear
 {'l': "so · give-you · my-fear · create-you · my-dread",
- 'i': "So set the fear of me abroad, create the dread of me.",
+ 'i': "So may you give out the fear of me, may you create the dread of me.",
  'n': "iḫ 'so, then' is the reed, the placenta ḫ and the roll (Y1): the particle that brings in a wish, before a sḏm·f. di·k is the arm with the loaf (D37), which writes di, and ·k: rdi 'give, put', a sḏm·f. snḏ·i is a lying creature with a curled end and small spikes, coded the plucked goose (G54, approximate; the readers took the printed shape for a lying animal), the sign of snḏ 'fear', with the man with hand to mouth (A2, approximate), a stroke and ·i: 'my fear', the fear that I inspire, not the fear I feel. qmꜣ·k is q (N29, approximate), the vulture ꜣ, a hooked stick over the vulture's back (coded T14, approximate; a throw-stick, the sign of qmꜣ), the flat m (Aa15) and a clump of stems with a bird among them (coded M15, approximate) with Y1a as classifiers, and ·k: qmꜣ 'create'; Budge's numeral 4 stands after q, and the word keeps line 3. šfšft·i 'my dread' is š (N37, approximate) and the horned viper f twice, t, a small head on a base (coded the ram's head F7, approximate; doubtful), Y1a, a stroke and ·i: šfšft, the awe a god inspires, with the ram as in Spell 17. 'You' is the great god of line 2.",
  'words': [
   (23, 'iḫ', 'ikh', 'p:i p:ḫ d', 'iḫ:0-2'),
   (24, 'di·k', 'dik', 'p:di s:·k', 'rdi:0 ·k:1'),
   (25, 'snḏ·i', 'senedji', 'p:snḏ d d s:·i', 'snḏ:0-2 ·i:3'),
-  (26, 'qmꜣ·k', 'qemak', QMA + ' s:·k', 'qmꜣ:0-5 ·k:6'),
+  (26, 'qmꜣ·k', 'qemaek', QMA + ' s:·k', 'qmꜣ:0-5 ·k:6'),
   (27, 'šfšft·i', 'shefshefeti', SFSFT, 'šfšft:0-7 ·i:8'),
  ]},
 # 7 may the gods of the Duat fear me
 {'l': "fear · me · the-gods · of-the-Duat · fight(?)-they · (at)-their-gates · for-me",
  'i': "May the gods of the Duat fear me, and may they fight (?) for me at their gates.",
- 'n': "Budge's senṭ-nà is split into snḏ and n·i: snḏ n 'be afraid of', a sḏm·f with the dative before its noun subject, as in Spell 17. nṯrw is the flag three times; dwꜣt 'the Duat' is a six-rayed star (N14, approximate) with t and an open rectangle (O1, approximate), a direct genitive. ꜥbꜣ·sn is a stela (O26, approximate) with a low mound at its foot (coded N29, approximate), the vulture ꜣ and U15, and ·sn 'they' (the bolt, water n, plural strokes). Budge reads āba and renders 'fight'; the same printed group stands in the name Kher-aba in Spell 17, where Kher-aha, with the group ꜥḥꜣ 'fight', may be meant. Here too ꜥḥꜣ 'fight' would give Budge's sense, but the signs do not spell it, so the word is given as it stands, ꜥbꜣ, and the sense 'fight' is doubtful. ꜥrwt·sn 'their gates' is U15 for the arm ꜥ (as throughout this type), r, t, w, an open rectangle (O1, approximate) and plural strokes, with ·sn: the gate ꜥryt of Spell 147 in the plural (Budge's numeral 5 stands after r, and the word keeps line 4); no preposition is written before it ('at' is supplied; Budge supplies 'in'). ḥr·i 'for me, on my behalf' is the face with its stroke and ·i.",
+ 'n': "Budge's senṭ-nà is split into snḏ and n·i: snḏ n 'be afraid of', a sḏm·f with the dative before its noun subject, as in Spell 17. nṯrw is the flag three times; dwꜣt 'the Duat' is a six-rayed star (N14, approximate) with t and an open rectangle (O1, approximate), a direct genitive. ꜥbꜣ·sn is a stela (O26, approximate) with a low mound at its foot (coded N29, approximate), the vulture ꜣ and U15 for ꜥ as complements, and ·sn 'they' (the bolt, water n, plural strokes). Budge reads āba and renders 'fight'; the same printed group stands in the name Kher-aba in Spell 17, where Kher-aha, with the group ꜥḥꜣ 'fight', may be meant. Here too ꜥḥꜣ 'fight' would give Budge's sense, but the signs do not spell it, so the word is given as it stands, ꜥbꜣ, and the sense 'fight' is doubtful. ꜥrwt·sn 'their gates' is U15 for the arm ꜥ (as throughout this type), r, t, w, an open rectangle (O1, approximate) and plural strokes, with ·sn: the gate ꜥryt of Spell 147 in the plural (Budge's numeral 5 stands after r, and the word keeps line 4); no preposition is written before it ('at' is supplied; Budge supplies 'in'). ḥr·i 'for me, on my behalf' is the face with its stroke and ·i.",
  'words': [
   ((28, 0, 2),) + SND + ({'q': '0-1'},),
   ((28, 2, 4),) + NI + ({'q': '0:1'},),
@@ -133,9 +131,9 @@ UNITS = [
 # 10 weariness
 {'l': "strip-off(?)-I · weariness · hide · […] · then · do · as · say-they(?)",
  'i': "May I strip off (?) weariness and hide … ; then do as they say (?).",
- 'n': "The sentence is obscure; the words are given one by one. kf·i is k and f with a looped cord (V6, approximate) and U15 as classifiers, and ·i (Budge's numeral 6 stands after f, and the word keeps line 5): taken as kfi 'uncover, strip off', the cord perhaps marking cloth (Budge: kef, 'clothe'); doubtful. bꜣgꜣ is the foot b, the jabiru bꜣ (coded G29, approximate) with b written before it, the jar-stand g (W11, approximate), ꜣ, a squatting wrapped man (A7, approximate), the classifier of weariness, and the bird of bad things: the word bgꜣ of Spells 15 and 17, here spelled with bꜣ, as from bꜣgi 'be weary', 'weariness' or 'the weary one' (Budge: 'the feeble one'). imn 'hide' is the reed, the gaming board mn with n, a standing wrapped figure (A53, approximate) and the roll; after it Budge prints dots in his transliteration and his English, though no gap shows in the signs. irf 'then' is r and f, the enclitic particle. iri 'do' is the eye alone. mi 'as, like' is the milk jug in its net (W19, approximate) with the reed. Budge prints àn and sen as two words; they are joined as in·sn, the reed and water n with ·sn: in 'say' with its subject after it, 'as they say' (Budge: 'even as they'); doubtful.",
+ 'n': "The sentence is obscure; the words are given one by one. kf·i is k and f with a looped cord (V6, approximate) and U15 as classifiers, and ·i (Budge's numeral 6 stands after f, and the word keeps line 5): taken as the verb 'uncover, strip off' that the published parts file as kfꜣ (kfꜣ·n·i in Spell 125), here with no ꜣ written, the cord perhaps marking cloth (Budge: kef, 'clothe'); doubtful. bꜣgꜣ is the foot b, the jabiru bꜣ (coded G29, approximate) with b written before it, the jar-stand g (W11, approximate), ꜣ, a squatting wrapped man (A7, approximate), the classifier of weariness, and the bird of bad things: the word bgꜣ of Spells 15 and 17, here spelled with bꜣ, as from bꜣgi 'be weary', 'weariness' or 'the weary one' (Budge: 'the feeble one'). imn 'hide' is the reed, the gaming board mn with n, a standing wrapped figure (A53, approximate) and the roll; after it Budge prints dots in his transliteration and his English, though no gap shows in the signs. irf 'then' is r and f, the enclitic particle. iri 'do' is the eye alone. mi 'as, like' is the milk jug in its net (W19, approximate) with the reed. Budge prints àn and sen as two words; they are joined as in·sn, the reed and water n with ·sn: in 'say' with its subject after it, 'as they say' (Budge: 'even as they'); doubtful.",
  'words': [
-  (42, 'kf·i', 'kefi', 'p:k p:f d d s:·i', 'kfi:0-3 ·i:4'),
+  (42, 'kf·i', 'kefi', 'p:k p:f d d s:·i', 'kfꜣ:0-3 ·i:4'),
   (43, 'bꜣgꜣ', 'baga', 'c:b p:bꜣ p:g p:ꜣ d d', 'bgꜣ:0-5'),
   (44, 'imn', 'imen', 'p:i p:mn c:n d d', 'imn:0-4'),
   (45, 'irf', 'iref', 'p:r p:f', 'irf:0-1'),
@@ -152,7 +150,7 @@ UNITS = [
   (51, 'sḏmyw', 'sedjemyu', 'p:sḏm c:m p:y c:y p:w d', 'sḏm:0-5'),
   (52, 'ḫrw', 'kheru', 'p:ḫrw c:w d', 'ḫrw:0-2'),
   (53, 'ḫpyw', 'khepyu', 'p:ḫ p:p p:y c:y p:w d d', 'ḫpyw:0-6'),
-  (54, 'ntyw', 'netiu', 'p:n p:t p:y d d d', 'nty:0-5'),
+  (54, 'ntyw', 'netyu', 'p:n p:t p:y d d d', 'nty:0-5'),
   (55, 'm', 'em', 'p:m', 'm:0'),
   (56, 'šmsw', 'shemsu', 'p:šms c:s p:w d d', 'šmsw:0-4'),
   (57, 'n', 'en', 'p:n', 'ny:0'),
@@ -163,7 +161,7 @@ UNITS = [
 # 12 the god speaks with me
 {'l': "O-gods · speaks · the-god · with-me · hears-he · the-truth · (that)-have-said · I · to-him",
  'i': "O gods, the god is speaking with me: he hears the truth that I have spoken to him.",
- 'n': "nṯrw 'O gods' again. ḏdw is a tall upright (U28, approximate), which this type uses for ḏ, the hand d, w, the man with hand to mouth and a stroke: ḏd 'speak', a sḏm·f with a w that it does not need, perhaps for a wish, 'let the god speak' (Budge: 'speaketh'). nṯr 'the god' is the flag with the seated god. ḥnꜥ·i 'with me' is the wick ḥ, water n, U15 for ꜥ and ·i. sḏm·f is the ear (F21, approximate) with the owl m and ·f. mꜣꜥt 'truth' is the sickle mꜣ with U15 for ꜥ and t as complements, then the plinth mꜣꜥ (Aa11), the roll (Y1) and a stroke; Budge's numeral 8 stands after t, and the word keeps line 7. ḏd·n·i 'I have said' is the cobra-and-hand ligature, n and ·i: the relative form of the sḏm·n·f, 'which I have said', after mꜣꜥt; n·f 'to him' is water n with ·f. Truth spoken before the god is what the dead must bring.",
+ 'n': "nṯrw 'O gods' again. ḏdw is a tall upright (U28, approximate), which this type uses for ḏ, the hand d, w, the man with hand to mouth and a stroke: ḏd 'speak', a sḏm·f with a w that it does not need, perhaps for a wish, 'let the god speak' (Budge: 'speaketh'). nṯr 'the god' is the flag with the seated god. ḥnꜥ·i 'with me' is the wick ḥ, water n, U15 for ꜥ and ·i. sḏm·f is the ear (F21, approximate) with the owl m and ·f. mꜣꜥt 'truth' is the sickle mꜣ with U15 for ꜥ and t as complements, then the plinth mꜣꜥ (Aa11), the roll (Y1) and a stroke; Budge's numeral 8 stands after t, and the word keeps line 7. ḏd·n·i 'I have said' is the cobra-and-hand ligature, n and ·i: the relative form of the sḏm·n·f, 'which I have said', after mꜣꜥt (its feminine t, agreeing with mꜣꜥt, is not written); n·f 'to him' is water n with ·f. Truth spoken before the god is what the dead must bring.",
  'words': [
   (61, 'nṯrw', 'netjeru') + NTRW,
   (62, 'ḏdw', 'djedu', 'p:ḏ p:d p:w d d', 'ḏd:0-4'),
@@ -193,13 +191,13 @@ UNITS = [
   (73, 'wḏb', 'wedjeb', 'p:wḏ p:b d d', 'wdb:0-3'),
   (74, 'prrt', 'pereret', 'p:pr c:r p:r p:t d', 'pri:0-4'),
   (75, 'm', 'em', 'p:m', 'm:0'),
-  (76, 'rꜣ·k', 'rak', 'l:rꜣ d s:·k', 'rꜣ:0-1 ·k:2'),
+  (76, 'rꜣ·k', 'raek', 'l:rꜣ d s:·k', 'rꜣ:0-1 ·k:2'),
   (77, 'r·i', 'eri', 'p:r s:·i', 'r:0 ·i:1'),
  ]},
 # 15 may I see your forms
 {'l': "may-see · I · your-forms · of-yourself · be-keen(?) · I · (to)-your-might",
  'i': "May I see your own forms, may I grasp (?) your might.",
- 'n': "mꜣꜣ·i is the eye joined to the sickle mꜣ (U1), with ꜣ and ·i: mꜣꜣ 'see', a sḏm·f of wish. irw·k 'your forms' is the reed, the eye ir, w, the standing mummy (A53, approximate), Y1a, a stroke and ·k: irw 'form, shape', with no r written. ḏs·k 'yourself' is the cobra ḏ, the bolt s and ·k: irw·k ḏs·k 'your own forms'. Budge's numeral 9 stands before it. spd·i is the folded cloth s, a tall narrow wedge (coded the thorn spd, M44, approximate; Budge read it as q), the hand d, a pot (W24, approximate) and Y1a, and ·i: taken as spd 'be sharp, keen', of the mind, with bꜣw·k as its object, 'grasp' (Budge: seqeṭ, 'understand'); the reading and the sense are doubtful. bꜣw·k is the jabiru bꜣ (G29) three times, Y1a and a stroke, and ·k: bꜣw 'might', the manifest power of a god.",
+ 'n': "mꜣꜣ·i is the eye joined to the sickle mꜣ (U1), with ꜣ and ·i: mꜣꜣ 'see', a sḏm·f of wish. irw·k 'your forms' is the reed, the eye ir with r as complement, w, the standing mummy (A53, approximate), Y1a, a stroke and ·k: irw 'form, shape'. ḏs·k 'yourself' is the cobra ḏ, the bolt s and ·k: irw·k ḏs·k 'your own forms'. Budge's numeral 9 stands before it. spd·i is the folded cloth s, a tall narrow wedge (coded the thorn spd, M44, approximate; Budge read it as q), the hand d, a pot (W24, approximate) and Y1a, and ·i: taken as spd 'be sharp, keen', of the mind, with bꜣw·k as its object, 'grasp' (Budge: seqeṭ, 'understand'); the reading and the sense are doubtful. bꜣw·k is the jabiru bꜣ (G29) three times, Y1a and a stroke, and ·k: bꜣw 'might', the manifest power of a god.",
  'words': [
   (78, 'mꜣꜣ·i', 'maai', 'd p:mꜣ c:ꜣ s:·i', 'mꜣꜣ:0-2 ·i:3'),
   (79, 'irw·k', 'iruk', 'c:i p:ir c:r p:w d d d s:·k', 'irw:0-6 ·k:7'),
@@ -219,7 +217,7 @@ UNITS = [
   (87, 'rdwy·i', 'redwyi', 'l:rd d s:·i', 'rd:0-1 ·i:2'),
  ]},
 # 17 like the Lord to the Limit
-{'l': "may-be · I · there · like · the-Lord-to-the-Limit · upon · his-seat",
+{'l': "may-be · I · there · like · the-Lord-to-the-Limit · who-is-upon · his-seat",
  'i': "May I be there like the Lord to the Limit upon his throne.",
  'n': "wn·i is the hare wn with n and ·i: a sḏm·f of wnn 'be, exist'. im 'there' is the reed and the owl. mi 'like' is the milk jug in its net (W19, approximate) with the reed. nb-r-ḏr 'the Lord to the Limit' is the basket nb, r, the sign ḏr (M36, approximate) with r and the seated god, as in Spell 86: the creator, lord of all. ḥry 'who is upon' is the face ḥr with r, two strokes y and the sky (N1) as classifier: the nisba of ḥr; Budge's numeral 10 stands after r, and the word keeps line 9. st·f 'his seat' is the seat with t and the open rectangle (O1, approximate), no n written, as in line 3.",
  'words': [
@@ -227,19 +225,19 @@ UNITS = [
   (89, 'im', 'im', 'p:i p:m', 'im:0-1'),
   (90, 'mi', 'mi', 'p:mi c:i', 'mi:0-1'),
   (91, 'nb-r-ḏr', 'Neb-er-djer', 'p:nb p:r p:ḏr c:r d', 'nb-r-ḏr:0-4'),
-  (92, 'ḥry', 'heri', 'p:ḥr c:r p:y d', 'ḥry:0-3'),
+  (92, 'ḥry', 'hery', 'p:ḥr c:r p:y d', 'ḥry:0-3'),
   (93, 'st·f', 'setef', 'l:st c:t d s:·f', 'st:0-2 ·f:3'),
  ]},
 # 18 the gods of the Duat again
 {'l': "fear · me · the-gods · of-the-Duat · fight(?)-they · (at)-their-gates · for-me",
  'i': "May the gods of the Duat fear me, and may they fight (?) for me at their gates.",
- 'n': "The wish of line 4 again. snḏ n·i (the fear sign coded G54, approximate) and nṯrw dwꜣt as there. ꜥbꜣ·sn is written here without the vulture: the stela (O26, approximate), the low mound (N29, approximate) and U15, with ·sn; the sense 'fight' is Budge's and doubtful, as in line 4. ꜥrwt·sn has a different classifier, a narrow upright frame hanging from a wider top (coded O32, approximate; the readers could not identify it), with a stroke.",
+ 'n': "The wish of line 4 again. snḏ n·i (the fear sign coded G54, approximate) and nṯrw dwꜣt as there. ꜥbꜣ·sn is written here without the vulture: the stela (O26, approximate), the low mound (N29, approximate) and U15 for ꜥ, with ·sn; the sense 'fight' is Budge's and doubtful, as in line 4. ꜥrwt·sn has a different classifier, a narrow upright frame hanging from a wider top (coded O32, approximate; the readers could not identify it), with a stroke.",
  'words': [
   ((94, 0, 2),) + SND + ({'q': '0-1'},),
   ((94, 2, 4),) + NI + ({'q': '0:1'},),
   (95, 'nṯrw', 'netjeru') + NTRW,
   (96, 'dwꜣt', 'Duat', 'p:dwꜣ p:t d', 'dwꜣt:0-2'),
-  (97, 'ꜥbꜣ·sn', 'abasen', 'p:ꜥbꜣ d d s:·z s:n d', 'ꜥbꜣ:0-2 ·sn:3-5'),
+  (97, 'ꜥbꜣ·sn', 'abasen', 'p:ꜥbꜣ d c:ꜥ s:·z s:n d', 'ꜥbꜣ:0-2 ·sn:3-5'),
   (98, 'ꜥrwt·sn', 'arutsen', ARWT, 'ꜥryt:0-5 ·sn:6-8'),
   (99, 'ḥr·i', 'heri', 'p:ḥr d s:·i', 'ḥr:0-1 ·i:2'),
  ]},
@@ -277,11 +275,11 @@ UNITS = [
   (114, 'nṯrt', 'netjeret', 'p:nṯr c:t c:r p:t d', 'nṯrt:0-4'),
  ]},
 # 22 make me strong
-{'l': "make-strong(?)-they · me · against · the-one-who-does · harm-to-me",
- 'i': "May they make me strong (?) against him who would do me harm.",
- 'n': "Budge prints set'ami-sen-nà as one group; it is split into sḏmy·sn and n·i. sḏmy·sn is the folded cloth s, the tall upright U28 (approximate), read ḏ as in ḏdw (line 7), the owl m, two reeds y, then a small cross (Z9, approximate) over U15 as classifiers (under them Budge prints only a hyphen), and ·sn: a verb sḏmi is not otherwise known; Budge renders 'make strong', and it is translated so with a query. The same letters could be sḏm 'hear' written without the ear, 'may they listen to me'. Budge's numeral 12 stands after the owl, and the word keeps line 11. 'They' are probably the gods. ḥr 'against' (line 12) is the face with its stroke; iri nkn·i 'the one who does harm to me' as in line 5, with the same unidentified classifier (coded Z9, approximate).",
+{'l': "listen-they · to-me · against(?) · the-one-who-does · harm-to-me",
+ 'i': "May they listen to me against (?) him who would do me harm.",
+ 'n': "Budge prints set'ami-sen-nà as one group; it is split into sḏmy·sn and n·i. sḏmy·sn is the folded cloth s, the tall upright U28 (approximate), read ḏ as in ḏdw (line 7), the owl m, two reeds y, then a small cross (Z9, approximate) over U15 as classifiers (under them Budge prints only a hyphen), and ·sn: taken as sḏm 'hear, listen', spelled out with its three consonants and no ear; the two reeds y and the classifiers are not explained. sḏm n 'listen to' gives n·i, the dative 'to me', its use, and the gods who hear speech in line 6 and the god who hears the truth in line 7 point the same way. Budge reads set'ami and renders 'may they make me strong', a verb not otherwise known that would leave n·i without a use; the reading is doubtful. Budge's numeral 12 stands after the owl, and the word keeps line 11. 'They' are probably the gods. ḥr 'against' or 'concerning' (line 12) is the face with its stroke; iri nkn·i 'the one who does harm to me' as in line 5, with the same unidentified classifier (coded Z9, approximate).",
  'words': [
-  ((115, 0, 10), 'sḏmy·sn', 'sedjemysen', 'p:s p:ḏ p:m p:y c:y d d s:·z s:n d', 'sḏmi:0-6 ·sn:7-9', {'q': '0-1-2-3-4-5:6-7:8:9'}),
+  ((115, 0, 10), 'sḏmy·sn', 'sedjemysen', 'p:s p:ḏ p:m p:y c:y d d s:·z s:n d', 'sḏm:0-6 ·sn:7-9', {'q': '0-1-2-3-4-5:6-7:8:9'}),
   ((115, 10, 12),) + NI + ({'q': '0:1'},),
   (116, 'ḥr', 'her', 'p:ḥr d', 'ḥr:0-1'),
   (117, 'iri', 'iri', 'p:ir', 'ir:0'),
@@ -294,13 +292,13 @@ UNITS = [
  'words': [
   (119, 'im·f', 'imef', 'p:i p:m d s:·f', 'imi:0-2 ·f:3'),
   (120, 'iw', 'iu', 'l:iw c:w', 'iwi:0-1'),
-  (121, 'mꜣꜣ·f', 'maaf', 'd p:mꜣ c:ꜣ s:·f', 'mꜣꜣ:0-2 ·f:3'),
+  (121, 'mꜣꜣ·f', 'maaef', 'd p:mꜣ c:ꜣ s:·f', 'mꜣꜣ:0-2 ·f:3'),
   (122, 'bꜣgꜣ·i', 'bagai', 'c:b p:bꜣ c:ꜣ p:g p:ꜣ d d s:·i', 'bgꜣ:0-6 ·i:7'),
  ]},
 # 24 go and come
 {'l': "may-go · I · may-come · I · to · the-far-limits · of-the-sky",
  'i': "May I go and come to the far ends of the sky.",
- 'n': "šm·i is a block crossed by walking legs (coded T28, approximate; no code fits), taken as the sign of šm 'go', with the owl m and the legs, and ·i, as in Spell 86 (Budge: māśem-à). iwt·i is the walking legs, t, w and ·i: iwi 'come', here with t, the form of the sḏm·f this verb takes in wishes (Budge's numeral 13 stands before it). ḥnty is the wick ḥ, a slanting horn-like sign (coded F16, approximate; not read, as in the Hymn to Osiris), water n, t and two strokes y, with four classifiers the readers could not identify: two notched towers (coded O36, approximate) and two bars carrying knobbed uprights (coded U38, approximate). ḥnty is the word of the Hymn's 'span (of eternity)', here of space: 'the far end, the limit' (Budge: 'the remotest parts'). pt 'sky' is p, t and the sky sign, a direct genitive.",
+ 'n': "šm·i is a block crossed by walking legs (coded T28, approximate; no code fits), taken as the sign of šm 'go', with the owl m and the legs, and ·i, as in Spell 86 (Budge: māśem-à). iwt·i is the walking legs, t, w and ·i: iwi 'come', here written with t, as its infinitive is; taken as a sḏm·f parallel to šm·i, though the t is not explained (Budge's numeral 13 stands before it). ḥnty is the wick ḥ, a slanting horn-like sign (coded F16, approximate; not read, as in the Hymn to Osiris), water n, t and two strokes y, with four classifiers the readers could not identify: two notched towers (coded O36, approximate) and two bars carrying knobbed uprights (coded U38, approximate). ḥnty is the word of the Hymn's 'span (of eternity)', here of space: 'the far end, the limit' (Budge: 'the remotest parts'). pt 'sky' is p, t and the sky sign, a direct genitive.",
  'words': [
   (123, 'šm·i', 'shemi', 'p:šm c:m d s:·i', 'šm:0-2 ·i:3'),
   (124, 'iwt·i', 'iuti', 'l:iw p:t c:w s:·i', 'iwi:0-2 ·i:3'),
@@ -325,7 +323,7 @@ UNITS = [
 # 26 so that the gods fear me
 {'l': "so-that(?) · fear · me · the-gods · of-the-Duat · fight(?)-they · (at)-their-gates · for-me",
  'i': "so that the gods of the Duat may fear me and fight (?) for me at their gates,",
- 'n': "ḥr is the face with its stroke, here before snḏ: taken as 'so that' (?), the preposition with the verb after it (Budge: 'that'); doubtful. The rest repeats lines 4 and 10: snḏ n·i (the fear sign coded G54, approximate, the readers unsure whether it is a goose or a lying animal), nṯrw dwꜣt, ꜥbꜣ·sn with the stela (O26, approximate), ꜥrwt·sn, ḥr·i.",
+ 'n': "ḥr is the face with its stroke, here before snḏ: taken as 'so that' (?), the preposition with the verb after it (Budge: 'that'); doubtful: ḥr with the infinitive, 'while the gods of the Duat fear me', is also possible. The rest repeats lines 4 and 10: snḏ n·i (the fear sign coded G54, approximate, the readers unsure whether it is a goose or a lying animal), nṯrw dwꜣt, ꜥbꜣ·sn with the stela (O26, approximate), ꜥrwt·sn, ḥr·i.",
  'words': [
   (136, 'ḥr', 'her', 'p:ḥr d', 'ḥr:0-1'),
   ((137, 0, 2),) + SND + ({'q': '0-1'},),
@@ -338,7 +336,7 @@ UNITS = [
  ]},
 # 27 when they see your feast
 {'l': "when-see · they · your-feast(?) · for-me",
- 'i': "when they see the feast (?) you give me.",
+ 'i': "when they see your feast (?) for me.",
  'n': "mꜣꜣ·sn is the eye with the sickle, ꜣ and ·sn: a sḏm·f, 'when they see'. Budge prints ḥeb-k-nà as one group; it is split into ḥb·k and n·i. ḥb·k is the wick ḥ, the festival basin ḥb (W3) with b, then a bird (G38, approximate) and a fish (K1) over plural strokes as classifiers, and ·k: taken as ḥb 'feast', the classifiers naming the fowl and fish of the meal, 'your feast for me'. Budge reads the bird and the fish as words ('that thou hast given birds and fish to me') but prints no transliteration under them; read as classifiers, they need no translation of their own. Budge's numeral 15 stands after b, and the word keeps line 14.",
  'words': [
   (143, 'mꜣꜣ·sn', 'maasen', 'd p:mꜣ c:ꜣ s:·z s:n d', 'mꜣꜣ:0-2 ·sn:3-5'),
@@ -362,13 +360,13 @@ UNITS = [
 # 29 my forms as his forms
 {'l': "(iw) · have-made · I · my-forms · as · his-forms · in · his-coming · his-going-forth · to · Busiris",
  'i': "I have made my forms as his forms, when he comes and goes forth to Busiris.",
- 'n': "iw is the reed and the chick, opening the statement. ir·n·i 'I have made' is the eye, n and ·i, the sḏm·n·f. irw·i and irw·f 'my forms, his forms' are spelled as irw·k in line 8 (Budge's numeral 16 stands before irw·i): to make one's forms like a god's is to take on his shape. m 'in'. iwt·f 'his coming' is the walking legs, w, t and ·f, the infinitive of iwi; pr·f 'his going forth' is the house plan, r, the legs and ·f, the infinitive of pri, joined without 'and'. r ḏdw 'to Busiris' as in line 2. 'He' is the god addressed, here perhaps Osiris, whose city Busiris is.",
+ 'n': "iw is the reed and the chick, opening the statement. ir·n·i 'I have made' is the eye, n and ·i, the sḏm·n·f. irw·i and irw·f 'my forms, his forms' are spelled as irw·k in line 8 but without r (Budge's numeral 16 stands before irw·i): to make one's forms like a god's is to take on his shape. m 'in'. iwt·f 'his coming' is the walking legs, w, t and ·f, the infinitive of iwi; pr·f 'his going forth' is the house plan, r, the legs and ·f, the infinitive of pri, joined without 'and'. r ḏdw 'to Busiris' as in line 2. 'He' is the god addressed, here perhaps Osiris, whose city Busiris is.",
  'words': [
   (153, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   (154, 'ir·n·i', 'ireni', 'p:ir p:n s:·i', 'ir:0 sḏm·n·f:1 ·i:2'),
   (155, 'irw·i', 'irui', 'c:i p:ir p:w d d d s:·i', 'irw:0-5 ·i:6'),
   (156, 'm', 'em', 'p:m', 'm:0'),
-  (157, 'irw·f', 'iruf', 'c:i p:ir p:w d d d s:·f', 'irw:0-5 ·f:6'),
+  (157, 'irw·f', 'iruef', 'c:i p:ir p:w d d d s:·f', 'irw:0-5 ·f:6'),
   (158, 'm', 'em', 'p:m', 'm:0'),
   (159, 'iwt·f', 'iutef', 'l:iw c:w p:t s:·f', 'iwi:0-2 ·f:3'),
   (160, 'pr·f', 'peref', 'p:pr c:r d s:·f', 'pri:0-2 ·f:3'),
@@ -395,13 +393,13 @@ UNITS = [
  ]},
 # 32 so may he give fear
 {'l': "so · give-he · my-fear · create-he · my-dread",
- 'i': "So may he set the fear of me abroad, may he create the dread of me.",
+ 'i': "So may he give out the fear of me, may he create the dread of me.",
  'n': "The wish of line 3, now with 'he': iḫ di·f snḏ·i qmꜣ·f šfšft·i. di·f is the arm with the loaf (D37, approximate) and ·f. snḏ·i has the fear sign coded G54 (approximate). qmꜣ·f has the hooked stick over the vulture (T14, approximate) and the clump with a bird (M15, approximate), as before. šfšft·i has the small head on a base (coded F7, approximate). Budge takes iḫ as 'how' and the whole as an exclamation ('How hath he given fear of me!'); as elsewhere, iḫ before a sḏm·f brings in a wish.",
  'words': [
   (169, 'iḫ', 'ikh', 'p:i p:ḫ d', 'iḫ:0-2'),
   (170, 'di·f', 'dif', 'p:di s:·f', 'rdi:0 ·f:1'),
   (171, 'snḏ·i', 'senedji', 'p:snḏ d d s:·i', 'snḏ:0-2 ·i:3'),
-  (172, 'qmꜣ·f', 'qemaf', QMA + ' d s:·f', 'qmꜣ:0-6 ·f:7'),
+  (172, 'qmꜣ·f', 'qemaef', QMA + ' d s:·f', 'qmꜣ:0-6 ·f:7'),
   (173, 'šfšft·i', 'shefshefeti', SFSFT, 'šfšft:0-7 ·i:8'),
  ]},
 # 33 fear me, fight for me
@@ -434,7 +432,7 @@ UNITS = [
   (189, 'ḥꜥw', 'hau', 'p:ḥ p:ꜥ d d d', 'ḥꜥw:0-4'),
  ]},
 # 35 whom Atum created
-{'l': "I · (am)-one · of · those · of · spirits · who-are-in · the-radiance · has-created · Atum · himself",
+{'l': "I · (am)-one · of · those · of · spirits · who-are-in · the-radiance · (whom)-has-created · Atum · himself",
  'i': "I am one of those spirits who are in the radiance, whom Atum himself created",
  'n': "ink wꜥ m nw n ꜣḫw imyw ꜣḫw as in line 15; here ꜣḫw 'spirits' is the ibis with the hatched disc and the squatting figure (A52, approximate), its w not written. Budge's qemam and en are joined here as qmꜣ·n: qmꜣ (the hooked stick over the vulture coded T14, approximate) with water n, which Budge's numeral 20 separates from it at the head of line 20. It is the relative form of the sḏm·n·f, 'whom … created', with its subject after it. tm 'Atum' is t over a low sign with cross-bars, the sledge tm (U15; Budge: Tem), and the seated god. ḏs·f 'himself' is the cobra ḏ, the folded cloth s and ·f.",
  'words': [
@@ -446,13 +444,13 @@ UNITS = [
   (195, 'ꜣḫw', 'akhu', AXW, 'ꜣḫ:0-2'),
   (196, 'imyw', 'imyu', 'c:i p:im c:m p:w d', 'imy:0-4'),
   (197, 'ꜣḫw', 'akhu', 'l:ꜣḫ p:w d', 'ꜣḫw:0-2'),
-  ([198, 199], 'qmꜣ·n', 'qeman', QMA + ' d p:n', 'qmꜣ:0-6 sḏm·n·f:7'),
+  ([198, 199], 'qmꜣ·n', 'qemaen', QMA + ' d p:n', 'qmꜣ:0-6 sḏm·n·f:7'),
   (200, 'tm', 'Atum', 'c:t p:tm d', 'itm:0-2'),
   (201, 'ḏs·f', 'djesef', 'p:ḏ p:s s:·f', 'ḏs:0-1 ·f:2'),
  ]},
 # 36 from the blossoms of his eye
 {'l': "who-came-into-being · from · the-blossoms(?) · of-his-eye · has-made-come-into-being · he · has-made-spirits · he · distinguishes · he · their-faces · in · their-being · with-him",
- 'i': "and who came into being from the blossoms (?) of his eye, whom he has brought into being, whom he has made spirits, whose faces he has set apart (?) while they are with him.",
+ 'i': "and who came into being from the blossoms (?) of his eye, whom he has brought into being, whom he has made spirits, whose faces he sets apart (?) while they are with him.",
  'n': "ḫprw is the scarab with r, w and a stroke: the plural participle of ḫpr, 'who came into being'. wnbw is the hare wn with n, the foot b, w, a plant with flared heads (coded M2, approximate) and plural strokes: wnb 'flower, blossom', 'the blossoms of his eye', a direct genitive; what it means is not clear (Budge: 'the eyelashes'), and the sense is doubtful. irt·f 'his eye' is the eye alone with t, a stroke and ·f (Budge reads maat, the other word for 'eye', but no sickle is printed). sḫpr·n·f is the folded cloth s, the scarab with r, n and ·f: the causative of ḫpr, 'he has made come into being', and sꜣḫ·n·f is the bolt s, the ibis ꜣḫ with ḫ and Y1a, n and ·f: 'he has made (them) spirits'; both are taken as relative forms after ꜣḫw. ṯni·f is t, n, two strokes y, the clump with a bird (M15, approximate) and Y1a, and ·f: ṯni 'be distinguished, set apart', written with t, as in Spell 86, here with an object, 'he distinguishes their faces' (Budge: 'he maketh to be distinguished'); doubtful. ḥrw·sn 'their faces' is the face with two strokes, and ·sn with two strokes only. m wnn·sn ḥnꜥ·f 'in their being with him': wnn is the hare with n twice, the infinitive.",
  'words': [
   (202, 'ḫprw', 'kheperu', 'p:ḫpr c:r p:w d', 'ḫpr:0-3'),
@@ -484,7 +482,7 @@ UNITS = [
  'n': "sr·sn is the folded cloth s and r as complements of a long-necked animal, the giraffe sr (E27, approximate), with a kneeling man with an arm before his face (A2, approximate), and ·sn written without plural strokes: sr 'foretell, announce', as in Spell 15 (Budge: 'They do homage to him'). s is the bolt over two strokes: taken as the dependent pronoun 'him', written s as in later texts. Budge prints s with dots and renders it '[as]' in brackets; it is doubtful. pr·f 'he comes forth' is the house plan, r, the legs and ·f, a sḏm·f; ꜣḫt 'the horizon' is the sun between two hills with t and the open rectangle (O1, approximate). 'They' are the gods of the next sentence.",
  'words': [
   (218, 'sr·sn', 'sersen', 'c:s c:r p:sr d s:·z s:n', 'sr:0-3 ·sn:4-5'),
-  (219, 's', 'se', 'p:z d', 'sw:0-1'),
+  (219, 's', 'es', 'p:z d', 'sw:0-1'),
   (220, 'pr·f', 'peref', 'p:pr c:r d s:·f', 'pri:0-2 ·f:3'),
   (221, 'm', 'em', 'p:m', 'm:0'),
   (222, 'ꜣḫt', 'akhet', 'l:ꜣḫt c:t d', 'ꜣḫt:0-2'),
@@ -503,15 +501,15 @@ UNITS = [
   (229, 'ḥnꜥ·f', 'henaf') + HNAF,
  ]},
 # 40 one among the worms
-{'l': "I · (am)-one · among · the-worms · has-created · the-eye · of-the-Lord · the-One",
+{'l': "I · (am)-one · among · the-worms · (which)-has-created · the-eye · of-the-Lord · the-One",
  'i': "I am one among the worms which the eye of the Lord, the One, created.",
- 'n': "wꜥ 'one' has the seated god (A40, approximate) here. fntw 'the worms' is f, n, t, w and wavy worms (coded I14, approximate) over plural strokes: fnt 'worm, snake'. Budge's qemam and en are joined as qmꜣ·n, the relative form of line 19, 'which … created'; here the hooked stick (T14, approximate) stands before the vulture, and the flat m (Aa15) is in Budge's square brackets, his restoration of a damaged place. irt 'the eye' is the eye with t and a stroke (Budge: maat); nb 'the Lord' is the basket; wꜥ 'the One' with the seated god, as above, in apposition. The creator's eye is the power that went out from him; to be made by it, even as a worm, is to belong to the first creation.",
+ 'n': "wꜥ 'one' has the seated god (A40, approximate) here. fnṯw 'the worms' is f, n, t, w and wavy worms (coded I14, approximate) over plural strokes: fnṯ 'worm, snake', written with t for ṯ as in later copies. Budge's qemam and en are joined as qmꜣ·n, the relative form of line 19, 'which … created'; here the hooked stick (T14, approximate) stands before the vulture, and the flat m (Aa15) is in Budge's square brackets, his restoration of a damaged place. irt 'the eye' is the eye with t and a stroke (Budge: maat); nb 'the Lord' is the basket; wꜥ 'the One' with the seated god, as above, in apposition. The creator's eye is the power that went out from him; to be made by it, even as a worm, is to belong to the first creation.",
  'words': [
   (230, 'ink', 'inek', 'p:in p:k d', 'ink:0-2'),
   (231, 'wꜥ', 'wa', 'p:wꜥ d c:ꜥ d', 'wꜥ:0-3'),
   (232, 'm', 'em', 'p:m', 'm:0'),
-  (233, 'fntw', 'fenetu', 'p:f p:n p:t p:w d d', 'fnt:0-5'),
-  ([234, 235], 'qmꜣ·n', 'qeman', 'c:q p:qmꜣ c:ꜣ c:m d d p:n', 'qmꜣ:0-5 sḏm·n·f:6'),
+  (233, 'fnṯw', 'fenetju', 'p:f p:n p:t p:w d d', 'fnṯ:0-5'),
+  ([234, 235], 'qmꜣ·n', 'qemaen', 'c:q p:qmꜣ c:ꜣ c:m d d p:n', 'qmꜣ:0-5 sḏm·n·f:6'),
   (236, 'irt', 'iret', 'p:ir p:t d', 'irt:0-2'),
   (237, 'nb', 'neb', 'p:nb', 'nb:0'),
   (238, 'wꜥ', 'wa', 'p:wꜥ d c:ꜥ d', 'wꜥ:0-3'),
@@ -519,7 +517,7 @@ UNITS = [
 # 41 before Isis
 {'l': "see · not · had-come-into-being · Isis · not-yet · had-been-born · Horus",
  'i': "See, Isis had not yet come into being, Horus had not yet been born,",
- 'n': "istw 'see' as in line 21. n 'not' is a flat line with a small hump (coded the negative arms D35, approximate); Budge's numeral 23 stands before it. Budge's χeper and en are joined as ḫpr·n, the scarab with r and water n: n ḫpr·n ꜣst, the negative n with the sḏm·n·f, here of the past, 'Isis had not come into being' (Budge: 'not having come into existence'). mst is the three hanging fox skins ms (F31, approximate) with s and t: msi 'give birth', in the sḏmt·f, which after n means 'not yet'; the n of the first clause serves for both, 'Horus had not yet been born'. ꜣst 'Isis' as in line 11; ḥr 'Horus' is the falcon with the seated god. The speaker existed before the family of Osiris.",
+ 'n': "istw 'see' as in line 21. n 'not' is a flat line with a small hump (coded the negative arms D35, approximate); Budge's numeral 23 stands before it. Budge's χeper and en are joined as ḫpr·n, the scarab with r and water n: n ḫpr·n ꜣst, the negative n with the sḏm·n·f, here of the past, 'Isis had not come into being' (Budge: 'not having come into existence'). mst is the three hanging fox skins ms (F31, approximate) with s and t: msi 'give birth', in the sḏmt·f, which after n means 'not yet'; no second n is written (Budge supplies '[not]'), and the n of the first clause is taken to serve for both, 'Horus had not yet been born'; doubtful. ꜣst 'Isis' as in line 11; ḥr 'Horus' is the falcon with the seated god. The speaker existed before the family of Osiris.",
  'words': [
   (239, 'istw', 'isetu', 'p:i p:s p:t p:w', 'ist:0-3'),
   (240, 'n', 'en', 'p:n', 'n:0'),
@@ -531,7 +529,7 @@ UNITS = [
 # 42 I had grown strong
 {'l': "(iw)-I · had-grown-firm · I · (iw)-I · had-grown-old(?) · I · was-distinguished · I · more-than · those-who-are-among · the-spirits · who-came-into-being · with-him",
  'i': "when I had grown firm and had grown old (?), and I was more distinguished than those among the spirits who came into being with him.",
- 'n': "iw·i is the reed, the chick w and ·i, twice. srwd·i is the folded cloth s, r, w, the hand d (D46, approximate) and a looped cord with a stick through it (coded T12, approximate), the classifier of rwd 'be firm', with Y1a and ·i: srwd, the causative 'make firm', here 'I had grown firm' (Budge: 'I had become strong'). snḫḫw·i is s, n, the placenta ḫ twice, w, an old man leaning on a stick (A19, approximate) and ·i: a verb snḫḫ is not known to this edition; the old man as classifier gives Budge's sense 'grow old', which is followed with a query. ṯni·kwi is t, n, two strokes y, the clump with a bird (M15, approximate) and Y1a, with the stative ending ·kwi: 'I was distinguished'; Budge's numeral 24 stands after k, and the word keeps line 23. r 'than': the comparative after a verb of quality. imyw 'those who are among' is the planks im with m and w and a stroke (no reed); ꜣḫw 'the spirits'; ḫprw ḥnꜥ·f as in line 22.",
+ 'n': "iw·i is the reed, the chick w and ·i, twice. srwd·i is the folded cloth s, r, w, the hand d (D46, approximate) and a looped cord with a stick through it (coded T12, approximate), the classifier of rwd 'be firm', with Y1a and ·i: srwd, the causative 'make firm', here with no object, taken as 'I had grown firm' (perhaps 'I had made (myself) firm'; Budge: 'I had become strong'). iw·i followed by a verb with its own ·i is not the classical pattern (a stative would be expected); both clauses are taken as past states, after the clause before. snḫḫw·i is s, n, the placenta ḫ twice, w, an old man leaning on a stick (A19, approximate) and ·i: a verb snḫḫ is not known to this edition; the old man as classifier gives Budge's sense 'grow old', which is followed with a query. ṯni·kwi is t, n, two strokes y, the clump with a bird (M15, approximate) and Y1a, with the stative ending ·kwi: 'I was distinguished'; Budge's numeral 24 stands after k, and the word keeps line 23. r 'than': the comparative after a verb of quality. imyw 'those who are among' is the planks im with m and w and a stroke (no reed); ꜣḫw 'the spirits'; ḫprw ḥnꜥ·f as in line 22.",
  'words': [
   (246, 'iw·i', 'iui', 'p:i p:w s:·i', 'iw:0-1 ·i:2'),
   (247, 'srwd·i', 'serudi', 'p:s p:r p:w p:d d d s:·i', 'srwd:0-5 ·i:6'),
@@ -553,18 +551,18 @@ UNITS = [
   (257, 'ḫꜥ·kwi', 'khakwi', 'p:ḫꜥ c:ꜥ d s:·k s:w s:i', 'ḫꜥ:0-2 ·kwi:3-5'),
   (258, 'm', 'em', 'p:m', 'm:0'),
   (259, 'bik', 'bik', 'p:b p:i p:k d d', 'bik:0-4'),
-  (260, 'nṯry', 'netjeri', 'p:nṯr c:t c:r p:y d', 'nṯri:0-4'),
+  (260, 'nṯry', 'netjery', 'p:nṯr c:t c:r p:y d', 'nṯri:0-4'),
  ]},
 # 44 Horus ennobled me
 {'l': "has-ennobled · me · Horus · as · his-ba · to · take · his-things · to · Osiris · to · the-Duat",
  'i': "and Horus has ennobled me as his ba, to carry his things to Osiris, to the Duat.",
- 'n': "Budge prints sāḥ-nuà as one group; it is split into sꜥḥ·n and wi. sꜥḥ·n is the bolt s, the wick ḥ crossed by U15 for ꜥ (as in ḥꜥw, line 19), the standing mummy (A53, approximate), Y1a and water n: the sḏm·n·f of sꜥḥ 'ennoble, make dignified'. wi 'me' is the chick w and the seated man, the dependent pronoun; as the rule requires, the pronoun object stands before the noun subject, ḥr 'Horus'. m bꜣ·f 'as his ba' is the incense bowl (R7), not read, the ram bꜣ (E10), a stroke and ·f (Budge's f is printed broken). r iṯt 'to take' is r with the infinitive of iṯi 'take, carry off': the tether with legs iṯ (V15), t and U15. ḫt·f 'his things' is the placenta, t, the roll and a stroke, and ·f. n wsir 'to Osiris' is the preposition n, 'to'. r dwꜣt 'to the Duat' is r with the star (N14, approximate), ꜣ, t and the open rectangle (O1, approximate). The sentence runs on to the end of this part; the next part begins 'He has spoken to Rwty' (Budge: 'the Double Lion-god'). As the ba of Horus the dead man is his messenger to his father Osiris below.",
+ 'n': "Budge prints sāḥ-nuà as one group; it is split into sꜥḥ·n and wi. sꜥḥ·n is the bolt s, the wick ḥ crossed by U15 for ꜥ (as in ḥꜥw, line 19), the standing mummy (A53, approximate), Y1a and water n: the sḏm·n·f of sꜥḥ 'ennoble, make dignified'. wi 'me' is the chick w and the seated man, the dependent pronoun; as the rule requires, the pronoun object stands before the noun subject, ḥr 'Horus'. m bꜣ·f 'as his ba' is the incense bowl (R7), not read, the ram bꜣ (E10), a stroke and ·f (Budge's f is printed broken). r iṯt 'to take' is r with the infinitive of iṯi 'take, carry off': the tether with legs iṯ (V15), t and U15. ḫt·f 'his things' is the placenta, t, the roll and a stroke, and ·f. n wsir 'to Osiris' is the preposition n, 'to'. r dwꜣt 'to the Duat' is r with the star (N14, approximate), ꜣ, t and the open rectangle (O1, approximate). The sentence runs on to the end of this part; the next part goes on with what he says to the double lion god (Budge: Rereti (?)). As the ba of Horus the dead man is his messenger to his father Osiris below.",
  'words': [
   ((261, 0, 6), 'sꜥḥ·n', 'sahen', 'p:z p:ḥ p:ꜥ d d p:n', 'sꜥḥ:0-4 sḏm·n·f:5', {'q': '0-1*2-3-4-5'}),
   ((261, 6, 8), 'wi', 'wi', 'p:w d', 'wi:0-1', {'q': '0-1'}),
   (262, 'ḥr', 'Horus', 'l:ḥr d', 'ḥr:0-1'),
   (263, 'm', 'em', 'p:m', 'm:0'),
-  (264, 'bꜣ·f', 'baf', 'd l:bꜣ d s:·f', 'bꜣ:0-2 ·f:3'),
+  (264, 'bꜣ·f', 'baef', 'd l:bꜣ d s:·f', 'bꜣ:0-2 ·f:3'),
   (265, 'r', 'er', 'p:r', 'r:0'),
   (266, 'iṯt', 'itjet', 'p:iṯ p:t d', 'iṯi:0-2'),
   (267, 'ḫt·f', 'khetef', 'p:ḫ p:t d d s:·f', 'ḫt:0-3 ·f:4'),

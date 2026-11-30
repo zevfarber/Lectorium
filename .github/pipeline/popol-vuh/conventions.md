@@ -207,6 +207,15 @@ Ximénez's paragraphs and headings.
 | Icoꜫih, Raxa Icoꜫih (027) | Ik'oq'ih, Green Ik'oq'ih | Ik'oq'ih, Green Ik'oq'ih (mt Ik'oq'ij, as 025's Iꜭoꜫih) | morning star as a name |
 | camovabal (027) | thanksgiving | your thanksgiving (mt k'amowab'al) | — |
 | Cabauil (capitalised, 027) | god | the god (as 001.25) | God |
+| Chi Pixab (028) | Chi Pixab | Chi Pixab (glossed once 'At the Counsel'; mt Chi Pixab') | — |
+| popon (028) | took-counsel | took counsel (mt popon) | held a council |
+| meuahic; ahmeva (028) | fasting; fasters | a great fast; the ones who fasted (mt mewajik, ajmewa) | — |
+| Euabal Zivan (028) | Euabal Zivan | Euabal Zivan, the Ravine of Hiding (Brasseur's sense; mt Ewab'al Siwan) | — |
+| Pavlix / Paavlix, Patohil, Pahacaviꜩ (028) | as written | Pauilix, Patohil, Pahacauitz (mt by the letters) | Pavilix, Pahacavitz |
+| Hacaviꜩ (028, with v) | Hacauitz | Hacauitz (house, as 026; mt Jakawitz) | Hacavitz |
+| caꜫha (028) | caq'ha(?) | a great caq'ha (?) (word kept; Brasseur 'maison de feu' / 'pyramid' and 'red house' only in the note; mt kaq'ja) | pyramid, red house in `i` |
+| Zaquiribal (028) | Dawning-place | the Place of Dawning | — |
+| Amac Tan, Amac Vquincat (028) | names kept | Amac Tan, Amac Vquincat (mt Amaq' Tan, Amaq' Ukinkat) | — |
 
 ## Notes (`n`)
 

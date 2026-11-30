@@ -82,3 +82,54 @@ For the glosser:
 - style: 12 (changes 2, 3, 5, 8, 11, 12, 15, 16, 17, 18, 20, 22)
 - total changes: 22 (27 field edits, of which 2 are mt entries; no `t` changed)
 - refused: 9
+
+## Pass 2
+
+I re-read all 54 units fresh after pass 1's 27 field edits: K'iche' against `l` word by word, `l` against `i`, every note's labels against the forms, the couplets, and every mt. I re-ran the pass-1 mt comparison against 001–027 by script. I checked all 74 entries of gloss.json and its 9 `__broaden__` entries against the units, the pass-1 rulings, novel-forms.json, known-forms.json and popol-vuh-glossary.json, by script and by hand. For every known form in this part I compared its mt with the modern forms of its published (or broadened) entry by script, and read the entry against this part's use where the sense differs. I read Brasseur 1861 (OCR l. 29760–30200) again only to verify quotations in the gloss. No modern translation was opened or recalled.
+
+I made the edits with one script: `json.load`, exact replacements each asserted unique (some entries rewritten whole), `json.dump(ensure_ascii=False, indent=1)`. The script asserted that:
+- the gloss keys are exactly novel-forms.json's 74 plus `__broaden__`;
+- every novel entry's modern form is an mt of that token (case ignored);
+- every broadening begins with the published entry copied whole plus " · ".
+
+The script also checked that, after the broadenings, every mt of every known form is a modern form in its published or broadened entry. units.json was not changed in this pass.
+
+### Checks run
+- **Units after pass 1.** The edits read cleanly in context: U4's active xꜭha, U9's 'meal', U12's 'winding (?)', U17's Kaqixja, U21's koj and 'we stay', U28's caq'ha (?), U34's x- + euax, U40's 'so they said', U47's l without the stray mark, U49's house couplet, U51's qu- + ecam. On the second read I found nothing new in l, i, n or mt. The mt comparison still finds only coyobeh koyob'ej (ruling 9 of pass 1).
+- **Gloss: modern forms.** 73 of 74 novel entries agree with the mt. caquixha still had Kakixja (gloss change 1). Every known form's mt is covered by its published entry or a broadening.
+- **Gloss: pass-1 rulings carried in.** koj for ꜭoh: the published ꜭoh entry already has "koj — we; coh 'we' … in ꜭoh ꜭha" (025), so no broadening is needed. Kaqixja: not carried (change 1). quecam qu- + ecam: not carried (que + kam 'take', change 2). xeuax x- + euax: not carried (e- 'they', change 3). caꜫha: not carried ('red house', change 4). The xꜭha broadening 'it was said (to)': dropped (change 12).
+- **Gloss: morphology and invented forms.** xtacatob was analysed with "taqatob' (Brasseur's print)", a modern form taken from Brasseur, which also contradicted the mt (change 5). caꜫha had "kaq' 'red'", but red is kaq (008) (change 4). eval was "the root of ewaxib'al"; the root is ew (change 6). vcanahic's example parsed vcanahic v nabe as one phrase, against U28 (change 8). The rest hold, including the -inaq perfects, the -ax passives, -ab'al / -ib'al, the x- + k- of xcoyobeh, and kub'ukux, ilow, yakataj, b'okotaj.
+- **Gloss: general to the form.** chami named the line break, and cabavil named the line start where its -vil falls (changes 9, 10). The bu of cubucuxinac, the struck letters of cubar and the ink blot of ahauax are each the form's only spelling, so they stay.
+- **Brasseur quotations in the gloss.** These hold: 'tinrent conseil', 'épiant', 'nous nous sommes séparés', 'qu'ils sentaient', 'roulées sur les sables', 'Pierres rangées', 'arrachés', 'sables', 'l'eau s'étant partagée', hu uq, 'un peu d'eau qu'ils avalaient', 'ramassés', 'jeûne', 'les jeûneurs', gekumal, 'en quelque lieu secret', 'si nous étions pris par l'ennemi', 'forcés de sortir', 'se chargeant de son dieu', 'avec ordre', 'grande pyramide', x-euax, 'pour être caché', ch'uchax, 'abri secret', qunabal, 'ville de Tan', Amag Uquincat, 'ils s'étaient arrêtés', 'repos', r'ogeh, 'les gémissements', 'la clarté à venir', 'se couvrirent de confusion', 'une grande angoisse', 'se sentant abattus', ilonic, 'Comment donc', 'il n'y avait point à soulager leurs cœurs', 'assis', quxlab, 'dans le froid', 'pensée', 'fatigués, abattus', qu'ekam, 'qu'ils portent', cu chaxic, 'planches', the tillandsia note, 'célébrèrent', gab 'puissance'. Wrong: pavlix made Brasseur say the manuscript "may be a slip for Pauliz", but he says the manuscript writes Pauliz and asks whether that is a slip (change 7). zic's 'le sanglottement de voix' dropped his '(leurs)' (change 11).
+- **The nine broadenings.** All nine old parts are the published entries copied whole (checked by script). New readings: ꜩalam 'plank', aꜩiac 'hanging moss', coc 'a short way', zic 'cry', cab 'strength', cobizah 'exalt', cubulic 'at rest' and coyobeh koyob'ej agree with the units. xꜭha 'it was said (to)' is not a new sense: the form is the active 'said' of the published entry (pass-1 change 1), so it is dropped. No missing broadening: ꜩac 'wall' (015), va 'food', xcoh 'was put', ꜭoh koj, caam 'carry', huna 'one', ꜫuz 'delight', cuch 'join', canah 'leave, stay', nao 'feel' and catat 'burning' are already in the published entries.
+
+### Units: changes
+None.
+
+### Gloss: changes (entry · severity · what was wrong · what was done)
+1. **caquixha · minor.** Kakixja, against the units' Kaqixja (pass-1 change 9) and 025's Kaqixaja. Now Kaqixja, with kaqix 'macaw' as in Vucub Caquix.
+2. **quecam · minor.** "ke 'they' + kam 'take, carry'", against Brasseur's qu'ekam, which the entry itself quotes, and against pass-1 change 21. Rewritten: k- 'they' (written qu, before a vowel) + ekam 'carry', the root of rekaxik.
+3. **xeuax · minor.** "x- completive + e- 'they' + ew". It is x- + ew + -ax, the same word as xevax (pass-1 change 14). Rewritten.
+4. **caꜫha · minor.** "(guess) red house; kaq' 'red'", an invented modern form (red is kaq), and against pass-1 ruling 2. Rewritten: the meaning is unknown, the letters fit neither kaq 'red' nor q'aq' 'fire', with Brasseur's 'maison de feu', 'grande pyramide' and volcancito, and the word is kept in K'iche' in the English.
+5. **xtacatob · minor.** "x- + taqatob' (Brasseur's print)" gave a modern form taken from Brasseur that is not the mt, and said "x-taqatob in his print" twice. Now x- + takatob', not otherwise known, with his x-taqatob once.
+6. **eval · minor.** "the root of ewaxib'al": eval is ew + -al. Now "from ew 'hide', the root of ewaxib'al".
+7. **pavlix · minor.** Misreported Brasseur's note. Now: the manuscript writes it Pauliz, and he asks whether this is a copyist's slip.
+8. **vcanahic · minor.** The example "vcanahic v nabe 'its first leaving'" joined the two halves of U28 wrongly. Now "Cholom vcanahic 'its leaving in order'".
+9. **chami · style.** Named the line break of one occurrence. Removed.
+10. **cabavil · style.** "where the -vil falls at a line start" pinned the entry to one line. Now "written with v".
+11. **zic (broadening) · style.** 'le sanglottement de voix' is now 'le sanglottement de (leurs) voix'.
+12. **xꜭha (broadening) · minor.** "(inferred) it was said (to)" made the active xꜭha a passive (pass-1 change 1). Dropped. The published "said" covers U4 and U19.
+13. **ꜭuxlal · style.** "k'ux 'heart' + -lal" gave the modern form of a different entry (k'ux 'gnaw'; heart is k'u'x). Now "ꜭux 'heart' + -lal".
+
+### Findings refused
+1. **cumeh 'swallow, a mouthful'.** Kept. It is marked a guess, and it is attributed to Brasseur's 'avalaient' and his 'bouchée'.
+2. **hacaviꜩ "the tz form at the end".** Kept. It is clumsy, but true of the letter.
+3. **cubucuxinac, cubar, ahauax** carry spelling facts of their single occurrence. Kept: each is that form's only spelling, so the fact is general to the form.
+4. **cuxlab "k- 'their'".** Kept. It is the ergative before a vowel, as quilavachih's ki-.
+5. **bocotahic "(?)" and "guess" both.** Kept. They are redundant but not wrong.
+
+### Counts (pass 2)
+- units: 0 changes
+- gloss: major 0, minor 9 (changes 1–8, 12), style 4 (changes 9, 10, 11, 13); 13 changes in all, one of them a broadening dropped (74 novel entries, 8 broadenings remain)
+- refused: 5
+- build: `BUILT popol-vuh-028: 54 units → popol-vuh-028.json`; validate: `PASS`

@@ -32,8 +32,8 @@
 | popol-vuh-027 | The peoples beg for fire; Tohil's price; the departure from Tulan | fols. 36v–38r | published |
 | popol-vuh-028 | The council at Chi Pixab; the gods hidden in the forest; waiting for the dawn | fols. 38r–40r | published |
 | popol-vuh-029 | The first dawn; the gods turned to stone; the song of Camacu | fols. 40r–41v | published |
-| popol-vuh-030 |  | LoC images 0093–0096 | todo |
-| popol-vuh-031 |  | LoC images 0099–0101 | todo |
+| popol-vuh-030 | Offerings at Tohil's stone; the tribes stalked | fols. 41v–43r | established |
+| popol-vuh-031 |  | LoC images 0097–0100 | todo |
 | popol-vuh-032 |  | LoC images 0102–0104 | todo |
 | popol-vuh-033 |  | LoC images 0105–0107 | todo |
 | popol-vuh-034 |  | LoC images 0108–0110 | todo |

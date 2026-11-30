@@ -244,6 +244,16 @@ Ximénez's paragraphs and headings.
 | ca covil, cachihilal (030) | our-strength, our-manhood | our strength, our valour (mt qa kowil, qachijilal) | — |
 | ꜭaholab as the gods' form (030) | youths | youths, only for the gods' appearance (Caholal vach 'the likeness of youths', mt k'ajolal); 'boys' stays for the twins and the four hundred boys | boys (for the gods) |
 | racan, cacan, vacan 'foot' (030) | his-foot, our-foot, its-foot | (mt rakan as published 001–029; kaqan; 030 vacan waqan beside cacan — split open for the owner, QUESTIONS.md 030) | — |
+| Cavec, Cavec Queche vinac (031) | Cavec | the Cavec, the Cavec K'iche' people (lineage name kept; mt Kaweq; Brasseur's 'royal house' note in the note only) | Cavek, translating |
+| capoh, capohib (011–013, 031) | maiden, maidens | maiden, maidens (mt q'apoj, q'apojib') | virgins, girls |
+| Xtah, Xpuch (031) | names kept | Xtah, Xpuch (mt Xtaj, Xpuch; Brasseur's etymologies in the note only) | translating the names |
+| mial; meal (012, 031) | daughter | daughter(s) (mt mi'al; meal kept as meal) | — |
+| cul (031) | cloth | the cloak(s) (the painted cloths; the cloths to be washed, U14); ꜩiban cul 'the painted cloaks' (mt kul, tz'ib'an kul) | mantle, blanket |
+| ꜩib, ꜩibah, ꜩiban, ꜩibal, ꜩibam (031) | paint | paint, painting (mt tz'ib'…) | write, draw (in this episode) |
+| retal (031) | its-sign | a sign (the token the maidens are to bring) | pledge, gage |
+| chaha, chahon, chahonic (031) | wash | wash, washing (mt chaja, chajon, chajonik, by the letters) | — |
+| raibal (031) | desire | desire (mt raib'al) | lust |
+| e naual vinac (004, 026, 031) | they spirit-power people | the men / people of spirit power | wizards, prodigious men |
 
 ## Notes (`n`)
 

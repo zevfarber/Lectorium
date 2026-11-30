@@ -2639,3 +2639,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Glossary: the existing key غَابَةَ glossed the word as a misprint for غَايَةَ (a Night 2 reading the frame files have since corrected); it was rewritten to 'forest, wood' for Night 253 (and Night 223's الغابة is a separate key). Done deliberately; recorded here and in the LOG.
 - Maḥmūd al-Balkhī tells himself he will win the boy only in the wilderness, with no informer or watcher; nothing explicit, translated plainly, nothing omitted.
 - Night 254 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.
+
+## Night 254 (P986L04–P988L21, published 2026-11-30, unattended)
+- Library label: `Night 254 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–253.
+- Emended (emend.json): P986L13 فشاورة→فشاوره (ة for ه); P986L13 ترخ→ترح (lā taruḥ, as P987L12 لاترح); P988L04 للحكّام→للعكّام and P988L09 الحكّام→العكّام ('the judges' makes no sense; the captain is the muleteer — ح for ع is a letter swap, not a dot slip, so this is the most judgment-laden pair); P988L06 سلاج→سلاح; P988L10 صدرة→صدره, ظهرة→ظهره; P988L11 بشيف→بسيف (masculine خرج and the stock sword formula); P988L19 امرة→امره. The reviewer weighed and kept all of them; each is one emend entry and one unit if the owner reads otherwise.
+- Doubtful, kept as printed with a note: P987L14 تَقَلا (printed marks; read as ثقلا 'one baggage-train', نقلا possible); P988L09/L11 حاس (interjection 'back!'); P986L07 هو وجماعته (taken as ʿAlāʾ al-Dīn and his party); P986L11 اياديه ('his hands'); P987L18 الروافض.
+- Maḥmūd al-Balkhī tries to kiss ʿAlāʾ al-Dīn, recites an innuendo-laden invitation in verse and lunges at him; ʿAlāʾ al-Dīn (a young merchant on his own caravan) drives him off at sword-point. Nothing explicit is described; translated plainly, nothing omitted.
+- The closing formula's print splits شهر زاد; kept as set in `t`, transliterated Shahrazāda as in earlier nights.
+- Night 255 is not yet complete (archive ends at P989); the next firing transcribes. Nothing waits on the owner.

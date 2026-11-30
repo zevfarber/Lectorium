@@ -2590,3 +2590,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Review flag, left as is: hādim al-ladhdhāt wa-mufarriq al-jamāʿāt rendered 'the Destroyer of Delights and the Sunderer of Companies', as in Nights 34, 137, 145; a literal rendering, but close to older English versions. If the owner wants a series-wide alternative, that is an attended change.
 - Local note: this run's clone had a stale `main` unrelated to origin/main (history rewritten upstream); the run worked on a branch from origin/main and pushed to main normally.
 - Night 247 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.
+
+## Night 247 (P969L03–P970L17, published 2026-11-30, unattended)
+- Library label: `Night 247 · Qamar al-Zamān, continued`; title/titleEn back to حِكَايَةُ قَمَرِ الزَّمَانِ / Qamar al-Zamān, as Nights 207–236 (Niʿma and Nuʿm ended in Night 246).
+- Emended (emend.json): P969L10 الماوك→الملوك and بغساكره→بعساكره (the misprints the transcription kept for this rule).
+- Transliteration of لله: written li-Allāhi (al-ḥamdu li-Allāhi, innā li-Allāhi), following the "al- never elided" rule and Night 245; the house split noted above remains open for the owner.
+- Glossary: مَالِي and ثَارَ took second senses (mā lī; the verb thāra) appended to the existing entries rather than overwriting them; أَسْلَمَ gained the verb aslama beside the name Aslam.
+- Night 248 is not yet complete (its tail is unread); the next firing transcribes. Nothing waits on the owner.

@@ -2597,3 +2597,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Transliteration of لله: written li-Allāhi (al-ḥamdu li-Allāhi, innā li-Allāhi), following the "al- never elided" rule and Night 245; the house split noted above remains open for the owner.
 - Glossary: مَالِي and ثَارَ took second senses (mā lī; the verb thāra) appended to the existing entries rather than overwriting them; أَسْلَمَ gained the verb aslama beside the name Aslam.
 - Night 248 is not yet complete (its tail is unread); the next firing transcribes. Nothing waits on the owner.
+
+## Transcription pp. 974–981 (PDF 996–1003, 2026-11-30)
+- **تجّار shadda placement.** On p. 980 the shadda of التجار sits over the stacked ت/ج ligature, so the image does not settle which letter carries it. The adjudicator wrote التجّار throughout (the archive's usual spelling); P979L02 has التّجار as both passes read it. Decided meanwhile: archived so; the reading text is unaffected.
+- **New tale:** حكاية علاء الدين (ʿAlāʾ al-Dīn Abū l-Shāmāt) opens at P974L11 inside Night 249; the publishing run will want a new title/titleEn from that night on.
+- Night labels: 249 P974L01, 250 P975L09, 251 P978L14, 252 P981L13, each on its own line (h; the run set h on 251, which pass 1 had left off). Nights 248–251 are complete and unpublished; the next firing publishes Night 248. Nothing waits on the owner.
+- Local note: this run's clone again had a stale local `main`; the run worked on a branch from origin/main and pushed to main normally.

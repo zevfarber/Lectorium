@@ -4,6 +4,8 @@ D=json.load(open('decisions.json'))
 out=[];other=[]
 for st in (1,2,3,4):
     A=json.load(open(f'A{st}.json'))['words'];B=json.load(open(f'B{st}.json'))['words']
+    if st==3 and len(B)==len(A)-1:
+        B=B[:68]+[A[68]]+B[68:]   # B3 left out the second àu of p. 161 row 9 (A3 and the crop have it)
     assert len(A)==len(B)
     for a,b in zip(A,B):
         w={k:a[k] for k in ('page','plate','line','signs','q','budge','gloss','rubric','restored','approx','unsure') if k in a}

@@ -2611,3 +2611,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful readings, noted in the text: P974L09 فقال الملك شهرزاد (read as a vocative without yā; 'to Shahrazād' with li- dropped also possible); مساء الخير pointed nominative; شاه بندر pointed shāh bandara. Kept as printed and noted: وقلت for qālat, ورفص (colloquial 'kicked'), شيأ.
 - Review flag applied: 'provost of the merchants' changed to 'chief of the merchants' to avoid echoing older English versions.
 - Nights 250–251 are complete and unpublished; the next firing publishes Night 250. Nothing waits on the owner.
+
+## Night 250 (P975L09–P978L13, published 2026-11-30, unattended)
+- Library label: `Night 250 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Night 249.
+- Emended (emend.json): P977L02 موقهم→فوقهم; P977L08 الزعاريت→الزغاريت (zaghārīt, ululations); P977L10 ولقّته→ولفّته ('she swaddled him'; لقّنته was weighed and rejected as needing a dropped letter). The last is the most judgment-laden of the three; if the owner reads it otherwise, it is one emend entry and one unit to change.
+- Doubtful, kept as printed with a note: P975L17 العاقة (sense 'the fault/barrenness'; العاهة possible); P976L01 وجبر (sense 'it has run out'); P978L07 هطّين (almost surely غطّين, but ه/غ is not a dot slip); P978L10–11 بن الدادة والقلادة والقشفة واللبابة (obscure epithets, read as rhymed pet names); P978L01 طاهرة read ṭāharahu (ة for the pronoun, spelling habit); المكركو, الملوق vowels guessed.
+- Nights 251 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.

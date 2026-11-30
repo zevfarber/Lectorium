@@ -2617,3 +2617,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json): P977L02 موقهم→فوقهم; P977L08 الزعاريت→الزغاريت (zaghārīt, ululations); P977L10 ولقّته→ولفّته ('she swaddled him'; لقّنته was weighed and rejected as needing a dropped letter). The last is the most judgment-laden of the three; if the owner reads it otherwise, it is one emend entry and one unit to change.
 - Doubtful, kept as printed with a note: P975L17 العاقة (sense 'the fault/barrenness'; العاهة possible); P976L01 وجبر (sense 'it has run out'); P978L07 هطّين (almost surely غطّين, but ه/غ is not a dot slip); P978L10–11 بن الدادة والقلادة والقشفة واللبابة (obscure epithets, read as rhymed pet names); P978L01 طاهرة read ṭāharahu (ة for the pronoun, spelling habit); المكركو, الملوق vowels guessed.
 - Nights 251 is complete and unpublished; the next firing publishes it. Nothing waits on the owner.
+
+## Night 251 (P978L14–P981L12, published 2026-11-30, unattended)
+- Library label: `Night 251 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–250.
+- No misprints emended. Doubtful, kept as printed with a note: P979L07 ينحزم (inḥazama, 'be baled up', a late form) and متّجر (printed shadda, muttajar); P979L18 بينزل (spoken bi- present, or ب for ف in فينزل); P980L03 يا والدي said by the father to his son (a parent addressing a child by the parent's own title; a slip for يا ولدي possible); P980L05 تعود read as the noun taʿawwud, subject of يحتاج.
+- P979L19 يموت الفتى … نساءه is a saying not marked as verse in the print; vocalised as prose, noted.
+- Night 252 is not yet complete (archive ends at P981); the next firing transcribes. Nothing waits on the owner.

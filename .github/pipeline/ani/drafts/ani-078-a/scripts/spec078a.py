@@ -108,9 +108,9 @@ UNITS = [
   (33, 'ḥr·i', 'heri', 'p:ḥr d s:·i', 'ḥr:0-1 ·i:2'),
  ]},
 # 8 let not the harm-doer approach
-{'l': "not · approach · me · the-one-who-does · harm-to-me",
- 'i': "Let him who would do me harm not come near me.",
- 'n': "The papyrus writes tkm; read tkn 'approach'. Budge marks the word '(sic)': the owl m stands where water n belongs, and only tkn gives a word here (it is written t-k-n with the legs in Spells 29 and 125). The t that begins it and the seated man that ends twi are in Budge's square brackets, his restorations of damaged places. im is the reed, the owl m and a flat bar with a small knob (coded Aa13, approximate; perhaps meant for the negative arms): the negative verb imi, 'do not', with tkn as its negatival complement. Budge's tekem-tuà is split into tkn and twi, t, w and the seated man: the pronoun 'me' in its later spelling, the object of tkn. iri 'the one who does' is the eye alone, the participle of iri, taken as the subject: 'let not the one who does … approach me' (a command to that one, 'do not approach me, you who would do me harm', is also possible). nkn·i 'harm to me' is n, k and n, then an upright with a hooked top crossed by a diagonal stick (coded Z9, approximate; the readers could not identify it, perhaps a sign of striking) and the bird of bad things (G37) as classifiers, and ·i.",
+{'l': "not · approach · me · O-one-who-does · harm-to-me",
+ 'i': "Do not come near me, you who would do me harm!",
+ 'n': "The papyrus writes tkm; read tkn 'approach'. Budge marks the word '(sic)': the owl m stands where water n belongs, and only tkn gives a word here (it is written t-k-n with the legs in Spells 58 and 125). The t that begins it and the seated man that ends twi are in Budge's square brackets, his restorations of damaged places. im is the reed, the owl m and a flat bar with a small knob (coded Aa13, approximate; perhaps meant for the negative arms): the negative verb imi, 'do not', with tkn as its negatival complement. Budge's tekem-tuà is split into tkn and twi, t, w and the seated man: the pronoun 'me' in its later spelling, the object of tkn. iri 'the one who does' is the eye alone, the participle of iri, here a vocative: im with no suffix is the negative imperative, said to the one addressed (contrast im·f 'let him not' in line 12), so the words are a command to the harm-doer himself, 'do not approach me, you who would do me harm'. nkn·i 'harm to me' is n, k and n, then an upright with a hooked top crossed by a diagonal stick (coded Z9, approximate; the readers could not identify it, perhaps a sign of striking) and the bird of bad things (G37) as classifiers, and ·i.",
  'words': [
   (34, 'im', 'im', 'p:i p:m d', 'imi:0-2'),
   ((35, 0, 4), 'tkn', 'teken', 'p:t p:k p:m d', 'tkn:0-3', {'q': '0:1-2-3'}),
@@ -244,7 +244,7 @@ UNITS = [
 # 19 let me move with those who go up
 {'l': "give-you · move(?) · (I) · towards-me(?) · there · with · those-who-go-up",
  'i': "Grant that I may move (?) there with those who go up (?).",
- 'n': "di·k as before. nwd is water n, the low sign nw (U19, approximate) with the pot nw and w, the hand d and the walking legs: nwd 'turn, move', as in Spell 46 (Budge: ennuṭ, 'pass'); no ·i follows it, and 'I' is understood. r·i is r with ·i, 'towards me' or, with a verb of motion, 'myself' (Budge: 'along'); its use is not clear. im·f 'there, by it' is m in the form it takes before a suffix, with ·f. ḥnꜥ 'with'. ꜥryw is U15 for ꜥ, r, two reeds y, w, the walking legs, the seated god and a stroke: the plural participle of ꜥri 'go up, approach', 'those who go up' (Budge: 'the divine beings who rise'); Budge's numeral 11 stands after r, and the word keeps line 10. The sense of the whole is doubtful.",
+ 'n': "di·k as before. nwd is water n, the low sign nw (U19, approximate) with the pot nw and w, the hand d and the walking legs: nwd 'turn, move', as in Spell 93 (Budge: ennuṭ, 'pass'); no ·i follows it, and 'I' is understood. r·i is r with ·i, 'towards me' or, with a verb of motion, 'myself' (Budge: 'along'); its use is not clear. im·f 'there, by it' is m in the form it takes before a suffix, with ·f. ḥnꜥ 'with'. ꜥryw is U15 for ꜥ, r, two reeds y, w, the walking legs, the seated god and a stroke: the plural participle of ꜥri 'go up, approach', 'those who go up' (Budge: 'the divine beings who rise'); Budge's numeral 11 stands after r, and the word keeps line 10. The sense of the whole is doubtful.",
  'words': [
   (100, 'di·k', 'dik', 'p:di s:·k', 'rdi:0 ·k:1'),
   (101, 'nwd', 'nud', 'c:n p:nw c:nw c:w p:d d', 'nwd:0-5'),
@@ -360,7 +360,7 @@ UNITS = [
 # 29 my forms as his forms
 {'l': "(iw) · have-made · I · my-forms · as · his-forms · in · his-coming · his-going-forth · to · Busiris",
  'i': "I have made my forms as his forms, when he comes and goes forth to Busiris.",
- 'n': "iw is the reed and the chick, opening the statement. ir·n·i 'I have made' is the eye, n and ·i, the sḏm·n·f. irw·i and irw·f 'my forms, his forms' are spelled as irw·k in line 8 but without r (Budge's numeral 16 stands before irw·i): to make one's forms like a god's is to take on his shape. m 'in'. iwt·f 'his coming' is the walking legs, w, t and ·f, the infinitive of iwi; pr·f 'his going forth' is the house plan, r, the legs and ·f, the infinitive of pri, joined without 'and'. r ḏdw 'to Busiris' as in line 2. 'He' is the god addressed, here perhaps Osiris, whose city Busiris is.",
+ 'n': "iw is the reed and the chick, opening the statement. ir·n·i 'I have made' is the eye, n and ·i, the sḏm·n·f. irw·i and irw·f 'my forms, his forms' are spelled as irw·k in line 8 but without r (Budge's numeral 16 stands before irw·i): to make one's forms like a god's is to take on his shape. m 'in'. iwt·f 'his coming' is the walking legs, w, t and ·f, the infinitive of iwi; pr·f 'his going forth' is the house plan, r, the legs and ·f, the infinitive of pri (prt) with its t not written, joined without 'and'. r ḏdw 'to Busiris' as in line 2. 'He' is the god addressed, here perhaps Osiris, whose city Busiris is.",
  'words': [
   (153, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   (154, 'ir·n·i', 'ireni', 'p:ir p:n s:·i', 'ir:0 sḏm·n·f:1 ·i:2'),
@@ -397,7 +397,7 @@ UNITS = [
  'n': "The wish of line 3, now with 'he': iḫ di·f snḏ·i qmꜣ·f šfšft·i. di·f is the arm with the loaf (D37, approximate) and ·f. snḏ·i has the fear sign coded G54 (approximate). qmꜣ·f has the hooked stick over the vulture (T14, approximate) and the clump with a bird (M15, approximate), as before. šfšft·i has the small head on a base (coded F7, approximate). Budge takes iḫ as 'how' and the whole as an exclamation ('How hath he given fear of me!'); as elsewhere, iḫ before a sḏm·f brings in a wish.",
  'words': [
   (169, 'iḫ', 'ikh', 'p:i p:ḫ d', 'iḫ:0-2'),
-  (170, 'di·f', 'dif', 'p:di s:·f', 'rdi:0 ·f:1'),
+  (170, 'di·f', 'dief', 'p:di s:·f', 'rdi:0 ·f:1'),
   (171, 'snḏ·i', 'senedji', 'p:snḏ d d s:·i', 'snḏ:0-2 ·i:3'),
   (172, 'qmꜣ·f', 'qemaef', QMA + ' d s:·f', 'qmꜣ:0-6 ·f:7'),
   (173, 'šfšft·i', 'shefshefeti', SFSFT, 'šfšft:0-7 ·i:8'),
@@ -462,13 +462,13 @@ UNITS = [
   (208, 'ṯni·f', 'tjenif', 'p:t p:n p:i d d s:·f', 'ṯni:0-4 ·f:5'),
   (209, 'ḥrw·sn', 'herusen', 'p:ḥr d d s:·z s:n d', 'ḥr:0-2 ·sn:3-5'),
   (210, 'm', 'em', 'p:m', 'm:0'),
-  (211, 'wnn·sn', 'wenensen', 'p:wn c:n p:n s:·z s:n d', 'wnn:0-2 ·sn:3-5'),
-  (212, 'ḥnꜥ·f', 'henaf') + HNAF,
+  (211, 'wnn·sn', 'wenenesen', 'p:wn c:n p:n s:·z s:n d', 'wnn:0-2 ·sn:3-5'),
+  (212, 'ḥnꜥ·f', 'henaef') + HNAF,
  ]},
 # 37 he is the One in Nu
 {'l': "see · he · (is)-the-One · in · Nu",
  'i': "See, he is the One in Nu.",
- 'n': "istw 'see, now' is the reed, s, t and w (Budge's numeral 21 stands before it), the particle that opens a new statement, as in Spell 23. sw 'he' is the sedge sw (M23, approximate) with w, the dependent pronoun as subject after the particle. wꜥw is the harpoon wꜥ with a stroke, U15 for ꜥ, w and a small bird (G37, approximate): wꜥ 'one, the One, the Only one', the creator alone before the world. nw 'Nu' is the pot nw three times over the sky (N1, approximate), three water lines and the seated god: the primeval waters, in which the One was before creation.",
+ 'n': "istw 'see, now' is the reed, s, t and w (Budge's numeral 21 stands before it), the particle that opens a new statement, as in Spell 24. sw 'he' is the sedge sw (M23, approximate) with w, the dependent pronoun as subject after the particle. wꜥw is the harpoon wꜥ with a stroke, U15 for ꜥ, w and a small bird (G37, approximate): wꜥ 'one, the One, the Only one', the creator alone before the world. nw 'Nu' is the pot nw three times over the sky (N1, approximate), three water lines and the seated god: the primeval waters, in which the One was before creation.",
  'words': [
   (213, 'istw', 'isetu', 'p:i p:s p:t p:w', 'ist:0-3'),
   (214, 'sw', 'su', 'p:sw c:w', 'sw:0-1'),
@@ -498,7 +498,7 @@ UNITS = [
   (226, 'nṯrw', 'netjeru') + NTRW,
   (227, 'ꜣḫw', 'akhu', AXW, 'ꜣḫ:0-2'),
   (228, 'ḫprw', 'kheperu', 'p:ḫpr c:r p:w d', 'ḫpr:0-3'),
-  (229, 'ḥnꜥ·f', 'henaf') + HNAF,
+  (229, 'ḥnꜥ·f', 'henaef') + HNAF,
  ]},
 # 40 one among the worms
 {'l': "I · (am)-one · among · the-worms · (which)-has-created · the-eye · of-the-Lord · the-One",
@@ -540,7 +540,7 @@ UNITS = [
   (252, 'imyw', 'imyu', 'p:im c:m p:w d', 'imy:0-3'),
   (253, 'ꜣḫw', 'akhu', AXW, 'ꜣḫ:0-2'),
   (254, 'ḫprw', 'kheperu', 'p:ḫpr c:r p:w d', 'ḫpr:0-3'),
-  (255, 'ḥnꜥ·f', 'henaf') + HNAF,
+  (255, 'ḥnꜥ·f', 'henaef') + HNAF,
  ]},
 # 43 I appeared as a divine falcon
 {'l': "(iw)-I · appeared · I · as · a-falcon · divine",

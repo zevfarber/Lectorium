@@ -59,3 +59,42 @@ Units are numbered from 0, in the order of `sentences` in units.json (U0 is the 
 Lemma strings in units.json that are not keys in known-lemmas.json: fnṯ, nkn, snḫḫ, wnb, ḫpyw, ꜣfw (all with hints in spec078a.py).
 
 ## Pass 2
+
+
+Units are numbered as in pass 1 (U0 is the title). I made the unit edits with `scripts/edit2.py`, which does exact-string replacements in `spec078a.py`. Each old string occurs once, and no sign code or sign order changed. I then rebuilt with `build078a.py`, and `check078a.py` reports 0 problems: the sequence is equal (1038 signs), the rubric is equal, the 6 restored glyphs are at the right positions, and there are 44 units and 279 words. I rewrote `gloss.json` by script (ensure_ascii=False, indent 1).
+
+### Units: changes
+- U7 · l/i/n · major · The sentence was translated as a third-person wish ("Let him who would do me harm not come near me"), with iri nkn·i as the subject of im. But im with no suffix is the negative imperative, addressed to the person spoken to. When this part wants the third person, it writes im·f (U22, "let him not come"). So the regular reading cannot be left as the footnoted alternative. · l is now "not · approach · me · O-one-who-does · harm-to-me" and i is "Do not come near me, you who would do me harm!". The note now says that iri is a vocative and that im without a suffix is the negative imperative, and it points to im·f in line 12 for contrast.
+- U7 · n · minor · The note said tkn is written t-k-n with the legs "in Spells 29 and 125". The published occurrence is in Spell 58 (ani-029-027-058-059, unit 29). · Changed to "Spells 58 and 125".
+- U18 · n · minor · The note said nwd is used "as in Spell 46". The published nwd is in Spell 93 (ani-044-045-046-050-093, unit 35, the phallus of Ra). · Changed to "Spell 93".
+- U36 · n · minor · The note said istw is used "as in Spell 23". The published istw is in Spell 24 (ani-023-024, unit 17). · Changed to "Spell 24".
+- U28 · n · minor · The note called pr·f "the infinitive of pri" without saying anything more. pri is 3ae-inf., so its infinitive is prt, and no t is written here. (iwt·f beside it does have its t.) · The note now reads "the infinitive of pri (prt) with its t not written".
+- U31, U35, U38, U41 · say · style · These did not follow the house forms in the published parts: di·f dif→dief (house ×6); wnn·sn wenensen→wenenesen (house ×2); ḥnꜥ·f henaf→henaef (house; ×3, in U35, U38 and U41).
+
+### Units: considered and refused
+- U40 · "n ḫpr·n … the negative n with the sḏm·n·f, here of the past". In classical grammar n sḏm·n·f is mostly general or present and n sḏm·f is the past. But the house model renders n ir·n·i as "I have not done" throughout the declarations of Spell 125, so the label agrees with the published parts. Kept.
+- U12 · "Speak for me, then, Osiris!" is the same as Budge's wording. ḏd n is more often "speak to", but here the context (the god hears the speaker's truth, and Osiris is asked to intercede) supports "for". This is the plain rendering of the grammar. Kept, as pass 1 did.
+- U14 · spd·i: l has "be-keen(?)" and i has "grasp (?)". A verb of quality with a direct object is unusual. The note gives both the reading and the sense as doubtful, and the gap between l and i is the one the note explains. Kept.
+- U21 · pass 1's sḏm "listen" for Budge's set'ami. I re-read the signs: S29, U28 (ḏ in this type, as in ḏdw and ḏdt), G17, then two reeds and unread classifiers. The reading is the best one available, and it is marked doubtful. Kept.
+- U13 · i turns the noun "the turning (of)" into a clause ("be turned"). That is acceptable English for a passage marked doubtful. Kept.
+- U4/U19 · Q1 in st is tagged log here but phon in some published parts. Both codings are in use, and the role is defensible. Kept.
+- Cross-references I checked and found correct: sr (Spell 44), ṯni with t, šm·i, nb-r-ḏr (Spell 86), ḫꜥ·kwi and dmḏ with S23 (Spell 77), šfšft with the ram (Spell 17, E10), bgꜣ (Spells 15 and 17), kkw and Kher-aba (Spell 17), rr (Spells 17 and 132), nw n ꜣḫw (Spell 124), sr "announce" (Spell 15), ḥnty (Hymn to Osiris), and every "as in line N" against Budge's line numerals. I also checked the rubric and restoration statements in U0, U1, U7 and U39, the (sic) slip in U7, and the approximate or unidentified signs. No change.
+
+### Gloss: changes
+- kfi, sḏmi, fnt · keys · major · These were stale keys from before pass 1 renamed the lemmas, and fnṯ was missing. If published as they were, the glossary would carry two lemmas that units.json no longer uses and would lack a gloss for fnṯ. · I removed kfi, sḏmi and fnt and added fnṯ. The key set now equals the morph lemmas not in known-lemmas.json, computed by script: fnṯ, nkn, snḫḫ, wnb, ḫpyw, ꜣfw.
+- fnṯ · entry · minor · (new) · "fnṯ — worm, snake (noun m.; plural fnṯw 'worms'; in later copies written with t; Budge: fent, fentu)". This uses Budge's fent, as in the published ꜥnḫ-f-m-fnṯw.
+- ḫpyw · grammar · minor · The entry called the word a "noun pl.", but the unit takes it as a plural participle of ḫpi. · It is now "those who travel, go about (?) (plural participle used as a noun, perhaps of ḫpi …)".
+- ꜣfw · format · style · The entry was not in the "lemma — meaning (grammar)" shape. · It is now "ꜣfw — to go about, walk (?) (verb, not otherwise known; reading and sense doubtful; Budge: afu, 'walk (?)')".
+- nkn, wnb, snḫḫ · wording · style · Their examples were pinned to this passage (nkn·i "harm to me", irt·f). · I made the examples general (iri nkn "one who does harm"; wnbw irt) and kept Budge's forms.
+- __broaden__ ꜥbꜣ · style · The added sense carried a passage-pinned example ("the gods of the Duat 'fight for' someone"). · The sense is now "also to fight (?) (verb; written with the stela as the first sign; the sense is Budge's and doubtful, perhaps for ꜥḥꜣ 'fight'; Budge: āba, 'fight')". The known entry is still copied whole.
+- __broaden__ nḏ · minor · The entry gave "ask" as a sense of the same word as "protect". The unit's note treats it as a separate word of the same spelling. The example "nḏ ḏdt" was also pinned to this passage. · It is now "a second word of the same spelling: to ask, inquire (verb; nḏ ḫrt 'ask after (someone's) welfare'; with m-ꜥ 'ask from'; Budge: net', 'entreat')".
+- __broaden__ dbḥ · style · The example "dbḥ Ḥw" was pinned to this passage. · It is now "also to ask for, beg, require (verb; with m-ꜥ 'from'; Budge: ṭebḥ, 'supplicate')", which agrees with the published sdbḥ "causative of dbḥ 'ask for, require'".
+- __broaden__ spd · minor · The added sense, "spd·i 'I am keen'", contradicts the unit, which renders spd with an object as "grasp (?)". · It is now "also to be sharp, keen (verb of quality); of the mind, perhaps to perceive, grasp (?) (sense uncertain; Budge: seqeṭ, 'understand')".
+- __broaden__ ḥnty · style · Budge's spelling was missing from the new sense. · Added "Budge: ḥenti, 'remotest parts'". Otherwise the entry is kept.
+- __broaden__ sꜥḥ · minor · (new) · The known entry has only "noble; noble body, mummy; to be ennobled (stative)". This part uses sꜥḥ as the abstract noun "dignity" (U29, sꜥḥw·i m sꜥḥ·f) and as a transitive verb (U43, sꜥḥ·n wi ḥr "Horus has ennobled me"). · I added "· also dignity, noble rank (noun) · also, with an object, to ennoble, give dignity to (verb; …)".
+
+### Gloss: considered and refused
+- kfꜣ: no broadening. The known entry ("to uncover, strip … (sense uncertain)") already covers kf·i "strip off (?)".
+- sḏm: no broadening. "to hear, listen (to)" covers sḏm n "listen to".
+- sw written s: no broadening. The sense is unchanged, and the spelling is a matter for the note, which already gives it.
+- ḥr "so that (?)" before snḏ (U25), and wꜥ "the One" (U36, U39): the known entries ("concerning; for, on behalf of"; "one; (as a noun) one (of)") cover what the units rely on. The U25 note marks the construction as doubtful. Not broadened.

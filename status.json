@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 38,
+"texts": 40,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -93,9 +93,9 @@
 "Sanskrit": {
 "texts": 18,
 "clips": 758,
-"checked": 683,
-"flagged": 312,
-"texts_done": 16,
+"checked": 758,
+"flagged": 344,
+"texts_done": 18,
 "texts_clean": 0,
 "groups": [
 "listened"
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 249,
+"texts": 256,
 "clips": 14657,
-"checked": 13833,
-"flagged": 72,
-"texts_done": 194,
-"texts_clean": 151,
+"checked": 14657,
+"flagged": 74,
+"texts_done": 212,
+"texts_clean": 167,
 "groups": [
 "listened",
 "no-audio"
@@ -250,7 +250,7 @@
 ]
 },
 "Classical K'iche'": {
-"texts": 28,
+"texts": 31,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -272,7 +272,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 1,
+"texts": 3,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -543,6 +543,18 @@
 },
 {
 "id": "ani-086-077",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-078-a",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-078-b",
 "language": "Middle Egyptian",
 "clips": 0,
 "group": "no-audio"
@@ -2922,12 +2934,12 @@
 "language": "Sanskrit",
 "clips": 45,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 45,
+"flagged": 21,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.156,
+"done": true
 },
 {
 "id": "gita-ch05",
@@ -3078,12 +3090,12 @@
 "language": "Sanskrit",
 "clips": 30,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 30,
+"flagged": 11,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.4,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "gita-ch18",
@@ -13098,12 +13110,12 @@
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 23,
+"checked": 26,
 "flagged": 0,
 "broken": 0,
 "worst": 0.058,
 "mean": 0.015,
-"done": false
+"done": true
 },
 {
 "id": "nights-111",
@@ -13434,12 +13446,12 @@
 "language": "Arabic",
 "clips": 26,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 26,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.211,
+"mean": 0.027,
+"done": true
 },
 {
 "id": "nights-139",
@@ -13458,12 +13470,12 @@
 "language": "Arabic",
 "clips": 129,
 "group": "listened",
-"checked": 42,
+"checked": 129,
 "flagged": 0,
 "broken": 0,
-"worst": 0.082,
-"mean": 0.015,
-"done": false
+"worst": 0.094,
+"mean": 0.017,
+"done": true
 },
 {
 "id": "nights-141",
@@ -13554,12 +13566,12 @@
 "language": "Arabic",
 "clips": 122,
 "group": "listened",
-"checked": 0,
+"checked": 122,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.105,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "nights-149",
@@ -13602,12 +13614,12 @@
 "language": "Arabic",
 "clips": 129,
 "group": "listened",
-"checked": 0,
-"flagged": 0,
+"checked": 129,
+"flagged": 1,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.294,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-153",
@@ -13710,24 +13722,24 @@
 "language": "Arabic",
 "clips": 69,
 "group": "listened",
-"checked": 0,
+"checked": 69,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.07,
+"mean": 0.013,
+"done": true
 },
 {
 "id": "nights-162",
 "language": "Arabic",
 "clips": 30,
 "group": "listened",
-"checked": 0,
+"checked": 30,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.076,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "nights-163",
@@ -13794,12 +13806,12 @@
 "language": "Arabic",
 "clips": 74,
 "group": "listened",
-"checked": 0,
+"checked": 74,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.092,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-169",
@@ -13842,12 +13854,12 @@
 "language": "Arabic",
 "clips": 22,
 "group": "listened",
-"checked": 0,
+"checked": 22,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.098,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-173",
@@ -13938,12 +13950,12 @@
 "language": "Arabic",
 "clips": 33,
 "group": "listened",
-"checked": 0,
+"checked": 33,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.048,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-181",
@@ -13986,12 +13998,12 @@
 "language": "Arabic",
 "clips": 24,
 "group": "listened",
-"checked": 0,
+"checked": 24,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.078,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-185",
@@ -14094,12 +14106,12 @@
 "language": "Arabic",
 "clips": 45,
 "group": "listened",
-"checked": 0,
+"checked": 45,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.073,
+"mean": 0.014,
+"done": true
 },
 {
 "id": "nights-194",
@@ -14118,12 +14130,12 @@
 "language": "Arabic",
 "clips": 20,
 "group": "listened",
-"checked": 0,
+"checked": 20,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.083,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "nights-196",
@@ -14142,12 +14154,12 @@
 "language": "Arabic",
 "clips": 9,
 "group": "listened",
-"checked": 0,
+"checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.038,
+"mean": 0.016,
+"done": true
 },
 {
 "id": "nights-198",
@@ -14190,24 +14202,24 @@
 "language": "Arabic",
 "clips": 16,
 "group": "listened",
-"checked": 0,
+"checked": 16,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.093,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "nights-202",
 "language": "Arabic",
 "clips": 25,
 "group": "listened",
-"checked": 0,
+"checked": 25,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.061,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "nights-203",
@@ -14262,12 +14274,12 @@
 "language": "Arabic",
 "clips": 29,
 "group": "listened",
-"checked": 0,
+"checked": 29,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.04,
+"mean": 0.007,
+"done": true
 },
 {
 "id": "nights-208",
@@ -14286,12 +14298,12 @@
 "language": "Arabic",
 "clips": 61,
 "group": "listened",
-"checked": 0,
+"checked": 61,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.15,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "nights-210",
@@ -14523,6 +14535,48 @@
 },
 {
 "id": "nights-247",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-248",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-249",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-250",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-251",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-252",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-253",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-254",
 "language": "Arabic",
 "clips": 0,
 "group": "no-audio"
@@ -14852,6 +14906,24 @@
 "group": "no-audio"
 },
 {
+"id": "popol-vuh-029",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "popol-vuh-030",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "popol-vuh-031",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "bardo-thodol-001",
 "language": "Classical Tibetan",
 "clips": 0,
@@ -14931,6 +15003,18 @@
 },
 {
 "id": "arda-wiraz-001",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-002",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-003",
 "language": "Middle Persian (Pahlavi)",
 "clips": 0,
 "group": "no-audio"

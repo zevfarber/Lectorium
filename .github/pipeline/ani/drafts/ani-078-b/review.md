@@ -56,3 +56,73 @@ Counts: 3 major, 12 minor, 3 style.
 - **Cross-references checked and correct:** iryw-ꜥꜣ with A47 in Spell 86 (ani-086-077 U21), ḥm in Spell 17, tw in Spell 15, ḏꜣt·f in Spell 124, sṯꜣ with W10 in Spell 147, ḥr-tp in the Hymn to Osiris, sḫm m sšd·f in Spell 44, ḥnty with four classifiers in part 1, and every "as in line N" against Budge's numerals apart from the three corrected above.
 - **Restoration and splits.** The one restored sign (U35) is stated in the note. Every split (U1 às-tu-θà, U5 tā-k-nà, U7 maa-tu and senṭ-nek, U11 àri-nà, U14 ṭāi-nà, U15 semen-nef-nà, U19 χesef-uà, U34 maa-su-à) and every join (U4 ḏd·n, U13 sšd·n, U27 m m, U33 ḥr-tp) is stated in its unit's note. The one dittography (U27, Budge's em (sic)) opens with "The papyrus writes m twice; read m". The ir/r case is stated in U1. There are no rubrics.
 - **Budge-isms.** No "saith", "hail", "homage", "triumphant", "thee/thou" or "hath" appears in l or i, and the check confirms this. Budge's English appears only as attributed quotations in notes.
+
+## Pass 2
+
+Units are numbered from 0 as in pass 1. All unit edits are exact-string replacements in `scripts/spec078b.py`, made by `scripts/edit2.py`. Each old string occurs exactly once, and no sign code or sign order was changed (only tr labels, l, i and n). The file was rebuilt with `build078b.py` and checked with `check078b.py`. The gloss was edited by `scripts/gloss2.py`, a script that also asserts the key set and the broaden prefixes. A copy of the spec as it stood after pass 1, and of the glosser's gloss.json, is in the session scratchpad.
+
+Check result: 0 problems. The sequence is equal (924 signs) and the rubric is equal (there are no rubric words). The one restored glyph (w214 sign 4) is in the exact position. There are 42 units, 254 words and 11 new lemmas, all with hints.
+
+Counts: units 0 major, 8 minor, 2 style; gloss 0 major, 2 minor, 5 style.
+
+### Units: changes
+- **U0, U2, U4, U5, U10, U13 (nms, qrs), U23 (sšm·kwi), U27 (sšd·f), U35 (nsns·i) · glyph tr · minor** · The bolt O34 had tr `s` in these words, but `z` in all other words of this part (sꜥḥ·ṯi and every ·sn). The house is the same: the published parts have 318 phon `z` against 7 phon `s`, and conventions.md says "z where the sign is the bolt". · The tr is now `z` (phon in nms and qrs, comp in sšm, sšd and nsns ×2). The readings are unchanged.
+- **U1 · n · minor** · The slip sentence ("The papyrus writes ir; read r") stood in the middle of the note. The misprints rule has the note open with it, as part 1 does for tkm/tkn. · It was moved, unchanged, to the head of the note.
+- **U27 · n · minor** · There was the same problem with the dittography ("The papyrus writes m twice; read m"). Pass 1 said that the note opens with it, but it did not. · It was moved to the head of the note, with "(after the second sḫm·i)" added so that it reads on its own.
+- **U4 · n · minor** · The note gave Budge's "crieth out to me" but did not say what his division implies. He reads water n + seated man as n·i "to me" and makes Horus the subject, so the following n would have to be the particle in written n, as in line 25. A reader comparing the two would not see why the draft's reading is preferred. · A sentence now gives Budge's division and its consequence, and says that the messenger's errand favours "I have repeated to Horus". It stays doubtful.
+- **U9 · n · minor** · The note said only "The subject comes after the phrase". A noun subject after an adverbial phrase (iw ḫbḫb ḥr ḏdw nṯrw …) is not the normal order, and nṯrw can equally be a direct genitive, "at the words of the gods, the lords of the limit …", with the subject of ḫbḫb unnamed. The draft's reading was stated as certain. · A sentence now gives this and marks the construction doubtful. l and i keep the draft's reading, which is also Budge's.
+- **U11 · l · minor** · i has "commands (?)" and the note gives "delay" as an alternative, but l had "commands" with no query. · l is now "commands(?) · he · the-Double-Lion · …".
+- **U12 · i/n · minor** · i "I am exalted." was Budge's English for this group, word for word (qa-kuà, "I am exalted"). · i is now "I am raised high." (from the stative of qꜣ "be high"). The note quotes Budge's wording as his.
+- **U33 · l/i/n · minor** · wn·i was called a sḏm·f of wnn but translated with the English perfect "I have been". That is wn·n·i, which the known lemma itself gives for "I have been". · l is now "was(?) · I · …" and i is "I was (?) upon his two arms … Nut." The note says the sḏm·f is taken as past in the run of the narrative, and that "I have been" would be wn·n·i. The "open" alternative and Budge's reading are kept.
+- **U3 · l · style** · "(who-is-to)-take" implied an obligation that the infinitive after iry does not carry, and it did not match i ("who takes"). · l is now "(am)-the-keeper · (of)-taking · the-things".
+- **U16 · i · style** · "I do not fall because of Shu" can be read as "Shu is not what makes me fall". The note means the opposite: Shu holds him up. · i is now "I do not fall, thanks to Shu." l keeps "because-of".
+
+### Units: considered and refused
+- **Line 29 (U4–U6), re-read in full.** I re-checked the following: the dative-before-noun-subject rule in ḏd·n n·i itf·f; di·k n·i as a wish, with the speaker asking; and in rwti r·i taken as bringing in the Double-Lion's answer, with the reading after the quotation weighed and set aside. Each point is stated and marked doubtful. Kept.
+- **Line 38 (U23–U25).** The following were checked and kept: sšm·kwi as a stative with passive sense, with Budge's sm reading given; nty im; and the obscure U25, where every word is labelled, ḏr is taken without a written preposition, and the whole sentence is marked doubtful. ḏr as the conjunction "since" was considered and does not fit before the noun ꜥꜣw. Kept.
+- **Lines 41–42 (U30–U35).** I checked the following:
+  - U30: m of predication.
+  - U31: ꜥpr as a passive participle with its agent in a direct genitive. "the one whom his lord has equipped" is correct.
+  - U32: ḏdw coded as in the published parts.
+  - U33: ḥr-tp is a join, and it is stated.
+  - U34: ·s "she" as written, with Budge's "they" given.
+  - U35: the restored negative is stated, the reading is marked doubtful, and the place of the name is left open.
+
+  Nothing changed beyond U33.
+- **U29 · nst·f with Q1 tagged `l:nst`.** The trapezoid sign looks more like a stand than the seat. The code cannot be changed, and the note already says that this is not the usual seat and that Budge reads nest. Kept.
+- **U40 · sṯꜣw·i as a passive sḏm·f with the agent and no in.** This is unusual, and the note says so. The active alternative ("I tow the Unwearying Ones") is given and the reading is marked doubtful. The mythology favours the passive. Kept, as pass 1 left it.
+- **U23 imnw, U40 tknw · W24 tagged `c:n`** ("the pot nw used for n"). `p:nw` with the chick as `c:w` would also be possible. The draft's tagging is consistent in both words, and the note states it. Kept.
+- **U15 wrt · r after t, the strokes not read.** This follows the printed order and Budge's urti, and the note says that the strokes are not read. Kept.
+- **U17 wꜣšti · the single stroke Z5 as `p:i`.** It gives Budge's ti. The reading of the ending is marked doubtful, and the stative is given as an alternative. Kept.
+- **U18 ẖt written with the branch M3 (ḫt).** The note treats this as a later spelling that confuses ḫ and ẖ, not as a one-off slip, so the "The papyrus writes X; read Y" formula is not used. The glyph keeps tr ḫt. Kept.
+- **Logogram/phonogram tags that differ from one published instance** (nṯrw R8 `l`, ḥr D2 `p` as a preposition, snḏ G54 `p`, ꜣḫt N27 `l:ꜣḫt`, nṯry R8 `p`). The published parts are themselves mixed (for example, R8 is `log` 155 times and `phon` 50 times, and D2 is `log` 167 times and `phon` 85 times). Kept.
+- **Budge-isms.** Every l and i was compared with Budge's English in the packet. The only verbatim borrowing was U12 (changed). "I have seen Osiris" and "they hear my words" coincide with Budge only because they are the plain sense. Kept.
+- **Line numerals and cross-references.** Every "Budge's numeral N" and every "as in line N" was re-checked against the packet. All are correct.
+
+### Gloss: changes
+- **sšd · __broaden__ (new) · minor** · The known entry has only "to bind up, bandage (?) (… a guess …)". U10 and U13 use the verb for tying the nemes on, and the glosser did not broaden it. · Added: the old entry copied exactly, then " · also to tie on, bind on (a head-cloth or crown: sšd·n·f nms 'he has tied on the nemes')".
+- **wrd · __broaden__ (new) · minor** · The known entry has only the verb "to be weary". U40 uses it as a noun, iḫmw wrd "those who know no weariness". · Added: the old entry copied exactly, then " · also weariness (noun, the infinitive; iḫmw wrd 'those who know no weariness', the Unwearying Ones)".
+- **ḫbḫb · entry · style** · "with the cross and U15 as classifiers" put a Gardiner code into the reader's glossary. · Changed to "with a small cross and a low flat sign as classifiers".
+- **db · __broaden__ · style** · The same problem: "b and Y1a". · Changed to "b and the roll".
+- **rwti · __broaden__ · style** · The new sense repeated "(Budge: Rereti)", which is already in the old entry, and was pinned to this spell. · Changed to "also the Double-Lion as a god acting in his own right (in Spell 78 the keeper of the nemes)".
+- **ꜣḫw · __broaden__ · style** · The new sense did not begin with "also" as the other senses do, and it gave no Budge form for a name-like use. · Changed to "also, with the seated god as classifier, 'the Radiant One' (?) (Budge: χu, 'Khu')".
+- **r · __broaden__ · style** · "(Budge prints àr (sic))" pinned the entry to one line. · Changed to "(ir for r)".
+
+### Gloss: checked and refused
+- **Every broaden value was verified by script.** Each starts with its known-lemmas.json entry copied exactly, followed by " · ". All 15 are correct.
+- **Every key was verified by script.**
+  - The 11 new keys are exactly the morph lemmas that are not in known-lemmas.json, so there are no stale or missing keys.
+  - Each key starts with "key — ".
+  - Every broadened lemma is used in the units.
+- **Names keep Budge's spelling:** iwhd (Àuheṭ, Àaheṭ), ḫnty-n-irty (Khenti-[àn]-maa), ḥtp (Ḥetep), rwti (Rereti). Kept.
+- **The new entries were checked against each use:**
+  - nms covers the spelling with n first in U10 and U13.
+  - iwhd covers both spellings.
+  - mꜣird fits "adversary (?)".
+  - ḥrw fits "top".
+  - wꜣš gives both readings.
+  - dmꜣmyt, nsns, ḥmꜣtt and mmꜥ mark their doubt.
+
+  Kept.
+- **Possible broadens not needed.** No broaden was added for ḫsf, ḥm, nm, ꜥbꜣ, ḥnty, ist, n, in, iry or tw, because the known entries (some broadened in part 1) already cover the uses here. The examples drawn from this part's lines (iry, ḏꜣi) are illustrations and do not pin the entry. Kept.
+- **The spec's BROADEN dict (the source of new-lemmas.txt) was not extended for sšd and wrd.** gloss.json is the glossary deliverable, so new-lemmas.txt lists only the pass-1 broadens.

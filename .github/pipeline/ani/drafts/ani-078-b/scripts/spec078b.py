@@ -7,8 +7,8 @@ TOP = {
 WSIR = 'p:ir p:ws d'            # D4 Q1 A40
 RWTI = 'd p:rw d c:rw p:t p:i d'  # Z1 E23 Z1 E23 X1 Z4 A40
 NI = ('n·i', 'eni', 'p:n s:·i', 'n:0 ·i:1')
-NMS = 'p:nm c:m p:s d'          # T34 G17 O34 V1
-NNMS = 'c:n p:nm c:m p:s d'     # N35 T34 G17 O34 V1
+NMS = 'p:nm c:m p:z d'          # T34 G17 O34 V1
+NNMS = 'c:n p:nm c:m p:z d'     # N35 T34 G17 O34 V1
 MAANI = ('mꜣꜣ·n·i', 'maaeni', 'd p:mꜣ c:ꜣ p:n s:·i', 'mꜣꜣ:0-2 sḏm·n·f:3 ·i:4')
 PRNI = ('pr·n·i', 'pereni', 'p:pr c:r d p:n s:·i', 'pri:0-2 sḏm·n·f:3 ·i:4')
 NTRW = ('nṯrw', 'netjeru', 'l:nṯr d d', 'nṯr:0-2')
@@ -70,7 +70,7 @@ UNITS = [
 # 1 turn back
 {'l': "turn-back · you · to · the-top · of-the-sky · since(?) · see · you · are-ennobled · you · in · your-forms · of · Horus",
  'i': "You are to turn back to the top of the sky, since (?), see, you are ennobled in your forms of Horus.",
- 'n': "ḥm·k is a bowl with a crenellated rim (coded N41, approximate), which writes ḥm, the owl m, a small pair of legs walking backwards (D55, approximate) and ·k: ḥm 'turn back, retreat', as in Spell 17, a sḏm·f with the force of a command, 'you are to turn back'. The papyrus writes ir; read r 'to'. Budge prints àr (sic): the eye ir stands where the preposition belongs, as later copies sometimes write it, and nothing else fits before ḥrw pt. ḥrw 'the top, the upper parts' is the face ḥr with r, w and a stroke, a noun from ḥr 'upon' (Budge: ḥeru, 'heights'). pt 'sky' is p, t and the sky sign. mi is the milk jug in its net (W19, approximate) with the reed; mmꜥ is two owls, the second lying with the flat arm ꜥ across it (G17 and the ligature G17 D36). No word mmꜥ is known to this edition. Budge gives the two words one English, 'inasmuch as', and with mi 'like, as' they are taken here as a conjunction of reason, 'since' (?), before the clause that follows; doubtful. The owl lying with the arm is the ligature that the published parts read as the later writing of mi 'come!' (Spells 17 and 125, and part 1, line 2); here, with no walking legs and with an owl before it, it is not read so. Budge's às-tu-θà is split into istw, the reed, s, t and w, the particle 'see' of part 1 (Budge's numeral 27 stands between s and t, and the word keeps line 26), and ṯi, the tethering rope ṯ (V13) with the reed: the dependent pronoun 'you' (tw, older ṯw), here written like the stative ending of the next word. sꜥḥ·ṯi is the bolt s over a low sign with an upright tab (U15) for ꜥ, the wick ḥ, the standing mummy (A53, approximate) and the stative ending ·ṯi: sꜥḥ 'be ennobled', 'you are ennobled', the verb Horus used of the speaker in part 1. ḫprw·k 'your forms' is the scarab with r, w, the mummy (approximate), Y1a, a stroke and ·k; n ḥr 'of Horus' is the genitive n and the falcon with the seated god. The Double-Lion's words are a challenge: the speaker has the forms of Horus but not his head-cloth.",
+ 'n': "The papyrus writes ir; read r 'to'. Budge prints àr (sic): the eye ir stands where the preposition belongs, as later copies sometimes write it, and nothing else fits before ḥrw pt. ḥm·k is a bowl with a crenellated rim (coded N41, approximate), which writes ḥm, the owl m, a small pair of legs walking backwards (D55, approximate) and ·k: ḥm 'turn back, retreat', as in Spell 17, a sḏm·f with the force of a command, 'you are to turn back'. ḥrw 'the top, the upper parts' is the face ḥr with r, w and a stroke, a noun from ḥr 'upon' (Budge: ḥeru, 'heights'). pt 'sky' is p, t and the sky sign. mi is the milk jug in its net (W19, approximate) with the reed; mmꜥ is two owls, the second lying with the flat arm ꜥ across it (G17 and the ligature G17 D36). No word mmꜥ is known to this edition. Budge gives the two words one English, 'inasmuch as', and with mi 'like, as' they are taken here as a conjunction of reason, 'since' (?), before the clause that follows; doubtful. The owl lying with the arm is the ligature that the published parts read as the later writing of mi 'come!' (Spells 17 and 125, and part 1, line 2); here, with no walking legs and with an owl before it, it is not read so. Budge's às-tu-θà is split into istw, the reed, s, t and w, the particle 'see' of part 1 (Budge's numeral 27 stands between s and t, and the word keeps line 26), and ṯi, the tethering rope ṯ (V13) with the reed: the dependent pronoun 'you' (tw, older ṯw), here written like the stative ending of the next word. sꜥḥ·ṯi is the bolt s over a low sign with an upright tab (U15) for ꜥ, the wick ḥ, the standing mummy (A53, approximate) and the stative ending ·ṯi: sꜥḥ 'be ennobled', 'you are ennobled', the verb Horus used of the speaker in part 1. ḫprw·k 'your forms' is the scarab with r, w, the mummy (approximate), Y1a, a stroke and ·k; n ḥr 'of Horus' is the genitive n and the falcon with the seated god. The Double-Lion's words are a challenge: the speaker has the forms of Horus but not his head-cloth.",
  'words': [
   (12, 'ḥm·k', 'hemek', 'p:ḥm c:m d s:·k', 'ḥm:0-2 ·k:3'),
   (13, 'r', 'er', 'p:ir', 'r:0'),
@@ -103,7 +103,7 @@ UNITS = [
  ]},
 # 3 I am the keeper
 {'p': True,
- 'l': "I · (am)-the-keeper · (who-is-to)-take · the-things · of-Horus · to · Osiris · to · the-Duat",
+ 'l': "I · (am)-the-keeper · (of)-taking · the-things · of-Horus · to · Osiris · to · the-Duat",
  'i': "I am the keeper who takes the things of Horus to Osiris, to the Duat.",
  'n': "The speaker answers. ink 'I' is the pot in, the basket k and the seated man, the independent pronoun before its predicate. iry is spelled as in line 26 (A47, two strokes y and the roll): 'one in charge of, keeper'. iṯt 'taking' is the tether on walking legs iṯ (V15, approximate, one sign), t twice and U15 (approximate) as classifier: the infinitive of iṯi 'take, carry', after iry as after iry in iry-ꜥꜣ 'keeper of the door'; the first t repeats the ṯ of iṯ, the second is the t of the infinitive. ḫt 'things' is the hatched disc ḫ (Aa1), t, the roll and a stroke. ḥr 'Horus' follows as a direct genitive. n wsir 'to Osiris' is the preposition n, as in part 1; r dwꜣt 'to the Duat' is r with the star (N14, approximate), the vulture ꜣ and the open rectangle (O1, approximate), with no t written. These are the words that ended part 1: Horus made the speaker his ba for this errand.",
  'words': [
@@ -120,7 +120,7 @@ UNITS = [
 # 4 I have repeated to Horus
 {'l': "(iw)-have-repeated(?) · I · to · Horus · as · what-said · to-me · his-father · Osiris · in · the-years(?) · on · the-day · of-burial",
  'i': "I have repeated (?) to Horus what his father Osiris said to me in the years (?), on the day of burial.",
- 'n': "iw is the reed and the chick w. nm·n·i is the knife nm (T34, approximate; here a slanting rod), the owl m, Y1a, water n and the seated man: the sḏm·n·f of nm 'repeat', 'I have repeated' (Budge: nem-nà, 'crieth out to me'); the sense of nm is doubtful, as in Spells 124 and 133, but it gives the messenger's errand: he takes Horus's things to Osiris and brings Osiris's words back. n ḥr 'to Horus' is the preposition n before the falcon (Budge's numeral 29 stands after it). m 'as, namely' brings in what was repeated. Budge's t'eṭ and en are joined as ḏd·n, the cobra over the hand and water n: the relative form of the sḏm·n·f, 'what … said', whose subject is itf·f after the dative n·i (a pronoun dative stands before a noun subject). n·i 'to me' is water n and the seated man. itf·f 'his father' is the reed, t, the viper f and a seated figure with a long wig (coded A1), and ·f: Horus's father, named in apposition as wsir. m rnpwt 'in the years' is the palm rib rnp (M4) with t and plural strokes; which years are meant is not clear, and Budge's 'in years' is no clearer. m hrw qrs 'on the day of burial': hrw 'day' is the courtyard h (O4), r, w and the sun with two strokes; qrs is q (coded N29, approximate; here a small right-angled triangle), r, the bolt s and a coffin (Q6, approximate): the infinitive 'to bury' as a noun, 'the burial (of Osiris)', as Budge's English supplies. The burial of Osiris was the day his son Horus took up his part as heir.",
+ 'n': "iw is the reed and the chick w. nm·n·i is the knife nm (T34, approximate; here a slanting rod), the owl m, Y1a, water n and the seated man: the sḏm·n·f of nm 'repeat', 'I have repeated' (Budge: nem-nà, 'crieth out to me', taking water n and the seated man as n·i 'to me' and Horus as the one who cries; that would need the n before ḥr to be the particle in, written n as in line 25; the messenger's errand favours 'I have repeated to Horus'); the sense of nm is doubtful, as in Spells 124 and 133, but it gives the messenger's errand: he takes Horus's things to Osiris and brings Osiris's words back. n ḥr 'to Horus' is the preposition n before the falcon (Budge's numeral 29 stands after it). m 'as, namely' brings in what was repeated. Budge's t'eṭ and en are joined as ḏd·n, the cobra over the hand and water n: the relative form of the sḏm·n·f, 'what … said', whose subject is itf·f after the dative n·i (a pronoun dative stands before a noun subject). n·i 'to me' is water n and the seated man. itf·f 'his father' is the reed, t, the viper f and a seated figure with a long wig (coded A1), and ·f: Horus's father, named in apposition as wsir. m rnpwt 'in the years' is the palm rib rnp (M4) with t and plural strokes; which years are meant is not clear, and Budge's 'in years' is no clearer. m hrw qrs 'on the day of burial': hrw 'day' is the courtyard h (O4), r, w and the sun with two strokes; qrs is q (coded N29, approximate; here a small right-angled triangle), r, the bolt s and a coffin (Q6, approximate): the infinitive 'to bury' as a noun, 'the burial (of Osiris)', as Budge's English supplies. The burial of Osiris was the day his son Horus took up his part as heir.",
  'words': [
   (42, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   (43, 'nm·n·i', 'nemeni', 'p:nm c:m d p:n s:·i', 'nm:0-2 sḏm·n·f:3 ·i:4'),
@@ -135,7 +135,7 @@ UNITS = [
   (53, 'rnpwt', 'renput', 'l:rnp p:t d', 'rnpt:0-2'),
   (54, 'm', 'em', 'p:m', 'm:0'),
   (55, 'hrw', 'heru', 'p:h p:r p:w d d d', 'hrw:0-5'),
-  (56, 'qrs', 'qeres', 'p:q p:r p:s d', 'qrs:0-3'),
+  (56, 'qrs', 'qeres', 'p:q p:r p:z d', 'qrs:0-3'),
  ]},
 # 5 give me the nemes
 {'l': "give-you · to-me · the-nemes",
@@ -190,7 +190,7 @@ UNITS = [
 # 9 the gods fall down at the words
 {'l': "(iw)-fall-down(?) · at · the-words · the-gods · the-lords · of-the-limit · the-keepers · of-the-shrine · of-the-Lord · the-One",
  'i': "The gods fall down (?) at the words: the lords of the limit, the keepers of the shrine of the Lord, the One.",
- 'n': "iw is the reed and the chick. ḫbḫb is the hatched disc ḫ (Aa1) and the foot b, twice, with a small cross (Z9, approximate) over U15 as classifiers: a reduplicated verb from ḫb, not known to this edition. The classifiers and Budge's 'have fallen' give the sense 'fall down, be cast down' (?); doubtful. ḥr ḏdw 'at the words' is the face ḥr with its stroke and ḏdw, spelled with the tall upright for ḏ (U28, approximate), the hand d, w and a stroke; Budge supplies '[my]'. The subject comes after the phrase: nṯrw 'the gods', then nbw ḏr 'the lords of the limit', the basket nb with w and a stroke, and the sign ḏr (M36, approximate; Budge's numeral 32 stands before it) with r (Budge: 'boundaries (?)'), and iryw 'the keepers', the reed, r, two strokes y, the wrapped figure with a stick (A47, approximate), Y1a and a stroke. kꜣri 'the shrine' is the raised arms kꜣ (D28, approximate), r, the reed and a low open rectangle (O1, approximate), with no genitive n after it: kꜣri nb wꜥ 'the shrine of the Lord, the One', wꜥ being the harpoon (T21, approximate) with a stroke, U15 for ꜥ and the seated god (A40, approximate). The One is the creator alone, as in part 1.",
+ 'n': "iw is the reed and the chick. ḫbḫb is the hatched disc ḫ (Aa1) and the foot b, twice, with a small cross (Z9, approximate) over U15 as classifiers: a reduplicated verb from ḫb, not known to this edition. The classifiers and Budge's 'have fallen' give the sense 'fall down, be cast down' (?); doubtful. ḥr ḏdw 'at the words' is the face ḥr with its stroke and ḏdw, spelled with the tall upright for ḏ (U28, approximate), the hand d, w and a stroke; Budge supplies '[my]'. The subject comes after the phrase: nṯrw 'the gods', then nbw ḏr 'the lords of the limit', the basket nb with w and a stroke, and the sign ḏr (M36, approximate; Budge's numeral 32 stands before it) with r (Budge: 'boundaries (?)'), and iryw 'the keepers', the reed, r, two strokes y, the wrapped figure with a stick (A47, approximate), Y1a and a stroke. kꜣri 'the shrine' is the raised arms kꜣ (D28, approximate), r, the reed and a low open rectangle (O1, approximate), with no genitive n after it: kꜣri nb wꜥ 'the shrine of the Lord, the One', wꜥ being the harpoon (T21, approximate) with a stroke, U15 for ꜥ and the seated god (A40, approximate). A noun subject would normally stand before ḥr ḏdw; as the words stand, nṯrw could instead be a direct genitive, 'at the words of the gods, the lords of the limit …', with the subject of ḫbḫb not named; the construction is doubtful. The One is the creator alone, as in part 1.",
  'words': [
   (79, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   (80, 'ḫbḫb', 'khebkheb', 'p:ḫ p:b p:ḫ p:b d d', 'ḫbḫb:0-5'),
@@ -220,7 +220,7 @@ UNITS = [
   (97, 'nms', 'nemes', NNMS, 'nms:0-4'),
  ]},
 # 11 Ruti commanded
-{'l': "commands · he · the-Double-Lion · Iahed(?) · makes · for-me · a-way",
+{'l': "commands(?) · he · the-Double-Lion · Iahed(?) · makes · for-me · a-way",
  'i': "The Double-Lion commands (?) that Iahed (?) make a way for me.",
  'n': "The first word is printed as one sign, a horned viper laid across the cord on a stick (coded V24, approximate, and I9), with two oblique strokes; Budge gives no transliteration for it, only dots, but renders 'hath decreed'. The cord on a stick writes wḏ 'command', and the viper is taken as ·f, the suffix pointing ahead to the noun as in line 25: wḏ·f rwti 'he commands, namely the Double-Lion'; the strokes are not read. The same two signs begin wḏf 'delay' (filed as wḏfꜣ in the published parts), which would give 'the Double-Lion delays (?)'; the reading is doubtful (Budge's numeral 33 stands before the word). rwti is spelled as in line 25. iꜣhd is the reed, the vulture ꜣ, the courtyard h, the hand d (D46, approximate) and the looped cord (V6, approximate): the name of line 31 spelled with the vulture for the chick (Budge: Àaheṭ), and without the seated god. Budge's àri-nà is split into iri and n·i: iri is the eye, 'make': taken as a sḏm·f depending on wḏ, 'that Iahed make', with its noun subject put before it and no suffix ·f written to take it up, as later texts allow; it could also be the participle, 'Iahed is the one who makes'; n·i 'for me'. wꜣt 'a way' is the road with shrubs, t and a stroke.",
  'words': [
@@ -233,8 +233,8 @@ UNITS = [
  ]},
 # 12 I am high
 {'l': "(iw)-I · am-high · I",
- 'i': "I am exalted.",
- 'n': "iw·i is the reed, the chick w and ·i. qꜣ·kwi is q (N29, approximate), the man with both arms raised (A28, approximate), Y1a and the stative ending ·kwi (the basket k, the chick w and the seated man): qꜣ 'be high, exalted', 'I am exalted', here with no vulture written.",
+ 'i': "I am raised high.",
+ 'n': "iw·i is the reed, the chick w and ·i. qꜣ·kwi is q (N29, approximate), the man with both arms raised (A28, approximate), Y1a and the stative ending ·kwi (the basket k, the chick w and the seated man): qꜣ 'be high, exalted', 'I am raised high' (Budge: 'I am exalted'), here with no vulture written.",
  'words': [
   (103, 'iw·i', 'iui', 'p:i p:w s:·i', 'iw:0-1 ·i:2'),
   (104, 'qꜣ·kwi', 'qakwi', 'p:q d d s:·k s:w s:i', 'qꜣ:0-2 ·kwi:3-5'),
@@ -274,7 +274,7 @@ UNITS = [
  ]},
 # 16 I do not fall because of Shu
 {'l': "not · fall · I · because-of · Shu",
- 'i': "I do not fall because of Shu.",
+ 'i': "I do not fall, thanks to Shu.",
  'n': "n is the negative arms alone (D35, approximate). ḫr·i is the hatched disc ḫ and r, a falling man (A15, approximate) and U15 as classifiers, and ·i (Budge's numeral 35 stands after r, inside the word, which keeps line 34): ḫr 'fall', a sḏm·f after n. ḥr 'because of, through' is the face with its stroke. šw 'Shu' is the feather šw with the seated god. Shu is the air between earth and sky, the space the falcon crosses: it does not let him fall.",
  'words': [
   (119, 'n', 'en', 'p:n', 'n:0'),
@@ -353,7 +353,7 @@ UNITS = [
  'i': "I was led to the hidden holy things,",
  'n': "sšm·kwi is the bolt s over a sloping blade on legs (T32, approximate), the sign sšm, with the owl m, Y1a and the stative ending ·kwi: sšm 'lead, guide', in the stative with a passive sense, 'I was led'. Budge reads sem-kuà, 'I shall pass through', taking the sign as sm; the reading sšm is not certain. r 'to' (Budge's numeral 38 stands before it; he prints no English under it). ḏsrw as in line 37. imnw is the reed, the gaming board mn (Y5) with n, the pot nw used for n, w, the man with both arms raised (A28, approximate), Y1a and a stroke: the passive participle of imn 'hide', 'hidden'.",
  'words': [
-  (152, 'sšm·kwi', 'seshemkwi', 'c:s p:sšm c:m d s:·k s:w s:i', 'sšm:0-3 ·kwi:4-6'),
+  (152, 'sšm·kwi', 'seshemkwi', 'c:z p:sšm c:m d s:·k s:w s:i', 'sšm:0-3 ·kwi:4-6'),
   (153, 'r', 'er', 'p:r', 'r:0'),
   (154,) + DSRW,
   (155, 'imnw', 'imenu', 'p:i p:mn c:n c:n p:w d d d', 'imn:0-7'),
@@ -394,11 +394,11 @@ UNITS = [
 # 27 power over his fillet and light
 {'l': "have-power · I · over · his-fillet · have-power · I · over · his-light",
  'i': "I have power over his fillet, I have power over his light.",
- 'n': "sḫm·i is the sceptre sḫm (S42) with the owl m, U15 and ·i: sḫm m 'have power over', as in part 1. sšd·f is the bolt s and the hand d (D46, approximate) set over two looped cords (V6, approximate), the first the sign sš and the second a classifier, and ·f: sšd 'fillet, headband' (Budge: seśeṭ-f, 'his tiara'), the band that holds a crown. The papyrus writes m twice; read m. Budge marks the second em '(sic)', and his numeral 40 stands between the two; his two groups are joined here as one word. sšpw·f is the sign šsp (O42, approximate), used for sšp, with p, w, the sun with rays (N8, approximate) and ·f: sšp 'light, brightness' (Budge: seśepu-f, 'his rays of light'). Fillet and light are the marks of the sun god as king.",
+ 'n': "The papyrus writes m twice; read m (after the second sḫm·i). Budge marks the second em '(sic)', and his numeral 40 stands between the two; his two groups are joined here as one word. sḫm·i is the sceptre sḫm (S42) with the owl m, U15 and ·i: sḫm m 'have power over', as in part 1. sšd·f is the bolt s and the hand d (D46, approximate) set over two looped cords (V6, approximate), the first the sign sš and the second a classifier, and ·f: sšd 'fillet, headband' (Budge: seśeṭ-f, 'his tiara'), the band that holds a crown. sšpw·f is the sign šsp (O42, approximate), used for sšp, with p, w, the sun with rays (N8, approximate) and ·f: sšp 'light, brightness' (Budge: seśepu-f, 'his rays of light'). Fillet and light are the marks of the sun god as king.",
  'words': [
   (171,) + SXMI,
   (172, 'm', 'em', 'p:m', 'm:0'),
-  (173, 'sšd·f', 'seshedef', 'c:s p:d p:sš d s:·f', 'sšd:0-3 ·f:4'),
+  (173, 'sšd·f', 'seshedef', 'c:z p:d p:sš d s:·f', 'sšd:0-3 ·f:4'),
   (174,) + SXMI,
   ([175, 176], 'm', 'em', 'p:m p:m', 'm:0-1'),
   (177, 'sšpw·f', 'seshepuef', 'p:šsp c:p p:w d s:·f', 'sšp:0-3 ·f:4'),
@@ -459,9 +459,9 @@ UNITS = [
   (202, 'wsir', 'Osiris', WSIR, 'wsir:0-2'),
  ]},
 # 33 upon his arms ... Nut
-{'l': "have-been · I · upon · his-two-arms · … · Nut",
- 'i': "I have been upon his two arms … Nut.",
- 'n': "wn·i is the hare wn (E34) with water n and ·i: a sḏm·f of wnn 'be', 'I have been' (?) (Budge: 'I have risen up'); it could also be wn 'open'. Budge's ḥer and ṭep (his numeral 42 stands between them) are joined as ḥr-tp 'upon', the face and the head, each with its stroke: the compound preposition, as in the Hymn to Osiris. ꜥwy·fy 'his two arms' is the flat arm (D36, approximate), a stroke, the arm again, w, two strokes y, the viper f and two strokes y: the dual, with the dual suffix ·fy. nwt 'Nut' is the pot nw, t, the sky (N1) and a seated figure (A40, approximate; a goddess is meant). Budge prints a row of dots after 'him' in his English, as if something were missing before Nut: whose arms are meant, and how Nut belongs to the clause, are not clear. Nut is the sky goddess, mother of Osiris.",
+{'l': "was(?) · I · upon · his-two-arms · … · Nut",
+ 'i': "I was (?) upon his two arms … Nut.",
+ 'n': "wn·i is the hare wn (E34) with water n and ·i: a sḏm·f of wnn 'be', taken as past in the run of the narrative, 'I was' (?), since 'I have been' would be wn·n·i (Budge: 'I have risen up'); it could also be wn 'open'. Budge's ḥer and ṭep (his numeral 42 stands between them) are joined as ḥr-tp 'upon', the face and the head, each with its stroke: the compound preposition, as in the Hymn to Osiris. ꜥwy·fy 'his two arms' is the flat arm (D36, approximate), a stroke, the arm again, w, two strokes y, the viper f and two strokes y: the dual, with the dual suffix ·fy. nwt 'Nut' is the pot nw, t, the sky (N1) and a seated figure (A40, approximate; a goddess is meant). Budge prints a row of dots after 'him' in his English, as if something were missing before Nut: whose arms are meant, and how Nut belongs to the clause, are not clear. Nut is the sky goddess, mother of Osiris.",
  'words': [
   (203, 'wn·i', 'weni', 'p:wn c:n s:·i', 'wnn:0-1 ·i:2'),
   ([204, 205], 'ḥr-tp', 'her-tep', 'p:ḥr d l:tp d', 'ḥr:0-1 tp:2-3'),
@@ -485,7 +485,7 @@ UNITS = [
  'words': [
   (211, 'irt', 'iret', 'p:ir p:t d', 'irt:0-2'),
   (212, 'ḥr', 'Horus', 'l:ḥr d', 'ḥr:0-1'),
-  (213, 'nsns·i', 'nesnesi', 'c:n p:ns c:s c:n p:ns c:s d s:·i', 'nsns:0-6 ·i:7'),
+  (213, 'nsns·i', 'nesnesi', 'c:n p:ns c:z c:n p:ns c:z d s:·i', 'nsns:0-6 ·i:7'),
   (214, 'ḫnty-n-irty', 'Khenty-en-irty', 'p:ḫnt c:n c:t p:y p:n l:ir d d', 'ḫnty-n-irty:0-7'),
   (215, 'r', 'er', 'p:r', 'r:0'),
  ]},

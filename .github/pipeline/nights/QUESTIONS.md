@@ -2603,3 +2603,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **New tale:** حكاية علاء الدين (ʿAlāʾ al-Dīn Abū l-Shāmāt) opens at P974L11 inside Night 249; the publishing run will want a new title/titleEn from that night on.
 - Night labels: 249 P974L01, 250 P975L09, 251 P978L14, 252 P981L13, each on its own line (h; the run set h on 251, which pass 1 had left off). Nights 248–251 are complete and unpublished; the next firing publishes Night 248. Nothing waits on the owner.
 - Local note: this run's clone again had a stale local `main`; the run worked on a branch from origin/main and pushed to main normally.
+
+## Night 249 (P974L01–P975L08, published 2026-11-30, unattended)
+- Library label: `Night 249 · Qamar al-Zamān ends / ʿAlāʾ al-Dīn Abū al-Shāmāt begins`; title/titleEn now حِكَايَةُ عَلَاءِ الدِّينِ أَبِي الشَّامَاتِ / ʿAlāʾ al-Dīn Abū al-Shāmāt (the full name the tale gives at P974L12–13; the printed heading is the short حكاية علاء الدين).
+- The heading P974L11 falls inside Shahrazād's sentence (ليست هذه الحكاية | heading | باعجب …); kept in token order as its own h unit, the sentence split around it with ellipses.
+- Misprint corrected (emend.json): P975L04 العشاو → العشا (stray final waw; 'the supper cloth').
+- Doubtful readings, noted in the text: P974L09 فقال الملك شهرزاد (read as a vocative without yā; 'to Shahrazād' with li- dropped also possible); مساء الخير pointed nominative; شاه بندر pointed shāh bandara. Kept as printed and noted: وقلت for qālat, ورفص (colloquial 'kicked'), شيأ.
+- Review flag applied: 'provost of the merchants' changed to 'chief of the merchants' to avoid echoing older English versions.
+- Nights 250–251 are complete and unpublished; the next firing publishes Night 250. Nothing waits on the owner.

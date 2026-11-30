@@ -230,6 +230,20 @@ Ximénez's paragraphs and headings.
 | Ꜩoꜩiha Chimalcan (029) | Tzotziha Chimalcan | Tzotziha Chimalcan (name kept; mt Tzotzija Chimalkan; 027's Chamalcan) | Bat House in `i` |
 | Ahpozoꜩil, Ahpoxa (029) | names kept | Ahpozotzil, Ahpoxa (mt Ajposotzil, Ajpoxa) | — |
 | coxichal; qui cahichal (029) | the-three-of-them; their-four-together | the three of them; the four of them (mt koxichal, kajichal) | — |
+| vqueh, cuqueh (030; also qui cuqueh) | its-deer, their-deer(?) | the deer (?) (the deerskin that stands for the gods; plain qu in the MS and in Brasseur; his 'symboles' in the note only; mt ukej, kukej) | symbols, effigies in `i` |
+| qui catoh (030) | their-offering | their offering (mt k'atoj, the k'at 'burn' family; not 015–016's catoh q'atoj 'felling') | — |
+| catonic (030) | their-burning(?) | their burning (?) (mt katonik by the letters; Brasseur gatonic 'résolution' in the note) | — |
+| ꜩiꜩa, xqui ꜩiꜩ (030; 027 ꜩiza) | pierce | pierce (their ears, their elbows) (mt tzitza, tzitz, by the letters) | prick (027's guess, kept there) |
+| ral vorom / ral vonon, ral zital, ral acah (030) | child vorom, child zital, child acah | the young of horseflies (?), of hornets (?), of bees (?) (Brasseur's names, marked; mt worom, wonon, sital, akaj) | larvae, chrysalides |
+| relecaxic, elequic, xquelecah (030) | its-being-stolen, stealing, they-stole | the stealing (of people); they stole (mt releq'axik, eleq'ik as 019; xkelekaj by the letters, as 027's xrelekaj) | abduction, rapt |
+| chalamicat (030) | chalamicat | sorcerers (?) (Brasseur: 'les auteurs' translate it brujo, encantador; 'd'origine nahuatl'; mt chalamikat) | — |
+| Pazilizib (030) | name kept | Pazilizib (the skin's name; mt Pasilisib'; Brasseur's Xipe Totec only in the note) | — |
+| holom ocox (030) | head ocox | holom ocox (kept; Brasseur's 'snake's head' and ocox 'mushroom' in the note) | snake's head in `i` |
+| yia (030) | yia | yia (kept; Ximénez's pericón, via Brasseur, in the note) | anise |
+| Chi Ratinibal Tohil (030) | At-His-Bathing-Place Tohil | Chi Ratinibal Tohil, glossed once 'the Bathing Place of Tohil' (mt Chi Ratinib'al Tojil) | — |
+| ca covil, cachihilal (030) | our-strength, our-manhood | our strength, our valour (mt qa kowil, qachijilal) | — |
+| ꜭaholab as the gods' form (030) | youths | youths, only for the gods' appearance (Caholal vach 'the likeness of youths', mt k'ajolal); 'boys' stays for the twins and the four hundred boys | boys (for the gods) |
+| racan, cacan, vacan 'foot' (030) | his-foot, our-foot, its-foot | (mt rakan as published 001–029; kaqan; 030 vacan waqan beside cacan — split open for the owner, QUESTIONS.md 030) | — |
 
 ## Notes (`n`)
 

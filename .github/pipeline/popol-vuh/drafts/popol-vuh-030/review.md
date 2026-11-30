@@ -153,3 +153,86 @@ I endorse the drafter's twelve proposed rows, with these amendments:
 - style: 9 (changes 4, 5, 6, 9, 10, 12a, 15, 16, 17)
 - total changes: 19 (in 18 numbered items). These include 3 mt entries (U1, U38, U48) and the about; no `t` changed.
 - refused: 8
+
+## Pass 2
+
+After pass 1's edits I re-read all 64 units fresh: K'iche' against `l` word by word, `l` against `i`, every note's labels against the forms, the couplets, and every mt. I re-ran the mt comparison against 001–029 by script. I checked all 68 entries of gloss.json and its 13 `__broaden__` entries against the units as they now stand, the pass-1 rulings, novel-forms.json, known-forms.json and popol-vuh-glossary.json, by script and by hand, with a real check of every morphology the glosser gave. For every known form in this part, I compared its mt with the modern forms of its published (or broadened) entry by script, and then read each entry to see whether its *sense* covers this part's use. I re-checked the Brasseur quotations in the gloss and the units against the OCR (l. 30880–31540). No modern translation was opened or recalled.
+
+I made the edits with one script: `json.load`, exact replacements each asserted unique, `json.dump(ensure_ascii=False, indent=1)` for both files. The script asserted that:
+- no `t` and no mt changed, the about is unchanged, and every mt length still matches WORD_RE;
+- the gloss keys are exactly novel-forms.json's 68 plus `__broaden__`;
+- every novel entry's modern form is an mt of that token;
+- every broadening begins with the published entry copied whole plus " · ".
+
+### Checks run
+- **Units after pass 1.** Pass 1's edits read cleanly in context (U1 katonik and gatonic, U13–U14 on vqueh/cuqueh, U33, U38 naqitaj, U47 vacan, U48 xkelekaj, U57, U58, U64 and the about). The mt comparison still finds only the three ruled forms: catoh k'atoj, calaxic qalaxik, oc oq' (pass-1 rulings 2, 3). Two labels had been passed over. ivachbil was "i- + achbil", which leaves the v unexplained; the published ivech is "iw- 'your (pl.)' + ech" (changes 1, 2). A scan of (?) in `l` against `i` found six places where a doubt marked in the note and in one layer was missing from the other (changes 3–7). In the rest, `l` keeps the K'iche' word and `i` marks it, which is the house practice.
+- **Brasseur in the units.** I re-read the passages pass 1 checked, plus 'Demandons la force et la valeur' (U37 Ca ꜩonoh 'let us ask'), 'laissez-nous la laine de ces cerfs' (U12), 'une petite pluie froide' (U54), 'qu'echaah … ce dont ils se nourrissaient' (U25), 'Chi v'Atinibal … Ch'Atinibal … sud-ouest de Cubulco' (U60) and 'chalamicat … chalamacat … d'origine nahuatl' (U57). All hold.
+- **Gloss: modern forms.** 65 of 68 entries matched the mt. The three that did not had missed pass 1's changes: catonic k'atonik (now katonik), naquitah nakitaj (now naqitaj) and xquelecah xkeleq'aj (now xkelekaj). The glosser had worked in parallel with pass 1.
+- **Gloss: invented roots and morphology.** The glosser's own guesses list (wonowoj … k'atonik) got a word-by-word check against the units, the published glossary and Brasseur. Invented roots or segments: nakitaj "nak + -itaj", ivachbil "wach + -b'il", vmucu "mukuj", camob "kamb'al-type", vcaah "kaaj 'drinking'", chicovic "k'ow", vtaquexic "taq + -ex", atin "at- + -in", chaconizah "chi + chakon-" (chi is not in the key), chahih "chaj + -ij, verb of care". Glottal stops claimed against the unit: biin, beel, biynic (biynic is written with y, not a double vowel). Wrong meaning: quechaah was "they seek out" (it is 'their food', c- + echa), ꜫihila was "day-keeping" (it is 002's 'honour'), vonon was "hornet" (U35 puts it in vorom's place, Brasseur 'taons'), muzmul was "black rain, mud" (that is quecal hab and xocol; muzmul hab is 'fine rain'), houic "has done it" (that is the whole phrase). Wrong labels: cuqueh "ku- 'their'" (pass-1 change 3), caholal "plural", quixoquila "-a (plural)", vacan "my/its", xnam's modern "tzikin" (tz'ikin), roquibal and ꜩucuxic citing a non-existent "ru" phrase. Lines pinned in place of a general sense: ralahobizah "let us fall", hec "in the summons of U64". Everything else holds: wonowoj, torob', kokotaj, chalamikat, sachix, uchakik, jowik, waqan, pich, musmul, b'olo, sepesoj, kuchun, lakab'en, maij, wakuj, jik, yaon and the rest are the units' own toggles, respelled by the letters, and each is now marked (?) or (inferred) wherever the unit marks it.
+- **Gloss: pass-1 rulings carried in.** catonic: carried Brasseur as "qatonic" (pass-1 change 1); fixed. cuqueh: did not carry the c- + uqueh analysis (change 3); fixed. naquitah, xquelecah: fixed with the mt. vacan: the v- / r- point (pass-1 change 14) now in the entry. relecaxic, elequic: hold (019's elecaxic).
+- **The broadenings.** All 13 old parts were the published entries copied whole (checked by script). New readings: calaxic, china, culu, hab, vcoc, oc, xibin, ca hold. catoh, cul, ꜩucuh, tala and hec needed changes (changes 49–53). **Five broadenings were missing**, because the mt matched a published modern form while the sense did not: quila (published only 'alas' and 'let us see'; here 'they see him'), coc (published 'smell', 'turtle', 'a little'; here 'enters'), noh (published 'bees (?)'; here the unknown noh of rachac noh), xbe (published 'he went'; here 'they went', the e not written), xcanah (published 'it was left'; here 'shall be left' after ma habi … ta). Added (changes 54–58). No other is needed. I read every published entry for the known forms of this part: chique 'among us' is covered by chiqe 'to us'; al 'young (of the deer)' by al 'child (of a mother)'; ꜭaholab 'youths' by 'boys, young men'; xiquin 'edge' by 'corner'; naht 'far (in time)' by 'far'; chah 'answer for' by 'say, answer (?)'; cah 'they want', cut 'show', cam 'take', mi 'do not', tac 'send', ꜩam 'tip', choc 'enter', racan, cacan are all published.
+- **General to the form.** After the edits no entry names a unit. Entries cite their own phrase as an example, as the published glossary does.
+
+### Units: changes (unit · field · severity · what was wrong · what was done)
+1. **U7 · n · style.** ivech was "i- + ech". Now "iv- (i- before a vowel) + ech", as the published entry (iw-).
+2. **U8 · n · minor.** ivachbil was "i- 'your (pl.)' + achbil", which leaves the v unexplained. Now "iv- 'your (pl.)' (i- before a vowel, as ivech) + achbil".
+3. **U14, U22 · l · style.** cuqueh was "their-deer" in `l` but "(?)" in `i`, and "their-deer(?)" in U23. Now "their-deer(?)" in both, as the proposed house row (`l` its-deer, their-deer(?)).
+4. **U48 · i · style.** xu na vi rib is "sensed it (?)" in the note and `l`; `i` had "become aware of it" with no mark. Now "become aware (?) of it".
+5. **U54 · l, i · minor.** The note gives muzmul 'fine' (?), and the drafter's guess list has it, but neither `l` ("fine rain") nor `i` ("a fine drizzle") marked it. Now "fine(?) rain" and "a fine (?) drizzle".
+6. **U62 · l · style.** xux tah: the note calls it doubtful and `i` has "came out (?)"; `l` had no mark. Now "it-became(?) (tah)".
+7. **U63 · l · style.** vchaquic: the note calls it a guess and `i` has "defeat (?)"; `l` had "its-defeat". Now "its-defeat(?)".
+
+### Gloss: changes (entry · severity · what was wrong · what was done)
+8. **quechaah · major.** "they seek out, they search for; ke- 'they' + chaaj, the verb of seeking". The unit (and Brasseur, 'ce dont ils se nourrissaient') has 'their food': c- + echa 'food' + -ah. Rewritten.
+9. **catonic · minor.** k'atonik, against the unit's katonik (pass-1 change 1), and Brasseur given as "qatonic". Now katonik by the letters, with his gatonic as another word.
+10. **naquitah · minor.** nakitaj, against the unit's naqitaj (pass-1 change 8), and an invented "nak + -itaj". Now naqitaj, naqui 'what' + tah, with Brasseur Nakitah.
+11. **xquelecah · minor.** xkeleq'aj, against the unit's xkelekaj (pass-1 change 11); "ke- 'they' … -aj, transitive". Now xkelekaj, qu- 'they' + elec + -ah, with Brasseur's z and the reason for the letters.
+12. **ꜫihila · minor.** "day-keeping, the keeping of days; q'ij + -il + -a". The unit has 002's iꜫihila 'honour', Brasseur 'saluer'. Rewritten.
+13. **ivachbil · minor.** "wachb'il 'companion' (wach 'face, fellow' + -b'il)", an invented derivation. Now iw- (written iv) + achb'il, as cachbil.
+14. **ralahobizah · minor.** "let us fall into a snare" pinned the line's 'let us' and did not give the -izah the unit names. Now "make fall into a snare", the causative -izah, Brasseur quoted.
+15. **xnam · minor.** Modern "tzikin" for ꜯiquin (tz'ikin), and "feminine prefix" stated as fact. Now the unit's "the x- that begins women's names", Brasseur's 'les femelles', inferred.
+16. **vmucu · minor.** "mukuj 'look'", a root not in the text or the glossary. Now mucu 'look', as in zolmucuh.
+17. **cuqueh · minor.** "ku- 'their' + kej" (pass-1 change 3). Now c- + uqueh, uncertain, with qui cuqueh.
+18. **caholal · minor.** "-al, plural/abstract ending"; the unit has 'youth, boyhood', abstract. Fixed, with the plain c and Brasseur Qaholal.
+19. **camob · minor.** "perhaps kamb'al-type noun from kam 'take'": invented, and the 'take' verb is k'am. Now "perhaps from cam 'take, receive' (k'am)", Brasseur's 'reçue'.
+20. **vcaah · minor.** "kaaj 'drinking' (?); aa marks the glottal". The unit says caah is not otherwise known and the second a is supralinear. Rewritten.
+21. **biin · minor.** "with the double vowel of the glottal stop". The unit says only that it is written with two i. Fixed.
+22. **beel · minor.** "with the double vowel of the glottal stop; b'e + -el" contradicted itself. Now b'e + -el.
+23. **quixoquila · minor.** "-a (plural); the x written after k-": both invented. Now ixoqil + a final a as written, Brasseur qu'ixokila.
+24. **chicovic · minor.** "chi + k'ow 'pass' + -ik". The unit: chi + icouic, the i shared. Fixed.
+25. **roquibal · minor.** "ru roq'ib'al", a phrase not in the text. Now roquibal vtiu.
+26. **vonon · minor.** "hornet". The unit: in vorom's place, Brasseur 'taons' for both. Now 'horsefly (?)'.
+27. **chaconizah · minor.** "chi + chakon- + -isaj, causative-like" put chi into the word. Now chacon + -izah, Brasseur's note quoted.
+28. **houic · minor.** "has done it": that is the whole phrase Balam mix houic. Now "not understood".
+29. **vacan · minor.** "my/its foot; w- + aqan". 'my' is not in the text. Now the irregular v- 'its' (pass-1 change 14).
+30. **vtaquexic · minor.** "taq 'send' + -ex + -ik", invented. Now taqueh 'follow' + -x + -ic, as the unit.
+31. **muzmul · minor.** "black rain, mud" (that is quecal hab and xocol). Now 'fine (of rain)' (?), Brasseur 'une petite pluie froide'.
+32. **biynic · minor.** "with double vowel". It is written with y. Fixed.
+33. **atin · minor.** "root at- + -in", invented. Now 'bathe', as catinic.
+34.–49. **style:** cohbal (the root written "coj", neither MS coh nor modern koj; now koj); ꜫaꜫanih ("verb of becoming" dropped, Brasseur quoted); torob (now cites tolob of ral quim, ral tolob); chahih ("chaj + -ij, verb of care" → the modern chajij, compare chah); ꜫexvach (now cites vꜫexvach); ꜩucuxic ("ru tzukuxik" → v ꜩucuxic, qui ꜩucuxic); lacaben (pinned "in the house by day" → general, Brasseur lagaben); cuchun (adds cuch + -un, as the unit); coquibeh and coquebeh (pinned "of the coyote, the fox" dropped); maih (adds the maihah letters and Brasseur); ꜩiꜩa (adds ꜩiza and the doubtful first letter); cachihilal ("achij 'man' + -ilal" → from achi, the a shared); yaon ("(?) gift, offering" → (inferred) ya + -on, as the unit); cocotah (adds c'okotah and xcocotah); vchaquic (now cites chaquic, Brasseur).
+50. **cul (broadening) · minor.** "set, placed; in the offering set before the gods". In U23 it is the deer (deerskins) set on the mountain, Brasseur 'colloqués'. Fixed.
+51. **ꜩucuh (broadening) · minor.** "verb, house ca ꜩucuh 'our feeder, our provider'" mixed the house noun with the new verb. Now "feed, provide for; a verb, in que ca ꜩucuh 'they feed them'", Brasseur 'alimentent'.
+52. **tala (broadening) · minor.** "in ꜭo tala": no such phrase. Now "opening a question (Tala ꜭo vi …)", Brasseur 'Où donc'.
+53. **catoh, hec (broadenings) · style.** catoh's new reading now gives cat + -oh and "(inferred)"; hec's named "U64". Both made general.
+54. **quila (new broadening) · minor.** 'they see him', k- + il + -a.
+55. **coc (new broadening) · minor.** 'enters', k- + ok.
+56. **noh (new broadening) · minor.** the unknown noh of rachac noh, after Brasseur's note.
+57. **xbe (new broadening) · minor.** '(they) went', the e not written.
+58. **xcanah (new broadening) · minor.** 'shall be left' after ma habi … ta.
+
+### Findings refused
+1. **U12 i "let the hair of the deer be left to us".** 'to us' is not in the K'iche'. Kept: it is Brasseur's 'laissez-nous la laine de ces cerfs', and `l` has the plain words.
+2. **covil "kow 'hard, strong' + -il".** The root is not in the unit or the published glossary. Kept: kow 'strong' is the modern dictionary word, a meaning and not a rendering, and kowil is certain as 'strength' (Brasseur 'la force').
+3. **yia "a plant burned as incense".** Brasseur says 'anis sauvage' and his note 'une herbe'. Kept: not wrong, and the entry names pericón.
+4. **U38 `l` "Who(?)", `i` "Who" with no mark.** Kept: the doubt in `i` sits on 'answer (?)', and the gloss now marks naquitah (?).
+5. **U58 `l` "it-was-freed" without (?), `i` "kept safe (?)".** Kept: `l` is the published sense of xcolo, and `i`'s mark covers the inference.
+6. **More broadenings for chique 'among us', al 'young', ꜭaholab 'youths', xiquin 'edge', naht 'late'.** Not needed; each published sense covers the use.
+7. **racan rakan (pass-1 refusal 1).** Not reopened; it stays for QUESTIONS.md.
+
+### For QUESTIONS.md
+Nothing new beyond pass 1's three items (the log's i0096 line numbers and the blot under ri; the log's claim of Brasseur's cuatrillo in uqueh; racan rakan against cacan kaqan and vacan waqan).
+
+### Counts (pass 2)
+- units: minor 2 (changes 2, 5), style 5 (changes 1, 3, 4, 6, 7); no `t`, mt or about changed
+- gloss: major 1 (change 8), minor 33 (changes 9–33, 50–52, 54–58), style 18 (the 16 entries of 34–49, and catoh and hec in 53); 52 changes in all: 42 of 68 novel entries rewritten, 5 broadenings corrected or tidied, 5 broadenings added (18 in all)
+- refused: 7

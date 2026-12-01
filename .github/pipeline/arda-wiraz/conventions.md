@@ -36,7 +36,7 @@ The usual transliteration, one group per word of `t`:
 - Persian spellings in small letters: ʾ b g d h w z k l m n s p c š t y, and r where the word is spelled with
   the r-form. The standard dictionary spelling is the default (gēhān gyhʾn, kard krt, Ērān ʾylʾn).
 - The final stroke is written `'` exactly where Haug's Roman ends in -ŏ or -ô (Aêtûnŏ → ʾytwn', dînô → dyn',
-  shatrô → štr'), and not otherwise.
+  shatrô → štr'), and not otherwise at a word's end; inside a word, where Haug has ŏ/ô before an ending or a hyphen, it stands there too (lwbʾn'ʾn ruwānān, §6.6; decided meanwhile 2026-12-01).
 - Aramaic word-signs in capitals with MacKenzie's letter values (A aleph, E he, H heth, O ayin, C sadhe).
   Haug's Roman gives the word-sign by its traditional Parsi reading; the common ones:
 

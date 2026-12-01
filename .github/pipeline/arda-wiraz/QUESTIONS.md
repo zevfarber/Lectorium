@@ -31,3 +31,12 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - The Avestan quotation (§4.11) is written in small letters as best read; not checked letter by letter. rapihwintar lpytwyntl is a best reading.
 - Spellings from the system, not checked letter by letter on n119–n121: ʾltʾy, KBD-pʾnʾk, plpyh/plpyhtl, cšmkyhʾtl, šnʾdynyt, gʾsʾnyk.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-01 · readings left open in chapters 5–6
+- The final stroke inside a word: Haug's rûbânôân (§6.6) is written lwbʾn'ʾn, with ' where his ô stands before the plural ending, as the settled dyn'-bwltʾlʾn and ʾtwr'-pʾt already do before a hyphen. conventions.md said "not otherwise". Decided meanwhile: ' also where Haug has ŏ/ô before an ending or a hyphen; conventions.md updated to say so.
+- drôjôân (§5.9) is read drōzanān(?) dlwcnʾn "liars", taking Haug's ô stroke as n; not treated like ruwānān because drōzan makes a word and the other reading does not.
+- gandagīh (§5.8) is written gwndkyh after Haug's gôndakîh; the w is left unread. The note says so.
+- frāx- (frāxīh, frāxīhā) for Haug's farâkhû-: the final w unread as in dušox.
+- Marked (?): frēh-dādār, wazag-karān (first element uncertain), drōzanān, petyāragān as a name of the demons (§5.13), ēčand and ham-ēstād (§6.2), ma dārēd (§6.8).
+- Spellings from the system, not checked letter by letter on n121–n125: lcštk razištag, wlhlʾn Wahrām, plwhl frawahr, nmʾyym nimāyēm, zʾhm zaxm, slwšw-clnʾm, wltšn wardišn (kept against gardišn).
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

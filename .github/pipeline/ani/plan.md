@@ -45,7 +45,7 @@
 | ani-078-b | Spell 78, part 2 of 3 | Budge pp. 159–162 | published |
 | ani-078-c | Spell 78, part 3 of 3 | Budge pp. 163–166 | published |
 | ani-079-087-088-082 | Spells 79, 87, 88 and 82 | Budge pp. 167–172 | published |
-| ani-085-083 | Spells 85 and 83 | Budge pp. 172–177 | todo |
+| ani-085-083 | Spells 85 and 83 | Budge pp. 172–177 | established |
 | ani-084-081a-080 | Spells 84, 81A and 80 | Budge pp. 178–184 | todo |
 | ani-175 | Spell 175 | Budge pp. 184–188 | todo |
 | ani-042-a | Spell 42, first half | Budge pp. 213–217 | todo |

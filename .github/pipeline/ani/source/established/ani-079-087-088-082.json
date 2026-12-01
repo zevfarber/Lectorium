@@ -1,0 +1,6483 @@
+{
+ "id": "ani-079-087-088-082",
+ "pages": [
+  166,
+  172
+ ],
+ "start": {
+  "page": 166,
+  "plate": "XXVI",
+  "line": 1,
+  "note": "“Re en unen em paut neteru” (“Chapter of being among the cycle of the gods”), p. 166 row 8, the title of Chapter LXXIX, below the rule that closes Budge's Appendix to Chapter LXXVIII"
+ },
+ "end": {
+  "page": 172,
+  "plate": "XXVII",
+  "line": 13,
+  "lastWord": "ḥeḥ",
+  "note": "… I have gained strength for millions of years. (p. 172 row 8, the end of Chapter LXXXII; Chapter LXXXV begins on row 9)"
+ },
+ "skipped": [
+  "p. 170 footnote 1 (on ma - kuà, LXXXVII l. 4): Budge's variant sept-kuà “I am equipped”, in hieroglyphs"
+ ],
+ "footnotes": [
+  "p. 170 n. 1: Variant [S29, Q3 over a flat low sign, tall narrow triangle M44 approx, Y1a, Z1, V31 over G43, A1], sept-kuà, \"I am equipped.\" The mark ¹ stands raised after the A1 of \"ma - kuà\" (\"I renew myself\"), p. 170 row 2."
+ ],
+ "gaps": [],
+ "sections": "Chapter LXXIX (being among the cycle of the gods), Plate XXVI: p. 166 rows 8–9 (ll. 1–3), p. 167 (ll. 3–8), p. 168 (ll. 8–14), p. 169 rows 1–5 (ll. 15–18). Then the heading PLATE XXVII. Chapter LXXXVII (transformation into the serpent Seta): p. 169 rows 6–7, p. 170 rows 1–2 (ll. 1–4). Chapter LXXXVIII (into a crocodile): p. 170 rows 3–7 (ll. 1–4). Chapter LXXXII (into Ptah): p. 170 rows 8–9, p. 171, p. 172 rows 1–8 (ll. 1–13). Papyrus-line numerals restart at 1. in each chapter. Numerals inside words (the word keeps the line in force at its first sign): LXXIX 2. ur, 7. χennu, 9. netet àbu-θen, 17. qa - kuà; LXXXVII 3. Se-en-ta, 4. mes - kuà; LXXXVIII 3. āuaui, 4. kesenu; LXXXII 2. àm, 3. pa - nà, 4. pefa, 9. àb - à, 11. sek - f, 12. àp - tuà, 13. ammu. Overlines (red ink): the titles of LXXXVII and LXXXVIII (àrit … àn) and the first three words of LXXXII's title (àrit χeperu em); LXXIX's title has none. Restorations in the sign line: Qemui's O49, neχtu's N35, àp - tuà's A1, nehep's Q3, ka - sen's N35 Z2.",
+ "readers": "Eight independent readers on the routine's model, two per stretch (p. 166 r8–167 / 168 / 169–170 / 171–172 r8): same word count in every stretch (79 / 72 / 123 / 128), division and lines (one line slip, B2's àm - à, set to 9); signs or Budge's letters differed in 6 + 7 + 9 + 17 places. Stretches 1–2 decided by the run lead from crops at zoom 3–8 (decisions.json: 6 A-side, 7 B-side, 1 own coding); stretches 3–4 by a third reader on the routine's model from crops at zoom 6–12 (decisions3.json, decisions4.json), with layout, glosses and approx lists.",
+ "words": [
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "D21",
+    "Z1"
+   ],
+   "budge": "Re",
+   "gloss": "Chapter",
+   "q": "0:1",
+   "unsure": "title row: no overline printed over any sign of this row"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "of"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "E34",
+    "N35",
+    "N35"
+   ],
+   "budge": "unen",
+   "gloss": "being",
+   "q": "0:1:2"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "among"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "X6",
+    "X1"
+   ],
+   "budge": "paut",
+   "gloss": "the cycle",
+   "q": "0:1",
+   "approx": [
+    "X6"
+   ],
+   "unsure": "paut's top sign is a circle bisected by a horizontal line (cake/loaf), coded X6 approx"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "of the gods,",
+   "q": "0-1:2"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "L1",
+    "D21"
+   ],
+   "budge": "χeper",
+   "gloss": "and of being transformed",
+   "q": "0-1"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "into",
+   "unsure": "bird with flat-topped head, read as owl G17",
+   "approx": [
+    "G17"
+   ]
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 1,
+   "signs": [
+    "G36",
+    "D21",
+    "A21"
+   ],
+   "budge": "ur",
+   "gloss": "the prince",
+   "q": "0:1-2",
+   "approx": [
+    "A21",
+    "G36"
+   ],
+   "unsure": "swallow over mouth; numeral 2. printed between D21 and the standing man with staff (A21 approx), so word kept in line 1"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "of"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "U28",
+    "W24",
+    "X1",
+    "U28",
+    "N1",
+    "A40",
+    "Z1"
+   ],
+   "budge": "t'at'at",
+   "gloss": "the divine chiefs.",
+   "approx": [
+    "N1",
+    "U28",
+    "W24"
+   ],
+   "unsure": "printed as two tall tapering uprights with feet side by side, then small eared ring W24 over X1, then the barred upright (N1 approx), seated god A40, dashed stroke; coded in house order U28 W24 X1 U28 N1 A40 Z1"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "budge": "àn",
+   "gloss": "",
+   "q": "0:1",
+   "unsure": "no English printed under àn (Budge glosses àn t'et - f together 'He saith:')"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "I10",
+    "D46",
+    "I9"
+   ],
+   "budge": "t'eṭ - f",
+   "gloss": "He saith:",
+   "q": "0:1-2",
+   "unsure": "cobra over hand ligature I10 D46; Budge prints t'eṭ with dotted ṭ"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "M17",
+    "Aa27",
+    "I10",
+    "D46",
+    "D2",
+    "Z1",
+    "V31"
+   ],
+   "budge": "ànet'-ḥrà - k",
+   "gloss": "Homage to thee,",
+   "approx": [
+    "Aa27",
+    "D46"
+   ],
+   "unsure": "cobra over a flat bar with a small knob (coded D46 approx as in t'eṭ; could be Y1). Budge prints ànet'-ḥrà as one hyphenated group"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 2,
+   "signs": [
+    "X1",
+    "U15",
+    "Aa15",
+    "A40"
+   ],
+   "budge": "Temu",
+   "gloss": "Tmu,",
+   "q": "0:1:2-3",
+   "approx": [
+    "Aa15"
+   ],
+   "unsure": "X1 over sledge U15 over a low bevelled flat sign (Aa15 approx), then seated god A40"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "lord"
+  },
+  {
+   "page": 166,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "Q3",
+    "X1",
+    "N1"
+   ],
+   "budge": "pet",
+   "gloss": "of heaven,",
+   "q": "0*1:2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "N29",
+    "T14",
+    "Aa15",
+    "G1",
+    "G17",
+    "M15",
+    "Y1a"
+   ],
+   "budge": "qemam",
+   "gloss": "creator",
+   "approx": [
+    "T14",
+    "Aa15",
+    "M15"
+   ],
+   "unsure": "triangle N29 with a small zigzag throw-stick T14 above a long curved underline (Aa15 approx, could be part of the stick); then vulture, owl; then a papyrus-clump-like sign with a long-necked bird among the stems (M15 approx); tall upright with small tie at its left Y1a"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "E34",
+    "N35",
+    "N35",
+    "X1",
+    "Y1",
+    "Z2"
+   ],
+   "budge": "unenet",
+   "gloss": "of things which exist",
+   "q": "0:1:2-3:4:5",
+   "unsure": "X1 over a flat bar with a small knot in its middle (Y1; Aa13 possible), three strokes under"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "O1",
+    "D21",
+    "D54"
+   ],
+   "budge": "per",
+   "gloss": "coming forth",
+   "q": "0:1:2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "from",
+   "approx": [
+    "G17"
+   ],
+   "unsure": "owl printed with an open, flat-topped head (two short uprights for ears, no face drawn); coded G17"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "N16"
+   ],
+   "budge": "ta",
+   "gloss": "the earth,",
+   "approx": [
+    "N16"
+   ],
+   "unsure": "curled flat sign with grains beneath and a hook at right"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "O34",
+    "L1",
+    "D21"
+   ],
+   "budge": "seχeper",
+   "gloss": "making to come into being",
+   "q": "0:1-2",
+   "unsure": "O34 printed lying horizontally above the scarab"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "F29",
+    "X1",
+    "M17",
+    "M17",
+    "X1",
+    "N16",
+    "Z2"
+   ],
+   "budge": "satit",
+   "gloss": "that which is sown,",
+   "approx": [
+    "F29",
+    "N16"
+   ],
+   "unsure": "first sign: tapering stem with blob at top pierced by a horizontal arrow (F29 approx); last sign: flat bar arched at left and curled at right over three strokes (N16 approx, could be a different land/grain sign)"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "lord"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "N35",
+    "X1",
+    "Z4",
+    "Y1",
+    "Z1"
+   ],
+   "budge": "enti",
+   "gloss": "of things which shall be,",
+   "q": "0:1*2:3-4",
+   "unsure": "three stroke-pieces stacked vertically at right, coded Z1 x3"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "F31",
+    "S29"
+   ],
+   "budge": "mes",
+   "gloss": "begetter"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "of the gods,"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "R8",
+    "A40"
+   ],
+   "budge": "neter",
+   "gloss": "god"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 3,
+   "signs": [
+    "O29",
+    "U15"
+   ],
+   "budge": "āā",
+   "gloss": "great,",
+   "q": "0:1",
+   "approx": [
+    "O29"
+   ],
+   "unsure": "lozenge-tipped rod lying over the low flat sign with right tab"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "L1",
+    "D21"
+   ],
+   "budge": "χeper",
+   "gloss": "creator",
+   "unsure": "numeral 4. stands before χeper"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "I10",
+    "O34",
+    "I9"
+   ],
+   "budge": "t'esef",
+   "gloss": "of himself,",
+   "q": "0:1:2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "lord of"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1"
+   ],
+   "budge": "ānχ",
+   "gloss": "life,",
+   "q": "0-1:2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "O34",
+    "M14",
+    "Y1a"
+   ],
+   "budge": "seuat'",
+   "gloss": "making to flourish",
+   "approx": [
+    "M14"
+   ],
+   "unsure": "papyrus stem with a cobra coiled round it"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "D21",
+    "Aa1",
+    "M17",
+    "M17",
+    "G23",
+    "A1",
+    "Z1"
+   ],
+   "budge": "reχi",
+   "gloss": "mankind.",
+   "approx": [
+    "G23"
+   ],
+   "unsure": "lapwing with crossed/twisted wings G23 approx; kneeling man with hand raised A1"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "M17",
+    "Aa27",
+    "I10",
+    "D46",
+    "D2",
+    "Z1",
+    "X1",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ànet' - ḥrà - ten",
+   "gloss": "Homage to you,",
+   "approx": [
+    "Aa27",
+    "D46"
+   ],
+   "unsure": "ten printed X1 over N35 over three strokes"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "V30",
+    "G43"
+   ],
+   "budge": "nebu",
+   "gloss": "ye lords",
+   "q": "0:1"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "Aa1",
+    "X1",
+    "Y1",
+    "Z2"
+   ],
+   "budge": "χet",
+   "gloss": "of things,",
+   "q": "0*1:2:3"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "D60",
+    "N35A"
+   ],
+   "budge": "āb",
+   "gloss": "pure [beings]",
+   "approx": [
+    "D60"
+   ],
+   "unsure": "leg with a jar spouting an arc of water (D60 approx) and three water lines"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 4,
+   "signs": [
+    "M16",
+    "G1",
+    "Q3",
+    "G43",
+    "S28",
+    "Z1"
+   ],
+   "budge": "ḥap",
+   "gloss": "who hide [your]",
+   "approx": [
+    "M16",
+    "S28"
+   ],
+   "unsure": "first sign a plant/clump with side leaves (M16 approx); det a fringed bar on two hanging strips of unequal length (S28 approx, fringed cloth)"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1",
+    "Z1"
+   ],
+   "budge": "àuset",
+   "gloss": "dwellings!",
+   "q": "0-1:2-3",
+   "unsure": "numeral 5. stands before àuset"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "M17",
+    "Aa27",
+    "I10",
+    "D46",
+    "D2",
+    "Z1",
+    "X1",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ànet' - ḥrà - ten",
+   "gloss": "Homage to you,",
+   "approx": [
+    "Aa27",
+    "D46"
+   ]
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "V30",
+    "G43",
+    "Z1"
+   ],
+   "budge": "nebu",
+   "gloss": "ye lords"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "D21",
+    "N35"
+   ],
+   "budge": "er",
+   "gloss": "of",
+   "q": "0:1",
+   "unsure": "N35 printed under D21 though Budge reads only er"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "G21",
+    "V28",
+    "N5",
+    "V28"
+   ],
+   "budge": "neḥeḥ",
+   "gloss": "eternity,",
+   "approx": [
+    "G21"
+   ],
+   "unsure": "crested bird (guinea-fowl G21 approx); sun disc with dot printed between the two wicks"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "M17",
+    "Y5",
+    "N35",
+    "W24",
+    "G43",
+    "A26",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "àmennu",
+   "gloss": "who hide [your]",
+   "approx": [
+    "A26"
+   ],
+   "unsure": "standing man with one hand raised to his head (A26 approx; not A5 man behind wall)"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "M17",
+    "D4",
+    "D21",
+    "G43",
+    "Z1"
+   ],
+   "budge": "àru",
+   "gloss": "forms,",
+   "q": "0-1:2-3-4"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "G1",
+    "X1",
+    "G1",
+    "Z1"
+   ],
+   "budge": "ata",
+   "gloss": "not",
+   "unsure": "the vultures have a feathered tuft on the head like the neḥeḥ bird; coded G1"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a"
+   ],
+   "budge": "reχ",
+   "gloss": "is known",
+   "q": "0:1-2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "D58",
+    "G43"
+   ],
+   "budge": "bu",
+   "gloss": "the place"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "N35",
+    "X1",
+    "X1",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "budge": "entet - sen",
+   "gloss": "in which are they",
+   "q": "0:1*2-3:4:5"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 5,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "àm",
+   "gloss": "there!",
+   "approx": [
+    "G17"
+   ],
+   "unsure": "owl printed with an open, flat-topped head (two short uprights for ears, no face drawn); coded G17"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "M17",
+    "Aa27",
+    "I10",
+    "D46"
+   ],
+   "budge": "ànet'",
+   "gloss": "Homage",
+   "approx": [
+    "Aa27",
+    "D46"
+   ],
+   "unsure": "numeral 6. stands before ànet'; Budge prints ànet' and ḥrà-θen as two groups here; English 'Homage to you,' spans both"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "D2",
+    "Z1",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ḥrà-θen",
+   "gloss": "to you,",
+   "q": "0:1-2:3:4"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "ye gods"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "M17",
+    "Z11",
+    "Z1"
+   ],
+   "budge": "àmu",
+   "gloss": "dwellers in"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "V7",
+    "N35",
+    "M17",
+    "M17",
+    "X1",
+    "O1"
+   ],
+   "budge": "śenit",
+   "gloss": "the abode",
+   "approx": [
+    "V7"
+   ],
+   "unsure": "shen-like loop over water line coded V7 approx"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "N29",
+    "D58",
+    "V28",
+    "G43",
+    "W15",
+    "N35A",
+    "G38",
+    "Z1",
+    "N25"
+   ],
+   "budge": "qebḥu",
+   "gloss": "of inundated lands, [and ye]",
+   "approx": [
+    "G38",
+    "N25",
+    "W15"
+   ],
+   "unsure": "tall narrow libation vase W15 approx; long-necked waterbird G38 approx; final land sign (three humps on base) N25 as in Àmentet"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "gods"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "M17",
+    "Z11",
+    "Z1"
+   ],
+   "budge": "àmu",
+   "gloss": "dwellers in"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "R14",
+    "X1",
+    "X1",
+    "N25"
+   ],
+   "budge": "Àmentet",
+   "gloss": "the underworld",
+   "q": "0-1*2:3",
+   "approx": [
+    "N25",
+    "R14"
+   ]
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "X6",
+    "X1"
+   ],
+   "budge": "paut",
+   "gloss": "and the cycle",
+   "q": "0:1",
+   "approx": [
+    "X6"
+   ],
+   "unsure": "circle crossed by one horizontal line (X6 approx)"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "of the gods"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "M17",
+    "Z11",
+    "Z1"
+   ],
+   "budge": "àmu",
+   "gloss": "dwellers"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 6,
+   "signs": [
+    "F32",
+    "N35",
+    "W24",
+    "O1"
+   ],
+   "budge": "χennu",
+   "gloss": "in",
+   "q": "0:1-2:3",
+   "unsure": "numeral 7. printed between F32:N35 and W24:O1, so word kept in line 6"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "Q3",
+    "X1",
+    "N1"
+   ],
+   "budge": "pet",
+   "gloss": "heaven!",
+   "q": "0*1:2"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "G17",
+    "D36",
+    "V13",
+    "N35",
+    "G43",
+    "Z1"
+   ],
+   "budge": "mā - θen - uà",
+   "gloss": "Grant ye to me [that]",
+   "unsure": "owl with arm tab = G17 D36 ligature"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "M17",
+    "M17",
+    "D54",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "i - kuà",
+   "gloss": "I may come, [for]",
+   "approx": [
+    "D54"
+   ],
+   "unsure": "walking legs printed as a tiny caret"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a",
+    "V31",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "reχ - k - θen",
+   "gloss": "I know you."
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "D60",
+    "N35A",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "āb - kuà",
+   "gloss": "I am pure,",
+   "approx": [
+    "D60"
+   ]
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "R8",
+    "X1",
+    "D21",
+    "Y1",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "neter - kuà",
+   "gloss": "I am divine,"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "F12",
+    "S29",
+    "D21",
+    "U15",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "user - kuà",
+   "gloss": "I am mighty,",
+   "unsure": "low flat sign with upturned end and right tab U15 under D21, no reading in Budge"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 7,
+   "signs": [
+    "G29",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "ba - kuà",
+   "gloss": "I have a soul,"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "S42",
+    "G17",
+    "U15",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "seχem - kuà",
+   "gloss": "I have become powerful,",
+   "approx": [
+    "S42"
+   ],
+   "unsure": "numeral 8. before seχem; sceptre printed as stem with downward triangle"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "G25",
+    "Aa1",
+    "Y1",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "χu - kuà",
+   "gloss": "I am glorious,"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "W25",
+    "N35",
+    "N35",
+    "A1"
+   ],
+   "budge": "àn - nà",
+   "gloss": "I have brought",
+   "approx": [
+    "W25"
+   ],
+   "unsure": "tall narrow sign with ring top coded W25 approx"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "to"
+  },
+  {
+   "page": 167,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "D58",
+    "D46",
+    "Aa2",
+    "N33",
+    "Z2"
+   ],
+   "budge": "bet",
+   "gloss": "perfume [and]",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "Aa2"
+   ],
+   "unsure": "third sign a tall tapering ear-like sign (vertical with ticks and a curl on its left) coded M34 (emmer ear) approx; D46 is the flat hand"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "R8",
+    "U28",
+    "N35",
+    "D21",
+    "O34",
+    "Z1",
+    "N33",
+    "Z2"
+   ],
+   "budge": "netersenθer",
+   "gloss": "incense [and]",
+   "q": "0-1-2:3:4-5-6:7",
+   "approx": [
+    "U28"
+   ],
+   "unsure": "second sign a tall tapering upright with a crossed (×) foot over a small bell/cup base, coded U28 approx per Spell 133 ruling"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "V28",
+    "S29",
+    "Y5",
+    "N35",
+    "N33",
+    "Z1"
+   ],
+   "budge": "ḥesmen",
+   "gloss": "natron.",
+   "q": "0-1-2:3:4-5",
+   "approx": [
+    "Y5"
+   ],
+   "unsure": "the rectangle with a row of teeth on top read as the game-board mn Y5 (approx); Z1 is a tall dashed stroke"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "D46",
+    "D21",
+    "U15",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ṭer - θen",
+   "gloss": "Destroy ye",
+   "q": "0:1:2-3:4:5",
+   "unsure": "top sign a long rounded bar with a tab/point at right (M36 approx); bottom a low flat sign upturned at both ends coded U15 approx"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 8,
+   "signs": [
+    "N35",
+    "X1",
+    "X1",
+    "F34",
+    "Z1",
+    "Z1",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "netet àbu-θen",
+   "gloss": "that which is [in] your hearts",
+   "q": "0:1*2-3:4-5-6:7:8",
+   "unsure": "one transliteration group 'netet àbu-θen' under one sign group; numeral 9. stands inside it before the θen signs (V13 N35 Z2), so word kept in line 8. Tall stroke before the numeral coded Z1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "M17",
+    "G17",
+    "A1"
+   ],
+   "budge": "àm - à",
+   "gloss": "against me."
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "M18",
+    "M17",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "budge": "ī - nà",
+   "gloss": "I have come,",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "D54"
+   ],
+   "unsure": "D54 is a small caret-like legs sign"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "D46",
+    "D21",
+    "U15",
+    "N35",
+    "A1"
+   ],
+   "budge": "ṭer - nà",
+   "gloss": "I have destroyed",
+   "q": "0:1:2-3:4",
+   "unsure": "same ṭer sign forms as in ṭer - θen"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "N26",
+    "X1",
+    "G43",
+    "G37",
+    "Z2"
+   ],
+   "budge": "ṭut",
+   "gloss": "evil",
+   "q": "0:1*2-3:4",
+   "unsure": "lower small bird read G43; upper long-tailed bird G37",
+   "approx": [
+    "N26"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "budge": "nebt",
+   "gloss": "all",
+   "q": "0:1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "M17",
+    "Z11",
+    "Z1"
+   ],
+   "budge": "àmu",
+   "gloss": "which dwelleth in"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "F34",
+    "Z1",
+    "X1",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "àbṭ - θen",
+   "gloss": "your hearts,",
+   "q": "0:1*2-3:4:5",
+   "unsure": "no dot visible under t in Budge's transliteration"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "O34",
+    "I9",
+    "Aa1",
+    "V12",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "budge": "sefeχ - nà",
+   "gloss": "I have put away",
+   "q": "0:1:2-3:4-5:6",
+   "approx": [
+    "V12"
+   ],
+   "unsure": "determinative a horizontal figure-of-eight loop with a tail coded V12 approx"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 9,
+   "signs": [
+    "M17",
+    "S29",
+    "I9",
+    "X1",
+    "G37",
+    "Z1"
+   ],
+   "budge": "àsfet",
+   "gloss": "[my] sins",
+   "q": "0-1-2:3:4-5",
+   "unsure": "the × at the viper's head treated as its horns (I9); final dashed stroke Z1",
+   "approx": [
+    "G37"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "M17",
+    "D21"
+   ],
+   "budge": "àr",
+   "gloss": "against",
+   "q": "0:1",
+   "unsure": "numeral 10. stands before this word"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you.",
+   "q": "0:1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "M17",
+    "G43"
+   ],
+   "budge": "àu",
+   "gloss": "",
+   "unsure": "Budge's English 'I have brought' is printed under àu and àn-nà together; gloss given on àn-nà"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "W25",
+    "N35",
+    "N35",
+    "A1"
+   ],
+   "budge": "àn-nà",
+   "gloss": "I have brought",
+   "q": "0-1:2:3",
+   "approx": [
+    "W25"
+   ],
+   "unsure": "first sign a small ring on two long splayed legs (house W25 approx); two water lines N35 stacked over A1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "to"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you",
+   "q": "0:1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "F35",
+    "I9",
+    "D21",
+    "G43",
+    "Z1"
+   ],
+   "budge": "neferu",
+   "gloss": "that which is good,",
+   "q": "0-1:2-3-4"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "O34",
+    "U15",
+    "D21",
+    "U38",
+    "N35",
+    "A1"
+   ],
+   "budge": "seār - nà",
+   "gloss": "I have made to come",
+   "q": "0:1:2-3-4:5",
+   "approx": [
+    "U38"
+   ],
+   "unsure": "determinative a horizontal beam on a central post ending in a small lozenge, with two capped uprights at the ends (balance-like), coded U38 approx; Budge's ā on the low flat U15"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "to"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you",
+   "q": "0:1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "U1",
+    "U15",
+    "X1",
+    "Aa11",
+    "Y1",
+    "Z2"
+   ],
+   "budge": "maāt",
+   "gloss": "what is right and true.",
+   "q": "0:1:2-3:4:5",
+   "unsure": "sickle U1 lying over the low flat U15 over X1; plinth Aa11; flat bar with a small tie Y1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "M17",
+    "G43",
+    "A1"
+   ],
+   "budge": "àu-à",
+   "gloss": "I,"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 10,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a",
+    "V31",
+    "X1",
+    "G43"
+   ],
+   "budge": "reχ - ketu",
+   "gloss": "I know",
+   "q": "0:1-2-3:4*5"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you,",
+   "q": "0:1:2",
+   "unsure": "numeral 11. stands before this word"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "reχ - kuà",
+   "gloss": "I know",
+   "q": "0:1-2-3:4-5"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "D21",
+    "N35",
+    "A2",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ren - θen",
+   "gloss": "your names,",
+   "q": "0:1-2-3:4:5",
+   "unsure": "figure with hand to face coded A2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "reχ - kuà",
+   "gloss": "I know",
+   "q": "0:1-2-3:4-5"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "M17",
+    "D4",
+    "D4",
+    "D21",
+    "G43",
+    "Y1a",
+    "Z1",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "àru - θen",
+   "gloss": "forms your",
+   "q": "0-1:2:3-4-5-6-7:8:9",
+   "unsure": "two eyes stacked over D21"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "G1",
+    "X1",
+    "G1",
+    "Z1"
+   ],
+   "budge": "ata",
+   "gloss": "[which] are not",
+   "q": "0-1-2-3",
+   "unsure": "Budge prints 'ata' with no accents; X1 small, set high between the vultures"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a"
+   ],
+   "budge": "reχ",
+   "gloss": "known,",
+   "q": "0:1-2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 11,
+   "signs": [
+    "O34",
+    "L1",
+    "D21",
+    "G43",
+    "Z2"
+   ],
+   "budge": "seχeperu",
+   "gloss": "coming into being",
+   "q": "0:1-2:3-4"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "àm",
+   "gloss": "among",
+   "unsure": "numeral 12. stands before this word"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you.",
+   "q": "0:1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "M18",
+    "M17",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "budge": "ī - nà",
+   "gloss": "I have come",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "D54"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a"
+   ],
+   "budge": "χer",
+   "gloss": "to",
+   "q": "0:1-2",
+   "unsure": "printed exactly like reχ: mouth over placenta, then upright roll Y1a; Budge reads χer"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "θen",
+   "gloss": "you.",
+   "q": "0:1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "N28",
+    "U15",
+    "Y1a",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "χāā - kuà",
+   "gloss": "I have risen",
+   "q": "0:1-2-3:4-5",
+   "approx": [
+    "N28"
+   ],
+   "unsure": "top sign a small domed hill with rays (N28 approx) over the low flat U15"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "like"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "R8",
+    "A40"
+   ],
+   "budge": "neteru",
+   "gloss": "god",
+   "unsure": "Budge transliterates 'neteru' but prints R8 + one seated god, English 'god'"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "Q3",
+    "G43",
+    "M17",
+    "M17"
+   ],
+   "budge": "pui",
+   "gloss": "that",
+   "unsure": "bird standing, coded G40 approx"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "M17",
+    "Z11"
+   ],
+   "budge": "àm",
+   "gloss": "there"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "among"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "D21",
+    "V13",
+    "A1",
+    "B1",
+    "Z1"
+   ],
+   "budge": "reθ",
+   "gloss": "men,",
+   "q": "0:1-2-3-4",
+   "unsure": "plural shown by a single dashed stroke Z1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1"
+   ],
+   "budge": "ānχ",
+   "gloss": "living",
+   "q": "0-1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 12,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "among"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "the gods.",
+   "q": "0-1:2",
+   "unsure": "numeral 13. stands before this word; one stroke over three"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "F12",
+    "S29",
+    "D21",
+    "U15",
+    "A1"
+   ],
+   "budge": "user - à",
+   "gloss": "I am strong",
+   "q": "0-1-2:3-4",
+   "approx": [
+    "F12"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "Aa1",
+    "D21",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "χerθen",
+   "gloss": "before you",
+   "q": "0:1-2:3:4"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "as"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "R8",
+    "A40"
+   ],
+   "budge": "neter",
+   "gloss": "god"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "Q3",
+    "G43",
+    "M17",
+    "M17"
+   ],
+   "budge": "pui",
+   "gloss": "that [who]"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "N29",
+    "G1",
+    "A28",
+    "Y1a"
+   ],
+   "budge": "qa",
+   "gloss": "is exalted",
+   "approx": [
+    "A28"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "budge": "ḥer",
+   "gloss": "upon",
+   "q": "0:1"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "M17",
+    "G1",
+    "X1",
+    "R12",
+    "I9"
+   ],
+   "budge": "àat - f",
+   "gloss": "his standard.",
+   "q": "0-1-2:3-4",
+   "approx": [
+    "R12"
+   ],
+   "unsure": "standard: horizontal bar on an upright with a forked support, coded R12 approx"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "D54",
+    "G43"
+   ],
+   "budge": "iu",
+   "gloss": "[When] he cometh",
+   "unsure": "English '[When] he cometh' spans iu, en, nef; given on iu",
+   "approx": [
+    "D54"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "",
+   "unsure": "no separate English; covered by '[When] he cometh' under iu"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "N35",
+    "I9"
+   ],
+   "budge": "nef",
+   "gloss": "",
+   "q": "0:1",
+   "unsure": "no separate English; covered by '[When] he cometh' under iu"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "budge": "neteru",
+   "gloss": "the gods are",
+   "q": "0-1:2"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 13,
+   "signs": [
+    "V28",
+    "U15",
+    "U15",
+    "X1",
+    "G43",
+    "A28",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "ḥāātu",
+   "gloss": "rejoicing,",
+   "q": "0-1:2:3-4-5-6-7",
+   "approx": [
+    "A28"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "V13",
+    "V28",
+    "V28",
+    "U15",
+    "A1",
+    "N35",
+    "I9"
+   ],
+   "budge": "θeḥeḥ - nef",
+   "gloss": "rejoice in him",
+   "q": "0:1*2-3:4-5:6",
+   "approx": [
+    "U15"
+   ],
+   "unsure": "the flat sign over A1 has an upcurled left end but no clear right tab: U15 approx"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "R8",
+    "X1",
+    "D21",
+    "Z4",
+    "I12",
+    "Z1"
+   ],
+   "budge": "neteri",
+   "gloss": "goddesses [and]",
+   "q": "0-1:2:3-4-5",
+   "unsure": "small X1 over a lens D21 with two oblique strokes below; cobra det I12"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "N41",
+    "X1",
+    "B1",
+    "Z1"
+   ],
+   "budge": "ḥemt",
+   "gloss": "women [when]",
+   "q": "0:1-2-3",
+   "approx": [
+    "N41"
+   ],
+   "unsure": "bowl with three-pointed rim"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "D4",
+    "U1",
+    "G1",
+    "G1",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "budge": "maa - sen",
+   "gloss": "they see",
+   "q": "0:1-2-3-4:5:6",
+   "unsure": "sickle printed above/over the eye as one ligature; coded D4 U1 (house order)"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "su",
+   "gloss": "him."
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "M18",
+    "M17",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "budge": "ī - nà",
+   "gloss": "I have come",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "D54"
+   ]
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "Aa1",
+    "D21",
+    "V13",
+    "N35",
+    "Z2"
+   ],
+   "budge": "χer - θen",
+   "gloss": "to you,",
+   "q": "0:1-2:3:4"
+  },
+  {
+   "page": 168,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 14,
+   "signs": [
+    "N28",
+    "U15",
+    "Y1a",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "budge": "χāā - kuà",
+   "gloss": "I have risen",
+   "q": "0:1-2-3:4-5",
+   "approx": [
+    "N28"
+   ]
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "on"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "Q1",
+    "X1",
+    "Z4"
+   ],
+   "q": "0-1:2",
+   "budge": "àuseti",
+   "gloss": "the throne of"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "D21",
+    "U15",
+    "C1"
+   ],
+   "q": "0:1-2",
+   "budge": "Rā",
+   "gloss": "Rā,",
+   "unsure": "low flat sign with upright tab at right under the mouth coded U15 (Budge reads ā); seated god with sun-disc on head C1"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "N41",
+    "O34",
+    "A7",
+    "A1"
+   ],
+   "q": "0:1-2-3",
+   "budge": "ḥems - à",
+   "gloss": "I sit",
+   "approx": [
+    "A7",
+    "N41"
+   ],
+   "unsure": "ḥems: a bowl with three points on its rim (N41 approx per ruling) over the bolt O34; then a seated figure with both arms hanging down at its sides (A7 approx; could be a plain seated man A1), then kneeling man A1"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "D2"
+   ],
+   "budge": "ḥer",
+   "gloss": "upon",
+   "unsure": "face D2 alone, no stroke printed"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1",
+    "A1"
+   ],
+   "q": "0-1:2-3",
+   "budge": "àuset-à",
+   "gloss": "my seat",
+   "unsure": "small rectangle open below the X1 coded O1"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "M17",
+    "Z11",
+    "G17"
+   ],
+   "budge": "àm",
+   "gloss": "in",
+   "unsure": "first sign a narrow tall leaf M17; then upright crossed by a bar Z11"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "N27",
+    "X1",
+    "O1"
+   ],
+   "q": "0:1*2",
+   "budge": "χut",
+   "gloss": "the horizon,"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "O42",
+    "Q3",
+    "U15",
+    "A1"
+   ],
+   "q": "0:1-2-3",
+   "budge": "seśep - à",
+   "gloss": "I receive",
+   "approx": [
+    "O42"
+   ],
+   "unsure": "after O42 over Q3 a low flat sign with upcurled left end and upright tab at right, coded U15"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "R4",
+    "X1",
+    "Q3",
+    "X1",
+    "X4",
+    "Z2"
+   ],
+   "q": "0:1*2-3:4:5",
+   "budge": "ḥetepet",
+   "gloss": "offerings",
+   "approx": [
+    "X4"
+   ],
+   "unsure": "R4 (loaf on mat) over X1 + Q3; then X1 over a horizontal cylinder-shaped loaf (X4 approx) over three strokes."
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "ḥer",
+   "gloss": "upon"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 15,
+   "signs": [
+    "R1",
+    "X1",
+    "Z1",
+    "A1"
+   ],
+   "q": "0-1-2-3",
+   "budge": "χaut-à",
+   "gloss": "my altar,",
+   "approx": [
+    "R1"
+   ],
+   "unsure": "altar sign: shallow bowl with four upright strokes on top on a tall flared foot (no exact code; R1 approx); small X1 at its lower left, then Z1 and A1"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "O34",
+    "G36",
+    "D21",
+    "M17",
+    "N35A",
+    "A2",
+    "A1"
+   ],
+   "q": "0:1:2-3-4-5-6",
+   "budge": "surà - à",
+   "gloss": "I drink",
+   "approx": [
+    "G36"
+   ],
+   "unsure": "bird with forked tail under the bolt O34 coded G36 (swallow) approx; numeral 16. stands before the word"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "O34",
+    "S24",
+    "O34",
+    "Z4",
+    "W22",
+    "Z1"
+   ],
+   "q": "0:1:2-3-4:5",
+   "budge": "seθes",
+   "gloss": "wine (?)",
+   "approx": [
+    "S24",
+    "W22"
+   ],
+   "unsure": "Budge's English prints \"wine(?)\". Middle sign between two O34 is a long horizontal knotted cord (S24 approx, not V13). The small round jar with rays/spikes over a stroke is assigned to seθes as its determinative (W22 approx; same shape as the jar in ḥeqt on p. 170) — it stands between seθes and ṭep; word assignment uncertain."
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "D1",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "ṭep",
+   "gloss": "each"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "G17",
+    "U15",
+    "N37",
+    "D21",
+    "E23",
+    "G43",
+    "N2"
+   ],
+   "q": "0-1-2:3:4-5-6",
+   "budge": "māśeru",
+   "gloss": "evening",
+   "approx": [
+    "N37",
+    "E23",
+    "G43",
+    "N2"
+   ],
+   "unsure": "Budge prints māśeru (acute over s). Owl G17 with U15 at its foot; N37 over D21 over a recumbent lion E23 approx; G43; sky bar with hanging star N2 approx."
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "as"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "O34",
+    "U15",
+    "V28",
+    "S34"
+   ],
+   "q": "0:1-2-3",
+   "budge": "sāḥ",
+   "gloss": "mummy",
+   "approx": [
+    "S34"
+   ],
+   "unsure": "last sign a loop over a short crossbar on a small stem, ankh-like (S34 approx); no mummy figure printed"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "Q3",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "pen",
+   "gloss": "this"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "of",
+   "unsure": "Budge's English 'of the lord' spans en and neb; gloss split: en 'of'."
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "the lord"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "X1",
+    "U15",
+    "G17",
+    "G43",
+    "A1",
+    "B1",
+    "Z1"
+   ],
+   "q": "0:1-2-3-4-5-6",
+   "budge": "tememu",
+   "gloss": "of mortals.",
+   "unsure": "X1 over the sledge-like low sign U15; last figure a seated long-haired figure B1 (woman), then a dashed stroke Z1",
+   "approx": [
+    "U15"
+   ]
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 16,
+   "signs": [
+    "N29",
+    "G1",
+    "A28",
+    "Y1a",
+    "V31",
+    "G43",
+    "Z1"
+   ],
+   "q": "0-1-2-3-4:5-6",
+   "budge": "qa - kuà",
+   "gloss": "I am exalted",
+   "unsure": "small triangle N29; numeral 17. stands between Y1a and the V31 of kuà, so the word keeps line 16; kuà is V31 over G43 with a stroke Z1 (no A1)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "like"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "R8",
+    "A40"
+   ],
+   "budge": "neter",
+   "gloss": "god"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "Q3",
+    "G43",
+    "M17",
+    "M17"
+   ],
+   "budge": "pui",
+   "gloss": "that"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "A51",
+    "O34",
+    "Z4",
+    "Aa13"
+   ],
+   "q": "0-1:2:3",
+   "budge": "śepsi",
+   "gloss": "sacred,",
+   "approx": [
+    "A51",
+    "Aa13"
+   ],
+   "unsure": "noble seated on a chair holding a flail-like object A51 approx; O34 over Z4 over a long flat bar with a small tuft on top (Aa13 approx)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "the lord"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "O6",
+    "X1",
+    "O1"
+   ],
+   "q": "0-1:2",
+   "budge": "ḥet",
+   "gloss": "of the House"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "O29",
+    "U15",
+    "X1",
+    "Y1a"
+   ],
+   "q": "0:1:2-3",
+   "budge": "āāt",
+   "gloss": "great.",
+   "approx": [
+    "O29"
+   ]
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "V28",
+    "U15",
+    "U15",
+    "Z4",
+    "G43",
+    "A28",
+    "Y1a"
+   ],
+   "q": "0-1:2:3-4-5-6",
+   "budge": "ḥāāiu",
+   "gloss": "Rejoice",
+   "unsure": "two low flat signs with upright tab at right stacked (U15 U15, Budge reads āā) over Z4"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "R8",
+    "Z1",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "budge": "neteru",
+   "gloss": "the gods",
+   "unsure": "one stroke above three strokes beside R8"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "D4",
+    "U1",
+    "G1",
+    "G1",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5:6",
+   "budge": "maa - sen",
+   "gloss": "[when] they see",
+   "unsure": "\"[when]\" is printed in the English line to the left of maa; included in this gloss. Eye D4 with sickle U1 attached below"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "su",
+   "gloss": "him"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 17,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "at"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "O1",
+    "D21",
+    "G43",
+    "Z1",
+    "I9"
+   ],
+   "q": "0:1-2-3-4",
+   "budge": "peru - f",
+   "gloss": "his manifestation"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "F35",
+    "I9",
+    "D21"
+   ],
+   "q": "0-1:2",
+   "budge": "nefer",
+   "gloss": "beautiful"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "ḥer",
+   "gloss": "on"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "F32",
+    "X1",
+    "Z1"
+   ],
+   "q": "0:1*2",
+   "budge": "χat",
+   "gloss": "the body",
+   "approx": [
+    "F32"
+   ]
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "of"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "O49",
+    "X1",
+    "N1"
+   ],
+   "q": "0*1:2",
+   "budge": "Nut",
+   "gloss": "Nut,",
+   "unsure": "first sign a crossed circle (O49), not the pot W24"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "F31",
+    "S29"
+   ],
+   "budge": "mes",
+   "gloss": "giveth birth",
+   "unsure": "Budge's English 'giveth him birth' spans mes and su; gloss split: mes 'giveth birth'."
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "su",
+   "gloss": "him"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "W24",
+    "X1",
+    "N1"
+   ],
+   "q": "0*1:2",
+   "budge": "Nut",
+   "gloss": "Nut"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "D21",
+    "U15",
+    "N5"
+   ],
+   "q": "0:1:2",
+   "budge": "rā",
+   "gloss": "day"
+  },
+  {
+   "page": 169,
+   "plate": "XXVI",
+   "chapter": "LXXIX",
+   "line": 18,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "every."
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "àrit",
+   "gloss": "[Chapter of] making",
+   "rubric": true
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "L1",
+    "D21",
+    "G43",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "χeperu",
+   "gloss": "the transformation",
+   "rubric": true
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "into",
+   "rubric": true
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "G39",
+    "N16",
+    "I14"
+   ],
+   "q": "0-1:2",
+   "budge": "Seta",
+   "gloss": "Seta.",
+   "rubric": true,
+   "approx": [
+    "G39",
+    "I14"
+   ],
+   "unsure": "long-necked duck (G39 approx); a flat bar with three dots under it (N16 approx) over a long coiled serpent (I14 approx)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "I10",
+    "D46"
+   ],
+   "budge": "t'eṭ",
+   "gloss": "Saith",
+   "rubric": true,
+   "approx": [
+    "D46"
+   ],
+   "unsure": "a tall narrow upright loop beside the cobra I10 coded D46 (cobra-and-hand ruling)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "àn",
+   "gloss": "",
+   "rubric": true,
+   "unsure": "Budge prints no separate English for àn (\"Saith\" covers t'eṭ àn); M17 over N35"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "Q1",
+    "A40"
+   ],
+   "q": "0:1-2",
+   "budge": "Àusàr",
+   "gloss": "Osiris"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "G1",
+    "N35",
+    "Z2",
+    "M17",
+    "M17",
+    "A1"
+   ],
+   "q": "0-1:2-3-4-5",
+   "budge": "Ani",
+   "gloss": "Ani,"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 1,
+   "signs": [
+    "Aa11",
+    "P8"
+   ],
+   "q": "0:1",
+   "budge": "maāχeru",
+   "gloss": "triumphant:",
+   "unsure": "no sickle printed"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am",
+   "unsure": "pot W24 over basket-with-handle V31; no N35 printed"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "G39",
+    "N16",
+    "I14",
+    "Z1"
+   ],
+   "q": "0-1:2-3",
+   "budge": "Se-ta",
+   "gloss": "Seta",
+   "approx": [
+    "G39",
+    "I14"
+   ]
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "F40",
+    "G43",
+    "Y1a"
+   ],
+   "budge": "āu",
+   "gloss": "extended",
+   "approx": [
+    "F40"
+   ],
+   "unsure": "first sign an arch with a hatched top and two curled hanging ends (F40 approx)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "M4",
+    "X1",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "budge": "renpit",
+   "gloss": "of years."
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "S29",
+    "M36",
+    "D21",
+    "A55"
+   ],
+   "q": "0-1:2-3",
+   "budge": "st'er",
+   "gloss": "[I] lie down,",
+   "approx": [
+    "A55",
+    "M36"
+   ],
+   "unsure": "small hatched bundle with a tie at its right (M36 approx) over D21; then a lion-legged bed with a body on it (A55 approx)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "F31",
+    "S29",
+    "B3"
+   ],
+   "budge": "mes",
+   "gloss": "[I am] born",
+   "approx": [
+    "B3"
+   ],
+   "unsure": "det a seated/squatting wrapped figure with something between the feet (B3 woman giving birth approx)"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "N5",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "rā",
+   "gloss": "day"
+  },
+  {
+   "page": 169,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "every,"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 2,
+   "signs": [
+    "G39",
+    "N35",
+    "N16",
+    "I14"
+   ],
+   "q": "0-1:2-3",
+   "budge": "Se-en-ta",
+   "gloss": "Se-ta",
+   "approx": [
+    "G39",
+    "I14"
+   ],
+   "unsure": "numeral 3. stands between G39 and N35, word kept in line 2"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 3,
+   "signs": [
+    "M17",
+    "Z11",
+    "G17",
+    "Z4"
+   ],
+   "budge": "àmmi",
+   "gloss": "the dweller in"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 3,
+   "signs": [
+    "M36",
+    "D21",
+    "G43",
+    "U38",
+    "Z2"
+   ],
+   "q": "0:1-2-3:4",
+   "budge": "t'eru",
+   "gloss": "the limits",
+   "approx": [
+    "M36",
+    "U38"
+   ],
+   "unsure": "classifier: horizontal beam on a central support with a small pan at each end (U38 approx) over Z2"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 3,
+   "signs": [
+    "N16"
+   ],
+   "budge": "ta",
+   "gloss": "of the earth.",
+   "approx": [
+    "N16"
+   ],
+   "unsure": "flat bar with curled ends and three small loops beneath"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 3,
+   "signs": [
+    "S29",
+    "M36",
+    "D21",
+    "A55",
+    "A1"
+   ],
+   "q": "0-1:2-3-4",
+   "budge": "st'er - à",
+   "gloss": "I lie down,",
+   "approx": [
+    "A55",
+    "M36"
+   ],
+   "unsure": "same lion-shaped bier as p. 169 (A55 approx)."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 3,
+   "signs": [
+    "F31",
+    "S29",
+    "B3",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0-1-2-3-4-5",
+   "budge": "mes - kuà",
+   "gloss": "I am born,",
+   "approx": [
+    "B3"
+   ],
+   "unsure": "numeral 4. stands between G43 and A1, word kept in line 3"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 4,
+   "signs": [
+    "G1",
+    "U1",
+    "Z4",
+    "Aa13",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0-1-2:3-4-5-6",
+   "budge": "ma - kuà",
+   "gloss": "I renew myself,",
+   "approx": [
+    "Aa13"
+   ],
+   "unsure": "vulture with a sickle drawn behind/over its back as one ligature, coded G1 U1; two oblique strokes over a long flat bar with a small tuft (Aa13 approx). Footnote mark ¹ printed high after the final A1."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 4,
+   "signs": [
+    "D21",
+    "N35",
+    "Q3",
+    "M7",
+    "A17",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1:2-3-4-5-6-7",
+   "budge": "renp - kuà",
+   "gloss": "I become young",
+   "approx": [
+    "A17"
+   ],
+   "unsure": "palm rib with stool at its foot M7; seated child with hand to mouth A17 approx."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 4,
+   "signs": [
+    "D21",
+    "U15",
+    "N5",
+    "Z1"
+   ],
+   "q": "0:1-2:3",
+   "budge": "rā",
+   "gloss": "day"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVII",
+   "line": 4,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "every."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "àrit",
+   "gloss": "[Chapter of] making",
+   "rubric": true
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "L1",
+    "D21",
+    "G43",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "χeperu",
+   "gloss": "the transformation",
+   "rubric": true
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "into",
+   "rubric": true
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "S29",
+    "D58",
+    "M17",
+    "V31",
+    "I4"
+   ],
+   "budge": "sebàk",
+   "gloss": "a crocodile.",
+   "rubric": true,
+   "approx": [
+    "I4"
+   ],
+   "unsure": "crocodile lying on a shrine-like base (I4 approx)"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "I10",
+    "D46"
+   ],
+   "budge": "t'eṭ",
+   "gloss": "Saith",
+   "rubric": true,
+   "approx": [
+    "D46"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "àn",
+   "gloss": "",
+   "rubric": true,
+   "unsure": "no separate English under àn (\"Saith\" covers t'eṭ àn)"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "Q1",
+    "A40"
+   ],
+   "q": "0:1-2",
+   "budge": "Àusàr",
+   "gloss": "Osiris"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "G1",
+    "N35",
+    "Z2",
+    "M17",
+    "M17",
+    "A1"
+   ],
+   "q": "0-1:2-3-4-5",
+   "budge": "Ani",
+   "gloss": "Ani,"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 1,
+   "signs": [
+    "Aa11",
+    "P8"
+   ],
+   "q": "0:1",
+   "budge": "maāχeru",
+   "gloss": "triumphant:",
+   "unsure": "no sickle printed"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "I3"
+   ],
+   "budge": "emsuḥ",
+   "gloss": "the crocodile",
+   "unsure": "small crocodile only"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "D2",
+    "F34"
+   ],
+   "q": "0:1",
+   "budge": "ḥer-àb",
+   "gloss": "within"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "N35",
+    "D21",
+    "G43",
+    "G54",
+    "U15",
+    "Z2",
+    "I9"
+   ],
+   "q": "0:1-2-3-4:5-6",
+   "budge": "neru - f",
+   "gloss": "his terrors,",
+   "approx": [
+    "G54"
+   ],
+   "unsure": "fear sign a beaked coil (G54 approx); then a low flat sign with upcurled left end and upright tab at right (U15, no ā in Budge's reading) over Z2"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "I3",
+    "A40"
+   ],
+   "budge": "emsuḥ",
+   "gloss": "the crocodile god,"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "W25",
+    "N35",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1:2-3",
+   "budge": "àn - nà",
+   "gloss": "I bring",
+   "approx": [
+    "W25"
+   ],
+   "unsure": "first sign a tall narrow upright with round top and splayed foot (W25 approx)"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": ""
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 2,
+   "signs": [
+    "U15",
+    "V4",
+    "G43",
+    "M17",
+    "M17",
+    "U15"
+   ],
+   "q": "0:1-2-3-4-5",
+   "budge": "āuaui",
+   "gloss": "destruction.",
+   "approx": [
+    "V4"
+   ],
+   "unsure": "Budge's English \"destruction.\" stands under āuaui; em has no English of its own. U15 over a hanging cord loop with a tie (V4 approx); numeral 3. stands between G43 and M17 M17, word kept in line 2; final sign a low flat sign with upcurled left end and upright tab (U15)"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "D21",
+    "G17",
+    "G43",
+    "K1",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "remu",
+   "gloss": "the Fish",
+   "approx": [
+    "K1"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "O29",
+    "U15",
+    "Y1a"
+   ],
+   "q": "0:1-2",
+   "budge": "āā",
+   "gloss": "great",
+   "approx": [
+    "O29"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "I6",
+    "G17",
+    "G43",
+    "Z4",
+    "E1",
+    "O49"
+   ],
+   "budge": "Qemui",
+   "gloss": "Qemui,",
+   "restored": true,
+   "approx": [
+    "I6"
+   ],
+   "unsure": "first sign a long block with a spined/fringed top-left corner (I6 approx); the town sign O49 at the end is printed inside square brackets [ ] = Budge's restoration"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "nuk",
+   "gloss": "I am"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "the lord"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 3,
+   "signs": [
+    "V31",
+    "O34",
+    "W24",
+    "Z7",
+    "A16",
+    "D54",
+    "Z2"
+   ],
+   "q": "0:1:2*3-4-5:6",
+   "budge": "kesenu",
+   "gloss": "of homage",
+   "approx": [
+    "A16",
+    "D54"
+   ],
+   "unsure": "line numeral 4. stands inside this word after the coil Z7; word kept in line 3. Bowing man A16 approx; then a small chevron with a foot stroke (D54 approx — uncertain shape) over three strokes."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "O34",
+    "Aa1",
+    "Aa15",
+    "Aa13",
+    "O1",
+    "O49"
+   ],
+   "q": "0:1-2:3-4:5",
+   "budge": "Seχem",
+   "gloss": "Sekhem,",
+   "approx": [
+    "Aa13"
+   ],
+   "unsure": "O34 over hatched circle Aa1; bevelled Aa15 over a low line with a small raised rectangular loop in its middle (Aa13 approx; no good code); open rectangle O1 approx over crossed circle O49."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "D4",
+    "Q1",
+    "A40"
+   ],
+   "q": "0:1-2",
+   "budge": "Àusàr",
+   "gloss": "[and] Osiris",
+   "unsure": "\"[and]\" printed at the end of the preceding English (after Sekhem,), placed in this gloss"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "G1",
+    "N35",
+    "Z2",
+    "M17",
+    "M17",
+    "A1"
+   ],
+   "q": "0-1:2-3-4-5",
+   "budge": "Ani",
+   "gloss": "Ani"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "is the lord"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "V31",
+    "O34",
+    "W24",
+    "Z7",
+    "A16",
+    "Z1"
+   ],
+   "q": "0:1:2*3-4-5",
+   "budge": "kesenu",
+   "gloss": "of homage",
+   "approx": [
+    "A16"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "Aa15"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXVIII",
+   "line": 4,
+   "signs": [
+    "R22",
+    "Aa1",
+    "Aa15",
+    "Aa13",
+    "O49",
+    "O1"
+   ],
+   "q": "0:1-2:3-4:5",
+   "budge": "Seχem",
+   "gloss": "Sekhem.",
+   "approx": [
+    "R22",
+    "Aa13"
+   ],
+   "unsure": "First sign a horizontal double-pointed emblem with central lozenge (R22 approx); Aa15 over a flat line with a narrow raised loop in the middle (Aa13 approx); O49 over O1 (order inverted from the previous Seχem)."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "àrit",
+   "gloss": "[Chapter of] making",
+   "rubric": true
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "L1",
+    "D21",
+    "G43",
+    "A53",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "χeperu",
+   "gloss": "the transformation",
+   "rubric": true,
+   "approx": [
+    "A53"
+   ],
+   "unsure": "a small standing mummiform figure before Y1a (A53 approx)"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "into",
+   "rubric": true,
+   "unsure": "the overline ends over this owl."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "Q3",
+    "X1",
+    "V28"
+   ],
+   "q": "0:1-2",
+   "budge": "Ptaḥ",
+   "gloss": "Ptaḥ."
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "I10",
+    "D46"
+   ],
+   "budge": "t'eṭ",
+   "gloss": "Saith",
+   "approx": [
+    "D46"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "àn",
+   "gloss": "",
+   "unsure": "no separate English under àn"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "D4",
+    "Q1",
+    "A40"
+   ],
+   "q": "0:1-2",
+   "budge": "Àusàr",
+   "gloss": "Osiris"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "G1",
+    "N35",
+    "Z2",
+    "M17",
+    "M17",
+    "A1"
+   ],
+   "q": "0-1:2-3-4-5",
+   "budge": "Ani",
+   "gloss": "Ani:"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "M17",
+    "G43"
+   ],
+   "budge": "àu",
+   "gloss": "[I]"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 1,
+   "signs": [
+    "Z11",
+    "G17",
+    "A2"
+   ],
+   "budge": "àm",
+   "gloss": "eat",
+   "unsure": "numeral 2. stands between G17 and the man with hand to mouth A2; Budge's àm sits under Z11 G17 only, the A2 taken as àm's determinative (could belong to tau); word kept in line 1"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 2,
+   "signs": [
+    "X1",
+    "W10",
+    "X4",
+    "Z1"
+   ],
+   "q": "0*1:2-3",
+   "budge": "tau",
+   "gloss": "bread,",
+   "approx": [
+    "W10",
+    "X4"
+   ],
+   "unsure": "X1 beside a trapezoid cup with a narrow upright loaf standing in it (no good code; W10 approx), over a long rounded loaf with a cross band (X4 approx); dashed stroke Z1"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 2,
+   "signs": [
+    "S29",
+    "G36",
+    "D21",
+    "M17",
+    "N35A",
+    "A2",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1:2-3-4-5-6:7",
+   "budge": "surà - nà",
+   "gloss": "I drink",
+   "approx": [
+    "G36"
+   ],
+   "unsure": "bird with forked tail over D21 (G36 approx); no bolt O34 here"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 2,
+   "signs": [
+    "V28",
+    "N29",
+    "X1",
+    "W22",
+    "Z2"
+   ],
+   "q": "0-1:2-3:4",
+   "budge": "ḥeqt",
+   "gloss": "beer,",
+   "approx": [
+    "W22"
+   ],
+   "unsure": "small oval jug with ray-ticks on top and sides (W22 approx), same shape as in seθes on p. 169"
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 2,
+   "signs": [
+    "E34",
+    "N35",
+    "Aa1",
+    "V6",
+    "Y1a",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1-2:3-4-5-6-7",
+   "budge": "unχ - kuà",
+   "gloss": "I put on raiment.",
+   "approx": [
+    "V6"
+   ]
+  },
+  {
+   "page": 170,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 2,
+   "signs": [
+    "G40",
+    "G1",
+    "H5",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "pa - nà",
+   "gloss": "I fly",
+   "approx": [
+    "H5"
+   ],
+   "unsure": "flying duck G40, vulture G1, hatched wing H5 approx; line numeral 3. stands inside this word before N35/A1; word kept in line 2."
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "like"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "D58",
+    "M17",
+    "V31",
+    "G6"
+   ],
+   "budge": "bàk",
+   "gloss": "a hawk,",
+   "approx": [
+    "G6"
+   ],
+   "unsure": "falcon with the flagellum triangle behind its back, coded G6 approx (one sign) per ruling"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "N35",
+    "N29",
+    "N29",
+    "A2",
+    "N35",
+    "A1"
+   ],
+   "budge": "neqeq - nà",
+   "gloss": "I cackle",
+   "q": "0:1*2-3-4:5",
+   "approx": [
+    "N29"
+   ],
+   "unsure": "the two q signs are trapezoids (flat top, slanting sides) with a small inner triangle, not plain hill-slopes: N29 approx x2; the det is a kneeling figure with hand at mouth and an elongated beak-like head, coded A2 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "like"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "S29",
+    "Y5",
+    "N35",
+    "G38"
+   ],
+   "budge": "smen",
+   "gloss": "a goose,",
+   "q": "0-1:2-3",
+   "unsure": "Y5 (draughtboard) over N35; bird a goose G38"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "Aa1",
+    "N35",
+    "N35",
+    "G41",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "budge": "χenen - nà",
+   "gloss": "I alight",
+   "q": "0:1:2-3-4-5:6",
+   "approx": [
+    "G41"
+   ],
+   "unsure": "bird with both wings raised high (alighting/flying), coded G41 approx; small Λ after it coded D54"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "upon"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 3,
+   "signs": [
+    "Q3",
+    "I9",
+    "G1",
+    "N31"
+   ],
+   "budge": "pefa",
+   "gloss": "the way",
+   "q": "0:1-2-3",
+   "approx": [
+    "G1",
+    "N31"
+   ],
+   "unsure": "numeral 4. stands inside the word between I9 (× at its head = horns) and the vulture; word kept in line 3. Road det: a bar with two small shrub/ankh-like tufts and a loop hanging under its middle, N31 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "D21",
+    "Aa11",
+    "Z1"
+   ],
+   "budge": "erma",
+   "gloss": "near",
+   "q": "0:1:2",
+   "approx": [
+    "Aa11"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "M17",
+    "G1",
+    "X1",
+    "N25",
+    "N21",
+    "Z1"
+   ],
+   "budge": "àat",
+   "gloss": "the funereal mountain",
+   "q": "0-1-2*3:4*5",
+   "approx": [
+    "N25",
+    "N21"
+   ],
+   "unsure": "three-humped sign on a flat base coded N25 approx; small wedge under it N21 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "V28",
+    "D58",
+    "W3",
+    "N5"
+   ],
+   "budge": "ḥeb",
+   "gloss": "on the festival of"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "G36",
+    "D21",
+    "A40"
+   ],
+   "budge": "Ur",
+   "gloss": "the Great One.",
+   "q": "0:1-2",
+   "approx": [
+    "A40",
+    "G36"
+   ],
+   "unsure": "small bird with forked flat tail (swallow) G36 approx; seated wigged figure without arms A40 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "D58",
+    "G43",
+    "X1",
+    "K1",
+    "Z2"
+   ],
+   "budge": "but",
+   "gloss": "What is evil",
+   "q": "0-1-2:3:4",
+   "approx": [
+    "K1"
+   ],
+   "unsure": "fish determinative coded K1 approx (exact fish species unclear)"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "O50",
+    "Z4A"
+   ],
+   "budge": "sep sen",
+   "gloss": "doubly"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "budge": "àn",
+   "gloss": "not have",
+   "q": "0:1",
+   "approx": [
+    "D35"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 4,
+   "signs": [
+    "N29",
+    "N29",
+    "A2",
+    "A1"
+   ],
+   "budge": "qeq - à",
+   "gloss": "I eaten,",
+   "q": "0:1-2-3",
+   "approx": [
+    "A2"
+   ],
+   "unsure": "det kneeling figure with hand to mouth and odd flat head, A2 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "Q3",
+    "G43"
+   ],
+   "budge": "pu",
+   "gloss": ""
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "V28",
+    "S29",
+    "G43",
+    "Aa2",
+    "Z2"
+   ],
+   "budge": "ḥesu",
+   "gloss": "what is foul",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "Aa2"
+   ],
+   "unsure": "det an oval with a crossing loop (pustule), Aa2 approx; Budge prints no English directly under pu, gloss for pu left empty"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "budge": "àn",
+   "gloss": "not have",
+   "q": "0:1",
+   "approx": [
+    "D35"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "N29",
+    "N29",
+    "A2",
+    "A1"
+   ],
+   "budge": "qeq - à",
+   "gloss": "I swallowed",
+   "q": "0:1-2-3",
+   "approx": [
+    "A2"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "su",
+   "gloss": "it.",
+   "approx": [
+    "M23"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D58",
+    "X1",
+    "G43",
+    "K1",
+    "Z2"
+   ],
+   "budge": "betu",
+   "gloss": "What abominateth",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "K1"
+   ],
+   "unsure": "fish det K1 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D28",
+    "Z1",
+    "A1"
+   ],
+   "budge": "ka - à",
+   "gloss": "my ka",
+   "q": "0:1-2"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "budge": "àn",
+   "gloss": "not hath",
+   "q": "0:1",
+   "approx": [
+    "D35"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "G35",
+    "N29",
+    "D54",
+    "I9"
+   ],
+   "budge": "āq - f",
+   "gloss": "entered it",
+   "q": "0-1:2-3",
+   "approx": [
+    "G35"
+   ],
+   "unsure": "first sign a crested duck-like bird (cormorant?), G35 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D21"
+   ],
+   "budge": "er",
+   "gloss": "into"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "F32",
+    "X1",
+    "Z1",
+    "A1"
+   ],
+   "budge": "χat - à",
+   "gloss": "my body.",
+   "q": "0:1*2-3",
+   "approx": [
+    "F32"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "budge": "ānχ - kuà",
+   "gloss": "I live",
+   "q": "0-1:2-3-4-5"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "D21",
+    "I9"
+   ],
+   "budge": "eref",
+   "gloss": "then",
+   "q": "0:1"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 5,
+   "signs": [
+    "G17",
+    "G17",
+    "D36"
+   ],
+   "budge": "emmā",
+   "gloss": "according to",
+   "unsure": "second sign the owl with an arm laid across it (mā ligature), coded G17 D36"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1a",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "budge": "reχ - sen",
+   "gloss": "what know",
+   "q": "0:1-2-3:4:5",
+   "unsure": "numeral 6. stands between emmā and reχ - sen"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "R8",
+    "R8",
+    "R8"
+   ],
+   "budge": "neteru",
+   "gloss": "the gods"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "G25",
+    "Aa1",
+    "G43",
+    "A52",
+    "Z1"
+   ],
+   "budge": "χu",
+   "gloss": "glorious.",
+   "approx": [
+    "G25",
+    "A52"
+   ],
+   "unsure": "ibis printed without a visible crest; det kneeling figure with flail in front"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1",
+    "A1"
+   ],
+   "budge": "ānχ - à",
+   "gloss": "I live",
+   "q": "0-1:2-3"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "S42",
+    "G17",
+    "U15",
+    "A1"
+   ],
+   "budge": "seχem - à",
+   "gloss": "and I obtain power",
+   "unsure": "owl followed by the low flat sign with right tab (G17 U15)"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "from"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "X1",
+    "W10",
+    "X4",
+    "Z1",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "budge": "tau - sen",
+   "gloss": "their bread,",
+   "q": "0*1:2-3-4:5:6",
+   "approx": [
+    "W10",
+    "X4"
+   ],
+   "unsure": "second sign a small trapezoidal pot with a tall upright oval (loaf) standing in it, no exact code: W10 approx; under them the long rounded loaf with an oblique band X4 approx; dashed stroke Z1"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "S42",
+    "G17",
+    "U15",
+    "A1"
+   ],
+   "budge": "seχem - à",
+   "gloss": "I obtain power"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "N29",
+    "N29",
+    "A2",
+    "A1"
+   ],
+   "budge": "qeq - à",
+   "gloss": "[as] I eat",
+   "q": "0:1-2-3",
+   "approx": [
+    "A2"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "su",
+   "gloss": "it",
+   "approx": [
+    "M23"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 6,
+   "signs": [
+    "T28",
+    "D21"
+   ],
+   "budge": "χer",
+   "gloss": "beneath",
+   "q": "0:1"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "S29",
+    "M21",
+    "G1",
+    "G17",
+    "D3"
+   ],
+   "budge": "semam",
+   "gloss": "the foliage of",
+   "approx": [
+    "M21",
+    "D3"
+   ],
+   "unsure": "Vulture with a small plant on its back: M21 approx (Y-fork on a stem with a curled loop) coded before G1, possibly one ligature; det a curled stroke with three hanging loops D3 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "Z11",
+    "G17",
+    "Z4"
+   ],
+   "budge": "àm",
+   "gloss": "the tree of",
+   "unsure": "àm with the upright crossed by a bar Z11; two oblique strokes high at right"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "O6",
+    "D2",
+    "D21",
+    "X1",
+    "I12"
+   ],
+   "budge": "Ḥet-ḥert",
+   "gloss": "Hathor",
+   "q": "0-1:2:3-4",
+   "approx": [
+    "O6"
+   ],
+   "unsure": "tall rectangle with small square in lower right (O6 approx); face over lens over bread; cobra det"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "V28",
+    "W24",
+    "X1",
+    "W10",
+    "A1"
+   ],
+   "budge": "ḥent - à",
+   "gloss": "my lady.",
+   "q": "0-1*2:3-4",
+   "approx": [
+    "W10"
+   ],
+   "unsure": "under W24 and X1 a trapezoidal pot (narrow at foot), W10 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "D4",
+    "D21",
+    "A1"
+   ],
+   "budge": "àri - à",
+   "gloss": "I make",
+   "q": "0:1-2"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "O29",
+    "D58",
+    "X1",
+    "R3",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "āabet",
+   "gloss": "an offering,",
+   "approx": [
+    "O29",
+    "R3"
+   ],
+   "unsure": "first sign a horizontal rod with lozenge tip (O29 approx); det a tall frame with zig-zag lattice and small feet, no good code, R3 approx; then tall upright with a tie at left (Y1a) and a dashed stroke"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "D4",
+    "A1"
+   ],
+   "budge": "àri - à",
+   "gloss": "I make"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "X1",
+    "W10",
+    "X4",
+    "Z1"
+   ],
+   "budge": "tau",
+   "gloss": "[an offering of] bread",
+   "q": "0*1:2-3",
+   "approx": [
+    "W10",
+    "X4"
+   ],
+   "unsure": "same pot-with-upright-loaf sign as tau - sen"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "R11",
+    "R11",
+    "G43",
+    "O49"
+   ],
+   "budge": "Ṭeṭṭeṭu",
+   "gloss": "Tattu"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "V29",
+    "V28",
+    "M17",
+    "M17",
+    "X1",
+    "N33",
+    "N16"
+   ],
+   "budge": "uaḥit",
+   "gloss": "and oblations",
+   "approx": [
+    "V29",
+    "N33",
+    "N16"
+   ],
+   "unsure": "det: small dome over a small circle sitting on a long bar with three strokes hanging under it, coded X1 + N33 approx + N16 approx (grain)"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 7,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "in"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "O28",
+    "W24",
+    "O49"
+   ],
+   "budge": "Ànnu",
+   "gloss": "Ànnu.",
+   "q": "0-1:2",
+   "unsure": "numeral 8. before Ànnu"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "E34",
+    "N35",
+    "Aa1",
+    "V6",
+    "A1"
+   ],
+   "budge": "unχ - à",
+   "gloss": "I array myself",
+   "q": "0:1-2:3-4",
+   "approx": [
+    "V6"
+   ]
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "D46",
+    "G1",
+    "M17",
+    "G43",
+    "X4",
+    "V33",
+    "Z1"
+   ],
+   "budge": "ṭaàu",
+   "gloss": "in the covering of",
+   "approx": [
+    "X4"
+   ],
+   "unsure": "first sign a flat hand D46 (Budge ṭ); det a long rounded bar without tab (X4 approx, perhaps a cloth) over the bag V33"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "G17",
+    "D36",
+    "X1",
+    "W10",
+    "G1",
+    "M17",
+    "M17",
+    "X1",
+    "H8",
+    "I12"
+   ],
+   "budge": "Mātait",
+   "gloss": "Matait.",
+   "approx": [
+    "H8",
+    "W10"
+   ],
+   "unsure": "first sign the owl with arm across (G17 D36); X1 over a small cup with straight left side (W10 approx); X1 over an oval (egg H8 approx); cobra det"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "P6",
+    "U15",
+    "D54",
+    "A1"
+   ],
+   "budge": "āḥā - à",
+   "gloss": "I stand up",
+   "q": "0-1:2-3",
+   "unsure": "flat bar with an upright tab at right over legs: coded U15 (Y1 by earlier ruling possible)"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "N41",
+    "O34",
+    "A1",
+    "A1"
+   ],
+   "budge": "ḥems - à",
+   "gloss": "and I sit down",
+   "q": "0:1-2-3",
+   "approx": [
+    "A1",
+    "N41"
+   ],
+   "unsure": "bowl with three-pointed rim over bolt; first figure seated with both arms hanging (det of sitting, A1 approx, A3 possible); second figure A1 suffix"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "D21"
+   ],
+   "budge": "er",
+   "gloss": "wherever",
+   "unsure": "English 'wherever' printed under er and bu together"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "D58",
+    "G43"
+   ],
+   "budge": "bu",
+   "gloss": "",
+   "unsure": "English 'wherever' spans er bu"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "U6",
+    "D21",
+    "D21",
+    "A2"
+   ],
+   "budge": "merer",
+   "gloss": "desireth"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 8,
+   "signs": [
+    "F34",
+    "Z1",
+    "A1"
+   ],
+   "budge": "àb - à",
+   "gloss": "my heart",
+   "q": "0:1-2",
+   "unsure": "numeral 9. printed between F34 Z1 and the A1 suffix; word kept in line 8"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "àm",
+   "gloss": "there."
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "D1",
+    "Z1",
+    "A1"
+   ],
+   "budge": "ṭep - à",
+   "gloss": "My head",
+   "q": "0:1-2"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "is like [that of]"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "N5",
+    "Z1",
+    "A40"
+   ],
+   "budge": "Rā",
+   "gloss": "Rā,",
+   "q": "0:1-2"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "S23",
+    "D46",
+    "Y1",
+    "A1"
+   ],
+   "budge": "temṭ - à",
+   "gloss": "I have gathered myself together",
+   "q": "0-1:2-3",
+   "approx": [
+    "S23",
+    "Y1"
+   ],
+   "unsure": "first sign two triangles linked by arcs with a crossed square between (S23 approx); under the hand a flat bar with a small cup on top, Y1 approx (Aa13 possible)"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "like"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "X1",
+    "U15",
+    "A40"
+   ],
+   "budge": "Temu",
+   "gloss": "Tmu.",
+   "q": "0:1-2",
+   "approx": [
+    "U15"
+   ],
+   "unsure": "sledge with uprights coded U15 approx"
+  },
+  {
+   "page": 171,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "M17",
+    "I9",
+    "D46",
+    "G43",
+    "Z4A",
+    "Z4A"
+   ],
+   "budge": "àfṭu",
+   "gloss": "The four quarters",
+   "q": "0-1:2-3-4:5",
+   "approx": [
+    "D46"
+   ],
+   "unsure": "four strokes printed as two pairs one above the other, coded Z4A Z4A; flat rounded sign under the viper D46 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "N5",
+    "Z1",
+    "A40"
+   ],
+   "budge": "Rā",
+   "gloss": "of Rā [are]",
+   "q": "0:1-2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "F40",
+    "G43",
+    "Y1a",
+    "Z1"
+   ],
+   "budge": "āu",
+   "gloss": "the extent",
+   "approx": [
+    "F40"
+   ],
+   "unsure": "arch with curled feet and a hatched top coded F40 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "N35",
+    "X1"
+   ],
+   "budge": "ent",
+   "gloss": "of",
+   "q": "0:1"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "N16"
+   ],
+   "budge": "ta",
+   "gloss": "the earth.",
+   "approx": [
+    "N16"
+   ],
+   "unsure": "flat land sign with grains, a small tick at left and a downward upright at right end"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "O1",
+    "D21",
+    "D54",
+    "A1"
+   ],
+   "budge": "per - à",
+   "gloss": "I come forth.",
+   "q": "0:1:2-3",
+   "approx": [
+    "O1"
+   ],
+   "unsure": "pr house drawn as a plain rectangle"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 9,
+   "signs": [
+    "F20",
+    "Z1",
+    "F51",
+    "A1"
+   ],
+   "budge": "nes - à",
+   "gloss": "My tongue is",
+   "q": "0:1*2-3",
+   "approx": [
+    "F20",
+    "F51"
+   ],
+   "unsure": "tongue drawn as a hooked horizontal-and-down stroke (F20 approx) with Z1 and a small loop with a tail (F51 approx) beneath"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "of",
+   "unsure": "numeral 10. before em"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "Q3",
+    "X1",
+    "V28"
+   ],
+   "budge": "Ptaḥ",
+   "gloss": "Ptaḥ,",
+   "q": "0:1-2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "V28",
+    "X1",
+    "M17",
+    "M17",
+    "X1",
+    "F36",
+    "A1"
+   ],
+   "budge": "ḥetit - à",
+   "gloss": "my throat is",
+   "approx": [
+    "F36"
+   ],
+   "unsure": "det an animal head with ears on a long shaft with a crossbar near the base, coded F36 approx (no exact code)"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "of"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "O6",
+    "D2",
+    "D21",
+    "X1",
+    "I12"
+   ],
+   "budge": "Ḥet - ḥert",
+   "gloss": "Hathor.",
+   "q": "0-1:2:3-4",
+   "approx": [
+    "O6"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "S29",
+    "M12",
+    "A2",
+    "A1"
+   ],
+   "budge": "seχa - à",
+   "gloss": "I make mention",
+   "approx": [
+    "M12"
+   ],
+   "unsure": "second sign a small loop on a thin stalk with an × at its foot, M12 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "U28",
+    "D46",
+    "X1",
+    "A2",
+    "Z1"
+   ],
+   "budge": "t'eṭet",
+   "gloss": "of the words of",
+   "q": "0-1:2-3-4",
+   "approx": [
+    "A2",
+    "D46",
+    "U28"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "X1",
+    "U15",
+    "A40"
+   ],
+   "budge": "Temu",
+   "gloss": "Tmu,",
+   "q": "0:1-2",
+   "approx": [
+    "U15"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "",
+   "unsure": "no separate English under en; 'my father,' stands under àtef - à"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "M17",
+    "X1",
+    "I9",
+    "A40",
+    "A1"
+   ],
+   "budge": "àtef - à",
+   "gloss": "my father,",
+   "q": "0-1:2-3-4",
+   "unsure": "first det printed as the long-wigged seated figure with no arms (A40), not plain A1"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "with"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "D21",
+    "Z1",
+    "A1"
+   ],
+   "budge": "re - à",
+   "gloss": "my mouth.",
+   "q": "0:1-2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 10,
+   "signs": [
+    "S29",
+    "V28",
+    "V31",
+    "U15",
+    "I9"
+   ],
+   "budge": "sek - f",
+   "gloss": "He constraineth",
+   "q": "0-1-2:3-4",
+   "unsure": "numeral 11. printed between V31/U15 and I9; word kept in line 10"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "U36",
+    "X1",
+    "B1"
+   ],
+   "budge": "ḥent",
+   "gloss": "the servant (?)",
+   "approx": [
+    "U36",
+    "B1"
+   ],
+   "unsure": "'(?)' printed in Budge's English; club-like sign U36 approx; seated wigged figure coded B1 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "N41",
+    "X1",
+    "B1"
+   ],
+   "budge": "ḥemt",
+   "gloss": "the wife of",
+   "q": "0:1-2",
+   "approx": [
+    "N41",
+    "B1"
+   ],
+   "unsure": "det same long-wigged seated figure, B1 possible"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "G38",
+    "D58",
+    "A40"
+   ],
+   "budge": "Seb",
+   "gloss": "Seb."
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "S29",
+    "D46",
+    "N21",
+    "Z9",
+    "U15"
+   ],
+   "budge": "seṭ",
+   "gloss": "Are broken down",
+   "q": "0-1:2*3-4",
+   "approx": [
+    "D46",
+    "N21",
+    "U15"
+   ],
+   "unsure": "under the hand a small wedge (N21 approx) and an ×; then low flat sign with curled end and tab U15"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "D1",
+    "Z1",
+    "Z1"
+   ],
+   "budge": "ṭepu",
+   "gloss": "heads",
+   "unsure": "stroke under the head and a dashed stroke beside it"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "D2",
+    "Z1",
+    "I9"
+   ],
+   "budge": "ḥer - f",
+   "gloss": "to him,",
+   "q": "0:1-2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "G54",
+    "A2"
+   ],
+   "budge": "senṭ",
+   "gloss": "terror",
+   "approx": [
+    "A2",
+    "G54"
+   ],
+   "unsure": "fear sign a lying four-legged rodent-like animal with curled tail"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "D21",
+    "I9"
+   ],
+   "budge": "eref",
+   "gloss": "is to him",
+   "q": "0:1"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "àm",
+   "gloss": "there."
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "D35",
+    "T34",
+    "G17",
+    "Y1a",
+    "X1",
+    "G43"
+   ],
+   "budge": "nem - tu",
+   "gloss": "Are recited",
+   "approx": [
+    "D35",
+    "T34"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "U15",
+    "N35",
+    "W24",
+    "G43",
+    "A2",
+    "Z1"
+   ],
+   "budge": "ānnu",
+   "gloss": "hymns of praise",
+   "q": "0:1:2-3-4-5",
+   "approx": [
+    "A2"
+   ],
+   "unsure": "low flat sign with right tab read ā (U15)"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "at"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "N35",
+    "M3",
+    "Aa1",
+    "X1",
+    "G43",
+    "Z1"
+   ],
+   "budge": "neχtu",
+   "gloss": "[my] acts of strength,",
+   "q": "0:1:2*3-4-5",
+   "restored": true,
+   "approx": [
+    "M3"
+   ],
+   "unsure": "N35 (printed dotted) is inside square brackets in the sign line; χt sign a horizontal branch with a curled left end, M3 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 11,
+   "signs": [
+    "M17",
+    "Q3",
+    "Y1",
+    "X1",
+    "G43",
+    "A1"
+   ],
+   "budge": "àp - tuà",
+   "gloss": "I am accounted",
+   "q": "0-1:2-3-4-5",
+   "restored": true,
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "numeral '12.' printed between Q3/Y1 and X1; word kept in line 11; final A1 inside square brackets (restored); flat bar with a small cup on top Y1 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "E9",
+    "G43",
+    "U15",
+    "F44"
+   ],
+   "budge": "āuā",
+   "gloss": "the heir",
+   "q": "0-1-2:3",
+   "approx": [
+    "E9",
+    "F44"
+   ],
+   "unsure": "lying young animal E9 approx; under U15 an oval with a diagonal band and knobbed end (leg of meat F44 approx)"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "V30"
+   ],
+   "budge": "neb",
+   "gloss": "of the lord"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "N16"
+   ],
+   "budge": "ta",
+   "gloss": "of the earth,",
+   "approx": [
+    "N16"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "N35"
+   ],
+   "budge": "en",
+   "gloss": "of"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "G38",
+    "D58",
+    "A40"
+   ],
+   "budge": "Seb",
+   "gloss": "Seb,"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "N35",
+    "O4",
+    "Q3",
+    "U15"
+   ],
+   "budge": "nehep",
+   "gloss": "the protector.",
+   "q": "0:1-2-3",
+   "restored": true,
+   "approx": [
+    "O4",
+    "U15"
+   ],
+   "unsure": "Q3 inside square brackets (restored); transliteration printed 'nehep' with no visible dot under h; det low flat with upcurled left end and right upright"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "N29",
+    "D58",
+    "V28",
+    "W15"
+   ],
+   "budge": "qebḥ",
+   "gloss": "Giveth water",
+   "approx": [
+    "W15"
+   ],
+   "unsure": "det tall slender jar with a stream at its side"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "G38",
+    "D58",
+    "A40"
+   ],
+   "budge": "Seb",
+   "gloss": "Seb,"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "D37",
+    "I9",
+    "N35",
+    "A1"
+   ],
+   "budge": "ṭā - f - nà",
+   "gloss": "he giveth to me",
+   "q": "0-1-2:3",
+   "unsure": "triangle at left end of flat arm read as one sign D37"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "N28",
+    "U15",
+    "G43",
+    "Y1a",
+    "Z1",
+    "I9"
+   ],
+   "budge": "χāāu - f",
+   "gloss": "his risings.",
+   "q": "0:1-2-3-4-5",
+   "approx": [
+    "N28"
+   ],
+   "unsure": "top sign a dome with an inner arc (hill with rising sun?) N28 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "V29",
+    "V28",
+    "Y1a",
+    "N35",
+    "A1"
+   ],
+   "budge": "uaḥ - nà",
+   "gloss": "Bow down to me",
+   "q": "0-1-2-3:4",
+   "approx": [
+    "V29"
+   ]
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 12,
+   "signs": [
+    "M17",
+    "Z11",
+    "G17",
+    "G43",
+    "Z1"
+   ],
+   "budge": "ammu",
+   "gloss": "those who are in",
+   "unsure": "numeral 13. printed between Z11 and G17; word kept in line 12"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "O28",
+    "W24",
+    "O49"
+   ],
+   "budge": "Ànnu",
+   "gloss": "Annu",
+   "q": "0-1:2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "D1",
+    "Z1",
+    "Z1",
+    "O34",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ṭep - sen",
+   "gloss": "their heads.",
+   "q": "0:1-2-3:4:5"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "budge": "nuk",
+   "gloss": "I am",
+   "q": "0:1-2"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "D28",
+    "D52",
+    "E1",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "budge": "ka - sen",
+   "gloss": "their bull,",
+   "q": "0:1-2-3-4:5",
+   "restored": true,
+   "approx": [
+    "D52"
+   ],
+   "unsure": "N35 and Z2 of -sen inside square brackets (restored), S29 outside; under D28 a flat sign bent down at left with a loop at right, D52 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "F12",
+    "S29",
+    "D21",
+    "U15"
+   ],
+   "budge": "user",
+   "gloss": "becoming strong",
+   "q": "0-1-2:3",
+   "approx": [
+    "U15"
+   ],
+   "unsure": "sign under the lens a low flat bar with upcurled left end and right upright"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "G1",
+    "X1",
+    "N5",
+    "Z1"
+   ],
+   "budge": "at",
+   "gloss": "moment",
+   "q": "0-1:2-3"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "D21"
+   ],
+   "budge": "er",
+   "gloss": "by"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "G1",
+    "X1",
+    "N5",
+    "Z1"
+   ],
+   "budge": "at",
+   "gloss": "moment,",
+   "q": "0-1:2-3"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "N35",
+    "V31",
+    "D52",
+    "A1"
+   ],
+   "budge": "nek - à",
+   "gloss": "I copulate,",
+   "q": "0:1:2-3",
+   "approx": [
+    "D52"
+   ],
+   "unsure": "same flat sign with loop as under ka - sen, D52 approx"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "S42",
+    "G17",
+    "U15",
+    "A1"
+   ],
+   "budge": "seχem - à",
+   "gloss": "I have gained strength"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "G17"
+   ],
+   "budge": "em",
+   "gloss": "for"
+  },
+  {
+   "page": 172,
+   "plate": "XXVII",
+   "chapter": "LXXXII",
+   "line": 13,
+   "signs": [
+    "C11",
+    "Z1",
+    "Z1"
+   ],
+   "budge": "ḥeḥ",
+   "gloss": "millions of years.",
+   "approx": [
+    "C11"
+   ],
+   "unsure": "kneeling figure with both arms raised; a stroke and a dashed stroke follow"
+  }
+ ]
+}

@@ -35,8 +35,8 @@
 | popol-vuh-030 | Offerings at Tohil's stone; the tribes stalked | fols. 41v–43r | published |
 | popol-vuh-031 | Xtah and Xpuch; the painted cloaks | fols. 43v–45r | published |
 | popol-vuh-032 | The nations' attack; the stolen metal | fols. 45r–46r | published |
-| popol-vuh-033 |  | LoC images 0103–0107 | todo |
-| popol-vuh-034 |  | LoC images 0108–0110 | todo |
+| popol-vuh-033 | The hornets rout the nations; the four forefathers take leave and vanish | fols. 46r–48r | established |
+| popol-vuh-034 |  | LoC images 0107–0110 | todo |
 | popol-vuh-035 |  | LoC images 0111–0113 | todo |
 | popol-vuh-036 |  | LoC images 0114–0116 | todo |
 | popol-vuh-037 |  | LoC images 0117–0119 | todo |

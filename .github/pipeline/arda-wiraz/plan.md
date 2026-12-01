@@ -9,7 +9,7 @@
 | arda-wiraz-003 | Chapter 3 · The soul returns | pp. 13–16 | published |
 | arda-wiraz-004 | Chapter 4 · The bridge and the maiden | pp. 16–20 | published |
 | arda-wiraz-005 | Chapters 5–6 · Rashn’s scales and the in-between place | pp. 20–24 | published |
-| arda-wiraz-006 | Chapters 7–10 · Stars, moon, sun and the highest heaven |  | todo |
+| arda-wiraz-006 | Chapters 7–10 · Stars, moon, sun and the highest heaven | pp. 24–30 | established |
 | arda-wiraz-007 | Chapters 11–12 · Before Ohrmazd; the blessed |  | todo |
 | arda-wiraz-008 | Chapters 13–14 · The blessed |  | todo |
 | arda-wiraz-009 | Chapters 15–16 · The blessed; the river of tears |  | todo |

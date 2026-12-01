@@ -2647,3 +2647,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Maḥmūd al-Balkhī tries to kiss ʿAlāʾ al-Dīn, recites an innuendo-laden invitation in verse and lunges at him; ʿAlāʾ al-Dīn (a young merchant on his own caravan) drives him off at sword-point. Nothing explicit is described; translated plainly, nothing omitted.
 - The closing formula's print splits شهر زاد; kept as set in `t`, transliterated Shahrazāda as in earlier nights.
 - Night 255 is not yet complete (archive ends at P989); the next firing transcribes. Nothing waits on the owner.
+
+## PDF 1012–1019 (pp. 990–997, transcribed 2026-12-01, unattended)
+- Night 256's label prints والحمسون (no dot on the kha). `nights_index.py` reported an ORDINAL MISMATCH on it; the run added `حمسون` → 50 to its TENS table (as was done for مثمانين, Night 80), and the index now reads 255–257 in sequence. The archive keeps the print's spelling; the publishing run should treat it as a misprint for والخمسون (emend.json, rule 5b).
+- Other misprints kept as printed in the archive, for the publishing run to weigh under rule 5b: P990L16 اربغة (for اربعة), P992L10 الازنّة (for الازقّة), P994L16 بالجُدام (ذ undotted), P997L16 لو where the sense may want او.
+- Low-confidence verdicts (from the image, no second reading available): P993L12 ذَوَائِبٍ (tanwin kasra), P996L22 حَبَالَي, عَجِيبَةْ (marks), P997L22 ننشط (smudged). Nothing waits on the owner; Nights 255 and 256 are complete and the next firings publish them.

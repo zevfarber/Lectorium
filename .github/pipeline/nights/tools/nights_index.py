@@ -202,6 +202,12 @@ def find_markers(lines):
 
 PRINTED_AS = {70: 69}   # night -> wrong ordinal the print carries (accepted, 2026-10-31)
 
+# Night numbers the print never uses (2026-12-01): the edition goes from Night 260 (label at
+# P1004L10, closing at P1006L20) straight to a label "the 262nd" at P1007L01; no Night 261 label
+# is printed anywhere (confirmed from the page images). The print's numbering is followed: there
+# is no Night 261, and the unit after Night 260 is Night 262 (nights-262). See QUESTIONS.md.
+SKIPPED_IN_PRINT = {261}
+
 # Night formulas that are not in the archive because their page is missing from the scan
 # (2026-11-27): the opening of Night 220 stood before vol. 2 p. 4, and the only scan of
 # vol. 2 has nothing between the half-title (PDF 935) and p. 4 (PDF 936). The night is taken
@@ -246,8 +252,12 @@ def build():
             "ordinal_read": "(frame, before Night 1)",
             "note": "overlaps the pilot nights-frame-01; start after the pilot's last sentence",
         })
-    for n, (idx, ordinal) in enumerate(markers, start=1):
-        end_idx = markers[n][0] - 1 if n < len(markers) else len(lines) - 1
+    for i, (idx, ordinal) in enumerate(markers, start=1):
+        n = i                       # night number; i is the unit's position among the markers
+        for s in sorted(SKIPPED_IN_PRINT):
+            if s <= n:
+                n += 1
+        end_idx = markers[i][0] - 1 if i < len(markers) else len(lines) - 1
         cut = next((c for c in cuts if idx < c <= end_idx), None)
         if cut is not None:
             end_idx = cut - 1
@@ -257,7 +267,7 @@ def build():
         # Known printer's error: the edition prints night 70 as "the 69th" (P446L18).
         if n in PRINTED_AS and number == PRINTED_AS[n]:
             number = n
-        complete = n < len(markers)
+        complete = i < len(markers)
         ok = number == n and (not complete or count <= MAX_NIGHT_LINES)
         nt = {
             "night": n,
@@ -275,7 +285,7 @@ def build():
             nt["note"] = ("opening lost: the night formula and the start of the night stood on "
                           "vol. 2 pages missing from the scan; the archive begins mid-sentence at "
                           "%s. Publish what survives and mark the lost opening as a gap." % nt["start"])
-        if complete and re.fullmatch(r"\(lost: \d+\)", markers[n][1]):
+        if complete and re.fullmatch(r"\(lost: \d+\)", markers[i][1]):
             nt["note"] = ("ending lost: the close of the night stood on vol. 2 pages missing "
                           "from the scan; the archive breaks off mid-sentence after %s. Publish "
                           "what survives and mark the lost ending as a gap." % nt["end"])

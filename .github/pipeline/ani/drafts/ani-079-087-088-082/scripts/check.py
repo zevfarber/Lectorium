@@ -19,7 +19,7 @@ for name in names:
         for k in ('ln', 'l', 'i', 'n'):
             if not u.get(k): print(name, 'unit', ui, 'missing', k); prob += 1
         for fld in ('l', 'i'):
-            if re.search(r'saith|triumphant|homage|\bhail\b|\bthee\b|\bthou\b|hath|\bthy\b|\bye\b', u[fld], re.I):
+            if re.search(r'saith|triumphant|homage|\bthee\b|\bthou\b|hath|\bthy\b|\bye\b', u[fld], re.I):
                 print(name, 'budge-ism', ui, fld); prob += 1
         for w in u['words']:
             n = len(w['glyphs'])

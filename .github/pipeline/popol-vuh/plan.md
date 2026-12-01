@@ -34,7 +34,7 @@
 | popol-vuh-029 | The first dawn; the gods turned to stone; the song of Camacu | fols. 40r–41v | published |
 | popol-vuh-030 | Offerings at Tohil's stone; the tribes stalked | fols. 41v–43r | published |
 | popol-vuh-031 | Xtah and Xpuch; the painted cloaks | fols. 43v–45r | published |
-| popol-vuh-032 |  | LoC images 0100–0103 | todo |
+| popol-vuh-032 | The nations' attack; the stolen metal | fols. 45r–46r | established |
 | popol-vuh-033 |  | LoC images 0105–0107 | todo |
 | popol-vuh-034 |  | LoC images 0108–0110 | todo |
 | popol-vuh-035 |  | LoC images 0111–0113 | todo |

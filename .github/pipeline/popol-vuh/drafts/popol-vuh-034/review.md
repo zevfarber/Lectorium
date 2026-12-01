@@ -65,3 +65,58 @@ I made every edit in units_src.py by script, with exact substring replacements, 
   - add xcobic / xe cobic | was-cob(?) | set apart (?) (033, 034).
 
 Pass 1: 0 major / 7 minor / 2 style, 10 refused
+
+## Pass 2
+
+### Checks run
+- **units.json, read again in full (38 units).** I checked every grammar label in the notes against its form, `l` word by word against the K'iche', and `l` against `i` for sense and force. I also checked the mt of every token against the letter rule and the house rows, and the couplets in `i` (U8, U9, U10, U15, U18, U19, U27, U28, U29, U31, U32, U36, U37). All are still couplets. Pass 1's rulings stand.
+- **Brasseur.** I re-read OCR lines 32800–33300 (book 4, chapter 6, the K'iche', the French and every footnote). Each quotation and each etymology in the notes is there (chi-chac 'à la plaie', humeta-ha 'maison d'écorce', Culba 'borne-frontière', cavinal 'de cau, orner, armer'; the footnote on marriage gifts; 'déjà vieillissant aussi'; and the rest). One reading was not fully used: the U28 sentence (P2).
+- **Cross-references.** I searched the published 001–033 for every form this part treats as new or doubtful. 023 U32 already has the same words, xoheroc que camoc, 'who had died long ago' (P1). nicvachinel is 'seers' in 009 and 'diviners' in 002 and 021, which agrees with U34's "009's nicvachinel 'seer'". caminac oc is 'had already died' in 009 U43 and 010 U26, which bears on the oc broadening (G4).
+- **gloss.json, every entry (56 + broadenings).** By script, every novel form has an entry and there are no extra keys. Every head word is lowercase and equals the mt that the units give the token. Every `__broaden__` value begins with the published entry, verbatim, followed by " · ". By hand, I checked each meaning against the token's `l`, `i` and note, each morphology label against the note, and each uncertainty mark against the note's wording. This gloss is far cleaner than 033's. No meaning contradicts the units, and no root or label is invented. I found one entry whose mark is lighter than the units' wording, and one missing cross-reference.
+- **Known forms not broadened.** I compared all 161 known forms against their published entries and the sense this part gives them. hacaviꜩ is missing a sense (G7). The others are covered. Examples: tique 'be planted'; xcocotah; caam 'carry'; cut 'show'; quix 'thorn'; xquiz 'it was finished'; co k'o; chi = chik; ico; and chire 'because, for'.
+
+### Changes (unit/entry · field · severity · what was wrong · what was done)
+
+Units (units_src.py, 4 exact, asserted-unique replacements). make_units.py printed `OK: 38 units, 12 paragraphs, 618 words, longest 55 (U28); paragraph starts at U1, 7, 11, 13, 17, 19, 22, 26, 29, 31, 33, 35`. No mt changed.
+
+- P1. **U2 · n · minor.** The note presented Xoher oc que camoc as a fresh reading ('Long ago they had died' is inferred). It did not say that 023 U32 prints the same words run together, xoheroc que camoc, as 'who had died long ago', and that the glossary has xoheroc and camoc 'they died long ago' from that part. The note now gives the 023 cross-reference. The (?) stays, because the run is still undivided here.
+- P2. **U28 · n · minor.** The note said Brasseur's French has nothing that answers to xe cobic. But 033 U68 has the same pair, xcobic, xbinaah puch ('quand on désigna et qu'on nomma'). Here Brasseur has two verbs, 'leur donnant des noms et changeant les noms', against xe cobic, xe binaah, which may make cob 'change (the name)'. The note now gives this as a guess, quoting 033's French exactly as the OCR prints it. `l` and `i` keep 033's 'set apart (?)'.
+- P3. **about · style.** The about listed the insignia (canopy, throne, flutes …) as facts, though every one carries (?) in U17. It now reads "a list of insignia (as Brasseur reads them: canopy, …)".
+
+gloss.json:
+
+- G1. **cobic · meaning/mark · minor.** The entry was "(?) set apart". 033's xcobic, which it builds on, is "(guess) … not understood", and U28 says the subject is uncertain. Now "(guess) set apart, designated; not understood". It cites 033's xcobic, notes the pairing with binaah, and gives the Brasseur alternative 'change (a name)' (P2).
+- G2. **xoher · morphology · style.** The entry did not tie the form to the published xoheroc (023). It now says it is the xoheroc of xoheroc que camoc, written apart from oc.
+- G3. **__broaden__ xchoc · mark · minor.** The new reading 'went in' had no mark, but `l` has "it-went-in(?)" (pass 1 change 6), and the note rests on Brasseur. The broadening now reads "(?) went in; x- + ch- + ok 'enter', with the sense past", citing Brasseur's 'qui portaient (à la fois) le nom', and no longer says "here".
+- G4. **__broaden__ oc · dropped · minor.** oc 'already' (caminac oc) was already published twice under the existing "oq — yet, still; adverb of continuing state": 009 U43 and 010 U26 xcaminac oc 'had already died'. The entry covers this use.
+- G5. **__broaden__ ta · dropped · minor.** "with manab'e, marks the negation" repeated the existing "ta — after mawi, marks the negation". manabe is mana 'not' + be, so this is the same negative ta.
+- G6. **__broaden__ ca, binaah · dropped · minor.** ca in ca v naht is left unrendered in `l`, which is the existing "ka — (unclear) a particle before a verb or a word of state, left unrendered", and 030's ca v naht stands under it already. xe binaah 'they were named' is the lemma of the existing "name, give a name". The voice comes from xe, not from binaah. 033's xbinaah 'it was named' has its own key.
+- G7. **__broaden__ hacaviꜩ · added · minor.** The published entry knows only the god ("name of the god received by Mahucutah"). Here (U19, U24, U28) and since 028, Hacaviꜩ is the mountain and the citadel (qui tinamit, Hacaviꜩ v bi). I added the broadening: the old entry whole, then " · Jakawitz — Hacauitz, the mountain and the citadel of that name …; name kept".
+
+### Findings refused (with the reason)
+- R11. **__broaden__ qui k'i 'many' as unnecessary,** since the entry already has "ki — (?) many, diverse". Kept. The mt differs (k'i against ki), and 033 pass 2 broadened for a differing mt (choc choq', vcamic wakamik).
+- R12. **__broaden__ petic 'came' as covered by 'coming'.** Kept. The entry is a verbal noun with qui- 'their', and xe petic here is a finished intransitive verb ('they came').
+- R13. **__broaden__ coh (unclear) in coh ꜩicvil as needless.** Kept. None of the existing senses of coh ('we', 'put', 'puma') is offered in U17, and the house records an unexplained use as "(unclear)" (compare ca, ku).
+- R14. **gloss vyau without a mark.** No change. U16's note gives vyau 'his giving' plainly, and its uncertainty sits on xyau, which is marked "(inferred)".
+- R15. **U28 `i` "as our first mothers …" for chire 'for, so that'.** No change. 'as' carries the causal sense that the note gives (chire 'for'), and Brasseur's 'afin de' would force a purpose reading onto completive xe- verbs.
+- R16. **vꜫaꜫal gloss mentioning the r-shaped tresillos (a fact of this one occurrence).** No change. The glossary already records letter readings in entries (tic: "the t read with Brasseur where the MS looks like h").
+
+Pass 2: units 0 major / 2 minor / 1 style; gloss 0 major / 6 minor / 1 style (2 entries changed, 4 broadenings dropped, 1 corrected, 1 added); 6 refused. Broadenings kept: 11 of 15, plus 1 added = 12 (qui, cahau, choco, coh, vvachinel, pich, petic, vnimal, chuxic, xchoc, culuba, hacaviꜩ).
+
+## House rows
+
+For conventions.md's house renderings table. These are the drafter's candidates as reviewed, with pass 1's three adjustments: catol ꜩih 'the judge' with no (?); Coaviquib "kept as written"; and the xcobic row added.
+
+| ahauarem; retal ahauarem (034) | lordship; sign lordship | the lordship; the sign of lordship (mt ajawarem) | kingship, royalty |
+| ꜭaholaxel (034) | begotten-sons | sons and heirs (mt k'ajolaxel) | princes |
+| mamaxel, cahauixel (034) | grandfathered-ones, fathered-ones | grandfathers and fathers (mt mamaxel, kajawixel) | ancestors, patriarchs |
+| Nacxit (034) | Nacxit | Nacxit (mt Nakxit; Brasseur's Quetzalcoatl in the note only) | Quetzalcoatl in `i` |
+| catol ꜩih (009, 034) | cutter of-word | the judge (mt q'atol tzij; 034's (?) is for the open o of the hand, not the word) | — |
+| Ahpop, Ahpop Camha; ahpopol, camhail (034) | titles kept; ahpop-office, ahpop camha-office | the Ahpop and the Ahpop Camha; the office of Ahpop and of Ahpop Camha (mt Ajpop, Ajpop Kamja, ajpopol, kamjail) | king, viceroy |
+| vvachinel (rahauarem) (034) | its-showing(?) | all that showed (his lordship) (?) | insignia as certain |
+| the insignia (034) | Brasseur's sense, marked (shade(?), seat(?), flute(?) …); the unknown words kept | canopy (?), throne (?), flutes (?), chamcham drum (?), tatil canabah, coloured earths (?), tzicvil and coh tzicvil, balms (?), jaguar head, bird (?), deer, macutax, tot shells (?), tatam, k'uz (?), trumpets (?), caxcon, chiyom, aztapulul, a heron-feather standard (?) | — |
+| Chi Quix (034) | Chi Quix | Chi Quix, glossed once 'At the Thorns' (mt Chi K'ix) | Among the Thorns as the name |
+| Chichac, Humetaha, Culba Cavinal (034) | names kept | names kept (mt Chichak, Jumetaja, Kulb'a Kawinal; Brasseur's glosses in the note only) | — |
+| Coaviquib (034) | Coaviquib | Coaviquib, kept as written (as 025 Cauiquib, 033 Caviquib; mt Koawikib') | Caviquib in `i` |
+| naht … xqui ban (030, 034) | far they-did-it | they spread far (?) (034; 030 'Far off they did it') | — |
+| xcobic, xe cobic (033, 034) | it-was-cob(?), they-cob(?) | set apart (?) (mt xkob'ik, kob'ik; 034's note gives Brasseur's possible 'changing the names') | designated as certain |

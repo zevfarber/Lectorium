@@ -275,6 +275,19 @@ Ximénez's paragraphs and headings.
 | qui xoquil, cal cual (033) | their-wives, their-children their-sons | their wives and their children (mt ki xoqil kal k'wal) | — |
 | ca chui, ox chui (033) | two chuy, three chuy | two chuy, three chuy (?) (Brasseur's 8000 in the note only) | 16,000 / 24,000 in `i` |
 | Cahaual Queh (033) | Lord-of Deer | the Lord of the Deer (?) | King of the Deer |
+| ahauarem; retal ahauarem (034) | lordship; sign lordship | the lordship; the sign of lordship (mt ajawarem) | kingship, royalty |
+| ꜭaholaxel (034) | begotten-sons | sons and heirs (mt k'ajolaxel) | princes |
+| mamaxel, cahauixel (034) | grandfathered-ones, fathered-ones | grandfathers and fathers (mt mamaxel, kajawixel) | ancestors, patriarchs |
+| Nacxit (034) | Nacxit | Nacxit (mt Nakxit; Brasseur's Quetzalcoatl in the note only) | Quetzalcoatl in `i` |
+| catol ꜩih (009, 034) | cutter of-word | the judge (mt q'atol tzij; 034's (?) is for the open o of the hand, not the word) | — |
+| Ahpop, Ahpop Camha; ahpopol, camhail (034) | titles kept; ahpop-office, ahpop camha-office | the Ahpop and the Ahpop Camha; the office of Ahpop and of Ahpop Camha (mt Ajpop, Ajpop Kamja, ajpopol, kamjail) | king, viceroy |
+| vvachinel (rahauarem) (034) | its-showing(?) | all that showed (his lordship) (?) | insignia as certain |
+| the insignia (034) | Brasseur's sense, marked (shade(?), seat(?), flute(?) …); the unknown words kept | canopy (?), throne (?), flutes (?), chamcham drum (?), tatil canabah, coloured earths (?), tzicvil and coh tzicvil, balms (?), jaguar head, bird (?), deer, macutax, tot shells (?), tatam, k'uz (?), trumpets (?), caxcon, chiyom, aztapulul, a heron-feather standard (?) | — |
+| Chi Quix (034) | Chi Quix | Chi Quix, glossed once 'At the Thorns' (mt Chi K'ix) | Among the Thorns as the name |
+| Chichac, Humetaha, Culba Cavinal (034) | names kept | names kept (mt Chichak, Jumetaja, Kulb'a Kawinal; Brasseur's glosses in the note only) | — |
+| Coaviquib (034) | Coaviquib | Coaviquib, kept as written (as 025 Cauiquib, 033 Caviquib; mt Koawikib') | Caviquib in `i` |
+| naht … xqui ban (030, 034) | far they-did-it | they spread far (?) (034; 030 'Far off they did it') | — |
+| xcobic, xe cobic (033, 034) | it-was-cob(?), they-cob(?) | set apart (?) (mt xkob'ik, kob'ik; 034's note gives Brasseur's possible 'changing the names') | designated as certain |
 
 ## Notes (`n`)
 

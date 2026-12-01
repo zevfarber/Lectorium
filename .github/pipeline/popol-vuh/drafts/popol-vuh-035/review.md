@@ -85,3 +85,76 @@ source/established/popol-vuh-035.txt, `ruq` → `ruꜭ` (5 places, ¶2 ×2, ¶12
 comes only from the cut. mt for U37 and U39 is now xech'a (one word where there were two). The U3 note on ruq
 is cut down to "ruꜭ 'with' (toggle ruk'), as in the other parts", and U37's "xe cha 'they said'" becomes
 "xeꜭha 'they said' (published)". 1023 words (was 1025).
+
+## Pass 2
+
+### Checks run
+- **units.json, read again in full (68 units, after the re-pin).** I checked every grammar label in the notes against its form, `l` word by word against the K'iche', `l` against `i` for sense and force, and the couplets in `i` (all still couplets). Pass 1's fixes landed as described (changes 1–13). The post-re-pin edits read right: U3's note now says only "ruꜭ 'with' (toggle ruk'), as in the other parts"; U37's note has "xeꜭha 'they said' (published)"; U37 and U39 have mt xech'a, one token for one word. Two notes still had the old ruq (U31, U43; P1). Both README 5b notes (U31, U56) open in the house formula.
+- **mt, by script, against every published mt (001–034, case ignored).** One form differs from every published value, cucah kuk'aj (U35), and it stands by pass 1 R2. Where a form has several published values, the choice fits the sense in each case (ca ka/qa; xcah xqaj/xkaj; cam/xcam kam; chi chi/chik; qui k'i in U22, U45, U47, U57; quetal qetal; vi wi' in U46; v xe xe' in U25, U50). The new forms follow the letter rule and the house, as pass 1 found.
+- **House renderings.** These hold, as pass 1 found. Every `i` has K'iche' for the people (pass 1 change 3), but three notes still glossed the people in English as "the Quiche" (P2).
+- **Brasseur.** I spot-checked quotations against the OCR ('on pulvérisa leur', 'Unissons-nous', 'Et longtemps ils firent', 'ruiné et livré à l'opprobre', 'classées chacune', 'se jalousaient', 'Un grand nombre également', 'le prince (des prêtres) de Hacavitz'). All hold.
+- **gloss.json, every entry (111 + 18 broadenings).** By script: the keys are exactly novel-forms.json's, the file loads, and every head equals the mt the units give the token (the case differs only where the token opens a sentence). Every `__broaden__` value begins with the published entry, verbatim, followed by " · ". By hand, I checked each meaning against `l`, `i` and the note, each morphology label against the note, and each mark against the note's wording. No meaning contradicts the units, and no root or label is invented. Three marks were lighter than the units (G1–G3), and one broadening adds no new sense (G4).
+- **Known forms not broadened.** I compared all known forms against their published entries and this part's use. All of the following are covered: qui (k'i 'many' is published since 034), xcah, cam, tih, culel ('spouse (?)'), tem, vachin, choc, xcocotah, quixic, xoher, chuvi, que, vi (wi'), hacauiꜩ (R-G2), caha (R-G1), rahaual (R-G3).
+
+### Changes (unit/entry · field · severity · what was wrong · what was done)
+
+Units (units_src.py, 7 exact, asserted-unique replacements). make_units.py printed `OK: 68 units, 28 paragraphs, 1023 words, longest 33 (U56); paragraph starts at U1, 3, 5, 7, 10, 13, 16, 18, 21, 24, 26, 29, 32, 34, 37, 39, 42, 45, 47, 50, 53, 55, 57, 60, 62, 63, 66, 68`. No mt and no `t` changed.
+
+- P1. **U31, U43 · n · minor.** After the re-pin, `t` reads ruꜭ, but the notes still said "ruq 'with' (U3; toggle ruk')" and "ruq 'with', twice". A reader would look for a ruq that is no longer in the text. Both now read ruꜭ.
+- P2. **U19, U24, U26 · n · style.** The English glosses in the notes kept "the Quiche" ('that the face of the Quiche be lost', 'the name and standing of the Quiche', 'the face of the lord of the Quiche', 'the Quiche lord'), against the K'iche' of `l` and `i` (pass 1 change 3). The English is now K'iche' in all four. Bare manuscript forms (v vach Quiche, Quiche ahau, "the name Quiche") are untouched.
+- P3. **U27 · i · style.** "They were all lords of spirit power (?)" put the mark on naual, which is the house word and certain. The doubt is Humah 'all alike' (published, inferred; `l` "All-alike(?)"). Now "They were all (?) lords of spirit power".
+
+gloss.json (edited by script; still 111 keys = novel-forms.json, loads as JSON):
+
+- G1. **xenahic · mark · minor.** It was unmarked, but `l` (U17, U26) has "its-taking-root(?)" and the analysis is built after Brasseur's 'l'origine'. Now "(inferred) taking root, beginning".
+- G2. **xenahinac · mark · style.** It was unmarked, although it is built on xenahic. Now "(inferred) had taken root", in line with G1.
+- G3. **xcob · mark, morphology · minor.** It had "(?) were set apart … here with no ending". The published xcobic, which it builds on, reads "(guess) … designated; not understood" (034 pass 2 G1), and "here" pinned the entry to a line. Now "(guess) were set apart, designated; not understood; x- completive + cob, the cob of xcobic and xe cobic, with no ending …", and Brasseur's 'imposer les noms' is kept.
+- G4. **__broaden__ vchuch · dropped · minor.** In Vchuch Camha the word is still 'its mother' (`l` "His-mother Camha", U61, U64), which the published "uchuch — its mother" covers. A word inside a title is not a new sense, and Brasseur's 'Majordome' for the whole title belongs in the note (where it is), not in the glossary. (camha's broadening is kept: its published entry names only the title Ahpop Camha, which would mislead at Nima Camha and Cale Camha.)
+
+### Findings refused (with the reason)
+- R14. **U2 `i` "their glory" for bare ꜫaꜫal ('they tried out glory').** No change. English needs a determiner here, the subject is the lords, and Brasseur has 'leur puissance'. Unlike pass 1's change 5 (U37), the possessive does not change who is meant.
+- R15. **U11 qui in maha qui ca nuc maih oc is left unexplained in the note.** No change. `l` gives "they", which is the published "ki — they (inferred)", and the line already carries two marks.
+- R16. **U64 `i` "the Nim Chocoh of the Nihaibab" beside U61 "the Nim Chocoh Cavec".** No change. Cavec is a lineage name kept bare (house, 031). Nihaibab is the plural house name, which `i` renders "of the Nihaibab" throughout (U6, U63, U65).
+- R-G1. **__broaden__ caha 'orgies (?)' (drafter's list).** Not added. The published "kaja — meaning not known (a guess)" covers U33, where `i` keeps the word ("the caha (?)"). Brasseur's 'orgies' is in the note.
+- R-G2. **__broaden__ hacauiꜩ for Ahau Hacauiꜩ (U66).** Not added. The word still names the god inside the title ('the lord of Hacauitz'), which the published entry covers. aulix is broadened because Aulix stands alone as a title.
+- R-G3. **__broaden__ rahaual 'its lord' (singular, U24).** Not added. The published singular uses (022 U39 'the-lord of-Xibalba', 034 U12) stand under the same entry. Number is not a new sense of r- + ajaw + -al.
+- R-G4. **gloss xnuc unmarked against `l` "it-was-arranged(?)" (U55).** No change. nuc 'arrange' is certain and published. The doubt in the line is on maihinac, which is marked.
+
+Pass 2: units 0 major / 1 minor / 2 style (P1 counts as one change in two units); gloss 0 major / 3 minor / 1 style (3 entries changed, 1 broadening dropped); 7 refused. Broadenings kept: 17 of 18 (izmachi, colehe, naht, amac, canab, cucah, maih, ꜫaꜫ, chuvach, cucumaꜩ, ral, aulix, camha, xu, vach, chirih, biyh).
+
+## House rows
+
+These rows are for conventions.md's house renderings table. They are the drafter's candidates as reviewed in both passes, with these changes:
+- the ruq row is dropped, because the re-pin restored ruꜭ;
+- the teleche row's `l` now follows U20;
+- an amac 'peace (?)' row is added;
+- the naht row replaces the existing 034 row.
+
+| naht … xqui ban (030, 034, 035) | far they-did-it | they spread far (?) (034); they stayed a long time (?) where time is meant (035; 030 ca v naht 'only much later') | — |
+| Chi Izmachi, Izmachi (034, 035) | At Izmachi | Izmachi (glossed once 'At the Beard'; mt Chi Ismachi') | Chitzmachi, translating the name |
+| Cumarcaah (035) | Cumarcaah | Cumarcaah (mt Q'umarkaaj; Ximénez's etymology via Brasseur in the note only) | Utatlan, Gumarcaah |
+| Cotuha; Iztayul / Ztayul; Conache (035) | names kept | Cotuha; Iztayul and Ztayul as written; Conache (mt Kotuja, Istayul / Stayul, Konache) | normalising Ztayul |
+| Beleheb Queh (035) | Beleheb Queh | Beleheb Queh, glossed once 'Nine Deer' (mt B'elejeb' Kej) | — |
+| Cucumaꜩ, the lord (035) | Q'ucumatz | Q'ucumatz (the lord who bears the god's name; mt Q'ukumatz) | Gucumatz |
+| nimha (035; 025 nim ha) | great-house | the great houses (mt nimja) | palaces |
+| huvinac cahib (chi nimha) (035) | one-score four | twenty-four (great houses) (mt juwinaq kajib') | — |
+| xahauar, xe ahauar, xahauaric (035) | he-became-lord | reigned (mt xajawar, ajawar, xajawarik) | became king |
+| ꜫaꜫal, tepeual (035; 027 tepeval) | glory, majesty | glory and majesty (mt tepewal) | — |
+| moxvachinic, ꜫaꜫvachinic; qui moxvachibal; xe ꜫacvachin (035; 014 ꜫaꜫvachibal) | mox-facing(?), fire-facing(?); envy(?); they-envied(?) | envy (?), jealousy (?); their envy (?); envied (?) one another | — |
+| chaoh, yuhuh; v ꜭhaohil (035) | quarrel(?), tumult(?) | quarrel (?), tumult (?) (mt chaoj, yujuj; ch'aojil only where the hand has the cuatrillo) | — |
+| xa zac, xa amac (035) | only light, only amac(?) | only light, only peace (?) (v xe zac, v xe amac in the same part keeps the house 'the nations') | nation (in this pair) |
+| xenahic, xenahinac (035) | its-taking-root(?) | the beginning, took root (mt xenajik, xenajinaq) | cradle |
+| pocob labal; pocobaxic (035) | shield war; being-shielded | the shield of war; the fortifying (?) (mt pokob'axik) | — |
+| puzunic (035) | sacrificing | the sacrificing (mt pusunik; house puz) | immolation |
+| teleche vinac; xe telechexic, xe canabix (035) | captive people; taken-captive(?), made-captive(?) | the captives; taken captive (?), made prisoners (?) | slaves |
+| zivan tinamit (035) | ravine citadel | the ravines and the citadel | fortress |
+| naual ahauab (035) | spirit-power lords | lords of spirit power (as e naual vinac) | magician kings |
+| rahil canab, rahil mial; anam, mial (035) | its-price canab(?), its-price daughter | the price (?) of sisters (?), the price (?) of daughters (Brasseur's 'sœurs', marked) | bride-price as certain |
+| cuquiya / cuquia (035) | their-drink | their drink (mt kuk'iya, kuk'ia) | — |
+| camouabal (035; 027 camovabal) | our-thanksgiving | our thanksgiving (mt k'amowab'al) | — |
+| Ca culel quib (035) | our-spouse ourselves | Let us be joined (?) to one another | Let us unite |
+| Señor Obispo (035) | Lord Bishop | the Lord Bishop (Spanish kept in mt) | — |
+| the Cauiquib, Nihaibab, Ahau Quiche and Zaquic titles (035) | transparent parts glossed, the rest kept | kept in K'iche' (the Ahpop, the Ah Tohil, the Nim Chocoh Cavec, the Popol Vinac Chituy, the Lolmet Quehnay, the Vchuch Camha, the Ahau Q'alel, the Cale Camha, the Yacolatam Vtzam Pop Zaclatol, the Tzutuha …); Brasseur's French in the note only, marked | Brasseur's 'Grand-Élu', 'Ministre', 'Majordome' in `i` |
+| Ꜫalel (Ꜫalel Ahau, Ahau Ꜫalel, Ꜫalel Zaquic); Cale Camha (035) | Q'alel; Cale | the Q'alel Ahau, the Ahau Q'alel, the Q'alel Zaquic; the Cale Camha (plain c, as written) (mt Q'alel; Kale) | Galel |
+| Zaquiquib, Zaquic (035) | names kept | the Zaquiquib, Zaquic (mt Saqikib', Saqik) | Zakik |
+| colehe v nimha (035) | in-order(?) its-great-house | their great houses in order (?) (mt kolej) | — |

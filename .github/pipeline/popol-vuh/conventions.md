@@ -286,8 +286,35 @@ Ximénez's paragraphs and headings.
 | Chi Quix (034) | Chi Quix | Chi Quix, glossed once 'At the Thorns' (mt Chi K'ix) | Among the Thorns as the name |
 | Chichac, Humetaha, Culba Cavinal (034) | names kept | names kept (mt Chichak, Jumetaja, Kulb'a Kawinal; Brasseur's glosses in the note only) | — |
 | Coaviquib (034) | Coaviquib | Coaviquib, kept as written (as 025 Cauiquib, 033 Caviquib; mt Koawikib') | Caviquib in `i` |
-| naht … xqui ban (030, 034) | far they-did-it | they spread far (?) (034; 030 'Far off they did it') | — |
+| naht … xqui ban (030, 034, 035) | far they-did-it | they spread far (?) (034); they stayed a long time (?) where time is meant (035; 030 ca v naht 'only much later') | — |
 | xcobic, xe cobic (033, 034) | it-was-cob(?), they-cob(?) | set apart (?) (mt xkob'ik, kob'ik; 034's note gives Brasseur's possible 'changing the names') | designated as certain |
+| Chi Izmachi, Izmachi (034, 035) | At Izmachi | Izmachi (glossed once 'At the Beard'; mt Chi Ismachi') | Chitzmachi, translating the name |
+| Cumarcaah (035) | Cumarcaah | Cumarcaah (mt Q'umarkaaj; Ximénez's etymology via Brasseur in the note only) | Utatlan, Gumarcaah |
+| Cotuha; Iztayul / Ztayul; Conache (035) | names kept | Cotuha; Iztayul and Ztayul as written; Conache (mt Kotuja, Istayul / Stayul, Konache) | normalising Ztayul |
+| Beleheb Queh (035) | Beleheb Queh | Beleheb Queh, glossed once 'Nine Deer' (mt B'elejeb' Kej) | — |
+| Cucumaꜩ, the lord (035) | Q'ucumatz | Q'ucumatz (the lord who bears the god's name; mt Q'ukumatz) | Gucumatz |
+| nimha (035; 025 nim ha) | great-house | the great houses (mt nimja) | palaces |
+| huvinac cahib (chi nimha) (035) | one-score four | twenty-four (great houses) (mt juwinaq kajib') | — |
+| xahauar, xe ahauar, xahauaric (035) | he-became-lord | reigned (mt xajawar, ajawar, xajawarik) | became king |
+| ꜫaꜫal, tepeual (035; 027 tepeval) | glory, majesty | glory and majesty (mt tepewal) | — |
+| moxvachinic, ꜫaꜫvachinic; qui moxvachibal; xe ꜫacvachin (035; 014 ꜫaꜫvachibal) | mox-facing(?), fire-facing(?); envy(?); they-envied(?) | envy (?), jealousy (?); their envy (?); envied (?) one another | — |
+| chaoh, yuhuh; v ꜭhaohil (035) | quarrel(?), tumult(?) | quarrel (?), tumult (?) (mt chaoj, yujuj; ch'aojil only where the hand has the cuatrillo) | — |
+| xa zac, xa amac (035) | only light, only amac(?) | only light, only peace (?) (v xe zac, v xe amac in the same part keeps the house 'the nations') | nation (in this pair) |
+| xenahic, xenahinac (035) | its-taking-root(?) | the beginning, took root (mt xenajik, xenajinaq) | cradle |
+| pocob labal; pocobaxic (035) | shield war; being-shielded | the shield of war; the fortifying (?) (mt pokob'axik) | — |
+| puzunic (035) | sacrificing | the sacrificing (mt pusunik; house puz) | immolation |
+| teleche vinac; xe telechexic, xe canabix (035) | captive people; taken-captive(?), made-captive(?) | the captives; taken captive (?), made prisoners (?) | slaves |
+| zivan tinamit (035) | ravine citadel | the ravines and the citadel | fortress |
+| naual ahauab (035) | spirit-power lords | lords of spirit power (as e naual vinac) | magician kings |
+| rahil canab, rahil mial; anam, mial (035) | its-price canab(?), its-price daughter | the price (?) of sisters (?), the price (?) of daughters (Brasseur's 'sœurs', marked) | bride-price as certain |
+| cuquiya / cuquia (035) | their-drink | their drink (mt kuk'iya, kuk'ia) | — |
+| camouabal (035; 027 camovabal) | our-thanksgiving | our thanksgiving (mt k'amowab'al) | — |
+| Ca culel quib (035) | our-spouse ourselves | Let us be joined (?) to one another | Let us unite |
+| Señor Obispo (035) | Lord Bishop | the Lord Bishop (Spanish kept in mt) | — |
+| the Cauiquib, Nihaibab, Ahau Quiche and Zaquic titles (035) | transparent parts glossed, the rest kept | kept in K'iche' (the Ahpop, the Ah Tohil, the Nim Chocoh Cavec, the Popol Vinac Chituy, the Lolmet Quehnay, the Vchuch Camha, the Ahau Q'alel, the Cale Camha, the Yacolatam Vtzam Pop Zaclatol, the Tzutuha …); Brasseur's French in the note only, marked | Brasseur's 'Grand-Élu', 'Ministre', 'Majordome' in `i` |
+| Ꜫalel (Ꜫalel Ahau, Ahau Ꜫalel, Ꜫalel Zaquic); Cale Camha (035) | Q'alel; Cale | the Q'alel Ahau, the Ahau Q'alel, the Q'alel Zaquic; the Cale Camha (plain c, as written) (mt Q'alel; Kale) | Galel |
+| Zaquiquib, Zaquic (035) | names kept | the Zaquiquib, Zaquic (mt Saqikib', Saqik) | Zakik |
+| colehe v nimha (035) | in-order(?) its-great-house | their great houses in order (?) (mt kolej) | — |
 
 ## Notes (`n`)
 

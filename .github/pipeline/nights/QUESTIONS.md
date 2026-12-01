@@ -2657,3 +2657,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P991L10 عل يدة (اَمَا نهيتك مرارا عل يدة) is kept as printed (two words) and translated as a likely slip for عديدة, ʿadīdatan ('time and again'): ل for د plus a stray space. Not entered in emend.json because the correction would join two printed tokens and the alternative (ʿalā yadih, 'at his hand') is not impossible; the note gives both. If you want it treated as a clear misprint, it is one emend entry plus a note change.
 - P989L19 الزكايب kept as printed; note and translation take it as a likely slip for الركايب, 'stirrups' (ز for ر), and say so. P989L14 زوالا read as spoken 'a figure glimpsed'; P989L22 حجره as ḥijr, 'mare'.
 - Transliteration of بالله / لله: this night writes bi-Allāhi, li-Allāhi (the never-elide rule, and the majority form across the published nights); Night 254 has li-llāh. Decided meanwhile: bi-Allāh/li-Allāh. Nothing waits on the owner.
+
+## Night 256 (P991L16–P995L16, published 2026-12-01, unattended)
+- Library label: `Night 256 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–255.
+- Emended (emend.json): P991L16 والحمسون→والخمسون (night ordinal); P992L10 الازنّة→الازقّة (ن for ق, 'the lanes', beside الدهاليز); P994L16 بالجُدام→بالجُذام (as P993L05, P993L13).
+- Proposed by a drafter and not emended: P993L22 (verse) وَمَانِي, kept as printed with its marks; the note reads wa-mā fī ('and what is in') and names wa-man fī as possible. One emend entry and a note change if you want it corrected.
+- Doubtful, kept as printed with a note: P995L06 ما بقي لي تعود معك (read taʿawwud; قعود possible, as in Night 253); P995L04 ودور الحق (read as the verb dawwara, noun dawr possible); P994L15 فانفرق المعصم فرقتين (sense uncertain); spoken forms مبتل, ينكد, لعلا kept.
+- The wedding night (P994L20–P995L04) is told in bawdy puns on Cairo's gates and markets (Bāb al-Kharq, Bāb al-Shaʿriyya, Bāb al-Futūḥ, the weekday markets). It is between consenting adults; it was translated frankly with the double meanings explained in the notes, and nothing was omitted.
+- Two verse notes say the lines are 'commonly given to al-Mutanabbī' (P994L03–04, P994L12–13); the attributions are from the drafters' knowledge, not checked against a source.
+- Night 257 is not yet complete (archive ends at P997); the next firing transcribes. Nothing waits on the owner.

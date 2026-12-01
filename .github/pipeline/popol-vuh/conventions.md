@@ -254,6 +254,12 @@ Ximénez's paragraphs and headings.
 | chaha, chahon, chahonic (031) | wash | wash, washing (mt chaja, chajon, chajonik, by the letters) | — |
 | raibal (031) | desire | desire (mt raib'al) | lust |
 | e naual vinac (004, 026, 031) | they spirit-power people | the men / people of spirit power | wizards, prodigious men |
+| puvac (004–006, 027, 032) | silver | silver (mt puwaq; Brasseur's 'métal précieux' only in the notes) | precious metal, gold |
+| chab, pocob (010, 032) | arrow, shield | arrows and shields (mt chab', pokob') | bows (for chab) |
+| camizanel (032) | killer | killers (mt kamisanel; Brasseur's 'soldats' in the note only) | soldiers |
+| yachvach, iachvach (009, 032) | headdress(?) | headdresses (?) (mt yachwach for both spellings) | crowns |
+| coxtun (032) | wall | the wall (mt koxtun) | fortress |
+| banoh ꜩih (032) | deed word | made their word a deed | kept their word |
 
 ## Notes (`n`)
 

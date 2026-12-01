@@ -18,7 +18,7 @@ HINTS = {
 }
 
 BROADEN = {
- 'ꜥwꜣ': "also ꜥwꜣy, robbery, plunder (noun; written with the lasso wꜣ and the arm-like classifier of force; m ꜥwꜣy 'by robbery'; Budge: āuaui, 'destruction')",
+ 'ꜥwꜣ': "also ꜥwꜣy, robbery, plunder (noun; written with the lasso wꜣ, the chick w and two reeds y; m ꜥwꜣy 'by robbery'; Budge: āuaui, 'destruction')",
  'ksi': "also written ksnw (?), with the pot nw and the coil w, the bowing man and the walking legs; nb ksnw 'lord of bowing', the one before whom others bow (Budge: kesenu, 'homage')",
  'sḫm': "also written with the emblem ḫm (R22) first and no bolt s, perhaps the short name ḫm of the same town (Budge reads it Seχem)",
  'ḏr': "plural ḏrw, limits, borders (ḏrw tꜣ 'the limits of the earth', its furthest ends; Budge: t'eru)",
@@ -28,7 +28,7 @@ UNITS = [
 # 0  w197-w200  title of Spell 87
 {'p': True,
  'l': "making · transformations · into · Sata",
- 'i': "[Spell for] taking the form of Sata.",
+ 'i': "Taking the form of Sata.",
  'n': "The papyrus writes this title in red. No rꜣ n 'spell for' is written; Budge supplies '[Chapter of]'. irt ḫprw m 'making transformations into' is the formula of the transformation spells, as in Spell 78: irt is the eye ir with t, the infinitive of iri 'make'; ḫprw 'forms, transformations' is the scarab ḫpr with r as complement and the chick w, with Y1a and a stroke as classifiers (no mummy figure here). The name is the pintail duck sꜣ (G39, approximate) 'son', the land sign tꜣ (N16, approximate; a flat bar with dots under it) and a long serpent (I14, approximate) that classifies it as a snake: sꜣ-tꜣ 'Son of the Earth', said Sa-ta (Budge: Seta). The snake lives in the ground and comes out of it, and so is the earth's son.",
  'words': [
   (197,) + IRT,
@@ -49,8 +49,7 @@ UNITS = [
   (205,) + MXRW,
  ]},
 # 2  w206-w213  I am Sata, long of years, who lies down and is born every day
-{'p': True,
- 'l': "I · Sata · long · of-years · lying-down · being-born · day · every",
+{ 'l': "I · Sata · long · of-years · who-lies-down · who-is-born · day · every",
  'i': "I am Sata, long of years, who lies down and is born every day.",
  'n': "Budge's numeral 2 stands before ink. ink 'I' is the pot (W24) and the basket k with the seated man, the independent pronoun as in the published parts (no water n printed; Budge reads the later form nuk): ink N 'I am N', with no verb. sꜣ-tꜣ is written as in the title, with a stroke after the serpent. ꜣw 'long' is the sign ꜣw (F40, approximate; an arch with curled ends) with w as complement and Y1a: the adjective, with rnpwt 'years' after it, the palm-rib rnp (M4) with t and plural strokes: 'long of years', whose life stretches over many years. sḏr is the folded cloth s, a tied bundle ḏr (M36, approximate) with r as complement and a lion-legged bed with a body on it (A55, approximate) as classifier: 'lie down, spend the night'. ms is the three skins ms (F31) with s as complement and a squatting woman giving birth (B3, approximate) as classifier: msi 'give birth', here 'be born'. Neither verb has a subject written; they are taken as participles describing Sata, 'who lies down, who is born'. Budge supplies '[I]' and '[I am]' and reads them as statements; in line 3 the same verbs come with ·i and ·kwi. rꜥ nb 'every day' is the sun disc rꜥ with a stroke ('day') and the basket nb, 'every' after its noun. The snake lies down in the earth at night and comes out new each morning, like the sun.",
  'words': [
@@ -89,7 +88,7 @@ UNITS = [
 # 5  w225-w228  title of Spell 88
 {'p': True,
  'l': "making · transformations · into · Sobek",
- 'i': "[Spell for] taking the form of Sobek.",
+ 'i': "Taking the form of Sobek.",
  'n': "The papyrus writes this title in red. irt ḫprw m as in the title of Spell 87 (Budge again supplies '[Chapter of]'). sbk is the folded cloth s, the foot b, the reed i and the basket k, with a crocodile lying on a shrine-like base (I4, approximate) as classifier: the name of Sobek, the crocodile god. The reed is not read (Budge: sebàk). Budge renders 'a crocodile'; the classifier on its base marks the sacred animal, the god in crocodile form, and the speech that follows calls him 'the crocodile'. Sobek was the god of the waters and their crocodiles, feared for his strength.",
  'words': [
   (225,) + IRT,
@@ -110,8 +109,7 @@ UNITS = [
   (233,) + MXRW,
  ]},
 # 7  w234-w237  I am the crocodile in the midst of his terror
-{'p': True,
- 'l': "I · the-crocodile · in-the-midst-of · terror-his",
+{ 'l': "I · the-crocodile · in-the-midst-of · terror-his",
  'i': "I am the crocodile who dwells in his terror.",
  'n': "Budge's numeral 2 stands before ink. msḥ 'the crocodile' is the crocodile sign alone, a logogram (Budge: emsuḥ). ḥry-ib is the face ḥr and the heart ib, 'what is upon the heart', the middle: here the epithet 'who is in the midst of'. nrw·f 'his terror' is water n, r and the chick w, a beaked coil (G54, approximate) and the low sign U15 over plural strokes as classifiers, then the horned viper ·f 'his', the suffix of the third person: nrw 'fear, terror'. Whose terror is not said; most simply the terror the crocodile spreads around itself, in which it lives. The crocodile lurking in the water, unseen and feared, is a picture of hidden power.",
  'words': [
@@ -156,7 +154,7 @@ UNITS = [
 # 11  w253-w258  the Osiris Ani is the lord of bowing in Sekhem
 {'l': "the-Osiris · Ani · the-lord · of-bowing · in · Sekhem",
  'i': "The Osiris Ani is the lord before whom one bows in Sekhem.",
- 'n': "Wsir ꜣny 'the Osiris Ani' takes the place of ink: a sentence with a noun and no verb, 'the Osiris Ani (is) lord of bowing'. ksnw as in line 3, with a stroke in place of the legs and plural strokes. m 'in' is written with the sign m (Aa15) alone. The town is written here with a double-pointed emblem (coded R22, approximate), the sign ḫm, first, then the placenta ḫ, Aa15 for m, the low sign with a loop (Aa13, approximate) and the town and house signs: no bolt s is written. Read as it stands, ḫm, the short name of Letopolis; or the scribe has dropped the s of sḫm; either way it is the town of line 3 (Budge: Seχem). Spell 88 ends here: the dead man, who has said 'I am' of the crocodile, now names himself in the third person as its lord.",
+ 'n': "Wsir ꜣny 'the Osiris Ani' takes the place of ink: a sentence with a noun and no verb, 'the Osiris Ani (is) lord of bowing'. ksnw as in line 3, with a single stroke in place of the legs and the plural strokes. m 'in' is written with the sign m (Aa15) alone. The town is written here with a double-pointed emblem (coded R22, approximate), the sign ḫm, first, then the placenta ḫ, Aa15 for m, the low sign with a loop (Aa13, approximate) and the town and house signs: no bolt s is written. Read as it stands, ḫm, the short name of Letopolis; or the scribe has dropped the s of sḫm; either way it is the town of line 3 (Budge: Seχem). Spell 88 ends here: the dead man, who has said 'I am' of the crocodile, says the same of himself in the third person, under his own name.",
  'words': [
   (253,) + WSIR,
   (254,) + ANI,

@@ -2685,3 +2685,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json): P999L09 and P999L15 امرة→امره (ة for the pronoun ه); P1000L22 الاجمال→الاحمال ('the loads'; the transcription had flagged the dot as low confidence, but no other reading fits); P1002L01 جرف→جرى.
 - Doubtful, kept as printed with a note: P1000L15 غير هذه الخمسين حملا (taken as 'these fifty loads in place of those'; 'besides these' possible); P1001L10 فكان فيها القاضية (al-qāḍiya, 'the end', i.e. death); نظاما pointed niẓām as in Night 257; كرك سمور pointed kurk (Turkish kürk). The letter's dowry is fifty thousand dinars where Night 257 had ten thousand; kept as printed and noted.
 - Glossary entries rewritten deliberately: مَالَهُ (led with mā lahu; now māl + -hu first, homograph kept) and زُبَيْدَةُ (led with Hārūn al-Rashīd's wife; now Zubayda al-ʿŪdiyya first). Nothing waits on the owner.
+
+## Night 259 (P1002L04–P1004L09, published 2026-12-01, unattended)
+- Library label: `Night 259 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–258.
+- Emended (emend.json): P1003L02 ولا علم الناس فضلك → عدم (the blessing lā ʿadima al-nāsu faḍlaka, 'may people never lack your grace'; ل for د).
+- Doubtful, kept as printed with a note: P1003L09 بعلاوالدين (wāw for the hamza of ʿAlāʾ, read as a spoken spelling; could be a misprint); P1002L16 هانى (Hāniʾ without hamza); P1004L01 للمشا علي split, read li-al-mashāʿilī (the crier); P1003L07 العشرة اطباق (article on the number, spoken order); verse P1003L11 كُلَّ يَوْمِ, بِاِجْلَالِ printed with plain kasra where the metre/sense wants tanwīn.
+- dīwān is rendered 'court' throughout this night, as in the existing glossary entry. Nothing waits on the owner.
+- Night 260 is not yet complete (archive ends at P1005); the next firing transcribes.

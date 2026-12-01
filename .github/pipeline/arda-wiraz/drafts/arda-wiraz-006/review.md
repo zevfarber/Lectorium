@@ -50,3 +50,35 @@ Counts: major 1, minor 13, style 4.
 2. rōšnāg written lwcnʾk (the type has c). The reading is for the sense only.
 3. burzāg(?), bwlcʾk.
 4. drust dil tō / dil tō (§10.7, §10.9) as a salutation or an oath: the text is corrupt by Haug's own account.
+
+## Pass 2
+
+Reviewer pass 2 (strongest model). Edits applied by script to units.json and gloss.json (json load/dump, ensure_ascii=False, indent 1). Coverage script: every t form of this part (lowercased and stripped of punctuation, split as the reader splits) is either in glossary-base.json or in gloss.json. No new entry duplicates a base entry, and every new entry is used. All five broadened entries keep the old entry whole, followed by " · " and the new reading. No entry states a spelling or a word-sign. The (?) marks match the units (rōšnāg, burzāg, čōb; dil keeps its existing (?) entry). t and w group counts are still equal, and §7.1–10.14 are still complete and in order.
+
+### Changes
+
+- gloss wēnēd · minor · the label "the ending -ēd, here for one person" was tied to one line and did not name the person. -ēd is 3 sg. and 2 pl. · "present, 3 sg. 'sees' or 2 pl. 'you see'; the plural also said to one person"
+- gloss xwānēd · minor · "present, 'you call'" covered only one use of the form · same pattern as wēnēd: 3 sg. 'calls' or 2 pl. 'you call'
+- 8.3, 9.5 · i · minor · "whose souls are these?" renders kē hēnd "who are they" as a possessive · "and who are these souls?"
+- gloss rasīdom · style · the label did not say how the form is built · "past 1 sg., rasīd with -om 'I am': 'I arrived'"
+- gloss sēǰ-ōmand · style · the entry left out "perishable", which the unit's note gives · "full of danger, perishable (sēǰ 'danger, perishing' + -ōmand 'having')"
+- 7.8–7.9 · n · style · "that keeps them at the lowest station" states as fact a cause the text does not give · "that seems to be what keeps them …"
+- 10.6–10.7 · i · style · padīrag āmad was "came out to meet me" here and "came out to receive us" in §10.2 · now "came out to receive me"
+- 10.13–10.14 · i · style · "dark blue" did not match the note and the gloss, which both give kabūd as "blue, grey-blue" · "grey-blue"
+- about · style · "the dead welcome him and Ādur, the fire, and Wirāz trade words" first read as if the dead welcomed Ādur · "where the dead welcome him, and where he and Ādur, the fire, trade words …"
+
+Counts: major 0, minor 3, style 6.
+
+### The glosser's doubts: judged
+
+- homānāg "like" (takes ō): kept. This is the construction in §8.7 and §9.4.
+- sālag "years old": kept (sāl + -ag).
+- dil tō / drust dil tō: not re-glossed. The base entry for dil already carries the (?) and the uncertain phrase.
+- wēnēd, xwānēd: relabelled (see above).
+- nimāyam "I show, I may show": kept. The 1 sg. present covers both uses (tā … nimāyam in §10.12).
+
+### Findings refused
+
+- gloss xwar "present stem as command to one person": kept. It matches the house wording for āy and gōw in the base glossary.
+- gloss u-mān "and us, and to us": kept. It follows the base pattern for u-m and u-šān.
+- 10.3–10.4 · i · "How did you come over here" for a perfect (be mad hē): kept. In English the question reads naturally in the past, and l shows the perfect.

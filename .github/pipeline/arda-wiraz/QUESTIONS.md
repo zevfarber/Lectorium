@@ -40,3 +40,13 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Marked (?): frēh-dādār, wazag-karān (first element uncertain), drōzanān, petyāragān as a name of the demons (§5.13), ēčand and ham-ēstād (§6.2), ma dārēd (§6.8).
 - Spellings from the system, not checked letter by letter on n121–n125: lcštk razištag, wlhlʾn Wahrām, plwhl frawahr, nmʾyym nimāyēm, zʾhm zaxm, slwšw-clnʾm, wltšn wardišn (kept against gardišn).
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-01 · readings left open in chapters 7–10
+- chîbâ (§10.7, 10.9, 10.10, 10.12, 10.14): the type shows c y b ʾ, which is not the spelling of čōb (cwp). It may be an unidentified word-sign ending in A. It is written cybʾ and read čōb(?) "wood" for the sense only, and the notes say so.
+- rôchanâk (§7.2) is written lwcnʾk after the hooked c in the type, and read rōšnāg(?).
+- bûrzâk (§7.3) is read burzāg(?) "exalted", written bwlcʾk.
+- drust dil tō / dil tō (§10.7, §10.9): taken as a greeting and an oath. Haug calls the passage corrupt.
+- §10.12–14: Ādur says the green wood was Wirāz's own, which jars with Wirāz's protest. It is translated as it stands.
+- rasîḍôm is read rasīdom and written lsytwm, with no final stroke, because the ô belongs to the ending -om.
+- Spellings from the system, not checked letter by letter on n125–n131: hwytwk-ds, pʾdk, stl, mhmʾnyh, hwmʾnʾk, hw-ptʾhšʾyyh, cʾhlwm, glwtmʾn, hwlšyt, kpwt, wzlg, ʾp.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

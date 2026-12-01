@@ -2666,3 +2666,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The wedding night (P994L20–P995L04) is told in bawdy puns on Cairo's gates and markets (Bāb al-Kharq, Bāb al-Shaʿriyya, Bāb al-Futūḥ, the weekday markets). It is between consenting adults; it was translated frankly with the double meanings explained in the notes, and nothing was omitted.
 - Two verse notes say the lines are 'commonly given to al-Mutanabbī' (P994L03–04, P994L12–13); the attributions are from the drafters' knowledge, not checked against a source.
 - Night 257 is not yet complete (archive ends at P997); the next firing transcribes. Nothing waits on the owner.
+
+## PDF 1020–1027 (pp. 998–1005, transcribed 2026-12-01, unattended)
+- Nights 258, 259 and 260 print their labels on their own lines; the passes did not flag 259 and 260 as headings, the run set `h` on all three as for earlier labels. Night 260's label (الموفية للستين بعد المائتين) is read by `nights_index.py` without change.
+- P1004L22: both passes read the page's last word as وارثه; the image shows و ا ر, a kasra and ه, no dots of ث, and the next page continues فى التراب ('bury him in the earth'). The run set وارِه from the image (the kasra kept as printed).
+- Misprints kept as printed in the archive, for the publishing run to weigh under rule 5b: P998L01 ولغوم (for ولقوم; one dot), P1001L01 جرف (for جرى, in ايّ شيْ جرف لك), P1000L22 الاجمال (dot under the letter may be a speck; sense wants الاحمال, low confidence).
+- Low-confidence verdicts: verse sukuns on P1000L11–12, P1003L10 بِاِجْلَالِ (marks), P1003L15 واقعده (ق or ت). Nothing waits on the owner; Nights 257–259 are complete and the next firings publish them.

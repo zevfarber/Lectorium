@@ -24,18 +24,19 @@ BROADEN = {
 }
 
 UNITS = [
-# 0  w116-w118  I have come to you
-{'l': "have-come · I · to-you",
- 'i': "I have come to you.",
- 'n': "ii·n·i is the double reed ii (M18) with the reed i as its complement, the walking legs as the classifier of motion, water n and the seated man: the sḏm·n·f of ii 'come'. The n written between the verb and its suffix marks the action as done ('I have come'), and the seated man is the suffix pronoun ·i 'I', which is hung on the end of a verb, a noun or a preposition. Budge prints his χer and θen as two groups; they are joined as one word, ḫr·ṯn. The papyrus writes r over ḫ with the upright roll (Y1a), which is the spelling of rḫ 'know'; read ḫr 'to', as in the same words at line 14 (ii·n·i ḫr·ṯn), where placenta ḫ and mouth r stand in the right order. rḫ·ṯn could only mean 'you know', which gives no sense after ii·n·i; the roll is left as a stray classifier. ḫr is the preposition 'to', used of persons. ·ṯn 'you' (plural) is the tethering rope ṯ, water n and plural strokes, the older spelling of the suffix ·tn, said -tjen as in the supplement to Spell 125. The 'you' are the gods addressed in the first half of the spell: the gods of the West, of the sky and of the hidden dwellings, among whom the speaker asks to be.",
+# 0  w116-w118  I have come, knowing you
+{'l': "have-come-I · knowing · you",
+ 'i': "I have come, knowing you.",
+ 'n': "ii·n·i 'I have come': the double reed ii (M18) with the reed i as complement and the walking legs as classifier, then water n, the n of the sḏm·n·f, and the seated man ·i, as in line 9. Budge reads the next group χer 'to' and joins it to θen ('to you'), but the papyrus writes the mouth r over the placenta ḫ with the roll Y1a, the spelling of rḫ 'know' (as in lines 5 and 11), not ḫr. As it stands it reads rḫ ṯn 'knowing you': rḫ is the stative of 'know' with its ending ·kwi not written (in line 7 only the basket k of it is written), and ṯn is the plural dependent pronoun 'you', the rope ṯ and water n over plural strokes, as in rḫ·kwi ṯn 'I know you' in lines 7 and 10. The scribe may have meant ḫr·ṯn 'to you', which he writes in the same words at line 14 (ii·n·i ḫr·ṯn), and that is how Budge reads it; since what stands also gives good sense, it is translated as written. The 'you' are the gods greeted in the first half of the spell.",
  'words': [
   (116,) + IINI,
-  ([117, 118], 'ḫr·ṯn', 'khertjen', 'p:r p:ḫ d s:·ṯ s:n d', 'ḫr:0-2 ·tn:3-5'),
+  (117, 'rḫ', 'rekh', 'p:r p:ḫ d', 'rḫ:0-2'),
+  (118, 'ṯn', 'tjen', 'p:ṯ p:n d', 'ṯn:0-2'),
  ]},
 # 1  w119-w128  appeared as that god there
-{'l': "appeared · I · as · god · that · there · among · people · living · among · the-gods",
+{'l': "appeared-I · as · god · that · there · among · people · living · among · the-gods",
  'i': "I have appeared as that god who is there among people and lives among the gods.",
- 'n': "ḫꜥ·kwi is the hill with the rays of the rising sun (N28, approximate), which writes ḫꜥ, with U15 for ꜥ as its complement and the roll Y1a, then the basket k, the chick w and a stroke for the seated man: ·kwi, the ending of the stative for 'I'. The stative describes the state the speaker is in, 'I have appeared (in glory)': ḫꜥ is the word for a king rising on his throne and the sun rising on the horizon. m 'as'. nṯr 'god' is the flag with the seated god; Budge transliterates neteru, a plural, but prints one god and translates 'god', and his signs are followed. pwy 'that' is p, w and two reeds, after its noun. im is the reed and the im sign (Z11, crossed planks), the adverb 'there'; it is taken with m rmṯ after it: 'there, among people'. rmṯ is r and the tethering rope ṯ with the seated man and woman and a single stroke for the plural, the classifiers of human beings. ꜥnḫ is the ankh with n and ḫ as complements: the participle 'living', describing the god. nṯrw 'the gods' is the flag with one stroke over three; Budge's numeral 13 stands before it, and line 13 begins there. The speaker claims to be at home in both worlds, on earth among the living and among the gods.",
+ 'n': "ḫꜥ·kwi is the hill with the rays of the rising sun (N28, approximate), which writes ḫꜥ, with U15 for ꜥ as its complement and the roll Y1a, then the stative ending ·kwi 'I' (k, w and a stroke), as in lines 7 and 8: 'I have appeared (in glory)': ḫꜥ is the word for a king rising on his throne and the sun rising on the horizon. m 'as'. nṯr 'god' is the flag with the seated god; Budge transliterates neteru, a plural, but prints one god and translates 'god', and his signs are followed. pwy 'that' is p, w and two reeds, after its noun. im is the reed and the im sign (Z11, crossed planks), the adverb 'there'; it is taken with m rmṯ after it: 'there, among people'. rmṯ is r and the tethering rope ṯ with the seated man and woman and a single stroke for the plural, the classifiers of human beings. ꜥnḫ is the ankh with n and ḫ as complements: the participle 'living', taken as describing the god; it could also go with rmṯ, 'among living people'. nṯrw 'the gods' is the flag with one stroke over three; Budge's numeral 13 stands before it, and line 13 begins there. The speaker claims to be at home in both worlds, on earth among the living and among the gods.",
  'words': [
   (119,) + XAKWI,
   (120,) + M,
@@ -49,11 +50,11 @@ UNITS = [
   (128,) + NTRW,
  ]},
 # 2  w129-w136  strong before you as that god high on his standard
-{'l': "am-strong I · before-you · as · god · that · high · upon · his-standard",
+{'l': "am-strong-I · before-you · as · god · that · high · upon · his-standard",
  'i': "I am strong before you as that god who is high upon his standard.",
- 'n': "wsr·i is the head and neck of a jackal on a stick (F12, approximate), the sign wsr, with s and r as complements, U15 as a classifier (Budge does not read it) and the seated man ·i: the sḏm·f of wsr 'be strong', 'I am strong'. ḫr·ṯn 'before you' is placenta ḫ over mouth r with ·ṯn, here in the right order; ḫr of persons can mean 'with, in the presence of'. m nṯr pwy 'as that god', as in the line before. qꜣ is the hill-slope q (N29), the vulture ꜣ, a man with both arms raised (A28, approximate) and the roll: the classifiers of height and of rejoicing. It is the participle of qꜣi 'be high', 'who is high'. ḥr 'upon' is the face with a stroke. iꜣt·f is the reed, the vulture ꜣ, t and a standard on its pole (R12, approximate) as classifier, with ·f, the horned viper, the suffix pronoun 'his': 'his standard', the pole on which a god's image or emblem was carried and set up. A god raised on his standard is a god shown high for all to see, as the speaker now is among the gods.",
+ 'n': "wsr·i is the head and neck of a jackal on a stick (F12, approximate), the sign wsr, with s and r as complements, U15 as a classifier (Budge does not read it) and the seated man ·i: the sḏm·f of wsr 'be strong', 'I am strong'. ḫr·ṯn 'before you' is the placenta ḫ over the mouth r, the preposition ḫr, used of persons ('to, with, in the presence of'), with ·ṯn 'you' (plural), written with the rope ṯ and said -tjen. m nṯr pwy 'as that god', as in the line before. qꜣ is the hill-slope q (N29), the vulture ꜣ, a man with both arms raised (A28, approximate) and the roll: the classifiers of height and of rejoicing. It is the participle of qꜣi 'be high', 'who is high'. ḥr 'upon' is the face with a stroke. iꜣt·f is the reed, the vulture ꜣ, t and a standard on its pole (R12, approximate) as classifier, with ·f, the horned viper, the suffix pronoun 'his': 'his standard', the pole on which a god's image or emblem was carried and set up. A god raised on his standard is a god shown high for all to see, as the speaker now is among the gods.",
  'words': [
-  (129, 'wsr·i', 'useri', 'p:wsr c:s c:r d s:·i', 'wsr:0-3 ·i:4'),
+  (129, 'wsr·i', 'weseri', 'p:wsr c:s c:r d s:·i', 'wsr:0-3 ·i:4'),
   (130, 'ḫr·ṯn', 'khertjen', 'p:ḫ p:r s:·ṯ s:n d', 'ḫr:0-1 ·tn:2-4'),
   (131,) + M,
   (132,) + NTR,
@@ -86,9 +87,9 @@ UNITS = [
   (147,) + SW,
  ]},
 # 5  w148-w153  I have come to you, appeared on the throne of Ra
-{'l': "have-come · I · to-you · appeared · I · in · the-seat · of-Ra",
+{'l': "have-come-I · to-you · appeared-I · in · the-seat · of-Ra",
  'i': "I have come to you, and I have appeared on the throne of Ra.",
- 'n': "ii·n·i ḫr·ṯn 'I have come to you' (the sḏm·n·f, as at the start of line 12), here with placenta ḫ over mouth r, the right spelling of ḫr; ḫꜥ·kwi 'I have appeared', the stative with ·kwi, as before. m 'in, on'. st is the seat (Q1), which writes st, with t as complement and two strokes; Budge reads them as i (àuseti), but they are not read here: 'seat, throne'. rꜥ is r, U15 for ꜥ and the seated god with the sun-disc on his head (C1) as classifier: Ra, the sun-god, in a direct genitive, 'the seat of Ra'. m st rꜥ can also mean 'in the place of Ra', standing in for him. To appear on the sun-god's throne is to rise as the sun.",
+ 'n': "ii·n·i ḫr·ṯn 'I have come to you' (the sḏm·n·f), here with placenta ḫ over mouth r, the spelling of the preposition ḫr 'to' (of persons); ḫꜥ·kwi 'I have appeared', the stative with ·kwi, as before. m 'in, on'. st is the seat (Q1), which writes st, with t as complement and two strokes; Budge reads them as i (àuseti), but they are not read here: 'seat, throne'. rꜥ is r, U15 for ꜥ and the seated god with the sun-disc on his head (C1) as classifier: Ra, the sun-god, in a direct genitive, 'the seat of Ra'. m st rꜥ can also mean 'in the place of Ra', standing in for him. To appear on the sun-god's throne is to rise as the sun.",
  'words': [
   (148,) + IINI,
   (149, 'ḫr·ṯn', 'khertjen', 'p:ḫ p:r s:·ṯ s:n d', 'ḫr:0-1 ·tn:2-4'),
@@ -98,7 +99,7 @@ UNITS = [
   (153, 'rꜥ', 'Ra', 'p:r p:ꜥ d', 'rꜥ:0-2'),
  ]},
 # 6  w154-w158  I sit upon my seat in the horizon
-{'l': "sit I · upon · my-seat · in · the-horizon",
+{'l': "sit-I · upon · my-seat · in · the-horizon",
  'i': "I sit upon my seat in the horizon.",
  'n': "ḥms·i is a bowl with three points on its rim (N41, approximate), here writing ḥm, the bolt s, a seated figure with arms hanging (A7, approximate; it may be a plain seated man) as the classifier of sitting, and ·i: the sḏm·f of ḥms 'sit', 'I sit'. ḥr 'upon' is the face alone, without its stroke. st·i 'my seat' is the seat with t, the house as classifier (O1) and ·i. im is the reed, the im sign (Z11) and the owl m as complement: taken as the preposition m 'in', written im as in later texts; it could also be the nisba imy 'which is in', with its endings not written ('my seat which is in the horizon'), and the sense is the same. ꜣḫt 'the horizon' is the sun rising between two hills (N27), which writes ꜣḫt, with t as complement and the house as classifier. The horizon is the edge of the sky where the sun rises and sets, the sun-god's own place.",
  'words': [
@@ -109,7 +110,7 @@ UNITS = [
   (158, 'ꜣḫt', 'akhet', 'l:ꜣḫt c:t d', 'ꜣḫt:0-2'),
  ]},
 # 7  w159-w162  I receive offerings upon my altar
-{'l': "receive I · offerings · upon · my-altar",
+{'l': "receive-I · offerings · upon · my-altar",
  'i': "I receive offerings upon my altar.",
  'n': "šsp·i is the sign šsp (O42, approximate), with p as complement, U15 as classifier (as in the Hymn to Ra) and ·i: the sḏm·f of šsp 'receive, accept', 'I receive'. ḥtpwt 'offerings' is the loaf on a reed mat (R4), which writes ḥtp, with t and p as complements, then t, a long loaf (X4, approximate) as classifier and plural strokes: the plural of ḥtpt, spelled as in the part with Spells 86 and 77. ḥr 'upon' is the face with a stroke. ḫꜣwt·i 'my altar' is the altar or offering-table (R1, approximate), which writes ḫꜣwt by itself, with t as complement, a stroke and ·i. The speaker is fed like a god in his temple.",
  'words': [
@@ -119,23 +120,23 @@ UNITS = [
   (162, 'ḫꜣwt·i', 'khauti', 'l:ḫꜣwt c:t d s:·i', 'ḫꜣwt:0-2 ·i:3'),
  ]},
 # 8  w163-w172  I drink setjes at nightfall
-{'l': "drink I · setjes · at-the-head-of · the-evening · as · noble-one · this · of · the-lord · of-mankind",
- 'i': "I drink setjes at nightfall, as this noble one of the Lord of mankind.",
- 'n': "swr·i is the bolt s, a bird with a forked tail (G36, the swallow wr, approximate), r as complement, the reed i, then water and a man with his hand to his mouth (A2) as the classifiers of drinking, and ·i: the sḏm·f of swri 'drink', 'I drink'; Budge's numeral 16 stands before it. The next word is doubtful. It is the bolt s, a long knotted cord (S24, approximate), which writes ṯs, the bolt again as complement, two strokes, a small round jar with spikes (W22, approximate) and a stroke: sṯs, a word not otherwise known in this edition. The jar marks it as a drink, and Budge, with a query, translates 'wine (?)'; it is left untranslated here. The jar stands between sṯs and the next word, and may belong to either. tp mšrw 'at the head of the evening', at nightfall: tp is the head with a stroke; mšrw is the owl m, U15 (Budge reads ā, not read here, as the arm is not read in Spell 15), the pool š (N37, approximate), r, a recumbent lion (E23, approximate), which writes rw, w, and the sky with a star hanging from it (N2, approximate), the classifier of night. m sꜥḥ pn 'as this noble one': sꜥḥ is the bolt s, U15 for ꜥ, the wick ḥ and an ankh-like sign (S34, approximate) as classifier; it is the word for a noble, and for the noble body of a god or of the dead, which Budge renders 'mummy'. pn 'this' is p and n. n nb tmmw 'of the lord of mankind': the preposition n as the genitive, nb, and tmmw, written t, the sledge tm (U15, approximate), m, w, the seated man and woman and a stroke. tmmw 'all people' comes from tm 'complete', the root of the name of Atum, to whom the spell is first addressed; the Lord of mankind is the creator.",
+{'l': "drink-I · setjes · at-the-head-of · the-evening · as · noble-one · this · of · the-lord · of-mankind",
+ 'i': "I drink setjes at nightfall, as this noble one of the lord of mankind.",
+ 'n': "swr·i is the bolt s, a bird with a forked tail (G36, the swallow wr, approximate), r as complement, the reed i, then water and a man with his hand to his mouth (A2) as the classifiers of drinking, and ·i: the sḏm·f of swri 'drink', 'I drink'; Budge's numeral 16 stands before it. The next word is doubtful. It is the bolt s, a long knotted cord (S24, approximate), which writes ṯs, the bolt again as complement, two strokes, a small round jar with spikes (W22, approximate) and a stroke: sṯs, a word not otherwise known in this edition. The jar marks it as a drink, and Budge, with a query, translates 'wine (?)'; it is left untranslated here. The jar stands between sṯs and the next word, and may belong to either. tp mšrw 'at the head of the evening', at nightfall: tp is the head with a stroke; mšrw is the owl m, U15 (Budge reads ā, not read here, as the arm is not read in Spell 15), the pool š (N37, approximate), r, a recumbent lion (E23, approximate), which writes rw, w, and the sky with a star hanging from it (N2, approximate), the classifier of night. m sꜥḥ pn 'as this noble one': sꜥḥ is the bolt s, U15 for ꜥ, the wick ḥ and an ankh-like sign (S34, approximate) as classifier; it is the word for a noble, and for the noble body of a god or of the dead, which Budge renders 'mummy'. pn 'this' is p and n. n nb tmmw 'of the lord of mankind': the preposition n as the genitive, nb, and tmmw, written t, the sledge tm (U15, approximate), m, w, the seated man and woman and a stroke. tmmw 'all people' comes from tm 'complete', the root of the name of Atum, to whom the spell is first addressed; the lord of mankind is probably the creator.",
  'words': [
   (163, 'swr·i', 'sewri', 'p:z p:wr c:r p:i d d s:·i', 'swri:0-5 ·i:6'),
   (164, 'sṯs', 'setjes', 'p:z p:ṯs c:z d d d', 'sṯs:0-5'),
   (165, 'tp', 'tep', 'l:tp d', 'tp:0-1'),
   (166, 'mšrw', 'mesheru', 'p:m d p:š c:r p:rw c:w d', 'mšrw:0-6'),
   (167,) + M,
-  (168, 'sꜥḥ', 'sah', 'p:z p:ꜥ p:ḥ d', 'sꜥḥ:0-3'),
+  (168, 'sꜥḥ', 'seah', 'p:z p:ꜥ p:ḥ d', 'sꜥḥ:0-3'),
   (169, 'pn', 'pen', 'p:p p:n', 'pn:0-1'),
   (170,) + N,
   (171,) + NB,
   (172, 'tmmw', 'tememu', 'c:t p:tm p:m p:w d d d', 'tmmw:0-6'),
  ]},
 # 9  w173-w180  exalted as that noble god, lord of the Great Mansion
-{'l': "exalted I · as · god · that · noble · the-lord · of-the-Mansion · Great",
+{'l': "exalted-I · as · god · that · noble · the-lord · of-the-Mansion · Great",
  'i': "I am exalted as that noble god, the lord of the Great Mansion.",
  'n': "qꜣ·kwi is q, the vulture ꜣ, the man with raised arms (A28, approximate) and the roll, then ·kwi (the basket k, the chick w and a stroke): the stative of qꜣi 'be high', 'I am exalted', with the same ending as ḫꜥ·kwi. Budge's numeral 17 stands inside the word, before ·kwi, and it keeps line 16. m nṯr pwy 'as that god', as before. šps is a noble seated on a chair holding a flail (A51, approximate), which writes šps, the bolt s as complement, two strokes and a long flat sign (Aa13, approximate), taken as classifiers: 'noble', after its noun. nb ḥwt ꜥꜣt 'the lord of the Great Mansion': ḥwt is the enclosure (O6) with t and the house; ꜥꜣt is the column ꜥꜣ (O29, approximate) with U15 for ꜥ, the feminine t and the roll, 'great', agreeing with ḥwt. The Great Mansion is probably the sun's temple at Heliopolis, where Atum was worshipped.",
  'words': [

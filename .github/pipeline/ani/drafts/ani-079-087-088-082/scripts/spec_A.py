@@ -102,9 +102,9 @@ UNITS = [
   (35, 'rḫyt', 'rekhyt', 'c:r c:ḫ c:i c:i l:rḫyt d d', 'rḫyt:0-6'),
  ]},
 # 5  w36-w41  hail to you, lords of pure things
-{'l': "hail · to-your-face · lords · of-things · pure · who-hide · seats",
+{'l': "hail · to-your-face · lords · of-things · pure · hidden · of-seats",
  'i': "Hail to you, lords of pure things, whose seats are hidden!",
- 'n': "Now the speaker turns to the gods as a group. ind-ḥr·tn is written as in line 2, but the suffix is ·tn 'you, your' (plural): t over water n over the three plural strokes, said -ten. nbw 'lords' is the basket nb with the chick w, the plural ending. ḫt 'things' is the placenta ḫ and t over a roll and plural strokes. wꜥb 'pure' is the leg with a jar spouting water (D60, approximate), the logogram wꜥb, with three water lines as classifier (Budge: āb): ḫt wꜥb, 'pure things', the clean offerings. ḥꜣpw is a plant (M16, approximate) for ḥꜣ with the vulture ꜣ as complement, the mat p, the chick w and a fringed cloth (S28, approximate) and a stroke as classifiers: the plural participle of ḥꜣp 'hide, cover', 'who hide'. st 'seats, dwellings' is the throne st (Q1) with t and the house; no suffix is written, and 'their' seats is understood. The gods of the Ennead are unseen: their places are hidden from those who are not of their number.",
+ 'n': "Now the speaker turns to the gods as a group. ind-ḥr·tn is written as in line 2, but the suffix is ·tn 'you, your' (plural): t over water n over the three plural strokes, said -ten. nbw 'lords' is the basket nb with the chick w, the plural ending. ḫt 'things' is the placenta ḫ and t over a roll and plural strokes. wꜥb 'pure' is the leg with a jar spouting water (D60, approximate), the logogram wꜥb, with three water lines as classifier (Budge: āb): ḫt wꜥb, 'pure things', the clean offerings. ḥꜣpw is a plant (M16, approximate) for ḥꜣ with the vulture ꜣ as complement, the mat p, the chick w and a fringed cloth (S28, approximate) and a stroke as classifiers: the plural participle of ḥꜣp 'hide, cover', passive in sense, set before a noun that says in what respect: ḥꜣpw st 'hidden of seats', 'whose seats are hidden', the same build as imnw irw 'hidden of forms' in the next line. st 'seats, dwellings' is the throne st (Q1) with t and the house; no suffix is needed in this construction. The gods of the Ennead are unseen: their places are hidden from those who are not of their number.",
  'words': [
   (36,) + INDTN,
   (37, 'nbw', 'nebu', 'p:nb p:w', 'nb:0-1'),
@@ -115,15 +115,15 @@ UNITS = [
  ]},
 # 6  w42-w52  lords of eternity, hidden of forms
 {'l': "hail · to-your-face · lords · (r) · of · eternity · hidden · of-forms · not(?) · known · the-place · where-they-are · there",
- 'i': "Hail to you, lords of eternity, whose forms are hidden, the place where they are being unknown (?)!",
- 'n': "Budge's numeral 5 stands before the previous word, so this line begins with st. ind-ḥr·tn and nbw (here with a stroke) as before. Budge's group er is the mouth r with water n under it; it is split here into r and n. n nḥḥ is 'of eternity'; the r is not explained (perhaps 'lords for eternity', with n written as well), and it is left untranslated. nḥḥ 'eternity' is the guinea-fowl nḥ (G21, approximate) with the wick ḥ, the sun as classifier, and the second wick. imnw 'hidden' is the reed i, the game-board mn (Y5) with n, the pot nw (W24) and the chick w, with a man with hand to his head (A26, approximate), Y1a and a stroke as classifiers: from imn 'hide', 'hidden of forms'. irw 'forms' is the reed, the eye ir, r, w and a stroke. ꜣtꜣ is two vultures with t between them (Budge: ata, 'not'): no negative word is spelled so, and the sense here needs one ('not known'); it may be a garbled negative, and the reading is doubtful. rḫ is 'know', the mouth r, the placenta ḫ and Y1a, taken as passive in sense, 'known'. bw 'the place' is the foot b and the chick w. ntt·sn im 'where they are': ntt is n with two t, the relative word nty in its feminine form, with the suffix ·sn 'they' (the bolt s, said s, and water n over plural strokes); im 'there' is the reed and the owl. The gods' true forms and dwelling are secret; to know them, as the speaker will claim, is to belong among them.",
+ 'i': "Hail to you, lords of eternity, whose forms are hidden and the place where they dwell unknown (?)!",
+ 'n': "Budge's numeral 5 stands before the previous word, so this line begins with st. ind-ḥr·tn and nbw (here with a stroke) as before. Budge's group er is the mouth r with water n under it; it is split here into r and n. n nḥḥ is 'of eternity'; the r is not explained (perhaps 'lords for eternity', with n written as well), and it is left untranslated. nḥḥ 'eternity' is the guinea-fowl nḥ (G21, approximate) with the wick ḥ, the sun as classifier, and the second wick. imnw 'hidden' is the reed i, the game-board mn (Y5) with n, the pot nw (W24) and the chick w spelling out the ending -nw, with a man with hand to his head (A26, approximate), Y1a and a stroke as classifiers: the passive participle of imn 'hide' before the noun it qualifies, 'hidden of forms'. irw 'forms' is the reed, the eye ir, r, w and a stroke. ꜣtꜣ is two vultures with t between them (Budge: ata, 'not'): no negative word is spelled so, and the sense here needs one ('not known'); it may be a garbled negative, and the reading is doubtful. rḫ is 'know', the mouth r, the placenta ḫ and Y1a, taken as passive in sense, 'known'. bw 'the place' is the foot b and the chick w. ntt·sn im 'where they are': ntt is n with two t, the relative word nty in its feminine form (after the masculine bw one would expect nty; the scribe writes ntt), with the suffix ·sn 'they' (the bolt s, said s, and water n over plural strokes); im 'there' is the reed and the owl. The gods' true forms and dwelling are secret; to know them, as the speaker will claim, is to belong among them.",
  'words': [
   (42,) + INDTN,
   (43, 'nbw', 'nebu', 'p:nb p:w d', 'nb:0-2'),
   ((44, 0, 1), 'r', 'er', 'p:r', 'r:0'),
   ((44, 1, 2),) + N,
   (45, 'nḥḥ', 'neheh', 'p:nḥ c:ḥ d p:ḥ', 'nḥḥ:0-3'),
-  (46, 'imnw', 'imenu', 'p:i p:mn c:n p:nw c:w d d d', 'imn:0-7'),
+  (46, 'imnw', 'imenu', 'p:i p:mn c:n c:nw c:w d d d', 'imn:0-7'),
   (47, 'irw', 'iru', 'c:i p:ir c:r p:w d', 'irw:0-4'),
   (48,) + ATA,
   (49,) + RKH,
@@ -168,7 +168,7 @@ UNITS = [
  'words': [
   (70, 'wꜥb·kwi', 'wabkwi', 'l:wꜥb d s:·k s:w s:i', 'wꜥb:0-1 ·kwi:2-4'),
   (71, 'nṯr·kwi', 'netjerkwi', 'p:nṯr c:t c:r d s:·k s:w s:i', 'nṯri:0-3 ·kwi:4-6'),
-  (72, 'wsr·kwi', 'userkwi', 'p:wsr c:s c:r d s:·k s:w s:i', 'wsr:0-3 ·kwi:4-6'),
+  (72, 'wsr·kwi', 'weserkwi', 'p:wsr c:s c:r d s:·k s:w s:i', 'wsr:0-3 ·kwi:4-6'),
   (73, 'bꜣ·kwi', 'bakwi', 'l:bꜣ s:·k s:w s:i', 'bꜣ:0 ·kwi:1-3'),
   (74, 'sḫm·kwi', 'sekhemkwi', 'p:sḫm c:m d s:·k s:w s:i', 'sḫm:0-2 ·kwi:3-5'),
   (75, 'ꜣḫ·kwi', 'akhkwi', 'p:ꜣḫ c:ḫ d s:·k s:w s:i', 'ꜣḫ:0-2 ·kwi:3-5'),
@@ -176,18 +176,18 @@ UNITS = [
 # 10  w76-w81  I have brought you bd, incense and natron
 {'l': "have-brought-I · to-you · bd · incense · natron",
  'i': "I have brought you bd, incense and natron.",
- 'n': "in·n·i 'I have brought' is the pot in (W25, approximate) with n as complement, then water n, the n of the sḏm·n·f, the verb form of a completed action, and the seated man, the suffix ·i 'I'. Budge's n and θen are joined into one word, n·ṯn 'to you': the preposition n with the suffix ·ṯn. bd is the foot b, a hand d, a tall ear-like sign (Aa2, approximate; the reader saw an ear of grain) and grains over plural strokes; Budge reads 'perfume'. It is a cleansing substance, perhaps a kind of natron; the sense is not secure. snṯr 'incense' is written with the flag nṯr first, then a fire-drill sign (U28, approximate) for ṯ, water n, r and the bolt s (said s), with grains as classifiers: the honorific order puts the god-sign at the head of the word, as in Spell 133; it means 'what makes divine'. ḥsmn 'natron' is the wick ḥ, s, the game-board mn (Y5, approximate) with n, and grains and a stroke. Incense and natron purify; the speaker brings the offerings of the temple rite to the gods he would join.",
+ 'n': "in·n·i 'I have brought' is the pot in (W25, approximate) with n as complement, then water n, the n of the sḏm·n·f, the verb form of a completed action, and the seated man, the suffix ·i 'I'. Budge's n and θen are joined into one word, n·ṯn 'to you': the preposition n with the suffix ·ṯn. bd is the foot b, a hand d, a tall ear-like sign (Aa2, approximate; the reader saw an ear of grain) and grains over plural strokes; Budge reads 'perfume'. It is a cleansing substance, perhaps a kind of natron; the sense is not secure. snṯr 'incense' is written with the flag nṯr first, then a fire-drill sign (U28, approximate) for ṯ, water n and r, all three complements of the god-sign, and the bolt s (said s), with grains as classifiers: the honorific order puts the god-sign at the head of the word, as in Spell 133; it means 'what makes divine'. ḥsmn 'natron' is the wick ḥ, s, the game-board mn (Y5, approximate) with n, and grains and a stroke. Incense and natron purify; the speaker brings the offerings of the temple rite to the gods he would join.",
  'words': [
   (76,) + INNI,
   ([77, 78],) + NTJN,
   (79, 'bd', 'bed', 'p:b p:d d d d', 'bd:0-4'),
-  (80, 'snṯr', 'senetjer', 'l:nṯr c:ṯ p:n c:r p:z d d d', 'snṯr:0-7'),
+  (80, 'snṯr', 'senetjer', 'l:nṯr c:ṯ c:n c:r p:z d d d', 'snṯr:0-7'),
   (81, 'ḥsmn', 'hesmen', 'p:ḥ p:s p:mn c:n d d', 'ḥsmn:0-5'),
  ]},
 # 11  w82-w84  drive out what is in your hearts against me
 {'l': "drive-out-you · what-is · (in) · your-hearts · against-me",
- 'i': "Drive out what is in your hearts against me!",
- 'n': "dr·ṯn is the hand d (the type may show the sign ḏr, M36), r and U15 as classifier, with the suffix ·ṯn: a sḏm·f with a wish, 'may you drive out', said to the gods as a request. Budge prints netet àbu-θen as one group; it is split into ntt and ib·ṯn. ntt 'what is' is n with two t, the feminine of nty used as a noun. ib·ṯn 'your hearts' is the heart-jar ib (F34) with two strokes and ·ṯn; Budge's numeral 9 stands inside the group, before ·ṯn, and the words keep line 8. The preposition m 'in' is not written between ntt and ib·ṯn; Budge supplies it, and the sense needs it. im·i 'against me' is the reed, the owl m and the seated man: the preposition m takes the form im before a suffix. The speaker asks the gods to put away any hostility they hold against a newcomer.",
+ 'i': "May you drive out what is in your hearts against me!",
+ 'n': "dr·ṯn is the hand d (the type may show the sign ḏr, M36), r and U15 as classifier, with the suffix ·ṯn: a sḏm·f with a wish, 'may you drive out', said to the gods as a request. The same signs could be the imperative dr followed by the plural pronoun ṯn, 'drive out, you!' (Budge: 'Destroy ye'); the sense is the same. Budge prints netet àbu-θen as one group; it is split into ntt and ib·ṯn. ntt 'what is' is n with two t, the feminine of nty used as a noun. ib·ṯn 'your hearts' is the heart-jar ib (F34) with two strokes and ·ṯn; Budge's numeral 9 stands inside the group, before ·ṯn, and the words keep line 8. The preposition m 'in' is not written between ntt and ib·ṯn; Budge supplies it, and the sense needs it. im·i 'against me' is the reed, the owl m and the seated man: the preposition m takes the form im before a suffix. The speaker asks the gods to put away any hostility they hold against a newcomer.",
  'words': [
   (82, 'dr·ṯn', 'dertjen', 'p:d p:r d s:·ṯ s:n d', 'dr:0-2 ·tn:3-5'),
   ((83, 0, 3), 'ntt', 'netet', 'p:n p:t p:t', 'nty:0-2', {'q': '0:1*2'}),
@@ -197,7 +197,7 @@ UNITS = [
 # 12  w85-w94  I have come and driven out the evil
 {'l': "have-come-I · have-driven-out-I · evil · all · which-is-in · your-hearts · have-put-away-I · wrong · against-you",
  'i': "I have come, I have driven out all the evil that is in your hearts, I have put away the wrong done against you.",
- 'n': "ii·n·i 'I have come' is the reed-pair ii (M18), a reed and the walking legs (D54, approximate), then water n and the seated man: the sḏm·n·f. dr·n·i 'I have driven out' is written like dr·ṯn above, with n and ·i. ḏwt 'evil' is the mountain ḏw (N26, approximate) with t and w, the sparrow (G37) of bad things and plural strokes. nbt 'all' is the basket nb with t, agreeing with ḏwt. imy 'which is in' is the reed and im with a stroke. ib·ṯn 'your hearts' is the heart and stroke with t and ·ṯn: the t after the heart is not explained (perhaps the feminine t of imyt, written after the noun), and it is left out of the reading. sfḫ·n·i 'I have put away' is the bolt s (said s), the viper f, the placenta ḫ, a looped cord (V12, approximate) and the walking legs as classifiers, with n and ·i: sfḫ 'loosen, release'. isft 'wrong' is the reed, s, f, t, the sparrow and a stroke. Budge's numeral 10 stands before ir·ṯn. r·ṯn 'against you' is the reed and the mouth, ir, the form r takes before a suffix here, with ·ṯn; Budge reads 'my sins against you', but no 'my' is written. Having asked, the speaker states that it is done: no enmity is left between him and the gods.",
+ 'n': "ii·n·i 'I have come' is the reed-pair ii (M18), a reed and the walking legs (D54, approximate), then water n and the seated man: the sḏm·n·f. dr·n·i 'I have driven out' is written like dr·ṯn above, with n and ·i. ḏwt 'evil' is the mountain ḏw (N26, approximate) with t and w, the sparrow (G37) of bad things and plural strokes. nbt 'all' is the basket nb with t, agreeing with ḏwt. imy 'which is in' is the reed and im with a stroke. ib·ṯn 'your hearts' is the heart and stroke with t and ·ṯn: the t after the heart is not explained (perhaps the feminine t of imyt, written after the noun), and it is left out of the reading. sfḫ·n·i 'I have put away' is the bolt s (said s), the viper f, the placenta ḫ, a looped cord (V12, approximate) and the walking legs as classifiers, with n and ·i: sfḫ 'loosen, release'. isft 'wrong' is the reed, s, f, t, the sparrow and a stroke. Budge's numeral 10 stands before ir·ṯn. ir·ṯn 'against you' is the reed and the mouth, ir, a spelling of the preposition r before a suffix found in later copies, with ·ṯn; Budge reads 'my sins against you', but no 'my' is written. Having asked, the speaker states that it is done: no enmity is left between him and the gods.",
  'words': [
   (85, 'ii·n·i', 'iieni', 'p:ii c:i d p:n s:·i', 'ii:0-2 sḏm·n·f:3 ·i:4'),
   (86, 'dr·n·i', 'dereni', 'p:d p:r d p:n s:·i', 'dr:0-2 sḏm·n·f:3 ·i:4'),
@@ -207,7 +207,7 @@ UNITS = [
   (90, 'ib·ṯn', 'ibtjen', 'l:ib d p:t s:·ṯ s:n d', 'ib:0-2 ·tn:3-5'),
   (91, 'sfḫ·n·i', 'sefekheni', 'p:z p:f p:ḫ d d p:n s:·i', 'sfḫ:0-4 sḏm·n·f:5 ·i:6'),
   (92, 'isft', 'isefet', 'p:i p:s p:f p:t d d', 'isft:0-5'),
-  ([93, 94], 'r·ṯn', 'ertjen', 'p:i p:r s:·ṯ s:n d', 'r:0-1 ·tn:2-4'),
+  ([93, 94], 'ir·ṯn', 'irtjen', 'p:i p:r s:·ṯ s:n d', 'r:0-1 ·tn:2-4'),
  ]},
 # 13  w95-w103  I have brought you what is good, and Maat
 {'l': "(iw) · have-brought-I · to-you · good-things · have-brought-up-I · to-you · maat",
@@ -223,9 +223,9 @@ UNITS = [
   (103, 'mꜣꜥt', 'maat', 'c:mꜣ c:ꜥ p:t p:mꜣꜥ d d', 'mꜣꜥt:0-5'),
  ]},
 # 14  w104-w115  I know you, your names, your forms
-{'l': "(iw)-I · know-I · you · know-I · your-names · know-I · your-forms · not(?) · known · which-come-into-being · among-you",
- 'i': "I know you, I know your names, I know your forms, which are not known (?), which come into being among you.",
- 'n': "iw·i is the reed, the chick w and the seated man ·i, the particle with the subject 'I'. rḫ·kwi 'I know' here ends in the basket k, t and the chick w (Budge: reχ-ketu) instead of k-w-i: the sense needs 'I know', the stative as in line 7, and the t is not explained; the spelling is doubtful. Budge's numeral 11 stands before ṯn 'you'. rḫ·kwi then has its full ending k-w-stroke. rn·ṯn 'your names' is r, n and a man with hand to mouth (A2), the classifier of speaking, with ·ṯn. irw·ṯn 'your forms' is the reed, the eye ir written twice, one over the other (the second taken as a classifier; the doubling may mark the plural), r, w, Y1a and a stroke, with ·ṯn. ꜣtꜣ, the doubtful 'not' of line 5, comes again, with rḫ 'known'. sḫprw is the bolt s (said s), the scarab with r, w and plural strokes, from sḫpr 'bring into being': taken as a passive participle, 'which come into being' (Budge), or 'which are brought into being'; the word could also be a noun, 'forms that are made'. Budge's numeral 12 stands before im·ṯn. im·ṯn 'among you' is the reed and the owl with ·ṯn, Budge's àm and θen joined into one word. To know the gods' names and secret forms is the claim that makes the speaker one of them.",
+{'l': "(iw)-I · know-I · you · know-I · your-names · know-I · your-forms · not(?) · known · brought-into-being · among-you",
+ 'i': "I know you, I know your names, I know your forms, which are not known (?), which are brought into being among you.",
+ 'n': "iw·i is the reed, the chick w and the seated man ·i, the particle with the subject 'I'. rḫ·kwi 'I know' here ends in the basket k, t and the chick w (Budge: reχ-ketu) instead of k-w-i: the sense needs 'I know', the stative as in line 7, and the t is not explained; the spelling is doubtful. Budge's numeral 11 stands before ṯn 'you'. rḫ·kwi then has its full ending k-w-stroke. rn·ṯn 'your names' is r, n and a man with hand to mouth (A2), the classifier of speaking, with ·ṯn. irw·ṯn 'your forms' is the reed, the eye ir written twice, one over the other (the second taken as a classifier; the doubling may mark the plural), r, w, Y1a and a stroke, with ·ṯn. ꜣtꜣ, the doubtful 'not' of line 5, comes again, with rḫ 'known'. sḫprw is the bolt s (said s), the scarab with r, w and plural strokes, from sḫpr 'bring into being': taken as the passive participle, plural, 'which are brought into being', agreeing with irw (Budge's 'coming into being' would need the simple verb ḫpr, not the causative); the word could also be a noun, 'forms that are made'. Budge's numeral 12 stands before im·ṯn. im·ṯn 'among you' is the reed and the owl with ·ṯn, Budge's àm and θen joined into one word. To know the gods' names and secret forms is the claim that makes the speaker one of them.",
  'words': [
   (104, 'iw·i', 'iui', 'p:i p:w s:·i', 'iw:0-1 ·i:2'),
   (105, 'rḫ·kwi', 'rekhkwi', 'p:r p:ḫ d s:·k s:t s:w', 'rḫ:0-2 ·kwi:3-5'),

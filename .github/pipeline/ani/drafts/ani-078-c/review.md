@@ -49,3 +49,38 @@ Counts: 1 major, 10 minor, 4 style.
 - **m·tn / mk (U9, U19) with U15 `p:ꜥ` while the reading omits ꜥ** · The same coding is published in Spell 17 (m·tn, D36 `p:ꜥ`) and Spell 15 (mk). Kept.
 - **Say forms**: `enef` for n·f (part 1 has `nef`, but parts differ among themselves: `eni`, `enek`) and `useruef`. Both follow the rule in conventions.md. Kept.
 - **"Hail", "thee", "hath", "triumphant", "homage"** · None are in l or i (the self-check also tests for them). I found no phrase in l or i that follows Budge's English closely, apart from what was changed above ("for my sake").
+
+## Pass 2
+
+I did a fresh full check of all 23 units: every sign's role and tr, every reading and say, every grammatical label, l and i word by word, wording that echoes Budge, and consistency with the published ani-078-a and ani-078-b. I also checked gloss.json against the text and grammar. The unit edits were made by `scripts/review2.py`, which applies 12 exact-string replacements to `spec078c.py`, each matching exactly once, and then writes gloss.json. No sign code or sign order was changed. Afterwards I ran `build078c.py spec078c.py` and `check078c.py`. Result: 0 problems. The sequence matches the packet and the established file (575 signs). There are 23 units and 148 words. The new lemmas are ispw and sṯni. The BROADEN lemmas are wi, swꜣ, nfr (new in this pass), ḥnwt and ḫnty.
+
+The checks found nothing wrong with the signs, readings or says. Every role and tr agrees with its reading. Each say follows the rule. The codings of ḏdw, mꜣꜣ·n·i, bꜣgꜣ, ꜥbꜣ (Spells 8/9), wn·n·i, ḫsf, qꜣ·kwi, iryw, tpḥwt and stẖ (N37/O39/Q3 `p:ẖ`) match the published parts. The ln values and the joins and splits are all stated in the notes.
+
+### Units — counts: 0 major, 4 minor, 6 style
+- **BROADEN nfr (U7) · lemma · minor** · U7 reads nfr as an adverb ("pass happily!"), but the known entry for nfr has only the adjective, verb and noun senses. The example swꜣ nfr was filed under swꜣ, where it shows nothing new about swꜣ. · Added the BROADEN `nfr` "also well, happily (adverb, after a verb: swꜣ nfr 'pass happily!' (?))". The swꜣ BROADEN now describes only the spelling: the lasso wꜣ and the vulture ꜣ, with the road and the walking legs as classifiers. The U7 note now says the adjective is used of the manner of the verb.
+- **BROADEN ḥnwt (U5) · lemma · minor** · The known entry already gives "horn (noun f.; dual ḥnwty 'the two horns' …)". The added "(dual: spd ḥnwty …; Budge: ḥenti, 'horns')" repeated that sense. · The added text is now limited to what is new: "the horn also written without its w, with the horn and horn-like strips as classifiers: the same signs as ḥnty 'far end' (spd ḥnwty 'sharp of horns'; Budge: ḥenti)".
+- **U10 · i / n · minor** · "gathered together your powers" was Budge's English word for word ("I gather together your powers"). The note called the verb "'I have joined, gathered together', as in part 1", but part 1 has dmḏ "be joined". · i is now "I have bound up (?) and gathered your powers.", and the note now reads "'I have gathered', the verb 'join' of part 1 (line 11)".
+- **U12 · n · minor** · Pass 1 made wḏt singular ("the command"), but the last sentence of the note still said "The commands are those of Horus in line 46." · It now reads "The command is the one Horus gave in line 46."
+- **TOP about · style** · "Horus made him his ba" did not match the words of line 47 (sꜥḥ·n wi ḥr m bꜣ·f, "has ennobled me as his ba"). · It now reads "has ennobled him as his ba".
+- **BROADEN wi (U9) · lemma · style** · The note marks kwi = wi as doubtful, but the BROADEN gave it as certain. · Added "(?)" and "doubtful".
+- **HINTS ispw, sṯni · style** · Brought into line with the gloss corrections below.
+- **U0 · n · style** · "the gods of the Duat … whose lord the speaker served" is not what part 2 says. · It now reads "addressed at the end of part 2, for whose lord the speaker has made the holy ways".
+- **U7 · n · style** · See the nfr item above.
+- **U20 · n · style** · Part 1 renders the gods' ꜥbꜣ·sn as "fight (?)" (stela O26), and here ꜥbꜣ·i is "traverse (?)" (sceptre S42). The note did not explain the difference a reader of part 1 would notice. · Added: "It is not the ꜥbꜣ 'fight' (?) of the gods at their gates in part 1, which is written with the stela."
+
+### Units — findings refused
+- **say `enef` for n·f (U14)** · Part 1 has `nef`, but the published parts are not consistent with each other, and `enef` follows the rule. Kept, as in pass 1.
+- **U5 i "the terror of him, sharp of horns"** · This is close to the shape of Budge's "the fearful power of him provided with horns", but the grammar forces it. spd ḥnwty is in apposition to the ·f of nrw·f, so the English needs a "him" to attach it to. Kept.
+- **U15 i "There is a wound (?) in the heart of Seth"** · Budge's sense is the only one available for ispw. The note says so, and the clause is a plain adverbial sentence. The query mark shows the doubt. Kept.
+- **sqꜣ (U19), no BROADEN** · The known entry "to make high (causative of qꜣi)" covers the word. "I am raised up" is just its stative with passive sense, which is grammar, not a new sense of the word.
+- **sḫm (U6) singular against Budge's seχemiu** · The strokes and the god are classifiers, and no w is written. Kept.
+- **The unread vulture in ḫntyw coded `det` (U3, U8)** · Kept, as in pass 1. It is a house question.
+
+### Gloss — counts: 0 major, 4 minor, 2 style
+- **ispw · minor** · "perhaps a wound or sore": "sore" was invented, since Budge has only "wound". The word class was stated without doubt for a word that has not been identified. · It now reads "a word not identified, taken as 'wound' (?) after Budge (noun?; written i-s-p-w with no classifier; Budge: àspu, 'a wound')".
+- **swꜣ (broaden) · minor** · It said "written with the lasso wꜣ" but left out the vulture complement, and it carried an example that shows nothing new about swꜣ. · It now reads "also written with the lasso wꜣ and the vulture ꜣ, with the road and the walking legs as classifiers".
+- **nfr (broaden) · minor** · The entry was missing (see Units). · Added. It starts with the exact known entry.
+- **ḥnwt (broaden) · minor** · The added text restated the dual "horn" sense, which the known entry already has. · Rewritten as in Units.
+- **sṯni · style** · "raise up" is the sense of ṯni, not of the causative, and "written with t" did not say what t stands for. · It now reads "to distinguish, make great, honour (causative verb of ṯni 'be distinguished'; written with t for ṯ, as ṯni is; Budge: s-teni, 'magnify')".
+- **wi (broaden) · style** · Doubt mark added, as in Units.
+- Checked and left alone: ḫnty (broaden). Every lemma used in units.json that is not in known-lemmas.json has an entry: ispw and sṯni. There are no stale keys. Every `__broaden__` value begins with the exact known-lemmas.json entry followed by " · ", and every broadened lemma is used in units.json. The example phrases in the entries for ḫnty, ḥnwt, wi and nfr read as illustrations of the lemma, not as glosses of a line.

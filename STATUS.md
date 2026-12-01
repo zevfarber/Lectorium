@@ -4,7 +4,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 256 | 14657 | 14657 | 74 | 212 | 167 |
+| Arabic | listened, no-audio | 262 | 15033 | 15033 | 75 | 217 | 171 |
 | German | listened | 221 | 12723 | 12723 | 1136 | 221 | 163 |
 | Ancient Greek | no-audio, phoneme | 636 | 8555 | 0 | 0 | 0 | 0 |
 | Latin | audio-switched-off, no-audio, phoneme | 221 | 4352 | 0 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Old East Slavic | listened | 11 | 177 | 177 | 17 | 11 | 5 |
 | Old Norse | no-listener | 4 | 164 | 0 | 0 | 0 | 0 |
 | Hebrew | listened | 6 | 107 | 107 | 3 | 6 | 3 |
-| Middle Egyptian | no-audio, no-listener | 40 | 42 | 0 | 0 | 0 | 0 |
+| Middle Egyptian | no-audio, no-listener | 42 | 42 | 0 | 0 | 0 | 0 |
 | Korean | listened | 1 | 21 | 21 | 1 | 1 | 0 |
 | Prakrit | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
 | Luwian | no-audio | 4 | 0 | 0 | 0 | 0 | 0 |
@@ -27,6 +27,6 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Old Spanish | no-audio | 51 | 0 | 0 | 0 | 0 | 0 |
 | Middle Mongol | no-audio | 68 | 0 | 0 | 0 | 0 | 0 |
 | Middle Welsh | no-audio | 14 | 0 | 0 | 0 | 0 | 0 |
-| Classical K'iche' | no-audio | 31 | 0 | 0 | 0 | 0 | 0 |
+| Classical K'iche' | no-audio | 34 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
-| Middle Persian (Pahlavi) | no-audio | 3 | 0 | 0 | 0 | 0 | 0 |
+| Middle Persian (Pahlavi) | no-audio | 5 | 0 | 0 | 0 | 0 | 0 |

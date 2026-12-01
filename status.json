@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 40,
+"texts": 42,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 256,
-"clips": 14657,
-"checked": 14657,
-"flagged": 74,
-"texts_done": 212,
-"texts_clean": 167,
+"texts": 262,
+"clips": 15033,
+"checked": 15033,
+"flagged": 75,
+"texts_done": 217,
+"texts_clean": 171,
 "groups": [
 "listened",
 "no-audio"
@@ -250,7 +250,7 @@
 ]
 },
 "Classical K'iche'": {
-"texts": 31,
+"texts": 34,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -272,7 +272,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 3,
+"texts": 5,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -555,6 +555,18 @@
 },
 {
 "id": "ani-078-b",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-078-c",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-079-087-088-082",
 "language": "Middle Egyptian",
 "clips": 0,
 "group": "no-audio"
@@ -14582,6 +14594,72 @@
 "group": "no-audio"
 },
 {
+"id": "nights-255",
+"language": "Arabic",
+"clips": 73,
+"group": "listened",
+"checked": 73,
+"flagged": 0,
+"broken": 0,
+"worst": 0.113,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-256",
+"language": "Arabic",
+"clips": 92,
+"group": "listened",
+"checked": 92,
+"flagged": 0,
+"broken": 0,
+"worst": 0.111,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-257",
+"language": "Arabic",
+"clips": 89,
+"group": "listened",
+"checked": 89,
+"flagged": 0,
+"broken": 0,
+"worst": 0.085,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-258",
+"language": "Arabic",
+"clips": 72,
+"group": "listened",
+"checked": 72,
+"flagged": 0,
+"broken": 0,
+"worst": 0.149,
+"mean": 0.023,
+"done": true
+},
+{
+"id": "nights-259",
+"language": "Arabic",
+"clips": 50,
+"group": "listened",
+"checked": 50,
+"flagged": 1,
+"broken": 0,
+"worst": 0.159,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-260",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -14924,6 +15002,24 @@
 "group": "no-audio"
 },
 {
+"id": "popol-vuh-032",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "popol-vuh-033",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "popol-vuh-034",
+"language": "Classical K'iche'",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "bardo-thodol-001",
 "language": "Classical Tibetan",
 "clips": 0,
@@ -15015,6 +15111,18 @@
 },
 {
 "id": "arda-wiraz-003",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-004",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-005",
 "language": "Middle Persian (Pahlavi)",
 "clips": 0,
 "group": "no-audio"

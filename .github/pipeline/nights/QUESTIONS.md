@@ -2672,3 +2672,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1004L22: both passes read the page's last word as وارثه; the image shows و ا ر, a kasra and ه, no dots of ث, and the next page continues فى التراب ('bury him in the earth'). The run set وارِه from the image (the kasra kept as printed).
 - Misprints kept as printed in the archive, for the publishing run to weigh under rule 5b: P998L01 ولغوم (for ولقوم; one dot), P1001L01 جرف (for جرى, in ايّ شيْ جرف لك), P1000L22 الاجمال (dot under the letter may be a speck; sense wants الاحمال, low confidence).
 - Low-confidence verdicts: verse sukuns on P1000L11–12, P1003L10 بِاِجْلَالِ (marks), P1003L15 واقعده (ق or ت). Nothing waits on the owner; Nights 257–259 are complete and the next firings publish them.
+
+## Night 257 (P995L17–P999L04, published 2026-12-01, unattended)
+- Library label: `Night 257 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–256.
+- Emended (emend.json): P997L16 لو→او ('white or black'); P998L01 ولغوم→ولقوم (the li-qawmin triad); P998L09 خاطرة→خاطره and P998L21 بنورة→بنوره (ة for ه); P998L23 وام→ولم.
+- Doubtful, kept as printed with a note: P995L20 يجوزَ (printed fatḥa); P997L04 دارج النوبة (musical term, sense uncertain); P998L07 ونظام (sense uncertain); P998L20 هنأ (read hanāʾ); P997L21 أمرها (spoken imperative); P998L01–03 the four names after وكان left nominative as printed; P998L13 قاد الشمع (spoken 'lit').
+- Glossary, not changed this run: the existing entries for حَاصِلٌ (called a passive participle) and تِسْعِ (gender remark) look wrong per the reviewer; Night 257's appended senses are correct. المغاني glossed 'songs' here beside the existing 'singing-women'. Nothing waits on the owner.
+- Night 258 is complete and unpublished; the next firing publishes it.

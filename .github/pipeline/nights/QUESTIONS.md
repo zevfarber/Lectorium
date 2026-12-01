@@ -2718,3 +2718,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json): P1007L11 رأتها→رأته ('she had seen him', ʿAlāʾ al-Dīn; the feminine suffix makes no sense).
 - Kept as printed with a note: P1008L14–15 ما قطعه عنّا الّا عذر (no lām of لعذر; read as the subject); P1008L20 وجعفر pointed وَجَعْفَرَ with a bare fatḥa (accusative after inna; the print has no alif of tanwīn); run-together السعيدان, وهبهالك (twice), لاحيلة; شهر / زاد split across the line break in the closing formula.
 - Shared glossary entries rewritten deliberately: وَهَبْتُ (had a wrong و + analysis; the و is a root letter), جَعْفَرُ and جَعْفَرَ (called a diptote; Jaʿfar is fully declined). Nothing waits on the owner.
+
+## Night 263 (P1009L06–P1012L11, published 2026-12-01, unattended)
+- Library label: `Night 263 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–262. The Ḥabaẓlam/Yāsamīn episode is inside the same tale, so the label does not change.
+- Emended (emend.json): P1009L22 فاحتام→فاحتلم (the transcription's low-confidence word; iḥtalama is the only reading that fits); ة for the pronoun ه, eight times: P1009L11 دارة, P1009L18 لولدة, P1011L09 امرة, P1011L10 فاخذة, P1011L14 and P1011L23 قيدة, P1011L15 فوضعوة, P1011L18 عندة.
+- Doubtful, kept as printed with a note: P1011L01 جنبة (read janba, 'a bunch' of jasmine; a guess); P1011L07 قماقم (pointed Qamāqim, plural of qumqum; Lane's 'great chief' possible); P1011L07–08 ينقب وسطانيا ويلقف فوقانيا (colloquial -ānī adverbs); P1011L09 عملة (read ʿamla, 'a misdeed'); P1011L21 يلعب منصفا (read munṣifan, 'plays fair'); P1010L03 فلامر kept, read fa-li-amrin ('by a matter God decreed'). The name is spelled بظاظه and once بظاظة (P1011L20); both kept, the name pointed Ḥabaẓlam Baẓāẓah throughout, its vowels editorial.
+- Shared-glossary entry آفَةٍ ('here concretely a viper') was not rewritten; the Night 263 sense (a man who is a public pest) was appended. Its 'here' wording still points at an earlier passage; left for a later sweep. Nothing waits on the owner.
+- Night 264 is not yet complete (the archive ends at P1013); the next firing transcribes.

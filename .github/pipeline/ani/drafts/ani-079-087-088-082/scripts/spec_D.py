@@ -20,16 +20,16 @@ IWNW = ('iwnw', 'Iunu', 'p:iw p:nw d', 'iwnw:0-2')                          # O2
 AT = ('ꜣt', 'at', 'p:ꜣ p:t d d', 'ꜣt:0-3')                                  # G1 X1 N5 Z1
 
 HINTS = {
- 'swri': "to drink (verb 3ae-inf.; written s and the swallow wr, with the water and the man with hand to mouth as classifiers; Budge: surà, 'drink')",
+ 'swri': "to drink (verb 3ae-inf.; written with s (the folded cloth or the bolt) and the swallow wr, with water and the man with hand to mouth as classifiers; Budge: surà, 'drink')",
  'ngg': "to cackle, honk (verb; the cry of the goose; Budge: neqeq, 'cackle')",
  'pfꜣ': "a word not otherwise known, taken as 'way, road' from its road classifier (noun; doubtful; Budge: pefa, 'the way')",
- 'imꜣ': "the imꜣ-tree, a tree of Hathor (?) (noun; here written im with two strokes and no tree classifier; doubtful; Budge: àm, 'tree')",
+ 'imꜣ': "a kind of tree, the imꜣ-tree (?) (noun; written im with two strokes and no tree classifier; the reading is doubtful, as the same signs spell imy 'which is in'; Budge: àm, 'tree')",
  'wꜣḥyt': "grain, corn, the produce of the fields (?) (noun f.; with grain classifiers; Budge: uaḥit, 'oblations')",
  'dꜣiw': "a garment, cloth wrapped about the body (?) (noun m.; with the cloth classifiers; Budge: ṭaàu, 'covering')",
  'mꜥtꜣyt': "Matait, a name not otherwise known, perhaps of a goddess (name; with the egg and the cobra as classifiers; reading doubtful; Budge: Mātait)",
  'ifdw': "the four sides, the four quarters (noun; from ifd 'four'; Budge: àfṭu, 'the four quarters')",
  'sḫꜣ': "to remember, call to mind, mention (verb; Budge: seχa, 'make mention')",
- 'sḥk': "a verb not identified, perhaps 'to restrain, hold' (?) (written s-ḥ-k with U15 as classifier; Budge: sek, 'constrain')",
+ 'sḥk': "a verb not identified, perhaps 'to restrain, hold' (?) (verb; written s-ḥ-k with a low flat classifier; Budge: sek, 'constrain')",
  'ꜥnnw': "praises, hymns (?) (noun m. plural; written with the man with hand to mouth, the classifier of speaking; doubtful; Budge: ānnu, 'hymns of praise')",
  'nhp': "to guard, protect (?) (verb; the participle nhp 'protector' (?); doubtful; Budge: nehep, 'protector')",
 }
@@ -37,13 +37,13 @@ HINTS = {
 BROADEN = {
  'smn': "a second word of the same spelling: the smn-goose (noun m.; with the goose as classifier; Budge: smen, 'goose')",
  'r': "also r·f after a verb, the enclitic particle 'then, so' (ꜥnḫ·kwi r·f 'so I live')",
- 'smꜣmw': "also smꜣm, written with the plant sm (M21, approximate) and the hair as classifier: leafage, foliage (?) (Budge: semam, 'foliage')",
+ 'smꜣmw': "also smꜣm, leafage, foliage (?) (noun; written with the plant sm and the hair as classifier; Budge: semam, 'foliage')",
  'ꜥbt': "also written with the column ꜥꜣ (O29, approximate), as if ꜥꜣbt (Budge: āabet)",
- 'ḥty': "also ḥtyt, with a second t, with a classifier coded F36 (approximate) (Budge: ḥetit, 'throat')",
+ 'ḥty': "also ḥtyt, throat (?) (noun f.; written with a second t and an animal head on a shaft as classifier; Budge: ḥetit, 'throat')",
  'ḥmt': "a further word of the same spelling: female servant, maidservant (noun f.; written with the club ḥm (U36, approximate); doubtful; Budge: ḥent, 'the servant (?)')",
  'nḫt': "also nḫtw, strength, victories, mighty deeds (noun m. plural; written with the branch ḫt (M3, approximate))",
  'qbḥ': "also to give cool water, refresh (verb, transitive; qbḥ gb 'Geb refreshes (me)'; Budge: 'giveth water')",
- 'wꜣḥ': "also wꜣḥ tp, to bow the head (with the dative of the one bowed to: wꜣḥ n·i … tpw·sn 'they bow their heads to me')",
+ 'wꜣḥ': "also wꜣḥ tp, to bow the head (idiom; with the dative of the one bowed to: wꜣḥ n·i … tpw·sn 'they bow their heads to me')",
 }
 
 UNITS = [
@@ -72,7 +72,7 @@ UNITS = [
 # 2  w267-w272  I eat bread, I have drunk beer, I am clothed
 {'l': "(iw) · eat-(I) · bread · have-drunk · I · beer · am-clothed · I",
  'i': "I eat bread, I have drunk beer, I am clothed;",
- 'n': "iw, the reed and the chick w, opens the statement and is not translated. ꜥm 'eat, swallow' is the sign im (Z11) with the owl m as complement and the man with hand to mouth (A2), the classifier of eating and speaking: the same spelling of ꜥm as in Spell 26, im written for ꜥm. Budge's numeral 2 stands between the owl and the man, and the word keeps line 1. No suffix ·i is written after it; the sense needs 'I', as in every verb that follows, and the reading shows it in brackets (ꜥm·(i)). t 'bread' is t with a pot holding an upright loaf (coded W10, approximate), the long loaf (X4, approximate) and a stroke as classifiers. swr·n·i is the folded cloth s, the swallow wr (G36, approximate) with r as complement, the reed i of swri 'drink', the three ripples of water and the man with hand to mouth as classifiers, then water n and the seated man ·i: the sḏm·n·f, 'I have drunk'. Here first in this spell: the sḏm·n·f puts n between the verb and its suffix and tells of a completed act; ·i, the seated man, is the suffix 'I, me, my'. ḥnqt 'beer' is the wick ḥ, q and t with a jug (W22, approximate) and plural strokes. wnḫ·kwi is the hare wn with n as complement, the placenta ḫ, a cloth (V6, approximate) and Y1a as classifiers, and the ending ·kwi (the basket k, the chick w and the seated man): the stative, first person, 'I am clothed'; the stative tells a state the speaker is in. Bread, beer and clothing are the first needs of the dead in the next world.",
+ 'n': "iw, the reed and the chick w, opens the statement and is not translated. ꜥm 'eat, swallow' is the sign im (Z11) with the owl m as complement and the man with hand to mouth (A2), the classifier of eating and speaking: the same spelling of ꜥm as in Spell 26, im written for ꜥm. Budge's numeral 2 stands between the owl and the man, and the word keeps line 1. No suffix ·i is written after it; the sense needs 'I', as in every verb that follows, and the reading shows it in brackets (ꜥm·(i)). t 'bread' is t with a pot holding an upright loaf (coded W10, approximate), the long loaf (X4, approximate) and a stroke as classifiers. swr·n·i is the folded cloth s, the swallow wr (G36, approximate) with r as complement, the reed i of swri 'drink', the three ripples of water and the man with hand to mouth as classifiers, then water n and the seated man ·i: the sḏm·n·f, 'I have drunk'. Here first in this spell: the sḏm·n·f puts n between the verb and its suffix and tells of a completed act; ·i, the seated man, is the suffix 'I, me, my'. ḥnqt 'beer' is the wick ḥ, q and t (its n not written) with a jug (W22, approximate) and plural strokes. wnḫ·kwi is the hare wn with n as complement, the placenta ḫ, a cloth (V6, approximate) and Y1a as classifiers, and the ending ·kwi (the basket k, the chick w and the seated man): the stative, first person, 'I am clothed'; the stative tells a state the speaker is in. Bread, beer and clothing are the first needs of the dead in the next world.",
  'words': [
   (267, 'iw', 'iu', 'p:i p:w', 'iw:0-1'),
   (268, 'ꜥm·(i)', 'ami', 'p:im c:m d', 'ꜥm:0-2'),
@@ -108,8 +108,8 @@ UNITS = [
  ]},
 # 5  w286-w289  an abomination (twice): I do not eat it
 {'l': "an-abomination · (Twice.) · not · eat · I",
- 'i': "An abomination, an abomination: I do not eat it.",
- 'n': "bwt 'abomination, what is taboo' is the foot b, the chick w and t with a fish (K1, approximate), the classifier of what is unclean, and plural strokes; no suffix is written on it. sp sn 'twice' (the threshing floor sp and two strokes) tells the reader to say bwt twice: rendered '(Twice.)' in the literal line. n is the negative arms (D35, approximate) with water n as complement: n sḏm·f, which denies an act, taken here in the general sense, 'I do not eat' (it can also be read as past, 'I have not eaten', as Budge does). qq·i is two hill-slopes q with the man with hand to mouth and ·i: qq 'eat', as in Spells 124 and 77; its object is not written. To eat what is taboo would make the dead man unclean among the gods.",
+ 'i': "An abomination (Twice.): I do not eat it.",
+ 'n': "bwt 'abomination, what is taboo' is the foot b, the chick w and t with a fish (K1, approximate), the classifier of what is unclean, and plural strokes; no suffix is written on it. sp sn 'twice' (the threshing floor sp and two strokes) tells the reader to say bwt twice: rendered '(Twice.)', as in the published parts. n is the negative arms (D35, approximate) with water n as complement: n sḏm·f, which denies an act, taken here in the general sense, 'I do not eat' (it can also be read as past, 'I have not eaten', as Budge does). qq·i is two hill-slopes q with the man with hand to mouth and ·i: qq 'eat', as in Spells 124 and 77; its object is not written. To eat what is taboo would make the dead man unclean among the gods.",
  'words': [
   (286,) + BWT,
   (287, 'sp sn', 'sep sen', 'l:sp n:sn', 'sp:0 sn:1'),
@@ -118,8 +118,8 @@ UNITS = [
  ]},
 # 6  w290-w294  it is filth: I do not eat it
 {'l': "(it)-is · filth · not · eat · I · it",
- 'i': "It is filth (?); I do not eat it.",
- 'n': "pw 'this, it is' is p and the chick w; ḥsw 'filth, excrement' is the wick ḥ, s and w with a pustule (Aa2, approximate) and plural strokes as classifiers, the word of Spell 124. pw normally stands after the noun it points to (A pw 'it is A'); standing first, it is taken as taking up the bwt of the clause before, 'it (the abomination) is filth', and the construction is doubtful; Budge prints no English under pw. n qq·i as before; sw 'it' is the plant sw (M23, approximate) with w, the dependent pronoun as object. The dead man refuses the food of the reversed world, where the damned eat what is foul.",
+ 'i': "It is filth; I do not eat it.",
+ 'n': "pw 'this, it is' is p and the chick w; ḥsw 'filth, excrement' is the wick ḥ, s and w with a pustule (Aa2, approximate) and plural strokes as classifiers, the word of Spell 124. pw normally stands after the noun it points to (A pw 'it is A'); standing first, it is taken as taking up the bwt of the clause before, 'it (the abomination) is filth'. Spell 124 has the full sentence, bwt·i pw ḥs 'my abomination is filth: I do not eat it'; here the bwt before pw is not written again, and the doubled bwt of the line before may stand for it. Budge prints no English under pw. n qq·i as before; sw 'it' is the plant sw (M23, approximate) with w, the dependent pronoun as object. The dead man refuses the food of the reversed world, where the damned eat what is foul.",
  'words': [
   (290, 'pw', 'pu', 'p:p p:w', 'pw:0-1'),
   (291, 'ḥsw', 'hesu', 'p:ḥ p:s p:w d d', 'ḥs:0-4'),
@@ -164,7 +164,7 @@ UNITS = [
 # 10  w311-w318  I eat it under the leafage of the tree of Hathor
 {'l': "have-power · I · eat · I · it · under · the-leafage · of-the-ima-tree(?) · of-Hathor · my-lady",
  'i': "I have power as I eat it under the leafage of the tree (?) of Hathor, my lady.",
- 'n': "sḫm·i as before. qq·i sw 'I eat it', as above: a second sḏm·f after the first, taken as a clause of circumstance, 'as I eat it' (Budge: '[as] I eat it'). ẖr 'under' is the pole with a sign on top (T28) and r. smꜣm is the folded cloth s, a plant on a stem (coded M21, the sign sm, approximate; Budge's type may set it as one sign with the vulture), the vulture ꜣ, the owl m and a curl with three hanging locks (D3, approximate), the classifier of hair: smꜣm 'leafage, foliage' (?), the hair of a tree (Budge: semam); compare smꜣmw, the trees of Spell 124. imꜣ is the sign im (Z11) with m and two strokes: Budge reads 'the tree of', and the imꜣ-tree is a tree of Hathor, but its ꜣ and a tree classifier are not written, and the same signs spell imy 'which is in'; the reading is doubtful. ḥwt-ḥr 'Hathor' is the enclosure ḥwt (O6, approximate) with the face ḥr beside it, r and t as complements, and the cobra as classifier of a goddess; Hathor is 'the house of Horus'. ḥnwt·i 'my lady' is the wick ḥ, the pot nw (W24) and t with a small pot (W10, approximate) as classifier, and ·i (Budge: ḥent-à). Hathor as lady of the sycamore gives food and drink to the dead from her tree.",
+ 'n': "sḫm·i as before. qq·i sw 'I eat it', as above: a second sḏm·f after the first, taken as a clause of circumstance, 'as I eat it' (Budge: '[as] I eat it'). ẖr 'under' is the pole with a sign on top (T28) and r. smꜣm is the folded cloth s, a plant on a stem (coded M21, the sign sm, approximate; Budge's type may set it as one sign with the vulture), the vulture ꜣ, the owl m and a curl with three hanging locks (D3, approximate), the classifier of hair: smꜣm 'leafage, foliage' (?), the hair of a tree (Budge: semam); compare smꜣmw, the trees of Spell 124. imꜣ is the sign im (Z11) with m and two strokes: Budge reads 'the tree of', and imꜣ is the name of a tree, but its ꜣ and a tree classifier are not written, and the same signs spell imy 'which is in'; the reading is doubtful. ḥwt-ḥr 'Hathor' is the enclosure ḥwt (O6, approximate) with the face ḥr beside it, r and t as complements, and the cobra as classifier of a goddess; Hathor is 'the house of Horus'. ḥnwt·i 'my lady' is the wick ḥ, the pot nw (W24) and t with a small pot (W10, approximate) as classifier, and ·i (Budge: ḥent-à). Hathor as lady of the sycamore gives food and drink to the dead from her tree.",
  'words': [
   (311,) + SXMI,
   (312,) + QQI,
@@ -177,7 +177,7 @@ UNITS = [
  ]},
 # 11  w319-w327  I make offerings in Busiris and Heliopolis
 {'l': "make · I · an-offering · make · I · bread · in · Busiris · grain(?) · in · Heliopolis",
- 'i': "I make an offering; I make bread in Busiris and grain-offerings (?) in Heliopolis.",
+ 'i': "I make an offering; I make bread in Busiris and grain (?) in Heliopolis.",
  'n': "ir·i is the eye ir with r as complement and ·i: 'I make', a sḏm·f. ꜥꜣbt is a horizontal rod with a lozenge tip (coded the column ꜥꜣ, O29, approximate), b and t, a tall lattice frame (coded R3, approximate), Y1a and a stroke: ꜥbt 'offering', spelled here as if ꜥꜣbt (Budge: āabet). ir·i again, this time the eye with ·i alone; t 'bread' as before. m ḏdw 'in Busiris' is the djed pillar twice (the second a complement) with w and the town sign: Busiris, the city of Osiris in the Delta. wꜣḥyt is the cord wꜣḥ (V29, approximate) with ḥ, two reeds y, t, and a small round sign (N33, approximate) over a bar with strokes hanging under it (N16, approximate) as grain classifiers: wꜣḥyt 'grain, corn' (?), offered as food (Budge: uaḥit, 'oblations'); the word is not met elsewhere in the published parts and the sense is doubtful. Budge's numeral 8 stands before the last word. iwnw 'Heliopolis' is the pillar iwn (O28), the pot nw and the town sign (Budge: Ànnu). The two cities of Osiris and of the sun stand for the whole land.",
  'words': [
   (319, 'ir·i', 'iri', 'p:ir c:r s:·i', 'ir:0-1 ·i:2'),
@@ -193,7 +193,7 @@ UNITS = [
 # 12  w328-w330  I put on the garment of Matait
 {'l': "put-on · I · the-garment · of-Matait(?)",
  'i': "I put on the garment of Matait (?).",
- 'n': "wnḫ·i is wnḫ as above, with the cloth (V6, approximate) as classifier and ·i: 'I put on', a sḏm·f. dꜣiw is the flat hand d (D46), the vulture ꜣ, the reed i and the chick w, with a long rounded bar (X4, approximate), the bag (V33) and a stroke as classifiers: a garment, cloth wrapped about the body (?) (Budge: ṭaàu, 'covering'). mꜥtꜣyt is the owl with the forearm across it (G17 with D36), t over a small cup (W10, approximate; not read), the vulture ꜣ, two reeds y and t, with an oval (coded the egg H8, approximate) and the cobra as classifiers: a name not otherwise known; the egg and the cobra are the classifiers of goddesses' names, and it is taken as the name of a goddess (Budge: Mātait). The reading of the name is doubtful. Fine linen is what the gods wear.",
+ 'n': "wnḫ·i is wnḫ as above, with the cloth (V6, approximate) as classifier and ·i: 'I put on', a sḏm·f. dꜣiw is the flat hand d (D46), the vulture ꜣ, the reed i and the chick w, with a long rounded bar (X4, approximate), the bag (V33) and a stroke as classifiers: a garment, cloth wrapped about the body (?) (Budge: ṭaàu, 'covering'). mꜥtꜣyt is the owl with the forearm across it (G17 with D36), t over a small cup (W10, approximate; not read), the vulture ꜣ, two reeds y and t, with an oval (coded the egg H8, approximate) and the cobra as classifiers: a name not otherwise known; the egg and the cobra are the classifiers of goddesses' names, and it is taken as the name of a goddess (Budge: Mātait). The reading of the name is doubtful. The dead man is dressed as the gods are dressed.",
  'words': [
   (328, 'wnḫ·i', 'wenekhi', 'p:wn c:n p:ḫ d s:·i', 'wnḫ:0-3 ·i:4'),
   (329, 'dꜣiw', 'daiu', 'p:d p:ꜣ p:i p:w d d d', 'dꜣiw:0-6'),
@@ -227,7 +227,7 @@ UNITS = [
 # 15  w344-w348  the four sides of Ra are the length of the earth
 {'l': "the-four-sides · of-Ra · (are)-the-length · of · the-earth",
  'i': "The four sides of Ra are the length of the earth.",
- 'n': "ifdw is the reed, the viper f, a flat sign coded the hand d (D46, approximate) and w, with four strokes printed as two pairs: ifdw 'the four sides, the four quarters', from ifd 'four' (Budge: àfṭu). rꜥ 'of Ra' follows as a direct genitive. ꜣw is an arch with curled feet (coded F40, the sign ꜣw, approximate) with w, Y1a and a stroke: ꜣw 'length, extent'. nt is water n and t, the genitive adjective in its feminine form, 'of'. tꜣ 'the earth' is the land sign (N16, approximate). Again a sentence with no verb: 'the four sides of Ra (are) the length of the earth'. The sun's circuit marks out the limits of the world.",
+ 'n': "ifdw is the reed, the viper f, a flat sign coded the hand d (D46, approximate) and w, with four strokes printed as two pairs: ifdw 'the four sides, the four quarters', from ifd 'four' (Budge: àfṭu). rꜥ 'of Ra' follows as a direct genitive. ꜣw is an arch with curled feet (coded F40, the sign ꜣw, approximate) with w, Y1a and a stroke: ꜣw 'length, extent'. nt is water n and t, the genitive adjective in its feminine form, 'of'; ꜣw is masculine and would take n, so either nt is carelessly written or a feminine word is meant, and the agreement is not certain. tꜣ 'the earth' is the land sign (N16, approximate). Again a sentence with no verb: 'the four sides of Ra (are) the length of the earth'. The sun's circuit marks out the limits of the world.",
  'words': [
   (344, 'ifdw', 'ifdu', 'p:i p:f p:d p:w d d', 'ifdw:0-5'),
   (345,) + RA,
@@ -251,7 +251,7 @@ UNITS = [
 # 17  w356-w362  I recall the words of Atum to my father with my mouth
 {'l': "call-to-mind · I · the-words · of-Atum · to · my-father · with · my-mouth",
  'i': "I call to mind with my mouth the words of Atum to my father.",
- 'n': "sḫꜣ·i is the folded cloth s and a loop on a stalk (coded the lotus ḫꜣ, M12, approximate), with the man with hand to mouth as classifier and ·i: sḫꜣ 'remember, call to mind, mention', a sḏm·f (Budge: seχa, 'make mention'). ḏdt 'words, speech' is the fire-drill (U28, approximate), here for ḏ, the hand d and t, with the man with hand to mouth and a stroke as classifiers. itm 'Atum' as before, a direct genitive. n is water n; it is taken as the preposition 'to', 'the words of Atum to my father'; Budge takes it as linking Atum and 'my father' ('Tmu, my father'), which would want no n, and the construction is doubtful. itf·i 'my father' is the reed, t and the viper f, with a seated wigged figure (A40) as classifier and ·i. m rꜣ·i 'with my mouth' is the owl, the mouth with a stroke and ·i: the instrumental m. The father of the dead man, as Osiris, is the creator's heir.",
+ 'n': "sḫꜣ·i is the folded cloth s and a loop on a stalk (coded the lotus ḫꜣ, M12, approximate), with the man with hand to mouth as classifier and ·i: sḫꜣ 'remember, call to mind, mention', a sḏm·f (Budge: seχa, 'make mention'). ḏdt 'words, speech' is the fire-drill (U28, approximate), here for ḏ, the hand d and t, with the man with hand to mouth and a stroke as classifiers. itm 'Atum' as before, a direct genitive. n is water n; it is taken as the preposition 'to', 'the words of Atum to my father'; Budge takes it as linking Atum and 'my father' ('Tmu, my father'), which would want no n, and the construction is doubtful. itf·i 'my father' is the reed, t and the viper f, with a seated wigged figure (A40) as classifier and ·i. m rꜣ·i 'with my mouth' is the owl, the mouth with a stroke and ·i: the instrumental m. Who 'my father' is is not said.",
  'words': [
   (356, 'sḫꜣ·i', 'sekhai', 'p:s p:ḫꜣ d s:·i', 'sḫꜣ:0-2 ·i:3'),
   (357, 'ḏdt', 'djedet', 'p:ḏ p:d p:t d d', 'ḏd:0-4'),
@@ -279,7 +279,7 @@ UNITS = [
   (367, 'sd', 'sed', 'p:s p:d d d d', 'sd:0-4'),
   (368, 'tpw', 'tepu', 'l:tp d d', 'tp:0-2'),
   (369, 'ḥr·f', 'heref', 'p:ḥr d s:·f', 'ḥr:0-1 ·f:2'),
-  (370, 'snḏ', 'senedj', 'l:snḏ d', 'snḏ:0-1'),
+  (370, 'snḏ', 'senedj', 'p:snḏ d', 'snḏ:0-1'),
   (371, 'r·f', 'eref', 'p:r s:·f', 'r:0 ·f:1'),
   (372, 'im', 'im', 'p:i p:m', 'im:0-1'),
  ]},
@@ -308,7 +308,7 @@ UNITS = [
  ]},
 # 22  w384-w387  Geb refreshes me; he gives me his crowns
 {'l': "refreshes · Geb · gives · he · to-me · his-crowns",
- 'i': "Geb refreshes me with cool water, he gives me his crowns.",
+ 'i': "Geb refreshes (me) with cool water; he gives me his crowns.",
  'n': "qbḥ is q, b and the wick ḥ, with a tall slender jar with water at its side (W15, approximate) as classifier: qbḥ 'cool water; be cool', here a verb with Geb as its subject, 'Geb gives cool water, refreshes' (Budge: 'giveth water Seb'); its object is not written. Budge prints ṭā-f-nà as one group; it is split into di·f and n·i (q re-indexed). di·f is the forearm with the loaf (D37), which writes di of rdi 'give', with ·f; n·i is water n with ·i, 'to me'. ḫꜥw·f is the hill with the rising sun (N28, approximate) with a low flat sign for ꜥ, w, Y1a and a stroke, and ·f: ḫꜥw 'crowns, glorious appearings' (Budge: χāāu-f, 'his risings'); either sense is possible, and 'crowns' is taken for a gift. To receive the earth-god's crowns is to receive the kingship of Osiris.",
  'words': [
   (384, 'qbḥ', 'qebeh', 'p:q p:b p:ḥ d', 'qbḥ:0-3'),

@@ -1,7 +1,7 @@
 # Spell 79, second half: w116..w196 (Plate 26, lines 12-18)
 
 M = ('m', 'em', 'p:m', 'm:0')
-N = ('n', 'en', 'p:n', 'n:0')
+N = ('n', 'en', 'p:n', 'ny:0')                                      # genitive n 'of'
 NB = ('nb', 'neb', 'p:nb', 'nb:0')
 NTR = ('nṯr', 'netjer', 'l:nṯr d', 'nṯr:0-1')                              # R8 A40
 NTRW = ('nṯrw', 'netjeru', 'l:nṯr d d', 'nṯr:0-2')                         # R8 Z1 Z2
@@ -18,8 +18,8 @@ HINTS = {
 }
 
 BROADEN = {
- 'm': "also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts",
- 'tp': "tp mšrw 'at the head of the evening', at nightfall (with a word of time)",
+ 'm': "also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+ 'tp': "also the beginning, the first part of a span of time (with a word of time: tp mšrw 'the head of the evening', nightfall)",
  'sṯs': "a second word of the same spelling (?): a drink, perhaps a kind of wine or beer (noun; written s-ṯs-s with two strokes and a jar as classifier; reading and sense doubtful; Budge: seθes, 'wine (?)')",
 }
 
@@ -27,7 +27,7 @@ UNITS = [
 # 0  w116-w118  I have come, knowing you
 {'l': "have-come-I · knowing · you",
  'i': "I have come, knowing you.",
- 'n': "ii·n·i 'I have come': the double reed ii (M18) with the reed i as complement and the walking legs as classifier, then water n, the n of the sḏm·n·f, and the seated man ·i, as in line 9. Budge reads the next group χer 'to' and joins it to θen ('to you'), but the papyrus writes the mouth r over the placenta ḫ with the roll Y1a, the spelling of rḫ 'know' (as in lines 5 and 11), not ḫr. As it stands it reads rḫ ṯn 'knowing you': rḫ is the stative of 'know' with its ending ·kwi not written (in line 7 only the basket k of it is written), and ṯn is the plural dependent pronoun 'you', the rope ṯ and water n over plural strokes, as in rḫ·kwi ṯn 'I know you' in lines 7 and 10. The scribe may have meant ḫr·ṯn 'to you', which he writes in the same words at line 14 (ii·n·i ḫr·ṯn), and that is how Budge reads it; since what stands also gives good sense, it is translated as written. The 'you' are the gods greeted in the first half of the spell.",
+ 'n': "ii·n·i 'I have come': the sign ii (M18, a reed with walking legs) with the reed i as complement and the walking legs as classifier, then water n, the n of the sḏm·n·f, and the seated man ·i, as in line 9. Budge reads the next group χer 'to' and joins it to θen ('to you'), but the papyrus writes the mouth r over the placenta ḫ with the roll Y1a, the spelling of rḫ 'know' (as in lines 5 and 11), not ḫr. As it stands it reads rḫ ṯn 'knowing you': rḫ is the stative of 'know' with its ending ·kwi not written (in line 7 only the basket k of it is written), and ṯn is the plural dependent pronoun 'you', the rope ṯ and water n over plural strokes, as in rḫ·kwi ṯn 'I know you' in lines 7 and 10. The scribe may have meant ḫr·ṯn 'to you', which he writes in the same words at line 14 (ii·n·i ḫr·ṯn), and that is how Budge reads it; since what stands also gives good sense, it is translated as written. The 'you' are the gods greeted in the first half of the spell.",
  'words': [
   (116,) + IINI,
   (117, 'rḫ', 'rekh', 'p:r p:ḫ d', 'rḫ:0-2'),
@@ -77,7 +77,7 @@ UNITS = [
 # 4  w143-w147  goddesses and women exult over him
 {'l': "exult · for-him · goddesses · women · see-they · him",
  'i': "goddesses and women exult over him when they see him.",
- 'n': "Budge's θeḥeḥ-nef is split into ṯḥḥ and n·f (q re-indexed). ṯḥḥ is the tethering rope ṯ and two wicks ḥḥ, then a flat sign (U15, approximate) and the seated man, both taken as classifiers; the seated man is not the suffix ·i, since the subjects follow: ṯḥḥ 'exult', a sḏm·f, with the dative n·f 'for him, over him' before the noun subjects, as in the clause before. nṯrwt 'goddesses' is the flag with t and r as complements, two strokes, the cobra (I12), the classifier of goddesses, and a stroke; the feminine plural ending is not written. ḥmwt 'women' is the bowl ḥm (N41, approximate), t and the seated woman with a stroke; the two nouns stand side by side, 'goddesses and women'. mꜣꜣ·sn is the eye with the sickle mꜣ (U1) written over it, the vulture ꜣ twice and ·sn 'they' (the bolt s, water n and plural strokes): a sḏm·f, 'they see', here a circumstantial clause, 'when they see'. sw 'him' is the dependent pronoun, the plant sw with w, the object of the verb. Gods and humans, heaven and earth, greet the rising god together.",
+ 'n': "Budge's θeḥeḥ-nef is split into ṯḥḥ and n·f. ṯḥḥ is the tethering rope ṯ and two wicks ḥḥ, then a flat sign (U15, approximate) and the seated man, both taken as classifiers; the seated man is taken as a classifier, not the suffix ·i, since the subjects follow (read as ·i, 'I exult over him', the goddesses and women would need mꜣꜣ·sn as their verb, 'goddesses and women see him'; the reading is doubtful): ṯḥḥ 'exult', a sḏm·f, with the dative n·f 'for him, over him' before the noun subjects, as in the clause before. nṯrwt 'goddesses' is the flag with t and r as complements, two strokes, the cobra (I12), the classifier of goddesses, and a stroke; the feminine plural ending is not written. ḥmwt 'women' is the bowl ḥm (N41, approximate), t and the seated woman with a stroke; the two nouns stand side by side, 'goddesses and women'. mꜣꜣ·sn is the eye with the sickle mꜣ (U1) written over it, the vulture ꜣ twice and ·sn 'they' (the bolt s, water n and plural strokes): a sḏm·f, 'they see', here a circumstantial clause, 'when they see'. sw 'him' is the dependent pronoun, the plant sw with w, the object of the verb. Gods and humans, heaven and earth, greet the rising god together.",
  'words': [
   ((143, 0, 5), 'ṯḥḥ', 'tjeheh', 'p:ṯ p:ḥ p:ḥ d d', 'ṯḥḥ:0-4', {'q': '0:1*2-3:4'}),
   ((143, 5, 7), 'n·f', 'enef', 'p:n s:·f', 'n:0 ·f:1', {'q': '0:1'}),
@@ -87,7 +87,7 @@ UNITS = [
   (147,) + SW,
  ]},
 # 5  w148-w153  I have come to you, appeared on the throne of Ra
-{'l': "have-come-I · to-you · appeared-I · in · the-seat · of-Ra",
+{'l': "have-come-I · to-you · appeared-I · on · the-throne · of-Ra",
  'i': "I have come to you, and I have appeared on the throne of Ra.",
  'n': "ii·n·i ḫr·ṯn 'I have come to you' (the sḏm·n·f), here with placenta ḫ over mouth r, the spelling of the preposition ḫr 'to' (of persons); ḫꜥ·kwi 'I have appeared', the stative with ·kwi, as before. m 'in, on'. st is the seat (Q1), which writes st, with t as complement and two strokes; Budge reads them as i (àuseti), but they are not read here: 'seat, throne'. rꜥ is r, U15 for ꜥ and the seated god with the sun-disc on his head (C1) as classifier: Ra, the sun-god, in a direct genitive, 'the seat of Ra'. m st rꜥ can also mean 'in the place of Ra', standing in for him. To appear on the sun-god's throne is to rise as the sun.",
  'words': [
@@ -124,7 +124,7 @@ UNITS = [
  'i': "I drink setjes at nightfall, as this noble one of the lord of mankind.",
  'n': "swr·i is the bolt s, a bird with a forked tail (G36, the swallow wr, approximate), r as complement, the reed i, then water and a man with his hand to his mouth (A2) as the classifiers of drinking, and ·i: the sḏm·f of swri 'drink', 'I drink'; Budge's numeral 16 stands before it. The next word is doubtful. It is the bolt s, a long knotted cord (S24, approximate), which writes ṯs, the bolt again as complement, two strokes, a small round jar with spikes (W22, approximate) and a stroke: sṯs, a word not otherwise known in this edition. The jar marks it as a drink, and Budge, with a query, translates 'wine (?)'; it is left untranslated here. The jar stands between sṯs and the next word, and may belong to either. tp mšrw 'at the head of the evening', at nightfall: tp is the head with a stroke; mšrw is the owl m, U15 (Budge reads ā, not read here, as the arm is not read in Spell 15), the pool š (N37, approximate), r, a recumbent lion (E23, approximate), which writes rw, w, and the sky with a star hanging from it (N2, approximate), the classifier of night. m sꜥḥ pn 'as this noble one': sꜥḥ is the bolt s, U15 for ꜥ, the wick ḥ and an ankh-like sign (S34, approximate) as classifier; it is the word for a noble, and for the noble body of a god or of the dead, which Budge renders 'mummy'. pn 'this' is p and n. n nb tmmw 'of the lord of mankind': the preposition n as the genitive, nb, and tmmw, written t, the sledge tm (U15, approximate), m, w, the seated man and woman and a stroke. tmmw 'all people' comes from tm 'complete', the root of the name of Atum, to whom the spell is first addressed; the lord of mankind is probably the creator.",
  'words': [
-  (163, 'swr·i', 'sewri', 'p:z p:wr c:r p:i d d s:·i', 'swri:0-5 ·i:6'),
+  (163, 'swr·i', 'suri', 'p:z p:wr c:r p:i d d s:·i', 'swri:0-5 ·i:6'),
   (164, 'sṯs', 'setjes', 'p:z p:ṯs c:z d d d', 'sṯs:0-5'),
   (165, 'tp', 'tep', 'l:tp d', 'tp:0-1'),
   (166, 'mšrw', 'mesheru', 'p:m d p:š c:r p:rw c:w d', 'mšrw:0-6'),

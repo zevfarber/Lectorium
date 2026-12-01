@@ -260,6 +260,21 @@ Ximénez's paragraphs and headings.
 | yachvach, iachvach (009, 032) | headdress(?) | headdresses (?) (mt yachwach for both spellings) | crowns |
 | coxtun (032) | wall | the wall (mt koxtun) | fortress |
 | banoh ꜩih (032) | deed word | made their word a deed | kept their word |
+| ahlabal (028, 032, 033) | warmonger | warriors | makers of war |
+| vonon, zital (030, 033) | horseflies(?), hornets(?) | the horseflies (?) and the hornets (?) ((?) in `i` at first mention in 033) | wasps, bees |
+| cocob (033) | gourd(?) | the gourds (?) (mt kokob') | calabashes |
+| culelabal (033) | means-of-opposing(?) | their weapon against the nations (?) | — |
+| ahpatan (033) | tribute-payers | tributaries | vassals |
+| camel (033) | ones-to-die | deserved to die | mortals |
+| zach, zachic (of the four, 033) | vanish | vanished, their vanishing | died |
+| pixabic (of the four, 033) | took-leave | gave their last counsel, took their leave | — |
+| Pizom Ꜫaꜫal; Pizom (033) | Wrapped Glory; Bundle | the Pizom Q'aq'al, glossed once 'the Bundle of Glory'; the Pizom (mt Pisom Q'aq'al) | Majesty Enveloped |
+| nabal, nababal (033) | remembrance(?) | the remembrance (?) | memorial |
+| Ꜭocaib (Cocaib), Ꜭocavib, Ꜭoacul, Ꜭoacutec, Ꜭoahau (033) | names kept | K'ocaib, K'ocavib, K'oacul, K'oacutec, K'oahau (v kept, as Cavec) | Qocaib |
+| Caviquib, Nihaibab (033) | names kept | Caviquib, Nihaibab (mt Kawikib', Nijaib'ab') | Cavek, Nihaib |
+| qui xoquil, cal cual (033) | their-wives, their-children their-sons | their wives and their children (mt ki xoqil kal k'wal) | — |
+| ca chui, ox chui (033) | two chuy, three chuy | two chuy, three chuy (?) (Brasseur's 8000 in the note only) | 16,000 / 24,000 in `i` |
+| Cahaual Queh (033) | Lord-of Deer | the Lord of the Deer (?) | King of the Deer |
 
 ## Notes (`n`)
 

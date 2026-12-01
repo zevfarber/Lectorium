@@ -106,3 +106,100 @@ I made every edit in units_src.py by script, with exact substring replacements, 
   Caviquib and K'ocavib keep v (R5).
 
 Pass 1: 0 major / 24 minor / 3 style, 12 refused
+
+## Pass 2
+
+### Checks run
+- **units.json, read again in full (70 units).** I checked every note's grammar labels against the form, `l` word by word against the K'iche', and `l` against `i` for sense and force. All couplets are still couplets in `i`, and the house rows still match.
+- **mt.** I compared every mt by script against all values published in 001–032 (case ignored). Only the three deliberate differences remain: camac qamaq' (R1), vcamic wakamik (change 16) and choc choq' (change 21). choc is published as chok ten times. Most of those are 'enter'; 015's 'cried out' is by the letters. This part's choq' is now explained in the glossary by a broadening, so the toggle and the gloss agree. I rechecked the new restorations against the letter rule, and none changed.
+- **Cross-references.** By script I re-ran 60 "(as 0NN)" and "(published)" claims against 001–032 (ahilan, ꜩapih, cholon, choi, lahahic, cula, vꜩinic, cozih, chaninic, yuyub, xulcab, chahcar, tocob, tique, nacah, pixabic, vyab, patan, ꜩacatahic, moh, mezcutahinac, ivila, bizoh, loꜫolah, vticaribal, yaluh, eco, binaah, maixic, vbinaam, catat, hanican, nicvachinel, xnicvachixic, mucuh, zilah, tacatoh, cahic, xelah, elahoc, harub, quir, cotcomihic, cachihilal, ꜭaholanic, zib, cuꜩin, ric …). All hold after pass 1.
+- **Brasseur.** I re-searched every French quotation in the notes in OCR lines 32150–32950, after removing line-break hyphens. One was still inexact (U50, change P1). The others are present, allowing for OCR noise (étes, environnèérent, Mystére, fin. et). The K'iche' forms cited from him are also present: Tzatz, x-hak, mukcheex, gozih, gabaric, yogotahic, x-chiquilih, chuhuchu hetak, Togob, vacamic, pog, gatat, ch'og, k'amag, c'Ahaual Queh, Koh y na, Ch'yv'il na, yvuq, quiron-(vi), tzizbal, qui Quun, xa r'etal, tiqarinak, x-e qam and x-mac-vi cut.
+- **gloss.json, every entry.** I compared each of the 78 entries with the units' reading of the token, its mt (the head word, by script), and its morphology. Every novel form in novel-forms.json has an entry, and there are no extra keys. Every head word is lowercase and equals the lowercased mt the units give that token: xcotcomih → xkotkomij, coxtum → koxtum, and so on. After the rewrite, no Brasseur quotation in the gloss is one he does not print.
+- **Broadenings.** For each of the 266 known forms, I compared the existing glossary entry with the mt and the sense this part gives it. Three mt values are missing from their entries (camac, choc, vcamic). Thirteen more forms are used here in a sense the entry lacks. I added the broadenings in the layout of 032 (old entry whole + " · " + new reading).
+
+### Changes (unit/entry · field · severity · what was wrong · what was done)
+
+Units (in units_src.py, 4 exact, asserted-unique replacements; make_units.py printed `OK: 70 units, 16 paragraphs, 1126 words, longest 37 (U17); paragraph starts at U1, 9, 11, 16, 24, 30, 34, 37, 39, 44, 48, 53, 59, 62, 65, 69`):
+
+- P1. **U50 · n · minor.** The note quoted Brasseur as 'Souvenez-vous de nous'. His text is 'Souvenez-vous donc de nous'. Corrected.
+- P2. **U48 · l · minor.** `l` "Lord-of Deer" dropped the c- of Cahaual, which the note itself names as "c- 'their/our'" (the same fault as pass 1's change 19). Now "their/our-Lord-of Deer".
+- P3. **U12, U59 · l · style.** cal cual was "their-children" here but "their-children their-sons" in U9 for the same pair (the note gives it as two words). Both are aligned with U9.
+
+gloss.json (56 of 78 entries rewritten; the 22 others hold):
+
+- **Major: the meaning contradicts the units.**
+  - **binaam:** the entry had 'bringing low, the doing', from b'an. v binaam / qui binaam is 'its/their name' (b'i' 'name', as 001's vbinaam).
+  - **xmacu:** the entry had 'were lost'. The units read xma 'not' + cu 'then' (Brasseur x-mac-vi cut).
+  - **coxtum:** the entry had 'edge of the wall, parapet'. The word is 032's coxtun 'wall' (house), and 'edge' is chuchi.
+  - **tioma:** the entry had 'clinging, swarming'. The units read ti 'bite' + -oma, 'stings (?)'.
+  - **quilih:** the entry had 'stung; said of the insects and the eyes'. The units have 'swarm (?)' (xchi quilih chuhuchuhe).
+  - **lulutic:** the entry had 'rushing, beating'. `l` has 'they-yell(?)' (rushing is chaninic, beating is cozih).
+  - **hanic:** the entry had 'few, little'. The units take hanic as 'how many' (with hanican and harub), so mavi hanic is 'not many'.
+  - **xilouic:** the entry had 'was seen' and dropped the x-. Pass 1 (change 25) made it the -ou- doer-focus form, 'saw', so mahi xilouic is 'no one saw'.
+- **Minor: wrong or invented morphology, or a sense not in the units.**
+  - nicvachix: the passive was put on the written-apart xe-. Now nikwach + -ix.
+  - muccheex: muk 'hide'. Now muc 'look', as 024.
+  - xnicox: the root was not given. Now nic 'examine' (nik'oj?) + -ox.
+  - cucalaon: it claimed "the 'they' and a verb ending", but the units leave the division undecided.
+  - bexic: 'going to war', which pass 1 removed from `i` (change 6).
+  - xoquil: 'plural of the woman's title'. Now the second piece of quixoquil (ki- + ixoq + -il).
+  - cual: 'paired with xoquil'. Now the second half of alcual, after cal.
+  - xcotcomih: "x- completive + verb". Now tied to 032's cotcomihic.
+  - viquitalic: the vic 'arm' root was missing.
+  - yuiub: not tied to 021's yuyub, and 'whistling' belongs to xulcab.
+  - cai: 'looking down, peering'. Now kay 'look'.
+  - zui: 'deceiving' was invented.
+  - ꜩaconic: the ꜩac 'fall' + -on analysis was missing.
+  - voncoyeheic: 'spread out on the ground' was invented.
+  - bolah: 'sticks'. Now 'piece, chunk'.
+  - elah: 'went out' was invented.
+  - xuꜭaholah: u- 'his'. Now the ergative 'he'.
+  - ꜭocaib: the etymology "K'o- 'be' + -aib'" was invented. Now unexplained, with Brasseur's note as his.
+  - vꜭahau: 'his lord … the k read from ꜭ'. Now 'his father', the cahau word.
+  - caviquib: the head was capitalised (Kawikib'), and 'Cavec' gave the root as the name. Now kawikib', the Caviquib, the Cavec lineage + -ib'.
+  - nihaibab: the head was capitalised. Now lowercase.
+  - chiue: chi + we. Now chi- + iw- + -e, as chire and chique.
+  - cholan: cholaj. Now chol + -an.
+  - cahaual: 'a day-sign name' was invented, the c- was missing, and the head was capitalised.
+  - mezcutah: labelled a passive, though it takes an object (moh i mezcutah). Now tied to 016's mezcutahinac.
+  - pizlic: the example was the wrong phrase.
+  - mahi: 'ma + jun/ji' was invented.
+  - nababal and nabah: the invented root nab'a. Now na 'think of' + -b'al / -b'aj.
+  - ticarinac: tika 'sow'. Now ticar 'begin', as utikarib'al.
+  - xcobic: 'put away' was invented.
+  - cuun: 'a sacred object' was not in the units. Now not understood, with Brasseur 'ce Mystère'.
+  - huiubal: 'your homeland (?)'. The 'your' is i-, and the units do not mark it. The i-for-y spelling is now noted.
+- **Minor: uncertainty marks.** The units treat these words as certain, but the entries said "(?) … meaning uncertain": cabaric, xchapatah, achihilal, yocotahic, chacatahinac, xnacah, cahinac, yocotahinac, zacho, xꜩacat, camel, quiron. The marks are removed, and the morphology is given as the units give it. ꜩaih, ꜩizbal and leman keep their marks, with the units' basis (Brasseur's French) added. Of the 56 rewrites, 8 are major and 48 minor. For tioma, the entry no longer quotes 'piquaient' as Brasseur's, because pass 1 found that word is ours (U18).
+- **Style.** The existing `__broaden__` camac had "ca- 'our'" for the c-, which is now "q- 'our' (qa- before a vowel)".
+
+Broadenings added (16 known forms; old entry whole + " · " + new reading):
+- **The mt differs from the entry:**
+  - choc choq' 'weeps', of the heart, as 027's xoq';
+  - vcamic wakamik 'now', not ukamik.
+- **A new sense:**
+  - chui: a count of eight thousand (Brasseur's xiquipilli, as his);
+  - cozih: 'beat (?)' (their mouths);
+  - xulcab: 'whistling (?)';
+  - tacatoh: 'clinging (?)';
+  - a: 'where (?)', short for apa;
+  - maha: 'gather, seize (?)';
+  - cac: 'shoot (?)';
+  - choi: 'cut (with an axe)', inferred;
+  - cula: 'full (?)';
+  - bixic: 'singing', against the entry's 'being said';
+  - rih: 'old', against 'back';
+  - yao: 'put, set';
+  - na: 'think of, keep in mind';
+  - zachic: 'vanishing', of the four.
+
+### Findings refused (with the reason)
+- **R13. U45 choc choq' against the ten published chok.** I did not reverse pass 1's change 21. The published chok values are mostly ch- + ok 'enter'. Only 015's 'cried out' is the weep word, and it predates 017's rule. The conflict is already listed for the owner, and the broadening now records choq' in the glossary.
+- **R14. U3 and later: the (?) on gourds and insects in `i` only at first mention.** This is pass 1's R3, unchanged. The gloss keeps the (?) on cocob, as `l` does.
+- **R15. zach 'vanished' (U58, U63) as a broadening.** Not added. The entry's 'be lost, brought to nothing' covers it. The noun zachic got a broadening because 'loss, undoing' reads as ruin, not as the four's vanishing.
+- **R16. A broadening for bizoh 'grieve' (U54).** Not added. The entry's root gloss "b'is 'worry, grieve'" already carries it.
+
+### For the owner
+- The Sonnet gloss needed a heavy rewrite: 56 of 78 entries, 8 of them with the wrong meaning. Its typical faults were invented roots (nab'a, tika 'sow', K'o- 'be'), grammar put on the wrong morpheme (passives on a written-apart xe-, u- 'his' for the ergative), and '(?)' on words the units treat as certain. Most of these faults would be caught by checking each entry against the units' note for its token.
+- The glossary's choc entry now lists both chok 'cried out' (015, by the letters) and choq' (033). Bringing 015 into line, as suggested in pass 1, would make the entry consistent.
+
+Pass 2: 8 major / 50 minor / 2 style, 4 refused; 56 of 78 gloss entries rewritten, 16 broadenings added

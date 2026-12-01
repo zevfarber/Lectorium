@@ -65,3 +65,32 @@ Counts: major 8, minor 15, style 4.
 ### Open
 
 LHYK (letter order on the print); ǰān yʾn against gyʾn; farbīh against frabīh; hāwand-iz(?); kadār-iz-ē(?); abāz nišast(?); čašmagān(?); the subject of yazēnd in §4.34(?).
+
+## Pass 2
+
+The gloss (85 entries plus 3 broadened) was checked against the text and against MacKenzie-system lemmas and present stems. Every form of `t` that was not already entered has an entry, and there are no stray entries. No entry states a spelling. The three broadened entries (dīd, tā, ka) each contain the old entry whole + " · " + the new reading. The Avestan words (uštā, ahmāi, yahmāi, kahmāičīt) are glossed sensibly as Avestan. Edits by script.
+
+### Changes
+
+- gloss · was-pānag · major · "of many guardians" gets the compound backwards, and "said of the Činwad Bridge" pins the entry to one line · now "guardian of many (was 'many' + pānag 'guardian, protector')"
+- gloss · čašmagān · minor · "eminent, distinguished person" was given as the word's meaning; that is only this passage's guess · now "something that draws the eye (čašm 'eye' + -ag); in gāh ī čašmagān perhaps 'the distinguished' (?) (plural)"
+- gloss · ham · minor · "makes the perfect" misnames the grammar: participle + h- is the ordinary past of an intransitive verb · now "makes the past: mad ham 'I came, I have come'"
+- gloss · hāwand-iz · minor · gave only the contextual sense and not what the word is made of · now "yet, still (?) (hāwand 'equal, like' + -iz 'even, also')"
+- gloss · kadār-iz-ē · minor · "whoever" is not what kadār means ("which") · now "whichever, anyone at all (?) (kadār 'which' + -iz + indefinite -ē)"
+- gloss · rōn · style · carried a (?) that units.json does not have · (?) removed
+- 4.3–4.4 (4.4) · n · minor · "Haug read the word … as hāwand-iz" suggested a superseded reading, but `t` keeps hāwand-iz · now "hāwand-iz (Haug hâvandich) is literally 'even the like' …; the word is uncertain(?)"
+
+Counts: major 1, minor 5, style 1.
+
+### Open items from pass 1
+
+- ǰān yʾn: settled; kept. On the type (n119, line 6, the group after W following dyl) it is a short group with no second hook before ʾn. That fits yʾn as written here, not gyʾn. The `w` follows the type.
+- LHYK dūr: accepted. On the print Haug's leading a is the ʾ/H shape, followed by the r/l stroke, the hook and k. Since H and ʾ share a form, his "arîk" is a misreading of these same letters, and the word-sign fits the sense and the Aramaic. One doubt remains: the H shape stands to the right of the stroke, where LHYK would put the L-stroke first. It is kept as a confirmed word-sign, with that doubt stated.
+- farbīh / frabīh: not settled. `w` plpyh is right either way, and Haug reads farpîh. Without a reference I am not confident which is the standard read form, so `t` and the gloss keep farbīh. Still open.
+
+### Refused
+
+- gloss · uštā, ahmāi, yahmāi, kahmāičīt · they cite "Yasna 43.1", which looks like pinning to a line · kept: these Avestan words occur only in this quotation, and naming their source is the general fact about them
+- gloss · yazēnd (?) · the doubt is about the subject, not the form · kept, because units.json marks "worship(?)" in `l` and `i`
+- gloss · dīd broadened with the noun "sight" · arguably a separate lemma · kept: the reader splits by form, and the form is the same
+- units · a fresh read of all 24 units found nothing else to change beyond pass 1 and the §4.4 note above

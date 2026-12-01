@@ -21,3 +21,13 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Čakād was voiced to Čagād, but Dāitīg was left unvoiced as a name from Avestan. Undecided whether it should be Dāidīg.
 - Several dictionary spellings come from the system, not from a letter-by-letter check of the type: ckʾt, dʾytyk, cynwt, pwhl, ʾwhrmzd, hwrwdt, ʾhycyt, lʾdynyt, pytʾmbl, dpywl, plcʾnk, gw-wcʾl.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-01 · readings left open in chapter 4
+- SGDE for namāz (§4.3) is identified from the sense and the root sgd; the type on n117 shows a word-sign group, but not every letter could be confirmed. Marked (?) in the table.
+- LHYK for dūr (§4.27): Haug's arîk fits the letters, but on the print the H shape seems to stand before the l stroke. Marked (?) in the table.
+- ǰān is written yʾn (the type on n119 shows a single hook), not the dictionary's gyʾn.
+- farbīh is kept as Haug reads it; frabīh is possible. w (plpyh) is the same either way.
+- Marked (?): hāwand-iz (§4.4), kadār-iz-ē (§4.11), pestān abāz nišast (§4.19), gāh ī čašmagān (§4.31), who worships whom in §4.34.
+- The Avestan quotation (§4.11) is written in small letters as best read; not checked letter by letter. rapihwintar lpytwyntl is a best reading.
+- Spellings from the system, not checked letter by letter on n119–n121: ʾltʾy, KBD-pʾnʾk, plpyh/plpyhtl, cšmkyhʾtl, šnʾdynyt, gʾsʾnyk.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

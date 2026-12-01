@@ -46,3 +46,6 @@ Units/about: 0 major, 11 minor, 4 style. Glossary: 0 major, 4 minor, 5 style. Gl
 - **Rubric and restored signs.** Rechecked. Every one is stated: (247,5), (376,0), (377,5), (383,2), (393,4–5). Rubric: C 0, 1, 5, 6 and D 0. In D 0 the name ptḥ is black.
 - **Cross-references cited in the notes.** All verified against the published files: Spell 26 ꜥm with Z11; Negeg-wer with W11 in Spells 59 and 54; ḫnn in Spell 77; m-mꜥ in Spell 15; R22 in the place of Aa13 in Spell 1's sḫm.
 - **say "sureni" (D) against spec_B "sewri" for the same verb.** These are inconsistent. By the rule (w → u) "sur-" is right. spec_B is not mine to edit, so this is flagged to the other reviewer.
+- **Coordinator check, genitive n.** Every genitive in spec_C/spec_D already uses lemma `ny`: w347 nt, w381 n. Lemma `n` is used only for the negative (w288, w292, w297) and the preposition "to" (w359, and n·i at w386 and w388). That matches the published n·i and the known `n` entry ("a second word of the same spelling: the preposition 'to, for'"). spec_C has no free genitive n. No change.
+- **Coordinator check, swr·n·i (w270).** The first sign is S29, the folded cloth, not O34 (the packet notes "no bolt O34 here"), so `p:s` is right. No change.
+- **qbḥ and r broadens.** Not changed in this review.

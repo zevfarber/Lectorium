@@ -2712,3 +2712,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed with a note: P1005L05 سياق (انتم سياق على المقدم احمد الدنف, read siyāq, 'my plea with'; may be a corruption of a word for 'intercessors'); P1004L22 ما له read mā lahu ('what was his'; مالِه 'his wealth' split is possible, same sense); P1005L11 وقد اوقد الشموع read active awqada; P1006L09 ولايخلص read yukhalliṣu ('saves'), yakhluṣu possible; P1006L12 انه لاينقطع (anna with the indicative). Spacing kept: قد امك (quddāmaka), ياوالدي, اميرالمؤمنين.
 - Glossary entry rewritten deliberately: تُوُفِّيَ (called the passive of Form II وَفَّى; it is the passive of Form V تَوَفَّى). The verse note names Kaʿb ibn Zuhayr for the first line (كل ابن انثى…), as the well-known attribution.
 - The next unit is Night 262: the print has no Night 261 (see the PDF 1028–1035 entry). The 262 publishing run follows the print's numbering unless the owner has removed 261 from `SKIPPED_IN_PRINT` by then. Nothing waits on the owner.
+
+## Night 262 (P1007L01–P1009L05, published 2026-12-01, unattended)
+- Numbered 262, following the print: `SKIPPED_IN_PRINT = {261}` was still in place, so the print's numbering stands (file `nights-262.json`). The night-formula note and `about` tell the reader the edition prints no Night 261.
+- Emended (emend.json): P1007L11 رأتها→رأته ('she had seen him', ʿAlāʾ al-Dīn; the feminine suffix makes no sense).
+- Kept as printed with a note: P1008L14–15 ما قطعه عنّا الّا عذر (no lām of لعذر; read as the subject); P1008L20 وجعفر pointed وَجَعْفَرَ with a bare fatḥa (accusative after inna; the print has no alif of tanwīn); run-together السعيدان, وهبهالك (twice), لاحيلة; شهر / زاد split across the line break in the closing formula.
+- Shared glossary entries rewritten deliberately: وَهَبْتُ (had a wrong و + analysis; the و is a root letter), جَعْفَرُ and جَعْفَرَ (called a diptote; Jaʿfar is fully declined). Nothing waits on the owner.

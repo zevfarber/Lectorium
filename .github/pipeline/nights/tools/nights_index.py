@@ -208,6 +208,10 @@ def find_markers(lines):
 
 
 PRINTED_AS = {70: 69}   # night -> wrong ordinal the print carries (accepted, 2026-10-31)
+# Found ahead of the transcription by tools/night_labels.py and confirmed on the page images
+# (2026-12-01): Night 419 is labelled "the 9th after 400" (PDF 1387), Night 437 a second "436th"
+# (PDF 1423), Night 453 a second "452nd" (PDF 1450). Wrong labels on real nights; the count is unaffected.
+PRINTED_AS.update({419: 409, 437: 436, 453: 452})
 
 # Night numbers the print never uses (2026-12-01): the edition goes from Night 260 (label at
 # P1004L10, closing at P1006L20) straight to a label "the 262nd" at P1007L01; no Night 261 label

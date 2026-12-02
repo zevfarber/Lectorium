@@ -9,13 +9,13 @@ The established text (pinned) follows, one paragraph per block. A unit's `t` is 
 Quehecut ri ahauab ta que meuahic chupan ri beleh vinac, oxlahu vinac, vclahu vinac puch; qui meuaih ꜫih, choc qui ꜭux chuvi cal qui ꜭahol, chuvi puch ronohel ixoc, aleual, ta xqui ban qui patan huhun chi ahauab.
 
 ¶3
-Are lochal zac ꜭazlem, lochal puch ahauarem, are rahauarem Ahpop, Ahpop Camha, Ꜫalel, Ahꜩic Vinac. E ca cab ta que oquic, que halou quib chi recalixic amac ruꜭ ronohel Quiche Vinac.
+Are lochal zac ꜭazlem, lochal puch ahauarem, are rahauarem Ahpop, Ahpop Camha, Ꜫalel, Ahꜩic Vinac. E ca cab ta que oquic, que halou quib chi reꜫalixic amac ruꜭ ronohel Quiche Vinac.
 
 ¶4
 Xahun xel vi v xe ꜩih, v xe puch ꜩucuh, cooh; xavi v xe ꜩih. Xavi quehe cu bano Tamub, Ilocab, ruꜭ Rabineleb, Cacchiqueleb, Ahꜯiquinaha, Tuhalaha, Vchabaha; xahun cheel vi ta xiquin chiri Queche ta chu ban rech ronohel.
 
 ¶5
-Mana xaqui quehe xe ahauaric. Mana xa xqui cac cochih ꜩucul que, cool que; xata qui vain, v caha xqui bano. Ma pu xa loc tah; xqui ꜩuba, xquelecah c ahauarem, qui ꜫaꜫal, qui tepeual.
+Mana xaqui quehe xe ahauaric. Mana xa xqui cac cochih ꜩucul que, cool que; xata qui vain, v caha xqui bano. Ma pu xa loc tah; xqui ꜩuba, xqueleꜫah c ahauarem, qui ꜫaꜫal, qui tepeual.
 
 ¶6
 Manai pu xata quehe xcah v zivan v tinamit; chuti amac, nima amac nim rahil xqui yao. Xul xit, xul puac, xul puch cuhcab, racan tuic, racan chi cual, chi yamanic; xul puch raxon, cubul, chachic, v patan ronohel amac. Xul chi qui vach naual ahauab Cucumaꜩ, Cotuha, chuvach puch Quicab, Cavizimah, ri Ahpop, Ahpop Camha, Ꜫalel, Ahꜩic Vinac.

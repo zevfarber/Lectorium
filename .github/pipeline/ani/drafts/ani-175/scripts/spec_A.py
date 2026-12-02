@@ -61,7 +61,7 @@ UNITS = [
 {'p': True,
  'l': "spell · of · not · dying · again",
  'i': "Spell for not dying a second time.",
- 'n': "The papyrus writes the title, with ḏd in that follows, in red. rꜣ 'spell' is the mouth with a stroke, as in every chapter title, and n is the genitive. tm is t, the sledge-like sign tm (coded U15, as the house codes it) and the owl m as complement, with a tall upright roll as classifier: the negative verb tm 'not to do', which takes the verb it denies after it. mt is the owl m and t, then a kneeling man with a hand at his head (coded A14, approximate; A13 is possible), the classifier of death and enemies: mwt 'die', written without its w, here the form after tm, 'not dying'. m nm 'again, a second time' is m and then a slanting tapering rod (coded T34, the butcher's knife nm, approximate) with m as complement and the roll: the phrase is known from other titles, but its sense rests on use (Budge: 'a second time'). The 'second death' is the final destruction of the dead, which this spell wards off; the spell itself is a talk between the dead man and the creator Atum.",
+ 'n': "The papyrus writes the title, with ḏd in that follows, in red. rꜣ 'spell' is the mouth with a stroke, as in every chapter title, and n is the genitive. tm is t, the sledge-like sign tm (coded U15, as the house codes it) and the owl m as complement, with a tall upright roll as classifier: the negative verb tm 'not to do', which takes the verb it denies after it. mt is the owl m and t, then a kneeling man with a hand at his head (coded A14, approximate; A13 is possible), the classifier of death and enemies: mwt 'die', written without its w, here the negatival complement, the form a verb takes after tm: 'not dying'. m nm 'again, a second time' is m and then a slanting tapering rod (coded T34, the butcher's knife nm, approximate) with m as complement and the roll: the phrase is known from other titles, but its sense rests on use (Budge: 'a second time'). The 'second death' is the final destruction of the dead, which this spell wards off; the spell itself is a talk between the dead man and the creator Atum.",
  'words': [
   (0, 'rꜣ', 'ra', 'l:rꜣ d', 'rꜣ:0-1'),
   (1,) + N,
@@ -85,7 +85,7 @@ UNITS = [
 # 2  w11-w19  O Thoth, what is it that has happened?
 {'l': "O · Thoth · what · is-it · that-has-happened · it(?) · among · the-children · (of)-Nut",
  'i': "O Thoth, what is it that has happened among the children of Nut?",
- 'n': "Ani speaks to Thoth. i 'O' is the reed with the man with hand to mouth as classifier, the vocative. ḏḥwty 'Thoth' is the ibis on its standard (G26), which writes the god's name, with t and two strokes y. išst 'what?' is the reed i, a small loop with crossed tails (the looped cord šs, coded V6, approximate), the bolt s (said s) as complement, t and the man with hand to mouth: the interrogative, and išst pw 'what is it?' opens the question. ḫprt is the scarab ḫpr with r as complement, t and plural strokes: the feminine participle of ḫpr 'come about, happen', 'what has happened'. st is the bolt and t, the dependent pronoun 'it' (or 'them'), apparently taking up the question again; its place here is not clear, and it is left out of the translation. m here is 'among'. msw 'children' is the three fox-skins ms with s as complement, w, a small seated child (A17, approximate), a seated woman and a stroke. nwt 'Nut' is the pot nw, t, the sky sign and a rearing cobra, the classifier of goddesses; Nut is joined to msw directly, with no n. The 'children of Nut' are Osiris, Isis, Seth and Nephthys, and the gods of their circle; the next lines say what they have done.",
+ 'n': "Ani speaks to Thoth. i 'O' is the reed with the man with hand to mouth as classifier, the vocative. ḏḥwty 'Thoth' is the ibis on its standard (G26), which writes the god's name, with t and two strokes y. išst 'what?' is the reed i, a small loop with crossed tails (the looped cord šs, coded V6, approximate), the bolt s (said s) as complement, t and the man with hand to mouth: the interrogative, and išst pw 'what is it?' opens the question. ḫprt is the scarab ḫpr with r as complement, t and plural strokes: the feminine participle of ḫpr 'come about, happen', 'what has happened'. st is the bolt and t, the dependent pronoun 'it' (or 'them'), apparently taking up the question again; its place here is not clear, and it is left out of the translation. m here is 'among'. msw 'children' is the three fox-skins ms with s as complement, w, a small seated child (A17, approximate), a seated woman and a stroke. nwt 'Nut' is the pot nw, t, the sky sign and a rearing cobra, the classifier of goddesses; Nut is joined to msw directly, with no n. In the myth the children of Nut are Osiris, Isis, Seth and Nephthys; the text does not say which of them, or which of their followers, is meant. The next lines say what they have done.",
  'words': [
   (11,) + I,
   (12,) + DHWTY,
@@ -113,7 +113,7 @@ UNITS = [
 # 4  w27-w32  they have created rebels, made slaughter, created restraints
 {'l': "have-created-they · rebels · have-made-they · slaughter · have-created-they · restraints(?)",
  'i': "they have created rebels; they have made slaughter; they have created restraints (?).",
- 'n': "qmꜣ·n·sn is the hill-slope q (coded N29, approximate), the vulture ꜣ, a hooked throw-stick (coded T14, approximate), the sign qmꜣ, the bevelled m (Aa15) and a clump of plants (coded M15, approximate) with the roll as classifiers, then n and ·sn: 'they have created', as in Spell 84. Budge's numeral 5 stands inside the second qmꜣ·n·sn, which keeps line 4. sbiw 'rebels' is s, b, i and w, with a throw-stick (coded T14, approximate) and a kneeling man with his hand at his head (coded A14, approximate) as the classifiers of enemies. šꜥt 'slaughter' is the pool š (coded N37, approximate), the low sign U15 for ꜥ and t, then three tall stems each ending in an oval at the foot (coded P8, approximate: the type does not show what they are), the knife (coded T30, approximate) and U15 over plural strokes as classifiers; the reading rests on š, ꜥ, t and the knife, and on Budge's śāt. sꜣwtw is a wrapped figure with a stick (coded A47, approximate), the herdsman sign sꜣw, with the vulture ꜣ and w as complements, t, the coil w, U15 and plural strokes: taken as the plural of sꜣwt 'guard, custody', here 'restraints' (?), things that hold back; Budge gives 'troubles'. The sense is doubtful.",
+ 'n': "qmꜣ·n·sn is the hill-slope q (coded N29, approximate), the vulture ꜣ, a hooked throw-stick (coded T14, approximate), the sign qmꜣ, the bevelled m (Aa15) and a clump of plants (coded M15, approximate) with the roll as classifiers, then n and ·sn: 'they have created' (qmꜣ is spelled as in Spell 84). Budge's numeral 5 stands inside the second qmꜣ·n·sn, which keeps line 4. sbiw 'rebels' is s, b, i and w, with a throw-stick (coded T14, approximate) and a kneeling man with his hand at his head (coded A14, approximate) as the classifiers of enemies. šꜥt 'slaughter' is the pool š (coded N37, approximate), the low sign U15 for ꜥ and t, then three tall stems each ending in an oval at the foot (coded P8, approximate: the type does not show what they are), the knife (coded T30, approximate) and U15 over plural strokes as classifiers; the reading rests on š, ꜥ, t and the knife, and on Budge's śāt. sꜣwtw is a wrapped figure with a stick (coded A47, approximate), the herdsman sign sꜣw, with the vulture ꜣ and w as complements, t, the coil w, U15 and plural strokes: taken as the plural of sꜣwt 'guard, custody', here 'restraints' (?), things that hold back; Budge gives 'troubles'. The sense is doubtful.",
  'words': [
   (27,) + QMANSN,
   (28, 'sbiw', 'sebiu', 'p:s p:b p:i p:w d d d', 'sbiw:0-6'),
@@ -138,9 +138,9 @@ UNITS = [
   (41, 'nbt', 'nebet', 'p:nb p:t', 'nb:0-1'),
  ]},
 # 6  w42-w48  grant it then, great Thoth: Atum has commanded it
-{'l': "give · then · great-one · Thoth · has-commanded · it · Atum",
- 'i': "Grant it, then, great Thoth: Atum has commanded it.",
- 'n': "di is a conical loaf on a low flat sign (coded D37, the hand giving, approximate; the type shows no hand): the imperative of rdi 'give', 'grant!'. ir·k is the reed i, r and ·k: after an imperative, 'then, you'. ꜥꜣ 'great one' is the column and U15 over the roll, as in the line before, here naming Thoth: 'great Thoth' (Budge: 'the might of Thoth'). Who is to be given what is not said; Ani asks Thoth to act on the wrongs he has just listed. The next word is printed as a stick with an oval loop at its foot and a crossbar (coded V25, approximate), with a wavy stroke ending in a small × lying across it (coded I9, the horned viper) and two strokes: Budge prints only dots under it, not reading it. The stick wound with a cord is the sign of wḏ 'command', and the wavy line is probably the cord of that one sign rather than a viper; neither it nor the strokes is read. The reading wḏ rests on that sign and on Budge's English 'decreed', and is not certain. sy is the bolt with two strokes y, the dependent pronoun 'it', the object, set before the noun subject tm: 'Atum has commanded it'. tm 'Atum' is t, the sledge-like sign tm (coded U15) and the seated god (Budge: Tmu).",
+{'l': "give · then · great-one · Thoth · has-commanded(?) · it · Atum",
+ 'i': "Grant it, then, great Thoth: Atum has commanded (?) it.",
+ 'n': "di is a conical loaf on a low flat sign (coded D37, the hand giving, approximate; the type shows no hand): the imperative of rdi 'give', 'grant!'. ir·k is the reed i, r and ·k: after an imperative, 'then, you'. ꜥꜣ 'great one' is the column and U15 over the roll, as in the line before, here naming Thoth: 'great Thoth' (Budge: 'the might of Thoth'). Who is to be given what is not said; Ani asks Thoth to act on the wrongs he has just listed. The next group is one Budge leaves unread: he prints only dots under it, though his English has 'decreed' here. It is a horned viper (I9, the × of its horns at the left) lying across a stick with a crossbar and an oval loop at its foot (coded V25, approximate), then two strokes. It is coded as the same group is in Spell 1: the stick is the sign wḏ, the viper keeps its value f, and the strokes are a classifier. It is read wḏ 'command', a sḏm·f, and the reading is doubtful: the viper's f is not part of wḏ (it may stand for the cobra ḏ that usually completes wḏ), or the group may be another word. sy is the bolt with two strokes y, the dependent pronoun 'it' (feminine, standing for the thing asked), the object, set before the noun subject tm as a pronoun object must be: 'Atum has commanded (?) it'. tm 'Atum' is t, the sledge-like sign tm (coded U15) and the seated god (Budge: Tmu).",
  'words': [
   (42, 'di', 'di', 'p:di', 'rdi:0'),
   (43, 'ir·k', 'irek', 'p:i p:r s:·k', 'r:0-1 ·k:2'),
@@ -151,9 +151,9 @@ UNITS = [
   (48,) + TM,
  ]},
 # 7  w49-w57  you do not see wrong; shorten their years
-{'l': "not · have-seen-you · wrong · not · endure-you · shorten · their-years · bring-near · their-months",
+{'l': "not · see-you · wrong · not · endure-you · shorten · their-years · bring-near · their-months",
  'i': "You do not look on wrong, you do not endure it: cut short their years, hasten their months,",
- 'n': "Ani is still speaking to Thoth. n mꜣꜣ·n·k is the negative n (the arms D35, approximate, with water n), then the eye as classifier, the sickle mꜣ with the vulture ꜣ, n and ·k: the negated sḏm·n·f, 'you have not seen, you do not see'. n wḫd·k is the negative and the sḏm·f of wḫd 'endure, bear', written w, the placenta ḫ, the lying hand d (coded D46, approximate) and an oval with two knobs, which is the pustule Aa2 as a real sign here, the classifier of pain (not the placeholder for an unknown sign), and ·k: 'you do not endure (it)'. Budge's numeral 7 stands inside wḫd·k, which keeps line 6. sḥwꜥ is s, the wick ḥ, w, the low sign U15 for ꜥ and the small bird: the causative of ḥwꜥ 'be short', 'shorten!', an imperative (Budge reads seḥu and does not show the ꜥ). rnpwt·sn 'their years' is the palm-rib rnp with t, plural strokes and ·sn. stknw is s, t, the basket k, water n, the pot nw and w, with the walking legs and plural strokes: stkn 'bring near', the causative of tkn 'approach', 'make draw near, hasten'. ꜣbdw·sn 'their months' is the crescent moon ꜣbd with the hand d as complement, a star and the sun as classifiers and plural strokes, then ·sn. To shorten the years and months of the wrongdoers is to cut their lives short.",
+ 'n': "Ani is still speaking to Thoth. n mꜣꜣ·n·k is the negative n (the arms D35, approximate, with water n), then the eye as classifier, the sickle mꜣ with the vulture ꜣ, n and ·k: n with the sḏm·n·f, which denies in general or present time, 'you do not see, you cannot see' (not 'you have not seen'). n wḫd·k is the negative and the sḏm·f of wḫd 'endure, bear' (n with the sḏm·f is a past in the classical language, 'you did not endure'; beside n mꜣꜣ·n·k it is taken in the same general sense), written w, the placenta ḫ, the lying hand d (coded D46, approximate) and an oval with two knobs, which is the pustule Aa2 as a real sign here, the classifier of pain (not the placeholder for an unknown sign), and ·k: 'you do not endure (it)'. Budge's numeral 7 stands inside wḫd·k, which keeps line 6. sḥwꜥ is s, the wick ḥ, w, the low sign U15 for ꜥ and the small bird: the causative of ḥwꜥ 'be short', 'shorten!', an imperative (Budge reads seḥu and does not show the ꜥ). rnpwt·sn 'their years' is the palm-rib rnp with t, plural strokes and ·sn. stknw is s, t, the basket k, water n and the pot nw with w (n and w complements of nw), with the walking legs and plural strokes: stkn 'bring near', the causative of tkn 'approach', 'make draw near, hasten', taken as a second imperative beside sḥwꜥ; the final w is not explained. ꜣbdw·sn 'their months' is the crescent moon ꜣbd with the hand d as complement, a star and the sun as classifiers and plural strokes, then ·sn. To shorten the years and months of the wrongdoers is to cut their lives short.",
  'words': [
   (49,) + NEG,
   (50, 'mꜣꜣ·n·k', 'maanek', 'd p:mꜣ c:ꜣ p:n s:·k', 'mꜣꜣ:0-2 sḏm·n·f:3 ·k:4'),
@@ -162,13 +162,13 @@ UNITS = [
   (53, 'wḫd·k', 'wekhedek', 'p:w p:ḫ p:d d s:·k', 'wḫd:0-3 ·k:4'),
   (54, 'sḥwꜥ', 'sehua', 'p:s p:ḥ p:w p:ꜥ d', 'sḥwꜥ:0-4'),
   (55, 'rnpwt·sn', 'renputsen', 'l:rnp p:t d s:·z s:n d', 'rnpt:0-2 ·sn:3-5'),
-  (56, 'stknw', 'setekenu', 'p:s p:t p:k p:n p:nw c:w d d', 'stkn:0-7'),
+  (56, 'stknw', 'setekenu', 'p:s p:t p:k c:n p:nw c:w d d', 'stkn:0-7'),
   (57, 'ꜣbdw·sn', 'abedusen', 'l:ꜣbd c:d d d d s:·z s:n d', 'ꜣbd:0-4 ·sn:5-7'),
  ]},
 # 8  w58-w64  because they have done hidden harm
 {'l': "because · have-done-they · harm · hidden · in · what-have-made-you · all",
  'i': "because they have done hidden harm in all that you have made.",
- 'n': "ḏr ntt 'because' is a bundle with a hook (coded M36, approximate), the sign ḏr, with r as complement, then water n, t and two strokes: ḏr 'since' with ntt 'that', the conjunction; Budge sets them as one group, kept as one word here. ir·n·sn is written with w as in line 5. ḥḏ 'harm, damage' is the mace ḥḏ (T3) joined to the cobra ḏ as complement, with a small × and the small bird of what is bad as classifiers. imnt 'hidden, secret' is the reed i, the gaming board mn (Y5) with water n as complement, a standing man with an arm raised (coded A26, approximate), t, and the roll with plural strokes: a feminine form of imn 'hide', 'what is hidden', here describing the harm. irt·n·k is the eye ir, t, n and ·k: the relative form 'which you have made', the t its feminine ending. nbt 'all' is the basket nb with t under it (Budge reads neb). The creation is Thoth's work here, or Atum's through him.",
+ 'n': "ḏr ntt 'because' is a bundle with a hook (coded M36, approximate), the sign ḏr, with r as complement, then water n, t and two strokes: ḏr 'since' with ntt 'that', the conjunction, its second t not written; Budge sets them as one group, kept as one word here. ir·n·sn is written with w as in line 5. ḥḏ 'harm, damage' is the mace ḥḏ (T3) joined to the cobra ḏ as complement, with a small × and the small bird of what is bad as classifiers. imnt 'hidden, secret' is the reed i, the gaming board mn (Y5) with water n as complement, a standing man with an arm raised (coded A26, approximate), t, and the roll with plural strokes: a feminine form of imn 'hide', 'what is hidden', here describing the harm (ḥḏ is masculine, so the agreement is loose). irt·n·k is the eye ir, t, n and ·k: the relative form 'which you have made', the t its feminine ending. nbt 'all' is the basket nb with t under it (Budge reads neb). 'You' is still Thoth, the one addressed.",
  'words': [
   (58, 'ḏr-ntt', 'djer-netet', 'p:ḏr c:r p:n p:t d', 'ḏr:0-1 nty:2-4'),
   (59,) + IRWNSN,
@@ -191,19 +191,19 @@ UNITS = [
   (70, 'ps·k', 'pesek', 'p:p p:z d s:·k', 'ps:0-2 ·k:3'),
  ]},
 # 10  w71-w81  I am not among those of hidden harm
-{'l': "not · am(?)-I · among · those · of · the-harm · hidden-by-them · not · is-done · harm · in-me",
- 'i': "I am not among those whose harm is hidden; no harm is done through me.",
- 'n': "n is the negative. The next word is an unidentified sign (the placeholder Aa2: Budge's type shows a crook-like curl running into a small notched block crossed by a stick; the adze nw, U19, is possible), w and the seated man ·i. Budge reads nu-à, 'am I', and the sense 'I am not' rests on him and on the m-m 'among' that follows; it may be a writing of a form of 'to be', and is doubtful. Budge's numeral 9 stands inside it, before ·i. m-m 'among' is the owl twice with the low sign U15 for ꜥ, the later spelling with ꜥ. nnw 'those' is water n, the adze nw (coded U19, approximate), the pot nw and w: the demonstrative nn, here standing alone as a noun, 'those', with the genitive n: 'those of'. ḥḏ 'harm' is the mace and cobra as in line 8. imnt·sn is imn 'hide' as before, here with t, the roll and a stroke, then ·sn: the relative form 'which they hide', 'the harm they hide'. n ir·tw is the negative with ir and the impersonal ·tw (t and w): 'one does not do', 'is not done'. im·i 'in me' is m with ·i, written im before the suffix. The claim is that Ani is free of the secret wrongs of the children of Nut.",
+{'l': "not · am(?)-I · among · those · of · the-harm · hidden-by-them · not · has-been-done · harm · in-me",
+ 'i': "I am not among those whose harm is hidden; no harm has been done through me.",
+ 'n': "n is the negative. The next word is an unidentified sign (the placeholder Aa2: Budge's type shows a crook-like curl running into a small notched block crossed by a stick; the adze nw, U19, is possible), w and the seated man ·i. Budge reads nu-à, 'am I', and the sense 'I am not' rests on him and on the m-m 'among' that follows; it may be a writing of a form of 'to be', and is doubtful. Budge's numeral 9 stands inside it, before ·i. m-m 'among' is the owl twice with the low sign U15 for ꜥ, the later spelling with ꜥ. nnw 'those' is water n, the adze nw (coded U19, approximate), the pot nw and w: the demonstrative nn, here standing alone as a noun, 'those', with the genitive n: 'those of'. ḥḏ 'harm' is the mace and cobra as in line 8. imnt·sn is imn 'hide' as before, here with t, the man with raised arm, the upright roll and a stroke, then ·sn: the relative form 'which they hide', 'the harm they hide'. n ir·tw ḥḏ is the negative with ir and the tw (t and w) of the passive sḏm·tw·f, with ḥḏ 'harm' as its subject: n with the sḏm·f denies a past act, 'harm has not been done'. im·i 'in me' is m with ·i, written im before the suffix. The claim is that Ani is free of the secret wrongs of the children of Nut.",
  'words': [
   (71,) + NEG,
-  (72, 'nw·i', 'nui', 'p:nw p:w s:·i', 'nw:0-1 ·i:2'),
+  (72, 'nw·i', 'nui', 'p:nw c:w s:·i', 'nw:0-1 ·i:2'),
   (73, 'm-mꜥ', 'em-ema', 'p:m p:m p:ꜥ', 'm-m:0-2'),
   (74, 'nnw', 'nenu', 'p:n p:nw c:nw c:w', 'nn:0-3'),
   (75,) + N,
   (76,) + HD,
   (77, 'imnt·sn', 'imenetsen', 'p:i p:mn c:n p:t d d d s:·z s:n d', 'imn:0-6 ·sn:7-9'),
   (78,) + NEG,
-  (79, 'ir·tw', 'irtu', 'p:ir s:·t s:w', 'ir:0 ·tw:1-2'),
+  (79, 'ir·tw', 'irtu', 'p:ir p:t p:w', 'ir:0 sḏm·tw·f:1-2'),
   (80,) + HD,
   (81, 'im·i', 'imi', 'p:i p:m s:·i', 'm:0-1 ·i:2'),
  ]},
@@ -222,7 +222,7 @@ UNITS = [
 # 12  w87-w93  O Atum, what is this that I travel to?
 {'l': "O · Atum · what · is-it · travel-I · to · it",
  'i': "O Atum, what is this place I am travelling to?",
- 'n': "i 'O' and tm 'Atum' as before. išst pw 'what is it?' as in line 2; Budge restores the t of išst in square brackets. šꜣs·i is a pool with plants (coded M8, approximate), the sign šꜣ, with the vulture ꜣ as complement, the bolt s (said s), the walking legs as classifier and ·i: the sḏm·f of šꜣs 'travel, go', 'I travel'. r st 'to it': st is the dependent pronoun, here after the preposition taking up išst, 'what is it that I travel to?'; 'place' in the translation supplies what the next lines describe.",
+ 'n': "i 'O' and tm 'Atum' as before. išst pw 'what is it?' as in line 2; Budge restores the t of išst in square brackets. šꜣs·i is a pool with plants (coded M8, approximate), the sign šꜣ, with the vulture ꜣ as complement, the bolt s (said s), the walking legs as classifier and ·i: the sḏm·f of šꜣs 'travel, go', 'I travel'. r st 'to it': st is the dependent pronoun, here after the preposition, where the classical language would have the suffix (r·s); it takes up išst, 'what is it that I travel to?'; 'place' in the translation supplies what the next lines describe.",
  'words': [
   (87,) + I,
   (88,) + TM,
@@ -235,7 +235,7 @@ UNITS = [
 # 13  w94-w101  it has no water, it has no air
 {'l': "(iw) · moreover · without · water · it · without · air · it",
  'i': "It has no water, it has no air;",
- 'n': "iw grt opens the statement, as in line 5. n mw st: the negative n before a noun is 'without, there being no', and st 'it' is the subject: 'it is without water'. mw 'water' is the three water-lines (N35A), which write the word by themselves. nfw 'air, breath' is the sail (coded P5, approximate; the type shows a post through an oblong) with w as complement and a stroke; the sail writes the word.",
+ 'n': "Ani goes on describing the place. iw grt opens the statement, as in line 5. n mw st: the negative n before a noun is 'without, there being no', and st 'it' is the subject: 'it is without water'. mw 'water' is the three water-lines (N35A), which write the word by themselves. nfw 'air, breath' is the sail (coded P5, approximate; the type shows a post through an oblong) with w as complement and a stroke; the sail writes the word.",
  'words': [
   (94,) + IW,
   (95,) + GRT,
@@ -249,7 +249,7 @@ UNITS = [
 # 14  w102-w107  it is deep, dark, endless
 {'l': "deep-it-is · (twice) · dark-it-is · (twice) · endless(?)-it-is · (twice)",
  'i': "it is deep (Twice.), it is dark (Twice.), it is endless (?) (Twice.)",
- 'n': "Three statives, each with the ending ·ṯi (the tethering rope ṯ and the reed i), here the 3rd person feminine 'it is …', each followed by sp sn '(Twice.)', the sign that the word is said twice (the threshing floor sp and two strokes). mḏ·ṯi is a cobra joined to an arch with hanging strands, printed as one ligature (the cobra ḏ, I10, over a sign coded S29, approximate), and the roll: Budge reads met', 'deep'. The m is not written and the arch is not read; the reading 'deep' rests on Budge and the cobra ḏ, and is doubtful. kkw·ṯi is k twice, t and w, with the sky with a star hanging below it (coded N2, approximate), the classifier of night: kkw 'darkness', here as a verb, 'it is dark'. ḥḥ·ṯi is the wick ḥ, two strokes, ḥ again and the walking legs: taken with Budge as 'endless, far' (his 'remote'), from ḥḥ 'a million, endlessness'; the classifier of walking may rather point to ḥḥi 'seek', and the sense is doubtful. Budge's numeral 11 stands before the first sp sn. Ani describes the world of the dead as a deep, dark and boundless place.",
+ 'n': "Three statives, each with the ending ·ṯi (the tethering rope ṯ and the reed i), here the 3rd person feminine 'it is …', each followed by sp sn '(Twice.)', the sign that the word is said twice (the threshing floor sp and two strokes). mḏ·ṯi is a cobra joined to an arch with hanging strands, printed as one ligature (the cobra ḏ, I10, over a sign coded S29, approximate), and the roll: Budge reads met', 'deep'. The m is not written and the arch is not read; the reading 'deep' rests on Budge and the cobra ḏ, and is doubtful. kkw·ṯi is k twice, t and w, with the sky with a star hanging below it (coded N2, approximate), the classifier of night: kkw 'darkness', here as a verb, 'it is dark'. The t before w is not part of kkw and is not read (Budge: kektu). ḥḥ·ṯi is the wick ḥ, two strokes, ḥ again and the walking legs: taken with Budge as 'endless, far' (his 'remote'), from ḥḥ 'a million, endlessness'; the classifier of walking may rather point to ḥḥi 'seek', and the sense is doubtful. Budge's numeral 11 stands before the first sp sn. Ani describes the world of the dead as a deep, dark and boundless place.",
  'words': [
   (102, 'mḏ·ṯi', 'medjtji', 'p:ḏ d d s:·ṯ s:i', 'mḏ:0-2 ·ti:3-4'),
   (103,) + SPSN,
@@ -264,7 +264,7 @@ UNITS = [
  'i': "You live in it in contentment.",
  'n': "The papyrus does not mark a change of speaker, but this line reads as Atum's answer to Ani's complaint. ꜥnḫ·ṯi is the ankh sign ꜥnḫ with n and ḫ as complements and the stative ending ·ṯi, here 2nd person singular: 'you live'. im·s 'in it' is m with ·s 'it' (the bolt, said s), written im before the suffix; ·s takes up the feminine place. m ḥtp-ib 'in peace of heart': ḥtp is the loaf on a mat with t and p as complements, ib 'heart' the heart-vase (F34) by itself; Budge spaces them as two groups. ḥtp-ib is contentment, a heart at rest.",
  'words': [
-  (108, 'ꜥnḫ·ṯi', 'ankhtji', 'p:ꜥnḫ c:n c:ḫ s:·ṯ s:i', 'ꜥnḫ:0-2 ·ti:3-4'),
+  (108, 'ꜥnḫ·ṯi', 'ankhetji', 'p:ꜥnḫ c:n c:ḫ s:·ṯ s:i', 'ꜥnḫ:0-2 ·ti:3-4'),
   (109,) + IMS,
   (110,) + M,
   (111,) + HTP,
@@ -274,13 +274,13 @@ UNITS = [
 {'p': True,
  'l': "not(?) · (iw) · moreover · not · is-done · love-making · in-it",
  'i': "But love-making is not done in it.",
- 'n': "Ani again, objecting; the change of speaker is not marked. The line opens with the arms D35 (approximate) alone, a negative n with no water n; with the second negative that follows it makes no sense as a double denial, and it is not translated: it may be a slip or the start of n iw 'is it not …?' (doubtful). iw grt 'moreover, but' as before. n ir·tw is the negative with ir, r as complement and the impersonal ·tw: 'is not done'. nḏmmyt 'love-making' is the twisted sign nḏm (coded V28, as the house codes it in snḏm), the owl m twice, two reeds y and t, with a low frame on short legs with a curled end as classifier: Budge's type does not make it clear, and it is coded with the placeholder Aa2 (unidentified); it may be a bed. The reading rests on nḏm, m, m, y, t and Budge's net'emmit. im·s 'in it', as before.",
+ 'n': "Ani again, objecting; the change of speaker is not marked. The line opens with the arms D35 (approximate) alone, a negative n with no water n; with the second negative that follows it makes no sense as a double denial, and it is not translated: it may be a slip or the start of n iw 'is it not …?' (doubtful). iw grt 'moreover, but' as before. n ir·tw is the negative with ir, r as complement and the tw of the passive sḏm·tw·f, nḏmmyt its subject: 'is not done'. n with the sḏm·f is a past in the classical language ('has not been done'); here it says how the place is, and is taken as general. nḏmmyt 'love-making' is the twisted sign nḏm (coded V28, as the house codes it in snḏm), the owl m twice, two reeds y and t, with a low frame on short legs with a curled end as classifier: Budge's type does not make it clear, and it is coded with the placeholder Aa2 (unidentified); it may be a bed. The reading rests on nḏm, m, m, y, t and Budge's net'emmit. im·s 'in it', as before.",
  'words': [
   (113, 'n', 'en', 'p:n', 'n:0'),
   (114,) + IW,
   (115,) + GRT,
   (116,) + NEG,
-  (117, 'ir·tw', 'irtu', 'p:ir c:r s:·t s:w', 'ir:0-1 ·tw:2-3'),
+  (117, 'ir·tw', 'irtu', 'p:ir c:r p:t p:w', 'ir:0-1 sḏm·tw·f:2-3'),
   (118, 'nḏmmyt', 'nedjemmyt', 'p:nḏm c:m p:m p:y c:y p:t d d', 'nḏmmyt:0-7'),
   (119,) + IMS,
  ]},
@@ -288,7 +288,7 @@ UNITS = [
 {'p': True,
  'l': "have-given-I · glory · in · exchange-for · water · air · and · love-making · peace · of-heart · in · exchange-for · bread · (and)-beer",
  'i': "I have given glory in place of water, air and love-making, and contentment in place of bread and beer.",
- 'n': "Atum answers. rdi·n·i is r, the giving sign di (a loaf on a low flat sign, coded D37, approximate), n and ·i: the sḏm·n·f of rdi 'give', 'I have given' (Budge takes it as a wish, 'may there be given to me'; the signs read as a sḏm·n·f). ꜣḫw 'glory' is the crested ibis ꜣḫ with ḫ as complement, the coil w and the roll as classifier: the radiant power of a spirit. m isw 'in exchange for, in place of': isw is the reed, a bundle (coded M40, approximate), the sign is, with s as complement, w, two strokes and the roll (in its second writing a tied bundle, coded V33, approximate, the upright roll and a stroke). mw 'water' and nfw 'air' as in line 10. ḥnꜥ 'and, with' is ḥ, n and U15 for ꜥ. nḏmmyt is written here with the bevelled m twice and the same unidentified classifier (the placeholder Aa2). ḥtp-ib 'contentment' as before. t 'bread' is t with a cup (coded W10, approximate) and a loaf (coded X4, approximate) as classifiers; ḥnqt 'beer' is ḥ, the hill-slope q (N29) and t with the beer jug and plural strokes, the n not written. Budge's numeral 13 stands before ḥnqt. In place of the things of the living the dead receives the power of a spirit and a heart at rest.",
+ 'n': "Atum answers: the change of speaker is not marked, and is inferred from 'I have given' and from the gifts, which only the creator can make. rdi·n·i is r, the giving sign di (a loaf on a low flat sign, coded D37, approximate), n and ·i: the sḏm·n·f of rdi 'give', 'I have given' (Budge takes it as a wish, 'may there be given to me'; the signs read as a sḏm·n·f). ꜣḫw 'glory' is the crested ibis ꜣḫ with ḫ as complement, the coil w and the roll as classifier: the radiant power of a spirit. m isw 'in exchange for, in place of': isw is the reed, a bundle (coded M40, approximate), the sign is, with s as complement, w, two strokes and the roll (in its second writing a tied bundle, coded V33, approximate, the upright roll and a stroke). mw 'water' and nfw 'air' as in line 10. ḥnꜥ 'and, with' is ḥ, n and U15 for ꜥ. nḏmmyt is written here with the bevelled m twice and the same unidentified classifier (the placeholder Aa2). ḥtp-ib 'contentment' as before. t 'bread' is t with a cup (coded W10, approximate) and a loaf (coded X4, approximate) as classifiers; ḥnqt 'beer' is ḥ, the hill-slope q (N29) and t with the beer jug and plural strokes, the n not written. Budge's numeral 13 stands before ḥnqt. In place of the things of the living the dead receives the power of a spirit and a heart at rest.",
  'words': [
   (120, 'rdi·n·i', 'redieni', 'p:r p:di p:n s:·i', 'rdi:0-1 sḏm·n·f:2 ·i:3'),
   (121, 'ꜣḫw', 'akhu', 'p:ꜣḫ c:ḫ p:w d', 'ꜣḫ:0-3'),
@@ -306,9 +306,9 @@ UNITS = [
   (133, 'ḥnqt', 'heneqet', 'p:ḥ p:q p:t d d', 'ḥnqt:0-4'),
  ]},
 # 18  w134-w136  Atum has commanded it
-{'l': "has-commanded · it · Atum",
- 'i': "Atum has commanded it.",
- 'n': "The same unread group as in line 6 (a stick with a loop at its foot coded V25, approximate, with the wavy line coded I9 across it, and two strokes; Budge prints dots), read wḏ 'command' as there, a doubtful reading. sw is the sedge (coded M23, approximate), the sign sw, with w as complement: the dependent pronoun 'it', the object, before the noun subject tm 'Atum'. Atum seals his own grant by naming himself; the words may also be a narrator's.",
+{'l': "has-commanded(?) · it · Atum",
+ 'i': "Atum has commanded (?) it.",
+ 'n': "The same unread group as in line 6 (the horned viper f lying across the stick wḏ, coded V25, approximate, and two strokes; Budge prints dots), read wḏ 'command', a sḏm·f, as there; the viper's f is not part of the reading, which is doubtful. sw is the sedge (coded M23, approximate), the sign sw, with w as complement: the dependent pronoun 'it', the object, before the noun subject tm 'Atum'. Atum seals his own grant by naming himself; the words may also be a narrator's.",
  'words': [
   (134,) + WD,
   (135, 'sw', 'su', 'p:sw c:w', 'sw:0-1'),
@@ -317,7 +317,7 @@ UNITS = [
 # 19  w137-w143  in the sight of your face; I shall not suffer your want
 {'l': "in · seeing · your-face · not · moreover · endure-I · your-want",
  'i': "As I look on your face (?), I shall surely not let you suffer want.",
- 'n': "m mꜣꜣ ḥr·k 'in seeing your face': mꜣꜣ is the eye and the sickle mꜣ, the infinitive; ḥr·k is the face (D2) with a stroke and ·k. n grt wḫd·i: the negative, the particle grt, and the sḏm·f of wḫd 'endure, tolerate' as in line 6 (w, ḫ, the lying hand d, coded D46, approximate, the pustule Aa2 as a real sign, the roll) with ·i: 'I shall not tolerate'. gꜣw·k is the jar-stand g (coded W11, approximate), the vulture ꜣ, w, the small bird and plural strokes, with ·k: 'your want, your lack'. The line is taken as Atum's, promising that Ani will lack nothing; it can also be read as Ani's, 'in seeing your face I shall not suffer lack of you'. Both the speaker and the sense are doubtful.",
+ 'n': "m mꜣꜣ ḥr·k 'in seeing your face': mꜣꜣ is the eye and the sickle mꜣ, the infinitive; ḥr·k is the face (D2) with a stroke and ·k. n grt wḫd·i: the negative, the particle grt, and the sḏm·f of wḫd 'endure, tolerate' as in line 6 (w, ḫ, the lying hand d, coded D46, approximate, the pustule Aa2 as a real sign, the roll) with ·i: 'I shall not tolerate'. n with the sḏm·f is a past in the classical language ('I did not tolerate'); the future 'I shall not' would be nn, which later scribes also write as n, and it is taken so here (doubtful). gꜣw·k is the jar-stand g (coded W11, approximate), the vulture ꜣ, w, the small bird and plural strokes, with ·k: 'your want, your lack'. The line is taken as Atum's, promising that Ani will lack nothing; it can also be read as Ani's, 'in seeing your face I shall not suffer lack of you'. Both the speaker and the sense are doubtful.",
  'words': [
   (137,) + M,
   (138, 'mꜣꜣ', 'maa', 'd p:mꜣ', 'mꜣꜣ:0-1'),
@@ -330,7 +330,7 @@ UNITS = [
 # 20  w144-w151  every god has passed on his throne
 {'l': "(iw) · god · every · has-sent(?)-he · his-throne · in · the-forefront · (of)-millions",
  'i': "Every god has handed on (?) his throne, at the head of millions (of years).",
- 'n': "iw is not translated. nṯr nb 'every god': the flag nṯr with the seated god, then the basket nb, 'every'. hb·n·f is the courtyard h (O4), b and the walking legs, with n of the sḏm·n·f and ·f: taken as hꜣb 'send', written without its ꜣ (the next writing in line 14 has it), 'he has sent', and here, with a throne as object, 'handed on' (?); Budge has 'shall transmit'. The sense is doubtful. nst·f 'his throne' is the seat sign, which Budge's type prints exactly like the hatched jar-stand of grt (coded W11, approximate; the seat Q1 is the sign expected), with t, a building open at its base (coded O1, approximate), a stroke and ·f. Budge's numeral 14 stands before nst·f. m ḫnty 'in the forefront of, at the head of' is the jars in a rack ḫnt (coded W17, approximate), n and t as complements and two strokes y. ḥḥ 'millions' is the kneeling god with raised arms (coded C11, approximate) and strokes; 'of years' is understood. Atum tells Ani that the gods, too, give up their thrones to their successors.",
+ 'n': "iw is not translated. nṯr nb 'every god': the flag nṯr with the seated god, then the basket nb, 'every'. hb·n·f is the courtyard h (O4), b and the walking legs, with n of the sḏm·n·f and ·f: taken as hꜣb 'send', written without its ꜣ (the next writing in line 14 has it), 'he has sent', and here, with a throne as object, 'handed on' (?); Budge has 'shall transmit'. The sense is doubtful. nst·f 'his throne' is the seat sign, which Budge's type prints exactly like the hatched jar-stand of grt (coded W11, approximate; the seat Q1 is the sign expected), with t, a building open at its base (coded O1, approximate), a stroke and ·f. Budge's numeral 14 stands before nst·f. m ḫnty 'in the forefront of, at the head of' is the jars in a rack ḫnt (coded W17, approximate), n and t as complements and two strokes y. ḥḥ 'millions' is the kneeling god with raised arms (coded C11, approximate) and strokes; 'of years' is understood. The speaker is taken to be Atum still (not marked); if hb is rightly read 'send', he tells Ani that the gods, too, hand on their thrones.",
  'words': [
   (144,) + IW,
   (145, 'nṯr', 'netjer', 'l:nṯr d', 'nṯr:0-1'),
@@ -344,7 +344,7 @@ UNITS = [
 # 21  w152-w156  your throne belongs to your son Horus
 {'l': "(iw) · your-throne · for · your-son · Horus",
  'i': "Your throne belongs to your son Horus.",
- 'n': "Ani is addressed as Osiris, whose son is Horus. nst·k 'your throne' is written as in the line before, the seat again printed like the jar-stand (coded W11, approximate). n 'for, to' is the preposition: 'X is for Y', 'X belongs to Y'. sꜣ·k 'your son' is the pintail duck sꜣ (coded G39, approximate) with a stroke and ·k. ḥr 'Horus' is the falcon (G5) with the seated god.",
+ 'n': "Atum is taken to be still speaking (not marked), and Ani is addressed as Osiris, whose son is Horus. nst·k 'your throne' is written as in the line before, the seat again printed like the jar-stand (coded W11, approximate). n 'for, to' is the preposition: 'X is for Y', 'X belongs to Y'. sꜣ·k 'your son' is the pintail duck sꜣ (coded G39, approximate) with a stroke and ·k. ḥr 'Horus' is the falcon (G5) with the seated god.",
  'words': [
   (152,) + IW,
   (153, 'nst·k', 'nesetek', 'l:nst c:t d s:·k', 'nst:0-2 ·k:3'),
@@ -353,9 +353,9 @@ UNITS = [
   (156, 'ḥr', 'Horus', 'l:ḥr d', 'ḥr:0-1'),
  ]},
 # 22  w157-w162  Atum has commanded: he shall send the great ones
-{'l': "has-commanded · Atum · shall-be · moreover · sends-he · the-great-ones(?)",
- 'i': "Atum has commanded: it shall indeed be that he sends forth (?) the great ones.",
- 'n': "wḏ 'has commanded' is the unread group of lines 6 and 13 (V25 approximate, with the wavy line coded I9; Budge prints dots), a doubtful reading; here it has no pronoun object, and the subject tm 'Atum' follows directly. wnn is the hare wn (E34) with n as complement and n again: 'be', which puts the clause after it in the future, 'it shall be that …'. grt as before. hꜣb·f is the courtyard h, the vulture ꜣ, b, the walking legs and ·f: the sḏm·f of hꜣb 'send', 'he sends'; 'he' is Horus. wrw 'the great ones' is a standing man with a staff (A21), which writes wr 'great one' (and sr 'official'), the seated god and a stroke (Budge: uru, 'the princely ones'). To send the great ones is to command them; Budge reads 'his career among the princely ones', and the sense is doubtful. The sentence ends here; the next, in line 15, goes on with Horus ruling Ani's throne.",
+{'l': "has-commanded(?) · Atum · shall-be · moreover · sends-he · the-great-ones(?)",
+ 'i': "Atum has commanded (?): it shall indeed be that he sends forth (?) the great ones.",
+ 'n': "wḏ 'has commanded' is the unread group of lines 6 and 13 (the viper f across the stick wḏ, coded V25, approximate, and two strokes; Budge prints dots), read wḏ as there, the viper's f not part of the reading, a doubtful reading; here it has no pronoun object, and the subject tm 'Atum' follows directly. wnn is the hare wn (E34) with n as complement and n again: 'be', which puts the clause after it in the future, 'it shall be that …'. grt as before. hꜣb·f is the courtyard h, the vulture ꜣ, b, the walking legs and ·f: the sḏm·f of hꜣb 'send', 'he sends'; 'he' is taken to be Horus, named just before. wrw 'the great ones' is a standing man with a staff (A21), which writes wr 'great one' (and sr 'official'), the seated god and a stroke (Budge: uru, 'the princely ones'). To send the great ones is to command them; Budge reads 'his career among the princely ones', and the sense is doubtful. The sentence ends here; the next, in line 15, goes on with Horus ruling Ani's throne.",
  'words': [
   (157,) + WD,
   (158,) + TM,

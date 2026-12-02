@@ -79,3 +79,14 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - §16.2 "Jînâk-I", "rûḍ-I-i": the I is the figure 1 (ēk-ē), as the -1 of AYŠ-1 elsewhere; kept as printed.
 - §16.10 "kcm": a broken italic e; established as kem (kem kard "did less").
 - Decided meanwhile: as above; nothing waits.
+
+## 2026-12-02 · readings left open in chapters 15–16
+- §15.1 kîrâ: not identified; written kylʾ after Haug's letters, read kīrā "sheep, flock" (?) from his sense. The -â may mark a word-sign; Haug's footnote 1,11 manuscript form was not read letter by letter.
+- New word-signs identified from Haug's Roman and the sense, not confirmed letter by letter: MTA deh (§15.10), OYNE čašm (§16.7; Haug's own footnote calls aînman the word-sign for the čašm that follows).
+- §16.7 čašm čašm: translated as printed; the note gives Haug's view that the second is a gloss or a slip for čašmag.
+- §15.3–4 sarmāg / garmāg (slmʾk, glmʾk) read -āg as in dānāg; sarmā / garmā also possible.
+- §15.20 raft is spelled out (lpt), as Haug's Roman has it, against the settled SGYTWNt.
+- Uncertain readings and senses: anbām (§15.6), bar "height" (§15.7) and "fruit" (§15.12), dādagān (§15.10), mayān ud dast kard (§15.10), katas (§15.12), hustōwārān and wizōstārān (§15.16), dādgōwān and weh-dōst (§15.18), sezdgōn (§16.2).
+- Present 3 pl. read where Haug prints plain d (rawēnd, ēstēnd, kunēnd, hilēnd), by his ḍ/d distinction.
+- Spellings from the system, not checked letter by letter on n140–n145: špʾnʾn, cʾhl-pʾd, nkʾs, gwlg, dwzd, sthmbk, hngʾm, gyʾh, gwšn, swtyh, yʾmk, bʾlšn, bwp, dwtk-mʾn, ʾpʾtʾnyh, hʾnyk, wlc, ʾngʾlynd, cʾšytʾlʾn, wzlgtwm, pʾhlwm, splm, syryh, lwt, scdgwn, tʾl, lnck, ʾls, šywn, mwdk, glystn', lycynd, ʾpzʾyt, km.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

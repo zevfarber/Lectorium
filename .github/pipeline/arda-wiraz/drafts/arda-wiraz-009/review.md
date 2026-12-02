@@ -36,3 +36,33 @@ Counts: major 4 (1, 3, 4, 5), minor 6 (2, 6, 7, 8, 9, 10), style 2 (11, 12).
 - **ruwān ī deh dūdag-mān in `l` ("soul which (were) of-the-village family-house") is clumsy.** Left as it is: it is a defensible word-for-word rendering of ī with a following noun phrase, and the note and `i` make the sense plain.
 - **16.9 `i` "Those who cannot get across are the ones over whom …" has the same structure as Haug's sentence.** Refused: the structure is the Pahlavi's (awēšān … awēšān hēnd), and no wording of his survives.
 - **16.6 `i` "answered" for present gōwēd.** Refused: `l` keeps the present "Says", and in `i` a reply in narrative takes the English past.
+
+## Pass 2
+
+Re-read units.json whole after pass 1 (every t/w/l/i/n), and checked all 74 gloss entries and the 2 broadenings against the text and glossary-base.json. Coverage: every lowercased t form is in glossary-base.json or gloss.json; no gloss key is absent from t; no new key duplicates a base entry. Scripts: /tmp/claude-0/aw9/pass2.py.
+
+### Changes
+1. 15.5–15.6 · i · minor · "food and clothing" was Haug's phrase verbatim · rebuilt from ǰāmag "garment": "food and garments".
+2. 15.16–15.17 · i · minor · "in the greatest gladness" was Haug's phrase verbatim · "in gladness greater than any" (wuzurgtom šādīh).
+3. griyistan · gloss · minor · entered as a bare noun "weeping"; it is the infinitive of a verb and the entry format puts verbs under infinitive + present stem · "griyistan, griy- — to weep (infinitive, used as a noun: 'weeping')".
+4. dādagān · gloss · minor · lemma given as the plural form · lemma dādag (?), "(plural -ān)", uncertainty kept.
+5. anbām · gloss · minor · offered "'last, end'", a sense neither the text, the note nor Haug supports (invented) · cut; "taken as 'of that time'", (?) kept.
+6. kē-iz · gloss · minor · "whoever" is a wrong sense for kē + -iz here and in general · "who also, and who".
+7. bar · gloss · minor · the 'fruit' sense is marked (?) in §15.12 but was unmarked in the entry; senses were joined with " · ", which is the broadening separator · "fruit, produce, yield (?); also taken as 'height, upland' (?)".
+8. spram · gloss · style · "(singular standing for many)" pinned the entry to §15.21 · removed.
+
+Counts: major 0, minor 7, style 1.
+
+### Checked and accepted
+- abzāyēd → abzūdan, abzāy- ✓; parward → parwardan, parwar- ✓; rēzēnd → rēxtan, rēz- ✓; hilēnd → hištan, hil- ✓; angārēnd → angārdan, angār- ✓; dānēd → dānistan, dān- ✓; rawēnd → raftan, raw- ✓; widardan → widardan, widar- (matches base widard) ✓.
+- gušn "male", kem "less", spram, ars "tear", šēwan, mōyag, stahmbag, sarmāg/garmāg: Middle Persian forms, no New Persian substitutes. -īh nouns (sūdīh, ābādānīh, sērīh, saxtīh, hamāg-xwārīh, wisp-šādīh) correctly analysed as noun/adjective + -īh.
+- (?) present on every entry whose word is marked uncertain in the text: kīrā, anbām, dādagān, katas, hustōwārān, wizōstārān, dādgōwān, weh-dōst (matches the pass-1 reading), sezdgōn, bar.
+- No entry states a spelling.
+- Broadenings: u-š and warzīd each repeat the base entry exactly, then " · " + the new reading ✓.
+
+### Findings refused
+- pahlom "superlative of weh" — refused: it is the suppletive superlative used beside weh; the label is fair for a reader.
+- āštīh-xwāhān glossed as plural of an agent noun while the note calls xwāhān 'seeking' — refused: both describe the same form; plural agent noun matches l "peace-seekers".
+- u-š broadening carries an example from this part — refused: base entries carry examples the same way; it illustrates the sense, not a line reference.
+- 15.14 i "they bless them and praise them, and give them thanks", 15.3 i "great joy and gladness", 16.12 i "do not wail and lament and weep against the law" — refused: these share single words with Haug but no phrase; each is the plain rendering of the Pahlavi.
+- gloss.json now ends with a newline (the drafted file had none) — no content effect.

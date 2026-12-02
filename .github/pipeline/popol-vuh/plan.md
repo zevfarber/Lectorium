@@ -39,6 +39,6 @@
 | popol-vuh-034 | The three sons go east to Nacxit for the lordship; the nations leave Hacauitz for Chi Quix | fols. 48r–49v | published |
 | popol-vuh-035 | At Izmachi the Ilocab rise and are sacrificed; at Cumarcaah the lordship is divided into great houses | fols. 49v–51r | published |
 | popol-vuh-036 | Cumarcaah in its glory; the wonder-working lord Q'ucumatz; Quicab's conquests and the garrisons | fols. 51v–52v | published |
-| popol-vuh-037 |  | LoC images 0116–0119 | todo |
-| popol-vuh-038 |  | LoC images 0120–0122 | todo |
+| popol-vuh-037 | The garrisons go out to the conquered lands; the vassal lords take titles; the gods' houses and the lords' fasts | fols. 52v–54r | established |
+| popol-vuh-038 |  | LoC images 0119–0122 | todo |
 | popol-vuh-039 |  | LoC images 0123–0124 | todo |

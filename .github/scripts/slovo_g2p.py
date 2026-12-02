@@ -150,8 +150,10 @@ def request(text, word_re):
                 # aloud ("ум мягкий знак"). The pin already carries the softening, so the carrier drops
                 # the final ь. If the same request also holds the plain word (им beside имь), the first
                 # pin recorded for that spelling stands.
-                if len(pc) > 1 and pc[-1] == "ь" and pc[-2].lower() not in VOWELS:
-                    pc = pc[:-1]
+                # Same fault inside a very short carrier (бья, part 4 unit 5: "бы мягкий знак я").
+                short_inner = len(pc) <= 3 and "ь" in pc[1:-1]
+                if short_inner or (len(pc) > 1 and pc[-1] == "ь" and pc[-2].lower() not in VOWELS):
+                    pc = pc.replace("ь", "") if short_inner else pc[:-1]
                     if any(ch in "aeiouɨ" for ch in ip):
                         pins.setdefault(pc.lower(), ip)
                     sub.append(pc)

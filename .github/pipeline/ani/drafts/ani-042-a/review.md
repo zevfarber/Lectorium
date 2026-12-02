@@ -39,3 +39,30 @@ Checked: sign sequence against the established file (545 glyphs, identical, unch
 
 - **Not in known-lemmas.json** (glossary entries needed): `msḏr` (ear), `spt` (lip; dual spty), `nḥdw` (a part of the body, perhaps the neck (?); not known otherwise), `nḥbt` (neck, nape), `ꜥšꜥšt` (a part of the body, throat (?)).
 - **Known but too narrow for this part (__broaden__):** `mrt` (entry is only "dependants, serfs"; here Meret, a goddess); `šnꜥ` (entry is only the verb "turn back"; here a part of the body, forearms (?)); `ḫpd` (entry "hindquarters (?)"; here buttocks); `srqt` (entry says "written with the scorpion"; here spelled out s-r-q-t). `iꜥrt` (now used) is adequate as it stands.
+
+## Pass 2
+
+Checked afresh: every glyph role/tr against the reading and Budge's transliteration (glyph codes and order untouched; only l and three notes changed in units.json); say forms against house precedent (irty, ꜥwy "awy", rdwy "reduy", mnty "menty", irt D4 log ir + X1 t, Nu, nbt under lemma nb, ẖt, psd, iwf with Z9, šfyt all match published parts); l word counts (all 21 match their words); the 21 parallel units for consistency (iw / n / Wsir ꜣny / mꜣꜥ-ḫrw / m identical in coding, say and lemma; red-ink sentences agree with the flags); grammatical labels (adverbial-predicate sentence with m of predication, direct genitives, adjective + noun ꜥꜣ šfyt, participle ꜥnḫw); sign descriptions in notes and glosses against signs-egyptian.json names (F31 "three fox skins", Aa1 "sieve / placenta", Q3 "stool", D58 "foot / lower leg", G21 "guinea fowl", D25 "two lips with teeth", M36 "bundle of flax stems", F32 "animal's belly", O29 "wooden column": all agree); cross-references (Merty with two eyes and the cobra in ani-029-027-058-059: true); lemma coverage (every morph lemma is in known-lemmas.json or gloss.json; every __broaden__ starts with the old entry whole, then " · "). No Budge-isms or remembered modern wording found.
+
+### Units changes
+
+- **U17 (ln 18) · note · minor** — "mnt is taken as 'thigh', as in the published parts" overstated the precedent: ani-018-b renders mnt "the thigh (?)", with a query, and another published part renders the dual with leg classifiers "the two legs"; the known lemma is "thigh, leg (?)". Done: the note now says it follows Spell 18's "the thigh (?)", mentions the "two legs" rendering, gives Budge's "hips", and says hip, thigh or leg is not certain. l / i unchanged.
+- **U12 (ln 13) · note · minor** — The arm U15 after the town sign was stated as fact to be "the classifier of ꜥḥꜣ 'fight'". A plain arm is not that classifier (the arms with weapons); it is at best a reduced form of it. Done: "not read: perhaps a reduced form of the classifier of ꜥḥꜣ 'fight', the arms with weapons". Also the note called T28 "the block ḫr" without saying the sign normally writes ẖr (signs-egyptian.json: butcher's block, ẖr). Done: "the butcher's block (coded T28, approximate), which normally writes ẖr and here stands for ḫr, as in Spell 15". The glyph tr stays ḫr, as ani-015-b.
+- **U10 (ln 11) · l + note · style** — l "the-forearms(?)" gave a plural that is not written (no strokes, no dual); pass 1 made the same correction for the ears in U3 ("the-ear(s)"). Done: l "the-forearm(s)(?)"; the note now says no plural or dual ending is written and both are meant, as with the ears. i unchanged.
+
+### Gloss changes
+
+- **msḏr · meaning/grammar · minor** — Gave an invented dual "msḏrwy 'the two ears'", which is not in the text (the unit says no dual ending is shown), and described the writing incompletely. Done: dual removed; writing given as the three fox-skins ms, the folded cloth s, the flax bundle ḏr and the ear as classifier (names as in signs-egyptian.json).
+- **šnꜥ (__broaden__) · added sense · minor** — Added "plural 'forearms'", a form not written (the unit has no plural mark), and attached the noun as a bare continuation of the verb. Done: "· a second word of the same spelling: forearm (?), a part of the arm (noun; …; Budge: śenā, 'the fore-arms')". Old entry kept whole.
+- **ḫpd (__broaden__) · added sense · style** — The new "buttocks" sense repeated "noun; plural ḫpdw" already in the old entry's hindquarters sense, and listed the chick w and plural strokes as if part of the lemma. Done: "· also buttocks, in a list of the parts of the body (written with the placenta ḫ, the stool p and the hand d, with the body-part curl as classifier; Budge: χeptu, 'the buttocks')". Old entry kept whole.
+- **mrt (__broaden__) · added sense · style** — "also the goddess Meret" presented a different word as a sense of "dependants, serfs". Done: "· a second word of the same spelling: Meret, a goddess (goddess's name; …; Budge: Mert)". Old entry kept whole.
+- **srqt (__broaden__) · added sense · style** — Lacked Budge's spelling for this writing. Done: "· also spelled out, the bolt s, r, q and t, with the cobra as classifier and no scorpion (Budge: Serqet)". Old entry kept whole.
+
+### Refused findings
+
+- **U12 T28 tr ḫr (sign value ẖr)** — kept: house precedent ani-015-b codes T28 phon ḫr in ḫr-ꜥḥꜣ; the note now explains the value instead.
+- **U15 coded as the "arm" vs signs-egyptian.json "sledge" (U1, U7, U9, U10, U12, U20 and the ꜥšꜥšt gloss)** — kept: the house codes the arm of this type as U15 (U15 phon ꜥ 131× in published parts) and the notes say so.
+- **say spty "septy", irty "irty", mnty "menty" vs "e between consonants"; ꜥwy "awy" vs rdwy "reduy"** — kept: each matches its published precedent (ani-133, ani-125-address, ani-044-045-046-050-093, ani-074 / ani-043).
+- **U12 i "is the lords of Kher-aha"** — not relitigated (pass-1 ruling).
+- **U6 nḥdw Z4 as det; U4 / U17 unread w; U11 Aa21 phon ẖ** — pass-1 / establish rulings, not clearly wrong (Aa21 is in fact the sign that can write Seth's name).
+- **Gloss spt, nḥdw, nḥbt, ꜥšꜥšt** — checked and left: format right, doubt marked where the units mark it, sign descriptions agree with signs-egyptian.json and with the notes.

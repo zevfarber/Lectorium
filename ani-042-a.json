@@ -1,0 +1,6723 @@
+{
+ "id": "ani-042-a",
+ "title": "𓂋𓄿 𓏌𓅱 𓉐𓂋𓏏𓂻 𓅓 𓉔𓂋𓅱𓇳",
+ "titleRead": "Ra nu peret em heru",
+ "titleEn": "Book of the Dead of Ani — Spell 42",
+ "part": "Spell 42 — the members of the body made gods (Plate 32)",
+ "language": "Middle Egyptian",
+ "langCode": null,
+ "script": "Egyptian hieroglyphs",
+ "work": "Book of the Dead of Ani",
+ "workEn": "Book of the Dead of Ani",
+ "numbering": "stanza",
+ "dir": "ltr",
+ "provisional": true,
+ "draftNote": "Draft — the hieroglyphs are read from the printed type of Budge's 1895 edition of the papyrus, and the signs and readings are still being checked; expect changes.",
+ "source": "Papyrus of Ani (British Museum EA 10470), Plate XXXII. Hieroglyphs transcribed from the interlinear text of E. A. W. Budge, The Book of the Dead: The Papyrus of Ani in the British Museum (London, 1895), pp. 213–215; Budge's transliteration and word-by-word English were used to check the reading of the signs and the sense, never for wording. Only the papyrus's own text is given: the passages Budge supplies from other papyri in his appendixes and footnotes are left out. Transliteration in the Leiden convention, with the reed written i; translation made fresh from the Egyptian. Shown left to right; the papyrus is written in columns read from the top down. The line under each word (\"say\") is the conventional Egyptological classroom pronunciation — a neutral e between consonants; ꜣ and ꜥ as a; w as u or w; ṯ as tj; ḏ as dj; ḫ and ẖ as kh; š as sh — an artificial teaching pronunciation, since the vowels of Egyptian were never written. The grouping of signs within a word follows Budge's type, which regularises the scribe's hand.",
+ "about": "Spell 42 makes the dead man's body divine member by member: each part, from the hair downwards, is named as a god. It stands on Plate 32, where in Budge's edition it follows the Confession of Spell 125. Ani's copy has no title and gives only the list of the members, twenty-one lines of one pattern, 'the hair of the Osiris Ani, true of voice, is Nu'; the rest of the chapter, which Budge supplies from other papyri in an appendix, is not on Ani's papyrus and is left out.",
+ "sentences": [
+  {
+   "ln": 1,
+   "p": true,
+   "t": "𓇋𓅱 𓍲𓈖𓁸𓏤 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓏌𓏌𓏌𓇯𓈗𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "šn",
+     "glyphs": [
+      {
+       "s": "𓍲",
+       "sign": "V7",
+       "role": "phon",
+       "tr": "šn"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓁸",
+       "sign": "D3",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šn",
+       "gloss": "to revile, curse(?) (verb; reading and sense uncertain, perhaps for šnṯ 'revile') · a second word of the same spelling: hair (noun; written with the cord šn and the lock of hair; Budge: śen)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "shen",
+     "q": "0:1-2-3"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em"
+    },
+    {
+     "reading": "nw",
+     "glyphs": [
+      {
+       "s": "𓏌",
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "s": "𓏌",
+       "sign": "W24",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏌",
+       "sign": "W24",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇯",
+       "sign": "N1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓈗",
+       "sign": "N35A",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nw",
+       "gloss": "Nu, the primeval water · a second word nw: to look, see (verb; Budge: ennu) · a third word (?) of the spelling nw, 'to be' (?), a sense taken only from the context and from Budge (n nw·i m-m 'I am not among'; written with an unidentified sign, w and the seated man; reading and sense doubtful; Budge: nu-à, 'am I')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Nu",
+     "q": "0*1*2:3-4-5"
+    }
+   ],
+   "l": "(iw) · the-hair · of · the-Osiris · Ani · true-of-voice · (is)-as · Nu",
+   "i": "The hair of the Osiris Ani, true of voice, is Nu.",
+   "n": "The papyrus writes iw and n in red (Budge overlines them); m is black here. All twenty-one lines of the spell have one shape: iw, a part of the body, n Wsir ꜣny mꜣꜥ-ḫrw 'of the Osiris Ani, true of voice', then m and a god. iw (the reed and the chick w) opens a statement and is not translated. The subject follows it, šn 'the hair', with its genitive, and then m with the god's name as the predicate: an adverbial-predicate sentence, with no verb 'to be' written. This m is the m of predication (the m of equivalence), 'as', which says what the subject is or acts as: 'the hair of the Osiris Ani is (as) Nu', rendered 'is Nu'. šn 'hair' is the looped cord šn (V7) with n as complement, the lock of hair (D3) as classifier and a stroke (Budge: śen); the stroke may be a plural mark. n is the genitive 'of' (the genitive adjective ny, written n). Wsir ꜣny 'the Osiris Ani' is the eye ir and the seat ws with the seated god, then Ani's name with the seated man: the dead man is called by the name of Osiris. mꜣꜥ-ḫrw 'true of voice' is written short, the plinth mꜣꜥ over the oar ḫrw, with no sickle: the epithet of the dead whose words were found true at the judgement. nw 'Nu' is the pot nw three times over the sky, three water lines and the seated god, as elsewhere in the papyrus: Nu, the primeval water. The hair is the first member named; the list goes on down the body to the toes (?) of line 21, and each member is named as a god."
+  },
+  {
+   "ln": 2,
+   "t": "𓇋𓅱 𓁷𓏤𓄹 𓈖 𓁹𓊨𓀭 𓏞 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓂋𓍃𓇳𓏤𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ḥr",
+     "glyphs": [
+      {
+       "s": "𓁷",
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "gloss": "face; (preposition) upon, on, over, concerning · a second word of the same spelling: Horus, the falcon god, son of Osiris and Isis; the sun as a falcon (god's name; Budge: Ḥeru) · also 'at' (ḥr sbꜣw 'at the gates'); ḥr-tp 'upon' (compound preposition: ḥr + tp 'head') · also for, on behalf of; on account of (preposition; ḥr·k 'for you') · also 'with' (of the cause of a feeling: ḥtp ḥr·s 'content with it') · also 'by, through' (of the way by which one goes in or out)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "her",
+     "q": "0:1-2"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "sš",
+     "glyphs": [
+      {
+       "s": "𓏞",
+       "sign": "Y3",
+       "role": "log",
+       "tr": "sš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sš",
+       "gloss": "scribe (noun; the palette-and-pen sign) · a second word of the same spelling: to pass, go through (verb; doubtful here) · also to write, draw, paint (verb; written with the scribe's palette) · also the noun 'writing, document, record' (noun m.) · also to open (a door), spread open (verb; said of doors and bolts) · a further word of the same spelling: nest (noun m.; written with the nest of young birds; dual sšwy)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "sesh"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "rꜥ",
+     "glyphs": [
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓇳",
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜥ",
+       "gloss": "Ra, the sun-god (god's name; Budge: Rā) · also the sun; day (noun; rꜥ nb 'every day')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Ra",
+     "q": "0:1:2*3-4"
+    }
+   ],
+   "l": "(iw) · the-face · of · the-Osiris · the-scribe · Ani · true-of-voice · (is)-as · Ra",
+   "i": "The face of the Osiris, the scribe Ani, true of voice, is Ra.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). The same sentence: iw, the member and its genitive, then m of predication and the god. ḥr 'face' is the face (D2), the word-sign, with its stroke, then a small curl with a tail (coded F51, approximate), the classifier of parts of the body that comes in most lines of the spell. Budge reads ḥrà, with the suffix ·i 'my', but no seated man is written: the curl is the classifier, and the word is read ḥr. sš 'the scribe' is the scribe's outfit, palette, water-pot and pen (Y3, approximate), Ani's title. rꜥ 'Ra' is the mouth r and the low sign U15 for ꜥ (as the house codes the arm in this type), over the sun and a stroke, with the seated god. The face of the dead man is the face of the sun."
+  },
+  {
+   "ln": 3,
+   "t": "𓇋𓅱 𓁹𓁹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓉡𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "irty",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "log",
+       "tr": "irt"
+      },
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "irt",
+       "gloss": "eye (noun f.; dual irty 'the two eyes')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "irty",
+     "q": "0:1"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en"
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "ḥwt-ḥr",
+     "glyphs": [
+      {
+       "s": "𓉡",
+       "sign": "O10",
+       "role": "log",
+       "tr": "ḥwt-ḥr"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥwt-ḥr",
+       "gloss": "Hathor, goddess of the sky and of love; lit. 'house of Horus' (goddess's name; Budge: Ḥet Ḥeru)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "Hathor"
+    }
+   ],
+   "l": "(iw) · the-two-eyes · of · the-Osiris · Ani · true-of-voice · (are)-as · Hathor",
+   "i": "The eyes of the Osiris Ani, true of voice, are Hathor.",
+   "n": "The papyrus writes iw and m in red (Budge overlines them); n is black here. irty 'the two eyes' is the eye written twice, one over the other: the first is the word-sign irt, the second shows the pair, the dual (Budge: maa, as if from mꜣꜣ 'see'). The English says 'are' with a plural subject; the Egyptian has no verb either way. The genitive is written n throughout the spell, whatever the noun before it (strictly nt after a feminine noun and nw after a plural). ḥwt-ḥr 'Hathor' is one sign, the falcon inside an enclosure (O10), 'the house of Horus', with the rearing cobra as the classifier of a goddess: Hathor, goddess of the sky."
+  },
+  {
+   "ln": 4,
+   "t": "𓇋𓅱 𓄟𓋴𓇥𓄔𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓄋𓈐𓏏𓏥𓁢",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu"
+    },
+    {
+     "reading": "msḏr",
+     "glyphs": [
+      {
+       "s": "𓄟",
+       "sign": "F31",
+       "role": "phon",
+       "tr": "ms"
+      },
+      {
+       "s": "𓋴",
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "s": "𓇥",
+       "sign": "M36",
+       "role": "phon",
+       "tr": "ḏr"
+      },
+      {
+       "s": "𓄔",
+       "sign": "F21",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "msḏr",
+       "gloss": "ear (noun m.; written with the three fox-skins ms, the folded cloth s, the flax bundle ḏr, and the ear as classifier; Budge: mest'er)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "mesedjer",
+     "q": "0-1-2-3:4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "wp-wꜣwt",
+     "glyphs": [
+      {
+       "s": "𓄋",
+       "sign": "F13",
+       "role": "phon",
+       "tr": "wp"
+      },
+      {
+       "s": "𓈐",
+       "sign": "N31",
+       "role": "phon",
+       "tr": "wꜣ"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓁢",
+       "sign": "C6",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wp-wꜣwt",
+       "gloss": "Wepwawet, 'Opener of the Ways', a jackal god (god's name; Budge: Àp-uat)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Wep-wawet",
+     "q": "0:1-2:3-4"
+    }
+   ],
+   "l": "(iw) · the-ear(s) · of · the-Osiris · Ani · true-of-voice · (are)-as · Wepwawet",
+   "i": "The ears of the Osiris Ani, true of voice, are Wepwawet.",
+   "n": "The papyrus writes n and m in red (Budge overlines them); iw is black here. msḏr 'ear' is the three fox-skins ms (F31) with the folded cloth s as complement, a small bundle with a notched top (coded M36, approximate) for ḏr, then the ear (F21) and the body-part curl (F51, approximate) as classifiers (Budge: mest'er). The ear is written once and no dual ending is shown, but both ears are meant. wp-wꜣwt 'Wepwawet', 'Opener of the Ways', is the horns wp (F13), the road with shrubs wꜣ (N31), t and plural strokes, with a seated jackal-headed god (coded C6, approximate) (Budge: Àp-uat). Wepwawet is a jackal god who opens the roads for the dead."
+  },
+  {
+   "ln": 5,
+   "t": "𓇋𓅱 𓊃𓊪𓅱𓏏𓏭𓂏𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓇋𓈖𓊪𓅱𓁢",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "spty",
+     "glyphs": [
+      {
+       "s": "𓊃",
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "s": "𓊪",
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓏭",
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "s": "𓂏",
+       "sign": "D25",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "spt",
+       "gloss": "lip (noun f.; dual spty 'the two lips'; written with the lips-with-teeth sign as classifier; Budge: seput)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "say": "septy",
+     "q": "0:1*2-3*4:5-6"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "inpw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓊪",
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓁢",
+       "sign": "C6",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "inpw",
+       "gloss": "Anubis, the jackal god of the cemetery and of embalming (god's name; Budge: Ànpu)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Anubis",
+     "q": "0-1:2*3-4"
+    }
+   ],
+   "l": "(iw) · the-two-lips · of · the-Osiris · Ani · true-of-voice · (are)-as · Anubis",
+   "i": "The lips of the Osiris Ani, true of voice, are Anubis.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). spty 'the two lips' is the bolt s over the stool p and the chick w, then t with two slanting strokes y, then the sign of the lips with teeth (D25) and the body-part curl (F51, approximate) as classifiers (Budge: seput). The chick w is not part of spt 'lip': it may be the w of the dual ending -wy written by habit, and it is left out of the reading; the word is taken as the dual spty, 'the two lips'. A small speck printed above the vulture in Ani's name is not read. inpw 'Anubis' is the reed i, n over p and the chick w, with the seated jackal-headed god (C6, approximate): the god of embalming."
+  },
+  {
+   "ln": 6,
+   "t": "𓇋𓅱 𓇋𓃀𓎛𓅱𓄑𓏥 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓊃𓂋𓈎𓏏𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ibḥw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓃀",
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓄑",
+       "sign": "F18",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ibḥ",
+       "gloss": "tooth (noun m.; plural ibḥw 'teeth'; written with a small tusk; Budge: ābeḥ)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "ibehu",
+     "q": "0-1-2-3-4:5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em"
+    },
+    {
+     "reading": "srqt",
+     "glyphs": [
+      {
+       "s": "𓊃",
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "s": "𓈎",
+       "sign": "N29",
+       "role": "phon",
+       "tr": "q"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "srqt",
+       "gloss": "Serqet, the scorpion goddess, 'she who lets (the throat) breathe', protector against poison and helper of the dead (god's name; written with the scorpion and the cobra; Budge: Selq) · also spelled out, the bolt s, r, q and t, with the cobra as classifier and no scorpion (Budge: Serqet)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Serqet",
+     "q": "0:1:2*3-4"
+    }
+   ],
+   "l": "(iw) · the-teeth · of · the-Osiris · Ani · true-of-voice · (are)-as · Serqet",
+   "i": "The teeth of the Osiris Ani, true of voice, are Serqet.",
+   "n": "The papyrus writes iw and n in red (Budge overlines them); m is black here. ibḥw 'teeth' is the reed i, the foot b, the wick ḥ and the chick w of the plural, with a long flat tusk (coded F18, approximate) and plural strokes as classifiers (Budge: àbehu). On Plate 18 the same word is written with the tusk alone. srqt 'Serqet' is the bolt s over the mouth r and a small triangle q (coded N29, approximate) with t, and the cobra: here the name is spelled out, where Spell 175 has the scorpion. Serqet is the scorpion goddess."
+  },
+  {
+   "ln": 7,
+   "t": "𓇋𓅱 𓅘𓎛𓂧𓅱𓏭 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓊨𓏏𓆇𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "nḥdw",
+     "glyphs": [
+      {
+       "s": "𓅘",
+       "sign": "G21",
+       "role": "phon",
+       "tr": "nḥ"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "comp",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓂧",
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓏭",
+       "sign": "Z4",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḥdw",
+       "gloss": "neck (?) (noun; a doubtful word or faulty spelling beside nḥbt, with d for b; Budge: neḥeṭu, marked (sic))",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "nehedu",
+     "q": "0-1-2:3-4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em"
+    },
+    {
+     "reading": "ꜣst",
+     "glyphs": [
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "log",
+       "tr": "ꜣs"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓆇",
+       "sign": "H8",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣst",
+       "gloss": "Isis, wife of Osiris and mother of Horus (goddess's name, written with the seat sign; Budge: Àuset)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "Isis",
+     "q": "0-1:2-3"
+    }
+   ],
+   "l": "(iw) · the-neck(?) · of · the-Osiris · Ani · true-of-voice · (is)-as · Isis",
+   "i": "The neck (?) of the Osiris Ani, true of voice, is Isis.",
+   "n": "The papyrus writes iw and n in red (Budge overlines them); m is black here. nḥdw is the guinea-fowl nḥ (G21) with the wick ḥ as complement, the hand d (D46, approximate), the chick w and two slanting strokes (Budge: neḥeṭu, which he marks (sic)). The word is not known in this form. Budge takes it as 'the neck' and marks it as faulty: the usual word for the neck, nḥbt, is written in line 9 with the foot b where this word has the hand d. If he is right, the scribe has written d for b and the neck is named twice in the list; it may instead be another word that is not recognised. It is read as it stands and rendered 'the neck (?)'; the two strokes are taken as a classifier. ꜣst 'Isis' is the seat (Q1), the word-sign, with t over the egg and the cobra as classifiers: Isis, wife of Osiris."
+  },
+  {
+   "ln": 8,
+   "t": "𓇋𓅱 𓍃𓏤𓍃𓏭𓅱 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓎻𓏤𓃝 𓎟 𓊽𓂧𓏲𓊖𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ꜥwy",
+     "glyphs": [
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "log",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏭",
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥ",
+       "gloss": "arm, hand (noun; dual ꜥwy \"the two arms\") · a second word of the same spelling: state, condition (noun)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "awy",
+     "q": "0:1:2-3-4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "bꜣ",
+     "glyphs": [
+      {
+       "s": "𓎻",
+       "sign": "W10A",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓃝",
+       "sign": "E10",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣ",
+       "gloss": "ba, soul; the Ram, the ba-ram of Mendes (noun) · a second word of the same spelling: to hack open, break open (?) (verb; written like the word for the ba, with a knife as classifier; the sense is doubtful; Budge: ba, 'pass through') · also to be a ba, have the power of a ba (verb; stative bꜣ·kwi 'I am a ba') · also Ba, as a name (rn pwy n bꜣ 'that name of Ba'); plural bꜣw, the bas, a company of gods (bꜣw iwnw 'the bas of Heliopolis'; written with three jabirus)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "ba",
+     "q": "0-1:2"
+    },
+    {
+     "reading": "nb",
+     "glyphs": [
+      {
+       "s": "𓎟",
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "gloss": "lord, master, possessor (of); (adjective, after a noun) every, all · also nbw, all, everyone (used as a noun)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "neb"
+    },
+    {
+     "reading": "ḏdw",
+     "glyphs": [
+      {
+       "s": "𓊽",
+       "sign": "R11",
+       "role": "phon",
+       "tr": "ḏd"
+      },
+      {
+       "s": "𓂧",
+       "sign": "D46",
+       "role": "comp",
+       "tr": "d"
+      },
+      {
+       "s": "𓏲",
+       "sign": "Z7",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓊖",
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏdw",
+       "gloss": "Busiris (Djedu)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Djedu",
+     "q": "0-1:2*3-4"
+    }
+   ],
+   "l": "(iw) · the-two-arms · of · the-Osiris · Ani · true-of-voice · (are)-as · the-Ram · lord · of-Djedu",
+   "i": "The arms of the Osiris Ani, true of voice, are the Ram, lord of Djedu.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). ꜥwy 'the two arms' is the arm (coded U15, as the house codes it in this type) with its stroke, a second arm for the pair, two strokes y and the chick w: the dual ending -wy, written y then w as elsewhere in the papyrus (Budge: āāui, 'the two hands'). bꜣ 'the Ram' begins with a small pot with a flame or plant above it, coded W10A (approximate), the jar that writes bꜣ; then a stroke and the ram (E10) as classifier. Elsewhere the papyrus writes the word with a censer before the ram (coded R7 in earlier parts, a classifier not read, and the ram the word-sign); the pot here may be the same sign, but as coded it is the jar bꜣ, and the word is the same either way. nb 'lord' is the basket. ḏdw is the djed-pillar ḏd with d as complement, the coil w, the town sign and the seated god (Budge: Ṭeṭṭu; his English sets 'Tattu' in square brackets): Djedu, Busiris, the town of Osiris. The Ram is usually 'lord of Mendes', Djedet (ḏdt), as in Spell 125; here the papyrus has Djedu."
+  },
+  {
+   "ln": 9,
+   "t": "𓇋𓅱 𓅘𓎛𓃀𓏏𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓇆𓇋𓇋𓏏𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu"
+    },
+    {
+     "reading": "nḥbt",
+     "glyphs": [
+      {
+       "s": "𓅘",
+       "sign": "G21",
+       "role": "phon",
+       "tr": "nḥ"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "comp",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓃀",
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḥbt",
+       "gloss": "neck, nape (noun f.; written with the guinea-fowl nḥ, the foot b and t, and the body-part curl as classifier; Budge: neḥebt, 'the shoulder')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "nehebet",
+     "q": "0-1-2-3:4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "wꜣḏyt",
+     "glyphs": [
+      {
+       "s": "𓇆",
+       "sign": "M14",
+       "role": "phon",
+       "tr": "wꜣḏ"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wꜣḏyt",
+       "gloss": "Wadjet, 'the Green One' (from wꜣḏ 'green'), the cobra goddess of Lower Egypt (goddess's name; Budge: Uat'it)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Wadjet",
+     "q": "0-1-2-3-4"
+    }
+   ],
+   "l": "(iw) · the-neck · of · the-Osiris · Ani · true-of-voice · (is)-as · Wadjet",
+   "i": "The neck of the Osiris Ani, true of voice, is Wadjet.",
+   "n": "The papyrus writes n and m in red (Budge overlines them); iw is black here. nḥbt 'neck, nape' is the guinea-fowl nḥ (G21) with ḥ as complement, the foot b and t, with the body-part curl (F51, approximate) (Budge: neḥebt, 'the shoulder'). The word is the neck; Budge's 'shoulder' is not followed. wꜣḏyt 'Wadjet' is the papyrus stem with a cobra twined round it (M14), which writes wꜣḏ, two reeds y and t, with the cobra: 'the Green One', the cobra goddess of the north (Budge: Uat'it)."
+  },
+  {
+   "ln": 10,
+   "t": "𓇋𓅱 𓍃𓈙𓍃𓈙𓏏𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓌸𓂋𓏏𓁹𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ꜥšꜥšt",
+     "glyphs": [
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓈙",
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓈙",
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥšꜥšt",
+       "gloss": "throat (?) (noun f.; a part of the body not otherwise known here, with the arm ꜥ and the pool š each written twice; Budge: āśāśet, 'the throat (?)')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "ashashet",
+     "q": "0:1-2:3-4:5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "mrt",
+     "glyphs": [
+      {
+       "s": "𓌸",
+       "sign": "U6",
+       "role": "phon",
+       "tr": "mr"
+      },
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mrt",
+       "gloss": "dependants, serfs, the people attached to a household or an estate (noun f., collective; written with the hoe mr, r, t and a man and a woman as classifiers; Budge: mertu, 'friends') · a second word of the same spelling: Meret, a goddess (goddess's name; written with the hoe mr, r and t, with the eye and the cobra as classifiers; Budge: Mert)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Meret",
+     "q": "0:1:2-3-4"
+    }
+   ],
+   "l": "(iw) · the-throat(?) · of · the-Osiris · Ani · true-of-voice · (is)-as · Meret",
+   "i": "The throat (?) of the Osiris Ani, true of voice, is Meret.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). ꜥšꜥšt is the arm ꜥ (U15) over the pool š (coded N37, approximate), twice, then t over the body-part curl (F51, approximate) (Budge: āśāśet, 'the throat (?)'). The word is not known otherwise. Budge queries 'throat', and so does this edition; the place in the list, between the neck and the forearms, is all that supports it. mrt 'Meret' is the hoe mr (coded U6, approximate) over r and t, with the eye and the cobra (Budge: Mert); a tiny tick printed above the cobra is not read. Meret is a goddess; earlier in the papyrus a pair of goddesses, Merty, is written with two eyes and the cobra."
+  },
+  {
+   "ln": 11,
+   "t": "𓇋𓅱 𓍲𓈖𓍃𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓎟𓏏 𓊃𓅭𓄿𓅱𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "šnꜥ",
+     "glyphs": [
+      {
+       "s": "𓍲",
+       "sign": "V7",
+       "role": "phon",
+       "tr": "šn"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šnꜥ",
+       "gloss": "to turn back, repel, hold back (verb 3-lit; šnꜥ·tw 'one is turned back') · a second word of the same spelling: forearm (?), a part of the arm (noun; written with the cord šn, n and the arm ꜥ, with the body-part curl as classifier; Budge: śenā, 'the fore-arms')",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "shena",
+     "q": "0:1-2:3"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "nbt",
+     "glyphs": [
+      {
+       "s": "𓎟",
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "gloss": "lord, master, possessor (of); (adjective, after a noun) every, all · also nbw, all, everyone (used as a noun)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "nebet",
+     "q": "0:1"
+    },
+    {
+     "reading": "sꜣw",
+     "glyphs": [
+      {
+       "s": "𓊃",
+       "sign": "O34",
+       "role": "comp",
+       "tr": "z"
+      },
+      {
+       "s": "𓅭",
+       "sign": "G39",
+       "role": "phon",
+       "tr": "sꜣ"
+      },
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sꜣw",
+       "gloss": "Sais · a second word of the same spelling: to guard, keep watch (verb; written with the herdsman with his stick; Budge: sau) · also written with the sign sꜣ and the captive classifier, of keeping prisoners in custody (Budge: saiu) · also guardian, watchman (noun; Budge: sau, 'guardian')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "Sau",
+     "q": "0:1-2-3-4"
+    }
+   ],
+   "l": "(iw) · the-forearm(s)(?) · of · the-Osiris · Ani · true-of-voice · (are)-as · the-Lady · of-Sais",
+   "i": "The forearms (?) of the Osiris Ani, true of voice, are the Lady of Sais.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). šnꜥ is the cord šn (V7) over n, the arm ꜥ (U15) and the body-part curl (F51, approximate) (Budge: śenā, 'the fore-arms'). No plural or dual ending is written; as with the ears in line 4, both are meant. The verb šnꜥ 'turn back' has the same spelling; as a part of the body the word is not known in these parts, and Budge's 'forearms' is taken with a query (the arms are already named in line 8). nbt sꜣw 'the Lady of Sais': nbt is the basket nb with t, 'lady', the feminine of nb 'lord'; sꜣw is the bolt s as complement over the pintail duck sꜣ (G39), the vulture ꜣ, the chick w and the cobra, the classifier of a goddess, which stands after the place name and classifies the whole title (Budge: Sau). The Lady of Sais is Neith, the goddess of that town in the Delta; the papyrus gives her title, not her name."
+  },
+  {
+   "ln": 12,
+   "t": "𓇋𓅱 𓊪𓊃𓂧𓄦𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓊃𓏏𓐣𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "psd",
+     "glyphs": [
+      {
+       "s": "𓊪",
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "s": "𓊃",
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "s": "𓂧",
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "s": "𓄦",
+       "sign": "F37",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "psd",
+       "gloss": "to move (?) (verb; written with a leg as classifier; the word is not known otherwise; Budge: peṭes, pest) · back, backbone (noun m.; Budge: pesṭ, 'backbone')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "pesed",
+     "q": "0:1:2-3-4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "stẖ",
+     "glyphs": [
+      {
+       "s": "𓊃",
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓐣",
+       "sign": "Aa21",
+       "role": "phon",
+       "tr": "ẖ"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "stẖ",
+       "gloss": "Seth, god of storm and disorder, who murdered Osiris (god's name; written stẖ or swt; Budge: Sut)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "Seth",
+     "q": "0:1-2-3"
+    }
+   ],
+   "l": "(iw) · the-spine · of · the-Osiris · Ani · true-of-voice · (is)-as · Seth",
+   "i": "The spine of the Osiris Ani, true of voice, is Seth.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). psd 'back, backbone' is the stool p over the bolt s over the hand d (D46, approximate), with the backbone with ribs (coded F37, approximate) and the body-part curl as classifiers (Budge: pesṭ). stẖ 'Seth' is the bolt s over t, then a sign the print gives as a block with a notched lower edge and a curved tail; it is not identified, and is coded Aa21 only as the nearest standard sign. It stands where the name has ẖ (other parts of the papyrus print N37, O39 or Q3 there), and the name is read stẖ, with the seated god (Budge: Sut). Seth, the murderer of Osiris, is named here like the other gods."
+  },
+  {
+   "ln": 13,
+   "t": "𓇋𓅱 𓍲𓈖𓃀𓏏𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓎟𓏥 𓌨𓂋𓉸𓈎𓄿𓏲𓊖𓍃𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "šnbt",
+     "glyphs": [
+      {
+       "s": "𓍲",
+       "sign": "V7",
+       "role": "phon",
+       "tr": "šn"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓃀",
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šnbt",
+       "gloss": "breast, chest (noun f.)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "shenebet",
+     "q": "0:1-2-3:4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "nbw",
+     "glyphs": [
+      {
+       "s": "𓎟",
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "gloss": "lord, master, possessor (of); (adjective, after a noun) every, all · also nbw, all, everyone (used as a noun)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "nebu",
+     "q": "0:1"
+    },
+    {
+     "reading": "ḫr-ꜥḥꜣw",
+     "glyphs": [
+      {
+       "s": "𓌨",
+       "sign": "T28",
+       "role": "phon",
+       "tr": "ḫr"
+      },
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "s": "𓉸",
+       "sign": "O26",
+       "role": "log",
+       "tr": "ꜥḥꜣ"
+      },
+      {
+       "s": "𓈎",
+       "sign": "N29",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓏲",
+       "sign": "Z7",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓊖",
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫr-ꜥḥꜣ",
+       "gloss": "Kher-aha, a district on the Nile near Heliopolis (Old Cairo)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "say": "Kher-aha",
+     "q": "0:1-2-3-4-5*6:7-8"
+    }
+   ],
+   "l": "(iw) · the-breast · of · the-Osiris · Ani · true-of-voice · (is)-as · the-lords · of-Kher-aha",
+   "i": "The breast of the Osiris Ani, true of voice, is the lords of Kher-aha.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). šnbt 'breast, chest' is the cord šn over n, the foot b and t, with the body-part curl (F51, approximate) (Budge: śenbet). Budge prints nebu-χerābau as one group; it is split here into nbw and ḫr-ꜥḥꜣw (q re-indexed), a noun and the place in a direct genitive. nbw 'the lords' is the basket nb with plural strokes. ḫr-ꜥḥꜣw is the butcher's block (coded T28, approximate), which normally writes ẖr and here stands for ḫr, as in Spell 15, over r, then the pair of signs that writes ꜥḥꜣ in this type (coded O26 and N29, approximate, as in Spells 1 and 15), the vulture ꜣ, the coil w, the town sign over the arm (U15; not read: perhaps a reduced form of the classifier of ꜥḥꜣ 'fight', the arms with weapons) and the seated god, which classifies the whole phrase: the lords are gods (Budge: χerābau). The w at the end is read as Budge reads it. Kher-aha is the district on the Nile by Heliopolis; the reading of the ꜥḥꜣ signs is taken from the earlier parts, where it is doubtful."
+  },
+  {
+   "ln": 14,
+   "t": "𓇋𓅱 𓇋𓅱𓏴𓆑𓄹𓏥 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓉻𓍃𓏛 𓈙𓏴𓆑𓇋𓇋𓏏𓄅𓏥𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "iwf",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓏴",
+       "sign": "Z9",
+       "role": "phon",
+       "tr": ""
+      },
+      {
+       "s": "𓆑",
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iwf",
+       "gloss": "meat, flesh (noun)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "iuf",
+     "q": "0-1-2*3:4*5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "ꜥꜣ",
+     "glyphs": [
+      {
+       "s": "𓉻",
+       "sign": "O29",
+       "role": "phon",
+       "tr": "ꜥꜣ"
+      },
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "comp",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓏛",
+       "sign": "Y1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥꜣ",
+       "gloss": "great (adjective); (adverb) here, hither · a second word of the same spelling: donkey, ass (noun) · a third word of the same spelling: door, door-leaf (noun; iry-ꜥꜣ \"doorkeeper\") · also greatly, very (adverb, after an adjective or participle: ḥsy ꜥꜣ 'greatly favoured') · dual ꜥꜣwy 'the two doors, the double door' (noun; written with the door-leaf twice) · also ꜥꜣw, greatness, majesty (noun; Budge: āāau, 'majesty')",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "aa",
+     "q": "0:1:2"
+    },
+    {
+     "reading": "šfyt",
+     "glyphs": [
+      {
+       "s": "𓈙",
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "s": "𓏴",
+       "sign": "Z9",
+       "role": "phon",
+       "tr": ""
+      },
+      {
+       "s": "𓆑",
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓄅",
+       "sign": "F7",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šfyt",
+       "gloss": "awe, dignity, majesty (noun f.; written with a ram's head; ꜥꜣ šfyt 'great of awe'; Budge: śeft)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "say": "shefyt",
+     "q": "0:1*2-3-4-5-6:7-8"
+    }
+   ],
+   "l": "(iw) · the-flesh · of · the-Osiris · Ani · true-of-voice · (is)-as · the-Great · of-Awe",
+   "i": "The flesh of the Osiris Ani, true of voice, is the Great of Awe.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). iwf 'flesh' is the reed, the chick w and the horned viper f (with the small × at its head, Z9, as the house writes the viper), with the flesh curl (F51, approximate) and plural strokes (Budge: àuf). A small dot printed after Ani's name is not read. Budge prints āā-śefit as one group; it is split here into ꜥꜣ and šfyt (q re-indexed), as the same phrase is written on Plate 18. ꜥꜣ 'great' is the lozenge-tipped column (coded O29, approximate) over U15 for ꜥ, with a low flat sign with a tuft (coded Y1, approximate). šfyt 'awe, dignity' is the pool š (N37, approximate), the viper f, two reeds y and t, with a ram's head on a short bar (F7, approximate), plural strokes and the seated god (Budge: śefit). ꜥꜣ šfyt 'great of awe' is an adjective with a noun after it, here the name of a god."
+  },
+  {
+   "ln": 15,
+   "t": "𓇋𓅱 𓄡𓏏𓏤 𓇋𓄿𓏏𓄹𓄦 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓌂𓐍𓏏𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ẖt",
+     "glyphs": [
+      {
+       "s": "𓄡",
+       "sign": "F32",
+       "role": "phon",
+       "tr": "ẖ"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖt",
+       "gloss": "belly, body; womb; (of gods and people) the person, the innermost self (noun)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "khet",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "iꜣt",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄦",
+       "sign": "F37",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iꜣt",
+       "gloss": "standard, the pole or perch carrying a god's emblem; mound (noun) · a second word of the same spelling: a place of slaughter (?) (noun f.; Budge: àati, 'slaughter-houses') · a third word of the same spelling: back, spine (noun f.; with the backbone as classifier; Budge: àat, 'back')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "iat",
+     "q": "0-1-2*3:4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "sḫmt",
+     "glyphs": [
+      {
+       "s": "𓌂",
+       "sign": "S42",
+       "role": "phon",
+       "tr": "sḫm"
+      },
+      {
+       "s": "𓐍",
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫmt",
+       "gloss": "Sekhmet, 'the Mighty One', the lion-headed goddess (god's name; from sḫm 'be mighty'; Budge: Seχet)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "Sekhmet",
+     "q": "0-1:2-3"
+    }
+   ],
+   "l": "(iw) · the-belly · the-back · of · the-Osiris · Ani · true-of-voice · (are)-as · Sekhmet",
+   "i": "The belly and the back of the Osiris Ani, true of voice, are Sekhmet.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). ẖt 'belly, body' is a long sign with a tuft at one end (coded F32, approximate), the animal's belly that writes ẖ, with t and a stroke (Budge: χat). iꜣt 'back' is the reed, the vulture ꜣ and t, with the body-part curl and the backbone (F37, approximate) as classifiers (Budge: àat). No 'and' is written: the two nouns stand side by side as one subject. sḫmt 'Sekhmet' is the sceptre sḫm (coded S42, approximate), ḫ and t, with the cobra (Budge: Seχet): 'the Mighty One', the lion goddess."
+  },
+  {
+   "ln": 16,
+   "t": "𓇋𓅱 𓐍𓊪𓂧𓅱𓄹𓏥 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓁹𓏏𓏤 𓅃𓆗",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ḫpdw",
+     "glyphs": [
+      {
+       "s": "𓐍",
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "s": "𓊪",
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "s": "𓂧",
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫpd",
+       "gloss": "meaning not known (a word not identified, perhaps a noun; Budge: χepṭ, 'persons') · also hindquarters (?) (noun; plural ḫpdw; compare ḫpdt 'hindquarters, rump (?)'; Budge: χepṭu, read by him as a verb) · also buttocks, in a list of the parts of the body (written with the placenta ḫ, the stool p and the hand d, with the body-part curl as classifier; Budge: χeptu, 'the buttocks')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "khepedu",
+     "q": "0*1:2-3-4:5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en"
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "irt",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "log",
+       "tr": "ir"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "irt",
+       "gloss": "eye (noun f.; dual irty 'the two eyes')",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "iret",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ḥr",
+     "glyphs": [
+      {
+       "s": "𓅃",
+       "sign": "G5",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "s": "𓆗",
+       "sign": "I12",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "gloss": "face; (preposition) upon, on, over, concerning · a second word of the same spelling: Horus, the falcon god, son of Osiris and Isis; the sun as a falcon (god's name; Budge: Ḥeru) · also 'at' (ḥr sbꜣw 'at the gates'); ḥr-tp 'upon' (compound preposition: ḥr + tp 'head') · also for, on behalf of; on account of (preposition; ḥr·k 'for you') · also 'with' (of the cause of a feeling: ḥtp ḥr·s 'content with it') · also 'by, through' (of the way by which one goes in or out)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "Horus",
+     "q": "0-1"
+    }
+   ],
+   "l": "(iw) · the-buttocks · of · the-Osiris · Ani · true-of-voice · (are)-as · the-Eye · of-Horus",
+   "i": "The buttocks of the Osiris Ani, true of voice, are the Eye of Horus.",
+   "n": "The papyrus writes iw and m in red (Budge overlines them); n is black here. ḫpdw 'buttocks' is the placenta ḫ, the stool p, the hand d (D46, approximate) and the chick w, with the body-part curl (F51, approximate) and plural strokes (Budge: χeptu). Budge prints Maat-Ḥeru as one group; it is split here into irt and ḥr (q re-indexed), a direct genitive. irt 'eye' is the eye with t and a stroke; ḥr 'Horus' is the falcon, and the cobra after it classifies the whole phrase as a goddess. The Eye of Horus, torn out by Seth and made whole again, is a goddess in her own right."
+  },
+  {
+   "ln": 17,
+   "t": "𓇋𓅱 𓎛𓆰𓈖𓈖𓂸𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓊨𓁹𓀀",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ḥnn",
+     "glyphs": [
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "comp",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓆰",
+       "sign": "M2",
+       "role": "phon",
+       "tr": "ḥn"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓂸",
+       "sign": "D52",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥnn",
+       "gloss": "phallus (noun m.; also written ḥnnw)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "henen",
+     "q": "0-1:2:3-4:5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1-2"
+    }
+   ],
+   "l": "(iw) · the-phallus · of · the-Osiris · Ani · true-of-voice · (is)-as · Osiris",
+   "i": "The phallus of the Osiris Ani, true of voice, is Osiris.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). ḥnn 'phallus' is the wick ḥ, a plant with three flowering stems (coded M2, approximate), which writes ḥn, two water lines n n, then the phallus (coded D52, approximate) and the body-part curl (F51, approximate) as classifiers (Budge: ḥenen). wsir is written differently here: the seat ws before the eye ir, with a kneeling man with a raised arm (coded A1, approximate) in place of the seated god. The god named is Osiris himself, whose name the dead man bears."
+  },
+  {
+   "ln": 18,
+   "t": "𓇋𓅱 𓏠𓈖𓏏𓏭𓅱𓄹 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓏌𓏏𓇯𓅱",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "mnty",
+     "glyphs": [
+      {
+       "s": "𓏠",
+       "sign": "Y5",
+       "role": "phon",
+       "tr": "mn"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓏭",
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mnt",
+       "gloss": "daily (adverb; Budge: ment) · a second word of the same spelling: thigh, leg (?) (noun f.; with the leg as classifier; Budge: ment, 'leg') · a third word of the same spelling: swallow, a bird (noun f.; written with a small bird as classifier; Budge: ment, 'swallow')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "menty",
+     "q": "0:1-2:3-4-5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "nwt",
+     "glyphs": [
+      {
+       "s": "𓏌",
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓇯",
+       "sign": "N1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nwt",
+       "gloss": "Nut, the sky-goddess, mother of the sun and of Osiris (god's name; Budge: Nut) · a second word of the same spelling: bonds, wrappings (?) (noun f. plural; Budge: netu) · a third word (?): a weapon or tool (noun f.; doubtful; Budge: nut(?))",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "Nut",
+     "q": "0*1:2-3"
+    }
+   ],
+   "l": "(iw) · the-two-thighs · of · the-Osiris · Ani · true-of-voice · (are)-as · Nut",
+   "i": "The thighs of the Osiris Ani, true of voice, are Nut.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). mnty 'the two thighs' is the gaming board mn (Y5) over n, t over two strokes y, the chick w and the body-part curl (F51, approximate) (Budge: mentui, 'the hips'). As in spty in line 5, a w is written with the dual ending of a feminine noun; it is left out of the reading. mnt is taken as 'thigh', as in Spell 18, where the published part has 'the thigh (?)' (elsewhere the dual, written with two legs as classifiers, is rendered 'the two legs'); Budge has 'the hips', and whether hip, thigh or leg is meant is not certain. nwt 'Nut' is the pot nw and t over the sky, then the chick w as complement: Nut, the sky goddess, mother of Osiris."
+  },
+  {
+   "ln": 19,
+   "t": "𓇋𓅱 𓂋𓂧𓏭𓅱𓂾𓂾 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓊪𓏏𓎛𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "rdwy",
+     "glyphs": [
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "s": "𓂧",
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "s": "𓏭",
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓂾",
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓂾",
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rd",
+       "gloss": "foot, leg (noun; dual rd·fy \"his two feet\") · a second word of the same spelling: to grow (verb) · also thigh (?) (rtw, written with t for d; the sense is only a guess) · also, as a noun, what grows, a plant (?) (rd·n·i m rd 'I grew as a plant'; Budge: reṭ, 'plants')",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "reduy",
+     "q": "0:1-2-3-4-5"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "ptḥ",
+     "glyphs": [
+      {
+       "s": "𓊪",
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "s": "𓏏",
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ptḥ",
+       "gloss": "Ptah, the creator-craftsman god of Memphis (god's name; Budge: Ptaḥ)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "Ptah",
+     "q": "0:1-2-3"
+    }
+   ],
+   "l": "(iw) · the-two-feet · of · the-Osiris · Ani · true-of-voice · (are)-as · Ptah",
+   "i": "The feet of the Osiris Ani, true of voice, are Ptah.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). rdwy 'the two feet' is the mouth r over the hand d (D46, approximate), two strokes y and the chick w, the dual ending written y then w as in ꜥwy (line 8), with two legs as classifiers (Budge: reṭui). ptḥ 'Ptah' is the stool p, t and the wick ḥ, with the seated god: the creator god of Memphis."
+  },
+  {
+   "ln": 20,
+   "t": "𓇋𓅱 𓂭𓂭𓂭𓄹𓏥 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓋴𓐟𓄿𓎛𓇼𓀭",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "ḏbꜥw",
+     "glyphs": [
+      {
+       "s": "𓂭",
+       "sign": "D50",
+       "role": "log",
+       "tr": "ḏbꜥ"
+      },
+      {
+       "s": "𓂭",
+       "sign": "D50",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓂭",
+       "sign": "D50",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓄹",
+       "sign": "F51",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏbꜥ",
+       "gloss": "finger (noun m.; plural ḏbꜥw)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "djebau",
+     "q": "0-1-2-3:4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "sꜣḥ",
+     "glyphs": [
+      {
+       "s": "𓋴",
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "s": "𓐟",
+       "sign": "Aa17",
+       "role": "phon",
+       "tr": "sꜣ"
+      },
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓇼",
+       "sign": "N14",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sꜣḥ",
+       "gloss": "toe (noun) · a second word of the same spelling: Sah, Orion, the constellation, the star form of Osiris (god's name; Budge: Saḥu)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Sah",
+     "q": "0-1-2-3-4-5"
+    }
+   ],
+   "l": "(iw) · the-fingers · of · the-Osiris · Ani · true-of-voice · (are)-as · Orion",
+   "i": "The fingers of the Osiris Ani, true of voice, are Orion.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). ḏbꜥw 'fingers' is the finger (D50) three times, the first the word-sign and the others the plural, with the body-part curl (F51, approximate) and plural strokes (Budge: t'ebā). sꜣḥ 'Sah' is the folded cloth s as complement, a small sign the print gives as a box with a knob on top and a smaller box below (coded Aa17, approximate; read sꜣ, which the name needs), the vulture ꜣ and the wick ḥ, with the star and the seated god (Budge: Saḥ). Sah is the constellation Orion, the star form of Osiris; the name is rendered 'Orion', as in the published parts (said Sah)."
+  },
+  {
+   "ln": 21,
+   "t": "𓇋𓅱 𓋴𓐟𓄿𓎛𓅱 𓈖 𓁹𓊨𓀭 𓄿𓈖𓏥𓇋𓇋𓀀 𓐙𓊤 𓅓 𓍃𓂋𓅱𓏤 𓋹𓈖𓐍𓏥",
+   "words": [
+    {
+     "reading": "iw",
+     "glyphs": [
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "gloss": "opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "iu",
+     "rubric": true
+    },
+    {
+     "reading": "sꜣḥw",
+     "glyphs": [
+      {
+       "s": "𓋴",
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "s": "𓐟",
+       "sign": "Aa17",
+       "role": "phon",
+       "tr": "sꜣ"
+      },
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓎛",
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sꜣḥ",
+       "gloss": "toe (noun) · a second word of the same spelling: Sah, Orion, the constellation, the star form of Osiris (god's name; Budge: Saḥu)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "say": "sahu",
+     "q": "0-1-2-3-4"
+    },
+    {
+     "reading": "n",
+     "glyphs": [
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "gloss": "of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "en",
+     "rubric": true
+    },
+    {
+     "reading": "wsir",
+     "glyphs": [
+      {
+       "s": "𓁹",
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𓊨",
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "s": "𓀭",
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "gloss": "Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "say": "Osiris",
+     "q": "0:1*2"
+    },
+    {
+     "reading": "ꜣny",
+     "glyphs": [
+      {
+       "s": "𓄿",
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓇋",
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𓀀",
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "gloss": "Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "say": "Ani",
+     "q": "0-1:2-3-4-5"
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "glyphs": [
+      {
+       "s": "𓐙",
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "s": "𓊤",
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "gloss": "true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "say": "maa-kheru",
+     "q": "0:1"
+    },
+    {
+     "reading": "m",
+     "glyphs": [
+      {
+       "s": "𓅓",
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "gloss": "in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "say": "em",
+     "rubric": true
+    },
+    {
+     "reading": "ꜥrw",
+     "glyphs": [
+      {
+       "s": "𓍃",
+       "sign": "U15",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "s": "𓂋",
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "s": "𓅱",
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "s": "𓏤",
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iꜥrt",
+       "gloss": "uraeus, the rearing cobra on the brow of gods and kings (noun; plural iꜥrwt)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "aru",
+     "q": "0:1-2-3"
+    },
+    {
+     "reading": "ꜥnḫw",
+     "glyphs": [
+      {
+       "s": "𓋹",
+       "sign": "S34",
+       "role": "phon",
+       "tr": "ꜥnḫ"
+      },
+      {
+       "s": "𓈖",
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "s": "𓐍",
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "s": "𓏥",
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥnḫ",
+       "gloss": "to live; life (verb) · also living (participle or adjective after its noun; bꜣ ꜥnḫ 'a living ba') · a second word of the same spelling: ear (noun; dual ꜥnḫwy 'the two ears'; written with the ankh sign and the ear classifier)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "say": "ankhu",
+     "q": "0-1:2:3"
+    }
+   ],
+   "l": "(iw) · the-toes(?) · of · the-Osiris · Ani · true-of-voice · (are)-as · the-uraei · living",
+   "i": "The toes (?) of the Osiris Ani, true of voice, are the living uraei.",
+   "n": "The papyrus writes iw, n and m in red (Budge overlines them). sꜣḥw is spelled as the god's name in line 20, the cloth s, the same small sign for sꜣ (Aa17, approximate), ꜣ and ḥ, then the chick w, with no classifier (Budge: saḥu, 'the leg-bones'). sꜣḥ is a word for 'toe', and after the fingers of line 20 'toes' fits the list; with no classifier written the reading is doubtful, and it is rendered 'the toes (?)'. ꜥrw 'the uraei' is the arm ꜥ (U15) over r, the chick w and a stroke (Budge: āru): the plural of iꜥrt 'uraeus' (iꜥrwt), written without its reed i, as in Spell 17 (ꜥrwt), and here without the feminine t as well; no cobra is written as classifier, only the stroke (the dashed stroke Budge prints after the word, taken as Z1 by the house ruling). ꜥnḫw 'living' is the ankh with n and ḫ as complements and plural strokes: the participle after its noun, in the plural. The uraei are the rearing cobras on the brows of gods and kings; with them the list ends at the feet, and Ani's copy of the spell ends here."
+  }
+ ],
+ "glossary": {
+  "iw": "iw — opens a statement, often with a suffix (iw·f \"he …\"); not translated (particle) · also brings in a clause of circumstance, 'while, when' · a second word of the same spelling: island (noun m.; written with the island sign; Budge: àa, 'island')",
+  "šn": "šn — to revile, curse(?) (verb; reading and sense uncertain, perhaps for šnṯ 'revile') · a second word of the same spelling: hair (noun; written with the cord šn and the lock of hair; Budge: śen)",
+  "ny": "ny — of (the genitive adjective; written n, fem. nt, pl. nw): rꜣ n ꜥq \"spell of entering\" · also ny sw + noun, 'it belongs to …' (the genitival adjective as predicate, with the dependent pronoun sw as subject; written n sw)",
+  "wsir": "wsir — Osiris, god of the dead and king of the world below; Wsir N \"the Osiris N\", the dead person (god's name; Budge: Àusàr)",
+  "ꜣny": "ꜣny — Ani, royal scribe of Thebes, for whom the papyrus was made (personal name)",
+  "mꜣꜥ-ḫrw": "mꜣꜥ-ḫrw — true of voice, vindicated (epithet; said of the dead whose words were found true at the judgement) · also, as a noun, vindication, the being found true (m mꜣꜥ-ḫrw 'in vindication'; written in full or short)",
+  "m": "m — in, from (preposition) · also \"with\" (instrument), \"as\" (m bnw \"as the Bennu\"), \"on\" (living on), \"by\"; im before a suffix (im·i, im·f, im·tn) · a second word of the same spelling: what? (interrogative pronoun; r m 'for what? why?') · also 'among' (with a group of people) · also the negative imperative 'do not!' (before a verb form: m irt 'do not make'; from the verb imi) · also written mꜥ, with the arm · also \"of, made of\" (naming the material a thing is made of) · also 'at' (of a time or event) · also 'before, in the presence of' (a god or a tribunal; like m-bꜣḥ) · also written im before a noun (im ꜣḫt 'in the horizon'), with the reed and the im sign, the spelling of later texts · also 'against' (of hostility: im·i 'against me')",
+  "nw": "nw — Nu, the primeval water · a second word nw: to look, see (verb; Budge: ennu) · a third word (?) of the spelling nw, 'to be' (?), a sense taken only from the context and from Budge (n nw·i m-m 'I am not among'; written with an unidentified sign, w and the seated man; reading and sense doubtful; Budge: nu-à, 'am I')",
+  "ḥr": "ḥr — face; (preposition) upon, on, over, concerning · a second word of the same spelling: Horus, the falcon god, son of Osiris and Isis; the sun as a falcon (god's name; Budge: Ḥeru) · also 'at' (ḥr sbꜣw 'at the gates'); ḥr-tp 'upon' (compound preposition: ḥr + tp 'head') · also for, on behalf of; on account of (preposition; ḥr·k 'for you') · also 'with' (of the cause of a feeling: ḥtp ḥr·s 'content with it') · also 'by, through' (of the way by which one goes in or out)",
+  "sš": "sš — scribe (noun; the palette-and-pen sign) · a second word of the same spelling: to pass, go through (verb; doubtful here) · also to write, draw, paint (verb; written with the scribe's palette) · also the noun 'writing, document, record' (noun m.) · also to open (a door), spread open (verb; said of doors and bolts) · a further word of the same spelling: nest (noun m.; written with the nest of young birds; dual sšwy)",
+  "rꜥ": "rꜥ — Ra, the sun-god (god's name; Budge: Rā) · also the sun; day (noun; rꜥ nb 'every day')",
+  "irt": "irt — eye (noun f.; dual irty 'the two eyes')",
+  "ḥwt-ḥr": "ḥwt-ḥr — Hathor, goddess of the sky and of love; lit. 'house of Horus' (goddess's name; Budge: Ḥet Ḥeru)",
+  "msḏr": "msḏr — ear (noun m.; written with the three fox-skins ms, the folded cloth s, the flax bundle ḏr, and the ear as classifier; Budge: mest'er)",
+  "wp-wꜣwt": "wp-wꜣwt — Wepwawet, 'Opener of the Ways', a jackal god (god's name; Budge: Àp-uat)",
+  "spt": "spt — lip (noun f.; dual spty 'the two lips'; written with the lips-with-teeth sign as classifier; Budge: seput)",
+  "inpw": "inpw — Anubis, the jackal god of the cemetery and of embalming (god's name; Budge: Ànpu)",
+  "ibḥ": "ibḥ — tooth (noun m.; plural ibḥw 'teeth'; written with a small tusk; Budge: ābeḥ)",
+  "srqt": "srqt — Serqet, the scorpion goddess, 'she who lets (the throat) breathe', protector against poison and helper of the dead (god's name; written with the scorpion and the cobra; Budge: Selq) · also spelled out, the bolt s, r, q and t, with the cobra as classifier and no scorpion (Budge: Serqet)",
+  "nḥdw": "nḥdw — neck (?) (noun; a doubtful word or faulty spelling beside nḥbt, with d for b; Budge: neḥeṭu, marked (sic))",
+  "ꜣst": "ꜣst — Isis, wife of Osiris and mother of Horus (goddess's name, written with the seat sign; Budge: Àuset)",
+  "ꜥ": "ꜥ — arm, hand (noun; dual ꜥwy \"the two arms\") · a second word of the same spelling: state, condition (noun)",
+  "bꜣ": "bꜣ — ba, soul; the Ram, the ba-ram of Mendes (noun) · a second word of the same spelling: to hack open, break open (?) (verb; written like the word for the ba, with a knife as classifier; the sense is doubtful; Budge: ba, 'pass through') · also to be a ba, have the power of a ba (verb; stative bꜣ·kwi 'I am a ba') · also Ba, as a name (rn pwy n bꜣ 'that name of Ba'); plural bꜣw, the bas, a company of gods (bꜣw iwnw 'the bas of Heliopolis'; written with three jabirus)",
+  "nb": "nb — lord, master, possessor (of); (adjective, after a noun) every, all · also nbw, all, everyone (used as a noun)",
+  "ḏdw": "ḏdw — Busiris (Djedu)",
+  "nḥbt": "nḥbt — neck, nape (noun f.; written with the guinea-fowl nḥ, the foot b and t, and the body-part curl as classifier; Budge: neḥebt, 'the shoulder')",
+  "wꜣḏyt": "wꜣḏyt — Wadjet, 'the Green One' (from wꜣḏ 'green'), the cobra goddess of Lower Egypt (goddess's name; Budge: Uat'it)",
+  "ꜥšꜥšt": "ꜥšꜥšt — throat (?) (noun f.; a part of the body not otherwise known here, with the arm ꜥ and the pool š each written twice; Budge: āśāśet, 'the throat (?)')",
+  "mrt": "mrt — dependants, serfs, the people attached to a household or an estate (noun f., collective; written with the hoe mr, r, t and a man and a woman as classifiers; Budge: mertu, 'friends') · a second word of the same spelling: Meret, a goddess (goddess's name; written with the hoe mr, r and t, with the eye and the cobra as classifiers; Budge: Mert)",
+  "šnꜥ": "šnꜥ — to turn back, repel, hold back (verb 3-lit; šnꜥ·tw 'one is turned back') · a second word of the same spelling: forearm (?), a part of the arm (noun; written with the cord šn, n and the arm ꜥ, with the body-part curl as classifier; Budge: śenā, 'the fore-arms')",
+  "sꜣw": "sꜣw — Sais · a second word of the same spelling: to guard, keep watch (verb; written with the herdsman with his stick; Budge: sau) · also written with the sign sꜣ and the captive classifier, of keeping prisoners in custody (Budge: saiu) · also guardian, watchman (noun; Budge: sau, 'guardian')",
+  "psd": "psd — to move (?) (verb; written with a leg as classifier; the word is not known otherwise; Budge: peṭes, pest) · back, backbone (noun m.; Budge: pesṭ, 'backbone')",
+  "stẖ": "stẖ — Seth, god of storm and disorder, who murdered Osiris (god's name; written stẖ or swt; Budge: Sut)",
+  "šnbt": "šnbt — breast, chest (noun f.)",
+  "ḫr-ꜥḥꜣ": "ḫr-ꜥḥꜣ — Kher-aha, a district on the Nile near Heliopolis (Old Cairo)",
+  "iwf": "iwf — meat, flesh (noun)",
+  "ꜥꜣ": "ꜥꜣ — great (adjective); (adverb) here, hither · a second word of the same spelling: donkey, ass (noun) · a third word of the same spelling: door, door-leaf (noun; iry-ꜥꜣ \"doorkeeper\") · also greatly, very (adverb, after an adjective or participle: ḥsy ꜥꜣ 'greatly favoured') · dual ꜥꜣwy 'the two doors, the double door' (noun; written with the door-leaf twice) · also ꜥꜣw, greatness, majesty (noun; Budge: āāau, 'majesty')",
+  "šfyt": "šfyt — awe, dignity, majesty (noun f.; written with a ram's head; ꜥꜣ šfyt 'great of awe'; Budge: śeft)",
+  "ẖt": "ẖt — belly, body; womb; (of gods and people) the person, the innermost self (noun)",
+  "iꜣt": "iꜣt — standard, the pole or perch carrying a god's emblem; mound (noun) · a second word of the same spelling: a place of slaughter (?) (noun f.; Budge: àati, 'slaughter-houses') · a third word of the same spelling: back, spine (noun f.; with the backbone as classifier; Budge: àat, 'back')",
+  "sḫmt": "sḫmt — Sekhmet, 'the Mighty One', the lion-headed goddess (god's name; from sḫm 'be mighty'; Budge: Seχet)",
+  "ḫpd": "ḫpd — meaning not known (a word not identified, perhaps a noun; Budge: χepṭ, 'persons') · also hindquarters (?) (noun; plural ḫpdw; compare ḫpdt 'hindquarters, rump (?)'; Budge: χepṭu, read by him as a verb) · also buttocks, in a list of the parts of the body (written with the placenta ḫ, the stool p and the hand d, with the body-part curl as classifier; Budge: χeptu, 'the buttocks')",
+  "ḥnn": "ḥnn — phallus (noun m.; also written ḥnnw)",
+  "mnt": "mnt — daily (adverb; Budge: ment) · a second word of the same spelling: thigh, leg (?) (noun f.; with the leg as classifier; Budge: ment, 'leg') · a third word of the same spelling: swallow, a bird (noun f.; written with a small bird as classifier; Budge: ment, 'swallow')",
+  "nwt": "nwt — Nut, the sky-goddess, mother of the sun and of Osiris (god's name; Budge: Nut) · a second word of the same spelling: bonds, wrappings (?) (noun f. plural; Budge: netu) · a third word (?): a weapon or tool (noun f.; doubtful; Budge: nut(?))",
+  "rd": "rd — foot, leg (noun; dual rd·fy \"his two feet\") · a second word of the same spelling: to grow (verb) · also thigh (?) (rtw, written with t for d; the sense is only a guess) · also, as a noun, what grows, a plant (?) (rd·n·i m rd 'I grew as a plant'; Budge: reṭ, 'plants')",
+  "ptḥ": "ptḥ — Ptah, the creator-craftsman god of Memphis (god's name; Budge: Ptaḥ)",
+  "ḏbꜥ": "ḏbꜥ — finger (noun m.; plural ḏbꜥw)",
+  "sꜣḥ": "sꜣḥ — toe (noun) · a second word of the same spelling: Sah, Orion, the constellation, the star form of Osiris (god's name; Budge: Saḥu)",
+  "iꜥrt": "iꜥrt — uraeus, the rearing cobra on the brow of gods and kings (noun; plural iꜥrwt)",
+  "ꜥnḫ": "ꜥnḫ — to live; life (verb) · also living (participle or adjective after its noun; bꜣ ꜥnḫ 'a living ba') · a second word of the same spelling: ear (noun; dual ꜥnḫwy 'the two ears'; written with the ankh sign and the ear classifier)"
+ }
+}

@@ -60,7 +60,7 @@ UNITS = [
 # 2  w134-w142  I do not fear the terror they make
 {'l': "not · fear-I · for · their-creating · of · terror · for · those-who-are-in · their-land",
  'i': "I do not fear the terror they create, nor those who are in their land.",
- 'n': "n is the arms held out (D35, approximate) with water n, the negative before a sḏm·f, as in the first half of the spell. snḏ·i is the plucked goose (G54, approximate), which writes snḏ, the man with hand to mouth (A2, approximate) and a stroke as classifiers, and ·i: 'I fear'; Budge's numeral 13 stands before the seated man, and the word keeps line 12. snḏ n is 'fear for, fear because of': n is the preposition. qmꜣ·sn is the hill q, the vulture ꜣ with the throw-stick qmꜣ (T14, approximate) drawn behind its back as one ligature, the m (Aa15), a plant with a bird among its stems (M15, approximate), the roll and a stroke, then ·sn 'they' (the bolt s, water n, plural strokes): taken as the infinitive of qmꜣ 'create' with its subject, 'their creating'. n is the genitive and šfšft 'terror' is the pool š over the viper f, twice, then t, a small animal's head (F7, approximate), the roll and a stroke: the dread a god or demon spreads. n imyw tꜣ·sn 'for those who are in their land' is the same preposition n again, imyw 'those who are in' (as in line 12) and tꜣ·sn, the flat land sign (N16, approximate) with one stroke and ·sn: one stroke, so 'their land', though Budge reads a plural ('their lands'). The reading is doubtful: Budge takes qmꜣ·sn as a participle, 'those who create terror', which the suffix ·sn does not easily allow. 'They' are most likely the followers of Osiris of the line before, whose terror the speaker no longer fears.",
+ 'n': "n is the arms held out (D35, approximate) with water n, the negative before a sḏm·f, as in the first half of the spell. snḏ·i is the plucked goose (G54, approximate), which writes snḏ, the man with hand to mouth (A2, approximate) and a stroke as classifiers, and ·i: 'I fear'; Budge's numeral 13 stands before the seated man, and the word keeps line 12. snḏ n is 'fear for, fear because of': n is the preposition. qmꜣ·sn is the hill q, the vulture ꜣ with the throw-stick qmꜣ (T14, approximate) drawn behind its back as one ligature, the m (Aa15), a plant with a bird among its stems (M15, approximate), the roll and a stroke, then ·sn 'they' (the bolt s, water n, plural strokes): taken as the infinitive of qmꜣ 'create' with its subject, 'their creating'. n is the genitive and šfšft 'terror' is the pool š over the viper f, twice, then t, a small animal's head (F7, approximate), the roll and a stroke: the dread a god or demon spreads. n imyw tꜣ·sn 'for those who are in their land' is the same preposition n again, imyw 'those who are in' (as in line 12) and tꜣ·sn, the flat land sign (N16, approximate) with one stroke and ·sn: one stroke, so 'their land', though Budge reads a plural ('their lands'). The reading is doubtful: Budge takes qmꜣ·sn as a participle, 'those who create terror', which the suffix ·sn does not easily allow. 'They' may be the followers of Osiris of the line before, whose terror the speaker no longer fears; the text does not say.",
  'words': [
   (134,) + NEG,
   (135, 'snḏ·i', 'senedji', 'p:snḏ d d s:·i', 'snḏ:0-2 ·i:3'),
@@ -100,7 +100,7 @@ UNITS = [
  ]},
 # 5  w157-w159  I am Shu of primeval time
 {'l': "I · Shu · of-primeval-time",
- 'i': "I am Shu of the first time.",
+ 'i': "I am Shu of primeval time.",
  'n': "ink is written here with a stroke where the seated man usually stands (W24, V31, Z1). Budge's numeral 15 stands after it, and Shu begins line 15. šw 'Shu' is the feather šw (H6) with the seated god: the god of the air, who holds up the sky. pꜣwt is the flying pintail pꜣ (G40), the vulture ꜣ as complement, the chick w and t, then two loaves (X4 and X6, approximate) over plural strokes, the seated god and a stroke as classifiers: pꜣwt 'the primeval time', in a direct genitive, 'Shu of primeval time'. The loaves are the classifiers of pꜣwt because the same word means a kind of offering cake. With the seated god after them the word may also be pꜣwty 'the Primeval One', its ending not written ('Shu the Primeval'); Budge reads 'of primæval matter'. Shu was the first god the creator brought forth, so he belongs to the beginning.",
  'words': [
   (157, 'ink', 'inek', 'p:in p:k d', 'ink:0-2'),
@@ -165,7 +165,7 @@ UNITS = [
   (186, 'sḫt·i', 'sekheti', 'p:sḫt c:t d s:·i', 'sḫt:0-2 ·i:3'),
  ]},
 # 11  w187-w189  my name is Imperishable
-{'l': "my-name · not · perishing",
+{'l': "my-name · not · perishes",
  'i': "My name is 'He Does Not Perish'.",
  'n': "rn·i 'my name' is the mouth r and water n, with the man with hand to mouth (A2) as classifier and ·i. n sk is a name: n, the arms with water, the negative; sk is the folded cloth s, a sign printed as the wick ḥ (V28) that stands for the swab sk (V29), as elsewhere in Budge's type, the basket k as complement, the crossed sticks (Z9) and U15 as classifiers: sk 'perish', 'he does not perish', a negated sḏm·f standing as a noun. Budge reads 'Not-setting'. The circumpolar stars, which never set, were called 'those who do not know perishing'; the speaker takes a name of the same kind.",
  'words': [
@@ -243,7 +243,7 @@ UNITS = [
 # 18  w221-w225  I have seen my father as the lord of Shaut
 {'l': "have-seen-I · my-father · as · the-lord · of-Shaut",
  'i': "I have seen my father as the lord of Shaut (?).",
- 'n': "mꜣꜣ·n·i is the eye with the sickle mꜣ beneath it, the vulture ꜣ, water n and the seated man: the sḏm·n·f of mꜣꜣ 'see', 'I have seen'. itf·i 'my father' is the reed i, t and the viper f, the seated man as classifier and a second seated man for ·i; Budge's numeral 20 stands between the two seated men, and the word keeps line 19. m 'as'. nb 'lord' is the basket. šꜥwt is the pool š (N37), U15 for ꜥ, the chick w and t, then the crossed circle of a town (O49, approximate), a bar with three upright ticks (N23, approximate, the irrigation canal), t again and plural strokes: a place, read šꜥwt and said Shaut (Budge: Śāutet, 'Shautet'), not otherwise known in the published parts. The second t is taken as a complement; the reading of the name is doubtful. The father is probably Osiris (or Geb, named just before), whom the speaker, as his son, sees in his kingship.",
+ 'n': "mꜣꜣ·n·i is the eye with the sickle mꜣ beneath it, the vulture ꜣ, water n and the seated man: the sḏm·n·f of mꜣꜣ 'see', 'I have seen'. itf·i 'my father' is the reed i, t and the viper f, the seated man as classifier and a second seated man for ·i; Budge's numeral 20 stands between the two seated men, and the word keeps line 19. m 'as'. nb 'lord' is the basket. šꜥwt is the pool š (N37), U15 for ꜥ, the chick w and t, then the crossed circle of a town (O49, approximate), a bar with three upright ticks (N23, approximate, the irrigation canal), t again and plural strokes: a place, read šꜥwt and said Shaut (Budge: Śāutet, 'Shautet'), not otherwise known in the published parts. The second t is taken as a complement; the reading of the name is doubtful. The father may be Osiris or Geb, named just before; the text does not say.",
  'words': [
   (221, 'mꜣꜣ·n·i', 'maaeni', 'd p:mꜣ c:ꜣ p:n s:·i', 'mꜣꜣ:0-2 sḏm·n·f:3 ·i:4'),
   (222, 'itf·i', 'itefi', 'p:i p:t p:f d s:·i', 'itf:0-3 ·i:4'),
@@ -273,7 +273,7 @@ UNITS = [
   (234, 'ḫwi', 'Khui', 'p:ḫ p:w p:i d', 'ḫwi:0-3'),
   (235,) + HR,
   (236, 'iꜣt', 'iat', 'p:i p:ꜣ p:t d d', 'iꜣt:0-4'),
-  (237, 'imntt', 'Imentet', 'p:imnt c:t p:t d', 'imntt:0-3'),
+  (237, 'imntt', 'imentet', 'p:imnt c:t p:t d', 'imntt:0-3'),
   (238, 'hb', 'heb', 'p:h p:b d', 'hb:0-2'),
  ]},
 ]

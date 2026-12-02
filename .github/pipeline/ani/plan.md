@@ -48,8 +48,8 @@
 | ani-085-083 | Spells 85 and 83 | Budge pp. 172–177 | published |
 | ani-084-081a-080 | Spells 84, 81A and 80 | Budge pp. 178–184 | published |
 | ani-175 | Spell 175 | Budge pp. 184–188 | published |
-| ani-042-a | Spell 42, first half | Budge pp. 213–217 | todo |
-| ani-042-b | Spell 42, second half | Budge pp. 218–221 | todo |
+| ani-042-a | Spell 42, first half | Budge pp. 213–217 | established |
+| ani-042-b | Spell 42, second half | Budge pp. 218–221 | blocked |
 | ani-155-156-029b-166 | Spells 155, 156, 29B and 166 | Budge pp. 225–229 | todo |
 | ani-151-a | Spell 151 — the funeral chamber, first half | Budge pp. 229–232 | todo |
 | ani-151-b | Spell 151, second half, with Spell 6 | Budge pp. 233–236 | todo |

@@ -361,6 +361,13 @@ Ximénez's paragraphs and headings.
 | lochal (038; 037 locbal) | price(?) | the price (?) (mt lochal by the letters; 037 lokb'al) | — |
 | ziquiy ave; ꜩucul ave, cool ave (038) | caller yours; provider yours, sustainer yours | those who call on you; those who provide for you and sustain you (?) | worshippers |
 | xqueleꜫah, reꜫalixic (038, tresillo on the image; re-pinned) | they-stole; its-being-borne(?) | stole (house xquelecah); to bear (?) (the nation) (mt xkeleq'aj, req'alixik; the eq'al of 037 reꜫalem) | — |
+| leabal (039) | its-generations(?) | the line of generations (?) (mt leab'al; le + -abal) | — |
+| Chocohib (039) | Chocohib | the Chocohib (plural of Chocoh; mt Chokojib') | the Elect, Grands-Élus |
+| alanel (039) | bearers(?) | the bearers (?) (mt alanel; al + -an + -el, the root of Alom; Brasseur's 'commandaient' in the note only) | commanders |
+| v chuch ꜩih, v cahau ꜩih (039) | its-mother word, its-father word | the mothers of the word and the fathers of the word | — |
+| the Nihaibab and Ahau Quiche genealogy names (039) | names kept as written (Coacul, Coacutac, Coahau, Vucub Ah, Vinac Bam …) | Cochahuh, Cotzibaha, Beleheb Q'ih, Batza, Quema, Caq'lacan, Cocozom, Comahcun, Vucub Ah, Cocamel, Coyabacoh, Vinac Bam; K'oacul, K'oacutac, K'oahau (published K', the hand's vowel); Don Christoual, Don Pedro de Robles (mt by the letters, K'oakul, K'oakutak, K'oajaw as published; Beleheb Q'ih 'Nine Sun' and Vucub Ah 'Seven Cane' glossed once in the notes; Brasseur's etymologies in the notes only) | translating, Qo- forms |
+| Caxtilan vinac (039; 038 Castillan) | Castilian people | the Castilian people (mt Kaxtilan winaq) | Spaniards in `i` |
+| Santa Cruz (039) | Santa Cruz | Santa Cruz (Spanish kept; the K'iche' town, Brasseur's note) | Holy Cross in `i` |
 
 ## Notes (`n`)
 

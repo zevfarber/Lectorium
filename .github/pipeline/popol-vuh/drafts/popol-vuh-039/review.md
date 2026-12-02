@@ -76,3 +76,47 @@ Pass 1: 1 major / 10 minor / 6 style, in 17 changes made with 17 replacements.
 ### House renderings (on the drafter's candidate rows)
 - The genealogy names row: `l` keeps the names as written (Vucub Ah, Vinac Bam; change 12, 13); `i` as proposed.
 - The other candidate rows (leabal, Chocohib, alanel, v chuch ꜩih / v cahau ꜩih, Caxtilan vinac, Santa Cruz) stand.
+
+## Pass 2
+
+### What I read
+- conventions.md (house renderings, toggle, Glossary); packet.md as re-pinned (the semicolon after `v cab curi` in ¶42), establish-log.md, drafter-notes.md, pass 1 above, groups.py, units_src.py (and its diff against units_src.pre2.py, the re-pin edit to U47), units.json, gloss.json, novel-forms.json; 038's review.md (pass 2); popol-vuh-glossary.json; the published 033–038 where a unit names them (the Co- names in `l` / `i`, the Q'alel, Chocoh, Lolmet, Hacauitz titles, 038's notes on corrections from the image).
+- Brasseur OCR lines 36090–36150 (¶41–¶42 and his French), for the U47 note's attribution.
+- I opened and recalled no modern translation.
+
+### Re-pin sync (U47)
+- U47 `l`, `i` and `n` now follow the semicolon after v cab curi (the pass 1 recommendation, applied with the re-pin): Nihaib's Nim Chocoh the second, the Ahau Quiche's the third, the Cavec one (038 U51) first and unnamed. Checked against the notes that point to U47: U23 ("the subject of U44–U47"), U42 ("comes again in U47"), U43 ("chi oxib cut in U47") and U44 (the three in the order Cavec, Nihaib, Ahau) all agree; ABOUT makes no claim about the order. Brasseur's different reading ('un deuxième Grand-Élu d'Ahau … (faisant, avec celui de Cavek), le troisième') is attributed correctly.
+
+### Checks run
+- make_units.py: `OK: 49 units, 42 paragraphs, 427 words, longest 27 (U47); paragraph starts at U1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 47`. Before this pass: units_src.pre3.py.
+- **All 49 units re-read** for labels, l word by word, l↔i (senses and (?)), couplets, house renderings, names in `l` (as written, as 034's Coacutec / Coahau) and `i` (K'oacul, K'oacutac, K'oahau; new Co- names plain C, pass 1 ruling 1).
+- **gloss heads = units' mt (by script):** every one of the 24 novel entries' head equals the mt of every occurrence; every `__broaden__` new reading's head is among the mt of its form. No novel key is already in the glossary; the 24 keys are exactly novel-forms.json.
+- **`__broaden__` against popol-vuh-glossary.json (by script):** all 11 are the old entry whole + " · " + one new reading.
+- **Known forms in a new sense:** every known form's glossary entry read against its use in the units (cute, rech, vi, ha, ca, le, cah, chic, vac, taz, cut, elenac, rahaual, chinamital, chique, tac, mi, ah 'cane' in Vucub Ah, cuch, chuch / cahau in v chuch ꜩih, vach, cumal, rumal, xuꜩinic, camha, lolmet, chocoh, yacolatam …). None lacks a broadening beyond the 11 given (see P2-R2).
+
+### Changes (unit/key · field · severity · what · done)
+Units
+1. **U47 · n · style.** The note said "the stop was missing from the first pinned text and is added from the image; LOG", pipeline wording and a capitalised LOG. Now "(the established text was corrected from the image in this firing, as 038's reꜫalixic)", the form of 037–038's published notes.
+2. **U12 · l · style.** `i` marks the reading of chuꜭhax chic "as he is called in turn (?)", `l` had "again" unmarked. Now "it-is-said again(?)".
+
+Gloss
+3. **`__broaden__` chi · minor.** The new reading was labelled "(unclear)", but the units give it plainly (U43 note "chi here sums up", `i` "so"); and "left out of the word gloss" against the house phrase. Now "chi — so, in sum; … left unrendered in the word gloss".
+4. **`__broaden__` ꜭoheic · minor.** The new reading carried (?) on 'standing', which the units do not mark (U46: the (?) is on nim 'great'; the note gives 'their place, their standing' plainly); "being taken as rank" was unclear. Now "k'oje'ik — standing, place; being, of a person's rank (…)". Old part unchanged (verified).
+
+Pass 2: units 0 major / 0 minor / 2 style; gloss 0 major / 2 minor / 0 style.
+
+### Findings refused (with the reason)
+- **P2-R1. U21 `l` "Its-mother Camha" against 035 U64 "His-mother Camha".** No change: v- is 'its' in this part's `l` throughout (pass 1 change 11), and the title is a fixed name; `i` is the house Vchuch Camha in both.
+- **P2-R2. No broadening for yacolatam (alone, as a great-house title), camha (in Ahau Ꜫalel Camha), lolmet (in Lolmet Ahau).** Same sense (a title kept, not explained); the existing entries say so and name parts of the titles as examples, not as the only uses.
+- **P2-R3. U16 `l` "behind" unmarked while `i` has "after (?)".** No change: `l` gives the literal relational noun, which is certain; the doubt is on the English sense, and the gloss (chirih broadening) marks it so.
+- **P2-R4. U47 "the first, not named here, is the Nim Chocoh Cavec".** Stands as an inference from U44's three and 038 U51; the note says the text does not name it.
+- **P2-R5. gloss xchticar does not explain the ch.** No change: the entry says the ch is written above the line and gives the other reading; nothing more is known.
+
+### House rendering rows (final, for conventions.md)
+| leabal (039) | its-generations(?) | the line of generations (?) (mt leab'al; le + -abal) | — |
+| Chocohib (039) | Chocohib | the Chocohib (plural of Chocoh; mt Chokojib') | the Elect, Grands-Élus |
+| alanel (039) | bearers(?) | the bearers (?) (mt alanel; al + -an + -el, the root of Alom; Brasseur's 'commandaient' in the note only) | commanders |
+| v chuch ꜩih, v cahau ꜩih (039) | its-mother word, its-father word | the mothers of the word and the fathers of the word | — |
+| the Nihaibab and Ahau Quiche genealogy names (039) | names kept as written (Coacul, Coacutac, Coahau, Vucub Ah, Vinac Bam …) | Cochahuh, Cotzibaha, Beleheb Q'ih, Batza, Quema, Caq'lacan, Cocozom, Comahcun, Vucub Ah, Cocamel, Coyabacoh, Vinac Bam; K'oacul, K'oacutac, K'oahau (published K', the hand's vowel); Don Christoual, Don Pedro de Robles (mt by the letters, K'oakul, K'oakutak, K'oajaw as published; Beleheb Q'ih 'Nine Sun' and Vucub Ah 'Seven Cane' glossed once in the notes; Brasseur's etymologies in the notes only) | translating, Qo- forms |
+| Caxtilan vinac (039; 038 Castillan) | Castilian people | the Castilian people (mt Kaxtilan winaq) | Spaniards in `i` |
+| Santa Cruz (039) | Santa Cruz | Santa Cruz (Spanish kept; the K'iche' town, Brasseur's note) | Holy Cross in `i` |

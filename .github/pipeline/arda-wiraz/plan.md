@@ -12,7 +12,7 @@
 | arda-wiraz-006 | Chapters 7–10 · Stars, moon, sun and the highest heaven | pp. 24–30 | published |
 | arda-wiraz-007 | Chapters 11–12 · Before Ohrmazd; the blessed souls | pp. 30–35 | published |
 | arda-wiraz-008 | Chapters 13–14 · Good wives, priests, warriors, farmers, craftsmen | pp. 35–39 | published |
-| arda-wiraz-009 | Chapters 15–16 · The blessed; the river of tears |  | todo |
+| arda-wiraz-009 | Chapters 15–16 · Shepherds, householders, peacemakers; the river of tears | pp. 39–44 | established |
 | arda-wiraz-010 | Chapter 17 · The wicked soul at the bridge |  | todo |
 | arda-wiraz-011 | Chapters 18–21 · Hell |  | todo |
 | arda-wiraz-012 | Chapters 22–27 · Hell |  | todo |

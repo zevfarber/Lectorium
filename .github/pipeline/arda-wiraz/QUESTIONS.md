@@ -73,3 +73,9 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - §14.8 ZHBAʾn-krt after Haug's zahabâân-karḍ, against the settled ZHBAyn/zlyn: the scan is not sharp enough to tell -ʾn from -yn.
 - Written after Haug's print against the settled spellings: lʾn'-wltyn (§14.9, no final ô), OLEšʾn' (§14.11, valmanshânŏ); zamīg dmyk (§13.5, §14.12, damîk) and zmyk (§14.15, zamîk); šōy written šwd by analogy with bōy bwd.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-02 · establishing chapters 15–16
+- §15.21 Haug prints "yasharûbân,-i" (a comma before the -i): kept in the established text; the drafter should read it as ahlawān ī.
+- §16.2 "Jînâk-I", "rûḍ-I-i": the I is the figure 1 (ēk-ē), as the -1 of AYŠ-1 elsewhere; kept as printed.
+- §16.10 "kcm": a broken italic e; established as kem (kem kard "did less").
+- Decided meanwhile: as above; nothing waits.

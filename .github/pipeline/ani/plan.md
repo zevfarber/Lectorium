@@ -49,7 +49,7 @@
 | ani-084-081a-080 | Spells 84, 81A and 80 | Budge pp. 178–184 | published |
 | ani-175 | Spell 175 | Budge pp. 184–188 | published |
 | ani-042-a | Spell 42 | Budge pp. 213–215 | published |
-| ani-155-156-029b-166 | Spells 155, 156, 29B and 166 | Budge pp. 225–229 | todo |
+| ani-155-156-029b-166 | Spells 155, 156, 29B and 166 | Budge pp. 225–229 | established |
 | ani-151-a | Spell 151 — the funeral chamber, first half | Budge pp. 229–232 | todo |
 | ani-151-b | Spell 151, second half, with Spell 6 | Budge pp. 233–236 | todo |
 | ani-110 | Spell 110 — the Field of Offerings | Budge pp. 236–238 | todo |

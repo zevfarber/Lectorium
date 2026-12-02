@@ -1,0 +1,65 @@
+name: Publish site
+
+# The site without its recordings (2026-12-02). GitHub Pages allows a site of 1 GB; with the clips
+# (3.5 GB) the old "deploy the whole branch" publication had begun to time out. The reader takes
+# every clip from the audio service (Cloudflare storage; .github/cloudflare/audio-worker.js), so the
+# site publishes everything on main EXCEPT audio/**/*.mp3. The clips stay in the repository.
+#
+# Runs on every push, after the workflows whose commits carry [skip ci] (their timings and progress
+# files would otherwise wait for the next push), and hourly as a safety net.
+# One publication at a time; while one runs, only the newest waiting one is kept.
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Build audio", "Update in-progress list"]
+    types: [completed]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main without the clips
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/audio/**/*.mp3
+
+      - name: Check what will be published
+        run: |
+          test -f index.html && test -f reader.html && test -f stories.json
+          n=$(find audio -name '*.mp3' | wc -l)
+          echo "clips in the checkout: $n (must be 0)"
+          test "$n" -eq 0
+          du -sm --exclude=.git --exclude=.github . | tail -1
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

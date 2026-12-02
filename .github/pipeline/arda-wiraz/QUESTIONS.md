@@ -50,3 +50,16 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - rasîḍôm is read rasīdom and written lsytwm, with no final stroke, because the ô belongs to the ending -om.
 - Spellings from the system, not checked letter by letter on n125–n131: hwytwk-ds, pʾdk, stl, mhmʾnyh, hwmʾnʾk, hw-ptʾhšʾyyh, cʾhlwm, glwtmʾn, hwlšyt, kpwt, wzlg, ʾp.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-02 · readings left open in chapters 11–12
+- §11.12 zak-nîz-i: read ān-iz (ZKc) "that too"; it may be ZK followed by a separate group. Haug's footnote 12,1–2 gives variants (the Sanskrit has nimnasthāne).
+- Haug's brackets for words Dastur Hoshangji supplied ([gûft] §11.5, [nadûk] §11.16) are shown only in l and i; t and w carry the words unbracketed. [gûft] has no Pahlavi in the type, so its w group gwpt stands for no printed word. Decided meanwhile: left so; the note says the word is supplied.
+- brāzišag / brāzišagtom (blʾcšk): "radiant" or "adorned" (?).
+- abzār-brēhēnīd "fashioned by power" (?) and the sense of §12.12, including dar written dl (?).
+- rān-wardēn (lʾn'-wltyn') "leggings" (?).
+- §12.9 ka-m frāz mad ham: misplaced, or ham for hēnd as Haug suggests (?).
+- rōšnīg (lwšnyk, §12.3, 12.16, 12.18): an adjective used as a noun, or rōšnīh written with -k? All three places want a noun.
+- New word-signs identified from Haug's Roman and the sense, not confirmed letter by letter: LALA ul, YCBEN- kām-, SGYTWN- raw-.
+- Capital ǰ: J̌āmāsp (J + combining caron) fails the build's transcription alphabet and lowercases to a decomposed ǰ that would not match glossary keys. Decided meanwhile: the name is written Jāmāsp, key jāmāsp; conventions.md says so. A later fix could teach the build and reader a capital J̌.
+- Spellings from the system, not checked letter by letter on n131–n136: kdy-wštʾsp, yʾmʾsp, ʾystwʾstl, gywmlt, plšwštl, pyšwpʾdʾn, ʾmšwspnd, bwlcyt, bwlnd, lʾtʾn, cʾšt, ʾstwbʾn', ʾsymyn-pysyt, ʾpzʾl-blyhynyt, bʾlʾy, lwbšn, lʾst-gwbšnʾn, wyhyh, pylwcklyh.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

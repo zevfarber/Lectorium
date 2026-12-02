@@ -26,7 +26,7 @@ Sentence numbers are Haug's, cited §chapter.sentence. Later editions number dif
 
 ## `t` — the words as read
 MacKenzie's transcription: vowels a ā e ē i ī o ō u ū; consonants b č d f g γ h ǰ k l m n p r s š t w x y z ž.
-Capitals for sentence starts and names only. Punctuation is ours, guided by Haug's. Attached pronouns and the
+Capitals for sentence starts and names only. A name beginning with ǰ is capitalised as plain J (Jāmāsp): there is no single capital J̌, and the reader's glossary key is then jāmāsp (decided meanwhile 2026-12-02). Punctuation is ours, guided by Haug's. Attached pronouns and the
 indefinite -ē are joined with a hyphen (u-š, u-šān, kū-mān, čiyōn-išān, kas-ē, ēk-ē); so are compounds Haug
 hyphenates that are one notion (wad-baxt, ǰud-kēš, Ērān-šahr). The linking ī is its own word. Numbers written
 as figures in the manuscript are read out (sēsad, haft).
@@ -99,6 +99,8 @@ The usual transliteration, one group per word of `t`:
   | zyash | ZYš | ī-š | | afam | APm | u-m |
   | arîk | LHYK (?) | dūr | | lôît | LOYT | nēst |
   | latamman | LTME | ēdar | | rabâ | LBA | wuzurg |
+  | lâlâ | LALA | ul | | yezbemûn- | YCBEN- | kāmistan, kām- |
+  | sâtûn- | SGYTWN- | raftan, raw- | | | | |
 
   A verb's word-sign takes Persian endings in small letters: -t / -st past (YHWWNt būd, YTYBWNst nišast),
   -d 3 pl. (YMRRWNd gōwēnd), -yt 3 sg. and 2 pl. (OZLWNyt šawēd), -m 1 sg., -ym 1 pl., -ʾt (YKOYMWNʾt ēstād).
@@ -127,7 +129,7 @@ Two layers as everywhere. Verb-final order kept in `l`; attached pronouns shown 
 rāy, kū, -īh, -išn, -īhā, -tar. Notes point out word-signs a reader of Hebrew or Aramaic will recognise,
 once each across the work (already done: ŠM, PWN, MYA, ZHBA, TWRA, KLYTA, BBA, ANŠWTA, MNDOM, MRYA, AYŠ, ŠDYA,
 GBRA, MNW, NPŠE, LKWM, ŠPYL, LGLE, YDE, AL, L; chapter 2: AHTE, AH, OBYDWN-, YNSBWN-, YWM, YDBHWN-, LOYŠE,
-HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-; chapter 3: HZYTWN-, LAWHL, LK, GDE, LBME, OHDWN-; chapter 4: LYLYA, SGDE, TME, LHYK; chapters 5–6: YHWWN-, YBLWN-, AYT, LOYT, MN, YMRRWN-, KLYTWN-; chapters 7–10: HNHTWN-, YTYBWN-, LA, YKOYMWN-, LBA, KBD, YATWN-).
+HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-; chapter 3: HZYTWN-, LAWHL, LK, GDE, LBME, OHDWN-; chapter 4: LYLYA, SGDE, TME, LHYK; chapters 5–6: YHWWN-, YBLWN-, AYT, LOYT, MN, YMRRWN-, KLYTWN-; chapters 7–10: HNHTWN-, YTYBWN-, LA, YKOYMWN-, LBA, KBD, YATWN-; chapters 11–12: LALA, YCBEN-, SGYTWN-).
 
 House renderings: ahlaw "righteous"; druwand "wicked"; Gannāg Mēnōg "the Foul Spirit" (`i`: "the Evil
 Spirit"); gizistag "accursed"; dēn "religion"; yazdān "the gods"; mēnōg "spirit, spirit world"; dušox "hell";

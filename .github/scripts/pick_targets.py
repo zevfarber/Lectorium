@@ -268,6 +268,18 @@ def main():
         pre = dispatch.split(":", 1)[1].strip()
         ids.extend(x for x in missing_audio() if x.startswith(pre))
         print("dispatch %r: %d story/ies" % (dispatch, len(ids)))
+    elif dispatch.lower().startswith("all:"):
+        # "all:<prefix>" (2026-12-02): every story of one work that already has audio, e.g.
+        # "all:slovo-part" after a change to that language's voice text. The build re-makes only
+        # the clips whose recorded text differs, so an unchanged story costs nothing.
+        _DISPATCH_OK.update(PINNED_AUTO)
+        pre = dispatch.split(":", 1)[1].strip()
+        for f in sorted(os.listdir(".")):
+            if pre and f.startswith(pre) and f.endswith(".json") and "/" not in f:
+                sid = story_id(f)
+                if sid and os.path.exists(os.path.join("audio", sid, "texts.json")):
+                    ids.append(sid)
+        print("dispatch %r: %d story/ies" % (dispatch, len(ids)))
     elif dispatch.lower() == "wordclips":
         ids.extend(word_clips_missing())
     elif dispatch.lower() == "missing":

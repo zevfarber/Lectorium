@@ -2786,3 +2786,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 6): P1033L03 صدرة→صدره; P1033L09 ونحرة→ونحره; P1034L18 معارة→مغارة; P1035L06 علاء لدين→علاء الدين; P1036L02 غبر→غير; P1036L03 الخجر→الحجر.
 - Kept as printed with a note: P1033L15–16 فقامت الاربعة وجوه … الى السماء (perhaps a slip for فقلبت, as two lines later; read 'the four faces stood up to the sky'); P1033L03 راكبين read as dual; P1033L19 اقفر read as verb aqfara; P1034L08 الخيل يا اربابها (accusative of the call to horse); P1034L11 تقصد pointed taqṣidu (2ms) with plural وراءكم; P1034L12 النخال read nukhāl 'bran' (uncommon form); P1035L01 واصحوا read aṣḥaw 'they woke', doubling the following فلما اصبحوا; P1035L17 the subject of جعل … وخلع taken as the caliph; P1035L21 واعملوا (Form IV for Form I); ذوالكراع pointed Dhū al-Kurāʿ (vocalisation ours).
 - Nothing waits on the owner.
+
+## Night 271 (P1036L06–P1037L09, published 2026-12-02, unattended)
+- Library label: `Night 271 · Ḥātim al-Ṭāʾī ends / Maʿn ibn Zāʾida begins`; title حِكَايَةُ مَعْنِ بْنِ زَائِدَةَ / titleEn "Maʿn ibn Zāʾida" (the new tale's, as Night 270 did). The heading P1037L05 is its own `h` unit, falling inside Shahrazād's sentence (…ومن حكايات الكرام ايضا | ما يروى عن معن…).
+- Emended (emend.json, 2): P1036L11 الفويل→العويل; P1037L02 يا علي→يا عدي (the son is عديّ at P1036L20).
+- Kept as printed with a note: P1036L08 الصراع (ṣirāʿ, 'struggling'; perhaps a slip for الصراخ, used at P1036L11 — owner may wish to rule it a misprint); P1036L17 فلو لم تحصلوها ونحروها (2nd-person jussive then 3rd-person perfect, read as printed); P1036L19 رؤا (raʾaw); P1036L12 يهزؤ; P1036L14 جاؤه; P1037L01 اتا ني (split atānī); P1036L16 حاتم read Ḥātima without tanwīn (no alif printed).
+- The existing glossary key أَتَا reads "the print's slip for أنا" (from an earlier night); a homograph sense "he came" was appended for اتا ني. Not changed otherwise.
+- Nothing waits on the owner.

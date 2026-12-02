@@ -689,6 +689,7 @@
   @media (prefers-reduced-motion:reduce) { .wdW { transition:none; } }
   .pvEnd, .pvEar { font-family: system-ui, sans-serif; font-size:.92rem; line-height:1.5; border:1px solid var(--border); border-radius:6px; padding:14px 16px; margin:22px 0; max-width:40em; }
   .pvEar { margin-top:0; color: var(--muted); }
+  .pvEnd .pvMsg { margin-top:8px; min-height:1.2em; }
   .pvEnd .pvBtn { margin-top:12px; font:inherit; font-weight:600; padding:9px 16px; min-height:44px; border-radius:4px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
   .audioBadge { display:inline-block; font-family: system-ui, sans-serif; font-size:.6rem; font-weight:600; color: var(--muted); border:1px solid var(--border); border-radius:999px; padding:1px 7px; vertical-align: middle; }
   .draftBadge { display: inline-block; font-family: system-ui, 'Noto Sans', sans-serif; font-size: .6rem; font-weight: 600;
@@ -6441,11 +6442,29 @@ const previewOn = (function(){ try {
   if (/[?&]preview=0\b/.test(location.search)) sessionStorage.removeItem('lectPreview');
   return sessionStorage.getItem('lectPreview') === '1'; } catch(e) { return false; } })();
 let OFFER = null;   // {story id: 'ok' | 'ear' | 'soon'} from the listening sweep (branch listen-results)
-const offerReady = previewOn
-  ? fetch('https://raw.githubusercontent.com/zevfarber/Lectorium/listen-results/offer.json', { cache: 'no-cache' })
-      .then(r => r.ok ? r.json() : null).then(d => { OFFER = (d && d.texts) || null; }).catch(() => {})
-  : Promise.resolve();
-function offerOf(id){ return previewOn && OFFER ? (OFFER[id] || 'soon') : 'ok'; }
+/* Code levels (2026-12-02). The service says what a code is: beta (invited testers: everything, as before),
+   free (openings, plus one whole work chosen once), scholar (everything in one language), paid (everything).
+   A visitor with no code exists only in preview for now. Preview keeps its own code for the tab, so the
+   whole path — sign up, get a code, choose a text — can be tried without touching a saved invite code. */
+function codeStore(){ return previewOn ? sessionStorage : localStorage; }
+function codeInfo(){ try { return JSON.parse(codeStore().getItem(previewOn ? 'pvInfo' : 'inviteInfo') || 'null') || null; } catch(e) { return null; } }
+function setCodeInfo(d){ try { codeStore().setItem(previewOn ? 'pvInfo' : 'inviteInfo', JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null })); } catch(e) {} }
+function tierNow(){ if (!inviteCode()) return previewOn ? 'none' : 'beta'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
+function gated(){ return tierNow() !== 'beta'; }
+function openingOnly(m){
+  const t = tierNow(), i = codeInfo() || {};
+  if (t === 'none') return true;
+  if (t === 'free') return !i.scope || workKeyOf(m) !== i.scope;
+  if (t === 'scholar') return (m.language || '') !== i.scope;
+  return false;
+}
+let offerP = null;
+function offerReady(){
+  if (!offerP) offerP = fetch('https://raw.githubusercontent.com/zevfarber/Lectorium/listen-results/offer.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : null).then(d => { OFFER = (d && d.texts) || null; }).catch(() => {});
+  return offerP;
+}
+function offerOf(id){ return gated() && OFFER ? (OFFER[id] || 'soon') : 'ok'; }
 function previewGoPlans(){ openWelcome(); setTimeout(() => { const el = $('hmPlans'); if (el) el.scrollIntoView({ block: 'start' }); }, 60); }
 function previewForthcoming(m){
   stopSpeech();
@@ -6454,8 +6473,16 @@ function previewForthcoming(m){
   if ($('stLang')) { $('stLang').textContent = [m.language, m.workEn || m.work].filter(Boolean).join(' \u00b7 '); $('stLang').style.display = ''; }
   $('text').innerHTML = '<div class="pvEnd"><b>Forthcoming.</b> This text is in the library and its reading is still being checked. It opens as soon as the check is done.</div>';
 }
+async function previewChoose(m, btn, msg){
+  btn.disabled = true; msg.textContent = 'Saving…';
+  try {
+    const d = await svcPost('/choose', { code: inviteCode(), work: workKeyOf(m), label: m.workEn || m.work || m.titleEn || m.title || '' });
+    setCodeInfo({ tier: 'free', scope: d.scope, scopeLabel: d.scopeLabel });
+    const i = MANIFEST.findIndex(x => x.id === m.id); if (i >= 0) loadEntryByIndex(i);
+  } catch(e) { msg.textContent = 'Could not save your choice. Please try again in a moment.'; btn.disabled = false; }
+}
 function previewDecorate(){
-  if (!previewOn || !story) return;
+  if (!gated() || !story) return;
   const box = $('text');
   if (offerOf(story.id) === 'ear') {
     const n = document.createElement('div'); n.className = 'pvEar';
@@ -6465,14 +6492,26 @@ function previewDecorate(){
   }
   if (story._full) {
     const e = document.createElement('div'); e.className = 'pvEnd';
-    e.innerHTML = '<b>This is the opening.</b> You have read ' + story.sentences.length + ' of ' + story._full +
-      ' passages of ' + escapeHtml(story.titleEn || story.title || 'this text') + '. Sign up free to read one whole text of your choice, or subscribe to read them all.' +
-      '<div><button type="button" class="pvBtn">See the ways to read</button></div>';
-    e.querySelector('.pvBtn').onclick = previewGoPlans;
+    const t = tierNow(), info = codeInfo() || {}, m = MANIFEST.find(x => x.id === story.id) || story;
+    const work = m.workEn || m.work || m.titleEn || m.title || 'this text';
+    const head = '<b>This is the opening.</b> You have read ' + story.sentences.length + ' of ' + story._full +
+      ' passages of ' + escapeHtml(story.titleEn || story.title || 'this text') + '. ';
+    if (t === 'free' && !info.scope) {
+      e.innerHTML = head + 'Your sign-up includes one whole text. Do you want it to be ' + escapeHtml(work) + '? Your choice is final.' +
+        '<div><button type="button" class="pvBtn">Make ' + escapeHtml(work) + ' my text</button></div><div class="pvMsg" aria-live="polite"></div>';
+      const b = e.querySelector('.pvBtn'), msg = e.querySelector('.pvMsg');
+      b.onclick = () => { if (b.dataset.sure) previewChoose(m, b, msg); else { b.dataset.sure = '1'; b.textContent = 'Yes, choose ' + work; msg.textContent = 'Tap again to confirm.'; } };
+    } else {
+      const mine = t === 'free' ? 'Your whole text is ' + escapeHtml(info.scopeLabel || 'already chosen') + '. Subscribe to read them all.'
+        : t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(info.scope || 'your language') + '. Subscribe to read the others.'
+        : 'Sign up free to read one whole text of your choice, or subscribe to read them all.';
+      e.innerHTML = head + mine + '<div><button type="button" class="pvBtn">See the ways to read</button></div>';
+      e.querySelector('.pvBtn').onclick = previewGoPlans;
+    }
     box.appendChild(e);
   }
 }
-function inviteCode(){ if (previewOn) return ''; try { return localStorage.getItem('inviteCode') || ''; } catch(e){ return ''; } }
+function inviteCode(){ try { return (previewOn ? sessionStorage.getItem('pvCode') : localStorage.getItem('inviteCode')) || ''; } catch(e){ return ''; } }
 function svcPost(path, body, keepalive){
   return fetch(SERVICE_URL + path, { method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify(body), keepalive: !!keepalive })
@@ -6485,8 +6524,9 @@ async function saveCode(raw, msgEl){
   try {
     const d = await svcPost('/code', { code: c });
     if (!d.ok) { if (msgEl) msgEl.textContent = 'That code is not recognised. Please check the invitation.'; return false; }
-    try { localStorage.setItem('inviteCode', c); } catch(e) {}
-    if (msgEl) msgEl.textContent = 'Welcome' + (d.name ? ', ' + d.name : '') + '. The tutor is on.';
+    try { codeStore().setItem(previewOn ? 'pvCode' : 'inviteCode', c); } catch(e) {}
+    setCodeInfo(d);
+    if (msgEl) msgEl.textContent = 'Welcome' + (d.name ? ', ' + d.name : '') + (d.tier === 'free' ? '. Your code is saved.' : '. The tutor is on.');
     unlockLibrary();
     updateSpendInfo();
     return true;
@@ -6545,12 +6585,29 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
       const msg = $(msgId), body = build(msg); if (!body) return;
       if ($(hpId).value) { msg.textContent = done; return; }
       $(btnId).disabled = true; msg.textContent = 'Sending…';
-      try { await svcPost('/report', { code: inviteCode(), kind: 'feedback', story: story, body: body });
+      try { await svcPost('/report', { code: inviteCode(), kind: story === 'home:scholar' ? 'scholar' : 'signup', story: story, body: body });
             msg.textContent = done; $(formId).querySelectorAll('input, textarea').forEach(el => { el.value = ''; }); }
       catch(e) { msg.textContent = 'Could not send. Please try again in a moment.'; }
       $(btnId).disabled = false;
     });
   }
+  /* In preview the sign-up is the real one: the service issues a free code, shown once and kept for the tab.
+     For the public it is still the waiting list (below) until the free tier opens. */
+  if (previewOn) $('suForm').addEventListener('submit', async ev => {
+    ev.preventDefault(); ev.stopImmediatePropagation();
+    const msg = $('suMsg'), email = clean($('suEmail').value);
+    if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return; }
+    if ($('suHp').value) { msg.textContent = 'Thank you.'; return; }
+    $('suSend').disabled = true; msg.textContent = 'Sending…';
+    try {
+      const d = await svcPost('/signup', { email: email, want: clean($('suText').value) });
+      try { sessionStorage.setItem('pvCode', d.code); } catch(e) {}
+      setCodeInfo(d);
+      msg.innerHTML = 'You are in. Your code is <b>' + escapeHtml(d.code) + '</b>. Keep it: it opens Lectorium on any device. ' +
+        (d.scopeLabel ? 'Your whole text is ' + escapeHtml(d.scopeLabel) + '.' : 'Open the library, find the text you want, and choose it at the end of its opening.');
+    } catch(e) { msg.textContent = e.message || 'Could not send. Please try again in a moment.'; }
+    $('suSend').disabled = false;
+  }, true);
   wire('suForm', 'suSend', 'suMsg', 'suHp', 'home:signup', msg => {
     const email = clean($('suEmail').value), text = clean($('suText').value);
     if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return null; }
@@ -6582,6 +6639,7 @@ if (SERVICE_URL) {
   $('codeSave2').onclick = () => saveCode($('codeIn2').value, $('spendInfo'));
 }
 if (SERVICE_URL && !inviteCode() && !previewOn) { document.body.classList.add('locked'); openWelcome(); }
+if (SERVICE_URL && inviteCode()) svcPost('/code', { code: inviteCode() }).then(d => { if (d && d.ok) setCodeInfo(d); }).catch(() => {});
 else { try { if (!localStorage.getItem('welcomed')) setTimeout(openWelcome, 400); } catch(e) {} }
 /* reading counts: per invite code, which text and how far — sent when leaving a text */
 let visitFurthest = -1;
@@ -7070,7 +7128,7 @@ function openParallel(par){
 async function loadEntryByIndex(i){
   const m = MANIFEST[i];
   if (!m) return;
-  if (previewOn) { await offerReady; if (offerOf(m.id) === 'soon') { previewForthcoming(m); return; } }
+  if (gated()) { await offerReady(); if (offerOf(m.id) === 'soon') { previewForthcoming(m); return; } }
   let s = STORIES.find(x => x.id === m.id);
   if (!s) {
     if (m.story) { s = m.story; STORIES.push(s); }   // ad-hoc (file-loaded) entry carries its object
@@ -7092,7 +7150,7 @@ async function loadEntryByIndex(i){
   await ensureGlossary(s);
   await loadOwnerInserts(s);
   await probeAudio(s);
-  if (previewOn && s.sentences.length > PREVIEW_N) s = Object.assign({}, s, { sentences: s.sentences.slice(0, PREVIEW_N), _full: s.sentences.length });
+  if (gated() && openingOnly(m) && s.sentences.length > PREVIEW_N) s = Object.assign({}, s, { sentences: s.sentences.slice(0, PREVIEW_N), _full: s.sentences.length });
   loadStory(s);
 }
 
@@ -7296,8 +7354,8 @@ function loadStory(s){
       try { last = localStorage.getItem('story'); } catch(e) {}
       let idx = MANIFEST.findIndex(x => x.id === last);
       if (idx < 0) idx = 0;
-      if (MANIFEST.length && previewOn) {
-        offerReady.then(() => {
+      if (MANIFEST.length && gated()) {
+        offerReady().then(() => {
           if (last == null || offerOf(MANIFEST[idx].id) === 'soon') { let j = MANIFEST.findIndex(x => x.id === 'odyssey-001' && offerOf(x.id) !== 'soon'); if (j < 0) j = MANIFEST.findIndex(x => offerOf(x.id) !== 'soon'); if (j >= 0) idx = j; }
           fillLibrary(idx); loadEntryByIndex(idx);
         });

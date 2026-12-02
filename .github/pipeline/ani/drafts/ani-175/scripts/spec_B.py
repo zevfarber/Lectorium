@@ -7,7 +7,7 @@ NP = ('n', 'en', 'p:n', 'n:0')                                   # the prepositi
 NEG = ('n', 'en', 'p:n c:n', 'n:0-1')                             # D35 N35, the negative
 R = ('r', 'er', 'p:r', 'r:0')
 IW = ('iw', 'iu', 'p:i p:w', 'iw:0-1')                            # M17 G43
-IWF = ('iw·f', 'iuf', 'p:i p:w s:·f', 'iw:0-1 ·f:2')              # M17 G43 I9
+IWF = ('iw·f', 'iuef', 'p:i p:w s:·f', 'iw:0-1 ·f:2')              # M17 G43 I9
 GRT = ('grt', 'geret', 'p:g p:r p:t', 'gr:0-2')                   # W11 D21 X1
 INK = ('ink', 'inek', 'p:in p:k d', 'ink:0-2')                    # W24 V31 A1
 IRNI = ('ir·n·i', 'ireni', 'p:ir p:n s:·i', 'ir:0 sḏm·n·f:1 ·i:2')  # D4 N35 A1
@@ -34,8 +34,8 @@ AHAW = ('ꜥḥꜥw', 'ahau', 'p:ꜥḥꜥ c:ꜥ d d', 'ꜥḥꜥw:0-3')        
 
 HINTS = {
  'išst': "what? (interrogative pronoun; išst pw 'what is it?'; written i-šs-s-t with the man with hand to mouth as classifier; Budge: àśset, 'what')",
- 'iw-nsrt': "Iu-neseret, 'the Island of Flame', a place of fire in the world below where a throne of the gods stands (place name; iw 'island' + nsrt 'flame'; written with the island sign, the flames over braziers and the town sign; Budge: Àat-nesert, with a query)",
- 'ḥwḥw': "the flood, the endless waters (?) (noun; written ḥ-w-ḥ-w with the water sign; perhaps related to ḥḥ 'endlessness'; paired with Nu, the primeval water; Budge: ḥuḥu, 'the watery abyss')",
+ 'iw-nsrt': "Iu-neseret, 'the Island of Flame', a place of fire in the world below (place name; iw 'island' + nsrt 'flame'; written with the island sign, the flames over braziers and the town sign; Budge: Àat-nesert, with a query)",
+ 'ḥwḥw': "the flood, the endless waters (?) (noun; written ḥ-w-ḥ-w with the water sign; perhaps related to ḥḥ 'endlessness'; Budge: ḥuḥu, 'the watery abyss')",
  'spi': "to remain, be left over (verb); spy, the one who remains, survivor (participle; written with the threshing floor sp and s, p as complements; Budge: sep, 'fate')",
  'ktḫ': "other, another; ktḫw, others (adjective or noun; a later word, written k-t-ḫ-w with the roll; Budge: keteχu, 'other')",
  'srḫ': "serekh, the palace façade that frames the king's Horus name; the throne or palace of Horus (noun m.; written s-r-ḫ with the façade sign; Budge: serex, 'throne')",
@@ -51,6 +51,9 @@ BROADEN = {
  'wꜣḥ': "also to endure, last, remain (verb; wꜣḥ·i tp tꜣ 'may I endure upon earth')",
  'ḥḏ': "also to destroy (ḥḏ irt·n·i nbt 'destroy all that I have made')",
  'gr': "the particle grt also written g-r-y with the roll, without t",
+ 'mrwt': "also n mrwt, in order that, so that (compound conjunction before a sḏm·f)",
+ 'snnw': "also as a noun, a second, a fellow, companion (with a suffix, 'his second'; also written with t, snnwt)",
+ 'qꜣs': "also qꜣsw, bonds, fetters (noun m. plural)",
 }
 
 UNITS = [
@@ -112,7 +115,7 @@ UNITS = [
  'n': "Atum answers (inferred: the answer to Ani's question is his). The first group is the one Budge leaves unread (he prints only dots): a horned viper f (I9) joined to an upright stick with a loop at its foot, the sign wḏ (coded V25, approximate), then two strokes, taken as a classifier. As in Spells 1 and 17 it is read, doubtfully, as wḏ 'command, decree': the stick is wḏ and the viper is read f, a sound wḏ does not have; it may stand for the cobra ḏ that usually completes wḏ, or the group may be another word. It seems to bring in Atum's words, as it did before in this spell. iw·k r ḥḥ is iw with ·k (the basket) and r: 'you are for millions', iw with r and a noun, 'you are destined for'. ḥḥ is the god with arms raised (Heh, C11), with a stroke and plural strokes: 'a million', countless time. ḥḥ n ḥḥ 'millions of millions', with the genitive n. ꜥḥꜥw n ḥḥ 'a lifetime of millions' (the mast ꜥḥꜥ, U15 for ꜥ, a stroke and the sun). The dead man is promised life without end.",
  'words': [
   (189,) + WD,
-  (190, 'iw·k', 'iuk', 'p:i p:w s:·k', 'iw:0-1 ·k:2'),
+  (190, 'iw·k', 'iuek', 'p:i p:w s:·k', 'iw:0-1 ·k:2'),
   (191,) + R,
   (192,) + HH,
   (193,) + N,
@@ -145,7 +148,7 @@ UNITS = [
  ]},
 # 7  w208-w219  this earth will return into Nu
 {'l': "(iw) · earth · this · (is)-to · come · into · Nu · into · the-flood · like · its-first · state",
- 'i': "this earth shall come back into Nu, into the flood, as it was at first.",
+ 'i': "this earth shall come into Nu, into the flood, as it was at first.",
  'n': "iw tꜣ pn r iy: iw, the strip of land tꜣ (N16, approximate), pn 'this' (p and n), r and the infinitive iy 'to come' (the reed, two strokes y and the walking legs; the verb ii): 'this earth is to come'. m nw 'into Nu': Nu, the primeval water, is written as in Spell 17, three pots nw over the sky, water and the seated god. m ḥwḥw 'into the flood' is ḥ, w, ḥ, w with water as classifier; the word is otherwise unknown in the published parts and is taken as a name for the endless waters (Budge: 'the watery abyss'). mi tpy·f ꜥ 'like its first state': mi is the milk jug mi (coded W19, approximate) with the reed; tpy is the head tp with p and two strokes y, 'first', with ·f; ꜥ is the low tabbed sign U15 with a stroke, ꜥ 'state, condition'. The suffix stands inside the phrase, so 'like its first condition', the state before creation. In this speech the creator foretells that the world he made will sink back into the waters from which it rose.",
  'words': [
   (208,) + IW,
@@ -164,7 +167,7 @@ UNITS = [
 # 8  w220-w228  I am the one who remains, with Osiris
 {'l': "I · (am)-the-remaining-one · together-with · Osiris · having-made-I · my-forms · as · other · serpents",
  'i': "I am the one who remains, together with Osiris, when I have made my forms into other serpents,",
- 'n': "ink 'I' (the pot nw, the basket k and the seated man). sp is the bolt s and p, written before the threshing floor sp (O50) as complements: here taken not as sp 'time' but as spy 'the one who remains, survivor', from spi 'remain' (Budge: 'fate'); the y is not written, and the reading is doubtful. ḥnꜥ 'together with' is the wick ḥ, water n and U15 for ꜥ. ir·n·i ḫprw·i: the sḏm·n·f of iri, then ḫprw 'forms' (the scarab ḫpr with r, w, a standing mummy (coded A53, approximate), the roll and a stroke) with ·i; the sḏm·n·f here describes how the speaker remains, 'having made my forms'. m ktḫw 'as others' is the basket k, t, the placenta ḫ, w, a small ×, the roll and plural strokes: ktḫ 'other', a late word. ḥfꜣw 'serpents' is ḥ, which Budge restores (his square brackets), f, t, w and the snake with plural strokes; t stands where ꜣ is expected (Budge reads ḥeftu). Atum and Osiris alone will outlast the end, the creator in the shape of a serpent.",
+ 'n': "ink 'I' (the pot, W24, read in, the basket k and the seated man). sp is the bolt s and p, written before the threshing floor sp (O50) as complements: here taken not as sp 'time' but as spy 'the one who remains, survivor', from spi 'remain' (Budge: 'fate'); the y is not written, and the reading is doubtful. ḥnꜥ 'together with' is the wick ḥ, water n and U15 for ꜥ. ir·n·i ḫprw·i: the sḏm·n·f of iri, then ḫprw 'forms' (the scarab ḫpr with r, w, a standing mummy (coded A53, approximate), the roll and a stroke) with ·i; the sḏm·n·f here describes how the speaker remains, 'having made my forms'. m ktḫw 'as others' is the basket k, t, the placenta ḫ, w, a small ×, the roll and plural strokes: ktḫ 'other', a late word. The papyrus writes ḥftw; read ḥfꜣw 'serpents': ḥ, which Budge restores (his square brackets), f, t, w and the snake with plural strokes; t stands where ꜣ is expected (Budge reads ḥeftu). Atum and Osiris alone will outlast the end, the creator in the shape of a serpent.",
  'words': [
   (220,) + INK,
   (221, 'sp', 'sep', 'c:z c:p p:sp', 'spi:0-2'),
@@ -177,9 +180,9 @@ UNITS = [
   (228, 'ḥfꜣw', 'hefau', 'p:ḥ p:f p:t p:w d d', 'ḥfꜣw:0-5'),
  ]},
 # 9  w229-w234  whom people do not know, whom the gods do not see
-{'l': "not · know · them · people · not · see · them · the-gods",
- 'i': "which people do not know and the gods do not see.",
- 'n': "Two negated sḏm·f sentences: n (the negative arms D35 with water n) rḫ sn rmṯ, 'people do not know them'. rḫ is the mouth r, the placenta ḫ and the roll; sn is the bolt s and water n with plural strokes, here the dependent pronoun 'them', the object, which comes before the noun subject. rmṯ 'people' is r and the tethering rope ṯ (V13), the m not written, with a man, a woman (coded B1, approximate) and a stroke as classifiers of humankind. n mꜣꜣ sn nṯrw 'the gods do not see them': mꜣꜣ is the eye and the sickle; nṯrw is the flag of god three times. 'Them' are the serpent forms: the creator's last shape is hidden from people and gods alike.",
+{'l': "not · have-known · them · people · not · have-seen · them · the-gods",
+ 'i': "which people have not known and the gods have not seen.",
+ 'n': "Two sentences with n and the sḏm·f, which denies a past act: n (the negative arms D35 with water n) rḫ sn rmṯ, 'people have not known them'; with rḫ, 'have not learned' amounts to 'do not know'. rḫ is the mouth r, the placenta ḫ and the roll; sn is the bolt s and water n with plural strokes, here the dependent pronoun 'them', the object, which comes before the noun subject. rmṯ 'people' is r and the tethering rope ṯ (V13), the m not written, with a man, a woman (coded B1, approximate) and a stroke as classifiers of humankind. n mꜣꜣ sn nṯrw 'the gods have not seen them': mꜣꜣ is the eye and the sickle; nṯrw is the flag of god three times. 'Them' are the serpent forms: the creator's last shape is hidden from people and gods alike.",
  'words': [
   (229,) + NEG,
   (230, 'rḫ sn', 'rekh sen', 'p:r p:ḫ d p:z p:n d', 'rḫ:0-2 sn:3-5'),
@@ -189,7 +192,7 @@ UNITS = [
   (234,) + NTRW,
  ]},
 # 10  w235-w242  the good I have done for Osiris
-{'l': "the-good-things · have-done-I · for · Osiris · (who-is)-raised · above · the-gods · all",
+{'l': "the-good-things · (which)-have-done-I · for · Osiris · (who-is)-raised · above · the-gods · all",
  'i': "The good I have done for Osiris, who is raised above all the gods:",
  'n': "nfrw is the heart and windpipe nfr (F35) with f and r as complements, w and two strokes: 'good things, goodness'. ir·n·i here is the relative form, 'which I have done'. n wsir 'for Osiris' (the preposition n, then the eye, the throne and the seated god). The next word is t, water n, two strokes and two signs that match no standard sign: Budge's type shows an H-shaped frame with curled tops (coded with the placeholder Aa2: unidentified) against a long-necked bird with its wings raised (coded G24, approximate), then the roll. The reading rests on t and n and on Budge's teni, and is doubtful: tni 'be distinguished, raised', the stative after its noun, with r 'above'. Budge reads 'greater than all the gods'. nbw 'all' is the basket nb with plural strokes. The colon carries the sense on to what Atum has given Osiris in the next line.",
  'words': [
@@ -226,7 +229,7 @@ UNITS = [
   (253,) + HR,
   (254, 'nst·f', 'nesetef', 'l:nst c:t d s:·f', 'nst:0-2 ·f:3'),
   (255,) + IMY,
-  (256, 'iw-nsrt', 'Iu-neseret', 'l:iw l:nsrt d d', 'iw-nsrt:0-3'),
+  (256, 'iw-nsrt', 'Iu-neseret', 'l:iw l:nsr d d', 'iw-nsrt:0-3'),
  ]},
 # 13  w257-w264  I have made his seat in the bark of millions
 {'l': "(iw) · have-made-I · moreover · his-seat · of · the-bark · of · millions",
@@ -275,7 +278,7 @@ UNITS = [
 # 16  w283-w293  I have caused his ba to be held under guard in the bark
 {'l': "(iw) · have-caused-I · is-guarded · his-ba · which-is-in · the-bark · because-of · his-wish(?) · to-frighten(?) · the-god's · body",
  'i': "I have caused his ba to be held under guard in the bark, because he wished to bring fear upon the body of the god (?).",
- 'n': "Atum goes on: iw rdi·n·i 'I have caused'. sꜣ·tw is the bolt s as a complement before the pintail duck sꜣ (G39, approximate), the vulture ꜣ as complement, then t and w, and the low sign U15 with plural strokes, not explained: taken as sꜣw 'guard, keep in custody' (its w not written; Budge: 'to bind') with tw, the passive sḏm·tw·f after rdi, 'I have caused that his ba be guarded'; doubtful. bꜣ·f 'his ba' (censer, ram, stroke, ·f) is Seth's, and imy wiꜣ 'which is in the bark' tells where it is held. The end of the line is obscure (Budge prints dots after 'his will'). n mr·f is the preposition n, then the hoe mr with r, the man with hand to mouth and ·f: mri 'wish', 'because of his wish' or 'at his will'. snḏ is the folded cloth s, n, the hand d (coded D46, approximate) and a lying bird (coded G54, approximate), the goose snḏ, with the man with hand to mouth: 'fear'. nṯr ḥꜥw: the flag of god, and ḥꜥw 'limbs, body' (wick ḥ, U15 for ꜥ, three pieces of flesh, coded F51, approximate). Taken as Seth's wish to make the god's body afraid, his old crime against Osiris; the words may also mean that the god's body fears him. The whole line is doubtful.",
+ 'n': "Atum goes on: iw rdi·n·i 'I have caused'. sꜣ·tw is the bolt s as a complement before the pintail duck sꜣ (G39, approximate), the vulture ꜣ as complement, then t and w, and the low sign U15 with plural strokes as classifiers, as sꜣw is written elsewhere in the papyrus: taken as sꜣw 'guard, keep in custody' (its w not written; Budge: 'to bind') with tw, the passive sḏm·tw·f after rdi, 'I have caused that his ba be guarded'; doubtful. bꜣ·f 'his ba' (censer, ram, stroke, ·f) is Seth's, and imy wiꜣ 'which is in the bark' tells where it is held. The end of the line is obscure (Budge prints dots after 'his will'). n mr·f is the preposition n, then the hoe mr with r, the man with hand to mouth and ·f: mri 'wish', 'because of his wish' or 'at his will'. snḏ is the folded cloth s, n, the hand d (coded D46, approximate) and a lying bird (coded G54, approximate), the goose snḏ, with the man with hand to mouth: 'fear'. nṯr ḥꜥw: the flag of god, and ḥꜥw 'limbs, body' (wick ḥ, U15 for ꜥ, three pieces of flesh, coded F51, approximate). Taken as Seth's wish to make the god's body afraid, his old crime against Osiris; the words may also mean that the god's body fears him. The whole line is doubtful.",
  'words': [
   (283,) + IW,
   (284,) + RDINI,
@@ -356,11 +359,11 @@ UNITS = [
 # 22  w328-w339  do for me this life, prosperity, health
 {'l': "do-you · for-me · these · of · life · prosperity · health · (iw) · Horus · (is)-established · upon · his-serekh",
  'i': "Do for me this: life, prosperity and health, while Horus is established upon his throne.",
- 'n': "ir·k n·i 'may you do for me' as before (Budge sets ir·k and n·i as two groups). nn n is the demonstrative 'these', water n, the adze nw (coded U19, approximate), the pot nw and w, joined to its noun by the genitive n: 'these of life', 'this life'. ꜥnḫ wḏꜣ snb 'life, prosperity, health' is written short, as in Spell 17: the ankh alone, the fire-drill ḏꜣ (U28, approximate) for wḏꜣ, and the bolt s for snb. iw ḥr mn·ṯi ḥr srḫ·f: iw here brings in a clause of circumstance, 'while Horus is established upon his throne'. mn·ṯi is the draughtboard mn with n and the roll, then the tethering rope ṯ: the ending ·ṯi of the stative, which belongs to 'you' or 'she' and stands here for Horus, as in later texts; it could also be read 'while you, Horus, are established', but Horus is spoken of, not to. srḫ·f as before.",
+ 'n': "ir·k n·i 'may you do for me' as before (Budge sets ir·k and n·i as two groups). nnw n is the demonstrative nn 'these', written nnw: water n, the adze nw (coded U19, approximate), the pot nw and w, joined to its noun by the genitive n: 'these of life', 'this life'. ꜥnḫ wḏꜣ snb 'life, prosperity, health' is written short, as in Spell 17: the ankh alone, the fire-drill ḏꜣ (U28, approximate) for wḏꜣ, and the bolt s for snb. iw ḥr mn·ṯi ḥr srḫ·f: iw here brings in a clause of circumstance, 'while Horus is established upon his throne'. mn·ṯi is the draughtboard mn with n and the roll, then the tethering rope ṯ: the ending ·ṯi of the stative, which belongs to 'you' or 'she' and stands here for Horus, as in later texts; it could also be read 'while you, Horus, are established', but Horus is spoken of, not to. srḫ·f as before.",
  'words': [
   (328,) + IRK,
   (329,) + NI,
-  (330, 'nn', 'nen', 'p:n p:nw c:nw c:w', 'nn:0-3'),
+  (330, 'nnw', 'nenu', 'p:n p:nw c:nw c:w', 'nn:0-3'),
   (331,) + N,
   (332, 'ꜥnḫ', 'ankh', 'l:ꜥnḫ', 'ꜥnḫ:0'),
   (333, 'wḏꜣ', 'wedja', 'p:ḏꜣ', 'wḏꜣ:0'),

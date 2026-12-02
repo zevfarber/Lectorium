@@ -63,3 +63,13 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Capital ǰ: J̌āmāsp (J + combining caron) fails the build's transcription alphabet and lowercases to a decomposed ǰ that would not match glossary keys. Decided meanwhile: the name is written Jāmāsp, key jāmāsp; conventions.md says so. A later fix could teach the build and reader a capital J̌.
 - Spellings from the system, not checked letter by letter on n131–n136: kdy-wštʾsp, yʾmʾsp, ʾystwʾstl, gywmlt, plšwštl, pyšwpʾdʾn, ʾmšwspnd, bwlcyt, bwlnd, lʾtʾn, cʾšt, ʾstwbʾn', ʾsymyn-pysyt, ʾpzʾl-blyhynyt, bʾlʾy, lwbšn, lʾst-gwbšnʾn, wyhyh, pylwcklyh.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-02 · readings left open in chapters 13–14
+- §14.7 blhmk: read brahmag(?) "garb" (one unbroken group in the type, completing pad ān ī dahibedān …), against Haug's bar-hamak "together with". If rejected, t goes back to bar-hamag.
+- §14.1 mānsarbarān: Haug's mâsrabarân gives mʾslblʾn, with no n; K20 has a variant letter. Read as mānsarbarān, the note says so.
+- §13.1 rad-xwadāy (?) lt-hwtʾ: Haug prints n over the ḍ; the final y of xwadāy is missing; D. omits the word.
+- frā-humat / frā-hūxt / frā-huwaršt (§13.1): the sense of frā- taken as "abundantly" (?).
+- Uncertain readings and senses: usōfrīd (§13.7), ēkānagīh (§13.8, Haug's khadûkânakîh), hu-afrang (§14.8), waxšāg (§14.14).
+- §14.8 ZHBAʾn-krt after Haug's zahabâân-karḍ, against the settled ZHBAyn/zlyn: the scan is not sharp enough to tell -ʾn from -yn.
+- Written after Haug's print against the settled spellings: lʾn'-wltyn (§14.9, no final ô), OLEšʾn' (§14.11, valmanshânŏ); zamīg dmyk (§13.5, §14.12, damîk) and zmyk (§14.15, zamîk); šōy written šwd by analogy with bōy bwd.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

@@ -2799,3 +2799,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Nights 272 (P1037L10–P1039L21) and 273 (P1040L01–P1043L17) are complete; Night 274's label is at P1043L18. Both labels stand centred on their own line; the run set h on them (one or both passes missed it). The next firings publish 272, 273.
 - Kept as printed, for the publishing run to weigh under rule 5b: P1041L03 دادؤ (letters in the order د ا د ؤ, a misplaced sort for داؤد; medium); P1040L02 بدلوا (no dot visible; sense بذلوا; medium); P1039L16 بعد هم (spaced); P1039L14 بعدة (ة printed).
 - Medium confidence: P1038L02 الْاِبْرِيزِ (kasra under the alif, no hamza seen); P1043L21 نافذ; sukun on long vowels in the verse on pp. 1042–1043, 1045 (read as printed). Many prose shaddas and a few dammas on pp. 1044–1045 (فقلتُ, كنتُ; both passes agree on each); kept, as on pp. 1033–1035. Nothing waits on the owner.
+
+## Night 272 (P1037L10–P1039L21, published 2026-12-02, unattended)
+- Library label: `Night 272 · Maʿn ibn Zāʾida ends / The City of Labṭayṭ begins`; title حِكَايَةُ بَلْدَةِ لَبْطَيْطَ / titleEn "The City of Labṭayṭ" (the new tale's, as Nights 270–271 did). The heading P1039L13 is its own `h` unit inside Shahrazād's sentence. P1038L01 وقالت الثالثة, marked `h` in the archive, is published as an ordinary prose unit like وقالت الثانية (P1037L19): it introduces a poem, it is not a tale heading.
+- Doubtful readings kept as printed, with notes: P1038L09 مقاتا (a cucumber bed; ت/ث plus a final alif, so not a clean one-dot misprint), P1039L04–05 مقوّما (read muqawwiman, 'a valuer'), P1037L15 زائده (ه for ة on the name, the print's habit).
+- Emended: P1038L10 وتصدت → وقصدت; P1039L15 بعدة → بعده.
+- The shared glossary has an empty-string key "" (spotted by the reviewer); left alone, not this run's to remove.

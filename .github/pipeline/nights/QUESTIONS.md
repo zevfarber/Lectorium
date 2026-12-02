@@ -2774,3 +2774,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, for the publishing run to weigh under rule 5b: P1032L12 ما ني (for ما في?), P1036L02 غبر (for غير), P1036L03 الخجر (for الحجر), P1036L08 الصراع (for الصراخ, as printed elsewhere on the page), P1036L11 الفويل (for العويل). P1037L01 اتا ني read by the adjudicator where both passes had اتا لي (medium; = اتاني).
 - Low confidence: P1033L22 وشربوا (an ink blob; وهربوا possible but gives less sense); P1037L08 شهرزاد (the alif is a fragment); P1037L21 verse marks (a possible sukun on الحروب, عَنِ vs عَن, and the tanwin under عسجد unresolved at this scan); P1036L21 حِمْير (sukun read where both passes had a shadda).
 - Many prose shaddas on pp. 1033–1035 (both passes agree on each); kept, as on pp. 979–989. Nothing waits on the owner.
+
+## Night 269 (P1029L15–P1032L23, published 2026-12-02, unattended)
+- Library label: `Night 269 · ʿAlāʾ al-Dīn Abū al-Shāmāt, continued`; title/titleEn as Nights 249–268.
+- Emended (emend.json, 2): P1032L01 وغيرة→وغيره (ة for the pronoun ه); P1032L12 ما ني→ما في.
+- Kept as printed with a note: P1030L13 بعد وما دفنتموها (read as if وبعد ما, 'after you had buried her'; a guess); P1030L16 تقبلني (masculine form addressed to Zubayda); P1030L07 وصحتهما (read as spoken Form II ṣaḥḥat, shadda supplied); P1031L07 الآنِ (kasra printed); P1031L17 كنتُ (ḍamma printed, 'I was'; sense wants kunta 'you were'); P1032L14 أن الاوان (printed أن for آن; pointed أٰنَ); P1032L18 اسكرانا (run together, read askara anā); P1032L11 فطلعت انا ('I came forward' or 'I grew up').
+- The drafts' APPEND glosses were added to existing keys as "Also (Night 269): …"; draft keys that differed from shared keys only in mark order were added beside them. Nothing waits on the owner.

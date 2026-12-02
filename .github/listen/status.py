@@ -19,6 +19,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sweep import LANG, clip_blobs  # noqa: E402
 
 FLAG = 0.15
+MIN_UNITS = 10          # clips shorter than this are not judged: the listener mishears very short phrases
+# Languages in the sweep whose listener cannot judge the voice (Sanskrit read by the Kannada voice: 45% of
+# clips flagged, 2026-12-01). Their texts are treated like the ancient languages: offered with a note.
+EAR_LANGS = {"Sanskrit"}
 PHONEME = {"Ancient Greek", "Latin", "Old English", "Akkadian (Old Babylonian)"}
 
 
@@ -41,7 +45,7 @@ def main():
             p = os.path.join(rdir, "clips", sid + ".json")
             got = json.load(open(p, encoding="utf-8"))["clips"] if os.path.exists(p) else {}
             fresh = [r for i, r in got.items() if cur.get(int(i)) == r.get("blob")]
-            errs = [r["err"] for r in fresh if "err" in r]
+            errs = [r["err"] for r in fresh if "err" in r and r.get("n", 0) >= MIN_UNITS]
             row.update({"checked": len(fresh), "flagged": sum(x > FLAG for x in errs),
                         "broken": sum(1 for r in fresh if "error" in r),
                         "worst": max(errs) if errs else None,
@@ -60,6 +64,21 @@ def main():
         if row["group"] == "listened":
             L["checked"] += row["checked"]; L["flagged"] += row["flagged"]
             L["texts_done"] += row["done"]; L["texts_clean"] += row["done"] and row["flagged"] == 0 and row["broken"] == 0
+    # offer.json — what the reader's preview mode shows for each text:
+    #   ok   audio checked by machine, nothing flagged        -> open
+    #   ear  voiced, but no machine can check the language    -> open, with a note asking for reports
+    #   soon not voiced, audio switched off, not yet checked, or a clip flagged -> listed as forthcoming
+    offer = {}
+    for r in texts:
+        g = r["group"]
+        if g in ("phoneme", "no-listener") or (g == "listened" and r["language"] in EAR_LANGS):
+            offer[r["id"]] = "ear"
+        elif g == "listened" and r.get("done") and not r["flagged"] and not r["broken"]:
+            offer[r["id"]] = "ok"
+        else:
+            offer[r["id"]] = "soon"
+    json.dump({"texts": offer}, open(os.path.join(rdir, "offer.json"), "w", encoding="utf-8"), ensure_ascii=False,
+              separators=(",", ":"))
     json.dump({"flag_line": FLAG, "languages": langs, "texts": texts}, open(os.path.join(rdir, "status.json"), "w",
               encoding="utf-8"), ensure_ascii=False, indent=0)
     md = ["# Listening sweep — status", "", "Provisional flag line: a clip is flagged when more than %d%% of its letters (Chinese: syllables) are heard differently." % (FLAG * 100), "",

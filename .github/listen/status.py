@@ -26,6 +26,10 @@ EAR_LANGS = {"Sanskrit"}
 PHONEME = {"Ancient Greek", "Latin", "Old English", "Akkadian (Old Babylonian)"}
 
 
+_ap = os.path.join(os.path.dirname(os.path.abspath(__file__)), "accepted.json")
+ACCEPTED = {k: v for k, v in (json.load(open(_ap, encoding="utf-8")) if os.path.exists(_ap) else {}).items() if isinstance(v, dict)}
+
+
 def main():
     rdir = sys.argv[1]
     lib = json.load(open("stories.json", encoding="utf-8"))["stories"]
@@ -45,7 +49,9 @@ def main():
             p = os.path.join(rdir, "clips", sid + ".json")
             got = json.load(open(p, encoding="utf-8"))["clips"] if os.path.exists(p) else {}
             fresh = [r for i, r in got.items() if cur.get(int(i)) == r.get("blob")]
-            errs = [r["err"] for r in fresh if "err" in r and r.get("n", 0) >= MIN_UNITS]
+            ok_by_ear = {i for i, a in ACCEPTED.get(sid, {}).items() if cur.get(int(i)) == a.get("blob")}
+            errs = [r["err"] for i, r in got.items() if cur.get(int(i)) == r.get("blob") and "err" in r
+                    and r.get("n", 0) >= MIN_UNITS and i not in ok_by_ear]
             row.update({"checked": len(fresh), "flagged": sum(x > FLAG for x in errs),
                         "broken": sum(1 for r in fresh if "error" in r),
                         "worst": max(errs) if errs else None,

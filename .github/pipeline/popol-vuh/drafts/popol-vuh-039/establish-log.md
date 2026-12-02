@@ -1,0 +1,56 @@
+# popol-vuh-039 — establishment log
+
+Start: `Vacute rech nihaibab beleheb / chivi chinimha are nabe xchica-`, the indented paragraph two lines from the foot
+of 0122 (fol. 55v), straight after 038's `… ahilatal chirih beleheb chi nim ha.` Runs over 0123 (56r) and ends on
+0124 (56v) with `… chi ronohel quiche Sta. Cruz vbi.`, the last line of the K'iche' column; the rest of 0124 is
+blank. This is the end of the K'iche' text. Covers Brasseur's NIM-HA CHI NIHAIBAB, NIM-HA CHI AHAU-QUICHEEB and the
+closing paragraphs (his sub-headings and his closing `U QIZIBAL` are not in the MS).
+
+Folios: 0122 = 55v (number at the head), 0124 carries `56` at the head → 0123 = 56r, 0124 = 56v → `fols. 55v–56v`.
+
+Paragraphs: indented in the MS: `Vacute`, `Arecuri chi ronohel`, `Arecut nimha`, `Are chi cut rech ahau quiche`,
+`Arecut ahauab ri chuvach`, `Are curi e oxib`, `Nim chocoh cut` (large N). The genealogies and the lists of great
+houses are one entry to a line with hanging indents; each entry is its own paragraph (038's practice).
+`va v mam v cahau` stays with its heading line, closed with a colon.
+
+Read by the routine's own model from ImageMagick crops (1.3–6×, levels raised for the faint lines). No gap.
+
+## README 5b
+None. (See the list of Nihaibab great houses below: a repeated entry, kept as written, because the repair is a guess.)
+
+## Ximénez's own marks
+- 0123 l.2 `xhiar` with `ch` (a third stroke, possibly i) written above between x and the word. The base word is
+  read as `ticar` (the hand's t is a looped h-like letter, as in `Caxtilan` on the same page; Brasseur writes tiqar
+  for the MS's ticar everywhere, e.g. 003 xticaric = his x-tiqaric), and the supralinear `ch` taken in where it
+  stands: printed `xchticar`, as Brasseur's `x-ch-tiqar`. DOUBTFUL: the third stroke may make the insertion `chi`
+  (`xchi ticar`, potential, as `xchi ca byih` two lines above); the base's middle letters are not certain.
+- 0123 `Quema chughax[blot]chic` — a heavy blot or stroke over one letter (t-like) between `chughax` and `chic`;
+  left out. Printed `chuꜭhax chic` (Brasseur `ch'u chax chic`).
+- 0123 marginal numbers 1–9 against the nine Nihaibab great houses (Ximénez's own count); not printed in the text.
+- 0123 `Mahucutah nabe vinac` followed by a line-filler flourish; not a word.
+- Abbreviations expanded: 0123 `D. Pedro` → Don Pedro (as 038 Juº → Juan); 0124 `Sta. Cruz` → Santa Cruz.
+- 0123 `mixcabyh` / `xchicabyh` with i written over the y: printed `byih` (as 038).
+
+## Readings against Brasseur (image followed)
+- `Coacutac` (0123): the hand has a, clearly; Brasseur Qoacutec, 034 established Coacutec. Kept as written (spelling variant).
+- `Cochahuh`, `Coꜩibaha`, `Cocozom`, `Cocamel`, `Coahau` with plain C; Brasseur Qo-. As in 038 (Cocaib, Cocauib).
+- `Caꜫlacan` (0123): the third letter is the ɛ-shaped tresillo; Brasseur Caklacan (k = c). Printed ꜫ as the hand
+  writes it; the drafter should note that kaq 'red' has plain q.
+- `Beleheb Ꜫih` ×2: q-shaped letter → ꜫ (ꜫih 'sun/day'); Brasseur Gih.
+- `Ahau Ꜫalel` ×3, `Ahau Ꜫalel Camha`: ɛ-shaped → ꜫ; Brasseur Galel.
+- `chuꜭhax` (Quema line) and `chuꜭhaxic` (Nihaibab paragraph) with the g-shaped letter (gh → ꜭh, as 035); but
+  `chuchaxic` with plain ch in the Don Christoual line. Each printed as written.
+- `v ꜭoheic` ×2, `ꜭo nabe`: g-shaped → ꜭ; Brasseur qoheic, qo.
+- `Baꜩa`, `Coꜩibaha`, `ꜩih` ×2, `xuꜩinic`, `Hacauiꜩ`, `Ahꜩic`: the tz ligature; no comma seen.
+- `Caxtilan` (0123): x, as written (038 Castillan).
+- `Christoual` with u (Brasseur Christoval).
+- `Quiia tac` (0123): the hand seems to have two i's (`quiia`); Brasseur `quia tak`. DOUBTFUL; printed as seen.
+- `zcaquin`: z (the 3-shaped letter), as Brasseur.
+- Nihaibab great houses (0123): the MS lists, numbered 1–9, Ahau Ꜫalel, Ahau Ahꜩic Vinac, Ahau Ꜫalel Camha, Nima
+  Camha, Vchuch Camha, **Nima Camha** (again), Nim Chocoh Nihaib, Ahau Auilix, Yacolatam. Brasseur drops the second
+  Nima Camha and adds Nima Lolmet Yeoltux as the ninth (from the list of titles, 035). The image is followed: the
+  repeat is printed, and the drafter should say in the note that the ninth house of 035's list (Nima Lolmet Yeoltux)
+  is missing here and Nima Camha written twice. Not a 5b correction: what the second entry should be is a guess.
+- 0124 `cumal ahauab zachinac chic`: Brasseur has `cumal eh zachinak chic` (his French translates `les rois`). MS followed.
+- 0124 `Hacauiꜩ cut vcah ahau hun vnimha chicahib cut nimha`: Brasseur's OCR is garbled here; MS read on its own.
+- Yacolatam as one word (035 Yacolatam; Brasseur Yacol-Atam).

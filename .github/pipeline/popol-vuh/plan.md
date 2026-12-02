@@ -41,4 +41,4 @@
 | popol-vuh-036 | Cumarcaah in its glory; the wonder-working lord Q'ucumatz; Quicab's conquests and the garrisons | fols. 51v–52v | published |
 | popol-vuh-037 | The garrisons go out to the conquered lands; the vassal lords take titles; the gods' houses and the lords' fasts | fols. 52v–54r | published |
 | popol-vuh-038 | The lords pray for their people; tribute from the nations; the generations of the lords of Cavec and their nine great houses | fols. 54r–55v | published |
-| popol-vuh-039 |  | LoC images 0123–0124 | todo |
+| popol-vuh-039 | The lords of Nihaib and of Ahau Quiche and their great houses; the three Nim Chocoh; the end of the K'iche' | fols. 55v–56v | established |

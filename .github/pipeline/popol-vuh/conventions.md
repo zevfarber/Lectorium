@@ -330,6 +330,22 @@ Ximénez's paragraphs and headings.
 | the places of ¶11 (036) | names kept | Chuuila, Pamaca, Zacabaha, Zaculeuab, Chuvi Miq'ina, Xelahu, Chuva Tzac, Tzolohche, Colche, Petatayub (mt Kaoqeb', Saqab'aja, Saqulewab' with q by Brasseur's k; Brasseur's identifications in the notes only) | Chichicastenango, Quetzaltenango, Momostenango in `i` |
 | xꜫaꜫaric, xtepeuaric; xe ꜫaꜫaric, xe tepeuar (036) | it-became-glorious, it-became-majestic | grew glorious and grew majestic (mt xq'aq'arik, xtepewarik, q'aq'arik, tepewar; the verbs of house ꜫaꜫal tepeual) | — |
 | coyoual, cachihilal (036) | our-fury(?), our-valour | our fury (?) and our valour (mt qoyowal, qachijilal; Brasseur's 'force' in the note only) | strength, might |
+| v chi ꜭha, v chi caam / cam (037) | its-mouth arrow(?), its-mouth cord(?) | the men of the arrow (?) and of the sling (?) (mt u chi' ch'a, u chi' k'a'm / kam; Brasseur's 'chefs-de-lances et chefs-de-frondes' in the note only) | lancers, slingers |
+| ꜭhahal (037; = chahal) | guards | guards (mt ch'ajal by the letters; the word is chajal) | sentinels |
+| canab, teleche (as nouns and verbs, 037) | prisoner(?), captive | prisoners (?), captives; took prisoners (?), took captives | slaves |
+| quecalem, queꜫalem, reꜫalem, calem (037) | their-office(?) | office (?) (mt kekalem, keq'alem, req'alem, kalem by the letters) | dignity as certain, nobility |
+| chap, chapic, xchapic (of titles, 037) | take, taking | taken (?) (into office) | seize power |
+| ꜩac (037) | building | the building (mt tz'aq; the root of Ꜯacol; the 'wall, building' of 015, 028, there inferred and tzaq); Nimac Ꜩac Tohil glossed once 'the Great Building of Tohil' | temple, pyramid, edifice |
+| Ꜩutuha (building, 037; title, 035) | Tzutuha | Tzutuha (kept; mt Tzutuja) | Flowering Water, Fountain |
+| Cahbaha (037) | Cahbaha | Cahbaha (kept; mt Kajb'aja; Brasseur's 'House of Sacrifice' in the note only) | — |
+| cahbic, que cahbic, xe cahbic (037) | they-make-offering(?) | made offerings (?) (mt kajb'ik; the cahb of Ahcahb) | sacrificed, immolated |
+| mevahic, mevahibal (028 meuahic) | fasting, fast | fasted, the fast (mt mewajik, mewajib'al) | — |
+| beleh vinac, oxlahu vinac, vclahuh vinac; hubeleh (037) | nine score, thirteen score, seventeen score; one-nine | nine score days (?), thirteen score days (?), seventeen score days (?); for nine (days?) — 038's prayer must keep these | nine men (Brasseur, note only) |
+| tulul, ahache, ꜫinom (037) | zapote, ahache(?), jocote(?) | zapotes, ahaches (?), jocotes (?) | — |
+| auazinic (037) | keeping-awas(?) | a sacred observance (?) (mt awasinik) | holy work |
+| Popol Vuh (037; 001 Popo Vuh) | Council Book | the Popol Vuh | — |
+| ilol rech, taol rech (037) | seer of-it, hearer of-it | its watchers and its listeners | spies |
+| the garrison places of ¶2 and Xebalax, Xecamac, Chulimal (037) | names kept | as written (Brasseur's identifications in the notes only) | modern town names in `i` |
 
 ## Notes (`n`)
 

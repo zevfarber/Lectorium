@@ -2793,3 +2793,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed with a note: P1036L08 الصراع (ṣirāʿ, 'struggling'; perhaps a slip for الصراخ, used at P1036L11 — owner may wish to rule it a misprint); P1036L17 فلو لم تحصلوها ونحروها (2nd-person jussive then 3rd-person perfect, read as printed); P1036L19 رؤا (raʾaw); P1036L12 يهزؤ; P1036L14 جاؤه; P1037L01 اتا ني (split atānī); P1036L16 حاتم read Ḥātima without tanwīn (no alif printed).
 - The existing glossary key أَتَا reads "the print's slip for أنا" (from an earlier night); a homograph sense "he came" was appended for اتا ني. Not changed otherwise.
 - Nothing waits on the owner.
+
+## PDF 1060–1067 (pp. 1038–1045, transcribed 2026-12-02, unattended)
+- Maʿn ibn Zāʾida closes; three new tales open with their own headings (h): حكاية بلدة لبطيط (P1039L13), حكاية هشام بن عبد الملك مع صبيّ العرب (P1041L08), حكاية ابراهيم بن المهدي (P1043L08). P1038L01 وقالت الثالثة (introducing a third woman's verse in praise of Maʿn) is set centred on its own line and is marked h. The publishing runs will want new library labels.
+- Nights 272 (P1037L10–P1039L21) and 273 (P1040L01–P1043L17) are complete; Night 274's label is at P1043L18. Both labels stand centred on their own line; the run set h on them (one or both passes missed it). The next firings publish 272, 273.
+- Kept as printed, for the publishing run to weigh under rule 5b: P1041L03 دادؤ (letters in the order د ا د ؤ, a misplaced sort for داؤد; medium); P1040L02 بدلوا (no dot visible; sense بذلوا; medium); P1039L16 بعد هم (spaced); P1039L14 بعدة (ة printed).
+- Medium confidence: P1038L02 الْاِبْرِيزِ (kasra under the alif, no hamza seen); P1043L21 نافذ; sukun on long vowels in the verse on pp. 1042–1043, 1045 (read as printed). Many prose shaddas and a few dammas on pp. 1044–1045 (فقلتُ, كنتُ; both passes agree on each); kept, as on pp. 1033–1035. Nothing waits on the owner.

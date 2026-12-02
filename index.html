@@ -6056,7 +6056,7 @@ function stopPlay(){
   clearHighlight();
   setSpeakingIdx(-1);
 }
-function audioSrc(i){ return story.audio.replace(/\/+$/,'') + '/' + i + '.mp3'; }
+function audioSrc(i){ return clipUrl(story.audio.replace(/\/+$/,'') + '/' + i + '.mp3'); }
 function listenLabel(i){
   if (speakingIdx !== i) return '🔊 Listen';
   if (story && story.audio) return audioPaused ? '▶ Resume' : '⏸ Pause';
@@ -6403,7 +6403,7 @@ function playWordClip(n, rate, btn){
   if (sliceTimer) { clearInterval(sliceTimer); sliceTimer = null; }
   wordAudio.pause();
   wordAudio.onended = resetPopBtns;
-  wordAudio.src = story.audio.replace(/\/+$/,'') + '/w/' + n + '.mp3';
+  wordAudio.src = clipUrl(story.audio.replace(/\/+$/,'') + '/w/' + n + '.mp3');
   wordAudio.playbackRate = rate < 0.7 ? 0.6 : 1;
   try { wordAudio.currentTime = 0; } catch(_){}
   wordAudio.play().catch(()=>{});
@@ -6427,6 +6427,10 @@ document.addEventListener('click', (ev) => {
 
 /* ---------- beta service: invite codes, tutor relay, notes, reading counts ---------- */
 const SERVICE_URL = 'https://lectorium-beta.lectorium.workers.dev';   // set when the beta service is deployed; empty = those features stay hidden
+/* Recorded clips come from the audio service (Cloudflare storage) from 2026-12-02; every other file still
+   comes from the site. Set AUDIO_URL to '' to take clips from the site again. */
+const AUDIO_URL = 'https://lectorium-audio.lectorium.workers.dev/';
+function clipUrl(rel){ return AUDIO_URL && rel.indexOf('audio/') === 0 ? AUDIO_URL + rel : rel; }
 /* Preview mode (2026-12-02) — first step of the lock, shown only with ?preview=1 (off again with ?preview=0).
    It is the reader as a visitor with no code will get it: the library is open, every text stops after its
    opening, a text whose audio has not passed the listening check is listed as forthcoming, and a text in a
@@ -6521,7 +6525,7 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
     const m = document.createElement('span'); m.className = 'wdMean'; m.textContent = d.m; g.appendChild(m);
   }; });
   $('wdListen').onclick = () => {
-    if (!wlAudio) { wlAudio = new Audio('audio/odyssey-001/0.mp3');
+    if (!wlAudio) { wlAudio = new Audio(clipUrl('audio/odyssey-001/0.mp3'));
       wlAudio.onended = () => { wlDemoMark(); wlDemoLabel(); }; wlAudio.onpause = wlDemoLabel; wlAudio.onplay = () => { wlDemoLabel(); wlDemoMark(); };
       wlAudio.onerror = () => { $('wdListen').textContent = '🔊 Listen'; }; }
     if (wlAudio.paused) wlAudio.play().catch(() => {}); else wlAudio.pause();

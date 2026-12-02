@@ -11,7 +11,7 @@
 | arda-wiraz-005 | Chapters 5–6 · Rashn’s scales and the in-between place | pp. 20–24 | published |
 | arda-wiraz-006 | Chapters 7–10 · Stars, moon, sun and the highest heaven | pp. 24–30 | published |
 | arda-wiraz-007 | Chapters 11–12 · Before Ohrmazd; the blessed souls | pp. 30–35 | published |
-| arda-wiraz-008 | Chapters 13–14 · The blessed |  | todo |
+| arda-wiraz-008 | Chapters 13–14 · Good wives, priests, warriors, farmers, craftsmen | pp. 35–39 | established |
 | arda-wiraz-009 | Chapters 15–16 · The blessed; the river of tears |  | todo |
 | arda-wiraz-010 | Chapter 17 · The wicked soul at the bridge |  | todo |
 | arda-wiraz-011 | Chapters 18–21 · Hell |  | todo |

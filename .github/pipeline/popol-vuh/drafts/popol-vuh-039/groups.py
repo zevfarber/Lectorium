@@ -19,5 +19,5 @@ GROUPS = [
  # ¶41 the three Nim Chocoh (indent)
  [49], [50], [51],
  # ¶42 the three Chocohib; the end of the K'iche' text (large N)
- [52, 53], [54, 55], [56],
+ [52, 53, 54], [55, 56], [57],
 ]

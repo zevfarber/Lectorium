@@ -126,7 +126,7 @@ Hacauiꜩ cut, v cah ahau, hun v nim ha; chi cahib cut nim ha chuvach Ahau Quich
 Are curi e oxib chi Nim Chocoh, queheri e cahauixel rumal ronohel ahauab Quiche; xa hun chi qui cuch vi quib e oxib chic Chocohib, e alanel, e v chuch ꜩih, e v cahau ꜩih. Nim zcaquin v ꜭoheic e oxib chi Chocohib.
 
 ¶42
-Nim Chocoh cut chuvach Nihaib, v cab curi Nim Chocoh Ahau chuvach Ahau Quiche, r ox Nim Chocoh; chi oxib cut ri Chocohib, huhun chi vach chinamit. Xare cut v ꜭoheic Quiche ri, rumal mahabi chi ilbal re ꜭo nabe oher cumal ahauab; zachinac chic. Xere curi mi xuꜩinic chi ronohel Quiche, Santa Cruz v bi.
+Nim Chocoh cut chuvach Nihaib, v cab curi; Nim Chocoh Ahau chuvach Ahau Quiche, r ox Nim Chocoh; chi oxib cut ri Chocohib, huhun chi vach chinamit. Xare cut v ꜭoheic Quiche ri, rumal mahabi chi ilbal re ꜭo nabe oher cumal ahauab; zachinac chic. Xere curi mi xuꜩinic chi ronohel Quiche, Santa Cruz v bi.
 
 ## Establishment log (doubtful readings, letters chosen, supralinear words — the notes must say so)
 

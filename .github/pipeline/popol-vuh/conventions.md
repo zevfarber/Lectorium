@@ -346,6 +346,21 @@ Ximénez's paragraphs and headings.
 | Popol Vuh (037; 001 Popo Vuh) | Council Book | the Popol Vuh | — |
 | ilol rech, taol rech (037) | seer of-it, hearer of-it | its watchers and its listeners | spies |
 | the garrison places of ¶2 and Xebalax, Xecamac, Chulimal (037) | names kept | as written (Brasseur's identifications in the notes only) | modern town names in `i` |
+| Acarroc (038; house Acaroc) | Ah(?) | Ah (at the head of the prayer, as 025) (mt Akarok, the published form) | Hail |
+| ꜫanal, raxal (038) | yellowness, greenness | the yellow and the green (mt q'anal, raxal; Brasseur's 'la gloire et la félicité' in the note only) | glory and felicity |
+| ꜭaxtoconel (038) | deceiver | the deceiver (mt k'axtokonel; Brasseur's 'le tentateur' in the note only) | the devil, the tempter |
+| me (038) | not-they | let them not (mt me) | — |
+| leel, tazel; le, taz (038; 036 cahle, role …) | its-generations(?), its-ranks(?); generation(?), rank(?) | the generations (?) and the ranks (?); the second … fourteenth generation, the sixth / eleventh rank (?) (mt leel, tasel, le, tas) | reign, dynasty |
+| vvc hal ahauarem (038) | seventh change lordship | the seventh succession (?) of the lordship (mt wuq jal ajawarem) | — |
+| Donadiu (038) | Donadiu | Donadiu (kept; Brasseur's Tonatiuh, Pedro de Alvarado, in the note only) | Alvarado, Tonatiuh in `i` |
+| Castillan vinac (038) | Castilian people | the Castilian people (mt Kastillan winaq) | Spaniards in `i` |
+| the genealogy names (038): Ztayub, Xtayub, Tecum, Vahxaqui Caam, Vucub Noh, Cauatepech, Oxib Quieh, Beleheb Ꜩi; Don Juan de Rojas, Don Juan Cortes | names kept as written | as written (Cocauib given K'ocavib in `i`, mt K'okawib', as 033–034) (mt Stayub', Xtayub', Tekum, Wajxaqi Kaam, Wuqub' Noj, Kawatepech, Oxib' Kej, B'elejeb' Tz'i'; Spanish kept); calendar names glossed once in the note | normalising, translating |
+| Cuha, Ꜯiquina Ha (038) | Cuha, Bird House | Cuha, Tz'iquina Ha (kept; mt Kuja, Tz'ikina Ja; 'House of Birds' in the note) | — |
+| the nine great-house titles (038) | transparent parts glossed | the Ahau Ahpop, the Ahau Ahpop Camha, the Nim Chocoh Cavec, the Ahau Ah Tohil, the Ahau Ah Q'ucumatz, the Popol Vinac Chitui, the Lolmet Quehnay, the Popol Vinac Pahom Tzalatz Xcuxeba, the Tepeu Iaqui (as written); Brasseur's French in the notes only | Brasseur's 'Roi des Rois', 'Grand-Élu' in `i` |
+| xit, puac, cuhcab (038) | jade(?), silver, honey(?) | jade (?), silver, honey (?) (mt xit, puaq, kujkab') | emeralds, precious metal |
+| lochal (038; 037 locbal) | price(?) | the price (?) (mt lochal by the letters; 037 lokb'al) | — |
+| ziquiy ave; ꜩucul ave, cool ave (038) | caller yours; provider yours, sustainer yours | those who call on you; those who provide for you and sustain you (?) | worshippers |
+| xqueleꜫah, reꜫalixic (038, tresillo on the image; re-pinned) | they-stole; its-being-borne(?) | stole (house xquelecah); to bear (?) (the nation) (mt xkeleq'aj, req'alixik; the eq'al of 037 reꜫalem) | — |
 
 ## Notes (`n`)
 

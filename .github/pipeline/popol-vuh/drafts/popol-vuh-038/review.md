@@ -150,3 +150,39 @@ Also for the owner:
 - **The lochal row:** "037 lochal / locbal" should read "037 locbal".
 - **The xquelecah row (238):** if 0121 is re-pinned, add xqueleꜫah (038), mt xkeleq'aj.
 - The other candidate rows stand after pass 1.
+
+## Pass 2
+
+### What I read
+- conventions.md (house renderings, toggle, Glossary), runbook.md (Reviewer, Glosser), ../run3/RUNBOOK.md §2; packet.md as re-pinned (e3f9845b1dda), drafter-notes.md, pass 1 above, units_src.py, units.json, gloss.json, novel-forms.json; 037's review.md (pass 2); popol-vuh-glossary.json and the published 019, 030, 035–037 where a cross-reference needed it.
+- Brasseur OCR at the two re-pinned words: he prints `chir'ekalixic` (his k, our plain q) in U14 and `x-qu'elegah` (his g, our ꜫ) in U18.
+- I opened and recalled no modern translation.
+
+### Re-pin sync (the routine's action on pass 1's two slips)
+- units_src.py, by script (exact unique replacements, asserted; the file before this is units_src.pre2.py):
+  - **U14 · mt** `rekalixik` → `req'alixik`; **n** now describes the re-pinned reꜫalixic: r- + eꜫal (037's recaleh, reꜫalem) + -ix + -ic, toggle req'alixik as 037's req'alem; the tresillo on 0120 c. l.35, unlike the plain c of cacab; Brasseur's r'ekalixic with his k; "the established text was corrected from the image in this firing, as 037's xenahic".
+  - **U18 · mt** `xkelekaj` → `xkeleq'aj`; **n** now describes xqueleꜫah: the house xquelecah (030) written with the tresillo, toggle xkeleq'aj; the tresillo on 0121 l.1, unlike the plain c of c ahauarem; Brasseur's x-qu'elegah, his g our ꜫ; corrected in this firing, as 037's xenahic.
+- gloss.json: key `recalixic` replaced by `reꜫalixic` (req'alixik); `xqueleꜫah` (xkeleq'aj) added (xquelecah had no entry, being a known form). Every one of the 79 forms in the regenerated novel-forms.json has an entry, and there are no extra keys.
+- aulix (U9) and chui (U12) stay notes only, not re-pinned.
+
+### Checks run (by script)
+- **gloss modern form = unit mt**, for all 79 novel entries: every entry's head equals the mt the units give every occurrence of that token. For the 18 `__broaden__` entries, the new reading's head equals the mt at the occurrence it covers (caam's two values, k'a'm U3 and Kaam U40, are each covered by a reading).
+- **`__broaden__` against popol-vuh-glossary.json**: every value is the old entry whole + " · " + exactly one new reading. No novel key is already in the glossary.
+- **All 58 units re-read** for grammar labels, l word by word, l↔i, couplets, house renderings, mt and (?) marking; all gloss entries read against l / i / n.
+
+### Changes (unit/entry · field · severity · wrong · done)
+1. **U18 · n · minor.** "the eleq' 'steal' of 019's eleq'ik": 019 publishes eleq'axik (and eleq'ai); eleq'ik is 030's. Now "019's eleq'axik".
+2. **U29 · l · style.** `ta choquic` was "when it-enters", a finite verb, where the note (and the house of U14) takes choquic as ch- + oquic, a verbal noun, parallel to chi camiheic 'dying'. Now "when (ch-)entering, when (chi) dying".
+3. **gloss iaqui · minor.** "in the title Tepeu Iaqui, the name of a great house": Tepeu Iaqui is the lord's title; the house is unnamed (U57). Now "the lord of the ninth great house of the Caviquib".
+4. **gloss tuic · minor.** The gloss kept the ellipsis "jambes (ou tibia) de …" that pass 1 (change 11) removed from U20's note, hiding Brasseur's only gloss of the word. Now "'jambes (ou tibia) de poignée' gives it as 'handle (?)'".
+5. **gloss donadiu · minor.** The entry gave "the Spanish captain who came against the K'iche'" as the text's sense; the text says only that Donadiu came, and the identification is Brasseur's (as the about and U43 attribute it). Now "a name: the one who came when Oxib Quieh and Beleheb Tzi were reigning … (Brasseur's note: Tonatiuh … Pedro de Alvarado, the Spanish captain, his)".
+6. **`__broaden__` a · style.** The new reading said "a single word ya'a 'give'", against U4's note and pass 1 ruling 1 (yaa = ya'). Now "a single word yaa, ya' 'give'". The old glossary entry is unchanged in front of it (verified).
+
+Pass 2: units 0 major / 1 minor / 1 style; gloss 0 major / 3 minor / 1 style. Plus the re-pin sync above (U14, U18 mt and n; two gloss keys), done as directed, not counted as findings. make_units.py: `OK: 58 units, 36 paragraphs, 804 words, longest 30 (U27); paragraph starts at U1, 11, 13, 15, 17, 19, 23, 26, 27, 28, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58`.
+
+### Findings refused (with the reason)
+- **P2-R1. U50 l "Bird House" beside U49 l "Cuha".** No change: l glosses the transparent parts of a title or name and keeps the rest (house row 314); ꜯiquin 'bird' and ha 'house' are known, cuha is not.
+- **P2-R2. "generation" without (?) in `i` from U33 on.** No change: pass 1 R4 (033 precedent), and the gloss `le` carries the (?).
+- **P2-R3. gloss xyaquex "(inferred)" against "(?)" in the units.** No change: both mark the reading as not certain, and the root yac 'lift' is inferred, which is what the label says.
+- **P2-R4. gloss xata "(?) only" while U19's `i` "only so" is unmarked.** No change: the gloss is general to the form, and U17 marks it; the sense 'only' is secure from xa, the doubt is about ta written with it.
+- **P2-R5. aulix (U9), chui (U12).** Notes only, as directed; not re-pinned.

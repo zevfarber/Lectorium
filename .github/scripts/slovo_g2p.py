@@ -145,6 +145,17 @@ def request(text, word_re):
             for c in carrier(p).split():               # лѣполи -> two carrier words, лепо ли
                 pc = plain(c)
                 ip = carrier_ipa(c)
+                # 2026-12-02 (listening sweep): the Russian voice ignores the pin on a short carrier that
+                # ends in a soft sign and is no modern word (умь, имь, птиць) and reads the letter's NAME
+                # aloud ("ум мягкий знак"). The pin already carries the softening, so the carrier drops
+                # the final ь. If the same request also holds the plain word (им beside имь), the first
+                # pin recorded for that spelling stands.
+                if len(pc) > 1 and pc[-1] == "ь" and pc[-2].lower() not in VOWELS:
+                    pc = pc[:-1]
+                    if any(ch in "aeiouɨ" for ch in ip):
+                        pins.setdefault(pc.lower(), ip)
+                    sub.append(pc)
+                    continue
                 # A vowelless carrier (в, с, к from въ, съ, къ) gets no pin: Google rejects a custom
                 # pronunciation with no vowel (run #288, 2026-10-05: "phrases are invalid: в, с").
                 # The voice reads it as the ordinary Russian proclitic, joined to the next word.

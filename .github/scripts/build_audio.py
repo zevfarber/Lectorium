@@ -187,6 +187,25 @@ def http_error_body(e):
         return ""
 
 
+_AR_MARKS = "[\u064b-\u0652\u0670]*"
+_AR_DOUBLE_HAMZA = re.compile("((?:[\u0622-\u0626]|[\u0627\u0648\u064a][\u0653-\u0655])" + _AR_MARKS + ")[\u0653-\u0655]+")
+_AR_MAKSURA_HAMZA = re.compile("\u0649(" + _AR_MARKS + ")\u0654")
+
+
+def voice_fixes(src):
+    """Spellings the voice cannot read, repaired in the text it is given (the page keeps the print's).
+
+    2026-12-02, found by the library listening sweep in the Nights: (1) a letter that already carries
+    a hamza and then a second hamza mark after its vowel (Night 57: alef, hamza, fatha, hamza) and
+    (2) alef maqsura with a hamza mark (Nights 53, 76). At both the Chirp 3 HD Arabic voice stops
+    reading and recites the names of the letters and marks ("fatha, alif maqsura ..."). The second
+    hamza is dropped; maqsura + hamza becomes the one letter yeh-with-hamza.
+    Only strings holding one of these spellings change, so nothing else is re-voiced.
+    """
+    src = _AR_DOUBLE_HAMZA.sub(r"\1", src)
+    return _AR_MAKSURA_HAMZA.sub("\u0626\\1", src)
+
+
 def fallback_pieces(s, text):
     """How to cut one unit into several requests when the voice refuses it whole.
 
@@ -196,7 +215,7 @@ def fallback_pieces(s, text):
     src = say if isinstance(say, str) and say.strip() else s["t"]
     # each piece gets the same treatment as spoken_text: the printed divider (*) is never spoken.
     # (2026-11-18: the pieces were cut from the raw text, so long poems kept the fault after the fix.)
-    lines = [re.sub(r"\s*\*+\s*", ", ", ln).strip().strip(",").strip() for ln in src.split("\n")]
+    lines = [re.sub(r"\s*\*+\s*", ", ", ln).strip().strip(",").strip() for ln in voice_fixes(src).split("\n")]
     lines = [ln for ln in lines if ln]
     if len(lines) > 1:
         return lines
@@ -258,7 +277,7 @@ def spoken_text(s):
     # An asterisk is a printed divider (the Nights set one between the two halves of a verse line),
     # never a word. The Chirp 3 HD Arabic voice read it aloud as extra syllables (found 2026-11-18 by
     # the listening check: Nights 111 and 121). The voice gets a comma there instead.
-    src = re.sub(r"\s*\*+\s*", ", ", src)
+    src = re.sub(r"\s*\*+\s*", ", ", voice_fixes(src))
     return src.replace("\n", " ").strip().strip(",").strip()
 
 

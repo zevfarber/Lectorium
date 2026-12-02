@@ -315,6 +315,21 @@ Ximénez's paragraphs and headings.
 | Ꜫalel (Ꜫalel Ahau, Ahau Ꜫalel, Ꜫalel Zaquic); Cale Camha (035) | Q'alel; Cale | the Q'alel Ahau, the Ahau Q'alel, the Q'alel Zaquic; the Cale Camha (plain c, as written) (mt Q'alel; Kale) | Galel |
 | Zaquiquib, Zaquic (035) | names kept | the Zaquiquib, Zaquic (mt Saqikib', Saqik) | Zakik |
 | colehe v nimha (035) | in-order(?) its-great-house | their great houses in order (?) (mt kolej) | — |
+| Quicab, Quiꜫab (036) | Quicab | Quicab (both spellings; mt K'iq'ab'; Brasseur's 'Feux des Mains' in the note only) | Quiq'ab, K'iq'ab' in `i` |
+| E Ꜫaꜫ Quicab (036) | E Fire Quicab | E Q'aq' Quicab, kept as written as one name (Brasseur E-Gag-Quicab; the plural reading of e in the note) | Q'aq' Quicab |
+| Cavizimah, Tepepul (036) | names kept | Cavizimah, Tepepul (mt Kawisimaj, Tepepul) | — |
+| huvuc (036) | one-seven(?) | every seven days (?) | — |
+| cahle, role, vacle; hutacle (035, 036) | its-fourth(?), its-fifth(?), its-sixth(?); each-generation(?) | the fourth (?), fifth (?), sixth (?) generation; every generation (?) (mt kajle, role, waqle, jutaqle) | reign |
+| ahzivan, ahtinamit (036) | ravine-dwellers, citadel-dwellers | the people of the ravines, the people of the citadel | vassals |
+| cumaꜩil, cotal, balamil (036) | serpent-ness, eagle-ness, jaguar-ness | the nature of a serpent, of an eagle, of a jaguar | — |
+| varanel, ilol ahlabal (018, 036) | watchers, seers warmonger | the watchers, those who watched for the warriors | sentinels |
+| vaban (036) | post(?) | posts (?) (mt wab'an) | — |
+| lacabei, lacabeh (030 lacaben, 036) | to-occupy(?) | occupy (?) | colonise |
+| queheri … quehe pu … (ca quehoh, ca ꜩalam) (036) | like … thus also … | as our entrenchments (?), so … our palisades (?) and our walls | castles |
+| Aꜩih Vinac (036; 035 Ahꜩic Vinac) | Atzih Person | the Atzih Vinac, as written (mt Atzij Winaq) | — |
+| the places of ¶11 (036) | names kept | Chuuila, Pamaca, Zacabaha, Zaculeuab, Chuvi Miq'ina, Xelahu, Chuva Tzac, Tzolohche, Colche, Petatayub (mt Kaoqeb', Saqab'aja, Saqulewab' with q by Brasseur's k; Brasseur's identifications in the notes only) | Chichicastenango, Quetzaltenango, Momostenango in `i` |
+| xꜫaꜫaric, xtepeuaric; xe ꜫaꜫaric, xe tepeuar (036) | it-became-glorious, it-became-majestic | grew glorious and grew majestic (mt xq'aq'arik, xtepewarik, q'aq'arik, tepewar; the verbs of house ꜫaꜫal tepeual) | — |
+| coyoual, cachihilal (036) | our-fury(?), our-valour | our fury (?) and our valour (mt qoyowal, qachijilal; Brasseur's 'force' in the note only) | strength, might |
 
 ## Notes (`n`)
 

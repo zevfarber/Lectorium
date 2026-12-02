@@ -4,17 +4,17 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 270 | 15721 | 15721 | 73 | 226 | 176 |
-| German | listened | 221 | 12723 | 12723 | 1136 | 221 | 163 |
+| Arabic | listened, no-audio | 270 | 15721 | 15721 | 64 | 226 | 179 |
+| German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Ancient Greek | no-audio, phoneme | 636 | 8555 | 0 | 0 | 0 | 0 |
 | Latin | audio-switched-off, no-audio, phoneme | 221 | 4352 | 0 | 0 | 0 | 0 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
-| Classical Chinese | listened | 101 | 1291 | 1291 | 76 | 101 | 62 |
+| Classical Chinese | listened | 101 | 1291 | 1291 | 15 | 101 | 90 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
-| Sanskrit | listened | 18 | 758 | 758 | 344 | 18 | 0 |
+| Sanskrit | listened | 18 | 758 | 758 | 335 | 18 | 0 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
-| Old East Slavic | listened | 11 | 177 | 177 | 7 | 11 | 5 |
+| Old East Slavic | listened | 11 | 177 | 176 | 6 | 10 | 5 |
 | Old Norse | no-listener | 4 | 164 | 0 | 0 | 0 | 0 |
 | Hebrew | listened | 6 | 107 | 107 | 2 | 6 | 4 |
 | Middle Egyptian | no-audio, no-listener | 45 | 42 | 0 | 0 | 0 | 0 |

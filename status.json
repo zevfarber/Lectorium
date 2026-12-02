@@ -39,9 +39,9 @@
 "texts": 101,
 "clips": 1291,
 "checked": 1291,
-"flagged": 76,
+"flagged": 15,
 "texts_done": 101,
-"texts_clean": 62,
+"texts_clean": 90,
 "groups": [
 "listened"
 ]
@@ -50,9 +50,9 @@
 "texts": 221,
 "clips": 12723,
 "checked": 12723,
-"flagged": 1136,
+"flagged": 1121,
 "texts_done": 221,
-"texts_clean": 163,
+"texts_clean": 164,
 "groups": [
 "listened"
 ]
@@ -82,9 +82,9 @@
 "Old East Slavic": {
 "texts": 11,
 "clips": 177,
-"checked": 177,
-"flagged": 7,
-"texts_done": 11,
+"checked": 176,
+"flagged": 6,
+"texts_done": 10,
 "texts_clean": 5,
 "groups": [
 "listened"
@@ -94,7 +94,7 @@
 "texts": 18,
 "clips": 758,
 "checked": 758,
-"flagged": 344,
+"flagged": 335,
 "texts_done": 18,
 "texts_clean": 0,
 "groups": [
@@ -219,9 +219,9 @@
 "texts": 270,
 "clips": 15721,
 "checked": 15721,
-"flagged": 73,
+"flagged": 64,
 "texts_done": 226,
-"texts_clean": 176,
+"texts_clean": 179,
 "groups": [
 "listened",
 "no-audio"
@@ -1132,7 +1132,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.022,
-"mean": 0.004,
+"mean": 0.011,
 "done": true
 },
 {
@@ -1213,10 +1213,10 @@
 "clips": 5,
 "group": "listened",
 "checked": 5,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.05,
+"worst": null,
+"mean": null,
 "done": true
 },
 {
@@ -1225,10 +1225,10 @@
 "clips": 9,
 "group": "listened",
 "checked": 9,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.5,
-"mean": 0.083,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1251,8 +1251,8 @@
 "checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.042,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1273,10 +1273,10 @@
 "clips": 5,
 "group": "listened",
 "checked": 5,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.064,
+"worst": 0.071,
+"mean": 0.024,
 "done": true
 },
 {
@@ -1285,10 +1285,10 @@
 "clips": 6,
 "group": "listened",
 "checked": 6,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.078,
+"worst": 0.1,
+"mean": 0.033,
 "done": true
 },
 {
@@ -1297,10 +1297,10 @@
 "clips": 11,
 "group": "listened",
 "checked": 11,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.035,
+"worst": 0.048,
+"mean": 0.024,
 "done": true
 },
 {
@@ -1309,10 +1309,10 @@
 "clips": 6,
 "group": "listened",
 "checked": 6,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.5,
-"mean": 0.139,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1324,7 +1324,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.071,
-"mean": 0.024,
+"mean": 0.071,
 "done": true
 },
 {
@@ -1345,10 +1345,10 @@
 "clips": 15,
 "group": "listened",
 "checked": 15,
-"flagged": 5,
+"flagged": 0,
 "broken": 0,
-"worst": 0.667,
-"mean": 0.112,
+"worst": 0.077,
+"mean": 0.037,
 "done": true
 },
 {
@@ -1369,10 +1369,10 @@
 "clips": 7,
 "group": "listened",
 "checked": 7,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.101,
+"worst": 0.04,
+"mean": 0.02,
 "done": true
 },
 {
@@ -1384,7 +1384,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.036,
-"mean": 0.005,
+"mean": 0.012,
 "done": true
 },
 {
@@ -1396,7 +1396,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.061,
-"mean": 0.02,
+"mean": 0.03,
 "done": true
 },
 {
@@ -1405,10 +1405,10 @@
 "clips": 12,
 "group": "listened",
 "checked": 12,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.021,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1417,10 +1417,10 @@
 "clips": 4,
 "group": "listened",
 "checked": 4,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.375,
-"mean": 0.116,
+"worst": 0.091,
+"mean": 0.045,
 "done": true
 },
 {
@@ -1444,7 +1444,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.077,
-"mean": 0.017,
+"mean": 0.03,
 "done": true
 },
 {
@@ -1465,10 +1465,10 @@
 "clips": 7,
 "group": "listened",
 "checked": 7,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.048,
+"worst": 0.083,
+"mean": 0.017,
 "done": true
 },
 {
@@ -1503,8 +1503,8 @@
 "checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": 0.0,
-"mean": 0.0,
+"worst": null,
+"mean": null,
 "done": true
 },
 {
@@ -1516,7 +1516,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.034,
-"mean": 0.009,
+"mean": 0.011,
 "done": true
 },
 {
@@ -1527,8 +1527,8 @@
 "checked": 3,
 "flagged": 0,
 "broken": 0,
-"worst": 0.143,
-"mean": 0.048,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1549,10 +1549,10 @@
 "clips": 5,
 "group": "listened",
 "checked": 5,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.072,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1576,7 +1576,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.026,
-"mean": 0.013,
+"mean": 0.025,
 "done": true
 },
 {
@@ -1597,10 +1597,10 @@
 "clips": 15,
 "group": "listened",
 "checked": 15,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.033,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1612,7 +1612,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.019,
-"mean": 0.006,
+"mean": 0.009,
 "done": true
 },
 {
@@ -1633,10 +1633,10 @@
 "clips": 5,
 "group": "listened",
 "checked": 5,
-"flagged": 4,
+"flagged": 1,
 "broken": 0,
-"worst": 0.4,
-"mean": 0.21,
+"worst": 0.167,
+"mean": 0.125,
 "done": true
 },
 {
@@ -1645,10 +1645,10 @@
 "clips": 6,
 "group": "listened",
 "checked": 6,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.062,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1681,10 +1681,10 @@
 "clips": 6,
 "group": "listened",
 "checked": 6,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.042,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1696,7 +1696,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.074,
-"mean": 0.015,
+"mean": 0.018,
 "done": true
 },
 {
@@ -1708,7 +1708,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.053,
-"mean": 0.026,
+"mean": 0.053,
 "done": true
 },
 {
@@ -1731,8 +1731,8 @@
 "checked": 9,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.019,
+"worst": 0.05,
+"mean": 0.025,
 "done": true
 },
 {
@@ -1741,10 +1741,10 @@
 "clips": 5,
 "group": "listened",
 "checked": 5,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.067,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1755,8 +1755,8 @@
 "checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": 0.143,
-"mean": 0.024,
+"worst": 0.024,
+"mean": 0.008,
 "done": true
 },
 {
@@ -1765,10 +1765,10 @@
 "clips": 9,
 "group": "listened",
 "checked": 9,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.086,
+"worst": 0.2,
+"mean": 0.097,
 "done": true
 },
 {
@@ -1777,10 +1777,10 @@
 "clips": 10,
 "group": "listened",
 "checked": 10,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.033,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1792,7 +1792,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.125,
-"mean": 0.058,
+"mean": 0.054,
 "done": true
 },
 {
@@ -1801,10 +1801,10 @@
 "clips": 10,
 "group": "listened",
 "checked": 10,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.375,
-"mean": 0.062,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1815,8 +1815,8 @@
 "checked": 7,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.03,
+"worst": 0.083,
+"mean": 0.042,
 "done": true
 },
 {
@@ -1827,8 +1827,8 @@
 "checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": 0.143,
-"mean": 0.029,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -1852,7 +1852,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.071,
-"mean": 0.014,
+"mean": 0.038,
 "done": true
 },
 {
@@ -1864,7 +1864,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.018,
-"mean": 0.004,
+"mean": 0.018,
 "done": true
 },
 {
@@ -1876,7 +1876,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.04,
-"mean": 0.004,
+"mean": 0.01,
 "done": true
 },
 {
@@ -1887,8 +1887,8 @@
 "checked": 6,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.033,
+"worst": 0.071,
+"mean": 0.035,
 "done": true
 },
 {
@@ -1912,7 +1912,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.091,
-"mean": 0.018,
+"mean": 0.026,
 "done": true
 },
 {
@@ -1933,10 +1933,10 @@
 "clips": 4,
 "group": "listened",
 "checked": 4,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.167,
-"mean": 0.042,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -2017,10 +2017,10 @@
 "clips": 4,
 "group": "listened",
 "checked": 4,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.062,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -2055,8 +2055,8 @@
 "checked": 5,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.025,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -2065,10 +2065,10 @@
 "clips": 4,
 "group": "listened",
 "checked": 4,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.222,
-"mean": 0.06,
+"worst": 0.019,
+"mean": 0.019,
 "done": true
 },
 {
@@ -2079,8 +2079,8 @@
 "checked": 8,
 "flagged": 0,
 "broken": 0,
-"worst": 0.143,
-"mean": 0.018,
+"worst": 0.0,
+"mean": 0.0,
 "done": true
 },
 {
@@ -2091,8 +2091,8 @@
 "checked": 26,
 "flagged": 0,
 "broken": 0,
-"worst": 0.111,
-"mean": 0.014,
+"worst": 0.071,
+"mean": 0.011,
 "done": true
 },
 {
@@ -2101,10 +2101,10 @@
 "clips": 39,
 "group": "listened",
 "checked": 39,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.02,
+"worst": 0.1,
+"mean": 0.013,
 "done": true
 },
 {
@@ -2116,7 +2116,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.182,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -2128,7 +2128,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.167,
-"mean": 0.018,
+"mean": 0.017,
 "done": true
 },
 {
@@ -2140,7 +2140,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.167,
-"mean": 0.023,
+"mean": 0.024,
 "done": true
 },
 {
@@ -2152,7 +2152,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.182,
-"mean": 0.025,
+"mean": 0.024,
 "done": true
 },
 {
@@ -2161,10 +2161,10 @@
 "clips": 50,
 "group": "listened",
 "checked": 50,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
-"worst": 0.375,
-"mean": 0.029,
+"worst": 0.167,
+"mean": 0.02,
 "done": true
 },
 {
@@ -2173,10 +2173,10 @@
 "clips": 33,
 "group": "listened",
 "checked": 33,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.2,
-"mean": 0.019,
+"worst": 0.111,
+"mean": 0.015,
 "done": true
 },
 {
@@ -2185,10 +2185,10 @@
 "clips": 45,
 "group": "listened",
 "checked": 45,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.016,
+"worst": 0.062,
+"mean": 0.008,
 "done": true
 },
 {
@@ -2197,10 +2197,10 @@
 "clips": 61,
 "group": "listened",
 "checked": 61,
-"flagged": 10,
+"flagged": 4,
 "broken": 0,
 "worst": 0.2,
-"mean": 0.051,
+"mean": 0.047,
 "done": true
 },
 {
@@ -2209,10 +2209,10 @@
 "clips": 62,
 "group": "listened",
 "checked": 62,
-"flagged": 7,
+"flagged": 2,
 "broken": 0,
-"worst": 0.5,
-"mean": 0.054,
+"worst": 0.417,
+"mean": 0.036,
 "done": true
 },
 {
@@ -2221,10 +2221,10 @@
 "clips": 55,
 "group": "listened",
 "checked": 55,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.25,
-"mean": 0.024,
+"worst": 0.115,
+"mean": 0.02,
 "done": true
 },
 {
@@ -2235,8 +2235,8 @@
 "checked": 52,
 "flagged": 0,
 "broken": 0,
-"worst": 0.125,
-"mean": 0.009,
+"worst": 0.091,
+"mean": 0.008,
 "done": true
 },
 {
@@ -2248,7 +2248,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.125,
-"mean": 0.017,
+"mean": 0.022,
 "done": true
 },
 {
@@ -2257,10 +2257,10 @@
 "clips": 59,
 "group": "listened",
 "checked": 59,
-"flagged": 4,
+"flagged": 0,
 "broken": 0,
-"worst": 1.0,
-"mean": 0.048,
+"worst": 0.1,
+"mean": 0.014,
 "done": true
 },
 {
@@ -2272,7 +2272,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.054,
-"mean": 0.007,
+"mean": 0.008,
 "done": true
 },
 {
@@ -2281,10 +2281,10 @@
 "clips": 54,
 "group": "listened",
 "checked": 54,
-"flagged": 3,
+"flagged": 1,
 "broken": 0,
-"worst": 0.5,
-"mean": 0.033,
+"worst": 0.2,
+"mean": 0.022,
 "done": true
 },
 {
@@ -2293,10 +2293,10 @@
 "clips": 28,
 "group": "listened",
 "checked": 28,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 2.5,
-"mean": 0.107,
+"worst": 0.059,
+"mean": 0.009,
 "done": true
 },
 {
@@ -2317,10 +2317,10 @@
 "clips": 15,
 "group": "listened",
 "checked": 15,
-"flagged": 2,
+"flagged": 0,
 "broken": 0,
-"worst": 0.2,
-"mean": 0.045,
+"worst": 0.067,
+"mean": 0.031,
 "done": true
 },
 {
@@ -2377,10 +2377,10 @@
 "clips": 48,
 "group": "listened",
 "checked": 48,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.625,
-"mean": 0.019,
+"worst": 0.033,
+"mean": 0.006,
 "done": true
 },
 {
@@ -2844,12 +2844,12 @@
 "language": "Old East Slavic",
 "clips": 13,
 "group": "listened",
-"checked": 13,
-"flagged": 1,
+"checked": 12,
+"flagged": 0,
 "broken": 0,
-"worst": 0.254,
-"mean": 0.091,
-"done": true
+"worst": 0.143,
+"mean": 0.077,
+"done": false
 },
 {
 "id": "slovo-part5",
@@ -2929,10 +2929,10 @@
 "clips": 53,
 "group": "listened",
 "checked": 53,
-"flagged": 28,
+"flagged": 25,
 "broken": 0,
-"worst": 0.556,
-"mean": 0.19,
+"worst": 0.4,
+"mean": 0.168,
 "done": true
 },
 {
@@ -2941,10 +2941,10 @@
 "clips": 79,
 "group": "listened",
 "checked": 79,
-"flagged": 37,
+"flagged": 35,
 "broken": 0,
-"worst": 0.556,
-"mean": 0.159,
+"worst": 0.4,
+"mean": 0.149,
 "done": true
 },
 {
@@ -3049,10 +3049,10 @@
 "clips": 66,
 "group": "listened",
 "checked": 66,
-"flagged": 32,
+"flagged": 29,
 "broken": 0,
-"worst": 0.556,
-"mean": 0.165,
+"worst": 0.271,
+"mean": 0.147,
 "done": true
 },
 {
@@ -3133,10 +3133,10 @@
 "clips": 82,
 "group": "listened",
 "checked": 82,
-"flagged": 41,
+"flagged": 40,
 "broken": 0,
-"worst": 0.556,
-"mean": 0.157,
+"worst": 0.295,
+"mean": 0.152,
 "done": true
 },
 {
@@ -6013,10 +6013,10 @@
 "clips": 143,
 "group": "listened",
 "checked": 143,
-"flagged": 129,
+"flagged": 128,
 "broken": 0,
 "worst": 0.833,
-"mean": 0.307,
+"mean": 0.306,
 "done": true
 },
 {
@@ -6169,10 +6169,10 @@
 "clips": 149,
 "group": "listened",
 "checked": 149,
-"flagged": 14,
+"flagged": 3,
 "broken": 0,
-"worst": 0.444,
-"mean": 0.045,
+"worst": 0.25,
+"mean": 0.025,
 "done": true
 },
 {
@@ -7297,10 +7297,10 @@
 "clips": 108,
 "group": "listened",
 "checked": 108,
-"flagged": 83,
+"flagged": 82,
 "broken": 0,
 "worst": 0.842,
-"mean": 0.264,
+"mean": 0.262,
 "done": true
 },
 {
@@ -8032,7 +8032,7 @@
 "flagged": 52,
 "broken": 0,
 "worst": 0.552,
-"mean": 0.24,
+"mean": 0.242,
 "done": true
 },
 {
@@ -8137,10 +8137,10 @@
 "clips": 47,
 "group": "listened",
 "checked": 47,
-"flagged": 46,
+"flagged": 45,
 "broken": 0,
-"worst": 4.375,
-"mean": 0.466,
+"worst": 0.784,
+"mean": 0.381,
 "done": true
 },
 {
@@ -8740,7 +8740,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.345,
-"mean": 0.022,
+"mean": 0.023,
 "done": true
 },
 {
@@ -10156,7 +10156,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.171,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -11860,7 +11860,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.2,
-"mean": 0.02,
+"mean": 0.021,
 "done": true
 },
 {
@@ -11917,10 +11917,10 @@
 "clips": 108,
 "group": "listened",
 "checked": 108,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
 "worst": 0.294,
-"mean": 0.021,
+"mean": 0.019,
 "done": true
 },
 {
@@ -11941,10 +11941,10 @@
 "clips": 174,
 "group": "listened",
 "checked": 174,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
-"worst": 0.2,
-"mean": 0.017,
+"worst": 0.182,
+"mean": 0.016,
 "done": true
 },
 {
@@ -11965,10 +11965,10 @@
 "clips": 147,
 "group": "listened",
 "checked": 147,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
-"worst": 0.222,
-"mean": 0.014,
+"worst": 0.158,
+"mean": 0.013,
 "done": true
 },
 {
@@ -11992,7 +11992,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.105,
-"mean": 0.018,
+"mean": 0.019,
 "done": true
 },
 {
@@ -12052,7 +12052,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.105,
-"mean": 0.013,
+"mean": 0.014,
 "done": true
 },
 {
@@ -12112,7 +12112,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.133,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -12121,7 +12121,7 @@
 "clips": 251,
 "group": "listened",
 "checked": 251,
-"flagged": 3,
+"flagged": 2,
 "broken": 0,
 "worst": 0.25,
 "mean": 0.019,
@@ -12169,10 +12169,10 @@
 "clips": 130,
 "group": "listened",
 "checked": 130,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.2,
-"mean": 0.017,
+"worst": 0.095,
+"mean": 0.016,
 "done": true
 },
 {
@@ -12181,10 +12181,10 @@
 "clips": 146,
 "group": "listened",
 "checked": 146,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
-"worst": 0.444,
-"mean": 0.021,
+"worst": 0.152,
+"mean": 0.018,
 "done": true
 },
 {
@@ -12208,7 +12208,7 @@
 "flagged": 5,
 "broken": 0,
 "worst": 0.333,
-"mean": 0.021,
+"mean": 0.022,
 "done": true
 },
 {
@@ -12253,10 +12253,10 @@
 "clips": 107,
 "group": "listened",
 "checked": 107,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.4,
-"mean": 0.022,
+"worst": 0.13,
+"mean": 0.017,
 "done": true
 },
 {
@@ -12340,7 +12340,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.136,
-"mean": 0.021,
+"mean": 0.02,
 "done": true
 },
 {
@@ -12469,10 +12469,10 @@
 "clips": 54,
 "group": "listened",
 "checked": 54,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.333,
-"mean": 0.015,
+"worst": 0.121,
+"mean": 0.009,
 "done": true
 },
 {
@@ -12481,10 +12481,10 @@
 "clips": 90,
 "group": "listened",
 "checked": 90,
-"flagged": 2,
+"flagged": 1,
 "broken": 0,
 "worst": 0.231,
-"mean": 0.019,
+"mean": 0.017,
 "done": true
 },
 {
@@ -12652,7 +12652,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.036,
-"mean": 0.012,
+"mean": 0.013,
 "done": true
 },
 {
@@ -13360,7 +13360,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.052,
-"mean": 0.014,
+"mean": 0.015,
 "done": true
 },
 {
@@ -13480,7 +13480,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.211,
-"mean": 0.027,
+"mean": 0.028,
 "done": true
 },
 {
@@ -13552,7 +13552,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.147,
-"mean": 0.018,
+"mean": 0.019,
 "done": true
 },
 {
@@ -13708,7 +13708,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.095,
-"mean": 0.018,
+"mean": 0.019,
 "done": true
 },
 {
@@ -13720,7 +13720,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.065,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -13792,7 +13792,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.125,
-"mean": 0.011,
+"mean": 0.012,
 "done": true
 },
 {
@@ -13864,7 +13864,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.138,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -13924,7 +13924,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.074,
-"mean": 0.02,
+"mean": 0.021,
 "done": true
 },
 {
@@ -13996,7 +13996,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.089,
-"mean": 0.018,
+"mean": 0.019,
 "done": true
 },
 {
@@ -14008,7 +14008,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.072,
-"mean": 0.017,
+"mean": 0.018,
 "done": true
 },
 {
@@ -14020,7 +14020,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.092,
-"mean": 0.016,
+"mean": 0.017,
 "done": true
 },
 {
@@ -15292,7 +15292,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.2,
-"mean": 0.056,
+"mean": 0.059,
 "done": true
 }
 ]

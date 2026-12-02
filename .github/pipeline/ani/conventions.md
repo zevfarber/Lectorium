@@ -7,7 +7,7 @@ lemma spellings, glosses and renderings. Background: project docs `claude/egypti
 glyph / morph model) and `claude/egyptian-audio-status.md` (the pronunciation convention).
 
 Owner's order (2026-11-16): the rest of Spell 125 first — its introduction and its rubric — then the papyrus
-from Plate I to the end. 51 parts (`parts.json`), one of them a marked supplement.
+from Plate I to the end. 50 parts (`parts.json`), one of them a marked supplement.
 
 ## What is Ani's text
 Budge prints three things in the same hieroglyphic type; only the first is the papyrus:

@@ -2858,3 +2858,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The print opens the night by retelling the previous night's close in the third person ("that she said: and where is this beside what I shall tell you …"), then the king says "Finish your story" and she begins again. Translated as printed, with a note.
 - Emended: none.
 - Kept as printed with a note: P1059L04 فأنسرّت (hamza printed on the alif of insarra); P1058L21 فحضرت (fem. verb with ṭaʿām); P1059L11 بالاشعارَ (printed fatḥa after bi-); P1059L18 المغنى (read al-mughannā, 'the setting'; likely, not certain); P1059L23 لتستر (2nd-person li- of command); run-together لايكون, وانماهي, ذوادب, لوكنت, مالم. Nothing waits on the owner.
+
+## Night 281 (P1060L03–P1061L07, published 2026-12-03, unattended)
+- Library label: `Night 281 · Isḥāq al-Mawṣilī, continued`; title/titleEn as Nights 279–280. The night opens by repeating the lady's parting words from Night 280 (the print's recap, with الجارية).
+- Emended (emend.json, 1): P1061L06 عنيقا→عنيفا (ق for ف; ḥamalūnī ḥamlan ʿanīfan).
+- Kept as printed with a note: P1061L05 فما نُكْرَةٌ معرفته (printed pointing kept, read 'knowing him would be no unwelcome thing'; fa-mā nakrahu maʿrifatahu named as an alternative); P1061L03 اَطُفيلي (printed fatḥa on the interrogative alif, hamza supplied); اي والله read ī wa-Allāhi; run-together لايصبر, ماكنت, مايحصل, لابدّ, ماتصفه. Nothing waits on the owner.

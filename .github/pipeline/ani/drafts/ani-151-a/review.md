@@ -83,3 +83,57 @@ Checked:
 - **Known but too narrow (__broaden__):** `ḥwn` (to fan (?), with the wing H5; Budge: ḥun, "waft"). `sꜣq`, `psš`, `rd`, `ksi`, `iḫ`, `ṯbt`, `int`, `ḥꜣty` and `wdi` are adequate.
 
 Counts (pass 1): major 0, minor 11, style 7.
+
+## Pass 2
+
+Checked fresh, without relying on pass 1. Unit numbers are the draft's (U0–U21); word numbers are the draft's (w0–w107).
+
+- **Signs, morph, q (by script):** the concatenated glyph codes of units.json equal the packet's sequence, 351 signs, before and after this pass. Every word's morph covers all of its glyphs exactly once. Every q uses exactly the indices 0…n-1 of its word. Every q matches the packet word by word, apart from the two re-indexed places: the w7 split ḥwn·n·i | (n)·k (`0-1-2:3-4:5` and none) and the sḫr·n join (`0:1-2-3-4`).
+- **Rubric and restored:** the flags are exactly the packet's. Rubric is on ḏd in at packet w0–1, w34–35 and w88–89. Restored is on N35 and A1 of sꜣq·n·i, the V31 of ṯbty·k, and the A1 of ꜣny in the IV heading. The notes of U0, U7 and U17 say red. The notes of U3, U5 and U17 say restored.
+- **Glyph roles and tr:** every word was checked against its reading and against the published codings by grep over ani-*.json: ꜣst, wsir, ꜣny, nbt-ḥwt (as ani-134), tmw (as ani-017-b), mḥyt (as ani-015-a), nfw (as ani-018-introduction), šrt (as ani-084), ḫftyw·k (as ani-015-a), ẖr, tꜣwy, ḥꜣ / ḥꜣ·k, rr (V10 r + r, as ani-018-b, ani-147), ṯs (as ani-017-c, ani-084), im·sn, int, iw·i, ink, rdi·n·i, di·i, smꜣꜥ-ḫrw, nṯrw, sw. O34 is tr z throughout. Every det has empty tr. Every comp repeats a consonant its sign carries. A written but unread letter keeps `phon` with its tr (G1 in ḫftyw·k, X1 in wd·kwi, G43 in psš·k), as the house does. No change.
+- **Readings against signs and Budge:** every departure from Budge is argued in its note: fnḏ, mḥyt singular, ḥꜣty, ṯbty, psš, the ·kwi forms, iḫ, ks, šꜥy and rdwy. One unargued gap was found, nṯrw (see Changes).
+- **Grammatical labels:** every label in every note was checked and found sound. They are:
+  - sḏm·f of ii, and wn·i after a verb of motion;
+  - the sḏm·n·f forms;
+  - rdi + sḏm·f;
+  - the passive sḏm·f, written like the active;
+  - the statives ḫr, ks, wsr·tw, psš·kwi and wd·kwi, with 2nd person ·tw;
+  - the feminine participle prt agreeing with mḥyt;
+  - the infinitives nis·k, smꜣꜥ-ḫrw, ḫsf and wdt (wdt is the 3ae-inf. infinitive in t);
+  - dependent pronoun before noun subject;
+  - n sḏm·f as the past negation (house rule);
+  - ink + iw·i + sḏm·f.
+- **l and i:** `l` was checked word by word, and `i` against `l` for sense and force. Supplied words are in parentheses. The emendations are translated as read, as the misprints rule asks. No change was needed.
+- **Budge and modern wording:** `l` and `i` have none. The about, though, had Budge's "the valley of the tomb" (see Changes).
+- **Unsupported claims:** the about and every note were read for claims that neither the text nor the packet supports. Pass 1's two items (the about's "around the mummy" and U0's "beside their figures") are fixed here. Three more of the same kind were found: the bier in U8, the "valley of the tombs" and "the dark" in U14, and the sand on the tomb floor in U15.
+- **Names, say, house renderings:** Isis, Osiris, Nephthys, Ani, Nut, Ptah and Atum are as published. The say forms match the published forms where a precedent exists: iieni, redieni, dii, inek, iui, imsen, tawy, khefetyuek, sekheren, reduy, inet, ha, hak, Atum, mehyt, nefu, sheret(y). "Said by N" is used for ḏd in N. iw·i is "(iw)-I" in `l`, Wsir N is "the-Osiris · N", and "true of voice" is used throughout.
+- **Gloss:** every entry in gloss.json was checked against the text, the grammar and the format of known-lemmas.json. Both __broaden__ values begin with the old entry copied whole (checked by script), followed by " · ". Every lemma in units.json is either in known-lemmas.json or in gloss.json. Only tkꜣ and šꜥy are new.
+
+### Changes — units
+
+- **about · about · minor:** "the guardians who stand around the mummy" described a scene that the text and the packet do not give. "from the valley of the tomb" was Budge's English. Done: "gods and other guardians of the dead each speak a few lines of protection to him", and "a flame that drives the enemy back from the valley".
+- **U0 · n · minor:** "short speeches … are written beside their figures around the mummy" made a claim about the vignette that the packet does not support. Done: "it is made of short speeches by the gods and other guardians of the dead, each a promise of protection."
+- **U6 (w34 nṯrw) · n · minor:** the reading is the plural "the gods", but the signs are the flag, the god and one stroke (Z1). The plural is not written, and the note did not say where it comes from. Done: the note says no plural strokes are written (one reader saw Z3) and that the plural is taken from the sense, with Budge (neteru).
+- **U8 · n · minor:** "goes about the bier as a mourner and a guard" brought in a bier that the text does not mention. Done: "mourns her brother and guards him."
+- **U15 · n · minor:** "Sand was strewn on the floor of the tomb." is a claim that neither the text nor the packet supports. Done: the sentence is struck. The note now ends on the doubt.
+- **U14 · n · style:** "the desert valley of the tombs" was close to Budge's phrase and added a claim. Done: "int 'valley, wadi' (Budge: …)". "The flame keeps the dark and its dangers away" was also unsupported. Done: "The flame guards the dead by driving his enemy back."
+
+No sign, role, tr, q, morph, reading, say, `l` or `i` was changed. The sign sequence was re-verified after the edits: 351, identical.
+
+### Changes — gloss
+
+- **tkꜣ · entry · minor:** "written with t and a brazier sign … the ꜣ may be unwritten" described this part's spelling, and it left out the k. Done: "tkꜣ — flame, torch (noun m.; with the brazier as classifier; Budge: teka)".
+- **šꜥy · entry · minor:** "written with š, the two strokes y, the arm ꜥ and three grains" spelled out this occurrence. Done: "šꜥy — sand (noun; with grains of sand as classifier; Budge: śāi)".
+- **__broaden__ ḥwn · new sense · minor:** the new sense had three faults. It quoted this part's form ("ḥwn·n·i 'I have fanned'"). It used Budge's "waft" as a house meaning. It joined a homograph with "also", although "fan" is not the noun "youth" or the verb "be young". Done: the old entry is kept whole, followed by " · a second word of the same spelling: to fan (?) (verb; written with the wing as classifier, from which the sense is guessed; Budge: ḥun)".
+- **__broaden__ ḥꜣty · new sense · minor:** the new sense quoted a coined form "(ḥty)" and did not mark the reading as doubtful. Done: the old entry is kept whole, followed by " · also written phonetically, without the ꜣ, with the lungs and windpipe (F36) as classifier (a doubtful reading; Budge: ḥeti, 'lungs')".
+
+### Rulings on findings refused
+
+- **U7 "Said by Nephthys (to) the Osiris Ani":** I considered translating what stands, as U17 does. Refused: the speech's "my brother Osiris" fixes the speaker, the note gives the construction as doubtful, and pass 1's ruling holds.
+- **say `ii-i` for ii·i:** the hyphen has no published precedent, and nothing contradicts it either. A plain `iii` would be unreadable. Kept.
+- **n + stative (n psš·kwi, n wd·kwi):** both are kept as the drafter and pass 1 read them, marked doubtful in `l` / `i`. The construction is unusual, but nothing in the signs gives a better reading. No note added.
+- **U4 "one of the company of Osiris", U10 "the authority of a king", U3 and U19 Seth myth:** these are background sentences of the kind the conventions allow ("the religious background in a sentence"), and they do not claim anything about this plate. Kept.
+- **D1 "back of a head" in U8:** this is the published wording (Spells 17 and 22). Kept.
+- **ḥꜣty broaden dropped entirely?** Considered, since pass 1 found the entry adequate. Refused: the known entry says "written with the forepart of a lion", which this writing contradicts, so a spelling note is needed. It is kept, made general and marked doubtful.
+
+Counts (pass 2): units — major 0, minor 5, style 1; gloss — major 0, minor 4, style 0.

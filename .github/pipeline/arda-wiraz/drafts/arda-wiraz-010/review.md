@@ -49,3 +49,33 @@ Counts: major 3 (3, 4, 8); minor 11 (1, 2, 5, 6, 7, 9, 10, 12, 13, 14, 15); styl
 - **§17.12 note: "prajñu 'bow-legged'"; Haug writes only "compare Sans. prajnu".** Refused. That is the Sanskrit word's sense, and Haug's own rendering ("bandy-legged") agrees.
 - **§17.25 `t` "ē" carries no (?).** Refused. `t` never carries (?). `l`, `i` and the note mark the word uncertain.
 - **Advisory.** Checked and kept. The lede is one plain sentence naming the whore image. The "more" gives the chapter 4 context and warns that chapters 18 onward are more violent and sexually explicit. That meets conventions.md, "Hell".
+
+## Pass 2
+
+I re-read units.json whole after pass 1: every t/w/l/i/n. I searched `l` and `i` again by script for 4-word sequences of Haug's English and for his distinctive words (angel, pious, profligate, tremulous, avaricious, unholy, execration, footstep, gaping, spotted, hideous, noxious, mischief, distress). I checked all 63 gloss entries and the 2 broadenings against the text, against glossary-base.json, and against the notes' (?) marks.
+
+Coverage: every lowercased `t` form is either in glossary-base.json or in gloss.json. No gloss key is missing from `t`, and no new key repeats a base entry.
+
+Script: /tmp/claude-0/-home-user-Lectorium/7685cb10-f1f1-5600-ba15-6aab7581e90d/scratchpad/aw10/pass2.py. units.json needed no further change.
+
+### Changes
+1. srōš · gloss · minor · "the angel of obedience and guide of the soul". "Angel" is Haug's 1872 word for a yazad. The work renders yazad as "god", and the base entry srōš-ahlaw already says "Srōš 'Obedience', the god who guides the soul". · Changed to "Srōš — Srōš ('Obedience'), the god who guides the soul".
+2. murd · gloss · minor · The present stem was given as mir-. The stem is mīr-, with a long vowel. · Changed to "murdan, mīr- — to die (past: 'died')".
+3. zīwist · gloss · minor · The infinitive was given as zīstan. The form here is zīwist, so its infinitive is zīwistan, which is how the base entry zīwišn already names it. · Changed to "zīwistan, zīw- — to live (past: 'lived')".
+4. gazwand · gloss · minor · The entry labelled the form "present 3 pl.". gazwand has no present plural ending (-ēnd). The text and note mark the form uncertain and take it only in that sense. · Changed to "gazwand (?) — taken as a verb of cursing, 'they curse', from the stem gaz- 'bite, curse'; the form is uncertain".
+5. padīriftārīh · gloss · minor · "Abstract noun in -īh, from padīriftan" skipped the agent noun the word is built on. · Changed to "(padīriftār 'receiver, host', from padīriftan 'to receive', + -īh)".
+6. ka · gloss (__broaden__) · minor · The broadening was not needed. The base entry's "when" already covers ka … būd ham, which chapter 4 uses in the same pattern under that entry. The added example also tied the entry to one passage. · Broadening removed.
+
+Counts: major 0, minor 6, style 0.
+
+### Checked and accepted
+- Verb stems: gīram → griftan, gīr- ✓; paywast → paywastan, paywand- ✓; bast → bastan, band- ✓ (matches the word-sign ASLWN- confirmed in pass 1).
+- (?) is on the entry for every word the text marks uncertain: lūtag, wišādag, frāz-zānūg (added to the text in pass 1, already in its entry), abāz-kūn, akanārag-darīm, darīm, wadag, payūš, afrawāft, afrawāftīgtar, drafšnīg, drafšnīgtar, ē, gazwand. No entry carries (?) for a word the text leaves certain.
+- No entry says how a word is written. dēn's broadening repeats the base entry whole, then adds " · " and the new reading, which is general ("the soul's own religion, its conscience").
+- Comparatives and superlatives are entered under the positive with -tar/-tom (gandag, rēman, zišt, sahmgōn, drafšnīg, abāxtar, afrawāftīg, bazag-ēwēn), as in earlier parts. Plurals are handled the same way (wehān, arzānīgān).
+- units.json, re-read: no phrase of Haug's English is left in `i` beyond the house renderings refused in pass 1. Every grammatical label in the notes agrees with its form.
+
+### Findings refused
+- **`l`/`i` "gaping(?)" (wišādag) and `l` "endlessly-spotted(?)" share single words with Haug's English.** Refused. They are single-word senses, marked uncertain, and the note credits them to Haug. No phrase of his survives.
+- **dādār "(dād- 'create' + -ār)": dād- is the past stem.** Refused. Agent nouns in -ār are built on the past stem (kardār, dādār), so the analysis is right.
+- **duš-humat etc. "(duš- 'evil' + humat 'good thought')" reads oddly.** Refused. It is the true analysis: duš- is put in front of the Avestan compound as a whole, and the note says the same.

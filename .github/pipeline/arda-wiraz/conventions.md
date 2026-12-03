@@ -101,7 +101,7 @@ The usual transliteration, one group per word of `t`:
   | latamman | LTME | ēdar | | rabâ | LBA | wuzurg |
   | lâlâ | LALA | ul | | yezbemûn- | YCBEN- | kāmistan, kām- |
   | sâtûn- | SGYTWN- | raftan, raw- | | matâ | MTA | deh |
-  | aînman | OYNE | čašm | | | | |
+  | aînman | OYNE | čašm | | asrûn- | ASLWN- | bastan, band- |
 
   A verb's word-sign takes Persian endings in small letters: -t / -st past (YHWWNt būd, YTYBWNst nišast),
   -d 3 pl. (YMRRWNd gōwēnd), -yt 3 sg. and 2 pl. (OZLWNyt šawēd), -m 1 sg., -ym 1 pl., -ʾt (YKOYMWNʾt ēstād).
@@ -130,7 +130,7 @@ Two layers as everywhere. Verb-final order kept in `l`; attached pronouns shown 
 rāy, kū, -īh, -išn, -īhā, -tar. Notes point out word-signs a reader of Hebrew or Aramaic will recognise,
 once each across the work (already done: ŠM, PWN, MYA, ZHBA, TWRA, KLYTA, BBA, ANŠWTA, MNDOM, MRYA, AYŠ, ŠDYA,
 GBRA, MNW, NPŠE, LKWM, ŠPYL, LGLE, YDE, AL, L; chapter 2: AHTE, AH, OBYDWN-, YNSBWN-, YWM, YDBHWN-, LOYŠE,
-HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-; chapter 3: HZYTWN-, LAWHL, LK, GDE, LBME, OHDWN-; chapter 4: LYLYA, SGDE, TME, LHYK; chapters 5–6: YHWWN-, YBLWN-, AYT, LOYT, MN, YMRRWN-, KLYTWN-; chapters 7–10: HNHTWN-, YTYBWN-, LA, YKOYMWN-, LBA, KBD, YATWN-; chapters 11–12: LALA, YCBEN-, SGYTWN-; chapters 13–14: YHSNN-, ZNE, MDMEN-, BYN, YKTLWN-; chapters 15–16: MTA, OYNE, YHYTYWN-, BOYHWN-, YDOYTWN-, AHL, OZLWN-, YHMTWN-).
+HLLWN-, DKYA, MLE, HLMWN-, ŠBKWN-; chapter 3: HZYTWN-, LAWHL, LK, GDE, LBME, OHDWN-; chapter 4: LYLYA, SGDE, TME, LHYK; chapters 5–6: YHWWN-, YBLWN-, AYT, LOYT, MN, YMRRWN-, KLYTWN-; chapters 7–10: HNHTWN-, YTYBWN-, LA, YKOYMWN-, LBA, KBD, YATWN-; chapters 11–12: LALA, YCBEN-, SGYTWN-; chapters 13–14: YHSNN-, ZNE, MDMEN-, BYN, YKTLWN-; chapters 15–16: MTA, OYNE, YHYTYWN-, BOYHWN-, YDOYTWN-, AHL, OZLWN-, YHMTWN-; chapter 17: ASLWN-, YHBWN-, NYŠE).
 
 House renderings: ahlaw "righteous"; druwand "wicked"; Gannāg Mēnōg "the Foul Spirit" (`i`: "the Evil
 Spirit"); gizistag "accursed"; dēn "religion"; yazdān "the gods"; mēnōg "spirit, spirit world"; dušox "hell";

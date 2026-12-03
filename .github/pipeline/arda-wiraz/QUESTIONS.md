@@ -90,3 +90,12 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Present 3 pl. read where Haug prints plain d (rawēnd, ēstēnd, kunēnd, hilēnd), by his ḍ/d distinction.
 - Spellings from the system, not checked letter by letter on n140–n145: špʾnʾn, cʾhl-pʾd, nkʾs, gwlg, dwzd, sthmbk, hngʾm, gyʾh, gwšn, swtyh, yʾmk, bʾlšn, bwp, dwtk-mʾn, ʾpʾtʾnyh, hʾnyk, wlc, ʾngʾlynd, cʾšytʾlʾn, wzlgtwm, pʾhlwm, splm, syryh, lwt, scdgwn, tʾl, lnck, ʾls, šywn, mwdk, glystn', lycynd, ʾpzʾyt, km.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-03 · readings left open in chapter 17
+- §17.12 frāz-zānūg: written plʾc-yʾnwk after the type on n147 (the second element starts with the letter of jih, fitting Haug's frâz-jânûk), read with the dictionary's z; marked (?).
+- §17.12 ǰeh written yh: yh or yyh cannot be told apart at the print size.
+- §17.20 ASLWN- bastan, band- (Haug asrûnḍ): identified from Haug's Roman, the sense and the type; added to the table.
+- §17.25 ē ×3 (Haug aê, ʾy) "this" (?); §17.26 gazwand (Haug gazavand) "they curse" (?), form uncertain.
+- Uncertain readings and senses: lūtag, wišādag, abāz-kūn, akanārag-darīm / darīm (Haug's alternative "sealed" in the note), wadag, payūš, afrawāft, drafšnīg (Haug's footnote variant garzišnīg in the note).
+- Spellings built from Haug's letters with dictionary defaults, not checked letter by letter on n145–n150 (full list in drafts/arda-wiraz-010/review.md and the drafter's report): e.g. TNYDc, wʾt-1, bck-ʾdwyn', ʾpʾlwn', ʾhlwb'-dʾt, ptyrptʾlyh, dwš-hmpwrskyh, dyl-gcšnyh.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

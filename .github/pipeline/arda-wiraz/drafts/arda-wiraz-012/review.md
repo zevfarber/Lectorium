@@ -61,3 +61,35 @@ Counts: major 4 (1, 2, 3, 4); minor 14 (5, 7–19); style 1 (6).
 ### Left open
 - APWN- (puxtan) and ŠWCLWN- (appurdan): the letters come from Haug's Roman. The type cannot be read letter by letter at this resolution.
 - did (TNYD) remains open, as in conventions.md.
+
+## Pass 2
+
+I re-read units.json whole after pass 1, field by field (t/w/l/i/n), with the advisory, and again checked the notes I had changed and every (?) reading. I checked all 56 gloss entries against the text and the notes' (?) marks, and against glossary-base.json. I also checked by script that every lowercased `t` form is either in glossary-base.json or in gloss.json. None is missing, no gloss key is absent from `t`, no new key repeats a base entry, and no entry states a spelling. Script: /tmp/claude-0/-home-user-Lectorium/3fc016c4-7335-586c-b329-4d200089e5fe/scratchpad/aw12/pass2.py.
+
+### Changes
+1. mīram · gloss · major · The entry was filed under "mīrdan", a form that does not exist, and gave the ending as "-ām/-am". · Changed to "murdan, mīr- — to die (present 1 sg.: 'I die')", the house lemma.
+2. 27.6–27.7 · l, i, n · minor · appurd stood unmarked in `l` and `i`, although the note says its word-sign (Haug shôchrûnḍ) is not sure, and the gloss marked it (?). · Marked "robbed(?)" in `l`, `i` and the note, so the units and the gloss agree.
+3. appurd · gloss · minor · The entry had no lemma ("apparently a past stem"). · Changed to "appurdan, appar- — to rob, carry off by force (past: 'robbed') (?)".
+4. ǰūd · gloss · minor · The entry carried (?), but the units do not mark the word uncertain. Pass 1 found the reading supported by the type and by Haug's footnotes. · Changed to "ǰūdan — to chew, gnaw (past: 'chewed')".
+5. drāyān · gloss · minor · The entry carried (?), which the units do not, it had no present stem, and its form label was vague. · Changed to "drāyīdan, drāy- — … (participle in -ān: 'babbling')", without (?).
+6. abāyišnīg · gloss · minor · "'fit to be cherished'" was this part's `i` wording, which pins the entry to a line. · Removed.
+7. kasān · gloss · minor · "'persons, others'" was pinned to §24.7. · Changed to "'persons, people'".
+8. duzdīd · gloss · minor · The present stem was missing. · Changed to "duzdīdan, duzd-".
+9. sālār · gloss (__broaden__) · minor · The base entry has 'chief, commander, leader'. §26.5 needs a husband's standing over his wife. · Broadened: old entry + " · master, lord".
+10. wišād-dwārišnīg · gloss · style · dwārišn was glossed as plain "going". · Now "dwārišn 'going', of the wicked", in line with ēw-mōg-dwārišnīg and §1.11.
+
+Counts: major 1 (1); minor 8 (2–9); style 1 (10).
+
+### Checked and accepted
+- The glosser's lemmas from knowledge: paymūdan, paymāy- ✓; wizārdan, wizār- ✓; āwixtan, āwēz- ✓; puxtan, paz- ✓; frōxtan, frōš- ✓; kašīdan, kaš- ✓; menīdan, men- ✓; gumēxtan, gumēz- ✓; kandan, kan- ✓.
+- mēzišnīg and the two -dwārišnīg compounds are analysed correctly (-išn + -īg).
+- akanxt, dād-passoxīh and ās keep (?), as in the units.
+- Plurals in -ān are entered under the singular (tanān, zanān, xrafstarān, kasān), as in earlier parts.
+- Known entries that already cover this part's use: ēstād (after a participle), hišt, stānēnd, xward (drink), dāšt, abgand, garān, kē-šān, ēčand (with its (?)), did. These were not broadened.
+
+### Findings refused
+- **ǰūdan has no present stem.** Not supplied. I cannot give one with confidence, and inventing one is worse than leaving it out.
+- **dēw-yazagīh "yazag 'worshipping'".** Kept. It is a fair analysis of the letters, and no spelling is stated.
+
+### units.json, re-checked
+The pass-1 changes read correctly against the text. The (?) readings in the units are akanxt, dād-passoxīh, ās, appurd, and the word-sign letters APWN- and ŠWCLWN-, and each is stated in its note. Group counts are still equal to word counts in all 24 units.

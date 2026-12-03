@@ -106,3 +106,7 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Uncertain readings, marked (?): damag (§18.3), argand (§18.6), šōbēnd (§18.13, letters šwpnd without the y of -ēnd), asazāg (§18.13), kamār (§21.2). zofar taken as "deep" (§18.6), Haug's "jaws" in the note.
 - agazand (§18.2) written ʾgcnd like the settled gcwnd: the type shows none of the S-shaped z.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-012 (2026-12-03)
+- Two word-signs new to the work are read from Haug's Roman only; the letters could not be read stroke by stroke at the scan's resolution: affûn- (§22.3) written APWN- (?) "cook", and shôchrûn- (§27.7) written ŠWCLWN- (?) read appurdan "rob" (?). Decided meanwhile: both published with (?) and a note; settle against a better image if one is found.
+- ās (§27.6), Haug "wine", kept as ās(?); the type does not settle it. ēčand (§25.1) kept as the settled ʾycnd though the type shows two groups (as §6.2).

@@ -2836,3 +2836,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: none.
 - Kept as printed with a note: P1050L19 بحٰوة (doubtful; read bi-ḥayāti ʿudhrika, 'by the life of your excuse', against amattu; bi-ḥalāwati 'sweetness' named as the alternative — the owner may wish to rule it a misprint); P1049L14 verse لُذَّا (luzzā 'bound together' suggested in the note; a possible dropped/extra dot, left as printed because the verse is pointed and the reading is not certain); P1050L18 خفتَ بمارجوتَ (fatḥa printed; first person possible); P1050L21 لاّي and P1051L01 بعدّوك (shadda printed on the wrong letter; kept, the right one added); P1050L13 verse اَبْغَى; P1050L15 verse اللَّوْمِ; هذة, عاقله, حتي, يدى (spelling habits).
 - Nothing waits on the owner.
+
+## Night 277 (P1052L01–P1053L03, published 2026-12-03, unattended)
+- Library label: `Night 277 · ʿAbd Allāh ibn Abī Qilāba, continued`; title/titleEn as Night 276.
+- Emended: P1052L13 إعالى → أعالى (hamza set below the alif; a letter-level correction, since إ and أ are different letters in the bare text — the owner may prefer such a slip kept as printed with a note); P1052L19 بالحجار → بالحجاز (transcription had kept it as printed); P1053L01 والممك → والمسك.
+- Kept as printed with a note: السعيدان, اربها (wa-lam ara bihā), مابين, لاشك, بمارأيته ×2 (run-together words); عن ما; يسئله, شيأ, هى/فى (spelling habits); غُرُف pointed ghuruf by the print.
+- The note flags Muʿāwiya as 'caliph in the Ḥijāz' as loose history (he ruled from Damascus). Nothing waits on the owner.

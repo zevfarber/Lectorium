@@ -1,0 +1,5463 @@
+{
+ "id": "upanishad-isha",
+ "title": "ईशोपनिषत्",
+ "titleRead": "Īśopaniṣat",
+ "titleEn": "The Upanishads — Īśa Upaniṣad: The Lord Dwells in All This",
+ "work": "उपनिषदः",
+ "workEn": "The Upanishads",
+ "part": "Īśa Upaniṣad · The Lord Dwells in All This",
+ "language": "Sanskrit",
+ "langCode": null,
+ "script": "devanagari",
+ "numbering": "stanza",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (ईशोपनिषत्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. Collated against the GRETIL text of the Īśā in the Kāṇva recension (with Śaṅkara's commentary), in source/witness/; a note gives that text's reading wherever it differs in a word. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "sentences": [
+  {
+   "v": true,
+   "t": "॥ ईशोपनिषत् ॥",
+   "tr": "īśa-upaniṣat",
+   "words": [
+    {
+     "reading": "īśa-upaniṣat",
+     "glyphs": [
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      },
+      {
+       "s": "ईशोपनिषत्",
+       "tr": "īśa-upaniṣat"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "īśa",
+       "gloss": "lord, the Lord (first compound member; the Upanishad is named from its opening word īśā)",
+       "g": [
+        1
+       ]
+      },
+      {
+       "lemma": "upaniṣad",
+       "gloss": "Upanishad, secret teaching (nom. sg. upaniṣat, final -d devoiced to -t in pause; īśa + upaniṣat → īśopaniṣat, a + u fusing to o)",
+       "g": [
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "The Īśa Upaniṣad.",
+   "p": true,
+   "n": "The title of the text. Īśopaniṣat is īśa + upaniṣat, the a and u fusing to o; the Upanishad takes its name from its first word, īśā 'by the Lord', and is also called Īśāvāsya after its first two words."
+  },
+  {
+   "v": true,
+   "t": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥",
+   "tr": "om pūrṇam adaḥ pūrṇam idam pūrṇāt pūrṇam udacyate\npūrṇasya pūrṇam ādāya pūrṇam eva avaśiṣyate",
+   "words": [
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam adaḥ",
+     "glyphs": [
+      {
+       "s": "पूर्णमदः",
+       "tr": "pūrṇam adaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole, complete (past participle of pṝ 'fill'; nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "adas",
+       "gloss": "that, yonder (adaḥ: nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam idam",
+     "glyphs": [
+      {
+       "s": "पूर्णमिदं",
+       "tr": "pūrṇam idam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (nom. sg. neut.; final -m written as anusvāra before the next consonant)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇāt",
+     "glyphs": [
+      {
+       "s": "पूर्णात्",
+       "tr": "pūrṇāt"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (abl. sg. 'from the whole')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam udacyate",
+     "glyphs": [
+      {
+       "s": "पूर्णमुदच्यते",
+       "tr": "pūrṇam udacyate"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ud-añc",
+       "gloss": "to raise up, draw up (udacyate: present passive 3rd sg. 'is raised up, comes up'; the passive stem of añc is acya-)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇasya",
+     "glyphs": [
+      {
+       "s": "पूर्णस्य",
+       "tr": "pūrṇasya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (gen. sg. 'of the whole')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "pūrṇam ādāya",
+     "glyphs": [
+      {
+       "s": "पूर्णमादाय",
+       "tr": "pūrṇam ādāya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ā-dā",
+       "gloss": "to take, take away (ādāya: gerund 'having taken')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam eva avaśiṣyate",
+     "glyphs": [
+      {
+       "s": "पूर्णमेवावशिष्यते",
+       "tr": "pūrṇam eva avaśiṣyate"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "just, alone (indeclinable; eva + a- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ava-śiṣ",
+       "gloss": "to leave over (avaśiṣyate: present passive 3rd sg. 'is left over, remains')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Om. Full (is) that, full (is) this; from the full the full is raised up; of the full the full having taken, the full alone remains.",
+   "p": true,
+   "i": "Om. That is whole and this is whole. Out of the whole the whole arises. Take the whole from the whole, and the whole is what is left.",
+   "n": "The peace invocation of the Upanishads of the White Yajurveda, recited before and after the text; it is also Bṛhadāraṇyaka Upaniṣad 5.1.1. Every phrase is pūrṇam 'full, whole' with one other word: adaḥ 'that' and idam 'this', pūrṇāt 'from the whole' (ablative), pūrṇasya 'of the whole' (genitive), ādāya 'having taken' (a gerund), and two passives, udacyate 'is raised up' (ud-añc) and avaśiṣyate 'is left over'. In the Advaita reading 'that' is brahman beyond all conditions and 'this' is the same brahman appearing in name and form; drawing the one out of the other takes nothing away, and what remains is still the whole."
+  },
+  {
+   "v": true,
+   "t": "ॐ शांतिः शांतिः शांतिः ॥",
+   "tr": "om śāntiḥ śāntiḥ śāntiḥ",
+   "words": [
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Om. Peace, peace, peace.",
+   "p": true,
+   "n": "Śānti 'peace', written शांतिः with the anusvāra standing for the n of शान्तिः. It is said three times, traditionally to still the three kinds of trouble: those from one's own body and mind, those from other beings, and those from the powers above."
+  },
+  {
+   "v": true,
+   "t": "॥ अथ ईशोपनिषत् ॥",
+   "tr": "atha īśa-upaniṣat",
+   "words": [
+    {
+     "reading": "atha",
+     "glyphs": [
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      },
+      {
+       "s": "अथ",
+       "tr": "atha"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "atha",
+       "gloss": "now, here begins (indeclinable particle opening a work or section)",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "īśa-upaniṣat",
+     "glyphs": [
+      {
+       "s": "ईशोपनिषत्",
+       "tr": "īśa-upaniṣat"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "īśa",
+       "gloss": "lord, the Lord (first compound member; the Upanishad is named from its opening word īśā)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "upaniṣad",
+       "gloss": "Upanishad, secret teaching (nom. sg. upaniṣat, final -d devoiced to -t in pause; īśa + upaniṣat → īśopaniṣat, a + u fusing to o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Now the Īśa Upaniṣad.",
+   "p": true,
+   "i": "Here begins the Īśa Upaniṣad.",
+   "n": "Atha 'now' is the word that opens a work or a section. As often in headings, no sandhi is made between atha and īśa-."
+  },
+  {
+   "v": true,
+   "t": "ॐ ईशा वास्यमिदँ सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥",
+   "tr": "om īśā vāsyam idam sarvam yat kim ca jagatyām jagat\ntena tyaktena bhuñjīthāḥ mā gṛdhaḥ kasya svit dhanam",
+   "words": [
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "īśā",
+     "glyphs": [
+      {
+       "s": "ईशा",
+       "tr": "īśā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "īś",
+       "gloss": "lord, master, ruler (īśā: instr. sg. 'by the Lord')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vāsyam idam",
+     "glyphs": [
+      {
+       "s": "वास्यमिदँ",
+       "tr": "vāsyam idam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vas",
+       "gloss": "to dwell, inhabit; Śaṅkara takes vas 'to clothe, cover' (vāsya: gerundive 'to be dwelt in', for Śaṅkara 'to be covered'; nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (nom. sg. neut.; the Vedic candrabindu ँ marks the final -m nasalized before s-)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sarvam",
+     "glyphs": [
+      {
+       "s": "सर्वं",
+       "tr": "sarvam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sarva",
+       "gloss": "all, whole, every (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yat kim ca",
+     "glyphs": [
+      {
+       "s": "यत्किञ्च",
+       "tr": "yat kim ca"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "what, which (yat: nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "kim",
+       "gloss": "what (nom. sg. neut.; with ca makes the indefinite 'whatever'; -m + c- → -ñ c-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable; yat kiñca: 'whatever at all')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "jagatyām",
+     "glyphs": [
+      {
+       "s": "जगत्यां",
+       "tr": "jagatyām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "jagatī",
+       "gloss": "the moving world, the earth (loc. sg. 'in the moving world')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "jagat",
+     "glyphs": [
+      {
+       "s": "जगत्",
+       "tr": "jagat"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "jagat",
+       "gloss": "moving, what moves, a living thing (from gam 'go'; nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tena",
+     "glyphs": [
+      {
+       "s": "तेन",
+       "tr": "tena"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that, it (tena: instr. sg. 'by that, with that')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "tyaktena",
+     "glyphs": [
+      {
+       "s": "त्यक्तेन",
+       "tr": "tyaktena"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tyaj",
+       "gloss": "to leave, give up, renounce (tyakta: past participle; tyaktena instr. sg. neut. 'by what is given up', for Śaṅkara 'by renunciation')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bhuñjīthāḥ",
+     "glyphs": [
+      {
+       "s": "भुञ्जीथा",
+       "tr": "bhuñjīthāḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhuj",
+       "gloss": "to enjoy, eat; for Śaṅkara 'to protect' (pālayethāḥ, i.e. preserve yourself) (bhuñjīthāḥ: optative middle 2nd sg. 'you should enjoy'; -āḥ before a voiced consonant loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mā",
+     "glyphs": [
+      {
+       "s": "मा",
+       "tr": "mā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mā",
+       "gloss": "do not (prohibitive particle)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "gṛdhaḥ",
+     "glyphs": [
+      {
+       "s": "गृधः",
+       "tr": "gṛdhaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "gṛdh",
+       "gloss": "to covet, be greedy (gṛdhaḥ: aorist injunctive 2nd sg.; with mā 'do not covet')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kasya svit dhanam",
+     "glyphs": [
+      {
+       "s": "कस्यस्विद्धनम्",
+       "tr": "kasya svit dhanam"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kim",
+       "gloss": "who (kasya: gen. sg. 'whose, of whom')",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "svit",
+       "gloss": "pray, then (particle of question or doubt; -t + dh- → -d dh-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "dhana",
+       "gloss": "wealth, property (nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Om. By the Lord to-be-dwelt-in (is) this all, whatever (is) moving in the moving world. By that renounced you should enjoy; do not covet — whose, pray, (is) wealth?",
+   "ln": 1,
+   "i": "Om. All this is for the Lord to dwell in, whatever moves in this moving world. Enjoy it by letting it go, and do not covet: whose is wealth, after all?",
+   "n": "Īśā is the instrumental of īś 'lord'; vāsyam is a gerundive, 'to be dwelt in', with the Vedic candrabindu on idam (वास्यमिदँ) marking the final -m; jagatyāṃ jagat plays on one word, 'whatever moves in the moving (world)'. In the second line bhuñjīthāḥ is an optative, 'you should enjoy' (its -ḥ lost before m-), and mā gṛdhaḥ is the aorist injunctive that Sanskrit uses with mā for prohibitions. Śaṅkara takes vāsyam from vas 'to clothe': all this is to be covered over by the Lord, seen as nothing but the Self; tena tyaktena is 'by that renunciation', and kasya svid dhanam either asks 'whose is wealth?' or means 'do not covet anyone's wealth'. The whole Upanishad unfolds from this verse: the world is the Lord's, and one enjoys it only by giving it up. The ॐ before the verse is the reciter's, not part of the stanza."
+  },
+  {
+   "v": true,
+   "t": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥",
+   "tr": "kurvan eva iha karmāṇi jijīviṣet śatam samāḥ\nevam tvayi na anyathā itaḥ asti na karma lipyate nare",
+   "words": [
+    {
+     "reading": "kurvan eva iha",
+     "glyphs": [
+      {
+       "s": "कुर्वन्नेवेह",
+       "tr": "kurvan eva iha"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kṛ",
+       "gloss": "to do, make (kurvan: present participle nom. sg. masc. 'doing'; final -n after a short vowel doubles to -nn before a vowel)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "just, only (indeclinable; eva + iha → eveha, a + i fusing to e)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "iha",
+       "gloss": "here, in this world (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "karmāṇi",
+     "glyphs": [
+      {
+       "s": "कर्माणि",
+       "tr": "karmāṇi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karman",
+       "gloss": "act, work, ritual work (acc. pl. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "jijīviṣet śatam",
+     "glyphs": [
+      {
+       "s": "जिजीविषेच्छतँ",
+       "tr": "jijīviṣet śatam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "jīv",
+       "gloss": "to live (jijīviṣet: desiderative optative 3rd sg. 'one should wish to live'; -t + ś- → -c ch-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "śata",
+       "gloss": "a hundred (śatam: acc. sg. neut.; Vedic candrabindu for the final -m before s-)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "samāḥ",
+     "glyphs": [
+      {
+       "s": "समाः",
+       "tr": "samāḥ"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "samā",
+       "gloss": "year (acc. pl. fem.; accusative of time, 'for … years')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "evam",
+     "glyphs": [
+      {
+       "s": "एवं",
+       "tr": "evam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "evam",
+       "gloss": "thus, in this way (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "tvayi",
+     "glyphs": [
+      {
+       "s": "त्वयि",
+       "tr": "tvayi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tvam",
+       "gloss": "you (tvayi: loc. sg. 'in you, in your case')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na anyathā itaḥ asti",
+     "glyphs": [
+      {
+       "s": "नान्यथेतोऽस्ति",
+       "tr": "na anyathā itaḥ asti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "na",
+       "gloss": "not (indeclinable; na + a- → nā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anyathā",
+       "gloss": "otherwise, in another way (indeclinable adverb; anyathā + itaḥ → anyatheto, ā + i fusing to e)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "itas",
+       "gloss": "from this, than this (itaḥ: adverb in -tas; -aḥ + a- → -o with the a- dropped, marked by the avagraha ऽ)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "as",
+       "gloss": "to be (asti: present 3rd sg. 'there is')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na",
+     "glyphs": [
+      {
+       "s": "न",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "na",
+       "gloss": "not (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "karma",
+     "glyphs": [
+      {
+       "s": "कर्म",
+       "tr": "karma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karman",
+       "gloss": "act, work (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lipyate",
+     "glyphs": [
+      {
+       "s": "लिप्यते",
+       "tr": "lipyate"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lip",
+       "gloss": "to smear, stain (lipyate: present passive 3rd sg. 'is smeared on, clings')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nare",
+     "glyphs": [
+      {
+       "s": "नरे",
+       "tr": "nare"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nara",
+       "gloss": "man, person (loc. sg. 'to the man, on the man')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Doing just works here, one should wish to live a hundred years. Thus for you — not otherwise than this is there (a way): work does not cling to the man.",
+   "ln": 2,
+   "i": "Doing your work here, you may wish to live a hundred years. For you it is this way and no other: so the work does not cling to the man.",
+   "n": "Kurvann eveha is kurvan eva iha, the -n of the participle doubled before a vowel; jijīviṣec chataṃ is jijīviṣet śatam, a desiderative optative ('one should wish to live', from jīv) with -t + ś- giving -c ch-; samāḥ, 'years', is an accusative of duration. Nānyatheto 'sti is na anyathā itaḥ asti, the avagraha ऽ marking the lost a- of asti. Śaṅkara reads verse 1 as the path of renunciation and knowledge, and this verse as the path for one who cannot take it: such a person should live by the prescribed works, and done in this way they leave no stain."
+  },
+  {
+   "v": true,
+   "t": "असुर्या नाम ते लोका अन्धेन तमसाऽऽवृताः ।\nताँस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः ॥",
+   "tr": "asuryāḥ nāma te lokāḥ andhena tamasā āvṛtāḥ\ntān te pretya abhigacchanti ye ke ca ātma-hanaḥ janāḥ",
+   "words": [
+    {
+     "reading": "asuryāḥ",
+     "glyphs": [
+      {
+       "s": "असुर्या",
+       "tr": "asuryāḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "asurya",
+       "gloss": "belonging to the asuras, the anti-gods; demonic (nom. pl. masc.; -āḥ before a vowel or voiced sound loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nāma",
+     "glyphs": [
+      {
+       "s": "नाम",
+       "tr": "nāma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nāman",
+       "gloss": "name (nāma: acc. sg. used as adverb 'by name, called')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te",
+     "glyphs": [
+      {
+       "s": "ते",
+       "tr": "te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (te: nom. pl. masc. 'those')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lokāḥ",
+     "glyphs": [
+      {
+       "s": "लोका",
+       "tr": "lokāḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "loka",
+       "gloss": "world (nom. pl. masc.; -āḥ before a vowel loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "andhena",
+     "glyphs": [
+      {
+       "s": "अन्धेन",
+       "tr": "andhena"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "andha",
+       "gloss": "blind, dark (instr. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tamasā āvṛtāḥ",
+     "glyphs": [
+      {
+       "s": "तमसाऽऽवृताः",
+       "tr": "tamasā āvṛtāḥ"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamas",
+       "gloss": "darkness (tamasā: instr. sg. 'by darkness')",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ā-vṛ",
+       "gloss": "to cover, enclose (āvṛtāḥ: past participle nom. pl. masc. 'covered'; tamasā + ā- → tamasā-, the merged vowel marked by the double avagraha ऽऽ)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tān te",
+     "glyphs": [
+      {
+       "s": "ताँस्ते",
+       "tr": "tān te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (tān: acc. pl. masc. 'to those'; -n + t- → -ṃs t-, written here with candrabindu)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that, he (te: nom. pl. masc. 'they')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "pretya abhigacchanti",
+     "glyphs": [
+      {
+       "s": "प्रेत्याभिगच्छन्ति",
+       "tr": "pretya abhigacchanti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pra-i",
+       "gloss": "to go forth, depart, die (pretya: gerund 'having departed, after death'; pretya + a- → pretyā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "abhi-gam",
+       "gloss": "to go to, reach (abhigacchanti: present 3rd pl.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye",
+     "glyphs": [
+      {
+       "s": "ये",
+       "tr": "ye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ke",
+     "glyphs": [
+      {
+       "s": "के",
+       "tr": "ke"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kim",
+       "gloss": "who (ke: nom. pl. masc.; ye ke ca 'whoever')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ca ātma-hanaḥ",
+     "glyphs": [
+      {
+       "s": "चात्महनो",
+       "tr": "ca ātma-hanaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable; ca + ā- → cā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ātman",
+       "gloss": "self, the Self (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "han",
+       "gloss": "killing, slayer (ātma-han 'self-slaying'; hanaḥ: nom. pl. masc.; -aḥ before a voiced consonant → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "janāḥ",
+     "glyphs": [
+      {
+       "s": "जनाः",
+       "tr": "janāḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "jana",
+       "gloss": "person, people (nom. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Asurya by name (are) those worlds, by blind darkness covered; to them they, having departed, go — whoever (are) self-slaying people.",
+   "ln": 3,
+   "i": "Demonic, they are called, those worlds wrapped in blind darkness, and to them, after death, go all who slay the self.",
+   "n": "Asuryāḥ 'belonging to the asuras', the anti-gods; lokā(ḥ) and asuryā(ḥ) drop their visarga before a vowel and a voiced sound. Tamasāvṛtāḥ is tamasā āvṛtāḥ, the double avagraha ऽऽ showing two long ā's merged. Tāṃs te is tān te, -n before t- turning to -ṃs (written with the candrabindu ँ); pretya, 'having gone forth', is the regular word for dying. Śaṅkara takes the 'self-slayers' not as suicides but as the ignorant, who by not knowing the Self obscure it as if they had killed it, and the 'worlds' as the births they go on to."
+  },
+  {
+   "v": true,
+   "t": "अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।\nतद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति ॥",
+   "tr": "anejat ekam manasaḥ javīyaḥ na enat devāḥ āpnuvan pūrvam arṣat\ntat dhāvataḥ anyān atyeti tiṣṭhat tasmin apaḥ mātariśvā dadhāti",
+   "words": [
+    {
+     "reading": "anejat ekam",
+     "glyphs": [
+      {
+       "s": "अनेजदेकं",
+       "tr": "anejat ekam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "an-ej",
+       "gloss": "not to stir (anejat: negated present participle of ej 'stir, tremble', nom. sg. neut. 'unmoving'; -t + e- → -d e-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eka",
+       "gloss": "one (ekam: nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "manasaḥ",
+     "glyphs": [
+      {
+       "s": "मनसो",
+       "tr": "manasaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manas",
+       "gloss": "mind (manasaḥ: abl. sg. 'than the mind'; -aḥ before a voiced consonant → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "javīyaḥ",
+     "glyphs": [
+      {
+       "s": "जवीयो",
+       "tr": "javīyaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "javīyas",
+       "gloss": "swifter (comparative from ju 'hasten', cf. java 'swift'; nom. sg. neut.; -aḥ before n- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na enat devāḥ",
+     "glyphs": [
+      {
+       "s": "नैनद्देवा",
+       "tr": "na enat devāḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "na",
+       "gloss": "not (indeclinable; na + e- → nai-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "enad",
+       "gloss": "this, it (enat: acc. sg. neut.; -t + d- → -d d-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "deva",
+       "gloss": "god; for Śaṅkara the senses, 'the shining ones' (devāḥ: nom. pl.; -āḥ before a vowel loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "āpnuvan pūrvam arṣat",
+     "glyphs": [
+      {
+       "s": "आप्नुवन्पूर्वमर्षत्",
+       "tr": "āpnuvan pūrvam arṣat"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "āp",
+       "gloss": "to reach, obtain (āpnuvan: imperfect 3rd pl. 'they reached', the augment merging with the root's ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "pūrva",
+       "gloss": "first, before (pūrvam: acc. sg. neut. as adverb 'ahead, beforehand')",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ṛṣ",
+       "gloss": "to flow, rush, go (arṣat: present participle nom. sg. neut. 'rushing, going')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat dhāvataḥ anyān atyeti",
+     "glyphs": [
+      {
+       "s": "तद्धावतोऽन्यानत्येति",
+       "tr": "tat dhāvataḥ anyān atyeti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: nom. sg. neut.; -t + dh- → -d dh-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "dhāv",
+       "gloss": "to run (dhāvataḥ: present participle acc. pl. masc. 'running'; -aḥ + a- → -o with the a- dropped)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anya",
+       "gloss": "other (anyān: acc. pl. masc.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ati-i",
+       "gloss": "to go beyond, outrun (atyeti: present 3rd sg.; ati + eti → atyeti)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "tiṣṭhat tasmin apaḥ",
+     "glyphs": [
+      {
+       "s": "तिष्ठत्तस्मिन्नपो",
+       "tr": "tiṣṭhat tasmin apaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sthā",
+       "gloss": "to stand (tiṣṭhat: present participle nom. sg. neut. 'standing')",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that (tasmin: loc. sg. 'in that'; final -n after a short vowel doubles before a vowel)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ap",
+       "gloss": "water (apaḥ: acc. pl. fem. 'the waters'; for Śaṅkara the activities of beings; -aḥ before m- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mātariśvā",
+     "glyphs": [
+      {
+       "s": "मातरिश्वा",
+       "tr": "mātariśvā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Mātariśvan",
+       "gloss": "Mātariśvan, the wind, literally 'growing in the mother'; for Śaṅkara the all-sustaining vital air (nom. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dadhāti",
+     "glyphs": [
+      {
+       "s": "दधाति",
+       "tr": "dadhāti"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dhā",
+       "gloss": "to put, place, assign; to support (dadhāti: present 3rd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Unmoving, one, than the mind swifter — this the gods did not reach, (it) rushing ahead. That, standing, outruns the others running; in it Mātariśvan lays the waters.",
+   "ln": 4,
+   "i": "Unmoving, the One is swifter than the mind; the gods could not reach it, for it had always gone ahead. Standing still, it outruns all who run. Within it Mātariśvan lays down the waters.",
+   "n": "Anejat is the negated present participle of ej 'stir', 'not stirring'; javīyaḥ is a comparative, and manasaḥ the ablative of comparison, 'than the mind'. Āpnuvan is the imperfect, 'they reached', its augment merged with the ā- of āp; arṣat, from ṛṣ 'rush', is a present participle, 'rushing'. The paradoxes all describe the Self: it is everywhere already, so whatever moves toward it finds it there first. Śaṅkara takes the gods as the senses, Mātariśvan, the wind, as the vital air on which the whole world is strung, and the 'waters' as the activities of all beings, which it assigns or upholds."
+  },
+  {
+   "v": true,
+   "t": "तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।\nतदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥",
+   "tr": "tat ejati tat na ejati tat dūre tat u antike\ntat antaḥ asya sarvasya tat u sarvasya asya bāhyataḥ",
+   "words": [
+    {
+     "reading": "tat ejati",
+     "glyphs": [
+      {
+       "s": "तदेजति",
+       "tr": "tat ejati"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t + e- → -d e-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ej",
+       "gloss": "to stir, move (ejati: present 3rd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat na ejati",
+     "glyphs": [
+      {
+       "s": "तन्नैजति",
+       "tr": "tat na ejati"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t + n- → -n n-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "na",
+       "gloss": "not (indeclinable; na + e- → nai-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ej",
+       "gloss": "to stir, move (ejati: present 3rd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat dūre",
+     "glyphs": [
+      {
+       "s": "तद्दूरे",
+       "tr": "tat dūre"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t + d- → -d d-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "dūra",
+       "gloss": "far (dūre: loc. sg. 'far away')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat u antike",
+     "glyphs": [
+      {
+       "s": "तद्वन्तिके",
+       "tr": "tat u antike"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t before a voiced sound → -d)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "u",
+       "gloss": "and, also (particle; u + a- → v a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "antika",
+       "gloss": "near (antike: loc. sg. 'near at hand')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat antaḥ asya",
+     "glyphs": [
+      {
+       "s": "तदन्तरस्य",
+       "tr": "tat antaḥ asya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t + a- → -d a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "antar",
+       "gloss": "within, inside (indeclinable adverb; antaḥ before a vowel → antar)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (asya: gen. sg. 'of this')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "sarvasya",
+     "glyphs": [
+      {
+       "s": "सर्वस्य",
+       "tr": "sarvasya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sarva",
+       "gloss": "all (gen. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat u",
+     "glyphs": [
+      {
+       "s": "तदु",
+       "tr": "tat u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (nom. sg. neut.; -t + u- → -d u-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "u",
+       "gloss": "and, also (emphatic particle)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sarvasya asya",
+     "glyphs": [
+      {
+       "s": "सर्वस्यास्य",
+       "tr": "sarvasya asya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sarva",
+       "gloss": "all (gen. sg.; -a + a- → -ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (asya: gen. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bāhyataḥ",
+     "glyphs": [
+      {
+       "s": "बाह्यतः",
+       "tr": "bāhyataḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bāhyatas",
+       "gloss": "outside, from outside (adverb, with the genitive 'outside of')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "That moves, that does not move; that (is) far, that (is) also near. That (is) within all this; that also (is) outside all this.",
+   "ln": 5,
+   "i": "It moves, and it does not move. It is far away, and it is near. It is inside all of this, and it is outside all of this.",
+   "n": "Every phrase begins with tat 'that', and its final -t changes with the next sound: tad ejati, tan naijati (na + ejati → naijati), tad dūre, tad v antike (tat u antike, the u becoming v before a-). Tad antar asya is tat antaḥ asya, 'that (is) within this'; bāhyataḥ 'outside' takes the genitive. The verse restates the last in plain pairs of opposites: the Self is unmoving in itself and seems to move with its conditions."
+  },
+  {
+   "v": true,
+   "t": "यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति ।\nसर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥",
+   "tr": "yaḥ tu sarvāṇi bhūtāni ātmani eva anupaśyati\nsarva-bhūteṣu ca ātmānam tataḥ na vijugupsate",
+   "words": [
+    {
+     "reading": "yaḥ tu",
+     "glyphs": [
+      {
+       "s": "यस्तु",
+       "tr": "yaḥ tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (yaḥ: nom. sg. masc.; -aḥ + t- → -as t-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tu",
+       "gloss": "but, now (particle)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sarvāṇi",
+     "glyphs": [
+      {
+       "s": "सर्वाणि",
+       "tr": "sarvāṇi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sarva",
+       "gloss": "all (acc. pl. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bhūtāni ātmani eva anupaśyati",
+     "glyphs": [
+      {
+       "s": "भूतान्यात्मन्येवानुपश्यति",
+       "tr": "bhūtāni ātmani eva anupaśyati"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhūta",
+       "gloss": "being, creature (bhūtāni: acc. pl. neut.; -i + ā- → -y ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ātman",
+       "gloss": "the Self (ātmani: loc. sg.; -i + e- → -y e-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "just, only (indeclinable; eva + a- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anu-dṛś",
+       "gloss": "to look at, perceive (anupaśyati: present 3rd sg. 'sees')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sarva-bhūteṣu",
+     "glyphs": [
+      {
+       "s": "सर्वभूतेषु",
+       "tr": "sarva-bhūteṣu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sarva",
+       "gloss": "all (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "bhūta",
+       "gloss": "being, creature (bhūteṣu: loc. pl. 'in all beings')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "ca ātmānam",
+     "glyphs": [
+      {
+       "s": "चात्मानं",
+       "tr": "ca ātmānam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable; ca + ā- → cā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ātman",
+       "gloss": "the Self (ātmānam: acc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tataḥ",
+     "glyphs": [
+      {
+       "s": "ततो",
+       "tr": "tataḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tatas",
+       "gloss": "from that, after that (adverb in -tas; -aḥ before n- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na",
+     "glyphs": [
+      {
+       "s": "न",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "na",
+       "gloss": "not (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vijugupsate",
+     "glyphs": [
+      {
+       "s": "विजुगुप्सते",
+       "tr": "vijugupsate"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vi-gup",
+       "gloss": "to shrink from, loathe (vijugupsate: desiderative middle 3rd sg. 'shrinks away'; jugups- is the desiderative stem of gup)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "But he who all beings in the Self alone sees, and the Self in all beings — thereafter he does not shrink away.",
+   "ln": 6,
+   "i": "One who sees all beings in ātman, and ātman in all beings, shrinks from nothing after that.",
+   "n": "Bhūtāny ātmany evānupaśyati is bhūtāni ātmani eva anupaśyati, -i turning to -y before the next vowel twice. Vijugupsate is the desiderative of gup, which has come to mean 'shrink from, loathe': one who sees the Self in all things has nothing to recoil from, since nothing is other than himself."
+  },
+  {
+   "v": true,
+   "t": "यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।\nतत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥",
+   "tr": "yasmin sarvāṇi bhūtāni ātmā eva abhūt vijānataḥ\ntatra kaḥ mohaḥ kaḥ śokaḥ ekatvam anupaśyataḥ",
+   "words": [
+    {
+     "reading": "yasmin sarvāṇi",
+     "glyphs": [
+      {
+       "s": "यस्मिन्सर्वाणि",
+       "tr": "yasmin sarvāṇi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "which (yasmin: loc. sg. 'in which, when')",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "sarva",
+       "gloss": "all (sarvāṇi: nom. pl. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bhūtāni ātmā eva abhūt vijānataḥ",
+     "glyphs": [
+      {
+       "s": "भूतान्यात्मैवाभूद्विजानतः",
+       "tr": "bhūtāni ātmā eva abhūt vijānataḥ"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhūta",
+       "gloss": "being (bhūtāni: nom. pl. neut.; -i + ā- → -y ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ātman",
+       "gloss": "the Self (ātmā: nom. sg.; ātmā + eva → ātmaiva)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "just, only (indeclinable; eva + a- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "bhū",
+       "gloss": "to become, be (abhūt: root aorist 3rd sg. 'has become'; -t + v- → -d v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vi-jñā",
+       "gloss": "to know, discern (vijānataḥ: present participle gen. sg. masc. 'for one who knows')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tatra",
+     "glyphs": [
+      {
+       "s": "तत्र",
+       "tr": "tatra"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tatra",
+       "gloss": "there, in that case (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "kaḥ",
+     "glyphs": [
+      {
+       "s": "को",
+       "tr": "kaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kim",
+       "gloss": "what (kaḥ: nom. sg. masc.; -aḥ before m- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mohaḥ",
+     "glyphs": [
+      {
+       "s": "मोहः",
+       "tr": "mohaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "moha",
+       "gloss": "delusion, bewilderment (nom. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kaḥ",
+     "glyphs": [
+      {
+       "s": "कः",
+       "tr": "kaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kim",
+       "gloss": "what (nom. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śokaḥ",
+     "glyphs": [
+      {
+       "s": "शोक",
+       "tr": "śokaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śoka",
+       "gloss": "grief, sorrow (nom. sg.; -aḥ before a vowel other than a- loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ekatvam anupaśyataḥ",
+     "glyphs": [
+      {
+       "s": "एकत्वमनुपश्यतः",
+       "tr": "ekatvam anupaśyataḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ekatva",
+       "gloss": "oneness (acc. sg.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anu-dṛś",
+       "gloss": "to see, perceive (anupaśyataḥ: present participle gen. sg. masc. 'for one who sees')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "When for the knowing one all beings have become the Self alone — there what delusion, what grief, for one seeing the oneness?",
+   "ln": 7,
+   "i": "When, for one who understands, all beings have become ātman itself, what delusion or grief can there be for him who sees that oneness?",
+   "n": "Yasmin 'in which', a locative, is taken as 'in which (Self)' or 'at which (time)', 'when'; ātmaivābhūt is ātmā eva abhūt, abhūt a root aorist, 'has become'. Vijānataḥ and anupaśyataḥ are present participles in the genitive, 'for one who knows', 'for one who sees'. Śoka ekatvam loses the visarga of śokaḥ before e-. Delusion and grief need a second thing to be deluded by or to grieve over; for one who sees only the One there is none."
+  },
+  {
+   "v": true,
+   "t": "स पर्यगाच्छुक्रमकायमव्रण-मस्नाविरँ शुद्धमपापविद्धम् ।\nकविर्मनीषी परिभूः स्वयम्भू-र्याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥",
+   "tr": "saḥ paryagāt śukram akāyam avraṇam asnāviram śuddham apāpa-viddham\nkaviḥ manīṣī paribhūḥ svayam-bhūḥ yāthātathyataḥ arthān vyadadhāt śāśvatībhyaḥ samābhyaḥ",
+   "words": [
+    {
+     "reading": "saḥ",
+     "glyphs": [
+      {
+       "s": "स",
+       "tr": "saḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "he, that (saḥ: nom. sg. masc.; saḥ before a consonant is written sa)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "paryagāt śukram akāyam avraṇam asnāviram",
+     "glyphs": [
+      {
+       "s": "पर्यगाच्छुक्रमकायमव्रण-मस्नाविरँ",
+       "tr": "paryagāt śukram akāyam avraṇam asnāviram"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pari-gā",
+       "gloss": "to go around, encompass (paryagāt: root aorist 3rd sg. 'has gone around'; -t + ś- → -c ch-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "śukra",
+       "gloss": "bright, shining, pure (nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-kāya",
+       "gloss": "bodiless (nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-vraṇa",
+       "gloss": "without wound, unscarred (nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-snāvira",
+       "gloss": "without sinews (nom. or acc. sg. neut.; Vedic candrabindu for the final -m; the print's hyphen marks the pāda boundary after avraṇa-, its final -m written with the next pāda)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śuddham apāpa-viddham",
+     "glyphs": [
+      {
+       "s": "शुद्धमपापविद्धम्",
+       "tr": "śuddham apāpa-viddham"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śuddha",
+       "gloss": "pure, clean (nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a",
+       "gloss": "not (negative prefix to the whole compound)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "pāpa",
+       "gloss": "evil, sin (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "viddha",
+       "gloss": "pierced (past participle of vyadh; a-pāpa-viddha 'not pierced by evil', nom. or acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kaviḥ manīṣī",
+     "glyphs": [
+      {
+       "s": "कविर्मनीषी",
+       "tr": "kaviḥ manīṣī"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kavi",
+       "gloss": "seer, poet, wise one (nom. sg. masc.; -iḥ before a voiced consonant → -ir)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "manīṣin",
+       "gloss": "thoughtful, wise; for Śaṅkara the ruler of the mind (manīṣī: nom. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "paribhūḥ",
+     "glyphs": [
+      {
+       "s": "परिभूः",
+       "tr": "paribhūḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pari-bhū",
+       "gloss": "encompassing, being over all (paribhūḥ: nom. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "svayam-bhūḥ yāthātathyataḥ arthān",
+     "glyphs": [
+      {
+       "s": "स्वयम्भू-र्याथातथ्यतोऽर्थान्",
+       "tr": "svayam-bhūḥ yāthātathyataḥ arthān"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "svayam",
+       "gloss": "oneself, by oneself (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "bhū",
+       "gloss": "being, existing (svayam-bhū 'self-existent'; bhūḥ: nom. sg. masc.; -ūḥ before y- → -ūr)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "yāthātathya",
+       "gloss": "the state of being exactly as it is (yāthātathyataḥ: adverb in -tas 'according to truth, as things really are'; -aḥ + a- → -o with the a- dropped)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "artha",
+       "gloss": "thing, object, aim (arthān: acc. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vyadadhāt śāśvatībhyaḥ",
+     "glyphs": [
+      {
+       "s": "व्यदधाच्छाश्वतीभ्यः",
+       "tr": "vyadadhāt śāśvatībhyaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vi-dhā",
+       "gloss": "to distribute, ordain, apportion (vyadadhāt: imperfect 3rd sg. 'he apportioned'; -t + ś- → -c ch-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "śāśvata",
+       "gloss": "everlasting, perpetual (śāśvatībhyaḥ: dat. pl. fem. 'for the everlasting')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "samābhyaḥ",
+     "glyphs": [
+      {
+       "s": "समाभ्यः",
+       "tr": "samābhyaḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "samā",
+       "gloss": "year (samābhyaḥ: dat. pl. 'for the years')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "He has gone around — bright, bodiless, without wound, without sinew, pure, by evil unpierced; seer, thinker, encompassing, self-existent, he duly apportioned the things for the everlasting years.",
+   "ln": 8,
+   "i": "He has gone round all things: bright, bodiless, unscarred, without sinews, pure, untouched by evil. A seer and a sage, over all and born of himself, he set out all things as they truly are for years without end.",
+   "n": "Two long tokens hide the verse. पर्यगाच्छुक्रमकायमव्रण-मस्नाविरँ is paryagāt śukram akāyam avraṇam asnāviram, and स्वयम्भू-र्याथातथ्यतोऽर्थान् is svayambhūḥ yāthātathyataḥ arthān: in each the hyphen marks the pāda boundary, which falls before the final consonant of avraṇam and svayambhūr, so that consonant is written with the next pāda; it is not a compound. Paryagāt is a root aorist, 'has gone around'; vyadadhāt, 'he apportioned', is the imperfect of vi-dhā; yāthātathyataḥ means 'as things really are'. The first line describes the Self with neuter adjectives after the masculine saḥ, and Śaṅkara says to read them as masculine, closing with the masculine kavi and manīṣī: bodiless rules out the subtle body, without wound and sinew the gross body, pure the causal one. He takes the 'everlasting years' as the Prajāpatis, the lords of creation called years, to whom the Lord assigned their duties."
+  },
+  {
+   "v": true,
+   "t": "अन्धं तमः प्रविशन्ति येऽविद्यामुपासते ।\nततो भूय इव ते तमो य उ विद्यायाँ रताः ॥",
+   "tr": "andham tamaḥ praviśanti ye avidyām upāsate\ntataḥ bhūyaḥ iva te tamaḥ ye u vidyāyām ratāḥ",
+   "words": [
+    {
+     "reading": "andham",
+     "glyphs": [
+      {
+       "s": "अन्धं",
+       "tr": "andham"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "andha",
+       "gloss": "blind, dark (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tamaḥ",
+     "glyphs": [
+      {
+       "s": "तमः",
+       "tr": "tamaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamas",
+       "gloss": "darkness (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "praviśanti",
+     "glyphs": [
+      {
+       "s": "प्रविशन्ति",
+       "tr": "praviśanti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pra-viś",
+       "gloss": "to enter (praviśanti: present 3rd pl.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye avidyām upāsate",
+     "glyphs": [
+      {
+       "s": "येऽविद्यामुपासते",
+       "tr": "ye avidyām upāsate"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.; -e + a- → -e with the a- dropped, marked by the avagraha ऽ)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-vidyā",
+       "gloss": "not-knowledge, ignorance; for Śaṅkara ritual works (avidyām: acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "upa-ās",
+       "gloss": "to sit near; to serve, devote oneself to (upāsate: present middle 3rd pl.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tataḥ",
+     "glyphs": [
+      {
+       "s": "ततो",
+       "tr": "tataḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tatas",
+       "gloss": "than that (ablative adverb, with bhūyaḥ 'more than that'; -aḥ before a voiced consonant → -o)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "bhūyaḥ",
+     "glyphs": [
+      {
+       "s": "भूय",
+       "tr": "bhūyaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhūyas",
+       "gloss": "more, greater (nom. or acc. sg. neut.; -aḥ before a vowel other than a- loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iva",
+     "glyphs": [
+      {
+       "s": "इव",
+       "tr": "iva"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iva",
+       "gloss": "as it were, as if (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te",
+     "glyphs": [
+      {
+       "s": "ते",
+       "tr": "te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (te: nom. pl. masc. 'they')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tamaḥ",
+     "glyphs": [
+      {
+       "s": "तमो",
+       "tr": "tamaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamas",
+       "gloss": "darkness (acc. sg. neut.; -aḥ before y- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye",
+     "glyphs": [
+      {
+       "s": "य",
+       "tr": "ye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.; -e before a vowel → -a, the y- lost and the hiatus kept)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "glyphs": [
+      {
+       "s": "उ",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "indeed (emphatic particle)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vidyāyām",
+     "glyphs": [
+      {
+       "s": "विद्यायाँ",
+       "tr": "vidyāyām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vidyā",
+       "gloss": "knowledge; for Śaṅkara meditation on the deities (vidyāyām: loc. sg. 'in knowledge'; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ratāḥ",
+     "glyphs": [
+      {
+       "s": "रताः",
+       "tr": "ratāḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ram",
+       "gloss": "to delight, take pleasure (ratāḥ: past participle nom. pl. masc. 'delighting in, devoted to')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Into blind darkness they enter who devote themselves to not-knowledge; into darkness greater, as it were, than that, they who delight in knowledge.",
+   "ln": 9,
+   "i": "Those who give themselves to ignorance enter blind darkness; into a darkness deeper still go those who delight in knowledge.",
+   "n": "Ye 'vidyām is ye avidyām, the avagraha showing the a- dropped after -e; ya u is ye u, the -e of ye becoming -a before a vowel. Tato bhūya iva tamaḥ is 'darkness more, as it were, than that'; vidyāyāṃ is vidyāyām with the Vedic candrabindu. This is the first of the Upanishad's two famous paradoxes: knowledge alone is said to be worse than ignorance. Śaṅkara takes avidyā here as ritual works such as the fire-offering, and vidyā as meditation on the deities, not knowledge of the Self; each pursued alone leads into darkness, and the next verses ask for both together."
+  },
+  {
+   "v": true,
+   "t": "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया ।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥",
+   "tr": "anyat eva āhuḥ vidyayā anyat āhuḥ avidyayā\niti śuśruma dhīrāṇām ye naḥ tat vicacakṣire",
+   "words": [
+    {
+     "reading": "anyat eva āhuḥ vidyayā anyat āhuḥ avidyayā",
+     "glyphs": [
+      {
+       "s": "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया",
+       "tr": "anyat eva āhuḥ vidyayā anyat āhuḥ avidyayā"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "anya",
+       "gloss": "other, different (anyat: nom. sg. neut.; -t + e- → -d e-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "indeed, just (indeclinable; eva + ā- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ah",
+       "gloss": "to say (āhuḥ: perfect 3rd pl. with present sense 'they say'; -uḥ + v- → -ur v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vidyā",
+       "gloss": "knowledge (vidyayā: instr. sg. 'by knowledge'; -ā + a- → -ā, marked by the avagraha)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anya",
+       "gloss": "other (anyat: nom. sg. neut.; -t + ā- → -d ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ah",
+       "gloss": "to say (āhuḥ: perfect 3rd pl.; -uḥ + a- → -ur a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-vidyā",
+       "gloss": "not-knowledge, ignorance (avidyayā: instr. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iti",
+     "glyphs": [
+      {
+       "s": "इति",
+       "tr": "iti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iti",
+       "gloss": "thus (indeclinable; closes a quotation)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "śuśruma",
+     "glyphs": [
+      {
+       "s": "शुश्रुम",
+       "tr": "śuśruma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śru",
+       "gloss": "to hear (śuśruma: perfect 1st pl. 'we have heard')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dhīrāṇām",
+     "glyphs": [
+      {
+       "s": "धीराणां",
+       "tr": "dhīrāṇām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dhīra",
+       "gloss": "wise, steadfast (dhīrāṇām: gen. pl. 'of the wise')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye",
+     "glyphs": [
+      {
+       "s": "ये",
+       "tr": "ye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "naḥ tat vicacakṣire",
+     "glyphs": [
+      {
+       "s": "नस्तद्विचचक्षिरे",
+       "tr": "naḥ tat vicacakṣire"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "asmad",
+       "gloss": "we (naḥ: enclitic dat. pl. 'to us'; -aḥ + t- → -as t-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.; -t + v- → -d v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vi-cakṣ",
+       "gloss": "to make clear, explain (vicacakṣire: perfect middle 3rd pl. 'they explained')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Other indeed, they say, (comes) by knowledge; other, they say, by not-knowledge — thus we have heard from the wise who explained that to us.",
+   "ln": 10,
+   "i": "One thing, they say, comes of knowledge, another of ignorance: so we have heard from the wise who taught it to us.",
+   "n": "The whole first line is printed as one token: anyad evāhur vidyayā 'nyad āhur avidyayā, that is anyat eva āhuḥ vidyayā anyat āhuḥ avidyayā, with two -t's voiced to -d and two -uḥ's turned to -ur. Āhuḥ is a perfect used as a present, 'they say'; śuśruma is a perfect, 'we have heard'; vicacakṣire is the perfect middle of vi-cakṣ, 'explained'. The verse sets the pupil in a line of teachers: each path has its own result, and the teaching on it has been passed down."
+  },
+  {
+   "v": true,
+   "t": "विद्यां चाविद्यां च यस्तद्वेदोभयँ सह ।\nअविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते ॥",
+   "tr": "vidyām ca avidyām ca yaḥ tat veda ubhayam saha\navidyayā mṛtyum tīrtvā vidyayā amṛtam aśnute",
+   "words": [
+    {
+     "reading": "vidyām",
+     "glyphs": [
+      {
+       "s": "विद्यां",
+       "tr": "vidyām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vidyā",
+       "gloss": "knowledge (acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ca avidyām",
+     "glyphs": [
+      {
+       "s": "चाविद्यां",
+       "tr": "ca avidyām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable; ca + a- → cā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-vidyā",
+       "gloss": "not-knowledge, ignorance (avidyām: acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ca",
+     "glyphs": [
+      {
+       "s": "च",
+       "tr": "ca"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yaḥ tat veda ubhayam",
+     "glyphs": [
+      {
+       "s": "यस्तद्वेदोभयँ",
+       "tr": "yaḥ tat veda ubhayam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (yaḥ: nom. sg. masc.; -aḥ + t- → -as t-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.; -t + v- → -d v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vid",
+       "gloss": "to know (veda: perfect with present sense 3rd sg. 'knows'; veda + u- → vedo-, a + u fusing to o)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ubhaya",
+       "gloss": "both, of both kinds (ubhayam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "saha",
+     "glyphs": [
+      {
+       "s": "सह",
+       "tr": "saha"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "saha",
+       "gloss": "together (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "avidyayā",
+     "glyphs": [
+      {
+       "s": "अविद्यया",
+       "tr": "avidyayā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "a-vidyā",
+       "gloss": "not-knowledge, ignorance (avidyayā: instr. sg. 'by not-knowledge')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "mṛtyum",
+     "glyphs": [
+      {
+       "s": "मृत्युं",
+       "tr": "mṛtyum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mṛtyu",
+       "gloss": "death (acc. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tīrtvā",
+     "glyphs": [
+      {
+       "s": "तीर्त्वा",
+       "tr": "tīrtvā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tṝ",
+       "gloss": "to cross over (tīrtvā: gerund 'having crossed')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vidyayā amṛtam aśnute",
+     "glyphs": [
+      {
+       "s": "विद्ययाऽमृतमश्नुते",
+       "tr": "vidyayā amṛtam aśnute"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vidyā",
+       "gloss": "knowledge (vidyayā: instr. sg.; -ā + a- → -ā, marked by the avagraha)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-mṛta",
+       "gloss": "immortal; immortality, the deathless (amṛtam: acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "aś",
+       "gloss": "to reach, attain (aśnute: present middle 3rd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Knowledge and not-knowledge — he who knows that, both together, by not-knowledge having crossed death, by knowledge attains immortality.",
+   "ln": 11,
+   "i": "One who knows knowledge and ignorance together crosses death by ignorance and by knowledge reaches the deathless.",
+   "n": "Yas tad vedobhayaṃ is yaḥ tat veda ubhayam, veda a perfect used as a present, 'knows', and veda + ubhayam fusing to vedobhayam. Tīrtvā is the gerund of tṝ 'cross'. The paradox resolves: the two are to be held together, one for crossing death, the other for the deathless. For Śaṅkara the 'death' crossed by works such as the fire-offering is the natural, unschooled action and knowing of ordinary life, and the 'immortality' won by meditation on the deities is a relative one, oneness with the deity, not the liberation that knowledge of the Self brings."
+  },
+  {
+   "v": true,
+   "t": "अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।\nततो भूय इव ते तमो य उ सम्भूत्याँ रताः ॥",
+   "tr": "andham tamaḥ praviśanti ye asambhūtim upāsate\ntataḥ bhūyaḥ iva te tamaḥ ye u sambhūtyām ratāḥ",
+   "words": [
+    {
+     "reading": "andham",
+     "glyphs": [
+      {
+       "s": "अन्धं",
+       "tr": "andham"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "andha",
+       "gloss": "blind, dark (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tamaḥ",
+     "glyphs": [
+      {
+       "s": "तमः",
+       "tr": "tamaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamas",
+       "gloss": "darkness (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "praviśanti",
+     "glyphs": [
+      {
+       "s": "प्रविशन्ति",
+       "tr": "praviśanti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pra-viś",
+       "gloss": "to enter (praviśanti: present 3rd pl.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye asambhūtim upāsate",
+     "glyphs": [
+      {
+       "s": "येऽसम्भूतिमुपासते",
+       "tr": "ye asambhūtim upāsate"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.; a- dropped after -e, marked by the avagraha)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-sambhūti",
+       "gloss": "non-becoming; for Śaṅkara unmanifest primal nature, prakṛti (asambhūtim: acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "upa-ās",
+       "gloss": "to devote oneself to (upāsate: present middle 3rd pl.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tataḥ",
+     "glyphs": [
+      {
+       "s": "ततो",
+       "tr": "tataḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tatas",
+       "gloss": "than that (ablative adverb, with bhūyaḥ 'more than that'; -aḥ before a voiced consonant → -o)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "bhūyaḥ",
+     "glyphs": [
+      {
+       "s": "भूय",
+       "tr": "bhūyaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhūyas",
+       "gloss": "more, greater (nom. or acc. sg. neut.; -aḥ before a vowel other than a- loses the visarga)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iva",
+     "glyphs": [
+      {
+       "s": "इव",
+       "tr": "iva"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iva",
+       "gloss": "as it were, as if (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te",
+     "glyphs": [
+      {
+       "s": "ते",
+       "tr": "te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (te: nom. pl. masc. 'they')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tamaḥ",
+     "glyphs": [
+      {
+       "s": "तमो",
+       "tr": "tamaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamas",
+       "gloss": "darkness (acc. sg. neut.; -aḥ before y- → -o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye",
+     "glyphs": [
+      {
+       "s": "य",
+       "tr": "ye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.; -e before a vowel → -a, the y- lost and the hiatus kept)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "glyphs": [
+      {
+       "s": "उ",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "indeed (emphatic particle)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sambhūtyām",
+     "glyphs": [
+      {
+       "s": "सम्भूत्याँ",
+       "tr": "sambhūtyām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sambhūti",
+       "gloss": "becoming, coming into being; for Śaṅkara the manifest brahman called Hiraṇyagarbha (sambhūtyām: loc. sg.; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ratāḥ",
+     "glyphs": [
+      {
+       "s": "रताः",
+       "tr": "ratāḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ram",
+       "gloss": "to delight, take pleasure (ratāḥ: past participle nom. pl. masc. 'delighting in, devoted to')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Into blind darkness they enter who devote themselves to non-becoming; into darkness greater, as it were, than that, they who delight in becoming.",
+   "ln": 12,
+   "i": "Those who give themselves to non-becoming enter blind darkness; into a darkness deeper still go those who delight in becoming.",
+   "n": "The verse repeats verse 9 (#13) with asambhūti 'non-becoming' and sambhūti 'becoming, coming into being' in place of avidyā and vidyā; sambhūtyāṃ again has the Vedic candrabindu. In Śaṅkara's reading asambhūti is unmanifest primal nature (prakṛti), the seed-cause of the world, and sambhūti is the manifest brahman called Hiraṇyagarbha; worship of either alone leads into darkness."
+  },
+  {
+   "v": true,
+   "t": "अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥",
+   "tr": "anyat eva āhuḥ sambhavāt anyat āhuḥ asambhavāt\niti śuśruma dhīrāṇām ye naḥ tat vicacakṣire",
+   "words": [
+    {
+     "reading": "anyat eva āhuḥ",
+     "glyphs": [
+      {
+       "s": "अन्यदेवाहुः",
+       "tr": "anyat eva āhuḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "anya",
+       "gloss": "other (anyat: nom. sg. neut.; -t + e- → -d e-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "indeed (indeclinable; eva + ā- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ah",
+       "gloss": "to say (āhuḥ: perfect 3rd pl. 'they say')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sambhavāt anyat āhuḥ asambhavāt",
+     "glyphs": [
+      {
+       "s": "सम्भवादन्यदाहुरसम्भवात्",
+       "tr": "sambhavāt anyat āhuḥ asambhavāt"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sambhava",
+       "gloss": "becoming, origin (sambhavāt: abl. sg. 'from becoming'; -t + a- → -d a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anya",
+       "gloss": "other (anyat: nom. sg. neut.; -t + ā- → -d ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ah",
+       "gloss": "to say (āhuḥ: perfect 3rd pl.; -uḥ + a- → -ur a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-sambhava",
+       "gloss": "non-becoming (asambhavāt: abl. sg. 'from non-becoming')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iti",
+     "glyphs": [
+      {
+       "s": "इति",
+       "tr": "iti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iti",
+       "gloss": "thus (indeclinable; closes a quotation)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "śuśruma",
+     "glyphs": [
+      {
+       "s": "शुश्रुम",
+       "tr": "śuśruma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śru",
+       "gloss": "to hear (śuśruma: perfect 1st pl. 'we have heard')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dhīrāṇām",
+     "glyphs": [
+      {
+       "s": "धीराणां",
+       "tr": "dhīrāṇām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dhīra",
+       "gloss": "wise, steadfast (dhīrāṇām: gen. pl. 'of the wise')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ye",
+     "glyphs": [
+      {
+       "s": "ये",
+       "tr": "ye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (ye: nom. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "naḥ tat vicacakṣire",
+     "glyphs": [
+      {
+       "s": "नस्तद्विचचक्षिरे",
+       "tr": "naḥ tat vicacakṣire"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "asmad",
+       "gloss": "we (naḥ: enclitic dat. pl. 'to us'; -aḥ + t- → -as t-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.; -t + v- → -d v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vi-cakṣ",
+       "gloss": "to make clear, explain (vicacakṣire: perfect middle 3rd pl. 'they explained')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Other indeed, they say, (comes) from becoming; other, they say, from non-becoming — thus we have heard from the wise who explained that to us.",
+   "ln": 13,
+   "i": "One thing, they say, comes of becoming, another of non-becoming: so we have heard from the wise who taught it to us.",
+   "n": "As verse 10 (#14), here with ablatives, sambhavāt 'from becoming' and asambhavāt 'from non-becoming', where verse 10 had instrumentals. Sambhavād anyad āhur is sambhavāt anyat āhuḥ, the same voicing of -t and change of -uḥ to -ur. Śaṅkara names the results: worship of the manifest gives the lordly powers, worship of the unmanifest absorption into primal nature."
+  },
+  {
+   "v": true,
+   "t": "सम्भूतिं च विनाशं च यस्तद्वेदोभयँ सह ।\nविनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते ॥",
+   "tr": "sambhūtim ca vināśam ca yaḥ tat veda ubhayam saha\nvināśena mṛtyum tīrtvā sambhūtyā amṛtam aśnute",
+   "words": [
+    {
+     "reading": "sambhūtim",
+     "glyphs": [
+      {
+       "s": "सम्भूतिं",
+       "tr": "sambhūtim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sambhūti",
+       "gloss": "becoming; for Śaṅkara here asambhūti with the a- unwritten (acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ca",
+     "glyphs": [
+      {
+       "s": "च",
+       "tr": "ca"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vināśam",
+     "glyphs": [
+      {
+       "s": "विनाशं",
+       "tr": "vināśam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vināśa",
+       "gloss": "destruction, perishing; for Śaṅkara the perishable manifest brahman (vināśam: acc. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ca",
+     "glyphs": [
+      {
+       "s": "च",
+       "tr": "ca"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yaḥ tat veda ubhayam",
+     "glyphs": [
+      {
+       "s": "यस्तद्वेदोभयँ",
+       "tr": "yaḥ tat veda ubhayam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (yaḥ: nom. sg. masc.; -aḥ + t- → -as t-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.; -t + v- → -d v-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "vid",
+       "gloss": "to know (veda: perfect with present sense 3rd sg. 'knows'; veda + u- → vedo-, a + u fusing to o)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ubhaya",
+       "gloss": "both, of both kinds (ubhayam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "saha",
+     "glyphs": [
+      {
+       "s": "सह",
+       "tr": "saha"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "saha",
+       "gloss": "together (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vināśena",
+     "glyphs": [
+      {
+       "s": "विनाशेन",
+       "tr": "vināśena"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vināśa",
+       "gloss": "destruction, the perishable (vināśena: instr. sg. 'by the perishable')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "mṛtyum",
+     "glyphs": [
+      {
+       "s": "मृत्युं",
+       "tr": "mṛtyum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mṛtyu",
+       "gloss": "death (acc. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tīrtvā",
+     "glyphs": [
+      {
+       "s": "तीर्त्वा",
+       "tr": "tīrtvā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tṝ",
+       "gloss": "to cross over (tīrtvā: gerund 'having crossed')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sambhūtyā amṛtam aśnute",
+     "glyphs": [
+      {
+       "s": "सम्भूत्याऽमृतमश्नुते",
+       "tr": "sambhūtyā amṛtam aśnute"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sambhūti",
+       "gloss": "becoming; for Śaṅkara non-becoming (sambhūtyā: instr. sg.; -ā + a- → -ā, marked by the avagraha)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-mṛta",
+       "gloss": "the deathless, immortality (amṛtam: acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "aś",
+       "gloss": "to attain (aśnute: present middle 3rd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Becoming and destruction — he who knows that, both together, by destruction having crossed death, by becoming attains immortality.",
+   "ln": 14,
+   "i": "One who knows becoming and destruction together crosses death by destruction and by becoming reaches the deathless.",
+   "n": "As verse 11 (#15), with sambhūti and vināśa 'destruction' in place of vidyā and avidyā; sambhūtyāmṛtam is sambhūtyā amṛtam. Śaṅkara takes vināśa as the manifest brahman, named by its property of perishing, and reads sambhūtim and sambhūtyā as asambhūti with the a- left unwritten, because the result named, the deathless as absorption into primal nature, is the fruit of worshipping the unmanifest."
+  },
+  {
+   "v": true,
+   "t": "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।\nतत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥",
+   "tr": "hiraṇmayena pātreṇa satyasya apihitam mukham\ntat tvam pūṣan apāvṛṇu satya-dharmāya dṛṣṭaye",
+   "words": [
+    {
+     "reading": "hiraṇmayena",
+     "glyphs": [
+      {
+       "s": "हिरण्मयेन",
+       "tr": "hiraṇmayena"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hiraṇmaya",
+       "gloss": "golden, made of gold (instr. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pātreṇa",
+     "glyphs": [
+      {
+       "s": "पात्रेण",
+       "tr": "pātreṇa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pātra",
+       "gloss": "vessel, dish; here a lid (pātreṇa: instr. sg. 'by a vessel')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "satyasya apihitam",
+     "glyphs": [
+      {
+       "s": "सत्यस्यापिहितं",
+       "tr": "satyasya apihitam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "satya",
+       "gloss": "truth, the real (satyasya: gen. sg.; -a + a- → -ā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "api-dhā",
+       "gloss": "to put on, cover, close (apihitam: past participle nom. sg. neut. 'covered')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mukham",
+     "glyphs": [
+      {
+       "s": "मुखम्",
+       "tr": "mukham"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mukha",
+       "gloss": "face, mouth, opening (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat tvam",
+     "glyphs": [
+      {
+       "s": "तत्त्वं",
+       "tr": "tat tvam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tvam",
+       "gloss": "you (nom. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "pūṣan apāvṛṇu",
+     "glyphs": [
+      {
+       "s": "पूषन्नपावृणु",
+       "tr": "pūṣan apāvṛṇu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Pūṣan",
+       "gloss": "Pūṣan, the nourishing sun-god, guardian of roads and travellers (voc. sg.; final -n after a short vowel doubles before a vowel)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "apa-ā-vṛ",
+       "gloss": "to uncover, open (apāvṛṇu: present imperative 2nd sg. 'uncover')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "satya-dharmāya",
+     "glyphs": [
+      {
+       "s": "सत्यधर्माय",
+       "tr": "satya-dharmāya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "satya",
+       "gloss": "truth (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "dharma",
+       "gloss": "law, nature, dharma (satya-dharma 'whose dharma is truth', bahuvrīhi; dharmāya: dat. sg. 'for one whose dharma is truth')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dṛṣṭaye",
+     "glyphs": [
+      {
+       "s": "दृष्टये",
+       "tr": "dṛṣṭaye"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dṛṣṭi",
+       "gloss": "seeing, sight (dṛṣṭaye: dat. sg. 'for seeing')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "By a golden vessel the face of the truth (is) covered; that you, Pūṣan, uncover, for (one) whose dharma (is) truth, for seeing.",
+   "ln": 15,
+   "i": "The face of the truth is hidden by a golden lid. Uncover it, Pūṣan, so that I, whose dharma is truth, may see.",
+   "n": "Satyasyāpihitam is satyasya apihitam, apihita the past participle of api-dhā 'cover'. तत्त्वं is tat tvam, 'that, you', not the noun tattva 'truth'; pūṣann apāvṛṇu is pūṣan apāvṛṇu, the final -n doubled before a vowel, apāvṛṇu the imperative of apa-ā-vṛ 'uncover'. Satya-dharmāya is a bahuvrīhi in the dative, 'for one whose dharma is truth'. With this verse the Upanishad turns to the prayer of a dying worshipper, who asks the sun, here as Pūṣan the guardian of roads, to open the way; Śaṅkara takes the golden lid as a covering of light, and the 'face' as the door to the truth, brahman abiding in the sun's disc. Verses 15 to 18 also stand at Bṛhadāraṇyaka Upaniṣad 5.15."
+  },
+  {
+   "v": true,
+   "t": "पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन् समूह तेजः ।\nयत्ते रूपं कल्याणतमं तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि ॥",
+   "tr": "pūṣan eka-ṛṣe yama sūrya prājāpatya vyūha raśmīn samūha tejaḥ\nyat te rūpam kalyāṇatamam tat te paśyāmi yaḥ asau asau puruṣaḥ saḥ aham asmi",
+   "words": [
+    {
+     "reading": "pūṣan eka-ṛṣe",
+     "glyphs": [
+      {
+       "s": "पूषन्नेकर्षे",
+       "tr": "pūṣan eka-ṛṣe"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Pūṣan",
+       "gloss": "Pūṣan, the nourishing sun-god (voc. sg.; -n doubled before a vowel)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eka",
+       "gloss": "one, alone (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ṛṣi",
+       "gloss": "seer; for Śaṅkara 'one who goes' (eka-ṛṣi 'sole seer, lone traveller'; ṛṣe: voc. sg.; eka + ṛ- → ekar-)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yama",
+     "glyphs": [
+      {
+       "s": "यम",
+       "tr": "yama"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Yama",
+       "gloss": "Yama, the controller; for Śaṅkara the sun as restrainer of all (voc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sūrya",
+     "glyphs": [
+      {
+       "s": "सूर्य",
+       "tr": "sūrya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Sūrya",
+       "gloss": "Sūrya, the sun (voc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "prājāpatya",
+     "glyphs": [
+      {
+       "s": "प्राजापत्य",
+       "tr": "prājāpatya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "prājāpatya",
+       "gloss": "descended from Prajāpati, the lord of creatures (voc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vyūha",
+     "glyphs": [
+      {
+       "s": "व्यूह",
+       "tr": "vyūha"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vi-ūh",
+       "gloss": "to spread apart, scatter (vyūha: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "raśmīn",
+     "glyphs": [
+      {
+       "s": "रश्मीन्",
+       "tr": "raśmīn"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "raśmi",
+       "gloss": "ray, beam (raśmīn: acc. pl. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "samūha",
+     "glyphs": [
+      {
+       "s": "समूह",
+       "tr": "samūha"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sam-ūh",
+       "gloss": "to draw together, gather in (samūha: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tejaḥ",
+     "glyphs": [
+      {
+       "s": "तेजः",
+       "tr": "tejaḥ"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tejas",
+       "gloss": "brilliance, glare, fiery energy (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yat te",
+     "glyphs": [
+      {
+       "s": "यत्ते",
+       "tr": "yat te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "which (yat: nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tvam",
+       "gloss": "you (te: enclitic gen. sg. 'your')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "rūpam",
+     "glyphs": [
+      {
+       "s": "रूपं",
+       "tr": "rūpam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rūpa",
+       "gloss": "form, appearance (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kalyāṇatamam",
+     "glyphs": [
+      {
+       "s": "कल्याणतमं",
+       "tr": "kalyāṇatamam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kalyāṇa",
+       "gloss": "fair, beautiful, auspicious (kalyāṇatama: superlative 'most fair'; nom. sg. neut., with rūpam)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tat te",
+     "glyphs": [
+      {
+       "s": "तत्ते",
+       "tr": "tat te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "that (tat: acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "tvam",
+       "gloss": "you (te: enclitic gen. sg. 'your')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "paśyāmi",
+     "glyphs": [
+      {
+       "s": "पश्यामि",
+       "tr": "paśyāmi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dṛś",
+       "gloss": "to see (paśyāmi: present 1st sg. 'I see')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yaḥ asau asau",
+     "glyphs": [
+      {
+       "s": "योऽसावसौ",
+       "tr": "yaḥ asau asau"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yad",
+       "gloss": "who (yaḥ: nom. sg. masc.; -aḥ + a- → -o with the a- dropped)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "adas",
+       "gloss": "that, yonder (asau: nom. sg. masc.; -au + a- → -āv a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "adas",
+       "gloss": "that, yonder (asau: nom. sg. masc.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "puruṣaḥ",
+     "glyphs": [
+      {
+       "s": "पुरुषः",
+       "tr": "puruṣaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "puruṣa",
+       "gloss": "person, man; the Person (nom. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "saḥ aham asmi",
+     "glyphs": [
+      {
+       "s": "सोऽहमस्मि",
+       "tr": "saḥ aham asmi"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tad",
+       "gloss": "he (saḥ: nom. sg. masc.; -aḥ + a- → -o with the a- dropped)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "aham",
+       "gloss": "I (nom. sg.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "as",
+       "gloss": "to be (asmi: present 1st sg. 'am')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Pūṣan, sole seer, Yama, Sūrya, son of Prajāpati, spread apart (your) rays, gather in (your) glare. What (is) your form most fair, that of yours I see. He who (is) yonder, yonder Person — he I am.",
+   "ln": 16,
+   "i": "Pūṣan, lone seer, Yama, Sūrya, child of Prajāpati, spread your rays apart and draw in your glare. Your fairest form — that I see. That Person out there, yonder: I am he.",
+   "n": "The first line is all vocatives and imperatives: pūṣann ekarṣe is pūṣan ekarṣe (eka + ṛṣe → ekarṣe), and vyūha and samūha are imperatives of vi-ūh 'spread apart' and sam-ūh 'gather in'. Each title names the sun: Śaṅkara explains ekarṣi as 'the one who goes alone', Yama as the restrainer of all, Prājāpatya as the child of Prajāpati. Yo 'sāv asau is yaḥ asau asau, -au becoming -āv before a vowel; so 'ham asmi is saḥ aham asmi. The dying worshipper asks the sun to soften its light so he can see the Person in the solar disc, and recognizes that Person as himself."
+  },
+  {
+   "v": true,
+   "t": "वायुरनिलममृतमथेदं भस्मांतँ शरीरम् ।\nॐ क्रतो स्मर कृतँ स्मर क्रतो स्मर कृतँ स्मर ॥",
+   "tr": "vāyuḥ anilam amṛtam atha idam bhasma-antam śarīram\nom krato smara kṛtam smara krato smara kṛtam smara",
+   "words": [
+    {
+     "reading": "vāyuḥ anilam amṛtam atha idam",
+     "glyphs": [
+      {
+       "s": "वायुरनिलममृतमथेदं",
+       "tr": "vāyuḥ anilam amṛtam atha idam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vāyu",
+       "gloss": "wind, breath (vāyuḥ: nom. sg.; -uḥ + a- → -ur a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anila",
+       "gloss": "wind, air (anilam: acc. sg. masc.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "a-mṛta",
+       "gloss": "immortal, deathless (amṛtam: acc. sg. masc.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "atha",
+       "gloss": "and now, then (indeclinable)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (nom. sg. neut.; atha + idam → athedam, a + i fusing to e)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bhasma-antam",
+     "glyphs": [
+      {
+       "s": "भस्मांतँ",
+       "tr": "bhasma-antam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhasman",
+       "gloss": "ashes (first compound member)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "anta",
+       "gloss": "end (bhasma-anta 'ending in ashes', bahuvrīhi; antam: nom. sg. neut.; bhasma + anta → bhasmānta; the anusvāra ं stands for the class nasal n, the candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śarīram",
+     "glyphs": [
+      {
+       "s": "शरीरम्",
+       "tr": "śarīram"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śarīra",
+       "gloss": "body (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "krato",
+     "glyphs": [
+      {
+       "s": "क्रतो",
+       "tr": "krato"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kratu",
+       "gloss": "will, resolve, purpose (krato: voc. sg. 'O will')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "smara",
+     "glyphs": [
+      {
+       "s": "स्मर",
+       "tr": "smara"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smṛ",
+       "gloss": "to remember (smara: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kṛtam",
+     "glyphs": [
+      {
+       "s": "कृतँ",
+       "tr": "kṛtam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kṛ",
+       "gloss": "to do (kṛta: past participle 'what has been done, the deed'; kṛtam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "smara",
+     "glyphs": [
+      {
+       "s": "स्मर",
+       "tr": "smara"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smṛ",
+       "gloss": "to remember (smara: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "krato",
+     "glyphs": [
+      {
+       "s": "क्रतो",
+       "tr": "krato"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kratu",
+       "gloss": "will, resolve, purpose (krato: voc. sg. 'O will')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "smara",
+     "glyphs": [
+      {
+       "s": "स्मर",
+       "tr": "smara"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smṛ",
+       "gloss": "to remember (smara: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kṛtam",
+     "glyphs": [
+      {
+       "s": "कृतँ",
+       "tr": "kṛtam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kṛ",
+       "gloss": "to do (kṛta: past participle 'what has been done, the deed'; kṛtam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "smara",
+     "glyphs": [
+      {
+       "s": "स्मर",
+       "tr": "smara"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smṛ",
+       "gloss": "to remember (smara: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "The breath (to) the deathless wind; and then this body ending-in-ashes. Om. O will, remember; what-was-done remember; O will, remember; what-was-done remember.",
+   "ln": 17,
+   "i": "Let my breath go to the deathless wind, and this body end in ashes. Om. Will, remember! Remember what was done! Will, remember! Remember what was done!",
+   "n": "Vāyur anilam amṛtam athedam is vāyuḥ anilam amṛtam atha idam; the verb is left to be supplied, and Śaṅkara supplies 'let it go to', the breath of the dying man returning to the cosmic wind. भस्मांतँ is bhasma-antam, 'ending in ashes', a bahuvrīhi, with the anusvāra for the n and the candrabindu for the final -m. Krato is the vocative of kratu 'will, resolve'; smara and kṛtam are an imperative and a past participle. Śaṅkara reads Om as brahman under the name of Agni, the fire, addressed as kratu, 'whose nature is resolve', and asked to remember all that the speaker has done; the repetition is for emphasis."
+  },
+  {
+   "v": true,
+   "t": "अग्ने नय सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान् ।\nयुयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम ॥",
+   "tr": "agne naya su-pathā rāye asmān viśvāni deva vayunāni vidvān\nyuyodhi asmat juhurāṇam enaḥ bhūyiṣṭhām te namaḥ-uktim vidhema",
+   "words": [
+    {
+     "reading": "agne",
+     "glyphs": [
+      {
+       "s": "अग्ने",
+       "tr": "agne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Agni",
+       "gloss": "Agni, the god of fire, who carries offerings to the gods (agne: voc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "naya",
+     "glyphs": [
+      {
+       "s": "नय",
+       "tr": "naya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nī",
+       "gloss": "to lead (naya: present imperative 2nd sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "su-pathā",
+     "glyphs": [
+      {
+       "s": "सुपथा",
+       "tr": "su-pathā"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "su",
+       "gloss": "good, well (prefix)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "pathin",
+       "gloss": "path, road (su-pathin 'good path'; pathā: instr. sg. 'by a good path')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rāye",
+     "glyphs": [
+      {
+       "s": "राये",
+       "tr": "rāye"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rai",
+       "gloss": "wealth, riches (rāye: dat. sg. 'to wealth'; the -e kept before a- without elision, a Vedic hiatus)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "asmān",
+     "glyphs": [
+      {
+       "s": "अस्मान्",
+       "tr": "asmān"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "asmad",
+       "gloss": "we (asmān: acc. pl. 'us')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "viśvāni",
+     "glyphs": [
+      {
+       "s": "विश्वानि",
+       "tr": "viśvāni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "viśva",
+       "gloss": "all, every (viśvāni: acc. pl. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "deva",
+     "glyphs": [
+      {
+       "s": "देव",
+       "tr": "deva"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "deva",
+       "gloss": "god (deva: voc. sg.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vayunāni",
+     "glyphs": [
+      {
+       "s": "वयुनानि",
+       "tr": "vayunāni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vayuna",
+       "gloss": "way, course; rule, knowledge; for Śaṅkara deeds or knowings (vayunāni: acc. pl. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vidvān",
+     "glyphs": [
+      {
+       "s": "विद्वान्",
+       "tr": "vidvān"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vid",
+       "gloss": "to know (vidvān: perfect participle nom. sg. masc. 'knowing')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "yuyodhi asmat juhurāṇam enaḥ",
+     "glyphs": [
+      {
+       "s": "युयोध्यस्मज्जुहुराणमेनो",
+       "tr": "yuyodhi asmat juhurāṇam enaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yu",
+       "gloss": "to keep away, separate (yuyodhi: Vedic reduplicated imperative 2nd sg. 'keep away'; -i + a- → -y a-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "asmad",
+       "gloss": "we (asmat: abl. pl. 'from us'; -t + j- → -j j-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "hvṛ",
+       "gloss": "to go crookedly, deviate (juhurāṇa: Vedic perfect participle middle 'going crooked, deceitful'; juhurāṇam: acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "enas",
+       "gloss": "sin, wrong, offence (enaḥ: acc. sg. neut.; -aḥ before a voiced consonant → -o)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "bhūyiṣṭhām",
+     "glyphs": [
+      {
+       "s": "भूयिष्ठां",
+       "tr": "bhūyiṣṭhām"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bhūyiṣṭha",
+       "gloss": "most, most abundant (superlative of bahu 'much'; bhūyiṣṭhām: acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te",
+     "glyphs": [
+      {
+       "s": "ते",
+       "tr": "te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tvam",
+       "gloss": "you (te: enclitic dat. sg. 'to you')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "namaḥ-uktim",
+     "glyphs": [
+      {
+       "s": "नमउक्तिं",
+       "tr": "namaḥ-uktim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "namas",
+       "gloss": "bow, homage (first compound member; namaḥ before u- loses the visarga and the hiatus is kept)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ukti",
+       "gloss": "utterance, speech (namaḥ-ukti 'utterance of homage'; uktim: acc. sg. fem.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "vidhema",
+     "glyphs": [
+      {
+       "s": "विधेम",
+       "tr": "vidhema"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vidh",
+       "gloss": "to worship, honour (a god, dat.), offer to (vidhema: optative 1st pl. 'may we offer, may we pay')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Agni, lead by a good path to wealth us, (you) all the ways, O god, knowing. Keep away from us the crooked sin; most abundant to you homage-utterance may we offer.",
+   "ln": 18,
+   "i": "Agni, god who knows all our ways, lead us by the good path to wealth. Keep from us the sin that leads astray, and we will offer you our fullest words of homage.",
+   "n": "The verse is Ṛgveda 1.189.1 and keeps its Vedic forms: rāye asmān leaves the hiatus unelided; yuyodhy asmaj juhurāṇam eno is yuyodhi asmat juhurāṇam enaḥ, yuyodhi a reduplicated imperative of yu 'keep away', juhurāṇa a perfect participle middle of hvṛ 'go crooked'; vidhema is the optative 1st plural of vidh 'worship, honour', 'may we offer'. नमउक्तिं is namaḥ-uktim, 'speech of homage', the visarga lost before u- and the hiatus kept. Śaṅkara takes the 'good path' as the way of no return, as against the southern way of those who go and come back again, and the 'wealth' as the enjoyment of the fruit of works."
+  },
+  {
+   "v": true,
+   "t": "॥ इति ईशोपनिषत् ॥",
+   "tr": "iti īśa-upaniṣat",
+   "words": [
+    {
+     "reading": "iti",
+     "glyphs": [
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      },
+      {
+       "s": "इति",
+       "tr": "iti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iti",
+       "gloss": "thus (indeclinable; closes a quotation)",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "īśa-upaniṣat",
+     "glyphs": [
+      {
+       "s": "ईशोपनिषत्",
+       "tr": "īśa-upaniṣat"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "īśa",
+       "gloss": "lord, the Lord (first compound member; the Upanishad is named from its opening word īśā)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "upaniṣad",
+       "gloss": "Upanishad, secret teaching (nom. sg. upaniṣat, final -d devoiced to -t in pause; īśa + upaniṣat → īśopaniṣat, a + u fusing to o)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Thus the Īśa Upaniṣad.",
+   "p": true,
+   "i": "Here ends the Īśa Upaniṣad.",
+   "n": "The colophon; iti 'thus' closes a text as it closes a quotation."
+  },
+  {
+   "v": true,
+   "t": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥",
+   "tr": "om pūrṇam adaḥ pūrṇam idam pūrṇāt pūrṇam udacyate\npūrṇasya pūrṇam ādāya pūrṇam eva avaśiṣyate",
+   "words": [
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam adaḥ",
+     "glyphs": [
+      {
+       "s": "पूर्णमदः",
+       "tr": "pūrṇam adaḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole, complete (past participle of pṝ 'fill'; nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "adas",
+       "gloss": "that, yonder (adaḥ: nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam idam",
+     "glyphs": [
+      {
+       "s": "पूर्णमिदं",
+       "tr": "pūrṇam idam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "idam",
+       "gloss": "this (nom. sg. neut.; final -m written as anusvāra before the next consonant)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇāt pūrṇam udacyate",
+     "glyphs": [
+      {
+       "s": "पूर्णात्पूर्णमुदच्यते",
+       "tr": "pūrṇāt pūrṇam udacyate"
+      },
+      {
+       "s": "।",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (pūrṇāt: abl. sg. 'from the whole'; written here joined to the next word)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ud-añc",
+       "gloss": "to raise up, draw up (udacyate: present passive 3rd sg. 'is raised up, comes up'; the passive stem of añc is acya-)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇasya",
+     "glyphs": [
+      {
+       "s": "पूर्णस्य",
+       "tr": "pūrṇasya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (gen. sg. 'of the whole')",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "br": true
+    },
+    {
+     "reading": "pūrṇam ādāya",
+     "glyphs": [
+      {
+       "s": "पूर्णमादाय",
+       "tr": "pūrṇam ādāya"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (acc. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ā-dā",
+       "gloss": "to take, take away (ādāya: gerund 'having taken')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pūrṇam eva avaśiṣyate",
+     "glyphs": [
+      {
+       "s": "पूर्णमेवावशिष्यते",
+       "tr": "pūrṇam eva avaśiṣyate"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pūrṇa",
+       "gloss": "full, whole (nom. sg. neut.)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "eva",
+       "gloss": "just, alone (indeclinable; eva + a- → evā-)",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "ava-śiṣ",
+       "gloss": "to leave over (avaśiṣyate: present passive 3rd sg. 'is left over, remains')",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Om. Full (is) that, full (is) this; from the full the full is raised up; of the full the full having taken, the full alone remains.",
+   "p": true,
+   "i": "Om. That is whole and this is whole. Out of the whole the whole arises. Take the whole from the whole, and the whole is what is left.",
+   "n": "The invocation of #2, explained there."
+  },
+  {
+   "v": true,
+   "t": "ॐ शांतिः शांतिः शांतिः ॥",
+   "tr": "om śāntiḥ śāntiḥ śāntiḥ",
+   "words": [
+    {
+     "reading": "om",
+     "glyphs": [
+      {
+       "s": "ॐ",
+       "tr": "om"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "om",
+       "gloss": "Om, the sacred syllable (indeclinable; opens a recitation)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "śāntiḥ",
+     "glyphs": [
+      {
+       "s": "शांतिः",
+       "tr": "śāntiḥ"
+      },
+      {
+       "s": "॥",
+       "tr": " ",
+       "role": "punct"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "śānti",
+       "gloss": "peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "l": "Om. Peace, peace, peace.",
+   "p": true,
+   "n": "As at #3, explained there."
+  }
+ ],
+ "glossary": {
+  "ईशोपनिषत्": "īśa-upaniṣat — īśa — lord, the Lord (first compound member; the Upanishad is named from its opening word īśā); upaniṣad — Upanishad, secret teaching (nom. sg. upaniṣat, final -d devoiced to -t in pause; īśa + upaniṣat → īśopaniṣat, a + u fusing to o)",
+  "ॐ": "om — om — Om, the sacred syllable (indeclinable; opens a recitation)",
+  "पूर्णमदः": "pūrṇam adaḥ — pūrṇa — full, whole, complete (past participle of pṝ 'fill'; nom. sg. neut.); adas — that, yonder (adaḥ: nom. sg. neut.)",
+  "पूर्णमिदं": "pūrṇam idam — pūrṇa — full, whole (nom. sg. neut.); idam — this (nom. sg. neut.; final -m written as anusvāra before the next consonant)",
+  "पूर्णात्": "pūrṇāt — pūrṇa — full, whole (abl. sg. 'from the whole')",
+  "पूर्णमुदच्यते": "pūrṇam udacyate — pūrṇa — full, whole (nom. sg. neut.); ud-añc — to raise up, draw up (udacyate: present passive 3rd sg. 'is raised up, comes up'; the passive stem of añc is acya-)",
+  "पूर्णस्य": "pūrṇasya — pūrṇa — full, whole (gen. sg. 'of the whole')",
+  "पूर्णमादाय": "pūrṇam ādāya — pūrṇa — full, whole (acc. sg. neut.); ā-dā — to take, take away (ādāya: gerund 'having taken')",
+  "पूर्णमेवावशिष्यते": "pūrṇam eva avaśiṣyate — pūrṇa — full, whole (nom. sg. neut.); eva — just, alone (indeclinable; eva + a- → evā-); ava-śiṣ — to leave over (avaśiṣyate: present passive 3rd sg. 'is left over, remains')",
+  "शांतिः": "śāntiḥ — śānti — peace, calm (nom. sg.; the anusvāra ं stands for the class nasal n, śānti = शान्ति)",
+  "अथ": "atha — atha — now, here begins (indeclinable particle opening a work or section)",
+  "ईशा": "īśā — īś — lord, master, ruler (īśā: instr. sg. 'by the Lord')",
+  "वास्यमिदँ": "vāsyam idam — vas — to dwell, inhabit; Śaṅkara takes vas 'to clothe, cover' (vāsya: gerundive 'to be dwelt in', for Śaṅkara 'to be covered'; nom. sg. neut.); idam — this (nom. sg. neut.; the Vedic candrabindu ँ marks the final -m nasalized before s-)",
+  "सर्वं": "sarvam — sarva — all, whole, every (nom. sg. neut.)",
+  "यत्किञ्च": "yat kim ca — yad — what, which (yat: nom. sg. neut.); kim — what (nom. sg. neut.; with ca makes the indefinite 'whatever'; -m + c- → -ñ c-); ca — and (indeclinable; yat kiñca: 'whatever at all')",
+  "जगत्यां": "jagatyām — jagatī — the moving world, the earth (loc. sg. 'in the moving world')",
+  "जगत्": "jagat — jagat — moving, what moves, a living thing (from gam 'go'; nom. sg. neut.)",
+  "तेन": "tena — tad — that, it (tena: instr. sg. 'by that, with that')",
+  "त्यक्तेन": "tyaktena — tyaj — to leave, give up, renounce (tyakta: past participle; tyaktena instr. sg. neut. 'by what is given up', for Śaṅkara 'by renunciation')",
+  "भुञ्जीथा": "bhuñjīthāḥ — bhuj — to enjoy, eat; for Śaṅkara 'to protect' (pālayethāḥ, i.e. preserve yourself) (bhuñjīthāḥ: optative middle 2nd sg. 'you should enjoy'; -āḥ before a voiced consonant loses the visarga)",
+  "मा": "mā — mā — do not (prohibitive particle)",
+  "गृधः": "gṛdhaḥ — gṛdh — to covet, be greedy (gṛdhaḥ: aorist injunctive 2nd sg.; with mā 'do not covet')",
+  "कस्यस्विद्धनम्": "kasya svit dhanam — kim — who (kasya: gen. sg. 'whose, of whom'); svit — pray, then (particle of question or doubt; -t + dh- → -d dh-); dhana — wealth, property (nom. or acc. sg. neut.)",
+  "कुर्वन्नेवेह": "kurvan eva iha — kṛ — to do, make (kurvan: present participle nom. sg. masc. 'doing'; final -n after a short vowel doubles to -nn before a vowel); eva — just, only (indeclinable; eva + iha → eveha, a + i fusing to e); iha — here, in this world (indeclinable)",
+  "कर्माणि": "karmāṇi — karman — act, work, ritual work (acc. pl. neut.)",
+  "जिजीविषेच्छतँ": "jijīviṣet śatam — jīv — to live (jijīviṣet: desiderative optative 3rd sg. 'one should wish to live'; -t + ś- → -c ch-); śata — a hundred (śatam: acc. sg. neut.; Vedic candrabindu for the final -m before s-)",
+  "समाः": "samāḥ — samā — year (acc. pl. fem.; accusative of time, 'for … years')",
+  "एवं": "evam — evam — thus, in this way (indeclinable)",
+  "त्वयि": "tvayi — tvam — you (tvayi: loc. sg. 'in you, in your case')",
+  "नान्यथेतोऽस्ति": "na anyathā itaḥ asti — na — not (indeclinable; na + a- → nā-); anyathā — otherwise, in another way (indeclinable adverb; anyathā + itaḥ → anyatheto, ā + i fusing to e); itas — from this, than this (itaḥ: adverb in -tas; -aḥ + a- → -o with the a- dropped, marked by the avagraha ऽ); as — to be (asti: present 3rd sg. 'there is')",
+  "न": "na — na — not (indeclinable)",
+  "कर्म": "karma — karman — act, work (nom. sg. neut.)",
+  "लिप्यते": "lipyate — lip — to smear, stain (lipyate: present passive 3rd sg. 'is smeared on, clings')",
+  "नरे": "nare — nara — man, person (loc. sg. 'to the man, on the man')",
+  "असुर्या": "asuryāḥ — asurya — belonging to the asuras, the anti-gods; demonic (nom. pl. masc.; -āḥ before a vowel or voiced sound loses the visarga)",
+  "नाम": "nāma — nāman — name (nāma: acc. sg. used as adverb 'by name, called')",
+  "ते": "te — tad — that (te: nom. pl. masc. 'those')",
+  "लोका": "lokāḥ — loka — world (nom. pl. masc.; -āḥ before a vowel loses the visarga)",
+  "अन्धेन": "andhena — andha — blind, dark (instr. sg. neut.)",
+  "तमसाऽऽवृताः": "tamasā āvṛtāḥ — tamas — darkness (tamasā: instr. sg. 'by darkness'); ā-vṛ — to cover, enclose (āvṛtāḥ: past participle nom. pl. masc. 'covered'; tamasā + ā- → tamasā-, the merged vowel marked by the double avagraha ऽऽ)",
+  "ताँस्ते": "tān te — tad — that (tān: acc. pl. masc. 'to those'; -n + t- → -ṃs t-, written here with candrabindu); tad — that, he (te: nom. pl. masc. 'they')",
+  "प्रेत्याभिगच्छन्ति": "pretya abhigacchanti — pra-i — to go forth, depart, die (pretya: gerund 'having departed, after death'; pretya + a- → pretyā-); abhi-gam — to go to, reach (abhigacchanti: present 3rd pl.)",
+  "ये": "ye — yad — who (ye: nom. pl. masc.)",
+  "के": "ke — kim — who (ke: nom. pl. masc.; ye ke ca 'whoever')",
+  "चात्महनो": "ca ātma-hanaḥ — ca — and (indeclinable; ca + ā- → cā-); ātman — self, the Self (first compound member); han — killing, slayer (ātma-han 'self-slaying'; hanaḥ: nom. pl. masc.; -aḥ before a voiced consonant → -o)",
+  "जनाः": "janāḥ — jana — person, people (nom. pl. masc.)",
+  "अनेजदेकं": "anejat ekam — an-ej — not to stir (anejat: negated present participle of ej 'stir, tremble', nom. sg. neut. 'unmoving'; -t + e- → -d e-); eka — one (ekam: nom. sg. neut.)",
+  "मनसो": "manasaḥ — manas — mind (manasaḥ: abl. sg. 'than the mind'; -aḥ before a voiced consonant → -o)",
+  "जवीयो": "javīyaḥ — javīyas — swifter (comparative from ju 'hasten', cf. java 'swift'; nom. sg. neut.; -aḥ before n- → -o)",
+  "नैनद्देवा": "na enat devāḥ — na — not (indeclinable; na + e- → nai-); enad — this, it (enat: acc. sg. neut.; -t + d- → -d d-); deva — god; for Śaṅkara the senses, 'the shining ones' (devāḥ: nom. pl.; -āḥ before a vowel loses the visarga)",
+  "आप्नुवन्पूर्वमर्षत्": "āpnuvan pūrvam arṣat — āp — to reach, obtain (āpnuvan: imperfect 3rd pl. 'they reached', the augment merging with the root's ā-); pūrva — first, before (pūrvam: acc. sg. neut. as adverb 'ahead, beforehand'); ṛṣ — to flow, rush, go (arṣat: present participle nom. sg. neut. 'rushing, going')",
+  "तद्धावतोऽन्यानत्येति": "tat dhāvataḥ anyān atyeti — tad — that (tat: nom. sg. neut.; -t + dh- → -d dh-); dhāv — to run (dhāvataḥ: present participle acc. pl. masc. 'running'; -aḥ + a- → -o with the a- dropped); anya — other (anyān: acc. pl. masc.); ati-i — to go beyond, outrun (atyeti: present 3rd sg.; ati + eti → atyeti)",
+  "तिष्ठत्तस्मिन्नपो": "tiṣṭhat tasmin apaḥ — sthā — to stand (tiṣṭhat: present participle nom. sg. neut. 'standing'); tad — that (tasmin: loc. sg. 'in that'; final -n after a short vowel doubles before a vowel); ap — water (apaḥ: acc. pl. fem. 'the waters'; for Śaṅkara the activities of beings; -aḥ before m- → -o)",
+  "मातरिश्वा": "mātariśvā — Mātariśvan — Mātariśvan, the wind, literally 'growing in the mother'; for Śaṅkara the all-sustaining vital air (nom. sg.)",
+  "दधाति": "dadhāti — dhā — to put, place, assign; to support (dadhāti: present 3rd sg.)",
+  "तदेजति": "tat ejati — tad — that (nom. sg. neut.; -t + e- → -d e-); ej — to stir, move (ejati: present 3rd sg.)",
+  "तन्नैजति": "tat na ejati — tad — that (nom. sg. neut.; -t + n- → -n n-); na — not (indeclinable; na + e- → nai-); ej — to stir, move (ejati: present 3rd sg.)",
+  "तद्दूरे": "tat dūre — tad — that (nom. sg. neut.; -t + d- → -d d-); dūra — far (dūre: loc. sg. 'far away')",
+  "तद्वन्तिके": "tat u antike — tad — that (nom. sg. neut.; -t before a voiced sound → -d); u — and, also (particle; u + a- → v a-); antika — near (antike: loc. sg. 'near at hand')",
+  "तदन्तरस्य": "tat antaḥ asya — tad — that (nom. sg. neut.; -t + a- → -d a-); antar — within, inside (indeclinable adverb; antaḥ before a vowel → antar); idam — this (asya: gen. sg. 'of this')",
+  "सर्वस्य": "sarvasya — sarva — all (gen. sg.)",
+  "तदु": "tat u — tad — that (nom. sg. neut.; -t + u- → -d u-); u — and, also (emphatic particle)",
+  "सर्वस्यास्य": "sarvasya asya — sarva — all (gen. sg.; -a + a- → -ā-); idam — this (asya: gen. sg.)",
+  "बाह्यतः": "bāhyataḥ — bāhyatas — outside, from outside (adverb, with the genitive 'outside of')",
+  "यस्तु": "yaḥ tu — yad — who (yaḥ: nom. sg. masc.; -aḥ + t- → -as t-); tu — but, now (particle)",
+  "सर्वाणि": "sarvāṇi — sarva — all (acc. pl. neut.)",
+  "भूतान्यात्मन्येवानुपश्यति": "bhūtāni ātmani eva anupaśyati — bhūta — being, creature (bhūtāni: acc. pl. neut.; -i + ā- → -y ā-); ātman — the Self (ātmani: loc. sg.; -i + e- → -y e-); eva — just, only (indeclinable; eva + a- → evā-); anu-dṛś — to look at, perceive (anupaśyati: present 3rd sg. 'sees')",
+  "सर्वभूतेषु": "sarva-bhūteṣu — sarva — all (first compound member); bhūta — being, creature (bhūteṣu: loc. pl. 'in all beings')",
+  "चात्मानं": "ca ātmānam — ca — and (indeclinable; ca + ā- → cā-); ātman — the Self (ātmānam: acc. sg.)",
+  "ततो": "tataḥ — tatas — from that, after that (adverb in -tas; -aḥ before n- → -o)",
+  "विजुगुप्सते": "vijugupsate — vi-gup — to shrink from, loathe (vijugupsate: desiderative middle 3rd sg. 'shrinks away'; jugups- is the desiderative stem of gup)",
+  "यस्मिन्सर्वाणि": "yasmin sarvāṇi — yad — which (yasmin: loc. sg. 'in which, when'); sarva — all (sarvāṇi: nom. pl. neut.)",
+  "भूतान्यात्मैवाभूद्विजानतः": "bhūtāni ātmā eva abhūt vijānataḥ — bhūta — being (bhūtāni: nom. pl. neut.; -i + ā- → -y ā-); ātman — the Self (ātmā: nom. sg.; ātmā + eva → ātmaiva); eva — just, only (indeclinable; eva + a- → evā-); bhū — to become, be (abhūt: root aorist 3rd sg. 'has become'; -t + v- → -d v-); vi-jñā — to know, discern (vijānataḥ: present participle gen. sg. masc. 'for one who knows')",
+  "तत्र": "tatra — tatra — there, in that case (indeclinable)",
+  "को": "kaḥ — kim — what (kaḥ: nom. sg. masc.; -aḥ before m- → -o)",
+  "मोहः": "mohaḥ — moha — delusion, bewilderment (nom. sg.)",
+  "कः": "kaḥ — kim — what (nom. sg. masc.)",
+  "शोक": "śokaḥ — śoka — grief, sorrow (nom. sg.; -aḥ before a vowel other than a- loses the visarga)",
+  "एकत्वमनुपश्यतः": "ekatvam anupaśyataḥ — ekatva — oneness (acc. sg.); anu-dṛś — to see, perceive (anupaśyataḥ: present participle gen. sg. masc. 'for one who sees')",
+  "स": "saḥ — tad — he, that (saḥ: nom. sg. masc.; saḥ before a consonant is written sa)",
+  "पर्यगाच्छुक्रमकायमव्रण-मस्नाविरँ": "paryagāt śukram akāyam avraṇam asnāviram — pari-gā — to go around, encompass (paryagāt: root aorist 3rd sg. 'has gone around'; -t + ś- → -c ch-); śukra — bright, shining, pure (nom. or acc. sg. neut.); a-kāya — bodiless (nom. or acc. sg. neut.); a-vraṇa — without wound, unscarred (nom. or acc. sg. neut.); a-snāvira — without sinews (nom. or acc. sg. neut.; Vedic candrabindu for the final -m; the print's hyphen marks the pāda boundary after avraṇa-, its final -m written with the next pāda)",
+  "शुद्धमपापविद्धम्": "śuddham apāpa-viddham — śuddha — pure, clean (nom. or acc. sg. neut.); a — not (negative prefix to the whole compound); pāpa — evil, sin (first compound member); viddha — pierced (past participle of vyadh; a-pāpa-viddha 'not pierced by evil', nom. or acc. sg. neut.)",
+  "कविर्मनीषी": "kaviḥ manīṣī — kavi — seer, poet, wise one (nom. sg. masc.; -iḥ before a voiced consonant → -ir); manīṣin — thoughtful, wise; for Śaṅkara the ruler of the mind (manīṣī: nom. sg. masc.)",
+  "परिभूः": "paribhūḥ — pari-bhū — encompassing, being over all (paribhūḥ: nom. sg. masc.)",
+  "स्वयम्भू-र्याथातथ्यतोऽर्थान्": "svayam-bhūḥ yāthātathyataḥ arthān — svayam — oneself, by oneself (first compound member); bhū — being, existing (svayam-bhū 'self-existent'; bhūḥ: nom. sg. masc.; -ūḥ before y- → -ūr); yāthātathya — the state of being exactly as it is (yāthātathyataḥ: adverb in -tas 'according to truth, as things really are'; -aḥ + a- → -o with the a- dropped); artha — thing, object, aim (arthān: acc. pl. masc.)",
+  "व्यदधाच्छाश्वतीभ्यः": "vyadadhāt śāśvatībhyaḥ — vi-dhā — to distribute, ordain, apportion (vyadadhāt: imperfect 3rd sg. 'he apportioned'; -t + ś- → -c ch-); śāśvata — everlasting, perpetual (śāśvatībhyaḥ: dat. pl. fem. 'for the everlasting')",
+  "समाभ्यः": "samābhyaḥ — samā — year (samābhyaḥ: dat. pl. 'for the years')",
+  "अन्धं": "andham — andha — blind, dark (acc. sg. neut.)",
+  "तमः": "tamaḥ — tamas — darkness (acc. sg. neut.)",
+  "प्रविशन्ति": "praviśanti — pra-viś — to enter (praviśanti: present 3rd pl.)",
+  "येऽविद्यामुपासते": "ye avidyām upāsate — yad — who (ye: nom. pl. masc.; -e + a- → -e with the a- dropped, marked by the avagraha ऽ); a-vidyā — not-knowledge, ignorance; for Śaṅkara ritual works (avidyām: acc. sg. fem.); upa-ās — to sit near; to serve, devote oneself to (upāsate: present middle 3rd pl.)",
+  "भूय": "bhūyaḥ — bhūyas — more, greater (nom. or acc. sg. neut.; -aḥ before a vowel other than a- loses the visarga)",
+  "इव": "iva — iva — as it were, as if (indeclinable)",
+  "तमो": "tamaḥ — tamas — darkness (acc. sg. neut.; -aḥ before y- → -o)",
+  "य": "ye — yad — who (ye: nom. pl. masc.; -e before a vowel → -a, the y- lost and the hiatus kept)",
+  "उ": "u — u — indeed (emphatic particle)",
+  "विद्यायाँ": "vidyāyām — vidyā — knowledge; for Śaṅkara meditation on the deities (vidyāyām: loc. sg. 'in knowledge'; Vedic candrabindu for the final -m)",
+  "रताः": "ratāḥ — ram — to delight, take pleasure (ratāḥ: past participle nom. pl. masc. 'delighting in, devoted to')",
+  "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया": "anyat eva āhuḥ vidyayā anyat āhuḥ avidyayā — anya — other, different (anyat: nom. sg. neut.; -t + e- → -d e-); eva — indeed, just (indeclinable; eva + ā- → evā-); ah — to say (āhuḥ: perfect 3rd pl. with present sense 'they say'; -uḥ + v- → -ur v-); vidyā — knowledge (vidyayā: instr. sg. 'by knowledge'; -ā + a- → -ā, marked by the avagraha); anya — other (anyat: nom. sg. neut.; -t + ā- → -d ā-); ah — to say (āhuḥ: perfect 3rd pl.; -uḥ + a- → -ur a-); a-vidyā — not-knowledge, ignorance (avidyayā: instr. sg.)",
+  "इति": "iti — iti — thus (indeclinable; closes a quotation)",
+  "शुश्रुम": "śuśruma — śru — to hear (śuśruma: perfect 1st pl. 'we have heard')",
+  "धीराणां": "dhīrāṇām — dhīra — wise, steadfast (dhīrāṇām: gen. pl. 'of the wise')",
+  "नस्तद्विचचक्षिरे": "naḥ tat vicacakṣire — asmad — we (naḥ: enclitic dat. pl. 'to us'; -aḥ + t- → -as t-); tad — that (tat: acc. sg. neut.; -t + v- → -d v-); vi-cakṣ — to make clear, explain (vicacakṣire: perfect middle 3rd pl. 'they explained')",
+  "विद्यां": "vidyām — vidyā — knowledge (acc. sg. fem.)",
+  "चाविद्यां": "ca avidyām — ca — and (indeclinable; ca + a- → cā-); a-vidyā — not-knowledge, ignorance (avidyām: acc. sg. fem.)",
+  "च": "ca — ca — and (indeclinable)",
+  "यस्तद्वेदोभयँ": "yaḥ tat veda ubhayam — yad — who (yaḥ: nom. sg. masc.; -aḥ + t- → -as t-); tad — that (tat: acc. sg. neut.; -t + v- → -d v-); vid — to know (veda: perfect with present sense 3rd sg. 'knows'; veda + u- → vedo-, a + u fusing to o); ubhaya — both, of both kinds (ubhayam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+  "सह": "saha — saha — together (indeclinable)",
+  "अविद्यया": "avidyayā — a-vidyā — not-knowledge, ignorance (avidyayā: instr. sg. 'by not-knowledge')",
+  "मृत्युं": "mṛtyum — mṛtyu — death (acc. sg. masc.)",
+  "तीर्त्वा": "tīrtvā — tṝ — to cross over (tīrtvā: gerund 'having crossed')",
+  "विद्ययाऽमृतमश्नुते": "vidyayā amṛtam aśnute — vidyā — knowledge (vidyayā: instr. sg.; -ā + a- → -ā, marked by the avagraha); a-mṛta — immortal; immortality, the deathless (amṛtam: acc. sg. neut.); aś — to reach, attain (aśnute: present middle 3rd sg.)",
+  "येऽसम्भूतिमुपासते": "ye asambhūtim upāsate — yad — who (ye: nom. pl. masc.; a- dropped after -e, marked by the avagraha); a-sambhūti — non-becoming; for Śaṅkara unmanifest primal nature, prakṛti (asambhūtim: acc. sg. fem.); upa-ās — to devote oneself to (upāsate: present middle 3rd pl.)",
+  "सम्भूत्याँ": "sambhūtyām — sambhūti — becoming, coming into being; for Śaṅkara the manifest brahman called Hiraṇyagarbha (sambhūtyām: loc. sg.; Vedic candrabindu for the final -m)",
+  "अन्यदेवाहुः": "anyat eva āhuḥ — anya — other (anyat: nom. sg. neut.; -t + e- → -d e-); eva — indeed (indeclinable; eva + ā- → evā-); ah — to say (āhuḥ: perfect 3rd pl. 'they say')",
+  "सम्भवादन्यदाहुरसम्भवात्": "sambhavāt anyat āhuḥ asambhavāt — sambhava — becoming, origin (sambhavāt: abl. sg. 'from becoming'; -t + a- → -d a-); anya — other (anyat: nom. sg. neut.; -t + ā- → -d ā-); ah — to say (āhuḥ: perfect 3rd pl.; -uḥ + a- → -ur a-); a-sambhava — non-becoming (asambhavāt: abl. sg. 'from non-becoming')",
+  "सम्भूतिं": "sambhūtim — sambhūti — becoming; for Śaṅkara here asambhūti with the a- unwritten (acc. sg. fem.)",
+  "विनाशं": "vināśam — vināśa — destruction, perishing; for Śaṅkara the perishable manifest brahman (vināśam: acc. sg. masc.)",
+  "विनाशेन": "vināśena — vināśa — destruction, the perishable (vināśena: instr. sg. 'by the perishable')",
+  "सम्भूत्याऽमृतमश्नुते": "sambhūtyā amṛtam aśnute — sambhūti — becoming; for Śaṅkara non-becoming (sambhūtyā: instr. sg.; -ā + a- → -ā, marked by the avagraha); a-mṛta — the deathless, immortality (amṛtam: acc. sg. neut.); aś — to attain (aśnute: present middle 3rd sg.)",
+  "हिरण्मयेन": "hiraṇmayena — hiraṇmaya — golden, made of gold (instr. sg. neut.)",
+  "पात्रेण": "pātreṇa — pātra — vessel, dish; here a lid (pātreṇa: instr. sg. 'by a vessel')",
+  "सत्यस्यापिहितं": "satyasya apihitam — satya — truth, the real (satyasya: gen. sg.; -a + a- → -ā-); api-dhā — to put on, cover, close (apihitam: past participle nom. sg. neut. 'covered')",
+  "मुखम्": "mukham — mukha — face, mouth, opening (nom. sg. neut.)",
+  "तत्त्वं": "tat tvam — tad — that (tat: acc. sg. neut.); tvam — you (nom. sg.)",
+  "पूषन्नपावृणु": "pūṣan apāvṛṇu — Pūṣan — Pūṣan, the nourishing sun-god, guardian of roads and travellers (voc. sg.; final -n after a short vowel doubles before a vowel); apa-ā-vṛ — to uncover, open (apāvṛṇu: present imperative 2nd sg. 'uncover')",
+  "सत्यधर्माय": "satya-dharmāya — satya — truth (first compound member); dharma — law, nature, dharma (satya-dharma 'whose dharma is truth', bahuvrīhi; dharmāya: dat. sg. 'for one whose dharma is truth')",
+  "दृष्टये": "dṛṣṭaye — dṛṣṭi — seeing, sight (dṛṣṭaye: dat. sg. 'for seeing')",
+  "पूषन्नेकर्षे": "pūṣan eka-ṛṣe — Pūṣan — Pūṣan, the nourishing sun-god (voc. sg.; -n doubled before a vowel); eka — one, alone (first compound member); ṛṣi — seer; for Śaṅkara 'one who goes' (eka-ṛṣi 'sole seer, lone traveller'; ṛṣe: voc. sg.; eka + ṛ- → ekar-)",
+  "यम": "yama — Yama — Yama, the controller; for Śaṅkara the sun as restrainer of all (voc. sg.)",
+  "सूर्य": "sūrya — Sūrya — Sūrya, the sun (voc. sg.)",
+  "प्राजापत्य": "prājāpatya — prājāpatya — descended from Prajāpati, the lord of creatures (voc. sg.)",
+  "व्यूह": "vyūha — vi-ūh — to spread apart, scatter (vyūha: present imperative 2nd sg.)",
+  "रश्मीन्": "raśmīn — raśmi — ray, beam (raśmīn: acc. pl. masc.)",
+  "समूह": "samūha — sam-ūh — to draw together, gather in (samūha: present imperative 2nd sg.)",
+  "तेजः": "tejaḥ — tejas — brilliance, glare, fiery energy (acc. sg. neut.)",
+  "यत्ते": "yat te — yad — which (yat: nom. sg. neut.); tvam — you (te: enclitic gen. sg. 'your')",
+  "रूपं": "rūpam — rūpa — form, appearance (nom. sg. neut.)",
+  "कल्याणतमं": "kalyāṇatamam — kalyāṇa — fair, beautiful, auspicious (kalyāṇatama: superlative 'most fair'; nom. sg. neut., with rūpam)",
+  "तत्ते": "tat te — tad — that (tat: acc. sg. neut.); tvam — you (te: enclitic gen. sg. 'your')",
+  "पश्यामि": "paśyāmi — dṛś — to see (paśyāmi: present 1st sg. 'I see')",
+  "योऽसावसौ": "yaḥ asau asau — yad — who (yaḥ: nom. sg. masc.; -aḥ + a- → -o with the a- dropped); adas — that, yonder (asau: nom. sg. masc.; -au + a- → -āv a-); adas — that, yonder (asau: nom. sg. masc.)",
+  "पुरुषः": "puruṣaḥ — puruṣa — person, man; the Person (nom. sg.)",
+  "सोऽहमस्मि": "saḥ aham asmi — tad — he (saḥ: nom. sg. masc.; -aḥ + a- → -o with the a- dropped); aham — I (nom. sg.); as — to be (asmi: present 1st sg. 'am')",
+  "वायुरनिलममृतमथेदं": "vāyuḥ anilam amṛtam atha idam — vāyu — wind, breath (vāyuḥ: nom. sg.; -uḥ + a- → -ur a-); anila — wind, air (anilam: acc. sg. masc.); a-mṛta — immortal, deathless (amṛtam: acc. sg. masc.); atha — and now, then (indeclinable); idam — this (nom. sg. neut.; atha + idam → athedam, a + i fusing to e)",
+  "भस्मांतँ": "bhasma-antam — bhasman — ashes (first compound member); anta — end (bhasma-anta 'ending in ashes', bahuvrīhi; antam: nom. sg. neut.; bhasma + anta → bhasmānta; the anusvāra ं stands for the class nasal n, the candrabindu for the final -m)",
+  "शरीरम्": "śarīram — śarīra — body (nom. sg. neut.)",
+  "क्रतो": "krato — kratu — will, resolve, purpose (krato: voc. sg. 'O will')",
+  "स्मर": "smara — smṛ — to remember (smara: present imperative 2nd sg.)",
+  "कृतँ": "kṛtam — kṛ — to do (kṛta: past participle 'what has been done, the deed'; kṛtam: acc. sg. neut.; Vedic candrabindu for the final -m)",
+  "अग्ने": "agne — Agni — Agni, the god of fire, who carries offerings to the gods (agne: voc. sg.)",
+  "नय": "naya — nī — to lead (naya: present imperative 2nd sg.)",
+  "सुपथा": "su-pathā — su — good, well (prefix); pathin — path, road (su-pathin 'good path'; pathā: instr. sg. 'by a good path')",
+  "राये": "rāye — rai — wealth, riches (rāye: dat. sg. 'to wealth'; the -e kept before a- without elision, a Vedic hiatus)",
+  "अस्मान्": "asmān — asmad — we (asmān: acc. pl. 'us')",
+  "विश्वानि": "viśvāni — viśva — all, every (viśvāni: acc. pl. neut.)",
+  "देव": "deva — deva — god (deva: voc. sg.)",
+  "वयुनानि": "vayunāni — vayuna — way, course; rule, knowledge; for Śaṅkara deeds or knowings (vayunāni: acc. pl. neut.)",
+  "विद्वान्": "vidvān — vid — to know (vidvān: perfect participle nom. sg. masc. 'knowing')",
+  "युयोध्यस्मज्जुहुराणमेनो": "yuyodhi asmat juhurāṇam enaḥ — yu — to keep away, separate (yuyodhi: Vedic reduplicated imperative 2nd sg. 'keep away'; -i + a- → -y a-); asmad — we (asmat: abl. pl. 'from us'; -t + j- → -j j-); hvṛ — to go crookedly, deviate (juhurāṇa: Vedic perfect participle middle 'going crooked, deceitful'; juhurāṇam: acc. sg. neut.); enas — sin, wrong, offence (enaḥ: acc. sg. neut.; -aḥ before a voiced consonant → -o)",
+  "भूयिष्ठां": "bhūyiṣṭhām — bhūyiṣṭha — most, most abundant (superlative of bahu 'much'; bhūyiṣṭhām: acc. sg. fem.)",
+  "नमउक्तिं": "namaḥ-uktim — namas — bow, homage (first compound member; namaḥ before u- loses the visarga and the hiatus is kept); ukti — utterance, speech (namaḥ-ukti 'utterance of homage'; uktim: acc. sg. fem.)",
+  "विधेम": "vidhema — vidh — to worship, honour (a god, dat.), offer to (vidhema: optative 1st pl. 'may we offer, may we pay')",
+  "पूर्णात्पूर्णमुदच्यते": "pūrṇāt pūrṇam udacyate — pūrṇa — full, whole (pūrṇāt: abl. sg. 'from the whole'; written here joined to the next word); pūrṇa — full, whole (nom. sg. neut.); ud-añc — to raise up, draw up (udacyate: present passive 3rd sg. 'is raised up, comes up'; the passive stem of añc is acya-)"
+ },
+ "about": "The Upanishads are the closing portions of the Vedas, prose and verse teachings, often framed as dialogues between teacher and pupil, that turn from the ritual of the older hymns and manuals to the question behind it: what is the one reality, brahman, and what is the Self, ātman, that knows it. They are the source of the Vedānta, 'the end of the Veda', and Śaṅkara's commentaries made them the core of its non-dual school. The Īśa Upaniṣad belongs to the White (Śukla) Yajurveda, where it forms the fortieth and last chapter of the Vājasaneyī Saṃhitā and stands first in the traditional list of the principal Upanishads. In eighteen verses (in the Kāṇva recension, which this text follows) it moves from its famous opening, that the whole moving world is the Lord's dwelling and is enjoyed only by renouncing it, through a portrait of the Self as unmoving yet swifter than the mind, to the paired paradoxes of knowledge and ignorance, becoming and non-becoming, and ends with a dying worshipper's prayer to the sun and to Agni for the path beyond death."
+}

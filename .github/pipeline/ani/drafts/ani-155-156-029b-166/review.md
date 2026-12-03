@@ -58,3 +58,42 @@ Checked:
 - **Known but too narrow (__broaden__):** `wḏꜣt` (soundness, safekeeping); `sḏr` is adequate (the participle sense is already there); `mn` is adequate (the second word covers "suffer; suffering").
 
 Counts (pass 1): major 0, minor 11, style 2.
+
+## Pass 2
+
+Checked afresh:
+- **units.json, re-read in full after pass 1.** Every glyph role and tr was checked against the reading; that includes the joined sḫr·n and the three ꜣst with Q1 log. Every grammatical label was checked: the sḏm·f of wish in di·k / ḥꜥ·k / srs·k; the sḏm·n·f in ii·n·i, in·n and sḫr·n; the passive participle ddw; the relative forms mrrt / mrr; the stative ḫr; n wn; the direct genitives tp wsir and wḏꜣt sr pn; ink N; the nominal pw sentence.
+- **l, i and say.** `l` was checked word by word and `i` against `l`. No Budge wording and no remembered modern-translation phrasing was found; "lift" in U13 is plain English, and the note marks Budge's "lift up thy head" as his. say forms and lemma strings were checked.
+- **q and rubric.** q still matches the packet, with the splits and the one join re-indexed. The red-ink statements in U0, U1, U4, U5, U7, U8 and U11 agree with the flags.
+- **gloss.json.** Each of the five entries was checked against the units and known-lemmas.json, and every known lemma used was checked for whether its entry covers this part's sense.
+
+Final check: units.json and gloss.json both parse. The glyph sequence still equals the packet's (365, identical).
+
+### Units changes
+
+- **about · major:** "On the papyrus the amulets themselves are painted beside their texts" is supported by neither the packet nor Budge's text, so it was removed. "Written after the Confession of Spell 125 and Spell 42" stated the papyrus order as fact; it now reads "in Budge's edition they follow Spell 125 and Spell 42", which the packet's start note supports. "Each is spoken over a thing laid with the mummy", "the backbone of Osiris" and "knot … of red stone" went beyond the titles. Done: the about now says only that each title names an amulet, and lists them as the titles do: a djed of gold (the emblem of Osiris), a knot of a stone that is probably red (Budge: carnelian) which the text ties to Isis, a heart of seher-stone, and a headrest placed under the head of the Osiris Ani.
+- **U7 (w57) · note · minor:** "The house leaves it as 'seher-stone'" claimed a house rendering that does not exist; shr is not in any published part. Done: "it is rendered here 'seher-stone', after the signs and Budge's reading, rather than given a modern name."
+- **U11 (title of Spell 166) · note · minor:** The note said the headrest was "to lift it up and keep it on the body, as the text that follows says". The text says nothing about keeping the head on the body. Done: "to rouse and lift it, as the text that follows says."
+- **U12 (w96–w100) · note · minor:** The note ended "Either way the headrest is to rouse the dead god", but on Budge's reading ("remove disasters") nothing is roused. Done: "On this reading …".
+- **U6 (w51) · note · style:** Pass 1 added "Budge's own letters, bettau-f", which left a second "Budge reads bettau-f" later in the same note. Done: the second one now reads "Budge renders it 'what he abhors' …".
+
+### Gloss changes
+
+- **srs · grammar · minor:** The entry called srs "4-lit. in form". s-r-s is a 3-lit. causative of the 2-lit. rs, so this was wrong. The entry also left out the spelled-out writing of U13. Done: "3-lit.", plus "or spelled out with the bolt s, r and a second s before the stem". The example is now "srs·k 'may you rouse', a wish".
+- **shr · claim · minor:** The entry repeated "the house leaves it as 'seher-stone'". Done: "rendered 'seher-stone', after the signs and Budge".
+- **tit · meaning/writing · minor:** "The 'knot of Isis'" is a modern name, not anything in the text. The entry also did not say that the sign's value is uncertain, which the unit note says. Done: "the knot amulet, Isis's as the djed is Osiris's", "written with the knot of cloth V39 and its stroke, t as complement and a stone block as classifier", "the value of the knot sign is not settled".
+- **__broaden__ wḏꜣt · added · minor:** The known entry is only the Sound Eye, which does not cover U5's "safeguard". Done: the old entry is kept whole, followed by " · also soundness, safekeeping: a safeguard (?) (noun f.; written with the eye as classifier; 'the blood of Isis … are the safeguard of this noble'; Budge: ut'at, 'a protection')".
+
+### Refused / checked without change
+
+- **wrs and ꜥḫnm:** Correct as written. wrs matches the unit (wr, r, rs, the unread w, headrest classifier). ꜥḫnm states its doubt and matches the note.
+- **sḏr:** No broadening. The known entry already has "the one who lies down, the sleeper (?) (participle; perhaps the dead god …)". Its "with an animal as classifier" describes another writing, but it does not mis-gloss this one.
+- **mn / mnw:** No broadening. The second word of mn already covers "to suffer, be ill; ailment, suffering … with the bird of bad things". mnw "Min / monuments" is a different lemma and is not used.
+- **bṯꜣ:** No broadening. "Wrong, wrongdoing, crime (noun)" covers btꜣw·f.
+- **rs / srs:** No change. The known rs ("to be awake, keep watch") is not used here. srs is properly its own new lemma, as srs-tp / srs-ḥr are names in ani-147.
+- **Others:** ꜣḫ (effective power), sr (noble), wnn (n wn), tw (also written ṯw), ḏd (djed pillar), sšm (guide), ṯs (tie; raise up) and ḥꜥꜥ already cover their uses.
+- **ib:** No broadening for "a heart amulet". The word means "heart" here; only the object is an amulet.
+- **Background sentences (U0, U4):** "Hung at the throat of the mummy" (U0) and "laid at the throat" (U4) were kept as one-sentence religious background, which conventions allow. They are not presented as Ani's text.
+- **U14 i "I bind your vindication to you":** Refused again, for the reason given in Pass 1.
+
+Counts (pass 2): units: major 1, minor 3, style 1. gloss: major 0, minor 4, style 0.

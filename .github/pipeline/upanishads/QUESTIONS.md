@@ -8,3 +8,21 @@
 - Kena 3.10 (kena-3 unit 10): source prints शशाकादतुम्; the words are śaśāka ādātum, expected spelling
   शशाकादातुम् (द for दा). Left as printed; the reading gives śaśāka ādātum and the note says what the
   text should read. Awaiting the owner's ruling.
+- Kena 4.5 (kena-4 unit 5): source prints यद्देतद्गच्छतीव; the words are yad etad gacchati iva, expected
+  spelling यदेतद्गच्छतीव (द doubled). Left as printed; the reading gives yat etat and the note says what
+  the text should read. Awaiting the owner's ruling.
+- Kena 4.8 (kena-4 unit 8): source prints तसै; the word is tasyai, expected spelling तस्यै. Left as
+  printed; reading and note give tasyai. Awaiting the owner's ruling.
+- Kena closing invocation (kena-4 unit 11): source prints निराकारोद्…; expected निराकरोद् (nirākarot), as
+  the same invocation reads at kena-1 unit 2. Left as printed; reading and note give nirākarot.
+  Awaiting the owner's ruling.
+- Kena 3 vā/vai (kena-3, published): kena-4 reads वा before a vowel with the hiatus kept (ब्रह्मणो वा
+  एतद्, तस्माद्वा एते, यो वा एताम्) as vai 'indeed', since vā 'or' would have fused with the vowel. By the
+  same sandhi the kena-3 readings of अग्निर्वा अहम्, जातवेदा वा अहम्, वायुर्वा अहम्, मातरिश्वा वा अहम्
+  (kena-3 drafts/words.txt lines 38, 41, 78, 81; unit 4 note "a particle of emphasis") should be vai
+  too. The kena-4 run did not change the published kena-3 (one part per run); a later run or the owner
+  should re-read those four tokens as vai, rebuild kena-3, and adjust the unit 4 note.
+- Rule 5b (README, owner 2026-11-06) asks for clear misprints to be corrected in the reading text; the
+  Upanishads' build requires the tokens to tile source/ exactly and the source must not be edited, so
+  the Kena misprints are published as printed with the note, per rule 5b's fallback. If the owner
+  wants the correction shown in the Devanagari, the build needs an emend list (as the Nights have).

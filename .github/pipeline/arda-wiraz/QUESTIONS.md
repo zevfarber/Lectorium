@@ -99,3 +99,10 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - Uncertain readings and senses: lūtag, wišādag, abāz-kūn, akanārag-darīm / darīm (Haug's alternative "sealed" in the note), wadag, payūš, afrawāft, drafšnīg (Haug's footnote variant garzišnīg in the note).
 - Spellings built from Haug's letters with dictionary defaults, not checked letter by letter on n145–n150 (full list in drafts/arda-wiraz-010/review.md and the drafter's report): e.g. TNYDc, wʾt-1, bck-ʾdwyn', ʾpʾlwn', ʾhlwb'-dʾt, ptyrptʾlyh, dwš-hmpwrskyh, dyl-gcšnyh.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-03 · readings left open in chapters 18–21
+- New word-signs identified from Haug's Roman, the sense and the Aramaic word, added to the table: OŠMWN- ašnūdan (§18.4, Haug vashammûnḍ; the drafter's ŠMOWN- corrected in review: Haug's initial va- is always ayin, O); NPLWN- ōftādan (§18.8, checked letter by letter on n151); SDKWN- darrīdan (§18.13, Haug sedkûnd); KLBA sag; PWME dahān (§19.2); KON nūn (§19.9). Only NPLWN- was read letter by letter; SDKWNd and šwpnd on n151 line 7 cannot be read sign by sign at this scan's resolution.
+- §18.11: the figure 9000 stays one group "9000" in `w`; `t` reads it out hyphenated, nō-hazār, to keep one word per group; III is written 3 as in ch. 17. Decided meanwhile.
+- Uncertain readings, marked (?): damag (§18.3), argand (§18.6), šōbēnd (§18.13, letters šwpnd without the y of -ēnd), asazāg (§18.13), kamār (§21.2). zofar taken as "deep" (§18.6), Haug's "jaws" in the note.
+- agazand (§18.2) written ʾgcnd like the settled gcwnd: the type shows none of the S-shaped z.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

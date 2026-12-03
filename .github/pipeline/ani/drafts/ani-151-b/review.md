@@ -50,3 +50,77 @@ Counts: 2 major, 11 minor, 3 style.
 - **mn (S27) as a stative "used like an adverb"**: Doubtful, but harmless, and Budge has "everlastingly". Not changed.
 - **ln values, `p` flags, rubric flags and "in red" notes**: All checked against the packet: the eight line-1 restarts plus the VI heading inside line 1 give sections V–XIII. No change.
 - **ẖrt-nṯr "literally 'what is under the god'" (S1)**: This is the house gloss in known-lemmas. Kept.
+
+## Pass 2 — units
+
+Edited in place by script (json load/dump, indent 1, ensure_ascii=False). Verified after the edit: the 714 glyph codes,
+their order and the `restored` flags match the file as received from pass 1, and every word's morph indices cover its
+glyphs exactly once. Units are numbered from 0 as in pass 1.
+
+### Pass-1 changes re-checked
+
+- **S16 `wḏ n·i ptḥ`: confirmed.** A pronoun dative before a noun subject is regular, and the split keeps every sign
+  read. The label "sḏm·f with a past sense" was stated as a plain fact. A past sense in a transitive sḏm·f is not the
+  normal Middle Egyptian use, so the note now says it is taken that way to match `wḏ·n rꜥ`. Doubt is now marked in `l`
+  and `i`, and a third reading is named (see changes).
+- **S28 `mꜣꜥ-ḫrw·ti`: confirmed.** The X1 + Z4 ending matches `mn·ti` (S15), and the parallel with S23 holds. One
+  supporting claim was replaced (see changes).
+
+### Changes
+
+| Unit | Field | Severity | What was wrong | What was done |
+|---|---|---|---|---|
+| S9 | l / i / n | minor | `ḥw` was rendered "implanted" ("an obstacle is implanted for you"). That word is the phrasing of a remembered modern translation and cannot be built from the glossary's ḥwi "strike". | Replaced with "driven in" (ḥwi "strike", and of a stake or peg "drive in"), marked (?) in `l` / `i`. The note was reworded to match, and a glossary broadening was added (see gloss). |
+| S11 | morph (kꜣ·(k)) / n | minor | The verb "say, think" was filed under lemma `kꜣ` (ka / bull / particle), and the glosser broadened `kꜣ` to hold it. The house glossary already has `kꜣi` "cry out, call aloud; think, plan", written k-ꜣ with the man with hand to mouth, which are exactly these signs. | Lemma changed to `kꜣi`. The note now names kꜣi and says the glossary has it with this classifier. The particle alternative stays in the note. |
+| S5 | n | minor | Claim not supported by the text, the packet or any published part: "the great cat is a form of the sun-god in the Book of the Dead". "God of air and light, who lifts the sky" went beyond the house gloss of Shu. | The cat sentence was cut. Shu is now "the god of the air, who holds up the sky", the glossary wording. |
+| S16 | l / i / n | minor | The reading is called doubtful in the note, but `l` / `i` carried no mark. "In the sḏm·f with a past sense" was stated without qualification. The alternative that parallels `wḏ·n rꜥ` exactly was not mentioned. | `l` "for-me(?)", `i` "Ptah has commanded (it) for me (?), …". The note says the past sense is taken from the parallel. It also adds the reading wḏ·n ptḥ with the seated man as a slip, and why it is not preferred (it leaves a sign unread). |
+| S28 | n | minor | The note said "no feminine noun mꜣꜥ-ḫrwt is known". That is a lexical claim the packet cannot support. | Replaced with the evidence in the text itself: section VII writes the noun after m, `m mꜣꜥ-ḫrw`, without the t and strokes. |
+| S21 | l | minor | `l` had "are-struck", but the subject ḫfty·k is singular (no plural strokes; the note says so), `i` has "is struck" and the note has "'is struck'". | `l` "is-struck". |
+| S8 | n | minor | Pass 1 made `l` / `i` singular ("which-is-done" / "that is done") but left the note glossing irrt as "'which are done'". | Note "'which is done'". |
+| S15 | l / n | minor | (a) `l` gave mn·ti as "established" alone. The word has two morphs (mn + ·ti), and `i` has "you being established". (b) The alternative "describe the house" did not say that pr is masculine and would not take ·ti. | (a) `l` "established · you", as S28's "true-of-voice · you". (b) The note adds "though pr is masculine and the ending would then be a slip". |
+| S26 | n | minor | Wrong grammatical label: "the nisba noun from nḏ". A -ty noun formed from a verb is not a nisba, which is formed from a noun or preposition. | "a noun in -ty formed from nḏ 'protect'". Pass 1 had kept this as "loose but harmless". |
+| S33 | morph (pwy) | minor | Lemma `pw`. Every published occurrence of the written form pwy (ani-001-a, 017-a/b/c/d, 018-a/b, 079…, hymn-to-osiris and others) takes the house lemma `pwy` "this, that". | Lemma `pwy`. |
+| S8 | l | style | "reckoned(?)" did not match the parallel "is-counted" in the same unit. | "is-reckoned(?)". |
+
+Counts: 0 major, 10 minor, 1 style.
+
+### Considered and refused
+
+- **S12/S13 reading `msti` (U33 ti)**: The published parts read `msṯi` with V13. Here the established sign is U33, the note says so, and the lemma is the house `imsty`. Kept.
+- **S5 `miy` (second reed tr i, reading y)**: This is the house practice for two reeds (e.g. ꜣny: each reed tr i, reading y). Kept.
+- **S21 stray I9 coded suff ·f inside the ·k morph; G1 phon ꜣ in ḫfty**: The G1 coding matches the house (22× in published parts). The stray sign was refused in pass 1 with the 151-a precedent. Kept.
+- **S11 mk with D36 det, wi as G43 phon + A1 det**: The published parts are split on D36 (phon ꜥ ×2, det ×2). Pass 1's choice is defensible and the note explains it. Kept.
+- **S25 mryw·k as "passive participle"**: It could also be analysed as the relative form, but the label is defensible and the rendering "your beloved" is the same either way. Kept.
+- **S9 "as a man at his task"**: ẖrt is "what belongs to one, affairs". "Task" is a fair English rendering, built from the gloss and not taken from a remembered translation. Kept.
+- **S10 "to flood the riverbanks", S11 "here I am … you shall say"**: These follow directly from the glossed senses (smḥ, wḏb, mk wi, kꜣi), not from remembered wording. Kept.
+- **S34 "alive" for ꜥnḫ, the kꜣp readings**: These are already marked doubtful. Pass 1 also refused them. Kept.
+- **S7 "perhaps for the figure that speaks and answers" (A2 in šꜣbty)**: It is hedged and concerns the classifier only. Kept.
+- **S20, S26, S32 background sentences (the body of Osiris, Horus as protector of his father)**: These agree with the published 151-a notes. Kept.
+- **`ln`, `p`, rubric flags, "in red" notes, restored-word notes (w96–102 in S10/S11), Budge's numerals**: All rechecked against the packet. No change.
+- **Budge-isms**: None in `l` / `i` ("triumphant", "saith" occur only in quotations of Budge in notes). The only modern-translation phrasing found was S9's "implanted", which was changed.
+
+## Pass 2 — gloss
+
+Edited in place by script. Checked by script after the edit: every morph lemma in units.json is a key of
+known-lemmas.json or of gloss.json; no gloss entry is unused; every `__broaden__` value is the known-lemmas entry
+copied whole + " · " + the new sense.
+
+### Changes
+
+| Lemma | Field | Severity | What was wrong | What was done |
+|---|---|---|---|---|
+| kꜣ (`__broaden__`) | removed | minor | The broadening put a separate verb ("say, think") under the lemma of ka / bull / the particle. The house glossary already has that verb as `kꜣi`. The added sense was also pinned to this passage ("kꜣ·k … the reading is doubtful, and it may be the particle"). | Removed, since the lemma `kꜣ` is no longer used in units.json. |
+| kꜣi (`__broaden__`) | added | minor | The units now use `kꜣi` for "you shall say", and the known entry has only "cry out, call aloud (?)" and "think, plan". | Old entry whole + " · also to say (?) (verb; kꜣ·k 'you shall say', bringing in the words to be spoken)". |
+| smḥ (`__broaden__`) | value | minor | The added sense was pinned to the passage ("smḥ of the riverbanks"). It also derived smḥ from mḥ "fill", which contradicts the units note: that note explains the t of smḥt from the causative of mḥ "be drowned". | " · also to flood, fill with water (verb; of land)". |
+| ḥwi (`__broaden__`) | added | minor | S9 now renders ḥwi "drive in", which the known entry "strike, hit, beat" does not cover. | Old entry whole + " · also to drive in (verb; of a stake or peg, by striking it)". |
+| imntt (`__broaden__`) | added | minor | S1 uses imntt as the adjective "western" after ꜣḫt, but the known entry has only the noun "the West". (iꜣbtt already has "also eastern (nisba adjective …)".) | Old entry whole + " · also western (nisba adjective, feminine, after a feminine noun: ꜣḫt imntt 'the western horizon')". |
+| kꜣp | value | minor | The entry ran several senses together with semicolons instead of the house " · also …" pattern. It invented noun senses ("lurker", "hiding place") in one bracket labelled "doubtful", with the doubt not attached to the right sense. | "kꜣp — to cense, fumigate (verb; the censer sign) · also to cover, hide (verb) · also hiding place, hide (noun) · also one who hides, lurker (?) (noun; a doubtful reading; Budge: Kep, as a name)". |
+| sḏb | value | minor | The entry was pinned to this passage ("written sḏbt with a forked staff, the reading doubtful") and put "(?)" on the meaning, which is not in doubt. What is doubtful is the reading of the sign here, and the units note already says so. | "sḏb — obstacle, hindrance, impediment (noun; Budge: set'ebet)". |
+
+Counts: 0 major, 7 minor, 0 style.
+
+### Considered and refused
+
+- **šꜣbty, kꜣt, ẖni**: The descriptions of how each is written (pool sign, man with a load, ẖn sign with the boat) are in the house style of ani-151-a's gloss ("with the brazier as classifier"). They are general to the lemma. Kept.
+- **nḏty "(noun; formed from nḏ 'protect')"**: Correct, and it does not use the wrong "nisba" label that the units note had. Kept.
+- **No missing lemmas**: Pass 1's split in S16 introduced `n` (preposition) and `·i`, both in known-lemmas. Pass 1's `mꜣꜥ-ḫrw·ti` uses `mꜣꜥ-ḫrw` and `·ti`, both known. Pass 2's `kꜣi` and `pwy` are known.

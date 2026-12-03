@@ -160,10 +160,16 @@ def _cut_sequence(p):
         d = pagelib.detect(int(leaf), add=e.get('add', []))
         num = {tuple(int(x) for x in k.split(',')): v for k, v in e.get('num', {}).items()}
         drop = {tuple(int(x) for x in k.split(',')) for k in e.get('drop', [])}
+        # "start": a sentence whose number stands in the margin outside the detector's range (a chapter's first
+        # line, not indented); the sentence begins at this shape, which is a word and is kept (2026-12-03).
+        start = {tuple(int(x) for x in k.split(',')): v for k, v in e.get('start', {}).items()}
         for li in e['lines']:
             if li >= len(d['lines']):
                 raise ValueError(f'leaf {leaf}: no line {li} (the page has {len(d["lines"])})')
             for j, b in enumerate(d['lines'][li]['blocks']):
+                if (li, j) in start:
+                    cur = start[(li, j)]
+                    seen.append(cur)
                 if (li, j) in num:
                     cur = num[(li, j)]
                     seen.append(cur)
@@ -173,7 +179,7 @@ def _cut_sequence(p):
                 if cur is None:
                     raise ValueError(f'leaf {leaf} line {li}: word shapes before the first sentence number')
                 seq.append((cur, int(leaf), d['lines'][li]['base'], b, d['x0']))
-        for (li, j) in list(num) + list(drop):
+        for (li, j) in list(num) + list(drop) + list(start):
             if li not in e['lines'] or li >= len(d['lines']) or j >= len(d['lines'][li]['blocks']):
                 raise ValueError(f'leaf {leaf}: {li},{j} is not a shape of a listed line')
     return seq, seen
@@ -207,7 +213,7 @@ def check_established(p):
         if ns != list(range(ns[0], ns[0] + len(ns))) or ns[0] not in (0, 1):
             errs.append(f'chapter {c}: sentence numbers are not 1…{len(ns)} in order: {ns[:12]}…')
     for a, t in sents:
-        if len(t) < 3 or re.search(r'[§¶{}|<>^&*#@=~_]|\d', re.sub(r'\b[IVXLC]+\b', '', t)):
+        if len(t) < 3 or re.search(r'[§¶{}|<>^&*#@=~_]|\d', re.sub(r'\b[IVXLC]+\b|\b\d{3,}\b', '', t)):
             errs.append(f'{a}: OCR debris or a stray digit in the Roman text: {t[:60]!r}')
     try:
         seq, seen = _cut_sequence(p)

@@ -14,7 +14,7 @@
 | arda-wiraz-008 | Chapters 13–14 · Good wives, priests, warriors, farmers, craftsmen | pp. 35–39 | published |
 | arda-wiraz-009 | Chapters 15–16 · Shepherds, householders, peacemakers; the river of tears | pp. 39–44 | published |
 | arda-wiraz-010 | Chapter 17 · The wicked soul at the bridge | pp. 44–49 | published |
-| arda-wiraz-011 | Chapters 18–21 · Hell |  | todo |
+| arda-wiraz-011 | Chapters 18–21 · Hell's darkness; sodomite, menstruant, murderer | pp. 49–53 | established |
 | arda-wiraz-012 | Chapters 22–27 · Hell |  | todo |
 | arda-wiraz-013 | Chapters 28–32 · Hell |  | todo |
 | arda-wiraz-014 | Chapters 33–38 · Hell |  | todo |

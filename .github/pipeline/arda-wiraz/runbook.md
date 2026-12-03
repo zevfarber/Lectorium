@@ -27,6 +27,10 @@ A short line (a paragraph's last word or two before the ⁘) can fall below the 
 missing from the sheet (2026-11-30, chapter 2). Find its baseline (page y) and give it to the leaf as
 `"add": [y, …]`; make the sheets with `python3 tools/sheet.py <leaf>+y+y` so the line numbers you read
 include it. A leaf without `add` numbers its lines exactly as before.
+A chapter's first line that is not indented puts its sentence number in the margin, outside the detector's
+range, so the number has no box (2026-12-03, §19.1 on n152). Give that sentence as `"start": {"line,shape": "19.1"}`
+on its first word's shape: the sentence begins there and the word is kept (a `num` would drop the word's image).
+A figure of three or more digits that Haug prints in the Roman (9000, §18.11) is accepted by the pin's check.
 
 ## ACTION draft — the three roles
 `R3 packet arda-wiraz <id>` writes `drafts/<id>/packet.md`: the pinned Roman sentences, every spelling already

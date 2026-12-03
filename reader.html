@@ -731,9 +731,9 @@
   <button id="signsBtn" title="Sign reference — the alphabet and the classifiers" style="display:none">📜 Signs</button>
   <button id="quadBtn" title="As written — show the signs blocked into quadrats as on the papyrus" style="display:none">▦ As written</button>
   <span id="rateWrap">🔊 <input type="range" id="rate" min="0.4" max="1.2" step="0.05" value="0.92" title="Speech speed"></span>
-  <button id="aboutBtn" title="Home — what Lectorium is, and your invite code">🏠 Home</button>
+  <button id="aboutBtn" title="Home — what Lectorium is, and your code">🏠 Home</button>
   <button id="feedbackBtn" title="Send a note to the project" style="display:none">✉ Feedback</button>
-  <button id="tutorBtn" title="In-app tutor — invite code or API key">🎓 Tutor</button>
+  <button id="tutorBtn" title="In-app tutor — code or API key">🎓 Tutor</button>
 </header>
 
 <main>
@@ -772,7 +772,7 @@
   </details>
   <div id="tutorSetup">
     <b>🎓 In-app tutor</b> — answers questions about the focused sentence using Claude (Haiku).
-    <div id="codeRow" style="margin:8px 0;display:none">Beta readers: the tutor comes with your invite code. <input id="codeIn2" type="text" placeholder="Invite code" style="max-width:180px"> <button id="codeSave2">Use code</button></div>
+    <div id="codeRow" style="margin:8px 0;display:none">The tutor comes with a subscription or a beta code. <input id="codeIn2" type="text" placeholder="Your code" style="max-width:180px"> <button id="codeSave2">Use code</button></div>
     <div class="dim">Or run it on your own Anthropic API key, pay-per-use: a typical question costs a fraction of a cent.</div>
     <div style="margin:8px 0">
       <input id="anthKey" type="password" placeholder="Paste your Anthropic API key (sk-ant-…)">
@@ -857,14 +857,14 @@
 
     <div class="hmPlans" id="hmPlans">
       <h2 class="hmH2">Three ways to read</h2>
-      <p>Lectorium opens to everyone soon. This is how it will work.</p>
+      <p>The library is open. Subscriptions begin soon.</p>
       <ul class="hmTiers">
         <li><b>Free</b> <span>The opening lines of every text. No sign-up.</span></li>
         <li><b>Free sign-up</b> <span>The opening of every text, and one whole text of your choice.</span></li>
         <li><b>Subscription</b> <span>Read every text in full. Your subscription includes tutor questions, and you can buy more when they run out.</span></li>
       </ul>
       <form class="hmForm" id="suForm" novalidate>
-        <p><b>Reserve your free text.</b> Leave your email and name the text you want. We will write to you when the library opens, and again when subscriptions begin.</p>
+        <p><b>Sign up free.</b> Leave your email and you get a code at once. It opens one whole text of your choice. We will write to you when subscriptions begin.</p>
         <label for="suEmail">Email</label>
         <input id="suEmail" type="email" autocomplete="email" maxlength="200" required>
         <label for="suText">The text you want</label>
@@ -900,10 +900,10 @@
 
     <div class="hmDoor" id="hmDoor">
     <div id="wlCodeBox" class="wlCode" style="display:none">
-      Lectorium is in a private beta. Enter the invite code from your invitation to open the library. The code also turns on the reading tutor and lets your notes reach us.
-      <div class="wlRow"><input id="codeIn" type="text" placeholder="Invite code" autocomplete="off"><button id="codeSave" class="fixSend">Enter code</button></div>
+      Do you have a code? Enter it here.
+      <div class="wlRow"><input id="codeIn" type="text" placeholder="Your code" autocomplete="off"><button id="codeSave" class="fixSend">Enter code</button></div>
       <div id="codeMsg" class="fixMsg"></div>
-      <div class="dim wlSmall">During the beta we count which texts each invite code opens and how far it reads, to see what works. Nothing else is recorded.</div>
+      <div class="dim wlSmall">We count which texts each code opens and how far it reads, to see what works. Nothing else is recorded.</div>
     </div>
     <div class="wlRow" id="wlOpenRow"><button class="hmBtn" type="button" onclick="closeWelcome()">Open the library</button></div>
     </div>
@@ -6448,12 +6448,12 @@ const previewOn = (function(){ try {
 let OFFER = null;   // {story id: 'ok' | 'ear' | 'soon'} from the listening sweep (branch listen-results)
 /* Code levels (2026-12-02). The service says what a code is: beta (invited testers: everything, as before),
    free (openings, plus one whole work chosen once), scholar (everything in one language), paid (everything).
-   A visitor with no code exists only in preview for now. Preview keeps its own code for the tab, so the
+   A visitor with no code gets the openings (public from 2026-12-03). Preview keeps its own code for the tab, so the
    whole path — sign up, get a code, choose a text — can be tried without touching a saved invite code. */
 function codeStore(){ return previewOn ? sessionStorage : localStorage; }
 function codeInfo(){ try { return JSON.parse(codeStore().getItem(previewOn ? 'pvInfo' : 'inviteInfo') || 'null') || null; } catch(e) { return null; } }
 function setCodeInfo(d){ try { codeStore().setItem(previewOn ? 'pvInfo' : 'inviteInfo', JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null })); } catch(e) {} }
-function tierNow(){ if (!inviteCode()) return previewOn ? 'none' : 'beta'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
+function tierNow(){ if (!inviteCode()) return 'none'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
 function gated(){ return tierNow() !== 'beta'; }
 function openingOnly(m){
   const t = tierNow(), i = codeInfo() || {};
@@ -6527,15 +6527,16 @@ async function saveCode(raw, msgEl){
   if (msgEl) msgEl.textContent = 'Checking…';
   try {
     const d = await svcPost('/code', { code: c });
-    if (!d.ok) { if (msgEl) msgEl.textContent = 'That code is not recognised. Please check the invitation.'; return false; }
+    if (!d.ok) { if (msgEl) msgEl.textContent = 'That code is not recognised. Please check it and try again.'; return false; }
     try { codeStore().setItem(previewOn ? 'pvCode' : 'inviteCode', c); } catch(e) {}
     setCodeInfo(d);
-    if (msgEl) msgEl.textContent = 'Welcome' + (d.name ? ', ' + d.name : '') + (d.tier === 'free' ? '. Your code is saved.' : '. The tutor is on.');
+    if (msgEl) msgEl.textContent = 'Welcome' + (d.name ? ', ' + d.name : '') + (d.tier === 'free' ? '. Your code is saved.' : '. Your code is saved and the tutor is on.');
     unlockLibrary();
-    updateSpendInfo();
+    updateSpendInfo(); reloadCurrent();
     return true;
   } catch(e) { if (msgEl) msgEl.textContent = 'Could not reach the service. Please try again in a moment.'; return false; }
 }
+function reloadCurrent(){ try { if (!MANIFEST.length) return; let i = +$('storySel').value; if (!(i >= 0) || !MANIFEST[i]) i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1; if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } catch(e) {} }
 function unlockLibrary(){ document.body.classList.remove('locked'); if (typeof wlSyncDoor === 'function') wlSyncDoor(); }
 function wlSyncDoor(){ const lk = document.body.classList.contains('locked'); if ($('hmEnter')) $('hmEnter').textContent = lk ? 'Enter invite code' : 'Open the library'; }
 function openWelcome(){ const m = $('welcomeModal'); const was = m.classList.contains('open'); m.classList.add('open'); wlSyncDoor();
@@ -6595,9 +6596,9 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
       $(btnId).disabled = false;
     });
   }
-  /* In preview the sign-up is the real one: the service issues a free code, shown once and kept for the tab.
-     For the public it is still the waiting list (below) until the free tier opens. */
-  if (previewOn) $('suForm').addEventListener('submit', async ev => {
+  /* The sign-up is the real one (public from 2026-12-03): the service issues a free code, shown on the page
+     and saved in this browser (in preview: for the tab). The same email always gets the same code back. */
+  $('suForm').addEventListener('submit', async ev => {
     ev.preventDefault(); ev.stopImmediatePropagation();
     const msg = $('suMsg'), email = clean($('suEmail').value);
     if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return; }
@@ -6605,18 +6606,14 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
     $('suSend').disabled = true; msg.textContent = 'Sending…';
     try {
       const d = await svcPost('/signup', { email: email, want: clean($('suText').value) });
-      try { sessionStorage.setItem('pvCode', d.code); } catch(e) {}
+      try { codeStore().setItem(previewOn ? 'pvCode' : 'inviteCode', d.code); } catch(e) {}
       setCodeInfo(d);
-      msg.innerHTML = 'You are in. Your code is <b>' + escapeHtml(d.code) + '</b>. Keep it: it opens Lectorium on any device. ' +
+      updateSpendInfo(); reloadCurrent();
+      msg.innerHTML = 'You are in. Your code is <b>' + escapeHtml(d.code) + '</b>. Keep it: it opens Lectorium on any device. If you lose it, sign up again with the same email. ' +
         (d.scopeLabel ? 'Your whole text is ' + escapeHtml(d.scopeLabel) + '.' : 'Open the library, find the text you want, and choose it at the end of its opening.');
     } catch(e) { msg.textContent = e.message || 'Could not send. Please try again in a moment.'; }
     $('suSend').disabled = false;
   }, true);
-  wire('suForm', 'suSend', 'suMsg', 'suHp', 'home:signup', msg => {
-    const email = clean($('suEmail').value), text = clean($('suText').value);
-    if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return null; }
-    return '[SIGN-UP] email: ' + email + ' | text wanted: ' + (text || '(none named)');
-  }, 'You are on the list. We will write to you when the library opens.');
   wire('scForm', 'scSend', 'scMsg', 'scHp', 'home:scholar', msg => {
     const name = clean($('scName').value), email = clean($('scEmail').value);
     if (!name) { msg.textContent = 'Please enter your name.'; $('scName').focus(); return null; }
@@ -6642,7 +6639,6 @@ if (SERVICE_URL) {
   $('codeIn').addEventListener('keydown', e => { if (e.key === 'Enter') saveCode($('codeIn').value, $('codeMsg')); });
   $('codeSave2').onclick = () => saveCode($('codeIn2').value, $('spendInfo'));
 }
-if (SERVICE_URL && !inviteCode() && !previewOn) { document.body.classList.add('locked'); openWelcome(); }
 if (SERVICE_URL && inviteCode()) svcPost('/code', { code: inviteCode() }).then(d => { if (d && d.ok) setCodeInfo(d); }).catch(() => {});
 else { try { if (!localStorage.getItem('welcomed')) setTimeout(openWelcome, 400); } catch(e) {} }
 /* reading counts: per invite code, which text and how far — sent when leaving a text */
@@ -6672,11 +6668,11 @@ function fmtCents(c){ return c >= 100 ? '$' + (c / 100).toFixed(2) : c.toFixed(c
 function updateSpendInfo(){
   const el = $('spendInfo'); if (!el) return;
   el.textContent = tutorKey() ? ('Key saved ✓ · spent so far on this device: ' + fmtCents(spendCents()))
-    : (SERVICE_URL && inviteCode()) ? ('Invite code ' + inviteCode() + ' ✓ · the tutor is on.') : 'No code or key saved yet.';
+    : (SERVICE_URL && inviteCode()) ? ('Code ' + inviteCode() + ' ✓' + (tierNow() === 'free' ? ' · the tutor comes with a subscription.' : ' · the tutor is on.')) : 'No code or key saved yet.';
 }
 function tutorErrMsg(e){
   return e.message === 'NOKEY'
-    ? (SERVICE_URL ? 'Enter your invite code to use the tutor — click 🎓 Tutor in the top bar.' : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
+    ? (SERVICE_URL ? 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.' : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
     : 'Tutor error: ' + e.message;
 }
 $('tutorBtn').onclick = () => { $('tutorSetup').classList.toggle('open'); updateSpendInfo(); };
@@ -7018,7 +7014,7 @@ function fillLibrary(selIdx){
     og.label = lang;
     groups[lang].forEach(wi => {
       const o = document.createElement('option');
-      o.value = wi; o.textContent = WORKS[wi].label + (progressOf(WORKS[wi].label) ? ' \u00b7 in progress' : '');
+      o.value = wi; o.textContent = WORKS[wi].label + (WORKS[wi].indices.every(i => offerOf(MANIFEST[i].id) === 'soon') ? ' \u00b7 forthcoming' : progressOf(WORKS[wi].label) ? ' \u00b7 in progress' : '');
       og.appendChild(o);
     });
     ws.appendChild(og);
@@ -7064,7 +7060,7 @@ function fillStorySel(wi, selIdx){
   const useGroups = order.some(g => g !== '');
   const addOpt = (parent, i) => {
     const o = document.createElement('option');
-    o.value = i; o.textContent = storyLabel(MANIFEST[i]);
+    o.value = i; o.textContent = storyLabel(MANIFEST[i]) + (offerOf(MANIFEST[i].id) === 'soon' ? ' \u00b7 forthcoming' : '');
     parent.appendChild(o);
   };
   order.forEach(g => {

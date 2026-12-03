@@ -2824,3 +2824,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 2, both in pointed verse, the print's other marks kept): P1045L17 حَزِعْنَا→جَزِعْنَا (dropped dot); P1046L02 آنَّا→انَّا (madda for bare alif, as the line before prints it).
 - Kept as printed with a note: P1044L12 بدلك (badā laka run together, alif missing; pointed with a dagger alif); P1044L08 كلما (kullu mā); P1044L02 يرتاب (read passive yurtābu; active possible); P1044L21 مصفّحا (muṣaffaḥ, 'plated', of the lute; sense uncertain); P1045L21 verse اللَّوْمِ (al-lawm 'blame' as pointed; the poem is usually quoted with al-luʾm 'baseness'); P1046L13 بمقتضي (dotted ي for alif maqṣūra); P1045L19 يالبيبي; Middle Arabic اوهبنيه, تتصرف ما, صحبتي, راجعتنى.
 - P1044L02–03 عبدا اسود: the reading text says 'a Black slave' in the literal and leaves his status open in the idiomatic layer, as the note explains; the `about` says 'a Black man'. Nothing waits on the owner.
+
+## Night 275 (P1046L18–P1049L05, published 2026-12-03, unattended)
+- Library label: `Night 275 · Ibrāhīm ibn al-Mahdī, continued`; title/titleEn as Nights 273–274.
+- Emended: none.
+- Kept as printed with a note: P1047L02 الّعيش (stray shadda over the lām, a printed mark, so not emendable by emend.json); P1048L20 سمعتَ (fatḥa printed; the sense is samiʿtu 'I heard'; tr follows the print); P1047L12 لِيَهْدَأَ (fatḥa printed where a jussive sukūn is expected); P1048L11 verse اَوْلَا (read aw lā, 'or else'; one-word awlā 'more fitting' possible; the drafter's 'first' was dropped on review); دارة, غيرة, دهليزة (ة for the pronoun ـه); Middle Arabic/spelling habits شيأ, ثلثة, بصاحبى, مادهاك.
+- Notes flag Ibrāhīm al-Mawṣilī (d. 804) as anachronistic here, and Aḥmad ibn Khālid as probably al-Maʾmūn's vizier Aḥmad ibn Abī Khālid. Nothing waits on the owner.

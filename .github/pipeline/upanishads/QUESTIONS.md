@@ -26,3 +26,8 @@
   Upanishads' build requires the tokens to tile source/ exactly and the source must not be edited, so
   the Kena misprints are published as printed with the note, per rule 5b's fallback. If the owner
   wants the correction shown in the Devanagari, the build needs an emend list (as the Nights have).
+- Kaṭha 1.3.2 and 1.3.11 (katha-3, 2026-12-03): source/katha-3.txt still held two Wikisource external-link
+  wrappers (`[https://… नाचिकेतँ]`, `[https://… काष्ठा]`) that the setup's cleaning had missed, so the build
+  would have printed URLs as words. Treated as mechanical cleaning (the setup's own rule: wiki markup is
+  stripped): the wrappers were removed, the words kept, parts.json re-pinned, manifest.json `changes` and
+  norm.py updated. No word changed. Recorded here in case the owner wants it handled otherwise.

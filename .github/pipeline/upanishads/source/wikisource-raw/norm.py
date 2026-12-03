@@ -4,6 +4,7 @@ def d2i(s): return int(sanscript.transliterate(s, sanscript.DEVANAGARI, sanscrip
 def clean(raw):
     raw=re.sub(r'(?s)<ref>.*?</ref>','',raw)
     raw=re.sub(r'<[^>]+>','',raw)
+    raw=re.sub(r'\[https?://\S+ ([^\]]*)\]',r'\1',raw)   # external links: keep the text (added 2026-12-03)
     raw=re.sub(r'\{\{[^}]*\}\}','',raw)
     raw=re.sub(r'(?m)^\s*(==.*==|\[\[.*\]\]|\*.*)\s*$','',raw)
     raw=raw.replace('‍','').replace('‌','').replace('|','।')

@@ -2830,3 +2830,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: none.
 - Kept as printed with a note: P1047L02 الّعيش (stray shadda over the lām, a printed mark, so not emendable by emend.json); P1048L20 سمعتَ (fatḥa printed; the sense is samiʿtu 'I heard'; tr follows the print); P1047L12 لِيَهْدَأَ (fatḥa printed where a jussive sukūn is expected); P1048L11 verse اَوْلَا (read aw lā, 'or else'; one-word awlā 'more fitting' possible; the drafter's 'first' was dropped on review); دارة, غيرة, دهليزة (ة for the pronoun ـه); Middle Arabic/spelling habits شيأ, ثلثة, بصاحبى, مادهاك.
 - Notes flag Ibrāhīm al-Mawṣilī (d. 804) as anachronistic here, and Aḥmad ibn Khālid as probably al-Maʾmūn's vizier Aḥmad ibn Abī Khālid. Nothing waits on the owner.
+
+## Night 276 (P1049L06–P1051L21, published 2026-12-03, unattended)
+- Library label: `Night 276 · Ibrāhīm ibn al-Mahdī ends / ʿAbd Allāh ibn Abī Qilāba begins`; title حِكَايَةُ عَبْدِ اللّٰهِ بْنِ أَبِي قِلَابَةَ / titleEn "ʿAbd Allāh ibn Abī Qilāba" (the tale that runs on, as in Nights 270–273). The heading (P1051L15) is its own `h` unit after وَحُكِيَ.
+- Emended: none.
+- Kept as printed with a note: P1050L19 بحٰوة (doubtful; read bi-ḥayāti ʿudhrika, 'by the life of your excuse', against amattu; bi-ḥalāwati 'sweetness' named as the alternative — the owner may wish to rule it a misprint); P1049L14 verse لُذَّا (luzzā 'bound together' suggested in the note; a possible dropped/extra dot, left as printed because the verse is pointed and the reading is not certain); P1050L18 خفتَ بمارجوتَ (fatḥa printed; first person possible); P1050L21 لاّي and P1051L01 بعدّوك (shadda printed on the wrong letter; kept, the right one added); P1050L13 verse اَبْغَى; P1050L15 verse اللَّوْمِ; هذة, عاقله, حتي, يدى (spelling habits).
+- Nothing waits on the owner.

@@ -31,3 +31,6 @@
   would have printed URLs as words. Treated as mechanical cleaning (the setup's own rule: wiki markup is
   stripped): the wrappers were removed, the words kept, parts.json re-pinned, manifest.json `changes` and
   norm.py updated. No word changed. Recorded here in case the owner wants it handled otherwise.
+- Kaṭha 1.3.4 (katha-3 unit 4): the print divides हयानाहुर्विषयाँ स्तेषु (viṣayāṃs teṣu, with the s- carried
+  over to the next word). Tokens kept as printed; reading gives viṣayān teṣu and the note explains the
+  division. Awaiting the owner's ruling only if he wants it re-spaced.

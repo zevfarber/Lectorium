@@ -2805,3 +2805,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful readings kept as printed, with notes: P1038L09 مقاتا (a cucumber bed; ت/ث plus a final alif, so not a clean one-dot misprint), P1039L04–05 مقوّما (read muqawwiman, 'a valuer'), P1037L15 زائده (ه for ة on the name, the print's habit).
 - Emended: P1038L10 وتصدت → وقصدت; P1039L15 بعدة → بعده.
 - The shared glossary has an empty-string key "" (spotted by the reviewer); left alone, not this run's to remove.
+
+## Night 273 (P1040L01–P1043L17, published 2026-12-03, unattended)
+- Library label: `Night 273 · The City of Labṭayṭ ends / Hishām and the Arab Boy / Ibrāhīm ibn al-Mahdī begins` — three tales in one night, so all three are named; the Hishām tale (heading حكاية هشام بن عبد الملك مع صبيّ العرب) is short and told whole. title حِكَايَةُ إِبْرَاهِيمَ بْنِ الْمَهْدِيِّ / titleEn "Ibrāhīm ibn al-Mahdī" (the tale that runs on, as Nights 270–272 took the new tale's). Both headings (P1041L08, P1043L08) are their own `h` units inside Shahrazād's sentences. Owner may prefer a shorter label.
+- Emended (emend.json, 3): P1040L02 بدلوا→بذلوا; P1041L03 دادؤ→داؤد; P1041L04 غيانا→عيانا.
+- Kept as printed with a note: P1041L14 سواد بك (read as sūʾ adabika, 'your bad manners', the space slipped and the hamza dropped; a guess — the owner may wish to rule it a misprint for سوء ادبك); P1041L05 وسيق جمل فحمل (one camel for the whole treasure; jimāl/jumal possible); P1042L04 والتعريق (read taʿrīq, 'sweating'; least certain); P1042L18 هزوا (huzuwan); P1043L04 اللفّظ (shadda printed on the fāʾ, kept; the lām's supplied); P1043L13 عودة (read ʿawdatin 'a return'; عوده 'his return' possible); P1043L09–10 الرشيدي for al-Rashīd (twice); اخي هارون, احدى عشر شهرا, واثنى (Middle Arabic).
+- Nothing waits on the owner.

@@ -2842,3 +2842,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: P1052L13 إعالى → أعالى (hamza set below the alif; a letter-level correction, since إ and أ are different letters in the bare text — the owner may prefer such a slip kept as printed with a note); P1052L19 بالحجار → بالحجاز (transcription had kept it as printed); P1053L01 والممك → والمسك.
 - Kept as printed with a note: السعيدان, اربها (wa-lam ara bihā), مابين, لاشك, بمارأيته ×2 (run-together words); عن ما; يسئله, شيأ, هى/فى (spelling habits); غُرُف pointed ghuruf by the print.
 - The note flags Muʿāwiya as 'caliph in the Ḥijāz' as loose history (he ruled from Damascus). Nothing waits on the owner.
+
+## Night 278 (P1053L04–P1055L16, published 2026-12-03, unattended)
+- Library label: `Night 278 · ʿAbd Allāh ibn Abī Qilāba, continued`; title/titleEn as Nights 276–277. Kaʿb al-Aḥbār's account of Iram and Shaddād is told inside the tale, with no heading of its own.
+- Emended (emend.json, 2): P1053L21 and P1053L22 تهرمان→قهرمان (qahramān, 'steward'; ت for ق, printed the same way twice).
+- Kept as printed with a note: واملاؤها (imlaʾūhā, odd spelling; pointing وَامْلَأُؤهَا); بعدة, واخوة, خاصتة (ة for the pronoun ـه, the print's habit); يحصي (passive yuḥṣā, dotted ي); ابى قلابه; طوعا (accusative predicate of anna, Middle Arabic); يوجد مدينة; الفعلاء (unusual plural, 'workmen'); الف عَلَم (banners/companies; pillars possible). ʿĀd read as a diptote throughout (no alif after inna). Nothing waits on the owner.

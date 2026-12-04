@@ -2890,3 +2890,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 286 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Night 285.
 - Emended: none.
 - Kept as printed with a note: P1069L03 يقيل (read 'fed (the cresset)'; يقيت or يوقد named as the intended word; neither is a one-letter change, so not treated as a clear misprint — the owner may prefer to emend); P1069L05 ما ئتا (split kept, read miʾatā, nominative though object); حُرّاقة (printed ḍamma kept; Lane's ḥarrāqa noted); قبّة/القِباب (vaulted riverside shelters; sense a guess); ملأنة, ميزر, القاقلى, شيأ; run-together السعيدانهم, ياجعفر; كتفه الآخر (masc.). Nothing waits on the owner.
+
+## Night 287 (P1069L18–P1070L22, published 2026-12-04, unattended)
+- Library label: `Night 287 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–286.
+- Emended (emend.json, 1): P1070L11 ولبصوا→ولبسوا (ص for س; labisū spelled with س on P1070L06–07).
+- Kept as printed with a note: P1070L18 ذِلك (printed kasra kept, read dhālika); P1070L05 وجعفر ومسرورا (accusative alif on Masrūr only); وقصدنا النزهة (read qaṣdunā al-nuzhatu, verbal reading named); الخندق taken as the quarter al-Khandaq; ثياب الملك read al-mulk (al-malik named); وامعنوا فيه مائتي مملوك (loose syntax); المماليك الاول (al-uwal, al-awwal possible); العشرة دنانير; run-together السعيدان, لمارأى, ياجعفر, كلواحد, ماكنت. Glossary: added لِبْسِ (Night 286's لِبْسِ had no exact key). Nothing waits on the owner.

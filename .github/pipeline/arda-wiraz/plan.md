@@ -19,7 +19,7 @@
 | arda-wiraz-013 | Chapters 28–32 · Hell: tyrant, slanderer, miser, idler | pp. 59–64 | published |
 | arda-wiraz-014 | Chapters 33–38 · Hell: liar, witch, unclean, polluters | pp. 64–69 | published |
 | arda-wiraz-015 | Chapters 39–44 · Hell: unpaid wages, polluted baths, unwanted children | pp. 69–74 | published |
-| arda-wiraz-016 | Chapters 45–50 · Hell |  | todo |
+| arda-wiraz-016 | Chapters 45–50 · Hell: false witness, thieves, deceivers, starved dogs, false measures | pp. 74–79 | established |
 | arda-wiraz-017 | Chapters 51–54 · Hell |  | todo |
 | arda-wiraz-018 | Chapters 55–59 · Hell |  | todo |
 | arda-wiraz-019 | Chapters 60–63 · Hell |  | todo |

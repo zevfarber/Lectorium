@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 49,
+"texts": 51,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -91,11 +91,11 @@
 ]
 },
 "Sanskrit": {
-"texts": 25,
-"clips": 887,
-"checked": 887,
-"flagged": 392,
-"texts_done": 25,
+"texts": 31,
+"clips": 990,
+"checked": 990,
+"flagged": 440,
+"texts_done": 31,
 "texts_clean": 0,
 "groups": [
 "listened"
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 281,
-"clips": 16255,
-"checked": 16255,
-"flagged": 71,
-"texts_done": 237,
-"texts_clean": 187,
+"texts": 288,
+"clips": 16487,
+"checked": 16487,
+"flagged": 72,
+"texts_done": 244,
+"texts_clean": 193,
 "groups": [
 "listened",
 "no-audio"
@@ -272,7 +272,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 12,
+"texts": 14,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -609,6 +609,18 @@
 },
 {
 "id": "ani-151-b",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-110",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ani-148-185-186",
 "language": "Middle Egyptian",
 "clips": 0,
 "group": "no-audio"
@@ -9119,37 +9131,37 @@
 "id": "ovid-met-060",
 "language": "Latin",
 "clips": 25,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-061",
 "language": "Latin",
 "clips": 57,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-062",
 "language": "Latin",
 "clips": 91,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-063",
 "language": "Latin",
 "clips": 69,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-064",
 "language": "Latin",
 "clips": 35,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-065",
 "language": "Latin",
 "clips": 48,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-066",
@@ -14936,6 +14948,90 @@
 "done": true
 },
 {
+"id": "nights-281",
+"language": "Arabic",
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 1,
+"broken": 0,
+"worst": 0.2,
+"mean": 0.021,
+"done": true
+},
+{
+"id": "nights-282",
+"language": "Arabic",
+"clips": 58,
+"group": "listened",
+"checked": 58,
+"flagged": 0,
+"broken": 0,
+"worst": 0.083,
+"mean": 0.016,
+"done": true
+},
+{
+"id": "nights-283",
+"language": "Arabic",
+"clips": 30,
+"group": "listened",
+"checked": 30,
+"flagged": 0,
+"broken": 0,
+"worst": 0.118,
+"mean": 0.023,
+"done": true
+},
+{
+"id": "nights-284",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 0,
+"broken": 0,
+"worst": 0.047,
+"mean": 0.01,
+"done": true
+},
+{
+"id": "nights-285",
+"language": "Arabic",
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 0,
+"broken": 0,
+"worst": 0.133,
+"mean": 0.022,
+"done": true
+},
+{
+"id": "nights-286",
+"language": "Arabic",
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 0,
+"broken": 0,
+"worst": 0.077,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-287",
+"language": "Arabic",
+"clips": 21,
+"group": "listened",
+"checked": 21,
+"flagged": 0,
+"broken": 0,
+"worst": 0.041,
+"mean": 0.008,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -15476,6 +15572,18 @@
 "group": "no-audio"
 },
 {
+"id": "arda-wiraz-013",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-014",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "chunhyang-001",
 "language": "Korean",
 "clips": 21,
@@ -15569,6 +15677,78 @@
 "broken": 0,
 "worst": 0.25,
 "mean": 0.137,
+"done": true
+},
+{
+"id": "upanishad-katha-3",
+"language": "Sanskrit",
+"clips": 18,
+"group": "listened",
+"checked": 18,
+"flagged": 6,
+"broken": 0,
+"worst": 0.229,
+"mean": 0.147,
+"done": true
+},
+{
+"id": "upanishad-katha-4",
+"language": "Sanskrit",
+"clips": 16,
+"group": "listened",
+"checked": 16,
+"flagged": 8,
+"broken": 0,
+"worst": 0.235,
+"mean": 0.139,
+"done": true
+},
+{
+"id": "upanishad-katha-5",
+"language": "Sanskrit",
+"clips": 16,
+"group": "listened",
+"checked": 16,
+"flagged": 4,
+"broken": 0,
+"worst": 0.218,
+"mean": 0.12,
+"done": true
+},
+{
+"id": "upanishad-katha-6",
+"language": "Sanskrit",
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 17,
+"broken": 0,
+"worst": 1.0,
+"mean": 0.249,
+"done": true
+},
+{
+"id": "upanishad-mundaka-1-1",
+"language": "Sanskrit",
+"clips": 14,
+"group": "listened",
+"checked": 14,
+"flagged": 7,
+"broken": 0,
+"worst": 1.0,
+"mean": 0.232,
+"done": true
+},
+{
+"id": "upanishad-mundaka-1-2",
+"language": "Sanskrit",
+"clips": 15,
+"group": "listened",
+"checked": 15,
+"flagged": 6,
+"broken": 0,
+"worst": 0.24,
+"mean": 0.143,
 "done": true
 }
 ]

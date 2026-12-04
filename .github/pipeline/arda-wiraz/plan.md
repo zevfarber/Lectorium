@@ -17,7 +17,7 @@
 | arda-wiraz-011 | Chapters 18–21 · Hell's darkness; sodomite, menstruant, murderer | pp. 49–53 | published |
 | arda-wiraz-012 | Chapters 22–27 · Hell: wasted water, whores, false measures | pp. 54–59 | published |
 | arda-wiraz-013 | Chapters 28–32 · Hell: tyrant, slanderer, miser, idler | pp. 59–64 | published |
-| arda-wiraz-014 | Chapters 33–38 · Hell |  | todo |
+| arda-wiraz-014 | Chapters 33–38 · Hell: liar, witch, unclean, polluters | pp. 64–69 | established |
 | arda-wiraz-015 | Chapters 39–44 · Hell |  | todo |
 | arda-wiraz-016 | Chapters 45–50 · Hell |  | todo |
 | arda-wiraz-017 | Chapters 51–54 · Hell |  | todo |

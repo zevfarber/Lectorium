@@ -34,3 +34,4 @@
 - Kaṭha 1.3.4 (katha-3 unit 4): the print divides हयानाहुर्विषयाँ स्तेषु (viṣayāṃs teṣu, with the s- carried
   over to the next word). Tokens kept as printed; reading gives viṣayān teṣu and the note explains the
   division. Awaiting the owner's ruling only if he wants it re-spaced.
+- Kaṭha 2.1.12 (katha-4 unit 12): the print reads ईशानं भूतभव्यस्य (accusative), the second line of v.5 repeated, though in v.12 nothing governs the accusative; the witness (GRETIL, after Olivelle) reads īśāno, as v.13 does. Treated as a doubtful reading under rule 5b, not a clear misprint: kept as printed, the literal carries "(Knowing him as)" over from v.5, and the note gives the witness's īśāno and says the print may repeat v.5. Awaiting the owner's ruling if he wants it emended.

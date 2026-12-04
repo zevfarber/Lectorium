@@ -2895,3 +2895,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 287 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–286.
 - Emended (emend.json, 1): P1070L11 ولبصوا→ولبسوا (ص for س; labisū spelled with س on P1070L06–07).
 - Kept as printed with a note: P1070L18 ذِلك (printed kasra kept, read dhālika); P1070L05 وجعفر ومسرورا (accusative alif on Masrūr only); وقصدنا النزهة (read qaṣdunā al-nuzhatu, verbal reading named); الخندق taken as the quarter al-Khandaq; ثياب الملك read al-mulk (al-malik named); وامعنوا فيه مائتي مملوك (loose syntax); المماليك الاول (al-uwal, al-awwal possible); العشرة دنانير; run-together السعيدان, لمارأى, ياجعفر, كلواحد, ماكنت. Glossary: added لِبْسِ (Night 286's لِبْسِ had no exact key). Nothing waits on the owner.
+
+## Night 288 (P1071L01–P1072L18, published 2026-12-04, unattended)
+- Library label: `Night 288 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–287.
+- Emended (emend.json, 1): P1072L14 التفاج→التفاح (sharāb al-tuffāḥ, 'apple drink'; ج for ح).
+- Kept as printed with a note (doubtful): P1071L04 هائرين (read sāʾirīna, ḥāʾirīna named); P1071L08 وماربين (read wa-mārrun bayna; wa-māra / wa-sāra bayna named); P1071L19 ساروهم (read sārū hum; sāra bihim named); P1072L01 طوالات (read as 'bolsters', a guess); verse P1072L04 خُلَعَتْ (printed damma; read active khalaʿat because jamālahā is accusative). Run-together وسربنا, وساربهم, السعيدان, يامولانا kept. Nothing waits on the owner.

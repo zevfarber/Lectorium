@@ -2909,3 +2909,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## PDF 1100–1107 (pp. 1078–1085, transcribed 2026-12-04, unattended)
 - Two likely compositor slips were archived as printed (the archive never repairs); the publishing run should treat them under the misprint rule: P1081L12 فادرك … فسكتت من الكلام المباح (عن meant) and P1082L21 قلم تجدك (فلم meant, two dots for one). Nothing waits on the owner.
 - Process note: this firing first ran step 0 on a stale local `main` and claimed Night 282 (already published); the claim was removed before any drafting and the run transcribed instead. Future runs: `git pull` on `main` itself before step 0.
+
+## Night 290 (P1075L09–P1079L10, published 2026-12-04, unattended)
+- Library label: `Night 290 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–289.
+- Emended (emend.json, 5): P1075L22 هذة→هذه; P1076L05 الشد→انشد (thumma anshada); P1076L15 and P1076L16 نقال→فقال; P1077L21 واحضرة→واحضره (ة for the pronoun). The transcribing run's flagged slips P1081L12 من (for عن) and P1082L21 قلم (for فلم) fall in Nights 291–292, not here.
+- Kept as printed with a note: التفاته (ه for ة); وجعفر as object without alif; بالالف دينار; يضرب read passive yuḍrabu; ولاتكتم read subjunctive after an; هوانا read huwa anā; محمد علي بن علي الجوهري read as a double name, al-Jawharī his own trade name (could be the father's); ومكتوب عليه هذين البيتين (oblique dual); verse marks kept and noted (فَانْصِتُوا form I, وَيَسْكُتُ indicative, اِمَامُنَا nominative after anna, ضَيْفِ, the masculine address to the dār); run-together ياجعفر, لاخفاء, اراحدا, ياسيدي, يانور kept. Nothing waits on the owner.

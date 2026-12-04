@@ -58,3 +58,54 @@ morph indices still cover its glyphs exactly once. No words were joined or split
 - **S1 "m nty nb" ("as the one who is lord")**: kept. The construction is doubtful, but Budge's "who art the lord" reads the same words, and the note now gives the doubling as another possibility.
 - **S3 "in the vignette of other copies they are drawn and named"** and **S27 "Hathor appears as a cow coming out of the western mountain"**: kept. These are background from the vignettes, not claims about the wording of the text.
 - **w45 r nḥḥ split**: kept. Budge's stack of r over n is lost from `q` once the two words are split. That is acceptable, because the note says Budge prints them as one group.
+
+## Pass 2 — units
+
+The file was edited in place by script (json load/dump, indent 1, ensure_ascii=False). Glyph codes and their order are
+unchanged: the 737-sign sequence still equals the packet's, every word's morph indices still cover its glyphs exactly
+once, and no word was joined or split. All signs, roles, readings and lemmas were checked against the packet, Budge's
+letters and the published parts. Words whose readings and signs match a published word were compared by script: they differ from the house only in
+two roles that pass 1 set on purpose. Every `say` agrees with the house except wrt "Weret", which is a name here.
+
+### Changes
+
+| Unit | Field | Severity | What was wrong | What was done |
+|---|---|---|---|---|
+| S21 | n | minor | The note said "with a verb that takes an object the 1st person stative is active". That overstates the rule. The 1st person stative of a transitive verb is often active (rḫ·kwi), but not always. | "is often active". |
+| S19 | n | minor | Claim not supported: "the falcon stands for nṯr 'god' in later writings". The packet has no evidence for this. It is the only G5-for-nṯr in the published parts. | The note now says the falcon, elsewhere a classifier of gods, stands here for the word nṯr itself, as Budge reads it (neter, neteru). |
+| S27 (w222) | n | minor | Budge reads D4 X1 Z1 as maat, but the reading is irt. The note did not say why it differs from Budge. | Added: "Budge reads maat, another word for 'eye', which these signs do not spell". |
+| S1 (w7) | n | minor | m was labelled "the m of predication". In the house that label means the m of iw X m Y (Spell 42). Here the m stands in a greeting with no subject, so there is no clause for it to predicate. | "taken as 'as', naming what the god is". |
+| S18 (w140) | n | minor | sbby was called "the participle". The doubled b marks the imperfective participle, and the note did not say so. | "the imperfective participle of sbi". |
+| S10 (w67) | n | minor | Budge's letters "sem" for sšm were not mentioned. | "(Budge: sem)" added. |
+| S11 (w78) | l / i | style | ḥwt was "temple" in S11 but "Mansion" in S12, the parallel greeting directly after it. Pass 1 set S12 to Mansion. The house uses both words. | l "the-Mansion · of-the-Divine-Images"; i "the Mansion of the Divine Images". |
+| S11 (w84) | n | style | iꜣbtt was described as "without the b of its fuller spelling". That reads as if a consonant were missing, but R15 itself carries iꜣb. | "without the b that often follows it as a complement". |
+
+### Findings refused
+
+- **ḥꜣt·f F4 role (S27) and ḥr·sn D2 role (S23)**: the one published occurrence with exactly these signs has `log`. Pass 1 set F4 to phon from the house majority (F4 phon with the X1 complement). D2 phon with the r complement is equally sound. Neither is changed, because no concrete error is involved.
+- **iṯy M17 tr y (S19)**: ani-hymn-to-osiris and ani-hymn-to-ra give the two reeds tr i. Here the reading ends in y, which the reeds write, so tr y agrees better with the reading. Kept.
+- **ꜣḫw / ꜣḫ·f misprint readings (S4, S8)**: the t is written but not read. Both notes open with the misprint formula and S8 states doubt. Kept.
+- **S3 and S27 vignette sentences**: pass 1 kept these as vignette background. No new reason to cut them.
+- **S5 i "give (them)" against the note's "may you give" (sḏm·f)**: a sḏm·f addressed to a vocative is a request, and "give" renders it. Kept.
+- **S29 "(sail)" in i**: pass 1's wording. The "(?)" and the note carry the doubt. Kept.
+- **S24 n (D35 N35) against Budge's àn**: this is the house's plain negation (69 times). It needs no note.
+- **ẖnwt (S28)**: pass 1's reading. ẖni "row" is a known house lemma, and doubt is stated in the l, i, note and gloss. Kept.
+
+Count: 0 major, 6 minor, 2 style.
+
+## Pass 2 — gloss
+
+The key set of gloss.json (without `__broaden__`) equals, by script, the morph lemmas in units.json that are not in
+known-lemmas.json: isq, mꜣꜥty, pḫt, pẖr, snmḥ, wrt, ẖnwt. The one broadened entry (kꜣt) begins with the known entry whole, followed by " · ".
+
+| Lemma | Field | Severity | What was wrong | What was done |
+|---|---|---|---|---|
+| kꜣt (`__broaden__`) | entry | minor | "also cow" filed the cow under kꜣt "work" as if it were a sense of the same word. It is a different word with the same spelling, which the house marks "a second word of the same spelling". The entry also ended "written with the ka sign, no ending shown", which belongs to this one line. It cited no Budge spelling, and gave no doubt although the reading of the sign is doubtful. | "… · a second word of the same spelling: cow (?) (noun f.; plural kꜣwt; the feminine of kꜣ 'bull'; Budge: kauit, 'cows')". |
+| mꜣꜥty | entry | minor | "'the Two Truths' also possible" did not name the other word. The house files the dual "the Two Truths" as mꜣꜥti (known lemma). | "doubtful: the dual mꜣꜥti 'the Two Truths' is also possible". |
+
+### Findings refused
+
+- **pḫt "a guess"**: this is about Budge's reading, and the house has the same wording (mꜣꜥtyw "a guess"). Kept.
+- **isq, pẖr, snmḥ, wrt, ẖnwt**: checked against the units. The grammar is right, the Budge spelling is cited, and the doubt is kept where the units have it (wrt, ẖnwt). No invented forms. ẖnwt's derivation from ẖni rests on a known house lemma. Unchanged.
+
+Count: 0 major, 2 minor, 0 style.

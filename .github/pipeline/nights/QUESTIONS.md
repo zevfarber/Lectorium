@@ -2863,3 +2863,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 281 · Isḥāq al-Mawṣilī, continued`; title/titleEn as Nights 279–280. The night opens by repeating the lady's parting words from Night 280 (the print's recap, with الجارية).
 - Emended (emend.json, 1): P1061L06 عنيقا→عنيفا (ق for ف; ḥamalūnī ḥamlan ʿanīfan).
 - Kept as printed with a note: P1061L05 فما نُكْرَةٌ معرفته (printed pointing kept, read 'knowing him would be no unwelcome thing'; fa-mā nakrahu maʿrifatahu named as an alternative); P1061L03 اَطُفيلي (printed fatḥa on the interrogative alif, hamza supplied); اي والله read ī wa-Allāhi; run-together لايصبر, ماكنت, مايحصل, لابدّ, ماتصفه. Nothing waits on the owner.
+
+## Night 282 (P1061L08–P1063L11, published 2026-12-04, unattended)
+- Library label: `Night 282 · Isḥāq al-Mawṣilī ends / The Scavenger and the Noble Lady begins`. The new tale opens with ومما يُحكى and has no printed heading; title حِكَايَةُ الرَّجُلِ الْحَشَّاشِ مَعَ حَرِيمِ بَعْضِ الْاَكَابِرِ is taken from the print's running header (plan.md, pp. 1062–1069); titleEn "The Scavenger and the Noble Lady" is ours — the owner may prefer another English name.
+- Emended (emend.json, 4): P1062L02 غرب→شرب; P1062L03 لفرح→الفرح; P1062L04 عنّ→غنّ (printed shadda kept); P1062L12 وطاوعة→وطاعة.
+- Kept as printed with a note: احسنّت (shadda on the nūn; aḥsanta); لقريبًا الشبه (printed tanwīn; dual la-qarībā meant); هذا الدار; لا حد (= لاحد, two tokens kept); شهر زاد split; تذاكرة/تناشدة/بهذة (ة for ـه); faraghtu read as first person (note gives the alternative). Nothing waits on the owner.

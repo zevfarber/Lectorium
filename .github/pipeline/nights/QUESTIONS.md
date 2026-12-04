@@ -2873,3 +2873,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 283 · The Scavenger and the Noble Lady, continued`; title/titleEn as Night 282.
 - Emended (emend.json, 1): P1064L10 فقلت→فقلعت (dropped ع; the girls have just said اقلع شراميطك, and فقلعت ما عليّ من الخلقان carries it out). The drafter kept the print; the reviewer judged it a clear misprint and the run corrected it — the owner may prefer it kept with a note.
 - Kept as printed with a note: P1064L03 او حصل لهذا ضرر (li- of cause, 'harm has come of this'; 'to this one', perhaps the unborn child, named as an alternative); P1063L21 ما يحلّ من الله هذا (هذا may close the clause, 'this is not lawful before God'); بثلٰثَ (printed fatḥa after bi-); حطّين (Middle Arabic for ḥaṭaṭna); فساررتْه (uncontracted); فتهاربت الناس; ربطنى, فى (ى for ي); run-together السعيدان, اوغزال, ولاقوة, لابد. Nothing waits on the owner.
+
+## Night 284 (P1064L19–P1066L14, published 2026-12-04, unattended)
+- Library label: `Night 284 · The Scavenger and the Noble Lady, continued`; title/titleEn as Nights 282–283.
+- Emended (emend.json, 1): P1065L14 بخروخي→بخروجي (dot above for below; amarat bi-khurūjī).
+- Kept as printed with a note: P1065L06 سلاحيات (read sulāḥiyyāt, taken with hesitation as a spoken form of ṣurāḥiyyāt, wine flagons); P1064L22 قامتَ (printed fatḥa, read qāmat); P1065L20 وَادْما (printed sukūn, read udman); P1066L08 دربكة (colloquial 'clatter', vowels a guess); P1065L21 استأذنت عليّ (loose use of ʿalā); run-together السعيدان, اوانني; فى/فهى (ى for ي); شيأ.
+- Glossary: the shared entry for أَشَارَتْ carried a wa- the word does not have; fixed deliberately. Nothing waits on the owner.

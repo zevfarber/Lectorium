@@ -116,3 +116,10 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - §32.1 xwand hēnd with one man (Dawānōs): impersonal "whom people called", or a scribal plural? Decided meanwhile: "called were", as §1.28, with a note on the plural.
 - šabāg (§28.2, Haug shapâk) and pahikāft (§29.5, Haug patkâft) published with (?); Dawānōs kept as Haug reads the name, the letters allowing others.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-014 (2026-12-04)
+- §34.5 mû gês va mû vad: wd read wad and shares the glossary key with wad "bad" (SLYA), broadened with "(?) a word of unknown sense beside mōy 'hair'"; most manuscripts have a single word Haug takes as gēsōmand. Decided meanwhile: published as Haug prints, marked (?).
+- Second spellings kept because Haug's print demands them: mw beside mwd (mōy), stwn-ʾy beside stwn-1 (Haug's footnote: the ʾy perhaps the figure 1), HLLWNst beside HLLWNt, YBLWNt' (§37.7) beside YBLWNt, nkylšn' beside nkylšn.
+- New word-signs KDBA, KKA, BSLYA identified from Haug's Roman, the sense and the Aramaic word; not read letter by letter on n165–n170.
+- Uncertain, published with (?): rišk "nit" (Haug: body hair), lišt "licked" (Haug's alternative lîyâd 'chew'), mār kirbīh, pad nigerišn ("with their gaze" or "on purpose").
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

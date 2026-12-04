@@ -53,4 +53,4 @@
 | ani-151-a | Spell 151 — the funeral chamber, first half | Budge pp. 229–232 | published |
 | ani-151-b | Spell 151, second half, with Spell 6 | Budge pp. 233–236 | published |
 | ani-110 | Spell 110 — the Field of Offerings | Budge pp. 236–238 | published |
-| ani-148-185-186 | Spell 148 and the closing hymns | Budge pp. 239–242 | todo |
+| ani-148-185-186 | Spell 148 and the closing hymns | Budge pp. 239–242 | established |

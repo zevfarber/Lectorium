@@ -2885,3 +2885,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 2): P1067L02 ازلي→ازني (her oath to commit adultery with the filthiest of men; ل for ن); P1067L19 بوزيرة→بوزيره (ة for the pronoun ه). The drafter treated بوزيرة as a spelling habit; the reviewer corrected it, as emend.json has done many times before (e.g. P521L02, P1039L15).
 - Kept as printed with a note: P1067L09 ترحت (read tariḥat, 'grieved'; قرحت 'were ulcerated' is named as the likely intended word); يمينا عظيما (masculine adjective on yamīn, then التي); مركبك هذه (feminine demonstrative); ان زوجها يعود (indicative after an); الدجلة with the article; استبطئته; run-together السعيدان, لابدان, ولااقذر; شهر زاد split. The verse (khafīf, P1067L10–11) is translated frankly.
 - Glossary: the reviewer's appended sense for أَعُودُ came back under a precomposed key; the run moved it onto the existing combining-hamza key. Nothing waits on the owner.
+
+## Night 286 (P1068L08–P1069L17, published 2026-12-04, unattended)
+- Library label: `Night 286 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Night 285.
+- Emended: none.
+- Kept as printed with a note: P1069L03 يقيل (read 'fed (the cresset)'; يقيت or يوقد named as the intended word; neither is a one-letter change, so not treated as a clear misprint — the owner may prefer to emend); P1069L05 ما ئتا (split kept, read miʾatā, nominative though object); حُرّاقة (printed ḍamma kept; Lane's ḥarrāqa noted); قبّة/القِباب (vaulted riverside shelters; sense a guess); ملأنة, ميزر, القاقلى, شيأ; run-together السعيدانهم, ياجعفر; كتفه الآخر (masc.). Nothing waits on the owner.

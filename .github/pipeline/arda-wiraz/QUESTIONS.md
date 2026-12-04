@@ -110,3 +110,9 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 ## arda-wiraz-012 (2026-12-03)
 - Two word-signs new to the work are read from Haug's Roman only; the letters could not be read stroke by stroke at the scan's resolution: affûn- (§22.3) written APWN- (?) "cook", and shôchrûn- (§27.7) written ŠWCLWN- (?) read appurdan "rob" (?). Decided meanwhile: both published with (?) and a note; settle against a better image if one is found.
 - ās (§27.6), Haug "wine", kept as ās(?); the type does not settle it. ēčand (§25.1) kept as the settled ʾycnd though the type shows two groups (as §6.2).
+
+## arda-wiraz-013 (2026-12-04)
+- §29.2 the word-sign for "tongue" (Haug shanayâ, "or shanâk"): the letters ŠNYA, ŠNAK or a form of LŠNA cannot be told apart at the scan's resolution. The read form huzwān is certain (the other manuscripts, and hwzwʾn §26.2). Decided meanwhile: written ŠNYA (?), added to the table with (?).
+- §32.1 xwand hēnd with one man (Dawānōs): impersonal "whom people called", or a scribal plural? Decided meanwhile: "called were", as §1.28, with a note on the plural.
+- šabāg (§28.2, Haug shapâk) and pahikāft (§29.5, Haug patkâft) published with (?); Dawānōs kept as Haug reads the name, the letters allowing others.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

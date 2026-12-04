@@ -50,3 +50,41 @@ Counts: major 2 (1, 2); minor 11 (3, 5–14); style 1 (4).
 - **azabar ʾcpl for Haug's azvar, girân → garān glʾn.** Kept. Both are settled spellings.
 - **panǰāh spelled out (pncʾh).** Kept. Haug's Roman has panjâh, not a figure, and the type group is a letter group, not a numeral.
 - **The Daniel reference for MHYTWN- (2:35).** Kept. מחת occurs in Dan 2:34 and 2:35.
+
+## Pass 2
+
+Reviewer pass 2. What was checked:
+- Every entry of gloss.json (33 forms and the broadening of `be`) against the text, the notes and glossary-base.json.
+- Coverage: every `t` form is either a key of glossary-base.json or a key of gloss.json, and gloss.json has no extra keys. This was checked by script before and after the edits.
+- units.json re-read as a whole. The structural check was re-run: 30 sentences in order, `w` groups equal to `t` words in every unit, lede 1 sentence, more 3.
+- Script: /tmp/claude-0/-home-user-Lectorium/d23f6c01-8ef2-54bf-bb87-617b90f7ba50/scratchpad/aw13/edit3.py.
+
+### Changes
+
+1. 32.1–32.2 · t, l, i, n; gloss `xwānd` · major · `t` had xwānd. The packet's settled form is xwand ← KLYTWNt, from §1.28, and the glossary already has xwand ("xwandan, xwān- … xwand hēnd 'they were called'"). The draft had respelt a known word and created a second glossary form. It also glossed xwand hēnd as 'they have called', which contradicts §1.28, where xwand hēnd is 'were called', a passive with the people called as subject. · `t` now has xwand (`w` KLYTWNt unchanged). `l` now reads "Dawānōs called were". `i` now reads "a lazy man, Dawānōs by name", which also drops Haug's "whom they called". The note now cites §1.28 and says that the plural hēnd with one man is odd. The gloss key `xwānd` was removed, since the base entry xwand covers the form.
+2. gloss `kē-š` · __broaden__ · minor · The base entry ("who her/his, whose") does not cover kē-š as the doer of a past verb. That is the reading pass 1 fixed in §28.1, and it is the one used in §28.5, §29.5, §30.5 and §31.6. · Broadened with "who (the -š the doer of a past verb: kē-š … kard 'who did')".
+3. gloss `u-š` · __broaden__ · minor · In §28.2 the -š of u-š is the object of a present verb ('and … him'). The base entry gives only the doer, possessor and 'to him' readings. · Broadened with "and him (the -š the one acted on, with a present verb)".
+4. gloss `kē` · __broaden__ · minor · In §30.2 and §32.2 kē is 'whose'. The base entry has only "who, which, whom". · Broadened with "whose".
+5. gloss `pas` · __broaden__ · minor · pad pas 'in the end' (§29.6) is not covered by "then, afterwards; after". · Broadened with "the end (pad pas 'in the end')".
+6. gloss `dawānōs` · entry · style · The entry said "not explained". It now says what pass 1 established from Haug's footnote: "a man's name (the reading is a convention; the letters allow many)".
+
+Counts: major 1 (1); minor 4 (2–5); style 1 (6).
+
+### Gloss entries checked and kept
+- **kōft "kōftan, kōb- — to pound, trample".** Kept. kōftan with its present stem kōb- is the regular pair (-ft past against -b- present, like nihuftan/nihumb-). It fits Haug's kûft, the letters kwpt and the sense.
+- **wizārēnd "wizārdan, wizār-".** Kept. It is the same lemma as the base entry for wizārd (§25.2), and the present 3 pl. label is right for -ēnd.
+- **gird "round; together (gird kardan 'to gather, amass')".** Kept. gird 'round' and the phrase gird kardan 'to gather' are the standard pairing, and they fit §31.6.
+- **zanēnd / zad "zadan, zan-".** Kept. The labels are right: present 3 pl. for the plain d, past for ḍ.
+- **škennēnd "škastan, škenn-".** Kept. It matches the base škast.
+- **šabāg (?), pahikāft (?).** Kept. Both are marked uncertain, as in the units.
+- **be broadening "but, except".** It is needed: the base entry has only the verbal particle, and §32.6 uses be as 'except'. The example "be pad … 'except with …'" is a general construction, not a line reference. Kept.
+- Kept without change: panǰāh, dēw, mār, zadār, duš-pādixšāyīh, anāmurz, ēwēnagīhā, spazgīh, kušišn, gāwān, gōspandān, čahār-pāyān, škenǰag, hazār, xwāstag, bahr, anbār, ašgahān, pāy-ē, dašn, dastag-ē, gāw-ē, warzāg. All follow the base style for plurals and for -ē, use correct labels and say nothing of spelling.
+
+### Findings refused
+- **xwāstag "(what is wished for)".** This is an etymological gloss, not a statement of spelling. Kept.
+- **The remaining overlaps between `i` and Haug's English ("in the end", "a bundle of grass", "this right foot", "a lazy man").** Refused. They are the plain sense of pad pas, dastag-ē ī giyāh, ēn pāy-ē ī dašn and ašgahān mard-ē.
+- **No `w` group or `t` word changed besides xwand.** The re-read found nothing else.
+
+### For QUESTIONS.md
+- ŠNYA (§29.2): are K20's letters ŠNYA (Haug), ŠNAK ("or shanâk"), or a form of LŠNA? The read form huzwān is certain from the other manuscripts.
+- xwand hēnd with one man (§32.1): plural hēnd for a singular person. Is it an impersonal 'whom people called', or a scribal plural?

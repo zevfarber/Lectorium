@@ -1,0 +1,5654 @@
+{
+ "titleEn": "Book of the Dead of Ani — Spell 110 — the Field of Offerings",
+ "part": "Spell 110 — the Field of Offerings (Plate 34)",
+ "about": "Spell 110, the chapter of the Field of Offerings, as it stands on Plate 34 of Ani's papyrus, straight after the end of Spell 151. Its red heading calls it the beginning of the spells of the Field of Offerings and of going forth by day, and the dead man wishes to plough, reap, eat and drink there as on earth. Then Ani speaks of Horus and Seth, of one who makes the Two Fighters content, and of his own power to row on the Field's waters and reach its towns. The text is hard and often doubtful, and on this papyrus it breaks off in the middle of a phrase at the end of the plate.",
+ "sentences": [
+  {
+   "ln": 1,
+   "p": true,
+   "l": "the-beginning · of · the-spells · of · the-Field-of-Offerings · the-spells · of · going-forth · by · day · going-in · coming-out · from · the-necropolis",
+   "i": "The beginning of the spells of the Field of Offerings, and of the spells of going forth by day, of going in and coming out from the necropolis,",
+   "n": "The papyrus writes this heading in red, except the two place names sḫt-ḥtpw and ẖrt-nṯr, which are in black. ḥꜣt-ꜥ 'the beginning' is the forepart of a lion (F4), the sign of ḥꜣt 'front', with the arm ꜥ (D36): ḥꜣt-ꜥ m 'the beginning of', the head of a collection of texts. rꜣw 'spells' is the mouth (D21), the word-sign of rꜣ 'mouth, spell', with two strokes for the plural. nw is the pot (W24) with a stroke: the genitive 'of' in its plural form, after rꜣw. sḫt-ḥtpw 'the Field of Offerings': sḫt 'field' is the plant in a pool (M20) with t, followed by a small tilted cone where other parts have the tongue of land (coded X8, approximate), a classifier; ḥtp is the loaf on a mat (R4) with t and p, then a loaf (X4, approximate), plural strokes and the town sign as classifiers. prt m hrw 'going forth by day' is the house pr (O1) with r and t and the walking legs, the infinitive of pri, then m and hrw 'day' (the courtyard h, r, the chick w, the sun and a stroke): the old name of the whole book. ꜥq 'going in' is a water-bird coded G35 (approximate; the cormorant writes ꜥq) with q (printed as a plain triangle, N29, approximate) and the walking legs. prt 'coming out' again, with the legs before the t. ẖrt-nṯr 'the necropolis' is the flag nṯr standing on the block ẖr (T28), set on a low hooked sign (U15, approximate) taken as a classifier; no r or t is printed. The heading names what the chapter is for: going in and out of the world below and living in the Field of Offerings.",
+   "words": [
+    {
+     "reading": "ḥꜣt-ꜥ",
+     "say": "hat-a",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "F4",
+       "role": "log",
+       "tr": "ḥꜣt"
+      },
+      {
+       "sign": "D36",
+       "role": "log",
+       "tr": "ꜥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥꜣt-ꜥ",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rꜣw",
+     "say": "rau",
+     "q": "0:1-2",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "log",
+       "tr": "rꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nw",
+     "say": "nu",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫt-ḥtpw",
+     "say": "Sekhet-Hetepu",
+     "q": "0-1:2-3:4*5-6:7-8",
+     "glyphs": [
+      {
+       "sign": "M20",
+       "role": "log",
+       "tr": "sḫt"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "X8",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "R4",
+       "role": "log",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "X4",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫt-ḥtpw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rꜣw",
+     "say": "rau",
+     "q": "0:1-2",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "log",
+       "tr": "rꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nw",
+     "say": "nu",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "prt",
+     "say": "peret",
+     "q": "0:1-2:3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "O1",
+       "role": "phon",
+       "tr": "pr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pri",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "hrw",
+     "say": "heru",
+     "q": "0:1-2-3:4",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "O4",
+       "role": "phon",
+       "tr": "h"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥq",
+     "say": "aq",
+     "q": "0-1:2",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G35",
+       "role": "phon",
+       "tr": "ꜥq",
+       "approx": true
+      },
+      {
+       "sign": "N29",
+       "role": "comp",
+       "tr": "q",
+       "approx": true
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥq",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "prt",
+     "say": "peret",
+     "q": "0:1:2-3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "O1",
+       "role": "phon",
+       "tr": "pr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pri",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ẖrt-nṯr",
+     "say": "kheret-netjer",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "R8",
+       "role": "log",
+       "tr": "nṯr"
+      },
+      {
+       "sign": "T28",
+       "role": "phon",
+       "tr": "ẖr"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖrt-nṯr",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 1,
+   "l": "joining · with · the-Field-of-Reeds · being · in · peace · in · the-town · great · the-mistress-of · breezes",
+   "i": "of being joined with the Field of Reeds, and of being in peace in the great town, the mistress of breezes.",
+   "n": "The papyrus writes ḫnm m and wn m in red; sḫt-iꜣnrw, and the words from ḥtp to the end, are in black. ḫnm is the jug ḫnm (coded W9, approximate) with m as complement and a roll (coded Y1, approximate) as classifier: 'be joined with, unite with', with m of what one joins; the infinitive, like prt and ꜥq before it. sḫt-iꜣnrw 'the Field of Reeds': sḫt as before, with the small cone (X8, approximate) and a stroke; then the reed i, the vulture ꜣ, water n with three strokes, r, the chick w, a clump of plants (coded M15, approximate) with plural strokes, and the town sign. Other parts write the name iꜣrw 'reeds' with no n; here an n is printed (Budge àanru), a fuller spelling of the same name, and the strokes after it are taken as a classifier. Budge's numeral 2 is printed inside the word. wn 'being' is the hare wn (E34) with n: the infinitive of wnn 'be, exist', written without its second n. m ḥtp 'in peace' is the loaf on a mat with t and p. niwt 'town' is the crossroads in a circle (O49) with t and a stroke; wr(t) 'great' is the swallow wr with r, and the feminine t that agrees with niwt is not written. nbt 'mistress' is the basket nb with t; nfw 'breath, wind' is the sail (coded P5, approximate) with w and a stroke. nbt nfw, 'mistress of breezes', describes the town. The great town is a place in the Field of Offerings; the heading ends with the wish to be at rest there.",
+   "words": [
+    {
+     "reading": "ḫnm",
+     "say": "khenem",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "W9",
+       "role": "phon",
+       "tr": "ḫnm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫnm",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to be joined with, unite with"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫt-iꜣnrw",
+     "say": "Sekhet-Ianeru",
+     "q": "0-1:2-3-4-5:6:7-8-9:10-11",
+     "glyphs": [
+      {
+       "sign": "M20",
+       "role": "log",
+       "tr": "sḫt"
+      },
+      {
+       "sign": "X8",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "M15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫt-iꜣrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "wn",
+     "say": "wen",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "E34",
+       "role": "phon",
+       "tr": "wn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wnn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥtp",
+     "say": "hetep",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "R4",
+       "role": "log",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥtp",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "niwt",
+     "say": "niut",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "O49",
+       "role": "log",
+       "tr": "niwt"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "niwt",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "wr(t)",
+     "say": "weret",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "G36",
+       "role": "phon",
+       "tr": "wr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wr",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nbt",
+     "say": "nebet",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "mistress, lady (nbt, feminine of nb)"
+      }
+     ]
+    },
+    {
+     "reading": "nfw",
+     "say": "nefu",
+     "glyphs": [
+      {
+       "sign": "P5",
+       "role": "log",
+       "tr": "nfw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nfw",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 2,
+   "p": true,
+   "l": "have-power · I · there · be-a-spirit · I · there",
+   "i": "May I have power there; may I be a spirit there.",
+   "n": "The papyrus writes ꜣḫt·i; read ꜣḫ·i, with the verbs around it (doubtful). The papyrus writes these words in red, and the red runs on to tp tꜣ in line 3. sḫm·i is the sceptre sḫm (S42) with m as complement, the low hooked sign (U15, approximate) as classifier of force, and the seated man ·i 'I': the sḏm·f, here a wish, 'may I have power'. im 'there' is the reed and the owl m: the adverb, pointing to the Field. ꜣḫ 'be a spirit, be effective' is the crested ibis ꜣḫ (G25) with the placenta ḫ as complement; a t follows that the verb does not have, perhaps carried over from the noun ꜣḫt 'what is effective'. Then ·i and im again. The ꜣḫ is the dead person made effective and glorious in the next world.",
+   "words": [
+    {
+     "reading": "sḫm·i",
+     "say": "sekhemi",
+     "q": "0-1-2:3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "S42",
+       "role": "phon",
+       "tr": "sḫm"
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫm",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜣḫ·i",
+     "say": "akhi",
+     "q": "0-1:2-3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G25",
+       "role": "phon",
+       "tr": "ꜣḫ"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to be a spirit, be effective"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 2,
+   "l": "for · ploughing · my · there · reap · I · there",
+   "i": "so that I may plough there; may I reap there.",
+   "n": "The papyrus writes these words in red. r is the mouth, the preposition 'to, for', here before the infinitive: r skꜣw·i 'for my ploughing', with the suffix ·i as subject of the infinitive. skꜣ 'plough' is the folded cloth s, the basket k (printed as an open box with raised tips, coded V31, approximate) and the vulture ꜣ, with the plough (U13) as classifier, then the coil w (Z7) and the low hooked sign (U15, approximate). The w is not part of the verb: it may belong to the infinitive or make a noun 'ploughing' (Budge sekau); the sense is the same. ꜣsḫ·i 'may I reap' is ꜣ, s and ḫ, spelled sign by sign, with a thin straight blade read as the sickle (U1, approximate), the classifier of reaping, U15 (approximate), and ·i; Budge's numeral 3 is printed after the vulture. The sḏm·f as a wish again. The dead man farms the fields of the next world, ploughing and harvesting as on earth.",
+   "words": [
+    {
+     "reading": "r",
+     "say": "er",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "skꜣw·i",
+     "say": "sekaui",
+     "q": "0-1-2-3-4:5-6",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "U13",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z7",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "skꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜣsḫ·i",
+     "say": "asekhi",
+     "q": "0-1-2:3-4-5",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "U1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣsḫ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 3,
+   "l": "eat · I · there · drink · I · there · in · doing · what-is-done · all · upon · earth",
+   "i": "May I eat there; may I drink there, doing all that is done upon earth.",
+   "n": "The papyrus writes these words in red. qq·i 'may I eat' is q twice (printed as small triangles, N29, approximate) with the man with hand to mouth (A2), the classifier of eating and speaking, and ·i. swr·i 'may I drink' is the folded cloth s and the swallow wr with r and the reed, with water (N35A) and A2 as classifiers, as in Spell 79. m irt irrt nb tp tꜣ: m 'in' with irt, the eye ir and t, the infinitive of iri 'do', 'in doing'; then irrt, the eye with r, t and a stroke, the form of iri with its r doubled, 'what is done'; nb 'all' is the basket alone, its feminine t not written; tp tꜣ 'upon earth' is the head tp with a stroke and the land sign tꜣ. Budge takes the two eye-groups together as 'as they are done'; reading the first as the infinitive and the second as its object accounts for every sign. The life of the Field is the life of Egypt carried on: eating, drinking and all the doings of earth.",
+   "words": [
+    {
+     "reading": "qq·i",
+     "say": "qeqi",
+     "q": "0:1-2-3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "N29",
+       "role": "phon",
+       "tr": "q",
+       "approx": true
+      },
+      {
+       "sign": "N29",
+       "role": "phon",
+       "tr": "q",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qq",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to eat"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "swr·i",
+     "say": "suri",
+     "q": "0-1:2-3-4-5-6",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "G36",
+       "role": "phon",
+       "tr": "wr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "N35A",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "swri",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "irt",
+     "say": "iret",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "doing (infinitive of iri, do)"
+      }
+     ]
+    },
+    {
+     "reading": "irrt",
+     "say": "ireret",
+     "q": "0:1:2-3",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "what is done (form of iri, do)"
+      }
+     ]
+    },
+    {
+     "reading": "nb",
+     "say": "neb",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tp",
+     "say": "tep",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "D1",
+       "role": "log",
+       "tr": "tp"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tp",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tꜣ",
+     "say": "ta",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "N16",
+       "role": "log",
+       "tr": "tꜣ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 3,
+   "p": true,
+   "l": "said · by · the-Osiris · Ani · {Ani} · true-of-voice",
+   "i": "Said by the Osiris Ani, true of voice:",
+   "n": "The papyrus writes ꜣny twice; read it once. Both times the name is written in full, the vulture ꜣ, water n with three strokes, two reeds and the seated man: a slip of the scribe's pen (dittography), kept in the signs and marked { } in the reading; Budge prints no transliteration under the second and marks it sic. ḏd in 'said by' is in red: the cobra ḏ and the hand d (printed as one group), and the reed with water n; ḏd in N, 'said by N', brings in a speech. Wsir ꜣny 'the Osiris Ani', the dead man named as Osiris, and mꜣꜥ-ḫrw 'true of voice', the plinth and the oar, as throughout. From here the dead man speaks.",
+   "words": [
+    {
+     "reading": "ḏd",
+     "say": "djed",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "I10",
+       "role": "phon",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏd",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "in",
+     "say": "in",
+     "q": "0:1",
+     "rubric": true,
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "in",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "wsir",
+     "say": "Osiris",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "Q1",
+       "role": "phon",
+       "tr": "ws"
+      },
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsir",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜣny",
+     "say": "Ani",
+     "q": "0-1:2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{ꜣny}",
+     "say": "Ani",
+     "q": "0-1:2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣny",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mꜣꜥ-ḫrw",
+     "say": "maa-kheru",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "Aa11",
+       "role": "phon",
+       "tr": "mꜣꜥ"
+      },
+      {
+       "sign": "P8",
+       "role": "log",
+       "tr": "ḫrw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜥ-ḫrw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 4,
+   "l": "you(?) · seized(?) · Horus · by · Seth · seeing · at · the-building(?) · at · the-Field-of-Offerings",
+   "i": "You (?) … Horus was seized (?) by Seth, looking at the building (?) at the Field of Offerings,",
+   "n": "This passage is hard, and Budge leaves its first word untranslated; every phrase is doubtful. ntk is water n, t and the basket k: the independent pronoun 'you' (masculine), which normally begins a sentence 'you are …'; nothing follows that completes it, and it is translated as it stands. ṯt is the tethering rope ṯ (V13, approximate) and t, with the low hooked sign (U15, approximate) as classifier of action; Budge reads θet, 'carry away'. A word ṯt is not met elsewhere in this papyrus; it is taken, doubtfully, as ṯꜣi 'seize, carry off' written without its ꜣ, a passive with Horus as the one seized and in 'by' naming Seth. ḥr 'Horus' is the falcon (G5) with the seated god. in 'by' is the reed and a sign uncertain in Budge's print (a curl at the top, a slanting stroke and a small box at the foot), coded as the fish K1, which writes in. stẖ 'Seth' is the Seth-animal (E20, approximate) with the seated god. mꜣꜣ 'seeing' is the sickle mꜣ (U1) with ꜣ twice and the eye three times as classifier; m after it marks what is looked at. qd is the man building a wall (A35) with U15 (approximate): the verb qd 'build', here taken as a noun, 'the building' (Budge too queries it). r 'at'. sḫt-ḥtpt is the Field of Offerings again, here with a second t, ḥtpt 'offerings' (Budge Seχet-ḥetepet). Horus and Seth are the two gods who fought after the murder of Osiris; their quarrel stands behind the lines that follow.",
+   "words": [
+    {
+     "reading": "ntk",
+     "say": "netek",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ntk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṯt",
+     "say": "tjet",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "V13",
+       "role": "phon",
+       "tr": "ṯ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṯꜣi",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "Horus",
+     "glyphs": [
+      {
+       "sign": "G5",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "in",
+     "say": "in",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "comp",
+       "tr": "i"
+      },
+      {
+       "sign": "K1",
+       "role": "phon",
+       "tr": "in",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "in",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "stẖ",
+     "say": "Seth",
+     "glyphs": [
+      {
+       "sign": "E20",
+       "role": "log",
+       "tr": "stẖ",
+       "approx": true
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "stẖ",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mꜣꜣ",
+     "say": "maa",
+     "q": "0:1-2-3-4:5",
+     "glyphs": [
+      {
+       "sign": "U1",
+       "role": "phon",
+       "tr": "mꜣ"
+      },
+      {
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "qd",
+     "say": "qed",
+     "glyphs": [
+      {
+       "sign": "A35",
+       "role": "log",
+       "tr": "qd"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qd",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "building (?)"
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫt-ḥtpt",
+     "say": "Sekhet-Hetepet",
+     "q": "0-1:2-3:4*5-6:7:8-9",
+     "glyphs": [
+      {
+       "sign": "M20",
+       "role": "log",
+       "tr": "sḫt"
+      },
+      {
+       "sign": "X8",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "R4",
+       "role": "log",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "X4",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫt-ḥtpw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 4,
+   "l": "sharing-out · breath · upon · the-ba · of · day-his · in · the-egg",
+   "i": "sharing out the breath (?) upon the ba of his day (?) in the egg.",
+   "n": "psšt is p, the bolt s and the pool š with t, and a last sign uncertain in Budge's print (a rounded oval with a small oblong inside, coded N18, approximate), taken as classifier: psš 'divide, share out' with t, a noun 'sharing out' or the infinitive; Budge 'distributing'. nfw 'breath, wind' is the sail (P5, approximate) with w and a stroke; Budge's numeral 5 is printed inside it. ḥr 'upon' is the face with a stroke. bꜣ 'ba' is the bird with a crest (G29) with the bowl of fire set before it (R7, approximate), a stroke and the seated god, as elsewhere on this papyrus. n 'of', the genitive; hrw·f 'his day', written as in the heading, with ·f. im 'in' is the sign im (Z11) with m: the preposition m in its fuller form im. swḥt 'egg' is the egg (H8) with t and the seated god. Who shares out the breath, and whose ba and whose day are meant, the text does not say; the egg is the egg of a god. Doubtful throughout.",
+   "words": [
+    {
+     "reading": "psšt",
+     "say": "peseshet",
+     "q": "0:1-2:3-4",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N18",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "psš",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "sharing out, division"
+      }
+     ]
+    },
+    {
+     "reading": "nfw",
+     "say": "nefu",
+     "glyphs": [
+      {
+       "sign": "P5",
+       "role": "log",
+       "tr": "nfw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nfw",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "upon"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣ",
+     "say": "ba",
+     "glyphs": [
+      {
+       "sign": "R7",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "G29",
+       "role": "log",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "hrw·f",
+     "say": "heruef",
+     "q": "0:1-2-3:4-5",
+     "glyphs": [
+      {
+       "sign": "O4",
+       "role": "phon",
+       "tr": "h"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "day"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "glyphs": [
+      {
+       "sign": "Z11",
+       "role": "phon",
+       "tr": "im"
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "in"
+      }
+     ]
+    },
+    {
+     "reading": "swḥt",
+     "say": "suhet",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "H8",
+       "role": "log",
+       "tr": "swḥt"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "swḥt",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 5,
+   "l": "rescues(?) · he · the-inside · of-the-body · of · Horus",
+   "i": "He rescues (?) the inside of the body of Horus.",
+   "n": "nḥm·f is water n; a cup with three points on its rim, uncertain in Budge's print, standing for ḥm (coded W10, approximate); a bird drawn lying with an arm across it, read as the owl m (G17) with the arm holding a stick (D40) as classifier of force (both approximate); and ·f. It is the sḏm·f of nḥm, which means both 'take away' and 'rescue'; Budge 'delivered'. ẖnw 'the inside' is a headless animal's body (coded F27, approximate), standing for the belly that writes ẖ, with n, the pot nw, the chick w and an open rectangle (O1, approximate) as classifier, as in Spell 15. ẖt 'body' is the belly (F32, approximate) with t and a stroke. n ḥr 'of Horus'. 'He' is not named, and whether he saves Horus or takes something from him is doubtful; Budge prints dots after the line.",
+   "words": [
+    {
+     "reading": "nḥm·f",
+     "say": "nehemef",
+     "q": "0:1-2-3-4",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "W10",
+       "role": "phon",
+       "tr": "ḥm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m",
+       "approx": true
+      },
+      {
+       "sign": "D40",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḥm",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ẖnw",
+     "say": "khenu",
+     "q": "0-1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "F27",
+       "role": "phon",
+       "tr": "ẖ",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖnw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ẖt",
+     "say": "khet",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "F32",
+       "role": "log",
+       "tr": "ẖt",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖt",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "Horus",
+     "glyphs": [
+      {
+       "sign": "G5",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 5,
+   "l": "I · bound-the-fillet(?) · I · on-him · in · the-room · of-Shu",
+   "i": "I it was who crowned him (?) in the room of Shu.",
+   "n": "ink 'I' is the pot in, the basket k and the seated man. sš(d)·i is the looped cord (V6, approximate), the sign of sš, with a flat headband (S10) and U15 (approximate) as classifiers, and ·i. No d is printed; the headband points to sšd 'fillet', and to the verb 'bind on a fillet', 'crown', as Budge takes it (seśet, 'crowned'): doubtful. ink first, then the verb with its own ·i, puts weight on 'I'. sw 'him' is the plant sw with w, the dependent pronoun, object of the verb. ꜥt 'room, chamber' is the arm ꜥ and t with the house as classifier (Budge's transliteration seems to read āt', with a mark after the t; in the next line it is āt). šw 'Shu' is the feather šw with w and the seated god: Shu, the god of the air. Whom the speaker crowns is not said; Horus has just been named.",
+   "words": [
+    {
+     "reading": "ink",
+     "say": "inek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ink",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sš(d)·i",
+     "say": "seshedi",
+     "q": "0:1-2:3",
+     "glyphs": [
+      {
+       "sign": "V6",
+       "role": "phon",
+       "tr": "sš",
+       "approx": true
+      },
+      {
+       "sign": "S10",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sšd",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to bind on a fillet, crown (?)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sw",
+     "say": "su",
+     "glyphs": [
+      {
+       "sign": "M23",
+       "role": "phon",
+       "tr": "sw"
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥt",
+     "say": "at",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "room, chamber"
+      }
+     ]
+    },
+    {
+     "reading": "šw",
+     "say": "Shu",
+     "glyphs": [
+      {
+       "sign": "H6",
+       "role": "phon",
+       "tr": "šw"
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šw",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "l": "(iw) · the-room · of-stars-his",
+   "i": "— the room of his stars (?).",
+   "n": "iw is the reed and the chick w, the particle that opens a statement; here no verb or predicate follows, and the line is translated as it stands (Budge leaves iw untranslated and prints dots after the line). ꜥt 'room' as before. sbꜣw·f 'his stars' is the star (N14) written three times for the plural, with ·f. Budge reads χabesu (?), a word for the starry sky, with a query; the three stars are read here as the plural of sbꜣ 'star'. Doubtful.",
+   "words": [
+    {
+     "reading": "iw",
+     "say": "iu",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥt",
+     "say": "at",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "room, chamber"
+      }
+     ]
+    },
+    {
+     "reading": "sbꜣw·f",
+     "say": "sebauef",
+     "q": "0:1*2-3",
+     "glyphs": [
+      {
+       "sign": "N14",
+       "role": "log",
+       "tr": "sbꜣ"
+      },
+      {
+       "sign": "N14",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "N14",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sbꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "stars"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "l": "I · indeed · at-rest · in · times-his",
+   "i": "I am indeed at rest in his seasons (?).",
+   "n": "The papyrus writes the town sign (O49) as the classifier of spw, where Budge (sic) expects the sun (N5), the classifier of words of time; read sp 'time, occasion', with Budge. ink 'I'; is 'indeed' is the reed and the folded cloth s, the particle that stresses the word before it, as in Spell 15. ḥtp 'at rest' is the loaf on a mat with t and p, the predicate after ink. spw·f 'his times' is the bolt s, p, the chick w, the town sign with plural strokes, and ·f. With the town sign as it stands the word could instead be spꜣwt 'districts', written without its ꜣ: 'his districts'. Doubtful.",
+   "words": [
+    {
+     "reading": "ink",
+     "say": "inek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ink",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "is",
+     "say": "is",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "is",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "indeed"
+      }
+     ]
+    },
+    {
+     "reading": "ḥtp",
+     "say": "hetep",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "R4",
+       "role": "log",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥtp",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "at rest, at peace"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "spw·f",
+     "say": "sepuef",
+     "q": "0:1*2-3:4-5",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sp",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "times, seasons (?)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "l": "goes(?) · he · the-Mehet(?) · of · the-Ennead · of-the-gods · elders-his",
+   "i": "He goes through (?) the Mehet (?) of the Ennead of the gods, his elders.",
+   "n": "sm·f is the bolt s; a sign under it uncertain in Budge's print (a slanted top on a short stand, coded U32, approximate), taken as a classifier; the owl m; a roll (Y1, approximate); and ·f: sm 'go, make one's way', a doubtful reading, in the sḏm·f (Budge 'passed through'). mḥt is the sign mḥ (V22, approximate), t, a small jar with lugs on a stand, uncertain in Budge's print (coded W10, approximate), and a stroke. Budge takes it as a district, 'the Meḥt'; the word is not otherwise known here and is left as a name, 'the Mehet (?)'. n 'of'. psḏt nṯrw 'the Ennead of the gods' is the sign psḏ (X6, approximate) with t, then the flag nṯr with two strokes for the plural (Budge's paut). smsw·f 'his elders' is s, m, the bolt s and w spelled out, with the old man leaning on a stick (A19, approximate) and a stroke as classifiers, and ·f; Budge's numeral 7 is printed before the ·f. The Ennead are the nine great gods; here they are 'his elders', the gods older than the one spoken of.",
+   "words": [
+    {
+     "reading": "sm·f",
+     "say": "semef",
+     "q": "0:1-2-3-4",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "U32",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sm",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to go, pass through (?)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mḥt",
+     "say": "mehet",
+     "q": "0:1*2-3",
+     "glyphs": [
+      {
+       "sign": "V22",
+       "role": "phon",
+       "tr": "mḥ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "W10",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mḥt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "psḏt",
+     "say": "pesedjet",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "X6",
+       "role": "log",
+       "tr": "psḏ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "psḏt",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nṯrw",
+     "say": "netjeru",
+     "glyphs": [
+      {
+       "sign": "R8",
+       "role": "log",
+       "tr": "nṯr"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nṯr",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "gods"
+      }
+     ]
+    },
+    {
+     "reading": "smsw·f",
+     "say": "semsuef",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A19",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smsw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 7,
+   "l": "makes-content · he · the-Two-Fighters · for(?) · the-keepers · of-life",
+   "i": "He makes the Two Fighters content for (?) the keepers of life.",
+   "n": "sḥtp·f is the bolt s and the loaf on a mat ḥtp with t and p, and ·f: sḥtp 'make content, pacify', the causative of ḥtp, in the sḏm·f. ꜥbꜣwy is a first sign printed as a rounded block joined to a low curve, uncertain in Budge's print and read as the horn ꜥb (F16, approximate), with ꜣ, w, the two strokes y and two seated gods: a dual, 'the two who fight' (Budge ābaui). The two are most likely Horus and Seth, named in line 4. n is taken as the preposition 'for'; it could also be the genitive, 'the Two Fighters of the keepers of life'. Doubtful. iryw 'keepers' is the reed, r and w, with a seated wrapped figure holding a stick (A47, approximate), a roll (Y1, approximate) and a stroke: iry 'one who belongs to, keeper', in the plural. ꜥnḫ 'life' is the ankh with n and ḫ. To pacify the two quarrelling gods is the peacemaker's work; who 'he' is, the text does not say.",
+   "words": [
+    {
+     "reading": "sḥtp·f",
+     "say": "sehetepef",
+     "q": "0-1:2*3-4",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "R4",
+       "role": "phon",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḥtp",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥbꜣwy",
+     "say": "abawy",
+     "glyphs": [
+      {
+       "sign": "F16",
+       "role": "phon",
+       "tr": "ꜥb",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥbꜣwy",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "for (?)"
+      }
+     ]
+    },
+    {
+     "reading": "iryw",
+     "say": "iryu",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A47",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iry",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "keepers"
+      }
+     ]
+    },
+    {
+     "reading": "ꜥnḫ",
+     "say": "ankh",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "S34",
+       "role": "phon",
+       "tr": "ꜥnḫ"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥnḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "life"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 7,
+   "l": "creates · he · what-is-good",
+   "i": "He creates what is good.",
+   "n": "qmꜣ·f is q (printed as a plain triangle, N29, approximate) and the sickle mꜣ as complements to the throw-stick qmꜣ (T14, approximate), with a roll (Y1, approximate) as classifier and ·f: qmꜣ 'create, produce', the sḏm·f. nfr is the heart and windpipe nfr with f and r: here a noun, 'what is good'.",
+   "words": [
+    {
+     "reading": "qmꜣ·f",
+     "say": "qemaef",
+     "glyphs": [
+      {
+       "sign": "N29",
+       "role": "comp",
+       "tr": "q",
+       "approx": true
+      },
+      {
+       "sign": "U1",
+       "role": "comp",
+       "tr": "mꜣ"
+      },
+      {
+       "sign": "T14",
+       "role": "phon",
+       "tr": "qmꜣ",
+       "approx": true
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qmꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nfr",
+     "say": "nefer",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "F35",
+       "role": "phon",
+       "tr": "nfr"
+      },
+      {
+       "sign": "I9",
+       "role": "comp",
+       "tr": "f"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nfr",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "what is good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 7,
+   "l": "gifts · offered(?) · makes-content · he · the-Two-Fighters · for(?) · keepers-their",
+   "i": "With gifts offered (?), he makes the Two Fighters content for (?) their keepers.",
+   "n": "inw is the bowl in (W25) with n and w: inw 'gifts, tribute', the noun from ini 'bring'. Budge reads it as the verb, 'bringing'; but the infinitive of ini would end in t, and the w belongs to the noun. drp is the hand d, r and p with a roll (Y1, approximate): drp 'offer, present'. inw drp is taken, doubtfully, as 'gifts being offered', setting the scene for what follows. sḥtp·f ꜥbꜣwy repeats line 7; here the horn (F16, approximate) is followed by ꜣ twice, the second a complement, then y and w. n iry·sn 'for (?) their keepers': iry is the reed, r and the two strokes y, with the wrapped figure (A47, approximate), a roll (Y1, approximate) and a stroke, then ·sn 'their', the bolt s, water n and plural strokes. Budge 'over what belongeth to them'.",
+   "words": [
+    {
+     "reading": "inw",
+     "say": "inu",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "W25",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "inw",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "drp",
+     "say": "derep",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "drp",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḥtp·f",
+     "say": "sehetepef",
+     "q": "0-1:2*3-4",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "R4",
+       "role": "phon",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḥtp",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥbꜣwy",
+     "say": "abawy",
+     "glyphs": [
+      {
+       "sign": "F16",
+       "role": "phon",
+       "tr": "ꜥb",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥbꜣwy",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "for (?)"
+      }
+     ]
+    },
+    {
+     "reading": "iry·sn",
+     "say": "irysen",
+     "q": "0-1:2-3-4-5-6:7:8",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "sign": "A47",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      },
+      {
+       "sign": "N35",
+       "role": "suff",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iry",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "keeper"
+      },
+      {
+       "lemma": "·sn",
+       "g": [
+        6,
+        7,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 8,
+   "l": "cuts-off · he · the-locks(?) · from · fighters-their",
+   "i": "He cuts off the locks (?) from their fighters (?).",
+   "n": "bḥn·f is the leg b, the wick ḥ and water n, with a knife (T30, approximate) and U15 (approximate) as classifiers, and ·f: bḥn 'cut, strike down', the sḏm·f. iꜣknbw is the reed, the vulture ꜣ, k, n, b and w, with a clump of plants (M15, approximate) and plural strokes; Budge's numeral 9 is printed inside it. The word is not known elsewhere in this edition; Budge's 'locks' (of hair) is a guess, and the plant classifier does not confirm it. Doubtful. r 'from', of separation. ꜥbꜣw·sn is the horn (F16, approximate) and ꜣ, with U15 (approximate), the seated god and a stroke as classifiers, then ·sn: the word of the Two Fighters, here a plural noun with no w written, 'their fighters' (Budge 'their adversaries'). Whose fighters are meant is not said.",
+   "words": [
+    {
+     "reading": "bḥn·f",
+     "say": "behenef",
+     "q": "0-1-2:3-4-5",
+     "glyphs": [
+      {
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "T30",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bḥn",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iꜣknbw",
+     "say": "iakenebu",
+     "q": "0-1-2:3-4-5-6:7",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "M15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iꜣknbw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥbꜣw·sn",
+     "say": "abausen",
+     "q": "0-1-2-3-4-5:6:7",
+     "glyphs": [
+      {
+       "sign": "F16",
+       "role": "phon",
+       "tr": "ꜥb",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      },
+      {
+       "sign": "N35",
+       "role": "suff",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥbꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "fighter, combatant (?)"
+      },
+      {
+       "lemma": "·sn",
+       "g": [
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 9,
+   "l": "drives-away · he · strife · from · the-little-ones",
+   "i": "He drives strife away from the little ones.",
+   "n": "dr·f is the hand d and r with U15 (approximate) as classifier and ·f: dr 'drive away, repel', the sḏm·f; Budge's numeral 10 is printed before the ·f. ẖnnw is the arms holding an oar (D33), the sign ẖn, with two waters n, the pot nw and the chick w as complements, and U15 (approximate) and plural strokes as classifiers. It is read as ḫnnw 'strife', the word of Spell 17, written here with the rowing sign ẖn in place of ḫ (Budge χennu, 'disasters'). r 'from'. šriw 'the little ones' is the pool š, r, the reed i and w, with the child (A17) and a stroke: šri 'little', used as a noun in the plural, 'children'. Budge adds '[their]' in his English; no suffix is written.",
+   "words": [
+    {
+     "reading": "dr·f",
+     "say": "deref",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dr",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ẖnnw",
+     "say": "khenenu",
+     "q": "0-1:2:3-4-5:6",
+     "glyphs": [
+      {
+       "sign": "D33",
+       "role": "phon",
+       "tr": "ẖn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "nw"
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫnnw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šriw",
+     "say": "sheriu",
+     "q": "0:1-2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A17",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šri",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "the little ones, children"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 10,
+   "l": "so · removes(?) · he · the-harm(?) · of-the-bas",
+   "i": "So he removes (?) the harm (?) of the bas.",
+   "n": "The papyrus writes iḥ; read iḫ (doubtful). It is the reed and the wick ḥ (V28); the particle iḫ 'so, then', which brings in a wish or a consequence before a sḏm·f, is written with the placenta ḫ. Budge leaves the word untranslated. nkk·f is water n, k twice and ·f; a verb nkk is not otherwise known in this edition, and Budge's 'removed (?)' is a guess from the context; doubtful. nkt is n, k and t with a last sign uncertain in Budge's print (a hooked stem on a foot crossed by a long diagonal stroke, coded T13, approximate), taken as classifier. The usual nkt is 'something, a little'; it is taken here, with Budge, as 'harm', perhaps a form of nkn 'harm' (doubtful). bꜣw 'the bas' is the bowl of fire (R7, approximate) and the ram (E10), which writes bꜣ as in Spell 42, with two strokes for the plural.",
+   "words": [
+    {
+     "reading": "iḫ",
+     "say": "ikh",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iḫ",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nkk·f",
+     "say": "nekekef",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nkk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nkt",
+     "say": "neket",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "T13",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nkt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bꜣw",
+     "say": "bau",
+     "glyphs": [
+      {
+       "sign": "R7",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "E10",
+       "role": "log",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "bas, souls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 11,
+   "l": "have-power · I · over-it",
+   "i": "May I have power over it.",
+   "n": "sḫm·i as in line 2: the sceptre sḫm with m, U15 (approximate) and ·i, the sḏm·f as a wish; here it is in black. im·s is the reed and the sign im (Aa13, approximate), the form of the preposition m before a suffix, with the bolt ·s 'it': sḫm m 'have power over'. ·s is feminine and points back to a feminine noun, most likely the Field (sḫt).",
+   "words": [
+    {
+     "reading": "sḫm·i",
+     "say": "sekhemi",
+     "glyphs": [
+      {
+       "sign": "S42",
+       "role": "phon",
+       "tr": "sḫm"
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫm",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im·s",
+     "say": "imes",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "comp",
+       "tr": "i"
+      },
+      {
+       "sign": "Aa13",
+       "role": "phon",
+       "tr": "im",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "over"
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 12,
+   "l": "I · one-who-knows · of-it(?)",
+   "i": "I am one who knows it (?).",
+   "n": "ink 'I', then rḫ, the mouth r and the placenta ḫ with a roll (Y1, approximate): the participle 'one who knows', making a sentence without a verb, 'I am one who knows'. n·s is water n and the bolt ·s, taken as the preposition n with ·s, 'of it' (Budge 'it'). rḫ normally takes its object directly, so this is doubtful.",
+   "words": [
+    {
+     "reading": "ink",
+     "say": "inek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ink",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rḫ",
+     "say": "rekh",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "one who knows"
+      }
+     ]
+    },
+    {
+     "reading": "n·s",
+     "say": "nes",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "of, concerning (?)"
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 12,
+   "l": "row · I · on · waters-its · so-that · reach · I · at · towns-its",
+   "i": "I row on its waters (?) so that I may reach its towns.",
+   "n": "ẖn·i is the arms holding an oar (D33), the sign ẖn, with n, the boat (P1, approximate) and U15 (approximate) as classifiers, and ·i: ẖni 'row, travel by boat', as in Spell 151, in the sḏm·f. m 'on'. šm·s is the pool š and the owl m with water (N35A) as classifier and the bolt ·s; Budge's numeral 13 is printed inside it. The water classifier gives the sense, 'its waters' (Budge śem-s), but the spelling š-m is not otherwise known here (perhaps š 'lake' with the m of mw 'water'); doubtful. r spr·i 'so that I may reach': r with the sḏm·f, or r with the infinitive, 'for my reaching'. spr 'arrive, reach' is the rib spr (F42, approximate) with r and the walking legs. r niwwt·s 'at its towns' is the town sign with t and plural strokes, and ·s. The Field is watered land, with canals and towns, travelled by boat.",
+   "words": [
+    {
+     "reading": "ẖn·i",
+     "say": "kheni",
+     "q": "0-1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "D33",
+       "role": "phon",
+       "tr": "ẖn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "P1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖni",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šm·s",
+     "say": "shemes",
+     "glyphs": [
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "N35A",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šmw",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "spr·i",
+     "say": "seperi",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "F42",
+       "role": "phon",
+       "tr": "spr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "spr",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "niwwt·s",
+     "say": "niuutes",
+     "q": "0:1*2-3",
+     "glyphs": [
+      {
+       "sign": "O49",
+       "role": "log",
+       "tr": "niwt"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "niwt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "towns"
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 13,
+   "l": "strong · am-I · mouth-my · equipped(?) · with-spells(?)",
+   "i": "I am strong; my mouth is equipped (?) with spells (?).",
+   "n": "wsr·i is the head and neck of a canine (F12), the sign wsr, with s and r, U15 (approximate) and ·i: wsr 'be strong', in the sḏm·f; Budge's numeral 14 is printed before the ·i. rꜣ·i 'my mouth' is the mouth with a stroke and ·i. spd is the bolt s, p and the hand d with the thorn (M44) and a roll (Y1, approximate): spd 'sharp, keen', and of a person 'ready, equipped' (Budge 'provided'). ꜣḫw is the crested ibis ꜣḫ with ḫ and w, then a seated figure on a chair (coded A51, approximate) and a stroke: the same writing as ꜣḫw 'the spirits' in the next line. After a word of being equipped it is taken, with Budge, as ꜣḫw 'spells, effective words', written with the spirits' classifier; doubtful. A mouth equipped with effective words is what lets the dead act in the next world.",
+   "words": [
+    {
+     "reading": "wsr·i",
+     "say": "weseri",
+     "q": "0-1-2:3-4",
+     "glyphs": [
+      {
+       "sign": "F12",
+       "role": "phon",
+       "tr": "wsr"
+      },
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "U15",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wsr",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to be strong"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rꜣ·i",
+     "say": "rai",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "log",
+       "tr": "rꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "mouth"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "spd",
+     "say": "seped",
+     "q": "0:1*2-3-4",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d"
+      },
+      {
+       "sign": "M44",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "spd",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "equipped, made ready (?)"
+      }
+     ]
+    },
+    {
+     "reading": "ꜣḫw",
+     "say": "akhu",
+     "glyphs": [
+      {
+       "sign": "G25",
+       "role": "phon",
+       "tr": "ꜣḫ"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣḫ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "spells, effective words (?)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 15,
+   "l": "not · have-power · they · over-me · the-spirits · not · have-power · they · over-me",
+   "i": "The spirits shall not have power over me; they shall not have power over me.",
+   "n": "nn is the two arms held out (D35) and water n: the negation nn before a sḏm·f, 'shall not'. sḫm·sn is the sceptre sḫm with m, then a bird drawn lying with an arm across it, read as the owl m with the arm holding a stick (D40) as classifier (both approximate), and ·sn 'they', the bolt s, water n and plural strokes. im·i 'over me' is the reed and the owl m, the preposition m in the form im, with a stroke for ·i. ꜣḫw 'the spirits' is written as in line 14, with the seated figure (A51, approximate) as classifier: it names the subject after the verb has given it as ·sn. Line 16 repeats the words without the noun, for emphasis. The ꜣḫw are the glorified dead; Ani asks that none of them may overpower him.",
+   "words": [
+    {
+     "reading": "nn",
+     "say": "nen",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫm·sn",
+     "say": "sekhemsen",
+     "q": "0-1-2-3:4:5",
+     "glyphs": [
+      {
+       "sign": "S42",
+       "role": "phon",
+       "tr": "sḫm"
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m",
+       "approx": true
+      },
+      {
+       "sign": "D40",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      },
+      {
+       "sign": "N35",
+       "role": "suff",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫm",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to have power (over: m)"
+      },
+      {
+       "lemma": "·sn",
+       "g": [
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im·i",
+     "say": "imi",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "Z1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "over"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜣḫw",
+     "say": "akhu",
+     "glyphs": [
+      {
+       "sign": "G25",
+       "role": "phon",
+       "tr": "ꜣḫ"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣḫ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "spirits"
+      }
+     ]
+    },
+    {
+     "reading": "nn",
+     "say": "nen",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫm·sn",
+     "say": "sekhemsen",
+     "q": "0-1-2-3:4:5",
+     "glyphs": [
+      {
+       "sign": "S42",
+       "role": "phon",
+       "tr": "sḫm"
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m",
+       "approx": true
+      },
+      {
+       "sign": "D40",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "suff",
+       "tr": "·z"
+      },
+      {
+       "sign": "N35",
+       "role": "suff",
+       "tr": "n"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫm",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to have power (over: m)"
+      },
+      {
+       "lemma": "·sn",
+       "g": [
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im·i",
+     "say": "imi",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "Z1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "over"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 16,
+   "l": "be-equipped(?) · I · there · in · field-your · O-Hetep",
+   "i": "May I be equipped (?) there, in your field, Hetep.",
+   "n": "db·i is a first sign uncertain in Budge's print (a tall A-shaped stand topped by a knot, coded U33 as a placeholder), b, a roll (Y1, approximate) and a stroke for ·i. Budge reads ṭeb, 'be equipped'; taken with him, the uncertain sign giving d, the sḏm·f as a wish (doubtful). An earlier part has the same unidentified sign in Budge's ṭeb 'chest'. im 'there'; m 'in' is the flat sign Aa15. sḫt·k 'your field' is the plant in a pool with the small cone (X8, approximate), a solid and a broken stroke, and the basket ·k. ḥtp is the loaf on a mat with t and p, a loaf (X4, approximate) and plural strokes, then the seated god: with the god's classifier it is taken as Hetep, the god of the Field of Offerings, addressed as 'you'. The loaf and strokes are those of ḥtpw 'offerings', and Budge takes the two words together as 'your Field of Offerings'; doubtful.",
+   "words": [
+    {
+     "reading": "db·i",
+     "say": "debi",
+     "glyphs": [
+      {
+       "sign": "U33",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "db",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to be equipped (?)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "Aa15",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sḫt·k",
+     "say": "sekhetek",
+     "q": "0-1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "M20",
+       "role": "log",
+       "tr": "sḫt"
+      },
+      {
+       "sign": "X8",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "field"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥtp",
+     "say": "Hetep",
+     "q": "0:1*2-3:4-5",
+     "glyphs": [
+      {
+       "sign": "R4",
+       "role": "log",
+       "tr": "ḥtp"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "X4",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥtp",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "Hetep (the god)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 16,
+   "l": "what-desire-you · what-do-you · of …",
+   "i": "What you desire is what you do (?) … (the text breaks off).",
+   "n": "mrrt·k is the hoe mr (U7) with r, a second r and t, the man with hand to mouth (A2) as classifier, and ·k: mri 'love, desire', in the form with its r doubled, 'what you desire'. irt·k is the eye ir and t with ·k, 'what you do', a form of the same kind from iri. Two such forms side by side make a sentence without a verb, 'what you desire is what you do'; Budge takes the second as a wish, 'mayest thou do'. Either is possible. nt is water n and t, the genitive 'of' in its feminine form, and nothing follows it: Budge marks it sic. The line ends incomplete, and the chapter breaks off here on the papyrus in the middle of a phrase; Plate 35 goes on with Spell 148.",
+   "words": [
+    {
+     "reading": "mrrt·k",
+     "say": "mereretek",
+     "q": "0:1:2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mri",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "what (one) desires"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "irt·k",
+     "say": "iretek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "what (one) does"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nt",
+     "say": "net",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

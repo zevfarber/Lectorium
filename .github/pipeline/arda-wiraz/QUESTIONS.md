@@ -123,3 +123,6 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 - New word-signs KDBA, KKA, BSLYA identified from Haug's Roman, the sense and the Aramaic word; not read letter by letter on n165–n170.
 - Uncertain, published with (?): rišk "nit" (Haug: body hair), lišt "licked" (Haug's alternative lîyâd 'chew'), mār kirbīh, pad nigerišn ("with their gaze" or "on purpose").
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## 2026-12-04 · arda-wiraz-015 · cut corrected after pinning
+The pin's check allows a sentence's shape count to differ from its Roman word count by one, so a number put one shape off slips through (n172 §41.7, n173 §42.2: the figure was cut as a word and the neighbouring word dropped). Decided meanwhile: corrected the cut against the sheets and re-pinned before building. Worth considering: the establishing firing could check each `num` shape's width (figures are narrow) — left for the owner.

@@ -53,3 +53,29 @@ All other numbers and drops check out (figures 10–24 px wide, ornaments 44–4
 ### New word-signs
 
 None. All the word-signs used are in the conventions table.
+
+## Pass 2
+
+I checked every entry in gloss.json (26 new, 5 broadenings) against the text and the notes in units.json. Then I read units.json once more, as in pass 1. The cut-file fixes (n172 6,8; n173 2,6) were made by the coordinator. 0 major, 3 minor, 4 style. units.json is unchanged in this pass; every change is in gloss.json.
+
+### Changes
+
+1. gloss mizdbarān · entry · minor · "bar 'bearing'" misnamed the element, the same slip that pass 1 of part 014 fixed for ēk-bar: it is the agent -bar 'bearer'. · Now "(mizd 'wage' + -bar 'bearer', from burdan, bar- 'to carry'; plural)".
+2. gloss andar (broadening) · entry · minor · "as a verb-prefix … andar pāy 'at the feet'" put a preposition under the preverb. · Now "· upon, as a preverb (andar ōftēnd 'fall upon'); at (andar pāy 'at the feet')". The old entry is kept whole.
+3. gloss homānāg · __broaden__ · minor · The base entry "takes ō 'to' before what it is like" does not cover čiyōn sag homānāg (§43.3) or rasat homānāg (§44.3), where there is no ō. · Broadened: the old entry whole + " · also without ō, after čiyōn or with what it is like before it (čiyōn sag homānāg 'like dogs')".
+4. gloss anāst · entry · style · "(?)" appeared twice, and the entry gave Haug's 'irreverence' as "another reading" (the note in units.json says that; the glossary is general). · "anāst — untruth, what is not so (?)".
+5. gloss pazd · entry · style · "perhaps tied to frost" repeats Haug's guess, which the note already reports; "(?)" appeared twice. · "pazd — harsh, oppressive (?)".
+6. gloss kardām, rasat · entry · style · "(?)" appeared twice, with editorial comment on one passage ("the sense from a Hebrew likeness", "the sense only a guess"). · "kardām — axe (?)", "rasat — cap (?)", in the house form (cf. gēs, part 014).
+7. gloss bramwand · entry · style · "describing the outcry" pinned the entry to one line. · "bramwand — lamenting (?)".
+
+### Findings refused
+
+- ōbast: give the present stem, or add (?). Refused. The glosser left the stem out, and I would rather the entry give no stem than one I cannot confirm from the text or the notes. The meaning 'to fall' is sure (the type is ʾwpst, the context is plain), so the meaning does not take a (?).
+- kōbēnd under kōftan, kōb-: correct, and it matches the base entry for kōft. Its sense "pound, beat" is right for §41.3. Kept.
+- griyēnēnd under griyēnīdan, griyēn-: the regular causative of griyistan, formed like ōftēnīdan (base). It is not an invented form. Kept.
+- bahrwarān "-war 'having'": the suffix is rendered rightly. Kept.
+- The broadenings of kē, abar, grift and nasā each keep the old entry whole, and their added readings match the units. No change.
+- No entry states a spelling.
+- units.json, 41.7–41.8 i "so that people went in righteous": the text has only ud 'and'. Refused: "so that" makes plain the consequence the note explains, and it changes no fact.
+- units.json, 43.1–43.2 l "(to) whom", where the note has 'at whose'. Refused: l renders kē as it stands, and andar pāy "in (the) feet" carries the rest.
+- I found nothing else in units.json on this re-read. Every t/w count is equal.

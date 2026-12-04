@@ -2914,3 +2914,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 290 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–289.
 - Emended (emend.json, 5): P1075L22 هذة→هذه; P1076L05 الشد→انشد (thumma anshada); P1076L15 and P1076L16 نقال→فقال; P1077L21 واحضرة→واحضره (ة for the pronoun). The transcribing run's flagged slips P1081L12 من (for عن) and P1082L21 قلم (for فلم) fall in Nights 291–292, not here.
 - Kept as printed with a note: التفاته (ه for ة); وجعفر as object without alif; بالالف دينار; يضرب read passive yuḍrabu; ولاتكتم read subjunctive after an; هوانا read huwa anā; محمد علي بن علي الجوهري read as a double name, al-Jawharī his own trade name (could be the father's); ومكتوب عليه هذين البيتين (oblique dual); verse marks kept and noted (فَانْصِتُوا form I, وَيَسْكُتُ indicative, اِمَامُنَا nominative after anna, ضَيْفِ, the masculine address to the dār); run-together ياجعفر, لاخفاء, اراحدا, ياسيدي, يانور kept. Nothing waits on the owner.
+
+## Night 291 (P1079L11–P1081L12, published 2026-12-04, unattended)
+- Library label: `Night 291 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–290.
+- Emended: none. Decided meanwhile, kept as printed with a note (doubtful, not corrected):
+  - P1081L01 فلما فرغت من معوها: معوها gives no clear sense; left unpointed, translated 'her song', the note names سماعها as a likely intended word.
+  - P1080L21 (verse) وَزَهَتْ مَعًا سنُهُ: very probably a misprint for مَحَاسِنُهُ 'its beauties' (the metre fits either reading). Not emended because the correction would change a letter, drop the print's tanwīn and join two printed words in pointed verse; translated by that reading, note says so. The owner may prefer to emend (emend.json can do it: معا→"" and سنه→محاسنه at P1080L21).
+  - P1081L12 فسكتت من الكلام المباح: min for the usual ʿan kept, as at P820L12–13 (Night 169/170 precedent); noted.
+- Readings to know: ونزعت read nazaʿat ('she took off'), nazaʿtu named; احضرت read aḥḍarat (she had the wine brought); the print points masculine اَنْتَ in a verse addressed to a woman (kept, noted).

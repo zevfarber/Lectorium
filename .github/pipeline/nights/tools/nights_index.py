@@ -57,6 +57,10 @@ def _archive_key(name):
 # would have been published as a single "Night 20". Hence the parsed-ordinal check below.
 MARKER = re.compile(r"كانت\s+(?P<w>الليلة|الليله|اللية|الميلة|اليلة)\s+(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قات|قال|قلت)\b")   # فالت: P658L16 misprint (2026-11-17); اليلة: P923L03 misprint (2026-11-27)
 FIRST = re.compile(r"الليلة\s+الاولى\s+قالت")
+# The print sometimes drops the word الليلة: P1088L19 "فلما كانت السادسة والتسعون بعد المائتين"
+# (Night 296, PDF 1110; confirmed on the image 2026-12-05). Accepted only after فلما كانت and only
+# when the words before the tag parse as an ordinal, so narrative "فلما كانت ساعة قال" never matches.
+MARKER_BARE = re.compile(r"فلما\s+كانت\s+(?P<w>)(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قات|قال|قلت)\b")
 
 # Longest night published so far is 248 lines (Night 18). A unit over this many lines almost
 # certainly contains a formula the regex missed; refuse to publish it.
@@ -197,6 +201,9 @@ def find_markers(lines):
         # anchor on الليلة, which is the line a reader would see the night begin on
         # (P545L06 prints the misprint الميلة, so anchor on the matched word itself)
         found.append((owner[m.start("w")], m.group("o").strip()))
+    for m in MARKER_BARE.finditer(text):
+        if ordinal_number(m.group("o").strip()) is not None:
+            found.append((owner[m.start("o")], m.group("o").strip()))
 
     found.sort(key=lambda p: p[0])
     deduped = []

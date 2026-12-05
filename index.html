@@ -6446,10 +6446,13 @@ document.addEventListener('click', (ev) => {
    so buying can be tried end to end without touching real readers or real money. */
 const TESTING = /\/test\.html$/.test(location.pathname);
 const SERVICE_URL = TESTING ? 'https://lectorium-test.lectorium.workers.dev' : 'https://lectorium-beta.lectorium.workers.dev';
-/* Buying (2026-12-05): Paddle's checkout. SHOP is null until the live prices are switched on. */
+/* Buying (2026-12-05): Paddle's checkout. Live from 2026-12-05. */
 const SHOP = TESTING ? { env: 'sandbox', token: 'test_5274392cf71f0b6851640b8ad6a',
   month: 'pri_01m93k65eez9jexthbp38wasdr', year: 'pri_01m93k6r7gb77q6khnx174dc37', topup: 'pri_01m93k6zt555m8v8q9bvqypqyr',
-  portal: 'https://sandbox-customer-portal.paddle.com/cpl_01m93je8k4cppgj7pxv04xrdz8' } : null;
+  portal: 'https://sandbox-customer-portal.paddle.com/cpl_01m93je8k4cppgj7pxv04xrdz8' }
+  : { env: 'production', token: 'live_170b20050574c140b08ce3c876c',
+  month: 'pri_01m90jszvnnw83rfbemtnjk97y', year: 'pri_01m90jvjn2n0x9zywq15a0axs3', topup: 'pri_01m93zb9k6hcmqyqdrgkxbhhtb',
+  portal: 'https://customer-portal.paddle.com/cpl_01m90jjjgfw8e6tmcxn713w2ym' };
 /* Recorded clips come from the audio service (Cloudflare storage) from 2026-12-02; every other file still
    comes from the site. Set AUDIO_URL to '' to take clips from the site again. */
 const AUDIO_URL = 'https://lectorium-audio.lectorium.workers.dev/';

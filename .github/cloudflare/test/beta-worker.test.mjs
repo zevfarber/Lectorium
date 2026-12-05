@@ -9,7 +9,7 @@ const worker = (await import('../beta-worker.mjs')).default;
 function d1(db){ return { prepare(sql){ let args = []; const st = { bind(...a){ args = a.map(v => v === undefined ? null : v); return st; }, async first(){ return db.prepare(sql).get(...args) ?? null; }, async run(){ const r = db.prepare(sql).run(...args); return { meta: { changes: Number(r.changes) } }; }, async all(){ return { results: db.prepare(sql).all(...args) }; } }; return st; } }; }
 // database as it is in production today: old schema, then the migration
 const db = new DatabaseSync(':memory:');
-db.exec(execSync(`git -C ${REPO} show origin/main:.github/cloudflare/beta-schema.sql`).toString());
+db.exec(execSync(`git -C ${REPO} show 5b677dc:.github/cloudflare/beta-schema.sql 2>/dev/null || git -C ${REPO} show origin/main:.github/cloudflare/beta-schema.sql`).toString());
 db.exec("INSERT INTO codes (code, name, daily_limit, tier) VALUES ('ZEV-0001','Zev',40,'beta')");
 db.exec(readFileSync(`${REPO}/.github/cloudflare/beta-migrate-2026-12-05.sql`, 'utf8'));
 // a fresh database from the new schema must also work
@@ -102,6 +102,13 @@ await hook('subscription.canceled', { id: 'sub_5', status: 'canceled', custom_da
 ok('scholar restored', row('SCHO-1234').tier === 'scholar', row('SCHO-1234'));
 // 17 past_due keeps access; paused ends it
 await hook('subscription.updated', { id: 'sub_2', status: 'past_due', custom_data: { code: C }, items: [{ price: { id: 'pri_y' } }] }, { at: new Date(Date.now() + 1e7).toISOString() }); ok('past due keeps access', row(C).tier === 'paid');
+// start: new address in at once, known address needs the number
+db.exec('DELETE FROM signups'); let mailsBefore = mails.length;
+r = await post('/start', { email: 'Fresh@Example.com' }); ok('start new', r.body.ok && r.body.created && r.body.tier === 'free' && /^[A-Z]{4}-\d{4}$/.test(r.body.code) && mails.length === mailsBefore, r);
+const F = r.body.code;
+r = await post('/start', { email: 'fresh@example.com' }); ok('start known asks for number', r.body.ok && r.body.need === 'number' && !r.body.code && mails.length === mailsBefore + 1, r);
+r = await post('/verify', { email: 'fresh@example.com', number: numOf() }); ok('start then verify', r.body.code === F && !r.body.created, r);
+r = await post('/start', { email: 'nope' }); ok('start bad email', r.status === 400, r);
 // portal link
 r = await post('/portal', { code: C }); ok('portal off without a key', r.status === 200 && r.body.ok === false, r);
 env.PADDLE_API_KEY = 'k'; db.prepare("UPDATE codes SET customer_id = 'ctm_1' WHERE code = ?").run(C);

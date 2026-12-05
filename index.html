@@ -774,7 +774,7 @@
   </details>
   <div id="tutorSetup">
     <b>🎓 In-app tutor</b> — answers questions about the focused sentence using Claude (Haiku).
-    <div id="codeRow" style="margin:8px 0;display:none">The tutor comes with a subscription or a beta code. <input id="codeIn2" type="text" placeholder="Your code" style="max-width:180px"> <button id="codeSave2">Use code</button></div>
+    <div id="codeRow" style="margin:8px 0;display:none">The tutor comes with full access or a beta code. <input id="codeIn2" type="text" placeholder="Your code" style="max-width:180px"> <button id="codeSave2">Use code</button></div>
     <div class="dim">Or run it on your own Anthropic API key, pay-per-use: a typical question costs a fraction of a cent.</div>
     <div style="margin:8px 0">
       <input id="anthKey" type="password" placeholder="Paste your Anthropic API key (sk-ant-…)">
@@ -808,7 +808,7 @@
 
 <div id="welcomeModal" class="home">
   <div class="hmPage">
-    <div class="hmTop"><button id="hmEnter" type="button" class="hmBtn hmGhost">Open the library</button></div>
+    <div class="hmTop"><button id="hmJoin" type="button" class="hmBtn" style="margin-right:8px">Sign up or buy</button><button id="hmEnter" type="button" class="hmBtn hmGhost">Open the library</button></div>
     <div class="hmBrand"><img class="hmLogo" src="img/logo-scroll.png" width="326" height="308" alt=""><h1 class="hmName">Lectorium</h1></div>
     <p class="hmTag">A complete reading suite for the world’s classic myths, legends and wisdom, in their original languages.</p>
 
@@ -863,22 +863,32 @@
       <ul class="hmTiers">
         <li><b>Free</b> <span>The opening lines of every text. No sign-up.</span></li>
         <li><b>Free sign-up</b> <span>The opening of every text, and one whole text of your choice.</span></li>
-        <li><b>Subscription</b> <span>$5 a month or $40 a year. Read every text in full. Ask the tutor 125 questions a month, or 1,500 a year on the yearly plan. You can buy more when they run out.</span></li>
+        <li><b>Full access</b> <span>$5 a month or $40 a year, renewing until you cancel. Read every text in full. Ask the tutor 125 questions a month, or 1,500 a year on the yearly plan. You can buy more when they run out.</span></li>
       </ul>
-      <form class="hmForm" id="suForm" novalidate>
-        <p><b>Sign up free, or sign in.</b> Enter your email and we send you a six-digit number. Type the number here and you are in. There is no password.</p>
-        <label for="suEmail">Email</label>
-        <input id="suEmail" type="email" autocomplete="email" maxlength="200" required>
-        <input class="hmHp" id="suHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="hmBtn" type="submit" id="suSend">Send me the number</button>
-        <div id="suStep2" style="display:none">
-          <label for="suNum">The six-digit number from the email</label>
-          <input id="suNum" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="000000">
-          <button class="hmBtn" type="button" id="suGo">Sign in</button>
+      <div class="hmForm" id="joinBox">
+        <div id="joinChoices">
+          <p><b>Full access.</b> Every text in full, with the reading tutor. Renews until you cancel.</p>
+          <button class="hmBtn" type="button" data-join="month">Buy: $5 a month</button> <button class="hmBtn hmGhost" type="button" data-join="year">Buy: $40 a year</button>
+          <p style="margin-top:24px"><b>Free.</b> The opening of every text, and one whole text of your choice.</p>
+          <button class="hmBtn hmGhost" type="button" data-join="free" style="margin-top:0">Sign up free</button>
+          <p class="hmNote" style="margin-top:18px">Already signed up? <a href="#" data-join="signin">Sign in</a></p>
         </div>
-        <div class="hmMsg" id="suMsg" aria-live="polite"></div>
-        <p class="hmNote">We use your email to sign you in and for Lectorium news only.</p>
-      </form>
+        <form id="suForm" style="display:none" novalidate>
+          <p id="suLead"></p>
+          <label for="suEmail">Email</label>
+          <input id="suEmail" type="email" autocomplete="email" maxlength="200" required>
+          <input class="hmHp" id="suHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="hmBtn" type="submit" id="suSend">Continue</button>
+          <div id="suStep2" style="display:none">
+            <label for="suNum">The six-digit number from the email</label>
+            <input id="suNum" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="000000">
+            <button class="hmBtn" type="button" id="suGo">Continue</button>
+            <p class="hmNote"><a href="#" id="suAgain">Send a new number</a></p>
+          </div>
+          <div class="hmMsg" id="suMsg" aria-live="polite"></div>
+          <p class="hmNote">We use your email to sign you in and for Lectorium news only. <a href="#" id="suBack">Back</a></p>
+        </form>
+      </div>
       <div class="hmForm" id="acctBox" style="display:none"></div>
     </div>
 
@@ -6531,9 +6541,9 @@ function previewDecorate(){
       const b = e.querySelector('.pvBtn'), msg = e.querySelector('.pvMsg');
       b.onclick = () => { if (b.dataset.sure) previewChoose(m, b, msg); else { b.dataset.sure = '1'; b.textContent = 'Yes, choose ' + work; msg.textContent = 'Tap again to confirm.'; } };
     } else {
-      const mine = t === 'free' ? 'Your whole text is ' + escapeHtml(info.scopeLabel || 'already chosen') + '. Subscribe to read them all.'
-        : t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(info.scope || 'your language') + '. Subscribe to read the others.'
-        : 'Sign up free to read one whole text of your choice, or subscribe to read them all.';
+      const mine = t === 'free' ? 'Your whole text is ' + escapeHtml(info.scopeLabel || 'already chosen') + '. Buy full access to read them all.'
+        : t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(info.scope || 'your language') + '. Buy full access to read the others.'
+        : 'Sign up free to read one whole text of your choice, or buy full access to read them all.';
       e.innerHTML = head + mine + '<div><button type="button" class="pvBtn">See the ways to read</button></div>';
       e.querySelector('.pvBtn').onclick = previewGoPlans;
     }
@@ -6564,7 +6574,8 @@ async function saveCode(raw, msgEl){
 /* The account box on Home: who is signed in, what they have, and the buttons to subscribe, add questions or manage. */
 function fmtDay(t){ try { return new Date(t).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }); } catch(e) { return ''; } }
 function acctRender(){
-  const box = $('acctBox'), form = $('suForm'); if (!box || !form) return;
+  const box = $('acctBox'), form = $('joinBox'); if (!box || !form) return;
+  if ($('hmJoin')) $('hmJoin').style.display = (tierNow() === 'paid' || tierNow() === 'beta') ? 'none' : '';
   const t = tierNow(), i = codeInfo() || {}, mail = savedMail();
   if ($('hmPlansLead')) $('hmPlansLead').textContent = SHOP ? 'The library is open.' : 'The library is open. Subscriptions begin soon.';
   if (t === 'none' || !SERVICE_URL) { box.style.display = 'none'; form.style.display = SERVICE_URL ? '' : 'none'; return; }
@@ -6572,7 +6583,7 @@ function acctRender(){
   let h = '<p><b>' + (mail ? 'Signed in as ' + escapeHtml(mail) + '.' : 'You are signed in.') + '</b></p>';
   if (t === 'paid') {
     const q = i.questions == null ? 0 : i.questions;
-    h += '<p>You have a ' + (i.plan === 'year' ? 'yearly' : 'monthly') + ' subscription. Every text is open in full. ' +
+    h += '<p>You have full access, paid ' + (i.plan === 'year' ? 'yearly' : 'monthly') + '. Every text is open. ' +
       (i.cancelAt ? 'It ends on ' + fmtDay(i.cancelAt) + '.' : i.periodEnd ? 'It renews on ' + fmtDay(i.periodEnd) + '.' : '') + '</p>' +
       '<p>Tutor questions left: <b>' + q.toLocaleString('en-US') + '</b>.</p>';
     if (SHOP) h += '<button class="hmBtn" type="button" data-buy="topup">Add 3,000 questions for $10</button> ' +
@@ -6583,7 +6594,7 @@ function acctRender(){
     h += '<p>' + (t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(i.scope || 'your language') + '.'
       : i.scope ? 'Your whole text is ' + escapeHtml(i.scopeLabel || 'chosen') + '.'
       : 'Your sign-up includes one whole text. Open the library, find the text you want, and choose it at the end of its opening.') + '</p>';
-    h += SHOP ? '<p>Subscribe to read every text in full and ask the tutor.</p><button class="hmBtn" type="button" data-buy="month">Subscribe for $5 a month</button> <button class="hmBtn hmGhost" type="button" data-buy="year">Subscribe for $40 a year</button>'
+    h += SHOP ? '<p><b>Full access.</b> Every text in full, with the reading tutor. Renews until you cancel.</p><button class="hmBtn" type="button" data-buy="month">Buy: $5 a month</button> <button class="hmBtn hmGhost" type="button" data-buy="year">Buy: $40 a year</button>'
       : '<p>Subscriptions begin soon. We will write to you when they do.</p>';
   }
   h += '<div class="hmMsg" id="acctMsg" aria-live="polite"></div><p class="hmNote"><a href="#" id="acctOut">Sign out</a></p>';
@@ -6624,14 +6635,14 @@ async function shopOpen(what){
 /* Paddle tells the service about the payment a moment after the reader sees "paid", so ask the service until it shows. */
 async function shopPaid(){
   const w = shopWait || { what: 'month', q: 0 }, msg = () => $('acctMsg');
-  if (msg()) msg().textContent = 'Payment received. Opening your subscription…';
+  if (msg()) msg().textContent = 'Payment received. Opening your access…';
   for (let n = 0; n < 30; n++) {
     await new Promise(r => setTimeout(r, 2000));
     try { const d = await svcPost('/code', { code: inviteCode() });
       /* the subscription and its questions arrive as two messages a moment apart: wait for both */
       if (d && d.ok && d.tier === 'paid' && (d.questions || 0) > w.q) {
         setCodeInfo(d); updateSpendInfo(); reloadCurrent();
-        if (msg()) msg().textContent = w.what === 'topup' ? 'Your questions have been added.' : 'Your subscription is on. Every text is open.';
+        if (msg()) msg().textContent = w.what === 'topup' ? 'Your questions have been added.' : 'You have full access. Every text is open.';
         return; } } catch(e) {}
   }
   if (msg()) msg().textContent = 'Your payment went through, and it is taking longer than usual to show here. Reload the page in a minute. If it still does not show, write to connect@lectorium.guide.';
@@ -6696,39 +6707,60 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
       $(btnId).disabled = false;
     });
   }
-  /* Sign-in by email (2026-12-05): the service mails a six-digit number; the number signs the reader in.
-     A new address gets a free sign-up. The reader never sees a code. */
-  let sentTo = '';
+  /* One way in (2026-12-05, late). The reader picks what they want: buy monthly, buy yearly, sign up free, or sign in.
+     Each asks for an email only. A new address is in at once, and a buyer goes straight on to the payment page.
+     An address that already has an account gets a six-digit number by email first. The reader never sees a code. */
+  let intent = 'free', sentTo = '';
+  const LEAD = { month: '<b>Full access, $5 a month.</b> Enter your email, then pay on the next page.',
+                 year: '<b>Full access, $40 a year.</b> Enter your email, then pay on the next page.',
+                 free: '<b>Sign up free.</b> Enter your email and you are in.',
+                 signin: '<b>Sign in.</b> Enter your email and we send you a six-digit number. There is no password.' };
+  const GO = { month: 'Continue to payment', year: 'Continue to payment', free: 'Sign up free', signin: 'Send me the number' };
+  function joinPick(what){
+    intent = what; $('joinChoices').style.display = 'none'; $('suForm').style.display = '';
+    $('suLead').innerHTML = LEAD[what]; $('suSend').textContent = GO[what]; $('suSend').style.display = '';
+    $('suStep2').style.display = 'none'; $('suMsg').textContent = ''; $('suEmail').focus();
+  }
+  function joinReset(){ $('joinChoices').style.display = ''; $('suForm').style.display = 'none'; $('suStep2').style.display = 'none'; $('suMsg').textContent = ''; $('suNum').value = ''; }
+  document.querySelectorAll('[data-join]').forEach(el => { el.addEventListener('click', ev => { ev.preventDefault(); joinPick(el.dataset.join); }); });
+  $('suBack').onclick = ev => { ev.preventDefault(); joinReset(); };
+  function joinIn(d){
+    try { codeStore().setItem(ck(), d.code); codeStore().setItem(mk(), sentTo); } catch(e) {}
+    setCodeInfo(d); joinReset(); unlockLibrary(); updateSpendInfo(); reloadCurrent();
+    if ((intent === 'month' || intent === 'year') && d.tier !== 'paid' && d.tier !== 'beta') shopOpen(intent);
+  }
   $('suForm').addEventListener('submit', async ev => {
     ev.preventDefault(); ev.stopImmediatePropagation();
     const msg = $('suMsg'), email = clean($('suEmail').value).toLowerCase();
     if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return; }
     if ($('suHp').value) { msg.textContent = 'Thank you.'; return; }
-    $('suSend').disabled = true; msg.textContent = 'Sending…';
+    $('suSend').disabled = true; msg.textContent = 'One moment…';
     try {
-      const d = await svcPost('/login', { email: email });
-      sentTo = email; $('suStep2').style.display = ''; $('suSend').textContent = 'Send a new number'; $('suSend').classList.add('hmGhost');
-      msg.textContent = 'We sent a number to ' + email + '. It can take a minute to arrive. Look in your spam folder if you do not see it.';
-      if (d.echo && TESTING) $('suNum').placeholder = d.echo;
-      $('suNum').value = ''; $('suNum').focus();
-    } catch(e) { msg.textContent = e.message || 'Could not send. Please try again in a moment.'; }
+      const d = await svcPost('/start', { email: email });
+      sentTo = email;
+      if (d.need === 'number') {
+        $('suStep2').style.display = ''; $('suSend').style.display = 'none';
+        msg.textContent = (intent === 'signin' ? 'We sent a six-digit number to ' : 'This address already has an account. We sent a six-digit number to ') + email + '. It can take a minute to arrive. Look in your spam folder if you do not see it.';
+        if (d.echo && TESTING) $('suNum').placeholder = d.echo;
+        $('suNum').value = ''; $('suNum').focus();
+      } else { msg.textContent = ''; joinIn(d); }
+    } catch(e) { msg.textContent = e.message || 'Could not reach the service. Please try again in a moment.'; }
     $('suSend').disabled = false;
   }, true);
+  $('suAgain').onclick = async ev => { ev.preventDefault(); const msg = $('suMsg');
+    try { const d = await svcPost('/login', { email: sentTo }); msg.textContent = 'We sent a new number to ' + sentTo + '.'; if (d.echo && TESTING) $('suNum').placeholder = d.echo; }
+    catch(e) { msg.textContent = e.message || 'Could not send. Please try again in a moment.'; } };
   async function suVerify(){
     const msg = $('suMsg'), num = $('suNum').value.replace(/\D/g, '');
     if (num.length !== 6) { msg.textContent = 'Please enter the six-digit number from the email.'; $('suNum').focus(); return; }
     $('suGo').disabled = true; msg.textContent = 'Checking…';
-    try {
-      const d = await svcPost('/verify', { email: sentTo, number: num });
-      try { codeStore().setItem(ck(), d.code); codeStore().setItem(mk(), sentTo); } catch(e) {}
-      setCodeInfo(d); msg.textContent = ''; $('suStep2').style.display = 'none'; $('suNum').value = '';
-      $('suSend').textContent = 'Send me the number'; $('suSend').classList.remove('hmGhost');
-      unlockLibrary(); updateSpendInfo(); reloadCurrent();
-    } catch(e) { msg.textContent = e.message || 'Could not check the number. Please try again in a moment.'; }
+    try { const d = await svcPost('/verify', { email: sentTo, number: num }); joinIn(d); }
+    catch(e) { msg.textContent = e.message || 'Could not check the number. Please try again in a moment.'; }
     $('suGo').disabled = false;
   }
   $('suGo').onclick = suVerify;
   $('suNum').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); suVerify(); } });
+  if ($('hmJoin')) $('hmJoin').onclick = () => { const el = $('hmPlans'); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
   wire('scForm', 'scSend', 'scMsg', 'scHp', 'home:scholar', msg => {
     const name = clean($('scName').value), email = clean($('scEmail').value);
     if (!name) { msg.textContent = 'Please enter your name.'; $('scName').focus(); return null; }
@@ -6785,11 +6817,11 @@ function updateSpendInfo(){
   const el = $('spendInfo'); if (!el) return;
   el.textContent = tutorKey() ? ('Key saved ✓ · spent so far on this device: ' + fmtCents(spendCents()))
     : (SERVICE_URL && inviteCode()) ? (tierNow() === 'paid' ? 'Tutor questions left: ' + (((codeInfo() || {}).questions) || 0).toLocaleString('en-US') + '.'
-        : tierNow() === 'beta' ? 'Code ' + inviteCode() + ' ✓ · the tutor is on.' : 'Signed in ✓ · the tutor comes with a subscription.') : 'Not signed in, and no key saved.';
+        : tierNow() === 'beta' ? 'Code ' + inviteCode() + ' ✓ · the tutor is on.' : 'Signed in ✓ · the tutor comes with full access.') : 'Not signed in, and no key saved.';
 }
 function tutorErrMsg(e){
   return e.message === 'NOKEY'
-    ? (SERVICE_URL ? (SHOP ? 'The tutor comes with a subscription. You can subscribe from the Home page.' : 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.') : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
+    ? (SERVICE_URL ? (SHOP ? 'The tutor comes with full access. You can buy it from the Home page.' : 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.') : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
     : 'Tutor error: ' + e.message;
 }
 $('tutorBtn').onclick = () => { $('tutorSetup').classList.toggle('open'); updateSpendInfo(); };

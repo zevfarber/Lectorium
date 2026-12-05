@@ -148,6 +148,36 @@ async function login(req, env, body){
   } else if (!env.LOGIN_ECHO) return json(req, env, { error: 'Sign-in by email is not set up yet.' }, 503);
   return json(req, env, env.LOGIN_ECHO ? { ok: true, echo: num } : { ok: true });
 }
+/* One box for everyone (2026-12-05, late): the reader gives an email address. A new address gets its free account
+   at once, with no number to wait for, so someone who came to pay reaches the payment page in one step. An address
+   that already has an account is sent the six-digit number, because returning its access needs proof of the inbox. */
+async function start(req, env, body){
+  const email = cleanEmail(body.email);
+  if (!email) return json(req, env, { error: 'Please enter your email address.' }, 400);
+  const have = await env.DB.prepare('SELECT code FROM codes WHERE email = ? AND active = 1 LIMIT 1').bind(email).first();
+  if (have) {
+    const r = await login(req, env, body);
+    if (r.status !== 200) return r;
+    const d = await r.json();
+    return json(req, env, { ...d, need: 'number' });
+  }
+  const day = today(), ip = await ipKey(req);
+  const mine = await env.DB.prepare('SELECT n FROM signups WHERE ip = ? AND day = ?').bind(ip, day).first();
+  if (mine && mine.n >= 12) return json(req, env, { error: 'Too many sign-ups from this connection today. Please try again tomorrow.' }, 429);
+  const all = await env.DB.prepare('SELECT COALESCE(SUM(n),0) AS c FROM signups WHERE day = ?').bind(day).first();
+  if (all && all.c >= parseInt(env.DAILY_SIGNUP_CAP || '300')) return json(req, env, { error: 'Sign-up is busy today. Please try again tomorrow.' }, 429);
+  await env.DB.prepare('INSERT INTO signups (ip, day, n) VALUES (?, ?, 1) ON CONFLICT(ip, day) DO UPDATE SET n = n + 1').bind(ip, day).run();
+  let code = '';
+  for (let i = 0; i < 6; i++) {
+    code = newCode();
+    const r = await env.DB.prepare("INSERT OR IGNORE INTO codes (code, name, daily_limit, tier, email, want) VALUES (?, NULL, 0, 'free', ?, NULL)").bind(code, email).run();
+    if (r.meta && r.meta.changes) break;
+    code = '';
+  }
+  if (!code) return json(req, env, { error: 'Service error' }, 500);
+  const row = await env.DB.prepare('SELECT * FROM codes WHERE code = ?').bind(code).first();
+  return json(req, env, { ...codeReply(row), created: true });
+}
 async function verify(req, env, body){
   const email = cleanEmail(body.email), num = String(body.number || '').replace(/\D/g, '').slice(0, 6);
   if (!email || num.length !== 6) return json(req, env, { error: 'Please enter the six-digit number from the email.' }, 400);
@@ -310,6 +340,7 @@ export default {
       if (path === '/tutor') return await tutor(req, env, body);
       if (path === '/report') return await report(req, env, body);
       if (path === '/visit') return await visit(req, env, body);
+      if (path === '/start') return await start(req, env, body);
       if (path === '/login') return await login(req, env, body);
       if (path === '/verify') return await verify(req, env, body);
       if (path === '/signup') return json(req, env, { error: 'Sign-in has changed. Please reload the page.' }, 410);

@@ -2927,3 +2927,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 292 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–291.
 - Emended (emend.json, 1): P1082L21 قلم→فلم (fa-lam tajidka; flagged by the transcribing run).
 - Kept as printed with a note: verse P1082L17 اَسْتَوْدِعُ اللّٰهُ (printed ḍamma on the object, kept); المغنى read al-maghnā 'singing' (ghināʾ possible); ففتحتْ عيناها (nominative object, Middle Arabic); عيني read dual ʿaynayya (blindfold), ʿaynī named; اليمين referred to by masculine فيه; علي for على; لا تخل read lā tukhalli (colloquial khallā, 'do not let'); رفصتني (rafaṣa for rafasa, 'kick'). Nothing waits on the owner.
+
+## Night 293 (P1083L10–P1084L17, published 2026-12-05, unattended)
+- Library label: `Night 293 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–292.
+- Emended (emend.json, 2): P1084L10 وجدة→وجده and P1084L13 عندة→عنده (ة for the pronoun ه, as in Nights 269–290).
+- Kept as printed with a note: عيني read dual ʿaynayya (as Night 292); جرائحيا read jarāʾiḥiyyan 'surgeon' (post-classical); الدكان treated as feminine (ما فيها); الدجلة with the article; كل من تفرّج … ضربت عنقه without fa- (Middle Arabic); واضمرله … على الانصاف read 'resolved inwardly on fair dealing'; run-together كلواحد, واضمرله, استقرّبهم and نفسى/فى kept.
+- Shared glossary: مُحَمَّدًا is glossed as the Prophet's name; a Night 293 sense (the jeweller) was appended rather than rewriting the entry. Nothing waits on the owner.

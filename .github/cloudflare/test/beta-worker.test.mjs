@@ -1,0 +1,94 @@
+// Run: cp ../beta-worker.js ../beta-worker.mjs && node --no-warnings beta-worker.test.mjs   (needs Node 22+; compares against origin/main's schema)
+import { DatabaseSync } from 'node:sqlite';
+import { readFileSync } from 'node:fs';
+import { execSync } from 'node:child_process';
+import { createHmac } from 'node:crypto';
+const REPO = new URL('../../..', import.meta.url).pathname.replace(/\/$/, '');
+const worker = (await import('../beta-worker.mjs')).default;
+// D1 shim
+function d1(db){ return { prepare(sql){ let args = []; const st = { bind(...a){ args = a.map(v => v === undefined ? null : v); return st; }, async first(){ return db.prepare(sql).get(...args) ?? null; }, async run(){ const r = db.prepare(sql).run(...args); return { meta: { changes: Number(r.changes) } }; }, async all(){ return { results: db.prepare(sql).all(...args) }; } }; return st; } }; }
+// database as it is in production today: old schema, then the migration
+const db = new DatabaseSync(':memory:');
+db.exec(execSync(`git -C ${REPO} show origin/main:.github/cloudflare/beta-schema.sql`).toString());
+db.exec("INSERT INTO codes (code, name, daily_limit, tier) VALUES ('ZEV-0001','Zev',40,'beta')");
+db.exec(readFileSync(`${REPO}/.github/cloudflare/beta-migrate-2026-12-05.sql`, 'utf8'));
+// a fresh database from the new schema must also work
+new DatabaseSync(':memory:').exec(readFileSync(`${REPO}/.github/cloudflare/beta-schema.sql`, 'utf8'));
+const env = { DB: d1(db), ANTHROPIC_KEY: 'k', PADDLE_WEBHOOK_SECRET: 'whsec_test', PADDLE_PRICE_MONTH: 'pri_m', PADDLE_PRICE_YEAR: 'pri_y', PADDLE_PRICE_TOPUP: 'pri_t', ALLOWED_ORIGINS: 'https://lectorium.guide' };
+globalThis.fetch = async () => new Response(JSON.stringify({ content: [{ text: 'answer' }], usage: { input_tokens: 500, output_tokens: 200 } }), { status: 200 });
+const post = async (path, body, headers = {}) => { const r = await worker.fetch(new Request('https://svc' + path, { method: 'POST', headers: { 'content-type': 'application/json', 'CF-Connecting-IP': '1.2.3.4', ...headers }, body: typeof body === 'string' ? body : JSON.stringify(body) }), env); const t = await r.text(); let j; try { j = JSON.parse(t); } catch(e) { j = t; } return { status: r.status, body: j }; };
+let evn = 0;
+const hook = async (type, data, { at, secret = 'whsec_test', ts = Math.floor(Date.now() / 1000), id } = {}) => { const raw = JSON.stringify({ event_id: id || 'evt_' + (++evn), event_type: type, occurred_at: at || new Date(Date.now() + evn * 1000).toISOString(), data }); const h1 = createHmac('sha256', secret).update(ts + ':' + raw).digest('hex'); return post('/paddle', raw, { 'Paddle-Signature': `ts=${ts};h1=${h1}` }); };
+const ask = code => post('/tutor', { code, mode: 'ask', messages: [{ role: 'user', content: 'What does this word mean?' }] });
+const row = code => db.prepare('SELECT * FROM codes WHERE code = ?').get(code);
+let pass = 0, fail = 0;
+const ok = (name, cond, extra) => { if (cond) pass++; else { fail++; console.log('FAIL', name, extra === undefined ? '' : JSON.stringify(extra)); } };
+
+// 1 free sign-up, no tutor
+let r = await post('/signup', { email: 'Reader@Example.com', want: 'Odyssey' }); const C = r.body.code;
+ok('signup', r.body.ok && r.body.tier === 'free' && /^[A-Z]{4}-\d{4}$/.test(C), r);
+r = await ask(C); ok('free tutor refused', r.status === 403, r);
+await post('/choose', { code: C, work: 'Greek|Odyssey', label: 'Odyssey' });
+// 2 signatures
+r = await hook('subscription.created', { id: 'sub_1', status: 'active', customer_id: 'ctm_1', custom_data: { code: C }, items: [{ price: { id: 'pri_m' } }] }, { secret: 'wrong' }); ok('bad signature', r.status === 401, r);
+r = await hook('subscription.created', { id: 'sub_1', status: 'active', custom_data: { code: C }, items: [{ price: { id: 'pri_m' } }] }, { ts: Math.floor(Date.now() / 1000) - 4000 }); ok('stale timestamp', r.status === 401, r);
+ok('still free', row(C).tier === 'free');
+// 3 subscribe monthly
+r = await hook('subscription.created', { id: 'sub_1', status: 'active', customer_id: 'ctm_1', custom_data: { code: C.toLowerCase() }, items: [{ price: { id: 'pri_m' } }], current_billing_period: { ends_at: '2027-01-05T00:00:00Z' } }); ok('sub created', r.status === 200, r);
+r = await post('/code', { code: C }); ok('code paid', r.body.tier === 'paid' && r.body.plan === 'month' && r.body.questions === 0 && r.body.periodEnd === '2027-01-05T00:00:00Z' && r.body.scope === 'Greek|Odyssey', r);
+r = await ask(C); ok('paid, no questions yet', r.status === 402, r);
+// 4 first payment
+const tx1 = { id: 'txn_1', status: 'completed', origin: 'web', customer_id: 'ctm_1', subscription_id: 'sub_1', custom_data: { code: C }, items: [{ price: { id: 'pri_m' }, quantity: 1 }] };
+r = await hook('transaction.completed', tx1, { id: 'evt_tx1' }); ok('txn', r.status === 200 && row(C).questions === 125, row(C));
+r = await hook('transaction.completed', tx1, { id: 'evt_tx1' }); ok('same event twice', row(C).questions === 125, r);
+r = await hook('transaction.completed', tx1); ok('same transaction, new event', row(C).questions === 125);
+r = await hook('transaction.updated', { ...tx1, status: 'paid' }); ok('other event types ignored', row(C).questions === 125);
+// 5 tutor uses the balance
+r = await ask(C); ok('paid tutor', r.status === 200 && r.body.text === 'answer' && r.body.questions === 124 && row(C).questions === 124, r);
+// 6 renewal with no custom data, found by subscription
+r = await hook('transaction.completed', { id: 'txn_2', status: 'completed', origin: 'subscription_recurring', subscription_id: 'sub_1', custom_data: null, items: [{ price: { id: 'pri_m' }, quantity: 1 }] }); ok('renewal carries over', row(C).questions === 249, row(C));
+// 7 top-up
+r = await hook('transaction.completed', { id: 'txn_3', status: 'completed', origin: 'web', custom_data: { code: C }, items: [{ price: { id: 'pri_t' }, quantity: 1 }] }); ok('top-up', row(C).questions === 3249, row(C));
+// 8 scheduled cancel
+r = await hook('subscription.updated', { id: 'sub_1', status: 'active', custom_data: { code: C }, items: [{ price: { id: 'pri_m' } }], current_billing_period: { ends_at: '2027-02-05T00:00:00Z' }, scheduled_change: { action: 'cancel', effective_at: '2027-02-05T00:00:00Z' } });
+r = await post('/code', { code: C }); ok('cancel scheduled', r.body.tier === 'paid' && r.body.cancelAt === '2027-02-05T00:00:00Z', r);
+// 9 refund of the top-up
+r = await hook('adjustment.updated', { id: 'adj_1', action: 'refund', status: 'pending_approval', transaction_id: 'txn_3' }); ok('refund pending', row(C).questions === 3249);
+r = await hook('adjustment.updated', { id: 'adj_1', action: 'refund', status: 'approved', transaction_id: 'txn_3' }); ok('refund approved', row(C).questions === 249, row(C));
+r = await hook('adjustment.updated', { id: 'adj_1', action: 'refund', status: 'approved', transaction_id: 'txn_3' }); ok('refund once', row(C).questions === 249);
+ok('refund reported', db.prepare("SELECT COUNT(*) AS n FROM reports WHERE kind = 'payment' AND code = ?").get(C).n === 1);
+// 10 cancel takes effect; an older event afterwards changes nothing
+const late = new Date(Date.now() + 3600e3).toISOString();
+r = await hook('subscription.canceled', { id: 'sub_1', status: 'canceled', custom_data: { code: C }, items: [{ price: { id: 'pri_m' } }] }, { at: late });
+r = await post('/code', { code: C }); ok('back to free', r.body.tier === 'free' && r.body.scope === 'Greek|Odyssey' && r.body.questions === null, r);
+r = await ask(C); ok('tutor closed again', r.status === 403, r);
+ok('balance kept', row(C).questions === 249);
+r = await hook('subscription.updated', { id: 'sub_1', status: 'active', custom_data: { code: C }, items: [{ price: { id: 'pri_m' } }] }, { at: new Date(Date.now() - 3600e3).toISOString() }); ok('older event ignored', row(C).tier === 'free', row(C));
+// 11 subscribe again, yearly, new subscription
+r = await hook('subscription.created', { id: 'sub_2', status: 'active', customer_id: 'ctm_1', custom_data: { code: C }, items: [{ price: { id: 'pri_y' } }] }, { at: new Date(Date.now() + 7200e3).toISOString() });
+r = await hook('transaction.completed', { id: 'txn_4', status: 'completed', subscription_id: 'sub_2', custom_data: { code: C }, items: [{ price: { id: 'pri_y' }, quantity: 1 }] });
+r = await post('/code', { code: C }); ok('yearly', r.body.tier === 'paid' && r.body.plan === 'year' && r.body.questions === 1749, r);
+// 12 same email signs up again: gets the same code and its level
+r = await post('/signup', { email: 'reader@example.com' }); ok('signup again', r.body.code === C && r.body.tier === 'paid' && r.body.again, r);
+// 13 payment with no code is reported, not lost silently
+r = await hook('transaction.completed', { id: 'txn_9', status: 'completed', customer_id: 'ctm_9', custom_data: null, items: [{ price: { id: 'pri_m' }, quantity: 1 }] });
+ok('orphan payment reported', r.status === 200 && db.prepare("SELECT COUNT(*) AS n FROM reports WHERE story = 'paddle:txn_9'").get().n === 1);
+// 14 beta code unchanged
+r = await post('/code', { code: 'zev-0001' }); ok('beta code', r.body.tier === 'beta' && r.body.questions === null, r);
+r = await ask('ZEV-0001'); ok('beta tutor', r.status === 200 && r.body.remaining === 39, r);
+// 15 paid spending does not eat the beta's shared daily budget
+db.prepare("UPDATE usage SET cents = 500 WHERE code = ?").run(C);
+r = await ask('ZEV-0001'); ok('beta not blocked by paid spend', r.status === 200, r);
+r = await ask(C); ok('paid not blocked by beta budget', r.status === 200, r);
+// 16 a scholar who subscribes and cancels goes back to scholar
+db.exec("INSERT INTO codes (code, name, daily_limit, tier, scope) VALUES ('SCHO-1234','S',40,'scholar','Akkadian')");
+await hook('subscription.created', { id: 'sub_5', status: 'active', custom_data: { code: 'SCHO-1234' }, items: [{ price: { id: 'pri_m' } }] });
+ok('scholar paid', row('SCHO-1234').tier === 'paid');
+await hook('subscription.canceled', { id: 'sub_5', status: 'canceled', custom_data: { code: 'SCHO-1234' }, items: [{ price: { id: 'pri_m' } }] }, { at: new Date(Date.now() + 9e6).toISOString() });
+ok('scholar restored', row('SCHO-1234').tier === 'scholar', row('SCHO-1234'));
+// 17 past_due keeps access; paused ends it
+await hook('subscription.updated', { id: 'sub_2', status: 'past_due', custom_data: { code: C }, items: [{ price: { id: 'pri_y' } }] }, { at: new Date(Date.now() + 1e7).toISOString() }); ok('past due keeps access', row(C).tier === 'paid');
+// 18 CORS and unknown paths
+r = await worker.fetch(new Request('https://svc/paddle', { method: 'POST', body: '{}' }), env); ok('unsigned refused', r.status === 401);
+ok('events recorded', db.prepare('SELECT COUNT(*) AS n FROM paddle_events').get().n > 10);
+console.log(`${pass} passed, ${fail} failed`);

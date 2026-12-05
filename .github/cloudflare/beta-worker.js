@@ -2,7 +2,12 @@
 // A code has a tier: beta (invited testers, everything), free (sign-up: openings plus one whole work, set once
 // through /choose), scholar (everything in one language, in exchange for checking), paid (everything).
 // The reader applies the tier; this service records it, issues free codes (/signup) and counts tutor questions.
+// Subscriptions (2026-12-05): Paddle is the seller. Its webhooks arrive at /paddle; a purchase carries the reader's
+// code as custom data, a subscription sets the code to paid, and each paid transaction adds tutor questions to the
+// code's balance (125 for a month, 1,500 for a year, 3,000 for a top-up). Unused questions stay on the balance.
 // Bindings: DB (D1 database), ANTHROPIC_KEY (secret). Optional vars: ALLOWED_ORIGINS, DAILY_CENTS_CAP, ANTHROPIC_BASE.
+// For Paddle: PADDLE_WEBHOOK_SECRET (secret), PADDLE_PRICE_MONTH, PADDLE_PRICE_YEAR, PADDLE_PRICE_TOPUP (price ids),
+// optional PAID_DAILY_MAX (questions a paid code may ask in one day, default 400).
 const MODEL = 'claude-haiku-4-5';
 const COST_IN = 0.0001, COST_OUT = 0.0005; // cents per token (Haiku 4.5: $1 / $5 per million)
 const SYSTEMS = {
@@ -28,7 +33,7 @@ function json(req, env, obj, status = 200){
 function cleanCode(c){ return String(c || '').trim().toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 32); }
 async function getCode(env, code){
   if (!code) return null;
-  return await env.DB.prepare('SELECT code, name, daily_limit, active, tier, scope, scope_label FROM codes WHERE code = ?').bind(code).first();
+  return await env.DB.prepare('SELECT code, name, daily_limit, active, tier, scope, scope_label, questions, plan, sub_status, period_end, cancel_at FROM codes WHERE code = ?').bind(code).first();
 }
 
 async function tutor(req, env, body){
@@ -48,12 +53,18 @@ async function tutor(req, env, body){
   const day = today();
   const used = await env.DB.prepare('SELECT questions FROM usage WHERE code = ? AND day = ?').bind(code, day).first();
   const n = used ? used.questions : 0;
-  const limit = row.daily_limit == null ? 40 : row.daily_limit;
-  if (limit <= 0) return json(req, env, { error: 'Questions for the tutor come with a subscription.' }, 403);
-  if (n >= limit) return json(req, env, { error: 'You have reached today\'s tutor limit for the beta. It resets tomorrow.' }, 429);
-  const cap = parseFloat(env.DAILY_CENTS_CAP || '100');
-  const all = await env.DB.prepare('SELECT COALESCE(SUM(cents),0) AS c FROM usage WHERE day = ?').bind(day).first();
-  if (all && all.c >= cap) return json(req, env, { error: 'The tutor has reached its daily budget for the beta. It resets tomorrow.' }, 429);
+  const paid = row.tier === 'paid';
+  const limit = paid ? parseInt(env.PAID_DAILY_MAX || '400') : (row.daily_limit == null ? 40 : row.daily_limit);
+  if (paid) {
+    if (!(row.questions > 0)) return json(req, env, { error: 'You have used all your tutor questions. You can add more from the Home page.', questions: 0 }, 402);
+    if (n >= limit) return json(req, env, { error: 'You have reached today\'s limit for tutor questions. It resets tomorrow.' }, 429);
+  } else {
+    if (limit <= 0) return json(req, env, { error: 'Questions for the tutor come with a subscription.' }, 403);
+    if (n >= limit) return json(req, env, { error: 'You have reached today\'s tutor limit for the beta. It resets tomorrow.' }, 429);
+    const cap = parseFloat(env.DAILY_CENTS_CAP || '100');
+    const all = await env.DB.prepare("SELECT COALESCE(SUM(u.cents),0) AS c FROM usage u LEFT JOIN codes k ON k.code = u.code WHERE u.day = ? AND COALESCE(k.tier,'beta') <> 'paid'").bind(day).first();
+    if (all && all.c >= cap) return json(req, env, { error: 'The tutor has reached its daily budget for the beta. It resets tomorrow.' }, 429);
+  }
   const maxTok = Math.min(Math.max(parseInt(body.max_tokens) || 400, 50), 600);
   const r = await fetch((env.ANTHROPIC_BASE || 'https://api.anthropic.com') + '/v1/messages', {
     method: 'POST',
@@ -65,7 +76,12 @@ async function tutor(req, env, body){
   const u = data.usage || {};
   const cents = (u.input_tokens || 0) * COST_IN + (u.output_tokens || 0) * COST_OUT;
   await env.DB.prepare('INSERT INTO usage (code, day, questions, cents) VALUES (?, ?, 1, ?) ON CONFLICT(code, day) DO UPDATE SET questions = questions + 1, cents = cents + excluded.cents').bind(code, day, cents).run();
-  return json(req, env, { text: (data.content || []).map(b => b.text || '').join(''), usage: u, remaining: limit - n - 1 });
+  let left = null;
+  if (paid) {
+    await env.DB.prepare('UPDATE codes SET questions = questions - 1 WHERE code = ? AND questions > 0').bind(code).run();
+    left = Math.max(0, (row.questions || 0) - 1);
+  }
+  return json(req, env, { text: (data.content || []).map(b => b.text || '').join(''), usage: u, remaining: paid ? left : limit - n - 1, questions: left });
 }
 
 async function report(req, env, body){
@@ -94,8 +110,8 @@ async function ipKey(req){
 async function signup(req, env, body){
   const email = String(body.email || '').trim().toLowerCase().slice(0, 200);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(req, env, { error: 'Please enter your email address.' }, 400);
-  const have = await env.DB.prepare("SELECT code, scope, scope_label FROM codes WHERE email = ? AND tier = 'free' AND active = 1").bind(email).first();
-  if (have) return json(req, env, { ok: true, code: have.code, tier: 'free', scope: have.scope || null, scopeLabel: have.scope_label || null, again: true });
+  const have = await env.DB.prepare("SELECT code, tier, scope, scope_label FROM codes WHERE email = ? AND tier IN ('free','paid') AND active = 1 ORDER BY CASE tier WHEN 'paid' THEN 0 ELSE 1 END LIMIT 1").bind(email).first();
+  if (have) return json(req, env, { ok: true, code: have.code, tier: have.tier, scope: have.scope || null, scopeLabel: have.scope_label || null, again: true });
   const day = today(), ip = await ipKey(req);
   const mine = await env.DB.prepare('SELECT n FROM signups WHERE ip = ? AND day = ?').bind(ip, day).first();
   if (mine && mine.n >= 5) return json(req, env, { error: 'Too many sign-ups from this connection today. Please try again tomorrow.' }, 429);
@@ -124,6 +140,88 @@ async function choose(req, env, body){
   return json(req, env, { ok: true, scope: work, scopeLabel: label || work });
 }
 
+/* Paddle webhooks. The signature is HMAC-SHA256 over "<ts>:<raw body>" with the destination's secret. */
+function hex(buf){ return Array.from(new Uint8Array(buf)).map(x => x.toString(16).padStart(2, '0')).join(''); }
+function sameText(a, b){ if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; }
+async function paddleSigned(env, raw, header){
+  if (!env.PADDLE_WEBHOOK_SECRET || !header) return false;
+  const parts = {};
+  for (const p of header.split(';')) { const i = p.indexOf('='); if (i > 0) (parts[p.slice(0, i).trim()] = parts[p.slice(0, i).trim()] || []).push(p.slice(i + 1).trim()); }
+  const ts = parts.ts && parts.ts[0];
+  if (!ts || !parts.h1) return false;
+  if (Math.abs(Date.now() / 1000 - parseInt(ts)) > 300) return false;
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(env.PADDLE_WEBHOOK_SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const mac = hex(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(ts + ':' + raw)));
+  return parts.h1.some(h => sameText(h, mac));
+}
+function grantFor(env, priceId){
+  if (priceId && priceId === env.PADDLE_PRICE_MONTH) return { q: 125, plan: 'month' };
+  if (priceId && priceId === env.PADDLE_PRICE_YEAR) return { q: 1500, plan: 'year' };
+  if (priceId && priceId === env.PADDLE_PRICE_TOPUP) return { q: 3000, plan: null };
+  return null;
+}
+async function codeForPaddle(env, data){
+  const c = cleanCode(data.custom_data && data.custom_data.code);
+  if (c) { const r = await env.DB.prepare('SELECT * FROM codes WHERE code = ?').bind(c).first(); if (r) return r; }
+  const sub = data.subscription_id || (String(data.id || '').startsWith('sub_') ? data.id : null);
+  if (sub) return await env.DB.prepare('SELECT * FROM codes WHERE sub_id = ?').bind(sub).first();
+  return null;
+}
+async function paddleSubscription(env, ev){
+  const d = ev.data || {}, row = await codeForPaddle(env, d);
+  if (!row) return 'no code';
+  const at = ev.occurred_at || new Date().toISOString();
+  if (row.sub_id && row.sub_id !== d.id && ['active', 'trialing', 'past_due'].includes(row.sub_status)) return 'other subscription';
+  if (row.sub_id === d.id && row.sub_at && row.sub_at > at) return 'older event';
+  const on = ['active', 'trialing', 'past_due'].includes(d.status);
+  const item = (d.items || []).map(i => grantFor(env, i.price && i.price.id)).find(g => g && g.plan);
+  const prev = row.tier === 'paid' ? (row.prev_tier || 'free') : (row.tier || 'free');
+  const sc = d.scheduled_change && d.scheduled_change.action === 'cancel' ? d.scheduled_change.effective_at : null;
+  await env.DB.prepare('UPDATE codes SET tier = ?, prev_tier = ?, sub_id = ?, customer_id = ?, sub_status = ?, plan = ?, period_end = ?, cancel_at = ?, sub_at = ? WHERE code = ?')
+    .bind(on ? 'paid' : prev, prev, d.id, d.customer_id || row.customer_id || null, d.status || null, item ? item.plan : (row.plan || null),
+          (d.current_billing_period && d.current_billing_period.ends_at) || null, sc, at, row.code).run();
+  return on ? 'paid' : 'ended';
+}
+async function paddleTransaction(env, ev){
+  const d = ev.data || {};
+  if (d.status !== 'completed') return 'not completed';
+  let q = 0;
+  for (const i of (d.items || [])) { const g = grantFor(env, i.price && i.price.id); if (g) q += g.q * Math.max(1, parseInt(i.quantity) || 1); }
+  if (!q) return 'no questions';
+  const row = await codeForPaddle(env, d);
+  if (!row) { await env.DB.prepare('INSERT INTO reports (code, kind, story, body) VALUES (NULL, ?, ?, ?)').bind('payment', 'paddle:' + d.id, '[PAYMENT WITHOUT A CODE] transaction ' + d.id + ', customer ' + (d.customer_id || '?') + ', ' + q + ' questions not granted').run(); return 'no code'; }
+  const r = await env.DB.prepare('INSERT OR IGNORE INTO grants (txn_id, code, questions) VALUES (?, ?, ?)').bind(d.id, row.code, q).run();
+  if (!(r.meta && r.meta.changes)) return 'already granted';
+  await env.DB.prepare('UPDATE codes SET questions = COALESCE(questions, 0) + ?, customer_id = COALESCE(customer_id, ?) WHERE code = ?').bind(q, d.customer_id || null, row.code).run();
+  return 'granted ' + q;
+}
+async function paddleAdjustment(env, ev){
+  const d = ev.data || {};
+  if (d.action !== 'refund' && d.action !== 'chargeback') return 'ignored';
+  if (d.status !== 'approved') return 'not approved';
+  const g = await env.DB.prepare('SELECT code, questions, refunded FROM grants WHERE txn_id = ?').bind(d.transaction_id || '').first();
+  if (!g) return 'no grant';
+  if (g.refunded) return 'already taken back';
+  await env.DB.prepare('UPDATE grants SET refunded = 1 WHERE txn_id = ?').bind(d.transaction_id).run();
+  await env.DB.prepare('UPDATE codes SET questions = MAX(0, COALESCE(questions, 0) - ?) WHERE code = ?').bind(g.questions, g.code).run();
+  await env.DB.prepare('INSERT INTO reports (code, kind, story, body) VALUES (?, ?, ?, ?)').bind(g.code, 'payment', 'paddle:' + d.transaction_id, '[' + String(d.action).toUpperCase() + '] transaction ' + d.transaction_id + ': ' + g.questions + ' questions taken back from ' + g.code + '. If this was a subscription payment, cancel the subscription in Paddle.').run();
+  return 'taken back';
+}
+async function paddle(req, env, raw){
+  if (!(await paddleSigned(env, raw, req.headers.get('Paddle-Signature')))) return new Response('bad signature', { status: 401 });
+  let ev; try { ev = JSON.parse(raw); } catch(e) { return new Response('bad body', { status: 400 }); }
+  const id = String(ev.event_id || ''), type = String(ev.event_type || '');
+  if (!id) return new Response('no event id', { status: 400 });
+  const seen = await env.DB.prepare('SELECT event_id FROM paddle_events WHERE event_id = ?').bind(id).first();
+  if (seen) return new Response('ok (seen)');
+  let out = 'ignored';
+  if (type.startsWith('subscription.')) out = await paddleSubscription(env, ev);
+  else if (type === 'transaction.completed') out = await paddleTransaction(env, ev);
+  else if (type === 'adjustment.created' || type === 'adjustment.updated') out = await paddleAdjustment(env, ev);
+  await env.DB.prepare('INSERT OR IGNORE INTO paddle_events (event_id, type, result) VALUES (?, ?, ?)').bind(id, type, out).run();
+  return new Response('ok');
+}
+
 async function visit(req, env, body){
   const code = cleanCode(body.code) || 'NO-CODE';
   const story = String(body.story || '').slice(0, 120);
@@ -140,10 +238,12 @@ export default {
     const path = new URL(req.url).pathname;
     if (req.method === 'GET' && path === '/') return new Response('Lectorium beta service', { headers: cors(req, env) });
     if (req.method !== 'POST') return json(req, env, { error: 'Not found' }, 404);
+    const raw = await req.text();
+    if (path === '/paddle') { try { return await paddle(req, env, raw); } catch(e) { return new Response('error', { status: 500 }); } }
     let body = {};
-    try { body = JSON.parse(await req.text() || '{}'); } catch(e) { return json(req, env, { error: 'Bad request' }, 400); }
+    try { body = JSON.parse(raw || '{}'); } catch(e) { return json(req, env, { error: 'Bad request' }, 400); }
     try {
-      if (path === '/code') { const row = await getCode(env, cleanCode(body.code)); const on = !!(row && row.active); return json(req, env, { ok: on, name: on ? row.name : null, tier: on ? (row.tier || 'beta') : null, scope: on ? (row.scope || null) : null, scopeLabel: on ? (row.scope_label || null) : null }); }
+      if (path === '/code') { const row = await getCode(env, cleanCode(body.code)); const on = !!(row && row.active); const paid = on && row.tier === 'paid'; return json(req, env, { ok: on, name: on ? row.name : null, tier: on ? (row.tier || 'beta') : null, scope: on ? (row.scope || null) : null, scopeLabel: on ? (row.scope_label || null) : null, questions: paid ? (row.questions || 0) : null, plan: paid ? (row.plan || null) : null, periodEnd: paid ? (row.period_end || null) : null, cancelAt: paid ? (row.cancel_at || null) : null, subStatus: paid ? (row.sub_status || null) : null }); }
       if (path === '/tutor') return await tutor(req, env, body);
       if (path === '/report') return await report(req, env, body);
       if (path === '/visit') return await visit(req, env, body);

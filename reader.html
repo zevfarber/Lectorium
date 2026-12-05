@@ -859,24 +859,27 @@
 
     <div class="hmPlans" id="hmPlans">
       <h2 class="hmH2">Three ways to read</h2>
-      <p>The library is open. Subscriptions begin soon.</p>
+      <p id="hmPlansLead">The library is open. Subscriptions begin soon.</p>
       <ul class="hmTiers">
         <li><b>Free</b> <span>The opening lines of every text. No sign-up.</span></li>
         <li><b>Free sign-up</b> <span>The opening of every text, and one whole text of your choice.</span></li>
         <li><b>Subscription</b> <span>$5 a month or $40 a year. Read every text in full. Ask the tutor 125 questions a month, or 1,500 a year on the yearly plan. You can buy more when they run out.</span></li>
       </ul>
       <form class="hmForm" id="suForm" novalidate>
-        <p><b>Sign up free.</b> Leave your email and you get a code at once. It opens one whole text of your choice. We will write to you when subscriptions begin.</p>
+        <p><b>Sign up free, or sign in.</b> Enter your email and we send you a six-digit number. Type the number here and you are in. There is no password.</p>
         <label for="suEmail">Email</label>
         <input id="suEmail" type="email" autocomplete="email" maxlength="200" required>
-        <label for="suText">The text you want</label>
-        <input id="suText" type="text" list="suTexts" maxlength="120" placeholder="The Odyssey">
-        <datalist id="suTexts"><option value="The Odyssey"><option value="The Iliad"><option value="The Bhagavad Gita"><option value="Tao Te Ching"><option value="The Thousand and One Nights"><option value="Beowulf"><option value="Grimms’ Fairy Tales"><option value="The Tale of Igor’s Campaign"><option value="Laws of Hammurabi"><option value="The Egyptian Book of the Dead"><option value="The Glory of Kings"><option value="Pirkei Avot"><option value="The Tibetan Book of the Dead"><option value="Aesop’s Fables"><option value="Ovid’s Metamorphoses"><option value="The Aeneid"><option value="The Analects"></datalist>
         <input class="hmHp" id="suHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="hmBtn" type="submit" id="suSend">Sign up</button>
+        <button class="hmBtn" type="submit" id="suSend">Send me the number</button>
+        <div id="suStep2" style="display:none">
+          <label for="suNum">The six-digit number from the email</label>
+          <input id="suNum" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="000000">
+          <button class="hmBtn" type="button" id="suGo">Sign in</button>
+        </div>
         <div class="hmMsg" id="suMsg" aria-live="polite"></div>
-        <p class="hmNote">We use your email for Lectorium news only.</p>
+        <p class="hmNote">We use your email to sign you in and for Lectorium news only.</p>
       </form>
+      <div class="hmForm" id="acctBox" style="display:none"></div>
     </div>
 
     <div class="hmScholars" id="hmScholars">
@@ -6439,7 +6442,14 @@ document.addEventListener('click', (ev) => {
 });
 
 /* ---------- beta service: invite codes, tutor relay, notes, reading counts ---------- */
-const SERVICE_URL = 'https://lectorium-beta.lectorium.workers.dev';   // set when the beta service is deployed; empty = those features stay hidden
+/* test.html is this same page pointed at the practice service and Paddle's sandbox, with its own saved sign-in,
+   so buying can be tried end to end without touching real readers or real money. */
+const TESTING = /\/test\.html$/.test(location.pathname);
+const SERVICE_URL = TESTING ? 'https://lectorium-test.lectorium.workers.dev' : 'https://lectorium-beta.lectorium.workers.dev';
+/* Buying (2026-12-05): Paddle's checkout. SHOP is null until the live prices are switched on. */
+const SHOP = TESTING ? { env: 'sandbox', token: 'test_5274392cf71f0b6851640b8ad6a',
+  month: 'pri_01m93k65eez9jexthbp38wasdr', year: 'pri_01m93k6r7gb77q6khnx174dc37', topup: 'pri_01m93k6zt555m8v8q9bvqypqyr',
+  portal: 'https://sandbox-customer-portal.paddle.com/cpl_01m93je8k4cppgj7pxv04xrdz8' } : null;
 /* Recorded clips come from the audio service (Cloudflare storage) from 2026-12-02; every other file still
    comes from the site. Set AUDIO_URL to '' to take clips from the site again. */
 const AUDIO_URL = 'https://lectorium-audio.lectorium.workers.dev/';
@@ -6459,8 +6469,12 @@ let OFFER = null;   // {story id: 'ok' | 'ear' | 'soon'} from the listening swee
    A visitor with no code gets the openings (public from 2026-12-03). Preview keeps its own code for the tab, so the
    whole path — sign up, get a code, choose a text — can be tried without touching a saved invite code. */
 function codeStore(){ return previewOn ? sessionStorage : localStorage; }
-function codeInfo(){ try { return JSON.parse(codeStore().getItem(previewOn ? 'pvInfo' : 'inviteInfo') || 'null') || null; } catch(e) { return null; } }
-function setCodeInfo(d){ try { codeStore().setItem(previewOn ? 'pvInfo' : 'inviteInfo', JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null })); } catch(e) {} }
+function ck(){ return (TESTING ? 't_' : '') + (previewOn ? 'pvCode' : 'inviteCode'); }
+function ik(){ return (TESTING ? 't_' : '') + (previewOn ? 'pvInfo' : 'inviteInfo'); }
+function mk(){ return (TESTING ? 't_' : '') + (previewOn ? 'pvMail' : 'lectMail'); }
+function savedMail(){ try { return codeStore().getItem(mk()) || ''; } catch(e) { return ''; } }
+function codeInfo(){ try { return JSON.parse(codeStore().getItem(ik()) || 'null') || null; } catch(e) { return null; } }
+function setCodeInfo(d){ try { codeStore().setItem(ik(), JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null, questions: d.questions == null ? null : d.questions, plan: d.plan || null, periodEnd: d.periodEnd || null, cancelAt: d.cancelAt || null, subStatus: d.subStatus || null })); } catch(e) {} if (typeof acctRender === 'function') acctRender(); }
 function tierNow(){ if (!inviteCode()) return 'none'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
 function gated(){ return tierNow() !== 'beta'; }
 function openingOnly(m){
@@ -6523,7 +6537,7 @@ function previewDecorate(){
     box.appendChild(e);
   }
 }
-function inviteCode(){ try { return (previewOn ? sessionStorage.getItem('pvCode') : localStorage.getItem('inviteCode')) || ''; } catch(e){ return ''; } }
+function inviteCode(){ try { return codeStore().getItem(ck()) || ''; } catch(e){ return ''; } }
 function svcPost(path, body, keepalive){
   return fetch(SERVICE_URL + path, { method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify(body), keepalive: !!keepalive })
@@ -6536,13 +6550,80 @@ async function saveCode(raw, msgEl){
   try {
     const d = await svcPost('/code', { code: c });
     if (!d.ok) { if (msgEl) msgEl.textContent = 'That code is not recognised. Please check it and try again.'; return false; }
-    try { codeStore().setItem(previewOn ? 'pvCode' : 'inviteCode', c); } catch(e) {}
+    try { codeStore().setItem(ck(), c); } catch(e) {}
     setCodeInfo(d);
     if (msgEl) msgEl.textContent = 'Welcome' + (d.name ? ', ' + d.name : '') + (d.tier === 'free' ? '. Your code is saved.' : '. Your code is saved and the tutor is on.');
     unlockLibrary();
     updateSpendInfo(); reloadCurrent();
     return true;
   } catch(e) { if (msgEl) msgEl.textContent = 'Could not reach the service. Please try again in a moment.'; return false; }
+}
+/* The account box on Home: who is signed in, what they have, and the buttons to subscribe, add questions or manage. */
+function fmtDay(t){ try { return new Date(t).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }); } catch(e) { return ''; } }
+function acctRender(){
+  const box = $('acctBox'), form = $('suForm'); if (!box || !form) return;
+  const t = tierNow(), i = codeInfo() || {}, mail = savedMail();
+  if ($('hmPlansLead')) $('hmPlansLead').textContent = SHOP ? 'The library is open.' : 'The library is open. Subscriptions begin soon.';
+  if (t === 'none' || !SERVICE_URL) { box.style.display = 'none'; form.style.display = SERVICE_URL ? '' : 'none'; return; }
+  form.style.display = 'none'; box.style.display = '';
+  let h = '<p><b>' + (mail ? 'Signed in as ' + escapeHtml(mail) + '.' : 'You are signed in.') + '</b></p>';
+  if (t === 'paid') {
+    const q = i.questions == null ? 0 : i.questions;
+    h += '<p>You have a ' + (i.plan === 'year' ? 'yearly' : 'monthly') + ' subscription. Every text is open in full. ' +
+      (i.cancelAt ? 'It ends on ' + fmtDay(i.cancelAt) + '.' : i.periodEnd ? 'It renews on ' + fmtDay(i.periodEnd) + '.' : '') + '</p>' +
+      '<p>Tutor questions left: <b>' + q.toLocaleString('en-US') + '</b>.</p>';
+    if (SHOP) h += '<button class="hmBtn" type="button" data-buy="topup">Add 3,000 questions for $10</button> ' +
+      '<a class="hmBtn hmGhost" style="display:inline-block;text-decoration:none" href="' + SHOP.portal + '" target="_blank" rel="noopener">Manage or cancel</a>';
+  } else if (t === 'beta') {
+    h += '<p>You are a beta reader. Every text is open and the tutor is on.</p>';
+  } else {
+    h += '<p>' + (t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(i.scope || 'your language') + '.'
+      : i.scope ? 'Your whole text is ' + escapeHtml(i.scopeLabel || 'chosen') + '.'
+      : 'Your sign-up includes one whole text. Open the library, find the text you want, and choose it at the end of its opening.') + '</p>';
+    h += SHOP ? '<p>Subscribe to read every text in full and ask the tutor.</p><button class="hmBtn" type="button" data-buy="month">Subscribe for $5 a month</button> <button class="hmBtn hmGhost" type="button" data-buy="year">Subscribe for $40 a year</button>'
+      : '<p>Subscriptions begin soon. We will write to you when they do.</p>';
+  }
+  h += '<div class="hmMsg" id="acctMsg" aria-live="polite"></div><p class="hmNote"><a href="#" id="acctOut">Sign out</a></p>';
+  box.innerHTML = h;
+  box.querySelectorAll('[data-buy]').forEach(b => { b.onclick = () => shopOpen(b.dataset.buy); });
+  $('acctOut').onclick = ev => { ev.preventDefault(); try { [ck(), ik(), mk()].forEach(k => codeStore().removeItem(k)); } catch(e) {} acctRender(); updateSpendInfo(); reloadCurrent(); };
+}
+let shopReady = null, shopWait = null;
+function shopLoad(){
+  if (shopReady) return shopReady;
+  shopReady = new Promise((ok, bad) => {
+    const sc = document.createElement('script'); sc.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+    sc.onload = () => { try { if (SHOP.env === 'sandbox') Paddle.Environment.set('sandbox');
+      Paddle.Initialize({ token: SHOP.token, eventCallback: ev => { if (ev && ev.name === 'checkout.completed') shopPaid(); } }); ok(); } catch(e) { bad(e); } };
+    sc.onerror = () => { shopReady = null; bad(new Error('load')); };
+    document.head.appendChild(sc);
+  });
+  return shopReady;
+}
+async function shopOpen(what){
+  const msg = $('acctMsg'); if (!SHOP || !inviteCode()) return;
+  if (msg) msg.textContent = 'Opening the payment page…';
+  try {
+    await shopLoad();
+    const o = { items: [{ priceId: SHOP[what], quantity: 1 }], customData: { code: inviteCode() }, settings: { displayMode: 'overlay', variant: 'one-page', allowLogout: false } };
+    if (savedMail()) o.customer = { email: savedMail() };
+    shopWait = { what: what, q: (codeInfo() || {}).questions || 0 };
+    Paddle.Checkout.open(o); if (msg) msg.textContent = '';
+  } catch(e) { if (msg) msg.textContent = 'The payment page did not open. Please try again in a moment.'; }
+}
+/* Paddle tells the service about the payment a moment after the reader sees "paid", so ask the service until it shows. */
+async function shopPaid(){
+  const w = shopWait || { what: 'month', q: 0 }, msg = () => $('acctMsg');
+  if (msg()) msg().textContent = 'Payment received. Opening your subscription…';
+  for (let n = 0; n < 30; n++) {
+    await new Promise(r => setTimeout(r, 2000));
+    try { const d = await svcPost('/code', { code: inviteCode() });
+      if (d && d.ok && d.tier === 'paid' && (w.what !== 'topup' || (d.questions || 0) > w.q)) {
+        setCodeInfo(d); updateSpendInfo(); reloadCurrent();
+        if (msg()) msg().textContent = w.what === 'topup' ? 'Your questions have been added.' : 'Your subscription is on. Every text is open.';
+        return; } } catch(e) {}
+  }
+  if (msg()) msg().textContent = 'Your payment went through, and it is taking longer than usual to show here. Reload the page in a minute. If it still does not show, write to connect@lectorium.guide.';
 }
 function reloadCurrent(){ try { if (!MANIFEST.length) return; let i = +$('storySel').value; if (!(i >= 0) || !MANIFEST[i]) i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1; if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } catch(e) {} }
 function unlockLibrary(){ document.body.classList.remove('locked'); if (typeof wlSyncDoor === 'function') wlSyncDoor(); }
@@ -6604,24 +6685,39 @@ function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; 
       $(btnId).disabled = false;
     });
   }
-  /* The sign-up is the real one (public from 2026-12-03): the service issues a free code, shown on the page
-     and saved in this browser (in preview: for the tab). The same email always gets the same code back. */
+  /* Sign-in by email (2026-12-05): the service mails a six-digit number; the number signs the reader in.
+     A new address gets a free sign-up. The reader never sees a code. */
+  let sentTo = '';
   $('suForm').addEventListener('submit', async ev => {
     ev.preventDefault(); ev.stopImmediatePropagation();
-    const msg = $('suMsg'), email = clean($('suEmail').value);
+    const msg = $('suMsg'), email = clean($('suEmail').value).toLowerCase();
     if (!okMail(email)) { msg.textContent = 'Please enter your email address.'; $('suEmail').focus(); return; }
     if ($('suHp').value) { msg.textContent = 'Thank you.'; return; }
     $('suSend').disabled = true; msg.textContent = 'Sending…';
     try {
-      const d = await svcPost('/signup', { email: email, want: clean($('suText').value) });
-      try { codeStore().setItem(previewOn ? 'pvCode' : 'inviteCode', d.code); } catch(e) {}
-      setCodeInfo(d);
-      updateSpendInfo(); reloadCurrent();
-      msg.innerHTML = 'You are in. Your code is <b>' + escapeHtml(d.code) + '</b>. Keep it: it opens Lectorium on any device. If you lose it, sign up again with the same email. ' +
-        (d.scopeLabel ? 'Your whole text is ' + escapeHtml(d.scopeLabel) + '.' : 'Open the library, find the text you want, and choose it at the end of its opening.');
+      const d = await svcPost('/login', { email: email });
+      sentTo = email; $('suStep2').style.display = ''; $('suSend').textContent = 'Send a new number'; $('suSend').classList.add('hmGhost');
+      msg.textContent = 'We sent a number to ' + email + '. It can take a minute to arrive. Look in your spam folder if you do not see it.';
+      if (d.echo && TESTING) $('suNum').placeholder = d.echo;
+      $('suNum').value = ''; $('suNum').focus();
     } catch(e) { msg.textContent = e.message || 'Could not send. Please try again in a moment.'; }
     $('suSend').disabled = false;
   }, true);
+  async function suVerify(){
+    const msg = $('suMsg'), num = $('suNum').value.replace(/\D/g, '');
+    if (num.length !== 6) { msg.textContent = 'Please enter the six-digit number from the email.'; $('suNum').focus(); return; }
+    $('suGo').disabled = true; msg.textContent = 'Checking…';
+    try {
+      const d = await svcPost('/verify', { email: sentTo, number: num });
+      try { codeStore().setItem(ck(), d.code); codeStore().setItem(mk(), sentTo); } catch(e) {}
+      setCodeInfo(d); msg.textContent = ''; $('suStep2').style.display = 'none'; $('suNum').value = '';
+      $('suSend').textContent = 'Send me the number'; $('suSend').classList.remove('hmGhost');
+      unlockLibrary(); updateSpendInfo(); reloadCurrent();
+    } catch(e) { msg.textContent = e.message || 'Could not check the number. Please try again in a moment.'; }
+    $('suGo').disabled = false;
+  }
+  $('suGo').onclick = suVerify;
+  $('suNum').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); suVerify(); } });
   wire('scForm', 'scSend', 'scMsg', 'scHp', 'home:scholar', msg => {
     const name = clean($('scName').value), email = clean($('scEmail').value);
     if (!name) { msg.textContent = 'Please enter your name.'; $('scName').focus(); return null; }
@@ -6647,7 +6743,8 @@ if (SERVICE_URL) {
   $('codeIn').addEventListener('keydown', e => { if (e.key === 'Enter') saveCode($('codeIn').value, $('codeMsg')); });
   $('codeSave2').onclick = () => saveCode($('codeIn2').value, $('spendInfo'));
 }
-if (SERVICE_URL && inviteCode()) svcPost('/code', { code: inviteCode() }).then(d => { if (d && d.ok) setCodeInfo(d); }).catch(() => {});
+if (SERVICE_URL && inviteCode()) svcPost('/code', { code: inviteCode() }).then(d => { if (d && d.ok) { const was = tierNow(); setCodeInfo(d); updateSpendInfo(); if (was !== d.tier) reloadCurrent(); } }).catch(() => {});
+acctRender(); if (location.hash === '#plans') setTimeout(previewGoPlans, 500);
 else { try { if (!localStorage.getItem('welcomed')) setTimeout(openWelcome, 400); } catch(e) {} }
 /* reading counts: per invite code, which text and how far — sent when leaving a text */
 let visitFurthest = -1;
@@ -6676,11 +6773,12 @@ function fmtCents(c){ return c >= 100 ? '$' + (c / 100).toFixed(2) : c.toFixed(c
 function updateSpendInfo(){
   const el = $('spendInfo'); if (!el) return;
   el.textContent = tutorKey() ? ('Key saved ✓ · spent so far on this device: ' + fmtCents(spendCents()))
-    : (SERVICE_URL && inviteCode()) ? ('Code ' + inviteCode() + ' ✓' + (tierNow() === 'free' ? ' · the tutor comes with a subscription.' : ' · the tutor is on.')) : 'No code or key saved yet.';
+    : (SERVICE_URL && inviteCode()) ? (tierNow() === 'paid' ? 'Tutor questions left: ' + (((codeInfo() || {}).questions) || 0).toLocaleString('en-US') + '.'
+        : tierNow() === 'beta' ? 'Code ' + inviteCode() + ' ✓ · the tutor is on.' : 'Signed in ✓ · the tutor comes with a subscription.') : 'Not signed in, and no key saved.';
 }
 function tutorErrMsg(e){
   return e.message === 'NOKEY'
-    ? (SERVICE_URL ? 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.' : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
+    ? (SERVICE_URL ? (SHOP ? 'The tutor comes with a subscription. You can subscribe from the Home page.' : 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.') : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
     : 'Tutor error: ' + e.message;
 }
 $('tutorBtn').onclick = () => { $('tutorSetup').classList.toggle('open'); updateSpendInfo(); };
@@ -6718,6 +6816,7 @@ async function callClaude(system, messages, maxTok){
   const key = tutorKey();
   if (!key && SERVICE_URL && inviteCode()) {
     const d = await svcPost('/tutor', { code: inviteCode(), mode: system === CHECK_SYSTEM ? 'check' : 'ask', messages: messages, max_tokens: maxTok });
+    if (d.questions != null) { const i = codeInfo(); if (i) { i.questions = d.questions; try { codeStore().setItem(ik(), JSON.stringify(i)); } catch(e) {} acctRender(); updateSpendInfo(); } }
     return { text: d.text || '', cost: 0 };
   }
   if (!key) { $('tutorSetup').classList.add('open'); updateSpendInfo(); throw new Error('NOKEY'); }

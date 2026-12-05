@@ -6618,7 +6618,8 @@ async function shopPaid(){
   for (let n = 0; n < 30; n++) {
     await new Promise(r => setTimeout(r, 2000));
     try { const d = await svcPost('/code', { code: inviteCode() });
-      if (d && d.ok && d.tier === 'paid' && (w.what !== 'topup' || (d.questions || 0) > w.q)) {
+      /* the subscription and its questions arrive as two messages a moment apart: wait for both */
+      if (d && d.ok && d.tier === 'paid' && (d.questions || 0) > w.q) {
         setCodeInfo(d); updateSpendInfo(); reloadCurrent();
         if (msg()) msg().textContent = w.what === 'topup' ? 'Your questions have been added.' : 'Your subscription is on. Every text is open.';
         return; } } catch(e) {}

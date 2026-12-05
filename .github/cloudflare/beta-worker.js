@@ -66,7 +66,8 @@ async function tutor(req, env, body){
     if (all && all.c >= cap) return json(req, env, { error: 'The tutor has reached its daily budget for the beta. It resets tomorrow.' }, 429);
   }
   const maxTok = Math.min(Math.max(parseInt(body.max_tokens) || 400, 50), 600);
-  const r = await fetch((env.ANTHROPIC_BASE || 'https://api.anthropic.com') + '/v1/messages', {
+  // TUTOR_FAKE is set only on the test copy of the service: a canned answer, no model call, no cost.
+  const r = env.TUTOR_FAKE ? new Response(JSON.stringify({ content: [{ text: 'This is a test answer from the practice service.' }], usage: { input_tokens: 0, output_tokens: 0 } })) : await fetch((env.ANTHROPIC_BASE || 'https://api.anthropic.com') + '/v1/messages', {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_KEY, 'anthropic-version': '2023-06-01' },
     body: JSON.stringify({ model: MODEL, max_tokens: maxTok, system, messages: msgs })

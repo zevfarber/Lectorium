@@ -41,6 +41,9 @@ hand scansion.
 | Ecl. 1.1–2 | *Tityre, tu patulae recubans sub tegmine fagi / silvestrem tenui Musam meditaris avena* | "Tityrus, you, of a spreading lying-back under the cover of beech, / a woodland Muse on a slender reed are practising" | "Meliboeus: Tityrus, you lie back in the shade of a broad beech and work out a country song on a thin reed pipe" |
 | Ecl. 4.5 | *magnus ab integro saeclorum nascitur ordo* | "a great from-the-fresh-start of ages is born order" | "the great procession of the ages is beginning over again" |
 | Ecl. 10.69 | *omnia vincit Amor: et nos cedamus Amori* | "all things conquers Love: let us too yield to Love" | "Love overcomes everything; so let us give way to Love as well." |
+| Ecl. 1.6 | *O Meliboee, deus nobis haec otia fecit* | "O Meliboeus, a god for us this leisure has made:" | "Meliboeus, this ease of ours is a god's doing:" |
+| Ecl. 1.47 (= 1.52) | *Fortunate senex* | "Fortunate old man" | "Old man, how fortunate you are!" (the same at 1.52, so the repetition shows in the English) |
+| Ecl. 1.83–84 | *et iam summa procul villarum culmina fumant, / maioresque cadunt altis de montibus umbrae* | "and already the topmost far off of the farmhouses roofs smoke, / and longer fall from the high mountains shadows." | "and already, in the distance, the ridges of the farmhouse roofs are smoking, and the shadows falling from the tall mountains grow longer." |
 | G. 1.145–146 | *labor omnia vicit / improbus* | "toil all things has conquered, / relentless" | "relentless work has won through everything" |
 | G. 2.490 | *felix qui potuit rerum cognoscere causas* | "fortunate who has been able of things to come to know the causes" | "Happy the one who has managed to learn why things are as they are" |
 | G. 3.284 | *sed fugit interea, fugit irreparabile tempus* | "but flees meanwhile, flees unrecoverable time" | "But meanwhile time is running away, running away past all recovering" |

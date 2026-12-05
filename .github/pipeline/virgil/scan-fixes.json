@@ -1,3 +1,73 @@
 {
- "_note": "Hand scansions that override the shared scanner (.github/scripts/scan_latin.py), keyed <book>.<line> with book E1..E10 or G1..G4; one sc string per reader word of that line, in the scanner's format. Add a line only after scanning it by hand, and say why. See ../aeneid/scan-fixes.json for the pattern and the Virgilian blind spots."
+ "_note": "Hand scansions that override the shared scanner (.github/scripts/scan_latin.py), keyed <book>.<line> with book E1..E10 or G1..G4; one sc string per reader word of that line, in the scanner's format. Add a line only after scanning it by hand, and say why. See ../aeneid/scan-fixes.json for the pattern and the Virgilian blind spots.",
+ "E1.15": {
+  "sc": [
+   "1spem–",
+   "gre⏑gis⏑",
+   "2ah–",
+   "si⏑li⏑ce",
+   "3in–‖",
+   "nu–4da–",
+   "co–5ni–xa⏑",
+   "re⏑6li–quit×"
+  ],
+  "why": "spēm grĕ-gĭs | āh sĭ-lĭ(ce) | in nū | dā cō | nīx-ă rĕ | lī-quit: silice elides into in; nūdā is ablative (long a) and cōnīxa has a long first syllable (con + nitor). The scanner had gre, gis and li long and ah, da and co short."
+ },
+ "E1.31": {
+  "sc": [
+   "1post–quam–",
+   "2nos–",
+   "A⏑ma⏑3ryl–lis⏑",
+   "ha⏑4bet–‖",
+   "Ga⏑la⏑5te–a⏑",
+   "re⏑6li–quit×"
+  ],
+  "why": "Flagged COSTLY; confirmed by hand, entered so the reading is on record: post-quam | nōs Ă-mă | ryl-lis hă | bet Gă-lă | tē-ă rĕ | lī-quit. Galatēa has a long e (Greek Γαλάτεια), final -a short (nominative)."
+ },
+ "E1.32": {
+  "sc": [
+   "1nam–que⏑",
+   "fa⏑2te–bor⏑",
+   "e⏑3nim–‖",
+   "dum–",
+   "4me–",
+   "Ga⏑la⏑5te–a⏑",
+   "te⏑6ne–bat×"
+  ],
+  "why": "Flagged COSTLY; confirmed by hand, entered so the reading is on record: nam-quĕ fă | tē-bŏr ĕ | nim dum | mē Gă-lă | tē-ă tĕ | nē-bat. Galatēa with long e, as at 1.31."
+ },
+ "E1.56": {
+  "sc": [
+   "1sae–pe⏑",
+   "le⏑2vi–",
+   "som–3num–‖",
+   "sua–4de–bit⏑",
+   "i⏑5ni–re⏑",
+   "su⏑6sur–ro×"
+  ],
+  "why": "suādēbit: the u is consonantal (swā-), so sua- is one long syllable, as at Aen. 2.9: sae-pĕ lĕ | vī som | num suā | dē-bĭt ĭ | nī-rĕ sŭ | sur-ro. The scanner read su-ă-dē-bit with a short a."
+ },
+ "E1.64": {
+  "sc": [
+   "1quam–",
+   "nos–tro",
+   "2il–li–3us–‖",
+   "la–4ba–tur–",
+   "5pec–to⏑re⏑",
+   "6vol–tus×"
+  ],
+  "why": "Flagged COSTLY; confirmed by hand, entered so the reading is on record: quam nos | tr(o) īl-lī | ūs lā | bā-tur | pec-tŏ-rĕ | vol-tus. nostro elides into illius, whose middle i is long here (short at 1.7)."
+ },
+ "E1.80": {
+  "sc": [
+   "1Hic–",
+   "ta⏑men⏑",
+   "2hanc–",
+   "me–3cum–‖",
+   "po⏑te⏑4ras–",
+   "re⏑qui⏑5es–ce⏑re⏑",
+   "6noc–tem×"
+  ],
+  "why": "re-qui-ēs-ce-re is five syllables, the i a vowel: Hīc tă-mĕn | hanc mē | cum pŏ-tĕ | rās rĕ-quĭ | ēs-cĕ-rĕ | noc-tem. The scanner read the i as consonantal (requ-jes-), giving a spondee in the fourth foot and a wrong syllable division."
+ }
 }

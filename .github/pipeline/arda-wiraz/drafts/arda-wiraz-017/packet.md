@@ -30,7 +30,7 @@ Leaves n180–n185 (source/pages/). Haug's Roman reading, pinned, one sentence p
 54.3	chîgûn châh-I mûn hazâr vâz val bûn lâ yâmtûnêḍ;
 54.4	va amat hamâk chîbâ-i yîn gêhân aît, hamâk yîn gôndaktûm-i tômîk dûshahû madam val âtâsh hankhetûnd, akaraz bôî lâ yehabûnêḍ;
 54.5	va tanidich min gôsh vad chashm, va chand bûsh-i asp-I madam mûî yakhsenunêḍ,
-54.6	ângûn kabed marak rûbân-i darvandân yîn yekavîmûnḍ,
+54.6	ângûn kabed marak rûbân-i darvandân yîn yekavîmûnd,
 54.7	va khadûk val valman tanid lâ khadîtûnd, va kâlâ lâ ashnûvand;
 54.8	kolâ khadîh pavan anâ yakhsenunêḍ aîgh: Tanûîhâ hômanam.
 54.9	Afshân tômîk-i târîkîh va gôndakîh-i bîmgûnîh-i zâkham va pâḍafrâs-i gûnak gûnak-i dûshahû,

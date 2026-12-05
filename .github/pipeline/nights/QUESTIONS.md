@@ -2922,3 +2922,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
   - P1080L21 (verse) وَزَهَتْ مَعًا سنُهُ: very probably a misprint for مَحَاسِنُهُ 'its beauties' (the metre fits either reading). Not emended because the correction would change a letter, drop the print's tanwīn and join two printed words in pointed verse; translated by that reading, note says so. The owner may prefer to emend (emend.json can do it: معا→"" and سنه→محاسنه at P1080L21).
   - P1081L12 فسكتت من الكلام المباح: min for the usual ʿan kept, as at P820L12–13 (Night 169/170 precedent); noted.
 - Readings to know: ونزعت read nazaʿat ('she took off'), nazaʿtu named; احضرت read aḥḍarat (she had the wine brought); the print points masculine اَنْتَ in a verse addressed to a woman (kept, noted).
+
+## Night 292 (P1081L13–P1083L09, published 2026-12-05, unattended)
+- Library label: `Night 292 · Hārūn al-Rashīd and the Second Caliph, continued`; title/titleEn as Nights 285–291.
+- Emended (emend.json, 1): P1082L21 قلم→فلم (fa-lam tajidka; flagged by the transcribing run).
+- Kept as printed with a note: verse P1082L17 اَسْتَوْدِعُ اللّٰهُ (printed ḍamma on the object, kept); المغنى read al-maghnā 'singing' (ghināʾ possible); ففتحتْ عيناها (nominative object, Middle Arabic); عيني read dual ʿaynayya (blindfold), ʿaynī named; اليمين referred to by masculine فيه; علي for على; لا تخل read lā tukhalli (colloquial khallā, 'do not let'); رفصتني (rafaṣa for rafasa, 'kick'). Nothing waits on the owner.

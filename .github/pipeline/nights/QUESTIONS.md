@@ -2974,3 +2974,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 6): ة for the pronoun ه at P1095L19 وقدرة, P1096L01 وآخرة, P1096L16 عندة (twice), P1097L03 وعندة; P1097L09 اجل→اجد (flagged by the transcribing run).
 - Kept as printed with a note: اوْرثاه (printed sukūn; aw rathāhu); محاظيه (maḥāẓī, pl. of maḥẓiyya); شرور (shurūr, rhyming with surūr); فرأي, حتي, الي (ى/ي); شهر زاد in two words; من الكلام المباح for عن; run-together لايفي.
 - Shared glossary: four existing entries corrected deliberately on the review's finding, each keeping its earlier senses — أَكْرَمَ (only 'how generous!'; now also the verb and the elative), زَوَّجْتُكَ ('I shall marry you'), الْجَمِيعِ (Night 6's 'in apposition to السمك' as the general entry), وَآخِرُهُ (wrongly 'act. part. IV'). Nothing waits on the owner.
+
+## Night 300 (P1098L07–P1101L09, published 2026-12-05, unattended)
+- Library label: `Night 300 · Hārūn al-Rashīd and Abū Muḥammad the Lazy, continued`; title/titleEn as Night 299.
+- Emended (emend.json, 3): P1098L21 مهرور→مسرور (flagged by the transcribing run; the name is printed correctly earlier on the line); P1099L15 and P1099L17 الديباح→الديباج (ح for ج; الديباج printed at P1099L10).
+- Kept as printed with a note (doubtful, not corrected): ابَا محمد الزبيدي at P1100L09 (the emir Muḥammad al-Zubaydī is meant; kept); الزمرد الابيض 'white emerald'; الأكرام and وأحتفل with printed hamza on the alif; run-together جعفران read Jaʿfara an; السعيدان, اميرالمؤمنين, لاباس; عن اذنك; اقدرِ (printed kasra); حتي, علي with ي. Nothing waits on the owner.

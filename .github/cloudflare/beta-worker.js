@@ -8,6 +8,7 @@
 // Bindings: DB (D1 database), ANTHROPIC_KEY (secret). Optional vars: ALLOWED_ORIGINS, DAILY_CENTS_CAP, ANTHROPIC_BASE.
 // For Paddle: PADDLE_WEBHOOK_SECRET (secret), PADDLE_PRICE_MONTH, PADDLE_PRICE_YEAR, PADDLE_PRICE_TOPUP (price ids),
 // optional PAID_DAILY_MAX (questions a paid code may ask in one day, default 400).
+// For email sign-in: EMAIL (send_email binding), optional MAIL_FROM, LOGIN_ECHO (test copy only).
 const MODEL = 'claude-haiku-4-5';
 const COST_IN = 0.0001, COST_OUT = 0.0005; // cents per token (Haiku 4.5: $1 / $5 per million)
 const SYSTEMS = {
@@ -108,27 +109,71 @@ async function ipKey(req){
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('lectorium-signup:' + ip));
   return Array.from(new Uint8Array(h)).slice(0, 8).map(x => x.toString(16).padStart(2, '0')).join('');
 }
-async function signup(req, env, body){
-  const email = String(body.email || '').trim().toLowerCase().slice(0, 200);
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(req, env, { error: 'Please enter your email address.' }, 400);
-  const have = await env.DB.prepare("SELECT code, tier, scope, scope_label FROM codes WHERE email = ? AND tier IN ('free','paid') AND active = 1 ORDER BY CASE tier WHEN 'paid' THEN 0 ELSE 1 END LIMIT 1").bind(email).first();
-  if (have) return json(req, env, { ok: true, code: have.code, tier: have.tier, scope: have.scope || null, scopeLabel: have.scope_label || null, again: true });
+/* Email sign-in (2026-12-05). A reader gives an email address, the service mails a six-digit number, and the number
+   returns that address's code: the existing one, or a new free code. The reader never sees the code. Nothing is
+   returned for an address without the number, so knowing someone's email opens nothing.
+   Bindings: EMAIL (send_email). Optional vars: MAIL_FROM (default connect@lectorium.guide); LOGIN_ECHO=1 on the
+   test copy only, which returns the number in the reply so automatic tests can sign in. */
+async function sha256hex(t){ return hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t))); }
+function cleanEmail(e){ e = String(e || '').trim().toLowerCase().slice(0, 200); return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e) ? e : ''; }
+function codeReply(row){
+  const paid = row.tier === 'paid';
+  return { ok: true, code: row.code, name: row.name || null, tier: row.tier || 'beta', scope: row.scope || null, scopeLabel: row.scope_label || null,
+    questions: paid ? (row.questions || 0) : null, plan: paid ? (row.plan || null) : null, periodEnd: paid ? (row.period_end || null) : null,
+    cancelAt: paid ? (row.cancel_at || null) : null, subStatus: paid ? (row.sub_status || null) : null };
+}
+async function login(req, env, body){
+  const email = cleanEmail(body.email);
+  if (!email) return json(req, env, { error: 'Please enter your email address.' }, 400);
   const day = today(), ip = await ipKey(req);
   const mine = await env.DB.prepare('SELECT n FROM signups WHERE ip = ? AND day = ?').bind(ip, day).first();
-  if (mine && mine.n >= 5) return json(req, env, { error: 'Too many sign-ups from this connection today. Please try again tomorrow.' }, 429);
+  if (mine && mine.n >= 12) return json(req, env, { error: 'Too many sign-in emails from this connection today. Please try again tomorrow.' }, 429);
   const all = await env.DB.prepare('SELECT COALESCE(SUM(n),0) AS c FROM signups WHERE day = ?').bind(day).first();
-  if (all && all.c >= parseInt(env.DAILY_SIGNUP_CAP || '300')) return json(req, env, { error: 'Sign-ups are full for today. Please try again tomorrow.' }, 429);
-  const want = String(body.want || '').replace(/\s+/g, ' ').trim().slice(0, 120) || null;
-  let code = '';
-  for (let i = 0; i < 6; i++) {
-    code = newCode();
-    const r = await env.DB.prepare("INSERT OR IGNORE INTO codes (code, name, daily_limit, tier, email, want) VALUES (?, NULL, 0, 'free', ?, ?)").bind(code, email, want).run();
-    if (r.meta && r.meta.changes) break;
-    code = '';
-  }
-  if (!code) return json(req, env, { error: 'Service error' }, 500);
+  if (all && all.c >= parseInt(env.DAILY_SIGNUP_CAP || '300')) return json(req, env, { error: 'Sign-in is busy today. Please try again tomorrow.' }, 429);
+  const old = await env.DB.prepare('SELECT day, sent FROM logins WHERE email = ?').bind(email).first();
+  const sent = old && old.day === day ? old.sent : 0;
+  if (sent >= 5) return json(req, env, { error: 'We have already sent five numbers to this address today. Please use the latest one, or try again tomorrow.' }, 429);
+  const b = crypto.getRandomValues(new Uint32Array(1));
+  const num = String(b[0] % 1000000).padStart(6, '0');
+  const hash = await sha256hex(email + ':' + num), expires = Math.floor(Date.now() / 1000) + 900;
+  await env.DB.prepare('INSERT INTO logins (email, hash, expires, tries, day, sent) VALUES (?, ?, ?, 0, ?, ?) ON CONFLICT(email) DO UPDATE SET hash = excluded.hash, expires = excluded.expires, tries = 0, day = excluded.day, sent = excluded.sent')
+    .bind(email, hash, expires, day, sent + 1).run();
   await env.DB.prepare('INSERT INTO signups (ip, day, n) VALUES (?, ?, 1) ON CONFLICT(ip, day) DO UPDATE SET n = n + 1').bind(ip, day).run();
-  return json(req, env, { ok: true, code, tier: 'free', scope: null, scopeLabel: null });
+  if (env.EMAIL) {
+    const from = env.MAIL_FROM || 'connect@lectorium.guide';
+    const text = 'Your Lectorium sign-in number is ' + num + '.\n\nType it into the page where you asked for it. It works for 15 minutes.\n\nIf you did not ask for this, you can ignore this message.\n\nLectorium\nhttps://lectorium.guide';
+    const html = '<p>Your Lectorium sign-in number is</p><p style="font-size:28px;letter-spacing:4px;font-weight:bold">' + num + '</p><p>Type it into the page where you asked for it. It works for 15 minutes.</p><p>If you did not ask for this, you can ignore this message.</p><p>Lectorium<br><a href="https://lectorium.guide">lectorium.guide</a></p>';
+    try { await env.EMAIL.send({ from: { email: from, name: 'Lectorium' }, to: email, subject: 'Your Lectorium sign-in number: ' + num, text, html }); }
+    catch(e) { return json(req, env, { error: 'We could not send the email. Please check the address and try again.' }, 502); }
+  } else if (!env.LOGIN_ECHO) return json(req, env, { error: 'Sign-in by email is not set up yet.' }, 503);
+  return json(req, env, env.LOGIN_ECHO ? { ok: true, echo: num } : { ok: true });
+}
+async function verify(req, env, body){
+  const email = cleanEmail(body.email), num = String(body.number || '').replace(/\D/g, '').slice(0, 6);
+  if (!email || num.length !== 6) return json(req, env, { error: 'Please enter the six-digit number from the email.' }, 400);
+  const row = await env.DB.prepare('SELECT hash, expires, tries FROM logins WHERE email = ?').bind(email).first();
+  if (!row || row.expires < Math.floor(Date.now() / 1000)) return json(req, env, { error: 'That number has expired. Please ask for a new one.' }, 403);
+  if (row.tries >= 5) return json(req, env, { error: 'Too many tries. Please ask for a new number.' }, 403);
+  if (!sameText(row.hash, await sha256hex(email + ':' + num))) {
+    await env.DB.prepare('UPDATE logins SET tries = tries + 1 WHERE email = ?').bind(email).run();
+    return json(req, env, { error: 'That number is not right. Please check the email and try again.' }, 403);
+  }
+  await env.DB.prepare('DELETE FROM logins WHERE email = ?').bind(email).run();
+  let have = await env.DB.prepare("SELECT * FROM codes WHERE email = ? AND active = 1 ORDER BY CASE tier WHEN 'paid' THEN 0 WHEN 'beta' THEN 1 WHEN 'scholar' THEN 2 ELSE 3 END LIMIT 1").bind(email).first();
+  if (!have) {
+    const want = String(body.want || '').replace(/\s+/g, ' ').trim().slice(0, 120) || null;
+    let code = '';
+    for (let i = 0; i < 6; i++) {
+      code = newCode();
+      const r = await env.DB.prepare("INSERT OR IGNORE INTO codes (code, name, daily_limit, tier, email, want) VALUES (?, NULL, 0, 'free', ?, ?)").bind(code, email, want).run();
+      if (r.meta && r.meta.changes) break;
+      code = '';
+    }
+    if (!code) return json(req, env, { error: 'Service error' }, 500);
+    have = await env.DB.prepare('SELECT * FROM codes WHERE code = ?').bind(code).first();
+    return json(req, env, { ...codeReply(have), created: true });
+  }
+  return json(req, env, codeReply(have));
 }
 async function choose(req, env, body){
   const row = await getCode(env, cleanCode(body.code));
@@ -244,11 +289,13 @@ export default {
     let body = {};
     try { body = JSON.parse(raw || '{}'); } catch(e) { return json(req, env, { error: 'Bad request' }, 400); }
     try {
-      if (path === '/code') { const row = await getCode(env, cleanCode(body.code)); const on = !!(row && row.active); const paid = on && row.tier === 'paid'; return json(req, env, { ok: on, name: on ? row.name : null, tier: on ? (row.tier || 'beta') : null, scope: on ? (row.scope || null) : null, scopeLabel: on ? (row.scope_label || null) : null, questions: paid ? (row.questions || 0) : null, plan: paid ? (row.plan || null) : null, periodEnd: paid ? (row.period_end || null) : null, cancelAt: paid ? (row.cancel_at || null) : null, subStatus: paid ? (row.sub_status || null) : null }); }
+      if (path === '/code') { const row = await getCode(env, cleanCode(body.code)); if (!(row && row.active)) return json(req, env, { ok: false, name: null, tier: null, scope: null, scopeLabel: null }); const r = codeReply(row); delete r.code; return json(req, env, r); }
       if (path === '/tutor') return await tutor(req, env, body);
       if (path === '/report') return await report(req, env, body);
       if (path === '/visit') return await visit(req, env, body);
-      if (path === '/signup') return await signup(req, env, body);
+      if (path === '/login') return await login(req, env, body);
+      if (path === '/verify') return await verify(req, env, body);
+      if (path === '/signup') return json(req, env, { error: 'Sign-in has changed. Please reload the page.' }, 410);
       if (path === '/choose') return await choose(req, env, body);
     } catch(e) { return json(req, env, { error: 'Service error' }, 500); }
     return json(req, env, { error: 'Not found' }, 404);

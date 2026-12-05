@@ -25,8 +25,22 @@ let pass = 0, fail = 0;
 const ok = (name, cond, extra) => { if (cond) pass++; else { fail++; console.log('FAIL', name, extra === undefined ? '' : JSON.stringify(extra)); } };
 
 // 1 free sign-up, no tutor
-let r = await post('/signup', { email: 'Reader@Example.com', want: 'Odyssey' }); const C = r.body.code;
-ok('signup', r.body.ok && r.body.tier === 'free' && /^[A-Z]{4}-\d{4}$/.test(C), r);
+const mails = []; env.EMAIL = { async send(m){ mails.push(m); return { messageId: 'x' }; } };
+const numOf = () => (mails[mails.length - 1].subject.match(/(\d{6})/) || [])[1];
+const signIn = async (email, want) => { await post('/login', { email }); return post('/verify', { email, number: numOf(), want }); };
+let r = await post('/login', { email: 'Reader@Example.com' }); ok('login sends mail', r.body.ok && !r.body.echo && mails.length === 1 && mails[0].to === 'reader@example.com' && /^\d{6}$/.test(numOf()), r);
+r = await post('/verify', { email: 'reader@example.com', number: numOf() === '000000' ? '111111' : '000000' }); ok('wrong number refused', r.status === 403, r);
+r = await post('/verify', { email: 'reader@example.com', number: numOf(), want: 'Odyssey' }); const C = r.body.code;
+ok('signup', r.body.ok && r.body.tier === 'free' && r.body.created && /^[A-Z]{4}-\d{4}$/.test(C), r);
+r = await post('/verify', { email: 'reader@example.com', number: numOf() }); ok('number works once', r.status === 403, r);
+r = await post('/signup', { email: 'reader@example.com' }); ok('old sign-up closed', r.status === 410 && !r.body.code, r);
+r = await post('/login', { email: 'other@example.com' }); const stale = numOf(); db.prepare("UPDATE logins SET expires = 1 WHERE email = 'other@example.com'").run();
+r = await post('/verify', { email: 'other@example.com', number: stale }); ok('expired number refused', r.status === 403, r);
+await post('/login', { email: 'other@example.com' }); for (let i = 0; i < 5; i++) await post('/verify', { email: 'other@example.com', number: numOf() === '999999' ? '111111' : '999999' });
+r = await post('/verify', { email: 'other@example.com', number: numOf() }); ok('locked after five wrong tries', r.status === 403, r);
+for (let i = 0; i < 4; i++) await post('/login', { email: 'many@example.com' }); r = await post('/login', { email: 'many@example.com' }); ok('fifth send allowed', r.status === 200, r);
+r = await post('/login', { email: 'many@example.com' }); ok('sixth send refused', r.status === 429, r);
+db.exec('DELETE FROM signups');
 r = await ask(C); ok('free tutor refused', r.status === 403, r);
 await post('/choose', { code: C, work: 'Greek|Odyssey', label: 'Odyssey' });
 // 2 signatures
@@ -69,7 +83,7 @@ r = await hook('subscription.created', { id: 'sub_2', status: 'active', customer
 r = await hook('transaction.completed', { id: 'txn_4', status: 'completed', subscription_id: 'sub_2', custom_data: { code: C }, items: [{ price: { id: 'pri_y' }, quantity: 1 }] });
 r = await post('/code', { code: C }); ok('yearly', r.body.tier === 'paid' && r.body.plan === 'year' && r.body.questions === 1749, r);
 // 12 same email signs up again: gets the same code and its level
-r = await post('/signup', { email: 'reader@example.com' }); ok('signup again', r.body.code === C && r.body.tier === 'paid' && r.body.again, r);
+r = await signIn('reader@example.com'); ok('sign in again', r.body.code === C && r.body.tier === 'paid' && r.body.questions === 1749 && !r.body.created, r);
 // 13 payment with no code is reported, not lost silently
 r = await hook('transaction.completed', { id: 'txn_9', status: 'completed', customer_id: 'ctm_9', custom_data: null, items: [{ price: { id: 'pri_m' }, quantity: 1 }] });
 ok('orphan payment reported', r.status === 200 && db.prepare("SELECT COUNT(*) AS n FROM reports WHERE story = 'paddle:txn_9'").get().n === 1);

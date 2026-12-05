@@ -6573,7 +6573,7 @@ function acctRender(){
       (i.cancelAt ? 'It ends on ' + fmtDay(i.cancelAt) + '.' : i.periodEnd ? 'It renews on ' + fmtDay(i.periodEnd) + '.' : '') + '</p>' +
       '<p>Tutor questions left: <b>' + q.toLocaleString('en-US') + '</b>.</p>';
     if (SHOP) h += '<button class="hmBtn" type="button" data-buy="topup">Add 3,000 questions for $10</button> ' +
-      '<a class="hmBtn hmGhost" style="display:inline-block;text-decoration:none" href="' + SHOP.portal + '" target="_blank" rel="noopener">Manage or cancel</a>';
+      '<button class="hmBtn hmGhost" type="button" id="acctManage">Manage or cancel</button>';
   } else if (t === 'beta') {
     h += '<p>You are a beta reader. Every text is open and the tutor is on.</p>';
   } else {
@@ -6586,6 +6586,13 @@ function acctRender(){
   h += '<div class="hmMsg" id="acctMsg" aria-live="polite"></div><p class="hmNote"><a href="#" id="acctOut">Sign out</a></p>';
   box.innerHTML = h;
   box.querySelectorAll('[data-buy]').forEach(b => { b.onclick = () => shopOpen(b.dataset.buy); });
+  /* The tab is opened at once, on the click, so the browser allows it; the service then supplies the reader's own
+     Paddle page. If it cannot, the general page opens, where Paddle signs the reader in by an emailed link. */
+  if ($('acctManage')) $('acctManage').onclick = async () => {
+    const w = window.open('', '_blank'); let url = SHOP.portal;
+    try { const d = await svcPost('/portal', { code: inviteCode() }); if (d && d.ok && d.url) url = d.url; } catch(e) {}
+    if (w) w.location = url; else location.href = url;
+  };
   $('acctOut').onclick = ev => { ev.preventDefault(); try { [ck(), ik(), mk()].forEach(k => codeStore().removeItem(k)); } catch(e) {} acctRender(); updateSpendInfo(); reloadCurrent(); };
 }
 let shopReady = null, shopWait = null;

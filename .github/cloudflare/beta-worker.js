@@ -175,6 +175,23 @@ async function verify(req, env, body){
   }
   return json(req, env, codeReply(have));
 }
+/* Manage or cancel (2026-12-05): ask Paddle for a signed-in link to this subscriber's own page, so the reader
+   does not wait for an emailed link. Needs PADDLE_API_KEY (secret; permission: customer portal sessions, write)
+   and PADDLE_API (https://sandbox-api.paddle.com on the test copy; default https://api.paddle.com). */
+async function portal(req, env, body){
+  const row = await getCode(env, cleanCode(body.code));
+  if (!(row && row.active)) return json(req, env, { error: 'Unknown code' }, 403);
+  const full = await env.DB.prepare('SELECT customer_id, sub_id FROM codes WHERE code = ?').bind(row.code).first();
+  if (!env.PADDLE_API_KEY || !full || !full.customer_id) return json(req, env, { ok: false });
+  try {
+    const r = await fetch((env.PADDLE_API || 'https://api.paddle.com') + '/customers/' + encodeURIComponent(full.customer_id) + '/portal-sessions', {
+      method: 'POST', headers: { 'authorization': 'Bearer ' + env.PADDLE_API_KEY, 'content-type': 'application/json' },
+      body: JSON.stringify(full.sub_id ? { subscription_ids: [full.sub_id] } : {}) });
+    const d = await r.json().catch(() => ({}));
+    const url = d && d.data && d.data.urls && d.data.urls.general && d.data.urls.general.overview;
+    return json(req, env, url && /^https:\/\//.test(url) ? { ok: true, url: url } : { ok: false });
+  } catch(e) { return json(req, env, { ok: false }); }
+}
 async function choose(req, env, body){
   const row = await getCode(env, cleanCode(body.code));
   if (!row || !row.active) return json(req, env, { error: 'This code is not recognised.' }, 403);
@@ -297,6 +314,7 @@ export default {
       if (path === '/verify') return await verify(req, env, body);
       if (path === '/signup') return json(req, env, { error: 'Sign-in has changed. Please reload the page.' }, 410);
       if (path === '/choose') return await choose(req, env, body);
+      if (path === '/portal') return await portal(req, env, body);
     } catch(e) { return json(req, env, { error: 'Service error' }, 500); }
     return json(req, env, { error: 'Not found' }, 404);
   }

@@ -102,6 +102,14 @@ await hook('subscription.canceled', { id: 'sub_5', status: 'canceled', custom_da
 ok('scholar restored', row('SCHO-1234').tier === 'scholar', row('SCHO-1234'));
 // 17 past_due keeps access; paused ends it
 await hook('subscription.updated', { id: 'sub_2', status: 'past_due', custom_data: { code: C }, items: [{ price: { id: 'pri_y' } }] }, { at: new Date(Date.now() + 1e7).toISOString() }); ok('past due keeps access', row(C).tier === 'paid');
+// portal link
+r = await post('/portal', { code: C }); ok('portal off without a key', r.status === 200 && r.body.ok === false, r);
+env.PADDLE_API_KEY = 'k'; db.prepare("UPDATE codes SET customer_id = 'ctm_1' WHERE code = ?").run(C);
+const realFetch = globalThis.fetch; let asked = null;
+globalThis.fetch = async (u, o) => { asked = { u: String(u), o }; return new Response(JSON.stringify({ data: { urls: { general: { overview: 'https://customer-portal.paddle.com/x?token=1' } } } }), { status: 201 }); };
+r = await post('/portal', { code: C }); ok('portal link', r.body.ok && r.body.url.startsWith('https://customer-portal.paddle.com/') && asked.u === 'https://api.paddle.com/customers/ctm_1/portal-sessions' && asked.o.headers.authorization === 'Bearer k', r);
+r = await post('/portal', { code: 'NOPE-0000' }); ok('portal needs a real code', r.status === 403, r);
+globalThis.fetch = realFetch; delete env.PADDLE_API_KEY;
 // 18 CORS and unknown paths
 r = await worker.fetch(new Request('https://svc/paddle', { method: 'POST', body: '{}' }), env); ok('unsigned refused', r.status === 401);
 ok('events recorded', db.prepare('SELECT COUNT(*) AS n FROM paddle_events').get().n > 10);

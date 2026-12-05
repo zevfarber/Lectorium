@@ -132,3 +132,10 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - §49.4 andāxt ʾndht: every manuscript fuses it with tā (OD) in one group; Haug divides it and the text follows him.
 - §48.7 note says the Avestan law (Vīdēvdād) counts herd and house dogs among those to be fed: general knowledge, not from the allowed sources. Decided meanwhile: kept; cut it if that is too far.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-017 (2026-12-05)
+- anâ (§53.5, §54.8, §54.10): Haug offers Avestan ana or Syriac hānā 'this', and at §54.10 a miswriting for 'one'. Not identified with confidence, so by the conventions written ʾnʾ in small letters as the type shows, read ēn (?); no table entry. Decided meanwhile: published so, marked (?).
+- Dâîtîh (§53.2) against Dâîtîk (§3.1): the last letter (k or h) cannot be told at the scan's resolution; kept the settled dʾytyk.
+- New words read from Haug's Roman with dictionary defaults, not letter by letter: paxīz phyc (?), spurdand (?), ǰundēnēnd ywndynnd (?), wāz wʾc (?) 'fathom', buš bwš (?) 'mane', marag mlk (?) 'number'.
+- Established text corrected after pinning (§54.6 ḍ → d, as printed) and re-pinned.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

@@ -57,3 +57,49 @@ I checked every unit against Haug's Roman in the packet and on the page, the con
 - **Established text:** `source/established/arda-wiraz-017.txt` §54.6 has *yekavîmûnḍ*, but Haug's print on n184 has *yekavîmûnd*. Correct it when convenient. units.json already follows the print.
 - **Spellings:** hazār gains `hzʾl` beside `1000`.
 - **Cut file:** not affected, because no group was added or removed.
+
+## Pass 2
+
+I checked all 39 new gloss entries and the 6 broadenings against the text, `l`, the notes and glossary-base.json. I went through units.json again, unit by unit, against Haug's Roman, the settled spellings (by script), Haug's English, the published parts 001–016 (cross-references in the notes) and the Roman and footnotes on n183–n184. Every form of `t` is either entered or in gloss.json. Every broadening is the old entry whole + " · " + the new reading (checked by script). `sents` run 51.1–54.11, 34 sentences, each once. The t and w group counts are equal in all 21 units. 1 major, 15 minor, 4 style.
+
+### Changes
+
+1. 53.4 · w · **major** · gyāg was written `gyʾk`. The settled spelling is `gywʾk` (§18.5 and throughout), and Haug's Roman here, jînâk, is the same word with the same letters (his n is the w). The deviation was not explained and would have added a false second spelling to the glossary. · w: `gywʾk`.
+2. 53.8–53.9 · t, l · minor · "kū: Ma tars!" capitalised the first word of the speech. Everywhere else in the work, speech after kū: starts in lowercase (51.3 "kū: ēn tan", 006 "kū: be āy"), because the conventions allow capitals only at sentence starts and for names. · t "kū: ma tars!"; l "that: not fear!".
+3. 54.1 · l · minor · l left out all six ī links ("that perilous, fearful, terrible, …"). The house l renders a chain of ī with "which (is)" (e.g. §12.9). · l: "that which (is) perilous, which (is) fearful, … which (is) stinking, darkest hell."
+4. 54.9 · i · minor · The i ("the stench, and the dread of the wounds") split gandagīh ī bīmgōnīh into two items, as Haug's "the stench and fearfulness of the torment" does. l, following the text, has "stench of fearfulness of wound(s)". · i: "Theirs is the black of the gloom, and the stench of the terror of wounds and of punishments of every kind in hell,".
+5. 54.10–54.11 · l, i, n · minor · hāwand-iz is "yet, still (?)" in the glossary and "yet(?)" in §4.4, but here it had no (?). · l "yet(?)", i "still(?)", n "'yet, still'(?)".
+6. 54.10–54.11 · n · minor · The note said "the Pāzand manuscript has ē here". Haug's footnote 10,3 says that H18 has *ai*; ē is only the Pāzand letter he gives for both words. · "his manuscript with Pāzand and Sanskrit has ai here". In the same note, "compare Persian hanūz" is now "Haug compares Persian hanūz", which is his footnote 11,2.
+7. 52.1–52.2 · n · minor · "Haug sends the reader back to those places" (§28.2 and §50.3). His note refers only to XXVIII.2. · "Haug sends the reader back to §28.2".
+8. 53.1–53.2, 53.3 · n · minor · "now he is taken down to hell itself" and "The hell seen so far was the place of single punishments; here is its pit" say more than the text does. They also contradict the notes "Wirāz is still in hell" (51.1) and §18.5, where hell is already likened to a pit. · 53.1: "now the guides take him under the bridge, where hell is shown to him inside the earth". 53.3: "Here hell is shown as it lies inside the earth, under the bridge; in §18.5 it was already likened to a pit."
+9. 54.1 · n · minor · "Wirāz is now at the bottom of hell" contradicts §54.3, where the pit has a bottom that a thousand fathoms(?) do not reach. · "Wirāz is now far inside hell, the pit in the earth."
+10. about · minor · "the dark is so thick and the souls so crowded that each believes himself alone": the crowding does not cause the loneliness. The text says they are packed close, yet none sees or hears another. · "Inside, the souls stand packed as close as ear to eye, yet none sees or hears another and each believes himself alone, …".
+11. gloss kū-m · minor · "'that (they) not carry me'": barēd is a 2 pl. command to the guides (the note and l agree). · "'that you not carry me'".
+12. gloss tars · minor · "present stem, used as a command" misnames the form. · "(command, 2 sg.: 'fear!'; ma tars 'do not fear')".
+13. gloss spurdand · minor · It was given as an infinitive with no present stem, which the conventions' verb format requires, and with no word that the stem is unknown. · Now ends "the verb is not sure and its present stem is not known". No stem is invented.
+14. gloss __broaden__ kunēd (new) · minor · The old entry covers only 2 pl. ('you (pl.) do'). At §54.10, wāng kunēd is 3 sg. · Old entry + " · present 3 sg., 'does, makes' (wāng kunēd 'cries out')".
+15. gloss __broaden__ ī, ān (new) · minor · At §53.4–53.5, ān … ī is 'such … that' (note and l: "such … that"). Neither old entry covers it. · ī: + " · that, so that (ān … ī 'such … that')"; ān: + " · such (ān āmad ī 'such … came that')".
+16. gloss __broaden__ ēn · minor · "for a short doubtful word" describes the written group, and entries do not state spelling. · "where the reading is only a guess from the sense". The rest is unchanged.
+17. 54.4 · l · style · The ī between gandagtom and tomīg dušox was not rendered. · "(the) most-stinking which (is the) dark hell".
+18. 54.5–54.6 · i · style · "packed as near as the ear is to the eye, and as many as the hairs that grow on a horse's mane" still had the shape of Haug's "as close as the ear to the eye, and as many as the hairs on the mane of a horse". · "no farther apart than ear from eye, and as many as a horse's mane(?) has hairs:". This is also closer to abar mōy dārēd.
+19. 54.10–54.11 · i · style · "so that anyone who … cries out" followed Haug's "so that whoever … cries out". · "raises the cry".
+20. gloss wardēd · style · "to turn, turn back" put abāz's meaning into the verb. · "to turn (… abāz wardēd 'turn back!', …)". wardīdan, ward- is the right verb for "turn": Haug's footnote 53.7,7 gives H18 *vardan*, Sanskrit 'turn back'.
+
+### Checked and found right
+
+- druxtan, druz-; tarsīdan, tars-; andēšīdan, andēš-; nihādan, nih-; ašnūdan, ašnaw-; dīdan, wēn- are the right lemmas and stems, and their labels fit the forms.
+- ī-m, ka-mān, čāh-ē, asp-ē and wiyābān-ē follow the format of ī-š, ka-m and gyāg-ē.
+- tārtom (superlative on tār), andarōntar (comparative on andarōn), abē-bīmīhā and was-dard are analysed rightly.
+- Every word that is uncertain in the text carries (?) in its gloss entry: paxīz, spurdand, ǰundēnēnd, wāz, buš, marag.
+- 54.4 note (H18's Sanskrit, 'nothing fiery or bright'): matches footnote 4,18–5,2.
+- 54.6 marag: matches footnote 6,3 (H18 margh, Sanskrit mṛtyumatām).
+- Final strokes: every -ô/-ŏ of Haug's has its stroke (rûbânô, khûrḍanŏ, mitrô ×3, levînŏ, the epithets), and no group has a stroke he does not give.
+- n184 shows hankhetûnd and yekavîmûnd with a plain d (3 pl. present), and asp-1 with the figure.
+
+### Findings refused
+
+- 54.10 note "compare Persian hanūz": kept. It is Haug's own footnote (11,2), now attributed to him.
+- tārtom as tār + tom 'dark darkness' rather than a superlative: not adopted. Nothing in the print decides between the two. The superlative fits Haug's târtûm and the chain of adjectives.
+- ǰundēnīdan, ǰundēn- (?) as a lemma: kept. It is the regular causative of the form as Haug reads it, and it is marked (?). No emendation is offered.
+- čōb is "(?)" in the base but not in l: not touched. The same is true in §10.6–10.14, so this is an older inconsistency in the base, not one this part introduced.
+- advisory "the deepest part of hell": kept. It is a fair reading of andarōntar (§53.11) and tārtom (§54.1).

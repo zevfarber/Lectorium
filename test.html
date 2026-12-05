@@ -808,7 +808,7 @@
 
 <div id="welcomeModal" class="home">
   <div class="hmPage">
-    <div class="hmTop"><button id="hmJoin" type="button" class="hmBtn" style="margin-right:8px">Sign up or buy</button><button id="hmEnter" type="button" class="hmBtn hmGhost">Open the library</button></div>
+    <div class="hmTop"><button id="hmJoin" type="button" class="hmBtn" style="margin-right:8px">Join</button><button id="hmEnter" type="button" class="hmBtn hmGhost">Open the library</button></div>
     <div class="hmBrand"><img class="hmLogo" src="img/logo-scroll.png" width="326" height="308" alt=""><h1 class="hmName">Lectorium</h1></div>
     <p class="hmTag">A complete reading suite for the world’s classic myths, legends and wisdom, in their original languages.</p>
 
@@ -868,7 +868,7 @@
       <div class="hmForm" id="joinBox">
         <div id="joinChoices">
           <p><b>Full access.</b> Every text in full, with the reading tutor. Renews until you cancel.</p>
-          <button class="hmBtn" type="button" data-join="month">Buy: $5 a month</button> <button class="hmBtn hmGhost" type="button" data-join="year">Buy: $40 a year</button>
+          <button class="hmBtn" type="button" data-join="month">Monthly: $5</button> <button class="hmBtn hmGhost" type="button" data-join="year">Yearly: $40</button>
           <p style="margin-top:24px"><b>Free.</b> The opening of every text, and one whole text of your choice.</p>
           <button class="hmBtn hmGhost" type="button" data-join="free" style="margin-top:0">Sign up free</button>
           <p class="hmNote" style="margin-top:18px">Already signed up? <a href="#" data-join="signin">Sign in</a></p>
@@ -6541,9 +6541,9 @@ function previewDecorate(){
       const b = e.querySelector('.pvBtn'), msg = e.querySelector('.pvMsg');
       b.onclick = () => { if (b.dataset.sure) previewChoose(m, b, msg); else { b.dataset.sure = '1'; b.textContent = 'Yes, choose ' + work; msg.textContent = 'Tap again to confirm.'; } };
     } else {
-      const mine = t === 'free' ? 'Your whole text is ' + escapeHtml(info.scopeLabel || 'already chosen') + '. Buy full access to read them all.'
-        : t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(info.scope || 'your language') + '. Buy full access to read the others.'
-        : 'Sign up free to read one whole text of your choice, or buy full access to read them all.';
+      const mine = t === 'free' ? 'Your whole text is ' + escapeHtml(info.scopeLabel || 'already chosen') + '. Get full access to read them all.'
+        : t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(info.scope || 'your language') + '. Get full access to read the others.'
+        : 'Sign up free to read one whole text of your choice, or get full access to read them all.';
       e.innerHTML = head + mine + '<div><button type="button" class="pvBtn">See the ways to read</button></div>';
       e.querySelector('.pvBtn').onclick = previewGoPlans;
     }
@@ -6594,7 +6594,7 @@ function acctRender(){
     h += '<p>' + (t === 'scholar' ? 'Your access covers every text in ' + escapeHtml(i.scope || 'your language') + '.'
       : i.scope ? 'Your whole text is ' + escapeHtml(i.scopeLabel || 'chosen') + '.'
       : 'Your sign-up includes one whole text. Open the library, find the text you want, and choose it at the end of its opening.') + '</p>';
-    h += SHOP ? '<p><b>Full access.</b> Every text in full, with the reading tutor. Renews until you cancel.</p><button class="hmBtn" type="button" data-buy="month">Buy: $5 a month</button> <button class="hmBtn hmGhost" type="button" data-buy="year">Buy: $40 a year</button>'
+    h += SHOP ? '<p><b>Full access.</b> Every text in full, with the reading tutor. Renews until you cancel.</p><button class="hmBtn" type="button" data-buy="month">Monthly: $5</button> <button class="hmBtn hmGhost" type="button" data-buy="year">Yearly: $40</button>'
       : '<p>Subscriptions begin soon. We will write to you when they do.</p>';
   }
   h += '<div class="hmMsg" id="acctMsg" aria-live="polite"></div><p class="hmNote"><a href="#" id="acctOut">Sign out</a></p>';
@@ -6821,7 +6821,7 @@ function updateSpendInfo(){
 }
 function tutorErrMsg(e){
   return e.message === 'NOKEY'
-    ? (SERVICE_URL ? (SHOP ? 'The tutor comes with full access. You can buy it from the Home page.' : 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.') : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
+    ? (SERVICE_URL ? (SHOP ? 'The tutor comes with full access. You can get it from the Home page.' : 'The tutor comes with a subscription. Subscriptions begin soon. If you have a code, click 🎓 Tutor in the top bar to enter it.') : 'No API key saved — click 🎓 Tutor in the top bar to set one up.')
     : 'Tutor error: ' + e.message;
 }
 $('tutorBtn').onclick = () => { $('tutorSetup').classList.toggle('open'); updateSpendInfo(); };

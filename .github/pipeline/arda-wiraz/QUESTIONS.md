@@ -139,3 +139,5 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - New words read from Haug's Roman with dictionary defaults, not letter by letter: paxīz phyc (?), spurdand (?), ǰundēnēnd ywndynnd (?), wāz wʾc (?) 'fathom', buš bwš (?) 'mane', marag mlk (?) 'number'.
 - Established text corrected after pinning (§54.6 ḍ → d, as printed) and re-pinned.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+- 2026-12-05 · arda-wiraz-018 · §58.2 Haug *yezderûnd* (italic in his print): the type shows y + a sign Haug reads z + the letters of YBLWNd. Not identified with confidence, so written in small letters `yzblwnd` and read kašēnd(?) 'they drag' from the sense and kašān just before; the note names barēnd 'they carry' as the other possibility. No table entry. Open until someone settles the word-sign.

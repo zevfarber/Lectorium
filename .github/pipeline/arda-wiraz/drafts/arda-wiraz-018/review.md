@@ -41,3 +41,38 @@
 - afsard ʾpswlt: kept. It is spelled as Haug's afsurḍ gives the letters, and the intransitive afsardan with the -šān agent is the text's own construction.
 - §56.1 -šān as the bitten rather than the doer: kept. mārān is the expressed agent of gazīd.
 - niyāz without (?) in §59.5: kept. The (?) at §49.8 came from a footnote of Haug's that is specific to that place.
+
+# Pass 2
+
+## Changes
+
+- 55.3–55.4 · n · minor · My pass-1 wording ("the collective word-sign ANŠWTA would be expected") went beyond Haug's footnote 4,6. The footnote concerns the 6th word, gives a different form from D, and says only that the word "should be the collective noun". · Note now reports just that, and says it suits mardōm taken as 'people'.
+- gloss brīd · minor · The verb entry had no present stem, which the house format requires. · "brīdan, bur- — to cut, cut off (past: 'cut')". bur- is the dictionary's stem and was checked, not invented.
+- gloss zuwān · minor · The entry called zuwān "the first part of huzwān". That is invented etymology: huzwān is a whole word for 'tongue', not a compound. · "another form of huzwān".
+- gloss kašān · minor · The lemma was written "kaš-ān", a form that does not exist. · Lemma is now kašān: the present participle in -ān of kašīdan, kaš-, used as a noun, 'dragger'.
+- gloss kašēnd · style · The entry carried a parenthesis about the alternative 'they carry'. That belongs to the reading of one group (§58.2), not to the form, so it pinned the entry to a line. · Removed; the (?) is kept.
+- gloss rawān · minor · "raftan … to go, flow" gave the verb a general sense 'flow' it does not have. · Now 'going'; of water, 'running, flowing'.
+- gloss garmīg · style · "hot, heat (adjective in -īg …)" was clumsy. · "hot; as a noun, heat".
+- gloss ēstādag · style · "past participle … in -ag" was loose. · "ēstād, the past of ēstādan 'to stand', with -ag".
+- gloss __broaden__ kē-šān · style · "whom them" was not English. · Now "whom, when the past verb has a doer of its own (kē-šān mārān gazīd 'whom snakes bit')". The old entry is kept whole.
+- gloss __broaden__ kand · minor · Missing broadening. In §55.5 kand is used of pulling down a bridge, which "dig, dig out, tear out" does not cover. · Added. The old entry is kept whole, then " · to pull down (of a bridge)".
+
+## Checked and confirmed (no change)
+
+- rōy: in §57.4 and §58.5 it is 'face'. "sar ud rōy" is the mourner beating head and face, and in §58.5 a man washes his head and face. Haug's English agrees. The `l`/`i` of both units say "face", and the broadening "rōy — brass, copper · face" keeps the old entry whole. The spelling lwy is the settled one.
+- barēnd belongs. It is in the `t` of §55.1 (hamē barēnd, YBLWNd, Haug yedrûnd) and is not yet entered. The entry is correct: burdan, bar-, present 3 pl. It does not come from the §58.2 note.
+- Stems the glosser supplied:
+  - gaz- (gazīdan) is the standard pair.
+  - griy- is already in the base entry for griyistan.
+  - āzār- (āzardan) is the usual present stem.
+  - afsar- (afsardan) is kept as given.
+- The remaining entries need no change: apādixšāyīh, areškīh, awināh, duš-gandagīh, frēftārīhā, gazīd, girist, griyān, hu-tāg(?), marg-arzān, nikīrāy(?), snēšar(?), tagarg, tēz-sōzāg, waranīh, wārān, xēšm, āzard, āzwarīh, šafīg(?). Each has the right lemma and grammar, (?) wherever the notes mark doubt, and no spellings stated.
+- The pad broadening ('toward, against') fits §56.4 and keeps the old entry whole.
+- Coverage: every form in `t` (lowercased) is either in glossary-base.json or in gloss.json, and gloss.json has no extra forms. ǰūd (§56.1, changed in pass 1) is already entered, so there is no ǰald entry to remove.
+- A fresh read of every unit's `t`, `w`, `l`, `i` and `n` found nothing further. The t/w group counts are still equal.
+
+## Refused
+
+- Adding (?) to niyāz in §59.5: refused, for the reason given in pass 1. The base entry already carries the (?) from §49.8.
+- Dropping the (?) from the kašēnd entry: refused. The form is a best reading for an unidentified group, and the conventions want uncertain words marked in the glossary.
+- Changing the afsard / āzard stems: refused. Neither is shown wrong, and the senses fit the text.

@@ -20,7 +20,7 @@
 | arda-wiraz-014 | Chapters 33–38 · Hell: liar, witch, unclean, polluters | pp. 64–69 | published |
 | arda-wiraz-015 | Chapters 39–44 · Hell: unpaid wages, polluted baths, unwanted children | pp. 69–74 | published |
 | arda-wiraz-016 | Chapters 45–50 · Hell: false witness, thieves, deceivers, starved dogs, false measures | pp. 74–79 | published |
-| arda-wiraz-017 | Chapters 51–54 · Hell |  | todo |
+| arda-wiraz-017 | Chapters 51–54 · Hell: betrayed trust, broken pacts, the depths | pp. 79–84 | established |
 | arda-wiraz-018 | Chapters 55–59 · Hell |  | todo |
 | arda-wiraz-019 | Chapters 60–63 · Hell |  | todo |
 | arda-wiraz-020 | Chapters 64–67 · Hell |  | todo |

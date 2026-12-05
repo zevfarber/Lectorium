@@ -126,3 +126,9 @@ The packet's settled list gives ch. 1's spellings, some without the final stroke
 
 ## 2026-12-04 · arda-wiraz-015 · cut corrected after pinning
 The pin's check allows a sentence's shape count to differ from its Roman word count by one, so a number put one shape off slips through (n172 §41.7, n173 §42.2: the figure was cut as a word and the neighbouring word dropped). Decided meanwhile: corrected the cut against the sheets and re-pinned before building. Worth considering: the establishing firing could check each `num` shape's width (figures are narrow) — left for the owner.
+
+## arda-wiraz-016 (2026-12-05)
+- New words read from Haug's Roman with dictionary defaults, not read letter by letter on n175–n180: zūr-gugāhīh zwl-gwkʾsyh (the ʾs read -āh; also read gugāy), mastarg mstwlg and wimand wymwnd (w from Haug's ô), ustardag ʾwstltk, mānbānān mʾnpʾnʾn, nihēb nyhyp, xarāǰ hlʾc (published without (?)). LHMA nān identified from Haug's lakhmâ and the Aramaic word.
+- §49.4 andāxt ʾndht: every manuscript fuses it with tā (OD) in one group; Haug divides it and the text follows him.
+- §48.7 note says the Avestan law (Vīdēvdād) counts herd and house dogs among those to be fed: general knowledge, not from the allowed sources. Decided meanwhile: kept; cut it if that is too far.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

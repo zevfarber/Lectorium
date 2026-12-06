@@ -137,13 +137,20 @@ def word_scores(ref_words, heard):
     return [round(min(1.0, b / s), 2) for b, s in zip(bad, sizes)]
 
 
-WORD_FLAG = 0.6      # a word with this share of its sounds wrong (and 3+ sounds) is flagged
+# Tuned on the 2026-12-06 calibration (160 real clips, 5 planted one-word swaps each): a word is flagged when this
+# share of its sounds is heard wrong (and it has 3+ sounds). Catch rate of a planted wrong word / clips flagged that
+# were not planted: Greek 79%/5%, Latin 80%/5%, Old English 74%/18%, Akkadian 82%/8%.
+WORD_FLAG = {"Akkadian (Old Babylonian)": 0.6}
+WORD_FLAG_DEFAULT = 0.7
 WORD_MIN = 3
+# Whole-clip line: the 90th percentile of real clips + 0.02 (same calibration); catches 100% of wrong-clip plants.
+CLIP_FLAG = {"Ancient Greek": 0.31, "Latin": 0.21, "Old English": 0.37, "Akkadian (Old Babylonian)": 0.28}
 
 
-def flagged_words(ref_words, heard):
+def flagged_words(ref_words, heard, lang=None):
     sc = word_scores(ref_words, heard)
-    return [k for k, (w, x) in enumerate(zip(ref_words, sc)) if x >= WORD_FLAG and len(broad(w)) >= WORD_MIN], sc
+    th = WORD_FLAG.get(lang, WORD_FLAG_DEFAULT)
+    return [k for k, (w, x) in enumerate(zip(ref_words, sc)) if x >= th and len(broad(w)) >= WORD_MIN], sc
 
 
 def stories(lib, langs):
@@ -193,8 +200,8 @@ def calibrate(n, results, seed=7):
             alt = [w for w in pool if broad(w) != broad(swapped[k]) and abs(len(w) - len(swapped[k])) <= 3] or pool
             swapped[k] = rnd.choice(alt)
             one_wrong, _ = score(swapped, heard)
-            fl_real, sc_real = flagged_words(words, heard)
-            fl_swap, _ = flagged_words(swapped, heard)
+            fl_real, sc_real = flagged_words(words, heard, lang)
+            fl_swap, _ = flagged_words(swapped, heard, lang)
             others = [ws for s2, i2, ws in picked if (s2, i2) != (sid, i)]
             other = min(others, key=lambda ws: abs(len(" ".join(ws)) - len(" ".join(words)))) if others else words
             wrong_clip, _ = score(other, heard)
@@ -257,6 +264,7 @@ def sweep(results, shard, shards, minutes, flag):
         if not want:
             continue
         fetch_clip(sid)
+        lang = next(e["language"] for e in lib if e["id"] == sid)
         tpath = "audio/%s/texts.json" % sid
         given = json.load(open(tpath, encoding="utf-8")) if os.path.exists(tpath) else {}
         if L is None:
@@ -272,9 +280,9 @@ def sweep(results, shard, shards, minutes, flag):
                 try:
                     row["heard"] = L.hear("audio/%s/%d.mp3" % (sid, i))
                     row["err"], row["n"] = score(words, row["heard"])
-                    fl, sc = flagged_words(words, row["heard"])
+                    fl, sc = flagged_words(words, row["heard"], lang)
                     row["words_flagged"] = [words[x] for x in fl]
-                    row["flag"] = row["err"] > flag or bool(fl)
+                    row["flag"] = row["err"] > CLIP_FLAG.get(lang, flag) or bool(fl)
                 except Exception as ex:
                     row["error"] = str(ex)[:300]
             res["clips"][str(i)] = row

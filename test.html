@@ -732,6 +732,7 @@
   .glOpts { display: flex; flex-direction: column; gap: 10px; font-family: system-ui, sans-serif; font-size: .92rem; margin: 6px 0 8px; }
   .glOpts input[type=date], .glOpts input[type=number] { font: inherit; padding: 4px 6px; border: 1px solid var(--border); border-radius: 4px; }
   .glOpts input[type=number] { width: 5.5em; }
+  .glOpts select { font: inherit; padding: 3px 4px; border: 1px solid var(--border); border-radius: 4px; }
   .glCalc { font-family: system-ui, sans-serif; font-size: .85rem; color: var(--accent); min-height: 1.3em; margin-bottom: 10px; }
   .glNote { font-family: system-ui, sans-serif; font-size: .8rem; color: var(--muted); margin: 12px 0 0; line-height: 1.45; }
   .glOthers h4 { margin: 18px 0 6px; font-family: system-ui, sans-serif; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
@@ -972,6 +973,7 @@
     <div class="glOpts">
       <label><input type="radio" name="glKind" value="date"> Finish by <input type="date" id="glDate"></label>
       <label><input type="radio" name="glKind" value="pace"> Read <input type="number" id="glPer" min="1" step="1"> <span id="glUnit">lines</span> a day</label>
+      <label id="glChRow"><input type="radio" name="glKind" value="parts"> Read <input type="number" id="glChN" min="1" step="1" value="1"> <span id="glChNoun">chapter</span> a <select id="glChEvery"><option value="day">day</option><option value="week">week</option></select></label>
     </div>
     <div class="glCalc" id="glCalc"></div>
     <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><span id="glMsg" class="fixMsg"></span></div>
@@ -6844,7 +6846,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
-['glDate', 'glPer'].forEach(id => $(id).addEventListener('input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : 'pace') + ']').checked = true; glHint(); }));
+['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
 document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
 $('goalModal').addEventListener('click', e => { if (e.target === $('goalModal')) closeGoals(); });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
@@ -7572,6 +7574,7 @@ function rpMerge(a, b){
     if (!x || !y) { out.s[id] = Object.assign({}, x || y); return; }
     const newer = (y.t || 0) > (x.t || 0) ? y : x, r = bmOr(x.r || '', y.r || '');
     out.s[id] = { r, n: bmCount(r), u: Math.max(x.u || 0, y.u || 0), p: newer.p, t: Math.max(x.t || 0, y.t || 0) };
+    const f = [x.f, y.f].filter(Boolean).sort()[0]; if (f) out.s[id].f = f;
   });
   [a.d || {}, b.d || {}].forEach(d => Object.keys(d).forEach(day => {
     const o = out.d[day] || (out.d[day] = {});
@@ -7582,6 +7585,45 @@ function rpMerge(a, b){
   [a.last, b.last].forEach(l => { if (l && l.id && (!out.last || (l.t || 0) > (out.last.t || 0))) out.last = l; });
   return out;
 }
+
+/* Chapters (Zev, 2026-12-06: "a chapter a day", "a chapter a week"). A work's chapters are its own
+   divisions: Homer's and Virgil's books (the "group" of their passages), Beowulf's fitts, the Nights'
+   nights, the Tao Te Ching's chapters; elsewhere each part. Each is named in the work's own word. */
+const CH_NOUN = { 'Grimms\u2019 Fairy Tales': 'tale', "Aesop's Fables": 'fable', 'Tales of Times Past (Perrault)': 'tale',
+  'Struwwelpeter': 'story', 'Metamorphoses (Ovid)': 'episode', 'Book of the Dead of Ani': 'spell', 'The Song of the Cid': 'section',
+  'The Secret History of the Mongols': 'section', 'The Bhagavad G\u012bt\u0101': 'chapter', 'The Tibetan Book of the Dead (Bardo Th\u00f6dr\u00f6l)': 'chapter',
+  'The Glory of Kings': 'section', 'Laws of Hammurabi': 'section', "Popol Vuh (The Council Book of the K'iche' Maya)": 'section', 'The Book of Arda Viraf (Ard\u0101 Wir\u0101z N\u0101mag)': 'section' };
+const CH_PREFIX = { fitt: 'fitt', night: 'night', chapter: 'chapter', book: 'book', spell: 'spell', hymn: 'hymn', tale: 'tale', song: 'song', canto: 'canto' };
+function chPlural(n){ return n === 'story' ? 'stories' : /(ch|sh|s|x)$/.test(n) ? n + 'es' : n + 's'; }
+function workChapters(wk){
+  const w = workOfKey(wk); if (!w) return null;
+  if (w._ch) return w._ch;
+  const ms = w.indices.map(i => MANIFEST[i]);
+  const gm = ms.map(m => /^(Book|Eclogue|First|Second|Third|Fourth)\b/.test(m.group || '') ? m.group : null);
+  let list = [], noun = 'part';
+  if (gm.every(Boolean)) {
+    const by = {}; ms.forEach((m, k) => { if (!by[gm[k]]) { by[gm[k]] = { label: gm[k], ids: [] }; list.push(by[gm[k]]); } by[gm[k]].ids.push(m.id); });
+    noun = /^Eclogue/.test(gm[0]) ? 'eclogue' : /Branch/.test(gm[0]) ? 'branch' : 'book';
+  } else {
+    list = ms.map(m => ({ label: m.part || m.titleEn || m.title || '', ids: [m.id] }));
+    const lab = w.label || '', c = {};
+    ms.forEach(m => { const f = String(m.part || '').toLowerCase().split(/[^a-z]/)[0]; if (CH_PREFIX[f]) c[CH_PREFIX[f]] = (c[CH_PREFIX[f]] || 0) + 1; });
+    const top = Object.keys(c).sort((a, b) => c[b] - c[a])[0];
+    noun = CH_NOUN[lab] || (top && c[top] >= ms.length * 0.6 ? top : 'part');
+  }
+  return (w._ch = { list, noun, nouns: chPlural(noun) });
+}
+/* A chapter is finished when all its parts are; its day is the day its last part was finished. */
+function chState(ch, lines){
+  let tot = 0, read = 0, fin = true, day = '';
+  ch.ids.forEach(id => {
+    const z = SIZES[id], st = RP.s[id] || {}, k = lines ? 1 : 0;
+    if (z) tot += z[k]; read += Math.min((lines ? st.u : st.n) || 0, z ? z[k] : 0);
+    if (!(z && (st.n || 0) >= z[0] * 0.95)) fin = false; else if ((st.f || '') > day) day = st.f || '';
+  });
+  return { tot, read, fin, day };
+}
+function aN(n, noun){ return n === 1 ? (/^[aeiou]/.test(noun) ? 'an ' : 'a ') + noun : n + ' ' + chPlural(noun); }
 
 /* Units of each sentence; must match sent_units in .github/scripts/build_sizes.py */
 function sentUnitsAll(sents, numbering){
@@ -7629,6 +7671,22 @@ function goalState(wk){
     const per = Math.ceil((left + done) / days), rest = Math.max(0, per - done);
     return { g, ws, per, done, text: 'Goal: finish by ' + fmtDate(g.end) + '. ' + (rest === 0 ? 'Today’s reading is done (' + fmtN(done) + ' ' + ws.unit + ').' : 'Today: about ' + fmtN(per) + ' ' + ws.unit + (done ? ', ' + fmtN(done) + ' read so far.' : '.')) };
   }
+  if (g.kind === 'parts') {
+    const C = workChapters(wk), per = Math.max(1, g.per | 0), week = g.every === 'week';
+    const start = dayKey(new Date(g.made || Date.now()));
+    const pStart = week ? dayAdd(start, 7 * Math.floor(Math.max(0, daysBetween(start, today)) / 7)) : today;
+    const sts = C.list.map(c => Object.assign({ c }, chState(c, ws.lines)));
+    const doneNow = sts.filter(x => x.fin && x.day >= pStart).length;
+    const leftCh = sts.filter(x => !x.fin), next = leftCh[0];
+    const head = 'Goal: ' + aN(per, C.noun) + ' a ' + (week ? 'week' : 'day') + '. ';
+    const when = week ? 'This week' : 'Today';
+    const periods = Math.ceil(Math.max(0, leftCh.length - Math.max(0, per - doneNow)) / per);
+    const endDay = dayAdd(pStart, (week ? 7 : 1) * (periods + 1) - 1);
+    const tail = leftCh.length > Math.max(0, per - doneNow) ? ' At this pace you finish around ' + fmtDate(endDay) + '.' : '';
+    if (doneNow >= per) return { g, ws, text: head + when + '\u2019s reading is done (' + aN(doneNow, C.noun) + ' finished).' + tail };
+    const nl = next ? next.tot - next.read : 0;
+    return { g, ws, text: head + when + ': ' + (doneNow ? doneNow + ' of ' + per + ' finished; ' : '') + (next ? next.c.label + ' is next' + (nl > 0 && next.read ? ' (' + fmtN(nl) + ' ' + ws.unit + ' to go)' : '') : '') + '.' + tail };
+  }
   const per = Math.max(1, g.per | 0), dleft = Math.ceil(Math.max(0, left - Math.max(0, per - done)) / per);
   return { g, ws, per, done, text: 'Goal: ' + fmtN(per) + ' ' + ws.unit + ' a day. ' + (done >= per ? 'Today’s reading is done (' + fmtN(done) + ').' : 'Today: ' + fmtN(done) + ' of ' + fmtN(per) + '.') + ' At this pace you finish around ' + fmtDate(dayAdd(today, dleft)) + '.' };
 }
@@ -7666,6 +7724,7 @@ function rpMarkRead(i){
   st.r = bmSet(st.r || '', i); st.n = (st.n || 0) + 1;
   const ws = workStats(rpCtx.wk), add = ws && ws.lines ? rpCtx.units[i] : 1;
   st.u = (st.u || 0) + rpCtx.units[i]; st.t = Date.now();
+  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) st.f = dayKey();   // the day this part was finished
   const d = RP.d[dayKey()] || (RP.d[dayKey()] = {});
   d[rpCtx.wk] = (d[rpCtx.wk] || 0) + add;
   rpSave();
@@ -7698,6 +7757,7 @@ setInterval(() => {
 }, 1000);
 
 /* ---- the reading strip under the title ---- */
+function cap(t){ return t.charAt(0).toUpperCase() + t.slice(1); }
 function rpRender(light){
   const box = $('rdStrip'); if (!box) return;
   if (!rpCtx) { box.style.display = 'none'; box.innerHTML = ''; return; }
@@ -7722,10 +7782,11 @@ function rpRender(light){
     '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
     (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
   if (offer) {
-    const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91);
+    const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
     h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a reading goal for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
       '<div class="rdOfferBtns"><button type="button" data-g="30">Finish in a month <span>(about ' + fmtN(a) + ' ' + ws.unit + ' a day)</span></button>' +
       '<button type="button" data-g="91">Finish in three months <span>(about ' + fmtN(b) + ' a day)</span></button>' +
+      (C && C.list.length >= 3 ? '<button type="button" data-g="ch-day">' + cap(aN(1, C.noun)) + ' a day</button><button type="button" data-g="ch-week">' + cap(aN(1, C.noun)) + ' a week</button>' : '') +
       '<button type="button" data-g="other">Something else…</button>' +
       '<button type="button" data-g="no" class="rdNo">Not now</button></div></div>';
   }
@@ -7735,6 +7796,7 @@ function rpRender(light){
     const v = b.dataset.g;
     if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
     if (v === 'other') { openGoals(rpCtx.wk); return; }
+    if (v === 'ch-day' || v === 'ch-week') { RP.g[rpCtx.wk] = { kind: 'parts', per: 1, every: v === 'ch-day' ? 'day' : 'week', made: Date.now() }; rpSave(); rpRender(); return; }
     RP.g[rpCtx.wk] = { kind: 'date', end: dayAdd(dayKey(), +v - 1), made: Date.now() }; rpSave(); rpRender();
   });
 }
@@ -7752,7 +7814,12 @@ function openGoals(wk){
   $('glDate').min = dayKey();
   $('glDate').value = g && g.kind === 'date' ? g.end : dayAdd(dayKey(), 29);
   $('glPer').value = g && g.kind === 'pace' ? g.per : Math.max(1, Math.ceil(left / 30));
-  document.querySelector('input[name=glKind][value=' + (g && g.kind === 'pace' ? 'pace' : 'date') + ']').checked = true;
+  const C = workChapters(goalWk);
+  $('glChRow').style.display = C && C.list.length >= 2 ? '' : 'none';
+  $('glChN').value = g && g.kind === 'parts' ? g.per : 1;
+  $('glChEvery').value = g && g.kind === 'parts' ? g.every : 'week';
+  glChNoun();
+  document.querySelector('input[name=glKind][value=' + (g ? g.kind : 'date') + ']').checked = true;
   $('glRemove').style.display = g ? '' : 'none';
   $('glMsg').textContent = '';
   glHint();
@@ -7769,15 +7836,24 @@ function glHint(){
   const left = Math.max(0, ws.total - ws.read), kind = (document.querySelector('input[name=glKind]:checked') || {}).value;
   let t = '';
   if (kind === 'date') { const d = daysBetween(dayKey(), $('glDate').value) + 1; if (d > 0) t = 'That is about ' + fmtN(Math.ceil(left / d)) + ' ' + ws.unit + ' a day.'; }
+  else if (kind === 'parts') {
+    const C = workChapters(goalWk), n = Math.max(1, Math.round(+$('glChN').value) || 1), wk = $('glChEvery').value === 'week';
+    const rest = C.list.filter(c => !chState(c).fin).length;
+    t = rest + ' ' + (rest === 1 ? C.noun : C.nouns) + ' to go: at that pace you finish around ' + fmtDate(dayAdd(dayKey(), (wk ? 7 : 1) * Math.ceil(rest / n) - 1)) + '.';
+  }
   else { const p = Math.max(1, +$('glPer').value || 1); t = 'At that pace you finish around ' + fmtDate(dayAdd(dayKey(), Math.ceil(left / p) - 1)) + '.'; }
   $('glCalc').textContent = t;
 }
+function glChNoun(){ const C = workChapters(goalWk); if (C) $('glChNoun').textContent = (+$('glChN').value || 1) === 1 ? C.noun : C.nouns; }
 function closeGoals(){ $('goalModal').classList.remove('open'); }
 function saveGoal(){
   const kind = (document.querySelector('input[name=glKind]:checked') || {}).value;
   if (kind === 'date') {
     const v = $('glDate').value; if (!v || daysBetween(dayKey(), v) < 0) { $('glMsg').textContent = 'Choose a date from today on.'; return; }
     RP.g[goalWk] = { kind: 'date', end: v, made: Date.now() };
+  } else if (kind === 'parts') {
+    const n = Math.round(+$('glChN').value); if (!(n >= 1)) { $('glMsg').textContent = 'Choose how many.'; return; }
+    RP.g[goalWk] = { kind: 'parts', per: n, every: $('glChEvery').value === 'day' ? 'day' : 'week', made: Date.now() };
   } else {
     const p = Math.round(+$('glPer').value); if (!(p >= 1)) { $('glMsg').textContent = 'Choose how much a day.'; return; }
     RP.g[goalWk] = { kind: 'pace', per: p, made: Date.now() };

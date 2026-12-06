@@ -124,9 +124,9 @@ r = await worker.fetch(new Request('https://svc/paddle', { method: 'POST', body:
 ok('events recorded', db.prepare('SELECT COUNT(*) AS n FROM paddle_events').get().n > 10);
 // 19 reading progress: two devices merge
 r = await post('/progress', { code: 'NOPE-0000', data: {} }); ok('progress needs a real code', r.status === 403, r);
-r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '3', n: 2, u: 3, p: 1, t: 100 } }, d: { '2026-12-06': { 'G|O': 3 } }, g: { 'G|O': { kind: 'date', end: '2027-01-06', made: 50 } }, off: {}, last: { id: 'odyssey-001', t: 100 } } });
+r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '3', n: 2, u: 3, p: 1, t: 100, f: '2026-12-07' } }, d: { '2026-12-06': { 'G|O': 3 } }, g: { 'G|O': { kind: 'date', end: '2027-01-06', made: 50 } }, off: {}, last: { id: 'odyssey-001', t: 100 } } });
 ok('progress saved', r.body.ok && r.body.data.s['odyssey-001'].n === 2, r);
-r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '0c', n: 2, u: 4, p: 9, t: 200 }, 'iliad-001': { r: '1', n: 1, u: 2, p: 0, t: 150 } }, d: { '2026-12-06': { 'G|O': 2 }, '2026-12-07': { 'G|O': 4 } }, g: { 'G|O': { del: 1, made: 40 } }, off: { 'G|I': 5 }, last: { id: 'iliad-001', t: 150 } } });
+r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '0c', n: 2, u: 4, p: 9, t: 200, f: '2026-12-06' }, 'iliad-001': { r: '1', n: 1, u: 2, p: 0, t: 150 } }, d: { '2026-12-06': { 'G|O': 2 }, '2026-12-07': { 'G|O': 4 } }, g: { 'G|O': { del: 1, made: 40 } }, off: { 'G|I': 5 }, last: { id: 'iliad-001', t: 150 } } });
 const m = r.body.data;
-ok('progress merged', m.s['odyssey-001'].r === '3c' && m.s['odyssey-001'].n === 4 && m.s['odyssey-001'].p === 9 && m.s['iliad-001'] && m.d['2026-12-06']['G|O'] === 3 && m.d['2026-12-07']['G|O'] === 4 && m.g['G|O'].kind === 'date' && m.off['G|I'] === 5 && m.last.id === 'iliad-001', m);
+ok('progress merged', m.s['odyssey-001'].f === '2026-12-06' && m.s['odyssey-001'].r === '3c' && m.s['odyssey-001'].n === 4 && m.s['odyssey-001'].p === 9 && m.s['iliad-001'] && m.d['2026-12-06']['G|O'] === 3 && m.d['2026-12-07']['G|O'] === 4 && m.g['G|O'].kind === 'date' && m.off['G|I'] === 5 && m.last.id === 'iliad-001', m);
 console.log(`${pass} passed, ${fail} failed`);

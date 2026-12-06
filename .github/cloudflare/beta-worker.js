@@ -344,6 +344,7 @@ function rpMerge(a, b){
     if (!x || !y) { out.s[id] = Object.assign({}, x || y); return; }
     const newer = (y.t || 0) > (x.t || 0) ? y : x, r = bmOr(x.r || '', y.r || '');
     out.s[id] = { r, n: bmCount(r), u: Math.max(x.u || 0, y.u || 0), p: newer.p, t: Math.max(x.t || 0, y.t || 0) };
+    const f = [x.f, y.f].filter(Boolean).sort()[0]; if (f) out.s[id].f = f;   // day the part was finished
   });
   [a.d || {}, b.d || {}].forEach(d => Object.keys(d).forEach(day => {
     const o = out.d[day] || (out.d[day] = {});

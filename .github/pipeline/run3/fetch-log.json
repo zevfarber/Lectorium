@@ -5068,5 +5068,39 @@
   "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
   "at": "2026-12-06T09:26:33Z",
   "status": 404
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T09:39:36Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T09:39:37Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-06T09:39:38Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_hocr_searchtext.txt.gz",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_hocr_searchtext.txt.gz",
+  "at": "2026-12-06T09:39:40Z",
+  "status": 200,
+  "bytes": 937370,
+  "sha256": "29438f3fa50b83f927baa17865a304cc1828ab41687bea5811db689d176c610d"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_hocr_pageindex.json.gz",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_hocr_pageindex.json.gz",
+  "at": "2026-12-06T09:39:45Z",
+  "status": 200,
+  "bytes": 14726,
+  "sha256": "af33f3b98a0698d3e0b8122b9a88135e493a45054135d873319f37f8f40392a1"
  }
 ]

@@ -1,7 +1,7 @@
 # Draft packet — kalpasutra-003: Śakra sees the embryo and praises the Jinas (Jacobi pp. 36–38)
 
 Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.
-229 novel forms (novel-forms.json), 45 known (known-forms.json — reuse their glosses).
+228 novel forms (novel-forms.json), 45 known (known-forms.json — reuse their glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

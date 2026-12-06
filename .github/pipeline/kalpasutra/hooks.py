@@ -129,8 +129,8 @@ def words_of(t):
             while k + 1 < len(toks):
                 # an elision mark (ih’ eva) or a consonant ending before the next word (jogam uvāgaeṇaṃ) joins them;
                 # a ’ that closes an open ‘quotation’ does not
-                if raw.endswith('’') and depth > 0:
-                    depth -= 1
+                if raw.endswith('’') and depth > 0 and not (re.match(r'[aāiīuūeo]', toks[k + 1]) and not re.search(r'[.,;:?!]’$', raw)):
+                    depth -= 1    # a ’ inside a quotation closes it unless it stands bare before a vowel (jah’ eyaṃ: elision)
                     break
                 if not (raw.endswith('’') or re.search(r'[kgcjṭḍtdpbmnyrlvsh]$', raw)):
                     break

@@ -1021,5 +1021,25 @@
   "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0004.tif/0,800,2808,2500/1400,/0/default.jpg",
   "dest": ".github/pipeline/run3/probe/chunhyang-0004-left-test.jpg",
   "note": "Chunhyang: test crop size/legibility"
+ },
+ {
+  "url": "https://archive.org/download/kalpastraofbha00bhad/kalpastraofbha00bhad_djvu.txt",
+  "dest": ".github/pipeline/kalpasutra/source/raw/kalpastraofbha00bhad_djvu.txt",
+  "note": "Kalpasutra: OCR of another scan of Jacobi 1879, working draft for the establish step (never adopted without the Wellcome image)"
+ },
+ {
+  "url": "https://archive.org/metadata/kalpastraofbha00bhad",
+  "dest": ".github/pipeline/run3/probe/ia-kalpastraofbha00bhad.json",
+  "note": ""
+ },
+ {
+  "url": "https://archive.org/download/kalpastrabhadra00jacogoog/kalpastrabhadra00jacogoog_djvu.txt",
+  "dest": ".github/pipeline/kalpasutra/source/raw/kalpastrabhadra00jacogoog_djvu.txt",
+  "note": "Kalpasutra: OCR of another scan of Jacobi 1879, working draft for the establish step (never adopted without the Wellcome image)"
+ },
+ {
+  "url": "https://archive.org/metadata/kalpastrabhadra00jacogoog",
+  "dest": ".github/pipeline/run3/probe/ia-kalpastrabhadra00jacogoog.json",
+  "note": ""
  }
 ]

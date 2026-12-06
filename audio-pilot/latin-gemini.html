@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latin voices — Google's new Latin voice against the current one</title>
+<style>
+:root{--bg:#faf8f3;--fg:#222;--muted:#6b665c;--line:#e3ddd0;--accent:#7a5c2e}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1b19;--fg:#ece8df;--muted:#a39d90;--line:#35322c;--accent:#d2ac6a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.45rem;margin:0 0 4px}h2{font-size:1.1rem;margin:26px 0 6px}.sub{color:var(--muted);margin:0 0 12px}
+.u{border-top:1px solid var(--line);padding:12px 0}.g{font-size:1.1rem;white-space:pre-line}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0}.row span{width:250px;color:var(--muted);font-size:.85rem}
+audio{height:32px;max-width:100%;flex:1;min-width:200px}
+</style></head><body><main>
+<h1>Voices for Latin: the current voice and Google's new Latin voice</h1>
+<p class="sub">The current voice is a German voice told how to say each word, sound by sound. The new one (Google's
+"Gemini" voices) lists Latin as a language and is told, in plain words, to read restored Classical Latin with the long
+vowels held. Each new voice reads two versions of the text: as the edition prints it, and with the long vowels marked.</p>
+<div id="list">Loading…</div>
+</main><script>
+const AUDIO = 'https://lectorium-audio.lectorium.workers.dev/';
+const TITLES = {ovid: "Ovid, Metamorphoses I.1–4", virgil: "Virgil, Aeneid I.1–4"};
+const NAME = s => {
+  const [m, v, t] = s.split('__');
+  return (m.includes('pro') ? 'New voice, Pro' : 'New voice, Flash') + ' · ' + (v === 'Charon' ? 'man' : 'woman') +
+         ' · ' + (t === 'macrons' ? 'long vowels marked' : 'plain text');
+};
+const row = (label, src) => '<div class="row"><span>' + label + '</span><audio controls preload="none" src="' + src + '"></audio></div>';
+(async () => {
+  const log = await fetch('latin-gemini/log.json', {cache: 'no-cache'}).then(r => r.json());
+  const ok = log.requests.filter(r => r.ok);
+  const dirs = [...new Set(ok.map(r => r.model + '__' + r.voice + '__' + r.text))];
+  const L = document.getElementById('list'); L.innerHTML = '';
+  if (!ok.length) { L.textContent = 'Google refused every request: ' + (log.requests[0] || {errors: []}).errors.join(' | '); return; }
+  for (const w of ['ovid', 'virgil']) {
+    const h = document.createElement('h2'); h.textContent = TITLES[w]; L.appendChild(h);
+    const whole = document.createElement('div'); whole.className = 'u';
+    whole.innerHTML = '<div class="g"></div>' +
+      (w === 'ovid' ? row('Current voice (on the site now)', AUDIO + 'audio/ovid-met-001/0.mp3')
+                    : log.plain.virgil.map((_, n) => row('Current voice, line ' + (n + 1) + ' (October sample)', 'latin/de-DE-Wavenet-B/virgil-' + n + '.mp3')).join('')) +
+      dirs.filter(d => ok.some(r => (r.model + '__' + r.voice + '__' + r.text) === d && r.file === w + '.mp3'))
+          .map(d => row(NAME(d), 'latin-gemini/' + d + '/' + w + '.mp3')).join('');
+    whole.querySelector('.g').textContent = log.macrons[w].join('\n');
+    L.appendChild(whole);
+    const p = document.createElement('p'); p.className = 'sub'; p.textContent = 'Line by line:'; L.appendChild(p);
+    log.macrons[w].forEach((t, n) => {
+      const d = document.createElement('div'); d.className = 'u';
+      d.innerHTML = '<div class="g"></div>' + dirs.filter(x => ok.some(r => (r.model + '__' + r.voice + '__' + r.text) === x && r.file === w + '-' + n + '.mp3'))
+        .map(x => row(NAME(x), 'latin-gemini/' + x + '/' + w + '-' + n + '.mp3')).join('');
+      d.querySelector('.g').textContent = t; L.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

@@ -9,7 +9,7 @@ restored Classical pronunciation, normal word stress, long vowels held.
 Writes audio-pilot/latin-gemini/<model>__<voice>__<text>/<work>[-<n>].mp3 and log.json (every request,
 with Google's error text when one is refused). Env: GOOGLE_TTS_KEY.
 """
-import base64, json, os, sys, time, urllib.request, urllib.error
+import base64, json, os, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
 KEY = os.environ["GOOGLE_TTS_KEY"]
 OUT = "audio-pilot/latin-gemini"
@@ -30,7 +30,7 @@ PROMPT = ("Read this Latin poetry aloud in the restored Classical pronunciation 
           "scholar reading to students.")
 MODELS = ["gemini-2.5-pro-tts", "gemini-2.5-flash-tts"]
 VOICES = ["Charon", "Kore"]
-LANGS = ["la-VA", "la"]
+LANGS = ["la-VA"]
 
 
 def synth(model, voice, text):
@@ -49,6 +49,29 @@ def synth(model, voice, text):
                 errs.append(f"{ver} {lang}: {e.code} {e.read().decode(errors='replace')[:300]}")
             except Exception as e:
                 errs.append(f"{ver} {lang}: {e}")
+    # Route 2: the Gemini API itself (generativelanguage), which takes the same kind of key
+    gm = {"gemini-2.5-pro-tts": "gemini-2.5-pro-preview-tts", "gemini-2.5-flash-tts": "gemini-2.5-flash-preview-tts"}.get(model, model)
+    body = {"contents": [{"parts": [{"text": PROMPT + "\n\n" + text}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{gm}:generateContent?key={KEY}",
+                                 data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            part = json.load(r)["candidates"][0]["content"]["parts"][0]["inlineData"]
+        pcm = base64.b64decode(part["data"])
+        rate = 24000
+        m = __import__("re").search(r"rate=(\d+)", part.get("mimeType", ""))
+        if m:
+            rate = int(m.group(1))
+        with tempfile.NamedTemporaryFile(suffix=".mp3") as f:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "-",
+                            "-b:a", "64k", f.name], input=pcm, check=True)
+            return open(f.name, "rb").read(), "gemini-api " + gm, errs
+    except urllib.error.HTTPError as e:
+        errs.append(f"gemini-api {gm}: {e.code} {e.read().decode(errors='replace')[:400]}")
+    except Exception as e:
+        errs.append(f"gemini-api {gm}: {e}")
     return None, None, errs
 
 

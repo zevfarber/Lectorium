@@ -141,3 +141,11 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
 
 - 2026-12-05 · arda-wiraz-018 · §58.2 Haug *yezderûnd* (italic in his print): the type shows y + a sign Haug reads z + the letters of YBLWNd. Not identified with confidence, so written in small letters `yzblwnd` and read kašēnd(?) 'they drag' from the sense and kašān just before; the note names barēnd 'they carry' as the other possibility. No table entry. Open until someone settles the word-sign.
+
+## arda-wiraz-019 (2026-12-06)
+- §63.7 Haug *sarîtûntanŏ*: not identified as a word-sign with confidence. Written in small letters `slytwntn'` as his Roman gives it, read gādan (?) 'to have sex' from the sense; no table entry. Open until someone who reads the type settles it.
+- New word-sign HYMNN- wurrōyistan (Haug hêmnunast, §61.5) identified from the Roman, the type and the sense; added to the table.
+- New words read from Haug's Roman with dictionary defaults, not letter by letter: rōyēn lwyyn (the dictionary has lwdyn; kept after Haug's rûyîn and the settled lwy), brēzan blycn (?), warankāmagīh wln'kʾmkyh, anspās ʾnspʾs, sag-zuwān KLBA-zwbʾn.
+- Final strokes kept where Haug's print has them: dšn' and bylwn' (§60.3) beside dšn (§60.8); ʾsynyn' (§62.2); ʾpʾlwn without stroke (§62.6, Haug avârûn).
+- Uncertain, published with (?): brēzan, lišt, gādan, dād-passoxīh, wad būd ud dāšt (§62.5).
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

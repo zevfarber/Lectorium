@@ -2,7 +2,7 @@
 
 ## Pass 1
 
-Checked: all 46 sentences 60.1–63.8 are each present once, the units hold whole sentences, and the `p` flags follow the pattern of 018 (no flag on the continuation units 60.3, 60.7–8, 61.7, 62.6, 63.7–8). The t/w word counts are equal in every unit. Every `w` group was checked against Haug's Roman and the settled list. The new words were checked against the type on n189–n193. Haug's italics and footnotes were checked on the pages: 61.2 is in italics and "P. om."; 61.6 has "H18 hû sipâs"; 63.6 has "H18 adds hend"; and the variants show that the final strokes of 60.3 dashinô and bîrûnŏ are Haug's print. The notes' claims about those footnotes are right.
+Checked: all 31 sentences (60.1–60.8, 61.1–61.7, 62.1–62.6, 63.1–63.8) are each present once, the units hold whole sentences, and the `p` flags follow the pattern of 018 (no flag on the continuation units 60.3, 60.7–8, 61.7, 62.6, 63.7–8). The t/w word counts are equal in every unit. Every `w` group was checked against Haug's Roman and the settled list. The new words were checked against the type on n189–n193. Haug's italics and footnotes were checked on the pages: 61.2 is in italics and "P. om."; 61.6 has "H18 hû sipâs"; 63.6 has "H18 adds hend"; and the variants show that the final strokes of 60.3 dashinô and bîrûnŏ are Haug's print. The notes' claims about those footnotes are right.
 
 ### Changes
 - 60.3 · t, l, i, n · major · The note said that ōy "stands without ī as 'his'". That is wrong grammar: the possessive needs ī ōy, as in §32.1 (pāy-ē ī dašn ī ōy). Here ōy picks up pāy-ē ī dašn again as the subject of ēstād. `l` had "(of) him" and `i` had "his right". · Added a comma in t ("Pāy-ē ī dašn, ōy bērōn …"). `l` now reads "A-foot that (is the) right, that-one outside …", `i` "One foot, the right one, stayed outside", and the note is rewritten.
@@ -33,3 +33,32 @@ Checked: all 46 sentences 60.1–63.8 are each present once, the units hold whol
 - 60.7 `i` "became an instrument of sin" for bazag-kar būd: a little free, but within range. Left.
 - 63.6 `i` "her own husband and master" also appears in Haug's English. Left: it is the only natural English for šōy ud sālār ī xwēš, and "husband and master" is the house rendering of šōy ud sālār (§13.8, §26.5).
 - 60.5 note quoting Haug's footnote alternative ('with the lust of the living'): left. It reports Haug's reading in a note, not in `l` or `i`.
+
+## Pass 2
+
+I re-read units.json from start to end and ran all the pass-1 checks again. Every `t` form not already entered has an entry in gloss.json (computed by script: none missing, none extra, none duplicating an entered form). Every unit still has equal t/w word counts.
+
+### Changes
+- 60.7–8 · i · major · "but with that right foot" is Haug's English word for word ("But with that right foot"). · Changed to "yet with that foot, the right one, he had beaten …".
+- 62.1–2 · i · major · "with an iron comb" is Haug's phrase ("with an iron comb"). · Changed to "with a comb of iron", as in the published §51.1 `i`.
+- gloss.json · rīd · major · The present stem "rīd-" is invented: it is the past stem, and the infinitive is rīdan. I am not sure enough of the true present stem to give one. · Stem dropped: "rīdan — to void excrement, shit (past: 'shat')".
+- 60.1–2 · l · minor · "brazen" is Haug's word ("a brazen caldron") and does not match the "of-iron" of §62.2 `l`. · Changed to "a-cauldron that (is) of-brass".
+- about · style · "a wife who despised her husband" reused Haug's verb after it was taken out of §62.5 `i`. · Changed to "looked down on her husband".
+- review.md, Pass 1 · style · The sentence count was wrong (46). · Corrected to 31 (60.1–60.8, 61.1–61.7, 62.1–62.6, 63.1–63.8).
+
+### Gloss entries confirmed
+- ōbārdan, ōbār- 'to swallow': confirmed, the standard infinitive and present stem.
+- ārāstan, ārāy- 'to adorn': confirmed.
+- nihānīhā from nihān 'hidden, secret' with the adverb ending -īhā: confirmed.
+- wurrōyistan, wurrōy- 'to believe': confirmed.
+- puxtan, paz- with pazēnd as present 3 pl.: confirmed; it agrees with the base entry for puxt.
+- gādan(?): no present stem is given, and the (?) is kept on the word and the sense. This is right, since the reading is uncertain (see pass 1).
+- brēzan(?) and brēzan-ē: the (?) is kept. The "perhaps from the stem of 'to roast'" is phrased in general terms and left.
+- andōxt: the noun from the past stem of andōxtan. The entry is general. Left.
+- anspās, warankāmagīh, abārōnīhā, šōy-ōmand, bazag-kar, wak, mōr, xrafstarīhā, garm, sag-zuwān, aburd-framānīh, dīg, dīg-ē, rōyēn: lemma, sense and grammar labels are right. No entry gives letters or spellings, and none is pinned to a line.
+- Broadenings: kard and andar copy the old glossary-base entries whole, followed by " · ". Both new senses are used in this part: kard ēstēd 'has been put' (§60.2) and andar šōy 'toward the husband' (§63.6). Both are justified.
+
+### Refused
+- dīg-ē is formatted "dīg + -ē — a cauldron", where base has "mard-ē — a man (mard 'man' + indefinite -ē)". The base already varies (zan-ē is "zan — woman (with -ē …)"), and the entry is clear. Left.
+- 60.3 `i` "One foot, the right one": the only overlap with Haug is "One foot", which cannot be avoided. Left.
+- 61.1–2 `i` "the souls of the wicked who swallowed": this is the standard rendering of ruwān ī druwandān across the published parts, not borrowed wording. Left.

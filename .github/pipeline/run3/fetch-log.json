@@ -2202,5 +2202,73 @@
   "status": 200,
   "bytes": 42599,
   "sha256": "47b4019b04d3525b147dc366e743b1fb27209cf10e09302e63d798b03c82d0dd"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T08:29:07Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T08:29:09Z",
+  "status": 404
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0001.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0001-spread.jpg",
+  "at": "2026-12-06T08:29:10Z",
+  "status": 200,
+  "bytes": 118628,
+  "sha256": "00c01dea81611313c87ddbcbcf96ac74ac6d72ee77356c50038cff27fce7e4f2"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0002.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0002-spread.jpg",
+  "at": "2026-12-06T08:29:14Z",
+  "status": 200,
+  "bytes": 172362,
+  "sha256": "4f2daf72db9ff98eb10d4db77e0552fe960c19ac0d0e17554ea1088f3dcaf5ce"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0004.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0004-spread.jpg",
+  "at": "2026-12-06T08:29:17Z",
+  "status": 200,
+  "bytes": 235539,
+  "sha256": "fe41f5582acbb673eb4709f6e864e89bd87a5ed55649d28b996044a9c0c72170"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0040.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0040-spread.jpg",
+  "at": "2026-12-06T08:29:21Z",
+  "status": 200,
+  "bytes": 239169,
+  "sha256": "e44ccc1a5434003313153a8fcd32373a8647ee9c17d5a88a31af88b5d8497188"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0086.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0086-spread.jpg",
+  "at": "2026-12-06T08:29:24Z",
+  "status": 200,
+  "bytes": 164953,
+  "sha256": "6ecd968ee342eb5b92d058d8d4530c85202ab3611bf5a70f47e5f85989311b68"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0087.tif/full/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0087-spread.jpg",
+  "at": "2026-12-06T08:29:27Z",
+  "status": 200,
+  "bytes": 102641,
+  "sha256": "e7858a6c946749160f109da67fb6734078cf0748dac0e20e2c9855d7a06e8a63"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0004.tif/info.json",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0004-info.json",
+  "at": "2026-12-06T08:29:31Z",
+  "status": 200,
+  "bytes": 884,
+  "sha256": "5c54a740bb904325919d1f3b2cd7368f485be6d6b06be21c3f26a260ce927df5"
  }
 ]

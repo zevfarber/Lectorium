@@ -39,3 +39,10 @@ Crops of three columns by a third of the page height are legible enough to see t
 ## Audio
 Standard modern Korean (Seoul), reading `say`. Voice: resolved by the first build (Chirp 3 HD first); for Zev to
 judge by ear.
+
+## Run 3 (from 2026-12-06)
+Zev chose Chunhyang for Run 3, after the Kalpasūtra. 42 parts (002–043) of four scan pages each; see runbook.md,
+hooks.py and parts.json. Page crops are in source/pages/ (NNNN-R / NNNN-L = right / left page of scan image NNNN,
+1600 px wide). The scan holds both volumes; volume 2 starts again at leaf 1, so the establish firing reads the
+leaf numbers from the margins and writes them as "II 3b–5a" in volume 2. Glossary forms so far: source/forms.json
+(seeded from the pilot). Old letters may be written in the shorthand {X} (hooks.py): {하} = ᄒᆞ, {해} = ᄒᆡ.

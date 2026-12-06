@@ -1,0 +1,58 @@
+name: Pin trials
+
+# Tries other IPA pins for the words the sound-by-sound listener flags most often, and lets the listener
+# judge them (.github/listen/pin_trial.py, list in .github/listen/pin-trials.json). Results and trial clips
+# go to the `listen-results` branch (phoneme/PIN-TRIALS.md); the site on main is never touched.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/listen/pin-trials.json'
+      - '.github/listen/pin_trial.py'
+      - '.github/workflows/pin-trial.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listen-phoneme
+  cancel-in-progress: false
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /*.json
+            /audio/_off.json
+          sparse-checkout-cone-mode: false
+      - name: Checkout results branch
+        run: |
+          git config --global user.name "lectorium-listener"
+          git config --global user.email "listener@users.noreply.github.com"
+          git clone --depth 1 --branch listen-results \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ../results
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: wav2vec2-xlsr-53-espeak-cv-ft
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
+          python3 -m pip install --quiet transformers phonemizer numpy
+      - name: Trials
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: python3 .github/listen/pin_trial.py --results ../results --clips 3

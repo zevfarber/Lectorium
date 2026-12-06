@@ -31,10 +31,10 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - name: Checkout main without the clips
         uses: actions/checkout@v4
@@ -60,6 +60,30 @@ jobs:
         with:
           path: .
 
+      # GitHub Pages now and then refuses a deployment for a moment ("Deployment failed, try again
+      # later", or the artifact lookup fails). The next run always got through, but each refusal
+      # failed the run and sent a failure email. So: try up to three times, waiting in between;
+      # the run fails only if all three are refused.
       - name: Deploy
-        id: deployment
+        id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before the second try
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy (second try)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before the third try
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 180
+
+      - name: Deploy (third try)
+        id: deploy3
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4

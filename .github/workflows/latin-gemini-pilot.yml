@@ -1,0 +1,40 @@
+name: Latin Gemini voice pilot
+
+# Pilot only, 2026-12-06: Google's Gemini voices (which list Latin) reading Ovid Met. I.1-4 and Virgil
+# Aen. I.1-4, for comparison by ear with the current Latin voice. Runs when its script changes, or by hand.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/latin_gemini_pilot.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  latin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github
+            audio-pilot
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Synthesize
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: python3 .github/scripts/latin_gemini_pilot.py
+      - name: Commit
+        run: |
+          git config user.name "lectorium-audio-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add audio-pilot/latin-gemini
+          git diff --cached --quiet && exit 0
+          git commit -m "Latin Gemini voice pilot clips [skip ci]"
+          for a in 1 2 3 4 5; do git push && exit 0; git pull --rebase origin main; sleep $((a*5)); done
+          exit 1

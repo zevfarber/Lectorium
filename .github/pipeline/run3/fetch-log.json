@@ -5102,5 +5102,79 @@
   "status": 200,
   "bytes": 14726,
   "sha256": "af33f3b98a0698d3e0b8122b9a88135e493a45054135d873319f37f8f40392a1"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T09:42:22Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T09:42:23Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-06T09:42:25Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n460.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0460.jpg",
+  "at": "2026-12-06T09:42:27Z",
+  "status": 200,
+  "bytes": 905955,
+  "sha256": "c79d021fdb0c1896ac4d44e266590d866b18fce4e5d2a30bb9a116965857d614"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n461.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0461.jpg",
+  "at": "2026-12-06T09:42:30Z",
+  "status": 200,
+  "bytes": 856862,
+  "sha256": "aae41b286873b49932306b3c59f2af41ef91a20f56710ec0e6b5463947dd7f8b"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n462.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0462.jpg",
+  "at": "2026-12-06T09:42:32Z",
+  "status": 200,
+  "bytes": 926030,
+  "sha256": "8366d67788b4315f70805cef4de7c69557cdaec2f97273488e761f8489fff934"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n463.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0463.jpg",
+  "at": "2026-12-06T09:42:35Z",
+  "status": 200,
+  "bytes": 857228,
+  "sha256": "06a33e106661975b81190ebd9de53f2cdabbfcba8271c149ad782bf788c845cd"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n464.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0464.jpg",
+  "at": "2026-12-06T09:42:38Z",
+  "status": 200,
+  "bytes": 884393,
+  "sha256": "6dfab26be8613a8902a1782887a704b0f6c5ef2cbadfb312f474c1aea1ad57df"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n465.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0465.jpg",
+  "at": "2026-12-06T09:42:40Z",
+  "status": 200,
+  "bytes": 848171,
+  "sha256": "3e7a5a29bf01bb761970bb9e6db8a305c85cf2256160685e0486f37d7e0f43e3"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n461_w1600.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/probe/n0461_w1600.jpg",
+  "at": "2026-12-06T09:42:43Z",
+  "status": 200,
+  "bytes": 856862,
+  "sha256": "aae41b286873b49932306b3c59f2af41ef91a20f56710ec0e6b5463947dd7f8b"
  }
 ]

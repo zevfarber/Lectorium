@@ -4,9 +4,12 @@ restricted to the phoneme set Google's de-DE Neural2 voice accepts (claude/norse
 
 Honest limits of the carrier, stated once in each text's `source`:
 - pitch accent is rendered as stress on the accented syllable;
-- vowel length survives only as quality contrast (ε e / η ɛ, ο o / ω ɔ, short ɪ ʏ a / long iː y aː);
+- vowel length survives only as quality contrast (ο o / ω ɔ, short ɪ ʏ a / long iː y aː); ε and η are both
+  pinned ɛ since 2026-12-06 (Zev's choice by ear): the German voice read a pinned e close to i, and the
+  sound-by-sound listener scored 25 of 25 test lines better with ɛ (pin trials, listen-results phoneme/);
+  a long ɛː for η, tried the same day, scored worse, so ε and η now sound alike;
   α ι υ count as long only where the text shows it (circumflex, iota subscript); unmarked they read short;
-- ει merges with ε as [e], ου is [u];
+- ει merges with ε, ου is [u];
 - geminate consonants are read single;
 - ASPIRATES: φ θ χ are written stop + full [h] (ph th kh). The voice REJECTS the ʰ diacritic outright —
   every word containing it came back as the fallback text (found 2026-09-29: 120/120 aspirated words in
@@ -47,19 +50,19 @@ def ipa(word):
         if t=='V':
             long_ = CIRC in m or ISUB in m or MAC in m
             if b=='α': v='aː' if long_ else 'a'
-            elif b=='ε': v='e'
+            elif b=='ε': v='ɛ'      # 2026-12-06: was 'e'; the German voice read pinned e close to i (listener: 25/25 lines better)
             elif b=='η': v='ɛ'
             elif b=='ι': v='iː' if long_ else 'ɪ'
             elif b=='ο': v='o'
             elif b=='ω': v='ɔ'
             elif b=='υ': v='y' if long_ else 'ʏ'
             elif b=='αι': v='aɪ'
-            elif b=='ει': v='e'
+            elif b=='ει': v='ɛ'
             elif b=='οι': v='ɔʏ'
             elif b=='ου': v='u'
             elif b=='υι': v='ʏj'
             elif b=='αυ': v='aʊ'
-            elif b=='ευ': v='eʊ'
+            elif b=='ευ': v='ɛʊ'
             elif b=='ηυ': v='ɛʊ'
             elif b=='ου': v='u'
             else: v='o'

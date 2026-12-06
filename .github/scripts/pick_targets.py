@@ -39,6 +39,46 @@ def _priority(sid):
     return next((n for n, p in enumerate(MISSING_PRIORITY) if sid.startswith(p)), len(MISSING_PRIORITY))
 
 
+# Re-voicing after a change to a language's pins (2026-12-06: Greek short e, Zev's yes). The daily sweep also
+# takes up to REVOICE_PER_RUN stories of these works whose recorded clip texts differ from what the pins give
+# now; build_pinned.py re-makes only the changed clips, within the monthly budget and the daily pace. Empty the
+# list once the sweep reports none stale.
+REVOICE = ("odyssey-", "aesop-")
+REVOICE_PER_RUN = 25
+
+
+def pinned_stale(limit):
+    """Stories of REVOICE works with audio whose texts.json no longer matches the current pins."""
+    if not REVOICE:
+        return []
+    try:
+        import build_pinned as BP
+    except Exception as e:  # noqa: BLE001
+        print("re-voice check skipped:", e)
+        return []
+    out, mods = [], {}
+    for f in sorted(os.listdir("."), key=lambda x: _order(x[:-5])):
+        if not (f.endswith(".json") and f.startswith(REVOICE)):
+            continue
+        sid = f[:-5]
+        tf = os.path.join("audio", sid, "texts.json")
+        if not os.path.exists(tf):
+            continue
+        try:
+            story = json.load(open(f, encoding="utf-8"))
+            cfg = BP.PINNED[story["language"]]
+            G = mods.setdefault(cfg["module"], __import__(cfg["module"]))
+            prev = json.load(open(tf, encoding="utf-8"))
+            if any(prev.get(str(i)) != BP._key(BP.sentence_input(s, G, cfg)) for i, s in enumerate(story["sentences"])):
+                out.append(sid)
+        except Exception as e:  # noqa: BLE001
+            print("re-voice check failed for %s: %s" % (sid, e))
+        if len(out) >= limit:
+            break
+    print("re-voice: %d stale story/ies taken this run%s" % (len(out), " (more wait)" if len(out) >= limit else ""))
+    return out
+
+
 def _order(sid):
     """Sort key: priority group, then id — except that Beowulf goes in poem order (the prologue first;
     by id alone it would sort after fitt 43)."""
@@ -293,6 +333,7 @@ def main():
         greek = [x for x in ids[len(head):] if x.startswith(("aesop-", "odyssey-"))][:GREEK_ALONGSIDE]
         oe = [x for x in ids[len(head):] if x.startswith("beowulf-")][:BEOWULF_ALONGSIDE]
         ids = head + greek + oe
+        ids += [x for x in pinned_stale(REVOICE_PER_RUN) if x not in ids]
     elif dispatch:
         _DISPATCH_OK.update(PINNED_AUTO)
         name = dispatch[:-5] if dispatch.endswith(".json") else dispatch

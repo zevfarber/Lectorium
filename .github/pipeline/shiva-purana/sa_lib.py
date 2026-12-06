@@ -56,3 +56,7 @@ def tokens(line):
             continue
         out.append((core, tail))
     return out
+
+
+def to_dev_num(n):
+    return str(n).translate(str.maketrans('0123456789', '०१२३४५६७८९'))

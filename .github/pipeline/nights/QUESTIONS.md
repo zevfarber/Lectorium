@@ -2995,3 +2995,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 5): P1105L17 عبيدة→عبيده and P1105L18 حملوة→حملوه (ة for the pronoun ه); P1105L23 الكمل→الكسل (flagged by the transcribing run); P1106L01 وضار→وصار; P1106L15 الي→اني.
 - Kept as printed with a note (doubtful or the print's habit): جاو به read jāʾū bihi 'what they have brought' (possibly a slip for جاء); بضبية (ض for ظ, read ẓabya; transliterated as printed, as Night 106 does); فقال at P1106L17 where the first-person narrator would say فقلت; run-together كلواحد, خيرلك, اريدان and split قيود هم; و / هي across the line break; تامريني; رؤسهم.
 - Quotation marks: Abū Muḥammad's narration is reopened with ‘ at the second unit (the review's fix), closed and reopened around قال ابو محمد, and left open at the dawn formula, as in Night 301. Nothing waits on the owner.
+
+## PDF 1132–1139 (pp. 1110–1117, transcribed 2026-12-06, unattended)
+- **Running header read as body line 1** on PDF 1134, 1135, 1137 and 1138 (`header 0, body 23–24` in the OCR output). The run saw it, told both passes to skip crop line01, and the line counts of the two passes agree on every page. Another sign for whoever next touches `nights_ocr.py`: the header detector misses as well as over-counts. Nothing waits on the owner.
+- Night label P1110L13 (Night 304) set `h` by the run to match archive practice; neither pass had flagged it.
+- Likely print slips, archived as printed for the publishing run (misprint rule): P1112L07 اجل (for اجد, لعلّي اجد لها بابا — the same slip as P1097L09); P1114L07 علّ (for عدّ, ما لا يحيط به عدّ); P1114L21 غلى line-final (for على, يا صالح على التسعمائة الف). P1114L20 با غلى is bi-aghlā, not a slip. P1111L14 واوقفوني (ق read, low dot).
+- Low-confidence verdicts: P1114L15 سِرّ (mark over ر read as shadda, could be sukūn); P1114L21 غلى. Spacing kept as printed: الّاانه (P1117L14), السعيدانه, عيّنهالي.

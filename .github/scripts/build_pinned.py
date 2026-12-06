@@ -74,7 +74,7 @@ FAMILIES = ("Chirp", "Neural2", "Wavenet", "Standard")
 FREE_CHARS = {"Chirp": 1000000, "Neural2": 1000000, "Wavenet": 4000000, "Standard": 4000000}
 USD_PER_MILLION = {"Chirp": 30.0, "Neural2": 16.0, "Wavenet": 4.0, "Standard": 4.0}   # Wavenet $4/M: matches the Oct and Nov 2026 bills (Zev chose the fix, 2026-12-06)
 MONTHLY_BUDGET_USD = 40.0   # Zev, 2026-10-13: US$40 a month from November 2026
-BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 75.0}   # Oct 2026 $75 (Zev, 10-18); Dec 2026 $75 to catch up (Zev, 12-06)
+BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 105.0}   # Oct 2026 $75 (Zev, 10-18); Dec 2026 $75 to catch up (Zev, 12-06), $105 to also re-voice all Greek (Zev, 12-06 evening)
 # Pacing starts in November 2026: October's raise to $75 is meant to be spent at once on the backlog.
 PACED_FROM = "2026-11"
 

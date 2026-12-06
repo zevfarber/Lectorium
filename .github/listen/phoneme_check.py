@@ -102,6 +102,50 @@ def score(ref_words, heard):
     return round(error_rate(ref, broad(heard)), 3), len(ref)
 
 
+def word_scores(ref_words, heard):
+    """Per word of the request: the share of its broad sounds the recognizer heard differently, from one
+    edit-distance alignment of the whole clip (so a single wrong word stands out even in a long line)."""
+    ref, owner = [], []
+    for k, w in enumerate(ref_words):
+        b = broad(w)
+        ref += b
+        owner += [k] * len(b)
+    hyp = broad(heard)
+    n, m = len(ref), len(hyp)
+    D = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n + 1):
+        D[i][0] = i
+    for j in range(m + 1):
+        D[0][j] = j
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            D[i][j] = min(D[i - 1][j - 1] + (ref[i - 1] != hyp[j - 1]), D[i - 1][j] + 1, D[i][j - 1] + 1)
+    bad = [0.0] * len(ref_words)
+    i, j = n, m
+    while i > 0 or j > 0:
+        if i > 0 and j > 0 and D[i][j] == D[i - 1][j - 1] + (ref[i - 1] != hyp[j - 1]):
+            bad[owner[i - 1]] += ref[i - 1] != hyp[j - 1]
+            i, j = i - 1, j - 1
+        elif i > 0 and D[i][j] == D[i - 1][j] + 1:
+            bad[owner[i - 1]] += 1
+            i -= 1
+        else:
+            if i > 0:
+                bad[owner[i - 1]] += 0.5          # an inserted sound is charged to the word it falls in
+            j -= 1
+    sizes = [max(1, len(broad(w))) for w in ref_words]
+    return [round(min(1.0, b / s), 2) for b, s in zip(bad, sizes)]
+
+
+WORD_FLAG = 0.6      # a word with this share of its sounds wrong (and 3+ sounds) is flagged
+WORD_MIN = 3
+
+
+def flagged_words(ref_words, heard):
+    sc = word_scores(ref_words, heard)
+    return [k for k, (w, x) in enumerate(zip(ref_words, sc)) if x >= WORD_FLAG and len(broad(w)) >= WORD_MIN], sc
+
+
 def stories(lib, langs):
     return [e for e in lib if e.get("language") in langs]
 
@@ -149,11 +193,15 @@ def calibrate(n, results, seed=7):
             alt = [w for w in pool if broad(w) != broad(swapped[k]) and abs(len(w) - len(swapped[k])) <= 3] or pool
             swapped[k] = rnd.choice(alt)
             one_wrong, _ = score(swapped, heard)
+            fl_real, sc_real = flagged_words(words, heard)
+            fl_swap, _ = flagged_words(swapped, heard)
             others = [ws for s2, i2, ws in picked if (s2, i2) != (sid, i)]
             other = min(others, key=lambda ws: abs(len(" ".join(ws)) - len(" ".join(words)))) if others else words
             wrong_clip, _ = score(other, heard)
             rows.append({"lang": lang, "id": sid, "i": i, "n": nref, "words": len(words), "real": real,
                          "one_word_wrong": one_wrong, "wrong_clip": wrong_clip,
+                         "flags_real": [words[x] for x in fl_real], "swap_caught": k in fl_swap,
+                         "word_scores": sc_real,
                          "said": " ".join(words), "heard": heard})
             print(lang, sid, i, real, one_wrong, wrong_clip, flush=True)
     os.makedirs(os.path.join(results, "phoneme"), exist_ok=True)
@@ -164,7 +212,8 @@ def calibrate(n, results, seed=7):
           "Planted mistakes: the same clip scored against its request with one word swapped, and against "
           "another clip's request.", "",
           "| Language | Clips | Real (median / 90th pct) | One word wrong (median) | Whole clip wrong (median) | "
-          "Gain from one wrong word (median) | Catch rate at line |", "|---|---|---|---|---|---|---|"]
+          "Gain from one wrong word (median) | Catch rate at line | One wrong word caught (word check) | Clips with a flagged word (real) |",
+          "|---|---|---|---|---|---|---|---|---|"]
     for lang in PINNED:
         r = [x for x in rows if x["lang"] == lang and "real" in x]
         if not r:
@@ -175,14 +224,15 @@ def calibrate(n, results, seed=7):
         gain = statistics.median(x["one_word_wrong"] - x["real"] for x in r)
         line = p90 + 0.02
         caught = sum(1 for x in r if x["wrong_clip"] > line) / len(r)
-        md.append("| %s | %d | %.2f / %.2f | %.2f | %.2f | %+.3f | whole clip wrong caught %d%% at %.2f |" % (
+        md.append("| %s | %d | %.2f / %.2f | %.2f | %.2f | %+.3f | whole clip wrong caught %d%% at %.2f | %d%% | %d%% |" % (
             lang, len(r), statistics.median(real), p90, statistics.median(x["one_word_wrong"] for x in r),
-            statistics.median(x["wrong_clip"] for x in r), gain, round(100 * caught), line))
+            statistics.median(x["wrong_clip"] for x in r), gain, round(100 * caught), line,
+            round(100 * sum(x["swap_caught"] for x in r) / len(r)), round(100 * sum(bool(x["flags_real"]) for x in r) / len(r))))
     md += ["", "Rows with the largest real score (most likely real faults), per language:", ""]
     for lang in PINNED:
         r = sorted((x for x in rows if x["lang"] == lang and "real" in x), key=lambda x: -x["real"])[:5]
         for x in r:
-            md.append("- %s · %s/%d · %.2f · said: %s · heard: %s" % (lang, x["id"], x["i"], x["real"], x["said"][:160], x["heard"][:160]))
+            md.append("- %s · %s/%d · %.2f · flagged words: %s · said: %s · heard: %s" % (lang, x["id"], x["i"], x["real"], ", ".join(x["flags_real"]) or "none", x["said"][:160], x["heard"][:160]))
     open(os.path.join(results, "phoneme", "CALIBRATION.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     push_results(results, "phoneme listener: calibration (%d clips)" % len(rows))
 
@@ -222,7 +272,9 @@ def sweep(results, shard, shards, minutes, flag):
                 try:
                     row["heard"] = L.hear("audio/%s/%d.mp3" % (sid, i))
                     row["err"], row["n"] = score(words, row["heard"])
-                    row["flag"] = row["err"] > flag
+                    fl, sc = flagged_words(words, row["heard"])
+                    row["words_flagged"] = [words[x] for x in fl]
+                    row["flag"] = row["err"] > flag or bool(fl)
                 except Exception as ex:
                     row["error"] = str(ex)[:300]
             res["clips"][str(i)] = row

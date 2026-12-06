@@ -40,3 +40,16 @@ The glossary will need entries for `pastorem` (if not already a general form), `
 
 None. Medea's killing of her children is one line of allusion (47–48); Damon's threat to leap from a cliff (58–60) is a
 lover's despair in song (no advisory for suicide under the current rules); the love magic is ritual, nothing sexual or graphic.
+
+## Added in review
+
+Two familiar lines whose drafted `i` came close to a well-known version; reworded from the Latin and listed so later
+parts reuse them if Virgil repeats them.
+
+| line | Latin | `l` | `i` | echoes avoided |
+|---|---|---|---|---|
+| Ecl. 8.47–48 | *saevus Amor docuit natorum sanguine matrem / commaculare manus; crudelis tu quoque, mater* | "Savage Love taught with her children's blood a mother / to stain her hands; cruel you too, mother:" | "It was savage Love who schooled a mother to dye her hands in her own children's blood; and you were cruel too, mother:" | "Cruel/Savage Love taught a mother to stain her hands with her children's blood" (the drafted `i`, near-verbatim); "cruel too wert thou, mother". |
+| Ecl. 8.55–56 | *sit Tityrus Orpheus, / Orpheus in silvis, inter delphinas Arion* | "let be Tityrus Orpheus, / Orpheus in the woods, among the dolphins Arion." | "let Tityrus be an Orpheus — Orpheus in the forest, and among the dolphins, Arion." (in this part preceded by "let owls even vie with swans;") | "an Orpheus in the woods, an Arion among the dolphins" (the drafted `i`). The names and the repetition cannot be avoided. |
+
+The review also reworded, for echo, the `i` of 6–8, 14–16, 22–24, 27–28, 37–38, 52–54, 59–60, 64–67, 69–71, 83, 91–93,
+95–96 and 97–99 (not house renderings; see `review.md`). None of the rows above the line was changed.

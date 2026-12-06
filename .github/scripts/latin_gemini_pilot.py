@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pilot only (2026-12-06): Google's Gemini voices, which list Latin (la-VA) as a language, against the
+"""Pilot only (2026-12-06; re-run after the Agent Platform API was enabled): Google's Gemini voices, which list Latin (la-VA) as a language, against the
 current Latin voice (a German WaveNet voice reading IPA pins). For Zev to compare by ear.
 
 Ovid, Metamorphoses I.1-4 and Virgil, Aeneid I.1-4: each passage whole, and line by line. Two texts:

@@ -39,7 +39,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model"
    ]
   },
   {
@@ -52,7 +52,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit:"
    ]
   },
   {
@@ -65,7 +65,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit:"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit:"
    ]
   },
   {
@@ -117,7 +117,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model"
    ]
   },
   {
@@ -130,7 +130,7 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshooter URL or share ",
-    "gemini-api gemini-2.5-pro-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit:"
    ]
   },
   {
@@ -138,12 +138,59 @@
    "voice": "Charon",
    "text": "macrons",
    "file": "ovid.mp3",
-   "ok": false,
-   "via": null,
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "ovid-0.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "ovid-1.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "ovid-2.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "ovid-3.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
    ]
   },
   {
@@ -151,12 +198,60 @@
    "voice": "Charon",
    "text": "macrons",
    "file": "virgil.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "virgil-0.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "virgil-1.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "virgil-2.mp3",
    "ok": false,
    "via": null,
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 'content'"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "macrons",
+   "file": "virgil-3.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
    ]
   },
   {
@@ -164,12 +259,60 @@
    "voice": "Charon",
    "text": "plain",
    "file": "ovid.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "ovid-0.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "ovid-1.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "ovid-2.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "ovid-3.mp3",
    "ok": false,
    "via": null,
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
    ]
   },
   {
@@ -177,12 +320,63 @@
    "voice": "Charon",
    "text": "plain",
    "file": "virgil.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "virgil-0.mp3",
    "ok": false,
    "via": null,
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "virgil-1.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "virgil-2.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Charon",
+   "text": "plain",
+   "file": "virgil-3.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
    ]
   },
   {
@@ -195,7 +389,59 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "ovid-0.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "ovid-1.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "ovid-2.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "ovid-3.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
    ]
   },
   {
@@ -208,7 +454,58 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "virgil-0.mp3",
+   "ok": true,
+   "via": "gemini-api gemini-2.5-flash-preview-tts",
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "virgil-1.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "virgil-2.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "macrons",
+   "file": "virgil-3.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
    ]
   },
   {
@@ -221,7 +518,59 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "ovid-0.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "ovid-1.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "ovid-2.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "ovid-3.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
    ]
   },
   {
@@ -234,7 +583,59 @@
    "errors": [
     "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
     "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
-    "gemini-api gemini-2.5-flash-preview-tts: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \""
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "virgil-0.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "virgil-1.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "virgil-2.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
+   ]
+  },
+  {
+   "model": "gemini-2.5-flash-tts",
+   "voice": "Kore",
+   "text": "plain",
+   "file": "virgil-3.mp3",
+   "ok": false,
+   "via": null,
+   "errors": [
+    "v1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "v1beta1 la-VA: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/626768006904/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troubleshooter URL or shar",
+    "gemini-api gemini-2.5-flash-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model"
    ]
   }
  ]

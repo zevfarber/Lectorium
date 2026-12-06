@@ -12,6 +12,7 @@ with Google's error text when one is refused). Env: GOOGLE_TTS_KEY.
 import base64, json, os, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
 KEY = os.environ["GOOGLE_TTS_KEY"]
+GKEY = os.environ.get("GEMINI_API_KEY") or KEY      # an AI Studio key, for the Gemini API route
 OUT = "audio-pilot/latin-gemini"
 MACRON = {
     "ovid": ["In nova fert animus mūtātās dīcere fōrmās",
@@ -54,7 +55,7 @@ def synth(model, voice, text):
     body = {"contents": [{"parts": [{"text": PROMPT + "\n\n" + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{gm}:generateContent?key={KEY}",
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{gm}:generateContent?key={GKEY}",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=300) as r:

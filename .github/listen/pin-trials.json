@@ -151,7 +151,7 @@
    ]
   }
  ],
- "rules": [
+ "rules_done_2026_12_06": [
   {
    "lang": "Akkadian (Old Babylonian)",
    "name": "akk-tense-iu",
@@ -225,6 +225,40 @@
     [
      "aʊ",
      "a͡ʊ"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "lang": "Ancient Greek",
+   "name": "grc-open-e-long-eta",
+   "subs": [
+    [
+     "ɛ(?![ʊː])",
+     "ɛː"
+    ],
+    [
+     "e(?![ːʊ])",
+     "ɛ"
+    ],
+    [
+     "eʊ",
+     "ɛʊ"
+    ]
+   ]
+  },
+  {
+   "lang": "Ancient Greek",
+   "name": "grc-open-e",
+   "subs": [
+    [
+     "e(?![ːʊ])",
+     "ɛ"
+    ],
+    [
+     "eʊ",
+     "ɛʊ"
     ]
    ]
   }

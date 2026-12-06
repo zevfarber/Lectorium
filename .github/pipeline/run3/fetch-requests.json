@@ -1956,5 +1956,15 @@
   "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
   "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
   "note": "Dhammapada 1855 page numbers"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_hocr_searchtext.txt.gz",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_hocr_searchtext.txt.gz",
+  "note": "Siva Purana OCR page index (to map text to scan pages)"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_hocr_pageindex.json.gz",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_hocr_pageindex.json.gz",
+  "note": "Siva Purana OCR page index (to map text to scan pages)"
  }
 ]

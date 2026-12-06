@@ -1916,5 +1916,35 @@
   "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0086.tif/2600,450,2650,3100/1600,/0/default.jpg",
   "dest": ".github/pipeline/chunhyang/source/pages/0086-R.jpg",
   "note": "Chunhyang page"
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138.pdf",
+  "dest": ".github/pipeline/dhammapada/source/fausboll1900.pdf",
+  "note": "Dhammapada, Fausbøll 2nd ed. (Luzac 1900) scan"
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138_djvu.txt",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1900_djvu.txt",
+  "note": "Dhammapada 1900 OCR (working draft only)"
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1900_page_numbers.json",
+  "note": "Dhammapada 1900 page numbers"
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_djvu.txt",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_djvu.txt",
+  "note": "Dhammapada 1855 OCR (cross-check only)"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_djvu.txt",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_djvu.txt",
+  "note": "Siva Purana, Venkatesvara Press pothi (1906 text, 1955 printing) OCR, working draft only"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_page_numbers.json",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_page_numbers.json",
+  "note": "Siva Purana page numbers"
  }
 ]

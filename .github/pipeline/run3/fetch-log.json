@@ -4982,5 +4982,65 @@
   "status": 200,
   "bytes": 503261,
   "sha256": "3630a23e9df0df86c5d6864b587e59097d0b34ac4f35084d8d7596477c66bd3a"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T09:22:03Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T09:22:04Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138.pdf",
+  "dest": ".github/pipeline/dhammapada/source/fausboll1900.pdf",
+  "at": "2026-12-06T09:22:06Z",
+  "status": 200,
+  "bytes": 3627935,
+  "sha256": "33f5190756548a2b9d3ac44867505f32ca56bd308cd3f03d6f51b67d40210d97"
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138_djvu.txt",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1900_djvu.txt",
+  "at": "2026-12-06T09:22:08Z",
+  "status": 200,
+  "bytes": 157135,
+  "sha256": "322c8e9201a1e5e06338c9d3112ffd817ee2e18a334182181fc5f650af0137b3"
+ },
+ {
+  "url": "https://archive.org/download/india.history.resource.112138/112138_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1900_page_numbers.json",
+  "at": "2026-12-06T09:22:10Z",
+  "status": 200,
+  "bytes": 19447,
+  "sha256": "3aea4939269ce6b03e2ed7d4edf672be8b1c3a9fdc73e23889644eac9c6178a0"
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_djvu.txt",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_djvu.txt",
+  "at": "2026-12-06T09:22:12Z",
+  "status": 200,
+  "bytes": 853013,
+  "sha256": "7fc54f74ba1d3c0e90342f88e85bc5bd8525f9d48261091a852f4c7fea9ffe9e"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_djvu.txt",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_djvu.txt",
+  "at": "2026-12-06T09:22:15Z",
+  "status": 200,
+  "bytes": 3723364,
+  "sha256": "9040275b00f7482f153905b22494a7e9612e71e967a058137fd1e60b66bf0d5c"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/Shri%20Shiva%20Maha%20Puran%20Visweswar%20Samhita%2C%201955%20-%20%20Shri%20Venkateswar%20Press%2C%20Mumbai_page_numbers.json",
+  "dest": ".github/pipeline/shiva-purana/source/raw/venkatesvara_page_numbers.json",
+  "at": "2026-12-06T09:22:18Z",
+  "status": 200,
+  "bytes": 184609,
+  "sha256": "c748ae4ec271c243ada7b5b8cdd431abfca89ae767c348e6620e2f110524dcb4"
  }
 ]

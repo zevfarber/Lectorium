@@ -23,7 +23,7 @@
 | arda-wiraz-017 | Chapters 51–54 · Hell: betrayed trust, broken pacts, the depths | pp. 79–84 | published |
 | arda-wiraz-018 | Chapters 55–59 · Hell: murderers, scoffers, mourners, polluters, a starving child | pp. 84–88 | published |
 | arda-wiraz-019 | Chapters 60–63 · Hell: adulterer, the godless, insolent wives | pp. 88–92 | published |
-| arda-wiraz-020 | Chapters 64–67 · Hell |  | todo |
+| arda-wiraz-020 | Chapters 64–67 · Hell: abortion, hurt parents, slanderers, corrupt governor | pp. 93–97 | established |
 | arda-wiraz-021 | Chapter 68 · Hell |  | todo |
 | arda-wiraz-022 | Chapters 69–73 · Hell |  | todo |
 | arda-wiraz-023 | Chapters 74–77 · Hell |  | todo |

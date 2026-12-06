@@ -3001,3 +3001,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Night label P1110L13 (Night 304) set `h` by the run to match archive practice; neither pass had flagged it.
 - Likely print slips, archived as printed for the publishing run (misprint rule): P1112L07 اجل (for اجد, لعلّي اجد لها بابا — the same slip as P1097L09); P1114L07 علّ (for عدّ, ما لا يحيط به عدّ); P1114L21 غلى line-final (for على, يا صالح على التسعمائة الف). P1114L20 با غلى is bi-aghlā, not a slip. P1111L14 واوقفوني (ق read, low dot).
 - Low-confidence verdicts: P1114L15 سِرّ (mark over ر read as shadda, could be sukūn); P1114L21 غلى. Spacing kept as printed: الّاانه (P1117L14), السعيدانه, عيّنهالي.
+
+## Night 303 (P1107L01–P1110L12, published 2026-12-06, unattended)
+- Library label: `Night 303 · Hārūn al-Rashīd and Abū Muḥammad the Lazy, continued`; title/titleEn as Night 302.
+- Emended (emend.json, 4): P1107L19 طلبة→طلبه (ة for the pronoun ه); P1108L07 الطاسم→الطلسم (as printed at P1108L22, P1109L04); P1108L15 الغروسة→العروسة; P1109L02 قامض→فامض (flagged by the transcribing run).
+- Kept as printed with a note (doubtful or the print's habit): منه / قال له at P1107L16–17 where the first-person narrator would say 'from me' / 'to me'; اقفلوها read uqfulūhā (form I; aqfilūhā possible); اخذِ with its printed kasra, read akhadha; ارله (arā lahu) run together; قطعت read qaṭṭaʿtu (qaṭaʿtu possible); masculine verbs with the snakes as subject; من منذ; القران without hamza in verse; لاتجزع, لايضيع run together.
+- Quotation marks: Abū Muḥammad's narration reopened with ‘ at the second unit and left open at the dawn formula, as in Night 302. Nothing waits on the owner.

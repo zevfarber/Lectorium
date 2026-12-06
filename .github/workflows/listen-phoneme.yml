@@ -1,0 +1,75 @@
+name: Sound-by-sound listener
+
+# The listening check for languages voiced through IPA pins (Ancient Greek, Latin, Old English, Akkadian,
+# Old Norse), started 2026-12-06. A phone recognizer writes down the sounds it hears and they are lined
+# up against the IPA the voice was given (.github/listen/phoneme_check.py). Results go to the
+# `listen-results` branch (phoneme/); the site on main is never touched.
+# .github/listen/phoneme-request.json picks the mode: {"mode": "calibrate", "clips_per_language": N}
+# (planted mistakes, to measure the check) or {"mode": "sweep"} (every clip, four shards).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/listen/phoneme-request.json'
+      - '.github/listen/phoneme_check.py'
+      - '.github/workflows/listen-phoneme.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listen-phoneme
+  cancel-in-progress: false
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /*.json
+            /audio/_off.json
+          sparse-checkout-cone-mode: false
+      - name: Mode
+        id: mode
+        run: |
+          python3 -c "import json;r=json.load(open('.github/listen/phoneme-request.json'));print('mode='+r.get('mode','calibrate'));print('n='+str(r.get('clips_per_language',40)))" >> "$GITHUB_OUTPUT"
+      - name: Checkout results branch
+        if: steps.mode.outputs.mode == 'sweep' || matrix.shard == 0
+        run: |
+          git config --global user.name "lectorium-listener"
+          git config --global user.email "listener@users.noreply.github.com"
+          git clone --depth 1 --branch listen-results \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ../results
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.mode == 'sweep' || matrix.shard == 0
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        if: steps.mode.outputs.mode == 'sweep' || matrix.shard == 0
+        with:
+          path: ~/.cache/huggingface
+          key: wav2vec2-xlsr-53-espeak-cv-ft
+      - name: Install
+        if: steps.mode.outputs.mode == 'sweep' || matrix.shard == 0
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
+          python3 -m pip install --quiet transformers phonemizer numpy
+      - name: Calibrate
+        if: steps.mode.outputs.mode == 'calibrate' && matrix.shard == 0
+        run: python3 .github/listen/phoneme_check.py --results ../results --calibrate ${{ steps.mode.outputs.n }}
+      - name: Sweep
+        if: steps.mode.outputs.mode == 'sweep'
+        run: python3 .github/listen/phoneme_check.py --results ../results --sweep --shard ${{ matrix.shard }} --shards 4 --minutes 320

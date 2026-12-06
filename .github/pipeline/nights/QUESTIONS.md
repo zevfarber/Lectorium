@@ -3050,3 +3050,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Low-confidence verdicts: P1127L13 verse حَيٰوتِيْ (superscript alif read on ي/و); P1133L11 فَلَا (fatha on the lam-alif).
 - Pass 2 for PDF 1152 was rerun: the first agent read only five of 23 crops and took the rest from the Vision draft. The rerun read every crop.
 - Verse on p. 1129 prints sukūn on long ـُو/ـِي and on pausal ة throughout (adjudicator), which accounts for that page's 27 disputes.
+
+## Night 309 (P1124L01–P1126L06, published 2026-12-06, unattended)
+- Library label: `Night 309 · ʿAlī Shār and Zumurrud, continued`.
+- **Lacuna restored.** P1124L21's verse word, archived `بِ[…]سْمِيْ` (the ج lost from the scan's ink), is restored in the reading text as بِجِسْمِيْ, the only reading (the archive is unchanged). Because the tools split the `[…]` marker into ب + سمي, emend.json carries it as two entries (ب→بجسمي, سمي→""). This is the first lacuna a publishing run has restored rather than left as `[…]`; if the owner prefers lacunae always shown, revert the two entries and the word. Nothing waits on the owner.
+- Emended: P1126L02 نفسة→نفسه (ة for the pronoun ه, as earlier nights).
+- Kept as printed with a note (doubtful or the print's forms): مذهب read mudhhib 'remover (of wits)' (madhhab possible); verse اِقْرَنْ (print's pointing); مِرْأَةٌ/مِرْأَتَيْنِ pointed mirʾa for 'mirror'; عَلي; تُبْلَى with long vowel; وتوفّى vocalised active tawaffā (as an earlier night), the note gives Classical tuwuffiya; يقرؤن, شيأ; شهر زاد printed as two words in the dawn formula.
+- Shared glossary corrected deliberately: شَاوِرْ was glossed 'bid'; it is 'consult' (shāwara, III).

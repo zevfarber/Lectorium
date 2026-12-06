@@ -981,5 +981,45 @@
   "url": "https://archive.org/download/papyrus-of-ani-transliteration-e.-a.-wallis-budge/Papyrus%20of%20Ani%20Transliteration%20E.A.%20Wallis%20Budge.pdf",
   "dest": ".github/pipeline/ani/source/raw/budge1895.pdf",
   "note": "Budge, The Papyrus of Ani (1895), interlinear text — Heidelberg UB scan, 553 pages, 84 MB; PDF page = printed page + 164"
+ },
+ {
+  "url": "https://iiif.wellcomecollection.org/pdf/b30094483",
+  "dest": ".github/pipeline/kalpasutra/source/jacobi1879-wellcome.pdf",
+  "note": "Kalpasutra: Jacobi 1879, the whole scan (Wellcome, Public Domain Mark)"
+ },
+ {
+  "url": "https://iiif.wellcomecollection.org/presentation/v2/b30094483",
+  "dest": ".github/pipeline/run3/probe/wellcome-b30094483-manifest.json",
+  "note": "Kalpasutra: IIIF manifest (page image ids, if the PDF is refused)"
+ },
+ {
+  "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+  "dest": ".github/pipeline/run3/probe/gretil-index.html",
+  "note": "Kalpasutra: look for a typed witness of Jacobi's text"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=kalpasutra+OR+kalpas%C3%BBtra+OR+kalpasootra&fl%5B%5D=identifier&fl[]=title&fl[]=date&fl[]=creator&rows=100&output=json",
+  "dest": ".github/pipeline/run3/probe/search-kalpasutra.json",
+  "note": "Kalpasutra: other scans with OCR text"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=chunhyang+OR+%EC%B6%98%ED%96%A5%EC%A0%84+OR+%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&fl%5B%5D=identifier&fl[]=title&fl[]=date&rows=100&output=json",
+  "dest": ".github/pipeline/run3/probe/search-chunhyang.json",
+  "note": "Chunhyang: scans of the Wanpan print"
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "note": "Chunhyang: typed witness?"
+ },
+ {
+  "url": "https://ko.wikisource.org/w/api.php?action=query&list=search&srsearch=%EC%B6%98%ED%96%A5&format=json&srlimit=50",
+  "dest": ".github/pipeline/run3/probe/kowikisource-search-chunhyang.json",
+  "note": "Chunhyang: typed witness search"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0004.tif/0,800,2808,2500/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0004-left-test.jpg",
+  "note": "Chunhyang: test crop size/legibility"
  }
 ]

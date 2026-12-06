@@ -2158,5 +2158,49 @@
   "status": 200,
   "bytes": 314524,
   "sha256": "5b391e5e001e5f018a905f9439dc2a977a8d1381034ca555840e2fa365a369a2"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T08:24:09Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T08:24:10Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/kalpastraofbha00bhad/kalpastraofbha00bhad_djvu.txt",
+  "dest": ".github/pipeline/kalpasutra/source/raw/kalpastraofbha00bhad_djvu.txt",
+  "at": "2026-12-06T08:24:11Z",
+  "status": 200,
+  "bytes": 528369,
+  "sha256": "7b7490cf3fd7d09cc3485ef7ab6986a2aa09cabc73683015b3da8023b060d81f"
+ },
+ {
+  "url": "https://archive.org/metadata/kalpastraofbha00bhad",
+  "dest": ".github/pipeline/run3/probe/ia-kalpastraofbha00bhad.json",
+  "at": "2026-12-06T08:24:20Z",
+  "status": 200,
+  "bytes": 43197,
+  "sha256": "4e26ceb8422a52ec4e4e433ec798a2a191bbfa1a030ded2489cb63f9d8fefc8c"
+ },
+ {
+  "url": "https://archive.org/download/kalpastrabhadra00jacogoog/kalpastrabhadra00jacogoog_djvu.txt",
+  "dest": ".github/pipeline/kalpasutra/source/raw/kalpastrabhadra00jacogoog_djvu.txt",
+  "at": "2026-12-06T08:24:22Z",
+  "status": 200,
+  "bytes": 526364,
+  "sha256": "4d78387b78b3155f899ad023cd7830c929d5ded52e4afd5dc8bb5bb86e4a661b"
+ },
+ {
+  "url": "https://archive.org/metadata/kalpastrabhadra00jacogoog",
+  "dest": ".github/pipeline/run3/probe/ia-kalpastrabhadra00jacogoog.json",
+  "at": "2026-12-06T08:24:26Z",
+  "status": 200,
+  "bytes": 42599,
+  "sha256": "47b4019b04d3525b147dc366e743b1fb27209cf10e09302e63d798b03c82d0dd"
  }
 ]

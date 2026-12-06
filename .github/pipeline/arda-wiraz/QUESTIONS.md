@@ -149,3 +149,10 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - Final strokes kept where Haug's print has them: dšn' and bylwn' (§60.3) beside dšn (§60.8); ʾsynyn' (§62.2); ʾpʾlwn without stroke (§62.6, Haug avârûn).
 - Uncertain, published with (?): brēzan, lišt, gādan, dād-passoxīh, wad būd ud dāšt (§62.5).
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-021 (2026-12-06)
+- §68.23 Haug *hânŏ* identified as the word-sign AHRN any 'other' from his footnote (akharan, Chald. אחרן), the sense and the type on n201; added to the table beside ZKʾy any.
+- §68.14–15 pādixšāy ptʾhšʾy: Haug reads pâḍakhshah, but the last sign matches the y of pādixšāyān (§12.14, n135); `t` follows the letters and the note says so.
+- §68.17 yâîtûnishn: read āwarišn(?) YHYTYWNšn; YATWNšn āmadišn is the other possibility (Haug's manuscripts differ). Open.
+- No advisory on chapter 68 (unlike earlier hell parts): nothing graphic; the beating the wife asks about (§68.18) is said plainly. Decided meanwhile: published without; add one if the owner wants every hell part to carry one.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

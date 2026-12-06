@@ -18,6 +18,7 @@ Order: Hammurabi → Kebra Nagast → Secret History → Mabinogi → Cid → Az
 | king-list | Langdon 1923 | 8 | cuneiform words, signs from the plates |
 | ani | Budge 1895, interlinear text (added 2026-11-16) | 51 (each established first) | Egyptian words, signs read from Budge's type |
 | arda-wiraz (Run 4) | Haug & West 1872 (added 2026-11-18) | 28 (each established first) | Middle Persian: Haug's Roman reading from the page images, the print cut into word images |
+| kalpasutra (added 2026-12-06) | Jacobi 1879, Wellcome scan | 31 (each established first) | Prakrit: Jacobi's Roman letters read from the page images; Devanagari converted from them; word-by-word like the Gita |
 
 How a firing works: `RUNBOOK.md`. Tools: `r3.py` (next / claim / establish-packet / pin / packet / build /
 validate / publish / done / plan), `r3lib.py`, `cun.py` (cuneiform), `signs.py` (cuneiform, Anatolian and Egyptian: adds a sign to a shared sign

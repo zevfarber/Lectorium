@@ -1,0 +1,53 @@
+# The Kalpasūtra — conventions (Run 3, set up 2026-12-06)
+
+Distilled from the pilot (`kalpasutra-001.json`, `notes.md`, the project doc `kalpasutra-pilot-2026-11-21.md`).
+The pilot is the model of shape, note density and register. Zev's order for the Jain texts: Kalpasūtra, then
+Ācārāṅga, Bhaktāmara, Hemacandra (not set up yet).
+
+## Edition of record
+Hermann Jacobi, *The Kalpasûtra of Bhadrabâhu* (Leipzig 1879) — public domain (Jacobi d. 1937; published 1879).
+Scan: Wellcome Collection b30094483 (Public Domain Mark), `source/jacobi1879-wellcome.pdf`; text pp. 33–95,
+PDF page = printed page + 16. Three divisions, each numbered from § 1: Jinacaritra (lives of the Jinas),
+Sthavirāvalī (list of the elders), Sāmācārī (rules for the rains). The Appendix (p. 96) and Jacobi's notes and
+glossary (pp. 97 ff.) are not reading text; his **glossary is a public-domain lexical aid** the glosser may use.
+Jacobi's own English translation (Sacred Books of the East 22, 1884) is not used: no translation is consulted
+for wording.
+
+## Text (the establish step)
+- Jacobi's Roman letters put into IAST: â ê î ô û → ā e ī o ū; dotted ọ (an o from contraction) → o.
+  Hyphens between compound members, his elision mark ’, brackets, quotation marks ‘ ’, punctuation and capitals kept.
+- Dropped: footnote numbers, variant footnotes, page heads; section numbers "(n.)" go into the block's `sec`.
+- Round brackets = words missing in Jacobi's manuscript A; square = missing in A and C (say so in a note the first
+  time in a part).
+- Italic *jāva* is kept as a word: the manuscripts' sign that a passage already given is abbreviated ("… and so on
+  up to …"). The note names what is skipped when the text makes it clear.
+- The figure 2 after a word is kept as a token "2" (१/२ in Devanagari): the manuscripts' sign that the word is
+  said twice. The build glosses it.
+
+## Display (the build does this; the drafter does not)
+Devanagari `t` converted letter for letter from Jacobi's romanization (kalpa_lib.to_dev): compounds closed up;
+a vowel after a vowel keeps its own letter (no diphthongs in this Prakrit); a word ending in a consonant before
+a vowel (jogam uvāgaeṇaṃ) and an elision (ih’ eva) are written as one word. `tr` is the romanization; each word
+carries its glosses (`morph`, one entry per compound member, in order).
+
+## Translation
+- `l`: structurally transparent; hyphenate glued concepts sparingly ("with-Hastottarā"); verse: one `l` line per
+  line of `t`.
+- `i`: plain English, elevated where the text is (this is scripture read aloud each year at Paryuṣaṇa), never
+  childish. The long descriptive compounds may be unpacked over several clauses; nothing is left out.
+- Notes lead with what the reader needs to read these words: Prakrit sound changes against Sanskrit (the pilot
+  teaches -o/-e for -aḥ, loss of intervocalic consonants, bh → h, ṇaṃ the emphatic particle) — full notes the first
+  few times in the work, then a nudge; Jain terms (kevala-nāṇa, tīrthaṅkara, the fourteen dreams) explained once
+  per part at their first use. Uncertain readings and meanings are said to be uncertain.
+- Śvetāmbara tradition is the text's own; where Digambaras differ (the embryo transfer), one neutral sentence.
+- House renderings so far (pilot): namo "homage"; arihaṃta "Arhat"; siddha "Siddha"; kevala-vara-nāṇa-daṃsaṇa
+  "supreme, absolute knowledge and perception"; teṇaṃ kāleṇaṃ teṇaṃ samaeṇaṃ "at that time, at that moment";
+  taṃ jahā "namely". Add new ones here when a part sets one.
+
+## Glossary
+Per form (`source/forms.json`, core lowercased): `[{"lemma": "<Prakrit stem (Skt …)>", "gloss": "<meaning (grammar)>"}]`,
+one entry per compound member. General to the form, never pinned to one line. A known form whose gloss does not
+cover this part's use is broadened ("__broaden__").
+
+## Audio
+None yet: no Prakrit voice chosen (open for Zev; the Kannada voice used for Sanskrit is the obvious first sample).

@@ -1,3 +1,4 @@
 # Kalpasūtra — log
 
 - 2026-11-21 · pilot 001 · Namokkāra + Jinacaritra §§1–4 (Jacobi 1879 pp. 33–34), transcribed by eye from the Wellcome scan (page images in source/), Devanagari converted from Jacobi's romanization by kalpa_lib.to_dev; 28 units, 223 words, 166 glossary forms; drafted directly from the Prakrit (no translation consulted); built with build_kalpa.py; checked in a headless browser (layout, verse lines, word popup). No audio: Prakrit voice not yet chosen. Order agreed with Zev: Kalpasūtra, then Ācārāṅga, Bhaktāmara, Hemacandra.
+- 2026-12-06 · set up on Run 3 at Zev's choice (after Ani finished): 31 parts (002–032, two printed pages each, pp. 34–95), each established from the Wellcome page images then drafted; hooks.py tested by rebuilding the pilot (28 units, identical t/tr); source/forms.json seeded with the pilot's 166 forms. Scan fetched by the runner (source/jacobi1879-wellcome.pdf); OCR of two archive.org scans requested as working drafts.

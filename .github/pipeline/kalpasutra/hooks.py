@@ -1,0 +1,352 @@
+"""The Kalpasūtra (Jacobi 1879) — work hooks for .github/pipeline/run3/r3.py (set up 2026-12-06, after the
+pilot kalpasutra-001 of 2026-11-21; Zev chose it for Run 3 that day).
+
+Scan-based, two firings a part: ACTION establish (Jacobi's Roman text read from the page images of the
+Wellcome scan, written as IAST blocks), then ACTION draft (word-by-word layout like the pilot and the Gita:
+Devanagari `t` converted letter for letter from Jacobi's romanization, `tr` his romanization, `words` with
+glyphs and morph, glossary embedded in the part).
+
+Files
+  source/jacobi1879-wellcome.pdf         the scan (printed page n = PDF page n + 16)
+  source/raw/*_djvu.txt                  OCR of two other scans (archive.org) — a working draft only; it garbles
+                                         Jacobi's accents and is never adopted without the image
+  source/established/<id>.json           the established text of a part (written in the establish firing)
+  source/forms.json                      every word form glossed so far: {core: [{"lemma", "gloss"}, …]}
+  drafts/<id>/units.json                 the drafter's units: {"sentences": [{"t", "l", "i"?, "n"?}]}
+  drafts/<id>/gloss.json                 the glosser's entries for novel forms (+ "__broaden__")
+"""
+import json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'run3'))
+sys.path.insert(0, HERE)
+import r3lib as R
+import kalpa_lib as K
+
+EST = os.path.join(HERE, 'source', 'established')
+FORMS = os.path.join(HERE, 'source', 'forms.json')
+PDF = 'source/jacobi1879-wellcome.pdf'
+OFFSET = 16                                   # PDF page = printed page + 16
+DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jinas'),
+       'sthaviravali': ('थेरावली', 'Therāvalī', 'The List of the Elders'),
+       'samacari': ('सामायारी', 'Sāmāyārī', 'Rules for the Rainy Season')}
+IAST_OK = re.compile(r"^[a-zA-ZāīūṛṝḷṃṇṭḍṅñśṣĀĪŪṚṆṬḌŚṢ’‘\-\[\]().,;:|?!0-9 \n“”\"']+$")
+
+
+# ---------------------------------------------------------------- established text
+def est_path(p):
+    return os.path.join(EST, p['id'] + '.json')
+
+
+def established(p):
+    return R.jload(est_path(p)) if os.path.exists(est_path(p)) else None
+
+
+def slice_source(p):
+    e = established(p)
+    if e is None:
+        return None
+    return json.dumps(e['blocks'], ensure_ascii=False, sort_keys=True)
+
+
+def previous(p):
+    parts = R.parts_doc('kalpasutra')['parts']
+    k = [q['id'] for q in parts].index(p['id'])
+    return parts[k - 1] if k > 0 else None
+
+
+def last_section(p):
+    """(division, last section number) of a part: from its established file, or the pilot's source."""
+    if p is None:
+        return ('jinacaritra', 4)
+    e = established(p)
+    if e is None:
+        return None
+    b = [x for x in e['blocks'] if str(x.get('sec', '')).isdigit()][-1]
+    return (b['div'], int(b['sec']))
+
+
+def check_established(p):
+    errs = []
+    e = established(p)
+    if e is None:
+        return [f'{est_path(p)} is missing']
+    for k in ('name', 'pages', 'blocks'):
+        if not e.get(k):
+            errs.append(f'missing {k}')
+    blocks = e.get('blocks') or []
+    prev = last_section(previous(p))
+    if prev is None:
+        errs.append('the previous part is not established yet')
+    expect = prev
+    for n, b in enumerate(blocks):
+        t = b.get('t', '')
+        if b.get('div') not in DIV:
+            errs.append(f'block {n}: div must be one of {sorted(DIV)}')
+        if not t.strip():
+            errs.append(f'block {n}: empty')
+            continue
+        if not IAST_OK.match(t):
+            bad = sorted(set(ch for ch in t if not IAST_OK.match(ch)))
+            errs.append(f'block {n}: letters outside IAST: {bad}')
+        if re.search(r'[a-zāīūṃṇṭḍ][0-9]|[0-9][a-zāīūṃṇṭḍ]', t):
+            errs.append(f'block {n}: a figure touches a letter (a footnote number left in?) in {t[:60]!r}')
+        if t.count('[') != t.count(']') or t.count('(') != t.count(')'):
+            errs.append(f'block {n}: unbalanced brackets')
+        for tok in words_of(t):
+            try:
+                K.to_dev(tok['core'])
+            except ValueError as ex:
+                errs.append(f'block {n}: {ex}')
+        sec = str(b.get('sec', ''))
+        if sec and not sec.isdigit():
+            errs.append(f'block {n}: sec must be a number or empty (a verse block inside the open section)')
+        elif sec and expect and (b['div'], int(sec)) != expect:
+            d, s = expect
+            ok = (b['div'] == d and int(sec) == s + 1) or (b['div'] != d and int(sec) == 1)
+            if not ok:
+                errs.append(f'block {n}: section {b["div"]} §{sec} does not follow {d} §{s}')
+            expect = (b['div'], int(sec))
+        elif not sec and n == 0:
+            errs.append('block 0: the first block opens a section and needs its number in sec')
+    if blocks and not blocks[0].get('p'):
+        errs.append('the first block must open a section (p: true)')
+    return errs
+
+
+# ---------------------------------------------------------------- words
+def words_of(t):
+    """Jacobi's IAST text -> words: whitespace tokens, a token ending in ’ or in a consonant joined with the next (ih’ eva, jogam uvāgaeṇaṃ),
+    a punctuation-only token (| || , ; :) attached to the word before it. Keeps the line index."""
+    out, depth = [], 0
+    for li, line in enumerate(t.split('\n')):
+        toks = line.split()
+        k = 0
+        while k < len(toks):
+            raw = toks[k]
+            depth += raw.count('‘')
+            while k + 1 < len(toks):
+                # an elision mark (ih’ eva) or a consonant ending before the next word (jogam uvāgaeṇaṃ) joins them;
+                # a ’ that closes an open ‘quotation’ does not
+                if raw.endswith('’') and depth > 0:
+                    depth -= 1
+                    break
+                if not (raw.endswith('’') or re.search(r'[kgcjṭḍtdpbmnyrlvsh]$', raw)):
+                    break
+                k += 1
+                raw += ' ' + toks[k]
+                depth += toks[k].count('‘')
+            else:
+                if raw.endswith('’') and depth > 0:
+                    depth -= 1
+            k += 1
+            if re.fullmatch(r'[|.,;:?!]+', raw) and out:
+                out[-1]['raw'] += ' ' + raw
+                out[-1]['trail'] += ' ' + raw
+                continue
+            lead, core, trail = K.split_punct(raw)
+            out.append({'raw': raw, 'line': li, 'lead': lead, 'trail': trail,
+                        'hy': core.endswith('-'), 'core': core.rstrip('-')})
+    return out
+
+
+def forms_db():
+    return R.jload(FORMS) if os.path.exists(FORMS) else {}
+
+
+def forms(p):
+    db = forms_db()
+    seen, novel, known = set(), [], {}
+    for b in established(p)['blocks']:
+        for w in words_of(b['t']):
+            c = w['core'].lower()
+            if not c or c in seen or re.fullmatch(r'[0-9]+', c):
+                continue
+            seen.add(c)
+            if c in db:
+                known[c] = db[c]
+            else:
+                novel.append(c)
+    return novel, known
+
+
+# ---------------------------------------------------------------- packets
+def establish_packet(p):
+    e_prev = last_section(previous(p))
+    a, b = p['pages'].split('–')
+    pdfs = f'{int(a) + OFFSET}–{int(b) + OFFSET}'
+    return f"""# Establish — {p['id']} (Jacobi 1879, printed pp. {p['pages']} = PDF pp. {pdfs})
+
+The part opens with the section after {e_prev[0]} §{e_prev[1]} (the previous part's last) and runs to the end of the
+last section whose closing number "(n.)" stands on printed p. {b}. If a section that starts on p. {b} runs on, take it
+to its end on the next page. If no section ends on p. {b}, stop at the end of the first section that ends after it.
+
+## Inputs
+- Page images: render each page you need, e.g.
+  `python3 ../run3/page.py {PDF} <pdf page> --zoom 3 --clip 0,0,1,0.55` (top half) and `--clip 0,0.45,1,1` (bottom
+  half); read at full size. The image is the authority for every letter.
+- Working draft: source/raw/*_djvu.txt (OCR of two other scans of the same edition; search for the previous part's
+  closing words). It drops and garbles Jacobi's accents (â, ṃ, ṇ, ṭ, ḍ, dotted ọ); never adopt a reading from it
+  without the image.
+- The pilot's established text, source/jinacaritra-jacobi1879.json, is the model of form.
+
+## What to write
+source/established/{p['id']}.json:
+{{"name": "<a short English name for the part, e.g. 'The interpretation of the dreams'>",
+  "pages": "{p['pages']}",
+  "blocks": [{{"div": "jinacaritra|sthaviravali|samacari", "sec": "<section number>", "p": true, "t": "<text>"}},
+             {{"div": "…", "sec": "<same number>", "v": true, "t": "<verse, one printed line per line, \\n between>"}}, …]}}
+One block per section (p: true), plus a separate block (v: true, p absent) for each verse passage inside a section.
+A new division (Jacobi's headings: Sthavirāvalī, Sāmācārī) starts again at § 1.
+
+## How to read (Jacobi's Roman letters into IAST — as in the pilot, conventions.md "Text")
+- â ê î ô û → ā e ī o ū; his dotted ọ (o from contraction) → o; ṃ ṇ ṭ ḍ as printed; ’ for his elision mark.
+- Keep his hyphens between compound members, his brackets ( ) and [ ], his punctuation (, ; : . | ||), capitals as printed.
+- Drop: footnote numbers (small raised figures), the section numbers "(n.)" (they go into "sec"), page headers, the
+  footnotes at the foot of the page, line-end hyphens that only split a word across lines (join the word; keep a
+  hyphen that stands between compound members).
+- Keep: italic *jāva* / *jāv’* as the plain word (Jacobi's italics mark the abbreviation "… and so on, up to …" — the
+  drafter's note says so); the figure 2 after a word (the manuscripts' sign that the word is said twice) as a
+  separate token "2".
+- A letter you cannot make out after enlarging: write your best reading and list it in drafts/{p['id']}/establish-log.md
+  as unsure. Never fill a gap from memory or from a translation.
+
+## Then
+`python3 ../run3/r3.py pin kalpasutra {p['id']}` — it checks letters, brackets, section order and that every word
+converts to Devanagari. Log each decision in drafts/{p['id']}/establish-log.md; LOG.md line as in run3/RUNBOOK.md.
+"""
+
+
+def packet(p):
+    e = established(p)
+    novel, known = forms(p)
+    lines = [f"# Draft packet — {p['id']}: {e['name']} (Jacobi pp. {e['pages']})", '',
+             'Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.',
+             f'{len(novel)} novel forms (novel-forms.json), {len(known)} known (known-forms.json — reuse their glosses).', '',
+             '## The established text (cut your units from it by script; never retype)', '']
+    for b in e['blocks']:
+        tag = f"{b['div']} §{b.get('sec', '')}" + (' verse' if b.get('v') else '')
+        lines += [f'[{tag}]', b['t'], '']
+    lines += ['## units.json', '',
+              '{"sentences": [{"t": "<an exact stretch of one block, its words in order; verse keeps its \\n>",',
+              '                "l": "<literal; verse: one line of l per line of t>", "i": "<idiomatic, when it differs>",',
+              '                "n": "<note>"}]}',
+              'Units tile the blocks in order with nothing left over; a unit never crosses from one block into the next.', '',
+              '## gloss.json (glosser, Sonnet)', '',
+              '{"<form, lowercased, as in novel-forms.json>": [{"lemma": "<Prakrit stem (Skt …)>", "gloss": "<meaning (grammar)>"}, …],',
+              ' "__broaden__": {"<known form>": "<added sense, appended to its last entry after \' · \'>"}}',
+              'A compound gets one entry per member, in order (as in the pilot: savva-sāhūṇaṃ → savva, sāhu). Every novel form needs',
+              'an entry; the figure 2 needs none.']
+    return '\n'.join(lines) + '\n'
+
+
+# ---------------------------------------------------------------- build
+def _title(p, e):
+    divs = []
+    for b in e['blocks']:
+        if b['div'] not in divs:
+            divs.append(b['div'])
+    secs = [int(b['sec']) for b in e['blocks'] if str(b.get('sec', '')).isdigit()]
+    rng = f'§§{min(secs)}–{max(secs)}' if len(set(secs)) > 1 else f'§{secs[0]}'
+    d = DIV[divs[0]]
+    title = 'कप्पसुत्त — ' + ' · '.join(DIV[x][0] for x in divs)
+    read = 'Kappasutta — ' + ' · '.join(DIV[x][1] for x in divs)
+    title_en = f"The Kalpasūtra — {' · '.join(DIV[x][2] for x in divs)}: {e['name']} ({rng})"
+    return title, read, title_en, f"{p['seq']} · {e['name']} ({rng})", rng, d
+
+
+def assemble(p, units, gloss):
+    e = established(p)
+    db = dict(forms_db())
+    gl = dict(gloss)
+    broaden = gl.pop('__broaden__', {}) or {}
+    for c, ms in gl.items():
+        db[c.lower()] = [{'lemma': m['lemma'].strip(), 'gloss': m['gloss'].strip()} for m in ms]
+    for c, extra in broaden.items():
+        c = c.lower()
+        if c in db and db[c]:
+            last = dict(db[c][-1])
+            if extra not in last['gloss']:
+                last['gloss'] = last['gloss'] + ' · ' + extra
+            db[c] = db[c][:-1] + [last]
+    blocks = [(b, words_of(b['t'])) for b in e['blocks']]
+    bi, wi, sentences, glossary = 0, 0, [], {}
+    for ui, u in enumerate(units.get('sentences', [])):
+        want = words_of(u['t'])
+        if bi >= len(blocks):
+            R.die(f'unit {ui}: the established text is used up')
+        b, ws = blocks[bi]
+        got = ws[wi:wi + len(want)]
+        if [w['core'] for w in got] != [w['core'] for w in want]:
+            R.die(f'unit {ui}: its t is not the next stretch of block {bi} ({b["div"]} §{b.get("sec")}); '
+                  f'expected to start {ws[wi]["raw"]!r}' if wi < len(ws) else f'unit {ui}: block {bi} is used up')
+        if any(w['line'] != g['line'] for w, g in zip(want, [{'line': x['line'] - got[0]['line']} for x in got])):
+            R.die(f'unit {ui}: line breaks differ from the source')
+        words, t_parts, tr_parts = [], [], []
+        for k, w in enumerate(got):
+            c = w['core']
+            br = k > 0 and w['line'] != got[k - 1]['line']
+            if re.fullmatch(r'[0-9]+', c):
+                dev = c.translate(str.maketrans('0123456789', '०१२३४५६७८९'))
+                morph = [{'lemma': c, 'gloss': 'repeat the word before (the manuscripts’ sign that it is said twice)', 'g': [0]}]
+            else:
+                dev = K.to_dev(c)
+                ms = db.get(c.lower())
+                if not ms:
+                    R.die(f'unit {ui}: no gloss for {c!r} (novel form missing from gloss.json)')
+                morph = [{'lemma': m['lemma'], 'gloss': m['gloss'], 'g': [0]} for m in ms]
+                glossary.setdefault(dev, c + ' — ' + '; '.join(m['lemma'] + ' — ' + m['gloss'] for m in ms))
+            dtrail = K.dev_punct(w['trail']).replace('। ॥', '॥').replace('। ।', '।').replace(' ', '') + ('-' if w['hy'] else '')
+            glyphs = ([{'s': w['lead'], 'tr': ' ', 'role': 'punct'}] if w['lead'] else []) + [{'s': dev, 'tr': c}] + \
+                     ([{'s': dtrail, 'tr': ' ', 'role': 'punct'}] if dtrail else [])
+            ent = {'reading': c, 'glyphs': glyphs, 'morph': morph}
+            if br:
+                ent['br'] = True
+            words.append(ent)
+            t_parts.append(('\n' if br else ' ') + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
+            tr_parts.append(('\n' if br else ' ') + w['raw'])
+        s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
+        for f in ('i', 'n'):
+            if (u.get(f) or '').strip():
+                s[f] = u[f].strip()
+        if wi == 0:
+            if b.get('p'):
+                s['p'] = True
+            if str(b.get('sec', '')).isdigit():
+                s['ln'] = int(b['sec'])
+        if b.get('v'):
+            s['v'] = True
+        sentences.append(s)
+        wi += len(want)
+        if wi == len(ws):
+            bi, wi = bi + 1, 0
+    if bi != len(blocks):
+        R.die(f'the units stop before the end of the text (block {bi} of {len(blocks)})')
+    title, read, title_en, part, rng, d = _title(p, e)
+    story = {'id': p['id'], 'title': title, 'titleRead': read, 'titleEn': title_en,
+             'work': 'कप्पसुत्त', 'workEn': 'The Kalpasūtra', 'part': part,
+             'language': 'Prakrit', 'langCode': None, 'script': 'devanagari', 'numbering': 'stanza',
+             'source': R.work_cfg('kalpasutra')['sourceStatement'].format(pages=e['pages'], rng=rng),
+             'sentences': sentences, 'glossary': glossary}
+    if (units.get('about') or '').strip():
+        story['about'] = units['about'].strip()
+    return story, {FORMS: db}
+
+
+def validate(p, story):
+    errs, warns = [], []
+    for k, s in enumerate(story['sentences']):
+        if s.get('v') and s['l'].count('\n') != s['t'].count('\n'):
+            errs.append(f'unit {k}: verse l has {s["l"].count(chr(10)) + 1} lines, t has {s["t"].count(chr(10)) + 1}')
+        for w in s['words']:
+            if not w.get('morph'):
+                errs.append(f'unit {k}: {w["reading"]} has no gloss')
+            core = next(g for g in w['glyphs'] if g.get('role') != 'punct')
+            if not re.fullmatch(r'[0-9]+', w['reading']) and K.to_dev(w['reading']) != core['s']:
+                errs.append(f'unit {k}: Devanagari of {w["reading"]} does not re-derive')
+        if not s.get('n'):
+            warns.append(f'unit {k}: no note')
+    have = set(story['glossary'])
+    missing = sorted({w for s in story['sentences'] for w in K.WORD_DEV.findall(s['t'])} - have)
+    if missing:
+        errs.append(f'Devanagari words without a glossary entry: {missing[:20]}')
+    return errs, warns

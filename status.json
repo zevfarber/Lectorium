@@ -135,7 +135,7 @@
 ]
 },
 "Latin": {
-"texts": 226,
+"texts": 229,
 "clips": 4352,
 "checked": 0,
 "flagged": 0,
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 301,
-"clips": 17022,
-"checked": 17022,
-"flagged": 74,
-"texts_done": 257,
-"texts_clean": 204,
+"texts": 304,
+"clips": 17231,
+"checked": 17231,
+"flagged": 77,
+"texts_done": 260,
+"texts_clean": 205,
 "groups": [
 "listened",
 "no-audio"
@@ -272,7 +272,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 18,
+"texts": 19,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -10130,6 +10130,24 @@
 "group": "no-audio"
 },
 {
+"id": "virgil-006",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-007",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-008",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "perrault-a-mademoiselle",
 "language": "French",
 "clips": 17,
@@ -15218,6 +15236,42 @@
 "done": true
 },
 {
+"id": "nights-301",
+"language": "Arabic",
+"clips": 72,
+"group": "listened",
+"checked": 72,
+"flagged": 2,
+"broken": 0,
+"worst": 0.318,
+"mean": 0.02,
+"done": true
+},
+{
+"id": "nights-302",
+"language": "Arabic",
+"clips": 61,
+"group": "listened",
+"checked": 61,
+"flagged": 0,
+"broken": 0,
+"worst": 0.094,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-303",
+"language": "Arabic",
+"clips": 76,
+"group": "listened",
+"checked": 76,
+"flagged": 1,
+"broken": 0,
+"worst": 0.238,
+"mean": 0.019,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -15789,6 +15843,12 @@
 },
 {
 "id": "arda-wiraz-018",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-019",
 "language": "Middle Persian (Pahlavi)",
 "clips": 0,
 "group": "no-audio"

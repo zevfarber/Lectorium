@@ -72,9 +72,9 @@ TTS_URL_BETA = "https://texttospeech.googleapis.com/v1beta1/text:synthesize"
 USAGE_FILE = "audio/_tts-usage.json"
 FAMILIES = ("Chirp", "Neural2", "Wavenet", "Standard")
 FREE_CHARS = {"Chirp": 1000000, "Neural2": 1000000, "Wavenet": 4000000, "Standard": 4000000}
-USD_PER_MILLION = {"Chirp": 30.0, "Neural2": 16.0, "Wavenet": 16.0, "Standard": 4.0}
+USD_PER_MILLION = {"Chirp": 30.0, "Neural2": 16.0, "Wavenet": 4.0, "Standard": 4.0}   # Wavenet $4/M: matches the Oct and Nov 2026 bills (Zev chose the fix, 2026-12-06)
 MONTHLY_BUDGET_USD = 40.0   # Zev, 2026-10-13: US$40 a month from November 2026
-BUDGET_BY_MONTH = {"2026-10": 75.0}   # October 2026: $10, then $35 (10-13), then $75 (Zev, 10-18, to clear the backlog)
+BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 75.0}   # Oct 2026 $75 (Zev, 10-18); Dec 2026 $75 to catch up (Zev, 12-06)
 # Pacing starts in November 2026: October's raise to $75 is meant to be spent at once on the backlog.
 PACED_FROM = "2026-11"
 

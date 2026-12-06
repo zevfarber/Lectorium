@@ -11,7 +11,9 @@ function d1(db){ return { prepare(sql){ let args = []; const st = { bind(...a){ 
 const db = new DatabaseSync(':memory:');
 db.exec(execSync(`git -C ${REPO} show 5b677dc:.github/cloudflare/beta-schema.sql 2>/dev/null || git -C ${REPO} show origin/main:.github/cloudflare/beta-schema.sql`).toString());
 db.exec("INSERT INTO codes (code, name, daily_limit, tier) VALUES ('ZEV-0001','Zev',40,'beta')");
-db.exec(readFileSync(`${REPO}/.github/cloudflare/beta-migrate-2026-12-05.sql`, 'utf8'));
+// (when 5b677dc is not in the clone, origin/main's schema already carries the 12-05 columns)
+for (const st of readFileSync(`${REPO}/.github/cloudflare/beta-migrate-2026-12-05.sql`, 'utf8').split(';')) { try { db.exec(st); } catch(e) { if (!/duplicate column/.test(e.message)) throw e; } }
+db.exec(readFileSync(`${REPO}/.github/cloudflare/beta-migrate-2026-12-06.sql`, 'utf8'));
 // a fresh database from the new schema must also work
 new DatabaseSync(':memory:').exec(readFileSync(`${REPO}/.github/cloudflare/beta-schema.sql`, 'utf8'));
 const env = { DB: d1(db), ANTHROPIC_KEY: 'k', PADDLE_WEBHOOK_SECRET: 'whsec_test', PADDLE_PRICE_MONTH: 'pri_m', PADDLE_PRICE_YEAR: 'pri_y', PADDLE_PRICE_TOPUP: 'pri_t', ALLOWED_ORIGINS: 'https://lectorium.guide' };
@@ -120,4 +122,11 @@ globalThis.fetch = realFetch; delete env.PADDLE_API_KEY;
 // 18 CORS and unknown paths
 r = await worker.fetch(new Request('https://svc/paddle', { method: 'POST', body: '{}' }), env); ok('unsigned refused', r.status === 401);
 ok('events recorded', db.prepare('SELECT COUNT(*) AS n FROM paddle_events').get().n > 10);
+// 19 reading progress: two devices merge
+r = await post('/progress', { code: 'NOPE-0000', data: {} }); ok('progress needs a real code', r.status === 403, r);
+r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '3', n: 2, u: 3, p: 1, t: 100 } }, d: { '2026-12-06': { 'G|O': 3 } }, g: { 'G|O': { kind: 'date', end: '2027-01-06', made: 50 } }, off: {}, last: { id: 'odyssey-001', t: 100 } } });
+ok('progress saved', r.body.ok && r.body.data.s['odyssey-001'].n === 2, r);
+r = await post('/progress', { code: 'ZEV-0001', data: { v: 1, s: { 'odyssey-001': { r: '0c', n: 2, u: 4, p: 9, t: 200 }, 'iliad-001': { r: '1', n: 1, u: 2, p: 0, t: 150 } }, d: { '2026-12-06': { 'G|O': 2 }, '2026-12-07': { 'G|O': 4 } }, g: { 'G|O': { del: 1, made: 40 } }, off: { 'G|I': 5 }, last: { id: 'iliad-001', t: 150 } } });
+const m = r.body.data;
+ok('progress merged', m.s['odyssey-001'].r === '3c' && m.s['odyssey-001'].n === 4 && m.s['odyssey-001'].p === 9 && m.s['iliad-001'] && m.d['2026-12-06']['G|O'] === 3 && m.d['2026-12-07']['G|O'] === 4 && m.g['G|O'].kind === 'date' && m.off['G|I'] === 5 && m.last.id === 'iliad-001', m);
 console.log(`${pass} passed, ${fail} failed`);

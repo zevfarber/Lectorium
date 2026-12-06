@@ -325,6 +325,48 @@ async function visit(req, env, body){
   return json(req, env, { ok: true });
 }
 
+/* Reading progress and goals (2026-12-06). One saved record per account code: which sentences of
+   each text have been read, where the reader is, lines read per day and work, and reading goals.
+   The reader sends its own copy; the service merges it with the saved one and returns the result,
+   so two devices end up with the union of what was read. rpMerge must match rpMerge in index.html. */
+function bmOr(a, b){
+  const n = Math.max(a.length, b.length); let o = '';
+  for (let i = 0; i < n; i++) o += (parseInt(a[i] || '0', 16) | parseInt(b[i] || '0', 16)).toString(16);
+  return o;
+}
+function bmCount(h){ let c = 0; for (const ch of h) { let v = parseInt(ch, 16) || 0; while (v) { c += v & 1; v >>= 1; } } return c; }
+function rpMerge(a, b){
+  a = a && typeof a === 'object' ? a : {}; b = b && typeof b === 'object' ? b : {};
+  const out = { v: 1, s: {}, d: {}, g: {}, off: {}, last: null };
+  const as = a.s || {}, bs = b.s || {};
+  new Set(Object.keys(as).concat(Object.keys(bs))).forEach(id => {
+    const x = as[id], y = bs[id];
+    if (!x || !y) { out.s[id] = Object.assign({}, x || y); return; }
+    const newer = (y.t || 0) > (x.t || 0) ? y : x, r = bmOr(x.r || '', y.r || '');
+    out.s[id] = { r, n: bmCount(r), u: Math.max(x.u || 0, y.u || 0), p: newer.p, t: Math.max(x.t || 0, y.t || 0) };
+  });
+  [a.d || {}, b.d || {}].forEach(d => Object.keys(d).forEach(day => {
+    const o = out.d[day] || (out.d[day] = {});
+    Object.keys(d[day] || {}).forEach(w => { o[w] = Math.max(o[w] || 0, +d[day][w] || 0); });
+  }));
+  [a.g || {}, b.g || {}].forEach(g => Object.keys(g).forEach(w => { if (!out.g[w] || (g[w].made || 0) > (out.g[w].made || 0)) out.g[w] = g[w]; }));
+  [a.off || {}, b.off || {}].forEach(f => Object.keys(f).forEach(w => { out.off[w] = Math.max(out.off[w] || 0, +f[w] || 0); }));
+  [a.last, b.last].forEach(l => { if (l && l.id && (!out.last || (l.t || 0) > (out.last.t || 0))) out.last = l; });
+  return out;
+}
+async function progress(req, env, body){
+  const code = cleanCode(body.code);
+  const row = await getCode(env, code);
+  if (!row || !row.active) return json(req, env, { error: 'This code is not recognised.' }, 403);
+  const old = await env.DB.prepare('SELECT data FROM progress WHERE code = ?').bind(code).first();
+  let saved = null; try { saved = old ? JSON.parse(old.data) : null; } catch(e) {}
+  const merged = rpMerge(saved, body.data);
+  const text = JSON.stringify(merged);
+  if (text.length > 400000) return json(req, env, { error: 'Progress record too large.' }, 413);
+  await env.DB.prepare('INSERT INTO progress (code, data, at) VALUES (?, ?, CURRENT_TIMESTAMP) ON CONFLICT(code) DO UPDATE SET data = excluded.data, at = excluded.at').bind(code, text).run();
+  return json(req, env, { ok: true, data: merged });
+}
+
 export default {
   async fetch(req, env){
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req, env) });
@@ -340,6 +382,7 @@ export default {
       if (path === '/tutor') return await tutor(req, env, body);
       if (path === '/report') return await report(req, env, body);
       if (path === '/visit') return await visit(req, env, body);
+      if (path === '/progress') return await progress(req, env, body);
       if (path === '/start') return await start(req, env, body);
       if (path === '/login') return await login(req, env, body);
       if (path === '/verify') return await verify(req, env, body);

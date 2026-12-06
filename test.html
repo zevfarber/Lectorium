@@ -715,6 +715,32 @@
   details.advisory .advMore { margin-top: 9px; padding-top: 9px;
     border-top: 1px dashed var(--note-border); font-weight: 400; }
   .advGate { text-align: center; padding: 26px 16px 20px; }
+  /* reading progress and goals (2026-12-06) */
+  header select { max-width: calc(100vw - 32px); }   /* long part names made the pickers wider than a phone */
+  .rdStrip { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .82rem; color: var(--muted); margin: -8px 0 18px; max-width: 46em; }
+  .rdBar { height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; margin-bottom: 6px; }
+  .rdBar span { display: block; height: 100%; background: var(--accent); transition: width .4s; }
+  .rdLine { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rdBtn { font: inherit; font-size: .78rem; padding: 2px 10px; min-height: 0; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--accent); cursor: pointer; }
+  .rdGoal { margin-top: 3px; color: var(--ink); }
+  .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
+  .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
+  .rdOfferBtns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .rdOfferBtns button { font: inherit; font-size: .8rem; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--accent); background: transparent; color: var(--ink); cursor: pointer; }
+  .rdOfferBtns button span { color: var(--muted); }
+  .rdOfferBtns button.rdNo { border-color: var(--border); color: var(--muted); }
+  .glOpts { display: flex; flex-direction: column; gap: 10px; font-family: system-ui, sans-serif; font-size: .92rem; margin: 6px 0 8px; }
+  .glOpts input[type=date], .glOpts input[type=number] { font: inherit; padding: 4px 6px; border: 1px solid var(--border); border-radius: 4px; }
+  .glOpts input[type=number] { width: 5.5em; }
+  .glCalc { font-family: system-ui, sans-serif; font-size: .85rem; color: var(--accent); min-height: 1.3em; margin-bottom: 10px; }
+  .glNote { font-family: system-ui, sans-serif; font-size: .8rem; color: var(--muted); margin: 12px 0 0; line-height: 1.45; }
+  .glOthers h4 { margin: 18px 0 6px; font-family: system-ui, sans-serif; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+  .glOthers ul { margin: 0; padding-left: 18px; font-family: system-ui, sans-serif; font-size: .85rem; line-height: 1.5; }
+  .hmContinue { margin: 6px 0 26px; padding: 14px 18px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); max-width: 40em; }
+  .hmContinue .hcWhere { font-size: 1.05rem; margin-bottom: 4px; }
+  .hmContinue .hcLabel { display: block; font-family: system-ui, sans-serif; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 3px; }
+  .hmContinue .hcGoal { font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); margin: 3px 0; }
+  .hmContinue .hmBtn { margin-top: 10px; }
   .advGate p { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .84rem; color: var(--muted); margin: 0 0 14px; }
 </style>
 </head>
@@ -742,6 +768,7 @@
   <h1 class="storyTitle" id="stTitle"></h1>
   <div class="storySub" id="stSub"></div>
   <div class="storyLangLine" id="stLang" style="display:none"></div>
+  <div class="rdStrip" id="rdStrip" style="display:none"></div>
   <div class="scanLegend" id="scanLegend" style="display:none"><span class="lg" data-q="L"><span class="sylm"></span></span>long · <span class="lg" data-q="S"><span class="sylm"></span></span>short · <span class="lg" data-q="X"><span class="sylm"></span></span>last syllable, long or short · <span class="lgf"></span>foot · <span class="scaes"></span>main pause</div>
   <div class="draftBar" id="stDraft" style="display:none"></div>
   <div class="artifactFigs" id="stFigs" style="display:none"></div>
@@ -809,6 +836,7 @@
 <div id="welcomeModal" class="home">
   <div class="hmPage">
     <div class="hmTop"><button id="hmJoin" type="button" class="hmBtn" style="margin-right:8px">Join</button><button id="hmEnter" type="button" class="hmBtn hmGhost">Open the library</button></div>
+    <div class="hmContinue" id="hmContinue" style="display:none"></div>
     <div class="hmBrand"><img class="hmLogo" src="img/logo-scroll.png" width="326" height="308" alt=""><h1 class="hmName">Lectorium</h1></div>
     <p class="hmTag">A complete reading suite for the world’s classic myths, legends and wisdom, in their original languages.</p>
 
@@ -934,6 +962,22 @@
       <p class="hmSig">Zev Farber</p>
     </div>
     <p class="hmLegal"><a href="pricing.html">Pricing</a> · <a href="terms.html">Terms and Conditions</a> · <a href="refund.html">Refund Policy</a> · <a href="privacy.html">Privacy Notice</a> · <a href="mailto:connect@lectorium.guide">connect@lectorium.guide</a></p>
+  </div>
+</div>
+<div id="goalModal" class="signModal">
+  <div class="smBox">
+    <button class="pclose" onclick="closeGoals()">✕</button>
+    <h3 class="smTitle" id="glTitle">Reading goal</h3>
+    <div class="smSub" id="glStat"></div>
+    <div class="glOpts">
+      <label><input type="radio" name="glKind" value="date"> Finish by <input type="date" id="glDate"></label>
+      <label><input type="radio" name="glKind" value="pace"> Read <input type="number" id="glPer" min="1" step="1"> <span id="glUnit">lines</span> a day</label>
+    </div>
+    <div class="glCalc" id="glCalc"></div>
+    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><span id="glMsg" class="fixMsg"></span></div>
+    <p class="glNote">A goal never locks anything, and there are no streaks to keep. If you miss a day, what is left is simply spread over the days that remain.</p>
+    <p class="glNote" id="glSync"></p>
+    <div class="glOthers" id="glOthers"></div>
   </div>
 </div>
 <div id="feedbackModal" class="signModal">
@@ -6016,6 +6060,7 @@ function focusSent(i, scroll){
   el.classList.add('focused');
   if (scroll) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
   try { localStorage.setItem('pos:' + story.id, i); } catch(e) {}
+  rpSetPos(i);
 }
 function sentEl(i){ return document.querySelector('.sent[data-i="' + i + '"]'); }
 /* Put a panel (Try / Ask) directly above the sentence's toolbar. In vertical stories the
@@ -6487,7 +6532,7 @@ function ik(){ return (TESTING ? 't_' : '') + (previewOn ? 'pvInfo' : 'inviteInf
 function mk(){ return (TESTING ? 't_' : '') + (previewOn ? 'pvMail' : 'lectMail'); }
 function savedMail(){ try { return codeStore().getItem(mk()) || ''; } catch(e) { return ''; } }
 function codeInfo(){ try { return JSON.parse(codeStore().getItem(ik()) || 'null') || null; } catch(e) { return null; } }
-function setCodeInfo(d){ try { codeStore().setItem(ik(), JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null, questions: d.questions == null ? null : d.questions, plan: d.plan || null, periodEnd: d.periodEnd || null, cancelAt: d.cancelAt || null, subStatus: d.subStatus || null })); } catch(e) {} if (typeof acctRender === 'function') acctRender(); }
+function setCodeInfo(d){ try { codeStore().setItem(ik(), JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null, questions: d.questions == null ? null : d.questions, plan: d.plan || null, periodEnd: d.periodEnd || null, cancelAt: d.cancelAt || null, subStatus: d.subStatus || null })); } catch(e) {} if (typeof acctRender === 'function') acctRender(); try { rpSyncSoon(1500); } catch(e) {} }
 function tierNow(){ if (!inviteCode()) return 'none'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
 function gated(){ return tierNow() !== 'beta'; }
 function openingOnly(m){
@@ -6507,6 +6552,7 @@ function offerOf(id){ return gated() && OFFER ? (OFFER[id] || 'soon') : 'ok'; }
 function previewGoPlans(){ openWelcome(); setTimeout(() => { const el = $('hmPlans'); if (el) el.scrollIntoView({ block: 'start' }); }, 60); }
 function previewForthcoming(m){
   stopSpeech();
+  rpCtx = null; rpRender();
   $('stTitle').textContent = m.titleEn || m.title || '';
   if ($('stSub')) { $('stSub').textContent = ''; $('stSub').style.display = 'none'; }
   if ($('stLang')) { $('stLang').textContent = [m.language, m.workEn || m.work].filter(Boolean).join(' \u00b7 '); $('stLang').style.display = ''; }
@@ -6650,7 +6696,7 @@ async function shopPaid(){
 function reloadCurrent(){ try { if (!MANIFEST.length) return; let i = +$('storySel').value; if (!(i >= 0) || !MANIFEST[i]) i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1; if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } catch(e) {} }
 function unlockLibrary(){ document.body.classList.remove('locked'); if (typeof wlSyncDoor === 'function') wlSyncDoor(); }
 function wlSyncDoor(){ const lk = document.body.classList.contains('locked'); if ($('hmEnter')) $('hmEnter').textContent = lk ? 'Enter invite code' : 'Open the library'; }
-function openWelcome(){ const m = $('welcomeModal'); const was = m.classList.contains('open'); m.classList.add('open'); wlSyncDoor();
+function openWelcome(){ const m = $('welcomeModal'); const was = m.classList.contains('open'); m.classList.add('open'); wlSyncDoor(); hmContinueRender();
   if (!was) { m.scrollTop = 0; if (!document.body.classList.contains('locked')) { try { history.pushState({ lectHome: 1 }, ''); } catch(e) {} } }
   const c = inviteCode(); if (c && $('codeIn')) { $('codeIn').value = c; $('codeMsg').textContent = 'Your code is saved.'; } }
 function closeWelcome(fromPop){ if (document.body.classList.contains('locked')) return; wlDemoStop(); $('welcomeModal').classList.remove('open'); try { localStorage.setItem('welcomed', '1'); } catch(e) {}
@@ -6797,6 +6843,10 @@ function sendVisit(){
     total: (story.sentences || []).length }, true).catch(() => {});
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
+$('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
+['glDate', 'glPer'].forEach(id => $(id).addEventListener('input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : 'pace') + ']').checked = true; glHint(); }));
+document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
+$('goalModal').addEventListener('click', e => { if (e.target === $('goalModal')) closeGoals(); });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 
 /* ---------- in-app tutor (Claude API, token-diet by design) ---------- */
@@ -7210,7 +7260,7 @@ function fillStorySel(wi, selIdx){
   const useGroups = order.some(g => g !== '');
   const addOpt = (parent, i) => {
     const o = document.createElement('option');
-    o.value = i; o.textContent = storyLabel(MANIFEST[i]) + (offerOf(MANIFEST[i].id) === 'soon' ? ' \u00b7 forthcoming' : '');
+    o.value = i; o.textContent = storyLabel(MANIFEST[i]) + (offerOf(MANIFEST[i].id) === 'soon' ? ' \u00b7 forthcoming' : '') + partMark(MANIFEST[i].id);
     parent.appendChild(o);
   };
   order.forEach(g => {
@@ -7338,7 +7388,7 @@ function buildInsertEl(ins){
 }
 $('workSel').onchange = () => {
   storyFilterText = '';
-  fillStorySel(+$('workSel').value, null);
+  fillStorySel(+$('workSel').value, lastInWork(+$('workSel').value));   // back to where you were in that work
   loadEntryByIndex(+$('storySel').value);
 };
 $('storySel').onchange = () => loadEntryByIndex(+$('storySel').value);
@@ -7475,11 +7525,312 @@ function loadStory(s){
   applyScan();
   hidePop();
   render();
-  let pos = 0;
-  try { pos = parseInt(localStorage.getItem('pos:' + s.id)) || 0; } catch(e) {}
-  focusSent(Math.min(pos, s.sentences.length - 1), pos > 0);
+  rpOnStory(s);
+  const pos = rpPosOf(s.id);
+  focusSent(Math.max(0, Math.min(pos, s.sentences.length - 1)), pos > 0);
   try { localStorage.setItem('story', s.id); } catch(e) {}
 }
+
+/* ---------- reading progress and goals (Zev, 2026-12-06) ----------
+   Everyone: the reader remembers where you are in every text, shows how much of each work you have
+   read, and offers a reading goal for a long work ("finish by a date" or "so many lines a day").
+   Goals are offered, never forced: no streaks, no badges; a missed day just spreads what is left.
+   A sentence counts as read once it has stayed in the middle of the screen long enough to read it
+   (or the reader tapped it). Saved in this browser; for a signed-in reader the service keeps a
+   merged copy, so progress follows them to every device (POST /progress, beta-worker.js).
+   Record: { s: {storyId: {r: read-sentence bitmap (hex), n: sentences read, u: units read, p: place, t}},
+             d: {day: {workKey: units read that day}}, g: {workKey: goal}, off: {workKey: declined at},
+             last: {id, t, at} }.  Units are lines for verse works, sentences otherwise. */
+const RP_KEY = (TESTING ? 't_' : '') + 'lectProg';
+let SIZES = {};          // story id -> [sentences, units, verse sentences]  (sizes.json)
+const sizesP = fetch('sizes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { SIZES = d || {}; }).catch(() => {});
+let RP = rpRead();
+let rpCtx = null;        // the open text: { id, wk, units: [per sentence], dwell: {} }
+let rpSyncTimer = 0, rpSyncOff = false, rpDirty = false;
+
+function rpRead(){ try { const o = JSON.parse(localStorage.getItem(RP_KEY) || 'null'); if (o && o.s) return Object.assign({ v: 1, s: {}, d: {}, g: {}, off: {}, last: null }, o); } catch(e) {} return { v: 1, s: {}, d: {}, g: {}, off: {}, last: null }; }
+function rpWrite(){ try { localStorage.setItem(RP_KEY, JSON.stringify(RP)); } catch(e) {} }
+function rpSave(){ rpWrite(); rpDirty = true; rpSyncSoon(20000); }
+function dayKey(d){ d = d || new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+function dayAdd(k, n){ const d = new Date(k + 'T12:00:00'); d.setDate(d.getDate() + n); return dayKey(d); }
+function daysBetween(a, b){ return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5); }
+function fmtDate(k){ try { return new Date(k + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }); } catch(e) { return k; } }
+function fmtN(n){ return Math.round(n).toLocaleString('en-US'); }
+
+/* read-sentence bitmap as hex, 4 sentences a character */
+function bmHas(h, i){ return ((parseInt(h[i >> 2] || '0', 16) >> (i & 3)) & 1) === 1; }
+function bmSet(h, i){ const c = i >> 2; while (h.length <= c) h += '0'; return h.slice(0, c) + (parseInt(h[c], 16) | (1 << (i & 3))).toString(16) + h.slice(c + 1); }
+function bmOr(a, b){ const n = Math.max(a.length, b.length); let o = ''; for (let i = 0; i < n; i++) o += (parseInt(a[i] || '0', 16) | parseInt(b[i] || '0', 16)).toString(16); return o; }
+function bmCount(h){ let c = 0; for (const ch of h) { let v = parseInt(ch, 16) || 0; while (v) { c += v & 1; v >>= 1; } } return c; }
+/* Must match rpMerge in .github/cloudflare/beta-worker.js */
+function rpMerge(a, b){
+  a = a && typeof a === 'object' ? a : {}; b = b && typeof b === 'object' ? b : {};
+  const out = { v: 1, s: {}, d: {}, g: {}, off: {}, last: null };
+  const as = a.s || {}, bs = b.s || {};
+  new Set(Object.keys(as).concat(Object.keys(bs))).forEach(id => {
+    const x = as[id], y = bs[id];
+    if (!x || !y) { out.s[id] = Object.assign({}, x || y); return; }
+    const newer = (y.t || 0) > (x.t || 0) ? y : x, r = bmOr(x.r || '', y.r || '');
+    out.s[id] = { r, n: bmCount(r), u: Math.max(x.u || 0, y.u || 0), p: newer.p, t: Math.max(x.t || 0, y.t || 0) };
+  });
+  [a.d || {}, b.d || {}].forEach(d => Object.keys(d).forEach(day => {
+    const o = out.d[day] || (out.d[day] = {});
+    Object.keys(d[day] || {}).forEach(w => { o[w] = Math.max(o[w] || 0, +d[day][w] || 0); });
+  }));
+  [a.g || {}, b.g || {}].forEach(g => Object.keys(g).forEach(w => { if (!out.g[w] || (g[w].made || 0) > (out.g[w].made || 0)) out.g[w] = g[w]; }));
+  [a.off || {}, b.off || {}].forEach(f => Object.keys(f).forEach(w => { out.off[w] = Math.max(out.off[w] || 0, +f[w] || 0); }));
+  [a.last, b.last].forEach(l => { if (l && l.id && (!out.last || (l.t || 0) > (out.last.t || 0))) out.last = l; });
+  return out;
+}
+
+/* Units of each sentence; must match sent_units in .github/scripts/build_sizes.py */
+function sentUnitsAll(sents, numbering){
+  let prevLast = null;
+  const byLine = !numbering || numbering === 'line';   // "ln" is a line number (not a stanza or clause number)
+  return sents.map(s => {
+    if (!s.v) { prevLast = null; return 1; }
+    const n = String(s.t || '').split('\n').filter(x => x.trim()).length || 1;
+    if (byLine && Number.isInteger(s.ln)) { const u = prevLast === s.ln ? n - 1 : n; prevLast = s.ln + n - 1; return u; }
+    prevLast = null; return n;
+  });
+}
+function manifestOf(id){ return MANIFEST.find(m => m.id === id) || null; }
+function workOfKey(wk){ return WORKS.find(w => w.key === wk) || null; }
+/* A work's size and how much of it has been read. */
+function workStats(wk){
+  const w = workOfKey(wk); if (!w) return null;
+  let S = 0, U = 0, V = 0, rs = 0, ru = 0, parts = 0, done = 0;
+  w.indices.forEach(i => {
+    const id = MANIFEST[i].id, z = SIZES[id]; parts++;
+    if (z) { S += z[0]; U += z[1]; V += z[2]; }
+    const st = RP.s[id];
+    if (st) { rs += Math.min(st.n || 0, z ? z[0] : 1e9); ru += Math.min(st.u || 0, z ? z[1] : 1e9); if (z && st.n >= z[0] * 0.95) done++; }
+  });
+  const lines = S > 0 && V >= S * 0.6;
+  return { w, parts, done, lines, unit: lines ? 'lines' : 'sentences', total: lines ? U : S, read: lines ? ru : rs };
+}
+function workToday(wk, day){ const d = RP.d[day || dayKey()]; return (d && d[wk]) || 0; }
+function partMark(id){
+  const z = SIZES[id], st = RP.s[id];
+  if (!z || !st || !st.n) return '';
+  if (st.n >= z[0] * 0.95) return ' ✓';
+  return ' · ' + Math.max(1, Math.round(100 * st.n / z[0])) + '%';
+}
+
+/* What the goal asks of today. */
+function goalState(wk){
+  const g = RP.g[wk]; if (!g || g.del) return null;
+  const ws = workStats(wk); if (!ws) return null;
+  const today = dayKey(), done = workToday(wk), left = Math.max(0, ws.total - ws.read);
+  if (left === 0) return { g, ws, finished: true, text: 'Goal reached: you have read the whole of it.' };
+  if (g.kind === 'date') {
+    const days = daysBetween(today, g.end) + 1;
+    if (days <= 0) return { g, ws, text: 'Your date (' + fmtDate(g.end) + ') has passed with ' + fmtN(left) + ' ' + ws.unit + ' to go. Choose a new date whenever you like.' };
+    const per = Math.ceil((left + done) / days), rest = Math.max(0, per - done);
+    return { g, ws, per, done, text: 'Goal: finish by ' + fmtDate(g.end) + '. ' + (rest === 0 ? 'Today’s reading is done (' + fmtN(done) + ' ' + ws.unit + ').' : 'Today: about ' + fmtN(per) + ' ' + ws.unit + (done ? ', ' + fmtN(done) + ' read so far.' : '.')) };
+  }
+  const per = Math.max(1, g.per | 0), dleft = Math.ceil(Math.max(0, left - Math.max(0, per - done)) / per);
+  return { g, ws, per, done, text: 'Goal: ' + fmtN(per) + ' ' + ws.unit + ' a day. ' + (done >= per ? 'Today’s reading is done (' + fmtN(done) + ').' : 'Today: ' + fmtN(done) + ' of ' + fmtN(per) + '.') + ' At this pace you finish around ' + fmtDate(dayAdd(today, dleft)) + '.' };
+}
+
+/* ---- the open text ---- */
+function rpOnStory(s){
+  const m = manifestOf(s.id);
+  if (!m) { rpCtx = null; rpRender(); return; }
+  const units = sentUnitsAll(s.sentences || [], s.numbering);
+  if (!s._full && !SIZES[s.id]) SIZES[s.id] = [units.length, units.reduce((a, b) => a + b, 0), (s.sentences || []).filter(x => x.v).length];
+  rpCtx = { id: s.id, wk: workKeyOf(m), units, dwell: {}, lastPos: -1, since: Date.now() };
+  const st = RP.s[s.id];
+  if (st && st.r) {   // recount from the bitmap now that the sentences are here
+    let n = 0, u = 0; units.forEach((x, i) => { if (bmHas(st.r, i)) { n++; u += x; } });
+    if (!s._full) { st.n = n; st.u = u; }
+  }
+  RP.last = { id: s.id, t: Date.now(), at: (RP.last && RP.last.id === s.id && RP.last.at) || '' };
+  rpWrite();
+  rpRender();
+}
+function rpPosOf(id){ const st = RP.s[id]; if (st && st.p != null) return st.p; let p = 0; try { p = parseInt(localStorage.getItem('pos:' + id)) || 0; } catch(e) {} return p; }
+function rpEntry(id){ return RP.s[id] || (RP.s[id] = { r: '', n: 0, u: 0, p: 0, t: 0 }); }
+function rpSetPos(i){
+  if (i < 0 || !rpCtx || !story || story.id !== rpCtx.id || i === rpCtx.lastPos) return;
+  rpCtx.lastPos = i;
+  const st = rpEntry(rpCtx.id); st.p = i; st.t = Date.now();
+  const sn = (story.sentences || [])[i] || {};
+  RP.last = { id: rpCtx.id, t: st.t, at: !Number.isInteger(sn.ln) ? 'sentence ' + (i + 1) : story.numbering === 'stanza' ? 'stanza ' + sn.ln : story.numbering === 'clause' ? '\u00a7' + sn.ln : 'line ' + sn.ln };
+  rpSave();
+}
+function rpMarkRead(i){
+  if (!rpCtx || !story || story.id !== rpCtx.id || i < 0 || i >= rpCtx.units.length) return;
+  const st = rpEntry(rpCtx.id);
+  if (bmHas(st.r || '', i)) return;
+  st.r = bmSet(st.r || '', i); st.n = (st.n || 0) + 1;
+  const ws = workStats(rpCtx.wk), add = ws && ws.lines ? rpCtx.units[i] : 1;
+  st.u = (st.u || 0) + rpCtx.units[i]; st.t = Date.now();
+  const d = RP.d[dayKey()] || (RP.d[dayKey()] = {});
+  d[rpCtx.wk] = (d[rpCtx.wk] || 0) + add;
+  rpSave();
+  rpRender(true);
+  const ss = $('storySel'), mi = MANIFEST.findIndex(x => x.id === rpCtx.id), o = ss && Array.from(ss.options).find(x => +x.value === mi);
+  if (o) { const t = storyLabel(MANIFEST[mi]) + (offerOf(MANIFEST[mi].id) === 'soon' ? ' · forthcoming' : '') + partMark(MANIFEST[mi].id); if (o.textContent !== t) o.textContent = t; }
+}
+/* Once a second: sentences sitting in the middle of the screen gather reading time; one counts as
+   read after about a second per 30 characters (2 to 15 seconds). The sentence across the 40% line
+   is where you are. Fast scrolling past text counts nothing. */
+setInterval(() => {
+  if (!rpCtx || !story || document.hidden || $('welcomeModal').classList.contains('open')) return;
+  const els = document.querySelectorAll('#text .sent[data-i]'); if (!els.length) return;
+  const H = window.innerHeight, top = H * 0.2, bot = H * 0.85, mark = H * 0.4;
+  let here = -1, best = 1e9, focusIn = false;
+  for (const el of els) {
+    const r = el.getBoundingClientRect();
+    if (r.bottom < top) continue;
+    if (r.top > bot) break;
+    const i = +el.dataset.i;
+    if (i === focusedIdx) focusIn = true;
+    const dist = r.top <= mark && r.bottom >= mark ? 0 : Math.min(Math.abs(r.top - mark), Math.abs(r.bottom - mark));
+    if (dist < best) { best = dist; here = i; }
+    const sn = story.sentences[i]; if (!sn) continue;
+    const need = Math.min(15, Math.max(2, String(sn.t || '').length / 30));
+    rpCtx.dwell[i] = (rpCtx.dwell[i] || 0) + 1;
+    if (rpCtx.dwell[i] >= need) rpMarkRead(i);
+  }
+  if (Date.now() - rpCtx.since > 2500) rpSetPos(focusIn ? focusedIdx : here);   // after the opening scroll settles
+}, 1000);
+
+/* ---- the reading strip under the title ---- */
+function rpRender(light){
+  const box = $('rdStrip'); if (!box) return;
+  if (!rpCtx) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  const ws = workStats(rpCtx.wk);
+  if (!ws || !ws.total) { box.style.display = 'none'; return; }
+  const pct = Math.min(100, 100 * ws.read / ws.total), gs = goalState(rpCtx.wk);
+  const label = ws.w.label;
+  const line = escapeHtml(label) + ': ' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') + ' read (' + fmtN(ws.read) + ' of ' + fmtN(ws.total) + ' ' + ws.unit + ')' : fmtN(ws.total) + ' ' + ws.unit + (ws.parts > 1 ? ' in ' + ws.parts + ' parts' : ''));
+  if (light && box.dataset.wk === rpCtx.wk && box.querySelector('.rdStat')) {
+    box.querySelector('.rdBar span').style.width = pct + '%';
+    box.querySelector('.rdStat').innerHTML = line;
+    const gl = box.querySelector('.rdGoal'); if (gl) gl.textContent = gs ? gs.text : '';
+    return;
+  }
+  box.dataset.wk = rpCtx.wk;
+  box.style.display = '';
+  const m = manifestOf(rpCtx.id);
+  const long = ws.total >= 200 || ws.parts >= 3;
+  const offer = !gs && long && !RP.off[rpCtx.wk] && !(m && gated() && openingOnly(m)) && ws.read < ws.total;
+  let h = '<div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
+    '<div class="rdLine"><span class="rdStat">' + line + '</span>' +
+    '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
+    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
+  if (offer) {
+    const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91);
+    h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a reading goal for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
+      '<div class="rdOfferBtns"><button type="button" data-g="30">Finish in a month <span>(about ' + fmtN(a) + ' ' + ws.unit + ' a day)</span></button>' +
+      '<button type="button" data-g="91">Finish in three months <span>(about ' + fmtN(b) + ' a day)</span></button>' +
+      '<button type="button" data-g="other">Something else…</button>' +
+      '<button type="button" data-g="no" class="rdNo">Not now</button></div></div>';
+  }
+  box.innerHTML = h;
+  $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
+  box.querySelectorAll('.rdOffer button').forEach(b => b.onclick = () => {
+    const v = b.dataset.g;
+    if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
+    if (v === 'other') { openGoals(rpCtx.wk); return; }
+    RP.g[rpCtx.wk] = { kind: 'date', end: dayAdd(dayKey(), +v - 1), made: Date.now() }; rpSave(); rpRender();
+  });
+}
+
+/* ---- the goal panel ---- */
+let goalWk = null;
+function openGoals(wk){
+  goalWk = wk || (rpCtx && rpCtx.wk);
+  const ws = goalWk && workStats(goalWk); if (!ws) return;
+  const g = RP.g[goalWk] && !RP.g[goalWk].del ? RP.g[goalWk] : null;
+  $('glTitle').textContent = 'Reading goal: ' + ws.w.label;
+  $('glStat').textContent = fmtN(ws.read) + ' of ' + fmtN(ws.total) + ' ' + ws.unit + ' read' + (ws.parts > 1 ? ', ' + ws.done + ' of ' + ws.parts + ' parts finished.' : '.');
+  $('glUnit').textContent = ws.unit;
+  const left = Math.max(1, ws.total - ws.read);
+  $('glDate').min = dayKey();
+  $('glDate').value = g && g.kind === 'date' ? g.end : dayAdd(dayKey(), 29);
+  $('glPer').value = g && g.kind === 'pace' ? g.per : Math.max(1, Math.ceil(left / 30));
+  document.querySelector('input[name=glKind][value=' + (g && g.kind === 'pace' ? 'pace' : 'date') + ']').checked = true;
+  $('glRemove').style.display = g ? '' : 'none';
+  $('glMsg').textContent = '';
+  glHint();
+  const others = Object.keys(RP.g).filter(k => k !== goalWk && !RP.g[k].del && workOfKey(k)).map(k => {
+    const s = goalState(k); return s ? '<li><b>' + escapeHtml(s.ws.w.label) + '</b> — ' + escapeHtml(s.text) + ' <button type="button" class="rdBtn" data-open="' + escapeHtml(k) + '">Open</button></li>' : '';
+  }).join('');
+  $('glOthers').innerHTML = others ? '<h4>Your other goals</h4><ul>' + others + '</ul>' : '';
+  $('glOthers').querySelectorAll('button[data-open]').forEach(b => b.onclick = () => { closeGoals(); openWork(b.dataset.open); });
+  $('glSync').textContent = (SERVICE_URL && inviteCode()) ? 'Your progress and goals are saved to your account, so they follow you to your other devices.' : 'Your progress and goals are saved in this browser. Sign in from Home to keep them on all your devices.';
+  $('goalModal').classList.add('open');
+}
+function glHint(){
+  const ws = workStats(goalWk); if (!ws) return;
+  const left = Math.max(0, ws.total - ws.read), kind = (document.querySelector('input[name=glKind]:checked') || {}).value;
+  let t = '';
+  if (kind === 'date') { const d = daysBetween(dayKey(), $('glDate').value) + 1; if (d > 0) t = 'That is about ' + fmtN(Math.ceil(left / d)) + ' ' + ws.unit + ' a day.'; }
+  else { const p = Math.max(1, +$('glPer').value || 1); t = 'At that pace you finish around ' + fmtDate(dayAdd(dayKey(), Math.ceil(left / p) - 1)) + '.'; }
+  $('glCalc').textContent = t;
+}
+function closeGoals(){ $('goalModal').classList.remove('open'); }
+function saveGoal(){
+  const kind = (document.querySelector('input[name=glKind]:checked') || {}).value;
+  if (kind === 'date') {
+    const v = $('glDate').value; if (!v || daysBetween(dayKey(), v) < 0) { $('glMsg').textContent = 'Choose a date from today on.'; return; }
+    RP.g[goalWk] = { kind: 'date', end: v, made: Date.now() };
+  } else {
+    const p = Math.round(+$('glPer').value); if (!(p >= 1)) { $('glMsg').textContent = 'Choose how much a day.'; return; }
+    RP.g[goalWk] = { kind: 'pace', per: p, made: Date.now() };
+  }
+  rpSave(); closeGoals(); rpRender(); hmContinueRender();
+}
+function removeGoal(){ RP.g[goalWk] = { del: 1, made: Date.now() }; RP.off[goalWk] = Date.now(); rpSave(); closeGoals(); rpRender(); hmContinueRender(); }
+/* Open a work where the reader last was in it. */
+function openWork(wk){
+  const w = workOfKey(wk); if (!w) return;
+  let best = w.indices[0], bt = -1;
+  w.indices.forEach(i => { const st = RP.s[MANIFEST[i].id]; if (st && (st.t || 0) > bt) { bt = st.t; best = i; } });
+  fillLibrary(best); loadEntryByIndex(best);
+}
+function lastInWork(wi){
+  const w = WORKS[wi]; if (!w) return null;
+  let best = null, bt = 0;
+  w.indices.forEach(i => { const st = RP.s[MANIFEST[i].id]; if (st && (st.t || 0) > bt) { bt = st.t; best = i; } });
+  return best;
+}
+
+/* ---- Home: continue where you left off ---- */
+function hmContinueRender(){
+  const box = $('hmContinue'); if (!box) return;
+  const l = RP.last, m = l && manifestOf(l.id);
+  if (!m || document.body.classList.contains('locked')) { box.style.display = 'none'; return; }
+  const wk = workKeyOf(m), gs = goalState(wk);
+  const goals = Object.keys(RP.g).filter(k => k !== wk && !RP.g[k].del && workOfKey(k)).map(k => goalState(k)).filter(Boolean);
+  box.innerHTML = '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
+    (m.part && (m.workEn || m.work) ? ' · ' + escapeHtml(m.part) : '') + (l.at ? ', ' + escapeHtml(l.at) : '') + '</div>' +
+    (gs ? '<div class="hcGoal">' + escapeHtml(gs.text) + '</div>' : '') +
+    goals.map(s => '<div class="hcGoal"><b>' + escapeHtml(s.ws.w.label) + '.</b> ' + escapeHtml(s.text) + '</div>').join('') +
+    '<button type="button" class="hmBtn" id="hcGo">Continue reading</button>';
+  box.style.display = '';
+  $('hcGo').onclick = () => { closeWelcome(); if (!story || story.id !== l.id) { const i = MANIFEST.findIndex(x => x.id === l.id); if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } };
+}
+
+/* ---- keeping a signed-in reader's devices in step ---- */
+function rpSyncSoon(ms){ clearTimeout(rpSyncTimer); rpSyncTimer = setTimeout(() => rpSyncNow(false), ms); }
+function rpSyncNow(keepalive){
+  if (!SERVICE_URL || rpSyncOff || !inviteCode() || previewOn) return;
+  clearTimeout(rpSyncTimer);
+  const body = { code: inviteCode(), data: RP };
+  if (keepalive && JSON.stringify(body).length > 60000) keepalive = false;
+  rpDirty = false;
+  svcPost('/progress', body, keepalive).then(d => {
+    if (!d || !d.data) return;
+    RP = rpMerge(RP, d.data); rpWrite();
+    if (story && rpCtx) { const st = RP.s[story.id]; if (st && st.r) { let n = 0, u = 0; rpCtx.units.forEach((x, i) => { if (bmHas(st.r, i)) { n++; u += x; } }); if (!story._full) { st.n = n; st.u = u; } } }
+    rpRender(); hmContinueRender();
+  }).catch(e => { if (/not found|404/i.test(String(e && e.message))) rpSyncOff = true; else rpDirty = true; });
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && rpDirty) rpSyncNow(true); });
 
 /* ---------- init ---------- */
 (function init(){
@@ -7497,7 +7848,7 @@ function loadStory(s){
     .then(r => r.ok ? r.json() : {}).then(d => { PROGRESS = (d && d.inProgress) || {}; }).catch(() => {});
   fetch('stories.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
-    .then(data => progressP.then(() => data))
+    .then(data => Promise.all([progressP, sizesP]).then(() => data))
     .then(data => {
       MANIFEST = (data && data.stories) || [];
       let last = null;
@@ -7511,6 +7862,7 @@ function loadStory(s){
         });
       }
       else if (MANIFEST.length) { fillLibrary(idx); loadEntryByIndex(idx); }
+      if (MANIFEST.length) { hmContinueRender(); rpSyncSoon(800); }
       else { fillLibrary(null); $('stTitle').textContent = 'No stories found'; $('stSub').textContent = ''; }
     })
     .catch(() => {

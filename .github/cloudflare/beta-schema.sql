@@ -13,3 +13,5 @@ CREATE TABLE IF NOT EXISTS grants (txn_id TEXT PRIMARY KEY, code TEXT, questions
 CREATE TABLE IF NOT EXISTS paddle_events (event_id TEXT PRIMARY KEY, at TEXT DEFAULT CURRENT_TIMESTAMP, type TEXT, result TEXT);
 CREATE INDEX IF NOT EXISTS codes_sub ON codes (sub_id);
 CREATE TABLE IF NOT EXISTS logins (email TEXT PRIMARY KEY, hash TEXT, expires INTEGER, tries INTEGER DEFAULT 0, day TEXT, sent INTEGER DEFAULT 0);
+-- Reading progress and goals, 2026-12-06: one merged record per account code (see progress() in beta-worker.js).
+CREATE TABLE IF NOT EXISTS progress (code TEXT PRIMARY KEY, data TEXT, at TEXT DEFAULT CURRENT_TIMESTAMP);

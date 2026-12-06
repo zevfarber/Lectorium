@@ -150,5 +150,83 @@
     "ˈidɪnu"
    ]
   }
+ ],
+ "rules": [
+  {
+   "lang": "Akkadian (Old Babylonian)",
+   "name": "akk-tense-iu",
+   "subs": [
+    [
+     "ɪ",
+     "i"
+    ],
+    [
+     "ʊ",
+     "u"
+    ]
+   ]
+  },
+  {
+   "lang": "Latin",
+   "name": "lat-tense-iu",
+   "subs": [
+    [
+     "ɪ",
+     "i"
+    ],
+    [
+     "ʊ",
+     "u"
+    ]
+   ]
+  },
+  {
+   "lang": "Latin",
+   "name": "lat-kw",
+   "subs": [
+    [
+     "kw",
+     "kʷ"
+    ],
+    [
+     "gw",
+     "gʷ"
+    ]
+   ]
+  },
+  {
+   "lang": "Ancient Greek",
+   "name": "grc-open-e",
+   "subs": [
+    [
+     "e(?![ːʊ])",
+     "ɛ"
+    ],
+    [
+     "eʊ",
+     "ɛʊ"
+    ]
+   ]
+  },
+  {
+   "lang": "Ancient Greek",
+   "name": "grc-tense-i",
+   "subs": [
+    [
+     "ɪ",
+     "i"
+    ]
+   ]
+  },
+  {
+   "lang": "Ancient Greek",
+   "name": "grc-tied-au",
+   "subs": [
+    [
+     "aʊ",
+     "a͡ʊ"
+    ]
+   ]
+  }
  ]
 }

@@ -23,7 +23,7 @@ concurrency:
 jobs:
   trial:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,4 +55,4 @@ jobs:
       - name: Trials
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
-        run: python3 .github/listen/pin_trial.py --results ../results --clips 3
+        run: python3 .github/listen/pin_trial.py --results ../results --rules --sample 25

@@ -37,6 +37,78 @@ def flagged_clips(results, word, lang, lib, limit):
     return out
 
 
+def all_clips(results, lang, lib):
+    out = []
+    for f in sorted(glob.glob(os.path.join(results, "phoneme", "*.json"))):
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and "clips" in d and lib.get(d["story"], {}).get("language") == lang:
+            out += [(d["story"], int(i)) for i, r in d["clips"].items() if r.get("heard")]
+    return out
+
+
+def apply_rule(ssml, subs):
+    def one(m):
+        p = m.group(1)
+        for a, b in subs:
+            p = re.sub(a, b, p)
+        return 'ph="%s"' % p
+    return re.sub(r'ph="([^"]*)"', one, ssml)
+
+
+def run_rules(a, lib, L, key):
+    import random
+    rules = json.load(open(os.path.join(HERE, "pin-trials.json"), encoding="utf-8")).get("rules", [])
+    tdir = os.path.join(a.results, "phoneme", "trials")
+    os.makedirs(tdir, exist_ok=True)
+    md = ["# Rule trials", "", "Each rule rewrites every pin of a line; lines are a random sample of the language (seed 11). "
+          "Scores are against the ORIGINAL pins (lower is better). 'Flagged words' counts words over the language's word line.", "",
+          "| rule | lang | lines | line score now → with rule | lines better / worse | flagged words now → with rule |",
+          "|---|---|---|---|---|---|"]
+    out = []
+    for r in rules:
+        lang = r["lang"]
+        pool = all_clips(a.results, lang, lib)
+        random.Random(11).shuffle(pool)
+        rows = []
+        for sid, i in pool[:a.sample]:
+            P.fetch_clip(sid)
+            given = json.load(open("audio/%s/texts.json" % sid, encoding="utf-8")).get(str(i), "")
+            if not given.lstrip().startswith("<speak"):
+                continue
+            new = apply_rule(given, r["subs"])
+            if new == given:
+                continue
+            voice = open("audio/%s/voice.txt" % sid, encoding="utf-8").read().strip().split()[0] \
+                if os.path.exists("audio/%s/voice.txt" % sid) else BP.PINNED[lang]["voice"]
+            cfg = dict(BP.PINNED[lang], voice=voice)
+            ref = P.request_words(given)
+            res = {}
+            for tag, ss in (("now", given), ("rule", new)):
+                mp3 = os.path.join(tdir, "rule-%s-%s-%d-%s.mp3" % (re.sub(r"\W", "", r["name"]), re.sub(r"\W", "", sid), i, tag))
+                open(mp3, "wb").write(BP.synth_ssml(ss, cfg, key))
+                heard = L.hear(mp3)
+                fl, _ = P.flagged_words(ref, heard, lang)
+                res[tag] = {"line": P.score(ref, heard)[0], "flagged": len(fl), "heard": heard}
+            rows.append({"clip": "%s/%d" % (sid, i), **res})
+            print(r["name"], sid, i, res["now"]["line"], res["rule"]["line"], flush=True)
+        out.append({"rule": r, "rows": rows})
+        if rows:
+            m0 = statistics.mean(x["now"]["line"] for x in rows)
+            m1 = statistics.mean(x["rule"]["line"] for x in rows)
+            better = sum(x["rule"]["line"] < x["now"]["line"] - 0.01 for x in rows)
+            worse = sum(x["rule"]["line"] > x["now"]["line"] + 0.01 for x in rows)
+            md.append("| %s | %s | %d | %.3f → %.3f | %d / %d | %d → %d |" % (
+                r["name"], lang, len(rows), m0, m1, better, worse,
+                sum(x["now"]["flagged"] for x in rows), sum(x["rule"]["flagged"] for x in rows)))
+    json.dump(out, open(os.path.join(a.results, "phoneme", "rule-trials.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    open(os.path.join(a.results, "phoneme", "RULE-TRIALS.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+    push_results(a.results, "phoneme listener: rule trials (%d rules)" % len(out))
+
+
 def swap(ssml, old, new):
     return ssml.replace('ph="%s"' % old.replace('"', "&quot;"), 'ph="%s"' % new.replace('"', "&quot;"))
 
@@ -45,9 +117,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", required=True)
     ap.add_argument("--clips", type=int, default=3)
+    ap.add_argument("--rules", action="store_true")
+    ap.add_argument("--sample", type=int, default=25)
     a = ap.parse_args()
     key = os.environ["GOOGLE_TTS_KEY"]
     lib = {e["id"]: e for e in json.load(open("stories.json", encoding="utf-8"))["stories"]}
+    if a.rules:
+        return run_rules(a, lib, P.Listener(), key)
     trials = json.load(open(os.path.join(HERE, "pin-trials.json"), encoding="utf-8"))["trials"]
     L = P.Listener()
     tdir = os.path.join(a.results, "phoneme", "trials")

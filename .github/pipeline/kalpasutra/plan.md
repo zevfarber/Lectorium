@@ -5,7 +5,7 @@
 | part | name | range | status |
 |---|---|---|---|
 | kalpasutra-002 | Devānandā’s dreams and their meaning | Jacobi pp. 34–35 | published |
-| kalpasutra-003 |  | Jacobi pp. 36–37 | todo |
+| kalpasutra-003 |  | Jacobi pp. 36–37 | established |
 | kalpasutra-004 |  | Jacobi pp. 38–39 | todo |
 | kalpasutra-005 |  | Jacobi pp. 40–41 | todo |
 | kalpasutra-006 |  | Jacobi pp. 42–43 | todo |

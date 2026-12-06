@@ -88,11 +88,13 @@ def check_established(p):
         if not IAST_OK.match(t):
             bad = sorted(set(ch for ch in t if not IAST_OK.match(ch)))
             errs.append(f'block {n}: letters outside IAST: {bad}')
-        if re.search(r'[a-zāīūṃṇṭḍ][0-9]|[0-9][a-zāīūṃṇṭḍ]', t):
+        if re.search(r'[a-zāīūṃṇṭḍ][0-9]|[0-9](?!tt[āa]\b)[a-zāīūṃṇṭḍ]', t):   # 2ttā is the manuscripts' abbreviation
             errs.append(f'block {n}: a figure touches a letter (a footnote number left in?) in {t[:60]!r}')
         if t.count('[') != t.count(']') or t.count('(') != t.count(')'):
             errs.append(f'block {n}: unbalanced brackets')
         for tok in words_of(t):
+            if re.fullmatch(r'[0-9]+', tok['core']):
+                continue
             try:
                 K.to_dev(tok['core'])
             except ValueError as ex:
@@ -132,6 +134,10 @@ def words_of(t):
                     break
                 if not (raw.endswith('’') or re.search(r'[kgcjṭḍtdpbmnyrlvsh]$', raw)):
                     break
+                if re.match(r'[\[(‘0-9]', toks[k + 1]):   # never join into a bracket, a quotation or a figure
+                    break
+                if raw.endswith('’') and not re.match(r'[aāiīuūeo]', toks[k + 1]):   # an elision ’ stands before a vowel;
+                    break                                                         # before a consonant it closes a quotation
                 k += 1
                 raw += ' ' + toks[k]
                 depth += toks[k].count('‘')
@@ -182,8 +188,8 @@ to its end on the next page. If no section ends on p. {b}, stop at the end of th
 
 ## Inputs
 - Page images: render each page you need, e.g.
-  `python3 ../run3/page.py {PDF} <pdf page> --zoom 3 --clip 0,0,1,0.55` (top half) and `--clip 0,0.45,1,1` (bottom
-  half); read at full size. The image is the authority for every letter.
+  `python3 ../run3/page.py {PDF} <pdf page> --zoom 3 --clip 0,0,595,300 --out <png>` (top third; --clip is in PDF points, the page is 595 × 842), `--clip 0,280,595,580` and `--clip 0,560,595,842` (middle and bottom
+  thirds); read at full size, and enlarge doubtful spots (--zoom 6–10 on a small clip). The image is the authority for every letter.
 - Working draft: source/raw/*_djvu.txt (OCR of two other scans of the same edition; search for the previous part's
   closing words). It drops and garbles Jacobi's accents (â, ṃ, ṇ, ṭ, ḍ, dotted ọ); never adopt a reading from it
   without the image.

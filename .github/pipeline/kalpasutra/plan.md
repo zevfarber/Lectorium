@@ -4,7 +4,7 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| kalpasutra-002 |  | Jacobi pp. 34–35 | todo |
+| kalpasutra-002 |  | Jacobi pp. 34–35 | established |
 | kalpasutra-003 |  | Jacobi pp. 36–37 | todo |
 | kalpasutra-004 |  | Jacobi pp. 38–39 | todo |
 | kalpasutra-005 |  | Jacobi pp. 40–41 | todo |

@@ -2090,5 +2090,73 @@
   "status": 200,
   "bytes": 84057055,
   "sha256": "88ccc5845c714b34d67786dd32f6293214232932fb86db8d991dd6513809d6bb"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T08:20:30Z",
+  "status": 404
+ },
+ {
+  "url": "https://iiif.wellcomecollection.org/pdf/b30094483",
+  "dest": ".github/pipeline/kalpasutra/source/jacobi1879-wellcome.pdf",
+  "at": "2026-12-06T08:20:31Z",
+  "status": 200,
+  "bytes": 50651148,
+  "sha256": "9f30a4de6d79b6b60a8536043ac2c57affcd4006f8c1c9a4cce35cf7c854cd1d"
+ },
+ {
+  "url": "https://iiif.wellcomecollection.org/presentation/v2/b30094483",
+  "dest": ".github/pipeline/run3/probe/wellcome-b30094483-manifest.json",
+  "at": "2026-12-06T08:20:34Z",
+  "status": 200,
+  "bytes": 525645,
+  "sha256": "460b35f7f2a4ecc2f37c7dc3c15b7511ae0494d428aa681f2485fa71b623dd33"
+ },
+ {
+  "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+  "dest": ".github/pipeline/run3/probe/gretil-index.html",
+  "at": "2026-12-06T08:20:35Z",
+  "status": 200,
+  "bytes": 1033721,
+  "sha256": "4a510b91da2ddc98d341d3e161999f7be208dc0249faecff1735918a1945ec7f"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=kalpasutra+OR+kalpas%C3%BBtra+OR+kalpasootra&fl%5B%5D=identifier&fl[]=title&fl[]=date&fl[]=creator&rows=100&output=json",
+  "dest": ".github/pipeline/run3/probe/search-kalpasutra.json",
+  "at": "2026-12-06T08:20:38Z",
+  "status": 200,
+  "bytes": 17453,
+  "sha256": "63d2b2f6db6c6f57695b62f252106e1d1299d2c519713953dc4e8b23352ee1a5"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=chunhyang+OR+%EC%B6%98%ED%96%A5%EC%A0%84+OR+%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&fl%5B%5D=identifier&fl[]=title&fl[]=date&rows=100&output=json",
+  "dest": ".github/pipeline/run3/probe/search-chunhyang.json",
+  "at": "2026-12-06T08:20:40Z",
+  "status": 200,
+  "bytes": 2831,
+  "sha256": "ea2fa9512ac220d0d8c4283b619c42b22ad35044ad4cbd77cb05cc2c35960907"
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T08:20:41Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/api.php?action=query&list=search&srsearch=%EC%B6%98%ED%96%A5&format=json&srlimit=50",
+  "dest": ".github/pipeline/run3/probe/kowikisource-search-chunhyang.json",
+  "at": "2026-12-06T08:20:43Z",
+  "status": 200,
+  "bytes": 52864,
+  "sha256": "8e11c1d1e931b2e7dd9ab242f1e9f5514f558e91b37b276a42fe4cde86f15263"
+ },
+ {
+  "url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/ogura/L174842/0004.tif/0,800,2808,2500/1400,/0/default.jpg",
+  "dest": ".github/pipeline/run3/probe/chunhyang-0004-left-test.jpg",
+  "at": "2026-12-06T08:20:44Z",
+  "status": 200,
+  "bytes": 314524,
+  "sha256": "5b391e5e001e5f018a905f9439dc2a977a8d1381034ca555840e2fa365a369a2"
  }
 ]

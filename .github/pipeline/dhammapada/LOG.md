@@ -1,0 +1,4 @@
+# Dhammapada — log
+
+- 2026-12-06 · set up for Run 4 at Zev's request (first Pali text), after Arda Viraf: 27 parts (one per vagga; the Brāhmaṇavagga cut in two), each established from the page images of Fausbøll 1855 then drafted. Sources fetched by the runner: Fausbøll 1855 (edition of record) and 1900 (cross-check only; its text is metrically rewritten), with OCR of both as working drafts.
+- 2026-12-06 · pilot 001 · Namo line + Yamakavagga vv. 1–20 + closing line (Fausbøll 1855 pp. 1–4, PDF 21–24), established by eye from the page images; 22 units, 163 glossary forms; drafted directly from the Pali (no translation consulted), glossed and checked in the same session (no subagents); built and validated through these hooks; checked in a headless browser (layout, verse lines, word popup). No audio: Pali voice not chosen.

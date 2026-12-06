@@ -4,14 +4,14 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 304 | 17231 | 17231 | 77 | 260 | 205 |
+| Arabic | listened, no-audio | 309 | 17497 | 17497 | 78 | 265 | 209 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Ancient Greek | no-audio, phoneme | 636 | 8555 | 0 | 0 | 0 | 0 |
-| Latin | audio-switched-off, no-audio, phoneme | 229 | 4352 | 0 | 0 | 0 | 0 |
+| Latin | audio-switched-off, no-audio, phoneme | 233 | 4728 | 0 | 0 | 0 | 0 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 101 | 1291 | 1291 | 15 | 101 | 90 |
-| Sanskrit | listened | 36 | 1059 | 1059 | 466 | 36 | 0 |
+| Sanskrit | listened | 37 | 1108 | 1108 | 483 | 37 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |
@@ -19,7 +19,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Hebrew | listened | 6 | 107 | 107 | 0 | 6 | 6 |
 | Middle Egyptian | no-audio, no-listener | 51 | 42 | 0 | 0 | 0 | 0 |
 | Korean | listened | 1 | 21 | 21 | 1 | 1 | 0 |
-| Prakrit | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
+| Prakrit | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
 | Luwian | no-audio | 4 | 0 | 0 | 0 | 0 | 0 |
 | Phoenician | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
 | Sumerian | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
@@ -29,4 +29,5 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Middle Welsh | no-audio | 14 | 0 | 0 | 0 | 0 | 0 |
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
-| Middle Persian (Pahlavi) | no-audio | 19 | 0 | 0 | 0 | 0 | 0 |
+| Middle Persian (Pahlavi) | no-audio | 21 | 0 | 0 | 0 | 0 | 0 |
+| Pali | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |

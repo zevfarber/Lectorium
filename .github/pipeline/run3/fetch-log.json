@@ -5042,5 +5042,31 @@
   "status": 200,
   "bytes": 184609,
   "sha256": "c748ae4ec271c243ada7b5b8cdd431abfca89ae767c348e6620e2f110524dcb4"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-06T09:26:17Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-06T09:26:18Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog.pdf",
+  "dest": ".github/pipeline/dhammapada/source/fausboll1855.pdf",
+  "at": "2026-12-06T09:26:19Z",
+  "status": 200,
+  "bytes": 12819546,
+  "sha256": "dfeec962ce22c79a564eb90288065f27c95a032e2a2125da8598ef1054c21fda"
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-06T09:26:33Z",
+  "status": 404
  }
 ]

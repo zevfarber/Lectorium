@@ -2989,3 +2989,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 301 · Hārūn al-Rashīd and Abū Muḥammad the Lazy, continued`; title/titleEn as Night 300.
 - Emended (emend.json, 7): P1101L12 وامرة→وامره and P1102L05 لعلّة→لعلّه (ة for the pronoun ه); P1102L02 هزم→عزم; P1102L09 اتعديني→اقعديني (answered by فاقعدتني); P1103L03 تودّنا→تردّنا (as printed two lines on); P1103L22 عذم→عدم; P1104L01 الجواهو→الجواهر. هزم, اتعديني and عذم were flagged by the transcribing run; this run found the other four.
 - Kept as printed with a note (doubtful or the print's habit): ما لا صِدقُ (two tokens read mālan; printed ḍamma on ṣidqu kept, read as predicate 'is true'); أماق for آماق; توفّى read passive tuwuffiya; رحمه (ه for ة); أشتر read ishtari; الغطاس read al-ghiṭās; اللولئ (the print's spelling of al-luʾluʾ); يزالو; فرما ها, فامر هم, فذبحو هم split as printed; الخمسة دراهم with the article on the numeral. Nothing waits on the owner.
+
+## Night 302 (P1104L13–P1106L22, published 2026-12-06, unattended)
+- Library label: `Night 302 · Hārūn al-Rashīd and Abū Muḥammad the Lazy, continued`; title/titleEn as Night 301.
+- Emended (emend.json, 5): P1105L17 عبيدة→عبيده and P1105L18 حملوة→حملوه (ة for the pronoun ه); P1105L23 الكمل→الكسل (flagged by the transcribing run); P1106L01 وضار→وصار; P1106L15 الي→اني.
+- Kept as printed with a note (doubtful or the print's habit): جاو به read jāʾū bihi 'what they have brought' (possibly a slip for جاء); بضبية (ض for ظ, read ẓabya; transliterated as printed, as Night 106 does); فقال at P1106L17 where the first-person narrator would say فقلت; run-together كلواحد, خيرلك, اريدان and split قيود هم; و / هي across the line break; تامريني; رؤسهم.
+- Quotation marks: Abū Muḥammad's narration is reopened with ‘ at the second unit (the review's fix), closed and reopened around قال ابو محمد, and left open at the dawn formula, as in Night 301. Nothing waits on the owner.

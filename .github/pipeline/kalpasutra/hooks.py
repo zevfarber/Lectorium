@@ -301,6 +301,9 @@ def assemble(p, units, gloss):
                     R.die(f'unit {ui}: no gloss for {c!r} (novel form missing from gloss.json)')
                 morph = [{'lemma': m['lemma'], 'gloss': m['gloss'], 'g': [0]} for m in ms]
                 glossary.setdefault(dev, c + ' — ' + '; '.join(m['lemma'] + ' — ' + m['gloss'] for m in ms))
+                for part in K.WORD_DEV.findall(dev):   # २त्ता: the reader's word pattern skips the figure, so key
+                    if part != dev:                     # the letters too (2026-12-06, first 2ttā in kalpasutra-002)
+                        glossary.setdefault(part, glossary[dev])
             dtrail = K.dev_punct(w['trail']).replace('। ॥', '॥').replace('। ।', '।').replace(' ', '') + ('-' if w['hy'] else '')
             glyphs = ([{'s': w['lead'], 'tr': ' ', 'role': 'punct'}] if w['lead'] else []) + [{'s': dev, 'tr': c}] + \
                      ([{'s': dtrail, 'tr': ' ', 'role': 'punct'}] if dtrail else [])

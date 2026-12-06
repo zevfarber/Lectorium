@@ -42,7 +42,7 @@ carries its glosses (`morph`, one entry per compound member, in order).
 - Śvetāmbara tradition is the text's own; where Digambaras differ (the embryo transfer), one neutral sentence.
 - House renderings so far (pilot): namo "homage"; arihaṃta "Arhat"; siddha "Siddha"; kevala-vara-nāṇa-daṃsaṇa
   "supreme, absolute knowledge and perception"; teṇaṃ kāleṇaṃ teṇaṃ samaeṇaṃ "at that time, at that moment";
-  taṃ jahā "namely". Add new ones here when a part sets one.
+  taṃ jahā "namely"; (002) Devāṇuppiya (voc.) "beloved of the gods"; jāva in `l` "…", the skipped words restored in `i`; jaeṇaṃ vijaeṇaṃ vaddhāvei "greets with (wishes of) victory and triumph"; soccā nisamma "having heard and pondered". Add new ones here when a part sets one.
 
 ## Glossary
 Per form (`source/forms.json`, core lowercased): `[{"lemma": "<Prakrit stem (Skt …)>", "gloss": "<meaning (grammar)>"}]`,

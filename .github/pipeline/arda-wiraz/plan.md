@@ -28,7 +28,7 @@
 | arda-wiraz-022 | Chapters 69–73 · Hell: defiant wives, seducer, menstrual impurity, vanity | pp. 101–106 | published |
 | arda-wiraz-023 | Chapters 74–77 · Hell: upside-down souls, cattle killers, hungry workers | pp. 106–110 | published |
 | arda-wiraz-024 | Chapters 78–81 · Hell: abortion, lying judge, false weights, witch | pp. 110–115 | published |
-| arda-wiraz-025 | Chapters 82–86 · Hell |  | todo |
+| arda-wiraz-025 | Chapters 82–86 · Hell: sharp tongue, menstruant, poisoner, adulteress, next-of-kin | pp. 115–119 | established |
 | arda-wiraz-026 | Chapters 87–91 · Hell |  | todo |
 | arda-wiraz-027 | Chapters 92–98 · Hell |  | todo |
 | arda-wiraz-028 | Chapters 99–100 · Hell |  | todo |

@@ -97,3 +97,126 @@ Totals: 2 major, 8 minor, 6 style.
   step adopts them, units 24, 43, 51 (t and n) and the gloss keys must change together.
 - The same list has "p. 42 l. 30 ûsiya" (a diacritic correction only; §33 ūsiya as established) and "p. 43 l. 28
   camikara → câmikara" (the Wellcome copy already prints câmîkara; `t` keeps cāmīkara).
+
+## Pass 2
+
+Checked all 108 gloss.json keys and every member against the text, the units as they stand after pass 1, Jacobi's
+glossary (scan, pp. 129–173, every cited entry looked up), his notes pp. 104–105, footnotes pp. 42–44 and the
+Additions and Corrections; then a second full pass over units.json. Corrigenda decision (coordinator): `t` stays as
+printed in the body of the edition; notes and glosses report Jacobi's corrections. Edits by script (member-level
+replacement with an assert on the old lemma; units by str.replace with single-occurrence asserts; `t` untouched).
+After editing: both files parse; the gloss key set equals novel-forms.json exactly (108); every compound key has at
+least one entry per hyphen member, in order; the 54 units still tile the 7 blocks. 140 member entries changed in
+75 keys; 2 unit notes changed; 1 __broaden__ added.
+
+Pass 2 totals: 12 major, 13 minor, 3 style.
+
+### Changes — gloss.json (key · field · severity · what was wrong · what was done)
+
+1. haḍe · lemma/gloss · major · "uncertain: Jacobi's glossary has no entry": glossary p. 172 "haḍa hṛta 31, 92".
+   → "taken away, carried off (past participle; acc. pl. masc. in -e)".
+2. dūmiya-ghaṭṭha-maṭṭhe · member 1 · major · "no entry": glossary p. 149 "dūmiya (dhavalita) 32". → "dūmiya (Jacobi:
+   = Skt dhavalita) whitened, whitewashed".
+3. oyaviya-khomiya-… · member 1 · major · "spread out, laid (uncertain; no entry)": glossary p. 138 "oyaviya
+   parikarmita 32", as unit 13 says. → "worked, finished, dressed"; khomiya Skt kṣaumika (not kṣaumita).
+4. āīṇaga-rūya-būra-… · member 3 · major · būra "no entry": glossary p. 158 "būra (pūra) bādara 32". Fixed; also
+   āīṇaga ājina(ka) with the EM variant, rūya Skt rūta (not ruta), tūla with the commentary's reading tulla the right
+   way round (as unit 14 after pass 1).
+5. thira-laṭṭha-pauṭṭha-… · member 3 · major · pauṭṭha "well-grown, excellent (no entry)": glossary p. 152 "pauṭṭha
+   prakoṣṭha 35". → Jacobi's prakoṣṭha, sense here uncertain, perhaps "prominent" (as unit 30). viḍaṃbiya "adorned,
+   embellished" → "imitated, made a show of; set off (uncertain)" (unit 30).
+6. ratt’-uppala-…-jihaṃ · member 7 · major · nillāliya "no entry": glossary p. 151 "nillāliya nirlālita 35". Fixed.
+7. vicitta-ulloya-cittiya-tale · members 1, 2, 4 · major · tala glossed "with a wonderfully painted ceiling and
+   floor-surface", the reading pass 1 removed. Aligned with unit 7: tala "surface; under side (of a canopy), floor";
+   bahuvrīhi per the commentary, the cilliya variant noted; ulloya with Jacobi's "ulloka or ulloya" (ulloca in the
+   commentary).
+8. taoya-cauddaṃtaṃ · member 1 · major · "uncertain … or tato ca 'and then'", an alternative the commentary rejects.
+   Aligned with unit 19: taoya (Skt tataujas; Jacobi ta’oya), "of far-reaching might", the commentary's reasoning.
+9. pahā-samudaovahārehiṃ · member 3 · major · uvahāra "offering, gift … 'with offerings of masses of light'":
+   Jacobi p. 137 "uvahāra upahāra (vistāraṇa) 34" and unit 24 have "spreading out". Corrected; samudaya → samudaa
+   (the form in the compound).
+10. vayaṇa-sirī-pallava-patta-cāru-jīhaṃ · member 4 · major · patta "(Skt patra) leaf": Jacobi p. 154 "patta prātta
+    (prasārita) 35" and unit 38 say "spread out, not patra". Corrected.
+11. kamala-pajjalaṃta-kara-gahiya-mukka-toyaṃ · member 3 · major · kara "hand; here trunk": these are Śrī's hands
+    holding lotuses (unit 50). → "hand"; toya made the bahuvrīhi final with the uncertainty of unit 50.
+12. Dream 4 (§36) accusatives · final members · major · Sonnet put "(acc. sg., agreeing with the fem. Siriṃ)" on the
+    final noun (calaṇa, naha, jaṃghā, rūva, saṃṭhiya …). That gives the case and gender of the compound to a noun that
+    is masc. or neut. in itself, and pins the gloss to a line. Each compound is checked: calaṇaṃ, nahaṃ, var’-aṃguliṃ,
+    jaṃghaṃ, jāṇuṃ, pīvaroruṃ, soṇi-cakkaṃ, roma-rāiṃ, jaghaṇaṃ, majjhaṃ, aṃg’-uvaṃgiṃ, kalasaṃ, loyaṇaṃ, toyaṃ,
+    kesa-hatthaṃ and pasattha-rūvaṃ are **bahuvrīhis** ("whose feet are …"), acc. sg. fem. in -aṃ (Skt -ām), -iṃ or
+    -uṃ. They are now labelled that way, with the noun's own meaning given first. saṃṭhiyaṃ is a participle used as an
+    adjective ("adj.; acc. sg. fem. in -aṃ"), not a noun. vāsiṇiṃ is the fem. -ī, and aṃg’-uvaṃgī the fem. in -ī that
+    Jacobi's glossary enters ("°uvaṃgī fem. of the preceding"); uvaṃgi → lemma uvaṃga (Skt upāṅga).
+
+### Changes — gloss.json, minor and style
+
+13. Dreams 1–3 (§§33–35) · final members · minor · The bahuvrīhi finals (mūla, ppamāṇa, ghosa, ppabha, kakuha,
+    cchavi, aṃga ×2, siṃga, daṃta "tooth", muha ×2, uṭṭha, jiha, nayaṇa, khaṃdha, laṃgūla, ākāra, naha, jīha, ūru ×2)
+    were labelled like the plain noun. Each is now "(acc. sg. masc.); the compound is a bahuvrīhi, 'whose …'".
+    subha, siva, daṃta "tamed", sohiya, picchaṇijja and kayaṃbiya are now marked as adj., participle or gerundive.
+14. Invented or wrong stems · lemma · minor · oru → ūru (varoruṃ, visāla-pīvara-varoruṃ, gaya-vara-…-pīvaroruṃ);
+    ovaciya → uvaciya; ovamāṇa → uvamāṇa (Jacobi "uvamāṇa upamāna 36"); ppabha → pabhā; cchavi → chavi; ppamāṇa →
+    pamāṇa; ddaha → daha (Jacobi "daha hrada"); coddassa → coddasa; paṃḍurataraṃ → paṃḍura (Skt pāṇḍura, not
+    paṇḍura, in both keys); gaiṃda → ga’iṃda as Jacobi prints it. The seam doubling and contractions are explained in
+    the glosses.
+15. Skt equivalents corrected from the glossary · lemma · minor · usabha ṛṣabha (not vṛṣabha); uddāla avadalana (not
+    avadāla); mālaya mālikā; urattha uraḥ-stha; rāya rājan; jalajaliṃta jājvalyamāna (not jvalat); pariṇaddha
+    parinaddha; aivayaṃta atipatat or ativrajat; vaṭṭia vartaka (Jacobi sāliṅgana-vartaka, not vartikā). vivvoyaṇa:
+    "(Skt upadhāna)" was the commentary's gloss, not an etymon, so it now says so (origin uncertain; bb variant).
+16. Missing or misquoted Jacobi equivalents filled · lemma/gloss · minor · taṃsi (tad, -aṃsi = tasmin); māiya (meya;
+    the draft had guessed "mita or māpita; uncertain"); visaya (visada/-ya = viśada, not "probably … uncertain");
+    āḍova (āṭopa; "uncertain" removed); pakkhaa (pakṣaka = tālavṛnta; "wing" and "uncertain" removed); tuppa (mrakṣita,
+    not mṛkṣita); dāṇa (= mada); kuruviṃda (kuruvindāvatta = kuruvindāvarta, an ornament); laḍaha (laṭabha, with the
+    commentary's "very broad" and the uncertainty); uccāgaya (both of Jacobi's readings); picchaṇijja (pecchaṇijja,
+    pi-); gaṃdha-vaṭṭi (Jacobi gandhavarti, not "gandhavartti, a ball of perfumes").
+17. āia-pattiya-vibhūsieṇa · members 1–2 · minor · "Jacobi: aiya, ādita or ācita" misquoted; "trusted, set (Jacobi's
+    rendering)". → āia ādṛta, pattiya pratyayita, with Jacobi's alternative ācita-pattrika and the commentary's
+    ātiya-pattiya, all marked uncertain (as unit 47).
+18. kālāgaru-…-uddhuyābhirāme · members 3–4 · minor · kuṃdurukka "frankincense" and turukka "olibanum" were given as
+    certain and contradicted each other and unit 9. Both are now "a fragrant resin … (identification uncertain)",
+    with Jacobi's "id.".
+19. sāliṃgaṇa-vaṭṭie · member 2 · minor · āliṃgaṇa "embrace; a body-length cushion": the cushion is the vaṭṭia.
+    → "embrace, embracing".
+20. tap-paḍhamayāe · member 2 · minor · "(fem. sg. in -āe)" → "(instr. sg. in -āe)", with Jacobi's tatprathamatā.
+21. ūsiya-sunimmiya-…-laṃgūlaṃ · member 4 · minor · apphoḍiya "struck against the ground" is supported nowhere (the
+    commentary has ācchoṭita). → "lashed, flicked".
+22. Corrigenda (coordinator's decision) · gloss · minor · dhavala-…-payarāireya (aireya: Jacobi's glossary airega,
+    -ya; the Corrections read payarāirega), jacc’-aṃjaṇa-… (tanuya: the Corrections read taṇuya; glossary "taṇuya
+    tanu(ka)"), suvisada-…-laṃbhaṃta (the Corrections read laṃbaṃta), cāmīkara (the corrigendum against what the
+    copy prints). Each gloss now gives the corrected reading.
+23. āṇaṇa-kuḍuṃbieṇaṃ · member 2 · minor · Rewritten without the unsupported "uncertain"; Jacobi's kauṭumbika and
+    the commentary's simile now stated plainly (as unit 49).
+24. __broaden__ · minor · majjheṇaṃ (known: "instr. sg., 'through the midst'", from 005) does not cover §32 majjheṇaṃ
+    gaṃbhīre, "deep in the middle". Added "in the middle (adverbial)".
+25. Elision and contraction · gloss · style · Elided finals (paṇāsiy’, gaṃdh’, ratt’, suṃdar’, tupp’, tikkh’,
+    nillāliy’, var’, jacc’, aṃg’, juyal’, paṃḍur’) and vowel contractions (puṃjovayāra, uddhuyābhirāma, samudaovahāra,
+    maṃsalovaciya, mūsāgaya, kesarāḍova, somākāra, uccāgaya, sarisovamāṇa, kuruviṃdāvatta, vaṭṭāṇupuvva,
+    tavaṇijjābharaṇa, aṃsovasatta, kamalāmala, ga’iṃdoru, karābhisiccamāṇa) are now marked on the member, in the
+    005 style.
+26. Assorted · gloss · style · galia "uncertain" removed (Jacobi "galiya galita"); daga-raya (udaka-rajas) added;
+    uvayāra given with both of Jacobi's equivalents; maghamaghaṃta given with both of Jacobi's comparisons; gāhā gloss
+    made general; vayaṇam labelled acc. sg. neut.; vāsiṇī and abhisiccamāṇa form labels.
+
+### Changes — units.json (unit · field · severity · what was wrong · what was done)
+
+27. 41 · n · minor · "āṇupuvva (ānupūrva)": Jacobi's glossary (p. 130) enters "aṇupuvva anupūrva 36";
+    vaṭṭa + aṇupuvva contract to vaṭṭāṇupuvva. Corrected, and the contraction stated (matches the gloss).
+28. 33 · n · style · āvattāyaṃta given as āvartāyamāna, while the gloss follows Jacobi's āvartamāna. The note now
+    cites Jacobi's glossary form.
+
+(The re-read of all 54 units found nothing else. Pass 1's changes were re-checked against the new glosses, and
+the house renderings and § references are consistent.)
+
+### Considered and refused
+
+- patta in §35: the glossary's print looks like "prātta"; the gloss and unit 38 write pratta (the usual Sanskrit
+  form of pra-datta). Not changed.
+- jiha / jīhā: Jacobi's headword is "jiha jihvā 35"; the lemma is now jihā/jīhā (the fem. noun), with the
+  short-i print noted. The difference is cosmetic.
+- ga’iṃdoru: whether the member is uru or ūru cannot be settled (see pass 1); "broad" kept.
+- Lists of fewer members than the gloss (e.g. su + gaṃdha, sa + citta, ai + siri + bhara) are a finer split, as
+  in 005. Kept.
+- Units 47–49 `l`: "with-" only on the head instrumental, with the attributes unmarked. This is consistent with
+  how unit 47 is built. Kept.
+- The establish-log still lists urattha and sohaṃta as unsure. Both notes and glosses state them as uncertain or
+  as Jacobi prints them. Nothing to change here.

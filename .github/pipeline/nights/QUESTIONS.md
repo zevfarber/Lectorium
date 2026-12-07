@@ -3108,3 +3108,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 317 · ʿAlī Shār and Zumurrud, continued`.
 - Emended (emend.json, 2): P1141L03 الثلٰمائة→الثلثمائة in the night label (dropped ث, as the transcribing run flagged); P1141L13 قواى→اقوى ('stronger'; letters transposed).
 - Kept as printed with a note (doubtful or the print's forms): يسفقون (obscure; read yasfiqūna as a by-form of ṣafaqa 'strike', used coarsely; yasfaḥūna offered — Jawān's threat of rape is translated frankly); طلت read ṭallat, colloquial for aṭallat 'looked out'; المصّطبة and مقّشة with misplaced printed shaddas (kept, not sounded; read miṣṭaba, miqashsha); ملأن, رأه pointed with dagger alif; run-together اريدان; ثيابه set twice in the list of what Jawān took; الي; عاهره; شيأ. Nothing waits on the owner.
+
+## Night 318 (P1142L14–P1144L10, published 2026-12-07, unattended)
+- Library label: `Night 318 · ʿAlī Shār and Zumurrud, continued`.
+- Emended: none. Kept as printed with a note: الي for الى (tr ilā); فيتعاقبون indicative after an yajīʾa (Middle Arabic); نزهت read nazuhat; تفليها / افليك (falā, 'delouse'; afliyaki subjunctive after ḥattā); لِاَتَصدّق printed as one pointed token, its fatḥa on bare alif kept; شهر زاد set as two words in the dawn formula. Nothing waits on the owner.
+- Shared glossary: about 20 older entries carry a stray caret in their morphemic part (e.g. الْأَنْهَارِ "الـ + ا^َنْهَار"); left alone, since the run did not create them. A sweep could replace "ا^َ"/"ا^ُ" with the hamzated letter. Nothing waits on the owner.

@@ -68,3 +68,61 @@ Totals: 1 major, 21 minor, 9 style (31 changes).
 - `hariṇegamesiṃ`: the commentary divides the name as Hari-naigameṣin, "Hari's (Indra's) Naigameṣin" (Jacobi note 21, glossary "Hari-naigameṣin"). It should not be glossed from hariṇa "antelope".
 - `nāya-khattiya-harivaṃsa-kulesu`: the gloss should allow the three-item reading ("Jñātṛ, kṣatriya and Harivaṃśa families").
 - `vakkaṃte` and other vakkam- forms: Jacobi has apa-kram, against the units' avakram. Either can stand; flag the gloss if it is pinned to one.
+
+## Pass 2
+
+What was checked:
+- All 39 units, read again fresh.
+- Every gloss.json entry: 106 forms, `__broaden__` empty. Each was checked against the text, the units' notes, known-forms.json, 003's gloss.json and published 002/003 (for house lemma style), and Jacobi's 1879 glossary, read through the archive OCR in source/raw.
+- Coverage, by script: the gloss.json keys equal the novel-forms.json keys exactly (106 = 106).
+- Tiling: every `t` was asserted unchanged.
+- Both files were edited by script (ensure_ascii=False, indent 1).
+
+### Changes — gloss.json (form [member] · field · severity · what was wrong · what was done)
+
+- āyāiṃsu, āyāiṃti, āyāissaṃti · lemma, gloss · **major** · Glossed "to be born" (Skt ā-jan, ā-jāyate). This contradicts the units, whose note says §19 shows the verb does not mean birth, and Jacobi's glossary (ā-yā; -iṃti 3 pl. pres., -iṃsu 3 pl., -issaṃti 3 pl. fut., §17). · Now āyā (Skt ā-yā), "to come (to), come into (a family, as a new life)", with "came / come / will come".
+- hariṇegamesiṃ · lemma, gloss · minor · The gloss was pinned to this passage ("who carries out the transfer"), and the commentary's division of the name was missing. · Lemma now adds "Jacobi hari-naigameṣin". The gloss is general: commander of Śakra's foot-soldiers, with the commentary's "Hari's (Indra's) Naigameṣin".
+- nāya-khattiya-harivaṃsa-kulesu [kula] · gloss · minor · Gave only one reading. · Both readings are now given: "Jñātṛ, kṣatriya and Harivaṃśa families", or "families of the Jñātṛ kṣatriyas and the Harivaṃśa".
+- vakkamiṃsu, vakkamaṃti, vakkamissaṃti · lemma, gloss · minor · Jacobi's derivation was missing. "Entered" did not match the units' "descended" (and 001's). · Lemma "vakkam (Skt ava-kram; Jacobi apa-kram)". Gloss "to descend (into a womb), enter", with "descended / descend / will descend".
+- tīya-paccuppaṇṇa-m-aṇāgayāṇaṃ [m] · gloss · minor · The wording differed from the house entry used in 002 and 003 for citta-m-āṇaṃdie. · Now exactly "a linking m between vowels; no meaning of its own", with lemma "m".
+- kāremāṇesu, pālemāṇesu · lemma, gloss · minor · The participle stem was the lemma, against 003's kār (Skt kāray) and pāl (Skt pālay). Both were also called "masc.", but they agree with kula, which is neuter. · 003's entries were matched, and the case is now "loc. pl.".
+- sāharāvittae · lemma, gloss · minor · "Skt saṃhṛ, caus. saṃhārayitum" gave a single causative. The form is the -āve- causative of sāhar (Jacobi: "-āvittae inf. caus."). · Lemma "sāharāv (causative of sāhar, Skt saṃ-hṛ)". The gloss names the infinitive in -ittae (Skt -itum).
+- nāma-gottassa [gotta] · gloss · minor · · Added the alternative given in the unit 9 note: nāma as the particle "namely", making it gotra-karma alone.
+- deva-rāīṇaṃ [rāya] · lemma, gloss · minor · "rāi, rāya" as a double lemma, against 003's rāya (Skt rājan). · "rāya (Skt rājan)", "king (rāīṇaṃ: gen. pl. masc., Skt rājñām)".
+- cakka, bala · gloss · minor · Glossed as "nom. pl." and pinned to this passage. The forms are bare stems written as abbreviations. · General entries: "wheel, discus; also written alone as an abbreviation of cakkavaṭṭī", and "strength, might; also … of baladeva".
+- bhavvaṃ · gloss · minor · "possible, future" did not cover the present sense that the unit note argues for in the bhūya/bhavva/bhavissa triad. · Added that sense, with "gerundive".
+- bhavissaṃ · lemma · minor · "Skt bhaviṣya" is not the source. · "Skt bhaviṣyat"; added "future participle".
+- kāsava-gottassa [gotta] · gloss · minor · "gen. sg. neut.": the compound is an adjective agreeing with Siddhatthassa. · "as the end of an adjective compound … gen. sg. masc.".
+- pāyattāṇiyāhivaiṃ [pāyatta] · lemma · minor · "Skt prob. pādāta": Jacobi gives padāta (§21). · "Skt padāta, pādāta". The unit 27 note was changed to match.
+- ayaṃ · lemma · minor · "aya (Skt idam, ayam)": 003's lemma for this pronoun is ima (Skt idam). · "ima (Skt idam)", "this, this one here (ayaṃ: nom. sg. masc.)".
+- ese, esa · lemma · style · "esa (Skt eṣa, etad)" against 003's eya (Skt etad) for esam. · Lemma eya (Skt etad), with the form explained in the gloss.
+- log’-accheraya-bhūe [bhūa] · lemma · style · Lemma "bhūa", against bhūya in bhūyaṃ and in Jacobi (bhūya = bhūta). · "bhūya (Skt bhūta)". The accheraya gloss gained "an event against the regular course of things", from the unit 7 note.
+- samuppajjai · lemma · style · "samuppajja (Skt samutpadyate)" against 003's samuppajj (Skt sam-ut-pad). · Matched 003.
+- udaeṇaṃ · lemma · style · "udaa" against Jacobi's udaya. · "udaya (Skt udaya)".
+- aṇṇayaresu · lemma · style · The lemma was spelled annayara for a ṇṇ form. · "aṇṇayara".
+- all paṃta members (5 forms) · gloss · style · "inferior, vile (Skt prānta, …)" repeated the Sanskrit. "Vile" is stronger than the units' "mean". · "outlying, low, mean (literally 'lying at the edge')".
+- all tuccha members (6 forms) · gloss · style · Began with "mean", which the units use for paṃta. · "empty, of no account, insignificant".
+- all bhikkhāga members (6 forms) · lemma · style · Jacobi's equation was missing. · "Skt bhikṣāka, bhikṣuka".
+- carama-titthayaraṃ, puvva-titthayara-niddiṭṭhaṃ [titthayara] · lemma · style · "Skt tīrthaṅkara" against 003's "Skt tīrthakara". · Matched 003.
+- baladevā · gloss · style · "one of the nine white heroes" was obscure. · "elder half-brother and companion of a Vāsudeva".
+- tisalāe, gabbhe, saṃpehei, saṃpehittā · gloss · style · · Added "fem." for tisalāe, "also loc. sg." for gabbhe, and "resolve" for the saṃpeh- forms (the unit 26 note).
+
+### Changes — units.json
+
+- 11 · n · minor · Jacobi's derivation of vakkam- was missing, so the note was out of step with the gloss. · Added "Jacobi's glossary derives it from apa-kram".
+- 27 · n · minor · Jacobi's padāta was missing for pāyatta. · "padāta- (or pādāta-)".
+- 2 · n · style · Jacobi's equation was missing for bhikkhāga. · Added "Jacobi bhikṣuka".
+- Read again fresh: nothing else found. Pass 1's changes read correctly in context.
+
+Totals: 1 major, 17 minor, 12 style (30 changes: 27 to gloss.json, 3 to units.json).
+
+### Considered and refused
+
+- `__broaden__`: all 35 known forms were checked against their uses here. None needs broadening. taṃ already has "so, therefore" alongside the pronoun. bhagavaṃ already has acc. sg. devāṇuppiyā is voc. sg. (one god is addressed). je and se are nom. sg. masc. (gabbhe). vakkaṃte (Skt avakrānta) has the right sense; its etymology, Jacobi's apakrānta, is not a broadening of sense.
+- -eṇaṃ instrumentals (udaeṇaṃ, joṇi-…-nikkhamaṇeṇaṃ): "instr. sg., ending -eṇaṃ for -eṇa" is correct and fits 003's practice ("instr. sg."). Left.
+- jīyaṃ = jīta, "established usage, custom": this is Jacobi's own equation (jīta, ācāra). Left.
+- harivaṃsa, "the lineage of Hari": general and correct. Left.
+- nāya = jñāta: this is Jacobi's equation. "(Jñātṛ)" is kept in the gloss, as in the units. Left.
+- gabbhattāe, kucchiṃsi and the other known forms were reused without change, as the packet asks.
+- ceva gloss "(no ceva ṇaṃ 'never, however')": the idiom is a general use of the form, not a line pin. Left.
+- arahaṃta "one worthy": this is the literal sense of arhat. Left.

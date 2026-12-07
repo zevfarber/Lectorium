@@ -8,7 +8,7 @@
 | kalpasutra-003 | Śakra sees the embryo and praises the Jinas | Jacobi pp. 36–37 | published |
 | kalpasutra-004 | Śakra resolves to move the embryo | Jacobi pp. 38–39 | published |
 | kalpasutra-005 | Hariṇegamesī moves the embryo | Jacobi pp. 40–41 | published |
-| kalpasutra-006 |  | Jacobi pp. 42–43 | todo |
+| kalpasutra-006 |  | Jacobi pp. 42–43 | established |
 | kalpasutra-007 |  | Jacobi pp. 44–45 | todo |
 | kalpasutra-008 |  | Jacobi pp. 46–47 | todo |
 | kalpasutra-009 |  | Jacobi pp. 48–49 | todo |

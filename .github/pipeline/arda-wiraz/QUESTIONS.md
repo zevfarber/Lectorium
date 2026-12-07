@@ -156,3 +156,9 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - §68.17 yâîtûnishn: read āwarišn(?) YHYTYWNšn; YATWNšn āmadišn is the other possibility (Haug's manuscripts differ). Open.
 - No advisory on chapter 68 (unlike earlier hell parts): nothing graphic; the beating the wife asks about (§68.18) is said plainly. Decided meanwhile: published without; add one if the owner wants every hell part to carry one.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-023 (2026-12-07)
+- §77.2 kūn andar rōy āwixt: āwixt is the editor's proposal against the manuscripts (n210 variants; he also proposes nikûn for va kûn). Read rōy "face" (?); Haug's footnote alternative ("brass", verb "melted") given in the note. Open.
+- §75.1 pʾd, §75.2 škst, §76.1 dndʾn, §77.2 kwn written as Haug spells them out, not as the settled word-signs (LGLE, TBLWNst, KKA, ŠTE). Decided meanwhile: follow Haug's letters.
+- Uncertain, published with (?): kīrā (§74.5, the kylʾ of §15.1), pursīd "consulted (sorcery)" (§76.8), burd (§77.8 pad nizārīh burd), rēš šud (§77.9).
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

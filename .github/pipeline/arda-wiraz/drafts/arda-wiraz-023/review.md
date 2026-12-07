@@ -38,3 +38,37 @@
 - Word-signs for Hebrew/Aramaic readers. Every sign in this part is either in the done list or one the work has never flagged (MDM, BRA, OŠTMWN-). Nothing was added.
 - No new word-sign is needed in the conventions table.
 - `p` flags match Haug's indents (74.3/74.4, 75.3/75.4, 76.4/76.5, 77.4/77.5 indented; 75.6, 76.2, 76.7–9, 77.7–10 run on). Each chapter's first note says where Wirāz is. The advisory is accurate to the text. Kept.
+
+## Pass 2
+
+### Changes
+
+1. sāxt · gloss (__broaden__) · major · The glossary entry for sāxt is the §1.16 one ("the print's reading, of unclear sense; editors read passāxt 'ordeal'"), so §76.6 "sāxt 'prepared'" was left with a wrong meaning; the glosser did not broaden it. · Added under __broaden__: old entry + " · sāxtan, sāz- — to make, prepare (past: 'made, prepared')".
+2. bār · gloss (__broaden__) · major · The glossary has bār only as "time, occasion"; §77.7 bār is "load". Not broadened by the glosser. · Added under __broaden__: old entry + " · load, burden (noun)".
+3. 76.5–76.6 · n · major · "sāxt 'made, prepared' as in §1.16" was a wrong cross-reference: §1.16 has pad sāxt, the unclear word editors read passāxt 'ordeal', not "prepared". · Now: sāxt is the past of sāxtan, sāz-, not the sāxt of §1.16, which editors read with pad as passāxt 'ordeal'.
+4. burd · gloss (__broaden__) · minor · The new reading "to drive on, to bear a load" is the uncertain §77.8 reading but had no (?). · Rewritten (old entry copied exactly): " · to bring (darmān nē burd 'brought no cure') · to drive on, work (a beast) (?)".
+5. šud · gloss (__broaden__) · minor · The glossary has šud only as "went"; §77.9 rēš šud is taken as "a sore came on (?)", marked in l and i. · Added: old entry + " · to become; to come on (?) (rēš šud 'a sore came on (?)')".
+6. pursīd · gloss (__broaden__) · minor · §76.8 ǰādūgīh … pursīd is rendered "consulting(?)", marked uncertain; the glossary had only "to ask". · Added: old entry + " · to consult, turn to for help (?) (ǰādūgīh pursīd 'consulted sorcery (?)')".
+7. 77.7–77.8 · i · minor · The (?) sat on "thin", but the uncertain word (l "carried(?)", note) is burd, not nizārīh. · Now "and worked them on(?) while they were thin".
+8. 77.9–77.10 · n · minor · "The sores, the back and the loads of §77.1–3" — §77.1–3 has no loads; it has heavy stones on the back. · Now: the sores on back, hands and feet and the heavy stones on the back in §77.1–3 answer the sores and the loads they left on their beasts.
+9. darrīd · gloss · minor · "(past: 'torn')" fits §75.2 only; §76.2 has the dogs as doers ("tore"). · Now "(past: 'tore, torn')".
+10. srūw · gloss · style · "horn (of an ox)" pinned the word to this line. · Now "horn (noun)".
+11. gursag, tišnag · gloss · style · "(gursagīh 'hunger' without -īh)" was muddled. · Now "(adjective; gursagīh 'hunger' adds -īh)", likewise tišnag.
+12. nālān · gloss · style · Entry carried a line-pinned example (nālān būd hēnd). · Now "groaning, moaning (participle in -ān, from nāl- 'to groan')".
+
+### Checked, no change
+
+- Coverage (scripted): all 111 forms of `t` (lowercased, punctuation stripped, hyphenated forms whole) are in glossary-base.json or gloss.json; no gloss.json form is unused or duplicated; every __broaden__ entry begins with the base entry exactly + " · ".
+- New entries astuxwān, wārīd (wārīdan, wār-), nizārīh, darmān, rēš (broaden): lemma, stem and meaning right; no spelling stated; no § refs.
+- `w` against the packet's settled spellings (scripted): group count equals word count in every unit; every known word matches except pʾd, škst, dndʾn, kwn, all reasoned in pass 1 from Haug's Roman. Final strokes stand exactly on Haug's -ô/-ŏ (yasharûbŏ, Âtarô, yêdatô, srûbô, ashkômbŏ ×2, khûrḍanŏ, yedrûntanŏ) and nowhere else.
+- `t` against Haug's Roman word by word: complete, nothing added or dropped; II read as figure 2 in `w`.
+- All 34 cross-references in the notes looked up in the published units; apart from §1.16 (change 3) each holds.
+- sents cover 74.1–77.10 once each, in order; both files parse.
+
+### Considered and refused
+
+- burdan (§77.10 pādifrāh … burdan "to bear"): not broadened. §12, §15, §18 and §20 have the same formula and the published glossary keeps "to carry" for it; consistency wins.
+- rōy "face" (§77.2) without (?) in the glossary: the base entry already gives "face" from §64.5 and §73.7, where it is sure; the doubt here is the clause, marked in l, i and n.
+- 76.2 l "ever tore, and ever ate" resembles Haug's "ever tore and ate", but it is the house word-for-word rendering of hamē (+ verb) and l must follow the words. Kept.
+- 77.9 i "when sores came on(?)" against Haug's "when sores ensued": the verb and frame differ; the unsaid "when" is the drafter's reading, explained in the note. Kept.
+- 75.6 u-šān as doer ("they gave them no water") where Haug takes "to them": both readings fit; i carries both "they" and "them". Kept.

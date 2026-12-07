@@ -92,3 +92,112 @@ tile the 6 blocks exactly, no unit crosses a block; JSON valid, only fields t/l/
   2 ttā "having …" / "and having done so": all consistent with 001–004 and conventions.md.
 - Not this pass's file but noted for the caller: establish-log.md "Unsure" still calls khippām a possible misprint;
   Jacobi's glossary settles it (deliberate form).
+
+## Pass 2
+
+Checked every one of the 139 gloss.json keys against the text, the units, Jacobi's glossary (scan), 003/004 gloss.json
+style and known-forms.json. Also read Jacobi's "Additions and Corrections" (after the glossary, PDF p. 191), which pass 1
+had not consulted. Edits by script; after them gloss.json and units.json parse, every novel form has exactly one key and
+no extra keys, both __broaden__ keys are known forms, each compound key has one entry per member in order, and the 44
+units still tile the 6 blocks.
+
+### Flag for the coordinator / establish step (not changed here: `t` is the established text)
+
+Jacobi's Additions and Corrections emend five readings in this part:
+- p. 40 l. 17 vinaeṇaṃ → **viṇaeṇaṃ** (§27);
+- p. 40 l. 19 parinikkhamai → **paḍinikkhamai** (§27); note 27.12 to read "parinikkhamei A";
+- p. 41 l. 2 tti → **ti** (§28, ‘aṇujāṇau me bhagavaṃ’ ti kaṭṭu);
+- p. 41 l. 12 pāubhūe → **pāubbhūe** (§28).
+If the establish step adopts them, `t` of units 12, 26 and 31, the gloss keys vinaeṇaṃ / parinikkhamai / pāubhūe and the
+notes below must be revised together. Pending that, the notes and glosses now report the corrections. (The same list has
+entries for pp. 34–39, i.e. parts 002–004; I did not audit whether those were applied.)
+
+Pass 2 totals: 8 major, 19 minor, 5 style.
+
+### Changes — gloss.json (key · field · severity · what was wrong · what was done)
+
+1. lohiy’akkhāṇaṃ · lemma/gloss · major · akkha glossed "a stone", and "(final a elided)" put on akkha: akkha (akṣa) is
+   "eye" (lohitākṣa, "red-eye"), and the elided a is lohiya's. Rewritten: lohiya "red (final a elided before a vowel)";
+   akkha "eye; lohitākṣa, 'red-eye', a red gem (gen. pl.)". Now agrees with the unit-15 note.
+2. joyaṇa-sāhassīehiṃ · member 2 · major · "sāhassī (Skt sāhasrī) … instr. pl. fem.": the form agrees with viggahehiṃ
+   (masc. instr. pl.) and -īehiṃ is an -īya stem + -ehiṃ. → "sāhassīya (Skt sāhasrika), of a thousand (instr. pl.
+   masc.)", matching the unit-33 note.
+3. samohaṇai, samohaṇittā · lemma · major · "Skt sam-ava-han": Jacobi's glossary (p. 169) gives samuddhati (sam-ud-han),
+   as does the commentary in his note (samuddhanti). → "samohaṇ (Skt sam-ud-han; Jacobi samuddhati)".
+4. khippām eva · gloss · major · "the long ā is probably a misprint": contradicts Jacobi's glossary (khippām eva, §§26,
+   29, 57, 64) and the pass-1 decision. → "quick; khippām eva, 'at once' (the set phrase, with long ā, as in Jacobi's
+   glossary)"; eva "just, very (emphatic)".
+5. jayaṇāe · lemma/gloss · major · "swift, speedy, conquering": aligned with pass 1 and Jacobi (jayana): "conquering,
+   victorious, of a motion that outstrips others (instr. sg. fem.; sense uncertain: perhaps for javana, swift)".
+6. devo · gloss · major · "the god Śakra, addressed as 'sir'": devo is not a vocative/address; it is the god spoken of
+   in the third person out of respect (as the unit-11 note says). Rewritten generally: "god; also of a lord spoken of in
+   the third person out of respect (nom. sg. masc. in -o, Skt devaḥ)".
+7. gabhattāe · lemma/gloss · minor · "gabhatta (Skt garbhatva; uncertain) … Skt garbhatvāya/-tvena": -tvena would give
+   *-atteṇaṃ, not -āe. → lemma gabbhatta (Skt garbhatva) per Jacobi; "dat. sg. in -āe, Skt -āya; printed with single
+   bh, probably a misprint", matching the unit-7 note.
+8. āṇavei · lemma/gloss · minor · "causative of jāṇ": āṇavei is the causative of ā-jñā. → "āṇav (Skt ājñāpay, caus. of
+   ā-jñā)", style as 004's saddāv.
+9. āṇāe · gloss · minor · "instr. sg. fem.; also abl./loc." while the unit-12 note takes it as genitive or instrumental.
+   → "the feminine oblique sg. in -āe: instr., gen., dat., abl. or loc.".
+10. duccaṃ · lemma · minor · "(Skt dvitīya; uncertain)": Jacobi glossary ducca (docca) = dvitīya, and his note 28
+    derives it from *dvitya; not uncertain. → "ducca (docca) (Skt dvitīya; Jacobi: from an older *dvitya)".
+11. osovaṇiṃ · lemma · minor · "avasvāpanī": Jacobi has avasvāpinī (as the unit-24 note says). Corrected.
+12. bāsīiṃ · lemma/gloss · minor · "dvāśīti" against Jacobi's (and the unit-38 note's) dvyaśīti; "with rāiṃdiehiṃ"
+    pinned to the line. → "bāsīi (Skt dvyaśīti) eighty-two (numeral)".
+13. rāiṃdiehiṃ, rāiṃdiyassa · lemma/gloss · minor · two different lemmas (rāiṃdia / rātriṃdivasa) for one word; "gen.
+    sg. masc." for a neuter; a line-pinned "with viikkaṃtehiṃ". → both "rāiṃdiya (Skt rātriṃdiva)" per Jacobi, "(instr.
+    pl.)" / "(gen. sg.)".
+14. jām eva, tām eva · lemma · minor · "jā (Skt yā)", "tā (Skt tā)" (Skt tā is no stem). → "ja (Skt yad)" / "ta (Skt
+    tad)" with "acc. sg. fem., Skt yām / tām", consistent with 004's ja and this file's tāe.
+15. disiṃ · lemma · minor · "disā": disiṃ is the acc. of the i-stem disi (Jacobi has disi and disā as separate entries).
+    → disi.
+16. vītīvayamāṇe · lemma · minor · "Skt vyatī-vraj" (no long ī in Skt). → vyati-vraj.
+17. tin-nāṇovagae · member 1 · minor · "tin: with the n of the compound before nāṇa", unclear. → "in tin-nāṇa the jñ of
+    jñāna becomes nn after the vowel; Jacobi's hyphen splits the double consonant" (Jacobi glossary: tinnāṇa (ṇṇ)).
+18. yāvi · member 2 · minor · lemma "vi"; yāvi is ya + avi. → "avi (Skt api) … (yāvi = ya + avi, 'and also')".
+19. vinaeṇaṃ, parinikkhamai, pāubhūe · gloss · minor · added Jacobi's corrections (viṇaeṇaṃ, paḍinikkhamai, pāubbhūe).
+20. 15 gem keys · gloss · minor · "(gen. pl. neut.)" asserted a gender the -āṇaṃ form does not show (vajra etc. also
+    masc.). → "(gen. pl.)".
+21. riṭṭhāṇaṃ, subhagāṇaṃ, aṃkāṇaṃ, joīrasāṇaṃ · gloss · minor · "riṣṭa (a black stone)" not supported by Jacobi; joīrasa
+    "'light-juice'" against the note's "essence of light"; identifications not marked uncertain though the note says
+    they are. → "(identification uncertain)" added; joīrasa "essence of light"; riṭṭha's colour cut.
+22. tīya-paccuppanna-m-aṇāgayāṇam sakkāṇaṃ · member 3 · style · lemma "-m-", "euphonic m … (hiatus-filler)". → 003/004
+    house entry: lemma "m", "a linking m between vowels; no meaning of its own".
+23. pāyattāṇiyāhivaī · members 1–2 · style · aligned with 004: "pāyatta (Skt padāta, pādāta)", aṇiya "army, host".
+24. saparijaṇāe · member 2 · style · "agreeing with Devāṇaṃdāe, Tisalāe" pinned to this line. → "sa-parijaṇa, 'with
+    (one's) household' (fem. -āe: gen./dat. sg.)".
+25. samāṇe, dalai, daṃḍaṃ, nissarai, hiyāṇukaṃpaeṇaṃ, vaṭṭamāṇe, hariṇegamesiṇā · gloss · style · line-pinned wording
+    ("evaṃ vutte samāṇe", "osovaṇiṃ dalai", "here used of casting out a staff", "for his good") made general;
+    vaṭṭamāṇe "loc./nom." clarified to "nom. sg. masc., the same form also loc. sg."; "Skt -ṇā" → "Skt -inā".
+26. __broaden__ · minor · sāharai: the known gloss "to draw together, fold" (003 §15, of the arms) really does not cover
+    "transfer": the broadening is needed and right, but "(an embryo)" pinned it → "to bring over, transfer". jaṃ: the
+    known gloss "which (jaṃ: acc. sg. fem.)" (001, jaṃ rayaṇiṃ) does not cover the neuter "what" of ‘evaṃ jaṃ devo
+    āṇavei’: needed and right, but it quoted the line → "what, that which (nom./acc. sg. neut., Skt yad)".
+
+### Changes — units.json
+
+27. 12 · n · major · vinaeṇaṃ "printed with a plain n" and parinikkhamai given as the reading without the author's own
+    corrections. Added: Jacobi's corrections read viṇaeṇaṃ (vayanaṃ left) and paḍinikkhamai.
+28. 26 · n · minor · added that Jacobi's corrections read ti for tti.
+29. 31 · n · major · "Pāubhūe (… rbh becomes bh)": Jacobi corrects to pāubbhūe (rbh → bbh, the regular change). Note
+    rewritten; past-participle statement kept for both verbs.
+30. 16 · n · minor · "riṭṭha (riṣṭa, a dark stone)": colour unsupported by Jacobi (the note already lists riṭṭha as
+    unidentified). Cut to "riṭṭha (riṣṭa)"; now agrees with the gloss.
+31. 36 · n · minor · "jñ becomes ṇ" for tin-nāṇa: here it is nn (Jacobi: tinnāṇa (ṇṇ); tiṇṇ- B, C, §29 n. 10). Fixed.
+32. 24 · n · style · said how saparijaṇāe agrees (the woman's -āe case), so the general gloss and the note together
+    explain the form.
+
+### Considered and refused
+
+- Keys "pāyattāṇiyāhivaī", "aṃjaṇapulayāṇaṃ", "saparijaṇāe", "tin-nāṇovagae", "yāvi", "hiyāṇukaṃpaeṇaṃ" carry more entries
+  than hyphen-separated parts: they are closed compounds/sandhi, analysed member by member as 004 did
+  (pāyattāṇiyāhivaiṃ). Kept.
+- vaṇīmaga (Skt vanīpaka): not in Jacobi's glossary; standard equation, gloss already marked uncertain. Kept.
+- Gloss labels of the remaining entries (nom. sg. masc. in -e, instr. sg. fem. in -āe, abs. in -ittā, imp. 2 sg. in -āhi,
+  imp. 3 sg. aṇujāṇau, fut. pass. 1 sg. sāharijjissāmi, pres. pass. part. sāharijjamāṇe, loc. -e of gihe/āloe/vaḍiṃsae,
+  abl. -āo, gen. -assa, acc. pl. -e of poggale/subhe/asubhe/ahābāyare, uddhuya = uddhūta, viggaha = vigraha,
+  saṃkhijja = saṃkhyeya, āṇattiyā = ājñapti, nāya = jñāta, tīya = atīta, tesīima, terasī, puratthima < purastāt, dal = dā,
+  giṇh = grah, viuvv = vi-kṛ/kurv): checked against form and Jacobi; correct. Kept.
+- samohaṇai note in unit 13 cites the commentary's samuddhanti, the gloss Jacobi's samuddhati: same verb, both sourced.
+  Kept.
+- Re-read of units.json end to end found nothing further beyond the corrigenda items above.

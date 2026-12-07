@@ -3068,3 +3068,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 311 · ʿAlī Shār and Zumurrud, continued`.
 - Emended (emend.json, 4): P1129L01 ابلع→اباع ('I am sold', as at P1130L13); P1129L06 خدة→خده and P1130L06 اسرارة→اسراره (ة for the pronoun ه, as earlier nights); P1130L19 وقال→وقالت (the girl speaks after فضحكت).
 - Kept as printed with a note (doubtful or the print's forms): verse اِبْرِزُوْا (print's vowels; sense abrazū 'they displayed'); verse وَاَعَدَنِيْ read wāʿadanī; اصيل (noble, or evening glow); قراأت (dagger alif added on the printed أ); هنيألك, التجاران, كيسافيه, اشترلنا, لافمازالت run together; واكون indicative; ارغبه read form II; في for الى in ومضى بها فى الدار; after paying 900 of a 1,000-dinar purse she hands him الف دينار again — kept, the note says the sum does not add up. Nothing waits on the owner.
+
+## Night 312 (P1131L07–P1133L02, published 2026-12-07, unattended)
+- Library label: `Night 312 · ʿAlī Shār and Zumurrud, continued`.
+- Emended (emend.json, 1): **verse** P1131L19 قالناس→فالناس (one-dot ق/ف misprint; 'then people strike on cold iron'), as the transcribing run flagged. If the owner prefers printed verse never emended, revert the entry and the word.
+- Kept as printed with a note (doubtful or the print's forms): P1132L01 متعالِقين with printed kasra (mutaʿāliqayni 'clinging together'; may stand for the verse's mutaʿāniqayni); P1132L05 فلما فرغ masculine (read impersonally 'when it was done'; a slip for farighat possible); verse اَعْلَى بَارِدِ (aḥlā possible) and اَحْسَنُ with printed ḍamma; قاموا beside duals; الي; بثلٰثه; run-together السعيدان, اشترلنا, قدرستر, واحذران, عليشار; اسقيني, لا زال, عمله بمائة, رجع على (Middle Arabic). Nothing waits on the owner.

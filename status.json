@@ -102,7 +102,7 @@
 ]
 },
 "Prakrit": {
-"texts": 2,
+"texts": 4,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -135,7 +135,7 @@
 ]
 },
 "Latin": {
-"texts": 233,
+"texts": 237,
 "clips": 4728,
 "checked": 0,
 "flagged": 0,
@@ -216,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 309,
-"clips": 17497,
-"checked": 17497,
-"flagged": 78,
-"texts_done": 265,
-"texts_clean": 209,
+"texts": 314,
+"clips": 17682,
+"checked": 17646,
+"flagged": 79,
+"texts_done": 269,
+"texts_clean": 212,
 "groups": [
 "listened",
 "no-audio"
@@ -272,7 +272,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 21,
+"texts": 22,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -3194,6 +3194,18 @@
 },
 {
 "id": "kalpasutra-002",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-003",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-004",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -10189,6 +10201,30 @@
 "group": "no-audio"
 },
 {
+"id": "virgil-013",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-014",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-015",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-016",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "perrault-a-mademoiselle",
 "language": "French",
 "clips": 17,
@@ -15373,6 +15409,66 @@
 "done": true
 },
 {
+"id": "nights-309",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 0,
+"broken": 0,
+"worst": 0.125,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-310",
+"language": "Arabic",
+"clips": 47,
+"group": "listened",
+"checked": 47,
+"flagged": 0,
+"broken": 0,
+"worst": 0.125,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-311",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 1,
+"broken": 0,
+"worst": 0.224,
+"mean": 0.026,
+"done": true
+},
+{
+"id": "nights-312",
+"language": "Arabic",
+"clips": 30,
+"group": "listened",
+"checked": 30,
+"flagged": 0,
+"broken": 0,
+"worst": 0.075,
+"mean": 0.016,
+"done": true
+},
+{
+"id": "nights-313",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 0,
+"flagged": 0,
+"broken": 0,
+"worst": null,
+"mean": null,
+"done": false
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -15962,6 +16058,12 @@
 },
 {
 "id": "arda-wiraz-021",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-022",
 "language": "Middle Persian (Pahlavi)",
 "clips": 0,
 "group": "no-audio"

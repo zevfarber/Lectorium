@@ -3057,3 +3057,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: P1126L02 نفسة→نفسه (ة for the pronoun ه, as earlier nights).
 - Kept as printed with a note (doubtful or the print's forms): مذهب read mudhhib 'remover (of wits)' (madhhab possible); verse اِقْرَنْ (print's pointing); مِرْأَةٌ/مِرْأَتَيْنِ pointed mirʾa for 'mirror'; عَلي; تُبْلَى with long vowel; وتوفّى vocalised active tawaffā (as an earlier night), the note gives Classical tuwuffiya; يقرؤن, شيأ; شهر زاد printed as two words in the dawn formula.
 - Shared glossary corrected deliberately: شَاوِرْ was glossed 'bid'; it is 'consult' (shāwara, III).
+
+## Night 310 (P1126L07–P1128L18, published 2026-12-07, unattended)
+- Library label: `Night 310 · ʿAlī Shār and Zumurrud, continued`.
+- Emended (emend.json, 2): P1127L16 غيرة→غيره (ة for the pronoun ه); **verse** P1127L21 الجبال→الحبال (رَبْطِ الْحِبَالِ 'the tying of ropes'; 'mountains' gives no sense). The verse emendation was recommended by the whole-night review as a one-dot misprint. If the owner prefers printed verse never emended, revert the entry and the word. Nothing waits on the owner.
+- Kept as printed with a note (doubtful): P1127L02 الستورية (read al-sutūriyya 'she of the curtains'; al-mastūra possible); P1126L15 verse يَعْذُبُهَا (sense uncertain); P1126L12 قاعدة النهد; verse فُلَانِ with bare kasra, النَّعَال, تُصْبِغُ, تُصْحِبِ (pointed as form IV); run-together الاقماران (al-aqmāri inna); اسوء; اتباعين. Verse مِثْلَهَا with fatḥa explained as the grammarians' accusative (al-Farazdaq's mā mithlahum basharu).
+- Shared glossary corrected deliberately: فَتَحَهُ (the old entry split off a fa- the letters lack).

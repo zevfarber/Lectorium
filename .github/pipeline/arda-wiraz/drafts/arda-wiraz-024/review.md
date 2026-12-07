@@ -41,3 +41,40 @@
 - `p` flags agree with Haug's indents (78.5, 78.6, 79.6, 79.7, 80.4, 80.5, 81.4, 81.5, and each chapter opening). Each chapter's first note says where Wirāz is. Kept.
 - Remaining cross-references (§77.1, §76.1, §64.8, §64.9, §19.5, §71.5, §68.23, §1.2, §33.2, §74.1, §67.2, §67.4, §76.3, §77.4, §1.17, §5.9, §65.1, §37.2, §70.1, §41.2, §1.8, §27.5, §37.3, §23.6, §30.3, §2.15, §24.7, §76.8) were looked up in the established text and the drafts. Each holds. No change.
 - All `w` groups were checked against Haug's Roman and the settled list by script. Every difference is one of those reasoned above, or a new word spelled from Haug's Roman (sōg swk, randīd lndyt, pārag pʾlk, kāstag kʾstk, zīwandagīh zywndkyh, rōspīg lwspyk). Final strokes stand only on yasharûbŏ, Âtarô, yêdatô, âpûstanŏ, srûbô and mûnshânŏ.
+
+## Pass 2
+
+### Changes
+
+1. 79.1–79.3 · n · minor · "pad pāy-ē … āwixt ēstād … as in §74.1": §74.1 has pad pāy-ē ākust(?) ēstād hēnd, not āwixt; the same words stand in §67.2. · Now "as in §67.2, which has the same words (§74.1 has ākust(?) in place of āwixt)."
+2. 81.3 · l · minor · "morsel(?) (by) morsel(?)" did not match the reading the note gives (dānarə 'a measure'; "measure by measure, bit by bit") or the glossary. · Now "measure(?) (by) measure(?)"; `i` "bit by bit(?)" kept.
+3. gūh · gloss (__broaden__) · minor · The broadening ("a doubtful word … or a miswriting") pinned the doubt of §80.2 to the form; the base entry "excrement, dung" already covers the reading taken, and the doubt is about the clause, marked in `l`, `i` and `n` (precedent: rōy, 023 pass 2). · Removed; base entry stands.
+4. kunēnd · gloss (__broaden__) · minor · §80.2 pad dahān andar kunēnd is 'put into the mouth' (`i` "are put into"); the base entry has only "to do, make", though kard already carries "to put, place". Not broadened by the glosser. · Added: base entry + " · to put, place (with andar, 'put into')".
+5. kāstag · gloss · minor · Labelled a bare adjective; it is the past participle in -ag of kāstan, kāh- 'to lessen', and the entry carried the line's phrase (kāstag dāšt). · Now "kāstag — lessened, short, short of the full amount (adjective; past participle of kāstan, kāh- 'to lessen')".
+6. 78.1–78.2 · n · style · "a woman who hid a pregnancy": the text has her deny it (§78.8). · Now "denied a pregnancy".
+7. 78.8–78.9 · n · style · "By denying the pregnancy she made sure no one would ask after the child" added a motive the text does not state. · Sentence removed.
+8. 81.5–81.6 · n · style · "'in her lifetime'" was Haug's English phrase ("in her lifetime, an adulteress"). · Now "'while she lived'", matching `i`.
+9. about · style · "A whore who practised sorcery" kept Haug's "practised much sorcery", taken out of `i` in pass 1. · Now "worked sorcery".
+10. sōg, zīwandagīh · gloss · style · Each carried this line's phrase (az ān sōg; pad zīwandagīh 'in life'). · Removed; zīwandagīh now "living, life, lifetime (abstract noun: zīwandag 'living' + -īh)".
+11. āwarēnd · gloss · style · (?) stood after the grammar, not on the meaning as in the house entries. · Now "to bring (?) (present 3 pl., 'they bring')".
+12. dānar · gloss · style · Order and wording did not match the units ("a bit, a measure"; doubled "bit by bit"). · Now "a measure, a bit (?) (noun); doubled, dānar dānar 'measure by measure, bit by bit' (?)".
+
+### Checked, no change
+
+- Coverage (scripted): every form of `t` (lowercased, punctuation stripped, hyphenated forms whole) is in glossary-base.json or gloss.json; no gloss.json form is unused or already entered; every __broaden__ value is the base entry exactly + " · " + new reading.
+- New entries justified by the text: sōg (Haug sûk, 'side' fits az ān sōg ī kōf), pārag (pârak, 'bribe' fits a judge's sin), stad (yansegûnḍ = YNSBWN-, stadan, stān-), randīd (randîḍ, randīdan, rand- 'scrape' fits the comb), kāstag (kâstak, 'short' fits the false measures). Lemma, stem and meaning right; no spelling stated; no § refs. kōdak-ē, dārēm, pārag, rōspīg, bazankarīh(?) correct.
+- aziš broadening (" · from her") kept: the base entry gives only him / it / them, and §81.7 is a woman.
+- srūw broadening (" · prong, tooth (of a comb)") kept: §79.4 uses the horn word for a comb's prongs.
+- `w` against Haug's Roman and the settled list (scripted, then word by word): t/w counts equal in all 19 units; every difference from a settled spelling is one reasoned in pass 1 (BKYWNst, AHRN, bwlyt, knd); final strokes only on yasharûbŏ, Âtarô, yêdatô, âpûstanŏ ×2, srûbô, mûnshânŏ.
+- `t` against Haug's Roman: nothing added or dropped; II as figure 2 in `w`.
+- All cross-references looked up in the drafts and the established text (sentence by sentence for §33.2, §41.2, §42.5, §60.7, §64.8–9, §75.2, §76.3): apart from §74.1 (change 1) each holds.
+- `i` against Haug's English: no phrase of his survives after pass 1 and change 8–9 (the formula renderings are the house ones of 022/023).
+- 32 sentences, 78.1–81.7, once each, in order; both files parse.
+
+### Refused
+
+- u-š (§78.8, §78.9, §81.7, 'by her'): not broadened. -š is unmarked for gender and every earlier women's chapter (e.g. §64.9, the same words) used the base entry unchanged.
+- 78.6–78.7, 81.5–81.6 `l` "who-(by)-her" with būd: the bracket marks that the -š is not a true doer here, and the note says so. Kept.
+- dʾtwblyh (§79.8) without an inner stroke for Haug's dâtôbarîh: §1.17 has the same Haug spelling and the settled form; not respelled.
+- kōdak-ē "kōdak + -ē — a child …": the shape of the base entry dās-ē. Kept.
+- 78.8–78.9 note on Zoroastrian law repeats §64.9's note; it is the reader's key to the sin and is short. Kept.

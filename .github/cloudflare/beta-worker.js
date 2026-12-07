@@ -353,6 +353,7 @@ function rpMerge(a, b){
   [a.g || {}, b.g || {}].forEach(g => Object.keys(g).forEach(w => { if (!out.g[w] || (g[w].made || 0) > (out.g[w].made || 0)) out.g[w] = g[w]; }));
   [a.off || {}, b.off || {}].forEach(f => Object.keys(f).forEach(w => { out.off[w] = Math.max(out.off[w] || 0, +f[w] || 0); }));
   [a.last, b.last].forEach(l => { if (l && l.id && (!out.last || (l.t || 0) > (out.last.t || 0))) out.last = l; });
+  out.th = {}; [a.th || {}, b.th || {}].forEach(h => Object.keys(h).forEach(w => { if (!out.th[w] || (h[w].t || 0) > (out.th[w].t || 0)) out.th[w] = h[w]; }));   // texts read through (newest choice wins)
   return out;
 }
 async function progress(req, env, body){

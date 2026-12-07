@@ -723,6 +723,11 @@
   .rdLine { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
   .rdBtn { font: inherit; font-size: .78rem; padding: 2px 10px; min-height: 0; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--accent); cursor: pointer; }
   .rdGoal { margin-top: 3px; color: var(--ink); }
+  .rdHint { color: var(--muted); }
+  .rdPick { padding: 8px 10px; border: 1px solid var(--accent); border-radius: 8px; background: var(--panel); }
+  .hmContinue .hcChoice { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+  .hmContinue .hcChoice:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+  .hmContinue .hcChoiceQ { margin: 2px 0 10px; line-height: 1.45; }
   .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
   .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
   .rdOfferBtns { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -976,7 +981,7 @@
       <label id="glChRow"><input type="radio" name="glKind" value="parts"> Read <input type="number" id="glChN" min="1" step="1" value="1"> <span id="glChNoun">chapter</span> a <select id="glChEvery"><option value="day">day</option><option value="week">week</option></select></label>
     </div>
     <div class="glCalc" id="glCalc"></div>
-    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><span id="glMsg" class="fixMsg"></span></div>
+    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><button id="glStop" class="fixCopy">Stop reading this through</button><span id="glMsg" class="fixMsg"></span></div>
     <p class="glNote">A goal never locks anything, and there are no streaks to keep. If you miss a day, what is left is simply spread over the days that remain.</p>
     <p class="glNote" id="glSync"></p>
     <div class="glOthers" id="glOthers"></div>
@@ -6846,6 +6851,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
+$('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk] = { del: 1, made: Date.now() }; closeGoals(); setThrough(goalWk, false); };
 ['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
 document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
 $('goalModal').addEventListener('click', e => { if (e.target === $('goalModal')) closeGoals(); });
@@ -7550,7 +7556,18 @@ let RP = rpRead();
 let rpCtx = null;        // the open text: { id, wk, units: [per sentence], dwell: {} }
 let rpSyncTimer = 0, rpSyncOff = false, rpDirty = false;
 
-function rpRead(){ try { const o = JSON.parse(localStorage.getItem(RP_KEY) || 'null'); if (o && o.s) return Object.assign({ v: 1, s: {}, d: {}, g: {}, off: {}, last: null }, o); } catch(e) {} return { v: 1, s: {}, d: {}, g: {}, off: {}, last: null }; }
+function rpRead(){ let o = null; try { o = JSON.parse(localStorage.getItem(RP_KEY) || 'null'); } catch(e) {} return rpFix(o && o.s ? o : null); }
+/* Modes (Zev, 2026-12-07): every text is browsed by default; "Read this through" switches one work
+   on (th[work] = {on, t}), and only then do progress, goals and the goal suggestions show. A work
+   that already had a goal before modes existed counts as switched on. */
+function rpFix(o){
+  o = Object.assign({ v: 1, s: {}, d: {}, g: {}, off: {}, th: {}, last: null }, o || {});
+  if (!o.th) o.th = {};
+  Object.keys(o.g).forEach(w => { if (!o.g[w].del && !o.th[w]) o.th[w] = { on: 1, t: o.g[w].made || 1 }; });
+  return o;
+}
+function thOn(wk){ const t = RP.th && RP.th[wk]; return !!(t && t.on); }
+function setThrough(wk, on){ RP.th[wk] = { on: on ? 1 : 0, t: Date.now() }; if (on) delete RP.off[wk]; rpSave(); rpRender(); hmContinueRender(); refreshPartMarks(); }
 function rpWrite(){ try { localStorage.setItem(RP_KEY, JSON.stringify(RP)); } catch(e) {} }
 function rpSave(){ rpWrite(); rpDirty = true; rpSyncSoon(20000); }
 function dayKey(d){ d = d || new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
@@ -7583,6 +7600,7 @@ function rpMerge(a, b){
   [a.g || {}, b.g || {}].forEach(g => Object.keys(g).forEach(w => { if (!out.g[w] || (g[w].made || 0) > (out.g[w].made || 0)) out.g[w] = g[w]; }));
   [a.off || {}, b.off || {}].forEach(f => Object.keys(f).forEach(w => { out.off[w] = Math.max(out.off[w] || 0, +f[w] || 0); }));
   [a.last, b.last].forEach(l => { if (l && l.id && (!out.last || (l.t || 0) > (out.last.t || 0))) out.last = l; });
+  out.th = {}; [a.th || {}, b.th || {}].forEach(h => Object.keys(h).forEach(w => { if (!out.th[w] || (h[w].t || 0) > (out.th[w].t || 0)) out.th[w] = h[w]; }));
   return out;
 }
 
@@ -7653,6 +7671,7 @@ function workStats(wk){
 }
 function workToday(wk, day){ const d = RP.d[day || dayKey()]; return (d && d[wk]) || 0; }
 function partMark(id){
+  const m = manifestOf(id); if (!m || !thOn(workKeyOf(m))) return '';
   const z = SIZES[id], st = RP.s[id];
   if (!z || !st || !st.n) return '';
   if (st.n >= z[0] * 0.95) return ' ✓';
@@ -7756,6 +7775,11 @@ setInterval(() => {
   if (Date.now() - rpCtx.since > 2500) rpSetPos(focusIn ? focusedIdx : here);   // after the opening scroll settles
 }, 1000);
 
+function refreshPartMarks(){
+  const ss = $('storySel'); if (!ss) return;
+  Array.from(ss.options).forEach(o => { const m = MANIFEST[+o.value]; if (!m) return; const t = storyLabel(m) + (offerOf(m.id) === 'soon' ? ' \u00b7 forthcoming' : '') + partMark(m.id); if (o.textContent !== t) o.textContent = t; });
+}
+let rpPick = false;   // the reader chose "Choose a text to read through" on Home
 /* ---- the reading strip under the title ---- */
 function cap(t){ return t.charAt(0).toUpperCase() + t.slice(1); }
 function rpRender(light){
@@ -7775,6 +7799,13 @@ function rpRender(light){
   box.dataset.wk = rpCtx.wk;
   box.style.display = '';
   const m = manifestOf(rpCtx.id);
+  if (!thOn(rpCtx.wk)) {   // browsing: nothing tracked on screen, only the offer to read it through
+    box.dataset.wk = '';
+    box.innerHTML = '<div class="rdLine' + (rpPick ? ' rdPick' : '') + '"><button type="button" class="rdBtn" id="rdThBtn">Read this through</button>' +
+      '<span class="rdHint">' + (rpPick ? 'Choose the text you want in the menus above, then tap here.' : 'Keep your place in ' + escapeHtml(label) + ', see how far you have come, and set a pace if you like.') + '</span></div>';
+    $('rdThBtn').onclick = () => { rpPick = false; setThrough(rpCtx.wk, true); };
+    return;
+  }
   const long = ws.total >= 200 || ws.parts >= 3;
   const offer = !gs && long && !RP.off[rpCtx.wk] && !(m && gated() && openingOnly(m)) && ws.read < ws.total;
   let h = '<div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
@@ -7783,12 +7814,12 @@ function rpRender(light){
     (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
   if (offer) {
     const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
-    h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a reading goal for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
+    h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a pace for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
       '<div class="rdOfferBtns"><button type="button" data-g="30">Finish in a month <span>(about ' + fmtN(a) + ' ' + ws.unit + ' a day)</span></button>' +
       '<button type="button" data-g="91">Finish in three months <span>(about ' + fmtN(b) + ' a day)</span></button>' +
       (C && C.list.length >= 3 ? '<button type="button" data-g="ch-day">' + cap(aN(1, C.noun)) + ' a day</button><button type="button" data-g="ch-week">' + cap(aN(1, C.noun)) + ' a week</button>' : '') +
       '<button type="button" data-g="other">Something else…</button>' +
-      '<button type="button" data-g="no" class="rdNo">Not now</button></div></div>';
+      '<button type="button" data-g="no" class="rdNo">No goal for now</button></div></div>';
   }
   box.innerHTML = h;
   $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
@@ -7823,12 +7854,13 @@ function openGoals(wk){
   $('glRemove').style.display = g ? '' : 'none';
   $('glMsg').textContent = '';
   glHint();
-  const others = Object.keys(RP.g).filter(k => k !== goalWk && !RP.g[k].del && workOfKey(k)).map(k => {
+  const others = Object.keys(RP.g).filter(k => k !== goalWk && !RP.g[k].del && thOn(k) && workOfKey(k)).map(k => {
     const s = goalState(k); return s ? '<li><b>' + escapeHtml(s.ws.w.label) + '</b> — ' + escapeHtml(s.text) + ' <button type="button" class="rdBtn" data-open="' + escapeHtml(k) + '">Open</button></li>' : '';
   }).join('');
   $('glOthers').innerHTML = others ? '<h4>Your other goals</h4><ul>' + others + '</ul>' : '';
   $('glOthers').querySelectorAll('button[data-open]').forEach(b => b.onclick = () => { closeGoals(); openWork(b.dataset.open); });
   $('glSync').textContent = (SERVICE_URL && inviteCode()) ? 'Your progress and goals are saved to your account, so they follow you to your other devices.' : 'Your progress and goals are saved in this browser. Sign in from Home to keep them on all your devices.';
+  $('glStop').style.display = thOn(goalWk) ? '' : 'none';
   $('goalModal').classList.add('open');
 }
 function glHint(){
@@ -7858,7 +7890,8 @@ function saveGoal(){
     const p = Math.round(+$('glPer').value); if (!(p >= 1)) { $('glMsg').textContent = 'Choose how much a day.'; return; }
     RP.g[goalWk] = { kind: 'pace', per: p, made: Date.now() };
   }
-  rpSave(); closeGoals(); rpRender(); hmContinueRender();
+  if (!thOn(goalWk)) RP.th[goalWk] = { on: 1, t: Date.now() };
+  rpSave(); closeGoals(); rpRender(); hmContinueRender(); refreshPartMarks();
 }
 function removeGoal(){ RP.g[goalWk] = { del: 1, made: Date.now() }; RP.off[goalWk] = Date.now(); rpSave(); closeGoals(); rpRender(); hmContinueRender(); }
 /* Open a work where the reader last was in it. */
@@ -7879,16 +7912,29 @@ function lastInWork(wi){
 function hmContinueRender(){
   const box = $('hmContinue'); if (!box) return;
   const l = RP.last, m = l && manifestOf(l.id);
-  if (!m || document.body.classList.contains('locked')) { box.style.display = 'none'; return; }
-  const wk = workKeyOf(m), gs = goalState(wk);
-  const goals = Object.keys(RP.g).filter(k => k !== wk && !RP.g[k].del && workOfKey(k)).map(k => goalState(k)).filter(Boolean);
-  box.innerHTML = '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
+  if (document.body.classList.contains('locked') || !MANIFEST.length) { box.style.display = 'none'; return; }
+  const anyThrough = Object.keys(RP.th || {}).some(k => thOn(k) && workOfKey(k));
+  /* Once, until the reader picks: browse, or choose a text to read through (goals nudged, never forced). */
+  const choice = !anyThrough && !RP.off._choice ? '<div class="hcChoice"><span class="hcLabel">Two ways to read here</span>' +
+    '<div class="hcChoiceQ">Browse freely, dipping into whatever you like. Or choose a text to read through: Lectorium keeps your place, shows how far you have come, and can help you keep a pace.</div>' +
+    '<button type="button" class="hmBtn hmGhost" id="hcBrowse">Browse the library</button> <button type="button" class="hmBtn" id="hcPick">Choose a text to read through</button></div>' : '';
+  if (!m && !choice) { box.style.display = 'none'; return; }
+  if (!m) { box.innerHTML = choice; box.style.display = ''; hcWire(); return; }
+  const wk = workKeyOf(m), gs = thOn(wk) ? goalState(wk) : null;
+  const goals = Object.keys(RP.g).filter(k => k !== wk && !RP.g[k].del && thOn(k) && workOfKey(k)).map(k => goalState(k)).filter(Boolean);
+  box.innerHTML = choice + '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
     (m.part && (m.workEn || m.work) ? ' · ' + escapeHtml(m.part) : '') + (l.at ? ', ' + escapeHtml(l.at) : '') + '</div>' +
     (gs ? '<div class="hcGoal">' + escapeHtml(gs.text) + '</div>' : '') +
     goals.map(s => '<div class="hcGoal"><b>' + escapeHtml(s.ws.w.label) + '.</b> ' + escapeHtml(s.text) + '</div>').join('') +
     '<button type="button" class="hmBtn" id="hcGo">Continue reading</button>';
-  box.style.display = '';
+  box.style.display = ''; hcWire();
   $('hcGo').onclick = () => { closeWelcome(); if (!story || story.id !== l.id) { const i = MANIFEST.findIndex(x => x.id === l.id); if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } };
+}
+
+function hcWire(){
+  const b = $('hcBrowse'), p = $('hcPick');
+  if (b) b.onclick = () => { RP.off._choice = Date.now(); rpSave(); hmContinueRender(); closeWelcome(); };
+  if (p) p.onclick = () => { RP.off._choice = Date.now(); rpSave(); rpPick = true; hmContinueRender(); closeWelcome(); rpRender(); setTimeout(() => { try { $('workSel').focus(); } catch(e) {} }, 80); };
 }
 
 /* ---- keeping a signed-in reader's devices in step ---- */
@@ -7901,7 +7947,7 @@ function rpSyncNow(keepalive){
   rpDirty = false;
   svcPost('/progress', body, keepalive).then(d => {
     if (!d || !d.data) return;
-    RP = rpMerge(RP, d.data); rpWrite();
+    RP = rpFix(rpMerge(RP, d.data)); rpWrite(); refreshPartMarks();
     if (story && rpCtx) { const st = RP.s[story.id]; if (st && st.r) { let n = 0, u = 0; rpCtx.units.forEach((x, i) => { if (bmHas(st.r, i)) { n++; u += x; } }); if (!story._full) { st.n = n; st.u = u; } } }
     rpRender(); hmContinueRender();
   }).catch(e => { if (/not found|404/i.test(String(e && e.message))) rpSyncOff = true; else rpDirty = true; });

@@ -1,6 +1,6 @@
 # Reading modes: design draft (Dec 7, 2026)
 
-Status: draft for Zev. Nothing built from this yet. It replaces the Dec 6 plan
+Status: Zev approved step 1 on Dec 7, 2026 (Browse default + "Read this through"); built and live. Steps 2–4 not started. It replaces the Dec 6 plan
 (reading-progress-and-goals-plan.md), whose Phase 1 is live.
 
 ## The idea

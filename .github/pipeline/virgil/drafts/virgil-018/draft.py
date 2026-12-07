@@ -58,6 +58,10 @@
 # Identifications hedged in the notes: Lyaeus's name (229), 'piceae' (257, a pitch-yielding conifer), the poisonous yew (257), the
 # quincunx (279-283), 'in unguem' (277), the aesculus (291), the hazel (299), 'tantus amor terrae' (301), 'insere' (302).
 # Advisory: NONE. Soils, vines, trees and a forest fire; nothing in claude/content-advisory.md applies.
+# REVIEW NOTE (2026-12-07): this draft.py PREDATES THE REVIEW. units.json was edited by the reviewer (see review.md) and is
+#   the source of record for this part; do NOT re-run make_units.py, which would overwrite the review's edits. (Also: the
+#   233 scansion remark above is right in its result but not its reason -- a long prefix is not what rules out de-e-runt;
+#   Virgil simply always contracts forms of desum, as at G. 2.200.)
 TITLE = "Signa terrae. Ordines vitium"
 TITLE_EN = "Testing the Soil and Planting the Vine — G. II.226–314"
 PART = "Testing the Soil and Planting the Vine (G. II.226–314)"

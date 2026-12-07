@@ -27,7 +27,7 @@
 | arda-wiraz-021 | Chapter 68 · Hell: the husband in heaven, the wife below | pp. 97–100 | published |
 | arda-wiraz-022 | Chapters 69–73 · Hell: defiant wives, seducer, menstrual impurity, vanity | pp. 101–106 | published |
 | arda-wiraz-023 | Chapters 74–77 · Hell: upside-down souls, cattle killers, hungry workers | pp. 106–110 | published |
-| arda-wiraz-024 | Chapters 78–81 · Hell |  | todo |
+| arda-wiraz-024 | Chapters 78–81 · Hell: abortion, lying judge, false weights, witch | pp. 110–115 | established |
 | arda-wiraz-025 | Chapters 82–86 · Hell |  | todo |
 | arda-wiraz-026 | Chapters 87–91 · Hell |  | todo |
 | arda-wiraz-027 | Chapters 92–98 · Hell |  | todo |

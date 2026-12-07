@@ -6,7 +6,7 @@
 |---|---|---|---|
 | kalpasutra-002 | Devānandā’s dreams and their meaning | Jacobi pp. 34–35 | published |
 | kalpasutra-003 | Śakra sees the embryo and praises the Jinas | Jacobi pp. 36–37 | published |
-| kalpasutra-004 |  | Jacobi pp. 38–39 | todo |
+| kalpasutra-004 |  | Jacobi pp. 38–39 | established |
 | kalpasutra-005 |  | Jacobi pp. 40–41 | todo |
 | kalpasutra-006 |  | Jacobi pp. 42–43 | todo |
 | kalpasutra-007 |  | Jacobi pp. 44–45 | todo |

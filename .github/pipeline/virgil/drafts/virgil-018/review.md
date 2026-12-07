@@ -213,3 +213,6 @@ Other points:
 - **Watch list for drafters**:
   - a note's "split across the line" must be checked against the line numbers (252 and 285 were wrong);
   - the drafter's notes at 279 and 298 ran over 140 words.
+
+## Build fix by the run (after review)
+The build refused unit 298–301 as ending mid-word: the source has *terrae—neu* (301) with no space after the dash, so a unit cannot end on the dash. Merged 298–301 and 301–302 into one five-line unit (298–302), `l`/`i` joined unchanged; the two notes combined and condensed to 138 words (every grammatical point kept; the explanatory glosses of *corylum*, *flagella summa* and *summā* dropped as duplicated in `l`). Same treatment as virgil-017's 186–189. The house row G. 2.298–301 is the opening of this unit.

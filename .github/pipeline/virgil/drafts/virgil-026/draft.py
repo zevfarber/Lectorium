@@ -102,7 +102,7 @@ U = [
 ((508, 'lingua.'),
 "goes from the nostrils black\nblood, and the beset throat presses a rough tongue.",
 "black blood runs from the nostrils, and a roughened tongue presses on the choked throat.",
-"'it' — 'goes', from 'eo', of blood flowing. 'naribus' — 'from the nostrils', ablative of the way out. 'ater… sanguis' — 'black blood', across the line-break. 'obsessas fauces' — 'the beset, blocked throat', 'fauces' plural for one throat; 'obsessus' is a word for a besieged town. 'premit' — 'presses'; 'aspera lingua' — 'a rough tongue', the subject, standing last. This is the end of the horse's symptoms. No elision."),
+"'it' — 'goes', from 'eo', of blood flowing. 'naribus' — 'from (by way of) the nostrils', ablative. 'ater… sanguis' — 'black blood', across the line-break. 'obsessas fauces' — 'the beset, blocked throat', 'fauces' plural for one throat; 'obsessus' is a word for a besieged town. 'premit' — 'presses'; 'aspera lingua' — 'a rough tongue', the subject, standing last. This is the end of the horse's symptoms. No elision."),
 
 ((510, 'una;'),
 "It helped, with a horn inserted, liquids to pour in,\nLenaean; this seemed the salvation for the dying, the only one;",

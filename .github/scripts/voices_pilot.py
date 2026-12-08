@@ -313,7 +313,7 @@ def main():
                 ent["C"] = {"label": c["label"], "voice": v, "sent": c["text"], "ok": True}
             except Exception as e:  # noqa: BLE001
                 ent["C"] = {"label": c["label"], "ok": False, "error": str(e)[:400]}
-        if os.environ.get("SKIP_GEMINI"):
+        if os.environ.get("SKIP_GEMINI", "").lower() not in ("", "0", "false", "no"):
             prev = {}
             jf = os.path.join(OUT, "voices.json")
             if os.path.exists(jf):

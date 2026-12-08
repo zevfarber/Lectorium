@@ -62,7 +62,7 @@ paragraph above it). `parts.json` pins `sha256` of the text blocks (`afa_lib.sou
 - `tr` = scholarly romanisation of the modern spelling (ž š č x c šč ʺ y ʹ è ju ja ë j), as a line
   under the text (`trStyle: "line"`).
 - Pronunciation convention: standard modern Russian (Moscow norm). Voice: Google
-  `ru-RU-Chirp3-HD-Achernar` for every tale (`.github/scripts/build_audio.py`, `VOICES["ru-RU"]`).
+  `ru-RU-Chirp3-HD-Aoede` for every tale (`.github/scripts/build_audio.py`, `VOICES["ru-RU"]`).
 
 ## Translation
 

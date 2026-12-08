@@ -1,0 +1,135 @@
+{
+ "work": "The Tale of the Two Brothers",
+ "source": "source/raw/moldenke1909.pdf (PDF page = printed page + 12); check: source/raw/moldenke1898.pdf (Glossary from PDF p. ~125; hieratic plates, Part I)",
+ "edition": "C. E. Moldenke, Papyrus d'Orbiney (British Museum): The Hieroglyphic Transcription, Egyptian Classics I (Watchung, N.J.: Elsinore Press, [1909]) — archive.org item papyrusdorbineyb00britrich; check edition: C. E. Moldenke, The Tale of the Two Brothers (New York, 1898) — archive.org item isbn_9781112071812",
+ "boundaryRule": "Nine parts of about two papyrus pages each, in order. Page ranges are a first pass from Moldenke's running heads; each establishing firing fixes the real start and end at a sentence end and records them (start/end in the established file). Each part after the first starts where the previous part's established file ends.",
+ "parts": [
+  {
+   "id": "two-brothers-01",
+   "seq": 1,
+   "name": "Papyrus pages I–II",
+   "cite": "Moldenke 1909 pp. 1–6",
+   "pages": [
+    1,
+    6
+   ],
+   "plates": "I–II",
+   "file": "two-brothers-01.json",
+   "status": "todo",
+   "startAt": "the first word of the text, papyrus page I, line 1, at the top of printed p. 1 (PDF page 13)."
+  },
+  {
+   "id": "two-brothers-02",
+   "seq": 2,
+   "name": "Papyrus pages III–IV",
+   "cite": "Moldenke 1909 pp. 6–12",
+   "pages": [
+    6,
+    12
+   ],
+   "plates": "III–IV",
+   "file": "two-brothers-02.json",
+   "status": "todo",
+   "after": "two-brothers-01"
+  },
+  {
+   "id": "two-brothers-03",
+   "seq": 3,
+   "name": "Papyrus pages V–VI",
+   "cite": "Moldenke 1909 pp. 12–17",
+   "pages": [
+    12,
+    17
+   ],
+   "plates": "V–VI",
+   "file": "two-brothers-03.json",
+   "status": "todo",
+   "after": "two-brothers-02"
+  },
+  {
+   "id": "two-brothers-04",
+   "seq": 4,
+   "name": "Papyrus pages VII–VIII",
+   "cite": "Moldenke 1909 pp. 17–23",
+   "pages": [
+    17,
+    23
+   ],
+   "plates": "VII–VIII",
+   "file": "two-brothers-04.json",
+   "status": "todo",
+   "after": "two-brothers-03"
+  },
+  {
+   "id": "two-brothers-05",
+   "seq": 5,
+   "name": "Papyrus pages IX–X",
+   "cite": "Moldenke 1909 pp. 23–28",
+   "pages": [
+    23,
+    28
+   ],
+   "plates": "IX–X",
+   "file": "two-brothers-05.json",
+   "status": "todo",
+   "after": "two-brothers-04"
+  },
+  {
+   "id": "two-brothers-06",
+   "seq": 6,
+   "name": "Papyrus pages XI–XII",
+   "cite": "Moldenke 1909 pp. 28–34",
+   "pages": [
+    28,
+    34
+   ],
+   "plates": "XI–XII",
+   "file": "two-brothers-06.json",
+   "status": "todo",
+   "after": "two-brothers-05"
+  },
+  {
+   "id": "two-brothers-07",
+   "seq": 7,
+   "name": "Papyrus pages XIII–XIV",
+   "cite": "Moldenke 1909 pp. 34–40",
+   "pages": [
+    34,
+    40
+   ],
+   "plates": "XIII–XIV",
+   "file": "two-brothers-07.json",
+   "status": "todo",
+   "after": "two-brothers-06"
+  },
+  {
+   "id": "two-brothers-08",
+   "seq": 8,
+   "name": "Papyrus pages XV–XVI",
+   "cite": "Moldenke 1909 pp. 40–46",
+   "pages": [
+    40,
+    46
+   ],
+   "plates": "XV–XVI",
+   "file": "two-brothers-08.json",
+   "status": "todo",
+   "after": "two-brothers-07"
+  },
+  {
+   "id": "two-brothers-09",
+   "seq": 9,
+   "name": "Papyrus pages XVII–XIX",
+   "cite": "Moldenke 1909 pp. 46–52",
+   "pages": [
+    46,
+    52
+   ],
+   "plates": "XVII–XIX",
+   "file": "two-brothers-09.json",
+   "status": "todo",
+   "after": "two-brothers-08",
+   "endAt": "the last word of the papyrus: the scribe's colophon at the end of page XIX (line 188), printed p. 52."
+  }
+ ]
+}

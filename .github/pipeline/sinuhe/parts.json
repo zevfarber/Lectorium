@@ -1,0 +1,107 @@
+{
+ "work": "The Story of Sinuhe",
+ "source": "source/raw/maspero1908.pdf (PDF page = printed page + 68; text pp. 1–26; Glossaire pp. 43ff.)",
+ "edition": "G. Maspero, Les Mémoires de Sinouhît (Bibliothèque d'étude 1; Cairo: Institut français d'archéologie orientale, 1908) — archive.org item lesmmoiresdesi00masp",
+ "boundaryRule": "Seven parts of about four printed pages each, in order. Page ranges are a first pass; each establishing firing ends its part at a verse-point that ends a sentence and records start and end. Each part after the first starts where the previous part's established file ends.",
+ "parts": [
+  {
+   "id": "sinuhe-01",
+   "seq": 1,
+   "name": "Maspero pp. 1–4",
+   "cite": "Maspero 1908 pp. 1–4",
+   "pages": [
+    1,
+    4
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-01.json",
+   "status": "todo",
+   "startAt": "the first word of the text, top of Maspero's p. 1 (PDF page 69): the opening titles of Sinuhe (from the Ramesseum papyrus / Cairo ostracon, as his footnotes say)."
+  },
+  {
+   "id": "sinuhe-02",
+   "seq": 2,
+   "name": "Maspero pp. 4–8",
+   "cite": "Maspero 1908 pp. 4–8",
+   "pages": [
+    4,
+    8
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-02.json",
+   "status": "todo",
+   "after": "sinuhe-01"
+  },
+  {
+   "id": "sinuhe-03",
+   "seq": 3,
+   "name": "Maspero pp. 8–11",
+   "cite": "Maspero 1908 pp. 8–11",
+   "pages": [
+    8,
+    11
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-03.json",
+   "status": "todo",
+   "after": "sinuhe-02"
+  },
+  {
+   "id": "sinuhe-04",
+   "seq": 4,
+   "name": "Maspero pp. 11–15",
+   "cite": "Maspero 1908 pp. 11–15",
+   "pages": [
+    11,
+    15
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-04.json",
+   "status": "todo",
+   "after": "sinuhe-03"
+  },
+  {
+   "id": "sinuhe-05",
+   "seq": 5,
+   "name": "Maspero pp. 15–19",
+   "cite": "Maspero 1908 pp. 15–19",
+   "pages": [
+    15,
+    19
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-05.json",
+   "status": "todo",
+   "after": "sinuhe-04"
+  },
+  {
+   "id": "sinuhe-06",
+   "seq": 6,
+   "name": "Maspero pp. 19–23",
+   "cite": "Maspero 1908 pp. 19–23",
+   "pages": [
+    19,
+    23
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-06.json",
+   "status": "todo",
+   "after": "sinuhe-05"
+  },
+  {
+   "id": "sinuhe-07",
+   "seq": 7,
+   "name": "Maspero pp. 23–26",
+   "cite": "Maspero 1908 pp. 23–26",
+   "pages": [
+    23,
+    26
+   ],
+   "plates": "PB (PR at the opening)",
+   "file": "sinuhe-07.json",
+   "status": "todo",
+   "after": "sinuhe-06",
+   "endAt": "the last word of the story, the closing formula at the end of Maspero's continuous text (p. 26), before the Appendice."
+  }
+ ]
+}

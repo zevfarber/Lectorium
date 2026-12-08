@@ -22,3 +22,9 @@ mencius
 # 2026-11-21: Marcus Aurelius, Meditations, at the owner's request ("I want to add Marcus Aurelius to the list").
 # Greek prose, Leopold 1908 via Perseus; Hesiod's build adapted for prose; 38 parts. Own runbook.
 meditations
+# 2026-12-08: new Egyptian and Akkadian texts, at the owner's request (thread "Add new Akkadian and Egyptian texts").
+# Built on the Run 3 machinery like the Book of the Dead of Ani (own runbooks send the run to ../run3/RUNBOOK.md with
+# `r3.py next main`). Order: Enuma Elish, Sinuhe, Adapa, Two Brothers (Enuma Elish and Adapa added as their folders are set
+# up). Gilgamesh and Atrahasis wait for a licensed modern edition (owner, 2026-12-08); Ptahhotep waits for a usable edition.
+sinuhe
+two-brothers

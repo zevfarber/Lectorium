@@ -1,0 +1,29 @@
+# The Story of Sinuhe — conventions
+
+The work is the Story of Sinuhe, the classic of Middle Egyptian literature (composed about 1900 BC): an official of
+Senwosret I flees Egypt at the death of Amenemhat I, makes a life among the Asiatics of Retenu, fights their champion, and
+in old age is called home by the king. Owner's choice (2026-12-08, thread "Add new Akkadian and Egyptian texts").
+
+Edition (pre-1930 rule): G. Maspero, Les Mémoires de Sinouhît (Cairo, 1908): a continuous text from the Berlin papyrus
+(PB) with the lost opening from the Ramesseum papyrus (PR) and the Cairo ostracon (OC). Gardiner's 1909 edition is not
+reachable as a scan here and is not used; no modern edition or translation (Gardiner's later work, Blackman, Koch,
+Lichtheim, Parkinson, Allen…) is opened or recalled. Maspero's text is eclectic and of its time: where his signs give no
+Egyptian the grammar allows, or he follows one manuscript against another in a way that changes the sense, the note says
+so (misprints rule, ../README.md 5b: correct the reading, never the signs).
+
+Everything in `../ani/conventions.md` under "Signs", "Transliteration and the 'say' line" and "Units and translation"
+applies here unchanged (Gardiner codes, roles, Leiden transliteration with reed i, the classroom `say`, `l` / `i` / `n`,
+glossary entries), except:
+- The check on the signs is Maspero's transliteration (French-style: ou = w, kh = ḫ, sh = š, z = ḏ / s, â = ꜥ, his vowels
+  his own) and his French; never wording.
+- `ln` = the line on Maspero's page where the unit begins, as page·line in the note's first citation when it helps
+  ("Maspero p. 11 l. 3"); `"p": true` on the first unit of each episode.
+- **Verse.** Sinuhe is written in verse, marked in the manuscripts by red verse-points (the established "verse" flags). A
+  unit is one verse line or a couplet of verse lines that make one thought; break units only at verse-points. Keep the
+  lines of a couplet with "\n" in `l` and `i` where it helps the reader see them.
+- `part`: the episode with Maspero's pages, e.g. "The flight (Maspero pp. 1–4)". `titleEn`: "The Story of Sinuhe — <episode>".
+- Names: Sꜣ-nht "Sinuhe" (said `Sinuhe`); Imn-m-ḥꜣt "Amenemhat"; S-n-wsrt "Senwosret"; Rṯnw "Retenu"; Imw-nnši
+  "Amunenshi"; the king's titles as in the published Ani parts where they overlap. Add house renderings as parts publish.
+
+## Voice
+No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

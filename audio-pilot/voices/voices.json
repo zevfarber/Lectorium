@@ -83,10 +83,10 @@
     "sent": "Are u xe ojer tsij waral Kiche ubi. Waral xchikatsibaj wi, xchikatikiba wi ojer tsij, utikaribal, uxenabal puch ronojel xban pa tinamit Kiche, ramak Kiche winak.",
     "ok": true,
     "phones": {
-     "heard": "a ɾ e u e k s i e o x e r ts i ɡ w a r a l k i tʃ e u β e i ɡ w a ɾ a l k i tʃ i k a ts i v a x i k i tʃ i k a t i k i β a ɣ u o x e r ts i u t i k a r i β a l u ts e n a β a l p u tʃ r o n o x e l dʒ a v a m p a t i n a m i t k i tʃ e r a m a k i tʃ e v i n a k",
-     "accuracy": 0.777,
+     "heard": "a ɾ e u e k s e o x e r ts i w a ɾ a l k i tʃ e u v e i w a ɾ a l tʃ i k a ts i b a ɣ w i tʃ i k a t i k i β a ɣ u o x e r ts i u t i k a r i β a l u k s e n a β a l p u tʃ r o n o x e l dʒ a β a n p a t i n a m i t k i tʃ e r a m a k i tʃ e i n a k",
+     "accuracy": 0.818,
      "key": [
-      13,
+      12,
       21
      ],
      "missed": [
@@ -101,7 +101,7 @@
     "ok": false,
     "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    },
-   "score": "Machine check (sounds heard as intended): A 78%, distinctive sounds 13 of 21."
+   "score": "Machine check (sounds heard as intended): A 82%, distinctive sounds 12 of 21."
   },
   {
    "id": "arda-wiraz",
@@ -231,15 +231,16 @@
     "sent": "hat a ɛm ˈraʊ nʊ ˈpɛrɛt ɛm ˈhɛrʊ ˈsɛtʃɛs ˈsaxʊ ˈpɛrɛt hajt ɛm ˈxɛrɛt ˈnɛtʃɛr ˈaxɛt ɛm ˈɪmɛntɛt ˈnɛfɛrɛt ˈdʒɛdɛt ˈhɛrʊ ɛn ˈkɛrɛs ak ɛm xɛt ˈpɛrɛt",
     "ok": true,
     "phones": {
-     "heard": "h a t a ə m r aʊ n uː p ɛ r ɛ t ɛ m h ɛ r ʊ s ɛ tʃ ʃ a s a x ʊ p ɛ r ɛ t aɪ t ɛ m h ɛ r ɛ t n ɛ tʃ a a x ɛ t ɛ m ɪ m ə n t ɛ t n ɛ f ə r ɛ t dʒ ɛ d ɛ t h ɛ r oː ɛ m k ɛ r ɛ s a k ɛ m h ɛ t p ɛ r ɛ t",
-     "accuracy": 0.879,
+     "heard": "h a d a ɛ m r aʊ n uː p ɛ r ɛ d ə m h ɛ r oː s ɛ tʃ ə s s a x ʊ p ɛ r ɛ t h aɪ t ɛ m h ɛ r ɛ d n ɛ dʒ a x ɛ t ɛ m iː m ɛ n t ɛ d n ɛ f ɛ r ɛ t dʒ ɛ d ɛ t h ɛ r oː ɛ m k ɛ r ɛ s a ɡ a m x ɛ d p ɛ r ɛ t",
+     "accuracy": 0.838,
      "key": [
       5,
       9
      ],
      "missed": [
       "q",
-      "x"
+      "x",
+      "ʧ"
      ]
     }
    },
@@ -248,7 +249,7 @@
     "ok": false,
     "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    },
-   "score": "Machine check (sounds heard as intended): A 88%, distinctive sounds 5 of 9."
+   "score": "Machine check (sounds heard as intended): A 84%, distinctive sounds 5 of 9."
   },
   {
    "id": "aqhat",
@@ -284,10 +285,10 @@
     "sent": "رَبِءِ أَبُّهَ غَزْرُ، أُزْرُ إِلِيمَ يُلَحِّمُ بِنِي قُدْشِ، يَدُو وَ يِشْكَبُ يَدُو بَ يَلِينُ، هَنَّ يُومُ،",
     "ok": true,
     "phones": {
-     "heard": "r a b b i ʔ i a b b u h aː ʁ a z r uː u z r uː ʔ i l iː m aː j u l a ħ e m u b n i k u tʃ i j a d uː w a j i ʃ k a b u j a d uː b a j a l iː n uː h a n n a j o m u",
-     "accuracy": 0.859,
+     "heard": "r a b i a b b u h a r a z r uː o z r u i l i m aː j u l a ħ i m u b i n i k u tʃ i j a d uː w a i ʃ k a b u j a d u b a j a l i n uː h a n n a j o m u",
+     "accuracy": 0.821,
      "key": [
-      4,
+      2,
       9
      ],
      "missed": [
@@ -303,7 +304,7 @@
     "ok": false,
     "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    },
-   "score": "Machine check (sounds heard as intended): A 73%, distinctive sounds 2 of 9; C 86%, distinctive sounds 4 of 9. Best: C."
+   "score": "Machine check (sounds heard as intended): A 73%, distinctive sounds 2 of 9; C 82%, distinctive sounds 2 of 9. Best: C."
   },
   {
    "id": "azatiwada",

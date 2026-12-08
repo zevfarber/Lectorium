@@ -3171,3 +3171,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 328 · Hārūn al-Rashīd's Sleepless Night, continued`; title حِكَايَةُ أَرَقِ هَارُونَ الرَّشِيدِ / "Hārūn al-Rashīd's Sleepless Night" (the tale has no printed heading beyond ومما يحكى). ʿAlī ibn Manṣūr's own story (the girl in Basra) is told inside it; if the owner prefers it named after him, change `part`/`title` here and keep it for the continuing nights.
 - Emended (emend.json, 1): P1162L03 ارتك→ارقك, as the transcribing run flagged.
 - Kept as printed with a note: فاجلسني … ووصّى read as imperatives (Ibn Manṣūr's request; ففعل ذلك follows); ومرخي pointed مُرْخًي (passive participle, curtains let down); يالَلهِ العجب without li-; وهل شيب وعيب; مكعب 'trellis' (sense from context); verse مَعَاسَفَةٍ (printed fatḥa, for muʿāsafa), رَأَكَ, يَصْغِي, مُصْغِ; split لا تفرّج and الا كل (li-atafarraja, al-akl); run-together السعيدان, منصورها, درباطول, اميرالمؤمنينَ, يابن, يادرّ, لايشبع; اللي. Nothing waits on the owner.
+
+## pp. 1166–1173 (PDF 1188–1195, transcribed 2026-12-08, unattended)
+- P1167L01 opens نطأطأتُ: the initial letter is printed with one dot above (ن), hamza on both alifs; the sense wants فتطأطأت/تطأطأت ('she bent over me'). Archived as printed; a publishing run should treat it as a misprint under rule 5b (emend.json) if it reads no other way.
+- Both passes left out the dagger alif in the night labels on P1168L12 and P1171L09 (للثلٰثين, والثلٰثون, الثلٰثمائة); the run checked the crops and added it, matching P1173L10's adjudicated reading. Night 330's label was archived h like the others.
+- Other misprints kept as printed: P1168 الشيبالي (for الشيباني), P1170 ولمت. Nothing waits on the owner.

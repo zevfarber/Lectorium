@@ -92,11 +92,18 @@ def budget(m=None):
     return BUDGET_BY_MONTH.get(m or _month(), MONTHLY_BUDGET_USD)
 
 
+# LEAD (Zev, 2026-12-08: "loosen the daily limit" so the backlog is voiced sooner, same monthly cap): the
+# pace runs this many days ahead of the calendar in the months listed. December's 10 days let the
+# ~19M-character backlog finish in about a week and still leave a quarter of the month's capacity for
+# new texts after it. Months not listed keep the plain even pace.
+PACE_LEAD_DAYS = {"2026-12": 10}
+
+
 def paced_allowance():
     t = time.gmtime()
     days = calendar.monthrange(t.tm_year, t.tm_mon)[1]
     cap = sum(FREE_CHARS[f] for f in PACED_FAMILIES) + budget() * 1e6 / USD_PER_MILLION["Wavenet"]
-    return int(cap * t.tm_mday / days)
+    return int(cap * min(1.0, (t.tm_mday + PACE_LEAD_DAYS.get(_month(), 0)) / days))
 
 
 def paced_used():

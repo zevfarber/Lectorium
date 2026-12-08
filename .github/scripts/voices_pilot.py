@@ -306,12 +306,16 @@ def gemini(text):
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
     last = None
-    for a in range(4):
+    for a in range(6):
         try:
             r = _post("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=" + GKEY,
                       body, timeout=300)
-            part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
-            break
+            try:
+                part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
+                break
+            except (KeyError, IndexError):   # Gemini sometimes answers with no audio; ask again
+                last = "no audio in the answer: " + json.dumps(r.get("candidates", r))[:200]
+                time.sleep(15); continue
         except urllib.error.HTTPError as e:
             last = "%d %s" % (e.code, e.read().decode(errors="replace")[:300])
             if e.code == 429:
@@ -338,7 +342,14 @@ def main():
         try:
             if a["how"] == "voice":
                 v = pick_voice(a["lang"], a["prefer"])
-                audio = google({"text": a["text"]}, v, a["lang"])
+                tried = []
+                for v in [v] + [x for x in a["prefer"] + _VOICES.get(a["lang"], []) if x != v]:
+                    try:
+                        audio = google({"text": a["text"]}, v, a["lang"]); break
+                    except urllib.error.HTTPError as e:
+                        tried.append("%s %d %s" % (v, e.code, e.read().decode(errors="replace")[:150]))
+                else:
+                    raise RuntimeError("; ".join(tried) + " | voices listed: %s" % _VOICES.get(a["lang"]))
                 ent["A"] = {"label": a["label"], "voice": v, "sent": a["text"]}
             elif a["how"] == "carrier":
                 ssml, ip = carrier_ssml(a["words"], a["lang3"])

@@ -95,3 +95,76 @@ def ipa(word, lang):
     return res
 
 
+
+
+# ---------------------------------------------------------------- the conventions' own sounds (2026-12-08)
+# What each convention says the sounds ARE, before any voice's limits: the reference the phoneme check
+# (phone_score.py) scores every sample against. The carrier tables above give their nearest German sound
+# (ġ -> g, ʿ -> nothing); here ġ is [ɣ], ʿ [ʕ], ḥ [ħ], ṯ [θ], and so on.
+IDEAL_C = {"ʾ": "ʔ", "ʿ": "ʕ", "ḥ": "ħ", "ḫ": "x", "ġ": "ɣ", "γ": "ɣ", "ṯ": "θ", "ḏ": "ð", "ẓ": "θˤ", "ṣ": "sˤ",
+           "ṭ": "tˤ", "q": "q"}
+IDEAL_LANG = {"xng": {"q": "q", "γ": "ɣ"}, "pal": {}, "uga": {}, "luw": {}, "sux": {}, "egy": {}, "bod": {}}
+
+
+def ideal_ipa(word, lang):
+    """IPA of one word in the convention itself: no carrier substitutions, length kept, geminates kept."""
+    w = U.normalize("NFC", word.lower()).replace("γ̇", "γ")
+    w = re.sub(r"[₀-₉0-9{}\[\]().…,;:!?=\-–—“”‘]", "", w)
+    dig = dict(LANG[lang]["dig"]); dig.update(IDEAL_LANG.get(lang, {}))
+    out, i = "", 0
+    while i < len(w):
+        two = w[i:i + 2]
+        if len(two) == 2 and two in dig:
+            out += dig[two]; i += 2; continue
+        ch = w[i]
+        if ch in LONG_V:
+            out += LONG_V[ch].rstrip("ː") + "ː"
+        elif ch in SHORT_V:
+            out += SHORT_V[ch]
+        elif ch in dig:
+            out += dig[ch]
+        elif ch in IDEAL_C:
+            out += IDEAL_C[ch]
+        elif ch in BASE_C:
+            out += BASE_C[ch]
+        i += 1
+    return out
+
+
+# Ugaritic in fully vowelled Arabic letters (2026-12-08, Zev: "might an Arabic voice be better?"): every
+# Ugaritic consonant has an Arabic letter except p (-> ب) and g (-> ج, which the voice reads [dʒ]).
+UGA_AR = {"ʾ": "ء", "ʿ": "ع", "b": "ب", "g": "ج", "d": "د", "h": "ه", "w": "و", "z": "ز", "ḥ": "ح", "ṭ": "ط",
+          "y": "ي", "k": "ك", "l": "ل", "m": "م", "ḏ": "ذ", "n": "ن", "ẓ": "ظ", "s": "س", "p": "ب", "ṣ": "ص",
+          "q": "ق", "r": "ر", "š": "ش", "ġ": "غ", "t": "ت", "ṯ": "ث", "ḫ": "خ"}
+_AR_SHORT = {"a": "َ", "i": "ِ", "u": "ُ", "e": "ِ", "o": "ُ"}
+_AR_LONG = {"ā": "َا", "â": "َا", "ī": "ِي", "î": "ِي", "ê": "ِي", "ē": "ِي",
+            "ū": "ُو", "û": "ُو", "ô": "ُو", "ō": "ُو"}
+
+
+def uga_arabic(word):
+    w = re.sub(r"[()\[\]…\-]", "", U.normalize("NFC", word.lower()))
+    out, prev, i = "", None, 0
+    while i < len(w):
+        ch = w[i]
+        if ch in UGA_AR:
+            nxt = w[i + 1] if i + 1 < len(w) else ""
+            if ch == prev and out.endswith("ْ"):          # geminate: shadda on the first
+                out = out[:-1] + "ّ"
+            else:
+                base = UGA_AR[ch]
+                if ch == "ʾ" and not out:                          # word-initial glottal stop: hamza on alif
+                    base = "إ" if nxt in ("i", "ī", "î", "e", "ê") else "أ"
+                out += base
+                if not (nxt in _AR_SHORT or nxt in _AR_LONG):
+                    out += "ْ"                                # sukun: no vowel follows
+            prev = ch
+        elif ch in _AR_LONG:
+            out += _AR_LONG[ch]; prev = None
+        elif ch in _AR_SHORT:
+            if not out:
+                out += "ا"                                         # a vowel opening the word: on alif
+            out += _AR_SHORT[ch]; prev = None
+        i += 1
+    if out.endswith("ْ"):
+        out = out[:-1]
+    return out

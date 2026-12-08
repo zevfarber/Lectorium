@@ -11,6 +11,6 @@ fetch('voices/voices.json').then(r=>r.json()).then(d=>{
       :`<span>${k}</span><span class="miss">No sample: ${esc((o&&o.error)||'not made')}</span>`;
     return `<div class="it"><h2>${esc(w.title)}</h2><p class="e">${esc(w.language)} · ${esc(w.story)}</p>
       <p class="g">${esc(w.shown)}</p><p class="e"><i>${esc(w.en)}</i></p>
-      <div class="ab">${row('A',w.A)}${row('B',w.B)}</div></div>`}).join('');
+      <div class="ab">${row('A',w.A)}${row('B',w.B)}${w.C?row('C',w.C):''}</div>${w.score?`<p class="e">${esc(w.score)}</p>`:''}</div>`}).join('');
 });
 </script></body></html>

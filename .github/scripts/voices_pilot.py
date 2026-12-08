@@ -23,7 +23,7 @@ GKEY = os.environ.get("GEMINI_API_KEY") or KEY
 OUT = "audio-pilot/voices"
 CARRIER = "de-DE-Wavenet-B"
 
-from say_g2p import BASE_C, SHORT_V, LONG_V, LANG, ipa  # noqa: F401  (sound tables, shared with production)
+from say_g2p import BASE_C, SHORT_V, LONG_V, LANG, ipa, uga_arabic  # noqa: F401  (sound tables, shared with production)
 
 
 def carrier_ssml(words, lang):
@@ -155,6 +155,11 @@ def build_works():
          "the conventional vocalized reading of Ugaritic used by Semitists: ʾ a glottal catch, ʿ a throaty "
          "catch, ḥ a breathy h, ḫ as German ch, š as sh, ṯ as th in 'thin', circumflex and macron vowels long.",
          " ".join(x for x in w if x != ","), en)
+    # Ugaritic, option C (Zev, 2026-12-08): the Arabic voice reading the words in fully vowelled Arabic letters,
+    # so ġ ʿ ḥ ṯ ḫ ṣ ṭ q are said natively.
+    WORKS[-1]["C"] = dict(how="voice", lang="ar-XA", prefer=["ar-XA-Chirp3-HD-Achernar", "ar-XA-Wavenet-B"],
+                          text=" ".join("،" if x == "," else uga_arabic(x) for x in w).replace(" ،", "،"),
+                          label="Arabic voice reading the words in vowelled Arabic letters")
     # Luwian: German carrier.
     w, en = words_layer("azatiwada-22-37", 3)
     work("azatiwada", "Azatiwada inscription", "Hieroglyphic Luwian", "azatiwada-22-37",
@@ -289,6 +294,23 @@ def main():
             open(os.path.join(d, "A.mp3"), "wb").write(audio); ent["A"]["ok"] = True
         except Exception as e:  # noqa: BLE001
             ent["A"] = {"label": a.get("label"), "ok": False, "error": str(e)[:400]}
+        if w.get("C"):
+            c = w["C"]
+            try:
+                v = pick_voice(c["lang"], c["prefer"])
+                open(os.path.join(d, "C.mp3"), "wb").write(google({"text": c["text"]}, v, c["lang"]))
+                ent["C"] = {"label": c["label"], "voice": v, "sent": c["text"], "ok": True}
+            except Exception as e:  # noqa: BLE001
+                ent["C"] = {"label": c["label"], "ok": False, "error": str(e)[:400]}
+        if os.environ.get("SKIP_GEMINI"):
+            prev = {}
+            jf = os.path.join(OUT, "voices.json")
+            if os.path.exists(jf):
+                prev = {e["id"]: e for e in json.load(open(jf, encoding="utf-8"))["works"]}
+            ent["B"] = prev.get(w["id"], {}).get("B", {"label": "Gemini voice", "ok": False, "error": "not made"})
+            print(json.dumps({k: ent.get(k) for k in ("id", "A", "C")}, ensure_ascii=False)[:700])
+            log.append(ent)
+            continue
         try:
             open(os.path.join(d, "B.mp3"), "wb").write(gemini(prompt(w["convention"]) + w["B"]["text"]))
             ent["B"] = {"label": "Gemini voice, told the pronunciation in words", "ok": True, "sent": w["B"]["text"]}

@@ -1,17 +1,22 @@
 name: Voices pilot (silent texts)
 
 # Pilot only, 2026-12-08: first sample readings for the works with no voice yet (audio-pilot/voices.html),
-# for Zev to judge by ear. Runs when its script changes, or by hand (input "only": comma-separated work ids).
+# with a machine phoneme check (phone_score.py) so Zev need not judge languages he does not know. Runs when its script changes, or by hand (input "only": comma-separated work ids).
 
 on:
   push:
     branches: [main]
     paths:
       - '.github/scripts/voices_pilot.py'
+      - '.github/scripts/phone_score.py'
   workflow_dispatch:
     inputs:
       only:
         description: 'Work ids to remake (comma-separated); empty = all'
+        required: false
+        default: ''
+      skip_gemini:
+        description: 'Leave the Gemini (B) samples as they are'
         required: false
         default: ''
 
@@ -42,7 +47,13 @@ jobs:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ONLY: ${{ github.event.inputs.only }}
+          SKIP_GEMINI: ${{ github.event_name == 'push' && '1' || github.event.inputs.skip_gemini }}
         run: python3 .github/scripts/voices_pilot.py
+      - name: Phoneme check (scores every sample against the convention's sounds)
+        run: |
+          python3 -m pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install --quiet transformers librosa soundfile
+          python3 .github/scripts/phone_score.py
       - name: Commit
         run: |
           git config user.name "lectorium-audio-bot"

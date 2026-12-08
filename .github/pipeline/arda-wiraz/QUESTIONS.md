@@ -169,3 +169,8 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - §82.1 čind(?) (cnd, italic in Haug; identical letters to čand before it) and zan-ē čand "a few women" against the singular that follows. Open.
 - §84.2 gazēnd "they bite" (gcnd) against Haug's sense of cutting; §86.2 sazdūn(?) scdwn. Open.
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-027 (2026-12-08)
+- §96.2, §96.6 Haug pezkûn-: written BZKWN- and read pāšīdan, pāš- "scatter, sow" (?), on Haug's footnote (Chaldee בזק; H18 brînam, Skt. uptam "sown"). The type was not read letter by letter. Open.
+- §98.5 ābīg(?) written MYAyh after Haug's -îh; the type on n232 does not decide between -yh and -yk. §94.2 gardānist(?) gltʾnst, §94.6 guwāftīh(?), §98.1 abar rīd(?). Open.
+- Decided meanwhile: published as drafted, with (?) marks, until someone who reads the type settles them.

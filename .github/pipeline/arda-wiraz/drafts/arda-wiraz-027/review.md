@@ -35,3 +35,41 @@ Considered and refused:
 - p flags: checked against Haug's indents on n226–n232; 94.6, 95.7, 96.6 run on mid-paragraph. Correct as drafted.
 - Sentences 92.1–98.6: each once, whole, in order. t/w group counts equal in every unit.
 - Advisory: names what the part shows plainly; kept.
+
+## Pass 2
+
+### gloss.json (checked entry by entry against units.json, glossary-base.json and earlier parts)
+
+- gardānist · gloss · minor · lemma given as the bare past "gardānist" with "the stem of gardānīdan", not under the infinitive with its present stem as conventions require · now "gardānīdan, gardān- — to turn, turn over (?) (past: 'turned'; an unusual past form, the reading doubtful)".
+- bēgānag · gloss · minor · carried an invented example "bēgānag mard 'a stranger man'" (not even this part's word order) · example removed; "strange, foreign; a stranger, one not of the family (adjective, noun)".
+- pāšēnd, pāšam · gloss · minor · the two forms of one verb had different meanings ("scatter, strew" / "scatter, sow"); the 1 sg. did not name its ending or the future use the draft gives it · both "to scatter, strew; to sow (?)", with "present 3 pl. -ēnd: 'they scatter'" and "present 1 sg. -am: 'I scatter', also 'I will scatter'", reading doubtful.
+- ābīg · gloss · style · "the ending is doubtful" points at the spelling (entries do not say how a word is written) · "the reading doubtful".
+- __broaden__ ēg-im · gloss · minor · broadening is needed (base has only "then to me", from §1.38, though ēg-im dīd "then by me (was) seen" has stood unglossed since §55.1), and the old entry is copied whole; but it quoted this part's line ("ēg-im dīd 'then I saw'") · now "… · then I, then by me (-im the doer of a past verb)", as u-m's base entry.
+- __broaden__ ǰūd · gloss · minor · not needed: base "to chew, gnaw (past: 'chewed')" covers chewing dead matter, every earlier part renders ǰūd 'chewed/gnawed', and the broadening quoted this part's line (nasā ǰūd) · broadening removed.
+- All other entries (duš-čašmān, dūd, xān, tāwag, nizār, guwāftīh, waran, abārōn-marzišnīg, tōxm, afšānd, drōzan, babrag) · checked: lemma, form and grammar right, (?) where the units have it, no line quotation, no spelling statement. Kept.
+- Coverage by script: every lowercased form of `t` is in glossary-base.json or gloss.json; no gloss key (or broaden key) is absent from the text; t/w group counts equal in every unit.
+
+### units.json, re-read
+
+- 94.6 · n · major · the note credited Haug with "the Zand gloss … 'obtaining'"; his footnote 6,2 (n228) gives only the MS spellings and "Z. vi + ap", no meaning · note now says he analyses it only as "vi + ap", and that the root ap- means 'reach, obtain' is our explanation.
+- 93.4–93.6 · i · minor · "or who did give them, and made them pay" kept Haug's frame ("or who gave them, and took hire"); "an oven to bake in" his "baking oven", where brēzan is roasting · "and those who did give them took payment for it"; "an oven to roast in".
+- 94.4–94.5 · i · minor · "let them grow thin and waste away" softened kard 'made' into a letting · "and so made them thin and wasted".
+- 93.1–93.2, 94.1–94.2 · l (and 94.1 n) · minor · intransitive kē-šān written "who-them"; the house form in 022–024 (§70.1, §74.1, §80.1) is "who-they" · changed.
+- 96.6–96.7, 97.3–97.5 · l · minor · "a-liar": the hyphened a- is the house mark of the indefinite -ē, which drōzan does not have · "(a) liar".
+- 97.3–97.5 · l, i, n · minor · anāst carries (?) in the glossary and in §40.6, §55.6, §90.4, but not here · "untruth(?)" in l and i; note says it is uncertain as in §40.6.
+- 98.3–98.4 · n · minor · "ǰūd 'chewed, ate' … as throughout this work": the work has always rendered it 'chewed' · "ǰūd 'chewed' (Haug's jalḍ), read so since §23.6; to chew dead matter is to eat it."
+- 94.1–94.2 · n · minor · "the next chapters punish mothers": only ch. 94–95 do · "this chapter and the next".
+- 95.4–95.6 · n · minor · druwand "literally 'one who follows the Lie'": -wand is 'having' · "literally 'having the Lie (druz)', one who sides with it".
+- 92.1 · l, n · style · "who-their" where the same construction in §69.1 has "whose"; note said "peg" against its own "spike" · "whose"; "spike".
+- 92.3–92.4 · l · style · "by-whom" for plural kē-šān, where this part's other plural answers (§97.3, §98.3) and 020–024 have "who-by-them" · "who-by-them".
+- 96.4–96.5 · l · style · singular kē-š as "who-by-him"; the house form for kē-š in 019, 025, 026 is "by-whom" · "by-whom".
+- 96.4–96.5 · n · style · "(Persian tokhm)" in a different romanisation from the part's other Persian cognates (tabāh, dūd) · "(Persian tuxm)".
+- 96.1–96.2 · n · style · "compares Aramaic בזק 'to scatter'" could be read as Haug's gloss · "compares the Aramaic verb בזק, 'to scatter'".
+
+### Findings refused
+- 96.6 l "(I) scatter(?)": the "I" is in the ending -am, but the parentheses only mark that no separate pronoun is written; kept.
+- 92.3 / 98.3 nasā explained twice in the part (§96.1, §98.4): the second note adds what the first does not (eating it knowingly); kept.
+- 95.7 i "a lust for sex": Haug has "a lust for illicit intercourse", but waran is 'lust' and there is no other plain word; the rest is rebuilt. Kept.
+- 98.5 i "beat and killed" against Haug's "smote and slew": different words; kept.
+- ǰūdan's missing present stem in the base entry: not supplied (pass 2 of 012 refused it for want of certainty).
+- w groups: every group compared by script with the same form in parts 001–026; the only differences (dʾlyn', blycn', pstʾn' with the stroke) follow Haug's -ŏ/-ô here, as pass 1 found. Footnotes on n228–n229 checked for 94.6 and 95.4 (Srôsh-i yasharûbŏ); t right.

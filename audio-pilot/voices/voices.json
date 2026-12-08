@@ -31,7 +31,7 @@
    "A": {
     "label": "Modern Welsh voice reading the medieval spelling as printed",
     "ok": false,
-    "error": "HTTP Error 400: Bad Request"
+    "error": "cy-GB-Wavenet-B 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Voice 'cy-GB-Wavenet-B' does not exist. Is it misspelled?\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n; cy-GB-Wavenet-A 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Voice 'cy-GB-Wavenet-A' does not exist. Is it misspelled?\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n; cy-GB-Standard-B 400 {\n  \"error\": {\n    \"code\": 400,\n    \"mess"
    },
    "B": {
     "label": "Gemini voice, told the pronunciation in words",
@@ -76,7 +76,7 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "'content'"
+    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    }
   },
   {
@@ -96,7 +96,7 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "'content'"
+    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    }
   },
   {
@@ -156,7 +156,7 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "'content'"
+    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    }
   },
   {
@@ -176,7 +176,7 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "'content'"
+    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    }
   },
   {
@@ -196,7 +196,7 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "'content'"
+    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    }
   },
   {

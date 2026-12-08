@@ -654,6 +654,7 @@
   .hmForm .hmNote { font-size:.95rem; color:#7b6f60; margin:12px 0 0; }
   .hmForm .hmMsg { font-size:1rem; margin:10px 0 0; min-height:1.3em; }
   .hmScholars { margin-top:clamp(56px,9vw,104px); max-width:44em; }
+  .hmPublishers a { color:inherit; }
   @media (max-width:640px) { .hmTiers li { grid-template-columns:1fr; } }
   .hmDoor { margin-top:clamp(56px,9vw,104px); max-width:34em; }
   .home .wlCode { border:1px solid var(--ink); border-radius:2px; padding:20px 22px; margin:0; font-size:1.1rem; background:var(--leaf); }
@@ -724,15 +725,48 @@
   .rdBtn { font: inherit; font-size: .78rem; padding: 2px 10px; min-height: 0; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--accent); cursor: pointer; }
   .rdGoal { margin-top: 3px; color: var(--ink); }
   .rdHint { color: var(--muted); }
-  .modeSw { display: inline-flex; border: 1px solid var(--accent); border-radius: 999px; overflow: hidden; }
-  .modeSw button { border: 0; border-radius: 0; background: transparent; color: var(--accent); padding: 5px 12px; font-weight: 600; }
-  .modeSw button + button { border-left: 1px solid var(--accent); }
-  .modeSw button.active { background: var(--accent); color: #fff; }
+  /* Library mode vs Learning mode (Zev, 2026-12-08): two different experiences, not a toggle.
+     The switch is the largest control in the bar; Learning mode re-colours the whole reader
+     (deep green header, cool paper) and gives the text a "desk" panel with progress and pace. */
+  .modeSw { display: inline-flex; border: 2px solid var(--accent); border-radius: 12px; overflow: hidden; background: var(--panel); margin-right: 4px; }
+  .modeSw button { display: flex; align-items: center; gap: 8px; border: 0; border-radius: 0; background: transparent; color: var(--ink); padding: 6px 16px 6px 12px; text-align: left; }
+  .modeSw button + button { border-left: 2px solid var(--accent); }
+  .modeSw .mIco { font-size: 1.35rem; line-height: 1; }
+  .modeSw .mTxt { display: flex; flex-direction: column; line-height: 1.1; }
+  .modeSw .mTxt b { font-size: 15px; }
+  .modeSw .mTxt small { font-size: 11px; color: var(--muted); font-weight: 400; }
+  .modeSw button:not(.active) { opacity: .62; }
+  .modeSw button:not(.active):hover { opacity: 1; background: var(--accent-soft); }
+  .modeSw button.active { background: var(--accent); color: #fff; opacity: 1; }
+  .modeSw button.active small { color: rgba(255,255,255,.82); }
+  @media (max-width: 760px) { .modeSw { order: -1; flex-basis: 100%; } .modeSw button { flex: 1; justify-content: center; } header .title { order: -2; flex-basis: 100%; } }
+  body.learningMode { --bg: #eef3f0; --accent: #2e5e50; --accent-soft: #dbe9e3; --focus-bg: #dfece6; --border: #cbdad3; --note-bg: #f0f6f2; --note-border: #c3d8cd; --muted: #6f807a; }
+  body.learningMode header { background: #1f4339; border-bottom-color: #1f4339; color: #f2f7f4; }
+  body.learningMode header > button, body.learningMode header .readGroup, body.learningMode header #rateWrap { color: #f2f7f4; }
+  body.learningMode header > button:not(.active), body.learningMode header .readGroup > button:not(.active), body.learningMode header .readGroup .spellSeg > button:not(.active) { background: rgba(255,255,255,.08); color: #f2f7f4; border-color: rgba(255,255,255,.28); }
+  body.learningMode header > button:hover, body.learningMode header .readGroup button:hover { background: rgba(255,255,255,.18); }
+  body.learningMode header .readGroup { border-color: rgba(255,255,255,.28); }
+  body.learningMode .modeSw { border-color: #cfe5dc; background: rgba(255,255,255,.06); }
+  body.learningMode .modeSw button { color: #f2f7f4; }
+  body.learningMode .modeSw button + button { border-left-color: #cfe5dc; }
+  body.learningMode .modeSw button.active { background: #f2f7f4; color: #1f4339; }
+  body.learningMode .modeSw button.active small { color: #2e5e50; }
+  body.learningMode .modeSw button:not(.active):hover { background: rgba(255,255,255,.14); }
+  body.learningMode .modeSw .mTxt small { color: rgba(242,247,244,.75); }
+  body.learningMode #rdStrip { background: var(--panel); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 10px; padding: 12px 16px 14px; margin: 4px 0 22px; font-size: .88rem; }
+  .rdDeskLbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
+  body.learningMode .rdBar { height: 6px; border-radius: 3px; }
+  body.learningMode .rdOffer { border-left-width: 0; padding: 0; background: transparent; margin-top: 8px; }
   .hmContinue .hcModes { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
   .hcModeGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
   @media (max-width: 640px) { .hcModeGrid { grid-template-columns: 1fr; } }
   .hcMode { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
   .hcMode.on { border-color: var(--accent); background: var(--accent-soft); }
+  .hcMode.lrn { border-color: #2e5e50; }
+  .hcMode.lrn .hcModeName { color: #1f4339; }
+  .hcMode.lrn.on { background: #dbe9e3; }
+  .hcMode.lrn .hmBtn:not(.hmGhost) { background: #1f4339; border-color: #1f4339; color: #fff; }
+  .hcModeName .mIco { margin-right: 6px; }
   .hcModeName { font-size: 1.08rem; font-weight: 600; }
   .hcModeName span { font-family: system-ui, sans-serif; font-size: .72rem; font-weight: 600; color: var(--accent); margin-left: 6px; }
   .hcMode p { margin: 6px 0 10px; line-height: 1.45; font-size: .95rem; }
@@ -767,6 +801,7 @@
 <body>
 <header>
   <span class="title"><img src="icons/favicon-48.png" width="22" height="22" alt="">Lectorium</span>
+  <span id="modeSw" class="modeSw" role="group" aria-label="Mode"><button type="button" data-mode="library" title="Library mode: look around freely, nothing tracked"><span class="mIco" aria-hidden="true">🏛️</span><span class="mTxt"><b>Library</b><small>wander freely</small></span></button><button type="button" data-mode="learning" title="Learning mode: work through the texts you choose, with progress and a pace"><span class="mIco" aria-hidden="true">📖</span><span class="mTxt"><b>Learning</b><small>your texts, your pace</small></span></button></span>
   <select id="workSel" title="Choose a work"></select>
   <select id="storySel" title="Choose a text within the work"></select>
   <input id="storyFilter" type="search" placeholder="Filter…" title="Filter texts in this work by title or number" style="display:none">
@@ -779,7 +814,6 @@
   <button id="signsBtn" title="Sign reference — the alphabet and the classifiers" style="display:none">📜 Signs</button>
   <button id="quadBtn" title="As written — show the signs blocked into quadrats as on the papyrus" style="display:none">▦ As written</button>
   <span id="rateWrap">🔊 <input type="range" id="rate" min="0.4" max="1.2" step="0.05" value="0.92" title="Speech speed"></span>
-  <span id="modeSw" class="modeSw" role="group" aria-label="Mode"><button type="button" data-mode="library" title="Library mode: look around freely, nothing tracked">Library</button><button type="button" data-mode="learning" title="Learning mode: work through the texts you choose, with progress and a pace">Learning</button></span>
   <button id="aboutBtn" title="Home — what Lectorium is, and your code">🏠 Home</button>
   <button id="feedbackBtn" title="Send a note to the project" style="display:none">✉ Feedback</button>
   <button id="tutorBtn" title="In-app tutor — code or API key">🎓 Tutor</button>
@@ -962,6 +996,12 @@
       </form>
     </div>
 
+    <div class="hmScholars hmPublishers" id="hmPublishers">
+      <h2 class="hmH2">Publishers and editors</h2>
+      <p>Every text here is read from a scholar’s edition, and we name it in the text’s About notes. Most are older editions that anyone may use freely, but we would rather give readers the best text there is. If you publish a critical edition of a work in our library, or of one we hope to add, we would be glad to make your edition the text our readers read, with full credit to you and your editors and a link to buy the book. Write to us at <a href="mailto:connect@lectorium.guide">connect@lectorium.guide</a>.</p>
+      <p><a href="editions.html">The editions behind Lectorium</a></p>
+    </div>
+
     <div class="hmDoor" id="hmDoor">
     <div id="wlCodeBox" class="wlCode" style="display:none">
       Do you have a code? Enter it here.
@@ -982,7 +1022,7 @@
       </div>
       <p class="hmSig">Zev Farber</p>
     </div>
-    <p class="hmLegal"><a href="pricing.html">Pricing</a> · <a href="terms.html">Terms and Conditions</a> · <a href="refund.html">Refund Policy</a> · <a href="privacy.html">Privacy Notice</a> · <a href="mailto:connect@lectorium.guide">connect@lectorium.guide</a></p>
+    <p class="hmLegal"><a href="pricing.html">Pricing</a> · <a href="editions.html">Editions</a> · <a href="terms.html">Terms and Conditions</a> · <a href="refund.html">Refund Policy</a> · <a href="privacy.html">Privacy Notice</a> · <a href="mailto:connect@lectorium.guide">connect@lectorium.guide</a></p>
   </div>
 </div>
 <div id="goalModal" class="signModal">
@@ -1249,6 +1289,12 @@ function simplifyConfig(story){
   if (story.script === 'hangul' && story.sentences.some(x => Array.isArray(x.mt)))
     return { label: 'ᄒᆞ→하', labelOn: '하→ᄒᆞ', title: 'Modern spelling — each word as Korean is spelled today, instead of the 1910s woodblock’s spelling with the old letter ㆍ',
              titleOn: 'Printed spelling — back to the woodblock’s own letters', stateKey: 'modernKO', fn: x => x };
+  // Russian (Afanasyev, 2026-12-08): mt carries the post-1918 spelling of every word. Most of the change is
+  // letter for letter (ѣ→е, і→и, ѳ→ф, final ъ dropped), but some is not (-аго→-ого, -ыя→-ые, ея→её, безъ→бес-),
+  // so it is stored per word, like Korean, never computed. Off = the edition's own pre-reform letters.
+  if (story.language === 'Russian' && story.sentences.some(x => Array.isArray(x.mt)))
+    return { label: 'ѣ→е', labelOn: 'е→ѣ', title: 'Modern spelling — each word as Russian has been spelled since 1918 (ѣ→е, і→и, final ъ dropped)',
+             titleOn: 'Old spelling — back to the edition\u2019s own pre-1918 letters', stateKey: 'modernRU', fn: x => x };
   if (story.sentences.some(x => Array.isArray(x.mt)))
     return { label: 'ꜩ→tz', labelOn: 'tz→ꜩ', title: 'Modern letters — the words in today\u2019s K\u2019iche\u2019 alphabet instead of the manuscript\u2019s colonial spelling (ꜩ ꜯ ꜭ ꜫ, v, z, h, c/qu)',
              titleOn: 'Manuscript letters — back to Ximénez\u2019s spelling as written', stateKey: 'modernKI', fn: x => x };
@@ -7593,6 +7639,7 @@ function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; retur
 function workingOn(wk){ return learning() && thOn(wk); }
 function myTexts(){ return Object.keys(RP.th || {}).filter(k => k !== '_mode' && thOn(k) && workOfKey(k)); }
 function setMode2(on){
+  if (!$('welcomeModal').classList.contains('open')) try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e) {}
   RP.th._mode = { on: on ? 1 : 0, t: Date.now() }; rpSave(); modeRender(); rpRender(); hmContinueRender(); refreshPartMarks();
 }
 function modeRender(){
@@ -7835,7 +7882,7 @@ function rpRender(light){
   if (!thOn(rpCtx.wk)) {   // Learning mode, a text not (yet) among yours
     box.dataset.wk = '';
     const mine = myTexts();
-    box.innerHTML = '<div class="rdOffer"><div class="rdOfferQ"><b>Learning mode.</b> ' + (mine.length ? 'Is ' + escapeHtml(label) + ' another text you want to work on?' : 'Choose the text you want to work on. Is it ' + escapeHtml(label) + '? If not, pick another in the menus above.') +
+    box.innerHTML = '<div class="rdDeskLbl">Learning mode</div><div class="rdOffer"><div class="rdOfferQ">' + (mine.length ? 'Is ' + escapeHtml(label) + ' another text you want to work on?' : 'Choose the text you want to work on. Is it ' + escapeHtml(label) + '? If not, pick another in the menus above.') +
       ' Lectorium will track your progress, help you keep a pace, and offer optional language and content reviews (coming soon).</div>' +
       '<div class="rdOfferBtns"><button type="button" id="rdThBtn">Work on ' + escapeHtml(label) + '</button>' +
       '<button type="button" class="rdNo" id="rdLibBtn">Switch to Library mode</button></div></div>';
@@ -7845,7 +7892,7 @@ function rpRender(light){
   }
   const long = ws.total >= 200 || ws.parts >= 3;
   const offer = !gs && long && !RP.off[rpCtx.wk] && !(m && gated() && openingOnly(m)) && ws.read < ws.total;
-  let h = '<div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
+  let h = '<div class="rdDeskLbl">Learning mode \u00b7 your text</div><div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
     '<div class="rdLine"><span class="rdStat">' + line + '</span>' +
     '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
     (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
@@ -7953,10 +8000,10 @@ function hmContinueRender(){
   const L = learning(), l = RP.last, m = l && manifestOf(l.id);
   /* The two modes, explained on Home, with the reader's current one marked. */
   let h = '<div class="hcModes"><span class="hcLabel">Two ways to use Lectorium</span><div class="hcModeGrid">' +
-    '<div class="hcMode' + (L ? '' : ' on') + '"><div class="hcModeName">Library mode' + (L ? '' : ' <span>✓ on</span>') + '</div>' +
+    '<div class="hcMode' + (L ? '' : ' on') + '"><div class="hcModeName"><span class="mIco">🏛️</span>Library mode' + (L ? '' : ' <span>✓ on</span>') + '</div>' +
       '<p>Wander the shelves. Open any text, read as much or as little as you like, and move on. Nothing is tracked on screen and nothing is asked of you.</p>' +
       (L ? '<button type="button" class="hmBtn hmGhost" data-setmode="library">Use Library mode</button>' : '') + '</div>' +
-    '<div class="hcMode' + (L ? ' on' : '') + '"><div class="hcModeName">Learning mode' + (L ? ' <span>✓ on</span>' : '') + '</div>' +
+    '<div class="hcMode lrn' + (L ? ' on' : '') + '"><div class="hcModeName"><span class="mIco">📖</span>Learning mode' + (L ? ' <span>✓ on</span>' : '') + '</div>' +
       '<p>Choose the text you are working on, perhaps the Iliad or the Tao Te Ching. Lectorium tracks how far you have come, helps you keep a pace (a book a week, finish by spring), and will offer optional language and content reviews.</p>' +
       (L ? '' : '<button type="button" class="hmBtn" data-setmode="learning">Use Learning mode</button>') + '</div></div></div>';
   if (L) {

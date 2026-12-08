@@ -60,7 +60,7 @@ joined by single spaces equal the block text, 6/7/6/5/7/7/7 units for §§37–4
   (compound order). Mallinātha on Kirātārjunīya VI 4 for ghumaghumāyamāna.
 - Glossary equivalents cited in the notes, each found: kojja (a flower); guhira gambhīra; aṃta antar (and
   antaścitta 42); rāya rājat 38; lehā lekhā 38; mayaṇa madana 38; nayaṇa (15, 35, 41, 42, 115: no 38); paripphuḍa
-  parisphoṭa; paiva pradīpa 16, 39, 44; galaggaha; uddhaṃta uddhāvat; duppayāra duṣpracāra; pariyaṭṭaya parivartaka;
+  parisphoṭa; galaggaha; uddhaṃta uddhāvat; duppayāra duṣpracāra; pariyaṭṭaya parivartaka;
   payaliya pracalita 39; muddhaja mūrdhaja; phāliya sphāṭika (ratnaviśeṣa); laya id., śleṣa; nibhelaṇa gṛha;
   dīvayaṃta dīpayat; ṭhiya sthita 41; puṇa punar 19, 42; parihatthaga (paripūrṇa); sappamāṇa sarpamāṇa (ullasat);
   olijjhamāṇa avalihyamāna; balāhaya balāka; vaccha vakṣas; caugamaṇa caturgamana; uccāya uccātma; raṃgaṃta (itas
@@ -87,6 +87,124 @@ joined by single spaces equal the block text, 6/7/6/5/7/7/7 units for §§37–4
   the plain analysis. Kept.
 - Unit 12 relative clauses in the present in i ("that … wastes", "is gentle") after the change to "saw": general
   truths about the moon. Kept.
-- Unit 16 "Jacobi's glossary lists it so" (paiva with short i): the headword is paiva, citing 16, 39, 44. Kept.
+- Unit 16 "Jacobi's glossary lists it so" (paiva with short i): the headword is paiva, citing 16, 39, 44. Kept. [Wrong: withdrawn in pass 2; the headword is paīva. See Pass 2, change 1.]
 
 Totals: 1 major, 6 minor, 6 style.
+
+## Pass 2
+
+Re-checked all 45 units after pass 1, and every member of all 108 gloss.json keys, against Jacobi's glossary (OCR
+first; the scan itself for the entries the OCR garbles: pp. 136, 141, 152 viewed, among them ucchalaṃta, khokhubhamāṇa,
+gaṃgāvatta, paīva), his notes and footnotes, the units' notes, and the published glossary (source/forms.json, the
+entries the published parts carry). Edits by script (member-level, asserts on the old lemma where the index could
+drift; units by str.replace with single-occurrence asserts); `t` untouched. After editing: both files parse; gloss
+key set = novel-forms.json (108); every key has at least one entry per hyphen member, in order; case labels only on
+final members (the two-word key jalaṃtam iva apart); the 45 units still tile the 7 blocks.
+
+### Correction to pass 1
+
+Pass 1 listed "paiva pradīpa 16, 39, 44" among verified glossary claims. The scan (p. 152) prints **paīva**, long ī:
+unit 16's "Jacobi's glossary lists it so" was false, and I wrongly passed it. Fixed below (change 1); the pass 1
+list is corrected.
+
+### Changes — units.json (unit · field · severity · what was wrong · what was done)
+
+1. 16 · n · major · "printed with a short i here …, and Jacobi's glossary lists it so": the glossary enters paīva
+   (long ī) for 16, 39, 44. → "while Jacobi's glossary enters the word as paīva, with the long ī, for this section too".
+2. 44 · n, i · minor · Gaṃgāvatta: Jacobi's glossary (p. 141) has "gaṅgāvartākhya āvarta 43", an eddy of the kind
+   called gaṅgāvarta, not "the eddies of the Gaṅgā". Note states Jacobi's explanation and the contraction; i →
+   "whirling in the eddies called Gaṅgāvarta".
+
+### Changes — gloss.json (form · member · severity · what was wrong · what was done)
+
+Major (invented or wrong etymon/meaning, contradicting Jacobi and the unit notes):
+3. campagāsoga-… · kojja · "Skt kubja(ka) (uncertain)" invented; Jacobi "(a flower)". → "kojja (Jacobi: 'a flower'),
+   a flower, not identified".
+4. chappaya-… · gumagumāyaṃta · "Skt guṃguṃāyamāna" invented. → onomatopoeic, Jacobi madhuraṃ dhvanat, reduplicated
+   sound-verb participle, Mallinātha's ghumaghumāyamāna (as unit 5).
+5. chappaya-… · niliṃta · "Skt nilayat (uncertain)"; Jacobi "niliṃta nilīyamāna 37". Corrected.
+6. uvayaṃtaṃ · "Skt upa-pat" given as fact; Jacobi's glossary "uvayaṃta (ov°) avapatat"; upa-pat is only his
+   conjecture (note on §35). Both given, in that order.
+7. timira-… · guhira · "Skt gabhīra (uncertain; gahvara/gabhīra)"; Jacobi "guhira gambhīra 38". "uncertain" removed.
+8. pamāṇa-pakkh’-aṃta-rāya-lehaṃ · aṃta, rāya, lehā · aṃta "anta, end" and rāya "rāja, king (uncertain)" contradicted
+   unit 9 and Jacobi ("aṃta antar 38", "rāya rājat 38"). → antar "between", rājat "shining" with the commentator's
+   rāga-da; leha → lehā (fem., Jacobi lekhā 38), bahuvrīhi with both readings, uncertain.
+9. tama-paḍala-paripphuḍaṃ · paripphuḍa · "parisphuṭa, clearly visible" vs Jacobi "parisphoṭa 39" and unit 14
+   "bursting open". Corrected.
+10. ratti-m-uddhaṃta-… · uddhaṃta, duppayāra · "uddhānta, swollen, fierce (uncertain)" and "duṣprakāra"; Jacobi
+    "uddhaṃta uddhāvat 39", "duppayāra duṣpracāra 39". Corrected; suddhaṃta variant noted.
+11. samūha-…-muddhayaṃ · muddhaya · "Skt mūrdhaka"; Jacobi "muddhaja mūrdhaja 40". Corrected; bahuvrīhi label.
+12. phāliya-… · phāliya · "sphālita (uncertain), split, cleft"; Jacobi "phāliya sphāṭika (ratnaviśeṣa) 40". → crystal.
+13. siva-…-layāhaya-… · laya · "clinging, swaying"; Jacobi "laya id. śleṣa 40", unit 24 "touch". Corrected.
+14. soma-lacchī-nibhelaṇaṃ · nibhelaṇa · "Skt nibheḍana? (uncertain)" invented; Jacobi "= gṛha", commentator deśya.
+15. jalacara-… · parihatthaga · "Skt paripūrṇaka? (uncertain)"; Jacobi "(paripūrṇa) 42". Corrected.
+16. kamala-kuvalaya-… · sappamāṇa · "Skt sarpat (uncertain; perhaps saṃprāmāṇa?)"; Jacobi "sarpamāṇa (ullasat) 42".
+17. pamuiy’-aṃta-… · aṃta, olijjhamāṇa · aṃta "anta, edge, midst" vs Jacobi "= antaścitta 42" and unit 35;
+    olijjhamāṇa "avalīyamāna, clinging (uncertain); Jacobi: ālihyamāna" misquoted; Jacobi "avalihyamāna 42",
+    "being licked". Both corrected.
+18. kāyaṃbaga-… · balāhaya · "balāhaka, 'cloud-bird' (uncertain)"; Jacobi "balāhaya balāka 42". Corrected.
+19. cavala-…-uccāya-… · uccāya · "Skt uccaya (uncertain), heaped up"; Jacobi "uccāya uccātma 43", unit 41. Corrected.
+20. paḍu-pavaṇāhaya-… · raṃgaṃta · "Skt raṅgat, dancing"; Jacobi "(itas tataḥ preṅkhat) 43". → "tossing to and fro".
+21. mahāmagara-… · niruddha, tilitiliya · niruddha "checked, obstructed" (the ordinary participle) where Jacobi has
+    "(matsyabheda)" and unit 43 "a kind of fish"; tilitiliya "Skt tilatilita?" invented, Jacobi "tilika
+    (jalajantubheda)". Corrected.
+22. mahānaī-… · guppamāṇa, uccalaṃta · guppamāṇa "gupyamāna, passive" vs Jacobi "gupyat (vyākulībhavat)"; uccalaṃta
+    "uccalat … uccal’ before an elided vowel" (the elided member is guppamāṇ’). → ucchalat (Jacobi enters only the
+    variant ucchalaṃta, p. 136); elision moved to guppamāṇa.
+23. caṃda-kiraṇa-rāsi-sarisa-siri-vaccha-sohaṃ · members 6–7 · vaccha and sohā merged into one entry (6 entries for
+    7 members) with vaccha = "Skt vatsa". Split: vaccha (Skt vakṣas; Jacobi), with the śrīvatsa possibility marked
+    uncertain (as unit 39); sohā final, bahuvrīhi.
+
+Minor:
+24. Wrong Sanskrit forms · malla mālya (not malya; 2 keys); paṃḍura pāṇḍura (not paṇḍura; 2 keys, as published);
+    bhāsura bhāsura (not bhāsvara, as published; also bhāsuratara); pāyaya pāda(ka) (Jacobi), stem pāyaya not pāyaa;
+    oniyatta avanivṛtta (not apanivṛtta); pacconiyatta pratyavanivṛtta (not pratyanivṛtta); caṃkammamāṇa
+    caṅkramyamāṇa (intensive); mahaṃta mahat (not mahānt, as published); uvama upamā (Jacobi); sararuha saroruha or
+    sarorha (Jacobi), not sarasiruha; mauya mṛduka (Jacobi mṛdu(ka), as published); joisa jyotis (Jacobi, as published).
+25. Invented stems · bhitt → bhid (bhittuṃ = bhettum); vavasia → vavasiya (Jacobi); ppamaddaṇa → pamaddaṇa with the
+    seam doubling explained; ṭṭhiya → ṭhiya (Jacobi), doubled at the seam, with the printed -iyāṃ and BCEM ṭhiaṃ;
+    rassī → rassi (Jacobi raśmi). parāyaṃta "parājat (uncertain; perhaps parirājat)" → prarājat (as unit 28).
+26. Bahuvrīhi finals labelled as plain nouns ("acc. sg. masc.", sohā even "masc." though the noun is fem.): desa-bhāga,
+    lehā, vanna, rūva ×4, daṃsaṇa, sohā ×4, muddhaya, dāma, jala, saṃcaya ×2, kamala, salila ×2, toya, pasara. Each
+    now "noun (acc. sg. in -aṃ); the compound is a bahuvrīhi, 'whose …'", as in 006; vayaṇa (nom. fem.) likewise.
+    Adjectival finals (citta ×2, sarisa, punna) marked adj.
+27. hiyaya-mayaṇa-kaṃtaṃ · mayaṇa · stated without the uncertainty of unit 8. Added "so printed; perhaps a misprint
+    for nayaṇa … uncertain".
+28. soma-cārū-rūvaṃ · cārū · lemma given as cārū; → cāru, with Jacobi's correction.
+29. khokhubbhamāṇa "kṣobhyamāṇa/kṣubhyamāṇa, being agitated (passive)"; Jacobi "part. praes. intens. of √kṣubh"
+    (p. 141). Corrected. gaṃgāvatta: Jacobi's explanation (as change 2).
+30. aṃbara-tala-paivaṃ · paiva · Jacobi's glossary form paīva added (as change 1).
+31. __broaden__ · puṇo (known: "again, further") does not cover §38 puṇo soma-cārū-rūvaṃ, "yet" (unit 12). Added
+    "but, yet (contrastive)". The other ten known forms cover their uses (tao, vi, picchai, ca, subhaṃ acc. masc. of
+    moon and pitcher, sā, ceva ×3, savvao, dīvayaṃtaṃ, puṇa).
+
+Style:
+32. Contractions and elisions marked on the member, in the 006 style: campagāsoga, kuṃdāimutta, jūhiy’, savvouya ×2,
+    talovama, sarāpūra, rattāsoga, vaṇālaṃkaraṇa, gaṇoru, layāhaya, puṃḍarīoru, pamuiy’, pattovalagga,
+    sararuhābhirāma, pavaṇāhaya, dhāvamāṇoniyatta, bhāsuratarābhirāma, tilitiliyābhighāya, gaṃgāvatta, guppamāṇ’,
+    khīroya.
+33. Jacobi's equivalents tagged ("Jacobi id.") where the glossary has the word and agrees: chappaya, muggaraga
+    (mudgara(ka)), gaṃdhi, piṃjara, paḍu, caliya, pahakara (with the commentator's deśya), paumiṇī, kāyaṃbaga,
+    timiṃgila (Jacobi timiṃgala), saraya (CH sāraya), pasara, uvalagga, dhāvamāṇa, ujjalaṃta, jalaṃta, sukkila (with
+    note 40), payaliya (pracalita here), rāyamāṇa, picchaṇijja (as published).
+34. Consistency with units and published glossary: kalasa "pitcher, jar" (not "water-pot"); daga with daga-raya
+    (udaka-rajas) and raya "dust, spray", as published; bhamara "bee" (as published, not "bumble-bee"); mahuyarī
+    lemma long ī; taruṇa with ravi (unit 32); kuvalaya/tāmarasa as unit 34; cakka short for cakravāka; dasa disāo
+    corrigendum on disā; rohiṇi short i; assorted gloss wording (sosaya, aṃkaṇa, ahiya, aippamāṇa, uttama, etc.).
+
+### Considered and refused
+
+- Final-member glosses that quote the compound's sense ('whose …') are pinned to a line in a sense; 006's published
+  entries do the same for bahuvrīhis, so the house form is kept.
+- Variant readings in glosses (suddhaṃta, BC vasieṇaṃ, CH sāraya, M paṃḍu): they belong to the form, which occurs only
+  here. Kept.
+- parāyaṃta: no entry found in Jacobi's glossary (OCR and two neighbouring pages); prarājat is the regular equation
+  and matches unit 28. Not marked uncertain.
+- mahuyari: Jacobi's entry (p. 160) could not be read cleanly in the OCR ("madhukara"); madhukarī kept, as unit 5.
+- Lists with more entries than hyphen members (paumasaraṃ, sararuhābhirāmaṃ, jalaṃtam iva): a finer split, as the
+  published paumasara. Kept.
+- paḍu "probably paṭu": Jacobi's paḍu entry cites 14 and 43, not 38; kept as uncertain (unit 10).
+- Unit notes re-read after pass 1: no further problem found; the pass-1 tense, number and pitcher changes are
+  consistent with the glosses.
+
+Pass 2 totals: 22 major, 9 minor, 3 style (units: 1 major, 1 minor; gloss: 21 major, 8 minor, 3 style).

@@ -179,6 +179,129 @@ The one report left is the COSTLY 2.0 at 336, where the scanner is right (below)
 - 421 *ōlim*, *stătĭō*; 425 *Sīrius*;
 - 437 *ōblāta* (ob- long before l across the prefix); 449 *vēnimus*.
 
+## Pass 2
+
+I re-read all 48 units from scratch against the same list, as if someone else had written them, and gave the 23 pass-1 changes the same scrutiny. I checked labels, elision lists (join by join again), cross-references, `t`→`l`, `l`↔`i`↔`n`, and echoes: every `i` sentence was read whole against memory of the familiar versions, against the drafter's own avoided phrasings in `new-renderings.md`, and against aeneid-039, aeneid-002, aeneid-008 and aeneid-018 for the shared lines. Note lengths are now 41–118 words. No modern translation was opened.
+
+The script was `/tmp/claude-0/-home-user-Lectorium/f2244793-3f38-5c3d-af3d-b366ff4c1189/scratchpad/edit030p2.py`. It makes exact replacements, each asserted once; re-dumping the untouched file gave the same bytes. It asserts that `t`, `ln`, `v`, `p` and the top-level fields are unchanged, that the line breaks and “ ” counts are unchanged, that there is no `sc`, that notes are 15–140 words, and that the two "The print has" openings are still there.
+
+### Changes to units.json
+
+| ln | field | before → after, and why | severity |
+|---|---|---|---|
+| 333 | n | "'thalamo' — 'in her chamber', an ablative of place without a preposition; … 'sub fluminis alti' — 'beneath the deep river', where she lives…" → "'thalamo sub fluminis alti' — 'in her chamber beneath the deep river': 'sub' follows 'thalamo', the noun it governs, and 'fluminis alti' is a genitive with it, 'the deep river's chamber'; she lives at its source (319–322). 'thalamus' is…". The old note called *thalamo* an ablative without a preposition and paired *sub* with a genitive. In fact *sub* governs *thalamo* (anastrophe). Missed in pass 1. | minor |
+| 374 | n | "the half-line repeats Aen. 1.702, at Dido's banquet." → "377 after its first word repeats Aen. 1.702 (which has 'expediunt'), at Dido's banquet.". 377 differs from Aen. 1.702 only in its first word (*germanae*/*expediunt*). This is the same fault pass 1 fixed at 420 (drafter watch list). | minor |
+| 386 | i | "With this omen to steady his heart, she herself began:" → "Steadying his spirit with this omen, she herself began:". Read whole, it had a familiar version's shape ("With this omen to strengthen his heart, she thus begins"). The reading call (his spirit) is kept. | style |
+| 418 | i | "…at times the safest of moorings for sailors caught by a storm;" → "…a mooring where sailors overtaken by bad weather have at times found the surest shelter;". This was close to the drafter's own avoided "a haven safest for storm-caught sailors". | style |
+| 422 | i | "Inside it Proteus shelters behind the barrier of a massive rock." → "Inside it Proteus keeps himself hidden behind a huge rock that bars the way.". Nearly word for word a familiar version ("Proteus shelters himself behind the barrier of a huge rock"). | style |
+| 437 | i | "Since the chance at him had come to Aristaeus, he barely let the old man lay down his tired limbs before he rushed on him with a great shout and caught him in manacles where he lay." → "Now that the chance was his, Aristaeus scarcely gave the old man time to settle his tired body before he charged with a great cry and clapped manacles on him as he lay.". Read whole, the sentence tracked a familiar version step by step ("Since Aristaeus had the chance…, scarce allowing the old man to lay his weary limbs to rest, he rushes on him with a loud shout…"). | style |
+| 446 | i | "no one can deceive you in anything;" → "there is no deceiving you in anything;". This was close to the drafter's own avoided "nor can anyone deceive you". The new wording also follows `l`'s "it is possible" reading of *est* more closely. | style |
+
+Counts for pass 2 (units): **0 major, 2 minor, 5 style**.
+
+`new-renderings.md`: the 418–421 and 446–448 `i` cells were updated, and the "Reworded in review" line now covers pass 2. All 10 rows match `units.json` (checked by script).
+
+**Totals (units, both passes): 0 major, 6 minor, 24 style.**
+
+### Re-checked and kept (units)
+
+- **The pass-1 changes.** None introduced an error:
+  - the 347, 363, 367, 371, 374 and 401 rewordings;
+  - the past-tense passes at 359, 378–384, 415, 423 and 430–440 (the simile stays present);
+  - the 337 note on Aen. 5.826 / *Nisaee*, which I checked against aeneid-039;
+  - the 353 note;
+  - the 405 elision list;
+  - the 418 note on Aen. 1.161, which I checked against aeneid-002.
+- **The shared lines.** 352 is distinct from aeneid-002 ("raised his untroubled head from the top of the waves"). 377 is distinct from aeneid-008 ("towels of closely shorn wool"). 420 is distinct from aeneid-002 ("shatters and divides into the deep-set bays"). 427 is distinct from aeneid-018 ("the grass withered").
+- **Elision lists.** All 48 units were rechecked, and none was missed. Across line ends: 365–366 *aquarum / omnia*, 343–344 and others. There is no synaphoea, and none is claimed.
+- **Considered and left:**
+  - 351 `i` "golden head above the surface of the water" (literal *summa… unda*);
+  - 360 `i` (the Latin's own order);
+  - 430 `i` "far and wide" (common English);
+  - 450 `i`.
+- **Not mentioned in notes, so no claim to check:** 334 *Eam* and 430 *eum* (one syllable or two; both scan). The scanner takes two, and nothing depends on it.
+- **Speech marks, rechecked:** “ and ” in the 353 unit; 357 and 380 each within their unit; 387 “ to 411 ”; 445; 446 “ to 448 ”. The 386 note "speaks to the end of 414" is right.
+
+### Scansion (pass 2)
+
+I rechecked all 17 `scan-fixes.json` entries for G4.333–452 against their lines: each one's syllable count, the quantity of every syllable, the foot division, the foot pattern stated in the reason, and the caesura position. All are correct, and none was changed:
+- 338 (15, SSDDDS); 341 (16, SDDDDS); 343 (16, DSDDDS);
+- 354 (16, SDDDDS); 355 (15, DSSDDS); 356 (14, DSSSDS);
+- 376 (15, SDDSDS); 385 (13, SSSSDS); 388 (14, DSSSDS);
+- 391 (14, SSSDDS); 392 (13, SSSSDS); 403 (14, SDSSDS);
+- 407 (16, DDSDDS); 422 (14, SSSDDS); 429 (14, SSDSDS);
+- 444 (15, SDDSDS); 447 (14, SSDSDS).
+
+I also reran the scanner (`scan030.py`) and read its output for the other 103 lines syllable by syllable. Its quantities are right in every one: 368 *ē-rumpit*, 372 *pinguia*, 380 and 381 *ăĭt*/*Maeŏnĭī*, 402 *pecorī*, 404 *adgrediāre*, 415 *ăĭt*, 418 *vēnit*, 437 *Cuius*/*oblata*, 441 *mīracula*, 442 *lĭquentem*, 449 *ōracula*. No entry is needed.
+
+### gloss.json (Sonnet glosser: 110 novel forms, 24 under `__broaden__`)
+
+I checked every entry against the lines, the reviewed `l`/`n` and `known-forms.json`: lemma, quantities, parse, agreement and construction. I also checked every known form against each place it occurs in this part. Every novel form is keyed (110/110, no extras), and every novel entry is 230 characters or fewer. Every `__broaden__` value begins with the existing entry verbatim (asserted).
+
+The edits were made by `/tmp/claude-0/-home-user-Lectorium/f2244793-3f38-5c3d-af3d-b366ff4c1189/scratchpad/gloss030p2.py`. It makes exact replacements, each asserted once, and writes with `json.dumps(ensure_ascii=False, indent=1)`; re-dumping the untouched file gave the same bytes.
+
+**Corrections to novel entries (17):**
+
+| form | change and why | severity |
+|---|---|---|
+| auditisque | "ablative absolute with balātibus: 'the bleatings heard'" → "with balātibus, abl. of means: 'by their bleatings, once heard'". The bleatings are the lambs' own, the instrument of *acuunt*, as the 433 note has it. This is not an ablative absolute (glosser watch list). | minor |
+| divum | "deus, -ī (m.) — god (gen. pl., contracted poetic form = deōrum…)" → "dīvus, -ī (m.) — god (gen. pl., old form = dīvōrum, of the gods)". *dīvum* is from *dīvus*; *deum* is the gen. pl. of *deus*. | minor |
+| effluit | "efflūō" → "effluō". A false macron: *fluo* has a short u. | minor |
+| enipeus | "Ēnīpeus" → "Enīpeus". Ἐνιπεύς has a short E (the 367 note gives Ĕnīpeus, and the scan has ĕ). | minor |
+| liquentem | "liquor, -ī (also liqueō, -ēre) — to flow, be liquid" → "liqueō, -ēre, licuī — to be liquid, flow; liquēns, flowing". 442 scans *lĭquentem*, the participle of *lĭqueo*; the deponent *līquor* has a long ī. | minor |
+| lycorias | "Lȳcōriās" → "Lycōrias". The y is short (the 337 note gives Ly̆cōrias), and so is the final -as in 339. | minor |
+| phocas | "(acc. pl., Greek -as, with turpēs)" → "(acc. pl., with turpēs)". -ās is the ordinary first-declension accusative, not a Greek ending. | minor |
+| proteus | "(nom. sg.; in apposition to vātēs at 387)" → "(nom. sg., two syllables; in apposition to vātēs, or subject: Prōteus tegit, Prōteus … ībat)". The entry covered only 388; at 422 and 429 the form is the subject. "387" was also a wrong line number: *Proteus* is in 388. | minor |
+| speluncisque | "(abl. pl., with in understood from the preceding phrase)" → "(abl. pl., with clausōs: lacūs spēluncīs clausōs, lakes shut in caves)". No *in* precedes it, and the ablative goes with *clausos*. | minor |
+| clioque | "Clio, a Nereid" → "Clio, an Oceanid (not the Muse)". The line itself calls her and Beroe *Oceanitides ambae*. | minor |
+| clymene | "Clymene, an Oceanid" → "Clymene, a Nymph (in Homer a Nereid)". This keeps it consistent with the 345 note. | style |
+| drymoque, xanthoque, ligeaque, phyllodoceque, cydippeque, lycorias, ephyre | "…, a Nereid" → "…, a Nymph, one of Cyrene's sisters". None of these is in Homer's Nereid list. Virgil calls them only *Nymphae* and *germanae* (377), and the notes do the same. Xantho is an Oceanid in Hesiod, if memory serves. Counted as 6 entries; *lycorias* is counted above. | style |
+
+**`__broaden__` changes (12), 4 to the glosser's and 8 new:**
+
+| form | change and why | severity |
+|---|---|---|
+| piscibus | Removed. The glosser added "also dat. pl. (… the sea for the fishes)", which contradicts the 387 note: *piscibus* goes with *curru* as means, "with fishes and a chariot", one picture. The existing entry "(abl. pl.)" already covers this. | minor |
+| eridanus | " · also subject of effluit, the river Po as river-god" → " · also nom. sg., the river-god with a bull's face (aurātus … Ēridanus)". The subject of *effluit* is *alius… amnis*, not *Eridanus*. | minor |
+| fusis | The added reading was shortened: " · also fūsus, -ī (m.) spindle, abl. pl. (fūsīs, with the spindles, abl. of means)" → " · also abl. pl. (fūsīs, with the spindles)". The old entry already names *fūsus* "spindle". 256 → 217 characters. | style |
+| est | The added reading was trimmed to " · also + inf., it is possible (neque est tē fallere)". It is 304 characters, over 230 only because the old entry (251) is kept whole. | style |
+| exsultans (new) | " · also f. nom. sg. (gēns ūmida … exsultāns)". The old entry is m. only; *gens* is feminine (431). | minor |
+| exterrita (new) | " · also f. voc. sg. (Ō … exterrita)". 353 is vocative, as the note says. | minor |
+| glauco (new) | " · also n. abl. sg. (lūmine glaucō, with a grey-green light)". The old entry is m. (*amictu*); *lumen* is neuter (451). | minor |
+| motu (new) | " · also abl. of cause (ingentī mōtū stupefactus…)". The old entry says "of respect", which does not fit 365. | minor |
+| nam (new) | " · also before an interrogative, then? (nam quis tē … iussit?)". The old entry covers only *nam* after the interrogative (445; the note likens it to *quisnam*). | minor |
+| prospiciens (new) | " · also f. nom. sg. (Arethūsa … prōspiciēns)". The old entry is m. only (352). | minor |
+| reponunt (new) | " · also to set out, serve (plēna repōnunt pōcula)". "Put back, lay away, store, replace" does not cover 378 (the note says "set out"). | minor |
+| subiecta (new) | " · also thrown up, shooting upward (flamma … subiecta)". The old sense, "thrown under… lying under", is not 385's. | minor |
+
+Counts for the glossary: **0 major, 20 minor, 9 style** (29 changes: 17 to novel entries, 12 to `__broaden__`).
+
+**The glosser's doubts:**
+- *lapsis*: dat. pl. with *rebus*, as the 448 note has it. Kept; the note names the ablative absolute too.
+- *piscibus*: the broadening is removed (above).
+- *aniena*: n. nom. pl. with *fluenta*, in the *unde* clause with its verb understood. Right; kept.
+- *auratus*: m. nom. sg. with *Eridanus*, *cornua* acc. of respect. Right; kept.
+- *liquentem*: corrected (above).
+- *tegeret*: impf. subj. in the *cum* clause. Right; kept.
+- *emathiae*: gen. sg. with *portus*. Right; kept.
+- *est*, *fusis*: shortened (above).
+
+**Checked and kept:**
+- **The other novel entries, among them:**
+  - *aque* (ab + -que), *adgrediare*, *adolescunt* (with the note's sense);
+  - *capiendus* (dat. of agent);
+  - *confidentissime*, *correptum* (with understood *eum*);
+  - *deprensis*, *eam* (postponed *circum*), *excidet*, *exesi*;
+  - *firmans* (f., with *ipsa*), *fucata* (n. acc. pl. with *vellera*), *horribilemque*;
+  - *inferret* (relative clause of purpose), *latere* (postponed *in*);
+  - *mirans*, *pallenen*, *penei*, *quanto*, *reperit* (present);
+  - *saturo*, *sitientes*, *trahantur*, *vinclisque*, *vultu*.
+- **The other 20 broadenings** are correct: *colore*, *effusae*, *pictis*, *arethusa*, *milesia*, *curvata*, *cyrene*, *summum*, *ventura*, *turpes*, *expediat*, *inanes*, *contende*, *incepto*, *liquidum*, *dulcis*, *olim*, *vasti*, *torrens*, *feram*.
+- **Known forms whose existing entries already cover every use here:**
+  - *ardentem* (f. acc. with *Vestam*, covered);
+  - *atraque*, *flamma* (nom.), *mutato* (abl. abs.), *quis*, *quo*, *quae*, *senem*, *soror* (nom. and voc.), *sorores* (acc.), *sonans* (m.), *talis* (m. nom.), *tenacia*, *violentior*.
+- **Two known entries carry a false "Greek" label:** *phocae* ("nom. pl., Greek form") and *nymphasque* ("acc. pl., Greek -as"). The endings are ordinary Latin. They were not changed here, since `__broaden__` only adds; listed below for the glossary owner.
+
 ## For QUESTIONS.md
 
 - **Reading calls, for the owner to overrule:**
@@ -207,4 +330,9 @@ The one report left is the COSTLY 2.0 at 336, where the scanner is right (below)
   - Don't say "the second half" for a repeated line that differs only in its first word (420).
   - Don't attribute to a passage a word it does not use (353 "as in his complaint").
   - Keep one tense for the narrative `i` within a scene, and never mix tenses inside one `i` sentence (359, 378–384, 415, 423, 430–440).
-  - Read each `i` sentence whole in a famous passage: echoes were found at 347, 363, 367, 374, 401, 409 and 433, beyond the ones the drafter had already avoided.
+  - Read each `i` sentence whole in a famous passage: echoes were found at 347, 363, 367, 374, 401, 409 and 433, beyond the ones the drafter had already avoided; pass 2 found more at 386, 422 and 437.
+  - An `i` must not keep a phrase the drafter listed as avoided (418 "safest… for sailors caught by a storm", 446 "no one can deceive you").
+  - Check "the half-line repeats" claims against the whole line (377, as 420).
+  - A postponed preposition is still a preposition: don't call its noun an ablative without one (333 *thalamo sub*).
+- **Glosser (Sonnet) watch list, added:** an ablative called absolute that is not (*auditis*); false macrons (*efflūō*, *Ēnīpeus*, *Lȳcōriās*); "Greek -as" for an ordinary first-declension *-ās*; *divum* given under *deus*; a deponent lemma that does not fit the scansion (*liquentem*); a parse that covers only one of the form's places (*proteus*); "Nereid" for Nymphs the line calls Oceanids (*Clio*); a broadening that contradicts the note (*piscibus*); 8 broadenings missed (*exsultans*, *exterrita*, *glauco*, *motu*, *nam*, *prospiciens*, *reponunt*, *subiecta*). 29 changes for 134 entries; kept on Sonnet with review.
+- **For the glossary owner:** existing entries *phocae* ("Greek form") and *nymphasque* ("Greek -as") carry a false label (the endings are Latin).

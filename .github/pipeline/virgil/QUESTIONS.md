@@ -87,3 +87,35 @@
 - 2026-12-08 (virgil-029) · **Rule 5b, G. 4.268 *Arentesque***: a capital in mid-sentence (267 *saporem* has no stop; the list of additives runs on). Added to `emend.json` as *arentesque* (run decision); the 267 note opens "The print has 'Arentesque'…, corrected here". If the owner prefers to keep the print, remove the entry and change that sentence.
 - 2026-12-08 (virgil-029) · **Reading calls, for the owner to overrule**: 231 *cogunt* = the beekeepers gather; 234 *sidus fugiens… Piscis* (which stars is disputed); 243 *congesta cubilia* with *sunt* understood; 249 *foros* = rows of cells; 254 *aliūs* lengthened at the start of the fourth foot (the only fit); 271 amellus = Italian aster (hedged); 285 *Arcadii magistri* = Aristaeus; 289 *circum* with *rura* or the verb; 291 *iacit… salutem* "lays its safety"; 300 *perempto* dative with *huic*; 228 *thesauris* and 305 *tignis* left dative or ablative.
 - 2026-12-08 (virgil-029) · **Scanner watch list, added**: wrong natural quantities with no flag in six lines (G4.230, 236, 238, 251, 272, 286); *suadeo* given three syllables (264, as *suavibus* 200); *Taygete*, *Pleas* (232–233). 9 of 9 errors unflagged. **Drafter watch list**: "frames the line" only for words at the two ends (six cases); a present given a perfect in `l` (231); `i` adding an object (239 "spare them"); the drafter's own hand scansions should be compared with the scanner's quantities. **Glosser (Sonnet)**: understood subject read as object (*hortantem*), object given to the wrong verb (*sparsus*), "apposition" for an attracted dative (*amello*), false macrons (*dēfrūtum*, *frāgmentum*), 8 broadenings missed — 15 corrections in 174 entries; kept on Sonnet with review.
+- 2026-12-08 (virgil-030) · **Corrections list, run decision**: G. 4.336 *drymoque* → *Drymoque* and G. 4.387 *Carphatio* → *Carpathio* added to `emend.json` (clear misprints, one reading each). If the owner prefers the print in either, remove the entry and change the first sentence of the 334 or 387 note.
+- 2026-12-08 (virgil-030) · **Reading calls, for the owner to overrule:**
+  - 386 *firmans animum*: Aristaeus's heart (Cyrene's own named in the note);
+  - 407 *atra tigris* "black" (with "deadly" also in `i`);
+  - 447 *neque est te fallere quicquam*: *est* "it is possible", *quicquam* an inner accusative (subject reading possible);
+  - 449 *hinc* kept as printed (some editions are thought to read *huc*; no witness archived, not noted);
+  - 449 *lapsis rebus* dative; 450 *vi multa* "with a great effort";
+  - 355 *Penei* two syllables by synizesis;
+  - 343 hiatus *Ephyrē atque*;
+  - 336 *Drȳmo* with its first syllable long, from the metre.
+- 2026-12-08 (virgil-030) · **Missing marks (rule-5 additions if the owner confirms Greenough's page):** 347 *amores* (full stop), 368 *Enipeus* (comma), 406 *ferarum* (stop before capital *Fiet*), 447 *quicquam* (stop before *sed*). `t` as archived; `l`/`i` supply them; the notes say so.
+- 2026-12-08 (virgil-030) · **Scanner watch list, added:**
+  - 17 errors in 120 lines, only 4 flagged.
+  - Greek *eu* split in *Proteus*/*Proteu* (388, 422, 429, 447) and *Nereus* (392).
+  - Wrong natural quantities at cost 0 in 354, 356, 376, 391, 403 and 444 (*Cȳrēnē* twice, *tē*, *crūdēlem*, *Pāllēnēn*, *sēcrēta*, *sēsē*).
+  - *Penei* not contracted (355).
+  - *subiecta* (385, as G3.381).
+  - *Clio* and *Fiet* run into one syllable (341, 407).
+  - *Ephyre* elided where Virgil keeps the hiatus (343).
+  - Greek names with long vowels shortened in 338 (as Aen. 5.826).
+- 2026-12-08 (virgil-030) · **Drafter watch list, added:**
+  - Count syllables from the foot pattern (D = 3, S = 2, sixth foot 2): five hand-scan counts were off by one (385, 388, 392, 422, 447; 338 also).
+  - Check the elision list against every line, including the first line of the unit (405 *Verum ubi*).
+  - Don't say "the second half" for a repeated line that differs only in its first word (420).
+  - Don't attribute to a passage a word it does not use (353 "as in his complaint").
+  - Keep one tense for the narrative `i` within a scene, and never mix tenses inside one `i` sentence (359, 378–384, 415, 423, 430–440).
+  - Read each `i` sentence whole in a famous passage: echoes were found at 347, 363, 367, 374, 401, 409 and 433, beyond the ones the drafter had already avoided; pass 2 found more at 386, 422 and 437.
+  - An `i` must not keep a phrase the drafter listed as avoided (418 "safest… for sailors caught by a storm", 446 "no one can deceive you").
+  - Check "the half-line repeats" claims against the whole line (377, as 420).
+  - A postponed preposition is still a preposition: don't call its noun an ablative without one (333 *thalamo sub*).
+- 2026-12-08 (virgil-030) · **Glosser (Sonnet) watch list, added:** an ablative called absolute that is not (*auditis*); false macrons (*efflūō*, *Ēnīpeus*, *Lȳcōriās*); "Greek -as" for an ordinary first-declension *-ās*; *divum* given under *deus*; a deponent lemma that does not fit the scansion (*liquentem*); a parse that covers only one of the form's places (*proteus*); "Nereid" for Nymphs the line calls Oceanids (*Clio*); a broadening that contradicts the note (*piscibus*); 8 broadenings missed (*exsultans*, *exterrita*, *glauco*, *motu*, *nam*, *prospiciens*, *reponunt*, *subiecta*). 29 changes for 134 entries; kept on Sonnet with review.
+- 2026-12-08 (virgil-030) · **For the glossary owner:** existing entries *phocae* ("Greek form") and *nymphasque* ("Greek -as") carry a false label (the endings are Latin).

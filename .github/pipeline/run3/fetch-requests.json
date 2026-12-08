@@ -3176,5 +3176,70 @@
   "url": "https://archive.org/metadata/b33542958",
   "dest": ".github/pipeline/run3/probe/akk-egy/meta-b33542958.json",
   "note": "Two Brothers: Select Papyri"
+ },
+ {
+  "url": "https://archive.org/download/the-seven-tablets-of-creation.-vol.-1/The%20seven%20tablets%20of%20creation.%20Vol.%201.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/king1902-vol1.pdf",
+  "note": "Enuma Elish: King 1902 vol. I (transliteration)"
+ },
+ {
+  "url": "https://archive.org/download/seventabletsofcr02kinguoft/seventabletsofcr02kinguoft.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/king1902-vol2.pdf",
+  "note": "Enuma Elish: King 1902 vol. II (cuneiform plates)"
+ },
+ {
+  "url": "https://archive.org/download/babylonianepicof00languoft/babylonianepicof00languoft.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/langdon1923.pdf",
+  "note": "Enuma Elish: Langdon 1923"
+ },
+ {
+  "url": "https://archive.org/download/dieelamarnatafel01knud/dieelamarnatafel01knud.pdf",
+  "dest": ".github/pipeline/adapa/source/raw/knudtzon1915-vol1.pdf",
+  "note": "Adapa: Knudtzon 1915 (EA 356)"
+ },
+ {
+  "url": "https://archive.org/download/tontafeln-von-el-amarna/Tontafeln%20von%20el-Amarna.pdf",
+  "dest": ".github/pipeline/adapa/source/raw/schroeder1915-vs12.pdf",
+  "note": "Adapa: Schroeder VS XII 1915 (copies)"
+ },
+ {
+  "url": "https://archive.org/download/lesmmoiresdesi00masp/lesmmoiresdesi00masp.pdf",
+  "dest": ".github/pipeline/sinuhe/source/raw/maspero1908.pdf",
+  "note": "Sinuhe: Maspero 1908, hieroglyphic transcription"
+ },
+ {
+  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
+  "note": "Sinuhe: Gardiner 1916 notes (name guessed)"
+ },
+ {
+  "url": "https://archive.org/metadata/notes-on-the-story-of-sinuhe",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-gardiner-notes.json",
+  "note": "Sinuhe: Gardiner 1916 notes metadata"
+ },
+ {
+  "url": "https://archive.org/download/papyrusdorbineyb00britrich/papyrusdorbineyb00britrich.pdf",
+  "dest": ".github/pipeline/two-brothers/source/raw/moldenke1909.pdf",
+  "note": "Two Brothers: Moldenke 1909"
+ },
+ {
+  "url": "https://archive.org/download/isbn_9781112071812/isbn_9781112071812.pdf",
+  "dest": ".github/pipeline/two-brothers/source/raw/moldenke1898.pdf",
+  "note": "Two Brothers: Moldenke 1898"
+ },
+ {
+  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
+  "note": "Ptahhotep editions at Gallica"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
+  "note": "Ptahhotep: Virey 1887 at Google Books"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
+  "note": "Ptahhotep: Dévaud at Google Books"
  }
 ]

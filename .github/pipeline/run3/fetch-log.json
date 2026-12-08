@@ -7318,5 +7318,77 @@
   "status": 200,
   "bytes": 14059,
   "sha256": "a1c7480cd99edc889140cfc2242612e2c52734ac7145a326ca66f9710c975f90"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T18:13:04Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T18:13:05Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T18:13:06Z",
+  "status": 404
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "at": "2026-12-08T18:13:10Z",
+  "status": 403
+ },
+ {
+  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
+  "at": "2026-12-08T18:13:11Z",
+  "status": 404
+ },
+ {
+  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
+  "at": "2026-12-08T18:13:16Z",
+  "status": 403
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
+  "at": "2026-12-08T18:13:17Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
+  "at": "2026-12-08T18:13:48Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://archive.org/metadata/cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-xiii",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-cuneiform-texts-from-babylonian-tablets-c.-in-the-british-mu.json",
+  "at": "2026-12-08T18:14:20Z",
+  "status": 200,
+  "bytes": 8351,
+  "sha256": "62da84ce9f924ac4098b2a5aec3abdb1bc0c9ed8ec52c852c6cbd3cfd7c092ae"
+ },
+ {
+  "url": "https://archive.org/metadata/cuneiformtextsfr0013brit",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-cuneiformtextsfr0013brit.json",
+  "at": "2026-12-08T18:14:21Z",
+  "status": 200,
+  "bytes": 31868,
+  "sha256": "88c5c3a1eefdb4e8068fd8cadcbe7ed1d5b847339434dde219dab0c7813398c2"
+ },
+ {
+  "url": "https://archive.org/metadata/keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-au.json",
+  "at": "2026-12-08T18:14:24Z",
+  "status": 200,
+  "bytes": 9155,
+  "sha256": "838caf31279c29af00b2340119bf15ce18f270e8461c279cdeaa9609c4589079"
  }
 ]

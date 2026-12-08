@@ -2,6 +2,69 @@
  "_note": "Clear misprints corrected in the reading text (README rule 5b; owner's ruling 2026-12-08). The archived source/virgil-greenough.json and the parts' sha256 never change: build_virgil.py, validate_virgil.py, packet.py and virgil_lib.cut apply these to the lines (each 'print' must occur exactly once in its line), and the unit holding the line must have a note opening 'The print has …'. Add an entry only for an error the sense or the metre allows one way to read.",
  "emendations": [
   {
+   "ref": "E3.49",
+   "part": "virgil-003",
+   "print": "vocari",
+   "read": "vocaris",
+   "why": "misprint: the infinitive has nothing to depend on; vocaris, shortened future perfect"
+  },
+  {
+   "ref": "E3.58",
+   "part": "virgil-003",
+   "print": "Darmoeta",
+   "read": "Damoeta",
+   "why": "misprint for the name (Damoeta elsewhere)"
+  },
+  {
+   "ref": "E3.74",
+   "part": "virgil-003",
+   "print": "Amynta.",
+   "read": "Amynta,",
+   "why": "misprint: full stop for a comma; the question runs on into 75"
+  },
+  {
+   "ref": "G2.383",
+   "part": "virgil-019",
+   "print": "thesidae",
+   "read": "Thesidae",
+   "why": "misprint: lower case for the name"
+  },
+  {
+   "ref": "G2.438",
+   "part": "virgil-020",
+   "print": "naryciaeque",
+   "read": "Naryciaeque",
+   "why": "misprint: lower case for the name"
+  },
+  {
+   "ref": "G2.494",
+   "part": "virgil-020",
+   "print": "panaque",
+   "read": "Panaque",
+   "why": "misprint: lower case for the name (Pana, Ecl. 2.31)"
+  },
+  {
+   "ref": "G3.146",
+   "part": "virgil-022",
+   "print": "ilicibusque; virentem",
+   "read": "ilicibusque virentem",
+   "why": "misprint: a semicolon where the sense runs on (ilicibusque virentem Alburnum)"
+  },
+  {
+   "ref": "G3.244",
+   "part": "virgil-023",
+   "print": "in furias. ignemque",
+   "read": "in furias ignemque",
+   "why": "misprint: a full stop inside the phrase, before a small letter"
+  },
+  {
+   "ref": "G3.461",
+   "part": "virgil-025",
+   "print": "Gelonus;",
+   "read": "Gelonus,",
+   "why": "misprint: a semicolon before the cum clause that belongs with Gelonus"
+  },
+  {
    "ref": "G3.549",
    "part": "virgil-026",
    "print": "artes nocent quaesitaeque;",

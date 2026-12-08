@@ -19,7 +19,7 @@ These TEI files carry **no paragraph marks and no speech marks** (the Aeneid's d
 - **Corrections list** (`emend.json`, owner's ruling 2026-12-08): a clear misprint (README rule 5b) is corrected in the
   reading text by an entry `{ref, part, print, read, why}`; the archive and the parts' `sha256` stay as archived. The
   build, validator, packet and `cut` apply the list, and the unit holding the line must have a note opening
-  "The print has *…*, … corrected here." First entry: G. 3.549 *artes nocent quaesitaeque* → *quaesitaeque nocent artes*.
+  "The print has *…*, … corrected here." First entry: G. 3.549 *artes nocent quaesitaeque* → *quaesitaeque nocent artes*. The earlier misprints published as printed with a note were moved into the list the same day (owner's ruling): Ecl. 3.49 *vocaris*, 3.58 *Damoeta*, 3.74 *Amynta,*; G. 2.383 *Thesidae*, 2.438 *Naryciaeque*, 2.494 *Panaque*; G. 3.146 *ilicibusque virentem*, 3.244 *in furias ignemque*, 3.461 *Gelonus,*.
 - No “ ” in the text: these TEI files do not mark speeches. Speeches inside a Georgics passage are shown in `i`
   with English quotation marks; `t` stays as printed.
 

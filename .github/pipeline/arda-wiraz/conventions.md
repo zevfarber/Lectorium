@@ -117,7 +117,7 @@ The usual transliteration, one group per word of `t`:
   | rehatûn- | LHTWN- | dwāristan, dwār- | | abû | ABW | pidar |
   | am | AM | mādar | | hânŏ (akharan) | AHRN | any |
   | shatman | ŠTE | kūn | | zakar | ZKL | nar |
-  | bekhûn- | BKYWN- | griyistan, griy- | | | | |
+  | bekhûn- | BKYWN- | griyistan, griy- | | mishgâ | MŠHA | rōγn |
 
   A verb's word-sign takes Persian endings in small letters: -t / -st past (YHWWNt būd, YTYBWNst nišast),
   -d 3 pl. (YMRRWNd gōwēnd), -yt 3 sg. and 2 pl. (OZLWNyt šawēd), -m 1 sg., -ym 1 pl., -ʾt (YKOYMWNʾt ēstād).

@@ -31,5 +31,5 @@
 | arda-wiraz-025 | Chapters 82–86 · Hell: sharp tongue, secret eater, poisoner, adulteress, next-of-kin | pp. 115–119 | published |
 | arda-wiraz-026 | Chapters 87–91 · Hell: milk withheld, sodomy, misers, liars, false judge | pp. 119–125 | published |
 | arda-wiraz-027 | Chapters 92–98 · Hell: evil eye, no shelter, milk, seed, liars, water | pp. 125–131 | published |
-| arda-wiraz-028 | Chapters 99–100 · Hell |  | todo |
+| arda-wiraz-028 | Chapters 99–100 · Hell: disobedient soldiers, the Evil Spirit mocks | pp. 131–133 | established |
 | arda-wiraz-029 | Chapter 101 · Ohrmazd's message |  | todo |

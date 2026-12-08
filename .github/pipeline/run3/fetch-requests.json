@@ -3256,5 +3256,20 @@
   "url": "https://archive.org/advancedsearch.php?q=creator%3A%28ebeling%29+AND+date%3A%5B1900-01-01+TO+1930-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=80&output=json",
   "dest": ".github/pipeline/run3/probe/akk-egy/search-ebeling.json",
   "note": "Enuma Elish copies (CT 13, KAR)"
+ },
+ {
+  "url": "https://archive.org/metadata/cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-xiii",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-cuneiform-texts-from-babylonian-tablets-c.-in-the-british-mu.json",
+  "note": "Enuma Elish copies metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/cuneiformtextsfr0013brit",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-cuneiformtextsfr0013brit.json",
+  "note": "Enuma Elish copies metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-au.json",
+  "note": "Enuma Elish copies metadata"
  }
 ]

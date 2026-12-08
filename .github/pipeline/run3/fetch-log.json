@@ -7678,5 +7678,69 @@
   "status": 200,
   "bytes": 12641190,
   "sha256": "8b6e4bcc228062734e1c805675c33450f7c1754c75fdf12082102aed0d679ee7"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T21:38:17Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T21:38:18Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T21:38:19Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-08T21:38:27Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/codehittiteprove01hroz/codehittiteprove01hroz.pdf",
+  "dest": ".github/pipeline/hittite-laws/source/raw/hrozny1922-code-hittite.pdf",
+  "at": "2026-12-08T21:38:31Z",
+  "status": 200,
+  "bytes": 12890376,
+  "sha256": "80d1bd711977a63ba9537c8ae0f1760f45feb0e2493ffdd0e29862b5349b8e8f"
+ },
+ {
+  "url": "https://archive.org/download/codehittiteprove01hroz/codehittiteprove01hroz_djvu.txt",
+  "dest": ".github/pipeline/hittite-laws/source/raw/hrozny1922-djvu.txt",
+  "at": "2026-12-08T21:38:34Z",
+  "status": 200,
+  "bytes": 278566,
+  "sha256": "4f125d9f18f57d08a25f7680b5017d0389dbd22b6c0286556e19f9f6cc3b0a26"
+ },
+ {
+  "url": "https://archive.org/metadata/keilschrifttexte-aus-boghazkoi-funftes-und-sechstes-heft",
+  "dest": ".github/pipeline/run3/probe/ia-kbo-5-6.json",
+  "at": "2026-12-08T21:38:37Z",
+  "status": 200,
+  "bytes": 7746,
+  "sha256": "d2326bca2cc597648a3adc0ae733994bce770d2e443c1b699c5cdf6dd8640f3e"
+ },
+ {
+  "url": "https://archive.org/metadata/boghazkoi-texte-in-umschrift.-erster-band.-einleitung.-die-keilschrift-von-boghazkoi",
+  "dest": ".github/pipeline/run3/probe/ia-forrer-bo-tu-1.json",
+  "at": "2026-12-08T21:38:44Z",
+  "status": 200,
+  "bytes": 9249,
+  "sha256": "ffa1b57e6f8d03048a25972cfd7e0a552d4d4c026cf811de01aab6dbe23b7da4"
+ },
+ {
+  "url": "https://archive.org/metadata/hethitischegeset0023hitt",
+  "dest": ".github/pipeline/run3/probe/ia-zimmern-1922.json",
+  "at": "2026-12-08T21:38:51Z",
+  "status": 200,
+  "bytes": 18930,
+  "sha256": "6e92008508d95d52bebd3aae211721b2a11a9ef943225e5e921a2158a3ccd014"
  }
 ]

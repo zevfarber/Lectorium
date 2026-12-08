@@ -14,6 +14,7 @@ import scan_latin as SL
 pid = sys.argv[1]; P = A.part(pid); L = A.lines_of(P)
 def die(*a): print('BUILD REFUSED:', *a); sys.exit(1)
 if A.sha(L) != P['sha256']: die('source text does not match parts.json sha256')
+L = A.reading_lines(P)   # emend.json applied: the units' t carry the corrected reading (README rule 5b)
 D = A.jload(os.path.join(A.HERE, 'drafts', pid, 'units.json'))
 for k in ('title', 'titleEn', 'part', 'about'):
     if not D.get(k): die('units.json missing', k)
@@ -39,6 +40,9 @@ for k, u in enumerate(D['sentences']):
     if t.count('\n') + 1 > 5: errs.append(f'unit {k} (line {nums[li]}): spans more than five lines')
     lastn = nums[li] + t.count('\n'); turn_ends = any(l['n'] == lastn + 1 and l.get('speaker') for l in L) or lastn == nums[-1]
     if t.rstrip('”—]')[-1:] not in A.TERMINAL + ',' and not t.endswith('—') and not turn_ends: errs.append(f'unit {k} (line {nums[li]}): does not end at punctuation')
+    for l in L:
+        if l.get('emended') and nums[li] <= l['n'] <= nums[li] + t.count('\n') and not (u.get('n') or '').startswith('The print has'):
+            errs.append(f'unit {k} (line {nums[li]}): line {l["n"]} is corrected by emend.json — the note must open "The print has …"')
     pos += len(t); li += t.count('\n')
     if pos < len(S):
         if S[pos] not in ' \n':

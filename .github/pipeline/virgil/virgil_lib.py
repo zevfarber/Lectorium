@@ -22,6 +22,23 @@ def lines_of(p):
     b = source()['books'][str(p['book'])]
     i0 = next(i for i, l in enumerate(b) if l['n'] == p['from']); i1 = next(i for i, l in enumerate(b) if l['n'] == p['to'])
     return b[i0:i1 + 1]
+def emendations():
+    """emend.json: clear misprints corrected in the reading text (README rule 5b, owner's ruling 2026-12-08).
+    The archived source and its pinned sha256 never change; each entry gives the line (ref "G3.549"), the print's
+    text and the reading, which must occur exactly once in that line."""
+    f = os.path.join(HERE, 'emend.json')
+    return jload(f)['emendations'] if os.path.exists(f) else []
+def reading_lines(p):
+    """The part's lines as the reader sees them: the archived lines with emend.json applied."""
+    out = []
+    for l in lines_of(p):
+        l = dict(l); ref = f"{p['book']}.{l['n']}"
+        for e in emendations():
+            if e['ref'] == ref:
+                if l['t'].count(e['print']) != 1: raise SystemExit(f"emend.json {ref}: print text not found exactly once in the line")
+                l['t'] = l['t'].replace(e['print'], e['read']); l['emended'] = e
+        out.append(l)
+    return out
 def sha(lines): return hashlib.sha256('\n'.join(l['t'] for l in lines).encode('utf8')).hexdigest()
 def forms(text): return [w.lower() for w in WORD_RE.findall(text)]
 def glossary_path(): return os.path.join(ROOT, 'virgil-glossary.json')
@@ -31,7 +48,7 @@ def variants(p):
     return []      # no second witness was archived for the Eclogues and Georgics
 def cut(p, ends):
     """ends: [(line, closing text)] -> list of (t, ln). t is sliced from the edition, never typed."""
-    L = lines_of(p); S = '\n'.join(l['t'] for l in L); nums = [l['n'] for l in L]
+    L = reading_lines(p); S = '\n'.join(l['t'] for l in L); nums = [l['n'] for l in L]
     starts = []; acc = 0
     for l in L: starts.append(acc); acc += len(l['t']) + 1
     out, pos = [], 0

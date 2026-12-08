@@ -65,6 +65,10 @@ Do not touch `reader.html`, `index.html`, audio, or other works' files.
 Rule 5 of `.github/pipeline/README.md` applies: add the mark to `source/virgil-greenough.json`, re-pin the
 affected parts' `sha256`, fix the draft's `t`, rebuild, log it.
 
+## Misprints in the source
+README rule 5b applies, through `emend.json` (see conventions.md, Edition): add the entry (ref, part, print, read, why),
+re-run `packet.py`, open the unit's note with "The print has …", and log it. Never edit the archived source for this.
+
 ## If something is wrong that you cannot fix
 Write it to `QUESTIONS.md`, set the part's status to `blocked`, release the claim, stop (README rule 7: the next run takes
 the next part). Never write DONE while a part is blocked.

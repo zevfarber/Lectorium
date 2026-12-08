@@ -16,6 +16,10 @@ These TEI files carry **no paragraph marks and no speech marks** (the Aeneid's d
   Ecl. 5.43–44, Daphnis's epitaph, is printed in capitals with V for U, as Greenough prints it.
 - **Georgics**: paragraphs are Perseus's sense sections (`card` milestones). Five lines Greenough brackets are kept
   in `[ ]`, as in the Aeneid.
+- **Corrections list** (`emend.json`, owner's ruling 2026-12-08): a clear misprint (README rule 5b) is corrected in the
+  reading text by an entry `{ref, part, print, read, why}`; the archive and the parts' `sha256` stay as archived. The
+  build, validator, packet and `cut` apply the list, and the unit holding the line must have a note opening
+  "The print has *…*, … corrected here." First entry: G. 3.549 *artes nocent quaesitaeque* → *quaesitaeque nocent artes*.
 - No “ ” in the text: these TEI files do not mark speeches. Speeches inside a Georgics passage are shown in `i`
   with English quotation marks; `t` stays as printed.
 

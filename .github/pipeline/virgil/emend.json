@@ -1,0 +1,12 @@
+{
+ "_note": "Clear misprints corrected in the reading text (README rule 5b; owner's ruling 2026-12-08). The archived source/virgil-greenough.json and the parts' sha256 never change: build_virgil.py, validate_virgil.py, packet.py and virgil_lib.cut apply these to the lines (each 'print' must occur exactly once in its line), and the unit holding the line must have a note opening 'The print has …'. Add an entry only for an error the sense or the metre allows one way to read.",
+ "emendations": [
+  {
+   "ref": "G3.549",
+   "part": "virgil-026",
+   "print": "artes nocent quaesitaeque;",
+   "read": "quaesitaeque nocent artes;",
+   "why": "transposition: no hexameter fits the printed order; the metre allows only quaesitaeque nocent artes"
+  }
+ ]
+}

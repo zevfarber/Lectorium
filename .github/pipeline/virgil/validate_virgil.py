@@ -13,7 +13,8 @@ except Exception as e:
     print('FAIL: a file does not parse:', e); sys.exit(1)
 U = S['sentences']
 # 1 the text is the edition's, character for character
-src = '\n'.join(l['t'] for l in L); got = ''
+R = A.reading_lines(P)   # emend.json applied (README rule 5b); the sha check below stays on the archived lines
+src = '\n'.join(l['t'] for l in R); got = ''
 for u in U:
     got += u['t']
     if len(got) < len(src) and src[len(got)] in ' \n': got += src[len(got)]   # no separator when the source prints none (II.13 'incipiam.Fracti')
@@ -62,7 +63,7 @@ L_fix = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 alltok = [x for u in U for x in u.get('sc', [])]
 if len(alltok) == len(A.WORD_RE.findall(src)):
     i = 0
-    for l in L:
+    for l in R:
         n = len(A.WORD_RE.findall(l['t'])); seg = ''.join(alltok[i:i + n]); i += n
         feet = re.findall(r'[1-6]', seg); syl = len(re.findall(r'[–⏑×]', seg))
         if str(L_fix.get(f'{P["book"]}.{l.get("label", l["n"])}', {}).get('why', '')).startswith('Half-line'):

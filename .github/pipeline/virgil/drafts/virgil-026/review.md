@@ -159,3 +159,114 @@ Nothing is lingered over. The drafter's ready-to-paste text is accurate if the o
   - keep one rendering of a recurring noun (*tabo* "rot", not "gore");
   - `i` drifted toward familiar versions in this famous passage: check every `i`, not only the rows listed in `new-renderings.md` (482, 537 and 511 needed rewording).
 - **`draft.py` is stale** against the reviewed `units.json`. Do not re-run `make_units.py` for this part.
+
+## Pass 2
+
+I re-checked all 35 units from scratch, without relying on pass 1. For each unit I checked:
+- every label against its form in the line;
+- `t`→`l` word by word;
+- `l`↔`i`;
+- every `i` against memory of the familiar English versions;
+- note length and outside claims.
+
+I re-checked every cross-reference in `source/virgil-greenough.json` and in aeneid-045/080, and all are right (G. 3.459, 3.474; G. 2.4, 2.7, 2.143, 2.374; Ecl. 8.28, 8.54; Aen. 6.555, 6.571, 10.761). Line 549 reads *quaesitaeque nocent artes*, and the 548 note still opens "The print has". No modern translation was opened and nothing was looked up.
+
+**How `units.json` was edited.** The script is `/tmp/claude-0/-home-user-Lectorium/30c7ea98-97a7-550d-8f51-b62c94314428/scratchpad/edit026p2.py`. It makes exact replacements, asserts each old string occurs once, and writes with `json.dumps(ensure_ascii=False, indent=1)` (the file round-tripped first). The script asserted:
+- `t`, `ln`, `p`, `v`, `title`, `titleEn`, `part` and `about` are unchanged;
+- each `l` has as many line breaks as its `t`, and no `i` has one;
+- there is no `sc`;
+- every note is 15–140 words (the changed notes are now 117 and 112);
+- the 548 note still opens "The print has".
+
+### Changes to units.json
+
+| ln | field | before → after, and why | severity |
+|---|---|---|---|
+| 551 | i | "and lifts her hungry head higher with every day that passes" → "and, climbing day after day, carries her hungry head ever higher". The old `i` dropped *surgens*. | minor |
+| 551 | n | "'avidum… caput' — 'her greedy head', framing. 'surgens' — 'rising'." → "… with 'surgens' between; 'surgens' — 'rising', best taken as nominative with Tisiphone (it could also be neuter accusative with 'caput')". The pair frames only *surgens*, not a line or a clause, and the note did not say which word *surgens* goes with. | minor |
+| 551 | l | "her greedy, rising, head higher lifts" → "day by day, rising, her greedy head higher lifts". The old order made *surgens* read as agreeing with *caput*; it is now in step with `i` and `n`. | style |
+| 489 | i | "the altars will not blaze when its entrails are laid on them, and the seer, when he is consulted, can give no answer" → "the altars will not flare up when its entrails are set on them, and the seer has no answer to give back to those who consult him". The two clauses together ran almost word for word with a familiar version. | minor |
+| 500 | i | "a fitful sweat breaks out about them" → "in that same place a sweat comes and goes". The old wording is a familiar version's phrase, inverted. It now also renders *ibidem*. | minor |
+| 520 | i | "Nothing can stir his heart now:" → "Nothing touches him now:". "can stir his heart" is the familiar wording, and the drafter had listed "can stir his spirit" as avoided. | minor |
+| 534 | i | "and haul the creaking wagons over the high hills with their necks straining" → "and, necks strained to the yoke, pull the grating wagons up and over the high hills". The old wording matched a familiar version's last clause almost word for word. Pass 1 had kept it as forced. | minor |
+| 541 | i | "Now the waves wash the offspring of the boundless sea, every kind of creature that swims, up on the edge of the shore like corpses from a wreck" → "Now the waves cast up the young of the measureless sea, every kind of swimming thing, on the shore's outermost edge like the drowned from a wreck". "offspring of the boundless sea" + "wash… up" + "on the edge of the shore" together were a familiar version's sentence. | minor |
+| 546 | i | "they leave their lives behind high up under the clouds and fall headlong" → "they lose their lives high up beneath the clouds and come plunging down". The old wording was close to the familiar "leave their life high up under the clouds". Pass 1 had kept it. | minor |
+| 478 | i | "poisoned the lakes, and tainted the grazing" → "fouled the lakes, and infected the grazing". The old wording was a familiar version's pair of verbs, swapped. The new one matches `l` (*corrupit*, *infecit*). | style |
+| 504 | i | "at times weighed down with a groan, and they strain the bottom of their flanks with long, sobbing gasps" → "heavy now and then with a groan, and they strain their flanks right down to the bottom with long, gasping sobs". This is a precaution against "at times weighted with a groan" and "long sobbing". | style |
+| 507 | i | "presses on the choked throat" → "weighs on the throat that is already stopped up". This is a precaution: the familiar version has "presses on the blocked throat". | style |
+| 509 | i | "this seemed the one way of saving the dying" → "it seemed the dying had no other chance of rescue". This is a precaution against "the sole means of saving the dying". | style |
+| 563 | n | Added "'edebat' — 'was eating', from 'edo', 'eat'." The form is the same as the imperfect of *ēdo* "give out", which is what the glossary's existing entry gives. | style |
+
+Counts: **0 major, 8 minor, 6 style**.
+
+`new-renderings.md`:
+- updated the 520–522 `i`, the 541–543 `i`, and the 551–553 `l` and `i` cells;
+- added a "Reworded in review (pass 2)" line;
+- checked every row against `units.json`. The 511, 528 and 563 cells are given with "…" and match.
+
+### Scansion
+
+I re-verified the 5 entries by hand, and the words in each match the reading line:
+
+| key | scansion | syllables | feet | notes |
+|---|---|---|---|---|
+| G3.522 | pū-rĭ-ŏr \| ē-lēc \| trō cām \| pūm pĕ-tĭt \| ām-nĭs ăt \| ī-mă | 15 | D S S D D S | caesura after *electro* |
+| G3.523 | sōl-vūn \| tūr lă-tĕ \| r(a) āt-qu(e) ŏ-cŭ \| lōs stŭ-pŏr \| ūr-guĕt ĭ \| nēr-tīs | 16 | S D D D D S | consonantal u in *urguet*; hephthemimeral caesura |
+| G3.524 | ād tēr \| rām-quĕ flŭ \| īt dē \| vēx-ō \| pōn-dĕ-rĕ \| cēr-vīx | 14 | S D S S D S | |
+| G3.546 | Īp-sīs \| ēst ā \| ēr ă-vĭ \| būs nōn \| ae-quŭ-s ĕt \| īl-lae | 14 | S S D S D S | *āēr* two syllables; -īs of *ipsis* long by nature |
+| G3.550 | Phīl-ly̆-rĭ \| dēs Chī \| rōn Ă-my̆ \| thā-ŏ-nĭ \| ūs-quĕ Mĕ \| lām-pūs | 16 | D S D D D S | |
+
+`/tmp/claude-0/-home-user-Lectorium/30c7ea98-97a7-550d-8f51-b62c94314428/scratchpad/scancheck026.py` was re-run on the reviewed units: all 5 entries apply, no report is left, and 89/89 lines pass. I also read the scanner's full output for all 89 lines. The lines I checked by hand are all right:
+- 493 *ieiunā* (long, ablative);
+- 504 *sīn īn prōcessū*;
+- 527 *nocuēre*;
+- 530 *ābrumpit*;
+- 532 *sācra*, *Iūnōnis*;
+- 538, with its caesura in foot 3;
+- 541 *prōl(em) et*;
+- 547 *altā* (ablative);
+- 548 *praetereā*, *rēfert*;
+- 554 *bālātū*, *mūgītibus*;
+- 558 *dōnĕc hŭmō*;
+- 559 *nĕqu(e) ĕrat*;
+- 560 *ăbŏlēre*;
+- 563–565, with *deinde* in two syllables.
+
+I added no new entries.
+
+### Findings refused or kept
+
+- **492 `i` "darkens the surface of the sand"** and **503 `i`**. These are literal, and I agree with pass 1 to keep them.
+- **531 `i` "lofty temple… badly matched"**. This is near the familiar "ill-matched… lofty shrine", but each word is forced by *imparibus… alta… donaria*, and the sentence around them differs. Kept.
+- **544 `i` "The viper dies too"**. This is forced by *Interit et… vipera*. Kept.
+- **559 *coriis***. Dative or ablative are both arguable with *usus est*. The note's dative is kept, and the gloss now agrees.
+- **489 `i` "will not"** for the present *ardent*. This is a habitual "will" and good English. Kept.
+- **Glossary *gravis***. The existing entry is already 356 characters, so it cannot be broadened. It already lists f. acc. pl. in -is, so its parse is right for 526 *terras… gravis*. Left as it is.
+- **Glossary *infundere***. The existing entry was pinned to "after videas". Broadened rather than changed, since broadening is the only edit allowed to an existing entry.
+
+### Gloss corrections (gloss.json)
+
+Entry fixes:
+- *collapsa*: "n. nom. pl." → "n. acc. pl." *ossa* is the object of *trahebat*. This is the glosser's default-case weakness in reverse.
+- *coriis*: "abl. pl." → "dat. pl., with ūsus: 'use for the hides'". This agrees with the 559 note.
+- *tinguntur*: lemma "tingō" → "tinguō (tingō)". The form is from *tinguo*, as the 492 note says.
+- `__broaden__` *turpi*: "also m. abl. sg. (turpī … tabō)" → "n. abl. sg. (… tābō)". *tabum* is neuter.
+
+New `__broaden__` entries, where the existing glossary entry did not cover the use in this part. Each begins with the existing entry exactly and is 230 characters or fewer:
+- *ima*: n. nom. pl. (*ima… latera*, 522);
+- *imaque*: n. acc. pl. adj. (*imaque… ilia*, 506; the entry had only an adverbial use);
+- *summaque*: f. nom. sg. (*summa… harena*, 493; short -ă by the metre);
+- *dulcis*: f. acc. pl. (*dulcis animas*);
+- *surgens*: f. nom. sg. (with Tisiphone);
+- *proluit*: 3rd sg. pres.;
+- *resistit*: "to resist, push back" (the entry had only "stop, halt");
+- *edebat*: *edō* "eat" (the entry had only *ēdō* "give out");
+- *infundere*: as subject of an impersonal verb.
+
+All other 93 new entries and 18 broadenings were checked against their forms in this part and are right.
+
+## For QUESTIONS.md (pass 2 additions)
+
+- **Reading call, for the owner to overrule**: 553 *surgens* is taken as nominative with Tisiphone. It could also be neuter accusative with *caput*, and the note names both.
+- **Drafter watch list, added**: in this famous passage, `i` echoes ran past both the drafter and pass 1, at 489, 500, 520, 534, 541 and 546. Read each `i` sentence whole against memory: a run of literal phrases can add up to a familiar version's sentence even when each phrase is forced. Also, keep a participle's agreement the same in `l`, `i` and `n` (553 *surgens*).
+- **Glosser (Sonnet) watch list**: it gave a participle the nominative where its noun is the object (*collapsa*), and called a neuter noun masculine in a broadening (*turpi… tabo*). It also missed broadenings where a known entry's parse or meaning did not cover this part, for 9 forms (*ima*, *imaque*, *summaque*, *dulcis*, *surgens*, *proluit*, *resistit*, *edebat*, *infundere*). So known forms need the same parse check as novel ones. 4 corrections and 9 additions in 111 entries.

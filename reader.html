@@ -7698,9 +7698,8 @@ function loadStory(s){
     const hit = akk && /^Hittite/.test(s.language || '');
     if (sseg) sseg.innerHTML = hit
       ? '<button data-sp="name" title="Signs — the name of each sign (LUGAL, ŠU, KU₃), whatever it stands for in this word">signs</button>'
-        + '<button data-sp="sch" title="Transliteration — Hittite syllables lowercase (ták-ku), Sumerograms in capitals (LUGAL), Akkadograms in italic capitals (I-NA)">transliteration</button>'
-        + '<button data-sp="val" title="Hittite — each word-sign replaced by the Hittite word it stands for, where that word is known (LUGAL → ḫaššu); the rest keep their signs">Hittite</button>'
-        + '<button data-sp="read" title="Words — each word as it is read aloud (takku, LUGAL-uš)">words</button>'
+        + '<button data-sp="sch" title="Sounds — what each sign is read as here: Hittite syllables lowercase (ták-ku), Sumerian word-signs in capitals (LUGAL), Akkadian word-signs in italic capitals (I-NA)">sounds</button>'
+        + '<button data-sp="read" title="Words — the signs joined into whole words, read like ordinary text (takku, LUGAL-uš)">words</button>'
       : akk
       ? '<button data-sp="name" title="Signs — the name of each sign (DU, U₂, ŠÀ), whatever it stands for in this word">signs</button>'
         + '<button data-sp="sch" title="Transliteration — what each sign reads as here: syllables lowercase (a-du), Sumerian word-signs in capitals (A.ŠÀ)">transliteration</button>'
@@ -7723,7 +7722,7 @@ function loadStory(s){
             + '<button data-sp="read" title="Readable spelling — plain vowels, no diacritics (Geez)">Geez</button>'
           : '<button data-sp="sch" title="Scholarly transliteration (ꜥnḫ)">ꜥnḫ</button>'
             + '<button data-sp="read" title="Readable spelling (ankh)">ankh</button>');
-    if (!hasVals || (akk && !hit)) valMode = false;
+    if (!hasVals || akk) valMode = false;
     if (!akk) nameMode = false;
     else { try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {} }
     if (rg) rg.style.display = 'inline-flex';

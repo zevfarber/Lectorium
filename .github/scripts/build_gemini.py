@@ -41,6 +41,10 @@ LANGUAGES = {
     "Sumerian": {"layer": "say", "espeak": "de", "convention":
         "the conventional Assyriological reading of Sumerian: ĝ as ng in 'sing', š as sh, ḫ as German ch, "
         "vowels pure."},
+    # Hittite: Gemini scored 96 vs the German carrier's 78 on the phoneme check (2026-12-08, hittite-laws-1-9).
+    "Hittite": {"layer": "say", "espeak": "de", "convention":
+        "the classroom reading Hittitologists use: š as sh, z as ts, ḫ as German ch, doubled vowels long, "
+        "double consonants held; Sumerian and Akkadian word-signs said as written."},
 }
 USD_PER_SECOND = 0.00025          # 25 audio tokens a second at US$10 per million output tokens
 CHARS_PER_SECOND = 12.0           # for the budget estimate before a story is made

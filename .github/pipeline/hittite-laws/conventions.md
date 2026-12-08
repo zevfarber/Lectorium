@@ -85,3 +85,12 @@ The classroom convention: š as sh (Hittite š was probably [s], but scholars re
 ## Honesty (reader-facing `about`/notes)
 Hittite was deciphered by Hrozný himself in 1915; this is his 1922 edition. The tablets are broken in
 places and later joins and readings improved some passages: the notes say where.
+
+## Numbers and voice (added 2026-12-08)
+- Numbers are said by their Sumerian sign names (diš, min, eš, limmu, ía, u, ...), as the `say` layer gives them.
+- Voice: Gemini (build_gemini.py LANGUAGES "Hittite"), chosen by the phoneme check: Gemini 96, German carrier 78.
+
+## Spelling switch (Zev, 2026-12-08)
+Three settings only: signs (sign names) | sounds (sign-by-sign transliteration) | words (joined words).
+The earlier fourth setting ("Hittite", word-signs swapped for Hittite words) was dropped as confusing;
+the Hittite word behind a word-sign is shown in the word popup instead.

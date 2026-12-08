@@ -1,0 +1,37 @@
+# Enuma Elish — conventions
+
+The Babylonian epic of creation, in seven tablets: the birth of the gods from Apsû and Tiāmat, the killing of Apsû by Ea,
+the birth of Marduk, Tiāmat's war, Marduk's victory and the making of the world from her body, the making of man from the
+blood of Kingu, the building of Babylon, and the fifty names of Marduk. Owner's choice, 2026-12-08 (thread "Add new
+Akkadian and Egyptian texts"): go ahead from the old editions, the gaps shown as gaps. (Gilgamesh and Atrahasis, whose
+pre-1930 texts lack far more, wait for a licensed modern edition.)
+
+## Sources and the sole-source rule
+- Readings: S. Langdon, The Babylonian Epic of Creation (1923): his composite transliteration, line-numbered per tablet.
+- Check: L. W. King, The Seven Tablets of Creation (1902), vol. I — his transliteration beside every line.
+- Signs: the copies — CT XIII (1901), King 1902 vol. II, KAR I (1915–19). The copy decides every sign. A line with no
+  copy here (an "unpublished" tablet Langdon read in Berlin, or CT 34): signs written from Langdon's reading, flagged.
+- Sense: Langdon's and King's English, and Jensen's 1900 KB VI/1 (public domain), for sense only, never wording. No
+  modern edition or translation (Lambert, Talon, Kämmerer & Metzler, Heidel, Speiser, Dalley, Foster…) is opened or
+  recalled. Tablet V and the other places that later finds filled stay as Langdon has them: lost lines are lost.
+- 1923 readings: keep Langdon's as the base; where King reads otherwise, or the copy shows a different sign, the note says
+  so in a sentence.
+
+## Data model
+As Adapa / Hammurabi / the King List (see ../hammurabi/conventions.md): unit `{ln, t, l, i, n, words[]}`, `numbering:
+"line"`; glyphs `{sign, role, tr, val?, nl?}`; `reading` academic, `say` conventional reconstructed Standard Babylonian
+(long vowels marked). One unit = one verse line or a couplet (the poem is written in couplets of two half-lines; keep a
+couplet together where the sense runs on). `"p": true` at each new scene (Langdon's page headings are a guide).
+
+## Damage
+Langdon's restorations [ ] are kept in `reading`, their glyphs shipped, and the note says what is restored and on whose
+authority (Langdon's). A lost line is a gap unit with the LACUNA pseudo-sign (see ../king-list/conventions.md).
+
+## Translation
+`l` structurally transparent, `i` real English, elevated (this is hymnic epic), never archaic-pastiche. House renderings
+(decide on first use and add here): Tiāmat, Apsû, Mummu, Kingu, Anšar, Kišar, Lahmu and Lahamu, Ea (Nudimmud), Anu,
+Enlil, Marduk (Bēl), the Anunnaki and Igigi; ṭupšīmāti "the Tablet of Destinies"; abūbu "the Deluge" (the weapon);
+enūma eliš "When on high". Marduk's fifty names (Tablet VII): give each name in transcription, its meaning in the note.
+
+## Voice
+No voice is chosen for this text: parts publish without audio (QUESTIONS.md).

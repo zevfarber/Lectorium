@@ -1,0 +1,365 @@
+{
+ "work": "Enuma Elish",
+ "source": "source/raw/langdon1923.pdf (PDF page = printed page + 10; transliteration on the left-hand pages, Tablets I–VII printed pp. 66–211); check source/raw/king1902-vol1.pdf (PDF = printed + 115); copies: ct13-1901-a/-b.pdf, king1902-vol2.pdf, kar1-ebeling1919.pdf",
+ "edition": "S. Langdon, The Babylonian Epic of Creation, restored from the recently recovered tablets of Aššur (Oxford, 1923) — archive.org babylonianepicof00languoft; L. W. King, The Seven Tablets of Creation (London, 1902) — archive.org the-seven-tablets-of-creation.-vol.-1, seventabletsofcr02kinguoft; CT XIII (1901) — archive.org cuneiformtextsfr0013brit; E. Ebeling, KAR I (1915–19) — archive.org keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien",
+ "boundaryRule": "Seventeen parts at the poem's own scenes, by Langdon's line numbers within each tablet; a part whose end is null runs to the last line Langdon prints for that tablet. Page ranges are a first pass; the establishing firing records the real lines.",
+ "parts": [
+  {
+   "id": "enuma-elish-01",
+   "seq": 1,
+   "name": "Tablet I — The birth of the gods",
+   "tablet": "I",
+   "lines": [
+    1,
+    45
+   ],
+   "cite": "Tablet I, lines 1–45",
+   "pages": [
+    66,
+    73
+   ],
+   "kingPages": [
+    2,
+    23
+   ],
+   "file": "enuma-elish-01.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-02",
+   "seq": 2,
+   "name": "Tablet I — Apsu plots; Ea subdues him; Marduk is born",
+   "tablet": "I",
+   "lines": [
+    46,
+    102
+   ],
+   "cite": "Tablet I, lines 46–102",
+   "pages": [
+    74,
+    82
+   ],
+   "kingPages": [
+    2,
+    23
+   ],
+   "file": "enuma-elish-02.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-03",
+   "seq": 3,
+   "name": "Tablet I — Tiamat makes the monsters and exalts Kingu",
+   "tablet": "I",
+   "lines": [
+    103,
+    null
+   ],
+   "cite": "Tablet I, lines 103–end",
+   "pages": [
+    82,
+    93
+   ],
+   "kingPages": [
+    2,
+    23
+   ],
+   "file": "enuma-elish-03.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-04",
+   "seq": 4,
+   "name": "Tablet II — Ea hears of Tiamat’s host",
+   "tablet": "II",
+   "lines": [
+    1,
+    49
+   ],
+   "cite": "Tablet II, lines 1–49",
+   "pages": [
+    94,
+    99
+   ],
+   "kingPages": [
+    24,
+    37
+   ],
+   "file": "enuma-elish-04.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-05",
+   "seq": 5,
+   "name": "Tablet II — Ea and Anu turn back",
+   "tablet": "II",
+   "lines": [
+    50,
+    93
+   ],
+   "cite": "Tablet II, lines 50–93",
+   "pages": [
+    100,
+    103
+   ],
+   "kingPages": [
+    24,
+    37
+   ],
+   "file": "enuma-elish-05.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-06",
+   "seq": 6,
+   "name": "Tablet II — Marduk agrees to fight, on his terms",
+   "tablet": "II",
+   "lines": [
+    94,
+    null
+   ],
+   "cite": "Tablet II, lines 94–end",
+   "pages": [
+    104,
+    109
+   ],
+   "kingPages": [
+    24,
+    37
+   ],
+   "file": "enuma-elish-06.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-07",
+   "seq": 7,
+   "name": "Tablet III — Anshar sends Gaga to Lahmu and Lahamu",
+   "tablet": "III",
+   "lines": [
+    1,
+    67
+   ],
+   "cite": "Tablet III, lines 1–67",
+   "pages": [
+    109,
+    117
+   ],
+   "kingPages": [
+    38,
+    57
+   ],
+   "file": "enuma-elish-07.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-08",
+   "seq": 8,
+   "name": "Tablet III — The message delivered; the gods feast",
+   "tablet": "III",
+   "lines": [
+    68,
+    null
+   ],
+   "cite": "Tablet III, lines 68–end",
+   "pages": [
+    118,
+    127
+   ],
+   "kingPages": [
+    38,
+    57
+   ],
+   "file": "enuma-elish-08.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-09",
+   "seq": 9,
+   "name": "Tablet IV — Marduk is made king and armed",
+   "tablet": "IV",
+   "lines": [
+    1,
+    62
+   ],
+   "cite": "Tablet IV, lines 1–62",
+   "pages": [
+    126,
+    136
+   ],
+   "kingPages": [
+    58,
+    77
+   ],
+   "file": "enuma-elish-09.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-10",
+   "seq": 10,
+   "name": "Tablet IV — Marduk and Tiamat: the battle",
+   "tablet": "IV",
+   "lines": [
+    63,
+    104
+   ],
+   "cite": "Tablet IV, lines 63–104",
+   "pages": [
+    136,
+    141
+   ],
+   "kingPages": [
+    58,
+    77
+   ],
+   "file": "enuma-elish-10.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-11",
+   "seq": 11,
+   "name": "Tablet IV — The captives; heaven made from Tiamat’s body",
+   "tablet": "IV",
+   "lines": [
+    105,
+    null
+   ],
+   "cite": "Tablet IV, lines 105–end",
+   "pages": [
+    142,
+    149
+   ],
+   "kingPages": [
+    58,
+    77
+   ],
+   "file": "enuma-elish-11.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-12",
+   "seq": 12,
+   "name": "Tablet V — The stars, the moon and the sun (what survives)",
+   "tablet": "V",
+   "lines": [
+    1,
+    null
+   ],
+   "cite": "Tablet V, lines 1–end",
+   "pages": [
+    150,
+    163
+   ],
+   "kingPages": [
+    78,
+    85
+   ],
+   "file": "enuma-elish-12.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-13",
+   "seq": 13,
+   "name": "Tablet VI — The making of man; the building of Babylon",
+   "tablet": "VI",
+   "lines": [
+    1,
+    56
+   ],
+   "cite": "Tablet VI, lines 1–56",
+   "pages": [
+    164,
+    176
+   ],
+   "kingPages": [
+    86,
+    91
+   ],
+   "file": "enuma-elish-13.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-14",
+   "seq": 14,
+   "name": "Tablet VI — The feast and the praise of Marduk",
+   "tablet": "VI",
+   "lines": [
+    57,
+    null
+   ],
+   "cite": "Tablet VI, lines 57–end",
+   "pages": [
+    176,
+    189
+   ],
+   "kingPages": [
+    86,
+    91
+   ],
+   "file": "enuma-elish-14.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-15",
+   "seq": 15,
+   "name": "Tablet VII — The fifty names of Marduk, I",
+   "tablet": "VII",
+   "lines": [
+    1,
+    36
+   ],
+   "cite": "Tablet VII, lines 1–36",
+   "pages": [
+    190,
+    197
+   ],
+   "kingPages": [
+    92,
+    115
+   ],
+   "file": "enuma-elish-15.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-16",
+   "seq": 16,
+   "name": "Tablet VII — The fifty names of Marduk, II",
+   "tablet": "VII",
+   "lines": [
+    37,
+    98
+   ],
+   "cite": "Tablet VII, lines 37–98",
+   "pages": [
+    198,
+    204
+   ],
+   "kingPages": [
+    92,
+    115
+   ],
+   "file": "enuma-elish-16.json",
+   "status": "todo"
+  },
+  {
+   "id": "enuma-elish-17",
+   "seq": 17,
+   "name": "Tablet VII — The fifty names of Marduk, III; epilogue",
+   "tablet": "VII",
+   "lines": [
+    99,
+    null
+   ],
+   "cite": "Tablet VII, lines 99–end",
+   "pages": [
+    205,
+    211
+   ],
+   "kingPages": [
+    92,
+    115
+   ],
+   "file": "enuma-elish-17.json",
+   "status": "todo"
+  }
+ ]
+}

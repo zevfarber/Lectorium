@@ -342,7 +342,8 @@ def words_model_clip_texts(story):
             say = (w.get("say") or "").strip()
             text = "".join(g.get("s", "") for g in w.get("glyphs", []) if g.get("role") != "punct").strip()
             if FROM_WORDS[0]:
-                text = say          # voiced from the reading (converted to the voice's script in synth)
+                # voiced from the reading (converted to the voice's script in synth); a lacuna (…) has no clip
+                text = say if re.search(r"\w", say) else ""
             if say and text and AW.word_key(say) not in out:
                 out[AW.word_key(say)] = text
     return out

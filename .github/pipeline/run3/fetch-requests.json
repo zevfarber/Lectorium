@@ -3158,11 +3158,6 @@
   "note": "Ptahhotep editions"
  },
  {
-  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
-  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
-  "note": "Sinuhe: test page from Gardiner 1909 at HathiTrust"
- },
- {
   "url": "https://archive.org/metadata/lesmmoiresdesi00masp",
   "dest": ".github/pipeline/run3/probe/akk-egy/meta-lesmmoiresdesi00masp.json",
   "note": "Sinuhe: Maspero 1908"
@@ -3208,11 +3203,6 @@
   "note": "Sinuhe: Maspero 1908, hieroglyphic transcription"
  },
  {
-  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
-  "note": "Sinuhe: Gardiner 1916 notes (name guessed)"
- },
- {
   "url": "https://archive.org/metadata/notes-on-the-story-of-sinuhe",
   "dest": ".github/pipeline/run3/probe/akk-egy/meta-gardiner-notes.json",
   "note": "Sinuhe: Gardiner 1916 notes metadata"
@@ -3226,21 +3216,6 @@
   "url": "https://archive.org/download/isbn_9781112071812/isbn_9781112071812.pdf",
   "dest": ".github/pipeline/two-brothers/source/raw/moldenke1898.pdf",
   "note": "Two Brothers: Moldenke 1898"
- },
- {
-  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
-  "note": "Ptahhotep editions at Gallica"
- },
- {
-  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
-  "note": "Ptahhotep: Virey 1887 at Google Books"
- },
- {
-  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
-  "note": "Ptahhotep: Dévaud at Google Books"
  },
  {
   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22cuneiform+texts+from+babylonian+tablets%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=80&output=json",
@@ -3286,25 +3261,5 @@
   "url": "https://archive.org/download/keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien/Keilschrifttexte%20aus%20Assur%20religi%C3%B6sen%20Inhalts%2C%20Erster%20Band%20autographien.pdf",
   "dest": ".github/pipeline/enuma-elish/source/raw/kar1-ebeling1919.pdf",
   "note": "Enuma Elish: KAR I (Ebeling 1915-19), copies of the Assur tablets"
- },
- {
-  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=maximes%20de%20Ptahhotep&type=all",
-  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-search-ptahhotep.html",
-  "note": "Ptahhotep: HathiTrust search"
- },
- {
-  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=papyrus%20Prisse&type=all",
-  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-search-prisse.html",
-  "note": "Ptahhotep: HathiTrust search 2"
- },
- {
-  "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3APtahhotep%20D%C3%A9vaud&maxResults=20",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud-2.json",
-  "note": "Ptahhotep: Dévaud at Google Books (retry)"
- },
- {
-  "url": "https://www.googleapis.com/books/v1/volumes/AV8VAAAAYAAJ",
-  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey-AV8V.json",
-  "note": "Ptahhotep: Virey 1887 at Google Books"
  }
 ]

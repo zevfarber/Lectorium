@@ -3154,3 +3154,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, for the publishing runs to weigh: P1159L01 بي ذلك (dot below, for في); P1159L17 اغملك (dot over the ع, for اعملك); P1162L03 ارتك (for ارقك, 'your sleeplessness'); P1162 اللي for الذي (colloquial, twice).
 - `tools/nights_index.py` now matches the night formula on a mark-free copy of the text, because P1165L10 prints الليلَة … والعشرَون with fatḥa strokes and the label was missed. The ordinal is still reported exactly as archived, and the tool's output on the archive as it stood before this batch is unchanged. Nothing waits on the owner.
 - Running header numbers are hard to read in this type (٢/٣/٤ look alike; two passes read p. 252 as 254). Sequence and the clear headers on PDF 1182 (250), 1183 (251) and 1187 (255) confirm printed = PDF − 22.
+
+## Night 326 (P1157L19–P1159L13, published 2026-12-08, unattended)
+- Library label: `Night 326 · ʿAlī Shār and Zumurrud, continued`.
+- Emended (emend.json, 3 entries): P1159L01 بي→في (as the transcribing run flagged); P1159L02 بارما لها→بارسالها ('of her sending for him'; م for س and a misplaced word break, like ومافر in Night 325).
+- Kept as printed with a note: ان علي شار with no alif of the accusative (Night 325 has عليا) — read uninflected, ʿAlī Shār, as a fixed name; run-together شاروانا, لمّاشبع, وصاركل, كلواحد, لا بدّان, عندالركبة; Middle Arabic ذهبت الحمام, ما اتعدّى, اطلع بالتكبيس الى فوق. Glossary: only new keys were added; existing shared entries were left unchanged. Nothing waits on the owner.

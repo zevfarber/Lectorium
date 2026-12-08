@@ -3141,5 +3141,40 @@
   "url": "https://catalog.hathitrust.org/api/volumes/full/recordnumber/011984054.json",
   "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-ltmr.json",
   "note": "Sinuhe: Gardiner 1909 at HathiTrust"
+ },
+ {
+  "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/366/1/Le_Papyrus_Prisse.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/jequier1911-prisse.pdf",
+  "note": "Ptahhotep: Jéquier 1911 facsimile (Heidelberg)"
+ },
+ {
+  "url": "https://catalog.hathitrust.org/api/volumes/full/oclc/491250573.json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-devaud.json",
+  "note": "Ptahhotep: Dévaud 1916 at HathiTrust?"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=creator%3A%28virey%29+OR+creator%3A%28devaud%29+OR+title%3A%28papyrus+prisse%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-virey-devaud.json",
+  "note": "Ptahhotep editions"
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "note": "Sinuhe: test page from Gardiner 1909 at HathiTrust"
+ },
+ {
+  "url": "https://archive.org/metadata/lesmmoiresdesi00masp",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-lesmmoiresdesi00masp.json",
+  "note": "Sinuhe: Maspero 1908"
+ },
+ {
+  "url": "https://archive.org/metadata/BiEtud1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-BiEtud1.json",
+  "note": "Sinuhe: Maspero 1908 (IFAO)"
+ },
+ {
+  "url": "https://archive.org/metadata/b33542958",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-b33542958.json",
+  "note": "Two Brothers: Select Papyri"
  }
 ]

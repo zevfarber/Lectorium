@@ -9,7 +9,7 @@
 | kalpasutra-004 | Śakra resolves to move the embryo | Jacobi pp. 38–39 | published |
 | kalpasutra-005 | Hariṇegamesī moves the embryo | Jacobi pp. 40–41 | published |
 | kalpasutra-006 | The fourteen dreams: the elephant, the bull, the lion, the goddess Śrī | Jacobi pp. 42–43 | published |
-| kalpasutra-007 |  | Jacobi pp. 44–45 | todo |
+| kalpasutra-007 | The fourteen dreams: the garland, the moon, the sun, the banner, the vase, the lotus lake, the sea of milk | Jacobi pp. 44–45 | established |
 | kalpasutra-008 |  | Jacobi pp. 46–47 | todo |
 | kalpasutra-009 |  | Jacobi pp. 48–49 | todo |
 | kalpasutra-010 |  | Jacobi pp. 50–51 | todo |

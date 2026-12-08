@@ -1,6 +1,8 @@
 # Reading modes: design draft (Dec 7, 2026)
 
-Status: Zev approved step 1 on Dec 7, 2026 (Browse default + "Read this through"); built and live. Steps 2–4 not started. It replaces the Dec 6 plan
+Update Dec 8, 2026: Zev found the per-text "Read this through" button too subtle and asked for two explicit app-wide modes, named by him: **Library mode** (no tracking on screen) and **Learning mode** (choose the texts you work on; tracked; pace; later the optional language/content reviews). Built and live: a Library | Learning switch in the top bar, both modes explained on Home, "Your texts" on Home in Learning mode. The per-text choice now lives inside Learning mode ("Work on <text>"). Note: "Learning" is Zev's own name and departs from the house rule against "learn"; easy to rename.
+
+Earlier status: Zev approved step 1 on Dec 7, 2026 (Browse default + "Read this through"); built and live. Steps 2–4 not started. It replaces the Dec 6 plan
 (reading-progress-and-goals-plan.md), whose Phase 1 is live.
 
 ## The idea

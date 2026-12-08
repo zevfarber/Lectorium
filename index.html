@@ -724,10 +724,24 @@
   .rdBtn { font: inherit; font-size: .78rem; padding: 2px 10px; min-height: 0; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--accent); cursor: pointer; }
   .rdGoal { margin-top: 3px; color: var(--ink); }
   .rdHint { color: var(--muted); }
+  .modeSw { display: inline-flex; border: 1px solid var(--accent); border-radius: 999px; overflow: hidden; }
+  .modeSw button { border: 0; border-radius: 0; background: transparent; color: var(--accent); padding: 5px 12px; font-weight: 600; }
+  .modeSw button + button { border-left: 1px solid var(--accent); }
+  .modeSw button.active { background: var(--accent); color: #fff; }
+  .hmContinue .hcModes { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+  .hcModeGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+  @media (max-width: 640px) { .hcModeGrid { grid-template-columns: 1fr; } }
+  .hcMode { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+  .hcMode.on { border-color: var(--accent); background: var(--accent-soft); }
+  .hcModeName { font-size: 1.08rem; font-weight: 600; }
+  .hcModeName span { font-family: system-ui, sans-serif; font-size: .72rem; font-weight: 600; color: var(--accent); margin-left: 6px; }
+  .hcMode p { margin: 6px 0 10px; line-height: 1.45; font-size: .95rem; }
+  .hcText { padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .hcText .hmBtn { margin-top: 6px; }
+  .hcTextTop { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; }
+  .hcTextTop span { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
+  .hcAdd { margin-top: 12px; }
   .rdPick { padding: 8px 10px; border: 1px solid var(--accent); border-radius: 8px; background: var(--panel); }
-  .hmContinue .hcChoice { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
-  .hmContinue .hcChoice:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
-  .hmContinue .hcChoiceQ { margin: 2px 0 10px; line-height: 1.45; }
   .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
   .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
   .rdOfferBtns { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -765,6 +779,7 @@
   <button id="signsBtn" title="Sign reference — the alphabet and the classifiers" style="display:none">📜 Signs</button>
   <button id="quadBtn" title="As written — show the signs blocked into quadrats as on the papyrus" style="display:none">▦ As written</button>
   <span id="rateWrap">🔊 <input type="range" id="rate" min="0.4" max="1.2" step="0.05" value="0.92" title="Speech speed"></span>
+  <span id="modeSw" class="modeSw" role="group" aria-label="Mode"><button type="button" data-mode="library" title="Library mode: look around freely, nothing tracked">Library</button><button type="button" data-mode="learning" title="Learning mode: work through the texts you choose, with progress and a pace">Learning</button></span>
   <button id="aboutBtn" title="Home — what Lectorium is, and your code">🏠 Home</button>
   <button id="feedbackBtn" title="Send a note to the project" style="display:none">✉ Feedback</button>
   <button id="tutorBtn" title="In-app tutor — code or API key">🎓 Tutor</button>
@@ -981,7 +996,7 @@
       <label id="glChRow"><input type="radio" name="glKind" value="parts"> Read <input type="number" id="glChN" min="1" step="1" value="1"> <span id="glChNoun">chapter</span> a <select id="glChEvery"><option value="day">day</option><option value="week">week</option></select></label>
     </div>
     <div class="glCalc" id="glCalc"></div>
-    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><button id="glStop" class="fixCopy">Stop reading this through</button><span id="glMsg" class="fixMsg"></span></div>
+    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><button id="glStop" class="fixCopy">Stop working on this text</button><span id="glMsg" class="fixMsg"></span></div>
     <p class="glNote">A goal never locks anything, and there are no streaks to keep. If you miss a day, what is left is simply spread over the days that remain.</p>
     <p class="glNote" id="glSync"></p>
     <div class="glOthers" id="glOthers"></div>
@@ -6851,6 +6866,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
+document.querySelectorAll('#modeSw button').forEach(b => b.onclick = () => { const on = b.dataset.mode === 'learning'; if (on === learning()) return; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
 $('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk] = { del: 1, made: Date.now() }; closeGoals(); setThrough(goalWk, false); };
 ['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
 document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
@@ -7555,6 +7571,7 @@ const sizesP = fetch('sizes.json', { cache: 'no-cache' }).then(r => r.ok ? r.jso
 let RP = rpRead();
 let rpCtx = null;        // the open text: { id, wk, units: [per sentence], dwell: {} }
 let rpSyncTimer = 0, rpSyncOff = false, rpDirty = false;
+setTimeout(modeRender, 0);
 
 function rpRead(){ let o = null; try { o = JSON.parse(localStorage.getItem(RP_KEY) || 'null'); } catch(e) {} return rpFix(o && o.s ? o : null); }
 /* Modes (Zev, 2026-12-07): every text is browsed by default; "Read this through" switches one work
@@ -7567,6 +7584,21 @@ function rpFix(o){
   return o;
 }
 function thOn(wk){ const t = RP.th && RP.th[wk]; return !!(t && t.on); }
+/* Library mode and Learning mode (Zev, 2026-12-08). Library: look around freely, nothing tracked on
+   screen. Learning: choose the texts you are working on; they are tracked, can carry a pace, and
+   will offer the optional language and content reviews once built. App-wide, kept in th._mode
+   ({on: 1} = Learning), which the service already merges by newest choice. Readers who already
+   chose a text to read through start in Learning mode. */
+function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k !== '_mode' && thOn(k)); }
+function workingOn(wk){ return learning() && thOn(wk); }
+function myTexts(){ return Object.keys(RP.th || {}).filter(k => k !== '_mode' && thOn(k) && workOfKey(k)); }
+function setMode2(on){
+  RP.th._mode = { on: on ? 1 : 0, t: Date.now() }; rpSave(); modeRender(); rpRender(); hmContinueRender(); refreshPartMarks();
+}
+function modeRender(){
+  document.querySelectorAll('#modeSw button').forEach(b => { const on = (b.dataset.mode === 'learning') === learning(); b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  document.body.classList.toggle('learningMode', learning());
+}
 function setThrough(wk, on){ RP.th[wk] = { on: on ? 1 : 0, t: Date.now() }; if (on) delete RP.off[wk]; rpSave(); rpRender(); hmContinueRender(); refreshPartMarks(); }
 function rpWrite(){ try { localStorage.setItem(RP_KEY, JSON.stringify(RP)); } catch(e) {} }
 function rpSave(){ rpWrite(); rpDirty = true; rpSyncSoon(20000); }
@@ -7671,7 +7703,7 @@ function workStats(wk){
 }
 function workToday(wk, day){ const d = RP.d[day || dayKey()]; return (d && d[wk]) || 0; }
 function partMark(id){
-  const m = manifestOf(id); if (!m || !thOn(workKeyOf(m))) return '';
+  const m = manifestOf(id); if (!m || !workingOn(workKeyOf(m))) return '';
   const z = SIZES[id], st = RP.s[id];
   if (!z || !st || !st.n) return '';
   if (st.n >= z[0] * 0.95) return ' ✓';
@@ -7799,11 +7831,16 @@ function rpRender(light){
   box.dataset.wk = rpCtx.wk;
   box.style.display = '';
   const m = manifestOf(rpCtx.id);
-  if (!thOn(rpCtx.wk)) {   // browsing: nothing tracked on screen, only the offer to read it through
+  if (!learning()) { box.style.display = 'none'; box.innerHTML = ''; box.dataset.wk = ''; return; }   // Library mode: nothing tracked on screen
+  if (!thOn(rpCtx.wk)) {   // Learning mode, a text not (yet) among yours
     box.dataset.wk = '';
-    box.innerHTML = '<div class="rdLine' + (rpPick ? ' rdPick' : '') + '"><button type="button" class="rdBtn" id="rdThBtn">Read this through</button>' +
-      '<span class="rdHint">' + (rpPick ? 'Choose the text you want in the menus above, then tap here.' : 'Keep your place in ' + escapeHtml(label) + ', see how far you have come, and set a pace if you like.') + '</span></div>';
+    const mine = myTexts();
+    box.innerHTML = '<div class="rdOffer"><div class="rdOfferQ"><b>Learning mode.</b> ' + (mine.length ? 'Is ' + escapeHtml(label) + ' another text you want to work on?' : 'Choose the text you want to work on. Is it ' + escapeHtml(label) + '? If not, pick another in the menus above.') +
+      ' Lectorium will track your progress, help you keep a pace, and offer optional language and content reviews (coming soon).</div>' +
+      '<div class="rdOfferBtns"><button type="button" id="rdThBtn">Work on ' + escapeHtml(label) + '</button>' +
+      '<button type="button" class="rdNo" id="rdLibBtn">Switch to Library mode</button></div></div>';
     $('rdThBtn').onclick = () => { rpPick = false; setThrough(rpCtx.wk, true); };
+    $('rdLibBtn').onclick = () => setMode2(false);
     return;
   }
   const long = ws.total >= 200 || ws.parts >= 3;
@@ -7854,13 +7891,13 @@ function openGoals(wk){
   $('glRemove').style.display = g ? '' : 'none';
   $('glMsg').textContent = '';
   glHint();
-  const others = Object.keys(RP.g).filter(k => k !== goalWk && !RP.g[k].del && thOn(k) && workOfKey(k)).map(k => {
+  const others = Object.keys(RP.g).filter(k => k !== goalWk && !RP.g[k].del && workingOn(k) && workOfKey(k)).map(k => {
     const s = goalState(k); return s ? '<li><b>' + escapeHtml(s.ws.w.label) + '</b> — ' + escapeHtml(s.text) + ' <button type="button" class="rdBtn" data-open="' + escapeHtml(k) + '">Open</button></li>' : '';
   }).join('');
   $('glOthers').innerHTML = others ? '<h4>Your other goals</h4><ul>' + others + '</ul>' : '';
   $('glOthers').querySelectorAll('button[data-open]').forEach(b => b.onclick = () => { closeGoals(); openWork(b.dataset.open); });
   $('glSync').textContent = (SERVICE_URL && inviteCode()) ? 'Your progress and goals are saved to your account, so they follow you to your other devices.' : 'Your progress and goals are saved in this browser. Sign in from Home to keep them on all your devices.';
-  $('glStop').style.display = thOn(goalWk) ? '' : 'none';
+  $('glStop').style.display = workingOn(goalWk) ? '' : 'none';
   $('goalModal').classList.add('open');
 }
 function glHint(){
@@ -7891,6 +7928,7 @@ function saveGoal(){
     RP.g[goalWk] = { kind: 'pace', per: p, made: Date.now() };
   }
   if (!thOn(goalWk)) RP.th[goalWk] = { on: 1, t: Date.now() };
+  if (!learning()) RP.th._mode = { on: 1, t: Date.now() };
   rpSave(); closeGoals(); rpRender(); hmContinueRender(); refreshPartMarks();
 }
 function removeGoal(){ RP.g[goalWk] = { del: 1, made: Date.now() }; RP.off[goalWk] = Date.now(); rpSave(); closeGoals(); rpRender(); hmContinueRender(); }
@@ -7911,31 +7949,45 @@ function lastInWork(wi){
 /* ---- Home: continue where you left off ---- */
 function hmContinueRender(){
   const box = $('hmContinue'); if (!box) return;
-  const l = RP.last, m = l && manifestOf(l.id);
   if (document.body.classList.contains('locked') || !MANIFEST.length) { box.style.display = 'none'; return; }
-  const anyThrough = Object.keys(RP.th || {}).some(k => thOn(k) && workOfKey(k));
-  /* Once, until the reader picks: browse, or choose a text to read through (goals nudged, never forced). */
-  const choice = !anyThrough && !RP.off._choice ? '<div class="hcChoice"><span class="hcLabel">Two ways to read here</span>' +
-    '<div class="hcChoiceQ">Browse freely, dipping into whatever you like. Or choose a text to read through: Lectorium keeps your place, shows how far you have come, and can help you keep a pace.</div>' +
-    '<button type="button" class="hmBtn hmGhost" id="hcBrowse">Browse the library</button> <button type="button" class="hmBtn" id="hcPick">Choose a text to read through</button></div>' : '';
-  if (!m && !choice) { box.style.display = 'none'; return; }
-  if (!m) { box.innerHTML = choice; box.style.display = ''; hcWire(); return; }
-  const wk = workKeyOf(m), gs = thOn(wk) ? goalState(wk) : null;
-  const goals = Object.keys(RP.g).filter(k => k !== wk && !RP.g[k].del && thOn(k) && workOfKey(k)).map(k => goalState(k)).filter(Boolean);
-  box.innerHTML = choice + '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
-    (m.part && (m.workEn || m.work) ? ' · ' + escapeHtml(m.part) : '') + (l.at ? ', ' + escapeHtml(l.at) : '') + '</div>' +
-    (gs ? '<div class="hcGoal">' + escapeHtml(gs.text) + '</div>' : '') +
-    goals.map(s => '<div class="hcGoal"><b>' + escapeHtml(s.ws.w.label) + '.</b> ' + escapeHtml(s.text) + '</div>').join('') +
-    '<button type="button" class="hmBtn" id="hcGo">Continue reading</button>';
-  box.style.display = ''; hcWire();
-  $('hcGo').onclick = () => { closeWelcome(); if (!story || story.id !== l.id) { const i = MANIFEST.findIndex(x => x.id === l.id); if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } };
+  const L = learning(), l = RP.last, m = l && manifestOf(l.id);
+  /* The two modes, explained on Home, with the reader's current one marked. */
+  let h = '<div class="hcModes"><span class="hcLabel">Two ways to use Lectorium</span><div class="hcModeGrid">' +
+    '<div class="hcMode' + (L ? '' : ' on') + '"><div class="hcModeName">Library mode' + (L ? '' : ' <span>✓ on</span>') + '</div>' +
+      '<p>Wander the shelves. Open any text, read as much or as little as you like, and move on. Nothing is tracked on screen and nothing is asked of you.</p>' +
+      (L ? '<button type="button" class="hmBtn hmGhost" data-setmode="library">Use Library mode</button>' : '') + '</div>' +
+    '<div class="hcMode' + (L ? ' on' : '') + '"><div class="hcModeName">Learning mode' + (L ? ' <span>✓ on</span>' : '') + '</div>' +
+      '<p>Choose the text you are working on, perhaps the Iliad or the Tao Te Ching. Lectorium tracks how far you have come, helps you keep a pace (a book a week, finish by spring), and will offer optional language and content reviews.</p>' +
+      (L ? '' : '<button type="button" class="hmBtn" data-setmode="learning">Use Learning mode</button>') + '</div></div></div>';
+  if (L) {
+    const mine = myTexts();
+    if (!mine.length) h += '<div class="hcWhere"><span class="hcLabel">Your texts</span>You have not chosen a text yet.</div><button type="button" class="hmBtn" id="hcPick">Choose a text to work on</button>';
+    else {
+      h += '<span class="hcLabel">Your texts</span>';
+      mine.forEach(wk => {
+        const ws = workStats(wk), gs = goalState(wk); if (!ws) return;
+        const pct = ws.total ? Math.min(100, 100 * ws.read / ws.total) : 0;
+        h += '<div class="hcText"><div class="hcTextTop"><b>' + escapeHtml(ws.w.label) + '</b><span>' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') : 'not started') + '</span></div>' +
+          '<div class="rdBar"><span style="width:' + pct + '%"></span></div>' +
+          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' +
+          '<button type="button" class="hmBtn" data-openwk="' + escapeHtml(wk) + '">Continue</button></div>';
+      });
+      h += '<button type="button" class="rdBtn hcAdd" id="hcPick">Add another text</button>';
+    }
+  } else if (m) {
+    h += '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
+      (m.part && (m.workEn || m.work) ? ' · ' + escapeHtml(m.part) : '') + (l.at ? ', ' + escapeHtml(l.at) : '') + '</div>' +
+      '<button type="button" class="hmBtn" id="hcGo">Continue reading</button>';
+  }
+  box.innerHTML = h; box.style.display = '';
+  box.querySelectorAll('[data-setmode]').forEach(b => b.onclick = () => { const on = b.dataset.setmode === 'learning'; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
+  box.querySelectorAll('[data-openwk]').forEach(b => b.onclick = () => { closeWelcome(); openWork(b.dataset.openwk); });
+  if ($('hcPick')) $('hcPick').onclick = hcPickGo;
+  if ($('hcGo')) $('hcGo').onclick = () => { closeWelcome(); if (!story || story.id !== l.id) { const i = MANIFEST.findIndex(x => x.id === l.id); if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } };
 }
-
-function hcWire(){
-  const b = $('hcBrowse'), p = $('hcPick');
-  if (b) b.onclick = () => { RP.off._choice = Date.now(); rpSave(); hmContinueRender(); closeWelcome(); };
-  if (p) p.onclick = () => { RP.off._choice = Date.now(); rpSave(); rpPick = true; hmContinueRender(); closeWelcome(); rpRender(); setTimeout(() => { try { $('workSel').focus(); } catch(e) {} }, 80); };
-}
+/* Choosing a text: close Home on the current text, where Learning mode asks "Work on …?",
+   with the work menu ready to pick another. */
+function hcPickGo(){ rpPick = true; closeWelcome(); rpRender(); setTimeout(() => { try { $('rdStrip').scrollIntoView({ block: 'center' }); $('workSel').focus({ preventScroll: true }); } catch(e) {} }, 80); }
 
 /* ---- keeping a signed-in reader's devices in step ---- */
 function rpSyncSoon(ms){ clearTimeout(rpSyncTimer); rpSyncTimer = setTimeout(() => rpSyncNow(false), ms); }
@@ -7947,7 +7999,7 @@ function rpSyncNow(keepalive){
   rpDirty = false;
   svcPost('/progress', body, keepalive).then(d => {
     if (!d || !d.data) return;
-    RP = rpFix(rpMerge(RP, d.data)); rpWrite(); refreshPartMarks();
+    RP = rpFix(rpMerge(RP, d.data)); rpWrite(); refreshPartMarks(); modeRender();
     if (story && rpCtx) { const st = RP.s[story.id]; if (st && st.r) { let n = 0, u = 0; rpCtx.units.forEach((x, i) => { if (bmHas(st.r, i)) { n++; u += x; } }); if (!story._full) { st.n = n; st.u = u; } } }
     rpRender(); hmContinueRender();
   }).catch(e => { if (/not found|404/i.test(String(e && e.message))) rpSyncOff = true; else rpDirty = true; });

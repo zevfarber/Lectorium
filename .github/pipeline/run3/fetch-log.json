@@ -6900,5 +6900,159 @@
   "status": 200,
   "bytes": 115301,
   "sha256": "34fa8a3ff2b37ef8f3ff410979501564aab0d40ff170b1f6b6ec1a83e58f84f9"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T17:42:34Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T17:42:35Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T17:42:36Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/metadata/epicgilgamish0000rcam",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-epicgilgamish0000rcam.json",
+  "at": "2026-12-08T17:42:39Z",
+  "status": 200,
+  "bytes": 38952,
+  "sha256": "dc6239e968a223d1644b0800d30581e57b1f1a12e759bcc5088a64c64b0599c6"
+ },
+ {
+  "url": "https://archive.org/metadata/assyrischbabylo00jensgoog",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-assyrischbabylo00jensgoog.json",
+  "at": "2026-12-08T17:42:40Z",
+  "status": 200,
+  "bytes": 117354,
+  "sha256": "224d30ab23afbfd9f9a2f2c6a429bd46ae0bc53d27ea0a27c4c0fd2553e8cdd6"
+ },
+ {
+  "url": "https://archive.org/metadata/oldbabylonianver00jast",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-oldbabylonianver00jast.json",
+  "at": "2026-12-08T17:42:42Z",
+  "status": 200,
+  "bytes": 31622,
+  "sha256": "7585e970c08dbb80c51f9914882b04b6844b368e53ec4d67939e16d3938d3320"
+ },
+ {
+  "url": "https://archive.org/metadata/tontafeln-von-el-amarna",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-tontafeln-von-el-amarna.json",
+  "at": "2026-12-08T17:42:43Z",
+  "status": 200,
+  "bytes": 6466,
+  "sha256": "577128ce27a93a1a6ea45cef5128d5ad8bc3fe5bde98ed524853b565cbf33ae3"
+ },
+ {
+  "url": "https://archive.org/metadata/amarna-plates",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-amarna-plates.json",
+  "at": "2026-12-08T17:42:50Z",
+  "status": 200,
+  "bytes": 7540,
+  "sha256": "95ed22df34fac74f00f131959831ac03c98c1ef855f223d498a9f24ee97781a8"
+ },
+ {
+  "url": "https://archive.org/metadata/hebrewdelugestor00clayuoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-hebrewdelugestor00clayuoft.json",
+  "at": "2026-12-08T17:42:52Z",
+  "status": 200,
+  "bytes": 28455,
+  "sha256": "26284cb3f39dfcd347272eaee3ca908218dc84d591882f04927232b32c164e9b"
+ },
+ {
+  "url": "https://archive.org/metadata/prisse-papyrus-instruction-of-ptahhotep-1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-prisse-papyrus-instruction-of-ptahhotep-1.json",
+  "at": "2026-12-08T17:42:54Z",
+  "status": 200,
+  "bytes": 5312,
+  "sha256": "e90da8ba0ab0a11551f46056bb26b7918844452ab0cf371d8381f50cbf76e4a8"
+ },
+ {
+  "url": "https://archive.org/metadata/the-seven-tablets-of-creation.-vol.-1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-the-seven-tablets-of-creation.-vol.-1.json",
+  "at": "2026-12-08T17:42:55Z",
+  "status": 200,
+  "bytes": 7747,
+  "sha256": "995d9809f31037c3a83d7893c12dc2a539a03be517c95e5ac1be5555a5020c19"
+ },
+ {
+  "url": "https://archive.org/metadata/luzac-vol.-12",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-luzac-vol.-12.json",
+  "at": "2026-12-08T17:42:57Z",
+  "status": 200,
+  "bytes": 6733,
+  "sha256": "45c11797d137ce97e848a799c4182d4dce18f817efd3e063b1cc1d0da3403bc4"
+ },
+ {
+  "url": "https://archive.org/metadata/isbn_9781112071812",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-isbn_9781112071812.json",
+  "at": "2026-12-08T17:42:58Z",
+  "status": 200,
+  "bytes": 44364,
+  "sha256": "b98c0bb84299d2dec8324a5d0809dec5556fae78d9176170421ed49de7dcb0fc"
+ },
+ {
+  "url": "https://archive.org/metadata/ashurversionofse00luck",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-ashurversionofse00luck.json",
+  "at": "2026-12-08T17:42:59Z",
+  "status": 200,
+  "bytes": 13517,
+  "sha256": "ebaacfddddb8c89cd4e14a4257cb7279ded97eebf1a89a1348ec67cf78d3042e"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sinouhit+OR+sinouh%C3%AEt+OR+sanehat+OR+%22sa-nehat%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-maspero-sinouhit.json",
+  "at": "2026-12-08T17:43:07Z",
+  "status": 200,
+  "bytes": 769,
+  "sha256": "0d486a8c5f38a993510057507bac5f075b188fbe771cf49f5f395aba35d93240"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamesch+OR+gilgamish+OR+izdubar+OR+nimrod%29+AND+date%3A%5B1800-01-01+TO+1931-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamesh-pre1930.json",
+  "at": "2026-12-08T17:43:08Z",
+  "status": 200,
+  "bytes": 11773,
+  "sha256": "5807aff0c6778947f08a66cecb5a0e6a60b1ad48eb1baf8977fb0783a655f589"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28select+papyri+hieratic%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-select-papyri.json",
+  "at": "2026-12-08T17:43:10Z",
+  "status": 200,
+  "bytes": 502,
+  "sha256": "5305d5ccae0587af35f7203e289d63ca6379667cf6a4d8ae2c451b89e6081032"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sumerian+epic+paradise+flood%29+AND+creator%3A%28langdon%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-langdon-sumerian-epic.json",
+  "at": "2026-12-08T17:43:11Z",
+  "status": 200,
+  "bytes": 1014,
+  "sha256": "33bbea7a2d9fc08268d4bc49ea6a90cfc24ce19828315be542bae7eb6651e173"
+ },
+ {
+  "url": "https://zenodo.org/records/2381923/files/article.pdf?download=1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/devaud-zenodo-article.pdf",
+  "at": "2026-12-08T17:43:13Z",
+  "status": 200,
+  "bytes": 537814,
+  "sha256": "3fb9187da579a2c9544d25e735b0bacdb9e8acbaf9a9dd6d11ae73337af2e558"
+ },
+ {
+  "url": "https://catalog.hathitrust.org/api/volumes/full/recordnumber/011984054.json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-ltmr.json",
+  "at": "2026-12-08T17:43:16Z",
+  "status": 200,
+  "bytes": 4558,
+  "sha256": "0caa0da18438d75a15184542a0d6c8e1fa9ddbb175a323b1f34543805a48fae5"
  }
 ]

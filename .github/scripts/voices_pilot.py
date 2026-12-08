@@ -65,7 +65,10 @@ def text_layer(sid, n, key="t"):
 
 
 def prompt(convention):
-    return ("Read the following aloud slowly and clearly, like a scholar reading an ancient text to students. "
+    # 2026-12-08: was "slowly and clearly, like a scholar reading to students"; Zev found the result very slow
+    # and unnatural (Bardo). Now: a fluent, natural pace, as by someone who reads the language every day.
+    return ("Read the following aloud at a natural, fluent pace, like someone who reads this language every day "
+            "and is reading it to a friend: not slow, not over-articulated, with natural rhythm and phrasing. "
             "Pronounce it exactly as written, following this convention: " + convention +
             " Do not translate it, do not add anything, and read every word.\n\n")
 

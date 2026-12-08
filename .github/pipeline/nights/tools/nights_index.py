@@ -194,7 +194,14 @@ def find_markers(lines):
     for i, (_ref, t) in enumerate(lines):
         text_parts.append(t)
         owner.extend([i] * (len(t) + 1))  # +1 for the space joiner
-    text = " ".join(text_parts)
+    raw = " ".join(text_parts)
+    # Match on a mark-free copy of the text (P1165L10 prints الليلَة … والعشرَون with fatḥa
+    # strokes, 2026-12-08), keeping a map back to the raw offsets so refs and the ordinal
+    # as read stay exactly as archived.
+    keep = [k for k, ch in enumerate(raw) if not _DIACRITICS.match(ch)]
+    text = "".join(raw[k] for k in keep)
+    owner = [owner[k] for k in keep]
+    rawo = lambda m: raw[keep[m.start("o")]:keep[m.end("o") - 1] + 1].strip()
 
     found = []
     m = FIRST.search(text)
@@ -203,10 +210,10 @@ def find_markers(lines):
     for m in MARKER.finditer(text):
         # anchor on الليلة, which is the line a reader would see the night begin on
         # (P545L06 prints the misprint الميلة, so anchor on the matched word itself)
-        found.append((owner[m.start("w")], m.group("o").strip()))
+        found.append((owner[m.start("w")], rawo(m)))
     for m in MARKER_BARE.finditer(text):
         if ordinal_number(m.group("o").strip()) is not None:
-            found.append((owner[m.start("o")], m.group("o").strip()))
+            found.append((owner[m.start("o")], rawo(m)))
 
     found.sort(key=lambda p: p[0])
     deduped = []

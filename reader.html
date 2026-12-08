@@ -1256,6 +1256,12 @@ function simplifyConfig(story){
   if (story.script === 'hangul' && story.sentences.some(x => Array.isArray(x.mt)))
     return { label: 'ᄒᆞ→하', labelOn: '하→ᄒᆞ', title: 'Modern spelling — each word as Korean is spelled today, instead of the 1910s woodblock’s spelling with the old letter ㆍ',
              titleOn: 'Printed spelling — back to the woodblock’s own letters', stateKey: 'modernKO', fn: x => x };
+  // Russian (Afanasyev, 2026-12-08): mt carries the post-1918 spelling of every word. Most of the change is
+  // letter for letter (ѣ→е, і→и, ѳ→ф, final ъ dropped), but some is not (-аго→-ого, -ыя→-ые, ея→её, безъ→бес-),
+  // so it is stored per word, like Korean, never computed. Off = the edition's own pre-reform letters.
+  if (story.language === 'Russian' && story.sentences.some(x => Array.isArray(x.mt)))
+    return { label: 'ѣ→е', labelOn: 'е→ѣ', title: 'Modern spelling — each word as Russian has been spelled since 1918 (ѣ→е, і→и, final ъ dropped)',
+             titleOn: 'Old spelling — back to the edition\u2019s own pre-1918 letters', stateKey: 'modernRU', fn: x => x };
   if (story.sentences.some(x => Array.isArray(x.mt)))
     return { label: 'ꜩ→tz', labelOn: 'tz→ꜩ', title: 'Modern letters — the words in today\u2019s K\u2019iche\u2019 alphabet instead of the manuscript\u2019s colonial spelling (ꜩ ꜯ ꜭ ꜫ, v, z, h, c/qu)',
              titleOn: 'Manuscript letters — back to Ximénez\u2019s spelling as written', stateKey: 'modernKI', fn: x => x };

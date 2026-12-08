@@ -52,6 +52,10 @@ VOICES = {
     # audio/<id>/voice.txt; pin it here afterwards, once Zev has heard it.
     "ko-KR": {"name": "", "lang": "ko-KR", "espeak": "ko",
               "candidates": ["ko-KR-Chirp3-HD-Achernar", "ko-KR-Wavenet-A"]},
+    # Russian (Afanasyev's tales, 2026-12-08): one established voice for every tale. Google offers no
+    # Chirp-HD (gen 2) Russian voice, so the Chirp 3 HD female voice used for Chinese and Arabic. The
+    # voice reads each unit's `say`, the post-1918 spelling (no voice reads ѣ, і or final ъ reliably).
+    "ru-RU": {"name": "ru-RU-Chirp3-HD-Achernar", "lang": "ru-RU", "espeak": "ru"},
 }
 
 # Languages with no Google voice and no browser voice (langCode null) that are read by another

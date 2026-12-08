@@ -1,0 +1,98 @@
+# Afanasyev, *Народныя русскія сказки*: conventions for every tale
+
+The pilot `kolobok.json` (repository root; draft in `drafts/kolobok/`) follows these rules and is the
+model of shape, register and depth. **Read it before drafting.** Decided 2026-12-08 (pilot thread
+"Add Afanasyev's Russian fairy tales").
+
+## Edition and text
+
+- Text = the **first edition**, *Народныя русскія сказки*, ed. A. N. Afanasyev, 8 parts (выпуски),
+  Moscow 1855–63. Public domain everywhere. The early parts were reprinted inside the run of the first
+  edition; we read whichever printing our scan is, and the tale's `source` line names it exactly
+  (part, printing, publisher, year, tale number, pages, scan). Part IV = 2nd printing (изданіе 2-е
+  К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860: `source/raw/narodnyiarusski02afangoog.pdf`
+  (Parts IV and V; PDF page = printed page + 5 in Part IV).
+- **Never** take the words from the OCR text (`*_djvu.txt`), Wikisource, or any modern edition (the
+  1984 Nauka edition on Wikisource is modern-spelled and editorially re-punctuated). The OCR is only a
+  finding aid. The text is read **letter by letter from the page images** (`pdftoppm -r 400`), and
+  established in `source/<id>.txt` (format below) before any drafting.
+- Spelling is kept exactly as printed: ѣ, і, ѳ, ѵ, the final ъ, -аго/-ыя endings, the printer's stress
+  marks (á, ò, ѝ: keep acute or grave as printed), «» and — as printed, capitals as printed (dialogue
+  often starts lower-case after «). Normalise only typographic spacing (`поскреби ,` → `поскреби,`;
+  `! . . .` → `!...`).
+- **Misprints** (README rule 5b): the transcription in `source/<id>.txt` keeps the print; the
+  correction goes in `emend.json` (`{"id", "print", "read", "page", "note"}`, `print` unique in the
+  tale), and the unit's `n` opens with `The print has «X», a misprint for «Y», corrected here.` A
+  doubtful reading is not a misprint: keep the print and say so in the note.
+- **Afanasyev's footnotes** (his glosses of dialect words, e.g. колобокъ, коробъ, сусѣкъ) are not in `t`
+  (footnote markers are left out). Record each as `@footnote` in the source file; its content goes into
+  the `n` of the first unit holding that word, attributed: "Afanasyev's own footnote: …".
+- The collector's line at the end of a tale (`(Записана въ … губерніи …)`) is a unit of its own, last,
+  `p: true`, translated, with a note on the place and the collector.
+- Afanasyev's numbered variants (а, б, в …) of one tale number: one part per number while it stays
+  under ~90 units; otherwise one part per variant, ids `<slug>-a`, `<slug>-b`, …
+
+## Source file format (`source/<id>.txt`)
+
+`#` lines are comments (say which scan and PDF pages); `@title КОЛОБОКЪ` as printed; `@footnote <n>
+<word as in the text> | <footnote text as printed>`; then the tale: one line per printed paragraph,
+paragraphs separated by a blank line; each verse line starts with `| ` (a verse block belongs to the
+paragraph above it). `parts.json` pins `sha256` of the text blocks (`afa_lib.source_sha`).
+
+## Units
+
+- Prose: the sentence, cut at the print's own punctuation. Split a reply from its speech tag only where
+  the print starts a new speaker (as in the pilot); keep units under ~60 words.
+- Verse (songs, rhymed formulas): one stanza or block = one unit, `t` lines joined with `\n`; `l` keeps
+  exactly the same number of lines; `i` should too.
+- The build sets `p`, `v`, `mt`, `say`, `tr`, `wordSay`, `wordClips`: the drafter never writes them.
+
+## Modern spelling (`mt`) and the voice (`say`)
+
+- `mt` = each printed word in post-1918 spelling, produced by `afa_lib.modern`: ѣ→е, і→и, ѳ→ф, ѵ→и,
+  final ъ dropped, printed stress marks become acute. Everything that is not letter-for-letter goes in
+  `mt-overrides.json` (printed form lowercased → modern form): ё where it is said (ушелъ→ушёл,
+  еще→ещё, наберется→наберётся), -ён after hushers in participles (мѣшонъ→мешён), -аго→-ого/-его,
+  -ыя/-ія→-ые/-ие in adjectives, ея→её, онѣ→они, однѣ→одни, приставки на з/с (разсказъ→рассказ),
+  modern word joining (съ-дуру→сдуру, ту-же→ту же). One override serves every tale: check the file
+  before adding.
+- `mt` changes **spelling only**, never grammar or dialect: старухою, сѣрой→серой, хорошенькой stay
+  as they are (the notes explain them).
+- `say` (what the voice reads) = the modern spelling without stress marks, one token per printed token.
+- `tr` = scholarly romanisation of the modern spelling (ž š č x c šč ʺ y ʹ è ju ja ë j), as a line
+  under the text (`trStyle: "line"`).
+- Pronunciation convention: standard modern Russian (Moscow norm). Voice: Google
+  `ru-RU-Chirp3-HD-Achernar` for every tale (`.github/scripts/build_audio.py`, `VOICES["ru-RU"]`).
+
+## Translation
+
+- `l` literal: follows the Russian word order where English can bear it; shows aspect (‘will-eat-up’,
+  ‘struck-up’), the dative and genitive relations, diminutives (‘little-window’), never gibberish.
+- `i` idiomatic: real English with the warmth and rhythm of a told tale; lightly old-fashioned where
+  the tale is, never childish, never cute. Keep the repetitions: they are the form of these tales.
+- Never bowdlerize: the tales are often coarse or cruel; translate what is there.
+- Fixed epithets get one house rendering each, kept every time: косой заяцъ ‘squint-eyed hare’, сѣрой
+  волкъ ‘grey wolf’, косолапый медвѣдь ‘club-foot’ (the bear), лиса ‘the fox’ (she); колобокъ stays
+  ‘kolobok’ in `i`. Formulas: Жилъ-былъ ‘Once there lived’; только … его и видѣлъ ‘that was the last …
+  saw of it’; жить-поживать да добра наживать ‘lived and prospered’. Add each new one here.
+- Sole-source rule: no published English translation of these tales is opened or recalled for
+  wording (many exist: Magnolia, Guterman, Ralston, Haney…). An English sentence that arrives fully
+  formed is rebuilt from the Russian. Before publishing a famous tale, check the songs and refrains for
+  a distinctive echo of a known version and rephrase it.
+
+## Notes (`n`)
+
+At Role 1 depth: what this reader needs in order to read these words. Point at the recurring things
+with a "you will meet it constantly" flag the first few times (lively present tense, -то/-ка/-же
+particles, diminutives, aspect pairs, the dative of the person affected, the genitive after нѣтъ,
+doubled verbs полежалъ-полежалъ), the pre-1918 letters on first meeting in each tale (briefly),
+the peasant world (печь, лавка, сѣни, изба, сусѣкъ), and the folk forms (сѣрой, -ою). Not every unit
+needs one.
+
+## Glossary (`afanasyev-glossary.json`, shared by every tale)
+
+Key = the printed form lowercased (pre-1918 letters, printed accents). Entry:
+`<dictionary form in modern spelling, with stress> — <meaning>; (<parse>)`, under 260 characters,
+general to the form, never pinned to a passage. A form already in the glossary is broadened, never
+rewritten: in `gloss.json` put the old entry whole + " · " + the new reading under `"__broaden__"`.
+Coverage must be 100% (the build refuses otherwise).

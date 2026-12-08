@@ -60,6 +60,10 @@ def words(text):
         return [w for w in (re.sub("[וי]", "", x) for x in re.findall("[\u05D0-\u05EA]+", text)) if w]
     text = unicodedata.normalize("NFC", text.lower())
     text = re.sub(r"[\u2019'`\-\u2013\u2014]", " ", text)
+    if re.search("[\u0430-\u044f]", text):
+        # Russian (2026-12-08): Whisper writes ё or е as it pleases; the spoken layer is modern spelling.
+        text = unicodedata.normalize("NFC", unicodedata.normalize("NFD", text).replace("\u0301", "")).replace("\u0451", "\u0435")
+        return re.findall(r"[\u0430-\u044f]+", text)
     return re.findall(r"[a-z\u00e0-\u00f6\u00f8-\u00ff\u0153\u00e6]+", text)
 
 

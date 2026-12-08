@@ -135,6 +135,21 @@ def fill(g, S, where):
         if f in g: out[f] = g[f]
     return out
 
+# "Hittite words" setting (Zev, 2026-12-08): a word written with a word-sign, spelled as the Hittite word
+# it stands for, where both the word and its form here are known. A unit word may override with "hw".
+# Words not listed stay as written (LÚ-an, MUNUS-an: which Hittite word LÚ/MUNUS hide here is unsure).
+HIT_WORDS = {
+    "LUGAL-uš": "ḫaššuš",           # king, nom.
+    "LÚ.U₁₉.LU-aš": "antuḫšaš",     # person, nom.
+    "LÚ.U₁₉.LU-an": "antuḫšan",     # person, acc.
+    "URU-ri": "ḫappiri",            # town, dat.-loc.
+    "KUR": "utne",                  # land, nom.-acc.
+    "SAG.DU": "ḫaršar",             # head (= person), nom.-acc.
+    "ellam": "arawan",              # free (person), acc.
+    "A.ŠÀ": "kuera",                # field, nom.-acc.
+}
+
+
 def hammurabi_index():
     """Akkadian lemma -> first {id, ln} in the published Laws of Hammurabi (in reading order)."""
     man = json.load(open(os.path.join(ROOT, 'stories.json'), encoding='utf-8'))['stories']
@@ -185,6 +200,10 @@ def build(pid):
                         x['hmb'] = {'id': HM[a]['id'], 'ln': HM[a]['ln']}
                     xr.append(x)
                 ww['xr'] = xr
+            hw = w.get('hw') or HIT_WORDS.get(w['say'])
+            if not hw and glyphs and all(g['role'] == 'num' for g in glyphs):
+                hw = ' '.join(g['tr'] for g in glyphs if g.get('tr'))   # numbers as figures (4, 1 ME)
+            if hw: ww['hitRead'] = hw
             if w.get('nl'): ww['nl'] = True
             words.append(ww)
         # every word-sign must be explained

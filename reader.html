@@ -1224,6 +1224,8 @@ let plainMode = false;
 try { plainMode = localStorage.getItem('plainLetters') === '1'; } catch(e) {}
 /* three-state glyph scripts (Luwian etc.): sounded-signs mode — logograms show their value, not their label */
 let valMode = false;
+let hitMode = false;   // Hittite stories: words with word-signs spelled as the Hittite word (w.hitRead)
+try { hitMode = localStorage.getItem('hitMode') === '1'; } catch(e) {}
 try { valMode = localStorage.getItem('valMode') === '1'; } catch(e) {}
 /* Akkadian cuneiform: sign-names mode — each glyph shows WHICH sign it is (DU, U₂, ŠÀ), as distinct
    from the transliteration (what value it has in this word: du, u₂, A.ŠÀ). 2026-10-11. */
@@ -5500,7 +5502,7 @@ function buildWordReadable(w, wi){
     if (g.nl) row += LBRK;
     row += '<span class="stack ' + role + (g.lg ? ' lg-' + g.lg : '') + (g.rest ? ' rest' : '') + '" data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '"><span class="gl">' + escapeHtml(g.s || '') + '</span></span>';
   });
-  const say = w.say || w.reading || '';
+  const say = (hitMode && w.hitRead) || w.say || w.reading || '';
   return '<span class="word wordread" data-wi="' + wi + '" data-w="' + escapeHtml(key) + '"><span class="glyphrow">' + row + '</span><span class="wordsay">' + escapeHtml(say) + '</span></span>';
 }
 
@@ -7368,7 +7370,7 @@ function loadTrPref(){
 loadTrPref();
 function updateSpellSeg(){
   const seg = $('spellSeg'); if (!seg) return;
-  const st = plainMode ? 'read' : (nameMode ? 'name' : (valMode ? 'val' : 'sch'));
+  const st = hitMode ? 'hit' : plainMode ? 'read' : (nameMode ? 'name' : (valMode ? 'val' : 'sch'));
   seg.querySelectorAll('button[data-sp]').forEach(b => b.classList.toggle('active', b.dataset.sp === st));
 }
 function applyTr(){
@@ -7389,11 +7391,12 @@ $('trBtn').onclick = () => { hideTr = !hideTr; try { localStorage.setItem(trPref
 /* delegated: the segment's buttons are rebuilt per story (two-state ꜥnḫ|ankh, or three-state signs|sounds|words) */
 $('spellSeg').addEventListener('click', (ev) => {
   const b = ev.target.closest('button[data-sp]'); if (!b) return;
-  plainMode = (b.dataset.sp === 'read');
+  plainMode = (b.dataset.sp === 'read' || b.dataset.sp === 'hit');
+  hitMode = (b.dataset.sp === 'hit');
   valMode = (b.dataset.sp === 'val');
   nameMode = (b.dataset.sp === 'name');
   try { localStorage.setItem('egReadable', plainMode ? '1' : '0'); localStorage.setItem('valMode', valMode ? '1' : '0');
-        localStorage.setItem('nameMode', nameMode ? '1' : '0'); } catch(e) {}
+        localStorage.setItem('nameMode', nameMode ? '1' : '0'); localStorage.setItem('hitMode', hitMode ? '1' : '0'); } catch(e) {}
   updateSpellSeg();
   render();
   if (focusedIdx >= 0) focusSent(focusedIdx, false);
@@ -7698,7 +7701,8 @@ function loadStory(s){
     const hit = akk && /^Hittite/.test(s.language || '');
     if (sseg) sseg.innerHTML = hit
       ? '<button data-sp="sch" title="Sounds — what each sign is read as here: Hittite syllables lowercase (ták-ku), Sumerian word-signs in capitals (LUGAL), Akkadian word-signs in italic capitals (I-NA)">sounds</button>'
-        + '<button data-sp="read" title="Words — the signs joined into whole words, read like ordinary text (takku, LUGAL-uš)">words</button>'
+        + '<button data-sp="read" title="Words — the signs joined into words; word-signs stay in capitals with their small Hittite endings (takku, LUGAL-uš)">words</button>'
+        + '<button data-sp="hit" title="Hittite — whole Hittite words in Latin letters: a word-sign is replaced by the Hittite word it stands for, where that word is known (LUGAL-uš → ḫaššuš); the rest stay as written">Hittite</button>'
       : akk
       ? '<button data-sp="name" title="Signs — the name of each sign (DU, U₂, ŠÀ), whatever it stands for in this word">signs</button>'
         + '<button data-sp="sch" title="Transliteration — what each sign reads as here: syllables lowercase (a-du), Sumerian word-signs in capitals (A.ŠÀ)">transliteration</button>'
@@ -7723,6 +7727,7 @@ function loadStory(s){
             + '<button data-sp="read" title="Readable spelling (ankh)">ankh</button>');
     if (!hasVals || akk) valMode = false;
     if (!akk || hit) nameMode = false;
+    if (!hit) hitMode = false; else if (hitMode) plainMode = true;
     else { try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {} }
     if (rg) rg.style.display = 'inline-flex';
     pb.style.display = 'none';

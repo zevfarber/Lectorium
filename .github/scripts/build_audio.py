@@ -61,6 +61,10 @@ VOICES = {
 # the Devanagari converted to Kannada letters, which keeps every vowel as written. Alignment uses
 # espeak's Hindi voice, which reads the Devanagari of the page.
 LANGUAGE_VOICES = {
+    # Old Spanish (Cantar de mio Cid; Zev, 2026-12-08, by ear from audio-pilot/voices.html, option A): a
+    # modern Castilian voice reading the twelfth-century spelling as printed. It reads the medieval sibilants
+    # (ç, z, x, j) the modern way; Zev chose it knowing that. Alignment uses espeak's Spanish voice.
+    "Old Spanish": {"name": "es-ES-Chirp3-HD-Charon", "lang": "es-ES", "espeak": "es", "rate": 0.85},
     "Sanskrit": {"name": "kn-IN-Wavenet-B", "lang": "kn-IN", "espeak": "hi", "script": "knda", "rate": 0.8},
     # Geʿez (Kebra Nagast; Zev, 2026-11-01, by ear from audio-pilot/geez.html, Option A2): the Amharic
     # voice reading the Ethiopic letters as printed, i.e. the traditional Ethiopian church pronunciation,

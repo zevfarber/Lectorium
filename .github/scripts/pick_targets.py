@@ -17,14 +17,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wordre import sent_tokens
 
 VOICE_LANGS = {"de-DE", "fr-FR", "zh-CN", "ar-XA", "he-IL", "ko-KR"}   # keep in sync with build_audio.py VOICES
-VOICE_LANGUAGES = {"Sanskrit", "Ge'ez (Classical Ethiopic)"}   # keep in sync with build_audio.py LANGUAGE_VOICES (by "language", langCode null)
+VOICE_LANGUAGES = {"Sanskrit", "Ge'ez (Classical Ethiopic)", "Old Spanish"}   # keep in sync with build_audio.py LANGUAGE_VOICES (by "language", langCode null)
 # Languages read by a carrier voice under IPA pins (build_pinned.py PINNED). A language goes in
 # PINNED_AUTO once its pilot reading is approved; before that only an explicit dispatch builds it.
 PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
                "Latin",             # approved by ear 2026-10-04 (audio-pilot/latin.html, Voice A)
                "Old East Slavic",   # the proem's hand method (July 2026), automatic from 2026-10-04
                "Akkadian (Old Babylonian)",   # German carrier chosen by ear 2026-10-11 (Hammurabi)
-               "Old English"}       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Old English",       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Classical Tibetan"}  # German carrier chosen by ear 2026-12-08 (Bardo Thodol, voices.html A)
 _DISPATCH_OK = set()
 
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly

@@ -54,6 +54,11 @@ PINNED = {
     # (audio-pilot/beowulf.html): the American English carrier, which keeps true æ, back ɑ, long vowels,
     # the ea/eo diphthongs and geminates; measured bit-identical on the same input twice. Rate 0.85 and a
     # 350 ms pause at each verse-line end, as in the sample.
+    # Classical Tibetan (Bardo Thodol), added 2026-12-08: Zev chose option A of audio-pilot/voices.html, the
+    # German carrier reading per-word IPA pins made from each word's Lhasa-style `say` (tibetan_g2p.py).
+    # Words-model, as Akkadian.
+    "Classical Tibetan": {"module": "tibetan_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE",
+                          "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }

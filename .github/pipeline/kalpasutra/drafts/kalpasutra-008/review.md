@@ -107,3 +107,130 @@ units for §44, §45, §46, 46b prose, 46b verse, §§47–51).
   005. Kept.
 
 Totals: 2 major, 7 minor, 4 style.
+
+## Pass 2
+
+Re-checked all 45 units after pass 1, and every entry of gloss.json: 123 keys, 297 member entries and the
+`__broaden__`. Each entry was checked against the form's ending, the units' notes, the published glossary
+(source/forms.json: khattiya, āṇaṃdiya, sābhāviya, kalaṃbuya …) and Jacobi's glossary. The OCR was used to find each
+entry, and the scan to read it. Pages viewed: 132, 133, 134, 135, 138, 140, 146, 147, 148, 149, 150, 155, 159, 161,
+166, 167, 170 and 172.
+
+All 15 words the glosser marked "(not in Jacobi's glossary)" were looked up on the images. **14 of them are in his
+glossary**, mostly cited for exactly these sections:
+- taruṇa id. 42, 44 (p. 146)
+- sūra sūrya 39, 44 (p. 172)
+- kālāgaru kālāguru 32, 44 (p. 140)
+- parisiccamāṇa pariṣicyamāna 46 (p. 155)
+- māyā mātṛ, Nom. sing. 46 (p. 161)
+- asaṃbhaṃta a-sambhrānta 5, 47 (p. 133)
+- saṃlavamāṇa saṃlapat 50; °ī 47, 48 (p. 167)
+- abbhaṇunnāya abhyanujñāta 47 (p. 132)
+- bhadda bhadra, °āsana 5, 48 (p. 159)
+- vīsattha viśvasta 5, 48 (p. 166)
+- sāmi svāmin 49 (p. 170)
+- āṇaṃdiya ānandita 5, 15, 50 (p. 134)
+- ogiṇh. ava+√grah, °ai 50 (p. 138)
+- sāhāviya svābhāvika 50 (p. 170)
+
+Only kuṃjara is truly absent: it is not between kucchi and kujjā on p. 140.
+
+Edits were made by script: gloss entries addressed by key, index and field, with an assert on the old value; units
+by str.replace with single-occurrence asserts; `t` never touched. After editing:
+- both files parse;
+- the gloss key set equals novel-forms.json (123);
+- every key still has at least one entry per member, in order (297 entries);
+- the 45 units still tile the 10 blocks, and every `t` is identical to the draft.
+
+### Changes: gloss.json (form · member · severity · what was wrong · what was done)
+
+1. 15 entries · lemma, gloss · major · The 14 words listed above (16 entries, since saṃlav serves both saṃlavamāṇī
+   and saṃlavamāṇe), plus āloya in niccāloyaṃ ("not in Jacobi's glossary"), when Jacobi enters "āloya āloka … 44"
+   (p. 134). The OCR check had missed them. The false notes were removed; the Jacobi tags were added; the -ia stems
+   became -iya as in Jacobi and the published glossary (āṇaṃdiya, sāhāviya; khattie's khattia → khattiya, style). Two
+   useful facts were added where they belong: kālāguru printed kālāgaru in §32; sāhāviya spelt sābhāviya in §8. In
+   gaṃdhavvopavajjamāṇa the note now applies only to upavajjamāṇa: "gaṃdhavva gandharva 44" is in Jacobi.
+2. sāovabhogaṃ · sāa + uvabhoga · major · "the analysis is uncertain (the compound is not in Jacobi's glossary, which
+   has uvabhoga alone for this section)". Jacobi also enters "sāya sāta 44" (p. 170), and the entry now contradicted
+   the corrected unit 8 note. The lemma is now sāya (Jacobi), and the compound is named as a bahuvrīhi, "having the
+   enjoyment of pleasure".
+3. uttama-…-naha-ppaīvaṃ · ppaīva · major · "Jacobi paiva": he enters paīva, the same error that pass 2 of 007
+   corrected. "The compound is a bahuvrīhi, 'with a lamp of the sky'" also misread the phrase: the palace *is* the
+   lamp of the sky (unit 1, i "a lamp in the sky, shining with …"). Corrected, with acc. sg. masc. and the pp at the
+   seam.
+4. same · teya · minor · Lemma "Skt stambha, Jacobi" gave Jacobi's explanation as the Sanskrit equivalent. → Jacobi's
+   entry quoted as printed: "treya (stambha)".
+5. kaṇaga-…-samujjalaṃ · samujjala · minor · "Jacobi samujjyala" is an OCR garble of samujjvala. Tag simplified.
+6. īhāmiga-… · īhāmiga · minor · "wolf", stated flatly. Jacobi gives only Skt īhāmṛga. Hedged, as in unit 3.
+7. īhāmiga-… · citta; kālāguru-… · uddhuyābhirāma · minor · Both were called bahuvrīhis, but each compound is a
+   tatpuruṣa adjective ("variegated with patterns of …"; "delightful with the fragrance … wafted"). Relabelled, in the
+   style of 007 pass 2 (adjectival finals marked adj.).
+8. mahi-yala-paiṭṭhiyaṃ · paiṭṭhiya; aṇuppainnaṃ; payaṃtaṃ; aṃbaraṃ · minor · paiṭṭhiyaṃ was "acc. sg. neut.", but it
+   agrees with rāsiṃ, which is masc. aṇuppainnaṃ and payaṃtaṃ were "masc./neut.", but both belong to the fire, which
+   is masc. ambara was "masc./neut.", but it is neut. All corrected.
+9. dhārā-haya-kalaṃbu · kalaṃbu · minor · "Jacobi kalaṃbaya" is invented: his entry is kalaṃbuya 5 v.l., 8, 47. The
+   gloss "kadamba tree" became "kadamba (flower)", the first part of kalaṃbuya. In yaṃ, "neut." was dropped (as in
+   the published kalaṃbuyaṃ).
+10. kaṃtāhiṃ · kaṃta · minor · "Jacobi kamti": his kaṃti is kānti, "loveliness" (p. 139), a different word. Tag
+    removed.
+11. kula-kitti-/diṇa-/naṃdi-/jasa-/vivaddhaṇa-karaṃ · kara · minor · "Jacobi id.": Jacobi's "kara id." is kara,
+    "hand" (36, 59, see karayala). Tag removed in all five.
+12. ahīṇa-…-sarīraṃ · sarīra; māṇ’-…-aṃgaṃ · aṃga · minor · Both were labelled "acc. sg. neut.", but these are
+    bahuvrīhi finals agreeing with dārayaṃ, which is masc. Relabelled.
+13. eyārise, suviṇe, mahāyaso · lemma · minor · Jacobi's forms were misquoted: "etadṛśa" (he has etādṛśa, p. 138);
+    "suvina" (OCR); "Jacobi jasa" (he enters mahāyasa mahāyaśas 14, 46, p. 161). Corrected.
+14. dhārā-haya-nīva-…-kūve · caṃcumālaiya · minor · "a native word" was added to Jacobi's "(pulakita)". He gives Skt
+    cañcumālita and says nothing of deśya. Removed.
+15. jāl’-ujjalaṇaga · ujjalaṇaga · minor · It was tagged "Jacobi", but the word is cited in his notes ("ujjalaṇaga in
+    § 14"), not in his glossary. Said so.
+16. pulaga-… · pavāla, kakkeyaṇa; mahi-yala · yala; īhāmiga-… · vaṇalaya; aṇuppainnaṃ · style · Jacobi's own
+    headwords were added: prabāla, kakkeaṇa, mahiyala mahītala, vanalatā, and aṇupainna (under which he enters the
+    word).
+17. māṇ’-…-aṃgaṃ · ummāṇa, ppamāṇa · style · "(uncertain)" was replaced by Jacobi's note (weight; pramāṇa "length"),
+    and the pp at the seam is noted.
+18. niccaṃ; __broaden__ seyaṃ · style · niccaṃ is relabelled as an adverbial acc. sg. neut. The broaden entry now
+    says it is a different word: "also a different word, seya (Skt śveta; Jacobi): white (acc. sg. masc./neut.)". The
+    known gloss is seya = śreyas, and Jacobi has two separate entries (seya śveta 44; seyaṃ śreyas 21).
+
+### Changes: units.json (unit · field · severity · what was wrong · what was done)
+
+19. 9 · n · minor · "The Sanskrit equivalents are Jacobi's: … pavāla pravāla". Jacobi has prabāla 45 (p. 155). →
+    "pavāla prabāla (pravāla)".
+20. 14 · n · style · My pass-1 edit left a broken sentence ("Aṇuppainna, …, Jacobi's glossary, which enters it …,
+    takes as …"). Rewritten as "is taken by Jacobi's glossary … as Skt anuprakīrṇa".
+21. 20 · n · style · My pass-1 edit left two clauses joined by a semicolon after "a kadamba flower". Split into two
+    sentences.
+
+### Re-read of units.json
+
+The other pass-1 edits (units 1, 3, 6, 8, 19, 31, 37, 38, 41) read correctly and agree with the corrected glosses
+(īhāmiga, sāovabhoga, teya, kālāguru). No other slip was found. The pass-1 note in unit 23, "asaṃbhaṃta is new
+here", stands: Jacobi's glossary cites §5 for it, but §5's printed text has no asaṃbhaṃtāe (the citation must be to a
+reading in his apparatus), so in the text the word is new here.
+
+### Known forms
+
+All 107 known forms were checked against their uses here. Only seyaṃ needed broadening (item 18). The others cover
+their uses here, among them puṇa, sihiṃ, ime and subhe (acc. pl. masc.), jaṃ (acc. sg. fem.), taṃsi (loc.), ke,
+kallāṇe (nom. sg. masc.), se, te, eyam aṭṭhaṃ and the gerunds.
+
+### Considered and refused
+
+- Entries finer than the hyphen members (naha-ppaīvaṃ's mahāmaṇi split into mahā + maṇi; mahāraveṇaṃ;
+  mahāyaso; kula-diṇakaraṃ): a finer split, as in 007. Kept.
+- Contractions given as one combined entry (gaṃdhavvopavajjamāṇa, saddāṇunāiṇā, uddhuyābhirāmaṃ, bhaddāsaṇaṃsi,
+  sāovabhogaṃ): the 006/007 style. Kept.
+- "masc./neut." labels where the head noun allows only one gender but nothing else is wrong (e.g. aṃtaṃ, tuṃgaṃ,
+  pūrayaṃtaṃ): the published glossary uses the same form for general entries. Only the clearly wrong ones were
+  changed (item 8).
+- saṃlavamāṇī "pres. participle middle": the form is in -māṇa. Jacobi's equivalent saṃlapat is now in the lemma.
+  Kept.
+- Jacobi tags I could not read cleanly in the OCR and did not find on the pages viewed (maragaya, caṃdappaha,
+  acavala, naha, dīva): no contrary evidence, and the equivalents are regular. Kept.
+- vaggūhiṃ's lemma has no Sanskrit stem: Jacobi's headword is the form itself (vaggūhiṃ vāgbhis). Kept.
+- gāhā "nom. sg. fem." in usabha-gāhā: the word stands as a cited label, and the nominative is the natural reading.
+  Kept.
+- vaṇṇao's stem is given as vaṇṇaa: Jacobi's headword is the form vaṇṇao, and the published glossary uses -a stems
+  (aṃtia). Kept.
+
+Pass 2 totals: 3 major, 13 minor, 5 style (gloss: 3 major, 12 minor, 3 style; units: 1 minor, 2 style).

@@ -162,3 +162,10 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - §75.1 pʾd, §75.2 škst, §76.1 dndʾn, §77.2 kwn written as Haug spells them out, not as the settled word-signs (LGLE, TBLWNst, KKA, ŠTE). Decided meanwhile: follow Haug's letters.
 - Uncertain, published with (?): kīrā (§74.5, the kylʾ of §15.1), pursīd "consulted (sorcery)" (§76.8), burd (§77.8 pad nizārīh burd), rēš šud (§77.9).
 - Decided meanwhile: everything stays as published until someone who reads the type settles it.
+
+## arda-wiraz-025 (2026-12-08)
+- Part name: the established label said "menstruant" for chapter 83, but the text gives no menstrual sense (she eats nasā ī xwēš, as the witch of §35.2, for secretly eating meat and giving it to another). Decided meanwhile: name changed to "secret eater" in parts.json (hence plan.md and stories.json); the `# label:` line in the pinned source/established/arda-wiraz-025.txt left untouched so the pin holds.
+- Part 024 writes Srōš-ahlaw at §78.6, §80.5, §81.5 where Haug prints Srôsh-i yasharûbŏ; 025 (§84.4), 010 (§17.3) and 020 (§67.6) write Srōš ī ahlaw. Decided meanwhile: 024 left as published; open for a later tidy.
+- §82.1 čind(?) (cnd, italic in Haug; identical letters to čand before it) and zan-ē čand "a few women" against the singular that follows. Open.
+- §84.2 gazēnd "they bite" (gcnd) against Haug's sense of cutting; §86.2 sazdūn(?) scdwn. Open.
+- Decided meanwhile: everything stays as published until someone who reads the type settles it.

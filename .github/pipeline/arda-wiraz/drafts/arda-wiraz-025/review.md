@@ -53,3 +53,39 @@ Not defensible. Chapter 83 says only that the woman ate "her own nasā" (nasāy 
 - 86.1 `t` sazdūn vs sezdōn (the work reads Haug's sazd- as sezd elsewhere): refused. No form sezdōn is known to the reviewer; Haug's vowel kept and the note says so.
 - 84.2 rōdīgān unmarked: refused a (?). Haug's rûḍîkân, the letters, and Persian rūda agree on 'gut(s)'.
 - 82.1 `i` "the souls of a few women(?)" against the singular "this woman" of §82.2: refused a change. Consistent with §37.1; the (?) and the note cover it.
+
+## Pass 2
+
+Re-checked fresh: t/w counts (equal in all 17 units); every `w` group against Haug's Roman and spellings.json (all known words match a settled spelling; the one variant, dād YHBWNʾt in §84.2, follows Haug's yehabûnâḍ, as pass 1 accepted); grammar labels in every note; `l` word by word; `l` ↔ `i`; every § cross-reference checked against the established sentence and the earlier drafts (all 38 correct: §37.1, 66.2, 81.4, 65.3, 79.2, 26.5, 62.5, 58.6, 35.2, 38.2, 63.8, 69.9, 48.4, 56.1, 76.1, 76.2, 78.2, 17.3, 67.6, 41.2, 21.2, 3.22, 60.6, 78.7, 52.6, 60.7, 1.4, 16.2, 36.2, 78.5, 7.7 and the in-part ones); (?) marking; a four-word n-gram sweep of `l`, `i`, `n`, about and advisory against Haug's English (hits are only the work's standing formula "the soul of that wicked woman" and the house rendering "next-of-kin marriage", plus the one below). Page images n216 and n219 looked at (italic čind, the cnd groups of §82.1; Haug's italics in ch. 85). The about and advisory describe chapter 83 as secret eating, not menstruation; the 83.1 note mentions menstrual blood only to say why the word is left in its general sense: kept.
+
+### Changes
+
+| unit / entry | file · field | severity | what was wrong | what was done |
+|---|---|---|---|---|
+| 86.1 | units · i | minor | "a woman through whose body a … snake" keeps Haug's phrase ("through whose body a grievous snake"); "crawled" not in šud 'went'. | → "Then I saw the soul of a woman: a fierce(?) snake had gone up inside her body and come out at her mouth." |
+| 85.1 | units · i | style | "thrust" adds a force nihēnd 'they put' does not have. | → "and set her in a hot oven again". |
+| 86.1 | units · n | minor | sezdgōn cited as 'grim' without the mark the work gives it (§16.2 'grim(?)'). | → "'grim(?)'". |
+| čind | gloss | major | "past or present" contradicts the note (čind is no regular past of čīdan; its past is čīd); "pluck" echoes Haug's "plucked"; (?) sat on the meaning only. | → "čīdan, čīn- (?) — to pick, pull out (a doubtful form: not a regular past of the verb, which is čīd; perhaps written short for the present 3 pl. 'they pick'; or čand 'some' again)". |
+| rōγn | gloss | minor | Quoted the line's phrase (rōγn ī afyōn 'oil of opium'). | → "rōγn — oil, fat (noun)". |
+| kunēnd | gloss · __broaden__ | minor | Broadening quoted the line (pōst pad tan ul kunēnd …); the reading is uncertain and was not marked. | → old entry whole + " · to fit on, put on (with ul 'up': 'they fit (it) on over') (?)". |
+| u-š | gloss · __broaden__ | minor | Missing broadening: the base entry gives -š only as 'he/him/his'; here u-š is 'and by her' four times (§82.5, 83.5, 84.6, 85.7). | Added: old entry whole + " · and she, and by her, and her (the -š standing for a woman)". |
+| wināhīd | gloss | minor | (?) on the present stem, which is regular (wināh-); meaning gave 'wrecked' from our `i` rather than the word. | → "wināhīdan, wināh- — to harm, spoil; to sin against (past: 'harmed, spoiled'; the verb of wināh 'sin')". |
+| sazdūn | gloss | minor | Doubled (?) ("sazdūn(?) … grim (?) … doubtful"). | → "sazdūn (?) — fierce, grim (adjective; a doubtful word, perhaps akin to sezd 'violence' and sezdgōn 'grim')". |
+| rōdīgān | gloss | minor | Lemma marked (?) while the text (and pass 1) leave the word unmarked. | → "rōdīg — gut, bowel (noun; plural -ān, 'guts'; cf. Persian rūda)". |
+| gazēnd | gloss | style | Meaning narrower than the base entry for the same verb (gazīd: 'to bite, sting'); grammar "present" without person. | → "gazīdan, gaz- — to bite, sting (present 3 pl., 'they bite')". |
+| nihān | gloss | style | Wording tidied (nihān az as a construction, not a phrase from the line). | → "nihān — hidden, secret (adjective; with az, 'hidden from'; the adverb nihānīhā 'secretly' is made from it)". |
+
+Entries checked and kept: zahr, afyōn, tanūr, hu-xēm, duš-xēm (lemmas real, grammar right, general). Coverage: every form of `t` is either in glossary-base.json or in gloss.json; no form missing.
+
+Totals: major 1, minor 9, style 3.
+
+### Findings refused
+
+- Broaden pad for 'through' (§86.1 pad tan ul šud): refused, unnecessary; the base "in, at, on, by, with" reads correctly ('went up in the body').
+- Broaden xuft for 'lay with': refused; abāg … xuft 'slept with' is plain in English and §69.9 used it without a broadening.
+- Broaden ō for 'into' (§85.3), kē for 'on whom' (§85.1): refused; 'to' and 'whom' already cover them.
+- 82.5 `l` "her husband and master" matches Haug's English: refused; it is the literal gloss of šōy ud sālār ī xwēš and the work's rendering at §26.5, §62.5.
+- 86.4 `l`/about "next-of-kin marriage" matches Haug: refused; house rendering since part 006 (§7.7).
+- 83.1 note's sentence on menstrual blood: kept; it explains why the label's reading is not taken, and nowhere calls the chapter about menstruation.
+- 85.1 note does not mention that §85.2–85.3 are largely in Haug's italics (n219): not added; the note already marks the middle clause obscure, and Haug's italics are an open item of the work (conventions, Open 4).
+- Packet header still carries the old label "menstruant": out of this pass's files; the pinned label is for the publishing firing (pass 1 verdict).

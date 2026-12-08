@@ -26,11 +26,11 @@ used only to find the place and to check no word was skipped.
   ujjalābhirāmaṃ, dhārā (§47, §50), bhaddāsaṇaṃsi, suhāsaṇa, dīhāu, guṇovaveyaṃ, somākāraṃ.
 - Spaced hyphens are typesetting: closed up.
 - Line-end hyphens that split a word joined: saddāṇunāiṇā (saddāṇu-|nāiṇā; a contraction, sadda + aṇunāiṇā), kuṃjara,
-  saṃpunna, pūrayaṃtaṃ, aṃjaṇa, sassirīyāhiṃ (§47), abbhaṇunnāyā, asaṃbhaṃtāe, Devāṇuppie (§51, twice), bhoga-|lābho kept
-  (compound). Compound hyphens at line end kept: dippamāṇa-|sohaṃ, aṭṭha-|sahassa, muttā-|samujjalaṃ, nara-|magara,
+  saṃpunna, pūrayaṃtaṃ, aṃjaṇa, sassirīyāhiṃ (§47), abbhaṇunnāyā, asaṃbhaṃtāe, Devāṇuppie (§51, De-|vāṇuppie).
+  Compound hyphens at line end kept: dippamāṇa-|sohaṃ, aṭṭha-|sahassa, muttā-|samujjalaṃ, nara-|magara,
   dhūva-|vās’, lohiy’-|akkha, gagaṇa-|maṃḍal’, parisiccamāṇa-|niddhūma, joga-|juttehiṃ, jāl’-|ujjalaṇaga, harisa-|pulaiy’,
   jāva-|haya, samūsasiya-|roma, nīva-|surahi, buddhi-|vinnāṇeṇaṃ, mahura-|sassirīyahiṃ, kitti-|karaṃ, pāṇi-|pāyaṃ,
-  vaṃjaṇa-|guṇovaveyaṃ, savv’-|aṃga, addh’-|aṭṭhamāṇaṃ, ummukka-.
+  vaṃjaṇa-|guṇovaveyaṃ, savv’-|aṃga, addh’-|aṭṭhamāṇaṃ, bhoga-|lābho.
 - Reader's pen marks in the Wellcome copy dropped (an underline beneath aṃbaraṃ in §46, a stroke over eyārise in 46b, a
   mark in the left margin at §46).
 - Spellings kept as printed: puṇa (§45, not puṇo; §44 has puṇo); sayalam avi, annumannam iva, aturiyam acavalam (m before

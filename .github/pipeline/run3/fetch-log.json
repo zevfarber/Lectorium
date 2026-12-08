@@ -7742,5 +7742,37 @@
   "status": 200,
   "bytes": 18930,
   "sha256": "6e92008508d95d52bebd3aae211721b2a11a9ef943225e5e921a2158a3ccd014"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T21:44:50Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T21:44:51Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T21:44:52Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-08T21:44:54Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/keilschrifttexte-aus-boghazkoi-funftes-und-sechstes-heft/Keilschrifttexte%20aus%20Boghazkoi%20funftes%20und%20sechstes%20Heft.pdf",
+  "dest": ".github/pipeline/hittite-laws/source/raw/kbo-5-6-hrozny1921.pdf",
+  "at": "2026-12-08T21:44:56Z",
+  "status": 200,
+  "bytes": 6790046,
+  "sha256": "1022a77e1e030d9198c2c145cb612dc28bcdf7ba461496b7149e0dfc37043db0"
  }
 ]

@@ -7646,5 +7646,37 @@
   "status": 200,
   "bytes": 109885,
   "sha256": "770b1f8b72a7d169316783ad643042afda92be9b21a03ff053de0216f2a2a906"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T21:21:30Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T21:21:31Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T21:21:32Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-08T21:21:34Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusski02afangoog/narodnyiarusski02afangoog.pdf",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski02afangoog.pdf",
+  "at": "2026-12-08T21:21:46Z",
+  "status": 200,
+  "bytes": 12641190,
+  "sha256": "8b6e4bcc228062734e1c805675c33450f7c1754c75fdf12082102aed0d679ee7"
  }
 ]

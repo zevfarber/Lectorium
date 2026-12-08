@@ -7246,5 +7246,77 @@
   "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
   "at": "2026-12-08T17:57:00Z",
   "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T18:07:38Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T18:07:39Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T18:07:40Z",
+  "status": 404
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "at": "2026-12-08T18:07:48Z",
+  "status": 403
+ },
+ {
+  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
+  "at": "2026-12-08T18:07:49Z",
+  "status": 404
+ },
+ {
+  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
+  "at": "2026-12-08T18:07:52Z",
+  "status": 403
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
+  "at": "2026-12-08T18:07:53Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
+  "at": "2026-12-08T18:08:24Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22cuneiform+texts+from+babylonian+tablets%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=80&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-ct13.json",
+  "at": "2026-12-08T18:08:55Z",
+  "status": 200,
+  "bytes": 21785,
+  "sha256": "205df25c6297381f8248e9070882844c2ebcb05151933ca4e340eebd79361e4f"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22keilschrifttexte+aus+assur+religi%C3%B6sen+inhalts%22%29+OR+title%3A%28%22keilschrifttexte+aus+assur+religiosen+inhalts%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=80&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-kar.json",
+  "at": "2026-12-08T18:08:56Z",
+  "status": 200,
+  "bytes": 1167,
+  "sha256": "f5ce2aeadfebe316f5e0d9c5f59f757e0483c19060ba325bcf8f64400e0eb9cb"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=creator%3A%28ebeling%29+AND+date%3A%5B1900-01-01+TO+1930-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=80&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-ebeling.json",
+  "at": "2026-12-08T18:08:58Z",
+  "status": 200,
+  "bytes": 14059,
+  "sha256": "a1c7480cd99edc889140cfc2242612e2c52734ac7145a326ca66f9710c975f90"
  }
 ]

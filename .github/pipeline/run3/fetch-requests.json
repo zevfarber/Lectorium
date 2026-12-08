@@ -3356,5 +3356,15 @@
   "url": "https://archive.org/download/keilschrifttexte-aus-boghazkoi-funftes-und-sechstes-heft/Keilschrifttexte%20aus%20Boghazkoi%20funftes%20und%20sechstes%20Heft.pdf",
   "dest": ".github/pipeline/hittite-laws/source/raw/kbo-5-6-hrozny1921.pdf",
   "note": "KBo V-VI (Hrozný 1921): autograph copies of the Laws tablets (KBo VI 2, 3, ...)"
+ },
+ {
+  "url": "https://archive.org/download/codehittiteprove01hroz_0/codehittiteprove01hroz_0.pdf",
+  "dest": ".github/pipeline/hittite-laws/source/raw/hrozny1922-code-hittite-copy2.pdf",
+  "note": "second scan of Hrozný 1922: the first scan lacks printed pp. 2-3 (laws 1-4)"
+ },
+ {
+  "url": "https://archive.org/metadata/codehittiteprove01hroz_0",
+  "dest": ".github/pipeline/run3/probe/ia-codehittiteprove01hroz_0.json",
+  "note": ""
  }
 ]

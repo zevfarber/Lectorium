@@ -400,6 +400,10 @@ def main():
     # (build_pinned.py, 2026-09-28). Their langCode stays null, so they never reach VOICES.
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import build_pinned
+    import build_gemini
+    if not lc and story.get("language") in build_gemini.LANGUAGES:   # Gemini voice (2026-12-08)
+        build_gemini.main(sid)
+        return
     if not lc and story.get("language") in build_pinned.PINNED:
         build_pinned.main()
         return

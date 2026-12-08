@@ -165,7 +165,15 @@ def main():
     for i, s in enumerate(story["sentences"]):
         if words_model and s.get("words"):
             ws = s["words"]
-            spoken = [(j, (w.get("say") or "").strip()) for j, w in enumerate(ws)]
+            layer = os.environ.get("SAY_LAYER", "say")   # Middle Mongol (build_gemini.py): romanized half of `reading`
+
+            def _sp(w):
+                v = (w.get("say") or "").strip()
+                if not v and layer == "reading":
+                    v = (w.get("reading") or "").strip()
+                    v = v.split(" ", 1)[1] if " " in v else v
+                return v
+            spoken = [(j, _sp(w)) for j, w in enumerate(ws)]
             spoken = [(j, w) for j, w in spoken if w]
             try:
                 arr, D = align("%s/%d.mp3" % (adir, i), [("w", w, w) for _, w in spoken])

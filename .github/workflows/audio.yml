@@ -83,6 +83,7 @@ jobs:
         if: steps.targets.outputs.ids != ''
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set -e
           for id in ${{ steps.targets.outputs.ids }}; do

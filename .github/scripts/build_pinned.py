@@ -154,6 +154,8 @@ def month_cost(extra_voice=None, extra=0):
     for f in FAMILIES:
         used = u.get(f, {}).get(m, 0) + (extra if extra_voice and _family(extra_voice) == f else 0)
         total += max(0, used - FREE_CHARS[f]) * USD_PER_MILLION[f] / 1e6
+    # Gemini voice (build_gemini.py, 2026-12-08): counted in seconds of audio, about US$0.015 a minute
+    total += u.get("Gemini", {}).get(m, 0) * 0.00025
     return round(total, 2)
 
 

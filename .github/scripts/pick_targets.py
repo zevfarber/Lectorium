@@ -28,6 +28,8 @@ PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
 # Classical Tibetan (Bardo) is NOT automatic: Zev switched it to the Gemini voice on 2026-12-08, an hour after
 # choosing the German carrier (tibetan_g2p.py stays in build_pinned.PINNED for a dispatch by id only).
 _DISPATCH_OK = set()
+# Read by the Gemini voice (build_gemini.py LANGUAGES; keep in sync), chosen by phoneme check and Zev 2026-12-08.
+GEMINI_LANGUAGES = {"Classical Tibetan", "Middle Mongol", "Sumerian"}
 
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly
 # allowance, which holds only part of the backlog each month, so the sweep takes stories in the order
@@ -112,7 +114,7 @@ def story_id(path):
     if d.get("langCode") not in VOICE_LANGS:
         # Pinned-voice languages (build_pinned.py): picked on push, "missing" and the stale
         # check only once the language is in PINNED_AUTO; a dispatch by id always builds.
-        if d.get("langCode") or d.get("language") not in (PINNED_AUTO | _DISPATCH_OK | VOICE_LANGUAGES):
+        if d.get("langCode") or d.get("language") not in (PINNED_AUTO | _DISPATCH_OK | VOICE_LANGUAGES | GEMINI_LANGUAGES):
             return None
     return d.get("id") or None
 

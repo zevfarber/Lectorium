@@ -1,1 +1,2 @@
 virgil-024 — G. 3.294 'sonandum' has no mark at a section end; the build refuses a unit not ending at punctuation. Needs a '.' added to the source (rule 5) and virgil-024 re-pinned; reviewed drafts in drafts/virgil-024/.
+virgil-026 — G. 3.549 prints 'artes nocent quaesitaeque;' (words out of metrical order; no hexameter fits), so the validator's scansion gate cannot pass the line as printed and the build has no emend list for a corrected reading. See QUESTIONS.md 2026-12-08 (virgil-026).

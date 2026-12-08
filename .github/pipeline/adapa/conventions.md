@@ -1,0 +1,38 @@
+# Adapa — conventions
+
+The myth of Adapa, the sage of Eridu, who breaks the wing of the South Wind, is summoned to heaven, and on Ea's advice
+refuses the bread and water that Anu offers him — the bread and water of life — and so loses immortality for mankind.
+The text is the Amarna tablet (VAT 348 = EA 356), the only large piece of the myth: a copy made in Egypt in the 14th
+century BC, probably as a scribal exercise; red points between words mark word division (Knudtzon's raised °/*). The
+beginning of the story (Assyrian fragment A) and the end (fragments C, D) are not part of this work. Owner's choice,
+2026-12-08 (thread "Add new Akkadian and Egyptian texts").
+
+## Sources and the sole-source rule
+- Readings: J. A. Knudtzon, Die El-Amarna-Tafeln I (1915), no. 356 — his transliteration, established line by line.
+- Signs: O. Schroeder, VS XII (1915), no. 194 — his hand copy; the copy decides every sign.
+- Sense: Knudtzon's German translation, and Jensen's 1900 edition (Assyrisch-babylonische Mythen und Epen, KB VI/1, pp.
+  92–101, public domain) may be consulted for sense only, never wording. No modern edition or translation (Picchioni,
+  Izre'el, Foster, Dalley, Speiser…) is opened or recalled.
+- Knudtzon's readings are 1915 readings: keep his reading as the base, flag in the note where the sign on the copy allows
+  a different reading.
+
+## Data model
+As the Laws of Hammurabi and the King List (see ../hammurabi/conventions.md and ../king-list/conventions.md): unit
+`{ln, t, l, i, n, words[]}`, `numbering: "line"`; glyphs `{sign, role, tr, val?, nl?}`; `reading` academic (modern subscript
+indices, determinatives in braces {d}, hyphen-joined); `say` the conventional reconstructed Babylonian (long vowels marked).
+The Amarna red points are not shown as signs; the note mentions them the first time.
+
+## Damage
+Knudtzon's restorations [ ] are kept in `reading`; their glyphs are shipped and the note says what is restored. A wholly lost
+line is a gap unit with the LACUNA pseudo-sign. The left and right edges are broken throughout: never fill a gap Knudtzon
+leaves open.
+
+## Translation
+`l` structurally transparent, `i` real English, lightly formal. Names: Adapa, Ea, Anu, the South Wind (šūtu), Dumuzi (Tammuz in
+the note), Gizzida (Ningišzida in the note), Eridu. House renderings: akal mūti / mê mūti "bread of death / water of death";
+akal balāṭi / mê balāṭi "bread of life / water of life". Recurring grammar (the ventive -am/-nim, the Amarna spellings, the
+subjunctive -u) gets a full note the first time and a nudge after.
+
+## Voice
+No voice is chosen for this text: parts publish without audio (QUESTIONS.md). Hammurabi's voice (German carrier, Old
+Babylonian) can be extended to it when the owner says so.

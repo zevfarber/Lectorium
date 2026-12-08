@@ -1,0 +1,40 @@
+{
+ "work": "Adapa",
+ "source": "source/raw/knudtzon1915-vol1.pdf (EA 356, printed pp. 964–969; PDF page = printed page + 12); copy source/raw/schroeder1915-vs12.pdf (VS XII no. 194)",
+ "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I (Leipzig, 1915) no. 356 — archive.org item dieelamarnatafel01knud; O. Schroeder, Die Tontafeln von El-Amarna II (VS XII, Leipzig, 1915) — archive.org item tontafeln-von-el-amarna",
+ "boundaryRule": "Two parts: the obverse and the start of the reverse (lines 1–35), then the rest (36–71), where the tablet breaks off. Knudtzon numbers the lines continuously.",
+ "parts": [
+  {
+   "id": "adapa-01",
+   "seq": 1,
+   "name": "Adapa breaks the wing of the South Wind; Ea's counsel",
+   "cite": "lines 1–35",
+   "lines": [
+    1,
+    35
+   ],
+   "pages": [
+    964,
+    967
+   ],
+   "file": "adapa-01.json",
+   "status": "todo"
+  },
+  {
+   "id": "adapa-02",
+   "seq": 2,
+   "name": "Adapa before Anu: the bread and water of life",
+   "cite": "lines 36–71",
+   "lines": [
+    36,
+    71
+   ],
+   "pages": [
+    966,
+    969
+   ],
+   "file": "adapa-02.json",
+   "status": "todo"
+  }
+ ]
+}

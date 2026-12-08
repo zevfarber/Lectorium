@@ -7054,5 +7054,77 @@
   "status": 200,
   "bytes": 4558,
   "sha256": "0caa0da18438d75a15184542a0d6c8e1fa9ddbb175a323b1f34543805a48fae5"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T17:48:46Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T17:48:47Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T17:48:48Z",
+  "status": 404
+ },
+ {
+  "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/366/1/Le_Papyrus_Prisse.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/jequier1911-prisse.pdf",
+  "at": "2026-12-08T17:48:56Z",
+  "status": 200,
+  "bytes": 4575,
+  "sha256": "79343d0680e0e2c6ce387e8bb702c92b5526387d4c6806cda18621afb1a52173"
+ },
+ {
+  "url": "https://catalog.hathitrust.org/api/volumes/full/oclc/491250573.json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-devaud.json",
+  "at": "2026-12-08T17:48:58Z",
+  "status": 200,
+  "bytes": 31,
+  "sha256": "b27a6b4fc4013ac9ea8b2dc49379a517f9385f07c096e2ba41a8d54a135362c4"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=creator%3A%28virey%29+OR+creator%3A%28devaud%29+OR+title%3A%28papyrus+prisse%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-virey-devaud.json",
+  "at": "2026-12-08T17:48:59Z",
+  "status": 200,
+  "bytes": 11487,
+  "sha256": "44a1ad5a90b5f19e009d549a2aac3d3325b310247890ab7a055feec262065499"
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "at": "2026-12-08T17:49:01Z",
+  "status": 403
+ },
+ {
+  "url": "https://archive.org/metadata/lesmmoiresdesi00masp",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-lesmmoiresdesi00masp.json",
+  "at": "2026-12-08T17:49:02Z",
+  "status": 200,
+  "bytes": 52528,
+  "sha256": "7450c8008da1eb75105868826b3d03031c05f55e18b5b70dc520095f649f3ddf"
+ },
+ {
+  "url": "https://archive.org/metadata/BiEtud1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-BiEtud1.json",
+  "at": "2026-12-08T17:49:03Z",
+  "status": 200,
+  "bytes": 5300,
+  "sha256": "b15f263a00819d5a195c83db322bcdaa773edf2fedb4410924687d62159a2dd9"
+ },
+ {
+  "url": "https://archive.org/metadata/b33542958",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-b33542958.json",
+  "at": "2026-12-08T17:49:08Z",
+  "status": 200,
+  "bytes": 36691,
+  "sha256": "d0b84d56be7daf056cee2534622243a7a39ffbc706529eb5e14ba72d78603ceb"
  }
 ]

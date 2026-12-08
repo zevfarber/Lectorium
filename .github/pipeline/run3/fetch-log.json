@@ -7462,5 +7462,77 @@
   "status": 200,
   "bytes": 13834490,
   "sha256": "80a04dbefb9fbd8454bdc529dfd4d6a20cf629962c0055618f790880a87b7578"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T18:31:57Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T18:31:58Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T18:31:59Z",
+  "status": 404
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "at": "2026-12-08T18:32:02Z",
+  "status": 403
+ },
+ {
+  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
+  "at": "2026-12-08T18:32:03Z",
+  "status": 404
+ },
+ {
+  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
+  "at": "2026-12-08T18:32:08Z",
+  "status": 403
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
+  "at": "2026-12-08T18:32:09Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
+  "at": "2026-12-08T18:32:40Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=maximes%20de%20Ptahhotep&type=all",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-search-ptahhotep.html",
+  "at": "2026-12-08T18:33:11Z",
+  "status": 403
+ },
+ {
+  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=papyrus%20Prisse&type=all",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-search-prisse.html",
+  "at": "2026-12-08T18:33:12Z",
+  "status": 403
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3APtahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud-2.json",
+  "at": "2026-12-08T18:33:13Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes/AV8VAAAAYAAJ",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey-AV8V.json",
+  "at": "2026-12-08T18:33:44Z",
+  "error": "HTTP Error 429: Too Many Requests"
  }
 ]

@@ -27,7 +27,7 @@
 | virgil-021 | Georgics | G. III.1–94 | 94 | published |
 | virgil-022 | Georgics | G. III.95–178 | 84 | published |
 | virgil-023 | Georgics | G. III.179–283 | 105 | published |
-| virgil-024 | Georgics | G. III.284–383 | 100 | todo |
+| virgil-024 | Georgics | G. III.284–383 | 100 | blocked |
 | virgil-025 | Georgics | G. III.384–477 | 94 | todo |
 | virgil-026 | Georgics | G. III.478–566 | 89 | todo |
 | virgil-027 | Georgics | G. IV.1–115 | 115 | todo |

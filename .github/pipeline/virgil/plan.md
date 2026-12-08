@@ -1,6 +1,6 @@
 # Eclogues and Georgics — plan
 
-25 of 31 parts published. Each Eclogue is one part; the Georgics are cut at the Perseus sense sections.
+26 of 31 parts published. Each Eclogue is one part; the Georgics are cut at the Perseus sense sections.
 
 | part | work | cite | lines | status |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@
 | virgil-025 | Georgics | G. III.384–477 | 94 | published |
 | virgil-026 | Georgics | G. III.478–566 | 89 | blocked |
 | virgil-027 | Georgics | G. IV.1–115 | 115 | published |
-| virgil-028 | Georgics | G. IV.116–227 | 112 | todo |
+| virgil-028 | Georgics | G. IV.116–227 | 112 | published |
 | virgil-029 | Georgics | G. IV.228–332 | 105 | todo |
 | virgil-030 | Georgics | G. IV.333–452 | 120 | todo |
 | virgil-031 | Georgics | G. IV.453–566 | 114 | todo |

@@ -352,8 +352,8 @@
     "sent": "ˈtakʊ lʊ an ˈnaʃma ˈmʊnʊs an ʃʊˈlanats kʊˈɪʃkɪ kʊˈɛntsɪ ˈapun ˈarnʊtsɪ ʊ ˈlɪmʊ ˈsagdʊ ˈpaːɪ lʊ ˈnakʊ ˈmʊnʊs ˈnakʊ parˈnaʃɛa ʃʊwaːˈɪtsɪ ˈtakʊ ɪr an ˈnaʃma ˈgemɛ an ʃʊˈlanats kʊˈɪʃkɪ kʊˈɛntsɪ ˈapun ˈarnʊtsɪ ʊ mɪn ˈsagdʊ ˈpaːɪ lʊ ˈnakʊ ˈmʊnʊs ˈnakʊ parˈnaʃɛa ʃʊwaːˈɪtsɪ ˈtakʊ lʊ an ˈnaʃma ˈmʊnʊs an ˈɛlam ˈwalxtsɪ kʊˈɪʃkɪ naʃ ˈakɪ kɛˈʃarʃɪʃ ˈwaʃtaɪ ˈapun ˈarnʊtsɪ ʊ mɪn ˈsagdʊ ˈpaːɪ parˈnaʃɛa ʃʊwaːˈɪtsɪ",
     "ok": true,
     "phones": {
-     "heard": "t a k o l o a n n a ʃ m a m o n o s a n ʃ o l a n a ts s k o i ʃ k i k o e n ts e a p uː n a n o ts i o l i m o s a ɡ d o p a i l u v o n a k o m o n o s n a k o p a n a ʃ e ʃ u w i ts i t a k o e a n n a ʃ m a ɡ i m e n ʃ u l a n a ts k o i ʃ k i k o e n ts e a p n a n o ts i o m i n s a ɡ d o p a l o n a k o m u n o s n a k o p a n a ʃ e r a ʃ u a ts e t a k o l o a n n a ʃ m a m uː n o s a n e l a m w a l x ts i k o j ʃ k i n a ʃ a k e k e ʃ a ʃ e ʃ w a ʃ t aɪ a p uː n a n o i o m i n s a ɡ d o p a j p a n a ʃ e a ʃ u w a i ts e",
-     "accuracy": 0.775,
+     "heard": "t a k o l o a n n a ʃ m a m o n o s a n ʃ o l a n a ts s k o i ʃ k i k o e n ts e a p uː n a n o ts i o l i m o s a ɡ d o p a i l u v o n a k o m o n o s n a k o p a n a ʃ e ʃ u w a i ts i t a k o e a n n a ʃ m a ɡ i m e n ʃ u l a n a ts k o i ʃ k i k o e n ts e a p n a n o ts i o m i n s a ɡ d o p a l o n a k o m u n o s n a k o p a n a ʃ e r a ʃ u a ts e t a k o l o a n n a ʃ m a m uː n o s a n e l a m w a l x ts i k o j ʃ k i n a ʃ a k e k e ʃ a ʃ e ʃ w a ʃ t aɪ a p uː n a n o i o m i n s a ɡ d o p a j p a n a ʃ e a ʃ u w a i ts e",
+     "accuracy": 0.779,
      "key": [
       30,
       31
@@ -364,11 +364,22 @@
     }
    },
    "B": {
-    "label": "Gemini voice",
-    "ok": false,
-    "error": "not made"
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "takku LÚ an našma MUNUS an šullannaz kuiški kuenzi apūn arnuzi u limmu SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku ÌR an našma GÉME an šullannaz kuiški kuenzi apūn arnuzi u min SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku LÚ an našma MUNUS an ellam walḫzi kuiški naš aki keššaršiš waštai apūn arnuzi u min SAG.DU pāi parnaššea šuwāizzi",
+    "phones": {
+     "heard": "t a k u l u a n a ʃ m a m u n u s a n ʃ u l a n a s k y i ʃ k i k w e n ts i a p u n a r n u ts i u l i m u s a ɡ d u p aɪ l uː n a k u m u n u s n a k u p a r n a ʃ e a ʃ u w aɪ ts i t a k u i r a n n a ʃ m a ɡ e m e a n ʃ u l a n a s k u i ʃ k i k w e n ts i a p u n a r n u ts i u m n s a ɡ d u p aɪ l uː n a k u m u n u s n a k u p a r n a ʃ e a ʃ u w aɪ ts i t a k u l u a n n a ʃ m a m u n u s a n e l l a m w a l x s i k i ʃ k i n a ʃ a k i k e ʃ a r ʃ i ʃ v a ʃ t aɪ a p u n a r n u ts i u m i n s a ɡ d u p aɪ t a r n a ʃ e a ʃ u w aɪ ts i",
+     "accuracy": 0.959,
+     "key": [
+      28,
+      31
+     ],
+     "missed": [
+      "ʦ"
+     ]
+    }
    },
-   "score": "Machine check (sounds heard as intended): A 77%, distinctive sounds 30 of 31."
+   "score": "Machine check (sounds heard as intended): A 78%, distinctive sounds 30 of 31; B 96%, distinctive sounds 28 of 31. Best: B."
   },
   {
    "id": "king-list",

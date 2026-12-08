@@ -1,0 +1,223 @@
+{
+ "works": [
+  {
+   "id": "cid",
+   "title": "Cantar de mio Cid",
+   "language": "Old Spanish",
+   "story": "cid-tiradas-01-04",
+   "convention": "reconstructed twelfth-century Castilian: ç as ts, z as dz, single s between vowels as z, x as sh, j and g before e or i as the s in 'measure', initial f pronounced, v distinct from b.",
+   "shown": "De los sos ojos tan fuertemientre llorando, tornava la cabeça i estávalos catando.\nVío puertas abiertas e uços sin cañados, alcándaras vázias sin pielles e sin mantos e sin falcones e sin adtores mudados.\nSospiró mio Çid, ca mucho avié grandes cuidados.",
+   "en": "Weeping hard from his eyes, he turned his head and gazed back at them. He saw gates standing open and doors without their locks, the perches empty of fur cloaks and mantles, of falcons and of moulted goshawks. My Cid sighed, for heavy cares weighed upon him.",
+   "A": {
+    "label": "Modern Spanish voice reading the old spelling as printed",
+    "voice": "es-ES-Chirp3-HD-Charon",
+    "sent": "De los sos ojos tan fuertemientre llorando, tornava la cabeça i estávalos catando. Vío puertas abiertas e uços sin cañados, alcándaras vázias sin pielles e sin mantos e sin falcones e sin adtores mudados. Sospiró mio Çid, ca mucho avié grandes cuidados.",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "De los sos ojos tan fuertemientre llorando, tornava la cabeça i estávalos catando. Vío puertas abiertas e uços sin cañados, alcándaras vázias sin pielles e sin mantos e sin falcones e sin adtores mudados. Sospiró mio Çid, ca mucho avié grandes cuidados."
+   }
+  },
+  {
+   "id": "mabinogi",
+   "title": "Pedeir Keinc y Mabinogi",
+   "language": "Middle Welsh",
+   "story": "mabinogi-001",
+   "convention": "Middle Welsh read in modern Welsh sounds, but with the medieval spelling resolved: u between vowels or at the start of a mutated word is v or f, single d after a vowel is dd (as th in 'this'), k is c, y as in modern Welsh.",
+   "shown": "Pwyll Pendeuic Dyuet a oed yn arglwyd ar seith cantref Dyuet.\nA threigylgweith yd oed yn Arberth, prif lys idaw, a dyuot yn y uryt ac yn y uedwl uynet y hela.\nSef kyueir o'y gyuoeth a uynnei y hela, Glynn Cuch.",
+   "en": "Pwyll, Prince of Dyfed, was lord over the seven cantrefs of Dyfed. And once he was at Arberth, his chief court, and it came into his mind and his thought to go hunting. The part of his realm he wanted to hunt was Glyn Cuch.",
+   "A": {
+    "label": "Modern Welsh voice reading the medieval spelling as printed",
+    "ok": false,
+    "error": "HTTP Error 400: Bad Request"
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Pwyll Pendeuic Dyuet a oed yn arglwyd ar seith cantref Dyuet. A threigylgweith yd oed yn Arberth, prif lys idaw, a dyuot yn y uryt ac yn y uedwl uynet y hela. Sef kyueir o'y gyuoeth a uynnei y hela, Glynn Cuch."
+   }
+  },
+  {
+   "id": "dhammapada",
+   "title": "Dhammapada",
+   "language": "Pali",
+   "story": "dhammapada-001",
+   "convention": "traditional Indian Pali recitation: every vowel and consonant as written in the romanization, long vowels held, aspirated consonants aspirated, double consonants held.",
+   "shown": "Namo tassa bhagavato arahato sammāsambuddhassa.\nManopubbaṅgamā dhammā, manoseṭṭhā, manomayā; manasā ce paduṭṭhena bhāsati vā karoti vā, tato naṃ dukkham anveti, cakkaṃ va vahato padaṃ.\nManopubbaṅgamā dhammā, manoseṭṭhā, manomayā; manasā ce pasannena bhāsati vā karoti vā, tato naṃ sukham anveti chāyā va anapāyinī.",
+   "en": "Homage to him, the Blessed One, the Worthy One, the Buddha who woke fully and rightly. Our states are led by mind, ruled by mind, made of mind.\nIf with a corrupted mind one speaks or acts,\npain follows after, as the cartwheel follows the hoof of the beast that draws it. Our states are led by mind, ruled by mind, made of mind.\nIf with a clear mind one speaks or acts,\nhappiness follows after, as a shadow does, never leaving.",
+   "A": {
+    "label": "Kannada voice, as the Bhagavad Gita is read",
+    "voice": "kn-IN-Wavenet-B",
+    "sent": "ನಮೋ ತಸ್ಸ ಭಗವತೋ ಅರಹತೋ ಸಮ್ಮಾಸಮ್ಬುದ್ಧಸ್ಸ . ಮನೋಪುಬ್ಬಙ್ಗಮಾ ಧಮ್ಮಾ, ಮನೋಸೇಟ್ಠಾ, ಮನೋಮಯಾ; ಮನಸಾ ಚೇ ಪದುಟ್ಠೇನ ಭಾಸತಿ ವಾ ಕರೋತಿ ವಾ, ತತೋ ನಂ ದುಕ್ಖಮನ್ವೇತಿ, ಚಕ್ಕಂ ವ ವಹತೋ ಪದಂ . ಮನೋಪುಬ್ಬಙ್ಗಮಾ ಧಮ್ಮಾ, ಮನೋಸೇಟ್ಠಾ, ಮನೋಮಯಾ; ಮನಸಾ ಚೇ ಪಸನ್ನೇನ ಭಾಸತಿ ವಾ ಕರೋತಿ ವಾ, ತತೋ ನಂ ಸುಖಮನ್ವೇತಿ ಛಾಯಾ ವ ಅನಪಾಯಿನೀ .",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "popol-vuh",
+   "title": "Popol Vuh",
+   "language": "Classical K'iche'",
+   "story": "popol-vuh-001",
+   "convention": "modern K'iche' as spoken in highland Guatemala: stress on the last syllable of each word, the apostrophe marks an ejective or glottal stop, j is a throaty h, x is sh, q is a k far back in the throat.",
+   "shown": "Are v xe oher ꜩih varal Quiche vbi.\nVaral xchicaꜯibah vi, xchicatiquiba vi oher ꜩih, vticaribal, vxenabal puch ronohel xban pa tinamit Quiche, ramac Quiche vinac.",
+   "en": "This is the root of the ancient word of this place called K'iche'. Here we shall write, here we shall plant the ancient word, the planting and the rooting of all that was done in the citadel of K'iche', among the K'iche' people.",
+   "A": {
+    "label": "Latin-American Spanish voice reading the modern K'iche' spelling",
+    "voice": "es-US-Chirp3-HD-Charon",
+    "sent": "Are u xe ojer tsij waral Kiche ubi. Waral xchikatsibaj wi, xchikatikiba wi ojer tsij, utikaribal, uxenabal puch ronojel xban pa tinamit Kiche, ramak Kiche winak.",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "arda-wiraz",
+   "title": "Ardā Wirāz Nāmag",
+   "language": "Middle Persian (Pahlavi)",
+   "story": "arda-wiraz-001",
+   "convention": "reconstructed Middle Persian of the late Sasanian period, as Iranists read MacKenzie's transcription: macron vowels long, x as German ch, č as ch, ǰ as j, γ a soft throaty g, stress on the last syllable.",
+   "shown": "Pad nām ī yazdān.\nĒdōn gōwēnd kū ēw-bār ahlaw Zardušt dēn ī padīrift andar gēhān rawāg be kard.\nUd tā bawandagīh ī sēsad sāl dēn andar abēzagīh ud mardōm andar abē-gumānīh būd hēnd.",
+   "en": "In the name of the gods. They say that once the righteous Zardušt spread through the world the religion he had received. And for a full three hundred years the religion stayed pure and people were free of doubt.",
+   "A": {
+    "label": "German voice with exact sounds (as Greek, Latin, Akkadian)",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "pad naːm iː jazˈdaːn eˈdon goˈwend ku ewˈbaːr ahˈlaw zarˈdʊʃt den iː padiːˈrɪft anˈdar geˈhaːn raˈwaːg bɛ kard ʊd taː bawandaˈgiːh iː seˈsad saːl den anˈdar abezaˈgiːh ʊd marˈdom anˈdar abegʊmaːˈniːh bud hend",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "secret-history",
+   "title": "Secret History of the Mongols",
+   "language": "Middle Mongol",
+   "story": "secret-history-007-023",
+   "convention": "reconstructed thirteenth-century Middle Mongol: ö and ü as in German, q and γ as back fricatives, č and ǰ as ch and j, stress on the first syllable, vowels pure.",
+   "shown": "Dobun Mergen tede irgen dür kürüġesü ünen kü γoγ̇a sain aldar nere jeketei Alan Γoγ̇a neretei küġün ne ber ögteġei üdüġüi ökin ažuγ̇u",
+   "en": "When Dobun-Mergen came among those people, there was a girl named Alan-Qo'a, truly beautiful and of great fame and name, who had not yet been given to any man.",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈdɔbʊn ˈmɛrgɛn ˈtɛdɛ ˈɪrgɛn dʏr ˈkʏrʏgɛsʏ ˈʏnɛn kʏ ˈgɔga ˈsaɪn ˈaldar ˈnɛrɛ ˈdʒɛkɛtɛɪ ˈalan ˈgɔga ˈnɛrɛtɛɪ ˈkʏgʏn nɛ bɛr ˈøgtɛgɛɪ ˈʏdʏgʏɪ ˈøkɪn ˈadʒʊgʊ",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Dobun Mergen tede irgen dür kürüġesü ünen kü γoγ̇a sain aldar nere jeketei Alan Γoγ̇a neretei küġün ne ber ögteġei üdüġüi ökin ažuγ̇u"
+   }
+  },
+  {
+   "id": "bardo",
+   "title": "Bardo Thödol",
+   "language": "Classical Tibetan",
+   "story": "bardo-thodol-001",
+   "convention": "the Lhasa-style reading used by Tibetan lamas reciting religious texts, from this phonetic respelling: ö and ü as in German, é as in café, ch as in church, zh as in 'measure', ny as in canyon.",
+   "shown": "zapchö zhitro gongpa rangdröl lé chönyi bardö seldep tödröl chenmo zhé jawa zhukso chöku nangwatayé öpakmé longchödzokku pema zhitrö lha pemajungné trülku drowé gön kusum lama nam la chaktsello",
+   "en": "From The Profound Teaching, The Peaceful and Wrathful Ones: Natural Liberation of the Mind. Here is the reminder for the bardo of reality, called The Great Liberation through Hearing. To the body of truth, Amitābha of boundless light;\nto the body of perfect enjoyment, the peaceful and wrathful deities of the Lotus family;\nto the body of emanation, Padmasambhava, protector of beings:\nto the lamas of the three bodies I bow.",
+   "A": {
+    "label": "German voice with exact sounds (Lhasa-style reading)",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈzaptʃø ˈʒɪtrɔ ˈgɔŋpa ˈraŋdrøl le ˈtʃønjɪ ˈbardø ˈsɛldɛp ˈtødrøl ˈtʃɛnmɔ ʒe ˈdʒawa ˈʒʊksɔ ˈtʃøkʊ ˈnaŋwataje ˈøpakme ˈlɔŋtʃødzɔkʊ ˈpɛma ˈʒɪtrø lha ˈpɛmadʒʊŋne ˈtrʏlkʊ ˈdrɔwe gøn ˈkʊsʊm ˈlama nam la ˈtʃaktsɛlɔ",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "zapchö zhitro gongpa rangdröl lé chönyi bardö seldep tödröl chenmo zhé jawa zhukso chöku nangwatayé öpakmé longchödzokku pema zhitrö lha pemajungné trülku drowé gön kusum lama nam la chaktsello"
+   }
+  },
+  {
+   "id": "ani",
+   "title": "Book of the Dead of Ani",
+   "language": "Middle Egyptian",
+   "story": "ani-001-a",
+   "convention": "the conventional Egyptological pronunciation, with helping e's between consonants: w as English w, tj as ch, dj as j, kh as German ch, sh as sh, s always soft.",
+   "shown": "hat a em rau nu peret em heru setjes sakhu peret hayt em kheret netjer akhet em imentet neferet djedet heru en qeres aq em khet peret",
+   "en": "The beginning of the spells of going forth by day, of raising up and glorification, of going forth and going down in the glorious necropolis, in the beautiful West. To be said on the day of burial: going in after going forth.",
+   "A": {
+    "label": "The Egyptian voice you chose in July (Spell 125), with exact sounds",
+    "voice": "de-DE-Chirp3-HD-Aoede",
+    "sent": "hat a ɛm ˈraʊ nʊ ˈpɛrɛt ɛm ˈhɛrʊ ˈsɛtʃɛs ˈsaxʊ ˈpɛrɛt hajt ɛm ˈxɛrɛt ˈnɛtʃɛr ˈaxɛt ɛm ˈɪmɛntɛt ˈnɛfɛrɛt ˈdʒɛdɛt ˈhɛrʊ ɛn ˈkɛrɛs ak ɛm xɛt ˈpɛrɛt",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "aqhat",
+   "title": "Aqhat (Danel's vigil)",
+   "language": "Ugaritic",
+   "story": "aqhat-danel-vigil",
+   "convention": "the conventional vocalized reading of Ugaritic used by Semitists: ʾ a glottal catch, ʿ a throaty catch, ḥ a breathy h, ḫ as German ch, š as sh, ṯ as th in 'thin', circumflex and macron vowels long.",
+   "shown": "(rapiʾ)i ʾappuha ġazru ʾuzru ʾilīma yulaḥḥimu binī qudši yadû wa yiškabu yadû pa yalīnu hanna yômu",
+   "en": "[…Rapiʾ]u — thereupon, the hero, […] Girded, he gives the gods to eat, […] the sons of the Holy One. He casts off […] and lies down, casts off […] and spends the night. Behold, a day […and a second…]",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈrapɪɪ ˈapʊha ˈgazrʊ ˈʊzrʊ ɪˈliːma jʊˈlahɪmʊ ˈbɪniː ˈkʊdʃɪ ˈjadu wa ˈjɪʃkabʊ ˈjadu pa jaˈliːnʊ ˈhana ˈjomʊ",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "azatiwada",
+   "title": "Azatiwada inscription",
+   "language": "Hieroglyphic Luwian",
+   "story": "azatiwada-22-37",
+   "convention": "conventional Iron Age Luwian as Hittitologists read it: z as ts, h as German ch, double consonants held.",
+   "shown": "ammubawamada Azzattiwaras padanza annan tuwahha kwippawatta allantanza abattanza harnissa anta tamaha Ahhiyawaswa kwadi warriyamalla asai",
+   "en": "And I, Azatiwada, set them beneath my feet. And in those very places I built fortresses, through which Hiyawa lives at ease.",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈamʊbawamada atsˈtsatɪwaras paˈdantsa ˈanan tʊˈwaxa kwɪpaˈwata alanˈtantsa abaˈtantsa xarˈnɪsa ˈanta ˈtamaxa axɪjaˈwaswa ˈkwadɪ warɪjaˈmala ˈasaɪ",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "'content'"
+   }
+  },
+  {
+   "id": "king-list",
+   "title": "Sumerian King List",
+   "language": "Sumerian",
+   "story": "king-list-akkad",
+   "convention": "the conventional Assyriological reading of Sumerian: ĝ as ng in 'sing', š as sh, ḫ as German ch, vowels pure.",
+   "shown": "agade šarrukinilubani nukiri sagi urzababa lugal ade lu agade mundua lugalam mu niag rimuš dumu šarrukin mu niag",
+   "en": "In Agade, Sharrukin-ilubani (Sargon), a gardener, cup-bearer of Ur-Zababa, the king of Agade, the one who built Agade, became king; he reigned 56 years. Rimush, son of Sargon, reigned 9 years.",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "agaˈdɛ ʃarʊkɪnɪlʊbaˈnɪ nʊkɪˈrɪ saˈgɪ ʊrzabaˈba lʊˈgal aˈdɛ lʊ agaˈdɛ mʊndʊˈa lʊgaˈlam mʊ nɪˈag rɪˈmʊʃ dʊˈmʊ ʃarʊˈkɪn mʊ nɪˈag",
+    "ok": true
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "agade šarrukinilubani nukiri sagi urzababa lugal ade lu agade mundua lugalam mu niag rimuš dumu šarrukin mu niag"
+   }
+  }
+ ]
+}

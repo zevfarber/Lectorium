@@ -7126,5 +7126,125 @@
   "status": 200,
   "bytes": 36691,
   "sha256": "d0b84d56be7daf056cee2534622243a7a39ffbc706529eb5e14ba72d78603ceb"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T17:53:41Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T17:53:42Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T17:53:43Z",
+  "status": 404
+ },
+ {
+  "url": "https://babel.hathitrust.org/cgi/imgsrv/image?id=uc1.31158005414379;seq=20;width=2000",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-seq20.jpg",
+  "at": "2026-12-08T17:53:59Z",
+  "status": 403
+ },
+ {
+  "url": "https://archive.org/download/the-seven-tablets-of-creation.-vol.-1/The%20seven%20tablets%20of%20creation.%20Vol.%201.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/king1902-vol1.pdf",
+  "at": "2026-12-08T17:54:01Z",
+  "status": 200,
+  "bytes": 8746039,
+  "sha256": "5743817c1ea9098848831cdd41bb176d01dcd27a231c6d029e284766f2eb78ae"
+ },
+ {
+  "url": "https://archive.org/download/seventabletsofcr02kinguoft/seventabletsofcr02kinguoft.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/king1902-vol2.pdf",
+  "at": "2026-12-08T17:54:19Z",
+  "status": 200,
+  "bytes": 9420068,
+  "sha256": "8566d581e88269c971f5ebd68ba3c3e210d2fcab98bd1b2b091700c0c1f47699"
+ },
+ {
+  "url": "https://archive.org/download/babylonianepicof00languoft/babylonianepicof00languoft.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/langdon1923.pdf",
+  "at": "2026-12-08T17:54:33Z",
+  "status": 200,
+  "bytes": 9861998,
+  "sha256": "d45427fe5c54d2dcbae6f180912b9a875fa653d355e15eeac3f3d4d3dfeda13e"
+ },
+ {
+  "url": "https://archive.org/download/dieelamarnatafel01knud/dieelamarnatafel01knud.pdf",
+  "dest": ".github/pipeline/adapa/source/raw/knudtzon1915-vol1.pdf",
+  "at": "2026-12-08T17:54:36Z",
+  "status": 200,
+  "bytes": 50194758,
+  "sha256": "43ea5c781d769870c27c1db1338dbff9777691851c589734bea2f5360c273090"
+ },
+ {
+  "url": "https://archive.org/download/tontafeln-von-el-amarna/Tontafeln%20von%20el-Amarna.pdf",
+  "dest": ".github/pipeline/adapa/source/raw/schroeder1915-vs12.pdf",
+  "at": "2026-12-08T17:56:07Z",
+  "status": 200,
+  "bytes": 6500633,
+  "sha256": "0f0d6ae61265d19b0ff32f4539c0f7e87b2c43881466eb5a8cbb473744729525"
+ },
+ {
+  "url": "https://archive.org/download/lesmmoiresdesi00masp/lesmmoiresdesi00masp.pdf",
+  "dest": ".github/pipeline/sinuhe/source/raw/maspero1908.pdf",
+  "at": "2026-12-08T17:56:09Z",
+  "status": 200,
+  "bytes": 12921626,
+  "sha256": "2253734dff41fe670ee7f478889f7e17bd4e67a7a5da27fd36b139f0fc534712"
+ },
+ {
+  "url": "https://archive.org/download/notes-on-the-story-of-sinuhe/Notes%20On%20The%20Story%20Of%20Sinuhe.pdf",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gardiner1916-notes-try.pdf",
+  "at": "2026-12-08T17:56:15Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/metadata/notes-on-the-story-of-sinuhe",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-gardiner-notes.json",
+  "at": "2026-12-08T17:56:19Z",
+  "status": 200,
+  "bytes": 7073,
+  "sha256": "ac7273d67271728ae1b51ebb47b17723746f8848095db03f9ec9c27415cddd2f"
+ },
+ {
+  "url": "https://archive.org/download/papyrusdorbineyb00britrich/papyrusdorbineyb00britrich.pdf",
+  "dest": ".github/pipeline/two-brothers/source/raw/moldenke1909.pdf",
+  "at": "2026-12-08T17:56:20Z",
+  "status": 200,
+  "bytes": 3608715,
+  "sha256": "4dc7f33428ffc82b7430a6012e36781d055bc2ca33bce9a9957cfd0cc21e9ca7"
+ },
+ {
+  "url": "https://archive.org/download/isbn_9781112071812/isbn_9781112071812.pdf",
+  "dest": ".github/pipeline/two-brothers/source/raw/moldenke1898.pdf",
+  "at": "2026-12-08T17:56:25Z",
+  "status": 200,
+  "bytes": 7022918,
+  "sha256": "565a779a0607be5b3fe8be1a5bb96277cb778c5672a1ff808b0dd5e3e11b424f"
+ },
+ {
+  "url": "https://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=50&query=%28gallica%20all%20%22papyrus%20Prisse%22%29%20or%20%28dc.creator%20all%20%22Devaud%22%29%20or%20%28dc.title%20all%20%22Ptah-hotep%22%29",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gallica-ptahhotep.xml",
+  "at": "2026-12-08T17:56:28Z",
+  "status": 403
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=papyrus%20Prisse%20Virey&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey.json",
+  "at": "2026-12-08T17:56:29Z",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=maximes%20de%20Ptahhotep%20D%C3%A9vaud&maxResults=20",
+  "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-devaud.json",
+  "at": "2026-12-08T17:57:00Z",
+  "error": "HTTP Error 429: Too Many Requests"
  }
 ]

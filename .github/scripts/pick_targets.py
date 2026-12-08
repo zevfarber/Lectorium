@@ -44,7 +44,7 @@ def _priority(sid):
 # now; build_pinned.py re-makes only the changed clips, within the monthly budget and the daily pace. Empty the
 # list once the sweep reports none stale.
 REVOICE = ("odyssey-", "aesop-")
-REVOICE_PER_RUN = 25
+REVOICE_PER_RUN = 30
 
 
 def pinned_stale(limit):
@@ -137,7 +137,11 @@ def changed_root_jsons():
 # entire corpus in a single job. Backfill a few per run instead: it converges over a handful of
 # pushes and no run is ever large.
 BASELINE_BACKFILL_PER_RUN = 4
-MISSING_PER_RUN = 40   # stories per "missing" sweep (2026-10-04: the Greek backfill runs daily)
+# 2026-12-08 (Zev: voice the whole library in about two weeks, inside the December cap): the sweep runs
+# four times a day instead of once. The daily pace in build_pinned.py, not these counts, is what limits
+# spending; these only bound one run's length (about 2 minutes a long story) well under the 6-hour limit.
+MISSING_PER_RUN = 40   # pinned stories with no audio, per sweep
+PLAIN_PER_RUN = 60     # build_audio.py stories with no audio (Nights etc.), per sweep
 GREEK_ALONGSIDE = 10   # of those, kept for Greek stories further down the order (see main)
 BEOWULF_ALONGSIDE = 3  # Beowulf parts without audio ride along every sweep, in poem order (2026-10-12)
 
@@ -295,7 +299,19 @@ def missing_audio():
             continue
         if not os.path.exists(os.path.join("audio", sid, "align.json")) or sid in off:
             out.append(sid)
-    return sorted(out, key=_order)
+            try:
+                d = json.load(open(f, encoding="utf-8"))
+                if d.get("langCode") in VOICE_LANGS or (not d.get("langCode") and d.get("language") in VOICE_LANGUAGES):
+                    _PLAIN.add(sid)
+            except Exception:
+                pass
+    # Stories voiced by build_audio.py (Chirp and the other per-language voices) go first (2026-12-08):
+    # they are small, quick and are not paced. Nights 210-254 sat unvoiced for a week behind the whole
+    # pinned backlog (they were skipped at November's cap, and the sweep only ever reached "aeneid-").
+    return sorted(out, key=lambda x: (x not in _PLAIN, _order(x)))
+
+
+_PLAIN = set()   # filled by missing_audio's story_id calls: ids voiced by build_audio.py, not pinned
 
 
 def main():
@@ -325,15 +341,21 @@ def main():
     elif dispatch.lower() == "missing":
         ids.extend(missing_audio())
         print("dispatch 'missing': %d story/ies have no clips yet" % len(ids))
-        # One job may run at most 6 hours. A daily scheduled sweep takes a slice; the rest wait.
-        # Greek has a second free pool (Neural2) that Latin and Russian cannot use, so a few Greek
-        # stories ride along every day even while the Latin backlog is ahead of them in the order.
-        head = ids[:MISSING_PER_RUN - GREEK_ALONGSIDE]
-        # (With the Odyssey first the head is Greek already; the rule matters once Latin leads.)
-        greek = [x for x in ids[len(head):] if x.startswith(("aesop-", "odyssey-"))][:GREEK_ALONGSIDE]
-        oe = [x for x in ids[len(head):] if x.startswith("beowulf-")][:BEOWULF_ALONGSIDE]
-        ids = head + greek + oe
+        # One job may run at most 6 hours. Each sweep takes a slice; the rest wait for the next one.
+        # Stories voiced by build_audio.py come first and all of them are taken (PLAIN_PER_RUN); then the
+        # pinned backlog. Greek has a second free pool (Neural2) that Latin and Russian cannot use, so a
+        # few Greek stories ride along even while the Latin backlog is ahead of them in the order.
+        plain = [x for x in ids if x in _PLAIN][:PLAIN_PER_RUN]
+        pinned = [x for x in ids if x not in _PLAIN]
+        head = pinned[:MISSING_PER_RUN - GREEK_ALONGSIDE]
+        greek = [x for x in pinned[len(head):] if x.startswith(("aesop-", "odyssey-", "iliad-"))][:GREEK_ALONGSIDE]
+        oe = [x for x in pinned[len(head):] if x.startswith("beowulf-")][:BEOWULF_ALONGSIDE]
+        # New audio before re-voicing: the order below is kept (not re-sorted), so when the day's pace
+        # runs out it is the re-voice of already-voiced Greek that waits, not a silent text.
+        ids = plain + sorted(head + greek + oe, key=_order)
         ids += [x for x in pinned_stale(REVOICE_PER_RUN) if x not in ids]
+        _write_ids(ids)
+        return
     elif dispatch:
         _DISPATCH_OK.update(PINNED_AUTO)
         name = dispatch[:-5] if dispatch.endswith(".json") else dispatch
@@ -354,7 +376,10 @@ def main():
         ids.extend(spoken_divider())
         ids.extend(word_clips_missing())
 
-    ids = sorted(set(ids), key=_order)
+    _write_ids(sorted(set(ids), key=_order))
+
+
+def _write_ids(ids):
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
         with open(gh_out, "a") as g:

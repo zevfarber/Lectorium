@@ -21,10 +21,12 @@ on:
     paths:
       - '*.json'
       - '.github/scripts/**'
-  # Daily sweep (added 2026-10-04): records stories that have no audio yet, 40 a run, so the Greek
-  # backfill finishes by itself inside the monthly free allowance (build_pinned.py stops at the cap).
+  # Sweep (added 2026-10-04): records stories that have no audio yet, so backlogs finish by themselves
+  # (build_pinned.py stops at the monthly cap and keeps to the daily pace). Four times a day from
+  # 2026-12-08 (Zev: whole library voiced in about two weeks). GitHub often starts scheduled runs hours
+  # late or drops one; more, shorter runs keep the pace's allowance from going unused.
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3,9,15,21 * * *'
   workflow_dispatch:
     inputs:
       id:

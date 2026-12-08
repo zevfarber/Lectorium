@@ -65,6 +65,12 @@ VOICES = {
 # the Devanagari converted to Kannada letters, which keeps every vowel as written. Alignment uses
 # espeak's Hindi voice, which reads the Devanagari of the page.
 LANGUAGE_VOICES = {
+    # Ugaritic (Aqhat; 2026-12-08, by the phoneme check, 86% vs 73% for the German carrier; Zev's idea and
+    # his standing rule "whatever the test thinks is better"): the Arabic voice reading each word's vocalized
+    # `say` written out in fully vowelled Arabic letters (say_g2p.uga_arabic), so ġ ʿ ḥ ṯ ḫ ṣ ṭ q are said
+    # natively. "fromWords": the sentence is spoken from words[].say, not from `t` (cuneiform).
+    "Ugaritic": {"name": "ar-XA-Chirp3-HD-Achernar", "lang": "ar-XA", "espeak": "ar", "script": "uga-ar",
+                 "fromWords": True, "wordClips": True},
     # Old Spanish (Cantar de mio Cid; Zev, 2026-12-08, by ear from audio-pilot/voices.html, option A): a
     # modern Castilian voice reading the twelfth-century spelling as printed. It reads the medieval sibilants
     # (ç, z, x, j) the modern way; Zev chose it knowing that. Alignment uses espeak's Spanish voice.
@@ -84,7 +90,11 @@ LANGUAGE_VOICES = {
 
 def to_script(text, script):
     """Devanagari -> Kannada, letter for letter (the two Unicode blocks are laid out in parallel).
-    "ethi": Geʿez punctuation only — the word divider becomes a space, the stops commas and full stops."""
+    "ethi": Geʿez punctuation only — the word divider becomes a space, the stops commas and full stops.
+    "uga-ar": vocalized Ugaritic (romanized) -> vowelled Arabic letters, word by word."""
+    if script == "uga-ar":
+        from say_g2p import uga_arabic
+        return " ".join("،" if w == "," else uga_arabic(w) for w in re.findall(r"[^\s,]+|,", text)).replace(" ،", "،")
     if script == "ethi":
         for a, b in (("፡", " "), ("፣", ","), ("፤", ","), ("፥", ","), ("፦", ":"), ("።", "."), ("፨", ".")):
             text = text.replace(a, b)
@@ -274,6 +284,21 @@ def synth_sentence(i, s, text, cfg, key):
         return concat_mp3(chunks)
 
 
+FROM_WORDS = [False]   # set by main() for a voice with "fromWords"
+
+
+def _line_groups(words):
+    """Words split at verse-line ends (nl / br), so the voice pauses where the line ends."""
+    out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if w.get("nl") or w.get("br"):
+            out.append(cur); cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
 def spoken_text(s):
     """The string the voice reads for one sentence.
 
@@ -282,6 +307,9 @@ def spoken_text(s):
     """
     say = s.get("say")
     src = say if isinstance(say, str) and say.strip() else s["t"]
+    if FROM_WORDS[0] and s.get("words"):     # Ugaritic: spoken from the words' readings (2026-12-08)
+        said = lambda w: (w.get("say") or "").strip() if re.search(r"\w", w.get("say") or "") else ""
+        src = ", ".join(x for x in (" ".join(said(w) for w in grp if said(w)) for grp in _line_groups(s["words"])) if x)
     # An asterisk is a printed divider (the Nights set one between the two halves of a verse line),
     # never a word. The Chirp 3 HD Arabic voice read it aloud as extra syllables (found 2026-11-18 by
     # the listening check: Nights 111 and 121). The voice gets a comma there instead.
@@ -313,6 +341,8 @@ def words_model_clip_texts(story):
         for w in s.get("words") or []:
             say = (w.get("say") or "").strip()
             text = "".join(g.get("s", "") for g in w.get("glyphs", []) if g.get("role") != "punct").strip()
+            if FROM_WORDS[0]:
+                text = say          # voiced from the reading (converted to the voice's script in synth)
             if say and text and AW.word_key(say) not in out:
                 out[AW.word_key(say)] = text
     return out
@@ -413,6 +443,7 @@ def main():
         return
     if not lc and story.get("language") in LANGUAGE_VOICES:
         cfg = dict(LANGUAGE_VOICES[story["language"]])
+        FROM_WORDS[0] = bool(cfg.get("fromWords"))
     elif lc not in VOICES:
         raise SystemExit("No voice configured for langCode %r (story %s)" % (lc, sid))
     else:

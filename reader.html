@@ -7697,8 +7697,7 @@ function loadStory(s){
     const akk = hasVals && s.script === 'cuneiform';
     const hit = akk && /^Hittite/.test(s.language || '');
     if (sseg) sseg.innerHTML = hit
-      ? '<button data-sp="name" title="Signs — the name of each sign (LUGAL, ŠU, KU₃), whatever it stands for in this word">signs</button>'
-        + '<button data-sp="sch" title="Sounds — what each sign is read as here: Hittite syllables lowercase (ták-ku), Sumerian word-signs in capitals (LUGAL), Akkadian word-signs in italic capitals (I-NA)">sounds</button>'
+      ? '<button data-sp="sch" title="Sounds — what each sign is read as here: Hittite syllables lowercase (ták-ku), Sumerian word-signs in capitals (LUGAL), Akkadian word-signs in italic capitals (I-NA)">sounds</button>'
         + '<button data-sp="read" title="Words — the signs joined into whole words, read like ordinary text (takku, LUGAL-uš)">words</button>'
       : akk
       ? '<button data-sp="name" title="Signs — the name of each sign (DU, U₂, ŠÀ), whatever it stands for in this word">signs</button>'
@@ -7723,7 +7722,7 @@ function loadStory(s){
           : '<button data-sp="sch" title="Scholarly transliteration (ꜥnḫ)">ꜥnḫ</button>'
             + '<button data-sp="read" title="Readable spelling (ankh)">ankh</button>');
     if (!hasVals || akk) valMode = false;
-    if (!akk) nameMode = false;
+    if (!akk || hit) nameMode = false;
     else { try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {} }
     if (rg) rg.style.display = 'inline-flex';
     pb.style.display = 'none';

@@ -91,6 +91,6 @@ places and later joins and readings improved some passages: the notes say where.
 - Voice: Gemini (build_gemini.py LANGUAGES "Hittite"), chosen by the phoneme check: Gemini 96, German carrier 78.
 
 ## Spelling switch (Zev, 2026-12-08)
-Three settings only: signs (sign names) | sounds (sign-by-sign transliteration) | words (joined words).
+Two settings: sounds (sign-by-sign transliteration) | words (joined words). The sign-name setting was dropped too (Zev: the cuneiform line is always there, so it looked redundant).
 The earlier fourth setting ("Hittite", word-signs swapped for Hittite words) was dropped as confusing;
 the Hittite word behind a word-sign is shown in the word popup instead.

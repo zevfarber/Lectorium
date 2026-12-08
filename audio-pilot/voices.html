@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voices for the silent texts</title>
+<style>body{font:17px/1.5 Georgia,serif;max-width:760px;margin:2em auto;padding:0 1em;color:#2b2622;background:#faf7f0}h1{font-weight:normal}h2{font-weight:normal;font-size:22px;margin:.2em 0}.it{border-top:1px solid #ddd3c0;padding:1em 0}.g{font-size:19px;margin:.3em 0;white-space:pre-line}.e{color:#6b6257;font-size:14px;margin:.2em 0 .6em}.ab{display:grid;grid-template-columns:9em 1fr;gap:.4em 1em;align-items:center}.ab span{font-size:14px;color:#6b6257}audio{width:100%}.miss{font-size:14px;color:#9a4a3a}</style></head><body>
+<h1>Voices for the silent texts</h1>
+<p>Each of these works has no voice yet. Here are the opening lines read two ways. <b>A</b> is a Google voice, made the way the other ancient languages are read. For some works that is the nearest modern language reading the text as printed. For the rest it is the German voice reading exact sounds, as for Greek, Latin and Akkadian. <b>B</b> is Google's newer Gemini voice. It is told the pronunciation in words and left to work it out. For each work, tell me A, B or neither. The Kalpasūtra has <a href="prakrit.html">its own page</a>.</p>
+<div id="list">Loading…</div>
+<script>
+fetch('voices/voices.json').then(r=>r.json()).then(d=>{
+  const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  document.getElementById('list').innerHTML=d.works.map(w=>{
+    const row=(k,o)=>o&&o.ok?`<span>${k} · ${esc(o.label)}</span><audio controls preload="none" src="voices/${w.id}/${k}.mp3"></audio>`
+      :`<span>${k}</span><span class="miss">No sample: ${esc((o&&o.error)||'not made')}</span>`;
+    return `<div class="it"><h2>${esc(w.title)}</h2><p class="e">${esc(w.language)} · ${esc(w.story)}</p>
+      <p class="g">${esc(w.shown)}</p><p class="e"><i>${esc(w.en)}</i></p>
+      <div class="ab">${row('A',w.A)}${row('B',w.B)}</div></div>`}).join('');
+});
+</script></body></html>

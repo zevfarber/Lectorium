@@ -1,0 +1,54 @@
+name: Voices pilot (silent texts)
+
+# Pilot only, 2026-12-08: first sample readings for the works with no voice yet (audio-pilot/voices.html),
+# for Zev to judge by ear. Runs when its script changes, or by hand (input "only": comma-separated work ids).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/voices_pilot.py'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Work ids to remake (comma-separated); empty = all'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voices-pilot
+  cancel-in-progress: false
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            .github
+            audio-pilot
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Synthesize
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: python3 .github/scripts/voices_pilot.py
+      - name: Commit
+        run: |
+          git config user.name "lectorium-audio-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add audio-pilot/voices
+          git diff --cached --quiet && exit 0
+          git commit -m "Voices pilot: sample readings for the silent texts [skip ci]"
+          for a in 1 2 3 4 5; do git push && exit 0; git pull --rebase origin main; sleep $((a*5)); done
+          exit 1

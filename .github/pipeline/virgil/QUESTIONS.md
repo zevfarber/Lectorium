@@ -119,3 +119,34 @@
   - A postponed preposition is still a preposition: don't call its noun an ablative without one (333 *thalamo sub*).
 - 2026-12-08 (virgil-030) · **Glosser (Sonnet) watch list, added:** an ablative called absolute that is not (*auditis*); false macrons (*efflūō*, *Ēnīpeus*, *Lȳcōriās*); "Greek -as" for an ordinary first-declension *-ās*; *divum* given under *deus*; a deponent lemma that does not fit the scansion (*liquentem*); a parse that covers only one of the form's places (*proteus*); "Nereid" for Nymphs the line calls Oceanids (*Clio*); a broadening that contradicts the note (*piscibus*); 8 broadenings missed (*exsultans*, *exterrita*, *glauco*, *motu*, *nam*, *prospiciens*, *reponunt*, *subiecta*). 29 changes for 134 entries; kept on Sonnet with review.
 - 2026-12-08 (virgil-030) · **For the glossary owner:** existing entries *phocae* ("Greek form") and *nymphasque* ("Greek -as") carry a false label (the endings are Latin).
+
+- 2026-12-08 (virgil-031) · From the review (owner may overrule):
+  - **Reading calls, for the owner to overrule:**
+    - 453 *nullīus* with final *-us* lengthened at the caesura;
+    - 463 hiatus *Getae atque* with *Ōrīthyia* four syllables and a spondaic fifth foot;
+    - 461 hiatus *Rhodopeiae arces*;
+    - 484 *vento* "in the wind";
+    - 455 *haudquaquam ob meritum* with *poenas*;
+    - 520 *quo munere*;
+    - 541 *his* the victims;
+    - 548–558 kept in the present in `i`, as the Latin is, while 528–530 is past.
+  - **Scanner watch list, added:** 12 errors in 114 lines, only 1 flagged (463). Unflagged:
+    - *irae* split and *nullius* (453);
+    - hiatus at *Rhodopeiae arces* (461);
+    - *coniunx* (465);
+    - *magnanimum heroum* (476, as Aen. 6.307);
+    - *Proteus* (528, as 388);
+    - *Eurydicen* after elided *-am* (547);
+    - right counts with wrong quantities at cost 0 in 485, 515, 533, 534 and 549 (*rĕfĕrens*, *lātē*, *lūcis*, *mīsēre*, *dēlūbra*).
+  - **Drafter watch list, added:**
+    - Echoes of familiar versions were found in 18 `i` sentences, beyond those the drafter avoided: 453, 454, 457, 464, 473, 486, 507, 513, 517, 523, 528 (near-verbatim), 532, 534, 538, 544, 547, 552 and 563 (the whole sentence's shape). In this passage especially, read each sentence whole.
+    - A repetition claim must quote what the other line has (554, Aen. 2.680).
+    - An adverb made into an adjective in `l` (480 *noviens*, "nine-fold").
+    - "Singular verbs with several subjects" said of a verb with one subject (480 *coercet*).
+    - `i` doubled a word the Latin gives once (526).
+    - An imperfect given as a simple past in `l` (527).
+    - A participle object in `l` that reads as the subject's (530 *timentem*).
+    - Pronouns the Latin lacks, added in `l` without brackets (474, 496, 524–525).
+    - `i` close to our own Aeneid English for shared lines (477 "on the pyre", 480 "keeps them…", 501–502 "wanting to say much more").
+    - The drafter's 12 hand scansions were all right this time.
+- 2026-12-08 (virgil-031) · **Glosser (Sonnet) watch list, added:** *diversa* (499) parsed as n. acc. pl. adverb (it is f. nom. sg. with the subject); 'Greek form' again for Latin endings (*hydrum*, *pangaea*). Existing entry *dulcis* now runs to 258 characters after broadening (old entry already 225).

@@ -58,3 +58,57 @@ Checked: every `w` group against Haug's Roman word (packet) and the settled spel
 None. Every Aramaic word-sign in this part is already in the table: YMYTWN-, KTLWN-, HPLWN-, YHBWN-, ŠBKWN-, PSKWN-, YKTLWN-, OŠTMWN-, MNDOM, KDBA, KBD, LTME, KON, ŠPYL, GBRA, NYŠE, LGLE, PWME, AHRN, AYŠ. The only list to update is the conventions' list of Hebrew/Aramaic pointers, which gains **KTLWN-** (chapters 87–91).
 
 Counts, pass 1: major 3 · minor 15 · style 3.
+
+## Pass 2
+
+### units.json, second reading
+
+I compared the l, i and n lines, the advisory and the "about" against Haug's English, looking for any run of four or more words in common, and read the result by hand.
+
+| Unit (sents) | Field | Severity | What was wrong | What was done |
+|---|---|---|---|---|
+| 91.5–91.6 | l | minor | `l` still had Haug's "plaintiffs and defendants". | → "accusers and answerers". |
+| 89.8–89.9 | l | minor | `l` "hungry and thirsty and without-clothing" repeated Haug word for word. | abē-ǰāmag → "without-garment". |
+| 89.8–89.9 | n | minor | The note had Haug's "had come and remained". | → "had come and stayed". |
+| 88.5–88.7 | n | minor | The note glossed zan ī kasān as "the wives of others", Haug's phrase. | → "'women of persons', other men's wives". |
+| 88.1–88.3 | i, n | minor | i: "put semen into his mouth" followed Haug's wording. n: "mouth, ears and nose" stayed close to it. | i → "semen was put in his mouth, in his ears and in his nose"; n → "the mouth, the ears and the nose". |
+| 91.1 | i | style | "his own child and …" followed Haug. | → "a child of his own". |
+| advisory | lede | minor | Haug's "with an iron comb" survived in the lede. | → "with a comb of iron". |
+
+Refused: the stock frames "Then I saw the soul of a …" and "this (is the) soul of that wicked …" overlap Haug's English, but they are the house rendering in every published part and a word-for-word rendering of a fixed formula. They are kept.
+
+### gloss.json
+
+Coverage: I recomputed the forms of `t` (split on spaces, end punctuation stripped, lowercased, hyphenated words whole) and removed the keys already in `glossary-base.json`. That leaves 29 new forms, and gloss.json now covers exactly those 29.
+
+| Entry | Severity | What was wrong | What was done |
+|---|---|---|---|
+| pardaxt | major | Stale key: `t` now reads pardāxt, so the reader would never find the entry. | Removed; pardāxt added: "pardāxtan, pardāz- — to clear, empty; to keep away, withhold (?) (past: 'kept away (?)')". |
+| marzīd, mānd | minor | "past 3 sg.": a past form shows no person. In marzīd the (?) was on the stem, but the units mark the sense. | → "(past: …)". The (?) now sits on 'to have sex (?)'. The "doubtful sense, marked" wording is gone. |
+| anāst-gōwišnān | minor | Not marked, though the units mark anāst(?) (§40.5, §55.6 and this part). | anāst 'untruth (?)' and "speaker of untruth (?)". |
+| sangīh | minor | (?) sat on the lemma and a gloss said "marked". | → "sangīh — hardness (?), stoniness …". |
+| wizāriš | minor | "perhaps from nizār- 'thin, weak'" claimed a derivation that review pass 1 limited. | Dropped; "wizāriš (?) — weakness (?) (a doubtful word)". |
+| bazag | minor | Called bazag-kar 'sinner'. The house has 'sinful', and the entry should not lean on another word. | → "bazag — sin, evil deed (noun)". |
+| abārōn-marzišnīh | minor | "perhaps sodomy" put the note's interpretation into the lemma's meaning. | → "wrong intercourse, sex against the law" (plus parts). |
+| xwāstag-kāmagīh | minor | Analysed as xwāstag + kāmagīh. | → xwāstag + kāmag + -īh. |
+| abē-ǰāmag | style | "naked" says more than the word, which means 'without clothing'. | Dropped. |
+| wizīrkar | style | "noun/adjective" hedged, and the definition doubled. | → "giver of verdicts, judge". |
+| wizīr-xwāstārān, pēšēmārān, pasēmārān, xwāstārān | style | The plural glosses copied the meanings. "plaintiffs/defendants" was paired as in Haug. | Plural noted as "plural -ān". Meanings are given separately per entry. |
+| rādīh, tišn, kust | style | Extra synonyms or a "cf." line. | Trimmed. "direction" added to kust. |
+
+Checked with no change needed: šīr, kanam, daham (present 1 sg.), dār-ē, wastarg, tis-iz, suy, gazēd (present 3 sg.), dādwar, wizīr, hu-čašmīhā. No entry states a spelling, quotes a line or gives a sentence reference.
+
+### __broaden__ (forms already entered whose entry does not cover this part)
+
+| Form | Added reading | Severity |
+|---|---|---|
+| burd | · to bear, endure (cold, heat, hunger) | minor |
+| drāyīd | · to rail, yammer (at someone, with abar) | minor |
+| hišt | · to put, set (into) | minor |
+| pahikōft | · struck, battered | minor |
+| pāy | · leg | minor |
+| wiyābān | · astray (wiyābān kardan 'to lead astray') | minor |
+
+I checked and found these already cover their use here: barēd, dāšt, kand, kē-šān (whom), ī-š, mad, murd, rōy (face), sālārīh, tā, abar, be, drō, kas, kunēd.
+
+Counts, pass 2: major 1 · minor 19 · style 5.

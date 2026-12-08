@@ -7774,5 +7774,45 @@
   "status": 200,
   "bytes": 6790046,
   "sha256": "1022a77e1e030d9198c2c145cb612dc28bcdf7ba461496b7149e0dfc37043db0"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T21:54:43Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T21:54:44Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T21:54:45Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-08T21:54:47Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/codehittiteprove01hroz_0/codehittiteprove01hroz_0.pdf",
+  "dest": ".github/pipeline/hittite-laws/source/raw/hrozny1922-code-hittite-copy2.pdf",
+  "at": "2026-12-08T21:54:52Z",
+  "status": 200,
+  "bytes": 10706185,
+  "sha256": "33e387fda45eae839d2e4a4157d31eaee8f66a75ba450b0195f5428b29bc615e"
+ },
+ {
+  "url": "https://archive.org/metadata/codehittiteprove01hroz_0",
+  "dest": ".github/pipeline/run3/probe/ia-codehittiteprove01hroz_0.json",
+  "at": "2026-12-08T21:54:57Z",
+  "status": 200,
+  "bytes": 49841,
+  "sha256": "edd1e7dadfd5b8b1007507ff2a5aa3aa091026dcbb7bb56567830468227514f6"
  }
 ]

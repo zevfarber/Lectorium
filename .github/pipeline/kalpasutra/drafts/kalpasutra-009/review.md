@@ -206,3 +206,99 @@ jāgariyā, so every one is new.
   against Jacobi's vyāpta (002, 003, 005, 009).
 
 Totals: 1 major, 20 minor, 10 style.
+
+## Pass 2
+
+### What was checked
+
+- **units.json** was re-read in full after the pass-1 edits. One slip was found (change 1 below).
+- **gloss.json** (124 forms plus `__broaden__`), every entry checked:
+  - against its unit;
+  - against known-forms.json;
+  - against Jacobi's glossary. The OCR of both scans was used, and the scan images for every entry the OCR garbles:
+    - p. 137: uvaṭṭhāṇa, uvayāra, uvvalaṇa, uvalitta, uvāgacch-
+    - p. 155: palhāyaṇijja, parissaṃta, parissama, parimaddaṇa, pasattha
+    - p. 156: pahāṇa, pārāvaṇa, pāga, pāu°, pāya, pāṇi
+    - p. 157: pīṇaṇijja
+    - p. 162: rayāv-
+    - p. 163: rehaṃta, laṭṭha
+    - p. 169: saṃbaddha, sarisa, saya, sammajjiya
+- Further glossary entries found in the OCR: aṭṭaṇasālā, koḍuṃbiya, vāyāma, mayaṇijja, viṃhaṇijja, dīvaṇijja, dappaṇijja, paṭṭha, bohaya, saṃḍa, āyara, kama, khaciya, jāsuyaṇa, hiṃguluya, airega, niyara, kālāgaru, abhirāma, jīva, paḍipunna, uiya, bho, uttama, kaliya, ḍajjhaṃta.
+
+The edits were made by script. Each replacement asserts a single occurrence; the file was rewritten with json.dump (ensure_ascii=False, indent=1) and is still valid JSON.
+
+The script check afterwards found:
+- every key of novel-forms.json present in gloss.json, and no extra keys;
+- every form's entry count equal to its member count (split on hyphens and spaces): 0 mismatches;
+- every entry has exactly lemma and gloss;
+- every `__broaden__` key is a known form.
+
+In units.json, all 46 `t` are still identical and the blocks still tile.
+
+### Changes: units.json (unit · field · severity · what was wrong · what was done)
+
+1. 34 · n · minor · The note did not give the case of jīva-loe or say anything about the bare khaciya. The bracketed passage is a chain of locative absolutes, and the i ("the world … was as if tinged") reads it so. Added: jīva-loe is a locative like the rest, and khaciya seems to stand before vva without its case ending.
+
+### Changes: gloss.json (form · member · severity · what was wrong · what was done)
+
+2. nāṇā-maṇi-rayaṇa-bhatti-cittāo · citta · minor · "abl. sg. fem. in -āo, agreeing with bhaddāsaṇāo". bhaddāsaṇa is neuter (Skt bhadrāsana, and the glosser's own entry says neut.). The -āo ablative serves every gender. → abl. sg. neut.
+3. aṭṭaṇa-sālā / -sālaṃ / -sālāo · aṭṭaṇa · minor · The gloss was "exercise, wrestling", with no Jacobi. "Wrestling" has no source. Jacobi's entry is "aṭṭaṇasālā vyāyāmaśālā or pariśramaśālā 60, 102". → "exercise (aṭṭaṇa-sālā, the hall of exercise; the commentary: vyāyāma-śālā)"; the lemma now cites Jacobi and still says the origin is uncertain. Applied to all three forms.
+4. mayaṇijjehiṃ · minor · The gloss "exhilarating, increasing desire" had no Jacobi. He has "mayaṇijja madanavardhana-kara 60", and the unit now has "desire-rousing". → gloss "rousing desire"; the lemma cites Jacobi.
+5. viṃhaṇijjehiṃ · minor · "(Skt bṛṃhaṇīya; Jacobi)" misquoted him. He prints vṛṃhaṇīya, both in the glossary and in the note. → "Jacobi: vṛṃhaṇīya".
+6. aṇega-…-karaṇehiṃ · vāyāma · minor · "Jacobi vayama" was the OCR's garble. His entry is "vāyāma vyāyāma 60". → "(Skt vyāyāma; Jacobi)".
+7. rattāsoga-…-sarise · sarisa · minor · "agreeing with pabhāe or sūre; the bracketed construction is not clear". The note on unit 31 settles it: these locatives describe the sun. → "agreeing with sūre, the sun, named below".
+8. khaciya · minor · "tinged, dappled with reddish-yellow". Jacobi's piñjarita means tinged; "dappled" was dropped from the unit in pass 1. → "tinged reddish-yellow (past participle; printed without a case ending before vva)".
+9. jīva-loe · loa · minor · Labelled "nom. sg. masc.". It ends a chain of locative absolutes. → "loc. sg. masc. in -e, in the locative absolute".
+10. saya-pāga-sahassa-pāgehiṃ · pāga (both) · minor · "a costly medicated oil … the names are explained in more than one way": outside knowledge (see Pass 1, change 16). → the names of oils, "hundred-cooked" and "thousand-cooked"; Jacobi does not say what the numbers count; pāga now cites Jacobi (pāka 60). "instr. pl. neut." → "instr. pl.".
+11. abbhaṃgaṇa-…-nimmāehiṃ · uvvalaṇa · minor · "rubbing down, probably with a paste", credited to Jacobi. His entry is only "uvvalaṇa udvalana 60" (p. 137). → "rubbing (down); Jacobi gives only the Sanskrit, and the exact sense is uncertain".
+12. pahāṇā · minor · Jacobi was left off. Scan p. 156: "pahāṇa pradhāna 55, 147, 211". Added.
+13. uvaṭṭhāṇa-sālaṃ, uvaṭṭhāṇa-sālā · uvaṭṭhāṇa · minor · Jacobi was left off. Scan p. 137: "uvaṭṭhāṇa upasthāna 89. °sālā 57, 58, 62". Added, with °sālā 57, 58.
+14. baṃdhujīvaga-…-sarise · pārāvaṇa · minor · Marked "(Skt pārāvata; uncertain)", but Jacobi gives the equation: scan p. 156, "pārāvaṇa pārāvata 59". → "(Skt pārāvata; Jacobi)".
+15. paṭṭhehiṃ · minor · Marked "(Skt praṣṭha; uncertain)", but Jacobi gives "paṭṭha praṣṭha 60". → "Jacobi".
+16. savv’-iṃdiya-gāya-palhāyaṇijjehiṃ · palhāyaṇijja · minor · Jacobi was left off. Scan p. 155: "palhāyaṇijja prahlādanīya 47, 60, 110, 113". Added.
+17. pīṇaṇijjehiṃ · minor · Jacobi was left off. Scan p. 157: "pīṇaṇijja prīṇanīya 60". The OCR drops the entry. Added.
+18. `__broaden__` evaṃ · minor · "'yes, so'" did not match the unit after Pass 1, change 27. → "'so (be it)', assent in a reply (evaṃ sāmi!, 'So be it, my lord!')".
+19. `__broaden__` aṇuvūhai · minor · Missing. The known gloss "strengthen, dwell on and confirm" does not cover the rendering "praises" (002 §11, now 009 §53). Added: "praises (rendered so in §§11 and 53; Jacobi: anuvṛṃhati)".
+20. dīvaṇijjehiṃ · style · Jacobi was left off ("dīvaṇijja dīpanīya 60"). Added.
+21. koḍuṃbiya-purise, koḍuṃbiya-purisā · koḍuṃbiya · style · The first had "Jacobi kodumbiya" (OCR spelling), the second no Jacobi. His entry is "koḍuṃbiya kauṭumbika 56". Both → "(Skt kauṭumbika; Jacobi)".
+22. baṃdhujīvaga-…-sarise · jāsuyaṇa, hiṃgulaya, niyarāireya · style · The Jacobi references were made exact:
+    - "Jacobi jasuyaṇa = japā" → "Jacobi" (his headword is jāsuyaṇa);
+    - hiṃgulaya: his headword is hiṃguluya;
+    - aireya: Jacobi's entry "airega (°ya) atireka 34, 59" added.
+23. kamalāyara-saṃḍa-bohae · saṃḍa, bohaa · style · Jacobi added ("saṃḍa ṣaṇḍa 59"; "bohaya bodhaka 16, 59").
+24. paḍipunna-…-talehiṃ · tala · style · "instr. pl. masc./neut." The bahuvrīhi agrees with purisehiṃ. → "instr. pl. masc., agreeing with purisehiṃ".
+25. aha-paṃḍure, pabhāe · style · "loc. sg. masc." The gender of pabhāa cannot be seen from the form, and Skt prabhāta is neuter. → "loc. sg."; pabhāa cites Jacobi (pabhāya 59); aha says Jacobi has no entry for it (Pass 1, change 11).
+26. kālāguru-…-uddhuyābhirāmaṃ · kālāguru · style · Jacobi's entry ("kālāgaru kālāguru 32, 44, 57") added.
+27. sahassa-rassiṃmi · rassi · style · Jacobi ("rassi raśmi 59") added, and the compound marked as a bahuvrīhi.
+28. `__broaden__` se · style · Added: "'it', taking up a masculine noun again (sacceṇaṃ esam aṭṭhe se)". The known gloss had only "that, he".
+29. `__broaden__` vattaṃ · style · Added Jacobi's vyāpta (note to §5 and glossary), to match unit 28.
+
+### Verified and kept
+
+- `__broaden__` khattiyassa (gen. for dat.), devāṇuppiyā (voc. pl.), haya-hiyayā (nom. pl. masc.) and viharai (with a participle): all correct and all needed here.
+- sāmi (short i) needs no broaden entry. It is a novel form with its own entry: "sāmi (Skt svāmin; Jacobi) … voc. sg., printed here with a short i". Jacobi's entry is "sāmi svāmin 49, 58".
+- Jacobi references confirmed:
+  - rajjavai (°ī) rājya-pati 52, 80; docca (ducca) dvitīya 53; tacca tṛtīya 53;
+  - dhammiya, devaya, kahā 55; laṭṭha (manohara) … 55; jāgariyā jāgarikā 55;
+  - suiya śuci v. l.; uvayāra upakāra or upacāra 57; kuṃdurukka, turukka id.; gaṃdhiya 57; gaṃdhavaṭṭi;
+  - paccappiṇ- prati + √arp; parahuya parabhṛta 59; ummilliya unmīlita 59; rehaṃta rājamāna 59; niyara nikara 59;
+  - ahakkama (ahā = yathā; kama krama in ahakkama 59); jalaṃta jvalat 59; tilla taila 60; jogga yogya 60;
+  - dappaṇijja darpaṇīya 60; abbhaṃgiya abhyakta 60; nimmāya nirmāta (abhyasta) 60; cheya cheka 60;
+  - mehāvi medhāvin 60; saṃvāhaṇā 60; abhirāma id.; jīva id.
+- Grammar checked form by form:
+  - instr. pl. fem. in -āhiṃ (§55) and instr. pl. masc. in -ehiṃ (the men, §60);
+  - fem. instr. sg. in -āe (the massage);
+  - loc. in -aṃmi/-aṃsi; acc. sg. fem. of the hall's epithets (§57);
+  - nom. pl. masc. uttamā, pahāṇā;
+  - future passive paḍihammissaṃti; imperatives (2nd pl.); rayāviṃti (3rd pl. causative);
+  - bahuvrīhis: vitthinna-viula-bala-vāhaṇe, jiya-parissamehiṃ, avagaya-parissame.
+- Consistency with known-forms: sāmi/sāmī, rāya (ranno, rannā), eya, ta and sumiṇa are glossed in the same way.
+
+### Considered and refused
+
+- maghamaghaṃta, "no Sanskrit equivalent given". Jacobi's entry refers to his notes, where he compares Hindi and Panjabi words (006). The gloss is accurate. Kept.
+- sae is glossed under "sa (Skt sva)", while Jacobi's headword is "saya sva(ka) 66, 88" and does not cite this section. Kept.
+- No glossary entry covers kallaṃ, savisesaṃ or the absolutive tta beyond what the glosser gives, so nothing was added.
+- The member-count rule here counts contracted pairs as one member (gaṃdhodaya, pupphovayāra, uddhuyābhirāma, niyarāireya, paharāparaddha, bālāyava, kamalāyara), as in 008. Kept.
+
+Pass 2 totals: 0 major, 19 minor (changes 1–19), 10 style (changes 20–29).

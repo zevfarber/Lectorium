@@ -52,12 +52,10 @@ VOICES = {
     # audio/<id>/voice.txt; pin it here afterwards, once Zev has heard it.
     "ko-KR": {"name": "", "lang": "ko-KR", "espeak": "ko",
               "candidates": ["ko-KR-Chirp3-HD-Achernar", "ko-KR-Wavenet-A"]},
-    # Russian (Afanasyev's tales, 2026-12-08): one established voice for every tale. The voice reads each
-    # unit's `say`, the post-1918 spelling (no voice reads ѣ, і or final ъ reliably). ru-RU-Chirp3-HD-Achernar
-    # was refused by the API ("does not exist"), so the first run resolves the best female voice (Chirp 3 HD
-    # first) and writes audio/kolobok/voice.txt; pin it here afterwards.
-    "ru-RU": {"name": "", "lang": "ru-RU", "espeak": "ru",
-              "candidates": ["ru-RU-Chirp3-HD-Aoede", "ru-RU-Chirp3-HD-Kore", "ru-RU-Wavenet-E", "ru-RU-Wavenet-A"]},
+    # Russian (Afanasyev's tales, 2026-12-08): one established voice for every tale, reading each unit's
+    # `say`, the post-1918 spelling (no voice reads ѣ, і or final ъ reliably). Achernar was refused by the
+    # API ("does not exist"); the first run resolved ru-RU-Chirp3-HD-Aoede (best female voice of 18), pinned.
+    "ru-RU": {"name": "ru-RU-Chirp3-HD-Aoede", "lang": "ru-RU", "espeak": "ru"},
 }
 
 # Languages with no Google voice and no browser voice (langCode null) that are read by another

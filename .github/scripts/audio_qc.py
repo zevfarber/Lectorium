@@ -63,7 +63,16 @@ def words(text):
     if re.search("[\u0430-\u044f]", text):
         # Russian (2026-12-08): Whisper writes ё or е as it pleases; the spoken layer is modern spelling.
         text = unicodedata.normalize("NFC", unicodedata.normalize("NFD", text).replace("\u0301", "")).replace("\u0451", "\u0435")
-        return re.findall(r"[\u0430-\u044f]+", text)
+        # Compare sound skeletons, not spellings: a correct reading is heard by the recogniser with
+        # unstressed о as а (косолапому → "касалапаму"), unstressed е/я as и (лиса → "леса"), and a
+        # voiced final consonant devoiced (прыг → "прык"); counting those as errors failed good clips.
+        dev = str.maketrans("бвгджз", "пфктшс")
+        out = []
+        for w in re.findall(r"[\u0430-\u044f]+", text):
+            w = w.replace("ъ", "").replace("ь", "")
+            w = w.replace("о", "а").replace("я", "и").replace("е", "и")
+            out.append(w[:-1] + w[-1].translate(dev) if w else w)
+        return [w for w in out if w]
     return re.findall(r"[a-z\u00e0-\u00f6\u00f8-\u00ff\u0153\u00e6]+", text)
 
 

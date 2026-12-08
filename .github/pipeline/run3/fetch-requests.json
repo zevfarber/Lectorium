@@ -3056,5 +3056,90 @@
   "url": "https://archive.org/metadata/dieelamarnatafel02knud",
   "dest": ".github/pipeline/run3/probe/akk-egy/meta-dieelamarnatafel02knud.json",
   "note": "edition metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/epicgilgamish0000rcam",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-epicgilgamish0000rcam.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/assyrischbabylo00jensgoog",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-assyrischbabylo00jensgoog.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/oldbabylonianver00jast",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-oldbabylonianver00jast.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/tontafeln-von-el-amarna",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-tontafeln-von-el-amarna.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/amarna-plates",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-amarna-plates.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/hebrewdelugestor00clayuoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-hebrewdelugestor00clayuoft.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/prisse-papyrus-instruction-of-ptahhotep-1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-prisse-papyrus-instruction-of-ptahhotep-1.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/the-seven-tablets-of-creation.-vol.-1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-the-seven-tablets-of-creation.-vol.-1.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/luzac-vol.-12",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-luzac-vol.-12.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/isbn_9781112071812",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-isbn_9781112071812.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/metadata/ashurversionofse00luck",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-ashurversionofse00luck.json",
+  "note": "edition metadata (round 2)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sinouhit+OR+sinouh%C3%AEt+OR+sanehat+OR+%22sa-nehat%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-maspero-sinouhit.json",
+  "note": "edition search (round 2)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamesch+OR+gilgamish+OR+izdubar+OR+nimrod%29+AND+date%3A%5B1800-01-01+TO+1931-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamesh-pre1930.json",
+  "note": "edition search (round 2)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28select+papyri+hieratic%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-select-papyri.json",
+  "note": "edition search (round 2)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sumerian+epic+paradise+flood%29+AND+creator%3A%28langdon%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-langdon-sumerian-epic.json",
+  "note": "edition search (round 2)"
+ },
+ {
+  "url": "https://zenodo.org/records/2381923/files/article.pdf?download=1",
+  "dest": ".github/pipeline/run3/probe/akk-egy/devaud-zenodo-article.pdf",
+  "note": "Ptahhotep: Dévaud 1916, Zenodo CC0 file"
+ },
+ {
+  "url": "https://catalog.hathitrust.org/api/volumes/full/recordnumber/011984054.json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/hathi-gardiner-ltmr.json",
+  "note": "Sinuhe: Gardiner 1909 at HathiTrust"
  }
 ]

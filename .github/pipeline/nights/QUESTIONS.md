@@ -3118,3 +3118,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 319 · ʿAlī Shār and Zumurrud, continued`.
 - Emended (emend.json, 2): P1145L10 هير→غير ('except', as the transcribing run flagged); P1145L17 مائر→سائر (the archive prints مائر with a precomposed ئ, so the corrected سائر keeps it).
 - Kept as printed with a note: وتدعوا (otiose alif); تريدان run together; الي for الى at P1145L22 (pointed with a dagger alif, tr ilā); مارأينا run together; يشنق/شنق read passive; جاءت الخلق; انكم تحضرون after يجب; تستحوا; وضربت … قبّة read active (ḍarabat), passive offered. Shared glossary: entries for تدع, وصفّت, وأفردت, أمرتهم, الجديد were wrong for general use and were corrected; شعرها lost a stray drafting remark. Nothing waits on the owner.
+
+## Night 320 (P1146L13–P1148L08, published 2026-12-08, unattended)
+- Library label: `Night 320 · ʿAlī Shār and Zumurrud, continued`.
+- Emended: none. Kept as printed with a note: بمارتبته run together (bi-mā rattabathu); أكل twice for ākulu/ākula (one hamza'd alif, tr ā); ارموها read imperative irmūhā, but بعد ان ارموا read as a Middle Arabic form IV perfect armaw (uncertain, noted); حيّاك read as colloquial ḥayyāk 'weaver' (Classical ḥāʾik); فان الا بعد (al-abʿad, 'this wretch', meaning 'I') set as two words in the print and kept as two tokens; هنّاك for hannaʾaka; ضِرب with its printed kasra; وقداتيت, ياكلب run together; شهر زاد as two words in the dawn formula. Nothing waits on the owner.

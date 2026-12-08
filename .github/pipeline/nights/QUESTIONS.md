@@ -3159,3 +3159,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 326 · ʿAlī Shār and Zumurrud, continued`.
 - Emended (emend.json, 3 entries): P1159L01 بي→في (as the transcribing run flagged); P1159L02 بارما لها→بارسالها ('of her sending for him'; م for س and a misplaced word break, like ومافر in Night 325).
 - Kept as printed with a note: ان علي شار with no alif of the accusative (Night 325 has عليا) — read uninflected, ʿAlī Shār, as a fixed name; run-together شاروانا, لمّاشبع, وصاركل, كلواحد, لا بدّان, عندالركبة; Middle Arabic ذهبت الحمام, ما اتعدّى, اطلع بالتكبيس الى فوق. Glossary: only new keys were added; existing shared entries were left unchanged. Nothing waits on the owner.
+
+## Night 327 (P1159L14–P1161L21, published 2026-12-08, unattended)
+- Library label: `Night 327 · ʿAlī Shār and Zumurrud ends / Hārūn al-Rashīd's Sleepless Night begins`. The new tale's heading is only ومما يحكى, so the run named it by its opening (the caliph's sleepless night with Masrūr); ʿAlī ibn Manṣūr of Damascus and his tale of Jubayr and Budūr follow in Night 328. If the owner prefers another name, change `part` here and keep it for the continuing nights.
+- Emended (emend.json, 2): P1159L17 اغملك→اعملك (as the transcribing run flagged); P1160L13 تضيبه→قضيبه.
+- The night is sexually explicit (Zumurrud's unmasking in bed and the lovemaking, framed in prayer postures); translated in full, no omission, no advisory. كسّ is rendered 'cunt', فرج 'vulva/sex'.
+- Kept as printed with a note: واَعْرِكْه with its printed fatḥa on the alif; نُمْ with the printed damma (the second ونم pointed Classical nam); كان ذكره لم ينتصب; ضناه الغرام read as a verb; يرصع (sense uncertain); تتبع read form IV; أُأْمر as printed (uʾmuru); run-together السعيدان, والّاضربت, اريدان, انظرلي, لايدرين, لاتهفو, غيران; indicative يفيضون/ينشدون/يقصّون after ان; ودخل منزله with the subject shifting to ʿAlī Shār.
+- Declined from review: writing `wa-aʿrik-hu` with a hyphen in tr (no house rule; left `wa-aʿrikhu`). Nothing waits on the owner.

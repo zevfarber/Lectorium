@@ -3138,3 +3138,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed with a note: مَنّ with a stray printed shadda (read man); اذنتَ with a printed fatḥa on the tāʾ (read adhinat); وضحكتْ اسنانه (read 'his teeth showed'; possibly for اصطكّت 'chattered'); لاننّا with the shadda on the second nūn; آفتّش colloquial 1sg; الصحن الارزّ as apposition; يستاهل for yastaʾhil; run-together السعيدان, لاهناك, فمدّيده, وارادان, لايحلّ, مافعلتم, ولمّاراى, ومازال.
 - Declined from review: making the dagger alif on هذا/ذلك uniform across the night (marks only; left as drafted, mixed).
 - Possible inconsistency for the owner to weigh: Night 321's `about` places Jawān's arrival at "the third new moon", but this night's text puts the third new moon after Jawān's flaying (ولما هلّ الشهر الثالث, with Rashīd al-Dīn). Night 321's about was not changed by this run. Nothing waits on the owner.
+
+## Night 323 (P1152L06–P1153L21, published 2026-12-08, unattended)
+- Library label: `Night 323 · ʿAlī Shār and Zumurrud, continued`.
+- Emended (emend.json, 1): P1152L13 الذكاكين→الدكاكين, as the transcribing run flagged.
+- Kept as printed with a note (doubtful): P1153L09 يحشى جلده ساسا — Night 321's same sentence for Barsūm has تبنا 'straw'; ساسا may be a corruption of it or an unrecorded word, so the print is kept and the translation hedges ('[with straw?]'). If the owner prefers emending to تبنا, add it to emend.json and change the word in nights-323.json.
+- Read ومعها خرج مال as khurj, 'a saddlebag of money' (the bag of gold she fled with), not the verb kharaja. Middle Arabic noted: ودلّينه (f. pl. dallaynahu), مقفولة, fattasha ʿalā. Nothing waits on the owner.

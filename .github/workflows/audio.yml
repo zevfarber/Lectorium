@@ -37,8 +37,14 @@ on:
 permissions:
   contents: write
 
+# Two queues (2026-12-08). GitHub keeps only ONE waiting run per concurrency group and cancels the
+# older one when another arrives, so with one shared group every push (they come every few minutes)
+# cancelled a waiting sweep: the 'missing' dispatch of 2026-12-08 13:35 and at least one daily sweep
+# were lost that way. Sweeps (schedule, dispatch) now queue apart from push builds and may run beside
+# one; the commit step merges audio/_tts-usage.json (merge_usage.py) and, where both made the same
+# story's files, keeps the copy already on main.
 concurrency:
-  group: build-audio
+  group: build-audio-${{ github.event_name == 'push' && 'push' || 'sweep' }}
   cancel-in-progress: false
 
 jobs:
@@ -110,6 +116,9 @@ jobs:
         run: |
           git config user.name "lectorium-audio-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          # usage counts from a build running beside this one are added, not overwritten
+          echo 'audio/_tts-usage.json merge=ttsusage' >> .git/info/attributes
+          git config merge.ttsusage.driver 'python3 .github/scripts/merge_usage.py %O %A %B'
           git add audio/
           if git diff --cached --quiet; then
             echo "No audio changes to commit."
@@ -122,7 +131,7 @@ jobs:
               exit 0
             fi
             echo "push rejected on attempt $attempt — main moved under this run; rebasing onto it"
-            if ! git pull --rebase --autostash origin main; then
+            if ! git pull --rebase --autostash -X ours origin main; then
               echo "REBASE FAILED — refusing to force. The audio is committed locally on the"
               echo "runner and will be lost; re-run this workflow once main is settled."
               exit 1

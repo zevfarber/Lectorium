@@ -3148,3 +3148,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 324 (P1154L01–P1155L23, published 2026-12-08, unattended)
 - Library label: `Night 324 · ʿAlī Shār and Zumurrud, continued`.
 - Emended: none. Kept as printed with a note (the edition's habits): تنهي for تنهى; جرى العادة (jary with ى); عزوجل, ياربَّ, مايكون, لمارقد, ماوقع, لايخجل run together. Nothing waits on the owner.
+
+## Transcription PDF 1180–1187 (pp. 1158–1165, 2026-12-08, unattended)
+- Several pass agents read most lines from the page bands rather than the 2x line crops, so a shared misreading would not show as a dispute. This run therefore also sent the adjudicator every place where both passes agreed but the Vision draft differed (69 checks; a throwaway script, not committed). Vision was wrong in almost all of them; the adjudicator changed a handful (spacing as printed, e.g. السعيدان run together on P1159/P1162). Decided meanwhile: no change to the runbook. If later runs see the same band-reading, adding this check to `diff_passes.py` would be cheap. Nothing waits on the owner.
+- Kept as printed, for the publishing runs to weigh: P1159L01 بي ذلك (dot below, for في); P1159L17 اغملك (dot over the ع, for اعملك); P1162L03 ارتك (for ارقك, 'your sleeplessness'); P1162 اللي for الذي (colloquial, twice).
+- `tools/nights_index.py` now matches the night formula on a mark-free copy of the text, because P1165L10 prints الليلَة … والعشرَون with fatḥa strokes and the label was missed. The ordinal is still reported exactly as archived, and the tool's output on the archive as it stood before this batch is unchanged. Nothing waits on the owner.
+- Running header numbers are hard to read in this type (٢/٣/٤ look alike; two passes read p. 252 as 254). Sequence and the clear headers on PDF 1182 (250), 1183 (251) and 1187 (255) confirm printed = PDF − 22.

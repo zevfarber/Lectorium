@@ -7534,5 +7534,117 @@
   "dest": ".github/pipeline/run3/probe/akk-egy/gbooks-virey-AV8V.json",
   "at": "2026-12-08T18:33:44Z",
   "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T21:15:25Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T21:15:26Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T21:15:28Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusski00afangoog/narodnyiarusski00afangoog_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski00afangoog_djvu.txt",
+  "at": "2026-12-08T21:15:35Z",
+  "status": 200,
+  "bytes": 2160792,
+  "sha256": "55cce54be4f36de84b4632859d1d676b0dc3b3052441dbf5d4725769e983855b"
+ },
+ {
+  "url": "https://archive.org/metadata/narodnyiarusski00afangoog",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski00afangoog_meta.json",
+  "at": "2026-12-08T21:15:46Z",
+  "status": 200,
+  "bytes": 138108,
+  "sha256": "2b185f232cad085d679d5d64840620ffd8338db213313753e19d3f660734e57c"
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusski01afangoog/narodnyiarusski01afangoog_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski01afangoog_djvu.txt",
+  "at": "2026-12-08T21:15:47Z",
+  "status": 200,
+  "bytes": 1760395,
+  "sha256": "5bc86cf2a4ec76d3fe40734f555dab18330d8426a6af4d806126c46c9200790c"
+ },
+ {
+  "url": "https://archive.org/metadata/narodnyiarusski01afangoog",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski01afangoog_meta.json",
+  "at": "2026-12-08T21:15:51Z",
+  "status": 200,
+  "bytes": 105874,
+  "sha256": "f9109cf4ed73e035c1f254bf0986914618362fad348aff0e42eea4a36194b6c7"
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusski02afangoog/narodnyiarusski02afangoog_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski02afangoog_djvu.txt",
+  "at": "2026-12-08T21:15:53Z",
+  "status": 200,
+  "bytes": 1358877,
+  "sha256": "954457ffc86190c7d7aa5c5f5d31c105eb2d6340dd8bf49d96ae52630232ca91"
+ },
+ {
+  "url": "https://archive.org/metadata/narodnyiarusski02afangoog",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusski02afangoog_meta.json",
+  "at": "2026-12-08T21:15:55Z",
+  "status": 200,
+  "bytes": 5323,
+  "sha256": "a76c150e850e01f76eab7e41932d19a3f9178038dd4dba43da4025c6bf68a092"
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-08T21:15:58Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/metadata/iii-1860",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_meta.json",
+  "at": "2026-12-08T21:16:06Z",
+  "status": 200,
+  "bytes": 12182,
+  "sha256": "5447455b7c906e233d1d9c801a15b373b07e8af42c2a29db2f58b73c03154aca"
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusskii01afanuoft/narodnyiarusskii01afanuoft_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusskii01afanuoft_djvu.txt",
+  "at": "2026-12-08T21:16:07Z",
+  "status": 200,
+  "bytes": 1863949,
+  "sha256": "12e08813d88b42705440ed6f7869288f6816c6aa3de9703f47d7c96f9a90a893"
+ },
+ {
+  "url": "https://archive.org/metadata/narodnyiarusskii01afanuoft",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusskii01afanuoft_meta.json",
+  "at": "2026-12-08T21:16:15Z",
+  "status": 200,
+  "bytes": 110318,
+  "sha256": "5966b80a72ae168804da3346aa249d0c0a63abb3fc9da98ba09d4788a4c2e778"
+ },
+ {
+  "url": "https://archive.org/download/narodnyiarusskii02afanuoft/narodnyiarusskii02afanuoft_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusskii02afanuoft_djvu.txt",
+  "at": "2026-12-08T21:16:16Z",
+  "status": 200,
+  "bytes": 1861829,
+  "sha256": "b058761794ff40f475965c60b655262e3d9518f9c7295185c1c332ea8f292e34"
+ },
+ {
+  "url": "https://archive.org/metadata/narodnyiarusskii02afanuoft",
+  "dest": ".github/pipeline/afanasyev/source/raw/narodnyiarusskii02afanuoft_meta.json",
+  "at": "2026-12-08T21:16:25Z",
+  "status": 200,
+  "bytes": 109885,
+  "sha256": "770b1f8b72a7d169316783ad643042afda92be9b21a03ff053de0216f2a2a906"
  }
 ]

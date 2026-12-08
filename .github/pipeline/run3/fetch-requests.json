@@ -3271,5 +3271,20 @@
   "url": "https://archive.org/metadata/keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien",
   "dest": ".github/pipeline/run3/probe/akk-egy/meta-keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-au.json",
   "note": "Enuma Elish copies metadata"
+ },
+ {
+  "url": "https://archive.org/download/cuneiformtextsfr0013brit/cuneiformtextsfr0013brit.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/ct13-1901-a.pdf",
+  "note": "Enuma Elish: CT XIII (King 1901), copies of the Creation tablets"
+ },
+ {
+  "url": "https://archive.org/download/cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-xiii/Cuneiform%20texts%20from%20Babylonian%20tablets%2C%20%26c.%20in%20the%20British%20Museum.%20Part%20XIII.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/ct13-1901-b.pdf",
+  "note": "Enuma Elish: CT XIII, second scan"
+ },
+ {
+  "url": "https://archive.org/download/keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien/Keilschrifttexte%20aus%20Assur%20religi%C3%B6sen%20Inhalts%2C%20Erster%20Band%20autographien.pdf",
+  "dest": ".github/pipeline/enuma-elish/source/raw/kar1-ebeling1919.pdf",
+  "note": "Enuma Elish: KAR I (Ebeling 1915-19), copies of the Assur tablets"
  }
 ]

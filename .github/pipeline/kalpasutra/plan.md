@@ -11,7 +11,7 @@
 | kalpasutra-006 | The fourteen dreams: the elephant, the bull, the lion, the goddess Śrī | Jacobi pp. 42–43 | published |
 | kalpasutra-007 | The fourteen dreams: the garland, the moon, the sun, the banner, the vase, the lotus lake, the sea of milk | Jacobi pp. 44–45 | published |
 | kalpasutra-008 | The fourteen dreams: the palace, the heap of jewels, the fire; Tisalā tells the king, and his reading | Jacobi pp. 46–47 | published |
-| kalpasutra-009 |  | Jacobi pp. 48–49 | todo |
+| kalpasutra-009 |  | Jacobi pp. 48–49 | established |
 | kalpasutra-010 |  | Jacobi pp. 50–51 | todo |
 | kalpasutra-011 |  | Jacobi pp. 52–53 | todo |
 | kalpasutra-012 |  | Jacobi pp. 54–55 | todo |

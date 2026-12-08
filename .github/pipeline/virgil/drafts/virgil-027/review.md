@@ -121,3 +121,68 @@ I added 9 entries to `scan-fixes.json`, appended after G3.422 in line order, in 
   - check `i` against the drafter's own "avoided" list in `new-renderings.md` (86–87 used one of the listed phrasings);
   - avoid "the high road" for a literal road on high.
 - **`draft.py` is stale** against the reviewed `units.json`. Do not re-run `make_units.py` for this part.
+
+## Pass 2
+
+I re-checked all 47 units and the top-level fields from scratch, against the same list as pass 1: every grammatical label, quantity, elision list and cross-reference in `n`; `t`→`l` word by word; `l`↔`i`; remembered English in `i`; note lengths. Cross-references were re-checked in `source/virgil-greenough.json` (G. 1.2, 1.4, 2.9, 2.41, 2.213, 1.397, 3.41, 3.450, Ecl. 9.30): all right. Paragraph marks (1, 8, 51, 67, 88, 103) match the archive; the small-letter notes at 65 and 82 are right (64 *circum.*, 81 *glandis.*). No modern translation was opened; nothing was looked up.
+
+`units.json` was edited by script (`edit027p2.py` in the session scratchpad): exact replacements, each asserted once; `t`, `ln`, `p`, `v`, `title`, `titleEn`, `part`, `about` asserted unchanged; `l` line breaks equal to `t`'s; notes 15–140 words; no `sc`. `new-renderings.md` needed no change (no row touches these fields).
+
+### Changes to units.json
+
+| ln | field | before → after, and why | severity |
+|---|---|---|---|
+| 58 | l | "Next, when, sent out…" → "Next, when, now sent out…". *iam* was dropped from `l`. | minor |
+| 67 | i | "you can tell at once, long beforehand, what…" → "you can tell at once from far off, before it begins, what…". `l` and `i` disagreed on *longe* ("from far off" / "long beforehand"); `l` has the plain sense, *prae-* gives "before". | minor |
+| 67 | n | "'licet… praesciscere' — 'it is possible to know beforehand'" → "'licet longe praesciscere' — 'one may know beforehand from far off'". The note now accounts for *longe*, in step with `l`/`i`. | minor |
+| 91 | n | Added: "The last syllable of 'melior', short in prose, counts long here, at the line's main pause." The scansion at 92 (*hic mĕlĭōr ‖ īnsignis*) lengthens *-or* at the hephthemimeral caesura; the reader sees the long mark, so it is worth one sentence (now 120 words). | style |
+| 62 | l | "Here you the ordered sprinkle flavours" → "Hither you…". *Huc* is "to here", as the note says ("to this place"). | style |
+| 1 | n | "'next, straight on', from Book III." → "'next, straight on', i.e. going straight on from Book III." The old wording could be read as saying the word was taken from Book III. | style |
+| 107 | n | "'altum… iter' — 'the high road'" → "'the road on high'". This is the same reason pass 1 gave for changing `i` ("the high road" in English means the main road). | style |
+
+Counts for pass 2: **0 major, 3 minor, 4 style** (7 replacements in 6 unit fields).
+
+### Findings refused or kept (checked, no change)
+
+- **37 *Utraque* "long by position before tr"** (scan-fixes G4.37 reason). Strictly the syllable is common (mute plus liquid). It is long here, the reason's scansion is right, and the wording does not affect `sc`. Kept.
+- **77 *erumpunt portis* "ablative of separation"**. An ablative of the way by which ("through the gates") is also possible. The `l` "out of the gates" fits both readings. Kept.
+- **32 *insignibus alis* "ablative of description"**. Kept: this is defensible, and the `i` "marked out by their wings" fits it.
+- **90 doubled "in" in `l`, 4 *poetic plural*, 99 *lita corpora* nominative, 43 *fōvēre* perfect, 55 *lĕves*.** I re-checked these independently and agree with pass 1.
+- **`i` echoes.** I re-checked every `i` against memory of the familiar versions. Beyond pass 1's rewordings, I found no distinctive echo; 6, 80–81, 86–87, 90 and 106 are all clear of the stock wordings.
+
+### Scansion
+
+I hand-scanned all 9 G4.* entries in `scan-fixes.json` again. In each, the words match the line, the number of `sc` strings matches the reader's words, the syllable counts and foot patterns are as stated, and the caesura marks are placed rightly: G4.4 (D D S S D S), G4.37 (D D D D D S), G4.38 (S S S S D S, consonantal u in *tenuia*), G4.39 (S D S S D S), G4.40 (S S S S D S), G4.41 (S D S D D S), G4.45 (D S S D D S), G4.73 (D S D S D S), G4.86 (S D S S D S; *mōtūs* is nom. pl., so its *-ūs* is long by nature as well). All are confirmed.
+
+I also re-ran `scan_latin.py` (report only, on a scratch copy) and read every line's fit. Beyond the entered lines I found no error. I checked these by hand: 29 (*Eurus*), 51, 67, 70, 72, 81, 87, 89 (*eum* not elided; correct), 90, 92 (*melior* lengthened at the caesura, cost 0.3, right), 99, 107, 112, 113 (*cui*), 115.
+
+### Gloss corrections (gloss.json)
+
+Parse errors, corrected in place:
+- **admiranda**: "n. nom. pl." → "n. acc. pl." (*spectacula* is the object of *dicam*).
+- **atterat, decutiat**: "jussive" → "in a relative clause after quō" (9–12 *quo neque sit… decutiat… atterat*).
+- **immitibus**: "abl. pl." → "m. dat. pl., with nīdīs" (the note's dative, "for the nests").
+- **lita**: "n. acc. pl." → "n. nom. pl., with corpora". This matches the reading the review confirmed (*corpora* nominative in apposition).
+- **squalentia**: "n. acc. pl." → "n. nom. pl., with terga" (*terga* is the subject of *Absint*).
+- **virentia**: "n. acc. pl." → "n. nom. pl., with stagna" (subject of *adsint*).
+- **__broaden__ effossis**: the addition said "abl. abs. with latebrīs". Here the phrase is an ablative of place ("in dug-out hiding-places", as the note says), so it now reads "also f. abl. pl., with latebrīs, abl. of place ('in hiding-places dug out')".
+
+Over 230 characters, so the additions were shortened (each old entry kept whole, then " · "):
+- **fovere**: "· also 3rd pl. perf. (= fōvērunt)".
+- **fuerint**: "· also with a perf. part. (seu … fuerint … texta)".
+- **possint**: "· also in a purpose clause after ut".
+- **suta**: "· also adj., n. nom. pl. ('stitched')".
+
+Checked by script: all 153 novel forms are present with no extras; every `__broaden__` value begins with the current `virgil-glossary.json` entry plus " · "; every value is ≤230 characters.
+
+### For QUESTIONS.md, additions from pass 2
+
+- **Reading call, for the owner to overrule**: 70 *longe praesciscere* is read as "know beforehand from far off" (`l`, `i` and the note now agree). "Long beforehand" is the alternative.
+- **Glosser watch list, added**:
+  - give a participle the case of its noun in this line, not a default accusative (*squalentia*, *virentia*, *lita*, *admiranda*: 4 nominative/accusative slips);
+  - a subjunctive in a relative clause after *quō* is not jussive (*atterat*, *decutiat*);
+  - say an ablative is absolute only when it is (*effossis*);
+  - keep `__broaden__` values ≤230 characters (4 were over).
+- **Drafter watch list, added**:
+  - `l` dropped *iam* (58);
+  - `l` and `i` disagreed on an adverb (*longe*, 70).

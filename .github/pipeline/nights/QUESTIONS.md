@@ -3144,3 +3144,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 1): P1152L13 الذكاكين→الدكاكين, as the transcribing run flagged.
 - Kept as printed with a note (doubtful): P1153L09 يحشى جلده ساسا — Night 321's same sentence for Barsūm has تبنا 'straw'; ساسا may be a corruption of it or an unrecorded word, so the print is kept and the translation hedges ('[with straw?]'). If the owner prefers emending to تبنا, add it to emend.json and change the word in nights-323.json.
 - Read ومعها خرج مال as khurj, 'a saddlebag of money' (the bag of gold she fled with), not the verb kharaja. Middle Arabic noted: ودلّينه (f. pl. dallaynahu), مقفولة, fattasha ʿalā. Nothing waits on the owner.
+
+## Night 324 (P1154L01–P1155L23, published 2026-12-08, unattended)
+- Library label: `Night 324 · ʿAlī Shār and Zumurrud, continued`.
+- Emended: none. Kept as printed with a note (the edition's habits): تنهي for تنهى; جرى العادة (jary with ى); عزوجل, ياربَّ, مايكون, لمارقد, ماوقع, لايخجل run together. Nothing waits on the owner.

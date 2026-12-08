@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+"""Hittite Laws builder (pilot, 2026-12-08).
+
+    python3 build.py <part-id>      drafts/<id>/units.json -> /<id>.json (story), checks, manifest entry
+
+A unit in units.json: {ln, line, p?, l, i?, n?, words: [{r, say, m: [[lemma, gloss], ...], xr?}]}
+`r` is the transliteration in this work's notation (conventions.md):
+  hittite syllables lowercase, hyphen-joined          ták-ku, ku-iš-ki
+  Sumerogram CAPS, dots inside one word-sign          SAG.DU, KÙ.BABBAR, LÚ-an  (-an = Hittite ending, comp)
+  Akkadogram CAPS between < >                         <I-NA>, <EL-LUM>, ŠU-<ŠU>
+  determinative CAPS in braces                        {URU}Ḫa-at-ti, {LÚ}DAM.GÀR
+  numbers                                             1, 20
+  restored signs in [ ]                               [ták]-ku
+The cuneiform is never typed: each value is looked up in VALUES below (value -> key in signs-cuneiform.json),
+and the glyph comes from that file. The words' `xr` (word-sign cross-references) is completed here: the
+Akkadian reading given in xr.akk is looked up in the published Laws of Hammurabi, and the first unit where
+that lemma occurs becomes xr.hmb = {id, ln}.
+"""
+import glob, json, os, re, sys, unicodedata
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+WORK = json.load(open(os.path.join(HERE, 'work.json'), encoding='utf-8'))
+
+# value -> sign key (signs-cuneiform.json). Hittite values with modern indices.
+VALUES = {
+ # syllables
+ 'a': 'A', 'ap': 'AB', 'aḫ': 'AH', 'al': 'AL', 'an': 'AN', 'ar': 'AR', 'aš': 'ASH', 'at': 'AD', 'az': 'AZ',
+ 'da': 'DA', 'du': 'DU', 'e': 'E', 'eš': 'ESH', 'ḫa': 'HA', 'ḫi': 'HI', 'ḫu': 'HU', 'i': 'I', 'ia': 'IA',
+ 'ik': 'IG', 'in': 'IN', 'ir': 'IR', 'iš': 'ISH', 'it': 'A2', 'iz': 'GISH', 'ka': 'KA', 'kán': 'GAN2', 'en': 'EN', 'gi': 'GI', 'šar': 'SAR', 'pát': 'BAD', 'ak': 'AK', 'ir': 'IR',
+ 'kar': 'KAR', 'ki': 'KI', 'kir': 'GIR2', 'ku': 'KU', 'la': 'LA', 'lu': 'LU', 'le': 'LI', 'li': 'LI', 'ma': 'MA',
+ 'me': 'ME', 'mi': 'MI', 'na': 'NA', 'ni': 'NI', 'nu': 'NU', 'pa': 'PA', 'pár': 'BAR', 'pé': 'BI', 'pí': 'BI',
+ 'pu': 'BU', 'ra': 'RA', 'ri': 'RI', 'tal': 'RI', 'ru': 'RU', 'ša': 'SHA', 'še': 'SHE', 'ši': 'IGI',
+ 'šu': 'SHU', 'ta': 'TA', 'ták': 'DAG', 'tar': 'TAR', 'ti': 'TI', 'tu': 'TU', 'u': 'U', 'ú': 'U2', 'ug': 'UG',
+ 'uḫ': 'UH', 'uk': 'UG', 'ul': 'UL', 'um': 'UM', 'un': 'UN', 'ur': 'UR', 'uz': 'UZ3', 'uš': 'USH', 'ut': 'UD',
+ 'wa': 'PI', 'wi': 'PI', 'za': 'ZA', 'zi': 'ZI', 'ku₄': 'KU4', 'ták': 'DAG',
+ # word-signs (Sumerian and Akkadian values)
+ 'A': 'A', 'ŠÀ': 'SHA3', 'É': 'E2', 'GAL': 'GAL', 'LIM': 'IGI', 'LÚ': 'LU2', 'MUNUS': 'SAL', 'ÌR': 'ARAD',
+  'SAG': 'SAG', 'DU': 'DU', 'KÙ': 'KU3', 'BABBAR': 'UD', 'MA': 'MA', 'NA': 'NA',
+ 'GÍN': 'GIN2', 'DAM': 'DAM', 'GÀR': 'GAR3', 'URU': 'URU', 'KUR': 'KUR', 'LUGAL': 'LUGAL', 'ŠU': 'SHU',
+ 'ZU': 'ZU', 'I': 'I', 'EL': 'EL', 'LUM': 'LUM', 'LAM': 'LAM', 'Ù': 'U3', 'ŠA': 'SHA', 'KA': 'KA',
+ 'ZU₉': 'KAxUD', 'GÌR': 'GIR3', 'GIŠ': 'GISH', 'UN': 'UN', 'U₁₉': 'URU', 'ME': 'ME', 'U': 'U',
+ 'ŠÚ': 'SHU2', 'ŠE': 'SHE', 'D': 'AN', 'ME': 'ME', 'LU': 'LU',
+}
+
+def die(*a):
+    print('REFUSED:', *a); sys.exit(1)
+
+def signs():
+    return json.load(open(os.path.join(ROOT, 'signs-cuneiform.json'), encoding='utf-8'))['signs']
+
+TOK = re.compile(r'(\{[^}]+\})|(<[^>]+>)|([^\-\.\s{}<>]+)|([\-\.])')
+
+BR = {'open': False}
+
+def _rest(tok):
+    """True if any part of tok lies inside [ ] (the state carries across tokens and words of a unit)."""
+    inside = BR['open']
+    for ch in tok:
+        if ch == '[': BR['open'] = True; inside = True
+        elif ch == ']': BR['open'] = False
+    return inside or BR['open']
+
+def parse(r, S, where):
+    """transliteration -> glyph list"""
+    glyphs = []
+    pos = 0
+    for m in TOK.finditer(r):
+        det, akk, tok, sep = m.groups()
+        if sep:
+            continue
+        if det:
+            _rest(det)
+            name = det[1:-1].replace('[', '').replace(']', '')
+            for v in re.split(r'\.', name):
+                key = VALUES.get(v)
+                if not key: die(where, 'no sign for determinative', v)
+                glyphs.append({'sign': key, 'role': 'det', 'tr': v})
+            continue
+        if akk:
+            for v in re.split(r'[\-\.]', akk[1:-1]):
+                rest = _rest(v)
+                v2 = v.replace('[', '').replace(']', '')
+                key = VALUES.get(v2)
+                if not key: die(where, 'no sign for Akkadogram value', v2)
+                g = {'sign': key, 'role': 'log', 'lg': 'akk', 'tr': v2}
+                if rest: g['rest'] = True
+                glyphs.append(g)
+            continue
+        rest = _rest(tok)
+        v = tok.replace('[', '').replace(']', '')
+        if not v:
+            continue
+        if re.fullmatch(r'\d+', v):
+            n = int(v)
+            NUM = {1: ('DISH', None), 2: ('MIN', None), 3: ('DISH', 'CUNEIFORM NUMERIC SIGN THREE DISH'),
+                   4: ('DISH', 'CUNEIFORM NUMERIC SIGN FOUR DISH'), 5: ('DISH', 'CUNEIFORM NUMERIC SIGN FIVE DISH'),
+                   6: ('DISH', 'CUNEIFORM NUMERIC SIGN SIX DISH'), 10: ('U', None), 20: ('U', 'CUNEIFORM SIGN U U'),
+                   30: ('ESH', None)}
+            if n not in NUM: die(where, 'number', n, 'not in the numeral table')
+            k, u = NUM[n]
+            g = {'sign': k, 'role': 'num', 'tr': v}
+            if u: g['u'] = u
+            if rest: g['rest'] = True
+            glyphs.append(g); continue
+        if v == 'ME' and glyphs and glyphs[-1]['role'] == 'num':   # 1 ME = one hundred
+            glyphs.append({'sign': 'ME', 'role': 'num', 'tr': 'ME', **({'rest': True} if rest else {})}); continue
+        if v == 'GÉME':      # MUNUS.KUR, two signs, one word-sign
+            glyphs.append({'sign': 'SAL', 'role': 'log', 'lg': 'sum', 'tr': 'GÉME'})
+            glyphs.append({'sign': 'KUR', 'role': 'log', 'lg': 'sum', 'tr': ''})
+            continue
+        key = VALUES.get(v)
+        if not key and not v.isupper():       # a proper name's capital: Ḫa-at-ti
+            key = VALUES.get(v[0].lower() + v[1:])
+        if not key: die(where, 'no sign for value', repr(v))
+        if v.isupper() or v in ('Ù',):
+            g = {'sign': key, 'role': 'log', 'lg': 'sum', 'tr': v}
+        else:
+            g = {'sign': key, 'role': 'phon', 'tr': v}
+        if rest: g['rest'] = True
+        glyphs.append(g)
+    # Hittite endings written after a word-sign: phonetic complements
+    seen_log = False
+    for g in glyphs:
+        if g['role'] == 'log': seen_log = True
+        elif g['role'] == 'phon' and seen_log: g['role'] = 'comp'
+    return glyphs
+
+def fill(g, S, where):
+    key = g['sign']
+    if key not in S: die(where, 'sign', key, 'not in signs-cuneiform.json — add it with run3/signs.py')
+    ch = unicodedata.lookup(g['u']) if g.get('u') else S[key]['glyph']
+    out = {'s': ch, 'sign': key, 'role': g['role'], 'tr': g['tr']}
+    for f in ('lg', 'rest', 'u', 'val', 'nl'):
+        if f in g: out[f] = g[f]
+    return out
+
+def hammurabi_index():
+    """Akkadian lemma -> first {id, ln} in the published Laws of Hammurabi (in reading order)."""
+    man = json.load(open(os.path.join(ROOT, 'stories.json'), encoding='utf-8'))['stories']
+    order = [m for m in man if m['id'].startswith('hammurabi-')]
+    order.sort(key=lambda m: m.get('seq', 0))
+    idx = {}
+    for m in order:
+        d = json.load(open(os.path.join(ROOT, m['file']), encoding='utf-8'))
+        for k, s in enumerate(d['sentences']):
+            for w in s.get('words', []):
+                for mo in w.get('morph', []):
+                    idx.setdefault(mo['lemma'], {'id': d['id'], 'ln': s.get('ln'), 'gloss': mo.get('gloss', '')})
+    return idx
+
+def build(pid):
+    S = signs()
+    src = os.path.join(HERE, 'drafts', pid, 'units.json')
+    U = json.load(open(src, encoding='utf-8'))
+    part = next(p for p in json.load(open(os.path.join(HERE, 'parts.json'), encoding='utf-8'))['parts'] if p['id'] == pid)
+    HM = hammurabi_index()
+    sents, gloss, problems = [], {}, []
+    for ui, u in enumerate(U['units']):
+        BR['open'] = False
+        words = []
+        for wi, w in enumerate(u['words']):
+            where = f'{pid} unit {ui} word {wi} ({w["r"]})'
+            gl = parse(w['r'], S, where)
+            if w.get('nl'): gl[0]['nl'] = True
+            # Hittite reading of the word-sign, where known: on its first glyph; later word-sign glyphs quiet
+            if w.get('hit'):
+                first = True
+                for g in gl:
+                    if g['role'] == 'log':
+                        g['val'] = w['hit'] if first else ''
+                        first = False
+            glyphs = [fill(g, S, where) for g in gl]
+            ww = {'reading': re.sub(r'[<>]', '', w['r']),
+                  'say': w['say'], 'glyphs': glyphs, 'morph': []}
+            for lem, gls in w['m']:
+                ww['morph'].append({'lemma': lem, 'gloss': gls, 'g': list(range(len(glyphs)))})
+                gloss.setdefault(lem, gls)
+            if w.get('xr'):
+                xr = []
+                for x in w['xr']:
+                    x = dict(x)
+                    a = x.get('akk')
+                    if a and a in HM:
+                        x['hmb'] = {'id': HM[a]['id'], 'ln': HM[a]['ln']}
+                    xr.append(x)
+                ww['xr'] = xr
+            if w.get('nl'): ww['nl'] = True
+            words.append(ww)
+        # every word-sign must be explained
+        for ww in words:
+            if any(g['role'] == 'log' for g in ww['glyphs']) and not ww.get('xr'):
+                problems.append(f'{pid} unit {ui}: word {ww["reading"]} has a word-sign but no xr')
+        t = ' '.join(''.join(g['s'] for g in ww['glyphs']) for ww in words)
+        s = {'t': t, 'l': u['l']}
+        if u.get('i'): s['i'] = u['i']
+        if u.get('n'): s['n'] = u['n']
+        s['ln'] = u['ln']; s['col'] = u.get('col', 'I'); s['line'] = u['line']
+        if u.get('p'): s['p'] = True
+        s['words'] = words
+        sents.append(s)
+    H = WORK['header']
+    story = {'id': pid, 'title': U['title'], 'titleRead': U['titleRead'], 'titleEn': part['titleEn'],
+             'language': H['language'], 'langCode': None, 'script': 'cuneiform', 'font': H['font'],
+             'work': H['work'], 'workEn': H['workEn'], 'part': part['part'], 'numbering': 'clause',
+             'signLegend': True, 'detLabels': True,
+             'source': WORK['sourceStatement'].replace('{range}', part['range']), 'about': U['about'],
+             'sentences': sents, 'glossary': dict(sorted(gloss.items()))}
+    if problems:
+        die(*problems)
+    out = os.path.join(ROOT, pid + '.json')
+    json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # manifest
+    mp = os.path.join(ROOT, 'stories.json')
+    M = json.load(open(mp, encoding='utf-8'))
+    ent = {'id': pid, 'title': U['title'], 'titleEn': part['titleEn'], 'language': H['language'],
+           'work': H['work'], 'workEn': H['workEn'], 'part': part['part'], 'file': pid + '.json', 'seq': part['seq']}
+    M['stories'] = [e for e in M['stories'] if e['id'] != pid] + [ent]
+    json.dump(M, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('built', out, len(sents), 'units,', len(gloss), 'lemmas')
+
+if __name__ == '__main__':
+    build(sys.argv[1])

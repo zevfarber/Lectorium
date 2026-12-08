@@ -423,6 +423,13 @@
   body[data-font="old-babylonian"] #popW {
     font-family: 'SantakkuM', 'Santakku', 'Noto Sans Cuneiform', serif;
   }
+  /* Hittite (2026-12-08): Old Babylonian cursive forms, the script the Hittite scribes took over */
+  body[data-font="hittite"] .gl, body[data-font="hittite"] .qgl,
+  body[data-font="hittite"] .tOrig, body[data-font="hittite"] .pdgl,
+  body[data-font="hittite"] .signGl, body[data-font="hittite"] .cgl,
+  body[data-font="hittite"] #popW {
+    font-family: 'Santakku', 'SantakkuM', 'Noto Sans Cuneiform', serif;
+  }
 
   .tr { font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .72rem; color: var(--muted); letter-spacing: .02em; }
   /* sounded-signs mode: a logogram showing its in-language value instead of its citation label */
@@ -469,6 +476,24 @@
   .stack.comp .gl { opacity: .78; }
   /* determinative — an unpronounced classifier: tinted glyph, a "det" tag instead of letters */
   .stack.det .gl { color: #6b4a9e; }
+  /* Hittite (2026-12-08): word-signs borrowed from Sumerian and Akkadian, each with its own colour, and the
+     determinative's own name shown small and raised above the line, as Hittitologists write it (ᴸᵁ́, ᵁᴿᵁ). */
+  .stack.lg-sum .gl { color: #9c3d1c; }
+  .stack.lg-sum .tr { color: #9c3d1c; font-style: normal; letter-spacing: .02em; }
+  .stack.lg-akk .gl { color: #1f5f8b; }
+  .stack.lg-akk .tr { color: #1f5f8b; font-style: italic; letter-spacing: .02em; }
+  .stack.rest .gl { opacity: .38; }   /* a sign broken off the tablet, restored by the editor */
+  .stack.det .tr.dettr { color: #7d5fae; font-size: .62rem; vertical-align: super; line-height: 1; letter-spacing: .04em; }
+  .lgLegend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: system-ui, 'Noto Sans', sans-serif; font-size: .78rem;
+              color: var(--muted); margin: 2px 0 12px; padding: 6px 10px; border: 1px solid var(--line, #e4ddd0); border-radius: 8px; }
+  .lgLegend b { font-weight: 600; }
+  .lgLegend .lgSum { color: #9c3d1c; } .lgLegend .lgAkk { color: #1f5f8b; font-style: italic; } .lgLegend .lgDet { color: #7d5fae; }
+  .pxr { margin-top: 8px; padding-top: 6px; border-top: 1px dotted var(--line, #d8d0c0); font-size: .86rem; }
+  .pxrow { display: block; margin: 3px 0; }
+  .pxk { font-weight: 600; } .pxk.sum { color: #9c3d1c; } .pxk.akk { color: #1f5f8b; font-style: italic; }
+  .pxlink { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+  .smGrid.smWide { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .smCell.csum .cgl { color: #9c3d1c; } .smCell.cakk .cgl { color: #1f5f8b; }
   .detmk { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .56rem; color: #7d5fae; text-transform: lowercase;
            border: 1px dotted #b7a3d6; border-radius: 3px; padding: 0 3px; line-height: 1.3; letter-spacing: .04em; }
   body.hidetr .detmk { display: none; }
@@ -4407,6 +4432,42 @@ const SIGN_GLOSSARIES = {
    "dun"
   ],
   "label": "DUN"
+ },
+ "DAG": {
+  "glyph": "𒁖",
+  "name": "ták, dag",
+  "type": "syllabogram",
+  "sound": "ták",
+  "determines": null,
+  "values": [
+   "Hittite: ták — in ták-ku “if”, the word that opens every Hittite law",
+   "dag, tak₄"
+  ],
+  "label": "DAG"
+ },
+ "ASH": {
+  "glyph": "𒀸",
+  "name": "aš — one",
+  "type": "syllabogram",
+  "sound": "aš",
+  "determines": null,
+  "values": [
+   "Hittite: aš (na-aš-ma “or”; -aš ending)",
+   "diš/aš — the number one, written lying down"
+  ],
+  "label": "AŠ"
+ },
+ "KAxUD": {
+  "glyph": "𒆉",
+  "name": "tooth (zú)",
+  "type": "logogram",
+  "sound": "zú",
+  "determines": null,
+  "values": [
+   "ZU₉ / ZÚ — “tooth”: KA “mouth” with UD inside",
+   "Hittite Laws: ZU₉-ŠU “his tooth” (§7–8)"
+  ],
+  "label": "KA×UD"
  }
 },
  "Egyptian hieroglyphs": {
@@ -5404,7 +5465,7 @@ function buildWordReadable(w, wi){
   (w.glyphs || []).forEach((g, gi) => {
     const role = g.role || 'phon';
     if (g.nl) row += LBRK;
-    row += '<span class="stack ' + role + '" data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '"><span class="gl">' + escapeHtml(g.s || '') + '</span></span>';
+    row += '<span class="stack ' + role + (g.lg ? ' lg-' + g.lg : '') + (g.rest ? ' rest' : '') + '" data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '"><span class="gl">' + escapeHtml(g.s || '') + '</span></span>';
   });
   const say = w.say || w.reading || '';
   return '<span class="word wordread" data-wi="' + wi + '" data-w="' + escapeHtml(key) + '"><span class="glyphrow">' + row + '</span><span class="wordsay">' + escapeHtml(say) + '</span></span>';
@@ -5475,9 +5536,14 @@ function buildGlyphLinear(s, readable){
         sub = '<span class="tr"> </span>';   // no letters — the purple glyph marks it; blank keeps the glyph row level
       } else {
         const useVal = valMode && g.val;   // sounded-signs mode: known logogram values replace citation labels
-        sub = '<span class="tr' + (useVal ? ' lval' : '') + '">' + escapeHtml(useVal ? g.val : (g.tr || '')) + '</span>';
+        // Hittite: the 2nd, 3rd… sign of a word-sign whose Hittite word is known goes quiet (val "")
+        const quiet = valMode && g.val === '' && /^Hittite/.test(story.language || '');
+        sub = '<span class="tr' + (useVal ? ' lval' : '') + '">' + (quiet ? '&nbsp;' : escapeHtml(useVal ? g.val : (g.tr || ''))) + '</span>';
       }
-      inner += '<span class="stack ' + role + '"' + title + ' data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '">'
+      if (role === 'det' && g.tr && story.detLabels && !(nameMode && story.script === 'cuneiform'))
+        sub = '<span class="tr dettr">' + escapeHtml(g.tr) + '</span>';   // Hittite: the determinative named, raised
+      const lgc = (g.lg ? ' lg-' + g.lg : '') + (g.rest ? ' rest' : '');
+      inner += '<span class="stack ' + role + lgc + '"' + title + ' data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '">'
              + '<span class="gl">' + escapeHtml(g.s || '') + '</span>' + sub + '</span>';
     });
     const key = (w.morph && w.morph[0] && w.morph[0].lemma) || w.reading || '';
@@ -5528,7 +5594,29 @@ function showWordPop(wordEl){
     });
     g += '</div>';
   }
+  if (Array.isArray(w.xr) && w.xr.length) {
+    /* Hittite (2026-12-08): each word-sign explained: Sumerogram or Akkadogram, the Hittite word it stands
+       for where that is known, its Akkadian reading, and a jump to the same word in the Laws of Hammurabi. */
+    g += '<div class="pxr"><span class="spMuted">word-signs (read as Hittite):</span>';
+    w.xr.forEach((x, k) => {
+      const kind = x.kind === 'akk' ? 'Akkadogram' : 'Sumerogram';
+      let r = '<span class="pxrow"><span class="pxk ' + escapeHtml(x.kind || 'sum') + '">' + escapeHtml(x.form || '') + '</span> — ' + kind;
+      if (x.what) r += ': ' + escapeHtml(x.what);
+      r += x.hit ? '. Hittite word: <b>' + escapeHtml(x.hit) + '</b>' : '. Hittite word: not known (the scribes always wrote it with the sign)';
+      if (x.akk) r += '. Akkadian: <i>' + escapeHtml(x.akk) + '</i>';
+      if (x.hmb && MANIFEST.some(m => m.id === x.hmb.id))
+        r += ' · <button type="button" class="pxlink" data-xr="' + k + '">see it in the Laws of Hammurabi ›</button>';
+      g += r + '</span>';
+    });
+    g += '</div>';
+  }
   $('popG').innerHTML = g;
+  $('popG').querySelectorAll('.pxlink').forEach(b => b.onclick = (ev) => {
+    ev.stopPropagation();
+    const x = w.xr[+b.dataset.xr]; if (!x || !x.hmb) return;
+    try { hidePop(); } catch(e) {}
+    openParallel({ id: x.hmb.id, ln: x.hmb.ln });
+  });
   /* Say it for words-model texts read by a carrier voice (Akkadian, 2026-10-11): the word's own clip
      (words.json is keyed by the lowercased reading), else its stretch of the sentence clip. */
   popSent = +se.dataset.i; popWi = +wordEl.dataset.wi;
@@ -5708,6 +5796,16 @@ function openSigns(){
     $('signModal').classList.add('open');
     return;
   }
+  if (story.script === 'cuneiform' && /^Hittite/.test(story.language || '')) {
+    $('smTitle').textContent = 'The Hittite signs in this text';
+    $('smSub').innerHTML = 'Hittite scribes wrote with Babylonian cuneiform. Most signs are <b>syllables</b>; some are '
+      + '<span style="color:#9c3d1c"><b>Sumerograms</b></span> (Sumerian word-signs) or <span style="color:#1f5f8b"><i><b>Akkadograms</b></i></span> '
+      + '(Akkadian spellings) that the reader turned into the Hittite word; <span style="color:#7d5fae"><b>determinatives</b></span> are silent classifiers. '
+      + 'Each sign is listed with the values it has in this text.';
+    $('smBody').innerHTML = renderHittiteSigns(sg);
+    $('signModal').classList.add('open');
+    return;
+  }
   $('smTitle').textContent = 'Sign reference';
   const groups = [
     ['The alphabet — uniliterals (one sound each)', e => e.type === 'uniliteral'],
@@ -5737,6 +5835,58 @@ function openSigns(){
   $('signModal').classList.add('open');
 }
 function closeSigns(){ $('signModal').classList.remove('open'); }
+
+/* Hittite sign list (2026-12-08): built from the open text itself, so it lists exactly the signs the reader meets,
+   grouped by how each is used here, with every value it takes in this text. */
+function renderHittiteSigns(sg){
+  const use = { phon: {}, det: {}, num: {} }, groups2 = { sum: {}, akk: {} };
+  story.sentences.forEach(s => (s.words || []).forEach(w => {
+    (w.glyphs || []).forEach(g => {
+      const role = g.role || 'phon';
+      if (role === 'log') return;
+      const grp = role === 'det' ? 'det' : role === 'num' ? 'num' : 'phon';
+      const key = g.sign || g.s;
+      const e = use[grp][key] || (use[grp][key] = { s: g.s, vals: new Set() });
+      if (g.tr) e.vals.add(grp === 'phon' ? g.tr.charAt(0).toLowerCase() + g.tr.slice(1) : g.tr);
+    });
+    // word-signs: listed as whole groups (KÙ.BABBAR, I-NA), with meaning and Hittite word
+    (w.xr || []).forEach(x => {
+      const kind = x.kind === 'akk' ? 'akk' : 'sum';
+      const parts = (x.form || '').replace(/^-/, '').split(/[.\-]/);
+      const gl = (w.glyphs || []).filter(g => g.role === 'log' && g.lg === kind && (parts.indexOf(g.tr) >= 0 || g.tr === ''));
+      const k = x.form;
+      if (!groups2[kind][k]) groups2[kind][k] = { s: gl.map(g => g.s).join(''), x: x };
+    });
+  }));
+  const syl = [
+    ['phon', 'Syllables — the Hittite is spelled with these (ták-ku, ku-iš-ki)', ''],
+    ['det', 'Determinatives — silent classifiers written before (or after) a word', ' cdet'],
+    ['num', 'Numbers', '']
+  ];
+  let body = '';
+  const cell = (glyph, val, name, cls) => '<div class="smCell' + cls + '"><span class="cgl">' + escapeHtml(glyph) + '</span>'
+    + '<span class="cbody"><span class="cval">' + escapeHtml(val) + '</span><br><span class="cname">' + escapeHtml(name) + '</span></span></div>';
+  const grpSyl = ([k, label, cls]) => {
+    const keys = Object.keys(use[k]); if (!keys.length) return;
+    keys.sort((a, b) => [...use[k][a].vals][0].localeCompare([...use[k][b].vals][0]));
+    body += '<div class="smGroup"><h4>' + escapeHtml(label) + '</h4><div class="smGrid">';
+    keys.forEach(key => { const u = use[k][key], e = sg[key] || {};
+      body += cell(u.s, [...u.vals].join(', ') || (e.label || key), k === 'det' ? ((e.determines || '') + ' · ' + (e.label || key)) : (e.label || key), cls); });
+    body += '</div></div>';
+  };
+  grpSyl(syl[0]);
+  [['sum', 'Sumerograms — Sumerian word-signs, read as the Hittite word', ' csum'],
+   ['akk', 'Akkadograms — Akkadian words spelled out, read as the Hittite word', ' cakk']].forEach(([k, label, cls]) => {
+    const keys = Object.keys(groups2[k]); if (!keys.length) return;
+    keys.sort((a, b) => a.localeCompare(b));
+    body += '<div class="smGroup"><h4>' + escapeHtml(label) + '</h4><div class="smGrid smWide">';
+    keys.forEach(key => { const u = groups2[k][key], x = u.x;
+      body += cell(u.s, key + (x.hit ? ' = ' + x.hit : ''), (x.what || '') + (x.hit ? '' : ' · its Hittite word is unknown'), cls); });
+    body += '</div></div>';
+  });
+  grpSyl(syl[1]); grpSyl(syl[2]);
+  return body;
+}
 
 /* ---- Suggest a correction (backend-free: prefilled GitHub issue + copy-to-clipboard) ---- */
 const CORRECTION_REPO = 'zevfarber/Lectorium';
@@ -6044,6 +6194,15 @@ function render(){
   $('rateWrap').style.display = tts ? '' : 'none';
   document.body.classList.toggle('allverse', story.sentences.every(x => x.v));
   const showLit = (mode === 'sbs' && enPref === 'lit');
+  if (story.signLegend) {
+    const lg = document.createElement('div');
+    lg.className = 'lgLegend';
+    lg.innerHTML = '<span><b>black</b> — Hittite, spelled in syllables</span>'
+      + '<span class="lgSum"><b>red-brown</b> — Sumerogram (a Sumerian word-sign, read as Hittite)</span>'
+      + '<span class="lgAkk"><b>blue</b> — Akkadogram (an Akkadian spelling, read as Hittite)</span>'
+      + '<span class="lgDet"><b>purple, raised</b> — determinative (a silent classifier)</span>';
+    box.appendChild(lg);
+  }
   story.sentences.forEach((s, i) => {
     box.appendChild(buildSentEl(s, i, showLit));
     const ins = s.gap && story._inserts && story._inserts[s.gap];
@@ -7503,7 +7662,13 @@ function loadStory(s){
     // Akkadian cuneiform (logograms with values): signs | transliteration | words —
     // which sign each glyph is; what it reads as in this word; how the word is said.
     const akk = hasVals && s.script === 'cuneiform';
-    if (sseg) sseg.innerHTML = akk
+    const hit = akk && /^Hittite/.test(s.language || '');
+    if (sseg) sseg.innerHTML = hit
+      ? '<button data-sp="name" title="Signs — the name of each sign (LUGAL, ŠU, KU₃), whatever it stands for in this word">signs</button>'
+        + '<button data-sp="sch" title="Transliteration — Hittite syllables lowercase (ták-ku), Sumerograms in capitals (LUGAL), Akkadograms in italic capitals (I-NA)">transliteration</button>'
+        + '<button data-sp="val" title="Hittite — each word-sign replaced by the Hittite word it stands for, where that word is known (LUGAL → ḫaššu); the rest keep their signs">Hittite</button>'
+        + '<button data-sp="read" title="Words — each word as it is read aloud (takku, LUGAL-uš)">words</button>'
+      : akk
       ? '<button data-sp="name" title="Signs — the name of each sign (DU, U₂, ŠÀ), whatever it stands for in this word">signs</button>'
         + '<button data-sp="sch" title="Transliteration — what each sign reads as here: syllables lowercase (a-du), Sumerian word-signs in capitals (A.ŠÀ)">transliteration</button>'
         + '<button data-sp="read" title="Words — the word as it is pronounced (adi šinšerīšu)">words</button>'
@@ -7525,7 +7690,7 @@ function loadStory(s){
             + '<button data-sp="read" title="Readable spelling — plain vowels, no diacritics (Geez)">Geez</button>'
           : '<button data-sp="sch" title="Scholarly transliteration (ꜥnḫ)">ꜥnḫ</button>'
             + '<button data-sp="read" title="Readable spelling (ankh)">ankh</button>');
-    if (!hasVals || akk) valMode = false;
+    if (!hasVals || (akk && !hit)) valMode = false;
     if (!akk) nameMode = false;
     else { try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {} }
     if (rg) rg.style.display = 'inline-flex';

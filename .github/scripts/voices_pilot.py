@@ -170,6 +170,14 @@ def build_works():
          dict(text=" ".join(x for x in w if x != ",")),
          "conventional Iron Age Luwian as Hittitologists read it: z as ts, h as German ch, double consonants held.",
          " ".join(x for x in w if x != ","), en)
+    # Hittite: German carrier (classroom reading; word-signs said as written).
+    w, en = words_layer("hittite-laws-1-9", 3)
+    work("hittite-laws", "Hittite Laws", "Hittite", "hittite-laws-1-9",
+         dict(how="carrier", lang3="hit", words=w, label="German voice with exact sounds"),
+         dict(text=" ".join(x for x in w if x != ",")),
+         "the classroom reading Hittitologists use: š as sh, z as ts, ḫ as German ch, doubled vowels long, "
+         "double consonants held; Sumerian and Akkadian word-signs said as written.",
+         " ".join(x for x in w if x != ","), en)
     # Sumerian: German carrier.
     w, en = words_layer("king-list-akkad", 2)
     work("king-list", "Sumerian King List", "Sumerian", "king-list-akkad",

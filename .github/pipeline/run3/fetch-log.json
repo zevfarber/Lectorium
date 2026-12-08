@@ -6722,5 +6722,183 @@
   "status": 200,
   "bytes": 923724,
   "sha256": "b0a5d7456a9f8e87061c27f623107dd82b520d0ff3ad23984df0d31ceea160ea"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-08T17:35:53Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-08T17:35:55Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-08T17:35:56Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamish%29+AND+creator%3A%28thompson%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamish-thompson.json",
+  "at": "2026-12-08T17:36:05Z",
+  "status": 200,
+  "bytes": 518,
+  "sha256": "2deff97fa7f44a1c3cf8e80fa91820a2f174f9d7ca73021179d6c138174655b0"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamesh+OR+gilgamish+OR+nimrodepos%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamesh-all.json",
+  "at": "2026-12-08T17:36:08Z",
+  "status": 200,
+  "bytes": 7894,
+  "sha256": "7ee13ddcfa46f00da49f82f5e17787bb43e11ebb59059b72dd68de2da9320576"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28mythen+epen%29+AND+creator%3A%28jensen%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-jensen-mythen.json",
+  "at": "2026-12-08T17:36:13Z",
+  "status": 200,
+  "bytes": 867,
+  "sha256": "fe10d3b57b19937ddce32dad9d8bb7f74c8200ef211b7eb9ce4a7c16efb419df"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28seven+tablets+creation%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-seven-tablets.json",
+  "at": "2026-12-08T17:36:17Z",
+  "status": 200,
+  "bytes": 2448,
+  "sha256": "645094710d2d96dedcde56cc731c0574aaf0ded3db0ad2941d0a9373cf161958"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28babylonian+epic+creation%29+AND+creator%3A%28langdon%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-langdon-epic.json",
+  "at": "2026-12-08T17:36:20Z",
+  "status": 200,
+  "bytes": 1371,
+  "sha256": "eaf179d73dfb2534af724907c961b2a534ba29462da1d73b5d9ce47c29f605fd"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=creator%3A%28gardiner%29+AND+%28title%3A%28literarische+texte%29+OR+title%3A%28sinuhe%29%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gardiner-ltmr.json",
+  "at": "2026-12-08T17:36:22Z",
+  "status": 200,
+  "bytes": 612,
+  "sha256": "c97db90a935f5978b0be917f43206d1c9fd6a4f4d7e309b316ebb3b7b98c34bf"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sinuhe%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-sinuhe-all.json",
+  "at": "2026-12-08T17:36:24Z",
+  "status": 200,
+  "bytes": 5051,
+  "sha256": "a88100fcd580948a14a45b39798aa072efc52885ce76cf8fda8e11fb55ee44c6"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28amarna+tafeln%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-knudtzon.json",
+  "at": "2026-12-08T17:36:25Z",
+  "status": 200,
+  "bytes": 813,
+  "sha256": "601b757f6ca4582178ec5d7471bdad5e33843f29939c6adf075b981b96f849fa"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28vorderasiatische+schriftdenkmaler%29+OR+title%3A%28tontafeln+el-amarna%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-vs12-schroeder.json",
+  "at": "2026-12-08T17:36:27Z",
+  "status": 200,
+  "bytes": 5363,
+  "sha256": "92fbb3bc336f382d1901e2ae3832292007231933cc1146a3e4b1fa526e8ded1e"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28hebrew+deluge+story+cuneiform%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-clay-deluge.json",
+  "at": "2026-12-08T17:36:29Z",
+  "status": 200,
+  "bytes": 2800,
+  "sha256": "5e52d5980826f21bed15b7eecaa2e614520107c7074a8ce2f5d023b90fe8976c"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28ptahhotep+OR+prisse+OR+%22ptah-hotep%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-ptahhotep.json",
+  "at": "2026-12-08T17:36:30Z",
+  "status": 200,
+  "bytes": 6566,
+  "sha256": "3c67b2476602cebd3c4050acd0f60ca3a491e8d376d4e88e1172e3d3ff40c745"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28orbiney+OR+%22two+brothers%22%29+AND+date%3A%5B1800-01-01+TO+1930-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-orbiney.json",
+  "at": "2026-12-08T17:36:32Z",
+  "status": 200,
+  "bytes": 10217,
+  "sha256": "4e48b24a1e75b010bbc37796edc972464d94f4ba442e94a341479e1b44a0552b"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28adapa%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-adapa.json",
+  "at": "2026-12-08T17:36:33Z",
+  "status": 200,
+  "bytes": 1708,
+  "sha256": "0030873dc790486e149867f95b7e6691f04f226f38d47d02da1dd32e7a7ea2f6"
+ },
+ {
+  "url": "https://zenodo.org/api/records/2381923",
+  "dest": ".github/pipeline/run3/probe/akk-egy/zenodo-devaud.json",
+  "at": "2026-12-08T17:36:35Z",
+  "status": 200,
+  "bytes": 4004,
+  "sha256": "dda5acd68990e422c2b0155bd13a93ce1e4f1609a5e895a40696f06107bfa5df"
+ },
+ {
+  "url": "https://archive.org/metadata/papyrusdorbineyb00britrich",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-moldenke.json",
+  "at": "2026-12-08T17:36:36Z",
+  "status": 200,
+  "bytes": 22127,
+  "sha256": "1a5605bbca562519f1dbcbe3870622ed7169e9f094254f662189a8c4cc921e7f"
+ },
+ {
+  "url": "https://archive.org/metadata/seventabletsofcr01kinguoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-seventabletsofcr01kinguoft.json",
+  "at": "2026-12-08T17:36:38Z",
+  "status": 200,
+  "bytes": 2,
+  "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+ },
+ {
+  "url": "https://archive.org/metadata/seventabletsofcr02kinguoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-seventabletsofcr02kinguoft.json",
+  "at": "2026-12-08T17:36:42Z",
+  "status": 200,
+  "bytes": 44226,
+  "sha256": "204f54ca55d3c4d5da33c27b7c1e3b5f54060115ade3a3e407ecfbc9ddaffade"
+ },
+ {
+  "url": "https://archive.org/metadata/babylonianepicof00languoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-babylonianepicof00languoft.json",
+  "at": "2026-12-08T17:36:49Z",
+  "status": 200,
+  "bytes": 51150,
+  "sha256": "bbfb770dd85ee6fabd4ac5d0efb84a6b332e2b814f58760a468f561ac7d4eada"
+ },
+ {
+  "url": "https://archive.org/metadata/dieelamarnatafel01knud",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-dieelamarnatafel01knud.json",
+  "at": "2026-12-08T17:36:57Z",
+  "status": 200,
+  "bytes": 181885,
+  "sha256": "8b3560d0846f7fedd3b4be9ae1eeb1d4f0b7b20207545083da71efd4c94c25df"
+ },
+ {
+  "url": "https://archive.org/metadata/dieelamarnatafel02knud",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-dieelamarnatafel02knud.json",
+  "at": "2026-12-08T17:37:04Z",
+  "status": 200,
+  "bytes": 115301,
+  "sha256": "34fa8a3ff2b37ef8f3ff410979501564aab0d40ff170b1f6b6ec1a83e58f84f9"
  }
 ]

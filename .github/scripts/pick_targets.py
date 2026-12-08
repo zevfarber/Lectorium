@@ -24,8 +24,9 @@ PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
                "Latin",             # approved by ear 2026-10-04 (audio-pilot/latin.html, Voice A)
                "Old East Slavic",   # the proem's hand method (July 2026), automatic from 2026-10-04
                "Akkadian (Old Babylonian)",   # German carrier chosen by ear 2026-10-11 (Hammurabi)
-               "Old English",       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
-               "Classical Tibetan"}  # German carrier chosen by ear 2026-12-08 (Bardo Thodol, voices.html A)
+               "Old English"}       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+# Classical Tibetan (Bardo) is NOT automatic: Zev switched it to the Gemini voice on 2026-12-08, an hour after
+# choosing the German carrier (tibetan_g2p.py stays in build_pinned.PINNED for a dispatch by id only).
 _DISPATCH_OK = set()
 
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly

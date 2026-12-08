@@ -102,7 +102,7 @@
 ]
 },
 "Prakrit": {
-"texts": 4,
+"texts": 6,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -135,16 +135,15 @@
 ]
 },
 "Latin": {
-"texts": 237,
-"clips": 4728,
+"texts": 243,
+"clips": 6020,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
 "texts_clean": 0,
 "groups": [
-"no-audio",
 "phoneme",
-"audio-switched-off"
+"no-audio"
 ]
 },
 "Sumerian": {
@@ -216,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 314,
-"clips": 17682,
-"checked": 17646,
-"flagged": 79,
-"texts_done": 269,
-"texts_clean": 212,
+"texts": 321,
+"clips": 17925,
+"checked": 17925,
+"flagged": 80,
+"texts_done": 277,
+"texts_clean": 219,
 "groups": [
 "listened",
 "no-audio"
@@ -272,7 +271,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 22,
+"texts": 25,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -3211,6 +3210,18 @@
 "group": "no-audio"
 },
 {
+"id": "kalpasutra-005",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-006",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "azatiwada-luwian",
 "language": "Luwian",
 "clips": 0,
@@ -3243,8 +3254,8 @@
 {
 "id": "pyramus-thisbe",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "phoneme"
 },
 {
 "id": "king-list-antediluvian",
@@ -9417,176 +9428,176 @@
 {
 "id": "ovid-met-103",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 66,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-104",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-105",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 32,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-106",
 "language": "Latin",
 "clips": 11,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-107",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-108",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-109",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-110",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 60,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-111",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 42,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-112",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-113",
 "language": "Latin",
 "clips": 13,
-"group": "audio-switched-off"
+"group": "phoneme"
 },
 {
 "id": "ovid-met-114",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 71,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-115",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-116",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-117",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 61,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-118",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 62,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-119",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 64,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-120",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 33,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-121",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 33,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-122",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 58,
+"group": "phoneme"
 },
 {
 "id": "ovid-met-123",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 62,
+"group": "phoneme"
 },
 {
 "id": "aeneid-001",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 44,
+"group": "phoneme"
 },
 {
 "id": "aeneid-002",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 53,
+"group": "phoneme"
 },
 {
 "id": "aeneid-003",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 52,
+"group": "phoneme"
 },
 {
 "id": "aeneid-004",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "aeneid-005",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 40,
+"group": "phoneme"
 },
 {
 "id": "aeneid-006",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 45,
+"group": "phoneme"
 },
 {
 "id": "aeneid-007",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 52,
+"group": "phoneme"
 },
 {
 "id": "aeneid-008",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "aeneid-009",
@@ -10220,6 +10231,42 @@
 },
 {
 "id": "virgil-016",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-017",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-018",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-019",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-020",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-021",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "virgil-022",
 "language": "Latin",
 "clips": 0,
 "group": "no-audio"
@@ -15461,12 +15508,96 @@
 "language": "Arabic",
 "clips": 36,
 "group": "listened",
-"checked": 0,
+"checked": 36,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.071,
+"mean": 0.021,
+"done": true
+},
+{
+"id": "nights-314",
+"language": "Arabic",
+"clips": 35,
+"group": "listened",
+"checked": 35,
+"flagged": 0,
+"broken": 0,
+"worst": 0.075,
+"mean": 0.012,
+"done": true
+},
+{
+"id": "nights-315",
+"language": "Arabic",
+"clips": 38,
+"group": "listened",
+"checked": 38,
+"flagged": 1,
+"broken": 0,
+"worst": 0.413,
+"mean": 0.02,
+"done": true
+},
+{
+"id": "nights-316",
+"language": "Arabic",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 0,
+"broken": 0,
+"worst": 0.071,
+"mean": 0.018,
+"done": true
+},
+{
+"id": "nights-317",
+"language": "Arabic",
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 0,
+"broken": 0,
+"worst": 0.064,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-318",
+"language": "Arabic",
+"clips": 35,
+"group": "listened",
+"checked": 35,
+"flagged": 0,
+"broken": 0,
+"worst": 0.13,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-319",
+"language": "Arabic",
+"clips": 39,
+"group": "listened",
+"checked": 39,
+"flagged": 0,
+"broken": 0,
+"worst": 0.067,
+"mean": 0.012,
+"done": true
+},
+{
+"id": "nights-320",
+"language": "Arabic",
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 0,
+"broken": 0,
+"worst": 0.1,
+"mean": 0.021,
+"done": true
 },
 {
 "id": "mabinogi-001",
@@ -16064,6 +16195,24 @@
 },
 {
 "id": "arda-wiraz-022",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-023",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-024",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-025",
 "language": "Middle Persian (Pahlavi)",
 "clips": 0,
 "group": "no-audio"

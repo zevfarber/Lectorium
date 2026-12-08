@@ -2956,5 +2956,105 @@
   "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n520.jpg",
   "dest": ".github/pipeline/shiva-purana/source/pages/n0520.jpg",
   "note": "Śiva Purāṇa wave 1 leaf"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamish%29+AND+creator%3A%28thompson%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamish-thompson.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28gilgamesh+OR+gilgamish+OR+nimrodepos%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gilgamesh-all.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28mythen+epen%29+AND+creator%3A%28jensen%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-jensen-mythen.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28seven+tablets+creation%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-seven-tablets.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28babylonian+epic+creation%29+AND+creator%3A%28langdon%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-langdon-epic.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=creator%3A%28gardiner%29+AND+%28title%3A%28literarische+texte%29+OR+title%3A%28sinuhe%29%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-gardiner-ltmr.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28sinuhe%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-sinuhe-all.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28amarna+tafeln%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-knudtzon.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28vorderasiatische+schriftdenkmaler%29+OR+title%3A%28tontafeln+el-amarna%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-vs12-schroeder.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28hebrew+deluge+story+cuneiform%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-clay-deluge.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28ptahhotep+OR+prisse+OR+%22ptah-hotep%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-ptahhotep.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28orbiney+OR+%22two+brothers%22%29+AND+date%3A%5B1800-01-01+TO+1930-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-orbiney.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28adapa%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&rows=50&output=json",
+  "dest": ".github/pipeline/run3/probe/akk-egy/search-adapa.json",
+  "note": "Akkadian/Egyptian new texts: edition search (2026-12-08)"
+ },
+ {
+  "url": "https://zenodo.org/api/records/2381923",
+  "dest": ".github/pipeline/run3/probe/akk-egy/zenodo-devaud.json",
+  "note": "Ptahhotep: Dévaud 1916 record"
+ },
+ {
+  "url": "https://archive.org/metadata/papyrusdorbineyb00britrich",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-moldenke.json",
+  "note": "Two Brothers: Moldenke"
+ },
+ {
+  "url": "https://archive.org/metadata/seventabletsofcr01kinguoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-seventabletsofcr01kinguoft.json",
+  "note": "edition metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/seventabletsofcr02kinguoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-seventabletsofcr02kinguoft.json",
+  "note": "edition metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/babylonianepicof00languoft",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-babylonianepicof00languoft.json",
+  "note": "edition metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/dieelamarnatafel01knud",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-dieelamarnatafel01knud.json",
+  "note": "edition metadata"
+ },
+ {
+  "url": "https://archive.org/metadata/dieelamarnatafel02knud",
+  "dest": ".github/pipeline/run3/probe/akk-egy/meta-dieelamarnatafel02knud.json",
+  "note": "edition metadata"
  }
 ]

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-077: The return to Ayodhyā; Bharata goes to his uncle; Rāma and Sītā (Bālakāṇḍa 77; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-130 novel tokens (novel-forms.json), 115 known (known-forms.json — reuse their readings and glosses).
+129 novel tokens (novel-forms.json), 116 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

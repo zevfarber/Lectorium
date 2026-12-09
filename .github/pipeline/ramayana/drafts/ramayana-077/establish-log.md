@@ -60,3 +60,6 @@ tight crops for 4, 8, 9, 17, 18, 20, 26. check_est OK (30 ślokas + colophon).
   followed by a double rule. No phalaśruti, no maṅgala verse, no other closing matter; the rest of n0093 is blank.
 - Colophon block = the sarga colophon (without ॥ ७७ ॥) plus, as a second line, the kāṇḍa-end line without its ॥…॥.
   If the build wants the colophon on one line only, drop the second line (it is the kāṇḍa's, not the sarga's).
+
+## Correction (review pass 2)
+- 20 मातॄश्चापि is NOT a misprint: mātṛ is feminine, and its acc. pl. is mātṝḥ (no n; -ṝn is masculine only), so मातॄः + च → मातॄश्च is regular. Only the ṝ vs ṛ doubt on the vowel sign remains. The 17 कस्यंचित् misprint stands.

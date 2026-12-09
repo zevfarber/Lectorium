@@ -30,3 +30,17 @@
 - Two-line colophon translation: accurate; the l/i line counts match t.
 - Verb labels checked (dadau, provāca, prayātu, saṃdiśasva, kāṅkṣate, mene, codayām āsa, prāviśat, praviveśa, nananda, jagṛhuḥ, pratyapūjayan, remire, vartayanti, abravīt, abhicakrāma, yayau, pūjayām āsatuḥ, cakāra, anvavaikṣata, babhūva, vijahāra, abhyavardhata, parivartate, ākhyāti, śuśubhe, sameyivān): all right.
 - Sandhi notes checked (dāśarathir dhanuḥ, tvac-chāsane, śrīmāñ-śrīmadbhiḥ, -syaitad, yudhājin mātulaḥ, kāle 'nvavaikṣata, atiyaśā loke, etc.): all right.
+
+## Pass 2
+
+### Changes
+- 20 (śl. 20) · n · major · called मातॄश्चापि a misprint for मातॄंश्चापि; but mātṛ is feminine, and the feminine ṛ-stem acc. pl. is mātṝḥ (only masculines like pitṛ take -ṝn), so mātṝḥ ca → mātṝś ca is regular sandhi · misprint claim dropped; note now explains mātṝḥ ca api, the feminine acc. pl. and ḥ → ś before c, and keeps the ṝ/ṛ doubt about the print. Correction line appended to the establish log.
+- gloss परमयन्त्रितः · lemma/gloss · minor · lemma "yam" with "from the same root as yam" (circular); yantrita is the participle of the denominative yantraya- · lemma yantraya; gloss names yantra and its root yam.
+
+### Considered and refused
+- 17 कस्यंचित् misprint: re-checked the same way. kasyacit is gen. sg. m./n. of kaścit, agreeing with kālasya; no form kasyaṃcit exists (kasyāṃcit is loc. sg. f., which kālasya rules out). Misprint claim stands in note and gloss.
+- 20 gloss मातॄश्चापि: already gave acc. pl. f. mātṝḥ with -ḥ + c → -ś c. Correct.
+- सिक्तराजपथां lemma "patha": the end-of-compound a-stem of pathin (rāja-patha); kept.
+- राजसुतास्तदा lemma suta with nom. pl. f.: acceptable (adjective/participle stem), kept.
+- All other 127 gloss entries checked for reading, sandhi, lemma and form label (incl. patnayaḥ, anvavaikṣata augment, sameyivān, śuśrūṣamāṇa, vartayanti, pūjayām āsatuḥ, codayām āsa): right.
+- units.json re-read in full: other notes, labels and sandhi statements right; gloss and notes agree (patnayaḥ, naigama, kaikayī, dārāḥ, vartayanti).

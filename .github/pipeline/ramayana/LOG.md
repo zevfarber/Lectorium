@@ -104,3 +104,4 @@
 - 2026-12-09 · ramayana-095 · Ayodhyākāṇḍa 18: Rāma finds his father stricken; Kaikeyī names the two boons · 42 units · 177 new glossary forms · review: 7 major, 19 minor, 12 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-096 · Ayodhyākāṇḍa 19: Rāma accepts exile and goes to his mother · 41 units · 169 new glossary forms · review: 4 major, 19 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-097 · Ayodhyākāṇḍa 20: Kausalyā's lament · 56 units · 240 new glossary forms · review: 7 major, 21 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-098 · Ayodhyākāṇḍa 21: Lakṣmaṇa's anger and Rāma's resolve · 64 units · 280 new glossary forms · review: 4 major, 36 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

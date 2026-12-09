@@ -24,3 +24,52 @@ Considered and refused:
 - Cross-references verified: Bāla 39–40 (Sagara's sons, Kapila), Bāla 51 (Reṇukā named), Bāla 74–76 (Paraśurāma), Ayodhyā 13 śloka 1 (Yayāti fallen; ramayana-090), sarga 20 ślokas 16–18 and 54 and its closing lament (draft 097).
 - 12 "The print has the killing first": harmless; kept.
 - 31 "lengthened first vowel" for vṛddhi of sāgara: accurate enough for the reader; kept.
+
+## Pass 2
+gloss.json
+- सौमित्रिमभिप्रतप्तम् · reading · major · "abhipratapta" lacked its ending (printed -प्तम्) · "abhiprataptam".
+- गच्छेत्स्त्रिया · reading/gloss · major · striyā glossed as instr. 'by a woman', while units (l, n) read gen. striyāḥ with the visarga lost before v- · reading striyāḥ, gloss "gen. sg. f.; -āḥ before a voiced consonant → -ā".
+- स्थितमिदं · gloss · major · sthitam, idam labelled nom.; they go with rājyam, object of dātum · acc. sg. n. both.
+- मातुर्महद्दुःखमतुलं · gloss · major · mahat, duḥkham, atulam labelled nom.; the unit makes duḥkham a second object of jānāmi · acc. sg. n. all three.
+- सधनुषा · gloss · minor · bahuvrīhi labelled with the member's gender (instr. sg. n.) · "instr. sg. m. at end of a bahuvrīhi: 'having a bow'".
+- अदीर्घकाले · gloss · minor · "loc. sg. m. at end of a compound"; the bahuvrīhi agrees with jīvite · "loc. sg. n. at end of a bahuvrīhi".
+- ममाप्येतदार्ये · lemma · minor · ārya for the feminine vocative ārye · āryā.
+- वाक्यवशंगतः · lemma · minor · participle lemma'd as gata · root gam.
+- विसंज्ञकल्पामार्तं · lemma · minor · ārta · root ā-ṛ.
+- सन्निधानं · lemma · minor · a noun lemma'd as the root sam-ni-dhā · stem sannidhāna.
+- द्वेष्यो · lemma · minor · gerundive lemma'd as dveṣya (other gerundives here go by root) · dviṣ.
+- बिना · lemma · minor · printed spelling as lemma · vinā, with "printed binā" in the gloss.
+- कार्याकार्यमजानतः · gloss · minor · sandhi note (-m + a-) on ajānataḥ; it is akāryam's final · moved to akārya.
+- गन्तुमिच्छाम्यहं, वनात्पुनरेष्याम्यहं · gloss · minor · -i + a- → -y a- put on aham, the member that does not change · moved to the verb; dropped the doubtful "with ā implied".
+- बध्यतामपि · gloss · minor · "final -m as anusvāra": the print writes m, joined to api · corrected.
+- प्रसादयन्नरवृषभः · gloss · minor · "-n + n- doubled": nothing is doubled · "-n before n- unchanged".
+- स्युरसंशयं · gloss · minor · adverbial acc. labelled m. · acc. sg. n.
+- संधार्यतां, धर्म्यानुवर्त्यताम् · gloss · minor · "passive imperative" without the causative the units name · "passive imperative of the causative".
+- यद्राघवो, पक्ष्यो · gloss · style · "-aḥ → -o before a voiced sound" · "before a voiced consonant".
+- पश्यतु · gloss · style · "let (her/him) see": pronoun on a finite verb · "let see, may see".
+- कामात्मता · gloss · style · "having desire for one's self" (wrong sense) · "having desire as one's nature, being ruled by desire".
+- कस्तं · gloss · style · pinned to kāryam · general "him, it, that; can loosely pick up a neuter noun".
+__broaden__
+- तदिदं · minor · "also nom. sg. n." does not match the use: tad idam vacanam is the object of kuryāt (acc., as the known gloss already says) · removed.
+- ते · minor · "agent with a gerundive" matches no standalone ते here (the agent te is inside the novel token पूज्यस्ते) · removed.
+- तं · minor · loose neuter use is inside novel कस्तं; standalone तं (śloka 5) is plain 'him' · removed.
+- सुखेन · minor · "with ease, by comfort" does not fit na kāryam … sukhena, the noun 'happiness' as the thing not needed · rewritten.
+- शासनम् · minor · known acc. only; śloka 13 kāryaṃ bhavati śāsanam is nom., 'chastisement' · added.
+- कार्यं · minor · 'need, use' (na me kāryam + instr., śloka 25) · added.
+- स · minor · sa before a vowel (sa eva, śloka 54) and with a first-person verb (sa … na śaknomi, śloka 59) not covered · added.
+- नः · minor · gen. 'our' (naḥ pitā, śloka 12) not covered · added.
+- त्वया · minor · comitative 'with you' (vairaṃ kṛ, saha, binā) not covered · added.
+- वैदेह्या · minor · instr. agent of the gerundive (śloka 48) not covered (only gen. and 'with') · added.
+- स्वयम् · style · 'herself' (Reṇukā, śloka 32) · added.
+- मा · style · mā with a bare noun beside an imperative (mā taikṣṇyam, śloka 43) · added.
+units.json
+- 25 · l · minor · na kāryam + instrumentals rendered "of-life or-happiness" (cf. 52) · "with-life or with-happiness".
+- 43 · n · minor · "mad-buddhiḥ is printed मद्बुद्धिः": the print has मद्बुद्धिर् before a · corrected.
+
+Considered and refused:
+- Prefix hyphenation in readings (nir-vāsyate, pra-dharṣitaḥ, pra-utsāhitaḥ) is inconsistent with unhyphenated pratipannasya etc.; harmless, matches known forms (pra-coditaḥ). Kept.
+- Quoted compound senses in glosses ('suited to that time', 'whose vow is fulfilled'): house practice in known forms. Kept.
+- पितुर्वचनमक्लीबं aklībam "acc. sg. n." while the note calls it adverbial: both true. Kept.
+- मातर्हृदये reading mātar (voc. stem form) vs note's mātaḥ: both standard. Kept.
+- करुणं, प्रतिकूलं (broaden acc. m.), प्रतिष्ठितम्/सत्यं (broaden nom. n.), किं, सा broadens: match the uses. Kept.
+- Units re-read: l/i/n agree with the corrected gloss; no further errors found.

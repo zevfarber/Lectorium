@@ -45,7 +45,7 @@
     "gloss": "this (nom. sg. n.)"
    },
    {
-    "lemma": "ārya",
+    "lemma": "āryā",
     "gloss": "noble lady, honoured one (voc. sg. f. ārye)"
    }
   ]
@@ -59,7 +59,7 @@
    },
    {
     "lemma": "Rāghava",
-    "gloss": "descendant of Raghu, a name of Rāma (nom. sg. m.; -aḥ before a voiced sound → -o)"
+    "gloss": "descendant of Raghu, a name of Rāma (nom. sg. m.; -aḥ before a voiced consonant → -o)"
    }
   ]
  },
@@ -77,7 +77,7 @@
   ]
  },
  "गच्छेत्स्त्रिया": {
-  "reading": "gacchet striyā",
+  "reading": "gacchet striyāḥ",
   "morph": [
    {
     "lemma": "gam",
@@ -85,7 +85,7 @@
    },
    {
     "lemma": "strī",
-    "gloss": "woman (instr. sg. f.: 'by a woman')"
+    "gloss": "woman (gen. sg. f. striyāḥ; -āḥ before a voiced consonant → -ā)"
    }
   ]
  },
@@ -101,8 +101,8 @@
     "gloss": "power, control (acc. sg. m., first member with -m retained)"
    },
    {
-    "lemma": "gata",
-    "gloss": "gone (past participle of gam; nom. sg. m.: 'come under the sway of her words')"
+    "lemma": "gam",
+    "gloss": "gone (past participle gata; nom. sg. m.: 'come under the sway of her words')"
    }
   ]
  },
@@ -512,7 +512,7 @@
    },
    {
     "lemma": "dhanus",
-    "gloss": "bow (instr. sg. n.: 'with a bow')"
+    "gloss": "bow (instr. sg. m. at end of a bahuvrīhi: 'having a bow, bow in hand')"
    }
   ]
  },
@@ -638,7 +638,7 @@
   "morph": [
    {
     "lemma": "pakṣya",
-    "gloss": "partisan, one on the side of (nom. sg. m.; -aḥ → -o before a voiced sound)"
+    "gloss": "partisan, one on the side of (nom. sg. m.; -aḥ → -o before a voiced consonant)"
    }
   ]
  },
@@ -760,7 +760,7 @@
   "morph": [
    {
     "lemma": "bandh",
-    "gloss": "let him be bound (passive imperative 3 sg.; final -m as anusvāra, joined to api)"
+    "gloss": "let him be bound (passive imperative 3 sg.; -m joined to the following api)"
    },
    {
     "lemma": "api",
@@ -794,11 +794,11 @@
    },
    {
     "lemma": "akārya",
-    "gloss": "what is not to be done (acc. sg. n.: 'right and wrong')"
+    "gloss": "what is not to be done (acc. sg. n.: 'right and wrong'; -m + a- joined)"
    },
    {
     "lemma": "a-jñā",
-    "gloss": "not knowing (present participle ajānat; gen. sg. m.; -m + a- joined)"
+    "gloss": "not knowing (present participle ajānat; gen. sg. m.)"
    }
   ]
  },
@@ -873,11 +873,11 @@
   "morph": [
    {
     "lemma": "sthā",
-    "gloss": "standing, settled, established (past participle sthita; nom. sg. n.)"
+    "gloss": "standing, settled, established (past participle sthita; acc. sg. n.)"
    },
    {
     "lemma": "idam",
-    "gloss": "this (nom. sg. n.)"
+    "gloss": "this (acc. sg. n.)"
    }
   ]
  },
@@ -1056,7 +1056,7 @@
   "morph": [
    {
     "lemma": "dṛś",
-    "gloss": "let (her/him) see (imperative 3 sg.; present stem paśya-)"
+    "gloss": "let see, may see (imperative 3 sg.; present stem paśya-)"
    }
   ]
  },
@@ -1074,15 +1074,6 @@
    {
     "lemma": "eva",
     "gloss": "indeed (-a + e- → -ai-)"
-   }
-  ]
- },
- "लक्ष्मणस्य": {
-  "reading": "lakṣmaṇasya",
-  "morph": [
-   {
-    "lemma": "Lakṣmaṇa",
-    "gloss": "Rāma's younger brother, 'marked with auspicious signs' (gen. sg. m.)"
    }
   ]
  },
@@ -1413,15 +1404,6 @@
    }
   ]
  },
- "शक्ष्यामि": {
-  "reading": "śakṣyāmi",
-  "morph": [
-   {
-    "lemma": "śak",
-    "gloss": "I shall be able (future 1 sg.)"
-   }
-  ]
- },
  "जीवितुम्": {
   "reading": "jīvitum",
   "morph": [
@@ -1491,15 +1473,6 @@
    }
   ]
  },
- "दीनां": {
-  "reading": "dīnām",
-  "morph": [
-   {
-    "lemma": "dīna",
-    "gloss": "wretched, forlorn (acc. sg. f.)"
-   }
-  ]
- },
  "जननीं": {
   "reading": "jananīm",
   "morph": [
@@ -1527,11 +1500,11 @@
    },
    {
     "lemma": "iṣ",
-    "gloss": "I wish (present 1 sg.)"
+    "gloss": "I wish (present 1 sg.; -i + a- → -y a-)"
    },
    {
     "lemma": "mad",
-    "gloss": "I (nom. sg.; -i + a- → -y a-)"
+    "gloss": "I (nom. sg.)"
    }
   ]
  },
@@ -2051,15 +2024,15 @@
    },
    {
     "lemma": "mahat",
-    "gloss": "great (nom. sg. n.; -t before d- → -d)"
+    "gloss": "great (acc. sg. n.; -t before d- → -d)"
    },
    {
     "lemma": "duḥkha",
-    "gloss": "sorrow, pain (nom. sg. n.)"
+    "gloss": "sorrow, pain (acc. sg. n.)"
    },
    {
     "lemma": "atula",
-    "gloss": "unequalled, immeasurable (nom. sg. n.)"
+    "gloss": "unequalled, immeasurable (acc. sg. n.)"
    }
   ]
  },
@@ -2164,15 +2137,6 @@
    {
     "lemma": "brāhmaṇa",
     "gloss": "Brahmin (gen. sg. m.)"
-   }
-  ]
- },
- "वृथा": {
-  "reading": "vṛthā",
-  "morph": [
-   {
-    "lemma": "vṛthā",
-    "gloss": "in vain, to no purpose (adverb)"
    }
   ]
  },
@@ -2445,11 +2409,11 @@
    },
    {
     "lemma": "i",
-    "gloss": "I will come (future 1 sg.; with ā implied, 'I will come back')"
+    "gloss": "I will come (future 1 sg.; -i + a- → -y a-)"
    },
    {
     "lemma": "mad",
-    "gloss": "I (nom. sg.; -i + a- → -y a-)"
+    "gloss": "I (nom. sg.)"
    }
   ]
  },
@@ -2493,7 +2457,7 @@
   "morph": [
    {
     "lemma": "sam-dhṛ",
-    "gloss": "let be restrained, let be borne (passive imperative 3 sg.; final -m as anusvāra)"
+    "gloss": "let be restrained, let be borne (passive imperative of the causative, 3 sg.; final -m as anusvāra)"
    }
   ]
  },
@@ -2627,7 +2591,7 @@
    },
    {
     "lemma": "anu-vṛt",
-    "gloss": "let be followed, let be complied with (passive imperative 3 sg.)"
+    "gloss": "let be followed, let be complied with (passive imperative of the causative, 3 sg.)"
    }
   ]
  },
@@ -2798,8 +2762,8 @@
   "reading": "binā",
   "morph": [
    {
-    "lemma": "binā",
-    "gloss": "without (+ instr.)"
+    "lemma": "vinā",
+    "gloss": "without (+ instr.; printed binā, b for v)"
    }
   ]
  },
@@ -2829,8 +2793,8 @@
   "reading": "sannidhānam",
   "morph": [
    {
-    "lemma": "sam-ni-dhā",
-    "gloss": "nearness, presence (sannidhāna; nom. sg. n.)"
+    "lemma": "sannidhāna",
+    "gloss": "nearness, presence (from sam-ni-dhā; nom. sg. n.)"
    }
   ]
  },
@@ -2949,13 +2913,13 @@
     "gloss": "like, as if (at end of a compound; acc. sg. f.)"
    },
    {
-    "lemma": "ārta",
-    "gloss": "afflicted, in distress (past participle of ṛ with ā-; acc. sg. m.)"
+    "lemma": "ā-ṛ",
+    "gloss": "afflicted, in distress (past participle ārta; acc. sg. m.)"
    }
   ]
  },
  "सौमित्रिमभिप्रतप्तम्": {
-  "reading": "saumitrim abhipratapta",
+  "reading": "saumitrim abhiprataptam",
   "morph": [
    {
     "lemma": "Saumitri",
@@ -3137,7 +3101,7 @@
    },
    {
     "lemma": "asaṃśaya",
-    "gloss": "free from doubt (acc. sg. m.; adverbial: 'without doubt')"
+    "gloss": "free from doubt (acc. sg. n.; adverbial: 'without doubt')"
    }
   ]
  },
@@ -3214,8 +3178,8 @@
   "reading": "dveṣyaḥ",
   "morph": [
    {
-    "lemma": "dveṣya",
-    "gloss": "hateful, disliked (nom. sg. m.; -aḥ → -o before bh-)"
+    "lemma": "dviṣ",
+    "gloss": "to be hated, hateful (gerundive dveṣya; nom. sg. m.; -aḥ → -o before bh-)"
    }
   ]
  },
@@ -3249,7 +3213,7 @@
    },
    {
     "lemma": "tā",
-    "gloss": "-ness, state of (abstract suffix; nom. sg. f.: 'the state of having desire for one's self')"
+    "gloss": "-ness, state of (abstract suffix; nom. sg. f.: 'having desire as one's nature', being ruled by desire)"
    }
   ]
  },
@@ -3340,7 +3304,7 @@
    },
    {
     "lemma": "tad",
-    "gloss": "it, that (acc. sg. m.; loosely picking up the neuter kāryam)"
+    "gloss": "him, it, that (acc. sg. m.; can loosely pick up a neuter noun)"
    }
   ]
  },
@@ -3607,7 +3571,7 @@
    },
    {
     "lemma": "kāla",
-    "gloss": "time (loc. sg. m. at end of a compound: 'having a short time', i.e. short-lived)"
+    "gloss": "time (loc. sg. n. at end of a bahuvrīhi: 'having a short time', i.e. short-lived)"
    }
   ]
  },
@@ -3655,7 +3619,7 @@
   "morph": [
    {
     "lemma": "pra-sad",
-    "gloss": "appeasing, pleasing, propitiating (causative present participle prasādayat; nom. sg. m.; -n + n- doubled)"
+    "gloss": "appeasing, pleasing, propitiating (causative present participle prasādayat; nom. sg. m.; -n before n- unchanged)"
    },
    {
     "lemma": "nara",
@@ -3724,13 +3688,18 @@
   ]
  },
  "__broaden__": {
-  "तदिदं": "also nom. sg. n., agreeing with a neuter subject (tad idam vacanam, 'this word')",
-  "सुखेन": "also 'with ease, by comfort' (instr. of means or accompaniment)",
+  "सुखेन": "also the noun 'happiness' in the instrumental, as the thing one has no need of (na kāryam … sukhena)",
   "प्रतिकूलं": "also acc. sg. m. (agreeing with a masculine noun)",
   "प्रतिष्ठितम्": "also nom. sg. n. (agreeing with a neuter subject, satyam)",
   "किं": "with an instrumental, 'what use is …?' (kiṃ jīvitena)",
   "सा": "also with a second-person imperative, 'you, being such' (addressing a woman)",
-  "ते": "also the agent with a gerundive: 'by you' (pūjyaḥ te, 'to be honoured by you')",
-  "तं": "also 'it', loosely picking up a neuter noun (acc. sg. m. for n.)"
+  "शासनम्": "also nom. sg. n.; 'punishment, chastisement'",
+  "कार्यं": "also 'use, need' (na kāryam with an instrumental: 'no need of …')",
+  "स": "also sa before a vowel other than a (sa eva) · also with a first-person verb: 'I, such as I am'",
+  "नः": "also gen. pl. 'our'",
+  "त्वया": "also 'with you' (instr. of accompaniment: with saha, vinā, or a verb of enmity)",
+  "वैदेह्या": "also instr. sg. f. 'by Vaidehī' (agent of a gerundive or passive)",
+  "स्वयम्": "also 'herself, itself' (of any person)",
+  "मा": "also with a bare noun beside an imperative ('mā taikṣṇyam', 'not harshness')"
  }
 }

@@ -209,3 +209,4 @@
 2026-12-09 raziel-207 (scan p. 43 lines 6-12, fol. 22a): 6 units, 99 words; reckoning before creation. Raziel-208 starts אעפ״י שמנה כוכבי ומזלו.
 2026-12-09 raziel-208 (scan p. 43 lines 12-16, fol. 22a): 3 units, 87 words; no fixed fortune, repentance before creation. Raziel-209 starts ובמזלות המאורים.
 2026-12-09 raziel-209 (scan p. 43 lines 16-20, fol. 22a): 5 units, 68 words; evening blessing, rooster, three stars. Raziel-210 starts למד כנגד ה׳ המאורות.
+2026-12-09 raziel-210 (scan p. 43 lines 20-25, fol. 22a): 5 units, 88 words; River of Fire. Raziel-211 starts זהו ויבדל אלהים.

@@ -16,3 +16,29 @@ Considered and refused:
 - 21 अनन्तरम्: 'next (after Vasiṣṭha)' with 'from now on' as alternative is right; i "after him" fine; left.
 - 4 locative absolute explained in full this late in the run: harmless, left.
 - 21 i "my gods" for singular daivatam: note explains the singular; idiomatic, left.
+
+## Pass 2
+
+Changes (gloss.json):
+- त्रिशङ्कुरिति · gloss · minor · named him Satyavrata (not in this text) and offered two etymologies ending "perhaps"; name not transparent · reduced to "Triśaṅku, a king of the Ikṣvāku line (nom. sg. m.; -uḥ before i- → -ur)"; added the missing sandhi.
+- महात्मानः · new entry · major · shared glossary labels it "nom. pl. m." only, but here it is accusative (note to śl. 15) · added an override: nom./acc. pl. m., classically nominative, used as accusative in the epic, as here.
+- वसिष्ठपुत्रान्ददृशे · dṛś gloss · minor · "saw" pinned to this line, passive sense given as secondary · now: was seen, appeared (perf. 3 sg. middle, usually passive); in the epic also 'saw' with an accusative. putra: "-n + d- joins" → "-n before d- unchanged".
+- तप्यमानान्यशस्विनः · gloss · minor · the -n + y- sandhi note sat on yaśasvin, though the -n is tapyamānān's · moved; tapyamāna labelled as participle of the middle tapyate, with the general senses.
+- सत्यधर्मपरायणाः · gloss · minor · claimed the visarga is lost before a voiced sound; the token is printed with its visarga (end of line) · removed.
+- राजर्षिलोकास्ते · tvad gloss · minor · "by you" with no form label · now enclitic te, gen./dat. sg., giving the agent with a passive participle.
+- महताविष्टः · gloss · minor · instr. sg. "n." only; mahatā is m./n. · made m./n.
+- तदनुज्ञातुमर्हथ · tad gloss · style · "-t before a vowel" incomplete · "-t → -d before a vowel".
+- सप्तपञ्चाशः · pañcāśa gloss · minor · glossed alone as 'fifty-seventh' · now '-fiftieth' at the end of a compound, sapta-pañcāśa 'fifty-seventh'.
+- __broaden__ · शतं · minor · shared entry gives nom. sg. n. only; here it is the object of dadṛśe · added "acc. sg. n.".
+- __broaden__ · अनेन · minor · shared entry gives instr. sg. m. 'by him'; here anena tapasā is neuter · added "this (instr. sg. n.: 'by this')".
+
+Changes (units.json):
+- 15 · n · style · "the opening of an odd pāda needs a long seventh syllable": the seventh syllable is not in the opening · reworded, with the syllables shown.
+
+Considered and refused:
+- दृढनेत्रो: reading hyphenated (dṛḍha-netraḥ) but one morph entry for the name; the member meanings are in the gloss; left.
+- विद्महे: middle of vid is unusual (classically vidmaḥ), labelled correctly as middle; left.
+- अशक्यमिति: nom. sg. n. for a quoted predicate is right; left.
+- known form गतिम् ('way things went') is loose but covers the general sense 'going, course'; गतिः carries 'refuge'; left.
+- 12 n "another periphrastic perfect" though the first in this sarga: a run-level nudge; left.
+- Units re-read otherwise clean: labels, line counts and l/i agreement hold.

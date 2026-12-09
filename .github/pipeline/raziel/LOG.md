@@ -299,3 +299,4 @@
 2026-12-09 raziel-297 (scan p. 54 lines 27-31, fol. 27b): 2 units, 83 words; 297 published in-session Raziel-298 starts נית מורה בסוד הת״ת.
 2026-12-09 raziel-298 (scan p. 54 lines 32-35, fol. 27b): 2 units, 64 words; 298 published in-session Raziel-299 starts פוי מורה בעצמו ובכבודו.
 2026-12-09 raziel-299 (scan p. 54 lines 35-39, fol. 27b): 2 units, 70 words; 299 published in-session Raziel-300 starts ייל מורה כי יתעלה היו״ד על כל אשר ברא.
+2026-12-09 raziel-300 (scan p. 54 lines 39-43, fol. 27b): 3 units, 79 words; 300 published in-session Raziel-301 starts ומב מורה ד׳ כחות של השם.

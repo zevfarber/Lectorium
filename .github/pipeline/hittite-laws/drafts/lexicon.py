@@ -689,3 +689,37 @@ XR.update({
  'PU-UḪ': {'what': '“substitute”, Akkadian pūḫu', 'hit': None, 'akk': 'pūḫum'},
  'ŠUM': {'what': 'name', 'hit': 'laman', 'akk': 'šumum'},
 })
+
+# §175–180
+LEX.update({
+ 'MUŠEN.DÙ-an': [('MUŠEN.DÙ', 'bird-catcher, augur'), ('-an', '(object ending)')],
+ 'armaḫḫanti': [('armaḫḫ-', 'to make pregnant: armaḫḫanti “pregnant”')],
+ 'dampūpin': [('dampupi-', 'untrained, unskilled: dampupin (object)')],
+ 'ellitam': [('EL-LI-TAM', 'Akkadian ellitam “free (woman)”')],
+ 'iugašša': [('iuga-', 'yearling'), ('-a', 'and')],
+ 'išḫunānzi': [('išḫunai-', 'a verb of unknown meaning; perhaps “they bind”')],
+ 'išḫuzziyašša': [('išḫuzzi-', 'belt, girdle: išḫuzziyaš'), ('-a', 'and')],
+ 'parnanuwantan': [('parnanuwant-', 'trained(?) (uncertain)')],
+ 'turiyauaš': [('turiya-', 'to harness: turiyawaš “of harnessing”')],
+ 'šauitištaš': [('šāwitišt-', 'weanling: šāwitištaš “of a weanling”')],
+ 'šimšu': [('ŠI-IM-ŠU', 'Akkadian šīmšu “its price”')],
+ 'šimšunu': [('ŠI-IM-ŠU-NU', 'Akkadian šīmšunu “their price”')],
+})
+XR.update({
+ 'AGRIG': {'what': 'estate steward (Hrozný read IGI+DUB)', 'hit': None, 'akk': 'abarakkum'},
+ 'AMAR': {'what': 'calf', 'hit': None, 'akk': 'būrum'},
+ 'ANŠE.KUR.RA.NITA': {'what': 'stallion (horse + NITA “male”)', 'hit': None, 'akk': 'sīsûm'},
+ 'ANŠE.MUNUS.AL.LAL': {'what': 'she-donkey (Hrozný’s reading)', 'hit': None, 'akk': 'atānum'},
+ 'ANŠE.NITA': {'what': 'he-donkey (donkey + NITA “male”)', 'hit': None, 'akk': 'imērum'},
+ 'GU₄.ÁB.GAL': {'what': 'full-grown cow (cow + GAL “big”)', 'hit': None, 'akk': 'arḫum'},
+ 'MU.2.KAM': {'what': 'two years, the second year', 'hit': 'wett-', 'akk': 'šattum'},
+ 'MU.4.KAM': {'what': 'four years, the fourth year', 'hit': 'wett-', 'akk': 'šattum'},
+ 'MUŠEN.DÙ': {'what': 'bird-catcher, augur (MUŠEN “bird” + DÙ “make”; Hrozný read ḪU.KAK)', 'hit': None, 'akk': 'usandûm'},
+ 'MÁŠ.TUR': {'what': 'kid, young goat', 'hit': None, 'akk': 'lalûm'},
+ 'SILA₄': {'what': 'lamb', 'hit': None, 'akk': 'kabsum'},
+ 'SIPA.UDU': {'what': 'shepherd (of sheep)', 'hit': None, 'akk': 'rēʾûm'},
+ 'ÚZ': {'what': 'she-goat', 'hit': None, 'akk': 'enzum'},
+ 'EL-LI-TAM': {'what': '“free” (woman), Akkadian ellitam', 'hit': 'arawa-', 'akk': 'ellum'},
+ 'ŠI-IM-ŠU': {'what': '“its price”, Akkadian šīmšu', 'hit': None, 'akk': 'šīmum'},
+ 'ŠI-IM-ŠU-NU': {'what': '“their price”, Akkadian šīmšunu', 'hit': None, 'akk': 'šīmum'},
+})

@@ -252,3 +252,4 @@
 2026-12-09 raziel-250 (scan p. 48 lines 29-33, fol. 24b): 3 units, 79 words; 250 published in-session Raziel-251 starts הרקיע ממונה חרדני״אל.
 2026-12-09 raziel-251 (scan p. 48 lines 34-36, fol. 24b): 2 units, 45 words; 251 published in-session Raziel-252 starts נ׳ זה הקב״ה שיש לו חמשים שערי בינה.
 2026-12-09 raziel-252 (scan p. 48 lines 37-39, fol. 24b): 3 units, 57 words; 252 published in-session Raziel-253 starts ובחכמתו הגדולה קשר ז׳ ארצות.
+2026-12-09 raziel-253 (scan p. 48 lines 39-42, p. 49 line 1, fol. 24b-25a): 3 units, 73 words; 253 published in-session Raziel-254 starts מה שהיה לכם עזרה.

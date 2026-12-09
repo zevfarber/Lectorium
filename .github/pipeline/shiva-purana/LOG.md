@@ -10,3 +10,6 @@
   back to parts.json; the Satī Khaṇḍa estimates ran 2–5 leaves early (ch. 26 is on 246–249, 28 on 252–254) — expect the
   same drift for 010–024. House reading taken: the blob joined to the hook at the end of सर्वे is not an anusvāra (सर्वे);
   the pilot 001 reads सर्वेंप्यस्मदीया twice — to be brought in line. 003–009 left established for Run 4's draft firings.
+- 2026-12-09: shiva-purana-002 published (Kumāra 14, "The quarrel of the gaṇas at the door", leaves 463–469): 89 units
+  (63 ślokas), 398 new glossary forms + 10 broadened. Review: pass 1 3 major / 13 minor / 6 style; pass 2 (mostly the
+  glosses) 5 major / 17 minor / 9 style. Glosser on Sonnet; drafter and reviewers on the strongest model.

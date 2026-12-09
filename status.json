@@ -36,14 +36,15 @@
 ]
 },
 "Classical Chinese": {
-"texts": 101,
+"texts": 109,
 "clips": 1291,
 "checked": 1291,
 "flagged": 15,
 "texts_done": 101,
 "texts_clean": 90,
 "groups": [
-"listened"
+"listened",
+"no-audio"
 ]
 },
 "German": {
@@ -91,18 +92,18 @@
 ]
 },
 "Sanskrit": {
-"texts": 37,
-"clips": 1108,
-"checked": 1108,
-"flagged": 483,
-"texts_done": 37,
+"texts": 38,
+"clips": 1152,
+"checked": 1152,
+"flagged": 498,
+"texts_done": 38,
 "texts_clean": 0,
 "groups": [
 "listened"
 ]
 },
 "Prakrit": {
-"texts": 8,
+"texts": 10,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -135,8 +136,8 @@
 ]
 },
 "Latin": {
-"texts": 251,
-"clips": 7678,
+"texts": 253,
+"clips": 9095,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -171,18 +172,18 @@
 },
 "Ugaritic": {
 "texts": 1,
-"clips": 0,
+"clips": 25,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
 "texts_clean": 0,
 "groups": [
-"no-audio"
+"no-listener"
 ]
 },
 "Ancient Greek": {
-"texts": 636,
-"clips": 9133,
+"texts": 648,
+"clips": 9660,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -194,13 +195,13 @@
 },
 "Old Spanish": {
 "texts": 51,
-"clips": 0,
+"clips": 1513,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
 "texts_clean": 0,
 "groups": [
-"no-audio"
+"no-listener"
 ]
 },
 "Middle Mongol": {
@@ -215,14 +216,15 @@
 ]
 },
 "Arabic": {
-"texts": 328,
-"clips": 20001,
-"checked": 20001,
-"flagged": 84,
-"texts_done": 328,
-"texts_clean": 266,
+"texts": 334,
+"clips": 20197,
+"checked": 20197,
+"flagged": 86,
+"texts_done": 333,
+"texts_clean": 269,
 "groups": [
-"listened"
+"listened",
+"no-audio"
 ]
 },
 "Middle Welsh": {
@@ -237,14 +239,15 @@
 ]
 },
 "Hebrew": {
-"texts": 6,
-"clips": 107,
-"checked": 107,
-"flagged": 0,
-"texts_done": 6,
+"texts": 10,
+"clips": 180,
+"checked": 140,
+"flagged": 2,
+"texts_done": 7,
 "texts_clean": 6,
 "groups": [
-"listened"
+"listened",
+"no-audio"
 ]
 },
 "Classical K'iche'": {
@@ -270,7 +273,7 @@
 ]
 },
 "Middle Persian (Pahlavi)": {
-"texts": 27,
+"texts": 29,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -293,6 +296,50 @@
 },
 "Pali": {
 "texts": 1,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Russian": {
+"texts": 1,
+"clips": 26,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-listener"
+]
+},
+"Akkadian (Middle Babylonian)": {
+"texts": 2,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Hittite": {
+"texts": 18,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Akkadian (Standard Babylonian)": {
+"texts": 15,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -2369,6 +2416,54 @@
 "done": true
 },
 {
+"id": "mencius-01",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-02",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-03",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-04",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-05",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-06",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-07",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "mencius-08",
+"language": "Classical Chinese",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "froschkoenig",
 "language": "German",
 "clips": 52,
@@ -3233,6 +3328,18 @@
 "group": "no-audio"
 },
 {
+"id": "kalpasutra-009",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-010",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "azatiwada-luwian",
 "language": "Luwian",
 "clips": 0,
@@ -3481,8 +3588,8 @@
 {
 "id": "aqhat-danel-vigil",
 "language": "Ugaritic",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "no-listener"
 },
 {
 "id": "aesop-001",
@@ -5635,308 +5742,308 @@
 {
 "id": "cid-tiradas-01-04",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-05-09",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 47,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-10-14",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-15-17",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-18-18",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 38,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-19-23",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-24-26",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-27-31",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-32-34",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 42,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-35-39",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-40-43",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-44-48",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-49-55",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-56-59",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-60-63",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-64-68",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-69-74",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-75-77",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-78-82",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-83-83a",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-83-83b",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-84-86",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-87-90",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 20,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-91-94",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 20,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-95-95",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 32,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-96-101",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 36,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-102-102",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-103-104a",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 21,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-104-104b",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-104-104c",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-105-108",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-109-111",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 34,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-112-114",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-115-117",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-118-119",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-120-123",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-124-125",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 30,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-126-127",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-128-130",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 33,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-131-131",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 36,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-132-133",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-134-136",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 37,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-137-137a",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-137-137b",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-137-137c",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 21,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-138-143",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-144-149a",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-149-149b",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 43,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-150-150a",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-150-150b",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "no-listener"
 },
 {
 "id": "cid-tiradas-151-152",
 "language": "Old Spanish",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "no-listener"
 },
 {
 "id": "treue-johannes",
@@ -9793,182 +9900,182 @@
 {
 "id": "aeneid-039",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 60,
+"group": "phoneme"
 },
 {
 "id": "aeneid-040",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 63,
+"group": "phoneme"
 },
 {
 "id": "aeneid-041",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "phoneme"
 },
 {
 "id": "aeneid-042",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 44,
+"group": "phoneme"
 },
 {
 "id": "aeneid-043",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "aeneid-044",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 60,
+"group": "phoneme"
 },
 {
 "id": "aeneid-045",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "phoneme"
 },
 {
 "id": "aeneid-046",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "aeneid-047",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "phoneme"
 },
 {
 "id": "aeneid-048",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 45,
+"group": "phoneme"
 },
 {
 "id": "aeneid-049",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 42,
+"group": "phoneme"
 },
 {
 "id": "aeneid-050",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 34,
+"group": "phoneme"
 },
 {
 "id": "aeneid-051",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "phoneme"
 },
 {
 "id": "aeneid-052",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 38,
+"group": "phoneme"
 },
 {
 "id": "aeneid-053",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "aeneid-054",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 52,
+"group": "phoneme"
 },
 {
 "id": "aeneid-055",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 43,
+"group": "phoneme"
 },
 {
 "id": "aeneid-056",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "phoneme"
 },
 {
 "id": "aeneid-057",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 40,
+"group": "phoneme"
 },
 {
 "id": "aeneid-058",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "aeneid-059",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 36,
+"group": "phoneme"
 },
 {
 "id": "aeneid-060",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 46,
+"group": "phoneme"
 },
 {
 "id": "aeneid-061",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "phoneme"
 },
 {
 "id": "aeneid-062",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "phoneme"
 },
 {
 "id": "aeneid-063",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "phoneme"
 },
 {
 "id": "aeneid-064",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 53,
+"group": "phoneme"
 },
 {
 "id": "aeneid-065",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 57,
+"group": "phoneme"
 },
 {
 "id": "aeneid-066",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "phoneme"
 },
 {
 "id": "aeneid-067",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 61,
+"group": "phoneme"
 },
 {
 "id": "aeneid-068",
 "language": "Latin",
-"clips": 0,
-"group": "no-audio"
+"clips": 40,
+"group": "phoneme"
 },
 {
 "id": "aeneid-069",
@@ -10068,6 +10175,12 @@
 },
 {
 "id": "aeneid-085",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "aeneid-086",
 "language": "Latin",
 "clips": 0,
 "group": "no-audio"
@@ -10331,6 +10444,12 @@
 "group": "no-audio"
 },
 {
+"id": "virgil-031",
+"language": "Latin",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "perrault-a-mademoiselle",
 "language": "French",
 "clips": 17,
@@ -10489,62 +10608,62 @@
 {
 "id": "iliad-011",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 47,
+"group": "phoneme"
 },
 {
 "id": "iliad-012",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "phoneme"
 },
 {
 "id": "iliad-013",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 57,
+"group": "phoneme"
 },
 {
 "id": "iliad-014",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 67,
+"group": "phoneme"
 },
 {
 "id": "iliad-015",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "iliad-016",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 44,
+"group": "phoneme"
 },
 {
 "id": "iliad-017",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 47,
+"group": "phoneme"
 },
 {
 "id": "iliad-018",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 53,
+"group": "phoneme"
 },
 {
 "id": "iliad-019",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "phoneme"
 },
 {
 "id": "iliad-020",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 55,
+"group": "phoneme"
 },
 {
 "id": "iliad-021",
@@ -12093,6 +12212,78 @@
 "language": "Ancient Greek",
 "clips": 76,
 "group": "phoneme"
+},
+{
+"id": "hesiod-001",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-002",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-005",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-006",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-001",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-002",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-003",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-004",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-005",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-006",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-007",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "meditations-008",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
 },
 {
 "id": "nights-01",
@@ -16007,6 +16198,72 @@
 "done": true
 },
 {
+"id": "nights-328",
+"language": "Arabic",
+"clips": 47,
+"group": "listened",
+"checked": 47,
+"flagged": 0,
+"broken": 0,
+"worst": 0.097,
+"mean": 0.018,
+"done": true
+},
+{
+"id": "nights-329",
+"language": "Arabic",
+"clips": 48,
+"group": "listened",
+"checked": 48,
+"flagged": 0,
+"broken": 0,
+"worst": 0.083,
+"mean": 0.013,
+"done": true
+},
+{
+"id": "nights-330",
+"language": "Arabic",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 1,
+"broken": 0,
+"worst": 0.157,
+"mean": 0.018,
+"done": true
+},
+{
+"id": "nights-331",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 1,
+"broken": 0,
+"worst": 0.182,
+"mean": 0.025,
+"done": true
+},
+{
+"id": "nights-332",
+"language": "Arabic",
+"clips": 32,
+"group": "listened",
+"checked": 32,
+"flagged": 0,
+"broken": 0,
+"worst": 0.108,
+"mean": 0.017,
+"done": true
+},
+{
+"id": "nights-333",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -16161,6 +16418,42 @@
 "worst": 0.086,
 "mean": 0.042,
 "done": true
+},
+{
+"id": "raziel-000",
+"language": "Hebrew",
+"clips": 40,
+"group": "listened",
+"checked": 0,
+"flagged": 0,
+"broken": 0,
+"worst": null,
+"mean": null,
+"done": false
+},
+{
+"id": "raziel-001",
+"language": "Hebrew",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 2,
+"broken": 0,
+"worst": 0.205,
+"mean": 0.041,
+"done": true
+},
+{
+"id": "raziel-002",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-003",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
 },
 {
 "id": "popol-vuh-001",
@@ -16637,6 +16930,18 @@
 "group": "no-audio"
 },
 {
+"id": "arda-wiraz-028",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "arda-wiraz-029",
+"language": "Middle Persian (Pahlavi)",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "chunhyang-001",
 "language": "Korean",
 "clips": 21,
@@ -16880,6 +17185,234 @@
 "broken": 0,
 "worst": 0.27,
 "mean": 0.15,
+"done": true
+},
+{
+"id": "kolobok",
+"language": "Russian",
+"clips": 26,
+"group": "no-listener"
+},
+{
+"id": "adapa-01",
+"language": "Akkadian (Middle Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "adapa-02",
+"language": "Akkadian (Middle Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-181-186",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-187-195",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-197-200",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-1-9",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-10-17",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-18-24",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-25-34",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-35-41",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-42-47",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-57-64",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-66-77",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-79-87",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-88-94",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-95-100",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-157-163",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-164-167",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-168-174",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hittite-laws-175-180",
+"language": "Hittite",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-01",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-02",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-03",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-04",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-05",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-06",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-07",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-08",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-09",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-10",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-11",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-12",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-13",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-14",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "enuma-elish-15",
+"language": "Akkadian (Standard Babylonian)",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ramayana-002",
+"language": "Sanskrit",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 15,
+"broken": 0,
+"worst": 0.212,
+"mean": 0.131,
 "done": true
 }
 ]

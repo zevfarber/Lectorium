@@ -4,30 +4,34 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 328 | 20001 | 20001 | 84 | 328 | 266 |
+| Arabic | listened, no-audio | 334 | 20197 | 20197 | 86 | 333 | 269 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
-| Ancient Greek | no-audio, phoneme | 636 | 9133 | 0 | 0 | 0 | 0 |
-| Latin | no-audio, phoneme | 251 | 7678 | 0 | 0 | 0 | 0 |
+| Ancient Greek | no-audio, phoneme | 648 | 9660 | 0 | 0 | 0 | 0 |
+| Latin | no-audio, phoneme | 253 | 9095 | 0 | 0 | 0 | 0 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
+| Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
-| Classical Chinese | listened | 101 | 1291 | 1291 | 15 | 101 | 90 |
-| Sanskrit | listened | 37 | 1108 | 1108 | 483 | 37 | 0 |
+| Classical Chinese | listened, no-audio | 109 | 1291 | 1291 | 15 | 101 | 90 |
+| Sanskrit | listened | 38 | 1152 | 1152 | 498 | 38 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
+| Hebrew | listened, no-audio | 10 | 180 | 140 | 2 | 7 | 6 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |
 | Old Norse | no-listener | 4 | 164 | 0 | 0 | 0 | 0 |
-| Hebrew | listened | 6 | 107 | 107 | 0 | 6 | 6 |
 | Middle Egyptian | no-audio, no-listener | 51 | 42 | 0 | 0 | 0 | 0 |
+| Russian | no-listener | 1 | 26 | 0 | 0 | 0 | 0 |
+| Ugaritic | no-listener | 1 | 25 | 0 | 0 | 0 | 0 |
 | Korean | listened | 1 | 21 | 21 | 1 | 1 | 0 |
-| Prakrit | no-audio | 8 | 0 | 0 | 0 | 0 | 0 |
+| Prakrit | no-audio | 10 | 0 | 0 | 0 | 0 | 0 |
 | Luwian | no-audio | 4 | 0 | 0 | 0 | 0 | 0 |
 | Phoenician | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
 | Sumerian | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
-| Ugaritic | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
-| Old Spanish | no-audio | 51 | 0 | 0 | 0 | 0 | 0 |
 | Middle Mongol | no-audio | 68 | 0 | 0 | 0 | 0 | 0 |
 | Middle Welsh | no-audio | 14 | 0 | 0 | 0 | 0 | 0 |
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
-| Middle Persian (Pahlavi) | no-audio | 27 | 0 | 0 | 0 | 0 | 0 |
+| Middle Persian (Pahlavi) | no-audio | 29 | 0 | 0 | 0 | 0 | 0 |
 | Pali | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
+| Akkadian (Middle Babylonian) | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
+| Hittite | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
+| Akkadian (Standard Babylonian) | no-audio | 15 | 0 | 0 | 0 | 0 | 0 |

@@ -14,11 +14,11 @@
 | shiva-purana-008 | The beginning of Dakṣa's sacrifice |  | published |
 | shiva-purana-009 | Satī sets out for her father's sacrifice |  | published |
 | shiva-purana-010 | Satī rebukes Dakṣa and the gods |  | published |
-| shiva-purana-011 |  |  | established |
-| shiva-purana-012 |  |  | established |
-| shiva-purana-013 |  |  | blocked |
-| shiva-purana-014 |  |  | todo |
-| shiva-purana-015 |  |  | todo |
+| shiva-purana-011 | Satī gives up her body |  | established |
+| shiva-purana-012 | The voice from the sky rebukes Dakṣa |  | established |
+| shiva-purana-013 | Vīrabhadra's birth and Śiva's instructions |  | blocked |
+| shiva-purana-014 |  |  | established |
+| shiva-purana-015 |  |  | established |
 | shiva-purana-016 |  |  | todo |
 | shiva-purana-017 |  |  | todo |
 | shiva-purana-018 |  |  | todo |

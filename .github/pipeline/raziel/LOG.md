@@ -267,3 +267,4 @@
 2026-12-09 raziel-265 (scan p. 50 lines 15-20, fol. 25b): 2 units, 90 words; 265 published in-session Raziel-266 starts והלילה הכלולה מכולם.
 2026-12-09 raziel-266 (scan p. 50 lines 20-29, fol. 25b): 6 units, 177 words; 266 published in-session Raziel-267 starts ועוד הם חלוקים.
 2026-12-09 raziel-267 (scan p. 50 lines 30-38, fol. 25b): 5 units, 148 words; 267 published in-session Raziel-268 starts ומאחר שהכל נאצל מסוד ארבעה יסודות.
+2026-12-09 raziel-268 (scan p. 50 lines 38-39, p. 51 lines 1-12, fol. 25b-26a): 7 units, 244 words; 268 published in-session Raziel-269 starts ותדע כי כל כח שם הנכבד והנורא.

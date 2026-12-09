@@ -141,6 +141,17 @@ def main(tid):
             break
     else:
         sj["stories"].append(entry)
+    # Keep this work's entries in parts.json order (so multi-part tales read 1, 2, 3, 4 in the library),
+    # reusing the slots they already occupy in stories.json.
+    pj = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "parts.json"), encoding="utf-8"))
+    plist = pj["parts"] if isinstance(pj, dict) else pj
+    rank = {q["id"]: n for n, q in enumerate(plist)}
+    slots = [i for i, e in enumerate(sj["stories"]) if e.get("work") == WORK]
+    ours = sorted((sj["stories"][i] for i in slots), key=lambda e: rank.get(e["id"], len(rank)))
+    for i, e in zip(slots, ours):
+        if e["id"] in rank:
+            e["seq"] = rank[e["id"]] + 1  # the library sorts a work's texts by seq
+        sj["stories"][i] = e
     json.dump(sj, open(spath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("built %s: %d units, %d glossary keys in the work glossary, %d corrections applied"
           % (tid, len(sents), len(g), len(fixes)))

@@ -23419,7 +23419,8 @@
    "workEn": "Afanasyev’s Russian Fairy Tales",
    "part": "The Round Little Loaf (Kolobok)",
    "group": "Part IV",
-   "file": "kolobok.json"
+   "file": "kolobok.json",
+   "seq": 1
   },
   {
    "id": "adapa-01",
@@ -23841,6 +23842,42 @@
    "file": "ramayana-002.json"
   },
   {
+   "id": "repka",
+   "title": "Рѣпка",
+   "titleEn": "The Turnip",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Turnip",
+   "group": "Part IV",
+   "file": "repka.json",
+   "seq": 2
+  },
+  {
+   "id": "kurochka",
+   "title": "Курочка",
+   "titleEn": "The Little Hen",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Little Hen",
+   "group": "Part IV",
+   "file": "kurochka.json",
+   "seq": 3
+  },
+  {
+   "id": "terem-mukhi",
+   "title": "Теремъ мухи",
+   "titleEn": "The Fly's Tower",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Fly's Tower",
+   "group": "Part IV",
+   "file": "terem-mukhi.json",
+   "seq": 4
+  },
+  {
    "id": "lisa-i-zhuravl",
    "title": "Лиса и журавль",
    "titleEn": "The Fox and the Crane",
@@ -23849,7 +23886,8 @@
    "workEn": "Afanasyev’s Russian Fairy Tales",
    "part": "The Fox and the Crane",
    "group": "Part IV",
-   "file": "lisa-i-zhuravl.json"
+   "file": "lisa-i-zhuravl.json",
+   "seq": 5
   },
   {
    "id": "morozko-a",
@@ -23860,40 +23898,8 @@
    "workEn": "Afanasyev’s Russian Fairy Tales",
    "part": "Morozko (first telling)",
    "group": "Part IV",
-   "file": "morozko-a.json"
-  },
-  {
-   "id": "morozko-b",
-   "title": "Морозко",
-   "titleEn": "Morozko (second telling)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "Morozko (second telling)",
-   "group": "Part IV",
-   "file": "morozko-b.json"
-  },
-  {
-   "id": "vasilisa-prekrasnaya-a",
-   "title": "Василиса прекрасная",
-   "titleEn": "Vasilisa the Fair (part 1)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "Vasilisa the Fair (part 1)",
-   "group": "Part IV",
-   "file": "vasilisa-prekrasnaya-a.json"
-  },
-  {
-   "id": "vasilisa-prekrasnaya-b",
-   "title": "Василиса прекрасная",
-   "titleEn": "Vasilisa the Fair (part 2)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "Vasilisa the Fair (part 2)",
-   "group": "Part IV",
-   "file": "vasilisa-prekrasnaya-b.json"
+   "file": "morozko-a.json",
+   "seq": 6
   },
   {
    "id": "ramayana-001",
@@ -24112,103 +24118,40 @@
    "file": "ramayana-019.json"
   },
   {
-   "id": "repka",
-   "title": "Рѣпка",
-   "titleEn": "The Turnip",
+   "id": "morozko-b",
+   "title": "Морозко",
+   "titleEn": "Morozko (second telling)",
    "language": "Russian",
    "work": "Народныя русскія сказки",
    "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Turnip",
+   "part": "Morozko (second telling)",
    "group": "Part IV",
-   "file": "repka.json"
+   "file": "morozko-b.json",
+   "seq": 7
   },
   {
-   "id": "kurochka",
-   "title": "Курочка",
-   "titleEn": "The Little Hen",
+   "id": "vasilisa-prekrasnaya-a",
+   "title": "Василиса прекрасная",
+   "titleEn": "Vasilisa the Fair (part 1)",
    "language": "Russian",
    "work": "Народныя русскія сказки",
    "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Little Hen",
+   "part": "Vasilisa the Fair (part 1)",
    "group": "Part IV",
-   "file": "kurochka.json"
+   "file": "vasilisa-prekrasnaya-a.json",
+   "seq": 8
   },
   {
-   "id": "terem-mukhi",
-   "title": "Теремъ мухи",
-   "titleEn": "The Fly's Tower",
+   "id": "vasilisa-prekrasnaya-b",
+   "title": "Василиса прекрасная",
+   "titleEn": "Vasilisa the Fair (part 2)",
    "language": "Russian",
    "work": "Народныя русскія сказки",
    "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Fly's Tower",
+   "part": "Vasilisa the Fair (part 2)",
    "group": "Part IV",
-   "file": "terem-mukhi.json"
-  },
-  {
-   "id": "zimovye-zverey",
-   "title": "Зимовье звѣрей",
-   "titleEn": "The Animals’ Winter Lodge",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Animals’ Winter Lodge",
-   "group": "Part IV",
-   "file": "zimovye-zverey.json"
-  },
-  {
-   "id": "lisichka-sestrichka-b",
-   "title": "Лисичка-сестричка",
-   "titleEn": "The Fox (part 2)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Fox (part 2)",
-   "group": "Part IV",
-   "file": "lisichka-sestrichka-b.json"
-  },
-  {
-   "id": "lisichka-sestrichka-c",
-   "title": "Лисичка-сестричка",
-   "titleEn": "The Fox (part 3)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Fox (part 3)",
-   "group": "Part IV",
-   "file": "lisichka-sestrichka-c.json"
-  },
-  {
-   "id": "lisichka-sestrichka-d",
-   "title": "Лисичка-сестричка",
-   "titleEn": "The Fox (part 4)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Fox (part 4)",
-   "group": "Part IV",
-   "file": "lisichka-sestrichka-d.json"
-  },
-  {
-   "id": "lisichka-sestrichka-a",
-   "title": "Лисичка-сестричка",
-   "titleEn": "The Fox (part 1)",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Fox (part 1)",
-   "group": "Part IV",
-   "file": "lisichka-sestrichka-a.json"
-  },
-  {
-   "id": "kot-petukh-i-lisa",
-   "title": "Котъ, пѣтухъ и лиса",
-   "titleEn": "The Cat, the Cock and the Fox",
-   "language": "Russian",
-   "work": "Народныя русскія сказки",
-   "workEn": "Afanasyev’s Russian Fairy Tales",
-   "part": "The Cat, the Cock and the Fox",
-   "group": "Part IV",
-   "file": "kot-petukh-i-lisa.json"
+   "file": "vasilisa-prekrasnaya-b.json",
+   "seq": 9
   },
   {
    "id": "sestritsa-alenushka",
@@ -24219,7 +24162,80 @@
    "workEn": "Afanasyev’s Russian Fairy Tales",
    "part": "Sister Alyonushka and Brother Ivanushka",
    "group": "Part IV",
-   "file": "sestritsa-alenushka.json"
+   "file": "sestritsa-alenushka.json",
+   "seq": 10
+  },
+  {
+   "id": "lisichka-sestrichka-a",
+   "title": "Лисичка-сестричка",
+   "titleEn": "The Fox (part 1)",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Fox (part 1)",
+   "group": "Part IV",
+   "file": "lisichka-sestrichka-a.json",
+   "seq": 11
+  },
+  {
+   "id": "lisichka-sestrichka-b",
+   "title": "Лисичка-сестричка",
+   "titleEn": "The Fox (part 2)",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Fox (part 2)",
+   "group": "Part IV",
+   "file": "lisichka-sestrichka-b.json",
+   "seq": 12
+  },
+  {
+   "id": "lisichka-sestrichka-c",
+   "title": "Лисичка-сестричка",
+   "titleEn": "The Fox (part 3)",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Fox (part 3)",
+   "group": "Part IV",
+   "file": "lisichka-sestrichka-c.json",
+   "seq": 13
+  },
+  {
+   "id": "lisichka-sestrichka-d",
+   "title": "Лисичка-сестричка",
+   "titleEn": "The Fox (part 4)",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Fox (part 4)",
+   "group": "Part IV",
+   "file": "lisichka-sestrichka-d.json",
+   "seq": 14
+  },
+  {
+   "id": "zimovye-zverey",
+   "title": "Зимовье звѣрей",
+   "titleEn": "The Animals’ Winter Lodge",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Animals’ Winter Lodge",
+   "group": "Part IV",
+   "file": "zimovye-zverey.json",
+   "seq": 15
+  },
+  {
+   "id": "kot-petukh-i-lisa",
+   "title": "Котъ, пѣтухъ и лиса",
+   "titleEn": "The Cat, the Cock and the Fox",
+   "language": "Russian",
+   "work": "Народныя русскія сказки",
+   "workEn": "Afanasyev’s Russian Fairy Tales",
+   "part": "The Cat, the Cock and the Fox",
+   "group": "Part IV",
+   "file": "kot-petukh-i-lisa.json",
+   "seq": 16
   }
  ]
 }

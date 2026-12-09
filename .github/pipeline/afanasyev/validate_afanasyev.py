@@ -6,7 +6,7 @@ from the corrections in emend.json); p/v flags; every word has a glossary entry;
 well-formed; no pre-1918 letter reaches the voice; each correction's note opens its unit's n; each of
 Afanasyev's footnotes is given in the note of the unit holding its word; stories.json lists the tale.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 import afa_lib as A
 
 OLD = re.compile("[ѣѢіІѳѲѵѴ]|[ъЪ](?=$|[^а-яёА-ЯЁ])")
@@ -26,14 +26,20 @@ def main(tid):
 
     # tiling
     want = [b["text"] for b in src["blocks"]]
+    # A block may be cut into several units (a long song into stanzas, verse lines joined by "\n"), so
+    # units are joined until they make up the next source block exactly; a unit never spans two blocks.
     got, cur, kind = [], [], None
     for s in S:
         k = "verse" if s.get("v") else "prose"
-        if s.get("p") or k != kind or k == "verse":
-            if cur:
-                got.append(("\n" if kind == "verse" else " ").join(cur))
-            cur, kind = [], k
+        if cur and (s.get("p") or k != kind):
+            got.append(("\n" if kind == "verse" else " ").join(cur))
+            cur = []
+        kind = k
         cur.append(s["t"])
+        joined = ("\n" if kind == "verse" else " ").join(cur)
+        if len(got) < len(want) and joined == want[len(got)]:
+            got.append(joined)
+            cur = []
     if cur:
         got.append(("\n" if kind == "verse" else " ").join(cur))
     if got != want:
@@ -85,10 +91,19 @@ def main(tid):
         a, b = A.tokens(f["print"])[0], A.tokens(f["read"])[0]
         idx = [k for k, (x, y) in enumerate(zip(pt, st)) if x == a and y == b] if len(pt) == len(st) else []
         holder = [S[owner[k]] for k in idx]
-        if not holder or not holder[0].get("n", "").startswith("The print has «%s»" % f["print"]):
+        opening = "The print has «%s»" % f["print"]
+        if a == b:
+            # punctuation-only correction: its first word is unchanged, so find the unit by the corrected text
+            holder = [s for s in S if f["read"] in s["t"].replace("\n", " ") and s.get("n", "").startswith(opening)] or holder
+        if not holder or not holder[0].get("n", "").startswith(opening):
             errs.append("correction %s→%s: its unit's note must open with “The print has «%s»”" % (f["print"], f["read"], f["print"]))
     for fn in raw["footnotes"]:
         holder = next((s for s in S if fn["word"] in A.tokens(s["t"]) or fn["word"] in [A.word_key(x) for x in A.tokens(s["t"])]), None)
+        if holder is None:  # the word with a printed stress mark, or inside a hyphened compound (блоха-попрядуха)
+            bare = lambda w: unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", w) if c not in "\u0300\u0301")).lower()
+            holder = next((s for s in S if any(bare(fn["word"]) in bare(x).split("-") for x in A.tokens(s["t"]))), None)
+        if holder is None and raw.get("title") and A.nfc(fn["word"]) == A.nfc(raw["title"]):
+            holder = S[0]  # a footnote on the title is given in the first unit's note
         if not holder or "Afanasyev" not in holder.get("n", ""):
             errs.append("footnote %d (%s): the first unit with the word must give it, naming Afanasyev" % (fn["n"], fn["word"]))
     # library entry

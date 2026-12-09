@@ -32,3 +32,9 @@ The scanner finds two scansions of 566 at equal cost and picks one that gives κ
 
 ## 2026-12-09 · RULED · long unpunctuated runs (hesiod-001, 003, 004)
 Fix (a) adopted, in the narrow form: `build_hesiod.py` (and `build_aeneid.py`) now allow a unit of more than five lines only when the unit's first stop or comma falls on its last line, so a long unit is possible only across a stretch the edition leaves wholly unpunctuated. Everywhere else the five-line limit stands. hesiod-001 is published; 003 and 004 are back to `todo` and are drafted normally, each catalogue run as one unit. A drafter must still cut at every mark the edition gives.
+
+## 2026-12-09 (fourth firing) · hesiod-003 — misprints at Th. 245 and 281 (README rule 5b)
+The digital text has Ἀλίη (smooth breathing) at Th. 245, a misprint for Ἁλίη (from ἅλς; so Iliad 18.40, and Ἁλιμήδη at 255), and Χρυσαωρ without its accent at 281 (Χρυσάωρ at 287). As at 411, 518 and 574: published with the Greek as printed, the correction in `l`/`i`, the unit's note opening with it, and the glossary keys ἀλίη and χρυσαωρ saying what they stand for (the εσπερίδων precedent). The romanization of 245 lacks the h. Decided meanwhile: as above. Five such places now; the case for a Hesiod emend list grows.
+
+## 2026-12-09 (fourth firing) · hesiod-003 — Νέμεσις as "Resentment"
+Night's children are given English names (Doom, Death, Sleep, Blame, Deceit, Old Age, Strife…), as hesiod-002 did with Night and Heaven, so Νέμεσις (Th. 223) is "Resentment", following the Iliad's νέμεσις; the note explains the goddess. This will also govern WD 200 (Αἰδὼς καὶ Νέμεσις, "Shame and Resentment"). Decided meanwhile: "Resentment". Owner to say if he prefers "Nemesis" as a name.

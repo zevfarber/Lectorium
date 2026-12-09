@@ -116,6 +116,53 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | τέλος (of a life) | "the end" | "the end" — note: the Stoic goal at which a whole life aims |
 | αἰών | "eternity" | "endless time" |
 | θεραπεύω / θεραπεία (the daimon) | "tend" / "tending" | "serve", "tend" / "to tend" |
+| φαντάζομαι | "have-impressions" (the faculty) / "picture" (of an object) | "have impressions" / "picture", "have in mind" — the verb of φαντασία: something presents itself to the mind |
+| φάντασμα, -ατα | "imagining(s)" | "fancies", "images" — the picture formed in the mind, kept apart from φαντασία "impression" |
+| διάνοια / διανοέομαι | "the understanding" / "think" | "mind" / "think, have in mind" — the thinking faculty; kept apart from νοῦς in `l` ("mind" there) and from τὸ ἡγεμονικόν "the ruling part" (agreed with the 006/007 drafts) |
+| νοῦς | "mind" | "mind" — reason itself, the highest part (with δαίμων in 3.3); the idiom ἐν νῷ ἔχειν is "have in mind" |
+| θεωρία | "contemplation" | "study", "contemplation" — the activity of viewing and studying, kept apart from θεώρημα "theory" |
+| λογικός / τὸ λογικόν | "rational" / "the rational" | "rational", "endowed with reason" / "everything rational" |
+| κοινωφελής | "of common benefit" | "common good", "serving the common good" |
+| ὁμολογουμένως τῇ φύσει (ζῆν) | "agreeingly with nature" | "in agreement with nature" — note: the Stoic formula for the goal of life |
+| οἰκειόω, -ομαι (πρός) / οἰκείωσις | "be made-at-home (with)" | "be at home (with)" — note: the Stoic term for coming to treat something as one's own |
+| ἐξάγειν ἑαυτόν | "lead oneself out" | "take oneself out of life" — the Stoic phrase for suicide; never softened |
+| ἐκπύρωσις | "conflagration" | "the world ending in fire" / "conflagration" — note: the Stoic doctrine that the world-order periodically turns to fire |
+| ὁ ἐν σοὶ θεός | "the god in you" | "the god within you" — lower-case; note: most likely the δαίμων under another name |
+| τὰ συμβαίνοντα (καὶ ἀπονεμόμενα) | "the things befalling (and allotted)" | "what befalls (him) (and is dealt out to him)" — as in 2.17 |
+| παρακολουθέω / παρακολούθησις | "follow-along" / "following-along" | "follow closely" / "the power to follow closely", "attention" |
+| πάθος (non-technical, 3.2) | "feeling" | "feeling" — only where the Stoic sense is impossible (in 3.2 Marcus commends having πάθος for nature's works, and a Stoic πάθος is a vice); the note says so. The house "passion" stands for the technical use (3.4). |
+| λογικός / τὸ λογικὸν ζῷον | "rational" / "the rational living-being" | "rational" / "a creature endowed with reason" (as 004's 2.16) |
+| πολιτικός (of a living being, of the good) | "civic" | "civic" — of the πόλις: made to live with others in a city; never "political" in the modern sense |
+| τὸ συμφέρον | "the advantageous" | "what is advantageous", "to your advantage", "benefit" by context |
+| ὁ ὀρθὸς λόγος | "the right reason" | "right reason" |
+| διάνοια | "the understanding" | "mind" — kept apart from νοῦς in `l` ("mind" there) |
+| κατασκευή (of a living being) | "constitution" | "make-up", "constitution" |
+| τὰ μέσα | "the middle things" | "things that are neither good nor bad" — note: another Stoic name for the indifferent things |
+| εὔλυτος / εὐλύτως | "easily-loosed" | "ready to be released" / "readily" — note: untied without struggle, of leaving life |
+| ἵλεως (of the soul or daimon) | "gracious" | "at peace" (as 003's 2.3) |
+| ἀρετή | "excellence" (of the mind or daimon), "virtue" (of the virtues listed by name) | "excellence" / "virtue" by the same rule |
+| νευροσπαστέομαι (by impulse) | "be string-pulled" | "dangle and twitch on the strings (of impulse)" (as 003's 2.2) — note: worked like a puppet |
+| κακία | "vice" | "wickedness" (of people's conduct), "vice" (set against ἀρετή) — note: badness of character, the opposite of ἀρετή |
+| ἡ διάνοια | "the understanding" | "the mind" — the thinking faculty; kept apart from τὸ ἡγεμονικόν "the ruling part"; νοῦς is "mind" in both layers (003), so `l` "the understanding" is what keeps διάνοια apart from it |
+| τὸ νοερόν / νοερός | "the thinking (part)" / "thinking" | "intelligence" / "thinking" (τὸ νοερὸν ζῷον "a thinking creature") |
+| ὑπεξαίρεσις (μεθ’ ὑπεξαιρέσεως) | "reservation" ("with reservation") | "with a reservation" — note: the Stoic reserve clause, aiming at a thing on condition that nothing prevents it |
+| τὸ ἑξῆς (κατὰ τὸ ἑξῆς) | "the sequence" | "the order of things", "in due order" — the orderly chain in which one event follows another |
+| ὕλη | "material" | "material" — what an action works on, as timber is a builder's (not "matter" unless the physics is meant) |
+| δυσχεραίνω | "be vexed (at)" | "chafe (at)" — as in 004 (2.16); 003 (2.2) has "be displeased" / "resent", published before this row |
+| τὰ λογικὰ ζῷα | "rational living-beings" | "creatures endowed with reason" — as in 004 (2.16) |
+| ἀναχώρησις / ἀναχωρέω, ὑποχώρησις | "retreat" / "retreat", "withdrawal" | "withdrawal", "retreat" / "withdraw" — the mind's turning into itself |
+| ἀλλοίωσις | "alteration" | "alteration" — change of quality; kept apart from μεταβολή "change" |
+| μεταβολή / μεταβάλλω (intr.) | "change" / "change" | "change" / "change" — any change, of place, state or being; the general word beside ἀλλοίωσις |
+| τὸ συμφέρον | "the advantageous" | "what is beneficial", "what benefits" (of the whole) |
+| ὁ σπερματικὸς λόγος | "seed-reason" | "generative reason" — note on first use: logos spermatikos, the reason in the whole that holds the seeds (shaping principles) of all things and takes them back |
+| μεταβολή | "change" | "change" — kept apart from ἀλλοίωσις "alteration" |
+| ὑστεροφημία | "after-fame" | "fame after death" — already so in 004 (2.17); listed here so it enters the table |
+| εὐθυμία / εὐθυμέω | "good-spirits" / "be in good-spirits" | "contentment" / "be content" — Democritus's word for a cheerful, settled mind; kept apart from ἀταραξία "calm" |
+| εὐσχολία / εὔσχολος | "leisure" / "at leisure" | "leisure" / "with more leisure", "free" — time free for what matters |
+| ἀτάρακτος | "undisturbed" | "calm" — as ἀτάραχος |
+| τὸ ὑλικόν / τὸ αἰτιῶδες | "the material" / "the causal" | "matter" / "cause" — note: the Stoic two principles, passive matter and the active cause (god, reason) that shapes it |
+| πολιτικός (ζῷον) | "civic" | "made (by nature) for the city" — note: recalls Aristotle's πολιτικὸν ζῷον |
+| καλόν (of things and acts alike, beauty) | "fine" | "beautiful" — where the examples are mostly things (4.20); the moral sense keeps "honourable" |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-022: Rāma and Lakṣmaṇa depart with Viśvāmitra; bala and atibalā (Bālakāṇḍa 22; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-133 novel tokens (novel-forms.json), 65 known (known-forms.json — reuse their readings and glosses).
+131 novel tokens (novel-forms.json), 67 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

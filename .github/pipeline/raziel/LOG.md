@@ -167,3 +167,4 @@
 2026-12-09 raziel-165 (scan p. 39 lines 11-13, fol. 20a): 4 units, 47 words; raziel-165 published in-session Raziel-166 starts כשמתחיל מזל האחד לזרוח.
 2026-12-09 raziel-166 (scan p. 39 lines 13-16, fol. 20a): 5 units, 58 words; raziel-166 published in-session Raziel-167 starts לעולם הו׳ מזלות.
 2026-12-09 raziel-167 (scan p. 39 lines 16-19, fol. 20a): 4 units, 57 words; raziel-167 published in-session Raziel-168 starts עש הוא וכסיל הוא.
+2026-12-09 raziel-168 (scan p. 39 lines 19-21, fol. 20a): 2 units, 50 words; raziel-168 published in-session Raziel-169 starts ללמדך להביט לרקיע.

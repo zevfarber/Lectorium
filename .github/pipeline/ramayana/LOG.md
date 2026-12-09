@@ -5,3 +5,12 @@
   first śloka, 43 ślokas) established from q2913 pp. n0017–n0019, drafted, glossed (326 forms) and published in the setup
   session. Queued on Run 3 after afanasyev.
 - 2026-12-09 · push session (thread "Push the Rāmāyaṇa") · established 001, 003–009 from q2913 n0014–n0025 (one subagent per sarga, two passes each against the images; logs in drafts/<id>/establish-log.md). The print numbers some lone half-ślokas (001: 29 41 44 62 93; 003: 20; 007: 17; 008: 11): kept as one line with "half": true, which hooks.check_established now accepts. 009 is on one page ("25–25").
+- 2026-12-09 · ramayana-001 · Bālakāṇḍa 1: Nārada's summary of the Rāmāyaṇa · 100 units · 648 new glossary forms · review: 8 major, 30 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-003 · Bālakāṇḍa 3: The poem surveyed: Vālmīki's vision and the contents · 39 units · 196 new glossary forms · review: 5 major, 16 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-004 · Bālakāṇḍa 4: Kuśa and Lava sing the Rāmāyaṇa · 31 units · 171 new glossary forms · review: 8 major, 12 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-005 · Bālakāṇḍa 5: Ayodhyā described · 24 units · 139 new glossary forms · review: 4 major, 13 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-006 · Bālakāṇḍa 6: Ayodhyā under Daśaratha · 29 units · 165 new glossary forms · review: 8 major, 14 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-007 · Bālakāṇḍa 7: Daśaratha's ministers · 23 units · 141 new glossary forms · review: 5 major, 10 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-008 · Bālakāṇḍa 8: The king resolves on the horse-sacrifice · 25 units · 151 new glossary forms · review: 5 major, 13 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-009 · Bālakāṇḍa 9: Sumantra tells of Ṛśyaśṛṅga · 20 units · 114 new glossary forms · review: 3 major, 7 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · forms.json: मे/ते glossed "to me, of me, my" / "to you, of you, your" (were "from me/you"; flagged by the 008 review); ramayana-002 patched to match.

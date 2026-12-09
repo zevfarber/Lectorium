@@ -48,10 +48,10 @@ VALUES = {
 VALUES.update({'ba': 'BA', 'bi': 'BI', 'be': 'BI', 'pe': 'BI', 'bu': 'BU', 'da': 'DA', 'de': 'DI', 'di': 'DI', 'du': 'DU', 'ga': 'GA', 'ge': 'KI', 'gi': 'GI', 'gu': 'GU', 'ḫe': 'HI', 'ke': 'KI', 'le': 'LI', 'lu': 'LU', 'mu': 'MU', 'ne': 'NE', 're': 'RI', 'ru': 'RU', 'še': 'SHE', 'te': 'TE', 'ti': 'TI', 'tu': 'TU', 'ze': 'ZI', 'zu': 'ZU', 'su': 'SU', 'sa': 'SA', 'si': 'SI', 'we': 'PI', 'wu': 'PI', 'ia': 'IA', 'eḫ': 'AH', 'iḫ': 'AH', 'ak': 'AK', 'ek': 'IG', 'ik': 'IG', 'uk': 'UG', 'el': 'EL', 'il': 'IL', 'am': 'AM', 'em': 'IM', 'im': 'IM', 'ab': 'AB', 'ep': 'IB', 'ip': 'IB', 'ib': 'IB', 'up': 'UB', 'ub': 'UB', 'er': 'IR', 'ad': 'AD', 'et': 'A2', 'id': 'A2', 'ud': 'UD', 'ez': 'GISH', 'is': 'GISH', 'es': 'GISH', 'az': 'AZ', 'as': 'AZ', 'kal': 'KAL', 'gal': 'GAL', 'ḫar': 'HAR', 'ḫal': 'HAL', 'mar': 'MAR', 'nam': 'NAM', 'tim': 'TIM', 'kur': 'KUR', 'pal': 'BAL', 'šal': 'SAL', 'lam': 'LAM', 'lum': 'LUM', 'maš': 'MASH', 'tág': 'TAG', 'zum': 'ZUM', 'gul': 'GUL', 'kul': 'KUL', 'dim': 'DIM', 'kiš': 'KISH', 'pur': 'BUR', 'tal': 'RI', 'šir': 'SHIR', 'ḫur': 'HAR', 'mur': 'HAR', 'tar': 'TAR', 'ták': 'DAG', 'pír': 'UD', 'tan': 'KAL', 'dan': 'KAL', 'šum': 'TAG', 'par': 'BAR', 'pár': 'BAR', 'kap': 'KAB', 'gab': 'GABA', 'uš': 'USH', 'eš': 'ESH', 'iš': 'ISH', 'aš': 'ASH'})
 
 
-COMPOUND = {'GÉME': [('SAL', 'GÉME'), ('KUR', '')], 'ÍD': [('A', 'ÍD'), ('ENGUR', '')]}
+COMPOUND = {'GÉME': [('SAL', 'GÉME'), ('KUR', '')], 'ÍD': [('A', 'ÍD'), ('ENGUR', '')], 'MEŠ': [('ME', 'MEŠ'), ('ESH', '')]}
 for _k, _v in list(VALUES.items()):          # Akkadograms are written in capitals: IŠ-TU, A-NA
     VALUES.setdefault(_k.upper(), _v)
-VALUES.update({'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
+VALUES.update({'UTÚL': 'KAM', 'DUG': 'DUG', 'DUMU': 'TUR', 'TAM': 'UD', 'TIM': 'TIM', 'DAM': 'DAM', 'túḫ': 'TUG2', 'AM': 'AM', 'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
 
 
 def die(*a):
@@ -170,6 +170,7 @@ HIT_WORDS = {
     "EGIR-pa": "āppa", "EGIR-pama": "āppama",   # back
     "KUR-e": "utnē",                # land, dat.-loc.
     "NU.GÁL": "natta ēšzi",         # there is not
+    "ul": "natta",                  # Ú-UL, not
     "SIG₅-attari": "lazziyattari", "SIG₅-attarima": "lazziyattarima",   # gets well
 }
 

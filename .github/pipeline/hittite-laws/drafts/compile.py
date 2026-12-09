@@ -125,6 +125,9 @@ def groups(r):
         akk, tok = m.groups()
         if akk:
             f = akk[1:-1]
+            prev = r[:m.start()].rstrip('-')
+            if f == 'ŠU' and re.search(r'\d$', prev):
+                out.append(('×-ŠU', 'akk')); continue       # 2-ŠU “twice”
             out.append(('-' + f if i else f, 'akk'))
         elif tok and (tok.split('.')[0].isupper() and not re.fullmatch(r'[\d½]+|ME', tok)) or tok == 'Ù':
             out.append((tok, 'sum'))

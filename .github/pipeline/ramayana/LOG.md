@@ -22,3 +22,4 @@
 - 2026-12-09 · ramayana-015 · Bālakāṇḍa 15: The gods appeal to Brahmā and Viṣṇu · 34 units · 190 new glossary forms · review: 3 major, 10 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-016 · Bālakāṇḍa 16: The divine messenger and the pāyasa · 33 units · 161 new glossary forms · review: 8 major, 9 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-017 · Bālakāṇḍa 17: The birth of the vānaras · 36 units · 179 new glossary forms · review: 4 major, 13 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-018 · Bālakāṇḍa 18: The birth of Rāma and his brothers · 61 units · 317 new glossary forms · review: 9 major, 23 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

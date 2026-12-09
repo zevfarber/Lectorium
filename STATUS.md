@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-09 20:39 UTC_
+_Last changed: 2026-12-09 20:40 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -26,7 +26,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Story of Sinuhe** (`sinuhe`) — waiting in line: 0 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — waiting in line: 0 of 9 parts published
-- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 227 of 229 parts published
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 228 of 230 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 333 nights published. Last log line: 2026-12-09 (unattended, publishing run) · Night 334 (P1178L03–P1182L03, 82 lines) · 47 units, 6 verse blocks · 4 slices, check_slice PASS first time; validate_n
+- **The Thousand and One Nights** — in progress: 334 nights published. Last log line: 2026-12-09 (unattended, publishing run) · Night 335 (P1182L04–P1186L03, 80 lines) · 61 units, 12 verse blocks · 3 slices, check_slice PASS first time; validate_
 
 ## Not on any queue, not finished
 

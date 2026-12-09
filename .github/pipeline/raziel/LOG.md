@@ -201,3 +201,4 @@
 2026-12-09 raziel-199 (scan p. 42 lines 17-20, fol. 21b): 4 units, 62 words; halos and their colours. Raziel-200 starts דע כי באותו היום יהיה גשם.
 2026-12-09 raziel-200 (scan p. 42 lines 20-24, fol. 21b): 6 units, 83 words; sunrise rain signs, birds. Raziel-201 starts ודע אם נפלה תקופה.
 2026-12-09 raziel-201 (scan p. 42 lines 24-26, fol. 21b): 2 units, 41 words; season weather by planet. Raziel-202 starts סדור הלוך המזלות המשמשים בתחלה.
+2026-12-09 raziel-202 (scan p. 42 lines 27-31, fol. 21b): 13 units, 70 words; planetary hours table. Raziel-203 starts ועוד אשכילך להבין.

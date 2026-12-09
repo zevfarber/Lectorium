@@ -1,0 +1,25 @@
+{
+ "story": "raziel-185",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T20:05:26Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.0757,
+   "heard": "שנאמר, ברוכו שמיים שפרה, חוללה ידון החש בריח, זה הטלי.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "שֶׁנֶּאֱמַר, בְּרוּחוֹ שָׁמַיִם שִׁפְרָה, חֹלְלָה יָדוֹ נָחָשׁ בָּרִיחַ, זֶה הַתְּלִי,"
+  }
+ ],
+ "residuePct": 33.33
+}

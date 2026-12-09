@@ -1,0 +1,1102 @@
+{
+ "work": "Sefer Raziel HaMalakh",
+ "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), HebrewBooks.org 44550",
+ "source": "source/hb44550-raziel-amsterdam-1701.pdf (94 scan pages: p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book; pp. 93-94 modern catalogue cards, not part of the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
+ "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. raziel-intro (the printer's preface) is done last.",
+ "parts": [
+  {
+   "id": "raziel-000",
+   "seq": 0,
+   "scanPages": [
+    4,
+    4
+   ],
+   "name": "Sefer ha-Malbush: the opening (fol. 2b)",
+   "status": "todo",
+   "start": "top of scan p. 4 (after the running head)",
+   "end": null
+  },
+  {
+   "id": "raziel-001",
+   "seq": 1,
+   "scanPages": [
+    5,
+    5
+   ],
+   "name": "The Prayer of Adam (fol. 3a)",
+   "status": "published",
+   "start": "זו תפלת אדם הראשון",
+   "end": "והחזיק בו בקדושה ובטהרה:",
+   "file": "raziel-001.json"
+  },
+  {
+   "id": "raziel-002",
+   "seq": 2,
+   "scanPages": [
+    5,
+    6
+   ],
+   "name": null,
+   "status": "todo",
+   "start": "ואלה הם דברי הספר",
+   "end": null
+  },
+  {
+   "id": "raziel-003",
+   "seq": 3,
+   "scanPages": [
+    7,
+    7
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-004",
+   "seq": 4,
+   "scanPages": [
+    8,
+    8
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-005",
+   "seq": 5,
+   "scanPages": [
+    9,
+    9
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-006",
+   "seq": 6,
+   "scanPages": [
+    10,
+    10
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-007",
+   "seq": 7,
+   "scanPages": [
+    11,
+    11
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-008",
+   "seq": 8,
+   "scanPages": [
+    12,
+    12
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-009",
+   "seq": 9,
+   "scanPages": [
+    13,
+    13
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-010",
+   "seq": 10,
+   "scanPages": [
+    14,
+    14
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-011",
+   "seq": 11,
+   "scanPages": [
+    15,
+    15
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-012",
+   "seq": 12,
+   "scanPages": [
+    16,
+    16
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-013",
+   "seq": 13,
+   "scanPages": [
+    17,
+    17
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-014",
+   "seq": 14,
+   "scanPages": [
+    18,
+    18
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-015",
+   "seq": 15,
+   "scanPages": [
+    19,
+    19
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-016",
+   "seq": 16,
+   "scanPages": [
+    20,
+    20
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-017",
+   "seq": 17,
+   "scanPages": [
+    21,
+    21
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-018",
+   "seq": 18,
+   "scanPages": [
+    22,
+    22
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-019",
+   "seq": 19,
+   "scanPages": [
+    23,
+    23
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-020",
+   "seq": 20,
+   "scanPages": [
+    24,
+    24
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-021",
+   "seq": 21,
+   "scanPages": [
+    25,
+    25
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-022",
+   "seq": 22,
+   "scanPages": [
+    26,
+    26
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-023",
+   "seq": 23,
+   "scanPages": [
+    27,
+    27
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-024",
+   "seq": 24,
+   "scanPages": [
+    28,
+    28
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-025",
+   "seq": 25,
+   "scanPages": [
+    29,
+    29
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-026",
+   "seq": 26,
+   "scanPages": [
+    30,
+    30
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-027",
+   "seq": 27,
+   "scanPages": [
+    31,
+    31
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-028",
+   "seq": 28,
+   "scanPages": [
+    32,
+    32
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-029",
+   "seq": 29,
+   "scanPages": [
+    33,
+    33
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-030",
+   "seq": 30,
+   "scanPages": [
+    34,
+    34
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-031",
+   "seq": 31,
+   "scanPages": [
+    35,
+    35
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-032",
+   "seq": 32,
+   "scanPages": [
+    36,
+    36
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-033",
+   "seq": 33,
+   "scanPages": [
+    37,
+    37
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-034",
+   "seq": 34,
+   "scanPages": [
+    38,
+    38
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-035",
+   "seq": 35,
+   "scanPages": [
+    39,
+    39
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-036",
+   "seq": 36,
+   "scanPages": [
+    40,
+    40
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-037",
+   "seq": 37,
+   "scanPages": [
+    41,
+    41
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-038",
+   "seq": 38,
+   "scanPages": [
+    42,
+    42
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-039",
+   "seq": 39,
+   "scanPages": [
+    43,
+    43
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-040",
+   "seq": 40,
+   "scanPages": [
+    44,
+    44
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-041",
+   "seq": 41,
+   "scanPages": [
+    45,
+    45
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-042",
+   "seq": 42,
+   "scanPages": [
+    46,
+    46
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-043",
+   "seq": 43,
+   "scanPages": [
+    47,
+    47
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-044",
+   "seq": 44,
+   "scanPages": [
+    48,
+    48
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-045",
+   "seq": 45,
+   "scanPages": [
+    49,
+    49
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-046",
+   "seq": 46,
+   "scanPages": [
+    50,
+    50
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-047",
+   "seq": 47,
+   "scanPages": [
+    51,
+    51
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-048",
+   "seq": 48,
+   "scanPages": [
+    52,
+    52
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-049",
+   "seq": 49,
+   "scanPages": [
+    53,
+    53
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-050",
+   "seq": 50,
+   "scanPages": [
+    54,
+    54
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-051",
+   "seq": 51,
+   "scanPages": [
+    55,
+    55
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-052",
+   "seq": 52,
+   "scanPages": [
+    56,
+    56
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-053",
+   "seq": 53,
+   "scanPages": [
+    57,
+    57
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-054",
+   "seq": 54,
+   "scanPages": [
+    58,
+    58
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-055",
+   "seq": 55,
+   "scanPages": [
+    59,
+    59
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-056",
+   "seq": 56,
+   "scanPages": [
+    60,
+    60
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-057",
+   "seq": 57,
+   "scanPages": [
+    61,
+    61
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-058",
+   "seq": 58,
+   "scanPages": [
+    62,
+    62
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-059",
+   "seq": 59,
+   "scanPages": [
+    63,
+    63
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-060",
+   "seq": 60,
+   "scanPages": [
+    64,
+    64
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-061",
+   "seq": 61,
+   "scanPages": [
+    65,
+    65
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-062",
+   "seq": 62,
+   "scanPages": [
+    66,
+    66
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-063",
+   "seq": 63,
+   "scanPages": [
+    67,
+    67
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-064",
+   "seq": 64,
+   "scanPages": [
+    68,
+    68
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-065",
+   "seq": 65,
+   "scanPages": [
+    69,
+    69
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-066",
+   "seq": 66,
+   "scanPages": [
+    70,
+    70
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-067",
+   "seq": 67,
+   "scanPages": [
+    71,
+    71
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-068",
+   "seq": 68,
+   "scanPages": [
+    72,
+    72
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-069",
+   "seq": 69,
+   "scanPages": [
+    73,
+    73
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-070",
+   "seq": 70,
+   "scanPages": [
+    74,
+    74
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-071",
+   "seq": 71,
+   "scanPages": [
+    75,
+    75
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-072",
+   "seq": 72,
+   "scanPages": [
+    76,
+    76
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-073",
+   "seq": 73,
+   "scanPages": [
+    77,
+    77
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-074",
+   "seq": 74,
+   "scanPages": [
+    78,
+    78
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-075",
+   "seq": 75,
+   "scanPages": [
+    79,
+    79
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-076",
+   "seq": 76,
+   "scanPages": [
+    80,
+    80
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-077",
+   "seq": 77,
+   "scanPages": [
+    81,
+    81
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-078",
+   "seq": 78,
+   "scanPages": [
+    82,
+    82
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-079",
+   "seq": 79,
+   "scanPages": [
+    83,
+    83
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-080",
+   "seq": 80,
+   "scanPages": [
+    84,
+    84
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-081",
+   "seq": 81,
+   "scanPages": [
+    85,
+    85
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-082",
+   "seq": 82,
+   "scanPages": [
+    86,
+    86
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-083",
+   "seq": 83,
+   "scanPages": [
+    87,
+    87
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-084",
+   "seq": 84,
+   "scanPages": [
+    88,
+    88
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-085",
+   "seq": 85,
+   "scanPages": [
+    89,
+    89
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-086",
+   "seq": 86,
+   "scanPages": [
+    90,
+    90
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-087",
+   "seq": 87,
+   "scanPages": [
+    91,
+    91
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-088",
+   "seq": 88,
+   "scanPages": [
+    92,
+    92
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-089",
+   "seq": 89,
+   "scanPages": [
+    93,
+    93
+   ],
+   "name": null,
+   "status": "todo",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "raziel-intro",
+   "seq": -1,
+   "scanPages": [
+    2,
+    3
+   ],
+   "name": "The printer's preface (הקדמה דבעל המגיה)",
+   "status": "todo",
+   "start": "top of scan p. 2",
+   "end": "end of scan p. 3",
+   "last": true
+  }
+ ]
+}

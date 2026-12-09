@@ -1,20 +1,36 @@
-META = {
-"001": {
- "id": "raziel-001",
- "title": "ספר רזיאל המלאך — תפלת אדם הראשון",
- "titleEn": "Sefer Raziel HaMalakh — The Prayer of Adam",
+# Story metadata for Sefer Raziel parts. A part's own entry (PART) gives title, titleEn, part and cite;
+# everything else comes from COMMON. imgBase is added by build.py when the part has figures.
+import json as _json, os as _os
+COMMON = {
  "work": "ספר רזיאל המלאך",
  "workEn": "Sefer Raziel HaMalakh (The Book of the Angel Raziel)",
- "part": "1 · The Prayer of Adam (fol. 3a)",
  "language": "Hebrew",
  "langCode": "he-IL",
  "script": "hebrew",
  "rtl": True,
  "trStyle": "line",
  "provisional": True,
- "imgBase": "img/raziel-001/",
  "draftNote": "Pilot. The text is transcribed by the editor from a scan of the 1701 printing and has not yet had a second reader's check against the page. Use ⚑ correction on any unit to report a problem.",
- "source": "Text: the first edition, ספר רזיאל המלאך (זה ספרא דאדם קדמאה שנתן לו רזיאל המלאך), Amsterdam: Moshe ben Avraham Mendes Coutinho, [5]461 (1701), fol. 3a, read from the scan at HebrewBooks.org (no. 44550). The print is unpointed and is given letter for letter: its spellings are kept, including defective ones (ישב, לתולדתי); the ligature ﭏ is written אל; the printer's ה׳ and his abbreviation marks are kept. Clear misprints are corrected in the text and named in the note (three in this section). Punctuation (commas, full stops, question marks, semicolons, the parentheses around the variant) is the editor's; the colons that close the paragraphs are the print's, the others the editor's. Units are the editor's sense-units; paragraphs follow the print. The drawn heading is shown as an image from the scan. Vocalization, used for the romanization and the audio, is the editor's. Romanization: simplified, following Modern Israeli pronunciation. Pronunciation convention: Modern Israeli Hebrew, as for Pirkei Avot. Translations made fresh from the Hebrew; no translation of the book was consulted. Audio: Google Cloud TTS, Modern Israeli Hebrew voice, reading the editor's vocalization; the divine name is read Adonay.",
- "about": "Sefer Raziel ha-Malakh, 'the Book of the Angel Raziel', claims to be the book the angel Raziel gave Adam after the expulsion from Eden: the secrets of creation, of the stars and their angels, and of the holy names, passed from Adam to Seth, Enoch, Noah, Abraham and on to Solomon. It is really an anthology, put together over centuries from older Hebrew and Aramaic material: Merkavah mysticism, the ancient Sefer ha-Razim, astrology, the writings of the medieval German pietists, and practical magic with angel names, seals and amulets. Its sections come from different periods and do not always agree. It was first printed in Amsterdam in 1701, and that is the edition read here. The book has a strange afterlife: many Jewish homes keep a copy because it is held to protect a house from fire, and far more people own it than read it. This first section is the frame story: Adam's prayer after the expulsion, and the angel Raziel bringing him the book. A note on honesty: the text is often obscure, the print has errors, and much of the book's vocabulary (angel names, magical names) has no settled meaning. The notes say so where it matters. The names of God: ה׳ is the printer's sign for the four-letter name, read Adonay.",
-},
+ "source": "Text: the first edition, ספר רזיאל המלאך (זה ספרא דאדם קדמאה שנתן לו רזיאל המלאך), Amsterdam: Moshe ben Avraham Mendes Coutinho, [5]461 (1701), {cite}, read from the scan at HebrewBooks.org (no. 44550). The print is unpointed and is given letter for letter: its spellings are kept, including defective ones; the ligature ﭏ is written אל; the printer's ה׳ and his abbreviation marks are kept. Clear misprints are corrected in the text and named in the note. Punctuation (commas, full stops, question marks, semicolons, parentheses) is the editor's; the colons that close the paragraphs are the print's, the others the editor's. Units are the editor's sense-units; paragraphs follow the print. Drawings, seals, amulets and magical alphabets are shown as images from the scan, not transcribed. Divine, angelic and magical names are marked in colour; many have no known meaning, and the glossary says so. Vocalization, used for the romanization and the audio, is the editor's. Romanization: simplified, following Modern Israeli pronunciation. Pronunciation convention: Modern Israeli Hebrew, as for Pirkei Avot. Translations made fresh from the Hebrew and Aramaic; no translation of the book was consulted. Audio: Google Cloud TTS, Modern Israeli Hebrew voice, reading the editor's vocalization; the divine name is read Adonay; magical names are read as the editor vocalizes them, which is often a guess.",
+ "about": "Sefer Raziel ha-Malakh, 'the Book of the Angel Raziel', claims to be the book the angel Raziel gave Adam after the expulsion from Eden: the secrets of creation, of the stars and their angels, and of the holy names, passed from Adam to Seth, Enoch, Noah, Abraham and on to Solomon. It is really an anthology, put together over centuries from older Hebrew and Aramaic material: Merkavah mysticism, the ancient Sefer ha-Razim, astrology, the writings of the medieval German pietists, and practical magic with angel names, seals and amulets. Its sections come from different periods and do not always agree. It was first printed in Amsterdam in 1701, and that is the edition read here. The book has a strange afterlife: many Jewish homes keep a copy because it is held to protect a house from fire, and far more people own it than read it. This first section is the frame story: Adam's prayer after the expulsion, and the angel Raziel bringing him the book. A note on honesty: the text is often obscure, the print has errors, and much of the book's vocabulary (angel names, magical names) has no settled meaning. The notes say so where it matters. The names of God: ה׳ is the printer's sign for the four-letter name, read Adonay."
 }
+
+PART = {
+ "001": {"titleHe": "תפלת אדם הראשון", "titleEn": "The Prayer of Adam", "part": "1 · The Prayer of Adam (fol. 3a)", "cite": "fol. 3a"},
+}
+# A run adds its part here: {"titleHe": <Hebrew heading or opening words>, "titleEn": <English name>,
+#  "part": "<seq> · <English name> (<fol.>)", "cite": "<fol. / scan page>"}.
+
+
+def meta(num):
+    p = PART[num]
+    d = {"id": "raziel-" + num,
+         "title": "ספר רזיאל המלאך — " + p["titleHe"],
+         "titleEn": "Sefer Raziel HaMalakh — " + p["titleEn"],
+         "part": p["part"]}
+    for k, v in COMMON.items():
+        d[k] = v.replace("{cite}", p["cite"]) if isinstance(v, str) else v
+    # key order as the pilot had it
+    order = ["id", "title", "titleEn", "work", "workEn", "part", "language", "langCode", "script", "rtl", "trStyle",
+             "provisional", "draftNote", "source", "about"]
+    return {k: d[k] for k in order if k in d} | {k: v for k, v in d.items() if k not in order}

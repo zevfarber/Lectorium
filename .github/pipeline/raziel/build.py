@@ -88,11 +88,31 @@ for k, u in enumerate(P.U, 1):
 word_say = {}
 for x, y in toks:
     word_say.setdefault(x, spoken(y))
-story = dict(meta.META[num])
+story = meta.meta(num)
+if any(u[6].get("fig") for u in P.U):
+    story["imgBase"] = "img/raziel-%s/" % num
+    for u in P.U:
+        for g in u[6].get("fig") or []:
+            assert os.path.exists(os.path.join(ROOT, story["imgBase"], g["f"])), g["f"]
+for k, u in enumerate(P.U, 1):
+    n = len(WORD_RE.findall(u[0]))
+    assert all(isinstance(x, int) and 0 <= x < n for x in u[6].get("nm", [])), ("nm out of range", k)
 story["sentences"] = sents
 story["glossaryFile"] = "raziel-glossary.json"
 story["wordClips"] = True
 story["wordSay"] = word_say
 json.dump(story, open(os.path.join(ROOT, "raziel-%s.json" % num), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(dict(sorted(glo.items())), open(gpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# library entry (stories.json), placed after the last raziel- entry, ordered by seq
+sp = os.path.join(ROOT, "stories.json"); raw = open(sp, encoding="utf-8").read(); D = json.loads(raw); S = D["stories"]
+seq = {"intro": -1}.get(num, None)
+seq = int(num) if seq is None else seq
+ent = {"id": story["id"], "title": story["title"], "titleEn": story["titleEn"], "language": "Hebrew",
+       "work": story["work"], "workEn": story["workEn"], "part": story["part"], "file": "raziel-%s.json" % num, "seq": seq}
+S[:] = [s for s in S if s["id"] != ent["id"]]
+rz = [i for i, s in enumerate(S) if s["id"].startswith("raziel-")]
+at = next((i for i in rz if S[i]["seq"] > seq), (rz[-1] + 1) if rz else
+          max(i for i, s in enumerate(S) if s["id"].startswith("avot-")) + 1)
+S.insert(at, ent)
+open(sp, "w", encoding="utf-8").write(json.dumps(D, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
 print("ok: %d units, %d words, %d glossary keys used" % (len(sents), len(toks), len(used)))

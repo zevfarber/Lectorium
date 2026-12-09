@@ -202,6 +202,7 @@
   .printline { direction: rtl; text-align: right; margin: 2px 0 6px; line-height: 0; }
   .printline img { height: 2.6em; width: auto; margin: 0 .28em .2em; vertical-align: middle; }
   .scanfig { margin: 8px 0 10px; text-align: center; }
+  .w.hn { color: #7b4a96; text-decoration: underline dotted rgba(123,74,150,.5); text-underline-offset: 4px; }
   .scanfig img { max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.15); background: #fff; }
   .scanfig figcaption { font-size: .82em; opacity: .75; margin-top: 4px; font-style: italic; }
   .sent.rtlsent .translit { direction: ltr; text-align: left; }
@@ -6464,6 +6465,8 @@ function buildSentEl(s, i, showLit){
       const mpAlt = Array.isArray(s.wr) ? s.wr : null;
       const thtml = tokenize(s.t, scan, Array.isArray(s.mt) ? s.mt : mpAlt);
       de.innerHTML = lnChip + thtml;
+      // nm: word indices of divine, angelic and magical names (Sefer Raziel), drawn in their own colour
+      if (Array.isArray(s.nm)) s.nm.forEach(k => { const w = de.querySelector('.w[data-wi="' + k + '"]'); if (w) w.classList.add('hn'); });
       if (Array.isArray(s.img) && story.imgBase) {
         const pl = document.createElement('div'); pl.className = 'printline';
         pl.innerHTML = s.img.map(g => '<img alt="" loading="lazy" src="' + story.imgBase + g.f + '" width="' + g.w + '" height="' + g.h + '">').join('')

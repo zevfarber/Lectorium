@@ -274,4 +274,4 @@
 2026-12-09 raziel-272 (scan p. 51 lines 17-31 (left column), fol. 26a): 4 units, 116 words; 272 published in-session Raziel-273 starts ולעמ״ר ל״ך יו״ם אף שנ׳.
 2026-12-09 raziel-273 (scan p. 51 lines 31-38, fol. 26a): 4 units, 149 words; 273 published in-session Raziel-274 starts והחכמה מאין תמצא.
 2026-12-09 raziel-274 (scan p. 51 lines 39-41, p. 52 lines 1-8, fol. 26a-26b): 5 units, 177 words; 274 published in-session Raziel-275 starts והו מורה כשם הגדול.
-2026-12-09 raziel-275 (scan p. 52 lines 9-18, fol. 26b): 4 units, 159 words; 275 published in-session Raziel-276 starts מהש מורה סוד ארבעה כתבים.
+2026-12-09 raziel-275 (scan p. 52 lines 9-18, fol. 26b): 4 units, 159 words; 275 published in-session Raziel-276 starts מהש מורה סוד ארבעה כתים שבתפילין.

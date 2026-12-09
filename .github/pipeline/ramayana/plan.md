@@ -17,10 +17,10 @@
 | ramayana-011 |  |  | established |
 | ramayana-012 |  |  | established |
 | ramayana-013 |  |  | established |
-| ramayana-014 |  |  | todo |
-| ramayana-015 |  |  | todo |
-| ramayana-016 |  |  | todo |
-| ramayana-017 |  |  | todo |
+| ramayana-014 |  |  | established |
+| ramayana-015 |  |  | established |
+| ramayana-016 |  |  | established |
+| ramayana-017 |  |  | established |
 | ramayana-018 |  |  | todo |
 | ramayana-019 |  |  | todo |
 | ramayana-020 |  |  | todo |

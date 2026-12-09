@@ -287,3 +287,4 @@
 2026-12-09 raziel-285 (scan p. 53 lines 24-27, fol. 27a): 2 units, 74 words; 285 published in-session Raziel-286 starts שאה מורה נצח בתפארת.
 2026-12-09 raziel-286 (scan p. 53 lines 28-31, fol. 27a): 2 units, 63 words; 286 published in-session Raziel-287 starts אום מורה בשני פועלים הנקראים.
 2026-12-09 raziel-287 (scan p. 53 lines 32-34, fol. 27a): 2 units, 49 words; 287 published in-session Raziel-288 starts ושר ... קיום השבועה.
+2026-12-09 raziel-288 (scan p. 53 lines 35-38, fol. 27a): 3 units, 72 words; 288 published in-session Raziel-289 starts כוק מורה השם עם הדינים.

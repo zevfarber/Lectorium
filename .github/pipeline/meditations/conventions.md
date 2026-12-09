@@ -205,6 +205,45 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | παιδαγωγός | "tutor" | "a boy's tutor" — the slave who took a boy to school and kept him in order; never "pedagogue" |
 | προσαναπαύομαι | "rest in" | "rest in", "take one's rest in" (5.9, 5.10) |
 | εὐοδία | "good-journeying" | "smooth course" — of the whole's or Zeus's prosperous going |
+| κοινωνία | "fellowship" | "fellowship" — sharing, partnership with others; the noun of κοινωνικός "made for community"; as 006 (3.11, "the natural law of fellowship") (5.16) |
+| κατόρθωσις (κατόρθωμα) | "right-doing" | "right action" — the Stoic act done rightly, from κατορθόω "set straight"; ὀρθός is both "straight" and "right", which 5.14 plays on (ὀρθότης "straightness" of the road) |
+| ἡ λογικὴ τέχνη | "the rational art" | "the art of using reason" — the skill of reason; whether the branch called "logic" is meant is uncertain (5.14) |
+| περιτροπή / περιτρέπω | "turning-round" / "turn-round" | "turning things round" / "turn round" — the mind's turning an obstacle into material for its work (5.20; cf. 4.1) |
+| κρίμα, -ατα | "verdict(s)" | "verdict(s)" — a decision passed (κρίνω); kept apart from ὑπόληψις (house `i` "judgment") (5.19) |
+| φαῦλος, οἱ φαῦλοι | "the base" | "the base" — in the Stoic sense everyone who is not wise; set against the good man (5.17) |
+| ἀρέσκεια | "the wish-to-please" | "the wish to please" — obsequiousness, acting for others' approval (5.18) |
+| ἐνθυμέομαι (imperative, of a thought to keep) | "take to heart" | "reflect (on)" — as 012 (5.9); 005 (3.4) has i "have in mind" of other people's thoughts, 008 (4.21) "consider" |
+| πόλις / πολίτης | "city" / "citizen" | "city" / "citizen" — never "state"; the community one belongs to, for the Stoics finally the world as the highest city (3.11) (5.22) |
+| ἀχανής | "yawning" | "gaping (wide)" — of the boundless of past and future (5.23) |
+| συμπάθεια | "sympathy" | "sympathy" — the Stoic co-feeling by which one part of a whole is affected by another (5.26, of body and mind) |
+| ἀναθυμίασις | "exhalation" | "vapour" — the soul as a vapour rising from the blood, a Stoic account (5.33) |
+| σβέσις / μετάστασις (of the soul at death) | "quenching" / "removal" | "being put out" / "being moved elsewhere" — Marcus's two outcomes of death, the soul put out like a flame or moved on (5.33) |
+| ψυχάριον | "little-soul" | "little soul" — belittling diminutive, as 010 (4.41) |
+| ἀπόσπασμα (of the divine in man) | "piece-torn-off" | "fragment broken off" — each person's reason as a fragment of god (5.27) |
+| εὔμοιρος | "well-portioned" | "of good fortune" — having a good μοῖρα, portion or lot; 5.36 redefines it as the portion one deals oneself |
+| ὀργίζομαι / ὀργή | "be angry" / "anger" | "be angry" / "anger" — as 001 (1.9, ὀργή) and 003 (2.1, ὀργίζομαι); kept apart from θυμός / θυμόομαι only by the Greek, since both are "anger" in `i` |
+| ὁ διοικῶν λόγος / ὁ διοικῶν (τὰ ὅλα) | "the managing reason" / "the (one) managing" | "the reason that governs (it)" / "the one who governs" — as 010 (4.46) "the reason that governs the universe"; 012 (5.8) has `l` "the one governing" and `i` "the power that governs", published before this row |
+| τὸ πρέπον | "the fitting (thing)" | "what is fitting" — what suits the occasion; kept apart from τὸ καθῆκον "duty" (6.2) |
+| ποιότης (ἡ ἰδία ποιότης) | "quality" ("its own quality") | "quality" ("the quality proper to a thing") — what makes a thing the very thing it is (6.3) |
+| σκεδασμός / σκεδάννυμι | "scattering" / "scatter" | "scattering" / "be scattered" — the atomists' end of things, set against ἕνωσις "unity" (6.4, 6.10) |
+| ἕνωσις / ἑνόω | "unity" / "make one" | "unity" / "be a single whole" — the Stoic world held together (6.4, 6.10) |
+| ἕξις (Stoic physics) | "holding" | "cohesion" — the lowest of the Stoic grades of what holds a thing together (stones, wood), below φύσις "nature" (plants), soul (animals), rational soul (man) (6.14); in ethics ἕξις "state" would need its own row |
+| καθολικός (of the rational soul) | "universal" | "universal" — the rational soul as such, sharing in the reason of the whole (6.14) |
+| αὐλή | "the court" | "the court" — the emperor's palace and household, set against philosophy (6.12) |
+| ῥύσις | "flowing" | "flux" — the ceaseless flow of things, paired with ἀλλοίωσις "alteration" (6.15) |
+| ἀναθυμίασις | "exhalation" | "the vapour (that rises from the blood)" — the Stoic account of the soul as a vapour given off by the blood (6.15) |
+| ἐπιστρέφομαι (+ gen.) | "turn-towards" | "pay attention to" — the verb of ἐπιστροφή "attention" (6.14) |
+| τὸ ὁμογενές | "the kindred" | "those of one's own kind" — whatever shares one's rational nature (6.14) |
+| τίμιος / τιμάω (what is worth valuing) | "valuable" / "value" | "worth prizing" / "prize" — the key word of 6.16; τιμή beside αἰδώς stays "honour" |
+| ἀρετή (absolute, no virtue named and no bearer) | "virtue" | "virtue" — excellence of character as such (6.17); the house "excellence" stays for the excellence of a named bearer: the mind or daimon (006, 3.7), the gods (004, 2.13, δι’ ἀρετήν) |
+| εὐοδέω | "journey-well" | "travel well", "go on its way smoothly" — the verb of εὐοδία "good-journeying" / "smooth course" (5.8) |
+| ἀπαθής | "passionless" | "free from passion" — the adjective of ἀπάθεια (house "passionlessness" / "freedom from passion") |
+| εὐφημέω / εὐφημία | "speak-well-of" / "praise" | "speak well of", "praise" / "praise" — as 007 (4.3) "speak-well" |
+| ὑπολαμβάνω | "suppose" | "suppose", "judge" — the verb of ὑπόληψις "supposition" / "judgment" |
+| ἐκκλίνω / ἔκκλισις (of stepping aside from a person) | "avoid" / "avoidance" | "keep out of the way", "steer clear of" — the Stoic pair term (ὄρεξις / ἔκκλισις) in its plain everyday use (6.20) |
+| ἀγανακτέω | "be indignant" | "be indignant" — as 003 (2.1) |
+| νευροσπαστία | "string-pulling" | "dangling and twitching on the strings (of impulse)" — the noun of νευροσπαστέομαι, same house English (6.28) |
+| στοιχεῖα (of writing) | "letters" | "letters" — the word for the physical elements, used of the alphabet (6.26); γράμματα is "letters" too |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

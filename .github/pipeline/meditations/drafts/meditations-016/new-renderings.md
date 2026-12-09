@@ -3,7 +3,7 @@
 | Greek | `l` | `i` |
 |---|---|---|
 | τίμιος / τιμάω (what is worth valuing) | "valuable" / "value" | "worth prizing" / "prize" — the key word of 6.16; τιμή beside αἰδώς stays "honour" |
-| ἀρετή (absolute, no virtue named) | "virtue" | "virtue" — excellence of character as such (6.17); the house "excellence" stays for the mind's or daimon's excellence |
+| ἀρετή (absolute, no virtue named and no bearer) | "virtue" | "virtue" — excellence of character as such (6.17); the house "excellence" stays for the excellence of a named bearer: the mind or daimon (006, 3.7), the gods (004, 2.13, δι’ ἀρετήν) |
 | εὐοδέω | "journey-well" | "travel well", "go on its way smoothly" — the verb of εὐοδία "good-journeying" / "smooth course" (5.8) |
 | ἀπαθής | "passionless" | "free from passion" — the adjective of ἀπάθεια (house "passionlessness" / "freedom from passion") |
 | εὐφημέω / εὐφημία | "speak-well-of" / "praise" | "speak well of", "praise" / "praise" — as 007 (4.3) "speak-well" |

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-087: Kaikeyī in the anger-chamber; Daśaratha's promise (Ayodhyākāṇḍa 10; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-203 novel tokens (novel-forms.json), 106 known (known-forms.json — reuse their readings and glosses).
+196 novel tokens (novel-forms.json), 113 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-09 21:43 UTC_
+_Last changed: 2026-12-09 21:45 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -26,7 +26,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Story of Sinuhe** (`sinuhe`) — waiting in line: 0 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — waiting in line: 0 of 9 parts published
-- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 271 of 273 parts published
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 272 of 274 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -40,14 +40,14 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 17 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — waiting in line: 1 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — waiting in line: 29 of 55 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 87 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 88 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — WORKING NOW: 2 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — waiting in line: 2 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — waiting in line: 6 of 464 parts published
 
 ## The Nights run
 

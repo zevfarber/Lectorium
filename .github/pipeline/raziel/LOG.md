@@ -262,3 +262,4 @@
 2026-12-09 raziel-260 (scan p. 49 lines 33-34, fol. 25a): 1 units, 16 words; 260 published in-session Raziel-261 starts זהו שם המפורש.
 2026-12-09 raziel-261 (scan p. 49 lines 35-40, fol. 25a): 4 units, 85 words; 261 published in-session Raziel-262 starts אלה השמות התחייבו לפי צרופם.
 2026-12-09 raziel-262 (scan p. 49 lines 41-42, p. 50 lines 1-3, fol. 25a-25b): 4 units, 74 words; 262 published in-session Raziel-263 starts והו ילי סיט עלם.
+2026-12-09 raziel-263 (scan p. 50 lines 4-8, fol. 25b): 4 units, 72 words; 263 published in-session Raziel-264 starts דע כי אלה השמו׳ כולם אשר הם מצורפי׳.

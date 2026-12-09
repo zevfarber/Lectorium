@@ -52,6 +52,7 @@ COMPOUND = {'GÉME': [('SAL', 'GÉME'), ('KUR', '')], 'ÍD': [('A', 'ÍD'), ('EN
 for _k, _v in list(VALUES.items()):          # Akkadograms are written in capitals: IŠ-TU, A-NA
     VALUES.setdefault(_k.upper(), _v)
 VALUES.update({'ANŠE': 'ANSHE', 'MAḪ': 'MAH', 'ḪI': 'HI', 'SÍG': 'SIK2', 'GÀR': 'GAR3', 'APIN': 'APIN', 'LAL': 'LAL', 'UDU': 'LU', 'dàr': 'DAR', 'GU₄': 'GUD', 'KUN': 'KUN', 'KUD': 'TAR', 'NÍ': 'IM', 'NÍG': 'GAR', 'NINDA': 'GAR', 'BE': 'BAD', 'EL': 'EL', 'BI': 'BI', 'TE': 'TE', 'BAR': 'BAR', 'bar': 'BAR', 'ig': 'IG', 'IG': 'IG', 'eg': 'IG', 'ag': 'AK', 'TUKUL': 'KU', 'NITA': 'USH', 'IGI': 'IGI', 'DUB': 'DUB', 'RU': 'RU', 'NAM': 'NAM', 'UTÚL': 'KAM', 'DUG': 'DUG', 'DUMU': 'TUR', 'TAM': 'UD', 'TIM': 'TIM', 'DAM': 'DAM', 'túḫ': 'TUG2', 'AM': 'AM', 'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
+VALUES.update({'ÁB': 'AB2', 'AL': 'AL', 'MÁŠ': 'MASH', 'GAL': 'GAL', 'GÌR': 'GIR3', 'NUN': 'NUN', 'NA': 'NA', 'SI': 'SI', 'GI': 'GI', 'ÚŠ': 'BAD', 'DINGIR': 'AN', 'BA': 'BA', 'UR': 'UR', 'WA': 'PI', 'ZU': 'ZU', 'LIM': 'IGI'})
 
 
 def die(*a):
@@ -84,6 +85,10 @@ def parse(r, S, where):
             _rest(det)
             name = det[1:-1].replace('[', '').replace(']', '')
             for v in re.split(r'\.', name):
+                if v in COMPOUND:
+                    for k2, t2 in COMPOUND[v]:
+                        glyphs.append({'sign': k2, 'role': 'det', 'tr': t2})
+                    continue
                 key = VALUES.get(v)
                 if not key: die(where, 'no sign for determinative', v)
                 glyphs.append({'sign': key, 'role': 'det', 'tr': v})

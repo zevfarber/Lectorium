@@ -8194,4 +8194,12 @@ G = {
 "וששה": "וְשִׁשָּׁה — and six (וְ + שִׁשָּׁה)",
 "מגולין": "מְגֻלִּין — uncovered, revealed (Pual participle pl. of גלה)",
 "עלייתו": "עֲלִיָּתוֹ — its rising, ascent (עֲלִיָּה + its)",
+"משהתחיל": "מִשֶּׁהִתְחִיל — from when it began, as soon as it began (מִשֶּׁ + הִתְחִיל)",
+"לשקוע": "לִשְׁקֹעַ — to sink, to set (infinitive of שקע)",
+"מאזני׳": "מֹאזְנַיִם — Libra, the Scales (shortened)",
+"התחיל": "הִתְחִיל — began (Hiphil past of תחל)",
+"לעלות": "לַעֲלוֹת — to rise, go up (infinitive of עלה)",
+"שקע": "שָׁקַע — set, sank (past of שקע)",
+"בתחום": "בִּתְחוּם — into the bounds of, territory of (בִּ + תְּחוּם)",
+"מנהגו": "מִנְהָגוֹ — its custom, its way (מִנְהָג + its)",
 }

@@ -24,3 +24,29 @@ Considered and refused:
 - śarāsana 'arrow-thrower' from as 'throw': standard dictionary etymology; kept.
 - 'Grandfather' for Pitāmaha (075 has 'Grandsire'): 'Grandfather' is the majority usage across drafts; kept.
 - Misprint जामदग्न्योसौ noted in unit 10; footnotes 1–8 all used; no interpolations or variants.
+
+## Pass 2
+
+Changes (units: unit = 0-based index; gloss: token as printed):
+- units 0 · n · style · dāśarathi "made by lengthening the first vowel (vṛddhi)" blurs vṛddhi with lengthening · "raising the first vowel to its vṛddhi grade (a → ā)", the wording of 075's vaiṣṇava note.
+- gloss वीर्यहीनमिवाशक्तं · hīna, a-śakta · major · labelled acc. sg. m. only, while the note (and the syntax) make them agree with neuter tejaḥ · "acc. sg. m./n.".
+- gloss तस्माच्छक्तो · śakta · minor · sandhi "-aḥ before m- → -o", but the next word is na · "-aḥ before n- → -o".
+- gloss निर्वीर्यो · nirvīrya · minor · "-aḥ before r- → -o", but the next word is jāmadagnyo · "-aḥ before a voiced sound → -o".
+- gloss गौरवाद्यन्त्रितकथः · yantrita · minor · called past participle of yam (guessed etymology) · past participle of the denominative yantraya- 'curb', from yantra.
+- gloss परपुरञ्जयः · pura · minor · "with inserted -m-" contradicts the note and 075 (accusative kept inside the compound) · "acc. sg. puram kept inside the compound; -m before j → -ñ".
+- gloss बलदर्पविनाशनः · vi-naś · minor · 'destroyer of the pride of strength' disagrees with the note's dvandva 'strength and pride'; vināśana is from the causative · both fixed.
+- gloss सुब्रत · reading · minor · reading "subrata" while ब्रीडा reads vrīḍā and 001/064 normalize to v · reading "suvrata" (gloss already notes the print's spelling).
+- gloss महेन्द्रं · morph · minor · lemmas mahat + Indra ("Indra; Mahendra …") for a mountain name; 075 lemmatizes Mahendra · one entry, lemma Mahendra, with mahā + indra and the e-sandhi in the gloss.
+- gloss समेतास्तत्र · sam-i · style · "samēta" (stray macron) · "sameta".
+- gloss तेजोभिहतवीर्यत्वाज्जामदग्न्यो · vīrya · style · no member label · "(member)".
+- gloss कमलपत्राक्षं · akṣa · style · added "-akṣa for akṣi at the end of a compound".
+- gloss ब्रह्मन्पितुरानृण्यमास्थितः · brahman · style · gloss began "brāhmaṇa" under lemma brahman · "a brahmin".
+- gloss मधुहन्तारं · Madhu · style · added "(first member)".
+
+Considered and refused:
+- Claims about 075 checked against the published ramayana-075.json: earth given to Kāśyapa as dakṣiṇā after a sacrifice, home on Mahendra (mahendra-nilaya), bow from Viṣṇu to Ṛcīka to Jamadagni, gṛhya as bare-root absolutive, slaughter of the kṣatra: all agree.
+- Verb labels re-checked in gloss (abravīt, udaikṣata imperfects; uvāca, cikṣepa, praśaśaṃsuḥ, jagāma perfects; vase, nirīkṣante, anurudhyāmahe present middles; dṛśya, āropya absolutives): correct.
+- kiṃnara 'horse-headed' (gloss) vs 'half-human singers' (note): both are dictionary descriptions of one being; kept.
+- sajya "acc. sg. m. … or n.": the ambiguity (with śaram or dhanuḥ) is real; kept.
+- Context phrases in some glosses ("with vākyam", "with śaram"): tokens are line-bound by their sandhi anyway; kept.
+- ब्रीडा reading vrīḍā: follows the 001 precedent; kept.

@@ -10986,4 +10986,8 @@ G = {
 "וחבירו": "וְחִבּוּרוֹ — and its joining (print's spelling)",
 "בחס״ד": "בְּחֶסֶד — in Chesed, the sefirah of lovingkindness, written with a mark",
 "הכתית": "הַכִּתּוֹת — the groups (print's form of הכתות; reading uncertain)",
+"ולבוש": "וּלְבוּשׁ — and garment, and clothing",
+"וי׳": "וְהַיּוֹד — and the yod (the letter)",
+"הענפים": "הָעֲנָפִים — the branches",
+"ויקראו": "וְיִקָּרְאוּ — and they will be called",
 }

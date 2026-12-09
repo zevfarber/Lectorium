@@ -1,0 +1,8379 @@
+{
+ "language": "Akkadian (Standard Babylonian)",
+ "langCode": null,
+ "script": "cuneiform",
+ "work": "Enūma eliš",
+ "workEn": "Enuma Elish",
+ "id": "enuma-elish-12",
+ "title": "𒂊𒉡𒈠 𒂊𒇺",
+ "titleRead": "Enūma eliš",
+ "titleEn": "Enuma Elish — Tablet V: The stars, the moon and the sun (what survives) (lines 1–137)",
+ "part": "Tablet V: The stars, the moon and the sun (what survives)",
+ "provisional": true,
+ "draftNote": "Draft — the cuneiform and its readings are provisional, checked line by line against Langdon's 1923 and King's 1902 editions and the published copies of the tablets.",
+ "source": "Enūma eliš, the Babylonian epic of creation, Tablet V, lines 1–end. The poem survives on many tablets, none complete; this is the text as S. Langdon put it together from the tablets of Nineveh, Babylon and Assur in The Babylonian Epic of Creation (Oxford, 1923), checked against L. W. King, The Seven Tablets of Creation (London, 1902). Signs read from the published copies (CT 13, 22, King, Creat. i 192–193: CT = Cuneiform Texts from Babylonian Tablets in the British Museum XIII, 1901; King ii = King 1902, vol. II; KAR = E. Ebeling, Keilschrifttexte aus Assur religiösen Inhalts, 1915–19); where no copy was published, the signs are written from Langdon's reading and the note says so. Much of Tablet V, and lines elsewhere, were not yet known in 1923: they are shown as lost, never filled from later finds. Cuneiform in normalized Unicode (Neo-Assyrian forms). Academic transliteration in modern subscript notation; pronunciation conventional reconstructed Babylonian. Fresh translations made directly from the Akkadian; Langdon's and King's public-domain English consulted for sense only.",
+ "about": "Tablet V, of which only the opening and a few traces near the end survive. Having made heaven and earth from Tiāmat’s body (end of Tablet IV), Marduk orders the sky: he sets up stations for the great gods and the stars as their likenesses, marks out the year and its signs, sets three stars for each of the twelve months, founds the station of Nēberu, and fixes the stations of Enlil and Ea. He opens gates on both sides of the sky and sets the heights within Tiāmat’s body. Then he makes the moon shine and gives him the night, and speaks to him: he tells him how to wax and wane through the month — horns for six days, a half-crown on the seventh, opposite the sun at mid-month, near the sun’s path at the end. After line 26 the tablet is lost for about a hundred lines; Langdon numbers them 27–127 by estimate, and they are shown here as lost. Of the last lines only scattered signs remain: the gods speak, “our son”, “he kept us alive”. Text as S. Langdon composed it in 1923 from the Nineveh tablets K. 3567 + K. 8588 (CT 13, 22), K. 8526, K. 13774 and K. 11641; the words in brackets are his restorations. The cuneiform is written from Langdon’s transliteration (the copies were not read sign by sign); a box (⬚) marks a sign whose cuneiform character is not identified here.",
+ "numbering": "line",
+ "sentences": [
+  {
+   "ln": 1,
+   "t": "𒌋𒁀𒀸𒉆 𒈠𒀭𒍝𒍝 𒀭 𒀭𒈨𒌍 𒊏𒁉𒌑𒌈\n𒀯𒈨𒌍 𒌓⬚𒋗𒉡 𒇻𒈠𒅆 𒍑𒍣𒄑",
+   "l": "He-formed stations for the-gods great; the-stars, their-likenesses, the-lumāšu-stars he-set-up.",
+   "words": [
+    {
+     "reading": "u-ba-aš-sim",
+     "say": "ubaššim",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒉆",
+       "sign": "NAM",
+       "role": "phon",
+       "tr": "sim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bašāmu",
+       "gloss": "to form, fashion, create",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-an-za-za",
+     "say": "manzāza",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manzāzu",
+       "gloss": "station, standing-place, position",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "an",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ra-bi-u₂-tum",
+     "say": "rabiūtum",
+     "glyphs": [
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒌈",
+       "sign": "TUM",
+       "role": "phon",
+       "tr": "tum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rabû",
+       "gloss": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "MUL{meš}",
+     "say": "kakkabāni",
+     "glyphs": [
+      {
+       "s": "𒀯",
+       "sign": "MUL",
+       "role": "log",
+       "tr": "MUL",
+       "val": "kakkabāni"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kakkabu",
+       "gloss": "star (written MUL)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "tam-šil-šu-nu",
+     "say": "tamšīlšunu",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "tam"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "šil"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tamšīlu",
+       "gloss": "likeness, image",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šunu",
+       "gloss": "-šunu: their; them (masculine plural)",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lu-ma-ši",
+     "say": "lumāši",
+     "glyphs": [
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lumāšu",
+       "gloss": "a star-group, constellation (one of the seven lumāšu-stars)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "uš-zi-iz",
+     "say": "ušziz",
+     "glyphs": [
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "izuzzu",
+       "gloss": "to stand; Š-stem šuzuzzu “to make stand, set up”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "He fashioned stations for the great gods, and set up the stars, their likenesses, as constellations.",
+   "n": "The subject is Marduk, who has just made heaven and earth from Tiāmat’s body (Tablet IV). ubaššim “he formed” (bašāmu, D-stem). manzāzu “station, standing-place” — the place of a god in the sky (Langdon ma-an-za-za, with a small raised mark after an that is taken as a footnote sign). an is a short spelling of ana “for”. rabiūtum “great” (plural of rabû). kakkabāni “the stars” (kakkabu), Langdon’s normalized word, written MUL with the plural marker; tamšīlšunu “their likeness” (tamšīlu): the stars are images of the gods. lumāšu is a group of seven stars or constellations (perhaps the signs of the zodiac). ušziz “he set up” (izuzzu, Š-stem). Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. A box (⬚) stands for the sign Langdon reads šil, whose cuneiform character is not identified here.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 3,
+   "t": "𒌋𒀜𒁲 𒈬𒀭𒈾 𒈪𒄑𒊏𒋫 𒌋𒈠𒊍⬚\n𒌋𒈫 𒌗𒈨𒌍 𒀯𒈨𒌍 𒐈𒋫⬚ 𒍑𒍣𒄑",
+   "l": "He-marked-out the-year, the-signs (?) he-drew (?); for-the-twelve months stars three-each he-set-up.",
+   "words": [
+    {
+     "reading": "u-ad-di",
+     "say": "uaddi",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "ad"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "MU.AN.NA",
+     "say": "šatta",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "log",
+       "tr": "MU",
+       "val": "šatta"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "AN",
+       "val": ""
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šattu",
+       "gloss": "year; šanāti “years” (written MU with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mi-iṣ-ra-ta",
+     "say": "miṣrāta",
+     "glyphs": [
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iṣ"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "miṣru",
+       "gloss": "boundary, border; miṣrāta (plural) here the divisions or signs of the sky (uncertain)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ma-as-ṣir",
+     "say": "umaṣṣir",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "as"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ṣir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eṣēru",
+       "gloss": "to draw, design; D-stem uṣṣuru “to draw (plans)” · uṣurtu “figure, sign” (V 5): the figures of the sky",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "12",
+     "say": "šinšeret",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "log",
+       "tr": "12",
+       "val": "šinšeret"
+      },
+      {
+       "s": "𒈫",
+       "sign": "MIN",
+       "role": "log",
+       "tr": "",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šinšeret",
+       "gloss": "twelve (written 10 + 2)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ITI{meš}",
+     "say": "arḫē",
+     "glyphs": [
+      {
+       "s": "𒌗",
+       "sign": "ITI",
+       "role": "log",
+       "tr": "ITI",
+       "val": "arḫē"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arḫu",
+       "gloss": "month (written ITI); new moon; rēš arḫi “the beginning of the month”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "MUL{meš}",
+     "say": "kakkabāni",
+     "glyphs": [
+      {
+       "s": "𒀯",
+       "sign": "MUL",
+       "role": "log",
+       "tr": "MUL",
+       "val": "kakkabāni"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kakkabu",
+       "gloss": "star (written MUL)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "3-ta-am₃",
+     "say": "šalāštām",
+     "glyphs": [
+      {
+       "s": "𒐈",
+       "sign": "THREE",
+       "role": "log",
+       "tr": "3",
+       "val": "šalāštām"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "am₃"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šalāšu",
+       "gloss": "three (written 3); 3-tām “three each”",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "-tām",
+       "gloss": "-tām, distributive ending: 3-tām “three each”",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "uš-zi-iz",
+     "say": "ušziz",
+     "glyphs": [
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "izuzzu",
+       "gloss": "to stand; Š-stem šuzuzzu “to make stand, set up”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "He marked out the year and drew its divisions (?); for each of the twelve months he set up three stars.",
+   "n": "uaddi “he marked out, defined” (wadû, D-stem — so Langdon, not idû). šatta “year” (šattu), Langdon’s normalized word, written MU.AN.NA. miṣrata is a rare plural (Langdon: of miṣru “boundary” or miṣirtu “design”), here taken as the divisions or signs of the sky; umaṣṣir is uncertain — K. 8526 has u-aṣ-ṣir, “he drew” (eṣēru). arḫē “months” (arḫu, written ITI with the plural marker) and kakkabāni “stars” are Langdon’s normalized words. 3-tām “three each” (-tām marks a distributive). The twelve months with three stars each are the Babylonian star-calendars (“astrolabes”). Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. Boxes (⬚) stand for the signs Langdon reads ṣir and am₃, whose cuneiform characters are not identified here.",
+   "fromReading": true
+  },
+  {
+   "ln": 5,
+   "t": "𒅖𒌅 𒌓𒈪 𒊭 𒈬𒀭𒈾 𒍚𒍣𒊒 𒄿𒈾 𒌋𒍪𒊏𒋾\n𒌋𒊬𒋃 𒎙𒍝𒊍 𒀭𒉌𒁉𒊑 𒁹 𒌓𒁺𒌋 ⬚𒋛𒋗𒌦",
+   "l": "After the-days of the-year he-had-[drawn in] figures, he-founded the-station of-Nēberu to make-known their-bonds,",
+   "words": [
+    {
+     "reading": "iš-tu",
+     "say": "ištu",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ištu",
+       "gloss": "from, since; after (of time); ištu ūmimma “from this day on”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₄-mi",
+     "say": "ūmī",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "u₄"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "MU.AN.NA",
+     "say": "šatta",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "log",
+       "tr": "MU",
+       "val": "šatta"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "AN",
+       "val": ""
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šattu",
+       "gloss": "year; šanāti “years” (written MU with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "uṣ-[ṣi-ru]",
+     "say": "uṣṣiru",
+     "glyphs": [
+      {
+       "s": "𒍚",
+       "sign": "UZ3",
+       "role": "phon",
+       "tr": "uṣ"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eṣēru",
+       "gloss": "to draw, design; D-stem uṣṣuru “to draw (plans)” · uṣurtu “figure, sign” (V 5): the figures of the sky",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[i-na]",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ṣu-ra-ti",
+     "say": "uṣurāti",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "phon",
+       "tr": "ṣu"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uṣurtu",
+       "gloss": "design, plan, drawing; plural uṣurātu “designs” (written GIŠ.ḪUR)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-šar-šid",
+     "say": "ušaršid",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒊬",
+       "sign": "SAR",
+       "role": "phon",
+       "tr": "šar"
+      },
+      {
+       "s": "𒋃",
+       "sign": "SHID",
+       "role": "phon",
+       "tr": "šid"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rašādu",
+       "gloss": "to be firm; Š-stem šuršudu “to found, establish firmly”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "man-za-az",
+     "say": "manzāz",
+     "glyphs": [
+      {
+       "s": "𒎙",
+       "sign": "MAN",
+       "role": "phon",
+       "tr": "man"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manzāzu",
+       "gloss": "station, standing-place, position",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}ni-bi-ri",
+     "say": "Nēberi",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Nēberu",
+       "gloss": "Nēberu, “the crossing”, the star of Marduk (Langdon: the point where the planets cross the celestial equator)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ana",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "log",
+       "tr": "ana",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ud-du-u",
+     "say": "uddû",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "ud"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rik-si-šu-un",
+     "say": "riksīšun",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "rik"
+      },
+      {
+       "s": "𒋛",
+       "sign": "SI",
+       "role": "phon",
+       "tr": "si"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌦",
+       "sign": "UN",
+       "role": "phon",
+       "tr": "un"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "riksu",
+       "gloss": "band, tie, knot; contract",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šun",
+       "gloss": "-šun: short form of -šunu “their, them”",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "After he had [drawn] the days of the year [in] figures, he founded the station of Nēberu to make known their bands,",
+   "n": "ištu “after”; ūmī “days” (ūmu, Langdon û-mi). uṣṣiru “he had drawn” (eṣēru, D-stem; Langdon restores the end), uṣurtu “drawing, figure” — the figures of the sky. ušaršid “he founded” (rašādu, Š-stem). Nēberu “the crossing”, the star of Marduk (Langdon: the place where the planets cross the celestial equator). uddû “to make known” (wadû); riksu “bond, band”. K. 13774 has [a]-na for ana. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. A box (⬚) stands for the sign Langdon reads rik, whose cuneiform character is not identified here.",
+   "fromReading": true
+  },
+  {
+   "ln": 7,
+   "t": "𒀀𒈾 𒆷 𒂊⬚ 𒀭𒉌 𒆷 𒂊𒄖𒌋 𒈠𒈾𒈠\n𒎙𒍝𒊍 𒀭𒂗𒆤 𒌋 𒀭𒂍𒀀 𒌑𒆥 𒀉𒋾𒋗",
+   "l": "so-that not doing sin, not being-negligent, anyone; the-station of-Enlil and Ea he-fixed with-it.",
+   "words": [
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not, no (negates a clause or a word)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-piš",
+     "say": "epēš",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "piš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "epēšu",
+       "gloss": "to make, do, build",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "an-ni",
+     "say": "anni",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "annu",
+       "gloss": "guilt, sin; punishment for a sin",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not, no (negates a clause or a word)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-gu-u",
+     "say": "egû",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "egû",
+       "gloss": "to be negligent, careless; egû “they became carefree” (Langdon: “murmur, babble”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-na-ma",
+     "say": "mamma",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mamma",
+       "gloss": "anyone; with lā “no one” (spelled ma-na-ma)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "man-za-az",
+     "say": "manzāz",
+     "glyphs": [
+      {
+       "s": "𒎙",
+       "sign": "MAN",
+       "role": "phon",
+       "tr": "man"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manzāzu",
+       "gloss": "station, standing-place, position",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "{d}EN.LIL₂",
+     "say": "Enlil",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂗",
+       "sign": "EN",
+       "role": "log",
+       "tr": "EN",
+       "val": "Enlil"
+      },
+      {
+       "s": "𒆤",
+       "sign": "KID",
+       "role": "log",
+       "tr": "LIL₂",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Enlil",
+       "gloss": "Enlil, chief god of Nippur, lord of the earth (written EN.LÍL)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}E₂.A",
+     "say": "Ea",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "log",
+       "tr": "E₂",
+       "val": "Ea"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ea",
+       "gloss": "Ea (Nudimmud), god of the fresh water and of wisdom (written É.A)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₂-kin",
+     "say": "ukīn",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒆥",
+       "sign": "KIN",
+       "role": "phon",
+       "tr": "kin"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kânu",
+       "gloss": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "it-ti-šu",
+     "say": "ittīšu",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "itti",
+       "gloss": "with; ittīya “with me, by myself”",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "so that none should go wrong or stray; and he fixed the stations of Enlil and Ea with it.",
+   "n": "ana lā epēš anni “so as not to do wrong” (epēšu; annu “sin, fault”); lā egû “not to be negligent” (egû; K. 8526 u egû, “and”; Langdon: to tire, to loiter); mamma “anyone” (Langdon ma-na-ma). The stars must keep their courses. Enlil and Ea, with Anu, hold the three “ways” of the sky; Enlil is written EN.LÍL, Ea É.A, with the god-determinative, for Langdon’s normalized names (King reads Bēl for Enlil). ukīn “he fixed” (kânu, D-stem); ittišu “with it” — with the station of Nēberu. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. A box (⬚) stands for the sign Langdon reads piš, whose cuneiform character is not identified here.",
+   "fromReading": true
+  },
+  {
+   "ln": 9,
+   "t": "𒅁𒋼𒈠 𒆍𒃲𒈨𒌍 𒀸 𒍣𒇷 𒆠𒇲𒆷𒀭\n𒅆𒂵𒊒 𒌓𒆗𒉌𒈾 𒋗𒈨𒆷 𒌋 𒅎𒈾",
+   "l": "He-opened-and gates in the-ribs both; the-bolt he-made-strong left and right.",
+   "words": [
+    {
+     "reading": "ip-te-ma",
+     "say": "iptēma",
+     "glyphs": [
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "petû",
+       "gloss": "to open",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "KA₂.GAL{meš}",
+     "say": "abullē",
+     "glyphs": [
+      {
+       "s": "𒆍",
+       "sign": "KA2",
+       "role": "log",
+       "tr": "KA₂",
+       "val": "abullē"
+      },
+      {
+       "s": "𒃲",
+       "sign": "GAL",
+       "role": "log",
+       "tr": "GAL",
+       "val": ""
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "abullu",
+       "gloss": "city gate, great gate (written KÁ.GAL); the gates of the sky",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṣi-li",
+     "say": "ṣēlī",
+     "glyphs": [
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṣēlu",
+       "gloss": "rib, side",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ki-lal-la-an",
+     "say": "kilallān",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒇲",
+       "sign": "LAL",
+       "role": "phon",
+       "tr": "lal"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kilallān",
+       "gloss": "both, the two of them",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ši-ga-ru",
+     "say": "šigaru",
+     "glyphs": [
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šigaru",
+       "gloss": "bolt, bar (of a door)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ud-dan-ni-na",
+     "say": "uddannina",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "ud"
+      },
+      {
+       "s": "𒆗",
+       "sign": "KAL",
+       "role": "phon",
+       "tr": "dan"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "danānu",
+       "gloss": "to be strong; D-stem dunnunu “to make strong”: uddannina",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-me-la",
+     "say": "šumēla",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šumēlu",
+       "gloss": "left side, left hand; šumēla “on the left”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im-na",
+     "say": "imna",
+     "glyphs": [
+      {
+       "s": "𒅎",
+       "sign": "IM",
+       "role": "phon",
+       "tr": "im"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "imnu",
+       "gloss": "right hand, right side",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "He opened gates in both her sides, and made the bolts strong to left and right.",
+   "n": "iptēma “he opened” (petû). abullē “gates” (abullu, the great city-gate), Langdon’s normalized word, written KÁ.GAL with the plural marker — the gates of the sky through which the sun goes out and in. ṣēlu “rib, side” — Tiāmat’s ribs, now the sky; kilallān “both”. šigaru “bolt, bar” (Langdon: the bar across the two doors); uddannina “he made strong” (dananu, D-stem). šumēla u imna “left and right”. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 11,
+   "t": "𒀸 𒅗𒁁𒋾𒊭𒈠 𒅖𒋫𒃶 𒂊𒆷𒀀𒋾\n𒀭𒋀𒆠𒊒 𒍑𒋼𒉺𒀀 𒈬𒊭 𒅅𒋾𒉺",
+   "l": "In her-belly-indeed he-set the-heights. Nannaru he-made-shine, the-night he-entrusted (to him).",
+   "words": [
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-bat-ti-ša-ma",
+     "say": "kabattišama",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "bat"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kabittu",
+       "gloss": "liver; the seat of feeling, the heart, mood",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-ša",
+       "gloss": "-ša: her; to her",
+       "g": [
+        3
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iš-ta-kan",
+     "say": "ištakan",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒃶",
+       "sign": "GAN",
+       "role": "phon",
+       "tr": "kan"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šakānu",
+       "gloss": "to set, place, establish; N-stem liššakin “let it be set”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-la-a-ti",
+     "say": "elâti",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "elâtu",
+       "gloss": "the heights (of the sky); Langdon: the place on the western horizon where the new moon appears",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}ŠEŠ.KI-ru",
+     "say": "Nannaru",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒋀",
+       "sign": "SHESH",
+       "role": "log",
+       "tr": "ŠEŠ",
+       "val": "Nannaru"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "log",
+       "tr": "KI",
+       "val": ""
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Nannaru",
+       "gloss": "Nannaru, “the light”, a title of the moon-god; given to Marduk in the poem",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "uš-te-pa-a",
+     "say": "uštēpâ",
+     "glyphs": [
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wapû",
+       "gloss": "to appear; Š-stem šūpû “to make shine, make manifest” · Št-stem uštēpâ “he made (the moon) shine” (V 12)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-ša",
+     "say": "mūša",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mūšu",
+       "gloss": "night; mūša u imma “night and day”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iq-ti-pa",
+     "say": "iqtīpa",
+     "glyphs": [
+      {
+       "s": "𒅅",
+       "sign": "IG",
+       "role": "phon",
+       "tr": "iq"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qiāpu",
+       "gloss": "to entrust",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "In her belly he set the heights. He made the moon shine, and entrusted the night to him.",
+   "n": "kabattu “liver”, also “belly” (Langdon; King ka-bit-ti) — Tiāmat’s body. elâtu “heights” — Langdon: a term for the place on the western horizon where the new moon appears (others: the zenith). ištakan “he set” (šakānu, perfect). Nannaru, the moon-god (house: kept as a name), written here with the signs ŠEŠ.KI of his name Nanna and Langdon’s ending -ru. uštēpâ “he made shine” (wapû, Š-stem); iqtīpa “he entrusted” (qiāpu). Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 13,
+   "t": "𒌋𒌓𒁲𒋳𒈠 𒋗𒊌⬚ 𒈬𒅆 𒀀𒈾 𒌓𒁺𒌑 𒌓𒈨\n𒅈𒄭⬚ 𒆷 𒈾𒁇𒅗𒀀 𒀸 𒀀𒄀𒂊 𒌋⬚",
+   "l": "He-appointed-him-and, the-ornament (?) of-the-night, to make-known the-days; monthly, not ceasing, with a-crown he-designed (?) (him):",
+   "words": [
+    {
+     "reading": "u-ud-di-šum-ma",
+     "say": "uʾuddīšumma",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "ud"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𒋳",
+       "sign": "TAG",
+       "role": "phon",
+       "tr": "šum"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šum",
+       "gloss": "-šum: to him; for him",
+       "g": [
+        3
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-uk-nat",
+     "say": "šuknat",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒊌",
+       "sign": "UG",
+       "role": "phon",
+       "tr": "uk"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "nat"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šuknatu",
+       "gloss": "uncertain; šuknat mūši taken as “the ornament (?) of the night”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-ši",
+     "say": "mūši",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mūšu",
+       "gloss": "night; mūša u imma “night and day”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ud-du-u₂",
+     "say": "uddû",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "ud"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₄-me",
+     "say": "ūmē",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "u₄"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ar-ḫi-šam",
+     "say": "arḫišam",
+     "glyphs": [
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "šam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arḫišam",
+       "gloss": "monthly, every month",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not, no (negates a clause or a word)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-par₂-ka-a",
+     "say": "naparkâ",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒁇",
+       "sign": "BAR",
+       "role": "phon",
+       "tr": "par₂"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naparkû",
+       "gloss": "to cease, stop; lā naparkâ “without ceasing”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-gi-e",
+     "say": "agê",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "agû",
+       "gloss": "crown, tiara · wave, flood, current · the crown (disk) of the moon; agû mašlu “a half-crown” (V 17)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ṣir",
+     "say": "uṣṣir",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ṣir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eṣēru",
+       "gloss": "to draw, design; D-stem uṣṣuru “to draw (plans)” · uṣurtu “figure, sign” (V 5): the figures of the sky",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "He appointed him the jewel (?) of the night, to mark the days, and month by month, without ceasing, he marked him out with a crown (?):",
+   "n": "uʾuddīšumma “he appointed him” (wadû, D-stem, with -šum “him”). šuknat mūši “the ornament (?) of the night” — šuknatu is uncertain. ana uddû ūmī “to make known the days” — Langdon: to fix the days of the phases of the moon (compare line 16). arḫišam “every month”; lā naparkâ “without ceasing” (naparkû); agû “crown”, the shape of the moon; uṣṣir “he designed, marked” (eṣēru). Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. Boxes (⬚) stand for the signs Langdon reads nat, šam and ṣir, whose cuneiform characters are not identified here.",
+   "fromReading": true
+  },
+  {
+   "ln": 15,
+   "t": "𒄿𒈾 𒊕 𒌗𒈠 𒈾𒉺𒄭 𒂊𒇷 𒈠𒀀𒋾\n𒃻𒉌 𒈾𒁀𒀀𒋫 𒁹 𒌓𒁺𒌑 𒐋 𒌓𒈪",
+   "l": "“At the-beginning of-the-month-indeed, (at) shining-forth over the-land, horns you-are-shining to make-known six days;",
+   "words": [
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "SAG",
+     "say": "rēš",
+     "glyphs": [
+      {
+       "s": "𒊕",
+       "sign": "SAG",
+       "role": "log",
+       "tr": "SAG",
+       "val": "rēš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rēšu",
+       "gloss": "head, top",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ITI-ma",
+     "say": "arḫima",
+     "glyphs": [
+      {
+       "s": "𒌗",
+       "sign": "ITI",
+       "role": "log",
+       "tr": "ITI",
+       "val": "arḫi"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "comp",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arḫu",
+       "gloss": "month (written ITI); new moon; rēš arḫi “the beginning of the month”",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-pa-ḫi",
+     "say": "napāḫi",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "napāḫu",
+       "gloss": "to blow; to flare up, blaze (of fire); N-stem ittanpaḫ · of a heavenly body, to rise, light up (V 15)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-[li]",
+     "say": "eli",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eli",
+       "gloss": "over, above; against; more than; to (someone)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-a-ti",
+     "say": "māti",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mātu",
+       "gloss": "land, country (written KUR)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "qar-ni",
+     "say": "qarnī",
+     "glyphs": [
+      {
+       "s": "𒃻",
+       "sign": "GAR",
+       "role": "phon",
+       "tr": "qar"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qarnu",
+       "gloss": "horn; the horns of a temple-tower · the horns of the crescent moon (V 16)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "na-ba-a-ta",
+     "say": "nabâta",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nabû",
+       "gloss": "to name, call; to call into being · (another verb) to shine: qarnī nabâta “you shine with horns” (V 16, Langdon)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ana",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "log",
+       "tr": "ana",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ud-du-u₂",
+     "say": "uddû",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "ud"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "6",
+     "say": "šeššet",
+     "glyphs": [
+      {
+       "s": "𒐋",
+       "sign": "SHESH6",
+       "role": "log",
+       "tr": "6",
+       "val": "šeššet"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šeššet",
+       "gloss": "six (written 6)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₄-mi",
+     "say": "ūmī",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "u₄"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“At the beginning of the month, as you rise over the land, you shine with horns to mark six days;",
+   "n": "Marduk speaks to the moon. rēš arḫi “the beginning of the month” (rēšu “head”), Langdon’s normalized words, written SAG and ITI. napāḫu “to flare up, rise” (of a heavenly body); eli māti “over the land” (King restored [i-na]; Langdon e-[li] after K. 11641). qarnī “horns”, the crescent; nabâta “you are shining” (nabû, stative — Langdon). 6 ūmī “six days”; K. 8526 u₄-mu. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 17,
+   "t": "𒄿𒈾 𒌓 𒐌𒄰 𒀀𒂵𒀀 𒈠𒀸𒆷\n𒊭𒉻𒌅 𒇻𒌋 𒋗𒌓𒄷𒆝 𒈨𒇷 𒅈𒄭⬚",
+   "l": "on day seven a-crown [halved]; the-fifteenth-day (?) verily you-shall-stand-opposite, (at the) half [of-each-month].",
+   "words": [
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "UD",
+     "say": "ūm",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UD",
+       "val": "ūm"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "7-kam",
+     "say": "sebê",
+     "glyphs": [
+      {
+       "s": "𒐌",
+       "sign": "SEVEN",
+       "role": "log",
+       "tr": "7",
+       "val": "sebê"
+      },
+      {
+       "s": "𒄰",
+       "sign": "KAM",
+       "role": "phon",
+       "tr": "kam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sebe",
+       "gloss": "seven (sebettu); sebettišunu “the seven of them”",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "-kam",
+       "gloss": "-kam, the ending written after a number to make it an ordinal: ūm 7-kam “the seventh day”",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ga-a",
+     "say": "agâ",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "agû",
+       "gloss": "crown, tiara · wave, flood, current · the crown (disk) of the moon; agû mašlu “a half-crown” (V 17)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ma-aš]-la",
+     "say": "mašla",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mašlu",
+       "gloss": "equal, alike, the same · half: agû mašlu “a half-crown” (V 17)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ša]-pat-tu",
+     "say": "šapattu",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒉻",
+       "sign": "PAD",
+       "role": "phon",
+       "tr": "pat"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šapattu",
+       "gloss": "the fifteenth day of the month, the full moon",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "lu-u",
+     "say": "lū",
+     "glyphs": [
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lū",
+       "gloss": "lū — (1) with a verb or stative, a wish: “may it be …”; (2) “indeed”; (3) concessive “granted that …”; (4) lū … lū “either … or”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-tam-ḫu-rat",
+     "say": "šutamḫurat",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "tam"
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒆝",
+       "sign": "RAD",
+       "role": "phon",
+       "tr": "rat"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "maḫāru",
+       "gloss": "to face, confront; to receive; lā maḫru “not to be faced, irresistible”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "meš-li",
+     "say": "mešli",
+     "glyphs": [
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "meš"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mešlu",
+       "gloss": "half",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ar-ḫi]-šam",
+     "say": "arḫišam",
+     "glyphs": [
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "šam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arḫišam",
+       "gloss": "monthly, every month",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "on the seventh day a [half]-crown; at mid-month you shall stand opposite (the sun), halfway through [every month].",
+   "n": "ūm 7-kam “the seventh day” (ūmu, written UD, and the number with -kam); agû “crown”; mašla “half” — Langdon’s restoration [ma-aš]-la, certain from a commentary (K. 2164): the half-moon. šapattu “the fifteenth day, full moon” (Langdon restores [ša]-; King [um]u XIV-tu “the fourteenth day”). šutamḫurat “you shall stand opposite” (maḫāru, Št-stem, stative) — opposite the sun; mešli “half” (mešlu); arḫišam “monthly”, restored. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here. A box (⬚) stands for the sign Langdon reads šam, whose cuneiform character is not identified here.",
+   "fromReading": true
+  },
+  {
+   "ln": 19,
+   "t": "𒂊𒉡𒈠 𒀭𒌓 𒀸 𒄿𒋃 𒀭𒂊 𒅅𒋗𒁺𒅗\n▢𒋾 𒋗𒋳𒍣𒁀𒄠𒈠 𒁉𒉌 𒅈𒅗𒉡𒍑",
+   "l": "When Šamaš at the-base of-heaven [has-reached]-you, … (?) diminish-gradually (?)-and, build (?) backwards (?).",
+   "words": [
+    {
+     "reading": "[e]-nu-ma",
+     "say": "enūma",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "enūma",
+       "gloss": "when (introduces a time-clause); enūma eliš “when on high”, the poem’s first words and its name",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}UTU",
+     "say": "Šamaš",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UTU",
+       "val": "Šamaš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šamaš",
+       "gloss": "Šamaš, the sun-god; the sun (written UTU with the god-determinative)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-šid",
+     "say": "išid",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒋃",
+       "sign": "SHID",
+       "role": "phon",
+       "tr": "šid"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "išdu",
+       "gloss": "base, foundation; root; (of a body) the lower parts, legs",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "AN-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "AN",
+       "val": "šamê"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, the heavens (a plural word; also spelled šamāmū)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ik-šu-du]-ka",
+     "say": "ikšuduka",
+     "glyphs": [
+      {
+       "s": "𒅅",
+       "sign": "IG",
+       "role": "phon",
+       "tr": "ik"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kašādu",
+       "gloss": "to reach, arrive; to conquer",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-ka",
+       "gloss": "-ka: your, you (masculine singular)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-ti",
+     "say": "…ti",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "šu-tak-ṣi-ba-am-ma",
+     "say": "šutakṣibamma",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒋳",
+       "sign": "TAG",
+       "role": "phon",
+       "tr": "tak"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kaṣābu",
+       "gloss": "uncertain; Št-stem šutakṣubu taken as “to diminish step by step” (of the waning moon)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bi-ni",
+     "say": "bini",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ar-ka-[nu]-uš",
+     "say": "arkānuš",
+     "glyphs": [
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arkānu",
+       "gloss": "afterwards, backwards; arkānuš “backwards” (uncertain)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "When the sun has [reached] you at the base of the sky, … (?) wane (?) step by step and shine (?) backwards (?).",
+   "n": "enūma “when”. Šamaš, the sun-god, written UTU with the god-determinative (house); išdu “base, foundation”; šamê “heaven” (Langdon šami-e, written AN-e by the house rule); ikšuduka “he has reached you” (kašādu), Langdon’s restoration. The start of line 20 is lost. šutakṣibamma is taken as “diminish step by step” (kaṣābu?, Št-stem), with doubt; bini arkānuš is not clear (Langdon: the moon, waning, “shines backward”, from west to east). Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 21,
+   "t": "𒌓 𒁍𒌒𒁍𒈝 𒀀𒈾 𒄯𒊏𒀭 𒀭𒌓𒅆 𒋗𒋳𒆗𒈠\n𒌓 𒌋𒌋𒐎𒄰 𒇻 𒋗𒌓𒄷𒆝 𒀭𒌓 𒇻 𒊭𒈾𒀜",
+   "l": "[On-the-day of-disappearance] to the-path of-Šamaš draw-near-and; [on-day the-29th] verily stand-opposite; Šamaš — be-second (?).",
+   "words": [
+    {
+     "reading": "[UD]",
+     "say": "ūm",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UD",
+       "val": "ūm"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[bu-ub-bu]-lum",
+     "say": "bubbulum",
+     "glyphs": [
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒌒",
+       "sign": "UB",
+       "role": "phon",
+       "tr": "ub"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒈝",
+       "sign": "LUM",
+       "role": "phon",
+       "tr": "lum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bubbulu",
+       "gloss": "the day of the moon’s disappearance, the dark of the moon",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫar-ra-an",
+     "say": "ḫarrān",
+     "glyphs": [
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫarrānu",
+       "gloss": "road, way; journey, campaign",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}UTU-ši",
+     "say": "Šamši",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UTU",
+       "val": "Šamši"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "comp",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šamaš",
+       "gloss": "Šamaš, the sun-god; the sun (written UTU with the god-determinative)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-tak-rib-ma",
+     "say": "šutaqribma",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒋳",
+       "sign": "TAG",
+       "role": "phon",
+       "tr": "tak"
+      },
+      {
+       "s": "𒆗",
+       "sign": "KAL",
+       "role": "phon",
+       "tr": "rib"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qerēbu",
+       "gloss": "to come near, approach; Št-stem uštaqrib “he brought near”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[UD]",
+     "say": "ūm",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UD",
+       "val": "ūm"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "[29]-kam",
+     "say": "ešrā tišê",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "log",
+       "tr": "29",
+       "val": "ešrā tišê"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "log",
+       "tr": "",
+       "val": ""
+      },
+      {
+       "s": "𒐎",
+       "sign": "NINE",
+       "role": "log",
+       "tr": "",
+       "val": ""
+      },
+      {
+       "s": "𒄰",
+       "sign": "KAM",
+       "role": "phon",
+       "tr": "kam"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ešrā",
+       "gloss": "twenty; [ūm 29]-kam “the twenty-ninth day” (ešrā tišē, written as a number)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-kam",
+       "gloss": "-kam, the ending written after a number to make it an ordinal: ūm 7-kam “the seventh day”",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lu",
+     "say": "lū",
+     "glyphs": [
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lū",
+       "gloss": "lū — (1) with a verb or stative, a wish: “may it be …”; (2) “indeed”; (3) concessive “granted that …”; (4) lū … lū “either … or”",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-tam-ḫu-rat",
+     "say": "šutamḫurat",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "tam"
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒆝",
+       "sign": "RAD",
+       "role": "phon",
+       "tr": "rat"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "maḫāru",
+       "gloss": "to face, confront; to receive; lā maḫru “not to be faced, irresistible”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}UTU",
+     "say": "Šamaš",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UTU",
+       "val": "Šamaš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šamaš",
+       "gloss": "Šamaš, the sun-god; the sun (written UTU with the god-determinative)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lu",
+     "say": "lū",
+     "glyphs": [
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lū",
+       "gloss": "lū — (1) with a verb or stative, a wish: “may it be …”; (2) “indeed”; (3) concessive “granted that …”; (4) lū … lū “either … or”",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-na-at",
+     "say": "šanât",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šanû",
+       "gloss": "to do twice, repeat; Št-stem uštannû “they repeated, told over” · D-stem šunnû “to change; to tell”; Št uštešni “he changed” · to be second, equal: lū šanât “be second (?)” (V 22, uncertain)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[On the day the moon is unseen], draw near to the sun’s path; [on the twenty-ninth day] stand opposite once more, and be second (?) to the sun.",
+   "n": "ūm bubbulim “the day of disappearance” (bubbulu, the dark of the moon) is Langdon’s restoration (Landsberger); ḫarrānu “road, path”. Šamši (Langdon {ilu}Šamši) is the sun, written UTU. šutaqrib “draw near” (qerēbu, Št-stem imperative; K. 11641 has rim, šutaqrimma). [ūm 29]-kam “the twenty-ninth day”, restored (Weidner: 28). lū šutamḫurat “you shall stand opposite” — the second “opposition” of the moon to the sun at the month’s end (Langdon). lū šanât is uncertain: Langdon prints at in italics (Zimmern’s reading of the traces) and thinks another form required; “be second” is a guess. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 23,
+   "t": "▢𒀉𒌅 𒁀𒄴𒄿 𒌋𒊒𒄴𒊭\n▢𒋗𒋳𒊑𒁀𒈠 𒁲𒈾 𒁲𒈾",
+   "l": "[the-earth (?)] …, going her-path, … draw-near-and; judge the-judgment.",
+   "words": [
+    {
+     "reading": "[…]-it-tu",
+     "say": "…ittu",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-ʾ-i",
+     "say": "bāʾi",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "ʾ"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bâʾu",
+       "gloss": "to pass along, go; bāʾi urḫiša “going her way”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ru-uḫ-ša",
+     "say": "uruḫša",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "uḫ"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "urḫu",
+       "gloss": "way, road, path; uruḫ “the way of”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-ša",
+       "gloss": "-ša: her; to her",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…-šu]-tak-ri-ba-ma",
+     "say": "šutaqribāma",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒋳",
+       "sign": "TAG",
+       "role": "phon",
+       "tr": "tak"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qerēbu",
+       "gloss": "to come near, approach; Št-stem uštaqrib “he brought near”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "-ma",
+       "gloss": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+       "g": [
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "di-na",
+     "say": "dīna",
+     "glyphs": [
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dīnu",
+       "gloss": "judgment, verdict",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "di-na",
+     "say": "dīnā",
+     "glyphs": [
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dânu",
+       "gloss": "to judge; dīna dânu “to give judgment”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[The earth (?)] …, walking her path, …; draw near together, and give judgment.",
+   "n": "Line 23 begins with a gap; Langdon prints …ittu in italics, and Landsberger suggests that irṣitu “earth” stood here as the antecedent of -ša “her” at the end. bāʾi “going” (participle of bâʾu “to pass along”); urḫu “way, path”. The start of line 24 is lost. šutaqribāma “draw near (both of you)” (qerēbu, Št-stem imperative plural), perhaps to the moon and the sun; dīna dīnā “judge the judgment” (dânu, dīnu) — the moon and the sun give omens. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 25,
+   "t": "▢ 𒄩𒁀𒆷\n▢𒉌 𒅀𒀀𒋾",
+   "l": "… wrong; … me.",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫa-ba-la",
+     "say": "ḫabāla",
+     "glyphs": [
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫabālu",
+       "gloss": "wrong, violence (ḫabāla)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-ni",
+     "say": "…ni",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ia-a-ti",
+     "say": "yâti",
+     "glyphs": [
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yâtu",
+       "gloss": "me, mine (emphatic pronoun)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… violence (?) … me.",
+   "n": "Only the ends of the lines survive. ḫabāla “wrong, violence” (ḫabālu); yâti “me”. The rest of the obverse is broken away, and Marduk’s speech to the moon (from line 15) breaks off with it. Signs written from Langdon’s reading (fromReading): the copy, CT 13, 22, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 27,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 27 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 28,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 28 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 29,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 29 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 30,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 30 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 31,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 31 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 32,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 32 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 33,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 33 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 34,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 34 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 35,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 35 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 36,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 36 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 37,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 37 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 38,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 38 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 39,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 39 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 40,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 40 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 41,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 41 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 42,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 42 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 43,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 43 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 44,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 44 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 45,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 45 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 46,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 46 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 47,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 47 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 48,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 48 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 49,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 49 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 50,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 50 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 51,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 51 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 52,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 52 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 53,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 53 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 54,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 54 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 55,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 55 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 56,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 56 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 57,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 57 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 58,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 58 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 59,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 59 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 60,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 60 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 61,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 61 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 62,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 62 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 63,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 63 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 64,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 64 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 65,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 65 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 66,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 66 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 67,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 67 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 68,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 68 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 69,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 69 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 70,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 70 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 71,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 71 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 72,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 72 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 73,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 73 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 74,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 74 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 75,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 75 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 76,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 76 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 77,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 77 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 78,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 78 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 79,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 79 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 80,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 80 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 81,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 81 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 82,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 82 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 83,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 83 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 84,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 84 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 85,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 85 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 86,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 86 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 87,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 87 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 88,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 88 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 89,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 89 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 90,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 90 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 91,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 91 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 92,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 92 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 93,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 93 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 94,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 94 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 95,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 95 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 96,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 96 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 97,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 97 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 98,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 98 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 99,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 99 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 100,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 100 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 101,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 101 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 102,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 102 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 103,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 103 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 104,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 104 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 105,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 105 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 106,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 106 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 107,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 107 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 108,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 108 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 109,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 109 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 110,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 110 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 111,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 111 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 112,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 112 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 113,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 113 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 114,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 114 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 115,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 115 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 116,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 116 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 117,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 117 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 118,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 118 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 119,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 119 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 120,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 120 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 121,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 121 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 122,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 122 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 123,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 123 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 124,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 124 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 125,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 125 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 126,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 126 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 127,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…]",
+   "n": "Line 127 is lost: Langdon’s text breaks off after line 26 and resumes with traces he numbers (128)–(137); the count of the lost lines is his estimate.",
+   "lost": true
+  },
+  {
+   "ln": 128,
+   "t": "▢𒇻𒋗▢",
+   "l": "… his … (?)",
+   "words": [
+    {
+     "reading": "[…]-lu-šu-[…]",
+     "say": "…lušu…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "…",
+   "n": "From here only traces of the last lines survive, on the reverse of K. 11641 (King, Creat. i 192–193); Langdon numbers them (128)–(137) in parentheses, as approximate. Lines 128–131 keep only a few signs each, not enough for sense. Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 129,
+   "t": "▢𒋗𒉡𒋾 𒉡▢",
+   "l": "… them …",
+   "words": [
+    {
+     "reading": "[…]-šu-nu-ti",
+     "say": "…šunūti",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nu-[…]",
+     "say": "nu…",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… them …",
+   "n": "-šunūti “them” (the object suffix). Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 130,
+   "t": "▢𒋗 𒂊▢\n▢𒋢𒉡𒋾",
+   "l": "… his … ; … them …",
+   "words": [
+    {
+     "reading": "[…]-šu",
+     "say": "…šu",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-[…]",
+     "say": "e…",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-su-nu-ti",
+     "say": "…šunūti",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    }
+   ],
+   "i": "… his … ; … them …",
+   "n": "Traces only: -šu “his”, -šunūti “them”. Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 132,
+   "t": "𒁁𒇻 𒄷▢\n𒀭𒈨𒌍 𒄿𒆏𒁍▢",
+   "l": "… the-lord (?) …; … the-gods they-say …",
+   "words": [
+    {
+     "reading": "be-lu",
+     "say": "bēlu",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫu-[…]",
+     "say": "ḫu…",
+     "glyphs": [
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "i-kab-bu-[…]",
+     "say": "ikabbû",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒆏",
+       "sign": "KAB",
+       "role": "phon",
+       "tr": "kab"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qabû",
+       "gloss": "to say, speak",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… the lord (?) …; … the gods say …",
+   "n": "Langdon reads be(?)-lu “lord” (bēlu), with a query; King reads -šu-n]u lu. ilāni “the gods”; ikabbû “they say” (qabû, spelled with kab) — the gods speak, as at the end of the tablet they praise Marduk. Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 134,
+   "t": "𒀯𒈨𒌍\n𒈠𒀀𒊒𒉌",
+   "l": "… the-stars …; … our-son …",
+   "words": [
+    {
+     "reading": "MUL{meš}",
+     "say": "kakkabāni",
+     "glyphs": [
+      {
+       "s": "𒀯",
+       "sign": "MUL",
+       "role": "log",
+       "tr": "MUL",
+       "val": "kakkabāni"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kakkabu",
+       "gloss": "star (written MUL)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-a-ru-ni",
+     "say": "mārūni",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "māru",
+       "gloss": "son; mārū “sons, children” (also written DUMU)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-ni",
+       "gloss": "-ni: our, us",
+       "g": [
+        3
+       ]
+      }
+     ],
+     "nl": true
+    }
+   ],
+   "i": "… the stars …; … our son …",
+   "n": "Langdon prints kakkabāni “the stars” in italics (King reads šamē “heaven”), written here MUL with the plural marker. mārūni “our son” (Langdon prints ni in italics; King ma-a-ru-k[u-un], “your son”) — Marduk. Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 136,
+   "t": "▢𒉌 𒀉▢\n𒌋𒁄𒇷𒁕𒀭𒈾𒅆",
+   "l": "… ; … he-kept-[us]-alive.",
+   "words": [
+    {
+     "reading": "[…]-ni",
+     "say": "…ni",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "it-[…]",
+     "say": "it…",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-bal-li-ṭa-[an-na-ši]",
+     "say": "uballiṭannâši",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒁄",
+       "sign": "BAL",
+       "role": "phon",
+       "tr": "bal"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "ṭa"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "balāṭu",
+       "gloss": "to live; D-stem bulluṭu “to keep alive, revive”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "nl": true
+    }
+   ],
+   "i": "… ; … he has kept us alive.",
+   "n": "ni it are single signs from a broken line. uballiṭannâši “he has kept us alive” (balāṭu, D-stem, with -annâši “us”; Langdon prints ṭa in italics and restores the end) — the gods’ praise of Marduk, who saved them from Tiāmat. These are the last signs of Tablet V that Langdon prints. Signs written from Langdon’s reading (fromReading): the copy, King, Creat. i 192–193, was not read sign by sign here.",
+   "fromReading": true
+  }
+ ],
+ "glossary": {
+  "-ka": "-ka: your, you (masculine singular)",
+  "-kam": "-kam, the ending written after a number to make it an ordinal: ūm 7-kam “the seventh day”",
+  "-ma": "-ma: a particle that links clauses (“and then”) or puts weight on the word it follows",
+  "-ni": "-ni: our, us",
+  "-tām": "-tām, distributive ending: 3-tām “three each”",
+  "-ša": "-ša: her; to her",
+  "-šu": "-šu: his; him (also “to him”)",
+  "-šum": "-šum: to him; for him",
+  "-šun": "-šun: short form of -šunu “their, them”",
+  "-šunu": "-šunu: their; them (masculine plural)",
+  "Ea": "Ea (Nudimmud), god of the fresh water and of wisdom (written É.A)",
+  "Enlil": "Enlil, chief god of Nippur, lord of the earth (written EN.LÍL)",
+  "Nannaru": "Nannaru, “the light”, a title of the moon-god; given to Marduk in the poem",
+  "Nēberu": "Nēberu, “the crossing”, the star of Marduk (Langdon: the point where the planets cross the celestial equator)",
+  "[…]": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+  "abullu": "city gate, great gate (written KÁ.GAL); the gates of the sky",
+  "agû": "crown, tiara · wave, flood, current · the crown (disk) of the moon; agû mašlu “a half-crown” (V 17)",
+  "ana": "to, toward, for; against; than · also written an (Tablet I 127)",
+  "annu": "guilt, sin; punishment for a sin",
+  "arkānu": "afterwards, backwards; arkānuš “backwards” (uncertain)",
+  "arḫišam": "monthly, every month",
+  "arḫu": "month (written ITI); new moon; rēš arḫi “the beginning of the month”",
+  "balāṭu": "to live; D-stem bulluṭu “to keep alive, revive”",
+  "banû": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+  "bašāmu": "to form, fashion, create",
+  "bubbulu": "the day of the moon’s disappearance, the dark of the moon",
+  "bâʾu": "to pass along, go; bāʾi urḫiša “going her way”",
+  "bēlu": "lord, master",
+  "danānu": "to be strong; D-stem dunnunu “to make strong”: uddannina",
+  "dânu": "to judge; dīna dânu “to give judgment”",
+  "dīnu": "judgment, verdict",
+  "egû": "to be negligent, careless; egû “they became carefree” (Langdon: “murmur, babble”)",
+  "eli": "over, above; against; more than; to (someone)",
+  "elâtu": "the heights (of the sky); Langdon: the place on the western horizon where the new moon appears",
+  "enūma": "when (introduces a time-clause); enūma eliš “when on high”, the poem’s first words and its name",
+  "epēšu": "to make, do, build",
+  "ešrā": "twenty; [ūm 29]-kam “the twenty-ninth day” (ešrā tišē, written as a number)",
+  "eṣēru": "to draw, design; D-stem uṣṣuru “to draw (plans)” · uṣurtu “figure, sign” (V 5): the figures of the sky",
+  "ilu": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+  "imnu": "right hand, right side",
+  "ina": "in, at, among; with, by; from",
+  "itti": "with; ittīya “with me, by myself”",
+  "izuzzu": "to stand; Š-stem šuzuzzu “to make stand, set up”",
+  "išdu": "base, foundation; root; (of a body) the lower parts, legs",
+  "ištu": "from, since; after (of time); ištu ūmimma “from this day on”",
+  "kabittu": "liver; the seat of feeling, the heart, mood",
+  "kakkabu": "star (written MUL)",
+  "kašādu": "to reach, arrive; to conquer",
+  "kaṣābu": "uncertain; Št-stem šutakṣubu taken as “to diminish step by step” (of the waning moon)",
+  "kilallān": "both, the two of them",
+  "kânu": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+  "lumāšu": "a star-group, constellation (one of the seven lumāšu-stars)",
+  "lā": "not, no (negates a clause or a word)",
+  "lū": "lū — (1) with a verb or stative, a wish: “may it be …”; (2) “indeed”; (3) concessive “granted that …”; (4) lū … lū “either … or”",
+  "mamma": "anyone; with lā “no one” (spelled ma-na-ma)",
+  "manzāzu": "station, standing-place, position",
+  "mašlu": "equal, alike, the same · half: agû mašlu “a half-crown” (V 17)",
+  "maḫāru": "to face, confront; to receive; lā maḫru “not to be faced, irresistible”",
+  "mešlu": "half",
+  "miṣru": "boundary, border; miṣrāta (plural) here the divisions or signs of the sky (uncertain)",
+  "māru": "son; mārū “sons, children” (also written DUMU)",
+  "mātu": "land, country (written KUR)",
+  "mūšu": "night; mūša u imma “night and day”",
+  "nabû": "to name, call; to call into being · (another verb) to shine: qarnī nabâta “you shine with horns” (V 16, Langdon)",
+  "naparkû": "to cease, stop; lā naparkâ “without ceasing”",
+  "napāḫu": "to blow; to flare up, blaze (of fire); N-stem ittanpaḫ · of a heavenly body, to rise, light up (V 15)",
+  "petû": "to open",
+  "qabû": "to say, speak",
+  "qarnu": "horn; the horns of a temple-tower · the horns of the crescent moon (V 16)",
+  "qerēbu": "to come near, approach; Št-stem uštaqrib “he brought near”",
+  "qiāpu": "to entrust",
+  "rabû": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+  "rašādu": "to be firm; Š-stem šuršudu “to found, establish firmly”",
+  "riksu": "band, tie, knot; contract",
+  "rēšu": "head, top",
+  "sebe": "seven (sebettu); sebettišunu “the seven of them”",
+  "tamšīlu": "likeness, image",
+  "u": "and",
+  "urḫu": "way, road, path; uruḫ “the way of”",
+  "uṣurtu": "design, plan, drawing; plural uṣurātu “designs” (written GIŠ.ḪUR)",
+  "wadû": "to know; D-stem uddû “to make known, assign”",
+  "wapû": "to appear; Š-stem šūpû “to make shine, make manifest” · Št-stem uštēpâ “he made (the moon) shine” (V 12)",
+  "yâtu": "me, mine (emphatic pronoun)",
+  "Šamaš": "Šamaš, the sun-god; the sun (written UTU with the god-determinative)",
+  "ša": "who, which, that; of (links a noun to what follows)",
+  "šakānu": "to set, place, establish; N-stem liššakin “let it be set”",
+  "šalāšu": "three (written 3); 3-tām “three each”",
+  "šamû": "heaven, the heavens (a plural word; also spelled šamāmū)",
+  "šanû": "to do twice, repeat; Št-stem uštannû “they repeated, told over” · D-stem šunnû “to change; to tell”; Št uštešni “he changed” · to be second, equal: lū šanât “be second (?)” (V 22, uncertain)",
+  "šapattu": "the fifteenth day of the month, the full moon",
+  "šattu": "year; šanāti “years” (written MU with the plural marker)",
+  "šeššet": "six (written 6)",
+  "šigaru": "bolt, bar (of a door)",
+  "šinšeret": "twelve (written 10 + 2)",
+  "šuknatu": "uncertain; šuknat mūši taken as “the ornament (?) of the night”",
+  "šumēlu": "left side, left hand; šumēla “on the left”",
+  "ūmu": "day; ūmū “days” (written UD with the plural marker)",
+  "ḫabālu": "wrong, violence (ḫabāla)",
+  "ḫarrānu": "road, way; journey, campaign",
+  "ṣēlu": "rib, side"
+ }
+}

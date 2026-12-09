@@ -46,3 +46,4 @@
 2026-12-09 raziel-044 (scan p. 26 lines 6-12, fol. 13b): 10 units, 111 words; six seasons of 61 days; wheel vs signs (Pesahim 94b); element mnemonic. Raziel-045 starts ואין אדם שידע (line 12 of p. 26).
 2026-12-09 raziel-045 (scan p. 26 lines 12-14, fol. 13b): 3 units, 52 words; only God knows the root of the signs; mazal as 'going'. Raziel-046 starts ד׳ למעלה (line 14 of p. 26).
 2026-12-09 raziel-046 (scan p. 26 lines 14-18, fol. 13b): 5 units, 95 words; twelves; Ps 19 praises numbered. Garbled and noted: unit 3 (הריינין, שאויינין, דהוות, ם׳, ספקר); unit 1 doubled phrase. Raziel-047 starts לכן י״ב שעות (line 18 of p. 26).
+2026-12-09 raziel-047 (scan p. 26 lines 18-24, fol. 13b): 6 units, 129 words; showbread, Prov 8-9 twelves. Verse words printed differently (בפנינו, בחיקו, בחקו, באמצע, בעזו) read as the verse, noted; באין printed 3x. Raziel-048 starts וכשם שחלוקי׳ (line 25 of p. 26).

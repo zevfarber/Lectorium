@@ -3176,3 +3176,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1167L01 opens نطأطأتُ: the initial letter is printed with one dot above (ن), hamza on both alifs; the sense wants فتطأطأت/تطأطأت ('she bent over me'). Archived as printed; a publishing run should treat it as a misprint under rule 5b (emend.json) if it reads no other way.
 - Both passes left out the dagger alif in the night labels on P1168L12 and P1171L09 (للثلٰثين, والثلٰثون, الثلٰثمائة); the run checked the crops and added it, matching P1173L10's adjudicated reading. Night 330's label was archived h like the others.
 - Other misprints kept as printed: P1168 الشيبالي (for الشيباني), P1170 ولمت. Nothing waits on the owner.
+
+## Night 329 (P1165L10–P1168L11, published 2026-12-09, unattended)
+- Library label: `Night 329 · Hārūn al-Rashīd's Sleepless Night, continued`.
+- Emended (emend.json, 2): P1167L01 نطأطأتُ→تطأطأت (as the transcribing run flagged; the print's damma on the final ت goes with it); P1168L02 الشيبالي→الشيباني.
+- Two printed prose marks were treated as slips and not carried into the pointing, each with a note: the fatḥa on the rāʾ of والعشرَون in the night formula, and the ḍamma of رأيتُ on P1165L19 (the sense allows only raʾayta, 'you saw'; precedent Night 111). The bare letters are unchanged, so no emend.json entry. If the owner wants printed prose marks kept even where they are wrong, restore them in nights-329.json.
+- Kept as printed with a note: verse تُلُوِّمَ (sense uncertain, translated 'was blamed'), اِنِّيَ/اِنَّهُ for anna, يَعْقُوْبِ with kasra, وَلِلْمَقوْلِ missing the qāf's vowel; Middle Arabic فاعجبتها حسني, غضبانا, فخيّل لي, دخل بي; run-together كشفنالك, مرحبابك, اولا, بدالكِ; الخولنج vocalised al-khūlanj (first vowel a guess). عشقنا read ʿashiqanā 'he loved us' (plural of dignity).
+- The drafters proposed context rewrites of ~94 existing shared glossary entries; per the rule, existing keys were left unchanged except two بِـ explanations extended (بِاسْمِي, بِالْكُوزِ). Nothing waits on the owner.

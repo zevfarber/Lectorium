@@ -155,3 +155,4 @@
 2026-12-09 raziel-153 (scan p. 38 lines 21-25, fol. 19b): 5 units, 84 words; raziel-153 published in-session Raziel-154 starts next part.
 2026-12-09 raziel-154 (scan p. 38 lines 26-29, fol. 19b): 3 units, 60 words; raziel-154 published in-session Raziel-155 starts ונחשבות מתחלת הקרן.
 2026-12-09 raziel-155 (scan p. 38 lines 29-31, fol. 19b): 3 units, 42 words; raziel-155 published in-session Raziel-156 starts והשמש הוא החמה.
+2026-12-09 raziel-156 (scan p. 38 lines 31-34, fol. 19b): 4 units, 61 words; raziel-156 published in-session Raziel-157 starts חלון א׳ יש באמצע הרקיע.

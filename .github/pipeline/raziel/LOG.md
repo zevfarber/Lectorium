@@ -189,3 +189,4 @@
 2026-12-09 raziel-187 (scan p. 41 lines 23-25, fol. 21a): 4 units, 45 words; leo, taurus and libra: rulers and princes. Raziel-188 starts חכ״ק.
 2026-12-09 raziel-188 (scan p. 41 lines 25-27, fol. 21a): 4 units, 40 words; gemini, virgo and cancer. Raziel-189 starts קד״ש קש״ת אש.
 2026-12-09 raziel-189 (scan p. 41 lines 27-30, fol. 21a): 6 units, 61 words; sagittarius to scorpio: end of the list. Raziel-190 starts אלמדך אותות השמש.
+2026-12-09 raziel-190 (scan p. 41 lines 31-34, fol. 21a): 5 units, 60 words; signs of the sun at its rising. Raziel-191 starts ואם יזרח השמש מתוך העננים.

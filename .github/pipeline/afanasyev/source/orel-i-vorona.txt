@@ -1,0 +1,21 @@
+# Народныя русскія сказки, ed. A. N. Afanasyev. Выпускъ IV, изданіе 2-е К. Солдатенкова и Н. Щепкина,
+# Moscow, Gracheva, 1860. Tale no. 30 «Орелъ и ворона», pp. 90–91. Transcribed letter for letter from the page
+# images of raw/narodnyiarusski02afangoog.pdf (PDF pages 95–96), 2026-12-09, first reading. The tale has no
+# variants and no collector's line; one footnote (шалавая, p. 91; the footnote at the foot of p. 90 belongs to
+# no. 29). It ends on p. 91 with «въ острогъ носадить.», followed by no. 31 «Теремъ мухи».
+# Printed misprints are kept here; corrections are in emend.json (one: «носадить»). Dashes are given spaced throughout.
+# Format: paragraphs separated by a blank line; a verse line starts with "| ".
+# First reading notes: «Жила-была»: the hyphen sits at mid-height (Жила·была), read as a hyphen. In «Руси» a tiny
+# tick stands over the и (1200 dpi): too small and faint for the printer's stress marks, taken as a speck; a
+# comma-like speck after «няньками» likewise ignored. «посадить» (last word) is heavily inked at 1200 dpi and its
+# first letter could be н or п; read as п (inking), no emendation. Between «да» and «ворошить» a low speck,
+# not a full stop (the OCR has «да.»). «г......» is the print's own censoring dots (spaced in print).
+# «легкаго» (е, not ё), «она была упираться», «привелъ таки» (no hyphen) are as printed.
+# Second reading (independent, 2026-12-09, 400 dpi strips, doubts at 1200 dpi): agrees letter for letter except
+# the last word: at 1200 dpi its first letter has the bar at mid-height (н), unlike the top bar of п in «посла» on
+# the same page, so the print reads «носадить»; kept as printed, corrected to «посадить» in emend.json. «г......»
+# (six dots), «легкаго» (plain е), «да ворошить» (speck, no stop) confirmed.
+@title ОРЕЛЪ И ВОРОНА
+@footnote 1 шалавая | Глупая (Опытъ обл. великор. словаря, стр. 262).
+
+Жила-была на Руси ворона, съ няньками, съ мамками, съ малыми дѣтками, съ ближними сосѣдками. Прилетѣли гуси-лебеди, нанесли яичекъ; а ворона стала ихъ забижать, стала у нихъ яички таскать. Случилось летѣть мимо сычу; видитъ онъ, что ворона большихъ птицъ забижаетъ, и полетѣлъ къ сизому орлу. Прилетѣлъ и проситъ: «батюшка сизой орелъ! дай намъ праведной судъ на шельму ворону.» Сизой орелъ послалъ за вороной легкаго посла воробья. Воробей тотчасъ полетѣлъ, захватилъ ворону; она была упираться, воробей давай ее пинками, и привелъ таки къ сизому орлу. Орелъ сталъ судить. «Ахъ ты, шельма ворона, шалавая голова, непотребной носъ, г...... хвостъ! про тебя говорятъ, что ты на чужое добро ротъ разѣваешь, у большихъ птицъ яички таскаешь.» — Напраслина, батюшка сизой орелъ, напраслина! «Про тебя же сказываютъ: выйдетъ мужичокъ сѣять, а ты выскочишь со всѣмъ своимъ содомомъ, и ну разгребать.» — Напраслина, батюшка сизой орелъ, напраслина! «Да еще сказываютъ: станутъ бабы жать, нажнутъ и покладутъ снопы на полѣ, а ты выскочишь со всѣмъ содомомъ и опять-таки ну разгребать да ворошить.» — Напраслина, батюшка сизой орелъ, напраслина! — Осудили ворону въ острогъ носадить.

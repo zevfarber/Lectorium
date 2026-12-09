@@ -118,6 +118,7 @@ The usual transliteration, one group per word of `t`:
   | am | AM | mādar | | hânŏ (akharan) | AHRN | any |
   | shatman | ŠTE | kūn | | zakar | ZKL | nar |
   | bekhûn- | BKYWN- | griyistan, griy- | | mishgâ | MŠHA | rōγn |
+  | afrâyâ (§101.21) | OPLYA | xāk (by-form of OPLA, beside afrâ OPLA §101.20) | | | | |
   | pezkûn- | BZKWN- (?) | pāšīdan, pāš- (?) | | lakhmayâ | LHMYA | nān (by-form of LHMA) |
 
   A verb's word-sign takes Persian endings in small letters: -t / -st past (YHWWNt būd, YTYBWNst nišast),

@@ -145,7 +145,7 @@ def words_of(t):
                 if raw.endswith('’') and depth > 0:
                     depth -= 1
             k += 1
-            if re.fullmatch(r'[|.,;:?!]+', raw) and out:
+            if re.fullmatch(r'[|.,;:?!\]]+', raw) and out:
                 out[-1]['raw'] += ' ' + raw
                 out[-1]['trail'] += ' ' + raw
                 continue

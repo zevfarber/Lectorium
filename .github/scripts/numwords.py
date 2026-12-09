@@ -190,6 +190,10 @@ def prakrit_figures(s, prev=None, learned=None):
                 say = learned['vā3:' + _bare(ws[j - 2]['reading'])]
             gloss = 'not a number: the scribes\' sign for “and the other two tenses”' + (': said ' + say if say else '')
             pat = r'\b3\b'
+        elif n == 3 and before == 'samaṇe':      # Kalpasūtra §129 (2026-12-09): 'samaṇe 3' = samaṇe bhagavaṃ Mahāvīre
+            say = 'bhagavaṃ Mahāvīre'
+            gloss = 'not a number: the scribes\' sign for the rest of the title, “samaṇe bhagavaṃ Mahāvīre” (said: bhagavaṃ Mahāvīre)'
+            pat = r'\b3\b'
         elif n == 2 and not numbering:
             say = before
             gloss = 'not a number: the scribes\' sign that the word before is said twice (' + before + ' ' + before + ')'

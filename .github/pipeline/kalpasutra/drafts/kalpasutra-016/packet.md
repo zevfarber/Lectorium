@@ -23,7 +23,7 @@ vihage khagge ya bhāruṃḍe ||
 kuṃjara vasabhe sīhe
 naga-rāyā ceva sāgaram akhobhe |
 caṃde sūre kaṇage
-vasuṃdharā ceva suhuya-huyavahe || ]
+vasuṃdharā ceva suhuya-huyavahe ||]
 
 [jinacaritra §]
 n’atthi ṇaṃ tassa bhagavaṃtassa katthai paḍibaṃdhe. se ya cauvvihe pannatte, taṃ jahā: davvao, khittao, kālao, bhāvao. davvao: sacittācitta-mīsaesu davvesu; khittao: gāme vā nagare vā araṇṇe vā khitte vā khale vā aṃgaṇe vā; kālao: samae vā āvaliyāe vā āṇā-pāṇue vā thove vā khaṇe vā lave vā pakkhe vā muhutte vā ahoratte vā pakkhe vā māse vā uūe vā ayaṇe vā saṃvacchare vā annayare vā dīha-kāla-saṃjoe; bhāvao: kohe vā māṇe vā māyāe vā lobhe vā bhae vā hāse vā pijje vā dose vā kalahe vā abbhakkhāṇe vā pesunne vā para-parivāe vā arai-raī vā māyā-mose vā jāva micchā-daṃsaṇa-salle vā. tassa ṇaṃ bhagavaṃtassa no evaṃ bhavai.

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-042: Bhagīratha's austerities and Brahmā's boon (Bālakāṇḍa 42; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-101 novel tokens (novel-forms.json), 99 known (known-forms.json — reuse their readings and glosses).
+97 novel tokens (novel-forms.json), 103 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

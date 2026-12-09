@@ -41,3 +41,33 @@ Considered and refused:
 - 100.5 note "With these words of Ahriman the tour of hell ends": chapter 101 leads Wirāz out (n234 footnote 5,7, H18's added passage); kept.
 - Every other `w` group was checked against Haug's word: the stroke stands only where he has -ŏ/-ô (lwbʾnʾn', MNWšʾn', zwbʾn', OLEšʾn', ʾbwlt-plmʾn', YBLWNtn', dwš-dyn', slwš-ʾhlwb', ʾtwr' yzdt'). Each settled spelling is used as settled. No changes beyond those above.
 - Advisory: present and plain; only its second sentence was narrowed (above).
+
+## Pass 2
+
+### gloss.json (checked entry by entry against units.json, glossary-base.json and the packet's list of entered forms)
+
+- sipāh · gloss · major · the key was stale: the glosser worked from the pre-review draft, and `t` now has spāh, so spāh had no entry and sipāh matched no word · key and lemma now spāh: "spāh — army, host (noun)".
+- gund · gloss · minor · the entry had no (?) although `l`, `i` and the note mark the word, and it was pinned to this line ("taken from the sense beside sipāh") · "gund (?) — troop, band of soldiers (?) (noun; the reading is doubtful)".
+- mardān · gloss · minor · "man, human being": 'human being' belongs to mardōm, and the base entry for mard is "man" · "mard — man (plural -ān: 'men')".
+- rēšxarīš · gloss · minor · pinned to the line ("taken from the sense with afsōs") · "rēšxarīš (?) — derision, jeering (?) (noun; rēš + xarīš, the reading and sense doubtful)".
+- __broaden__ menēd · gloss · minor · the new reading quoted the line ("pad … menēd 'think on'") · "· present 2 pl., 'you think'; with pad, 'think of'" (old entry whole).
+- __broaden__ drāyīd · gloss · minor · missing: the base entry gives the verb only "with abar", but here it takes ō · added "· with ō, to yammer at someone" (old entry whole).
+- warzēd · gloss · style · -ēd gave only the 2 pl.; it is also the 3 sg. (conventions) · "(present 2 pl., 'you work'; also 3 sg., 'works')".
+- aburd-framān, dušman · gloss · style · the grammar pointed to other entries ("the adjective behind aburd-framānīh", "singular of dušmanān") · cut to the word itself.
+- __broaden__ čim · gloss · style · "čim rāy 'what for, why'" · "čim rāy 'why'", matching `i`.
+- Kept as written: rēškun, purr-marg, gēhān-murnǰēnīdār, afsōs, afsōskarīhā, and the broadening of xwarēd. Lemma, form and grammar are right, nothing is pinned to the line, and no spelling is stated.
+- Coverage by script: every lowercased form of `t` is in glossary-base.json or gloss.json; no gloss or broaden key is missing from the text; t/w group counts are equal in every unit.
+
+### units.json, re-read
+
+- 99.8–99.9 · n · minor · "the next sentence shows that the service is in war" kept the claim pass 1 removed from §99.10 (that these men served in the army) · "the next sentence names their army".
+- 99.8–99.9 · n · style · "būd hēnd 'have been'" against `l` "were" · "'were'".
+- 100.2–100.3 · n · style · "čim rāy, 'what for'" against `l` "why for" · "'for what (reason)'".
+
+### Findings refused
+- Other base entries used here (andar 'toward', kē-šān 'who' with an intransitive verb, šud, hēnd, kand, barēd 3 sg., kunēd 2 pl., ēg-im, hāwand-iz, was): each already covers this part's use; no broadening.
+- `t` and `l` keep the (?) words unmarked in `t` (convention: (?) goes in `l`, `i` and the glossary only). (?) is consistent: hāwand-iz yet/still(?), gund troop(?), rēšxarīš derision/jeering(?).
+- Formulas re-checked against §65.5/§69.5 (question), §56.3/§61.4 (answer) and §55.9 (closing): they match. No phrase of Haug's English remains in `l` or `i`; "Then I saw" is the house formula.
+- 99.4 note "šud hēnd, 'gone are'" against `l` "gone were": the note glosses hēnd literally ('they are'); `l` gives the past sense; kept.
+- `about` "the Evil Spirit himself": a summary, not the translation; kept.
+- Advisory: plain and accurate after pass 1; kept.

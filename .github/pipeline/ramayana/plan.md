@@ -33,7 +33,7 @@
 | ramayana-027 |  |  | published |
 | ramayana-028 |  |  | published |
 | ramayana-029 |  |  | established |
-| ramayana-030 |  |  | todo |
+| ramayana-030 |  |  | established |
 | ramayana-031 |  |  | todo |
 | ramayana-032 |  |  | todo |
 | ramayana-033 |  |  | todo |

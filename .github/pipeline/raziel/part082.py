@@ -1,7 +1,7 @@
 # Sefer Raziel ha-Malakh, Amsterdam 1701: fol. 15b, from "וכנגדן ג׳ חזית הויות" (line 31 of scan p. 30) to
 # "מתפללים ביום" (line 35 of scan p. 30). Three visions of Daniel 7 ("I was looking"); three morning
 # Kedushahs; three daily prayers.
-# Raziel-083 begins after "מתפללים ביום:" (line 36 of scan p. 30).
+# Raziel-083 begins at "והתפלה י״ח ברכות" (line 35 of scan p. 30).
 # t = the print, letter for letter (unpointed), with editor's punctuation; corrections listed in EMEND (none).
 # v = the editor's vocalization, word for word with t; the Aramaic of Daniel is vocalized as in the Bible.
 # Worn lookalike letters (ד/ר, ה/ח) are read by sense; the print's own spellings of the verses are kept.

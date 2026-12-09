@@ -59,6 +59,8 @@ VALUES.update({'LÁ': 'LAL', 'URUDU': 'URUDA', 'KA': 'KA', 'KI': 'KI', 'kat': 'G
 VALUES.update({'NUMUN': 'KUL', 'GÚ': 'GU2', 'GAG': 'KAK', 'GEŠTIN': 'GESHTIN', 'ḫar': 'HAR', 'SAG': 'SAG', 'APIN': 'APIN'})
 VALUES.update({'d': 'AN', 'UTU': 'UD', 'MUŠ': 'MUSH', 'DUGUD': 'DUGUD', 'ZAG': 'ZAG', 'ŠUM': 'TAG', 'PU': 'BU', 'UḪ': 'UH', 'DI': 'DI', 'IN': 'IN', 'AK': 'AK', 'SÚ': 'ZU', 'UTÚL': 'KAM', 'DU': 'DU'})
 VALUES.update({'dam': 'DAM', 'AMAR': 'AMAR', 'ÚZ': 'UZ3', 'SILA₄': 'SILA4', 'MUŠEN': 'HU', 'DÙ': 'KAK', 'ŠI': 'IGI', 'LI': 'LI', 'NU': 'NU', 'GAL': 'GAL'})
+VALUES.update({'IKU': 'GAN2', 'GA': 'GA', 'KIN': 'KIN', 'AG': 'AK', 'DÙG': 'HI', 'ŠEŠ': 'SHESH', 'NIN': 'NIN', 'KID': 'KID', 'ḪUR': 'HAR', 'KÁ': 'KA2', 'SANGA': 'SHID', 'pu': 'BU', 'ḪA': 'HA', 'LA': 'LA', 'AT': 'AD', 'ḪU': 'HU', 'ḪI': 'HI', 'NU': 'NU', 'TI': 'TI', 'IA': 'IA', 'ZA': 'ZA', 'ŠU': 'SHU'})
+VALUES.update({'túl': 'DU6', 'SIMUG': 'SIMUG', 'AŠGAB': 'ASHGAB', 'BAḪAR': 'BAHAR2', 'NAGAR': 'NAGAR', 'TÚG': 'TUG2', 'UŠ': 'USH', 'BAR': 'BAR', 'MI': 'MI', 'AN': 'AN', 'BU': 'BU', 'Ú': 'U2', 'TIM': 'TIM', 'ḪAR': 'HAR', 'KID': 'KID', 'GÉME': 'GEME', 'ZA': 'ZA', 'TUM': 'TUM'})
 
 
 def die(*a):

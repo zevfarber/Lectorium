@@ -195,3 +195,4 @@
 2026-12-09 raziel-193 (scan p. 41 lines 38-40, fol. 21a): 3 units, 41 words; a black sky and a ring round the sun. Raziel-194 starts וכאשר יזרח השמש כמו שעה.
 2026-12-09 raziel-194 (scan p. 41 lines 41-42, fol. 21a): 2 units, 40 words; rain with hail; the setting sun. Raziel-195 starts ואם יבער השמ׳.
 2026-12-09 raziel-195 (scan p. 41 line 42, p. 42 lines 1-4, fol. 21a-21b): 4 units, 67 words; sun sparks, pure brightness, north wind. Raziel-196 starts אם תראה הירח מיום הראשון.
+2026-12-09 raziel-196 (scan p. 42 lines 4-8, fol. 21b): 7 units, 97 words; moon weather signs. Raziel-197 starts כשיהיה הירח.

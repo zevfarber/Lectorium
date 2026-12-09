@@ -37,3 +37,4 @@
 - 2026-12-09 · ramayana-028 · Bālakāṇḍa 28: Rāma learns the withdrawal of the weapons and asks about the hermitage · 25 units · 102 new glossary forms · review: 4 major, 9 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-029 · Bālakāṇḍa 29: The Siddhāśrama and the Dwarf · 32 units · 148 new glossary forms · review: 6 major, 11 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-030 · Bālakāṇḍa 30: The guarding of the sacrifice · 25 units · 114 new glossary forms · review: 6 major, 6 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-031 · Bālakāṇḍa 31: Departure for Mithilā · 26 units · 97 new glossary forms · review: 2 major, 14 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

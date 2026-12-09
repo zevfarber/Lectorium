@@ -7,3 +7,8 @@
   then the Māhātmya. Zev can reorder at any time (it is only the order of parts.json).
 - Repository size: the full Purāṇa's leaves come to about 1 GB of page images (0.86 MB a leaf). They are fetched a few
   parts ahead rather than all at once, so the repository grows with the work.
+- 2026-12-09: the pilot (001) reads सर्वेंप्यस्मदीया (v. with the gaṇas) with an anusvāra; 002–009 read the same glyph as
+  सर्वे (the blob is joined to the e-hook, unlike the free anusvāra dot). Decided meanwhile: सर्वे. 001 to be corrected
+  at its next touch.
+- 2026-12-09: in 002 the print numbers the two halves of one anuṣṭubh separately (vv. 40, 41); 009 v. 24 is a lone
+  half-verse. Kept the edition's numbers; each such block holds its two pādas on two lines (the pin needs two lines).

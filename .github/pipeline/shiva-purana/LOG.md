@@ -5,3 +5,8 @@
 - 2026-12-09: waves 2–9 planned (Zev: carry on to the rest of the Purāṇa after wave 1): 401 more chapters, every chapter of
   the edition, 464 parts in all. Leaf ranges estimated from the OCR colophons. hooks.py handles saṃhitās without khaṇḍas;
   leaves now come by rolling fetch (rolling-fetch.json); r3.py skips a part whose leaves are not here yet.
+- 2026-12-09 (attended push session): 002–009 established from the leaves and pinned (Kumāra 14–18, Satī 26–28), eight
+  readers in parallel; each part's establish-log.md lists its unsure akṣaras and kept misprints. Actual leaves written
+  back to parts.json; the Satī Khaṇḍa estimates ran 2–5 leaves early (ch. 26 is on 246–249, 28 on 252–254) — expect the
+  same drift for 010–024. House reading taken: the blob joined to the hook at the end of सर्वे is not an anusvāra (सर्वे);
+  the pilot 001 reads सर्वेंप्यस्मदीया twice — to be brought in line. 003–009 left established for Run 4's draft firings.

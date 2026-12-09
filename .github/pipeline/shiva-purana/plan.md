@@ -5,14 +5,14 @@
 | part | name | range | status |
 |---|---|---|---|
 | shiva-purana-001 | The birth of Gaṇeśa |  | published |
-| shiva-purana-002 |  |  | todo |
-| shiva-purana-003 |  |  | todo |
-| shiva-purana-004 |  |  | todo |
-| shiva-purana-005 |  |  | todo |
-| shiva-purana-006 |  |  | todo |
-| shiva-purana-007 |  |  | todo |
-| shiva-purana-008 |  |  | todo |
-| shiva-purana-009 |  |  | todo |
+| shiva-purana-002 |  |  | established |
+| shiva-purana-003 |  |  | established |
+| shiva-purana-004 |  |  | established |
+| shiva-purana-005 |  |  | established |
+| shiva-purana-006 |  |  | established |
+| shiva-purana-007 |  |  | established |
+| shiva-purana-008 |  |  | established |
+| shiva-purana-009 |  |  | established |
 | shiva-purana-010 |  |  | todo |
 | shiva-purana-011 |  |  | todo |
 | shiva-purana-012 |  |  | todo |

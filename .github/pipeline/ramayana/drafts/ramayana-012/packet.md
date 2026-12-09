@@ -1,7 +1,7 @@
 # Draft packet — ramayana-012: Daśaratha resolves on the horse-sacrifice (Bālakāṇḍa 12; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-136 novel tokens (novel-forms.json), 25 known (known-forms.json — reuse their readings and glosses).
+46 novel tokens (novel-forms.json), 115 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

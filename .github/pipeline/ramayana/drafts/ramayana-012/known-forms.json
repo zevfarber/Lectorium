@@ -8,6 +8,33 @@
    }
   ]
  },
+ "काले": {
+  "reading": "kāle",
+  "morph": [
+   {
+    "lemma": "kāla",
+    "gloss": "time (loc. sg. m.)"
+   }
+  ]
+ },
+ "राज्ञो": {
+  "reading": "rājñaḥ",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (gen. sg. m.; -aḥ → -o)"
+   }
+  ]
+ },
+ "शिरसा": {
+  "reading": "śirasā",
+  "morph": [
+   {
+    "lemma": "śiras",
+    "gloss": "head (instr. sg. n.: 'with the head')"
+   }
+  ]
+ },
  "तं": {
   "reading": "tam",
   "morph": [
@@ -17,12 +44,43 @@
    }
   ]
  },
+ "विप्रं": {
+  "reading": "vipram",
+  "morph": [
+   {
+    "lemma": "vipra",
+    "gloss": "brahmin (acc. sg. m.)"
+   }
+  ]
+ },
+ "वरयामास": {
+  "reading": "varayām āsa",
+  "morph": [
+   {
+    "lemma": "vṛ",
+    "gloss": "chose, sought (causative; periphrastic perfect, 3 sg.: varayām + āsa)"
+   }
+  ]
+ },
  "वै": {
   "reading": "vai",
   "morph": [
    {
     "lemma": "vai",
     "gloss": "indeed (particle of emphasis)"
+   }
+  ]
+ },
+ "तथेति": {
+  "reading": "tathā iti",
+  "morph": [
+   {
+    "lemma": "tathā",
+    "gloss": "so, thus: 'so be it' (-ā + i- → -e-)"
+   },
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes the quoted assent)"
    }
   ]
  },
@@ -44,12 +102,39 @@
    }
   ]
  },
+ "संभाराः": {
+  "reading": "saṃbhārāḥ",
+  "morph": [
+   {
+    "lemma": "saṃbhāra",
+    "gloss": "materials, requisites, equipment, esp. for a sacrifice (nom. pl. m.)"
+   }
+  ]
+ },
+ "संभ्रियन्तां": {
+  "reading": "saṃbhriyantām",
+  "morph": [
+   {
+    "lemma": "sam-bhṛ",
+    "gloss": "let them be gathered (passive imperative, 3 pl.)"
+   }
+  ]
+ },
  "ते": {
   "reading": "te",
   "morph": [
    {
     "lemma": "tvad",
-    "gloss": "from you, your (enclitic gen./dat. sg.)"
+    "gloss": "to you, of you, your (enclitic gen./dat. sg.) · they (nom. pl. m. of tad)"
+   }
+  ]
+ },
+ "विमुच्यताम्": {
+  "reading": "vimucyatām",
+  "morph": [
+   {
+    "lemma": "vi-muc",
+    "gloss": "let it be released, set loose (passive imperative, 3 sg.)"
    }
   ]
  },
@@ -59,6 +144,156 @@
    {
     "lemma": "tatas",
     "gloss": "then (-aḥ → -o)"
+   }
+  ]
+ },
+ "सुमन्त्रं": {
+  "reading": "sumantram",
+  "morph": [
+   {
+    "lemma": "Sumantra",
+    "gloss": "Sumantra, the king's minister and charioteer; 'of good counsel' (acc. sg.)"
+   }
+  ]
+ },
+ "मन्त्रिसत्तमम्": {
+  "reading": "mantri-sattamam",
+  "morph": [
+   {
+    "lemma": "mantrin",
+    "gloss": "minister (first member)"
+   },
+   {
+    "lemma": "sattama",
+    "gloss": "best, most excellent (superlative of sat; acc. sg. m.: 'best of ministers')"
+   }
+  ]
+ },
+ "सुयज्ञं": {
+  "reading": "suyajñam",
+  "morph": [
+   {
+    "lemma": "Suyajña",
+    "gloss": "Suyajña, a priest of Daśaratha; 'of good sacrifice' (acc. sg.)"
+   }
+  ]
+ },
+ "वामदेवं": {
+  "reading": "vāmadevam",
+  "morph": [
+   {
+    "lemma": "Vāmadeva",
+    "gloss": "Vāmadeva, a Vedic seer and priest of the Ikṣvākus (acc. sg.)"
+   }
+  ]
+ },
+ "जाबालिमथ": {
+  "reading": "jābālim atha",
+  "morph": [
+   {
+    "lemma": "Jābāli",
+    "gloss": "Jābāli, a brahmin priest (acc. sg.)"
+   },
+   {
+    "lemma": "atha",
+    "gloss": "then, and (particle)"
+   }
+  ]
+ },
+ "काश्यपम्": {
+  "reading": "kāśyapam",
+  "morph": [
+   {
+    "lemma": "Kāśyapa",
+    "gloss": "Kāśyapa, 'of Kaśyapa's line', a brahmin priest (acc. sg.)"
+   }
+  ]
+ },
+ "पुरोहितं": {
+  "reading": "purohitam",
+  "morph": [
+   {
+    "lemma": "purohita",
+    "gloss": "house priest, 'one placed in front' (acc. sg. m.)"
+   }
+  ]
+ },
+ "वसिष्ठं": {
+  "reading": "vasiṣṭham",
+  "morph": [
+   {
+    "lemma": "Vasiṣṭha",
+    "gloss": "Vasiṣṭha, the great seer and family priest of the Ikṣvākus; 'most excellent' (acc. sg.)"
+   }
+  ]
+ },
+ "ये": {
+  "reading": "ye",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "who, which (nom. pl. m.)"
+   }
+  ]
+ },
+ "सुमन्त्रस्त्वरितं": {
+  "reading": "sumantraḥ tvaritam",
+  "morph": [
+   {
+    "lemma": "Sumantra",
+    "gloss": "Sumantra, the king's minister and charioteer (nom. sg.; -aḥ + t- → -as t-)"
+   },
+   {
+    "lemma": "tvarita",
+    "gloss": "quickly (past participle tvarita 'hurried', acc. sg. n. as adverb)"
+   }
+  ]
+ },
+ "गत्वा": {
+  "reading": "gatvā",
+  "morph": [
+   {
+    "lemma": "gam",
+    "gloss": "having gone (absolutive)"
+   }
+  ]
+ },
+ "त्वरितविक्रमः": {
+  "reading": "tvarita-vikramaḥ",
+  "morph": [
+   {
+    "lemma": "tvarita",
+    "gloss": "quick, hurried (first member)"
+   },
+   {
+    "lemma": "vikrama",
+    "gloss": "stride, step (nom. sg. m.: 'of quick stride', bahuvrīhi)"
+   }
+  ]
+ },
+ "समानयत्स": {
+  "reading": "samānayat saḥ",
+  "morph": [
+   {
+    "lemma": "sam-ā-nī",
+    "gloss": "brought together (imperfect, 3 sg.; -t + s- joined)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "he (nom. sg. m.)"
+   }
+  ]
+ },
+ "तान्पूजयित्वा": {
+  "reading": "tān pūjayitvā",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "them (acc. pl. m.)"
+   },
+   {
+    "lemma": "pūj",
+    "gloss": "having honoured (absolutive; pūj is a tenth-class root, stem pūjaya-, hence -ayitvā)"
    }
   ]
  },
@@ -72,6 +307,45 @@
    {
     "lemma": "ātman",
     "gloss": "self, soul (nom. sg. m.: 'whose self is dharma', righteous)"
+   }
+  ]
+ },
+ "राजा": {
+  "reading": "rājā",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (nom. sg. m.)"
+   }
+  ]
+ },
+ "दशरथस्तदा": {
+  "reading": "daśarathaḥ tadā",
+  "morph": [
+   {
+    "lemma": "Daśaratha",
+    "gloss": "Daśaratha, king of Ayodhyā; 'ten chariots' (nom. sg.; -aḥ + t- → -as t-)"
+   },
+   {
+    "lemma": "tadā",
+    "gloss": "then"
+   }
+  ]
+ },
+ "धर्मार्थसहितं": {
+  "reading": "dharma-artha-sahitam",
+  "morph": [
+   {
+    "lemma": "dharma",
+    "gloss": "right, duty (first member)"
+   },
+   {
+    "lemma": "artha",
+    "gloss": "profit, worldly good (member)"
+   },
+   {
+    "lemma": "sahita",
+    "gloss": "joined with, accompanied by (acc. sg. n.: 'joined with right and profit')"
    }
   ]
  },
@@ -97,6 +371,163 @@
    }
   ]
  },
+ "लालप्यमानस्य": {
+  "reading": "lālapyamānasya",
+  "morph": [
+   {
+    "lemma": "lap",
+    "gloss": "lamenting again and again (middle present participle of the intensive, gen. sg. m.)"
+   }
+  ]
+ },
+ "पुत्रार्थं": {
+  "reading": "putra-artham",
+  "morph": [
+   {
+    "lemma": "putra",
+    "gloss": "son (first member)"
+   },
+   {
+    "lemma": "artha",
+    "gloss": "purpose, sake (acc. sg. n. as adverb: 'for the sake of a son')"
+   }
+  ]
+ },
+ "नास्ति": {
+  "reading": "na asti",
+  "morph": [
+   {
+    "lemma": "na",
+    "gloss": "not (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "as",
+    "gloss": "there is, is (present, 3 sg.)"
+   }
+  ]
+ },
+ "सुखम्": {
+  "reading": "sukham",
+  "morph": [
+   {
+    "lemma": "sukha",
+    "gloss": "happiness, ease (nom. sg. n.)"
+   }
+  ]
+ },
+ "तदर्थं": {
+  "reading": "tad-artham",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "that (first member; -d + a- joined)"
+   },
+   {
+    "lemma": "artha",
+    "gloss": "purpose (acc. sg. n. as adverb: 'for that purpose')"
+   }
+  ]
+ },
+ "हयमेधेन": {
+  "reading": "haya-medhena",
+  "morph": [
+   {
+    "lemma": "haya",
+    "gloss": "horse (first member)"
+   },
+   {
+    "lemma": "medha",
+    "gloss": "sacrifice (instr. sg. m.: 'with the horse-sacrifice', the aśvamedha)"
+   }
+  ]
+ },
+ "यक्ष्यामीति": {
+  "reading": "yakṣyāmi iti",
+  "morph": [
+   {
+    "lemma": "yaj",
+    "gloss": "I will sacrifice (future, 1 sg.)"
+   },
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes the quoted intention; -i + i- → -ī-)"
+   }
+  ]
+ },
+ "मतिर्मम": {
+  "reading": "matiḥ mama",
+  "morph": [
+   {
+    "lemma": "mati",
+    "gloss": "thought, resolve (nom. sg. f.; -iḥ + m- → -ir m-)"
+   },
+   {
+    "lemma": "mad",
+    "gloss": "my, of me (gen. sg.)"
+   }
+  ]
+ },
+ "तदहं": {
+  "reading": "tat aham",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "therefore, so (n. nom./acc. used as adverb; -t + a- → -d a-)"
+   },
+   {
+    "lemma": "aham",
+    "gloss": "I (nom. sg.)"
+   }
+  ]
+ },
+ "यष्टुमिच्छामि": {
+  "reading": "yaṣṭum icchāmi",
+  "morph": [
+   {
+    "lemma": "yaj",
+    "gloss": "to sacrifice (infinitive)"
+   },
+   {
+    "lemma": "iṣ",
+    "gloss": "I wish (present, 1 sg.)"
+   }
+  ]
+ },
+ "शास्त्रदृष्टेन": {
+  "reading": "śāstra-dṛṣṭena",
+  "morph": [
+   {
+    "lemma": "śāstra",
+    "gloss": "treatise, scripture, rule (first member)"
+   },
+   {
+    "lemma": "dṛś",
+    "gloss": "seen (past participle dṛṣṭa; instr. sg. m.: 'seen in the scriptures', prescribed)"
+   }
+  ]
+ },
+ "कर्मणा": {
+  "reading": "karmaṇā",
+  "morph": [
+   {
+    "lemma": "karman",
+    "gloss": "deed, act (instr. sg. n.: 'by the deed')"
+   }
+  ]
+ },
+ "साध्विति": {
+  "reading": "sādhu iti",
+  "morph": [
+   {
+    "lemma": "sādhu",
+    "gloss": "good! well said! (exclamation; -u + i- → -v i-)"
+   },
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes the quoted word)"
+   }
+  ]
+ },
  "तद्वाक्यं": {
   "reading": "tat vākyam",
   "morph": [
@@ -110,6 +541,37 @@
    }
   ]
  },
+ "ब्राह्मणाः": {
+  "reading": "brāhmaṇāḥ",
+  "morph": [
+   {
+    "lemma": "brāhmaṇa",
+    "gloss": "brahmin, member of the priestly class (nom. pl. m.)"
+   }
+  ]
+ },
+ "प्रत्यपूजयन्": {
+  "reading": "prati-apūjayan",
+  "morph": [
+   {
+    "lemma": "prati-pūj",
+    "gloss": "they honoured in return, welcomed, approved (imperfect, 3 pl.; tenth-class stem pūjaya-)"
+   }
+  ]
+ },
+ "वसिष्ठप्रमुखाः": {
+  "reading": "vasiṣṭha-pramukhāḥ",
+  "morph": [
+   {
+    "lemma": "Vasiṣṭha",
+    "gloss": "Vasiṣṭha, the great seer and family priest (first member)"
+   },
+   {
+    "lemma": "pramukha",
+    "gloss": "chief, at the head (nom. pl. m.: 'with Vasiṣṭha at their head', bahuvrīhi)"
+   }
+  ]
+ },
  "सर्वे": {
   "reading": "sarve",
   "morph": [
@@ -119,12 +581,70 @@
    }
   ]
  },
+ "पार्थिवस्य": {
+  "reading": "pārthivasya",
+  "morph": [
+   {
+    "lemma": "pārthiva",
+    "gloss": "king, lord of the earth (gen. sg. m.)"
+   }
+  ]
+ },
+ "मुखाच्च्युतम्": {
+  "reading": "mukhāt cyutam",
+  "morph": [
+   {
+    "lemma": "mukha",
+    "gloss": "mouth (abl. sg. n.; -t + c- → -c c-)"
+   },
+   {
+    "lemma": "cyu",
+    "gloss": "fallen, dropped (past participle cyuta; nom./acc. sg. n.)"
+   }
+  ]
+ },
  "तदा": {
   "reading": "tadā",
   "morph": [
    {
     "lemma": "tadā",
     "gloss": "then"
+   }
+  ]
+ },
+ "सर्वथा": {
+  "reading": "sarvathā",
+  "morph": [
+   {
+    "lemma": "sarvathā",
+    "gloss": "in every way, surely (adverb)"
+   }
+  ]
+ },
+ "प्राप्स्यसे": {
+  "reading": "prāpsyase",
+  "morph": [
+   {
+    "lemma": "pra-āp",
+    "gloss": "you will obtain (future, 2 sg. middle)"
+   }
+  ]
+ },
+ "यस्य": {
+  "reading": "yasya",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "of whom, whose (gen. sg. m./n.); yasya te 'you, whose …' often gives a reason: 'since you …'"
+   }
+  ]
+ },
+ "धार्मिकी": {
+  "reading": "dhārmikī",
+  "morph": [
+   {
+    "lemma": "dhārmika",
+    "gloss": "righteous, pious (nom. sg. f.)"
    }
   ]
  },
@@ -138,6 +658,23 @@
    {
     "lemma": "idam",
     "gloss": "this (nom. sg. f. iyam)"
+   }
+  ]
+ },
+ "पुत्रार्थमागता": {
+  "reading": "putra-artham āgatā",
+  "morph": [
+   {
+    "lemma": "putra",
+    "gloss": "son (first member)"
+   },
+   {
+    "lemma": "artha",
+    "gloss": "purpose, sake (acc. sg. n. as adverb: 'for the sake of sons')"
+   },
+   {
+    "lemma": "ā-gam",
+    "gloss": "come, arrived (past participle āgata; nom. sg. f.)"
    }
   ]
  },
@@ -159,12 +696,115 @@
    }
   ]
  },
+ "अमात्यांश्चाब्रवीद्राजा": {
+  "reading": "amātyān ca abravīt rājā",
+  "morph": [
+   {
+    "lemma": "amātya",
+    "gloss": "minister, companion at home (acc. pl. m.; -n + c- → -ṃś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "brū",
+    "gloss": "said (imperfect, 3 sg.; -t + r- → -d r-)"
+   },
+   {
+    "lemma": "rājan",
+    "gloss": "king (nom. sg. m.)"
+   }
+  ]
+ },
+ "गुरूणां": {
+  "reading": "gurūṇām",
+  "morph": [
+   {
+    "lemma": "guru",
+    "gloss": "teacher, elder (gen. pl. m.)"
+   }
+  ]
+ },
  "मे": {
   "reading": "me",
   "morph": [
    {
     "lemma": "mad",
-    "gloss": "from me, of me (enclitic gen./dat. sg.)"
+    "gloss": "to me, of me, my (enclitic gen./dat. sg.)"
+   }
+  ]
+ },
+ "समर्थाधिष्ठितश्चाश्वः": {
+  "reading": "samartha-adhiṣṭhitaḥ ca aśvaḥ",
+  "morph": [
+   {
+    "lemma": "samartha",
+    "gloss": "able, capable (first member)"
+   },
+   {
+    "lemma": "adhi-sthā",
+    "gloss": "guarded, presided over (past participle adhiṣṭhita; nom. sg. m.: 'guarded by able men')"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-aḥ + c- → -aś c-)"
+   },
+   {
+    "lemma": "aśva",
+    "gloss": "horse (nom. sg. m.)"
+   }
+  ]
+ },
+ "सोपाध्यायो": {
+  "reading": "sa-upādhyāyaḥ",
+  "morph": [
+   {
+    "lemma": "sa",
+    "gloss": "with (first member)"
+   },
+   {
+    "lemma": "upādhyāya",
+    "gloss": "teacher, priest who instructs (nom. sg. m.: 'with a priest/teacher'; -aḥ before voiced sound → -o)"
+   }
+  ]
+ },
+ "तीरे": {
+  "reading": "tīre",
+  "morph": [
+   {
+    "lemma": "tīra",
+    "gloss": "bank, shore (loc. sg. n.)"
+   }
+  ]
+ },
+ "शान्तयश्चाभिवर्धन्तां": {
+  "reading": "śāntayaḥ ca abhivardhantām",
+  "morph": [
+   {
+    "lemma": "śānti",
+    "gloss": "pacification, rite that wards off harm (nom. pl. f.; -aḥ + c- → -aś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "abhi-vṛdh",
+    "gloss": "let them increase, be multiplied (imperative, 3 pl. middle)"
+   }
+  ]
+ },
+ "यथाकल्पं": {
+  "reading": "yathā-kalpam",
+  "morph": [
+   {
+    "lemma": "yathā",
+    "gloss": "according to (first member)"
+   },
+   {
+    "lemma": "kalpa",
+    "gloss": "ritual ordinance, manual of rites (indeclinable compound in -am: 'as the ordinance prescribes')"
    }
   ]
  },
@@ -181,12 +821,390 @@
    }
   ]
  },
+ "शक्यः": {
+  "reading": "śakyaḥ",
+  "morph": [
+   {
+    "lemma": "śakya",
+    "gloss": "possible, able to be done (gerundive of śak; nom. sg. m.)"
+   }
+  ]
+ },
+ "कर्तुमयं": {
+  "reading": "kartum ayam",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "to do, to perform (infinitive)"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "this (nom. sg. m.)"
+   }
+  ]
+ },
+ "यज्ञः": {
+  "reading": "yajñaḥ",
+  "morph": [
+   {
+    "lemma": "yajña",
+    "gloss": "sacrifice (nom. sg. m.)"
+   }
+  ]
+ },
+ "सर्वेणापि": {
+  "reading": "sarveṇa api",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "any, every (instr. sg. m.; -a + a- → -ā-)"
+   },
+   {
+    "lemma": "api",
+    "gloss": "even, also (sarveṇa api 'by anyone at all')"
+   }
+  ]
+ },
+ "महीक्षिता": {
+  "reading": "mahī-kṣitā",
+  "morph": [
+   {
+    "lemma": "mahī",
+    "gloss": "earth (first member)"
+   },
+   {
+    "lemma": "kṣit",
+    "gloss": "ruler, dweller (instr. sg. m.: 'earth-ruler', king; by a king)"
+   }
+  ]
+ },
+ "नापराधो": {
+  "reading": "na aparādhaḥ",
+  "morph": [
+   {
+    "lemma": "na",
+    "gloss": "not (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "aparādha",
+    "gloss": "fault, offence, error (nom. sg. m.; -aḥ before a voiced sound → -o)"
+   }
+  ]
+ },
+ "भवेत्कष्टो": {
+  "reading": "bhavet kaṣṭaḥ",
+  "morph": [
+   {
+    "lemma": "bhū",
+    "gloss": "may be, should occur (optative, 3 sg.; -t + k- joined)"
+   },
+   {
+    "lemma": "kaṣṭa",
+    "gloss": "grievous, bad, serious (nom. sg. m.; -aḥ → -o before voiced sound)"
+   }
+  ]
+ },
+ "छिद्रं": {
+  "reading": "chidram",
+  "morph": [
+   {
+    "lemma": "chidra",
+    "gloss": "hole, flaw, weak point (acc. sg. n.)"
+   }
+  ]
+ },
+ "हि": {
+  "reading": "hi",
+  "morph": [
+   {
+    "lemma": "hi",
+    "gloss": "for, indeed (particle)"
+   }
+  ]
+ },
+ "मृगयन्तेऽत्र": {
+  "reading": "mṛgayante atra",
+  "morph": [
+   {
+    "lemma": "mṛg",
+    "gloss": "they seek, hunt (present, 3 pl. middle, denominative from mṛga)"
+   },
+   {
+    "lemma": "atra",
+    "gloss": "here (-e + a- → -e 'a-)"
+   }
+  ]
+ },
+ "विद्वांसो": {
+  "reading": "vidvāṃsaḥ",
+  "morph": [
+   {
+    "lemma": "vidvas",
+    "gloss": "learned, knowing (perfect participle of vid; nom. pl. m.; -aḥ before a voiced sound → -o)"
+   }
+  ]
+ },
+ "ब्रह्मराक्षसाः": {
+  "reading": "brahma-rākṣasāḥ",
+  "morph": [
+   {
+    "lemma": "brahman",
+    "gloss": "brahmin, sacred knowledge (first member)"
+   },
+   {
+    "lemma": "rākṣasa",
+    "gloss": "demon (nom. pl. m.: 'brahmin-demons', ghosts of learned brahmins who died unfulfilled)"
+   }
+  ]
+ },
+ "यज्ञस्य": {
+  "reading": "yajñasya",
+  "morph": [
+   {
+    "lemma": "yajña",
+    "gloss": "sacrifice (gen. sg. m.)"
+   }
+  ]
+ },
+ "सद्यः": {
+  "reading": "sadyaḥ",
+  "morph": [
+   {
+    "lemma": "sadyas",
+    "gloss": "at once, immediately (adverb)"
+   }
+  ]
+ },
+ "कर्ता": {
+  "reading": "kartā",
+  "morph": [
+   {
+    "lemma": "kartṛ",
+    "gloss": "doer, performer (nom. sg. m.: 'the one who performs it')"
+   }
+  ]
+ },
+ "विनश्यति": {
+  "reading": "vinaśyati",
+  "morph": [
+   {
+    "lemma": "vi-naś",
+    "gloss": "perishes, is destroyed (present, 3 sg.)"
+   }
+  ]
+ },
+ "तद्यथा": {
+  "reading": "tat yathā",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "therefore, so (n. as adverb; -t + y- → -d y-)"
+   },
+   {
+    "lemma": "yathā",
+    "gloss": "as, so that (tadyathā 'so that, in such a way that')"
+   }
+  ]
+ },
+ "विधिपूर्वं": {
+  "reading": "vidhi-pūrvam",
+  "morph": [
+   {
+    "lemma": "vidhi",
+    "gloss": "rule, ordinance (first member)"
+   },
+   {
+    "lemma": "pūrva",
+    "gloss": "preceded by, in accordance with (acc. sg. n. as adverb: 'according to rule')"
+   }
+  ]
+ },
+ "क्रतुरेष": {
+  "reading": "kratuḥ eṣaḥ",
+  "morph": [
+   {
+    "lemma": "kratu",
+    "gloss": "sacrifice, rite (nom. sg. m.; -uḥ + e- → -ur e-)"
+   },
+   {
+    "lemma": "etad",
+    "gloss": "this (nom. sg. m.; eṣaḥ → eṣa before a consonant)"
+   }
+  ]
+ },
+ "समाप्यते": {
+  "reading": "samāpyate",
+  "morph": [
+   {
+    "lemma": "sam-āp",
+    "gloss": "is completed, is carried through (passive present, 3 sg.)"
+   }
+  ]
+ },
  "तथा": {
   "reading": "tathā",
   "morph": [
    {
     "lemma": "tathā",
     "gloss": "so, thus; and"
+   }
+  ]
+ },
+ "विधानं": {
+  "reading": "vidhānam",
+  "morph": [
+   {
+    "lemma": "vidhāna",
+    "gloss": "rule, arrangement, prescribed procedure (nom./acc. sg. n.)"
+   }
+  ]
+ },
+ "क्रियतां": {
+  "reading": "kriyatām",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "let it be done (passive imperative, 3 sg.)"
+   }
+  ]
+ },
+ "समर्थाः": {
+  "reading": "samarthāḥ",
+  "morph": [
+   {
+    "lemma": "samartha",
+    "gloss": "able, competent (nom./voc. pl. m.: 'you who are able')"
+   }
+  ]
+ },
+ "करणेष्विह": {
+  "reading": "karaṇeṣu iha",
+  "morph": [
+   {
+    "lemma": "karaṇa",
+    "gloss": "doing, work, instrument (loc. pl. n.: 'in the tasks')"
+   },
+   {
+    "lemma": "iha",
+    "gloss": "here (-u + i- → -v i-)"
+   }
+  ]
+ },
+ "मन्त्रिणः": {
+  "reading": "mantriṇaḥ",
+  "morph": [
+   {
+    "lemma": "mantrin",
+    "gloss": "minister, counsellor (nom. pl. m.)"
+   }
+  ]
+ },
+ "पार्थिवेन्द्रस्य": {
+  "reading": "pārthiva-indrasya",
+  "morph": [
+   {
+    "lemma": "pārthiva",
+    "gloss": "king (first member)"
+   },
+   {
+    "lemma": "indra",
+    "gloss": "chief, lord (gen. sg. m.: 'of the chief of kings')"
+   }
+  ]
+ },
+ "द्विजास्ते": {
+  "reading": "dvijāḥ te",
+  "morph": [
+   {
+    "lemma": "dvija",
+    "gloss": "twice-born, brahmin (nom. pl. m.; -āḥ + t- → -ās t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "those (nom. pl. m.)"
+   }
+  ]
+ },
+ "अनुज्ञातास्ततः": {
+  "reading": "anujñātāḥ tataḥ",
+  "morph": [
+   {
+    "lemma": "anu-jñā",
+    "gloss": "permitted, given leave (past participle anujñāta; nom. pl. m.; -āḥ + t- → -ās t-)"
+   },
+   {
+    "lemma": "tatas",
+    "gloss": "then, from there"
+   }
+  ]
+ },
+ "पुनर्जग्मुर्यथागतम्": {
+  "reading": "punaḥ jagmuḥ yathā-āgatam",
+  "morph": [
+   {
+    "lemma": "punar",
+    "gloss": "again, back"
+   },
+   {
+    "lemma": "gam",
+    "gloss": "they went (perfect, 3 pl.)"
+   },
+   {
+    "lemma": "yathā",
+    "gloss": "as (first member)"
+   },
+   {
+    "lemma": "āgata",
+    "gloss": "come (past participle of ā-gam; acc. sg. n. as adverb: 'the way they had come')"
+   }
+  ]
+ },
+ "विसर्जयित्वा": {
+  "reading": "visarjayitvā",
+  "morph": [
+   {
+    "lemma": "vi-sṛj",
+    "gloss": "having dismissed, sent away (absolutive of the causative)"
+   }
+  ]
+ },
+ "स्वं": {
+  "reading": "svam",
+  "morph": [
+   {
+    "lemma": "sva",
+    "gloss": "own, his own (acc. sg. n.)"
+   }
+  ]
+ },
+ "वेश्म": {
+  "reading": "veśma",
+  "morph": [
+   {
+    "lemma": "veśman",
+    "gloss": "house, palace (acc. sg. n.)"
+   }
+  ]
+ },
+ "प्रविवेश": {
+  "reading": "praviveśa",
+  "morph": [
+   {
+    "lemma": "pra-viś",
+    "gloss": "entered (perfect, 3 sg.)"
+   }
+  ]
+ },
+ "महाद्युतिः": {
+  "reading": "mahā-dyutiḥ",
+  "morph": [
+   {
+    "lemma": "mahat",
+    "gloss": "great (mahā- in compounds)"
+   },
+   {
+    "lemma": "dyuti",
+    "gloss": "radiance, splendour (nom. sg. m. in this bahuvrīhi: 'whose radiance is great')"
    }
   ]
  },

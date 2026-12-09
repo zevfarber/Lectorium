@@ -1,7 +1,7 @@
 # Draft packet — ramayana-078: Daśaratha resolves to make Rāma heir-apparent (Ayodhyākāṇḍa 1; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-237 novel tokens (novel-forms.json), 121 known (known-forms.json — reuse their readings and glosses).
+235 novel tokens (novel-forms.json), 123 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-079: Daśaratha proposes Rāma as heir; the assembly praises Rāma (Ayodhyākāṇḍa 2; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-253 novel tokens (novel-forms.json), 155 known (known-forms.json — reuse their readings and glosses).
+252 novel tokens (novel-forms.json), 156 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

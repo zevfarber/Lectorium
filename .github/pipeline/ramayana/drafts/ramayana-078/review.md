@@ -29,3 +29,29 @@
 - 31 genitive of agent with saṃmata; 37 mattaḥ ablative; 42 divi + antarikṣe; 49 s → ṣ: all correct.
 - Locative absolute explained in full at 35 and nudged at 48: acceptable density.
 - No feminine ṛ-stem acc. pl. occurs in this sarga.
+
+## Pass 2
+
+### Changes
+- gloss समानिनाय · reading · major · IAST misspelt "samāninaya" · "samānināya".
+- gloss शोकापनुदमात्मनः · apanuda · major · labelled acc. sg. m.; it agrees with saṃpriyatvam (neuter), as the unit note says · acc. sg. n., agreement named.
+- gloss पूर्णचन्द्राननस्याथ · ānana · major · labelled gen. sg. n.; the bahuvrīhi agrees with rāmasya · gen. sg. m. at the end of a bahuvrīhi.
+- gloss महत्स्वर्गफलं · reading/mahat/phala · major · mahat given as a compound first member (that would be mahā-), phala as acc. though the editor's construction (and the unit's l) make it the subject · reading "mahat svarga-phalam"; mahat nom./acc. sg. n. agreeing with svargaphalam; phala nom./acc., here nominative.
+- gloss नित्यमस्त्रयोग्यान्तरेष्वपि · reading/antara · minor · "yogya-" and "yogya + antara" for the feminine yogyā · "yogyā-", "yogyā + antara"; -u + a- → -v a- added.
+- gloss महाराजो · rājan · minor · "nom. sg. m. at the end of a compound" hid that mahārāja is an a-stem · stated rājan → rāja- in the compound.
+- gloss यथास्वर्गमवाप्नुयाम् · reading/yathā/svarga · minor · split as two words though printed and treated in the unit as one · "yathā-svargam", glosses adjusted.
+- gloss मातुलकुलं · kula · style · sandhi note truncated ("-m") · "-m → anusvāra before bh-".
+- 1 · n · minor · said Yudhājit "came to Ayodhyā" to take Bharata; in Bālakāṇḍa 73 (073 śl. 4–5) he went to Ayodhyā, found the king gone, and followed him to Mithilā · reworded.
+- 21 · n · minor · "satya-vāg ṛjuḥ: -k becomes -g" did not say where the k comes from · named satya-vāc as a bahuvrīhi, c → k in final position → g before a vowel.
+
+### Considered and refused
+- about: book summary (two boons, fourteen years, Daśaratha's death, Bharata ruling in Rāma's name) and sarga summary accurate; kept.
+- 46 n "the Kekaya king is Bharata's grandfather": supported by 073 śl. 3–4 (Yudhājit is the Kekaya king's son); kept.
+- 7 n Bālakāṇḍa 15 gods' request to Viṣṇu: verified (015, 016 opening). 41 n Nārada's summary: verified (001 śl. 20–21).
+- 2 n "Kekaya country famed for horses": general, hedged within an admitted uncertainty; kept.
+- 3 smaratām augmentless impf. 3 du. / ipv. identical; 12 āsta impf. mid.; 33 akāmayata, 41 amanyata impf. mid.; 4, 32, 42, 43 perfects (sasmāra, viruruce, saṃcacakṣe, bubudhe): all correct in units and gloss.
+- Vṛddhi wording (śraiṣṭhya, vaihārika, kṣātra, pārthiva, jānapada, laukika): correct in units and gloss.
+- Bahuvrīhi agreement in gloss (kulocitamati, dṛḍhabhakti, satyavāc, vṛddhikāma, labdhamāna): nom. sg. m. agreeing with Rāma/the kings; correct.
+- प्रोषितौ "nom./acc. du.", शचीपतेः "abl./gen.", वसुधायाः/मेदिन्याः "gen.; also abl.": ambiguity labels correct; context settles them in the units.
+- वाचस्पतिर्यथा reading "vācaḥ-patiḥ" vs dhanus-/bahiḥ- spellings elsewhere: cosmetic; kept.
+- Every other gloss entry checked against form and sandhi (visarga, -as → -o, -n doubling, ñ before ś, anusvāra before consonants): no further errors.

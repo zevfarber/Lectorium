@@ -1,7 +1,7 @@
 # Draft packet — ramayana-072: The betrothal of the four brothers and Daśaratha's gift of cows (Bālakāṇḍa 72; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-98 novel tokens (novel-forms.json), 110 known (known-forms.json — reuse their readings and glosses).
+95 novel tokens (novel-forms.json), 113 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

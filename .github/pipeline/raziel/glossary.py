@@ -11128,4 +11128,10 @@ G = {
 "זכרי": "זִכְרִי — my remembrance",
 "לדר": "לְדֹר — to generation (old spelling of לדור)",
 "דר": "דֹּר — generation (old spelling of דור)",
+"חתם": "חָתַם — sealed",
+"תחלתו": "תְּחִלָּתוֹ — its beginning",
+"וסופו": "וְסוֹפוֹ — and its end",
+"כד״ל": "כִּדְלְעֵיל — as above (short for כדלעיל)",
+"שמקדשי׳": "שֶׁמְּקַדְּשִׁים — that sanctify, written short",
+"לרבות": "לְרַבּוֹת — to include, to add",
 }

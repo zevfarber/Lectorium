@@ -1,0 +1,12 @@
+# raziel-307: scan p. 55 lines 30-32 (fol. 28a). The seventy-two names explained, ending: Mom, the seventy-second name. Vowels of the name as read in part 263.
+EMEND = []
+U = [
+# 1
+("מום: מורה כי חתם בשני פועלי׳ אשר בהם, והם הכל; ועזאב״ה: כי תחלתו וסופו בכח רחמי׳, כד״ל, כי כל אחד כלול בששה קצוות שמקדשי׳ תמיד, הם שני פועלים, כח שאמר את השמים לרבות ואת הארץ לרבות; וחבורו מורה כך, וציורו חמשה, הכלול בו הכל וכל בו.",
+ "מוֹם מוֹרֶה כִּי חָתַם בִּשְׁנֵי פּוֹעֲלִים אֲשֶׁר בָּהֶם וְהֵם הַכֹּל וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא כִּי תְּחִלָּתוֹ וְסוֹפוֹ בְּכֹחַ רַחֲמִים כִּדְלְעֵיל כִּי כָּל אֶחָד כָּלוּל בְּשִׁשָּׁה קְצָווֹת שֶׁמְּקַדְּשִׁים תָּמִיד הֵם שְׁנֵי פּוֹעֲלִים כֹּחַ שֶׁאָמַר אֶת הַשָּׁמַיִם לְרַבּוֹת וְאֶת הָאָרֶץ לְרַבּוֹת וְחִבּוּרוֹ מוֹרֶה כָּךְ וְצִיּוּרוֹ חֲמִשָּׁה הַכָּלוּל בּוֹ הַכֹּל וְכֹל בּוֹ",
+ "Mom: moreh ki chatam bi-shnei po'alim asher bahem, ve-hem ha-kol; ve-al-ze-amar-barukh-hu: ki techillato ve-sofo be-khoach rachamim, ki-dle'eil, ki kol echad kalul be-shisha ketsavot she-mekaddeshim tamid, hem shenei po'alim, koach she-amar et ha-shamayim lerabbot ve-et ha-arets lerabbot; ve-chibburo moreh kakh, ve-tsiyyuro chamisha, ha-kalul bo ha-kol ve-khol bo.",
+ "Mom: it points that he sealed with two workers that are in them, and they are everything; and of this he said, blessed be he: for its beginning and its end are in the power of mercies, as above, for each one is included in six ends that sanctify always, they are two workers, the power that said: the heavens, to include, and the earth, to include; and its joining points so, and its form is five, in which everything is included, and all in it.",
+ "Mom, the last of the seventy-two, points to the seal set with two workings in which everything is contained. Of this it is said, blessed be he: its beginning and its end are in the power of mercy, as said above, for each is contained in the six directions that sanctify always; these are the two workings, the power behind 'the heavens' and 'the earth', each word including more. Its make-up points the same way, and its form is five, containing everything, and everything is in it.",
+ "'את השמים, to include ...; ואת הארץ, to include ...' is the rabbinic reading of Genesis 1:1 (Genesis Rabbah 1:14): the little word את adds what the heavens and earth contain. כד״ל is short for כדלעיל, 'as above'. This ends the explanations of the seventy-two names.",
+ {"p": True, "nmw": ["מום"]}),
+]

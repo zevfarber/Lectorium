@@ -7162,7 +7162,7 @@ function openingOnly(m){
   const t = tierNow(), i = codeInfo() || {};
   if (t === 'none') return true;
   if (t === 'free') return !i.scope || workKeyOf(m) !== i.scope;
-  if (t === 'scholar') return (m.language || '') !== i.scope;
+  if (t === 'scholar') return shelfOf(m.language) !== shelfOf(i.scope);
   return false;
 }
 let offerP = null;
@@ -7805,6 +7805,9 @@ function progressText(p){
   return 'In progress \u2014 ' + p.published + (p.planned ? ' of ' + p.planned : '') +
          (p.published === 1 ? ' part' : ' parts') + ' published so far';
 }
+/* Library shelf (owner, 2026-12-09): every Akkadian text sits on one "Akkadian" shelf; the dialect
+   stays in the text's own language line, e.g. "Akkadian (Standard Babylonian) · Enuma Elish". */
+function shelfOf(lang){ return /^Akkadian\b/.test(lang || '') ? 'Akkadian' : (lang || 'Other'); }
 function workKeyOf(m){ return (m.language || 'Other') + '|' + (m.work || m.title || ''); }
 
 /* Build WORKS from MANIFEST and fill the work dropdown (grouped by language).
@@ -7815,7 +7818,7 @@ function fillLibrary(selIdx){
   MANIFEST.forEach((m, i) => {
     const k = workKeyOf(m);
     if (!byKey[k]) {
-      byKey[k] = { key: k, language: m.language || 'Other',
+      byKey[k] = { key: k, language: shelfOf(m.language),
                    label: m.workEn || m.work || m.titleEn || m.title, indices: [] };
       WORKS.push(byKey[k]);
     }

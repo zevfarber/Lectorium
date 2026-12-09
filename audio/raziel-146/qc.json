@@ -1,0 +1,25 @@
+{
+ "story": "raziel-146",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T18:48:41Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.0905,
+   "heard": "אוקיינוס",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "אוֹקְיָאנוֹס."
+  }
+ ],
+ "residuePct": 33.33
+}

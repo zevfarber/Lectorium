@@ -21,3 +21,4 @@
 - 2026-12-09 · ramayana-014 · Bālakāṇḍa 14: The horse sacrifice · 58 units · 318 new glossary forms · review: 5 major, 28 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-015 · Bālakāṇḍa 15: The gods appeal to Brahmā and Viṣṇu · 34 units · 190 new glossary forms · review: 3 major, 10 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-016 · Bālakāṇḍa 16: The divine messenger and the pāyasa · 33 units · 161 new glossary forms · review: 8 major, 9 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-017 · Bālakāṇḍa 17: The birth of the vānaras · 36 units · 179 new glossary forms · review: 4 major, 13 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

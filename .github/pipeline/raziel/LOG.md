@@ -160,3 +160,4 @@
 2026-12-09 raziel-158 (scan p. 38 lines 36-37, fol. 19b): 3 units, 47 words; raziel-158 published in-session Raziel-159 starts line 38 of scan p. 38.
 2026-12-09 raziel-159 (scan p. 38 lines 38-41, fol. 19b): 5 units, 77 words; raziel-159 published in-session Raziel-160 starts ושבעה הם מעדנות כימה.
 2026-12-09 raziel-160 (scan p. 38 lines 41-42, p. 39 line 1, fol. 19b-20a): 3 units, 34 words; raziel-160 published in-session Raziel-161 starts תאומי׳ סוף הז׳.
+2026-12-09 raziel-161 (scan p. 39 lines 1-4, fol. 20a): 5 units, 63 words; raziel-161 published in-session Raziel-162 starts חוזרין וזורחין.

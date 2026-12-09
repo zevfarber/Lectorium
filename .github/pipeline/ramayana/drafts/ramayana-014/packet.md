@@ -1,7 +1,7 @@
 # Draft packet — ramayana-014: The horse sacrifice (Bālakāṇḍa 14; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-344 novel tokens (novel-forms.json), 72 known (known-forms.json — reuse their readings and glosses).
+328 novel tokens (novel-forms.json), 88 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

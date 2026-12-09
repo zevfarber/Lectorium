@@ -1,7 +1,7 @@
 # Draft packet — ramayana-073: The four weddings (Bālakāṇḍa 73; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-162 novel tokens (novel-forms.json), 126 known (known-forms.json — reuse their readings and glosses).
+160 novel tokens (novel-forms.json), 128 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

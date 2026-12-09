@@ -21,3 +21,24 @@ Considered and refused:
 - Cross-sarga claims (godāna at end of sarga 72; Kuśadhvaja's daughters asked in sarga 72; Śatānanda as Janaka's purohita, sarga 50) checked against those drafts; correct.
 - Name glosses (Yudhājit 'conquering in battle', Śrutakīrti 'whose fame is heard', loka-rāma play on rāma 'pleasing') are transparent compounds/attested adjectives, not guessed etymologies; kept.
 - 24 long footnote paraphrase: long but it reports the editor's reading faithfully; kept.
+
+## Pass 2
+
+- 20 · n/i · — · pass 1's choice of grammar over the footnote (sāṅkuraiḥ with the pots) · confirmed: sāṅkuraiḥ is masc./neut. and stands directly after chidrakumbhaiś ca, which it can agree with, in the same noun + sa-adjective pattern as dhūpapātraiḥ sadhūpakaiḥ in the next pāda; nothing forces a loose agreement with feminine pālikābhiḥ. The footnote's construal stays reported in the note.
+- 21 · n · minor · lāja-pūrṇaiḥ (masc./neut.) stands with feminine pātrībhiḥ, the same gender clash as in 20, unmentioned · note now states it and the two ways out; translation kept with the bowls, since here no masc./neut. noun is at hand.
+- 14 · n · minor · arciṣaḥ called nominative plural without saying that this ending treats neuter arcis as feminine · added.
+- 4 · i · style · vocative "lord of kings" at the end of the line could be read as describing the sister's son · moved to the front.
+- gloss सहधर्मचरी · lemma · major · lemma carin (whose feminine is cāriṇī, not carī) · lemma cara, f. carī.
+- gloss तूर्योद्घुष्टनिनादिते · lemma · minor · "ni-nād" is no root · ni-nad, participle of the causative.
+- gloss केकयाधिपती · reading · minor · reading included rājā, a separate word · now kekaya-adhipatiḥ.
+- gloss वह्नेरिवार्चिषः · gloss · minor · arcis "nom. pl." with no gender · nom. pl. f., with arcis given as neuter, also feminine.
+- gloss लाजपूर्णैश्च · gloss · minor · pūrṇa "instr. pl. n." only · m./n.
+- gloss विधिमन्त्रपुरस्कृतम् · gloss · minor · "agrees with agnim" fixed to one line and disagreed with the note (agnim or adverbial) · acc. sg. m. or n.
+
+Considered and refused:
+- वेद्यामस्यां lemma vedī beside वेदिं vedi: both stems are real feminines, and vedyām fits either; kept.
+- Māṇḍavī and Śrutakīrti as Kuśadhvaja's daughters: sarga 72 (draft read) gives Kuśadhvaja's two daughters to Bharata and Śatrughna; kept. Ūrmilā as Janaka's daughter: sarga 71 (draft read); kept.
+- upāgamat (7) as a-aorist, mā bhūt (28, 31) augmentless aorist, abhūt (26) aorist, prākṣipat, abhyabhāṣata, aspṛśan, adṛśyata imperfects, āsīt imperfect: all labelled correctly in units and gloss.
+- Sandhi labels in the gloss (-iḥ + r → -ī, mahā + ṛ → mahar-, mahā + o → mahau-, sa + ṛ → sar-, ī + ā → yā, triḥ → trir) checked; correct.
+- sādhu-iti, te ūrmilām, dharmātmā abravīt, parikramya ūhuḥ, kārayasva ṛṣe described as open hiatus: correct.
+- 4 "the king my father": an inference, but the note hedges it ("most naturally"); kept.

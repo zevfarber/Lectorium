@@ -79,3 +79,4 @@
 - 2026-12-09 · ramayana-070 · Bālakāṇḍa 70: Kuśadhvaja summoned; Vasiṣṭha recites the Ikṣvāku lineage · 44 units · 192 new glossary forms · review: 6 major, 9 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-071 · Bālakāṇḍa 71: Janaka recounts his lineage and offers Sītā and Ūrmilā · 25 units · 97 new glossary forms · review: 2 major, 17 minor, 11 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-072 · Bālakāṇḍa 72: The betrothal of the four brothers and Daśaratha's gift of cows · 26 units · 95 new glossary forms · review: 11 major, 20 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-073 · Bālakāṇḍa 73: The four weddings · 38 units · 160 new glossary forms · review: 3 major, 10 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

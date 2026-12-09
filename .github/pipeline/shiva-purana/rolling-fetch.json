@@ -1,0 +1,7 @@
+{
+ "note": "Pothi leaves for the next parts, fetched by the runner a few parts ahead of the run (fetch_run3.py, 2026-12-09). r3.py hands out a part only once all its leaves are here.",
+ "ahead": 15,
+ "item": "XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai",
+ "url": "https://archive.org/download/{item}/page/n{leaf}.jpg",
+ "dest": ".github/pipeline/shiva-purana/source/pages/n{leaf:04d}.jpg"
+}

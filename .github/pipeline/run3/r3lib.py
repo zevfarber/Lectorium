@@ -122,6 +122,8 @@ def next_part(work):
             continue
         if live_claim(work, p['id']):
             continue
+        if not getattr(hooks(work), 'ready', lambda q: True)(p):   # e.g. its scan pages not fetched yet (2026-12-09)
+            continue
         needs = p.get('establish', cfg.get('establish', False))
         if needs and p.get('status') != 'established':
             return p, 'establish'

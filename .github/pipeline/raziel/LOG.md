@@ -117,3 +117,4 @@
 2026-12-09 raziel-115 (scan p. 34 lines 6-7 and the list of planets, fol. 17b): 6 units, 52 words; 115 drafted in-session Raziel-116 starts שב״תי קר ויבש.
 2026-12-09 raziel-116 (scan p. 34, two lines of small type under the list, fol. 17b): 2 units, 30 words; 116 drafted in-session Raziel-117 starts באלו ד׳ מעונות.
 2026-12-09 raziel-117 (scan p. 34, three lines below the planet list, fol. 17b): 4 units, 69 words; 117 drafted in-session Raziel-118 starts שבת״י ממונה על הריוח.
+2026-12-09 raziel-118 (scan p. 34, four lines below the lifespan passage, fol. 17b): 4 units, 64 words; 118 drafted in-session Raziel-119 starts כוכ״ב נוג״ה ממונה על החן.

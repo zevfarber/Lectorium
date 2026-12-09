@@ -7,9 +7,9 @@
 # numbered through: 1 = p. 157 no. 1 (on the title); 2 = p. 158 no. 1 (набоевъ).
 # Printed misprints are kept here; corrections are in emend.json (none for this tale). Dashes are given spaced.
 # Format: paragraphs separated by a blank line; a verse line starts with "| ".
-# The print breaks the song after «Попы грамотные, люди надобные . . .» (p. 158) with a full line of dots (an
-# omission); here the dots after «надобные» are given as «...», and the dotted line is rendered as a paragraph
-# break between the two verse blocks.
+# The print marks an omission after «Попы грамотные, люди надобные . . .» (p. 158) with a full line of 27 spaced
+# dots inside the song (no stanza space around it); the dots after «надобные» are given as «...» and the dotted
+# line as a verse line of 27 dots in the same block (as lisa-i-petukh keeps its omission dots in the text).
 # First reading notes (doubtful spots checked at 1200 dpi): the title has ЕРЕМУ without diaeresis (capitals); the
 # text has Ерёма throughout. p. 157 «братейка»: the е is a slightly different sort, read е; a stray dot between «Они»
 # and «волосомъ» dropped; the comma after «бороды» is a raised/displaced sort, read comma. p. 158 stress marks kept
@@ -21,6 +21,11 @@
 # pp. 107–109), so «q» is kept as printed (a stray mark after «36,» dropped). «(Пыпена: …» — at 1200 dpi the
 # fourth letter is е and the fifth н (the author is Пыпинъ, so «Пыпина» is expected); kept as printed, doubtful.
 # Footnote 2: «обл.. великорус.» — the doubled dot reduced to one.
+# Second reading (independent, 2026-12-09, 400 dpi strips, doubts at 1200 dpi): agrees letter for letter with one
+# change: the first reading had dropped the printed line of dots and split the song into two blocks; restored as
+# one block with a line of 27 dots (counted on the image). Confirmed: че́резъ (acute on е, no diaeresis), что̀,
+# ботню̀, ботня̀, поло̀жили, побѣго́шковъ, п(л)ывутъ, сёможку, «36, q.» and «Пыпена» (е, н clear: misprint for
+# Пыпина, in a footnote, so not in emend.json; the drafter's note should say so).
 @title СКАЗКА ПРО БРАТЬЕВЪ ѲОМУ И ЕРЕМУ
 @footnote 1 СКАЗКА ПРО БРАТЬЕВЪ ѲОМУ И ЕРЕМУ | Смотри № 36, q. Въ толстовскомъ сборникѣ XVIII столѣтія и еще въ одной рукописи XVII в. (въ Публичной библіотекѣ) записана повѣсть «о двухъ братехъ о Еремѣ и о Ѳомѣ». Ерема и Ѳома попали на лубочную картину и служатъ для русскаго простолюдина олицетвореніемъ глупости и нелѣпости. Сказаніе о ихъ похожденіяхъ цѣликомъ перешло въ пословицы (Пыпена: Очеркъ литерат. исторіи старинныхъ повѣстей, стр. 300—301). Въ Отечеств. Запискахъ 1841 года (№ 5, библіогр., стр. 58) напечатанъ любопытный варіантъ этой сатиры: «Ерема жилъ на горкѣ, Ѳома подъ горой; Ерема ѣлъ мякину, Ѳома колосокъ» и т. дал.
 @footnote 2 набоевъ | Набойная лодка — та, у которой на бортахъ набито по одной или по двѣ доски (Опытъ обл. великорус. словаря, стр. 119).
@@ -35,7 +40,7 @@
 | Охъ, Ерёма-то запѣлъ, а Ѳома заговорилъ.
 | То заслышали попы со высокія горы,
 | Попы грамотные, люди надобные...
-
+| ...........................
 | Ерёма-то изъ двери, а Ѳома изъ окна.
 | Охъ, Ерёма пошелъ въ ельникъ, а Ѳома въ соснякъ;
 | Они оба испугались, оба вмѣстѣ соходились.

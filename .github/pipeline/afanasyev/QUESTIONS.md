@@ -40,3 +40,14 @@
 - lisa-lekarka collector's line «губерніи, шенкурскомъ уѣздѣ»: the mark is round but larger than the stop of «уѣздѣ.» and has a faint tail. Read as a comma, the same reading as «росъ, росъ, до полу/потолку» (sure there: a smaller teardrop that dips below the baseline). A full stop is possible on the image.
 - Title «ЛИСА—ЛѢКАРКА» is printed with a dash; parts.json titleRu uses a hyphen, «Лиса-лѣкарка».
 - medved is the longer of the two, around 70–80 units, under the ~90 limit. It has no collector's line and ends with eight dots.
+
+## 2026-12-09 · second readings of volk, volk-duren
+- Both agree with the first reading letter for letter; no source changes, no emends.
+- volk-duren p. 53 «голоднымъ»: an ink blot (solid black at 1200 dpi, no trace of letters) covers «од». Supplied from the gap (two letter widths) and the sense; `t` keeps «голоднымъ» plain, and the unit's note should say the letters «од» are hidden by a blot in the scan and supplied here. If the house prefers brackets in `t` («гол[од]нымъ»), that needs a convention first.
+- volk-duren p. 53 «пѣ́сенки»: a real acute (solid wedge), set slightly left over the ѣ; kept. p. 50 «жилъ·былъ»: the print's raised-dot hyphen sort, given as a hyphen. p. 52 hairline over «чего» and dot over «свинья» dropped as specks.
+
+## 2026-12-09 · second readings of gorshenya, foma-i-yerema
+- gorshenya: agrees with the first reading letter for letter. Also found: p. 156 «въ спорѣ дѣло» has a grave in the interline over р (not over a vowel), dropped as stray like the one over «всѣхъ»; a stress «спорѣ̀» (dialect спорé) is possible. Size: ~88 sentences in one paragraph-heavy dialogue, so likely at or just over ~90 units; there are no variants to split by, so kept as one part — the drafter should keep dialogue units together where it can.
+- foma-i-yerema: the first reading had dropped the printed line of 27 dots (omission, p. 158) and split the song into two blocks; restored as one block with a verse line of 27 dots, following lisa-i-petukh (dots kept in `t`). The drafter may prefer to render it in `l` as an omission mark.
+- foma-i-yerema footnote 1 «Пыпена» (е, н clear at 1200 dpi) is a misprint for «Пыпина» (A. N. Pypin); emend.json cannot hold footnote fixes (it matches text blocks only), so the drafter's note should give the correction. «№ 36, q.» kept.
+- foma-i-yerema titleRu keeps the printed capitals' «Ерему» (no diaeresis) although the song spells Ерёма throughout; «Ерёму» is the alternative if titles should follow the text's ё.

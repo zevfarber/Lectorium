@@ -112,12 +112,12 @@ U = [
  "Job 28:21, said of wisdom: 'hidden from the eyes of all living'; Ps 97:2, עָנָן וַעֲרָפֶל סְבִיבָיו. מלאות עינים, 'full of eyes', are the wheels and creatures of Ezek 1:18 and 10:12; not even they have seen him. שזף, 'to glimpse', from Job 20:9 and 28:7. חשמל is the gleaming substance of Ezek 1:4, 27, perhaps amber or electrum; in the mystical tradition it is also a name of angels. עיני׳ is abbreviated in the print.",
  {}),
 # 14
-("יושב ושכינו לבדו, סתומות לפניו כסהר, טמונות יוציא לאור, עמוקות יעתק, סתומות מגלה, מגולות לא עסמוהו, וחשך לא יחשיך ממנו.",
- "יוֹשֵׁב וּשְׁכֵנוֹ לְבַדּוֹ סְתוּמוֹת לְפָנָיו כַּסַּהַר טְמוּנוֹת יוֹצִיא לָאוֹר עֲמֻקּוֹת יַעְתִּיק סְתוּמוֹת מְגַלֶּה מְגֻלּוֹת לֹא עֲסָמוּהוּ וְחֹשֶׁךְ לֹא יַחְשִׁיךְ מִמֶּנּוּ",
- "Yoshev u-shkheno levado, stumot lefanav ka-sahar, tmunot yotsi la-or, amukot ya'tik, stumot megale, megulot lo asamuhu, ve-choshekh lo yachshikh mimenu.",
- "He sits, and his neighbor [is] he alone; sealed-things [are] before him as the moon; hidden-things he brings out to light; deep-things he moves; sealed-things he reveals; revealed-things have not dimmed(?) him; and darkness does not darken from him.",
+("יושב ושכינו לבדו, סתומות לפניו כסהר, טמונות יוציא לאור, עמוקות יעתק, סתומות מגלה, מגולות לא עממוהו, וחשך לא יחשיך ממנו.",
+ "יוֹשֵׁב וּשְׁכֵנוֹ לְבַדּוֹ סְתוּמוֹת לְפָנָיו כַּסַּהַר טְמוּנוֹת יוֹצִיא לָאוֹר עֲמֻקּוֹת יַעְתִּיק סְתוּמוֹת מְגַלֶּה מְגֻלּוֹת לֹא עֲמָמוּהוּ וְחֹשֶׁךְ לֹא יַחְשִׁיךְ מִמֶּנּוּ",
+ "Yoshev u-shkheno levado, stumot lefanav ka-sahar, tmunot yotsi la-or, amukot ya'tik, stumot megale, megulot lo amamuhu, ve-choshekh lo yachshikh mimenu.",
+ "He sits, and his neighbor [is] he alone; sealed-things [are] before him as the moon; hidden-things he brings out to light; deep-things he moves; sealed-things he reveals; revealed-things have not dimmed him; and darkness does not darken from him.",
  "He dwells with none beside him. Sealed things lie open before him like the moonlit sky; he brings hidden things to light, draws up what is deep and reveals what is sealed; nothing revealed can rival him, and darkness is not dark to him.",
- "ושכינו is odd: it is read as וּשְׁכֵנוֹ, 'and his neighbor', so that he dwells with no one beside him; it may also be a short form of ושכינתו, 'and his Presence'. Job 12:22, מְגַלֶּה עֲמֻקוֹת מִנִּי־חֹשֶׁךְ, 'he reveals deep things out of darkness'; Dan 2:22, 'he reveals the deep and hidden things'; Ps 139:12, גַּם־חֹשֶׁךְ לֹא־יַחְשִׁיךְ מִמֶּךָּ, 'even darkness is not dark to you'. עסמוהו is not a known word; it is probably a misprint for עממוהו, 'dimmed him, rivalled him' (Ezek 31:8), and is translated that way, but the print is kept because the reading is not certain. יעתק, 'moves', seems to mean bringing up from the deep.",
+ "ושכינו is odd: it is read as וּשְׁכֵנוֹ, 'and his neighbor', so that he dwells with no one beside him; it may also be a short form of ושכינתו, 'and his Presence'. Job 12:22, מְגַלֶּה עֲמֻקוֹת מִנִּי־חֹשֶׁךְ, 'he reveals deep things out of darkness'; Dan 2:22, 'he reveals the deep and hidden things'; Ps 139:12, גַּם־חֹשֶׁךְ לֹא־יַחְשִׁיךְ מִמֶּךָּ, 'even darkness is not dark to you'. עממוהו, 'dimmed him, rivalled him', is from Ezek 31:8, where no cedar in God's garden could rival the great tree; in this type mem and samekh look alike, and the word could be misread עסמוהו. יעתק, 'moves', seems to mean bringing up from the deep.",
  {}),
 # 15
 ("כי אין כל העולם מנגדו בכל, עושה כרצונו וחפצו, כשלטון דברו ממהר מקיים עצתו, אין מי אשר יאמר לו מה תעשה ואין להשיבו,",

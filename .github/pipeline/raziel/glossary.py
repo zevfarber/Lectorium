@@ -777,7 +777,7 @@ G = {
 "עמו": "עִמּוֹ — with him",
 "עמוקות": "עֲמֻקּוֹת — deep things (fem. pl. of עָמֹק)",
 "ענוים": "עֲנָוִים — the humble (pl. of עָנָו)",
-"עסמוהו": "? — not a known word; probably a misprint for עֲמָמוּהוּ 'dimmed him, rivalled him' (Ezek 31:8). Doubtful",
+"עממוהו": "עֲמָמוּהוּ — to dim, rival, outshine (Qal pf. 3pl of עמם, Ezek 31:8) + 3ms; 'could not rival him'",
 "עצה": "עֵצָה — counsel",
 "עצמו": "עַצְמוֹ — himself (עֶצֶם + 3ms)",
 "עצתו": "עֲצָתוֹ — his counsel (עֵצָה + 3ms)",

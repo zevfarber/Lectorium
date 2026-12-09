@@ -76,3 +76,4 @@
 - 2026-12-09 · ramayana-067 · Bālakāṇḍa 67: Rāma breaks the bow of Śiva · 28 units · 101 new glossary forms · review: 4 major, 12 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-068 · Bālakāṇḍa 68: Janaka's envoys at Ayodhyā · 20 units · 79 new glossary forms · review: 3 major, 8 minor, 1 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-069 · Bālakāṇḍa 69: Daśaratha comes to Mithilā · 19 units · 67 new glossary forms · review: 2 major, 13 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-070 · Bālakāṇḍa 70: Kuśadhvaja summoned; Vasiṣṭha recites the Ikṣvāku lineage · 44 units · 192 new glossary forms · review: 6 major, 9 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

@@ -302,3 +302,4 @@
 2026-12-09 raziel-300 (scan p. 54 lines 39-43, fol. 27b): 3 units, 79 words; 300 published in-session Raziel-301 starts ומב מורה ד׳ כחות של השם.
 2026-12-09 raziel-301 (scan p. 55 lines 1-3, fol. 28a): 2 units, 52 words; 301 published in-session Raziel-302 starts ענו מורה כי שקולה כנסת ישראל.
 2026-12-09 raziel-302 (scan p. 55 lines 4-9, fol. 28a): 2 units, 84 words; 302 published in-session Raziel-303 starts דמב מורה שבעה נרות מן התפארת.
+2026-12-09 raziel-303 (scan p. 55 lines 10-14, fol. 28a): 2 units, 77 words; 303 published in-session Raziel-304 starts איע מורה בשני פועלי׳ והפכ׳ משה.

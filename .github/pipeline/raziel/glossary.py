@@ -11082,4 +11082,11 @@ G = {
 "ולחבור": "וּלְחִבּוּר — and for joining",
 "בעוז": "בְּעֹז — in the strength of",
 "הרצון": "הָרָצוֹן — the will",
+"נרות": "נֵרוֹת — lamps",
+"התפארת": "הַתִּפְאֶרֶת — the Tiferet; the glory",
+"בעטר״ה": "בָּעֲטָרָה — in the Crown, written with a mark",
+"שמאירים": "שֶׁמְּאִירִים — that give light",
+"שב׳": "שֶׁשְּׁתֵּי — that two (ב = 2; reading uncertain)",
+"מכחם": "מִכֹּחָם — from their power",
+"משפיע": "מַשְׁפִּיעַ — lets flow, pours out",
 }

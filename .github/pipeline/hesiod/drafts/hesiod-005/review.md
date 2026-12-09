@@ -77,3 +77,78 @@ new-renderings.md: these rows were amended to match: βίῃ καὶ κάρτε�
 - Scansion: the packet flags no line, and no note makes a metrical claim except that ὑποδέξεται is a short-vowel aorist subjunctive, which is true.
 
 Pass 1 totals: major 0 · minor 32 · style 4 (entries; several cover more than one field or line).
+
+## Pass 2
+
+I re-read `units.json` from end to end, then checked every entry in `gloss.json` (105 novel, 18 broadened as drafted) against the line or lines where the form stands, and every known form's existing entry against its use in this part. `units.json` and `gloss.json` were edited by script. Afterwards the script checked that:
+- `t`, `ln`, `p`, `v` are untouched;
+- `l` newline counts equal `t`'s, and there is no line break in `i`;
+- there is no ASCII apostrophe, double quote or backtick in `l`/`i`/`n`;
+- every note is 25–110 words;
+- the novel keys are exactly `novel-forms.json`;
+- every entry has the shape `^\S.* — \S` and no ASCII apostrophe or backtick;
+- novel entries are under 230 characters, with no "here" and no line number;
+- every broadened entry contains the existing entry whole and adds to it.
+
+Result: 105 novel entries (29 rewritten) and 27 broadened (1 removed, 10 added).
+
+### units.json
+
+- 411 · n · minor · line 411 reads ἢ δ’ in the archived text, where the sense needs ἣ δ’ ‘and she’. `t` is pinned, so it cannot change (README rule 5b). The note began "ἢ δ’ is ἡ δέ", which presented the misprint as a normal spelling · the note now opens: "The digital text has ἢ, a misprint for ἣ, and it is read here as ἣ δ’ ‘and she’, the article used as a pronoun: Asteria." The Odyssey citation follows with ἣ δ’. `l`/`i` already translate ἣ.
+- 405, 437, 445, 466, 498, 503, 506 · l, i · style · a unit that follows a “;” began with a capital, as if it were a new sentence (the same fix as hesiod-002's pass 2) · lowercased: “and having conceived” / “then, a goddess …”; “and having won” / “and the winner”; “and herds” / “herds of cattle”; “therefore he” / “so he kept”; “that Zeus set firm”; “and they repaid” / “they remembered”; “trusting in these”, in both layers.
+
+No other change. The pass-1 wording was re-read for echoes and against `l` and the notes, and it stands.
+
+### gloss.json — novel entries
+
+- ὑποδέξεται · gloss · minor · parsed only as a future, ‘will receive’; the note (and Monro) takes it as a short-vowel aorist subjunctive in a general relative clause · both readings, the subjunctive first: “aor. subj. 3 sg. mid. dep., epic short vowel (= ὑποδέξηται) · also fut. 3 sg. mid. dep.”.
+- τετιμένη · gloss · minor · lemma τιμάω; τετιμένος belongs to τίω (τιμάω's perfect is τετιμημένος), as the note says · lemma τίω, with the point stated.
+- ἐξελάειν · gloss · minor · glossed as a plain infinitive “(= Attic ἐξελαύνειν)”; it is the future infinitive (ἐλάω), beside the future ἀνάξειν · “fut. inf. act., epic uncontracted (= Attic ἐξελᾶν)”. Glosser's doubt decided.
+- μείονα · gloss · minor · “contracted from μείονας/μείονα” is nonsense; “(comparative of ὀλίγος, = Attic ἐλάττων)” is wrong, since μείων is Attic too and serves as the comparative of μικρός · “μείων — less, fewer (comparative of μικρός); neut. acc. pl. (also μείω) · also masc./fem. acc. sg.”.
+- πεφραδέτην · gloss · minor · “(= Attic ἔφρασαν)” equates a dual with a plural · “(Attic aor. ἔφρασα)”.
+- ἐσκάτθετο · gloss · minor · “with syncope”: the vowel lost is the end of κατά (apocope), and the form is unaugmented · “unaugmented, with κατά cut to κατ-”. The note was fixed in the same way in pass 1.
+- βροντὴν · gloss · minor · “Ionic -ήν (= Attic βροντήν)” gives the same form twice · see the build-order item below.
+- ἀίδην · gloss · minor · gave the Attic nominative “Ἅιδης” for an accusative · “(= Attic Ἅιδην)”.
+- ἑκάτην, ἑκάτῃ · gloss · minor · “Ionic -ην (= Attic -ην)”, “Ionic -ῃ”: the name has η in Attic too · removed.
+- κοίου · gloss · minor · “Ionic -ου” for an ordinary genitive · removed.
+- νόμον · gloss · minor · “κατὰ νόμον ’according to custom’”: the house English is “according to law”, and “custom” is kept for θέμις (new-renderings) · “usage, custom, law; … κατὰ νόμον ’according to law’, as settled usage requires”.
+- αἰγαίῳ · gloss · minor · “of the Aegaeon” is garbled (Aegaeon is a giant, not the mountain) · “Aegaean; Αἰγαῖον ὄρος, a mountain on Crete not otherwise known”. Glosser's doubt decided.
+- βασιληίδα · gloss · minor · the lemma was given as βασιλήιος with βασιληΐς as its feminine; βασιληΐς is a feminine adjective of its own. “(= Attic βασιλική)” was also a nominative for an accusative · “βασιληΐς — royal, kingly (fem. adj., beside βασιλήιος); … (= Attic βασιλικήν)”.
+- ἀκηδὴς · gloss · minor · “(here of a son left behind; sense uncertain)” is pinned to the line with “here” · “free from care, unharmed (elsewhere also active ’uncaring’ and passive ’uncared for’)”, the readings the Iliad and Odyssey tables record. Glosser's doubt decided.
+- ἐπιπλομένων · gloss · style · the coordinator asked whether this is a present participle. It is kept as aorist-stem: πλ- is the syncopated stem of ἔπλετο, and the glossary's περιπλομένων is already “aor. part. mid.”, so the two stay consistent. Its sense is present (time running on), and the entry now says so: “syncopated aor. part. mid. (as ἔπλετο), with the sense of a present”. “come round” was moved off the entry, since “came round” is kept for περιπλομένων: “come on, roll on … ’as the years came on’”. Glosser's doubt decided.
+- ἀεσιφροσύνῃσιν · gloss · style · “folly, recklessness”: the house English is “witlessness” (Odyssey 15.470), and “folly” comes after it · “witlessness, folly (first element of uncertain origin) … ’in witlessness’”. Glosser's doubt decided.
+- κουροτρόφον · gloss · style · “nurse of the young” is the wording pass 1 removed as an echo · “rearing youths, nurse of youths … ’(made her) nurse of youths’”.
+- καρτεροθύμῳ, φθεισήνορα, πολυδερκέος, ἐννεσίῃσι, γλαυκὴν, ἐρίκτυπον / ἐρικτύπῳ · gloss · style · the first meaning differed from the house rendering: “stout-hearted”; “man-destroying”; “far-seeing”; “urging, counsel”; “grey” first; “loud-crashing”, which is kept for ἐρίγδουπος · now “strong-hearted”, “man-wasting (= φθισήνωρ)”, “much-seeing, far-seeing”, “prompting, urging, counsel”, “gleaming, grey”, and “loud-thundering” alone.
+- δυσπέμφελον, ἠλιβάτῳ · gloss · style · the uncertainty of the meaning, which the notes state, was missing · “(meaning uncertain)”, “(meaning not known)”.
+- λελάθοιτο · gloss · style · now says that the middle has the active's sense here, and that it usually means ‘forget’.
+- Confirmed as drafted: παρεστάμεν (perfect infinitive, epic -άμεν = παρεστάναι, ‘stand by’; glosser's doubt decided) and Τιτῆσι (Τιτήν, epic for Τιτάν, dat. pl.; decided). Also the rest of the 105 entries.
+
+### gloss.json — broadened entries
+
+- ἢ · broaden · minor · “also misprint for ἣ …” was general in form but named the case as a misprint, which is a judgement about a line · “also sometimes printed for ἣ, fem. nom. sg. of ὁ, ἡ, τό (in Homer a pronoun): ’she’”. Coordinator's question decided: a broadening is acceptable when it is phrased generally like this.
+- μητιόεντα · broaden · minor · “’of counsel, wise’” conflicts with the house “full of cunning” (and “counsellor” is kept for μητίετα) · “’full of cunning’ (Ζῆνα μητιόεντα)”.
+- ἀγῶνι · broaden · minor · “contest, games … ’at the games’”: the tables refuse “games”; ἀγών is “the gathering” · “the gathering at games, where contests are held; … ’at the gathering’”.
+- κάρτεϊ · broaden · minor · the added reading was “’by might’”. After pass 1, κάρτος is “strength” and βίη “might” in the same phrase · “’by strength’ (βίῃ καὶ κάρτεϊ ’by might and strength’)”.
+- φαίδιμα · broaden · minor · the new readings said “splendid”, which is ἀγλαός's word; φαίδιμος is “glorious” in the house tables · “’glorious’ (φαίδιμα γυῖα …) · also of children: ’glorious’”.
+- διὰ · broaden · minor · “+ acc. of agency” is a false label: διά + acc. gives the cause or means · “+ acc., of cause: ’through, owing to’ (διὰ βουλάς)”.
+- πέρσης · broaden · style · “Perses, a Titan”: he is the son of the Titan Crius (Th. 375–377), not one of the twelve · “son of Crius, husband of Asteria”.
+- ἀτιταλλέμεναί, ἔχοι, πολλῶν, πρώτην · broaden · style · pinned to this line (“after τραφέμεν”, “agreeing with Λύκτον”) or loosely worded (“(lest)”, “neut./of animals”) · rewritten generally.
+- γόνον · broaden · style · removed. “object of a verb of disgorging” adds no meaning or construction that the entry lacks.
+- τραφέμεν · broaden (added) · minor · the seeded entry has only the intransitive ‘to grow up’; at 480 it is transitive, Earth rearing the child · “also transitive: ’to rear, nurse’”.
+- τίεται · broaden (added) · minor · the seeded entry has only ‘is honoured’; at 428 the middle has an active sense with the accusative αὐτήν, as the note says · added.
+- οὕνεκά · broaden (added) · minor · the seeded entry has only ‘because’; at 464 it is ‘that’ after πεύθετο, as the note says · added.
+- νηδύος · broaden (added) · minor · ‘belly’ only; at 460 it is the womb · added.
+- μείλιχον · broaden (added) · minor · “masc. acc. sg.” only; at 406 it agrees with Λητώ · added, with the fem. form of the two-ending adjective.
+- ἀμφὶ · broaden (added) · minor · ‘about the chest’ is place; at 476 it is ‘concerning’ · added.
+- τοῖς · broaden (added) · minor · neuter dat. pl. demonstrative ‘in these’ after πίσυνος (506) was missing · added.
+- θνητοῖσι, σκοπιὴν, ληίδ · broaden (added) · style · substantival ‘mortals’ (506), σκοπιὴν ἔχειν ‘keep watch’ (466), and ληίς as livestock (444) · added.
+
+### Considered and refused
+
+- αἰθαλόεντα, βροντὴν are novel in `drafts/hesiod-001/gloss.json` too. 001 is blocked and unbuilt, and whichever part builds second will be refused (“redefines an existing form”). Both entries were set to 001's exact text, so dropping the key at that point loses nothing. Recorded for the coordinator.
+- τίσαιτο (seeded lemma τίνυμαι), τέχνῃσι (seeded “’by (his) arts’”), οὐρανιώνων (seeded “gods of heaven”), κουροτρόφος (seeded “nurse of young men”): each seeded entry differs from this part's lemma or English but is not wrong for the form. Entries are only broadened, never rewritten, and adding a reading that repeats the sense would add nothing. Left.
+- λίθου, δεσμῶν, πύματον, ἴφθιμόν, προτέροισι, προτέρῳ, πολυήρατον, λαβοῦσα, νικήσας: each seeded entry names a context from Homer, but its meaning and parse cover the use here. Not broadened.
+- ὅ (490, masc. relative ‘who’), ὥς (459, 488), ὅπως (471), ὑπό (455, 458, 464, 483, 501), κατά + gen. (498), τὸ πρίν (505): already covered by the seeded entries.
+- Novel entries that keep a short context (“(of Leto)”, “after μετά”, “(of the thunderbolt)”) were left. They help the reader and are not line references. hesiod-002 cut only the misleading ones.
+
+Pass 2 totals: major 0 · minor 28 · style 11 (entries; several cover more than one form or field).

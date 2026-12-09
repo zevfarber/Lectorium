@@ -1,7 +1,7 @@
 # Draft packet — ramayana-064: Rambhā turned to stone (Bālakāṇḍa 64; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-83 novel tokens (novel-forms.json), 88 known (known-forms.json — reuse their readings and glosses).
+82 novel tokens (novel-forms.json), 89 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -317,4 +317,4 @@
 2026-12-09 raziel-315 (scan p. 56 lines 33-35, fol. 28b): 2 units, 45 words; 315 published in-session Raziel-316 starts הוא התהום הגדול באמרו.
 2026-12-09 raziel-316 (scan p. 56 lines 35-37, fol. 28b): 1 units, 37 words; 316 published in-session Raziel-317 starts והחכמה מאין תמצא ואיזה מקום בינה.
 2026-12-09 raziel-317 (scan p. 56 lines 38-41, fol. 28b): 2 units, 56 words; 317 published in-session Raziel-318 starts כי הכל הולך אל מקום אחד (after מש and a worn word, line 41 of p. 56).
-2026-12-09 raziel-318 (scan p. 56 line 41, p. 57 lines 1-6, fol. 28b-29a): 3 units, 137 words; 318 published in-session Raziel-319 starts ובזה.
+2026-12-09 raziel-318 (scan p. 56 line 41, p. 57 lines 1-6, fol. 28b-29a): 3 units, 137 words; 318 published in-session Raziel-319 starts ובזה נמצא שם של ארבע אותיות שלם (end of line 6 of scan p. 57).

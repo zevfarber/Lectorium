@@ -1,7 +1,7 @@
 # Draft packet — ramayana-081: Daśaratha summons Rāma again; Rāma tells Kausalyā (Ayodhyākāṇḍa 4; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-207 novel tokens (novel-forms.json), 138 known (known-forms.json — reuse their readings and glosses).
+200 novel tokens (novel-forms.json), 145 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-080: Daśaratha orders the consecration preparations, receives Rāma and counsels him (Ayodhyākāṇḍa 3; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-251 novel tokens (novel-forms.json), 127 known (known-forms.json — reuse their readings and glosses).
+246 novel tokens (novel-forms.json), 132 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

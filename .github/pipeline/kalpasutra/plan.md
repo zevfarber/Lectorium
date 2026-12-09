@@ -12,7 +12,7 @@
 | kalpasutra-007 | The fourteen dreams: the garland, the moon, the sun, the banner, the vase, the lotus lake, the sea of milk | Jacobi pp. 44–45 | published |
 | kalpasutra-008 | The fourteen dreams: the palace, the heap of jewels, the fire; Tisalā tells the king, and his reading | Jacobi pp. 46–47 | published |
 | kalpasutra-009 | Tisalā keeps the dream-vigil; the king rises at dawn and goes to the gymnasium | Jacobi pp. 48–49 | published |
-| kalpasutra-010 |  | Jacobi pp. 50–51 | todo |
+| kalpasutra-010 | The king is bathed and adorned, and the interpreters of dreams are summoned | Jacobi pp. 50–51 | established |
 | kalpasutra-011 |  | Jacobi pp. 52–53 | todo |
 | kalpasutra-012 |  | Jacobi pp. 54–55 | todo |
 | kalpasutra-013 |  | Jacobi pp. 56–57 | todo |

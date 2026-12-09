@@ -1,7 +1,7 @@
 # Draft packet — ramayana-053: Śabalā's feast and Viśvāmitra's demand (Bālakāṇḍa 53; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-119 novel tokens (novel-forms.json), 51 known (known-forms.json — reuse their readings and glosses).
+118 novel tokens (novel-forms.json), 52 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-090: Kaikeyī presses her boons; Daśaratha's night of lament (Ayodhyākāṇḍa 13; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-116 novel tokens (novel-forms.json), 111 known (known-forms.json — reuse their readings and glosses).
+115 novel tokens (novel-forms.json), 112 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

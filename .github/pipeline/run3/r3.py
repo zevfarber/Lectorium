@@ -61,7 +61,13 @@ def cmd_next(name=None):
         if p is None:
             parts = R.parts_doc(w)['parts']
             blocked = [q['id'] for q in parts if q.get('status') == 'blocked']
-            claimed = [q['id'] for q in parts if q.get('status') not in ('published', 'blocked')]
+            open_ = [q for q in parts if q.get('status') not in ('published', 'blocked')]
+            claimed = [q['id'] for q in open_ if R.live_claim(w, q['id'])]
+            waiting = [q['id'] for q in open_ if q['id'] not in claimed]   # not ready: scan pages still being fetched
+            if waiting and not claimed:
+                print(f'SKIP {w}: {len(waiting)} part(s) wait for their scan pages (the runner fetches them a few parts '
+                      f'ahead, several times a day); going on')
+                continue
             if claimed:
                 print(f'WORK {w}\nBUSY every remaining part is under a live claim: {", ".join(claimed)} — stop')
                 return

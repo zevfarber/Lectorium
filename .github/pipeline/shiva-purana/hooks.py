@@ -27,9 +27,39 @@ EST = os.path.join(HERE, 'source', 'established')
 FORMS = os.path.join(HERE, 'source', 'forms.json')
 PAGES = os.path.join(HERE, 'source', 'pages')
 WORK_DEV, WORK_READ, WORK_EN = 'शिवमहापुराण', 'Śivamahāpurāṇa', 'The Śiva Purāṇa'
-SAMHITA = {'rudra': ('रुद्रसंहिता', 'Rudra Saṃhitā')}
-KHANDA = {'srishti': ('सृष्टिखण्ड', 'Sṛṣṭi Khaṇḍa'), 'sati': ('सतीखण्ड', 'Satī Khaṇḍa'), 'parvati': ('पार्वतीखण्ड', 'Pārvatī Khaṇḍa'),
+SAMHITA = {'rudra': ('रुद्रसंहिता', 'Rudra Saṃhitā'), 'vidyeshvara': ('विद्येश्वरसंहिता', 'Vidyeśvara Saṃhitā'),
+           'shatarudra': ('शतरुद्रसंहिता', 'Śatarudra Saṃhitā'), 'kotirudra': ('कोटिरुद्रसंहिता', 'Koṭirudra Saṃhitā'),
+           'uma': ('उमासंहिता', 'Umā Saṃhitā'), 'kailasa': ('कैलाससंहिता', 'Kailāsa Saṃhitā'),
+           'vayaviya': ('वायवीयसंहिता', 'Vāyavīya Saṃhitā'),
+           'mahatmya': ('शिवपुराणमाहात्म्य', 'Śiva Purāṇa Māhātmya')}       # wave 2+ (planned 2026-12-09)
+KHANDA = {'purva': ('पूर्वखण्ड', 'Pūrva Khaṇḍa'), 'uttara': ('उत्तरखण्ड', 'Uttara Khaṇḍa'), 'srishti': ('सृष्टिखण्ड', 'Sṛṣṭi Khaṇḍa'), 'sati': ('सतीखण्ड', 'Satī Khaṇḍa'), 'parvati': ('पार्वतीखण्ड', 'Pārvatī Khaṇḍa'),
           'kumara': ('कुमारखण्ड', 'Kumāra Khaṇḍa'), 'yuddha': ('युद्धखण्ड', 'Yuddha Khaṇḍa')}
+
+
+def _kh(p):
+    """(Devanagari, English) of the part's khaṇḍa, or ('', '') for a saṃhitā printed without khaṇḍas."""
+    return KHANDA[p['khanda']] if p.get('khanda') else ('', '')
+
+
+def _where(p):
+    """'Rudra Saṃhitā, Kumāra Khaṇḍa' or 'Śatarudra Saṃhitā' — where the chapter stands."""
+    se = SAMHITA[p['samhita']][1]
+    return se + (', ' + _kh(p)[1] if p.get('khanda') else '')
+
+
+def _unit(p):
+    """The chapter's container in short: the khaṇḍa if there is one, else the saṃhitā."""
+    return _kh(p)[1] if p.get('khanda') else SAMHITA[p['samhita']][1]
+
+
+def ready(p):
+    """r3lib.next_part asks this: a part is handed out only once the runner has fetched every leaf of its range
+    (leaves arrive a few parts ahead, by the rolling fetch in rolling-fetch.json), so a firing never meets a part
+    whose leaves are still on their way."""
+    a, b = (int(x) for x in p['leaves'].split('–'))
+    return all(os.path.exists(os.path.join(PAGES, f'n{n:04d}.jpg')) for n in range(a, b + 1))
+
+
 DEV_OK = re.compile(r'^[ऀ-ॿ \n]+$')
 SPEAKER = re.compile(r'(वाच|ऊचुः|ऊचतुः|उचुः)$')
 
@@ -126,8 +156,8 @@ def forms(p):
 # ---------------------------------------------------------------- packets
 def establish_packet(p):
     a, b = p['leaves'].split('–')
-    kd, ke = KHANDA[p['khanda']]
-    return f"""# Establish — {p['id']}: {SAMHITA[p['samhita']][1]}, {ke}, chapter {p['chapter']} ({p['name']})
+    ke = _unit(p)
+    return f"""# Establish — {p['id']}: {_where(p)}, chapter {p['chapter']} ({p['name']})
 
 The part is the whole of chapter {p['chapter']} of the {ke}: from the first words after the colophon that closes chapter
 {p['chapter'] - 1} (…{p['chapter'] - 1}…ऽध्यायः ॥) to this chapter's own colophon (इति श्रीशिवमहापुराणे … ऽध्यायः ॥ {p['chapter']} ॥).
@@ -172,7 +202,7 @@ decision in drafts/{p['id']}/establish-log.md; LOG.md line as in run3/RUNBOOK.md
 def packet(p):
     e = established(p)
     novel, known = forms(p)
-    lines = [f"# Draft packet — {p['id']}: {e['name']} ({KHANDA[p['khanda']][1]} {p['chapter']}; story: {p['group']})", '',
+    lines = [f"# Draft packet — {p['id']}: {e['name']} ({_unit(p)} {p['chapter']}; story: {p['group']})", '',
              'Model of shape and register: shiva-purana-001.json (the pilot). Conventions: conventions.md.',
              f'{len(novel)} novel tokens (novel-forms.json), {len(known)} known (known-forms.json — reuse their readings and glosses).', '',
              '## The established text (cut your units from it by script; never retype)', '']
@@ -194,12 +224,17 @@ def packet(p):
 
 # ---------------------------------------------------------------- build
 def _title(p, e):
-    kd, ke = KHANDA[p['khanda']]
+    kd, ke = _kh(p)
     sd, se = SAMHITA[p['samhita']]
-    title = f'{WORK_DEV} — {sd} · {kd} {S.to_dev_num(p["chapter"])}'
-    read = f'{WORK_READ} — {S.to_iast(sd)} · {S.to_iast(kd)} {p["chapter"]}'
-    title_en = f"{WORK_EN} — {se}, {ke} {p['chapter']}: {e['name']}"
-    part = f"{p['seq']} · {e['name']} ({ke} {p['chapter']})"
+    if kd:
+        title = f'{WORK_DEV} — {sd} · {kd} {S.to_dev_num(p["chapter"])}'
+        read = f'{WORK_READ} — {S.to_iast(sd)} · {S.to_iast(kd)} {p["chapter"]}'
+        title_en = f"{WORK_EN} — {se}, {ke} {p['chapter']}: {e['name']}"
+    else:
+        title = f'{WORK_DEV} — {sd} {S.to_dev_num(p["chapter"])}'
+        read = f'{WORK_READ} — {S.to_iast(sd)} {p["chapter"]}'
+        title_en = f"{WORK_EN} — {se} {p['chapter']}: {e['name']}"
+    part = f"{p['seq']} · {e['name']} ({_unit(p)} {p['chapter']})"
     return title, read, title_en, part
 
 
@@ -263,7 +298,7 @@ def assemble(p, units, gloss):
              'work': WORK_DEV, 'workEn': WORK_EN, 'part': part,
              'language': 'Sanskrit', 'langCode': None, 'script': 'devanagari', 'numbering': 'stanza',
              'source': R.work_cfg('shiva-purana')['sourceStatement'].format(
-                 samhita=SAMHITA[p['samhita']][1], khanda=KHANDA[p['khanda']][1], ch=p['chapter'], leaves=e['leaves']),
+                 where=_where(p), ch=p['chapter'], leaves=e['leaves']),
              'sentences': sentences, 'glossary': glossary}
     if (units.get('about') or '').strip():
         story['about'] = units['about'].strip()

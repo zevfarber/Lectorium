@@ -13,6 +13,10 @@ on:
       - '.github/pipeline/run3/fetch-requests.json'
       - '.github/scripts/fetch_run3.py'
       - '.github/workflows/fetch-run3.yml'
+      - '.github/pipeline/*/rolling-fetch.json'
+  # 2026-12-09: rolling fetches (scan pages a few parts ahead of the run; see fetch_run3.py). An idle run is seconds.
+  schedule:
+    - cron: '53 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:

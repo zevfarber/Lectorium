@@ -8389,4 +8389,7 @@ G = {
 "סולו": "סֹלּוּ — extol, raise a highway for (imperative plural of סלל; Ps 68:5)",
 "לרוכב": "לָרֹכֵב — to the rider (לָ + participle of רכב)",
 "בערבות": "בָּעֲרָבוֹת — in the Aravot, the skies (בָּ + עֲרָבוֹת; also the seventh firmament)",
+"מזרים": "מְזָרִים — Mezarim, name of a window (from Job 37:9, a word of uncertain meaning: scattering winds, or a northern star group)",
+"החדר": "הַחֶדֶר — the chamber (הַ + חֶדֶר)",
+"וממזרים": "וּמִמְּזָרִים — and out of the Mezarim (וּ + מִן + מְזָרִים; Job 37:9)",
 }

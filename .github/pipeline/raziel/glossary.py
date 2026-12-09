@@ -8482,4 +8482,13 @@ G = {
 "בניה": "בָּנֶיהָ — her children (בָּנִים + her)",
 "יעוש": "עַיִשׁ — Ayish (printed spelling of עַיִשׁ, Job 38:32)",
 "תנחם": "תַנְחֵם — you will lead; here read as 'comfort' (Job 38:32)",
+"כשמתחיל": "כְּשֶׁמַּתְחִיל — when it begins (כְּשֶׁ + Hifil participle of תחל)",
+"לבוא": "לָבוֹא — to come, to go in (לָ + infinitive of בוא)",
+"ולשקוע": "וְלִשְׁקֹעַ — and to sink, set (וְ + לִ + infinitive of שקע)",
+"מקצתן": "מִקְצָתָן — part of them (מִקְצָת + them)",
+"ומקצתן": "וּמִקְצָתָן — and part of them (וּ + מִקְצָת + them)",
+"שמתחיל": "שֶׁמַּתְחִיל — that begins (שֶׁ + Hifil participle of תחל)",
+"שהשור": "שֶׁהַשּׁוֹר — that the Bull (שֶׁ + הַ + שׁוֹר)",
+"וגרי": "וּגְדִי — misprint for וגדי, and the Kid, Capricorn (ר for ד)",
+"ורלי": "וּדְלִי — misprint for ודלי, and the Bucket, Aquarius (ר for ד)",
 }

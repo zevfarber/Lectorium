@@ -21,3 +21,30 @@
 - about = "": not the first sarga of a kāṇḍa; correct.
 - Colophon l/i match the pilot's wording; left.
 - No mentions of internal tools or files found in the notes.
+
+## Pass 2
+
+### Changes (gloss.json)
+- निहता · gloss · major · called 'printed -ā for -āḥ, before sma' (false misprint claim; the word follows vāyunā and precedes bhṛśam) · now: -āḥ before voiced bh- → -ā, regular sandhi.
+- विकुब्जा · gloss · major · 'printed -ā for -āḥ' (false misprint claim) · now: -āḥ before voiced v- → -ā, regular sandhi; meaning sharpened to 'without a hump' (vi- + kubja), matching the units note.
+- तप · gloss · major · 'printed tapa, the visarga dropped' framed as a print fault · now: -aḥ before a vowel other than a → -a, regular sandhi (tapa upāgamat).
+- कन्याशतमभाषत · gloss (śata) · major · acc. sg. n.; kanyāśatam is the subject of abhāṣata · nom. sg. n., collective with singular verb.
+- काम्पिल्यां · lemma/gloss · major · loc. sg. f.; the form agrees with purīm as object of adhyāvasat (loc. would be kāmpilyāyām) · acc. sg. f., lemma Kāmpilyā.
+- पुरीमध्यावसत्तदा · lemma · major · adhi-vas; the long ā shows adhi-ā-vas (as corrected in units, pass 1) · lemma adhi-ā-vas.
+- स्पृष्टमात्रे · gloss · major · loc. sg. n.; it agrees with pāṇau (m.) in a locative absolute · loc. sg. m.
+- तप्यन्तं · gloss · minor · 'passive-stem tapya-' for an active participle · 'stem tapya-'.
+- प्रत्यनन्दत · gloss · minor · 'imperfect, 3 sg.' omitted the middle voice shown by -ta · 'imperfect middle, 3 sg.'.
+- प्रतिपादनम् · gloss · minor · nom. sg. n.; the units note takes the third line of śloka 10 as loose accusatives · nom./acc. sg. n.
+- ब्राह्या · gloss · style · 'a misprint for' stated flat · 'almost certainly a misprint for', matching the units note.
+- वाक्यज्ञा · lemma · style · jñā (the root) as the member · jña, as in मन्त्रज्ञो.
+- सदृशीं · lemma · style · sadṛśī · sadṛśa, as for सदृशे.
+
+### units.json
+- Re-read in full; no changes. The units notes make no misprint claim for nihatā, vikubjā or tapa (U10 already explains tapa as visarga dropping before a vowel).
+
+### Considered and refused
+- ब्रह्मदत्त '-aḥ dropped before iti': accurate description of regular sandhi, no misprint implied; left.
+- Hyphenation of prefixed verbs in readings (prati-avekṣate, pari-upāsate, prati-anandata vs upāgamya unhyphenated): inconsistent but harmless; left.
+- प्रदानं lemma pra-dā vs प्रदानस्य lemma pra-dāna: both defensible; left.
+- पर्युपासते 'as printed plural': matches the units note's hedged account; left.
+- __broaden__ empty: no known-form senses need adding.

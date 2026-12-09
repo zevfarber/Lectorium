@@ -81,3 +81,4 @@
 2026-12-09 raziel-079 (scan p. 30 lines 24-25, fol. 15b): 1 units, 31 words; 72 letters of fathers + tribes + שבטי ישרון (checked), mothers 13 = fathers 13 (checked). Read: גר = גד. Raziel-080 starts מחבק ומנשק דיוקנו של יעקב.
 2026-12-09 raziel-080 (scan p. 30 lines 25-28, fol. 15b): 7 units, 101 words; Jacob's image on the Throne (Heikhalot), gematria טבו אהליך = בכסא 83, לראשי / על איש ימינך / אימצת = ישראל 541 (all checked). Read: ואשיבם (unclear), חוקתיך. Raziel-081 starts ואומר ק׳ק׳ק׳ שלשה פעמים.
 2026-12-09 raziel-081 (scan p. 30 lines 28-31, fol. 15b): 4 units, 73 words; threefold Kadosh (Deut 4:39), three daily Shema, Isa 41:4/44:6. Read: וכנגרי, קידם, מקימן. Raziel-082 starts וכנגדן ג׳.
+2026-12-09 raziel-082 (scan p. 30 lines 31-35, fol. 15b): 5 units, 84 words; Daniel 7:9, 7:13, 7:22 in Aramaic (print's spellings kept), three morning Kedushahs, three prayers. Read: אהר׳ = אחד, כהדו. Raziel-083 starts after מתפללים ביום.

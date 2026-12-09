@@ -150,3 +150,4 @@
 2026-12-09 raziel-148 (scan p. 38 lines 4-8, fol. 19b): 5 units, 90 words; 148 drafted in-session Raziel-149 starts line 9 of scan p. 38.
 2026-12-09 raziel-149 (scan p. 38 lines 9-13, fol. 19b): 6 units, 85 words; raziel-149 published in-session Raziel-150 starts ונחש בריח.
 2026-12-09 raziel-150 (scan p. 38 lines 13-16, fol. 19b): 5 units, 69 words; raziel-150 published in-session Raziel-151 starts ובשעה שמתפשט.
+2026-12-09 raziel-151 (scan p. 38 lines 17-18, fol. 19b): 2 units, 35 words; raziel-151 published in-session Raziel-152 starts והארץ ממקום מזרח.

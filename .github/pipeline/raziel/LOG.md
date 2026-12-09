@@ -271,3 +271,4 @@
 2026-12-09 raziel-269 (scan p. 51 lines 13-17, fol. 26a): 3 units, 70 words; 269 published in-session Raziel-270 starts או אם תבין סוד הה״א בציורה.
 2026-12-09 raziel-270 (scan p. 51 lines 17-33 (middle column and below), fol. 26a): 3 units, 108 words; 270 published in-session Raziel-271 starts ה׳ ראשונה של שם (right column of p. 51).
 2026-12-09 raziel-271 (scan p. 51 lines 19-29 (right column), fol. 26a): 2 units, 58 words; 271 published in-session Raziel-272 starts עשו יהיה לקפ״ח.
+2026-12-09 raziel-272 (scan p. 51 lines 17-31 (left column), fol. 26a): 4 units, 116 words; 272 published in-session Raziel-273 starts ולעמ״ר ל״ך יו״ם אף שנ׳.

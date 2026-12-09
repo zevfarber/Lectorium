@@ -293,3 +293,4 @@
 2026-12-09 raziel-291 (scan p. 54 lines 6-8, fol. 27b): 2 units, 41 words; 291 published in-session Raziel-292 starts מיך מורה שלשה עשיות גלגל מלאך ולבוש.
 2026-12-09 raziel-292 (scan p. 54 lines 8-11, fol. 27b): 2 units, 63 words; 292 published in-session Raziel-293 starts ילה מורה עילאה ותת״אה חכמה.
 2026-12-09 raziel-293 (scan p. 54 lines 12-15, fol. 27b): 2 units, 66 words; 293 published in-session Raziel-294 starts ערי מורה כי העטרה לה שבעים מעלות.
+2026-12-09 raziel-294 (scan p. 54 lines 16-19, fol. 27b): 2 units, 70 words; 294 published in-session Raziel-295 starts מיה מורה בשני פועלים ליחוד אחד.

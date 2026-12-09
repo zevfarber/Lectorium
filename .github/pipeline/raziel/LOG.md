@@ -121,3 +121,4 @@
 2026-12-09 raziel-119 (scan p. 34, two lines, fol. 17b): 3 units, 49 words; 119 drafted in-session Raziel-120 starts חמ״ה ממונה להבדיל.
 2026-12-09 raziel-120 (scan p. 34, two lines, fol. 17b): 3 units, 41 words; 120 drafted in-session Raziel-121 starts ואעפ״י שהן ממונים.
 2026-12-09 raziel-121 (scan p. 34, four lines, fol. 17b): 5 units, 78 words; 121 drafted in-session Raziel-122 starts מכאן אמרו רבותינו ז״ל.
+2026-12-09 raziel-122 (scan p. 34, three lines, fol. 17b): 4 units, 50 words; 122 drafted in-session Raziel-123 starts שבת״י משמש עם כל מזל ומזל.

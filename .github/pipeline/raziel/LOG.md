@@ -127,3 +127,4 @@
 2026-12-09 raziel-125 (scan p. 34 last line to p. 35 line 3, fol. 17b-18a): 4 units, 60 words; 125 drafted in-session Raziel-126 starts מעלה חמשית היא.
 2026-12-09 raziel-126 (scan p. 35 lines 3-8, fol. 18a): 5 units, 87 words; 126 drafted in-session Raziel-127 starts נמצא ממעון לבנה עד מעון שבתי.
 2026-12-09 raziel-127 (scan p. 35 lines 8-12, fol. 18a): 5 units, 94 words; 127 drafted in-session Raziel-128 starts חכמי ישראל.
+2026-12-09 raziel-128 (scan p. 35 lines 12-16, fol. 18a): 5 units, 71 words; 128 drafted in-session Raziel-129 starts צדק.

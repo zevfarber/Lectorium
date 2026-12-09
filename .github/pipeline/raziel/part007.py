@@ -66,9 +66,9 @@ def NAME_V(tok):
         c = w[i]
         nxt = w[i + 1] if i + 1 < len(w) else ""
         first = i == 0
-        if c in "ו" and not first and w[i - 1] not in "וי":
+        if c in "ו" and not first and w[i - 1] != "ו":
             v += "וֹ"; tr += "o"; i += 1; continue
-        if c == "י" and not first and w[i - 1] not in "וי" and nxt != "":
+        if c == "י" and not first and w[i - 1] not in "וי" and (nxt == "" or nxt not in "וי"):
             i += 1; continue  # handled with the consonant before it
         g, t = _C[c] if (first or c not in _SOFT) else _SOFT[c]
         if c == "ו" and first:
@@ -85,6 +85,8 @@ def NAME_V(tok):
                 v += g + HIRIQ + "י"; tr += t + "i"
             else:
                 v += g + HIRIQ + "י"; tr += t + "i"
+        elif nxt == "י":  # yod then a vowel letter: the yod is a consonant (Paniyom)
+            v += g + HIRIQ; tr += t + "i"
         elif nxt == "ו" and i + 2 <= len(w):
             v += g; tr += t
         elif w[i + 1:] in ("אל",):

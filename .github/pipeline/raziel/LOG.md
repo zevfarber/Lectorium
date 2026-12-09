@@ -214,3 +214,4 @@
 2026-12-09 raziel-212 (scan p. 43 lines 29-34, fol. 22a): 7 units, 104 words; 212: degrees, signs, sixtieths, planets Raziel-213 starts בחילי דראק״ון.
 2026-12-09 raziel-213 (scan p. 43 lines 34-42, fol. 22a): 11 units, 146 words; 213: Teli, River of Fire, Kimah Raziel-214 starts על כן.
 2026-12-09 raziel-214 (scan p. 44 lines 1-5, fol. 22b): 6 units, 77 words; 214: small stars, Rahatiel, Raziel Raziel-215 starts ובו מלאכי׳ על החדשים.
+2026-12-09 raziel-215 (scan p. 44 lines 5-11, fol. 22b): 13 units, 116 words; 215: month princes, Adar, Esther Raziel-216 starts נורי״אל על דינור.

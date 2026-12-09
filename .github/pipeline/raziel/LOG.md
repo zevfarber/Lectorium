@@ -94,3 +94,4 @@
 2026-12-09 raziel-092 (scan p. 31 lines 32-33, fol. 16a): 3 units, 30 words; raziel-092 drafted in-session: fire and water (p. 31 lines 32-33) Raziel-093 starts וכן מחנות מלאכי חימה.
 2026-12-09 raziel-093 (scan p. 31 lines 33-36, fol. 16a): 7 units, 76 words; raziel-093 drafted in-session: the first firmament (p. 31 lines 33-36) Raziel-094 starts תחת השוטר הראשון שבעים שרים.
 2026-12-09 raziel-094 (scan p. 31 lines 37-40, fol. 16a): 3 units, 67 words; raziel-094 drafted in-session: the first three overseers (p. 31 lines 37-40) Raziel-095 starts תחת השוטר הרביעי.
+2026-12-09 raziel-095 (scan pp. 31-32 (p. 31 line 40 to p. 32 line 3), fol. 16a-16b): 4 units, 67 words; raziel-095 drafted in-session: the last four overseers (p. 31 line 40 to p. 32 line 3) Raziel-096 starts the heading עמואל: המלאך הממונה על הוילון.

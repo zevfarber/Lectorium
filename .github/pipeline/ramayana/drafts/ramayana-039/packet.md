@@ -1,7 +1,7 @@
 # Draft packet — ramayana-039: The sons of Sagara dig the earth (Bālakāṇḍa 39; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-111 novel tokens (novel-forms.json), 81 known (known-forms.json — reuse their readings and glosses).
+107 novel tokens (novel-forms.json), 85 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

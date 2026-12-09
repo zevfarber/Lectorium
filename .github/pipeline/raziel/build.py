@@ -82,6 +82,13 @@ for k, u in enumerate(P.U, 1):
         s["i"] = i
     if n:
         s["n"] = n
+    fl = dict(fl)
+    if "nmw" in fl:  # names given as tokens: every occurrence in the unit is marked
+        ws = [m.group(0) for m in tw]
+        for w in fl["nmw"]:
+            assert w in ws, ("nmw token not in unit", k, w)
+        fl["nm"] = sorted(set(fl.get("nm", [])) | {j for j, w in enumerate(ws) if w in fl["nmw"]})
+        del fl["nmw"]
     s.update({k2: v2 for k2, v2 in fl.items()})
     s["say"] = " ".join(out)
     sents.append(s)
@@ -96,7 +103,7 @@ if any(u[6].get("fig") for u in P.U):
             assert os.path.exists(os.path.join(ROOT, story["imgBase"], g["f"])), g["f"]
 for k, u in enumerate(P.U, 1):
     n = len(WORD_RE.findall(u[0]))
-    assert all(isinstance(x, int) and 0 <= x < n for x in u[6].get("nm", [])), ("nm out of range", k)
+    assert all(isinstance(x, int) and 0 <= x < n for x in sents[k - 1].get("nm", [])), ("nm out of range", k)
 story["sentences"] = sents
 story["glossaryFile"] = "raziel-glossary.json"
 story["wordClips"] = True

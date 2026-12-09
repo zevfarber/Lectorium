@@ -16,6 +16,8 @@ COMMON = {
 }
 
 PART = {
+ "000": {"titleHe": "ספר המלבוש", "titleEn": "The Book of the Garment", "part": "0 · The Book of the Garment (fol. 2b)", "cite": "the page before fol. 3a (scan p. 4)",
+         "about": "This opening page, headed ספר המלבוש, 'the Book of the Garment', praises the book and then its Giver in a long chain of biblical phrases; it tells how Adam used the book's powers, engraved its letters on gold and hid them in a cleft of the rock, and how Seth received the book and hid it in a golden chest."},
  "001": {"titleHe": "תפלת אדם הראשון", "titleEn": "The Prayer of Adam", "part": "1 · The Prayer of Adam (fol. 3a)", "cite": "fol. 3a"},
 }
 # A run adds its part here: {"titleHe": <Hebrew heading or opening words>, "titleEn": <English name>,
@@ -28,7 +30,10 @@ def meta(num):
          "title": "ספר רזיאל המלאך — " + p["titleHe"],
          "titleEn": "Sefer Raziel HaMalakh — " + p["titleEn"],
          "part": p["part"]}
+    if p.get("about"):  # the part's own paragraph replaces the pilot's last-but-one sentences
+        d["about"] = COMMON["about"].split(" This first section")[0] + " " + p["about"] + " A note on honesty" + COMMON["about"].split(" A note on honesty")[1]
     for k, v in COMMON.items():
+        if k == "about" and "about" in d: continue
         d[k] = v.replace("{cite}", p["cite"]) if isinstance(v, str) else v
     # key order as the pilot had it
     order = ["id", "title", "titleEn", "work", "workEn", "part", "language", "langCode", "script", "rtl", "trStyle",

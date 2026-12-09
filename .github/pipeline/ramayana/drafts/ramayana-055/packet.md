@@ -1,7 +1,7 @@
 # Draft packet — ramayana-055: Vasiṣṭha's victory and Viśvāmitra's weapons from Śiva (Bālakāṇḍa 55; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-126 novel tokens (novel-forms.json), 83 known (known-forms.json — reuse their readings and glosses).
+123 novel tokens (novel-forms.json), 86 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

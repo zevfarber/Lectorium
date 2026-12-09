@@ -61,3 +61,4 @@
 - 2026-12-09 · ramayana-052 · Bālakāṇḍa 52: Vasiṣṭha welcomes Viśvāmitra · 24 units · 90 new glossary forms · review: 3 major, 8 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-053 · Bālakāṇḍa 53: Śabalā's feast and Viśvāmitra's demand · 27 units · 118 new glossary forms · review: 1 major, 14 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-054 · Bālakāṇḍa 54: Śabalā's army against Viśvāmitra · 24 units · 95 new glossary forms · review: 4 major, 16 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-055 · Bālakāṇḍa 55: Vasiṣṭha's victory and Viśvāmitra's weapons from Śiva · 29 units · 123 new glossary forms · review: 3 major, 10 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

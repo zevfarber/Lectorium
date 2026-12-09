@@ -24,3 +24,4 @@ Notes for the next readers (sign identification only, from the type and from Uni
 Decided meanwhile: nothing published; the next firing establishes sinuhe-01 from the start with two independent readers as
 the runbook says. Suggestion: a run that has the Agent tool should do this work; reading this type single-handed is slow and
 the unusual forms want a second pair of eyes.
+- 2026-12-09 · sinuhe-01 · An independent first reading (reader A, all 31 rows of pp. 1–4, 297 words, 77 marked unsure) is saved at drafts/sinuhe-01/reader-A.json. It is ONE reader only: the second reader must work without opening it; then diff (hooks.py diff), third reader on differences, pin. The second reader in this session stopped at the weekly usage limit.

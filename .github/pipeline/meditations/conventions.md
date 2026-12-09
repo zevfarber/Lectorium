@@ -90,6 +90,32 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | πρόνοια | "providence" | "providence" |
 | ἄτομοι | "atoms" | "atoms" — Marcus's "providence or atoms" dilemma: note on first occurrence |
 | σύ (self-address) | "you" | "you" |
+| τὸ καθῆκον, τὰ καθήκοντα | "the befitting (thing/things)" | "duty, duties" — note on first use: the Stoic term for an act fitting one's nature and relations |
+| θεώρημα, -ατα | "theory, theories" | "(philosophical) theory, points of theory" — the propositions of a system, as distinct from δόγματα, the principles one lives by |
+| συγκατατίθεμαι / συγκατάθεσις | "assent" (vb. and noun) | "agree, assent" / "assent" — note on first use: the Stoic mind's yes to an impression |
+| καταληπτικός, -ῶς / κατάληψις | "grasping" / "graspingly" / "grasp" | "with a firm grasp" / "firm grasp, secure understanding" — note: Stoic knowledge that has seized its object |
+| περίστασις | "circumstance" | "circumstance(s)", "situation" — what stands round a person, often trying |
+| τῦφος / ἀτύφως | "conceit" / "without conceit" | "vanity" / "without vanity" — note on first use: literally smoke or vapour, hence puffed-up pride |
+| σοφιστής | "sophist" | "sophist" — note on first use: a professional speaker who performs for fees and fame, not a philosopher |
+| τὰ κοινά | "the common affairs" | "public affairs" / "the public good" by context |
+| ἀκοινώνητος | "unfit-for-community" | "unfit for community" / "with no regard for community" (of an impulse) — the opposite of κοινωνικός |
+| ἐπιθυμία | "appetite" | "appetite" (or "craving" where a verb reads better) — one of the four Stoic passions; kept apart from ὄρεξις "desire" |
+| θυμός / θυμόομαι | "anger" / "be angered" | "anger" / "be angry" |
+| λύπη | "pain" | "pain" (the Stoic passion of distress, a "contraction" of the soul — note on first use) |
+| ἡδονή | "pleasure" | "pleasure" |
+| ἁμαρτάνω / ἁμάρτημα, ἁμαρτία | "do-wrong" / "wrongdoing" | "do wrong" / "wrong", "wrongdoing" — note: literally "miss the mark"; where the failure is of skill, not character (nature in 2.11), "err" / "blunder", with a note |
+| καλόν / αἰσχρόν (moral) | "fine" / "shameful" | "honourable" / "disgraceful" |
+| κακοδαιμονέω | "be wretched" | "be wretched" (note: literally "have an ill daimon", opposite of εὐδαιμονέω) |
+| ἀδικέω / ἀδικία | "do-injustice" / "injustice" | "act unjustly", "do injustice" / "injustice" — kept apart from ἁμαρτάνω "do wrong" |
+| οὐσία (of things, of a life) | "substance" | "substance" — the material being of a thing |
+| σύγκρισις / λύσις, διάλυσις | "compounding" / "loosing", "dissolution" | "make-up", "putting together" / "setting free", "dissolution" — the Stoic pair: things are compounded of elements and dissolve back into them |
+| τὰ στοιχεῖα | "the elements" | "the elements" (earth, water, air, fire) |
+| ὑβρίζω ἑαυτήν / ἀνύβριστος | "outrage itself" / "unoutraged" | "wrong itself" / "unwronged" |
+| εἰκῇ / εἰκαιότης | "at random" / "randomness" | "at random" / "aimlessness" |
+| πόνος | "toil" | "pain" where it is set against pleasure as what masters or frightens the soul; "toil", "hardship" elsewhere — bodily pain and hardship, kept apart from λύπη (the passion of distress) |
+| τέλος (of a life) | "the end" | "the end" — note: the Stoic goal at which a whole life aims |
+| αἰών | "eternity" | "endless time" |
+| θεραπεύω / θεραπεία (the daimon) | "tend" / "tending" | "serve", "tend" / "to tend" |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

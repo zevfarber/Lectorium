@@ -1,0 +1,440 @@
+{
+ "id": "meditations-003",
+ "sourceId": "meditations-003",
+ "title": "Ἑωθινὰ ὑπομνήματα",
+ "titleEn": "Morning Thoughts — 2.1–11",
+ "work": "Τὰ εἰς ἑαυτόν",
+ "workEn": "Meditations (Marcus Aurelius)",
+ "part": "Morning Thoughts (2.1–11)",
+ "language": "Ancient Greek",
+ "langCode": null,
+ "source": "Marcus Aurelius, Meditations (Τὰ εἰς ἑαυτόν, “To Himself”), book 2, chapters 2.1–11. Greek text of J. H. Leopold, M. Antoninus Imperator Ad se ipsum (1908), public domain; TEI from PerseusDL/canonical-greekLit tlg0562.tlg001.perseus-grc2, sha256 7e5017cbc9e911a6. Chapter numbers are the standard ones (book.chapter). Text as printed: the editor’s supplements in ⟨ ⟩, words he deletes in [ ], † where he judges the text corrupt beyond repair; verse Marcus quotes is set as verse. Pronunciation: reconstructed Attic, after W. S. Allen, Vox Graeca — the convention used for all Greek in Lectorium; Marcus, writing in the second century AD, spoke a later Greek. Romanization: standard classical transliteration (ē/ō; th/ph/ch; y for υ, u in diphthongs; h = rough breathing; ēi/āi/ōi for iota subscript; ï for a separately sounded ι; accents omitted). All translations were made fresh from the Greek for Lectorium.",
+ "about": "Book 2 opens with Marcus warning himself at daybreak about the difficult people he will meet, and reasoning that none of them can harm him and that he can be neither angry with them nor their enemy. Short notes follow on what a person is made of, on time running out, on doing each act as though it were the last, on Theophrastus' ranking of wrongs, and on why death and life, which come alike to good and bad, are neither good nor evil.",
+ "trStyle": "line",
+ "script": "greek",
+ "numbering": "stanza",
+ "glossaryFile": "meditations-glossary.json",
+ "sentences": [
+  {
+   "t": "Ἕωθεν προλέγειν ἑαυτῷ· συντεύξομαι περιέργῳ, ἀχαρίστῳ, ὑβριστῇ, δολερῷ, βασκάνῳ, ἀκοινωνήτῳ·",
+   "tr": "Heōthen prolegein heautōi· synteuxomai periergōi, acharistōi, hybristēi, dolerōi, baskanōi, akoinōnētōi·",
+   "l": "At dawn, to say-beforehand to oneself: I shall meet with a meddler, an ungrateful man, an insolent man, a deceitful man, an envious man, a man unfit-for-community.",
+   "i": "At daybreak, warn yourself beforehand: I shall come up against someone meddlesome, someone thankless, someone overbearing, sly, grudging, unfit for community.",
+   "n": "Ἕωθεν, 'from dawn', 'at daybreak'. The bare infinitive προλέγειν stands for a command, as in instructions and maxims; ἑαυτῷ, strictly 'to himself', is the reflexive used for any person, and Marcus means himself. προ- gives the forewarning: he rehearses the day before it happens. συντεύξομαι, future of συντυγχάνω, 'meet with', takes the dative of each type; the adjectives stand as nouns ('a meddlesome man'), alongside one true noun, ὑβριστής, 'an insolent man'. ἀκοινώνητος is the opposite of κοινωνικός, 'made for community'.",
+   "p": true,
+   "ln": "2.1"
+  },
+  {
+   "t": "πάντα ταῦτα συμβέβηκεν ἐκείνοις παρὰ τὴν ἄγνοιαν τῶν ἀγαθῶν καὶ κακῶν.",
+   "tr": "panta tauta symbebēken ekeinois para tēn agnoian tōn agathōn kai kakōn.",
+   "l": "All these things have befallen those men through the ignorance of the good things and bad.",
+   "i": "All of this has come upon them from their not knowing what is good and what is bad.",
+   "n": "συμβέβηκεν, perfect of συμβαίνω, 'has happened to, has come to be the case for': a neuter plural subject (πάντα ταῦτα) with a singular verb, the regular Greek rule. παρά with the accusative gives the cause, 'owing to'. τῶν ἀγαθῶν καὶ κακῶν: in Stoic teaching the only true good is virtue and the only true evil vice; the faults just listed come from mistaking what these are."
+  },
+  {
+   "t": "ἐγὼ δὲ τεθεωρηκὼς τὴν φύσιν τοῦ ἀγαθοῦ ὅτι καλόν, καὶ τοῦ κακοῦ ὅτι αἰσχρόν, καὶ τὴν αὐτοῦ τοῦ ἁμαρτάνοντος φύσιν ὅτι μοι συγγενής, οὐχὶ αἵματος ἢ σπέρματος τοῦ αὐτοῦ, ἀλλὰ νοῦ καὶ θείας ἀπομοίρας μέτοχος, οὔτε βλαβῆναι ὑπό τινος αὐτῶν δύναμαι·",
+   "tr": "egō de tetheōrēkōs tēn physin tou agathou hoti kalon, kai tou kakou hoti aischron, kai tēn autou tou hamartanontos physin hoti moi syngenēs, ouchi haimatos ē spermatos tou autou, alla nou kai theias apomoiras metochos, oute blabēnai hypo tinos autōn dynamai·",
+   "l": "But I, having contemplated the nature of the good, that it is fine, and of the bad, that it is shameful, and the nature of the one-doing-wrong himself, that he is kin to me — not of the same blood or seed, but a sharer in mind and a divine portion — can neither be harmed by any of them;",
+   "i": "But I have studied the nature of the good and seen that it is honourable, and of the bad, that it is disgraceful, and the nature of the wrongdoer himself, that he is my kin — not through the same blood or seed, but as one who partakes of mind and of a portion allotted from the divine; and so none of them can do me harm,",
+   "n": "The sentence hangs on the perfect participle τεθεωρηκώς, 'having contemplated'. Each of its three objects carries an ὅτι-clause saying what was seen: Greek often draws a clause's subject forward as the main verb's object ('I saw the good, that it is fine'). καλόν / αἰσχρόν: morally fine / shameful. ἁμαρτάνω is 'miss the mark, go wrong'. νοῦ and ἀπομοίρας depend on μέτοχος, 'sharing in'; ἀπόμοιρα, 'a portion allotted off', is the divine share in each mind. οὔτε opens a chain finished two clauses on."
+  },
+  {
+   "t": "αἰσχρῷ γάρ με οὐδεὶς περιβαλεῖ·",
+   "tr": "aischrōi gar me oudeis peribalei·",
+   "l": "for in the shameful no one will wrap me;",
+   "i": "for no one will wrap me in anything disgraceful;",
+   "n": "περιβαλεῖ, future of περιβάλλω, 'throw around', with the dative of what is thrown around one: 'wrap, entangle me in'. γάρ gives the reason for βλαβῆναι just before. The thought is Stoic: only my own act can make me base, and harm in the strict sense is only moral harm, so another's act cannot harm me."
+  },
+  {
+   "t": "οὔτε ὀργίζεσθαι τῷ συγγενεῖ δύναμαι οὔτε ἀπέχθεσθαι αὐτῷ.",
+   "tr": "oute orgizesthai tōi syngenei dynamai oute apechthesthai autōi.",
+   "l": "nor can I be angry at the kinsman nor be at enmity with him.",
+   "i": "nor can I be angry with one who is my kin, or turn hostile to him.",
+   "n": "The second and third limbs of the οὔτε … οὔτε chain begun with βλαβῆναι. τῷ συγγενεῖ, 'the kinsman', picks up συγγενής above: the article points back, 'this kinsman of mine'. ἀπέχθομαι, 'be hateful to, be at enmity with', takes the dative like ὀργίζομαι; whether Marcus means hating or being hated, the sense is enmity."
+  },
+  {
+   "t": "γεγόναμεν γὰρ πρὸς συνεργίαν ὡς πόδες, ὡς χεῖρες, ὡς βλέφαρα, ὡς οἱ στοῖχοι τῶν ἄνω καὶ κάτω ὀδόντων.",
+   "tr": "gegonamen gar pros synergian hōs podes, hōs cheires, hōs blephara, hōs hoi stoichoi tōn anō kai katō odontōn.",
+   "l": "For we have come-to-be for working-together, like feet, like hands, like eyelids, like the rows of the upper and lower teeth.",
+   "i": "We came into being to work together, as feet do, and hands, and eyelids, and the rows of teeth above and below.",
+   "n": "γεγόναμεν, perfect of γίνομαι (the later spelling of γίγνομαι): 'we have come into being', describing what we now are. πρὸς συνεργίαν, 'for working together': πρός with the accusative of purpose. Each example is a pair whose halves work by meeting each other, foot and foot, lid and lid, upper teeth and lower."
+  },
+  {
+   "t": "τὸ οὖν ἀντιπράσσειν ἀλλήλοις παρὰ φύσιν·",
+   "tr": "to oun antiprassein allēlois para physin·",
+   "l": "So the acting-against one another [is] against nature;",
+   "i": "So to work against one another is against nature,",
+   "n": "τὸ ἀντιπράσσειν, an articular infinitive: the article makes the infinitive a noun, 'the acting against'. The verb 'is' is left out, as often in maxims. παρὰ φύσιν, 'against nature': in Stoic terms, contrary to the order of the universe and to our own make-up as rational, social beings. -σσ- is the later spelling of Attic -ττ- (ἀντιπράττειν)."
+  },
+  {
+   "t": "ἀντιπρακτικὸν δὲ τὸ ἀγανακτεῖν καὶ ἀποστρέφεσθαι.",
+   "tr": "antipraktikon de to aganaktein kai apostrephesthai.",
+   "l": "and a thing of acting-against [are] the being-indignant and turning-away.",
+   "i": "and to be indignant with someone and turn away from him is to work against him.",
+   "n": "ἀντιπρακτικόν, an adjective in -ικός, 'of the acting-against kind', is predicate to two infinitives sharing one article: τὸ ἀγανακτεῖν, 'the being indignant', and ἀποστρέφεσθαι, 'turning oneself away', shunning. The neuter singular adjective without its own noun is the Greek way of saying 'a thing of that sort'. The chapter closes its circle: resentment of the day's difficult people is itself the unnatural working against."
+  },
+  {
+   "t": "Ὅ τί ποτε τοῦτό εἰμι, σαρκία ἐστὶ καὶ πνευμάτιον καὶ τὸ ἡγεμονικόν.",
+   "tr": "Ho ti pote touto eimi, sarkia esti kai pneumation kai to hēgemonikon.",
+   "l": "Whatever-in-the-world this is that I am, it is bits-of-flesh and a little-breath and the ruling-part.",
+   "i": "Whatever exactly this thing is that I am, it comes to scraps of flesh, a wisp of breath, and the ruling part.",
+   "n": "Ὅ τί ποτε, 'whatever in the world': ποτε adds indefiniteness. σαρκία and πνευμάτιον are diminutives, 'little bits of flesh', 'a little breath', and the diminutive is contemptuous; the singular ἐστί serves the whole list. πνεῦμα is the breath-soul, the warm air that the Stoics held animates the body. τὸ ἡγεμονικόν, the ruling part: the Stoic term for the mind's command centre, where impressions are judged and assent is given.",
+   "p": true,
+   "ln": "2.2"
+  },
+  {
+   "t": "[ἄφες τὰ βιβλία· μηκέτι σπῶ. οὐ δέδοται, ἀλλ’ ὡς ἤδη ἀποθνῄσκων] τῶν μὲν σαρκίων καταφρόνησον·",
+   "tr": "[aphes ta biblia· mēketi spō. ou dedotai, all’ hōs ēdē apothnēiskōn] tōn men sarkiōn kataphronēson·",
+   "l": "[Let the books go; no longer be pulled-about; it is not granted; but as already dying] the bits-of-flesh despise:",
+   "i": "Hold the flesh in contempt:",
+   "n": "Square brackets mark words Leopold judges out of place here and deletes: 'Let the books go; be pulled about no longer; it is not granted; but as one already dying'. They read like a stray note — 2.3 below also tells him to throw away his thirst for books — so l keeps them and i leaves them out; why they stand here is not known. σπῶ is the present middle imperative of σπάω, 'be drawn this way and that'. καταφρόνησον, aorist imperative, 'despise', takes the genitive. μέν looks ahead to θέασαι δέ."
+  },
+  {
+   "t": "λύθρος καὶ ὀστάρια καὶ κροκύφαντος, ἐκ νεύρων, φλεβίων, ἀρτηριῶν πλεγμάτιον.",
+   "tr": "lythros kai ostaria kai krokyphantos, ek neurōn, phlebiōn, artēriōn plegmation.",
+   "l": "gore and little-bones and a woven-net, from sinews, little-veins, arteries a little-plaiting.",
+   "i": "gore, bits of bone, a mesh: a little plaiting of sinews, veins and arteries.",
+   "n": "No verb: the list says what the flesh is. λύθρος is gore, blood shed or clotted — Homer's word for the filth of battle. ὀστάρια, φλεβία, πλεγμάτιον are diminutives again, 'little bones', 'little veins', 'a little plaiting'. κροκύφαντος is a woven net, properly, it seems, a woman's net for the hair; Marcus uses it for the body's mesh. νεῦρα can be sinews or nerves; ancient anatomy did not always tell them apart."
+  },
+  {
+   "t": "θέασαι δὲ καὶ τὸ πνεῦμα ὁποῖόν τί ἐστιν·",
+   "tr": "theasai de kai to pneuma hopoion ti estin·",
+   "l": "And look also at the breath, what sort of thing it is:",
+   "i": "Consider the breath too, what sort of thing it is:",
+   "n": "θέασαι, aorist imperative of θεάομαι, 'look at, contemplate'. Again the subject of the dependent question is drawn forward as the object: 'look at the breath, what kind of thing it is'. ὁποῖόν τι, 'of what sort': the indefinite τι makes it 'what kind of a thing'."
+  },
+  {
+   "t": "ἄνεμος, οὐδὲ ἀεὶ τὸ αὐτό, ἀλλὰ πάσης ὥρας ἐξεμούμενον καὶ πάλιν ῥοφούμενον.",
+   "tr": "anemos, oude aei to auto, alla pasēs hōras exemoumenon kai palin rhophoumenon.",
+   "l": "wind, and not even always the same, but every hour being vomited out and again being gulped in.",
+   "i": "wind, and not even always the same wind: every hour it is retched out and slurped back down.",
+   "n": "ἄνεμος, 'wind': the breath-soul reduced to moving air. The neuter τὸ αὐτό and the neuter participles agree with πνεῦμα, not with masculine ἄνεμος. πάσης ὥρας, genitive of time within which: 'every hour', constantly. ἐξεμέω is 'vomit out', ῥοφέω 'gulp down, slurp': breathing described as crudely as he can."
+  },
+  {
+   "t": "τρίτον οὖν ἐστι τὸ ἡγεμονικόν.",
+   "tr": "triton oun esti to hēgemonikon.",
+   "l": "Third, then, is the ruling-part.",
+   "i": "The third, then, is the ruling part.",
+   "n": "τρίτον, 'third', is the predicate: the ruling part is the third of the three named at the start, and the one the rest of the chapter is about. οὖν resumes the list after the two contemptuous asides."
+  },
+  {
+   "t": "ὧδε ἐπινοήθητι· γέρων εἶ·",
+   "tr": "hōde epinoēthēti· gerōn ei·",
+   "l": "Think of it thus: you are an old man;",
+   "i": "Think on it like this: you are an old man.",
+   "n": "ἐπινοήθητι, aorist imperative, passive in form but active in sense, of ἐπινοέω, 'think on, consider'. ὧδε, 'thus', points forward to what follows. γέρων εἶ: Marcus is speaking to himself, and calls himself an old man."
+  },
+  {
+   "t": "μηκέτι τοῦτο ἐάσῃς δουλεῦσαι, μηκέτι καθ’ ὁρμὴν ἀκοινώνητον νευροσπαστηθῆναι, μηκέτι τὸ εἱμαρμένον ἢ παρὸν δυσχερᾶναι ἢ μέλλον ὑπιδέσθαι.",
+   "tr": "mēketi touto easēis douleusai, mēketi kath’ hormēn akoinōnēton neurospastēthēnai, mēketi to heimarmenon ē paron dyscheranai ē mellon hypidesthai.",
+   "l": "no longer allow this to be a slave, no longer to be string-pulled by impulse unfit-for-community, no longer to be displeased at the fated as present or to look askance at it as coming.",
+   "i": "Do not let that ruling part be a slave any longer, or dangle and twitch on the strings of an impulse with no regard for community, or resent what fate brings now, or eye with suspicion what it will bring.",
+   "n": "μηκέτι with the aorist subjunctive ἐάσῃς is a prohibition: 'do not any longer allow'. τοῦτο, the ruling part, is subject of all three infinitives. νευροσπαστέω is to work a puppet by its strings. ὁρμή, 'impulse', is the Stoic term for the mind's movement toward action. τὸ εἱμαρμένον, 'what is fated', is taken twice: resented (δυσχερᾶναι) as παρόν, present, or eyed with suspicion (ὑπιδέσθαι, aorist of ὑφοράω) as μέλλον, to come."
+  },
+  {
+   "t": "Τὰ τῶν θεῶν προνοίας μεστά.",
+   "tr": "Ta tōn theōn pronoias mesta.",
+   "l": "The things of the gods [are] full of providence.",
+   "i": "What the gods do is brimful of providence.",
+   "n": "Τὰ τῶν θεῶν, 'the things of the gods': the neuter article with a genitive makes a noun, 'what belongs to or comes from the gods'. The verb 'are' is understood. μεστός takes the genitive of what fills. πρόνοια, 'providence', literally 'forethought': the Stoic teaching that the universe is ordered by a divine reason that provides for the good of the whole.",
+   "p": true,
+   "ln": "2.3"
+  },
+  {
+   "t": "τὰ τῆς τύχης οὐκ ἄνευ φύσεως ἢ συγκλώσεως καὶ ἐπιπλοκῆς τῶν προνοίᾳ διοικουμένων.",
+   "tr": "ta tēs tychēs ouk aneu physeōs ē synklōseōs kai epiplokēs tōn pronoiāi dioikoumenōn.",
+   "l": "The things of fortune [are] not without nature or a spinning-together and interweaving of the things by providence administered.",
+   "i": "Even what belongs to chance is not apart from nature, or from the joint spinning and intertwining of all the things that providence governs.",
+   "n": "τὰ τῆς τύχης, 'the things of chance', set against τὰ τῶν θεῶν: even what looks like luck lies inside the order. σύγκλωσις, 'spinning together', recalls the Fates spinning a life's thread; ἐπιπλοκή is 'interweaving'. τῶν … διοικουμένων, present passive participle, 'of the things being managed', with προνοίᾳ the dative of the means: διοικέω, 'run a household, administer', is the Stoic word for the governing of the world."
+  },
+  {
+   "t": "πάντα ἐκεῖθεν ῥεῖ·",
+   "tr": "panta ekeithen rhei·",
+   "l": "All things flow from there;",
+   "i": "Everything flows from that source,",
+   "n": "ἐκεῖθεν, 'from there': from the providence and nature just named. ῥεῖ, contracted from ῥέει, 'flows', is singular with the neuter plural subject πάντα."
+  },
+  {
+   "t": "πρόσεστι δὲ τὸ ἀναγκαῖον καὶ τὸ τῷ ὅλῳ κόσμῳ συμφέρον, οὗ μέρος εἶ.",
+   "tr": "prosesti de to anankaion kai to tōi holōi kosmōi sympheron, hou meros ei.",
+   "l": "and there is besides the necessary and the advantageous to the whole world-order, of which you are a part.",
+   "i": "and with it come necessity and what benefits the whole world, of which you are a part.",
+   "n": "πρόσεστι, 'is present besides, is added'. τὸ ἀναγκαῖον and τὸ … συμφέρον are an adjective and a participle made nouns by the article: 'the necessary', 'the beneficial'. ὁ κόσμος is not just 'the world' but an ordered whole; the word first meant 'order, arrangement'. οὗ, genitive of the relative, depends on μέρος: 'of which you are a part'."
+  },
+  {
+   "t": "παντὶ δὲ φύσεως μέρει ἀγαθόν, ὃ φέρει ἡ τοῦ ὅλου φύσις καὶ ὃ ἐκείνης ἐστὶ σωστικόν.",
+   "tr": "panti de physeōs merei agathon, ho pherei hē tou holou physis kai ho ekeinēs esti sōstikon.",
+   "l": "And to every part of nature [is] good what the nature of the whole brings and what is preservative of that.",
+   "i": "And whatever the nature of the whole brings, and whatever helps to preserve it, is good for each part of nature.",
+   "n": "ἀγαθόν is the predicate, the two ὅ-clauses its subject: 'good for each part is what … and what …'. ἐκείνης, 'of that', means the nature of the whole. σωστικός, 'apt to preserve', takes the genitive. τὸ ὅλον, 'the whole': the universe thought of as one complete thing, of which every nature is a part."
+  },
+  {
+   "t": "σῴζουσι δὲ κόσμον, ὥσπερ αἱ τῶν στοιχείων, οὕτως καὶ αἱ τῶν συγκριμάτων μεταβολαί.",
+   "tr": "sōizousi de kosmon, hōsper hai tōn stoicheiōn, houtōs kai hai tōn synkrimatōn metabolai.",
+   "l": "And they preserve the world-order — as the changes of the elements, so also the changes of the compounds.",
+   "i": "The world is kept in being by the changes of the elements and, no less, by those of the things compounded from them.",
+   "n": "The subject comes last: αἱ … μεταβολαί, 'the changes', serves both the elements (στοιχεῖα: earth, water, air, fire) and the compounds (συγκρίματα, things put together from them). ὥσπερ … οὕτως καί, 'as … so also'. In Stoic physics the elements pass into one another continually, and the bodies made of them are formed and broken up; that ceaseless change is what keeps the whole."
+  },
+  {
+   "t": "ταῦτά σοι ἀρκείτω καὶ δόγματα ἔστω.",
+   "tr": "tauta soi arkeitō kai dogmata estō.",
+   "l": "Let these suffice you, and let them be doctrines.",
+   "i": "Let these things be enough for you, and hold them as your principles.",
+   "n": "ἀρκείτω and ἔστω are third-person imperatives, 'let them suffice', 'let them be' — a neuter plural subject again with a singular verb. δόγματα is the predicate. δόγμα, a settled principle held as true, is the Stoic word for the convictions one acts from."
+  },
+  {
+   "t": "τὴν δὲ τῶν βιβλίων δίψαν ῥῖψον, ἵνα μὴ γογγύζων ἀποθάνῃς, ἀλλὰ ἵλεως ἀληθῶς καὶ ἀπὸ καρδίας εὐχάριστος τοῖς θεοῖς.",
+   "tr": "tēn de tōn bibliōn dipsan rhipson, hina mē gongyzōn apothanēis, alla hileōs alēthōs kai apo kardias eucharistos tois theois.",
+   "l": "And the thirst for books throw away, so that you may not die grumbling, but gracious truly and from the heart thankful to the gods.",
+   "i": "Fling away your thirst for books, so that you do not die muttering but truly at peace, and thankful to the gods from the heart.",
+   "n": "δίψαν ῥῖψον, 'thirst … fling': the near-rhyme is Marcus's. ἵνα μή with the aorist subjunctive is a purpose clause, 'so that you may not die'. γογγύζω, 'mutter, grumble', is a late, colloquial word. ἵλεως, nominative of an Attic second-declension adjective, is 'gracious, kindly', a word used of gods well disposed; here 'in good grace'. ἀληθῶς may go with ἵλεως alone or with the whole phrase."
+  },
+  {
+   "t": "Μέμνησο ἐκ πόσου ταῦτα ἀναβάλλῃ καὶ ὁποσάκις προθεσμίας λαβὼν παρὰ τῶν θεῶν οὐ χρᾷ αὐταῖς.",
+   "tr": "Memnēso ek posou tauta anaballēi kai hoposakis prothesmias labōn para tōn theōn ou chrāi autais.",
+   "l": "Remember from how long ago you put these things off, and how many times, having received days-of-grace from the gods, you do not use them.",
+   "i": "Call to mind for how long now you have been deferring all this, and how many times the gods have granted you a term of grace that you leave unused.",
+   "n": "Μέμνησο, perfect imperative of μιμνῄσκομαι, 'remember'. ἐκ πόσου, 'from how long ago', with the present ἀναβάλλῃ (2nd sing. middle, 'you put off'): 'how long you have been putting off'. ταῦτα is left vague: the practice of what has just been said. προθεσμία is a legal word, the day fixed for a payment or an appearance — a deadline, and so a respite before it. χρᾷ, 'you use' (the later form of Attic χρῇ), with the dative: he still does not.",
+   "p": true,
+   "ln": "2.4"
+  },
+  {
+   "t": "δεῖ δὲ ἤδη ποτὲ αἰσθέσθαι τίνος κόσμου μέρος εἶ καὶ τίνος διοικοῦντος τὸν κόσμον ἀπόρροια ὑπέστης καὶ ὅτι ὅρος ἐστί σοι περιγεγραμμένος τοῦ χρόνου,",
+   "tr": "dei de ēdē pote aisthesthai tinos kosmou meros ei kai tinos dioikountos ton kosmon aporroia hypestēs kai hoti horos esti soi perigegrammenos tou chronou,",
+   "l": "And you must now at last perceive of what world-order you are a part, and of what governor of the world-order an outflow you came-into-being, and that a limit of time has been drawn around you,",
+   "i": "And now, at long last, you must grasp what kind of world you are part of, and from what governor of that world you have flowed out and come to be, and that a boundary has been drawn around your time,",
+   "n": "δεῖ … αἰσθέσθαι, 'you must perceive' (aorist infinitive of αἰσθάνομαι, 'grasp, realize'). ἤδη ποτέ, 'now at last'. Two indirect questions with τίνος, 'of what?', then an ὅτι-clause. ἀπόρροια, 'an outflow, emanation': Marcus pictures himself as having streamed out from the world's governor. ὑπέστης, aorist of ὑφίστημι, 'you came to subsist, came into being'. περιγεγραμμένος, perfect passive participle, 'drawn around', as a line marks out a plot."
+  },
+  {
+   "t": "ᾧ ἐὰν εἰς τὸ ἀπαιθριάσαι μὴ χρήσῃ, οἰχήσεται [οἰχήσῃ] καὶ αὖθις οὐκ ἐξέσται.",
+   "tr": "hōi ean eis to apaithriasai mē chrēsēi, oichēsetai [oichēsēi] kai authis ouk exestai.",
+   "l": "which, if you do not use it for the clearing-the-sky, will be gone [you will be gone] and again it will not be possible.",
+   "i": "and unless you spend it in clearing your sky, it will be gone, and there will be no second chance.",
+   "n": "ᾧ, dative relative after χρήσῃ (aorist subjunctive of χράομαι, 'use'), with ἐάν … μή, 'if … not'. εἰς τὸ ἀπαιθριάσαι, articular infinitive: ἀπαιθριάζω, 'clear to open sky' (αἴθριος, 'fair, cloudless'), is weather made a figure for the mind. Leopold prints οἰχήσῃ, 'you will be gone', in square brackets as a word to delete; two forms of one verb side by side look like a variant written beside the line and copied into it; kept, it makes both the time and you depart. l keeps it, i follows Leopold. ἐξέσται, 'it will be allowed'."
+  },
+  {
+   "t": "Πάσης ὥρας φρόντιζε στιβαρῶς ὡς Ῥωμαῖος καὶ ἄρρην τὸ ἐν χερσὶ μετὰ τῆς ἀκριβοῦς καὶ ἀπλάστου σεμνότητος καὶ φιλοστοργίας καὶ ἐλευθερίας καὶ δικαιότητος πράσσειν καὶ σχολὴν σαυτῷ ἀπὸ πασῶν τῶν ἄλλων φαντασιῶν πορίζειν.",
+   "tr": "Pasēs hōras phrontize stibarōs hōs Rhōmaios kai arrēn to en chersi meta tēs akribous kai aplastou semnotētos kai philostorgias kai eleutherias kai dikaiotētos prassein kai scholēn sautōi apo pasōn tōn allōn phantasiōn porizein.",
+   "l": "Every hour take-thought firmly, as a Roman and a male, to do the thing in hand with the exact and unfeigned gravity and affection and freedom and justice, and to provide yourself leisure from all the other impressions.",
+   "i": "At every hour, set your mind sturdily, as a Roman and as a man, on doing the work at hand with exact and unaffected gravity, with warmth of affection, with freedom and with justice, and on giving yourself respite from every other impression.",
+   "n": "φρόντιζε, 'take thought, see to it', governs two infinitives, πράσσειν and πορίζειν. τὸ ἐν χερσί, 'what is in (your) hands', the task before you. ἄρρην, 'male', i.e. manly, firm. The four nouns after μετά give the manner: σεμνότης 'gravity', φιλοστοργία 'warm affection' (properly family love), ἐλευθερία 'freedom', δικαιότης 'justice'. φαντασία, 'impression': the Stoic term for whatever presents itself to the mind, to be judged before it is accepted. σαυτῷ is the contracted σεαυτῷ.",
+   "p": true,
+   "ln": "2.5"
+  },
+  {
+   "t": "ποριεῖς δέ, ἂν ὡς ἐσχάτην τοῦ βίου ἑκάστην πρᾶξιν ἐνεργῇς, ἀπηλλαγμένος πάσης εἰκαιότητος καὶ ἐμπαθοῦς ἀποστροφῆς ἀπὸ τοῦ αἱροῦντος λόγου καὶ ὑποκρίσεως καὶ φιλαυτίας καὶ δυσαρεστήσεως πρὸς τὰ συμμεμοιραμένα.",
+   "tr": "porieis de, an hōs eschatēn tou biou hekastēn praxin energēis, apēllagmenos pasēs eikaiotētos kai empathous apostrophēs apo tou hairountos logou kai hypokriseōs kai philautias kai dysarestēseōs pros ta symmemoiramena.",
+   "l": "And you will provide it, if you perform each action as the last of life, freed from all randomness and passionate turning-away from the convincing reason, and pretence and self-love and discontent with the things allotted-together.",
+   "i": "And you will find that respite if you carry out each act as your life's last, rid of all aimlessness, of every passion-driven turning away from the reason that convinces, of pretence, of self-love, and of discontent with what has been allotted to you.",
+   "n": "ποριεῖς, Attic future of πορίζω, picks up πορίζειν: 'you will provide it' (the respite). ἄν = ἐάν, with the subjunctive ἐνεργῇς. ἀπηλλαγμένος, perfect participle, 'rid of', takes the genitive of the whole list. ἐμπαθής, 'driven by passion': πάθος in the Stoic sense, a disordered emotion. ὁ αἱρῶν λόγος is reason that 'takes' the argument, that convinces. τὰ συμμεμοιραμένα, 'what has been apportioned along with (you)': one's lot."
+  },
+  {
+   "t": "ὁρᾷς πῶς ὀλίγα ἐστίν, ὧν κρατήσας τις δύναται εὔρουν καὶ θεουδῆ βιῶσαι βίον·",
+   "tr": "horāis pōs oliga estin, hōn kratēsas tis dynatai euroun kai theoudē biōsai bion·",
+   "l": "You see how few are the things, having mastered which one can live a well-flowing and god-fearing life;",
+   "i": "You see how few things there are to master for a man to live a life that runs smoothly and reveres the gods;",
+   "n": "ὧν … κρατήσας, 'having mastered which': the relative is genitive with κρατέω. εὔρουν (from εὔρους, 'well-flowing') recalls the Stoic definition of happiness as a good flow of life (εὔροια βίου). θεουδής is an old poetic word, 'god-fearing'; whether Marcus means 'reverent' or 'godlike' is not certain. βιῶσαι βίον, 'live a life', the cognate accusative."
+  },
+  {
+   "t": "καὶ γὰρ οἱ θεοὶ πλέον οὐδὲν ἀπαιτήσουσι παρὰ τοῦ ταῦτα φυλάσσοντος.",
+   "tr": "kai gar hoi theoi pleon ouden apaitēsousi para tou tauta phylassontos.",
+   "l": "for indeed the gods will demand nothing more from the one keeping these things.",
+   "i": "for even the gods will require nothing more of one who keeps to these.",
+   "n": "καὶ γάρ, 'for indeed, for even'. ἀπαιτέω, 'demand back, require as due', with παρά and the genitive of the person. τοῦ … φυλάσσοντος, an articular participle, 'the one guarding, keeping'; -σσ- for Attic -ττ- again."
+  },
+  {
+   "t": "Ὕβριζε, ὕβριζε σεαυτήν, ὦ ψυχή·",
+   "tr": "Hybrize, hybrize seautēn, ō psychē·",
+   "l": "Outrage, outrage yourself, O soul;",
+   "i": "Insult yourself, then, soul, go on insulting yourself;",
+   "n": "The present imperative repeated is bitter irony: 'go on, keep outraging yourself'. ὑβρίζω is to treat with contempt and violence, to insult or degrade. σεαυτήν is feminine to agree with ψυχή, the soul he addresses; ὦ marks the vocative.",
+   "p": true,
+   "ln": "2.6"
+  },
+  {
+   "t": "τοῦ δὲ τιμῆσαι σεαυτὴν οὐκέτι καιρὸν ἕξεις·",
+   "tr": "tou de timēsai seautēn ouketi kairon hexeis·",
+   "l": "but of the honouring yourself you will no longer have the occasion.",
+   "i": "but there will be no more occasion for you to honour yourself.",
+   "n": "τοῦ τιμῆσαι, articular infinitive in the genitive, depending on καιρόν: 'occasion for the honouring'. καιρός is the right moment, the opportunity. οὐκέτι with the future: 'you will no longer have it' — the time is running out."
+  },
+  {
+   "t": "εἷς γὰρ ὁ βίος ἑκάστῳ, οὗτος δέ σοι σχεδὸν διήνυσται, μὴ αἰδουμένῃ σεαυτήν, ἀλλ’ ἐν ταῖς ἄλλων ψυχαῖς τιθεμένῃ τὴν σὴν εὐμοιρίαν.",
+   "tr": "heis gar ho bios hekastōi, houtos de soi schedon diēnystai, mē aidoumenēi seautēn, all’ en tais allōn psychais tithemenēi tēn sēn eumoirian.",
+   "l": "For one [is] the life for each, and this for you is nearly accomplished, not revering yourself, but in the souls of others placing your own good-portion.",
+   "i": "Each person has one life only, and yours has nearly run its course, while you feel no reverence for yourself, and make your good fortune depend on what goes on in other men's souls.",
+   "n": "εἷς … ὁ βίος, 'one (is) the life': no verb. διήνυσται, perfect passive of διανύω, 'has been brought to its end'. The participles αἰδουμένῃ and τιθεμένῃ are feminine datives agreeing with σοι, the soul addressed: 'for you, not respecting yourself'. αἰδέομαι is to feel the awe or shame that makes one respect. εὐμοιρία, 'a good portion', is happiness as one's share; ἐν ταῖς ἄλλων ψυχαῖς, in what others think of you."
+  },
+  {
+   "t": "Περισπᾷ τί σε τὰ ἔξωθεν ἐμπίπτοντα;",
+   "tr": "Perispāi ti se ta exōthen empiptonta;",
+   "l": "Do the things falling-upon [you] from outside distract you at all?",
+   "i": "Are you being pulled this way and that by what falls upon you from outside?",
+   "n": "περισπάω, 'drag around, draw away', is the word for distraction. τὰ ἔξωθεν ἐμπίπτοντα, articular participle, 'the things falling in from outside': events and impressions that come at the mind. τί σε: the τι may be the indefinite 'at all', accented because the enclitic σε follows, or the interrogative 'why?'; the sense is nearly the same. ';' is the Greek question mark.",
+   "p": true,
+   "ln": "2.7"
+  },
+  {
+   "t": "καὶ σχολὴν πάρεχε σεαυτῷ τοῦ προσμανθάνειν ἀγαθόν τι καὶ παῦσαι ῥεμβόμενος.",
+   "tr": "kai scholēn pareche seautōi tou prosmanthanein agathon ti kai pausai rhembomenos.",
+   "l": "Then give yourself leisure for the learning-besides something good, and stop roving-about.",
+   "i": "Then grant yourself the leisure to add some good thing to what you know, and stop drifting.",
+   "n": "καί here is 'then, in that case', after the question. σχολή, 'leisure, free time', with the genitive articular infinitive τοῦ προσμανθάνειν, 'for learning besides'. παῦσαι, aorist imperative middle of παύω, 'stop', with a participle: 'stop roving'. ῥέμβομαι, 'roam, wander about aimlessly'."
+  },
+  {
+   "t": "ἤδη δὲ καὶ τὴν ἑτέραν περιφορὰν φυλακτέον·",
+   "tr": "ēdē de kai tēn heteran periphoran phylakteon·",
+   "l": "And now the other whirling-about too must be guarded-against;",
+   "i": "But you must also guard against the other kind of whirl;",
+   "n": "φυλακτέον, the verbal adjective in -τέον: 'one must guard against', with an accusative object (τὴν ἑτέραν περιφοράν). περιφορά is a carrying round, a whirling. 'The other' kind is defined next: not being spun about by events outside, but by one's own aimless busyness."
+  },
+  {
+   "t": "ληροῦσι γὰρ καὶ διὰ πράξεων οἱ κεκμηκότες τῷ βίῳ καὶ μὴ ἔχοντες σκοπόν, ἐφ’ ὃν πᾶσαν ὁρμὴν καὶ καθάπαξ φαντασίαν ἀπευθύνουσιν.",
+   "tr": "lērousi gar kai dia praxeōn hoi kekmēkotes tōi biōi kai mē echontes skopon, eph’ hon pasan hormēn kai kathapax phantasian apeuthynousin.",
+   "l": "for they talk-nonsense through actions too, those who are weary with life and do not have a target, at which they direct every impulse and, in a word, impression.",
+   "i": "for there are those who babble in deeds as well — men worn out by living, with no target toward which to steer every impulse and, in a word, every impression.",
+   "n": "ληρέω is 'talk nonsense, babble'; καὶ διὰ πράξεων, 'through actions too': one can drivel in deeds as well as words. οἱ κεκμηκότες, perfect participle of κάμνω, 'those who have grown weary'; τῷ βίῳ may be 'by life' or 'in life', having toiled at it. σκοπός is a mark aimed at; ἀπευθύνω, 'steer straight toward'. καθάπαξ, 'once for all', here 'in a word'. Impulse (the mind's urge to act) and impression (what it takes in) both need that target."
+  },
+  {
+   "t": "Παρὰ μὲν τὸ μὴ ἐφιστάνειν, τί ἐν τῇ ἄλλου ψυχῇ γίνεται, οὐ ῥᾳδίως τις ὤφθη κακοδαιμονῶν·",
+   "tr": "Para men to mē ephistanein, ti en tēi allou psychēi ginetai, ou rhāidiōs tis ōphthē kakodaimonōn·",
+   "l": "On account of the not attending to what happens in another's soul, not readily has anyone been seen being wretched;",
+   "i": "No one is easily found wretched for not attending to what goes on in another's soul;",
+   "n": "παρά with the accusative of cause again, governing an articular infinitive: 'owing to the not attending'. ἐφιστάνω is a later present of ἐφίστημι, 'set (the mind) on', i.e. pay attention. ὤφθη, aorist passive of ὁράω, is gnomic, stating a general truth. κακοδαιμονέω, 'be wretched', literally 'have an ill daimon', is the opposite of εὐδαιμονέω, 'be happy'. γίνεται is the later spelling of γίγνεται.",
+   "p": true,
+   "ln": "2.8"
+  },
+  {
+   "t": "τοὺς δὲ τοῖς τῆς ἰδίας ψυχῆς κινήμασι μὴ παρακολουθοῦντας ἀνάγκη κακοδαιμονεῖν.",
+   "tr": "tous de tois tēs idias psychēs kinēmasi mē parakolouthountas anankē kakodaimonein.",
+   "l": "but those not following the motions of their own soul, [it is] necessity to be wretched.",
+   "i": "but those who do not follow closely the stirrings of their own soul must be wretched.",
+   "n": "ἀνάγκη, 'it is necessary', with the accusative and infinitive (τοὺς … μὴ παρακολουθοῦντας … κακοδαιμονεῖν). παρακολουθέω, 'follow closely, keep pace with', is to watch one's own mind attentively. κινήματα, 'movements', are the soul's stirrings: impressions, impulses, assents. μέν … δέ sets another's soul against one's own."
+  },
+  {
+   "t": "Τούτων ἀεὶ δεῖ μεμνῆσθαι, τίς ἡ τῶν ὅλων φύσις καὶ τίς ἡ ἐμὴ καὶ πῶς αὕτη πρὸς ἐκείνην ἔχουσα καὶ ὁποῖόν τι μέρος ὁποίου τοῦ ὅλου οὖσα καὶ ὅτι οὐδεὶς ὁ κωλύων τὰ ἀκόλουθα τῇ φύσει, ἧς μέρος εἶ, πράσσειν τε ἀεὶ καὶ λέγειν.",
+   "tr": "Toutōn aei dei memnēsthai, tis hē tōn holōn physis kai tis hē emē kai pōs hautē pros ekeinēn echousa kai hopoion ti meros hopoiou tou holou ousa kai hoti oudeis ho kōlyōn ta akoloutha tēi physei, hēs meros ei, prassein te aei kai legein.",
+   "l": "These things one must always remember: what the nature of the wholes [is], and what mine, and how this is-disposed toward that, and what sort of part of what sort of whole it is, and that there is no one who prevents [you] from both doing and saying always the things consequent on the nature of which you are a part.",
+   "i": "Always remember these: what the nature of the universe is, and what my nature is, and how mine stands toward that one — what kind of part of what kind of whole; and that no one stands in the way of your doing and saying, always, whatever is in keeping with the nature you are part of.",
+   "n": "δεῖ μεμνῆσθαι, 'one must remember' (perfect infinitive of μιμνῄσκομαι), with the genitive τούτων spelled out in what follows. ἡ τῶν ὅλων φύσις, 'the nature of the wholes', is the Stoic phrase for the nature of the universe. The participles ἔχουσα and οὖσα stand loosely where finite verbs are expected: a notebook's looseness. πῶς ἔχω πρός, 'how one stands toward'. ὁ κωλύων, 'the one hindering'. Marcus slips from 'my nature' to 'you are a part'.",
+   "p": true,
+   "ln": "2.9"
+  },
+  {
+   "t": "Φιλοσόφως ὁ Θεόφραστος ἐν τῇ συγκρίσει τῶν ἁμαρτημάτων, ὡς ἄν τις κοινότερον τὰ τοιαῦτα συγκρίνειε, φησὶ βαρύτερα εἶναι τὰ κατ’ ἐπιθυμίαν πλημμελούμενα τῶν κατὰ θυμόν.",
+   "tr": "Philosophōs ho Theophrastos en tēi synkrisei tōn hamartēmatōn, hōs an tis koinoteron ta toiauta synkrineie, phēsi barytera einai ta kat’ epithymian plēmmeloumena tōn kata thymon.",
+   "l": "Philosophically Theophrastus, in the comparison of wrongdoings — as one might compare such things in a more common way — says weightier are the things done-amiss according to appetite than those according to anger.",
+   "i": "Theophrastus speaks as a philosopher when, comparing wrongdoings in the way one might compare such things in ordinary terms, he says that wrongs committed from appetite are graver than those committed from anger.",
+   "n": "Φιλοσόφως, 'philosophically', as a true philosopher would, goes with φησί. Theophrastus was Aristotle's pupil and his successor as head of the school; Marcus does not name the work. ὡς ἄν τις … συγκρίνειε, potential optative, 'as one might compare': the Stoics held all wrongs equally wrong, so grading them is speaking κοινότερον, 'in the more common way'. τὰ πλημμελούμενα, 'things done amiss': πλημμελέω is to strike a false note, hence to offend. ἐπιθυμία, 'appetite', craving; θυμός, 'anger'. τῶν κατὰ θυμόν is the genitive of comparison.",
+   "p": true,
+   "ln": "2.10"
+  },
+  {
+   "t": "ὁ γὰρ θυμούμενος μετά τινος λύπης καὶ λεληθυίας συστολῆς φαίνεται τὸν λόγον ἀποστρεφόμενος·",
+   "tr": "ho gar thymoumenos meta tinos lypēs kai lelēthuias systolēs phainetai ton logon apostrephomenos·",
+   "l": "For the one angered, with a certain pain and an unnoticed contraction, is plainly turning-away from reason;",
+   "i": "For the angry man is plainly turning his back on reason with a certain pain and a hidden tightening of the soul,",
+   "n": "φαίνεται with a participle (ἀποστρεφόμενος) means 'is plainly doing it'. λεληθυίας, perfect participle of λανθάνω, 'escaping notice': the contraction is hidden, even from himself. συστολή, 'contraction, shrinking': the Stoics defined pain (λύπη) as a contraction of the soul, and pleasure as a swelling. λόγος here is reason, the faculty anger turns away from."
+  },
+  {
+   "t": "ὁ δὲ κατ’ ἐπιθυμίαν ἁμαρτάνων, ὑφ’ ἡδονῆς ἡττώμενος ἀκολαστότερός πως φαίνεται καὶ θηλύτερος ἐν ταῖς ἁμαρτίαις.",
+   "tr": "ho de kat’ epithymian hamartanōn, hyph’ hēdonēs hēttōmenos akolastoteros pōs phainetai kai thēlyteros en tais hamartiais.",
+   "l": "but the one doing-wrong according to appetite, being overcome by pleasure, appears somehow more unrestrained and more womanish in his wrongdoings.",
+   "i": "while the man who does wrong from appetite, overpowered by pleasure, seems somehow more self-indulgent and more womanish in his wrongs.",
+   "n": "ἡττώμενος, 'being defeated' (ἡττάομαι, keeping its Attic -ττ-), with ὑπό and the genitive of the victor, pleasure. ἀκολαστότερος, comparative of ἀκόλαστος, 'unchecked, licentious', literally 'uncorrected'. θηλύτερος, 'more womanish', is the ancient moralists' word for giving way to softness. πως, 'somehow, in a way', hedges the judgment."
+  },
+  {
+   "t": "ὀρθῶς οὖν καὶ φιλοσοφίας ἀξίως ἔφη μείζονος ἐγκλήματος ἔχεσθαι τὸ μεθ’ ἡδονῆς ἁμαρτανόμενον ἤπερ τὸ μετὰ λύπης·",
+   "tr": "orthōs oun kai philosophias axiōs ephē meizonos enklēmatos echesthai to meth’ hēdonēs hamartanomenon ēper to meta lypēs·",
+   "l": "Rightly then, and worthily of philosophy, he said that of a greater charge is held the thing done-wrong with pleasure than the one with pain;",
+   "i": "Rightly, then, and in a way worthy of philosophy, he said that a wrong done with pleasure deserves a heavier charge than one done with pain;",
+   "n": "ἔφη, 'he said': Theophrastus still. ἔχεσθαι with the genitive, 'to be held fast by, be liable to'. ἔγκλημα is a legal word, an accusation. τὸ … ἁμαρτανόμενον, passive participle with the article, 'the wrong done'. ἤπερ is a strengthened ἤ, 'than'."
+  },
+  {
+   "t": "ὅλως τε ὁ μὲν προηδικημένῳ μᾶλλον ἔοικε καὶ διὰ λύπης ἠναγκασμένῳ θυμωθῆναι·",
+   "tr": "holōs te ho men proēdikēmenōi mallon eoike kai dia lypēs ēnankasmenōi thymōthēnai·",
+   "l": "and in general the one is more like one previously-wronged and through pain compelled to be angered;",
+   "i": "and in general the angry man is more like someone who has been wronged first and driven by pain into anger,",
+   "n": "ὁ μέν … ὁ δέ, 'the one … the other': the angry man, then the man of appetite. ἔοικε, 'is like', takes the dative of the two perfect participles: προηδικημένῳ, 'one wronged beforehand', and ἠναγκασμένῳ, 'one forced'. θυμωθῆναι, aorist passive infinitive of θυμόω, 'be made angry'."
+  },
+  {
+   "t": "ὁ δὲ αὐτόθεν πρὸς τὸ ἀδικεῖν ὥρμηται, φερόμενος ἐπὶ τὸ πρᾶξαί τι κατ’ ἐπιθυμίαν.",
+   "tr": "ho de autothen pros to adikein hōrmētai, pheromenos epi to praxai ti kat’ epithymian.",
+   "l": "but the other of himself has set out toward the doing-injustice, being carried toward the doing something according to appetite.",
+   "i": "while the other has launched himself into injustice of his own accord, carried along toward doing something because he craves it.",
+   "n": "αὐτόθεν, 'from the spot, of himself': no earlier wrong provoked him. ὥρμηται, perfect of ὁρμάω, 'has rushed, set out': the same root as ὁρμή, impulse. Two articular infinitives: πρὸς τὸ ἀδικεῖν, 'toward the doing injustice' (ἀδικέω, 'act unjustly', kept apart from ἁμαρτάνω, 'do wrong'), and ἐπὶ τὸ πρᾶξαι, 'toward the doing'. φερόμενος, 'being carried along': he is swept, not driven."
+  },
+  {
+   "t": "Ὡς ἤδη δυνατοῦ ὄντος ἐξιέναι τοῦ βίου, οὕτως ἕκαστα ποιεῖν καὶ λέγειν καὶ διανοεῖσθαι.",
+   "tr": "Hōs ēdē dynatou ontos exienai tou biou, houtōs hekasta poiein kai legein kai dianoeisthai.",
+   "l": "As it being already possible to depart from life, so to do and say and think each thing.",
+   "i": "Do and say and think each thing as if the way out of life already stood open to you.",
+   "n": "Ὡς with a genitive absolute (δυνατοῦ ὄντος, 'it being possible') gives the frame of mind: 'in the belief that it is possible'. ἐξιέναι, 'to go out', present infinitive of ἔξειμι, with the genitive of separation τοῦ βίου. The infinitives ποιεῖν, λέγειν, διανοεῖσθαι stand as commands, as προλέγειν did at the opening of 2.1.",
+   "p": true,
+   "ln": "2.11"
+  },
+  {
+   "t": "τὸ δὲ ἐξ ἀνθρώπων ἀπελθεῖν, εἰ μὲν θεοὶ εἰσίν, οὐδὲν δεινόν·",
+   "tr": "to de ex anthrōpōn apelthein, ei men theoi eisin, ouden deinon·",
+   "l": "And the going-away from among men, if gods exist, [is] nothing terrible;",
+   "i": "If there are gods, there is nothing terrible in leaving the company of men,",
+   "n": "τὸ … ἀπελθεῖν, articular infinitive, 'the going away', subject of an unexpressed 'is'. The dilemma begins: εἰ μὲν θεοὶ εἰσίν, 'if gods exist', answered by εἰ δέ in the next words. δεινόν, 'terrible, a thing to dread'."
+  },
+  {
+   "t": "κακῷ γάρ σε οὐκ ἂν περιβάλοιεν·",
+   "tr": "kakōi gar se ouk an peribaloien·",
+   "l": "for in evil they would not wrap you;",
+   "i": "for they would not wrap you in evil;",
+   "n": "οὐκ ἄν with the aorist optative περιβάλοιεν is the potential: 'they would not'. The verb is the one used in 2.1, 'throw around, wrap in'. Gods, being good, would bring no evil on you — and in Stoic terms the only evil is moral evil, which no one else can put on you."
+  },
+  {
+   "t": "εἰ δὲ ἤτοι οὐκ εἰσὶν ἢ οὐ μέλει αὐτοῖς τῶν ἀνθρωπείων, τί μοι ζῆν ἐν κόσμῳ κενῷ θεῶν ἢ προνοίας κενῷ;",
+   "tr": "ei de ētoi ouk eisin ē ou melei autois tōn anthrōpeiōn, ti moi zēn en kosmōi kenōi theōn ē pronoias kenōi;",
+   "l": "but if either they do not exist or there is no care to them of human things, what [is it] to me to live in a world-order empty of gods or empty of providence?",
+   "i": "but if either they do not exist or they take no thought for human things, what good is living to me in a world bare of gods, or bare of providence?",
+   "n": "ἤτοι … ἤ, 'either … or'. μέλει, impersonal, 'there is a care', takes the dative of the one who cares (αὐτοῖς) and the genitive of what is cared about (τῶν ἀνθρωπείων). τί μοι ζῆν, 'what (is it) to me to live': what is the use? κενός, 'empty', takes the genitive, and is repeated for weight."
+  },
+  {
+   "t": "ἀλλὰ καὶ εἰσὶ καὶ μέλει αὐτοῖς τῶν ἀνθρωπείων καὶ τοῖς μὲν κατ’ ἀλήθειαν κακοῖς ἵνα μὴ περιπίπτῃ ὁ ἄνθρωπος, ἐπ’ αὐτῷ τὸ πᾶν ἔθεντο·",
+   "tr": "alla kai eisi kai melei autois tōn anthrōpeiōn kai tois men kat’ alētheian kakois hina mē peripiptēi ho anthrōpos, ep’ autōi to pan ethento·",
+   "l": "But both they exist and there is care to them of human things, and so that the human being may not fall into the in-truth evils, in his power the whole they placed.",
+   "i": "But they exist, and human things are their concern; and so that a man should not fall into what is truly evil, they put it wholly in his own power.",
+   "n": "καὶ … καί, 'both … and', emphatic: 'they do exist, and they do care'. The purpose clause ἵνα μὴ περιπίπτῃ stands before its main verb: 'so that he may not fall into'. περιπίπτω takes the dative (τοῖς … κακοῖς). τὰ κατ’ ἀλήθειαν κακά, 'the evils in truth', are moral evils, as against what people call evils. ἐπ’ αὐτῷ, 'in his power' (ἐπί with the dative). ἔθεντο, aorist middle of τίθημι, 'they placed'."
+  },
+  {
+   "t": "τῶν δὲ λοιπῶν εἴ τι κακὸν ἦν, καὶ τοῦτο ἂν προείδοντο, ἵνα ἐπὶ παντὶ ᾖ τὸ μὴ περιπίπτειν αὐτῷ.",
+   "tr": "tōn de loipōn ei ti kakon ēn, kai touto an proeidonto, hina epi panti ēi to mē peripiptein autōi.",
+   "l": "And of the rest, if anything were evil, this too they would have foreseen, so that it might be in everyone's power the not falling into it.",
+   "i": "And had any of the other things been an evil, they would have seen to that as well, so that avoiding it would rest with every man.",
+   "n": "εἰ … ἦν … ἂν προείδοντο, a condition contrary to fact: 'if anything were evil (and nothing is), they would have provided'. προείδοντο, aorist middle of προοράω, 'see to beforehand, provide for'. τῶν λοιπῶν, 'of the rest': death, pain, poverty and the like, which are not truly evil. ἵνα with the subjunctive ᾖ, its subject the articular infinitive τὸ μὴ περιπίπτειν, 'the not falling into'."
+  },
+  {
+   "t": "ὃ δὲ χείρω μὴ ποιεῖ ἄνθρωπον, πῶς ἂν τοῦτο βίον ἀνθρώπου χείρω ποιήσειεν;",
+   "tr": "ho de cheirō mē poiei anthrōpon, pōs an touto bion anthrōpou cheirō poiēseien;",
+   "l": "And what does not make a man worse, how would this make a man's life worse?",
+   "i": "If something leaves a man no worse, how could it leave his life any worse?",
+   "n": "χείρω is the contracted accusative of χείρων, 'worse' (for χείρονα), predicate after ποιεῖ: 'makes (him) worse'. ὃ … μὴ ποιεῖ: μή, not οὐ, because the relative is general, 'whatever does not'. πῶς ἂν … ποιήσειεν, potential optative in a question, 'how could it make?' The argument: only vice makes a man worse, so only vice can harm his life."
+  },
+  {
+   "t": "οὔτε δὲ κατ’ ἄγνοιαν οὔτε εἰδυῖα μέν, μὴ δυναμένη δὲ προφυλάξασθαι ἢ διορθώσασθαι ταῦτα ἡ τῶν ὅλων φύσις παρεῖδεν ἄν, οὔτ’ ἂν τηλικοῦτον ἥμαρτεν ἤτοι παρ’ ἀδυναμίαν ἢ παρ’ ἀτεχνίαν, ἵνα τὰ ἀγαθὰ καὶ τὰ κακὰ ἐπίσης τοῖς τε ἀγαθοῖς ἀνθρώποις καὶ τοῖς κακοῖς πεφυρμένως συμβαίνῃ.",
+   "tr": "oute de kat’ agnoian oute eiduia men, mē dynamenē de prophylaxasthai ē diorthōsasthai tauta hē tōn holōn physis pareiden an, out’ an tēlikouton hēmarten ētoi par’ adynamian ē par’ atechnian, hina ta agatha kai ta kaka episēs tois te agathois anthrōpois kai tois kakois pephyrmenōs symbainēi.",
+   "l": "And neither through ignorance, nor knowing but not being able to guard-against or correct these things, would the nature of the wholes have overlooked [them], nor would it have erred so greatly, either through powerlessness or through lack-of-skill, that the good things and the bad should befall equally the good men and the bad, mixed-up.",
+   "i": "Nor would the nature of the universe have let this pass, whether from ignorance, or because, knowing, it lacked the power to guard against it or set it right; nor would it have blundered so badly, from weakness or want of skill, as to let good and bad things fall to good men and bad alike, all jumbled together.",
+   "n": "Two unreal statements with ἄν and the aorist: παρεῖδεν ἄν, 'would have overlooked' (παροράω), and ἂν … ἥμαρτεν, 'would have erred': ἁμαρτάνω here in its first sense, 'miss the mark, blunder', a failure of skill (παρ’ ἀτεχνίαν), so not the 'do wrong' used of people in this part. εἰδυῖα, feminine perfect participle of οἶδα, 'knowing', agrees with ἡ … φύσις; μέν … δέ sets knowing against being unable. ταῦτα, 'these things', is loose: such evils befalling men. ἵνα gives the result that would have followed. πεφυρμένως, 'confusedly' (φύρω, 'mix up')."
+  },
+  {
+   "t": "θάνατος δέ γε καὶ ζωή, δόξα καὶ ἀδοξία, πόνος καὶ ἡδονή, πλοῦτος καὶ πενία, πάντα ταῦτα ἐπίσης συμβαίνει ἀνθρώπων τοῖς τε ἀγαθοῖς καὶ τοῖς κακοῖς, οὔτε καλὰ ὄντα οὔτε αἰσχρά.",
+   "tr": "thanatos de ge kai zōē, doxa kai adoxia, ponos kai hēdonē, ploutos kai penia, panta tauta episēs symbainei anthrōpōn tois te agathois kai tois kakois, oute kala onta oute aischra.",
+   "l": "But death indeed and life, repute and disrepute, toil and pleasure, wealth and poverty, all these happen equally to the good among men and to the bad, being neither fine nor shameful.",
+   "i": "Death, though, and life, renown and obscurity, toil and pleasure, riches and poverty — all these come alike to good men and to bad, and they are neither honourable nor disgraceful.",
+   "n": "δέ γε, 'but in fact': γε stresses it. Four pairs of opposites, then πάντα ταῦτα sums them up. They are what the Stoics called τὰ ἀδιάφορα, 'the indifferent things', making no difference to the good life, though Marcus does not use the word here. οὔτε καλὰ … οὔτε αἰσχρά: neither honourable nor shameful — the pair from 2.1."
+  },
+  {
+   "t": "οὔτ’ ἄρ’ ἀγαθὰ οὔτε κακά ἐστι.",
+   "tr": "out’ ar’ agatha oute kaka esti.",
+   "l": "Neither, then, good are they nor bad.",
+   "i": "So they are neither good nor bad.",
+   "n": "ἄρ’ is ἄρα elided: 'then, it follows', the conclusion drawn. Only the honourable is good and only the shameful bad (2.1); what is neither honourable nor shameful is neither good nor bad. οὔτ’ is οὔτε elided before a vowel."
+  }
+ ]
+}

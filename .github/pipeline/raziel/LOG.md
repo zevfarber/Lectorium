@@ -67,3 +67,4 @@
 2026-12-09 raziel-065 (scan p. 29 lines 4-8, fol. 15a): 5 units, 95 words; Heled and Haldiel, Ps 49:2, seven earths counted. Raziel-066 starts וד׳ רוחות העולם (line 8 of p. 29).
 2026-12-09 raziel-066 (scan p. 29 lines 8-12, fol. 15a): 5 units, 92 words; four quarters, the unfinished north (PRE 3), six orders of Mishnah. Unclear: ו׳ קרימות. Raziel-067 starts וברא עולם ששת אלפים (line 12 of p. 29).
 2026-12-09 raziel-067 (scan p. 29 lines 12-16, fol. 15a): 4 units, 85 words; 6000 years, six names of Torah (Ps 19), six blessings (Num 6), six guardings (Ps 121). Raziel-068 starts ובזכות ששומרים התורה (line 16 of p. 29).
+2026-12-09 raziel-068 (scan p. 29 lines 16-19, fol. 15a): 4 units, 97 words; gan = 53 portions, last words of the five books = Eden (not worked out), tablets 6x6x3 = 108 = Gehinnom (checked). Raziel-069 starts ורע כי גיהנם (line 19 of p. 29).

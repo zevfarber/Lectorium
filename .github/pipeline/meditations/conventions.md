@@ -264,6 +264,35 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | αἰδώς | "modesty" | "self-respect" — as 006 (3.7) and 014 (5.33), with `l` "modesty" as 006; 016 (6.16) has `i` "respect"; listed so it enters the table |
 | ἀπαθής (physics, of atoms or elements) | "unaffected" | "unaffected" — not acted upon, suffering no change (7.50); the house "passionless" / "free from passion" stays for the ethical sense |
 | σύμβασις | "occurrence" | "what is happening (now)" — what has come about (7.54); kept apart from περίστασις "circumstance" |
+| περιορίζω (ἑαυτόν) | "bound-off (itself)" | "mark out its own bounds" — the mind drawing a line round itself (7.55, 7.67; 8.36); 014 (5.26) has `l` "bound-off" for περιοριζέτω (of the body's states, `i` "keep … shut up") and `i` "mark out its own bounds" for περιγραφέτω αὑτό (`l` "circumscribe itself"), so `l` keeps the two verbs apart |
+| ἀπρόπτωτος, τὸ ἀπρόπτωτον | "not-falling-forward" | "slow to rush to judgment" — as 010 (4.49); the Stoic caution of not assenting before an impression is tested (7.55) |
+| τὸ ἑξῆς τῇ κατασκευῇ (with the dative) | "the (thing) in-sequence with the constitution" | "what follows from (one's) make-up" — the house τὸ ἑξῆς row with a dative of the thing followed (7.55) |
+| σύμβαμα | "happening" | "what happens" — what befalls; kept apart from σύμβασις "occurrence" (7.58) |
+| ξενίζομαι | "be-surprised" | "be surprised", "find strange" — from ξένος 'stranger' (7.58; 8.15) |
+| σαρκίδιον | "little-flesh" | "paltry flesh" — belittling diminutive of σάρξ; cf. σαρκία "bits-of-flesh" (003, 2.2) (7.66) |
+| αἰδήμων / αἰδημόνως | "modest" / "modestly" | "modest" / "with modesty" — as 020 (7.52); kept apart from αἰδώς "self-respect" (7.67) |
+| κήδομαι (+ gen.) | "care-for" | "care for" — of the gods for men, and of a man for the ungrateful (7.70; 8.8); as 005 (3.4) "to care for" |
+| μετάνοια / μετανοέω | "repentance" / "repent" | "regret" / "regret" — a change of mind about something done; Marcus defines it in 8.10 (8.2, 8.10) |
+| δοξάριον | "little-reputation" | "scrap of renown" — belittling diminutive of δόξα; as 007 (4.3) and 016 (6.16), listed so it enters the table (8.8) |
+| ἐμποδίζω / ἐμποδισμός / ἀνεμπόδιστος | "hinder" / "hindering" / "unhindered" | "hinder" / "hindrance" / "unhindered" — as 013 (5.20), 014 and 019; kept apart from κωλύω "prevent" (8.7; 8.41) |
+| κωλύω / κώλυμα | "prevent" / "hindrance" | "prevent", "stop" / "obstacle" — 013 (5.20) has `l` and `i` "hindrance" for κώλυμα, published before this row; 018 (6.50) has the same `l` "the hindrance" / `i` "the obstacle" for the related κώλυσις; published parts vary between "hinder" and "prevent" for κωλύω (014, 5.29; 018, 6.58) (7.68; 8.32, 8.35) |
+| πρόνοια (human care of affairs) | "forethought" | "looking after", "care" — only where divine providence cannot be meant; the house "providence" stands otherwise (8.3) |
+| ὁ καλὸς καὶ ἀγαθὸς ἀνήρ | "the fine and good man" | "a truly good man" — the Greek phrase for a man of real worth (8.10) |
+| ἀπονέμησις | "allotment" | "what is dealt out", "portion" — the noun of ἀπονέμω, house "allotted" / "dealt out" (8.6) |
+| σύγκριμα / συγκριμάτιον | "compound" / "little-compound" | "compound" / "little compound" — the compound of soul and body; as 015 (6.10) `l` "compound" (7.67; 8.25) |
+| πνευμάτιον | "little-breath" | "wisp of breath" — belittling diminutive of πνεῦμα; as 003 (2.2), listed so it enters the table (8.25) |
+| αἰθρία | "clear-sky" | "clear sky" — fair weather of the soul, paired with γαλήνη "calm-of-sea" / "stillness" (8.28) |
+| σχέσις | "rest" (of the body) / "relation" | "at rest" / "relation" — the way a thing is held: a posture set against motion (7.60), or how one stands towards something (8.27); as 017 (6.38) and 001 (1.12) "relation(s)" |
+| εὐαρέστησις | "being-well-pleased" | "accepting gladly" — the noun of εὐαρεστέω (020, 7.54 "be-well-pleased" / "welcome") (8.32) |
+| σύνθεσις / συντίθημι (of a life) | "composition" / "compose" | "building of a life" / "build" — a life put together one action at a time (8.32) |
+| τὸ σημαινόμενον | "the (thing) signified" | "what is meant" — the Stoic term for the meaning of a word (8.22); as 019 (7.4), `l` "the (thing) signified", `i` "what they mean" |
+| πονηρία | "badness" | "badness" — kept apart from κακία "vice" / "wickedness" (8.29); 005 (3.4) has "wickedness" in both layers, published before this row |
+| ἐνίσταμαι (τὸ ἐνιστάμενον) / ἔνστημα | "stand-in-the-way" / "obstacle" | "stand in the way" / "something that blocks" — as 013 (5.20) and 018 (6.50); ἔνστημα `l` "obstacle" is kept apart from κώλυμα `l` "hindrance" (8.32, 8.35, 8.41, 8.47) |
+| λυπέω / λυποῦμαι | "pain" / "be pained" | "cause pain" / "be pained" — the verb of λύπη, house "pain" (8.40, 8.42, 8.47) |
+| ἵλεως (dying; towards what stands in the way) | "gracious" | "at peace (with)" — as 003 (2.3) and 010 (4.48) of dying (8.47); the house "kindly to" stays for a living man's dealings with others |
+| σύμπτωμα | "falling-together" | "occurrence" — what happens to a thing; `l` keeps it apart from σύμβασις "occurrence" (8.46) |
+| εὐφραίνω / εὐφροσύνη | "gladden" / "gladness" | "gladden" / "gladness" (8.26, 8.43) — as 019 (7.13); 002 (1.17) has `i` "cheered", 010 (4.44) `i` "delights", 018 (6.48) `l` "cheer", published before this row |
+| ἐγκράτεια | "self-control" | "self-control" — mastery of oneself, the virtue set against pleasure (8.39); 015 (6.11) has the adjective ἐγκρατής in its other sense, "in command (of)" |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

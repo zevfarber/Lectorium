@@ -17,3 +17,7 @@ None yet.
 - Rule 5b slips corrected in the reading (t left as printed): 6.30 ὠς, ἠ, εἶς; 6.33 οὗν; 6.36 ἣ for ἢ; 6.40 κατασκευάσοσα; 7.9 σύνὸεσις; 7.11 λογικῶ; 7.34 full stop for comma; 7.45 Ὁὕτω; 7.46 εἶς. Whether each is Leopold's or the digitisation's needs Leopold's page.
 - 7.24 (ἐναποθνῄσκειν ᾖ … ἀπεσβέσθη) has no clear construction as printed; check against Leopold's page. 7.50 βλάστοντα accent; 7.13 καταληκτικῶς kept (καταληπτικῶς a conjecture).
 - 6.38 keeps hyphenated "breathing-together" in i, per the new σύμπνοια row.
+
+## 2026-12-09 · sixth wave (021–024)
+- Rule 5b slips corrected in the reading: 7.58 οὗν, οὖ; 7.61 προεγνωσμενα; 7.70 εἶς; 7.74 φύσιν·μὴ; 8.10/8.14/8.17 stray raised dots; 8.13 οἶόν; 8.14 οὖτος; 8.35 παῤ — Leopold's page needed to tell print slips from digitisation slips.
+- Uncertain readings kept as printed and hedged: 7.58 διάφορον (ἀδιάφορον conjectured), 8.3 ταὐτά, 8.30 περιτράνως, 8.35 σχεδὸν ὅσον, 8.36 ἐπιγεγενῆσθαι, 8.38 σοφωτάτοις, 8.41 τὸ κοινόν. Telauges and Celer identifications hedged.

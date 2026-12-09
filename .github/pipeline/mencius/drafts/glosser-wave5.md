@@ -30,3 +30,20 @@ POLY additions: 矙 (kàn 3B.7, jiàn 4B.32–33), 號 (háo 5A.1; hào not yet 
 
 Checks: every Chinese run after "Zhu Xi:" / "Zhao Qi:" in all added, rewritten and broadened entries was matched against source/kanripo (Zhu Xi) and source/witness KR1h0002 (Zhao Qi) with parentheses, slashes and line breaks stripped (print forms kept: 歴, 横, 巳 in 故者其巳然之跡, 已 in 怨己; Zhao Qi's 僞, 瞯, 揺, 産). Every "Zhu Xi:" quotation was also checked to lie outside any 氏曰/子曰 stretch of his comment; none quotes another commentator. `build_mencius.py mencius-NN --check` passes for NN 01..20.
 Notes for the reviewer: 公行子 entry says 公行, a double surname, read Gōngháng (reviewer's wording). 都 = 於 and 惟 'to think of' and 方 類也 and 果 能也 are Zhao Qi's readings, set beside the existing senses. 恝, 懟, 忸 name the modern reading and what the fanqie would give. 博 'dice-gaming' (博), 蚤 'a flea', 圉 'a pen', 洋 'broad', 兜 'helmet', 支 'a branch' are unquoted dictionary senses. 沐 carries "Zhao Qi's text writes 沭" (checked: 沭浴). 良人 'as a wife calls him' follows the reviewer; both commentators say only 良人夫也.
+
+
+## Glosser wave 7 (mencius-21..24)
+
+POLY addition: 載 (zǎi 'year' 5A.4, zài 'to serve' 5A.4 and 'to begin' 5A.7; every occurrence in drafts/parts 01-24 states its reading). Not added: 艾 (the reviewer asked for it, but 少艾 in published part mencius-20 unit 4 has no stated reading, and published parts cannot be edited; the reading yì is given in the entry and stated in 5A.6 only). 祗, 要, 繫, 食 are already in POLY. 使 (shì 'envoy', Zhu Xi's mark 使去聲) not in POLY: the modern shǐ is printed and the old reading is noted in the entry.
+
+## Added (110)
+䕫 夔 䕫夔 丙 丹 丹朱 壬 仲壬 外丙 太丁 典 勲 放勲 南河 咸丘蒙 堯典 妣 孑 密 岌 岌岌 落 徂落 普 桐 歴 泰誓 禪 箕山 陽城 篡 覲 謳 逼 訓 諄 諄諄 雲漢 介 莘 有莘 聘 囂 囂囂 幡 伊訓 牧宮 癰 疽 癰疽 瘠 瘠環 顏讎由 彌子 遭 司馬 司城貞子 陳侯 百里奚 垂棘 璧 虢 竒 宫之竒 頑 懦 凂 淅 遲遲 理 錡 北宫錡 籍 附庸 孟獻子 獻子 樂正裘 牧仲 費惠公 顏般 王順 晉平公 亥 亥唐 羮 甥 饗 迭 卻 誥 康誥 譈 較 獵較 簿 兆 淹 衛孝公 抱 柝 計 茁 摽 稽 稽首 僕僕 莽 旃 旂 聼
+
+## Rewritten for the Mencius (40; unpublished seed entries, Analects citations dropped, Mencius senses added)
+遲 獻 裘 享 允 再 割 勃 唐 啓 季桓子 宮 履 康 庸 彌 悔 擊 攝 栗 棘 獄 示 祗 繫 菜 薦 衛靈公 覺 訟 論 譬 讀 貞 費 賓 鄙 際 顛 駟
+
+## Broadened by addition (114; text kept as prefix, new senses appended after "; ")
+徂 載 艾 要 主 食 于 使 振 鬻 與 敦 託 周 女 屈 太甲 穆公 長息 繆公 臣 子 容 蹙 殆 語 考 命 賢 文 辭 志 意 逆 漢 遺 則 見 齊 若 行 暴 自 避 踐 益 陰 致 遷 好 侍 兄弟 當 觀 虞 假 既 改 色 接 處 清 任 和 時 成 金 聲 玉 條 班 室 詳 男 能 代 挾 云 館 貳 用 貴 越 閔 罔 烈 比 充 終 公 富 關 委 會 乘 長 言 本 亟 鼎 卒 臺 將 繼 傳 役 底 矢 視 尚 頌 覆 位 異
+
+Checks: every Chinese run after "Zhu Xi:" / "Zhao Qi:" / "X, quoted by Zhu Xi:" in all added, rewritten and broadened entries was matched by script against source/kanripo KR1h0015 (Zhu Xi) and source/witness KR1h0002 (Zhao Qi) with parentheses, slashes and line breaks stripped (print forms kept: 宫, 竒, 乗, 巳, 賔, 䟽, Zhao Qi's 繆, 大丁, 大誓, 浼). Each "Zhu Xi:" run was also checked to lie inside his commentary and outside any 氏曰/子曰 stretch; the script flags 典刑常法也, 桐湯墓所在, 顛覆壞亂也, 艾治也說文云…, 兆猶卜之兆葢事之端也 only because they follow 程子曰 / 徐氏曰 in the same note; each was read by hand and is Zhu Xi's own words after the quotation has closed (二說未知孰是, 未知是否也). Attributions to others written "X, quoted by Zhu Xi": Zhao Qi on 太丁 / 外丙 / 仲壬 / 太甲 (5A.6), Master Cheng on 外丙 (5A.6), Yang on 遲遲 (5B.1), Zhang and Zhao Qi's reading on 獵較, Xu on 簿 (5B.4). `build_mencius.py mencius-NN --check` passes for NN 01..24.
+Notes for the reviewer: 艾 is not in POLY (see above). 頑, 振, 柝, 譈, 越 carry Zhao Qi's reading beside Zhu Xi's. 繫: the entry names jì as given by some dictionaries but says xì is read (the print marks no reading). 兄弟 broadened with 'sisters' for 5A.8 (彌子之妻與子路之妻兄弟也). 竒 / 宫之竒 quote Zhao Qi's own form 宮之竒 only through the print's 宫. 穆公 dates (659-621 BC) and 衛靈公 dates (534-493 BC, kept from the seed) are not from the commentaries. The drafters' long 'please also note' lists were not all taken up: senses already in the existing entry (e.g. 恭, 賜, 辭 'to decline', 惡 wū, 宜, 常, 固, 卑, 吏) were left alone, and a handful of minor senses (e.g. 遏, 喪, 勞, 說, 信, 孰, 至, 尊, 一, 治, 相, 復, 處 in 5A.6, 禄, 顧, 溝, 重, 伐, 枉, 辱, 潔, 誅, 智, 亡, 舉) were judged covered by the existing text.

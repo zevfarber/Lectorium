@@ -14,3 +14,7 @@
 - 18 unit 44: two slips in one unit (允→死, 端→矣) are one emend span 允…笑, because the build allows one "The print has…" opening per unit. A build change allowing several openings in order would make it tidier.
 - Modern readings printed against Zhu Xi's marks (养 yǎng, 恝 jiá, 懟 duì, 忸 niǔ), each noted; 長息 Cháng; 校人 xiào (Zhu Xi's first reading); 4A.28 底豫 dǐ (Zhao Qi 厎 zhǐ).
 - 施 not in POLY: published 01, 02, 04, 12, 16 and 18 use 施 shī without stating it; adding POLY would need those stated first.
+
+## 2026-12-09 · sixth wave (21–24)
+- Readings: 屈 qū (fanqie gives jué), 囂 áo, 獵較 liè jué (Zhu Xi 較音角), 使者 shǐ (Zhu Xi 去聲), each noted. 艾 not in POLY because published mencius-20 少艾 states no reading.
+- 21 unit 16 訓己 and 24 unit 16 使己 emended by sense; Zhao Qi's print confuses 己/已 throughout.

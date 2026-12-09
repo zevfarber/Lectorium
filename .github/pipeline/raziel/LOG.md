@@ -212,3 +212,4 @@
 2026-12-09 raziel-210 (scan p. 43 lines 20-25, fol. 22a): 5 units, 88 words; River of Fire. Raziel-211 starts זהו ויבדל אלהים.
 2026-12-09 raziel-211 (scan p. 43 lines 25-29, fol. 22a): 6 units, 83 words; Gen 1:4-5 and the River of Fire. Raziel-212 starts עליהם נאמר.
 2026-12-09 raziel-212 (scan p. 43 lines 29-34, fol. 22a): 7 units, 104 words; 212: degrees, signs, sixtieths, planets Raziel-213 starts בחילי דראק״ון.
+2026-12-09 raziel-213 (scan p. 43 lines 34-42, fol. 22a): 11 units, 146 words; 213: Teli, River of Fire, Kimah Raziel-214 starts על כן.

@@ -41,7 +41,12 @@ VALUES = {
  'ZU': 'ZU', 'I': 'I', 'EL': 'EL', 'LUM': 'LUM', 'LAM': 'LAM', 'Ù': 'U3', 'ŠA': 'SHA', 'KA': 'KA',
  'ZU₉': 'KAxUD', 'GÌR': 'GIR3', 'GIŠ': 'GISH', 'UN': 'UN', 'U₁₉': 'URU', 'ME': 'ME', 'U': 'U',
  'ŠÚ': 'SHU2', 'ŠE': 'SHE', 'D': 'AN', 'ME': 'ME', 'LU': 'LU',
+ # added 2026-12-09 (§10 onwards)
+ 'SIG₅': 'IGIDIB', 'KIR₄': 'KAxKAK', 'QA': 'SILA3', 'AS': 'AZ', 'SÚ': 'ZU', 'GEŠTU': 'PI', 'ITU': 'ITI',
+ 'KAM': 'KAM', 'kal': 'KAL', 'LI': 'LI',
 }
+VALUES.update({'ba': 'BA', 'bi': 'BI', 'be': 'BI', 'pe': 'BI', 'bu': 'BU', 'da': 'DA', 'de': 'DI', 'di': 'DI', 'du': 'DU', 'ga': 'GA', 'ge': 'KI', 'gi': 'GI', 'gu': 'GU', 'ḫe': 'HI', 'ke': 'KI', 'le': 'LI', 'lu': 'LU', 'mu': 'MU', 'ne': 'NE', 're': 'RI', 'ru': 'RU', 'še': 'SHE', 'te': 'TE', 'ti': 'TI', 'tu': 'TU', 'ze': 'ZI', 'zu': 'ZU', 'su': 'SU', 'sa': 'SA', 'si': 'SI', 'we': 'PI', 'wu': 'PI', 'ia': 'IA', 'eḫ': 'AH', 'iḫ': 'AH', 'ak': 'AK', 'ek': 'IG', 'ik': 'IG', 'uk': 'UG', 'el': 'EL', 'il': 'IL', 'am': 'AM', 'em': 'IM', 'im': 'IM', 'ab': 'AB', 'ep': 'IB', 'ip': 'IB', 'ib': 'IB', 'up': 'UB', 'ub': 'UB', 'er': 'IR', 'ad': 'AD', 'et': 'A2', 'id': 'A2', 'ud': 'UD', 'ez': 'GISH', 'is': 'GISH', 'es': 'GISH', 'az': 'AZ', 'as': 'AZ', 'kal': 'KAL', 'gal': 'GAL', 'ḫar': 'HAR', 'ḫal': 'HAL', 'mar': 'MAR', 'nam': 'NAM', 'tim': 'TIM', 'kur': 'KUR', 'pal': 'BAL', 'šal': 'SAL', 'lam': 'LAM', 'lum': 'LUM', 'maš': 'MASH', 'tág': 'TAG', 'zum': 'ZUM', 'gul': 'GUL', 'kul': 'KUL', 'dim': 'DIM', 'kiš': 'KISH', 'pur': 'BUR', 'tal': 'RI', 'šir': 'SHIR', 'ḫur': 'HAR', 'mur': 'HAR', 'tar': 'TAR', 'ták': 'DAG', 'pír': 'UD', 'tan': 'KAL', 'dan': 'KAL', 'šum': 'TAG', 'par': 'BAR', 'pár': 'BAR', 'kap': 'KAB', 'gab': 'GABA', 'uš': 'USH', 'eš': 'ESH', 'iš': 'ISH', 'aš': 'ASH'})
+
 
 def die(*a):
     print('REFUSED:', *a); sys.exit(1)
@@ -91,18 +96,25 @@ def parse(r, S, where):
         v = tok.replace('[', '').replace(']', '')
         if not v:
             continue
-        if re.fullmatch(r'\d+', v):
-            n = int(v)
-            NUM = {1: ('DISH', None), 2: ('MIN', None), 3: ('DISH', 'CUNEIFORM NUMERIC SIGN THREE DISH'),
-                   4: ('DISH', 'CUNEIFORM NUMERIC SIGN FOUR DISH'), 5: ('DISH', 'CUNEIFORM NUMERIC SIGN FIVE DISH'),
-                   6: ('DISH', 'CUNEIFORM NUMERIC SIGN SIX DISH'), 10: ('U', None), 20: ('U', 'CUNEIFORM SIGN U U'),
-                   30: ('ESH', None)}
-            if n not in NUM: die(where, 'number', n, 'not in the numeral table')
-            k, u = NUM[n]
-            g = {'sign': k, 'role': 'num', 'tr': v}
-            if u: g['u'] = u
+        if v == '½':                       # one half: the sign MAŠ
+            g = {'sign': 'MASH', 'role': 'num', 'tr': '½'}
             if rest: g['rest'] = True
             glyphs.append(g); continue
+        if re.fullmatch(r'\d+', v):
+            n = int(v)
+            if not 1 <= n <= 59: die(where, 'number', n, 'outside 1-59')
+            TENS = {1: ('U', None), 2: ('U', 'CUNEIFORM SIGN U U'), 3: ('ESH', None),
+                    4: ('U', 'CUNEIFORM NUMERIC SIGN FOUR U'), 5: ('U', 'CUNEIFORM NUMERIC SIGN FIVE U')}
+            ONES = {1: ('DISH', None), 2: ('MIN', None)}
+            for k_, nm in ((3, 'THREE'), (4, 'FOUR'), (5, 'FIVE'), (6, 'SIX'), (7, 'SEVEN'), (8, 'EIGHT'), (9, 'NINE')):
+                ONES[k_] = ('DISH', 'CUNEIFORM NUMERIC SIGN %s DISH' % nm)
+            parts_ = ([TENS[n // 10]] if n >= 10 else []) + ([ONES[n % 10]] if n % 10 else [])
+            for pi_, (k, u) in enumerate(parts_):
+                g = {'sign': k, 'role': 'num', 'tr': v if pi_ == 0 else ''}
+                if u: g['u'] = u
+                if rest: g['rest'] = True
+                glyphs.append(g)
+            continue
         if v == 'ME' and glyphs and glyphs[-1]['role'] == 'num':   # 1 ME = one hundred
             glyphs.append({'sign': 'ME', 'role': 'num', 'tr': 'ME', **({'rest': True} if rest else {})}); continue
         if v == 'GÉME':      # MUNUS.KUR, two signs, one word-sign

@@ -145,3 +145,4 @@
 2026-12-09 raziel-143 (scan p. 36 lines 33-36, fol. 18b): 3 units, 43 words; 143 drafted in-session Raziel-144 starts וזהו סדר תשמישן.
 2026-12-09 raziel-144 (scan p. 36 lines 36-40, fol. 18b): 6 units, 83 words; 144 drafted in-session Raziel-145 starts נמצאת אומר מעת הזרע.
 2026-12-09 raziel-145 (scan p. 36 lines 40-43, fol. 18b): 4 units, 57 words; 145 drafted in-session Raziel-146 starts the top of scan p. 37.
+2026-12-09 raziel-146 (scan p. 37 (full-page drawings), fol. 19a): 3 units, 21 words; 146 drafted in-session Raziel-147 starts the top of scan p. 38.

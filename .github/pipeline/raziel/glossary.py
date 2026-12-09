@@ -8227,4 +8227,5 @@ G = {
 "אזל": "אָזַל — went, goes (Aramaic אָזַל)",
 "מנהיגם": "מַנְהִיגָם — leads them, drives them (Hiphil participle of נהג + them)",
 "בחכמתו": "בְּחָכְמָתוֹ — in His wisdom (בְּ + חָכְמָה + His)",
+"אוקיאנוס": "אוֹקְיָאנוֹס — Okeanos, the world-ocean around the earth (from Greek)",
 }

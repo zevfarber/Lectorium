@@ -27,3 +27,6 @@
   pinned, left for Run 4 to draft. 013 blocked: the scan lacks pothi p. 108 verso (see QUESTIONS.md).
   Learned: when a part's gloss keys were published meanwhile, the build overwrites the shared forms.json entry —
   the pass-2 reviewer must merge them so they stay general.
+- 2026-12-09 (attended push, last): 011 (Satī 30, Satī gives up her body; 34 units) and 012 (Satī 31, the voice from
+  the sky; 41 units) published. Review majors 011 1+1, 012 0+0. 014–015 (Satī 33–34) established for Run 4. Push ended
+  at 1 AM Jerusalem. Next for Run 4: 013 is blocked (missing scan page); 014, 015 are ready to draft; 016 onward to establish.

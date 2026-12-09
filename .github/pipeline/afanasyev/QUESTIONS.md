@@ -51,3 +51,14 @@
 - foma-i-yerema: the first reading had dropped the printed line of 27 dots (omission, p. 158) and split the song into two blocks; restored as one block with a verse line of 27 dots, following lisa-i-petukh (dots kept in `t`). The drafter may prefer to render it in `l` as an omission mark.
 - foma-i-yerema footnote 1 «Пыпена» (е, н clear at 1200 dpi) is a misprint for «Пыпина» (A. N. Pypin); emend.json cannot hold footnote fixes (it matches text blocks only), so the drafter's note should give the correction. «№ 36, q.» kept.
 - foma-i-yerema titleRu keeps the printed capitals' «Ерему» (no diaeresis) although the song spells Ерёма throughout; «Ерёму» is the alternative if titles should follow the text's ё.
+
+## 2026-12-09 · second readings of svinya-i-volk, medved
+- Both agree with the first reading letter for letter; no source changes, no emends.
+- svinya-i-volk footnote «См. ниже № 36, z»: Latin z, confirmed (no. 36 on p. 115 letters its variants x, y, z; z is the pig variant). «ворота̀» grave confirmed.
+- medved p. 54 «старикъ да старуха»: an ink blot hides the letter before «а»; «да» supplied from the one-letter gap and the sense. The unit's note should say so (as for volk-duren «голоднымъ»).
+- medved footnote 4 «Увидалъ старуха медвѣдя» (1200 dpi: ъ clear): masculine verb with feminine subject, probably a misprint for «Увидала» or the teller's slip. Footnotes cannot be emended; kept as printed. The drafter's note on that unit should mention it.
+- medved «Втѣпоры» after the song opens flush left (same printed paragraph); given after a blank line as in kolobok.
+- 2026-12-09 koza / odnobokoy-baran (second reading). koza: the dot over the first «гнать» (p. 55) is round, not a wedge accent; dropped as a speck. odnobokoy-baran: (1) p. 66 «јихно́й» → «јихной»: the mark at the н/о junction is a small spur joined to the letter tops, far smaller than the accents on the same line; dropped (doubtful either way). (2) «штовза шолъ» (p. 65) removed from emend.json: a word-division slip, not a letter misprint; kept as printed, the drafter notes it. (3) Kept as first read, still doubtful: «вамъ же́» (acute on же, p. 65), «пиривяжутъ» (blotted и, OCR я), «јяны̀» grave (p. 66). titleRu set to the printed title «Сказка пра аннаво аннабокава барана» (TOC «Однобокой баранъ»).
+
+## 2026-12-09 · foma-i-yerema
+- «со высокія горы» is the old genitive singular (= высокой), but the global mt override высокія→высокие (right for the plural in kot-petukh-i-lisa) makes the modern line read «со высокие горы». A per-tale override (or a rule that leaves -ія alone after со/изъ) would fix it; the unit note explains the form.

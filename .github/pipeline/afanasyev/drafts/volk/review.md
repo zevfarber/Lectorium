@@ -22,3 +22,6 @@ Edits made by script (`/tmp/rv-vf/edit.py`); `t` untouched (checked against the 
 
 ## Pass 2
 Re-read all nine units against the source and the changed fields. No further findings.
+
+## Pass 2 — glossary
+Checked all 14 new entries against every occurrence in volk, volk-duren, gorshenya and foma-i-yerema (backups /tmp/gc7/). No change: lemmas, stresses, parses right at each use. отдать is also used in gorshenya («а двѣ отдать», ‘hand over’): this entry (‘give up, hand over’) covers it, so gorshenya’s duplicate key was dropped (it would have been a redefinition, refused by the build). Merge simulated 1→4 (volk, volk-duren, gorshenya, foma-i-yerema) onto the published glossary as build_afanasyev.py does: no redefinition, broadens chain, every token covered.

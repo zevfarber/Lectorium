@@ -1,0 +1,113 @@
+# Народныя русскія сказки, ed. A. N. Afanasyev. Выпускъ IV, изданіе 2-е К. Солдатенкова и Н. Щепкина,
+# Moscow, Gracheva, 1860. Tale no. 16 «Коза», pp. 55–57. Transcribed letter for letter from the page
+# images of raw/narodnyiarusski02afangoog.pdf (PDF pages 60–62), 2026-12-09, first reading. The tale has no
+# lettered variants; it begins on p. 55 below the collector's line of no. 15 and ends on p. 57 with its own
+# collector's line «(Записана въ вологодской губерніи, никольскомъ уѣздѣ.)», followed by no. 17 «Волкъ и коза».
+# Footnote markers are left out of the text; the print's footnote on the title is p. 55 no. 2 (p. 55 no. 1
+# belongs to no. 15); here it is footnote 1.
+# Printed misprints are kept here; corrections are in emend.json. Dashes are given spaced throughout.
+# Format: paragraphs separated by a blank line; a verse line starts with "| ".
+# Layout: one prose sentence-pair, then the whole rest of the tale is set as verse (pp. 55–57), with the refrain
+# «Нѣтъ козы съ орѣхами, / Нѣтъ козы съ калёными!» (and the closing «Вотъ коза…») indented further than the
+# other lines; the indentation is not encoded here. The print has no blank line or indent between the cumulative
+# rounds, so the verse is one block (74 lines) belonging to the first paragraph. DRAFTER: one unit per round
+# (refrain + «Добро же…» + the chain) is the natural cut; the block itself is unbroken in the print.
+# First reading notes (doubts zoomed at 1200 dpi):
+# p. 55 «Сидитъ козёлъ» (ё printed) but «Вотъ козелъ» (no dots, 1200 dpi: no trace of dots), both kept as printed.
+# p. 55 «пошлю ка тя людъ»: the letter before а is a к (same shape as the к of «коза» on the line above,
+# 1200 dpi), a misprint for «на»; emend.json. «людъ» (collective, ъ heavily inked but present) kept.
+# p. 55 a small round dot over the а of the first «гнать» (1200 dpi: a dot, not a wedge-shaped accent; the
+# other «гнать» have none) dropped as stray. p. 55 last line «козы гнать·»: only the upper dot of a colon
+# printed (the lower dot missing); read as colon, like every other line before the refrain.
+# p. 56 «Топоръ не йдетъ. дубьё» (first one): a small dot between the words, smaller than a full stop and
+# above the baseline, dropped as a spacing speck (OCR reads a full stop). A dot over р of «топоръ.» dropped.
+# p. 56 the refrain after «Добро же, топоръ!» round: «Нѣть козы съ орѣхами» — the last letter is ь (no flag
+# on the stem, 1200 dpi, against ъ in all other «Нѣтъ»), a misprint for «Нѣтъ»; emend.json.
+# Punctuation kept as printed though it varies: «медвѣдь(я).», «гнать;» twice on p. 56 (after the топоръ and
+# камень rounds) against «гнать:» elsewhere; «Нѣтъ козы съ орѣхами!» (second refrain, p. 55); «Нѣтъ козы съ
+# калёными,» (last refrain, p. 56); «пошлю на тя огонь,» (comma). p. 56 «Дубьё не йдетъ людей бить,» in the
+# огонь round is a comma (1200 dpi; OCR reads a full stop). p. 57 «Люди пошли медвѣдь стрѣлять,» comma (1200 dpi).
+# Footnote 1 «II-й»: the й is printed.
+# Second reading 2026-12-09 (separate reader, 400 dpi strips, doubts at 2400 dpi): agrees with the images
+# throughout. Confirmed «ка тя людъ» (к, diagonal legs) and «Нѣть» (ь, no flag); the dot over the first «гнать» is a
+# round speck, unlike a wedge accent; dropped as the first reader did.
+@title КОЗА
+@footnote 1 КОЗА | См. выпускъ II-й, стр. 130.
+
+Сидитъ козёлъ да плачетъ: онъ послалъ козу за орѣхами; она пошла и пропала. Вотъ козелъ и запѣлъ:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, коза! пошлю на тя волки.
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами!
+| Нѣтъ козы съ калёными!
+| Добро же, волки! пошлю на васъ медвѣдь(я).
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, медвѣдь! пошлю ка тя людъ.
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, люди! пошлю на васъ дубьё.
+| Дубьё не йдетъ людей бить,
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, дубьё! пошлю на тя топоръ.
+| Топоръ не йдетъ дубьё рубить,
+| Дубьё не йдетъ людей бить,
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, топоръ! пошлю на тя камень.
+| Камень не йдетъ топоръ тупить,
+| Топоръ не йдетъ дубьё рубить,
+| Дубьё не йдетъ людей бить,
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать;
+| Нѣть козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, камень! пошлю на тя огонь,
+| Огонь не йдетъ камень палить,
+| Камень не йдетъ топоръ тупить,
+| Топоръ не йдетъ дубьё рубить,
+| Дубьё не йдетъ людей бить,
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать;
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными!
+| Добро же, огонь! пошлю на тя воду.
+| Вода не йдетъ огонь лить,
+| Огонь не йдетъ камень палить,
+| Камень не йдетъ топоръ тупить,
+| Топоръ не йдетъ дубьё рубить,
+| Дубьё не йдетъ людей бить,
+| Люди не йдутъ медвѣдь стрѣлять,
+| Медвѣдь не йдетъ волковъ драть,
+| Волки не йдутъ козы гнать:
+| Нѣтъ козы съ орѣхами,
+| Нѣтъ козы съ калёными,
+| Добро же, вода! пошлю на тя бурю.
+| Буря пошла воду гнать,
+| Вода пошла огонь лить,
+| Огонь пошелъ камень палить,
+| Камень пошелъ топоръ тупить,
+| Топоръ пошелъ дубьё рубить,
+| Дубьё пошло людей бить,
+| Люди пошли медвѣдь стрѣлять,
+| Медвѣдь пошелъ волковъ драть,
+| Волки пошли козу гнать:
+| Вотъ коза съ орѣхами,
+| Вотъ коза съ калёными!
+
+(Записана въ вологодской губерніи, никольскомъ уѣздѣ.)

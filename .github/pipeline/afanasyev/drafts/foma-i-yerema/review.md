@@ -28,3 +28,10 @@ Edits made by script (`/tmp/rv-vf/edit.py`, `edit2.py`); `t` untouched (checked 
 
 ## Pass 2
 Re-read all nine units and every changed field; one follow-up (unit 5 note hedged "probably"). No further findings.
+
+## Pass 2 — glossary
+Checked all 70 new entries and 5 broadens against every occurrence in the four tales of this batch; merge simulated 1→4 (volk, volk-duren, gorshenya, foma-i-yerema) onto the published glossary (no redefinition, broadens chain, every token covered, all ≤260). Edited by script (backup /tmp/gc7/foma-i-yerema.gloss.json):
+- горы broaden dropped: volk-duren builds first and broadens горы with the gen. sg.; this tale’s «со высокія горы» is the same gen. sg., so it is covered and a second broaden would not chain. высокія gen. sg. broaden kept (right).
+- Lemmas/stress: однаки → одна́кий (dialect = одина́ковый; short pl. одна́ки); равны → short pl. равны́; ельникъ → е́льник; косарь → коса́рь; бѣлешенька → белёшенький (lemma and the said ё now agree); сёможку → lemma сёможка (fond form of сёмга); зайковъ → за́яц, with за́йко as the fond folk form (gen. pl. за́йков: за́йка would give за́ек); песку: "dat. in -у" was misleading (every dat. is -у), now dat. sg. песку́; валитъ adds modern ва́лит.
+- набоевъ (набо́й, board nailed along a boat’s side, per Afanasyev’s footnote), ботня̀/ботню̀ (hedged), че́резъ, поло̀жили, безо, побѣго́шковъ: right, kept.
+- Published по, себѣ: the uses here (по крутому бережку, себѣ рыбу промышлять) are covered.

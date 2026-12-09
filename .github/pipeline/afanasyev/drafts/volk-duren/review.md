@@ -28,3 +28,13 @@ Edits made by script (`/tmp/rv-vf/edit.py`, `edit2.py`); `t` untouched (checked 
 
 ## Pass 2
 Re-read all units and every changed field. Two small follow-ups: unit 0 `n` wording (above) and unit 7 `n` now gives «песье (said пёсье)» to match the new override. Checked t intact, l/i line counts (no verse). No further findings.
+
+## Pass 2 — glossary
+Checked all 199 new entries and 17 broadens against every occurrence in the four tales of this batch; merge simulated 1→4 onto the published glossary (no redefinition, broadens chain, every token covered, all ≤260). Edited by script (backup /tmp/gc7/volk-duren.gloss.json):
+- Latin é in two lemmas (смéть, сéрый) → Cyrillic е + acute; stresses added: бреха́ть, мо́рда, груби́ть.
+- Lemma put right: молоду → смо́лоду (printed as two words; мо́лоду is the old short-adjective case, not a "gen. neut. used as noun"); понапрасну → понапра́сну; побольше → побо́льше (was under большо́й, with a passage reference to пожирнѣе); волчьи → по волчьи = по-во́лчьи ‘wolf-fashion’ (adverb of manner; the acc. pl. reading dropped, по + acc. pl. gives no sense here).
+- Settled: поправлюсь gives both readings as the note does (‘I’ll deal with you’ = справиться; or ‘I’ll fatten up on you’); орѣховъ = nut, in hunters’ joking speech bullets/shot, per Afanasyev’s footnote (пули); ударилъ adds ударить изъ ружья ‘fire’ (used so in unit 54); прійду, припустилъ, дались (kept да́ться, ‘be dealt’), нашло, пу́дик, большу́щий, ды́бки, де́тка: right, kept.
+- падла: "coarse" replaced by "folk form of па́даль" (here plainly carrion; not softened). жрать, харя stay glossed as coarse.
+- Passage-bound wording cut: пса, зацѣпилъ, сѣраго (‘the wolf’ → a tale name for the wolf), дались (‘from the dog’), пріятеля (‘of the wolf’), худъ (cross-reference to худое); недавно̀, ко̀смы, пѣ́сенки now say the printed accent.
+- Broadens: горы (gen. sg.) is also needed by foma-i-yerema; this tale builds first, so foma drops its own broaden (its use is the same gen. sg., now covered).
+- Published entries near the limit, left as they are; uses here they do not cover (the build does not require it): по ту сторону (по + acc. ‘on the far side of’, unit 43); по волчьи (adverbial по-, unit 52); за одинъ разъ ‘in one go’ (unit 37); въ себѣ (prep., unit 17); себѣ на умѣ (idiom, unit 31; explained under умѣ).

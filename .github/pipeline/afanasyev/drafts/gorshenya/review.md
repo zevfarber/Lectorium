@@ -75,3 +75,11 @@ translation was opened or recalled; nothing in `l`/`i` arrived as a remembered s
 Re-read every `l`, `i`, `n` against the Russian after the first edits. One fix: the comparison greeting written «Богъ на помочь»
 changed to the usual «Богъ въ помощь» (unit 35). Footnotes, `t` tiling and token identity re-checked: unchanged and complete.
 Not built or validated (out of the reviewer's brief).
+
+## Pass 2 — glossary
+Checked all 144 new entries and 7 broadens against every occurrence in the four tales of this batch; merge simulated 1→4 (volk, volk-duren, gorshenya, foma-i-yerema) onto the published glossary (no redefinition, broadens chain, every token covered, all ≤260). Edited by script (backup /tmp/gc7/gorshenya.gloss.json):
+- отдать dropped: volk (built first) defines it, and a different text here would be refused as a redefinition; volk’s ‘give up, hand over’ covers «а двѣ отдать».
+- Vocative uses covered: горшеня, осударь, великій, бояринъ, ямщикъ now "nom./voc." (ямщикъ’s "here in address" cut).
+- Lemmas/stress: едакихъ → э́дакий (folk spelling едакий); на-голо → наголо́ (‘bare, to the skin’; на́голо is ‘drawn’, of swords); Головино settled as Голови́но, gen. Голови́на, still "most likely a village name" as the note hedges; шабёр, повиня́т (повини́ть, impersonal 3rd pl.) kept.
+- Passage-bound wording cut: прилетятъ, гуси (riddle reading belongs in the note), п, м (now general: the letter as an initial); съѣздилъ quote spelled as printed.
+- Published entries near the limit, left as they are; uses here they do not cover (the build does not require it): «Богъ за товаромъ» (за + instr. ‘at, busy with’, unit 35); «на себѣ» (prep. ‘on oneself’, unit 49).

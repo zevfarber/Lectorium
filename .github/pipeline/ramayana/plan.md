@@ -40,7 +40,7 @@
 | ramayana-034 |  |  | published |
 | ramayana-035 |  |  | published |
 | ramayana-036 |  |  | established |
-| ramayana-037 |  |  | todo |
+| ramayana-037 |  |  | established |
 | ramayana-038 |  |  | todo |
 | ramayana-039 |  |  | todo |
 | ramayana-040 |  |  | todo |

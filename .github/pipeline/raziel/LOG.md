@@ -279,3 +279,4 @@
 2026-12-09 raziel-277 (scan p. 52 lines 28-34, fol. 26b): 2 units, 82 words; 277 published in-session Raziel-278 starts אלד מורה מרכבה למרכבה לא׳ תפארת.
 2026-12-09 raziel-278 (scan p. 52 lines 35-38, fol. 26b): 2 units, 51 words; 278 published in-session Raziel-279 starts ההע מורה מה שמורה בעל הפעולה.
 2026-12-09 raziel-279 (scan p. 52 lines 39-41, fol. 26b): 2 units, 44 words; 279 published in-session Raziel-280 starts מבה מורה כי שם הגדול שם כחו.
+2026-12-09 raziel-280 (scan p. 52 lines 42-43, p. 53 lines 1-5, fol. 26b-27a): 3 units, 98 words; 280 published in-session Raziel-281 starts לאו מורה שלשתם בתפאר׳.

@@ -76,3 +76,4 @@
 2026-12-09 raziel-074 (scan p. 29 line 41 to p. 30 line 4, fol. 15a-15b): 3 units, 50 words; Prov 3:19-20 wisdom/understanding/knowledge, Hagigah 14a, Ta'anit 25b. Read: וכתהומות, רעת. Raziel-075 starts שבע ביום הללתיך.
 2026-12-09 raziel-075 (scan p. 30 lines 5-12, fol. 15b): 7 units, 133 words; sevens (Lev. Rabbah 29:11), rings of the world out to the Throne, Kedushah responses, Presence above and below. Read: וגימר, כחר, רמות, אחיריהם, ותהלתי; המולה unclear. Raziel-076 starts תחת כל הארצות שכינתו.
 2026-12-09 raziel-076 (scan p. 30 lines 12-15, fol. 15b): 5 units, 71 words; everlasting arms (Deut 33:27), the Creator fills all, the LORD is one. Read: כ׳ (worn) = כל, אכת = אמת. Raziel-077 starts ומראה כבודו בשמים ממעל.
+2026-12-09 raziel-077 (scan p. 30 lines 15-17, fol. 15b): 2 units, 38 words; angel orders above and below, Ezek 1:24, Isa 24:16, Kedushah. Raziel-078 starts בשעה שאמ׳ הקב״ה ועשו לי מקדש.

@@ -252,12 +252,29 @@ LOST_OPENINGS = {"P914L01": 220, "P932L01": 231, "P954L01": 240}
 NOT_STORY = {"P909L06": "end of vol. 1: continuation heading and editor's colophon, P909L06-P910L21"}
 
 
+def _page(ref):
+    return int(ref[1:ref.index("L")])
+
+
+def _scan_missing():
+    """Archive page numbers of vol. 2 pages absent from the scan (910 + printed page)."""
+    try:
+        with open(os.path.join(os.path.dirname(ARCHIVE), "source", "pagemap.json"), encoding="utf-8") as fh:
+            return {910 + n for n in json.load(fh).get("missing_printed_vol2", [])}
+    except (OSError, ValueError):
+        return set()
+
+
+SCAN_MISSING = _scan_missing()
+
+
 def build():
     lines = load_lines()
     if not lines:
         return []
     markers = find_markers(lines)
     refs = [r for r, _t in lines]
+    present = {_page(r) for r in refs}
     for ref, num in LOST_OPENINGS.items():
         if ref in refs:
             markers.append((refs.index(ref), "(lost: %d)" % num))
@@ -296,6 +313,14 @@ def build():
         if n in PRINTED_AS and number == PRINTED_AS[n]:
             number = n
         complete = i < len(markers)
+        # Archive gap guard (2026-12-09, push session): batches can land out of order when an
+        # attended session transcribes ahead of the scheduled run. A night whose range crosses
+        # an archive page that is not there yet (and is not a page missing from the scan) is
+        # not complete: publishing it would silently drop the missing pages' text.
+        sp, ep = _page(lines[idx][0]), _page(lines[end_idx][0])
+        holes = [q for q in range(sp, ep + 1) if q not in present and q not in SCAN_MISSING]
+        if complete and holes:
+            complete = False
         ok = number == n and (not complete or count <= MAX_NIGHT_LINES)
         nt = {
             "night": n,
@@ -309,6 +334,8 @@ def build():
             "ordinal_read": ordinal,
             "ordinal_number": number,
         }
+        if holes:
+            nt["note"] = "archive gap: pages %s not transcribed yet" % ",".join(map(str, holes))
         if lost:
             nt["note"] = ("opening lost: the night formula and the start of the night stood on "
                           "vol. 2 pages missing from the scan; the archive begins mid-sentence at "

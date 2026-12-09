@@ -26,3 +26,28 @@ Considered and refused:
 - Cross-references checked: 1 (sarga 4: Sītā to fast with Rāma, 081.36); 8 harṣayan (081.34); 10 bhavitā (081.2); 12 abhyanujñāpya (081.45); colophon short form (080, 081). All correct.
 - 15 dadṛśe active in epic: correct, kept. 16 kutūhala-jana "karmadhāraya" (kutūhala as adj. 'curious'): defensible, kept.
 - 21 śanai rājakulam sandhi explanation: correct, kept.
+
+## Pass 2
+
+Changes (unit · field · severity · what was wrong · what was done):
+- gloss समुच्छ्रितगृहध्वजा · lemma · major · lemma "dhvajā" (no such stem; dhvaja is m., the -ā is the bahuvrīhi's agreement with nagarī) · lemma dhvaja, gloss says m. noun, nom. sg. f. as last member of the bahuvrīhi.
+- gloss पाण्डुराभ्रघनप्रभम् · lemma · minor · lemma "prabha"; the noun is prabhā, shortened at the end of the bahuvrīhi · lemma prabhā, shortening stated.
+- gloss __broaden__ · minor · four known tokens used here in forms/senses their entries lack · added: मनीषिणः (gen./abl. sg. m., 7), वैदेह्या (instr. sg. f. vaidehyā, with sahita, 11), तिस्रः (acc. pl. f., 5), प्राप्य ('having reached', 5).
+- gloss प्रातस्त्वामभिषेक्ता · abhi-sic gloss · minor · "periphrastic future, 3 sg. m." (finite verb has no gender) · "periphrastic future, 3 sg., in form the nom. sg. m. of the agent noun abhiṣektṛ".
+- gloss हर्षयन्राममित्युवाच · iti gloss · minor · "closes the quoted speech"; here iti precedes the speech · "marks words quoted; here it points forward".
+- gloss प्रसन्नस्ते · te · minor · "gen. sg." only, but glossed "to you" · "enclitic dat./gen. sg. of tvam".
+- gloss कक्ष्या, आसनेभ्यः, रवेः, सभासदः, जनबृन्दोर्मि…स्वनवतः · case labels · minor · only one of the possible cases given · now nom./acc. pl. f.; dat./abl. pl.; gen./abl. sg.; nom./acc. pl. or gen./abl. sg.; gen./abl. sg. (or acc. pl.).
+- gloss निश्चक्राम · reading · minor · "niś cakrāma" split a prefixed verb as two words · "niścakrāma".
+- gloss तदहर्वनमालिनी · reading · style · "tad-ahar" kept the sandhi form · "tad-ahaḥ".
+- gloss तदग्र्यवेषप्रमदाजनाकुलं · reading · style · "tad agrya-" (sandhi not undone; cf. yathāvat rāmeṇa) · "tat agrya-".
+- 22 · n · style · samīyāya called the perfect of sam-i without explaining the long ī · added that the epic often lengthens the reduplication (simple form iyāya); gloss समीयाय likewise.
+
+Considered and refused:
+- समीयाय as sam-ā-i: sam-ā-i would give sameyāya; the print's form is sam-i with long ī. Kept sam-i.
+- Neuter -am forms glossed "acc. sg. n." only (bhavanam, antaḥpuram etc.): house style (known forms) labels these by their use; not expanded.
+- श्वोभाविन्यभिषेचने reading "śvas-bhāvini": sandhi undone as for tapas-dhana in known forms; kept.
+- मानयिष्यन्स lemma mān: MW lists mān (cl. 10) 'honour'; units note says causative mānaya- of man; both accepted.
+- सहासीनः āsīna as "present middle participle" of ās: correct (irregular -īna).
+- हृष्टनारीनरयुतं tatpuruṣa (instrumental, ending in yuta), जनसंबाधं bahuvrīhi, मत्तद्विजगणं / प्रफुल्लनलिनं bahuvrīhis, वनमालिनी not a bahuvrīhi: all checked against units notes; agree.
+- Sandhi descriptions (-o before bh/r/y/j/v/m, -ur, -air, -ṃś c-, -nn before vowels, śanai before r): all checked, correct.
+- units re-read: l/i/n of all 27 units agree with gloss.json; no further faults found. Cross-sarga claims (4.2 bhavitā, 4.34 harṣayan, end of sarga 4 abhyanujñāpya, colophon as in 3–4) were checked in pass 1 and stand.

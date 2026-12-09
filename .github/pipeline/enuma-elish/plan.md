@@ -12,7 +12,7 @@
 | enuma-elish-06 | Tablet II — Marduk agrees to fight, on his terms | Tablet II, lines 94–end | todo |
 | enuma-elish-07 | Tablet III — Anshar sends Gaga to Lahmu and Lahamu | Tablet III, lines 1–67 | established |
 | enuma-elish-08 | Tablet III — The message delivered; the gods feast | Tablet III, lines 68–end | established |
-| enuma-elish-09 | Tablet IV — Marduk is made king and armed | Tablet IV, lines 1–62 | todo |
+| enuma-elish-09 | Tablet IV — Marduk is made king and armed | Tablet IV, lines 1–62 | published |
 | enuma-elish-10 | Tablet IV — Marduk and Tiamat: the battle | Tablet IV, lines 63–104 | todo |
 | enuma-elish-11 | Tablet IV — The captives; heaven made from Tiamat’s body | Tablet IV, lines 105–end | todo |
 | enuma-elish-12 | Tablet V — The stars, the moon and the sun (what survives) | Tablet V, lines 1–end | todo |

@@ -104,3 +104,4 @@
 2026-12-09 raziel-102 (scan pp. 32-33 (foot of p. 32 to p. 33 line 1), fol. 16b-17a): 6 units, 67 words; raziel-102 drafted in-session: the six seals and the throne (pp. 32-33) Raziel-103 starts ולמעלה מן השמים ים.
 2026-12-09 raziel-103 (scan p. 33 lines 1-7, fol. 17a): 10 units, 118 words; raziel-103 drafted in-session: the calf's foot (p. 33 lines 1-7) Raziel-104 starts ודע כי כאשר ציירנו.
 2026-12-09 raziel-104 (scan p. 33 lines 7-10, fol. 17a): 4 units, 49 words; raziel-104 drafted in-session: the likeness of the Throne (p. 33 lines 7-10) Raziel-105 starts לכך בא״ב של ר׳ עקיבא.
+2026-12-09 raziel-105 (scan p. 33 lines 10-16, fol. 17a): 9 units, 105 words; raziel-105 drafted in-session: the Throne and the footstool (p. 33 lines 10-16) Raziel-106 starts ועיקר הדבר נבאר.

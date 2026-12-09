@@ -245,3 +245,4 @@
 2026-12-09 raziel-243 (scan p. 48 lines 1-5, fol. 24b): 2 units, 77 words; 243 published in-session Raziel-244 starts ובאיוב כתיב ארץ ושמים רוח ימים.
 2026-12-09 raziel-244 (scan p. 48 lines 5-8, fol. 24b): 4 units, 71 words; 244 published in-session Raziel-245 starts דכתיב מי מדד בשעלו מים.
 2026-12-09 raziel-245 (scan p. 48 lines 8-11, fol. 24b): 3 units, 63 words; 245 published in-session Raziel-246 starts ידי יסדה ארץ.
+2026-12-09 raziel-246 (scan p. 48 lines 12-16, fol. 24b): 3 units, 81 words; 246 published in-session Raziel-247 starts ובכל מקום שכתוב ביסוד ארץ.

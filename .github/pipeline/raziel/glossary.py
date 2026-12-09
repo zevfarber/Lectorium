@@ -8809,4 +8809,11 @@ G = {
 "מוליך": "מוֹלִיךְ — leads, carries (Hiphil participle of הלך)",
 "צד׳ק": "צֶדֶק — Jupiter (the planet), צֶדֶק, printed with a mark inside the word",
 "נוג׳ה": "נֹגַהּ — Venus, נֹגַהּ, printed with a mark inside the word",
+"מגלגל": "מִגַּלְגַּל — from the wheel of (מִן + גַּלְגַּל)",
+"המנהגת": "הַמַּנְהֶגֶת — that leads, that drives (הַ + Piel participle of נהג, feminine)",
+"נהיגת": "נְהִיגַת — the leading, the driving of (construct of נְהִיגָה)",
+"וכולו": "וְכֻלּוֹ — and all of it (וְ + כֹּל + ־וֹ)",
+"ברוחו": "בְּרוּחוֹ — by His spirit, by His wind (בְּ + רוּחַ + ־וֹ)",
+"ובכחו": "וּבְכֹחוֹ — and by His power (וּ + בְּ + כֹּחַ + ־וֹ)",
+"ברבר": "בִּדְבַר — printed so for בדבר, by the word of (ר for ד)",
 }

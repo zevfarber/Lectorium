@@ -184,3 +184,4 @@
 2026-12-09 raziel-182 (scan p. 41 lines 2-5, fol. 21a): 4 units, 52 words; the teli known only by tradition. Raziel-183 starts ודע כי הגלגל המגלגל המזלות.
 2026-12-09 raziel-183 (scan p. 41 lines 5-8, fol. 21a): 4 units, 45 words; the wheel and the teli across it. Raziel-184 starts והעגלה נתונה מצד צפון לתלי.
 2026-12-09 raziel-184 (scan p. 41 lines 8-14, fol. 21a): 4 units, 65 words; the wagon and the seven wheels. Raziel-185 starts מגלגל העגלה המנהגת את התלי.
+2026-12-09 raziel-185 (scan p. 41 lines 15-18, fol. 21a): 3 units, 40 words; by his spirit: the barred serpent. Raziel-186 starts והאל״ת קרא שמות הכוכבים.

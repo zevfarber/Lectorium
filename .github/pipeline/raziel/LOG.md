@@ -206,3 +206,4 @@
 2026-12-09 raziel-204 (scan p. 42 lines 37-40, fol. 21b): 4 units, 60 words; sun rain signs. Raziel-205 starts ועוד חכמה.
 2026-12-09 raziel-205 (scan p. 42 lines 41-43, p. 43 lines 1-4, fol. 21b-22a): 6 units, 106 words; animal weather signs. Raziel-206 starts ובעת שהלבנה.
 2026-12-09 raziel-206 (scan p. 43 lines 4-6, fol. 22a): 2 units, 35 words; moon and stars. Raziel-207 starts ומתחלת העולם צרף האותיות.
+2026-12-09 raziel-207 (scan p. 43 lines 6-12, fol. 22a): 6 units, 99 words; reckoning before creation. Raziel-208 starts אעפ״י שמנה כוכבי ומזלו.

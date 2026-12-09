@@ -8918,4 +8918,12 @@ G = {
 "והבארות": "וְהַבְּאֵרוֹת — and the wells (וְ + הַ + plural of בְּאֵר)",
 "מסביבות": "מִסְּבִיבוֹת — from around (מִן + סְבִיבוֹת)",
 "הקפה": "הֶקֵּפָה — a ring, a circle round about",
+"נחלש": "נֶחֱלַשׁ — weakens, grows weak (Niphal of חלש)",
+"ויוריק": "וַיּוֹרִיק — and empties out, pours out (וַ + Hiphil of ריק)",
+"זהרו": "זָהֳרוֹ — its brightness (זֹהַר + ־וֹ)",
+"בשקיעתו": "בִּשְׁקִיעָתוֹ — at its setting (בִּ + שְׁקִיעָה + ־וֹ)",
+"סלו": "סָלוּ — unclear word, printed so; the variant reading is כלו, all of it",
+"והרו׳": "וְהָרוּחַ — and the wind (וְ + הָ + רוּחַ, shortened)",
+"מאריך": "מַאֲרִיךְ — lasts long, lingers (Hiphil participle of ארך)",
+"הז״ל": "הַנִּזְכָּר-לְעֵיל — unclear; read as הנ״ל, mentioned above",
 }

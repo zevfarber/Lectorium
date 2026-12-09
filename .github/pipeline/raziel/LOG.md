@@ -193,3 +193,4 @@
 2026-12-09 raziel-191 (scan p. 41 lines 34-36, fol. 21a): 3 units, 44 words; the sun out of the clouds. Raziel-192 starts ואם יבא השמש ואם ישוב.
 2026-12-09 raziel-192 (scan p. 41 lines 36-38, fol. 21a): 3 units, 51 words; clouds at sunset. Raziel-193 starts ואם יהיו אותם עננים.
 2026-12-09 raziel-193 (scan p. 41 lines 38-40, fol. 21a): 3 units, 41 words; a black sky and a ring round the sun. Raziel-194 starts וכאשר יזרח השמש כמו שעה.
+2026-12-09 raziel-194 (scan p. 41 lines 41-42, fol. 21a): 2 units, 40 words; rain with hail; the setting sun. Raziel-195 starts ואם יבער השמ׳.

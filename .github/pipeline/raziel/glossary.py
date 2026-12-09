@@ -6114,7 +6114,7 @@ G = {
 "צא": "צֵא — go out! (יצא, imperative)",
 "מאצטגנינותיך": "מֵאִצְטַגְנִינוּתֶיךָ — from your astrology, your star-gazing — מֵ + אִצְטַגְנִינוּת + ־ֶיךָ",
 "שכולו": "שֶׁכֻּלּוֹ — that all of it — שֶׁ + כֻּלּוֹ",
-"מטה": "מַטָּה — below, downward",
+"מטה": "מַטָּה — below, downward; also מַטֵּה — the staff of, rod of (construct)",
 "נוהג": "נוֹהֵג — goes, behaves, moves (participle)",
 "העני׳": "הָעֲנָנִים — the clouds — abbreviation of הָעֲנָנִים",
 "בנפוח": "בִּנְפֹחַ — when breathing out — בִּ + נְפֹחַ (נפח)",
@@ -10868,4 +10868,14 @@ G = {
 "הכלולי׳": "הַכְּלוּלִים — those included, written short",
 "וחבורים": "וְחִבּוּרִים — and the joinings",
 "כמאמר": "כְּמַאֲמַר — as the saying, according to the word",
+"רחמיו": "רַחֲמָיו — his mercies",
+"מאחר": "מֵאַחַר — since, seeing that",
+"בכך": "בְּכָךְ — in this, to this",
+"העטרה": "הָעֲטָרָה — the Crown, the sefirah (Malkhut); the crown",
+"נדבקה": "נִדְבְּקָה — cleaved, was joined (feminine)",
+"ונקשר": "וְנִקְשָׁר — and was bound",
+"וברחמים": "וּבְרַחֲמִים — and in mercy",
+"ומתקרב": "וּמִתְקָרֵב — and draws near",
+"ושזה": "וְשֶׁזֶּה — and that this",
+
 }

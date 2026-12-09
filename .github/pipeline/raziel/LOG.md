@@ -281,3 +281,4 @@
 2026-12-09 raziel-279 (scan p. 52 lines 39-41, fol. 26b): 2 units, 44 words; 279 published in-session Raziel-280 starts מבה מורה כי שם הגדול שם כחו.
 2026-12-09 raziel-280 (scan p. 52 lines 42-43, p. 53 lines 1-5, fol. 26b-27a): 3 units, 98 words; 280 published in-session Raziel-281 starts לאו מורה שלשתם בתפאר׳.
 2026-12-09 raziel-281 (scan p. 53 lines 6-10, fol. 27a): 3 units, 73 words; 281 published in-session Raziel-282 starts פהל מורה בשני פועלים זה בתוך זה.
+2026-12-09 raziel-282 (scan p. 53 lines 11-14, fol. 27a): 2 units, 64 words; 282 published in-session Raziel-283 starts ייי מורה חג׳ בסוד ג׳ נקודות.

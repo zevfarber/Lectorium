@@ -1,7 +1,7 @@
 # Draft packet — ramayana-058: Triśaṅku cursed by Vasiṣṭha's sons (Bālakāṇḍa 58; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-93 novel tokens (novel-forms.json), 98 known (known-forms.json — reuse their readings and glosses).
+89 novel tokens (novel-forms.json), 102 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

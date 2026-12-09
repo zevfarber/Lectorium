@@ -1,7 +1,7 @@
 # Draft packet — ramayana-066: Janaka tells the story of Śiva's bow and of Sītā (Bālakāṇḍa 66; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-105 novel tokens (novel-forms.json), 98 known (known-forms.json — reuse their readings and glosses).
+104 novel tokens (novel-forms.json), 99 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

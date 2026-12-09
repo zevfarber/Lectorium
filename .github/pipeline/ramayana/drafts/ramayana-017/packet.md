@@ -1,7 +1,7 @@
 # Draft packet — ramayana-017: The birth of the vānaras (Bālakāṇḍa 17; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-188 novel tokens (novel-forms.json), 38 known (known-forms.json — reuse their readings and glosses).
+181 novel tokens (novel-forms.json), 45 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

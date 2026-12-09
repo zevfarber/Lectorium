@@ -45,3 +45,6 @@ My part starts at "상가자{매} 츈셩{내}요".
   갈 가만 나올 져 (col 10's last glyph is clearly 갈, but the sense is unclear: perhaps for 가만가만); 업시 듸윤 듯;
   미양의 간는.
 - 0009-L: 하리 할 계; 논이난듸 (난, not 남).
+
+## Corrected after drafting (2026-12-09)
+The drafter checked 0007-L on enlarged crops: col. 6 the print has 임고듸를 (臨高臺, the poem quoted), not 심교듸를 (the second syllable may be 교; 고 taken); col. 4 아참, not 아침. Text corrected and re-pinned.

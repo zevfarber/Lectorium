@@ -38,3 +38,17 @@ Units re-read after edits; quick test prints "41 units ok". All 288 gloss entrie
 - 육사단 · low · 六絲緞 given as fact; marked doubtful · done.
 - 진동쳥 · low · invented analysis "진 ‘deep’ + 동청" removed; marked uncertain · done.
 - Other entries: 漢字, endings and modern forms checked; acceptable. Entries for 광나셜, 강ᄒᆞ의, 거살일, 도령님/도련님 forms and 상모 must be redone after the re-establish.
+
+## Pass 3 (after re-establishing)
+The established text was corrected from the images (see establish-log.md, "Corrected after review"): 0005-L col. 8 restored (파으 음풍이 노호하야 예로부터 가르치니 쳔지간); 강호의, 졔, 광낭셜(파으); -임 for -님 ×4; 상무; and 0007-R col. 13 read **취리양유**, not 취ᄀᆡ양유 (the consonant is plainly ㄹ; the mark under it is the head of 양's ㅇ). Re-pinned; packet re-made (284 novel forms, 12 known). Units re-cut by script (tiling exact; t changed in units 0, 4, 5, 8, 16, 27, 28, 40). Re-read with fresh eyes:
+- unit 4 · t/mt/say/l/i/n · high · redrafted on the restored text (강호에, 거스를 제, 광랑설파에 음풍이 노호하여); 雪波 and 떠다/거살일 said to be guesses · done.
+- unit 5 · t/mt/say/l/i/n · high · redrafted (예로부터 가르치니, 천지간 만물지변이 …); the unnamed subject of 가르치니 said to be open; i first had a double negative, reworded · done.
+- unit 0 · n · low · added "도령임이 is printed for 도령님이" (the print spells -님 as -임 throughout) · done.
+- unit 8 · n · low · added "도령임 is printed for 도령님" · done.
+- unit 16 · n · low · now "도련임 is printed for 도련님, another spelling of 도령님" · done.
+- unit 27 · n · low · now "상무 is printed for 상모 (象毛)"; mt 상모 unchanged · done.
+- unit 28 · n · low · added "도련임 is printed for 도련님" · done.
+- unit 40 · n · low · "The print has 취리양유, which we take for a corruption of that phrase"; mt unchanged · done.
+- gloss · removed 8 entries no longer in the text (도령님이, 강ᄒᆞ의, 제, 광나셜, 도령님, 도련님, 상모, 취기양유ᄒᆞ던); added 11 (도령임이, 도련임, 강호의, 광낭셜파으, 음풍이, 노호하야, 예로부터, 가르치니, 쳔지간, 상무, 취리양유ᄒᆞ던); 쳔지간 given "printed 쳔지간", 광낭셜파으 aligned with unit 4 (-으 = -에) · done.
+- Left as they were (still in the text, now also in source/forms.json): gloss entries for 경쳐, 차져, 이, 잇고, 안이, 방자, 사ᄯᅩ. They override forms.json at build; 이 in forms.json is "this", here it is the surname 李 — for the orchestrator to decide.
+Quick test: "41 units ok".

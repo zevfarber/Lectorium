@@ -22,3 +22,12 @@ Margins: 0005-L = 4a (margin 四), 0006-R = 4b, 0006-L = 5a, 0007-R = 5b. The pa
 - 0006-R: 너다라 (자문 밧 ___); the second 평양 (평양 낙션{대}; the first syllable is unclear); 장임슙 and 쳔운사 (both doubtful); 듯ᄯᅥ리도 (ᄯᅥ is clear; it means 듣더라도).
 - 0006-L: 경기로다 (경개? no dot is visible on 기); 사ᄯᅩ젼 드리가셔 (word division); 시운 목도 (sense unclear); 홍연자미; 황금늑.
 - 0007-R: ᄯᅡᆺ고 (= 땋고; the ㅅ sits awkwardly under ᄯᅡ); 겹동{배} 셰{백}겨 (겨 could be 져: 셰ᄇᆡᆨ져 = 細白苧?); 단임 (단/ᄃᆞᆫ); 싸고 (싸/쌰/쏴); 둥자 (= 등자); 취기양유{하}던 (기 could be ᄀᆡ; the intended phrase is likely 醉過揚州); 풍칠년가 (= 풍채런가?); 시〻요부하던 (하 is printed with plain ㅏ).
+
+## Corrected after review
+Re-read from the page images (whole pages, strip.py strips, and 2.5–6× crops) after the reviewer's report (review.md, "Text errors").
+- **0005-L col. 8 restored (it had been skipped).** Inserted after 광낭셜: **파으 음풍이 노호하야 예로부터 가르치니 쳔지간**, then col. 9 continues 만물지변이. Word division: 광낭셜 (end of col. 7) + 파으 (top of col. 8) written as one word, **광낭셜파으** (狂浪雪波 + 으 for 의/에). 하야 is printed with plain ㅏ. 쳔 has ㅕ. 가르치니: 르 is plainly ㄹ over ㅡ; a small dot stands at its lower right, which I take for a stray mark, not ㆍ (가ᄅᆞ치니 is possible but less likely).
+- 0005-L col. 7: 강ᄒᆞ의 → **강호의** (ㅗ, the same shape as 호 in 노호 in col. 8); 제 → **졔** (거살일 졔); 광나셜 → **광낭셜** (ㅇ under 나 is clear).
+- -님 → **-임**, as printed (the print spells it -임 throughout): 0005-L col. 3 도령임이; 0006-R col. 1 도령임 (ᄯᅳᆺ슬 바다); 0006-R col. 13 도련임 (일은 말삼); 0006-L col. 12 도련임 (거동 보소; the ㅇ is badly cut and looks like ㅅ, but there is no ㄴ).
+- 0006-L col. 10: 상모 → **상무** (ㅁ over ㅜ, clear).
+- 0007-R col. 13: 취기양유 → **취리양유**. The reviewer suggested 취ᄀᆡ양유; at 6× the consonant is plainly ㄹ (three horizontals, as in other ㄹ), not ㄱ, and the small mark under it is the separately cut head of the ㅇ of 양, not ㆍ. So the print has 리. (The intended phrase is still taken as 醉過揚州, of which this is a corruption.)
+- "after" and the end of the part are unchanged. Re-pinned (r3.py pin) after the correction.

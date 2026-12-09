@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-09 10:37 UTC_
+_Last changed: 2026-12-09 10:39 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -21,7 +21,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Eclogues (Virgil) + Georgics (Virgil)** (`virgil`) — FINISHED: 31 of 31 parts published
 - **Theogony (Hesiod)** (`hesiod`) — WORKING NOW: 4 of 18 parts published
 - **Mencius** (`mencius`) — waiting in line: 0 of 34 parts published
-- **Meditations** (`meditations`) — waiting in line: 0 of 38 parts published
+- **Meditations (Marcus Aurelius)** (`meditations`) — waiting in line: 4 of 38 parts published
 - **Enuma Elish** (`enuma-elish`) — waiting in line: 3 of 17 parts published
 - **The Story of Sinuhe** (`sinuhe`) — waiting in line: 0 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 332 nights published. Last log line: 2026-12-09 (unattended, publishing run) · Night 332 (P1173L10–P1175L17, 48 lines) · 32 sense units (5 verse) · 2 strongest-model slices (~117k/~92k), check_slic
+- **The Thousand and One Nights** — in progress: 332 nights published. Last log line: 2026-12-09 (unattended, publishing run) · Night 333 (P1175L18–P1178L02, 48 lines) · 45 sense units (1 verse) · 2 strongest-model slices (~90k/~107k), check_slic
 
 ## Not on any queue, not finished
 

@@ -1,0 +1,20 @@
+# raziel-313: scan p. 56 lines 27-30 (fol. 28b). A chain of verses on the greatness, right hand and holiness of God (Jeremiah 10:6, Exodus 15:6, Psalm 118:16, Psalm 89:14, Exodus 15:11, Isaiah 57:15, Amos 3:7).
+EMEND = []
+U = [
+# 1
+("מגדול אתה וגדול שמך בגבורה; ימינך ה׳ נאדרי בכח, ימינך ה׳ תרעץ אויב; ימינך ה׳ רוממה, ימין ה׳ עושה חיל; לך זרוע עם גבורה, תעוז ידך ותרום ימינך;",
+ "מֵאֵין-כָּמוֹךָ-גָּדוֹל אַתָּה וְגָדוֹל שִׁמְךָ בִּגְבוּרָה יְמִינְךָ אֲדֹנָי נֶאְדָּרִי בַּכֹּחַ יְמִינְךָ אֲדֹנָי תִּרְעַץ אוֹיֵב יְמִינְךָ אֲדֹנָי רוֹמֵמָה יְמִין אֲדֹנָי עוֹשָׂה חָיִל לְךָ זְרוֹעַ עִם גְּבוּרָה תָּעֹז יָדְךָ וְתָרוּם יְמִינֶךָ",
+ "me-ein-kamokha-gadol atta ve-gadol shimkha bi-gvura; yeminkha Adonay ne'dari ba-koach, yeminkha Adonay tir'ats oyev; yeminkha Adonay romema, yemin Adonay osa chayil; lekha zeroa im gevura, ta'oz yadkha ve-tarum yeminekha;",
+ "there is none like you, great are you and great is your name in might; your right hand, LORD, glorious in power, your right hand, LORD, shatters the enemy; your right hand, LORD, exalted, the right hand of the LORD does valour; yours an arm with might, your hand is strong and your right hand is high;",
+ "'There is none like you; you are great, and great is your name in might' (Jeremiah 10:6). 'Your right hand, O LORD, glorious in power; your right hand, O LORD, shatters the enemy' (Exodus 15:6). 'The right hand of the LORD is exalted, the right hand of the LORD does valiantly' (Psalm 118:16). 'Yours is an arm with might; strong is your hand, high your right hand' (Psalm 89:14).",
+ "The verse in Jeremiah begins מאין כמוך, 'there is none like you'; the print has only מ joined to גדול, which we read as an abbreviation of those words. The print has ותרום where the Psalm has תרום. Psalm 118:16 is quoted with ימינך for ימין.",
+ {"p":True}),
+# 2
+("והוא באמרו נאדר בקודש: השם עם עליותיו במעלות העליונות; באמרו אל רם ונשא שוכן עד: כל פלאיו אשר הפלא; באמרו רם הוא ונפלא: כפלא גדול גדול ונורא ונשגב ונתעלה בסוד קדושות רבה אמרו, ונתגלה רז הגבורה, באמרו: כי לא יעשה ה׳ אלהים דבר כי אם גלה סודו אל עבדיו הנביאים;",
+ "וְהוּא בְּאָמְרוֹ נֶאְדָּר בַּקֹּדֶשׁ הַשֵּׁם עִם עֲלִיּוֹתָיו בַּמַּעֲלוֹת הָעֶלְיוֹנוֹת בְּאָמְרוֹ אֵל רָם וְנִשָּׂא שׁוֹכֵן עַד כָּל פְּלָאָיו אֲשֶׁר הִפְלִיא בְּאָמְרוֹ רָם הוּא וְנִפְלָא כְּפֶלֶא גָּדוֹל גָּדוֹל וְנוֹרָא וְנִשְׂגָּב וְנִתְעַלֶּה בְּסוֹד קְדוּשּׁוֹת רַבָּה אָמְרוּ וְנִתְגַּלָּה רָז הַגְּבוּרָה בְּאָמְרוֹ כִּי לֹא יַעֲשֶׂה אֲדֹנָי אֱלֹהִים דָּבָר כִּי אִם גָּלָה סוֹדוֹ אֶל עֲבָדָיו הַנְּבִיאִים",
+ "ve-hu be-omro ne'dar ba-kodesh: ha-shem im aliyyotav ba-ma'alot ha-elyonot; be-omro El ram ve-nissa shokhen ad: kol pela'av asher hifli; be-omro ram hu ve-nifla: ke-fele gadol gadol ve-nora ve-nisgav ve-nit'alle be-sod kedushot rabba amru, ve-nitgalla raz ha-gevura, be-omro: ki lo ya'ase Adonay Elohim davar ki im gala sodo el avadav ha-nevi'im;",
+ "and it is in his saying 'glorious in holiness': the Name with its heights in the upper degrees; in his saying 'God, high and lifted up, dwelling for ever': all his wonders that he made wonderful; in his saying 'high is he and wondrous': like a wonder great, great and awesome and lofty and exalted in the secret of many holinesses, they said, and the secret of the Might was revealed, in his saying: for the LORD God does not do a thing unless he revealed his secret to his servants the prophets;",
+ "It is in the words 'glorious in holiness' (Exodus 15:11): the Name with its heights in the upper degrees; in the words 'God, high and lifted up, who dwells for ever' (Isaiah 57:15): all the wonders he has worked; in the words 'he is high and wondrous': as a great wonder, great, awesome, lofty and exalted in the secret of many holinesses, so they said; and the secret of the Might was revealed, as he says: 'For the Lord GOD does nothing without revealing his secret to his servants the prophets' (Amos 3:7).",
+ "Isaiah 57:15 has 'thus says the high and lifted up one, who dwells for ever'. כל at the end of a printed line carries a hyphen-like mark, joining it to פלאיו on the next. The sense of רבה אמרו ('many ... they said') is uncertain; it is kept as printed.",
+ {}),
+]

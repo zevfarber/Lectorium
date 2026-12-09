@@ -2,6 +2,11 @@
 
 *Written 2026-09-14, the day this publishing model was proved.*
 
+**What is finished and what is left: read `/STATUS.md` at the repository root.** It is generated from
+the queues, `parts.json`, `DONE` and `BLOCKED` files by `.github/scripts/build_status.py` on every change,
+so it is always current. Status lines in plans, notes, memory or scheduled-task prompts go stale; never
+report status from them (2026-12-09).
+
 Lectorium's texts are prepared by scheduled Claude runs (routines at claude.ai/code) that have
 **this repository attached**, which is what lets them push. The site is GitHub Pages served from
 `main`, so a push to `main` is publication. Each language or work has its own folder here with:

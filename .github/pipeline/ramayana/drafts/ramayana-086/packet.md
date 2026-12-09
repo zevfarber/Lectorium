@@ -1,7 +1,7 @@
 # Draft packet — ramayana-086: Mantharā's plan: the two boons and the anger-chamber (Ayodhyākāṇḍa 9; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-312 novel tokens (novel-forms.json), 189 known (known-forms.json — reuse their readings and glosses).
+302 novel tokens (novel-forms.json), 199 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

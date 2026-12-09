@@ -365,3 +365,39 @@ XR.update({
  'A.ŠÀ': {'what': 'field', 'hit': 'kuera-', 'akk': 'eqlum'},
  '-LIM': {'what': 'the Akkadian genitive ending -lim', 'hit': None, 'akk': None},
 })
+
+# §57–64
+LEX.update({
+ 'apāš': [('apa-', 'that one, he: apāš (nominative)')],
+ 'daieizzi': [('tai-/dai-', 'to steal: dāyezzi “he steals”')],
+ 'taiazzi': [('tai-/dai-', 'to steal: tayazzi “he steals”')],
+ 'iugaš': [('iuga-', 'yearling, a one-year-old animal (“of one yoke”)')],
+ 'tāiugaš': [('tāyuga-', 'two-year-old animal (“of two yokes”)')],
+ 'tāugaš': [('tāyuga-', 'two-year-old animal (a shorter spelling)')],
+ 'kanišzi': [('ganešš-', 'to recognize: kanišzi “he recognizes”')],
+ 'parkunuzi': [('parkunu-', 'to clean, purify: parkunuzi “he cleans” (here: removes the owner’s brand)')],
+ 'tūriyauwaš': [('turiya-', 'to harness: turiyawaš “of harnessing” (verbal noun, genitive)')],
+ 'uddaršeit': [('uttar', 'word, matter, case: uddaršet “its matter” (-šet “its”)')],
+ 'uemēizzi': [('wemiya-', 'to find: wemiezzi “he finds”')],
+ 'šauitišza': [('šāwitišt-', 'weanling, a young animal of this year')],
+ 'šāuitišza': [('šāwitišt-', 'weanling, a young animal of this year')],
+ 'šāuitiušza': [('šāwitišt-', 'weanling (a variant spelling)')],
+})
+XR.update({
+ 'ANŠE.KUR.RA': {'what': 'horse (“donkey of the mountains”: ANŠE + KUR.RA)', 'hit': None, 'akk': 'sīsûm'},
+ 'ANŠE.KUR.RA.MAḪ': {'what': 'stallion (horse + MAḪ “great”)', 'hit': None, 'akk': 'sīsûm'},
+ 'ANŠE.KUR.RA.MEŠ': {'what': 'horses (MEŠ plural)', 'hit': None, 'akk': 'sīsûm'},
+ 'ANŠE.KUR.RA.ḪI.A': {'what': 'horses (ḪI.A plural)', 'hit': None, 'akk': 'sīsûm'},
+ 'AŠ.MUNUS.GÀR': {'what': 'a young sheep, probably a lamb (Hrozný’s reading)', 'hit': None, 'akk': None},
+ 'UDU.AŠ.MUNUS.GÀR': {'what': 'a young sheep, probably a lamb (Hrozný’s reading)', 'hit': None, 'akk': None},
+ 'GU₄.APIN.LAL': {'what': 'plough-ox (ox + APIN “plough” + LAL “bound”)', 'hit': None, 'akk': 'alpum'},
+ 'GU₄.MAḪ': {'what': 'bull (ox + MAḪ “great”)', 'hit': None, 'akk': 'alpum'},
+ 'GU₄.ḪI.A': {'what': 'cattle (ḪI.A plural)', 'hit': None, 'akk': 'alpum'},
+ 'MU.1': {'what': 'one year (old)', 'hit': None, 'akk': 'šattum'},
+ 'MU.2': {'what': 'two years (old)', 'hit': None, 'akk': 'šattum'},
+ 'UDU': {'what': 'sheep', 'hit': None, 'akk': 'immerum'},
+ 'UDU.NITA': {'what': 'male sheep, wether (NITA “male”)', 'hit': None, 'akk': 'immerum'},
+ 'UDU.SÍG.MUNUS': {'what': 'ewe (“wool-sheep, female”)', 'hit': None, 'akk': 'laḫrum'},
+ 'UDU.ḪI.A': {'what': 'sheep (ḪI.A plural)', 'hit': None, 'akk': 'immerum'},
+ 'A-LUM': {'what': 'ram (Hrozný’s reading of the word; read differently today)', 'hit': None, 'akk': None},
+})

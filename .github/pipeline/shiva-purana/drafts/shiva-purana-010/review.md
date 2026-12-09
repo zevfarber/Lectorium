@@ -58,3 +58,59 @@ Totals: **35 changes: 0 major, 26 minor, 9 style** (one row per unit and field g
 ## Refused / not changed
 - The v. 22 and v. 51 background (Atri and Vasiṣṭha as mind-born seers; Sanaka and his brothers) is standard Purāṇic lore that earlier parts also use. It was not marked as tradition; that is not needed.
 - v. 46's second-line interpretation (sā eva śobhanā) is left as the drafter's hedged guess. No better reading stands on the grammar alone.
+
+## Pass 2
+
+I checked all 390 gloss.json entries in text order against the text as used, and the glosser's 5 `__broaden__` entries. For each entry I checked the reading (IAST, sandhi undone, compound members hyphenated, pausal tat-/yat-), the lemma (real stem; verbs and participles by root with preverbs; tvad/yuṣmad, mad/asmad), every case, number, gender, tense, mood and participle label against its ending, the misprint flags, and agreement with l and n as pass 1 left them. A script compared every final-sound sandhi note with the token that actually follows at each use. I checked all 107 known forms against every use here. Because 007–009 were just published, 33 of this part's gloss keys are now also in source/forms.json, and the build overwrites those with this part's entry. I compared each one with the published entry. units.json was re-read once (l, i, n, every "v. N" reference) and is unchanged. Edits were made by script (/tmp/rv010b/edit.py), each replacement asserted against the old text; ensure_ascii=False, indent=1.
+
+Totals: **28 changes (rows below): 0 major, 15 minor, 13 style.** In all, 60 gloss entries were changed, 5 broadenings added, 3 rewritten and 2 removed. units.json: no change.
+
+### Changes
+
+| File · key / unit | Severity | What was wrong | What was done |
+|---|---|---|---|
+| gloss · the 33 keys now in source/forms.json | minor | The build writes this part's entry over the published one in the shared glossary. Several would have narrowed or reverted pass-2 work: समागता (published nom. pl. m. `samāgatāḥ`; here nom. sg. f.), दक्ष (reading `dakṣa`, the vocative-looking reading 008 pass 2 fixed to `dakṣaḥ`), सती (dropped 009's participle 'being'), सुरा / मुनयस्तथा / मुनयो (nom. vs voc. pinned each way), मा ('here simply not' vs published prohibitive). | Where the published entry already covers this part (वाक्यं, भगवान्, रुद्रो, शप्तो, सती, दक्ष, सत्युवाच, क्रूरदृष्ट्या, शिवमायाविमोहितः, समग्रं, प्रति, स्मरणमात्रेण, भृशम्), it is taken whole. समागता, सुरा, मुनयो, मुनयस्तथा and मा are merged so that they cover both uses ("nom. or voc."; "· also a plain negative"; samāgatā "· also nom. pl. m. samāgatāḥ"). |
+| gloss · यज्ञो, दक्षो | minor | "-aḥ + m- → -o m-" / "+ d-" (and the published "+ bh-" / "+ h-") each held for one line only. यज्ञो stands before y- in v. 10. | "-aḥ → -o before a voiced consonant". |
+| gloss · तस्या (v. 4), श्रुतयो (v. 17) | minor | "-āḥ lost before b-": the next word is bhaginyaḥ (bh-). "-aḥ + v- → -o v-": the next word is yam. | "-āḥ lost before a voiced sound"; "-aḥ + y- → -o y-". |
+| gloss · धिग्यो (v. 59) | minor | yaḥ: "-aḥ + s- → -o s-". That sandhi does not exist (-aḥ before s- gives -as s-), and the next word is mahatām. | "-aḥ + m- → -o m-". |
+| gloss · विमूढा (v. 63) | minor | "-āḥ lost before ś-". The next word is hi, and -āḥ before ś- would give -āś ś-. | "-āḥ lost before h-". |
+| gloss · पृथकपृथगवोचत्सा (v. 16) | minor | avocat was called an "s-aorist". It is the reduplicated (thematic) aorist of vac. | "reduplicated aorist 3rd sg. avocat". |
+| gloss · निश्शंकं (v. 43) | minor | "śaṅkā … acc. sg. m.; adverbial". śaṅkā is feminine, and the adverb is the neuter acc. of the bahuvrīhi (008 pass 2, sādaram). | "bahuvrīhi final, niḥ-śaṅka 'fearless'; acc. sg. n. used as an adverb". |
+| gloss · धूम्रवर्त्मभुक्तोज्झिताः (v. 56) | minor | -ujjhitāḥ was "nom. pl. m.", though v. 56 n leaves open whether it goes with the feminine padavyaḥ. bhukta and ujjhita were given as their own lemmas. | "nom. pl., m. or f., the same form"; lemmas `bhuj` (with a + u → o), `ujjh`. |
+| gloss · शिवनिंदाः (v. 63) | minor | Only the slip for śiva-nindakāḥ was given. v. 63 n also offers a loose bahuvrīhi. | Added: "or a loose bahuvrīhi, nom. pl. m., 'whose (talk) is the reviling of Śiva'". |
+| gloss · भ्रष्टबुद्धिर्भवानद्य (v. 13) | minor | Lemma `bhraṣ`, which is not a root (007 pass 2). | `bhraṃś`. |
+| gloss · पूर्णा (v. 8) | minor | Lemma `pṛ`. pūrṇa belongs to pṝ, 'fill' (published sam-pṝ, saṃpūrṇa). | `pṝ`. |
+| gloss · __broaden__ हरेण (new) | minor | The known entry is hara 'removing', pinned to another chapter's sarva-duḥkha-hareṇa … kareṇa. In v. 21 (hareṇa krūra-karmaṇā) it is the name Hara. | Added: "also Hara, a name of Śiva (instr. sg. m.: 'by Hara')". |
+| gloss · __broaden__ भर्ता (new) | minor | The known entry is "bearer, sustainer". In v. 31 (te bhartā) it means 'husband'. | Added: "also husband". |
+| gloss · __broaden__ विधिना (new) | minor | The known entry is "rite, rule". v. 33 l, i and n take Vidhi as a name of Brahmā, or as 'fate'. | Added: "also Vidhi, 'the Ordainer', a name of Brahmā; fate (instr. sg. m.)". |
+| gloss · __broaden__ सुराः (new) | minor | The known entry is nom. pl. only. In v. 22 (he surāḥ) it is the vocative. | Added: "also voc. pl. m." |
+| gloss · __broaden__ तात (new) | style | The known entry is "dear one, child". Satī says it to her father (vv. 39, 44, 57; l "father"). | Added: "also 'father' (voc. sg.)". |
+| gloss · __broaden__ विना, दत्ता (removed) | style | The published entries (broadened in 007–009) already have "also with the instr." and "also nom. sg. f. dattā". The glosser's additions would only repeat them, and दत्ता's was pinned ("of a daughter given in marriage"). | Removed. |
+| gloss · __broaden__ वृत्तं, नाम, तत् | style | They were written as fresh glosses, not additions ("conduct (nom. sg. n.; …)"). vṛttam in v. 54 is the object of vivicya. | "also conduct, practice (nom./acc. sg. n.)"; "also 'name' (nom. sg. n.)"; "also nom. sg. n." |
+| gloss · यज्ञदक्षिणः (v. 10) | style | Lemma `dakṣiṇa`, with the noun dakṣiṇā only in a parenthesis. | Lemma `dakṣiṇā`: "bahuvrīhi final, shortened to -dakṣiṇa". |
+| gloss · तद्भयात्तत्र, तदध्वरे, तदपि, तल्लिंगेनाखिलं, तन्माल्यभस्म, तच्चरणोत्सृष्टमादरात्, तत्संबंधो, तद्विचार्यं, यन्मयम् | style | Readings had the sandhi form tad-, against the house pausal rule (003 pass 2; the published forms have 28 tat- and no tad-). The notes said "-d + l-" and the like. | `tat-` / `tat`, with "-t + bh- → -d bh-", "-t + l- → -l l-", "-t + m- → -n m-", "-t + c- → -c c-", "-t + v- → -d v-", "-t + a- → -d a-". |
+| gloss · ध्वस्ततमस्सु (v. 46) | style | The reading `dhvasta-tamas-su` hyphenated a case ending. | `dhvasta-tamassu`. |
+| gloss · अस्मदास्थितास्सदा (v. 56) | style | The reading `asmat āsthitāḥ` split a compound that n writes asmad-āsthitāḥ, against the file's own tvat-anye and tvat-udbhavena. | `asmat-āsthitāḥ`. |
+| gloss · नोऽव्यक्त… (sevita), पवित्रकीर्तितमलं (kīrtita) | style | Participles were given as their own lemmas. | Lemmas `sev`, `kīrt`, with the participle named in the gloss. |
+| gloss · missing sandhi: शीघ्रमेकैवागच्छदध्वरम्, नान्योपि, सर्वानप्यपमानिता, यद्यागतासि, यदाह, सर्वथावद्यकृत्खलः, भविष्यामिसुखावहा, परित्याज्यो, तत्संबंधो, सर्वदाऽसत्सु, शिवाख्यमशिवंत्वदन्ये, त्वदुद्भवेन, तस्मात्त्वदंगजं, तच्चरणोत्सृष्टमादरात् | style | Joins were left unexplained: eva + agacchat, na + anyaḥ (with no note that the avagraha is not printed), api + apamānitā, āgatā + asi, yadā + āha, sarvathā + avadya, sukha + āvahā, -aḥ + v-, tvat- before a vowel, caraṇa + utsṛṣṭa. | The sandhi was added to the member it belongs to. सर्वदाऽसत्सु's avagraha note was moved to the join. |
+| gloss · कर्मचोदितम् (v. 54) | style | karman: "-a + c- stays", which explains nothing. | "nom. sg. n. karma; printed joined to the next word". |
+| gloss · प्रीत्यावसदुदारधीः (v. 52) | style | "-ā + a → -ā a-" is garbled (as in 003 pass 2). | "ā + a → ā". |
+| gloss · किंबहूक्तेन (v. 58) | style | kim was "acc. sg. n." in a verbless kiṃ … vacasā. The known किं and बहुनोक्तेन (v. 30) have nom./acc. | "nom./acc. sg. n.: 'what (is gained) by …?'". |
+| gloss · नास्तीह (v. 30) | style | The sandhi of asti + iha was put on iha. | Moved to as: "i + i → ī". |
+
+### Checked and left as they are
+- **Misprint flags**: नन्दिलो (nandila, for nandinaḥ), संत्युवाच, पृथकपृथग्, बहुबारं, अकुलीको, नाह्वारितो, यज्ञशालांसु, कर्मच्छेति (karma ṛcchati), विदूयता, निरयात्, संक्रुद्ध्य, मूर्द्धभिः, शिवनिंदाः, बुधान्वरान्. Each agrees with n and the establish log.
+- **Labels that agree with n**: the ityuktā / itthamuktā / bhuktā / dakṣam uktā ligature readings as -uktvā; śṛṇvantyāḥ gen. sg. f. with me; mahadbhiḥ as printed, perhaps for mahatām; sa-īrṣyakam adverbial; arthinaḥ acc. pl. or gen. sg.; śivaḥ ādarāt (visarga dropped before ā); devāḥ sa śivaḥ; jaṭāḥ bhūtaiḥ; vismṛtaḥ with active sense; garvitaḥ with the accusative; anāhūtaḥ; avidita-artha bahuvrīhi; tau ubhau (au + u → āv u); padavyaḥ / yāḥ nom. pl. f.; naḥ at the head of v. 57; prāha with pra-ah; anūdya from anu-vad; uddhata from ud-han.
+- **Other sandhi notes**: a script checked every final-sound note against the actual next token. All now agree (23 checked), including अकुलीको, यद्यशक्तो, लोकेऽप्रियो, महदंघ्रिरजो, वो, अभिमानमतो.
+- **The other known forms** cover their uses here: तत्र, स्थिता, तदा, ते (gen. in vv. 19, 31), तं, सा, स (sa kapāla-dhṛk), यो, मे, यदि, भवान्, कृतं, किं, विश्वं and देवा (already broadened in 007), तज्जन्म (acc., n allows nom.), इत्युक्ता.
+- **Other overlaps with the published forms** (20 of the 33) were identical, or differed only in wording. समायाता and सतीखंडे keep this part's slightly fuller entry, which is still general.
+
+### Findings refused
+- **Lemma `duṣṭa` → `duṣ` (दुष्टमानसम्, दुष्टस्त्वं, दुष्टचेतसाम्).** Refused. The published glossary uses both (duṣṭa 5×, duṣ 3×), and duṣṭa is lexicalised.
+- **Lemma `alaṅghya` by root.** Refused. It is a negated gerundive used as a compound member, and the gloss names laṅgh.
+- **Rewrite the published known हरेण's pinned first gloss.** Refused. It is a published entry (008 pass 2 precedent). The broadening adds the sense needed here.
+- **Treat munayas sarve (v. 62) sarve as vocative.** Refused, as in 008. It can go with yūyam.
+- **units.json**: nothing more was found after one more full read. The "v. N" references were re-checked, and the n labels agree with the corrected glosses.
+
+### Coverage
+A script found every whitespace token of every t in units.json (614 tokens, 497 distinct) as a key in gloss.json, known-forms.json or source/forms.json, with none missing. gloss.json keys equal novel-forms.json exactly (390). Every `__broaden__` key is a known form. l/i line counts equal t's. `r3.py build shiva-purana shiva-purana-010` built 76 units, and `r3.py validate` printed **PASS** (the only WARNs are "no note" on the 11 speaker units). Publish was not run.

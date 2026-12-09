@@ -21,3 +21,9 @@
 - 2026-12-09 (attended push): 007–009 published — Satī 26–28 (Dakṣa's quarrel with Śiva, with the group's about; the
   sacrifice begun and Dadhīca's protest; Satī sets out). 66/64/56 units; novel forms 330/333/254. Review majors (pass
   1 + pass 2): 007 0+0; 008 3+2; 009 2+1. Recalled Bhāgavata wording cut from notes; only hedged general remarks kept.
+- 2026-12-09 (attended push): 010 published (Satī 29, Satī rebukes Dakṣa and the gods; 76 units, 390 novel forms;
+  review majors 0+0; pass 2 merged entries that overlap the just-published 007–009 forms so they stay general).
+  011 (Satī 30, Satī gives up her body, 257–259) and 012 (Satī 31, the voice from the sky, 259–261) established and
+  pinned, left for Run 4 to draft. 013 blocked: the scan lacks pothi p. 108 verso (see QUESTIONS.md).
+  Learned: when a part's gloss keys were published meanwhile, the build overwrites the shared forms.json entry —
+  the pass-2 reviewer must merge them so they stay general.

@@ -12,3 +12,9 @@
   at its next touch.
 - 2026-12-09: in 002 the print numbers the two halves of one anuṣṭubh separately (vv. 40, 41); 009 v. 24 is a lone
   half-verse. Kept the edition's numbers; each such block holds its two pādas on two lines (the pin needs two lines).
+- 2026-12-09 · shiva-purana-013 · BLOCKED: the archive.org scan skips pothi page 108 verso: Satī Khaṇḍa 32 vv. 16b–38 are in no image and not in the OCR · Decided meanwhile: the part is skipped by later firings; the owner (or a session with him) resolves it and sets its status back to todo.
+- 2026-12-09: shiva-purana-013 (Satī 32, Vīrabhadra's birth and Śiva's instructions) is BLOCKED. The archive.org scan
+  skips pothi page 108 verso: n0261 (p. 108 recto) ends in v. 16, n0262 (p. 109) begins in v. 39. The OCR has the same
+  gap, so fetching more leaves will not fill it. Zev's rule is no gappy texts, so the part is not published with a
+  hole. Options: another scan of the same Veṅkaṭeśvara setting (any printing), or Zev's word to publish with the gap
+  marked. Read so far (vv. 1–16a, 39–58, colophon) is not yet written to a file; leaves 261–263.

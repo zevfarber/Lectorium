@@ -1,7 +1,7 @@
 # Draft packet — ramayana-035: The Śoṇa crossed; the birth of Gaṅgā and Umā (Bālakāṇḍa 35; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-110 novel tokens (novel-forms.json), 90 known (known-forms.json — reuse their readings and glosses).
+108 novel tokens (novel-forms.json), 92 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

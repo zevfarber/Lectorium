@@ -41,3 +41,4 @@
 - 2026-12-09 · ramayana-032 · Bālakāṇḍa 32: Kuśa's sons and Kuśanābha's hundred daughters · 27 units · 136 new glossary forms · review: 12 major, 6 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-033 · Bālakāṇḍa 33: The daughters of Kuśanābha · 27 units · 117 new glossary forms · review: 9 major, 6 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-034 · Bālakāṇḍa 34: The birth of Gādhi and the river Kauśikī · 24 units · 107 new glossary forms · review: 5 major, 15 minor, 1 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-035 · Bālakāṇḍa 35: The Śoṇa crossed; the birth of Gaṅgā and Umā · 26 units · 108 new glossary forms · review: 0 major, 9 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

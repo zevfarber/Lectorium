@@ -521,3 +521,43 @@ XR.update({
  'ŠAḪ.ŠE': {'what': 'fattened pig (“grain pig”; read ŠAḪ.NIGA today)', 'hit': None, 'akk': 'šaḫûm'},
  'ŠE': {'what': 'barley, grain', 'hit': 'ḫalki-', 'akk': 'šeum'},
 })
+
+# §95–100
+LEX.update({
+ 'ARAḪ-an': [('ARAḪ', 'storage pit, granary'), ('-an', '(object ending)')],
+ 'ARAḪ-ašša': [('ARAḪ', 'storage pit'), ('-aš', 'of the (genitive)'), ('-a', 'and')],
+ 'ARAḪ-ša': [('ARAḪ', 'storage pit'), ('-ša', 'and, of it')],
+ 'GEŠTU.ḪI.A-šu': [('GEŠTU.ḪI.A', 'ears'), ('-šu', 'his (Akkadian suffix)')],
+ 'ŠE.ḪI.A-šu': [('ŠE.ḪI.A', 'grain(s)'), ('-šu', 'his (Akkadian suffix)')],
+ 'andana': [('anda', 'in, inside'), ('-na', '(particle)')],
+ 'appa': [('appa', 'back, again')],
+ 'apūnpat': [('apa-', 'that one: apūn (object)'), ('-pát', 'just, that very')],
+ 'eitreškizzi': [('eitri-', 'fodder: eitriškizzi “he keeps feeding”')],
+ 'ešzi': [('eš-', 'to be: ešzi “is”')],
+ 'ištāmanuššuš': [('ištaman-', 'ear: ištamanuššuš “his ears”')],
+ 'išḫaššeša': [('išḫa-', 'master, owner: išḫaššeš “his master”'), ('-a', 'and')],
+ 'kukkuraškanzi': [('kukkurš-', 'to cut off, mutilate: kukkuraškanzi “they cut off”')],
+ 'kukkuriškizzi': [('kukkurš-', 'to cut off, mutilate: kukkuriškizzi “they cut off”')],
+ 'lukkizzi': [('lukk-', 'to set fire to: lukkizzi “he sets fire to”')],
+ 'mimmaima': [('mimma-', 'to refuse: mimmai “he refuses”'), ('-ma', 'but, however')],
+ 'nakkuš': [('nakkuš', 'loss, damage')],
+ 'nuššan': [('nu', 'and, then'), ('-uš', 'them'), ('-šan', '(particle)')],
+ 'taišzin': [('taišzi-', 'barn, hay-barn: taišzin (object)')],
+ 'uemizzi': [('wemiya-', 'to find: wemizzi “he finds”')],
+ 'uetezzi': [('wete-', 'to build: wetezzi “he builds”')],
+ 'šarnikmi': [('šarnink-', 'to compensate, make good: šarnikmi “I compensate”')],
+ 'šeirwašši': [('šer', 'above, for'), ('-wa', '(quoted speech)'), ('-šši', 'for him')],
+ 'šeirši': [('šer', 'above, for'), ('-ši', 'for him')],
+ 'šunnai': [('šunna-', 'to fill: šunnai “he fills”')],
+ 'šūizzi': [('šuwai-', 'to give up, forfeit: šūizzi “he loses”')],
+ 'ḫalkin': [('ḫalki-', 'grain, barley: ḫalkin (object)')],
+ 'ḫalkit': [('ḫalki-', 'grain: ḫalkit “with grain”')],
+ 'ḫalkiyaš': [('ḫalki-', 'grain: ḫalkiyaš “of grain”')],
+ 'ḫamešḫanda': [('ḫamešḫant-', 'spring (the season): ḫamešḫanda “to spring”')],
+})
+XR.update({
+ 'ARAḪ': {'what': 'storage pit, granary (also read ÉSAG)', 'hit': None, 'akk': None},
+ 'GEŠTU.ḪI.A': {'what': 'ears (GEŠTU “ear”, ḪI.A plural)', 'hit': 'ištaman-', 'akk': 'uznum'},
+ 'IN.NU.DA': {'what': 'straw', 'hit': None, 'akk': 'tibnum'},
+ 'ŠE.ḪI.A': {'what': 'grain (ŠE “barley”, ḪI.A plural)', 'hit': 'ḫalki-', 'akk': 'šeum'},
+})

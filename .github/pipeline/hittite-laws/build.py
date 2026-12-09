@@ -54,6 +54,7 @@ for _k, _v in list(VALUES.items()):          # Akkadograms are written in capita
 VALUES.update({'ANŠE': 'ANSHE', 'MAḪ': 'MAH', 'ḪI': 'HI', 'SÍG': 'SIK2', 'GÀR': 'GAR3', 'APIN': 'APIN', 'LAL': 'LAL', 'UDU': 'LU', 'dàr': 'DAR', 'GU₄': 'GUD', 'KUN': 'KUN', 'KUD': 'TAR', 'NÍ': 'IM', 'NÍG': 'GAR', 'NINDA': 'GAR', 'BE': 'BAD', 'EL': 'EL', 'BI': 'BI', 'TE': 'TE', 'BAR': 'BAR', 'bar': 'BAR', 'ig': 'IG', 'IG': 'IG', 'eg': 'IG', 'ag': 'AK', 'TUKUL': 'KU', 'NITA': 'USH', 'IGI': 'IGI', 'DUB': 'DUB', 'RU': 'RU', 'NAM': 'NAM', 'UTÚL': 'KAM', 'DUG': 'DUG', 'DUMU': 'TUR', 'TAM': 'UD', 'TIM': 'TIM', 'DAM': 'DAM', 'túḫ': 'TUG2', 'AM': 'AM', 'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
 VALUES.update({'ÁB': 'AB2', 'AL': 'AL', 'MÁŠ': 'MASH', 'GAL': 'GAL', 'GÌR': 'GIR3', 'NUN': 'NUN', 'NA': 'NA', 'SI': 'SI', 'GI': 'GI', 'ÚŠ': 'BAD', 'DINGIR': 'AN', 'BA': 'BA', 'UR': 'UR', 'WA': 'PI', 'ZU': 'ZU', 'LIM': 'IGI'})
 VALUES.update({'ŠAḪ': 'SHUBUR', 'LÀL': 'LAL3', 'NIM': 'NIM', 'UR': 'UR', 'GI₇': 'KU', 'KIRI₆': 'SAR', 'UZU': 'UZU', 'Ì': 'NI', 'MA': 'MA', 'PA': 'PA', 'ŠE': 'SHE', 'TUR': 'TUR', 'KAR': 'KAR', 'UD': 'UD', 'MUL': 'MUL', 'ÌR': 'ARAD', 'LUM': 'LUM', 'LAM': 'LAM', 'ŠA': 'SHA', 'I': 'I', 'LÌB': 'SHA3', 'BU': 'BU', 'ÚT': 'UD', 'TA': 'TA', 'UM': 'UM', 'É': 'E2', 'KAM': 'KAM', 'kam': 'KAM'})
+VALUES.update({'ARAḪ': 'ARAH', 'IN': 'IN', 'DA': 'DA'})
 
 
 def die(*a):

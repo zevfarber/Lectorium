@@ -1,0 +1,68 @@
+# raziel-180: scan p. 40 lines 30-38 (fol. 20b). The moon's paths are not fixed like the sun's; the houses of the planets; Rahatiel over the signs and Kokhaviel over the stars.
+EMEND = []
+U = [
+# 1
+("אור הלבנה פעמים נכסה ופעמי׳ נגלה, אבל אור החמה לעולם גלוי לכל העמים.",
+ "אוֹר הַלְּבָנָה פְּעָמִים נִכְסֶה וּפְעָמִים נִגְלֶה אֲבָל אוֹר הַחַמָּה לְעוֹלָם גָּלוּי לְכָל הָעַמִּים",
+ "Or ha-levana pe'amim nikhse u-fe'amim nigle, aval or ha-chamma le-olam galui le-khol ha-ammim.",
+ "The light of the moon is sometimes covered and sometimes uncovered, but the light of the sun is always uncovered to all the peoples.",
+ "The moon's light is sometimes hidden and sometimes revealed, but the sun's light is always open to all peoples.",
+ "",
+ {"p": True}),
+# 2
+("ואע״פי שחמה ולבנה הלוכן קבוע, לא כשביל החמה שבילי לבנה; שבילי החמה קבועין, שבילי לבנה אינן קבועין.",
+ "וְאַף־עַל־פִּי שֶׁחַמָּה וּלְבָנָה הִלּוּכָן קָבוּעַ לֹא כִּשְׁבִיל הַחַמָּה שְׁבִילֵי לְבָנָה שְׁבִילֵי הַחַמָּה קְבוּעִין שְׁבִילֵי לְבָנָה אֵינָן קְבוּעִין",
+ "Ve-af-al-pi she-chamma u-levana hillukhan kavua, lo ki-shvil ha-chamma shevilei levana; shevilei ha-chamma kevu'in, shevilei levana einan kevu'in.",
+ "And even though the course of the sun and moon is fixed, the paths of the moon are not like the path of the sun; the paths of the sun are fixed, the paths of the moon are not fixed.",
+ "Though both sun and moon keep a set course, the moon's paths are not like the sun's: the sun's are fixed, the moon's are not.",
+ "",
+ {}),
+# 3
+("אלא פעמי׳ שהיא מהלכת את המזל בקצרה, פעמים בארוכה; כיצד? פעמים שהיא מצפונית את הלוכה, הרי היא בארוכ׳; ופעמי׳ שהיא בדרומי׳ את הלוכה, הרי היא בקצר׳.",
+ "אֶלָּא פְּעָמִים שֶׁהִיא מְהַלֶּכֶת אֶת הַמַּזָּל בִּקְצָרָה פְּעָמִים בַּאֲרוּכָּה כֵּיצַד פְּעָמִים שֶׁהִיא מַצְפִּינָה אֶת הִלּוּכָהּ הֲרֵי הִיא בַּאֲרוּכָּה וּפְעָמִים שֶׁהִיא מַדְרִימָה אֶת הִלּוּכָהּ הֲרֵי הִיא בִּקְצָרָה",
+ "Ella pe'amim she-hi mehallekhet et ha-mazzal bi-ktsara, pe'amim ba-arukka; keitsad? Pe'amim she-hi matspina et hillukhah, harei hi ba-arukka; u-fe'amim she-hi madrima et hillukhah, harei hi bi-ktsara.",
+ "But sometimes it goes through the sign by a short way, sometimes by a long one; how so? Sometimes, when it takes its course northward, it is on the long way; and sometimes, when it takes its course southward, it is on the short way.",
+ "Sometimes it crosses a sign by a short road and sometimes by a long one. How? When it runs its course to the north it takes the long road, and when it runs to the south it takes the short one.",
+ "This follows Rosh Hashanah 20b-21a and the Baraita de-Shmuel on the moon taking a long or short road. The print has מצפונית and בדרומי׳; we read them as the verbs matspina, 'goes north', and madrima, 'goes south', which the sense needs.",
+ {}),
+# 4
+("ואע״פי שאין ראיה לדבר, זכר לדבר, שנ׳: עשה ירח למועדים, שמש ידע מבואו.",
+ "וְאַף־עַל־פִּי שֶׁאֵין רְאָיָה לַדָּבָר זֵכֶר לַדָּבָר שֶׁנֶּאֱמַר עָשָׂה יָרֵחַ לְמוֹעֲדִים שֶׁמֶשׁ יָדַע מְבוֹאוֹ",
+ "Ve-af-al-pi she-ein re'aya la-davar, zekher la-davar, she-ne'emar: asa yareach le-mo'adim, shemesh yada mevo'o.",
+ "And even though there is no proof of the matter, there is a hint of the matter, as it is said: He made the moon for seasons; the sun knows its going down.",
+ "There is no proof of this, but there is a hint of it, as Scripture says: He made the moon for the seasons; the sun knows its setting.",
+ "Psalm 104:19. The moon needs to be 'made' for its seasons, while the sun 'knows' its own way: Rosh Hashanah 25a reads the verse the same way.",
+ {}),
+# 5
+("וכה סדר הלוכה: לא ביתו של זה כביתו של זה. בית שב״תי: גדי, דלי; צד״ק: קש״ת ודג״ים; מאדי״ם: טל״ה ועקר״ב; נוג״ה: שו״ר ומאזנ״יים; כוכ״ב: תאומי״ם, בתול״ה; חמ״ה; לבנ״ה: כרט״ן.",
+ "וְכֹה סֵדֶר הִלּוּכָהּ לֹא בֵּיתוֹ שֶׁל זֶה כְּבֵיתוֹ שֶׁל זֶה בֵּית שַׁבְּתַאי גְּדִי דְּלִי צֶדֶק קֶשֶׁת וְדָגִים מַאְדִּים טָלֶה וְעַקְרָב נֹגַהּ שׁוֹר וּמֹאזְנַיִם כּוֹכָב תְּאוֹמִים בְּתוּלָה חַמָּה לְבָנָה סַרְטָן",
+ "Ve-kho seder hillukhah: lo beito shel ze ke-veito shel ze. Beit Shabbetai: gedi, deli; Tsedek: keshet ve-dagim; Ma'adim: tale ve-akrav; Noga: shor u-moznayim; Kokhav: te'omim, betula; Chamma; Levana: sartan.",
+ "And thus is the order of its course: the house of this one is not like the house of that one. The house of Saturn: Capricorn, Aquarius; Jupiter: Sagittarius and Pisces; Mars: Aries and Scorpio; Venus: Taurus and Libra; Mercury: Gemini, Virgo; the Sun; the Moon: Cancer.",
+ "This is the order of their houses, each planet with its own. Saturn: Capricorn and Aquarius. Jupiter: Sagittarius and Pisces. Mars: Aries and Scorpio. Venus: Taurus and Libra. Mercury: Gemini and Virgo. The Sun [Leo]. The Moon: Cancer.",
+ "These are the planetary 'houses' (domiciles) of ancient astrology. The print leaves out the Sun's sign, Leo (אריה); the scheme needs it, and we add it only in the idiomatic line. The print has כרט״ן for סרטן, Cancer. The words carry gershayim to mark them as names, not as abbreviations.",
+ {"nmw": ["שב״תי", "צד״ק", "מאדי״ם", "נוג״ה", "כוכ״ב"]}),
+# 6
+("רהטי״אל השר הממונה על המזלות, ועמו ע״ב מלאכים רבים ונכבדים; הוא מרהיט את המזלות במסילותם, ממזרח למערב וממערב למזרח.",
+ "רַהֲטִיאֵל הַשַּׂר הַמְּמֻנֶּה עַל הַמַּזָּלוֹת וְעִמּוֹ שִׁבְעִים־וּשְׁנַיִם מַלְאָכִים רַבִּים וְנִכְבָּדִים הוּא מַרְהִיט אֶת הַמַּזָּלוֹת בִּמְסִלּוֹתָם מִמִּזְרָח לְמַעֲרָב וּמִמַּעֲרָב לְמִזְרָח",
+ "Rahati'el ha-sar ha-memunne al ha-mazzalot, ve-immo shiv'im-u-shenayim mal'akhim rabbim ve-nikhbadim; hu marhit et ha-mazzalot bi-msillotam, mi-mizrach le-ma'arav u-mi-ma'arav le-mizrach.",
+ "Rahatiel is the prince appointed over the signs, and with him seventy-two angels, many and honoured; he makes the signs run in their tracks, from east to west and from west to east.",
+ "Rahatiel is the prince in charge of the signs, with seventy-two great and honoured angels. He drives the signs along their tracks, from east to west and back from west to east.",
+ "Rahatiel's name is made from the verb he does, hirhit, 'made run', as Galgaliel's is from the wheel (part 176) and Ofaniel's from the ofan (part 177).",
+ {"nmw": ["רהטי״אל"]}),
+# 7
+("שביל עשה הקב״ה לכוכבים ולמזלות, שהם הולכים בלילה ממזרח למערב וממערב למזרח.",
+ "שְׁבִיל עָשָׂה הַקָּדוֹשׁ־בָּרוּךְ־הוּא לַכּוֹכָבִים וְלַמַּזָּלוֹת שֶׁהֵם הוֹלְכִים בַּלַּיְלָה מִמִּזְרָח לְמַעֲרָב וּמִמַּעֲרָב לְמִזְרָח",
+ "Shevil asa ha-Kadosh-Barukh-Hu la-kokhavim ve-la-mazzalot, she-hem holekhim ba-layla mi-mizrach le-ma'arav u-mi-ma'arav le-mizrach.",
+ "A path the Holy One, blessed be He, made for the stars and for the signs, that they go at night from east to west and from west to east.",
+ "The Holy One, blessed be He, made a path for the stars and signs, along which they travel by night from east to west and back from west to east.",
+ "",
+ {}),
+# 8
+("וכוכבי״אל השר הממונה, ועמו שס״ה אלפים של רבבות של מלאכים שהם גדולים ונכבדים, שהם מריצים את הכוכבי׳ מעיר לעיר וממדינה למדינ׳ ברקיע השמים.",
+ "וְכוֹכָבִיאֵל הַשַּׂר הַמְּמֻנֶּה וְעִמּוֹ שְׁלֹשׁ־מֵאוֹת־שִׁשִּׁים־וַחֲמִשָּׁה אֲלָפִים שֶׁל רִבְבוֹת שֶׁל מַלְאָכִים שֶׁהֵם גְּדוֹלִים וְנִכְבָּדִים שֶׁהֵם מְרִיצִים אֶת הַכּוֹכָבִים מֵעִיר לְעִיר וּמִמְּדִינָה לִמְדִינָה בִּרְקִיעַ הַשָּׁמַיִם",
+ "Ve-Kokhavi'el ha-sar ha-memunne, ve-immo shelosh-me'ot-shishim-va-chamisha alafim shel revavot shel mal'akhim she-hem gedolim ve-nikhbadim, she-hem meritsim et ha-kokhavim me-ir le-ir u-mi-medina li-mdina bi-rkia ha-shamayim.",
+ "And Kokhaviel is the prince appointed, and with him three hundred and sixty-five thousands of myriads of angels who are great and honoured, who make the stars run from city to city and from province to province in the firmament of the heavens.",
+ "Kokhaviel is the prince in charge of the stars. With him are three hundred and sixty-five thousand myriads of great and honoured angels, who drive the stars from city to city and from province to province across the firmament of heaven.",
+ "Kokhaviel is 'star of God' (kokhav, star). The 'cities' and 'provinces' of the sky are its regions. 365 thousand myriads would be 3,650,000,000, as printed.",
+ {"nmw": ["וכוכבי״אל"]}),
+]

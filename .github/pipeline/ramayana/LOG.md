@@ -23,3 +23,4 @@
 - 2026-12-09 · ramayana-016 · Bālakāṇḍa 16: The divine messenger and the pāyasa · 33 units · 161 new glossary forms · review: 8 major, 9 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-017 · Bālakāṇḍa 17: The birth of the vānaras · 36 units · 179 new glossary forms · review: 4 major, 13 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-018 · Bālakāṇḍa 18: The birth of Rāma and his brothers · 61 units · 317 new glossary forms · review: 9 major, 23 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-002 · note to śl. 15 corrected: agamaḥ keeps its augment after mā (was called augmentless; flagged by the 019 review).

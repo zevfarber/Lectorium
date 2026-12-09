@@ -74,3 +74,5 @@ A repeated passage keeps the renderings of its first occurrence; the notes give 
 
 ## House renderings and sign decisions added by enuma-elish-06 (2026-12-09)
 `mutīr gimilli` "avenger" (also for Marduk's title in 94); `ašar pirišti` "secret chamber"; `ipuš pîka` "speak"; `bānû` "creator"; `ūmī` in `narkabat ūmī` "storms"; Ubšukkinakku kept as a name ("the gods' assembly hall" in the note). Signs: tuq = TUK, nar = LUL, ár = UB, ana (in ana-ku) = DIŠ, šà = ŠÀ, ṭe = TE, ban = BAN, tak = DAG, bal = BAL, ukkin = UKKIN; ái = A.A, šuk = PAD, mit = BAD, se = SI (as Tablet IV); rabûti = GAL{meš}. Still unidentified here (⬚): mil, nap, šap, líb, laṭ, tiš, mim.
+## House renderings and sign decisions added by enuma-elish-11 (2026-12-09)
+`kiṣru` "band"; `gallû` "demons"; `ṭupšīmātu` again DUB.NAM{meš}; `kūpu` "lump of flesh" with {uzu} (Langdon's superscript šir); `igisû` IGI.SA₂; `šamê` AN-e; Ešgalla / Ešarra kept as names; `ana šināšu` written 2-šu. Tiāmat is TI + SAL(amat) + KUR (GEME₂), as in Tablet I. Signs: uḫ₂ = UḪ, aš₂ = ÁŠ, šuk = PAD, kim = GIM, lim = IGI, tuq = TUK, ge = GI, us = UZ₃. Still UNID: eš₂ (éš-gal), ṭub₂, šib, ai, nat, nik, ram, sap, saḫ, sir, DIG.

@@ -144,3 +144,7 @@ It never reads or changes `queue.txt`, and the text pipeline never reads `queue-
   reprint) or the Calcutta edition (1834–39); not the Pune critical edition. (The Kumbakonam southern edition of
   1906–14, by the Rāmāyaṇa's editors, is on archive.org too — a fallback if no vulgate scan is usable.) Pilot first,
   as always.
+- **The Guru Granth Sahib: after the Mahābhārata** (Zev, 2026-12-09). Much shorter than the Mahābhārata (1,430 angs,
+  about 5,900 shabads; roughly 480 parts), so a finite run. Pilot first: Japji Sahib (angs 1–8). Edition, pronunciation
+  convention, rāga field, voice and the protocol defaults (no page images, scans kept out of the public repo) are in
+  `guru-granth-sahib/plan.md`. Planning only so far; not on any queue file.

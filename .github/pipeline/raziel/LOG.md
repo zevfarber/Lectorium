@@ -175,3 +175,4 @@
 2026-12-09 raziel-173 (scan p. 39 lines 35-42, p. 40 line 1, fol. 20a-20b): 7 units, 135 words; the sun's windows, bowing in the west, night path by season, bridegroom. Raziel-174 starts בימות החמה קרנותיו.
 2026-12-09 raziel-174 (scan p. 40 lines 2-10, fol. 20b): 9 units, 165 words; faces of fire and hail, 365 cords, three names, sheath, Ps 19 counted. Raziel-175 starts כנגדה יוצר׳ ח׳ פעמים אור.
 2026-12-09 raziel-175 (scan p. 40 lines 10-13, fol. 20b): 5 units, 67 words; Yotser and El Adon counts, Ps 19:5/8, two thousand. Raziel-176 starts בבקר בבקר טבילו השמש.
+2026-12-09 raziel-176 (scan p. 40 lines 13-18, fol. 20b): 6 units, 101 words; sun bathed, Galgaliel, Throne like a half moon, rain sign. Raziel-177 starts זהו שאמרו חז״ל.

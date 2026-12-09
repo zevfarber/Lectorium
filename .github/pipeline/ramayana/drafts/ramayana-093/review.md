@@ -32,3 +32,44 @@ Considered and refused:
 - Cross-references: sarga 14 ś51 (kṛta-kautuka-maṅgala) and ś52 (Vaiśravaṇa), Sumantra's praise of the king in sarga 14, the boons in sarga 11, and Bāla 23 (kausalyā suprajā rāma) were all checked against the published parts; the end of sarga 15 (draft 092) agrees with the note on śloka 1.
 - 22 dvijāti 'here most likely the brahmins' · a hedged reading, uses "brahmins" · kept.
 - 30 'probably in size' (kareṇu-śiśu-kalpa) · hedged · kept.
+
+## Pass 2
+
+Changes (gloss.json):
+- 2 प्रासकार्मुकबिभ्रद्भिर्युवभिर्मृष्टकुण्डलैः · gloss · major · kuṇḍala labelled instr. pl. n., but as the last member of a bahuvrīhi agreeing with yuvabhiḥ it is masculine · "instr. pl. m. in this bahuvrīhi".
+- 45 कश्चित्पश्येन्न · gloss · major · said "-t + n- stays t, printed -n n-", which contradicts the print · "-t before n- → -n".
+- 2 same token · lemma · minor · mṛṣṭa given as lemma for a participle · root mṛj, form named in the gloss.
+- 5 विनीतात्मा · lemma · minor · vinīta → root vi-nī.
+- 39 सिद्धयात्रं · lemma · minor · siddha → root sidh.
+- 47 प्रभूतरत्नं · lemma · minor · prabhūta → pra-bhū.
+- 40 वराम् · lemma · minor · feminine varā as lemma → base stem vara.
+- 38 सर्वानवद्याङ्ग्यो · lemma, gloss · minor · aṅgī given as a stem ('having limbs') → aṅga 'limb', with the feminine -ī of the bahuvrīhi explained.
+- 29 मणिहेमविभूषितम् · lemma · minor · hema → heman (hema- in compounds).
+- 8 वैश्रवणसंकाशमुपविष्टं · gloss · minor · upaviṣṭa explained as "s → ṣ after i" (the root is viś) · "ś + t → ṣṭ".
+- 9 वराहरुधिराभेण, शुचिना, सुगन्धिना · gloss · minor · labelled instr. sg. m., but they agree with candanena (n.) · "instr. sg. n.".
+- 26 सोऽपश्यत्प्रह्वाञ्जलिपुटं · gloss · minor · the sandhi "-a + a- → -ā-" sat on añjali; the final that changes is prahva's · moved to prahva.
+- 22 द्विजातिभिर्जुष्टं · gloss · style · "here likely the brahmins" pinned to the line · "often the brahmins".
+- 30, 32 तूर्णमास्थाय, रथमास्थाय · reading · style · ā-sthāya hyphenated as if a compound · āsthāya (prefixes are not hyphenated elsewhere, e.g. upasaṃgamya).
+
+Changes (__broaden__):
+- 12 सुखं · minor · known only as adverbial acc.; here the object of pṛṣṭvā · added acc. sg. n. as object, 'welfare'.
+- 6 भर्तुः · minor · known only as 'husband, supporter'; here the servants' master (units: "of-the-master") · added 'master, lord'.
+- 45 प्रपत्स्यते · minor · known 'will fall into, enter, take up'; units render 'will obtain' · added 'will obtain, will gain'.
+- 35 शूरा · minor · known rule "-āḥ lost before v-" pinned to another line; here before j- · added the general rule.
+- 40 नार्यो · minor · known rule "-aḥ before h- → -o"; here before r- · added the general rule.
+- 8 स्वलङ्कृतम् · style · broaden "('him, well adorned')" pinned · "('well adorned')".
+- 30 युक्तं · style · "agreeing with a chariot" pinned · removed.
+- 33 समजायत · style · "(of a sound)" pinned · "also arose, came into being, came about".
+
+Changes (units.json):
+- 14 · n · minor · "saṃhṛṣṭaḥ naraḥ-" gave a visarga to a compound member · "nara-".
+
+Considered and refused:
+- Every known token checked in context: the remaining 140 uses (e.g. ते as nom. pl. in 4 and 6 and gen./dat. in 22, 24, 39; कैकेय्या instr.; देवि/देवी; प्रिया acc. pl. f. and सर्वं acc. sg. n. and रुचिरं acc. sg. m. already broadened; वाचः acc. pl.; मे gen.) are covered by the known glosses · no broaden.
+- गच्छति in 44 (śriyaṃ gacchati): the footnote construes 'goes [to win] fortune', so 'goes' covers it · no broaden.
+- दीक्षितं, विनीतवत्, निष्क्रम्य (niṣ-kramya): lemma and reading issues in known forms from published parts; known entries are not edited here · left.
+- पुरोजनस्य reading puraḥ-janasya: consistent with पुरःसरैः puraḥ-saraiḥ · kept.
+- आत्माधिकारा "nom./acc. pl. f.": general label, covers the acc. here · kept.
+- 14 note "sam-man" vs gloss "sam-mān": both describe the causative mānaya- correctly · kept.
+- -aḥ → -o and -āḥ visarga-loss rules re-checked against the following sound in every entry (काषायिणो, तादृशो, शीघ्रमितो, वज्रधरो, सर्वानर्थिनो, जग्मुराशंसवो, हयवरा, मुख्या, आत्माधिकारा, सर्वसमृद्धकामा, वादकैरभिष्टुतो, वैश्रवणो, सर्वानवद्याङ्ग्यो) · all correct.
+- units.json re-read in full: l/i/n agree with the revised glosses (17 hita-kāmā anuvartinī; 39 avasthitam with tvām; 9 the instrumentals with candanena) · no further changes.

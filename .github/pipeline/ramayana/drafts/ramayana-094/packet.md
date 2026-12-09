@@ -1,7 +1,7 @@
 # Draft packet — ramayana-094: Rāma drives along the royal road to his father's palace (Ayodhyākāṇḍa 17; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-103 novel tokens (novel-forms.json), 65 known (known-forms.json — reuse their readings and glosses).
+102 novel tokens (novel-forms.json), 66 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

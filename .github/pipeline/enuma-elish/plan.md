@@ -4,7 +4,7 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| enuma-elish-01 | Tablet I — The birth of the gods | Tablet I, lines 1–45 | todo |
+| enuma-elish-01 | Tablet I — The birth of the gods | Tablet I, lines 1–45 | established |
 | enuma-elish-02 | Tablet I — Apsu plots; Ea subdues him; Marduk is born | Tablet I, lines 46–102 | todo |
 | enuma-elish-03 | Tablet I — Tiamat makes the monsters and exalts Kingu | Tablet I, lines 103–end | todo |
 | enuma-elish-04 | Tablet II — Ea hears of Tiamat’s host | Tablet II, lines 1–49 | todo |

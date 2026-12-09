@@ -50,3 +50,9 @@ The digital text has Ηρακλέης (no breathing) at 318, Ὅρθῳ (rough f
 
 ## 2026-12-09 (sixth firing) · hesiod-007 — missing enclitic accents at Th. 644 and 667 (README rule 5b)
 The digital text has κέκλυτε μευ (644) and θήλειαι τε (667), each without the accent an enclitic throws back (κέκλυτέ μευ, θήλειαί τε). As at the earlier places: published as printed, each unit's note opening with the misprint; the forms are already in the glossary, so no misprint key was needed. Eleven such places now: an emend list for Hesiod would let the reading text show the corrections.
+
+## 2026-12-09 (seventh firing) · hesiod-008 — ὅτ’ at Th. 786
+The digital text has ὅτ’ ἐκ πέτρης καταλείβεται (786). ὅτ’ = ὅτε "when" construes, and ὅ τ’ (relative "which", picking up ὕδωρ) differs only in word division; the same spelling stands at WD 752. A doubtful reading, so not corrected under rule 5b: kept as ὅτε "when", with ὅ τ’ given in the note. Decided meanwhile: as above. Owner to say if he prefers ὅ τ’.
+
+## 2026-12-09 (seventh firing) · hesiod-008 — the repeated lines Th. 807–810
+807–810 repeat 736–739 word for word, but 739 ends with a comma (the sentence runs on) and 810 with a full stop. `validate_hesiod.py` compares letters only and fails a repeated unit unless `l` and `i` are identical, so the punctuation could not be followed in both places. Decided meanwhile: 807–810 is cut at "εὐρώεντα," into two units (807–810a and τά τε στυγέουσι θεοί περ.), both with the wording of 736–739 and each with its own final mark; the gate was not changed. Owner to say whether the check should ignore a difference in final punctuation, in which case 807–810 can be one unit again.

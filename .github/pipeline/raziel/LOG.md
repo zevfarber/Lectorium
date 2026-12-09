@@ -105,3 +105,4 @@
 2026-12-09 raziel-103 (scan p. 33 lines 1-7, fol. 17a): 10 units, 118 words; raziel-103 drafted in-session: the calf's foot (p. 33 lines 1-7) Raziel-104 starts ודע כי כאשר ציירנו.
 2026-12-09 raziel-104 (scan p. 33 lines 7-10, fol. 17a): 4 units, 49 words; raziel-104 drafted in-session: the likeness of the Throne (p. 33 lines 7-10) Raziel-105 starts לכך בא״ב של ר׳ עקיבא.
 2026-12-09 raziel-105 (scan p. 33 lines 10-16, fol. 17a): 9 units, 105 words; raziel-105 drafted in-session: the Throne and the footstool (p. 33 lines 10-16) Raziel-106 starts ועיקר הדבר נבאר.
+2026-12-09 raziel-106 (scan p. 33 lines 15-17, fol. 17a): 4 units, 40 words; raziel-106 drafted in-session: Kemuel, captain of the host (p. 33 lines 15-17) Raziel-107 starts the letter heading ט: כנגד הרקיע המבדיל.

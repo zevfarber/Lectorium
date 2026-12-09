@@ -29,3 +29,6 @@
   + vowel unclear, = 깜짝); 드르시면; 방자 (×2 here, the vowel looks like ㆍ/ㅓ — could be 방ᄌᆞ/방져).
 - 0017-R: 쥬싯번 (between 양나라 and 쥬흥사; ㅅ+ㅣ+ㅅ then 번 — a garbled title?); 쎄 송쌀 (cluster unclear);
   옵니다 (속은 옵니다 — looks ㅗ, = 압니다?); 알기을; 놉픈 / 집픈 (ㅍ, not ㅎ); 가믈 현; 젹슬하다; 드럿구나.
+
+## Corrected after drafting (2026-12-09)
+0016-L: the print has 도련임 (the woodcut's -임 for -님), not 도련님, in "여보 도련임 쳔황씨가". Re-pinned. (Drafter also saw 말을 for 말은 before 금시초문 — moderate confidence, left for the reviewer.)

@@ -12,8 +12,8 @@
 | chunhyang-007 | Mongnyong and Chunhyang meet at the Gwanghallu | scan 0013-L to 0015-R | published |
 | chunhyang-008 | The young master waits for dark over the classics | scan 0015-L to 0017-R | established |
 | chunhyang-009 | The Thousand-Character song; the magistrate hears the cry | scan 0017-L to 0019-R | established |
-| chunhyang-010 |  | scan 0019-L to 0021-R | todo |
-| chunhyang-011 |  | scan 0021-L to 0023-R | todo |
+| chunhyang-010 | Mok's verdict on the writing; Mongnyong goes by night to Chunhyang's house | scan 0019-L to 0021-R | established |
+| chunhyang-011 | Chunhyang's mother leads the young master to Chunhyang's rooms | scan 0021-L to 0023-R | established |
 | chunhyang-012 |  | scan 0023-L to 0025-R | todo |
 | chunhyang-013 |  | scan 0025-L to 0027-R | todo |
 | chunhyang-014 |  | scan 0027-L to 0029-R | todo |

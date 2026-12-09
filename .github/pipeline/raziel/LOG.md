@@ -177,3 +177,4 @@
 2026-12-09 raziel-175 (scan p. 40 lines 10-13, fol. 20b): 5 units, 67 words; Yotser and El Adon counts, Ps 19:5/8, two thousand. Raziel-176 starts בבקר בבקר טבילו השמש.
 2026-12-09 raziel-176 (scan p. 40 lines 13-18, fol. 20b): 6 units, 101 words; sun bathed, Galgaliel, Throne like a half moon, rain sign. Raziel-177 starts זהו שאמרו חז״ל.
 2026-12-09 raziel-177 (scan p. 40 lines 18-21, fol. 20b): 3 units, 53 words; blessing the moon, Ofaniel, moon's wheel. Raziel-178 starts מדור הלבנה בין ענן.
+2026-12-09 raziel-178 (scan p. 40 lines 21-27, fol. 20b): 7 units, 137 words; moon between two clouds, covered and uncovered, Ps 81:4. Raziel-179 starts רבי נהוראי אמר.

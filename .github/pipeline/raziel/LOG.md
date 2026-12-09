@@ -243,3 +243,4 @@
 2026-12-09 raziel-241 (scan p. 47 lines 33-38, fol. 24a): 4 units, 98 words; 241 published in-session Raziel-242 starts ומה שאומר נוטה שמים.
 2026-12-09 raziel-242 (scan p. 47 lines 38-42, p. 48 line 1, fol. 24a-24b): 3 units, 108 words; 242 published in-session Raziel-243 starts מוצא כולן שוין.
 2026-12-09 raziel-243 (scan p. 48 lines 1-5, fol. 24b): 2 units, 77 words; 243 published in-session Raziel-244 starts ובאיוב כתיב ארץ ושמים רוח ימים.
+2026-12-09 raziel-244 (scan p. 48 lines 5-8, fol. 24b): 4 units, 71 words; 244 published in-session Raziel-245 starts דכתיב מי מדד בשעלו מים.

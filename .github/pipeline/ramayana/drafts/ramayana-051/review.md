@@ -25,3 +25,30 @@ Considered and refused:
 - 18 "sargas 32–34" for Kuśa's line: confirmed, those parts' units name Kuśanābha. Kept.
 - 21 akṣauhiṇī figures: the traditional numbers, correctly given. Kept.
 - 28 japatāṃ at 52.1/52.6/52.20: I could not check these against an established sarga 52 (none in the work folder yet); kept on the drafter's and lead's word. Worth confirming when 52 is established.
+
+## Pass 2
+
+Changes:
+- 28 · n · minor · the note leaned toward calling jayatām a misprint for japatām · now says jayatām describes Viśvāmitra, the subject, and makes good sense; cites the print's japatāṃ varaḥ/śreṣṭhaḥ for Vasiṣṭha at 52.1, 52.6, 52.20 (checked against established sarga 52: 52.1 जपतां वरम्, 52.6 जपतां श्रेष्ठो, 52.20 जपतां वरः) without proposing an emendation.
+- 5 · i · minor · "radiant with austerity" added austerity not in mahātejāḥ · "so radiant".
+- gloss कुशिकात्मज · gloss · major · Kuśika "Viśvāmitra's grandfather" contradicts the sarga's genealogy (grandfather is Kuśanābha) and unit 8 · "founder of Viśvāmitra's family".
+- gloss बलवान्कुशनाभः · gloss · minor · speculative etymology of Kuśanābha (not transparent) · dropped.
+- gloss त्वत्तोऽन्यो · gloss · minor · the -aḥ + a- sandhi was put on anya; anyo is before bh- · moved to tvattaḥ; anya now "-aḥ before a voiced sound".
+- gloss राजाभूदेष · gloss · minor · eṣaḥ said to lose visarga "before a voiced sound"; the rule for saḥ/eṣaḥ is before any consonant · corrected.
+- gloss गुरुर्मे · gloss · minor · me glossed "by me" with label gen. · "my, of me, to me (enclitic gen./dat.)".
+- gloss निगदतः · gloss · minor · called a genitive absolute, against unit 16 (genitive with a verb of hearing) · now general, "of one telling, e.g. with a verb of hearing".
+- gloss भार्गवेणेव · gloss · style · "here Jamadagni" pinned to the line · dropped.
+- gloss वन्यैरुपाहरत्पूजां · lemma · style · upa-ā-hṛ vs unit 5's upa-hṛ (both give upāharat) · upa-hṛ, to agree with the note.
+- gloss नानावृक्षसमाकुलम् · lemma · minor · "sam-ākula" is not a root · samākula.
+- gloss किन्नरैरुपशोभितम् · gloss · minor · "half-horse or half-bird" disagreed with unit 25 · "half-human, half-horse".
+- gloss ऋषिभिर्वालखिल्यैश्च · gloss · minor · "born of Brahmā" contradicted unit 27 (born of Kratu) · birth dropped, "the size of a thumb".
+- gloss मातुर्महातेजो · gloss · style · tejas labelled voc. m. without saying it is the bahuvrīhi · said.
+- gloss विस्मयमागतः · gloss · style · "come, having come to" · "come, arrived; come to (a state)", matching unit 2's "came to astonishment".
+- gloss एकपञ्चाशः · gloss · style · awkward "fiftieth, in 'fifty-first'" · reworded.
+
+Considered and refused:
+- Śatānanda 'hundred joys', Vasiṣṭha 'most excellent': transparent (śata + ānanda; superlative of vasu). Kept.
+- विस्मयमागतः as ā-gam with accusative of state: correct; unit 2 note already explains the idiom. Kept.
+- 28 l/i "best of victors/conquerors" for jayatāṃ śreṣṭhaḥ: matches the form. Kept.
+- 28 i "was what … now beheld": slightly wordy but keeps the object first as in t. Kept.
+- सुखासीनौ āsīna as "present participle": it is the (irregular middle) present participle of ās. Kept.

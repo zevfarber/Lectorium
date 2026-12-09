@@ -223,3 +223,4 @@
 2026-12-09 raziel-221 (scan p. 45 lines 14-20, fol. 23a): 9 units, 130 words; 221: River of Fire above the beams Raziel-222 starts יהי מאורות.
 2026-12-09 raziel-222 (scan p. 45 lines 20-26, fol. 23a): 9 units, 115 words; 222: doors of the east Raziel-223 starts זהו מוצא חמה ממקומה.
 2026-12-09 raziel-223 (scan p. 45 lines 27-32, fol. 23a): 7 units, 109 words; 223: sun from its place Raziel-224 starts ודע שהכוכבים עומדים.
+2026-12-09 raziel-224 (scan p. 45 lines 33-38, fol. 23a): 6 units, 94 words; 224: stars by day Raziel-225 starts ובהליכתם הם מהללים.

@@ -53,3 +53,20 @@ None.
 - «Отъ зимы лѣта ищу» "Away from the winter, looking for summer" (`l` "From winter summer I-seek").
 - Михайло Ивановичъ (the bear) "Mikhaylo Ivanovich".
 - «изъ … и духъ вонъ» "and the life went out of …" (also used for footnote 5 of kot-petukh-i-lisa).
+
+## Pass 2 — glossary
+
+Second-pass glossary check, 2026-12-09. Read: runbook.md (Glosser, Reviewer), conventions.md "Glossary", build_afanasyev.py (merge of gloss.json and "__broaden__"), units.json, gloss.json. Every entry of gloss.json was read against each of its uses (lemma and stress, meaning, case/aspect/person); tokens already in the glossary were also read against their entries, and a broaden added where the existing entry does not cover the use here. Fixes made by script (/tmp/agc8/tools/apply.py, addbr.py). Broaden chain checked in build order (zimovye-zverey, lisichka-sestrichka-b, -c, -d, -a, kot-petukh-i-lisa, sestritsa-alenushka) from the current afanasyev-glossary.json: every broaden starts with the entry as it stands at that point; the real build_afanasyev.py run in order on a copy of the repository (/tmp/agc8/repo) built all seven parts (4024 keys at the end) and validate_afanasyev.py printed PASS for each. The real glossary was not touched.
+
+Corrected entries (gloss.json):
+- нечего: was "gen. of ничто" (that is ничего); now the negative pronoun не́чего + infinitive.
+- тепла: only the genitive of тепло́ was given, but units 19 and 27 («шуба тепла») have the short feminine of тёплый; both readings given.
+- одѣнуся: lemma "оде́нуться" does not exist; now оде́ться (fut. оде́нусь, -ся kept after the vowel).
+- пѣтушкомъ: lemma "петуше́к" → петушо́к. пѣсеньки: lemma пе́сенька (not пе́сенка).
+- поѣдимъ: "modern пое́дим" → поеди́м. насилу: stress наси́лу.
+- пойдемъ: "perf. 1st pl. imperative" → perf. 1st pl. future used as ‘let us go’.
+- осаживать: the flagged "doubtful sense" settled: folk ‘knock, butt hard’ (cf. осади́ть ‘knock down’), agreeing with the unit 47 note.
+
+Broaden added: избушкѣ (existing entry prep. sg. only) · dat. sg. (unit 44 «къ избушкѣ»).
+
+Units: no outright error found; nothing changed.

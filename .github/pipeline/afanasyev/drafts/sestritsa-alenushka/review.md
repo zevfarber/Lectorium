@@ -79,3 +79,24 @@ readings выс(о)сыла → высосыла, сер(д)ца → сердц�
   are iron, / The knives they whet are steel."
 - «тибѣ тошна, а мнѣ ташнѣй тваво» "it is bitter for you, and bitterer still for me".
 - красная дѣвушка "fair maiden".
+
+## Pass 2 — glossary
+
+Second-pass glossary check, 2026-12-09. Read: runbook.md (Glosser, Reviewer), conventions.md "Glossary", build_afanasyev.py (merge of gloss.json and "__broaden__"), units.json, gloss.json. Every entry of gloss.json was read against each of its uses (lemma and stress, meaning, case/aspect/person); tokens already in the glossary were also read against their entries, and a broaden added where the existing entry does not cover the use here. Fixes made by script (/tmp/agc8/tools/apply.py, addbr.py). Broaden chain checked in build order (zimovye-zverey, lisichka-sestrichka-b, -c, -d, -a, kot-petukh-i-lisa, sestritsa-alenushka) from the current afanasyev-glossary.json: every broaden starts with the entry as it stands at that point; the real build_afanasyev.py run in order on a copy of the repository (/tmp/agc8/repo) built all seven parts (4024 keys at the end) and validate_afanasyev.py printed PASS for each. The real glossary was not touched.
+
+Corrected entries (gloss.json):
+- дорога: was parsed as short fem. of дорого́й ‘dear’; in «туда и дорога» it is the noun доро́га ‘road’ (as unit 39's note says).
+- вадицый: was "gen. sg."; «капытца съ вадицый» is instrumental, dialect -ый for водицей.
+- каняшка: was "instr. sg., modern коняшкой"; it is nominative after будишь (unit 43's note agrees).
+- казёльчикъ/-а/-у/-амъ: lemma козлёнок → козе́льчик, folk diminutive of козёл (unit 50/51 notes give козельчикъ); казёльчикамъ is instr. sg. with dialect -ам for -ом.
+- тошна: was "short adj. fem."; it is the impersonal predicative тошно́ with -а for unstressed -о (тибѣ тошна).
+- тваей: gen. → gen./dat.; барыни broaden changed from gen. sg. to dat. sg. (dialect -и for -е), as unit 60's note reads it.
+- казлиныва: lemma "кози́ный" → козли́ный. мясца: lemma мясцо́ (not "мясо … modern мяса́"). большищій: "modern здоровенный" → = большу́щий.
+- всѣ́хъ: lemma "все" → весь. намѣста: "modern на месте" was wrong; = на ме́сто + gen. ‘in place of’. надоѣла: lemma надое́сть.
+- сердца, серца: "acc. pl. or gen. sg." → acc. sg. with dialect final -а for unstressed -е (acc. pl. left as the alternative).
+- шелкова, шелковыя, шелкава: lemma now "шёлковый, folk шелко́вый" (the owner question on ё stays open; the gloss no longer takes sides).
+- Doubtful forms settled: бирашку (loc. sg. in -у, = на бережку́), бирашкѣ (prep. sg.), заслѣдамъ (за + instr. pl. with dialect -ам for -ами, ‘on his tracks’). ухадись left with its doubt (sense not settleable from the grammar).
+
+Broadens added (existing entries did not cover variant б): будить (dialect будет, unit 60), ходить (dialect ходит, unit 64), приходить (Russian dialect приходит, unit 60), бижить (Russian dialect бежит, unit 51), дѣвушкѣ (prep. sg., «на дѣвушкѣ жинился»), собралась (‘gather’, unit 37).
+
+Units: no outright error found; nothing changed.

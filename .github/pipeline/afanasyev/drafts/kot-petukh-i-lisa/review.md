@@ -69,3 +69,20 @@ already queried in morozko-a's review.)
 - «понесла меня лиса, понесла пѣтуха, за темные лѣса» "The fox is carrying me off, she's carrying off the cock, beyond the dark forests".
 - «и косточекъ не оставитъ» "and leave not a bone" (unit 9: "not so much as a bone"); «и была такова» "and was gone".
 - Петя-пѣтушокъ "Petya my cockerel".
+
+## Pass 2 — glossary
+
+Second-pass glossary check, 2026-12-09. Read: runbook.md (Glosser, Reviewer), conventions.md "Glossary", build_afanasyev.py (merge of gloss.json and "__broaden__"), units.json, gloss.json. Every entry of gloss.json was read against each of its uses (lemma and stress, meaning, case/aspect/person); tokens already in the glossary were also read against their entries, and a broaden added where the existing entry does not cover the use here. Fixes made by script (/tmp/agc8/tools/apply.py, addbr.py). Broaden chain checked in build order (zimovye-zverey, lisichka-sestrichka-b, -c, -d, -a, kot-petukh-i-lisa, sestritsa-alenushka) from the current afanasyev-glossary.json: every broaden starts with the entry as it stands at that point; the real build_afanasyev.py run in order on a copy of the repository (/tmp/agc8/repo) built all seven parts (4024 keys at the end) and validate_afanasyev.py printed PASS for each. The real glossary was not touched.
+
+Corrected entries (gloss.json):
+- упонёсъ: entry gave only унести́ with "modern унёс", while mt-overrides and unit 1's note read понёс; now gives both readings of у(по)нёсъ, as the note does.
+- котонаевичъ: "son of Kotonai" asserted a name the text does not give (the first-pass review removed the same claim from the note); now a mock patronymic on кот.
+- лисиныхъ: lemma "ли́сьин … modern ли́сьих" → ли́син (possessive of лиса́).
+- нѣмъ: lemma немо́й (short нем). лихимъ: stress лихо́й. каково: stress каково́.
+- догоню: lemma пого́ня → dialect дого́ня.
+- взошли: "folk for вошли́; modern взошли́" was self-contradictory; now взойти́ in the folk sense ‘enter’.
+- гусельцы-барановы: барановы goes with струночки (‘the ram’s little strings’), not ‘psaltery of the ram’.
+
+Note: the б entry (new in lisichka-sestrichka-b's gloss.json) said "here for Ukrainian variant б"; this tale's variant б is Russian, so it was made general there.
+
+Units: no outright error found; nothing changed.

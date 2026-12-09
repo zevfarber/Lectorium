@@ -108,3 +108,4 @@
 2026-12-09 raziel-106 (scan p. 33 lines 15-17, fol. 17a): 4 units, 40 words; raziel-106 drafted in-session: Kemuel, captain of the host (p. 33 lines 15-17) Raziel-107 starts the letter heading ט: כנגד הרקיע המבדיל.
 2026-12-09 raziel-107 (scan p. 33 lines 18-20, fol. 17a): 3 units, 55 words; raziel-107 drafted in-session: Tet, nine (p. 33 lines 18-20) Raziel-108 starts למעלה מן השמים רקיע שקבועים בו.
 2026-12-09 raziel-108 (scan p. 33 lines 20-24, fol. 17a): 6 units, 94 words; raziel-108 drafted in-session: the second firmament (p. 33 lines 20-24) Raziel-109 starts וברקיע י״ב מעלות.
+2026-12-09 raziel-109 (scan p. 33 lines 24-28, fol. 17a): 5 units, 56 words; raziel-109 drafted in-session: the twelve steps (p. 33 lines 24-28) Raziel-110 starts על מעלה שנייה.

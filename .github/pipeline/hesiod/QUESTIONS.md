@@ -11,3 +11,4 @@ The run takes the next part (hesiod-002) in the same firing (README rule 7).
 
 ## 2026-12-09 · ἴαχε glossary entry (seeded from Homer) calls it an aorist
 The hesiod-001 reviewer found that the seeded entry for ἴαχε calls it an aorist; it is usually taken as an imperfect, and the hesiod-001 note says imperfect. Entries are only broadened, never rewritten, so it was left. Decided meanwhile: unchanged; owner to rule whether to correct the seeded entry.
+Also, a scan of all 18 parts on 2026-12-09 found the same problem ahead in the Theogony's catalogues. hesiod-003 has unpunctuated runs of 10, 8 and 6 lines (the Nereids from Πλωτώ, from Κυμώ, and the run from τὸν μὲν ἄρ’ ἐξενάριξε). hesiod-004 has runs of 8 and 13 lines (the rivers from Νεῖλόν, the Oceanids from Πειθώ). Both parts will be blocked the same way until the build rule is settled. No Works and Days part is affected.

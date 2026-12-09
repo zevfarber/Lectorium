@@ -30,3 +30,8 @@ None yet.
 ## 2026-12-09 · eighth wave (029–032)
 - Rule 5b: 10.3 stray full stop after φέρειν; 10.7 and 10.8 ἣ for ἢ; 10.8 ὲν for ἐν — check against Leopold's page.
 - Kept as printed with notes: 10.9 τί τε ἐστὶ; 10.33 question mark after τρυφή; προιόντος/προιέναι without diaeresis. Hedged: 10.7 last sentence, 10.9 αὔθαδες, 10.12, 10.19 ἀνδρονομούμενοι, 10.22 ὑπάγεις, 10.28, 10.31 Σωκρατικόν, 10.36 μὴ … ἔσται.
+
+## 2026-12-09 · ninth wave (033–038)
+- Rule-5b misprints noted (t kept as printed): 11.5 ὴ; 11.13 ἣ; 11.15 οἶον; 11.18 ὲν, ὀ for δ’, εἷ for εἶ; 11.21 εἶς; 11.25 παθῶν → παθών; 12.4 ἄμα → ἅμα; 12.5 ἃν; 12.27 Δοῦπος → Λοῦπος; 12.36 full stop.
+- The source has no separate 12.18: its number [ιη′] stands inside 12.17.
+- Published glossary entries with errors left as they are (additions-only rule): ὁμοειδές wrongly adds "(or masc./fem. acc. sg.)"; χαῖρε contains "(as here)". An owner may correct them.

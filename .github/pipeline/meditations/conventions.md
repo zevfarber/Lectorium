@@ -318,6 +318,34 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | ἀκλήρημα | "mischance" | "mischance" — from ἄκληρος, 'without a lot'; kept apart from the house ἀτύχημα "misfortune" (10.33) |
 | ὕλη (in Homer's leaves, 10.34) | "the wood" | "the forest" — Homer's word for the woodland that puts out new leaves; the house "material" stays for the philosophers' sense, and the note says both may be heard |
 | τεκνίον, τεκνία | "little-child(ren)" | "little child(ren)" — affectionate diminutive, kept in both layers; as 028 (9.40) (10.34, 10.35) |
+| ἀτυφία | "freedom-from-conceit" | "not being vain", "freedom from vanity" — the noun of ἀτύφως; by the house τῦφος row ("conceit" / "vanity") (11.6) |
+| πολίτευμα | "polity" | "body politic" — the body of citizens, here the community of all rational beings; as 007 (4.4); beside the house πόλις / πολίτης "city" / "citizen" (11.8) |
+| ὑπόθεσις (βίου) | "groundwork (of life)" | "station in life" — what a life is set on; as 022 (8.1) `l` "groundwork", `i` "station in life"; 031 (10.31) has "subject" for the material of an exercise (11.7) |
+| σύμπνους | "breathing-together" | "breathing together (with)" — the adjective of the house σύμπνοια, of a branch that shares the tree's life (11.8) |
+| παλιγγενεσία (ἡ περιοδική) | "(periodic) rebirth" | "(periodic) rebirth" — note: the Stoic doctrine that after each conflagration the world-order comes into being again, the same (11.1) |
+| σχέσις (of a dancer, beside κίνησις) | "rest" | "moment of rest" — by the house σχέσις row ("rest" / "at rest", 7.60) (11.2) |
+| ἕξις (ethics, of the soul) | "state" | "bent of mind" — a settled condition of the soul (11.18); the house ἕξις row ("holding" / "cohesion") is for Stoic physics and says ethics needs its own row |
+| ἀδιαφορέω | "be-indifferent" | "be indifferent" — the verb of τὰ ἀδιάφορα (house "the indifferent things" / "things that make no difference") (11.16); 020 (7.31) has the noun ἀδιαφορία `l` "indifference", `i` "not caring either way" |
+| ἁπλότης / ἁπλοῦς / ἁπλῶς | "simplicity" / "simple" / "simply" | "simplicity" / "simple" / "straight", "simply" — openness without guile; as 012 (5.9), 020 (7.31), 030 (10.9) "simplicity" (11.15) |
+| κεφάλαιον, -α | "heading(s)" | "heading(s)" — the main points of an argument, Marcus's nine on anger (11.18) |
+| κατ’ οἰκονομίαν | "by management" | "as part of some plan" — done for a purpose not seen (11.18) |
+| εὔνους | "well-disposed" | "well-disposed" — beside εὐμενής "kindly" / "kind" (11.13); 032 (10.36) has `i` "well-meaning", published before this row |
+| σκοπός | "target" | "target" — the mark a life or an act is aimed at; as 003 (2.7) and 019 (7.4); 004 (2.16) has `i` "mark", published before this row (11.21; 033's 11.6) |
+| θεοσέβεια / θεοσεβῶς | "god-reverence" / "god-reveringly" | "reverence towards the gods" / "with reverence for the gods" — as 020 (7.54) for the adverb; the adjective θεοσεβής is `l` "god-revering" in 001 (1.3) and 017 (6.30) (11.20) |
+| ὁσιότης | "holiness" | "holiness" — rightness in what is owed to the gods; as 012 (5.9) (11.20) |
+| χώρα (of the mind's or an element's place) | "place" | "post" — the station a soldier is posted to; 11.20 builds its picture on κατατάσσω "post"; 025 (8.50) has `i` "room" for a thing's own place, published before this row |
+| τόπος (of Epictetus's fields of training) | "field" | "field" — one of the three departments of training (desire, impulse, assent) (11.37) |
+| ἀναφορά | "reference" | "what (it) is directed to", "an end in view" — what an act or thing is carried back to, the end it serves; with ὕλη and αἴτιον one of the heads into which a thing is divided (12.8; 037's 12.10, 12.17, 12.20); as 019 (7.4) `l` "the reference"; published `i` varies: 004 (2.16) "with the end in view", 005 (3.4) "referring them to", 019 (7.4) "aimed at", 027 (9.23) "directed towards" |
+| ἀσχολία / ἀσχολέομαι | "lack-of-leisure" / "be-without-leisure" | "busyness", "too busy for" / "be taken up with" — the opposite of the house εὐσχολία "leisure" (12.2, 12.8); as 025 (8.51) `l` "be without-leisure"; 030 (10.11) has `l` "busy-occupations", `i` "busyness" |
+| τὸ ἐν σοὶ θεῖον | "the divine in you" | "the divine within you" — beside the house ὁ ἐν σοὶ θεός "the god within you"; most likely the mind or daimon under another name (12.1) |
+| αἰδέομαι (persons, gods) | "revere" | "revere", "hold in awe" (gods), "respect" (people and what they think) — as 017 (6.30 "Hold the gods in awe"; 6.40 "revere"; 6.35 "respect"); kept apart from the noun αἰδώς, house "modesty" / "self-respect" (12.4; 038's 12.28) |
+| θεραπεύω (a state of soul, a doctor's word) | "cure" | "cure" — of curing the base man's state (ἕξις) instead of resenting what it produces (12.16); the house "tend" / "serve" stays for the daimon |
+| ἀναγωγή | "leading-back" | "refer (to)" — tracing an act back to what it is for; beside ἀναφορά "reference" (036's row) (12.20) |
+| ἐπιτυχία | "chance" | "chance" — what happens as it happens to happen, set against πρόνοια "providence" in Marcus's dilemma (12.24); kept apart from τύχη, the house "fortune" family |
+| τὸ κοινωνικὸν πάθος | "the community-minded feeling" | "feeling for community" — πάθος non-technical, by the house row for 3.2: a Stoic passion would be a vice (12.30) |
+| ἵλεως (of the one who releases, 12.36) | "gracious" | "at peace (with you)" — the Greek uses one word for the dying man and for the one who dismisses him, and the English keeps one, the house "at peace" for the dying (8.47); of a god the word means 'gracious, favourable', which the note says |
+| στρατηγός (Roman) | "praetor" | "magistrate" — the Greek name for a Roman praetor, who put on the public games (12.36) |
+| τὰ ὑποκείμενα (Stoic physics, beside πνεύματα) | "underlying (things)" | "the underlying matter" — the material substrate of bodies (12.30); the house "the objects themselves" stays for things as they are apart from what we think of them |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

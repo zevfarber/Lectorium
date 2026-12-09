@@ -19,3 +19,4 @@
 - 2026-12-09 · ramayana-012 · Bālakāṇḍa 12: Daśaratha resolves on the horse-sacrifice · 22 units · 44 new glossary forms · review: 2 major, 5 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-013 · Bālakāṇḍa 13: Preparations for the horse-sacrifice · 38 units · 191 new glossary forms · review: 3 major, 9 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-014 · Bālakāṇḍa 14: The horse sacrifice · 58 units · 318 new glossary forms · review: 5 major, 28 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-015 · Bālakāṇḍa 15: The gods appeal to Brahmā and Viṣṇu · 34 units · 190 new glossary forms · review: 3 major, 10 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

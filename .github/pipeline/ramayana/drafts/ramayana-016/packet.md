@@ -1,7 +1,7 @@
 # Draft packet — ramayana-016: The divine messenger and the pāyasa (Bālakāṇḍa 16; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-181 novel tokens (novel-forms.json), 55 known (known-forms.json — reuse their readings and glosses).
+165 novel tokens (novel-forms.json), 71 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

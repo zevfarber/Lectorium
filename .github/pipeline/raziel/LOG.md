@@ -198,3 +198,4 @@
 2026-12-09 raziel-196 (scan p. 42 lines 4-8, fol. 21b): 7 units, 97 words; moon weather signs. Raziel-197 starts כשיהיה הירח.
 2026-12-09 raziel-197 (scan p. 42 lines 8-13, fol. 21b): 5 units, 99 words; moon quarters, set times, fair-weather sign. Raziel-198 starts ואם יתראה במעט ויתראה מסביבותיו.
 2026-12-09 raziel-198 (scan p. 42 lines 14-17, fol. 21b): 4 units, 60 words; moon's ring, clouds, halo. Raziel-199 starts ואם יהיו ב׳ או ג׳.
+2026-12-09 raziel-199 (scan p. 42 lines 17-20, fol. 21b): 4 units, 62 words; halos and their colours. Raziel-200 starts דע כי באותו היום יהיה גשם.

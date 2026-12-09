@@ -1,7 +1,7 @@
 # Draft packet — ramayana-015: The gods appeal to Brahmā and Viṣṇu (Bālakāṇḍa 15; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-200 novel tokens (novel-forms.json), 59 known (known-forms.json — reuse their readings and glosses).
+191 novel tokens (novel-forms.json), 68 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

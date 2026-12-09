@@ -44,3 +44,9 @@ The digital text has Ηρακλέης (no breathing) at 318, Ὅρθῳ (rough f
 
 ## 2026-12-09 (fifth firing) · validator reads "West Wind" as a modern translator
 `validate_hesiod.py` fails any note or `i` containing the word "West" (Martin West), so the house rendering "the West Wind" for Ζέφυρος (Odyssey and Iliad tables) cannot be published. In hesiod-004 (Th. 379–380) the three winds are written in lower case, "the bright west wind … the north wind … the south wind", to pass the gate; the gate itself was not changed. Ζέφυρος recurs at Th. 870 and in the Works and Days. Decided meanwhile: lower case. Owner to say whether the check should exempt "West Wind" (then 004 can be restored to capitals).
+
+## 2026-12-09 (sixth firing) · hesiod-007 — ξύνισαν (Th. 686) and the Iliad's 14.393
+ξύνισαν can only be the imperfect of ξύνειμι (from εἶμι) "they came together"; the Iliad's shipped `l` at 14.393 ("brought themselves together") and the seeded glossary entry take it from ξυνίημι. In hesiod-007 `l` is "came together" (the Iliad's `i` "met with a great outcry" kept) and the glossary entry was broadened with the ξύνειμι reading. The Iliad part was not touched (other work's files). Decided meanwhile: as above. Owner to say whether iliad-089's `l` and the original glossary reading should be corrected.
+
+## 2026-12-09 (sixth firing) · hesiod-007 — missing enclitic accents at Th. 644 and 667 (README rule 5b)
+The digital text has κέκλυτε μευ (644) and θήλειαι τε (667), each without the accent an enclitic throws back (κέκλυτέ μευ, θήλειαί τε). As at the earlier places: published as printed, each unit's note opening with the misprint; the forms are already in the glossary, so no misprint key was needed. Eleven such places now: an emend list for Hesiod would let the reading text show the corrections.

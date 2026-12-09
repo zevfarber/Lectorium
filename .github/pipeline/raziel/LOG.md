@@ -147,3 +147,4 @@
 2026-12-09 raziel-145 (scan p. 36 lines 40-43, fol. 18b): 4 units, 57 words; 145 drafted in-session Raziel-146 starts the top of scan p. 37.
 2026-12-09 raziel-146 (scan p. 37 (full-page drawings), fol. 19a): 3 units, 21 words; 146 drafted in-session Raziel-147 starts the top of scan p. 38.
 2026-12-09 raziel-147 (scan p. 38 lines 1-4, fol. 19b): 4 units, 68 words; 147 drafted in-session Raziel-148 starts ובספר שבת״י.
+2026-12-09 raziel-148 (scan p. 38 lines 4-8, fol. 19b): 5 units, 90 words; 148 drafted in-session Raziel-149 starts line 9 of scan p. 38.

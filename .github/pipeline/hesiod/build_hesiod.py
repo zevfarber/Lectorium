@@ -31,7 +31,11 @@ for k,u in enumerate(D['sentences']):
         if not (u.get(f) or '').strip(): errs.append(f'unit {k} (line {nums[li]}): missing {f}')
     if (u.get('l') or '').count('\n')!=t.count('\n'): errs.append(f'unit {k} (line {nums[li]}): l must have the same number of lines as t')
     if '\n' in (u.get('i') or ''): errs.append(f'unit {k}: i must not contain line breaks')
-    if t.count('\n')+1>5: errs.append(f'unit {k} (line {nums[li]}): spans more than five lines')
+    # more than five lines only where the edition gives no mark to cut at (owner ruling 2026-12-09): the unit's first stop, comma
+    # must fall on its last line, so the long stretch before it is genuinely unpunctuated (Th. 16-21 and the Theogony's catalogues; Aen. XI.492-497)
+    if t.count('\n')+1>5:
+        body=t.rstrip(']⟩'); fm=next((x for x,c in enumerate(body) if c in O.TERMINAL+','),len(body))
+        if '\n' in body[fm:]: errs.append(f'unit {k} (line {nums[li]}): spans more than five lines although the edition has a mark to cut at before its last line')
     if t.rstrip(']⟩')[-1:] not in O.TERMINAL+',': errs.append(f'unit {k} (line {nums[li]}): does not end at punctuation')
     pos+=len(t); li+=t.count('\n')
     if pos<len(S):

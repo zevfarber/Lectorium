@@ -5,6 +5,11 @@ Everything in `../iliad/conventions.md` (and through it `../odyssey/conventions.
 layers, notes, romanization, scansion, the glossary-entry format, the house-renderings tables, sharing English
 with Homer, advisories — except what is said here.
 
+**Unit length (owner ruling 2026-12-09).** The five-line limit stands, with one exception: where the edition prints
+no mark at all for more than five lines (Th. 16–21 and the catalogues of Nereids, rivers and Oceanids), the unit runs
+on to the first mark. The build allows a longer unit only when its first stop or comma falls on its last line, so cut
+at every mark the edition does give.
+
 ## Edition of record
 H. G. Evelyn-White, *Hesiod, the Homeric Hymns and Homerica* (Loeb Classical Library; London: Heinemann, 1914), the
 Greek text only. Public domain everywhere. Perseus TEI `tlg0020.tlg001` (Theogony) and `tlg0020.tlg002` (Works and
@@ -47,6 +52,54 @@ Hesiod uses the form differently.
 | ἔρις | "Strife" (the goddess) / "strife" | the same |
 
 Check each against memory of the well-known modern versions for verbatim echo, as the Iliad's rule says.
+
+### hesiod-001 (Th. 1–103)
+
+| Greek | `l` | `i` | avoided on purpose |
+|---|---|---|---|
+| Μοῦσαι Ὀλυμπιάδες, κοῦραι Διὸς αἰγιόχοιο (Th. 25 = 52) | "the Olympian Muses, the daughters of aegis-bearing Zeus" | same | "Muses of Olympus", "maidens", "girls"; joins the Iliad's Ὀλυμπιάδες Μοῦσαι (2.491) to its κοῦραι Διὸς αἰγιόχοιο (2.598) |
+| Ἑλικωνιάδες (Μοῦσαι) (Th. 1) | "of-Helicon" | "of Helicon" | "Heliconian", "Heliconian Muses"; the house rendering of Th. 1 |
+| κοῦραι μεγάλου Διός / Διὸς κοῦραι μεγάλοιο (Th. 29, 81) | "the daughters of great Zeus" | same | "maidens", "girls of great Zeus" |
+| ὄσσαν ἱεῖσαι (Th. 10, 43, 65, 67) with its adjective (περικαλλέα, ἄμβροτον, ἐρατήν, ἐπήρατον) | "a [adj.] voice sending forth" | "sending forth a [adj.] voice" | "uttering", "raising their voices", "lifting", "singing out"; ὄσσα is "voice" here, not the Iliad's "rumour" (2.93), and ἵημι keeps "send forth" |
+| ὑμνέω (ὑμνεῦσαι, ὑμνεῦσι, ὑμνεῖν, ὑμνεύσαις, ὑμνήσῃ) | "hymn" / "hymning" | "hymn" / "hymning" | "sing the praises of", "celebrate" (kept for κλείω), "sing" (kept for ἀείδω); the Odyssey turns down "hymn" for the noun ὕμνος (8.429) because that song is not a god's praise, but here the verb is precisely that |
+| κλείω (Th. 32, 44, 67) | "make famous" / "celebrate" | "celebrate" | "glorify", "praise", "hymn" (kept for ὑμνέω) |
+| ἀρτιέπεια (Th. 29) | "ready-of-speech" | "ready of speech" (+ note: sense uncertain) | "glib" (the Iliad's rendering of ἀρτιεπής at 22.281, where the word is an insult; here it is praise of the Muses, so a departure), "fair-speaking", "of perfect speech", "sweet-voiced" |
+| ὁμηρεῦσαι (φωνῇ) (Th. 39) | "with voice agreeing" | "their voices in accord" (+ note: sense uncertain) | "in unison", "harmonising", "joining voices" (each picks one guess) |
+| θέσπις (αὐδή) (Th. 32) | "god-spoken" | "an inspired voice" | "divine" (kept for θεῖος), "wondrous" (kept for θεσπέσιος), "prophetic"; follows the Odyssey table’s θέσπις ἀοιδή (8.498), `l` "god-spoken", `i` "inspired" |
+| ἑλικοβλέφαρος (Ἀφροδίτη) (Th. 16) | "quick-lidded" | "quick-lidded" (+ note: first part shared with ἑλικῶπις, sense disputed) | "curly-lashed", "glancing-eyed", "with fluttering eyelids", "dark-eyed"; ἑλικ- follows the Iliad's ἑλικῶπις "quick-eyed" (1.98) |
+| χρυσοστέφανος (Ἥβη) (Th. 17) | "golden-crowned" | "golden-crowned" | "gold-wreathed", "golden-garlanded", "with a crown of gold" |
+| γεήοχος (Th. 15) | "earth-holder" | "earth-holder" | treats the Hesiodic by-form (γε- for γαι-, not a contraction) as the Homeric γαιήοχος, with the table's rendering |
+| Πότνιαν Ἥρην Ἀργεΐην (Th. 11–12) | "the lady Hera, Argive one" | "Argive Hera, the lady" | "Hera of Argos", "Hera the Argive", "queenly Hera"; joins πότνια Ἥρη "lady Hera" to Ἀργείη Ἥρη "Argive Hera" (Iliad 4.8) |
+| χρυσέοισι πεδίλοις ἐμβεβαυῖα (Th. 12) | "in golden sandals walking" | "who walks in golden sandals" | "golden-sandalled" (that is the compound χρυσοπέδιλος), "shod in gold" |
+| Γαῖα · Οὐρανός (as persons, Th. 20, 45) | "Earth" · "Heaven" | "Earth" · "Heaven" | "Gaia", "Gaea", "Uranus", "Ouranos", "Sky"; the English names as in the Odyssey's Οὐρανίωνες "children of Heaven"; οὐρανός as the place (Th. 71) is "heaven" in lower case |
+| Ἠώς · Ἠέλιος · Σελήνη · Νύξ (as persons, Th. 19–20) | "Dawn" · "Sun" · "Moon" · "Night" | same | "Eos", "Helios", "Selene", "Nyx" |
+| Νύκτα μέλαιναν (as a person, Th. 20) | "black Night" | "dark Night" | follows the Odyssey's νὺξ μέλαινα ("black night" / "dark night") |
+| Μνημοσύνη (Th. 54) | "Mnemosyne" | "Mnemosyne" (+ note: Memory) | "Memory" as the name (the note explains it) |
+| Ἵμερος (as a person, Th. 64) · Χάριτες | "Longing" · "the Graces" | same | "Desire", "Himeros"; ἵμερος is "longing" in the table (ἱμερόεις "full of longing") |
+| Ἵππου κρήνη (Th. 6) | "the Horse’s Spring" | "the Horse’s Spring" (+ note: later Hippocrene) | "Hippocrene" (the edition prints two words) |
+| ἐπιρρώομαι (ἐπερρώσαντο ποσσίν, Th. 8) | "moved-vigorously" | "moved with vigour" | "streamed forward" (the Iliad's rendering of the same verb of hair, 1.529, which does not suit feet), "pounded", "stamped", "danced nimbly" |
+| θηητός (Th. 31) | "a marvel to look at" | "a marvel to look at" | "wondrous" (kept for θεσπέσιος), "beautiful", "admirable" |
+| σκῆπτρον (the Muses’ laurel, Th. 30) | "staff" | "staff" | "sceptre" (kept for the king's χρύσεον σκῆπτρον); follows the Odyssey's σκῆπτρον "staff" (13.437) |
+| ἀκηδής (active, ἀκηδέα θυμὸν ἔχουσαι, Th. 61) | "uncaring" | "uncaring" (+ note: free of trouble) | "carefree", "free from care" (turned down for the same use at Iliad 24.526); the Iliad's active ἀκηδής row |
+| ἐρατός (Th. 65, 70) | "lovely" | "lovely" | "delightful" (kept for ἐραννός), "charming", "desirable"; shares "lovely" with ἐρατεινός and ἐπήρατος, all from ἔραμαι |
+| λιπαροὶ χοροί (Th. 63) | "sleek dancing-floors" | "sleek dancing-floors" | "shining", "gleaming", "smooth dancing-places"; λιπαρός keeps the table's "sleek" |
+| ἰθείῃσι δίκῃσιν (Th. 86) | "with straight judgments" | "with straight judgments" | "just verdicts", "righteous judgments", "fair decisions" |
+| διακρίνοντα θέμιστας (Th. 85) | "decides the rules of right" | "decides the rules of right" | "gives judgment", "settles the laws"; θέμιστες keeps "rules of right" |
+| μετάτροπα ἔργα τελεῦσι (Th. 89) | "turned-about deeds they accomplish" | "they set matters right again" (+ note: usually taken as redress) | "make restitution", "reverse the wrongs", "restore their losses" |
+| ἀοιδὸς Μουσάων θεράπων (Th. 99–100) | "a minstrel, attendant of the Muses" | same | "servant of the Muses" ("servant" kept for δμώς), "bard", "singer" |
+| κλέεα προτέρων ἀνθρώπων (Th. 100) | "the glories of earlier men" | "the glories of earlier men" | "the famous deeds of men of old" (adds "deeds"); follows the Odyssey's κλέα ἀνδρῶν "the glories of men" |
+| δῶρα θεάων (Th. 103) | "the gifts of the goddesses" | same | "the goddesses’ gifts", "the gifts of the Muses" (the Greek does not name them) |
+| ἱλάσκομαι of men honouring a king (θεὸν ὣς ἱλάσκονται, Th. 91) | "like a god they appease" | "they court his favour as if he were a god" | "propitiate", "worship"; `l` keeps the Iliad's "appease" (1.386, 6.380); `i` departs, because "appease" of a king the people approve of reads as fear in English, and the note gives the literal sense |
+
+## Shared lines with Homer: what was kept and what was not
+
+- Th. 58–59 (Odyssey): both lines' `l` are the Odyssey's word for word; `i` joins the two Odyssey sentences ("but when at last a year had come, and the seasons had turned as the months waned, and many days had run their course").
+- Th. 92 (Odyssey 8.172): `l` keeps "with gentle modesty, and … is conspicuous among those assembling", with "he" supplied because in Hesiod the subject of the previous line is the people, not the king; `l` line 91 has no comma at its end, so that "with gentle modesty" can go with "appease"; `i` "they court his favour as if he were a god, with gentle modesty, and he stands out among those who gather": in Hesiod αἰδοῖ μειλιχίῃ goes with ἱλάσκονται (comma after it, then μετὰ δέ) and is the people’s manner, not the king’s, as the note says.
+- Th. 87 ὃ δ’ ἀσφαλέως ἀγορεύων: "securely speaking", the participle of the Odyssey's "and he speaks securely".
+- Th. 38 (Iliad 1.70 with εἰρεῦσαι for ὃς ᾔδη): "the things that are and the things that will be and the things before that were", as in iliad-001; Th. 32 has its second half the same way.
+- Th. 80 (cf. Odyssey 7.165 ἅμ’ αἰδοίοισιν ὀπηδεῖ): "keeps company with revered …", as in the Odyssey table.
+- Th. 26 κάκ’ ἐλέγχεα: "base disgraces", as in the Iliad (5.787).
+- Th. 75 Ὀλύμπια δώματ’ ἔχουσαι: "who hold the Olympian halls" / "who hold the halls of Olympus", as in the Iliad (2.484).
 
 ### hesiod-002 (Th. 104–206)
 
@@ -156,3 +209,47 @@ Check each against memory of the well-known modern versions for verbatim echo, a
 | στεροπή · βροντή (Th. 504–505) | "the lightning" · "the thunder" | same | "flash", "thunderclap" |
 | οὐκ ἀλαὸς σκοπιὴν ἔχεν (Th. 466) | "not blind, kept watch" | "kept no blind man’s watch" | "kept no blind watch" (the draft); `i` follows the shipped οὐδ’ ἀλαοσκοπιὴν εἶχε (Iliad 10.515, 13.10, 14.135; Odyssey 8.285) |
 | Κρήτη εὐρεῖα (Th. 480) | "broad Crete" | same | "wide Crete" (the draft); the Iliad’s English (13.453) |
+
+### hesiod-006 (Th. 507–612)
+
+| Greek | `l` | `i` | avoided on purpose |
+|---|---|---|---|
+| Ὠκεανίνη (Clymene, Th. 507) | "a daughter-of-Oceanus" | "a daughter of Oceanus" | "an Oceanid" (kept for the note), "Ocean's daughter"; Ὠκεανός is "Oceanus" in hesiod-002 |
+| Ἰαπετιονίδης (Prometheus, Th. 528, 543, 559) | "the son-of-Iapetus" (vocative "Son-of-Iapetus") | "the son of Iapetus" | "Iapetionides", "Iapetides"; a patronymic like Κρονίδης "son-of-Cronus" |
+| ἐὺς πάις Ἰαπετοῖο (Th. 565) | "the good son of Iapetus" | same | "noble", "brave"; the Iliad table's ἐῢς πάϊς Ἀγχίσαο |
+| ὑπερκύδας (Menoetius, Th. 510) | "exceeding-glorious" | "of exceeding glory" | "very famous" (περικλυτός), "most glorious" (κύδιστος); ὑπερ- "exceeding" as in ὑπερμενής, ὑπέρβιος |
+| ποικίλος αἰολόμητις (Prometheus, Th. 511) | "intricate, of nimble cunning" | "intricate and nimble in cunning" | "wily", "crafty", "shifty", "of shifting cunning" ("shifting" is the Iliad table's for ποικιλομήτης), "of many wiles" (πολύμητις); ποικίλος keeps the table's "intricate", αἰόλος "quick-moving" |
+| ποικιλόβουλος (Th. 521) | "of intricate plans" | "of the intricate plans" | "crafty-minded", "of subtle counsel"; ποικίλος "intricate" + βουλή "plan" |
+| ἁμαρτίνοος (Epimetheus, Th. 511) | "of erring mind" | "whose mind misses the mark" | "scatterbrained", "foolish", "witless" (kept for ἀεσιφροσύνη, hesiod-005); ἁμαρτάνω "miss" + νόος "mind" |
+| ἀγκυλομήτης (of Prometheus, Th. 546) | "of crooked cunning" | same | unchanged from Cronus (Th. 137, 168) |
+| ἠνορέη ὑπέροπλος (Th. 516) | "arrogant manliness" | same | "overweening" (turned down in the Iliad table for ὑπερηνορέοντες), "excessive strength"; ἠνορέη keeps "manliness", ὑπέροπλος the Iliad's ὑπέροπλον "arrogantly" (15.185) |
+| κρατερῆς ὑπ’ ἀνάγκης (Th. 517) | "under strong compulsion" | same | "by hard constraint", "perforce"; the Odyssey's ὑπ’ ἀνάγκης "under compulsion" with κρατερός "strong" |
+| πείρασιν ἐν γαίης (Th. 518) | "at the ends of the earth" | same | "at the limits of the earth" (the draft; the Odyssey table has πείρατα γαίης "the ends of the earth", 4.563, which is followed), "at the borders" (the Odyssey's "borders of your land", 9.284, is of a country); decided at review |
+| Ἑσπερίδες λιγύφωνοι (Th. 518; recurs Th. 275) | "the clear-voiced Hesperides" | "the Hesperides with their clear voices" | "shrill-voiced" ("shrill" turned down for λιγυρός), "sweet-voiced", "clear-sounding" (λιγυρός); `l` shares "clear-voiced" with λιγύφθογγοι (heralds, Iliad 2.50), as both compounds are λιγυ- "clear" + a word for voice; in `i` the bare pair "the clear-voiced Hesperides" (the draft) is avoided as a published version's wording; decided at review |
+| ἀλυκτοπέδαι (Th. 521) | "inescapable fetters" | same | "unbreakable chains", "bonds" (kept for δεσμοί, the next line); the note gives the usual etymology |
+| αἰετὸς τανύπτερος · τανυσίπτερος ὄρνις (Th. 523, 525) | "an eagle, long-winged" · "the long-winged bird" | "a long-winged eagle" · "the long-winged bird" | "broad-winged", "wide-winged"; the Odyssey's τανυσίπτεροι "long-winged" (5.65), and the by-form τανύπτερος given the same English |
+| Ζεὺς Ὀλύμπιος ὑψιμέδων (Th. 529) | "Zeus the Olympian, high-ruling" | "Zeus the Olympian, who rules on high" | "high-thundering" (kept for ὑψιβρεμέτης), "lord on high", "ruling from on high"; ὑψι- "on high" + μέδω "rule" |
+| Θηβαγενής (Heracles, Th. 530) | "Thebes-born" | same | "Theban" (loses -γενής) |
+| ἄλκιμος υἱός (Heracles, Th. 526) | "the sturdy son" | same | "the valiant son" (the draft; "valiant" is ἄλκιμος of a man alone, Iliad 22.138); not new: the Iliad table's line-end Μενοιτίου ἄλκιμος υἱός "Menoetius’ sturdy son" (11.605) and Διώρεος ἄλκιμος υἱός (17.429); decided at review |
+| ἑτεροζήλως διεδάσσαο μοίρας (Th. 544) | "how one-sidedly you have divided the portions" | same | "unfairly", "with partiality", "invidiously"; μοῖραι of meat "portions" as the Odyssey's μοίρας δασσάμενοι (3.66) |
+| ἄλειφαρ (the fat on the bones, Th. 553) | "the white grease" | same | "ointment" (the Iliad's ἀλείφατος, 18.351, where it is an unguent; here it is the fat of 541), "fat" (kept for δημός in the same passage), "oil"; a departure, noted |
+| Μελίαι (Μελίῃσι, Th. 563) | "the Meliae" | same (+ note: men of the ash-tree, or the ash-trees themselves) | "the ash-tree men", "the ash-trees" (each decides a disputed reading); follows hesiod-002's Νύμφαι … Μελίαι "the Meliae" |
+| πυρὸς μένος ἀκαμάτοιο (Th. 563) | "the might of untiring fire" | same | "unwearying", "tireless"; the Iliad's πυρὸς μένος "the might of the fire" (23.238) and ἀκάματον πῦρ "untiring fire" |
+| ἀκαμάτοιο πυρὸς τηλέσκοπος αὐγή (Th. 566, 569) | "the far-seen gleam of (untiring) fire" | "the gleam of (untiring) fire, seen from afar" | "far-shining", "far-seen glow", "beam" (αὐγή is the gleam or ray of light); in `i` the draft's "stole the far-seen gleam of untiring fire in a hollow fennel-stalk" was a published version's sentence almost word for word, so `i` is rebuilt; decided at review |
+| νάρθηξ κοῖλος (Th. 567) | "a hollow fennel-stalk" | same | "reed", "stalk of giant fennel" |
+| δάκεν … θυμόν (Th. 567) | "bit him … in the heart" | "bit deep into the heart of …" | "stung" (the draft; with the rest of the sentence it echoed a published version), "galled", "vexed"; δάκνω "bite" in both layers; decided at review |
+| κοσμέω (of dressing the woman, Th. 573) · κόσμος (Th. 587) | "adorned" · "adornment" | same | "decked out", "arrayed"; the Iliad table's "set in order" / "marshal" is for ranks of men |
+| ἀργυφέη ἐσθής (Th. 574) | "silver-white clothing" | same | "silvery raiment", "white robe"; ἀργύφεος keeps the Odyssey's "silver-white" (5.230), ἐσθής "clothing" (Odyssey 6.74) |
+| καλύπτρη δαιδαλέη (Th. 574–575) | "a veil, wrought" | "a finely wrought veil" | "embroidered", "intricate" (kept for ποικίλος); the table's δαιδαλέος |
+| στέφανος · στεφάνη (Th. 576, 578) | "garland" · "crown" | same | "wreath", "diadem", "circlet"; kept apart: στέφανος of flowers, στεφάνη of metal |
+| καλὸν κακόν (Th. 585) | "the fine evil" | "the fine-looking evil" | "the beautiful evil" (the draft; a published version's words), "the lovely evil", "the fair evil"; καλός "fine" as in `l`, "-looking" because the beauty is the trap; decided at review |
+| ἀντ’ ἀγαθοῖο (Th. 585, 602) | "in return for a good" | same | "instead of a blessing", "as the price of"; ἀντὶ πυρός (570) "in return for fire" |
+| δόλος αἰπύς · ἀμήχανος ἀνθρώποισιν (Th. 589) | "the steep trick" · "past help for men" | "the steep trick" · "against which men have no help" | "sheer guile", "utter deceit", "irresistible"; αἰπύς keeps "steep" (the Odyssey's αἰπὺς ὄλεθρος "steep destruction"), ἀμήχανος the Iliad's ἀμήχανα ἔργα "past help" (8.130) |
+| σύμφορος (Th. 593) | "companion" | "companion" | "helpmate", "fit partner" (ready-made English); one who bears along with another |
+| κηφῆνες · ξυνήονες ἔργων (Th. 595, 601) | "drones" · "partners in works" | same | "sharers", "accomplices"; ξυνήων "partner" |
+| σμῆνος · σίμβλος (Th. 594, 598) | "hive" · "hive" | same | "skep" for σίμβλος (the draft; with the rest of the line it gave a published version's wording); the note gives both Greek words; decided at review |
+| μέρμερα ἔργα γυναικῶν (Th. 603) | "the troublesome works of women" | same | "baneful deeds" (the Iliad table, 8.453): departed from because ἔργα is "works" through this passage (595, 601) and "baneful" stands for ὀλοός in the next line (604); "mischievous"; μέρμερος "causing anxiety, troublesome"; the note says so |
+| γηροκόμος (Th. 605) | "one to tend his old age" | "no one to look after him" (with χήτεϊ) | "a nurse for his old age", "carer" |
+| κεδνὴ ἄκοιτις ἀρηρυῖα πραπίδεσσι (Th. 608) | "a trusty wife, sound in her wits" | same | "fitted to his wits" / "suited to his wits" (the draft: the wits are the wife's own, a dative of respect, and "suited to his mind" is a published version's phrase), "of good understanding", "sensible"; follows the Odyssey's φρεσὶν ᾗσιν ἀρηρώς "sound in his own wits" (10.553); κεδνός "trusty", πραπίδες "wits"; decided at review |
+| ἀταρτηροῖο γενέθλης (Th. 610) | "a harsh breed" | same (+ note: meaning not known) | "mischievous", "baneful"; the Iliad table's ἀταρτηρός "harsh" (1.223) |
+| θυμῷ καὶ κραδίῃ (Th. 612) | "in spirit and in heart" | "in his spirit and his heart" | "heart and soul" (ready-made English), "in heart and heart"; θυμός takes "spirit" here, as the Iliad table allows, only so that the pair stays two words |

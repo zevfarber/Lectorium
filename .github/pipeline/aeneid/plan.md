@@ -1,6 +1,6 @@
 # Aeneid — plan
 
-98 of 99 parts published. Parts end only where Greenough begins a paragraph (an indented line).
+99 of 99 parts published. Parts end only where Greenough begins a paragraph (an indented line).
 
 | part | book | cite | lines | status |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@
 | aeneid-083 | 11 | XI.100–224 | 125 | published |
 | aeneid-084 | 11 | XI.225–335 | 111 | published |
 | aeneid-085 | 11 | XI.336–444 | 109 | published |
-| aeneid-086 | 11 | XI.445–531 | 87 | todo |
+| aeneid-086 | 11 | XI.445–531 | 87 | published |
 | aeneid-087 | 11 | XI.532–647 | 116 | published |
 | aeneid-088 | 11 | XI.648–724 | 77 | published |
 | aeneid-089 | 11 | XI.725–835 | 111 | published |

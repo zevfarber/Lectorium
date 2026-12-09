@@ -44,3 +44,4 @@
 - 2026-12-09 · ramayana-035 · Bālakāṇḍa 35: The Śoṇa crossed; the birth of Gaṅgā and Umā · 26 units · 108 new glossary forms · review: 0 major, 9 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-036 · Bālakāṇḍa 36: The curse of Umā and the birth of Kārttikeya · 28 units · 139 new glossary forms · review: 4 major, 22 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-037 · Bālakāṇḍa 37: The birth of Kārttikeya · 34 units · 153 new glossary forms · review: 8 major, 22 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-038 · Bālakāṇḍa 38: Sagara and his sons · 25 units · 104 new glossary forms · review: 4 major, 14 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

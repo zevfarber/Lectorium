@@ -1,2 +1,4 @@
 # The Tale of the Two Brothers — questions for the owner
 
+
+- 2026-12-09 · two-brothers-01 (establish) · one-off push session, stopped without pinning. The session had no Agent tool, so the two independent readers + third reader the establish procedure requires could not be run; a single reader got through Moldenke 1909 pp. 1–5 (papyrus lines 1 to mid-15, about 230 words) in the session's budget, with several signs only guessed (an unidentified cord/cloth classifier at lines 2 and 8, a bird at line 4, a restored group at line 6) and the line-15 groups unsure. That is below the bar for pinning, so nothing was pinned and nothing drafted. The partial reading is kept as `drafts/two-brothers-01/reader-A-partial.txt` (marked unverified) for the next firing to use at most as one reader to diff against. Claim released; the part stays `todo` for the scheduled run. Decided meanwhile: nothing else changed.

@@ -67,3 +67,9 @@ resolution, with 2–6× zooms on the spots below (second pass). check_est OK (4
 
 ## Unsure readings
 - None in the text. Only the cut verse numbers 37–40 (see Numbering).
+
+## Correction (review, pass 1)
+- 15 मन्युरेषोपनीयताम् and 32 राज्यनाशोपकर्षति: no avagraha printed (both zoomed on n0124: षो + प, शो + प). The sense
+  needs मन्युरेषोऽपनीयताम् (eṣaḥ apanīyatām, apa-nī) and राज्यनाशोऽपकर्षति (nāśaḥ apakarṣati, apa-kṛṣ). Missing avagraha
+  after -o: misprints per house practice (079, 085, 089, 090). Text unchanged; the notes say so. The line above "No
+  missing avagraha after -o/-e" is corrected accordingly.

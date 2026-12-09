@@ -1,7 +1,7 @@
 # Draft packet — chunhyang-007: Mongnyong and Chunhyang meet at the Gwanghallu (leaves 12a–14a)
 
 Model of shape and register: chunhyang-001.json (the pilot). Conventions: notes.md.
-299 novel printed forms (novel-forms.json), 42 known (known-forms.json — reuse them).
+267 novel printed forms (novel-forms.json), 74 known (known-forms.json — reuse them).
 
 ## The established text (cut each unit's t from it by script; never retype)
 

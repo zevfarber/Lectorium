@@ -204,3 +204,4 @@
 2026-12-09 raziel-202 (scan p. 42 lines 27-31, fol. 21b): 13 units, 70 words; planetary hours table. Raziel-203 starts ועוד אשכילך להבין.
 2026-12-09 raziel-203 (scan p. 42 lines 32-36, fol. 21b): 5 units, 94 words; moon rain signs. Raziel-204 starts ועוד נלמד להבין ולידע.
 2026-12-09 raziel-204 (scan p. 42 lines 37-40, fol. 21b): 4 units, 60 words; sun rain signs. Raziel-205 starts ועוד חכמה.
+2026-12-09 raziel-205 (scan p. 42 lines 41-43, p. 43 lines 1-4, fol. 21b-22a): 6 units, 106 words; animal weather signs. Raziel-206 starts ובעת שהלבנה.

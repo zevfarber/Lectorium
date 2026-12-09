@@ -24,3 +24,30 @@ Considered and refused:
 - 15 āvaham imperfect 1 sg of ā-vah: correct; kept.
 - 23 "visarga drops before r" for -oḥ r-: correct in effect; kept.
 - 1 i "in turn": a light addition but true to the exchange (Vasiṣṭha has just told Rāma's line); kept.
+
+## Pass 2
+
+Changes (unit/token · field · severity · what was wrong · what was done):
+- राजाभूत्रिषु, शूरोऽभून्महावीरः · gloss bhū · minor · "aorist" vague (units say root aorist) · "root aorist".
+- सांकाश्यादगमत्पुरात् · gloss gam · minor · "aorist" · "thematic or a-aorist"; unit 16 n likewise "the thematic (a-) aorist".
+- सांकाश्यादगमत्पुरात् · gloss Sāṃkāśya · minor · abl. sāṃkāśyāt cannot be the feminine Sāṃkāśyā of sarga 70; agreement and sandhi not given · m./n. agreeing with purāt, feminine also noted, -t → -d; unit 16 n adds the agreement.
+- जनकादप्युदावसुः · gloss api · major · sandhi stated as "-a + u-"; it is -i + u- → -y u- · corrected. Janaka entry: "-t + a- joined" → "-t → -d before a vowel" (minor).
+- पद्माक्षी · gloss akṣi · minor · bahuvrīhi stem -akṣa not stated · added (-akṣa, fem. -akṣī; -a + a- → -ā-); unit 17 n likewise.
+- देवरातो · gloss · minor · "perhaps 'given by the gods'" · "in form 'god-given'" (rāta pp. of rā, transparent); unit 6 n adds it.
+- कीर्तिरातो, देवमीढ, प्रतिन्धकः · gloss · minor · guesses / "meaning uncertain/not clear" · dropped (name and lineage only).
+- महीध्रकः · gloss · style · "perhaps from mahīdhra" · "in form mahīdhra … with the suffix -ka"; unit 10 n likewise.
+- all transparent name meanings (Nandivardhana, Suketu, Bṛhadratha, Mahāvīra, Sudhṛti, Dhṛṣṭaketu, Haryaśva, Kīrtiratha, -roman set, Kuśadhvaja, Sudhanvan, Ūrmilā) · gloss + units 5, 6, 8, 9, 16, 21 n · style · "looks like/perhaps/seems" · uniform "in form …".
+- वीर्यशुल्कां · gloss śulka · minor · labelled acc. sg. f. on a m./n. noun · "bahuvrīhi, feminine -śulkā".
+- सुरसुतोपमाम् · lemma · minor · lemma "upamā" · "upama" (adjective at the end of a compound, fem. -upamā).
+- राजन्गोदानं · gloss godāna · minor · "shaving of a young man's beard" disagreed with unit 23 (samāvartana) · coming-of-age rite, in form 'gift of cows', with the edition's equation to samāvartana.
+- मघा · gloss · minor · "tenth lunar mansion" depends on which list · "a lunar mansion".
+- फल्गुन्यामुत्तरे · gloss Phalgunī · minor · Phalgunī is a pair (Former, Later) · said so. uttare kept as loc. sg. m./n. with the gender mismatch noted, matching unit 24.
+- राजंस्तस्मिन्वैवाहिकं · gloss vaivāhika · style · "'the wedding rite'" against unit 24 (footnote: with dānam) · label only "acc. sg. n.".
+- परिकीर्तितम् · gloss · style · "causative-type stem" · "class-10 stem kīrtaya-".
+- सुखोदयम् · gloss · style · sandhi -a + u- → -o- added.
+
+Considered and refused:
+- phalgunyām uttare: the "nakṣatra understood" explanation (neuter, so uttare agrees) is reasonable and hedged; kept.
+- कनीयानेष "eṣaḥ → eṣa before a consonant": correct (saḥ/eṣaḥ rule); kept.
+- Ūrmilā in form from ūrmi + -la: kept as transparent; Vibudha ('wise', 'a god') is a plain word, kept.
+- Fresh re-read of units.json: no further errors found in l/i; t untouched.

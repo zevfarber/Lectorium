@@ -62,3 +62,6 @@
 
 ## 2026-12-09 · foma-i-yerema
 - «со высокія горы» is the old genitive singular (= высокой), but the global mt override высокія→высокие (right for the plural in kot-petukh-i-lisa) makes the modern line read «со высокие горы». A per-tale override (or a rule that leaves -ія alone after со/изъ) would fix it; the unit note explains the form.
+
+## 2026-12-09 · second reading of medved-sobaka-i-koshka
+- Second reading agrees with the first everywhere; no fixes. p. 77 line end «поживаешь-|хлѣбъ поѣдаешь»: a clear hyphen; kept as «поживаешь-хлѣбъ» (could be read as a comma-less pair «поживаешь, хлѣбъ поѣдаешь»; the drafter may note the formula).

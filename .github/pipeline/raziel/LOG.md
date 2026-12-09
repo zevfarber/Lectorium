@@ -255,3 +255,4 @@
 2026-12-09 raziel-253 (scan p. 48 lines 39-42, p. 49 line 1, fol. 24b-25a): 3 units, 73 words; 253 published in-session Raziel-254 starts מה שהיה לכם עזרה.
 2026-12-09 raziel-254 (scan p. 49 lines 1-8, fol. 25a): 7 units, 137 words; 254 published in-session Raziel-255 starts וסולם נצב בשחקים.
 2026-12-09 raziel-255 (scan p. 49 lines 8-13, fol. 25a): 4 units, 95 words; 255 published in-session Raziel-256 starts ד״א שחקים מלמד.
+2026-12-09 raziel-256 (scan p. 49 lines 13-17, fol. 25a): 3 units, 74 words; 256 published in-session Raziel-257 starts הרקיע השלישי מלא אוצרות ערפל.

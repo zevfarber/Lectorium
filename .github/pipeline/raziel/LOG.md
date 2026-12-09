@@ -173,3 +173,4 @@
 2026-12-09 raziel-171 (scan p. 39 lines 27-30, fol. 20a): 5 units, 71 words; raziel-171 published in-session Raziel-172 starts הרי למדת מכימה.
 2026-12-09 raziel-172 (scan p. 39 lines 30-34, fol. 20a): 7 units, 65 words; raziel-172 published in-session Raziel-173 starts ועתה אשכילך על ענייני החמה.
 2026-12-09 raziel-173 (scan p. 39 lines 35-42, p. 40 line 1, fol. 20a-20b): 7 units, 135 words; the sun's windows, bowing in the west, night path by season, bridegroom. Raziel-174 starts בימות החמה קרנותיו.
+2026-12-09 raziel-174 (scan p. 40 lines 2-10, fol. 20b): 9 units, 165 words; faces of fire and hail, 365 cords, three names, sheath, Ps 19 counted. Raziel-175 starts כנגדה יוצר׳ ח׳ פעמים אור.

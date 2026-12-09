@@ -47,3 +47,4 @@
 2026-12-09 raziel-045 (scan p. 26 lines 12-14, fol. 13b): 3 units, 52 words; only God knows the root of the signs; mazal as 'going'. Raziel-046 starts ד׳ למעלה (line 14 of p. 26).
 2026-12-09 raziel-046 (scan p. 26 lines 14-18, fol. 13b): 5 units, 95 words; twelves; Ps 19 praises numbered. Garbled and noted: unit 3 (הריינין, שאויינין, דהוות, ם׳, ספקר); unit 1 doubled phrase. Raziel-047 starts לכן י״ב שעות (line 18 of p. 26).
 2026-12-09 raziel-047 (scan p. 26 lines 18-24, fol. 13b): 6 units, 129 words; showbread, Prov 8-9 twelves. Verse words printed differently (בפנינו, בחיקו, בחקו, באמצע, בעזו) read as the verse, noted; באין printed 3x. Raziel-048 starts וכשם שחלוקי׳ (line 25 of p. 26).
+2026-12-09 raziel-048 (scan p. 26 lines 25-27, fol. 13b): 3 units, 58 words; four times of Torah study; 15 Av - 15 Iyyar; manna. Raziel-049 starts והולד מכסה (line 27 of p. 26).

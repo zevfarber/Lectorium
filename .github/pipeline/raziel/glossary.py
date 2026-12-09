@@ -11033,4 +11033,10 @@ G = {
 "ונוראים": "וְנוֹרָאִים — and awesome",
 "משבחים": "מְשַׁבְּחִים — praise, are praising",
 "במאה": "בְּמֵאָה — with a hundred",
+"התי״ו": "הַתָּו — the tav (the letter, spelled out)",
+"תהפך": "תֵּהָפֵךְ — will be turned",
+"לברכה": "לִבְרָכָה — to a blessing, into blessing",
+"חילותיה": "חֵילוֹתֶיהָ — her hosts, her forces",
+"מצוייר": "מְצֻיָּר — pictured, portrayed",
+"וכלולים": "וּכְלוּלִים — and included, and contained",
 }

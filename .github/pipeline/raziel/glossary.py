@@ -7461,4 +7461,10 @@ G = {
 "מכונסים": "מְכֻנָּסִים — gathered in (Pu'al participle pl. of כנס)",
 "ונוהגים": "וְנוֹהֲגִים — and act, behave (ו + participle pl. of נהג)",
 "במדת": "בְּמִדַּת — by the measure, attribute of (ב + construct of מִדָּה)",
+"נ״ל": "נִרְאֶה־לִי — it seems to me (abbreviation of נראה לי)",
+"הכתבל": "תִּסְתַּכֵּל — read תסתכל — you look (Hitpa'el imperfect 2ms of סכל; worn letters)",
+"בציור": "בַּצִּיּוּר — at the drawing (ב + ה + צִיּוּר)",
+"שלפניך": "שֶׁלְּפָנֶיךָ — that is before you (ש + לִפְנֵי + you)",
+"המצא": "תִּמְצָא — read תמצא — you will find (Qal imperfect 2ms of מצא; ה printed for ת)",
+"בפי׳": "בַּפֵּירוּשׁ — in the explanation (abbreviated בפירוש)",
 }

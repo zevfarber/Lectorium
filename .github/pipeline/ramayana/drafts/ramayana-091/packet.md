@@ -1,7 +1,7 @@
 # Draft packet — ramayana-091: Kaikeyī sends Sumantra for Rāma (Ayodhyākāṇḍa 14; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-293 novel tokens (novel-forms.json), 219 known (known-forms.json — reuse their readings and glosses).
+283 novel tokens (novel-forms.json), 229 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

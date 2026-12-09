@@ -52,7 +52,7 @@ def main(tid):
     raw = A.read_source(tid)
     pt = [x for b in raw["blocks"] for x in A.tokens(b["text"])]
     st = [x for s in S for x in A.tokens(s["t"])]
-    allowed = {(A.tokens(f["print"])[0], A.tokens(f["read"])[0]) for f in fixes}
+    allowed = {(x, y) for f in fixes for x, y in zip(A.tokens(f["print"]), A.tokens(f["read"]))}  # every word of a multi-word correction
     if len(pt) != len(st):
         errs.append("token count %d differs from the print's %d" % (len(st), len(pt)))
     else:

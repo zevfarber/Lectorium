@@ -29,3 +29,6 @@ The digital text (archive and Perseus TEI) has Εσπερίδων without its ro
 
 ## 2026-12-09 (third firing) · hesiod-006 — wrong scansion shown for Th. 566
 The scanner finds two scansions of 566 at equal cost and picks one that gives κλέψας a short α and lengthens two syllables of ἀκαμάτοιο; the shipped `sc` for that line shows that reading. The scanner is the Odyssey's (`../odyssey/scan_hexameter.py`), which this folder must not edit, and the build has no per-line override. Decided meanwhile: published with the scanner's reading. Owner to say whether the build should accept a per-line scansion override.
+
+## 2026-12-09 · RULED · long unpunctuated runs (hesiod-001, 003, 004)
+Fix (a) adopted, in the narrow form: `build_hesiod.py` (and `build_aeneid.py`) now allow a unit of more than five lines only when the unit's first stop or comma falls on its last line, so a long unit is possible only across a stretch the edition leaves wholly unpunctuated. Everywhere else the five-line limit stands. hesiod-001 is published; 003 and 004 are back to `todo` and are drafted normally, each catalogue run as one unit. A drafter must still cut at every mark the edition gives.

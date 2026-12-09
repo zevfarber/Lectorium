@@ -3221,3 +3221,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Night 356's label (P1227L01) prints والخمسين (no و loop before the ن; adjudicator, medium), archived as printed; `nights_index.py` already reads it as 356. The publishing run may emend it to والخمسون (misprint rule). Its بعد looks like بعل in the display type but is the same dal as the other labels.
 - Misprints kept as printed, for the publishing run (rule 5b): P1226L09 وزدان (dot clear; for وردان, the butcher's name elsewhere on the page); P1227L21 جملك (for حملك); P1227L18 ففريت (sense uncertain; perhaps فغريت/فضربت, not emended here); P1223L06 بحيث الي لا انظر (sense اني).
 - P1229L22 printed وطاربا بن with even gaps; archived by sense as وطار بابن (medium). P1224L01 الخجر, both passes agree; may be الحجر, not checked by the adjudicator. Nothing waits on the owner.
+
+## pp. 1182–1189 (PDF 1204–1211, transcribed 2026-12-09, unattended)
+- The hole is filled. The 12:25Z claim was over 3 hours old with no archive, so this run took it over (runbook 0.1.3). `nights_index.py --next` now reads in order and offers Night 334. Nights 334–356 are complete and unpublished, so the next firings publish.
+- Kept as printed, for the publishing run (rule 5b candidates): P1183L01 بدمّك and P1183L03 ويدمّ (the dal has no dot; the sense wants ذمّ, 'blame'); P1187L11 الزرزور وصلى with a single و (the sense wants ووصلى); P1183L05 الْوُجُوةَ, twice, with ة (medium confidence).
+- P1185L12 is printed اَسْئَلُ اللّٰهَ, not اشمل; there is one dot over the س, and the metre agrees. Words the print runs together are archived as one word: ولولم, ولايحبون, يارفيعة, ولامثل, اوقضيب, اوفيل, اَوْخَطَرَتْ. A publishing run reads them as two.
+- Many prose words carry printed marks (the debate quotes the Qurʾān, pointed). The gate warns on each one; both passes or the adjudicator confirmed them. Nothing waits on the owner.

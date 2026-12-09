@@ -17,3 +17,28 @@ Considered and refused:
 - śl. 20 i drops the force of hi ('for'): the note states it, and the colon carries the link. Kept.
 - Cross-references to sarga 58 (śloka 7 krodha-paryākula-akṣara, durbuddhe, caṇḍālatāṃ gataḥ, viphalī-kṛta, ṛṣiputra-śatam singular) checked against that sarga: correct.
 - Grammatical labels elsewhere (mā + augmentless aorist, ānayadhvam middle imperative, ākhyeya gerundive, adūṣayat causative imperfect, tapa ugram sandhi, bālakāṇḍa ekona- sandhi) checked: correct.
+
+## Pass 2
+
+Changes:
+- gloss मृतपाः · morph · minor · one opaque lemma "mṛta-pa" with "corpse-keeper" offered as a sense, which neither the footnote nor the note supports · split into mṛta + pa ('drinking or guarding', from pā), sense given as the editor's footnote śava-bhakṣaka 'corpse-eater', literal sense marked uncertain; matches the śl. 18 note.
+- gloss ममाख्येयमनादृतम् · morph · minor · lemma "an-ā-dṛ" (an- is not a verbal prefix) and a gloss pinned to the line ("exact role in the sentence uncertain") · lemma anādṛta, "an- + ādṛta, past participle of ā-dṛ"; gerundive ākhyeya labelled nom. sg. n.; sandhi -a + ā- added.
+- gloss तत्सर्वमखिलेनोक्तं · morph · major · tat, sarvam, uktam labelled acc. sg. n.; with the gerundive ākhyeyam they are its subject · nom. sg. n.
+- gloss चागच्छन्वर्जयित्वा · morph · minor · āgacchan left open as "or perhaps present participle"; the participle would be nom. sg. (āgacchan) and cannot agree with the plural subject (that would be āgacchantaḥ) · settled as imperfect 3 pl. (ā + agacchan), as in units.
+- gloss समहोदयाः, महोदयश्च · morph · major · "one of Vasiṣṭha's sons": not in the text; śl. 15 (vāsiṣṭhāḥ … sa-mahodayāḥ, 'the Vāsiṣṭhas with Mahodaya') sets him beside the sons · "name of a seer"; the name's meaning kept once, hedged ("looks like mahā-udaya, 'great rise, prosperity'"), since the analysis is transparent.
+- gloss गुरुशापकृतं · morph · major · kṛta labelled acc. sg. n.; rūpam is the subject of vartate · nom. sg. n.; "the guru's" made "a guru's" (number is open, see pass 1).
+- gloss भोक्तारो · morph · minor · gave only the agent noun · adds that the same form is the periphrastic future 3 pl., as the śl. 13 note says.
+- gloss सुरर्षयः · morph · minor · "god-seers" only · "gods and seers, or divine seers", as in units.
+- gloss एतद्वचननैष्ठुर्यमूचुः · reading/morph · minor · etad taken as a compound member ("the harshness of these words"), units take it as a separate word agreeing with naiṣṭhuryam ("this word-harshness") · reading etat vacana-naiṣṭhuryam; etad acc. sg. n., sandhi -t + v- → -d v-.
+- gloss दूषयन्त्यदुष्टं, ह्यदूषयत्, दूषितः · lemma · minor · "dūṣ" is the causative stem, not the root · duṣ (the gloss already says causative; units say "causative of duṣ"). दुर्बुद्धिर्मामदूष्यं: adūṣya "gerundive of dūṣ" → "gerundive of the causative of duṣ".
+- gloss सप्तजातिशतान्येव · lemma · style · sapta → saptan (dictionary stem; as in most earlier parts).
+- gloss मुष्टिका · gloss · minor · "'fist-men'" was an unsupported etymology · "name of a degraded people".
+- gloss एतावदुक्त्वा, यदन्यो · gloss · style · sandhi "-t + u- joined" was not the rule · "-t before a vowel → -d" (also added for yad anyaḥ).
+- unit 11 (śl. 11) · n · minor · imperfect āgacchan asserted without saying why not the participle · added "(ā + agacchan; it cannot be the participle, which would have to be plural, āgacchantaḥ)"; added the hedged meaning of the name Mahodaya.
+
+Considered and refused:
+- Mahodaya's identity: the text says only that he stayed away (śl. 11), spoke with the Vāsiṣṭhas (śl. 15) and is cursed separately (śl. 20); "a seer who sided with Vasiṣṭha's sons" in the śl. 11 note is all the text supports. Kept.
+- gloss वासिष्ठं: nom. sg. n. is right (vāsiṣṭhaṃ … śatam is the subject of āha in the relative clause). Kept.
+- gloss हविस्तस्य nom./acc.: left general, since bhoktāraḥ can be read either way. Kept.
+- gloss निर्वृतः lemma nir-vṛ: the dictionary sets nirvṛta under nir-vṛ. Kept.
+- units, fresh read: l/i/n agree throughout; śl. 13 rājarṣi reference to sarga 57 checked (the title is given there). No further change.

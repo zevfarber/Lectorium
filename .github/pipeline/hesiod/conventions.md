@@ -251,6 +251,65 @@ Check each against memory of the well-known modern versions for verbatim echo, a
 | ἔρυτ’ (Echidna, Th. 304) | "kept guard" | "kept guard" (+ note: or "was held fast", from εἴρυμαι) | "lurked", "was confined"; the Iliad's ἔρυτο "guarded" (5.23) |
 | ἀγήραος ἤματα πάντα (Th. 305) | "ageless for all her days" | same | "forever", "unageing"; ἀγήρως "ageless" and ἤματα πάντα "for all my days" (Iliad 8.539) |
 
+### hesiod-004 (Th. 306–403)
+
+| Greek | `l` | `i` | avoided on purpose |
+|---|---|---|---|
+| Τυφάων (Th. 306) | "Typhaon" | same (+ note: a form of Typhoeus) | "Typhon", "Typhoeus" (the edition's form here is Τυφάων; Th. 821 has Τυφωεύς) |
+| ἄνομος (Th. 307) | "without law" | "knowing no law" | "lawless" (kept for ἀθέμιστος, hesiod-003's Δυσνομίη row), "unruly"; νόμος keeps hesiod-005's "law" |
+| ὑποδμηθεῖσα (a female yielding to a male, Th. 327, 374) | "subdued" (to X / in the love of X) | "yielding" (to X / in love to X) | "mated with", "tamed by", "overpowered"; ὑποδάμνημι "subdue under", δαμάζω keeping the table's "subdue"; the note says the verb is of a female yielding |
+| ἀμήχανον (as a noun, Cerberus, Th. 310) | "one past all dealing with" | "one impossible to deal with" | follows hesiod-003's πέλωρον ἀμήχανον (Th. 295) without the noun |
+| οὔ τι φατειός (Th. 310) | "not at all to be spoken of" | "not to be spoken of" | "unspeakable" (turned down for οὐκ ὀνομαστοί, hesiod-002), "ineffable", "unutterable" |
+| Κέρβερος · Ἀίδεω κύων χαλκεόφωνος · πεντηκοντακέφαλος (Th. 311–312) | "Cerberus" · "the dog of Hades, bronze-voiced" · "fifty-headed" | "Cerberus" · "the bronze-voiced dog of Hades" · "fifty-headed" | "Kerberos", "Hell-hound", "brazen-voiced"; χαλκεόφωνος keeps the Iliad's "bronze-voiced" (Stentor, 5.785) |
+| Ὕδρη Λερναίη (Th. 313–314) | "the Hydra … of Lerna" | "the Hydra of Lerna" | "the Lernaean Hydra" (a set English phrase), "the Water-snake" (the note gives the meaning) |
+| ἄπλητον κοτέουσα (Th. 315) | "an unapproachable grudge bearing" | "bearing an unapproachable grudge" | "terribly angry", "with implacable hatred"; ἄπλητος keeps hesiod-002's "unapproachable" (Th. 153) and κοτέω the Iliad's "bear a grudge" (1.181) |
+| Ἀμφιτρυωνιάδης (Heracles, Th. 317) | "the son-of-Amphitryon" | "the son of Amphitryon" | "Amphitryoniades"; a patronymic like Ἰαπετιονίδης (hesiod-006) |
+| ἀρηίφιλος Ἰόλαος (Th. 317) | "Ares-loved Iolaus" | "Iolaus, dear to Ares" | the Iliad table's ἀρηΐφιλος (2.778), unchanged |
+| Ἀθηναίη ἀγελείη (Th. 318) | "Athena the spoil-driver" | "Athena, the driver of spoil" | the Iliad table's row (5.765), unchanged; the note says the sense is not certain |
+| ἀμαιμάκετον πῦρ (Th. 319) | "huge fire" | "huge fire" (+ note: meaning not known) | "irresistible", "raging", "unquenchable"; the Iliad table's ἀμαιμάκετος "huge" (6.179, 14.311) |
+| Φίξ ὀλοή · Καδμεῖοι (Th. 326) | "the baneful Phix" · "the Cadmeans" | same (+ note: the Sphinx; the Thebans) | "the Sphinx" (the edition's Boeotian form is kept), "deadly"; ὀλοός keeps hesiod-003's "baneful"; Καδμεῖοι the Iliad's "Cadmeans" (4.388) |
+| Νεμειαῖος λέων (Th. 327) | "the Nemean lion" | same | "the lion of Nemea" |
+| γουνοῖσιν … Νεμείης (Th. 329) | "on the rich ground of Nemea" | same (+ note: sense of γουνός uncertain) | "the hills of Nemea", "the uplands" (each picks one guess); the Iliad table's γουνῷ ἀλωῆς "on the rich ground" (9.534) |
+| ἐλεφαίρετο (of the lion, Th. 330) | "was ravaging" | "ravaged" (+ note: elsewhere "cheat"; sense here not certain) | "was cheating" (the Iliad's ἐλεφηράμενος, 23.388, which does not suit a lion), "preyed on", "deluded" |
+| ἲς βίης Ἡρακληείης (Th. 332) | "the force of the might of Heracles" | same | "mighty Heracles" (erases the periphrasis), "Heracles’ strength", "the strength of the might of Heracles" in `i` (the draft; with "subdued him" it was close to a published version's clause); ἲς keeps the Odyssey's `l` "force" (11.393) in both layers; decided at review, βίη Ἡρακληείη the Iliad's "the might of Heracles" (2.658) |
+| Ποταμοί (gods, Th. 337, 348) · ποταμοί (Th. 367) | "the Rivers" · "rivers" | same | the edition's capital is followed |
+| River names (Th. 338–345) | "Nile", "Alpheus", "Eridanus", "Strymon", "Maeander", "Ister", "Phasis", "Rhesus", "Achelous", "Nessus", "Rhodius", "Haliacmon", "Heptaporus", "Granicus", "Aesepus", "Simois", "Peneus", "Hermus", "Caicus", "Sangarius", "Ladon", "Parthenius", "Evenus", "Ardescus", "Scamander" | the same, with "the" before the unqualified names, as the Iliad's `i` at 12.20–22 | "Danube" for Ister (the note says so), "Grenicus" (the edition's Γρήνικος; the Iliad ships "Granicus"), "Simoeis", "Acheloüs" |
+| καλλιρέεθρος (Ister, Th. 339) | "fair-streamed" | "fair-streamed" | "fair-flowing" (kept for ἐυρρείτης, the Iliad's ἐϋρρείτης, and καλλίρροος), "beautifully flowing"; καλλι- "fair" + ῥέεθρον "stream" |
+| θεῖος (of a river, θεῖον Σιμοῦντα, θεῖον Σκάμανδρον, Th. 342, 345) | "divine" | "divine" | "heavenly" (kept for δῖος, as the Iliad's δῖος Σκάμανδρος "heavenly Scamander", 12.21) |
+| κουρίζουσι (transitive, Th. 347) | "rear … in their youth" | "bring up young men" (ἄνδρας as object) | "nurse", "raise boys to manhood"; the Odyssey's intransitive κουρίζων "as a youth" (22.185) does not fit a transitive use |
+| Oceanid names (Th. 349–361) | Latinised familiar forms: "Peitho", "Admete", "Ianthe", "Electra", "Doris", "Prymno", "Urania", "Hippo", "Clymene", "Rhodea", "Callirrhoe", "Zeuxo", "Clytia", "Idyia", "Pasithoe", "Plexaura", "Galaxaura", "Dione", "Melobosis", "Phoe", "Polydora", "Cerceis", "Pluto", "Perseis", "Ianeira", "Acaste", "Xanthe", "Petraea", "Menestho", "Europa", "Metis", "Eurynome", "Telesto", "Chryseis", "Asia", "Calypso", "Eudore", "Tyche", "Amphiro", "Ocyrhoe", "Styx" | same | translated names ("Persuasion", "Fortune"…): the note gives the meanings, as hesiod-003 for the Nereids; "Eudore" as hesiod-003's Nereid Εὐδώρη, "Polydora" and "Ianeira" as the Iliad ships them (16.175, 18.47); "Callirrhoe" as hesiod-003; Φόη is kept as printed, "Phoe" (the draft read Θόη "Thoe": a doubtful correction of a name in a list, refused under README rule 5b; the note says Θόη may be meant); Κροκοπεπλος is read as the epithet κροκόπεπλος, the dropped accent corrected and the capital noted; decided at review |
+| θεοειδής (of a goddess, Th. 350) | "godlike in form" | same | the Iliad table's θεοειδής (2.862), unchanged |
+| ἱμερόεσσα Καλυψώ (Th. 359) | "Calypso, full of longing" | same | "lovely Calypso" (ἱμερόεις keeps the table's "full of longing", "lovely" being ἐρατός's) |
+| Τελεστὼ κροκόπεπλος (Th. 358) | "Telesto, saffron-robed" | "saffron-robed Telesto" | "yellow-robed"; κροκόπεπλος as hesiod-003 (Enyo, Th. 273) |
+| προφερεστάτη … ἁπασέων (Th. 361) | "the foremost of all" | "the foremost of them all" | "the most excellent", "the eldest"; the Odyssey's προφερέστατος "the foremost" (8.128) |
+| τανύσφυροι Ὠκεανῖναι (Th. 364) | "the slender-ankled daughters-of-Oceanus" | "slender-ankled daughters of Oceanus" | "fair-ankled" (καλλίσφυρος), "well-ankled" (ἐύσφυρος), "long-ankled" (literal but not English), "Oceanids" (kept for the note); "slender-ankled" was turned down for ἐύσφυρος only to keep it apart from this word; Ὠκεανίνη keeps hesiod-006's "daughter-of-Oceanus" |
+| θεάων ἀγλαὰ τέκνα (Th. 366) | "splendid children of goddesses" | same | "glorious offspring", "bright daughters"; ἀγλαὰ τέκνα keeps the Iliad's "splendid children" (2.871) |
+| καναχηδὰ ῥέοντες (Th. 367) | "flowing with a din" | "that flow with a loud din" | "with a clang" (καναχή of metal in the Iliad, 16.104–105, which does not suit water), "noisily", "roaring", "babbling" |
+| πότνια Τηθύς (Th. 368) | "lady Tethys" | same | "queenly Tethys"; πότνια "lady" as the table |
+| οἳ περιναιετάουσι(ν) / περιναιετάωσιν (Th. 370) | "as many as dwell around" | "those who dwell around them" | "the neighbours", "the people who live nearby"; the Odyssey's περιναιετάουσιν "who dwell around" (odyssey-005, odyssey-038) |
+| Ἠέλιος μέγας · λαμπρὴ Σελήνη (Th. 371, = Th. 19) | "the great Sun" · "the bright Moon" | same | follows hesiod-001's English for Th. 19 |
+| ἐπιχθόνιοι (persons, Th. 372) | "those upon the earth" | "those who live on earth" | "mortals" (kept for βροτοί), "earth-dwellers"; the Iliad table's ἐπιχθονίων (24.220) |
+| Ἀστραῖος μέγας · Πάλλας · Πέρσης (Th. 376–377) | "great Astraeus" · "Pallas" · "Perses" | same | "Astraios"; the note says this Perses is not the brother of the Works and Days |
+| ἰδμοσύναι (Th. 377) | "knowledge" | "knowledge" | "skill", "wisdom", "cleverness"; from the stem of οἶδα |
+| ἄνεμοι καρτερόθυμοι (Th. 378) | "the winds, strong-hearted" | "the strong-hearted winds" | the Iliad's καρτερόθυμος "strong-hearted" (5.277), unchanged |
+| ἀργέστης Ζέφυρος · Βορέης αἰψηροκέλευθος · Νότος (persons, Th. 379–380) | "bright west wind" · "north wind, quick-pathed" · "south wind" | "the bright west wind" · "the quick-pathed north wind" · "the south wind" | "Zephyrus", "Boreas", "Notus" (the tables' English names of the winds are kept for the gods, in lower case here only because validate_hesiod.py reads "West" as a translator's name: QUESTIONS.md); ἀργέστης keeps the Iliad's "bright" (11.306, + note: meaning not known); αἰψηροκέλευθος "quick-pathed" (αἰψηρός "quick" + κέλευθος "path"), "swift" being kept for ὠκύς and θοός |
+| ἐν φιλότητι θεὰ θεῷ εὐνηθεῖσα (Th. 380) | "in love, goddess with god, having lain" | "lying in love, goddess with god" | "a goddess bedded with a god"; εὐνηθεῖσα keeps the Iliad's "having lain with" (2.821) |
+| Ἠριγένεια (alone, as Dawn's name, Th. 381) | "the Early-born" | "the Early-born" | "Erigeneia", "Dawn" (the note says who she is); the tables' ἠριγένεια "early-born", capitalised as a name |
+| ἀστὴρ Ἑωσφόρος (Th. 381) | "the star Eosphorus" | same (+ note: "Dawn-bringer", the morning star) | "the Morning Star", "Phosphorus", "Lucifer" |
+| ἄστρα λαμπετόωντα (Th. 382) | "the blazing stars" | same | "shining" (kept for λάμπομαι, hesiod-002), "gleaming" (γλαυκῶπις), "glittering"; follows hesiod-002's ἄστρα … λαμπετόωντα "the stars blazing" (Th. 110) |
+| τά τ’ οὐρανὸς ἐστεφάνωται (Th. 382) | "with which the heaven is wreathed" | same | "crowned", "with which heaven is wreathed" (the draft: it dropped the Iliad's article as if this were the god Οὐρανός, but the word is lower case, the sky); the Iliad's English for 18.485 unchanged; decided at review |
+| Ζῆλος · Νίκη καλλίσφυρος · Κράτος · Βίη (persons, Th. 384–385) | "Rivalry" · "fair-ankled Victory" · "Strength" · "Might" | same | "Zelus", "Nike", "Kratos", "Bia", "Emulation", "Zeal", "Envy" (ζῆλος is the zeal to match another, not grudging), "Power" (kept for σθένος), "Force" (kept for ἶφι); κράτος "strength" and βίη "might" as the house tables |
+| ἀριδείκετα τέκνα (Th. 385) | "most conspicuous children" | "most distinguished children" | the Iliad table's ἀριδείκετος (8.382), unchanged |
+| Ζεὺς βαρύκτυπος (Th. 388) | "deep-thundering Zeus" | same | "loud-thundering" (kept for ἐρίκτυπος, hesiod-005), "high-thundering" (kept for ὑψιβρεμέτης), "heavy-thundering", "loud-crashing" (ἐρίγδουπος); βαρύς "heavy, deep" + κτυπέω "thunder" |
+| Στὺξ ἄφθιτος (Ὠκεανίνη) (Th. 389, 397) | "unfailing Styx" / "Styx, the unfailing daughter-of-Oceanus" | "unfailing Styx" / "Styx, the unfailing daughter of Oceanus" | "imperishable", "undying" (the tables keep these off ἄφθιτος, Iliad 2.46) |
+| γέρας · τιμή · ἄτιμος · ἀγέραστος (Th. 393–396) | "prize" · "honour" · "dishonoured" · "prizeless" | "prize of honour" · "honour" · "dishonoured" · "left without a prize of honour" | "privilege", "office", "rank"; the Iliad table's γέρας (1.118), ἀγέραστος (1.119), ἄτιμος (16.431), τιμή (9.605) |
+| ἀπορραίσειν (Th. 393) | "would … strip" | "would strip … of" | "rob", "deprive"; the Odyssey's ἀπορραίσει "shall strip away" (odyssey-004, the unit at 1.403) |
+| ἐπιβησέμεν (causative, τιμῆς καὶ γεράων, Th. 396) | "would set upon" | "would raise to" | "would restore", "would grant"; ἐπιβαίνω causative "make to go upon" |
+| ἧ θέμις ἐστίν (Th. 396) | "as is the custom" | same | the Iliad table's ἣ θέμις ἐστί (2.73), unchanged; the digital text's ἧ is a misprint for ᾗ (dropped iota subscript), said in the note |
+| μέγας ὅρκος θεῶν (Styx, Th. 400) | "the great oath of the gods" | same | "solemn" (kept for καρτερὸς ὅρκος), "mighty"; the Iliad's μέγαν ὅρκον "a great oath" |
+| μεταναιέται (Th. 401) | "fellow-dwellers" | "to dwell with him" | "housemates", "companions", "co-residents"; μετά "with" + ναίω "dwell" |
+| μέγα κρατεῖ ἠδὲ ἀνάσσει (Th. 403) | "greatly rules and is lord" | "rules mightily and is lord" | "reigns", "is king"; follows the Iliad's μέγα κρατέων ἤνασσε (16.172) "greatly ruling, was lord" / "ruling mightily, was lord" |
+
 ### hesiod-005 (Th. 404–506)
 
 | Greek | `l` | `i` | avoided on purpose |

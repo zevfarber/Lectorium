@@ -1,7 +1,7 @@
 # Draft packet — ramayana-096: Rāma accepts exile and goes to his mother (Ayodhyākāṇḍa 19; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-174 novel tokens (novel-forms.json), 136 known (known-forms.json — reuse their readings and glosses).
+169 novel tokens (novel-forms.json), 141 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

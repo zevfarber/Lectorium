@@ -86,3 +86,8 @@ zooms on the spots named below; second pass on the doubtful spots. check_est OK 
 ## Unsure readings
 - None of substance. Only the gutter-cut initial akṣaras on n0128 (see Numbering; 30 ऋ and 34 न the least visible)
   and the clipped verse numbers on n0127/n0129.
+
+## Correction (review, pass 1)
+- Footnote n0127 १ (5 स्वमित्रोपि): the paraphrase above ("even one's own friend, (and) all the more an enemy") is
+  wrong. स्वमित्रोपि सुतरां शत्रुरपि = "svamitraḥ api: even one who is thoroughly an enemy", i.e. the editor divides
+  su-amitra (su + amitra, u → v before a = svamitra), glossing su- by सुतरां and amitra by शत्रुः. Text unaffected.

@@ -23,3 +23,32 @@ Considered and refused:
 - 12 Kaikayī: consistent with published 001, 086 (by-form, not a misprint). 17 मूर्च्छित spelling note: accurate. 34 visarjayitvā "-tvā with a prefix, an epic liberty": accurate, kept.
 - Cross-references checked: 095 ślokas 8, 29, 37, 41 (śl. 1, 2, 3, 5 notes); Ayodhyākāṇḍa 1 (078) for Bharata at his uncle's; all correct.
 - All other grammatical labels (perfects, imperfects, optatives, gerundives, participles, bahuvrīhis 9, 10, 18, 19, 20, 28, 30, 37, 39) checked: correct.
+
+## Pass 2
+- gloss विलम्बनम् · gloss · major · labelled nom. sg. n., but it is the object of manye with kṣamam predicative (the note and the क्षमं broaden both say so) · now acc. sg. n., object of a verb of thinking with a predicate adjective.
+- gloss किंचिदाशंससे (24), किंचिदाकारमानने (36) · kiṃcit · major · labelled "acc. sg. m." to agree with guṇam/ākāram; kiṃcit is a neuter form and cannot be masculine · now "any, at all (the neuter kiṃcit used as an indeclinable beside a masculine noun)".
+- gloss वसुधासक्तनयनो · reading/morph · minor · reading vasudhā-sakta (sañj) disagreed with the note (vasudhā-āsakta, ā-sañj) · gloss aligned to the note: vasudhā-āsakta-nayanaḥ, -ā + ā- → -ā-, lemma ā-sañj.
+- gloss यथापुरमरिंदमः · lemma · minor · lemma pura ("city") for the adverb purā; ari "takes an inserted -m-" contradicted the note (acc. arim kept inside the compound) · lemma purā, adverbial compound explained; ari gloss aligned with the note.
+- gloss तदप्रियमनार्याया, कैकेय्याश्चाप्यनार्याया · lemma · minor · feminine anāryā given as lemma · base stem anārya; form named as gen. sg. f. anāryāyāḥ.
+- gloss अनुक्तोऽप्यत्रभवता · lemma · minor · participle given as lemma an-ukta · root lemma an-vac, ukta named as the past participle of vac.
+- gloss उचितं · lemma · minor · participle ucita as lemma · root uc.
+- gloss बाष्पपरिपूर्णाक्षः · lemma · minor · lemma akṣa, while the note (rightly) derives it from akṣi; paripūrṇa's -a + a- sandhi not given · lemma akṣi ("-akṣa at the end of a bahuvrīhi"); sandhi added on paripūrṇa.
+- gloss हेमभूषिते · lemma · minor · hema is not the dictionary stem · heman (hema- as first member).
+- gloss संमानयञ्जनम् · lemma · minor · sam-mān disagreed with the note (sam-man) · sam-man (causative stem mānaya-).
+- gloss आभिषेचनिकं · gloss · minor · "from abhiṣeka" disagreed with the note and the form · "from abhiṣecana, with vṛddhi".
+- gloss शोकपरिप्लुतः · gloss · minor · typo pariplyuta · paripluta.
+- __broaden__ नियुज्यमानो, सर्वो · minor · the known glosses tie -aḥ → -o to a following r-; here it stands before v- and h- · general lines added: before any voiced consonant.
+- __broaden__ जगाम · minor · known gloss lacked the use with an abstract accusative (vikriyāṃ jagāma, 40) · "also … 'came into, fell into (a state)'".
+- __broaden__ तद्वाक्यं · minor · known gloss pinned "here 'his'"; here tad is plain 'that' beside tasya · general line added.
+- __broaden__ चतुर्दश, क्षमं · style · wording pinned to this line ("agreeing with samāḥ", "predicate of 'I consider'") · made general.
+- gloss पुनर्मनुजेन्द्रेण, प्रियकामार्थं, सर्वलोकातिगस्येव · sandhi · style · sandhi rules sat on the following member instead of the one whose final changes · moved to manuja, kāma, loka and ati-ga.
+- gloss चानुनयाम्यहम्, महास्वनम् · style · -i + a- → -ya- missing on anunayāmi; gender missing on svanam · added.
+- 29 · n · style · suhṛt-jana against the gloss's suhṛd- · suhṛd-jana.
+
+Considered and refused:
+- All other known tokens (packet) checked against their use here: case/sense covered by the existing gloss or by a broaden already drafted (मानसं, समा, यच्च, पितरि, भवत्या, सत्यवादिनः kept). प्रदक्षिणम् with two objects of different gender: the "adverbial acc. sg. n." already covers it. यथा (22, 'namely'): 'as' covers it.
+- समा broaden: -āḥ loses its visarga before v- (voiced): correct.
+- मन्युरेषोपनीयताम्, राज्यनाशोपकर्षति: "printed upa-" wording kept; it states plainly how the print reads without the avagraha, as the notes do.
+- केवलं "acc. sg. m. · also adverb": both constructions possible here; kept.
+- मातुरप्रियशंसिवान्: lemma śaṃs with the perfect-participle ending noted; agrees with the note. Kept.
+- Units re-read: l/i/n agree with the gloss elsewhere; vaṃśastha scheme in 40 correct; śloka 1 note on sarga 18's close checked against published 095 (vivyathe … rājā): correct.

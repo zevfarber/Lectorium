@@ -78,3 +78,7 @@ resolution, with 2–3× zooms on the spots below (second pass). check_est OK (5
 ## Unsure readings
 - None of substance. Only the gutter-cut initial akṣaras of 25–28 (read from remains, see Numbering) and the
   inferred numbers 53–55.
+
+## Correction (review, pass 1)
+- Metre of 55 is aparavaktra, not puṣpitāgrā: odd pādas ⏑⏑⏑⏑⏑⏑–⏑–⏑– (11 syllables), even pādas ⏑⏑⏑⏑–⏑⏑–⏑–⏑– (12), scanned
+  syllable by syllable in all four pādas. Text unaffected.

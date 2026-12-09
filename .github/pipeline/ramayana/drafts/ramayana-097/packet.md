@@ -1,7 +1,7 @@
 # Draft packet — ramayana-097: Kausalyā's lament (Ayodhyākāṇḍa 20; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-243 novel tokens (novel-forms.json), 186 known (known-forms.json — reuse their readings and glosses).
+241 novel tokens (novel-forms.json), 188 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

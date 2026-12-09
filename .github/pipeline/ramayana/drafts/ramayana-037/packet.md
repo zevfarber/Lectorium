@@ -1,7 +1,7 @@
 # Draft packet — ramayana-037: The birth of Kārttikeya (Bālakāṇḍa 37; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-159 novel tokens (novel-forms.json), 90 known (known-forms.json — reuse their readings and glosses).
+153 novel tokens (novel-forms.json), 97 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 
@@ -109,7 +109,7 @@ Model of shape and register: ramayana-002.json (the pilot). Conventions: convent
 पुत्रस्त्रैलोक्यविख्यातो भविष्यति न संशयः
 
 [śloka 27]
-तेषां तद्वचनं श्रुत्वा स्कन्नं गर्भपरिस्रवे
+तेषां तद्ववचनं श्रुत्वा स्कन्नं गर्भपरिस्रवे
 स्नापयन्परया लक्ष्म्या दीप्यमानं यथानलम्
 
 [śloka 28]

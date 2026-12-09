@@ -1,0 +1,68 @@
+# raziel-226: scan p. 46 lines 1-7 (fol. 23b). Heading 'Water': Sefer Yetsirah on mem and water; God carved the four winds from the breath of His holy spirit, like a glassblower blowing through an iron pipe; He made the Throne and the hosts of the height from the boundless waters, not from His great fire, lest they be equal to Him.
+EMEND = []
+U = [
+# 1
+("מים: מ׳ במים וקשר לו קשר וכו׳.",
+ "מַיִם מֵם בַּמַּיִם וְקָשַׁר לוֹ כֶּתֶר וְכוּלֵי",
+ "Mayim: mem ba-mayim ve-kashar lo keter vekhule.",
+ "Water: mem in the water, and He bound to it a crown, etc.",
+ "Water. 'He made the letter mem king over water, and bound a crown to it', and so on.",
+ "In the print מים stands as a heading in the margin. The quotation is from Sefer Yetsirah 3, where the three mother letters alef, mem and shin stand for air, water and fire; the print has קשר, 'a knot', for the formula's כתר, 'a crown', as elsewhere in this book; we read כתר.",
+ {"p": True}),
+# 2
+("בספר היצירה: הוציא הקב״ה רוח מרוח קדשו, וחקק וחצב באותו הרוח, שנפח שיצר בו ד׳ רוחות העולם, ורוח בכל אחד.",
+ "בְּסֵפֶר הַיְצִירָה הוֹצִיא הַקָּדוֹשׁ-בָּרוּךְ-הוּא רוּחַ מֵרוּחַ קָדְשׁוֹ וְחָקַק וְחָצַב בְּאוֹתוֹ הָרוּחַ שֶׁנָּפַח שֶׁיָּצַר בּוֹ אַרְבַּע רוּחוֹת הָעוֹלָם וְרוּחַ בְּכָל אֶחָד",
+ "Be-sefer ha-yetsira: hotsi ha-kadosh-barukh-hu ruach me-ruach kodsho, ve-chakak ve-chatsav be-oto ha-ruach, she-nafach she-yatsar bo arba ruchot ha-olam, ve-ruach be-khol echad.",
+ "In the Book of Formation: the Holy One, blessed be He, brought out breath from His holy spirit, and engraved and hewed with that breath that He blew, that He formed with it the four winds of the world, and breath in each one.",
+ "In the Book of Formation: the Holy One drew out breath from His holy spirit, and with that breath He blew He engraved and hewed, forming from it the four winds of the world, with breath in each.",
+ "Compare Sefer Yetsirah 1:9-10: 'breath from breath', engraving and hewing. Ruach means breath, spirit, wind and direction at once.",
+ {}),
+# 3
+("אחר להבדיל: אומן כמי שעושה כלי זכוכית, לוקח כלי ברזל נקוב מקצה אל קצה, ולוקח מן הזכוכית מכור הכבשן,",
+ "אַחֵר לְהַבְדִּיל אֻמָּן כְּמִי שֶׁעוֹשֶׂה כְּלֵי זְכוּכִית לוֹקֵחַ כְּלִי בַרְזֶל נָקוּב מִקָּצֶה אֶל קָצֶה וְלוֹקֵחַ מִן הַזְּכוּכִית מִכּוּר הַכִּבְשָׁן",
+ "Acher le-havdil: umman ke-mi she-ose kelei zekhukhit, loke'ach keli varzel nakuv mi-katse el katse, ve-loke'ach min ha-zekhukhit mi-kur ha-kivshan,",
+ "Another, to make the distinction: a craftsman, like one who makes glass vessels, takes an iron tool pierced from end to end, and takes some of the glass from the crucible of the furnace,",
+ "Another comparison, with all due distinction: a craftsman who makes glassware takes an iron pipe bored through from end to end, and takes some glass from the crucible of the furnace,",
+ "Le-havdil, 'to make the distinction', marks a comparison between the holy and the everyday.",
+ {}),
+# 4
+("ונותן קצה הכלי בפיו, את כל הקצה מכלי ההוא הנכנס בפיו, נופח ברוח פיו,",
+ "וְנוֹתֵן קְצֵה הַכְּלִי בְּפִיו אֶת כָּל הַקָּצֶה מִכְּלִי הַהוּא הַנִּכְנָס בְּפִיו נוֹפֵחַ בְּרוּחַ פִּיו",
+ "Ve-noten ketse ha-keli be-fiv, et kol ha-katse mi-keli ha-hu ha-nikhnas be-fiv, nofe'ach be-ruach piv,",
+ "and puts the end of the tool in his mouth, the whole end of that tool that goes into his mouth, blows with the breath of his mouth,",
+ "puts the end of the pipe in his mouth and blows with the breath of his mouth,",
+ "",
+ {}),
+# 5
+("והרוח עובר מתוך הכלי נקוב ומגיע ער הזכוכית הדבוקי׳ בקצה הכלי הנקוב,",
+ "וְהָרוּחַ עוֹבֵר מִתּוֹךְ הַכְּלִי נָקוּב וּמַגִּיעַ עַד הַזְּכוּכִית הַדְּבוּקָה בִּקְצֵה הַכְּלִי הַנָּקוּב",
+ "Ve-ha-ruach over mi-tokh ha-keli nakuv u-maggia ad ha-zekhukhit ha-devuka bi-ktse ha-keli ha-nakuv,",
+ "and the breath passes through the inside of the pierced tool and reaches the glass that is stuck at the end of the pierced tool,",
+ "and the breath passes down the pipe and reaches the glass stuck on its far end,",
+ "The print has ער; we read עד, 'up to' (ר printed for ד).",
+ {}),
+# 6
+("והרוח רוח פיו שנפח בזכוכית המותכת, ונעשה כלי קטן או גדול, ארוך או קצור, או רחב, או מרי פאות, בכחו מזער;",
+ "וְהָרוּחַ רוּחַ פִּיו שֶׁנָּפַח בַּזְּכוּכִית הַמֻּתֶּכֶת וְנַעֲשֶׂה כְּלִי קָטָן אוֹ גָדוֹל אָרֹךְ אוֹ קָצוּר אוֹ רָחָב אוֹ מִדֵּי פֵאוֹת בְּכֹחוֹ מִזְעָר",
+ "Ve-ha-ruach ruach piv she-nafach ba-zekhukhit ha-mutekhet, ve-na'ase keli katan o gadol, arokh o katsur, o rachav, o middei pe'ot, be-kocho miz'ar;",
+ "and the breath, the breath of his mouth that he blew into the molten glass, and a vessel is made, small or large, long or short, or wide, or with measured sides, by his little strength;",
+ "and the breath he blows into the molten glass makes a vessel, small or large, long or short, wide or many-sided, by his own small strength.",
+ "The print has מרי; we read מדי, 'measures of' (ר printed for ד), but we cannot read 'or with measured sides' with confidence.",
+ {}),
+# 7
+("כ״ש האל הגדול הגבור והנורא, כשהוציא רוחו במחת חללו של עולם, והוציא מים מן לחלוחו הרב לאין שעור, וחצב וחקק כסא הכבוד וכל צבא מרום.",
+ "כָּל-שֶׁכֵּן הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא כְּשֶׁהוֹצִיא רוּחוֹ בְּמֶתַח חֲלָלוֹ שֶׁל עוֹלָם וְהוֹצִיא מַיִם מִן לַחְלוּחוֹ הָרַב לְאֵין שִׁעוּר וְחָצַב וְחָקַק כִּסֵּא הַכָּבוֹד וְכָל צְבָא מָרוֹם",
+ "Kol-she-ken ha-el ha-gadol ha-gibbor ve-ha-nora, ke-she-hotsi rucho be-metach chalalo shel olam, ve-hotsi mayim min lachlucho ha-rav le-ein shi'ur, ve-chatsav ve-chakak kisse ha-kavod ve-khol tseva marom.",
+ "All the more so the great, mighty and awesome God, when He brought out His breath in the stretch of the hollow of the world, and brought out water from His great moisture without measure, and hewed and engraved the Throne of Glory and all the host of the height.",
+ "How much more so the great, mighty and awesome God, when He breathed out His breath across the empty space of the world, drew out water from His boundless moisture, and hewed and carved the Throne of Glory and all the host on high.",
+ "We cannot read במחת with confidence; we take it as 'in the stretch of'. 'The great, mighty and awesome God' is Deuteronomy 10:17.",
+ {}),
+# 8
+("ולא רצה הקב״ה לעשותם מהאש הגדולה, פן ישווה לו, שהוא אש אוכלת אש; ולקח מים אש ורוח, וברא משרתיו.",
+ "וְלֹא רָצָה הַקָּדוֹשׁ-בָּרוּךְ-הוּא לַעֲשׂוֹתָם מֵהָאֵשׁ הַגְּדוֹלָה פֶּן יִשְׁתַּוֶּה לוֹ שֶׁהוּא אֵשׁ אוֹכֶלֶת אֵשׁ וְלָקַח מַיִם אֵשׁ וְרוּחַ וּבָרָא מְשָׁרְתָיו",
+ "Ve-lo ratsa ha-kadosh-barukh-hu la'asotam me-ha-esh ha-gedola, pen yishtavve lo, she-hu esh okhelet esh; ve-lakach mayim esh ve-ruach, u-vara meshartav.",
+ "And the Holy One, blessed be He, did not want to make them from the great fire, lest it be equal to Him, for He is a fire consuming fire; and He took water, fire and wind, and created His servants.",
+ "But the Holy One did not wish to make them from His great fire, lest they be like Him, for He is a fire that consumes fire; so He took water, fire and wind and created His ministering angels.",
+ "'A fire consuming fire' is from Yoma 21b. Psalm 104:4 'who makes winds His messengers, flaming fire His servants' lies behind 'His servants'.",
+ {}),
+]

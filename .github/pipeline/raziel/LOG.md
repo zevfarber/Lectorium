@@ -158,3 +158,4 @@
 2026-12-09 raziel-156 (scan p. 38 lines 31-34, fol. 19b): 4 units, 61 words; raziel-156 published in-session Raziel-157 starts חלון א׳ יש באמצע הרקיע.
 2026-12-09 raziel-157 (scan p. 38 lines 34-35, fol. 19b): 1 units, 30 words; raziel-157 published in-session Raziel-158 starts line 36 of scan p. 38.
 2026-12-09 raziel-158 (scan p. 38 lines 36-37, fol. 19b): 3 units, 47 words; raziel-158 published in-session Raziel-159 starts line 38 of scan p. 38.
+2026-12-09 raziel-159 (scan p. 38 lines 38-41, fol. 19b): 5 units, 77 words; raziel-159 published in-session Raziel-160 starts ושבעה הם מעדנות כימה.

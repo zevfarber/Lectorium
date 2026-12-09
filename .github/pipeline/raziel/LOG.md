@@ -231,3 +231,4 @@
 2026-12-09 raziel-229 (scan p. 46 lines 20-25, fol. 23b): 7 units, 94 words; 229: God's channel Raziel-230 starts לכן בישעיה פתח.
 2026-12-09 raziel-230 (scan p. 46 lines 25-28, fol. 23b): 5 units, 63 words; 230: order of water, heaven, earth Raziel-231 starts בסדר המזלות.
 2026-12-09 raziel-231 (scan p. 46 lines 28-35, fol. 23b): 10 units, 136 words; 231: signs and elements in order Raziel-232 starts אבל עקר בקהלת.
+2026-12-09 raziel-232 (scan p. 46 lines 35-42, p. 47 line 1, fol. 23b-24a): 8 units, 176 words; 232 published in-session Raziel-233 starts עושה מלאכיו רוחות.

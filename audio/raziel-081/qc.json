@@ -1,0 +1,25 @@
+{
+ "story": "raziel-081",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 4,
+ "generated": "2026-12-09T17:30:52Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.571,
+   "cpc": 0.0559,
+   "heard": "לומר שאין כמור באליונים ותחתונים ובעביר אמצאי.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "לוֹמַר שֶׁאֵין כָּמוֹהוּ בָּעֶלְיוֹנִים וְתַחְתּוֹנִים וּבָאֲוִיר אֶמְצָעִי."
+  }
+ ],
+ "residuePct": 25.0
+}

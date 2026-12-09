@@ -87,3 +87,4 @@
 2026-12-09 raziel-085 (scan p. 31 lines 3-9, fol. 16a): 7 units, 109 words; contents of the 18,000 worlds by quarter, variant list, Ps 68:18 (20,000 less 2,000). Read: ומבין = ומנין. Raziel-086 starts ואחר י״ח אלפי׳ עולמות הללו.
 2026-12-09 raziel-086 (scan p. 31 lines 9-17, fol. 16a): 7 units, 117 words; raziel-086 drafted in-session: rings around the eighteen thousand worlds (p. 31 lines 9-17) Raziel-087 starts ובכל יום ויום הקב״ה רוכב על כרוב.
 2026-12-09 raziel-087 (scan p. 31 lines 17-20, fol. 16a): 6 units, 81 words; raziel-087 drafted in-session: God riding on a cherub (p. 31 lines 17-20) Raziel-088 starts ואותן י״ח עולמות מקום ועד לצדיקים.
+2026-12-09 raziel-088 (scan p. 31 lines 20-22, fol. 16a): 5 units, 49 words; raziel-088 drafted in-session: the 310 worlds (p. 31 lines 20-22) Raziel-089 starts the letter heading ח: דורש בא״ב של ר׳ עקיבא.

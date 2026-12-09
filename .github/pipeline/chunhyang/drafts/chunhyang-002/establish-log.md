@@ -48,3 +48,6 @@ appointed to Namwon · 6 the spring set-piece · 7 Mongnyong introduced; he call
 
 ## Counts
 7 paragraphs, 304 words. Self-check (hooks.check_established): no errors.
+
+## Corrected after review (2026-12-09)
+The reviewer read 0004-L on enlarged crops: col. 4 풀이난구나 (not 풀이닌구나); cols. 6, 8, 11 the print has 회 for 효 (회ᄒᆡᆼ이, 회ᄒᆡᆼ을, 츙회록을; plain 효 elsewhere on the page). Text corrected to the print and re-pinned; mt keeps 효행 / 충효록 with a note.

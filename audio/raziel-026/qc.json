@@ -1,0 +1,25 @@
+{
+ "story": "raziel-026",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 14,
+ "generated": "2026-12-09T15:30:25Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.444,
+   "cpc": 0.0587,
+   "heard": "לכך מקווה ברום 300, מקווה עם הטריה 40 סאים.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "לְכָךְ מִקְוֶה בְּרוּם שָׁלֹשׁ אַמּוֹת, מִקְוֶה גִּימַטְרִיָּא אַרְבָּעִים סְאִים."
+  }
+ ],
+ "residuePct": 7.14
+}

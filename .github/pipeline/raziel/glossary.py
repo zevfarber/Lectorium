@@ -8218,4 +8218,13 @@ G = {
 "והירדן": "וְהַיַּרְדֵּן — and the Jordan (וְ + הַ + יַּרְדֵּן)",
 "גדותיו": "גְּדוֹתָיו — its banks (גְּדוֹת + its)",
 "קציר": "קָצִיר — harvest",
+"מהלכת": "מְהַלֶּכֶת — travels, moves along (Piel participle f. of הלך)",
+"מחצי": "מֵחֲצִי — from half of (מֵ + חֲצִי)",
+"בשע׳": "בִּשְׁעַת — at the time of (shortened for בִּשְׁעַת)",
+"שעת": "שְׁעַת — the time of, the hour of (construct of שָׁעָה)",
+"והחלקי׳": "וְהַחֲלָקִים — and the parts, degrees (shortened for וְהַחֲלָקִים)",
+"כקובע": "כְּקוֹבַע — like a helmet (כְּ + קוֹבַע)",
+"אזל": "אָזַל — went, goes (Aramaic אָזַל)",
+"מנהיגם": "מַנְהִיגָם — leads them, drives them (Hiphil participle of נהג + them)",
+"בחכמתו": "בְּחָכְמָתוֹ — in His wisdom (בְּ + חָכְמָה + His)",
 }

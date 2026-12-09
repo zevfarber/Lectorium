@@ -79,3 +79,4 @@
 2026-12-09 raziel-077 (scan p. 30 lines 15-17, fol. 15b): 2 units, 38 words; angel orders above and below, Ezek 1:24, Isa 24:16, Kedushah. Raziel-078 starts בשעה שאמ׳ הקב״ה ועשו לי מקדש.
 2026-12-09 raziel-078 (scan p. 30 lines 17-24, fol. 15b): 7 units, 131 words; angels protest the sanctuary, Isa 44:23, Job 38:7 (Hullin 91b), Aaron = ranu 256 (checked). Read: בסקים, ברתו (unclear), עור׳. Raziel-079 starts וכנגד אותיות אברהם.
 2026-12-09 raziel-079 (scan p. 30 lines 24-25, fol. 15b): 1 units, 31 words; 72 letters of fathers + tribes + שבטי ישרון (checked), mothers 13 = fathers 13 (checked). Read: גר = גד. Raziel-080 starts מחבק ומנשק דיוקנו של יעקב.
+2026-12-09 raziel-080 (scan p. 30 lines 25-28, fol. 15b): 7 units, 101 words; Jacob's image on the Throne (Heikhalot), gematria טבו אהליך = בכסא 83, לראשי / על איש ימינך / אימצת = ישראל 541 (all checked). Read: ואשיבם (unclear), חוקתיך. Raziel-081 starts ואומר ק׳ק׳ק׳ שלשה פעמים.

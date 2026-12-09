@@ -63,3 +63,4 @@
 2026-12-09 raziel-061 (scan p. 28 lines 29-32, fol. 14b): 3 units, 69 words; Yabbashah and its angel (יובש ה״אל, worn), Exod 14:29, Ps 95:5. Raziel-062 starts למעלה מן היבשה (line 32 of p. 28).
 2026-12-09 raziel-062 (scan p. 28 lines 32-37, fol. 14b): 5 units, 107 words; Arka and Arkael, Jer 10:11, names of the underworld, Gehinnom half fire half hail. Read: ומ׳ (forty?), כחוסה (= כחומה), ותשאול. Raziel-063 starts וכמה נהרי אש (line 37 of p. 28).
 2026-12-09 raziel-063 (scan p. 28 lines 37-41, fol. 14b): 4 units, 103 words; seven chambers of Gehinnom, rivers of fire and hail, scorpions, poison. Read: סרקי׳ (= סדקים), כדר (= כדי), מתיין (= ממיתין?). Raziel-064 starts למעלה מן ארקא (line 41 of p. 28).
+2026-12-09 raziel-064 (scan p. 28 lines 41-42 + p. 29 lines 1-4, fol. 14b-15a): 5 units, 128 words; Tevel and its angel (תב״ל, guess Tavel), 365 strange human kinds, Ps 9:9, 1 Sam 2:8. Raziel-065 starts למעלה מן תבל (line 4 of p. 29).

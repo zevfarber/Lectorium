@@ -9779,4 +9779,11 @@ G = {
 "נפלאותיו": "נִפְלְאוֹתָיו — his wonders",
 "ותגעש": "וַתִּגְעַשׁ — and (the earth) shook; printed a second time in part 235 where Ps 18:8 has ותרעש, and quaked",
 "ויט": "וַיֵּט — and he bent, stretched out",
+"ובאיוב": "וּבְאִיּוֹב — and in Job",
+"חק": "חֹק — he drew (a line, a circle) (Job 26:10)",
+"חוג": "חוּג — a circle",
+"עמדי": "עַמּוּדֵי — the pillars of (printed with a gap, as עם די)",
+"ירופפו": "יְרוֹפָפוּ — tremble, shake (Job 26:11)",
+"שבעננים": "שֶׁבָּעֲנָנִים — what is in the clouds (ש + ב + העננים)",
+"צורר": "צֹרֵר — binds up, wraps (Job 26:8)",
 }

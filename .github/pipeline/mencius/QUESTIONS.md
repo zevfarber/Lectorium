@@ -26,3 +26,8 @@
 ## 2026-12-09 · eighth wave (29–32)
 - 6B.13 多聞識 read shí (reviewer; Zhu Xi marks no reading); 强戰 qiǎng kept to match published 4A.14.
 - 放 and 趨 not in POLY: published parts have unstated occurrences.
+
+## 2026-12-09 · ninth wave (33–34)
+- 7B.19 憎 is read as 增 (Zhao Qi) in the note; the text is not emended.
+- 34: the closing title 孟子卷七 has no unit, because the archive's END stops at 則亦無有乎爾.
+- 賊 rendered "despoiler" to match the house Analects 17.13.

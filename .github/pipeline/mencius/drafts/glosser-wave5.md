@@ -83,3 +83,33 @@ The drafters' "entries to broaden" lists (those whose sense was not already in t
 
 Checks: every Chinese run after "Zhu Xi:" / "Zhao Qi:" / "X, quoted by Zhu Xi:" / "Zhu Xi at N.N:" in all added, rewritten and broadened entries (553 runs) was matched by script against the commentary only of source/kanripo KR1h0015 (Zhu Xi) and source/witness KR1h0002 (Zhao Qi), with parentheses, slashes, page-break tags and line breaks stripped (print forms kept: 徳, 髙, 厯, 栁, 冦, 荘, 愼, 爲, 巳, 稅, 夀). Each run was also required to lie in the commentary of the chapter the entry cites at that point (both editions split at each chapter's first line by script); one wrongly cited chapter was found and fixed (已猶止也 is Zhu Xi at 7A.39, not 7A.44). Fanqie and 音 runs that follow a 曰 in the same comment were read by hand: 趙氏曰 stretches are labelled "Zhao Qi, quoted by Zhu Xi" (季任 五霸 三王 滕更 恥 囂囂 儲子), 程子 / 楊氏 / 李氏 / 丁氏 / 徐氏 stretches likewise ("Master Cheng", "Yang", "Li", "Ding", "Xu", quoted by Zhu Xi); 不報者來見則當報之 (報, 幣) is Zhu Xi's own, after Zhao Qi's quotation closes at 儲子齊相也; the sentences after the Shiji quotation in the 6B.6 comment (固非衆人所能識也, 盖聖人於父母之國…) are Zhu Xi's own; Zhu Xi's 然五霸得罪於三王… after 林氏曰 (6B.7) is not clearly Lin's or Zhu Xi's, so no quotation from it is used. The Shiji passages are labelled "Shiji (史記), quoted by Zhu Xi". Zhao Qi's text of Mencius is not quoted as his comment anywhere. `build_mencius.py mencius-NN --check` passes for NN 01..32; every published key's mencius-glossary.json text is an unchanged prefix of its new entry.
 Notes for the reviewer: 葵丘 is dated (651 BC) by Zhu Xi's 春秋傅僖公九年 (the quotation follows the label "Zhu Xi dates it … :" and was checked by hand). 公儀子 / 子柳 / 柳下惠 / 季任 / 慎子 are named from Zhu Xi and Zhao Qi only. 豕 (7A.16, 7A.37) quotes Zhao Qi's paraphrases, no Zhu Xi gloss. 愧 / 怍 / 佚 / 殺 / 聲 quote Master Cheng as "quoted by Zhu Xi". 摩, 毛, 頂, 昏, 蕪, 覩, 筋, 骨, 孳, 桐, 夕, 血, 鹿, 江, 河, 禦 carry no commentary quotation (none exists, or none adds to the plain sense). 稅 / 税: one entry, 税 'to take off' (tuō) and 'a tax' (shuì). 釐 (xī 'good fortune') and 滑 (huá) name readings not used in the text. 訑 gives Zhao Qi's reading of 人 as the smug man himself, beside the unit's (men mimic him). 良能 / 良知: Zhao Qi 良甚也 beside the house rendering. 彼: the entry says Zhu Xi does not gloss it, so the Way is the unit's reading.
+
+
+## Glosser wave 10 (mencius-33..34)
+
+POLY additions: 兩 (liǎng 'two' 7B.22, liàng 'chariot' 7B.4) and 乾 (gān 7B.14); each occurrence in drafts/parts 01-34 states its reading (兩 2 of 2, 乾 1 of 1, checked by script). Not added: 介 (one bare token in published part 32; jiá is given in the entry and stated in 7B.21 only), 臭 (already in POLY), 閒 (already in POLY; 蹊閒 'among/space' and 為閒 'a while' are both in the existing entry), 憎, 餂, 藐, 糜, 莠 (one reading in use).
+
+## Added (67)
+mencius-33 (34): 乾 亷 奮 嵎 悄 悄悄 愠 殄 隕 昬 昭昭 昬昬 杵 糗 茹 虛 糜 爛 蹊 蠡 軌 棠 逐 攖 肢 輝 苙 殍 戹 武成 虎賁 貉稽 馮婦 浩生不害
+mencius-34 (33, 亷 shared): 上宮 乎爾 嘐 嘐嘐 太公望 寳 廀 括 散宜生 旋 曾皙 棗 榱 涼 涼涼 牧皮 獧 琴張 皙 盆 盆成括 羊棗 莠 萊朱 藐 諱 踽 踽踽 軀 閹 題 餂 騁
+
+## Rewritten for the Mencius (22; unpublished seed entries, Analects citations dropped, only the Mencius senses kept)
+33: 兩 各 徑 憎 昭 策 羣 肆 臭 蔡 袗; 34: 仞 佞 媚 帶 拒 狂 穿 窬 紫 膾 鄉原
+
+## Broadened by addition (49; text kept as prefix, new sense after "; ")
+戰 復 善 寧 革 草 果 間 周 信 丘 炙 交 理 問 介 用 追 負 攘 楊 墨 放 招 力 業 科 夫子 汝 施 平 經 回 法 然 琴 牧 皮 夷 掩 顧 原 舉 刺 俗 亂 反 宜 生
+Only senses the entry did not already give. The drafters' lists were otherwise left alone where the existing entry covers the use (e.g. 愛 驅 殉 義 彼 征 伐 敵 書 至 流 陳 罪 面 狄 怨 奚 後 畏 崩 厥 角 正 巧 規 矩 飯 被 鼓 固 親 重 關 禦 暴 使 讓 苟 見 色 賢 空 財 危 變 置 成 潔 祀 旱 溢 世 師 風 頑 懦 立 薄 敦 鄙 寛 興 合 淅 傷 兹 閒 路 茅 塞 聲 尚 足 城 門 饑 發 殆 晉 搏 卒 野 衆 趨 迎 臂 悦 笑 味 鼻 安 佚 性 命 賓 主 智 諸 充 實 美 光 大 化 聖 神 逃 歸 儒 辯 豚 布 縷 粟 米 役 緩 離; 館 屨 牖 求 得 從 竊 設 往 追 忍 逹 勝 爾 類 指 約 博 存 守 脩 病 舍 田 芸 任 性 動 容 中 盛 哭 哀 干 禄 俟 命 説 視 堂 髙 數 尺 方 丈 侍 妾 般 酒 驅 後 制 養 寡 多 欲 嗜 炙 美 同 獨 名 姓 盍 黨 狂 簡 初 思 次 敢 屑 潔 過 門 室 憾 惟 賊 斯 鄉 稱 非 流 汙 忠 似 利 鄭 聲 樂 朱 庶民 慝 由 有 餘 嵗 禹 湯 來 去 居 甚). 賊 is already 'despoiler' (1B.8); 儒 already 'a scholar' (3A.5 is the same use); 善人 is unbound, no entry.
+
+Checks: every Chinese run after "Zhu Xi:" / "Zhao Qi:" / "X, quoted by Zhu Xi:" (Feng 豐氏, Lü 吕侍講 and Zhao Qi as quoted by Zhu Xi) in all added, rewritten and broadened entries was matched by script against the commentary only of source/kanripo KR1h0015 (Zhu Xi, 7B.38 cut at 其旨深哉 so the Zhongyong matter after it is excluded) and source/witness KR1h0002 (Zhao Qi), with parentheses, slashes and page tags stripped (print forms kept: 髙, 徳, 倐, 閒, 兹, 䇿, 婐, 摟, 上宫, 吕尚, 昏昏, 殞, 距, 𣏌 not used). Each run was also required to lie in the commentary of the chapter the entry cites (Zhu Xi by script split at each chapter's first line; Zhao Qi's chapters by his 章指 breaks, his text having no comment for 7B.14 and 7B.22). Every text citation in the entries (the Chinese before a quoted English gloss) was checked to occur in the 7B lemmata. `build_mencius.py mencius-NN --check` passes for NN 01..34; every published key's text is an unchanged prefix of its seed entry.
+
+Notes for the reviewer:
+- 廀: Zhu Xi's comment, as transcribed, prints 慶匿也 (U+6176) where the word should be 廋/廀; quoted as transcribed and said so in the entry. Zhao Qi: 廀匿也.
+- 蠡, 軌, 追, 兩 (7B.22): the quotations are Feng's (豐氏曰) as Zhu Xi gives him, labelled "Feng, quoted by Zhu Xi". 7B.22's last sentence (此章文義本不可曉) is Zhu Xi's own and not used.
+- 憎: 按此則憎當從土 is Zhu Xi's own after Zhao Qi's quotation closes at 衆口所訕; 理賴也 is within the quoted Zhao Qi, 今按漢書無俚方言亦訓賴 is Zhu Xi's.
+- 舉 and 刺: 7B.37's 欲非之則無可舉 is Lü's (吕侍講曰) as quoted by Zhu Xi.
+- 間: Zhu Xi's comment on 7B.7 prints 問一人耳 for 間一人耳 (said in the entry).
+- 仞: eight chi on Zhao Qi's word; 'others seven' is unsourced here (Zhu Xi's 七尺曰仞 is in his Analects comment, not the Mencius).
+- 夫子: Zhao Qi's text of 7B.30 writes 夫予 (checked in the witness text); Zhu Xi's 舊讀為扶余者非 is the old reading he rejects. 拒: Zhao Qi's text writes 距.
+- 隕: Zhao Qi's text writes 殞. 昬昬: Zhao Qi's comment writes 昏昏. 曾皙 / 皙: the edition's form in 7B.37 only; 7B.36's 曾晳 is the published entry.
+- 茹: Zhu Xi 茹音汝 would give rǔ; the modern rú is printed and said so. 嘐 xiāo from 火交反, 踽 jǔ from 其禹反, 榱 cuī from 楚危反, 餂 tiǎn from 音忝, 閹 yǎn from 音奄, 藐 miǎo from 音眇, 糗 qiǔ from 去久反, 袗 zhěn from 之忍反, 賁 bēn from 音奔, 貉 mò from 音陌.
+- Unsourced senses (no commentary line): 乾 肢 逐 軀 騁 旋 攘 力 草 平 然 蔡 虛 (虛 has Zhu Xi's 空虚 gloss only on the sense). 括 / 盆 are names only.

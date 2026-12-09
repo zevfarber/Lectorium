@@ -129,3 +129,4 @@
 2026-12-09 raziel-127 (scan p. 35 lines 8-12, fol. 18a): 5 units, 94 words; 127 drafted in-session Raziel-128 starts חכמי ישראל.
 2026-12-09 raziel-128 (scan p. 35 lines 12-16, fol. 18a): 5 units, 71 words; 128 drafted in-session Raziel-129 starts צדק.
 2026-12-09 raziel-129 (scan p. 35 lines 17-19, fol. 18a): 4 units, 55 words; 129 drafted in-session Raziel-130 starts נוגה קר מקור כוכב.
+2026-12-09 raziel-130 (scan p. 35 lines 19-23, fol. 18a): 5 units, 70 words; 130 drafted in-session Raziel-131 starts חמה.

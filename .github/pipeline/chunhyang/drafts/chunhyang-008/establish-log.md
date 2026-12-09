@@ -32,3 +32,16 @@
 
 ## Corrected after drafting (2026-12-09)
 0016-L: the print has 도련임 (the woodcut's -임 for -님), not 도련님, in "여보 도련임 쳔황씨가". Re-pinned. (Drafter also saw 말을 for 말은 before 금시초문 — moderate confidence, left for the reviewer.)
+
+## Corrected after review (2026-12-09)
+From the first reviewer's list (checked on the strips) and a fresh check of 0016-L strips 3–4, 0017-R strips 1–4, 0017-L col 1:
+- 0015-L col 5: 도련님이 → **도련임이** (무어시라 ᄒᆞ시던야). Unit 4.
+- 0015-L col 8: 잇ᄯᆡ 도련님이 → **도련임이**. Unit 9.
+- 0015-L col 12: 도련님 ᄃᆡ로하야 → **도련임**. Unit 15.
+- 0016-R col 4: 보려 ᄒᆞᆯ 제 → **할** 제 (plain ㅏ, clear on the strip). Unit 19.
+- 0016-R col 8: 군자호구로다 → **군자호귀로다** (ㅟ clear). Unit 23 (mt keeps 호구 = 好逑, note says printed 호귀).
+- 0016-L col 6: 왕이란 말은 금시초문 → **말을**. Unit 36 (mt/say 말을).
+- 0017-R col 6: ᄒᆞ로 밤의 → **하로** (plain ㅏ, like 하난 in the next column). Unit 52.
+- 0017-R col 9: 쳔자 속은 옵니다 → **아옵니다** (a 아 before 옵 was skipped). Unit 55 (mt/say 아옵니다; the old "looks ㅗ" doubt is resolved).
+Checked and left as established: 0016-L strips 3–4 otherwise match; 0017-R otherwise match; 0017-L col 1 matches.
+Still unsure (not changed): 0015-L col 6 이러ᄂᆞᆫ이 (or 이라-), col 11 기달일 ᄉᆡ (or 서) — low confidence; 0016-L {생}각{하}사 (하 may be plain); 0017-R col 6 쥬싯번 (번/변 unclear); col 11 가믈 현 (could be 감믈); 0017-L col 1 {생}쳔{하}니 (하 may be plain ㅏ); 0016-R col 4 제 (could be 졔).

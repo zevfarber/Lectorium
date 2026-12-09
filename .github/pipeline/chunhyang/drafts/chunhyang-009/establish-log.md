@@ -60,3 +60,8 @@ Mok Nangcheong; 4 Mok's reply about the boy's writing.
 ## For the orchestrator
 - Name for parts.json: "The Thousand-Character song; the magistrate hears the cry" (not written there by me).
 - Check the join with chunhyang-008 (start at 지벽어축시하니) and with chunhyang-010 (start at 도로 친는 듸는).
+
+## Corrected after review
+- 0019-L col 4: printed 일를 (the first glyph has the closed, based ㅇ of this font, as in 창/등 in the same column; ㅅ in
+  갓 is open), established had 실를 → now 창파로 일를 진되. Sense still doubtful (일 ‘work’? or a misprint for 실 ‘thread’).
+  Image check of 0018-R, 0018-L, 0019-R and 0019-L cols 1–4: no skipped words or columns; every other column matches.

@@ -19,6 +19,8 @@ PART = {
  "000": {"titleHe": "ספר המלבוש", "titleEn": "The Book of the Garment", "part": "0 · The Book of the Garment (fol. 2b)", "cite": "the page before fol. 3a (scan p. 4)",
          "about": "This opening page, headed ספר המלבוש, 'the Book of the Garment', praises the book and then its Giver in a long chain of biblical phrases; it tells how Adam used the book's powers, engraved its letters on gold and hid them in a cleft of the rock, and how Seth received the book and hid it in a golden chest."},
  "001": {"titleHe": "תפלת אדם הראשון", "titleEn": "The Prayer of Adam", "part": "1 · The Prayer of Adam (fol. 3a)", "cite": "fol. 3a"},
+ "002": {"titleHe": "ואלה הם דברי הספר", "titleEn": "The Rite of the Doves, and Enoch and Noah", "part": "2 · The Rite of the Doves, and Enoch and Noah (fol. 3a–b)", "cite": "fol. 3a (foot) and 3b (scan pp. 5–6)",
+         "about": "This section gives the rite for using the book (three days of purity, two white turtledoves sacrificed with a two-edged bronze knife, and a night on the ashes to dream the angels' answers), then follows the book down the generations: Enoch finds it and is taken up by God; the angel Raphael gives it to Noah, who builds the ark by it; and it passes from Shem to Abraham, Isaac, Jacob, Levi, Moses, Aaron and Phinehas. It ends with the blessings promised to whoever keeps it, among them the protection of his house."},
 }
 # A run adds its part here: {"titleHe": <Hebrew heading or opening words>, "titleEn": <English name>,
 #  "part": "<seq> · <English name> (<fol.>)", "cite": "<fol. / scan page>"}.

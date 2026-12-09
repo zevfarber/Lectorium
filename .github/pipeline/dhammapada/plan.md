@@ -5,7 +5,7 @@
 | part | name | range | status |
 |---|---|---|---|
 | dhammapada-001 | The Pairs | Dhp 1–20 | published |
-| dhammapada-002 | Heedfulness | Dhp 21–32 | todo |
+| dhammapada-002 | Heedfulness | Dhp 21–32 | established |
 | dhammapada-003 | The Mind | Dhp 33–43 | todo |
 | dhammapada-004 | Flowers | Dhp 44–59 | todo |
 | dhammapada-005 | The Fool | Dhp 60–75 | todo |

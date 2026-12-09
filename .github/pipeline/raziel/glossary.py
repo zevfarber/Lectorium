@@ -10054,4 +10054,11 @@ G = {
 "שבחו": "שִׁבְחוֹ — his praise",
 "והיאך": "וְהֵיאַךְ — and how",
 "ומעשה": "וּמַעֲשֵׂה — and the work of",
+"מסורים": "מְסוּרִים — handed over, given",
+"מ״ט": "אַרְבָּעִים-וְתִשְׁעָה — forty-nine (letter-numerals mem-tet)",
+"רוכץ": "רוֹבֵץ — printed for רובץ, crouching, bent (כ printed for ב)",
+"הנאמן": "הַנֶּאֱמָן — the faithful one",
+"גוזר": "גּוֹזֵר — decrees",
+"ומקיים": "וּמְקַיֵּם — and fulfils",
+"קופצין": "קְפִיצִין — joints, knees (read קפיצין)",
 }

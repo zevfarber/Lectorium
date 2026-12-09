@@ -1,7 +1,7 @@
 # Draft packet — ramayana-030: The guarding of the sacrifice (Bālakāṇḍa 30; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-115 novel tokens (novel-forms.json), 79 known (known-forms.json — reuse their readings and glosses).
+114 novel tokens (novel-forms.json), 80 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -187,3 +187,4 @@
 2026-12-09 raziel-185 (scan p. 41 lines 15-18, fol. 21a): 3 units, 40 words; by his spirit: the barred serpent. Raziel-186 starts והאל״ת קרא שמות הכוכבים.
 2026-12-09 raziel-186 (scan p. 41 lines 18-23, fol. 21a): 5 units, 52 words; no wisdom like this. Raziel-187 starts א״ת ארי״ה ושמושו.
 2026-12-09 raziel-187 (scan p. 41 lines 23-25, fol. 21a): 4 units, 45 words; leo, taurus and libra: rulers and princes. Raziel-188 starts חכ״ק.
+2026-12-09 raziel-188 (scan p. 41 lines 25-27, fol. 21a): 4 units, 40 words; gemini, virgo and cancer. Raziel-189 starts קד״ש קש״ת אש.

@@ -8846,4 +8846,10 @@ G = {
 "מנוגה": "מִנֹּגַהּ — from Venus (מִן + נֹגַהּ)",
 "וממטר": "וּמִמָּטָר — and from rain (וּ + מִן + מָטָר)",
 "ענ״אל": "עֲנָאֵל — Anael (angel's name), printed with a mark inside the word",
+"חכ״ק": "חֵית־כָּף־קוֹף — key letters in the list of signs, read as the letter names chet-kaf-qof",
+"תכק": "תָּו־כָּף־קוֹף — key letters (a variant reading), read as the letter names tav-kaf-qof",
+"ושמושן": "וְשִׁמּוּשָׁן — and their service, their ruling planet (וְ + שִׁמּוּשׁ + ־ָן)",
+"במקצת": "בְּמִקְצָת — in part (בְּ + מִקְצָת)",
+"ס״ל": "סָמֶךְ־לָמֶד — key letters for סרטן לבנה, Cancer and the Moon, read as the letter names samekh-lamed",
+"הו": "בּוֹ — printed so for בו, in it",
 }

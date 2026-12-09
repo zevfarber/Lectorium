@@ -38,3 +38,6 @@ enūma eliš "When on high". Marduk's fifty names (Tablet VII): give each name i
 
 ## Voice
 No voice is chosen for this text: parts publish without audio (QUESTIONS.md).
+
+## House renderings and sign decisions added by enuma-elish-01 (2026-12-09)
+`enūma eliš` "When on high"; `pâšu īpušamma` "opened his mouth" (l "his-mouth made-and"); `sukkallu` "vizier"; `izakkar(šu)` "says (to him)" introducing speech; `ina šemêša` "when she heard"; `lemutta ittadi ana karšiša` "laid the evil deep within her" (karšu "belly, inner self"); `bukru` "firstborn"; `atḫû` "brothers". Mummu beside Tiāmat (I 4) is left as a name, the note saying it is probably a title; Mummu of I 30 is Apsû's vizier. Lemmas are SB citation forms without mimation (ilu, šumu, zakāru). Signs: Langdon's plain u = U, ú = U₂, ù = U₃, šù = ŠU₂, ḳu = KUM (key GUM, tr qu), ḳa = QA (key SILA3), liṭ/lid = ÁB, laḫ = LUḪ, num = NIM, gim/dím = DÍM, niš = MAN, mud/mut = MUD, zak = ZAG, rat = RAD, duru (an-duru-na) = DÚR; Ti-amat = TI + GEME₂ (SAL + KUR, as in Hammurabi); ilāni = DINGIR{meš}, mê = A{meš}, ûmê = UD{meš}, šanāti = MU{meš}, abê = AD{meš}; Apsû = ZU.AB. A value whose sign is not identified is written with the UNID marker (⬚) and the note says so; never guessed.

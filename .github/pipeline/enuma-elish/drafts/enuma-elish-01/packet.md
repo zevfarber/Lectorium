@@ -307,3 +307,16 @@ Lines with copy "—" have no copy here (an unpublished tablet that Langdon read
 - IGIDIB: SIG₅ — “good, well”, Akkadian damqum: in Hittite SIG₅-attari “he gets well” (Laws §10)
 - KAxKAK: KIR₄ — “nose”: KA “mouth” with KAK inside, Hittite Laws: KIR₄-šet “his nose” (§13–14)
 - UH: uḫ (Hittite an-tu-uḫ-ša-aš “person”)
+- KUN: KUN — “tail”: Hittite Laws §43, KUN GU₄ “the ox’s tail”
+- SEVEN: 7 — 7 ūmī “seven days” (Adapa, EA 356 line 6)
+- ASH2: aš₂ — in aš₂-ku-nu-ka “(that) I gave you” and šu-bi-la-aš₂-šu “bring him!” (Adapa, EA 356 lines 33, 36)
+- SIK2: SÍG — “wool”: Hittite Laws UDU.SÍG.MUNUS “ewe” (§59)
+- LAL3: làl, LÀL — “honey” (NIM.LÀL “bee”)
+- MUL: mul, MUL — “star”
+- ARAH: araḫ, ARAḪ — “storage pit, granary” (also read ÉSAG)
+- URUDA: urudu, URUDU — “copper”
+- PAP: pap, PAP — “first”, PA₅ (PAP.E) — “canal”
+- GAD: kat, gad, GAD — “linen”
+- GESHTIN: geštin, GEŠTIN — “wine, vine”
+- MUSH: muš, MUŠ — “snake”
+- DUGUD: dugud, DUGUD — “heavy; (with LÚ) a dignitary”

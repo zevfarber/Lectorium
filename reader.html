@@ -201,6 +201,9 @@
   /* Middle Persian: word images of the 1872 print above each unit's reading */
   .printline { direction: rtl; text-align: right; margin: 2px 0 6px; line-height: 0; }
   .printline img { height: 2.6em; width: auto; margin: 0 .28em .2em; vertical-align: middle; }
+  .scanfig { margin: 8px 0 10px; text-align: center; }
+  .scanfig img { max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.15); background: #fff; }
+  .scanfig figcaption { font-size: .82em; opacity: .75; margin-top: 4px; font-style: italic; }
   .sent.rtlsent .translit { direction: ltr; text-align: left; }
   .sent.rtlsent .en, .sent.rtlsent .note, .sent.rtlsent .lit { direction: ltr; text-align: left; }
   /* the line-number / night marker belongs on the right in an RTL line */
@@ -6392,6 +6395,15 @@ function buildSentEl(s, i, showLit){
     (s.i ? '<button data-a="idiom">' + (showLit ? '≈ natural' : '≈ literal') + '</button>' : '') +
     (s.n ? '<button data-a="note">📝 note</button>' : '') +
     '<button data-a="fix" title="Spotted an error? Suggest a correction">⚑ correction</button>';
+  if (Array.isArray(s.fig) && story.imgBase) {
+    // drawn figures (seals, amulets, diagrams) shown from the printed page, not transcribed
+    s.fig.forEach(g => {
+      const fg = document.createElement('figure'); fg.className = 'scanfig';
+      fg.innerHTML = '<img alt="" loading="lazy" src="' + story.imgBase + g.f + '" width="' + g.w + '" height="' + g.h + '">' +
+        (g.cap ? '<figcaption>' + escapeHtml(g.cap) + '</figcaption>' : '');
+      aux.appendChild(fg);
+    });
+  }
   aux.appendChild(tb);
   return div;
 }

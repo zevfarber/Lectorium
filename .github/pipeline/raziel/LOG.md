@@ -276,3 +276,4 @@
 2026-12-09 raziel-274 (scan p. 51 lines 39-41, p. 52 lines 1-8, fol. 26a-26b): 5 units, 177 words; 274 published in-session Raziel-275 starts והו מורה כשם הגדול.
 2026-12-09 raziel-275 (scan p. 52 lines 9-18, fol. 26b): 4 units, 159 words; 275 published in-session Raziel-276 starts מהש מורה סוד ארבעה כתים שבתפילין.
 2026-12-09 raziel-276 (scan p. 52 lines 19-27, fol. 26b): 3 units, 126 words; 276 published in-session Raziel-277 starts כהת מורה כאשר אמר בעל הפעולה.
+2026-12-09 raziel-277 (scan p. 52 lines 28-34, fol. 26b): 2 units, 82 words; 277 published in-session Raziel-278 starts אלד מורה מרכבה למרכבה לא׳ תפארת.

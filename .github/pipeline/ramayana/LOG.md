@@ -66,3 +66,4 @@
 - 2026-12-09 · ramayana-057 · Bālakāṇḍa 57: Viśvāmitra made a rājarṣi; Triśaṅku turns to Vasiṣṭha's sons · 22 units · 79 new glossary forms · review: 3 major, 12 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-058 · Bālakāṇḍa 58: Triśaṅku cursed by Vasiṣṭha's sons · 26 units · 89 new glossary forms · review: 5 major, 9 minor, 10 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-059 · Bālakāṇḍa 59: Viśvāmitra curses the sons of Vasiṣṭha · 23 units · 82 new glossary forms · review: 3 major, 12 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-060 · Bālakāṇḍa 60: Triśaṅku's ascent and the new heavens · 35 units · 123 new glossary forms · review: 3 major, 18 minor, 11 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

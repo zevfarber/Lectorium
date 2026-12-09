@@ -49,3 +49,19 @@ and no other token needs ё or an ending change (checked through `afa_lib.modern
 
 Re-read every unit after the edits; `l` ↔ `i` agree; the two notes on и/я no longer contradict each other. gloss.json not yet
 written; nothing to check.
+
+## Pass 2 — glossary
+
+Second-pass check of drafts/lisa-i-rak/gloss.json (2026-12-09): every new entry and broaden read against every occurrence of its form
+in all five parts of this batch (t/l/i/n), and every published entry the part uses checked for coverage here. Edits by script
+(/tmp/gc5/fix.py; backups in /tmp/gc5/lisa-i-rak/). new-forms.json predates the merge of four tales: re-checked, no key of this
+gloss.json is now in the published glossary, so nothing is refused as a redefinition. Merge simulated 1→5 on the current
+afanasyev-glossary.json exactly as build_afanasyev.py does: no redefinition, every broaden = current entry + " · " + addition
+(chained), every entry has " — " and ≤260 chars, no straight apostrophes, every token covered at its own part.
+
+Tambov dialect spelling: every entry names the standard form (lemma in modern spelling, plus "dialect spelling of …").
+Changed:
+- прамёшъ: lemma was проме́жъ (old spelling); now проме́ж.
+- штошъ: lemma was что жъ; now что ж, and the spelling note names both sound-spellings (шт for чт, ш for final ж).
+Checked and left: ни (257 chars, cannot grow) already has "dialect for не", which covers «ни атцыпляитца»; да broaden (dialect да = до) right;
+вярнула (вернуть as the once-only verb of вертеть, as in the reviewed note), зачили, пабѣгла, тибя, сибя and the rest right.

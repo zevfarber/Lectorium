@@ -48,3 +48,20 @@ not from any version I know of. `l` keeps the bare "X, so X". Proposed as a hous
 
 Re-read every unit after the edits; `l` ↔ `i` agree; no echo found. gloss.json does not exist yet (glosser not run), so no parse
 was checked.
+
+## Pass 2 — glossary
+
+Second-pass check of drafts/lisa-i-teterev/gloss.json (2026-12-09): every new entry and broaden read against every occurrence of its form
+in all five parts of this batch (t/l/i/n), and every published entry the part uses checked for coverage here. Edits by script
+(/tmp/gc5/fix.py; backups in /tmp/gc5/lisa-i-teterev/). new-forms.json predates the merge of four tales: re-checked, no key of this
+gloss.json is now in the published glossary, so nothing is refused as a redefinition. Merge simulated 1→5 on the current
+afanasyev-glossary.json exactly as build_afanasyev.py does: no redefinition, every broaden = current entry + " · " + addition
+(chained), every entry has " — " and ≤260 chars, no straight apostrophes, every token covered at its own part.
+
+Changed:
+- деревамъ: stress of the folk form was де́ревам; the rhyme (тетерева́мъ, лугамъ) puts it on the ending: дерева́м.
+- прощай: was parsed "imperative of проща́ться": прощай is the imperative of проща́ть ‘forgive’ (прощайся would be проща́ться); rewritten.
+- терентій: "the fox’s pet name for the grouse" was passage-bound; now general (a man’s name, chosen to chime with те́терев; nom. used in address).
+- зеленымъ: "dat. pl. masc." → "dat. pl." (no gender in the plural).
+- указъ: "acc. sg." → "nom./acc. sg."; бу, бу-бу: wording made general.
+Checked and left: all other new entries and the two broadens (чтобы, лай); published по, лѣсу, все, дома, такъ, хвостъ-то cover their uses here.

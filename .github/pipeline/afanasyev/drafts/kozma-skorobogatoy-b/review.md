@@ -59,3 +59,28 @@ kept as printed, «О Козьмѣ Скоробогатомъ».
 ## Pass 2
 Re-read every unit after the edits, and re-ran the quotation check on the u11 and u58 notes against the
 footnotes as transcribed: all Russian quotations of the footnotes now verbatim. No further changes.
+
+## Pass 2 — glossary
+
+Second-pass check of drafts/kozma-skorobogatoy-b/gloss.json (2026-12-09): every new entry and broaden read against every occurrence of its form
+in all five parts of this batch (t/l/i/n), and every published entry the part uses checked for coverage here. Edits by script
+(/tmp/gc5/fix.py; backups in /tmp/gc5/kozma-skorobogatoy-b/). new-forms.json predates the merge of four tales: re-checked, no key of this
+gloss.json is now in the published glossary, so nothing is refused as a redefinition. Merge simulated 1→5 on the current
+afanasyev-glossary.json exactly as build_afanasyev.py does: no redefinition, every broaden = current entry + " · " + addition
+(chained), every entry has " — " and ≤260 chars, no straight apostrophes, every token covered at its own part.
+
+Changed:
+- неминучее: lemma was "неминуче́й" (not a word); now немину́чий.
+- запростаны (glosser’s doubt): "sense from context" removed: Afanasyev’s own footnote glosses it «Заняты, наполнены» ‘taken up, filled’; now cited.
+- средина: was "середи́на … folk средина"; средина is its own (older/folk) word, now lemma среди́на.
+- писанному: modern spelling of the idiom is по пи́саному; lemma пи́саный.
+- Зміула́н forms: "the rival tsar of the tale" was passage-bound; now "a tsar’s name in the tales, recalling змей" (the reviewer had already softened the
+  etymology in the note); і = и added to all four forms. маланьѝца: "the made-up name of the fiery tsaritsa" made general.
+- козьма: "the name the fox gave Kuzinka" replaced by "an older, more formal form of Кузьма́" (as the reviewed notes say).
+- нарядное, прижгли: stress added to the lemma (наря́дный, приже́чь). чье, пасете, пасется: modern ё forms named.
+- пудовкою, царевною: "folk -ою" → the fuller ending.
+- зять: "the tsar’s address to Kozma" → "also in address".
+- Glosser’s doubts: серебрены kept (folk form for серебряные; the unit note calls it a short form, the entry stays neutral); зауторы kept (the groove,
+  = у́тор, croze), which matches Afanasyev’s footnote on уторъ; ни (257 chars) covers «пока … ни проѣдутъ» under "dialect for не", no broaden needed.
+Broadened: княгиня (молодая княгиня ‘the young bride’), коровье (acc., standing for the herd), тотъ (acc. sg. masc.), всякой (acc. sg. masc.), дѣло (acc. sg.).
+Checked and left: the five glosser broadens (ней, бочокъ, впередъ, то, огонь) chain correctly.

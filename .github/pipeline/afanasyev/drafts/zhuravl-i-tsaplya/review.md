@@ -61,3 +61,19 @@ translated; translation checked sentence by sentence (повадился … в�
 
 Re-read every unit after the edits; `l` now renders за + groom and замужъ the same way throughout; `l` ↔ `i` agree. gloss.json not
 yet written; nothing to check.
+
+## Pass 2 — glossary
+
+Second-pass check of drafts/zhuravl-i-tsaplya/gloss.json (2026-12-09): every new entry and broaden read against every occurrence of its form
+in all five parts of this batch (t/l/i/n), and every published entry the part uses checked for coverage here. Edits by script
+(/tmp/gc5/fix.py; backups in /tmp/gc5/zhuravl-i-tsaplya/). new-forms.json predates the merge of four tales: re-checked, no key of this
+gloss.json is now in the published glossary, so nothing is refused as a redefinition. Merge simulated 1→5 on the current
+afanasyev-glossary.json exactly as build_afanasyev.py does: no redefinition, every broaden = current entry + " · " + addition
+(chained), every entry has " — " and ≤260 chars, no straight apostrophes, every token covered at its own part.
+
+Changed:
+- долговязой: lemma misspelt долгова́зый; now долговя́зый.
+- цапля: "the bride of the tale" was passage-bound; now "also in address".
+- отказала: dropped "the heron’s thought" (passage-bound).
+Checked and left: the four broadens (на свататься на, избушки acc. pl., платье nom., себя взять за себя) chain correctly; published
+за (отдать за), по (по сю пору, по концамъ), то (printed apart), поди, не́, чѣмъ ‘than’, дай + 1st person cover their uses here.

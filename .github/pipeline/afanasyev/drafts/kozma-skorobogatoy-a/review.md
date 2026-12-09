@@ -50,3 +50,29 @@ and is to be aligned by the coordinator).
 ## Pass 2
 Re-read every unit after the edits (Russian → `l` word by word, `l`↔`i`, notes). No further changes. sayNames
 checked against the tokens of the part (all present; used only by audio QC).
+
+## Pass 2 — glossary
+
+Second-pass check of drafts/kozma-skorobogatoy-a/gloss.json (2026-12-09): every new entry and broaden read against every occurrence of its form
+in all five parts of this batch (t/l/i/n), and every published entry the part uses checked for coverage here. Edits by script
+(/tmp/gc5/fix.py; backups in /tmp/gc5/kozma-skorobogatoy-a/). new-forms.json predates the merge of four tales: re-checked, no key of this
+gloss.json is now in the published glossary, so nothing is refused as a redefinition. Merge simulated 1→5 on the current
+afanasyev-glossary.json exactly as build_afanasyev.py does: no redefinition, every broaden = current entry + " · " + addition
+(chained), every entry has " — " and ≤260 chars, no straight apostrophes, every token covered at its own part.
+
+Changed:
+- поворотилъ: stress поворо́тить → повороти́ть.
+- своди: was parsed under свести́ (whose imperative is сведи́); it is the perfective своди́ть ‘take there (and back)’, as the unit note says.
+- доставало: lemma was недостава́ть; the key is the verb printed apart from не: now достава́ть, with не доставало + gen. ‘was missing’.
+- волченёкъ-куманёкъ: lemma was волчонок-куманёк (волчонок is ‘wolf cub’, another word); now волченёк-куманёк.
+- согнали: "impersonal ‘they’" was wrong (the subject is the sable and the marten).
+- пожирнѣе: "comp. adv." → comparative (it qualifies курочку).
+- неоткуль: "folk for не́откуда" (= ‘there is nowhere from which’) was the wrong sense; now ‘out of nowhere’ (= откуда ни возьмись), stress неотку́ль.
+- потуль: "like доколь" replaced by "= до тех пор".
+- кузинька, кузинькѣ, кузиньки, кузиньку: lemma given its stress (Ку́зинька); "the hero" dropped (passage-bound). жалуетъ, сударушка: "here ironic" → "often ironic".
+  сорокъ: "the tale’s" dropped. козьмою, куницею: "folk -ою/-ею" → the fuller ending (it is the older literary ending, not dialect). видимо: "here" dropped.
+- Glosser’s doubts: ма́слечко kept (folk fond diminutive of ма́сло; "butter (or oil)"); хвостоме́ля kept as ‘tail-swisher’, now noting that it is formed
+  like пустоме́ля ‘chatterbox’; пораде́ть kept (‘take pains, do one’s part’), now with раде́ть named.
+Broadened (published entries not covering the use here): поклонилась (+ instr. ‘present with’), насъ (gen. of quantity), царской (acc. sg. masc.),
+себя (gen., у себя).
+Checked and left: the twelve glosser broadens (окна, взялась, взяла, тѣхъ, кататься, обѣдъ, всё, что̀, о, говорить, согнать, шкуры) chain correctly.

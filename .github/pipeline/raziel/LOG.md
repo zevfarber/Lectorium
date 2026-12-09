@@ -101,3 +101,4 @@
 2026-12-09 raziel-099 (scan p. 32 right column and lower block, fol. 16b): 3 units, 32 words; raziel-099 drafted in-session: the open north (p. 32) Raziel-100 starts ואותיות החותם כמראה הבזק.
 2026-12-09 raziel-100 (scan p. 32 lower block, fol. 16b): 6 units, 81 words; raziel-100 drafted in-session: the letters of the seal (p. 32) Raziel-101 starts the gloss.
 2026-12-09 raziel-101 (scan p. 32 gloss box, fol. 16b): 3 units, 31 words; raziel-101 drafted in-session: the boxed gloss (p. 32) Raziel-102 starts ובספר יצירה.
+2026-12-09 raziel-102 (scan pp. 32-33 (foot of p. 32 to p. 33 line 1), fol. 16b-17a): 6 units, 67 words; raziel-102 drafted in-session: the six seals and the throne (pp. 32-33) Raziel-103 starts ולמעלה מן השמים ים.

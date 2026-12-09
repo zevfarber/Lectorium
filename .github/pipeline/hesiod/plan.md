@@ -4,7 +4,7 @@
 
 | part | cite | lines | status |
 |---|---|---|---|
-| hesiod-001 | Th. 1–103 | 103 | todo |
+| hesiod-001 | Th. 1–103 | 103 | blocked |
 | hesiod-002 | Th. 104–206 | 103 | todo |
 | hesiod-003 | Th. 207–305 | 99 | todo |
 | hesiod-004 | Th. 306–403 | 98 | todo |

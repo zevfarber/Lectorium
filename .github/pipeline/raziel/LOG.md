@@ -191,3 +191,4 @@
 2026-12-09 raziel-189 (scan p. 41 lines 27-30, fol. 21a): 6 units, 61 words; sagittarius to scorpio: end of the list. Raziel-190 starts אלמדך אותות השמש.
 2026-12-09 raziel-190 (scan p. 41 lines 31-34, fol. 21a): 5 units, 60 words; signs of the sun at its rising. Raziel-191 starts ואם יזרח השמש מתוך העננים.
 2026-12-09 raziel-191 (scan p. 41 lines 34-36, fol. 21a): 3 units, 44 words; the sun out of the clouds. Raziel-192 starts ואם יבא השמש ואם ישוב.
+2026-12-09 raziel-192 (scan p. 41 lines 36-38, fol. 21a): 3 units, 51 words; clouds at sunset. Raziel-193 starts ואם יהיו אותם עננים.

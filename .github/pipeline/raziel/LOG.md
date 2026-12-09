@@ -60,3 +60,4 @@
 2026-12-09 raziel-058 (scan p. 28 lines 16-22, fol. 14b): 5 units, 141 words; weeping lower waters, the chain beneath the earth (Hag 12b). Read by sense: הזדוני׳, לאבני׳ שמש׳, בשער׳ (= בסערה); unclear: לג׳ ראשי שור. Raziel-059 starts ומלאך הממונ׳ (line 22 of p. 28).
 2026-12-09 raziel-059 (scan p. 28 lines 22-26, fol. 14b): 4 units, 84 words; seven earths begin: Erets (angel ארצי״ציאו, worn), Adamah (Joel 2:21, Gen 2:7). Loose אפר noted. Raziel-060 starts ומלאך הממונה על אדמה (line 26 of p. 28).
 2026-12-09 raziel-060 (scan p. 28 lines 26-29, fol. 14b): 4 units, 69 words; angel of Adamah (ארמא״ל), Haravah and its angel (חרבה״ת, worn), Gen 8:13, Ezek 30:12. Raziel-061 starts למעלה מחרבה (line 29 of p. 28).
+2026-12-09 raziel-061 (scan p. 28 lines 29-32, fol. 14b): 3 units, 69 words; Yabbashah and its angel (יובש ה״אל, worn), Exod 14:29, Ps 95:5. Raziel-062 starts למעלה מן היבשה (line 32 of p. 28).

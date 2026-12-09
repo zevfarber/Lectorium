@@ -112,3 +112,4 @@
 2026-12-09 raziel-110 (scan p. 33 lines 29-33, fol. 17a): 5 units, 65 words; 110 drafted in-session Raziel-111 starts על מעלה הרביעית.
 2026-12-09 raziel-111 (scan p. 33 lines 33-37, fol. 17a): 5 units, 77 words; 111 drafted in-session Raziel-112 starts על מעלה ששית.
 2026-12-09 raziel-112 (scan p. 33 lines 37-41, fol. 17a): 5 units, 70 words; 112 drafted in-session Raziel-113 starts על מעלה שמינית.
+2026-12-09 raziel-113 (scan p. 33 line 41 to p. 34 line 3, fol. 17a-17b): 3 units, 53 words; 113 drafted in-session Raziel-114 starts על מעלה י״א.

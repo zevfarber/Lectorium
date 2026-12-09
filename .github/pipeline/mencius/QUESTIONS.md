@@ -22,3 +22,7 @@
 ## 2026-12-09 · seventh wave (25–28)
 - 27 unit 28 膏梁→粱 kept as an emendation (梁/粱 are different characters; Zhu Xi's gloss reads 粱). 與 in 6A.18 read yù (Zhu Xi glosses 'help', marks no reading).
 - POLY candidates 鄉, 聞, 關, 王 need their published occurrences to state readings before they can be added.
+
+## 2026-12-09 · eighth wave (29–32)
+- 6B.13 多聞識 read shí (reviewer; Zhu Xi marks no reading); 强戰 qiǎng kept to match published 4A.14.
+- 放 and 趨 not in POLY: published parts have unstated occurrences.

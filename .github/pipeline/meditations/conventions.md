@@ -306,6 +306,18 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | ἀταρακτέω | "be-undisturbed" | "stay calm" — the verb of ἀτάρακτος, house "undisturbed" / "calm" (9.41) |
 | ἐπιθυμέω | "crave" | "crave" — the verb of ἐπιθυμία "appetite" / "craving"; as 015 (6.10) "crave"; 006 (3.7) has `l` "have-appetite for" / `i` "crave"; 001 (1.6) has "desiring" / "longing for" and 002 (1.17) "desire" / "want" in the everyday sense, published before this row (9.40) |
 | αἵρεσις (of philosophy) | "school" | "school" — a choice, so a school of philosophy (9.41) |
+| εὐροέω / εὔρους | "flow-well" / "flowing-well" | "flow smoothly" / "flowing smoothly" — the Stoic good flow of life (εὔροια, Zeno's word for happiness) (10.6); as 003 (2.5) `l` "well-flowing", `i` "runs smoothly"; 014 (5.34) has `i` "have a life that flows well", published before this row |
+| συγκλώθω / ἐπιπλοκή (τῶν αἰτίων) | "spin-together" / "interweaving" | "spin into one thread", "spin" / "web" — fate pictured as the Fates' spinning and weaving (10.5); as 003 (2.3) `l` "spinning-together and interweaving", 005 (3.4) and 012 (5.8) `l` "spun(-together)", `i` "spun (into one's thread)"; 003 (2.3) has `i` "intertwining" for ἐπιπλοκή |
+| ὑπόστασις | "existence" | "being", "existence" — what has real being (10.5); kept apart from οὐσία "substance"; 028 (9.42) has `l` "substance", `i` "being", published before this row |
+| δυσαρεστέω (with what is allotted or befalls) | "be discontented (with)" | "be discontented (with)" — the table holds two rows for this verb, "be displeased (with)" (4.29) and "be discontented" (5.8); this part (and 031, 10.28) follows the later one, which matches the noun δυσαρέστησις "discontent" (003, 2.5; 004, 2.13); 009 (4.29) and 021 (7.64) have "be displeased", published before this row (10.6) |
+| μεγαλοφροσύνη | "greatness-of-mind" | "greatness of mind" — the mind rising above small things; as 006 (3.11) and 013 (5.18), listed so it enters the table (10.11) |
+| ἔξειμι (τοῦ βίου, τοῦ ζῆν) | "go-out of life" | "leave life" — taking one's own life, the Stoic open door; never softened (10.8); as 014 (5.29) `l` "go out also from living", `i` "leave life"; 003 (2.11) has ἐξιέναι τοῦ βίου `l` "depart from life", `i` "the way out of life", published before this row; beside the house ἐξάγειν ἑαυτόν "take oneself out of life" |
+| δραπέτης | "runaway" | "runaway (slave)" — a slave who has fled his master; Marcus's image for whoever resists the law that governs all (10.25) |
+| ἐξοικειόω | "make-at-home" | "make (one's) own" — a strengthened οἰκειόω (house "be made-at-home (with)" / "be at home (with)"); of the mind taking every hardship as its food (10.31); 021 (7.68) has `l` and `i` "made at home (with)" for the passive, published before this row |
+| ῥᾳστώνη | "ease" | "ease", "relief" — the ease with which reason moves through all things (10.33); the relief others hope for from a man's death (10.36) |
+| ἀκλήρημα | "mischance" | "mischance" — from ἄκληρος, 'without a lot'; kept apart from the house ἀτύχημα "misfortune" (10.33) |
+| ὕλη (in Homer's leaves, 10.34) | "the wood" | "the forest" — Homer's word for the woodland that puts out new leaves; the house "material" stays for the philosophers' sense, and the note says both may be heard |
+| τεκνίον, τεκνία | "little-child(ren)" | "little child(ren)" — affectionate diminutive, kept in both layers; as 028 (9.40) (10.34, 10.35) |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

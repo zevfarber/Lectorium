@@ -26,3 +26,7 @@ None yet.
 - Rule 5b slips corrected in the reading: 9.1 παῤ; 9.2 missing space after comma; 9.4 ἑαυτὸν set twice; 9.29 αἰδῆμον; 9.35 ἢν; 9.40 stray full stop; 9.40 ἣ for ἢ — check against Leopold's page.
 - Hedged as uncertain: 8.49 ὡς γνωρίζων, 8.51 ἐκθόρνυσθαι, 9.1 παρ’ ἑαυτόν, 9.3 lacuna (probably "your soul"), 9.27 διαφέρονται, 9.28 (probably damaged; Leopold prints no †), 9.29, 9.42 καταληκτικῶς and τὰ μέσα.
 - Some broadened entries (ἐφ, ἐπ, παῤ, ἔστιν) run far past 230 characters; the build allows it, but they may deserve tidying.
+
+## 2026-12-09 · eighth wave (029–032)
+- Rule 5b: 10.3 stray full stop after φέρειν; 10.7 and 10.8 ἣ for ἢ; 10.8 ὲν for ἐν — check against Leopold's page.
+- Kept as printed with notes: 10.9 τί τε ἐστὶ; 10.33 question mark after τρυφή; προιόντος/προιέναι without diaeresis. Hedged: 10.7 last sentence, 10.9 αὔθαδες, 10.12, 10.19 ἀνδρονομούμενοι, 10.22 ὑπάγεις, 10.28, 10.31 Σωκρατικόν, 10.36 μὴ … ἔσται.

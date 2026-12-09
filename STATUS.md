@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-09 16:33 UTC_
+_Last changed: 2026-12-09 16:37 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -26,7 +26,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Story of Sinuhe** (`sinuhe`) — waiting in line: 0 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — waiting in line: 0 of 9 parts published
-- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 60 of 91 parts published
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 63 of 91 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -40,7 +40,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 12 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — waiting in line: 1 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — waiting in line: 16 of 54 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 45 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 46 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 332 nights published. Last log line: 2026-12-09 (unattended, transcribing run) · PDF 1244–1251 (pp. 1222–1229) · 174 lines · 49 disputes (9/7/6/7/5/7/3/5) · low: none (medium: P1227L01 والخمسين, P1
+- **The Thousand and One Nights** — in progress: 332 nights published. Last log line: 2026-12-09 (unattended, transcribing run) · PDF 1204–1211 (pp. 1182–1189), the hole: 12:25Z claim abandoned (4h, no archive), taken over · 163 lines · 65 disput
 
 ## Not on any queue, not finished
 

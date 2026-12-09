@@ -229,3 +229,4 @@
 2026-12-09 raziel-227 (scan p. 46 lines 7-13, fol. 23b): 7 units, 98 words; 227: three parts of the waters Raziel-228 starts ובסוטה י״א פעמים מים.
 2026-12-09 raziel-228 (scan p. 46 lines 13-19, fol. 23b): 8 units, 130 words; 228: water eleven times Raziel-229 starts פלג אלהים מלא מים.
 2026-12-09 raziel-229 (scan p. 46 lines 20-25, fol. 23b): 7 units, 94 words; 229: God's channel Raziel-230 starts לכן בישעיה פתח.
+2026-12-09 raziel-230 (scan p. 46 lines 25-28, fol. 23b): 5 units, 63 words; 230: order of water, heaven, earth Raziel-231 starts בסדר המזלות.

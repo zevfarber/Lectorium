@@ -1,0 +1,25 @@
+{
+ "story": "raziel-104",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 4,
+ "generated": "2026-12-09T17:54:15Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0622,
+   "heard": "הרי המהלות גדולות הוקטנות כל כך.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "הֲרֵי הַמַּעֲלוֹת גְּדוֹלוֹת הוּא קְטַנּוֹת כֹּל כָּךְ."
+  }
+ ],
+ "residuePct": 25.0
+}

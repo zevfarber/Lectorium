@@ -1,0 +1,25 @@
+{
+ "story": "raziel-101",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T17:52:14Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.7,
+   "cpc": 0.0548,
+   "heard": "הגהה 12 אותיות אלא נראה לייהיהי השריהיה",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "הַגָּהָה שְׁתֵּים עֶשְׂרֵה אוֹתִיּוֹת אֵלֶּה נִרְאֶה לִי אֶהְיֶה אֲשֶׁר אֶהְיֶה,"
+  }
+ ],
+ "residuePct": 33.33
+}

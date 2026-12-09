@@ -12,3 +12,18 @@
 - lisichka-sestrichka-a…d carry titleEn "The Fox (part N)"; the conventions would suggest "Little Sister Fox". Changing needs parts.json and units.json together, then a rebuild.
 - In the Ukrainian passages of lisichka-b the voice reads the bracketed (Russian-leaning) forms, as everywhere else; reading the print's own form instead is the alternative.
 - sestritsa-alenushka: the emend «биралъ» → «бралъ» is a judgement call (could be a dialect form); шелкова stress (ё or not) unconfirmed.
+
+## 2026-12-09 · second readings of volk-i-koza, snegurushka-i-lisa, kot-i-lisa, lisa-i-petukh
+- kot-i-lisa p. 72: the first reader's «положплъ» (emended to положилъ) is an over-inked и (at 2400 dpi its counter is the slanted sliver of the и in «схорони» on the same line, not the open rectangle of the п beside it). The source now reads «положилъ» and the emend.json entry is removed: the scan's inking again, as in vasilisa.
+- Doubtful, decided meanwhile: snegurushka p. 35 a tiny upright dot over the а of «одна» (in «я одна у дѣдушки») taken as a speck, not a stress mark. If it is a worn acute, the text should read «одна́». Also p. 35 «соглашались,» has a faint tick above the comma, taken as a speck, not a semicolon.
+- lisa-i-petukh: the omission is printed as two lines of spaced dots (7 + 8) and is given as 15 dots in one run. The drafter may prefer to render it as a single «…» marked omission in `t`. Kept as printed for now. «Ахъ. лиса!» is a full stop (checked at 1600 dpi) and is kept, not emended.
+
+## 2026-12-09 · second readings of lisa-i-teterev, lisa-i-rak, zhuravl-i-tsaplya
+- lisa-i-teterev p. 30: the grave over «Бу̀» (second refrain), kept by the first reader, is dropped. At 1200 dpi it is a thin hairline floating above cap height, unlike the printer's solid accents set close to the letter (cf. «не́» p. 90), and like the stray ticks on the same page (one above the dash before the third refrain). If it is a worn grave, the text should read «Бу̀-бу-бу». The third refrain «бу бу-бу» (no hyphen) is kept as printed; not emended.
+- lisa-i-rak p. 31: «дабѣгла. а ракъ» full stop before lower case confirmed; kept, not emended (punctuation: could be an emend like repka's «дѣдка. дѣдко» if the drafter prefers).
+- zhuravl-i-tsaplya: «Выдь за меня замужъ. — Нѣтъ…» has no closing guillemet (the heron's reply runs on in dash form) and «кормить то» has no hyphen; both confirmed and kept as printed.
+
+## 2026-12-09 · second reading of kozma-skorobogatoy
+- Corrected against the first reading (image settles it): p. 43 «всё обѣдаютъ» (not объѣдаютъ); p. 44 «таки много жирнаго поѣла» (no second «я»); fn. p. 45 «не пріѣхалъ? — Ему» (no closing »); p. 49 «зеленый садъ. и стали» (full stop, no comma tail) and the tale's last word «испакостѝла.» (full stop). The two full stops before lower case are kept, not emended (like lisa-i-rak «дабѣгла. а»); the drafter may prefer a punctuation emend.
+- p. 48 «зять!, много»: hairline mark after «!» dropped as stray (not a comma; real commas in this sort are heavy with a tail).
+- Split proposed (not applied): ~1,390 words, no variants → kozma-skorobogatoy-a (pp. 42–44, the first printed paragraph) and -b (pp. 44–49, from «На другой день»), as vasilisa-prekrasnaya. The variant tale (fn. 5, ~1,450 words, Никита Македонской) stays a footnote in -b, where its marker («царевнѣ») stands, as kot-i-lisa fn. 3 and repka fn. 4; a third part for it is not provided for by conventions (only numbered variants become parts). Its note will be very long — decide whether such footnote-variants should become their own parts.

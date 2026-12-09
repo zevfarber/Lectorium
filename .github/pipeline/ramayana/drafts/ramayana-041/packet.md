@@ -1,7 +1,7 @@
 # Draft packet — ramayana-041: Aṃśumat finds the horse (Bālakāṇḍa 41; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-116 novel tokens (novel-forms.json), 78 known (known-forms.json — reuse their readings and glosses).
+111 novel tokens (novel-forms.json), 83 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

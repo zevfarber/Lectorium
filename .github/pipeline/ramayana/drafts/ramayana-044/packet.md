@@ -1,7 +1,7 @@
 # Draft packet — ramayana-044: Bhagīratha's offering of water and the merit of the Gaṅgā story (Bālakāṇḍa 44; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-99 novel tokens (novel-forms.json), 85 known (known-forms.json — reuse their readings and glosses).
+96 novel tokens (novel-forms.json), 88 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

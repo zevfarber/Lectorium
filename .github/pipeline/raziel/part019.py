@@ -1,0 +1,168 @@
+# Sefer Raziel ha-Malakh, Amsterdam 1701: fol. 10b, from "מרוח הוא רוח נבואה" (line 7 of scan p. 20) to
+# "וכבוד ה' בא אל הבית" (line 18 of scan p. 20). The kinds of spirit: prophecy, might, prophecy for a time,
+# music and sadness, wisdom, the winds as God's servants, and the four times a spirit lifted Ezekiel.
+# Raziel-020 begins at "וכל הלמוד בקול" (line 18 of scan p. 20).
+# t = the print, letter for letter (unpointed), with editor's punctuation; corrections listed in EMEND (none).
+# v = the editor's vocalization, word for word with t. In this type ד/ר, ה/ח/ת, כ/מ/ב, ם/ס and ו/י look
+# alike; such letters are read silently by sense.
+# Each unit: (t, v, tr, l, i, n, flags).
+
+EMEND = []
+
+U = [
+# 1
+("מרוח הוא רוח נבואה שנקראת רוח אלהים, כי מתנת אלהים היא בתוספת חכמה, כמו שאמר פרעה: הנמצא כזה איש אשר רוח אלהים בו.",
+ "מֵרוּחַ הוּא רוּחַ נְבוּאָה שֶׁנִּקְרֵאת רוּחַ אֱלֹהִים כִּי מַתְּנַת אֱלֹהִים הִיא בְּתוֹסֶפֶת חָכְמָה כְּמוֹ שֶׁאָמַר פַּרְעֹה הֲנִמְצָא כָזֶה אִישׁ אֲשֶׁר רוּחַ אֱלֹהִים בּוֹ",
+ "Me-ru'ach hu ru'ach nevu'a she-nikret ru'ach Elohim, ki matnat Elohim hi be-tosefet chokhma, kemo she-amar Par'o: ha-nimtsa kha-ze ish asher ru'ach Elohim bo.",
+ "Beyond breath is the spirit of prophecy, which is called the spirit of God, for it is a gift of God in addition to wisdom, as Pharaoh said: 'Can such a one be found, a man in whom is the spirit of God?'",
+ "Above breath stands the spirit of prophecy, called 'the spirit of God', for it is God's gift, given on top of wisdom; so Pharaoh said, 'Can we find a man like this, with the spirit of God in him?'",
+ "Genesis 41:38, said of Joseph. מרוח picks up the last word of the section before: the beast has breath (רוח), and above breath is the spirit of prophecy.",
+ {"p": True}),
+# 2
+("הנה יעקב, ברוב צער של יוסף נסתלקה רוח נבואה ממנו, והיה כאדם מבוהל, ואמר נסתרה דרכי מה׳;",
+ "הִנֵּה יַעֲקֹב בְּרֹב צַעַר שֶׁל יוֹסֵף נִסְתַּלְּקָה רוּחַ נְבוּאָה מִמֶּנּוּ וְהָיָה כְּאָדָם מְבֹהָל וְאָמַר נִסְתְּרָה דַרְכִּי מֵאֲדֹנָי",
+ "Hine Ya'akov, be-rov tsa'ar shel Yosef nistalka ru'ach nevu'a mimenu, ve-haya ke-adam mevohal, ve-amar nistera darki me-Adonay;",
+ "Behold Jacob: in the greatness of the sorrow of Joseph the spirit of prophecy departed from him, and he was like a man dismayed, and he said, 'My way is hidden from the LORD';",
+ "Look at Jacob: in his deep grief over Joseph the spirit of prophecy left him, and he was like a man in panic, and he said, 'My way is hidden from the LORD';",
+ "'My way is hidden from the LORD' is Isaiah 40:27, where 'Jacob' is the people; here it is put in the patriarch's mouth. The rabbis taught that the Presence does not rest on a man in sadness, and that the spirit left Jacob for all the years Joseph was lost.",
+ {}),
+# 3
+("וכאשר שמע כי יוסף במצרים נהפך לבו מהרהורי, ותחי רוח יעקב.",
+ "וְכַאֲשֶׁר שָׁמַע כִּי יוֹסֵף בְּמִצְרַיִם נֶהְפַּךְ לִבּוֹ מֵהִרְהוּרֵי וַתְּחִי רוּחַ יַעֲקֹב",
+ "Ve-kha'asher shama ki Yosef be-Mitsrayim nehpakh libo me-hirhurei, va-tchi ru'ach Ya'akov.",
+ "And when he heard that Joseph was in Egypt, his heart turned from the brooding, and the spirit of Jacob revived.",
+ "But when he heard that Joseph was in Egypt, his heart turned from its brooding, and 'the spirit of Jacob revived'.",
+ "Genesis 45:27; the rabbis read 'revived' as the return of prophecy. מהרהורי is printed so, as if a noun should follow ('from the thoughts of ...'); perhaps מהרהוריו, 'from his brooding', was meant.",
+ {}),
+# 4
+("בכל מקום שכתוב ותהי עליו רוח אלהים, הוא רוח נבואה או רוח גבורה;",
+ "בְּכָל מָקוֹם שֶׁכָּתוּב וַתְּהִי עָלָיו רוּחַ אֱלֹהִים הוּא רוּחַ נְבוּאָה אוֹ רוּחַ גְּבוּרָה",
+ "Be-khol makom she-katuv va-tehi alav ru'ach Elohim, hu ru'ach nevu'a o ru'ach gevura;",
+ "In every place where it is written 'and the spirit of God was upon him', it is a spirit of prophecy or a spirit of might;",
+ "Wherever Scripture says 'the spirit of God came upon him', it means the spirit of prophecy or the spirit of might;",
+ None, {}),
+# 5
+("בכל מקום שיאמר דבר ה׳, הוא דבור, כמו וידבר ה׳ אל משה;",
+ "בְּכָל מָקוֹם שֶׁיֹּאמַר דְּבַר אֲדֹנָי הוּא דִּבּוּר כְּמוֹ וַיְדַבֵּר אֲדֹנָי אֶל מֹשֶׁה",
+ "Be-khol makom she-yomar dvar Adonay, hu dibur, kemo va-yedaber Adonay el Moshe;",
+ "in every place where it says 'the word of the LORD', it is speech, as 'and the LORD spoke to Moses';",
+ "wherever it says 'the word of the LORD', it means speech, as in 'the LORD spoke to Moses'.",
+ None, {}),
+# 6
+("אין דבור בלתי רוח, והרוח בלתי דבור ובדבור.",
+ "אֵין דִּבּוּר בִּלְתִּי רוּחַ וְהָרוּחַ בִּלְתִּי דִבּוּר וּבְדִבּוּר",
+ "Ein dibur bilti ru'ach, ve-ha-ru'ach bilti dibur u-ve-dibur.",
+ "There is no speech without spirit, and the spirit [is] without speech and with speech.",
+ "There is no speech without spirit, but spirit can be with speech or without it.",
+ "The compressed phrase seems to mean that spirit exists both apart from speech and within it, while speech never exists without spirit.",
+ {}),
+# 7
+("רוח גבורה, כמו בעתניאל בן קנז: ותהי עליו רוח ה׳ וגו׳, וביפתח ובשמשון ובדוד, רוח ה׳ הוא רוח גבורה.",
+ "רוּחַ גְּבוּרָה כְּמוֹ בְּעָתְנִיאֵל בֶּן קְנַז וַתְּהִי עָלָיו רוּחַ אֲדֹנָי וְגוֹמֵר וּבְיִפְתָּח וּבְשִׁמְשׁוֹן וּבְדָוִד רוּחַ אֲדֹנָי הוּא רוּחַ גְּבוּרָה",
+ "Ru'ach gevura, kemo be-Otni'el ben Kenaz: va-tehi alav ru'ach Adonay ve-gomer, u-ve-Yiftach u-ve-Shimshon u-ve-David, ru'ach Adonay hu ru'ach gevura.",
+ "The spirit of might, as with Othniel son of Kenaz: 'and the spirit of the LORD was upon him' and so on; and with Jephthah and with Samson and with David, the spirit of the LORD is a spirit of might.",
+ "The spirit of might: as with Othniel son of Kenaz, 'the spirit of the LORD came upon him', and so on, and with Jephthah, Samson and David; there 'the spirit of the LORD' is the spirit of might.",
+ "Judges 3:10 (Othniel), 11:29 (Jephthah), 14:6 (Samson); 1 Samuel 16:13 (David).",
+ {"p": True}),
+# 8
+("רוח נבואה לשעות: לא ידע נביא מה מדבר, אך השומעים בשעה שדבר יבינו.",
+ "רוּחַ נְבוּאָה לְשָׁעוֹת לֹא יֵדַע נָבִיא מָה מְדַבֵּר אַךְ הַשּׁוֹמְעִים בְּשָׁעָה שֶׁדִּבֵּר יָבִינוּ",
+ "Ru'ach nevu'a le-sha'ot: lo yeda navi ma medaber, akh ha-shom'im be-sha'a she-diber yavinu.",
+ "A spirit of prophecy for hours: the prophet will not know what he speaks, but the hearers, at the hour that he spoke, will understand.",
+ "A spirit of prophecy for a time: the prophet does not know what he is saying, but those who hear him while he speaks understand.",
+ None, {}),
+# 9
+("כשיכוין הנפש בכלי זמר ובנגון, ויחשוב יראת אלהים, יבא עליו רוח אמת;",
+ "כְּשֶׁיְּכַוֵּן הַנֶּפֶשׁ בִּכְלֵי זֶמֶר וּבְנִגּוּן וְיַחְשֹׁב יִרְאַת אֱלֹהִים יָבֹא עָלָיו רוּחַ אֱמֶת",
+ "Ke-she-yekhaven ha-nefesh bi-khlei zemer u-ve-nigun, ve-yachshov yir'at Elohim, yavo alav ru'ach emet;",
+ "When he directs the soul with instruments of song and with melody, and thinks the fear of God, a spirit of truth will come upon him;",
+ "When a man sets his soul on instruments of music and on melody, and thinks on the fear of God, a true spirit comes upon him;",
+ "So Elisha called for a minstrel, and 'when the minstrel played, the hand of the LORD came upon him' (2 Kings 3:15).",
+ {}),
+# 10
+("אבל בעצבות רוח רעה מבעתו; ע״כ ישמח הלב באהבת בוראו.",
+ "אֲבָל בְּעַצְבוּת רוּחַ רָעָה מְבַעַתּוֹ עַל־כֵּן יִשְׂמַח הַלֵּב בְּאַהֲבַת בּוֹרְאוֹ",
+ "Aval be-atsvut ru'ach ra'a meva'ato; al-ken yismach ha-lev be-ahavat bor'o.",
+ "but in sadness an evil spirit terrifies him; therefore let the heart rejoice in the love of its Creator.",
+ "but in sadness an evil spirit torments him. So let the heart be glad in the love of its Creator.",
+ "'An evil spirit terrifies him' echoes Saul (1 Samuel 16:14-15), who was soothed by David's harp.",
+ {}),
+# 11
+("רוח נבואה: כאליהו ואלישע ומשה ויהושע וזקנים.",
+ "רוּחַ נְבוּאָה כְּאֵלִיָּהוּ וֶאֱלִישָׁע וּמֹשֶׁה וִיהוֹשֻׁעַ וּזְקֵנִים",
+ "Ru'ach nevu'a: ke-Eliyahu ve-Elisha u-Moshe vi-Yehoshua u-zkenim.",
+ "Spirit of prophecy: as Elijah and Elisha, and Moses and Joshua and elders.",
+ "The spirit of prophecy: as with Elijah and Elisha, and Moses, Joshua and the elders.",
+ "Elisha asked for a double share of Elijah's spirit (2 Kings 2:9); Moses' spirit rested on Joshua and on the seventy elders (Numbers 27:18, 11:25).",
+ {"p": True}),
+# 12
+("רוח חכמה: כבצלאל.",
+ "רוּחַ חָכְמָה כִּבְצַלְאֵל",
+ "Ru'ach chokhma: ki-Vtsal'el.",
+ "Spirit of wisdom: as Bezalel.",
+ "The spirit of wisdom: as with Bezalel.",
+ "Exodus 31:3, the builder of the Tabernacle.",
+ {}),
+# 13
+("רוח משרת של הקב״ה: ורוח נסע מאת ה׳, ויהפך ה׳ רוח ים חזק מאוד, והנה רוח גדולה; שלוחין הן, כמו עושה מלאכיו רוחות.",
+ "רוּחַ מְשָׁרֵת שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא וְרוּחַ נָסַע מֵאֵת אֲדֹנָי וַיַּהֲפֹךְ אֲדֹנָי רוּחַ יָם חָזָק מְאֹד וְהִנֵּה רוּחַ גְּדוֹלָה שְׁלוּחִין הֵן כְּמוֹ עֹשֶׂה מַלְאָכָיו רוּחוֹת",
+ "Ru'ach mesharet shel ha-Kadosh-barukh-hu: ve-ru'ach nasa me-et Adonay, va-yahafokh Adonay ru'ach yam chazak me'od, ve-hine ru'ach gedola; shluchin hen, kemo ose mal'akhav ruchot.",
+ "Spirit, servant of the Holy-One-blessed-be-He: 'and a wind went out from the LORD', 'and the LORD turned a very strong sea wind', 'and behold, a great wind'; messengers they are, as '(he) makes his angels winds'.",
+ "Spirit as servant of the Holy One, blessed be he: 'a wind went out from the LORD', 'the LORD turned a very strong west wind', 'and there was a great wind'; these are messengers, as it says, 'he makes the winds his messengers'.",
+ "Numbers 11:31, Exodus 10:19, 1 Kings 19:11, Psalm 104:4. רוח is both 'spirit' and 'wind', and מלאך both 'angel' and 'messenger'; a 'sea wind' is a west wind, from the Mediterranean.",
+ {"p": True}),
+# 14
+("אבל בעניין יחזקאל, שאמר ורוח נשאתני ותשא אותי רוח ה׳, הרוח ההוא הנושאות כיסא רם ונישא עם החיות, שנאמר אל אשר יהיה שמה הרוח ללכת, כי רוח החיה באופנים;",
+ "אֲבָל בְּעִנְיַן יְחֶזְקֵאל שֶׁאָמַר וְרוּחַ נְשָׂאַתְנִי וַתִּשָּׂא אוֹתִי רוּחַ אֲדֹנָי הָרוּחַ הַהוּא הַנּוֹשְׂאוֹת כִּסֵּא רָם וְנִשָּׂא עִם הַחַיּוֹת שֶׁנֶּאֱמַר אֶל אֲשֶׁר יִהְיֶה שָׁמָּה הָרוּחַ לָלֶכֶת כִּי רוּחַ הַחַיָּה בָּאוֹפַנִּים",
+ "Aval be-inyan Yechezkel, she-amar ve-ru'ach nesa'atni va-tisa oti ru'ach Adonay, ha-ru'ach ha-hu ha-nos'ot kise ram ve-nisa im ha-chayot, she-ne'emar el asher yihye shama ha-ru'ach lalekhet, ki ru'ach ha-chaya ba-ofanim;",
+ "But in the matter of Ezekiel, who said 'and a spirit lifted me' and 'a spirit of the LORD lifted me', that spirit is [among] those bearing the throne high and lifted up with the living creatures, as it is said, 'wherever the spirit would be, there to go', 'for the spirit of the living creature was in the wheels';",
+ "But with Ezekiel, who says 'a spirit lifted me up' and 'the spirit of the LORD lifted me', that spirit is what bears the high and exalted throne together with the living creatures, as it is said, 'wherever the spirit was to go, they went', 'for the spirit of the living creature was in the wheels';",
+ "Ezekiel 3:14 and 8:3, quoted loosely; the throne 'high and lifted up' is Isaiah 6:1; the wheels, Ezekiel 1:20. הנושאות, 'the ones bearing', is a feminine plural, as if the writer were thinking of the creatures.",
+ {"p": True}),
+# 15
+("כי כל פעם שנגלה הקב״ה בכח גבורות מרכבתו והחיות והאופנים, מכחו מתנשא יחזקאל;",
+ "כִּי כָל פַּעַם שֶׁנִּגְלָה הַקָּדוֹשׁ־בָּרוּךְ־הוּא בְּכֹחַ גְּבוּרוֹת מֶרְכַּבְתּוֹ וְהַחַיּוֹת וְהָאוֹפַנִּים מִכֹּחוֹ מִתְנַשֵּׂא יְחֶזְקֵאל",
+ "Ki khol pa'am she-nigla ha-Kadosh-barukh-hu be-khoach gevurot merkavto ve-ha-chayot ve-ha-ofanim, mi-kocho mitnase Yechezkel;",
+ "for every time that the Holy-One-blessed-be-He was revealed in the power of the mighty-deeds of his chariot and the living creatures and the wheels, by his power Ezekiel was lifted up;",
+ "for each time the Holy One, blessed be he, revealed himself in the mighty power of his chariot, its creatures and its wheels, it was by that power that Ezekiel was lifted;",
+ None, {}),
+# 16
+("שלא נמצא שנשאו הרוח טרם שנגלה עליו הקב״ה.",
+ "שֶׁלֹּא נִמְצָא שֶׁנְּשָׂאוֹ הָרוּחַ טֶרֶם שֶׁנִּגְלָה עָלָיו הַקָּדוֹשׁ־בָּרוּךְ־הוּא",
+ "She-lo nimtsa she-nesa'o ha-ru'ach terem she-nigla alav ha-Kadosh-barukh-hu.",
+ "for it is not found that the spirit lifted him before the Holy-One-blessed-be-He was revealed to him.",
+ "We never find the spirit lifting him before the Holy One, blessed be he, had revealed himself to him.",
+ None, {}),
+# 17
+("שני: ותשאני רוח, וקול כנפי החיות משיקות, ורוח נשאתני: זו פעם ראשונה;",
+ "שֶׁנֶּאֱמַר וַתִּשָּׂאֵנִי רוּחַ וְקוֹל כַּנְפֵי הַחַיּוֹת מַשִּׁיקוֹת וְרוּחַ נְשָׂאַתְנִי זוֹ פַּעַם רִאשׁוֹנָה",
+ "She-ne'emar: va-tisa'eni ru'ach, ve-kol kanfei ha-chayot mashikot, ve-ru'ach nesa'atni: zo pa'am rishona;",
+ "As it is said: 'and a spirit lifted me', 'and the sound of the wings of the living creatures touching', 'and a spirit lifted me': this is the first time;",
+ "As it says, 'a spirit lifted me up', 'the sound of the creatures' wings brushing one another', 'and a spirit lifted me': that is the first time;",
+ "Ezekiel 3:12-14. The print has שני, probably for the abbreviation שנ׳, 'as it is said'; the vowels and the voice follow that reading.",
+ {}),
+# 18
+("ופעם שניה: ודמות פניהם, אלו הפנים, ותשא אותי הרוח;",
+ "וּפַעַם שְׁנִיָּה וּדְמוּת פְּנֵיהֶם אֵלּוּ הַפָּנִים וַתִּשָּׂא אוֹתִי הָרוּחַ",
+ "U-fa'am shniya: u-dmut pneihem, elu ha-panim, va-tisa oti ha-ru'ach;",
+ "and a second time: 'and the likeness of their faces, these are the faces', 'and the spirit lifted me';",
+ "the second time: 'as for the likeness of their faces, they were the same faces', and then 'the spirit lifted me up';",
+ "Ezekiel 10:22 and 11:1.",
+ {}),
+# 19
+("והשלישית: ויעל כבוד ה׳ מעל תוך העיר, ורוח נשאתני;",
+ "וְהַשְּׁלִישִׁית וַיַּעַל כְּבוֹד אֲדֹנָי מֵעַל תּוֹךְ הָעִיר וְרוּחַ נְשָׂאַתְנִי",
+ "Ve-ha-shlishit: va-ya'al kevod Adonay me-al tokh ha-ir, ve-ru'ach nesa'atni;",
+ "and the third: 'and the glory of the LORD went up from upon the midst of the city', 'and a spirit lifted me';",
+ "the third: 'the glory of the LORD went up from the midst of the city', 'and a spirit lifted me up';",
+ "Ezekiel 11:23-24.",
+ {}),
+# 20
+("וה״ד: וכבוד ה׳ בא אל הבית:",
+ "וְהָרְבִיעִית וּכְבוֹד אֲדֹנָי בָּא אֶל הַבָּיִת",
+ "Ve-ha-revi'it: u-khvod Adonay ba el ha-bayit.",
+ "and the fourth: 'and the glory of the LORD came into the house'.",
+ "and the fourth: 'the glory of the LORD came into the house'.",
+ "Ezekiel 43:4-5, where a spirit lifts the prophet once more. וה״ד stands for והד׳, 'and the fourth' (dalet = four).",
+ {}),
+]

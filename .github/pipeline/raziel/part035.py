@@ -66,11 +66,11 @@ U = [
  "A hard sentence; the translation follows the words as closely as they allow.",
  {}),
 # 8
-("ועוד: בימות החורף, שהאויר קור, לגוף חם יוצא ניחור מפיו של אדם לחוץ, כמו עשן דק; אבל בימי קיץ, שהאויר חם והגוף חם, לא יובדל זה מזה:",
- "וְעוֹד בִּימוֹת הַחֹרֶף שֶׁהָאֲוִיר קַר לַגּוּף חַם יוֹצֵא נִיחוֹר מִפִּיו שֶׁל אָדָם לַחוּץ כְּמוֹ עָשָׁן דַּק אֲבָל בִּימֵי קַיִץ שֶׁהָאֲוִיר חַם וְהַגּוּף חַם לֹא יֻבְדַּל זֶה מִזֶּה",
- "Ve-od: bi-mot ha-choref, she-ha-avir kar, la-guf cham yotse nichor mi-piv shel adam la-chuts, kmo ashan dak; aval bi-mei kayits, she-ha-avir cham ve-ha-guf cham, lo yuvdal ze mi-ze.",
- "And further: in the days of winter, when the air is cold, to the warm body, breath goes out from a man's mouth outside, like fine smoke; but in the days of summer, when the air is warm and the body warm, the one is not distinguished from the other.",
+("ועוד: בימות החורף, שהאויר קור, לגוף חם יוצא ניהור מפיו של אדם לחוץ, כמו עשן דק; אבל בימי קיץ, שהאויר חם והגוף חם, לא יובדל זה מזה:",
+ "וְעוֹד בִּימוֹת הַחֹרֶף שֶׁהָאֲוִיר קַר לַגּוּף חַם יוֹצֵא נִיהוֹר מִפִּיו שֶׁל אָדָם לַחוּץ כְּמוֹ עָשָׁן דַּק אֲבָל בִּימֵי קַיִץ שֶׁהָאֲוִיר חַם וְהַגּוּף חַם לֹא יֻבְדַּל זֶה מִזֶּה",
+ "Ve-od: bi-mot ha-choref, she-ha-avir kar, la-guf cham yotse nihor mi-piv shel adam la-chuts, kmo ashan dak; aval bi-mei kayits, she-ha-avir cham ve-ha-guf cham, lo yuvdal ze mi-ze.",
+ "And further: in the days of winter, when the air is cold, to the warm body, vapour goes out from a man's mouth outside, like fine smoke; but in the days of summer, when the air is warm and the body warm, the one is not distinguished from the other.",
  "Again: in winter, when the air is cold and the body warm, a man's breath comes out of his mouth like a fine smoke; but in summer, when air and body are both warm, you cannot tell one from the other.",
- "ניחור is printed so; 'breath' is a guess from the sense.",
+ "Nihor, 'breath' or 'vapour', is the author's word for the moist breath of speech; it comes back in the next part.",
  {}),
 ]

@@ -140,3 +140,4 @@
 2026-12-09 raziel-138 (scan p. 36 lines 15-18, fol. 18b): 3 units, 62 words; 138 drafted in-session Raziel-139 starts הרוצה לדעת באיזה מקום ראש התלי.
 2026-12-09 raziel-139 (scan p. 36 lines 18-21, fol. 18b): 3 units, 49 words; 139 drafted in-session Raziel-140 starts מן ראש התלי עומד במזל.
 2026-12-09 raziel-140 (scan p. 36 lines 21-25, fol. 18b): 7 units, 89 words; 140 drafted in-session Raziel-141 starts טא״ק אש.
+2026-12-09 raziel-141 (scan p. 36 lines 25-29, fol. 18b): 5 units, 63 words; 141 drafted in-session Raziel-142 starts שנים עשר מזלות.

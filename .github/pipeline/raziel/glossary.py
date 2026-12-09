@@ -8786,4 +8786,13 @@ G = {
 "וגובהו": "וְגָבְהוֹ — and its height (וְ + גֹּבַהּ + ־וֹ)",
 "ושפלותו": "וְשִׁפְלוּתוֹ — and its lowness (וְ + שִׁפְלוּת + ־וֹ)",
 "ארוכ׳": "עֲרוּכִים — read ערוכים, arranged (printed with א for ע and ק for כ, and shortened)",
+"הגלגל": "הַגַּלְגַּל — the wheel, the sphere (הַ + גַּלְגַּל)",
+"והמאורו׳": "וְהַמְּאוֹרוֹת — and the lights, the luminaries (וְ + הַ + מְאוֹרוֹת, shortened)",
+"סדור": "סָדוּר — arranged, set in order",
+"ונתון": "וְנָתוּן — and set, placed (וְ + passive participle of נתן)",
+"בעוביו": "בְּעָבְיוֹ — in its thickness (בְּ + עֳבִי + ־וֹ)",
+"וארוקים": "וַעֲרוּכִים — read וערוכים, and arranged (printed with א for ע and ק for כ)",
+"ואינם": "וְאֵינָם — and they are not (וְ + אֵין + ־ָם)",
+"זזים": "זָזִים — move (participle of זוז, plural)",
+"קביעות": "קְבִיעוּת — fixedness, being set in place",
 }

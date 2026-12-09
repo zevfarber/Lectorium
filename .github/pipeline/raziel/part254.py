@@ -1,0 +1,60 @@
+# raziel-254: scan p. 49 lines 1-8 (fol. 25a). Why Shehakim differs from all the heavens: God's strength, pride, Presence, Torah, and the heavenly Jerusalem and Temple are there, each shown from a verse; the upper Jerusalem built of precious stones, hanging in chains of fire, shining with the sun's wheel, full of camps of angels.
+EMEND = []
+U = [
+# 1
+("מה שהיה לכם עזרה; ועוז בגי׳ עם המלה מן.",
+ "מַה שֶּׁהָיָה לָכֶם עֶזְרָה וְעֹז בְּגִימַטְרִיָּא עִם הַמִּלָּה מָן",
+ "Ma she-haya lakhem ezra; ve-oz be-gimatriyya im ha-milla man.",
+ "What was a help to you; and 'strength' in gematria with the word 'manna'.",
+ "[Strength in the skies] is what was a help to you; and 'strength' (oz) is equal in gematria, with the word itself, to 'manna' (man).",
+ "We cannot check this count as we read it: עוז is 83 and מן is 90; 'with the word' may mean adding the number of letters or words. We cannot read the clause with confidence.",
+ {}),
+# 2
+("למה נשתנ׳ שחקי׳ מכל רקיעי מרומים? מפני שגבורתו של הקב״ה כתוב׳: ועוזו, גאותו, שכינתו, תורתו, ירושלים ובית המקדש.",
+ "לָמָּה נִשְׁתַּנּוּ שְׁחָקִים מִכָּל רְקִיעֵי מְרוֹמִים מִפְּנֵי שֶׁגְּבוּרָתוֹ שֶׁל הַקָּדוֹשׁ-בָּרוּךְ-הוּא כְּתוּבָה וְעֻזּוֹ גַּאֲוָתוֹ שְׁכִינָתוֹ תּוֹרָתוֹ יְרוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ",
+ "Lamma nishtannu shechakim mi-kol reki'ei meromim? Mipnei she-gevurato shel ha-Kadosh-barukh-hu ketuva: ve-uzzo, ga'avato, shekhinato, torato, Yerushalayim u-veit ha-mikdash.",
+ "Why does Shehakim differ from all the firmaments of the heights? Because the might of the Holy One, blessed be He, is written [there]: and his strength, his pride, his Presence, his Torah, Jerusalem and the Temple.",
+ "Why is Shehakim different from all the other heavens on high? Because there, Scripture says, are the might of the Holy One, blessed be He: his strength, his majesty, his Presence, his Torah, and Jerusalem and the Temple.",
+ "",
+ {"p": True}),
+# 3
+("עזו, דכתיב תנו עוז לאלהים על ישראל גאותו ועזו בשחקים. גאותו, דכתיב רוכב שמים בעזרך ובגאותו שחקים.",
+ "עֻזּוֹ דִּכְתִיב תְּנוּ עֹז לֵאלֹהִים עַל יִשְׂרָאֵל גַּאֲוָתוֹ וְעֻזּוֹ בַּשְּׁחָקִים גַּאֲוָתוֹ דִּכְתִיב רוֹכֵב שָׁמַיִם בְּעֶזְרֶךָ וּבְגַאֲוָתוֹ שְׁחָקִים",
+ "Uzzo, dikhtiv tenu oz le-Elohim al Yisra'el ga'avato ve-uzzo ba-shechakim. Ga'avato, dikhtiv rokhev shamayim be-ezrekha u-ve-ga'avato shechakim.",
+ "His strength, as is written 'give strength to God; over Israel is his pride, and his strength is in the skies'. His pride, as is written 'riding the heavens in your help, and in his pride the skies'.",
+ "His strength: 'Ascribe strength to God; his majesty is over Israel, and his strength is in the skies' (Ps 68:35). His majesty: 'who rides the heavens to your help, and the skies in his majesty' (Deut 33:26).",
+ "",
+ {}),
+# 4
+("שכינתו, דכתיב ויצו שחקים ממעל; אין צווי אלא שכינה, דכתיב ויצו ה׳ האלהים; שהקב״ה צוה שחקים מיני מאכל מזונות לישראל, שנ׳ וימטר עליהן מן לאכול.",
+ "שְׁכִינָתוֹ דִּכְתִיב וַיְצַו שְׁחָקִים מִמַּעַל אֵין צִוּוּי אֶלָּא שְׁכִינָה דִּכְתִיב וַיְצַו אֲדֹנָי הָאֱלֹהִים שֶׁהַקָּדוֹשׁ-בָּרוּךְ-הוּא צִוָּה שְׁחָקִים מִינֵי מַאֲכַל מְזוֹנוֹת לְיִשְׂרָאֵל שֶׁנֶּאֱמַר וַיַּמְטֵר עֲלֵיהֶן מָן לֶאֱכוֹל",
+ "Shekhinato, dikhtiv va-yetsav shechakim mi-ma'al; ein tsivvuy ella Shekhina, dikhtiv va-yetsav Adonay ha-Elohim; she-ha-Kadosh-barukh-hu tsivva shechakim minei ma'akhal mezonot le-Yisra'el, she-ne'emar va-yamter aleihen man le'ekhol.",
+ "His Presence, as is written 'and he commanded the skies above'; there is no commanding except the Presence, as is written 'and the LORD God commanded'; for the Holy One, blessed be He, commanded the skies kinds of food, sustenance for Israel, as it is said 'and he rained upon them manna to eat'.",
+ "His Presence: 'he commanded the skies above' (Ps 78:23), and a command always means the Presence, as in 'the LORD God commanded' (Gen 2:16). The Holy One, blessed be He, commanded the skies to provide all kinds of food for Israel, as it says, 'he rained manna on them to eat' (Ps 78:24).",
+ "",
+ {}),
+# 5
+("תורתו, דכתיב ועזו בשחקים, ואין עוז אלא תורה, שנ׳ ה׳ עוז לעמו יתן ה׳ יברך את עמו בשלום.",
+ "תּוֹרָתוֹ דִּכְתִיב וְעֻזּוֹ בַּשְּׁחָקִים וְאֵין עֹז אֶלָּא תּוֹרָה שֶׁנֶּאֱמַר אֲדֹנָי עֹז לְעַמּוֹ יִתֵּן אֲדֹנָי יְבָרֵךְ אֶת עַמּוֹ בַשָּׁלוֹם",
+ "Torato, dikhtiv ve-uzzo ba-shechakim, ve-ein oz ella Tora, she-ne'emar Adonay oz le-ammo yitten Adonay yevarekh et ammo va-shalom.",
+ "His Torah, as is written 'and his strength is in the skies', and there is no strength but Torah, as it is said 'the LORD will give strength to his people, the LORD will bless his people with peace'.",
+ "His Torah: 'his strength is in the skies', and 'strength' always means the Torah, as it says, 'The LORD will give strength to his people; the LORD will bless his people with peace' (Ps 29:11).",
+ "",
+ {}),
+# 6
+("ירושלים ובית המקדש: כשהיא בנויה באבנים טובות ובמרגליות, באבן ספיר ובברכה, וכל מיני אבן יקרה; שנ׳ ושחקים יזלו צדק, אין צדק אלא ירושלים ובית המקדש, דכתיב צדק ילין בה ועתה מרצחין.",
+ "יְרוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ כְּשֶׁהִיא בְּנוּיָה בַּאֲבָנִים טוֹבוֹת וּבְמַרְגָּלִיּוֹת בְּאֶבֶן סַפִּיר וּבְבָרֶקֶת וְכָל מִינֵי אֶבֶן יְקָרָה שֶׁנֶּאֱמַר וּשְׁחָקִים יִזְּלוּ צֶדֶק אֵין צֶדֶק אֶלָּא יְרוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ דִּכְתִיב צֶדֶק יָלִין בָּהּ וְעַתָּה מְרַצְּחִין",
+ "Yerushalayim u-veit ha-mikdash: ke-she-hi benuya ba-avanim tovot u-ve-margaliyyot, be-even sappir u-ve-vareket, ve-khol minei even yekara; she-ne'emar u-shechakim yizzelu tsedek, ein tsedek ella Yerushalayim u-veit ha-mikdash, dikhtiv tsedek yalin bah ve-atta meratschin.",
+ "Jerusalem and the Temple: when it is built with good stones and pearls, with sapphire stone and emerald(?), and all kinds of precious stone; as it is said 'and let the skies pour down righteousness'; there is no righteousness but Jerusalem and the Temple, as is written 'righteousness lodged in her, and now murderers'.",
+ "Jerusalem and the Temple: the [upper] city built of fine stones and pearls, of sapphire and emerald and every kind of precious stone. As it says, 'let the skies pour down righteousness' (Isa 45:8), and 'righteousness' means Jerusalem and the Temple, as it says, 'righteousness lodged in her, but now murderers' (Isa 1:21).",
+ "The print has ובברכה, 'and in blessing'; we read ובברקת, 'and emerald', with doubt.",
+ {}),
+# 7
+("וירושלים ובית המקדש עומדים ותלויים בשלשלאות של אש בשחקים, וביום הולך ומבהיקים בגלגל חמה, ומלאכי צבאות מחנות מחנות בתוכו.",
+ "וִירוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ עוֹמְדִים וּתְלוּיִים בְּשַׁלְשְׁלָאוֹת שֶׁל אֵשׁ בַּשְּׁחָקִים וּבַיּוֹם הוֹלֵךְ וּמַבְהִיקִים בְּגַלְגַּל חַמָּה וּמַלְאֲכֵי צְבָאוֹת מַחֲנוֹת מַחֲנוֹת בְּתוֹכוֹ",
+ "Vi-Yrushalayim u-veit ha-mikdash omdim u-teluyim be-shalshela'ot shel esh ba-shechakim, u-va-yom holekh u-mavhikim be-galgal chamma, u-mal'akhei tseva'ot machanot machanot be-tokho.",
+ "And Jerusalem and the Temple stand and hang on chains of fire in the skies, and by day it goes and they shine in the wheel of the sun, and angels of hosts, camps upon camps, within it.",
+ "The [upper] Jerusalem and Temple stand hanging on chains of fire in Shehakim; by day they move and shine with the wheel of the sun, and camp upon camp of the angels of the hosts are within.",
+ "The heavenly Jerusalem and Temple stand over the earthly ones (Taanit 5a; Hagigah 12b puts the altar in Zevul).",
+ {}),
+]

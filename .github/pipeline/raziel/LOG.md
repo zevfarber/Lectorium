@@ -115,3 +115,4 @@
 2026-12-09 raziel-113 (scan p. 33 line 41 to p. 34 line 3, fol. 17a-17b): 3 units, 53 words; 113 drafted in-session Raziel-114 starts על מעלה י״א.
 2026-12-09 raziel-114 (scan p. 34 lines 3-6, fol. 17b): 3 units, 52 words; 114 drafted in-session Raziel-115 starts ברקיע אהל יפה.
 2026-12-09 raziel-115 (scan p. 34 lines 6-7 and the list of planets, fol. 17b): 6 units, 52 words; 115 drafted in-session Raziel-116 starts שב״תי קר ויבש.
+2026-12-09 raziel-116 (scan p. 34, two lines of small type under the list, fol. 17b): 2 units, 30 words; 116 drafted in-session Raziel-117 starts באלו ד׳ מעונות.

@@ -8014,5 +8014,245 @@
   "status": 200,
   "bytes": 81962,
   "sha256": "ca40ad11bccde10286fb236e6daf1a33a0abe882a22afe95f0c20f0a2334149f"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-09T09:59:38Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-09T09:59:39Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-09T09:59:40Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-09T09:59:41Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n0.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0000.jpg",
+  "at": "2026-12-09T09:59:46Z",
+  "status": 200,
+  "bytes": 594207,
+  "sha256": "2ae0a1fb8db7fa9030f9b352676a6327d1b8fbdd056ab0b8564ee9883645f6bc"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n1.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0001.jpg",
+  "at": "2026-12-09T09:59:50Z",
+  "status": 200,
+  "bytes": 434963,
+  "sha256": "60bf188a37d5082a165eee7163ba8bcc8307bb7ace7ef328c3e68b4d45ee2344"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n2.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0002.jpg",
+  "at": "2026-12-09T09:59:52Z",
+  "status": 200,
+  "bytes": 1364329,
+  "sha256": "4be3a9480c3a83c6ede11b67c34cd763ba69e0b803f77c6a10087071f52c2f70"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n3.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0003.jpg",
+  "at": "2026-12-09T09:59:55Z",
+  "status": 200,
+  "bytes": 1433645,
+  "sha256": "e434c1bd1782b5a08e08d6673feeb8149a6f2d89e6b88a072166d0882a0e0b9c"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n4.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0004.jpg",
+  "at": "2026-12-09T09:59:58Z",
+  "status": 200,
+  "bytes": 1373072,
+  "sha256": "e854d38e4c4ecf4dacc651fdad0db714e924f06964b8c2b36cba58a350fc6bf8"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n5.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0005.jpg",
+  "at": "2026-12-09T10:00:01Z",
+  "status": 200,
+  "bytes": 1453623,
+  "sha256": "e3c6c0b5e91432e9a74a71a3e1782a55a473a2c9cfbe99e34c192b09f72777d4"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n6.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0006.jpg",
+  "at": "2026-12-09T10:00:03Z",
+  "status": 200,
+  "bytes": 1245310,
+  "sha256": "65521ab55fff8ad1f678a7906ae24f6a7b904aae3e2ff1a9fda723b42b48668e"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n7.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0007.jpg",
+  "at": "2026-12-09T10:00:06Z",
+  "status": 200,
+  "bytes": 1394919,
+  "sha256": "6c07f37b4c4e4b2bd432b265ca59cc696a093c605c32cb2a18a8af838b479e76"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n8.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0008.jpg",
+  "at": "2026-12-09T10:00:09Z",
+  "status": 200,
+  "bytes": 1293571,
+  "sha256": "35c959b9d7fab416ce648087132e33912281c6311ac499e5c73c0b459df15bee"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n9.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0009.jpg",
+  "at": "2026-12-09T10:00:12Z",
+  "status": 200,
+  "bytes": 1324364,
+  "sha256": "bea0550db9fd77880e8192f80b30e8ad490d0bcb73690ee40ddb4423ebebce4a"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n10.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0010.jpg",
+  "at": "2026-12-09T10:00:14Z",
+  "status": 200,
+  "bytes": 1383022,
+  "sha256": "f5c74253f898a8bfb3297596aac94d22dd3a0c7a0004b654bffe94b6940076e7"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n11.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0011.jpg",
+  "at": "2026-12-09T10:00:17Z",
+  "status": 200,
+  "bytes": 1311065,
+  "sha256": "67e8de3a7d8f3d367dfd31d4682b35d3be4f023af59bfc7bd33b97cdbbc404b6"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n12.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0012.jpg",
+  "at": "2026-12-09T10:00:20Z",
+  "status": 200,
+  "bytes": 1330438,
+  "sha256": "e216c573d3a6637d38faee3c3353d9532a780fbf3973354c6493d029a1c31d63"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n13.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0013.jpg",
+  "at": "2026-12-09T10:00:22Z",
+  "status": 200,
+  "bytes": 1348300,
+  "sha256": "4e03297d62297c63430f17ebcba17853cc8f3c436c19dd26ecedc0eb607d431e"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n14.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0014.jpg",
+  "at": "2026-12-09T10:00:25Z",
+  "status": 200,
+  "bytes": 1334204,
+  "sha256": "33544c382def2481d5864019e4b804e8373a53765b1375a9c2b0408de402c066"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n15.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0015.jpg",
+  "at": "2026-12-09T10:00:28Z",
+  "status": 200,
+  "bytes": 1377333,
+  "sha256": "fd078e725890df7951d3aa146960ca4c164e5931215e95aff4b9ef5d4f16fabb"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n16.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0016.jpg",
+  "at": "2026-12-09T10:00:31Z",
+  "status": 200,
+  "bytes": 1188592,
+  "sha256": "603aad3a55ebf09bd91477e0cbd3ee8dd070dbff60cc241b774432274b4088d0"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n17.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0017.jpg",
+  "at": "2026-12-09T10:00:34Z",
+  "status": 200,
+  "bytes": 1386354,
+  "sha256": "2b5760d13044f82345df62905d0970616102d3ac9579575acfa76dd71f5c83f1"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n18.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0018.jpg",
+  "at": "2026-12-09T10:00:37Z",
+  "status": 200,
+  "bytes": 1229350,
+  "sha256": "00ea7ad2da331618011fcd9f2ddd8e001e878af2670d12641c030c9d49c8c0ca"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n19.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0019.jpg",
+  "at": "2026-12-09T10:00:40Z",
+  "status": 200,
+  "bytes": 1387146,
+  "sha256": "601f4fca864df85ef823f272fc9088d4f516b5e4070d6f799086a8bba06a0dac"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n20.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0020.jpg",
+  "at": "2026-12-09T10:00:43Z",
+  "status": 200,
+  "bytes": 1163530,
+  "sha256": "6a1e486e7862590f19a58ef5f0f7084e2fb9bdd2784fc51b903ada61e1d088a3"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n21.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0021.jpg",
+  "at": "2026-12-09T10:00:46Z",
+  "status": 200,
+  "bytes": 1344420,
+  "sha256": "719a07012491229ecfda5cbdc77043d4afc7fe3ceb494ca5cc0cb00c5dd4215e"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n22.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0022.jpg",
+  "at": "2026-12-09T10:00:49Z",
+  "status": 200,
+  "bytes": 1210165,
+  "sha256": "96becf49849eb0333455e427ad4ba7d94b68d84a2989694b3b9917038f26e223"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n23.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0023.jpg",
+  "at": "2026-12-09T10:00:51Z",
+  "status": 200,
+  "bytes": 1322631,
+  "sha256": "d852d8e44af111ccbc58fb9956ec85cc8408d302ac8f23fe83fb0dce3af02400"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n24.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0024.jpg",
+  "at": "2026-12-09T10:00:54Z",
+  "status": 200,
+  "bytes": 1210403,
+  "sha256": "f7f825b679757b9750313ba9e385b581ad5bd97989f57c0d651685a19cf4da1f"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n25.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0025.jpg",
+  "at": "2026-12-09T10:00:57Z",
+  "status": 200,
+  "bytes": 1348264,
+  "sha256": "16d1a669ea612e2d46ca932c2f4edb27cbe70d32e5659b5697674779e4efe0c2"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2923.srimadvalmikiram0000trkr/page/n26.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2923.srimadvalmikiram0000trkr/n0026.jpg",
+  "at": "2026-12-09T10:01:00Z",
+  "status": 200,
+  "bytes": 1173553,
+  "sha256": "fa2879589c8751a97f15281fbe29ffa3c0ba1fec9da3477b61a6a2bddcd090a9"
  }
 ]

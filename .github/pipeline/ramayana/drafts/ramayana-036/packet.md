@@ -1,7 +1,7 @@
 # Draft packet — ramayana-036: The curse of Umā and the birth of Kārttikeya (Bālakāṇḍa 36; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-142 novel tokens (novel-forms.json), 73 known (known-forms.json — reuse their readings and glosses).
+139 novel tokens (novel-forms.json), 76 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

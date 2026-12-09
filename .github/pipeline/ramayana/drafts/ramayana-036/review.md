@@ -29,3 +29,33 @@ Considered and refused:
 - śl. 27 te as dative of interest: could be genitive; harmless. Kept.
 - śl. 20 i drops "then … thereupon" (tadā, tataḥ): filler adverbs, l has them. Kept.
 - Line counts and t: unchanged and checked.
+
+## Pass 2
+
+Decision on śl. 18 महातेजो: taken as the vocative of the bahuvrīhi mahā-tejas, addressed to Fire (hutāśana), not as a neuter accusative with raudram. Reasons: the gods' speech has no other address to Agni, and the vocative after tvam is the ordinary epic pattern; raudram stands for raudraṃ tejaḥ, the noun understood from the whole sarga (the object is likewise left unsaid in śl. 17). The accusative reading is grammatical and is admitted in the note; the sense hardly changes.
+
+Changes:
+- śl. 18 · l, i, n · minor · mahātejaḥ read as acc. n. with raudram · now voc. ('you of great splendour'), raudram with tejas understood; note gives both readings.
+- śl. 19 · n · style · "against the noun mahātejaḥ in the śloka before" no longer true · the note now ties mahātejāḥ to the same bahuvrīhi used of Fire in śl. 18.
+- śl. 24 · n · style · "present participle of an-iṣ" (no such root) · "of iṣ, 'want', with the negative an-".
+- gloss · शितिकण्ठस्य · major · reading and lemma siti (wrong IAST) · śiti.
+- gloss · बहुभार्या · major · 'having many wives' (wrong; the earth is a wife of many) · 'wife of many'.
+- gloss · महातेजो · minor · acc./voc. left open · voc. sg. m. of the bahuvrīhi mahā-tejas.
+- gloss · उक्तवाक्ये · minor · vākya labelled loc. sg. n.; as a bahuvrīhi agreeing with munau it is loc. sg. m. · fixed.
+- gloss · यत्तेजः · minor · yat, tejaḥ labelled acc.; they are nominative in the relative clause · nom./acc. sg. n.
+- gloss · तदग्निना · minor · tat labelled acc.; it is the subject of vyāptam · nom./acc. sg. n.
+- gloss · हिमवत्प्रभवे · minor · loc. sg. m.; agrees with śṛṅge (n.) · loc. sg. n.
+- gloss · यदिहोत्पद्यते · minor · utpadyate called passive/middle; it is a middle of a class-4 verb · present middle.
+- gloss · निर्वाणमधिगच्छतु · minor · 'let (them) reach' for a 3 sg. · 'let (it) reach'.
+- gloss · सुदुर्मेधे · minor · lemma durmedhas cannot give -medhe · durmedhā (ā-stem), voc. sg. f.
+- gloss · समन्यु…लोचना · minor · lemma locanā · locana, at the end of a bahuvrīhi.
+- gloss · सुरान्सुरपतिस्तदा · minor · sura-pati glossed 'Indra' outright; in this sarga it is Śiva · 'usually Indra'.
+- gloss · कार्तिकेयोऽग्निसंभवः · minor · reading kārttikeyaḥ did not follow the print · kārtikeyaḥ; usual spelling given in the gloss.
+- gloss · तस्यामासीत्परंतप · style · reading param-tapa · paraṃtapa.
+- gloss · विस्तरं · style · 'here adverbial' pinned to the line and against l (object of vaktum) · plain acc. sg. m.
+- gloss · दिव्यं, तेजः · style · "acc. sg. n.; nom./acc. sg. n." doubled (दिव्यं is nominative here) · "nom./acc. sg. n.".
+
+Considered and refused:
+- gloss · aprajā (युष्माकमप्रजाः): aprajas would also do; aprajā is a real stem. Kept.
+- gloss · ud-pad as lemma for utpadyate: the usual root spelling. Kept.
+- units, fresh read: cross-references to śloka numbers (2, 5, 6, 11, 17, 21, 25) checked and right; t unchanged; line counts checked.

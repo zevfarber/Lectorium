@@ -217,3 +217,4 @@
 2026-12-09 raziel-215 (scan p. 44 lines 5-11, fol. 22b): 13 units, 116 words; 215: month princes, Adar, Esther Raziel-216 starts נורי״אל על דינור.
 2026-12-09 raziel-216 (scan p. 44 lines 11-14, fol. 22b): 6 units, 52 words; 216: angels named for their rule Raziel-217 starts ולפי שהשמש.
 2026-12-09 raziel-217 (scan p. 44 lines 14-20, fol. 22b): 9 units, 108 words; 217: lights from the River of Fire Raziel-218 starts וברקיע השני.
+2026-12-09 raziel-218 (scan p. 44 lines 21-26, fol. 22b): 11 units, 121 words; 218: River of Fire around the waters, drawing Raziel-219 starts כך מה היה לכל מזל ומזל.

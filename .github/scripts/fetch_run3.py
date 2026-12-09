@@ -11,7 +11,7 @@ Rolling fetch (2026-12-09): a work too long to hold all its scan pages at once (
 .github/pipeline/<work>/rolling-fetch.json:
   {"ahead": 12, "url": "https://archive.org/download/{item}/page/n{leaf}.jpg",
    "dest": ".github/pipeline/<work>/source/pages/{item_dir}n{leaf:04d}.jpg", "item": "<default archive.org item>"}
-and the pages of the next `ahead` unpublished parts in parts.json (each part's "leaves": "a–b", optional "item") are
+and the pages of the next `ahead` unpublished parts in parts.json (each part's "leaves": "a–b" — or the field named by "field" — and optional "item") are
 fetched; so pages arrive a few parts before the run needs them and the repository grows with the work, not all at
 once. The workflow also runs on a schedule for this. A run stops starting new downloads after BUDGET seconds.
 """
@@ -49,9 +49,10 @@ def rolling():
     for spec_path in sorted(glob.glob(".github/pipeline/*/rolling-fetch.json")):
         spec = json.load(open(spec_path, encoding="utf-8"))
         parts = json.load(open(os.path.join(os.path.dirname(spec_path), "parts.json"), encoding="utf-8"))["parts"]
-        todo = [p for p in parts if p.get("status") not in ("published",) and p.get("leaves")][: int(spec.get("ahead", 12))]
+        field = spec.get("field", "leaves")                      # the part's page range: "a–b"
+        todo = [p for p in parts if p.get("status") not in ("published",) and p.get(field)][: int(spec.get("ahead", 12))]
         for p in todo:
-            a, b = (int(x) for x in p["leaves"].replace("-", "–").split("–"))
+            a, b = (int(x) for x in p[field].replace("-", "–").split("–"))
             item = p.get("item") or spec["item"]
             item_dir = (item + "/") if spec.get("per_item_dirs") else ""
             for leaf in range(a, b + 1):

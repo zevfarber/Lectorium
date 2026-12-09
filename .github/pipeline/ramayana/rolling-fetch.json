@@ -1,0 +1,9 @@
+{
+ "note": "Page images for the next parts, fetched by the runner a few parts ahead of the run (fetch_run3.py, 2026-12-09). r3.py hands out a part only once all its pages are here.",
+ "ahead": 15,
+ "item": "ksu.q2923.srimadvalmikiram0000trkr",
+ "per_item_dirs": true,
+ "url": "https://archive.org/download/{item}/page/n{leaf}.jpg",
+ "dest": ".github/pipeline/ramayana/source/pages/{item_dir}n{leaf:04d}.jpg",
+ "field": "pages"
+}

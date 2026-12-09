@@ -11,6 +11,9 @@ pre-1930 texts lack far more, wait for a licensed modern edition.)
 - Check: L. W. King, The Seven Tablets of Creation (1902), vol. I — his transliteration beside every line.
 - Signs: the copies — CT XIII (1901), King 1902 vol. II, KAR I (1915–19). The copy decides every sign. A line with no
   copy here (an "unpublished" tablet Langdon read in Berlin, or CT 34): signs written from Langdon's reading, flagged.
+  Owner's ruling 2026-12-09: where a copy exists but cannot be read sign by sign with confidence (faint, hatched,
+  turned drawings), the signs are also written from Langdon's reading (his accents/indices name the sign), with
+  `"fromReading": true` and a short note on the unit. Check the copy where it is legible; the flag says where it was not.
 - Sense: Langdon's and King's English, and Jensen's 1900 KB VI/1 (public domain), for sense only, never wording. No
   modern edition or translation (Lambert, Talon, Kämmerer & Metzler, Heidel, Speiser, Dalley, Foster…) is opened or
   recalled. Tablet V and the other places that later finds filled stay as Langdon has them: lost lines are lost.

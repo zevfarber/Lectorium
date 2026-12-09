@@ -1,5 +1,5 @@
 """The Vālmīki Rāmāyaṇa (Kumbakonam edition, Nirṇayasāgar Press 1905) — work hooks for .github/pipeline/run3/r3.py
-(set up 2026-12-09 with the pilot ramayana-001, Bālakāṇḍa sarga 2, at Zev's request; Run 3, after Afanasyev).
+(set up 2026-12-09 with the pilot ramayana-002, Bālakāṇḍa sarga 2, at Zev's request; Run 3, after Afanasyev).
 Built on the Śiva Purāṇa's hooks (Sanskrit, word-by-word like the Gita).
 
 Scan-based, two firings a part: ACTION establish (the Devanagari of one sarga read from the page images, one block per
@@ -153,7 +153,7 @@ if the sarga runs past the range, read on into the next page if it is here, othe
   numbers. Only the large-type text is the text. Read at full size; crop with a few lines of Python if needed.
 - Working draft: source/raw/{p['item']}_searchtext.txt.gz with its page index (OCR, a finding aid only; never adopt a
   reading from it without the image).
-- The model of form: source/established/ramayana-001.json.
+- The model of form: source/established/ramayana-002.json.
 
 ## What to write
 source/established/{p['id']}.json:
@@ -186,7 +186,7 @@ def packet(p):
     e = established(p)
     novel, known = forms(p)
     lines = [f"# Draft packet — {p['id']}: {e['name']} ({KANDA[p['kanda']][1]} {p['sarga']}; {p['group']})", '',
-             'Model of shape and register: ramayana-001.json (the pilot). Conventions: conventions.md.',
+             'Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.',
              f'{len(novel)} novel tokens (novel-forms.json), {len(known)} known (known-forms.json — reuse their readings and glosses).', '',
              '## The established text (cut your units from it by script; never retype)', '']
     for b in e['blocks']:

@@ -62,3 +62,14 @@ see no mark.
 The establisher of 006 read Bangja's sentence as running on to "…님ᄌᆞ 각〻 잇난이라" (0011-L col. 2), so the proverb
 "형산ᄇᆡᆨ옥과 여슈황금이 님ᄌᆞ 각〻 잇난이라" stood in neither part. It completes Bangja's speech, so it is appended to
 005 (reading as 006's establisher logged it; 각〻 doubtful, see drafts/chunhyang-006/establish-log.md) and 006 opens at 잔말〻고.
+
+## Corrected after drafting
+Checked against 0010-R (strips 3 and 4, and an enlarged crop of the page round column 7) after the drafter's report.
+- 0010-R c7: `이ᄋᆞ 상단 아곤드 바람이` → `이ᄋᆞ 상단아 근듸 바람이`. The crop shows 아 closing 상단아 (the calling ending,
+  as in 상단 안미리라), then 근 and 듸 (ㄷ with a long ㅣ), the same two glyphs as 근듸 at the foot of c8. 근 vs 곤 is
+  still a little uncertain (the stroke under ㄱ is short), but 드 was a misreading of 듸.
+- 0010-R c8: `독ᄒᆞ기로 근듸줄 붓들러` → `독ᄒᆞ기로 졍신이 어질ᄒᆞᆫ다 근듸쥴 붓들러`. Three words had been skipped (eye-skip
+  from c8 head to the 근듸 near its foot). The last glyph of 어질ᄒᆞᆫ다 is split by the half-strip line but is one ᄒᆞᆫ.
+  The rope word is 쥴 (ㅠ, two ticks), not 줄. Confirmed from the image.
+- 0010-R second-to-last column (c12): `그 ᄐᆡ도 형용은` → `그 ᄐᆡ도 그 형용은`. The second 그 is clear. Confirmed.
+- "after" and the last words of the part are unchanged. Four words added in all.

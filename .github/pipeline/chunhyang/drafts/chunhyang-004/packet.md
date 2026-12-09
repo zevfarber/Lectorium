@@ -1,7 +1,7 @@
 # Draft packet — chunhyang-004: Mongnyong surveys the view from Gwanghallu; Chunhyang comes out to the swing (leaves 6a–8a)
 
 Model of shape and register: chunhyang-001.json (the pilot). Conventions: notes.md.
-335 novel printed forms (novel-forms.json), 21 known (known-forms.json — reuse them).
+321 novel printed forms (novel-forms.json), 35 known (known-forms.json — reuse them).
 
 ## The established text (cut each unit's t from it by script; never retype)
 

@@ -22,3 +22,26 @@ Considered and refused:
 - Verb labels checked: abravīt, abhavat, abhyabhāṣata (imperfects); dadau, jagmatuḥ, menire, yayuḥ, vidadhe (perfects); janayām āsa (periphrastic perfect); pūrayasva, yojayasva, gṛhṇīṣva (middle imperatives); pradāsyāmi, dāsyāmi (futures); nikṣiptavān, śrutavān (-vat participles); gṛhya (epic -ya absolutive of uncompounded grah): all correct.
 - 15 jigīṣiṇoḥ "genitive dual with the two names": acceptable (dual agrees with the pair).
 - No interpolations, variants or misprints to mention beyond what the notes already say (datvā, dhanuśśreṣṭhe, footnotes on 1 and 17 used).
+
+## Pass 2
+
+Changes (units: unit = 0-based index; gloss: token):
+- gloss तूत्तमवीर्येण · vīrya · major · labelled instr. sg. n. 'by your highest valour'; uttama-vīrya is a bahuvrīhi agreeing with tvayā (units note says so) · now instr. sg. m., bahuvrīhi with tvayā.
+- 12 · n · minor · vaiṣṇava/raudra said to be made by "lengthening" the first vowel; i → ai, u → au is vṛddhi, not lengthening · reworded as vṛddhi grade.
+- 16 · n · minor · śaiva "lengthened-vowel adjective" · "vṛddhi adjective (i → ai)".
+- 16 · n · minor · mahādevastambhitaḥ explained as visarga → s with a double s written once; the regular account is that a visarga before s + hard consonant may drop · rewritten so.
+- gloss महादेवस्तम्भितोऽथ · deva · minor · same sandhi description · aligned with the note.
+- gloss पूरयस्व · lemma · minor · lemma pūr with "causative imperative", while the note (rightly) says causative of pṝ · lemma pṝ.
+- gloss महद्युद्धमभवद्रोमहर्षणम् · lemma · minor · 'roma' is the compound form, not the stem · lemma roman.
+- gloss धनू · dhanus · minor · garbled sandhi wording ("r drops the visarga's r") · -us → -ur, r before r- dropped with lengthening.
+- gloss अर्जुनो · Arjuna · minor · stated Kārtavīrya as fact; the text names only Arjuna (note hedges) · "by tradition Kārtavīrya Arjuna".
+- gloss समानसारं · sāra · style · neuter label unexplained (sāra is chiefly m.) · marked as bahuvrīhi with dhanuḥ.
+- gloss जमदग्नेर्महात्मनः · Jamadagni · style · etymology 'blazing fire' is a guess · dropped.
+- 26 · i · style · "grew strong in the power of austerity" for samanvitaḥ 'endowed' · "rich in the power of austerity".
+
+Considered and refused:
+- 20 n claim about sarga 66: checked against ramayana-066 (Rudra gives the bow to the gods at Dakṣa's sacrifice; deposited with Janaka's forebear Devarāta): accurate; kept.
+- All śloka cross-references in notes (4, 8, 9, 11, 19, 23, 24–27) checked against unit numbering: correct.
+- Tryambaka 'three-eyed' (or 'three mothers'): both are dictionary explanations; kept.
+- Verb labels in gloss (abravīt, abhyabhāṣata, abhavat imperfects; prādāt root aorist; dadau, jagmatuḥ, yayuḥ perfects; pṛcchanti + sma): all correct.
+- jīvāmahe present middle with future sense; balavatī n. dual; tasmiṃs sandhi; puram kept in para-puraṃ-jaya: correct; kept.

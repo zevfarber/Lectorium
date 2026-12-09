@@ -19,3 +19,17 @@ Refused / checked and left:
 - Verb forms: anvagacchat, paryapṛcchata, āsan, abruvan, abhyabhāṣata are augmented imperfects; no aorists or augmentless forms in the sarga. Perfects (jagāma, dadau, praviveśa, babhūva, prababhuḥ, dadarśa, saṃjajalpuḥ), gerundive durnirīkṣya, desiderative participle cikīrṣita, causative future utsādayiṣyati: correct.
 - Etymologies: none guessed beyond transparent ones (Paraśurāma, pāvaka 'purifier', suvarṇa now "in form"). Kept.
 - No time-measure or similar factual claims found to correct; uttara-parvata "presumably the Himālaya" already hedged.
+
+## Pass 2
+
+- gloss मुक्तानां · lemma, gloss · major · lemma "mukta", "gen. pl. n. or m."; the word for pearl is the feminine muktā · lemma muktā, "gen. pl. f.", form noted as the f. past participle of muc 'released'.
+- gloss आशीर्भिः · reading, gloss · minor · reading "āśīḥ-bhiḥ" split a single word into a false sandhi; the sound change was described only as "-s → -r" · reading āśīrbhiḥ; gloss: stem āśis, before -bhiḥ s becomes r and the i is lengthened.
+- gloss __broaden__ प्रदक्षिणम् · minor · "adverbial acc." without number/gender, while the base entry says acc. sg. m. · "also adverbial acc. sg. n.".
+- gloss __broaden__ भार्गवं · style · "here Paraśurāma" pinned to this line · "any descendant of Bhṛgu, e.g. Paraśurāma (Jāmadagnya)".
+
+Refused / checked and left:
+- All other 95 gloss entries checked for reading, sandhi, lemma and label: sandhi notes (pakṣiṇo/vāco before voiced, ghorāḥ sma, asaumyāḥ pakṣiṇo, bhasma-channā iva, tasmin tamasi, pātayaṃś ca, drumāñ śubhān, jāmadagnyo 'bhy-, khalv asya, anyad vicetanam) correct; perfects (jagāma, babhūva, prababhuḥ, saṃjajalpuḥ), imperfects (anvagacchat, āsan, abhyabhāṣata), causatives (pūrayitvā, samanujñāpya, āsādya, kampayan, pātayan, praśamayanti, utsādayiṣyati) correctly labelled; no aorist or augmentless form in the sarga.
+- हस्त्यश्वरथपादातं: the -i + a- → -y a- note sits on the aśva member rather than hasti; it describes the right junction; left.
+- भीमसंकाशं / भीमदर्शनम्: saṃkāśa and darśana are nouns given with their bahuvrīhi use at the end of the compound; acceptable.
+- Gloss and units agree on ghorāḥ (two constructions), sa-suta (number unmarked), etac chrutvā, pakṣimukhāc cyutam, tad balam.
+- units.json re-read: no further changes. 25 "His words open the next sarga" is borne out by the print's footnote on rāma rāma at the head of 75; 22 Kārtavīrya hedged as "the wider tradition"; 18 "a brahmin and an ascetic, though armed" supported by Bhārgava and ślokas 19–20.

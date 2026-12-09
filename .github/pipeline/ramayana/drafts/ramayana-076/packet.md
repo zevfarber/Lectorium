@@ -1,7 +1,7 @@
 # Draft packet — ramayana-076: Rāma draws Viṣṇu's bow; Paraśurāma's worlds destroyed (Bālakāṇḍa 76; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-108 novel tokens (novel-forms.json), 84 known (known-forms.json — reuse their readings and glosses).
+107 novel tokens (novel-forms.json), 85 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

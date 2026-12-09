@@ -1,7 +1,7 @@
 # Draft packet — ramayana-074: The return from Mithilā and the coming of Paraśurāma (Bālakāṇḍa 74; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-97 novel tokens (novel-forms.json), 104 known (known-forms.json — reuse their readings and glosses).
+96 novel tokens (novel-forms.json), 105 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

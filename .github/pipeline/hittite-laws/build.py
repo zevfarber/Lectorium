@@ -51,7 +51,7 @@ VALUES.update({'ba': 'BA', 'bi': 'BI', 'be': 'BI', 'pe': 'BI', 'bu': 'BU', 'da':
 COMPOUND = {'GÉME': [('SAL', 'GÉME'), ('KUR', '')], 'ÍD': [('A', 'ÍD'), ('ENGUR', '')], 'MEŠ': [('ME', 'MEŠ'), ('ESH', '')], 'SIPA': [('PA', 'SIPA'), ('LU', '')]}
 for _k, _v in list(VALUES.items()):          # Akkadograms are written in capitals: IŠ-TU, A-NA
     VALUES.setdefault(_k.upper(), _v)
-VALUES.update({'BAR': 'BAR', 'bar': 'BAR', 'ig': 'IG', 'IG': 'IG', 'eg': 'IG', 'ag': 'AK', 'TUKUL': 'KU', 'NITA': 'USH', 'IGI': 'IGI', 'DUB': 'DUB', 'RU': 'RU', 'NAM': 'NAM', 'UTÚL': 'KAM', 'DUG': 'DUG', 'DUMU': 'TUR', 'TAM': 'UD', 'TIM': 'TIM', 'DAM': 'DAM', 'túḫ': 'TUG2', 'AM': 'AM', 'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
+VALUES.update({'GU₄': 'GUD', 'KUN': 'KUN', 'KUD': 'TAR', 'NÍ': 'IM', 'NÍG': 'GAR', 'NINDA': 'GAR', 'BE': 'BAD', 'EL': 'EL', 'BI': 'BI', 'TE': 'TE', 'BAR': 'BAR', 'bar': 'BAR', 'ig': 'IG', 'IG': 'IG', 'eg': 'IG', 'ag': 'AK', 'TUKUL': 'KU', 'NITA': 'USH', 'IGI': 'IGI', 'DUB': 'DUB', 'RU': 'RU', 'NAM': 'NAM', 'UTÚL': 'KAM', 'DUG': 'DUG', 'DUMU': 'TUR', 'TAM': 'UD', 'TIM': 'TIM', 'DAM': 'DAM', 'túḫ': 'TUG2', 'AM': 'AM', 'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
 
 
 def die(*a):

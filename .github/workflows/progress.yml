@@ -15,6 +15,10 @@ on:
       - '.github/pipeline/**/DONE'
       - '.github/pipeline/**/parts.json'
       - '.github/scripts/build_progress.py'
+      - '.github/scripts/build_status.py'
+      - '.github/pipeline/**/BLOCKED'
+      - '.github/pipeline/queue*.txt'
+      - '.github/pipeline/nights/LOG.md'
   workflow_dispatch:
 
 permissions:
@@ -33,17 +37,20 @@ jobs:
           ref: main
           sparse-checkout: |
             /*.json
+            /STATUS.md
             /.github/
           sparse-checkout-cone-mode: false
       - name: Build progress.json
         run: python3 .github/scripts/build_progress.py
       - name: Build sizes.json (text lengths for reading progress and goals)
         run: python3 .github/scripts/build_sizes.py
+      - name: Build STATUS.md (what is finished and what is left; read this, not notes)
+        run: python3 .github/scripts/build_status.py
       - name: Commit if changed
         run: |
           git config user.name "lectorium-progress-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add progress.json sizes.json
+          git add progress.json sizes.json STATUS.md
           if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git commit -m "Update in-progress list [skip ci]"
           for attempt in 1 2 3 4 5; do

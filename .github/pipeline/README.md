@@ -111,3 +111,15 @@ favour of this model; the repository is the master now.
 A second, separate routine works through `queue-run3.txt` (Hammurabi, Kebra Nagast, Secret History, Mabinogi,
 Cid, Azatiwada, Sumerian King List) with its own tools in `run3/` — see `run3/README.md` and `run3/RUNBOOK.md`.
 It never reads or changes `queue.txt`, and the text pipeline never reads `queue-run3.txt`.
+
+## What comes next (Zev, 2026-12-09)
+
+- **The Rāmāyaṇa** (`ramayana/`, Kumbakonam edition, Nirṇayasāgar Press 1905) is on Run 3 after Afanasyev: one sarga
+  per part, in book order, all seven kāṇḍas (about 650 sargas); pages come by rolling fetch.
+- **The Śiva Purāṇa** goes on past its 63-chapter wave 1 through the whole Purāṇa (waves 2–9, 464 parts; see
+  `shiva-purana/conventions.md`), on Run 4.
+- **The Mahābhārata: not yet.** When the Nights run finishes, it becomes the next long "endless" run on that routine's
+  slot. Edition: a pre-1930 vulgate — the Bombay text (Nīlakaṇṭha's, e.g. Gaṇpat Kṛṣṇājī 1862–63 or a pre-1930
+  reprint) or the Calcutta edition (1834–39); not the Pune critical edition. (The Kumbakonam southern edition of
+  1906–14, by the Rāmāyaṇa's editors, is on archive.org too — a fallback if no vulgate scan is usable.) Pilot first,
+  as always.

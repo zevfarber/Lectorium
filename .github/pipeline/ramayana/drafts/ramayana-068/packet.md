@@ -1,7 +1,7 @@
 # Draft packet — ramayana-068: Janaka's envoys at Ayodhyā (Bālakāṇḍa 68; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-80 novel tokens (novel-forms.json), 74 known (known-forms.json — reuse their readings and glosses).
+79 novel tokens (novel-forms.json), 75 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 
@@ -74,7 +74,7 @@ Model of shape and register: ramayana-002.json (the pilot). Conventions: convent
 पुरीं गच्छामहे शीघ्रं माभूत्कालस्य पर्ययः
 
 [śloka 18]
-मन्त्रिणो बाढमित्याहुः सह सर्वैर्महर्षिभिः
+मन्त्रिणों बाढमित्याहुः सह सर्वैर्महर्षिभिः
 सुप्रीतश्चाब्रवीद्राजा श्वो यात्रेति स मन्त्रिणः
 
 [śloka 19]

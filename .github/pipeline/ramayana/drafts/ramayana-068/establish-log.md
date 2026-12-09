@@ -33,3 +33,4 @@ bracketed passage), n0083 (ślokas 2–19, colophon अष्टषष्टि�
 
 ## Misprints
 - None certain; see 18 above.
+- 2026-12-09 review: śl. 18 the dot over मन्त्रिणो is printed type (checked n0083); t now keeps the print's मन्त्रिणों as a misprint (rule 5b).

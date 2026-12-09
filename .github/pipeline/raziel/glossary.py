@@ -8527,4 +8527,11 @@ G = {
 "ממערב": "מִמַּעֲרָב — from the west (מִ + מַעֲרָב)",
 "וע״כ": "וְעַל-כֵּן — and therefore (abbreviation of וְעַל כֵּן)",
 "המעדנות": "הַמַּעֲדַנּוֹת — the bonds (הַ + מַעֲדַנּוֹת; Job 38:31)",
+"במזרחית": "בַּמִּזְרָחִית — in the eastern [quarter] (בַּ + מִזְרָחִית)",
+"ומתחיל": "וּמַתְחִיל — and begins (וּ + Hifil participle of תחל)",
+"שהכימה": "שֶׁהַכִּימָה — that Kimah (שֶׁ + הַ + כִּימָה)",
+"זורחת": "זוֹרַחַת — rises (participle of זרח, feminine)",
+"זוריחן": "זוֹרְחִין — misprint for זורחין, rise (letters transposed)",
+"למזרחו": "לְמִזְרָחוֹ — to its east (לְ + מִזְרָח + its)",
+"למדת": "לָמַדְתָּ — you have learned (past of למד, 2nd person)",
 }

@@ -172,3 +172,4 @@
 2026-12-09 raziel-170 (scan p. 39 lines 24-27, fol. 20a): 3 units, 45 words; raziel-170 published in-session Raziel-171 starts וע״ז נאמר מושכות.
 2026-12-09 raziel-171 (scan p. 39 lines 27-30, fol. 20a): 5 units, 71 words; raziel-171 published in-session Raziel-172 starts הרי למדת מכימה.
 2026-12-09 raziel-172 (scan p. 39 lines 30-34, fol. 20a): 7 units, 65 words; raziel-172 published in-session Raziel-173 starts ועתה אשכילך על ענייני החמה.
+2026-12-09 raziel-173 (scan p. 39 lines 35-42, p. 40 line 1, fol. 20a-20b): 7 units, 135 words; the sun's windows, bowing in the west, night path by season, bridegroom. Raziel-174 starts בימות החמה קרנותיו.

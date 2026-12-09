@@ -1,6 +1,6 @@
 # Meditations — plan
 
-24 of 38 parts published. Parts end only at the end of a chapter and never cross a book.
+28 of 38 parts published. Parts end only at the end of a chapter and never cross a book.
 
 | part | cite | chapters | Greek words | status |
 |---|---|---|---|---|
@@ -28,10 +28,10 @@
 | meditations-022 | 8.1–14 | 14 | 683 | published |
 | meditations-023 | 8.15–33 | 19 | 714 | published |
 | meditations-024 | 8.34–47 | 14 | 734 | published |
-| meditations-025 | 8.48–61 | 14 | 743 | todo |
-| meditations-026 | 9.1–9 | 9 | 933 | todo |
-| meditations-027 | 9.10–31 | 22 | 872 | todo |
-| meditations-028 | 9.32–42 | 11 | 912 | todo |
+| meditations-025 | 8.48–61 | 14 | 743 | published |
+| meditations-026 | 9.1–9 | 9 | 933 | published |
+| meditations-027 | 9.10–31 | 22 | 872 | published |
+| meditations-028 | 9.32–42 | 11 | 912 | published |
 | meditations-029 | 10.1–7 | 7 | 688 | todo |
 | meditations-030 | 10.8–16 | 9 | 714 | todo |
 | meditations-031 | 10.17–32 | 16 | 704 | todo |

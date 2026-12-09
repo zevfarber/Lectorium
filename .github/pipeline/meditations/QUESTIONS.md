@@ -21,3 +21,8 @@ None yet.
 ## 2026-12-09 · sixth wave (021–024)
 - Rule 5b slips corrected in the reading: 7.58 οὗν, οὖ; 7.61 προεγνωσμενα; 7.70 εἶς; 7.74 φύσιν·μὴ; 8.10/8.14/8.17 stray raised dots; 8.13 οἶόν; 8.14 οὖτος; 8.35 παῤ — Leopold's page needed to tell print slips from digitisation slips.
 - Uncertain readings kept as printed and hedged: 7.58 διάφορον (ἀδιάφορον conjectured), 8.3 ταὐτά, 8.30 περιτράνως, 8.35 σχεδὸν ὅσον, 8.36 ἐπιγεγενῆσθαι, 8.38 σοφωτάτοις, 8.41 τὸ κοινόν. Telauges and Celer identifications hedged.
+
+## 2026-12-09 · seventh wave (025–028)
+- Rule 5b slips corrected in the reading: 9.1 παῤ; 9.2 missing space after comma; 9.4 ἑαυτὸν set twice; 9.29 αἰδῆμον; 9.35 ἢν; 9.40 stray full stop; 9.40 ἣ for ἢ — check against Leopold's page.
+- Hedged as uncertain: 8.49 ὡς γνωρίζων, 8.51 ἐκθόρνυσθαι, 9.1 παρ’ ἑαυτόν, 9.3 lacuna (probably "your soul"), 9.27 διαφέρονται, 9.28 (probably damaged; Leopold prints no †), 9.29, 9.42 καταληκτικῶς and τὰ μέσα.
+- Some broadened entries (ἐφ, ἐπ, παῤ, ἔστιν) run far past 230 characters; the build allows it, but they may deserve tidying.

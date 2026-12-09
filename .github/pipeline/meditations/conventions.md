@@ -293,6 +293,19 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | σύμπτωμα | "falling-together" | "occurrence" — what happens to a thing; `l` keeps it apart from σύμβασις "occurrence" (8.46) |
 | εὐφραίνω / εὐφροσύνη | "gladden" / "gladness" | "gladden" / "gladness" (8.26, 8.43) — as 019 (7.13); 002 (1.17) has `i` "cheered", 010 (4.44) `i` "delights", 018 (6.48) `l` "cheer", published before this row |
 | ἐγκράτεια | "self-control" | "self-control" — mastery of oneself, the virtue set against pleasure (8.39); 015 (6.11) has the adjective ἐγκρατής in its other sense, "in command (of)" |
+| τὸ προαιρετικόν | "the choosing-faculty" | "will" — the faculty of choice, the neuter adjective of προαίρεσις (house "choice" / "will") used as a noun (8.56) |
+| ἀσεβέω / ἀσεβής | "be-impious" / "impious" | "be impious", "be guilty of impiety" / "impious" — failure in reverence towards the gods; 9.1 argues that injustice, lying and treating pleasure and pain as good and bad are all impiety towards nature, "the eldest of the gods" |
+| οἱ σπουδαῖοι (set against οἱ φαῦλοι) | "the serious" | "the good" — the Stoic good man, set against the house φαῦλοι "the base" (9.1); 015 (6.13) has τὰ σπουδαῖα "the serious (things)" / "serious matters" in the everyday sense |
+| ἀφορμαί (given by nature or reason) | "starting-points" | "the means (to)" — the resources a man is given to start from (9.1; 9.42); not the house ἀφορμή "repulsion" / "aversion", the Stoic opposite of ὁρμή |
+| εὐμένεια / εὐμενής / εὐμενῶς | "kindliness" / "kindly" / "kindly" | "kindliness" / "kind", "kinder" / "with good will" — good will towards others (9.11; 8.51, 9.42); as published before this row: εὐμένεια 021 (7.63) "kindliness" in both layers, τὸ εὐμενές 001 (1.9) and 011 (5.5) "the kindly" / "kindliness"; εὐμενής `l` "kindly" throughout, `i` "kind" 017 (6.30), "kinder" 020 (7.52), but also "kindly" 005 (3.4), 009 (4.25), 024 (8.43), "well-disposed" 018 (6.47), "bear goodwill" 020 (7.26), "with good will" 024 (8.47); εὐμενῶς `l` "kindly", `i` "with good will" 006 (3.12), 019 (7.3), 022 (8.5); 016 (6.20) has εὐμενοῦς `l` "well-meaning" |
+| τὸ αἴτιον (beside ἡ ὕλη or τὸ ὑλικόν) | "the cause" | "the cause" — the active principle that shapes matter (9.25, 9.37); by the house τὸ αἰτιῶδες row ("the causal" / "cause") |
+| τὸ ἰδίως ποιόν | "the individually-qualified (thing)" | "the individual thing" — the Stoic term for a particular, a thing with its own quality (9.25); beside the house ποιότης "quality" |
+| σεμνοτυφία | "solemn-conceit" | "pompous vanity" — the house τῦφος ("conceit" / "vanity") with σεμνός "solemn" (9.29) |
+| οἴησις | "presumption" | "presumption" — a man's opinion of himself and of his own power; kept apart from τῦφος "conceit" / "vanity" (9.34) |
+| πάθη (of the body) | "sufferings" | "what (the body) is suffering" — the body's ailments, not passions in the Stoic sense (Epicurus in 9.41); the house "passion" stays for the technical use, "feeling" for 3.2 |
+| ἀταρακτέω | "be-undisturbed" | "stay calm" — the verb of ἀτάρακτος, house "undisturbed" / "calm" (9.41) |
+| ἐπιθυμέω | "crave" | "crave" — the verb of ἐπιθυμία "appetite" / "craving"; as 015 (6.10) "crave"; 006 (3.7) has `l` "have-appetite for" / `i` "crave"; 001 (1.6) has "desiring" / "longing for" and 002 (1.17) "desire" / "want" in the everyday sense, published before this row (9.40) |
+| αἵρεσις (of philosophy) | "school" | "school" — a choice, so a school of philosophy (9.41) |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

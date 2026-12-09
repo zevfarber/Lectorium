@@ -18,3 +18,7 @@
 ## 2026-12-09 · sixth wave (21–24)
 - Readings: 屈 qū (fanqie gives jué), 囂 áo, 獵較 liè jué (Zhu Xi 較音角), 使者 shǐ (Zhu Xi 去聲), each noted. 艾 not in POLY because published mencius-20 少艾 states no reading.
 - 21 unit 16 訓己 and 24 unit 16 使己 emended by sense; Zhao Qi's print confuses 己/已 throughout.
+
+## 2026-12-09 · seventh wave (25–28)
+- 27 unit 28 膏梁→粱 kept as an emendation (梁/粱 are different characters; Zhu Xi's gloss reads 粱). 與 in 6A.18 read yù (Zhu Xi glosses 'help', marks no reading).
+- POLY candidates 鄉, 聞, 關, 王 need their published occurrences to state readings before they can be added.

@@ -163,3 +163,4 @@
 2026-12-09 raziel-161 (scan p. 39 lines 1-4, fol. 20a): 5 units, 63 words; raziel-161 published in-session Raziel-162 starts חוזרין וזורחין.
 2026-12-09 raziel-162 (scan p. 39 lines 4-5, fol. 20a): 1 units, 16 words; raziel-162 published in-session Raziel-163 starts וחשבון י״ב מזלות.
 2026-12-09 raziel-163 (scan p. 39 lines 5-9, fol. 20a): 5 units, 75 words; raziel-163 published in-session Raziel-164 starts כימה הוא מזל שור.
+2026-12-09 raziel-164 (scan p. 39 lines 9-11, fol. 20a): 4 units, 43 words; raziel-164 published in-session Raziel-165 starts ולכימה יש ז׳ כוכבים.

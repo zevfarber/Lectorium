@@ -1,0 +1,546 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="mshead"><title>
+	HebrewBooks.org Home Page
+</title><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="keywords" content="free, seforim, sefarim, hebrew books, rabbis, rabbonim, pdf, out-of-print, jewish books, yiddish books" /><meta name="description" content="Over 40,000 Seforim/Hebrew books for Free in PDF Format. Rambam, Shas, Meforshim in text format." />
+
+    <script>
+        if (top.location != self.location) {
+            top.location = self.location
+        }
+
+        function setCookie2(cname, cvalue, exdays) {
+            const d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            let expires = "expires=" + d.toUTCString();
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+        }
+        function getCookie2(cname) {
+            let name = cname + "=";
+            let decodedCookie = decodeURIComponent(document.cookie);
+            let ca = decodedCookie.split(';');
+            for (let i = 0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) == ' ') {
+                    c = c.substring(1);
+                }
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+        function tryOpenPopup() {
+            let alreadyOpened = getCookie2("suggestionRequestPopup");
+            if (alreadyOpened == undefined || alreadyOpened == "") {
+                openForm();
+            }
+        }
+        function openForm() {
+            document.getElementById("popupForm").style.display = "block";
+        }
+
+        function closeForm() {
+            setCookie2("suggestionRequestPopup", true, 365);
+            document.getElementById("popupForm").style.display = "none";
+        }
+
+
+    </script>
+
+    <script type="text/javascript" src="media/overlibmws.js"></script>
+
+    <script type="text/javascript" src="media/overlibmws_iframe.js"></script>
+
+    <script type="text/javascript" src="media/overlibmws_draggable.js"></script>
+
+    <script type="text/javascript" src="media/swfobject.js"></script>
+
+    <script type="text/javascript" src="media/iframecontentmws.js"></script>
+
+    <style type="text/css">
+        html, body {
+            height: 100%
+        }
+
+        #outer {
+            height: 100%;
+            min-height: 100%;
+        }
+
+        html > body #outer {
+            height: auto
+        }
+        /* not ie6- */
+
+
+        /* * {
+            box-sizing: border-box;
+        } */
+        .popup {
+            position: relative;
+            text-align: center;
+            width: 100%;
+        }
+
+            .popup p {
+                margin-bottom: 20px;
+            }
+
+        .formPopup {
+            display: none;
+            position: fixed;
+            left: 50%;
+            top: 5%;
+            transform: translate(-50%, 5%);
+            border: 3px solid #999999;
+            z-index: 9;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .popup .btn {
+            padding: 12px 20px;
+            border: none;
+            background-color: #8ebf42;
+            color: #fff;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        .popup .cancel {
+            width: 200px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .popup .btn:hover,
+        .openButton:hover {
+            opacity: 1;
+        }
+    </style>
+<link type="text/css" href="media/hball3.css" rel="stylesheet" /></head>
+<body dir="rtl">
+
+    <div class="popup">
+        <div class="formPopup" id="popupForm">
+            <h2>עזור לנו לשפר את האתר שלנו</h2>
+            <p dir="rtl">
+                מהדורת רייזמן
+                "היברו בוקס" מתעדכן ומשתדרג,
+                עם תכונות ופונקציות חדשות!
+                נשמח לעזרה עם רעיונות והצעות שתוכלו לתת לנו.
+                הפידבק שלכם חשוב לנו!
+                לפרטים ועדכונים:
+            </p>
+            <h2>Help us improve our site</h2>
+            <p>
+                The Ryzman Edition of HebrewBooks is updating with new features and functions. Please help us with any ideas or
+            suggestions you may have. Your feedback is important to us!
+
+            <br>
+                IL: <a href="tel:023763437">(02) 376-3437</a>
+                <br>
+                US: <a href="tel:+19292596929">(929) 259-6929</a>
+                <br>
+                <a href="/cdn-cgi/l/email-protection#b8cdc8dcd9ccddf8d0dddacaddcfdad7d7d3cb96d7cadf"><span class="__cf_email__" data-cfemail="c4b1b4a0a5b0a184aca1a6b6a1b3a6ababafb7eaabb6a3">[email&#160;protected]</span></a>
+
+            </p>
+            <button type="button" class="btn cancel" onclick="closeForm()">Done</button>
+        </div>
+    </div>
+
+
+    <div id="outer">
+        <form method="post" action="./home.aspx?req=search&amp;sTitle=%d7%a8%d7%96%d7%99%d7%90%d7%9c" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="ZfaAc65A8UoHrmsTeF2/kwTigzGHNsaoGGPCT6zatgeIyxfhSoQq+CBF37QNcEuPtl536oZwhJrvIuoOCD0cwkVb/uwirGYAxX0LMyILXkAdV16hEJVblArXVCeCpXhoh2WkWC9NojfeoRai5Qmvc2JlSZP2skMANs49cpU8PyQ2SHqfpNe/WM80iJLmXSnhe15qrgO02wjbhIKQmsdT5IsZj4wIhrzUnsq36xlKZ10YqCQ1iSXkHCSUf+d2K9NSb6144nDvY2RsyKUNrGno2/Lu4ahHNpZO6Eg+dHHlD24cl9WpS2TWVSWejTJ8XsLYySq7jDX9GsvRa+J0+aHkmq/nprCBPsL8HePHl7bWfus14PbAubn5xS9bmMFb/EdM" />
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+//<![CDATA[
+function resetSA(){document.getElementById('cpMstr_txtsefer').value='';document.getElementById('cpMstr_author').value='';}
+function resetOcr(){document.getElementById('cpMstr_ocrRequest').value='';}//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="8D0E13E6" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="AiZY7SQI/1ORTHZswl47fmTCH5DkxR7yht3PHg5e5ED/C2+f76V8eHPllXC7muGHOzFJBhCzngIlG/N3Ad9r60WCWxvqIlW69Vejm6/v9RjRpSqxhEVVRCrGyyYWu6mfxmT5RS5FINI3jE9/doo+ocFgVz/kWsteNfmZaHL0luAvY+BDmRDr+UMENMwAmdTNkRJQnzJ9xR0cV1VZiXpfoAg7wLi7Vrj4ZHYFdANPj84=" />
+            <div class="mast">
+                <table dir="ltr" cellspacing="0" cellpadding="0" width="920px" border="0">
+                    <tbody>
+                        <tr>
+                            <td style="width: 300px" rowspan="2">
+                                <img id="imgMainLogo" onclick="location=&#39;https://HebrewBooks.org&#39;" src="images/hb.bg4.gif" alt="Main Logo" style="cursor:pointer" /></td>
+                            <td style="text-align: center">
+                                <table id="totsfrcnt" style="font-weight: bold; font-size: 8pt">
+                                    <tr>
+                                        <td>ספרי קודש לעיון והורדה חינם</td>
+                                        <td>
+                                            66,212
+                                        </td>
+                                        <td>Classical Hebrew Books for Free Download</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr style="vertical-align: bottom" class="footer">
+                            <td style="vertical-align: bottom; text-align: center">
+                                <div id="pnlMenubar">
+	
+                                    <table cellspacing="0" border="0" cellpadding="0" style="margin-right: 2px">
+                                        <tr>
+                                            <td style="text-align: center">
+                                                <div id="pnlhome" class="actBG">
+		
+                                                    <a class="actBG" href="home">Search<br />
+                                                        חיפוש</a>
+                                                
+	</div>
+                                            </td>
+                                            <td>
+                                                <div id="pnladvanced" class="inactBG">
+		
+                                                    <a class="inactBG" href="advanced">Advanced<br />
+                                                        חיפוש מתקדם</a>
+                                                
+	</div>
+                                            </td>
+                                            <td>
+                                                <div id="pnlbrowse" class="inactBG">
+		
+                                                    <a class="inactBG" href="browse">Browse<br />
+                                                        סייר</a>
+                                                
+	</div>
+                                            </td>
+                                            <td>
+                                                <div id="pnlrambam" class="inactBG">
+		
+                                                    <a class="inactBG" href="rambam">Rambam<br />
+                                                        רמב"ם</a>
+                                                
+	</div>
+                                            </td>
+                                            <td>
+                                                <div id="pnlshas" class="inactBG">
+		
+                                                    <a class="inactBG" href="shas">Shas<br />
+                                                        ש"ס</a>
+                                                
+	</div>
+                                            </td>
+                                            <td id="tdabout">
+                                                <div id="pnlabout" class="inactBG">
+		
+                                                    <a class="inactBG" href="about">About<br />
+                                                        אודות</a>
+                                                
+	</div>
+                                            </td>
+                                            <td>
+                                                
+                                            </td>
+                                            <td id="tdblog" align="center" style="padding-bottom: 1px">
+                                                <a class="inactBG" href="http://blog.hebrewbooks.org">Blog<br />
+                                                    בלוג</a>
+                                            </td>
+                                            <td style="padding-left: 4px; padding-bottom: 1px; text-align: center">
+                                                <a class="inactBG" target="_blank" href="https://qa.hebrewbooks.org/">שאלות נפוצות<br />
+                                                    Q&amp;A Site</a></td>
+                                        </tr>
+                                    </table>
+                                
+</div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+
+            <div class="allContent">
+                
+
+    <script type="text/javascript">
+        function preview(hbid)
+        {
+            return overlib('<img width=300 border="0" src="'  
+                + 'https://beta.hebrewbooks.org/pagepngs/' + hbid +'_1_300_0.png" />'
+            ,BGCLASS,'sysBorderDark',TEXTPADDING,0,BORDER,0
+            ,WIDTH,300, LEFT,OFFSETX,40,OFFSETY,-80);
+        }
+        
+        function hb_nd(el)
+        {
+            el.style.border="1px solid white";
+            nd(); //
+        }
+    </script>
+
+    <div style="width: 100%">
+        <table align="center">
+            <tr id="mastmsg"><td colspan="2" align="center" style="font-size:medium"></td></tr>
+            <tr id="cpMstr_banner1">
+	<td colspan="2" align="center" style="xdisplay:none;font-weight:bold;font-size:120%"> 
+                     <span style="xbackground-color:yellow">  
+                         לרפואת אליהו אליעזר בן ברכה יוטא
+                     </span>
+                    </td>
+</tr>
+ 
+            <tr>
+                <td colspan="2" align="center"><a href="latest">
+                     <span>&lrm;50 Seforim Added &rlm;ר"ח אלול תשפ״ו</span></a>
+                    </td>
+            </tr>
+            <tr>
+                <td style="width: 100px">
+                    
+
+<table id="vk">
+    <tr>
+        <td colspan="10" class="kbTitle">
+            Virtual Keyboard מקלדת וירטואלית</td>
+    </tr>
+    <tr>
+        <td class="keyboard" onclick="virtKB('א');">א</td>
+        <td class="keyboard" onclick="virtKB('ב');">ב</td>
+        <td class="keyboard" onclick="virtKB('ג');">ג</td>
+        <td class="keyboard" onclick="virtKB('ד');">ד</td>
+        <td class="keyboard" onclick="virtKB('ה');">ה</td>
+        <td class="keyboard" onclick="virtKB('ו');">ו</td>
+        <td class="keyboard" onclick="virtKB('ז');">ז</td>
+        <td class="keyboard" onclick="virtKB('ח');">ח</td>
+        <td class="keyboard" onclick="virtKB('ט');">ט</td>
+        <td class="keyboard" onclick="virtKB('י');">י</td>
+    </tr>
+    <tr>
+        <td class="keyboard" onclick="virtKB('כ');">כ</td>
+        <td class="keyboard" onclick="virtKB('ך');">ך</td>
+        <td class="keyboard" onclick="virtKB('ל');">ל</td>
+        <td class="keyboard" onclick="virtKB('מ');">מ</td>
+        <td class="keyboard" onclick="virtKB('ם');">ם</td>
+        <td class="keyboard" onclick="virtKB('נ');">נ</td>
+        <td class="keyboard" onclick="virtKB('ן');">ן</td>
+        <td class="keyboard" onclick="virtKB('ס');">ס</td>
+        <td class="keyboard" onclick="virtKB('ע');">ע</td>
+        <td class="keyboard" onclick="virtKB('פ');">פ</td>
+    </tr>
+    <tr>
+        <td class="keyboard" onclick="virtKB('ף');">ף</td>
+        <td class="keyboard" onclick="virtKB('צ');">צ</td>
+        <td class="keyboard" onclick="virtKB('ץ');">ץ</td>
+        <td class="keyboard" onclick="virtKB('ק');">ק</td>
+        <td class="keyboard" onclick="virtKB('ר');">ר</td>
+        <td class="keyboard" onclick="virtKB('ש');">ש</td>
+        <td class="keyboard" onclick="virtKB('ת');">ת</td>
+        <td class="keyboard" title="space" onclick="virtKB(' ');">_</td>
+        <td class="keyboard" onclick="virtKB('&#34;');">"</td>
+        <td></td>
+    </tr>
+</table>
+
+                </td>
+                <td style="width: 100px">
+                    <table>
+                        <tr id="cpMstr_nnmblttl">
+	<td colspan="2" valign="top" align="center">
+                                Database Search חיפוש במסד נתונים</td>
+	<td valign="top">
+                            </td>
+	<td colspan="3" valign="top">
+                                OCR Search חיפוש טקסט בתוכן הספרים</td>
+</tr>
+
+                        <tr>
+                            <td style="text-align: left" valign="top" nowrap>
+                                Title כותר</td>
+                            <td valign="top">
+                                <input name="ctl00$cpMstr$txtsefer" type="text" id="cpMstr_txtsefer" class="inputborder" onchange="resetOcr();" onfocus="resetOcr();currTarget=document.getElementById(&#39;cpMstr_txtsefer&#39;);" /></td>
+                            <td valign="top">
+                            </td>
+                            <td colspan="3" valign="top">
+                                <input name="ctl00$cpMstr$ocrRequest" type="text" id="cpMstr_ocrRequest" tabindex="100" class="inputborder" onchange="resetSA()" onfocus="resetSA();currTarget=document.getElementById(&#39;cpMstr_ocrRequest&#39;);" /></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: left" valign="top" nowrap>
+                                Author מחבר</td>
+                            <td valign="top">
+                                <input name="ctl00$cpMstr$author" type="text" id="cpMstr_author" class="inputborder" onchange="resetOcr();" onfocus="resetOcr();currTarget=document.getElementById(&#39;cpMstr_author&#39;);" /></td>
+                            <td valign="top">
+                            </td>
+                            <td valign="top">
+                                <input type="button" name="ctl00$cpMstr$btnClr" value="Clear ניקוי" onclick="resetOcr();resetSA();return false;__doPostBack(&#39;ctl00$cpMstr$btnClr&#39;,&#39;&#39;)" id="cpMstr_btnClr" class="ibb inputborder" /></td>
+                            <td style="width: 3px" valign="top">
+                            </td>
+                            <td valign="top">
+                                <input type="submit" name="ctl00$cpMstr$btnSearch" value="Search חיפוש" id="cpMstr_btnSearch" tabindex="50" class="ibb inputborder" /></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        
+    </div>
+    <div style="min-height: 200px; width: 100%;position:relative">
+        <div id="dbresults" style="width: 100%">
+            <div id="cpMstr_rpan" class="header">
+	
+                <span id="cpMstr_lblResults" class="header" style="display:inline-block;">Results תוצאות</span>
+</div>
+            <div>
+
+</div>
+            <div id="cpMstr_phheight">
+	
+            
+</div>
+        </div>
+                
+    </div>
+    
+    <input type="hidden" name="ctl00$cpMstr$hfNumRows" id="cpMstr_hfNumRows" />
+    <div id="overDiv" style="position: absolute; visibility: hidden; z-index: 1;">
+    </div>
+    
+
+    
+
+            </div>
+            <div id="mstrftr" class="footer">
+                <table border="0" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
+                    <tr>
+                        <!--
+                        <td id="ftritem" style="padding-left: 10px">
+                            <a href="https://dtsearch.com">
+                                <img alt="dtsearch" style="border: 0px; width: 80px" src="images/dtsearch.gif" /></a>
+                        </td> -->
+
+
+                        <td style="padding-left: 10px">
+
+                                            <!-- HebrewBooks App Store Badges -->
+<style>
+  .hb-app-badges {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 2px;
+  }
+
+  .hb-app-badges a {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .hb-app-badges img {
+    height: 24px; /* adjust if needed */
+    width: auto;
+    display: block;
+  }
+</style>
+
+                                <div style=" float: right; text-align: center">
+
+<div class="hb-app-badges" aria-label="Download the HebrewBooks app">
+  <!-- Apple App Store -->
+  <a
+    href="https://apps.apple.com/us/app/hebrewbooks/id6749923124"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Download HebrewBooks on the App Store"
+  >
+    <img
+      src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+      alt="Download on the App Store"
+      loading="lazy"
+    />
+  </a>
+
+  <!-- Google Play -->
+  <a
+    href="https://play.google.com/store/apps/details?id=org.hebrewbooks&hl=en_US"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Get HebrewBooks on Google Play"
+  >
+    <img
+      src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+      alt="Get it on Google Play"
+      loading="lazy"
+    />
+  </a>
+</div>
+                                    </div>
+
+
+                        </td>
+
+                        <td id="ftritem2" style="padding-left: 10px">
+                            <a href="http://olamot.net">
+                                <img alt="Olamot.net" style="border: 0px; width: 100px" src="images/olamot.gif" /></a></td>
+                        <td id="ftritem3" style="padding-left: 10px">
+
+                            <script src="https://d2g9qbzl5h49rh.cloudfront.net/static/feedback2.js?3.2.4970" type="text/javascript">
+                        var JFL_21168945054153 = new JotformFeedback({
+                            formId: '21168945054153',
+                            base: 'https://jotform.us/',
+                            windowTitle: 'Upload Form for New Seforim - HebrewBooks.org',
+                            background: '#FFA500',
+                            fontColor: '#FFFFFF',
+                            type: false,
+                            height: 500,
+                            width: 800,
+                            openOnLoad: false
+                        });
+                            </script>
+
+                            <a class="lightbox-21168945054153"
+                                style="cursor: pointer;">
+                                <img src="/images/sendseforim.png" style="height: 20px" />
+                            </a>
+
+                        </td>
+                        <td style="padding-right: 10px">
+                            <a target="_blank" href="https://data.hebrewbooks.org/donate/donate.html">
+                                <img style="border: 0px" src="media/hbdonate.gif" /></a>
+                        </td>
+                        <td style=" text-align: center; white-space: nowrap; padding-right: 20px"><a style="font-size: x-small;" href="virtmedia/TermsofUse111925_.html">Terms of Use</a></td>
+                        <td style="font-size: x-small; text-align: center; white-space: nowrap; padding-right: 20px"><a style="font-size: x-small;" href="virtmedia/PrivacyPolicy111925.html">Privacy Policy</a></td>
+                        <td style="font-size: x-small; text-align: center; white-space: nowrap; padding-right: 20px">
+                            <div dir="ltr">
+                                ©2026 The Society for Preservation of Hebrew Books
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            
+        
+
+<script type="text/javascript">
+//<![CDATA[
+ var currTarget=document.getElementById('cpMstr_ocrRequest'); function virtKB(os){currTarget.value+=os; var v = currTarget.value;var r = currTarget.createTextRange();r.moveStart('character', v.length);r.select();}//]]>
+</script>
+</form>
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFRD8R49PR"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'G-WFRD8R49PR');
+        </script>
+
+
+    </div>
+</body>
+</html>

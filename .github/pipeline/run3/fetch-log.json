@@ -7814,5 +7814,69 @@
   "status": 200,
   "bytes": 49841,
   "sha256": "edd1e7dadfd5b8b1007507ff2a5aa3aa091026dcbb7bb56567830468227514f6"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-09T09:32:46Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-09T09:32:47Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-09T09:32:48Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-09T09:32:50Z",
+  "status": 404
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Sefer_Raziel_HaMalakh._18th_century.pdf&prop=imageinfo&iiprop=url|size|extmetadata&format=json",
+  "dest": ".github/pipeline/raziel/probe/commons-raziel-pdf.json",
+  "at": "2026-12-09T09:32:52Z",
+  "status": 200,
+  "bytes": 2735,
+  "sha256": "08e37d35168fc8063dea97bcb2461614018e819672c589ec1d269dfbdbab8b1f"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=Raziel&srlimit=50&format=json",
+  "dest": ".github/pipeline/raziel/probe/commons-search.json",
+  "at": "2026-12-09T09:32:53Z",
+  "status": 200,
+  "bytes": 22801,
+  "sha256": "e81fa062579e3f6a59b4af6a1932068e6a88a6969384930ba4e12b5ae2b68196"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=raziel&fl[]=identifier&fl[]=title&fl[]=date&rows=100&output=json",
+  "dest": ".github/pipeline/raziel/probe/ia-search.json",
+  "at": "2026-12-09T09:32:55Z",
+  "status": 200,
+  "bytes": 11306,
+  "sha256": "c2566b7e5af58bd92d6bff072f41c64aa1c79d65018f3aa0d4737ecbedeee06f"
+ },
+ {
+  "url": "https://hebrewbooks.org/home.aspx?req=search&sTitle=%D7%A8%D7%96%D7%99%D7%90%D7%9C",
+  "dest": ".github/pipeline/raziel/probe/hb-search.html",
+  "at": "2026-12-09T09:32:56Z",
+  "status": 200,
+  "bytes": 23855,
+  "sha256": "7064142509bc4b93f58262badc5d79716c03c40daa2a214442fa3f5cea6d18b5"
+ },
+ {
+  "url": "https://www.hebrewbooks.org/searchtitle.aspx?t=%D7%A8%D7%96%D7%99%D7%90%D7%9C",
+  "dest": ".github/pipeline/raziel/probe/hb-search2.html",
+  "at": "2026-12-09T09:32:57Z",
+  "status": 200,
+  "bytes": 720,
+  "sha256": "0eb9c332161cf96f0928e1e9e23469c3a533015e702fb2bb126ca0d48b64da20"
  }
 ]

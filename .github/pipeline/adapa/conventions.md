@@ -36,3 +36,6 @@ subjunctive -u) gets a full note the first time and a nudge after.
 ## Voice
 No voice is chosen for this text: parts publish without audio (QUESTIONS.md). Hammurabi's voice (German carrier, Old
 Babylonian) can be extended to it when the owner says so.
+
+## House renderings settled in adapa-01 (2026-12-09)
+`ša šūti kappaša` "the South Wind's wing"; `sukkallu` (spelled šukkallu) "vizier"; `narāru` "Help!" (an outcry); `karru` "mourning garment"; `ṭēma šakānu` "give instruction"; `akala ša mūti` / `mê mūti` "the bread of death" / "the water of death"; `ukallūnikkuma` "they will hold out to you"; `lubāru` "garment", `šamnu` "oil", `litbaš` "put it on", `piššaš` "anoint yourself"; `mār šipri` "messenger"; `ana muḫḫiya šūbilaššu` "bring him to me"; `idlu` (eṭlu) "young man" (address); `pānī banûti` "a kindly face". Uncertain words left as such: e-pu, ušamṣilu, uḫḫiēki, šu-tu, lu-la-a, ušteššišu, iṣṣiniḫḫū (Knudtzon: astonishment). Spelling notes: BI = pí (bi-i-šu pîšu, bi-iš-ša-aš piššaš); g for q (igabbû, lilqûnišu); il-ta-na-a-lu-ka for ištanaʾʾal-. Signs: eš = ESZ, us = UZ3, uk = UG, uḫ/iḫ = AH, áš = ASH2, ṭi = DI, 7 = SEVEN. Brackets: Knudtzon's [ ] kept in `reading`; `l` and `i` bracket the restored words; whole lost stretches are LACUNA words "[…]".

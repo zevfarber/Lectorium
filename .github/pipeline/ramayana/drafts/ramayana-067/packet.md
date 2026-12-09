@@ -1,7 +1,7 @@
 # Draft packet — ramayana-067: Rāma breaks the bow of Śiva (Bālakāṇḍa 67; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-104 novel tokens (novel-forms.json), 102 known (known-forms.json — reuse their readings and glosses).
+101 novel tokens (novel-forms.json), 105 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -73,3 +73,4 @@
 - 2026-12-09 · ramayana-064 · Bālakāṇḍa 64: Rambhā turned to stone · 23 units · 82 new glossary forms · review: 2 major, 17 minor, 11 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-065 · Bālakāṇḍa 65: Viśvāmitra becomes a brahmarṣi · 37 units · 143 new glossary forms · review: 1 major, 6 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-066 · Bālakāṇḍa 66: Janaka tells the story of Śiva's bow and of Sītā · 28 units · 104 new glossary forms · review: 2 major, 11 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-067 · Bālakāṇḍa 67: Rāma breaks the bow of Śiva · 28 units · 101 new glossary forms · review: 4 major, 12 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

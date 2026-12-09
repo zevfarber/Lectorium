@@ -19,5 +19,5 @@
 | enuma-elish-13 | Tablet VI — The making of man; the building of Babylon | Tablet VI, lines 1–56 | published |
 | enuma-elish-14 | Tablet VI — The feast and the praise of Marduk | Tablet VI, lines 57–end | published |
 | enuma-elish-15 | Tablet VII — The fifty names of Marduk, I | Tablet VII, lines 1–36 | published |
-| enuma-elish-16 | Tablet VII — The fifty names of Marduk, II | Tablet VII, lines 37–98 | todo |
+| enuma-elish-16 | Tablet VII — The fifty names of Marduk, II | Tablet VII, lines 37–98 | published |
 | enuma-elish-17 | Tablet VII — The fifty names of Marduk, III; epilogue | Tablet VII, lines 99–end | todo |

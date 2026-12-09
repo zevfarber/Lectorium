@@ -1,0 +1,6883 @@
+{
+ "language": "Akkadian (Standard Babylonian)",
+ "langCode": null,
+ "script": "cuneiform",
+ "work": "Enūma eliš",
+ "workEn": "Enuma Elish",
+ "id": "enuma-elish-16",
+ "title": "𒂊𒉡𒈠 𒂊𒇺",
+ "titleRead": "Enūma eliš",
+ "titleEn": "Enuma Elish — Tablet VII: The fifty names of Marduk, II (lines 37–98)",
+ "part": "Tablet VII: The fifty names of Marduk, II (lines 37–98)",
+ "provisional": true,
+ "draftNote": "Draft — the cuneiform and its readings are provisional, checked line by line against Langdon's 1923 and King's 1902 editions and the published copies of the tablets.",
+ "source": "Enūma eliš, the Babylonian epic of creation, Tablet VII, lines 37–98. The poem survives on many tablets, none complete; this is the text as S. Langdon put it together from the tablets of Nineveh, Babylon and Assur in The Babylonian Epic of Creation (Oxford, 1923), checked against L. W. King, The Seven Tablets of Creation (London, 1902). Signs read from the published copies (BM 91139+93073 (King ii pl. 38–39), K. 12830 (King i 101), K. 13761 (King i 102), K. 8519 (King i 104–106), K. 9267 (CT 13, 28): CT = Cuneiform Texts from Babylonian Tablets in the British Museum XIII, 1901; King ii = King 1902, vol. II; KAR = E. Ebeling, Keilschrifttexte aus Assur religiösen Inhalts, 1915–19); where no copy was published, the signs are written from Langdon's reading and the note says so. Much of Tablet V, and lines elsewhere, were not yet known in 1923: they are shown as lost, never filled from later finds. Cuneiform in normalized Unicode (Neo-Assyrian forms). Academic transliteration in modern subscript notation; pronunciation conventional reconstructed Babylonian. Fresh translations made directly from the Akkadian; Langdon's and King's public-domain English consulted for sense only.",
+ "about": "The middle of Tablet VII, the most broken stretch of the poem. The lines on Šagzu end; then come Zisi, Suḫḫab and Suḫguḫab, who tear out and confound the wicked. Fifteen lines are lost, and the names given in them are not known. The text resumes with fragments: Gil…, Agilma, creator of the earth and the heavens; Zulum, who gives the gods their portions; Mummu, creator of all things; Gišnumunabba, who destroyed the evil gods; Lugalešdubur; Pagalguenna, prince among all the lords; Lugaldurmaḫ, the bond of the gods; Adununna, counsellor of Ea; Dumudukug, son of the holy chamber where the destinies are fixed; Gibil; and Enbilulu. Three more lines are lost at the end. The names are left untranslated; the notes give what the lines make of them. Text as S. Langdon composed it in 1923 from BM 91139+93073, K. 9267 and K. 8522 (37–47), and from small Nineveh fragments K. 13761, K. 8519, K. 13337 and K. 12830 (63–95), with many restorations from the ancient commentaries on the names; lost lines are shown as lost, and words that are read but not understood are left unread. The cuneiform is written from Langdon’s transliteration (the copies were not read sign by sign); a box (⬚) marks a sign whose cuneiform character is not identified here.",
+ "numbering": "line",
+ "sentences": [
+  {
+   "ln": 37,
+   "t": "𒈬𒆥 𒇡 𒊭 𒀭𒈨𒌍 𒈬𒇻 𒆗𒁉𒋗𒌦\n𒈬𒃶𒎙 𒆷 𒈠𒄀𒊑 ▢",
+   "l": "who-establishes the-assembly of the-gods, [who-gladdens] their-heart; / who-subdues the-not-agreeing […].",
+   "words": [
+    {
+     "reading": "mu-kin",
+     "say": "mukīn",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒆥",
+       "sign": "KIN",
+       "role": "phon",
+       "tr": "kin"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kânu",
+       "gloss": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "UKKIN",
+     "say": "puḫri",
+     "glyphs": [
+      {
+       "s": "𒇡",
+       "sign": "UKKIN",
+       "role": "log",
+       "tr": "UKKIN",
+       "val": "puḫri"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "puḫru",
+       "gloss": "assembly, gathering, council",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[mu-ṭib]",
+     "say": "muṭīb",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "ṭib"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṭābu",
+       "gloss": "good, sweet, pleasant · D participle muṭīb libbi “who gladdens the heart”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "lib-bi-šu-un",
+     "say": "libbišun",
+     "glyphs": [
+      {
+       "s": "𒆗",
+       "sign": "KAL",
+       "role": "phon",
+       "tr": "lib"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌦",
+       "sign": "UN",
+       "role": "phon",
+       "tr": "un"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "libbu",
+       "gloss": "heart; inside; mind",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šun",
+       "gloss": "-šun: short form of -šunu “their, them”",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-kan-niš",
+     "say": "mukanniš",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒃶",
+       "sign": "GAN",
+       "role": "phon",
+       "tr": "kan"
+      },
+      {
+       "s": "𒎙",
+       "sign": "MAN",
+       "role": "phon",
+       "tr": "niš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kanāšu",
+       "gloss": "to bow down, submit; D-stem kunnušu “to make bow, subdue”: mukanniš “who subdues”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not, no (negates a clause or a word)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-gi-ri",
+     "say": "māgiri",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "magāru",
+       "gloss": "to agree, consent; lā māgiru “not agreeing” = rebellious, unyielding",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "who establishes the assembly of the gods and gladdens their hearts, who subdues the disobedient …",
+   "n": "Still the lines on Šagzu (VII 35). mukīn “who establishes” (D participle of kânu); puḫru “assembly” (Langdon’s normal form puḫri, written UKKIN; BM 91139 pu-úḫ-[ri]); muṭīb libbi “who gladdens the heart” (D participle of ṭābu) is Langdon’s restoration from the commentary K. 8299 (King leaves it open). mukanniš “who makes bow, subdues” (D participle of kanāšu; BM 91139 -ni-iš); lā māgiru “the disobedient”, lit. “the not-agreeing” (magāru). The end of 38 is lost. Signs written from Langdon’s reading (fromReading): the copies were not read sign by sign here.",
+   "fromReading": true
+  },
+  {
+   "ln": 39,
+   "t": "𒈬𒊺𒋓 𒆤𒋾 𒈾 ▢ 𒋢𒌋\n𒊭 𒊓𒅈𒋾 𒌋 𒆠 ▢",
+   "l": "who-sets-right justice … … ; / who falsehood and … …",
+   "words": [
+    {
+     "reading": "mu-še-šir",
+     "say": "mušēšir",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒋓",
+       "sign": "SHIR",
+       "role": "phon",
+       "tr": "šir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ešēru",
+       "gloss": "to go straight, be in order; Št-stem uštēšir “he went straight on” · Št participle muštēšir “who directs” · Š participle mušēšir “who sets in order”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kit-ti",
+     "say": "kitti",
+     "glyphs": [
+      {
+       "s": "𒆤",
+       "sign": "KID",
+       "role": "phon",
+       "tr": "kit"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kittu",
+       "gloss": "truth, justice; what is right",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-[…]",
+     "say": "na…",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "su-u",
+     "say": "…sû",
+     "glyphs": [
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "sa-ar-ti",
+     "say": "sarti",
+     "glyphs": [
+      {
+       "s": "𒊓",
+       "sign": "SA",
+       "role": "phon",
+       "tr": "sa"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sartu",
+       "gloss": "falsehood, crime, wrongdoing",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ki-[…]",
+     "say": "ki…",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "who keeps justice in order … ; who … falsehood and …",
+   "n": "mušēšir “who sets in order” (Š participle of ešēru); kittu “truth, justice”; sartu “falsehood, crime”. Langdon: the last word of 39 ended …su-u (commentary K. 8299), and the commentary explains these words by the signs ZI and ZU. ki is in his italics; here begins K. 9267 (CT 13, 28). The breaks are shown and the broken words left unread. Signs from Langdon’s reading (fromReading).",
+   "fromReading": true
+  },
+  {
+   "ln": 41,
+   "t": "𒀭𒊮𒍪 𒀭𒍣𒋛 𒈬𒊺𒅁𒁉𒄿 𒊭𒁍𒋾\n𒈬𒊌𒆧 𒋗𒄯𒊏𒌅 ▢",
+   "l": "ŠAGZU (as) ZISI, who-… [the-…]; / who-… the-stillness …",
+   "words": [
+    {
+     "reading": "{d}ŠA₃.ZU",
+     "say": "Šagzu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒊮",
+       "sign": "SHA3",
+       "role": "log",
+       "tr": "ŠA₃",
+       "val": "Šagzu"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "log",
+       "tr": "ZU"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šagzu",
+       "gloss": "Šagzu, one of the fifty names of Marduk: “who knows the heart” of the gods (written ŠÀ.ZU)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}zi-si",
+     "say": "Zisi",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      },
+      {
+       "s": "𒋛",
+       "sign": "SI",
+       "role": "phon",
+       "tr": "si"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Zisi",
+       "gloss": "Zisi, one of the fifty names of Marduk (a name of Šagzu)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-še-[ib-bi-i",
+     "say": "mušebbî",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-bu-ti]",
+     "say": "šabūti",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-uk-kiš",
+     "say": "mukkiš",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒊌",
+       "sign": "UG",
+       "role": "phon",
+       "tr": "uk"
+      },
+      {
+       "s": "𒆧",
+       "sign": "KISH",
+       "role": "phon",
+       "tr": "kiš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "šu-ḫar-ra-tu",
+     "say": "šuḫarratu",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šuḫarratu",
+       "gloss": "stillness, numbness; the paralysing silence of terror",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ŠAGZU as ZISI, who … ; who … the numbing silence …",
+   "n": "A further name (the nineteenth, counted from Asaru as the tenth). Langdon prints Šagzu in parentheses; King restores [Tutu] there. A commentary (K. 2107) explains Zisi (Langdon). The end, mu-še-[ib-bi-i ša-bu-ti], is Langdon’s restoration, rendered by him “conqueror of oppressors”; King reads K. 9267 mu-šat-[…] and suggests na-si-iḫ ša-bu-ti. mukkiš, which Langdon renders “who dispels”, is not identified here. šuḫarratu “stillness, numbness” (of terror; King šu-mur-ra-tu). These words are left unread. Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 43,
+   "t": "𒀭𒊮𒍪 𒀭⬚⬚ 𒊩𒋀 𒈾⬚ ⬚𒁉\n𒈬⬚𒉿𒄴 ⬚𒁲𒋗𒉡 ▢",
+   "l": "ŠAGZU (as) SUḪḪAB thirdly, who-tears-out [the-enemies]; / who-scatters their-schemes …",
+   "words": [
+    {
+     "reading": "{d}ŠA₃.ZU",
+     "say": "Šagzu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒊮",
+       "sign": "SHA3",
+       "role": "log",
+       "tr": "ŠA₃",
+       "val": "Šagzu"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "log",
+       "tr": "ZU"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šagzu",
+       "gloss": "Šagzu, one of the fifty names of Marduk: “who knows the heart” of the gods (written ŠÀ.ZU)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}suḫ-ḫab",
+     "say": "Suḫḫab",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "suḫ"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ḫab"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Suḫḫab",
+       "gloss": "Suḫḫab, one of the fifty names of Marduk (Šagzu’s third): he who tears out the enemies",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šal-šiš",
+     "say": "šalšiš",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "šal"
+      },
+      {
+       "s": "𒋀",
+       "sign": "SHESH",
+       "role": "phon",
+       "tr": "šiš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šalšiš",
+       "gloss": "thirdly, for the third time",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-siḫ",
+     "say": "nāsiḫ",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "siḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nasāḫu",
+       "gloss": "to tear out, remove, uproot",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ai-bi]",
+     "say": "ayyābī",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ai"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ayyābu",
+       "gloss": "enemy, foe (Langdon’s ai-bu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-sap-pi-iḫ",
+     "say": "musappiḫ",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "sap"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "pi"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "iḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sapāḫu",
+       "gloss": "to scatter, disperse; D-stem suppuḫu",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "kip-di-šu-nu",
+     "say": "kipdīšunu",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "kip"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kipdu",
+       "gloss": "plan, scheme, plot",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šunu",
+       "gloss": "-šunu: their; them (masculine plural)",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ŠAGZU as SUḪḪAB, the third, who tears out the enemies, who scatters their schemes …",
+   "n": "The twentieth name, Šagzu’s third. nāsiḫ ayyābī “who tears out the enemies” (nasāḫu), restored from K. 2107, 31 (Langdon). King reads the name Suḫ-kur and notes that šalšiš “thirdly” does not fit lines 25 and 33, though K. 9267 is clear. musappiḫ “who scatters” (D participle of sapāḫu); kipdu “plan, scheme” (Langdon cites KAR 80, and Tablet IV 68 sāpiḫ ṭēmašu). Signs from Langdon’s reading (fromReading); ⬚ for suḫ, ḫab, siḫ, ai, sap, kip.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 45,
+   "t": "𒈬𒁄𒇷 ⬚𒄯 𒊩𒄀 ▢\n▢ 𒇺 ▢",
+   "l": "who-puts-out all the-wicked …; / … …",
+   "words": [
+    {
+     "reading": "mu-[bal]-li",
+     "say": "muballi",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒁄",
+       "sign": "BAL",
+       "role": "phon",
+       "tr": "bal"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "belû",
+       "gloss": "to go out (of fire), be extinguished; D-stem bullû “to quench, put out”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[nap]-ḫar",
+     "say": "napḫar",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "nap"
+      },
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "napḫaru",
+       "gloss": "totality, all; napḫaršunu “all of them”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rag-gi",
+     "say": "raggī",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "rag"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "raggu",
+       "gloss": "wicked, evil",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "liš",
+     "say": "liš…",
+     "glyphs": [
+      {
+       "s": "𒇺",
+       "sign": "LISH",
+       "role": "phon",
+       "tr": "liš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "who puts out all the wicked … ; …",
+   "n": "muballi “who puts out, extinguishes” (D participle of belû); napḫar raggī “all the wicked”. Langdon: this phrase explains a name left out here, Suḫguḫab, which he restores in 47. Line 46 keeps only liš (King liš-[…]-lu). Signs from Langdon’s reading (fromReading); ⬚ for nap.",
+   "fromReading": true
+  },
+  {
+   "ln": 47,
+   "t": "𒀭𒊮𒍪 𒀭⬚𒄘⬚ 𒂊𒋗𒌋 ⬚𒄯 𒊩𒄀",
+   "l": "[ŠAGZU (as)] SUḪGUḪAB, [who-confounds all the-wicked].",
+   "words": [
+    {
+     "reading": "[{d}ŠA₃.ZU",
+     "say": "Šagzu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒊮",
+       "sign": "SHA3",
+       "role": "log",
+       "tr": "ŠA₃",
+       "val": "Šagzu"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "log",
+       "tr": "ZU"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Šagzu",
+       "gloss": "Šagzu, one of the fifty names of Marduk: “who knows the heart” of the gods (written ŠÀ.ZU)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}suḫ-gu₂]-ḫab",
+     "say": "Suḫguḫab",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "suḫ"
+      },
+      {
+       "s": "𒄘",
+       "sign": "GU2",
+       "role": "phon",
+       "tr": "gu₂"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ḫab"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Suḫguḫab",
+       "gloss": "Suḫguḫab, one of the fifty names of Marduk (Šagzu’s fourth): he who confounds the wicked",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[e-šu-u",
+     "say": "ēšû",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ešû",
+       "gloss": "to confuse, trouble, disturb",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nap-ḫar",
+     "say": "napḫar",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "nap"
+      },
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "napḫaru",
+       "gloss": "totality, all; napḫaršunu “all of them”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rag-gi]",
+     "say": "raggī",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "rag"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "raggu",
+       "gloss": "wicked, evil",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ŠAGZU as SUḪGUḪAB, who confounds all the wicked.",
+   "n": "The twenty-first name, Šagzu’s fourth: nearly all of the line is Langdon’s restoration (from K. 2107, 32 ff.); King reads only … ḫi r[i …]. ēšû “who confounds” (participle of ešû). Fifteen lines follow that are lost. Signs from Langdon’s reading (fromReading); ⬚ for suḫ, ḫab, nap.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 48,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 48 is lost (Langdon prints it as dots only), and so are 49–62: the names given in the break are not known; Langdon calls his numbering of the break approximately certain.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 49,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 49 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 50,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 50 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 51,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 51 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 52,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 52 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 53,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 53 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 54,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 54 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 55,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 55 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 56,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 56 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 57,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 57 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 58,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 58 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 59,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 59 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 60,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 60 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 61,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 61 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 62,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 62 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 63,
+   "t": "𒀭⬚ ▢\n𒊐𒁍 ▢",
+   "l": "GIL… … ; / … …",
+   "words": [
+    {
+     "reading": "{d}gil",
+     "say": "Gil…",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "gil"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rab-bu",
+     "say": "rabbu",
+     "glyphs": [
+      {
+       "s": "𒊐",
+       "sign": "RAB",
+       "role": "phon",
+       "tr": "rab"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "GIL… …",
+   "n": "A name after the break, of which only the first sign, Gil, is kept: Langdon notes that the commentary begins a new section with … Gil, four lines from the end of the obverse of K. 13761. King gives only the god-sign. rab-bu is not understood here. Signs from Langdon’s reading (fromReading); ⬚ for gil.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 65,
+   "t": "𒀭𒀀⬚𒈠 𒈾𒋛𒄴 𒊭𒆠𒄿 𒀀𒋓 𒊩𒌈 𒊬 𒀀𒄀𒄿\n𒁀𒉡𒌋 𒆠𒁴 𒈲𒋼𒅆𒊒 𒂊𒆷𒋾 𒈬𒆥 𒀭𒂊",
+   "l": "AGILMA, [who-tears-out the-lofty, who-oversees the-fight, the-king of-the-crown]; / the-creator [of-the-earth, who-keeps-in-order the-regions-above, who-establishes the-heavens].",
+   "words": [
+    {
+     "reading": "{d}a-gil-[ma",
+     "say": "Agilma",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "gil"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Agilma",
+       "gloss": "Agilma, one of the fifty names of Marduk: creator of the earth and the heavens",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-si-iḫ",
+     "say": "nāsiḫ",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒋛",
+       "sign": "SI",
+       "role": "phon",
+       "tr": "si"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "iḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nasāḫu",
+       "gloss": "to tear out, remove, uproot",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-qi-i",
+     "say": "šaqî",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "qi"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šaqû",
+       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-šir",
+     "say": "āšir",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋓",
+       "sign": "SHIR",
+       "role": "phon",
+       "tr": "šir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ašāru",
+       "gloss": "to oversee, take care of; āšir “overseer”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šal-tum",
+     "say": "šaltum",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "šal"
+      },
+      {
+       "s": "𒌈",
+       "sign": "TUM",
+       "role": "phon",
+       "tr": "tum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šaltu",
+       "gloss": "fight, quarrel, strife",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šar",
+     "say": "šar",
+     "glyphs": [
+      {
+       "s": "𒊬",
+       "sign": "SAR",
+       "role": "phon",
+       "tr": "šar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šarru",
+       "gloss": "king (written LUGAL)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-gi-i]",
+     "say": "agî",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "agû",
+       "gloss": "crown, tiara · wave, flood, current",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-nu-u",
+     "say": "bānû",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "[KI-tim",
+     "say": "erṣetim",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "log",
+       "tr": "KI",
+       "val": "erṣetim"
+      },
+      {
+       "s": "𒁴",
+       "sign": "TIM",
+       "role": "phon",
+       "tr": "tim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "erṣetu",
+       "gloss": "earth; the underworld (written KI)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "muš-te-ši-ru",
+     "say": "muštēširu",
+     "glyphs": [
+      {
+       "s": "𒈲",
+       "sign": "MUSH",
+       "role": "phon",
+       "tr": "muš"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ešēru",
+       "gloss": "to go straight, be in order; Št-stem uštēšir “he went straight on” · Št participle muštēšir “who directs” · Š participle mušēšir “who sets in order”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-la-ti",
+     "say": "elâti",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "elâtu",
+       "gloss": "the regions above, the upper world",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-kin",
+     "say": "mukīn",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒆥",
+       "sign": "KIN",
+       "role": "phon",
+       "tr": "kin"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kânu",
+       "gloss": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "AN-e]",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "AN",
+       "val": "šamê"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, the heavens (a plural word; also spelled šamāmū)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "AGILMA, who tears out the lofty, who oversees the fight, king of the crown; creator of the earth, who keeps the regions above in order, who established the heavens.",
+   "n": "All but the first words are Langdon’s restoration from K. 4210, 9–10, a list explaining the names; King has only A-gi[l-…] and ba-nu-u [irṣitim …]. nāsiḫ šaqî “who tears out the lofty” (nasāḫu; šaqû “high”); āšir “who oversees” (ašāru); šaltu “fight, quarrel” — Langdon renders āšir šaltum “organizer of victory”; šar agî “king of the crown” (agû). Langdon’s normal forms irṣitim, šamê are written KI-tim, AN-e; muštēširu “who keeps in order” (Št participle of ešēru) and elâti “the regions above” are spelled out. Signs from Langdon’s reading (fromReading); ⬚ for gil.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 67,
+   "t": "𒀭𒍪𒈝 𒈬𒀜𒁲 𒄈𒁀𒀀𒋾 ▢\n𒈾𒁷 𒅖𒆠 𒌋 𒎏𒁕𒁉𒂊 𒊭 𒀭𒈨𒌍 𒀜𒈨𒌍𒋗",
+   "l": "ZULUM, who-assigns [the-fields (?) …]; / the-giver of-portions and [offerings of the-gods his-fathers].",
+   "words": [
+    {
+     "reading": "{d}zu-lum",
+     "say": "Zulum",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "phon",
+       "tr": "zu"
+      },
+      {
+       "s": "𒈝",
+       "sign": "LUM",
+       "role": "phon",
+       "tr": "lum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Zulum",
+       "gloss": "Zulum, one of the fifty names of Marduk: who assigns the fields and gives the gods their portions",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-ad-di",
+     "say": "muaddi",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "ad"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[kir-ba-a-ti]",
+     "say": "kirbāti",
+     "glyphs": [
+      {
+       "s": "𒄈",
+       "sign": "GIR2",
+       "role": "phon",
+       "tr": "kir"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kirbītu",
+       "gloss": "field, cultivated land (Langdon’s restoration, uncertain)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-din",
+     "say": "nādin",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒁷",
+       "sign": "DIN",
+       "role": "phon",
+       "tr": "din"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nadānu",
+       "gloss": "to give",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "iš-ki",
+     "say": "iškī",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "isqu",
+       "gloss": "lot, share, portion (of offerings)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nin-da-[bi-e",
+     "say": "nindabê",
+     "glyphs": [
+      {
+       "s": "𒎏",
+       "sign": "NIN",
+       "role": "phon",
+       "tr": "nin"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nindabû",
+       "gloss": "food-offering, offering of bread",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "AD{meš}-šu]",
+     "say": "abbīšu",
+     "glyphs": [
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "log",
+       "tr": "AD",
+       "val": "abbī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "abu",
+       "gloss": "father; abbū “fathers, forefathers” (written AD, plural with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ZULUM, who assigns the fields (?) … , who gives the shares and the offerings of the gods his fathers.",
+   "n": "Langdon: the title occurs in a hymn that tells how Marduk made man from clay; compare zu-lum-ma-ra, a title of Tammuz. The commentary explains ZU = [adû] “assign” (muaddi, D participle of wadû) and KIB(ul) = [kirbitu?] “field” — the restoration kirbāti is uncertain. isqu “share, portion” (Langdon: portions of the sacrifices); nindabû “food-offering” is restored with his query. King reads Zu-lum-mu ad-di-[…] and na-din mil-ki u mim-m[a …] “who gives counsel and everything …”. Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 69,
+   "t": "𒀭𒈬𒌝𒈬 𒁀𒀭 𒅗𒆷 𒀭𒈬𒌝𒈬 𒈾𒁷 𒋾𒄴𒌋𒋾\n𒀭 𒈬𒇸 𒀭𒂊\n𒊭 𒁹 𒁺𒌦𒉌 ▢",
+   "l": "MUMMU, the-creator [of-all; Mummu, the-giver of-food]; / the-god who-purifies the-heavens; / who for the-strength (of) …",
+   "words": [
+    {
+     "reading": "{d}mu-um-mu",
+     "say": "Mummu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Mummu",
+       "gloss": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû · (3) one of the fifty names of Marduk (VII 69): “creator of all”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-an",
+     "say": "bān",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ka-la",
+     "say": "kala",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kalû",
+       "gloss": "all, the whole; kali “of all”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}mu-um-mu",
+     "say": "Mummu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Mummu",
+       "gloss": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû · (3) one of the fifty names of Marduk (VII 69): “creator of all”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-din",
+     "say": "nādin",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒁷",
+       "sign": "DIN",
+       "role": "phon",
+       "tr": "din"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nadānu",
+       "gloss": "to give",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ti-ʾ-u-ti]",
+     "say": "tiʾūti",
+     "glyphs": [
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "ʾ"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tiʾūtu",
+       "gloss": "food, nourishment",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR",
+     "say": "ilu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "mu-lil",
+     "say": "mullil",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒇸",
+       "sign": "LIL",
+       "role": "phon",
+       "tr": "lil"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ellu",
+       "gloss": "pure, holy, clean · D-stem mullilu “who purifies” (elēlu) · G-stem precative lilil “let it be pure” (elēlu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "AN-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "AN",
+       "val": "šamê"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, the heavens (a plural word; also spelled šamāmū)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "DIŠ",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "log",
+       "tr": "DIŠ",
+       "val": "ana"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "du-un-ni",
+     "say": "dunni",
+     "glyphs": [
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒌦",
+       "sign": "UN",
+       "role": "phon",
+       "tr": "un"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dunnu",
+       "gloss": "strength, firmness; security",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "MUMMU, creator of all things, Mummu, giver of food; the god who purifies the heavens; who for the strength of …",
+   "n": "Here Mummu is a name of Marduk, not Apsû’s vizier of Tablet I. Langdon: mummu, the creative word, was first a title of Ea; the restoration is from the commentary (C. 55 I 27–9). bān kala “creator of all”; tiʾūtu “food”. mullil “who purifies” (D participle of elēlu, under ellu) — King reads a name, Mulil. dunnu “strength, security”; Langdon’s ana is written DIŠ. Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 72,
+   "t": "𒀭𒄑𒆰𒀖𒁀\n𒀀𒂍 𒀭𒈨𒌍 𒅆𒉡𒋾 ▢",
+   "l": "GIŠNUMUNABBA, / the-destroyer of-the-[evil] gods …",
+   "words": [
+    {
+     "reading": "{d}GIŠ.NUMUN.AB₂.BA",
+     "say": "Gišnumunabba",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "log",
+       "tr": "GIŠ",
+       "val": "Gišnumunabba"
+      },
+      {
+       "s": "𒆰",
+       "sign": "KUL",
+       "role": "log",
+       "tr": "NUMUN"
+      },
+      {
+       "s": "𒀖",
+       "sign": "AB2",
+       "role": "log",
+       "tr": "AB₂"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "log",
+       "tr": "BA"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Gišnumunabba",
+       "gloss": "Gišnumunabba, one of the fifty names of Marduk: who destroyed the evil gods",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-bit",
+     "say": "ābit",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "phon",
+       "tr": "bit"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "abātu",
+       "gloss": "to destroy; N-stem nābutu “to perish, be destroyed”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[lim-nu-ti]",
+     "say": "lemnūti",
+     "glyphs": [
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "lim"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lemnu",
+       "gloss": "evil, wicked; an enemy; lemnētu “evil things”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "GIŠNUMUNABBA, who destroyed the evil gods …",
+   "n": "King reads the same signs Giš-kul lit-ba-[…] (NUMUN is the sign KUL; ÁB is read lit). ābit “destroyer” (participle of abātu); lim-nu-ti is Langdon’s restoration, in italics. Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 74,
+   "t": "𒀭𒈗𒂠⬚ ▢ 𒁴\n𒊭 𒄿𒈾 ▢ 𒋗𒈨𒊭",
+   "l": "LUGALEŠDUBUR … … ; / who in … her-names …",
+   "words": [
+    {
+     "reading": "{d}LUGAL.EŠ₂.DUBUR",
+     "say": "Lugalešdubur",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒈗",
+       "sign": "LUGAL",
+       "role": "log",
+       "tr": "LUGAL",
+       "val": "Lugalešdubur"
+      },
+      {
+       "s": "𒂠",
+       "sign": "ESH2",
+       "role": "log",
+       "tr": "EŠ₂"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "log",
+       "tr": "DUBUR"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Lugalešdubur",
+       "gloss": "Lugalešdubur, one of the fifty names of Marduk (last sign DUG+BUR)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-tim",
+     "say": "…tim",
+     "glyphs": [
+      {
+       "s": "𒁴",
+       "sign": "TIM",
+       "role": "phon",
+       "tr": "tim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-me-ša",
+     "say": "šumēša",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šumu",
+       "gloss": "name; šuma “by name” (accusative used as an adverb)",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-ša",
+       "gloss": "-ša: her; to her",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "LUGALEŠDUBUR … ; who … her names …",
+   "n": "Langdon restores the name from K. 4210, 9; its last sign is the ligature DUG+BUR (⬚). King reads Lugal-ab-[…] on K. 13761. Here begins K. 8519, which keeps the ends of the lines: …-tim (74) and …-k]i-me-ša (75). šumēša “her names” — whose names is not clear. Signs from Langdon’s reading (fromReading); ⬚ for DUBUR.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 76,
+   "t": "𒀭⬚𒃲𒄘𒂗𒈾 𒃲 𒂊𒁁𒇻 𒀸 ⬚𒄯 𒁁𒅆\n𒊭 𒀸 𒀭𒈨𒌍 𒋀𒈨𒌍𒋗 ⬚𒁀𒀀 𒂊𒈬𒋡𒋗",
+   "l": "PAGALGUENNA, [the-great, prince among] all the-lords; / whose strength among [the-gods his-brothers is-very-great].",
+   "words": [
+    {
+     "reading": "{d}pa₃-[gal-gu₂-en-na",
+     "say": "Pagalguenna",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "pa₃"
+      },
+      {
+       "s": "𒃲",
+       "sign": "GAL",
+       "role": "phon",
+       "tr": "gal"
+      },
+      {
+       "s": "𒄘",
+       "sign": "GU2",
+       "role": "phon",
+       "tr": "gu₂"
+      },
+      {
+       "s": "𒂗",
+       "sign": "EN",
+       "role": "phon",
+       "tr": "en"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Pagalguenna",
+       "gloss": "Pagalguenna, one of the fifty names of Marduk: great prince among all the lords",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "GAL",
+     "say": "rabû",
+     "glyphs": [
+      {
+       "s": "𒃲",
+       "sign": "GAL",
+       "role": "log",
+       "tr": "GAL",
+       "val": "rabû"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rabû",
+       "gloss": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-ṭil-lu",
+     "say": "eṭellu",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "ṭil"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eṭellu",
+       "gloss": "prince, lord",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina]",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nap-ḫar",
+     "say": "napḫar",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "nap"
+      },
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "napḫaru",
+       "gloss": "totality, all; napḫaršunu “all of them”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-lim",
+     "say": "bēlim",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "lim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ŠEŠ{meš}-šu",
+     "say": "aḫḫīšu",
+     "glyphs": [
+      {
+       "s": "𒋀",
+       "sign": "SHESH",
+       "role": "log",
+       "tr": "ŠEŠ",
+       "val": "aḫḫī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "aḫu",
+       "gloss": "brother",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šur-ba]-a",
+     "say": "šurbâ",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "šur"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rabû",
+       "gloss": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-mu-qa-šu",
+     "say": "emūqāšu",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒋡",
+       "sign": "SILA3",
+       "role": "phon",
+       "tr": "qa"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "emūqu",
+       "gloss": "strength, power (often plural or dual, emūqān)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "PAGALGUENNA, great prince among all the lords, whose strength is supreme among the gods his brothers.",
+   "n": "The restoration is Langdon’s, from the commentary (C. 54 II 1–7), which comments on eṭellu and napḫaru (he prints e-ṭil-luina for e-ṭil-lu ina). King reads Pap-[…] on K. 13761, and on K. 8519 …n]ap-ḫar be-lim and …ša-qa]-a e-mu-qa-šu “whose strength is lofty” (compare 86). eṭellu “prince, lord”; šurbâ “is very great” (Š stative of rabû, with the plural emūqū “strength”). Langdon’s normal forms rabû, aḫêšu are written GAL, ŠEŠ{meš}-šu. Signs from Langdon’s reading (fromReading); ⬚ for pà, nap, šur.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 78,
+   "t": "𒀭𒈗𒂉𒈤 𒈥𒁉 𒀭𒈨𒌍 𒁁𒂖 𒄙𒈠𒄭\n𒊭 𒀸 𒋗𒁁 𒈗𒌑𒋾 ⬚𒁍𒌋\n𒀸 𒀭𒈨𒌍 𒈠𒄴𒁹 𒍣𒊒",
+   "l": "LUGALDURMAḪ, the-bond of-the-gods, the-lord of-the-Durmaḫ; / who in the-seat of-kingship is-made-very-great; / among the-gods exceedingly exalted.",
+   "words": [
+    {
+     "reading": "{d}LUGAL.DUR₂.MAḪ",
+     "say": "Lugaldurmaḫ",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒈗",
+       "sign": "LUGAL",
+       "role": "log",
+       "tr": "LUGAL",
+       "val": "Lugaldurmaḫ"
+      },
+      {
+       "s": "𒂉",
+       "sign": "DUR2",
+       "role": "log",
+       "tr": "DUR₂"
+      },
+      {
+       "s": "𒈤",
+       "sign": "MAH",
+       "role": "log",
+       "tr": "MAḪ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Lugaldurmaḫ",
+       "gloss": "Lugaldurmaḫ, one of the fifty names of Marduk: “king of the Durmaḫ”, the bond of the gods",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mar-kas",
+     "say": "markas",
+     "glyphs": [
+      {
+       "s": "𒈥",
+       "sign": "MAR",
+       "role": "phon",
+       "tr": "mar"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "kas"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "markasu",
+       "gloss": "bond, rope, cable; that which holds together",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-el",
+     "say": "bēl",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒂖",
+       "sign": "EL",
+       "role": "phon",
+       "tr": "el"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dur-ma-ḫi",
+     "say": "durmaḫi",
+     "glyphs": [
+      {
+       "s": "𒄙",
+       "sign": "DUR",
+       "role": "phon",
+       "tr": "dur"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "durmaḫu",
+       "gloss": "the Durmaḫ, “the exalted bond” (Sumerian dur-maḫ): Langdon, the divine plan that holds the world together",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-bat",
+     "say": "šubat",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "bat"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šubtu",
+       "gloss": "seat, dwelling, abode",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LUGAL-u₂-ti",
+     "say": "šarrūti",
+     "glyphs": [
+      {
+       "s": "𒈗",
+       "sign": "LUGAL",
+       "role": "log",
+       "tr": "LUGAL",
+       "val": "šarrūti"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šarrūtu",
+       "gloss": "kingship, royal power",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šur-bu-u",
+     "say": "šurbû",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "šur"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rabû",
+       "gloss": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-ʾ-diš",
+     "say": "maʾdiš",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "ʾ"
+      },
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "phon",
+       "tr": "diš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "maʾdiš",
+       "gloss": "greatly, very much",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṣi-ru",
+     "say": "ṣīru",
+     "glyphs": [
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṣīru",
+       "gloss": "exalted, supreme, lofty",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "LUGALDURMAḪ, the bond of the gods, lord of the Durmaḫ, made very great in the seat of kingship, exceedingly exalted among the gods.",
+   "n": "Langdon: dur-maḫ is markasu ṣīru “the exalted bond”, a word for the divine plan that holds the world together; the Sumerian word is kept here. markasu “bond, rope”; šurbû “is made very great” (Š stative of rabû); ṣīru “exalted”. Langdon’s šarru-ú-ti is written LUGAL-u₂-ti. King: [Lugal-dur-maḫ šar m]ar-[k]as ilāni, and [ša] before 80; the commentary reads ana ilāni. Here begins K. 13337. Signs from Langdon’s reading (fromReading); ⬚ for šur.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 81,
+   "t": "𒀭𒀀𒁺𒉣𒈾 𒈠𒌨 𒀭𒂍𒀀 𒁀𒀭 𒀭𒈨𒌍 𒀜𒈨𒌍𒋗\n𒊭 𒀀𒈾 𒊑⬚𒋾 𒊒𒁍𒋾𒋗 𒆷 𒌋𒈦𒊭𒇻 𒀭 ⬚𒌝𒈠",
+   "l": "ADUNUNNA, the-counsellor of-Ea, creator of-the-gods his-fathers; / to whose princely way not is-equal god any.",
+   "words": [
+    {
+     "reading": "{d}a-du-nun-na",
+     "say": "Adununna",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒉣",
+       "sign": "NUN",
+       "role": "phon",
+       "tr": "nun"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Adununna",
+       "gloss": "Adununna, one of the fifty names of Marduk: the counsellor of Ea",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-lik",
+     "say": "mālik",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒌨",
+       "sign": "UR",
+       "role": "phon",
+       "tr": "lik"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mālku",
+       "gloss": "counsellor, adviser",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}E₂-a",
+     "say": "Ea",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "log",
+       "tr": "E₂",
+       "val": "Ea"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ea",
+       "gloss": "Ea (Nudimmud), god of the fresh water and of wisdom (written É.A)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-an",
+     "say": "bān",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR{meš}",
+     "say": "ilānī",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilānī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "AD{meš}-šu",
+     "say": "abbīšu",
+     "glyphs": [
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "log",
+       "tr": "AD",
+       "val": "abbī"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "abu",
+       "gloss": "father; abbū “fathers, forefathers” (written AD, plural with the plural marker)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; against; than · also written an (Tablet I 127)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tal-lak-ti",
+     "say": "tallakti",
+     "glyphs": [
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "tal"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "lak"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tallaktu",
+       "gloss": "way, course, going",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ru-bu-ti-šu",
+     "say": "rubûtišu",
+     "glyphs": [
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rubûtu",
+       "gloss": "princely rank, sovereignty; parak rubûti “princely dais”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not, no (negates a clause or a word)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-maš-ša-lu",
+     "say": "umaššalu",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒈦",
+       "sign": "MASH",
+       "role": "phon",
+       "tr": "maš"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mašālu",
+       "gloss": "to be like, equal; D-stem umaššil “made like, made in his likeness” · Dt-stem umdaššal “is made equal” · D-stem lā umaššalu “(no god) equals”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR",
+     "say": "ilu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ilu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ai-um-ma",
+     "say": "ayyumma",
+     "glyphs": [
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "ai"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ayyumma",
+       "gloss": "any, anyone (at all); with a negative, “none at all”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ADUNUNNA, counsellor of Ea, creator of the gods his fathers, to whose princely course no god at all can match himself.",
+   "n": "Langdon: a commentary (K. 2107) explains A as mālik Enlil u Ea “counsellor of Enlil and Ea”, and an incantation begins with this title. mālik “counsellor”; tallaktu “way, course” (the commentary a-lak-tu); rubûtu “princely rank”; lā umaššalu “does not equal” (D of mašālu, subjunctive); ilu ayyumma “any god”. Signs from Langdon’s reading (fromReading); ⬚ for lak and ai.",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 83,
+   "t": "𒀭𒌉𒆕𒆬 𒊭 𒀸 𒁺𒆬𒄀 𒌋𒋫𒁕𒋗\n𒀸 𒆠𒄑𒍣 𒉆𒈨𒌍 𒋗𒁁𒋢 𒂖𒀖",
+   "l": "[DUMUDUKUG], whom in the-Dukug …; / [in the-shrine of-destinies] his-dwelling (is) pure.",
+   "words": [
+    {
+     "reading": "[{d}DUMU.DÙ.KU₃]",
+     "say": "Dumudukug",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌉",
+       "sign": "TUR",
+       "role": "log",
+       "tr": "DUMU",
+       "val": "Dumudukug"
+      },
+      {
+       "s": "𒆕",
+       "sign": "KAK",
+       "role": "log",
+       "tr": "DÙ"
+      },
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KU₃"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Dumudukug",
+       "gloss": "Dumudukug, one of the fifty names of Marduk: “son of the Dukug”, the holy chamber",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "du-kug-gi",
+     "say": "dukuggi",
+     "glyphs": [
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "phon",
+       "tr": "kug"
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dukug",
+       "gloss": "the Dukug (Sumerian du₆-kù, “pure mound”), the holy chamber where the gods fixed the destinies",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ta-da-šu",
+     "say": "utaddašu",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ki-iṣ-ṣi",
+     "say": "kiṣṣi",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iṣ"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kiṣṣu",
+       "gloss": "shrine, sanctuary",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "NAM{meš}",
+     "say": "šīmāti",
+     "glyphs": [
+      {
+       "s": "𒉆",
+       "sign": "NAM",
+       "role": "log",
+       "tr": "NAM",
+       "val": "šīmāti"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šīmtu",
+       "gloss": "destiny, fate — what has been decreed; plural šīmātu",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu]-bat-su",
+     "say": "šubassu",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "bat"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šubtu",
+       "gloss": "seat, dwelling, abode",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "el-lit",
+     "say": "ellet",
+     "glyphs": [
+      {
+       "s": "𒂖",
+       "sign": "EL",
+       "role": "phon",
+       "tr": "el"
+      },
+      {
+       "s": "𒀖",
+       "sign": "AB2",
+       "role": "phon",
+       "tr": "lit"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ellu",
+       "gloss": "pure, holy, clean · D-stem mullilu “who purifies” (elēlu) · G-stem precative lilil “let it be pure” (elēlu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "DUMUDUKUG, whom … in the Dukug: in the shrine of the destinies his dwelling is pure.",
+   "n": "Dumudukug “son of the Dukug” (Langdon’s restoration of the name, which follows Adununna in K. 4210, 12). Langdon: the Dukug, the “pure mound” or holy chamber, was the throne-room of the gods’ assembly hall where the destinies were fixed each New Year, and also the deep where Ea begot Marduk (Tablet I 78–83); the title answers to Ea’s title Lugaldukuga (85). u-ta-da-šu is not understood here (Langdon: “(Ea) ordained”; King u-ta-r(?)-šu, and he reads the name …Dul-azag): left unread. kiṣṣu “shrine”; šîmâti is written NAM{meš}; ellet “is pure” (stative of ellu, with šubtu). Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 85,
+   "t": "▢ 𒈦𒆷 𒋻𒋢 𒀭𒈗𒆕𒆬𒂵\n▢ 𒊭𒋡𒀀 𒂊𒈬𒋡𒋗",
+   "l": "… … the-wise Lugaldukuga; / … lofty (is) his-strength.",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "maš-la",
+     "say": "mašla",
+     "glyphs": [
+      {
+       "s": "𒈦",
+       "sign": "MASH",
+       "role": "phon",
+       "tr": "maš"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫas-su",
+     "say": "ḫassu",
+     "glyphs": [
+      {
+       "s": "𒋻",
+       "sign": "TAR",
+       "role": "phon",
+       "tr": "ḫas"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫassu",
+       "gloss": "wise, intelligent",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}lugal-dù-kug-ga",
+     "say": "Lugaldukuga",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒈗",
+       "sign": "LUGAL",
+       "role": "phon",
+       "tr": "lugal"
+      },
+      {
+       "s": "𒆕",
+       "sign": "KAK",
+       "role": "phon",
+       "tr": "du₃"
+      },
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "phon",
+       "tr": "kug"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Lugaldukuga",
+       "gloss": "Lugaldukuga, “king of the Dukug”, a title of Ea",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ša-qa-a",
+     "say": "šaqâ",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒋡",
+       "sign": "SILA3",
+       "role": "phon",
+       "tr": "qa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šaqû",
+       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-mu-qa-šu",
+     "say": "emūqāšu",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒋡",
+       "sign": "SILA3",
+       "role": "phon",
+       "tr": "qa"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "emūqu",
+       "gloss": "strength, power (often plural or dual, emūqān)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šu",
+       "gloss": "-šu: his; him (also “to him”)",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… the wise Lugaldukuga …; … whose strength is lofty.",
+   "n": "Lugaldukuga “king of the Dukug” is Ea (Langdon). maš (?)-la is not understood (maš with Langdon’s query); ḫassu “wise”. šaqâ “is lofty” (stative of šaqû, with the plural emūqū). King reads 85 …-bar l[…]. Signs from Langdon’s reading (fromReading).",
+   "fromReading": true
+  },
+  {
+   "ln": 87,
+   "t": "▢ 𒋗𒉡 𒄈⬚ 𒌓𒁴\n▢ 𒀀𒁉𒅗 𒋫𒄩𒍣",
+   "l": "… … within the-sea; / … … of-battle.",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-šu-nu",
+     "say": "…šunu",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "qir-biš",
+     "say": "qerbiš",
+     "glyphs": [
+      {
+       "s": "𒄈",
+       "sign": "GIR2",
+       "role": "phon",
+       "tr": "qir"
+      },
+      {
+       "s": "⬚",
+       "sign": "UNID",
+       "role": "phon",
+       "tr": "biš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qerbiš",
+       "gloss": "within, inside",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tam-tim",
+     "say": "tâmtim",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "tam"
+      },
+      {
+       "s": "𒁴",
+       "sign": "TIM",
+       "role": "phon",
+       "tr": "tim"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tâmtu",
+       "gloss": "sea; the Sea, Tiāmat",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-bi-ka",
+     "say": "abika",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "(unread)",
+       "gloss": "signs that Langdon reads but whose word or sense is not understood here",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-ḫa-zi",
+     "say": "tāḫazi",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "taḫāzu",
+       "gloss": "battle",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… in the midst of the sea …; … of battle.",
+   "n": "tâmtu “the sea” — Tiāmat (King writes Tam-tim; qerbiš “within”). -šu (?) is in Langdon’s italics. a-bi-ka is not understood (Langdon suggests a(?)-[ba-ku] in the commentary, and renders “overthrows”). Langdon’s tâḫazi is a normal form, spelled out here as K. 8519 has it (King ta-ḫa-zi). Signs from Langdon’s reading (fromReading); ⬚ for biš.",
+   "fromReading": true
+  },
+  {
+   "ln": 89,
+   "t": "𒊭 𒀸 𒅕𒁉 𒄒𒊏𒀀𒋼 𒊩𒆳 𒊕𒁺 𒅁𒉡𒌋\n𒂊𒇷 𒊭𒀀𒋗 𒋼𒂊𒈪 𒊭 𒌓 𒀭 𒌋𒋫𒁺𒌋",
+   "l": "[who in the-four regions] the-black-[headed (people) created], / [upon] him the-rule [of the-day of-the-god imposed (?)].",
+   "words": [
+    {
+     "reading": "[ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ina",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "log",
+       "tr": "ina",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, among; with, by; from",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ir-bi",
+     "say": "erbi",
+     "glyphs": [
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "erbe",
+       "gloss": "four; erbettam “fourfold” (written with the numeral)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kib-ra-a-te]",
+     "say": "kibrāte",
+     "glyphs": [
+      {
+       "s": "𒄒",
+       "sign": "KIB",
+       "role": "phon",
+       "tr": "kib"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kibrātu",
+       "gloss": "the regions (of the world); erbe kibrātu “the four regions”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṣal-mat",
+     "say": "ṣalmat",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "ṣal"
+      },
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "phon",
+       "tr": "mat"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṣalmu",
+       "gloss": "black; ṣalmat qaqqadi “the black-headed”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[SAG.DU",
+     "say": "qaqqadi",
+     "glyphs": [
+      {
+       "s": "𒊕",
+       "sign": "SAG",
+       "role": "log",
+       "tr": "SAG",
+       "val": "qaqqadi"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "log",
+       "tr": "DU"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qaqqadu",
+       "gloss": "head; ṣalmat qaqqadi “the black-headed”, mankind (written SAG.DU)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ib-nu-u]",
+     "say": "ibnû",
+     "glyphs": [
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[e-li",
+     "say": "eli",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eli",
+       "gloss": "over, above; against; more than; to (someone)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ša]-a-šu",
+     "say": "šâšu",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šâšu",
+       "gloss": "him (emphatic pronoun)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṭe-[e-mi",
+     "say": "ṭēmi",
+     "glyphs": [
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "ṭe"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṭēmu",
+       "gloss": "plan, counsel; instruction",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "UD",
+     "say": "ūm",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "UD",
+       "val": "ūm"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ūmu",
+       "gloss": "day; ūmū “days” (written UD with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "DINGIR",
+     "say": "ili",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "log",
+       "tr": "DINGIR",
+       "val": "ili"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u-ta-du-u]",
+     "say": "utaddû",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wadû",
+       "gloss": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "who created the black-headed people in the four regions of the world, and laid on them the rule of the god’s day.",
+   "n": "Text from K. 12830 (Langdon), restored from the commentary; King places the fragment, uncertainly, after line 47, and reads ib-bi kib-ra-a-te … ib-ni-ma. erbe “four”; kibrātu “the regions (of the world)”; ṣalmat qaqqadi “the black-headed (people)” (SAG.DU). šâšu “him” — mankind. ṭēmu “rule, instruction”; ūm ili “the day of the god”, a festival (Langdon); utaddû “he assigned (?)” — Langdon suggests (w)adû, read utaddû or uaddû: uncertain. Signs from Langdon’s reading (fromReading).",
+   "fromReading": true
+  },
+  {
+   "ln": 91,
+   "t": "𒀭𒄀𒉋 𒈬𒆥 ▢\n𒊭 ▢ 𒋾𒊩𒆳 ▢",
+   "l": "GIBIL, who-establishes [ … ]; / who … Tiāmat …",
+   "words": [
+    {
+     "reading": "{d}[gi]-bil",
+     "say": "Gibil",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒄀",
+       "sign": "GI",
+       "role": "phon",
+       "tr": "gi"
+      },
+      {
+       "s": "𒉋",
+       "sign": "BIL",
+       "role": "phon",
+       "tr": "bil"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Girra",
+       "gloss": "Girra (Gibil), the fire-god; fire · Gibil, one of the fifty names of Marduk (VII 91)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-[kin]",
+     "say": "mukīn",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒆥",
+       "sign": "KIN",
+       "role": "phon",
+       "tr": "kin"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kânu",
+       "gloss": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (links a noun to what follows)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ti-amat",
+     "say": "Tiāmat",
+     "glyphs": [
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "phon",
+       "tr": "amat"
+      },
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "phon",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Tiāmat",
+       "gloss": "Tiāmat, the sea, and the goddess who embodies it; first mother of the gods (written ti-amat)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "GIBIL, who establishes …; who … Tiāmat …",
+   "n": "Gibil is the fire-god (Girra). Langdon: this title follows Dumudukug because Gibil too is called “son of the Apsû”. King reads …-gi mu-[…]. In 92 the commentary has gam (Langdon). Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 93,
+   "t": "▢ 𒍚𒈾 ▢\n𒅕𒁀 ▢ 𒊒𒌋𒄣 ▢",
+   "l": "… ear … ; / four … far …",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "uz-[na]",
+     "say": "uzna",
+     "glyphs": [
+      {
+       "s": "𒍚",
+       "sign": "UZ3",
+       "role": "phon",
+       "tr": "uz"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uznu",
+       "gloss": "ear; understanding, wisdom (the ear is the seat of intelligence)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ir-[ba]",
+     "say": "erba",
+     "glyphs": [
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "erbe",
+       "gloss": "four; erbettam “fourfold” (written with the numeral)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-ru-u-qu",
+     "say": "rūqu",
+     "glyphs": [
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒄣",
+       "sign": "GUM",
+       "role": "phon",
+       "tr": "qu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rūqu",
+       "gloss": "far, remote; beyond reach",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "… ear …; four … far …",
+   "n": "uznu “ear; wisdom” (Langdon: “his ears”); ir-[ba] “four” (Langdon: “Four (?)”); …rūqu “far, remote” (Langdon: “unsearchable”). King: […] uz-[…], […] ru-u-k[u …]. Signs from Langdon’s reading (fromReading).",
+   "fromReading": true
+  },
+  {
+   "ln": 95,
+   "t": "𒀭𒂗𒁉𒇻𒇻 ▢",
+   "l": "[ENBILULU] …",
+   "words": [
+    {
+     "reading": "[{d}en-bi-lu]-lu",
+     "say": "Enbilulu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂗",
+       "sign": "EN",
+       "role": "phon",
+       "tr": "en"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Enbilulu",
+       "gloss": "Enbilulu, one of the fifty names of Marduk",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "ENBILULU …",
+   "n": "Langdon restores the name from the commentary (C. 57 II 10), which cites this title of the Seventh Tablet; King has only … lu […]. The rest of the line is lost. Signs from Langdon’s reading (fromReading).",
+   "p": true,
+   "fromReading": true
+  },
+  {
+   "ln": 96,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 96 is lost (Langdon prints dots only), and so are 97–98; after them the reverse of BM 35506 and K. 8522 takes up the text again (Tablet VII 99 ff.).",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 97,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 97 is lost.",
+   "lost": true,
+   "fromReading": true
+  },
+  {
+   "ln": 98,
+   "t": "▢",
+   "l": "[…]",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "n": "Line 98 is lost.",
+   "lost": true,
+   "fromReading": true
+  }
+ ],
+ "glossary": {
+  "(unread)": "signs that Langdon reads but whose word or sense is not understood here",
+  "-ša": "-ša: her; to her",
+  "-šu": "-šu: his; him (also “to him”)",
+  "-šun": "-šun: short form of -šunu “their, them”",
+  "-šunu": "-šunu: their; them (masculine plural)",
+  "Adununna": "Adununna, one of the fifty names of Marduk: the counsellor of Ea",
+  "Agilma": "Agilma, one of the fifty names of Marduk: creator of the earth and the heavens",
+  "Dumudukug": "Dumudukug, one of the fifty names of Marduk: “son of the Dukug”, the holy chamber",
+  "Ea": "Ea (Nudimmud), god of the fresh water and of wisdom (written É.A)",
+  "Enbilulu": "Enbilulu, one of the fifty names of Marduk",
+  "Girra": "Girra (Gibil), the fire-god; fire · Gibil, one of the fifty names of Marduk (VII 91)",
+  "Gišnumunabba": "Gišnumunabba, one of the fifty names of Marduk: who destroyed the evil gods",
+  "Lugaldukuga": "Lugaldukuga, “king of the Dukug”, a title of Ea",
+  "Lugaldurmaḫ": "Lugaldurmaḫ, one of the fifty names of Marduk: “king of the Durmaḫ”, the bond of the gods",
+  "Lugalešdubur": "Lugalešdubur, one of the fifty names of Marduk (last sign DUG+BUR)",
+  "Mummu": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû · (3) one of the fifty names of Marduk (VII 69): “creator of all”",
+  "Pagalguenna": "Pagalguenna, one of the fifty names of Marduk: great prince among all the lords",
+  "Suḫguḫab": "Suḫguḫab, one of the fifty names of Marduk (Šagzu’s fourth): he who confounds the wicked",
+  "Suḫḫab": "Suḫḫab, one of the fifty names of Marduk (Šagzu’s third): he who tears out the enemies",
+  "Tiāmat": "Tiāmat, the sea, and the goddess who embodies it; first mother of the gods (written ti-amat)",
+  "Zisi": "Zisi, one of the fifty names of Marduk (a name of Šagzu)",
+  "Zulum": "Zulum, one of the fifty names of Marduk: who assigns the fields and gives the gods their portions",
+  "[…]": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+  "abu": "father; abbū “fathers, forefathers” (written AD, plural with the plural marker)",
+  "abātu": "to destroy; N-stem nābutu “to perish, be destroyed”",
+  "agû": "crown, tiara · wave, flood, current",
+  "ana": "to, toward, for; against; than · also written an (Tablet I 127)",
+  "ayyumma": "any, anyone (at all); with a negative, “none at all”",
+  "ayyābu": "enemy, foe (Langdon’s ai-bu)",
+  "ašāru": "to oversee, take care of; āšir “overseer”",
+  "aḫu": "brother",
+  "banû": "to build, create, make; N-stem ibbanû “were created” · participle bānû “creator, maker”",
+  "belû": "to go out (of fire), be extinguished; D-stem bullû “to quench, put out”",
+  "bēlu": "lord, master",
+  "dukug": "the Dukug (Sumerian du₆-kù, “pure mound”), the holy chamber where the gods fixed the destinies",
+  "dunnu": "strength, firmness; security",
+  "durmaḫu": "the Durmaḫ, “the exalted bond” (Sumerian dur-maḫ): Langdon, the divine plan that holds the world together",
+  "eli": "over, above; against; more than; to (someone)",
+  "ellu": "pure, holy, clean · D-stem mullilu “who purifies” (elēlu) · G-stem precative lilil “let it be pure” (elēlu)",
+  "elâtu": "the regions above, the upper world",
+  "emūqu": "strength, power (often plural or dual, emūqān)",
+  "erbe": "four; erbettam “fourfold” (written with the numeral)",
+  "erṣetu": "earth; the underworld (written KI)",
+  "ešû": "to confuse, trouble, disturb",
+  "ešēru": "to go straight, be in order; Št-stem uštēšir “he went straight on” · Št participle muštēšir “who directs” · Š participle mušēšir “who sets in order”",
+  "eṭellu": "prince, lord",
+  "ilu": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
+  "ina": "in, at, among; with, by; from",
+  "isqu": "lot, share, portion (of offerings)",
+  "kalû": "all, the whole; kali “of all”",
+  "kanāšu": "to bow down, submit; D-stem kunnušu “to make bow, subdue”: mukanniš “who subdues”",
+  "kibrātu": "the regions (of the world); erbe kibrātu “the four regions”",
+  "kipdu": "plan, scheme, plot",
+  "kirbītu": "field, cultivated land (Langdon’s restoration, uncertain)",
+  "kittu": "truth, justice; what is right",
+  "kiṣṣu": "shrine, sanctuary",
+  "kânu": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
+  "lemnu": "evil, wicked; an enemy; lemnētu “evil things”",
+  "libbu": "heart; inside; mind",
+  "lā": "not, no (negates a clause or a word)",
+  "magāru": "to agree, consent; lā māgiru “not agreeing” = rebellious, unyielding",
+  "markasu": "bond, rope, cable; that which holds together",
+  "mašālu": "to be like, equal; D-stem umaššil “made like, made in his likeness” · Dt-stem umdaššal “is made equal” · D-stem lā umaššalu “(no god) equals”",
+  "maʾdiš": "greatly, very much",
+  "mālku": "counsellor, adviser",
+  "nadānu": "to give",
+  "napḫaru": "totality, all; napḫaršunu “all of them”",
+  "nasāḫu": "to tear out, remove, uproot",
+  "nindabû": "food-offering, offering of bread",
+  "puḫru": "assembly, gathering, council",
+  "qaqqadu": "head; ṣalmat qaqqadi “the black-headed”, mankind (written SAG.DU)",
+  "qerbiš": "within, inside",
+  "rabû": "to grow, become great; rabûtu “great” (plural of the adjective rabû)",
+  "raggu": "wicked, evil",
+  "rubûtu": "princely rank, sovereignty; parak rubûti “princely dais”",
+  "rūqu": "far, remote; beyond reach",
+  "sapāḫu": "to scatter, disperse; D-stem suppuḫu",
+  "sartu": "falsehood, crime, wrongdoing",
+  "tallaktu": "way, course, going",
+  "taḫāzu": "battle",
+  "tiʾūtu": "food, nourishment",
+  "tâmtu": "sea; the Sea, Tiāmat",
+  "u": "and",
+  "uznu": "ear; understanding, wisdom (the ear is the seat of intelligence)",
+  "wadû": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
+  "Šagzu": "Šagzu, one of the fifty names of Marduk: “who knows the heart” of the gods (written ŠÀ.ZU)",
+  "ša": "who, which, that; of (links a noun to what follows)",
+  "šaltu": "fight, quarrel, strife",
+  "šalšiš": "thirdly, for the third time",
+  "šamû": "heaven, the heavens (a plural word; also spelled šamāmū)",
+  "šaqû": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
+  "šarru": "king (written LUGAL)",
+  "šarrūtu": "kingship, royal power",
+  "šubtu": "seat, dwelling, abode",
+  "šumu": "name; šuma “by name” (accusative used as an adverb)",
+  "šuḫarratu": "stillness, numbness; the paralysing silence of terror",
+  "šâšu": "him (emphatic pronoun)",
+  "šīmtu": "destiny, fate — what has been decreed; plural šīmātu",
+  "ūmu": "day; ūmū “days” (written UD with the plural marker)",
+  "ḫassu": "wise, intelligent",
+  "ṣalmu": "black; ṣalmat qaqqadi “the black-headed”",
+  "ṣīru": "exalted, supreme, lofty",
+  "ṭābu": "good, sweet, pleasant · D participle muṭīb libbi “who gladdens the heart”",
+  "ṭēmu": "plan, counsel; instruction"
+ }
+}

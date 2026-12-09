@@ -163,6 +163,48 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | τὸ ὑλικόν / τὸ αἰτιῶδες | "the material" / "the causal" | "matter" / "cause" — note: the Stoic two principles, passive matter and the active cause (god, reason) that shapes it |
 | πολιτικός (ζῷον) | "civic" | "made (by nature) for the city" — note: recalls Aristotle's πολιτικὸν ζῷον |
 | καλόν (of things and acts alike, beauty) | "fine" | "beautiful" — where the examples are mostly things (4.20); the moral sense keeps "honourable" |
+| διάθεσις | "disposition" | "disposition" — the settled state of the soul (4.25, 4.33); 002 (1.17) has i "temperament" for a person's natural bent |
+| τὸ πᾶν | "the all" | "the whole" — everything there is; set against ἐν σοί (4.27); kept apart from τὸ ὅλον only in `l` |
+| τὸ περιέχον | "what surrounds (you)" | "what surrounds you", "your surroundings" — the air and world about you (4.39); the note says some take it as the body |
+| εὐλογιστία | "good-reckoning" | "sound reasoning" — reasoning well about what to do (4.26) |
+| ἐπιστροφή | "attention" | "attention" — a turning towards a thing (4.32) |
+| δυσαρεστέω | "be displeased (with)" | "be displeased (with)" — kept apart from δυσχεραίνω "be vexed" / "chafe" (4.29); 003 (2.2) has i "be displeased" for δυσχεραίνω, published before that row, and 004 (2.13) has the noun δυσαρέστησις as "discontent" |
+| ἵλεως πρός (of a person towards others) | "gracious toward" | "kindly to" — the house "at peace" stays for the soul or daimon (4.37) |
+| σωμάτιον | "little-body" | "this little body" — belittling diminutive; never softened (4.39); 002 (1.17) has i "body" of children |
+| ἐφήμερος | "for-a-day" | "lasting a day" — never "ephemeral" (4.35) |
+| ἰδιωτικός | "layman-like" | "the layman’s (way, view)" — as 007 (4.3) |
+| ἑτεροίωσις | "othering" | "alteration" — becoming other; `l` keeps it apart from ἀλλοίωσις "alteration" (4.39) |
+| ἀτυχής / εὐτυχής; ἀτύχημα / εὐτύχημα | "unfortunate" / "fortunate"; "misfortune" / "good-fortune" | "unfortunate" / "fortunate"; "misfortune" / "good fortune" — the family of τύχη; kept apart from κακόν / ἀγαθόν "bad" / "good" (4.49) |
+| ἀπότευγμα (τῆς φύσεως) | "failure" | "failure (of a man's nature)" — from ἀποτυγχάνω, 'miss the mark'; plays on ἀτύχημα in 4.49 |
+| ἄλυπος | "free-from-pain" | "free from pain" — the absence of λύπη (house "pain"), so the same English |
+| τὸ βούλημα (τῆς φύσεως) | "the intent" | "what (his) nature intends", "intent" — nature's purpose for a thing (4.49); `l` "intent", not "will", so it is not confused with προαίρεσις (`i` "will") |
+| οἰκείως / οἰκειότης (of events) | "in-a-kindred-way" / "kinship" | "as something akin" / "kinship" — the relatedness of one event to the next; same root as οἰκειόω "be made-at-home", kept apart from it (4.45) |
+| αἴσθησις (of the world or a body) | "perception" | "perception", "power of perception" — as 004 (2.17); 006 (3.16) has "sensations" for the plural |
+| κόπος | "labour" | "weariness" — kept apart from πόνος "toil" (4.51) |
+| κομψεία | "elegance" | "cleverness of style" (005, 3.5), "elegance for show" (4.51) by context — refinement put on for display |
+| ἐπινοέω / ἐννοέω (infinitive as self-command) | "to conceive (of)" / "to reflect" | "hold in your thoughts" / "keep in mind" — kept apart from φαντάζομαι "picture" and διανοέομαι "think" |
+| πρόχειρος (πρόχειρον ἔστω, πρόχειρα ἔχειν) | "at hand" | "ready", "at hand" (of a thought kept ready for use); with an infinitive "quick to" — as 006 "at hand" |
+| ἐνέργεια / πεῖσις | "activity" / "being-acted-upon" | "acting", "action" / "being acted upon" — the pair of doing and undergoing (5.1); ἐνέργεια "activity" as 005, 007 |
+| ἐνεργέω (κοινωνικῶς) | "act" ("act community-mindedly") | "act" ("act for the community") |
+| ἐπὶ σοί | "upon you" | "in your power", "rests with you" — what depends on you alone |
+| ἡ κοινὴ φύσις (beside ἡ ἰδία φύσις) | "the common (nature)" | "the common nature" — the nature of the whole, set beside each one's own nature |
+| ἀσκέω / ἀσκητέον | "train" / "must be trained" | "work on", "practise" / "has to be worked on" — the Stoic discipline of training oneself |
+| ἀπαρακολουθήτως / δυσπαρακολούθητος | "without-following-along" / "hard-at-following-along" | "without attending to it" / "not quick to follow" (beside βραδύτερος "slow", 5.5) — from παρακολουθέω "follow closely"; 004 (2.16) has i "without attention" |
+| κοινωνικαὶ πράξεις / ἔργον κοινωνικόν | "community-minded actions" / "community-minded work" | "actions that serve the community" / "work done for the community" — by the house κοινωνικός row |
+| συντάσσω (of a doctor, of nature) | "prescribe" | "prescribe" — the doctor's word for ordering a course of treatment; 5.8 builds its picture of fate on it |
+| ἡ κοινὴ φύσις | "the common nature" | "the common nature" — the nature shared by the whole, the nature of the universe under another name |
+| στέργω | "be content with" | "be content with" — love, acquiesce in what is given |
+| ἀσπάζομαι (what happens) | "welcome" | "embrace" — as 006 (3.16) |
+| δυσαρεστέω | "be discontented" | "be discontented" — the verb of δυσαρέστησις "discontent" (004, 2.13) |
+| ἀκατάληπτος / δυσκατάληπτος | "ungraspable" / "hard-to-grasp" | "beyond our grasp" / "hard to grasp" — the negatives of κατάληψις "grasp" |
+| μεταπτωτός / ἀμετάπτωτος | "changeable" / "unchanging" | "liable to change" / "never changes" — of assent; the unchanging one is the Stoic wise man |
+| φρόνησις | "wisdom" | "wisdom" — practical wisdom, one of the four Stoic virtues (with σωφροσύνη "temperance" as 006, δικαιοσύνη "justice", ἀνδρεία "courage") |
+| τὰ ὑποκείμενα | "the underlying things" | "the objects themselves" — the things as they are, apart from what we think of them |
+| ὁ ἐμὸς θεὸς καὶ δαίμων | "my god and daimon" | "the god and guardian spirit within me" — one being under two names (cf. ὁ ἐν σοὶ θεός) |
+| ἰδιώτης | "layman" / "private man" by context | "unlearned people" / "a private man" by context — one without philosophy, or without office (002, 1.17, has "a private man" in both layers) |
+| παιδαγωγός | "tutor" | "a boy's tutor" — the slave who took a boy to school and kept him in order; never "pedagogue" |
+| προσαναπαύομαι | "rest in" | "rest in", "take one's rest in" (5.9, 5.10) |
+| εὐοδία | "good-journeying" | "smooth course" — of the whole's or Zeus's prosperous going |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

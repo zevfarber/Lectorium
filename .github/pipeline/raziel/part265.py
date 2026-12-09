@@ -1,4 +1,4 @@
-# raziel-265: scan p. 50 lines 15-19 (fol. 25b). The secrets hidden in the three verses (Ex. 14:19-21): the angel of God, the clouds of glory, the sea, Moses' hand, the two camps, light and darkness, the east wind, all hinting at the ten sefirot; the angel of God as powers up to Yakhin and Boaz, which surround Netsah and Hod for "Israel the Elder".
+# raziel-265: scan p. 50 lines 15-20 (fol. 25b). The secrets hidden in the three verses (Ex. 14:19-21): the angel of God, the clouds of glory, the sea, Moses' hand, the two camps, light and darkness, the east wind, all hinting at the ten sefirot; the angel of God as powers up to Yakhin and Boaz, which surround Netsah and Hod for "Israel the Elder".
 EMEND = []
 U = [
 # 1

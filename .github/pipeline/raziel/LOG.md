@@ -264,4 +264,4 @@
 2026-12-09 raziel-262 (scan p. 49 lines 41-42, p. 50 lines 1-3, fol. 25a-25b): 4 units, 74 words; 262 published in-session Raziel-263 starts והו ילי סיט עלם.
 2026-12-09 raziel-263 (scan p. 50 lines 4-8, fol. 25b): 4 units, 72 words; 263 published in-session Raziel-264 starts דע כי אלה השמו׳ כולם אשר הם מצורפי׳.
 2026-12-09 raziel-264 (scan p. 50 lines 9-15, fol. 25b): 4 units, 132 words; 264 published in-session Raziel-265 starts וסוד מלאך אלהים.
-2026-12-09 raziel-265 (scan p. 50 lines 15-19, fol. 25b): 2 units, 90 words; 265 published in-session Raziel-266 starts והלילה הכלולה מכולם.
+2026-12-09 raziel-265 (scan p. 50 lines 15-20, fol. 25b): 2 units, 90 words; 265 published in-session Raziel-266 starts והלילה הכלולה מכולם.

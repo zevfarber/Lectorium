@@ -18,3 +18,23 @@ Considered and refused:
 - śl. 19 akurvata 'imperfect middle of kṛ': correct (3 pl.).
 - śl. 20 astuvan 'imperfect of stu': correct.
 - No tool or file mentions in notes.
+
+## Pass 2
+
+Changes (gloss.json):
+- बहुतिथे · gloss · major · split as bahu + tithi 'lunar day' with a "loc. sg." label that tithi cannot bear (its locative is tithau); the word is the single stem bahutitha · now reading bahutithe, lemma bahutitha 'much, many; long (of time)' (loc. sg. m.).
+- विघ्नितस्य · lemma · major · "vi-ghn" is not a root · now lemma vighnaya, denominative from vighna 'obstacle', past participle vighnita.
+- यथाज्ञप्तमकुर्वत · lemma/gloss · minor · lemma ājñapta given as "past participle of ā-jñap" (no such root) · now lemma ā-jñā, past participle ājñapta of the causative ājñapaya-, adverbial with yathā.
+- संभ्रियन्तु · reading/gloss · minor · reading lacked the anusvāra (sambhriyantu; the known form has saṃbhriyantām) and the label "passive imperative" hid the epic active ending the note explains · now saṃbhriyantu, 'passive stem sambhriya- with the active imperative ending -antu, an epic form; 3 pl.'
+- ऋश्यशृङ्गपुरोगाश्च · reading · style · capitalized reading, against every other reading (all lower case, e.g. sumantra) · now ṛśyaśṛṅga-purogāḥ ca.
+- क्रतुसत्तमे · gloss · style · "in this best of rites" pinned the gloss to the line · now "in the best of rites".
+
+Changes (units.json, fresh read):
+- śl. 18 · l · minor · "may-be-completed" for samāpyate, a present indicative passive (the note rightly says the present states the aim) · now "is-completed".
+
+Considered and refused:
+- चाप्यहम् lemma "mad" for aham: both "mad" and "aham" are used in earlier parts; left.
+- प्रत्यूचुर्नृपतिं reading "prati-ūcuḥ": prefix hyphenated with sandhi undone, as house practice for prefixed verbs in readings elsewhere; left.
+- सरय्वाश्चोत्तरे: ca + uttare (a + u → o) not noted; the sandhi is common and noted elsewhere; left.
+- कस्मिंश्चित्सुमनोहरे, मनोऽभवत्, सुमन्त्रावाहय, पुत्रांश्चतुरोऽमितविक्रमान्, वचनाच्छीघ्रं, मन्त्रिणस्तान्नराधिपः and the rest: readings, lemmas and labels checked against the text and correct.
+- units: śl. 10 note "a plain two-line śloka" checked against sarga 8 śl. 10 (six pādas there): correct. No further changes to l/i/n; no tool or file mentions.

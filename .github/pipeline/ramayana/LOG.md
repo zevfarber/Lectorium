@@ -16,3 +16,4 @@
 - 2026-12-09 · forms.json: मे/ते glossed "to me, of me, my" / "to you, of you, your" (were "from me/you"; flagged by the 008 review); ramayana-002 patched to match.
 - 2026-12-09 · ramayana-010 · Bālakāṇḍa 10: Ṛśyaśṛṅga lured to Aṅga · 33 units · 199 new glossary forms · review: 6 major, 18 minor, 13 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-011 · Bālakāṇḍa 11: Rśyaśṛṅga brought to Ayodhyā · 31 units · 142 new glossary forms · review: 5 major, 12 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-012 · Bālakāṇḍa 12: Daśaratha resolves on the horse-sacrifice · 22 units · 44 new glossary forms · review: 2 major, 5 minor, 3 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

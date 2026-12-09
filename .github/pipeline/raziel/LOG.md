@@ -183,3 +183,4 @@
 2026-12-09 raziel-181 (scan p. 40 lines 38-41, p. 41 lines 1-2, fol. 20b-21a): 7 units, 107 words; the Teli, king over the lights; end of p. 40. Raziel-182 starts והוא מאש וממים.
 2026-12-09 raziel-182 (scan p. 41 lines 2-5, fol. 21a): 4 units, 52 words; the teli known only by tradition. Raziel-183 starts ודע כי הגלגל המגלגל המזלות.
 2026-12-09 raziel-183 (scan p. 41 lines 5-8, fol. 21a): 4 units, 45 words; the wheel and the teli across it. Raziel-184 starts והעגלה נתונה מצד צפון לתלי.
+2026-12-09 raziel-184 (scan p. 41 lines 8-14, fol. 21a): 4 units, 65 words; the wagon and the seven wheels. Raziel-185 starts מגלגל העגלה המנהגת את התלי.

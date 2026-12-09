@@ -24,12 +24,13 @@ PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
                "Latin",             # approved by ear 2026-10-04 (audio-pilot/latin.html, Voice A)
                "Old East Slavic",   # the proem's hand method (July 2026), automatic from 2026-10-04
                "Akkadian (Old Babylonian)",   # German carrier chosen by ear 2026-10-11 (Hammurabi)
-               "Old English"}       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Old English",       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Luwian"}            # German carrier by phoneme check 2026-12-09 (Azatiwada, 91%)
 # Classical Tibetan (Bardo) is NOT automatic: Zev switched it to the Gemini voice on 2026-12-08, an hour after
 # choosing the German carrier (tibetan_g2p.py stays in build_pinned.PINNED for a dispatch by id only).
 _DISPATCH_OK = set()
 # Read by the Gemini voice (build_gemini.py LANGUAGES; keep in sync), chosen by phoneme check and Zev 2026-12-08.
-GEMINI_LANGUAGES = {"Classical Tibetan", "Middle Mongol", "Sumerian", "Hittite"}   # Hittite by phoneme check 2026-12-08
+GEMINI_LANGUAGES = {"Classical K'iche'", 'Classical Tibetan', 'Hittite', 'Middle Egyptian', 'Middle Mongol', 'Middle Persian (Pahlavi)', 'Middle Welsh', 'Pali', 'Sumerian'}   # Hittite by phoneme check 2026-12-08
 
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly
 # allowance, which holds only part of the backlog each month, so the sweep takes stories in the order

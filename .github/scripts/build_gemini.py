@@ -23,7 +23,7 @@ import build_pinned as BP
 
 MODEL = "gemini-2.5-flash-preview-tts"
 VOICE = "Charon"
-PROMPT_VERSION = "2026-12-08b"
+PROMPT_VERSION = "2026-12-09"
 # Off until Zev's billing is confirmed working: with the free tier's ~15 requests a day the sweep would only
 # spend the quota the sample page needs. Flip to True once a paid request succeeds.
 ENABLED = False
@@ -31,11 +31,17 @@ ENABLED = False
 STYLE = ("Read the following aloud at a natural, fluent pace, like someone who reads this language every day "
          "and is reading it to a friend: not slow, not over-articulated, with natural rhythm and phrasing. "
          "Pronounce it exactly as written, following this convention: ")
+CAREFUL = ("Read the following aloud slowly and clearly, like a scholar reading an ancient text to students. "
+           "Pronounce it exactly as written, following this convention: ")
+# layer: where the spoken words come from. "say" / "reading" / "reading-tail" (romanized half of
+# "漢字 Roman") per word for words-model texts; "tr" or "t" per sentence otherwise. "transform": a
+# respelling applied first (K'iche': the colonial letters into the modern alphabet). "style": CAREFUL where
+# the phoneme check scored the careful reading higher (Bardo, 2026-12-09: careful 81%, natural pace 33%).
 LANGUAGES = {
-    "Classical Tibetan": {"layer": "say", "espeak": "de", "convention":
+    "Classical Tibetan": {"layer": "say", "espeak": "de", "style": CAREFUL, "convention":
         "the Lhasa-style reading used by Tibetan lamas reciting religious texts, from this phonetic respelling: "
         "ö and ü as in German, é as in café, ch as in church, zh as in 'measure', ny as in canyon."},
-    "Middle Mongol": {"layer": "reading", "espeak": "de", "convention":
+    "Middle Mongol": {"layer": "reading-tail", "espeak": "de", "convention":
         "reconstructed thirteenth-century Middle Mongol: ö and ü as in German, q and γ as back fricatives, "
         "č and ǰ as ch and j, stress on the first syllable, vowels pure."},
     "Sumerian": {"layer": "say", "espeak": "de", "convention":
@@ -45,6 +51,28 @@ LANGUAGES = {
     "Hittite": {"layer": "say", "espeak": "de", "convention":
         "the classroom reading Hittitologists use: š as sh, z as ts, ḫ as German ch, doubled vowels long, "
         "double consonants held; Sumerian and Akkadian word-signs said as written."},
+    # 2026-12-09, by the phoneme check (Zev's rule: the higher score wins): Gemini 92% vs Kannada 83%.
+    "Pali": {"layer": "tr", "espeak": "hi", "convention":
+        "traditional Indian Pali recitation: every vowel and consonant as written in the romanization, "
+        "long vowels held, aspirated consonants aspirated, double consonants held."},
+    # Gemini 90% vs Spanish voice 74%.
+    "Classical K'iche'": {"layer": "t", "transform": "kiche", "espeak": "es", "convention":
+        "modern K'iche' as spoken in highland Guatemala: stress on the last syllable of each word, the "
+        "apostrophe marks an ejective or glottal stop, j is a throaty h, x is sh, q is a k far back in the throat."},
+    # Gemini 88% vs German carrier 81%.
+    "Middle Persian (Pahlavi)": {"layer": "t", "espeak": "fa", "convention":
+        "reconstructed Middle Persian of the late Sasanian period, as Iranists read MacKenzie's transcription: "
+        "macron vowels long, x as German ch, č as ch, ǰ as j, γ a soft throaty g, stress on the last syllable."},
+    # Gemini 85% vs the July Egyptian voice 81% (88% the day before: within run-to-run noise; the rule
+    # still says Gemini). Spell 125's July clips stay as they are.
+    "Middle Egyptian": {"layer": "say", "espeak": "de", "convention":
+        "the conventional Egyptological pronunciation, with helping e's between consonants: w as English w, "
+        "tj as ch, dj as j, kh as German ch, sh as sh, s always soft."},
+    # No Google voice for Welsh exists; Gemini is the only sample.
+    "Middle Welsh": {"layer": "t", "espeak": "cy", "convention":
+        "Middle Welsh read in modern Welsh sounds, but with the medieval spelling resolved: u between vowels or "
+        "at the start of a mutated word is v or f, single d after a vowel is dd (as th in 'this'), k is c, "
+        "y as in modern Welsh."},
 }
 USD_PER_SECOND = 0.00025          # 25 audio tokens a second at US$10 per million output tokens
 CHARS_PER_SECOND = 12.0           # for the budget estimate before a story is made
@@ -82,19 +110,27 @@ LANG_OF_STORY = {"lang": None}
 
 
 def word_reading(w, layer):
-    v = (w.get(layer) or w.get("say") or "").strip()
-    if layer == "reading" and " " in v:
+    v = (w.get(layer.replace("-tail", "")) or w.get("say") or "").strip()
+    if layer == "reading-tail" and " " in v:
         v = v.split(" ", 1)[1]
     return _numbers(v.replace("=", "").replace("(n)", "n"), LANG_OF_STORY["lang"])
 
 
 def spoken(s, layer):
+    if layer in ("t", "tr"):
+        v = re.sub(r"([,;:.!?])?\n", lambda m: (m.group(1) or ",") + " ", s.get(layer) or s["t"])
+        if LANG_OF_STORY.get("transform") == "kiche":
+            from voices_pilot_text import kiche_modern
+            v = kiche_modern(v)
+        return v
     if s.get("words"):
         parts = []
         for w in s["words"]:
             v = word_reading(w, layer)
+            if w.get("br") and parts and not parts[-1].endswith(","):   # br: this word starts a new verse line
+                parts[-1] += ","
             if v:
-                parts.append(v + ("," if w.get("br") else ""))
+                parts.append(v + ("," if w.get("nl") else ""))           # nl: a line ends after this word
         return " ".join(parts).strip(" ,")
     return s.get("say") if isinstance(s.get("say"), str) else s["t"]
 
@@ -147,7 +183,7 @@ def main(sid=None):
     sid = sid or sys.argv[1]
     story = json.load(open(sid + ".json", encoding="utf-8"))
     cfg = LANGUAGES[story["language"]]
-    LANG_OF_STORY["lang"] = story["language"]
+    LANG_OF_STORY["lang"] = story["language"]; LANG_OF_STORY["transform"] = cfg.get("transform")
     if not ENABLED:
         print("GEMINI: %s waits; Gemini voicing is not switched on yet (build_gemini.ENABLED)" % sid)
         return
@@ -159,7 +195,7 @@ def main(sid=None):
     os.makedirs(adir, exist_ok=True)
     tf = adir + "/texts.json"
     prev = json.load(open(tf, encoding="utf-8")) if os.path.exists(tf) else {}
-    prompt = STYLE + cfg["convention"] + " Do not translate it, do not add anything, and read every word.\n\n"
+    prompt = cfg.get("style", STYLE) + cfg["convention"] + " Do not translate it, do not add anything, and read every word.\n\n"
     texts = {str(i): PROMPT_VERSION + "|" + spoken(s, cfg["layer"]) for i, s in enumerate(story["sentences"])}
     todo = [i for i in range(len(story["sentences"]))
             if not (os.path.exists("%s/%d.mp3" % (adir, i)) and prev.get(str(i)) == texts[str(i)])]

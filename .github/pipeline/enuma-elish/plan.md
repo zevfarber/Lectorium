@@ -16,7 +16,7 @@
 | enuma-elish-10 | Tablet IV — Marduk and Tiamat: the battle | Tablet IV, lines 63–104 | todo |
 | enuma-elish-11 | Tablet IV — The captives; heaven made from Tiamat’s body | Tablet IV, lines 105–end | todo |
 | enuma-elish-12 | Tablet V — The stars, the moon and the sun (what survives) | Tablet V, lines 1–end | todo |
-| enuma-elish-13 | Tablet VI — The making of man; the building of Babylon | Tablet VI, lines 1–56 | todo |
+| enuma-elish-13 | Tablet VI — The making of man; the building of Babylon | Tablet VI, lines 1–56 | published |
 | enuma-elish-14 | Tablet VI — The feast and the praise of Marduk | Tablet VI, lines 57–end | todo |
 | enuma-elish-15 | Tablet VII — The fifty names of Marduk, I | Tablet VII, lines 1–36 | todo |
 | enuma-elish-16 | Tablet VII — The fifty names of Marduk, II | Tablet VII, lines 37–98 | todo |

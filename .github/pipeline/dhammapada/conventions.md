@@ -42,7 +42,7 @@ letters on top instead (most readers of Pali read it in Roman); same question as
 - House renderings so far (pilot): Māra "Māra"; dhammā (v. 1) "states"; dhamma (teaching) "the teaching"/"dhamma";
   vera "enmity"; kāsāva "the ochre robe"; sāra / asāra "heartwood / hollow"; duggati / sugati "a state of woe /
   a happy state"; samaṇa "renunciant"; arahant "the Worthy One"; bhagavant "the Blessed One"; pamāda / appamāda
-  "heedlessness / heedfulness". Add new ones here when a part sets one.
+  "heedlessness / heedfulness"; (002) amata "the deathless"; pada (v. 21) "footing" (l) / "ground" (i); jhāyin "one who meditates"; yogakkhema "safety from the yoke"; dhīra "the steadfast"; paṇḍita, medhāvin "the wise"; bhikkhu "monk"; saññojana "fetter"; ogha "flood"; dīpa (v. 25) "island"; uṭṭhāna "exertion"; sati "mindfulness"; gocara "pasture"; maghavā "Maghavā"; sahaṃ (v. 31) "overpowering" (the printed word; the commentary's "burning" in the note). Add new ones here when a part sets one.
 - Famous verses (5, 1–2, 183, 277–279…): rebuild every line from the grammar; never reach for a remembered English
   rendering.
 

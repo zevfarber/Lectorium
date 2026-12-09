@@ -31,3 +31,4 @@
 - 2026-12-09 · ramayana-023 · Bālakāṇḍa 23: Kāma's hermitage · 23 units · 122 new glossary forms · review: 4 major, 10 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-024 · Bālakāṇḍa 24: The Malada and Karūṣa lands and Tāṭakā's forest · 33 units · 164 new glossary forms · review: 4 major, 12 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-025 · Bālakāṇḍa 25: Tāṭakā's story; Viśvāmitra bids Rāma kill her · 23 units · 116 new glossary forms · review: 2 major, 7 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-026 · Bālakāṇḍa 26: The slaying of Tāṭakā · 37 units · 173 new glossary forms · review: 8 major, 16 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

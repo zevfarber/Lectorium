@@ -1,7 +1,7 @@
 # Draft packet — ramayana-026: The slaying of Tāṭakā (Bālakāṇḍa 26; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-179 novel tokens (novel-forms.json), 95 known (known-forms.json — reuse their readings and glosses).
+173 novel tokens (novel-forms.json), 101 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

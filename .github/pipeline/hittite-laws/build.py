@@ -57,6 +57,7 @@ VALUES.update({'ŠAḪ': 'SHUBUR', 'LÀL': 'LAL3', 'NIM': 'NIM', 'UR': 'UR', 'GI
 VALUES.update({'ARAḪ': 'ARAH', 'IN': 'IN', 'DA': 'DA'})
 VALUES.update({'LÁ': 'LAL', 'URUDU': 'URUDA', 'KA': 'KA', 'KI': 'KI', 'kat': 'GAD', 'gad': 'GAD', 'ṢI': 'ZI', 'IM': 'IM', 'TUM': 'TUM', 'BI': 'BI'})
 VALUES.update({'NUMUN': 'KUL', 'GÚ': 'GU2', 'GAG': 'KAK', 'GEŠTIN': 'GESHTIN', 'ḫar': 'HAR', 'SAG': 'SAG', 'APIN': 'APIN'})
+VALUES.update({'d': 'AN', 'UTU': 'UD', 'MUŠ': 'MUSH', 'DUGUD': 'DUGUD', 'ZAG': 'ZAG', 'ŠUM': 'TAG', 'PU': 'BU', 'UḪ': 'UH', 'DI': 'DI', 'IN': 'IN', 'AK': 'AK', 'SÚ': 'ZU', 'UTÚL': 'KAM', 'DU': 'DU'})
 
 
 def die(*a):

@@ -7275,4 +7275,9 @@ G = {
 "כשעולים": "כְּשֶׁעוֹלִים — when they go up (כש + participle pl. of עלה)",
 "ויורדים": "וְיוֹרְדִים — and come down (ו + participle pl. of ירד)",
 "מטטר׳ון": "מֵטַטְרוֹן — Metatron, the chief angel (the print marks the ר)",
+"כשדבר": "כְּשֶׁדִּבֵּר — when (he) spoke (כש + Pi'el past of דבר)",
+"ורטיבת": "וּרְטִיבוּת — and wetness, moisture (short spelling of ורטיבות)",
+"לחלות": "לַחְלוּחִית — moisture, moist breath (short spelling of לחלוחית)",
+"ושמי׳": "וְשָׁמַיִם — and the heavens (abbreviated ושמים)",
+"שא": "שָׂא — carry! (Qal imperative of נשא; שא מים read into שמים)",
 }

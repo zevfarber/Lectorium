@@ -91,3 +91,4 @@
 2026-12-09 raziel-089 (scan p. 31 lines 23-27, fol. 16a): 10 units, 102 words; raziel-089 drafted in-session: Chet, lovingkindness, and the Curtain (p. 31 lines 23-27) Raziel-090 starts וילון ושמים נדבקים יחד.
 2026-12-09 raziel-090 (scan p. 31 lines 27-30, fol. 16a): 6 units, 66 words; raziel-090 drafted in-session: 390 firmaments (p. 31 lines 27-30) Raziel-091 starts וילון רוק ועתה השמים מהלך ת״ק שנה.
 2026-12-09 raziel-091 (scan p. 31 lines 30-32, fol. 16a): 3 units, 34 words; raziel-091 drafted in-session: Jacob's ladder (p. 31 lines 30-32) Raziel-092 starts והשמים נבראו מאש ומים.
+2026-12-09 raziel-092 (scan p. 31 lines 32-33, fol. 16a): 3 units, 30 words; raziel-092 drafted in-session: fire and water (p. 31 lines 32-33) Raziel-093 starts וכן מחנות מלאכי חימה.

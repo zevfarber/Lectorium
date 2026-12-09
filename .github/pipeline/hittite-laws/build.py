@@ -56,6 +56,7 @@ VALUES.update({'ÁB': 'AB2', 'AL': 'AL', 'MÁŠ': 'MASH', 'GAL': 'GAL', 'GÌR': 
 VALUES.update({'ŠAḪ': 'SHUBUR', 'LÀL': 'LAL3', 'NIM': 'NIM', 'UR': 'UR', 'GI₇': 'KU', 'KIRI₆': 'SAR', 'UZU': 'UZU', 'Ì': 'NI', 'MA': 'MA', 'PA': 'PA', 'ŠE': 'SHE', 'TUR': 'TUR', 'KAR': 'KAR', 'UD': 'UD', 'MUL': 'MUL', 'ÌR': 'ARAD', 'LUM': 'LUM', 'LAM': 'LAM', 'ŠA': 'SHA', 'I': 'I', 'LÌB': 'SHA3', 'BU': 'BU', 'ÚT': 'UD', 'TA': 'TA', 'UM': 'UM', 'É': 'E2', 'KAM': 'KAM', 'kam': 'KAM'})
 VALUES.update({'ARAḪ': 'ARAH', 'IN': 'IN', 'DA': 'DA'})
 VALUES.update({'LÁ': 'LAL', 'URUDU': 'URUDA', 'KA': 'KA', 'KI': 'KI', 'kat': 'GAD', 'gad': 'GAD', 'ṢI': 'ZI', 'IM': 'IM', 'TUM': 'TUM', 'BI': 'BI'})
+VALUES.update({'NUMUN': 'KUL', 'GÚ': 'GU2', 'GAG': 'KAK', 'GEŠTIN': 'GESHTIN', 'ḫar': 'HAR', 'SAG': 'SAG', 'APIN': 'APIN'})
 
 
 def die(*a):

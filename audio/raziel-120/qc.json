@@ -1,0 +1,25 @@
+{
+ "story": "raziel-120",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T18:13:59Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.417,
+   "cpc": 0.063,
+   "heard": "ועל כתב של כל השון, לגלות בוגלויות מאיר ליר ממדינה למדינה.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "וְעַל כְּתָב שֶׁל כֹּל לָשׁוֹן, לִגְלוֹת בּוֹ גָּלֻיּוֹת מֵעִיר לְעִיר מִמְּדִינָה לִמְדִינָה."
+  }
+ ],
+ "residuePct": 33.33
+}

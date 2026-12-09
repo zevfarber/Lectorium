@@ -153,3 +153,4 @@
 2026-12-09 raziel-151 (scan p. 38 lines 17-18, fol. 19b): 2 units, 35 words; raziel-151 published in-session Raziel-152 starts והארץ ממקום מזרח.
 2026-12-09 raziel-152 (scan p. 38 lines 18-21, fol. 19b): 3 units, 60 words; raziel-152 published in-session Raziel-153 starts ובאמצע כחוון.
 2026-12-09 raziel-153 (scan p. 38 lines 21-25, fol. 19b): 5 units, 84 words; raziel-153 published in-session Raziel-154 starts next part.
+2026-12-09 raziel-154 (scan p. 38 lines 26-29, fol. 19b): 3 units, 60 words; raziel-154 published in-session Raziel-155 starts ונחשבות מתחלת הקרן.

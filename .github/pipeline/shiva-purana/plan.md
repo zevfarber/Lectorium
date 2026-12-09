@@ -19,10 +19,10 @@
 | shiva-purana-013 | Vīrabhadra's birth and Śiva's instructions |  | blocked |
 | shiva-purana-014 | Vīrabhadra marches on Dakṣa's sacrifice |  | established |
 | shiva-purana-015 | Evil omens at Dakṣa's sacrifice |  | established |
-| shiva-purana-016 |  |  | todo |
-| shiva-purana-017 |  |  | todo |
-| shiva-purana-018 |  |  | todo |
-| shiva-purana-019 |  |  | todo |
+| shiva-purana-016 |  |  | established |
+| shiva-purana-017 |  |  | established |
+| shiva-purana-018 |  |  | established |
+| shiva-purana-019 |  |  | established |
 | shiva-purana-020 |  |  | todo |
 | shiva-purana-021 |  |  | todo |
 | shiva-purana-022 |  |  | todo |

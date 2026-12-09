@@ -1,7 +1,7 @@
 # Draft packet — ramayana-024: The Malada and Karūṣa lands and Tāṭakā's forest (Bālakāṇḍa 24; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-165 novel tokens (novel-forms.json), 83 known (known-forms.json — reuse their readings and glosses).
+164 novel tokens (novel-forms.json), 84 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

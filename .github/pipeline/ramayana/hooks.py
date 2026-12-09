@@ -86,7 +86,7 @@ def check_established(p):
                 errs.append(f'block {n}: a speaker block is one line ending in उवाच / ऊचुः')
             continue
         if kind == 'colophon':
-            if not t.startswith('इत्या'):
+            if not t.startswith('इत्य'):     # 2026-12-09: 025's colophon prints the misprint इत्यर्षे
                 errs.append(f'block {n}: the colophon starts with इत्यार्षे')
             continue
         if kind:

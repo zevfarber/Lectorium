@@ -124,3 +124,4 @@
 2026-12-09 raziel-122 (scan p. 34, three lines, fol. 17b): 4 units, 50 words; 122 drafted in-session Raziel-123 starts שבת״י משמש עם כל מזל ומזל.
 2026-12-09 raziel-123 (scan p. 34, four lines, fol. 17b): 6 units, 90 words; 123 drafted in-session Raziel-124 starts סדר שבעה הככבים.
 2026-12-09 raziel-124 (scan p. 34, last six lines, fol. 17b): 6 units, 86 words; 124 drafted in-session Raziel-125 starts מעלה שלישית היא.
+2026-12-09 raziel-125 (scan p. 34 last line to p. 35 line 3, fol. 17b-18a): 4 units, 60 words; 125 drafted in-session Raziel-126 starts מעלה חמשית היא.

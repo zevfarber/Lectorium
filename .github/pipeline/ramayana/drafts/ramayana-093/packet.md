@@ -1,7 +1,7 @@
 # Draft packet — ramayana-093: Sumantra summons Rāma; Rāma sets out for his father (Ayodhyākāṇḍa 16; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-219 novel tokens (novel-forms.json), 145 known (known-forms.json — reuse their readings and glosses).
+216 novel tokens (novel-forms.json), 148 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

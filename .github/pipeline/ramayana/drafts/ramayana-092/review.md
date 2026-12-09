@@ -35,3 +35,36 @@
 - 43 i "dear to Rāma": priyān with rāmamate sthitān makes Rāma the natural referent; left.
 - 6 ūrdhvavāha: no source available for a "north-flowing" reading; the note's admission of uncertainty stands.
 - 21 rule 5b: not entered as a misprint, since the short i is metrically required (see above).
+
+## Pass 2
+
+### Changes (units.json)
+- 16 · l, i, n · minor · decision on pass 1's open question: sārvabhauma (sarva-bhūmi + -a) "of all lands" fits a crowd of kings; "rulers of the whole earth" made each of them a universal sovereign · l "the-all-lands' lords-of-the-earth"; i "to the kings who had come from every land"; n explains the derivation and why the "universal sovereign" sense does not suit here.
+
+### Changes (gloss.json)
+- रम्यं · __broaden__ · major · added "also nom. sg. n."; in 45 ramyam goes with veśma, the object of dadarśa · now "also acc. sg. n.".
+- विशांपतेः · reading, gloss · minor · read as two words (viśām pateḥ) although it is an aluk compound · viśām-pateḥ; viś gloss says the gen. pl. is kept inside the compound.
+- यदस्यभिहितोऽनया · reading, gloss · minor · reading kept the sandhi form yad · yat; gloss "-t → -d before a vowel".
+- द्विजेन्द्रैरुपकल्पितम् · lemma, gloss · minor · lemma "upa-klp" (wrong transliteration), and the dvija + indra rule sat on indra · upa-kḷp (causative named); -a + i- → -e- moved to dvija.
+- श्रीमदभिषेकपुरस्कृतम् · lemma, gloss · minor · lemma given as the participle puraskṛta, gloss said "purask-kṛ" · lemma puras-kṛ.
+- प्रीयमाणास्तु · gloss · minor · "present passive participle, middle" (muddled label) · "present participle middle prīyamāṇa".
+- कक्ष्यास्त्रिदशालयोपमाः · gloss · minor · sandhi rules on the wrong members (-a + a- on ālaya, -a + u- on upama) · tridaśa -a + ā- → -ā-; ālaya -a + u- → -o-.
+- महामेघमहीधराभं (dhara/ābha), तदद्रिकूटाचलमेघसन्निभं (kūṭa/acala), महाविमानोत्तमवेश्मसङ्घवत् (vimāna/uttama), महेन्द्रधामप्रतिमं (mahat/Indra), नरेन्द्रसूनोरभिमङ्गलार्थाः (nara/indra) · gloss · minor · vowel-sandhi rule on the right-hand member instead of the member whose final changes · moved to the first member; mahendra- also given under mahat in महेन्द्रसद्मप्रतिमं.
+- चाभ्यागतेऽहनि · gloss · minor · the lost a (ऽ) was explained under abhyāgate; ahan's gloss tied to this line ("here the subject of the locative absolute") · rule moved to ahan ("its a- is lost after -e, written ऽ"); line-bound remark dropped (the unit note has it).
+- सक्तं · gloss · minor · gloss tied to this line (the editor's footnote) · general: sakta 'attached' · a-sakta 'unhindered' when an a is read as lost after a long vowel.
+- __broaden__ · minor · known forms used here in a case, gender or sense their entries do not cover; added: समाहिताः 'brought together, gathered' (6); समवेता -āḥ before any voiced sound (entry said "before y-"; 14 has m-); राघवम् also Daśaratha (21); रुचिरं also acc. sg. m., 'handsome' (47 nāgam); स्वलङ्कृताः also acc. pl. f. (43 kakṣyāḥ); सर्वस्य also gen. sg. n. (41 purasya); तथा 'likewise, also' (12, 35, 38); प्रतिपूज्य plain 'having honoured' (28); निर्जगाम 'went out' (28).
+- सुस्थितः, आशीर्भिर्गुणयुक्ताभिरभितुष्टाव, वाजियुक्तेन, हर्षयुक्ता, अभिषेचनसंयुक्ताः, सुकृतेहामृगाकीर्णं, रामाभिषेकार्थकृता · lemma · style · past participles lemmatized as participles (sthita, yukta, saṃyukta, kṛta) · by root (sthā, yuj, sam-yuj, kṛ), as elsewhere in the glossary and in this file.
+- सुमहद्भिरलङ्कृतम्, समलङ्कृतम्, स्वलङ्कृतान्साश्वरथान्… · lemma · style · alam-kṛ beside the known forms' alaṅ-kṛ · alaṅ-kṛ, sam-alaṅ-kṛ.
+- स्वलङ्कृतान्साश्वरथान्… · gloss · style · su + a- and sa + a- not given · added.
+
+### Checked and confirmed (no change)
+- Every gloss entry (211) against the text: readings un-sandhied and lowercased; every -aḥ → -o labelled "before a voiced consonant" (or -o + ऽ before a-); visarga-loss rules match the following sound; agreement (case, number, gender) right in context; finite verbs carry no gender.
+- All 135 known forms checked against their use here; the seven broaden lines of the glosser kept (रम्यं corrected), nine added.
+- units.json re-read in full: no further errors found; t byte-identical.
+
+### Considered and refused
+- Known forms with flaws that a __broaden__ line cannot fix: भगवती lemma "bhagavant" (stem bhagavat); रामवेश्म reading capitalized "Rāma-veśma"; नरेन्द्रस्य puts the nara + indra rule on indra. Left; they belong to the published glossary.
+- उदिते "locative absolute" in the gloss: a usage label, not a sense pinned to the line; kept.
+- अपश्यन्तोऽब्रुवन्को: a-paśyant kept as one morph entry (one word, not a compound); kept.
+- प्रतिकाङ्क्षते gloss naming the probable misprint: the form is only ever this misprint; kept.
+- नानापक्षिसमाकुलम् etc. lemma "sam-ā-kula": samākula is an adjective rather than a participle, but the hyphenation shows its parts; kept.

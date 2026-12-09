@@ -44,7 +44,7 @@
   "morph": [
    {
     "lemma": "brāhmaṇa",
-    "gloss": "brahmin, priest (nom. pl. m.; -āḥ lost before v-)"
+    "gloss": "brahmin, priest (nom. pl. m.; -āḥ lost before v-) · -āḥ loses its visarga before any voiced sound, vowel or voiced consonant"
    }
   ]
  },
@@ -177,6 +177,15 @@
    }
   ]
  },
+ "क्षौद्रं": {
+  "reading": "kṣaudram",
+  "morph": [
+   {
+    "lemma": "kṣaudra",
+    "gloss": "honey (nom. sg. n.)"
+   }
+  ]
+ },
  "दधि": {
   "reading": "dadhi",
   "morph": [
@@ -195,12 +204,39 @@
    }
   ]
  },
+ "लाजा": {
+  "reading": "lājāḥ",
+  "morph": [
+   {
+    "lemma": "lāja",
+    "gloss": "parched grain (nom. pl. m.; -āḥ before a voiced sound loses its visarga)"
+   }
+  ]
+ },
+ "दर्भाः": {
+  "reading": "darbhāḥ",
+  "morph": [
+   {
+    "lemma": "darbha",
+    "gloss": "darbha grass, used in ritual (nom. pl. m.)"
+   }
+  ]
+ },
+ "सुमनसः": {
+  "reading": "sumanasaḥ",
+  "morph": [
+   {
+    "lemma": "sumanas",
+    "gloss": "flower (nom. pl. f.; literally 'well-minded')"
+   }
+  ]
+ },
  "पयः": {
   "reading": "payaḥ",
   "morph": [
    {
     "lemma": "payas",
-    "gloss": "milk (acc. sg. n.)"
+    "gloss": "milk (acc. sg. n.) · also nom. sg. n."
    }
   ]
  },
@@ -248,6 +284,15 @@
    }
   ]
  },
+ "वृषः": {
+  "reading": "vṛṣaḥ",
+  "morph": [
+   {
+    "lemma": "vṛṣa",
+    "gloss": "bull (nom. sg. m.)"
+   }
+  ]
+ },
  "अष्टौ": {
   "reading": "aṣṭau",
   "morph": [
@@ -262,7 +307,7 @@
   "morph": [
    {
     "lemma": "kanyā",
-    "gloss": "girl, daughter (nom. sg. f.)"
+    "gloss": "girl, daughter (nom. sg. f.) · also nom. pl. f. (-āḥ before a voiced sound loses its visarga)"
    }
   ]
  },
@@ -459,6 +504,15 @@
    }
   ]
  },
+ "सुमन्त्रः": {
+  "reading": "sumantraḥ",
+  "morph": [
+   {
+    "lemma": "Sumantra",
+    "gloss": "Sumantra, Daśaratha's charioteer and counsellor ('of good counsel'; nom. sg. m.)"
+   }
+  ]
+ },
  "प्रविवेश": {
   "reading": "praviveśa",
   "morph": [
@@ -526,12 +580,85 @@
    }
   ]
  },
+ "सोमसूर्यौ": {
+  "reading": "soma-sūryau",
+  "morph": [
+   {
+    "lemma": "Soma",
+    "gloss": "the moon-god (first member)"
+   },
+   {
+    "lemma": "Sūrya",
+    "gloss": "the sun-god (nom. dual m.; dvandva)"
+   }
+  ]
+ },
  "काकुत्स्थ": {
   "reading": "kākutstha",
   "morph": [
    {
     "lemma": "Kākutstha",
     "gloss": "descendant of Kakutstha, an Ikṣvāku ancestor (voc. sg.)"
+   }
+  ]
+ },
+ "शिववैश्रवणावपि": {
+  "reading": "śiva-vaiśravaṇau api",
+  "morph": [
+   {
+    "lemma": "Śiva",
+    "gloss": "Śiva, 'the auspicious' (first member)"
+   },
+   {
+    "lemma": "Vaiśravaṇa",
+    "gloss": "Kubera, god of wealth, 'son of Viśravas' (nom. dual m.; -au + a- → -āv a-)"
+   },
+   {
+    "lemma": "api",
+    "gloss": "also, even"
+   }
+  ]
+ },
+ "वरुणश्चाग्निरिन्द्रश्च": {
+  "reading": "varuṇaḥ ca agniḥ indraḥ ca",
+  "morph": [
+   {
+    "lemma": "Varuṇa",
+    "gloss": "Varuṇa, god of the waters (nom. sg. m.; -aḥ + c- → -aś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "Agni",
+    "gloss": "Agni, the fire-god (nom. sg. m.; -iḥ before a vowel → -ir)"
+   },
+   {
+    "lemma": "Indra",
+    "gloss": "Indra, king of the gods (nom. sg. m.; -aḥ + c- → -aś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   }
+  ]
+ },
+ "विजयं": {
+  "reading": "vijayam",
+  "morph": [
+   {
+    "lemma": "vijaya",
+    "gloss": "victory (acc. sg. m.)"
+   }
+  ]
+ },
+ "प्रदिशन्तु": {
+  "reading": "pra-diśantu",
+  "morph": [
+   {
+    "lemma": "pra-diś",
+    "gloss": "let them grant, assign (imperative, 3 pl.)"
    }
   ]
  },
@@ -571,6 +698,19 @@
    }
   ]
  },
+ "कृत्यमिदं": {
+  "reading": "kṛtyam idam",
+  "morph": [
+   {
+    "lemma": "kṛtya",
+    "gloss": "what is to be done, task (nom. sg. n.)"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "this (nom. sg. n.)"
+   }
+  ]
+ },
  "तव": {
   "reading": "tava",
   "morph": [
@@ -585,7 +725,7 @@
   "morph": [
    {
     "lemma": "budh",
-    "gloss": "understand! realize! (imperative 2 sg. middle)"
+    "gloss": "understand! realize! (imperative 2 sg. middle) · also 'wake, awake' (imperative 2 sg. middle)"
    }
   ]
  },
@@ -608,6 +748,19 @@
    {
     "lemma": "kṛ",
     "gloss": "make, do (imperative, 2 sg.)"
+   }
+  ]
+ },
+ "कार्यमनन्तरम्": {
+  "reading": "kāryam anantaram",
+  "morph": [
+   {
+    "lemma": "kārya",
+    "gloss": "work, what is to be done (acc. sg. n.)"
+   },
+   {
+    "lemma": "anantara",
+    "gloss": "next, immediate (acc. sg. n.; 'without interval')"
    }
   ]
  },
@@ -702,6 +855,19 @@
    {
     "lemma": "brū",
     "gloss": "spoke, said (imperfect, 3 sg.)"
+   }
+  ]
+ },
+ "राममानय": {
+  "reading": "rāmam ānaya",
+  "morph": [
+   {
+    "lemma": "Rāma",
+    "gloss": "Rāma (acc. sg. m.)"
+   },
+   {
+    "lemma": "ā-nī",
+    "gloss": "bring (imperative, 2 sg.)"
    }
   ]
  },
@@ -853,6 +1019,15 @@
    {
     "lemma": "āśu",
     "gloss": "quickly (adverb; -a + ā- → -ā-)"
+   }
+  ]
+ },
+ "विलोकयन्": {
+  "reading": "vilokayan",
+  "morph": [
+   {
+    "lemma": "vi-lok",
+    "gloss": "looking at, observing (present participle of the causative-type lokayati; nom. sg. m.)"
    }
   ]
  },
@@ -1058,6 +1233,19 @@
    {
     "lemma": "ramya",
     "gloss": "delightful, lovely (acc. sg. m.)"
+   }
+  ]
+ },
+ "मेरोरिव": {
+  "reading": "meroḥ iva",
+  "morph": [
+   {
+    "lemma": "Meru",
+    "gloss": "Mount Meru (gen. or abl. sg. m.; -oḥ before a vowel → -or)"
+   },
+   {
+    "lemma": "iva",
+    "gloss": "like, as"
    }
   ]
  },

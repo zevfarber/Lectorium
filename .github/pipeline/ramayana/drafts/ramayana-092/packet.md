@@ -1,7 +1,7 @@
 # Draft packet — ramayana-092: Sumantra goes to fetch Rāma (Ayodhyākāṇḍa 15; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-227 novel tokens (novel-forms.json), 119 known (known-forms.json — reuse their readings and glosses).
+211 novel tokens (novel-forms.json), 135 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

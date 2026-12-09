@@ -1,7 +1,7 @@
 # Draft packet — ramayana-084: Mantharā sees the preparations and rouses Kaikeyī (Ayodhyākāṇḍa 7; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-168 novel tokens (novel-forms.json), 106 known (known-forms.json — reuse their readings and glosses).
+167 novel tokens (novel-forms.json), 107 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

@@ -1,0 +1,1544 @@
+{
+ "title": "𒁖𒆪 𒀀𒋼𒌍",
+ "titleRead": "ták-ku a-te-eš",
+ "about": "The Hittite Laws, second tablet (“If a vine”), §157–163: hire and wages, canals, and sick animals. The second tablet is kept less well than the first; this part follows the tablet KBo VI 26 in Hrozný’s edition. Hire of bronze and copper tools by the month, the hire of a yoke of oxen, a smith’s wage, the fine for diverting a canal, and the duty to warn a neighbour when one’s animals have fallen sick. §158 and §160 are left out: words in them are lost. Hrozný’s readings of this tablet were often guesses, and later scholarship has changed many of them; the notes say where.",
+ "units": [
+  {
+   "ln": 157,
+   "line": 1,
+   "words": [
+    {
+     "r": "ták-[ku]",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "a-te-eš",
+     "say": "ateš",
+     "m": [
+      [
+       "ateš-",
+       "axe (Hrozný: “dish”)"
+      ]
+     ]
+    },
+    {
+     "r": "UD.KA.BAR",
+     "say": "UD.KA.BAR",
+     "m": [
+      [
+       "UD.KA.BAR",
+       "bronze (the signs UD.KA.BAR, read ZABAR) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "UD.KA.BAR",
+       "what": "bronze (the signs UD.KA.BAR, read ZABAR)",
+       "hit": null,
+       "akk": "siparrum"
+      }
+     ]
+    },
+    {
+     "r": "<ŠA>",
+     "say": "ša",
+     "m": [
+      [
+       "ŠA",
+       "“of”, Akkadian ša (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša"
+      }
+     ]
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "MA.NA",
+     "say": "MA.NA",
+     "m": [
+      [
+       "MA.NA",
+       "mina (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MA.NA",
+       "what": "mina",
+       "hit": null,
+       "akk": "manûm"
+      }
+     ]
+    },
+    {
+     "r": "KI.LÁ.BI",
+     "say": "KI.LÁ.BI",
+     "m": [
+      [
+       "KI.LÁ.BI",
+       "“its weight” (KI.LÁ “weight”, -BI “its”) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KI.LÁ.BI",
+       "what": "“its weight” (KI.LÁ “weight”, -BI “its”)",
+       "hit": null,
+       "akk": "šuqultum"
+      }
+     ]
+    },
+    {
+     "r": "<A-NA>",
+     "say": "ana",
+     "m": [
+      [
+       "A-NA",
+       "“to, for”, Akkadian ana (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, Akkadian ana",
+       "hit": null,
+       "akk": "ana"
+      }
+     ]
+    },
+    {
+     "r": "ITU.1.KAM",
+     "say": "ITU.1.KAM",
+     "m": [
+      [
+       "ITU.1.KAM",
+       "one month (ITU “month”, 1, KAM marking the number) (Sumerogram; Hittite arma-)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ITU.1.KAM",
+       "what": "one month (ITU “month”, 1, KAM marking the number)",
+       "hit": "arma-",
+       "akk": "warḫum"
+      }
+     ],
+     "hit": "arma-"
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "GÍN",
+     "say": "GÍN",
+     "m": [
+      [
+       "GÍN",
+       "shekel (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum"
+      }
+     ]
+    },
+    {
+     "r": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "m": [
+      [
+       "KÙ.BABBAR",
+       "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum"
+      }
+     ]
+    },
+    {
+     "r": "ku-uš-ša-ni-eš-ši-it",
+     "say": "kuššaneššit",
+     "m": [
+      [
+       "kuššan",
+       "hire, wage"
+      ],
+      [
+       "-šit",
+       "its, his"
+      ]
+     ]
+    },
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "{URUDU}a-te-eš",
+     "say": "ateš",
+     "m": [
+      [
+       "ateš-",
+       "axe (Hrozný: “dish”)"
+      ]
+     ]
+    },
+    {
+     "r": "<ŠA>",
+     "say": "ša",
+     "m": [
+      [
+       "ŠA",
+       "“of”, Akkadian ša (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša"
+      }
+     ],
+     "nl": true
+    },
+    {
+     "r": "½",
+     "say": "mišlu",
+     "m": [
+      [
+       "½",
+       "one half (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "MA.NA",
+     "say": "MA.NA",
+     "m": [
+      [
+       "MA.NA",
+       "mina (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MA.NA",
+       "what": "mina",
+       "hit": null,
+       "akk": "manûm"
+      }
+     ]
+    },
+    {
+     "r": "KI.LÁ.BI",
+     "say": "KI.LÁ.BI",
+     "m": [
+      [
+       "KI.LÁ.BI",
+       "“its weight” (KI.LÁ “weight”, -BI “its”) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KI.LÁ.BI",
+       "what": "“its weight” (KI.LÁ “weight”, -BI “its”)",
+       "hit": null,
+       "akk": "šuqultum"
+      }
+     ]
+    },
+    {
+     "r": "<A-NA>",
+     "say": "ana",
+     "m": [
+      [
+       "A-NA",
+       "“to, for”, Akkadian ana (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, Akkadian ana",
+       "hit": null,
+       "akk": "ana"
+      }
+     ]
+    },
+    {
+     "r": "ITU.1.KAM",
+     "say": "ITU.1.KAM",
+     "m": [
+      [
+       "ITU.1.KAM",
+       "one month (ITU “month”, 1, KAM marking the number) (Sumerogram; Hittite arma-)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ITU.1.KAM",
+       "what": "one month (ITU “month”, 1, KAM marking the number)",
+       "hit": "arma-",
+       "akk": "warḫum"
+      }
+     ],
+     "hit": "arma-"
+    },
+    {
+     "r": "½",
+     "say": "mišlu",
+     "m": [
+      [
+       "½",
+       "one half (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "GÍN",
+     "say": "GÍN",
+     "m": [
+      [
+       "GÍN",
+       "shekel (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum"
+      }
+     ]
+    },
+    {
+     "r": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "m": [
+      [
+       "KÙ.BABBAR",
+       "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum"
+      }
+     ]
+    },
+    {
+     "r": "ku-uš-ša-ni-iš-ši-it",
+     "say": "kuššaniššit",
+     "m": [
+      [
+       "kuššan",
+       "hire, wage"
+      ],
+      [
+       "-šit",
+       "its, his"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "ta-pu-ul-li",
+     "say": "tapulli",
+     "m": [
+      [
+       "tapulli-",
+       "a metal tool of unknown shape"
+      ]
+     ]
+    },
+    {
+     "r": "<ŠA>",
+     "say": "ša",
+     "m": [
+      [
+       "ŠA",
+       "“of”, Akkadian ša (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša"
+      }
+     ]
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "MA.NA",
+     "say": "MA.NA",
+     "m": [
+      [
+       "MA.NA",
+       "mina (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MA.NA",
+       "what": "mina",
+       "hit": null,
+       "akk": "manûm"
+      }
+     ]
+    },
+    {
+     "r": "KI.LÁ.BI",
+     "say": "KI.LÁ.BI",
+     "m": [
+      [
+       "KI.LÁ.BI",
+       "“its weight” (KI.LÁ “weight”, -BI “its”) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KI.LÁ.BI",
+       "what": "“its weight” (KI.LÁ “weight”, -BI “its”)",
+       "hit": null,
+       "akk": "šuqultum"
+      }
+     ],
+     "nl": true
+    },
+    {
+     "r": "<A-NA>",
+     "say": "ana",
+     "m": [
+      [
+       "A-NA",
+       "“to, for”, Akkadian ana (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, Akkadian ana",
+       "hit": null,
+       "akk": "ana"
+      }
+     ]
+    },
+    {
+     "r": "ITU.1.KAM",
+     "say": "ITU.1.KAM",
+     "m": [
+      [
+       "ITU.1.KAM",
+       "one month (ITU “month”, 1, KAM marking the number) (Sumerogram; Hittite arma-)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ITU.1.KAM",
+       "what": "one month (ITU “month”, 1, KAM marking the number)",
+       "hit": "arma-",
+       "akk": "warḫum"
+      }
+     ],
+     "hit": "arma-"
+    },
+    {
+     "r": "½",
+     "say": "mišlu",
+     "m": [
+      [
+       "½",
+       "one half (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "GÍN",
+     "say": "GÍN",
+     "m": [
+      [
+       "GÍN",
+       "shekel (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum"
+      }
+     ]
+    },
+    {
+     "r": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "m": [
+      [
+       "KÙ.BABBAR",
+       "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum"
+      }
+     ]
+    },
+    {
+     "r": "ku-uš-ša-ni-iš-ši-it",
+     "say": "kuššaniššit",
+     "m": [
+      [
+       "kuššan",
+       "hire, wage"
+      ],
+      [
+       "-šit",
+       "its, his"
+      ]
+     ]
+    }
+   ],
+   "l": "If an-axe of-bronze whose 1 mina its-weight, for 1 month 1 shekel of-silver its-hire. If a-copper axe whose ½ mina its-weight, for 1 month ½ shekel of-silver its-hire. If a-tapulli-tool whose 1 mina its-weight, for 1 month ½ shekel of-silver its-hire.",
+   "p": true,
+   "i": "If a bronze axe weighs one mina, its hire is one shekel of silver a month. If a copper axe weighs half a mina, its hire is half a shekel a month. If a tapulli-tool weighs one mina, its hire is half a shekel a month.",
+   "n": "This tablet opens a price list. ateš is an axe (Hrozný guessed “dish”). UD.KA.BAR “bronze” (read ZABAR); URUDU (raised) marks copper objects. ŠA … KI.LÁ.BI is Akkadian and Sumerian for “whose weight is”: KI.LÁ “weight”, -BI “its”. kuššanišset “its hire”. tapulli is a tool of unknown shape.",
+   "col": "I"
+  },
+  {
+   "ln": 159,
+   "line": 11,
+   "words": [
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "<ṢI-IM-TUM>",
+     "say": "simtum",
+     "m": [
+      [
+       "ṢI-IM-TUM",
+       "Akkadian ṣimdum “team, yoke”"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ṢI-IM-TUM",
+       "what": "“team, yoke”, Akkadian ṣimdum",
+       "hit": null,
+       "akk": "ṣimdum"
+      }
+     ]
+    },
+    {
+     "r": "G[U₄.Ḫ]I.A",
+     "say": "GU₄.ḪI.A",
+     "m": [
+      [
+       "GU₄.ḪI.A",
+       "cattle (ḪI.A plural) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GU₄.ḪI.A",
+       "what": "cattle (ḪI.A plural)",
+       "hit": null,
+       "akk": "alpum"
+      }
+     ]
+    },
+    {
+     "r": "[k]u-iš-ki",
+     "say": "kuiški",
+     "m": [
+      [
+       "kuiški",
+       "anyone, someone (kui- “who” + -ki “-ever”)"
+      ]
+     ]
+    },
+    {
+     "r": "tu-u-ri-ia-zi",
+     "say": "tūriyazi",
+     "m": [
+      [
+       "turiya-",
+       "to harness: turiyazi “he harnesses”"
+      ]
+     ]
+    },
+    {
+     "r": "½",
+     "say": "mišlu",
+     "m": [
+      [
+       "½",
+       "one half (numbers are said by their Sumerian sign-names)"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "PA",
+     "say": "PA",
+     "m": [
+      [
+       "PA",
+       "a dry measure of grain (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "PA",
+       "what": "a dry measure of grain",
+       "hit": null,
+       "akk": "parīsum"
+      }
+     ]
+    },
+    {
+     "r": "ŠE",
+     "say": "ŠE",
+     "m": [
+      [
+       "ŠE",
+       "barley, grain (Sumerogram; Hittite ḫalki-)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ŠE",
+       "what": "barley, grain",
+       "hit": "ḫalki-",
+       "akk": "šeum"
+      }
+     ],
+     "hit": "ḫalki-"
+    },
+    {
+     "r": "ku-uš-ša-[ni-i]š-ši-it",
+     "say": "kuššaniššit",
+     "m": [
+      [
+       "kuššan",
+       "hire, wage"
+      ],
+      [
+       "-šit",
+       "its, his"
+      ]
+     ]
+    }
+   ],
+   "l": "If a-yoke of-oxen anyone harnesses, ½ PA of-barley its-hire.",
+   "p": true,
+   "i": "If anyone harnesses a yoke of oxen, the hire is half a PA of barley.",
+   "n": "ṢI-IM-TUM is Akkadian ṣimdum “a team, a yoke”. This seems to be the day rate for a borrowed team.",
+   "col": "I"
+  },
+  {
+   "ln": 161,
+   "line": 16,
+   "words": [
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "{URUDU}a-te-eš",
+     "say": "ateš",
+     "m": [
+      [
+       "ateš-",
+       "axe (Hrozný: “dish”)"
+      ]
+     ]
+    },
+    {
+     "r": "<ŠA>",
+     "say": "ša",
+     "m": [
+      [
+       "ŠA",
+       "“of”, Akkadian ša (Akkadogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša"
+      }
+     ]
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "MA.NA",
+     "say": "MA.NA",
+     "m": [
+      [
+       "MA.NA",
+       "mina (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MA.NA",
+       "what": "mina",
+       "hit": null,
+       "akk": "manûm"
+      }
+     ]
+    },
+    {
+     "r": "KI.LÁ.BI",
+     "say": "KI.LÁ.BI",
+     "m": [
+      [
+       "KI.LÁ.BI",
+       "“its weight” (KI.LÁ “weight”, -BI “its”) (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KI.LÁ.BI",
+       "what": "“its weight” (KI.LÁ “weight”, -BI “its”)",
+       "hit": null,
+       "akk": "šuqultum"
+      }
+     ]
+    },
+    {
+     "r": "a-ni-ia-zi",
+     "say": "aniyazi",
+     "m": [
+      [
+       "aniya-",
+       "to work, make: aniyazi “he makes”"
+      ]
+     ]
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "PA",
+     "say": "PA",
+     "m": [
+      [
+       "PA",
+       "a dry measure of grain (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "PA",
+       "what": "a dry measure of grain",
+       "hit": null,
+       "akk": "parīsum"
+      }
+     ]
+    },
+    {
+     "r": "ŠE",
+     "say": "ŠE",
+     "m": [
+      [
+       "ŠE",
+       "barley, grain (Sumerogram; Hittite ḫalki-)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ŠE",
+       "what": "barley, grain",
+       "hit": "ḫalki-",
+       "akk": "šeum"
+      }
+     ],
+     "hit": "ḫalki-"
+    },
+    {
+     "r": "ku-uš-ša-ni-iš-ši-it",
+     "say": "kuššaniššit",
+     "m": [
+      [
+       "kuššan",
+       "hire, wage"
+      ],
+      [
+       "-šit",
+       "its, his"
+      ]
+     ]
+    }
+   ],
+   "l": "If a-copper axe whose 1 mina its-weight he-makes, 1 PA of-barley his-wage.",
+   "p": true,
+   "i": "If a smith makes a copper axe weighing one mina, his wage is one PA of barley.",
+   "n": "aniyazi “he makes, works”. The law before this one, about a smith’s wage for a larger vessel, is broken and left out; this one completes it.",
+   "col": "I"
+  },
+  {
+   "ln": 162,
+   "line": 18,
+   "words": [
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "PA₅-an",
+     "say": "PA₅-an",
+     "m": [
+      [
+       "PA₅",
+       "canal, ditch"
+      ],
+      [
+       "-an",
+       "(object ending)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "PA₅",
+       "what": "canal, ditch (Hrozný read PÀ)",
+       "hit": "amiyara-",
+       "akk": "palgum"
+      }
+     ],
+     "hit": "amiyara-"
+    },
+    {
+     "r": "EGIR-an",
+     "say": "EGIR-an",
+     "m": [
+      [
+       "EGIR",
+       "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -an accusative ending"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "EGIR",
+       "what": "back, behind, after (EGIR-pa = Hittite āppa “back”)",
+       "hit": "āppa",
+       "akk": "warki"
+      }
+     ],
+     "hit": "āppa"
+    },
+    {
+     "r": "ar-ḫa",
+     "say": "arḫa",
+     "m": [
+      [
+       "arḫa",
+       "away, off"
+      ]
+     ]
+    },
+    {
+     "r": "ku-iš-ki",
+     "say": "kuiški",
+     "m": [
+      [
+       "kuiški",
+       "anyone, someone (kui- “who” + -ki “-ever”)"
+      ]
+     ]
+    },
+    {
+     "r": "na-a-i",
+     "say": "nāi",
+     "m": [
+      [
+       "nai-",
+       "to turn, direct: nāi “he turns”"
+      ]
+     ]
+    },
+    {
+     "r": "1",
+     "say": "diš",
+     "m": [
+      [
+       "1",
+       "one (numbers are said by their Sumerian sign-names)"
+      ]
+     ]
+    },
+    {
+     "r": "GÍN",
+     "say": "GÍN",
+     "m": [
+      [
+       "GÍN",
+       "shekel (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum"
+      }
+     ]
+    },
+    {
+     "r": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "m": [
+      [
+       "KÙ.BABBAR",
+       "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum"
+      }
+     ]
+    },
+    {
+     "r": "pa-a-i",
+     "say": "pāi",
+     "m": [
+      [
+       "pai-",
+       "to give: pāi “he gives”"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "PA₅-an",
+     "say": "PA₅-an",
+     "m": [
+      [
+       "PA₅",
+       "canal, ditch"
+      ],
+      [
+       "-an",
+       "(object ending)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "PA₅",
+       "what": "canal, ditch (Hrozný read PÀ)",
+       "hit": "amiyara-",
+       "akk": "palgum"
+      }
+     ],
+     "hit": "amiyara-"
+    },
+    {
+     "r": "EGIR-iz-zi-az",
+     "say": "EGIR-izziaz",
+     "m": [
+      [
+       "EGIR",
+       "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -az ablative ending"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "EGIR",
+       "what": "back, behind, after (EGIR-pa = Hittite āppa “back”)",
+       "hit": "āppa",
+       "akk": "warki"
+      }
+     ],
+     "hit": "āppa"
+    },
+    {
+     "r": "ku-iš-ki",
+     "say": "kuiški",
+     "m": [
+      [
+       "kuiški",
+       "anyone, someone (kui- “who” + -ki “-ever”)"
+      ]
+     ]
+    },
+    {
+     "r": "ša-ra-a",
+     "say": "šarā",
+     "m": [
+      [
+       "šarā",
+       "up, upward"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "[n]a-a-i",
+     "say": "nāi",
+     "m": [
+      [
+       "nai-",
+       "to turn, direct: nāi “he turns”"
+      ]
+     ]
+    },
+    {
+     "r": "ta",
+     "say": "ta",
+     "m": [
+      [
+       "ta",
+       "and, then (an older clause-linker)"
+      ]
+     ]
+    },
+    {
+     "r": "la-ar-pu-ut-ta",
+     "say": "larputta",
+     "m": [
+      [
+       "larputta",
+       "a word of unknown meaning"
+      ]
+     ]
+    },
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "kat-ta-an-na",
+     "say": "kattanna",
+     "m": [
+      [
+       "katta",
+       "down, downward"
+      ],
+      [
+       "-a",
+       "also, too"
+      ]
+     ]
+    },
+    {
+     "r": "da-a-i",
+     "say": "dāi",
+     "m": [
+      [
+       "dā-",
+       "to take: dāi “he takes”"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "na-aš",
+     "say": "naš",
+     "m": [
+      [
+       "nu",
+       "and, then — the clause-linker; -aš “he” leans on it: naš “and he”"
+      ],
+      [
+       "-aš",
+       "he, she (subject, leaning on nu)"
+      ]
+     ]
+    },
+    {
+     "r": "a-pí-e-el",
+     "say": "apēl",
+     "m": [
+      [
+       "apa-",
+       "that one: apēl “his, of him” (genitive)"
+      ]
+     ]
+    }
+   ],
+   "l": "If a-canal back away anyone turns, 1 shekel of-silver he-gives. If a-canal from-behind(?) anyone up turns, then …(?); if down-too he-takes, it his.",
+   "p": true,
+   "i": "If anyone diverts a canal, he shall pay one shekel of silver. If anyone turns a canal upward from behind, the meaning of the next word is unknown; but if he also takes it downward, it is his.",
+   "n": "PA₅ “canal” (Hrozný read PÀ). EGIR-an arḫa nāi “turns away back”, i.e. diverts the water. The rest of the law is unclear: Hrozný doubted the reading EGIR-izziaz “from behind”, and the word larputta is not understood. A duplicate tablet adds a law here that is too broken to read.",
+   "col": "I"
+  },
+  {
+   "ln": 163,
+   "line": 22,
+   "words": [
+    {
+     "r": "ták-ku",
+     "say": "takku",
+     "m": [
+      [
+       "takku",
+       "if — the word that opens every Hittite law"
+      ]
+     ]
+    },
+    {
+     "r": "šu-up-pa-la-aš-še-it",
+     "say": "šuppalaššeit",
+     "m": [
+      [
+       "šuppala-",
+       "animals, livestock"
+      ],
+      [
+       "-šet",
+       "his"
+      ]
+     ]
+    },
+    {
+     "r": "ku-e-el-ka",
+     "say": "kuelka",
+     "m": [
+      [
+       "kuiški",
+       "anyone: kuelka “of anyone, someone’s” (genitive)"
+      ]
+     ]
+    },
+    {
+     "r": "ši-e-ú-ni-iḫ-ta",
+     "say": "šēuniḫta",
+     "m": [
+      [
+       "šiuniyaḫḫ-",
+       "to strike (said of a god): šiuniyaḫta “has been god-struck”, fallen sick"
+      ]
+     ]
+    },
+    {
+     "r": "ta-at",
+     "say": "tat",
+     "m": [
+      [
+       "ta",
+       "and, then"
+      ],
+      [
+       "-at",
+       "them"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "pár-ku-nu-zi",
+     "say": "parkunuzi",
+     "m": [
+      [
+       "parkunu-",
+       "to clean, purify: parkunuzi “he cleans” (here: removes the owner’s brand)"
+      ]
+     ]
+    },
+    {
+     "r": "na-at",
+     "say": "nat",
+     "m": [
+      [
+       "nu",
+       "and, then"
+      ],
+      [
+       "-at",
+       "they, it"
+      ]
+     ]
+    },
+    {
+     "r": "ar-ḫa",
+     "say": "arḫa",
+     "m": [
+      [
+       "arḫa",
+       "away, off"
+      ]
+     ]
+    },
+    {
+     "r": "pí-en-na-i",
+     "say": "pennai",
+     "m": [
+      [
+       "penna-",
+       "to drive (off), take: pennai “he takes (back)”"
+      ]
+     ]
+    },
+    {
+     "r": "i-šu-wa-na-al-li-ma-kán",
+     "say": "išuwanallimakan",
+     "m": [
+      [
+       "išuwanalli-",
+       "refuse heap"
+      ],
+      [
+       "-ma",
+       "but, and"
+      ],
+      [
+       "-kan",
+       "(local particle)"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "i-šu-wa-an",
+     "say": "išuwan",
+     "m": [
+      [
+       "išuwan-",
+       "refuse, dung (of sick animals)"
+      ]
+     ]
+    },
+    {
+     "r": "da-a-i",
+     "say": "dāi",
+     "m": [
+      [
+       "dā-",
+       "to take: dāi “he takes”"
+      ]
+     ]
+    },
+    {
+     "r": "a-ri-iš-ši-ma-at",
+     "say": "ariššimat",
+     "m": [
+      [
+       "ara-",
+       "colleague: arišši “to his colleague”"
+      ],
+      [
+       "-ma",
+       "but"
+      ],
+      [
+       "-at",
+       "it"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "<Ú-UL>",
+     "say": "ul",
+     "m": [
+      [
+       "Ú-UL",
+       "“not”, Akkadian ul (Akkadogram; Hittite natta)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "Ú-UL",
+       "what": "“not”, Akkadian ul",
+       "hit": "natta",
+       "akk": "ul"
+      }
+     ],
+     "hit": "natta"
+    },
+    {
+     "r": "te-ez-zi",
+     "say": "tezzi",
+     "m": [
+      [
+       "te-/tar-",
+       "to say: tezzi “he says”"
+      ]
+     ]
+    },
+    {
+     "r": "{LÚ}a-ra-aš-ša",
+     "say": "arašša",
+     "m": [
+      [
+       "ara-",
+       "colleague, fellow, neighbour: araš"
+      ],
+      [
+       "-a",
+       "and"
+      ]
+     ]
+    },
+    {
+     "r": "<Ú-UL>",
+     "say": "ul",
+     "m": [
+      [
+       "Ú-UL",
+       "“not”, Akkadian ul (Akkadogram; Hittite natta)"
+      ]
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "Ú-UL",
+       "what": "“not”, Akkadian ul",
+       "hit": "natta",
+       "akk": "ul"
+      }
+     ],
+     "hit": "natta",
+     "nl": true
+    },
+    {
+     "r": "ša-ak-ki",
+     "say": "šakki",
+     "m": [
+      [
+       "šak-",
+       "to know: šakki “knows”"
+      ]
+     ]
+    },
+    {
+     "r": "šu-up-pa-la-aš-še-it",
+     "say": "šuppalaššeit",
+     "m": [
+      [
+       "šuppala-",
+       "animals, livestock"
+      ],
+      [
+       "-šet",
+       "his"
+      ]
+     ]
+    },
+    {
+     "r": "pí-en-na-i",
+     "say": "pennai",
+     "m": [
+      [
+       "penna-",
+       "to drive (off), take: pennai “he takes (back)”"
+      ]
+     ]
+    },
+    {
+     "r": "na-at",
+     "say": "nat",
+     "m": [
+      [
+       "nu",
+       "and, then"
+      ],
+      [
+       "-at",
+       "they, it"
+      ]
+     ],
+     "nl": true
+    },
+    {
+     "r": "a-ki",
+     "say": "aki",
+     "m": [
+      [
+       "ak-",
+       "to die: aki “he dies”"
+      ]
+     ]
+    },
+    {
+     "r": "šar-ni-ik-zi-il",
+     "say": "šarnikzil",
+     "m": [
+      [
+       "šarnikzel",
+       "compensation, damages"
+      ]
+     ]
+    }
+   ],
+   "l": "If his-animals of-someone are-god-struck, and-them he-cleans, and-them away he-drives, and-on-the-refuse-heap the-refuse he-puts, to-his-colleague but-it not he-tells, and-the-colleague not knows, his-animals he-drives, and-they die: compensation.",
+   "p": true,
+   "i": "If someone’s animals fall sick and he purifies them and drives them off, and puts the refuse on the refuse heap, but does not tell his neighbour, and the neighbour, not knowing, drives his own animals there and they die, there shall be compensation.",
+   "n": "šuppala- “animals, livestock”. šiuniyaḫta “has been struck by a god”: struck by disease. išuwan is the refuse or dung of the sick animals, and išuwanalli the place it is thrown. ara- “colleague, neighbour”. Hrozný took the law for one about an orphaned young animal; the reading followed here is the later one. šarnikzil “compensation”: the careless owner pays.",
+   "col": "I"
+  }
+ ]
+}

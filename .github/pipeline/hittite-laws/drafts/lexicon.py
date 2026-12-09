@@ -561,3 +561,35 @@ XR.update({
  'IN.NU.DA': {'what': 'straw', 'hit': None, 'akk': 'tibnum'},
  'ŠE.ḪI.A': {'what': 'grain (ŠE “barley”, ḪI.A plural)', 'hit': 'ḫalki-', 'akk': 'šeum'},
 })
+
+# §157–163
+LEX.update({
+ 'PA₅-an': [('PA₅', 'canal, ditch'), ('-an', '(object ending)')],
+ 'aniyazi': [('aniya-', 'to work, make: aniyazi “he makes”')],
+ 'apēl': [('apa-', 'that one: apēl “his, of him” (genitive)')],
+ 'arašša': [('ara-', 'colleague, fellow, neighbour: araš'), ('-a', 'and')],
+ 'ariššimat': [('ara-', 'colleague: arišši “to his colleague”'), ('-ma', 'but'), ('-at', 'it')],
+ 'arḫa': [('arḫa', 'away, off')],
+ 'ateš': [('ateš-', 'axe (Hrozný: “dish”)')],
+ 'išuwan': [('išuwan-', 'refuse, dung (of sick animals)')],
+ 'išuwanallimakan': [('išuwanalli-', 'refuse heap'), ('-ma', 'but, and'), ('-kan', '(local particle)')],
+ 'kattanna': [('katta', 'down, downward'), ('-a', 'also, too')],
+ 'kuššaneššit': [('kuššan', 'hire, wage'), ('-šit', 'its, his')],
+ 'kuššaniššit': [('kuššan', 'hire, wage'), ('-šit', 'its, his')],
+ 'larputta': [('larputta', 'a word of unknown meaning')],
+ 'nāi': [('nai-', 'to turn, direct: nāi “he turns”')],
+ 'simtum': [('ṢI-IM-TUM', 'Akkadian ṣimdum “team, yoke”')],
+ 'tapulli': [('tapulli-', 'a metal tool of unknown shape')],
+ 'tat': [('ta', 'and, then'), ('-at', 'them')],
+ 'šakki': [('šak-', 'to know: šakki “knows”')],
+ 'šarā': [('šarā', 'up, upward')],
+ 'šuppalaššeit': [('šuppala-', 'animals, livestock'), ('-šet', 'his')],
+ 'šēuniḫta': [('šiuniyaḫḫ-', 'to strike (said of a god): šiuniyaḫta “has been god-struck”, fallen sick')],
+})
+XR.update({
+ 'ITU.1.KAM': {'what': 'one month (ITU “month”, 1, KAM marking the number)', 'hit': 'arma-', 'akk': 'warḫum'},
+ 'KI.LÁ.BI': {'what': '“its weight” (KI.LÁ “weight”, -BI “its”)', 'hit': None, 'akk': 'šuqultum'},
+ 'PA₅': {'what': 'canal, ditch (Hrozný read PÀ)', 'hit': 'amiyara-', 'akk': 'palgum'},
+ 'UD.KA.BAR': {'what': 'bronze (the signs UD.KA.BAR, read ZABAR)', 'hit': None, 'akk': 'siparrum'},
+ 'ṢI-IM-TUM': {'what': '“team, yoke”, Akkadian ṣimdum', 'hit': None, 'akk': 'ṣimdum'},
+})

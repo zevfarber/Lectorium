@@ -247,3 +247,4 @@
 2026-12-09 raziel-245 (scan p. 48 lines 8-11, fol. 24b): 3 units, 63 words; 245 published in-session Raziel-246 starts ידי יסדה ארץ.
 2026-12-09 raziel-246 (scan p. 48 lines 12-16, fol. 24b): 3 units, 81 words; 246 published in-session Raziel-247 starts ובכל מקום שכתוב ביסוד ארץ.
 2026-12-09 raziel-247 (scan p. 48 lines 16-22, fol. 24b): 4 units, 118 words; 247 published in-session Raziel-248 starts ואף זה כתוב בישעיה.
+2026-12-09 raziel-248 (scan p. 48 lines 22-24, fol. 24b): 2 units, 50 words; 248 published in-session Raziel-249 starts עד שהעלה הקב״ה המים העליונים.

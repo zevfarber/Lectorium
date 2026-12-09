@@ -86,8 +86,8 @@ def check_established(p):
                 errs.append(f'block {n}: a speaker block is one line ending in उवाच / ऊचुः')
             continue
         if kind == 'colophon':
-            if not t.startswith('इति'):
-                errs.append(f'block {n}: the colophon starts with इति')
+            if not t.startswith('इत्या'):
+                errs.append(f'block {n}: the colophon starts with इत्यार्षे')
             continue
         if kind:
             errs.append(f'block {n}: kind must be speaker, colophon or absent (a śloka)'); continue

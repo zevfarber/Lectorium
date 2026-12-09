@@ -22,6 +22,7 @@ Order: Hammurabi → Kebra Nagast → Secret History → Mabinogi → Cid → Az
 | chunhyang (added 2026-12-06) | Jeonju 84-leaf woodblock, U. Tokyo L174842 scan | 42 (each established first) | Korean: printed Hangul read from the page crops; modern spelling, voice text and romanization per unit, as in the pilot |
 | dhammapada (Run 4, added 2026-12-06) | Fausbøll 1855 (Copenhagen), Google scan; 1900 ed. as cross-check only | 26 (each established first) | Pali: Fausbøll's Roman letters read from the page images, one block per verse; Devanagari converted from them; word-by-word like the Gita |
 | shiva-purana (Run 4, added 2026-12-06) | Venkateśvara Press pothi (1906 text; 1955 reprint scan), archive.org leaves | 464 (wave 1: 63 Rudra Saṃhitā stories; waves 2–9: the rest of the Purāṇa; each established first) | Sanskrit: one chapter per part, ordered by story group; leaves by rolling fetch; Devanagari read from the leaf images; word-by-word like the Gita |
+| ramayana (Run 3, added 2026-12-09) | Kumbakonam edition, Nirṇayasāgar Press 1905 (vol. I q2913, vol. II q2920) | 647 (each established first) | Sanskrit: one sarga per part, book order; Devanagari read from the page images; pages by rolling fetch; word-by-word like the Gita |
 
 How a firing works: `RUNBOOK.md`. Tools: `r3.py` (next / claim / establish-packet / pin / packet / build /
 validate / publish / done / plan), `r3lib.py`, `cun.py` (cuneiform), `signs.py` (cuneiform, Anatolian and Egyptian: adds a sign to a shared sign

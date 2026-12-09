@@ -3366,5 +3366,30 @@
   "url": "https://archive.org/metadata/codehittiteprove01hroz_0",
   "dest": ".github/pipeline/run3/probe/ia-codehittiteprove01hroz_0.json",
   "note": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Sefer_Raziel_HaMalakh._18th_century.pdf&prop=imageinfo&iiprop=url|size|extmetadata&format=json",
+  "dest": ".github/pipeline/raziel/probe/commons-raziel-pdf.json",
+  "note": "raziel pilot"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=Raziel&srlimit=50&format=json",
+  "dest": ".github/pipeline/raziel/probe/commons-search.json",
+  "note": "raziel pilot"
+ },
+ {
+  "url": "https://archive.org/advancedsearch.php?q=raziel&fl[]=identifier&fl[]=title&fl[]=date&rows=100&output=json",
+  "dest": ".github/pipeline/raziel/probe/ia-search.json",
+  "note": "raziel pilot"
+ },
+ {
+  "url": "https://hebrewbooks.org/home.aspx?req=search&sTitle=%D7%A8%D7%96%D7%99%D7%90%D7%9C",
+  "dest": ".github/pipeline/raziel/probe/hb-search.html",
+  "note": "raziel pilot"
+ },
+ {
+  "url": "https://www.hebrewbooks.org/searchtitle.aspx?t=%D7%A8%D7%96%D7%99%D7%90%D7%9C",
+  "dest": ".github/pipeline/raziel/probe/hb-search2.html",
+  "note": "raziel pilot"
  }
 ]

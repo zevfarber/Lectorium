@@ -1,7 +1,7 @@
 # Draft packet — kalpasutra-011: The interpreters read the dreams: a son who will be a king or a Jina (Jacobi pp. 52–54)
 
 Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.
-75 novel forms (novel-forms.json), 123 known (known-forms.json — reuse their glosses).
+76 novel forms (novel-forms.json), 123 known (known-forms.json — reuse their glosses).
 
 ## The established text (cut your units from it by script; never retype)
 
@@ -27,7 +27,7 @@ taṃ tesiṃ coddasaṇhaṃ mahāsumiṇāṇaṃ, Devāṇuppiyā! orālāṇ
 taṃ jahā: gaya-gāhā.
 
 [jinacaritra §76]
-vāsudevaṃsi gabbhaṃ vakkamamāṇaṃsi eesiṃ cauddasaṇhaṃ mahāsumiṇāṇaṃ annayare satta mahāsumiṇe pāsittā ṇaṃ paḍibujjhaṃti.
+vāsudevaṃsi gabbhaṃ vakkamamāṇaṃsi eesiṃ cauddasanhaṃ mahāsumiṇāṇaṃ annayare satta mahāsumiṇe pāsittā ṇaṃ paḍibujjhaṃti.
 
 [jinacaritra §77]
 baladeva-māyaro vā baladevaṃsi gabbhaṃ vakkamamāṇaṃsi eesiṃ coddasaṇhaṃ mahāsumiṇāṇaṃ annayare cattāri mahāsumiṇe pāsittā ṇaṃ paḍibujjhaṃti.

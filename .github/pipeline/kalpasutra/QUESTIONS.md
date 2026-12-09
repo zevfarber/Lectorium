@@ -18,3 +18,5 @@
 - Jacobi prints dashes (—) in §§89, 117, 158; hooks.IAST_OK refuses the character, so the readers wrote commas. Decided meanwhile: commas stand; if dashes should show, add "—" to IAST_OK and restore them (logged per part).
 - §129 "samaṇe 3": the figure 3 abbreviates "samaṇe bhagavaṃ Mahāvīre". The drafter of 017 must give its spoken form (numbers rule) — check that numwords/words_checks accept it.
 - Square brackets: conventions.md says "missing in A and C"; in 013 (§§96–98), 015 (§§113, 115), 017 (§123), 019 (§153) Jacobi's footnotes give other meanings. Drafters follow the footnote of each place.
+- 011 review (2026-12-09): Jacobi's glossary gives the absolutive of dal- as dalittā (§§28, 83). 011 now says dalittā; the published 005 has ⟨dalaittā⟩ at §28. Decided meanwhile: follow Jacobi; 005's spoken form should be corrected to dalittā the next time 005 is touched.
+- 011: §76 corrected to Jacobi's cauddasanhaṃ (dental n; his footnote "ṇh E" confirms); the establisher had cauddasaṇhaṃ. Re-pinned ef0f4160a7ae. §78 has cauddasaṇhaṃ as printed.

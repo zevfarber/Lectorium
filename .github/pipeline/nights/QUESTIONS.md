@@ -3196,3 +3196,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended (emend.json, 1): P1173L05 هينه→عينه ('he opened his eye').
 - Kept as printed with a note: بليتَني/تبليه read balaytanī/tabliyahu (final-yāʾ treatment of balā; form IV possible); split لا طلب vocalised li-aṭluba across the two tokens; مولائي; طريقى, اسقونى; ابتلاة (ة for -hu); شيُ with its printed damma after ayyu; ثَكَلَتْكَ with the print's fatḥa (lexica thakilat); اَلَكَ with fatḥa on bare alif; ابن written with and without alif between names; in verse, باكية feminine for a male speaker, رؤيا for ruʾya, مهمولة feminine with masculine damʿ. والملك read al-mulk (al-milk possible).
 - Shared glossary entries extended, not overwritten: بِي, إِيَّاهُ, بُدُورَ, بُدُورُ (the entries named only the princess; here Budūr is Jubayr's lady), فَلَكَ, الْمُلْكِ, بِهٰذِهِ. Nothing waits on the owner.
+
+## pp. 1174–1181 (PDF 1196–1203, transcribed 2026-12-09, unattended)
+- P1178L16 is printed باذلي (tall unpointed stroke, no dot); the sense wants باذني 'with my ears' (سمعته باذني او … عاينته ببصري). Archived as printed; a publishing run should treat it as a misprint under rule 5b (emend.json).
+- Printed word-gaps kept as two words, following earlier practice (خمس مائة, لا تفرّج): عند ها, وقرأ ها, معنا ها, با ناملها, وايا هما (P1176), نا ولتني and شهر زاد (P1175, P1178L01), مولا هن (P1181, three times). The run added نا ولتني and P1178L01 شهر زاد itself after checking the crops (both passes had joined them). A publishing run reads them as one word.
+- Pass 1 wrote a kashida as a dash inside الابيات and المباح on P1175; the run removed it (house practice: the dash only at line end).
+- New tale heading ومما يحكى at P1178L10 (h), inside night 334: al-Maʾmūn and Muḥammad. Whether it ends ʿAlī ibn Manṣūr's tale of Jubayr and Budūr, or the frame of Hārūn's sleepless night, is for the publishing run to judge from the text.
+- The adjudicator noted some verse-final sukuns on pp. 1179–1180 (e.g. يَكُوْنُ) that both passes left out and that were not re-checked line by line; minor. Nothing waits on the owner.

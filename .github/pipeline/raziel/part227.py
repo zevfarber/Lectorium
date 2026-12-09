@@ -1,0 +1,60 @@
+# raziel-227: scan p. 46 lines 7-13 (fol. 23b). God divided the waters in three: from one part He made the earth, from the second the hosts on high and the upper heavens, the third He split with the firmament; the upper waters rejoice beneath the Throne; 'water' eleven times in Creation and in the Flood.
+EMEND = []
+U = [
+# 1
+("וחלק המים לג׳ חלקים: מחלק א׳ הקפיא את המים, והרתיח המים באש ובעשן, רעש ועפר, ונעשית הארץ;",
+ "וְחִלֵּק הַמַּיִם לִשְׁלֹשָׁה חֲלָקִים מֵחֵלֶק אֶחָד הִקְפִּיא אֶת הַמַּיִם וְהִרְתִּיחַ הַמַּיִם בָּאֵשׁ וּבֶעָשָׁן רַעַשׁ וְעָפָר וְנַעֲשֵׂית הָאָרֶץ",
+ "Ve-chillek ha-mayim li-shlosha chalakim: me-chelek echad hikpi et ha-mayim, ve-hirtiach ha-mayim ba-esh u-ve-ashan, ra'ash ve-afar, ve-na'asit ha-arets;",
+ "And He divided the waters into three parts: from part one He congealed the waters, and boiled the waters with fire and with smoke, quaking and dust, and the earth was made;",
+ "He divided the waters into three parts. From the first He congealed the waters and boiled them with fire and smoke, with quaking and dust, and so the earth was made;",
+ "Compare Pirkei de-Rabbi Eliezer 3, where the earth is made from the snow under the Throne. We take 'quaking and dust' as further stuff of the earth.",
+ {"p": True}),
+# 2
+("חלק השני עשה כל צבא מרום ושמים העליוני׳;",
+ "חֵלֶק הַשֵּׁנִי עָשָׂה כָּל צְבָא מָרוֹם וְשָׁמַיִם הָעֶלְיוֹנִים",
+ "Chelek ha-sheni asa kol tseva marom ve-shamayim ha-elyonim;",
+ "The second part He made all the host of the height and the upper heavens;",
+ "from the second He made all the host on high and the upper heavens;",
+ "",
+ {}),
+# 3
+("חלק השלישי כשתרקיע רקיע שעלינו להבדיל בין מים למים, והיו חציים למעלה וחציים למטה.",
+ "חֵלֶק הַשְּׁלִישִׁי כְּשֶׁתִּרְקַע רָקִיעַ שֶׁעָלֵינוּ לְהַבְדִּיל בֵּין מַיִם לָמָיִם וְהָיוּ חֶצְיָם לְמַעְלָה וְחֶצְיָם לְמַטָּה",
+ "Chelek ha-shelishi ke-she-tirka rakia she-alenu le-havdil bein mayim la-mayim, ve-hayu chetsyam le-ma'la ve-chetsyam le-matta.",
+ "The third part, when He beat out the firmament that is above us to divide between water and water, and half of them were above and half of them below.",
+ "the third He split when He beat out the firmament above us 'to divide water from water': half went above and half below.",
+ "Genesis 1:6. We cannot read כשתרקיע with confidence; we take it as 'when He beat out'.",
+ {}),
+# 4
+("והמים שלקח מלמטה היו שמחים ואומרים: אשרינו שיש לנו להיות קרובים אצל בוראינו, ולהיות שמחים וסמוכים תחת כסא הכבוד!",
+ "וְהַמַּיִם שֶׁלָּקַח מִלְּמַטָּה הָיוּ שְׂמֵחִים וְאוֹמְרִים אַשְׁרֵינוּ שֶׁיֵּשׁ לָנוּ לִהְיוֹת קְרוֹבִים אֵצֶל בּוֹרְאֵנוּ וְלִהְיוֹת שְׂמֵחִים וּסְמוּכִים תַּחַת כִּסֵּא הַכָּבוֹד",
+ "Ve-ha-mayim she-lakach mi-le-matta hayu semechim ve-omrim: ashrenu she-yesh lanu lihyot kerovim etsel bor'enu, ve-lihyot semechim u-semukhim tachat kisse ha-kavod!",
+ "And the waters that He took from below were glad and saying: happy are we that we are to be near our Creator, and to be glad and close under the Throne of Glory!",
+ "The waters He took up from below rejoiced and said, 'How happy we are to be near our Creator, glad and close beneath the Throne of Glory!'",
+ "The word אשרינו is badly worn in the print; we read it by sense. The lower waters' complaint at being left below is a known midrash; here the upper waters rejoice.",
+ {}),
+# 5
+("ומעופפים בשמחה רבה, ונותנים שבח והודאה וקלוס, ומכתירים כתר ותהלה ליוצר עולם, שנ׳ מקולות מים רבים אדירים.",
+ "וּמְעוֹפְפִים בְּשִׂמְחָה רַבָּה וְנוֹתְנִים שֶׁבַח וְהוֹדָאָה וְקִלּוּס וּמַכְתִּירִים כֶּתֶר וּתְהִלָּה לְיוֹצֵר עוֹלָם שֶׁנֶּאֱמַר מִקֹּלוֹת מַיִם רַבִּים אַדִּירִים",
+ "U-me'ofefim be-simcha rabba, ve-notenim shevach ve-hoda'a ve-killus, u-makhtirim keter u-tehilla le-yotser olam, she-ne'emar mi-kolot mayim rabbim addirim.",
+ "And they fly about in great joy, and give praise and thanks and acclaim, and crown with a crown and praise the Maker of the world, as it is said: above the voices of many waters, mighty.",
+ "They soar in great joy, giving praise, thanks and acclaim, and crowning the Maker of the world with crown and song, as it is said, 'above the voices of many waters, mighty'.",
+ "Psalm 93:4, read as the song of the waters.",
+ {}),
+# 6
+("במעשה בראשית תמצא י״א פעמים מים, ובאלה תולדות נח י״א פעמים מים,",
+ "בְּמַעֲשֵׂה בְרֵאשִׁית תִּמְצָא אַחַת-עֶשְׂרֵה פְּעָמִים מַיִם וּבְאֵלֶּה תּוֹלְדוֹת נֹחַ אַחַת-עֶשְׂרֵה פְּעָמִים מַיִם",
+ "Be-ma'ase vereshit timtsa achat-esre pe'amim mayim, u-ve-elle toledot Noach achat-esre pe'amim mayim,",
+ "In the work of Creation you will find water eleven times, and in 'These are the generations of Noah' water eleven times,",
+ "In the Creation story you will find the word 'water' eleven times, and in the story of Noah eleven times,",
+ "Genesis 1 does use the word mayim eleven times (verses 2, 6 three times, 7 twice, 9, 10, 20, 21, 22). We have not checked the count for the Noah story, which begins at Genesis 6:9.",
+ {}),
+# 7
+("לומר ברוחי״א היה נח ותיה מבול, והקב״ה ידע שהמים יחזרו לעולם.",
+ "לוֹמַר בְּדוֹר-אַחַד-עָשָׂר הָיָה נֹחַ וְהָיָה מַבּוּל וְהַקָּדוֹשׁ-בָּרוּךְ-הוּא יָדַע שֶׁהַמַּיִם יַחְזְרוּ לָעוֹלָם",
+ "Lomar be-dor-achad-asar haya Noach ve-haya mabbul, ve-ha-kadosh-barukh-hu yada she-ha-mayim yachzeru la-olam.",
+ "To say: in the eleventh generation was Noah, and there was a flood, and the Holy One, blessed be He, knew that the waters would return to the world.",
+ "This hints that Noah and the Flood would come in the eleventh generation: the Holy One knew from the start that the waters would return to the world.",
+ "We cannot read ברוחי״א with confidence; we take it as בדור י״א, 'in the eleventh generation', and ותיה as והיה. Counted inclusively, Noah's sons are the eleventh generation from Adam.",
+ {}),
+]

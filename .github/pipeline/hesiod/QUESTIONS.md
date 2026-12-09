@@ -15,3 +15,7 @@ Also, a scan of all 18 parts on 2026-12-09 found the same problem ahead in the T
 
 ## 2026-12-09 · hesiod-002 — no advisory for the castration of Heaven (Th. 176–206)
 The Homer conventions have no advisory field and `build_hesiod.py` reads none, so the scene is translated plainly with explanatory notes (μήδεα "genitals", as in the Odyssey table). Decided meanwhile: no advisory. Owner to say if Hesiod should carry one.
+
+## 2026-12-09 (second firing) · hesiod-003 and hesiod-004 set aside as blocked without drafting
+The scan reported above was re-run against the build rule with mid-line cuts allowed: hesiod-003 still has no valid cut in Th. 243–252 (10 lines), 255–262 (8) and 289–294 (6); hesiod-004 none in 338–345 (8) and 349–361 (13). The build also requires every line to be covered, so the runs cannot be left out as gaps. All other parts (005–018) cut cleanly.
+Decided meanwhile: both parts are listed in BLOCKED and set to `blocked` in parts.json, without a draft (a draft could not be built and would have to be redone against whatever rule the owner chooses). The run went on to hesiod-005. Whichever fix the owner picks for hesiod-001 — (a) allowing a longer unit only where no mark inside it allows a cut, or (b) allowing a cut at an unpunctuated line end in a list — settles 003 and 004 too; with (b) a catalogue could be cut every few names.

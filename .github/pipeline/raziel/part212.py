@@ -1,0 +1,60 @@
+# raziel-212: scan p. 43 lines 29-34 (fol. 22a). The 360 degrees and the twelve signs; each sign thirty degrees, each degree split by sixties down to the blink of an eye; the seven planets that go up and down and lead the world.
+EMEND = []
+U = [
+# 1
+("עליהם נאמר במרות השמי׳ לפי לכת בערכן.",
+ "עֲלֵיהֶם נֶאֱמַר בְּמִדּוֹת הַשָּׁמַיִם לְפִי לֶכֶת בְּעֶרְכָּן",
+ "Aleihem ne'emar be-middot ha-shamayim lefi lekhet be-erkan.",
+ "About them it is said: by the measures of the heavens, according to going in their order.",
+ "Of them it is said that they move by the measures of the heavens, each going in its set order.",
+ "The print has במרות; we read במדות, 'measures' (ר printed for ד). The phrase sounds like a quotation, but we have not found its source.",
+ {}),
+# 2
+("מדרו חכמי׳ ש״ס מדרגות וי״ב מזלות צמודין בו, ושמותם טל״ה שו״ר תאומ״ים סרט״ן אר״יה בתול״ה מאזני״ם עקר״ב קש״ת גד״י דל״י דגי״ם.",
+ "מָדְדוּ חֲכָמִים שְׁלֹשׁ-מֵאוֹת-וְשִׁשִּׁים מַדְרֵגוֹת וּשְׁנֵים-עָשָׂר מַזָּלוֹת צְמוּדִין בּוֹ וּשְׁמוֹתָם טָלֶה שׁוֹר תְּאוֹמִים סַרְטָן אַרְיֵה בְּתוּלָה מֹאזְנַיִם עַקְרָב קֶשֶׁת גְּדִי דְּלִי דָּגִים",
+ "Madedu chakhamim shelosh-me'ot-ve-shishim madregot u-shneim-asar mazzalot tsemudin bo, u-shemotam tale shor te'omim sartan arye betula moznayim akrav keshet gedi deli dagim.",
+ "The sages measured three hundred and sixty degrees, and twelve signs joined to it, and their names: Lamb, Ox, Twins, Crab, Lion, Virgin, Scales, Scorpion, Bow, Kid, Bucket, Fishes.",
+ "The sages measured the circle at three hundred and sixty degrees, with twelve signs fastened to it: Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces.",
+ "The print has מדרו; we read מדדו, 'measured' (ר printed for ד). ש״ס is the letter-number 360. The sign names carry abbreviation marks in odd places; they are read as the full names.",
+ {}),
+# 3
+("וכל מלך נ״א מהלך מהם ל׳ מדרגות, וכל מדריג׳ ומדריג׳ ס׳ גסטראות, וכל גסטרא ס׳ ברקונות, וכל ברקון ס׳ אולות,",
+ "וְכָל מֶלֶךְ נֻסָּח-אַחֵר מַהֲלָךְ מֵהֶם שְׁלֹשִׁים מַדְרֵגוֹת וְכָל מַדְרֵגָה וּמַדְרֵגָה שִׁשִּׁים גַּסְטְרָאוֹת וְכָל גַּסְטְרָא שִׁשִּׁים בַּרְקוֹנוֹת וְכָל בַּרְקוֹן שִׁשִּׁים אוּלוֹת",
+ "Ve-khol melekh nussach-acher mahalakh mehem sheloshim madregot, ve-khol madrega u-madrega shishim gastra'ot, ve-khol gastra shishim barkonot, ve-khol barkon shishim ulot,",
+ "And each king (another version: course) of them is thirty degrees, and each and every degree sixty gastra'ot, and each gastra sixty barkonot, and each barkon sixty ulot,",
+ "Each sign, the 'king' (another copy reads 'course'), spans thirty degrees; each degree holds sixty gastra'ot, each gastra sixty barkonot, each barkon sixty ulot,",
+ "Twelve signs of thirty degrees make the three hundred and sixty. The names of the small units (gastra'ot, barkonot, ulot and those that follow) are not ordinary Hebrew words, and we cannot say what they mean or how they were said; the vowels are our guess.",
+ {}),
+# 4
+("וכל אולות ס׳ אורות, וכל אורות ס׳ סיטית, וכל סוטות ס׳ רופוסאות, וכל אפורסאות ס׳ הרופות כהרף עין.",
+ "וְכָל אוּלָה שִׁשִּׁים אוֹרוֹת וְכָל אוֹרָה שִׁשִּׁים סִיטִית וְכָל סוּטָה שִׁשִּׁים רוּפוֹסָאוֹת וְכָל אֲפוֹרְסָא שִׁשִּׁים הָרוּפוֹת כְּהֶרֶף עַיִן",
+ "Ve-khol ula shishim orot, ve-khol ora shishim sitit, ve-khol suta shishim rufosa'ot, ve-khol aforsa shishim harufot ke-heref ayin.",
+ "And each ula sixty orot, and each ora sixty sitit, and each suta sixty rufosa'ot, and each aforsa sixty harufot, like the blink of an eye.",
+ "each ula sixty orot, each ora sixty sitit, each suta sixty rufosa'ot, and each aforsa sixty harufot, each as short as the blink of an eye.",
+ "The print writes these unit names in the plural even after 'each' (וכל אולות, וכל אורות), and spells two of them two ways (סיטית/סוטות, רופוסאות/אפורסאות); we keep the print and voice the singular. The last unit, harufot, seems to be named from heref ayin, 'the blink of an eye'.",
+ {}),
+# 5
+("נטל זה חשבון בידיך עד י״א וי״ב דברי׳ אחרי׳ מין דקדוקי חשבון.",
+ "נְטֹל זֶה חֶשְׁבּוֹן בְּיָדֶיךָ עַד אַחַד-עָשָׂר וּשְׁנֵים-עָשָׂר דְּבָרִים אֲחֵרִים מִין דִּקְדּוּקֵי חֶשְׁבּוֹן",
+ "Netol ze cheshbon be-yadekha ad achad-asar u-shneim-asar devarim acherim min dikdukei cheshbon.",
+ "Take this reckoning in your hands up to eleven and twelve other things, a kind of fine points of reckoning.",
+ "Take this reckoning in hand, down to eleven or twelve further steps: these are the fine points of the count.",
+ "We cannot read this sentence with confidence; it seems to say the division by sixty can be carried on for eleven or twelve more steps.",
+ {}),
+# 6
+("אבל הככבו׳ היורדי׳ והעולם ומנהיגי׳ את העול׳, ושמותן שב״תי צד״ק מאדי״ם חמ״ה נוג״ה כוכ״ב לבנ״ה,",
+ "אֲבָל הַכּוֹכָבִים הַיּוֹרְדִים וְהָעוֹלִים וּמַנְהִיגִים אֶת הָעוֹלָם וּשְׁמוֹתָן שַׁבְּתַאי צֶדֶק מַאְדִּים חַמָּה נֹגַהּ כּוֹכָב לְבָנָה",
+ "Aval ha-kokhavim ha-yordim ve-ha-olim u-manhigim et ha-olam, u-shemotan Shabbetai Tsedek Ma'adim Chamma Noga Kokhav Levana,",
+ "But the stars that go down and go up and lead the world, and their names: Shabbetai, Tsedek, Ma'adim, Chamma, Noga, Kokhav, Levana,",
+ "But the planets, which sink and rise and steer the world, are Saturn, Jupiter, Mars, the Sun, Venus, Mercury and the Moon,",
+ "The print has הככבו׳ for הכוכבים and והעולם for והעולים; we read by sense. The seven planets are given in their usual order, from the highest sphere down.",
+ {}),
+# 7
+("וכל אחר ואחר יש לו חלק בכל האחד מן אלו הכוכבי׳.",
+ "וְכָל אֶחָד וְאֶחָד יֵשׁ לוֹ חֵלֶק בְּכָל הָאֶחָד מִן אֵלּוּ הַכּוֹכָבִים",
+ "Ve-khol echad ve-echad yesh lo chelek be-khol ha-echad min ellu ha-kokhavim.",
+ "And each and every one has a share in each one of these stars.",
+ "and each sign has a share in each one of these planets.",
+ "The print has אחר ואחר; we read אחד ואחד (ר printed for ד). It is not clear whether 'each one' means each sign or each degree; we take it as each sign.",
+ {}),
+]

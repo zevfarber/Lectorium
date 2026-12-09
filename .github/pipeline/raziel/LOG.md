@@ -249,3 +249,4 @@
 2026-12-09 raziel-247 (scan p. 48 lines 16-22, fol. 24b): 4 units, 118 words; 247 published in-session Raziel-248 starts ואף זה כתוב בישעיה.
 2026-12-09 raziel-248 (scan p. 48 lines 22-24, fol. 24b): 2 units, 50 words; 248 published in-session Raziel-249 starts עד שהעלה הקב״ה המים העליונים.
 2026-12-09 raziel-249 (scan p. 48 lines 24-29, fol. 24b): 5 units, 97 words; 249 published in-session Raziel-250 starts כל שכן מפני חום השמש.
+2026-12-09 raziel-250 (scan p. 48 lines 29-33, fol. 24b): 3 units, 79 words; 250 published in-session Raziel-251 starts הרקיע ממונה חרדני״אל.

@@ -8623,4 +8623,11 @@ G = {
 "ישיש": "יָשִׂישׂ — rejoices (Qal future of שיש; Ps 19:6)",
 "ותקופתו": "וּתְקוּפָתוֹ — and its circuit (וּ + תְּקוּפָה + suffix; Ps 19:7)",
 "בפרשה": "בַּפָּרָשָׁה — in the paragraph, passage (בַּ + פָּרָשָׁה)",
+"יוצר׳": "יוֹצֵר — Yotser, the blessing 'who forms light' before the morning Shema (short for יוצר אור)",
+"תיבות": "תֵּבוֹת — words (plural of תֵּבָה)",
+"וטובו": "וְטוּבוֹ — and His goodness (וְ + טוּב + suffix)",
+"מא״ב": "מֵאָלֶף־בֵּית — from alef-bet, except alef and bet (מֵ + the letters alef and bet)",
+"כ״ל": "כַּף־לָמֶד — the letters kaf and lamed",
+"ש״ת": "שִׁין־תָּו — the letters shin and tav",
+"שקדמה": "שֶׁקָּדְמָה — that preceded, came before (שֶׁ + Qal past feminine of קדם)",
 }

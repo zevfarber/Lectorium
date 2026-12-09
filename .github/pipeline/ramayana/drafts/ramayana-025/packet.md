@@ -1,7 +1,7 @@
 # Draft packet — ramayana-025: Tāṭakā's story; Viśvāmitra bids Rāma kill her (Bālakāṇḍa 25; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-123 novel tokens (novel-forms.json), 58 known (known-forms.json — reuse their readings and glosses).
+116 novel tokens (novel-forms.json), 65 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

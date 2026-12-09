@@ -1,0 +1,23 @@
+# Establish log: ramayana-026 (Bālakāṇḍa, sarga 26)
+
+- Pages read: n0043 (sarga 25 ślokas 18–22 and its colophon, then the heading षड्विंशः सर्गः and ślokas 1–24), n0044 (ślokas 25–36 and the colophon; sarga 27 starts below it). Pages: 43–44. Read at full resolution, with crops for hard spots.
+- 36 ślokas, numbered 1–36 without gaps.
+- Odd lengths, as printed:
+  - Śloka 19 has six pādas (three lines; the print breaks after मायया ॥ and numbers the verse after विचचार ह).
+  - Śloka 36 is the closing verse in a long metre (upajāti), printed indented on two lines; kept as two lines.
+- Unsure akṣaras:
+  - Śloka 6: बद्ध्वा. The conjunct under द is cramped. बद्ध्वा is the best reading; बद्धा is the alternative.
+  - Śloka 14: ब्रह्मर्षिर्हुंकारेणाभिभर्त्स्य. The reph over हुं is crowded by the ि-loop of षि and a footnote numeral. Read as र्हुं.
+  - Śloka 23: दर्शयञ्शब्दवेधित्वं. The nasal before श looks like ञ्. The alternative is न्.
+- Interpolations: none marked.
+- Footnotes on these pages are glosses only, with no पा० variants:
+  - fn 2 (n0043) अस्तु इति अभ्यभाषत goes with śl. 14 (स्वस्ति … अस्तु … अभ्यभाषत).
+  - fn 3 (n0043) पुरा वर्धति वर्धिष्यते goes with śl. 21. It glosses the print's वर्धति, which is kept.
+  - fn 1 (n0044) प्रवर्तते प्रावर्तत goes with śl. 31.
+  - fn 1 (n0043) belongs to sarga 25.
+- Misprint, śloka 5: the print has गोब्राह्मणहिताथर्या, with the type for था and य transposed. हितार्थाय ("for the good of cows and brahmins") is meant. This is not sandhi. The print's reading is kept.
+- Spacing as printed: श्वःप्रभाते (śl. 33) is one word. ब्रह्मन् राघवाय (śl. 29) is printed with virāma and a space. च लक्ष्मणं (śl. 9) has a narrow gap but is two words.
+- Śloka 22: the print clearly has बध्यतां with ब (not वध्यतां). Kept as printed.
+- Colophon: इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे षड्विंशः सर्गः. It is regular.
+- The pencil marks on n0044 are a reader's and are ignored: the underline under ś. 29 and the marginal writing beside ślokas 28–31.
+- Second pass done line by line against the image.

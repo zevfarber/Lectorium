@@ -1,0 +1,7755 @@
+{
+ "id": "hittite-laws-18-24",
+ "title": "𒁖𒆪 𒊩𒆳𒀸",
+ "titleRead": "ták-ku GÉME-aš",
+ "titleEn": "The Hittite Laws — §18–24: kidnapping and runaway slaves",
+ "language": "Hittite",
+ "langCode": null,
+ "script": "cuneiform",
+ "font": "hittite",
+ "work": "Code hittite (ták-ku LÚ-aš)",
+ "workEn": "The Hittite Laws",
+ "part": "§18–24 · kidnapping and runaway slaves (Tablet I, col. I 43–65)",
+ "numbering": "clause",
+ "signLegend": true,
+ "detLabels": true,
+ "source": "Tablet I of the Laws (KBo VI 3, Berlin VAT 12889, a 14th–13th-century BC copy of an older original), obverse col. I lines 43–65 (laws §18–24), after B. Hrozný, Code hittite provenant de l'Asie Mineure, Ire partie (Paris: Geuthner, 1922): his transliteration, converted to modern notation (his GALU, ALU, KASPU are written LÚ, URU, KÙ.BABBAR); the signs are his reading of the tablet, which he copied in Keilschrifttexte aus Boghazköi VI (Leipzig, 1921). Hrozný deciphered Hittite in 1915 and this is the first edition of the Laws; where a word is understood differently today, the note says so. Sumerograms (Sumerian word-signs) are shown in red-brown capitals, Akkadograms (Akkadian spellings) in blue italic capitals, determinatives raised in purple. Cuneiform in Old Babylonian cursive sign forms via the Santakku webfont by Sylvie Vanséveren (CC BY 4.0), the nearest freely licensed forms to the Hittite script. Pronunciation: the classroom convention (š as sh, z as ts, ḫ as German ch, plene vowels long); word-signs are read as written. Fresh translations made directly from the Hittite; Hrozný's French translation consulted for sense only.",
+ "about": "The Hittite Laws, §18–24: a slave-woman’s miscarriage, then kidnapping and runaway slaves. The laws look outward to the borders of the kingdom: Luwiya and Arzawa in the west, Hatti at the centre, and the river that marks how far a runaway got. Whoever brings back a runaway slave is rewarded by the distance; whoever shelters one pays the owner a year’s wages.",
+ "sentences": [
+  {
+   "t": "𒁖𒆪 𒊩𒆳𒀸 𒊬𒄷𒉿𒀭𒁺𒍑𒋗𒍑 𒆪𒅖𒆠 𒁉𒌍𒅆𒅀𒍣 𒁖𒆪 𒌗𒌋𒄰 𒐊 𒂇 𒆬𒌓 𒉺𒀀𒄿",
+   "l": "If of-a-slave-woman her-fruit anyone casts-out: if the-10th-month, 5 shekels silver he-gives.",
+   "i": "If anyone causes a slave-woman to miscarry: if it is her tenth month, he shall give five shekels of silver.",
+   "n": "The slave-woman’s case of §17, at half the price. Another copy (KBo VI 5) gives ten shekels without naming the month.",
+   "ln": 18,
+   "col": "I",
+   "line": 43,
+   "p": true,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "GÉME-aš",
+     "say": "GÉME-aš",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "log",
+       "tr": "GÉME",
+       "lg": "sum"
+      },
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "",
+       "lg": "sum"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "comp",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÉME",
+       "gloss": "female slave, written MUNUS “woman” + KUR “mountain land” (Sumerogram) · -aš nominative or genitive ending",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÉME",
+       "what": "female slave, written MUNUS “woman” + KUR “mountain land”",
+       "hit": null,
+       "akk": "amtum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[š]ar-ḫu-wa-an-d[u-u]š-šu-uš",
+     "say": "šarḫuwanduššuš",
+     "glyphs": [
+      {
+       "s": "𒊬",
+       "sign": "SAR",
+       "role": "phon",
+       "tr": "šar",
+       "rest": true
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "phon",
+       "tr": "du",
+       "rest": true
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš",
+       "rest": true
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šarḫuwant-",
+       "gloss": "unborn child, “fruit” of the womb: šarḫuwandušsuš “her fruit” (-šuš “her”, accusative plural)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-iš-ki",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pí-eš-š[i-i]a-zi",
+     "say": "peššiyazi",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "pí"
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "phon",
+       "tr": "eš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši",
+       "rest": true
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia",
+       "rest": true
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "peššiya-",
+       "gloss": "to throw, cast out: peššiyazi “he casts out” (here: makes her miscarry)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták",
+       "nl": true
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ITU.10.KAM",
+     "say": "ITU u KAM",
+     "glyphs": [
+      {
+       "s": "𒌗",
+       "sign": "ITI",
+       "role": "log",
+       "tr": "ITU",
+       "lg": "sum"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "num",
+       "tr": "10"
+      },
+      {
+       "s": "𒄰",
+       "sign": "KAM",
+       "role": "log",
+       "tr": "KAM",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ITU.10.KAM",
+       "gloss": "the tenth month (ITU “month”, 10, KAM marking an ordinal) (Sumerogram)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ITU.10.KAM",
+       "what": "the tenth month (ITU “month”, 10, KAM marking an ordinal)",
+       "hit": null,
+       "akk": "warḫum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 13
+       }
+      }
+     ]
+    },
+    {
+     "reading": "5",
+     "say": "ía",
+     "glyphs": [
+      {
+       "s": "𒐊",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "5",
+       "u": "CUNEIFORM NUMERIC SIGN FIVE DISH"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "5",
+       "gloss": "five (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "5"
+    },
+    {
+     "reading": "GÍN",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒇽𒌷𒇻𒀭 𒇽𒀭𒈾𒆪 𒊩𒈾𒆪 𒌷𒄩𒀜𒌅𒊭𒊍 𒆪𒅖𒆠 𒇽 𒌷𒇻𒌑𒄿𒅀𒊍 𒋫𒀀𒄿𒄑𒍣 𒈾𒀭 𒀀𒈾 𒆳 𒌷𒅈𒍝𒌋𒉿 𒁉𒂊𒄷𒋼𒄑𒍣 𒅖𒄩𒀸𒅆𒊭𒀭 𒂵𒉈𒌍𒍣 𒉡 𒂍𒅕𒊺𒀉𒁁 𒅈𒉡𒍣",
+   "l": "If a-person, man-or woman-or, from-Hattusa anyone, a-man from-Luwiya, steals, and-him to the-land of-Arzawa he-leads-away, his-master-but recognizes-him, then his-house-itself he-brings.",
+   "i": "If a man from Luwiya steals a person, man or woman, from Hattusa and takes him off to the land of Arzawa, and his owner then recognizes him, the thief shall hand over his own household.",
+   "n": "Hrozný’s reading of the end is literal: “he brings his own house” (É-iršet=pat). Luwiya, the Luwian lands of the west and south, is here set beside Arzawa, its great western kingdom; Hrozný used this passage to locate Luwiya. pēḫutezzi “leads away”, ganešzi “recognizes”. {URU} before a place-name is the “town” determinative, not read aloud.",
+   "ln": 19,
+   "col": "I",
+   "line": 45,
+   "p": true,
+   "words": [
+    {
+     "reading": "[t]ák-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták",
+       "rest": true
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LÚ.U₁₉.LU-an",
+     "say": "LÚ.U₁₉.LU-an",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "antuḫša-"
+      },
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "log",
+       "tr": "U₁₉",
+       "lg": "sum",
+       "val": ""
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "log",
+       "tr": "LU",
+       "lg": "sum",
+       "val": ""
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "comp",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ.U₁₉.LU",
+       "gloss": "a human being: LÚ “man” + U₁₉.LU “person” (Sumerogram; Hittite antuḫša-) · -an accusative ending",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ.U₁₉.LU",
+       "what": "a human being: LÚ “man” + U₁₉.LU “person”",
+       "hit": "antuḫša-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "antuḫšan"
+    },
+    {
+     "reading": "LÚ-an-na-ku",
+     "say": "LÚ-annaku",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "comp",
+       "tr": "an"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "comp",
+       "tr": "na"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "comp",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-) · -ku (Hittite ending)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "MUNUS-na-ku",
+     "say": "MUNUS-naku",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "log",
+       "tr": "MUNUS",
+       "lg": "sum"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "comp",
+       "tr": "na"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "comp",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "MUNUS",
+       "gloss": "woman (Sumerogram) · -ku (Hittite ending)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MUNUS",
+       "what": "woman",
+       "hit": null,
+       "akk": "sinništum"
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Ḫa-at-tu-ša-az",
+     "say": "Ḫattušaz",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫattuša",
+       "gloss": "Hattusa, the Hittite capital: Ḫattušaz “from Hattusa” (ablative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-i[š-ki]",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš",
+       "rest": true
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LÚ",
+     "say": "LÚ",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Lu-ú-i-ia-az",
+     "say": "Lūiyaz",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya",
+       "gloss": "Luwiya, the Luwian lands of the west and south: Luwiyaz “from Luwiya” (ablative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-a-i-iz-zi",
+     "say": "tāizzi",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta",
+       "nl": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tai-/dai-",
+       "gloss": "to steal: tāizzi “he steals”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "na-an",
+     "say": "nan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "A-NA",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "lg": "akk"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "A-NA",
+       "gloss": "“to, for”, the Akkadian preposition (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, the Akkadian preposition",
+       "hit": null,
+       "akk": "ana",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Ar-za-u-wa",
+     "say": "Arzawa",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "Ar"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Arzawa",
+       "gloss": "Arzawa, the great kingdom of western Anatolia",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pí-e-ḫu-te-iz-z[i",
+     "say": "pēḫuteizzi",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "pí"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pēḫute-",
+       "gloss": "to lead away, take off (pe- “away” + uwate- “to lead”): pēḫutezzi",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i]š-ḫa-aš-ši-ša-an",
+     "say": "išḫaššišan",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš",
+       "rest": true
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "išḫa-",
+       "gloss": "lord, master, owner: išḫaššišan “his master” (-šiš “his”, subject; -šan a particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ga-ne-eš-zi",
+     "say": "ganešzi",
+     "glyphs": [
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga",
+       "nl": true
+      },
+      {
+       "s": "𒉈",
+       "sign": "NE",
+       "role": "phon",
+       "tr": "ne"
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "phon",
+       "tr": "eš"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ganešš-",
+       "gloss": "to recognize, find: ganešzi “he recognizes”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "nu",
+     "say": "nu",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then — the clause-linker",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "É-ir-še-it-pát",
+     "say": "É-iršeitpat",
+     "glyphs": [
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "log",
+       "tr": "É",
+       "lg": "sum",
+       "val": "per/parn-"
+      },
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "comp",
+       "tr": "ir"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "comp",
+       "tr": "še"
+      },
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "comp",
+       "tr": "it"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "comp",
+       "tr": "pát"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "É",
+       "gloss": "house (Sumerogram; Hittite per/parn-)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "É",
+       "what": "house",
+       "hit": "per/parn-",
+       "akk": "bītum",
+       "hmb": {
+        "id": "hammurabi-litany",
+        "ln": 29
+       }
+      }
+     ]
+    },
+    {
+     "reading": "ar-nu-zi",
+     "say": "arnuzi",
+     "glyphs": [
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "arnu-",
+       "gloss": "to carry, bring (away): arnuzi “he brings” (here: brings the dead for burial)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒌷𒄩𒀜𒌅𒅆𒁁 𒇽 𒌷𒄩𒀜𒋾 𒇽 𒌷𒇻𒌑𒄿𒅀𒀭 𒆪𒅖𒆠 𒁕𒀀𒄿𒄑𒍣 𒈾𒀭 𒀀𒈾 𒆳𒇻𒌑𒄿𒅀 𒁉𒂊𒄷𒋼𒄑𒍣 𒅗𒊒𒌑 𒌋𒈫 𒊕𒁺 𒁉𒌍𒄈 𒆠𒉡𒈾 𒐋 𒊕𒁺 𒉺𒀀𒄿 𒁇𒈾𒀸𒊺𒂊𒀀 𒋗𒉿𒀀𒄿𒂊𒄑𒍣",
+   "l": "If in-Hattusa-itself a-man of-Hatti a-man of-Luwiya anyone steals, and-him to Luwiya he-leads-away, formerly 12 heads they-gave, now 6 heads he-gives, and-to-his-house he-looks.",
+   "i": "If, in Hattusa itself, a man of Hatti steals a man of Luwiya and takes him off to Luwiya, they used to give twelve persons; now he shall give six persons, and he shall be answerable with his house.",
+   "n": "The second half of §19: the same crime the other way round, a Hittite kidnapping a Luwian. Another “formerly … now” reform, halving the penalty. Hrozný’s line 48 ends with the land-name restored as [KUR] Luwiya.",
+   "ln": 19,
+   "col": "I",
+   "line": 47,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Ḫa-at-[tu-ši-pát]",
+     "say": "Ḫattušipat",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu",
+       "rest": true
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši",
+       "rest": true
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "pát",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫattuša",
+       "gloss": "Hattusa, the Hittite capital: Ḫattuši “in Hattusa”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "-pat",
+       "gloss": "itself, just (stressing particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LÚ",
+     "say": "LÚ",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Ḫa-at-ti",
+     "say": "Ḫatti",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫatti",
+       "gloss": "Hatti, the land of the Hittites (and its people)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LÚ",
+     "say": "LÚ",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-",
+       "nl": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "{URU}Lu-ú-i-ia-an",
+     "say": "Lūiyan",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya-",
+       "gloss": "a Luwian (man): Luwiyan (accusative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-iš-ki",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-i-iz-zi",
+     "say": "dāizzi",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tai-/dai-",
+       "gloss": "to steal: dāizzi “he steals”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-an",
+     "say": "nan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "A-NA",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "lg": "akk"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "A-NA",
+       "gloss": "“to, for”, the Akkadian preposition (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, the Akkadian preposition",
+       "hit": null,
+       "akk": "ana",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[{KUR}]Lu-ú-i-ia",
+     "say": "Lūiya",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "det",
+       "tr": "KUR"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu",
+       "rest": true
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya",
+       "gloss": "Luwiya, the Luwian lands of the west and south",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pí-e]-ḫu-te-iz-zi",
+     "say": "pēḫuteizzi",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "pí"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pēḫute-",
+       "gloss": "to lead away, take off (pe- “away” + uwate- “to lead”): pēḫutezzi",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ru-ú",
+     "say": "karū",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka",
+       "nl": true
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karū",
+       "gloss": "formerly, before — opens the code’s “formerly … now” revisions",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "12",
+     "say": "u min",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "num",
+       "tr": "12"
+      },
+      {
+       "s": "𒈫",
+       "sign": "MIN",
+       "role": "num",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "12",
+       "gloss": "twelve (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "hitRead": "12"
+    },
+    {
+     "reading": "SAG.DU",
+     "say": "SAG.DU",
+     "glyphs": [
+      {
+       "s": "𒊕",
+       "sign": "SAG",
+       "role": "log",
+       "tr": "SAG",
+       "lg": "sum",
+       "val": "ḫaršar"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "log",
+       "tr": "DU",
+       "lg": "sum",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "SAG.DU",
+       "gloss": "“head” (SAG “head” + DU), here a person counted as a head (Sumerogram; Hittite ḫaršar)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "SAG.DU",
+       "what": "“head” (SAG “head” + DU), here a person counted as a head",
+       "hit": "ḫaršar",
+       "akk": "qaqqadum",
+       "hmb": {
+        "id": "hammurabi-gap-b",
+        "ln": 94
+       }
+      }
+     ],
+     "hitRead": "ḫaršar"
+    },
+    {
+     "reading": "pí-eš-kir",
+     "say": "peškir",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "pí"
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "phon",
+       "tr": "eš"
+      },
+      {
+       "s": "𒄈",
+       "sign": "GIR2",
+       "role": "phon",
+       "tr": "kir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: peškir “they used to give” (-ški- of repeated action, past tense)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ki-nu-na",
+     "say": "kinuna",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kinuna",
+       "gloss": "now — the new rate after a karū “formerly”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "6",
+     "say": "aš",
+     "glyphs": [
+      {
+       "s": "𒐋",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "6",
+       "u": "CUNEIFORM NUMERIC SIGN SIX DISH"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "6",
+       "gloss": "six (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "6"
+    },
+    {
+     "reading": "SAG.DU",
+     "say": "SAG.DU",
+     "glyphs": [
+      {
+       "s": "𒊕",
+       "sign": "SAG",
+       "role": "log",
+       "tr": "SAG",
+       "lg": "sum",
+       "val": "ḫaršar"
+      },
+      {
+       "s": "𒁺",
+       "sign": "DU",
+       "role": "log",
+       "tr": "DU",
+       "lg": "sum",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "SAG.DU",
+       "gloss": "“head” (SAG “head” + DU), here a person counted as a head (Sumerogram; Hittite ḫaršar)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "SAG.DU",
+       "what": "“head” (SAG “head” + DU), here a person counted as a head",
+       "hit": "ḫaršar",
+       "akk": "qaqqadum",
+       "hmb": {
+        "id": "hammurabi-gap-b",
+        "ln": 94
+       }
+      }
+     ],
+     "hitRead": "ḫaršar"
+    },
+    {
+     "reading": "pa-a-i",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pár-n[a-aš-še-e-a",
+     "say": "parnaššēa",
+     "glyphs": [
+      {
+       "s": "𒁇",
+       "sign": "BAR",
+       "role": "phon",
+       "tr": "pár"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na",
+       "rest": true
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš",
+       "rest": true
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še",
+       "rest": true
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "parn-",
+       "gloss": "house, household (stem of per “house”): parnaššea “and to his house” (-šše “his”, -a “and”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-wa-a-i-]e-iz-zi",
+     "say": "šuwāieizzi",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu",
+       "rest": true
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e",
+       "rest": true
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šuwai-",
+       "gloss": "to look (to): šuwāiezzi, a fuller spelling of šuwāizzi",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴 𒌷𒄩𒀜𒋾 𒅖𒌅 𒆳 𒌷𒇻𒌑𒄿𒅀𒊍 𒇽 𒌷𒄩𒀜𒋾 𒆪𒅖𒆠 𒁕𒀀𒄿𒄑𒍣 𒈾𒀭 𒀀𒈾 𒆳 𒌷𒄩𒀜𒋾 𒌑𒉿𒋼𒄑𒍣 𒅖𒄩𒀸𒅆𒊭𒀭 𒂵𒉈𒌍𒍣 𒉡𒍑𒅆 𒌋𒈫 𒂇 𒆬𒌓 𒉺𒀀𒄿 𒁇𒈾𒀸𒊺𒂊𒀀 𒋗𒉿𒀀𒄿𒄑𒍣",
+   "l": "If a-slave of-Hatti from the-land of-Luwiya a-man of-Hatti [anyone] steals, and-him to the-land of-Hatti he-brings, his-master-but recognizes-him, and-to-him 12 shekels silver he-gives, and-to-his-house he-looks.",
+   "i": "If a man of Hatti steals a Hittite’s slave from the land of Luwiya and brings him to the land of Hatti, and the slave’s owner recognizes him, he shall give him twelve shekels of silver, and he shall be answerable with his house.",
+   "n": "IŠ-TU “from” is an Akkadogram (Akkadian ištu), here doubled by the Hittite ablative ending -az on Luwiya. uwatezzi “he brings (here)”, the opposite of pēḫutezzi “he leads away”.",
+   "ln": 20,
+   "col": "I",
+   "line": 50,
+   "p": true,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR",
+     "say": "ÌR",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Ḫa-at-ti",
+     "say": "Ḫatti",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫatti",
+       "gloss": "Hatti, the land of the Hittites (and its people)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "IŠ-TU",
+     "say": "ištu",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "log",
+       "tr": "IŠ",
+       "lg": "akk"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "log",
+       "tr": "TU",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "IŠ-TU",
+       "gloss": "“from, out of”, Akkadian ištu (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "IŠ-TU",
+       "what": "“from, out of”, Akkadian ištu",
+       "hit": null,
+       "akk": "ištu",
+       "hmb": {
+        "id": "hammurabi-laws-52-65",
+        "ln": 58
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Lu-ú-i-ia-az",
+     "say": "Lūiyaz",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya",
+       "gloss": "Luwiya, the Luwian lands of the west and south: Luwiyaz “from Luwiya” (ablative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "LÚ",
+     "say": "LÚ",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Ḫa-at-ti",
+     "say": "Ḫatti",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫatti",
+       "gloss": "Hatti, the land of the Hittites (and its people)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ku-iš-ki]",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš",
+       "rest": true
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-i-iz-zi",
+     "say": "dāizzi",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tai-/dai-",
+       "gloss": "to steal: dāizzi “he steals”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-an",
+     "say": "nan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na",
+       "nl": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "A-NA",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "lg": "akk"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "A-NA",
+       "gloss": "“to, for”, the Akkadian preposition (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, the Akkadian preposition",
+       "hit": null,
+       "akk": "ana",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Ḫa-at-ti",
+     "say": "Ḫatti",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫatti",
+       "gloss": "Hatti, the land of the Hittites (and its people)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ú-wa-te-iz-zi",
+     "say": "uwateizzi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uwate-",
+       "gloss": "to bring, lead (here): uwatezzi “he brings”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iš-ḫa-aš-ši-ša-an",
+     "say": "išḫaššišan",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "išḫa-",
+       "gloss": "lord, master, owner: išḫaššišan “his master” (-šiš “his”, subject; -šan a particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ga-ne-e]š-zi",
+     "say": "ganešzi",
+     "glyphs": [
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga",
+       "rest": true
+      },
+      {
+       "s": "𒉈",
+       "sign": "NE",
+       "role": "phon",
+       "tr": "ne",
+       "rest": true
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "phon",
+       "tr": "eš",
+       "rest": true
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ganešš-",
+       "gloss": "to recognize, find: ganešzi “he recognizes”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nu-uš-ši",
+     "say": "nušši",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu",
+       "nl": true
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šši",
+       "gloss": "to him (dative, leaning on nu)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "12",
+     "say": "u min",
+     "glyphs": [
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "num",
+       "tr": "12"
+      },
+      {
+       "s": "𒈫",
+       "sign": "MIN",
+       "role": "num",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "12",
+       "gloss": "twelve (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "hitRead": "12"
+    },
+    {
+     "reading": "GÍN",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pár-na-aš-še-e-a",
+     "say": "parnaššēa",
+     "glyphs": [
+      {
+       "s": "𒁇",
+       "sign": "BAR",
+       "role": "phon",
+       "tr": "pár"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "parn-",
+       "gloss": "house, household (stem of per “house”): parnaššea “and to his house” (-šše “his”, -a “and”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-wa-a-[i-i]z-zi",
+     "say": "šuwāizzi",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz",
+       "rest": true
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šuwai-",
+       "gloss": "to look (to): šuwāizzi “he looks”; parnaššea šuwāizzi “he looks to his house for it” — he is answerable with his household",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴 𒇽 𒌷𒇻𒌑𒄿𒌝𒈾𒀸 𒅖𒌅 𒆳 𒌷𒇻𒌑𒄿𒅀𒊍 𒆪𒅖𒆠 𒁕𒀀𒄿𒄑𒍣 𒈾𒀭 𒀀𒈾 𒆳 𒌷𒄩𒀜𒋾 𒌑𒉿𒋼𒄑𒍣 𒅖𒄩𒀸𒅆𒊭𒀭 𒂵𒉈𒌍𒍣 𒉡𒍝 𒀴𒍪𒁁 𒁕𒀀𒄿 𒊬𒉌𒅅𒍣𒅋 𒉡𒅅",
+   "l": "If the-slave of-a-man Luwian from the-land of-Luwiya anyone steals, and-him to the-land of-Hatti he-brings, his-master-but recognizes-him, then-for-himself his-slave-only he-takes; compensation there-is-not.",
+   "i": "If anyone steals the slave of a Luwian from the land of Luwiya and brings him to the land of Hatti, and his owner recognizes him, he shall take back only his slave: there is no compensation.",
+   "n": "A foreign owner gets his slave back, but no fine. šarnikzil “compensation, damages”; NU.GÁL “there is not” is a Sumerogram phrase (NU “not”, GÁL “there is”), read in Hittite as natta ēšzi. Luwiumnaš “Luwian” is the adjective of Luwiya; Hrozný gathered other such -umna- words in his note.",
+   "ln": 21,
+   "col": "I",
+   "line": 53,
+   "p": true,
+   "words": [
+    {
+     "reading": "[ták]-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták",
+       "rest": true
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR",
+     "say": "ÌR",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "LÚ",
+     "say": "LÚ",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "{URU}Lu-ú-i-um-na-aš",
+     "say": "Lūiumnaš",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiumna-",
+       "gloss": "Luwian, of Luwiya: Luwiumnaš (genitive)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "IŠ-TU",
+     "say": "ištu",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "log",
+       "tr": "IŠ",
+       "lg": "akk"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "log",
+       "tr": "TU",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "IŠ-TU",
+       "gloss": "“from, out of”, Akkadian ištu (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "IŠ-TU",
+       "what": "“from, out of”, Akkadian ištu",
+       "hit": null,
+       "akk": "ištu",
+       "hmb": {
+        "id": "hammurabi-laws-52-65",
+        "ln": 58
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Lu-ú-i-ia-az",
+     "say": "Lūiyaz",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya",
+       "gloss": "Luwiya, the Luwian lands of the west and south: Luwiyaz “from Luwiya” (ablative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-iš-k[i",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-i-i]z-zi",
+     "say": "dāizzi",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz",
+       "rest": true
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tai-/dai-",
+       "gloss": "to steal: dāizzi “he steals”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-an",
+     "say": "nan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na",
+       "nl": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "A-NA",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "lg": "akk"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "A-NA",
+       "gloss": "“to, for”, the Akkadian preposition (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, the Akkadian preposition",
+       "hit": null,
+       "akk": "ana",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Ḫa-at-ti",
+     "say": "Ḫatti",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "Ḫa"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Ḫatti",
+       "gloss": "Hatti, the land of the Hittites (and its people)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ú-wa-te-iz-zi",
+     "say": "uwateizzi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uwate-",
+       "gloss": "to bring, lead (here): uwatezzi “he brings”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iš-ḫa-aš-ši-ša-an",
+     "say": "išḫaššišan",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "išḫa-",
+       "gloss": "lord, master, owner: išḫaššišan “his master” (-šiš “his”, subject; -šan a particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ga-ne-e]š-zi",
+     "say": "ganešzi",
+     "glyphs": [
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga",
+       "rest": true
+      },
+      {
+       "s": "𒉈",
+       "sign": "NE",
+       "role": "phon",
+       "tr": "ne",
+       "rest": true
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESH",
+       "role": "phon",
+       "tr": "eš",
+       "rest": true
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ganešš-",
+       "gloss": "to recognize, find: ganešzi “he recognizes”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nu-za",
+     "say": "nuza",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu",
+       "nl": true
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then — the clause-linker",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-za",
+       "gloss": "reflexive particle: the subject acts for himself",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ÌR-ZU-pát",
+     "say": "ÌR-zu-pat",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum",
+       "val": "-šši-"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "log",
+       "tr": "ZU",
+       "lg": "akk",
+       "val": ""
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "comp",
+       "tr": "pát"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "ZU",
+       "gloss": "“his” (the Sumerian possessive -zu, used for Akkadian -šu) (Akkadogram; Hittite -šši-)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      },
+      {
+       "kind": "akk",
+       "form": "-ZU",
+       "what": "“his” (the Sumerian possessive -zu, used for Akkadian -šu)",
+       "hit": "-šši-",
+       "akk": null
+      }
+     ]
+    },
+    {
+     "reading": "da-a-i",
+     "say": "dāi",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dā-",
+       "gloss": "to take: dāi “he takes”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šar-ni-ik-zi-il",
+     "say": "šarnikzil",
+     "glyphs": [
+      {
+       "s": "𒊬",
+       "sign": "SAR",
+       "role": "phon",
+       "tr": "šar"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒅅",
+       "sign": "IG",
+       "role": "phon",
+       "tr": "ik"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      },
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šarnikzel",
+       "gloss": "compensation, damages",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[NU.GÁL]",
+     "say": "NU.GÁL",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "log",
+       "tr": "NU",
+       "lg": "sum",
+       "rest": true,
+       "val": "natta ēšzi"
+      },
+      {
+       "s": "𒅅",
+       "sign": "IG",
+       "role": "log",
+       "tr": "GÁL",
+       "lg": "sum",
+       "rest": true,
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "NU.GÁL",
+       "gloss": "“there is not” (NU “not” + GÁL “there is”) (Sumerogram; Hittite natta ēšzi)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "NU.GÁL",
+       "what": "“there is not” (NU “not” + GÁL “there is”)",
+       "hit": "natta ēšzi",
+       "akk": null
+      }
+     ],
+     "hitRead": "natta ēšzi"
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴𒀸 𒄷𒌋𒉿𒄿 𒈾𒀭 𒂕𒉺 𒆪𒅖𒆠 𒌑𒉿𒋼𒄑𒍣 𒁖𒆪 𒈠𒀭𒉌𒅔𒆪𒉿𒀭 𒂊𒅁𒍣 𒉡𒍑𒅆 𒋢𒂊𒁍𒍑 𒉺𒀀𒄿 𒁖𒆪 𒆠𒂊𒄑 𒀀𒇉𒊍 𒈫 𒂇 𒆬𒌓 𒉺𒀀𒄿",
+   "l": "If a-slave runs-away, and-him back anyone brings: if nearby he-seizes, and-to-him shoes he-gives; if on-this-side of-the-river, 2 [shekels silver he-gives];",
+   "i": "If a slave runs away and someone brings him back: if he caught him nearby, he shall give him a pair of shoes; if on this side of the river, he shall give two shekels of silver;",
+   "n": "The reward for catching a runaway grows with the distance: shoes for a near catch, silver beyond. {KUŠ}E.SIR “shoes”: KUŠ “leather” is a determinative. ÍD “river” is one word-sign written with two signs (A “water” + ENGUR); Hrozný read it as Akkadian NÂRU. The river is probably the Halys (Kızılırmak), which bends round the Hittite heartland.",
+   "ln": 22,
+   "col": "I",
+   "line": 56,
+   "p": true,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR-aš",
+     "say": "ÌR-aš",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "comp",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram) · -aš nominative or genitive ending",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "ḫu-u-wa-i",
+     "say": "ḫūwai",
+     "glyphs": [
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫuwai-",
+       "gloss": "to run, run away, flee: ḫūwai “he runs away”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-an",
+     "say": "nan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "EGIR-pa",
+     "say": "EGIR-pa",
+     "glyphs": [
+      {
+       "s": "𒂕",
+       "sign": "EGIR",
+       "role": "log",
+       "tr": "EGIR",
+       "lg": "sum",
+       "val": "āppa"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "comp",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "EGIR",
+       "gloss": "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -pa (Hittite ending)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "EGIR",
+       "what": "back, behind, after (EGIR-pa = Hittite āppa “back”)",
+       "hit": "āppa",
+       "akk": "warki",
+       "hmb": {
+        "id": "hammurabi-laws-26-41",
+        "ln": 27
+       }
+      }
+     ],
+     "hitRead": "āppa"
+    },
+    {
+     "reading": "ku-iš-ki",
+     "say": "kuiški",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuiški",
+       "gloss": "anyone, someone (kui- “who” + -ki “-ever”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ú-wa-te-iz-zi",
+     "say": "uwateizzi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uwate-",
+       "gloss": "to bring, lead (here): uwatezzi “he brings”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tá[k-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták",
+       "rest": true
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-an-ni-in-ku-wa-an]",
+     "say": "manninkuwan",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma",
+       "rest": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an",
+       "rest": true
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni",
+       "rest": true
+      },
+      {
+       "s": "𒅔",
+       "sign": "IN",
+       "role": "phon",
+       "tr": "in",
+       "rest": true
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa",
+       "rest": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manninkuwan",
+       "gloss": "near, nearby",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-ip-zi",
+     "say": "eipzi",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e",
+       "nl": true
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ep-",
+       "gloss": "to take, seize: ēpzi “he seizes”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "nu-[u]š-ši",
+     "say": "nušši",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš",
+       "rest": true
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šši",
+       "gloss": "to him (dative, leaning on nu)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{KUŠ}E.SIR-uš",
+     "say": "E.SIR-uš",
+     "glyphs": [
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "det",
+       "tr": "KUŠ"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "log",
+       "tr": "E",
+       "lg": "sum"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "log",
+       "tr": "SIR",
+       "lg": "sum"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "comp",
+       "tr": "uš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "E.SIR",
+       "gloss": "shoe(s), sandal(s) (Sumerian e-sír; KUŠ “leather” is its determinative) (Sumerogram) · -uš nominative or accusative plural ending",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "E.SIR",
+       "what": "shoe(s), sandal(s) (Sumerian e-sír; KUŠ “leather” is its determinative)",
+       "hit": null,
+       "akk": "šēnum"
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ki-e-iz",
+     "say": "kēiz",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kēz",
+       "gloss": "on this side (from ka- “this”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÍD-[a]z",
+     "say": "ÍD-az",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "ÍD",
+       "lg": "sum",
+       "val": "ḫapa-"
+      },
+      {
+       "s": "𒇉",
+       "sign": "ENGUR",
+       "role": "log",
+       "tr": "",
+       "lg": "sum",
+       "val": ""
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "comp",
+       "tr": "az",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÍD",
+       "gloss": "river (one word-sign of two signs, A “water” + ENGUR) (Sumerogram; Hittite ḫapa-) · -az ablative ending",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÍD",
+       "what": "river (one word-sign of two signs, A “water” + ENGUR)",
+       "hit": "ḫapa-",
+       "akk": "nārum",
+       "hmb": {
+        "id": "hammurabi-epilogue-3",
+        "ln": 5
+       }
+      }
+     ]
+    },
+    {
+     "reading": "2",
+     "say": "min",
+     "glyphs": [
+      {
+       "s": "𒈫",
+       "sign": "MIN",
+       "role": "num",
+       "tr": "2"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "2",
+       "gloss": "two (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "2"
+    },
+    {
+     "reading": "[GÍN",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum",
+       "rest": true
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i]",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒂊𒁲 𒀀𒇉𒊍 𒉡𒍑𒅆 𒐈 𒂇 𒆬𒌓 𒉺𒀀𒄿",
+   "l": "if beyond the-river, and-to-him 3 shekels silver [he-gives].",
+   "i": "if beyond the river, he shall give him three shekels of silver.",
+   "ln": 22,
+   "col": "I",
+   "line": 58,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-di",
+     "say": "edi",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "di"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "edi",
+       "gloss": "on that side, beyond",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÍD-az",
+     "say": "ÍD-az",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "ÍD",
+       "lg": "sum",
+       "val": "ḫapa-"
+      },
+      {
+       "s": "𒇉",
+       "sign": "ENGUR",
+       "role": "log",
+       "tr": "",
+       "lg": "sum",
+       "val": ""
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "comp",
+       "tr": "az"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÍD",
+       "gloss": "river (one word-sign of two signs, A “water” + ENGUR) (Sumerogram; Hittite ḫapa-) · -az ablative ending",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÍD",
+       "what": "river (one word-sign of two signs, A “water” + ENGUR)",
+       "hit": "ḫapa-",
+       "akk": "nārum",
+       "hmb": {
+        "id": "hammurabi-epilogue-3",
+        "ln": 5
+       }
+      }
+     ]
+    },
+    {
+     "reading": "nu-uš-ši",
+     "say": "nušši",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šši",
+       "gloss": "to him (dative, leaning on nu)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "3",
+     "say": "eš",
+     "glyphs": [
+      {
+       "s": "𒐈",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "3",
+       "u": "CUNEIFORM NUMERIC SIGN THREE DISH"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "3",
+       "gloss": "three (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "3"
+    },
+    {
+     "reading": "GÍN",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum"
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[pa-a-i]",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴𒅖 𒄷𒌋𒉿𒄿 𒈾𒀸 𒀀𒈾 𒆳 𒌷𒇻𒌑𒄿𒅀 𒉺𒄑𒍣 𒆪𒄿𒊭𒀭 𒂕𒉺 𒌑𒉿𒋼𒄑𒍣 𒉡𒍑𒊺 𒐋 𒂇 𒆬𒌓 𒉺𒀀𒄿",
+   "l": "If a-slave runs-away and-[he to] the-land of-Luwiya goes, whoever-him back brings, and-to-him 6 shekels silver he-gives.",
+   "i": "If a slave runs away and goes to the land of Luwiya, whoever brings him back shall be given six shekels of silver.",
+   "ln": 23,
+   "col": "I",
+   "line": 59,
+   "p": true,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR-iš",
+     "say": "ÌR-iš",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "comp",
+       "tr": "iš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram) · -iš nominative ending",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "ḫu-u-wa-i",
+     "say": "ḫūwai",
+     "glyphs": [
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫuwai-",
+       "gloss": "to run, run away, flee: ḫūwai “he runs away”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-[aš",
+     "say": "naš",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then — the clause-linker; -aš “he” leans on it: naš “and he”",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-aš",
+       "gloss": "he, she (subject, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "A-NA]",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "log",
+       "tr": "A",
+       "lg": "akk",
+       "rest": true
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "log",
+       "tr": "NA",
+       "lg": "akk",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "A-NA",
+       "gloss": "“to, for”, the Akkadian preposition (Akkadogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "A-NA",
+       "what": "“to, for”, the Akkadian preposition",
+       "hit": null,
+       "akk": "ana",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KUR",
+     "say": "KUR",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utne"
+    },
+    {
+     "reading": "{URU}Lu-ú-i-[ia]",
+     "say": "Lūiya",
+     "glyphs": [
+      {
+       "s": "𒌷",
+       "sign": "URU",
+       "role": "det",
+       "tr": "URU"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "Lu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Luwiya",
+       "gloss": "Luwiya, the Luwian lands of the west and south",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pa-iz-zi",
+     "say": "paizzi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to go: paizzi “he goes”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-i-ša-an",
+     "say": "kuišan",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kui-",
+       "gloss": "who, whoever: kuiš “who(ever)”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "EGIR-pa",
+     "say": "EGIR-pa",
+     "glyphs": [
+      {
+       "s": "𒂕",
+       "sign": "EGIR",
+       "role": "log",
+       "tr": "EGIR",
+       "lg": "sum",
+       "val": "āppa"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "comp",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "EGIR",
+       "gloss": "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -pa (Hittite ending)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "EGIR",
+       "what": "back, behind, after (EGIR-pa = Hittite āppa “back”)",
+       "hit": "āppa",
+       "akk": "warki",
+       "hmb": {
+        "id": "hammurabi-laws-26-41",
+        "ln": 27
+       }
+      }
+     ],
+     "hitRead": "āppa"
+    },
+    {
+     "reading": "ú-wa-te-iz-[z]i",
+     "say": "uwateizzi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú",
+       "nl": true
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uwate-",
+       "gloss": "to bring, lead (here): uwatezzi “he brings”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "nu-uš-še",
+     "say": "nušše",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "lemma": "-šše",
+       "gloss": "to him (dative; an older spelling of -šši)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "6",
+     "say": "aš",
+     "glyphs": [
+      {
+       "s": "𒐋",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "6",
+       "u": "CUNEIFORM NUMERIC SIGN SIX DISH"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "6",
+       "gloss": "six (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "6"
+    },
+    {
+     "reading": "GÍ[N",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BAB]BAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum",
+       "rest": true
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴𒅖 𒄷𒌋𒉿𒄿 𒈾𒀸 𒆪𒊒𒊑𒄿 𒆳𒂊 𒉺𒄑𒍣 𒆪𒄿𒊭𒀭 𒂕𒉺𒈠 𒌑𒉿𒋼𒄑𒍣 𒈾𒀭𒍝𒀭 𒀀𒉺𒀀𒀸𒁁 𒁕𒀀𒄿",
+   "l": "If a-slave runs-away and-he to-an-enemy land goes, whoever-him [back-but] brings, then-him-for-himself that-one-himself takes.",
+   "i": "If a slave runs away and goes to an enemy land, whoever brings him back may keep him for himself.",
+   "n": "A slave who reached an enemy country was as good as lost; so the finder keeps him. kururi “hostile, enemy” (kurur- “hostility”).",
+   "ln": 23,
+   "col": "I",
+   "line": 60,
+   "words": [
+    {
+     "reading": "ták-[ku]",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR-iš",
+     "say": "ÌR-iš",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "comp",
+       "tr": "iš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram) · -iš nominative ending",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "ḫu-u-wa-i",
+     "say": "ḫūwai",
+     "glyphs": [
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫuwai-",
+       "gloss": "to run, run away, flee: ḫūwai “he runs away”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-aš",
+     "say": "naš",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na",
+       "nl": true
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then — the clause-linker; -aš “he” leans on it: naš “and he”",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "-aš",
+       "gloss": "he, she (subject, leaning on nu)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ku-ru-ri-i",
+     "say": "kururī",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kurur-",
+       "gloss": "hostility, enemy: kururi “hostile” (dative-locative with KUR-e “to a land”)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "KUR-e",
+     "say": "KUR-e",
+     "glyphs": [
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "KUR",
+       "lg": "sum",
+       "val": "utne"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "comp",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KUR",
+       "gloss": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne) · -e dative-locative ending",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KUR",
+       "what": "land, country (the sign is a picture of hills)",
+       "hit": "utne",
+       "akk": "mātum",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 1
+       }
+      }
+     ],
+     "hitRead": "utnē"
+    },
+    {
+     "reading": "pa-iz-z[i",
+     "say": "paizzi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to go: paizzi “he goes”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "k]u-i-š[a]-an",
+     "say": "kuišan",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša",
+       "rest": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kui-",
+       "gloss": "who, whoever: kuiš “who(ever)”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (object)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "EGI[R-pa-ma]",
+     "say": "EGIR-pama",
+     "glyphs": [
+      {
+       "s": "𒂕",
+       "sign": "EGIR",
+       "role": "log",
+       "tr": "EGIR",
+       "lg": "sum",
+       "rest": true,
+       "val": "āppa"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "comp",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "comp",
+       "tr": "ma",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "EGIR",
+       "gloss": "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -ma (Hittite ending)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "EGIR",
+       "what": "back, behind, after (EGIR-pa = Hittite āppa “back”)",
+       "hit": "āppa",
+       "akk": "warki",
+       "hmb": {
+        "id": "hammurabi-laws-26-41",
+        "ln": 27
+       }
+      }
+     ],
+     "hitRead": "āppama"
+    },
+    {
+     "reading": "ú-wa-te-iz-zi",
+     "say": "uwateizzi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú"
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uwate-",
+       "gloss": "to bring, lead (here): uwatezzi “he brings”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-an-za-an",
+     "say": "nanzan",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na",
+       "nl": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nu",
+       "gloss": "and, then",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "-za",
+       "gloss": "for himself (reflexive particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "-an",
+       "gloss": "him (repeated)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-pa-a-aš-pát",
+     "say": "apāšpat",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "pát"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "apa-",
+       "gloss": "that one, he: apāš (nominative)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "-pat",
+       "gloss": "just, himself (stressing particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[da]-a-[i]",
+     "say": "dāi",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dā-",
+       "gloss": "to take: dāi “he takes”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𒁖𒆪 𒀴𒅖 𒈾𒀸𒈠 𒊩𒆳𒀸 𒄷𒌋𒉿𒄿 𒅖𒄩𒀸𒅆𒊭𒀭 𒆪𒂊𒂖 𒄩𒀸𒅆𒄿 𒌑𒂊𒈪𒅀𒍣 𒇽𒈾𒀸 𒆪𒍑𒊭𒀭 𒊭 𒈬𒁹𒄰 𒆬𒌓 𒉺𒀀𒄿 𒊩𒊭𒈠 𒆪𒍑𒊭𒀭 𒊭 𒈬𒁹𒄰 𒐏 𒂇 𒆬𒌓 𒉺𒀀𒄿",
+   "l": "If a-slave or a-slave-woman [runs-away], his-master [at-whose hearth] finds-him, of-a-man the-wage of 1 year … [silver he-gives]; of-a-woman-but the-wage [of 1 year], 40 shekels [silver he-gives].",
+   "i": "If a male or female slave runs away, the one at whose hearth the owner finds him shall pay a man’s wages for one year in silver, or for a woman, a year’s wages of forty shekels of silver.",
+   "n": "Sheltering a runaway costs a year’s wages for the slave’s lost work. The man’s figure is lost in the break (Hrozný left it blank); the woman’s is forty shekels. ŠA MU.1.KAM “of one year”: ŠA “of” is Akkadian, MU “year” Sumerian, and KAM marks the number. ḫašši “at the hearth”, i.e. in the household.",
+   "ln": 24,
+   "col": "I",
+   "line": 63,
+   "p": true,
+   "words": [
+    {
+     "reading": "ták-ku",
+     "say": "takku",
+     "glyphs": [
+      {
+       "s": "𒁖",
+       "sign": "DAG",
+       "role": "phon",
+       "tr": "ták"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "takku",
+       "gloss": "if — the word that opens every Hittite law",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ÌR-iš",
+     "say": "ÌR-iš",
+     "glyphs": [
+      {
+       "s": "𒀴",
+       "sign": "ARAD",
+       "role": "log",
+       "tr": "ÌR",
+       "lg": "sum"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "comp",
+       "tr": "iš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ÌR",
+       "gloss": "male slave (Sumerogram) · -iš nominative ending",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "ÌR",
+       "what": "male slave",
+       "hit": null,
+       "akk": "wardum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "na-aš-ma",
+     "say": "našma",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "našma",
+       "gloss": "or",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "GÉME-aš",
+     "say": "GÉME-aš",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "log",
+       "tr": "GÉME",
+       "lg": "sum"
+      },
+      {
+       "s": "𒆳",
+       "sign": "KUR",
+       "role": "log",
+       "tr": "",
+       "lg": "sum"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "comp",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÉME",
+       "gloss": "female slave, written MUNUS “woman” + KUR “mountain land” (Sumerogram) · -aš nominative or genitive ending",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÉME",
+       "what": "female slave, written MUNUS “woman” + KUR “mountain land”",
+       "hit": null,
+       "akk": "amtum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 7
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[ḫu-u-wa-i",
+     "say": "ḫūwai",
+     "glyphs": [
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu",
+       "rest": true
+      },
+      {
+       "s": "𒌋",
+       "sign": "U",
+       "role": "phon",
+       "tr": "u",
+       "rest": true
+      },
+      {
+       "s": "𒉿",
+       "sign": "PI",
+       "role": "phon",
+       "tr": "wa",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫuwai-",
+       "gloss": "to run, run away, flee: ḫūwai “he runs away”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i]š-ḫa-aš-ši-š[a-an]",
+     "say": "išḫaššišan",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš",
+       "rest": true
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša",
+       "rest": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "išḫa-",
+       "gloss": "lord, master, owner: išḫaššišan “his master” (-šiš “his”, subject; -šan a particle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ku-e-el",
+     "say": "kuel",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒂖",
+       "sign": "EL",
+       "role": "phon",
+       "tr": "el"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kui-",
+       "gloss": "who, which: kuēl “whose” (genitive)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫa-aš-ši-i]",
+     "say": "ḫaššī",
+     "glyphs": [
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "phon",
+       "tr": "aš"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫašša-",
+       "gloss": "hearth: ḫašši “at the hearth”, in the household",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ú-e-mi-ia-zi",
+     "say": "uemiyazi",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "ú",
+       "nl": true
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wemiya-",
+       "gloss": "to find: wemiyazi “he finds”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "LÚ-na-aš",
+     "say": "LÚ-naš",
+     "glyphs": [
+      {
+       "s": "𒇽",
+       "sign": "LU2",
+       "role": "log",
+       "tr": "LÚ",
+       "lg": "sum",
+       "val": "pišna-"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "comp",
+       "tr": "na"
+      },
+      {
+       "s": "𒀸",
+       "sign": "ASH",
+       "role": "comp",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "LÚ",
+       "gloss": "man, male person (Sumerogram; Hittite pišna-) · -aš nominative or genitive ending",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "LÚ",
+       "what": "man, male person",
+       "hit": "pišna-",
+       "akk": "awīlum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 1
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[ku-u]š-š[a-a]n",
+     "say": "kuššan",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku",
+       "rest": true
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš",
+       "rest": true
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša",
+       "rest": true
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuššan",
+       "gloss": "wage, fee, hire",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ŠA",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "log",
+       "tr": "ŠA",
+       "lg": "akk"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ŠA",
+       "gloss": "“of”, Akkadian ša (Akkadogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "MU.1.[KAM",
+     "say": "MU diš KAM",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "log",
+       "tr": "MU",
+       "lg": "sum",
+       "val": "wett-"
+      },
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "1"
+      },
+      {
+       "s": "𒄰",
+       "sign": "KAM",
+       "role": "log",
+       "tr": "KAM",
+       "lg": "sum",
+       "rest": true,
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "MU.1.KAM",
+       "gloss": "one year (MU “year”, 1, KAM marking the number) (Sumerogram; Hittite wett-)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MU.1.KAM",
+       "what": "one year (MU “year”, 1, KAM marking the number)",
+       "hit": "wett-",
+       "akk": "šattum",
+       "hmb": {
+        "id": "hammurabi-laws-26-41",
+        "ln": 30
+       }
+      }
+     ]
+    },
+    {
+     "reading": "KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum",
+       "rest": true
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i]",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "M[UNUS-š]a-ma",
+     "say": "MUNUS-šama",
+     "glyphs": [
+      {
+       "s": "𒊩",
+       "sign": "SAL",
+       "role": "log",
+       "tr": "MUNUS",
+       "lg": "sum",
+       "rest": true,
+       "nl": true
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "comp",
+       "tr": "ša",
+       "rest": true
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "comp",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "MUNUS",
+       "gloss": "woman (Sumerogram) · -ma (Hittite ending)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MUNUS",
+       "what": "woman",
+       "hit": null,
+       "akk": "sinništum"
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ku-uš-ša-an",
+     "say": "kuššan",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒍑",
+       "sign": "USH",
+       "role": "phon",
+       "tr": "uš"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kuššan",
+       "gloss": "wage, fee, hire",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "Š[A",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "log",
+       "tr": "ŠA",
+       "lg": "akk",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ŠA",
+       "gloss": "“of”, Akkadian ša (Akkadogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "akk",
+       "form": "ŠA",
+       "what": "“of”, Akkadian ša",
+       "hit": null,
+       "akk": "ša",
+       "hmb": {
+        "id": "hammurabi-prologue",
+        "ln": 8
+       }
+      }
+     ]
+    },
+    {
+     "reading": "MU.1.KAM]",
+     "say": "MU diš KAM",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "log",
+       "tr": "MU",
+       "lg": "sum",
+       "rest": true,
+       "val": "wett-"
+      },
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "num",
+       "tr": "1",
+       "rest": true
+      },
+      {
+       "s": "𒄰",
+       "sign": "KAM",
+       "role": "log",
+       "tr": "KAM",
+       "lg": "sum",
+       "rest": true,
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "MU.1.KAM",
+       "gloss": "one year (MU “year”, 1, KAM marking the number) (Sumerogram; Hittite wett-)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "MU.1.KAM",
+       "what": "one year (MU “year”, 1, KAM marking the number)",
+       "hit": "wett-",
+       "akk": "šattum",
+       "hmb": {
+        "id": "hammurabi-laws-26-41",
+        "ln": 30
+       }
+      }
+     ]
+    },
+    {
+     "reading": "40",
+     "say": "nimin",
+     "glyphs": [
+      {
+       "s": "𒐏",
+       "sign": "U",
+       "role": "num",
+       "tr": "40",
+       "u": "CUNEIFORM NUMERIC SIGN FOUR U"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "40",
+       "gloss": "forty (numbers are said by their Sumerian sign-names)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "hitRead": "40"
+    },
+    {
+     "reading": "GÍN",
+     "say": "GÍN",
+     "glyphs": [
+      {
+       "s": "𒂇",
+       "sign": "GIN2",
+       "role": "log",
+       "tr": "GÍN",
+       "lg": "sum"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "GÍN",
+       "gloss": "shekel (Sumerogram)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "GÍN",
+       "what": "shekel",
+       "hit": null,
+       "akk": "šiqlum",
+       "hmb": {
+        "id": "hammurabi-laws-11-25",
+        "ln": 17
+       }
+      }
+     ]
+    },
+    {
+     "reading": "[KÙ.BABBAR",
+     "say": "KÙ.BABBAR",
+     "glyphs": [
+      {
+       "s": "𒆬",
+       "sign": "KU3",
+       "role": "log",
+       "tr": "KÙ",
+       "lg": "sum",
+       "rest": true
+      },
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "log",
+       "tr": "BABBAR",
+       "lg": "sum",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "KÙ.BABBAR",
+       "gloss": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "xr": [
+      {
+       "kind": "sum",
+       "form": "KÙ.BABBAR",
+       "what": "silver: KÙ “precious metal” + BABBAR “white”",
+       "hit": null,
+       "akk": "kaspum",
+       "hmb": {
+        "id": "hammurabi-laws-1-10",
+        "ln": 4
+       }
+      }
+     ]
+    },
+    {
+     "reading": "pa-a-i]",
+     "say": "pāi",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pai-",
+       "gloss": "to give: pāi “he gives”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": {
+  "-an": "him (object, leaning on nu)",
+  "-aš": "he, she (subject, leaning on nu)",
+  "-pat": "itself, just (stressing particle)",
+  "-za": "reflexive particle: the subject acts for himself",
+  "-šše": "to him (dative; an older spelling of -šši)",
+  "-šši": "to him (dative, leaning on nu)",
+  "12": "twelve (numbers are said by their Sumerian sign-names)",
+  "2": "two (numbers are said by their Sumerian sign-names)",
+  "3": "three (numbers are said by their Sumerian sign-names)",
+  "40": "forty (numbers are said by their Sumerian sign-names)",
+  "5": "five (numbers are said by their Sumerian sign-names)",
+  "6": "six (numbers are said by their Sumerian sign-names)",
+  "A-NA": "“to, for”, the Akkadian preposition (Akkadogram)",
+  "Arzawa": "Arzawa, the great kingdom of western Anatolia",
+  "E.SIR": "shoe(s), sandal(s) (Sumerian e-sír; KUŠ “leather” is its determinative) (Sumerogram) · -uš nominative or accusative plural ending",
+  "EGIR": "back, behind, after (EGIR-pa = Hittite āppa “back”) (Sumerogram; Hittite āppa) · -pa (Hittite ending)",
+  "GÉME": "female slave, written MUNUS “woman” + KUR “mountain land” (Sumerogram) · -aš nominative or genitive ending",
+  "GÍN": "shekel (Sumerogram)",
+  "ITU.10.KAM": "the tenth month (ITU “month”, 10, KAM marking an ordinal) (Sumerogram)",
+  "IŠ-TU": "“from, out of”, Akkadian ištu (Akkadogram)",
+  "KUR": "land, country (the sign is a picture of hills) (Sumerogram; Hittite utne)",
+  "KÙ.BABBAR": "silver: KÙ “precious metal” + BABBAR “white” (Sumerogram)",
+  "Luwiumna-": "Luwian, of Luwiya: Luwiumnaš (genitive)",
+  "Luwiya": "Luwiya, the Luwian lands of the west and south: Luwiyaz “from Luwiya” (ablative)",
+  "Luwiya-": "a Luwian (man): Luwiyan (accusative)",
+  "LÚ": "man, male person (Sumerogram; Hittite pišna-) · -ku (Hittite ending)",
+  "LÚ.U₁₉.LU": "a human being: LÚ “man” + U₁₉.LU “person” (Sumerogram; Hittite antuḫša-) · -an accusative ending",
+  "MU.1.KAM": "one year (MU “year”, 1, KAM marking the number) (Sumerogram; Hittite wett-)",
+  "MUNUS": "woman (Sumerogram) · -ku (Hittite ending)",
+  "NU.GÁL": "“there is not” (NU “not” + GÁL “there is”) (Sumerogram; Hittite natta ēšzi)",
+  "SAG.DU": "“head” (SAG “head” + DU), here a person counted as a head (Sumerogram; Hittite ḫaršar)",
+  "ZU": "“his” (the Sumerian possessive -zu, used for Akkadian -šu) (Akkadogram; Hittite -šši-)",
+  "apa-": "that one, he: apāš (nominative)",
+  "arnu-": "to carry, bring (away): arnuzi “he brings” (here: brings the dead for burial)",
+  "dā-": "to take: dāi “he takes”",
+  "edi": "on that side, beyond",
+  "ep-": "to take, seize: ēpzi “he seizes”",
+  "ganešš-": "to recognize, find: ganešzi “he recognizes”",
+  "išḫa-": "lord, master, owner: išḫaššišan “his master” (-šiš “his”, subject; -šan a particle)",
+  "karū": "formerly, before — opens the code’s “formerly … now” revisions",
+  "kinuna": "now — the new rate after a karū “formerly”",
+  "kui-": "who, whoever: kuiš “who(ever)”",
+  "kuiški": "anyone, someone (kui- “who” + -ki “-ever”)",
+  "kurur-": "hostility, enemy: kururi “hostile” (dative-locative with KUR-e “to a land”)",
+  "kuššan": "wage, fee, hire",
+  "kēz": "on this side (from ka- “this”)",
+  "manninkuwan": "near, nearby",
+  "našma": "or",
+  "nu": "and, then",
+  "pai-": "to give: pāi “he gives”",
+  "parn-": "house, household (stem of per “house”): parnaššea “and to his house” (-šše “his”, -a “and”)",
+  "peššiya-": "to throw, cast out: peššiyazi “he casts out” (here: makes her miscarry)",
+  "pēḫute-": "to lead away, take off (pe- “away” + uwate- “to lead”): pēḫutezzi",
+  "tai-/dai-": "to steal: tāizzi “he steals”",
+  "takku": "if — the word that opens every Hittite law",
+  "uwate-": "to bring, lead (here): uwatezzi “he brings”",
+  "wemiya-": "to find: wemiyazi “he finds”",
+  "É": "house (Sumerogram; Hittite per/parn-)",
+  "ÌR": "male slave (Sumerogram)",
+  "ÍD": "river (one word-sign of two signs, A “water” + ENGUR) (Sumerogram; Hittite ḫapa-) · -az ablative ending",
+  "ŠA": "“of”, Akkadian ša (Akkadogram)",
+  "šarnikzel": "compensation, damages",
+  "šarḫuwant-": "unborn child, “fruit” of the womb: šarḫuwandušsuš “her fruit” (-šuš “her”, accusative plural)",
+  "šuwai-": "to look (to): šuwāiezzi, a fuller spelling of šuwāizzi",
+  "Ḫatti": "Hatti, the land of the Hittites (and its people)",
+  "Ḫattuša": "Hattusa, the Hittite capital: Ḫattušaz “from Hattusa” (ablative)",
+  "ḫašša-": "hearth: ḫašši “at the hearth”, in the household",
+  "ḫuwai-": "to run, run away, flee: ḫūwai “he runs away”"
+ }
+}

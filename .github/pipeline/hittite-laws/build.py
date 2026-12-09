@@ -48,6 +48,12 @@ VALUES = {
 VALUES.update({'ba': 'BA', 'bi': 'BI', 'be': 'BI', 'pe': 'BI', 'bu': 'BU', 'da': 'DA', 'de': 'DI', 'di': 'DI', 'du': 'DU', 'ga': 'GA', 'ge': 'KI', 'gi': 'GI', 'gu': 'GU', 'ḫe': 'HI', 'ke': 'KI', 'le': 'LI', 'lu': 'LU', 'mu': 'MU', 'ne': 'NE', 're': 'RI', 'ru': 'RU', 'še': 'SHE', 'te': 'TE', 'ti': 'TI', 'tu': 'TU', 'ze': 'ZI', 'zu': 'ZU', 'su': 'SU', 'sa': 'SA', 'si': 'SI', 'we': 'PI', 'wu': 'PI', 'ia': 'IA', 'eḫ': 'AH', 'iḫ': 'AH', 'ak': 'AK', 'ek': 'IG', 'ik': 'IG', 'uk': 'UG', 'el': 'EL', 'il': 'IL', 'am': 'AM', 'em': 'IM', 'im': 'IM', 'ab': 'AB', 'ep': 'IB', 'ip': 'IB', 'ib': 'IB', 'up': 'UB', 'ub': 'UB', 'er': 'IR', 'ad': 'AD', 'et': 'A2', 'id': 'A2', 'ud': 'UD', 'ez': 'GISH', 'is': 'GISH', 'es': 'GISH', 'az': 'AZ', 'as': 'AZ', 'kal': 'KAL', 'gal': 'GAL', 'ḫar': 'HAR', 'ḫal': 'HAL', 'mar': 'MAR', 'nam': 'NAM', 'tim': 'TIM', 'kur': 'KUR', 'pal': 'BAL', 'šal': 'SAL', 'lam': 'LAM', 'lum': 'LUM', 'maš': 'MASH', 'tág': 'TAG', 'zum': 'ZUM', 'gul': 'GUL', 'kul': 'KUL', 'dim': 'DIM', 'kiš': 'KISH', 'pur': 'BUR', 'tal': 'RI', 'šir': 'SHIR', 'ḫur': 'HAR', 'mur': 'HAR', 'tar': 'TAR', 'ták': 'DAG', 'pír': 'UD', 'tan': 'KAL', 'dan': 'KAL', 'šum': 'TAG', 'par': 'BAR', 'pár': 'BAR', 'kap': 'KAB', 'gab': 'GABA', 'uš': 'USH', 'eš': 'ESH', 'iš': 'ISH', 'aš': 'ASH'})
 
 
+COMPOUND = {'GÉME': [('SAL', 'GÉME'), ('KUR', '')], 'ÍD': [('A', 'ÍD'), ('ENGUR', '')]}
+for _k, _v in list(VALUES.items()):          # Akkadograms are written in capitals: IŠ-TU, A-NA
+    VALUES.setdefault(_k.upper(), _v)
+VALUES.update({'GÁL': 'IG', 'SIR': 'BU', 'KUŠ': 'SU', 'EGIR': 'EGIR', 'MU': 'MU', 'NU': 'NU'})
+
+
 def die(*a):
     print('REFUSED:', *a); sys.exit(1)
 
@@ -117,9 +123,11 @@ def parse(r, S, where):
             continue
         if v == 'ME' and glyphs and glyphs[-1]['role'] == 'num':   # 1 ME = one hundred
             glyphs.append({'sign': 'ME', 'role': 'num', 'tr': 'ME', **({'rest': True} if rest else {})}); continue
-        if v == 'GÉME':      # MUNUS.KUR, two signs, one word-sign
-            glyphs.append({'sign': 'SAL', 'role': 'log', 'lg': 'sum', 'tr': 'GÉME'})
-            glyphs.append({'sign': 'KUR', 'role': 'log', 'lg': 'sum', 'tr': ''})
+        if v in COMPOUND:    # one word-sign written with two signs (GÉME = MUNUS.KUR, ÍD = A.ENGUR)
+            for k_, (key_, tr_) in enumerate(COMPOUND[v]):
+                g = {'sign': key_, 'role': 'log', 'lg': 'sum', 'tr': tr_}
+                if rest: g['rest'] = True
+                glyphs.append(g)
             continue
         key = VALUES.get(v)
         if not key and not v.isupper():       # a proper name's capital: Ḫa-at-ti
@@ -159,6 +167,10 @@ HIT_WORDS = {
     "SAG.DU": "ḫaršar",             # head (= person), nom.-acc.
     "ellam": "arawan",              # free (person), acc.
     "A.ŠÀ": "kuera",                # field, nom.-acc.
+    "EGIR-pa": "āppa", "EGIR-pama": "āppama",   # back
+    "KUR-e": "utnē",                # land, dat.-loc.
+    "NU.GÁL": "natta ēšzi",         # there is not
+    "SIG₅-attari": "lazziyattari", "SIG₅-attarima": "lazziyattarima",   # gets well
 }
 
 

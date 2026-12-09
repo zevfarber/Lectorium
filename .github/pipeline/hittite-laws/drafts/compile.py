@@ -49,16 +49,17 @@ def plain(v):
 
 
 def join_syll(sylls):
-    out = ''
+    out, prev = '', ''
     for s in sylls:
         s = plain(s)
+        cv_i, prev = len(prev) >= 2 and prev.endswith('i'), s
         if not out:
             out = s; continue
         last = out[-1]
         base = {'ā': 'a', 'ē': 'e', 'ī': 'i', 'ū': 'u'}.get(last, last)
-        if s == 'e' and base == 'i' and len(out) > 1:             # pí-e-di = pēdi
+        if s == 'e' and base == 'i' and cv_i:             # pí-e-di = pēdi
             out = out[:-1] + 'ē'
-        elif s[0] == 'e' and base == 'i' and len(out) > 1 and out[-2] not in 'aeiuāēīū':   # pí-eš, ki-eš = peš, keš
+        elif s[0] == 'e' and base == 'i' and cv_i and out[-2:-1] not in ('a', 'e', 'i', 'u', 'ā', 'ē', 'ī', 'ū'):   # pí-eš, ki-eš = peš, keš
             out = out[:-1] + s
         elif s in 'aeiu' and len(s) == 1 and s == base:
             out = out[:-1] + {'a': 'ā', 'e': 'ē', 'i': 'ī', 'u': 'ū'}[base]

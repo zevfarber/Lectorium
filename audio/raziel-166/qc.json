@@ -1,0 +1,25 @@
+{
+ "story": "raziel-166",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 5,
+ "generated": "2026-12-09T19:17:11Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.0692,
+   "heard": "כיצד, תלם מוזניים בזמן שמתחיל תלליז רוח, מתחיל מוזניים לשקוע.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "כֵּיצַד? טָלֶה מֹאזְנַיִם, בִּזְמַן שֶׁמַּתְחִיל טָלֶה לִזְרֹחַ, מַתְחִיל מֹאזְנַיִם לִשְׁקֹעַ."
+  }
+ ],
+ "residuePct": 20.0
+}

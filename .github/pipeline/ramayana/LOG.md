@@ -81,3 +81,4 @@
 - 2026-12-09 · ramayana-072 · Bālakāṇḍa 72: The betrothal of the four brothers and Daśaratha's gift of cows · 26 units · 95 new glossary forms · review: 11 major, 20 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-073 · Bālakāṇḍa 73: The four weddings · 38 units · 160 new glossary forms · review: 3 major, 10 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-074 · Bālakāṇḍa 74: The return from Mithilā and the coming of Paraśurāma · 26 units · 96 new glossary forms · review: 2 major, 10 minor, 1 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-075 · Bālakāṇḍa 75: Paraśurāma's challenge: the bow of Viṣṇu · 31 units · 126 new glossary forms · review: 2 major, 14 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

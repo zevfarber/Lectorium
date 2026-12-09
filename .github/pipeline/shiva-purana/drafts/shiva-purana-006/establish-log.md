@@ -32,6 +32,7 @@
 - v. 45 `प्रतिमां स्थितम्`: the gender clashes with प्रतिमां.
 - v. 40 `रमा या वै चतुर्थिका`: odd. Kept.
 - v. 32 `पूजा विधिरनेकशः`: printed as two words.
+- v. 1 `किमभवतत्र` (added by review pass 2; missing from this list): one त has dropped out. It stands for किमभवत्तत्र, kim abhavat tatra. Pass 1 checked n0477: the print has it so.
 
 ## Unsure readings (4)
 1. v. 43 `नानाविधैः`: the व is damaged and could look like त्रि. The sense gives व.

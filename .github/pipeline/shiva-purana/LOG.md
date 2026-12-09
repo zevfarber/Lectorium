@@ -13,3 +13,8 @@
 - 2026-12-09: shiva-purana-002 published (Kumāra 14, "The quarrel of the gaṇas at the door", leaves 463–469): 89 units
   (63 ślokas), 398 new glossary forms + 10 broadened. Review: pass 1 3 major / 13 minor / 6 style; pass 2 (mostly the
   glosses) 5 major / 17 minor / 9 style. Glosser on Sonnet; drafter and reviewers on the strongest model.
+- 2026-12-09 (attended push, evening): 003–006 published — the rest of the Gaṇeśa story (Kumāra 15–18: the battle,
+  the beheading, the elephant head, Gaṇeśa made lord of the gaṇas and his caturthī vrata). 83/39/72/86 units;
+  novel glossary forms 420/231/347/487. Review majors: 003 0+0; 004 1+0; 005 1+1; 006 1+1 (pass 1 + pass 2), the rest
+  minor/style, all listed in each part's review.md. Four drafters / reviewers in parallel (strongest model), glossers
+  on Sonnet. Periphrastic perfects are glossed as two morphs (stem + auxiliary as); 002's ताडयामास is the odd one out.

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-020: Daśaratha refuses to give up Rāma (Bālakāṇḍa 20; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-153 novel tokens (novel-forms.json), 74 known (known-forms.json — reuse their readings and glosses).
+142 novel tokens (novel-forms.json), 85 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

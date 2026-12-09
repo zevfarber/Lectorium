@@ -1488,7 +1488,7 @@ G = {
 "יהו״ה": "יהוה — the four-letter name of God, read אֲדֹנָי (Adonay); written here with gershayim as a name",
 "יהי״ה": "יְהִיָּה — one of the rulers over creeping things (magical name, vowels a guess)",
 "יהמ״אל": "יְהַמְאֵל — prince of the third season (magical name, vowels a guess)",
-"יה״ו": "יָהוּ — a short form of the divine name; a name of the sun in the first season, a ruler of creeping things, and a prince of a wind (fol. 6a) (magical name, vowels a guess); also read letter by letter, yod-he-vav; also יוֹד־הֵא־וָו — the letters of the Name, read by their letter names (part 102)",
+"יה״ו": "יָהוּ — a short form of the divine name; a name of the sun in the first season, a ruler of creeping things, and a prince of a wind (fol. 6a) (magical name, vowels a guess); also read letter by letter, yod-he-vav; also יוֹד־הֵא־וָו — the letters of the Name, read by their letter names (part 102); also יוֹד-הֵא-וָו — the letters yod, he, vav of the divine name, said by name",
 "יוב״א": "יוֹבָא — one of the rulers over sowing (magical name, vowels a guess)",
 "ימיניה": "יְמִינֵיהּ — his right hand (Aramaic)",
 "יסור״ן": "יְסוּרָן — one of the rulers over sowing (magical name, vowels a guess)",
@@ -11018,4 +11018,8 @@ G = {
 "נעוץ": "נָעוּץ — fixed, stuck fast",
 "בחלק": "בַּחֵלֶק — in the part, in the portion",
 "מיוד": "מִיּוֹד — from yod",
+"משלשתן": "מִשְּׁלָשְׁתָּן — from the three of them (feminine)",
+"ובג׳": "וּבְשָׁלֹשׁ — and in three (ג = 3)",
+"ותתאה": "וְתַתָּאָה — and lower (Aramaic)",
+"ואמצעית": "וְאֶמְצָעִית — and middle",
 }

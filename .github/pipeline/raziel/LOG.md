@@ -295,3 +295,4 @@
 2026-12-09 raziel-293 (scan p. 54 lines 12-15, fol. 27b): 2 units, 66 words; 293 published in-session Raziel-294 starts ערי מורה כי העטרה לה שבעים מעלות.
 2026-12-09 raziel-294 (scan p. 54 lines 16-19, fol. 27b): 2 units, 70 words; 294 published in-session Raziel-295 starts מיה מורה בשני פועלים ליחוד אחד.
 2026-12-09 raziel-295 (scan p. 54 lines 20-23, fol. 27b): 2 units, 68 words; 295 published in-session Raziel-296 starts דני מורה שהיא שורש ג׳ שמות.
+2026-12-09 raziel-296 (scan p. 54 lines 24-27, fol. 27b): 2 units, 55 words; 296 published in-session Raziel-297 starts עמם מורה לענפי האילן.

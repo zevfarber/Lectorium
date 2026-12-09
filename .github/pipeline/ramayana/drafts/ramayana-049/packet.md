@@ -1,7 +1,7 @@
 # Draft packet — ramayana-049: Indra's punishment and Ahalyā's release (Bālakāṇḍa 49; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-98 novel tokens (novel-forms.json), 74 known (known-forms.json — reuse their readings and glosses).
+94 novel tokens (novel-forms.json), 78 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

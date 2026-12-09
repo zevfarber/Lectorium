@@ -303,4 +303,5 @@
 2026-12-09 raziel-301 (scan p. 55 lines 1-3, fol. 28a): 2 units, 52 words; 301 published in-session Raziel-302 starts ענו מורה כי שקולה כנסת ישראל.
 2026-12-09 raziel-302 (scan p. 55 lines 4-9, fol. 28a): 2 units, 84 words; 302 published in-session Raziel-303 starts דמב מורה שבעה נרות מן התפארת.
 2026-12-09 raziel-303 (scan p. 55 lines 10-14, fol. 28a): 2 units, 77 words; 303 published in-session Raziel-304 starts איע מורה בשני פועלי׳ והפכ׳ משה.
-2026-12-09 raziel-304 (scan p. 55 lines 14-18, fol. 28a): 2 units, 75 words; 304 published in-session Raziel-305 starts ראה מורים על שמות שמות השבעה.
+2026-12-09 raziel-304 (scan p. 55 lines 14-18, fol. 28a): 2 units, 75 words; 304 published in-session Raziel-305 starts ראה מורים על שמנה שמות השבעה.
+2026-12-09 raziel-305 (scan p. 55 lines 19-22, fol. 28a): 2 units, 72 words; 305 published in-session Raziel-306 starts היי מורה כי הבנה גרמה.

@@ -10211,4 +10211,12 @@ G = {
 "הברי״אל": "הַבְרִיאֵל — Havriel, an angel serving in the sea (name; vowels a guess)",
 "נקי״ט": "נַקִיט — Nakit, an angel serving in the sea (name; vowels a guess)",
 "וגא״ה": "וְגָאָה — and Ga'ah, an angel serving in the sea (name; reading uncertain)",
+"מער״בות": "מַעַרְבוֹת — Ma'arvot, an angel over the rain (name; vowels a guess)",
+"מרמר״אות": "מַרְמַרְאוֹת — Marmar'ot, an angel over the rain (name; vowels a guess)",
+"טרטי״אל": "טַרְטִיאֵל — Tartiel, an angel over the rain (name; vowels a guess)",
+"סכני״אל": "סַכְנִיאֵל — Sakhniel, an angel over the rain (name; vowels a guess)",
+"לקבתי״אל": "לַקְבַתִיאֵל — Lakvatiel, an angel over the rain (name; vowels a guess)",
+"יסעי״אל": "יַסְעִיאֵל — Yas'iel, an angel over the rain (name; vowels a guess)",
+"מטרי״אל": "מַטְרִיאֵל — Matriel, an angel over the rain (name; from מָטָר, rain)",
+"ליתי״אל": "לִיתִיאֵל — Litiel, an angel over the rain (name; vowels a guess)",
 }

@@ -259,3 +259,4 @@
 2026-12-09 raziel-257 (scan p. 49 lines 18-21, fol. 25a): 2 units, 62 words; 257 published in-session Raziel-258 starts אלה שמות השרים המשרתים במעון השלישי.
 2026-12-09 raziel-258 (scan p. 49 lines 22-26, fol. 25a): 4 units, 83 words; 258 published in-session Raziel-259 starts ואלה גם הם שמות המלאכים.
 2026-12-09 raziel-259 (scan p. 49 lines 27-32, fol. 25a): 3 units, 79 words; 259 published in-session Raziel-260 starts ואלה מושלים על המטר.
+2026-12-09 raziel-260 (scan p. 49 lines 33-34, fol. 25a): 1 units, 16 words; 260 published in-session Raziel-261 starts זהו שם המפורש.

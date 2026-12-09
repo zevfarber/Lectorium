@@ -174,3 +174,8 @@ The pin's check allows a sentence's shape count to differ from its Roman word co
 - §96.2, §96.6 Haug pezkûn-: written BZKWN- and read pāšīdan, pāš- "scatter, sow" (?), on Haug's footnote (Chaldee בזק; H18 brînam, Skt. uptam "sown"). The type was not read letter by letter. Open.
 - §98.5 ābīg(?) written MYAyh after Haug's -îh; the type on n232 does not decide between -yh and -yk. §94.2 gardānist(?) gltʾnst, §94.6 guwāftīh(?), §98.1 abar rīd(?). Open.
 - Decided meanwhile: published as drafted, with (?) marks, until someone who reads the type settles them.
+
+## arda-wiraz-029 (2026-12-09)
+- §101.21 afrâyâ written OPLYA (one letter more in the type than OPLA in §101.20). The table's older row "afrayâ | OPLA" comes from §27.2 and may need checking against its type. Decided meanwhile: §27.2 left as published; the new row added for §101.21.
+- §101.4 pēš written pyš (Haug pêsh, not levîn), against the settled LWYN. §101.23 yōǰdahr(?) "pure": the construction pāk yōǰdahr is uncertain. §101.25 ham-gōnag and §101.27 tag-dilērīhā follow the settled forms although Haug joins them at line end. Open.
+- Decided meanwhile: published as drafted, with (?) marks, until someone who reads the type settles them.

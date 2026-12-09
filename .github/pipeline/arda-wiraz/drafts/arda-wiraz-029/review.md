@@ -30,3 +30,26 @@ Findings refused, with the reason
 - 101.4 · LBME dil(?) (flag 8): l keeps "(the) heart (of) you(?)" exactly as §10.7 and i "Your heart is sound(?)" as §3.12. The footnote supports reading the sign dil; what remains uncertain is the sense of the greeting, so the (?) stays, consistent with the published parts.
 - 101.18 · ī-š ZYš after Haug's "yekavîmûnêḍ-i zyash": Haug's -i here could be a separate ī; the type between YKOYMWNyt and MN shows one word group, and the draft's count agrees with the cut. Kept as one word.
 - 101.3 · amahraspandān ʾmšwspndʾn without a stroke despite Haug's ameshô-: the settled spelling is unstroked; kept.
+
+## Pass 2
+
+Checked by script: sentences 101.1–101.29 once each in order; t/w word counts equal in every unit; every w group against spellings.json (differences only pēš pyš, Haug's pêsh, and xāk OPLYA, Haug's afrâyâ, both decided in pass 1) and every new group against Haug's Roman and the stroke rule; gloss.json keys against the forms of t not in the packet's list (none missing); each __broaden__ old part against glossary-base.json (exact). Notes' cross-references checked against the published parts (§1.1, §1.26, §3.8, §3.12, §4.6, §5.2, §10.4, §10.7, §11.3, §11.5–11.7, §11.13, §14.9, §17.17, §18.3, §18.6, §18.14, §27.2, §100.3) and the footnotes on n239 (28,6 end of the Pāzand in H18; 29,7 Gōšt ī Fryānō follows in three MSS.) and p. 204 of the English (ashem vohu; H18's Činwad passage): all hold.
+
+Changes (unit/entry · field · severity · what was wrong · what was done)
+
+- 101.23 · l, i · minor · l rendered pāk "pure" and yōǰdahr "clean(?)", against the note ("pāk 'clean' and yōǰdahr 'pure, ritually clean'") and the glossary (pāk "clean, pure"). · l "(the) clean (and) pure(?)", i "what is clean and pure(?)".
+- 101.21 · l · minor · "duty (and) good-deed": "duty" is Haug's word and disagrees with i and the note (kār "work"). · "work (and) good-deed".
+- 101.20 · l · style · "that (the) body of men" dropped ī and reversed the order; §101.22 renders the same ān ī … "that which (is) …". · "that which (is) men's body".
+- gloss · škeft · major · stale key (t has škuft, already entered). · removed.
+- gloss · widārd · major · stale key with a wrong lemma and sense (t has widard, already entered). · removed.
+- gloss · yōǰdahr · major · "purified, pure; purification (the rite …)" gave a noun reading the note and the glossary's yōǰdahrīh (yōǰdahr 'pure' + -īh) rule out. · "yōǰdahr — pure, ritually clean (adjective; also standing alone as a noun, 'what is pure' (?))", the (?) aligned with l/i.
+- gloss · frazaft · major · "frazaftan, frazaf-" is an invented present stem. · "frazaft — finished, completed (past participle; the word that closes a book)".
+- gloss · ahlāyīh · minor · "(ahlaw 'righteous' + -īh)" misstates the formation (the stem is ahlāy-, not ahlaw). · "(abstract noun in -īh, beside ahlaw 'righteous')".
+- gloss · __broaden__ tangīh · minor · the entered "narrowness, confinement" does not cover "want, hardship" (l "in want", opposite frāxīh "plenty"). · broadened: old entry whole + " · hardship, want (pad frāxīh … pad tangīh 'in plenty … in want')".
+
+Findings refused, with the reason
+
+- gloss · dānist "(past participle: 'known, (it was) known')": a fair label for the form with -m/-it doers; kept.
+- gloss · asar, ast-ōmand, gumēzēd, stāyēd, pahrēzēd, gīrēd, čiyōn-it, čē-m, ēn-iz, ham-dēn, abzōnīgtom, pōryō-tkēšīh and the rest: checked against form and use; grammar labels right (gīrēd, pahrēzēd 2 pl.; gumēzēd, stāyēd 3 sg.); kept.
+- gloss · wistarg "cover, bedding, spread" against l "couch": bedding covers "place of the couch/bedding"; no broaden.
+- 101.4 i joins Haug's two sentences 101.4 and 101.5 into one English sentence: allowed within a unit; kept.

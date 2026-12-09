@@ -1,7 +1,7 @@
 # Draft packet — ramayana-043: The descent of Gaṅgā (Bālakāṇḍa 43; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-186 novel tokens (novel-forms.json), 96 known (known-forms.json — reuse their readings and glosses).
+182 novel tokens (novel-forms.json), 100 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

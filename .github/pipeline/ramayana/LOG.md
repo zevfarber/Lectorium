@@ -49,3 +49,4 @@
 - 2026-12-09 · ramayana-040 · Bālakāṇḍa 40: The sons of Sagara dig to Kapila · 30 units · 118 new glossary forms · review: 1 major, 10 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-041 · Bālakāṇḍa 41: Aṃśumat finds the horse · 27 units · 111 new glossary forms · review: 5 major, 13 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-042 · Bālakāṇḍa 42: Bhagīratha's austerities and Brahmā's boon · 27 units · 97 new glossary forms · review: 4 major, 12 minor, 7 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-043 · Bālakāṇḍa 43: The descent of Gaṅgā · 42 units · 182 new glossary forms · review: 1 major, 21 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

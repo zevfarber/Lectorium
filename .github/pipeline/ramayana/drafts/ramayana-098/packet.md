@@ -1,7 +1,7 @@
 # Draft packet — ramayana-098: Lakṣmaṇa's anger and Rāma's resolve (Ayodhyākāṇḍa 21; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-286 novel tokens (novel-forms.json), 217 known (known-forms.json — reuse their readings and glosses).
+284 novel tokens (novel-forms.json), 219 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

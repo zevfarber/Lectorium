@@ -32,3 +32,32 @@ Considered and refused:
 - 1, 8 cross-references (last sarga; Lakṣmaṇa follows at its end) checked against 096 draft: correct.
 - 15 mantravat as possible compound member of mantravatkṛtamaṅgalā: joined print is no evidence; adverb reading kept.
 - 21 i active rendering of passives pariṣvaktaḥ/upāghrātaḥ: sense preserved, note explains; kept.
+
+## Pass 2
+Changes (unit · field · severity · what was wrong · what was done):
+- 16 · n · major · haviṣaḥ called "the accusative plural of havis", but havis is neuter (acc. pl. haviṃṣi); haviṣaḥ is in form gen./abl. sg. · both readings given: masculine-type acc. pl. (followed) or gen. sg. with modakān.
+- gloss मोदकान्हविषस्तथा · major · same mislabel ("acc. pl. n.") · relabelled: acc. pl. as if masculine, beside neuter haviṃṣi; in form also gen./abl. sg.
+- 50 · l/n/i · major · anena duḥkhena (instrumental) rendered "to this sorrow"; note called deham arpitam "the past participle" · l "by-this sorrow … pierced"; note: arpita (also of an arrow fixed in its mark), instrumental of agent, deham arpitam neuter nominative with 'is' understood; i "my body is pierced through by this sorrow, yet surely …".
+- gloss देहमर्पितं · major · deha and arpita labelled acc. sg. m. with no governing verb; deha is m. and n., here nom. sg. n. · both general: "nom./acc. sg. n., or acc. sg. m."
+- gloss महत्सुतमिव · minor · mahat "perhaps adverbial", against i and the syntax (agrees with vyasanam) · "great (nom./acc. sg. n.)"; 54 n now says mahat goes with vyasanam.
+- gloss महद्भयमुपस्थितम्, तदक्षयमहं · minor · mahat/bhaya/upasthita and tat/akṣaya labelled nom. sg. n. though they are objects (of jānīṣe, of sahitum) · "nom./acc. sg. n."
+- gloss आर्तशब्दो, भृशमायस्तो, विष्टरासनयोग्यो, आसेवमानो, दुःखमतो, शोको, जनो, संवर्धितो · minor · "-aḥ → -o before a voiced sound" (false before vowels) · "before a voiced consonant" (8 entries; each followed by a consonant).
+- gloss कृताञ्जलौ, मन्त्रवत्कृतमङ्गला, आर्तशब्दो, घोरमार्तशब्दं, राघवमुपासीनमसुखार्ता, तामदुःखोचितां, सुखोचिता, गतचेतसम्, दुर्गता, दुर्गतया, परिपूर्णशशिप्रभम्, परेतसंसदं, भृशमसुखममर्षिता, क्रोधनीयानि · minor · participle/gerundive members lemmatized as stems (kṛta, ārta, ucita, gata, paripūrṇa, pareta, marṣita, krodhanīya) · lemmas kṛ, ā-ṛ, uc, gam, pari-pṝ, parā-i, mṛṣ, krudh, form named in the gloss.
+- gloss परिपूर्णशशिप्रभम्, चन्द्रनिभाननप्रभ · minor · bahuvrīhi final member lemmatized "prabha", and śaśi called a second "first member" · lemma prabhā (-prabhā → -prabha at the end of a bahuvrīhi); śaśin "member".
+- gloss बहुविललाप · minor · finite verb glossed "she lamented" · "lamented (perfect 3 sg.)".
+- gloss किंचिद्व्रीडात्प्राञ्जलिरब्रवीत् · minor · kiṃcit not identified as neuter indeclinable; lemma "pra-añjali" not a dictionary stem · kiṃcit "neuter of kaścit, used as an indeclinable adverb"; lemma prāñjali, bahuvrīhi of pra + añjali, "-iḥ before a vowel → -ir".
+- gloss सस्वरं · minor · labelled acc. sg. m. (svara's gender) though the bahuvrīhi used as adverb is acc. sg. n. · relabelled.
+- gloss पश्येयमहमप्रजाः · minor · aprajāḥ given as f. only · "nom. sg. m./f."
+- gloss हृदयच्छिदाम् · minor · "gen. pl. f." pinned to co-wives · "gen. pl., the same in every gender".
+- gloss पुरुषव्याघ्रे, राममातुः, पुत्रवात्सल्यादिदं · style · glosses pinned to the line ("used in a locative absolute", "'to Rāma's mother'", "love for her son") · made general.
+- gloss तत्रापश्यत्समुद्यतम्, कृसरं, दिवश्च्युता · style · gender missing or narrowed · "acc. sg. m., or nom./acc. sg. n."; "m./n."; "f.; abl./gen. sg."
+- __broaden__ · minor · known tokens used here outside their entries: शरणं (nom. sg. n., ś2), वर्षाणि (nom. pl. n., subject of āsitāni, ś45), सप्त (nom. pl., ś45), स्म (na sma with optative, ś36), स्थित्वा ('having stayed', ś14), त्वयैव ('with you', ś54) · six general broaden lines added.
+
+Considered and refused:
+- Existing broaden lines (स, सा, युक्तो, वर्तते, गतिं, श्रेष्ठं, वृद्धाश्च, त्वरिता, भूयः, कल्याणं, अपि, अतो, पुनः, वर्तयिष्यामि): checked against use; labels match (भूयः acc. object of paśyeyam; कल्याणं nom. with dṛṣṭapūrvam). Kept.
+- dvandva/compound sandhi notes on first members (Daṇḍaka -a + a-, rāja- + ṛ-, dur-): on the member whose final changes and producing the print. Kept.
+- kṛtya, kārya as lemmas: used as nouns ('task', 'work'); published practice lemmatizes them as stems. Kept.
+- "he …" in finite-verb glosses (vartate, sevate): no gender label, matches published entries. Kept.
+- utthāpayām āsa as one morph entry: one verb form printed as one word. Kept.
+- 15 six-pāda, 17 half-śloka, 50–54 vaṃśastha and 55 aparavaktra scansions re-checked (52 ya-di-hya… 12 syllables). Correct.
+- 36/37 aprajāḥ/aprajā explanation, 42 atantritā, 26 upacakrame: re-read, sound. Kept.

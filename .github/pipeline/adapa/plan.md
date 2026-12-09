@@ -5,4 +5,4 @@
 | part | name | range | status |
 |---|---|---|---|
 | adapa-01 | Adapa breaks the wing of the South Wind; Ea's counsel | lines 1–36 | published |
-| adapa-02 | Adapa before Anu: the bread and water of life | lines 37–71 | todo |
+| adapa-02 | Adapa before Anu: the bread and water of life | lines 37–71 | established |

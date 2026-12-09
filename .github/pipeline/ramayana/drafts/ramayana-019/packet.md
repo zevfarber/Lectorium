@@ -1,7 +1,7 @@
 # Draft packet — ramayana-019: Viśvāmitra asks for Rāma (Bālakāṇḍa 19; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-118 novel tokens (novel-forms.json), 56 known (known-forms.json — reuse their readings and glosses).
+115 novel tokens (novel-forms.json), 59 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

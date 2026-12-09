@@ -24,3 +24,4 @@
 - 2026-12-09 · ramayana-017 · Bālakāṇḍa 17: The birth of the vānaras · 36 units · 179 new glossary forms · review: 4 major, 13 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-018 · Bālakāṇḍa 18: The birth of Rāma and his brothers · 61 units · 317 new glossary forms · review: 9 major, 23 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-002 · note to śl. 15 corrected: agamaḥ keeps its augment after mā (was called augmentless; flagged by the 019 review).
+- 2026-12-09 · ramayana-019 · Bālakāṇḍa 19: Viśvāmitra asks for Rāma · 22 units · 115 new glossary forms · review: 5 major, 15 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-028: Rāma learns the withdrawal of the weapons and asks about the hermitage (Bālakāṇḍa 28; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-104 novel tokens (novel-forms.json), 59 known (known-forms.json — reuse their readings and glosses).
+102 novel tokens (novel-forms.json), 61 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

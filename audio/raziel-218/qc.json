@@ -1,0 +1,25 @@
+{
+ "story": "raziel-218",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 11,
+ "generated": "2026-12-09T20:30:22Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.6,
+   "cpc": 0.064,
+   "heard": "הוא למטה בכליפה היהבים שכן דרך המים אבל למעל הצלולים.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "וּלְמַטָּה בַּקְּלִפָּה הָיָה עָבִים, שֶׁכֵּן דֶּרֶךְ הַמַּיִם, אֲבָל לְמַעְלָה צְלוּלִים."
+  }
+ ],
+ "residuePct": 9.09
+}

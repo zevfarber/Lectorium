@@ -215,7 +215,7 @@
     "gloss": "Rāma (dat. sg. m.; -āya + ā- → -āyā-)"
    },
    {
-    "lemma": "ā-gamana",
+    "lemma": "āgamana",
     "gloss": "coming, arrival (nom. sg. n.)"
    }
   ]
@@ -631,8 +631,8 @@
     "gloss": "much, abundant (first member)"
    },
    {
-    "lemma": "dakṣiṇa",
-    "gloss": "priestly fee (instr. pl. m.: bahuvrīhi 'with abundant fees', agreeing with kratu-śataiḥ)"
+    "lemma": "dakṣiṇā",
+    "gloss": "priestly fee (shortened to -dakṣiṇa as the end of a bahuvrīhi; instr. pl. m.: bahuvrīhi 'with abundant fees', agreeing with kratu-śataiḥ)"
    }
   ]
  },
@@ -773,7 +773,7 @@
    },
    {
     "lemma": "ātman",
-    "gloss": "self (gen. sg. m.: 'to himself')"
+    "gloss": "self (gen. sg. m.: with an-ṛṇa, 'to oneself')"
    }
   ]
  },
@@ -1436,7 +1436,7 @@
   "morph": [
    {
     "lemma": "kārya",
-    "gloss": "task, undertaking (nom. pl. n.; -i + e- unchanged)"
+    "gloss": "task, undertaking (nom. pl. n.; -i + e- → -y e-)"
    },
    {
     "lemma": "evam",
@@ -1475,7 +1475,7 @@
   "morph": [
    {
     "lemma": "pura",
-    "gloss": "city (abl. sg. n.; -āt)"
+    "gloss": "city (abl. sg. n.; -āt, -t before a vowel → -d)"
    },
    {
     "lemma": "itas",
@@ -1670,15 +1670,15 @@
    },
    {
     "lemma": "abhi-vad",
-    "gloss": "having saluted (causative absolutive abhivādya)"
+    "gloss": "having saluted (causative absolutive abhivādya; -a + a- → -ā-)"
    },
    {
     "lemma": "abhi-yā",
-    "gloss": "went to (imperfect, 3 sg.; abhi + ayāt, with -ā + a-)"
+    "gloss": "went to (imperfect, 3 sg.: abhi + ayāt → abhyayāt; -t before g- → -d)"
    },
    {
     "lemma": "gṛha",
-    "gloss": "house, home (acc. sg.; -t before g- → -d g-)"
+    "gloss": "house, home (acc. sg. n.)"
    }
   ]
  },
@@ -1891,7 +1891,7 @@
   "morph": [
    {
     "lemma": "sthā",
-    "gloss": "stood, remained (perfect, 3 sg.)"
+    "gloss": "stood, remained (perfect, 3 sg.; -au + ā- → -āv ā-)"
    },
    {
     "lemma": "ā-mīl",
@@ -2201,7 +2201,7 @@
    },
    {
     "lemma": "kala",
-    "gloss": "soft, indistinct, faltering (acc. sg. n.: bahuvrīhi 'faltering with tears of joy', agreeing with vākyam)"
+    "gloss": "soft, indistinct, faltering (acc. sg. n.: tatpuruṣa 'faltering with tears of joy', agreeing with vākyam)"
    }
   ]
  },
@@ -2245,7 +2245,7 @@
   "morph": [
    {
     "lemma": "han",
-    "gloss": "slain, destroyed (past participle hata; nom. pl. m.; -āḥ before t-)"
+    "gloss": "slain, destroyed (past participle hata; nom. pl. m.; -āḥ + t- → -ās t-)"
    },
    {
     "lemma": "tvad",
@@ -2411,7 +2411,7 @@
   "morph": [
    {
     "lemma": "iti",
-    "gloss": "thus"
+    "gloss": "thus (-i + e- → -y e-)"
    },
    {
     "lemma": "evam",
@@ -2511,7 +2511,7 @@
   ]
  },
  "मेन्तरात्मानं": {
-  "reading": "me 'ntar-ātmānam",
+  "reading": "me antar-ātmānam",
   "morph": [
    {
     "lemma": "mad",
@@ -2583,8 +2583,8 @@
     "gloss": "you (nom. sg.)"
    },
    {
-    "lemma": "iṣṭa",
-    "gloss": "desired (acc. pl. m.)"
+    "lemma": "iṣ",
+    "gloss": "desired (past participle iṣṭa; acc. pl. m.)"
    },
    {
     "lemma": "rājya",
@@ -2631,9 +2631,25 @@
   "morph": [
    {
     "lemma": "abhi-anu-jñā",
-    "gloss": "having taken leave of, having asked leave (causative absolutive)"
+    "gloss": "having caused to permit, having had leave given; having taken leave of (causative absolutive)"
    }
   ]
  },
- "__broaden__": {}
+ "__broaden__": {
+  "भूयः": "again, once more",
+  "प्रियं": "also acc. sg. n. ('welcome, glad', with a neuter noun)",
+  "कामं": "granted, admittedly (adverb; answered by kiṃ tu 'but')",
+  "पुरुषं": "the Supreme Person, Viṣṇu (Puruṣa)",
+  "प्राञ्जलिं": "also acc. sg. m.",
+  "द्वितीयं": "also acc. sg. m.",
+  "जीवितं": "also acc. sg. n.",
+  "श्रिया": "fortune, prosperity, royal fortune",
+  "किं": "kiṃ tu, 'but, however'",
+  "नियतं": "also acc. sg. m.; certain, sure",
+  "चात्मनो": "-aḥ → -o before any voiced sound, e.g. v-",
+  "भरतो": "-aḥ → -o before any voiced sound, e.g. y-",
+  "अपि": "api ca, 'moreover, besides'",
+  "येन": "since, because (conjunction)",
+  "तन्मे": "for me (dat.)"
+ }
 }

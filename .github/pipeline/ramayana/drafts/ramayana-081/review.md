@@ -21,3 +21,27 @@ Considered and refused:
 - Sandhi notes (2, 6, 12, 14, 17, 19, 22–24, 29, 30, 32, 36–38, 42–44) and verb labels (cakre, upāyayau, abhyayāt imperfect of yā, tasthau, ṛcchati, abhāṣata, bhuṅkṣva, abhikāmaye, praśādhi, abhiṣekṣyāmi, causative participles āvedita, ārādhita, ānāyitā, abhivādya) checked: correct.
 - Bahuvrīhi genders (niyatātmanā, āmīlitekṣaṇā, bhūri-dakṣiṇaiḥ, prāpta-kālaḥ, bahu-vighnāni, kṛtāñjaliḥ, prāñjalim) checked: correct.
 - Misprint 43 मेन्तरात्मानं noted correctly; no internal tool or file mentions in the notes.
+
+## Pass 2
+
+Changes (unit/token · field · severity · what was wrong · what was done):
+- gloss कार्याण्येवंविधानि · kārya gloss · minor · sandhi given as "-i + e- unchanged"; kāryāṇi + evam gives kāryāṇy evam · now "-i + e- → -y e-".
+- gloss भूरिदक्षिणैः · lemma · minor · lemma "dakṣiṇa" is the bahuvrīhi-final form; the noun 'fee' is dakṣiṇā (f.) · lemma dakṣiṇā, gloss notes the shortening to -dakṣiṇa.
+- gloss पितरमभिवाद्याभ्ययाद्गृहम् · abhi-yā, gṛha · minor · "with -ā + a-" misdescribed the join abhivādya + abhyayāt (-a + a-), and the -t → -d of abhyayāt was hung on gṛha · sandhi moved to the right words; gṛha given as acc. sg. n.
+- gloss हर्षबाष्पकलं · kala · minor · called a bahuvrīhi; kala is an adjective, 'faltering with tears of joy' is a tatpuruṣa · corrected.
+- gloss मेन्तरात्मानं · reading · minor · reading kept the elision "me 'ntar-" instead of undoing sandhi · now "me antar-ātmānam".
+- gloss तथात्मनः · ātman · minor · "'to himself'" wrong person and pinned · now "with an-ṛṇa, 'to oneself'".
+- gloss अभ्यनुज्ञाप्य · gloss · minor · gave only 'having taken leave of', not the causative sense the text and editor use · both senses given.
+- gloss तस्थावामीलितेक्षणा · sthā · style · sandhi -au + ā- → -āv ā- not stated · added.
+- gloss हतास्ते, पुरादितः, इत्येवमुक्तो · sandhi · style · incomplete or missing sandhi descriptions · completed.
+- gloss रामायागमनं · lemma · style · "ā-gamana" (noun hyphenated like a verb) · now āgamana, as elsewhere in the part.
+- gloss भोगांस्त्वमिष्टान्राज्यफलानि · lemma · style · lemma "iṣṭa" where the part's other entries use the root iṣ · now iṣ (past participle iṣṭa).
+- __broaden__ · minor · shared entries that miss the sense or form used here: भूयः 'again'; प्रियं acc. sg. n.; कामं 'granted' (kāmam … kiṃ tu); पुरुषं the Supreme Person; प्राञ्जलिं acc. sg. m. (Lakṣmaṇa); द्वितीयं acc. sg. m. (with antarātmānam); जीवितं acc. (object of abhikāmaye); श्रिया 'fortune'; किं in kiṃ tu 'but'; नियतं acc. sg. m. / 'certain'; चात्मनो and भरतो sandhi pinned to one following sound (j-, v-) where here it is v-, y-; अपि in api ca 'moreover'; येन 'since'; तन्मे 'for me'.
+
+Considered and refused:
+- units.json re-read in full: no further change. Labels re-checked (bhavitā periphrastic future; abhiṣekṣyāmi future; vakṣyante future middle; abhyayāt imperfect; uktavān past active participle; anvāsyamānā present passive participle; dhyāyamānā present middle participle; vivakṣu desiderative adjective); bahuvrīhi genders and agreements (āmīlitekṣaṇā f., bhūri-dakṣiṇaiḥ with kratu-śataiḥ, prāpta-kālaḥ with abhiṣekaḥ, bahu-vighnāni with kāryāṇi, sanniyamām with tām, mahāsvanā/sanirghātā with ulkā) correct.
+- Gloss readings checked for vowel length and for neighbouring words wrongly included: none found.
+- 21 vakṣyante could formally be future of vah, but 'will declare' (vac) is the sense; kept.
+- पुष्यो "the eighth lunar mansion": right in the usual count from Aśvinī; kept.
+- सन्नियमामेव: niyama is m., given as acc. sg. f. as a bahuvrīhi with tām; right, kept.
+- Other-sarga references (sarga 1 ślokas 1–2, 7, 42, 46; sarga 3 ślokas 33–34, 40) were verified in pass 1; not repeated.

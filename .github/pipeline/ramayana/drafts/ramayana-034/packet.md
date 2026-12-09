@@ -1,7 +1,7 @@
 # Draft packet — ramayana-034: The birth of Gādhi and the river Kauśikī (Bālakāṇḍa 34; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-110 novel tokens (novel-forms.json), 80 known (known-forms.json — reuse their readings and glosses).
+107 novel tokens (novel-forms.json), 83 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

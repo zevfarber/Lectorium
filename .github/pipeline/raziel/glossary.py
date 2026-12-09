@@ -8519,4 +8519,12 @@ G = {
 "וניכרין": "וְנִכָּרִין — and are recognisable (וְ + Nifal participle of נכר, plural)",
 "לאיב": "לְאִיּוֹב — to Job (printed spelling of לְאִיּוֹב)",
 "התקשור": "הַתְקַשֵּׁר — can you bind? (Job 38:31 התקשר)",
+"כשזורחת": "כְּשֶׁזּוֹרַחַת — when it rises (כְּשֶׁ + participle of זרח, feminine)",
+"ובזמן": "וּבִזְמַן — and at the time (וּ + בִּ + זְמַן)",
+"שזורחת": "שֶׁזּוֹרַחַת — that rises (שֶׁ + participle of זרח, feminine)",
+"אחריות": "אַחֲרָיוֹת — of the hinder part (אַחֲרָיוֹת; the variant reads אחרות, other)",
+"מושבין": "מוֹשְׁכִין — misprint for מושכין, draw, pull (ב for כ; participle of משך)",
+"ממערב": "מִמַּעֲרָב — from the west (מִ + מַעֲרָב)",
+"וע״כ": "וְעַל-כֵּן — and therefore (abbreviation of וְעַל כֵּן)",
+"המעדנות": "הַמַּעֲדַנּוֹת — the bonds (הַ + מַעֲדַנּוֹת; Job 38:31)",
 }

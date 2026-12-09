@@ -311,3 +311,4 @@
 2026-12-09 raziel-309 (scan p. 56 lines 3-11, fol. 28b): 3 units, 164 words; 309 published in-session Raziel-310 starts וגם כל דבר כי הוא כסא וכסא ה׳.
 2026-12-09 raziel-310 (scan p. 56 lines 11-17, fol. 28b): 2 units, 118 words; 310 published in-session Raziel-311 starts וזה הכלי קרא סוד עשר ספירות.
 2026-12-09 raziel-311 (scan p. 56 lines 17-23, fol. 28b): 4 units, 114 words; 311 published in-session Raziel-312 starts הגמ״רה: אלהים משמים השקיף על בני אדם.
+2026-12-09 raziel-312 (scan p. 56 lines 24-26, fol. 28b): 3 units, 57 words; 312 published in-session Raziel-313 starts מגדול אתה וגדול שמך בגבורה.

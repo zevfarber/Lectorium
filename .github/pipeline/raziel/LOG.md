@@ -239,3 +239,4 @@
 2026-12-09 raziel-237 (scan p. 47 lines 19-21, fol. 24a): 4 units, 60 words; 237 published in-session Raziel-238 starts ובאיוב ארץ מים שמים ולא רוח.
 2026-12-09 raziel-238 (scan p. 47 lines 21-25, fol. 24a): 3 units, 67 words; 238 published in-session Raziel-239 starts ועוד אינה בריאה.
 2026-12-09 raziel-239 (scan p. 47 lines 25-30, fol. 24a): 5 units, 113 words; 239 published in-session Raziel-240 starts כמו כן בכאן עושה ארץ.
+2026-12-09 raziel-240 (scan p. 47 lines 30-33, fol. 24a): 2 units, 57 words; 240 published in-session Raziel-241 starts ומשיב עושה ארץ בכחו.

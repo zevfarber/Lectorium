@@ -1,0 +1,68 @@
+# raziel-228: scan p. 46 lines 13-19 (fol. 23b). More counts of 'water': eleven in the Sotah passage, eleven over Egypt with twenty-two mems in Ex 7:19, eleven at the sea and in Joshua; the sea kept the condition set at Creation; the upper waters hang on God's word.
+EMEND = []
+U = [
+# 1
+("ובסוטה י״א פעמים מים, לפי שדור המבול חטאו באשת איש כשוטה, וגזר הקב״ה על המים שהיה ממי מרום.",
+ "וּבְסוֹטָה אַחַת-עֶשְׂרֵה פְּעָמִים מַיִם לְפִי שֶׁדּוֹר הַמַּבּוּל חָטְאוּ בְּאֵשֶׁת אִישׁ כְּסוֹטָה וְגָזַר הַקָּדוֹשׁ-בָּרוּךְ-הוּא עַל הַמַּיִם שֶׁהָיָה מִמֵּי מָרוֹם",
+ "U-ve-sota achat-esre pe'amim mayim, lefi she-dor ha-mabbul chat'u be-eshet ish ke-sota, ve-gazar ha-kadosh-barukh-hu al ha-mayim she-haya mi-mei marom.",
+ "And in the Sotah passage water eleven times, because the generation of the Flood sinned with married women, like a sotah, and the Holy One, blessed be He, decreed upon the water that it be from the waters on high.",
+ "In the passage of the suspected wife the word 'water' comes eleven times, because the generation of the Flood sinned with other men's wives, as a sotah is suspected of doing; so the Holy One decreed the Flood by the waters from on high.",
+ "Numbers 5:11-31. A sotah is a wife suspected of adultery, tested with 'bitter water'. We have not checked the count of eleven, and we cannot read the end of the sentence with confidence.",
+ {}),
+# 2
+("וגזר להביא מים על מצרים, י״א פעמי׳ מים; בתיבת מים ב׳ ממין, הרי כ״ב ממין;",
+ "וְגָזַר לְהָבִיא מַיִם עַל מִצְרַיִם אַחַת-עֶשְׂרֵה פְּעָמִים מַיִם בְּתֵבַת מַיִם שְׁתֵּי מֵמִין הֲרֵי עֶשְׂרִים-וּשְׁתַּיִם מֵמִין",
+ "Ve-gazar le-havi mayim al Mitsrayim, achat-esre pe'amim mayim; be-tevat mayim shtei memin, harei esrim-u-shtayim memin;",
+ "And He decreed to bring water on Egypt, eleven times water; in the word mayim two mems, so twenty-two mems;",
+ "He decreed water upon Egypt too: eleven times 'water', and since the word mayim has two mems, that makes twenty-two mems;",
+ "",
+ {}),
+# 3
+("לכן כ״ב ממין בפסוק: ויאמר ה׳ אל משה אמור אל אהרן קח מטך ונטה את ידך על מימי מצרים על נהרותם על יאוריהם ועל אגמיהם וגו׳.",
+ "לָכֵן עֶשְׂרִים-וּשְׁתַּיִם מֵמִין בַּפָּסוּק וַיֹּאמֶר אֲדֹנָי אֶל מֹשֶׁה אֱמֹר אֶל אַהֲרֹן קַח מַטְּךָ וּנְטֵה אֶת יָדְךָ עַל מֵימֵי מִצְרַיִם עַל נַהֲרֹתָם עַל יְאֹרֵיהֶם וְעַל אַגְמֵיהֶם וְגוֹמֵר",
+ "Lakhen esrim-u-shtayim memin ba-pasuk: va-yomer Adonay el Moshe emor el Aharon kach mattekha u-nete et yadekha al meimei Mitsrayim al naharotam al ye'oreihem ve-al agmeihem ve-gomer.",
+ "Therefore twenty-two mems in the verse: 'And the Lord said to Moses: say to Aaron, take your staff and stretch out your hand over the waters of Egypt, over their rivers, over their canals and over their pools', etc.",
+ "That is why the verse has twenty-two mems: 'The Lord said to Moses, Say to Aaron, Take your staff and stretch out your hand over the waters of Egypt, over their rivers, their canals and their pools', and so on.",
+ "Exodus 7:19. The whole verse does contain twenty-two mems, counting final mems.",
+ {}),
+# 4
+("לומר עם הכל נתנה, כי אין חדש תחת השמש.",
+ "לוֹמַר עִם הַכֹּל נִתְּנָה כִּי אֵין חָדָשׁ תַּחַת הַשָּׁמֶשׁ",
+ "Lomar im ha-kol nittena, ki ein chadash tachat ha-shamesh.",
+ "To say: with everything it was given, for there is nothing new under the sun.",
+ "This shows that it was all laid down from the start, for 'there is nothing new under the sun'.",
+ "Ecclesiastes 1:9. We cannot read 'with everything it was given' with confidence.",
+ {}),
+# 5
+("לכך בויושע תמצא ים ומים, מן השירה עד ויסע משה, י״א פעמים;",
+ "לְכָךְ בְּוַיּוֹשַׁע תִּמְצָא יָם וּמַיִם מִן הַשִּׁירָה עַד וַיַּסַּע מֹשֶׁה אַחַת-עֶשְׂרֵה פְּעָמִים",
+ "Le-khakh be-va-yosha timtsa yam u-mayim, min ha-shira ad va-yassa Moshe, achat-esre pe'amim;",
+ "Therefore in 'and He saved' you will find sea and water, from the Song to 'and Moses led', eleven times;",
+ "So from 'Thus the Lord saved' through the Song of the Sea to 'Then Moses led Israel onward', you will find 'sea' and 'water' eleven times;",
+ "Exodus 14:30 to 15:22. We have not checked the count.",
+ {}),
+# 6
+("וגם ביהושע י״א פעמים מים: ח׳ פעמים מי הירדן, וג׳ פעמים מים שהתנה לחלק מי הים לפני בני ישראל.",
+ "וְגַם בִּיהוֹשֻׁעַ אַחַת-עֶשְׂרֵה פְּעָמִים מַיִם שְׁמוֹנֶה פְּעָמִים מֵי הַיַּרְדֵּן וְשָׁלֹשׁ פְּעָמִים מַיִם שֶׁהִתְנָה לַחֲלֹק מֵי הַיָּם לִפְנֵי בְּנֵי יִשְׂרָאֵל",
+ "Ve-gam bi-Yehoshua achat-esre pe'amim mayim: shemone pe'amim mei ha-Yarden, ve-shalosh pe'amim mayim she-hitna lachalok mei ha-yam lifnei benei Yisra'el.",
+ "And also in Joshua water eleven times: eight times the waters of the Jordan, and three times water, that He made the condition to divide the waters of the sea before the children of Israel.",
+ "In Joshua too 'water' comes eleven times: eight times 'the waters of the Jordan', and three times the water He had set the condition to split before Israel.",
+ "Joshua 3-4, the crossing of the Jordan. Eight and three make eleven; we have not checked the count in Joshua.",
+ {}),
+# 7
+("וכן וישב הים לפנות בקר לאיתנו: לתנאו שהתנה עם הים מששת ימי בראשית.",
+ "וְכֵן וַיָּשָׁב הַיָּם לִפְנוֹת בֹּקֶר לְאֵיתָנוֹ לִתְנָאוֹ שֶׁהִתְנָה עִם הַיָּם מִשֵּׁשֶׁת יְמֵי בְרֵאשִׁית",
+ "Ve-khen va-yashov ha-yam lifnot boker le-eitano: li-tna'o she-hitna im ha-yam mi-sheshet yemei vereshit.",
+ "And so 'and the sea returned toward morning to its strength (le-eitano)': to its condition (li-tna'o) that He made with the sea from the six days of Creation.",
+ "So too 'toward morning the sea returned to its full flow' (le-eitano): read li-tna'o, 'to its condition', the condition God set with the sea in the six days of Creation.",
+ "Exodus 14:27, with the wordplay of Genesis Rabbah 5:5: at Creation God made the sea promise to split for Israel.",
+ {}),
+# 8
+("והמים העליוני׳ תלויי׳ במאמר הקב״ה: בין המים אשר על הרקיע לא נאמר, אלא מעל לרקיע, כלומר שתלויין במאמר.",
+ "וְהַמַּיִם הָעֶלְיוֹנִים תְּלוּיִים בְּמַאֲמַר הַקָּדוֹשׁ-בָּרוּךְ-הוּא בֵּין הַמַּיִם אֲשֶׁר עַל הָרָקִיעַ לֹא נֶאֱמַר אֶלָּא מֵעַל לָרָקִיעַ כְּלוֹמַר שֶׁתְּלוּיִין בְּמַאֲמָר",
+ "Ve-ha-mayim ha-elyonim teluyim be-ma'amar ha-kadosh-barukh-hu: bein ha-mayim asher al ha-rakia lo ne'emar, ella me-al la-rakia, kelomar she-teluyin be-ma'amar.",
+ "And the upper waters hang on the word of the Holy One, blessed be He: 'between the waters that are on the firmament' is not said, but 'above the firmament', that is, that they hang on a word.",
+ "The upper waters hang on the word of the Holy One: Scripture does not say 'the waters on the firmament' but 'the waters above the firmament', meaning that they are held up by His word alone.",
+ "Genesis 1:7; compare Genesis Rabbah 4:3, 'the upper waters hang by a word'.",
+ {}),
+]

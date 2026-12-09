@@ -227,3 +227,4 @@
 2026-12-09 raziel-225 (scan p. 45 lines 38-42, fol. 23a): 6 units, 94 words; 225: paths of the stars Raziel-226 starts scan p. 46 line 1.
 2026-12-09 raziel-226 (scan p. 46 lines 1-7, fol. 23b): 8 units, 137 words; 226: water, glassblower image Raziel-227 starts וחלק המים לג׳ חלקים.
 2026-12-09 raziel-227 (scan p. 46 lines 7-13, fol. 23b): 7 units, 98 words; 227: three parts of the waters Raziel-228 starts ובסוטה י״א פעמים מים.
+2026-12-09 raziel-228 (scan p. 46 lines 13-19, fol. 23b): 8 units, 130 words; 228: water eleven times Raziel-229 starts פלג אלהים מלא מים.

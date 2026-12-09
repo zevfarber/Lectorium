@@ -1,7 +1,7 @@
 # Draft packet — ramayana-027: Viśvāmitra gives Rāma the divine weapons (Bālakāṇḍa 27; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-126 novel tokens (novel-forms.json), 63 known (known-forms.json — reuse their readings and glosses).
+123 novel tokens (novel-forms.json), 66 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

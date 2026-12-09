@@ -29,3 +29,25 @@ Considered and refused:
 - 24 · n ime sma = smaḥ with visarga dropped: plausible and stated as such; kept. Interpolated bracketed verse after śl. 24 is mentioned in reader terms: correct.
 - 26 · n abhivādya (causative absolutive), upacakrame (perfect middle) with dative: correct.
 - About is empty: not the first sarga of a kāṇḍa; correct. No footnotes or misprints for this sarga.
+
+## Pass 2
+
+- gloss परतेजोपकर्षणम् · reading/lemma · major · split as para-tejas-upakarṣaṇam (upa-kṛṣ); tejaḥ + upa- could not give -opa-, and it disagreed with the note to śl. 18 · now para-tejaḥ-apakarṣaṇam, lemma apakarṣaṇa (apa-kṛṣ), with the sandhi (-aḥ + a- → -o, the a dropped without the avagraha sign).
+- gloss शीतेषुमथ · gloss · major · śīteṣum labelled acc. sg. n.; a neuter u-stem has acc. śīteṣu · now acc. sg. m.
+- gloss भविष्यध्वमिति · gloss · major · bhaviṣyadhvam labelled "future 2 pl. middle" (the error fixed in the note in pass 1; that would be bhaviṣyadhve) · now future stem with the middle imperative ending -dhvam, an epic commanding future.
+- gloss मोदकी, शिखरी · gloss · major · labelled "nom./acc. sg. f."; the acc. sg. would be -īm, and the note reads them as duals with gade · now epic acc. dual f. agreeing with gade (classical -yau).
+- gloss किंकरास्तव · reading/lemma · minor · kiṅkara for the printed anusvāra (किं) · now kiṃkara, as in the note.
+- gloss संवर्तं · gloss · minor · 'the destroyer' was an interpretation, not the word's sense · now 'the rolling-up' (of the worlds at an age's end), as in the note.
+- gloss दद्मि · gloss · style · added "epic for dadāmi".
+- gloss वशीकृत्य · gloss · minor · cvi described as "lengthened" a; the a is replaced by ī · now "its final a becomes ī".
+- 3 (śl. 3) · n · minor · same "a lengthened to ī" for the cvi · now "its final a turned to ī".
+- 4 (śl. 4) · n · minor · vṛddhi described as "lengthen the first vowel", wrong for Indra → aindra, Śiva → śaiva · now "strengthen" with the actual changes (a → ā, i/e → ai, u → au).
+- 26 (śl. 26) · i · style · "glad at heart and in great splendour" turned the epithet mahātejāḥ into a circumstance · now "Rāma of great splendour, glad at heart".
+
+Considered and refused:
+- All other 112 gloss entries checked against text and grammar: readings, sandhi notes, lemmas and labels correct.
+- क्रौञ्चमस्त्रं gloss "(heron)": a gloss of the bird, harmless beside the house rule that krauñca stays krauñca in l/i; kept.
+- प्राञ्जलयस्तदा lemma pra-añjali: shows the make-up of prāñjali, which the gloss names; kept.
+- दुर्लभम् nom. sg. n.: predicate of sarvasaṃgrahaṇam; correct.
+- ददाम्यहमनुत्तमम् anuttama acc. sg. n.: agrees with astram as the note says; correct.
+- units.json re-read: no further errors in l, i or n; line counts match; t byte-identical; no reader-facing mention of tools or files.

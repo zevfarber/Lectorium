@@ -250,3 +250,4 @@
 2026-12-09 raziel-248 (scan p. 48 lines 22-24, fol. 24b): 2 units, 50 words; 248 published in-session Raziel-249 starts עד שהעלה הקב״ה המים העליונים.
 2026-12-09 raziel-249 (scan p. 48 lines 24-29, fol. 24b): 5 units, 97 words; 249 published in-session Raziel-250 starts כל שכן מפני חום השמש.
 2026-12-09 raziel-250 (scan p. 48 lines 29-33, fol. 24b): 3 units, 79 words; 250 published in-session Raziel-251 starts הרקיע ממונה חרדני״אל.
+2026-12-09 raziel-251 (scan p. 48 lines 34-36, fol. 24b): 2 units, 45 words; 251 published in-session Raziel-252 starts next section after the colon.

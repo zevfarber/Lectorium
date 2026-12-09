@@ -46,4 +46,5 @@ jobs:
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           N=$(git diff --cached --name-only | wc -l | tr -d ' ')
           git commit -m "Run 3 sources fetched ($N file(s)) [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
+          # -X theirs: a concurrent run's fetch-log entries lose to ours rather than the whole fetch being lost (2026-12-09)
+          for i in 1 2 3; do (git pull --rebase -X theirs origin main || git rebase --abort) && git push && break; sleep 10; done

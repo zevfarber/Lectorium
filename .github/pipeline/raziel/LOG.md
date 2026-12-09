@@ -269,4 +269,5 @@
 2026-12-09 raziel-267 (scan p. 50 lines 30-38, fol. 25b): 5 units, 148 words; 267 published in-session Raziel-268 starts ומאחר שהכל נאצל מסוד ארבעה יסודות.
 2026-12-09 raziel-268 (scan p. 50 lines 38-39, p. 51 lines 1-12, fol. 25b-26a): 7 units, 244 words; 268 published in-session Raziel-269 starts ותדע כי כל כח שם הנכבד והנורא.
 2026-12-09 raziel-269 (scan p. 51 lines 13-17, fol. 26a): 3 units, 70 words; 269 published in-session Raziel-270 starts או אם תבין סוד הה״א בציורה.
-2026-12-09 raziel-270 (scan p. 51 lines 17-33 (middle column and below), fol. 26a): 3 units, 108 words; 270 published in-session Raziel-271 starts ולעמ״ר ל״ך יו״ם אף שנ׳.
+2026-12-09 raziel-270 (scan p. 51 lines 17-33 (middle column and below), fol. 26a): 3 units, 108 words; 270 published in-session Raziel-271 starts ה׳ ראשונה של שם (right column of p. 51).
+2026-12-09 raziel-271 (scan p. 51 lines 19-29 (right column), fol. 26a): 2 units, 58 words; 271 published in-session Raziel-272 starts עשו יהיה לקפ״ח.

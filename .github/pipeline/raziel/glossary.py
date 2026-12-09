@@ -3300,7 +3300,7 @@ G = {
 "סבא": "סָבָא — the elder — Aramaic, 'old man'; ישראל סבא, Jacob himself",
 "וישראל": "וְיִשְׂרָאֵל — and Israel",
 "ראו": "רָאוּ — saw — ראה, past pl.",
-"אמרו": "אָמְרוּ — said — אמר, past pl.; also אִמְרוּ — say! (imperative pl.; Isa 40:9 has the feminine אמרי)",
+"אמרו": "אָמְרוּ — said — אמר, past pl.; also אִמְרוּ — say! (imperative pl.; Isa 40:9 has the feminine אמרי); also אָמְרוֹ — his saying",
 "שירה": "שִׁירָה — song",
 "מאז": "מֵאָז — from 'Then'",
 "ישיר": "יָשִׁיר — sang — שיר, imperfect (after אז, past sense)",
@@ -11310,4 +11310,8 @@ G = {
 "הגאונים": "הַגְּאוֹנִים — the Geonim, heads of the Babylonian academies (גאון, plural)",
 "הקדומים": "הַקְּדוּמִים — the early, ancient ones (קדום, plural)",
 "נעול": "נָעוּל — locked (Song of Songs 4:12)",
+"וה": "וָאו-הֵא — vav-he, the second half of the four-letter Name (said by letter names)",
+"הפועל": "הַפּוֹעַל — the act, actuality (as opposed to power, potential)",
+"שאינה": "שֶׁאֵינָהּ — that is not (ש + אין + her)",
+"מש": "מָשׁ — departing, ceasing (participle of מוש)",
 }

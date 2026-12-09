@@ -120,3 +120,4 @@
 2026-12-09 raziel-118 (scan p. 34, four lines below the lifespan passage, fol. 17b): 4 units, 64 words; 118 drafted in-session Raziel-119 starts כוכ״ב נוג״ה ממונה על החן.
 2026-12-09 raziel-119 (scan p. 34, two lines, fol. 17b): 3 units, 49 words; 119 drafted in-session Raziel-120 starts חמ״ה ממונה להבדיל.
 2026-12-09 raziel-120 (scan p. 34, two lines, fol. 17b): 3 units, 41 words; 120 drafted in-session Raziel-121 starts ואעפ״י שהן ממונים.
+2026-12-09 raziel-121 (scan p. 34, four lines, fol. 17b): 5 units, 78 words; 121 drafted in-session Raziel-122 starts מכאן אמרו רבותינו ז״ל.

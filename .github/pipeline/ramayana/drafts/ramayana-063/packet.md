@@ -1,7 +1,7 @@
 # Draft packet — ramayana-063: Menakā and the rank of maharṣi (Bālakāṇḍa 63; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-93 novel tokens (novel-forms.json), 111 known (known-forms.json — reuse their readings and glosses).
+91 novel tokens (novel-forms.json), 113 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

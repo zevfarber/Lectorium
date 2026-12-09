@@ -1,7 +1,7 @@
 # Draft packet — ramayana-056: Vasiṣṭha's brahmadaṇḍa swallows Viśvāmitra's weapons (Bālakāṇḍa 56; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-100 novel tokens (novel-forms.json), 81 known (known-forms.json — reuse their readings and glosses).
+97 novel tokens (novel-forms.json), 84 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

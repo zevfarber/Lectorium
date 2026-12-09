@@ -97,3 +97,4 @@
 2026-12-09 raziel-095 (scan pp. 31-32 (p. 31 line 40 to p. 32 line 3), fol. 16a-16b): 4 units, 67 words; raziel-095 drafted in-session: the last four overseers (p. 31 line 40 to p. 32 line 3) Raziel-096 starts the heading עמואל: המלאך הממונה על הוילון.
 2026-12-09 raziel-096 (scan p. 32 lines 4-8, fol. 16b): 7 units, 73 words; raziel-096 drafted in-session: Amuel and the roads of heaven (p. 32 lines 4-8) Raziel-097 starts בכל מקום שכתוב השמים או בשמים.
 2026-12-09 raziel-097 (scan p. 32 line 8 and right column, fol. 16b): 8 units, 87 words; raziel-097 drafted in-session: the heavens like a dome, with the drawing (p. 32) Raziel-098 starts וחתם השמי׳ והארץ בטבע׳.
+2026-12-09 raziel-098 (scan p. 32 right column, fol. 16b): 7 units, 86 words; raziel-098 drafted in-session: sealed with Ehyeh (p. 32 right column) Raziel-099 starts ומה שפתח צפון שבו ירדה שכינה.

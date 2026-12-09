@@ -136,3 +136,4 @@
 2026-12-09 raziel-134 (scan p. 35 lines 36-41, fol. 18a): 6 units, 110 words; 134 drafted in-session Raziel-135 starts ולמשול שבעה מערכות.
 2026-12-09 raziel-135 (scan p. 35 line 41 to p. 36 line 5, fol. 18a): 5 units, 113 words; 135 drafted in-session Raziel-136 starts הנה חכם אחד במזלו׳.
 2026-12-09 raziel-136 (scan p. 36 lines 5-10, fol. 18b): 5 units, 84 words; 136 drafted in-session Raziel-137 starts הרקיע הזה עלינו.
+2026-12-09 raziel-137 (scan p. 36 lines 10-14, fol. 18b): 5 units, 82 words; 137 drafted in-session Raziel-138 starts ואין מי שיוכל לעבור בו.

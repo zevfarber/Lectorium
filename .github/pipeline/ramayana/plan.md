@@ -25,7 +25,7 @@
 | ramayana-019 |  |  | published |
 | ramayana-020 |  |  | published |
 | ramayana-021 |  |  | established |
-| ramayana-022 |  |  | todo |
+| ramayana-022 |  |  | established |
 | ramayana-023 |  |  | todo |
 | ramayana-024 |  |  | todo |
 | ramayana-025 |  |  | todo |

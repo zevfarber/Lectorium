@@ -1,7 +1,7 @@
 # Draft packet — ramayana-062: Śunaḥśepa saved by Viśvāmitra (Bālakāṇḍa 62; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-123 novel tokens (novel-forms.json), 88 known (known-forms.json — reuse their readings and glosses).
+120 novel tokens (novel-forms.json), 91 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

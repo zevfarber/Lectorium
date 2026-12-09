@@ -68,3 +68,4 @@
 - 2026-12-09 · ramayana-059 · Bālakāṇḍa 59: Viśvāmitra curses the sons of Vasiṣṭha · 23 units · 82 new glossary forms · review: 3 major, 12 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-060 · Bālakāṇḍa 60: Triśaṅku's ascent and the new heavens · 35 units · 123 new glossary forms · review: 3 major, 18 minor, 11 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-061 · Bālakāṇḍa 61: Viśvāmitra at Puṣkara; Ambarīṣa buys Śunaḥśepa · 24 units · 98 new glossary forms · review: 6 major, 12 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-062 · Bālakāṇḍa 62: Śunaḥśepa saved by Viśvāmitra · 29 units · 120 new glossary forms · review: 3 major, 16 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

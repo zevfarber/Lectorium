@@ -180,3 +180,4 @@
 2026-12-09 raziel-178 (scan p. 40 lines 21-27, fol. 20b): 7 units, 137 words; moon between two clouds, covered and uncovered, Ps 81:4. Raziel-179 starts רבי נהוראי אמר.
 2026-12-09 raziel-179 (scan p. 40 lines 28-30, fol. 20b): 2 units, 46 words; Rabbi Nehorai, eclipses, Jer 10:2. Raziel-180 starts אור הלבנה פעמים נכסה.
 2026-12-09 raziel-180 (scan p. 40 lines 30-38, fol. 20b): 8 units, 152 words; moon's roads, planetary houses, Rahatiel, Kokhaviel. Raziel-181 starts והכל תלוי בתלי.
+2026-12-09 raziel-181 (scan p. 40 lines 38-41, p. 41 lines 1-2, fol. 20b-21a): 7 units, 107 words; the Teli, king over the lights; end of p. 40. Raziel-182 starts והוא מאש וממים.

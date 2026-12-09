@@ -1,0 +1,60 @@
+# raziel-181: scan p. 40 lines 38-41 and p. 41 lines 1-2 (fol. 20b-21a). Everything hangs on the Teli, the great twisting serpent stretched across the firmament, king over the lights and the signs.
+EMEND = []
+U = [
+# 1
+("והכל תלוי בתלי, שברא הקב״ה.",
+ "וְהַכֹּל תָּלוּי בַּתְּלִי שֶׁבָּרָא הַקָּדוֹשׁ־בָּרוּךְ־הוּא",
+ "Ve-ha-kol talui ba-Teli, she-bara ha-Kadosh-Barukh-Hu.",
+ "And everything hangs on the Teli, which the Holy One, blessed be He, created.",
+ "Everything hangs on the Teli, which the Holy One, blessed be He, created.",
+ "The Teli is the celestial dragon of Sefer Yetsirah 6:1, 'the Teli in the world is like a king on his throne'; its head and tail were met in part 139. The name plays on talui, 'hanging'.",
+ {"p": True, "nmw": ["בתלי"]}),
+# 2
+("הרקיע הזה שעלינו הוא החליק לז׳; ברא את התלי מראש ומאש וממים, כדמות תנין גדול כנחש עקלתון.",
+ "הָרָקִיעַ הַזֶּה שֶׁעָלֵינוּ הוּא הֶחָלוּק לְשִׁבְעָה בָּרָא אֶת הַתְּלִי מֵרֹאשׁ וּמֵאֵשׁ וּמִמַּיִם כִּדְמוּת תַּנִּין גָּדוֹל כְּנָחָשׁ עֲקַלָּתוֹן",
+ "Ha-rakia ha-ze she-aleinu hu he-chaluk le-shiv'a; bara et ha-Teli me-rosh u-me-esh u-mi-mayim, ki-dmut tannin gadol ke-nachash akallaton.",
+ "This firmament that is above us is the one divided into seven; He created the Teli from the beginning, and from fire and from water, in the likeness of a great sea-serpent, like a twisting serpent.",
+ "The firmament above us is the one divided into seven. He made the Teli at the beginning, out of fire and water, in the form of a great dragon, a twisting serpent.",
+ "'Twisting serpent' (nachash akallaton) is Isaiah 27:1. We cannot read החליק לז׳ or מראש with confidence: we take the first as 'divided into seven' and the second as 'from the beginning'; מראש may be a misprint for מרוח, 'from air', which would give the three elements of Sefer Yetsirah, air, fire and water.",
+ {"nmw": ["התלי"]}),
+# 3
+("ועשה לו ראש וזנב, והניחו בגובי הרקיע במקום אמרה, ונטהו מקצה לקצה כבריח.",
+ "וְעָשָׂה לוֹ רֹאשׁ וְזָנָב וְהִנִּיחוֹ בְּגָבְהֵי הָרָקִיעַ בִּמְקוֹם אֶמְצַע וּנְטָאוֹ מִקָּצֶה לְקָצֶה כִּבְרִיחַ",
+ "Ve-asa lo rosh ve-zanav, ve-hinnicho be-govhei ha-rakia bi-mkom emtsa, u-neta'o mi-katse le-katse ki-vriach.",
+ "And He made for it a head and a tail, and set it in the heights of the firmament in the middle place, and stretched it from end to end like a bar.",
+ "He gave it a head and a tail, set it high in the firmament at the middle, and stretched it from one end to the other like a crossbar.",
+ "Compare Isaiah 27:1, 'the serpent, the bar (bariach)', and the middle bar of the Tabernacle that ran 'from end to end' (Exodus 26:28). The print has אמרה; we cannot read it with confidence and take it as 'middle'.",
+ {}),
+# 4
+("הנחש עקלתון והמוקל שלו באמצע אורכו, וחצי נטייתו כשבעת גדולה.",
+ "הַנָּחָשׁ עֲקַלָּתוֹן וְהַמּוֹקֵד שֶׁלּוֹ בְּאֶמְצַע אָרְכּוֹ וַחֲצִי נְטִיָּתוֹ כְּטַבַּעַת גְּדוֹלָה",
+ "Ha-nachash akallaton ve-ha-moked shello be-emtsa orko, va-chatsi netiyyato ke-tabba'at gedola.",
+ "The twisting serpent, and its centre is in the middle of its length, and half its bend is like a great ring.",
+ "It is the twisting serpent: its centre lies at the middle of its length, and half of its curve is like a great ring.",
+ "We cannot read this sentence with confidence. The print has והמוקל, which we take as והמוקד, 'its centre' (ל for ד), and כשבעת, which we take as כטבעת, 'like a ring'.",
+ {}),
+# 5
+("וכל הכוכבים והמזלות אדוקים בו; כל הכוכבים ושני המאורות וי״ב מזלות, הוא נתמנה מלך על כולם לנהגם, בין טוב בין רע.",
+ "וְכָל הַכּוֹכָבִים וְהַמַּזָּלוֹת אֲדוּקִים בּוֹ כָּל הַכּוֹכָבִים וּשְׁנֵי הַמְּאוֹרוֹת וּשְׁנֵים־עָשָׂר מַזָּלוֹת הוּא נִתְמַנָּה מֶלֶךְ עַל כֻּלָּם לְנַהֲגָם בֵּין טוֹב בֵּין רַע",
+ "Ve-khol ha-kokhavim ve-ha-mazzalot adukim bo; kol ha-kokhavim u-shenei ha-me'orot u-shenem-asar mazzalot, hu nitmanna melekh al kullam le-nahagam, bein tov bein ra.",
+ "And all the stars and the signs are fastened to it; all the stars and the two lights and twelve signs, it was appointed king over all of them to lead them, whether for good or for bad.",
+ "All the stars and signs are fastened to it. Over all the stars, the two great lights and the twelve signs it was made king, to lead them for good or for ill.",
+ "Sefer Yetsirah 6:1 calls the Teli a king on his throne.",
+ {}),
+# 6
+("והוא מכהה אורן של ב׳ המאורות וז׳ כוכבים, והוא המוליך והמביא את המאורות והמזלות ממזרח למערב וממערב למזרח.",
+ "וְהוּא מַכְהֶה אוֹרָן שֶׁל שְׁנֵי הַמְּאוֹרוֹת וְשִׁבְעָה כּוֹכָבִים וְהוּא הַמּוֹלִיךְ וְהַמֵּבִיא אֶת הַמְּאוֹרוֹת וְהַמַּזָּלוֹת מִמִּזְרָח לְמַעֲרָב וּמִמַּעֲרָב לְמִזְרָח",
+ "Ve-hu makhhe oran shel shenei ha-me'orot ve-shiv'a kokhavim, ve-hu ha-molikh ve-ha-mevi et ha-me'orot ve-ha-mazzalot mi-mizrach le-ma'arav u-mi-ma'arav le-mizrach.",
+ "And it dims the light of the two lights and seven stars, and it is the one that leads and brings the lights and the signs from east to west and from west to east.",
+ "It darkens the light of the two great lights and the seven planets, and it carries the lights and the signs from east to west and back from west to east.",
+ "The darkening is the eclipse: the Teli's head and tail are the points where eclipses fall. The last words of this sentence run over to the top of scan p. 41.",
+ {}),
+# 7
+("והוא המחזיר את ה׳ הכוכבים לאחור, והוא המעכב אותו לעמוד במקום אחר מלילך לא לפנים ולא לאחור, והוא הוא המוליך אותם הילוך ישר.",
+ "וְהוּא הַמַּחֲזִיר אֶת חֲמֵשֶׁת הַכּוֹכָבִים לְאָחוֹר וְהוּא הַמְעַכֵּב אוֹתוֹ לַעֲמוֹד בְּמָקוֹם אֶחָד מִלֵּילֵךְ לֹא לְפָנִים וְלֹא לְאָחוֹר וְהוּא הוּא הַמּוֹלִיךְ אוֹתָם הִלּוּךְ יָשָׁר",
+ "Ve-hu ha-machazir et chameshet ha-kokhavim le-achor, ve-hu ha-me'akkev oto la'amod be-makom echad mi-lelekh lo le-fanim ve-lo le-achor, ve-hu hu ha-molikh otam hillukh yashar.",
+ "And it is the one that turns the five stars back, and it is the one that holds it back to stand in one place from going, neither forward nor backward, and it, it is the one that leads them in a straight course.",
+ "It turns the five planets backward; it holds a planet still in one place, going neither forward nor back; and it is the one that leads them on their straight course.",
+ "This describes the five planets' retrograde motion and their 'stations', when they seem to stand still. The print has אחר, 'another', where the sense wants אחד, 'one' (ר for ד); we read אחד.",
+ {}),
+]

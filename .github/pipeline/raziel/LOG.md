@@ -141,3 +141,4 @@
 2026-12-09 raziel-139 (scan p. 36 lines 18-21, fol. 18b): 3 units, 49 words; 139 drafted in-session Raziel-140 starts מן ראש התלי עומד במזל.
 2026-12-09 raziel-140 (scan p. 36 lines 21-25, fol. 18b): 7 units, 89 words; 140 drafted in-session Raziel-141 starts טא״ק אש.
 2026-12-09 raziel-141 (scan p. 36 lines 25-29, fol. 18b): 5 units, 63 words; 141 drafted in-session Raziel-142 starts שנים עשר מזלות.
+2026-12-09 raziel-142 (scan p. 36 lines 30-33, fol. 18b): 4 units, 60 words; 142 drafted in-session Raziel-143 starts כוכב משהתחיל טלה לשקוע.

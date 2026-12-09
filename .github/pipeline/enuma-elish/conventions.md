@@ -59,8 +59,10 @@ Marduk is `{d}AMAR.UTU` (Langdon's ilu Marduk), Bēl `{d}EN`; `bukru` "firstborn
 
 ## House renderings and sign decisions added by enuma-elish-05 (2026-12-09)
 Top-level speech in double quotes, speech quoted inside it in single. `karšu` "mind/inner self" kept; `ālik maḫri(ša)` "who goes before (her)"; `izziš` "in fury"; `qâliš ušbū` "they sat in silence"; `uštābil libbašu` "he pondered in his heart"; Langdon's normalized words written with the usual logograms: libba = ŠÀ, sûn = ÚR, ḳaḳḳad = SAG.DU, napišti = ZI, ilu = DINGIR, abî = AD, šaptê = NUNDUN{meš} (KA×NUN, tentative); syllable muḫ = U + KA (as UGU). Wholly lost lines: one `lost` unit per line (LACUNA), l and i "[…]".
+
 ## House renderings and sign decisions added by enuma-elish-07 (2026-12-09)
 Gaga "Gaga", Anšar's vizier (`sukkallu`, Langdon's normalized sukkallu = SUKKAL, the sign LUḪ); `mutīr gimilli` "avenger"; `ipšu pî` "the word (lit. making) of the mouth" (III 51, 57, 62); `šīmta šâmu` "decree the destiny"; `Upšukkinakku` kept as a name ("the Upšukkinakku", the gods' assembly hall); `qerītu` "feast"; `lišāna šakānu` "talk together"; quotations: Anšar's speech “ ”, the message inside it ‘ ’, speeches quoted in the message “ ”. Signs: as 04/09/13, plus mir = MIR (DUN₃ gunû gunû, tentative); Gibil = {d}BIL.GI where Langdon notes BIL-GI, {d}GIŠ.BAR where he notes giš-BAR.
+
 ## House renderings and sign decisions added by enuma-elish-10 (2026-12-09)
 `ḫāʾiru` "husband" (Kingu); `ummatu` "host"; `šašmu` "single combat"; `abkal ilāni` "the sage of the gods" (NUN.ME); `imḫullu` "the Evil Wind" again; `šalamtu` "corpse, carcass"; `tû` / `šiptu` "spell" / "incantation"; lullu "falsehood" filed apart from lullû "primeval man". Signs: wa = PI, ʾi/ʾe/aʾ = AḪ, ṭal = RI, iṭ = Á, ep = IB, par = UD, tin = DIN, lak = ŠID (tentative), tib = LU (tentative), ḫaz = TAR (tentative). Still UNID: qab, ruk, šip, ras, ṭil, šit, šur, qit, suk.
 
@@ -69,3 +71,6 @@ Marduk's names (Tablet VI 101 to the end of VII) are kept untranslated in l and 
 
 ## House renderings and sign decisions added by enuma-elish-08 (2026-12-09)
 A repeated passage keeps the renderings of its first occurrence; the notes give the new spellings and refer back by line. Gaga's speech (III 71–124) “ ”, the speeches inside it ‘ ’. `nâqu` “to wail”; `innišqū aḫu aḫi` “they kissed one another”; `šikru` “strong drink”. Signs: nap = NAB (AN over AN), en = EN, nun = NUN, us = UZ₃; Langdon's normalized words written with the usual logograms: irat = GABA, puḫri = UKKIN, kakka/kakki = GIŠ.TUKUL, šimāti = NAM{meš}, ūmê = UD{meš}, ugallê = UD.GAL{meš}, mušruššê = {d}MUŠ.ḪUŠ{meš}, ilāni rabûti = DINGIR GAL{meš} (Langdon AN-GAL-MEŠ); Igigi (normalized) a ⬚ logogram with {d}.
+
+## House renderings and sign decisions added by enuma-elish-06 (2026-12-09)
+`mutīr gimilli` "avenger" (also for Marduk's title in 94); `ašar pirišti` "secret chamber"; `ipuš pîka` "speak"; `bānû` "creator"; `ūmī` in `narkabat ūmī` "storms"; Ubšukkinakku kept as a name ("the gods' assembly hall" in the note). Signs: tuq = TUK, nar = LUL, ár = UB, ana (in ana-ku) = DIŠ, šà = ŠÀ, ṭe = TE, ban = BAN, tak = DAG, bal = BAL, ukkin = UKKIN; ái = A.A, šuk = PAD, mit = BAD, se = SI (as Tablet IV); rabûti = GAL{meš}. Still unidentified here (⬚): mil, nap, šap, líb, laṭ, tiš, mim.

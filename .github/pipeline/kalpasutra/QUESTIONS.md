@@ -22,3 +22,8 @@
 - 011: §76 corrected to Jacobi's cauddasanhaṃ (dental n; his footnote "ṇh E" confirms); the establisher had cauddasaṇhaṃ. Re-pinned ef0f4160a7ae. §78 has cauddasaṇhaṃ as printed.
 - 013 (2026-12-09): §97 "deva-sannivāyā" — the letters on p. 57 are damaged (6 minims after "sa", dot misplaced); Jacobi's glossary (p. 168) enters the word as saṃnivāya (saṃnipāta). Decided meanwhile: text kept as pinned (sannivāyā), the note gives saṃnivāyā as possibly the true reading. If Zev prefers the glossary's spelling, change the established text and re-pin.
 - 013: Jacobi contradicts himself on §98's bracketed sentence — fn 98.12 "not in the Mss." vs Note p. 109 "found only in CE and the Saṃdehaviṣauṣadhi and Kiraṇāvalī". The note quotes both.
+
+## 2026-12-09 — Run 3, draft 018
+- Fast formula: published 016 has `i` "fasting, without water, the fast of the sixth meal"; conventions (016) record "with a fast of the sixth meal, without water". Decided meanwhile: 018 (§147) follows conventions; 016 untouched.
+- Lunar mansions: the pilot says 27 nakṣatras; Jain astronomy also counts 28 (with Abhijit). Decided meanwhile: 018 keeps 27 for consistency with the pilot; worth settling for the whole work.
+- §148 kāle gacchai: kāle read as nominative ("time passes") with a locative reading noted as possible; glossary hedged.

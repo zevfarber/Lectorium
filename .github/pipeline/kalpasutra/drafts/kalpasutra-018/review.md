@@ -47,3 +47,64 @@ The established text of §132 (source/established/kalpasutra-017.json, and part 
 - Unit 1 `i` "They said:" inserted before the answer: it is an interpretation of se kim āhu, but the note states the doubt; kept.
 - Unit 27 `l` "in-the-scribes'-hall" for rajjū-sabhāe follows the commentary rather than the bare words; the note says the meaning of rajjū- is uncertain; kept.
 - Unit 45 vakkaṃte "entered" against the pilot's "descended": conventions (011) set vakkam- "enter (the womb)"; kept.
+
+## Pass 2
+
+The reviewer re-read conventions.md, which now lists house renderings for 014–017, and checked every unit against those renderings, the published parts 014–017 and the pass-1 edits. Every entry of gloss.json was checked against its form and against Jacobi's printed Glossary (page images, PDF 145–191). The pages looked at include pp. 129–131, 133–135, 155–157 and 167–169, plus a contact sheet of the remaining page tops. Edits to both files were made by script. No `t` was changed, and the units still tile the 18 blocks (46 units). gloss.json parses. Every key of novel-forms.json (130) has an entry and there are no extra keys. Each compound has one entry per printed member, and every `__broaden__` key is in known-forms.json (111).
+
+### Changes: units.json (unit · field · severity · what · done)
+- 1 · n · minor · āhu given flatly as "they said" (āhuḥ). Jacobi's glossary has "āhu = āha" (3rd sg.) · now gives both and says the number is uncertain.
+- 2 · n · minor · Pass 1 replaced utkṛṣṭā with utkarṣikā, but Jacobi's glossary has "ukkosiya utkṛṣṭa 134–145" (and ukkosa = utkarṣa) · now cites Jacobi's utkṛṣṭa and gives the formal link to ukkosa/utkarṣa. Pass 1's removal of "ṛ → o" stands. pāmokkha: added Jacobi's prāmukhya.
+- 4 · n · minor · Saṃkhasayaga: Jacobi's glossary enters it as one n. pr. · this is now stated; "two names" stays as likely, not certain. auṇaṭṭhiṃ: added Jacobi's ekonaṣaṣṭi.
+- 9 · n · minor · saṃbhinna: Jacobi's glossary "id. (sampūrṇa) 140" was not cited · added.
+- 10 · n · minor · vaikurvin was given as plain Sanskrit · marked as reconstructed; Jacobi's veuvviya = vaikriya cited.
+- 17 · n · minor · "āgameṣyat" is not a Sanskrit form · now "most likely āgamiṣyat". Jacobi's glossary enters the word only under "āgama id. 145", and the note says so.
+- 23 · n · minor · pāuṇittā: Jacobi's glossary gives pūrayitvā · added beside prāpnoti.
+- 24 · n · minor · pālaittā: Jacobi's glossary gives pārayitvā (comm. pālayitvā) · added.
+- 27 · i · minor · conventions (016) set chaṭṭheṇaṃ bhatteṇaṃ apāṇaeṇaṃ as "with a fast of the sixth meal, without water". Pass 1 had followed 016's own `i` wording instead. Part 017 renders rajjū-sabhā "the hall of the scribes of King Hastipāla at Middle Pāvā" · both aligned.
+- 32 · n · style · Jacobi's glossary aśīta (for asīima) added.
+- 34 · n · minor · purisādāṇīya: Jacobi's glossary (ādāṇīya = ādeya = pradhāna, see puris°) was not cited · added.
+- Checked against the 014–017 renderings, no change needed: niggaṃtha/niggaṃthī "Nirgrantha monks/nuns" (unit 0, pass 1); chaumattha "not yet omniscient" (unit 23); aṇuttara "unsurpassed"; the nirvāṇa formula in units 15, 16, 30 and 31 (pass 1 already follows the 017 wording set in conventions).
+
+### Changes: gloss.json (form · severity · what · done)
+- ajiṇāṇaṃ · major · "Skt ajina" is the word for an antelope skin · "a-jina (Jacobi: asarvajña)", "not a Jina, not omniscient".
+- dūsama-susamāe · major · one entry for a two-member compound · split: dūsama (duḥṣama) + susamā (suṣamā).
+- ajjacaṃdaṇā-pāmokkhāo · major · three entries for a form printed with two members (AjjaCaṃdaṇā-pāmokkhāo) · two entries; Ajjacaṃdaṇā as Jacobi's n. pr.
+- saṃkhasayaga-pāmokkhāṇaṃ · major · three entries for two printed members · two entries; Saṃkhasayaga marked as Jacobi's n. pr., the two-name reading given as uncertain.
+- taccāo · major · "abl. sg. fem., agreeing with purisa-jugāo": juga is not feminine · "abl. sg. in -āo".
+- vīsaṃ-sāgarovama-ṭṭhiiyāo · major · "abl. sg. fem." (it agrees with kappāo) · "abl. sg. in -āo".
+- asīime · major · "loc. sg." (it is the nominative with ayaṃ … saṃvacchare) · "nom. sg. masc. in -e; in form also loc."; Jacobi's aśīta added.
+- teṇaue · major · "Skt triṇavati = ninety-three (loc. sg.)": the cardinal number, misspelt, and the wrong case · "trinavata, ordinal of trinavati; Jacobi trinavatitama", "ninety-third (nom. sg. masc. in -e)".
+- aṃtagaḍa-bhūmī, jug’-/pariyāy’-aṃtakaḍa-bhūmī, aṃtakaḍe · minor · Skt antakṛta · antakṛt (Jacobi).
+- kim āhu (āhu) · minor · "they said (perfect 3rd pl.)" only · Jacobi's "= āha" added; number left open.
+- ukkosiyā · minor · Jacobi's utkṛṣṭa kept (the glosser's choice matches him) · ukkosa/utkarṣa added to the lemma.
+- iṃdabhūi-, sulasā-revaī-pāmokkh° · style · Jacobi's prāmukhya added to pāmokkha.
+- chattīsaṃ, paṇapannaṃ · minor · lemma given as a feminine in -ā (chattīsā, paṇapannā) · stems chattīsa, paṇapanna; paṇapanna = pañcapañcāśat confirmed in Jacobi (p. 154).
+- auṇaṭṭhiṃ · style · Jacobi's ekonaṣaṣṭi added.
+- tinni · minor · "neut." only; here it goes with masc. sayā and fem. sāhassīo · "any gender".
+- savv’-akkhara-sannivāīṇaṃ · minor · sannivāi glossed "knowing the combinations of" (an incomplete gloss) · "having (knowledge of) the combinations (of letters, sounds)"; Jacobi's saṃnipātin confirmed.
+- vāgaramāṇāṇaṃ, vibhāvemāṇe · minor · "present participle middle": in Prakrit -māṇa is the ordinary participle and these verbs are not middle · "present participle in -māṇa"; vibhāvemāṇe now nom. only, with Skt vibhāvayamāna.
+- coddasapuvvīṇaṃ · minor · "spelling with dd" (both forms have dd; the difference is co-/cau-) · corrected.
+- saṃbhinna-… · minor · "sense as in Jacobi" was asserted without his glossary having been consulted · now verified ("saṃbhinna id. (sampūrṇa) 140") and cited.
+- veuvvīṇaṃ, veuvvi-saṃpayā · minor · "Skt vaikriyin" is not Sanskrit · "vaikurvin?; cf. vaikriya, Jacobi veuvviya".
+- āgamesi · minor · "Skt āgamiṣyat" given as certain · marked "?", with Jacobi's entry under āgama.
+- kevala-nāṇīṇaṃ, kevala-nāṇi-saṃpayā · style · kevala had no Skt · added.
+- pariyāy’-…, cau-vāsa-pariyāe, chaumattha-/kevali-/sāmanna-pariyāyaṃ · minor · the gloss was pinned to "standing as a monk", while §146 uses it for Mahāvīra's period as a kevalin; one lemma was spelled pariyāa · "period, course; …" first; lemma pariyāya throughout.
+- pāuṇittā, pālaittā · minor · Jacobi's pūrayitvā and pārayitvā (comm. pālayitvā) added.
+- tīhiṃ · style · lemma tī · ti.
+- purisādāṇīe · minor · Jacobi's ādeya = pradhāna added; sense marked uncertain.
+- citta-bahule, citta-bahulassa · minor · "the first month of the Indian year" (not general; reckonings differ) · "the spring month of March–April".
+- paṃc’-iṃdiyāṇaṃ · style · the bahuvrīhi sense "having five senses" added.
+- vāyaṇ’-aṃtare · style · lemma vāyaṇa → vāyaṇā (Skt vācanā is feminine).
+- all compounds with ’ · style · "(contracted before a vowel)" → "(final a elided before a vowel)", the wording of source/forms.json.
+- __broaden__ · minor · the 5 given were real but needed tightening. se: "je se" in dates is not covered by the known entry. maṇogae and bhāve: acc. pl. viikkaṃte: nom. sg. parisāe: the known entry said instr. sg.; here it is loc. sg. Six more known forms in this part also lacked the sense used here: sa-deva-maṇuyāsurāe (known "instr." → also loc.), cattāri (known pinned to mahāsumiṇe → also nom. pl. with sayā), bāyālīsaṃ and bāvattariṃ (known pinned to dreams → with vāsāiṃ), saṃvacchare (known loc. → also nom.), kāle (perhaps nom., uncertain) · added.
+
+### Refused
+- auṇaṭṭhiṃ lemma Sanskrit ūnaṣaṣṭi kept (it is good Sanskrit); Jacobi's ekonaṣaṣṭi added beside it, not substituted.
+- ajjiyā = āryikā kept, although Jacobi's glossary gives "ajjiyā āryā 135": āryikā is real Sanskrit and the exact match for the -iyā suffix.
+- addhanavamehi kept as one entry: it is printed as one word (Jacobi's glossary enters it under addha, "°navama 2, 147").
+- tīsaṃ (known) not broadened: its gloss already covers "with vāsāiṃ".
+
+### Open questions
+- In the published part 016 the `i` reads "fasting, without water, the fast of the sixth meal", but conventions (016) record "with a fast of the sixth meal, without water". This part follows conventions.
+- The 27/28 lunar-mansion question from pass 1 remains.

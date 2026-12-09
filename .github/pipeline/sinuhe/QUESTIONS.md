@@ -1,2 +1,26 @@
 # The Story of Sinuhe — questions for the owner
 
+
+## 2026-12-09 · sinuhe-01 establish stopped unfinished (one-off push session; claim released)
+What happened: the owner's one-time push session claimed sinuhe-01 (establish), rendered Maspero pp. 1–4 (PDF 69–72; 31 printed
+rows: p. 1 eight rows at y 130–323 pt, p. 2 ten, p. 3 eight, p. 4 five — p. 4 ends the continuous text block early, the rest of the
+page is footnotes) and read rows 1–4 of p. 1 sign by sign. The session had no Agent tool, so the two independent readers and the
+third reader the runbook requires could not be run as separate subagents; one reader alone, at the pace the type needs (two to
+four zoomed crops per row, plus sign-chart comparison), could not finish 31 rows, let alone draft, in the session. Nothing was
+established or pinned; the part stays `todo` for the scheduled run. No reading file is left behind, so the next readers stay
+independent.
+Notes for the next readers (sign identification only, from the type and from Unicode reference charts, not readings):
+- Several of Maspero's type forms are not obvious Gardiner matches. On p. 1 l. 1: (a) in *smr* "companion" a small perched bird
+  is set over D21 between U23 and the A21 classifier (his Glossaire, PDF p. 222, prints the same group: S29 U23 [bird over r]
+  A21 A1); which G-code it is was not settled; (b) the word Maspero reads *zâzâouîtou(?)* "domaines" (Glossaire PDF p. 251: "la
+  lecture est incertaine") is a horizontal bar with three short uprights (ends and middle) over X1 Z2 with a starred circle
+  (O49?) — no Unicode match found; it will need "approx" + "unsure"; (c) the classifier of *ity* "sovereign" is a standing king
+  holding a crook — no standing-king-with-crook code; nearest sign + "approx".
+- Matches that were checked against the Unicode chart: the tall hooked sign in *ity* is U33 (ti); the fish of *ꜥḏ-mr* is K3 over
+  N36; the harpoon of *wꜥty* is T21 (over D36, X1, Z4); the seal is S19; the bee group is L2 over X1 Z1 (no sedge); the tall lidded
+  jar in *ḥswt* (l. 4) is W14; the knobbed bar in the Senwosret cartouche is O34; the *Sṯtyw* group is S29 X1:F29 G4 T14 A1 Z2.
+- *ipt* (l. 4) is a flared cup-shaped measure with a triangle inside, on a bar, over X1 Z4, followed by O1: no certain code found
+  (W10/W11 are the nearest shapes).
+Decided meanwhile: nothing published; the next firing establishes sinuhe-01 from the start with two independent readers as
+the runbook says. Suggestion: a run that has the Agent tool should do this work; reading this type single-handed is slow and
+the unusual forms want a second pair of eyes.

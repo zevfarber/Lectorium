@@ -3227,3 +3227,6 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, for the publishing run (rule 5b candidates): P1183L01 بدمّك and P1183L03 ويدمّ (the dal has no dot; the sense wants ذمّ, 'blame'); P1187L11 الزرزور وصلى with a single و (the sense wants ووصلى); P1183L05 الْوُجُوةَ, twice, with ة (medium confidence).
 - P1185L12 is printed اَسْئَلُ اللّٰهَ, not اشمل; there is one dot over the س, and the metre agrees. Words the print runs together are archived as one word: ولولم, ولايحبون, يارفيعة, ولامثل, اوقضيب, اوفيل, اَوْخَطَرَتْ. A publishing run reads them as two.
 - Many prose words carry printed marks (the debate quotes the Qurʾān, pointed). The gate warns on each one; both passes or the adjudicator confirmed them. Nothing waits on the owner.
+
+## Night 334 (published 2026-12-09, unattended)
+- Kept as printed, read by sense and noted: P1178L05 فامرَت (the print's fatḥa forces amarat 'she ordered'; the sense wants fa-amartu, Jubayr ordering the boatmen); P1179L05 لذيد (dāl for dhāl, a spoken spelling of ladhīdh, not listed as a misprint); P1181L06 verse اِلَّا يَاعَيْنُ (sense wants alā; pointed verse is copied); P1182L01 وهي من الاخبار (awkward; possibly ومن). Tale name for the new story, from the running header: The Six Slave Girls. Nothing waits on the owner.

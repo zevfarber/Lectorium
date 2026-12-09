@@ -10838,4 +10838,7 @@ G = {
 "נתעלה": "נִתְעַלָּה — was exalted, rose",
 "המחברים": "הַמְחַבְּרִים — that join",
 "ומורים": "וּמוֹרִים — and point, and indicate",
+"שמורה": "שֶּׁמּוֹרֶה — that it points to, what it indicates",
+"החבור": "הַחִבּוּר — the joining",
+"פועלים": "פּוֹעֲלִים — workers, workings",
 }

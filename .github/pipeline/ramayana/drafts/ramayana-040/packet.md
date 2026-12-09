@@ -1,7 +1,7 @@
 # Draft packet — ramayana-040: The sons of Sagara dig to Kapila (Bālakāṇḍa 40; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-122 novel tokens (novel-forms.json), 80 known (known-forms.json — reuse their readings and glosses).
+118 novel tokens (novel-forms.json), 84 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

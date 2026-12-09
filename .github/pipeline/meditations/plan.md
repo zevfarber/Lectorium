@@ -1,6 +1,6 @@
 # Meditations — plan
 
-8 of 38 parts published. Parts end only at the end of a chapter and never cross a book.
+20 of 38 parts published. Parts end only at the end of a chapter and never cross a book.
 
 | part | cite | chapters | Greek words | status |
 |---|---|---|---|---|
@@ -12,18 +12,18 @@
 | meditations-006 | 3.6–16 | 11 | 1014 | published |
 | meditations-007 | 4.1–10 | 10 | 736 | published |
 | meditations-008 | 4.11–24 | 14 | 689 | published |
-| meditations-009 | 4.25–39 | 15 | 708 | todo |
-| meditations-010 | 4.40–51 | 12 | 686 | todo |
-| meditations-011 | 5.1–7 | 7 | 658 | todo |
-| meditations-012 | 5.8–12 | 5 | 771 | todo |
-| meditations-013 | 5.13–24 | 12 | 700 | todo |
-| meditations-014 | 5.25–36 | 12 | 708 | todo |
-| meditations-015 | 6.1–15 | 15 | 678 | todo |
-| meditations-016 | 6.16–29 | 14 | 676 | todo |
-| meditations-017 | 6.30–42 | 13 | 795 | todo |
-| meditations-018 | 6.43–59 | 17 | 700 | todo |
-| meditations-019 | 7.1–22 | 22 | 908 | todo |
-| meditations-020 | 7.23–54 | 32 | 937 | todo |
+| meditations-009 | 4.25–39 | 15 | 708 | published |
+| meditations-010 | 4.40–51 | 12 | 686 | published |
+| meditations-011 | 5.1–7 | 7 | 658 | published |
+| meditations-012 | 5.8–12 | 5 | 771 | published |
+| meditations-013 | 5.13–24 | 12 | 700 | published |
+| meditations-014 | 5.25–36 | 12 | 708 | published |
+| meditations-015 | 6.1–15 | 15 | 678 | published |
+| meditations-016 | 6.16–29 | 14 | 676 | published |
+| meditations-017 | 6.30–42 | 13 | 795 | published |
+| meditations-018 | 6.43–59 | 17 | 700 | published |
+| meditations-019 | 7.1–22 | 22 | 908 | published |
+| meditations-020 | 7.23–54 | 32 | 937 | published |
 | meditations-021 | 7.55–75 | 21 | 913 | todo |
 | meditations-022 | 8.1–14 | 14 | 683 | todo |
 | meditations-023 | 8.15–33 | 19 | 714 | todo |

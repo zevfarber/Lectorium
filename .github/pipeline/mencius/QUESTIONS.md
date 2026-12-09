@@ -9,3 +9,8 @@
 - 2026-12-09 · 孟子卷一 (scroll-end title) is printed as a unit at the end of mencius-05; the Analects build dropped such lines. Drop it from the archive if preferred.
 - 2026-12-09 · third wave, decided meanwhile: (1) 丒 printed for 丑 (2B.2, 景丒氏) kept as the edition's form — Zhu Xi's comment writes 丑; emend instead? (2) 2B.10 使己…亦已: third emend on sense alone (Zhao Qi's paraphrase supports it). (3) Modern reading printed against Zhu Xi's mark, mark stated in the note: 盻 xì (五禮反), 皜 hào, 睨 nì, 匐 fú, 瀹 yuè, 放 fàng, 比 bǐ; but 隠 yìn follows Zhu Xi (dictionaries keep it for 'lean on') — rule: follow Zhu Xi where a dictionary keeps his reading for that sense? (4) 三宿 kept sù, not xiǔ. (5) mencius-02 spells "license" (1A.7); house spelling "licence" — align? (6) Unsourced historical dates in 10's notes (316/314 BC, Yan) are hedged; cut if unwanted.
 - 2026-12-09 · fourth wave, decided meanwhile: 乘 shèng 'drive' (3B.1) follows Zhu Xi; 傳食 printed shí; 奄 yǎn against Zhu Xi's 平聲; 靡 mǐ; 4A.9 可失→夫 explained as a slip from Zhu Xi's comment (hedged; no second copy in the repo); 巳 (3B.8) kept unemended. Modern readings printed against Zhu Xi's marks with the mark in the note: 皿 妁 羨 墁 餉 攘 壞 沛 擘 莩 勝 治 走 獺 沓.
+
+## 2026-12-09 · fifth wave (17–20)
+- 18 unit 44: two slips in one unit (允→死, 端→矣) are one emend span 允…笑, because the build allows one "The print has…" opening per unit. A build change allowing several openings in order would make it tidier.
+- Modern readings printed against Zhu Xi's marks (养 yǎng, 恝 jiá, 懟 duì, 忸 niǔ), each noted; 長息 Cháng; 校人 xiào (Zhu Xi's first reading); 4A.28 底豫 dǐ (Zhao Qi 厎 zhǐ).
+- 施 not in POLY: published 01, 02, 04, 12, 16 and 18 use 施 shī without stating it; adding POLY would need those stated first.

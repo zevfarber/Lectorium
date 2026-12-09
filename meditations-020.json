@@ -1,0 +1,508 @@
+{
+ "id": "meditations-020",
+ "sourceId": "meditations-020",
+ "title": "Ἐκ τῶν παλαιῶν",
+ "titleEn": "Words of the Ancients — 7.23–54",
+ "work": "Τὰ εἰς ἑαυτόν",
+ "workEn": "Meditations (Marcus Aurelius)",
+ "part": "Words of the Ancients (7.23–54)",
+ "language": "Ancient Greek",
+ "langCode": null,
+ "source": "Marcus Aurelius, Meditations (Τὰ εἰς ἑαυτόν, “To Himself”), book 7, chapters 7.23–54. Greek text of J. H. Leopold, M. Antoninus Imperator Ad se ipsum (1908), public domain; TEI from PerseusDL/canonical-greekLit tlg0562.tlg001.perseus-grc2, sha256 7e5017cbc9e911a6. Chapter numbers are the standard ones (book.chapter). Text as printed: the editor’s supplements in ⟨ ⟩, words he deletes in [ ], † where he judges the text corrupt beyond repair; verse Marcus quotes is set as verse. Pronunciation: reconstructed Attic, after W. S. Allen, Vox Graeca — the convention used for all Greek in Lectorium; Marcus, writing in the second century AD, spoke a later Greek. Romanization: standard classical transliteration (ē/ō; th/ph/ch; y for υ, u in diphthongs; h = rough breathing; ēi/āi/ōi for iota subscript; ï for a separately sounded ι; accents omitted). All translations were made fresh from the Greek for Lectorium.",
+ "about": "Nature moulds its wax into one shape after another, and Marcus turns to those who wrong him, to goods he lacks, to death, pain and fame. Then comes a run of passages he copied out to keep at hand: lines of Euripides and other poets, a saying ancient writers gave to Antisthenes, and Socrates' words in Plato on keeping one's post and on how long to live. It closes with the view from above, the sameness of history, and what is always in our power.",
+ "trStyle": "line",
+ "script": "greek",
+ "numbering": "stanza",
+ "glossaryFile": "meditations-glossary.json",
+ "sentences": [
+  {
+   "t": "Ἡ τῶν ὅλων φύσις ἐκ τῆς ὅλης οὐσίας ὡς κηροῦ νῦν μὲν ἱππάριον ἔπλασε, συγχέασα δὲ τοῦτο εἰς δενδρύφιον συνεχρήσατο τῇ ὕλῃ αὐτοῦ·",
+   "tr": "Hē tōn holōn physis ek tēs holēs ousias hōs kērou nyn men hipparion eplase, syncheasa de touto eis dendryphion synechrēsato tēi hylēi autou·",
+   "l": "The nature of the wholes, out of the whole substance as (out of) wax, now moulded a little-horse, and having melted this down used its material for a little-tree;",
+   "i": "Out of the whole of substance, worked like wax, the nature of the universe has now shaped a little horse; then, melting it down, it has used its material for a little tree;",
+   "n": "ὡς κηροῦ, 'as (out of) wax', the stuff a modeller works. ἔπλασε, aorist of πλάσσω, 'mould, shape', a timeless (gnomic) aorist: this is what nature always does. ἱππάριον, δενδρύφιον, and below ἀνθρωπάριον: diminutives, 'little horse, little tree, little man', the scale of a child's toys. συγχέασα, aorist participle of συγχέω, 'pour together, melt down'. συγχράομαι, 'make use of', takes the dative τῇ ὕλῃ αὐτοῦ, 'its material'; εἰς, 'for'.",
+   "p": true,
+   "ln": "7.23"
+  },
+  {
+   "t": "εἶτα εἰς ἀνθρωπάριον· εἶτα εἰς ἄλλο τι·",
+   "tr": "eita eis anthrōparion· eita eis allo ti·",
+   "l": "then for a little-man; then for something else;",
+   "i": "then for a little man; then for something else;",
+   "n": "εἶτα, 'then, next'. The verb συνεχρήσατο, 'used', is understood from the unit before. ἀνθρωπάριον, 'little man', the diminutive of ἄνθρωπος: a human being is one more figure in the same wax. With no verb, the repeated εἶτα makes the series seem to have no end."
+  },
+  {
+   "t": "ἕκαστον δὲ τούτων πρὸς ὀλίγιστον ὑπέστη.",
+   "tr": "hekaston de toutōn pros oligiston hypestē.",
+   "l": "and each of these subsisted for a very-little (time).",
+   "i": "and each of them lasted the shortest while.",
+   "n": "ἕκαστον … τούτων, 'each of these'. πρὸς ὀλίγιστον, 'for a very short (time)': ὀλίγιστος is the superlative of ὀλίγος. ὑπέστη, aorist of ὑφίσταμαι, 'stand under, subsist, exist', again a gnomic aorist."
+  },
+  {
+   "t": "δεινὸν δὲ οὐδὲν τὸ διαλυθῆναι τῷ κιβωτίῳ, ὥσπερ οὐδὲ τὸ συμπαγῆναι ⟨ἀγαθόν⟩.",
+   "tr": "deinon de ouden to dialythēnai tōi kibōtiōi, hōsper oude to sympagēnai ⟨agathon⟩.",
+   "l": "And nothing terrible (is) the being-dissolved for the little-box, as not even the being-fastened-together (is) ⟨good⟩.",
+   "i": "There is nothing terrible for a little box in being taken apart, as there is nothing good in being fitted together.",
+   "n": "δεινὸν … οὐδέν, 'nothing terrible'. τὸ διαλυθῆναι, articular aorist passive infinitive, 'the being dissolved, taken apart', is the subject; τῷ κιβωτίῳ, 'for the little box', a diminutive of κιβωτός, 'chest'. τὸ συμπαγῆναι, aorist passive infinitive of συμπήγνυμι, 'be fastened together'. ⟨ἀγαθόν⟩, 'good', is Leopold's supplement: the manuscripts lack it, and without it the sense is 'as (there is nothing terrible) in being put together either'."
+  },
+  {
+   "t": "Τὸ ἐπίκοτον τοῦ προσώπου λίαν παρὰ φύσιν, ὅταν πολλάκις ἐναποθνῄσκειν ᾖ πρόσχημα ἢ τὸ τελευταῖον ἀπεσβέσθη, ὥστε ὅλως ἐξαφθῆναι μὴ δύνασθαι.",
+   "tr": "To epikoton tou prosōpou lian para physin, hotan pollakis enapothnēiskein ēi proschēma ē to teleutaion apesbesthē, hōste holōs exaphthēnai mē dynasthai.",
+   "l": "The wrathful (look) of the face (is) very against nature; when (its) comeliness often is to-die-away in (it), or in the end has been quenched, so as not to be able to be kindled at all.",
+   "i": "A wrathful cast of face is very much against nature. When it comes often, the face’s grace dies away in it, or is at last quenched, so that it can no longer be kindled at all.",
+   "n": "Τὸ ἐπίκοτον τοῦ προσώπου, 'the wrathful (look) of the face', a neuter adjective made a noun. παρὰ φύσιν, 'against nature'. The clause ὅταν … ἀπεσβέσθη is hard to construe as printed and may be damaged, though Leopold does not mark it: πρόσχημα, 'outward show, grace', seems to be what dies away (ἐναποθνῄσκω, 'die in') and is quenched (ἀπεσβέσθη, aorist passive of ἀποσβέννυμι). ᾖ with the infinitive ἐναποθνῄσκειν has no clear construction, and the indicative ἀπεσβέσθη after ὅταν, which takes the subjunctive, is a second oddity. ἐξαφθῆναι, aorist passive infinitive of ἐξάπτω, 'be kindled'. The English gives the likely sense.",
+   "p": true,
+   "ln": "7.24"
+  },
+  {
+   "t": "αὐτῷ γε τούτῳ παρακολουθεῖν πειρῶ, ὅτι παρὰ τὸν λόγον.",
+   "tr": "autōi ge toutōi parakolouthein peirō, hoti para ton logon.",
+   "l": "To this very (thing) at least try to follow-along: that (it is) against reason.",
+   "i": "Try at least to follow closely this one point: that it is against reason.",
+   "n": "πειρῶ, present imperative of πειράομαι, 'try', contracted from πειράου. παρακολουθεῖν, 'follow along', take in, with the dative αὐτῷ … τούτῳ, 'this very thing', which the ὅτι clause explains. γε, 'at least'. παρὰ τὸν λόγον, 'against reason', set beside παρὰ φύσιν: what is against nature is against reason."
+  },
+  {
+   "t": "εἰ γὰρ καὶ ἡ συναίσθησις τοῦ ἁμαρτάνειν οἰχήσεται, τίς ἔτι τοῦ ζῆν αἰτία;",
+   "tr": "ei gar kai hē synaisthēsis tou hamartanein oichēsetai, tis eti tou zēn aitia;",
+   "l": "For if even the awareness of doing-wrong will be gone, what cause (is there) still of living?",
+   "i": "For if even the sense of doing wrong is to be gone, what cause is left for going on living?",
+   "n": "συναίσθησις, 'awareness', a knowing in oneself. τοῦ ἁμαρτάνειν, articular infinitive in the genitive, 'of doing wrong'. οἰχήσεται, future of οἴχομαι, 'will be gone'. τίς … αἰτία, 'what cause?'; τοῦ ζῆν, 'of living', another articular infinitive. ἔτι, 'still, any longer'. Marcus seems to link the hardened face with a mind that no longer notices its own faults."
+  },
+  {
+   "t": "Πάντα ὅσα ὁρᾷς ὅσον οὔπω μεταβαλεῖ ἡ τὰ ὅλα διοικοῦσα φύσις καὶ ἄλλα ἐκ τῆς οὐσίας αὐτῶν ποιήσει καὶ πάλιν ἄλλα ἐκ τῆς ἐκείνων οὐσίας, ἵνα ἀεὶ νεαρὸς ᾖ ὁ κόσμος.",
+   "tr": "Panta hosa horāis hoson oupō metabalei hē ta hola dioikousa physis kai alla ek tēs ousias autōn poiēsei kai palin alla ek tēs ekeinōn ousias, hina aei nearos ēi ho kosmos.",
+   "l": "All (things) that you see the nature managing the wholes will all-but-already change, and will make other (things) out of their substance, and again others out of the substance of those, so that the world-order may be ever young.",
+   "i": "All that you see, the nature that governs the universe is on the point of changing; it will make other things from their substance, and from the substance of those yet others, so that the world may stay ever young.",
+   "n": "πάντα ὅσα ὁρᾷς, 'all (the things) that you see', the object, put first. ὅσον οὔπω, 'all but, any moment now'. μεταβαλεῖ, future of μεταβάλλω, 'change', transitive here. ἡ τὰ ὅλα διοικοῦσα φύσις, 'the nature managing the wholes', the nature that governs the universe. ἵνα with the subjunctive ᾖ, 'so that it may be'. νεαρός, 'young, fresh'. ὁ κόσμος, 'the world-order', an ordered whole.",
+   "p": true,
+   "ln": "7.25"
+  },
+  {
+   "t": "Ὅταν τις ἁμάρτῃ τι εἰς σέ, εὐθὺς ἐνθυμοῦ τί ἀγαθὸν ἢ κακὸν ὑπολαβὼν ἥμαρτε.",
+   "tr": "Hotan tis hamartēi ti eis se, euthys enthymou ti agathon ē kakon hypolabōn hēmarte.",
+   "l": "Whenever someone does-wrong in something against you, at once take-to-heart, having supposed what (to be) good or bad, he did-wrong.",
+   "i": "When someone wrongs you, reflect at once on what he took to be good or bad when he did wrong.",
+   "n": "ὅταν with the aorist subjunctive ἁμάρτῃ, 'whenever (someone) does wrong'; τι, 'in something', an internal accusative; εἰς σέ, 'against you'. ἐνθυμοῦ, present imperative of ἐνθυμέομαι, 'take to heart, reflect'. τί ἀγαθὸν ἢ κακὸν ὑπολαβών, 'having supposed what (to be) good or bad': an indirect question folded into a participle, asking what judgment about good and bad lay behind his act. ἥμαρτε, aorist, 'he did wrong'.",
+   "p": true,
+   "ln": "7.26"
+  },
+  {
+   "t": "τοῦτο γὰρ ἰδὼν ἐλεήσεις αὐτὸν καὶ οὔτε θαυμάσεις οὔτε ὀργισθήσῃ.",
+   "tr": "touto gar idōn eleēseis auton kai oute thaumaseis oute orgisthēsēi.",
+   "l": "For having seen this you will pity him, and will neither wonder nor be-angry.",
+   "i": "Once you see that, you will pity him, and feel neither surprise nor anger.",
+   "n": "ἰδών, aorist participle of ὁράω, 'having seen', in effect a condition: 'when you see'. ἐλεήσεις, future of ἐλεέω, 'pity'. θαυμάζω, 'wonder, be surprised'. ὀργισθήσῃ, future of ὀργίζομαι in passive form, 'you will be angry'. οὔτε … οὔτε, 'neither … nor'."
+  },
+  {
+   "t": "ἤτοι γὰρ καὶ αὐτὸς τὸ αὐτὸ ἐκείνῳ ἀγαθὸν ἔτι ὑπολαμβάνεις ἢ ἄλλο ὁμοειδές· δεῖ οὖν συγγινώσκειν.",
+   "tr": "ētoi gar kai autos to auto ekeinōi agathon eti hypolambaneis ē allo homoeides· dei oun synginōskein.",
+   "l": "For either you yourself also still suppose the same good as he, or another of-like-kind; you must, then, pardon.",
+   "i": "For either you yourself still take the same thing to be good as he does, or something like it; so you must forgive him.",
+   "n": "ἤτοι … ἤ, 'either … or'. καὶ αὐτός, 'you yourself too'. τὸ αὐτὸ ἐκείνῳ, 'the same as he': αὐτός 'same' takes the dative. ἔτι, 'still'. ὁμοειδής, 'of the same kind'. συγγινώσκειν, the later spelling of συγγιγνώσκειν, 'pardon, make allowance', literally 'know with': you share his error."
+  },
+  {
+   "t": "εἰ δὲ μηκέτι ὑπολαμβάνεις τὰ τοιαῦτα ἀγαθὰ καὶ κακά, ῥᾷον εὐμενὴς ἔσῃ τῷ παρορῶντι.",
+   "tr": "ei de mēketi hypolambaneis ta toiauta agatha kai kaka, rhāion eumenēs esēi tōi parorōnti.",
+   "l": "But if you no longer suppose such (things) (to be) goods and evils, the more easily will you be kindly to the (one) seeing-amiss.",
+   "i": "And if you have stopped judging such things to be goods and evils, you will find it easier to bear goodwill to the man whose sight has gone astray.",
+   "n": "μηκέτι, 'no longer'. τὰ τοιαῦτα, 'such things', is the object, with ἀγαθὰ καὶ κακά, 'goods and evils', as predicate. ῥᾷον, 'more easily', comparative of ῥᾳδίως. εὐμενής, 'well-disposed, kindly'. ὁ παρορῶν, present participle of παροράω, 'look past, overlook', so 'see wrongly': the one whose judgment has missed what is truly good."
+  },
+  {
+   "t": "Μὴ τὰ ἀπόντα ἐννοεῖν ὡς ἤδη ὄντα, ἀλλὰ τῶν παρόντων τὰ δεξιώτατα ἐκλογίζεσθαι καὶ τούτων χάριν ὑπομιμνῄσκεσθαι πῶς ἂν ἐπεζητεῖτο, εἰ μὴ παρῆν.",
+   "tr": "Mē ta aponta ennoein hōs ēdē onta, alla tōn parontōn ta dexiōtata eklogizesthai kai toutōn charin hypomimnēiskesthai pōs an epezēteito, ei mē parēn.",
+   "l": "Not to reflect-on the (things) absent as already being, but of the (things) present to reckon-out the most-favourable, and for the sake of these to remind (yourself) how they would be sought-after, if they were not present.",
+   "i": "Do not keep in mind what you do not have as though it were already yours; instead, pick out the best of what you have, and in their case remind yourself how much you would be looking for them if they were not there.",
+   "n": "Infinitives used as commands. ἐννοέω, 'reflect on, keep in mind'. τὰ ἀπόντα, 'the absent things', what you do not have; ὡς ἤδη ὄντα, 'as already being', yours. ἐκλογίζομαι, 'reckon out, pick out by reckoning'. δεξιώτατα, superlative of δεξιός, 'favourable', the best. τούτων χάριν, 'for the sake of these', in their case. ἂν ἐπεζητεῖτο … εἰ μὴ παρῆν, an unreal present condition, 'how they would be sought after if they were not present'; the verbs are singular with a neuter plural subject.",
+   "p": true,
+   "ln": "7.27"
+  },
+  {
+   "t": "ἅμα μέντοι φυλάσσου, μὴ διὰ τοῦ οὕτως ἀσμενίζειν αὐτοῖς ἐθίσῃς ἐκτιμᾶν αὐτά, ὥστε, ἐάν ποτε μὴ παρῇ, ταραχθήσεσθαι.",
+   "tr": "hama mentoi phylassou, mē dia tou houtōs asmenizein autois ethisēis ektiman auta, hōste, ean pote mē parēi, tarachthēsesthai.",
+   "l": "At the same time, however, be on guard lest through the so being-glad of them you accustom (yourself) to value them highly, so as, if ever they are not present, to be disturbed.",
+   "i": "At the same time, though, take care that you do not, through being so pleased with them, get into the habit of prizing them so highly that you will be troubled if one day they are not there.",
+   "n": "φυλάσσου, middle imperative, 'be on your guard', with μή and the subjunctive ἐθίσῃς (aorist of ἐθίζω, 'accustom'), 'lest you accustom yourself'. διὰ τοῦ … ἀσμενίζειν, 'through the being glad', an articular infinitive after διά; ἀσμενίζω, 'be glad of', takes the dative αὐτοῖς. ἐκτιμάω, 'value highly'. ὥστε with the future infinitive ταραχθήσεσθαι, 'so as to be disturbed'. ἐάν ποτε μὴ παρῇ, 'if ever they are not there'."
+  },
+  {
+   "t": "Εἰς σαυτὸν συνειλοῦ· φύσιν ἔχει τὸ λογικὸν ἡγεμονικὸν ἑαυτῷ ἀρκεῖσθαι δικαιοπραγοῦντι καὶ παρ’ αὐτὸ τοῦτο γαλήνην ἔχοντι.",
+   "tr": "Eis sauton syneilou· physin echei to logikon hēgemonikon heautōi arkeisthai dikaiopragounti kai par’ auto touto galēnēn echonti.",
+   "l": "Roll-yourself-together into yourself; the rational ruling-part has (it as its) nature to be content with itself doing-justice and, by this very (thing), having calm-of-sea.",
+   "i": "Gather yourself into yourself. The rational ruling part has it in its nature to be satisfied with itself when it acts justly, and to find stillness in that very act.",
+   "n": "συνειλοῦ, present middle imperative of συνειλέω (from εἱλέω, 'roll'), 'roll yourself together', draw yourself in. σαυτόν is the short form of σεαυτόν. φύσιν ἔχει, 'has it as its nature', with the infinitive ἀρκεῖσθαι, 'be content', and the dative ἑαυτῷ, 'with itself'; δικαιοπραγοῦντι and ἔχοντι agree with ἑαυτῷ: 'when it acts justly and has'. γαλήνη, the calm of a windless sea, stillness. παρ’ αὐτὸ τοῦτο, 'because of this very thing'.",
+   "p": true,
+   "ln": "7.28"
+  },
+  {
+   "t": "Ἐξάλειψον τὴν φαντασίαν. στῆσον τὴν νευροσπαστίαν.",
+   "tr": "Exaleipson tēn phantasian. stēson tēn neurospastian.",
+   "l": "Rub-out the impression. Stop the string-pulling.",
+   "i": "Rub out the impression. Halt the dangling and twitching on the strings of impulse.",
+   "n": "Aorist imperatives, each a single sharp command. ἐξάλειψον, from ἐξαλείφω, 'wipe out, rub out', as writing from a tablet. φαντασία, 'impression', what presents itself to the mind, here the one that would carry you away. στῆσον, from ἵστημι, 'make stand, halt'. νευροσπαστία, 'string-pulling', being worked like a puppet by impulse.",
+   "p": true,
+   "ln": "7.29"
+  },
+  {
+   "t": "περίγραψον τὸ ἐνεστὼς τοῦ χρόνου. γνώρισον τὸ συμβαῖνον ἢ σοὶ ἢ ἄλλῳ.",
+   "tr": "perigrapson to enestōs tou chronou. gnōrison to symbainon ē soi ē allōi.",
+   "l": "Mark-off the present of time. Recognize the (thing) befalling either you or another.",
+   "i": "Draw a line round the present moment. Know for what it is whatever happens, to you or to someone else.",
+   "n": "περίγραψον, from περιγράφω, 'draw a line round, mark off'. τὸ ἐνεστὼς τοῦ χρόνου, 'the present (part) of time': ἐνεστώς is the perfect participle of ἐνίστημι, 'be at hand, be present'. γνώρισον, from γνωρίζω, 'recognize, make out'. τὸ συμβαῖνον, 'what befalls', with the datives σοί and ἄλλῳ; ἢ … ἤ, 'either … or'."
+  },
+  {
+   "t": "δίελε καὶ μέρισον τὸ ὑποκείμενον εἰς τὸ αἰτιῶδες καὶ ὑλικόν.",
+   "tr": "diele kai merison to hypokeimenon eis to aitiōdes kai hylikon.",
+   "l": "Divide and distribute the underlying (thing) into the causal and material.",
+   "i": "Take the object apart, and sort it into cause and matter.",
+   "n": "δίελε, aorist imperative of διαιρέω, 'divide'; μέρισον, from μερίζω, 'distribute into parts'. τὸ ὑποκείμενον, 'the underlying (thing)', the object as it is in itself. τὸ αἰτιῶδες καὶ ὑλικόν, 'the causal and the material', the two Stoic principles: the active cause (god, reason) that shapes, and the passive matter it shapes. One article serves both."
+  },
+  {
+   "t": "ἐννόησον τὴν ἐσχάτην ὥραν. τὸ ἐκείνῳ ἁμαρτηθὲν ἐκεῖ κατάλιπε ὅπου ἡ ἁμαρτία ὑπέστη.",
+   "tr": "ennoēson tēn eschatēn hōran. to ekeinōi hamartēthen ekei katalipe hopou hē hamartia hypestē.",
+   "l": "Reflect-on the last hour. The (thing) wronged by that (man), leave there where the wrong came-to-be.",
+   "i": "Think of your final hour. What another has done wrong, leave it there, where the wrong had its origin.",
+   "n": "ἐννόησον, aorist imperative of ἐννοέω, 'reflect on'. ἡ ἐσχάτη ὥρα, 'the last hour', of one's life. τὸ ἐκείνῳ ἁμαρτηθέν, 'the (thing) wronged by that one', an aorist passive participle with the dative of the agent: the wrong done by someone else. κατάλιπε, aorist imperative of καταλείπω, 'leave behind'. ὅπου ἡ ἁμαρτία ὑπέστη, 'where the wrong came to be': with him, not in you."
+  },
+  {
+   "t": "Συμπαρεκτείνειν τὴν νόησιν τοῖς λεγομένοις. εἰσδύεσθαι τὸν νοῦν εἰς τὰ γινόμενα καὶ ποιοῦντα.",
+   "tr": "Symparekteinein tēn noēsin tois legomenois. eisdyesthai ton noun eis ta ginomena kai poiounta.",
+   "l": "To extend the thinking alongside the (things) said. The mind to enter into the (things) happening and doing.",
+   "i": "Keep your thought running alongside what is said. Let your mind get inside what is happening and what is bringing it about.",
+   "n": "Two infinitives used as commands. συμπαρεκτείνω, 'stretch out alongside', with the dative τοῖς λεγομένοις, 'the things said': keep pace with them. νόησις, 'thinking'. εἰσδύεσθαι, 'to enter, slip into', has τὸν νοῦν, 'the mind', as its subject. τὰ γινόμενα καὶ ποιοῦντα, 'the things happening and doing', what happens and what makes it happen: effects and their causes.",
+   "p": true,
+   "ln": "7.30"
+  },
+  {
+   "t": "Φαίδρυνον σεαυτὸν ἁπλότητι καὶ αἰδοῖ καὶ τῇ πρὸς τὸ ἀνὰ μέσον ἀρετῆς καὶ κακίας ἀδιαφορίᾳ.",
+   "tr": "Phaidrynon seauton haplotēti kai aidoi kai tēi pros to ana meson aretēs kai kakias adiaphoriāi.",
+   "l": "Brighten yourself with simplicity and modesty and the indifference toward the (thing) in-between virtue and vice.",
+   "i": "Make yourself shine with simplicity and self-respect, and with not caring either way about whatever lies between virtue and vice.",
+   "n": "φαίδρυνον, aorist imperative of φαιδρύνω, 'make bright, polish'. ἁπλότης, 'simplicity, singleness'. αἰδώς (dative αἰδοῖ), 'modesty, self-respect'. τὸ ἀνὰ μέσον ἀρετῆς καὶ κακίας, 'what is in between virtue and vice', the Stoic middle things, neither good nor bad. ἀδιαφορία, 'indifference', treating them as making no difference; πρός, 'towards'. ἀρετή, 'virtue', is set against κακία, 'vice'.",
+   "p": true,
+   "ln": "7.31"
+  },
+  {
+   "t": "φίλησον τὸ ἀνθρώπινον γένος. ἀκολούθησον θεῷ.",
+   "tr": "philēson to anthrōpinon genos. akolouthēson theōi.",
+   "l": "Love the human race. Follow god.",
+   "i": "Love the race of human beings. Follow god.",
+   "n": "Two more aorist imperatives: φίλησον, from φιλέω, 'love', and ἀκολούθησον, from ἀκολουθέω, 'follow', which takes the dative θεῷ. τὸ ἀνθρώπινον γένος, 'the human race'. θεός without the article: 'god', lower case, the god of the Stoics, the reason running through the whole. 'Follow god' was an old watchword of philosophers."
+  },
+  {
+   "t": "ἐκεῖνος μέν φησιν ὅτι ‘πάντα νομιστί, ἐτεῇ δὲ μόνα τὰ στοιχεῖα’, ἀρκεῖ δὲ μεμνῆσθαι ὅτι τὰ πάντα νομιστὶ ἔχει· ἤδη λίαν ὀλίγα.",
+   "tr": "ekeinos men phēsin hoti ‘panta nomisti, eteēi de mona ta stoicheia’, arkei de memnēsthai hoti ta panta nomisti echei· ēdē lian oliga.",
+   "l": "That (man) says that ‘all (things are) by-convention, but in-truth only the elements’; and it is enough to remember that all (things) are by-convention; already very few.",
+   "i": "That man says, ‘All things are by convention; in truth there are only the elements’; and it is enough to remember that all things are by convention. That already leaves very little.",
+   "n": "ἐκεῖνος, 'that man', has nothing in the text to refer to. The saying is in substance Democritus's, the fifth-century BC atomist, who held that sweet, bitter and the like exist 'by convention', and 'in truth' only atoms and void; here the end is 'only the elements', and some suppose words have dropped out. νομιστί, 'by convention'; ἐτεῇ, Ionic, 'in truth'. μεμνῆσθαι, perfect infinitive, 'remember'. ἤδη λίαν ὀλίγα, 'already very few', is obscure; the English guesses at the sense."
+  },
+  {
+   "t": "Περὶ θανάτου· ἢ σκεδασμός, εἰ ἄτομοι· εἰ δ’ ἕνωσις, ἤτοι σβέσις ἢ μετάστασις.",
+   "tr": "Peri thanatou· ē skedasmos, ei atomoi· ei d’ henōsis, ētoi sbesis ē metastasis.",
+   "l": "About death: either scattering, if atoms; but if unity, either quenching or removal.",
+   "i": "On death: if atoms, a scattering; if a unity, either being put out or being moved elsewhere.",
+   "n": "Περὶ θανάτου, 'about death', a heading, as in the next two chapters. The verbs are left out. εἰ ἄτομοι, 'if (all is) atoms', the world of Epicurus, atoms and void; then death is σκεδασμός, 'scattering'. εἰ δ’ ἕνωσις, 'but if (it is) a unity', the Stoic world held together; then the soul is either put out like a flame, σβέσις, 'quenching', or moved on, μετάστασις, 'removal'. This is Marcus's choice between providence and atoms.",
+   "p": true,
+   "ln": "7.32"
+  },
+  {
+   "t": "Περὶ πόνου· τὸ μὲν ἀφόρητον ἐξάγει, τὸ δὲ χρονίζον φορητόν·",
+   "tr": "Peri ponou· to men aphorēton exagei, to de chronizon phorēton·",
+   "l": "About toil: the unbearable leads-out, the lasting (is) bearable;",
+   "i": "On pain: what is unbearable takes us out of life; what lasts can be borne;",
+   "n": "Περὶ πόνου, 'about toil', a heading. πόνος here is bodily pain, what frightens the soul, so 'pain' in the English. τὸ μὲν ἀφόρητον … τὸ δὲ χρονίζον, 'the unbearable … the lasting', an adjective and a participle made nouns. ἐξάγει, 'leads out', out of life: it kills. χρονίζω, 'last a long time'. φορητός, 'bearable'. The thought goes back to Epicurus, who taught that severe pain is short and long pain mild; Marcus does not name him here.",
+   "p": true,
+   "ln": "7.33"
+  },
+  {
+   "t": "καὶ ἡ διάνοια τὴν ἑαυτῆς γαλήνην κατὰ ἀπόληψιν διατηρεῖ καὶ οὐ χεῖρον τὸ ἡγεμονικὸν γέγονε, τὰ δὲ κακούμενα μέρη ὑπὸ τοῦ πόνου, εἴ τι δύναται, περὶ αὐτοῦ ἀποφηνάσθω.",
+   "tr": "kai hē dianoia tēn heautēs galēnēn kata apolēpsin diatērei kai ou cheiron to hēgemonikon gegone, ta de kakoumena merē hypo tou ponou, ei ti dynatai, peri autou apophēnasthō.",
+   "l": "and the understanding keeps its own calm-of-sea by withdrawal, and the ruling-part has not become worse; and the parts ill-treated by the toil, if they can (do) anything, let them declare about it.",
+   "i": "and the mind keeps its own stillness by withdrawing, and the ruling part is none the worse; as for the parts that suffer harm from the pain, let them have their say about it, if they can.",
+   "n": "ἡ διάνοια, 'the understanding', the mind. γαλήνη, the calm of a windless sea, stillness. ἀπόληψις, 'cutting off, withdrawal': the mind shuts itself off from the body. διατηρέω, 'keep safe'. γέγονε, perfect of γίγνομαι, 'has become'. κακούμενα, present passive participle of κακόω, 'ill-treat, harm'. ἀποφηνάσθω, aorist middle third-person imperative of ἀποφαίνω, 'let (them) declare'; it is singular with the neuter plural μέρη, as is δύναται."
+  },
+  {
+   "t": "Περὶ δόξης· ἴδε τὰς διανοίας αὐτῶν, οἷαι καὶ οἷα μὲν φεύγουσαι. οἷα δὲ διώκουσαι.",
+   "tr": "Peri doxēs· ide tas dianoias autōn, hoiai kai hoia men pheugousai. hoia de diōkousai.",
+   "l": "About fame: look at their understandings, of-what-sort (they are), and fleeing what (things), and pursuing what (things);",
+   "i": "On fame: look at their minds, what sort they are, what they run from and what they chase;",
+   "n": "The print has a full stop after φεύγουσαι, a misprint for a comma, corrected here: μέν … δέ joins the two participles in one sentence. The Greek above is left as printed. δόξα, 'fame, reputation'. ἴδε, aorist imperative of ὁράω, 'look at'. αὐτῶν, 'their', of those whose good opinion is wanted. οἷαι, 'of what sort', agrees with διανοίας; οἷα μὲν φεύγουσαι … οἷα δὲ διώκουσαι, 'fleeing what things … pursuing what things'.",
+   "p": true,
+   "ln": "7.34"
+  },
+  {
+   "t": "καὶ ὅτι, ὡς αἱ θῖνες ἄλλαι ἐπ’ ἄλλαις ἐπιφορούμεναι κρύπτουσι τὰς προτέρας, οὕτως ἐν τῷ βίῳ τὰ πρότερα ὑπὸ τῶν ἐπενεχθέντων τάχιστα ἐκαλύφθη.",
+   "tr": "kai hoti, hōs hai thines allai ep’ allais epiphoroumenai kryptousi tas proteras, houtōs en tōi biōi ta protera hypo tōn epenechthentōn tachista ekalyphthē.",
+   "l": "and that, as the sand-heaps, carried one upon another, hide the earlier (ones), so in life the earlier (things) are very-quickly covered by those brought-on-after.",
+   "i": "and see that, just as drifts of sand, blown one over another, bury the drifts beneath, so in life what came earlier is swiftly hidden under what is heaped on later.",
+   "n": "καὶ ὅτι, 'and (see) that', still governed by ἴδε. θῖνες, plural of θίς, 'heap of sand, dune'. ἄλλαι ἐπ’ ἄλλαις, 'one upon another'. ἐπιφορούμεναι, present passive participle of ἐπιφορέω, 'carry on, sweep onto', by wind or wave. κρύπτω, 'hide'. τὰ ἐπενεχθέντα, aorist passive participle of ἐπιφέρω, 'brought on after', what comes later. ἐκαλύφθη, aorist passive of καλύπτω, 'is covered', a gnomic aorist, of what always happens."
+  },
+  {
+   "t": "‘Ἧι οὖν ὑπάρχει διανοίᾳ μεγαλοπρέπεια καὶ θεωρία παντὸς μὲν χρόνου, πάσης δὲ οὐσίας, ἆρα οἴει τούτῳ μέγα τι δοκεῖν εἶναι τὸν ἀνθρώπινον βίον;",
+   "tr": "‘Hēi oun hyparchei dianoiāi megaloprepeia kai theōria pantos men chronou, pasēs de ousias, ara oiei toutōi mega ti dokein einai ton anthrōpinon bion;",
+   "l": "‘To which understanding, then, belongs greatness-of-mind and contemplation of all time and all substance, do you think that to this (man) human life seems to be something great?",
+   "i": "‘A mind, then, that has grandeur in it and contemplates all time and all substance: do you suppose human life can seem anything great to such a man?",
+   "n": "A passage of Plato's Republic (Book 6), where Socrates describes the philosophic nature, quoted perhaps from memory. Ἧι … διανοίᾳ, 'to which understanding', dative with ὑπάρχει, 'belongs': Ἧι is ᾗ, its iota written beside the capital. μεγαλοπρέπεια, 'magnificence, grandeur of mind'. θεωρία, 'contemplation'. οὐσία, 'substance', all that is. ἆρα, a question particle. τούτῳ, 'to this (man)', masculine: the owner of such a mind. δοκεῖν, 'seem'.",
+   "p": true,
+   "ln": "7.35"
+  },
+  {
+   "t": "ἀδύνατον, ἦ δ’ ὅς. οὐκοῦν καὶ θάνατον οὐ δεινόν τι ἡγήσεται ὁ τοιοῦτος; ἥκιστά γε.’",
+   "tr": "adynaton, ē d’ hos. oukoun kai thanaton ou deinon ti hēgēsetai ho toioutos; hēkista ge.’",
+   "l": "Impossible, said he. Then will not such a (man) also consider death nothing terrible? Least of all, indeed.’",
+   "i": "Impossible, he said. So such a man will not think death anything dreadful either? Not in the least.’",
+   "n": "ἀδύνατον, '(it is) impossible', the other speaker's answer. ἦ δ’ ὅς, 'said he', an old formula of reported dialogue: ἦ, 'said', and ὅς used as a pronoun, 'he'. οὐκοῦν, 'then, therefore', in a question expecting 'yes'. ἡγήσεται, future of ἡγέομαι, 'consider'. ὁ τοιοῦτος, 'such a man'. ἥκιστά γε, 'least of all', certainly not."
+  },
+  {
+   "t": "‘Βασιλικὸν εὖ μὲν πράττειν, κακῶς δὲ ἀκούειν.’",
+   "tr": "‘Basilikon eu men prattein, kakōs de akouein.’",
+   "l": "‘Kingly: to do well, and to hear badly.’",
+   "i": "‘This is kingly: to act well, and to hear yourself abused.’",
+   "n": "A saying in quotation marks. Ancient writers give it to Antisthenes, a follower of Socrates (Plutarch puts it in Alexander's mouth); Marcus names no one. βασιλικόν, 'kingly', what befits a king, is predicate, with 'is' left out. εὖ πράττειν, 'to do well', here to act rightly (it can also mean 'to fare well'). κακῶς ἀκούειν, 'to hear badly', the Greek idiom for being spoken ill of. μέν … δέ sets the two side by side.",
+   "p": true,
+   "ln": "7.36"
+  },
+  {
+   "t": "Αἰσχρόν ἐστι τὸ μὲν πρόσωπον ὑπήκοον εἶναι καὶ σχηματίζεσθαι καὶ κατακοσμεῖσθαι, ὡς κελεύει ἡ διάνοια, αὐτὴν δ’ ὑφ’ ἑαυτῆς μὴ σχηματίζεσθαι καὶ κατακοσμεῖσθαι.",
+   "tr": "Aischron esti to men prosōpon hypēkoon einai kai schēmatizesthai kai katakosmeisthai, hōs keleuei hē dianoia, autēn d’ hyph’ heautēs mē schēmatizesthai kai katakosmeisthai.",
+   "l": "Shameful it is that the face be obedient and be-shaped and be-arranged as the understanding commands, but that it be not shaped and arranged by itself.",
+   "i": "Disgraceful: that the face should do as it is told, and put on the shape and order the mind bids it, and the mind not give itself shape and order from within.",
+   "n": "Αἰσχρόν, 'shameful', disgraceful, with the infinitives as subject. ὑπήκοος, 'obedient'. σχηματίζω, 'give a shape or bearing to'; κατακοσμέω, 'set in order, arrange'; both are passive here. ὡς κελεύει, 'as (it) commands'. αὐτήν, 'it, itself', the understanding, subject of the second pair; ὑφ’ ἑαυτῆς, 'by itself'. τὸ μὲν πρόσωπον … αὐτὴν δέ, 'the face … but the understanding itself'.",
+   "p": true,
+   "ln": "7.37"
+  },
+  {
+   "t": "Τοῖς πράγμασιν γὰρ οὐχὶ θυμοῦσθαι χρεών·\nμέλει γὰρ αὐτοῖς οὐδέν.",
+   "tr": "Tois pragmasin gar ouchi thymousthai chreōn·\nmelei gar autois ouden.",
+   "l": "For at things one ought not to be-angered;\nfor nothing is a care to them.",
+   "i": "One must not be angry with things: they pay no heed at all.",
+   "n": "Two lines of tragic verse, quoted, not Marcus's own; they are thought to come from a lost play of Euripides (the Bellerophon). τοῖς πράγμασιν, 'at things', dative with θυμοῦσθαι, 'be angered', the verb of θυμός, 'anger'. χρεών, poetic, 'it is right, one must'. μέλει, impersonal, 'there is care', with the dative αὐτοῖς, 'to them': nothing concerns them. The first γάρ links the lines to a context we do not have.",
+   "p": true,
+   "ln": "7.38",
+   "v": true
+  },
+  {
+   "t": "Ἀθανάτοις τε θεοῖς καὶ ἡμῖν χάρματα δοίης.",
+   "tr": "Athanatois te theois kai hēmin charmata doiēs.",
+   "l": "To both the immortal gods and us may you give joys.",
+   "i": "May you give joy to the immortal gods and to us.",
+   "n": "A line of hexameter verse from an unknown poem, quoted; Leopold prints it as prose. δοίης, aorist optative of δίδωμι, an optative of wish: 'may you give'. Who 'you' is cannot be told from the line alone. τε … καί, 'both … and'. χάρμα, 'joy, delight', a poetic word. ἡμῖν, 'to us', the speaker and his company.",
+   "p": true,
+   "ln": "7.39"
+  },
+  {
+   "t": "Βίον θερίζειν ὥστε κάρπιμον στάχυν\nκαὶ τὸν μὲν εἶναι, τὸν δὲ μή.",
+   "tr": "Bion therizein hōste karpimon stachyn\nkai ton men einai, ton de mē.",
+   "l": "To reap life like a fruitful ear (of grain),\nand the one to be, the other not.",
+   "i": "Life has to be harvested like a ripe ear of grain: one is, and another is not.",
+   "n": "Two lines of verse, quoted, believed to come from Euripides' lost play Hypsipyle. The infinitives θερίζειν, 'to reap', and εἶναι, 'to be', depend on some verb like 'one must' or 'it is fated' that is not quoted; the English supplies 'has to'. ὥστε, poetic, 'like, as'. κάρπιμος, 'fruitful, ripe'. στάχυς, 'ear of grain'. τὸν μὲν … τὸν δέ, 'the one … the other', the article as a pronoun: one man lives, another does not.",
+   "p": true,
+   "ln": "7.40",
+   "v": true
+  },
+  {
+   "t": "Εἰ δ’ ἠμελήθην ἐκ θεῶν καὶ παῖδ’ ἐμώ,\nἔχει λόγον καὶ τοῦτο.",
+   "tr": "Ei d’ ēmelēthēn ek theōn kai paid’ emō,\nechei logon kai touto.",
+   "l": "And if I was neglected by gods, and my two children,\nthis too has reason.",
+   "i": "If the gods have neglected me and my two sons, there is a reason for this too.",
+   "n": "Two lines of verse, quoted, believed to come from Euripides' lost Antiope, probably spoken by Antiope herself, the mother of twin sons. ἠμελήθην, aorist passive of ἀμελέω, 'I was neglected'. ἐκ θεῶν, 'by gods', poetic for ὑπό. παῖδ’ ἐμώ, dual, 'my two children', elided from παῖδε, is a second subject: 'I and my two sons'. ἔχει λόγον, 'has reason', has its ground, makes sense; καὶ τοῦτο, 'this too'.",
+   "p": true,
+   "ln": "7.41",
+   "v": true
+  },
+  {
+   "t": "Τὸ γὰρ εὖ μετ’ ἐμοῦ καὶ τὸ δίκαιον.",
+   "tr": "To gar eu met’ emou kai to dikaion.",
+   "l": "For the well (is) with me, and the just.",
+   "i": "For right and justice are on my side.",
+   "n": "Words of verse, quoted: they appear to come from Aristophanes' Acharnians, where the speaker claims that what is right and just will fight on his side. τὸ εὖ, 'the well', the adverb made a noun by the article: what is right. τὸ δίκαιον, 'the just'. μετ’ ἐμοῦ, 'with me', on my side. The verb is left out, and γάρ links to a context that is not quoted.",
+   "p": true,
+   "ln": "7.42"
+  },
+  {
+   "t": "Μὴ συνεπιθρηνεῖν, μὴ σφύζειν.",
+   "tr": "Mē synepithrēnein, mē sphyzein.",
+   "l": "Not to join-in-lamenting, not to throb.",
+   "i": "Do not join in the wailing; do not let your pulse race.",
+   "n": "Two infinitives as commands, perhaps another quotation, from a source not known. συνεπιθρηνέω, 'join in a lament over': σύν 'with', ἐπί 'over', θρηνέω 'lament'. σφύζω, 'throb', of the pulse beating hard in passion.",
+   "p": true,
+   "ln": "7.43"
+  },
+  {
+   "t": "‘Ἐγὼ δὲ τούτῳ δίκαιον ἂν λόγον ἀντείποιμι, ὅτι οὐ καλῶς λέγεις, ὦ ἄνθρωπε, εἰ οἴει δεῖν κίνδυνον ὑπολογίζεσθαι τοῦ ζῆν ἢ τεθνάναι ἄνδρα, ὅτου τι καὶ σμικρὸν ὄφελος,",
+   "tr": "‘Egō de toutōi dikaion an logon anteipoimi, hoti ou kalōs legeis, ō anthrōpe, ei oiei dein kindynon hypologizesthai tou zēn ē tethnanai andra, hotou ti kai smikron ophelos,",
+   "l": "‘But I would reply to this (man) a just word: that you do not speak well, O man, if you think that a man of whom (there is) some use, even small, ought to reckon-in the risk of living or being-dead,",
+   "i": "‘But to him I would make a just reply: “You are not speaking well, my man, if you think that a man who is of even a little use ought to count up the hazard of living or being dead,",
+   "n": "From Plato's Apology, Socrates' speech at his trial: he answers someone who asks whether he is not ashamed of a pursuit that has put his life at risk. ἀντείποιμι ἄν, aorist optative with ἄν, 'I would reply', a polite statement. ὅτι introduces his words directly. ὦ ἄνθρωπε, 'man!', blunt. ὑπολογίζομαι, 'take into account'. τεθνάναι, perfect infinitive, 'to be dead'. ὅτου … ὄφελος, 'of whom (there is) some use': ὅτου is the genitive of ὅστις. σμικρός is the older form of μικρός.",
+   "p": true,
+   "ln": "7.44"
+  },
+  {
+   "t": "ἀλλ’ οὐκ ἐκεῖνο μόνον σκοπεῖν, ὅταν πράττῃ, πότερον δίκαια ἢ ἄδικα πράττει καὶ ἀνδρὸς ἀγαθοῦ ⟨ἔργα⟩ ἢ κακοῦ.’",
+   "tr": "all’ ouk ekeino monon skopein, hotan prattēi, poteron dikaia ē adika prattei kai andros agathou ⟨erga⟩ ē kakou.’",
+   "l": "and not to look at that (thing) only, whenever he acts: whether he does just or unjust (things), and the ⟨works⟩ of a good man or of a bad.’",
+   "i": "and not to look at this alone, whenever he acts: whether what he does is just or unjust, the work of a good man or of a bad one.”’",
+   "n": "ἀλλ’ οὐκ … σκοπεῖν, 'and not to look at', still depends on οἴει δεῖν, 'you think one must'. ἐκεῖνο, 'that (thing)', is explained by the πότερον clause, an indirect question, 'whether … or'. ὅταν πράττῃ, 'whenever he acts'. δίκαια ἢ ἄδικα, 'just or unjust things'. ⟨ἔργα⟩, 'works', is Leopold's supplement from Plato's text; the manuscripts of Marcus lack it."
+  },
+  {
+   "t": "Ὁὕτω γὰρ ἔχει, ὦ ἄνδρες Ἀθηναῖοι, τῇ ἀληθείᾳ·",
+   "tr": "Hhoytō gar echei, ō andres Athēnaioi, tēi alētheiāi·",
+   "l": "‘For so it is, men of Athens, in truth:",
+   "i": "‘For the truth of it, men of Athens, is this:",
+   "n": "The print has Ὁὕτω, a misprint for ‘Οὕτω, corrected here: the word is Οὕτω, 'so', opened by a quotation mark, as the closing mark at the end of the chapter shows. The Greek above is left as printed. Again Socrates in Plato's Apology. Οὕτω … ἔχει, 'it is so'. ὦ ἄνδρες Ἀθηναῖοι, 'men of Athens', his address to the jury. τῇ ἀληθείᾳ, 'in truth'.",
+   "p": true,
+   "ln": "7.45"
+  },
+  {
+   "t": "οὗ ἄν τις αὑτὸν τάξῃ ἡγησάμενος βέλτιστον εἶναι ἢ ὑπ’ ἄρχοντος ταχθῇ, ἐνταῦθα ⟨δεῖ⟩, ὡς ἐμοὶ δοκεῖ, μένοντα κινδυνεύειν, μηδὲν ὑπολογιζόμενον μήτε θάνατον μήτε ἄλλο μηδὲν πρὸ τοῦ αἰσχροῦ.’",
+   "tr": "hou an tis hauton taxēi hēgēsamenos beltiston einai ē hyp’ archontos tachthēi, entautha ⟨dei⟩, hōs emoi dokei, menonta kindyneuein, mēden hypologizomenon mēte thanaton mēte allo mēden pro tou aischrou.’",
+   "l": "where anyone stations himself, having judged (it) to be best, or is stationed by a commander, there ⟨one must⟩, as it seems to me, remaining, run-the-risk, reckoning-in nothing, neither death nor anything else, before the shameful.’",
+   "i": "wherever a man has posted himself, judging it best, or has been posted by one in command, there, as I believe, he must stay and face the danger, setting nothing in the balance, not death nor anything else, before disgrace.’",
+   "n": "οὗ ἄν with the subjunctives τάξῃ and ταχθῇ, 'wherever (anyone) stations himself … or is stationed', the language of an army's battle line. αὑτόν = ἑαυτόν. ἡγησάμενος, 'having judged'. ἄρχων, 'commander'. ⟨δεῖ⟩, 'one must', is Leopold's supplement from Plato's text; the manuscripts of Marcus lack it. μένοντα κινδυνεύειν, 'to stay and run the risk'. πρὸ τοῦ αἰσχροῦ, 'before the shameful': nothing is to weigh more than disgrace."
+  },
+  {
+   "t": "‘Ἀλλ’, ὦ μακάριε, ὅρα μὴ ἄλλο τι τὸ γενναῖον καὶ τὸ ἀγαθὸν ᾖ τοῦ σῴζειν τε καὶ σῴζεσθαι·",
+   "tr": "‘All’, ō makarie, hora mē allo ti to gennaion kai to agathon ēi tou sōizein te kai sōizesthai·",
+   "l": "‘But, blessed (man), see whether the noble and the good be not something other than the saving and being-saved;",
+   "i": "‘But, my good friend, consider whether nobility and goodness may not be something other than keeping others safe and being kept safe yourself;",
+   "n": "From Plato's Gorgias: Socrates to Callicles, after speaking of arts, like the pilot's, that save lives. ὦ μακάριε, 'blessed (man)', a friendly, faintly ironic address. ὅρα μή with the subjunctive ᾖ, 'see whether … (not)', a cautious suggestion. τὸ γενναῖον καὶ τὸ ἀγαθόν, 'the noble and the good', neuter adjectives as nouns. ἄλλο τι … τοῦ σῴζειν, 'something other than saving', genitive of comparison; σῴζεσθαι, 'being saved'.",
+   "p": true,
+   "ln": "7.46"
+  },
+  {
+   "t": "μὴ γὰρ τοῦτο μέν, τὸ ζῆν ὁποσονδὴ χρόνον, τόν γε ὡς ἀληθῶς ἄνδρα ἐατέον ἐστὶ καὶ οὐ φιλοψυχητέον, ἀλλ’ ἐπιτρέψαντα περὶ τούτων τῷ θεῷ καὶ πιστεύσαντα ταῖς γυναιξίν, ὅτι τὴν εἱμαρμένην οὐδ’ ἂν εἶς ἐκφύγοι, τὸ ἐπὶ τούτῳ σκεπτέον τίνα ἂν τρόπον τοῦτον ὃν μέλλει χρόνον βιῶναι ὡς ἄριστα βιῴη.’",
+   "tr": "mē gar touto men, to zēn hoposondē chronon, ton ge hōs alēthōs andra eateon esti kai ou philopsychēteon, all’ epitrepsanta peri toutōn tōi theōi kai pisteusanta tais gynaixin, hoti tēn heimarmenēn oud’ an eis ekphygoi, to epi toutōi skepteon tina an tropon touton hon mellei chronon biōnai hōs arista biōiē.’",
+   "l": "for perhaps this, the living however-long a time, the (one) truly a man at least must let-be, and must not cling-to-life, but, having entrusted (the) things about these to the god and having believed the women that not even one could escape fate, must consider the (thing) after this: in what way he may live as well as possible this time which he is going to live.’",
+   "i": "for perhaps living for this or that length of time is something a true man should let go, and not be in love with life; he should leave all that to god, and believe what the women say, that no one could ever escape his fate, and then go on to consider how he may best live the time that he is going to live.’",
+   "n": "The print has εἶς, a misprint for εἷς, 'one', corrected here: εἶς, 'you are', makes no sense in οὐδ’ ἂν … ἐκφύγοι. The Greek above is left as printed. μὴ γάρ … ἐατέον ἐστί is best taken as cautious, 'for perhaps … must be let be'; the construction is disputed. Verbal adjectives in -τέον, 'must': ἐατέον 'let go', φιλοψυχητέον 'cling to life', σκεπτέον 'consider', with the person in the accusative (τὸν … ἄνδρα, ἐπιτρέψαντα, πιστεύσαντα). οὐδ’ ἂν εἷς ἐκφύγοι, potential optative, 'not one could escape'. τὸ ἐπὶ τούτῳ, 'what comes next'."
+  },
+  {
+   "t": "Περισκοπεῖν ἄστρων δρόμους ὥσπερ συμπεριθέοντα καὶ τὰς τῶν στοιχείων εἰς ἄλληλα μεταβολὰς συνεχῶς ἐννοεῖν· ἀποκαθαίρουσι γὰρ αἱ τούτων φαντασίαι τὸν ῥύπον τοῦ χαμαὶ βίου.",
+   "tr": "Periskopein astrōn dromous hōsper symperitheonta kai tas tōn stoicheiōn eis allēla metabolas synechōs ennoein· apokathairousi gar hai toutōn phantasiai ton rhypon tou chamai biou.",
+   "l": "To look-round-at the courses of stars as running-round-with (them), and continually to reflect-on the changes of the elements into one another; for the impressions of these clean-off the dirt of the on-the-ground life.",
+   "i": "Gaze about you at the paths of the stars as though you were circling with them, and keep turning over in your mind how the elements change one into another; for impressions of these things scour away the grime of life down here on the ground.",
+   "n": "Infinitives as commands again. περισκοπέω, 'look round at, survey'. δρόμος, 'course, track', of a runner. συμπεριθέοντα, present participle of συμπεριθέω, 'run round together with', accusative, agreeing with the unexpressed subject: as if you ran the circuit with the stars. στοιχεῖα, 'elements', earth, water, air, fire, which the Stoics held change into one another. ἀποκαθαίρω, 'clean off'. ῥύπος, 'dirt'. χαμαί, 'on the ground', used as an adjective with the article.",
+   "p": true,
+   "ln": "7.47"
+  },
+  {
+   "t": "Καλὸν τὸ τοῦ Πλάτωνος.",
+   "tr": "Kalon to tou Platōnos.",
+   "l": "Fine (is) the (saying) of Plato.",
+   "i": "Plato’s word is a fine one.",
+   "n": "τὸ τοῦ Πλάτωνος, 'the (saying) of Plato': the article with a genitive needs no noun. καλόν, 'fine', is predicate. Which saying is meant is uncertain. It may be what comes before or what follows, and neither is found word for word in Plato's surviving works, though the view from above recalls passages of his.",
+   "p": true,
+   "ln": "7.48"
+  },
+  {
+   "t": "καὶ δὴ περὶ ἀνθρώπων τοὺς λόγους ποιούμενον ἐπισκοπεῖν δεῖ καὶ τὰ ἐπίγεια ὥσπερ ποθὲν ἄνωθεν κάτω·",
+   "tr": "kai dē peri anthrōpōn tous logous poioumenon episkopein dei kai ta epigeia hōsper pothen anōthen katō·",
+   "l": "And indeed (one) making the discourses about human-beings must look-over also the earthly (things) as if from somewhere above, downward:",
+   "i": "And truly, whoever would speak of human beings must look down on earthly things too, as though from some height above:",
+   "n": "καὶ δή, 'and indeed'. τοὺς λόγους ποιούμενον, 'making the discourses', speaking or writing about men; the accusative participle is the subject of ἐπισκοπεῖν, 'look over', after δεῖ, 'one must'. τὰ ἐπίγεια, 'the things on earth'. ποθέν, enclitic, 'from somewhere'. ἄνωθεν κάτω, 'from above, downward'. The raised dot leads into the list of what is seen."
+  },
+  {
+   "t": "ἀγέλας, στρατεύματα, γεώργια, γάμους, διαλύσεις, γενέσεις, θανάτους, δικαστηρίων θόρυβον, ἐρήμους χώρας, βαρβάρων ἔθνη ποικίλα, ἑορτάς, θρήνους, ἀγοράς, τὸ παμμιγὲς καὶ τὸ ἐκ τῶν ἐναντίων συγκοσμούμενον.",
+   "tr": "agelas, strateumata, geōrgia, gamous, dialyseis, geneseis, thanatous, dikastēriōn thorybon, erēmous chōras, barbarōn ethnē poikila, heortas, thrēnous, agoras, to pammiges kai to ek tōn enantiōn synkosmoumenon.",
+   "l": "herds, armies, farms, marriages, partings, births, deaths, the uproar of law-courts, deserted lands, varied nations of barbarians, festivals, laments, markets, the all-mixed and the (thing) ordered-together out of the opposites.",
+   "i": "herds, armies, farm work, weddings, partings, births, deaths, the din of the law courts, empty wastes, all the many peoples of the barbarians, festivals, mournings, market-places, the whole medley, and the order that is made out of opposites.",
+   "n": "The list is in the accusative, objects of ἐπισκοπεῖν. γεώργιον, 'tilled field, farm'. διάλυσις, 'parting', after γάμους, 'weddings', probably divorce, though it can be any breaking up or settling. θόρυβος, 'uproar'. ἔρημος, 'deserted'. βάρβαροι, 'barbarians', peoples outside the Greek and Roman world. ποικίλος, 'varied, many-coloured'. τὸ παμμιγές, 'the all-mixed', the jumble of it all; τὸ … συγκοσμούμενον, 'what is ordered together' out of opposites, a thought that recalls Heraclitus."
+  },
+  {
+   "t": "Τὰ προγεγονότα ἀναθεωρεῖν, τὰς τοσαύτας τῶν ἡγεμονιῶν μεταβολάς.",
+   "tr": "Ta progegonota anatheōrein, tas tosautas tōn hēgemoniōn metabolas.",
+   "l": "To review the (things) having-happened-before, the so-many changes of the dominions.",
+   "i": "Look back over the past: so many changes of dominion.",
+   "n": "ἀναθεωρεῖν, infinitive as command, 'review, look back over'. τὰ προγεγονότα, perfect participle of προγίγνομαι, 'what has happened before'. τὰς τοσαύτας … μεταβολάς, 'the so many changes', in apposition. ἡγεμονία, 'leadership, dominion', the rule of one people or dynasty over others.",
+   "p": true,
+   "ln": "7.49"
+  },
+  {
+   "t": "ἔξεστι καὶ τὰ ἐσόμενα προεφορᾶν· ὁμοειδῆ γὰρ πάντως ἔσται καὶ οὐχ οἷόν τε ἐκβῆναι τοῦ ῥυθμοῦ τῶν νῦν γινομένων·",
+   "tr": "exesti kai ta esomena proephoran· homoeidē gar pantōs estai kai ouch hoion te ekbēnai tou rhythmou tōn nyn ginomenōn·",
+   "l": "It is possible also to foresee the (things) going-to-be; for they will be wholly of-like-form, and it is not possible (for them) to step-out of the rhythm of the (things) now happening;",
+   "i": "The future, too, you can see beforehand; it is bound to be of a piece with this, and cannot break step with the rhythm of what goes on now;",
+   "n": "ἔξεστι, 'it is possible'. τὰ ἐσόμενα, future participle of εἰμί, 'what will be'. προεφοράω, 'look at beforehand', foresee: προ-, 'before', and ἐφοράω, 'oversee'. ὁμοειδής, 'of the same form'. πάντως, 'wholly, certainly'. οὐχ οἷόν τε, 'it is not possible'. ἐκβῆναι, aorist infinitive of ἐκβαίνω, 'step out of'. ῥυθμός, 'rhythm, measured pattern'. τῶν νῦν γινομένων, 'of what is happening now'."
+  },
+  {
+   "t": "ὅθεν καὶ ἴσον τὸ τεσσαράκοντα ἔτεσιν ἱστορῆσαι τὸν ἀνθρώπινον βίον τῷ ἐπὶ ἔτη μύρια· τί γὰρ πλέον ὄψει;",
+   "tr": "hothen kai ison to tessarakonta etesin historēsai ton anthrōpinon bion tōi epi etē myria· ti gar pleon opsei;",
+   "l": "whence also equal (is) the observing human life in forty years to the (observing) for ten-thousand years; for what more will you see?",
+   "i": "that is why watching human life for forty years comes to the same as watching it for ten thousand: what more will you get to see?",
+   "n": "ὅθεν, 'from which', hence. ἴσον … τῷ, 'equal to the', compares two articular infinitives: τὸ … ἱστορῆσαι, 'the observing', aorist of ἱστορέω, 'inquire into, observe', and τῷ ἐπὶ ἔτη μύρια, '(the observing) for ten thousand years'. τεσσαράκοντα ἔτεσιν, dative of time, 'in forty years'. μύριοι, 'ten thousand', countless. ὄψει, future of ὁράω, 'you will see'."
+  },
+  {
+   "t": "Καὶ",
+   "tr": "Kai",
+   "l": "And",
+   "i": "And again:",
+   "n": "Καί, 'and', stands alone before a quotation: Marcus adds one more passage to those he keeps by him.",
+   "p": true,
+   "ln": "7.50"
+  },
+  {
+   "t": "τὰ μὲν ἐκ γαίας φύντ’ εἰς γαῖαν,\nτὰ δ’ ἀπ’ αἰθερίου βλάστοντα γονῆς\nεἰς οὐράνιον πάλιν ἦλθε πόλον.",
+   "tr": "ta men ek gaias phynt’ eis gaian,\nta d’ ap’ aitheriou blastonta gonēs\neis ouranion palin ēlthe polon.",
+   "l": "the (things) grown from earth (go) into earth,\nbut the (things) sprouting from heavenly seed\nwent back to the heavenly pole.",
+   "i": "What grew from earth goes back to earth; what sprang from heavenly seed returns to the vault of heaven.",
+   "n": "Three lines of verse, quoted, believed to come from Euripides' lost play Chrysippus (not the Stoic). τὰ μὲν … τὰ δ’, 'some things … others'. φύντ’, elided φύντα, aorist participle of φύω, 'grown'. αἰθέριος, 'of the upper air', the bright sky; γονή, 'seed'. βλάστοντα, 'sprouting', is accented as a present participle; the aorist βλαστόντα, 'sprung', may be meant, but that is unsure, so the print is kept. οὐράνιος πόλος, 'the vault of heaven'. ἦλθε, aorist, 'went', of what always happens; it is singular with the neuter plural, and the first line borrows it.",
+   "v": true
+  },
+  {
+   "t": "Ἢ τοῦτο διάλυσις τῶν ἐν ταῖς ἀτόμοις ἀντεμπλοκῶν καὶ τοιοῦτός τις σκορπισμὸς τῶν ἀπαθῶν στοιχείων.",
+   "tr": "Ē touto dialysis tōn en tais atomois antemplokōn kai toioutos tis skorpismos tōn apathōn stoicheiōn.",
+   "l": "Or this: a loosing of the interweavings in the atoms, and some such scattering of the unaffected elements.",
+   "i": "Or else it is this: the loosening of the tangles among atoms, and a scattering of that kind among elements that are themselves unaffected.",
+   "n": "Ἤ, 'or', sets the atomists' account beside the poet's. τοῦτο, 'this', death. διάλυσις, 'loosing, dissolution'. ἀντεμπλοκή, 'interweaving, entanglement', of atoms hooked together. σκορπισμός, 'scattering'. ἀπαθής is used here in the physical sense, 'not acted upon': the elements suffer no change themselves, only their arrangements do; so it is not the ethical 'free from passion'. στοιχεῖα, 'elements'. The verb 'is' is left out."
+  },
+  {
+   "t": "Καὶ",
+   "tr": "Kai",
+   "l": "And",
+   "i": "And again:",
+   "n": "Καί, 'and', once more stands alone before quoted verse, as in the chapter before: another passage kept at hand.",
+   "p": true,
+   "ln": "7.51"
+  },
+  {
+   "t": "σίτοισι καὶ ποτοῖσι καὶ μαγεύμασι\nπαρεκτρέποντες ὀχετὸν ὥστε μὴ θανεῖν.\n. . . . . . . . . . . . .\nθεόθεν δὲ πνέοντ’ οὖρον ἀνάγκη\nτλῆναι καμάτοις ἀνοδύρτοις.",
+   "tr": "sitoisi kai potoisi kai mageumasi\nparektrepontes ocheton hōste mē thanein.\n. . . . . . . . . . . . .\ntheothen de pneont’ ouron anankē\ntlēnai kamatois anodyrtois.",
+   "l": "with foods and drinks and charms\nturning-aside the channel so as not to die.\n. . . . . . . . . . . . .\nbut the fair-wind blowing from the gods, (it is) necessary\nto endure with toils unlamenting.",
+   "i": "turning the stream aside with food and drink and spells, so as not to die … but the wind that blows from the gods we must bear, toiling without lament.",
+   "n": "Two passages of verse, quoted, with a row of dots between them, as printed, to show that they do not run on. The first two lines are from Euripides' Suppliants, of those who try to put off death: σίτοισι, ποτοῖσι, poetic datives plural, 'with foods, drinks'; μάγευμα, 'charm, spell'; παρεκτρέπω, 'turn aside', the channel (ὀχετός) of life. The last two come from an unknown poem: θεόθεν, 'from the gods'; οὖρος, 'fair wind'; ἀνάγκη, '(it is) necessary'; τλῆναι, 'to endure'; κάματος, 'toil'; ἀνόδυρτος, 'unlamenting'.",
+   "v": true
+  },
+  {
+   "t": "Καββαλικώτερος, ἀλλ’ οὐχὶ κοινωνικώτερος οὐδὲ αἰδημονέστερος οὐδ’ εὐτακτότερος ἐπὶ τοῖς συμβαίνουσιν οὐδὲ εὐμενέστερος πρὸς τὰ τῶν πλησίον παροράματα.",
+   "tr": "Kabbalikōteros, all’ ouchi koinōnikōteros oude aidēmonesteros oud’ eutaktoteros epi tois symbainousin oude eumenesteros pros ta tōn plēsion paroramata.",
+   "l": "Better-at-throwing, but not more community-minded, nor more modest, nor better-ordered in the (things) befalling, nor more kindly toward the oversights of the neighbours.",
+   "i": "He is better at throwing his opponent, but no fitter for community, no more modest, no better ordered in the face of what happens, no kinder towards the oversights of those near him.",
+   "n": "A comparison with no subject: someone good at a sport is set against the good man. καββαλικώτερος, comparative of καββαλικός, 'good at throwing down', a wrestling word, from καββάλλω, the poetic and Doric shortened form of καταβάλλω, 'throw down'. κοινωνικός, 'community-minded'. αἰδήμων, 'modest'. εὔτακτος, 'well-ordered', disciplined. ἐπὶ τοῖς συμβαίνουσιν, 'in the face of what befalls'. παρόραμα, 'oversight, slip', from παροράω. οἱ πλησίον, 'those near', neighbours.",
+   "p": true,
+   "ln": "7.52"
+  },
+  {
+   "t": "Ὅπου ἔργον ἐπιτελεῖσθαι δύναται κατὰ τὸν κοινὸν θεοῖς καὶ ἀνθρώποις λόγον, ἐκεῖ οὐδὲν δεινόν·",
+   "tr": "Hopou ergon epiteleisthai dynatai kata ton koinon theois kai anthrōpois logon, ekei ouden deinon·",
+   "l": "Where a work can be accomplished according to the reason common to gods and human-beings, there (is) nothing terrible;",
+   "i": "Where a task can be carried through in keeping with the reason that gods and men share, there is nothing to fear;",
+   "n": "ὅπου … ἐκεῖ, 'where … there'. ἐπιτελεῖσθαι, present passive infinitive of ἐπιτελέω, 'be accomplished'. κατὰ τὸν κοινὸν … λόγον, 'according to the common reason', with the datives θεοῖς καὶ ἀνθρώποις, 'common to gods and men': the Stoics held that gods and men share one reason. οὐδὲν δεινόν, 'nothing terrible', with 'is' left out.",
+   "p": true,
+   "ln": "7.53"
+  },
+  {
+   "t": "ὅπου γὰρ ὠφελείας τυχεῖν ἔξεστι διὰ τῆς εὐοδούσης καὶ κατὰ τὴν κατασκευὴν προιούσης ἐνεργείας, ἐκεῖ οὐδεμίαν βλάβην ὑφορατέον.",
+   "tr": "hopou gar ōpheleias tychein exesti dia tēs euodousēs kai kata tēn kataskeuēn proiousēs energeias, ekei oudemian blabēn hyphorateon.",
+   "l": "for where it is possible to gain benefit through activity journeying-well and proceeding according to the constitution, there one must suspect no harm.",
+   "i": "for where benefit can be won through action that goes on its way smoothly and moves forward as our make-up intends, there you need not suspect any harm.",
+   "n": "ὠφελείας τυχεῖν, 'to gain benefit': τυγχάνω takes the genitive. ἐνέργεια, 'activity', with two participles: εὐοδούσης, from εὐοδέω, 'journey well', go on its way smoothly, and προιούσης, from πρόειμι, 'go forward' (the source prints no diaeresis: read προϊούσης). κατὰ τὴν κατασκευήν, 'according to the constitution', what a man is built for. ὑφορατέον, verbal adjective of ὑφοράω, 'look at from under', suspect: 'one must suspect', here with the negative, 'no need to suspect'."
+  },
+  {
+   "t": "Πανταχοῦ καὶ διηνεκῶς ἐπὶ σοί ἐστι καὶ τῇ παρούσῃ συμβάσει θεοσεβῶς εὐαρεστεῖν καὶ τοῖς παροῦσιν ἀνθρώποις κατὰ δικαιοσύνην προσφέρεσθαι καὶ τῇ παρούσῃ φαντασίᾳ ἐμφιλοτεχνεῖν, ἵνα μή τι ἀκατάληπτον παρεισρυῇ.",
+   "tr": "Pantachou kai diēnekōs epi soi esti kai tēi parousēi symbasei theosebōs euarestein kai tois parousin anthrōpois kata dikaiosynēn prospheresthai kai tēi parousēi phantasiāi emphilotechnein, hina mē ti akatalēpton pareisryēi.",
+   "l": "Everywhere and continually it is upon you both to be-well-pleased god-reveringly with the present occurrence, and to bear (yourself) toward the present human-beings according to justice, and to work-with-art-and-love on the present impression, so that nothing ungraspable slip in.",
+   "i": "Everywhere and at every moment it rests with you to welcome what is happening now with reverence for the gods, to deal justly with the people who are with you now, and to work with a craftsman’s care on the impression now before you, so that nothing beyond your grasp slips in.",
+   "n": "ἐπὶ σοί ἐστι, 'it is upon you', in your power, with three infinitives joined by καὶ … καὶ … καί. σύμβασις, 'occurrence', what has come about. θεοσεβῶς, 'god-reveringly'. εὐαρεστέω, 'be well pleased', with the dative. προσφέρομαι, 'bear oneself towards'. ἐμφιλοτεχνέω, 'work lovingly with craft upon', from φιλοτεχνέω, 'love one's craft'. παρούσῃ … παροῦσιν … παρούσῃ, 'present' three times. ἀκατάληπτος, 'ungraspable', not firmly grasped. παρεισρυῇ, aorist subjunctive, passive in form, of παρεισρέω, 'slip in unnoticed'.",
+   "p": true,
+   "ln": "7.54"
+  }
+ ]
+}

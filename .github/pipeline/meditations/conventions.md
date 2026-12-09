@@ -244,6 +244,26 @@ verbatim overlap with the well-known modern versions before delivering, and reph
 | ἀγανακτέω | "be indignant" | "be indignant" — as 003 (2.1) |
 | νευροσπαστία | "string-pulling" | "dangling and twitching on the strings (of impulse)" — the noun of νευροσπαστέομαι, same house English (6.28) |
 | στοιχεῖα (of writing) | "letters" | "letters" — the word for the physical elements, used of the alphabet (6.26); γράμματα is "letters" too |
+| ἐνέργημα, -ατα | "working(s)" | "working", "own act(s)" — the thing done when the mind is active (its judgments, impulses, assents); kept apart from ἐνέργεια "activity" (6.32); 007 (4.2) has `l` "act", `i` "action", published before this row |
+| ἀπροαίρετος, τὰ ἀπροαίρετα | "outside-choice" | "outside your will" — what does not depend on προαίρεσις (house "will" / "choice") (6.41) |
+| τὰ ἐφ’ ἡμῖν | "the (things) upon us" | "what is in our power" — Epictetus's division; by the house ἐπὶ σοί row (6.41) |
+| κατ’ ἐπακολούθησιν | "by way of consequence" | "as a consequence", "follow on (from)" — as 005 (3.2); things that come with what is intended (6.36, 6.44) |
+| ἐπιγέννημα | "after-growth" | "by-product" — what is produced along with the main work of nature (6.36) |
+| συνεργέω / συνεργός | "work-together" / "fellow-worker" | "work together" / "fellow-worker" (6.42; συνεργά 6.43) |
+| σύμπνοια | "breathing-together" | "breathing-together" — note: the Stoic shared breath (πνεῦμα) by which the parts of the world feel one another (6.38) |
+| τονικὴ κίνησις | "tensile motion" | "movement of tension" — note: the Stoic outward-and-back motion of breath that holds bodies together (6.38) |
+| κρίσις, -εις (of the mind) | "judging(s)" | "judgment(s)" — the mind's act of judging (κρίνω); `l` keeps it apart from ὑπόληψις "supposition", which shares `i` "judgment", and from κρίμα "verdict"; 006 (3.6) has `l` and `i` "judgment", published before this row (6.52) |
+| τὸ κοινόν (singular, of the whole) | "the common" | "the common good" — the community of the whole that the gods provide for (6.44); τὰ κοινά in the same chapter keeps the house `l` "the common affairs" and takes `i` "the common good" rather than the house "the public good", since the gods' care for the whole is meant, not the Roman state |
+| ὁμοίωμα (τῶν ἀρετῶν) | "likeness" | "likeness" — the image of a virtue in someone not wise (6.48) |
+| μέλος, -η / μέρος | "limb(s)" / "part" | "limb(s)" / "part" — a living member of a body set against a mere piece of a whole; 7.13 plays on the one-letter difference (ρ for λ), and 7.19 has τὰ ἡμέτερα μέλη "our limbs" |
+| σύνδεσις | "binding-together" | "tie" — what binds all things together (7.9); `l` as 006 (3.13), which has `i` "how ... are bound", and as 017's ἐπισύνδεσις (6.38) |
+| πταίω | "stumble" | "stumble" — trip, so go wrong; kept apart from ἁμαρτάνω "do wrong" (7.22) |
+| συγγενής | "kin" | "kin" — of other people as one's kindred by reason (7.22); 003 (2.1) has `l` "the kinsman", `i` "one who is my kin", and 005 (3.4) `l` "akin", published before this row |
+| νόησις | "thinking" | "the thought (of)", "thinking" — the act of grasping a thought (7.13, 7.30); kept apart from διάνοια "the understanding" and νοῦς "mind" |
+| γαλήνη | "calm-of-sea" | "stillness" — the calm of a windless sea, of the mind at rest (7.28, 7.33); as 011 (5.2), both layers; kept apart from ἀταραξία / ἀτάραχος, house `i` "calm" |
+| αἰδώς | "modesty" | "self-respect" — as 006 (3.7) and 014 (5.33), with `l` "modesty" as 006; 016 (6.16) has `i` "respect"; listed so it enters the table |
+| ἀπαθής (physics, of atoms or elements) | "unaffected" | "unaffected" — not acted upon, suffering no change (7.50); the house "passionless" / "free from passion" stays for the ethical sense |
+| σύμβασις | "occurrence" | "what is happening (now)" — what has come about (7.54); kept apart from περίστασις "circumstance" |
 
 New recurring terms: choose a rendering with the same care, list it in `drafts/meditations-NNN/new-renderings.md`,
 and the run copies it into this table at publish.

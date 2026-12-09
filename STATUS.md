@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-09 10:17 UTC_
+_Last changed: 2026-12-09 10:18 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -13,17 +13,13 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Odyssey (Homer)** (`odyssey`) — FINISHED: 119 of 119 parts published
 - **Beowulf** (`beowulf`) — FINISHED: 44 of 44 parts published
 - **The Iliad (Homer)** (`iliad`) — FINISHED: 159 of 159 parts published
-- **Aeneid (Virgil)** (`aeneid`) — FINISHED: 98 of 99 parts published
-  - set aside: aeneid-086 — XI.492–497, a six-line period with no mark before the comma in 497, cannot be cut under the build's five-line and punctuation-ending rules; draft reviewed and ready in drafts/aeneid-086/ (QUESTIONS 79)
+- **Aeneid (Virgil)** (`aeneid`) — FINISHED: 99 of 99 parts published
 - **The Analects (Lunyu)** (`analects`) — FINISHED: 20 of 20 parts published
 - **The Tibetan Book of the Dead (Bardo Thödröl)** (`bardo-thodol`) — FINISHED: 13 of 13 parts published
 - **Popol Vuh (The Council Book of the K'iche' Maya)** (`popol-vuh`) — FINISHED: 39 of 39 parts published
 - **The Upanishads** (`upanishads`) — FINISHED: 18 of 18 parts published
 - **Eclogues (Virgil) + Georgics (Virgil)** (`virgil`) — FINISHED: 31 of 31 parts published
-- **Theogony (Hesiod)** (`hesiod`) — WORKING NOW: 3 of 18 parts published
-  - set aside: hesiod-001 — Th. 16–21 is one unpunctuated six-line period; build_hesiod.py requires every unit to end at punctuation and span at most five lines, so no valid cut exists (2026-12-09; see QUESTIONS.md)
-  - set aside: hesiod-003 — Th. 243–252 (10 lines), 255–262 (8), 289–294 (6) are unpunctuated catalogue runs; build_hesiod.py allows at most five lines per unit, all ending at punctuation, so no valid cut exists (2026-12-09; see QUESTIONS.md)
-  - set aside: hesiod-004 — Th. 338–345 (8 lines) and 349–361 (13) are unpunctuated catalogue runs; same build rule (2026-12-09; see QUESTIONS.md)
+- **Theogony (Hesiod)** (`hesiod`) — WORKING NOW: 4 of 18 parts published
 - **Mencius** (`mencius`) — waiting in line: 0 of 34 parts published
 - **Meditations** (`meditations`) — waiting in line: 0 of 38 parts published
 - **Enuma Elish** (`enuma-elish`) — waiting in line: 1 of 17 parts published
@@ -84,7 +80,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | German | Grimms’ Fairy Tales | 210 |
 | German | Struwwelpeter | 11 |
 | Hebrew | Pirkei Avot (Ethics of the Fathers) | 6 |
-| Latin | Aeneid (Virgil) | 98 |
+| Latin | Aeneid (Virgil) | 99 |
 | Latin | Eclogues (Virgil) | 10 |
 | Latin | Georgics (Virgil) | 21 |
 | Latin | Metamorphoses (Ovid) | 123 |

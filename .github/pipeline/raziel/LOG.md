@@ -65,3 +65,4 @@
 2026-12-09 raziel-063 (scan p. 28 lines 37-41, fol. 14b): 4 units, 103 words; seven chambers of Gehinnom, rivers of fire and hail, scorpions, poison. Read: סרקי׳ (= סדקים), כדר (= כדי), מתיין (= ממיתין?). Raziel-064 starts למעלה מן ארקא (line 41 of p. 28).
 2026-12-09 raziel-064 (scan p. 28 lines 41-42 + p. 29 lines 1-4, fol. 14b-15a): 5 units, 128 words; Tevel and its angel (תב״ל, guess Tavel), 365 strange human kinds, Ps 9:9, 1 Sam 2:8. Raziel-065 starts למעלה מן תבל (line 4 of p. 29).
 2026-12-09 raziel-065 (scan p. 29 lines 4-8, fol. 15a): 5 units, 95 words; Heled and Haldiel, Ps 49:2, seven earths counted. Raziel-066 starts וד׳ רוחות העולם (line 8 of p. 29).
+2026-12-09 raziel-066 (scan p. 29 lines 8-12, fol. 15a): 5 units, 92 words; four quarters, the unfinished north (PRE 3), six orders of Mishnah. Unclear: ו׳ קרימות. Raziel-067 starts וברא עולם ששת אלפים (line 12 of p. 29).

@@ -6,8 +6,8 @@
 |---|---|---|---|
 | hesiod-001 | Th. 1–103 | 103 | blocked |
 | hesiod-002 | Th. 104–206 | 103 | published |
-| hesiod-003 | Th. 207–305 | 99 | todo |
-| hesiod-004 | Th. 306–403 | 98 | todo |
+| hesiod-003 | Th. 207–305 | 99 | blocked |
+| hesiod-004 | Th. 306–403 | 98 | blocked |
 | hesiod-005 | Th. 404–506 | 103 | todo |
 | hesiod-006 | Th. 507–612 | 106 | todo |
 | hesiod-007 | Th. 613–712 | 100 | todo |

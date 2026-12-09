@@ -99,3 +99,4 @@
 2026-12-09 raziel-097 (scan p. 32 line 8 and right column, fol. 16b): 8 units, 87 words; raziel-097 drafted in-session: the heavens like a dome, with the drawing (p. 32) Raziel-098 starts וחתם השמי׳ והארץ בטבע׳.
 2026-12-09 raziel-098 (scan p. 32 right column, fol. 16b): 7 units, 86 words; raziel-098 drafted in-session: sealed with Ehyeh (p. 32 right column) Raziel-099 starts ומה שפתח צפון שבו ירדה שכינה.
 2026-12-09 raziel-099 (scan p. 32 right column and lower block, fol. 16b): 3 units, 32 words; raziel-099 drafted in-session: the open north (p. 32) Raziel-100 starts ואותיות החותם כמראה הבזק.
+2026-12-09 raziel-100 (scan p. 32 lower block, fol. 16b): 6 units, 81 words; raziel-100 drafted in-session: the letters of the seal (p. 32) Raziel-101 starts the gloss.

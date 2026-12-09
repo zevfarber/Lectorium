@@ -1,0 +1,60 @@
+# raziel-172: scan p. 39 lines 30-34 (fol. 20a). Kimah and Kesil and the fruit (Genesis Rabbah); end of the section.
+EMEND = []
+U = [
+# 1
+("הרי למדת מכימה וכסיל כי י״ב מעלות הן, לא פחות ולא יותר.",
+ "הֲרֵי לָמַדְתָּ מִכִּימָה וּכְסִיל כִּי שְׁנֵים־עָשָׂר מַעֲלוֹת הֵן לֹא פָּחוֹת וְלֹא יוֹתֵר",
+ "Harei lamadta mi-Kima u-Khsil ki shenem-asar ma'alot hen, lo pachot ve-lo yoter.",
+ "So you have learned from Kimah and Kesil that there are twelve degrees, no fewer and no more.",
+ "So Kimah and Kesil teach you that there are twelve signs, neither fewer nor more.",
+ "'Degrees' (ma'alot) here seems to mean the twelve signs.",
+ {"p": True, "nmw": ["מכימה", "וכסיל"]}),
+# 2
+("בבראשית רבה: כימה מערנות הפירות.",
+ "בִּבְרֵאשִׁית רַבָּה כִּימָה מְעַדֶּנֶת הַפֵּירוֹת",
+ "Bi-Vreshit Rabba: Kima me'addenet ha-perot.",
+ "In Genesis Rabbah: Kimah makes the fruits tender.",
+ "Genesis Rabbah says: Kimah ripens the fruit.",
+ "Genesis Rabbah 10:2, which reads 'Kimah ripens (me'addenet) the fruit, and Kesil draws [it] out from knot to knot'. The print has מערנות; we read מעדנת (ר for ד), playing on ma'adannot, 'bonds'.",
+ {"nmw": ["כימה"]}),
+# 3
+("פירש: כימה משמשת בימות הגשמים, והעולם מצטנן, וממיתה את התולעת שמשחיתין את הפירות.",
+ "פֵּרֵשׁ כִּימָה מְשַׁמֶּשֶׁת בִּימוֹת הַגְּשָׁמִים וְהָעוֹלָם מִצְטַנֵּן וּמְמִיתָה אֶת הַתּוֹלַעַת שֶׁמַּשְׁחִיתִין אֶת הַפֵּירוֹת",
+ "Perash: Kima meshammeshet bi-ymot ha-geshamim, ve-ha-olam mitstannen, u-memita et ha-tola'at she-mashchitin et ha-perot.",
+ "Explanation: Kimah serves in the days of rain, and the world grows cold, and it kills the worm that spoils the fruits.",
+ "That is: Kimah is at work in the rainy season, when the world turns cold, and it kills the worms that spoil the fruit.",
+ "Compare part 149, 'Kimah serves in the rainy season'.",
+ {"nmw": ["כימה"]}),
+# 4
+("וכסיל מושך בין קשת לקשת.",
+ "וּכְסִיל מוֹשֵׁךְ בֵּין קֶשֶׁר לְקֶשֶׁר",
+ "U-Khsil moshekh bein kesher le-kesher.",
+ "And Kesil draws out between knot and knot.",
+ "And Kesil draws the fruit out from one knot of the stem to the next.",
+ "The print has קשת, 'bow', twice; we read קשר, 'knot', as in Genesis Rabbah.",
+ {"nmw": ["וכסיל"]}),
+# 5
+("זהו פירש: כסיל משמש בימות החמה.",
+ "זֶהוּ פֵּרֵשׁ כְּסִיל מְשַׁמֵּשׁ בִּימוֹת הַחַמָּה",
+ "Zehu perash: Kesil meshammesh bi-ymot ha-chamma.",
+ "This is the explanation: Kesil serves in the days of heat.",
+ "That is: Kesil is at work in the hot season.",
+ "",
+ {"nmw": ["כסיל"]}),
+# 6
+("וקודם ימות החמה הפרי עוקצו אצל שני, וכסיל מחממת ומגדלו, ומושך הנוף מן הגין לעוקץ.",
+ "וְקוֹדֶם יְמוֹת הַחַמָּה הַפְּרִי עֻקְצוֹ אֵצֶל שֵׁנִי וּכְסִיל מְחַמֶּמֶת וּמְגַדְּלוֹ וּמוֹשֵׁךְ הַנּוֹף מִן הַגִּין לָעֹקֶץ",
+ "Ve-kodem yemot ha-chamma ha-peri uktso etsel sheni, u-Khsil mechammemet u-megaddelo, u-moshekh ha-nof min ha-gin la-okets.",
+ "And before the days of heat the fruit, its stalk is beside [the] second; and Kesil warms and makes it grow, and draws the bough from the [?] to the stalk.",
+ "Before the hot season the fruit is still close on its stalk; then Kesil warms it and makes it grow, drawing it out along the branch to the stalk.",
+ "We cannot read אצל שני or הגין with confidence and translate them word for word.",
+ {"nmw": ["וכסיל"]}),
+# 7
+("הן אלה קצות דרכיו, ברוך הוא ומבורך שמו, אמן.",
+ "הֵן אֵלֶּה קְצוֹת דְּרָכָיו בָּרוּךְ הוּא וּמְבֹרָךְ שְׁמוֹ אָמֵן",
+ "Hen elle ketsot derakhav, barukh hu u-mevorakh shemo, amen.",
+ "Behold, these are the edges of His ways; blessed is He and blessed is His name, amen.",
+ "These are but the fringes of His ways; blessed be He, and blessed be His name. Amen.",
+ "Job 26:14: 'Behold, these are the edges of His ways, and how faint a whisper is heard of Him'. The section on the heavens ends here.",
+ {}),
+]

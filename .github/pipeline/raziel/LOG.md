@@ -133,3 +133,4 @@
 2026-12-09 raziel-131 (scan p. 35 lines 24-27, fol. 18a): 3 units, 51 words; 131 drafted in-session Raziel-132 starts שבת״י וכוכב חמ״ה שולטין במזלות רוח.
 2026-12-09 raziel-132 (scan p. 35 lines 27-30, fol. 18a): 5 units, 62 words; 132 drafted in-session Raziel-133 starts צדק.
 2026-12-09 raziel-133 (scan p. 35 lines 31-35, fol. 18a): 6 units, 96 words; 133 drafted in-session Raziel-134 starts יו״ד.
+2026-12-09 raziel-134 (scan p. 35 lines 36-41, fol. 18a): 6 units, 110 words; 134 drafted in-session Raziel-135 starts ולמשול שבעה מערכות.

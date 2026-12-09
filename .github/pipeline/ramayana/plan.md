@@ -4,15 +4,15 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| ramayana-001 |  |  | todo |
+| ramayana-001 |  |  | established |
 | ramayana-002 |  |  | published |
-| ramayana-003 |  |  | todo |
-| ramayana-004 |  |  | todo |
-| ramayana-005 |  |  | todo |
-| ramayana-006 |  |  | todo |
-| ramayana-007 |  |  | todo |
-| ramayana-008 |  |  | todo |
-| ramayana-009 |  |  | todo |
+| ramayana-003 |  |  | established |
+| ramayana-004 |  |  | established |
+| ramayana-005 |  |  | established |
+| ramayana-006 |  |  | established |
+| ramayana-007 |  |  | established |
+| ramayana-008 |  |  | established |
+| ramayana-009 |  |  | established |
 | ramayana-010 |  |  | todo |
 | ramayana-011 |  |  | todo |
 | ramayana-012 |  |  | todo |

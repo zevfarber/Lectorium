@@ -93,7 +93,7 @@ def check_established(p):
             errs.append(f'block {n}: kind must be speaker, colophon or absent (a śloka)'); continue
         if not str(b.get('sec', '')).isdigit():
             errs.append(f'block {n}: a śloka needs its number in sec'); continue
-        if t.count('\n') < 1:
+        if t.count('\n') < 1 and not b.get('half'):     # 2026-12-09: the print numbers some lone half-ślokas; mark them "half": true
             errs.append(f'block {n} (śloka {b["sec"]}): a śloka has at least two lines (its half-verses)')
         nums.append(int(b['sec']))
     if nums and nums != list(range(1, len(nums) + 1)):

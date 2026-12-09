@@ -43,3 +43,4 @@
 2026-12-09 raziel-041 (scan p. 25 lines 27-36, fol. 13a): 14 units, 211 words; prince of darkness, signs as a soul's way through judgment. Unclear and noted: איתן (worn), מקמץ, לעומק. Raziel-042 starts heading ועתה (line 37 of p. 25).
 2026-12-09 raziel-042 (scan p. 25 lines 37-41, fol. 13a): 6 units, 68 words; the first four signs again, calf under the deep. Unclear and noted: unit 4 (wind as a thing of death). Raziel-043 starts שנים עשר מזלות (line 41 of p. 25).
 2026-12-09 raziel-043 (scan p. 25 line 41 to p. 26 line 5, fol. 13a-b): 8 units, 143 words; signs seen at night, opposite signs rise/set together, seasons. Unclear and noted: מדת, בזורח. Raziel-044 starts heading זה (line 6 of p. 26).
+2026-12-09 raziel-044 (scan p. 26 lines 6-12, fol. 13b): 10 units, 111 words; six seasons of 61 days; wheel vs signs (Pesahim 94b); element mnemonic. Raziel-045 starts ואין אדם שידע (line 12 of p. 26).

@@ -234,3 +234,4 @@
 2026-12-09 raziel-232 (scan p. 46 lines 35-42, p. 47 line 1, fol. 23b-24a): 8 units, 176 words; 232 published in-session Raziel-233 starts עושה מלאכיו רוחות.
 2026-12-09 raziel-233 (scan p. 47 lines 1-5, fol. 24a): 3 units, 86 words; 233 published in-session Raziel-234 starts מי צרר מים לאחר הרוח.
 2026-12-09 raziel-234 (scan p. 47 lines 6-10, fol. 24a): 5 units, 98 words; 234 published in-session Raziel-235 starts ולפי שארץ יסוד.
+2026-12-09 raziel-235 (scan p. 47 lines 11-16, fol. 24a): 4 units, 106 words; 235 published in-session Raziel-236 starts ובאיוב ארץ מים שמים רוח.

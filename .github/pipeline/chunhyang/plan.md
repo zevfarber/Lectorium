@@ -4,14 +4,14 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| chunhyang-002 |  | scan 0003-L to 0005-R | todo |
-| chunhyang-003 |  | scan 0005-L to 0007-R | todo |
-| chunhyang-004 |  | scan 0007-L to 0009-R | todo |
-| chunhyang-005 |  | scan 0009-L to 0011-R | todo |
-| chunhyang-006 |  | scan 0011-L to 0013-R | todo |
-| chunhyang-007 |  | scan 0013-L to 0015-R | todo |
-| chunhyang-008 |  | scan 0015-L to 0017-R | todo |
-| chunhyang-009 |  | scan 0017-L to 0019-R | todo |
+| chunhyang-002 | Wolmae's prayer on Jirisan; Chunhyang's birth; Mongnyong comes to Namwon | scan 0003-L to 0005-R | established |
+| chunhyang-003 | The young master asks Bangja for the sights and rides out to Gwanghallu | scan 0005-L to 0007-R | established |
+| chunhyang-004 | Mongnyong surveys the view from Gwanghallu; Chunhyang comes out to the swing | scan 0007-L to 0009-R | established |
+| chunhyang-005 | Chunhyang on the swing; Mongnyong asks who she is | scan 0009-L to 0011-R | established |
+| chunhyang-006 | Bangja fetches Chunhyang to the pavilion | scan 0011-L to 0013-R | established |
+| chunhyang-007 | Mongnyong and Chunhyang meet at the Gwanghallu | scan 0013-L to 0015-R | established |
+| chunhyang-008 | The young master waits for dark over the classics | scan 0015-L to 0017-R | established |
+| chunhyang-009 | The Thousand-Character song; the magistrate hears the cry | scan 0017-L to 0019-R | established |
 | chunhyang-010 |  | scan 0019-L to 0021-R | todo |
 | chunhyang-011 |  | scan 0021-L to 0023-R | todo |
 | chunhyang-012 |  | scan 0023-L to 0025-R | todo |

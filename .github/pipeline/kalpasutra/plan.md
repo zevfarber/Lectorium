@@ -14,14 +14,14 @@
 | kalpasutra-009 | Tisalā keeps the dream-vigil; the king rises at dawn and goes to the gymnasium | Jacobi pp. 48–49 | published |
 | kalpasutra-010 | The king is bathed and adorned, and the interpreters of dreams are summoned | Jacobi pp. 50–51 | published |
 | kalpasutra-011 | The interpreters read the dreams: a son who will be a king or a Jina | Jacobi pp. 52–53 | established |
-| kalpasutra-012 |  | Jacobi pp. 54–55 | todo |
-| kalpasutra-013 |  | Jacobi pp. 56–57 | todo |
-| kalpasutra-014 |  | Jacobi pp. 58–59 | todo |
-| kalpasutra-015 |  | Jacobi pp. 60–61 | todo |
-| kalpasutra-016 |  | Jacobi pp. 62–63 | todo |
-| kalpasutra-017 |  | Jacobi pp. 64–65 | todo |
-| kalpasutra-018 |  | Jacobi pp. 66–67 | todo |
-| kalpasutra-019 |  | Jacobi pp. 68–69 | todo |
+| kalpasutra-012 | The treasures pour into the palace, the child is to be called Vaddhamāṇa, and the unborn Mahāvīra's vow | Jacobi pp. 54–55 | established |
+| kalpasutra-013 | The birth of Mahāvīra and the festival in Kuṇḍapura | Jacobi pp. 56–57 | established |
+| kalpasutra-014 | The birth festival and the naming: Vaddhamāṇa, and Mahāvīra's names and kin | Jacobi pp. 58–59 | established |
+| kalpasutra-015 | The gods urge Mahāvīra to renounce; his gifts and his procession out of Kuṃḍapura | Jacobi pp. 60–61 | established |
+| kalpasutra-016 | The renunciation and the twelve years of austerity, to the attainment of kevala knowledge | Jacobi pp. 62–63 | established |
+| kalpasutra-017 | The Nirvāṇa: Mahāvīra's omniscience, his rainy seasons, and the night of his death | Jacobi pp. 64–65 | established |
+| kalpasutra-018 | Mahāvīra's community, his nirvāṇa, and the conception of Pārśva | Jacobi pp. 66–67 | established |
+| kalpasutra-019 | Pārśva: birth, renunciation, omniscience and his community | Jacobi pp. 68–69 | established |
 | kalpasutra-020 |  | Jacobi pp. 70–71 | todo |
 | kalpasutra-021 |  | Jacobi pp. 72–73 | todo |
 | kalpasutra-022 |  | Jacobi pp. 74–75 | todo |

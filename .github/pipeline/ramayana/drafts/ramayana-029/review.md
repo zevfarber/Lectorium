@@ -26,3 +26,25 @@ Considered and refused:
 - 22 [23] gacchāmahe "for the metre": checked (gacchāmaḥ rāma gives 7 syllables); kept.
 - 30 [31] hutāgnihotram: accusative sg., so Viśvāmitra, as drafted; kept.
 - No internal-tool or pipeline wording found in notes. House renderings (muni-puṅgava, tāta) consistent with conventions and pilot. Line counts OK.
+
+## Pass 2
+
+Changes (gloss.json by key; units by index [śloka]):
+- gloss अदित्या · reading · major · "aditya" (short final a) misread the form · now "adityā"; gloss notes that the same spelling also stands for the genitive adityāḥ with visarga dropped.
+- gloss भगवन्नदित्या · reading, gloss · major · reading "aditya" and label "instr. sg." wrong: beside mama it is the genitive adityāḥ, visarga dropped before m- (as the unit note says) · reading "bhagavan adityāḥ", label gen. sg. f.
+- gloss वैरोचनिमुपागमत् · gloss · major · upāgamat labelled imperfect; it is the (thematic) aorist (imperfect would be upāgacchat), as the unit note says · "aorist, 3 sg.".
+- gloss प्रादान्नियम्य · gloss · major · prādāt "imperfect/aorist": it is the root aorist of dā (imperfect pradadāt) · "root aorist".
+- gloss मुनिशार्दूलमूचतू · gloss · major · "-tuḥ → -tū in pausa/before consonant" false; the lengthening is the visarga dropped before r- · "-uḥ before r- → -ū".
+- gloss विश्वामित्रमवन्दताम् · gloss · major · avandatām labelled "imperfect middle"; the ending -tām is active (middle would be avandetām) · "imperfect active, 3 du.; the verb is usually middle".
+- gloss तद्वनं · gloss · minor · "-t + v- unchanged" wrong: t becomes d before v (तद्) · "-t + v- → -d v-".
+- gloss तपात्मकम् · gloss · minor · "perhaps for tapaḥ-" disagreed with the unit note's by-form tapa · harmonised.
+- gloss परिपृच्छतः, असमाप्ते, सिद्धे, चैवानुयाचतः, पूर्वां · gloss · style · pinned to the line ("with tasya", "with kratau", "agreeing with mama" etc.) · made general ("often in a genitive/locative absolute"; loc. sg. m./n.).
+- 1 [2] · l · style · "for-the-sake-of-the-practice-of-austerity-performing" misplaced caraṇa · "for-the-sake-of-applying-himself-to-the-practice-of-austerity".
+
+Considered and refused:
+- gloss चैनमभिवर्तन्ते lemma etad for enam: the enclitic is commonly listed under etad/idam (MW also gives a base ena); kept.
+- gloss तपोमयं reading "tapaḥ-mayam" vs "tapo-rāśim" elsewhere: both legible, sandhi explained in the gloss; kept.
+- gloss लोकाल्लोकात्मा "-n + l- → -ll": strictly -ṃl l, but the print writes ल्ल; kept.
+- gloss वामनं "dwarf (acc. sg. n.)": adjective agreeing with rūpam; acceptable; kept.
+- gloss राजपुत्राभ्यामकुर्वन्नतिथिक्रियाम् "instr./dat. du.": general label, unit note gives the dative in context; kept.
+- Fresh re-read of units.json: grammar labels (aorists at 17, 19; active avandatām at 30; genitive adityāḥ at 14, 15) consistent with the corrected gloss; i real English; no pipeline wording; line counts OK.

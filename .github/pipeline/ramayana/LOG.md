@@ -35,3 +35,4 @@
 - 2026-12-09 · ramayana-027 · Bālakāṇḍa 27: Viśvāmitra gives Rāma the divine weapons · 27 units · 123 new glossary forms · review: 7 major, 8 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · forms.json: ब्रुवति made general (was pinned to one line, 'agrees with vasiṣṭhe'; flagged by the 028 review).
 - 2026-12-09 · ramayana-028 · Bālakāṇḍa 28: Rāma learns the withdrawal of the weapons and asks about the hermitage · 25 units · 102 new glossary forms · review: 4 major, 9 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-029 · Bālakāṇḍa 29: The Siddhāśrama and the Dwarf · 32 units · 148 new glossary forms · review: 6 major, 11 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

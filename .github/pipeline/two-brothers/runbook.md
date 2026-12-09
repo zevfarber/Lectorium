@@ -40,3 +40,5 @@ New signs: `python3 ../run3/signs.py add egyptian …`, then `python3 ../run3/si
 
 When the last part is published, `R3 done two-brothers`. Leave every part's draft mark as it is: the owner decides when a
 text stops being a draft.
+
+**Readings already made (2026-12-09).** If `drafts/<id>/reader-A.json` and `reader-B.json` both exist, they are the two independent readings of step 2 of establish.md: do not read again; start at step 3 (diff, third reader on each difference, glossary fields, write the established file, pin).

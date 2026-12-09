@@ -88,7 +88,7 @@
        "tr": "ša"
       },
       {
-       "sign": "UNID",
+       "sign": "PAD",
        "role": "phon",
        "tr": "pat"
       },
@@ -3561,7 +3561,7 @@
        "tr": "maṭ"
       },
       {
-       "sign": "TI",
+       "sign": "DI",
        "role": "phon",
        "tr": "ṭi"
       }
@@ -4388,9 +4388,14 @@
      "say": "ayyumma",
      "glyphs": [
       {
-       "sign": "UNID",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       },
       {
        "sign": "UM",
@@ -4409,7 +4414,8 @@
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
      ]
@@ -4829,7 +4835,7 @@
        "tr": "u"
       },
       {
-       "sign": "UNID",
+       "sign": "ME",
        "role": "phon",
        "tr": "šib"
       }

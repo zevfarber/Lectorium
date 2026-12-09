@@ -17,7 +17,7 @@
  "sentences": [
   {
    "ln": 37,
-   "t": "𒈬𒆥 𒇡 𒊭 𒀭𒈨𒌍 𒈬𒇻 𒆗𒁉𒋗𒌦\n𒈬𒃶𒎙 𒆷 𒈠𒄀𒊑 ▢",
+   "t": "𒈬𒆥 𒇇 𒊭 𒀭𒈨𒌍 𒈬𒇻 𒆗𒁉𒋗𒌦\n𒈬𒃶𒎙 𒆷 𒈠𒄀𒊑 ▢",
    "l": "who-establishes the-assembly of the-gods, [who-gladdens] their-heart; / who-subdues the-not-agreeing […].",
    "words": [
     {
@@ -53,7 +53,7 @@
      "say": "puḫri",
      "glyphs": [
       {
-       "s": "𒇡",
+       "s": "𒇇",
        "sign": "UKKIN",
        "role": "log",
        "tr": "UKKIN",
@@ -851,7 +851,7 @@
   },
   {
    "ln": 43,
-   "t": "𒀭𒊮𒍪 𒀭⬚⬚ 𒊩𒋀 𒈾⬚ ⬚𒁉\n𒈬⬚𒉿𒄴 ⬚𒁲𒋗𒉡 ▢",
+   "t": "𒀭𒊮𒍪 𒀭⬚⬚ 𒊩𒋀 𒈾⬚ 𒀀𒀀𒁉\n𒈬⬚𒉿𒄴 𒄒𒁲𒋗𒉡 ▢",
    "l": "ŠAGZU (as) SUḪḪAB thirdly, who-tears-out [the-enemies]; / who-scatters their-schemes …",
    "words": [
     {
@@ -986,10 +986,16 @@
      "say": "ayyābī",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       },
       {
        "s": "𒁉",
@@ -1004,7 +1010,8 @@
        "gloss": "enemy, foe (Langdon’s ai-bu)",
        "g": [
         0,
-        1
+        1,
+        2
        ]
       }
      ]
@@ -1057,8 +1064,8 @@
      "say": "kipdīšunu",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒄒",
+       "sign": "KIB",
        "role": "phon",
        "tr": "kip"
       },
@@ -1129,7 +1136,7 @@
   },
   {
    "ln": 45,
-   "t": "𒈬𒁄𒇷 ⬚𒄯 𒊩𒄀 ▢\n▢ 𒇺 ▢",
+   "t": "𒈬𒁄𒇷 𒀮𒄯 𒊩𒄀 ▢\n▢ 𒇺 ▢",
    "l": "who-puts-out all the-wicked …; / … …",
    "words": [
     {
@@ -1172,8 +1179,8 @@
      "say": "napḫar",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀮",
+       "sign": "NAB",
        "role": "phon",
        "tr": "nap"
       },
@@ -1315,7 +1322,7 @@
   },
   {
    "ln": 47,
-   "t": "𒀭𒊮𒍪 𒀭⬚𒄘⬚ 𒂊𒋗𒌋 ⬚𒄯 𒊩𒄀",
+   "t": "𒀭𒊮𒍪 𒀭⬚𒄘⬚ 𒂊𒋗𒌋 𒀮𒄯 𒊩𒄀",
    "l": "[ŠAGZU (as)] SUḪGUḪAB, [who-confounds all the-wicked].",
    "words": [
     {
@@ -1436,8 +1443,8 @@
      "say": "napḫar",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀮",
+       "sign": "NAB",
        "role": "phon",
        "tr": "nap"
       },
@@ -2967,7 +2974,7 @@
      "morph": [
       {
        "lemma": "kalû",
-       "gloss": "all, the whole; kali “of all”",
+       "gloss": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
        "g": [
         0,
         1
@@ -3665,7 +3672,7 @@
   },
   {
    "ln": 76,
-   "t": "𒀭⬚𒃲𒄘𒂗𒈾 𒃲 𒂊𒁁𒇻 𒀸 ⬚𒄯 𒁁𒅆\n𒊭 𒀸 𒀭𒈨𒌍 𒋀𒈨𒌍𒋗 ⬚𒁀𒀀 𒂊𒈬𒋡𒋗",
+   "t": "𒀭𒉻𒃲𒄘𒂗𒈾 𒃲 𒂊𒁁𒇻 𒀸 𒀮𒄯 𒁁𒅆\n𒊭 𒀸 𒀭𒈨𒌍 𒋀𒈨𒌍𒋗 ⬚𒁀𒀀 𒂊𒈬𒋡𒋗",
    "l": "PAGALGUENNA, [the-great, prince among] all the-lords; / whose strength among [the-gods his-brothers is-very-great].",
    "words": [
     {
@@ -3679,8 +3686,8 @@
        "tr": ""
       },
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒉻",
+       "sign": "PAD",
        "role": "phon",
        "tr": "pa₃"
       },
@@ -3808,8 +3815,8 @@
      "say": "napḫar",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀮",
+       "sign": "NAB",
        "role": "phon",
        "tr": "nap"
       },
@@ -4525,7 +4532,7 @@
   },
   {
    "ln": 81,
-   "t": "𒀭𒀀𒁺𒉣𒈾 𒈠𒌨 𒀭𒂍𒀀 𒁀𒀭 𒀭𒈨𒌍 𒀜𒈨𒌍𒋗\n𒊭 𒀀𒈾 𒊑⬚𒋾 𒊒𒁍𒋾𒋗 𒆷 𒌋𒈦𒊭𒇻 𒀭 ⬚𒌝𒈠",
+   "t": "𒀭𒀀𒁺𒉣𒈾 𒈠𒌨 𒀭𒂍𒀀 𒁀𒀭 𒀭𒈨𒌍 𒀜𒈨𒌍𒋗\n𒊭 𒀀𒈾 𒊑𒋃𒋾 𒊒𒁍𒋾𒋗 𒆷 𒌋𒈦𒊭𒇻 𒀭 𒀀𒀀𒌝𒈠",
    "l": "ADUNUNNA, the-counsellor of-Ea, creator of-the-gods his-fathers; / to whose princely way not is-equal god any.",
    "words": [
     {
@@ -4815,8 +4822,8 @@
        "tr": "tal"
       },
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒋃",
+       "sign": "SHID",
        "role": "phon",
        "tr": "lak"
       },
@@ -4977,10 +4984,16 @@
      "say": "ayyumma",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       },
       {
        "s": "𒌝",
@@ -5002,7 +5015,8 @@
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
      ]
@@ -6824,7 +6838,7 @@
   "ilu": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
   "ina": "in, at, among; with, by; from",
   "isqu": "lot, share, portion (of offerings)",
-  "kalû": "all, the whole; kali “of all”",
+  "kalû": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
   "kanāšu": "to bow down, submit; D-stem kunnušu “to make bow, subdue”: mukanniš “who subdues”",
   "kibrātu": "the regions (of the world); erbe kibrātu “the four regions”",
   "kipdu": "plan, scheme, plot",

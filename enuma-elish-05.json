@@ -17,7 +17,7 @@
  "sentences": [
   {
    "ln": 50,
-   "t": "𒌫𒋗 𒅎𒋻𒈠 𒊭⬚𒋢 𒀉𒌨𒅗\n𒀀𒁲𒅕 𒊮𒋗 𒆷 𒈾𒉺 𒅗⬚𒋢",
+   "t": "𒌫𒋗 𒅎𒋻𒈠 𒊭𒉻𒋢 𒀉𒌨𒅗\n𒀀𒁲𒅕 𒊮𒋗 𒆷 𒈾𒉺 𒅗⬚𒋢",
    "l": "[His-loins he-struck-and], his-lip he-bit; [dark (was) his-heart], not at-rest (was) his-inner-self.",
    "words": [
     {
@@ -107,8 +107,8 @@
        "tr": "ša"
       },
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒉻",
+       "sign": "PAD",
        "role": "phon",
        "tr": "pat"
       },
@@ -766,7 +766,7 @@
      "morph": [
       {
        "lemma": "Mummu",
-       "gloss": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû",
+       "gloss": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû · (3) one of the fifty names of Marduk (VII 69): “creator of all”",
        "g": [
         0,
         1,
@@ -905,7 +905,7 @@
      "morph": [
       {
        "lemma": "šaqû",
-       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi",
+       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
        "g": [
         0,
         1,
@@ -2124,7 +2124,7 @@
      "morph": [
       {
        "lemma": "šaqû",
-       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi",
+       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
        "g": [
         0,
         1,
@@ -2859,7 +2859,7 @@
      "morph": [
       {
        "lemma": "šī",
-       "gloss": "she; it, that (feminine independent pronoun)",
+       "gloss": "she, it",
        "g": [
         0,
         1
@@ -3084,7 +3084,7 @@
      "morph": [
       {
        "lemma": "ešēru",
-       "gloss": "to go straight, be in order; Št-stem uštēšir “he went straight on”",
+       "gloss": "to go straight, be in order; Št-stem uštēšir “he went straight on” · Št participle muštēšir “who directs” · Š participle mušēšir “who sets in order”",
        "g": [
         0,
         1,
@@ -4003,7 +4003,7 @@
   },
   {
    "ln": 85,
-   "t": "𒄿𒆳𒋾 𒋡𒋾 𒃻 𒅗𒈪𒆠 𒀸 𒌋𒅗𒄭𒅀",
+   "t": "𒄿𒆳𒁲 𒋡𒋾 𒃻 𒅗𒈪𒆠 𒀸 𒌋𒅗𒄭𒅀",
    "l": "“‘It-is-too-little, my-hand, for binding-you on-my-own.’”",
    "words": [
     {
@@ -4023,8 +4023,8 @@
        "tr": "maṭ"
       },
       {
-       "s": "𒋾",
-       "sign": "TI",
+       "s": "𒁲",
+       "sign": "DI",
        "role": "phon",
        "tr": "ṭi"
       }
@@ -4116,7 +4116,7 @@
      "morph": [
       {
        "lemma": "kamû",
-       "gloss": "to bind, capture",
+       "gloss": "to bind, capture · (adjective) kamû “bound, captive”: ilānū kamûtu “the captive gods”",
        "g": [
         0,
         1
@@ -4681,7 +4681,7 @@
      "morph": [
       {
        "lemma": "kalû",
-       "gloss": "all, the whole; kali “of all”",
+       "gloss": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
        "g": [
         0,
         1
@@ -4928,7 +4928,7 @@
   },
   {
    "ln": 90,
-   "t": "𒀭 ⬚𒌝𒈠 𒌌 𒅀𒅈 𒆠𒆗 𒌓𒄩𒊑\n𒈠𒄩𒊑𒅖 𒋾𒊩𒆳 𒌌 𒍚𒍣 𒄿𒈾 𒍣",
+   "t": "𒀭 𒀀𒀀𒌝𒈠 𒌌 𒅀𒅈 𒆠𒆗 𒌓𒄩𒊑\n𒈠𒄩𒊑𒅖 𒋾𒊩𒆳 𒌌 𒍚𒍣 𒄿𒈾 𒍣",
    "l": "“A-god, any-at-all, not goes (?) into [battle]; from-before Tiāmat not he-will-come-out [with life].”",
    "words": [
     {
@@ -4958,10 +4958,16 @@
      "say": "ayyumma",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       },
       {
        "s": "𒌝",
@@ -4983,7 +4989,8 @@
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
      ]
@@ -5270,7 +5277,7 @@
      "morph": [
       {
        "lemma": "napištu",
-       "gloss": "life, breath of life; throat; napšatuš (with the poetic ending -uš) “its life, the life of”",
+       "gloss": "life, breath; šikitti napišti “living beings”",
        "g": [
         0
        ]
@@ -5284,7 +5291,7 @@
   },
   {
    "ln": 92,
-   "t": "𒁁𒈝 𒀭𒊬 𒀀𒁉 𒀭𒈨𒌍 𒊏𒁉𒅖 𒌋⬚\n𒍑𒋰𒅋 𒆗𒁀𒋗𒈠 𒀀𒈾 𒀭𒀀𒉡𒊌𒆠 𒄑𒍠𒋽",
+   "t": "𒁁𒈝 𒀭𒊬 𒀀𒁉 𒀭𒈨𒌍 𒊏𒁉𒅖 𒌋𒈨\n𒍑𒋰𒅋 𒆗𒁀𒋗𒈠 𒀀𒈾 𒀭𒀀𒉡𒊌𒆠 𒄑𒍠𒋽",
    "l": "The-lord Anšar, father of-the-gods, grandly [sat]; he-turned-over his-heart-and, [to the-Anunnaki] he-speaks:",
    "words": [
     {
@@ -5453,8 +5460,8 @@
        "tr": "u"
       },
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒈨",
+       "sign": "ME",
        "role": "phon",
        "tr": "šib"
       }
@@ -5694,7 +5701,7 @@
   "Apsû": "Apsû, the fresh water beneath the earth, and the god who embodies it; first father of the gods (written ZU.AB)",
   "Ea": "Ea (Nudimmud), god of the fresh water and of wisdom (written É.A)",
   "Kingu": "Kingu, the god whom Tiāmat makes her consort and the leader of her army",
-  "Mummu": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû",
+  "Mummu": "Mummu: (1) beside Tiāmat’s name, probably a title of hers (sense debated); (2) the vizier of Apsû · (3) one of the fifty names of Marduk (VII 69): “creator of all”",
   "Nudimmud": "Nudimmud, a name of Ea, god of the fresh water and of wisdom",
   "Tiāmat": "Tiāmat, the sea, and the goddess who embodies it; first mother of the gods (written ti-amat)",
   "[…]": "a lost stretch of text — a gap where the signs are broken away on the tablet",
@@ -5713,7 +5720,7 @@
   "bēlu": "lord, master",
   "emūqu": "strength, power (often plural or dual, emūqān)",
   "epēšu": "to make, do, build",
-  "ešēru": "to go straight, be in order; Št-stem uštēšir “he went straight on”",
+  "ešēru": "to go straight, be in order; Št-stem uštēšir “he went straight on” · Št participle muštēšir “who directs” · Š participle mušēšir “who sets in order”",
   "ilu": "god; ilānū “gods” (written DINGIR, the god-sign, with the plural marker)",
   "ina": "in, at, among; with, by; from",
   "iyar": "ia-ar — a verb of uncertain sense, taken as “goes, will go” (?)",
@@ -5721,8 +5728,8 @@
   "izziš": "furiously, angrily",
   "kabittu": "liver; the seat of feeling, the heart, mood",
   "kakku": "weapon (written GIŠ.TUKUL)",
-  "kalû": "all, the whole; kali “of all”",
-  "kamû": "to bind, capture",
+  "kalû": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
+  "kamû": "to bind, capture · (adjective) kamû “bound, captive”: ilānū kamûtu “the captive gods”",
   "karšu": "belly, stomach; the inner self, mind",
   "katāmu": "to cover, close; D-stem kuttumu “to cover up, keep closed”",
   "kaššu": "mighty, powerful; might (uncertain reading)",
@@ -5741,7 +5748,7 @@
   "muḫḫu": "top, skull; ina muḫḫi “upon, on top of”; ina muḫḫiya “upon me, by myself”",
   "māru": "son; mārū “sons, children” (also written DUMU)",
   "mēku": "mēku — a word of uncertain sense (Tablet I 60), perhaps “plan, scheme”",
-  "napištu": "life, breath of life; throat; napšatuš (with the poetic ending -uš) “its life, the life of”",
+  "napištu": "life, breath; šikitti napišti “living beings”",
   "napāšu": "to be eased, relieved; to breathe freely",
   "našû": "to lift, carry, bear; Št-stem uštaššâ “made bear”",
   "našāku": "to bite",
@@ -5779,7 +5786,7 @@
   "ša": "who, which, that; of (links a noun to what follows)",
   "šagīmu": "roar, cry (from šagāmu “to roar”)",
   "šaptu": "lip (dual šaptā “lips”)",
-  "šaqû": "to be high; Š-stem šušqû “to exalt”: ušašqi",
+  "šaqû": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
   "šarbabu": "dread, terror, faintness",
   "šasû": "to call out, cry, shout; to call to (someone)",
   "šaḫāḫu": "to be weak, limp; to fail, falter (Langdon)",
@@ -5787,7 +5794,7 @@
   "šeʾû": "to seek, look for",
   "šumma": "if",
   "šuḫarruru": "to be numbed, stunned, fall into deathly stillness",
-  "šī": "she; it, that (feminine independent pronoun)",
+  "šī": "she, it",
   "ḫarrānu": "road, way; journey, campaign",
   "ṭeḫû": "to approach, draw near"
  }

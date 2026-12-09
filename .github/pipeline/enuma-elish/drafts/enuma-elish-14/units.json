@@ -5535,16 +5535,22 @@
      "say": "ai",
      "glyphs": [
       {
-       "sign": "UNID",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       }
      ],
      "morph": [
       {
        "lemma": "ai",
        "g": [
-        0
+        0,
+        1
        ]
       }
      ]
@@ -6767,7 +6773,7 @@
        "tr": "ḫu"
       },
       {
-       "sign": "UNID",
+       "sign": "UH",
        "role": "phon",
        "tr": "uḫ₂"
       },
@@ -7687,7 +7693,7 @@
      "say": "napišti",
      "glyphs": [
       {
-       "sign": "UNID",
+       "sign": "NAB",
        "role": "phon",
        "tr": "nap"
       },
@@ -8043,7 +8049,7 @@
      "say": "naplusšunu",
      "glyphs": [
       {
-       "sign": "UNID",
+       "sign": "NAB",
        "role": "phon",
        "tr": "nap"
       },
@@ -8910,7 +8916,7 @@
      "say": "ṣerressa",
      "glyphs": [
       {
-       "sign": "EDIN",
+       "sign": "MUSH",
        "role": "phon",
        "tr": "ṣir"
       },
@@ -8981,9 +8987,14 @@
        "tr": "it"
       },
       {
-       "sign": "UNID",
+       "sign": "U",
        "role": "phon",
        "tr": "muḫ"
+      },
+      {
+       "sign": "KA",
+       "role": "phon",
+       "tr": ""
       }
      ],
      "morph": [
@@ -8991,7 +9002,8 @@
        "lemma": "tamāḫu",
        "g": [
         0,
-        1
+        1,
+        2
        ]
       }
      ]
@@ -12634,7 +12646,7 @@
        "tr": "a"
       },
       {
-       "sign": "UNID",
+       "sign": "SHID",
        "role": "phon",
        "tr": "lak"
       },

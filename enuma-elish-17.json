@@ -1809,7 +1809,7 @@
   },
   {
    "ln": 113,
-   "t": "𒌨𒈨 𒋾𒊩𒆳 𒉌𒂔𒋫𒊭 𒇷𒋛𒅅 𒌋 𒌨𒊑",
+   "t": "𒌨𒈨 𒋾𒊩𒆳 𒉌𒈲𒋫𒊭 𒇷𒋛𒅅 𒌋 𒌨𒊑",
    "l": "May-he-bind Tiāmat; her-secret may-it-be-narrow and may-it-be-short!",
    "words": [
     {
@@ -1886,8 +1886,8 @@
        "tr": "ni"
       },
       {
-       "s": "𒂔",
-       "sign": "EDIN",
+       "s": "𒈲",
+       "sign": "MUSH",
        "role": "phon",
        "tr": "ṣir"
       },
@@ -5064,7 +5064,7 @@
   },
   {
    "ln": 132,
-   "t": "𒆠𒈾𒀜 𒀀𒆳𒋢 𒆷 𒂊𒈾𒀜 𒆠𒂍𒋢\n𒍣𒀉 𒉿𒄿𒋗 𒆷 𒌓𒋼𒉿𒅋 𒀭 ⬚𒌝𒈠",
+   "t": "𒆠𒈾𒀜 𒀀𒆳𒋢 𒆷 𒂊𒈾𒀜 𒆠𒂍𒋢\n𒍣𒀉 𒉿𒄿𒋗 𒆷 𒌓𒋼𒉿𒅋 𒀭 𒀀𒀀𒌝𒈠",
    "l": "Firm (is) his-word, not changed (is) his-command; / the-utterance of-his-mouth not has-altered god any.",
    "words": [
     {
@@ -5400,10 +5400,16 @@
      "say": "ayyumma",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       },
       {
        "s": "𒌝",
@@ -5425,7 +5431,8 @@
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
      ]
@@ -6188,7 +6195,7 @@
   },
   {
    "ln": 138,
-   "t": "𒋳𒅆𒋾 𒈤𒊒𒌋 𒀉𒁍𒁍 𒉺𒉡𒍑𒋗\n𒇷𒅖⬚𒈠 𒇺𒋫𒃶 𒀀𒈾 𒋼𒊑𒋾 𒌨𒆧",
+   "t": "𒋳𒅆𒋾 𒈤𒊒𒌋 𒀉𒁍𒁍 𒉺𒉡𒍑𒋗\n𒇷𒅖𒄙𒈠 𒇺𒋫𒃶 𒀀𒈾 𒋼𒊑𒋾 𒌨𒆧",
    "l": "The-teaching (that) the-first-one spoke before-him, / [let-(one)-write-(it)-down-and let-(one)-set-(it)] for [instruction in-later-days].",
    "words": [
     {
@@ -6361,8 +6368,8 @@
        "tr": "iš"
       },
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒄙",
+       "sign": "DUR",
        "role": "phon",
        "tr": "ṭur"
       },

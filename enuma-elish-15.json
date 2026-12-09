@@ -1316,7 +1316,7 @@
      "morph": [
       {
        "lemma": "wadû",
-       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "gloss": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
        "g": [
         0,
         1,
@@ -1550,7 +1550,7 @@
      "morph": [
       {
        "lemma": "kalû",
-       "gloss": "all, the whole; kali “of all”",
+       "gloss": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
        "g": [
         0
        ]
@@ -2227,7 +2227,7 @@
   },
   {
    "ln": 13,
-   "t": "𒇻𒌑 𒋗𒍑𒄣𒌑𒈠 𒀸 𒇡 𒀭𒈨𒌍\n𒈠𒄠𒎙 𒀸 𒀭𒈨𒌍 𒋗𒀀𒋗 𒆷 𒌝⬚𒊩",
+   "t": "𒇻𒌑 𒋗𒍑𒄣𒌑𒈠 𒀸 𒇇 𒀭𒈨𒌍\n𒈠𒄠𒎙 𒀸 𒀭𒈨𒌍 𒋗𒀀𒋗 𒆷 𒌝⬚𒊩",
    "l": "Truly (he is) exalted-and in the-assembly of-the-gods; / anyone among the-gods to-him not [is-made-equal].",
    "words": [
     {
@@ -2296,7 +2296,7 @@
      "morph": [
       {
        "lemma": "šaqû",
-       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi",
+       "gloss": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
        "g": [
         0,
         1,
@@ -2340,7 +2340,7 @@
      "say": "puḫur",
      "glyphs": [
       {
-       "s": "𒇡",
+       "s": "𒇇",
        "sign": "UKKIN",
        "role": "log",
        "tr": "UKKIN",
@@ -2585,7 +2585,7 @@
   },
   {
    "ln": 15,
-   "t": "𒀭𒌅𒌅 𒀭𒍣𒇡𒈾 𒈾⬚𒋾 𒌝𒈠𒉌 𒀭𒈨𒌍\n𒊭 𒌑𒆥𒉡 𒀭 𒀭𒈨𒌍 𒀭𒂊 𒂖𒇻𒋾",
+   "t": "𒀭𒌅𒌅 𒀭𒍣𒇇𒈾 𒈾⬚𒋾 𒌝𒈠𒉌 𒀭𒈨𒌍\n𒊭 𒌑𒆥𒉡 𒀭 𒀭𒈨𒌍 𒀭𒂊 𒂖𒇻𒋾",
    "l": "TUTU (as) ZIUKKINA, the-life of-the-host [of-the-gods], / who established for the-gods the-heavens pure.",
    "words": [
     {
@@ -2640,7 +2640,7 @@
        "tr": "zi"
       },
       {
-       "s": "𒇡",
+       "s": "𒇇",
        "sign": "UKKIN",
        "role": "phon",
        "tr": "ukkin"
@@ -2957,7 +2957,7 @@
   },
   {
    "ln": 17,
-   "t": "𒀠𒃰𒋢𒌦 𒄑𒁀𒌅𒈠 𒌑𒀜𒁺𒌑 ⬚𒋛𒋗𒌦\n⬚ 𒅎𒈠𒅆 𒄿𒈾 𒀀𒉺𒋾 𒅁𒊺𒋫𒋗 𒆰𒆷𒋾𒅆𒈾",
+   "t": "𒀠𒃰𒋢𒌦 𒄑𒁀𒌅𒈠 𒌑𒀜𒁺𒌑 ⬚𒋛𒋗𒌦\n𒀀𒀀 𒅎𒈠𒅆 𒄿𒈾 𒀀𒉺𒋾 𒅁𒊺𒋫𒋗 𒆰𒆷𒋾𒅆𒈾",
    "l": "Their-courses he-took-and assigned [their-bonds]; / may not be-forgotten among the-peoples his-deeds, [all-of-them].",
    "words": [
     {
@@ -3088,7 +3088,7 @@
      "morph": [
       {
        "lemma": "wadû",
-       "gloss": "to know; D-stem uddû “to make known, assign”",
+       "gloss": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
        "g": [
         0,
         1,
@@ -3151,10 +3151,16 @@
      "say": "ai",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       }
      ],
      "morph": [
@@ -3162,7 +3168,8 @@
        "lemma": "ai",
        "gloss": "not (negative of a wish: ai imšâ “let them not forget”)",
        "g": [
-        0
+        0,
+        1
        ]
       }
      ],
@@ -3532,7 +3539,7 @@
      "morph": [
       {
        "lemma": "kullu",
-       "gloss": "to hold, keep; to hold to",
+       "gloss": "to hold, keep; to hold to · precative likīllu “may he hold (to their courses)”",
        "g": [
         0,
         1
@@ -5681,7 +5688,7 @@
   },
   {
    "ln": 31,
-   "t": "𒇷𒆪𒈾𒈠 ⬚ 𒅎𒈠𒊭𒀀 𒀀𒈠𒌅𒋗\n𒀸 𒉿𒄿 𒊩𒆳 𒊕𒁺 𒊭 𒅁𒈾𒀀 𒋡𒋫𒀀𒋗",
+   "t": "𒇷𒆪𒈾𒈠 𒀀𒀀 𒅎𒈠𒊭𒀀 𒀀𒈠𒌅𒋗\n𒀸 𒉿𒄿 𒊩𒆳 𒊕𒁺 𒊭 𒅁𒈾𒀀 𒋡𒋫𒀀𒋗",
    "l": "Let-them-stand-firm-and may-they-not be-forgotten, his-words, / in the-mouth of-the-black-headed (people) that made his-hands.",
    "words": [
     {
@@ -5737,10 +5744,16 @@
      "say": "ai",
      "glyphs": [
       {
-       "s": "⬚",
-       "sign": "UNID",
+       "s": "𒀀",
+       "sign": "A",
        "role": "phon",
        "tr": "ai"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": ""
       }
      ],
      "morph": [
@@ -5748,7 +5761,8 @@
        "lemma": "ai",
        "gloss": "not (negative of a wish: ai imšâ “let them not forget”)",
        "g": [
-        0
+        0,
+        1
        ]
       }
      ]
@@ -7000,13 +7014,13 @@
   "itti": "with; ittīya “with me, by myself”",
   "iṣratu": "plan, outline; boundary",
   "kabtu": "heavy, weighty; honoured, important",
-  "kalû": "all, the whole; kali “of all”",
+  "kalû": "all, the whole; kali “of all” · (verb) to hold back, detain: lā uktalli “unceasing” (Dt)",
   "kamû": "to bind, capture · (adjective) kamû “bound, captive”: ilānū kamûtu “the captive gods”",
   "karābu": "to bless, pray, pay homage · kāribu “one who prays, intercessor”",
   "karšu": "belly, stomach; the inner self, mind",
   "kubuttû": "plenty, abundance",
   "kullatu": "all, the whole; kullatišina “all of them”",
-  "kullu": "to hold, keep; to hold to",
+  "kullu": "to hold, keep; to hold to · precative likīllu “may he hold (to their courses)”",
   "kânu": "to be firm, true; D-stem kunnu “to make firm, establish”: ukīn",
   "lemnu": "evil, wicked; an enemy; lemnētu “evil things”",
   "libbu": "heart; inside; mind",
@@ -7058,7 +7072,7 @@
   "u": "and",
   "ummānu": "army, troops · host (of the gods)",
   "wabālu": "to carry, bring; Št-stem šutābulu “to move back and forth” · Gtn-stem littabbal “let it carry continually”",
-  "wadû": "to know; D-stem uddû “to make known, assign”",
+  "wadû": "to know; D-stem uddû “to make known, assign” · D participle muaddi “who assigns”",
   "walādu": "to give birth, bear; to beget: ūlid “he begot”, ālid “begetter”, muallidat “she who bore” (D-stem participle)",
   "warqu": "green; urqu, warqu “green plants, vegetables”",
   "watāru": "to exceed, surpass; atru “surpassing, outstanding”",
@@ -7069,7 +7083,7 @@
   "ša": "who, which, that; of (links a noun to what follows)",
   "šalšiš": "thirdly, for the third time",
   "šamû": "heaven, the heavens (a plural word; also spelled šamāmū)",
-  "šaqû": "to be high; Š-stem šušqû “to exalt”: ušašqi",
+  "šaqû": "to be high; Š-stem šušqû “to exalt”: ušašqi · (adjective) šaqû “high, lofty”; stative šaqâ “is lofty”",
   "šarāku": "to grant, give; šāriq “who grants”",
   "šarāḫu": "to be proud, splendid; D-stem šurruḫu “to glorify, make splendid”",
   "šeʾu": "grain, barley",

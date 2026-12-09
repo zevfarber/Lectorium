@@ -289,3 +289,4 @@
 2026-12-09 raziel-287 (scan p. 53 lines 32-34, fol. 27a): 2 units, 49 words; 287 published in-session Raziel-288 starts ושר ... קיום השבועה.
 2026-12-09 raziel-288 (scan p. 53 lines 35-38, fol. 27a): 3 units, 72 words; 288 published in-session Raziel-289 starts כוק מורה השם עם הדינים.
 2026-12-09 raziel-289 (scan p. 53 lines 39-41, fol. 27a): 2 units, 43 words; 289 published in-session Raziel-290 starts אני מורה כי זה מלה מזה.
+2026-12-09 raziel-290 (scan p. 53 line 42, p. 54 lines 1-5, fol. 27a-27b): 3 units, 88 words; 290 published in-session Raziel-291 starts ייז מורה באותיות כ״ב.

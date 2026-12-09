@@ -242,3 +242,4 @@
 2026-12-09 raziel-240 (scan p. 47 lines 30-33, fol. 24a): 2 units, 57 words; 240 published in-session Raziel-241 starts ומשיב עושה ארץ בכחו.
 2026-12-09 raziel-241 (scan p. 47 lines 33-38, fol. 24a): 4 units, 98 words; 241 published in-session Raziel-242 starts ומה שאומר נוטה שמים.
 2026-12-09 raziel-242 (scan p. 47 lines 38-42, p. 48 line 1, fol. 24a-24b): 3 units, 108 words; 242 published in-session Raziel-243 starts מוצא כולן שוין.
+2026-12-09 raziel-243 (scan p. 48 lines 1-5, fol. 24b): 2 units, 77 words; 243 published in-session Raziel-244 starts ובאיוב כתיב ארץ ושמים רוח ימים.

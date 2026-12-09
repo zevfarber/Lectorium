@@ -49,3 +49,4 @@
 2026-12-09 raziel-047 (scan p. 26 lines 18-24, fol. 13b): 6 units, 129 words; showbread, Prov 8-9 twelves. Verse words printed differently (בפנינו, בחיקו, בחקו, באמצע, בעזו) read as the verse, noted; באין printed 3x. Raziel-048 starts וכשם שחלוקי׳ (line 25 of p. 26).
 2026-12-09 raziel-048 (scan p. 26 lines 25-27, fol. 13b): 3 units, 58 words; four times of Torah study; 15 Av - 15 Iyyar; manna. Raziel-049 starts והולד מכסה (line 27 of p. 26).
 2026-12-09 raziel-049 (scan p. 26 lines 27-30, fol. 13b): 4 units, 60 words; womb, parts reckoning (unclear: ב״ר נט״ט, מתחרף), Hos 4:6, Abraham's astrology. Raziel-050 starts ועוד ד׳ (line 30 of p. 26).
+2026-12-09 raziel-050 (scan p. 26 lines 30-40, fol. 13b): 12 units, 187 words; elements above/below, clouds, green rain. Unclear and noted: והקצנות, הצני׳, ובחורבן; doubled phrase in unit 7. Raziel-051 starts וד׳ תקופות בשנה (line 40 of p. 26).

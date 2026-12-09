@@ -24,3 +24,26 @@
 - śl. 22 abhiruroca with the king as subject 'approved': unusual (ruc normally middle, 'please'), but the note says so. Kept.
 - śl. 13 praśāsati "thematic present" of śās and the edition's footnote mention: accurate and reader-facing. Kept.
 - Empty about: not the first sarga of a kāṇḍa; matches 018–020. Kept.
+
+## Pass 2
+
+### Changes (gloss.json)
+- मिथ्याप्रतिज्ञः · gloss · major · labelled "voc. sg. m."; the form is nominative (predicative with bhava), as the śl. 3 note says · relabelled nom. sg. m. of the bahuvrīhi.
+- कृतास्त्रमकृतास्त्रं · gloss · major · both members labelled "acc. sg. n."; the bahuvrīhis agree with enam (Rāma), acc. sg. m. · relabelled.
+- प्रशासति · gloss · major · given as a present participle, loc. sg. ("while he ruled"); with yadā it is a finite thematic present 3 sg. (footnote: = praśāsti), as the śl. 13 note says · rewritten.
+- यथागतम् · reading/lemma · minor · read yathā gatam (gam, "gone"); the sense 'as I came' needs yathā-āgatam (ā-gam), as in the śl. 3 note · corrected.
+- इष्टापूर्तवधो · reading/lemma · minor · iṣṭa-āpūrta with lemma āpūrta, contradicting the pass-1 fix in the note (iṣṭā-pūrta, iṣṭa + pūrta) · aligned with the note.
+- दत्ता · gloss · minor · hedged "perhaps for dattāḥ or dattāni"; dattā is regular sandhi for nom. pl. m. dattāḥ before y-, agreeing with putrāḥ · stated plainly.
+- सुमध्यमे · lemma · minor · lemma "madhyamā: waisted" is not a dictionary word · madhyama 'middle, waist', with su-madhyamā as a bahuvrīhi.
+- सुवातेऽस्त्रशस्त्राणि · gloss · style · present form glossed "bore" · "bring forth" (the past sense is the note's business).
+- वेत्त्येष · gloss · minor · "-aḥ dropped before a vowel"; the next word is yathāvat · "before a consonant".
+- केचिन्नासुरा · gloss · style · "-āḥ → -ā before na/a" muddled · "before a voiced sound".
+- पुमान्वेत्ति · lemma · style · "pums" · IAST puṃs.
+- किंचिदप्यविदितं · gloss · style · sandhi note "-t + a-" said nothing · "-t → -d before a vowel".
+- त्रस्तरूपं · gloss · style · "having a frightened look" ignored the intensive -rūpa given in the note and footnote · aligned.
+
+### Considered and refused
+- नैनमन्यः lemma etad for enam: enam is the enclitic substitute of etad/idam; acceptable for readers. Kept.
+- ज्वलनेनामृतं amṛtam acc. sg. n.: matches guptam enam in the simile. Kept.
+- एषोऽस्त्रान् "printed as masculine": astrān is masculine as printed; fine. Kept.
+- units.json re-read: no further changes. Śl. 14 i "These sons" drops api ('they too'), but api is weakly connective here and the note gives 'they too'. Kept.

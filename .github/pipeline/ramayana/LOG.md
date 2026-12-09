@@ -26,3 +26,4 @@
 - 2026-12-09 · ramayana-002 · note to śl. 15 corrected: agamaḥ keeps its augment after mā (was called augmentless; flagged by the 019 review).
 - 2026-12-09 · ramayana-019 · Bālakāṇḍa 19: Viśvāmitra asks for Rāma · 22 units · 115 new glossary forms · review: 5 major, 15 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-020 · Bālakāṇḍa 20: Daśaratha refuses to give up Rāma · 29 units · 142 new glossary forms · review: 2 major, 7 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-021 · Bālakāṇḍa 21: Vasiṣṭha persuades Daśaratha to send Rāma · 23 units · 114 new glossary forms · review: 4 major, 12 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

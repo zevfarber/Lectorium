@@ -1,7 +1,7 @@
 # Draft packet — ramayana-023: Kāma's hermitage (Bālakāṇḍa 23; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-128 novel tokens (novel-forms.json), 50 known (known-forms.json — reuse their readings and glosses).
+122 novel tokens (novel-forms.json), 56 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

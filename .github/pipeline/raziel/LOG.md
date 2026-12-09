@@ -219,3 +219,4 @@
 2026-12-09 raziel-217 (scan p. 44 lines 14-20, fol. 22b): 9 units, 108 words; 217: lights from the River of Fire Raziel-218 starts וברקיע השני.
 2026-12-09 raziel-218 (scan p. 44 lines 21-26, fol. 22b): 11 units, 121 words; 218: River of Fire around the waters, drawing Raziel-219 starts כך מה היה לכל מזל ומזל.
 2026-12-09 raziel-219 (scan p. 44 lines 26-27, p. 45 lines 1-3, fol. 22b-23a): 5 units, 71 words; 219: making of the firmament Raziel-220 starts ומן הרקיע עצמו.
+2026-12-09 raziel-220 (scan p. 45 lines 3-14, fol. 23a): 14 units, 195 words; 220: beams of heaven, Temple offsets Raziel-221 starts וגם תוכל להבין.

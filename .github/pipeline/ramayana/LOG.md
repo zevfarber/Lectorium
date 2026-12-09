@@ -100,3 +100,4 @@
 - 2026-12-09 · ramayana-091 · Ayodhyākāṇḍa 14: Kaikeyī sends Sumantra for Rāma · 69 units · 281 new glossary forms · review: 5 major, 21 minor, 12 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-092 · Ayodhyākāṇḍa 15: Sumantra goes to fetch Rāma · 50 units · 211 new glossary forms · review: 2 major, 18 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-093 · Ayodhyākāṇḍa 16: Sumantra summons Rāma; Rāma sets out for his father · 48 units · 212 new glossary forms · review: 4 major, 28 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-094 · Ayodhyākāṇḍa 17: Rāma drives along the royal road to his father's palace · 23 units · 100 new glossary forms · review: 5 major, 20 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

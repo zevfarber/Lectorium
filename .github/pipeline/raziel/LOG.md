@@ -314,3 +314,4 @@
 2026-12-09 raziel-312 (scan p. 56 lines 24-26, fol. 28b): 3 units, 57 words; 312 published in-session Raziel-313 starts מגדול אתה וגדול שמך בגבורה.
 2026-12-09 raziel-313 (scan p. 56 lines 27-30, fol. 28b): 2 units, 78 words; 313 published in-session Raziel-314 starts ושם נתגלה הסוד הנורא והנעלם.
 2026-12-09 raziel-314 (scan p. 56 lines 30-33, fol. 28b): 2 units, 58 words; 314 published in-session Raziel-315 starts ויהיה הסוד הזה אשר נאמר.
+2026-12-09 raziel-315 (scan p. 56 lines 33-35, fol. 28b): 2 units, 45 words; 315 published in-session Raziel-316 starts הוא התהום הגדול באמרו.

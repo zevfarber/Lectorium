@@ -1,7 +1,7 @@
 # Draft packet — ramayana-061: Viśvāmitra at Puṣkara; Ambarīṣa buys Śunaḥśepa (Bālakāṇḍa 61; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-100 novel tokens (novel-forms.json), 102 known (known-forms.json — reuse their readings and glosses).
+98 novel tokens (novel-forms.json), 104 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

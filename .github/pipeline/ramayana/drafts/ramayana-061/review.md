@@ -20,3 +20,27 @@ Considered and refused:
 - 17 · kanīyasam as a thematic form of kanīyas: correct, kept.
 - 12 · i line 1 carries rājarṣi from line 2: sense across the three lines is complete and natural; kept.
 - 4 · i "went to Puṣkara": implied by puṣkareṣu after his announcement; kept.
+
+## Pass 2
+
+- gloss देशाञ्जनपदांस्तांस्तान्नगराणि · morph 4 · major · second tān labelled acc. pl. n. (neuter would be tāni) · acc. pl. m.
+- gloss समासीनमृचीकं · samāsīna · major · called a past participle; āsīna is the present middle participle of ās · relabelled.
+- 15 · n · major · vikrīṇīyām called optative middle; it is optative active 1 sg. (middle vikrīṇīya), as the gloss had it · corrected.
+- 21 · n · major · said the vowel before the dropped -ḥ was "long already"; the i of -bhiḥ is short and is lengthened by the regular rule (koṭī is a separate by-form stem) · rewritten.
+- gloss कोटीभी · lemma · minor · koṭi given, but koṭībhiḥ is from the by-form koṭī · lemma koṭī, sandhi stated as the regular rule.
+- gloss भृगुतुन्दे · tunda · minor · glossed 'beak, snout, peak' (that is tuṇḍa); tunda is 'belly, protuberance' · corrected, Bhṛgutuṅga mentioned as in the note.
+- gloss शुनःशेपः, शुनःशेपं · minor · 'dog's tail' disagreed with the note · now 'dog's penis', 'tail' secondary, matching śloka 19's note.
+- gloss तस्मात्कनीयसं, कनीयसम् · minor · labelled acc. of kanīyas without saying the form is thematic · added (as if from kanīyasa; regular kanīyāṃsam), matching śloka 17's note.
+- gloss दक्षिणामास्थितो · lemma · minor · dakṣiṇā (noun 'fee') given for the adjective · dakṣiṇa.
+- gloss तस्मिन्मुनिपत्न्यां · tad · style · gloss pinned to the line (loc. absolute with …) · general 'that (loc. sg. m.)'.
+- gloss महात्राम · style · "a misprint" stated as certain · "almost certainly", as in the note.
+- gloss शुनकं · style · "perhaps 'little dog'" · śunaka is attested as 'dog, young dog'; stated.
+- 9 · i · style · "bull among men, the king" read as apposition, though the vocative addresses Rāma · reordered.
+- 19 · l · style · garbled "Spoken-word-having the-sage [being], that-one, in-the-sage's-wife" · "Word-spoken [having] that sage, the-sage's-wife likewise and,".
+- 11 · n · style · "-tunda ('belly')" · names tunda as the word.
+
+Considered and refused:
+- तस्मिन्: loc. sg. m. of tad with munau, part of the locative absolute; correct as it stands.
+- कोटीभी: regular visarga sandhi before r (-iḥ r- → -ī r-), not a misprint; kept as printed.
+- याज्ञीयं: yājñīya 'fit for sacrifice' accepted (cf. yajñiya); kept.
+- भगवानाह: lemma ah (defective perfect āha) is the dictionary root; kept.

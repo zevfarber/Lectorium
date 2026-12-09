@@ -14,15 +14,15 @@
  "sentences": [
   {
    "t": "፴፯ ፡ ኀበ ፡ ተስእሎ ፡ ሰሎሞን ፡ ለወልዱ ።",
-   "tr": "37 ḫäbä täsʾəlo sälomon läwäldu",
+   "tr": "śälasa wäsäbʿätu ḫäbä täsʾəlo sälomon läwäldu",
    "l": "37. Where-questioning-of Solomon to-his-son.",
    "i": "Chapter 37: How Solomon questioned his son.",
    "n": "Chapter heading. ተስእሎ 'questioning' is a verbal noun (infinitive) followed by its subject ሰሎሞን, so 'questioning-of Solomon'; ለወልዱ 'to his son' = ለ- 'to' + ወልድ 'son' + -ሁ 'his' (contracted to ወልዱ). ኀበ is normally 'where, to'; here it is rendered 'where' in `l` and 'how' in `i`, a loose sense of 'on the occasion when' (?). ፴፯ is the Geʿez numeral 37 (30 + 7).",
    "p": true,
    "words": [
     {
-     "reading": "37",
-     "say": "37",
+     "reading": "śälasa wäsäbʿätu",
+     "say": "salasa wasabatu",
      "glyphs": [
       {
        "s": "፴",
@@ -46,7 +46,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "37",
+     "spoken": "ሠላሳ ወሰብዐቱ"
     },
     {
      "reading": "ḫäbä",
@@ -202,7 +204,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ሠላሳ ወሰብዐቱ ፡ ኀበ ፡ ተስእሎ ፡ ሰሎሞን ፡ ለወልዱ ።"
   },
   {
    "t": "ወካዕበ ፡ ነገሮ ፡ እንተ ፡ ባሕቲቱ ፡ ሰሎሞን ፡ ወይቤሎ ፡ ለወልዱ ፡ ለምንት ፡ ትፈቅድ ፡ ከመ ፡ ትርሐቅ ፡ እምኔየ ፡ ምንተ ፡ ኀጣእከ ፡ ከመ ፡ ትሖርብሔረ ፡ አረሚ ፡ ወምንት ፡ አጽሀቀከ ፡ ከመ ፡ ትኅድግ ፡ መንግሥተ ፡ እስራኤል ።",
@@ -5023,7 +5026,7 @@
   },
   {
    "t": "ወውእቱሰ ፡ ኢዮርብዓም ፡ ሕፃን ፡ ዘ፮ ፡ ዓም ፡ ወአንተ ፡ ቀዳሜ ፡ በኵርየ ፡ ወበጻሕከ ፡ ለነጊሥ ፡ ወአንሥኦ ፡ ኵናቶ ፡ ለዘ ፡ ወለደከ ።",
-   "tr": "wäwʾətusä ʾiyorbəʿam ḥəṣ́an za-6 ʿam wäʾäntä qädame bäkʷrəyä wäbäṣaḥkä länägiś wäʾänśəʾo kʷənato läzä wälädäkä",
+   "tr": "wäwʾətusä ʾiyorbəʿam ḥəṣ́an zäsdəstu ʿam wäʾäntä qädame bäkʷrəyä wäbäṣaḥkä länägiś wäʾänśəʾo kʷənato läzä wälädäkä",
    "l": "And-he, Jeroboam, (is) a-child of-6 years, and-you (are) first, my-firstborn, and-you-have-reached to-reign, and to-lift (?) his-spear of-him who begot-you.",
    "i": "Jeroboam is a child of six years, but you are my first, my firstborn, and you have come of age to reign, and to take up the spear of the one who fathered you (?).",
    "n": "ዘ፮ ዓም 'of six years', with the Geʿez numeral ፮ = 6 (spoken ስድስቱ); ዓም is a short form of ዓመት 'year'. ቀዳሜ በኵርየ 'first, my firstborn' (በኵር 'firstborn'). ወበጻሕከ 'you have arrived' (በጽሐ 'arrive, reach') + ለነጊሥ 'to reign', infinitive. ወአንሥኦ ኵናቶ ለዘ ወለደከ: the grammar is unclear (?). The house entry for ወአንሥኦ is 'and he raised him' (3ms perfect + -ኦ); here the following ኵናቶ would then lack a role, so I read አንሥኦ as an infinitive 'to lift up' with ኵናት 'spear' + -ሁ, 'the spear-of him' who begot you; Bezold's printing ለዘ ወለደከ has a word-space after ዘ. Whether it means 'to take up my spear' or 'to lift the spear against...' is not certain.",
@@ -5169,8 +5172,8 @@
      ]
     },
     {
-     "reading": "za-6",
-     "say": "za-6",
+     "reading": "zäsdəstu",
+     "say": "zasdestu",
      "glyphs": [
       {
        "s": "ዘ",
@@ -5194,7 +5197,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "6",
+     "spoken": "ዘስድስቱ"
     },
     {
      "reading": "ʿam",
@@ -5588,11 +5593,12 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወውእቱሰ ፡ ኢዮርብዓም ፡ ሕፃን ፡ ዘስድስቱ ፡ ዓም ፡ ወአንተ ፡ ቀዳሜ ፡ በኵርየ ፡ ወበጻሕከ ፡ ለነጊሥ ፡ ወአንሥኦ ፡ ኵናቶ ፡ ለዘ ፡ ወለደከ ።"
   },
   {
    "t": "ወአንሰ ፡ ነዋ ፡ ፳ወ፱ ፡ ዓመት ፡ እምዘ ፡ ነገሥኩ ፡ ወበሳብዕ ፡ ዓመተ ፡ መንግሥትየ ፡ መጽአት ፡ እምከ ፡ ኀቤየ ፡ ወለእመ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ያበጽሐኒ ፡ ኀበ ፡ አምጣነ ፡ መዋዕለ ፡ ዓቡየ ፤",
-   "tr": "wäʾänsä näwa 29 ʿamät ʾəmzä nägäśku wäbäsabʿ ʿamätä mängəśtəyä mäṣʾät ʾəmkä ḫäbeyä wäläʾmä fäqädä ʾəgziʾabḥer yabäṣḥäni ḫäbä ʾämṭanä mäwaʿlä ʿabuyä",
+   "tr": "wäʾänsä näwa ʿəśra wätäsʿätu ʿamät ʾəmzä nägäśku wäbäsabʿ ʿamätä mängəśtəyä mäṣʾät ʾəmkä ḫäbeyä wäläʾmä fäqädä ʾəgziʾabḥer yabäṣḥäni ḫäbä ʾämṭanä mäwaʿlä ʿabuyä",
    "l": "And-I, behold, 29 years since I-reigned; and-in-the-seventh year-of my-kingdom came your-mother to-me; and-if God-wills, he-will-bring-me to as-many days-of my-father (?);",
    "i": "I, for my part, have now reigned twenty-nine years, and your mother came to me in the seventh year of my reign. If God wills, He will bring me to as many days as my father had (?);",
    "n": "ነዋ 'behold, lo'. ፳ወ፱ is the numeral 29 (20 + 9), spoken ዕሥራ ወተስዐቱ in Geʿez (approximately: ʿəśra wä-täsʿatu; the feminine ዓመት may take ተስዐ). እምዘ ነገሥኩ 'since I reigned'. ወበሳብዕ ዓመተ መንግሥትየ 'and in the seventh year-of my-kingdom' (ዓመት in the construct, ዓመተ). እምከ 'your mother' = እም + -ከ. መጽአት 'she came' (fem.). ያበጽሐኒ 'he will cause me to arrive' (causative of በጽሐ, with -ኒ). ዓቡየ is an unclear form (?): I suspect it is a misprint or variant of አቡየ 'my father', i.e. 'as many days as David lived'; otherwise 'my great days' from ዓቢይ.",
@@ -5668,8 +5674,8 @@
      ]
     },
     {
-     "reading": "29",
-     "say": "29",
+     "reading": "ʿəśra wätäsʿätu",
+     "say": "esra watasatu",
      "glyphs": [
       {
        "s": "፳",
@@ -5700,7 +5706,9 @@
         2
        ]
       }
-     ]
+     ],
+     "num": "29",
+     "spoken": "ዕሥራ ወተስዐቱ"
     },
     {
      "reading": "ʿamät",
@@ -6402,7 +6410,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወአንሰ ፡ ነዋ ፡ ዕሥራ ወተስዐቱ ፡ ዓመት ፡ እምዘ ፡ ነገሥኩ ፡ ወበሳብዕ ፡ ዓመተ ፡ መንግሥትየ ፡ መጽአት ፡ እምከ ፡ ኀቤየ ፡ ወለእመ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ያበጽሐኒ ፡ ኀበ ፡ አምጣነ ፡ መዋዕለ ፡ ዓቡየ ፤"
   },
   {
    "t": "ወእምከመ ፡ ተወሰኩ ፡ ኀበ ፡ አበዊየ ፡ ወትነብር ፡ አንተ ፡ ዲበ ፡ መንበርየ ፡ ወትነግሥ ፡ አንተ ፡ ህየንቴየ ፡ ወሊቃውንተ ፡ እስራኤልኒ ፡ ፈድፋደ ፡ ያፈቅሩከ ፤",

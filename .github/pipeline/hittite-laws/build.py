@@ -17,6 +17,8 @@ Akkadian reading given in xr.akk is looked up in the published Laws of Hammurabi
 that lemma occurs becomes xr.hmb = {id, ln}.
 """
 import glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'scripts'))
+import numwords as NW
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -62,6 +64,25 @@ VALUES.update({'dam': 'DAM', 'AMAR': 'AMAR', 'ÚZ': 'UZ3', 'SILA₄': 'SILA4', '
 VALUES.update({'IKU': 'GAN2', 'GA': 'GA', 'KIN': 'KIN', 'AG': 'AK', 'DÙG': 'HI', 'ŠEŠ': 'SHESH', 'NIN': 'NIN', 'KID': 'KID', 'ḪUR': 'HAR', 'KÁ': 'KA2', 'SANGA': 'SHID', 'pu': 'BU', 'ḪA': 'HA', 'LA': 'LA', 'AT': 'AD', 'ḪU': 'HU', 'ḪI': 'HI', 'NU': 'NU', 'TI': 'TI', 'IA': 'IA', 'ZA': 'ZA', 'ŠU': 'SHU'})
 VALUES.update({'túl': 'DU6', 'SIMUG': 'SIMUG', 'AŠGAB': 'ASHGAB', 'BAḪAR': 'BAHAR2', 'NAGAR': 'NAGAR', 'TÚG': 'TUG2', 'UŠ': 'USH', 'BAR': 'BAR', 'MI': 'MI', 'AN': 'AN', 'BU': 'BU', 'Ú': 'U2', 'TIM': 'TIM', 'ḪAR': 'HAR', 'KID': 'KID', 'GÉME': 'GEME', 'ZA': 'ZA', 'TUM': 'TUM'})
 
+
+
+def speak_hittite_number(ww):
+    """A word with number signs (2026-12-09): `say` never shows a figure (UD.1.KAM is said UD diš KAM), `num` keeps
+    the value, `numNote` says honestly that the Hittite word is unknown (or gives the known stem)."""
+    if not any(g.get('role') == 'num' for g in ww['glyphs']):
+        return
+    if NW.DIGIT.search(ww['say']):
+        ww['say'] = re.sub(r'\s+', ' ', re.sub(r'\.?(\d+)\.?', lambda m: ' ' + NW.sumerian(int(m.group(1))) + ' ', ww['say'])).strip()
+    r = re.sub(r'[\[\]]', '', ww['reading'])
+    m = re.search(r'(\d+)(?:\s*ME)?', r)
+    if m:
+        v = int(m.group(1)) * (100 if re.search(r'\d\s*ME', r) else 1)
+        ww['num'] = str(v)
+        ww['numNote'] = NW.hittite_note(v)
+    elif '½' in r:
+        ww['num'] = '½'
+        ww['numNote'] = ('One half, written with the sign for “half”; read by its Akkadian name mišlu, as '
+                         'Hittitologists do (the Hittite word for “half” is not known for certain).')
 
 def die(*a):
     print('REFUSED:', *a); sys.exit(1)
@@ -239,8 +260,9 @@ def build(pid):
                     xr.append(x)
                 ww['xr'] = xr
             hw = w.get('hw') or HIT_WORDS.get(w['say'])
+            speak_hittite_number(ww)
             if not hw and glyphs and all(g['role'] == 'num' for g in glyphs):
-                hw = ' '.join(g['tr'] for g in glyphs if g.get('tr'))   # numbers as figures (4, 1 ME)
+                hw = ww['say']   # the Hittite word is unknown: the number is read by its Sumerian name (2026-12-09)
             if hw: ww['hitRead'] = hw
             if w.get('nl'): ww['nl'] = True
             words.append(ww)

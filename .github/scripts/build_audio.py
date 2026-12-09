@@ -341,6 +341,10 @@ def words_model_clip_texts(story):
         for w in s.get("words") or []:
             say = (w.get("say") or "").strip()
             text = "".join(g.get("s", "") for g in w.get("glyphs", []) if g.get("role") != "punct").strip()
+            # A numeral is voiced from its spelled-out number words (`spoken`, 2026-12-09): the Amharic voice
+            # would read the Ethiopic figures as Amharic numbers.
+            if (w.get("spoken") or "").strip():
+                text = w["spoken"].strip()
             if FROM_WORDS[0]:
                 # voiced from the reading (converted to the voice's script in synth); a lacuna (…) has no clip
                 text = say if re.search(r"\w", say) else ""

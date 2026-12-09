@@ -96,3 +96,10 @@ Three settings under the cuneiform (sign names dropped: the cuneiform line is al
 - words: joined words, word-signs in capitals with their Hittite endings (takku LUGAL-uš)
 - Hittite: whole Hittite words in Latin letters (takku ḫaššuš), from word.hitRead: build.py HIT_WORDS
   (by `say`, or a unit word's "hw"), numbers as figures. Words whose Hittite form is unsure stay as written.
+
+## Numbers, spoken (2026-12-09)
+The Hittite words for most numbers are unknown (the scribes wrote figures). `say` and the Hittite spelling
+(`hitRead`) give the Sumerian name Hittitologists read aloud (limmu, u min), never the figure; UD.1.KAM is said
+UD diš KAM. `numNote` says plainly that the Hittite word is unknown and gives the stem where one is known (1 šia-,
+2 dā-, 3 teri-, 4 meyu-, 7 šipta-: numwords.HIT_STEMS), without inventing the ending. build.py does this
+(speak_hittite_number).

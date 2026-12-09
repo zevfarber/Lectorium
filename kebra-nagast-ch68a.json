@@ -14,15 +14,15 @@
  "sentences": [
   {
    "t": "፷፰ ፡ በእንተ ፡ መድኀኒትነ ፡ ማርያም ።",
-   "tr": "68 bäʾnətä mädḫänitnä maryam",
+   "tr": "səsa wäsämäntu bäʾnətä mädḫänitnä maryam",
    "l": "68. Concerning our-salvation Mary",
    "i": "Chapter 68: Concerning Mary, our salvation",
    "n": "Chapter heading. ፷፰ is 60 + 8 (Ethiopic numerals, tens then ones; here no ወ- ‘and’ is written between them, unlike ፷ወ፯ in ch. 67). በእንተ ‘concerning’ takes a noun. መድኀኒትነ is መድኀኒት ‘salvation, saviour’ + -ነ ‘our’ (a suffix, not a construct); ‘our saviour Mary’, a title for Mary, is also possible (?). The speaker is presumably the angel of the Lord of ch. 67, still addressing Solomon (?).",
    "p": true,
    "words": [
     {
-     "reading": "68",
-     "say": "68",
+     "reading": "səsa wäsämäntu",
+     "say": "sesa wasamantu",
      "glyphs": [
       {
        "s": "፷",
@@ -46,7 +46,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "68",
+     "spoken": "ስሳ ወሰመንቱ"
     },
     {
      "reading": "bäʾnətä",
@@ -188,7 +190,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ስሳ ወሰመንቱ ፡ በእንተ ፡ መድኀኒትነ ፡ ማርያም ።"
   },
   {
    "t": "ወካዕበ ፡ ይኩንከ ፡ ትእምርተ ፡ ከመ ፡ ይመጽእ ፡ መድኅን ፡ እምዘርእከ ፡ ወከመ ፡ ያድኅንከ ፡ ምስለ ፡ አበዊከ ፡ ወዘርእከ ፡ እምድኅሬከ ፡ በምጽአቱ ።",
@@ -3945,7 +3948,7 @@
   },
   {
    "t": "ወእምይሁዳኒ ፡ ኢወፅአት ፡ እስከ ፡ ይትወለዲ ፡ ፬ ፡ መአብሳን ፡ አላ ፡ ቦአት ፡ ኀበ ፡ ፋሬስ ፡ መስተዐግስ ፤",
-   "tr": "wäʾməyhudani ʾiwäṣ́ʾät ʾəskä yətwälädi 4 mäʾäbsan ʾäla boʾät ḫäbä fares mästäʿägs",
+   "tr": "wäʾməyhudani ʾiwäṣ́ʾät ʾəskä yətwälädi ʾärbaʿtu mäʾäbsan ʾäla boʾät ḫäbä fares mästäʿägs",
    "l": "And-from-Judah-also not-went-out-she until are-born 4 sinners(?), but entered-she to Perez, patient;",
    "i": "From Judah, too, it did not go out until four sinners (?) were born, but entered Perez, the patient;",
    "n": "ይትወለዲ looks like ይትወለዱ, 3mp subjunctive (same form as the imperfect) of the tä-stem of ወለደ ‘beget’ (‘are born’), after እስከ, with the ending written -ዲ; the same ending recurs in ኢክሕዲ below, so it is a feature of this text rather than a slip (?). መአብሳን is a plural I cannot parse with certainty; it may belong with አበሰ ‘sin’ (ሶበ አነ አበስኩ ‘when I sinned’, ch. 67), so ‘sinners’ (?), which suits the contrast with the worthy son that follows; ‘unfit, unworthy’ would be a weaker guess (?). The count ፬ is ‘four’. መስተዐግስ ‘patient, enduring’ is a participle (መስተ- prefix) of ተዐገሠ ‘endure’. Perez: Genesis 38:29 and 46:12.",
@@ -4147,8 +4150,8 @@
      ]
     },
     {
-     "reading": "4",
-     "say": "4",
+     "reading": "ʾärbaʿtu",
+     "say": "arbatu",
      "glyphs": [
       {
        "s": "፬",
@@ -4165,7 +4168,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "4",
+     "spoken": "አርባዕቱ"
     },
     {
      "reading": "mäʾäbsan",
@@ -4398,7 +4403,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወእምይሁዳኒ ፡ ኢወፅአት ፡ እስከ ፡ ይትወለዲ ፡ አርባዕቱ ፡ መአብሳን ፡ አላ ፡ ቦአት ፡ ኀበ ፡ ፋሬስ ፡ መስተዐግስ ፤"
   },
   {
    "t": "ወእምኔሁ ፡ ይእቲ ፡ ባሕርይ ፡ ሖረት ፡ ኀበ ፡ በኵር ፡ እስከነ ፡ በጽሐት ፡ ውስተ ፡ ከርሠ ፡ እሴይ ፡ አበ ፡ አቡከ ፤",
@@ -4887,7 +4893,7 @@
   },
   {
    "t": "ወእምዝ ፡ ጸንሐት ፡ እስከ ፡ ይትወለዲ ፡ ፮ ፡ ህርቡዳን ፡ ወእምዝ ፡ ቦአት ፡ ኀበ ፡ ሳብዓይ ፡ ዳዊት ፡ አቡከ ፡ የዋህ ፡ ወትሑት ፡ እስመ ፡ እግዚኣብሔር ፡ ይጸልእ ፡ ዕቡያነ ፡ ወዝኁራነ ፡ ወያፈቅር ፡ የዋሃነ ፡ ወትሑታነ ፤",
-   "tr": "wäʾməz ṣänḥät ʾəskä yətwälädi 6 hərbudan wäʾməz boʾät ḫäbä sabʿay dawit ʾäbukä yäwah wätḥut ʾəsmä ʾəgziʾabḥer yəṣälʾ ʿəbuyanä wäzḫuranä wäyafäqr yäwahanä wätḥutanä",
+   "tr": "wäʾməz ṣänḥät ʾəskä yətwälädi sədsətu hərbudan wäʾməz boʾät ḫäbä sabʿay dawit ʾäbukä yäwah wätḥut ʾəsmä ʾəgziʾabḥer yəṣälʾ ʿəbuyanä wäzḫuranä wäyafäqr yäwahanä wätḥutanä",
    "l": "And-then she-waited until are-born 6 perverse-ones (?), and-then entered-she to seventh, David your-father, gentle and-humble, for the-Lord hates proud-ones and-haughty-ones (?) and-loves gentle-ones and-humble-ones;",
    "i": "Then it waited until six perverse ones (?) had been born, and then it entered the seventh, David your father, gentle and humble. For the Lord hates the proud and the haughty (?), and loves the gentle and the humble;",
    "n": "ወእምዝ ‘and then’. ህርቡዳን is a plural I cannot identify; ‘perverse’ is a guess from context (?). David as the seventh son of Jesse follows 1 Chronicles 2:13–15 (1 Samuel 16 has eight sons). ዕቡያነ, ዝኁራነ, የዋሃነ, ትሑታነ are accusative plurals in -ነ, objects of ይጸልእ ‘he hates’ and ያፈቅር ‘he loves’ (3ms imperfect). ዝኁራነ ‘haughty’ is likewise uncertain (?), taken as the partner of ‘proud’. The maxim echoes Proverbs 3:34 (cited in James 4:6) and Psalm 138:6.",
@@ -5061,8 +5067,8 @@
      ]
     },
     {
-     "reading": "6",
-     "say": "6",
+     "reading": "sədsətu",
+     "say": "sedsetu",
      "glyphs": [
       {
        "s": "፮",
@@ -5079,7 +5085,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "6",
+     "spoken": "ስድስቱ"
     },
     {
      "reading": "hərbudan",
@@ -5795,11 +5803,12 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወእምዝ ፡ ጸንሐት ፡ እስከ ፡ ይትወለዲ ፡ ስድስቱ ፡ ህርቡዳን ፡ ወእምዝ ፡ ቦአት ፡ ኀበ ፡ ሳብዓይ ፡ ዳዊት ፡ አቡከ ፡ የዋህ ፡ ወትሑት ፡ እስመ ፡ እግዚኣብሔር ፡ ይጸልእ ፡ ዕቡያነ ፡ ወዝኁራነ ፡ ወያፈቅር ፡ የዋሃነ ፡ ወትሑታነ ፤"
   },
   {
    "t": "ወእምዝ ፡ ጸንሐት ፡ ውስተ ፡ ሐቌ ፡ አቡከ ፡ እስከ ፡ ይትወለዲ ፡ ፭ ፡ ስሑታን ፡ ወአብዳን ፡ ወቦአት ፡ ውስተ ፡ ሐቌ ፡ ዚአከ ፡ በእንተ ፡ ጥበብከ ፡ ወልቡናከ ።",
-   "tr": "wäʾməz ṣänḥät wəstä ḥäqʷe ʾäbukä ʾəskä yətwälädi 5 səḥutan wäʾäbdan wäboʾät wəstä ḥäqʷe ziʾäkä bäʾnətä ṭəbäbkä wälbunakä",
+   "tr": "wäʾməz ṣänḥät wəstä ḥäqʷe ʾäbukä ʾəskä yətwälädi ḫämsətu səḥutan wäʾäbdan wäboʾät wəstä ḥäqʷe ziʾäkä bäʾnətä ṭəbäbkä wälbunakä",
    "l": "And-then she-waited in loins-of your-father until are-born 5 erring-ones and-fools, and-entered-she into loins yours(-own) because-of your-wisdom and-your-understanding.",
    "i": "Then it waited in your father’s loins until five erring ones and fools had been born, and it entered your own loins because of your wisdom and understanding.",
    "n": "ሐቌ ‘loins’. ስሑታን ‘erring ones’ and አብዳን ‘fools’ are plurals of ስሑት and አብድ. ዚአከ ‘your own’ (ዚአ + -ከ) is emphatic: this is the turn from David to Solomon. ጥበብከ and ልቡናከ are nouns with -ከ ‘your’; the second has ወ- ‘and’. Solomon’s wisdom: 1 Kings 3:12.",
@@ -6071,8 +6080,8 @@
      ]
     },
     {
-     "reading": "5",
-     "say": "5",
+     "reading": "ḫämsətu",
+     "say": "hamsetu",
      "glyphs": [
       {
        "s": "፭",
@@ -6089,7 +6098,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "5",
+     "spoken": "ኀምስቱ"
     },
     {
      "reading": "səḥutan",
@@ -6455,7 +6466,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወእምዝ ፡ ጸንሐት ፡ ውስተ ፡ ሐቌ ፡ አቡከ ፡ እስከ ፡ ይትወለዲ ፡ ኀምስቱ ፡ ስሑታን ፡ ወአብዳን ፡ ወቦአት ፡ ውስተ ፡ ሐቌ ፡ ዚአከ ፡ በእንተ ፡ ጥበብከ ፡ ወልቡናከ ።"
   },
   {
    "t": "ወእምዝ ፡ ጸንሐት ፡ ባሕርይ ፡ ወኢሖረት ፡ ኀበ ፡ በኵርከ ፡ እስመ ፡ ሠናያን ፡ እሙንቱ ፡ ሰብአ ፡ ሀገሩ ፡ እመ ፡ ኢክሕድዎ ፡ ወእመ ፡ ኢሰቀልዎ ፡ ከመ ፡ እስራኤል ፡ ሕዝብከ ፡ ሶበ ፡ ይሬእዩ ፡ ዘይገብር ፡ ተኣምረ ፡ ዘይትወለድ ፡ እምባሕርይ ፡ እሙንቱሰ ፡ የአምኑ ፡ ቦቱ ፡ በሰሚዐ ፡ ዜናሁ ፤",

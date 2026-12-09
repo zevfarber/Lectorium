@@ -69,3 +69,8 @@ The model for everything is the pilot: `part001.py` (data), `raziel-001.json` (o
   unaffected). Format: "pointed lemma(s) — meaning (grammar); 'contextual sense'". A key already present keeps its
   entry; if it is too narrow for a new context, broaden it (add the new sense), never replace it.
 - 100% coverage is a build gate.
+
+## Numbers (2026-12-09)
+A Hebrew letter-number (ע״ב, כ״ב, a folio or chapter number) stays as printed in `t`; the vocalized line `v` (which
+drives `say`, `tr` and the voice) spells out the number word in Hebrew, joined by maqaf so the word count still
+matches (ע״ב → שִׁבְעִים־וּשְׁתַּיִם), and the note gives the value. Never let the voice read the letters by name.

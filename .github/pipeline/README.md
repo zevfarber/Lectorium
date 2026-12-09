@@ -111,6 +111,22 @@ favour of this model; the repository is the master now.
 
 `HEARTBEAT.md` is the record of the 2026-09-14 smoke test that proved a routine can push.
 
+## Numbers are words (Zev, 2026-12-09) — every work, every language
+
+"When there is a number, we show clearly how to pronounce the number word in that language." A number written
+as figures or number signs (cuneiform wedges, Ethiopic ፫፻, Hebrew letter-numbers, Roman or Greek numerals,
+Devanagari digits, hieroglyphic strokes) keeps its printed form in `t`, but everything the reader HEARS or READS
+ALOUD gives the number word of the text's own language:
+- the pronunciation layer (`say` on the word; the unit's `tr`) carries the number word, never the figure;
+- the word popup shows the figure's value (`num`) and how it is said (`say`), plus `numNote` where the spoken form
+  is reconstructed or uncertain;
+- the voice reads the number word (for a voice that reads the original script, the unit's `say` / the word's
+  `spoken` spell it out in that script).
+Where the language's number word is genuinely unknown (most Hittite numerals), do not invent one: use the reading
+scholars use aloud and say so in `numNote`. Where a figure is not a number at all (the Kalpasūtra's 2 = "say it
+again", Sanskrit ā3 = a drawn-out vowel), give what it stands for. Shared helpers and the check:
+`.github/scripts/numwords.py`; `run3/r3lib.words_checks` refuses a numeral word whose `say` is still a figure.
+
 ## Run 3 — the unusual texts (since 2026-10-12)
 
 A second, separate routine works through `queue-run3.txt` (Hammurabi, Kebra Nagast, Secret History, Mabinogi,

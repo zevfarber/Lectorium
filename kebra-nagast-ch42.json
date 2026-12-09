@@ -14,15 +14,15 @@
  "sentences": [
   {
    "t": "፵፪ ፡ በእንተ ፡ ፲ ፡ ቃላት ።",
-   "tr": "42 bäʾnətä 10 qalat",
+   "tr": "ʾärbəʿa wäkləʾetu bäʾnətä ʿäśärtu qalat",
    "l": "42. Concerning 10 words.",
    "i": "Chapter 42: Concerning the Ten Words",
    "n": "Chapter heading. በእንተ 'concerning' takes the plural ቃላት, 'words' (ቃል 'word, utterance' with the external plural -at). The numeral ፲ is 10 (Ethiopic numerals are signs of their own, written between two bars), here the Ten Commandments, called 'the ten words' as in Exodus 20 and Deuteronomy 5. The chapter joins that Decalogue to the laws of forbidden sexual unions in Leviticus 18, and ends in praise.",
    "p": true,
    "words": [
     {
-     "reading": "42",
-     "say": "42",
+     "reading": "ʾärbəʿa wäkləʾetu",
+     "say": "arbea wakleetu",
      "glyphs": [
       {
        "s": "፵",
@@ -46,7 +46,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "42",
+     "spoken": "አርብዓ ወክልኤቱ"
     },
     {
      "reading": "bäʾnətä",
@@ -91,8 +93,8 @@
      ]
     },
     {
-     "reading": "10",
-     "say": "10",
+     "reading": "ʿäśärtu",
+     "say": "asartu",
      "glyphs": [
       {
        "s": "፲",
@@ -109,7 +111,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "10",
+     "spoken": "ዐሠርቱ"
     },
     {
      "reading": "qalat",
@@ -146,7 +150,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "አርብዓ ወክልኤቱ ፡ በእንተ ፡ ዐሠርቱ ፡ ቃላት ።"
   },
   {
    "t": "ወስምዑ ፡ እስራኤል ፡ ዘተአዘዘ ፡ እምእግዚኣብሔር ፡ ከመ ፡ ትዕቀቡ ፡ ኪያሁ ።",
@@ -2695,7 +2700,7 @@
   },
   {
    "t": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ፼ ፡ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።",
-   "tr": "wäʾgäbr məḥrätä ʾəskä 10000 təwləd läʾlä yafäqruni wäyäʿäqbu təʾzazyä",
+   "tr": "wäʾgäbr məḥrätä ʾəskä ʿäśärtu ʾäʾlaf təwləd läʾlä yafäqruni wäyäʿäqbu təʾzazyä",
    "l": "And-I-do mercy until 10,000 generation to-those who-love-me and-keep my-commandment.",
    "i": "and I show mercy, as far as ten thousand generations, to those who love me and keep my commandment.",
    "n": "Exodus 20:6. ወእገብር is ወ- + the 1cs imperfect of ገብረ 'do, make', with ምሕረተ, the accusative of ምሕረት 'mercy'. The numeral ፼ is 10,000 in Ethiopic numerals; Exodus has a thousand where this text has ten thousand, so the promise is stated even more widely than the threat above. ያፈቅሩኒ is the 3mp imperfect of አፍቀረ 'love' + -ኒ 'me'; ወየዐቅቡ is 'and they keep' (3mp imperfect of ዐቀበ, the verb of the first sentence). ትእዛዝየ 'my commandment' is ትእዛዝ (from አዘዘ, the verb 'command' above) + -የ 'my'; singular as written (it may be collective, 'commandments'), so I keep the singular in i.",
@@ -2827,8 +2832,8 @@
      ]
     },
     {
-     "reading": "10000",
-     "say": "10000",
+     "reading": "ʿäśärtu ʾäʾlaf",
+     "say": "asartu alaf",
      "glyphs": [
       {
        "s": "፼",
@@ -2845,7 +2850,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "10000",
+     "spoken": "ዐሠርቱ አእላፍ"
     },
     {
      "reading": "təwləd",
@@ -3071,7 +3078,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ዐሠርቱ አእላፍ ፡ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።"
   },
   {
    "t": "ወኢትምሐል ፡ ስመ ፡ እግዚኣብሔር ፡ አምላክከ ፡ በሐሰት ፡ እስመ ፡ ኢያነጽሕ ፡ እግዚኣብሔር ፡ ለዘ ፡ ይምሕል ፡ ስሞ ፡ በሐሰት ።",

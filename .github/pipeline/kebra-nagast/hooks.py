@@ -123,15 +123,90 @@ def build_word(w):
         if len(numchars) % 2 == 0 and numchars[:h] == numchars[h:]:
             v = str(num_value(numchars[:h]))          # distributive doubling: በበ፯፯ "seven by seven"
             val = f'{v}-{v}'
-        else:
-            val = str(num_value(numchars))
-        lead = ''.join(syl_tr(c) for c in w[:next(i for i, c in enumerate(w) if c in NUMCH)])
-        rd = (readable_prefix(lead) + '-' + val) if lead else val
-        return {'reading': rd, 'say': rd, 'glyphs': glyphs}
+        else:   # ወ "and" ends a group: ፸ወ፯፻ is 70 + 700, not (70 + 7) × 100
+            groups = [[c for c in g if c in NUMCH] for g in re.split('ወ', w[w.index(numchars[0]):])]
+            val = str(sum(num_value(g) for g in groups if g))
+        # The number is a word (Zev, 2026-12-09): `reading`, `say` and the unit's `tr` carry the spoken Geʿez number
+        # words, `spoken` the same words in fidel (what the voice reads), `num` the value the figures write.
+        # The words come from the glossary entry ("spoken ሠለስቱ …") when it has one, else from geez_number().
+        return {'reading': val, 'say': val, 'num': val, 'glyphs': glyphs}
     trs = [syl_tr(c) for c in w]
     glyphs = [{'s': c, 'sign': sign_key(c), 'role': 'phon', 'tr': t} for c, t in zip(w, trs)]
     rd = word_reading(trs)
     return {'reading': rd, 'say': readable(rd), 'glyphs': glyphs}
+
+
+# Spoken Geʿez numbers (Dillmann, Lambdin): masculine cardinals, the citation forms; ወ "and" joins the parts,
+# ምእት 100 is multiplied by what precedes it, ትእልፊት 10,000 likewise. A glossary entry that gives the spoken
+# form (gender, case, the scribe's own wording) wins over this.
+GZ_UNITS = {1: 'አሐዱ', 2: 'ክልኤቱ', 3: 'ሠለስቱ', 4: 'አርባዕቱ', 5: 'ኀምስቱ', 6: 'ስድስቱ', 7: 'ሰብዐቱ', 8: 'ሰመንቱ', 9: 'ተስዐቱ'}
+GZ_TENS = {10: 'ዐሠርቱ', 20: 'ዕሥራ', 30: 'ሠላሳ', 40: 'አርብዓ', 50: 'ኀምሳ', 60: 'ስሳ', 70: 'ሰብዓ', 80: 'ሰማንያ', 90: 'ተስዓ'}
+
+
+def geez_number(n):
+    """Fidel words for n (masculine citation forms)."""
+    if n >= 10000:
+        m, r = divmod(n, 10000)
+        head = ('' if m == 1 else geez_number(m) + ' ') + 'ትእልፊት'
+        return head + (' ወ' + geez_number(r) if r else '')
+    if n >= 100:
+        h, r = divmod(n, 100)
+        head = ('' if h == 1 else geez_number(h) + ' ') + 'ምእት'
+        return head + (' ወ' + geez_number(r) if r else '')
+    t, u = divmod(n, 10)
+    if t and u:
+        return GZ_TENS[t * 10] + ' ወ' + GZ_UNITS[u]
+    return GZ_TENS[t * 10] if t else GZ_UNITS[u]
+
+
+def spoken_from_gloss(entry):
+    """The fidel after "spoken" in a glossary entry, or None."""
+    m = re.search('spoken\\s+((?:[\u1200-\u135A]+\\s*)+)', entry or '')
+    return m.group(1).strip() if m else None
+
+
+def translit_words(fidel):
+    return ' '.join(word_reading([syl_tr(c) for c in x]) for x in fidel.split())
+
+
+def speak_number(w, wd, entry):
+    """Fill a numeral word's spoken layer: wd from build_word(w), entry its glossary entry (or None)."""
+    first = next(i for i, c in enumerate(w) if c in NUMCH)
+    last = max(i for i, c in enumerate(w) if c in NUMCH)
+    lead, tail = w[:first], w[last + 1:]
+    sp = spoken_from_gloss(entry)
+    if not sp:
+        nums = [c for c in w[first:last + 1] if c in NUMCH]
+        h = len(nums) // 2
+        if len(nums) % 2 == 0 and nums[:h] == nums[h:]:
+            one = geez_number(num_value(nums[:h]))
+            sp = one + ' ' + one
+        else:
+            sp = geez_number(num_value(nums))
+    if lead and not sp.startswith(lead):
+        sp = lead + sp
+    if tail and not sp.endswith(tail):
+        sp = sp + ' ' + tail
+    wd['spoken'] = sp
+    wd['reading'] = translit_words(sp)
+    wd['say'] = readable(wd['reading'])
+    return wd
+
+
+def spoken_unit(t, words):
+    """The unit as the voice reads it: each numeral word replaced by its fidel number words."""
+    if not any(w.get('spoken') for w in words):
+        return None
+    parts = re.split('([' + ''.join(PUNCT) + r'\s]+)', t)
+    it = iter(words)
+    out = []
+    for x in parts:
+        if x and not re.fullmatch('[' + ''.join(PUNCT) + r'\s]+', x):
+            wd = next(it)
+            out.append(wd.get('spoken') or x)
+        else:
+            out.append(x)
+    return ''.join(out)
 
 
 def readable_prefix(t):
@@ -220,8 +295,13 @@ def assemble(p, units, gloss):
                 wd['morph'] = [{'lemma': lemma.strip(), 'gloss': rest.strip() or e, 'g': list(range(len(wd['glyphs'])))}]
             else:
                 wd['morph'] = []
+            if 'num' in wd:
+                speak_number(w, wd, e)
             words.append(wd)
         s = {'t': t, 'tr': ' '.join(x['reading'] for x in words), 'l': u.get('l', ''), 'i': u.get('i', ''), 'n': u.get('n', '')}
+        sp = spoken_unit(t, words)
+        if sp:
+            s['say'] = sp
         if u.get('p'):
             s['p'] = True
         s['words'] = words

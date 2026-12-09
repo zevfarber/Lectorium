@@ -338,7 +338,31 @@ def assemble(p, units, gloss):
              'sentences': sentences, 'glossary': glossary}
     if (units.get('about') or '').strip():
         story['about'] = units['about'].strip()
+    speak_figures(p, story)
     return story, {FORMS: db}
+
+
+def speak_figures(p, story):
+    """Every figure gets its spoken form (2026-12-09, numwords.prakrit_figures): 2 = the word said again, 2 ttā =
+    the absolutive the note names (or one the text writes out elsewhere), vā 3 = the other two tenses, a section
+    or dream number = the Prakrit number word. validate() refuses a figure left without one."""
+    import glob as _g
+    sys.path.insert(0, os.path.join(R.ROOT, '.github', 'scripts'))
+    import numwords as NW
+    pub = []
+    for f in sorted(_g.glob(os.path.join(R.ROOT, 'kalpasutra-*.json'))):
+        if os.path.basename(f) != p['id'] + '.json':
+            pub += R.jload(f).get('sentences', [])
+    learned = NW.learn_absolutives(pub + story['sentences'])
+    learned.update(NW.learn_tenses(pub + story['sentences']))
+    prev = None
+    order = [q['id'] for q in R.parts_doc('kalpasutra')['parts']]
+    i = order.index(p['id']) if p['id'] in order else 0
+    if i > 0 and os.path.exists(os.path.join(R.ROOT, order[i - 1] + '.json')):
+        prev = (R.jload(os.path.join(R.ROOT, order[i - 1] + '.json')).get('sentences') or [None])[-1]
+    for s in story['sentences']:
+        NW.prakrit_figures(s, prev, learned)
+        prev = s
 
 
 def validate(p, story):
@@ -352,6 +376,9 @@ def validate(p, story):
             core = next(g for g in w['glyphs'] if g.get('role') != 'punct')
             if not re.fullmatch(r'[0-9]+', w['reading']) and K.to_dev(w['reading']) != core['s']:
                 errs.append(f'unit {k}: Devanagari of {w["reading"]} does not re-derive')
+            if re.fullmatch(r'[0-9]+(?:ttā)?', w['reading']) and not w.get('say'):
+                errs.append(f'unit {k}: the figure {w["reading"]} has no spoken form; say in the note what it stands '
+                            f'for ("2 ttā stands for karittā", "read āyāiṃsu vā āyāiṃti vā āyāissaṃti vā")')
         if not s.get('n'):
             warns.append(f'unit {k}: no note')
     have = set(story['glossary'])

@@ -23,6 +23,12 @@ for wording.
   up to …"). The note names what is skipped when the text makes it clear.
 - The figure 2 after a word is kept as a token "2" (१/२ in Devanagari): the manuscripts' sign that the word is
   said twice. The build glosses it.
+- Figures are spoken (2026-12-09, numwords.prakrit_figures, run by hooks.assemble): `2` after a word = that word
+  again; `2 ttā` = the absolutive of the verb just named; `vā 3` = the other two tenses; a section, dream or count
+  number = the Prakrit number word (ekka … solasa), noted as not recited. The word's `say` and the unit's `tr`
+  (⟨…⟩) carry what is said. The NOTE must name the expansion ("2 ttā stands for karittā"; "read āyāiṃsu vā
+  āyāiṃti vā āyāissaṃti vā") unless the text writes the same pair out elsewhere; validate() refuses a figure
+  left without a spoken form.
 
 ## Display (the build does this; the drafter does not)
 Devanagari `t` converted letter for letter from Jacobi's romanization (kalpa_lib.to_dev): compounds closed up;

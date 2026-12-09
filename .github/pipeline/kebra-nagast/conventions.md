@@ -56,3 +56,10 @@ check (his ruling, 2026-10-11).
   cut at the ። nearest an equal division (86 parts; see plan.md). Part titles are ours, from the action.
 - The mechanical transliteration of ዘ before a numeral is now per sign (zä), where the pilot hard-coded "za";
   the reading of such a word is still "za-318".
+
+## Numbers, spoken (2026-12-09)
+The build now carries the glossary's spoken form into the text itself (hooks.speak_number): a numeral word's
+`reading` / `say` / the unit's `tr` are the transliterated Geʿez number words, `spoken` the fidel words, `num` the
+value; the unit gets a `say` (its text with every numeral spelled out in fidel), which is what the Amharic voice
+reads (it read ፫፻ as Amharic numbers before). The glossary entry's "spoken …" wins (gender, case); without one,
+hooks.geez_number gives the masculine citation forms. Published parts were back-filled by backfill_numbers.py.

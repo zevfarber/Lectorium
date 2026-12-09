@@ -1,0 +1,60 @@
+# raziel-223: scan p. 45 lines 27-32 (fol. 23a). 'Who brings the sun from its place and the moon from its dwelling': the sun's dome and the moon's bowls; the sun is feminine while its light spreads and masculine at full strength; on the fourth day the River of Fire was set like cheese and the sun made from it, then the lights each given a dwelling.
+EMEND = []
+U = [
+# 1
+("זהו מוצא חמה ממקומה ולבנה ממכון שבתה: היא כפת השמים שיש לשמש, והוא כמין קערות כפות נאות ללבנה; זהו ולבנה ממכון שבתה.",
+ "זֶהוּ מוֹצִיא חַמָּה מִמְּקוֹמָהּ וּלְבָנָה מִמְּכוֹן שִׁבְתָּהּ הִיא כִּפַּת הַשָּׁמַיִם שֶׁיֵּשׁ לַשֶּׁמֶשׁ וְהוּא כְּמִין קְעָרוֹת כַּפּוֹת נָאוֹת לַלְּבָנָה זֶהוּ וּלְבָנָה מִמְּכוֹן שִׁבְתָּהּ",
+ "Zehu motsi chamma mi-mekomah u-levana mi-mekhon shivtah: hi kippat ha-shamayim she-yesh la-shemesh, ve-hu ke-min ke'arot kappot na'ot la-levana; zehu u-levana mi-mekhon shivtah.",
+ "This is 'who brings out the sun from its place and the moon from the seat of its dwelling': it is the dome of the heavens that the sun has, and it is like a kind of bowls, fair hollows for the moon; this is 'and the moon from the seat of its dwelling'.",
+ "That is the prayer 'who brings the sun out of its place and the moon out of its dwelling': the sun's place is the dome of heaven, and the moon's dwelling is a set of fine hollow bowls.",
+ "From the morning blessing Yotser Or. The print has מוצא for the prayer's מוציא.",
+ {"p": True}),
+# 2
+("וכשמש בבקר או בערב יוצא ומתפשט אורו בכל העולם, לכך שמש בלשון נקבה;",
+ "וּכְשֶׁשֶּׁמֶשׁ בַּבֹּקֶר אוֹ בָּעֶרֶב יוֹצֵא וּמִתְפַּשֵּׁט אוֹרוֹ בְּכָל הָעוֹלָם לְכָךְ שֶׁמֶשׁ בִּלְשׁוֹן נְקֵבָה",
+ "U-khe-shemesh ba-boker o ba-erev yotse u-mitpashshet oro be-khol ha-olam, le-khakh shemesh bi-lshon nekeva;",
+ "And when the sun in the morning or in the evening goes out and its light spreads in all the world, therefore 'sun' is in the feminine;",
+ "When the sun comes out in the morning or evening and its light spreads through the world, the word 'sun' is feminine;",
+ "Shemesh is grammatically both masculine and feminine in the Bible; the author gives each gender a time of day. The print has וכשמש; we read וכשהשמש, 'and when the sun'.",
+ {}),
+# 3
+("יהי מאורות, ולא אמר מאורים; וזהו אם זרחה השמש עליו, בלשון נקבה, שפרה ורבה.",
+ "יְהִי מְאוֹרוֹת וְלֹא אָמַר מְאוֹרִים וְזֶהוּ אִם זָרְחָה הַשֶּׁמֶשׁ עָלָיו בִּלְשׁוֹן נְקֵבָה שְׁפִירָה וְרַבָּה",
+ "Yehi me'orot, ve-lo amar me'orim; ve-zehu im zarcha ha-shemesh alav, bi-lshon nekeva, shefira ve-rabba.",
+ "'Let there be lights' (me'orot), and He did not say me'orim; and this is 'if the sun has risen upon him', in the feminine, fair and great.",
+ "So it says me'orot, with the feminine ending, not me'orim; and so 'if the sun has risen on him' is feminine, when the sun is fair and broad.",
+ "Genesis 1:14; Exodus 22:2. We read שפרה as שפירה, 'fair'.",
+ {}),
+# 4
+("וכשהשמש הוא בתקופתו, אמר בלשון זכר: השמש יצא על הארץ, כשמאיר והולך, וכן השמש בגבורתו.",
+ "וּכְשֶׁהַשֶּׁמֶשׁ הוּא בִּתְקוּפָתוֹ אָמַר בִּלְשׁוֹן זָכָר הַשֶּׁמֶשׁ יָצָא עַל הָאָרֶץ כְּשֶׁמֵּאִיר וְהוֹלֵךְ וְכֵן הַשֶּׁמֶשׁ בִּגְבוּרָתוֹ",
+ "U-khe-she-ha-shemesh hu bi-tkufato, amar bi-lshon zakhar: ha-shemesh yatsa al ha-arets, ke-she-me'ir ve-holekh, ve-khen ha-shemesh bi-gvurato.",
+ "And when the sun is at its height, He said it in the masculine: 'the sun went out over the earth', when it shines on and on; and so 'the sun in his might'.",
+ "But when the sun is at full strength, Scripture uses the masculine: 'the sun had risen over the earth', as it shines ever brighter, and 'as the sun goes forth in his might'.",
+ "Genesis 19:23; Judges 5:31.",
+ {}),
+# 5
+("ששה ביום ד׳ מנהר דינור שהיה עומד בין הקליפות: הקפיא נהר דינור בגבינה וברא את השמ׳,",
+ "עָשָׂה בְּיוֹם רְבִיעִי מִנְּהַר דִּינוּר שֶׁהָיָה עוֹמֵד בֵּין הַקְּלִפּוֹת הִקְפִּיא נְהַר דִּינוּר כִּגְבִינָה וּבָרָא אֶת הַשֶּׁמֶשׁ",
+ "Asa be-yom revi'i mi-nehar dinur she-haya omed bein ha-klippot: hikpi nehar dinur ki-gvina u-vara et ha-shemesh,",
+ "He made on the fourth day from the River of Fire that was standing between the shells: He congealed the River of Fire as cheese and created the sun,",
+ "On the fourth day He worked with the River of Fire that stood between the shells: He set it like cheese and made the sun from it,",
+ "The print has ששה; we read עשה, 'He made'. We read בגבינה as כגבינה, 'like cheese' (ב for כ). The cheese image continues part 217.",
+ {}),
+# 6
+("ונשתחררה מראית דנור כחלב שכבר נעשית הגבינה;",
+ "וְנִשְׁתַּחְרְרָה מַרְאִית דִּינוּר כְּחָלָב שֶׁכְּבָר נַעֲשֵׂית הַגְּבִינָה",
+ "Ve-nishtachrera mar'it dinur ke-chalav she-kevar na'asit ha-gevina;",
+ "and the appearance of the Fire was set free, like milk from which the cheese has already been made;",
+ "and what was left of the River of Fire grew clear, like milk after the cheese has been taken from it;",
+ "We cannot read נשתחררה, 'was set free, cleared', with confidence.",
+ {}),
+# 7
+("ולאח׳ שהבדיל את הרקיע למעל׳ מקליפ׳ דינור, ולמטה חשכת מים שהיה חשכ׳, וברא שמש וירח וככבים ומזלות, ולכל א׳ מדור לפי כבודו.",
+ "וּלְאַחַר שֶׁהִבְדִּיל אֶת הָרָקִיעַ לְמַעְלָה מִקְּלִפַּת דִּינוּר וּלְמַטָּה חֶשְׁכַת מַיִם שֶׁהָיָה חֹשֶׁךְ וּבָרָא שֶׁמֶשׁ וְיָרֵחַ וְכוֹכָבִים וּמַזָּלוֹת וּלְכָל אֶחָד מָדוֹר לְפִי כְּבוֹדוֹ",
+ "U-le-achar she-hivdil et ha-rakia le-ma'la mi-klippat dinur, u-le-matta cheshkhat mayim she-haya choshekh, u-vara shemesh ve-yare'ach ve-khokhavim u-mazzalot, u-le-khol echad madur lefi kevodo.",
+ "And after He separated the firmament above from the shell of the Fire, and below the darkness of waters which was darkness, He created sun and moon and stars and signs, and to each one a dwelling according to its honour.",
+ "After He had divided the firmament from the shell of fire above and from the dark waters below, He created the sun, the moon, the stars and the signs, and gave each a dwelling fit for its rank.",
+ "",
+ {}),
+]

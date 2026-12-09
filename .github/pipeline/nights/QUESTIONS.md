@@ -3203,3 +3203,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Pass 1 wrote a kashida as a dash inside الابيات and المباح on P1175; the run removed it (house practice: the dash only at line end).
 - New tale heading ومما يحكى at P1178L10 (h), inside night 334: al-Maʾmūn and Muḥammad. Whether it ends ʿAlī ibn Manṣūr's tale of Jubayr and Budūr, or the frame of Hārūn's sleepless night, is for the publishing run to judge from the text.
 - The adjudicator noted some verse-final sukuns on pp. 1179–1180 (e.g. يَكُوْنُ) that both passes left out and that were not re-checked line by line; minor. Nothing waits on the owner.
+
+## Night 332 (P1173L10–P1175L17, published 2026-12-09, unattended)
+- Library label: `Night 332 · Hārūn al-Rashīd's Sleepless Night, continued`.
+- Emended (emend.json, 1): P1174L09 مصنور→منصور.
+- Kept as printed with a note (doubtful, more than one reading): verse P1175L03 خُنْتُ ('I betrayed'), translated by the likeliest sense خِلْتُ 'I deemed' (ذُقْتُ 'I tasted' also possible); P1175L15 شَرِبْتَ 'you drank', where the sense wants sharibtu 'I drank'; P1173L14 لَمْ يَبْقَ لِي عَقْلًا (printed yabqa, translated as transitive yubqi 'has left me no reason'); P1175L02 وَرَأَتْ جُفُونِي بَعْدَكُمْ اَنْ تَسْهَرَا, which sits oddly in a poem that claims sound sleep (translated as printed, noted as unclear). Also noted: يَجِيُ, شَيْأً, وَيَدْرِي indicative after فَلْيَعْلَمِ, بدِواة beside دواة, هذا الحال masculine, ما بينه وبين الموت الّا حتى يقرأ, run-together السعيدان and مرحبابك.
+- The night ends mid-sentence (فلما فرغت من كتابة المكتوب), as the print does. Nothing waits on the owner.

@@ -8,12 +8,30 @@
    }
   ]
  },
+ "हि": {
+  "reading": "hi",
+  "morph": [
+   {
+    "lemma": "hi",
+    "gloss": "for, indeed (particle)"
+   }
+  ]
+ },
  "मे": {
   "reading": "me",
   "morph": [
    {
     "lemma": "mad",
-    "gloss": "from me, of me (enclitic gen./dat. sg.)"
+    "gloss": "to me, of me, my (enclitic gen./dat. sg.)"
+   }
+  ]
+ },
+ "वचनं": {
+  "reading": "vacanam",
+  "morph": [
+   {
+    "lemma": "vacana",
+    "gloss": "word, speech (acc. sg. n.)"
    }
   ]
  },
@@ -22,7 +40,7 @@
   "morph": [
    {
     "lemma": "yathā",
-    "gloss": "as, like"
+    "gloss": "as, like · so that (with a verb: purpose)"
    }
   ]
  },
@@ -35,12 +53,70 @@
    }
   ]
  },
+ "कुले": {
+  "reading": "kule",
+  "morph": [
+   {
+    "lemma": "kula",
+    "gloss": "family, house (loc. sg. n.: 'in the family')"
+   }
+  ]
+ },
  "भविष्यति": {
   "reading": "bhaviṣyati",
   "morph": [
    {
     "lemma": "bhū",
     "gloss": "will be (future, 3 sg.)"
+   }
+  ]
+ },
+ "सुधार्मिकः": {
+  "reading": "su-dhārmikaḥ",
+  "morph": [
+   {
+    "lemma": "su",
+    "gloss": "very, exceedingly (first member)"
+   },
+   {
+    "lemma": "dhārmika",
+    "gloss": "righteous, devoted to dharma (nom. sg. m.)"
+   }
+  ]
+ },
+ "राजा": {
+  "reading": "rājā",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (nom. sg. m.)"
+   }
+  ]
+ },
+ "दशरथो": {
+  "reading": "daśarathaḥ",
+  "morph": [
+   {
+    "lemma": "Daśaratha",
+    "gloss": "Daśaratha, king of Ayodhyā, father of Rāma; 'ten chariots' (nom. sg.; -aḥ before a voiced sound → -o)"
+   }
+  ]
+ },
+ "नाम": {
+  "reading": "nāma",
+  "morph": [
+   {
+    "lemma": "nāma",
+    "gloss": "by name, named (adv.)"
+   }
+  ]
+ },
+ "सख्यं": {
+  "reading": "sakhyam",
+  "morph": [
+   {
+    "lemma": "sakhya",
+    "gloss": "friendship, alliance (acc. sg. n.)"
    }
   ]
  },
@@ -62,12 +138,83 @@
    }
   ]
  },
+ "राज्ञो": {
+  "reading": "rājñaḥ",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (gen. sg. m.; -aḥ → -o)"
+   }
+  ]
+ },
+ "चास्य": {
+  "reading": "ca asya",
+  "morph": [
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "his (gen. sg. m.)"
+   }
+  ]
+ },
+ "शान्ता": {
+  "reading": "śāntā",
+  "morph": [
+   {
+    "lemma": "Śāntā",
+    "gloss": "Śāntā, 'Calm', the maiden given to Ṛśyaśṛṅga (nom. sg. f.)"
+   }
+  ]
+ },
+ "इति": {
+  "reading": "iti",
+  "morph": [
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes a quotation)"
+   }
+  ]
+ },
+ "श्रुतः": {
+  "reading": "śrutaḥ",
+  "morph": [
+   {
+    "lemma": "śru",
+    "gloss": "heard of, famous (past participle; nom. sg. m.)"
+   }
+  ]
+ },
  "तं": {
   "reading": "tam",
   "morph": [
    {
     "lemma": "tad",
     "gloss": "him, that (acc. sg. m.)"
+   }
+  ]
+ },
+ "गमिष्यति": {
+  "reading": "gamiṣyati",
+  "morph": [
+   {
+    "lemma": "gam",
+    "gloss": "will go (future, 3 sg.)"
+   }
+  ]
+ },
+ "महायशाः": {
+  "reading": "mahā-yaśāḥ",
+  "morph": [
+   {
+    "lemma": "mahat",
+    "gloss": "great (mahā- in compounds)"
+   },
+   {
+    "lemma": "yaśas",
+    "gloss": "fame (nom. sg. m. in a bahuvrīhi: 'of great fame')"
    }
   ]
  },
@@ -111,6 +258,41 @@
    }
   ]
  },
+ "विप्रं": {
+  "reading": "vipram",
+  "morph": [
+   {
+    "lemma": "vipra",
+    "gloss": "brahmin (acc. sg. m.)"
+   }
+  ]
+ },
+ "कृताञ्जलिः": {
+  "reading": "kṛta-añjaliḥ",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "made, done (past participle kṛta, first member)"
+   },
+   {
+    "lemma": "añjali",
+    "gloss": "hollow of the joined hands, palms joined in salutation (nom. sg. m.: 'one by whom the añjali is made')"
+   }
+  ]
+ },
+ "ऋश्यशृङ्गं": {
+  "reading": "ṛśya-śṛṅgam",
+  "morph": [
+   {
+    "lemma": "ṛśya",
+    "gloss": "male antelope (first member)"
+   },
+   {
+    "lemma": "śṛṅga",
+    "gloss": "horn (acc. sg. m.: Ṛśyaśṛṅga, 'Antelope-horn')"
+   }
+  ]
+ },
  "धर्मवित्": {
   "reading": "dharma-vit",
   "morph": [
@@ -121,6 +303,73 @@
    {
     "lemma": "vid",
     "gloss": "knowing (nom. sg.: 'who knows the dharma')"
+   }
+  ]
+ },
+ "कामं": {
+  "reading": "kāmam",
+  "morph": [
+   {
+    "lemma": "kāma",
+    "gloss": "desire, wish (acc. sg. m.)"
+   }
+  ]
+ },
+ "पतिः": {
+  "reading": "patiḥ",
+  "morph": [
+   {
+    "lemma": "pati",
+    "gloss": "lord, husband (nom. sg. m.)"
+   }
+  ]
+ },
+ "भविष्यन्ति": {
+  "reading": "bhaviṣyanti",
+  "morph": [
+   {
+    "lemma": "bhū",
+    "gloss": "will be (future, 3 pl.)"
+   }
+  ]
+ },
+ "एवं": {
+  "reading": "evam",
+  "morph": [
+   {
+    "lemma": "evam",
+    "gloss": "thus, in this way (adverb)"
+   }
+  ]
+ },
+ "पूर्वं": {
+  "reading": "pūrvam",
+  "morph": [
+   {
+    "lemma": "pūrvam",
+    "gloss": "formerly, before (adv.)"
+   }
+  ]
+ },
+ "कथितवान्कथाम्": {
+  "reading": "kathitavān kathām",
+  "morph": [
+   {
+    "lemma": "kath",
+    "gloss": "told (active past participle kathitavat, used as a past tense; nom. sg. m.)"
+   },
+   {
+    "lemma": "kathā",
+    "gloss": "tale, story (acc. sg. f.)"
+   }
+  ]
+ },
+ "सनत्कुमारो": {
+  "reading": "sanatkumāraḥ",
+  "morph": [
+   {
+    "lemma": "Sanatkumāra",
+    "gloss": "Sanatkumāra, an ancient divine sage, one of Brahmā's mind-born sons; the name means 'ever a youth' (nom. sg.)"
    }
   ]
  },
@@ -139,6 +388,55 @@
    {
     "lemma": "tvad",
     "gloss": "you (nom. sg.)"
+   }
+  ]
+ },
+ "सुसत्कृतम्": {
+  "reading": "su-satkṛtam",
+  "morph": [
+   {
+    "lemma": "su",
+    "gloss": "well, greatly (first member)"
+   },
+   {
+    "lemma": "sat-kṛ",
+    "gloss": "honoured, received with respect (past participle satkṛta; acc. sg. m.)"
+   }
+  ]
+ },
+ "गत्वा": {
+  "reading": "gatvā",
+  "morph": [
+   {
+    "lemma": "gam",
+    "gloss": "having gone (absolutive)"
+   }
+  ]
+ },
+ "अनुमान्य": {
+  "reading": "anumānya",
+  "morph": [
+   {
+    "lemma": "anu-man",
+    "gloss": "having honoured, having won over, having taken leave of (absolutive of the causative)"
+   }
+  ]
+ },
+ "वसिष्ठं": {
+  "reading": "vasiṣṭham",
+  "morph": [
+   {
+    "lemma": "Vasiṣṭha",
+    "gloss": "Vasiṣṭha, the great seer and family priest of the Ikṣvākus; 'most excellent' (acc. sg.)"
+   }
+  ]
+ },
+ "निशम्य": {
+  "reading": "niśamya",
+  "morph": [
+   {
+    "lemma": "ni-śam",
+    "gloss": "having heard, having listened to (absolutive)"
    }
   ]
  },
@@ -169,12 +467,69 @@
    }
   ]
  },
+ "विशेषतः": {
+  "reading": "viśeṣataḥ",
+  "morph": [
+   {
+    "lemma": "viśeṣatas",
+    "gloss": "especially, in particular (adv.)"
+   }
+  ]
+ },
+ "राज्ञः": {
+  "reading": "rājñaḥ",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (gen. sg. m.)"
+   }
+  ]
+ },
+ "चैव": {
+  "reading": "ca eva",
+  "morph": [
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed"
+   }
+  ]
+ },
  "तदा": {
   "reading": "tadā",
   "morph": [
    {
     "lemma": "tadā",
     "gloss": "then"
+   }
+  ]
+ },
+ "राजानमिदमब्रवीत्": {
+  "reading": "rājānam idam abravīt",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (acc. sg. m.)"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "this (acc. sg. n.)"
+   },
+   {
+    "lemma": "brū",
+    "gloss": "said (imperfect, 3 sg.)"
+   }
+  ]
+ },
+ "राजन्": {
+  "reading": "rājan",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "O king (voc. sg. m.)"
    }
   ]
  },
@@ -187,12 +542,43 @@
    }
   ]
  },
+ "तथेति": {
+  "reading": "tathā iti",
+  "morph": [
+   {
+    "lemma": "tathā",
+    "gloss": "so, thus: 'so be it' (-ā + i- → -e-)"
+   },
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes the quoted assent)"
+   }
+  ]
+ },
+ "गमनं": {
+  "reading": "gamanam",
+  "morph": [
+   {
+    "lemma": "gamana",
+    "gloss": "going, journey (acc. sg. n.; from gam)"
+   }
+  ]
+ },
  "धीमतः": {
   "reading": "dhīmataḥ",
   "morph": [
    {
     "lemma": "dhīmat",
     "gloss": "wise (gen. sg. m.)"
+   }
+  ]
+ },
+ "उवाच": {
+  "reading": "uvāca",
+  "morph": [
+   {
+    "lemma": "vac",
+    "gloss": "said, spoke (perfect, 3 sg.)"
    }
   ]
  },
@@ -205,12 +591,39 @@
    }
   ]
  },
+ "वीर्यवान्": {
+  "reading": "vīryavān",
+  "morph": [
+   {
+    "lemma": "vīryavat",
+    "gloss": "valiant, possessing valour (nom. sg. m.)"
+   }
+  ]
+ },
  "ततः": {
   "reading": "tataḥ",
   "morph": [
    {
     "lemma": "tatas",
     "gloss": "then, from that"
+   }
+  ]
+ },
+ "प्रस्थितो": {
+  "reading": "prasthitaḥ",
+  "morph": [
+   {
+    "lemma": "pra-sthā",
+    "gloss": "set out, departed (past participle; nom. sg. m.; -aḥ → -o before a voiced sound)"
+   }
+  ]
+ },
+ "क्रियतां": {
+  "reading": "kriyatām",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "let it be done (passive imperative, 3 sg.)"
    }
   ]
  },
@@ -232,12 +645,39 @@
    }
   ]
  },
+ "राज्ञा": {
+  "reading": "rājñā",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (instr. sg. m.)"
+   }
+  ]
+ },
+ "प्रविवेश": {
+  "reading": "praviveśa",
+  "morph": [
+   {
+    "lemma": "pra-viś",
+    "gloss": "entered (perfect, 3 sg.)"
+   }
+  ]
+ },
  "ह": {
   "reading": "ha",
   "morph": [
    {
     "lemma": "ha",
     "gloss": "indeed (narrative particle)"
+   }
+  ]
+ },
+ "प्रमुदिताः": {
+  "reading": "pramuditāḥ",
+  "morph": [
+   {
+    "lemma": "pra-mud",
+    "gloss": "joyful, glad (past participle; nom. pl. m.)"
    }
   ]
  },
@@ -256,6 +696,33 @@
    {
     "lemma": "dṛś",
     "gloss": "having seen (absolutive)"
+   }
+  ]
+ },
+ "शान्तां": {
+  "reading": "śāntām",
+  "morph": [
+   {
+    "lemma": "Śāntā",
+    "gloss": "Śāntā, 'Calm', the maiden given to Ṛśyaśṛṅga (acc. sg. f.; from śānta, calm)"
+   }
+  ]
+ },
+ "सा": {
+  "reading": "sā",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "she (nom. sg. f.)"
+   }
+  ]
+ },
+ "तत्र": {
+  "reading": "tatra",
+  "morph": [
+   {
+    "lemma": "tatra",
+    "gloss": "there, in that matter"
    }
   ]
  },

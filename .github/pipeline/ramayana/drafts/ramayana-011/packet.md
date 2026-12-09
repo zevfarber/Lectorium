@@ -1,7 +1,7 @@
 # Draft packet — ramayana-011: Rśyaśṛṅga brought to Ayodhyā (Bālakāṇḍa 11; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-197 novel tokens (novel-forms.json), 33 known (known-forms.json — reuse their readings and glosses).
+150 novel tokens (novel-forms.json), 80 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

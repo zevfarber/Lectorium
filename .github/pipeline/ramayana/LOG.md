@@ -14,3 +14,4 @@
 - 2026-12-09 · ramayana-008 · Bālakāṇḍa 8: The king resolves on the horse-sacrifice · 25 units · 151 new glossary forms · review: 5 major, 13 minor, 5 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-009 · Bālakāṇḍa 9: Sumantra tells of Ṛśyaśṛṅga · 20 units · 114 new glossary forms · review: 3 major, 7 minor, 2 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · forms.json: मे/ते glossed "to me, of me, my" / "to you, of you, your" (were "from me/you"; flagged by the 008 review); ramayana-002 patched to match.
+- 2026-12-09 · ramayana-010 · Bālakāṇḍa 10: Ṛśyaśṛṅga lured to Aṅga · 33 units · 199 new glossary forms · review: 6 major, 18 minor, 13 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

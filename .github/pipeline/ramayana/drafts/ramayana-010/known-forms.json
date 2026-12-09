@@ -1,10 +1,28 @@
 {
+ "राज्ञा": {
+  "reading": "rājñā",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (instr. sg. m.)"
+   }
+  ]
+ },
  "मे": {
   "reading": "me",
   "morph": [
    {
     "lemma": "mad",
-    "gloss": "from me, of me (enclitic gen./dat. sg.)"
+    "gloss": "to me, of me, my (enclitic gen./dat. sg.)"
+   }
+  ]
+ },
+ "मन्त्रिभिः": {
+  "reading": "mantribhiḥ",
+  "morph": [
+   {
+    "lemma": "mantrin",
+    "gloss": "minister, counsellor (instr. pl. m.)"
    }
   ]
  },
@@ -14,6 +32,15 @@
    {
     "lemma": "saha",
     "gloss": "with, together with (+ instr.)"
+   }
+  ]
+ },
+ "रतः": {
+  "reading": "rataḥ",
+  "morph": [
+   {
+    "lemma": "rata",
+    "gloss": "delighting in, devoted to (past participle of ram; nom. sg. m.)"
    }
   ]
  },
@@ -44,6 +71,41 @@
    }
   ]
  },
+ "तथेति": {
+  "reading": "tathā iti",
+  "morph": [
+   {
+    "lemma": "tathā",
+    "gloss": "so, thus: 'so be it' (-ā + i- → -e-)"
+   },
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes the quoted assent)"
+   }
+  ]
+ },
+ "राजा": {
+  "reading": "rājā",
+  "morph": [
+   {
+    "lemma": "rājan",
+    "gloss": "king (nom. sg. m.)"
+   }
+  ]
+ },
+ "मन्त्रिणश्च": {
+  "reading": "mantriṇaḥ ca",
+  "morph": [
+   {
+    "lemma": "mantrin",
+    "gloss": "counsellor, minister (nom. pl. m.; from mantra 'counsel')"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   }
+  ]
+ },
  "तथा": {
   "reading": "tathā",
   "morph": [
@@ -58,7 +120,7 @@
   "morph": [
    {
     "lemma": "tvad",
-    "gloss": "from you, your (enclitic gen./dat. sg.)"
+    "gloss": "to you, of you, your (enclitic gen./dat. sg.) · they (nom. pl. m. of tad)"
    }
   ]
  },
@@ -68,6 +130,28 @@
    {
     "lemma": "tadā",
     "gloss": "then"
+   }
+  ]
+ },
+ "तच्छ्रुत्वा": {
+  "reading": "tat śrutvā",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "that (acc. sg. n.; -t + ś- → -c ch-)"
+   },
+   {
+    "lemma": "śru",
+    "gloss": "having heard (absolutive)"
+   }
+  ]
+ },
+ "वनं": {
+  "reading": "vanam",
+  "morph": [
+   {
+    "lemma": "vana",
+    "gloss": "forest (acc. sg. n.: 'to the forest')"
    }
   ]
  },
@@ -116,6 +200,64 @@
    }
   ]
  },
+ "सर्वा": {
+  "reading": "sarvā",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "all, whole (nom. sg. f.)"
+   }
+  ]
+ },
+ "वने": {
+  "reading": "vane",
+  "morph": [
+   {
+    "lemma": "vana",
+    "gloss": "forest (loc. sg. n.: 'in the forest')"
+   }
+  ]
+ },
+ "पितरं": {
+  "reading": "pitaram",
+  "morph": [
+   {
+    "lemma": "pitṛ",
+    "gloss": "father (acc. sg. m.)"
+   }
+  ]
+ },
+ "ऋश्यशृङ्ग": {
+  "reading": "ṛśya-śṛṅga",
+  "morph": [
+   {
+    "lemma": "ṛśya",
+    "gloss": "male antelope (first member)"
+   },
+   {
+    "lemma": "śṛṅga",
+    "gloss": "horn (nom. sg. m.: Ṛśyaśṛṅga, 'Antelope-horn', the sage's name)"
+   }
+  ]
+ },
+ "इति": {
+  "reading": "iti",
+  "morph": [
+   {
+    "lemma": "iti",
+    "gloss": "thus (closes a quotation)"
+   }
+  ]
+ },
+ "नाम": {
+  "reading": "nāma",
+  "morph": [
+   {
+    "lemma": "nāma",
+    "gloss": "by name, named (adv.)"
+   }
+  ]
+ },
  "वै": {
   "reading": "vai",
   "morph": [
@@ -125,12 +267,30 @@
    }
   ]
  },
+ "सर्वेषां": {
+  "reading": "sarveṣām",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "all (gen. pl. m.)"
+   }
+  ]
+ },
  "द्रष्टुं": {
   "reading": "draṣṭum",
   "morph": [
    {
     "lemma": "dṛś",
     "gloss": "to see (infinitive)"
+   }
+  ]
+ },
+ "ताः": {
+  "reading": "tāḥ",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "those (acc. pl. f.)"
    }
   ]
  },
@@ -152,12 +312,57 @@
    }
   ]
  },
+ "तां": {
+  "reading": "tām",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "that, her (acc. sg. f.)"
+   }
+  ]
+ },
  "एव": {
   "reading": "eva",
   "morph": [
    {
     "lemma": "eva",
     "gloss": "indeed, truly"
+   }
+  ]
+ },
+ "मतिं": {
+  "reading": "matim",
+  "morph": [
+   {
+    "lemma": "mati",
+    "gloss": "thought, resolve, mind (acc. sg. f.)"
+   }
+  ]
+ },
+ "प्रति": {
+  "reading": "prati",
+  "morph": [
+   {
+    "lemma": "prati",
+    "gloss": "to, towards, regarding (postposition)"
+   }
+  ]
+ },
+ "विप्रं": {
+  "reading": "vipram",
+  "morph": [
+   {
+    "lemma": "vipra",
+    "gloss": "brahmin (acc. sg. m.)"
+   }
+  ]
+ },
+ "निवेद्य": {
+  "reading": "nivedya",
+  "morph": [
+   {
+    "lemma": "ni-vid",
+    "gloss": "having reported, having announced (causative absolutive)"
    }
   ]
  },
@@ -170,6 +375,33 @@
    }
   ]
  },
+ "वीर्यवान्": {
+  "reading": "vīryavān",
+  "morph": [
+   {
+    "lemma": "vīryavat",
+    "gloss": "valiant, possessing valour (nom. sg. m.)"
+   }
+  ]
+ },
+ "दृष्टा": {
+  "reading": "dṛṣṭā",
+  "morph": [
+   {
+    "lemma": "dṛś",
+    "gloss": "seen (past participle dṛṣṭā; nom. sg. f.: 'is seen')"
+   }
+  ]
+ },
+ "वचः": {
+  "reading": "vacaḥ",
+  "morph": [
+   {
+    "lemma": "vacas",
+    "gloss": "word, speech (acc. sg. n.)"
+   }
+  ]
+ },
  "भविष्यति": {
   "reading": "bhaviṣyati",
   "morph": [
@@ -179,12 +411,79 @@
    }
   ]
  },
+ "वचनं": {
+  "reading": "vacanam",
+  "morph": [
+   {
+    "lemma": "vacana",
+    "gloss": "word, speech (acc. sg. n.)"
+   }
+  ]
+ },
+ "तासां": {
+  "reading": "tāsām",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "of those, their (gen. pl. f.)"
+   }
+  ]
+ },
  "तं": {
   "reading": "tam",
   "morph": [
    {
     "lemma": "tad",
     "gloss": "him, that (acc. sg. m.)"
+   }
+  ]
+ },
+ "तत्र": {
+  "reading": "tatra",
+  "morph": [
+   {
+    "lemma": "tatra",
+    "gloss": "there, in that matter"
+   }
+  ]
+ },
+ "स्वं": {
+  "reading": "svam",
+  "morph": [
+   {
+    "lemma": "sva",
+    "gloss": "own, his own (acc. sg. n.)"
+   }
+  ]
+ },
+ "सुसमाहितः": {
+  "reading": "su-samāhitaḥ",
+  "morph": [
+   {
+    "lemma": "su",
+    "gloss": "very, well (first member)"
+   },
+   {
+    "lemma": "sam-ā-dhā",
+    "gloss": "collected, composed (past participle samāhita; nom. sg. m.)"
+   }
+  ]
+ },
+ "कन्यां": {
+  "reading": "kanyām",
+  "morph": [
+   {
+    "lemma": "kanyā",
+    "gloss": "girl, maiden, daughter (acc. sg. f.)"
+   }
+  ]
+ },
+ "दत्वा": {
+  "reading": "dattvā",
+  "morph": [
+   {
+    "lemma": "dā",
+    "gloss": "having given (absolutive; the edition prints datvā)"
    }
   ]
  },
@@ -201,12 +500,52 @@
    }
   ]
  },
+ "शान्तां": {
+  "reading": "śāntām",
+  "morph": [
+   {
+    "lemma": "Śāntā",
+    "gloss": "Śāntā, 'Calm', the maiden given to Ṛśyaśṛṅga (acc. sg. f.; from śānta, calm)"
+   }
+  ]
+ },
  "मनसा": {
   "reading": "manasā",
   "morph": [
    {
     "lemma": "manas",
     "gloss": "mind (instr. sg.)"
+   }
+  ]
+ },
+ "सः": {
+  "reading": "saḥ",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "he (nom. sg. m.)"
+   }
+  ]
+ },
+ "एवं": {
+  "reading": "evam",
+  "morph": [
+   {
+    "lemma": "evam",
+    "gloss": "thus, in this way (adverb)"
+   }
+  ]
+ },
+ "महातेजाः": {
+  "reading": "mahā-tejāḥ",
+  "morph": [
+   {
+    "lemma": "mahat",
+    "gloss": "great (mahā- in compounds)"
+   },
+   {
+    "lemma": "tejas",
+    "gloss": "splendour, fiery energy (nom. sg. m.: 'of great splendour')"
    }
   ]
  },

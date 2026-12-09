@@ -1,7 +1,7 @@
 # Draft packet — ramayana-010: Ṛśyaśṛṅga lured to Aṅga (Bālakāṇḍa 10; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-234 novel tokens (novel-forms.json), 28 known (known-forms.json — reuse their readings and glosses).
+199 novel tokens (novel-forms.json), 63 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

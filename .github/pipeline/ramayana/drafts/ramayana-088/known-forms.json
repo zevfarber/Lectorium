@@ -49,7 +49,7 @@
   "morph": [
    {
     "lemma": "deva",
-    "gloss": "god (voc. sg. m.)"
+    "gloss": "god (voc. sg. m.) · also 'my lord', the usual address to a king"
    }
   ]
  },
@@ -156,7 +156,7 @@
   "morph": [
    {
     "lemma": "kāmin",
-    "gloss": "full of desire, a lecher (nom. sg. m.)"
+    "gloss": "full of desire, a lecher (nom. sg. m.) · also 'in love, ardent', without reproach"
    }
   ]
  },
@@ -245,6 +245,23 @@
    }
   ]
  },
+ "यन्मनसेच्छसि": {
+  "reading": "yat manasā icchasi",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "what, whatever (acc. sg. n.; -t + m- → -n m-)"
+   },
+   {
+    "lemma": "manas",
+    "gloss": "mind (instr. sg. n.; -ā + i- → -e-)"
+   },
+   {
+    "lemma": "iṣ",
+    "gloss": "you wish, you desire (present 2 sg. icchasi)"
+   }
+  ]
+ },
  "यं": {
   "reading": "yam",
   "morph": [
@@ -290,12 +307,38 @@
    }
   ]
  },
+ "बलमात्मनि": {
+  "reading": "balam ātmani",
+  "morph": [
+   {
+    "lemma": "bala",
+    "gloss": "strength, power (acc. sg. n.)"
+   },
+   {
+    "lemma": "ātman",
+    "gloss": "self (loc. sg. m.)"
+   }
+  ]
+ },
  "मां": {
   "reading": "mām",
   "morph": [
    {
     "lemma": "mad",
     "gloss": "me (acc. sg. of aham)"
+   }
+  ]
+ },
+ "शङ्कितुमर्हसि": {
+  "reading": "śaṅkitum arhasi",
+  "morph": [
+   {
+    "lemma": "śaṅk",
+    "gloss": "to doubt, to suspect, to fear (infinitive)"
+   },
+   {
+    "lemma": "arh",
+    "gloss": "you ought, you deserve (present 2 sg.; with an infinitive, 'you should')"
    }
   ]
  },
@@ -323,6 +366,19 @@
    {
     "lemma": "prīti",
     "gloss": "joy, delight (acc. sg. f.)"
+   }
+  ]
+ },
+ "सुकृतेनापि": {
+  "reading": "su-kṛtena api",
+  "morph": [
+   {
+    "lemma": "sukṛta",
+    "gloss": "good deed, merit (instr. sg. n.; su 'well' + kṛta 'done')"
+   },
+   {
+    "lemma": "api",
+    "gloss": "also, even (-a + a- → -ā-)"
    }
   ]
  },
@@ -543,7 +599,7 @@
   "morph": [
    {
     "lemma": "iti",
-    "gloss": "thus (closes a quotation)"
+    "gloss": "thus (closes a quotation) · also marks a name ('called …', with khyāta)"
    }
   ]
  },
@@ -622,6 +678,15 @@
    }
   ]
  },
+ "वरौ": {
+  "reading": "varau",
+  "morph": [
+   {
+    "lemma": "vara",
+    "gloss": "boon, wish granted; also choice, best (nom./acc. du. m.: 'the two boons')"
+   }
+  ]
+ },
  "तौ": {
   "reading": "tau",
   "morph": [
@@ -637,6 +702,15 @@
    {
     "lemma": "tu",
     "gloss": "but, and; moves the story on (particle)"
+   }
+  ]
+ },
+ "दत्तौ": {
+  "reading": "dattau",
+  "morph": [
+   {
+    "lemma": "dā",
+    "gloss": "given (past participle datta; nom. du. m.)"
    }
   ]
  },
@@ -667,7 +741,7 @@
   "morph": [
    {
     "lemma": "vara",
-    "gloss": "best, chief (acc. sg. m.)"
+    "gloss": "best, chief (acc. sg. m.) · also acc. sg. m. of vara \"boon, wish granted\" (varam vṛṇuyāḥ, \"choose a boon\")"
    }
   ]
  },
@@ -725,7 +799,7 @@
   "morph": [
    {
     "lemma": "Kaikeyī",
-    "gloss": "Kaikeyī, Daśaratha's queen, 'princess of the Kekayas' (gen. sg. f.; -āḥ before a voiced sound → -ā)"
+    "gloss": "Kaikeyī, Daśaratha's queen, 'princess of the Kekayas' (gen. sg. f.; -āḥ before a voiced sound → -ā) · also instr. sg. f. kaikeyyā, 'by Kaikeyī' (the printed form serves both; the construction decides)"
    }
   ]
  },
@@ -744,6 +818,15 @@
    {
     "lemma": "pāśa",
     "gloss": "noose, snare (acc. sg. m.)"
+   }
+  ]
+ },
+ "यौ": {
+  "reading": "yau",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "which, who (relative; nom./acc. du. m.)"
    }
   ]
  },
@@ -823,6 +906,19 @@
    }
   ]
  },
+ "दैवासुरे": {
+  "reading": "daiva-asure",
+  "morph": [
+   {
+    "lemma": "deva",
+    "gloss": "god (first member in the vṛddhi form daiva-)"
+   },
+   {
+    "lemma": "asura",
+    "gloss": "asura, enemy of the gods (loc. sg. n.; the compound daivāsura 'of gods and asuras' is an adjective qualifying yuddhe)"
+   }
+  ]
+ },
  "युद्धे": {
   "reading": "yuddhe",
   "morph": [
@@ -855,6 +951,15 @@
    {
     "lemma": "ā-gam",
     "gloss": "come, arrived (past participle āgata; nom. sg. m.)"
+   }
+  ]
+ },
+ "नव": {
+  "reading": "nava",
+  "morph": [
+   {
+    "lemma": "navan",
+    "gloss": "nine (acc. pl.; numerals from five to ten do not show gender)"
    }
   ]
  },

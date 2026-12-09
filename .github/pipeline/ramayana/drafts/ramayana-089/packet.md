@@ -1,7 +1,7 @@
 # Draft packet — ramayana-089: Daśaratha's lament and pleading with Kaikeyī (Ayodhyākāṇḍa 12; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-537 novel tokens (novel-forms.json), 317 known (known-forms.json — reuse their readings and glosses).
+530 novel tokens (novel-forms.json), 324 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

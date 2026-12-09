@@ -1,7 +1,7 @@
 # Draft packet — ramayana-088: Kaikeyī binds Daśaratha by oath and names her two boons (Ayodhyākāṇḍa 11; Ayodhyākāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-124 novel tokens (novel-forms.json), 110 known (known-forms.json — reuse their readings and glosses).
+115 novel tokens (novel-forms.json), 119 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

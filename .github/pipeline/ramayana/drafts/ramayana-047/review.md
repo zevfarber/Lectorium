@@ -25,3 +25,29 @@
 - śl. 12 'which the travellers crossed in sarga 45': confirmed (sarga 45 has the crossing).
 - Quotation marks only on Sumati's speech (śl. 22) and not on Diti's/Indra's: matches sarga 46, where speeches inside Viśvāmitra's narration go unquoted; left.
 - śl. 12 'pluperfect sense' for kṛtā āsīt: acceptable; left.
+
+## Pass 2
+- gloss सानुनयाब्रवीत् · gloss · minor · anunaya (a masc. noun) labelled 'nom. sg. f.' as if the noun itself · relabelled: sa-anunaya bahuvrīhi, nom. sg. f. sānunayā agreeing with Diti; sandhi -ā + a- added. Reading kept (sa-anunayā abravīt), matching units śl. 1.
+- śl. 1 · n · style · sandhi of sānunayābravīt not shown · added.
+- gloss ममापराधाद्गर्भोऽयं · garbha · minor · sandhi given as '-aḥ before a voiced sound → -o' before ayam · '-aḥ + a- → -o 'a-'.
+- gloss सृञ्जयः · Sṛñjaya · minor · guessed etymology ('conqueror of the Sṛñjayas') · dropped.
+- gloss सहदेव (both tokens) · minor · 'with the gods' stated as the meaning · hedged as 'the name reads saha-deva' on first occurrence; dropped from the genitive.
+- gloss कुशाश्वः · minor · 'kuśa grass / Kuśa + horse' guessed between two senses · reduced to the transparent part: ends in aśva 'horse', like Dhūmrāśva.
+- gloss सुमतिर्नाम · Sumati · style · 'good mind' · hedged: 'the name reads su-mati, well-minded, wise'.
+- gloss नरवरश्रेष्ठः · vara/śreṣṭha · minor · '(member)'; 'best among excellent men' differed from units · 'second member'; 'best of the choicest of men', as in the śl. 20 note.
+- śl. 20 · l, i · minor · l 'best-of-the-best-of-men' and i 'best among excellent men' disagreed with each other and with the note · l 'best-of-the-choicest-of-men', i 'foremost among the best of men'.
+- gloss संप्रत्येष · etad · major · eṣa explained as visarga lost 'before a vowel other than a', but the next word is purīm · eṣaḥ (like saḥ) drops its visarga before a consonant.
+- śl. 17 · n · minor · eṣa before purīm not explained · added, with a pointer to śl. 10.
+- gloss प्रत्युद्गच्छन्महायशाः · prati-ud-gam · major · '-t → -n before m-': there is no sandhi, gacchan is the nom. sg. m. itself · stem pratyudgacchat, nom. sg. m. pratyudgacchan.
+- gloss त्वत्कृतेनैव · tvad · minor · 'ablatival form tvat-' · the compound stem of tvam.
+- gloss हेमचन्द्रो · hema · minor · lemma 'hema' is not a stem · heman.
+- gloss सप्तचत्वारिंशः · sapta · minor · lemma 'sapta' · saptan.
+- gloss तपःसिद्धामेवं · siddha · style · 'sidh/sādh' · sidh.
+- gloss आवसत्यमरप्रख्यः · prakhya · style · 'like the immortals' vs units 'like an immortal' · aligned.
+- gloss दुर्जयः · jaya · style · gloss made the member active ('conquering, victory') · 'conquest' with the compound sense 'hard to conquer'.
+
+### Considered and refused
+- Name meanings Hemacandra 'golden moon', Sucandra 'fair moon', Somadatta 'given by Soma', Viśvāmitra 'friend of all', Viśāla 'broad', Dhūmrāśva 'dusky-horsed': transparent compounds, kept.
+- तपोवने reading 'tapaḥ-vane': sandhi undone consistently with other entries; left.
+- सानुनयाब्रवीत् as sānunayam (adverb): the print's -ā- gives sānunayā; kept as the bahuvrīhi.
+- Fresh re-read of units.json found nothing further beyond the above.

@@ -1,7 +1,7 @@
 # Draft packet — ramayana-047: The birth of the Maruts; the kings of Viśālā (Bālakāṇḍa 47; Bālakāṇḍa)
 
 Model of shape and register: ramayana-002.json (the pilot). Conventions: conventions.md.
-86 novel tokens (novel-forms.json), 97 known (known-forms.json — reuse their readings and glosses).
+79 novel tokens (novel-forms.json), 104 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

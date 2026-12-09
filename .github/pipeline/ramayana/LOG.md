@@ -53,3 +53,4 @@
 - 2026-12-09 · ramayana-044 · Bālakāṇḍa 44: Bhagīratha's offering of water and the merit of the Gaṅgā story · 23 units · 96 new glossary forms · review: 4 major, 16 minor, 6 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-045 · Bālakāṇḍa 45: The churning of the ocean · 33 units · 132 new glossary forms · review: 7 major, 10 minor, 4 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
 - 2026-12-09 · ramayana-046 · Bālakāṇḍa 46: Diti's penance and Indra's cleaving of her embryo · 24 units · 107 new glossary forms · review: 2 major, 13 minor, 9 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus
+- 2026-12-09 · ramayana-047 · Bālakāṇḍa 47: The birth of the Maruts; the kings of Viśālā · 23 units · 79 new glossary forms · review: 5 major, 20 minor, 8 style (two passes) · push session; glosser on Sonnet, establish/draft/review on Opus

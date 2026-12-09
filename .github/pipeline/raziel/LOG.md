@@ -200,3 +200,4 @@
 2026-12-09 raziel-198 (scan p. 42 lines 14-17, fol. 21b): 4 units, 60 words; moon's ring, clouds, halo. Raziel-199 starts ואם יהיו ב׳ או ג׳.
 2026-12-09 raziel-199 (scan p. 42 lines 17-20, fol. 21b): 4 units, 62 words; halos and their colours. Raziel-200 starts דע כי באותו היום יהיה גשם.
 2026-12-09 raziel-200 (scan p. 42 lines 20-24, fol. 21b): 6 units, 83 words; sunrise rain signs, birds. Raziel-201 starts ודע אם נפלה תקופה.
+2026-12-09 raziel-201 (scan p. 42 lines 24-26, fol. 21b): 2 units, 41 words; season weather by planet. Raziel-202 starts סדור הלוך המזלות המשמשים בתחלה.

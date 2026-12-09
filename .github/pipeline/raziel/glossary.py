@@ -9047,4 +9047,13 @@ G = {
 "וינשכו": "וְיִשְּׁכוּ — and bite (וְ + Qal future plural of נשך)",
 "מצפצפים": "מְצַפְצְפִים — chirp (Pilpel participle plural of צפף)",
 "בקולם": "בְּקוֹלָם — with their voice (בְּ + קוֹל + suffix)",
+"נפלה": "נָפְלָה — fell (Qal past feminine of נפל)",
+"התקופ׳": "הַתְּקוּפָה — the season (short for התקופה)",
+"ובחצי": "וּבַחֲצִי — and in the half of (וּ + בַּ + construct of חֵצִי)",
+"חצייה": "חֶצְיָהּ — its half (חֵצִי + feminine suffix)",
+"בינונית": "בֵּינוֹנִית — middling, moderate (feminine of בֵּינוֹנִי)",
+"ירבו": "יִרְבּוּ — will be many (Qal future plural of רבה)",
+"ולבנ״ה": "וּלְבָנָה — and the Moon (וּ + לְבָנָה, written as a name)",
+"וירבו": "וְיִרְבּוּ — and will be many (וְ + Qal future plural of רבה)",
+"וירדו": "וְיֵרְדוּ — and will fall (וְ + Qal future plural of ירד)",
 }

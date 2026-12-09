@@ -18,3 +18,6 @@
   novel glossary forms 420/231/347/487. Review majors: 003 0+0; 004 1+0; 005 1+1; 006 1+1 (pass 1 + pass 2), the rest
   minor/style, all listed in each part's review.md. Four drafters / reviewers in parallel (strongest model), glossers
   on Sonnet. Periphrastic perfects are glossed as two morphs (stem + auxiliary as); 002's ताडयामास is the odd one out.
+- 2026-12-09 (attended push): 007–009 published — Satī 26–28 (Dakṣa's quarrel with Śiva, with the group's about; the
+  sacrifice begun and Dadhīca's protest; Satī sets out). 66/64/56 units; novel forms 330/333/254. Review majors (pass
+  1 + pass 2): 007 0+0; 008 3+2; 009 2+1. Recalled Bhāgavata wording cut from notes; only hedged general remarks kept.

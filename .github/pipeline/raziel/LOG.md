@@ -308,3 +308,4 @@
 2026-12-09 raziel-306 (scan p. 55 lines 23-29, fol. 28a): 2 units, 131 words; 306 published in-session Raziel-307 starts מום מורה כי חתם בשני פועלי׳.
 2026-12-09 raziel-307 (scan p. 55 lines 30-32, fol. 28a): 1 units, 46 words; 307 published in-session Raziel-308 starts הנה נשאם סוד שם המפורש הנשגב.
 2026-12-09 raziel-308 (scan p. 55 lines 33-43, p. 56 lines 1-2, fol. 28a-28b): 4 units, 234 words; 308 published in-session Raziel-309 starts בכח ובפועל כל כח ופועל עליון.
+2026-12-09 raziel-309 (scan p. 56 lines 3-11, fol. 28b): 3 units, 164 words; 309 published in-session Raziel-310 starts וגם כל דבר כי הוא כסא וכסא ה׳.

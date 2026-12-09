@@ -26,7 +26,7 @@
  "se": [
   {
    "lemma": "ta",
-   "gloss": "that, he (se: nom. sg. masc., Skt saḥ) · 'it', taking up a masculine noun again (sacceṇaṃ esam aṭṭhe se) · also 'that' before a noun (me se gabbhe, 'that embryo of mine'); and perhaps an opening particle, 'now' (Skt atha), or 'for him', in se jāiṃ imāiṃ … (uncertain)"
+   "gloss": "that, he (se: nom. sg. masc., Skt saḥ) · 'it', taking up a masculine noun again (sacceṇaṃ esam aṭṭhe se) · also 'that' before a noun (me se gabbhe, 'that embryo of mine'); and perhaps an opening particle, 'now' (Skt atha), or 'for him', in se jāiṃ imāiṃ … (uncertain) · also 'his' (gen. sg., Skt asya), in devehiṃ se nāmaṃ kayaṃ, 'by the gods his name was made'"
   }
  ],
  "bhavissai": [
@@ -89,6 +89,12 @@
    "gloss": "and"
   }
  ],
+ "aṭṭhārasa": [
+  {
+   "lemma": "aṭṭhārasa (Skt aṣṭādaśan; Jacobi)",
+   "gloss": "eighteen"
+  }
+ ],
  "ṇaṃ": [
   {
    "lemma": "ṇaṃ",
@@ -119,6 +125,30 @@
    "gloss": "four (acc. pl., agreeing with mahāsumiṇe)"
   }
  ],
+ "sa-deva-maṇuyāsurāe": [
+  {
+   "lemma": "sa (Skt sa-)",
+   "gloss": "with"
+  },
+  {
+   "lemma": "deva (Skt deva)",
+   "gloss": "god"
+  },
+  {
+   "lemma": "maṇuya (Skt manuja)",
+   "gloss": "man"
+  },
+  {
+   "lemma": "asura (Skt asura)",
+   "gloss": "asura, a class of demi-gods (agreeing with parisāe: instr. sg. fem. in -āe)"
+  }
+ ],
+ "parisāe": [
+  {
+   "lemma": "parisā (Skt pariṣad)",
+   "gloss": "assembly, retinue (instr. sg. fem. in -āe)"
+  }
+ ],
  "jāva": [
   {
    "lemma": "jāva (Skt yāvat)",
@@ -140,7 +170,7 @@
  "taṃ": [
   {
    "lemma": "ta",
-   "gloss": "that (nom./acc. sg. neut.) · so, therefore (adverbial, opening a sentence) · also acc. sg. masc. and fem. (taṃ gabbhaṃ, taṃ rayaṇiṃ; 'that'); taṃ pi ya, 'that too'"
+   "gloss": "that (nom./acc. sg. neut.) · so, therefore (adverbial, opening a sentence) · also acc. sg. masc. and fem. (taṃ gabbhaṃ, taṃ rayaṇiṃ; 'that'); taṃ pi ya, 'that too' · you (Skt tvam; vasāhiṃ taṃ, \"you dwell\") · also doubled, taṃ taṃ kālaṃ, 'each, every' (at each time)"
   }
  ],
  "jahā": [
@@ -170,7 +200,25 @@
  "tīsaṃ": [
   {
    "lemma": "tīsa (Skt triṃśat)",
-   "gloss": "thirty (numeral, here with nom. pl. mahāsumiṇā)"
+   "gloss": "thirty (numeral, here with nom. pl. mahāsumiṇā) · here with vāsāiṃ, acc. pl. neut. of time: \"thirty years\""
+  }
+ ],
+ "vāsāiṃ": [
+  {
+   "lemma": "vāsa (Skt varṣa)",
+   "gloss": "year (acc. pl. neut. in -āiṃ)"
+  }
+ ],
+ "sāiregāiṃ": [
+  {
+   "lemma": "sāirega (Skt sātireka)",
+   "gloss": "with something over, somewhat more than (acc. pl. neut.)"
+  }
+ ],
+ "duvālasa": [
+  {
+   "lemma": "duvālasa (Skt dvādaśa)",
+   "gloss": "twelve"
   }
  ],
  "bāyālīsaṃ": [
@@ -231,10 +279,62 @@
    "gloss": "remaining (instr. pl.)"
   }
  ],
+ "pāvāe": [
+  {
+   "lemma": "Pāvā (Jacobi: n. pr.; Skt Pāpā)",
+   "gloss": "Pāvā, a town (loc. sg. fem. in -āe)"
+  }
+ ],
+ "majjhimāe": [
+  {
+   "lemma": "majjhimā (Skt madhyamā; Jacobi: majjhima, madhyama(ka))",
+   "gloss": "middle (loc. sg. fem. in -āe)"
+  }
+ ],
  "ranno": [
   {
    "lemma": "rāya (Skt rājan; Jacobi)",
    "gloss": "king (ranno: gen. sg., Skt rājñaḥ, jñ → nn)"
+  }
+ ],
+ "rajjū-sabhāe": [
+  {
+   "lemma": "rajjū (Jacobi: rajjuka)",
+   "gloss": "scribe, clerk (stem form; so Jacobi's glossary, not certain)"
+  },
+  {
+   "lemma": "sabhā (Skt sabhā)",
+   "gloss": "hall, assembly (loc. sg. fem. in -āe)"
+  }
+ ],
+ "ege": [
+  {
+   "lemma": "ega (Skt eka)",
+   "gloss": "one, alone (nom. sg. masc. in -e)"
+  }
+ ],
+ "abīe": [
+  {
+   "lemma": "abīa (Skt a-dvitīya)",
+   "gloss": "without a second, without a companion (nom. sg. masc.)"
+  }
+ ],
+ "chaṭṭheṇaṃ": [
+  {
+   "lemma": "chaṭṭha (Skt ṣaṣṭha)",
+   "gloss": "sixth (instr. sg.; chaṭṭheṇaṃ bhatteṇaṃ, a fast of the 'sixth meal', by the usual explanation two days without food)"
+  }
+ ],
+ "bhatteṇaṃ": [
+  {
+   "lemma": "bhatta (Skt bhakta)",
+   "gloss": "meal, food (instr. sg.)"
+  }
+ ],
+ "apāṇaeṇaṃ": [
+  {
+   "lemma": "apāṇaa (Skt a-pānaka)",
+   "gloss": "without drink, waterless (instr. sg.)"
   }
  ],
  "sāiṇā": [
@@ -279,10 +379,110 @@
    "gloss": "by name, namely (indecl.)"
   }
  ],
+ "kāla-gae": [
+  {
+   "lemma": "kāla (Skt kāla)",
+   "gloss": "time, death (stem form)"
+  },
+  {
+   "lemma": "gaa (Skt gata)",
+   "gloss": "gone (nom. sg. masc. in -e); kāla-gae, 'gone to time', that is, dead"
+  }
+ ],
+ "viikkaṃte": [
+  {
+   "lemma": "viikkaṃta (Skt vyatikrānta)",
+   "gloss": "passed, gone by (loc. sg. masc. in -e; locative absolute)"
+  }
+ ],
+ "samujjāe": [
+  {
+   "lemma": "samujjāa (Skt samudyāta; Jacobi: samudyata)",
+   "gloss": "risen up, risen rightly (nom. sg. masc. in -e); the commentary reads it as rising out of rebirth for good"
+  }
+ ],
+ "chinna-jāi-jarā-maraṇa-baṃdhaṇe": [
+  {
+   "lemma": "chinna (Skt chinna; Jacobi: ucchinna as a form beside it)",
+   "gloss": "cut, severed (stem form)"
+  },
+  {
+   "lemma": "jāi (Skt jāti; Jacobi)",
+   "gloss": "birth (stem form)"
+  },
+  {
+   "lemma": "jarā (Skt jarā; Jacobi)",
+   "gloss": "old age (stem form)"
+  },
+  {
+   "lemma": "maraṇa (Skt maraṇa)",
+   "gloss": "death (stem form)"
+  },
+  {
+   "lemma": "baṃdhaṇa (Skt bandhana; Jacobi)",
+   "gloss": "bond, fetter (nom. sg. masc. in -e; the compound is a bahuvrīhi, 'whose bonds of birth, old age and death are cut')"
+  }
+ ],
+ "siddhe": [
+  {
+   "lemma": "siddha (Skt siddha)",
+   "gloss": "perfected, one who has attained liberation (nom. sg. masc. in -e)"
+  }
+ ],
+ "buddhe": [
+  {
+   "lemma": "buddha (Skt buddha; Jacobi)",
+   "gloss": "awakened, enlightened (nom. sg. masc. in -e)"
+  }
+ ],
+ "mutte": [
+  {
+   "lemma": "mutta (Skt mukta; Jacobi)",
+   "gloss": "freed, liberated (nom. sg. masc. in -e); kt → tt"
+  }
+ ],
+ "parinivvuḍe": [
+  {
+   "lemma": "parinivvuḍa (Skt parinirvṛta)",
+   "gloss": "become cool, perfectly at peace (nom. sg. masc.)"
+  }
+ ],
+ "savva-dukkha-ppahīṇe": [
+  {
+   "lemma": "savva (Skt sarva)",
+   "gloss": "all (stem form)"
+  },
+  {
+   "lemma": "dukkha (Skt duḥkha)",
+   "gloss": "suffering, pain (stem form)"
+  },
+  {
+   "lemma": "ppahīṇa (Skt prahīṇa; Jacobi: pahīṇa)",
+   "gloss": "left behind, free of (nom. sg. masc. in -e; pp from pr, doubled after the vowel)"
+  }
+ ],
+ "nava": [
+  {
+   "lemma": "nava (Skt navan; Jacobi)",
+   "gloss": "nine"
+  }
+ ],
+ "viikkaṃtāiṃ": [
+  {
+   "lemma": "viikkaṃta (Skt vyatikrānta)",
+   "gloss": "elapsed, passed (past participle, nom. pl. neut.)"
+  }
+ ],
  "ayaṃ": [
   {
    "lemma": "ima (Skt idam)",
    "gloss": "this, this one here (ayaṃ: nom. sg. masc., Skt ayam)"
+  }
+ ],
+ "saṃvacchare": [
+  {
+   "lemma": "saṃvacchara (Skt saṃvatsara)",
+   "gloss": "year (loc. sg.)"
   }
  ],
  "kāle": [
@@ -295,6 +495,12 @@
   {
    "lemma": "puṇa (Skt punar)",
    "gloss": "again, moreover, but"
+  }
+ ],
+ "arahā": [
+  {
+   "lemma": "arahaṃta (Skt arhat; Jacobi: araha)",
+   "gloss": "Arhat, 'worthy' (arahā: nom. sg.)"
   }
  ],
  "cue": [
@@ -324,7 +530,7 @@
  "jāe": [
   {
    "lemma": "jāa (Skt jāta)",
-   "gloss": "born (nom. sg.)"
+   "gloss": "born (nom. sg.) · also acc. pl. masc. in -e (Skt yāga; Jacobi), 'sacrifices, offerings (to the gods)', in jāe ya dāe ya bhāe ya · became (Skt jāta, past participle; 'became a houseless one') · also 'became' (jāe arahā, 'became an Arhat')"
   }
  ],
  "muṃḍe": [
@@ -444,7 +650,7 @@
  "māse": [
   {
    "lemma": "māsa",
-   "gloss": "month (loc. sg.)"
+   "gloss": "month (loc. sg.) · month (also acc. pl. masc. in -e, 'eight months'; loc. sg. 'in a month')"
   }
  ],
  "pakkhe": [

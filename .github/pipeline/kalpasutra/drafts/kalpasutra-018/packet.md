@@ -1,7 +1,7 @@
 # Draft packet — kalpasutra-018: Mahāvīra's community, his nirvāṇa, and the conception of Pārśva (Jacobi pp. 66–67)
 
 Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.
-157 novel forms (novel-forms.json), 84 known (known-forms.json — reuse their glosses).
+130 novel forms (novel-forms.json), 111 known (known-forms.json — reuse their glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

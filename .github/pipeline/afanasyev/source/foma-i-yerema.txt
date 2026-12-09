@@ -1,0 +1,64 @@
+# Народныя русскія сказки, ed. A. N. Afanasyev. Выпускъ IV, изданіе 2-е К. Солдатенкова и Н. Щепкина,
+# Moscow, Gracheva, 1860. Tale no. 49 «Сказка про братьевъ Ѳому и Ерему» (table of contents: «Ѳома и Ерёма»),
+# pp. 157–158. Transcribed letter for letter from the page images of raw/narodnyiarusski02afangoog.pdf (PDF pages
+# 162–163), 2026-12-09, first reading. The tale is all verse, no lettered variants; it ends with the collector's
+# line on p. 158; the «Примѣчанія» of the part begin on p. 159.
+# Footnote markers are left out of the text; the print numbers its footnotes afresh on each page, here they are
+# numbered through: 1 = p. 157 no. 1 (on the title); 2 = p. 158 no. 1 (набоевъ).
+# Printed misprints are kept here; corrections are in emend.json (none for this tale). Dashes are given spaced.
+# Format: paragraphs separated by a blank line; a verse line starts with "| ".
+# The print breaks the song after «Попы грамотные, люди надобные . . .» (p. 158) with a full line of dots (an
+# omission); here the dots after «надобные» are given as «...», and the dotted line is rendered as a paragraph
+# break between the two verse blocks.
+# First reading notes (doubtful spots checked at 1200 dpi): the title has ЕРЕМУ without diaeresis (capitals); the
+# text has Ерёма throughout. p. 157 «братейка»: the е is a slightly different sort, read е; a stray dot between «Они»
+# and «волосомъ» dropped; the comma after «бороды» is a raised/displaced sort, read comma. p. 158 stress marks kept
+# as printed: «побѣго́шковъ» (acute on о), «что̀» (grave), «че́резъ» (acute on е, not ё), «ботню̀» (grave on ю),
+# «ботня̀» (grave on я), «поло̀жили» (grave on о). Dropped as stray: a dot between «ничего» and «не», a dot over к of
+# «лодка», a dot under ю of «ботню». «п(л)ывутъ» kept with the editor's brackets as printed. In «потонуть» the
+# second о is a broken sort with a tail below (looks like ρ), read о, no emendation.
+# Footnote 1: «№ 36, q.» — no. 36 («Прибаутки») letters its variants with Latin-looking sorts (a, b, c, d, e … on
+# pp. 107–109), so «q» is kept as printed (a stray mark after «36,» dropped). «(Пыпена: …» — at 1200 dpi the
+# fourth letter is е and the fifth н (the author is Пыпинъ, so «Пыпина» is expected); kept as printed, doubtful.
+# Footnote 2: «обл.. великорус.» — the doubled dot reduced to one.
+@title СКАЗКА ПРО БРАТЬЕВЪ ѲОМУ И ЕРЕМУ
+@footnote 1 СКАЗКА ПРО БРАТЬЕВЪ ѲОМУ И ЕРЕМУ | Смотри № 36, q. Въ толстовскомъ сборникѣ XVIII столѣтія и еще въ одной рукописи XVII в. (въ Публичной библіотекѣ) записана повѣсть «о двухъ братехъ о Еремѣ и о Ѳомѣ». Ерема и Ѳома попали на лубочную картину и служатъ для русскаго простолюдина олицетвореніемъ глупости и нелѣпости. Сказаніе о ихъ похожденіяхъ цѣликомъ перешло въ пословицы (Пыпена: Очеркъ литерат. исторіи старинныхъ повѣстей, стр. 300—301). Въ Отечеств. Запискахъ 1841 года (№ 5, библіогр., стр. 58) напечатанъ любопытный варіантъ этой сатиры: «Ерема жилъ на горкѣ, Ѳома подъ горой; Ерема ѣлъ мякину, Ѳома колосокъ» и т. дал.
+@footnote 2 набоевъ | Набойная лодка — та, у которой на бортахъ набито по одной или по двѣ доски (Опытъ обл. великорус. словаря, стр. 119).
+
+| Ахъ, да Ерёма да Ѳома были два братейка:
+| Они волосомъ однаки и умомъ равны,
+| У нихъ бороды, какъ бороды, и усы, какъ усы.
+| Вотъ задумали братаны въ божью церковь идти;
+| Въ божью церковь идти, Богу молиться.
+| Вотъ Ерёма зашелъ въ церковь, а Ѳома въ олтарь,
+| Вотъ Ерёма взялъ книгу а Ѳома псалтырь;
+| Охъ, Ерёма-то запѣлъ, а Ѳома заговорилъ.
+| То заслышали попы со высокія горы,
+| Попы грамотные, люди надобные...
+
+| Ерёма-то изъ двери, а Ѳома изъ окна.
+| Охъ, Ерёма пошелъ въ ельникъ, а Ѳома въ соснякъ;
+| Они оба испугались, оба вмѣстѣ соходились.
+| Вотъ задумали братаны сѣрыхъ зайковъ промышлять,
+| Сѣрыхъ зайковъ, побѣго́шковъ: ничего не нашли!
+| Вотъ пошли они, братаны, по крутому бережку,
+| По крутому бережку, по желтому по песку.
+| Вотъ увидѣли братаны, что двѣ уточки п(л)ывутъ:
+| Одна уточка бѣлешенька, а другая-то что̀ снѣгъ.
+| Охъ, Ерёма схватилъ палку, а Ѳома косарь:
+| Какъ Ерёма не докинулъ, Ѳома че́резъ перекинулъ.
+| Вотъ задумали братаны себѣ рыбу промышлять,
+| Себѣ рыбу промышлять, красну сёможку.
+| Охъ, Ерёма сѣлъ да въ лодку, а Ѳома въ ботню̀:
+| У нихъ лодка безъ набоевъ и ботня̀ безо дна.
+| Они три года тонули — не могли потонуть,
+| Ихъ три чорта давили — не могли задавить!
+| Вотъ задумали братаны свои головы кормить,
+| Свои головы кормить, себѣ хлѣбъ наживать,
+| И поло̀жили ребята себѣ пашню пахать;
+| Вотъ Ерёма пошелъ въ рынокъ, а Ѳома на базаръ,
+| Вотъ Ерёма купилъ мерина, Ѳома жеребца —
+| Охъ, у нихъ меринъ-то не тянетъ и соха-то не валитъ;
+| Они мерина коломъ, сами съ пашенки бѣгомъ!
+
+(Записана въ архангельской губерніи г. А. Харитоновымъ.)

@@ -27,3 +27,16 @@
 - Corrected against the first reading (image settles it): p. 43 «всё обѣдаютъ» (not объѣдаютъ); p. 44 «таки много жирнаго поѣла» (no second «я»); fn. p. 45 «не пріѣхалъ? — Ему» (no closing »); p. 49 «зеленый садъ. и стали» (full stop, no comma tail) and the tale's last word «испакостѝла.» (full stop). The two full stops before lower case are kept, not emended (like lisa-i-rak «дабѣгла. а»); the drafter may prefer a punctuation emend.
 - p. 48 «зять!, много»: hairline mark after «!» dropped as stray (not a comma; real commas in this sort are heavy with a tail).
 - Split proposed (not applied): ~1,390 words, no variants → kozma-skorobogatoy-a (pp. 42–44, the first printed paragraph) and -b (pp. 44–49, from «На другой день»), as vasilisa-prekrasnaya. The variant tale (fn. 5, ~1,450 words, Никита Македонской) stays a footnote in -b, where its marker («царевнѣ») stands, as kot-i-lisa fn. 3 and repka fn. 4; a third part for it is not provided for by conventions (only numbered variants become parts). Its note will be very long — decide whether such footnote-variants should become their own parts.
+
+## 2026-12-09 · second readings of lisa-placheya, bukhtan-bukhtanovich
+- bukhtan fn. 3 «веселымъ ппркомъ» (first reading) is an over-inked и: at 3600 dpi the second letter has the width of the и of «тому и» on the same line, narrower than the п before it, with a diagonal break in its counter. The source now reads «пиркомъ» (footnote, no emend needed).
+- bukhtan pp. 40–41 «некуды-|што» (italic, hyphen at the line end): compound hyphen or line-break hyphen («некудышто») can't be told apart. Kept as «некуды-што» for now.
+- bukhtan p. 40 «есть·ли»: the dot (19×18 px at 1200 dpi, set high) is smaller than the hyphen of «какое-нибудь» on that line (38×32 px), so it was dropped as a speck. If it is a worn hyphen, the text should read «есть-ли».
+- lisa-placheya fn. 1 «№ I, д.»: the printed glyph looks like a Latin d (the printer's stand-in for italic д). Given as д. Both emends («онять», «ухватилн») were confirmed at 2400 dpi as real н, not inking.
+
+## 2026-12-09 · second readings of medved-lisa-slepen-i-muzhik, lisa-lekarka
+- medved p. 61 «мужи́комъ»: a bold, well-formed acute stands over the second и (at 1200 dpi it is not a speck like the faint mark over «скажи» on the same line), though the stress is мужико́мъ. Kept as printed; the note should say it is a displaced accent. If the house rule is to drop misplaced accents, drop it.
+- lisa-lekarka: the first reading had «влѣзъ туда» (p. 33). The print has «взлѣзъ», fixed in the source (sha changed). Footnote 1 «Ко́чень» is an acute, not a grave (fixed).
+- lisa-lekarka collector's line «губерніи, шенкурскомъ уѣздѣ»: the mark is round but larger than the stop of «уѣздѣ.» and has a faint tail. Read as a comma, the same reading as «росъ, росъ, до полу/потолку» (sure there: a smaller teardrop that dips below the baseline). A full stop is possible on the image.
+- Title «ЛИСА—ЛѢКАРКА» is printed with a dash; parts.json titleRu uses a hyphen, «Лиса-лѣкарка».
+- medved is the longer of the two, around 70–80 units, under the ~90 limit. It has no collector's line and ends with eight dots.

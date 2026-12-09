@@ -110,3 +110,4 @@
 2026-12-09 raziel-108 (scan p. 33 lines 20-24, fol. 17a): 6 units, 94 words; raziel-108 drafted in-session: the second firmament (p. 33 lines 20-24) Raziel-109 starts וברקיע י״ב מעלות.
 2026-12-09 raziel-109 (scan p. 33 lines 24-28, fol. 17a): 5 units, 56 words; raziel-109 drafted in-session: the twelve steps (p. 33 lines 24-28) Raziel-110 starts על מעלה שנייה.
 2026-12-09 raziel-110 (scan p. 33 lines 29-33, fol. 17a): 5 units, 65 words; 110 drafted in-session Raziel-111 starts על מעלה הרביעית.
+2026-12-09 raziel-111 (scan p. 33 lines 33-37, fol. 17a): 5 units, 77 words; 111 drafted in-session Raziel-112 starts על מעלה ששית.

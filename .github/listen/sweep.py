@@ -26,7 +26,7 @@ from listen_check import units as lc_units, error_rate, spoken_text  # noqa: E40
 # then the large Arabic Nights, then the languages read by a borrowed voice.
 LISTENED = [
     ("Hebrew", "he"), ("French", "fr"), ("German", "de"), ("Korean", "ko"),
-    ("Classical Chinese", "zh"), ("Old East Slavic", "ru"), ("Arabic", "ar"),
+    ("Classical Chinese", "zh"), ("Old East Slavic", "ru"), ("Russian", "ru"), ("Arabic", "ar"),
     ("Sanskrit", "sa"),
 ]
 # Tried and dropped 2026-11-29: Ge'ez read by the Amharic voice — Whisper's Amharic writes long runs of

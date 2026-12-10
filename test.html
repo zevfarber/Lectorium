@@ -6634,13 +6634,22 @@ async function previewChoose(m, btn, msg){
     const i = MANIFEST.findIndex(x => x.id === m.id); if (i >= 0) loadEntryByIndex(i);
   } catch(e) { msg.textContent = 'Could not save your choice. Please try again in a moment.'; btn.disabled = false; }
 }
+// The note on texts whose reading is checked by ear (offer "ear"). Only ancient and classical languages
+// belong there: a living language (Russian, German...) is checked by machine and never gets this note.
+const EAR_LIVING_TRADITION = { 'Sanskrit': 1, "Ge'ez (Classical Ethiopic)": 1 };
+const LIVING_LANGS = { 'Russian': 1, 'German': 1, 'French': 1, 'Korean': 1, 'Arabic': 1, 'Hebrew': 1, 'Classical Chinese': 1 };
+function earNote(lang){
+  const L = escapeHtml(lang || 'this language');
+  if (EAR_LIVING_TRADITION[lang]) return L + ' is still recited today, and the voice follows one traditional pronunciation. No machine can yet check a voice reading ' + L + ', so we check it by ear, and that work is still going on.';
+  return L + ' has had no native speakers for many centuries, so the voice follows the pronunciation scholars reconstruct. No machine can check a reading like this, so we check it by ear, and that work is still going on.';
+}
 function previewDecorate(){
   if (!gated() || !story) return;
   const box = $('text');
-  if (offerOf(story.id) === 'ear') {
+  if (offerOf(story.id) === 'ear' && !LIVING_LANGS[story.language]) {
     const n = document.createElement('div'); n.className = 'pvEar';
-    n.innerHTML = '<b>About the reading aloud.</b> No one alive has heard ' + escapeHtml(story.language || 'this language') +
-      ' spoken. The voice follows the pronunciation scholars reconstruct. We check living languages by machine; a language like this one we check by ear, and that work is still going on. If something sounds wrong, tap \u2691 on the sentence and tell us.';
+    n.innerHTML = '<b>About the reading aloud.</b> ' + earNote(story.language) +
+      ' If something sounds wrong, tap \u2691 on the sentence and tell us.';
     box.insertBefore(n, box.firstChild);
   }
   if (story._full) {

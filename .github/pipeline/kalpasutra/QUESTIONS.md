@@ -39,3 +39,9 @@
 - "com. M. S." in Jacobi's footnotes to §§170–171: taken from his introduction as M = the Bombay manuscript with the Kiraṇāvalī, S = the Sandehaviṣauṣadhi; notes hedge it.
 - Footnote figures at viikkaṃtāiṃ (§169, printed 8, 9 meant?) and bhāriyāe (§171, printed 1, 2 meant?) appear misprinted; notes say so.
 - §§172, 174 'taṃ c’eva savvaṃ … jāva' restored in full in `i` (units 19, 29; 3,569 chars) following 019; the cross-part jāvas (dreams, birth festival, procession) only named. Same open size question as 019.
+
+## 2026-12-10 — Run 3, draft 021
+- §§189–194 "pannaṭṭhiṃ ca": read as sixty-five lakh years (following §187 "paṃcasaṭṭhiṃ lakkhā … evaṃ aggao jāva Seyaṃso tāva daṭṭhavvaṃ"), though Jacobi's footnote to §189 gives A B C H without saya ("sixty-five thousand"). Decided meanwhile: lakh, flagged in the notes.
+- "sesaṃ jahā Malissa / Sīyalassa" and icc’āi(yaṃ) are supplied in `i` from the sections that write the reckoning out (§§186–187, 195), each time said in the note; the same open size question as 019/020 does not arise (short).
+- sāgarovama / paliovama: `i` "ocean-measure" / "pit-measure" (as 001, 018, 020), the notes give sāgaropama / palyopama. Added to the house renderings; Zev may prefer the Sanskrit terms in `i`.
+- The published 001/002 gloss of ūṇiyāe gives "Skt ūnikā"; Jacobi's glossary has ūnita (021 follows Jacobi). Another part's file, left untouched.

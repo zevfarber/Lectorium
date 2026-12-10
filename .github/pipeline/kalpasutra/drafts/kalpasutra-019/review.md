@@ -57,3 +57,55 @@ Jacobi's Notes run from §148 straight on to "II. Sthavirāvalī" (p. 118). He h
 - (019) addhuṭṭha "three and a half" (350), with Jacobi's glossary ardhatṛtīya reported as a doubt.
 - (019) gaṇa "gaṇa", gaṇahara "gaṇadhara" in `i` (`l` "troop", "troop-holder").
 - (019) the community formula for Pārśva: "Pārśva the Arhat, chosen of men, had a community of … of N at its greatest, with X at their head".
+
+## Pass 2
+
+Second adversarial pass. Checked against Jacobi pp. 68–69 (PDF 84–85; text and footnotes at zoom 3, doubtful spots at zoom 8–16) and his glossary on the page images (pp. 131, 133, 134, 135, 145, 166, 167 = PDF 147, 149, 150, 151, 161, 182, 183; the OCR in source/raw used only to find entries), the published parts 012–018 (tr and i read by script), source/forms.json and known-forms.json. No modern translation was opened. No `t` was changed; 45 units before and after (asserted by script). Both files edited by script (json load/modify/dump, ensure_ascii=False, indent=1).
+
+Pass 1's claims verified: Jacobi's glossary p. 131 does give "addhuṭṭha ardhatṛtīya 165, Th. 1" (and, on the same page, "addha … °aṭṭhama 9, 51, 79, 96, 152"); the footnote to §§163–165 is quoted exactly, stray comma included; visāla = viśāla (35, 36, 38, 39; 157) on p. 166; āsamapaya n. pr. 157 and ādāṇīya ādeya = pradhāna on p. 134. The restored jāvas were compared with the published `i`: unit 12 = 015 units 5–7; unit 13 = 015 units 8–10; unit 15 = 015 units 11–16; unit 27 = 016 units 8–15 and 18–29 (the two verses left out, as the note says); units 31–32 = 016 unit 35 and 017 units 0–3; unit 8 = 017 unit 19; unit 39 = 018 units 6–7; units 43–44 follow 018 units 18–21. The jāva end-points named in the notes (§88 sayaṃ bhavaṇaṃ aṇupaviṭṭhā in 012, §95 suhaṃ suheṇaṃ taṃ gabbhaṃ parivahai in 013, §107 taṃ hou ṇaṃ amhaṃ kumāre Vaddhamāṇe nāmeṇaṃ in 014) are right. Every figure is named in its note: jaya 2 (unit 13, twice), 2 ttā = niggacchittā, uvāgacchittā, ṭhāvittā, paccoruhittā, omuittā, karittā (units 19–24). The footnotes of §§151–167 were re-read on the page; apart from those below they are reported correctly.
+
+### Units — changes
+- 10 · n · major · the note said Jacobi's glossary explains allīṇa as "with his senses guarded". His entry allīṇa (p. 133) gives only "ālīna 92 T."; guptendriya is under the separate entry ālīṇa (p. 134), for §110 · the note now says so.
+- 10 · n · minor · footnote 155–156.3 was given as "ālī° in E". On the page it reads ali° (vowel marks not clear at zoom 16), i.e. a single l · reworded, with the doubt stated.
+- 34 · n · minor · Jacobi's glossary (p. 145) enters "Jasọvi n. pr. 160": he takes the whole word as the name (with the dotted ọ, though the text prints Jasevi, checked at zoom 10). The note did not say so · added. The Jase + vi reading and the translation "Yaśas" are kept as the drafter's, marked uncertain.
+- 8 · n · style · "feminine with the night": the night is written taṃ rayaṇiṃ, accusative of time · the note now says that bhūā agrees with the night as the subject in spite of the accusative (§126 has sā rayaṇī).
+- 14 · n · style · added that Jacobi's glossary enters āhohiya (112 v. l., 157) with no Sanskrit equivalent.
+- 36 · n · style · Jacobi's headword is Pupphacūla (short a) · the note now gives his headword.
+
+### Units — considered and refused
+- 34 · i: change "Yaśas" to "Jasevi" after Jacobi's glossary. The metre and the list's ya … ya fit either reading, and neither is certain. Refused; the note gives both. Left for the owner.
+- 2, 3, 9 · i: restore the very long jāvas. Same as pass 1; refused, and still listed for the owner.
+- 39 · 350 for addhuṭṭha-sayā. Kept. In Th. 1, Maṇḍiyaputta and Moriyaputta teach addhuṭṭhāiṃ samaṇa-sayāiṃ, but the text gives no total there to settle the figure, so the note's caveat stands.
+- 29 · paḍhamo pakkhe: printed -o (checked again at zoom 3). Kept.
+- 40 · Jacobi's glossary gives veuvviya = vaikriya (p. 167, at §§27–28) and veuvvi (vaikriyalabdhimat) at §141. The note's "veuvviya (Skt vaikriya) … (§141 has veuvvī)" agrees. Kept.
+- 40–42 · footnotes 166.1–7 checked: all correct.
+- l ↔ i and grammar labels in the other notes: no errors found.
+
+### gloss.json — changes
+- allīṇe · lemma, gloss · major · the gloss "clinging, attached, absorbed; self-contained, reserved … uncertain" did not match the house sense or Jacobi · now "allīṇa (Skt ālīna; Jacobi)", "clinging close; restrained (cf. ālīṇe, by Jacobi's glossary guptendriya …)", as published for ālīṇe in 015.
+- āhohie · lemma, gloss · major · labelled "nom. sg. masc." (it agrees with a neuter nāṇa-daṃsaṇa) and "clairvoyant" · now "inner (of knowledge: avadhi, by the commentary; sense uncertain) (nom. sg. neut. or masc. in -e)". The lemma now says Jacobi gives no Sanskrit (p. 135).
+- veuvviyāṇaṃ · lemma, gloss · major · the Sanskrit was given as "vaikriya/vaikurvika; uncertain" · Jacobi p. 167 has veuvviya = vaikriya · now "veuvviya (Skt vaikriya; Jacobi)", "having the vaikriya power, able to take on transformed bodies".
+- tesīiṃ · gloss · major · "acc. pl. -iṃ" is wrong for the numeral (a form in -iṃ, as Jacobi's headword tesīiṃ) · now "eighty-three (numeral, the form in -iṃ; with a plural noun)". The same fix for causaṭṭhiṃ ("acc. sg. fem." → "the form in -iṃ"; it stands in a nominative sentence) and satta-vīsaṃ ("acc. sg." → "the form in -aṃ").
+- tivāsa-pariyāe · entries · major · three entries (ti, vāsa, pariyāya) for a form with one hyphen · now two (tivāsa (Skt trivarṣa), pariyāya); the pariyāya gloss is the published one (018 cau-vāsa-pariyāe).
+- jasevi · entries · major · two entries (Jasa, vi) for a word printed without a hyphen · one entry, citing Jacobi's "Jasọvi n. pr." and giving the Jase + vi reading as possible.
+- rāiṃdiyāiṃ · gloss · minor · "acc. pl." only; in §159 it is nominative (rāiṃdiyāiṃ viikkaṃtāiṃ) · "nom./acc. pl. neut. in -āiṃ".
+- visālāe · lemma, gloss · minor · lemma "visālā (Skt viśālā)"; the gloss was pinned to this line ("agreeing with siviyāe; possibly the palanquin's name") · now "visāla (Skt viśāla; Jacobi)", "broad, wide, large (instr./loc./gen. sg. fem. in -āe)".
+- uppiṃjalaga-bhūā, kahakahaga-bhūā · lemma, gloss · minor · the bhūā member had the inflected form as its lemma ("bhūā (Skt bhūtā)") and was pinned to rayaṇī; kahakahaga was "imitative; no Skt equivalent" · now lemma bhūya (Skt bhūta), and the first members use the published 017 entries (uppiṃjalaga = utpiñjala, Jacobi's glossary p. 136 as found in the OCR (not re-read on the image), with a reference to his note on §97; kahakahaga, Jacobi gives no Sanskrit).
+- log’-aṃtiehiṃ · lemma, gloss · minor · "Skt āntika/antika", and the gloss spelled the form loy’-aṃtia · now antika, and log’-aṃtia = laukāntika (as published for loy’-aṃtiehiṃ).
+- āsama-pae · lemma · minor · second member's stem given as pada · now paya (Skt pada), with Jacobi's "Āsamapaya n. pr.".
+- aṭṭhattīsaṃ · lemma · minor · Skt aṣṭatriṃśat · aṣṭātriṃśat (Jacobi).
+- chas-sayā · lemma · minor · stem "chas" · cha (Skt ṣaṣ), chas- before saya.
+- addhuṭṭha-sayā · lemma · minor · Jacobi's different equivalent was not reported · "(Skt ardhacaturtha; Jacobi's glossary: ardhatṛtīya)".
+- a · lemma, gloss · minor · "uncertain whether a distinct word" · now "a (= ya; Skt ca)", "and (ya with its y lost between vowels)".
+- ajjaghose, vasiṭṭhe, bambhayāri, sirihare, vīrabhadde, the four -pāmukkha names, and the __broaden__ texts for subhe/some · gloss · style · "Name (proper name: …)" · now in the house style of 018 ("Āryaghoṣa, one of Pārśva's eight gaṇadharas (nom. sg. masc. in -e)"). Sirihara is now "Skt Śrīdhara?; Jacobi: n. pr." and Pupphacūlā cites Jacobi's headword Pupphacūla.
+- paḍirūve · gloss · style · "sense in the stock epithet uncertain" was unwarranted (Jacobi: pratirūpa) · removed.
+- c’eva · gloss · style · ca now notes that in c’eva it often only strengthens eva.
+- bāṇārasiṃ · gloss · style · "Benares (proper name of a city)" · "Vārāṇasī (Benares), the city of Pārśva's father".
+- purisādāṇīyassa · lemma · style · aligned with the known purisādāṇīe (lemma purisādāṇīa).
+
+### gloss.json — checked and kept
+Every key matches novel-forms.json (71, no extras; asserted). The __broaden__ keys subhe and some are known forms. Checked and kept (Jacobi's entries found in the OCR, not all re-read on the images; tesīiṃ = tryaśīti, caurāsīima = caturaśītitama, riumai = rijumati among them): jammaṇaṃ (janman), bhāṇiyavvaṃ (bhaṇitavya), ikkārasī (ekādaśī), siviyāe (śivikā), navaraṃ, caurāsīimassa, gaṇā, gaṇaharā, riu-maīṇaṃ (rijumati), solasa, māṇussagāo, Suvvaya and Suṇaṃdā (n. pr.), Ajjadinna (Jacobi has no entry; dinna = datta).
+
+### New house renderings (additions to pass 1's list)
+- (019) Jasevi: read Jase (Yaśas) + vi, "Yaśas"; Jacobi's glossary takes Jasọvi as the name. Open.
+- (019) allīṇa/ālīṇa "restrained" (`l` "self-restrained"), as 015.

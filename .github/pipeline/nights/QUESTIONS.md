@@ -3243,3 +3243,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 338 (P1191L12–P1193L18, published 2026-12-10, unattended)
 - Library label: `Night 338 · The Six Slave Girls ends / Hārūn al-Rashīd, the Slave Girl and Abū Nuwās begins` (new tale named from the running head of printed p. 283, حكاية هارون الرشيد مع الجارية وابي نواس). No misprint emended.
 - Kept as printed, read by sense and noted: P1192L06 وينادِ منه (likely a garbled ينادمهنّ, 'kept them company over wine'; doubtful, not emended); P1192L04 فسَّمَحَ with a printed shadda on the sīn; P1192L11 verse سِتٌّ مِلَاحٍ (tanwīn then genitive) and P1192L14 أَه (fatḥa, no madda); P1193L09 تضيَفوه read as taḍayyafūhu, though the sense wants form II; run-together/split words اميرالمؤمنين, ولازمان, اشتراء هن, سيد هن read by sense. The rhymed exchange at P1193L09–10 is set as prose with `*` and kept so. Nothing waits on the owner.
+
+## Night 339 (P1193L19–P1195L15, published 2026-12-10, unattended)
+- Library label: `Night 339 · Hārūn al-Rashīd, the Slave Girl and Abū Nuwās, continued`. No misprint emended.
+- Kept as printed, read by sense and noted: verse P1194L20 عَدُولِي (probably عَذُول, 'censurer'; pointed verse, doubtful, not emended); P1195L02 verse قَرِيبُ nominative after قميصا (read as predicate); P1195L03 the red poem's last rhyme شَقِيقِ breaks its -īb rhyme; P1194L17 بَيَاضِ without tanwīn mid-line; فرأه/رأه pointed with dagger alif; run-together وارادان, ابونواس and split شهر زاد kept as printed. P1194L11 صعد الزفرات read ṣaʿʿada (unpointed, by sense).
+- The shared glossary had أَبُونُوَاسٍ only with a precomposed hamza; a combining-hamza twin key with the same entry was added so the gate resolves. Nothing waits on the owner.

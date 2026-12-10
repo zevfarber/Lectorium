@@ -10086,5 +10086,157 @@
   "status": 200,
   "bytes": 400402,
   "sha256": "e2ee8365a3be6d1dc01e6b47148a009e683373f5f37f9e006de9a647d411d829"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-10T08:17:31Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-10T08:17:32Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-10T08:17:33Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-10T08:17:36Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n98.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0098.jpg",
+  "at": "2026-12-10T08:17:38Z",
+  "status": 200,
+  "bytes": 1403474,
+  "sha256": "81a543aa1061ae6637071d3fca7889d58458db713b7fea30da302b1b9586eea9"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n99.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0099.jpg",
+  "at": "2026-12-10T08:17:43Z",
+  "status": 200,
+  "bytes": 1422321,
+  "sha256": "3517dbc100da6526a90f2876e1495b2adb7dcfc89dec76a2bf48eb5bc5823e6d"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n100.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0100.jpg",
+  "at": "2026-12-10T08:17:45Z",
+  "status": 200,
+  "bytes": 1402027,
+  "sha256": "4967362e1aa463bde78d0fae513de9023a5349ca3a6c31e1a8b8f3cebd394ebf"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n101.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0101.jpg",
+  "at": "2026-12-10T08:17:47Z",
+  "status": 200,
+  "bytes": 1380959,
+  "sha256": "beb35398272c71f4e8269784fdf7aff8ded5306f40b50075e011e71a7410f40b"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n102.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0102.jpg",
+  "at": "2026-12-10T08:17:52Z",
+  "status": 200,
+  "bytes": 1399211,
+  "sha256": "8ebe61bcd48c5de54e5af9a3be110439b69415a666a4d7db767aaa8dd43b6713"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n103.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0103.jpg",
+  "at": "2026-12-10T08:17:54Z",
+  "status": 200,
+  "bytes": 1397258,
+  "sha256": "13b7b7d66422fbd01881d51fd8105beb1d94093401c1ac03841ca31d59c9c182"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n104.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0104.jpg",
+  "at": "2026-12-10T08:17:56Z",
+  "status": 200,
+  "bytes": 1413391,
+  "sha256": "168c9cd16686ef1e2ad8f48e927c899523adab61d76297ad9f1fa82cf8a9a96f"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n105.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0105.jpg",
+  "at": "2026-12-10T08:17:58Z",
+  "status": 200,
+  "bytes": 1404446,
+  "sha256": "240f341de092f6c9ca64c307b31124eccca4890e6c63ddd7d5eb82c991780dd2"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n106.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0106.jpg",
+  "at": "2026-12-10T08:18:00Z",
+  "status": 200,
+  "bytes": 1396047,
+  "sha256": "23396c5b65aa9a3eb6cd515fe3a0098c99a5a657418280b20c63502ec626a135"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n107.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0107.jpg",
+  "at": "2026-12-10T08:18:05Z",
+  "status": 200,
+  "bytes": 1417318,
+  "sha256": "d609ca6d50bd631390d4eb53437550e09a80ebf787a768f2a2b1d88fe1140f54"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n108.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0108.jpg",
+  "at": "2026-12-10T08:18:07Z",
+  "status": 200,
+  "bytes": 1439945,
+  "sha256": "b5be2ee0c44edf1205159866c67dc94808747b7dc8e397e1a288a168925f82ce"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n109.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0109.jpg",
+  "at": "2026-12-10T08:18:09Z",
+  "status": 200,
+  "bytes": 1412147,
+  "sha256": "897fda36d4080f9fe88085f969ce576e2abb6b3cbcd4aa28cd41209026cca6b1"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n110.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0110.jpg",
+  "at": "2026-12-10T08:18:11Z",
+  "status": 200,
+  "bytes": 1398245,
+  "sha256": "d4683de2cfc99dc2a202fcf420e335b60deb6ae76622ade6227924a8dc2d2691"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n111.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0111.jpg",
+  "at": "2026-12-10T08:18:13Z",
+  "status": 200,
+  "bytes": 1458838,
+  "sha256": "534f6c88e34d41b05f3f1db7d223b707479bc14655770d2757f1212af7d4d158"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n112.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0112.jpg",
+  "at": "2026-12-10T08:18:15Z",
+  "status": 200,
+  "bytes": 1438736,
+  "sha256": "ca5190a3f1803f41538143755836ea9f1778639531580e15b6af90934f483013"
+ },
+ {
+  "url": "https://archive.org/download/rvPj_shri-shiva-maha-puranam-critically-edited-by-pushpendra-kumar-arranged-by-nag-sh/page/n113.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/alt-nag/v1-n0113.jpg",
+  "at": "2026-12-10T08:18:21Z",
+  "status": 200,
+  "bytes": 1436967,
+  "sha256": "82085ba859bc7abbac5cd8c8e8e89a8e96357bb66c6e3614c204180633bd01d1"
  }
 ]

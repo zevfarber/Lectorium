@@ -9,7 +9,7 @@
 | dhammapada-003 | The Mind | Dhp 33–43 | published |
 | dhammapada-004 | Flowers | Dhp 44–59 | published |
 | dhammapada-005 | The Fool | Dhp 60–75 | published |
-| dhammapada-006 | The Wise | Dhp 76–89 | todo |
+| dhammapada-006 | The Wise | Dhp 76–89 | established |
 | dhammapada-007 | The Worthy One | Dhp 90–99 | todo |
 | dhammapada-008 | The Thousands | Dhp 100–115 | todo |
 | dhammapada-009 | Evil | Dhp 116–128 | todo |

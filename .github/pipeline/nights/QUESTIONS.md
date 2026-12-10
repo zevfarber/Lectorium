@@ -3258,3 +3258,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 343 (P1202L16–P1204L13, published 2026-12-10, unattended)
 - Library label: `Night 343 · The Three Governors, continued`. Emended (rule 5b, ة for the pronoun ه): P1202L18 فاجابوة→فاجابوه, P1203L16 عندة→عنده, P1203L19 عبادة→عباده.
 - Kept as printed, read by sense and noted: P1203L03 ان يخبرني (singular verb after a list of tradesmen); P1203L04 سواء كان (singular for the pair); P1203L17 هتيكتنا (hatīka, 'public disgrace'); P1203L20 الستيرين (satīr, playing on al-Sattār); P1204L08 سؤ for سوء; P1204L11 فاضرّبي read fa-aḍarra bī; run-together السعيدان, اريدان, كلواحد, يامولانا kept as one token; الثلٰثمائة دينار with the article on the numeral. Nothing waits on the owner.
+
+## Night 344 (P1204L14–P1206L14, published 2026-12-10, unattended)
+- Library label: `Night 344 · The Three Governors ends / The Thief and the Money-Changer begins`. The new tale opens at P1206L06 with ومما يحكى on its own line (h unit); named from the running head of printed pp. 296–297, حكاية اللص مع الصيرفي. The English name is ours, and the owner may prefer another.
+- Emended: P1205L11 والقزير→والقزدير (al-qazdīr, 'tin'; dāl dropped).
+- Kept as printed, read by sense and noted: P1205L02 split جعلنا ها; P1205L15 خشبة وحدة; الحرّاسين plural; P1205L17 مشنوقين; P1206L04 run-together الّاذنب; P1206L05 the print's partial pointing of the Qurʾānic بظَلّامِ لِلْعبيد (kasra for tanwīn kept); P1206L07 ملأن; بماجرى, شهر زاد. The " * " at P1205L13 is print furniture between the two governors' tales. Nothing waits on the owner.

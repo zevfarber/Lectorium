@@ -59,3 +59,9 @@ The digital text has ὅτ’ ἐκ πέτρης καταλείβεται (786).
 
 ## 2026-12-10 (eighth firing) · hesiod-009 — misprints at Th. 825, 866, 907 (README rule 5b) and ᾗ at 904
 The digital text has ἣν at 825 (for ἦν "there were", epic 3 pl., as at Th. 321; the relative does not construe), Ἡφαιστου at 866 and Εὐρυνομη at 907 (accents dropped). As at the earlier places: published with the Greek as printed, the correction in `l`/`i`, each unit's note opening with it. At 904 ᾗ (singular, Themis) is kept as printed; ᾗς (the Fates) is a doubtful alternative, and "to whom" leaves the choice open, with both in the note. Decided meanwhile: as above. Fourteen such places now: an emend list for Hesiod would let the reading text show the corrections.
+
+## 2026-12-10 (ninth firing) · hesiod-010 — misprints at Th. 929f and 975 (README rule 5b) and the mark at 1003
+The digital text has καλλιπαρήῳ at 929f (iota subscript dropped; καλλιπαρῄῳ, as the word is written at 960 and 976) and Ἀφροδιτης at 975 (accent dropped). As at the earlier places: published with the Greek as printed, the correction in `l`/`i`, each unit's note opening with it, and glossary keys saying what they stand for. At 1003 the text prints κοῦραι,· (comma and raised stop together), a stray extra mark; README rule 5 covers only missing marks, so it is kept as printed, the unit is not cut there, and the note says the sentence runs on. Decided meanwhile: as above. Sixteen such places now: an emend list for Hesiod would let the reading text show the corrections.
+
+## 2026-12-10 (ninth firing) · hesiod-010 — ὑπερήνωρ "overbearing"
+ὑπερήνωρ (Pelias, Th. 995) is "overbearing", as the Iliad and Odyssey tables give ὑπερηνορέων; hesiod-002 also gives ὑπερήφανος "overbearing". The collision predates this part. Decided meanwhile: kept. Owner to say if one of them should change.

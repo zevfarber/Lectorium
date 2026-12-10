@@ -3234,3 +3234,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 335 (published 2026-12-09, unattended)
 - Emended (rule 5b): P1183L02 بدمّك → بذمّك, P1183L04 ويدمّ → ويذمّ (the dāl/dhāl cases flagged by the transcribing run), P1183L06 الوجوة ×2 → الوجوه (verse), P1183L19 الوا → اولوا.
 - Kept as printed, read by sense and noted: P1182L07 وقلتَ (the printed fatḥa gives wa-qulta; the sense wants 'and she said'); P1182L07 إنا for anā; P1182L15 اُدْخُلْ (the print points udkhul, the Qurʾān 27:12 has adkhil); P1185L13 وَيَدِيمُ (the sense wants yudīmu); P1184L12 مأثر for maʾāthir. Run-together words (وردان, ولولم, يالون, بماجري) are kept as one token. Nothing waits on the owner.
+
+## Night 337 (P1188L17–P1191L11, published 2026-12-10, unattended)
+- Library label: `Night 337 · The Six Slave Girls, continued`. No misprint emended.
+- Kept as printed, read by sense and noted: P1189L12 ومَن (printed fatḥa gives man; the sense wants min); verse P1189L16 تَدْهَسُ (printed active, sense passive tudhasu); verse P1191L09 اَذُلُّهَا (Form I printed, sense wants Form IV) and مُحَيًّا هَا split; verse P1191L08 تُوجِعُنِي رَأْسِي with raʾs feminine; القرأن, مأثر pointed with dagger alif. Obscure verse P1190L18 فِي نَمْلَةِ الْاَنْقَالِ translated as a guess and flagged; P1190L13 construction uncertain, noted.
+- The Brown girl (al-samrāʾ) here is the one the print called al-ḥamrāʾ at the end of Night 336; noted. The night ends mid-phrase (ثمّ بعد ذلك) before the dawn formula, as printed. Nothing waits on the owner.

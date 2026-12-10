@@ -34,3 +34,8 @@
 - §165 addhuṭṭha-sayā: rendered 350 ("three and a half hundred", the usual sense of addhuṭṭha), but Jacobi's glossary (p. 131) gives ardhatṛtīya (= 250, also his equivalent for aḍḍhāijja; possibly a slip). Decided meanwhile: 350, the note reports Jacobi's equivalent.
 - §160 Jasevi: read Jase + vi, "Yaśas"; Jacobi's glossary enters Jasọvi n. pr. (one name). Decided meanwhile: "Yaśas", note gives both.
 - Cross-part jāvas: §151 (the dream story, §§3–88 / to §95), §154 (the birth festival, §§97–107) are named in the notes, not restored in `i` (they would be whole parts). The house rule "restore jāva in i" is applied to in-part-sized passages only (§112, §159 restored in full; unit 27's i ~3,300 chars). Decided meanwhile: as stated; Zev may want a size limit written down.
+
+## 2026-12-10 — Run 3, draft 020
+- "com. M. S." in Jacobi's footnotes to §§170–171: taken from his introduction as M = the Bombay manuscript with the Kiraṇāvalī, S = the Sandehaviṣauṣadhi; notes hedge it.
+- Footnote figures at viikkaṃtāiṃ (§169, printed 8, 9 meant?) and bhāriyāe (§171, printed 1, 2 meant?) appear misprinted; notes say so.
+- §§172, 174 'taṃ c’eva savvaṃ … jāva' restored in full in `i` (units 19, 29; 3,569 chars) following 019; the cross-part jāvas (dreams, birth festival, procession) only named. Same open size question as 019.

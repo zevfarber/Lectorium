@@ -71,3 +71,6 @@ The digital text prints φερβέμεν ὣς γὰρ with no mark although a n
 
 ## 2026-12-10 (thirteenth firing) · hesiod-014 — αἴθοπα λιμόν "fire-faced hunger" (WD 363)
 The house table gives αἶθοψ `i` "that has the look of fire" (of wine and bronze), which does not make sense of hunger; this part gives "fire-faced hunger" in both layers, and the note says why. Decided meanwhile: kept. Owner to say if the table rendering should be forced.
+
+## 2026-12-10 (fourteenth firing) · hesiod-015 — misprint at WD 476 (README rule 5b) and ἀδροσύνῃ at 473
+The digital text has αἰρεύμενον at 476 with a smooth breathing; the only verb it can be is αἱρέω, which the edition prints with the rough breathing elsewhere (WD 155, 287, 366, 618). As at the earlier places: published with the Greek as printed, the correction in the unit's note ("The print has αἰρεύμενον, a misprint for αἱρεύμενον, corrected here."), and the glossary key says what it stands for. ἀδροσύνῃ at 473 (smooth, beside ἁδρός) occurs only here and is kept as printed as a doubtful reading. Decided meanwhile: as above. Seventeen such places now: an emend list for Hesiod would let the reading text show the corrections.

@@ -31,3 +31,5 @@
   the sky; 41 units) published. Review majors 011 1+1, 012 0+0. 014–015 (Satī 33–34) established for Run 4. Push ended
   at 1 AM Jerusalem. Next for Run 4: 013 is blocked (missing scan page); 014, 015 are ready to draft; 016 onward to establish.
   016–019 (Satī 35–38) also established and pinned (leaves 266–278, no missing pages), released to Run 4.
+- 2026-12-10: 013 (Satī 32, Vīrabhadra's birth and Śiva's instructions) established and pinned: 59 ślokas (v. 43 a lone half-verse).
+  vv. 19 (from वाक्यं) – 39a read from the Nag 1986 photo-reprint (n103–n104), the rest from n0261–n0263; the two agree.

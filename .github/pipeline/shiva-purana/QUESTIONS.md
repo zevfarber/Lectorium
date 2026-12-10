@@ -18,3 +18,7 @@
   gap, so fetching more leaves will not fill it. Zev's rule is no gappy texts, so the part is not published with a
   hole. Options: another scan of the same Veṅkaṭeśvara setting (any printing), or Zev's word to publish with the gap
   marked. Read so far (vv. 1–16a, 39–58, colophon) is not yet written to a file; leaves 261–263.
+  RESOLVED 2026-12-10 (Zev: "Let's find that missing page"): the Nag Publishers, Delhi, 1986 photo-reprint of the same
+  setting (archive.org rvPj_shri-shiva-maha-puranam-…-nag-sh, leaves n103–n104, fetched to source/alt-nag/) has the page.
+  The exact gap is v. 19 (from वाक्यं) to v. 39a; n0261 in fact reaches v. 19's first word. Cross-check of the overlap:
+  same setting, identical line breaks. 013 unblocked and established; gapSource in parts.json records it.

@@ -16,13 +16,13 @@
 | shiva-purana-010 | Satī rebukes Dakṣa and the gods |  | published |
 | shiva-purana-011 | Satī gives up her body |  | published |
 | shiva-purana-012 | The voice from the sky rebukes Dakṣa |  | published |
-| shiva-purana-013 | Vīrabhadra's birth and Śiva's instructions |  | blocked |
+| shiva-purana-013 | Vīrabhadra's birth and Śiva's instructions |  | established |
 | shiva-purana-014 | Vīrabhadra marches on Dakṣa's sacrifice |  | established |
 | shiva-purana-015 | Evil omens at Dakṣa's sacrifice |  | established |
-| shiva-purana-016 |  |  | established |
-| shiva-purana-017 |  |  | established |
-| shiva-purana-018 |  |  | established |
-| shiva-purana-019 |  |  | established |
+| shiva-purana-016 | Viṣṇu's warning to Dakṣa |  | established |
+| shiva-purana-017 | Viṣṇu and Vīrabhadra |  | established |
+| shiva-purana-018 | Vīrabhadra destroys Dakṣa's sacrifice |  | established |
+| shiva-purana-019 | The quarrel of Kṣuva and Dadhīca |  | established |
 | shiva-purana-020 |  |  | todo |
 | shiva-purana-021 |  |  | todo |
 | shiva-purana-022 |  |  | todo |

@@ -32,10 +32,14 @@ DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jin
 # Jacobi's own abbreviations, kept as printed (his note to §§163–165: he follows the manuscripts in not writing out
 # the recurring words). Each printed group is one word: Devanagari initials with the abbreviation sign ॰, glossed
 # and spoken as the words it stands for (2026-12-10, first in kalpasutra-019 §§163–167).
-ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā'}
+ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā',
+        'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā'}   # 020: a. p., ṇ. A., h.
 ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
                 'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
-                's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")'}
+                's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")',
+                'a. p.': 'the Arhat, chosen of men (nominative singular masculine, in apposition to the name before)',
+                'ṇ. A.': 'of Ariṣṭanemi (the emphatic particle ṇaṃ, then the genitive singular of the name)',
+                'h.': 'was, there were (3rd singular past of hu-, "be")'}
 
 
 def is_abbr(core):
@@ -45,7 +49,7 @@ def is_abbr(core):
 def dev_of(core):
     """Devanagari of a word core: an abbreviation is its initials, each with the abbreviation sign ॰."""
     if core in ABBR:
-        return ''.join(('अ' if x[0] == 'a' else 'उ' if x[0] == 'u' else K.to_dev(x[0] + 'a')) + '॰' for x in core.split())
+        return ''.join(('अ' if x[0].lower() == 'a' else 'उ' if x[0] == 'u' else K.to_dev(x[0].lower() + 'a')) + '॰' for x in core.split())
     return K.to_dev(core)
 
 

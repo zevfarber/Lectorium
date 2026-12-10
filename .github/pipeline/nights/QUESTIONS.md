@@ -3254,3 +3254,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: P1198L07 قبل→اقبل (alif dropped after idhā); P1199L15 بدورة→بدوره (the same phrase is printed correctly at P1200L01).
 - Kept as printed, read by sense and noted: P1199L12 اغناه الخبر من اخبر (elliptic; read al-khubru, 'first-hand knowledge'); P1199L20 مال read maʾāl 'outcome' (māl possible); P1201L04 مقسا (obscure, vocalised maqsan, 'to put them to the question'; possibly corrupt); P1199L13 تقشعّر with the print's shadda on the ʿayn kept; P1200L08 انّك مجنونا (acc. after inna); run-together ممارأه, كلواحد, ولوكنت. Nothing waits on the owner.
 - Process note: the drafting and review prompts pointed the agents at reading-conventions.md to read in full instead of pasting its text into the prompt.
+
+## Night 343 (P1202L16–P1204L13, published 2026-12-10, unattended)
+- Library label: `Night 343 · The Three Governors, continued`. Emended (rule 5b, ة for the pronoun ه): P1202L18 فاجابوة→فاجابوه, P1203L16 عندة→عنده, P1203L19 عبادة→عباده.
+- Kept as printed, read by sense and noted: P1203L03 ان يخبرني (singular verb after a list of tradesmen); P1203L04 سواء كان (singular for the pair); P1203L17 هتيكتنا (hatīka, 'public disgrace'); P1203L20 الستيرين (satīr, playing on al-Sattār); P1204L08 سؤ for سوء; P1204L11 فاضرّبي read fa-aḍarra bī; run-together السعيدان, اريدان, كلواحد, يامولانا kept as one token; الثلٰثمائة دينار with the article on the numeral. Nothing waits on the owner.

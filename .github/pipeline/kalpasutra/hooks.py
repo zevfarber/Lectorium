@@ -33,13 +33,16 @@ DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jin
 # the recurring words). Each printed group is one word: Devanagari initials with the abbreviation sign ॰, glossed
 # and spoken as the words it stands for (2026-12-10, first in kalpasutra-019 §§163–167).
 ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā',
-        'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā'}   # 020: a. p., ṇ. A., h.
+        'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā',   # 020: a. p., ṇ. A., h.
+        'd. y. v. s. a. a. s. k. g.': 'dasamassa ya vāsa-sayassa ayaṃ asīime saṃvacchare kāle gacchai'}   # 021
 ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
                 'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
                 's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")',
                 'a. p.': 'the Arhat, chosen of men (nominative singular masculine, in apposition to the name before)',
                 'ṇ. A.': 'of Ariṣṭanemi (the emphatic particle ṇaṃ, then the genitive singular of the name)',
-                'h.': 'was, there were (3rd singular past of hu-, "be")'}
+                'h.': 'was, there were (3rd singular past of hu-, "be")',
+                'd. y. v. s. a. a. s. k. g.': 'and of the tenth century this is the eightieth year: time is passing '
+                                              '(the closing formula of §§183–185, written there in full)'}
 
 
 def is_abbr(core):

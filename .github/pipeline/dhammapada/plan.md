@@ -7,7 +7,7 @@
 | dhammapada-001 | The Pairs | Dhp 1–20 | published |
 | dhammapada-002 | Heedfulness | Dhp 21–32 | published |
 | dhammapada-003 | The Mind | Dhp 33–43 | published |
-| dhammapada-004 | Flowers | Dhp 44–59 | todo |
+| dhammapada-004 | Flowers | Dhp 44–59 | established |
 | dhammapada-005 | The Fool | Dhp 60–75 | todo |
 | dhammapada-006 | The Wise | Dhp 76–89 | todo |
 | dhammapada-007 | The Worthy One | Dhp 90–99 | todo |

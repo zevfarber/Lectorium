@@ -45,3 +45,41 @@ Checked by script: all 17 `t` equal the packet's blocks character for character 
 
 ### Count
 major 6 · minor 9 · style 2 (17 changes; 11 findings refused, plus three broadenings for the glosser)
+
+## Pass 2
+
+I checked every gloss.json entry against the text, the notes as they stand after pass 1, and novel-forms.json. I then re-read units.json as a whole. Checked by script: the keys of gloss.json match novel-forms.json exactly (123, with `__broaden__` aside); no lemma or gloss, `__broaden__` included, carries a verse reference; every `t` still matches the packet; line counts are unchanged. All edits were made by script.
+
+### Changes
+
+- gloss pūjā · gloss · major · "(nom. sg. fem.; or acc. sg. with ā)": the acc. sg. is pūjaṃ, so the label was wrong, and it went against the note (acc. pl.). · "(nom. sg. fem.; nom./acc. pl. fem.)".
+- gloss mam’ eva · gloss · major · mama was labelled "gen./instr. sg.", but mama is gen./dat.; the instrumental is mayā. · "(gen./dat. sg.; with a past participle, the doer: by me; …)".
+- gloss vivekam anubrūhaye · gloss · major · "optative in -aye, middle" repeated the label that pass 1 corrected in the note. · "3rd sg. optative: the stem anubrūhaya- with the ending -e".
+- gloss asatam bhāvanam iccheyya · gloss (asant) · major · It said asataṃ was "acc. sg. as printed, agreeing with bhāvanaṃ". asataṃ is the regular gen. pl. of asant, and an accusative agreeing with the feminine bhāvanā would be asatiṃ. · The gen. pl. now comes first, and the "unreal" reading is given as the other way of taking it.
+- units v. 73 · n · major · This is the same issue in the note, which pass 1 missed: it presented the agreement reading as if the grammar were straightforward. · The note now says that asataṃ is the regular genitive plural, and that the 'unreal esteem' reading is the old explanation but strictly needs asatiṃ. The house reading and `l`/`i` are kept, and the genitive reading is called equally possible.
+- gloss __broaden__ bāle · major · The added sense carried a verse number ("v. 61"). · "loc. sg. masc.: in a fool".
+- gloss __broaden__ dhanaṃ, yaṃ, taṃ, vāpi · minor · These were pinned to their lines ("subject of atthi", "yaṃ hoti", "that deed", "that fool", "vā api:"). The taṃ addition also repeated "him (acc. sg. masc.)", which is already in the known gloss. · Now general: "nom. sg. neut."; "nom. sg. neut."; "that, it (nom. sg. neut.)"; "at least, so much as".
+- gloss avijānataṃ · lemma, gloss · minor · The lemma had "vijānati" (a typo for vijānāti) and gave Skt vijānāti, a verb, for a participle. The label "gen. pl. masc." was pinned to its line. · "avijānant (a- + vijānāti; Skt avijānat)"; "(pres. part., gen./dat. pl. masc./neut.)", the house wording from 004.
+- gloss maññatī, maññantu · gloss · minor · They were labelled "middle". Pali maññati takes active endings; only Skt manyate is middle. · "middle" removed.
+- gloss madhuvā · members, lemma · minor · madhu was marked "(in compound)", but madhu + vā is a joined group, not a compound. The vā entry had "Skt iva" and "here". · madhu "honey (nom./acc. sg. neut.)"; vā "vā (Skt vā), standing for iva": "like, as if (= iva); usually or".
+- gloss muddham assa · gloss · minor · assa was called "gen. sg. of ima/ta". It is the gen./dat. of ayaṃ, not of ta. · "(gen./dat. sg. masc./neut. of ayaṃ, this)".
+- gloss kata · gloss · minor · "or nom. pl." is impossible, since the nom. pl. is katā. · "printed without its ending, for kataṃ".
+- gloss asatam bhāvanam iccheyya · gloss (bhāvanā) · minor · "here esteem" was pinned. · "cultivation, meditation; esteem, regard (= sambhāvanā)".
+- gloss yāvajīvam pi · gloss · minor · "ṃ written m before a vowel": in the form as it stands, m comes before p. · "ṃ written m before pi, that is before the vowel of api".
+- gloss patīto · lemma · minor · There was no lemma source or Skt, though Skt pratīta is sure. · "patīta (past part. of pacceti; Skt pratīta)".
+- gloss vaḍḍhati · lemma · minor · "Skt vardhati" is not the usual form. · "Skt vardhate".
+- gloss seyyaṃ, sadisam attano, daḷhaṃ, balyaṃ, pāpakaṃ, bhojanaṃ, issariyaṃ, ñattaṃ, evam etaṃ, ḍahan taṃ, dummedhā · gloss · minor · Their case labels covered only this part's use (for example "acc. sg. neut." alone for a neuter -aṃ, and "nom. pl." alone for -ā). · Completed to "nom./acc. sg. neut.; acc. sg. masc." or "nom./acc. pl. masc.", whichever fits the form.
+
+### Considered and refused
+
+- gloss amitteneva: iva and eva share one entry. It is one member with two possible cuts, iva comes first as in the note, and two entries would imply two members. Kept.
+- gloss muccati, saṃkhatadhammānaṃ, santassa: these agree with the notes, the hedges are there, and the senses are general to the form. Kept.
+- gloss muddham assa: the "or optative 3rd sg. of atthi" sense is a real sense of the form assa and is general. Kept.
+- gloss rattī "ī long for the metre; or nom. pl.": this describes the form, not the line. Kept.
+- gloss sajju "at once, immediately, fresh (adv.)": this mixes an adverb and an adjective sense, but both are the dictionaries' for this word. Kept.
+- gloss ñatta, upanisā, lābhūpanisā with no Skt: this is right, since no equivalent is sure. Kept.
+- gloss viññū (Skt vijña), paṭisevati (Skt pratisevate), anutappati (Skt anutapyate): these are sure enough. Kept.
+- units re-read: the notes for muddham assa ('his'), amitteneva (iva read, eva possible), saṃkhatadhammānaṃ (saṅkhāta, hedged) and muccati (mucchati sense, hedged) now agree with the gloss. The v. 74 note's mama 'of me, by me' agrees with the corrected gloss. Nothing else to change.
+
+### Count
+major 6 · minor 11 · style 0 (17 changes; 8 findings refused)

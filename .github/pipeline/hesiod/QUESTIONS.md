@@ -65,3 +65,9 @@ The digital text has καλλιπαρήῳ at 929f (iota subscript dropped; κα
 
 ## 2026-12-10 (ninth firing) · hesiod-010 — ὑπερήνωρ "overbearing"
 ὑπερήνωρ (Pelias, Th. 995) is "overbearing", as the Iliad and Odyssey tables give ὑπερηνορέων; hesiod-002 also gives ὑπερήφανος "overbearing". The collision predates this part. Decided meanwhile: kept. Owner to say if one of them should change.
+
+## 2026-12-10 (thirteenth firing) · hesiod-014 — no mark after φερβέμεν at WD 377
+The digital text prints φερβέμεν ὣς γὰρ with no mark although a new clause begins at ὣς. README rule 5 needs evidence that the printed 1914 page has a mark; the run could not see the print, so nothing was added and the unit (376–377) ends at the full stop as printed. Decided meanwhile: kept as printed. Owner to say if the print has a mark there.
+
+## 2026-12-10 (thirteenth firing) · hesiod-014 — αἴθοπα λιμόν "fire-faced hunger" (WD 363)
+The house table gives αἶθοψ `i` "that has the look of fire" (of wine and bronze), which does not make sense of hunger; this part gives "fire-faced hunger" in both layers, and the note says why. Decided meanwhile: kept. Owner to say if the table rendering should be forced.

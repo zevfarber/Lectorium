@@ -23,7 +23,7 @@
 | kalpasutra-018 | Mahāvīra's community, his nirvāṇa, and the conception of Pārśva | Jacobi pp. 66–67 | published |
 | kalpasutra-019 | Pārśva: birth, renunciation, omniscience and his community | Jacobi pp. 68–69 | published |
 | kalpasutra-020 | Pārśva's nirvāṇa; Ariṣṭanemi: conception, birth, renunciation, omniscience and his community | Jacobi pp. 70–71 | published |
-| kalpasutra-021 |  | Jacobi pp. 72–73 | todo |
+| kalpasutra-021 | Ariṣṭanemi’s nirvāṇa; the intervals of the Jinas back to Ajita; Ṛṣabha’s descent | Jacobi pp. 72–73 | established |
 | kalpasutra-022 |  | Jacobi pp. 74–75 | todo |
 | kalpasutra-023 |  | Jacobi pp. 76–77 | todo |
 | kalpasutra-024 |  | Jacobi pp. 78–79 | todo |

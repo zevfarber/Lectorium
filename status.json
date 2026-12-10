@@ -183,7 +183,7 @@
 ]
 },
 "Ancient Greek": {
-"texts": 688,
+"texts": 690,
 "clips": 9660,
 "checked": 0,
 "flagged": 0,
@@ -217,12 +217,12 @@
 ]
 },
 "Arabic": {
-"texts": 346,
-"clips": 20536,
-"checked": 20536,
+"texts": 349,
+"clips": 20624,
+"checked": 20624,
 "flagged": 90,
-"texts_done": 342,
-"texts_clean": 274,
+"texts_done": 344,
+"texts_clean": 276,
 "groups": [
 "listened",
 "no-audio"
@@ -12522,6 +12522,18 @@
 "group": "no-audio"
 },
 {
+"id": "hesiod-015",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-016",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "meditations-001",
 "language": "Ancient Greek",
 "clips": 0,
@@ -16851,6 +16863,36 @@
 "broken": 0,
 "worst": 0.154,
 "mean": 0.012,
+"done": true
+},
+{
+"id": "nights-346",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-347",
+"language": "Arabic",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 0,
+"broken": 0,
+"worst": 0.097,
+"mean": 0.016,
+"done": true
+},
+{
+"id": "nights-348",
+"language": "Arabic",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 0,
+"broken": 0,
+"worst": 0.111,
+"mean": 0.018,
 "done": true
 },
 {

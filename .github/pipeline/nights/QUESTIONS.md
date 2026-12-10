@@ -3279,3 +3279,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emended: P1211L10 ان شاء لله→الله (alif of the divine name dropped).
 - Kept as printed, read by sense and noted: P1212L10 ملكان (malikan, the tanwīn written as a nūn; singular verb, so not the dual); run-together اريدان, اخلوبها (an akhluwa bihā), لابدّ, احدان; شياً with the print's tanwīn; بقى, هى, يسألنى, المهدى with final ى; ابن/بن as printed. الخلافة at P1211L05 read as standing for Ibrāhīm himself (once proclaimed caliph).
 - Process note: drafting slice 2 rewrote 24 existing shared-glossary keys instead of appending; the review caught it, and the existing entries were kept (9 extended with an "Also (Night 347)" sense). Nothing waits on the owner.
+
+## Night 348 (P1212L15–P1214L08, published 2026-12-10, unattended)
+- Library label: `Night 348 · The Woman Who Gave Alms to the Beggar ends / The Devout Man of the Children of Israel begins`. The new tale opens at P1213L21 with ومما يحكى on its own line (h unit); named from the running head of printed p. 304, حكاية الرجل العابد في بني اسرائيل. The English name is ours, and the owner may prefer another.
+- Emended: P1212L15 فما→فلما (lām dropped from the night formula); P1214L04 استقبلي→استقبلني (nūn dropped; istaqbalanī, 'met me').
+- Kept as printed, read by sense and noted: P1213L11 طَأْطأْتْ with the print's sukūns (ṭaʾṭaʾt, 'she bent down'); P1213L18 run-together سببالقطع (read sababan li-qaṭʿi); P1214L01 قطناو ما and P1214L07 مرّبه spaced as printed; وقد ولدت غلاما read as part of the co-wives' letter (note gives both readings); تزوّج بها beside فتزوّجها; نظر with a direct object; فدعَوا read as dual; الي, فاحمدى, فى with the print's ى; الثامنه with ه. Nothing waits on the owner.

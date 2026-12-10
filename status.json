@@ -92,11 +92,11 @@
 ]
 },
 "Sanskrit": {
-"texts": 146,
-"clips": 1391,
-"checked": 1391,
-"flagged": 603,
-"texts_done": 45,
+"texts": 147,
+"clips": 1459,
+"checked": 1459,
+"flagged": 634,
+"texts_done": 46,
 "texts_clean": 0,
 "groups": [
 "listened",
@@ -104,7 +104,7 @@
 ]
 },
 "Prakrit": {
-"texts": 19,
+"texts": 21,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -183,7 +183,7 @@
 ]
 },
 "Ancient Greek": {
-"texts": 684,
+"texts": 688,
 "clips": 9660,
 "checked": 0,
 "flagged": 0,
@@ -217,12 +217,12 @@
 ]
 },
 "Arabic": {
-"texts": 340,
-"clips": 20300,
-"checked": 20272,
-"flagged": 86,
-"texts_done": 335,
-"texts_clean": 271,
+"texts": 346,
+"clips": 20536,
+"checked": 20536,
+"flagged": 90,
+"texts_done": 342,
+"texts_clean": 274,
 "groups": [
 "listened",
 "no-audio"
@@ -296,7 +296,7 @@
 ]
 },
 "Pali": {
-"texts": 3,
+"texts": 5,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -309,12 +309,12 @@
 "Russian": {
 "texts": 43,
 "clips": 26,
-"checked": 0,
+"checked": 26,
 "flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
+"texts_done": 1,
+"texts_clean": 1,
 "groups": [
-"no-listener",
+"listened",
 "no-audio"
 ]
 },
@@ -3547,6 +3547,18 @@
 },
 {
 "id": "kalpasutra-019",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-020",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-021",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -12486,6 +12498,30 @@
 "group": "no-audio"
 },
 {
+"id": "hesiod-011",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-012",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-013",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "hesiod-014",
+"language": "Ancient Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "meditations-001",
 "language": "Ancient Greek",
 "clips": 0,
@@ -16738,12 +16774,84 @@
 "language": "Arabic",
 "clips": 28,
 "group": "listened",
-"checked": 0,
+"checked": 28,
+"flagged": 1,
+"broken": 0,
+"worst": 0.188,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-340",
+"language": "Arabic",
+"clips": 35,
+"group": "listened",
+"checked": 35,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.039,
+"mean": 0.006,
+"done": true
+},
+{
+"id": "nights-341",
+"language": "Arabic",
+"clips": 54,
+"group": "listened",
+"checked": 54,
+"flagged": 0,
+"broken": 0,
+"worst": 0.071,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-342",
+"language": "Arabic",
+"clips": 27,
+"group": "listened",
+"checked": 27,
+"flagged": 0,
+"broken": 0,
+"worst": 0.028,
+"mean": 0.004,
+"done": true
+},
+{
+"id": "nights-343",
+"language": "Arabic",
+"clips": 35,
+"group": "listened",
+"checked": 35,
+"flagged": 1,
+"broken": 0,
+"worst": 0.231,
+"mean": 0.026,
+"done": true
+},
+{
+"id": "nights-344",
+"language": "Arabic",
+"clips": 45,
+"group": "listened",
+"checked": 45,
+"flagged": 1,
+"broken": 0,
+"worst": 0.333,
+"mean": 0.02,
+"done": true
+},
+{
+"id": "nights-345",
+"language": "Arabic",
+"clips": 40,
+"group": "listened",
+"checked": 40,
+"flagged": 1,
+"broken": 0,
+"worst": 0.154,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "mabinogi-001",
@@ -21528,6 +21636,18 @@
 "group": "no-audio"
 },
 {
+"id": "dhammapada-004",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-005",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "shiva-purana-001",
 "language": "Sanskrit",
 "clips": 49,
@@ -21606,10 +21726,28 @@
 "group": "no-audio"
 },
 {
+"id": "shiva-purana-013",
+"language": "Sanskrit",
+"clips": 68,
+"group": "listened",
+"checked": 68,
+"flagged": 31,
+"broken": 0,
+"worst": 0.364,
+"mean": 0.153,
+"done": true
+},
+{
 "id": "kolobok",
 "language": "Russian",
 "clips": 26,
-"group": "no-listener"
+"group": "listened",
+"checked": 26,
+"flagged": 0,
+"broken": 0,
+"worst": 0.07,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "adapa-01",

@@ -298,7 +298,8 @@ def assemble(p, units, gloss):
              'work': WORK_DEV, 'workEn': WORK_EN, 'part': part,
              'language': 'Sanskrit', 'langCode': None, 'script': 'devanagari', 'numbering': 'stanza',
              'source': R.work_cfg('shiva-purana')['sourceStatement'].format(
-                 where=_where(p), ch=p['chapter'], leaves=e['leaves']),
+                 where=_where(p), ch=p['chapter'], leaves=e['leaves'])
+                 + ((' ' + p['sourceNote']) if p.get('sourceNote') else ''),
              'sentences': sentences, 'glossary': glossary}
     if (units.get('about') or '').strip():
         story['about'] = units['about'].strip()

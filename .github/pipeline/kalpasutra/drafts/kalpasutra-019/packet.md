@@ -1,7 +1,7 @@
 # Draft packet — kalpasutra-019: Pārśva: birth, renunciation, omniscience and his community (Jacobi pp. 68–69)
 
 Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.
-112 novel forms (novel-forms.json), 156 known (known-forms.json — reuse their glosses).
+71 novel forms (novel-forms.json), 192 known (known-forms.json — reuse their glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

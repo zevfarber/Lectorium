@@ -29,6 +29,26 @@ OFFSET = 16                                   # PDF page = printed page + 16
 DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jinas'),
        'sthaviravali': ('थेरावली', 'Therāvalī', 'The List of the Elders'),
        'samacari': ('सामायारी', 'Sāmāyārī', 'Rules for the Rainy Season')}
+# Jacobi's own abbreviations, kept as printed (his note to §§163–165: he follows the manuscripts in not writing out
+# the recurring words). Each printed group is one word: Devanagari initials with the abbreviation sign ॰, glossed
+# and spoken as the words it stands for (2026-12-10, first in kalpasutra-019 §§163–167).
+ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā'}
+ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
+                'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
+                's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")'}
+
+
+def is_abbr(core):
+    return core in ABBR
+
+
+def dev_of(core):
+    """Devanagari of a word core: an abbreviation is its initials, each with the abbreviation sign ॰."""
+    if core in ABBR:
+        return ''.join(('अ' if x[0] == 'a' else 'उ' if x[0] == 'u' else K.to_dev(x[0] + 'a')) + '॰' for x in core.split())
+    return K.to_dev(core)
+
+
 IAST_OK = re.compile(r"^[a-zA-ZāīūṛṝḷṃṇṭḍṅñśṣĀĪŪṚṆṬḌŚṢ’‘\-\[\]().,;:|?!0-9 \n“”\"']+$")
 
 
@@ -96,7 +116,7 @@ def check_established(p):
             if re.fullmatch(r'[0-9]+', tok['core']):
                 continue
             try:
-                K.to_dev(tok['core'])
+                dev_of(tok['core'])
             except ValueError as ex:
                 errs.append(f'block {n}: {ex}')
         sec = str(b.get('sec', ''))
@@ -122,6 +142,13 @@ def words_of(t):
     out, depth = [], 0
     for li, line in enumerate(t.split('\n')):
         toks = line.split()
+        for ab in sorted(ABBR, key=len, reverse=True):        # an abbreviation group is one token
+            n_ = len(ab.split())
+            j = 0
+            while j + n_ <= len(toks):
+                if ' '.join(toks[j:j + n_]) == ab:
+                    toks[j:j + n_] = [ab.replace(' ', '\u00a0')]
+                j += 1
         k = 0
         while k < len(toks):
             raw = toks[k]
@@ -145,6 +172,10 @@ def words_of(t):
                 if raw.endswith('’') and depth > 0:
                     depth -= 1
             k += 1
+            if '\u00a0' in raw or raw in ABBR:
+                core = raw.replace('\u00a0', ' ')
+                out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True})
+                continue
             if re.fullmatch(r'[|.,;:?!\]]+', raw) and out:
                 out[-1]['raw'] += ' ' + raw
                 out[-1]['trail'] += ' ' + raw
@@ -165,7 +196,7 @@ def forms(p):
     for b in established(p)['blocks']:
         for w in words_of(b['t']):
             c = w['core'].lower()
-            if not c or c in seen or re.fullmatch(r'[0-9]+', c):
+            if not c or c in seen or re.fullmatch(r'[0-9]+', c) or w.get('abbr'):
                 continue
             seen.add(c)
             if c in db:
@@ -291,7 +322,17 @@ def assemble(p, units, gloss):
         for k, w in enumerate(got):
             c = w['core']
             br = k > 0 and w['line'] != got[k - 1]['line']
-            if re.fullmatch(r'[0-9]+', c):
+            if w.get('abbr'):
+                dev = dev_of(c)
+                exp = ABBR[c]
+                note = (f'not a word: Jacobi’s abbreviation (as in the manuscripts) of “{exp}”, '
+                        f'{ABBR_MEANING[c]}; said in full')
+                morph = [{'lemma': exp, 'gloss': note, 'g': [0]}]
+                for part in K.WORD_DEV.findall(dev):     # the reader's word pattern stops at ॰: key each initial
+                    if part in glossary and exp not in glossary[part]:
+                        glossary[part] += ' · (with ॰) ' + c + ' = ' + exp
+                    glossary.setdefault(part, c + ' — abbreviation of ' + exp + ' (' + ABBR_MEANING[c] + ')')
+            elif re.fullmatch(r'[0-9]+', c):
                 dev = c.translate(str.maketrans('0123456789', '०१२३४५६७८९'))
                 morph = [{'lemma': c, 'gloss': 'repeat the word before (the manuscripts’ sign that it is said twice)', 'g': [0]}]
             else:
@@ -308,11 +349,13 @@ def assemble(p, units, gloss):
             glyphs = ([{'s': w['lead'], 'tr': ' ', 'role': 'punct'}] if w['lead'] else []) + [{'s': dev, 'tr': c}] + \
                      ([{'s': dtrail, 'tr': ' ', 'role': 'punct'}] if dtrail else [])
             ent = {'reading': c, 'glyphs': glyphs, 'morph': morph}
+            if w.get('abbr'):
+                ent['say'] = ABBR[c]
             if br:
                 ent['br'] = True
             words.append(ent)
             t_parts.append(('\n' if br else ' ') + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
-            tr_parts.append(('\n' if br else ' ') + w['raw'])
+            tr_parts.append(('\n' if br else ' ') + ('⟨' + ABBR[c] + '⟩' if w.get('abbr') else w['raw']))
         s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
         for f in ('i', 'n'):
             if (u.get(f) or '').strip():
@@ -374,7 +417,7 @@ def validate(p, story):
             if not w.get('morph'):
                 errs.append(f'unit {k}: {w["reading"]} has no gloss')
             core = next(g for g in w['glyphs'] if g.get('role') != 'punct')
-            if not re.fullmatch(r'[0-9]+', w['reading']) and K.to_dev(w['reading']) != core['s']:
+            if not re.fullmatch(r'[0-9]+', w['reading']) and dev_of(w['reading']) != core['s']:
                 errs.append(f'unit {k}: Devanagari of {w["reading"]} does not re-derive')
             if re.fullmatch(r'[0-9]+(?:ttā)?', w['reading']) and not w.get('say'):
                 errs.append(f'unit {k}: the figure {w["reading"]} has no spoken form; say in the note what it stands '

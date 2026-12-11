@@ -10,7 +10,7 @@
 | dhammapada-004 | Flowers | Dhp 44–59 | published |
 | dhammapada-005 | The Fool | Dhp 60–75 | published |
 | dhammapada-006 | The Wise | Dhp 76–89 | published |
-| dhammapada-007 | The Worthy One | Dhp 90–99 | todo |
+| dhammapada-007 | The Worthy One | Dhp 90–99 | established |
 | dhammapada-008 | The Thousands | Dhp 100–115 | todo |
 | dhammapada-009 | Evil | Dhp 116–128 | todo |
 | dhammapada-010 | The Rod | Dhp 129–145 | todo |

@@ -3289,3 +3289,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 349 · The Devout Man of the Children of Israel ends / Abū Ḥassān al-Ziyādī and the Man from Khurāsān begins`. The new tale opens at P1215L08 (ومما يحكى, h unit); named from the running head of printed p. 306, حكاية ابي حسان الزيادي مع الرجل الخراساني. The English name is ours.
 - Emended: P1214L20 المؤلؤة→اللؤلؤة; P1215L02 فجاءة→فجاءه, P1215L04 شطرة→شطره, P1215L05 وخذة→وخذه (ة for ه, as in earlier nights); P1215L09 انا→ان (ومما يحكى انّ ابا حسان); P1215L13 خراسالي→خراساني (the running head has الخراساني).
 - Kept as printed, read by sense and noted: P1215L12 حاجيا (read ḥājiyan, 'a pilgrim'; doubtful); P1214L15 يشاء الله … لنا برزقنا (compressed 'wills to bring us our provision'); P1214L21 كثير مني مالا (as comparative); run-together مرّبه, فحملواله, اباحسان, واريدان, قدمُتُّ; تعالي, فهى with ى. Nothing waits on the owner.
+
+## Night 350 (P1216L01–P1217L19, published 2026-12-11, unattended)
+- Library label: `Night 350 · Abū Ḥassān al-Ziyādī and the Man from Khurāsān, continued`.
+- Emended: P1216L11 جرز→حرز (ḥirz, 'a safe place'; ج for ح); P1216L13 لتاخذة→لتاخذه (ة for ه); P1216L18 ابن→اين (la adrī ayna adhhabu); P1217L10 ازيادى→الزيادى (lām dropped). The transcription had flagged جرز, ابن and ازيادى as printed.
+- Kept as printed, read by sense and noted: P1217L08–09 the dream sequence, where one visit is reported only as فاتاني ولم اعرفك (no command, no waking) — possibly a slip of the print; read as it stands the Prophet comes four times. P1217L13 ثلٰثين آلاف (for thalāthīna alfa); P1217L18 اصدقتني for صدقتني; run-together يردّلي, فماتجاسرتُ; الزيادى, فى with ى.
+- Glossary: the existing entry وَيْحَكَ was romanised "waylaka"; corrected to wayḥaka (reproach or pity). Nothing waits on the owner.

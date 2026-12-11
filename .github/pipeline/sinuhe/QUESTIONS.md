@@ -41,3 +41,10 @@ Decided meanwhile: established as above; the next firing drafts sinuhe-01.
 - Glosser on Sonnet: pass 2 found 12 outright errors in 184 entries (wrong meanings or grammar). Per the Models rule it stays on Sonnet for now with a full second-pass check; if the next part is as bad, the glosser moves to the strongest model.
 - The established file's "skipped" field (sinuhe-01) holds manuscript notes, not omissions; hooks.py now prints them as such in the packet.
 Decided meanwhile: published as above.
+
+## 2026-12-11 · sinuhe-02 established (pinned) — points for the drafter and the owner
+- nswt and bity are kept as two words here (both readers so read them); sinuhe-01 joined them. The drafter may unit them together; the signs are unaffected.
+- p. 8 fn 8: the S29 of ḥꜥw.s is supplied from PR (PB l. 66 omits it); kept under PB with an "unsure" note, as sinuhe-01 did for supplied words. p. 5 fn 4: the G43 A1 of mꜣꜣ.wi is not in PB. p. 6 fn 3: the .f of pfs.f is supplied by Maspero.
+- Least certain readings: the small dark ovoid before the ba-birds (p. 8 l. 9, coded Z8; the Glossaire's baiou prints it too); the raised-wing bird of zââou (p. 8 l. 7, G47 approx); the arm-like sign after ꜣd (p. 7 l. 1, D40 approx); the blade under N35 in nmiw / nmi (T34); the spiral sign in ꜣs.n.s (p. 5 l. 6).
+- Maspero reads the word usually ḫꜣst on p. 7 l. 4 as "sait, samît" (montagne, pays étrangers); the note should say so.
+Decided meanwhile: established as above; the next firing drafts sinuhe-02.

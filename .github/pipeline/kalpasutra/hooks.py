@@ -34,7 +34,8 @@ DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jin
 # and spoken as the words it stands for (2026-12-10, first in kalpasutra-019 §§163–167).
 ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā',
         'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā',   # 020: a. p., ṇ. A., h.
-        'd. y. v. s. a. a. s. k. g.': 'dasamassa ya vāsa-sayassa ayaṃ asīime saṃvacchare kāle gacchai'}   # 021
+        'd. y. v. s. a. a. s. k. g.': 'dasamassa ya vāsa-sayassa ayaṃ asīime saṃvacchare kāle gacchai',   # 021
+        'ṇ. a. K.': 'ṇaṃ arahao Kosaliyassa'}   # 022
 ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
                 'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
                 's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")',
@@ -42,7 +43,8 @@ ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particl
                 'ṇ. A.': 'of Ariṣṭanemi (the emphatic particle ṇaṃ, then the genitive singular of the name)',
                 'h.': 'was, there were (3rd singular past of hu-, "be")',
                 'd. y. v. s. a. a. s. k. g.': 'and of the tenth century this is the eightieth year: time is passing '
-                                              '(the closing formula of §§183–185, written there in full)'}
+                                              '(the closing formula of §§183–185, written there in full)',
+                'ṇ. a. K.': 'of the Arhat of Kosala (the emphatic particle ṇaṃ, then genitive singular; written out in §§213–214)'}
 
 
 def is_abbr(core):
@@ -149,12 +151,20 @@ def words_of(t):
     out, depth = [], 0
     for li, line in enumerate(t.split('\n')):
         toks = line.split()
+        # 'ajjiyā-s. h.' (022 §§215–218): an abbreviation hyphen-joined to the noun before it -> 'ajjiyā-' + 's. h.'
+        j = 0
+        while j < len(toks):
+            m_ = re.fullmatch(r'(.+-)(s\.)', toks[j])
+            if m_ and j + 1 < len(toks) and toks[j + 1] == 'h.':
+                toks[j:j + 1] = [m_.group(1), '\u2060' + m_.group(2)]
+            j += 1
         for ab in sorted(ABBR, key=len, reverse=True):        # an abbreviation group is one token
             n_ = len(ab.split())
             j = 0
             while j + n_ <= len(toks):
-                if ' '.join(toks[j:j + n_]) == ab:
-                    toks[j:j + n_] = [ab.replace(' ', '\u00a0')]
+                glue = toks[j].startswith('\u2060')
+                if ' '.join(toks[j:j + n_]).lstrip('\u2060') == ab:
+                    toks[j:j + n_] = [('\u2060' if glue else '') + ab.replace(' ', '\u00a0')]
                 j += 1
         k = 0
         while k < len(toks):
@@ -179,9 +189,10 @@ def words_of(t):
                 if raw.endswith('’') and depth > 0:
                     depth -= 1
             k += 1
-            if '\u00a0' in raw or raw in ABBR:
-                core = raw.replace('\u00a0', ' ')
-                out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True})
+            if '\u00a0' in raw or raw.lstrip('\u2060') in ABBR:
+                core = raw.replace('\u00a0', ' ').lstrip('\u2060')
+                out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True,
+                            'glue': raw.startswith('\u2060')})
                 continue
             if re.fullmatch(r'[|.,;:?!\]]+', raw) and out:
                 out[-1]['raw'] += ' ' + raw
@@ -361,8 +372,9 @@ def assemble(p, units, gloss):
             if br:
                 ent['br'] = True
             words.append(ent)
-            t_parts.append(('\n' if br else ' ') + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
-            tr_parts.append(('\n' if br else ' ') + ('⟨' + ABBR[c] + '⟩' if w.get('abbr') else w['raw']))
+            sep = '\n' if br else '' if w.get('glue') else ' '
+            t_parts.append(sep + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
+            tr_parts.append(sep + ('⟨' + ABBR[c] + '⟩' if w.get('abbr') else w['raw']))
         s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
         for f in ('i', 'n'):
             if (u.get(f) or '').strip():

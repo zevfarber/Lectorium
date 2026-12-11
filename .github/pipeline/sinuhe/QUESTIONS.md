@@ -48,3 +48,11 @@ Decided meanwhile: published as above.
 - Least certain readings: the small dark ovoid before the ba-birds (p. 8 l. 9, coded Z8; the Glossaire's baiou prints it too); the raised-wing bird of zââou (p. 8 l. 7, G47 approx); the arm-like sign after ꜣd (p. 7 l. 1, D40 approx); the blade under N35 in nmiw / nmi (T34); the spiral sign in ꜣs.n.s (p. 5 l. 6).
 - Maspero reads the word usually ḫꜣst on p. 7 l. 4 as "sait, samît" (montagne, pays étrangers); the note should say so.
 Decided meanwhile: established as above; the next firing drafts sinuhe-02.
+
+## 2026-12-11 · sinuhe-02 published — points for the owner
+- ṯnw vs Retenu (p. 6): the print writes the land without r; Maspero reads "Tonou". Kept as ṯnw "Tjenu (?)", the note and glossary say it may be the land elsewhere called Retenu. Not corrected under rule 5b because the sense does not force it. Owner may rule.
+- Amunenshi's name is read ꜥmw-nnši (the signs begin with D36), not Imw-nnši as conventions first said; conventions updated.
+- Speaker change around w156–169 (the king "has gone to the horizon…"): taken as Sinuhe's reply (it repeats the question's ḫprt), with Amunenshi still speaking given as the alternative in the note.
+- Least certain passage: unit 56 (ꜥḥꜣ·f ḫmt rn·f pḥwy n sꜣi·n·f n spyt), rendered after Maspero with (?); the t of the participle ḫmt is unexplained.
+- Glosser on Sonnet: pass 2 again found 15 outright errors in 147 entries (5 major) and 8 missing broadenings, after 12 in sinuhe-01. Per the Models rule ("if a Sonnet role keeps producing errors that the review has to catch, move that role back"), from sinuhe-03 the glosser runs on the strongest model.
+Decided meanwhile: published as above.

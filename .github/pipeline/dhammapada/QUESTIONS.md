@@ -19,3 +19,10 @@ Notes in 004–005 attribute senses to the commentary (v. 72: ñatta 'knowledge 
 attributions and marked uncertain. The 1855 commentary excerpts exist only as page images, not text, so the reviewer
 cannot check them. Decided meanwhile: kept as attributions. Zev: extract Fausbøll's 1855 commentary excerpts as text
 so later parts can check such claims?
+
+## 2026-12-11 · dhammapada-007 · v. 97, the riddle verse
+Every word of v. 97 has a surface sense (faithless, ungrateful, house-breaker, who has destroyed his chances, who has
+vomited hope) and an intended one (needs no faith, knows the unmade, has cut the link to rebirth, has left no opening,
+has spat out longing). Decided meanwhile: l keeps the surface sense word for word, i gives the intended sense, and the
+note sets the two side by side (the intended sense attributed to the commentary, unchecked). This departs from the
+usual l/i split, where i is only a smoother l. Zev: keep, or put the intended sense in l as well?

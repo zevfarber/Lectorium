@@ -46,3 +46,49 @@ The verse is a deliberate double entendre: the same words are a scoundrel's desc
 - v. 98 l "[is]" for the verbless accusative taṃ bhūmiṃ rāmaṇeyyakaṃ: the note explains the case; forcing "that ground delightful" into l adds nothing. Kept.
 - about: accurate and within the two-or-three sentence brief. Kept.
 - Note lengths: all under ~1500 after edits; no cuts needed.
+
+## Pass 2
+
+Both files edited by script (ensure_ascii=False, indent 1 kept). Checked after: both parse; gloss.json keys = novel-forms.json (79), no extras, no __broaden__ (all 24 known forms checked against this part's uses: na, te, va, hitvā, yesaṃ, n’ atthi, ye, ca, yassa, tesaṃ, yathā, tassa (gen. v. 96, dat. v. 94, gen. v. 93), rahado, hoti, vācā, yo, naro, sa, ve, gāme, vā (vā … yadi vā), thale, yattha, taṃ (acc. sg. fem. with bhūmiṃ, covered by "acc. sg.") — all covered); t equals the packet blocks in all 11 units; l/i line counts equal t; all notes ≤ 1484 chars.
+
+### gloss.json
+- nikete · lemma · major · invented headword "nikesa/niketa" · "niketa (Skt niketa)"; gloss "dwelling, abode, home"
+- suññato · gloss · major · self-contradictory ("-to form: nom. sg. masc. … 'by way of emptiness'") · now "suññato, 'as empty, by way of emptiness' (adverb in -to, Skt -tas); also taken as nom. sg. masc. of suññata, 'empty'" (both analyses, general to the form; units note aligned, below)
+- sandhicchedo · lemma · minor · "ccheda" is not a headword · "cheda (Skt cheda)", gloss notes ch doubled to cch at the join
+- akataññū · lemma/gloss · minor · "ññū (Skt jña)" and "a (Skt a)" not dictionary forms · "-ññū (Skt -jña)", "a- (Skt a-)"; last entry gives both cuts (a-kataññū 'ungrateful' / akata-ññū 'knower of the unmade'), as the units note does
+- okam okaṃ · lemma/gloss · minor · Skt cognate given as "oka" (Skt okas, as published okamokata has it); "okam = sandhi form" vague · "oka (Skt okas)" both; first "ṃ printed m before the vowel", second "the word doubled: 'home after home'"; "home" (house rendering) first
+- gataddhino · gloss · minor · "gen. sg. masc." hung on addhan (whose gen. is addhuno); gata glossed "one who has gone" · gata "(past part.; in compound)"; addhan "(with -in: gataddhin, 'one whose road is gone' …; gen./dat. sg. masc.)"
+- durannayā, durannayaṃ · lemma · minor · no analysis/cognate · "durannaya (dur + anvaya; Skt duranvaya)"; durannayaṃ "nom./acc. sg. neut."
+- uyyuñjanti · gloss · minor · only "exert themselves", the sense units notes as reported-commentary, while l/i use "set out" · "set out, go forth; exert themselves, strive"; lemma "(ud + yuñjati)"
+- satīmanto · lemma/gloss · minor · Skt "smṛtimant" (Skt stem -mat); metrical ī not noted · "Skt smṛtimat"; "ī long for the metre"
+- sabbadhī · lemma/gloss · minor · metrical ī not noted (units notes it) · "sabbadhi (sabba + -dhi)", "(adv.; ī long for the metre)"; no Skt cognate given (not sure of one)
+- pihayanti · lemma · minor · lemma piheti for a form of the by-form pihayati · "pihayati / piheti (Skt spṛhayati)"; "takes the dat./gen." (as the units note); "admire" dropped
+- tādino, tādi · gloss · minor · "steadfast" not the word's sense, and not the house "such a one"; tādino also nom. pl.; tādi's short ī not explained · "such, of that kind; such a one, one who is thus"; tādino "(gen./dat. sg. masc.; nom. pl. masc.)"; tādi "(nom. sg. masc., tādī with the ī shortened)"
+- rāmaṇeyyakaṃ · lemma/gloss · minor · Skt "ramaṇīyaka" (not the vṛddhi form; unsure of the exact Skt) and label pinned to bhūmiṃ ("acc. sg. fem.") · "rāmaṇeyyaka (rāmaṇeyya + -ka; cf. ramaṇīya)"; "(acc. sg. masc./fem.; nom./acc. sg. neut.)"
+- kamma · gloss · minor · labelled nom. sg. neut. without noting the missing ṃ · "(for kammaṃ, nom./acc. sg. neut., printed without its ṃ)"
+- saṃsārā · gloss · minor · form is also abl. sg.; general to the form · "(nom. pl. masc.; also abl. sg.)", house "the round of rebirth, wandering-on"
+- santaṃ, santā · lemma/gloss · minor · not general to the form (santaṃ also acc. sg. masc., santā also nom. pl. masc.); lemma did not say which santa (published santassa distinguishes) · "santa (past part. of sammati; Skt śānta)"; labels widened
+- visokassa, vippamuttassa, sabbaganthappahīnassa, pahīnamānassa, anāsavassa, sammadaññāvimuttassa, upasantassa · gloss · style · "gen. sg." where the units notes say genitive/dative (with vijjati, pihayanti) · "gen./dat. sg. masc."; compounds' sense stated in the last member (pahīnamāna, sabbaganthappahīna); vi+pa+mutta, an-+āsava in lemmas
+- yassāsavā, yass’ indriyāni, devāpi, hatāvakāso, vantāso, yadivāraññe, indakhīlūpamo, subbato · gloss · style · sandhi at the joins (a + ā → ā, elided a, v → bb) not stated, though the units notes state them · added
+- pallalaṃ, manaṃ, kāmagavesino · gloss · style · labels narrower than the form · nom./acc. sg. neut.; mana a by-form of mano; kāmagavesino also gen./dat. sg.
+- vimokho · gloss · style · single-k form under lemma vimokkha unexplained · "(vimokha, a by-form of vimokkha)"
+- pariññātabhojanā · gloss · style · "those who have comprehended food" · "'whose food is fully understood'" (as units)
+- assaddho · gloss · style · only the surface sense; the form carries v. 97's second reading · "without faith, faithless; not taking things on trust"; lemma a- + saddha
+- arahanto, arahantavaggo · gloss · style · "worthy one" · "the Worthy One" (house)
+
+### units.json
+- unit 3 (v. 92) · n · minor · "the -to of suññato is not the ablative ending; suññata … agrees" stated one analysis as fact · now "suññato is either the adverb in -to, 'as empty, by way of emptiness', or a nominative of suññata, 'empty', agreeing with vimokho as animitto does; the sense hardly changes." (cut "English 'whose' covers both." to keep the note under 1500)
+- unit 10 (v. 99) · n · minor · the ram- word play listed without ramanti (v. 91) · added "and ramanti in v. 91"
+- unit 2 (v. 91) · i · style · line 2 ("like swans that leave the pond behind, they leave home after home") matched a familiar English rendering nearly word for word · rebuilt from the absolutive and verb: "like swans that have left the pond, they abandon home after home."
+
+Totals: 2 major, 16 minor, 8 style (gloss: 2 major, 14 minor, 7 style; units: 2 minor, 1 style). Counted per line above; grouped lines cover several forms.
+
+### Refused
+- Making suññato only adverbial ("not a nominative"): the parallel suññato animitto ca … vimokho and the later list of the three vimokkhas (animitto, appaṇihito beside it) make the nominative reading of suññata at least as natural; the adverbial -to ('as empty') is equally possible. Both given, gloss and note; l "empty" serves both.
+- no "(Skt no)": Skt no (na + u) exists; kept.
+- porisa "(= purisa; Skt puruṣa)": the note and gloss agree; kept.
+- vijjati "passive of vid": fair (Skt vidyate); kept.
+- v. 91 l "like-swans" glued: published parts both glue (as-the-wheel) and separate va; harmless; kept.
+- v. 93, 96, 99 i resemble common renderings only where the grammar forces the words (his track is hard to trace; calm is his mind; delightful are the forests); each follows the Pali order and wording; kept (v. 99 already rebuilt in pass 1).
+- v. 95 saṃsārā as abl. sg. in the note: na bhavanti needs a plural subject; the note's nominative is right for the line, the gloss lists abl. sg. only as general to the form.
+- Units notes, labels and commentary wording otherwise re-checked (all commentary claims marked "reported"/"unchecked"); pass 1's v. 97 split (surface in l, intended sense in i) stands.

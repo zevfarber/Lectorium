@@ -2,7 +2,7 @@
 
 Maspero 1908, continuous text, printed pp. 4–8 (PDF pages 72–76 of source/raw/maspero1908.pdf; PDF page = printed page + 68).
 
-Start: right after the end of sinuhe-01 — but that part has no established file yet. Stop: release the claim and write this to QUESTIONS.md (parts must be established in order).
+Start: right after the last word established by sinuhe-01: its end is p. 4 (PB), line 5, last word “ameniti” (ḏꜣ.n.i m wsḫt nn ḥmw.s m ṯꜣw n imntt — 'je passai dans un chaland sans gouvernail, par le vent de l'Ouest'; the next sentence (sš.n.i ḥr iꜣbtt ...) runs onto p.5).
 End: at the verse-point (Maspero's small dot above the line, the scribe's red verse-point) that ends a sentence on your last page. Never stop inside a sentence. Read on to the next page as far as that needs.
 The page ranges in parts.json are a first pass: the page itself decides. Record the pages you really used.
 

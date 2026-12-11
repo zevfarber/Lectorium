@@ -824,7 +824,7 @@
  "subhāvitaṃ": [
   {
    "lemma": "subhāvita (Skt subhāvita)",
-   "gloss": "well developed, well cultivated (acc. sg. neut.)"
+   "gloss": "well developed, well cultivated (acc. sg. neut.) · nom. sg. neut."
   }
  ],
  "idha": [
@@ -1592,7 +1592,7 @@
  "sukhaṃ": [
   {
    "lemma": "sukha (Skt sukha)",
-   "gloss": "happiness, ease, pleasure (acc. sg. neut.)"
+   "gloss": "happiness, ease, pleasure (acc. sg. neut.) · used as an adverb: happily, at ease (acc. sg. neut.)"
   }
  ],
  "pamādaṃ": [
@@ -3634,7 +3634,7 @@
  "dhammaṃ": [
   {
    "lemma": "dhamma (Skt dharma)",
-   "gloss": "teaching, the Buddha's teaching; law, nature (acc. sg. masc.)"
+   "gloss": "teaching, the Buddha's teaching; law, nature (acc. sg. masc.) · a quality or state, a way of being"
   }
  ],
  "vijānāti": [
@@ -4305,6 +4305,822 @@
   {
    "lemma": "pañcama (Skt pañcama)",
    "gloss": "fifth (nom. sg. masc.)"
+  }
+ ],
+ "nidhīnaṃ": [
+  {
+   "lemma": "nidhi (Skt nidhi)",
+   "gloss": "hidden store, treasure (gen. pl. masc.)"
+  }
+ ],
+ "pavattāraṃ": [
+  {
+   "lemma": "pavattar (Skt pravartṛ)",
+   "gloss": "one who brings forward, sets going, points out (agent noun of pavatteti; acc. sg. masc.)"
+  }
+ ],
+ "passe": [
+  {
+   "lemma": "passati (Skt paśyati)",
+   "gloss": "sees (opt. 3 sg., -e for -eyya: 'one should see, if one sees')"
+  }
+ ],
+ "vajjadassinaṃ": [
+  {
+   "lemma": "vajja (Skt avadya)",
+   "gloss": "fault, what is to be avoided (first member of the compound)"
+  },
+  {
+   "lemma": "dassin (Skt darśin)",
+   "gloss": "seeing, one who sees (acc. sg. masc.)"
+  }
+ ],
+ "niggayhavādiṃ": [
+  {
+   "lemma": "niggayha (absolutive of niggaṇhāti; Skt nigṛhya)",
+   "gloss": "having held back, reproving (first member of the compound)"
+  },
+  {
+   "lemma": "vādin (Skt vādin)",
+   "gloss": "speaking, one who speaks (acc. sg. masc.)"
+  }
+ ],
+ "medhāviṃ": [
+  {
+   "lemma": "medhāvin (Skt medhāvin)",
+   "gloss": "wise, intelligent; a wise man (acc. sg. masc.)"
+  }
+ ],
+ "tādisaṃ": [
+  {
+   "lemma": "tādisa (Skt tādṛśa)",
+   "gloss": "such, of that kind (acc. sg. masc./neut.; nom. sg. neut.)"
+  }
+ ],
+ "paṇḍitam bhaje": [
+  {
+   "lemma": "paṇḍita (Skt paṇḍita)",
+   "gloss": "wise, learned; a wise man (acc. sg. masc.; m for ṃ)"
+  },
+  {
+   "lemma": "bhajati (Skt bhajati)",
+   "gloss": "keeps company with, follows, associates with (opt. 3 sg., bhaje)"
+  }
+ ],
+ "tādisam bhajamānassa": [
+  {
+   "lemma": "tādisa (Skt tādṛśa)",
+   "gloss": "such, of that kind (acc. sg. masc./neut.; m for ṃ)"
+  },
+  {
+   "lemma": "bhajamāna (pres. part. of bhajati; Skt bhajamāna)",
+   "gloss": "keeping company with (gen./dat. sg. masc./neut.)"
+  }
+ ],
+ "seyyo": [
+  {
+   "lemma": "seyya / seyyas (Skt śreyas)",
+   "gloss": "better, more excellent (comparative; nom. sg. masc., nom./acc. sg. neut.; as adv. 'better')"
+  }
+ ],
+ "ovadeyy": [
+  {
+   "lemma": "ovadati (Skt avavadati)",
+   "gloss": "advises, exhorts, admonishes (opt. 3 sg.; ovadeyya with final a elided before a following vowel)"
+  }
+ ],
+ "anusāseyya": [
+  {
+   "lemma": "anusāsati (Skt anuśāsti)",
+   "gloss": "instructs, teaches (opt. 3 sg.)"
+  }
+ ],
+ "asabbhā": [
+  {
+   "lemma": "asabbha (a- + sabbha; Skt asabhya)",
+   "gloss": "what is unfit for the assembly, unseemly, base (abl. sg. masc./neut.: 'from what is unseemly'; also nom./acc. pl. masc.)"
+  }
+ ],
+ "nivāraye": [
+  {
+   "lemma": "nivāreti (Skt nivārayati)",
+   "gloss": "holds back, keeps from, restrains (opt. 3 sg., -e for -eyya)"
+  }
+ ],
+ "sataṃ": [
+  {
+   "lemma": "sant / sat (Skt sat)",
+   "gloss": "good, a good man; of the good (gen./dat. pl. masc.) · also sata (Skt śata), a hundred (nom./acc. sg. neut.)"
+  }
+ ],
+ "piyo": [
+  {
+   "lemma": "piya (Skt priya)",
+   "gloss": "dear, beloved (nom. sg. masc.)"
+  }
+ ],
+ "asataṃ": [
+  {
+   "lemma": "asant / asat (a- + sant; Skt asat)",
+   "gloss": "not good, bad; of the bad (gen./dat. pl. masc.)"
+  }
+ ],
+ "appiyo": [
+  {
+   "lemma": "appiya (a- + piya; Skt apriya)",
+   "gloss": "not dear, disagreeable (nom. sg. masc.; a- doubles the p)"
+  }
+ ],
+ "bhaje": [
+  {
+   "lemma": "bhajati (Skt bhajati)",
+   "gloss": "keeps company with, follows, associates with (opt. 3 sg., -e for -eyya)"
+  }
+ ],
+ "pāpake": [
+  {
+   "lemma": "pāpaka (Skt pāpaka)",
+   "gloss": "evil, bad, wicked (acc. pl. masc.; also loc. sg. masc./neut.)"
+  }
+ ],
+ "mitte": [
+  {
+   "lemma": "mitta (Skt mitra)",
+   "gloss": "friend (acc. pl. masc.; also loc. sg.)"
+  }
+ ],
+ "purisādhame": [
+  {
+   "lemma": "purisa (Skt puruṣa)",
+   "gloss": "man, person (first member of the compound; a + a → ā)"
+  },
+  {
+   "lemma": "adhama (Skt adhama)",
+   "gloss": "lowest, worst, base (acc. pl. masc.; also loc. sg.)"
+  }
+ ],
+ "bhajetha": [
+  {
+   "lemma": "bhajati (Skt bhajati)",
+   "gloss": "keeps company with, follows (opt. 3 sg. middle, or opt. 2 pl.)"
+  }
+ ],
+ "kalyāṇe": [
+  {
+   "lemma": "kalyāṇa (Skt kalyāṇa)",
+   "gloss": "good, fine, noble, admirable (acc. pl. masc.; also loc. sg. masc./neut.)"
+  }
+ ],
+ "purisuttame": [
+  {
+   "lemma": "purisa (Skt puruṣa)",
+   "gloss": "man, person (first member of the compound; a + u → u)"
+  },
+  {
+   "lemma": "uttama (Skt uttama)",
+   "gloss": "highest, best (acc. pl. masc.; also loc. sg.)"
+  }
+ ],
+ "dhammapīti": [
+  {
+   "lemma": "dhamma (Skt dharma)",
+   "gloss": "teaching, the Buddha's teaching (first member of the compound)"
+  },
+  {
+   "lemma": "pīti (Skt prīti)",
+   "gloss": "joy, rapture; in a compound describing a person, 'whose joy is …' (fem. noun made a masc. i-stem; nom. sg. masc.) · or pīti (Skt pīti, 'drinking'; from pibati): 'who drinks …'"
+  }
+ ],
+ "seti": [
+  {
+   "lemma": "seti / sayati (Skt śete)",
+   "gloss": "lies, lies down, sleeps, lives (pres. 3 sg.)"
+  }
+ ],
+ "vippasannena": [
+  {
+   "lemma": "vippasanna (past part. of vippasīdati; Skt viprasanna)",
+   "gloss": "very clear, serene, bright (inst. sg. masc./neut.)"
+  }
+ ],
+ "cetasā": [
+  {
+   "lemma": "ceto / cetas (Skt cetas)",
+   "gloss": "mind, heart (inst. sg. neut.)"
+  }
+ ],
+ "ariyappavedite": [
+  {
+   "lemma": "ariya (Skt ārya)",
+   "gloss": "noble; a noble one (first member of the compound; p doubled at the join)"
+  },
+  {
+   "lemma": "pavedita (past part. of pavedeti; Skt pravedita)",
+   "gloss": "made known, proclaimed, declared (loc. sg. masc./neut.)"
+  }
+ ],
+ "dhamme": [
+  {
+   "lemma": "dhamma (Skt dharma)",
+   "gloss": "teaching, the Buddha's teaching; law, nature, quality (loc. sg. masc.; also acc. pl. masc.)"
+  }
+ ],
+ "ramati": [
+  {
+   "lemma": "ramati (Skt ramate)",
+   "gloss": "delights, takes pleasure (pres. 3 sg.)"
+  }
+ ],
+ "udakaṃ": [
+  {
+   "lemma": "udaka (Skt udaka)",
+   "gloss": "water (acc. sg. neut.; also nom. sg. neut.)"
+  }
+ ],
+ "nayanti": [
+  {
+   "lemma": "neti / nayati (Skt nayati)",
+   "gloss": "leads, conducts (pres. 3 pl.)"
+  }
+ ],
+ "nettikā": [
+  {
+   "lemma": "nettika",
+   "gloss": "one who leads water, irrigator, canal-maker (nom. pl. masc.)"
+  }
+ ],
+ "usukārā": [
+  {
+   "lemma": "usukāra (Skt iṣukāra)",
+   "gloss": "arrow-maker, fletcher (nom. pl. masc.)"
+  }
+ ],
+ "namayanti": [
+  {
+   "lemma": "nameti / namayati (Skt namayati)",
+   "gloss": "bends, makes bend (causative of namati; pres. 3 pl.)"
+  }
+ ],
+ "dāruṃ": [
+  {
+   "lemma": "dāru (Skt dāru)",
+   "gloss": "wood, timber, a piece of wood (acc. sg. neut.)"
+  }
+ ],
+ "tacchakā": [
+  {
+   "lemma": "tacchaka (Skt takṣaka)",
+   "gloss": "carpenter, woodworker (nom. pl. masc.)"
+  }
+ ],
+ "attānaṃ": [
+  {
+   "lemma": "attan (Skt ātman)",
+   "gloss": "self, oneself (acc. sg. masc.)"
+  }
+ ],
+ "damayanti": [
+  {
+   "lemma": "dameti / damayati (Skt damayati)",
+   "gloss": "tames, trains, subdues (causative of the root dam; pres. 3 pl.)"
+  }
+ ],
+ "selo": [
+  {
+   "lemma": "sela (Skt śaila)",
+   "gloss": "rock, crag, stone (nom. sg. masc.)"
+  }
+ ],
+ "ekaghano": [
+  {
+   "lemma": "eka (Skt eka)",
+   "gloss": "one (first member of the compound)"
+  },
+  {
+   "lemma": "ghana (Skt ghana)",
+   "gloss": "solid, compact, dense (nom. sg. masc.)"
+  }
+ ],
+ "vātena": [
+  {
+   "lemma": "vāta (Skt vāta)",
+   "gloss": "wind (inst. sg. masc.)"
+  }
+ ],
+ "samīrati": [
+  {
+   "lemma": "samīrati (saṃ + īrati; Skt samīrate)",
+   "gloss": "is moved, stirs, is shaken (pres. 3 sg.)"
+  }
+ ],
+ "nindāpasaṃsāsu": [
+  {
+   "lemma": "nindā (Skt nindā)",
+   "gloss": "blame, censure (first member of the pair-compound)"
+  },
+  {
+   "lemma": "pasaṃsā (Skt praśaṃsā)",
+   "gloss": "praise (loc. pl. fem.)"
+  }
+ ],
+ "samiñjanti": [
+  {
+   "lemma": "samiñjati (saṃ + iñjati; Skt cf. iṅgati)",
+   "gloss": "moves, wavers, is shaken (pres. 3 pl.)"
+  }
+ ],
+ "rahado": [
+  {
+   "lemma": "rahada (Skt hrada)",
+   "gloss": "lake, deep pool (nom. sg. masc.)"
+  }
+ ],
+ "gambhīro": [
+  {
+   "lemma": "gambhīra (Skt gambhīra)",
+   "gloss": "deep (nom. sg. masc.)"
+  }
+ ],
+ "vippasanno": [
+  {
+   "lemma": "vippasanna (past part. of vippasīdati; Skt viprasanna)",
+   "gloss": "very clear, serene, bright (nom. sg. masc.)"
+  }
+ ],
+ "anāvilo": [
+  {
+   "lemma": "anāvila (an- + āvila; Skt anāvila)",
+   "gloss": "unmuddied, clear, undisturbed (nom. sg. masc.)"
+  }
+ ],
+ "dhammāni": [
+  {
+   "lemma": "dhamma (Skt dharma)",
+   "gloss": "teaching, doctrine; thing, state (nom./acc. pl. neut., -āni)"
+  }
+ ],
+ "sutvāna": [
+  {
+   "lemma": "suṇāti (Skt śṛṇoti)",
+   "gloss": "hears (absolutive, sutvāna = sutvā)"
+  }
+ ],
+ "vippasīdanti": [
+  {
+   "lemma": "vippasīdati (Skt viprasīdati)",
+   "gloss": "becomes clear, serene, bright (pres. 3 pl.)"
+  }
+ ],
+ "sabbattha": [
+  {
+   "lemma": "sabbattha (Skt sarvatra)",
+   "gloss": "everywhere, in all things"
+  }
+ ],
+ "sappurisā": [
+  {
+   "lemma": "sappurisa (sat + purisa; Skt satpuruṣa)",
+   "gloss": "good man, a man of worth (nom. pl. masc.)"
+  }
+ ],
+ "vajanti": [
+  {
+   "lemma": "vajati (Skt vrajati)",
+   "gloss": "goes, goes on, goes their way (pres. 3 pl.)"
+  }
+ ],
+ "kāmakāmā": [
+  {
+   "lemma": "kāma (Skt kāma)",
+   "gloss": "sensual pleasure, desire (first member of the compound)"
+  },
+  {
+   "lemma": "kāma (Skt kāma)",
+   "gloss": "desiring, wishing for (second member; kāmakāma, 'desirous of sense-pleasures'; nom. pl. masc.)"
+  }
+ ],
+ "lapayanti": [
+  {
+   "lemma": "lapati (Skt lapati)",
+   "gloss": "talks, prates, chatters; with the causative stem lapaya-, also 'coaxes with talk' (pres. 3 pl.)"
+  }
+ ],
+ "santo": [
+  {
+   "lemma": "sant / sat (Skt sat)",
+   "gloss": "good, a good man (nom. sg. or nom. pl. masc.) · the same letters also spell santa, calm (Skt śānta; nom. sg. masc.)"
+  }
+ ],
+ "sukhena": [
+  {
+   "lemma": "sukha (Skt sukha)",
+   "gloss": "happiness, ease, pleasure (inst. sg. neut.)"
+  }
+ ],
+ "phuṭṭhā": [
+  {
+   "lemma": "phuṭṭha (past part. of phusati; Skt spṛṣṭa)",
+   "gloss": "touched, affected, struck (nom. pl. masc.)"
+  }
+ ],
+ "athavā": [
+  {
+   "lemma": "athavā (Skt athavā)",
+   "gloss": "or, or else"
+  }
+ ],
+ "dukhena": [
+  {
+   "lemma": "dukkha (Skt duḥkha)",
+   "gloss": "pain, suffering, ill (inst. sg. neut.; dukha, a metrical spelling of dukkha)"
+  }
+ ],
+ "uccāvacaṃ": [
+  {
+   "lemma": "ucca (Skt ucca)",
+   "gloss": "high (first member of the compound)"
+  },
+  {
+   "lemma": "avaca (cf. Skt uccāvaca)",
+   "gloss": "low (uccāvaca, 'high and low', of all kinds, varying; nom./acc. sg. neut.; also as adverb)"
+  }
+ ],
+ "dassayanti": [
+  {
+   "lemma": "dasseti / dassayati (Skt darśayati)",
+   "gloss": "shows, displays (causative of the root dis, 'see', which supplies passati's other forms; pres. 3 pl.)"
+  }
+ ],
+ "attahetu": [
+  {
+   "lemma": "atta (Skt ātman)",
+   "gloss": "self, oneself (first member of the compound; stem of attan)"
+  },
+  {
+   "lemma": "hetu (Skt hetu)",
+   "gloss": "cause, reason; as last member, in the acc. sg. used adverbially: 'for the sake of' (atta-hetu, 'for one's own sake')"
+  }
+ ],
+ "parassa": [
+  {
+   "lemma": "para (Skt para)",
+   "gloss": "other, another person (gen./dat. sg. masc.)"
+  }
+ ],
+ "hetu": [
+  {
+   "lemma": "hetu (Skt hetu)",
+   "gloss": "cause, reason (nom. sg. masc.); acc. sg. used adverbially, after a genitive: 'for the sake of'"
+  }
+ ],
+ "puttam icche": [
+  {
+   "lemma": "putta (Skt putra)",
+   "gloss": "son (acc. sg. masc.; m for ṃ)"
+  },
+  {
+   "lemma": "icchati (Skt icchati)",
+   "gloss": "wishes, wants, desires (opt. 3 sg., icche = iccheyya)"
+  }
+ ],
+ "ratthaṃ": [
+  {
+   "lemma": "raṭṭha (Skt rāṣṭra)",
+   "gloss": "kingdom, realm, country (acc. sg. neut.; spelled with dental tth)"
+  }
+ ],
+ "iccheyya": [
+  {
+   "lemma": "icchati (Skt icchati)",
+   "gloss": "wishes, wants, desires (opt. 3 sg.)"
+  }
+ ],
+ "adhammena": [
+  {
+   "lemma": "adhamma (a- + dhamma; Skt adharma)",
+   "gloss": "unrighteousness, what is not right, wrong (inst. sg. masc.)"
+  }
+ ],
+ "samiddhim attano": [
+  {
+   "lemma": "samiddhi (Skt samṛddhi)",
+   "gloss": "success, prosperity (acc. sg. fem.; m for ṃ)"
+  },
+  {
+   "lemma": "attan (Skt ātman)",
+   "gloss": "self (gen./dat. sg. masc.: 'of oneself, one's own')"
+  }
+ ],
+ "sīlavā": [
+  {
+   "lemma": "sīlavant (Skt śīlavant)",
+   "gloss": "virtuous, possessed of virtue (nom. sg. masc.)"
+  }
+ ],
+ "paññavā": [
+  {
+   "lemma": "paññavant (Skt prajñāvant)",
+   "gloss": "wise, possessed of wisdom (nom. sg. masc.)"
+  }
+ ],
+ "dhammiko": [
+  {
+   "lemma": "dhammika (Skt dhārmika)",
+   "gloss": "righteous, just, living by the teaching (nom. sg. masc.)"
+  }
+ ],
+ "appakā": [
+  {
+   "lemma": "appaka (Skt alpaka)",
+   "gloss": "few, little, small in number (nom. pl. masc.)"
+  }
+ ],
+ "manussesu": [
+  {
+   "lemma": "manussa (Skt manuṣya)",
+   "gloss": "human being, man (loc. pl. masc.)"
+  }
+ ],
+ "pāragāmino": [
+  {
+   "lemma": "pāra (Skt pāra)",
+   "gloss": "far shore, the other side (first member of the compound)"
+  },
+  {
+   "lemma": "gāmin (Skt gāmin)",
+   "gloss": "going, one who goes (nom./acc. pl. masc.; also gen./dat. sg. masc.)"
+  }
+ ],
+ "athāyaṃ": [
+  {
+   "lemma": "atha (Skt atha)",
+   "gloss": "then, but, now (a + a → ā in sandhi)"
+  },
+  {
+   "lemma": "ayaṃ (Skt ayam)",
+   "gloss": "this (nom. sg. masc./fem.)"
+  }
+ ],
+ "itarā": [
+  {
+   "lemma": "itara (Skt itara)",
+   "gloss": "other, the rest (nom. sg. fem.; also nom. pl. masc., abl. sg.)"
+  }
+ ],
+ "pajā": [
+  {
+   "lemma": "pajā (Skt prajā)",
+   "gloss": "people, creatures, offspring (nom. sg. fem.; also used collectively)"
+  }
+ ],
+ "tīram evānudhāvati": [
+  {
+   "lemma": "tīra (Skt tīra)",
+   "gloss": "bank, shore (acc. sg. neut.; m for ṃ before the vowel)"
+  },
+  {
+   "lemma": "eva (Skt eva)",
+   "gloss": "only, just, merely (a + a → ā in sandhi: eva + anudhāvati)"
+  },
+  {
+   "lemma": "anudhāvati (Skt anudhāvati)",
+   "gloss": "runs along, runs after, runs up and down (pres. 3 sg.)"
+  }
+ ],
+ "kho": [
+  {
+   "lemma": "kho (Skt khalu)",
+   "gloss": "indeed, now (emphatic particle)"
+  }
+ ],
+ "sammadakkhāte": [
+  {
+   "lemma": "sammā (Skt samyak)",
+   "gloss": "rightly, well (the form sammad- before a vowel; the d is a linking consonant)"
+  },
+  {
+   "lemma": "akkhāta (past part. of akkhāti; Skt ākhyāta)",
+   "gloss": "declared, proclaimed, taught (loc. sg. masc./neut.; also acc. pl. masc.)"
+  }
+ ],
+ "dhammānuvattino": [
+  {
+   "lemma": "dhamma (Skt dharma)",
+   "gloss": "teaching, the Buddha's teaching (first member of the compound; a + a → ā)"
+  },
+  {
+   "lemma": "anuvattin (Skt anuvartin)",
+   "gloss": "following, conforming to, one who follows (nom./acc. pl. masc.; also gen./dat. sg. masc.)"
+  }
+ ],
+ "pāram essanti": [
+  {
+   "lemma": "pāra (Skt pāra)",
+   "gloss": "far shore, the other side (acc. sg. neut.; m for ṃ)"
+  },
+  {
+   "lemma": "eti (Skt eti)",
+   "gloss": "goes, comes, reaches (fut. 3 pl., essanti: 'they will go')"
+  }
+ ],
+ "maccudheyyaṃ": [
+  {
+   "lemma": "maccu (Skt mṛtyu)",
+   "gloss": "death (first member of the compound)"
+  },
+  {
+   "lemma": "dheyya (Skt dheya)",
+   "gloss": "realm, domain, what is assigned (nom./acc. sg. neut.; maccudheyya, 'death's realm')"
+  }
+ ],
+ "suduttaraṃ": [
+  {
+   "lemma": "suduttara (su- + duttara; Skt sudustara)",
+   "gloss": "very hard to cross (acc. sg. masc./neut.; also nom. sg. neut.)"
+  }
+ ],
+ "kaṇhaṃ": [
+  {
+   "lemma": "kaṇha (Skt kṛṣṇa)",
+   "gloss": "dark, black; evil (acc. sg. masc./neut.)"
+  }
+ ],
+ "vippahāya": [
+  {
+   "lemma": "vippajahati (Skt viprahāya)",
+   "gloss": "abandons wholly, gives up (absolutive, vippahāya)"
+  }
+ ],
+ "sukkaṃ": [
+  {
+   "lemma": "sukka (Skt śukla)",
+   "gloss": "bright, white; good, pure (acc. sg. masc./neut.)"
+  }
+ ],
+ "bhāvetha": [
+  {
+   "lemma": "bhāveti (Skt bhāvayati)",
+   "gloss": "makes become, cultivates, develops (causative of bhavati; opt. 3 sg. middle, or opt. 2 pl.)"
+  }
+ ],
+ "okā": [
+  {
+   "lemma": "oka (Skt okas)",
+   "gloss": "house, home, dwelling (abl. sg. neut./masc.: 'from home')"
+  }
+ ],
+ "anokaṃ": [
+  {
+   "lemma": "anoka (an- + oka)",
+   "gloss": "homeless; homelessness, the homeless state (nom./acc. sg. neut.)"
+  }
+ ],
+ "āgamma": [
+  {
+   "lemma": "āgacchati (Skt āgacchati)",
+   "gloss": "comes, arrives (absolutive, āgamma: 'having come')"
+  }
+ ],
+ "viveke": [
+  {
+   "lemma": "viveka (Skt viveka)",
+   "gloss": "seclusion, solitude (loc. sg. masc.; also acc. pl. masc.)"
+  }
+ ],
+ "yattha": [
+  {
+   "lemma": "yattha (Skt yatra)",
+   "gloss": "where, in which place"
+  }
+ ],
+ "dūramaṃ": [
+  {
+   "lemma": "dūrama (dur- + rama, from ramati)",
+   "gloss": "hard to delight in (nom./acc. sg. neut., also acc. sg. masc.; impersonal: '(it is) hard to delight')"
+  }
+ ],
+ "tatrābhiratim iccheyya": [
+  {
+   "lemma": "tatra (Skt tatra)",
+   "gloss": "there, in that place (a + a → ā in sandhi: tatra + abhiratiṃ)"
+  },
+  {
+   "lemma": "abhirati (Skt abhirati)",
+   "gloss": "delight, pleasure (acc. sg. fem.; m for ṃ)"
+  },
+  {
+   "lemma": "icchati (Skt icchati)",
+   "gloss": "wishes, seeks, desires (opt. 3 sg., iccheyya)"
+  }
+ ],
+ "kāme": [
+  {
+   "lemma": "kāma (Skt kāma)",
+   "gloss": "sensual pleasure, desire (acc. pl. masc.; also loc. sg.)"
+  }
+ ],
+ "akiñcano": [
+  {
+   "lemma": "akiñcana (a- + kiñcana; Skt akiñcana)",
+   "gloss": "owning nothing, without possessions (nom. sg. masc.)"
+  }
+ ],
+ "pariyodapeyya": [
+  {
+   "lemma": "pariyodapeti (Skt paryavadāpayati)",
+   "gloss": "cleanses, purifies (causative; opt. 3 sg.)"
+  }
+ ],
+ "cittaklesehi": [
+  {
+   "lemma": "citta (Skt citta)",
+   "gloss": "mind (first member of the compound)"
+  },
+  {
+   "lemma": "kilesa (Skt kleśa)",
+   "gloss": "defilement, stain of the mind (inst./abl. pl. masc.; klesa, a shortened, metrical form of kilesa)"
+  }
+ ],
+ "yesaṃ": [
+  {
+   "lemma": "ya (Skt yad)",
+   "gloss": "who, whose (rel. gen. pl. masc./neut.)"
+  }
+ ],
+ "sambodhiaṅgesu": [
+  {
+   "lemma": "sambodhi (Skt saṃbodhi)",
+   "gloss": "full awakening (first member of the compound)"
+  },
+  {
+   "lemma": "aṅga (Skt aṅga)",
+   "gloss": "limb, factor, constituent (loc. pl. neut.; sambodhiaṅga, 'factor of awakening', usually sambojjhaṅga)"
+  }
+ ],
+ "sammā": [
+  {
+   "lemma": "sammā (Skt samyak)",
+   "gloss": "rightly, properly, well"
+  }
+ ],
+ "ādānapaṭinissagge": [
+  {
+   "lemma": "ādāna (Skt ādāna)",
+   "gloss": "taking up, grasping (first member of the compound)"
+  },
+  {
+   "lemma": "paṭinissagga (Skt pratiniḥsarga)",
+   "gloss": "giving up, letting go, relinquishment (loc. sg. masc.; also acc. pl. masc.)"
+  }
+ ],
+ "anupādāya": [
+  {
+   "lemma": "anupādāya (an- + upādāya, absolutive of upādiyati; Skt anupādāya)",
+   "gloss": "without clinging, not grasping (negative absolutive, used as an indeclinable)"
+  }
+ ],
+ "khīṇāsavā": [
+  {
+   "lemma": "khīṇa (past part. of khīyati; Skt kṣīṇa)",
+   "gloss": "destroyed, exhausted, worn out (first member of the compound; a + ā → ā)"
+  },
+  {
+   "lemma": "āsava (Skt āsrava)",
+   "gloss": "taint (nom. pl. masc.; khīṇāsava, 'one whose taints are destroyed', an arahant)"
+  }
+ ],
+ "jutīmanto": [
+  {
+   "lemma": "jutimant (Skt dyutimant)",
+   "gloss": "radiant, shining, splendid (nom. pl. masc.; ī long for the metre)"
+  }
+ ],
+ "loke": [
+  {
+   "lemma": "loka (Skt loka)",
+   "gloss": "world (loc. sg. masc.)"
+  }
+ ],
+ "parinibbutā": [
+  {
+   "lemma": "parinibbuta (past part. of parinibbāyati; Skt parinirvṛta)",
+   "gloss": "fully quenched, wholly extinguished (nom. pl. masc.)"
+  }
+ ],
+ "paṇḍitavaggo": [
+  {
+   "lemma": "paṇḍita (Skt paṇḍita)",
+   "gloss": "wise, the wise (first member of the compound)"
+  },
+  {
+   "lemma": "vagga (Skt varga)",
+   "gloss": "chapter, division, group (nom. sg. masc.)"
+  }
+ ],
+ "chaṭṭho": [
+  {
+   "lemma": "chaṭṭha (Skt ṣaṣṭha)",
+   "gloss": "sixth (nom. sg. masc.)"
   }
  ]
 }

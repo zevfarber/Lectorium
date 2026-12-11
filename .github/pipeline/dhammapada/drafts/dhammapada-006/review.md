@@ -38,3 +38,46 @@ Checked by script: all 15 `t` equal the packet's blocks character for character 
 
 ### Count
 major 3 · minor 9 · style 2 (14 changes; 15 findings refused)
+
+## Pass 2
+
+I checked every gloss.json entry (116 forms and 3 `__broaden__`) against the text, the notes as they stand after pass 1, known-forms.json and the build's word-splitting (hooks.words_of: each joined group, such as paṇḍitam bhaje, tādisam bhajamānassa, puttam icche, samiddhim attano, tīram evānudhāvati, pāram essanti and tatrābhiratim iccheyya, has one entry per member, in order; Ovadeyy’, stays apart because of its comma). I then re-read units.json as a whole. Checked by script: the keys of gloss.json match novel-forms.json exactly (116); every `__broaden__` key is in known-forms.json; no lemma, gloss or broadening carries a verse number or "here"; every `t` is unchanged; hooks.assemble and hooks.validate on this part's units and gloss return no errors and no warnings. All edits were made by script (indent=1, ensure_ascii=False).
+
+### Changes
+
+- gloss attahetu (hetu) · gloss · major · It said "abl./inst. sg. masc., used as an adverb". hetu as 'for the sake of' is the acc. sg. used adverbially; the abl. is hetuto/hetunā and the instr. is hetunā. · "as last member, in the acc. sg. used adverbially: 'for the sake of'".
+- gloss hetu · gloss · major · This is the same wrong label. · "cause, reason (nom. sg. masc.); acc. sg. used adverbially, after a genitive: 'for the sake of'".
+- gloss dūramaṃ · lemma/gloss · major · "acc. sg. neut./masc., agreeing with the place" contradicted the note ("where [it is] hard to delight", impersonal). viveke is also locative masculine, so the agreement was impossible. "vowel lengthened" did not explain anything. · "dūrama (dur- + rama, from ramati)"; "nom./acc. sg. neut., also acc. sg. masc.; impersonal: '(it is) hard to delight'". The Skt is omitted.
+- gloss asabbhā · gloss · minor · A feminine noun "asabbhā, 'vulgarity'" was invented, and the nom./acc. pl. reading was missing. · "abl. sg. masc./neut.: 'from what is unseemly'; also nom./acc. pl. masc.".
+- gloss dhammapīti (pīti) · gloss · minor · The entry was pinned to this verse ("the teaching"). The masc. i-stem point needs to agree with pass 1. · "in a compound describing a person, 'whose joy is …' (fem. noun made a masc. i-stem; nom. sg. masc.) · or pīti (Skt pīti, 'drinking'; from pibati): 'who drinks …'".
+- gloss ariyappavedite · lemma · minor · Skt "praveditā" was given; the participle stem is pravedita. · Corrected.
+- gloss samiñjanti · lemma · minor · Skt "iñjate" was wrong: Pali iñjati answers to Skt iṅgati. · "Skt cf. iṅgati".
+- gloss samīrati · lemma · minor · The Skt was given as īrate, the simplex, for the compound verb. · "Skt samīrate".
+- gloss suduttaraṃ · lemma/gloss · minor · Skt "suduttara" is not Sanskrit; the Skt is sudustara. The acc. sg. masc. reading was missing. · Corrected.
+- gloss uccāvacaṃ (avaca) · lemma/gloss · minor · "Skt avāca / avāñc" was doubtful, and "acc. sg. neut., used adverbially" misstated v. 83, where the word is the object of dassayanti. · "avaca (cf. Skt uccāvaca)"; "nom./acc. sg. neut.; also as adverb".
+- gloss dassayanti · gloss · minor · It said "causative of passati", which pass 1 corrected in the note. · "causative of the root dis, 'see', which supplies passati's other forms".
+- gloss damayanti · gloss · minor · It said "causative of damati", but damati is not the Pali simplex. · "causative of the root dam".
+- gloss lapayanti · lemma/gloss · minor · "lapayati (Skt lapayati)" is not a dictionary headword, and the 'coax' sense given in the note was missing. · "lapati (Skt lapati)"; "talks, prates, chatters; with the causative stem lapaya-, also 'coaxes with talk'".
+- gloss sataṃ · gloss · minor · This is a general form, but the common sataṃ 'a hundred' (sata, Skt śata) was missing; gen. only. · "(gen./dat. pl. masc.) · also sata (Skt śata), a hundred (nom./acc. sg. neut.)". asataṃ was given gen./dat. to match.
+- gloss sammadakkhāte · gloss · minor · "shortened, with euphonic d" is now aligned with the corrected note. akkhāte also allows acc. pl. masc. · Both added.
+- gloss incomplete labels · gloss · minor · The forms allow more readings than were given. · pāragāmino and dhammānuvattino: nom./acc. pl., also gen./dat. sg. itarā: also nom. pl. masc., abl. sg. maccudheyyaṃ and anokaṃ: nom./acc. sg. neut. viveke and ādānapaṭinissagge: also acc. pl. masc. cittaklesehi: inst./abl. pl. attano: gen./dat. santo: nom. sg. or pl. masc. seyyo: nom./acc. sg. neut., adv. (as pāpiyo).
+- gloss pinned wording · gloss · style · Three entries were pinned to this verse: "here with the participle that follows" (tādisam bhajamānassa), "spelled dukha here" (dukhena) and "spelled klesa here" (cittaklesehi). · These are removed or made general ("a metrical spelling of dukkha"; "a shortened, metrical form of kilesa").
+- __broaden__ dhammaṃ · style · It carried an example from this verse ("kaṇha dhamma, sukka dhamma"). · "a quality or state, a way of being".
+- __broaden__ subhāvitaṃ · style · "(as predicate of cittaṃ)" pinned it to v. 89. · "nom. sg. neut.".
+- units v. 88 · n · minor · pariyodapeyya was derived as "pari + odāta". odāta is a participle, not the base of the verb. · "pari, 'all round', + odapeti, 'makes clean', the verb whose participle is odāta".
+
+### Refused
+
+- nettikā, pariyodapeyya, asabbhā (flagged for Skt): nettika has no Skt given, which is right (no sure cognate). paryavadāpayati for pariyodapeti is correct (pari + ava + dāpeti). asabhya for asabbha is correct.
+- cittaklesehi (flagged): the lemma kilesa (Skt kleśa) is correct. klesa is explained in the gloss.
+- passe "'one should see, if one sees'": this is a general sense of the optative, not pinned to the line. Kept.
+- vajanti "goes their way": kept. The 'give up' explanation and cajanti belong to the note, not to a general gloss.
+- vippahāya "(Skt viprahāya)": it gives the Skt absolutive answering the form, which is acceptable. Kept.
+- okā "abl. sg. neut./masc.": oka is neuter in PTS, and masc. forms occur; the label is harmless. Kept.
+- sambodhiaṅgesu "loc. pl. neut.": aṅga is neuter. Kept.
+- sukhaṃ broadening "used as an adverb: happily, at ease (acc. sg. neut.)": general and correct. Kept.
+- Known forms needing broadening beyond the three given: none found. te, ye, janā, siyā, sa, cittaṃ, ratā, hitvā, va and ca ('but', v. 86) all already cover this part.
+- units re-read: no further changes. l↔i agree after pass 1. No remaining line rings of a familiar rendering (vv. 80–82 were rechecked; see pass 1 Refused). The labels in notes for vv. 76–89 agree with the corrected glossary.
+
+### Count
+major 3 · minor 14 · style 3 (20 changes; 10 findings refused)

@@ -45,3 +45,10 @@
 - "sesaṃ jahā Malissa / Sīyalassa" and icc’āi(yaṃ) are supplied in `i` from the sections that write the reckoning out (§§186–187, 195), each time said in the note; the same open size question as 019/020 does not arise (short).
 - sāgarovama / paliovama: `i` "ocean-measure" / "pit-measure" (as 001, 018, 020), the notes give sāgaropama / palyopama. Added to the house renderings; Zev may prefer the Sanskrit terms in `i`.
 - The published 001/002 gloss of ūṇiyāe gives "Skt ūnikā"; Jacobi's glossary has ūnita (021 follows Jacobi). Another part's file, left untouched.
+
+## 2026-12-11 — Run 3, draft 023
+- kāle gacchai: conventions.md (from 021) gives `i` "…this is the eightieth year: time is passing", but 018 and 021 published "and of the tenth hundred this is now the eightieth year passing". Decided meanwhile: 023 follows the published wording; conventions.md corrected to match. Zev may prefer the other and republish 018/021/023.
+- vāei / vāeṃti (Sthav. §1): read as vācayati "makes recite, teaches"; Jacobi's glossary (p. 165) derives it from vādayati. Decided meanwhile: vācayati, Jacobi reported in the note and the gloss.
+- Sthav. §3: Jacobi's text lacks the link "therassa ṇaṃ ajja-Ppabhavassa Kaccāyaṇa-sagottassa" before ajja-Sijjaṃbhave, with no variant reported. Decided meanwhile: translated as printed ("The elder's pupil was … Śayyambhava", Prabhava understood), the gap named in the note, nothing supplied in `i`.
+- avaccejjā: Jacobi's glossary prints "āvaccejja āpateya Th. 2" (long ā); reported as printed. Do not reuse the form "apatyeya" (a reviewer slip, caught).
+- The §226 note mentions, hedged, the later tradition that Marudevī was the first to reach liberation; the text itself does not say so.

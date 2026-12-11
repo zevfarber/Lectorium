@@ -24,6 +24,7 @@ glossary entries), except:
 - `part`: the episode with Maspero's pages, e.g. "The flight (Maspero pp. 1–4)". `titleEn`: "The Story of Sinuhe — <episode>".
 - Names: Sꜣ-nht "Sinuhe" (said `Sinuhe`); Imn-m-ḥꜣt "Amenemhat"; S-n-wsrt "Senwosret"; Rṯnw "Retenu"; Imw-nnši
   "Amunenshi"; the king's titles as in the published Ani parts where they overlap. Add house renderings as parts publish.
+- House renderings from sinuhe-01 (2026-12-11): iry-pꜥt "member of the elite"; ḥꜣty-ꜥ "count"; sḏꜣwty bity "sealbearer of the King of Lower Egypt"; smr wꜥty "sole companion"; sḥtp-ib-rꜥ "Sehetepibre" (Amenemhat's throne name); ṯmḥw / ṯḥnw "Tjemehu" / "Tjehenu" (Libyan peoples, named in notes); ẖnmt-swt "Khenemet-sut" (Maspero: the pyramid); qꜣ-nfrw "Qa-neferu" (a place); nst nswt "the royal quarters (?)"; nfw "wind, breath" (not ṯꜣw); a spelling-only w keeps tr w but stays out of `reading`.
 
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

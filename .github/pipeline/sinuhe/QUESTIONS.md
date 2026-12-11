@@ -33,3 +33,11 @@ the unusual forms want a second pair of eyes.
 - The Glossaire cites p. 3 l. 1 as "me-khâit mâshâou" (no -f, no second m) while the type shows I9 and a second owl: signs kept as printed, noted on the words.
 - p. 4 l. 4: Maspero's Errata ("lire … ane-hamou") is already printed in this copy (D35).
 Decided meanwhile: established as above; the next firing drafts sinuhe-01.
+
+## 2026-12-11 · sinuhe-01 published — points for the owner
+- Spelling-only w: where a written w is not part of the word (ḫtm·ti, bik, ist, šmt) it keeps role phon with tr "w" but stays out of `reading`, and the note says so; where it is a real ending (sgrw) it is read. Decided meanwhile as the house rule for Sinuhe.
+- The same unidentified printed form, coded Aa8 (approx), is read ḏꜣḏꜣ(wt) "domains (?)" on p. 1 and ꜥḏ "edge (?)" on p. 4, each after Maspero's reading; both marked (?).
+- p. 1 l. 2: the draft's ipt "harem" was replaced by Maspero's nst "seat" (nst nswt "the royal quarters (?)"): the sign (W11 approx) has no value ip.
+- Glosser on Sonnet: pass 2 found 12 outright errors in 184 entries (wrong meanings or grammar). Per the Models rule it stays on Sonnet for now with a full second-pass check; if the next part is as bad, the glosser moves to the strongest model.
+- The established file's "skipped" field (sinuhe-01) holds manuscript notes, not omissions; hooks.py now prints them as such in the packet.
+Decided meanwhile: published as above.

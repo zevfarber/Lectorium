@@ -56,3 +56,64 @@ NB: scripts/units_text.py and words.spec (the drafter's build sources) now lag u
 - "p": true on 4 units, and the ln values: checked. They agree with the packet.
 
 Counts: major 3, minor 11 (counting the gloss batch as one), style 3.
+
+# Pass 2
+
+Reviewer pass 2: a full new pass over units.json (39 units, 281 words) and a check of gloss.json. All edits were made by script: scripts/pass2_units.py, pass2_morphgloss.py, pass2_unit4note.py (units.json) and pass2_gloss.py (gloss.json). Sign codes and their order are unchanged (asserted in the script, and selfcheck.py: 1011 = packet = established, no errors). Validation (hooks.assemble + r3lib.common_checks + hooks.validate with the real gloss.json, run in python without building) reports 0 errors and 0 warnings.
+
+## Pass 1's major changes: verified
+- unit 4 nst (w26): upheld. Maspero's first reading is nâsît. W11 is the g-sign in its common use, and the form is approx. Reading it as a form of the seat-sign, marked (?), is defensible; ipt has no support in the signs. Only the morph gloss was made general (below).
+- unit 38 nfw (w278): upheld. Maspero's nifou agrees with Ani's house lemma nfw for the sail + w writing, and the note gives ṯꜣw as the alternative.
+- unit 25 nftft "creeping (?)": upheld for l/i (Maspero 'ramper', marked as doubtful). But the note had not been changed (see below).
+
+## Changes: units
+- unit 25 · n · minor · The note still read "m nftft 'in leaping'", which contradicts pass 1's l/i "creeping (?)". · Now "'in creeping (?)'".
+- unit 10 · n · minor · The note quoted "iw ẖnw m sgr" after the reading had become sgrw. · Now "m sgrw".
+- unit 26 (w220) · morph lemma · minor · šmw·s 'its goer' was given the lemma šmw, which in Ani is 'waters' (a different word). House practice gives a participle its verb's lemma (šms in unit 3, ir in unit 9). · lemma šm, morph gloss "one who goes, traveller (participle)". The šmw gloss entry is removed.
+- unit 17 · n · minor · "the private hall of the palace where the king died": the text does not say where the king died. · Now "the private apartments of the palace" (Maspero's sense).
+- unit 16 · n · minor · ii·f after ti sw was called a sḏm·f "for an action going on" with no comment. Since sw already gives the subject, the repeated ·f is unusual (pass 1 had noted this but left it). · The note now says "is taken as a sḏm·f … the repeated ·f is unusual, and the construction is not certain (?)". l/i are unchanged, because the sense 'he was coming back' is not in doubt.
+- unit 34 · n · minor · ḥḏ·n·i was explained as "'I made daybreak'", but ḥḏ 'be bright, dawn' is intransitive. · Now "literally 'I dawned'".
+- unit 22 · l/i · minor · l had "was-called · to · one · there", an English passive with "to" left hanging, while the note explains tw as the impersonal 'one called'. i "one of them was called" dropped the n 'to'. · l "one-called · to · one · there"; i "and someone called to one of them." (matches the note's last sentence).
+- unit 4 · n · minor · mꜣꜥ-ḫrw after "ḥmt nswt S-n-wsrt" was given to Senwosret alone, but in the title string it may belong to the queen. The note was also over the 1600-character warning limit (1828). · Now "here of Senwosret (or of the queen)". The note is trimmed to 1584 characters with no loss of content: the sign descriptions are shortened and the repeated "said Senwosret" is dropped.
+- unit 4 (w26) · morph gloss · style · "seat (here the women's quarters of the palace, Maspero; doubtful)" → "seat; here perhaps the queen's quarters (?)".
+- units 4, 5, 7, 10, 11, 13, 17, 18, 20, 23, 31, 34 · morph gloss · minor · 16 words had no morph gloss, so their lemma's combined glossary entry (several senses, "· a second word …") would be shown under the word: iw ×4, wr ×2, nfrw, ꜥr ×2, rḫ ×2, ḥr ×2, nht, ḫpi, ·ti. · Each is now given its sense in this word: iw 'opens a statement (particle; not translated)', wrt/wrty 'great', nfrw "Neferu (a princess's name; 'beauty')", ꜥr 'go up, ascend' (unit 7) / 'approach, draw near (?)' (unit 23), rḫ 'know', ḥr 'on, upon' / 'on (with an infinitive: the progressive)', nht 'the Sycamore (a place)', ḫpi 'meet, come upon', ·ti 'it (stative ending, feminine or dual subject)'.
+- unit 24 · i · style · "my arms flew apart" is not in sš 'spread' (the note says "fall open"). · "my arms spread open".
+- unit 13 · i · style · "an army, a great one" → "a large army" (ꜥšꜣ 'numerous' is a plain adjective after its noun).
+
+## Changes: glossary
+gloss.json now has exactly one entry for each of the 184 distinct morph lemmas in units.json (asserted by the script). Removed (unused): ipt, sgr, ṯꜣw, šmw. Added: nst, sgrw, nfw. Every entry was checked. 156 were rewritten (most for style or precision, for example "old perfective" → "stative", the house term, and Ani's wording for sḏm·n·f, sḏm·tw·f, ·kwi). 28 were kept as written. The substantive errors in the Sonnet glossary:
+- sfḫ · major · given as "loosen, release (verb)"; it is the numeral 'seven' (unit 6). · "seven (numeral)".
+- ti · major · given as "ending of the old perfective"; in ti sw (units 15, 16) it is the particle. · "particle that opens a statement, with a dependent pronoun as subject".
+- ·w · major · given as "ending of the old perfective/passive 3rd pl., or plural ending"; in ẖnm·w it is the 3rd m. sg. stative ending (as the note and Ani say). · corrected.
+- sḥr · major · given as "counsel, plan, manner (noun)"; the word is the verb 'remove, make far' (unit 8). · corrected.
+- ir · major · given as "if, as for (particle)" first; all three uses here are iri 'do, make' (participle, infinitive). · "to do, make (verb; lemma iri …)", as Ani.
+- r-sy · major · given as "a moment, a short while"; it is the adverb 'exceedingly' (unit 19). · corrected.
+- msyt · major · given as "evening (?)"; it is 'supper, evening meal' (unit 36; Maspero 'le repas du soir'). · corrected.
+- ꜥ-ẖnwty · major · given as "palace attendants, companions of the inner chamber (title)"; in unit 17 it is a place, 'the inner chamber'. · corrected.
+- sšmw · major · given as "cause to be known, guide, tidings"; it is 'conduct, course of affairs'. · corrected.
+- qꜣ-nfrw · major · given as "Ka-nefru (personal name … a princess)"; it is a place (Maspero: the town of Amenemhat I's pyramid), and the house form is Qa-neferu. · corrected; nfrw now also carries the name Neferu.
+- ẖnmt-swt · major · given as the pyramid town of Amenemhat I; Maspero (and the unit note) has the pyramid of Senwosret I. · corrected, with the transparent meaning marked (?).
+- snfrw · major · given as "place name … 'the beauty'"; it is King Snefru (iw snfrw 'the Island of Snefru'). · corrected.
+- sḥtp-ib-rꜥ · minor · the name was translated "'Satisfied is the heart of Re'", but s- is the causative. · "'he who satisfies the heart of Ra'" (as the note).
+- nftft · minor · "leap, bound, flee": senses that pass 1 rejected. · "a doubled verb of movement, perhaps to creep, crawl (?)".
+- nfꜥ · minor · "hasten" was invented. · removed.
+- hꜣb · minor · "hꜣb 'messenger' (noun)" was invented. · removed.
+- tꜣ · minor · a stray remark about tꜣw 'wind'. · removed.
+- ist · minor · "behold" (Budge-ism). · "now (particle opening a clause …)".
+- ḫmt · minor · "(numeral; f. ḫmt)" and a "(?)" on the verb. · two words of the same spelling, three / think, no (?).
+- mꜣꜥ-ḫrw · minor · "deceased". · "true of voice, vindicated (epithet; said of the dead)".
+- ḫpi, dg, smꜣ, iw, n, ꜥr, wꜣw, gꜣw, mꜣꜥty, nht · minor · senses brought in line with the units (ḫpi 'meet'; dg 'hide (?)', not 'look, see'; ꜥr also 'approach (?)'; n without the genitive, which is lemma ny; mꜣꜥty spelled Maati as in say; gꜣw marked as a town (?), and the 'narrowness' sense, which belongs to another word, is dropped).
+- sꜣb, sḏꜣwty, smsw, stp-sꜣ, sṯtyw · minor · unsupported etymologies ("protection-by-guard", "from sms 'be old'", "treasurer") were removed, or marked (?) (sṯtyw 'those of Setjet').
+- The "(?)" was removed where the word and its sense are not in doubt (sin, ḫꜣwy, imytw, bꜣt, ḥꜣꜥyt) and kept where they are (ḏꜣḏꜣwt, ꜣmw, nst in context, tr 'greet', nftft, dg, wꜣw, mꜣꜥty, ꜥḏ, gꜣw, ꜥr 'approach').
+
+## Findings considered and refused
+- unit 33 ꜥḏ with Aa8 phon "ꜥḏ" vs unit 1 Aa8 log "ḏꜣḏꜣ": the same code with two values. Refused to change: both are approx codings of one unidentified printed form, each reading rests on Maspero and is marked (?), and the unit 33 note says it is the same form.
+- unit 19 "Was it a moment? He made great haste (?)": the placement of (?) was left as pass 1 decided.
+- unit 30 i "There is life after him": adds "There is" to a bare phrase. Kept, because it is real English and the note says the words are given bare.
+- unit 12 l "wailing (?)" vs i "lamentation (?)": both mark the same doubt. Left.
+- Double reed M17 M17 with tr "i","i" for reading y (mry·f, ity, šnyt, wnnyw, ḫntyt, ḥꜣꜥyt, msyt): kept. This is per-glyph tr, consistent through the part.
+- The say lines were checked against the classroom rule and the house names (Sinuhe, Senwosret, Amenemhat, Sehetepibre, Snefru, Tjemehu, Tjehenu, Qa-neferu, Neferu, Khenemet-sut, Gau, Maati, Nehet). No changes.
+- Echo check: no l/i wording was found that rests on anything but the grammar and Maspero's sense. The two i changes above were made for accuracy, not because of an echo.
+
+Counts (pass 2): major 12 (all in the glossary), minor 20 (units 9, counting the morph-gloss batch as one; glossary 11, counting each listed bullet as one), style 3 (units).
+Validation: hooks.assemble + common_checks + hooks.validate → 0 errors, 0 warnings; selfcheck.py → no errors.

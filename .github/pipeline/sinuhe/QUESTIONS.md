@@ -56,3 +56,11 @@ Decided meanwhile: established as above; the next firing drafts sinuhe-02.
 - Least certain passage: unit 56 (ꜥḥꜣ·f ḫmt rn·f pḥwy n sꜣi·n·f n spyt), rendered after Maspero with (?); the t of the participle ḫmt is unexplained.
 - Glosser on Sonnet: pass 2 again found 15 outright errors in 147 entries (5 major) and 8 missing broadenings, after 12 in sinuhe-01. Per the Models rule ("if a Sonnet role keeps producing errors that the review has to catch, move that role back"), from sinuhe-03 the glosser runs on the strongest model.
 Decided meanwhile: published as above.
+
+## 2026-12-11 · sinuhe-03 established (pinned) — points for the drafter and the owner
+- The part runs from p. 8 l. 11 to p. 12 l. 1 (not p. 11): p. 11 ends inside a sentence (rqt-ib pw ḥr …), which ends at wpwt.f on p. 12 l. 1. sinuhe-04 starts with nḥm (N35 N41 …) on p. 12 l. 1.
+- Maspero's type prints the forearm of rdi/di exactly like the ꜥ forearm (no loaf). Coded D37 by sense, as sinuhe-02 did (and as T28/W11 are coded by the word); each word says so in "unsure". Decided meanwhile as the house rule.
+- p. 9 l. 2 ḫꜥw.f "his diadems": the Glossaire says Maspero restored the word by conjecture (PB l. 69 lacks it); not bracketed in the type, so noted, not flagged "restored". The note should say so.
+- Least certain readings: T12 in rwḏ (p. 9 l. 8, chosen for the sound, the type does not look like a bowstring); B7 in wꜥrt (p. 9 l. 10); the low X1 after ḥꜥꜥ.s (p. 8 l. 11); N33 in ꜥm-tyw.sn (p. 11 l. 5); the hooked-peak sign coded D54 (p. 10 l. 1, p. 11 l. 6); D41 in rqt-ib (p. 11 l. 14); O22 for the hatched classifier of sḥ (p. 11 l. 11); ḫꜣswt (p. 11 l. 1) stroke layout.
+- Maspero's Glossaire cites ramouîtou as p. 10 l. 10; it is p. 10 l. 8.
+Decided meanwhile: established as above; the next firing drafts sinuhe-03 (glosser on the strongest model, as decided after sinuhe-02).

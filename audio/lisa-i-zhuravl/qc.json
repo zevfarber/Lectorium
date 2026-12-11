@@ -1,0 +1,28 @@
+{
+ "story": "lisa-i-zhuravl",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 16,
+ "generated": "2026-12-11T09:35:24Z",
+ "status": "residue",
+ "rerolled": [
+  3,
+  5
+ ],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0905,
+   "heard": "Но не без суть кума. Больше угощать нечем.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 3,
+   "said": "«Ну, не бессудь, кума! больше угощать нечем.»"
+  }
+ ],
+ "residuePct": 6.25
+}

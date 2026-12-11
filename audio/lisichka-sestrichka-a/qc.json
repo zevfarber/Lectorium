@@ -1,0 +1,30 @@
+{
+ "story": "lisichka-sestrichka-a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 75,
+ "generated": "2026-12-11T09:52:53Z",
+ "status": "residue",
+ "rerolled": [
+  11,
+  37,
+  44,
+  59
+ ],
+ "failed": [
+  {
+   "wer": 0.571,
+   "cpc": 0.0991,
+   "heard": "Записано в Харьковскому езде ГФ Квиткою.",
+   "fail": true,
+   "i": 74,
+   "rerolls": 3,
+   "said": "(Записана в харьковском уезде Г. Ф. Квиткою.)"
+  }
+ ],
+ "residuePct": 1.33
+}

@@ -1,0 +1,36 @@
+{
+ "story": "kot-petukh-i-lisa",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 57,
+ "generated": "2026-12-11T09:08:31Z",
+ "status": "residue",
+ "rerolled": [
+  37
+ ],
+ "failed": [
+  {
+   "wer": 0.444,
+   "cpc": 0.1009,
+   "heard": "Лиса говорит, что это, ушны не петь и нём стал.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 3,
+   "said": "Лиса говорит: «что это, уж ныне Петя нем стал!»"
+  },
+  {
+   "wer": 0.4,
+   "cpc": 0.108,
+   "heard": "Код до барана 5 отняли.",
+   "fail": true,
+   "i": 45,
+   "rerolls": 3,
+   "said": "Кот да баран опять отняли."
+  }
+ ],
+ "residuePct": 3.51
+}

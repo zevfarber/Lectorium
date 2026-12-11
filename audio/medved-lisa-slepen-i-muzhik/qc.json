@@ -1,0 +1,17 @@
+{
+ "story": "medved-lisa-slepen-i-muzhik",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 54,
+ "generated": "2026-12-11T10:40:03Z",
+ "status": "clean",
+ "rerolled": [
+  24
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

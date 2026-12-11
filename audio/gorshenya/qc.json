@@ -1,0 +1,46 @@
+{
+ "story": "gorshenya",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 68,
+ "generated": "2026-12-11T08:50:59Z",
+ "status": "residue",
+ "rerolled": [
+  5,
+  47
+ ],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.1092,
+   "heard": "Намного ли дашь время?",
+   "fail": true,
+   "i": 27,
+   "rerolls": 3,
+   "said": "— На много ли дашь время?"
+  },
+  {
+   "wer": 0.429,
+   "cpc": 0.1077,
+   "heard": "А сударю слыхал, выбег на крыльцо, признал Гершенью.",
+   "fail": true,
+   "i": 56,
+   "rerolls": 3,
+   "said": "Осударь услыхал, выбег на крыльцо — признал горшеню."
+  },
+  {
+   "wer": 0.6,
+   "cpc": 0.1006,
+   "heard": "На худом теразоме.  А сударь.",
+   "fail": true,
+   "i": 60,
+   "rerolls": 3,
+   "said": "— На худом-то разуме, осударь."
+  }
+ ],
+ "residuePct": 4.41
+}

@@ -1,0 +1,18 @@
+{
+ "story": "kot-i-lisa",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 62,
+ "generated": "2026-12-11T08:59:58Z",
+ "status": "clean",
+ "rerolled": [
+  16,
+  38
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

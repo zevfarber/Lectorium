@@ -1,0 +1,43 @@
+{
+ "story": "medved-sobaka-i-koshka-a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 41,
+ "generated": "2026-12-11T10:43:43Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.0927,
+   "heard": "Попадается им навстречу жеребец.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 3,
+   "said": "Попадается им на встречу жеребец."
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.1485,
+   "heard": "Красный. Медведь.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 3,
+   "said": "— Красны, медведь!"
+  },
+  {
+   "wer": 0.4,
+   "cpc": 0.094,
+   "heard": "Съел. Теперь я опять пришлось голодать.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 3,
+   "said": "— Съел; теперича опять пришлось голодать."
+  }
+ ],
+ "residuePct": 7.32
+}

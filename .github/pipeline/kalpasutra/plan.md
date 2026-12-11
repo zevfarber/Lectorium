@@ -25,7 +25,7 @@
 | kalpasutra-020 | Pārśva's nirvāṇa; Ariṣṭanemi: conception, birth, renunciation, omniscience and his community | Jacobi pp. 70–71 | published |
 | kalpasutra-021 | Ariṣṭanemi’s nirvāṇa; the intervals of the Jinas back to Ajita; Ṛṣabha’s descent | Jacobi pp. 72–73 | published |
 | kalpasutra-022 | Ṛṣabha: birth, names and kingship, renunciation, omniscience and his community | Jacobi pp. 74–75 | published |
-| kalpasutra-023 |  | Jacobi pp. 76–77 | todo |
+| kalpasutra-023 |  | Jacobi pp. 76–77 | established |
 | kalpasutra-024 |  | Jacobi pp. 78–79 | todo |
 | kalpasutra-025 |  | Jacobi pp. 80–81 | todo |
 | kalpasutra-026 |  | Jacobi pp. 82–83 | todo |

@@ -26,7 +26,7 @@
 | kalpasutra-021 | Ariṣṭanemi’s nirvāṇa; the intervals of the Jinas back to Ajita; Ṛṣabha’s descent | Jacobi pp. 72–73 | published |
 | kalpasutra-022 | Ṛṣabha: birth, names and kingship, renunciation, omniscience and his community | Jacobi pp. 74–75 | published |
 | kalpasutra-023 | Ṛṣabha’s two ages of ending and his nirvāṇa; the end of the Jinacaritra; the eleven gaṇadharas and the first elders | Jacobi pp. 76–77 | published |
-| kalpasutra-024 |  | Jacobi pp. 78–79 | todo |
+| kalpasutra-024 | The elders after Yaśobhadra: the short and the long reading of the list, and the first gaṇas and their branches | Jacobi pp. 78–80 | established |
 | kalpasutra-025 |  | Jacobi pp. 80–81 | todo |
 | kalpasutra-026 |  | Jacobi pp. 82–83 | todo |
 | kalpasutra-027 |  | Jacobi pp. 84–85 | todo |

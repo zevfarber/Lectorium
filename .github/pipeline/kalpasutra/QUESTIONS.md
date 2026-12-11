@@ -52,3 +52,8 @@
 - Sthav. §3: Jacobi's text lacks the link "therassa ṇaṃ ajja-Ppabhavassa Kaccāyaṇa-sagottassa" before ajja-Sijjaṃbhave, with no variant reported. Decided meanwhile: translated as printed ("The elder's pupil was … Śayyambhava", Prabhava understood), the gap named in the note, nothing supplied in `i`.
 - avaccejjā: Jacobi's glossary prints "āvaccejja āpateya Th. 2" (long ā); reported as printed. Do not reuse the form "apatyeya" (a reviewer slip, caught).
 - The §226 note mentions, hedged, the later tradition that Marudevī was the first to reach liberation; the text itself does not say so.
+
+## 2026-12-11 · kalpasutra-024 (establish) — Jacobi's verse numbers
+Jacobi numbers the Sthavirāvalī's gāthās ‖ 1 ‖ … (continuing through the division). Decided meanwhile: dropped as
+editorial numbering, like the section numbers; the closing || kept. If Zev wants them shown, they could go in a
+note or a block field; nothing in the build uses them.

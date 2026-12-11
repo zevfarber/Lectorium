@@ -26,3 +26,10 @@ the runbook says. Suggestion: a run that has the Agent tool should do this work;
 the unusual forms want a second pair of eyes.
 - 2026-12-09 · sinuhe-01 · An independent first reading (reader A, all 31 rows of pp. 1–4, 297 words, 77 marked unsure) is saved at drafts/sinuhe-01/reader-A.json. It is ONE reader only: the second reader must work without opening it; then diff (hooks.py diff), third reader on differences, pin. The second reader in this session stopped at the weekly usage limit.
 - 2026-12-09 (push session) · Both independent readings are saved for parts 01 and 02 (drafts/<id>/reader-A.json and reader-B.json; each reader worked without seeing the other). Next step for the run: `python3 hooks.py diff` the pair, a third reader decides each difference on a tight crop, fill the glossary fields, write source/established/<id>.json, pin, then draft. Differing places at saving: sinuhe-01 50, sinuhe-02 86. Note: reader B of sinuhe-01 says its pp. 3–4 are rough (about 40 words only partly identified); the third reader should treat those as weak. Verse-points: the readers disagree on whether any are visible on pp. 4–8.
+
+## 2026-12-11 · sinuhe-01 established (pinned) — points for the drafter and the owner
+- Plate boundaries corrected against the readers: PR to "mšꜥ pn" (p. 3 l. 1), PB from naîsou (p. 3 l. 2); p. 3 fn 5 puts nfꜥ n.i wi m nftft (p. 3 l. 4–5) on PR l. 28; p. 2 l. 9 "n sp" follows the Amherst fragment P (fn 5).
+- Several of Maspero's type forms have no exact Gardiner code and carry "approx" (66 words): the drafter should keep them as approximations, not read meaning from the code. Least certain: the Z-shaped place classifier coded N25 (could be O24) in swt, qꜣ-nfrw, imnty; the classifier of sꜣḥ (p. 4) coded D61; the rwty/wrty bar under X1 Z4 (p. 1 l. 8, perhaps O31).
+- The Glossaire cites p. 3 l. 1 as "me-khâit mâshâou" (no -f, no second m) while the type shows I9 and a second owl: signs kept as printed, noted on the words.
+- p. 4 l. 4: Maspero's Errata ("lire … ane-hamou") is already printed in this copy (D35).
+Decided meanwhile: established as above; the next firing drafts sinuhe-01.

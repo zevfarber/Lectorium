@@ -1,0 +1,4085 @@
+{
+ "id": "sinuhe-01",
+ "pages": [
+  1,
+  4
+ ],
+ "start": {
+  "page": 1,
+  "plate": "PR",
+  "line": 1,
+  "note": "opening titles iry-pꜥt ḥꜣty-ꜥ (Ramesseum papyrus; PB begins p.3)"
+ },
+ "end": {
+  "page": 4,
+  "plate": "PB",
+  "line": 5,
+  "lastWord": "ameniti",
+  "note": "ḏꜣ.n.i m wsḫt nn ḥmw.s m ṯꜣw n imntt — 'je passai dans un chaland sans gouvernail, par le vent de l'Ouest'; the next sentence (sš.n.i ḥr iꜣbtt ...) runs onto p.5"
+ },
+ "skipped": [
+  {
+   "page": 2,
+   "line": 9,
+   "footnote": 5,
+   "note": "'La version que j'ai introduite dans le texte est celle de PA fragm. P, l. 1' (OC l.3, PR l.20, PG l.11 differ): the words ane sapou (M17 N35, O34 Q3 O50) follow the Amherst fragment P, not PR; Glossaire s.v. sapou confirms (p.32 l.6 = p.2 l.9)"
+  },
+  "p.3 l.1-2 (hꜣb ... mšꜥ pn): before PB begins Maspero follows PR (Glossaire: hâbou, ra, masouou-soutonou, mâshâou poun cited 'cf.' only; naîsou p.3 l.2 = PB l.1). PB starts with naîsou on p.3 l.2, not on l.1. Footnote 1 (at mâshâou) gives PR l.23, PG l.12, OC l.4 variants only.",
+  "p.3 l.4-5 (nafaâ, nai, ou-i, me, nefâtfâît): footnote 5 'J'ai adopté la version de PR l.28, qui seule donne une forme correcte' (PB l.3 reads nfꜥ ... without n.i); plate PR. Glossaire s.v. nafaâ / nefâtfâît says PR l.27 gives the true reading.",
+  "p.4 l.1 ame (M17 G17): footnote 2 'PB l.9 a passé' this word — supplied from the other manuscripts (OC l.5-6 quoted); kept under PB.",
+  "p.4 l.2 ra-ouâît: footnote 4 — PB l.11 and OC l.6 write the group without the final A1.",
+  "p.4 l.3 second ou-i (after sanadou): footnote 5 — PB l.11 and OC l.6 omit it (word from another manuscript, not named)."
+ ],
+ "words": [
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "D21",
+    "Q3",
+    "D36"
+   ],
+   "q": "0:1:2",
+   "budge": "ra-pâouîtou",
+   "gloss": "le gardien, le prince du clan (titre des nobles)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "F4",
+    "D36"
+   ],
+   "q": "0:1",
+   "budge": "ḥâî-âou",
+   "gloss": "chef (d'un clan), prince"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "S19",
+    "L2",
+    "X1",
+    "Z1",
+    "A1"
+   ],
+   "q": "0-1:2*3-4",
+   "budge": "sâzâou bâiti",
+   "gloss": "homme au sceau du roi de la Basse-Égypte"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "A21",
+    "A1"
+   ],
+   "q": "0-1-2:3-4-5",
+   "budge": "samîrou",
+   "gloss": "ami (titre de cour)",
+   "approx": [
+    "G5"
+   ],
+   "unsure": "small perched bird set over D21 between U23 and the A21 classifier (Maspero's Glossaire prints the same group); not the G43 type, bird identity uncertain"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "T21",
+    "D36",
+    "X1",
+    "Z4"
+   ],
+   "q": "0:1:2*3",
+   "budge": "ouâouiti",
+   "gloss": "unique (samîrou ouâouiti, l'ami unique)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "E17"
+   ],
+   "budge": "sâiâbou",
+   "gloss": "chacal, titre (sâiâbou âdou-mari)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "K3",
+    "N36"
+   ],
+   "q": "0:1",
+   "budge": "âdou-mari",
+   "gloss": "administrateur, curateur de district"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "Aa8",
+    "X1",
+    "Z2",
+    "O49"
+   ],
+   "q": "0:1*3:2",
+   "budge": "zâzâouîtou(?)",
+   "gloss": "domaines",
+   "approx": [
+    "Aa8"
+   ],
+   "unsure": "first sign: horizontal bar with three short uprights (ends and middle); no exact Unicode form; Maspero reads zâzâouîtou(?) with doubt"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M17",
+    "U33",
+    "M17",
+    "M17",
+    "A23"
+   ],
+   "budge": "atoui",
+   "gloss": "souverain, suzerain",
+   "approx": [
+    "A23"
+   ],
+   "unsure": "classifier: standing crowned king holding a crook; no exact code, A23 (standing king with staff) nearest"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans, parmi"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "N16",
+    "N16",
+    "N16"
+   ],
+   "q": "0:1:2",
+   "budge": "tâou",
+   "gloss": "la terre, les pays"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "S29",
+    "X1",
+    "F29",
+    "G4",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4-5:6",
+   "budge": "Satitiou",
+   "gloss": "les archers, nom des Bédouins d'Asie"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2",
+   "budge": "soutonou",
+   "gloss": "le roi"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21",
+    "Aa1"
+   ],
+   "q": "0:1",
+   "budge": "rakhou",
+   "gloss": "le connu (rakhou soutonou, le connu du roi)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U1",
+    "D36",
+    "Y1"
+   ],
+   "q": "0:1:2",
+   "budge": "mâou",
+   "gloss": "vrai, réel",
+   "unsure": "bottom sign printed as a thin bar with a tie in the middle, the same type as Y1 in rḫ p.2 l.7, 10 (not the Aa11 plinth)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U7",
+    "D21",
+    "M17",
+    "M17",
+    "I9"
+   ],
+   "q": "0:1-2-3-4",
+   "budge": "marouî-f",
+   "gloss": "qui l'aime"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "A1"
+   ],
+   "budge": "shomesou",
+   "gloss": "suivant, serviteur"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G39",
+    "N35",
+    "O4",
+    "X1",
+    "M1",
+    "A1"
+   ],
+   "q": "0-1:2*3-4-5",
+   "budge": "Sanouhâit",
+   "gloss": "Sinouhît, nom du héros"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "I10",
+    "D46",
+    "I9"
+   ],
+   "q": "0:1:2",
+   "budge": "zadou",
+   "gloss": "dire"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "noukou",
+   "gloss": "je, moi (pronom absolu)",
+   "approx": [
+    "W24"
+   ],
+   "unsure": "small round pot with a short crossbar on top, set over V31"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "A1"
+   ],
+   "budge": "shomesou",
+   "gloss": "suivant, serviteur"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "T18",
+    "S29",
+    "D54"
+   ],
+   "budge": "shamesou",
+   "gloss": "suivre, accompagner"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "V30",
+    "A1",
+    "I9"
+   ],
+   "q": "0-1:2",
+   "budge": "nabou",
+   "gloss": "maître, seigneur"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G29",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "baoukou",
+   "gloss": "serviteur, valet"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "N35"
+   ],
+   "budge": "na",
+   "gloss": "de"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2",
+   "budge": "soutonou",
+   "gloss": "le roi"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "W11",
+    "X1",
+    "Z4",
+    "O1"
+   ],
+   "q": "0:1*2-3",
+   "budge": "nâsît",
+   "gloss": "siège, le harem (partie du palais où vivait la reine)",
+   "approx": [
+    "W11"
+   ],
+   "unsure": "first sign: flared cup on a bar with a triangle inside (same type as the g of sgr p.1 l.8); footnote 2: PR l.3 has an indistinct group read as the nst seat or as ipt; Glossaire reads nâsît, alternatively apouîti"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N35"
+   ],
+   "budge": "na",
+   "gloss": "de"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "D21",
+    "X1",
+    "Q3",
+    "D36",
+    "X1"
+   ],
+   "q": "0:1*4-2:3",
+   "budge": "raît-pâouîtou",
+   "gloss": "la princesse du clan",
+   "unsure": "type sets D21 over two X1 side by side, then Q3 over D36; which X1 is read last is not certain"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "G36",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1*2",
+   "budge": "ouérît",
+   "gloss": "grande (ouérît ḥosouitou)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "V28",
+    "W14",
+    "S29",
+    "G43",
+    "X1",
+    "A2",
+    "Z3"
+   ],
+   "q": "0-1-2-3*4-5-6",
+   "budge": "ḥosouitou",
+   "gloss": "les favorites (ouérît ḥosouitou, la grande des favorites)",
+   "unsure": "last sign a vertical row of dashes, taken as Z3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M23"
+   ],
+   "budge": "soutonou",
+   "gloss": "le roi"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N41",
+    "X1",
+    "B1"
+   ],
+   "q": "0:1-2",
+   "budge": "ḥamaît",
+   "gloss": "femme, épouse (ḥamaît soutonou, la reine)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "F12",
+    "S29",
+    "D21",
+    "X1",
+    "O34",
+    "N35"
+   ],
+   "q": "0-1-2:3-4:5",
+   "budge": "Sânouosrît",
+   "gloss": "Sanouosrît Ier"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "U1",
+    "D36",
+    "P8"
+   ],
+   "q": "0:1:2",
+   "budge": "mâou-khrôou",
+   "gloss": "juste de voix"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "W9",
+    "G17",
+    "X1",
+    "Z1"
+   ],
+   "budge": "khnoumouît",
+   "gloss": "celle qui joint (khnoumouît isâouîtou, la pyramide de Sanouosrît Ier)",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "last sign: thin vertical stroke with a small knot attached at its left middle (also after ẖnm p.1 l.7); no matching code"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1",
+    "Z3",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1:2-3-4:5",
+   "budge": "isâouîtou",
+   "gloss": "les places (khnoumouît isâouîtou)",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "classifier: Z-shaped sign (two horizontal bars joined by a diagonal) over a stroke; same type classifies qꜣ-nfrw p.1 l.5 and imnty p.2 l.7; pyramid O24 is the other candidate"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2",
+   "budge": "soutonou",
+   "gloss": "le roi"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "G39",
+    "X1"
+   ],
+   "q": "0-1",
+   "budge": "sâît",
+   "gloss": "fille"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M17",
+    "Y5",
+    "N35",
+    "G17",
+    "F4",
+    "X1"
+   ],
+   "q": "0-1:2-3-4:5",
+   "budge": "Amânamhaît",
+   "gloss": "Amenemhaît Ier"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "U1",
+    "D36",
+    "P8"
+   ],
+   "q": "0:1:2",
+   "budge": "mâou-khrôou",
+   "gloss": "juste de voix"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "N29",
+    "G1",
+    "A28",
+    "F35",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1-2-3-4:5",
+   "budge": "qâ-nofirou",
+   "gloss": "ville de la pyramide d'Amenemhaît Ier",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "same Z-shaped classifier over a stroke as in ẖnmt-swt p.1 l.5 (N25 or O24)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "F35",
+    "F35",
+    "F35",
+    "B1"
+   ],
+   "budge": "Nofirou",
+   "gloss": "nom de la princesse"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "nabît",
+   "gloss": "dame (nabît amâkhouît)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M17",
+    "U1",
+    "Aa1",
+    "F39",
+    "Z1"
+   ],
+   "q": "0-1:2-3:4",
+   "budge": "amâkhouît",
+   "gloss": "féauté (nabît amâkhouît, dame de féauté)",
+   "unsure": "M17 U1 Aa1 end p.1 l.5; F39 over Z1 opens l.6"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M4",
+    "X1",
+    "N5"
+   ],
+   "q": "0-1:2",
+   "budge": "ranpît",
+   "gloss": "année"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "V20",
+    "V20",
+    "V20"
+   ],
+   "q": "0:1*2",
+   "budge": "maâbî",
+   "gloss": "trente"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N11"
+   ],
+   "budge": "aboudou",
+   "gloss": "mois"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "Z1",
+    "Z1",
+    "Z1"
+   ],
+   "budge": "khomniti",
+   "gloss": "troisième (aboudou khomniti, le troisième mois)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M8",
+    "X1",
+    "N5"
+   ],
+   "q": "0:1*2",
+   "budge": "âkhâouît",
+   "gloss": "la saison de l'inondation"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1"
+   ],
+   "q": "0*1*2*3:4*5*6",
+   "budge": "sâfkhou",
+   "gloss": "sept"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D36",
+    "D21",
+    "D54"
+   ],
+   "q": "0:1:2",
+   "budge": "ârou",
+   "gloss": "monter, s'en aller"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "R8",
+    "A40"
+   ],
+   "budge": "noutir",
+   "gloss": "dieu"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "vers, à"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N27",
+    "X1",
+    "O1",
+    "I9"
+   ],
+   "q": "0:1*2:3",
+   "budge": "akhouite-f",
+   "gloss": "son cirque lumineux (horizon)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M23",
+    "X1",
+    "L2",
+    "X1"
+   ],
+   "q": "0:1-2:3",
+   "budge": "soutonou bâiti",
+   "gloss": "roi de la Haute et de la Basse-Égypte"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N5",
+    "S29",
+    "R4",
+    "X1",
+    "Q3",
+    "F34"
+   ],
+   "q": "0-1-2:3*4-5",
+   "budge": "Sâḥatpouiâbrâîyâ",
+   "gloss": "prénom du Pharaon Amenemhaît Ier"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "S29",
+    "D2",
+    "D21",
+    "N31",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1:2-3:4:5",
+   "budge": "sâḥaraouî",
+   "gloss": "faire s'élever, monter",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "second sign: dark heart/drop shape on a short stem, Maspero's ḥr sign (same type as ḥr p.2 l.8); N31 printed as a double bar with T-shaped shrubs"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "vers, à"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "Q3",
+    "X1",
+    "N1"
+   ],
+   "q": "0*1:2",
+   "budge": "paît",
+   "gloss": "le ciel"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "W9",
+    "G17",
+    "G43",
+    "Z1"
+   ],
+   "budge": "khnoumou",
+   "gloss": "joindre, s'unir, s'amalgamer",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "last sign: thin vertical stroke with a small knot at its left middle, as after ḫnmt p.1 l.4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans, en"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M17",
+    "X1",
+    "N35",
+    "N5",
+    "A40"
+   ],
+   "q": "0-1:2:3-4",
+   "budge": "atonou",
+   "gloss": "le disque solaire"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "R8"
+   ],
+   "budge": "noutir",
+   "gloss": "dieu (placé en tête par honneur)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "V28",
+    "D36",
+    "F51",
+    "Z2"
+   ],
+   "q": "0-1:2*3",
+   "budge": "ḥaâou",
+   "gloss": "membres, corps"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "U23",
+    "D58",
+    "Aa1",
+    "Z9"
+   ],
+   "q": "0-1-2:3",
+   "budge": "âbkhou",
+   "gloss": "pénétrer dans, se mêler à"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "à l'état de"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D4",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "irouit",
+   "gloss": "faire"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "sou",
+   "gloss": "lui"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M17",
+    "G43"
+   ],
+   "budge": "aou",
+   "gloss": "(verbe auxiliaire)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "F32",
+    "N35",
+    "W24",
+    "G43",
+    "O1"
+   ],
+   "q": "0:1-2-3-4",
+   "budge": "khounou",
+   "gloss": "l'intérieur, le palais du roi, la cour",
+   "approx": [
+    "F32"
+   ],
+   "unsure": "first sign printed as a full hornless quadruped over N35 (Maspero's ẖ sign; the Glossaire khounou prints the same animal)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "à l'état de"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "S29",
+    "W11",
+    "D21",
+    "G43",
+    "A2"
+   ],
+   "q": "0-1:2-3-4",
+   "budge": "sâgârou",
+   "gloss": "faire taire, se taire, être silencieux"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F34",
+    "Z1",
+    "Z3"
+   ],
+   "q": "0:1-2",
+   "budge": "abouî",
+   "gloss": "cœur"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "à l'état de"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G28",
+    "G17",
+    "G43",
+    "A7",
+    "G37",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5",
+   "budge": "gâmouou",
+   "gloss": "endeuillés, gens en deuil",
+   "approx": [
+    "G37"
+   ],
+   "unsure": "small bird over the strokes printed with a long forked tail like the G36 type"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "D21",
+    "G43",
+    "X1",
+    "Z4",
+    "N1"
+   ],
+   "q": "0-1-2*3:4",
+   "budge": "raouiti",
+   "gloss": "double porte (raouiti-ouériti, le palais)",
+   "unsure": "last sign: flat bar with turned-down ends, the same type as N1 in pt p.1 l.7; a door sign (O31) may be meant"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G36",
+    "D21",
+    "X1",
+    "Z4",
+    "N1"
+   ],
+   "q": "0:1-2*3:4",
+   "budge": "ouériti",
+   "gloss": "grande (raouiti-ouériti, la double grande porte)",
+   "unsure": "same flat N1-type bar as in rwty"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "Aa1",
+    "X1",
+    "G17",
+    "G43",
+    "S20",
+    "A24",
+    "U33",
+    "M17"
+   ],
+   "q": "0:1-2-3-4-5-6-7",
+   "budge": "khatmouiti",
+   "gloss": "fermé (khatamou, sceller, fermer, clore)",
+   "approx": [
+    "S20"
+   ],
+   "unsure": "S20 printed like an ankh (loop, crossbar, short stub); A24 standing man holding a stick before him"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "V7",
+    "N35",
+    "M17",
+    "M17",
+    "X1",
+    "A21",
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1-2-3-4-5-6:7",
+   "budge": "shanouâtiou",
+   "gloss": "les gens du cercle, les courtisans, la cour",
+   "approx": [
+    "A21"
+   ],
+   "unsure": "classifier: standing man with tall headdress holding a staff"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans, à"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "D1",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "tapou",
+   "gloss": "tête (tapou-mâsâîti, la tête aux genoux)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "U1",
+    "G1",
+    "Q1",
+    "X1",
+    "D56",
+    "D56"
+   ],
+   "budge": "mâsâîti",
+   "gloss": "cuisse",
+   "approx": [
+    "D56"
+   ],
+   "unsure": "two bent legs (knees) printed side by side"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "Q3",
+    "D36",
+    "X1",
+    "Aa2",
+    "A1",
+    "B1",
+    "Z2"
+   ],
+   "q": "0:1:2*3-4-5:6",
+   "budge": "paîtou",
+   "gloss": "les hommes",
+   "approx": [
+    "Aa2"
+   ],
+   "unsure": "small dark tilted oval beside X1; Aa2 or N33"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "à l'état de"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G1",
+    "G17",
+    "G43",
+    "G37",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "iâmouou",
+   "gloss": "gémissants (pâouitou me iâmouou)",
+   "approx": [
+    "G37"
+   ],
+   "unsure": "small bird printed with a forked tail like the G36 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M17",
+    "G43"
+   ],
+   "budge": "aou",
+   "gloss": "(aou gârouît)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "W11",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1:2",
+   "budge": "gârouît",
+   "gloss": "or, mais, donc, ainsi"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "M17",
+    "S29",
+    "X1"
+   ],
+   "budge": "iasoutou",
+   "gloss": "particule: mais, or (iasoutou-raf)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21",
+    "I9"
+   ],
+   "q": "0:1",
+   "budge": "raf",
+   "gloss": "complément renforçant (iasoutou-raf)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "O35",
+    "D58",
+    "D54",
+    "N35"
+   ],
+   "q": "0-1-2:3",
+   "budge": "sâbou-ne",
+   "gloss": "avait expédié (iasoutou-raf sâbou-ne-ḥonou-f)",
+   "unsure": "no headword found in the Glossaire; transliteration taken from the quotation under iasoutou (PDF 131)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U36",
+    "A40",
+    "I9"
+   ],
+   "q": "0:2-1",
+   "budge": "ḥonou-f",
+   "gloss": "Sa Majesté",
+   "unsure": "I9 printed under U36, before the A40 classifier"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "budge": "mâshâou",
+   "gloss": "armée, soldats",
+   "approx": [
+    "A12"
+   ],
+   "unsure": "kneeling archer drawing a bow"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "I1",
+    "G1",
+    "Z2"
+   ],
+   "q": "0:1-2",
+   "budge": "âshâouiou",
+   "gloss": "nombreux"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "vers"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "N17",
+    "Z1",
+    "N21"
+   ],
+   "q": "0:1*2",
+   "budge": "tâou",
+   "gloss": "la terre, le pays",
+   "approx": [
+    "N21"
+   ],
+   "unsure": "plain bar (no grains) over a stroke and a dark wedge"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "V13",
+    "G17",
+    "V28",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4-5:6",
+   "budge": "Timaḥouiou",
+   "gloss": "les Timaḥou (Libyens)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "G39",
+    "A40",
+    "I9"
+   ],
+   "budge": "sâ",
+   "gloss": "fils",
+   "approx": [
+    "A40"
+   ],
+   "unsure": "seated figure printed J-shaped with a beard (the nṯr classifier type)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "S29",
+    "G17",
+    "M23",
+    "G43",
+    "A19",
+    "A40"
+   ],
+   "budge": "sâmasou",
+   "gloss": "âgé, aîné (sa sâmasou, le fils aîné)",
+   "approx": [
+    "A40"
+   ],
+   "unsure": "S29 G17 end l.2, the rest opens l.3; last sign J-shaped seated figure"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "en qualité de"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "D2",
+    "D21",
+    "Z4",
+    "N1",
+    "A40"
+   ],
+   "q": "0:1-2:3-4",
+   "budge": "ḥaraouî",
+   "gloss": "supérieur, chef",
+   "approx": [
+    "D2",
+    "A40"
+   ],
+   "unsure": "D2 printed as the dark heart/drop shape on a stem; last sign J-shaped seated figure"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M17",
+    "D21",
+    "Z4"
+   ],
+   "q": "0-1:2",
+   "budge": "arai",
+   "gloss": "celui qui appartient à (leur)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "R8",
+    "F35"
+   ],
+   "budge": "noutir nofir",
+   "gloss": "le dieu bon (titre des Pharaons)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "F12",
+    "S29",
+    "D21",
+    "X1",
+    "O34",
+    "N35"
+   ],
+   "q": "0-1-2:3-4:5",
+   "budge": "Sânouosrît",
+   "gloss": "Sanouosrît Ier"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "U33",
+    "M17"
+   ],
+   "budge": "ti",
+   "gloss": "préfixe (ti-sou, lui)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "sou",
+   "gloss": "lui"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "D54"
+   ],
+   "budge": "hâbou",
+   "gloss": "envoyer, dépêcher en mission"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "vers"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "V28",
+    "A24",
+    "X1",
+    "D40"
+   ],
+   "budge": "ḥaouît",
+   "gloss": "frapper",
+   "approx": [
+    "D40"
+   ],
+   "unsure": "V28 A24 end l.3; l.4 opens with D40 printed in two pieces (the stick above, the arm below) with X1 set between them"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N25",
+    "X1",
+    "Z1",
+    "Z3"
+   ],
+   "q": "0:1*2-3",
+   "budge": "saouîtou",
+   "gloss": "les pays étrangers",
+   "unsure": "under N25: X1 and a short stroke, with a tall column of three dashes at the right (Z3); stroke count of the plural uncertain"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "pour"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "S29",
+    "N29",
+    "D21",
+    "D40"
+   ],
+   "q": "0-1:2-3",
+   "budge": "sâqârou",
+   "gloss": "assommer, abattre, trancher"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "Z11",
+    "G17",
+    "G43",
+    "Z3"
+   ],
+   "budge": "amouiou",
+   "gloss": "ceux qui sont dans"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "S15",
+    "N35",
+    "W24",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2*3-4-5:6",
+   "budge": "Taḥounouou",
+   "gloss": "les Taḥounou, tribu libyenne",
+   "approx": [
+    "S15"
+   ],
+   "unsure": "first sign: bar with wavy strands hanging below"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "U33",
+    "M17"
+   ],
+   "budge": "ti",
+   "gloss": "préfixe (ti-sou ḥamou, or donc lui)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "sou",
+   "gloss": "lui"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N41",
+    "G1",
+    "D36"
+   ],
+   "q": "0-1:2",
+   "budge": "ḥamou",
+   "gloss": "or, mais, certes"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M17",
+    "M17",
+    "Z4",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1-2*3:4",
+   "budge": "aîi-f",
+   "gloss": "il alla"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "W25",
+    "N35",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1:2:3",
+   "budge": "anou-naf",
+   "gloss": "porter, apporter, amener"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "S29",
+    "N29",
+    "D21",
+    "G43",
+    "D40"
+   ],
+   "q": "0-1:2-3-4",
+   "budge": "sâqârouou",
+   "gloss": "captifs (sâqârouou ânoukhouou, prisonniers de guerre)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4-5:6",
+   "budge": "ânoukhouou",
+   "gloss": "vivants (prisonniers vivants)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "N35"
+   ],
+   "budge": "na",
+   "gloss": "de"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "S15",
+    "N35",
+    "W24",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2*3-4-5:6",
+   "budge": "Taḥounouou",
+   "gloss": "les Taḥounou, tribu libyenne",
+   "approx": [
+    "S15"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "Y5",
+    "N35",
+    "Y5",
+    "N35",
+    "X1",
+    "E1",
+    "Z2"
+   ],
+   "q": "0:1-2:3-4-5:6",
+   "budge": "manmonouîtou",
+   "gloss": "troupeau, principalement de gros bétail"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "nabît",
+   "gloss": "tout, toute"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "ane",
+   "gloss": "négation",
+   "approx": [
+    "D35"
+   ],
+   "unsure": "D35 printed as a wavy horizontal line"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M36",
+    "D21",
+    "E23",
+    "G43",
+    "N31",
+    "D54",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0:1-2-3-4:5-6-7:8",
+   "budge": "",
+   "gloss": "",
+   "unsure": "no Glossaire entry found for ḏrw 'limites'; N31 printed as a double bar with T-shaped shrubs"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "G43",
+    "A21",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2:3-4-5-6:7",
+   "budge": "samirouou",
+   "gloss": "amis (samirouou nou satpou-sâou, amis du palais)",
+   "approx": [
+    "G5"
+   ],
+   "unsure": "the same small perched bird over D21 as in smr p.1 l.1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "W24"
+   ],
+   "budge": "nou",
+   "gloss": "des (pluriel de na)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "U21",
+    "Z1",
+    "V17",
+    "Z1",
+    "O1"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "satpou-sâou",
+   "gloss": "le Pharaon, le palais royal",
+   "unsure": "U21 printed with the adze and its block as separate pieces"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "D54",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4-5:6",
+   "budge": "hâbou",
+   "gloss": "envoyer, dépêcher en mission"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "vers"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "Aa13",
+    "Z1"
+   ],
+   "budge": "gâsou",
+   "gloss": "côté (gâsou ameniti, le côté de l'Ouest)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "R14",
+    "X1",
+    "Z4",
+    "N25"
+   ],
+   "q": "0-1*2:3",
+   "budge": "ameniti",
+   "gloss": "l'Occident, l'Ouest",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "Z-shaped classifier (two bars joined by a diagonal), as in ẖnmt-swt p.1 l.5"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "pour"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21",
+    "D36",
+    "X1"
+   ],
+   "q": "0:1:2",
+   "budge": "radâît",
+   "gloss": "faire (devant un autre verbe)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1"
+   ],
+   "q": "0:1:2",
+   "budge": "rakhou",
+   "gloss": "savoir, connaître"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2",
+   "budge": "soutonou",
+   "gloss": "le roi"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G39",
+    "A40"
+   ],
+   "budge": "sâ",
+   "gloss": "fils",
+   "approx": [
+    "A40"
+   ],
+   "unsure": "J-shaped seated figure with beard (the nṯr classifier type)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "T31",
+    "G17",
+    "G43",
+    "Y1",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "sâshmouou",
+   "gloss": "condition, état, mesure",
+   "approx": [
+    "T31"
+   ],
+   "unsure": "first sign: loop on a stick crossed by a horizontal blade"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "L1",
+    "D21",
+    "G43",
+    "Z3"
+   ],
+   "q": "0:1-2-3",
+   "budge": "khopirou",
+   "gloss": "être, devenir, se produire"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma",
+   "gloss": "dans"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D36",
+    "F32",
+    "N35",
+    "W24",
+    "G43",
+    "U33",
+    "O1"
+   ],
+   "budge": "âkhounouîti",
+   "gloss": "les appartements privés du Pharaon, le sélamlik",
+   "approx": [
+    "F32",
+    "U33"
+   ],
+   "unsure": "D36 over the hornless quadruped (as ẖnw p.1 l.7) end l.7; l.8 opens N35 over W24, G43, a tall thin tapering stroke (taken as U33 ti, as the thin U33 of ti-sou p.2 l.3) and O1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G28",
+    "G17",
+    "Y1",
+    "N35"
+   ],
+   "q": "0-1-2:3",
+   "budge": "gâmou",
+   "gloss": "trouver"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "sou",
+   "gloss": "lui"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F13",
+    "Q3",
+    "X1",
+    "Z9",
+    "D54",
+    "A1",
+    "Z3"
+   ],
+   "q": "0:1*2-3:4-5-6",
+   "budge": "ouâpouatiou",
+   "gloss": "messagers, envoyés",
+   "unsure": "last sign a vertical row of dashes (Z3)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "ḥar",
+   "gloss": "sur",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "dark heart/drop shape on a stem over a short stroke"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31"
+   ],
+   "q": "0-1-2:3",
+   "budge": "ouâît",
+   "gloss": "chemin, voie, route"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F22",
+    "D54",
+    "N35",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4:5",
+   "budge": "pahou",
+   "gloss": "atteindre, arriver à",
+   "approx": [
+    "F22"
+   ],
+   "unsure": "first sign printed as a dark leaf-like shape with a curled stalk; Maspero reads pahou, so the lion's hindquarters F22 (not the rib F42)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "budge": "sou",
+   "gloss": "lui"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra",
+   "gloss": "à"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "N5"
+   ],
+   "q": "0:1-2-3",
+   "budge": "taroui",
+   "gloss": "saison, temps"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "N35"
+   ],
+   "budge": "na",
+   "gloss": "de"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "Aa1",
+    "M12",
+    "G1",
+    "G43",
+    "Z4",
+    "N2"
+   ],
+   "q": "0-1-2-3*4-5",
+   "budge": "khâoui",
+   "gloss": "soir, nuit",
+   "approx": [
+    "N2"
+   ],
+   "unsure": "classifier: T-shaped bar with a pendant ending in a lozenge"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "ane",
+   "gloss": "particule interrogative (ane sapou, n'est-ce pas l'occasion de)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "O34",
+    "Q3",
+    "O50"
+   ],
+   "q": "0:1*2",
+   "budge": "sapou",
+   "gloss": "fois, occasion"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "S29",
+    "M17",
+    "K1",
+    "N35",
+    "N35",
+    "T14",
+    "D54",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1-2:3-4:5:6-7:8",
+   "budge": "sâanounou-naf",
+   "gloss": "courir, faire hâte, être pressé",
+   "approx": [
+    "T14"
+   ],
+   "unsure": "sign over D54: a thin arc with a curl at its right end; T14 or F46"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D21",
+    "Z1",
+    "S29",
+    "Z4",
+    "N31"
+   ],
+   "q": "0:1-2-3:4",
+   "budge": "râsi",
+   "gloss": "beaucoup, très, fort"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D58",
+    "M17",
+    "G43",
+    "V31",
+    "G5",
+    "Z5"
+   ],
+   "q": "0-1-2:3-4-5",
+   "budge": "baoukou",
+   "gloss": "épervier (ou faucon)",
+   "approx": [
+    "Z5"
+   ],
+   "unsure": "small bird perched on V31 at the end of l.9 (read G43 for Maspero's baoukou); G5 and a thin hooked stroke with a tick open l.10"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D36",
+    "Aa1",
+    "H5",
+    "I9"
+   ],
+   "q": "0:1-2:3",
+   "budge": "âkhou-f",
+   "gloss": "voler, s'envoler"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "V28",
+    "N35",
+    "D36"
+   ],
+   "q": "0-1:2",
+   "budge": "ḥinâ",
+   "gloss": "avec"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "D54",
+    "A1",
+    "Z2",
+    "I9"
+   ],
+   "q": "0-1-2*3-4:5:6",
+   "budge": "shamsouou-f",
+   "gloss": "ses serviteurs"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "ane",
+   "gloss": "négation (ane-radâît, sans faire)",
+   "approx": [
+    "D35"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D21",
+    "D36",
+    "X1"
+   ],
+   "q": "0:1:2",
+   "budge": "radâît",
+   "gloss": "faire (devant un autre verbe)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1"
+   ],
+   "q": "0:1:2",
+   "budge": "rakhou",
+   "gloss": "savoir, connaître"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "S29",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "sit",
+   "gloss": "le, cela (pronom suffixe)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2",
+    "I9"
+   ],
+   "q": "0-1:2:3",
+   "budge": "mashâouou-f",
+   "gloss": "son armée",
+   "approx": [
+    "A12"
+   ],
+   "unsure": "kneeling archer"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "M17",
+    "S29",
+    "X1",
+    "G43"
+   ],
+   "budge": "iasoutou",
+   "gloss": "particule: mais (iasoutou hâbou ...)",
+   "unsure": "G43 at the line end read with ist (Maspero iasoutou, p.2 l.9-p.3 l.3 quotation); the sentence continues on p.3"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "G43",
+    "D54"
+   ],
+   "budge": "hâbou",
+   "gloss": "envoyer, dépêcher en mission"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra, re",
+   "gloss": "à, vers",
+   "unsure": "the flat oval under D54 is D21 in this type (as in the Glossaire's hârou, ârou); Glossaire s.v. ra cites p.3 l.1"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M23",
+    "F31",
+    "S29",
+    "G43",
+    "A17",
+    "A1",
+    "B1",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4*5*6:7",
+   "budge": "masouou-soutonou",
+   "gloss": "les enfants du roi",
+   "unsure": "honorific transposition (M23 first); A17 child with hand to mouth, A1, B1 woman, all over Z2"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "E34",
+    "N35",
+    "W24",
+    "G43",
+    "M17",
+    "M17",
+    "G43",
+    "Z1",
+    "Z3"
+   ],
+   "q": "0:1-2-3-4-5-6-7-8",
+   "budge": "ouânouiou",
+   "gloss": "ceux qui sont",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "last two signs: a vertical stroke with a small knot at its left middle (nearest Z1), then a dashed vertical line of three short dashes (read Z3); the Glossaire's citation (s.v. ouânou) prints instead a flat mat-like sign over strokes"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17",
+    "M3",
+    "Aa1",
+    "X1",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1:2*3:4-5",
+   "budge": "me-khâit",
+   "gloss": "derrière, à la suite de, après",
+   "unsure": "I9 is set at the top right over the following G17; Maspero's own citation (s.v. ouânou) reads me-khâit mâshâou with no -f"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma, me",
+   "gloss": "dans, avec",
+   "unsure": "the small owl under I9; not read in Maspero's citation 'me-khâit mâshâou poun'"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "budge": "mâshâou",
+   "gloss": "armée",
+   "unsure": "footnote 1 call before this word (PR l.23, PG l.12, OC l.4 variants)"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "Q3",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "poun",
+   "gloss": "ce, cet"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "N35",
+    "M17",
+    "S29",
+    "A26",
+    "A2",
+    "N35",
+    "X1",
+    "G43"
+   ],
+   "q": "0:1*2-3-4-5:6-7",
+   "budge": "naîsou",
+   "gloss": "appeler à haute voix, proclamer, annoncer",
+   "approx": [
+    "A26"
+   ],
+   "unsure": "standing figure with two antenna-like strokes on the head, arm raised; nearest A26; passive .n.tw kept in the word; footnote 2 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "N35"
+   ],
+   "budge": "ne",
+   "gloss": "à (régime indirect)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "T21",
+    "D36",
+    "Z1",
+    "A1"
+   ],
+   "q": "0:1*2-3",
+   "budge": "ouâou",
+   "gloss": "un, l'un"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "ame",
+   "gloss": "là (adverbe)",
+   "unsure": "footnote 3 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M17",
+    "S29",
+    "X1"
+   ],
+   "budge": "",
+   "gloss": "",
+   "unsure": "ist: no Glossaire entry located"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "G43",
+    "A1"
+   ],
+   "budge": "ou-i",
+   "gloss": "moi (régime)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "P6",
+    "D36",
+    "D54",
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1:2-3:4*5",
+   "budge": "âhâou",
+   "gloss": "se tenir debout, être debout, être"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "F21",
+    "G17",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2:3",
+   "budge": "sâdamou",
+   "gloss": "entendre, écouter",
+   "approx": [
+    "F21"
+   ],
+   "unsure": "small dark curved sign (ear?)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "P8",
+    "G43",
+    "A2",
+    "I9"
+   ],
+   "q": "0-1-2:3",
+   "budge": "kharâou",
+   "gloss": "voix"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "M17",
+    "G43",
+    "I9"
+   ],
+   "q": "0-1:2",
+   "budge": "aou",
+   "gloss": "être (auxiliaire)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "har",
+   "gloss": "à, sur (marque du passé)",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "dark pear-shaped sign on a stem"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "S43",
+    "D46",
+    "G43",
+    "A2"
+   ],
+   "q": "0-1:2-3",
+   "budge": "moudou",
+   "gloss": "parler",
+   "unsure": "footnote 4 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "M17",
+    "G43",
+    "A1"
+   ],
+   "budge": "aou",
+   "gloss": "être (auxiliaire)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "en état de"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "D36",
+    "D21",
+    "N31"
+   ],
+   "q": "0:1:2",
+   "budge": "ârou",
+   "gloss": "monter, s'en aller",
+   "approx": [
+    "N31"
+   ],
+   "unsure": "N31 drawn as three small plants under the D21 oval"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "V4",
+    "G1",
+    "G43",
+    "N31"
+   ],
+   "budge": "ouâou",
+   "gloss": "lointain, loin",
+   "approx": [
+    "N31"
+   ],
+   "unsure": "N31 drawn as a bar crossed by small plants"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "Q3",
+    "O34",
+    "Aa1",
+    "Z9"
+   ],
+   "q": "0:1:2*3",
+   "budge": "pasakhou",
+   "gloss": "se fendre, se diviser"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "F34",
+    "Z1",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "abouî, iâbouî",
+   "gloss": "cœur",
+   "unsure": "heart drawn as a jar with side handles"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "O34",
+    "N37",
+    "D54"
+   ],
+   "q": "0:1:2",
+   "budge": "sashou",
+   "gloss": "déployer, dégager, ouvrir; passer",
+   "approx": [
+    "N37"
+   ],
+   "unsure": "middle sign an oblong frame with three diagonal hatch strokes (as at p.4 l.5)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D36",
+    "Z1",
+    "G43",
+    "Z4",
+    "A1"
+   ],
+   "q": "0:1-2*3-4",
+   "budge": "âouî",
+   "gloss": "les deux mains, les deux bras",
+   "unsure": "Z4 set as two oblique strokes over the bird"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "O34",
+    "D46",
+    "G1",
+    "G31",
+    "G37"
+   ],
+   "q": "0:1-2-3-4",
+   "budge": "sadâou",
+   "gloss": "tremblement, frisson"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "Aa1",
+    "D21",
+    "A15",
+    "D36"
+   ],
+   "q": "0:1-2:3",
+   "budge": "khârou",
+   "gloss": "tomber"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G17"
+   ],
+   "budge": "ma, me",
+   "gloss": "dans, sur (avec mouvement)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D36",
+    "X1",
+    "F51",
+    "A1"
+   ],
+   "q": "0:1*2-3",
+   "budge": "âît, âouîtou",
+   "gloss": "membres",
+   "approx": [
+    "F51"
+   ],
+   "unsure": "small curl"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1",
+   "budge": "nabou, nabît",
+   "gloss": "tout, chaque"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N35",
+    "I9",
+    "D36",
+    "D54"
+   ],
+   "q": "0:1:2-3",
+   "budge": "nafaâ",
+   "gloss": "se glisser en rampant"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1",
+   "budge": "nai, néi",
+   "gloss": "à moi"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "G43",
+    "A1"
+   ],
+   "budge": "ou-i",
+   "gloss": "moi (régime)"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "en, dans"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "N35",
+    "I9",
+    "X1",
+    "I9",
+    "X1",
+    "D54"
+   ],
+   "q": "0:1:2-3:4*5",
+   "budge": "nefâtfâît",
+   "gloss": "ramper",
+   "unsure": "footnote 5 call after this group and the following r"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra, re",
+   "gloss": "pour (avec les verbes)",
+   "unsure": "set under the second group of nefâtfâît"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "V28",
+    "V28",
+    "D54"
+   ],
+   "budge": "hahou",
+   "gloss": "chercher"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1",
+   "budge": "nai, néi",
+   "gloss": "à moi"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1"
+   ],
+   "q": "0-1:2",
+   "budge": "sâît, isâît",
+   "gloss": "siège, place",
+   "approx": [
+    "Q1"
+   ],
+   "unsure": "tall dark sign with a step at the top right"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D46",
+    "W11",
+    "A7"
+   ],
+   "q": "0:1-2",
+   "budge": "dagâou",
+   "gloss": "s'accroupir, se cacher",
+   "approx": [
+    "W11"
+   ],
+   "unsure": "U-shaped stand with a hanging drip inside"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D21",
+    "D36",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1:2-3",
+   "budge": "rddît (rdi)",
+   "gloss": "donner, placer, mettre",
+   "unsure": "forearm under D21 drawn as D36; footnote 6 call after the next word"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G43",
+    "A1"
+   ],
+   "budge": "ou-i",
+   "gloss": "moi (régime)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Z11",
+    "G17",
+    "X1",
+    "G43"
+   ],
+   "budge": "amouitou, améît",
+   "gloss": "entre"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D58",
+    "G29",
+    "G1",
+    "X1",
+    "Z4",
+    "M2",
+    "M2"
+   ],
+   "q": "0-1-2-3:4-5*6",
+   "budge": "bâîti",
+   "gloss": "les deux buissons",
+   "approx": [
+    "M2",
+    "M2"
+   ],
+   "unsure": "classifier (two small flowered plant clumps) printed at the start of l.6; footnote 7 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra, re",
+   "gloss": "à, vers"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D4",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1:2",
+   "budge": "irouît",
+   "gloss": "faire",
+   "unsure": "r irt wꜣt ...: footnote 8 gives PB l.5, PR l.28-29, PG/OC variants (no version said to be adopted)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31"
+   ],
+   "q": "0-1-2:3",
+   "budge": "ouâît",
+   "gloss": "chemin, voie, route",
+   "approx": [
+    "N31"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "N40",
+    "G17",
+    "G43",
+    "D54",
+    "A1",
+    "S29"
+   ],
+   "q": "0-1-2-3-4-5",
+   "budge": "shamou",
+   "gloss": "aller, cheminer",
+   "unsure": "hatched pool on crossed legs = N40; Maspero discusses the phrase s.v. âoudou (PR's ra-âoudouît ouâît shamounou-si); footnote 8 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D4",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "irouît",
+   "gloss": "faire",
+   "unsure": "irouît-i shamît 'je me mis en route'; footnote 9 call after"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "N40",
+    "G17",
+    "X1",
+    "D54",
+    "G43"
+   ],
+   "q": "0-1-2:3-4",
+   "budge": "shamouît, shamît",
+   "gloss": "aller, cheminer",
+   "unsure": "footnote 10 call before (OC, PR, PB variants 'sans marque du passé')"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "W17",
+    "N35",
+    "X1",
+    "M17",
+    "M17",
+    "X1",
+    "P1"
+   ],
+   "q": "0-1:2-3-4-5:6",
+   "budge": "khountiti",
+   "gloss": "celui qui va au Sud, celui qui vient",
+   "unsure": "W17 N35:X1 at the end of l.6, M17 M17 and X1 over the boat at the start of l.7"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D35"
+   ],
+   "budge": "ani, ane",
+   "gloss": "ne ... pas",
+   "unsure": "flat undulating sign under the boat of khountiti; same type as the negation at l.8; Glossaire s.v. ani cites p.3 l.7, 8"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "V31",
+    "G1",
+    "A2",
+    "A1"
+   ],
+   "q": "0:1-2-3",
+   "budge": "kâouî, kâî",
+   "gloss": "penser à, désirer"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "F42",
+    "D21",
+    "D54",
+    "A1"
+   ],
+   "q": "0:1-2-3",
+   "budge": "sapirou",
+   "gloss": "atteindre, arriver à"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra, re",
+   "gloss": "à"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "F32",
+    "N35",
+    "W24",
+    "G43",
+    "O1"
+   ],
+   "q": "0-1:2*3-4",
+   "budge": "khounou",
+   "gloss": "l'intérieur, le palais du roi, la cour, la patrie",
+   "approx": [
+    "F32"
+   ],
+   "unsure": "type shows a whole quadruped (raised neck, legs) under D21 of the previous word, not the belly-with-teats; Glossaire spelling has the same animal"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Q3",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "poun",
+   "gloss": "ce, cet",
+   "unsure": "Q3 under the O1 of khounou"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Aa1",
+    "D52",
+    "X1",
+    "Z3A",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1:2-3-4:5",
+   "budge": "khoumetou",
+   "gloss": "penser, s'imaginer, se flatter de",
+   "unsure": "three short horizontal dashes stacked (Z3A) after X1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "L1",
+    "D21"
+   ],
+   "q": "0:1",
+   "budge": "khopirou",
+   "gloss": "être, devenir, se produire"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "M16",
+    "G1",
+    "D36",
+    "M17",
+    "M17",
+    "X1",
+    "A24",
+    "Z2"
+   ],
+   "q": "0-1-2:3*4*5-6:7",
+   "budge": "hââît, pl. hââouîtou",
+   "gloss": "guerre",
+   "unsure": "classifier A24 and Z2 printed at the start of l.8"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D35"
+   ],
+   "budge": "ani, ane",
+   "gloss": "ne ... pas",
+   "unsure": "flat undulating sign under the Z2 of the preceding word"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "I10",
+    "D46",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "budge": "zadou",
+   "gloss": "dire",
+   "unsure": "D46 lies under the cobra's sweep"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1"
+   ],
+   "q": "0-1:2",
+   "budge": "ânoukhou",
+   "gloss": "vie"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D21",
+    "Aa18",
+    "I9",
+    "Z1"
+   ],
+   "q": "0-1:2-3",
+   "budge": "ra-sâ-f",
+   "gloss": "derrière lui, après lui",
+   "approx": [
+    "Aa18"
+   ],
+   "unsure": "D21 set under N35:Aa1 of ânoukhou; sꜣ is a dark anvil-shaped sign with a knobbed pin"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "N35",
+    "U33",
+    "G17",
+    "M17",
+    "T14",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2-3-4:5-6",
+   "budge": "nomaî",
+   "gloss": "s'allonger, s'étendre, s'écarter(?)",
+   "approx": [
+    "U33"
+   ],
+   "unsure": "second sign a tall thin sinuous stroke with a thickened foot under N35; code uncertain"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "U1",
+    "Aa11",
+    "D36",
+    "X1",
+    "Z4",
+    "Z5",
+    "A1"
+   ],
+   "q": "0:1:2-3*4:5-6",
+   "budge": "mââouîti",
+   "gloss": "les deux côtés, les flancs"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "dans"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "O4",
+    "G1",
+    "G43",
+    "N16",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "hâouou",
+   "gloss": "les lieux, les circonstances (de lieu)",
+   "approx": [
+    "N16"
+   ],
+   "unsure": "classifier a flat bar with a small chevron on top, over three strokes"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N35",
+    "O4",
+    "X1",
+    "M1",
+    "O1"
+   ],
+   "q": "0:1*2-3-4",
+   "budge": "nouhâit",
+   "gloss": "le Sycomore (canton)",
+   "unsure": "footnote 1 call after (Ramesside version)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "F36",
+    "G1",
+    "Z1",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "sâmâ",
+   "gloss": "joindre, s'unir à",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "F36 printed as a T-bar on a stem ending in a spade/drop; third sign vertical stroke with a small knot/cross at its left middle (Maspero's type); nearest Z1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "avec (complément)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N18",
+    "Z1"
+   ],
+   "q": "0:1",
+   "budge": "iou",
+   "gloss": "île"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "S29",
+    "F35",
+    "G43"
+   ],
+   "budge": "Sanofraouî",
+   "gloss": "Snefrou (roi de la IVe dynastie)",
+   "unsure": "in a cartouche"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G36",
+    "D21",
+    "N37",
+    "N5",
+    "Z1",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2:3*4-5:6",
+   "budge": "ouârashou",
+   "gloss": "passer le jour, passer le temps"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "budge": "ame",
+   "gloss": "là",
+   "unsure": "footnote 2: PB l.9 'a passé' this word"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "dans"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "Aa8",
+    "I10",
+    "N21",
+    "Z1"
+   ],
+   "q": "0:1-2-3",
+   "budge": "âzou, âdou, âdi",
+   "gloss": "sol, champ",
+   "approx": [
+    "Aa8",
+    "N21"
+   ],
+   "unsure": "first sign a bar with three short crossing uprights; third a flat dark wedge/Z-shaped sign"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N35"
+   ],
+   "budge": "ne",
+   "gloss": "de",
+   "unsure": "set under the last signs of âzou"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M20",
+    "X1",
+    "N21"
+   ],
+   "q": "0-1:2",
+   "budge": "sakhît, sokhît",
+   "gloss": "champ, plaine",
+   "approx": [
+    "N21"
+   ],
+   "unsure": "dark flat wedge under X1 (same sign as in âzou)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "T3",
+    "N5",
+    "I10",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2-3:4",
+   "budge": "hazou",
+   "gloss": "repartir au matin",
+   "unsure": "footnote 3 call after"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "E34",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "ouânou",
+   "gloss": "être, exister"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "O4",
+    "D21",
+    "G43",
+    "N5"
+   ],
+   "q": "0:1-2-3",
+   "budge": "hârou",
+   "gloss": "jour"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "Aa1",
+    "Q3",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1:2-3:4",
+   "budge": "khapou",
+   "gloss": "voyager, cheminer; rejoindre en marchant"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "O34",
+    "A1",
+    "Z1"
+   ],
+   "q": "0:1-2",
+   "budge": "sa",
+   "gloss": "individu, personne"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "P6",
+    "D36",
+    "D54"
+   ],
+   "q": "0-1:2",
+   "budge": "âhâou",
+   "gloss": "se tenir debout, être debout"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "dans"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "D21",
+    "Z1",
+    "V4",
+    "G1",
+    "X1",
+    "N31",
+    "A1"
+   ],
+   "q": "0:1-2-3-4:5-6",
+   "budge": "ra-ouâît",
+   "gloss": "la bouche du chemin, la chaussée",
+   "approx": [
+    "N31"
+   ],
+   "unsure": "footnote 4: PB l.11 and OC l.6 have the group without the final A1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "Z1",
+    "N35",
+    "I9"
+   ],
+   "q": "0:1-2-3-4:5",
+   "budge": "tarou",
+   "gloss": "interpeller, supplier",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "fourth sign vertical stroke with a small knot/cross at its left middle (Maspero's type); nearest Z1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G43",
+    "A1"
+   ],
+   "budge": "ou-i",
+   "gloss": "moi (régime)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G54",
+    "A2",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1-2:3",
+   "budge": "sanadou",
+   "gloss": "craindre, avoir peur"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G43",
+    "A1"
+   ],
+   "budge": "ou-i",
+   "gloss": "moi (régime)",
+   "unsure": "footnote 5: PB l.11 and OC l.6 omit this word"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "L1",
+    "D21",
+    "N35"
+   ],
+   "q": "0:1-2",
+   "budge": "khopirou",
+   "gloss": "être, devenir, se produire"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "N5"
+   ],
+   "q": "0:1-2-3",
+   "budge": "tarouî, tarî",
+   "gloss": "saison, temps"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "N35"
+   ],
+   "budge": "ne",
+   "gloss": "de",
+   "unsure": "set under N5"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "F31",
+    "S29",
+    "M17",
+    "M17",
+    "X1",
+    "Y2",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5:6",
+   "budge": "masouîtou",
+   "gloss": "le repas du soir",
+   "approx": [
+    "Y2"
+   ],
+   "unsure": "cylinder with rounded ends and an inner line under X1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "S29",
+    "Aa18",
+    "G1",
+    "V28",
+    "D61",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2-3-4-5:6",
+   "budge": "sâhou",
+   "gloss": "s'approcher de, arriver à",
+   "approx": [
+    "Aa18",
+    "D61"
+   ],
+   "unsure": "sꜣ a dark anvil with knobbed pin; classifier at the start of l.4: two small hooks on a bar with a leg rising at right over a low hump, unidentified (nearest D61); .n.i after it on l.4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D21"
+   ],
+   "budge": "ra, re",
+   "gloss": "à, vers"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D46",
+    "W19",
+    "M17",
+    "N21",
+    "Z1"
+   ],
+   "q": "0-1-2-3-4",
+   "budge": "damaî",
+   "gloss": "ville, bourg, localité",
+   "approx": [
+    "N21"
+   ],
+   "unsure": "dark flat wedge with a stroke, set over the N35 that follows"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N35"
+   ],
+   "budge": "ne",
+   "gloss": "de"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "W11",
+    "G1",
+    "G43",
+    "E1",
+    "O49"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "Gâou",
+   "gloss": "nom d'une ville",
+   "unsure": "footnote 6 call after"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "U28",
+    "G1",
+    "Z9",
+    "P1",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2:3-4:5",
+   "budge": "zâouî, zâî",
+   "gloss": "passer, franchir un cours d'eau",
+   "approx": [
+    "U28"
+   ],
+   "unsure": "first sign a tall dark drop on a crescent base"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "dans"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G43",
+    "S29",
+    "Aa1",
+    "X1",
+    "W10",
+    "P1"
+   ],
+   "q": "0-1-2*3*4:5",
+   "budge": "ouaskhouit",
+   "gloss": "chaland, galiote",
+   "approx": [
+    "W10"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1",
+   "budge": "ani, ane",
+   "gloss": "ne ... pas, sans",
+   "unsure": "D35 printed over a bowl (N41) over N35; Errata p.184: 'P.4 l.4, lire [D35 over N41 over N35] ane-hamou au lieu de [N41 over N35]' — this copy already shows D35"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N41",
+    "G17",
+    "G43",
+    "P10",
+    "S29"
+   ],
+   "q": "0-1-2-3-4",
+   "budge": "hamou",
+   "gloss": "gouvernail",
+   "approx": [
+    "N41",
+    "P10"
+   ],
+   "unsure": "N41 is set between D35 and N35 of the negation; oar classifier and .s at the start of l.5"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G17"
+   ],
+   "budge": "me",
+   "gloss": "avec, par"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "P5",
+    "G43",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "budge": "nifou, pl. nifouou",
+   "gloss": "air, vent, souffle",
+   "unsure": "footnote 7 call after (restitution of the group from PB l.14 traces and PR l.39; no brackets printed)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "N35"
+   ],
+   "budge": "ne",
+   "gloss": "de"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "R14",
+    "X1",
+    "G1",
+    "N21",
+    "Z1"
+   ],
+   "q": "0-1-2-3:4",
+   "budge": "ameniti",
+   "gloss": "de l'Ouest (Amentît, l'Occident)",
+   "approx": [
+    "N21"
+   ],
+   "unsure": "dark wedge over a stroke"
+  }
+ ]
+}

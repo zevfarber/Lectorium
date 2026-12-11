@@ -4,7 +4,7 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| sinuhe-01 | Maspero pp. 1–4 | Maspero 1908 pp. 1–4 | todo |
+| sinuhe-01 | Maspero pp. 1–4 | Maspero 1908 pp. 1–4 | established |
 | sinuhe-02 | Maspero pp. 4–8 | Maspero 1908 pp. 4–8 | todo |
 | sinuhe-03 | Maspero pp. 8–11 | Maspero 1908 pp. 8–11 | todo |
 | sinuhe-04 | Maspero pp. 11–15 | Maspero 1908 pp. 11–15 | todo |

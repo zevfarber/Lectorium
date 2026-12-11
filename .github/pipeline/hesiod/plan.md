@@ -1,6 +1,6 @@
 # Hesiod — plan
 
-16 of 18 parts published. Parts end only where Evelyn-White begins a paragraph.
+17 of 18 parts published. Parts end only where Evelyn-White begins a paragraph.
 
 | part | cite | lines | status |
 |---|---|---|---|
@@ -20,5 +20,5 @@
 | hesiod-014 | WD 293–404 | 111 | published |
 | hesiod-015 | WD 405–503 | 99 | published |
 | hesiod-016 | WD 504–608 | 105 | published |
-| hesiod-017 | WD 609–716 | 108 | todo |
+| hesiod-017 | WD 609–716 | 108 | published |
 | hesiod-018 | WD 717–828 | 112 | todo |

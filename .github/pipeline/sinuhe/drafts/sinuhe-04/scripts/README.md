@@ -7,3 +7,4 @@ Full build:      PYTHONDONTWRITEBYTECODE=1 python3 build.py && PYTHONDONTWRITEBY
 words-*.spec format: key | reading | say | roles | morph   (see the comment at the head of ../../sinuhe-03/scripts/words.spec)
 units_text_*.py: UNITS = [(first_word, last_word, p, l, i, n[, extra]), ...]
 Once a reviewer edits units.json directly, these sources are STALE.
+Review pass 1 edits: pass1_review_a.py (units 0–46) and pass1_review_b.py (units 47–89), each run once on units.json (2026-12-12). review.md = review-1a.md + review-1b.md.

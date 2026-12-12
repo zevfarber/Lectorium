@@ -11,7 +11,7 @@ every sign you write must be seen in the type.
 
 Scan: source/raw/maspero1908.pdf ; PDF page = printed page + 68 (p. 20 = PDF 88, p. 21 = 89, p. 22 = 90, p. 23 = 91, p. 24 = 92).
 Render with: python3 ../run3/page.py source/raw/maspero1908.pdf <pdfpage> --zoom 4 --clip x0,y0,x1,y1 --out <file.png>
-(page is 404 x 549 pt; text block roughly x 75-320; rows ~19 pt apart from y ~65). Put images in your own scratch dir
+(page is 404 x 549 pt; text block roughly x 40-335 — sinuhe-06 correction: not 75-320; rows ~25.6 pt apart from y ~45). Put images in your own scratch dir
 (given in your task). Read ONE printed row at a time at zoom 4, in two or three horizontal halves/thirds if needed; look at every
 sign. Use Unicode/Gardiner knowledge to name the signs; Maspero's type often has forms without exact Gardiner match: take the
 nearest code, list it in "approx", say what the type shows in "unsure".

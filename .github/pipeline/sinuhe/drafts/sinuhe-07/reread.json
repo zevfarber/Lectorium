@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "place": "p.24 l.13 w122-123",
+   "before": "Aa1 D36 S29 G43 q 0:1-2-3 | D36 N35 A1 q 0:1-2",
+   "after": "Aa1 D36 S29 G43 D36 q 0:1-2-3-4 | N35 A1 q 0:1",
+   "why": "re-divided: the arm over N35 is the same plain forked forearm as the ꜥ of ḫws and of ꜥwy (l.2); Maspero's Glossaire headword khâousou prints Aa1:D36 S29 G43 followed by this lying arm as classifier, so it closes ḫws; N35 A1 then spells néi exactly"
+  },
+  {
+   "place": "p.24 l.6 w45-46",
+   "before": "M17 D21 X1 q 0-1:2 | A40 Y1 I9 q 0-1:2",
+   "after": "M17 D21 X1 A40 Y1 I9 q 0-1:2-3-4:5",
+   "why": "re-divided: the seated figure and Y1 are the classifiers that close ir.t and I9 is its suffix -f (determinatives close a word, suffix stays in it); Glossaire quotes ḥar arait-f for p.24 l.5-6; no sign changed"
+  },
+  {
+   "place": "p.25 l.2 w15-16",
+   "before": "N35 D36 D36 q 0:1:2 | Y3",
+   "after": "N35 D36 D36 Y3 q 0:1:2-3",
+   "why": "merged: Y3 is the classifier (ideogram) of the word whose phonetic signs fn 3 says PB omits; determinative closes the word; the two arms are the ꜥ forearm type, so N35 D36 D36 Y3 spells naââou; marked restored as fn 3 (as shandouît fn 6)"
+  },
+  {
+   "place": "p.25 l.1 tathouou",
+   "before": "V13 X1 V28 G43 D36 A1 Z3 q 0:1-2-3-4:5-6",
+   "after": "V13 X1 V28 G43 D36 A1 Z3 q 0:1-2-3-4:5-6",
+   "why": "kept: re-read from the type, the signs are V13:X1 V28 G43 arm:A1 Z3; the arm stands over A1 with the classifiers and is printed so in the Glossaire's own spelling, i.e. a classifier, so ṯ-ꜣ-ḥ-w spell tathouou"
+  },
+  {
+   "place": "p.25 l.4 dâdâî",
+   "before": "D36 D36 A1 q 0:1-2",
+   "after": "D37 D37 A1 q 0:1-2",
+   "why": "recoded: same arm form as every rdi/di arm (house rule D37 for the plain forearm of rdi/di; p.24 l.13 dd already D37 D37); not D46, whose dark lying hand is distinct in raoudou on the same row; no sign added"
+  },
+  {
+   "place": "p.25 l.4 O1:D4",
+   "before": "O1 D4 q 0:1",
+   "after": "O1 | D4",
+   "why": "re-divided: O1 is not a classifier of raoudou (which closes with V24) nor of D4; the stacked group holds the noun pr and the verb ir(w), as Maspero cites p.25 l.4 under both parou and irou; signs unchanged"
+  },
+  {
+   "place": "p.25 l.6 sâkhakarou",
+   "before": "S29 F32 D21 T8 D36 q 0-1:2-3:4",
+   "after": "S29 F32 D21 T8 D36 q 0-1:2-3:4",
+   "why": "kept: no k sign and no misidentified sign — the only candidate (the sign under T8) is the forked forearm, clearly unlike Maspero's V31; the spelling is defective in the type compared with p.12 l.9; nothing added"
+  },
+  {
+   "place": "p.25 l.4 tâou; p.25 l.6 mai",
+   "before": "l.4 N16 N25 Z1; l.6 W19 M17",
+   "after": "unchanged",
+   "why": "kept: p.25 has 9 rows; the margin 5 stands beside the row ending D46 W19 M17 N25 Z1 (damai); N16:N25:Z1 opens row 4 (row 3 opens with R8) and W19 M17 opens row 6; both are first words of a row, cited one line early by Maspero (citation slip)"
+  },
+  {
+   "place": "p.24 l.2 ḥar",
+   "before": "l.2 D2 Z1",
+   "after": "unchanged",
+   "why": "kept: row 1 ends with masouou-soutonou and holds no D2; D2:Z1 is the first group of row 2 (margin 5 and 10 confirm the count); Maspero's 'p.24 l.1' is a slip"
+  }
+ ]
+}

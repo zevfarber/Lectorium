@@ -115,7 +115,7 @@
     "Z3"
    ],
    "q": "0:1-2-3-4:5-6",
-   "unsure": "fn 1 call after this word (PB l.302 after Erman's collation); Glossaire tathouou (s.v. mirou) does not fit the signs: D36 (ꜥ) has no vowel â in his transliteration",
+   "unsure": "fn 1 call after this word (PB l.302 after Erman's collation); the plain forearm over A1 is a classifier, not phonetic ꜥ: Maspero's Glossaire (s.v. mirou, mirou tathouou p.25 l.1) prints V13:X1 V28 G43 + lying arm + A1 Z3, so his tathouou without â fits; classifier arm coded D36 as the type shows it",
    "budge": "tathouou",
    "gloss": "arpenteurs (mirou tathouou « directeur des arpenteurs »)"
   },
@@ -243,23 +243,14 @@
    "signs": [
     "N35",
     "D36",
-    "D36"
-   ],
-   "q": "0:1:2",
-   "budge": "naââou",
-   "gloss": "verbe actif à deuxième radicale redoublée : dessiner, peindre, écrire (mirou sazâatiou ḥar nââou « l'administrateur des gens du collier fit les dessins »)",
-   "unsure": "Glossaire naââou (p.25 l.2) spells N35 D36 D36 + Y3 as one word; the established text splits off Y3"
-  },
-  {
-   "page": 25,
-   "plate": "PB",
-   "line": 2,
-   "signs": [
+    "D36",
     "Y3"
    ],
-   "unsure": "fn 3: PB l.302 lacks the phonetic signs of this word; fn 3 call after; no entry of its own: Glossaire naââou (p.25 l.2) takes this Y3 into the word N35 D36 D36",
-   "budge": "",
-   "gloss": ""
+   "q": "0:1:2-3",
+   "budge": "naââou",
+   "gloss": "verbe actif à deuxième radicale redoublée : dessiner, peindre, écrire (mirou sazâatiou ḥar nââou « l'administrateur des gens du collier fit les dessins »)",
+   "unsure": "nꜥꜥ: N35 over two plain forearms (both the forked ꜥ type), then the scribe's palette Y3 as classifier; fn 3: PB l.302 lacks the phonetic signs of this word (N35 D36 D36 supplied by Maspero, only the palette in PB); fn 3 call after Y3",
+   "restored": true
   },
   {
    "page": 25,
@@ -453,7 +444,7 @@
    "approx": [
     "N25"
    ],
-   "unsure": "bar with three grains under it over the Z-shaped wedge and a stroke; the D21 of the next word stands under them; Glossaire tâou cites p.25 l.3 [=PB l.304]; the word stands at the start of l.4",
+   "unsure": "bar with three grains under it over the Z-shaped wedge and a stroke; the D21 of the next word stands under them; Glossaire tâou cites p.25 l.3 [=PB l.304]; the word stands at the start of l.4 (rows re-counted: 9 rows, margin 5 beside the row ending in damai): Maspero's citation slip",
    "budge": "tâou, tou, to",
    "gloss": "subst. masc. : la terre, un pays"
   },
@@ -502,14 +493,17 @@
    "plate": "PB",
    "line": 4,
    "signs": [
-    "D36",
-    "D36",
+    "D37",
+    "D37",
     "A1"
    ],
    "q": "0:1-2",
    "budge": "dâdâî, dâdâou",
    "gloss": "dâî, forme redoublée, verbe actif : donner, faire",
-   "unsure": "Glossaire dâdâî (s.v. dâî, p.25 l.4) does not fit the signs: coded D36 D36 (ꜥ), his d needs D37/D46"
+   "unsure": "two plain forked forearms stacked, then A1; Maspero's type prints the rdi/di forearm like the ꜥ forearm (no loaf, not the dark lying hand D46 seen in rwd on this row); coded D37 by sense as the house rule (sinuhe-02..05 dâdâî, p.24 l.13 dd)",
+   "approx": [
+    "D37"
+   ]
   },
   {
    "page": 25,
@@ -542,13 +536,22 @@
    "plate": "PB",
    "line": 4,
    "signs": [
-    "O1",
+    "O1"
+   ],
+   "budge": "parou, pirou",
+   "gloss": "maison",
+   "unsure": "O1 set over the D4 of irou (one printed group, two words: Glossaire cites p.25 l.4 under parou and under irou)"
+  },
+  {
+   "page": 25,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
     "D4"
    ],
-   "q": "0:1",
-   "budge": "parou irou",
-   "gloss": "parou, pirou : maison; irou, verbe actif à la forme absolue : faire, fabriquer",
-   "unsure": "Glossaire cites p.25 l.4 both s.v. parou and s.v. irou (forme absolue): Maspero reads two words where the text has one"
+   "budge": "irou",
+   "gloss": "verbe actif à la forme absolue : faire, fabriquer",
+   "unsure": "D4 under the O1 of parou"
   },
   {
    "page": 25,
@@ -755,7 +758,7 @@
    ],
    "budge": "mai, méî, mî",
    "gloss": "conjonction : comme",
-   "unsure": "Glossaire mai cites p.25 l.5 [=PB l.307]; the word stands at the start of l.6"
+   "unsure": "Glossaire mai cites p.25 l.5 [=PB l.307]; the word stands at the start of l.6 (rows re-counted; margin 5 printed beside the row ending in damai): Maspero's citation slip"
   },
   {
    "page": 25,
@@ -857,7 +860,7 @@
     "F32",
     "T8"
    ],
-   "unsure": "spiky round body with a long handle-like tail over D21 (F32 as sâkhakarou sinuhe-04); dark lying spindle with a forked tail over D36 (T8 nearest, as there); Glossaire sâkhakarou does not fit the signs: no k among the coded phonetic signs (F32 D21 T8)",
+   "unsure": "S29; spiky round body with a long handle-like tail over D21 (F32 as sâkhakarou sinuhe-04); dark lying spindle with a forked tail (T8 nearest, as there) over a plain forked forearm (D36, classifier). Re-read at zoom 12: no k sign is printed (sinuhe-04 p.12 l.9 has V31 under F32; here F32 stands directly on D21, and the arm under T8 is the forked ꜥ-forearm, not Maspero's V31 bowl with loop handle, cf. p.24 l.6 zâou); Glossaire sâkhakarou's k is not in the type",
    "budge": "sâkhakarou",
    "gloss": "faire orner, décorer"
   },

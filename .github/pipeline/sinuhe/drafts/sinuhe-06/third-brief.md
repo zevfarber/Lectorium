@@ -28,3 +28,13 @@ Job:
    Write JSON with a python script (ensure_ascii=False, indent=1) and check it loads; check every code with hooks.glyph(code)
    (a code with no Unicode glyph is not allowed: use the nearest one and list it in approx).
 Report back only: word count, tally, number of words with unsure/approx, any place still unreadable.
+
+## sinuhe-06: what is different this time
+- The two readers' word lists drift apart, so `hooks.py diff` loses alignment. Use drafts/sinuhe-06/bylines-<h>.txt instead
+  (made by `python3 drafts/sinuhe-06/bylines.py A B`): both readings side by side, one printed line at a time, marked SAME or DIFFERS.
+  Nearly every line differs: treat every DIFFERS line as a place and RE-READ IT WHOLE, sign by sign, from a tight crop at zoom 6
+  (in two or three pieces); then decide, word by word, A, B or own. Record one decision per differing word (place = "p. N l. M wK").
+- Recurring type forms to settle once and apply everywhere (look at several instances side by side): the dark bird G43 vs G17
+  (compare with the owl m in sinuhe-04/05: the owl has a frontal head); the long dark bar with a knob (Y1 vs D46); V12/V13 doubled
+  cord; D35 vs N29/D58 in the negation; A12/A24 men with weapons; D36 vs D37 forearm (D37 for rdi/di, as calibrated).
+- You are one of two third readers working in parallel on one page each; your page and output names are in your task.

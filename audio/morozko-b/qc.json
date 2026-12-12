@@ -1,0 +1,17 @@
+{
+ "story": "morozko-b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 34,
+ "generated": "2026-12-12T02:55:53Z",
+ "status": "clean",
+ "rerolled": [
+  23
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

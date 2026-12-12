@@ -1,0 +1,34 @@
+{
+ "story": "orel-i-vorona",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 14,
+ "generated": "2026-12-12T03:18:04Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.102,
+   "heard": "Сизой, орёл послал, завароны лёгкого послава Робья.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 3,
+   "said": "Сизой орёл послал за вороной лёгкого посла воробья."
+  },
+  {
+   "wer": 0.4,
+   "cpc": 0.0992,
+   "heard": "Осудили ворону во строк посадить.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 3,
+   "said": "— Осудили ворону в острог посадить."
+  }
+ ],
+ "residuePct": 14.29
+}

@@ -725,6 +725,24 @@
   .pvEar { margin-top:0; color: var(--muted); }
   .pvEnd .pvMsg { margin-top:8px; min-height:1.2em; }
   .pvEnd .pvBtn { margin-top:12px; font:inherit; font-weight:600; padding:9px 16px; min-height:44px; border-radius:4px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
+  /* Read aloud (2026-12-12): the whole text read through, sentence after sentence */
+  .raBar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: -4px 0 16px;
+    font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .85rem; color: var(--muted); }
+  .raBar button { font-size: .85rem; }
+  .raBar .rdMain { font-weight: 600; }
+  .raBar .rdOpt { display: none; }
+  .raBar .rdWhere { display: none; }
+  .raBar label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; user-select: none; }
+  .raBar.on { position: fixed; left: 12px; right: 12px; bottom: 14px; z-index: 30; margin: 0 auto;
+    width: max-content; max-width: calc(100vw - 24px); box-sizing: border-box; justify-content: center;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 22px; padding: 7px 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.14); }
+  .raBar.on .rdOpt, .raBar.on .rdWhere { display: inline-flex; }
+  .raBar.on .rdHint { display: none; }
+  body.rdActive main { padding-bottom: 90px; }
+  .sent.reading { background: var(--focus-bg); box-shadow: inset 3px 0 0 var(--accent), 0 0 0 1px var(--border); }
+  body.rdFollowEN .sent.reading .en { display: block; }
+  .sent.reading .en { color: var(--ink); }
   .audioBadge { display:inline-block; font-family: system-ui, sans-serif; font-size:.6rem; font-weight:600; color: var(--muted); border:1px solid var(--border); border-radius:999px; padding:1px 7px; vertical-align: middle; }
   .draftBadge { display: inline-block; font-family: system-ui, 'Noto Sans', sans-serif; font-size: .6rem; font-weight: 600;
     text-transform: uppercase; letter-spacing: .08em; color: #8a5300; background: #fbe6c0;
@@ -854,6 +872,14 @@
   <h1 class="storyTitle" id="stTitle"></h1>
   <div class="storySub" id="stSub"></div>
   <div class="storyLangLine" id="stLang" style="display:none"></div>
+  <div class="raBar" id="raBar" style="display:none" role="group" aria-label="Read aloud">
+    <button type="button" class="rdMain" id="rdMain" title="Hear the whole text read aloud in the original, one sentence after another, each word lit as it is spoken">🔊 Read aloud</button>
+    <button type="button" class="rdOpt" id="rdStop" title="Stop reading aloud">⏹ Stop</button>
+    <span class="rdHint" id="rdHint">the whole text, in the original, with each word lit as it is spoken</span>
+    <label class="rdOpt" title="Show the English of each sentence as it is read"><input type="checkbox" id="rdEN"> English</label>
+    <label class="rdOpt" title="Read more slowly"><input type="checkbox" id="rdSlow"> Slower</label>
+    <span class="rdWhere" id="rdWhere"></span>
+  </div>
   <div class="rdStrip" id="rdStrip" style="display:none"></div>
   <div class="scanLegend" id="scanLegend" style="display:none"><span class="lg" data-q="L"><span class="sylm"></span></span>long · <span class="lg" data-q="S"><span class="sylm"></span></span>short · <span class="lg" data-q="X"><span class="sylm"></span></span>last syllable, long or short · <span class="lgf"></span>foot · <span class="scaes"></span>main pause</div>
   <div class="draftBar" id="stDraft" style="display:none"></div>
@@ -877,12 +903,13 @@
     <dl class="how">
       <dt>English</dt><dd>In the top bar. Shows the English beside the original. You can choose the <b>natural</b> or the <b>literal</b> translation.</dd>
       <dt>Any word</dt><dd>Tap it for its meaning and pronunciation.</dd>
+      <dt>🔊 Read aloud</dt><dd>Under the title. Reads the whole text in the original, sentence after sentence, each word lit as it is spoken, and keeps your place on the screen. Tick <b>English</b> to see each sentence's English as it is read. It starts from the sentence you have selected.</dd>
       <dt>🔊 Listen</dt><dd>Hear the sentence in its original language. Tap again to pause, and again to resume.</dd>
       <dt>🐢 Slow</dt><dd>Plays the sentence slowly. <b>🐇 Regular</b> takes you back to normal speed.</dd>
       <dt>✍️ Try</dt><dd>Write your own translation, typed or dictated (🎤). <b>⇄ Compare</b> sets it beside ours. <b>✓ Check</b> asks the tutor to read it for meaning, and <b>why?</b> explains each point the tutor raises.</dd>
       <dt>🎓 Ask</dt><dd>Ask the tutor a question about that sentence.</dd>
     </dl>
-    <p class="howKeys">Keyboard: <kbd>↑</kbd>/<kbd>↓</kbd> move · <kbd>E</kbd> English · <kbd>L</kbd> listen · <kbd>S</kbd> slow · <kbd>N</kbd> note · <kbd>T</kbd> try · <kbd>A</kbd> ask · <kbd>Esc</kbd> stop.</p>
+    <p class="howKeys">Keyboard: <kbd>↑</kbd>/<kbd>↓</kbd> move · <kbd>E</kbd> English · <kbd>L</kbd> listen · <kbd>R</kbd> read aloud · <kbd>S</kbd> slow · <kbd>N</kbd> note · <kbd>T</kbd> try · <kbd>A</kbd> ask · <kbd>Esc</kbd> stop.</p>
     </div>
   </details>
   <div id="tutorSetup">
@@ -6711,6 +6738,7 @@ function render(){
   const cite = story.khm ? 'Grimm ' + story.khm + ' · ' : '';
   $('stTitle').innerHTML = escapeHtml(cite + enTitle)
     + (story.audio ? '' : ' <span class="audioBadge">audio in preparation</span>');
+  rdUI();
   const sub = $('stSub');
   if (sub) {
     const oScript = story.title || '', oRead = story.titleRead || '';
@@ -6893,7 +6921,7 @@ function highlightAt(i, t){
   if (wi >= 0){ const el = sentEl(i);
     /* .w = Latin/alphabetic tokens; .word = words-model units (Han, hieroglyphs, cuneiform) */
     const span = el && el.querySelector('.w[data-wi="' + wi + '"], .word[data-wi="' + wi + '"]');
-    if (span) span.classList.add('wnow'); }
+    if (span) { span.classList.add('wnow'); if (rdOn) rdKeepInView(span); } }
   hlWi = wi;
 }
 function seekToWord(i, wi){
@@ -6908,6 +6936,7 @@ function seekToWord(i, wi){
   highlightAt(i, arr[wi][0]);
 }
 function stopPlay(){
+  rdHalt();
   if (audioEl){ audioEl.pause(); try { audioEl.currentTime = 0; } catch(e){} }
   clearHighlight();
   setSpeakingIdx(-1);
@@ -6937,6 +6966,7 @@ function playSent(i){
     a.currentTime = 0;
     a.play().catch(() => {});
     setSpeakingIdx(i);
+    if (rdOn) rdMark(i);
     return;
   }
   if (!story.langCode) return;              // no TTS convention for this language
@@ -6969,6 +6999,169 @@ function speedAction(i){
   }
   playSent(i);
 }
+
+/* ---------- Read aloud (2026-12-12) ----------
+   The whole text read through in the original from its prepared clips, one sentence after
+   another: karaoke on the words (align.json, as for Listen), the sentence being read marked and
+   kept on screen, its English shown beside it on request. At the end of a part it reads on into
+   the next part of the same work. Only for texts whose prepared audio has shipped: browser
+   speech is never the intended reading, so texts without clips simply have no button.
+   Built on the sentence player above: playSent() starts each clip, so Listen, pause, tap-a-word
+   and the speed buttons keep working while it reads. */
+let rdOn = false;          // reading aloud (playing, paused, or between sentences)
+let rdCur = -1;            // the sentence being read
+let rdNext = -1;           // set while waiting between sentences: the one that comes next
+let rdTimer = null;
+let rdHooked = false;
+let rdSlow = false, rdFollowEN = false;
+try { rdSlow = localStorage.getItem('rdSlow') === '1'; rdFollowEN = localStorage.getItem('rdEN') === '1'; } catch(e) {}
+const RD_GAP = 380, RD_PARA_GAP = 800, RD_PART_GAP = 1800;
+
+function rdAvailable(){ return !!(story && story.audio && story.sentences && story.sentences.length); }
+function rdPaused(){ return rdOn && rdNext < 0 && (!audioEl || audioEl.paused); }
+function rdHook(){
+  if (rdHooked) return; rdHooked = true;
+  const a = getAudio();
+  a.addEventListener('ended', () => {
+    if (!rdOn || rdNext >= 0) return;
+    const nx = rdCur + 1, s = story.sentences[nx];
+    rdWait(nx, s && s.p ? RD_PARA_GAP : RD_GAP);
+  });
+  // a clip that is missing or fails to load is passed over, not a dead stop
+  a.addEventListener('error', () => {
+    if (!rdOn || rdCur < 0 || rdNext >= 0) return;
+    if (a.src && a.src.indexOf('/' + rdCur + '.mp3') < 0) return;
+    rdWait(rdCur + 1, RD_GAP);
+  });
+  a.addEventListener('play', rdUI);
+  a.addEventListener('pause', rdUI);
+}
+function rdWait(i, ms){
+  clearTimeout(rdTimer);
+  rdNext = i;
+  rdUI();
+  rdTimer = setTimeout(() => { rdTimer = null; if (rdOn && rdNext === i) rdPlay(i); }, ms);
+}
+function rdPlay(i){
+  rdNext = -1;
+  if (!rdAvailable()) { rdHalt(); return; }
+  if (i >= story.sentences.length) { rdEndOfPart(); return; }
+  playSent(i);                                    // marks it through rdMark()
+  getAudio().playbackRate = rdSlow ? SLOW_RATE : 1;
+}
+function rdMark(i){
+  rdCur = i;
+  document.querySelectorAll('.sent.reading').forEach(el => el.classList.remove('reading'));
+  const el = sentEl(i);
+  if (el) {
+    el.classList.add('reading');
+    focusSent(i, false);                          // also keeps your place for next time
+    rdScrollTo(el);
+  }
+  rdUI();
+}
+function rdScrollTo(el){
+  const r = el.getBoundingClientRect(), vh = window.innerHeight;
+  const tall = r.height > vh * 0.6;
+  el.scrollIntoView({ block: tall ? 'start' : 'center', behavior: 'smooth' });
+}
+/* long verse units: if the lit word has run off the screen, bring it back */
+function rdKeepInView(span){
+  const r = span.getBoundingClientRect(), vh = window.innerHeight;
+  const hdr = document.querySelector('header'), top = hdr ? hdr.getBoundingClientRect().bottom : 0;
+  if (r.top < top + 8 || r.bottom > vh - 80) span.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+function rdStart(from){
+  if (!rdAvailable()) return;
+  rdHook();
+  rdOn = true;
+  document.body.classList.add('rdActive');
+  rdMedia();
+  rdPlay(from);
+}
+function rdToggle(){
+  if (!rdOn) {
+    const n = story.sentences.length;
+    rdStart(focusedIdx > 0 && focusedIdx < n - 1 ? focusedIdx : 0);
+    return;
+  }
+  if (rdNext >= 0) { clearTimeout(rdTimer); rdTimer = null; const i = rdNext; rdNext = -2 - i; rdUI(); return; }  // paused between sentences
+  if (rdNext <= -2) { rdPlay(-2 - rdNext); return; }
+  const a = getAudio();
+  if (a.paused) { a.play().catch(() => {}); audioPaused = false; }
+  else { a.pause(); audioPaused = true; }
+  if (speakingIdx >= 0) refreshListenBtn(speakingIdx);
+  rdUI();
+}
+/* end reading aloud: clears its marks; the caller decides what happens to the clip */
+function rdHalt(){
+  if (!rdOn && !document.querySelector('.sent.reading')) return;
+  rdOn = false; rdNext = -1; rdCur = -1;
+  clearTimeout(rdTimer); rdTimer = null;
+  document.body.classList.remove('rdActive');
+  document.querySelectorAll('.sent.reading').forEach(el => el.classList.remove('reading'));
+  rdUI();
+}
+function rdStopAll(){ rdHalt(); stopPlay(); }
+/* the end of a part: read on into the next part of the same work, if there is one */
+function rdEndOfPart(){
+  const sel = $('storySel');
+  let k = sel ? sel.selectedIndex + 1 : -1;
+  while (sel && k > 0 && k < sel.options.length && sel.options[k].disabled) k++;
+  if (story._full || !sel || k <= 0 || k >= sel.options.length) { rdHalt(); stopPlay(); rdUI('Finished.'); return; }
+  const nextIdx = +sel.options[k].value;
+  const m = MANIFEST[nextIdx];
+  rdNext = -1;
+  rdUI('Next: ' + ((m && (m.titleEn || m.title)) || 'the next part') + ' …');
+  clearTimeout(rdTimer);
+  rdTimer = setTimeout(async () => {
+    rdTimer = null;
+    if (!rdOn) return;
+    sel.selectedIndex = k;
+    await loadEntryByIndex(nextIdx);               // loadStory() halts; start again on the new part
+    if (story && m && story.id === m.id && rdAvailable()) { window.scrollTo({ top: 0 }); rdStart(0); }
+    else rdUI();
+  }, RD_PART_GAP);
+}
+/* lock-screen / headphone controls where the browser offers them */
+function rdMedia(){
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: story.titleEn || story.title || '', artist: story.workEn || story.work || 'Lectorium', album: story.language || '' });
+    navigator.mediaSession.setActionHandler('play', () => { if ((!rdOn && rdAvailable()) || rdPaused()) rdToggle(); });
+    navigator.mediaSession.setActionHandler('pause', () => { if (rdOn && !rdPaused()) rdToggle(); });
+    navigator.mediaSession.setActionHandler('stop', rdStopAll);
+  } catch(e) {}
+}
+function rdUI(msg){
+  const bar = $('raBar'); if (!bar) return;
+  const ok = rdAvailable();
+  bar.style.display = ok || typeof msg === 'string' ? '' : 'none';
+  bar.classList.toggle('on', rdOn);
+  const paused = rdOn && (rdNext <= -2 || (rdNext === -1 && (!audioEl || audioEl.paused)));
+  $('rdMain').textContent = !rdOn ? '🔊 Read aloud' : paused ? '▶ Resume' : '⏸ Pause';
+  $('rdMain').style.display = ok ? '' : 'none';
+  $('rdEN').checked = rdFollowEN;
+  $('rdEN').parentNode.style.display = mode === 'sbs' ? 'none' : '';   // the English column already shows it
+  $('rdSlow').checked = rdSlow;
+  document.body.classList.toggle('rdFollowEN', rdFollowEN && rdOn);
+  const w = $('rdWhere');
+  if (typeof msg === 'string') { w.textContent = msg; w.style.display = 'inline-flex'; }
+  else { w.textContent = rdOn && rdCur >= 0 && story ? (rdCur + 1) + ' / ' + story.sentences.length : ''; w.style.display = ''; }
+}
+$('rdMain').addEventListener('click', rdToggle);
+$('rdStop').addEventListener('click', rdStopAll);
+$('rdEN').addEventListener('change', ev => {
+  rdFollowEN = ev.target.checked;
+  try { localStorage.setItem('rdEN', rdFollowEN ? '1' : '0'); } catch(e) {}
+  rdUI();
+  const el = rdCur >= 0 && sentEl(rdCur); if (el && rdOn) rdScrollTo(el);
+});
+$('rdSlow').addEventListener('change', ev => {
+  rdSlow = ev.target.checked;
+  try { localStorage.setItem('rdSlow', rdSlow ? '1' : '0'); } catch(e) {}
+  if (rdOn && audioEl) audioEl.playbackRate = rdSlow ? SLOW_RATE : 1;
+});
 
 function toggleEN(i){
   const el = sentEl(i); if (!el) return;
@@ -7065,12 +7258,13 @@ $('text').addEventListener('click', (ev) => {
 document.addEventListener('keydown', (ev) => {
   if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'SELECT' || ev.target.tagName === 'TEXTAREA') return;
   const n = story ? story.sentences.length : 0;
-  if (ev.key === 'Escape') { stopSpeech(); if (speakingIdx >= 0) setSpeakingIdx(-1); hidePop(); closeSigns(); closeFix(); }
+  if (ev.key === 'Escape') { rdHalt(); stopSpeech(); if (speakingIdx >= 0) setSpeakingIdx(-1); hidePop(); closeSigns(); closeFix(); }
   else if (ev.key === 'ArrowDown' || ev.key === 'j') { ev.preventDefault(); focusSent(Math.min(focusedIdx + 1, n - 1), true); }
   else if (ev.key === 'ArrowUp' || ev.key === 'k') { ev.preventDefault(); focusSent(Math.max(focusedIdx - 1, 0), true); }
   else if (focusedIdx >= 0) {
     if (ev.key === 'e' || ev.key === 'E') toggleEN(focusedIdx);
     else if (ev.key === 'l' || ev.key === 'L') listenAction(focusedIdx);
+    else if ((ev.key === 'r' || ev.key === 'R') && rdAvailable()) rdToggle();
     else if (ev.key === 's' || ev.key === 'S') speedAction(focusedIdx);
     else if (ev.key === 'n' || ev.key === 'N') toggleNote(focusedIdx);
     else if (ev.key === 't' || ev.key === 'T') toggleTry(focusedIdx);
@@ -8240,6 +8434,7 @@ function loadStory(s){
   // vertical-text story: flips the word popup to its upright presentation
   document.body.classList.toggle('vtext', !!s.vertical);
   document.body.classList.toggle('rtl', !!s.rtl);
+  rdHalt();
   stopSpeech();
   speakingIdx = -1;
   slowPref = {};

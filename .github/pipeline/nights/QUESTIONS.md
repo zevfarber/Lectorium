@@ -3329,3 +3329,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Nothing skipped: the ape tale's last lines (P1228L14–L18) only say that the cure succeeded and the couple lived happily; translated in full.
 - P1228L14 فاخبرتها is read as first person (fa-akhbartuhā, the butcher narrating); the note gives akhbarathā as the alternative.
 - فوجدة → فوجده (P1229L11, twice) treated as a misprint, following the precedent of اخوة → اخوه (Nights 88–90), not as a spelling habit.
+
+## Night 359 (P1232L01–P1234L11, published 2026-12-12, unattended)
+- Library label: `Night 359 · The King with Three Daughters and the Three Sages, continued`.
+- Nothing skipped: the princess embraces the prince and they lie down together (P1233L02), non-graphic; translated frankly.
+- Emended: P1233L14 يا بنته → با بنته (zawwajanī bi-ibnatihi, 'he has married me to his daughter'; two dots for one), the print's split kept.
+- Kept as printed, read by sense and noted: P1232L02–03 ليس لي احسن الّا من البيات (illā and comparative min mixed); P1233L02–03 هذا ما هوالذي خطبك (mā as negation, هوالذي run together); عنّقته (form II for ʿānaqathu); ورقدت هي وايّاه; سرايتها; P1234L08 ووجه (read wa-wajhun; wa-wajhuhu expected); ادرِكْ with the printed sukūn; ماالذي, ياسيدي, نرقط run together; شيأ. Nothing waits on the owner.

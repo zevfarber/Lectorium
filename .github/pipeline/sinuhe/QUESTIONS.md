@@ -101,3 +101,13 @@ Decided meanwhile: published as above.
 - Least certain readings, all marked (?): the end of the decree (w87–94: nꜣ + ꜣw split of Maspero's nâîou; mḥꜥ keyed mḥi; ḏr·k "your wrapping"); iwnw "pillars" for Maspero's anouou (sign coded O26 approx, looks like O28); nwyw "mourners" (O40 read as w); msgt "sledge"; ḏꜣtyw "dependants" (bird value ḏꜣ is Maspero's); rwd·i "go away" (lion E23 cannot give Maspero's aoudou); qmd "contrive" against Maspero's "s'affliger"; šd group I1 K1 D36; ꜥꜣ "great thing" with the A2 classifier (U46-ish, w333–334).
 - `say` is inconsistent across published parts for s "man" (se/es) and rdwy·i (redwii/reduii); not settled here.
 Decided meanwhile: published as above.
+
+## 2026-12-12 · sinuhe-06 established (pinned) — points for the drafter and the owner
+- The part runs p. 20 l. 3 – p. 24 l. 1 (parts.json said pp. 19–23). sinuhe-07 starts at O1 D21 X1 D54 A1 ("pr-", Sinuhe's going out) on p. 24 l. 1.
+- "s 4" (p. 20 l. 12, p. 21 l. 1): the type shows five strokes after the man; read as the stroke of s plus 4 set two over two, as Maspero's Glossaire prints fadouou. A reading of two high over three low (dual + plural) was considered and set aside. The `say` must give the number word (numbers rule).
+- Glossaire ꜥḥꜥw.i (p. 24 l. 1) against the type's .f: established as printed (.f); the drafter's note should say Maspero's Glossaire has the first person.
+- p. 22 l. 11 D36 S29 N35 Z2: Maspero runs sššwt and this group together as "sashashouitou-sounou" and gives the D36 no value; kept as its own word, for the drafter to read (ꜥ.sn?).
+- p. 22 l. 8: the first sign (a horseshoe lying open to the left, V20 approx) and the word are uncertain; Maspero files it under "Lecture incertaine" (cri, clameur).
+- Least certain readings: p. 20 l. 10 the classifier of irwt.f (B1 approx); p. 20 l. 11 the hooked sign under D36 in mꜣꜥ.i (G43 approx); p. 22 l. 1 dm (D46 G17 X1 T30 A2) and the gr | n split; p. 23 l. 2 F36 in sꜣw; p. 23 l. 6 the T14 in mꜣtnw; p. 23 l. 8 D35 D36 A2 I9.
+- Code families settled across the four pages (one third reader per page; the coordinator unified where they clashed): G17 owl vs G43 quail by head and tail; lying hand D46, knobbed bar D52/D53 in bꜣḥ, flat knotted base Y1, vertical knotted stroke Z1; looped cord V13 (one sign), sfḫ classifier V12; standing bow-holder A24, man walking with staff A21, seated figure on chair with flail A51; D37 only for rdi/di; wꜥ harpoon T21.
+Decided meanwhile: established as above; the next firing drafts sinuhe-06.

@@ -1,0 +1,52 @@
+{
+ "story": "sestritsa-alenushka",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 72,
+ "generated": "2026-12-12T18:56:53Z",
+ "status": "residue",
+ "rerolled": [
+  14,
+  30,
+  35,
+  48,
+  60,
+  64,
+  66,
+  70
+ ],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.096,
+   "heard": "Стоит коровье копытся полно водиться.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 3,
+   "said": "Стоит коровье копытцо полно водицы."
+  },
+  {
+   "wer": 0.6,
+   "cpc": 0.1342,
+   "heard": "Шли, шли!  Стоять о вече копытся!",
+   "fail": true,
+   "i": 46,
+   "rerolls": 3,
+   "said": "Шли, шли; стаить авеча капытца."
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.1332,
+   "heard": "Барин отпустил и сам пошел за следам.",
+   "fail": true,
+   "i": 68,
+   "rerolls": 3,
+   "said": "Барин атпустил и сам пашол заследам."
+  }
+ ],
+ "residuePct": 4.17
+}

@@ -1,0 +1,17 @@
+{
+ "story": "repka",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 10,
+ "generated": "2026-12-12T18:49:20Z",
+ "status": "clean",
+ "rerolled": [
+  4
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

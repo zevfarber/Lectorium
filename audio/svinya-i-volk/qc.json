@@ -1,0 +1,17 @@
+{
+ "story": "svinya-i-volk",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 7,
+ "generated": "2026-12-12T19:28:12Z",
+ "status": "clean",
+ "rerolled": [
+  5
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

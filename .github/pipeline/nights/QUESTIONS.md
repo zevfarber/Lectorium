@@ -3345,3 +3345,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 361 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
 - Emended: P1237L06 يعجنبي → يعجبني (lā yuʿjibunī, 'nothing pleases me'; transposed letters).
 - Kept as printed, read by sense and noted: P1236L02 قال لي ('said to me', in the narrator's voice; most likely for قال له, rendered 'to him' in the idiomatic layer only); P1236L12 بَما with its printed fatḥa (read bi-mā); P1237L05 رُكّابٌ خيل (the printed nunation treated as a slip for rukkābu khaylin); the horse (al-faras) feminine and masculine by turns; ماذكره run together; الذى/فى beside الذي/في. Nothing waits on the owner.
+
+## Transcription PDF 1260–1267 (pp. 1238–1245, 2026-12-12, unattended)
+- Night 363's label is printed **الثالثة والمتون** (P1239L14; both the adjudicator and the Vision draft read م for س). Archived as printed; `tools/nights_index.py` now counts متون as 60 (precedent: مشر, Night 316). The publishing run should add the emend.json entry (والمتون → والستون) as it did for P1139L03. Night 365's label prints **اللية** (P1243L01), already understood by the tool.
+- Other misprints kept as printed for the publishing runs to judge: P1239L07 تضعي (sense تصغي), P1239L13 والمتون, P1239L20 قصير (sense قصر), P1241L11 هالكت; P1243L14 وهيّئ (no alif printed).
+- After the vote, the adjudicator corrected four spots where both passes had agreed. It did so from the image, and I edited both passes to match: P1245L21 وشدّوثاقها (run together), P1245L22 فا متلأ (split), the dagger alif in الثلٰثمائة on the labels of 364–367, and P1243L14 الأخضر (hamza visible; I checked the crop). Nothing waits on the owner.

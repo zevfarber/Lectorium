@@ -6963,7 +6963,7 @@ function playSent(i){
   if (story.audio){                         // pre-rendered audio → real pause/resume
     const a = getAudio();
     a.pause();
-    a.src = audioSrc(i);
+    a.src = (rdOn && rdClipFor(i)) || audioSrc(i);
     a.playbackRate = slowPref[i] ? SLOW_RATE : 1;
     a.currentTime = 0;
     a.play().catch(() => {});
@@ -7017,7 +7017,28 @@ let rdTimer = null;
 let rdHooked = false;
 let rdSlow = false, rdFollowEN = false;
 try { rdSlow = localStorage.getItem('rdSlow') === '1'; rdFollowEN = localStorage.getItem('rdEN') === '1'; } catch(e) {}
-const RD_GAP = 380, RD_PARA_GAP = 800, RD_PART_GAP = 1800;
+/* The clips carry their own breath (about 0.15 s before and 0.3 s after the voice), so the
+   added pause is short. The next clip is fetched while the current one plays, so starting it
+   costs no wait on the network (Zev, 2026-12-12: the pause between paragraphs was too long). */
+const RD_GAP = 60, RD_PARA_GAP = 320, RD_PART_GAP = 1800;
+const rdClips = {};        // sentence index -> { p: Promise, url: blob URL once fetched }
+let rdClipsOf = '';
+function rdPrefetch(i){
+  if (!story || !story.audio || i < 0 || i >= story.sentences.length) return;
+  if (rdClipsOf !== story.id) rdDropClips();
+  rdClipsOf = story.id;
+  if (rdClips[i]) return;
+  const c = rdClips[i] = {};
+  c.p = fetch(audioSrc(i)).then(r => r.ok ? r.blob() : null)
+    .then(b => { if (b && rdClips[i] === c) c.url = URL.createObjectURL(b); }).catch(() => {});
+}
+function rdClipFor(i){ const c = rdClipsOf === (story && story.id) && rdClips[i]; return (c && c.url) || ''; }
+function rdDropClips(keepFrom){
+  Object.keys(rdClips).forEach(k => {
+    if (keepFrom !== undefined && +k >= keepFrom) return;
+    const c = rdClips[k]; if (c.url) URL.revokeObjectURL(c.url); delete rdClips[k];
+  });
+}
 
 function rdAvailable(){ return !!(story && story.audio && story.sentences && story.sentences.length); }
 function rdPaused(){ return rdOn && rdNext < 0 && (!audioEl || audioEl.paused); }
@@ -7032,7 +7053,8 @@ function rdHook(){
   // a clip that is missing or fails to load is passed over, not a dead stop
   a.addEventListener('error', () => {
     if (!rdOn || rdCur < 0 || rdNext >= 0) return;
-    if (a.src && a.src.indexOf('/' + rdCur + '.mp3') < 0) return;
+    const want = rdClipFor(rdCur);
+    if (a.src && (want ? a.src !== want : a.src.indexOf('/' + rdCur + '.mp3') < 0)) return;
     rdWait(rdCur + 1, RD_GAP);
   });
   a.addEventListener('play', rdUI);
@@ -7049,6 +7071,8 @@ function rdPlay(i){
   if (!rdAvailable()) { rdHalt(); return; }
   if (i >= story.sentences.length) { rdEndOfPart(); return; }
   playSent(i);                                    // marks it through rdMark()
+  rdDropClips(i);                                 // the ones already read are let go
+  rdPrefetch(i + 1); rdPrefetch(i + 2);
   getAudio().playbackRate = rdSlow ? SLOW_RATE : 1;
 }
 function rdMark(i){
@@ -7097,6 +7121,7 @@ function rdToggle(){
 }
 /* end reading aloud: clears its marks; the caller decides what happens to the clip */
 function rdHalt(){
+  rdDropClips();
   if (!rdOn && !document.querySelector('.sent.reading')) return;
   rdOn = false; rdNext = -1; rdCur = -1;
   clearTimeout(rdTimer); rdTimer = null;

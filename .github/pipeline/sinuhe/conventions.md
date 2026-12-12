@@ -32,5 +32,7 @@ glossary entries), except:
 
 - House renderings from sinuhe-05 (2026-12-12): psḏt "the Ennead" (the nine strokes said psḏ, never a figure); idḥy "a man of the Delta"; ḥwt-ḥr "Hathor"; iwn "pillar" (Maspero anouou); bꜣḥwt kept apart from bꜣḥ "presence"; ḥr iꜣby "Horus the Easterner" (iꜣby, Ani's key); mitt n smi "copy of the answer" heads Sinuhe's letter (p. 17 l. 5); D35 N35 read n (negation) pending the owner's ruling (QUESTIONS 2026-12-12).
 
+- House renderings from sinuhe-06 (2026-12-12): ẖnw "the Residence"; wꜣwt-ḥr "the Ways of Horus" (said Waut-Horus); iṯ-tꜣwy "Itj-tawy"; ꜥ-ẖnwty "the inner chamber" (the slim upright coded Aa28 read ty, as U33 in sinuhe-01/-04); sꜣ-mḥy "Simehi" (said like Sinuhe); fdw "four" (strokes role N, said fedu, never a figure); S29 is "the folded cloth", never "the bolt" (that is O34); šri "small" (also written šrr; Ani's key); dwꜣw "morning" (Ani's key) apart from dwꜣt; mm "among" kept apart from Ani's mmꜥ; quotations in single quotes, closed where the speech ends.
+
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

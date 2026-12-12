@@ -8,6 +8,6 @@
 | sinuhe-02 | Maspero pp. 4–8 | Maspero 1908 pp. 4–8 | published |
 | sinuhe-03 | Maspero pp. 8–11 | Maspero 1908 pp. 8–11 | published |
 | sinuhe-04 | Maspero pp. 11–15 | Maspero 1908 pp. 11–15 | published |
-| sinuhe-05 | Maspero pp. 15–19 | Maspero 1908 pp. 15–19 | todo |
+| sinuhe-05 | Maspero pp. 15–19 | Maspero 1908 pp. 15–19 | established |
 | sinuhe-06 | Maspero pp. 19–23 | Maspero 1908 pp. 19–23 | todo |
 | sinuhe-07 | Maspero pp. 23–26 | Maspero 1908 pp. 23–26 | todo |

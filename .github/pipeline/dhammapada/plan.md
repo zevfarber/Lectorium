@@ -12,7 +12,7 @@
 | dhammapada-006 | The Wise | Dhp 76–89 | published |
 | dhammapada-007 | The Worthy One | Dhp 90–99 | published |
 | dhammapada-008 | The Thousands | Dhp 100–115 | published |
-| dhammapada-009 | Evil | Dhp 116–128 | todo |
+| dhammapada-009 | Evil | Dhp 116–128 | established |
 | dhammapada-010 | The Rod | Dhp 129–145 | todo |
 | dhammapada-011 | Old Age | Dhp 146–156 | todo |
 | dhammapada-012 | The Self | Dhp 157–166 | todo |

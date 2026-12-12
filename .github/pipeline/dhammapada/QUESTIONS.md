@@ -26,3 +26,9 @@ vomited hope) and an intended one (needs no faith, knows the unmade, has cut the
 has spat out longing). Decided meanwhile: l keeps the surface sense word for word, i gives the intended sense, and the
 note sets the two side by side (the intended sense attributed to the commentary, unchecked). This departs from the
 usual l/i split, where i is only a smoother l. Zev: keep, or put the intended sense in l as well?
+
+## 2026-12-12 · dhammapada-009 · v. 128 yatthaṭṭhitāṃ
+The 1855 print sets an acute over the a of -ṭhitaṃ in v. 128 (yatthaṭṭhitám); the grammar wants -ṭhitaṃ (acc. sg.,
+object of na-ppasahetha; v. 127 has yatthaṭṭhito) and 1900 has -tthitam. Decided meanwhile: the established text keeps
+the letter as printed (as naṅgarūpamaṃ in 003); the drafter should read -ṭhitaṃ and say so in the note. Zev: keep, or
+correct to yatthaṭṭhitaṃ?

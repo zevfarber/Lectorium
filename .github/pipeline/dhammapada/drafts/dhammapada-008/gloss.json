@@ -74,7 +74,7 @@
  "bhāse": [
   {
    "lemma": "bhāsati (Skt bhāṣate)",
-   "gloss": "speaks, recites (3rd sg. optative)"
+   "gloss": "speaks, recites (1st/3rd sg. optative)"
   }
  ],
  "sahassaṃ": [
@@ -110,7 +110,7 @@
  "ekañ ca": [
   {
    "lemma": "eka (Skt eka)",
-   "gloss": "one, a single (acc. sg. masc.; ṃ written ñ before c)"
+   "gloss": "one, a single (acc. sg. masc./fem., nom./acc. sg. neut.; ṃ written ñ before c)"
   },
   {
    "lemma": "ca (Skt ca)",
@@ -120,7 +120,7 @@
  "jeyyam attānaṃ": [
   {
    "lemma": "jināti (Skt jayati)",
-   "gloss": "conquers (3rd sg. optative jeyya; or gerundive 'to be conquered'; ṃ written m before a vowel)"
+   "gloss": "conquers: jeyya, 3rd sg. optative, 'would conquer' (the m then a joining consonant before the vowel; 1900 jeyya-m-attānaṃ); or jeyyaṃ, gerundive, 'to be conquered' (acc. sg. masc., ṃ written m before a vowel)"
   },
   {
    "lemma": "attan (Skt ātman)",
@@ -133,8 +133,8 @@
    "gloss": "battle, war (in compound)"
   },
   {
-   "lemma": "ji (Skt ji)",
-   "gloss": "conqueror, one who conquers (in compound; final -i lost before u)"
+   "lemma": "-ji (Skt -jit)",
+   "gloss": "conquering, conqueror (from jināti; in compound, final -i lost before u; a cut saṅgāma-j-uttama, with j as a joining consonant, is less likely)"
   },
   {
    "lemma": "uttama (Skt uttama)",
@@ -169,8 +169,8 @@
    "gloss": "and; but"
   },
   {
-   "lemma": "ima (Skt idam)",
-   "gloss": "this (nom. sg. masc. ayaṃ; a + a → ā)"
+   "lemma": "ima / ayaṃ (Skt idam)",
+   "gloss": "this (ayaṃ, nom. sg. masc./fem.; ca + ayaṃ, a + a → ā)"
   }
  ],
  "attadantassa": [
@@ -180,13 +180,13 @@
   },
   {
    "lemma": "danta (Skt dānta)",
-   "gloss": "tamed, trained (past participle of damati; gen./dat. sg. masc. -ssa)"
+   "gloss": "tamed, trained (past participle of dameti; gen./dat. sg. masc./neut. -ssa)"
   }
  ],
  "posassa": [
   {
-   "lemma": "posa (Skt puruṣa)",
-   "gloss": "man, person (= purisa; gen./dat. sg. masc.)"
+   "lemma": "posa (= purisa)",
+   "gloss": "man, person (gen./dat. sg. masc.)"
   }
  ],
  "saññatacārino": [
@@ -202,11 +202,11 @@
  "n’ eva": [
   {
    "lemma": "na (Skt na)",
-   "gloss": "not"
+   "gloss": "not (its a elided before eva, marked by the apostrophe)"
   },
   {
    "lemma": "eva (Skt eva)",
-   "gloss": "just, only, even (emphatic; a dropped before e)"
+   "gloss": "just, only, even (emphatic); na eva, 'not even, neither'"
   }
  ],
  "devo": [
@@ -235,8 +235,8 @@
  ],
  "apajitaṃ": [
   {
-   "lemma": "apajita (Skt apajita)",
-   "gloss": "conquered back, lost, made un-won (past participle; acc. sg. neut.)"
+   "lemma": "apajita (apa- + jita)",
+   "gloss": "conquered back, lost, made un-won (past participle of apajināti; nom./acc. sg. neut.)"
   }
  ],
  "tathārūpassa": [
@@ -295,7 +295,7 @@
  ],
  "pūjanā": [
   {
-   "lemma": "pūjanā (Skt pūjanā)",
+   "lemma": "pūjanā (Skt pūjana)",
    "gloss": "honouring, veneration, worship (nom. sg. fem.)"
   }
  ],
@@ -328,7 +328,7 @@
  "jantuṃ": [
   {
    "lemma": "jantu (Skt jantu)",
-   "gloss": "creature, living being (acc. sg. masc.)"
+   "gloss": "creature, living being (acc. sg. masc.; also taken as standing for the nom. jantu, or as jantu with a joining m before a vowel)"
   }
  ],
  "aggiṃ": [
@@ -358,7 +358,7 @@
  "yiṭṭhaṃ": [
   {
    "lemma": "yiṭṭha (Skt iṣṭa)",
-   "gloss": "sacrificed, offered (past participle of yajati; nom./acc. sg. neut.; y- inserted after -ṃ)"
+   "gloss": "sacrificed, offered (past participle of yajati, the Pali y- standing before the i of Skt iṣṭa; nom./acc. sg. neut.)"
   }
  ],
  "saṃvaccharaṃ": [
@@ -373,14 +373,14 @@
    "gloss": "merit (in compound)"
   },
   {
-   "lemma": "apekha (Skt apekṣa)",
-   "gloss": "looking for, expecting, wishing (nom. sg. masc.; a + a → a)"
+   "lemma": "apekha (Skt -apekṣa)",
+   "gloss": "looking for, expecting, wishing (in compound, the final a of puñña elided before it; nom. sg. masc.)"
   }
  ],
  "sabbam pi": [
   {
    "lemma": "sabba (Skt sarva)",
-   "gloss": "all, whole (acc./nom. sg. neut.; ṃ written m before a vowel)"
+   "gloss": "all, whole (nom./acc. sg. neut.; ṃ written m before pi, api with its a dropped)"
   },
   {
    "lemma": "pi (Skt api)",
@@ -403,18 +403,18 @@
  ],
  "abhivādanā": [
   {
-   "lemma": "abhivādanā (Skt abhivādana)",
-   "gloss": "salutation, reverent greeting (nom. sg. fem.)"
+   "lemma": "abhivādanā / abhivādana (Skt abhivādana)",
+   "gloss": "salutation, reverent greeting (an unusual form: nom. sg. of a feminine beside the neuter abhivādana; or abl. sg. of the neuter)"
   }
  ],
  "ujjugatesu": [
   {
-   "lemma": "ujju (Skt ṛju)",
-   "gloss": "straight, upright (in compound; j doubled at the join)"
+   "lemma": "ujju / uju (Skt ṛju)",
+   "gloss": "straight, upright (in compound)"
   },
   {
    "lemma": "gata (Skt gata)",
-   "gloss": "gone, gone to (past participle; loc. pl. masc. -esu)"
+   "gloss": "gone, gone to (past participle; loc. pl. masc./neut. -esu: ujjugata, 'gone straight, upright')"
   }
  ],
  "abhivādanasīlissa": [
@@ -433,8 +433,8 @@
    "gloss": "old, elder, grown (in compound)"
   },
   {
-   "lemma": "apacāyin (Skt apacāyin)",
-   "gloss": "honouring, respecting (gen./dat. sg. masc. -ino; a + a → ā)"
+   "lemma": "apacāyin (apacāyati)",
+   "gloss": "honouring, respecting (gen./dat. sg. masc. -ino; also nom. pl.; a + a → ā)"
   }
  ],
  "cattāro": [
@@ -507,7 +507,7 @@
  ],
  "sīlavantassa": [
   {
-   "lemma": "sīlavant (Skt śīlavant)",
+   "lemma": "sīlavant (Skt śīlavat)",
    "gloss": "virtuous, possessed of virtue (gen./dat. sg. masc. -vantassa)"
   }
  ],
@@ -519,7 +519,7 @@
  ],
  "paññāvantassa": [
   {
-   "lemma": "paññāvant (Skt prajñāvant)",
+   "lemma": "paññāvant / paññavant (Skt prajñāvat)",
    "gloss": "wise, possessed of wisdom (gen./dat. sg. masc. -vantassa)"
   }
  ],
@@ -546,13 +546,17 @@
   },
   {
    "lemma": "ārabhati (Skt ārabhate)",
-   "gloss": "begins, sets going, rouses (present participle ārabhant; gen. sg. masc. -ato)"
+   "gloss": "begins, sets going, rouses (present participle ārabhant; gen./dat. sg. masc./neut. -ato)"
   }
  ],
  "apassaṃ": [
   {
-   "lemma": "passant (Skt paśyant)",
-   "gloss": "seeing (present participle of passati; with a- 'not': not seeing; nom. sg. masc.)"
+   "lemma": "a- (Skt a-)",
+   "gloss": "not, un- (negative prefix)"
+  },
+  {
+   "lemma": "passati (Skt paśyati)",
+   "gloss": "sees (present participle passant; passaṃ, nom. sg. masc.: 'not seeing')"
   }
  ],
  "udayavyayaṃ": [
@@ -568,13 +572,13 @@
  "passato": [
   {
    "lemma": "passati (Skt paśyati)",
-   "gloss": "sees (present participle passant; gen. sg. masc. -ato)"
+   "gloss": "sees (present participle passant; gen./dat. sg. masc./neut. -ato)"
   }
  ],
  "amataṃ": [
   {
    "lemma": "amata (Skt amṛta)",
-   "gloss": "deathless, undying; the deathless, nibbāna (acc. sg. neut.)"
+   "gloss": "deathless, undying; the deathless, nibbāna (nom./acc. sg. neut.; acc. sg. masc.)"
   }
  ],
  "dhammam uttamaṃ": [
@@ -605,7 +609,8 @@
  ],
  "__broaden__": {
   "va": "or (= vā; va … va, 'either … or')",
-  "sukhaṃ": "nom. sg. neut. (happiness as one of four things that grow)",
-  "jhāyino": "also gen./dat. sg. masc., of a meditator"
+  "sukhaṃ": "nom. sg. neut.",
+  "jhāyino": "also gen./dat. sg. masc., of a meditator",
+  "yeva": "also after a vowel (sā yeva)"
  }
 }

@@ -49,3 +49,46 @@ Cross-references checked against the published parts (each word occurs in the ve
 - v. 106 "yañce … Pali's 'than' after a comparative": Childers gives yañ ce in this use. Kept.
 - v. 108 eleven-syllable line: counted (Yaṃ kiñ ci yiṭ ṭhaṃ va hu taṃ va lo ke). Kept.
 - about: accurate to the verses and within the brief (three sentences). Kept.
+
+## Pass 2 (gloss + text)
+
+Both files edited by script (ensure_ascii=False, indent 1 kept). Checked after: both parse; gloss.json keys = novel-forms.json (78), no extras; t unchanged; l/i line counts equal t; notes unchanged from pass 1 (all under 1500).
+
+### gloss.json
+- jeyyam attānaṃ · gloss · major · "ṃ written m before a vowel" under both readings; for the optative jeyya there is no ṃ (the pass-1 error in the note, repeated) · now optative jeyya with a joining m (1900 jeyya-m-attānaṃ), or gerundive jeyyaṃ, acc. sg. masc., ṃ as m; matches the v. 103 note
+- cāyaṃ · gloss · major · ayaṃ labelled "nom. sg. masc."; here it goes with feminine pajā (ayaṃ is both genders) · "ayaṃ, nom. sg. masc./fem.; ca + ayaṃ, a + a → ā"; lemma "ima / ayaṃ (Skt idam)"
+- yiṭṭhaṃ · gloss · major · invented sandhi "y- inserted after -ṃ": the y belongs to the word (the participle of yajati, Skt iṣṭa) · "the Pali y- standing before the i of Skt iṣṭa"; Skt iṣṭa kept (sure)
+- saṅgāmajuttamo · lemma/gloss · minor · "ji (Skt ji)" gives a bare root as headword and cognate · "-ji (Skt -jit)", "conquering, conqueror (from jināti …)", the less likely cut saṅgāma-j-uttama added as in the note
+- posassa · lemma · minor · Skt "puruṣa" given as cognate of posa (it is the cognate of purisa; posa's own Skt source is uncertain) · "posa (= purisa)", no Skt
+- apajitaṃ · lemma/gloss · minor · Skt "apajita" not sure; "acc. sg. neut." narrower than the form · "apajita (apa- + jita)", past participle of apajināti, nom./acc. sg. neut.
+- pūjanā · lemma · minor · Skt "pūjanā" (the Skt noun is neuter pūjana) · "Skt pūjana"
+- vaddhāpacāyino · lemma/gloss · minor · Skt "apacāyin" not sure; label narrower than the form · "apacāyin (apacāyati)", "also nom. pl."
+- n’ eva · gloss · minor · the elision put on eva ("a dropped before e"); it is na's a that goes · na "its a elided before eva, marked by the apostrophe"; eva "na eva, 'not even, neither'"
+- jantuṃ · gloss · minor · bare "acc. sg. masc." did not cover the reading in the note · added "also taken as standing for the nom. jantu, or as jantu with a joining m before a vowel"
+- abhivādanā · lemma/gloss · minor · stated as a plain fem. nom. (fixed in the note in pass 1) · "an unusual form: nom. sg. of a feminine beside the neuter abhivādana; or abl. sg. of the neuter"
+- ujjugatesu · lemma/gloss · minor · "j doubled at the join" (ujju is a by-form of uju, as the revised note says) · "ujju / uju (Skt ṛju)"; Skt ṛju kept (sure); gata entry gives the compound sense
+- sabbam pi · gloss · minor · "ṃ written m before a vowel": pi begins with a consonant · "ṃ written m before pi, api with its a dropped"; "nom./acc."
+- apassaṃ · lemma · minor · one entry with headword "passant" for a two-member form · split: a- (Skt a-) "not"; passati (Skt paśyati) "present participle passant; passaṃ, nom. sg. masc."
+- sīlavantassa, paññāvantassa · lemma · minor · Skt "-vant" (Skt stem is -vat, as fixed in 007) · "Skt śīlavat", "Skt prajñāvat"; paññāvant / paññavant both given
+- __broaden__ sukhaṃ · minor · pinned to this line ("happiness as one of four things that grow") · "nom. sg. neut."
+- __broaden__ yeva (added) · minor · known gloss says y- is inserted "after a word ending in -ṃ"; here sā yeva, after a vowel · "also after a vowel (sā yeva)"
+- attadantassa · gloss · style · danta "past participle of damati" (the dictionaries give it under dameti); label masc. only · "dameti"; "masc./neut."
+- puññapekho · lemma/gloss · style · "a + a → a" unclear · "the final a of puñña elided before it"; Skt "-apekṣa" (as a compound final, sure) kept
+- ekañ ca, passato, vīriyam ārabhato, amataṃ, bhāse · gloss · style · labels narrower than the form · widened (acc. masc./fem., nom./acc. neut.; gen./dat. masc./neut.; nom./acc. neut.; 1st/3rd sg. optative)
+
+### units.json
+- unit 0–2 (vv. 100–102) · i · style · "hearing which one is stilled" can be misread as "which one" · "hearing which, one is stilled"
+
+Totals pass 2: 3 major, 14 minor, 5 style (gloss: 3 major, 14 minor, 4 style; units: 1 style). Grouped lines count once.
+
+### Refused
+- kusīto "Skt kusīda": kept; the Buddhist Sanskrit kausīdya, 'sloth', is built on it, and the dictionaries compare it.
+- apekha "Skt -apekṣa", ujju "Skt ṛju", yiṭṭha "Skt iṣṭa": sure, kept (the glosser's doubt noted).
+- duppañña "Skt duṣprajña", dussīla "Skt duḥśīla", saṅgāma "Skt saṃgrāma", posa: first three regular, kept; posa's cognate dropped (above).
+- __broaden__ va "or (= vā; va … va)": correct and not a duplicate (the existing entry has 'like' and '= eva' only); kept, though it sits under the lemma "va (= iva)", as the earlier '= eva' sense already does.
+- __broaden__ jhāyino "also gen./dat. sg. masc.": correct, not a duplicate; kept.
+- sataṃsamaṃ two entries (sata, samā) with "or samaṃ, equally": matches the note (division and the suggestion); kept.
+- yañce two entries (ya, ce): matches the note (yaṃ ce, 'than'); kept. have (ha, ve): matches the note; kept.
+- jine "3rd sg. optative" (also loc. sg. of jina): the noun is not in play in this part and the gloss is not wrong; kept.
+- Known forms otherwise checked against this part's uses (vācā, sataṃ 'hundred', itarā, pajā, māse, taṃ nom. neut., dhammā 'things', daḷhaṃ 'firmly', padaṃ acc., kayirā, muhuttam api, ve, sa, attā, seyyo, yaṃ, yo, ca, ce, na, māro, niccaṃ, loke, dhammapadaṃ): all covered, no other broadening needed.
+- Text, fresh read: v. 107 i "the sacred fire" ("sacred" not a separate word; the note says what fire is meant) kept; v. 112 i "his effort" kept (idiom, l literal); v. 108 i "a man may make" for the unexpressed subject kept; the pass-1 decisions stand.

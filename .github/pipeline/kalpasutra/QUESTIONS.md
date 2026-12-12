@@ -57,3 +57,8 @@
 Jacobi numbers the Sthavirāvalī's gāthās ‖ 1 ‖ … (continuing through the division). Decided meanwhile: dropped as
 editorial numbering, like the section numbers; the closing || kept. If Zev wants them shown, they could go in a
 note or a block field; nothing in the build uses them.
+
+## 2026-12-12 — Run 3, draft 024
+- Tuṃgiyāyaṇa: conventions.md (023) says the clan name is kept in Prakrit as "Tuṃgiyāyaṇa", but published 023 prints "Tuṅgiyāyana" in `l`/`i`. Decided meanwhile: 024 follows the published 023 form; conventions.md now says so. Zev may prefer the Prakrit spelling, and then 023 and 024 need republishing.
+- Chalue (§6): the commentary (Jacobi's note 6, reading Chulue) takes it as ṣaḍ-ulūka; the correspondence is irregular and Jacobi's glossary gives only "Chaluya n. pr.". Decided meanwhile: `l`/`i` "Chalua", the commentary's interpretation in the note. Same rule applied to Siriḍḍha (śrī + āḍhya or ṛddha?), Vomila, Balissaha, Veṇā, Reṇā and some branch names: Sanskrit form in `i` only where the equivalence is regular and secure.
+- §4 therassa ṇaṃ ajja-Jasabhaddāo printed in the ablative where the chain pattern wants the genitive (§5 has Jasabhaddassa); no variant reported. Decided meanwhile: translated as the chain's genitive sense, the printed case named in the note (like 023's Sijjaṃbhava slip).

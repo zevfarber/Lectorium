@@ -2828,6 +2828,549 @@
     "dun"
    ],
    "label": "DUN"
+  },
+  "DAG": {
+   "glyph": "𒁖",
+   "name": "ták, dag",
+   "type": "syllabogram",
+   "sound": "ták",
+   "determines": null,
+   "values": [
+    "Hittite: ták — in ták-ku “if”, the word that opens every Hittite law",
+    "dag, tak₄"
+   ],
+   "label": "DAG"
+  },
+  "ASH": {
+   "glyph": "𒀸",
+   "name": "aš — one",
+   "type": "syllabogram",
+   "sound": "aš",
+   "determines": null,
+   "values": [
+    "Hittite: aš (na-aš-ma “or”; -aš ending)",
+    "diš/aš — the number one, written lying down"
+   ],
+   "label": "AŠ"
+  },
+  "KAxUD": {
+   "glyph": "𒆉",
+   "name": "tooth (zú)",
+   "type": "logogram",
+   "sound": "zú",
+   "determines": null,
+   "values": [
+    "ZU₉ / ZÚ — “tooth”: KA “mouth” with UD inside",
+    "Hittite Laws: ZU₉-ŠU “his tooth” (§7–8)"
+   ],
+   "label": "KA×UD"
+  },
+  "IGIDIB": {
+   "glyph": "𒅇",
+   "name": "good (sig₅ / damqum)",
+   "type": "logogram",
+   "sound": "SIG₅",
+   "determines": null,
+   "values": [
+    "SIG₅ — “good, well”, Akkadian damqum: in Hittite SIG₅-attari “he gets well” (Laws §10)"
+   ],
+   "label": "IGI.DIB"
+  },
+  "KAxKAK": {
+   "glyph": "𒅯",
+   "name": "nose (kir₄)",
+   "type": "logogram",
+   "sound": "KIR₄",
+   "determines": null,
+   "values": [
+    "KIR₄ — “nose”: KA “mouth” with KAK inside",
+    "Hittite Laws: KIR₄-šet “his nose” (§13–14)"
+   ],
+   "label": "KA×KAK"
+  },
+  "UH": {
+   "glyph": "𒌔",
+   "name": "uḫ — syllable",
+   "type": "syllabogram",
+   "sound": "uḫ",
+   "determines": null,
+   "values": [
+    "uḫ (Hittite an-tu-uḫ-ša-aš “person”)"
+   ],
+   "label": "UḪ"
+  },
+  "KUN": {
+   "glyph": "𒆲",
+   "name": "tail (kun)",
+   "type": "logogram",
+   "sound": "KUN",
+   "determines": null,
+   "values": [
+    "KUN — “tail”: Hittite Laws §43, KUN GU₄ “the ox’s tail”"
+   ],
+   "label": "KUN"
+  },
+  "SEVEN": {
+   "glyph": "𒐌",
+   "name": "7 — seven wedges",
+   "type": "numeral",
+   "sound": "7",
+   "values": [
+    "7 — 7 ūmī “seven days” (Adapa, EA 356 line 6)"
+   ],
+   "label": "7"
+  },
+  "ASH2": {
+   "glyph": "𒀾",
+   "name": "aš₂ — ÁŠ",
+   "type": "syllabogram",
+   "sound": "aš",
+   "determines": null,
+   "values": [
+    "aš₂ — in aš₂-ku-nu-ka “(that) I gave you” and šu-bi-la-aš₂-šu “bring him!” (Adapa, EA 356 lines 33, 36)"
+   ],
+   "label": "ÁŠ"
+  },
+  "SIK2": {
+   "glyph": "𒋠",
+   "name": "wool (síg)",
+   "type": "logogram",
+   "sound": "SÍG",
+   "determines": null,
+   "values": [
+    "SÍG — “wool”: Hittite Laws UDU.SÍG.MUNUS “ewe” (§59)"
+   ],
+   "label": "SÍG"
+  },
+  "LAL3": {
+   "glyph": "𒇳",
+   "name": "làl; honey",
+   "type": "logogram",
+   "sound": "làl",
+   "determines": null,
+   "values": [
+    "làl",
+    "LÀL — “honey” (NIM.LÀL “bee”)"
+   ],
+   "label": "LÀL"
+  },
+  "MUL": {
+   "glyph": "𒀯",
+   "name": "mul; star",
+   "type": "logogram",
+   "sound": "mul",
+   "determines": null,
+   "values": [
+    "mul",
+    "MUL — “star”"
+   ],
+   "label": "MUL"
+  },
+  "ARAH": {
+   "glyph": "𒂓",
+   "name": "araḫ; storage pit, granary",
+   "type": "logogram",
+   "sound": "araḫ",
+   "determines": null,
+   "values": [
+    "araḫ",
+    "ARAḪ — “storage pit, granary” (also read ÉSAG)"
+   ],
+   "label": "ARAḪ"
+  },
+  "URUDA": {
+   "glyph": "𒍏",
+   "name": "urudu; copper",
+   "type": "determinative",
+   "sound": "urudu",
+   "determines": "copper and metal objects",
+   "values": [
+    "urudu",
+    "URUDU — “copper”"
+   ],
+   "label": "URUDU"
+  },
+  "PAP": {
+   "glyph": "𒉽",
+   "name": "pap; first; (with E) PA₅ canal",
+   "type": "logogram",
+   "sound": "pap",
+   "determines": null,
+   "values": [
+    "pap",
+    "PAP — “first”",
+    "PA₅ (PAP.E) — “canal”"
+   ],
+   "label": "PAP"
+  },
+  "GAD": {
+   "glyph": "𒃰",
+   "name": "kat; gad; linen",
+   "type": "syllabogram",
+   "sound": "kat",
+   "determines": null,
+   "values": [
+    "kat",
+    "gad",
+    "GAD — “linen”"
+   ],
+   "label": "GAD"
+  },
+  "GESHTIN": {
+   "glyph": "𒃾",
+   "name": "geštin; wine, vine",
+   "type": "logogram",
+   "sound": "geštin",
+   "determines": null,
+   "values": [
+    "geštin",
+    "GEŠTIN — “wine, vine”"
+   ],
+   "label": "GEŠTIN"
+  },
+  "MUSH": {
+   "glyph": "𒈲",
+   "name": "muš; snake",
+   "type": "logogram",
+   "sound": "muš",
+   "determines": null,
+   "values": [
+    "muš",
+    "MUŠ — “snake”"
+   ],
+   "label": "MUŠ"
+  },
+  "DUGUD": {
+   "glyph": "𒂂",
+   "name": "dugud; heavy, dignitary",
+   "type": "logogram",
+   "sound": "dugud",
+   "determines": null,
+   "values": [
+    "dugud",
+    "DUGUD — “heavy; (with LÚ) a dignitary”"
+   ],
+   "label": "DUGUD"
+  },
+  "SILA4": {
+   "glyph": "𒃢",
+   "name": "sila₄; lamb",
+   "type": "logogram",
+   "sound": "sila₄",
+   "determines": null,
+   "values": [
+    "sila₄",
+    "SILA₄ — “lamb”"
+   ],
+   "label": "SILA₄"
+  },
+  "SIMUG": {
+   "glyph": "𒌤",
+   "name": "simug; smith",
+   "type": "logogram",
+   "sound": "simug",
+   "determines": null,
+   "values": [
+    "simug",
+    "SIMUG — “smith”",
+    "de₂"
+   ],
+   "label": "SIMUG"
+  },
+  "ASHGAB": {
+   "glyph": "𒀿",
+   "name": "ašgab; leather-worker",
+   "type": "logogram",
+   "sound": "ašgab",
+   "determines": null,
+   "values": [
+    "ašgab",
+    "AŠGAB — “leather-worker”"
+   ],
+   "label": "AŠGAB"
+  },
+  "BAHAR2": {
+   "glyph": "𒁃",
+   "name": "baḫar; potter",
+   "type": "logogram",
+   "sound": "baḫar",
+   "determines": null,
+   "values": [
+    "baḫar",
+    "BAḪAR — “potter”"
+   ],
+   "label": "BAḪAR"
+  },
+  "DU6": {
+   "glyph": "𒇯",
+   "name": "du₆; túl, dul; mound",
+   "type": "syllabogram",
+   "sound": "túl",
+   "determines": null,
+   "values": [
+    "túl",
+    "dul",
+    "DU₆ — “mound, tell”"
+   ],
+   "label": "DU₆"
+  },
+  "LISH": {
+   "glyph": "𒇺",
+   "name": "liš",
+   "type": "syllabogram",
+   "sound": "liš",
+   "determines": null,
+   "values": [
+    "liš — in e-liš “above”, šap-liš “below” (Enuma Elish)"
+   ],
+   "label": "LIŠ"
+  },
+  "RAD": {
+   "glyph": "𒆝",
+   "name": "rad, rat (RAD)",
+   "type": "syllabogram",
+   "sound": "rat",
+   "determines": null,
+   "values": [
+    "rad",
+    "rat — in zak-rat “(she) was called” (Enuma Elish I 2)",
+    "raṭ"
+   ],
+   "label": "RAD (identification of the Unicode character tentative)"
+  },
+  "DIM2": {
+   "glyph": "𒁶",
+   "name": "dím, gim (DÍM)",
+   "type": "syllabogram",
+   "sound": "gim",
+   "determines": null,
+   "values": [
+    "dím — in Nu-dím-mud (Nudimmud)",
+    "gim — in gim-ri “all”, ri-gim “noise”",
+    "GIM = kīma “like”"
+   ],
+   "label": "DÍM / GIM"
+  },
+  "MAN": {
+   "glyph": "𒎙",
+   "name": "man, niš — two tens (20)",
+   "type": "syllabogram",
+   "sound": "niš",
+   "determines": null,
+   "values": [
+    "niš — in iš-te-niš “together”",
+    "man",
+    "20"
+   ],
+   "label": "MAN"
+  },
+  "MUD": {
+   "glyph": "𒂆",
+   "name": "mud, mut (MUD)",
+   "type": "syllabogram",
+   "sound": "mud",
+   "determines": null,
+   "values": [
+    "mud — in Nu-dím-mud (Nudimmud)",
+    "mut — in li-mut-ta “evil”"
+   ],
+   "label": "MUD (identification of the Unicode character tentative)"
+  },
+  "UNID": {
+   "glyph": "⬚",
+   "name": "a sign the edition reads but whose cuneiform character is not identified here",
+   "type": "marker",
+   "sound": null,
+   "determines": null,
+   "values": [],
+   "label": "⬚ (sign not identified)"
+  },
+  "NAG": {
+   "glyph": "𒅘",
+   "name": "nag, nak (NAG, KA×A)",
+   "type": "syllabogram",
+   "sound": "nak",
+   "determines": null,
+   "values": [
+    "nag",
+    "nak — in u-nak-kil “he made artfully” (Enuma Elish I 62)"
+   ],
+   "label": "NAG (identification from the value, tentative)"
+  },
+  "LIL": {
+   "glyph": "𒇸",
+   "name": "lil",
+   "type": "syllabogram",
+   "sound": "lil",
+   "determines": null,
+   "values": [
+    "lil — in ṣa-lil “(he) is asleep”, ú-ša-aṣ-lil (Enuma Elish I 64–65)"
+   ],
+   "label": "LIL"
+  },
+  "RAB": {
+   "glyph": "𒊐",
+   "name": "rab, rap",
+   "type": "syllabogram",
+   "sound": "rab",
+   "determines": null,
+   "values": [
+    "rab — in rab-ba-a-te “majesty” (Enuma Elish I 78)",
+    "rap"
+   ],
+   "label": "RAB"
+  },
+  "HUSH": {
+   "glyph": "𒍽",
+   "name": "ḫuš — fierce, furious",
+   "type": "logogram",
+   "sound": "ḫuš",
+   "determines": null,
+   "values": [
+    "ḫuš",
+    "MUŠ.ḪUŠ = mušḫuššu “furious snake” (Enuma Elish I 140)"
+   ],
+   "label": "ḪUŠ"
+  },
+  "IDIM": {
+   "glyph": "𒅂",
+   "name": "idim — wild, raging",
+   "type": "logogram",
+   "sound": "idim",
+   "determines": null,
+   "values": [
+    "idim",
+    "UR.IDIM = uridimmu “raging dog” (Enuma Elish I 141)"
+   ],
+   "label": "IDIM"
+  },
+  "UKKIN": {
+   "glyph": "𒇇",
+   "name": "ukkin — assembly (LAGAB×GUD+GUD)",
+   "type": "logogram",
+   "sound": "ukkin",
+   "determines": null,
+   "values": [
+    "UKKIN = puḫru, ukkinnu “assembly” (Enuma Elish II 18: UKKIN-na)"
+   ],
+   "label": "UKKIN (LAGAB×GUD+GUD; identification of the Unicode character tentative — LAGAB×SUM is ZAR)"
+  },
+  "USHUM": {
+   "glyph": "𒍘",
+   "name": "ušum — dragon (UŠUMₓ)",
+   "type": "logogram",
+   "sound": "ušum",
+   "determines": null,
+   "values": [
+    "UŠUM.GAL = ušumgallu “dragon” (Enuma Elish II 23)"
+   ],
+   "label": "UŠUM"
+  },
+  "ZIG": {
+   "glyph": "𒍨",
+   "name": "zig, zik, ziq",
+   "type": "syllabogram",
+   "sound": "zik",
+   "determines": null,
+   "values": [
+    "zik — in zik-ru-ka “your word” (Enuma Elish II 42)",
+    "zig, ziq"
+   ],
+   "label": "ZIG (identification from the value, tentative)"
+  },
+  "BAN": {
+   "glyph": "𒉼",
+   "name": "ban, pan — bow (BAN; Unicode PAN)",
+   "type": "syllabogram",
+   "sound": "ban",
+   "determines": null,
+   "values": [
+    "ban — in i-ban-na-a “he makes” (Enuma Elish VI 1)",
+    "pan",
+    "{giš}BAN = qaštu “bow” (Enuma Elish VI 62–67)"
+   ],
+   "label": "BAN (the bow sign, Unicode PAN)"
+  },
+  "LUL": {
+   "glyph": "𒈜",
+   "name": "lul — false; fox",
+   "type": "syllabogram",
+   "sound": "lul",
+   "determines": null,
+   "values": [
+    "lul — in i-lul “he hung” (Enuma Elish IV 51)",
+    "nar",
+    "LUL — “false”"
+   ],
+   "label": "LUL"
+  },
+  "PAN": {
+   "glyph": "𒉼",
+   "name": "ban — bow",
+   "type": "logogram",
+   "sound": "ban",
+   "determines": null,
+   "values": [
+    "BAN = qaštu “bow” ({giš}BAN, Enuma Elish IV 35, 38)",
+    "pan"
+   ],
+   "label": "BAN"
+  },
+  "NUNDUN": {
+   "glyph": "𒅻",
+   "name": "nundun — lip (KA×NUN)",
+   "type": "logogram",
+   "sound": "nundun",
+   "determines": null,
+   "values": [
+    "NUNDUN = šaptu “lip”; NUNDUN{meš} šaptā “lips” (Enuma Elish II 89)"
+   ],
+   "label": "NUNDUN (KA×NUN; identification of the Unicode character tentative)"
+  },
+  "MIR": {
+   "glyph": "𒂇",
+   "name": "mir (MIR)",
+   "type": "syllabogram",
+   "sound": "mir",
+   "determines": null,
+   "values": [
+    "mir — in gi-mir “all”, a-mir “one who sees” (Enuma Elish III 17, 29)"
+   ],
+   "label": "MIR (DUN₃ gunû gunû; identification of the Unicode character tentative)"
+  },
+  "EDIN": {
+   "glyph": "𒂔",
+   "name": "edin, ṣer, ṣir",
+   "type": "syllabogram",
+   "sound": "ṣir",
+   "determines": null,
+   "values": [
+    "edin — steppe",
+    "ṣer, ṣir — in ṣir-ri-sa “her nose-rope” (Enuma Elish VI 115)"
+   ],
+   "label": "EDIN (identification from the value)"
+  },
+  "NAB": {
+   "glyph": "𒀮",
+   "name": "nab (NAB)",
+   "type": "syllabogram",
+   "sound": "nab",
+   "determines": null,
+   "values": [
+    "nab, nap — in nap-ḫar “all” (Enuma Elish III 126)"
+   ],
+   "label": "NAB (AN over AN)"
+  },
+  "NINE": {
+   "glyph": "𒐎",
+   "name": "9 (nine)",
+   "type": "numeral",
+   "sound": "",
+   "determines": null,
+   "values": [
+    "9 — in [ûm 29]-kam “the 29th day” (Enuma Elish V 22, Langdon’s restoration)"
+   ],
+   "label": "9"
   }
  },
  "labelNote": "label = the sign’s own name (one per sign, whatever value it has in a given word); numerals are labelled by the number they write."

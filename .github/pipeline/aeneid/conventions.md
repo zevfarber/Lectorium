@@ -56,7 +56,9 @@ end **only where Greenough begins a paragraph** (an indented line in the TEI —
 - `t` holds the verse lines joined by `\n`; `v: true`; `ln` = the line the unit starts on; `p: true` on the
   first unit of each of Greenough's paragraphs (when the unit starts at the beginning of that line).
 - **Tap-unit = the punctuated sense-unit**: ends at `. ; : ? !` (or a dash where Greenough breaks off),
-  may begin or end mid-line, at most five lines; split long periods at internal punctuation.
+  may begin or end mid-line, at most five lines; split long periods at internal punctuation. Only where the
+  edition prints no mark at all for more than five lines may a unit run longer, ending at the first mark (owner
+  ruling 2026-12-09; the build allows it only when the unit's first stop, comma or dash is on its last line).
 - `t` is cut from the source by script (`aeneid_lib.cut`), never retyped. The units joined in order must
   reproduce the source; the build and validator enforce it.
 - `l` keeps the **same line division as `t`**; `i` is one line of real English.

@@ -1,0 +1,25 @@
+{
+ "story": "raziel-065",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 5,
+ "generated": "2026-12-09T16:48:54Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0586,
+   "heard": "הרי מנינו שבעה ארצות ושבעת תעומות שביניהם.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "הֲרֵי מָנִינוּ שֶׁבַע אֲרָצוֹת וְשִׁבְעָה תְּהוֹמוֹת שֶׁבֵּינֵיהֶם."
+  }
+ ],
+ "residuePct": 20.0
+}

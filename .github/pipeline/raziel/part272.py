@@ -1,0 +1,36 @@
+# raziel-272: scan p. 51, the left column of lines 17-31 (fol. 26a). Gematria on Esau and peace: shemittah 369, with its letters and the word 376 = Esau = shalom; "peace instead of Esau"; brother + Esau = 395 = neshamah (Gen. 32:12); half of it is tsahak, Isaac; Ps 2:4; the crown of Esther; Esau = moshel = shalom.
+EMEND = []
+U = [
+# 1
+("עשו יהיה לקפ״ח קנ״ה ואנמון ויכרת ולישראל עת קץ.",
+ "עֵשָׂו יִהְיֶה לְמֵאָה-וּשְׁמוֹנִים-וּשְׁמוֹנָה מֵאָה-חֲמִשִּׁים-וְחָמֵשׁ וְאַנְמוֹן וְיִכָּרֵת וּלְיִשְׂרָאֵל עֵת קֵץ",
+ "Esav yihye le-me'a-u-shmonim-u-shmona me'a-chamishim-ve-chamesh ve-anmon ve-yikkaret u-le-Yisra'el et kets.",
+ "Esau will be for one hundred and eighty-eight, one hundred and fifty-five, and anmon, and will be cut off; and for Israel, a time of the end.",
+ "Esau will come to 188 and 155 and 'anmon', and will be cut off; and for Israel, the time of the end.",
+ "This is the left-hand column of the three; its first two lines are set as a heading. We cannot read them with confidence: קפ״ח (188) and קנ״ה (155) are marked as numbers, perhaps gematria of words not given, and ואנמון is not a known word. The second line, עת קץ, is worn; we read it by sense.",
+ {"p": True}),
+# 2
+("השמיטה בגימטריא שס״ט, עם אותיות והמלה הרי שע״ו, כמניין שלו״ם; ופי׳ שע״ו מני אמרר, והוא עשו הרשע, אשר עליו אמר יעקב אע״ה ושבתי בשלום אל בית אבי, ויהיה שלום לי תחת עשו; הוא שו״ע כן כנעני.",
+ "הַשְּׁמִטָּה בְּגִימַטְרִיָּא שְׁלֹשׁ-מֵאוֹת-שִׁשִּׁים-וָתֵשַׁע עִם אוֹתִיּוֹת וְהַמִּלָּה הֲרֵי שְׁלֹשׁ-מֵאוֹת-שִׁבְעִים-וָשֵׁשׁ כְּמִנְיַן שָׁלוֹם וּפֵרוּשׁ שְׁעוּ מִנִּי אֲמָרֵר וְהוּא עֵשָׂו הָרָשָׁע אֲשֶׁר עָלָיו אָמַר יַעֲקֹב אָבִינוּ-עָלָיו-הַשָּׁלוֹם וְשַׁבְתִּי בְשָׁלוֹם אֶל בֵּית אָבִי וְיִהְיֶה שָׁלוֹם לִי תַּחַת עֵשָׂו הוּא שׁוּעַ בֶּן כְּנַעֲנִי",
+ "Ha-shemitta be-gimatriyya shelosh-me'ot-shishim-va-tesha, im otiyyot ve-ha-milla harei shelosh-me'ot-shiv'im-va-shesh, ke-minyan shalom; u-ferush she'u minni amarer, ve-hu Esav ha-rasha, asher alav amar Ya'akov avinu-alav-ha-shalom ve-shavti ve-shalom el beit avi, ve-yihye shalom li tachat Esav; hu Shua ben Kena'ani.",
+ "The shemittah in gematria is three hundred and sixty-nine; with the letters and the word, that makes three hundred and seventy-six, as the number of shalom; and the explanation of she'u, 'turn away from me, I will weep bitterly', and that is Esau the wicked, about whom Jacob our father, peace be upon him, said: and I come back in peace to my father's house; and there will be peace for me instead of Esau; he is Shua, son of a Canaanite.",
+ "השמיטה, 'the shemittah', comes to 369; adding its six letters and one for the word makes 376, the number of שלום, 'peace'. 'Look away from me (שעו), I will weep bitterly' points to Esau the wicked, of whom our father Jacob said, 'and I come back in peace to my father's house': there will be peace for me in place of Esau. He is Shua, son of a Canaanite.",
+ "The sums check: השמיטה = 5 + 300 + 40 + 10 + 9 + 5 = 369; + 6 letters + 1 = 376; שלום = 300 + 30 + 6 + 40 = 376; and עשו = 70 + 300 + 6 = 376 too, as is שעו (Isa. 22:4), the same letters. Jacob's words are Genesis 28:21. אע״ה = אבינו עליו השלום. Shua the Canaanite is in Genesis 38:2; the print's כן is a misprint for בן ('son'), ב and כ looking alike; we read it so in v.",
+ {}),
+# 3
+("ואם תשים מספר אח״י אצל עשו, הרי שצ״ה כמספר נשמה, אשר עליו אמר הצילני מיד אח״י מיד עש״ו; והזכיר שתי פעמים מיד, בגימטריא ד״ן; הצילני רמז הקץ עם אותיותיו, הוא צח״ק, חצו מספר שצ״ה עם המלה; והתפל׳ על צרות שיהיו לעת הגאולה ליתן הרווחה ביניהם.",
+ "וְאִם תָּשִׂים מִסְפַּר אָחִי אֵצֶל עֵשָׂו הֲרֵי שְׁלֹשׁ-מֵאוֹת-תִּשְׁעִים-וְחָמֵשׁ כְּמִסְפַּר נְשָׁמָה אֲשֶׁר עָלָיו אָמַר הַצִּילֵנִי מִיַּד אָחִי מִיַּד עֵשָׂו וְהִזְכִּיר שְׁתֵּי פְּעָמִים מִיַּד בְּגִימַטְרִיָּא חֲמִשִּׁים-וְאַרְבַּע הַצִּילֵנִי רֶמֶז הַקֵּץ עִם אוֹתִיּוֹתָיו הוּא צָחַק חֲצִי מִסְפַּר שְׁלֹשׁ-מֵאוֹת-תִּשְׁעִים-וְחָמֵשׁ עִם הַמִּלָּה וְהִתְפַּלֵּל עַל צָרוֹת שֶׁיִּהְיוּ לְעֵת הַגְּאֻלָּה לִיתֵּן הַרְוָחָה בֵּינֵיהֶם",
+ "Ve-im tasim mispar achi etsel Esav, harei shelosh-me'ot-tish'im-ve-chamesh ke-mispar neshama, asher alav amar hatsileni mi-yad achi mi-yad Esav; ve-hizkir shetei pe'amim mi-yad, be-gimatriyya chamishim-ve-arba; hatsileni remez ha-kets im otiyyotav, hu tsachak, chatsi mispar shelosh-me'ot-tish'im-ve-chamesh im ha-milla; ve-hitpallel al tsarot she-yihyu le-et ha-ge'ulla litten harvacha beineihem.",
+ "And if you set the number of 'my brother' beside Esau, that makes three hundred and ninety-five, as the number of neshamah, about which he said: save me from the hand of my brother, from the hand of Esau; and he mentioned 'from the hand' twice, in gematria fifty-four; 'save me' is a hint at the end with its letters; it is tsahak, half the number three hundred and ninety-five with the word; and he prayed about troubles that will be at the time of redemption, to give relief between them.",
+ "If you add the number of אחי, 'my brother', to Esau, you get 395, the number of נשמה, 'soul'. Of this Jacob said, 'Save me from the hand of my brother, from the hand of Esau'. He said 'from the hand' twice: in gematria, fifty-four. 'Save me' hints at the end (קץ), with its letters; and צחק, 'laughed', is half of 395 with one added for the word. He prayed about the troubles to come at the time of redemption, that there be relief between them.",
+ "The verse is Genesis 32:12. Sums: אחי = 1 + 8 + 10 = 19; 376 + 19 = 395 = נשמה (50 + 300 + 40 + 5). מיד = 40 + 10 + 4 = 54 (ד״ן = 54). צחק = 90 + 8 + 100 = 198 = (395 + 1) ÷ 2. הצילני = 195 and קץ = 190: 'with its letters' is meant to close the gap, but we cannot make that count come out. The print's חצו is read חצי, 'half'.",
+ {}),
+# 4
+("ונזכרה ליושב בשמים יצחק להם, תגל׳ מלכותו עלינו; ורמז ביצחק בתוספת יו״ד הוא כת״ר, כידוע; וישם כתר מלכות בראשה וימליכה תחת ושתי. עשו בגי׳ מוש״ל, של״ום.",
+ "וְנִזְכְּרָה לַיּוֹשֵׁב בַּשָּׁמַיִם יִצְחָק לָהֶם תִּגָּלֶה מַלְכוּתוֹ עָלֵינוּ וְרֶמֶז בְּיִצְחָק בְּתוֹסֶפֶת יוֹד הוּא כֶּתֶר כַּיָּדוּעַ וַיָּשֶׂם כֶּתֶר מַלְכוּת בְּרֹאשָׁהּ וַיַּמְלִיכֶהָ תַּחַת וַשְׁתִּי עֵשָׂו בְּגִימַטְרִיָּא מוֹשֵׁל שָׁלוֹם",
+ "Ve-nizkera la-yoshev ba-shamayim Yitschak lahem, tiggale malkhuto aleinu; ve-remez be-Yitschak be-tosefet yod hu keter, ka-yadu'a; va-yasem keter malkhut be-rosha va-yamlikheha tachat Vashti. Esav be-gimatriyya moshel, shalom.",
+ "And let it be remembered to the one who sits in heaven, Isaac (laughs) at them; may his kingdom be revealed over us; and the hint in Isaac with the addition of yod is keter, as is known; and he set the crown of kingship on her head and made her queen instead of Vashti. Esau in gematria is moshel, shalom.",
+ "Let it be remembered before 'the one who sits in heaven', who 'laughs' (yitschak, like Isaac's name) at them: may his kingdom be revealed over us. Isaac's name, with the added yod, hints at keter, the crown, as is known: 'he set the royal crown on her head and made her queen instead of Vashti'. Esau in gematria equals מושל, 'ruler', and שלום, 'peace'.",
+ "Psalm 2:4 says 'the one who sits in heaven laughs (ישחק)'; the print has יצחק, Isaac, as a pun. The crown verse is Esther 2:17. מושל = 40 + 6 + 300 + 30 = 376 = עשו = שלום; this checks. The keter count with Isaac and the added yod we cannot follow. תגל׳ is read תגלה.",
+ {}),
+]

@@ -1,0 +1,25 @@
+{
+ "story": "medved-sobaka-i-koshka-b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 35,
+ "generated": "2026-12-11T10:47:08Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.1305,
+   "heard": "Ну, ощутинилась.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 3,
+   "said": "— Ну, ощетинилась."
+  }
+ ],
+ "residuePct": 2.86
+}

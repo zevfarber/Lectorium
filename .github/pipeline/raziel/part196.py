@@ -1,0 +1,60 @@
+# raziel-196: scan p. 42 lines 4-8 (fol. 21b). Weather signs of the moon: its hidden horns, the half moon, the small moon in mist, thick moon, the upright horns on the fourth day, the cracks.
+EMEND = []
+U = [
+# 1
+("אם תראה הירח מיום הראשון כי יסתר מחבא הקרן העליון של׳ ירח, יגיד כי יש רוח צפון.",
+ "אִם תִּרְאֶה הַיָּרֵחַ מִיּוֹם הָרִאשׁוֹן כִּי יִסָּתֵר מַחֲבֵא הַקֶּרֶן הָעֶלְיוֹן שֶׁל יָרֵחַ יַגִּיד כִּי יֵשׁ רוּחַ צָפוֹן",
+ "Im tir'e ha-yareach mi-yom ha-rishon ki yissater machave ha-keren ha-elyon shel yareach, yaggid ki yesh ruach tsafon.",
+ "If you see the moon from the first day, that the upper horn of the moon is hidden away, it tells that there is a north wind.",
+ "If from the first day you see the moon's upper horn hidden, it means a north wind.",
+ "Weather signs from the new moon's horns are an old tradition, found in Greek writers on weather as well. The print has של׳, read in full.",
+ {"p": True}),
+# 2
+("ואם יסתר רוח התחתון, יגיד כי ישב רוח הכוכב.",
+ "וְאִם יִסָּתֵר הַקֶּרֶן הַתַּחְתּוֹן יַגִּיד כִּי יִשֹּׁב רוּחַ הַנֶּגֶב",
+ "Ve-im yissater ha-keren ha-tachton, yaggid ki yishshov ruach ha-negev.",
+ "And if the lower horn is hidden, it tells that the south wind will blow.",
+ "If the lower horn is hidden, a south wind will blow.",
+ "The print has 'if the lower wind (רוח) is hidden ... the wind of the star (הכוכב)', which makes no sense; the pattern of the sentence before calls for 'the lower horn' and 'the south wind' (רוח הנגב), and we read so. We cannot read this sentence with confidence.",
+ {}),
+# 3
+("ואם יראה הלבנה בימי מחציתו, יגיד על תכונת טוהר האויר.",
+ "וְאִם יֵרָאֶה הַלְּבָנָה בִּימֵי מֶחֱצִיתוֹ יַגִּיד עַל תְּכוּנַת טֹהַר הָאֲוִיר",
+ "Ve-im yera'e ha-levana bi-ymei mechetsito, yaggid al tekhunat tohar ha-avir.",
+ "And if the moon is seen in the days of its half, it tells of the state of purity of the air.",
+ "If the moon shows clearly at the half moon, it tells of clear air.",
+ "",
+ {}),
+# 4
+("ואם יראה בימי קטנות הירח ערפלו ועננו זך וטוהר לרוב מאד, יגידו כי ישתנה הרוח אשר נושב באותו יום.",
+ "וְאִם יֵרָאֶה בִּימֵי קַטְנוּת הַיָּרֵחַ עַרְפִלּוֹ וַעֲנָנוֹ זַךְ וְטֹהַר לָרֹב מְאֹד יַגִּידוּ כִּי יִשְׁתַּנֶּה הָרוּחַ אֲשֶׁר נוֹשֵׁב בְּאוֹתוֹ יוֹם",
+ "Ve-im yera'e bi-ymei katnut ha-yareach arpillo va-anano zakh ve-tohar la-rov me'od, yaggidu ki yishtanne ha-ruach asher noshev be-oto yom.",
+ "And if in the days of the moon's smallness its mist and its cloud are seen pure and very clear, they tell that the wind that blows on that day will change.",
+ "If, while the moon is small, its mist and cloud look very pure and clear, they foretell a change in that day's wind.",
+ "",
+ {}),
+# 5
+("ואם יראו את הירח עבים, יגידו על חרף וסתיו.",
+ "וְאִם יִרְאוּ אֶת הַיָּרֵחַ עָבִים יַגִּידוּ עַל חֹרֶף וּסְתָיו",
+ "Ve-im yir'u et ha-yareach avim, yaggidu al choref u-setav.",
+ "And if they see the moon thick, they tell of winter and rainy season.",
+ "If the moon is seen thick and heavy, it foretells winter and rain.",
+ "We take עבים here as 'thick' (av), not 'clouds' (avim); both readings are possible.",
+ {}),
+# 6
+("ואם יראה הירח ביום ד׳ למולד זקוף בקרנותיו עד נשיבת הרוח מהרוחות המערביים, יגידו על חורף וסתיו.",
+ "וְאִם יֵרָאֶה הַיָּרֵחַ בְּיוֹם רְבִיעִי לַמּוֹלָד זָקוּף בְּקַרְנוֹתָיו עַד נְשִׁיבַת הָרוּחַ מֵהָרוּחוֹת הַמַּעֲרָבִיִּים יַגִּידוּ עַל חֹרֶף וּסְתָיו",
+ "Ve-im yera'e ha-yareach be-yom revi'i la-molad zakuf be-karnotav ad neshivat ha-ruach me-ha-ruchot ha-ma'araviyyim, yaggidu al choref u-setav.",
+ "And if the moon is seen on the fourth day after the new moon upright in its horns until the blowing of the wind from the western winds, they tell of winter and rainy season.",
+ "If on the fourth day after the new moon its horns stand upright until the west winds blow, it foretells winter and rain.",
+ "",
+ {}),
+# 7
+("ואם תראת כי יש לירח כמו בקעים, מאותו מקום שנראין הבקועים יגיד כי משם ישיב הרוח.",
+ "וְאִם תִּרְאֶה כִּי יֵשׁ לַיָּרֵחַ כְּמוֹ בְּקָעִים מֵאוֹתוֹ מָקוֹם שֶׁנִּרְאִין הַבְּקוּעִים יַגִּיד כִּי מִשָּׁם יַשִּׁיב הָרוּחַ",
+ "Ve-im tir'e ki yesh la-yareach kemo beka'im, me-oto makom she-nir'in ha-bekuim yaggid ki mi-sham yashiv ha-ruach.",
+ "And if you see that the moon has something like cracks, from that same place where the cracks are seen, it tells that from there the wind will blow.",
+ "If you see what look like cracks in the moon, the wind will blow from the side where the cracks appear.",
+ "The print has תראת for תראה (a wide he printed like a tav); read silently.",
+ {}),
+]

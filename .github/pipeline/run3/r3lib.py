@@ -122,6 +122,8 @@ def next_part(work):
             continue
         if live_claim(work, p['id']):
             continue
+        if not getattr(hooks(work), 'ready', lambda q: True)(p):   # e.g. its scan pages not fetched yet (2026-12-09)
+            continue
         needs = p.get('establish', cfg.get('establish', False))
         if needs and p.get('status') != 'established':
             return p, 'establish'
@@ -243,4 +245,9 @@ def words_checks(story, sign_glossary=None, signs_needed=True):
             for m in w.get('morph', []):
                 if not m.get('lemma') or not isinstance(m.get('g'), list):
                     errs.append(f'unit {k} word {j}: malformed morph')
+    # Numbers are words (Zev, 2026-12-09): a numeral's `say` is its spoken number word in the text's language,
+    # never a figure. See .github/scripts/numwords.py.
+    sys.path.insert(0, os.path.join(ROOT, '.github', 'scripts'))
+    import numwords
+    errs += numwords.check_story(story)
     return errs, warns

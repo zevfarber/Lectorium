@@ -1,0 +1,38 @@
+{
+ "story": "kozma-skorobogatoy-b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 59,
+ "generated": "2026-12-11T09:23:42Z",
+ "status": "residue",
+ "rerolled": [
+  9,
+  39,
+  41
+ ],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.0996,
+   "heard": "Доезжают они до стадовечьего.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 3,
+   "said": "Доезжают они до стада овечьего."
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.104,
+   "heard": "Козьмы скоро богатого.",
+   "fail": true,
+   "i": 45,
+   "rerolls": 3,
+   "said": "— Козьмы Скоробогатого."
+  }
+ ],
+ "residuePct": 3.39
+}

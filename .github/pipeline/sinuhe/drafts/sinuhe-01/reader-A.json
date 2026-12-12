@@ -1,0 +1,3601 @@
+{
+ "id": "sinuhe-01",
+ "pages": [
+  1,
+  4
+ ],
+ "start": {
+  "page": 1,
+  "plate": "PR",
+  "line": 1,
+  "note": "opening titles iry-pꜥt ḥꜣty-ꜥ ... (Ramesseum papyrus, PB lost here)"
+ },
+ "end": {
+  "page": 4,
+  "plate": "PB",
+  "line": 5,
+  "lastWord": "imntt (R14 X1 G1 + classifier)",
+  "note": "ḏꜣ.n.i m wsḫt nn ḥmw.s m ṯꜣw n imntt — 'I crossed in a rudderless barge by the west wind'; the next sentence (swꜣ.n.i ḥr iꜣbtt ikw ...) begins later on p.4 l.5 and runs onto p.5 l.1, so it is left for the next part. No verse-points are visible in Maspero's type on pp.1-4."
+ },
+ "skipped": [
+  {
+   "page": 2,
+   "line": 9,
+   "footnote": 5,
+   "note": "'La version que j'ai introduite dans le texte est celle de PA fragm. P l.1' — the words in sp (M17 N35, O34 Q3 O50) follow the Amherst fragment (plate PA)"
+  },
+  {
+   "page": 3,
+   "line": 2,
+   "footnote": 3,
+   "note": "'J'ai adopté la version de PR l.28' — ist wi before ꜥḥꜥ.kwi follows PR (plate PR); scope of the footnote judged from the marker"
+  },
+  {
+   "page": 3,
+   "line": 1,
+   "note": "PB begins: Maspero prints PB line-number 1 after m-ḫt.f m on p.3 l.1; everything before is PR (plate PR), PB from mšꜥ pn onward. Footnotes 4-7 on p.3 and 1-7 on p.4 give PB/OC/PR/PG variants only."
+  },
+  {
+   "page": 1,
+   "line": 6,
+   "footnote": 4,
+   "note": "'j'ai adopté la version de PR l.6' (ꜥr nṯr) — within the PR stretch already"
+  }
+ ],
+ "words": [
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "D21",
+    "Q3",
+    "D36"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "F4",
+    "D36"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "S19",
+    "L2",
+    "X1",
+    "Z1",
+    "A1"
+   ],
+   "q": "0-1:2*3-4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "A21",
+    "A1"
+   ],
+   "q": "0-1-2:3-4-5",
+   "approx": [
+    "G5"
+   ],
+   "unsure": "small perched falcon-like bird set over D21 between U23 and A21 (same type over V31 in bik p.2 l.9); not the G43 type; identity uncertain"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "T21",
+    "D36",
+    "X1",
+    "Z4"
+   ],
+   "q": "0:1:2*3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "E17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "K3",
+    "N36"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "Aa8",
+    "X1",
+    "Z2",
+    "O49"
+   ],
+   "q": "0:1*3:2",
+   "approx": [
+    "Aa8"
+   ],
+   "unsure": "first sign: horizontal bar with three short uprights (ends and middle), no exact Unicode; Maspero reads zâzâouîtou(?) with doubt"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M17",
+    "U33",
+    "M17",
+    "M17",
+    "A43"
+   ],
+   "approx": [
+    "A43"
+   ],
+   "unsure": "classifier: standing king holding a crook, crowned; no exact code"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "N16",
+    "N16",
+    "N16"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "S29",
+    "X1",
+    "F29",
+    "G4",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4-5:6"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21",
+    "Aa1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U1",
+    "D36",
+    "Y1"
+   ],
+   "q": "0:1:2",
+   "unsure": "bottom sign: thin bar with a small central hump (Maspero's Y1 form, as in rḫ p.2 l.7)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U7",
+    "D21",
+    "M17",
+    "M17",
+    "I9"
+   ],
+   "q": "0:1-2-3-4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G39",
+    "N35",
+    "O4",
+    "X1",
+    "M1",
+    "A1"
+   ],
+   "q": "0-1:2*3-4-5"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "I10",
+    "D46",
+    "I9"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "W24",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "W24"
+   ],
+   "unsure": "small round pot with a short crossbar on top set over V31; read as ink? pot type not certain"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "T18",
+    "S29",
+    "D54"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "V30",
+    "A1",
+    "I9"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G29",
+    "V31",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "W11",
+    "X1",
+    "Z4",
+    "O1"
+   ],
+   "q": "0:1*2-3",
+   "approx": [
+    "W11"
+   ],
+   "unsure": "ipt: flared cup on a bar with a triangle inside, same type as the g-sign in sgr (p.1 l.8); printed as W11 form"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N35",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "Q3",
+    "D36",
+    "X1"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "G36",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "V28",
+    "W14",
+    "S29",
+    "G43",
+    "X1",
+    "A2",
+    "Z3"
+   ],
+   "q": "0-1-2-3*4-5-6"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M23"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N41",
+    "X1",
+    "B1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "F12",
+    "S29",
+    "N35",
+    "O34",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1-2:3-4:5",
+   "unsure": "cartouche of Senwosret; inner layout approximate"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "U1",
+    "D36",
+    "P8"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "W9",
+    "G17",
+    "X1",
+    "Z1"
+   ],
+   "q": "0-1-2:3",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "last sign: vertical stroke with a small knot/cross attached at its left middle (also after ẖnm p.1 l.7)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1",
+    "Z3",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1:2-3-4:5",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "classifier: Z-shaped sign (two horizontal bars joined by a diagonal) over a stroke; the same type classifies imnty, ꜥḏ, dmi, iꜣbtt (hieratic N25?); pyramid determinative O24 also possible"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "G39",
+    "X1"
+   ],
+   "q": "0*1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M17",
+    "Y5",
+    "N35",
+    "G17",
+    "F4",
+    "X1"
+   ],
+   "q": "0-1:2-3-4:5"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "U1",
+    "D36",
+    "P8"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "N29",
+    "G1",
+    "A28",
+    "F35",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1-2-3-4:5",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "same Z-shaped classifier over stroke as in ẖnmt-swt (N25 or O24)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "F35",
+    "F35",
+    "F35",
+    "B1"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "M17",
+    "F39",
+    "Aa1"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "F4",
+    "Z1",
+    "M4",
+    "X1",
+    "O50"
+   ],
+   "q": "0:1-2-3:4",
+   "approx": [
+    "F4",
+    "O50"
+   ],
+   "unsure": "first sign: dark block on two feet with a tail curving down (hieratic-style ḥꜣt), over a stroke; O50 printed as a circle with a central dot"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "V20",
+    "V20",
+    "V20"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N11"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "Z1",
+    "Z1",
+    "Z1"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M8",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N5"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1",
+    "Z1"
+   ],
+   "q": "0*1*2*3:4*5*6"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D36",
+    "D21",
+    "D54"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "R8",
+    "A40"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N27",
+    "X1",
+    "O1",
+    "I9"
+   ],
+   "q": "0:1*2:3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M23",
+    "X1",
+    "L2",
+    "X1"
+   ],
+   "q": "0:1-2:3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "N5",
+    "S29",
+    "R4",
+    "X1",
+    "Q3",
+    "F34"
+   ],
+   "q": "0-1-2:3*4-5"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "S29",
+    "D2",
+    "D21",
+    "N31",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1:2-3:4:5",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "second sign: dark pear/heart shape on a short stem = Maspero's ḥr (same type in ḥr p.2 l.8, p.3 l.3); classifier N31 printed as a bar with three knobbed crossbars"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "Q3",
+    "X1",
+    "N1"
+   ],
+   "q": "0*1:2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "W9",
+    "G17",
+    "G43",
+    "Z1"
+   ],
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "last sign: vertical stroke with small knot/cross at left middle, as in ẖnmt l.4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M17",
+    "X1",
+    "N35",
+    "N5",
+    "A40"
+   ],
+   "q": "0-1:2:3-4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "R8"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "V28",
+    "D36",
+    "F51",
+    "Z2"
+   ],
+   "q": "0-1:2*3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "U23",
+    "D58",
+    "Aa1",
+    "Z9"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D4",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M23",
+    "G43"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M17",
+    "G43"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "F32",
+    "N35",
+    "W24",
+    "G43",
+    "O1"
+   ],
+   "q": "0:1-2-3-4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "S29",
+    "W11",
+    "D21",
+    "G43",
+    "A2"
+   ],
+   "q": "0-1:2-3-4"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F34",
+    "Z1",
+    "Z3"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G28",
+    "G17",
+    "G43",
+    "A7",
+    "G37",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5",
+   "approx": [
+    "G37"
+   ],
+   "unsure": "G37 printed with a forked tail like the G36 type; A7 = seated man with both arms hanging"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "D21",
+    "G43",
+    "X1",
+    "N1",
+    "Z4"
+   ],
+   "q": "0-1-2:3-4",
+   "unsure": "flat bar with turned-down ends under X1: same type as N1 in pt (l.7) and ḥry (p.2 l.3)"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G36",
+    "D21",
+    "X1",
+    "Z4",
+    "N1"
+   ],
+   "q": "0:1:2*3-4",
+   "unsure": "same flat N1-type bar, set over Aa1 of the next word"
+  },
+  {
+   "page": 1,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "Aa1",
+    "X1",
+    "G17",
+    "G43",
+    "S20",
+    "A24",
+    "U33",
+    "M17"
+   ],
+   "q": "0:1-2-3-4-5-6-7",
+   "approx": [
+    "S20"
+   ],
+   "unsure": "S20 printed like an ankh S34 (loop, crossbar, short stub); A24 = standing man holding a stick/bow before him (same type classifies ḥꜣꜥyt p.3 l.8); A24 absent from the Glossaire spelling"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "V7",
+    "N35",
+    "M17",
+    "M17",
+    "X1",
+    "A21",
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1-2-3-4-5-6:7",
+   "approx": [
+    "A21"
+   ],
+   "unsure": "classifier: standing man with tall headdress holding a staff"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "D1",
+    "Z1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "U1",
+    "G1",
+    "Q1",
+    "X1",
+    "D56",
+    "D56"
+   ],
+   "approx": [
+    "D56"
+   ],
+   "unsure": "two bent legs (knees) printed side by side"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "Q3",
+    "D36",
+    "X1",
+    "Aa2",
+    "A1",
+    "B1",
+    "Z2"
+   ],
+   "q": "0:1:2*3-4-5:6",
+   "approx": [
+    "Aa2"
+   ],
+   "unsure": "small dark oval beside X1, identity uncertain"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G1",
+    "G17",
+    "G43",
+    "G37",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "G37"
+   ],
+   "unsure": "G37 printed with a forked tail like the G36 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M17",
+    "G43"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "W11",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "M17",
+    "S29",
+    "X1"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21",
+    "I9"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "O34",
+    "D58",
+    "D54",
+    "N35"
+   ],
+   "q": "0-1-2:3",
+   "approx": [
+    "O34"
+   ],
+   "unsure": "first sign: horizontal bar with a central lozenge set over a small inverted V with a dot; read as O34 + legs?"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "U36",
+    "I9",
+    "A40"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2",
+   "approx": [
+    "A12"
+   ],
+   "unsure": "kneeling archer drawing a bow"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "I1",
+    "G1",
+    "Z2"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "N17",
+    "Z1",
+    "N21"
+   ],
+   "q": "0:1*2",
+   "approx": [
+    "N21"
+   ],
+   "unsure": "tꜣ: plain bar (no grains) over a stroke and a dark wedge"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "V13",
+    "G17",
+    "V28",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4-5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "G39",
+    "A40",
+    "I9"
+   ],
+   "approx": [
+    "A40"
+   ],
+   "unsure": "J-shaped seated figure with beard/projection at the face (same type as the nṯr classifier), not the usual A1 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "S29",
+    "G17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M23",
+    "G43",
+    "A19",
+    "A40"
+   ],
+   "approx": [
+    "A40"
+   ],
+   "unsure": "smsw continued from l.2 (S29 G17 at end of l.2 kept there as a separate word); last sign: J-shaped seated figure with beard/projection at the face (same type as the nṯr classifier), not the usual A1 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "D2",
+    "D21",
+    "Z4",
+    "N1",
+    "A40"
+   ],
+   "q": "0:1-2:3-4",
+   "approx": [
+    "D2",
+    "A40"
+   ],
+   "unsure": "D2 = dark pear-shaped ḥr sign; last sign: J-shaped seated figure with beard/projection at the face (same type as the nṯr classifier), not the usual A1 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M17",
+    "D21",
+    "Z4"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "R8",
+    "F35"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "F12",
+    "S29",
+    "N35",
+    "O34",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1-2:3-4:5",
+   "unsure": "cartouche of Senwosret; inner layout approximate"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "U33",
+    "M17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "M23",
+    "G43"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "D54"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 3,
+   "signs": [
+    "V28",
+    "A24"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "U13",
+    "X1",
+    "D36"
+   ],
+   "q": "0*1:2",
+   "approx": [
+    "U13"
+   ],
+   "unsure": "first sign: two short horizontal strokes joined to a diagonal on the right (plough-like); unidentified"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N25",
+    "X1",
+    "Z2"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "S29",
+    "N29",
+    "D21",
+    "D40"
+   ],
+   "q": "0-1:2-3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "Z11",
+    "G17",
+    "G43",
+    "Z3"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "S15",
+    "N35",
+    "W24",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2*3-4-5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "U33",
+    "M17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M23",
+    "G43"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "N41",
+    "G43",
+    "D36"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 4,
+   "signs": [
+    "M17",
+    "M17",
+    "Z4",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1-2*3:4"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "W25",
+    "N35",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1:2:3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "S29",
+    "N29",
+    "D21",
+    "G43",
+    "D40",
+    "S34",
+    "N35",
+    "Aa1",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4-5-6:7-8-9-10:11"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "S15",
+    "N35",
+    "W24",
+    "G43",
+    "T14",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1:2*3-4-5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "Y5",
+    "N35",
+    "Y5",
+    "N35",
+    "X1",
+    "E1",
+    "Z2"
+   ],
+   "q": "0:1-2:3-4-5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 5,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "M36",
+    "D21",
+    "E23",
+    "G43",
+    "N31",
+    "D54",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0:1-2-3-4:5-6-7:8"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "G43",
+    "A21",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2:3-4-5-6:7",
+   "approx": [
+    "G5"
+   ],
+   "unsure": "small perched bird over D21, as in smr p.1 l.1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "W24"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "U21",
+    "Z1",
+    "V16",
+    "Z1",
+    "O1"
+   ],
+   "q": "0-1:2-3:4",
+   "unsure": "stp-sꜣ: adze-on-block printed with a separate small dark block below"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 6,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "D54",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4-5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "Aa13",
+    "Z1"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "R14",
+    "X1",
+    "Z4",
+    "N25"
+   ],
+   "q": "0-1*2:3",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "Z-shaped sign (two bars joined by a diagonal), as in ẖnmt-swt p.1 l.5; N25 or O24"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21",
+    "D37",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G39",
+    "A40"
+   ],
+   "approx": [
+    "A40"
+   ],
+   "unsure": "J-shaped seated figure with beard/projection at the face (same type as the nṯr classifier), not the usual A1 type"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "T31",
+    "G17",
+    "G43",
+    "Y1",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "T31"
+   ],
+   "unsure": "first sign: loop on a stick crossed by a horizontal blade; read as sšm"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "L1",
+    "D21",
+    "G43",
+    "Z3"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 7,
+   "signs": [
+    "D36",
+    "F32"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "N35",
+    "W24",
+    "G43",
+    "Z1",
+    "O1"
+   ],
+   "q": "0:1-2-3-4",
+   "unsure": "continues ꜥ-ẖnwty from l.7; thin tall stroke before O1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "G28",
+    "G17",
+    "Y1",
+    "N35"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "M23",
+    "G43"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F13",
+    "Q3",
+    "X1",
+    "Z9",
+    "D54",
+    "A1",
+    "Z3"
+   ],
+   "q": "0:1*2-3:4-5-6",
+   "approx": [
+    "Z9"
+   ],
+   "unsure": "small x over the legs"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "dark pear-shaped ḥr sign over a stroke"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "F22",
+    "D54",
+    "N35",
+    "S29",
+    "N35",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4:5"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 8,
+   "signs": [
+    "M23",
+    "G43"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "N5"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "Aa1",
+    "M12",
+    "G1",
+    "G43",
+    "Z4",
+    "N2"
+   ],
+   "q": "0-1-2-3*4-5",
+   "approx": [
+    "N2"
+   ],
+   "unsure": "classifier: T-shaped bar with a pendant ending in a lozenge"
+  },
+  {
+   "page": 2,
+   "plate": "PA",
+   "line": 9,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PA",
+   "line": 9,
+   "signs": [
+    "O34",
+    "Q3",
+    "O50"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "S29",
+    "M17",
+    "K1",
+    "N35",
+    "N35",
+    "T14",
+    "D54",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1-2:3-4:5:6-7:8",
+   "approx": [
+    "T14"
+   ],
+   "unsure": "curved stick set over D54 (classifier of sin)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D21",
+    "Z1",
+    "S29",
+    "Z4",
+    "N31"
+   ],
+   "q": "0:1-2-3:4",
+   "unsure": "r-sy; N31 attached here by position (Z4 sits above it)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 9,
+   "signs": [
+    "D58",
+    "M17",
+    "G5",
+    "V31"
+   ],
+   "q": "0-1-2:3",
+   "approx": [
+    "G5"
+   ],
+   "unsure": "small perched bird over V31 (same type as in smr)"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "G5"
+   ],
+   "unsure": "falcon classifier of bik carried over from l.9"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "Z1",
+    "D36",
+    "Aa1",
+    "H5",
+    "I9"
+   ],
+   "q": "0-1:2-3:4",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "first sign: short vertical stroke with a hook at top left, half height"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "V28",
+    "N35",
+    "D36"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "T18",
+    "S29",
+    "G43",
+    "D54",
+    "A1",
+    "Z2",
+    "I9"
+   ],
+   "q": "0-1-2*3-4:5:6"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D21",
+    "D37",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "S29",
+    "X1"
+   ]
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2",
+    "I9"
+   ],
+   "q": "0-1:2:3",
+   "approx": [
+    "A12"
+   ],
+   "unsure": "kneeling archer"
+  },
+  {
+   "page": 2,
+   "plate": "PR",
+   "line": 10,
+   "signs": [
+    "M17",
+    "S29",
+    "X1",
+    "G43"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "G43",
+    "D54"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M23"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "F31",
+    "S29",
+    "G43",
+    "A17",
+    "A1",
+    "B1",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5-6",
+   "approx": [
+    "B1"
+   ],
+   "unsure": "third classifier: seated figure (woman?) of the J type"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "E34",
+    "N35",
+    "W24",
+    "G43",
+    "M17",
+    "M17",
+    "G43",
+    "Z1",
+    "Z3"
+   ],
+   "q": "0:1-2-3-4-5-6-7-8",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "next-to-last sign: vertical stroke with a small knot/cross at its left middle (same type as after ẖnmt p.1 l.4); code uncertain"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "M3",
+    "Aa1",
+    "X1",
+    "D54",
+    "I9"
+   ],
+   "q": "0:1*2:3-4"
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "A12",
+    "A1",
+    "Z2"
+   ],
+   "approx": [
+    "A12"
+   ],
+   "unsure": "kneeling archer; PB line-number 1 printed just before"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "Q3",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "N35",
+    "M17",
+    "S29",
+    "A26",
+    "A2",
+    "N35",
+    "X1",
+    "G43"
+   ],
+   "q": "0:1-2-3-4-5:6-7"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "T21",
+    "D36",
+    "Z1",
+    "A1"
+   ],
+   "q": "0:1*2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M17",
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "M17",
+    "S29",
+    "X1"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PR",
+   "line": 2,
+   "signs": [
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "P6",
+    "D36",
+    "D54"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "F21",
+    "G17",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2:3",
+   "approx": [
+    "F21"
+   ],
+   "unsure": "small ear-shaped sign"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "P8",
+    "G43",
+    "A2",
+    "I9"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "M17",
+    "G43",
+    "I9"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "dark pear-shaped ḥr sign"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "S43",
+    "D46",
+    "G43",
+    "A2"
+   ],
+   "q": "0-1:2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "M17",
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "D36",
+    "D21",
+    "N31"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "V4",
+    "G1",
+    "G43",
+    "N31"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "Q3",
+    "O34",
+    "Aa1",
+    "Z9"
+   ],
+   "q": "0:1:2*3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "F34",
+    "Z1",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "O34",
+    "N37",
+    "D54"
+   ],
+   "q": "0:1:2",
+   "approx": [
+    "N37"
+   ],
+   "unsure": "middle: open rectangle with three diagonal hatch strokes at the left"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D36",
+    "Z1",
+    "G43",
+    "Z4",
+    "A1"
+   ],
+   "q": "0:1-2*3-4"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "O34",
+    "D46",
+    "G1",
+    "G32",
+    "G37"
+   ],
+   "q": "0:1-2-3-4",
+   "approx": [
+    "G32"
+   ],
+   "unsure": "fourth sign: long-necked wading bird; fifth: small bird with forked tail (G37 as printed elsewhere)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "Aa1",
+    "D21",
+    "A15",
+    "D36"
+   ],
+   "q": "0:1-2:3",
+   "unsure": "D36 printed under the falling man"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D36",
+    "X1",
+    "F51",
+    "A1"
+   ],
+   "q": "0:1*2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N35",
+    "I9",
+    "D36",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1:2-3-4:5"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "N35",
+    "I9",
+    "X1",
+    "I9",
+    "X1",
+    "D54"
+   ],
+   "q": "0:1:2-3:4*5"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "V28",
+    "V28",
+    "D54"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Q1",
+    "X1",
+    "O1"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D46",
+    "W11",
+    "A7"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D21",
+    "D37",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1:2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Z11",
+    "G17",
+    "X1",
+    "G43"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D58",
+    "G29",
+    "G1",
+    "X1",
+    "Z4"
+   ],
+   "q": "0-1-2-3*4"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "M2",
+    "M2"
+   ],
+   "q": "0*1",
+   "approx": [
+    "M2",
+    "M2"
+   ],
+   "unsure": "two small three-flowered plant clumps, classifier of bꜣty from l.5"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D4",
+    "D21",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "N37",
+    "D54",
+    "G17",
+    "G43",
+    "D54",
+    "A1"
+   ],
+   "q": "0:1-2-3-4-5",
+   "approx": [
+    "N37"
+   ],
+   "unsure": "first group: hatched rectangle set on crossed legs"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "S29"
+   ],
+   "unsure": "division uncertain"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D4",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "N37",
+    "D54",
+    "G17",
+    "X1",
+    "D54"
+   ],
+   "q": "0:1-2-3:4",
+   "approx": [
+    "N37"
+   ],
+   "unsure": "hatched rectangle on crossed legs"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "W17",
+    "N35",
+    "X1"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "M17",
+    "M17",
+    "P1"
+   ],
+   "approx": [
+    "P1"
+   ],
+   "unsure": "ḫnty continued from l.6; boat classifier set over the next N35"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "V31",
+    "G1",
+    "A2",
+    "A1"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "F42",
+    "D21",
+    "D54",
+    "A1"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "F32",
+    "N35",
+    "W24",
+    "G43",
+    "O1"
+   ],
+   "q": "0:1-2-3-4"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Q3",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Aa1",
+    "D46",
+    "X1",
+    "Z3A"
+   ],
+   "q": "0:1:2-3",
+   "approx": [
+    "Z3A"
+   ],
+   "unsure": "three short horizontal dashes stacked"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "L1",
+    "D21"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "M16",
+    "G1",
+    "D36",
+    "M17",
+    "M17",
+    "X1"
+   ],
+   "q": "0-1-2:3-4-5"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "A24",
+    "Z2"
+   ],
+   "unsure": "classifier and plural strokes of ḥꜣꜥyt from l.7"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D35"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "I10",
+    "D46",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "Aa18",
+    "I9"
+   ],
+   "q": "0:1",
+   "approx": [
+    "Aa18"
+   ],
+   "unsure": "dark T-shaped sign with a knobbed stick at top left (sꜣ?)"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "N35",
+    "U33",
+    "G17",
+    "M17",
+    "T14",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2-3-4:5-6",
+   "approx": [
+    "U33",
+    "T14"
+   ],
+   "unsure": "second sign: thin stick with a bulb at the bottom; fifth: curved stick over N35"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "U1",
+    "Aa11",
+    "D36",
+    "X1",
+    "T14",
+    "Z4",
+    "A1"
+   ],
+   "q": "0:1:2-3-4*5-6",
+   "approx": [
+    "T14"
+   ],
+   "unsure": "curved diagonal stroke after X1"
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 3,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "O4",
+    "G1",
+    "G43",
+    "Y1",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N35",
+    "O4",
+    "X1",
+    "M1",
+    "O1"
+   ],
+   "q": "0:1*2-3-4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "U28",
+    "G1",
+    "Z1",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "U28",
+    "Z1"
+   ],
+   "unsure": "first sign: T-shaped bar on a stem ending in a spade/drop shape; third: vertical stroke with a small knot/cross at its left middle (same type as after ẖnmt p.1 l.4); code uncertain"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N18",
+    "Z1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "S29",
+    "F35",
+    "G43"
+   ],
+   "unsure": "cartouche of Snefru; bird inside read as G43"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G36",
+    "D21",
+    "N37",
+    "N5",
+    "Z1",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2:3*4-5:6",
+   "approx": [
+    "N37"
+   ],
+   "unsure": "hatched rectangle"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "M17",
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "Aa8",
+    "I10",
+    "N25",
+    "Z1"
+   ],
+   "q": "0:1-2:3",
+   "approx": [
+    "Aa8",
+    "N25"
+   ],
+   "unsure": "first sign: bar with three short crossing uprights (as in ḏꜣḏꜣwt p.1 l.1); third: Z-shaped sign (two bars joined by a diagonal), as in ẖnmt-swt p.1 l.5; N25 or O24"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M20",
+    "X1",
+    "N23"
+   ],
+   "q": "0:1*2",
+   "approx": [
+    "M20",
+    "N23"
+   ],
+   "unsure": "three tall reeds with bulb feet on a base; dark flat sign under X1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "T3",
+    "N5",
+    "I10",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2-3:4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "E34",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "O4",
+    "D21",
+    "G43",
+    "N5"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "Aa1",
+    "Q3",
+    "D54",
+    "N35",
+    "A1"
+   ],
+   "q": "0*1:2-3:4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "O34",
+    "A1",
+    "Z1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "P6",
+    "D36",
+    "D54"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "D21",
+    "Z1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31",
+    "A1"
+   ],
+   "q": "0-1-2:3-4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "Z1",
+    "N35",
+    "I9"
+   ],
+   "q": "0:1-2-3-4:5",
+   "approx": [
+    "Z1"
+   ],
+   "unsure": "fourth sign: vertical stroke with a small knot/cross at its left middle (same type as after ẖnmt p.1 l.4); code uncertain"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G54",
+    "A2",
+    "N35",
+    "I9"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "G43",
+    "A1"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "L1",
+    "D21",
+    "N35"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "X1",
+    "D21",
+    "M4",
+    "N5"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "F31",
+    "S29",
+    "M17",
+    "M17",
+    "X1",
+    "Y2",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4:5:6",
+   "approx": [
+    "Y2"
+   ],
+   "unsure": "cylinder with rounded ends and an inner line (roll/loaf)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "S29",
+    "Aa18",
+    "G1",
+    "V28"
+   ],
+   "approx": [
+    "Aa18"
+   ],
+   "unsure": "dark T-shaped sign with knobbed stick (as in p.3 l.8)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D61",
+    "N29",
+    "N35",
+    "A1"
+   ],
+   "q": "0*1:2:3",
+   "approx": [
+    "D61",
+    "N29"
+   ],
+   "unsure": "classifiers of sꜣḥ.n.i begun at end of l.3: two small hooks on a bar with a leg rising at right, over a low curved hump; unidentified"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D46",
+    "W19",
+    "M17",
+    "N25"
+   ],
+   "q": "0-1-2-3",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "Z-shaped sign (two bars joined by a diagonal), as in ẖnmt-swt p.1 l.5; N25 or O24"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N35",
+    "Z1",
+    "W11",
+    "G1",
+    "G43",
+    "E1",
+    "O49"
+   ],
+   "q": "0-1:2-3-4-5:6"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "U29",
+    "G1",
+    "Z9",
+    "P1",
+    "N35",
+    "A1"
+   ],
+   "q": "0-1-2:3-4:5",
+   "approx": [
+    "U29"
+   ],
+   "unsure": "first sign: dark drop-shaped body on a curved base (fire-drill?)"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G43",
+    "S29",
+    "Aa1",
+    "X1",
+    "W10",
+    "P1"
+   ],
+   "q": "0-1-2*3*4:5",
+   "approx": [
+    "W10"
+   ],
+   "unsure": "wsḫt: small V-shaped cup after Aa1 X1, all over the boat"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D35",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N41",
+    "G17",
+    "G43"
+   ],
+   "unsure": "N41 is set between D35 and N35 of nn"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "P10",
+    "S29"
+   ],
+   "unsure": "oar classifier and suffix .s of ḥmw.s from l.4"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "P5",
+    "G43",
+    "Z2"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 4,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "R14",
+    "X1",
+    "G1",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "N25"
+   ],
+   "unsure": "Z-shaped sign (two bars joined by a diagonal), as in ẖnmt-swt p.1 l.5; N25 or O24"
+  }
+ ]
+}

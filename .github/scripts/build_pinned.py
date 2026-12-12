@@ -59,6 +59,8 @@ PINNED = {
     # Words-model, as Akkadian.
     "Classical Tibetan": {"module": "tibetan_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE",
                           "rate": 0.85, "espeak": "de"},
+    # Hieroglyphic Luwian (Azatiwada), added 2026-12-09 by the phoneme check (luwian_g2p.py). Words-model.
+    "Luwian": {"module": "luwian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }

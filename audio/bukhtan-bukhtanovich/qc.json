@@ -1,0 +1,30 @@
+{
+ "story": "bukhtan-bukhtanovich",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 59,
+ "generated": "2026-12-11T07:46:43Z",
+ "status": "residue",
+ "rerolled": [
+  20,
+  39,
+  54,
+  58
+ ],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.1305,
+   "heard": "Подай тут сюда.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 3,
+   "said": "«Подай и тот сюда.»"
+  }
+ ],
+ "residuePct": 1.69
+}

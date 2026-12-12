@@ -14,15 +14,15 @@
  "sentences": [
   {
    "t": "፸፪ ፡ በእንተ ፡ ንጉሠ ፡ ሮምሂ ።",
-   "tr": "72 bäʾnətä nəguśä romhi",
+   "tr": "säbʿa wäkləʾe bäʾnətä nəguśä romhi",
    "l": "72. Concerning king-of Rome-also",
    "i": "Chapter 72: Concerning the King of Rome",
    "n": "Chapter heading. በእንተ ‘concerning’ + ንጉሠ, the construct of ንጉሥ ‘king’, + ሮም ‘Rome’: ‘king-of Rome’. The enclitic -ሂ is a mild ‘also, indeed’. The number ፸፪ is 72, spoken ሰብዓ ወክልኤ (säbʿa wä-kəlʾe). The previous part closed the chapter on the Virgin and the Incarnation; this chapter turns to the line of kings of Rome and how it came to Solomon's son.",
    "p": true,
    "words": [
     {
-     "reading": "72",
-     "say": "72",
+     "reading": "säbʿa wäkləʾe",
+     "say": "saba waklee",
      "glyphs": [
       {
        "s": "፸",
@@ -46,7 +46,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "72",
+     "spoken": "ሰብዓ ወክልኤ"
     },
     {
      "reading": "bäʾnətä",
@@ -160,7 +162,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ሰብዓ ወክልኤ ፡ በእንተ ፡ ንጉሠ ፡ ሮምሂ ።"
   },
   {
    "t": "ወበእንተ ፡ ንጉሠ ፡ ሮምሂ ፡ ንዌጥን ፡ ንንግርክሙ ፡ ዘሰማዕነ ፡ ወዘረከብነ ፡ ጽሑፈ ፡ ዘርኢነ ።",
@@ -2947,7 +2950,7 @@
   },
   {
    "t": "ወውእቱ ፡ ዳርዮስ ፡ ኮነ ፡ ዘርኡ ፡ ብዙኀ ፡ ወእምዳርዮስ ፡ እስከ ፡ መዋዕለ ፡ ሰሎሞን ፡ ኮኑ ፡ ፲ወ፰ ፡ ትውልድ ።",
-   "tr": "wäwʾətu daryos konä zärʾu bəzuḫä wäʾmədaryos ʾəskä mäwaʿlä sälomon konu 18 təwləd",
+   "tr": "wäwʾətu daryos konä zärʾu bəzuḫä wäʾmədaryos ʾəskä mäwaʿlä sälomon konu ʿäśärtu wäsämäntu təwləd",
    "l": "And-that Darius was his-seed many, and-from-Darius until days-of Solomon were 10-and-8 generation.",
    "i": "This Darius had a numerous seed, and from Darius to the days of Solomon there were eighteen generations.",
    "n": "ወውእቱ ዳርዮስ ‘and that Darius’; ኮነ ዘርኡ ብዙኀ ‘his seed was many’ (ብዙኅ ‘many’, here in the accusative). መዋዕለ ‘days-of’ is the construct of መዋዕል. The numeral ፲ወ፰ is 18, written with a ወ ‘and’ between the digits, spoken ዐሠርቱ ወሰመንቱ (ʿäśärtu wä-sämäntu); the noun ትውልድ ‘generation’ stays singular, as Geʿez does after a number, though the verb ኮኑ is plural. Darius is placed some eighteen generations before Solomon; the text does not say which Darius.",
@@ -3345,8 +3348,8 @@
      ]
     },
     {
-     "reading": "18",
-     "say": "18",
+     "reading": "ʿäśärtu wäsämäntu",
+     "say": "asartu wasamantu",
      "glyphs": [
       {
        "s": "፲",
@@ -3377,7 +3380,9 @@
         2
        ]
       }
-     ]
+     ],
+     "num": "18",
+     "spoken": "ዐሠርቱ ወሰመንቱ"
     },
     {
      "reading": "təwləd",
@@ -3421,7 +3426,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወውእቱ ፡ ዳርዮስ ፡ ኮነ ፡ ዘርኡ ፡ ብዙኀ ፡ ወእምዳርዮስ ፡ እስከ ፡ መዋዕለ ፡ ሰሎሞን ፡ ኮኑ ፡ ዐሠርቱ ወሰመንቱ ፡ ትውልድ ።"
   },
   {
    "t": "እምዘርአ ፡ ዚአሁ ፡ ተወልደ ፡ ብእሲ ፡ ዘስሙ ፡ ዘንበሬስ ፡ ወገብረ ፡ በጥበብ ፡ መጽሐፈ ፡ አስጠሎባ ፡ ወረሰየ ፡ ከዋክብተ ፡ ወመዳልወ ፡ ፀሐይ ፤",
@@ -7062,7 +7068,7 @@
   },
   {
    "t": "እስመ ፡ አንሰ ፡ ስእንኩአ ፡ ወሊደ ፡ ተባዕት ፡ ዘእንበለ ፡ ፫ ፡ አዋልድ ፡ ወእሁቦ ፡ እምአዋልድየ ፡ ዘፈቀደ ፡ ወእሁቦ ፡ መንበርየ ፡ ወይከውን ፡ ንጉሠ ፡ ውእቱ ፡ ወዘርኡ ፡ እምድኅሬሁ ፡ ውስተ ፡ ሀገረ ፡ ሮምያ ፡ እስከ ፡ ለዓለም ፡ ወሶበ ፡ አንበባ ፡ ለይእቲ ፡ ክርታስ ፡ ንጉሥ ፡ ሰሎሞን ፡ ኀለየ ፡ እንዘ ፡ ይብል ፡ ለእመ ፡ ከላእክዎ ፡ ወልድየ ፡ ይልእክ ፡ ኀበ ፡ ንጉሠ ፡ ሠረቅ ፡ ወይሁቦ ፡ ወልዶ ፡ ወትበጥል ፡ እንተ ፡ መከርኩ ፤",
-   "tr": "ʾəsmä ʾänsä səʾnəkuʾä wälidä täbaʿt zäʾnəbälä 3 ʾäwald wäʾhubo ʾəmʾäwaldəyä zäfäqädä wäʾhubo mänbäryä wäykäwn nəguśä wəʾtu wäzärʾu ʾəmdəḫrehu wəstä hägärä romya ʾəskä läʿaläm wäsobä ʾänbäba läyʾəti kərtas nəguś sälomon ḫäläyä ʾənzä yəbl läʾmä kälaʾkəwo wäldəyä yəlʾək ḫäbä nəguśä śäräq wäyhubo wäldo wätbäṭl ʾəntä mäkärku",
+   "tr": "ʾəsmä ʾänsä səʾnəkuʾä wälidä täbaʿt zäʾnəbälä śälästu ʾäwald wäʾhubo ʾəmʾäwaldəyä zäfäqädä wäʾhubo mänbäryä wäykäwn nəguśä wəʾtu wäzärʾu ʾəmdəḫrehu wəstä hägärä romya ʾəskä läʿaläm wäsobä ʾänbäba läyʾəti kərtas nəguś sälomon ḫäläyä ʾənzä yəbl läʾmä kälaʾkəwo wäldəyä yəlʾək ḫäbä nəguśä śäräq wäyhubo wäldo wätbäṭl ʾəntä mäkärku",
    "l": "for I-but I-am-unable to-beget male except 3 daughters and-I-give from-my-daughters whom he-wished and-I-give throne-my and-he-will-be king he and-his-seed after-him in city-of Rome until forever; and-when he-read that letter king Solomon he-thought saying: if I-withhold-him my-son he-will-send to king-of east and-he-give-him his-son and-will-be-void what I-counselled;",
    "i": "for I, for my part, am unable to beget a male child, except for three daughters; I shall give him whichever of my daughters he wishes, and I shall give him my throne, and he and his seed after him will be king in the city of Rome for ever. When King Solomon read this letter he considered, saying: If I withhold my son, he will send to the king of the east, who will give him his own son, and what I have decided will be void;",
    "n": "This unit holds the end of the letter and Solomon's thought; the source has no ። at the join, between እስከ ለዓለም and ወሶበ, so I keep it one unit (about 44 words). ስእንኩ is 1cs of ሰአነ ‘be unable’ with ወሊደ ‘to beget’; ዘእንበለ ፫ አዋልድ ‘except three daughters’ (the numeral ፫ is 3; before the feminine plural አዋልድ the spoken form is probably ሠለስ, śäläs (?), as the glossary entry for ፫ has it for feminine nouns). ወእሁቦ ‘and I give him’ (1cs imperfect). አንበባ is አንበበ ‘read’ + -ā ‘it (f.)’, for the feminine ክርታስ ‘letter, papyrus’ (ለ- marks the object). ኀለየ ‘he thought’. ከላእክዎ is ከልአ ‘withhold’ + ‘him’, most likely the king of Rome, from whom the son is kept (ወልድየ ‘my son’ is then the second object), or else -ዎ anticipates ወልድየ (?); ንጉሠ ሠረቅ ‘king-of east’ (ሠረቀ ‘rise’, so ‘sunrise’); who is meant, and who gives whose son to whom, I read as: the eastern king will give his own son to Baltasar (?). ትበጥል ‘will be void’ (በጥለ ‘be void’ (?)); እንተ መከርኩ ‘that which I counselled / decided’.",
@@ -7313,8 +7319,8 @@
      ]
     },
     {
-     "reading": "3",
-     "say": "3",
+     "reading": "śälästu",
+     "say": "salastu",
      "glyphs": [
       {
        "s": "፫",
@@ -7331,7 +7337,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "3",
+     "spoken": "ሠለስቱ"
     },
     {
      "reading": "ʾäwald",
@@ -8824,7 +8832,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "እስመ ፡ አንሰ ፡ ስእንኩአ ፡ ወሊደ ፡ ተባዕት ፡ ዘእንበለ ፡ ሠለስቱ ፡ አዋልድ ፡ ወእሁቦ ፡ እምአዋልድየ ፡ ዘፈቀደ ፡ ወእሁቦ ፡ መንበርየ ፡ ወይከውን ፡ ንጉሠ ፡ ውእቱ ፡ ወዘርኡ ፡ እምድኅሬሁ ፡ ውስተ ፡ ሀገረ ፡ ሮምያ ፡ እስከ ፡ ለዓለም ፡ ወሶበ ፡ አንበባ ፡ ለይእቲ ፡ ክርታስ ፡ ንጉሥ ፡ ሰሎሞን ፡ ኀለየ ፡ እንዘ ፡ ይብል ፡ ለእመ ፡ ከላእክዎ ፡ ወልድየ ፡ ይልእክ ፡ ኀበ ፡ ንጉሠ ፡ ሠረቅ ፡ ወይሁቦ ፡ ወልዶ ፡ ወትበጥል ፡ እንተ ፡ መከርኩ ፤"
   },
   {
    "t": "ወይእዜሰ ፡ እሁቦ ።",
@@ -17248,7 +17257,7 @@
   },
   {
    "t": "እስመ ፡ አፍቀርከ ፡ ንጉሠ ፡ እምዘርአ ፡ ዳዊት ፡ አቡየ ፡ ወአነሂ ፡ ገበርኩ ፡ ፈቃደከ ፡ ወለአኩ ፡ ለከ ፡ ፲ወ፬ ፡ መኳንንቲሁ ፡ በየማኑ ፡ ወበፀጋሙ ፡ እለ ፡ የዐቅቡ ፡ ሕገ ፡ ምስሌሁ ፡ ወይትኤዘዙ ፡ ለከ ፡ በከመ ፡ ፈቀድከ ፨",
-   "tr": "ʾəsmä ʾäfqärkä nəguśä ʾəmzärʾä dawit ʾäbuyä wäʾänähi gäbärku fäqadäkä wäläʾäku läkä 14 mäkʷannətihu bäyämanu wäbäṣ́ägamu ʾəlä yäʿäqbu ḥəgä məslehu wäytəʾezäzu läkä bäkämä fäqädkä",
+   "tr": "ʾəsmä ʾäfqärkä nəguśä ʾəmzärʾä dawit ʾäbuyä wäʾänähi gäbärku fäqadäkä wäläʾäku läkä ʿäśärtu wäʾärbaʿtu mäkʷannətihu bäyämanu wäbäṣ́ägamu ʾəlä yäʿäqbu ḥəgä məslehu wäytəʾezäzu läkä bäkämä fäqädkä",
    "l": "for you-loved king from-seed-of David my-father, and-I-too did your-wish, and-I-sent to-you 14 his-nobles at-his-right and-at-his-left, who will-keep law with-him and-be-obedient to-you as you-wished;",
    "i": "since you loved a king from the seed of my father David; and I, too, have done what you wished, and I have sent to you fourteen nobles of his, at his right hand and at his left, who will keep the law with him and be obedient to you as you wished;",
    "n": "እስመ አፍቀርከ ‘for you loved’ (ፈቀረ a-stem አፍቀረ). ንጉሠ እምዘርአ ዳዊት አቡየ ‘a king from the seed-of David my-father’. ገበርኩ ፈቃደከ ‘I did your will’. ለአኩ ‘I sent’. ፲ወ፬ is 14, spoken ዐሠርቱ ወአርባዕቱ (ʿäśärtu wä-ʾärbaʿtu). በየማኑ ወበፀጋሙ ‘at his right and at his left’ (የማን, ፀጋም). የዐቅቡ ሕገ ‘who keep the law’; ይትኤዘዙ ‘be obedient’ (tä-stem of አዘዘ, ተኤዘዘ). The nobles are both the escort and the guarantors of the Law in Rome. The ፨ closes the unit.",
@@ -17688,8 +17697,8 @@
      ]
     },
     {
-     "reading": "14",
-     "say": "14",
+     "reading": "ʿäśärtu wäʾärbaʿtu",
+     "say": "asartu waarbatu",
      "glyphs": [
       {
        "s": "፲",
@@ -17720,7 +17729,9 @@
         2
        ]
       }
-     ]
+     ],
+     "num": "14",
+     "spoken": "ዐሠርቱ ወአርባዕቱ"
     },
     {
      "reading": "mäkʷannətihu",
@@ -18170,7 +18181,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "እስመ ፡ አፍቀርከ ፡ ንጉሠ ፡ እምዘርአ ፡ ዳዊት ፡ አቡየ ፡ ወአነሂ ፡ ገበርኩ ፡ ፈቃደከ ፡ ወለአኩ ፡ ለከ ፡ ዐሠርቱ ወአርባዕቱ ፡ መኳንንቲሁ ፡ በየማኑ ፡ ወበፀጋሙ ፡ እለ ፡ የዐቅቡ ፡ ሕገ ፡ ምስሌሁ ፡ ወይትኤዘዙ ፡ ለከ ፡ በከመ ፡ ፈቀድከ ፨"
   },
   {
    "t": "ወበጽሑ ፡ ህየ ፡ ምስለ ፡ ልኡካነ ፡ ንጉሠ ፡ ሮሜ ፡ ምስለ ፡ ብዙኅ ፡ ክብር ፡ ወኵሉ ፡ ንዋይ ፡ ዘይትፈቀድ ፡ ለብሔረ ፡ ሮሜ ።",

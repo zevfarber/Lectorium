@@ -22,7 +22,7 @@ readers and settled on the page, with King's reading beside it and, for every li
 **Drafter** (strongest model) gets `conventions.md`, `packet.md`, `../hammurabi/conventions.md` (the glyph contract), the
 published part `../../../hammurabi-laws-26-41.json` (the model of the word / glyph / morph shape) and the copy pages the packet names
 (render them with `python3 ../run3/page.py <pdf> <page> --zoom 3` and crop; read every sign — the copy decides which sign
-stands for each of Langdon's values). Lines with no copy: signs from Langdon's reading, `"fromReading": true` on the unit. Writes `drafts/<id>/units.json`:
+stands for each of Langdon's values). Lines with no copy, or whose copy cannot be read sign by sign with confidence (owner, 2026-12-09): signs from Langdon's reading, `"fromReading": true` on the unit and a short note. Writes `drafts/<id>/units.json`:
 `{"titleEn": "Enuma Elish — Tablet N: <scene> (lines a–b)", "part": "Tablet N: <scene> (lines a–b)", "about": "<what happens here and
 where it sits in the poem>", "sentences": [{"ln": 1, "p": true, "l": "...", "i": "...", "n": "...", "words": [...]}]}`
 — words exactly as in `../hammurabi/runbook.md` (glyphs with `sign` keys; `nl: true` on the first word of each new tablet line

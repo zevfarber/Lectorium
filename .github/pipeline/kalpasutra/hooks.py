@@ -29,6 +29,35 @@ OFFSET = 16                                   # PDF page = printed page + 16
 DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jinas'),
        'sthaviravali': ('थेरावली', 'Therāvalī', 'The List of the Elders'),
        'samacari': ('सामायारी', 'Sāmāyārī', 'Rules for the Rainy Season')}
+# Jacobi's own abbreviations, kept as printed (his note to §§163–165: he follows the manuscripts in not writing out
+# the recurring words). Each printed group is one word: Devanagari initials with the abbreviation sign ॰, glossed
+# and spoken as the words it stands for (2026-12-10, first in kalpasutra-019 §§163–167).
+ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā',
+        'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā',   # 020: a. p., ṇ. A., h.
+        'd. y. v. s. a. a. s. k. g.': 'dasamassa ya vāsa-sayassa ayaṃ asīime saṃvacchare kāle gacchai',   # 021
+        'ṇ. a. K.': 'ṇaṃ arahao Kosaliyassa'}   # 022
+ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
+                'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
+                's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")',
+                'a. p.': 'the Arhat, chosen of men (nominative singular masculine, in apposition to the name before)',
+                'ṇ. A.': 'of Ariṣṭanemi (the emphatic particle ṇaṃ, then the genitive singular of the name)',
+                'h.': 'was, there were (3rd singular past of hu-, "be")',
+                'd. y. v. s. a. a. s. k. g.': 'and of the tenth century this is the eightieth year: time is passing '
+                                              '(the closing formula of §§183–185, written there in full)',
+                'ṇ. a. K.': 'of the Arhat of Kosala (the emphatic particle ṇaṃ, then genitive singular; written out in §§213–214)'}
+
+
+def is_abbr(core):
+    return core in ABBR
+
+
+def dev_of(core):
+    """Devanagari of a word core: an abbreviation is its initials, each with the abbreviation sign ॰."""
+    if core in ABBR:
+        return ''.join(('अ' if x[0].lower() == 'a' else 'उ' if x[0] == 'u' else K.to_dev(x[0].lower() + 'a')) + '॰' for x in core.split())
+    return K.to_dev(core)
+
+
 IAST_OK = re.compile(r"^[a-zA-ZāīūṛṝḷṃṇṭḍṅñśṣĀĪŪṚṆṬḌŚṢ’‘\-\[\]().,;:|?!0-9 \n“”\"']+$")
 
 
@@ -96,7 +125,7 @@ def check_established(p):
             if re.fullmatch(r'[0-9]+', tok['core']):
                 continue
             try:
-                K.to_dev(tok['core'])
+                dev_of(tok['core'])
             except ValueError as ex:
                 errs.append(f'block {n}: {ex}')
         sec = str(b.get('sec', ''))
@@ -122,6 +151,21 @@ def words_of(t):
     out, depth = [], 0
     for li, line in enumerate(t.split('\n')):
         toks = line.split()
+        # 'ajjiyā-s. h.' (022 §§215–218): an abbreviation hyphen-joined to the noun before it -> 'ajjiyā-' + 's. h.'
+        j = 0
+        while j < len(toks):
+            m_ = re.fullmatch(r'(.+-)(s\.)', toks[j])
+            if m_ and j + 1 < len(toks) and toks[j + 1] == 'h.':
+                toks[j:j + 1] = [m_.group(1), '\u2060' + m_.group(2)]
+            j += 1
+        for ab in sorted(ABBR, key=len, reverse=True):        # an abbreviation group is one token
+            n_ = len(ab.split())
+            j = 0
+            while j + n_ <= len(toks):
+                glue = toks[j].startswith('\u2060')
+                if ' '.join(toks[j:j + n_]).lstrip('\u2060') == ab:
+                    toks[j:j + n_] = [('\u2060' if glue else '') + ab.replace(' ', '\u00a0')]
+                j += 1
         k = 0
         while k < len(toks):
             raw = toks[k]
@@ -145,7 +189,12 @@ def words_of(t):
                 if raw.endswith('’') and depth > 0:
                     depth -= 1
             k += 1
-            if re.fullmatch(r'[|.,;:?!]+', raw) and out:
+            if '\u00a0' in raw or raw.lstrip('\u2060') in ABBR:
+                core = raw.replace('\u00a0', ' ').lstrip('\u2060')
+                out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True,
+                            'glue': raw.startswith('\u2060')})
+                continue
+            if re.fullmatch(r'[|.,;:?!\]]+', raw) and out:
                 out[-1]['raw'] += ' ' + raw
                 out[-1]['trail'] += ' ' + raw
                 continue
@@ -165,7 +214,7 @@ def forms(p):
     for b in established(p)['blocks']:
         for w in words_of(b['t']):
             c = w['core'].lower()
-            if not c or c in seen or re.fullmatch(r'[0-9]+', c):
+            if not c or c in seen or re.fullmatch(r'[0-9]+', c) or w.get('abbr'):
                 continue
             seen.add(c)
             if c in db:
@@ -291,7 +340,17 @@ def assemble(p, units, gloss):
         for k, w in enumerate(got):
             c = w['core']
             br = k > 0 and w['line'] != got[k - 1]['line']
-            if re.fullmatch(r'[0-9]+', c):
+            if w.get('abbr'):
+                dev = dev_of(c)
+                exp = ABBR[c]
+                note = (f'not a word: Jacobi’s abbreviation (as in the manuscripts) of “{exp}”, '
+                        f'{ABBR_MEANING[c]}; said in full')
+                morph = [{'lemma': exp, 'gloss': note, 'g': [0]}]
+                for part in K.WORD_DEV.findall(dev):     # the reader's word pattern stops at ॰: key each initial
+                    if part in glossary and exp not in glossary[part]:
+                        glossary[part] += ' · (with ॰) ' + c + ' = ' + exp
+                    glossary.setdefault(part, c + ' — abbreviation of ' + exp + ' (' + ABBR_MEANING[c] + ')')
+            elif re.fullmatch(r'[0-9]+', c):
                 dev = c.translate(str.maketrans('0123456789', '०१२३४५६७८९'))
                 morph = [{'lemma': c, 'gloss': 'repeat the word before (the manuscripts’ sign that it is said twice)', 'g': [0]}]
             else:
@@ -308,11 +367,14 @@ def assemble(p, units, gloss):
             glyphs = ([{'s': w['lead'], 'tr': ' ', 'role': 'punct'}] if w['lead'] else []) + [{'s': dev, 'tr': c}] + \
                      ([{'s': dtrail, 'tr': ' ', 'role': 'punct'}] if dtrail else [])
             ent = {'reading': c, 'glyphs': glyphs, 'morph': morph}
+            if w.get('abbr'):
+                ent['say'] = ABBR[c]
             if br:
                 ent['br'] = True
             words.append(ent)
-            t_parts.append(('\n' if br else ' ') + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
-            tr_parts.append(('\n' if br else ' ') + w['raw'])
+            sep = '\n' if br else '' if w.get('glue') else ' '
+            t_parts.append(sep + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
+            tr_parts.append(sep + ('⟨' + ABBR[c] + '⟩' if w.get('abbr') else w['raw']))
         s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
         for f in ('i', 'n'):
             if (u.get(f) or '').strip():
@@ -338,7 +400,31 @@ def assemble(p, units, gloss):
              'sentences': sentences, 'glossary': glossary}
     if (units.get('about') or '').strip():
         story['about'] = units['about'].strip()
+    speak_figures(p, story)
     return story, {FORMS: db}
+
+
+def speak_figures(p, story):
+    """Every figure gets its spoken form (2026-12-09, numwords.prakrit_figures): 2 = the word said again, 2 ttā =
+    the absolutive the note names (or one the text writes out elsewhere), vā 3 = the other two tenses, a section
+    or dream number = the Prakrit number word. validate() refuses a figure left without one."""
+    import glob as _g
+    sys.path.insert(0, os.path.join(R.ROOT, '.github', 'scripts'))
+    import numwords as NW
+    pub = []
+    for f in sorted(_g.glob(os.path.join(R.ROOT, 'kalpasutra-*.json'))):
+        if os.path.basename(f) != p['id'] + '.json':
+            pub += R.jload(f).get('sentences', [])
+    learned = NW.learn_absolutives(pub + story['sentences'])
+    learned.update(NW.learn_tenses(pub + story['sentences']))
+    prev = None
+    order = [q['id'] for q in R.parts_doc('kalpasutra')['parts']]
+    i = order.index(p['id']) if p['id'] in order else 0
+    if i > 0 and os.path.exists(os.path.join(R.ROOT, order[i - 1] + '.json')):
+        prev = (R.jload(os.path.join(R.ROOT, order[i - 1] + '.json')).get('sentences') or [None])[-1]
+    for s in story['sentences']:
+        NW.prakrit_figures(s, prev, learned)
+        prev = s
 
 
 def validate(p, story):
@@ -350,8 +436,11 @@ def validate(p, story):
             if not w.get('morph'):
                 errs.append(f'unit {k}: {w["reading"]} has no gloss')
             core = next(g for g in w['glyphs'] if g.get('role') != 'punct')
-            if not re.fullmatch(r'[0-9]+', w['reading']) and K.to_dev(w['reading']) != core['s']:
+            if not re.fullmatch(r'[0-9]+', w['reading']) and dev_of(w['reading']) != core['s']:
                 errs.append(f'unit {k}: Devanagari of {w["reading"]} does not re-derive')
+            if re.fullmatch(r'[0-9]+(?:ttā)?', w['reading']) and not w.get('say'):
+                errs.append(f'unit {k}: the figure {w["reading"]} has no spoken form; say in the note what it stands '
+                            f'for ("2 ttā stands for karittā", "read āyāiṃsu vā āyāiṃti vā āyāissaṃti vā")')
         if not s.get('n'):
             warns.append(f'unit {k}: no note')
     have = set(story['glossary'])

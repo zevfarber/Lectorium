@@ -14,11 +14,25 @@
    "heard": "namutasabhegovaturarahatosamasambudsamanupubuŋgomdamamanuserkamanumaijamanesaʧepodudtenabhasativakarotivtatunaŋdukamanwetiʧakamvavahatopadamanupubuŋgomadamamanusedtamanumaijamanesaʧepasonenabhasativakarotiatatunamsukamenvetiʧajararanapaini"
   },
   {
+   "id": "dhammapada",
+   "option": "B",
+   "accuracy": 0.9191489361702128,
+   "key": [
+    2,
+    4
+   ],
+   "missed": [
+    "ʧ"
+   ],
+   "intended": "namotasabagavatoarahatosamasambudasamanopubaŋgamadamamanosetamanomajamanasaʧepadutenabasativakarotivatatonaŋdukamanvetiʧakaŋvavahatopadaŋmanopubaŋgamadamamanosetamanomajamanasaʧepasanenabasativakarotivatatonaŋsukamanvetiʧajavaanapajini",
+   "heard": "namodasebagavatoarahatosanmasambudhasemanobubaŋgamatamamanosetamanomajamanasaʤebadutenabasativakarotivatatonaŋdukaŋanvetiʧakaŋvavahatobpadamumanobubaŋgamadamamanoetamanomajamanasaʤepasanenabasativakarotivadatonaŋsukaŋanvetiʧajavaanabajini"
+  },
+  {
    "id": "popol-vuh",
    "option": "A",
-   "accuracy": 0.768595041322314,
+   "accuracy": 0.7355371900826446,
    "key": [
-    11,
+    10,
     21
    ],
    "missed": [
@@ -28,7 +42,22 @@
     "ʧ"
    ],
    "intended": "areuʃeoxerʦixwaralkiʧeubiwaralʃʧikaʦʔibaxwiʃʧikatikibawioxerʦixutikaribaluʃenabalpuʧronoxelʃbanpatinamitkiʧeramakiʧewinak",
-   "heard": "areekseoxerʦiuaralkiʧeuβeiwaralkikaʦiβaxwitikatikiβaɣuoxerʦiutikariβaluksenaβalpuʧoronoxelkimampatinamitkiʧepramakiʧevinak"
+   "heard": "areikseoxerʦiuaralkiʧubeiwaralkitikaʦiβaɣwikiʧikatikiβaɣwioxerʦiutikariβaluksenaβalpuxronoxelkiʧeβampatinamitkiʧerlamakiʧeunak"
+  },
+  {
+   "id": "popol-vuh",
+   "option": "B",
+   "accuracy": 0.9008264462809917,
+   "key": [
+    17,
+    21
+   ],
+   "missed": [
+    "ʔ",
+    "ʧ"
+   ],
+   "intended": "areuʃeoxerʦixwaralkiʧeubiwaralʃʧikaʦʔibaxwiʃʧikatikibawioxerʦixutikaribaluʃenabalpuʧronoxelʃbanpatinamitkiʧeramakiʧewinak",
+   "heard": "auʃeoxerʦixwaralkiʧeubiwaralʃikaʦibaxiʃikatikibaxuioxerʦixutikarivaluʃenabalpuʃronoxelʃvanpatinamitkiʧeramakiʧevinak"
   },
   {
    "id": "arda-wiraz",
@@ -41,6 +70,18 @@
    "missed": [],
    "intended": "padnamijazdanedongowendkuewbarahlawzarduʃtdenipadiriftandargehanrawagbekardudtabawandagihisesadsaldenandarabezagihudmardomandarabegumanihbudhend",
    "heard": "padnamijazdanidongoinkuibaahlauzadoʃtdinʔipadiriftandagihanrawaagbekadodtabawandagihisisadsaldinandaabizagirudmadumandaabigomanihbudhind"
+  },
+  {
+   "id": "arda-wiraz",
+   "option": "B",
+   "accuracy": 0.875,
+   "key": [
+    1,
+    1
+   ],
+   "missed": [],
+   "intended": "padnamijazdanedongowendkuewbarahlawzarduʃtdenipadiriftandargehanrawagbekardudtabawandagihisesadsaldenandarabezagihudmardomandarabegumanihbudhend",
+   "heard": "patnamijazdanedongovedkuevbarahlauzardoʃtdenipadiriftandargaihanravagpekaidutabavandagixisesatʦaldenandarabezagixudmardomandarabegumanixbudhend"
   },
   {
    "id": "secret-history",
@@ -59,7 +100,7 @@
   {
    "id": "secret-history",
    "option": "B",
-   "accuracy": 0.8504672897196262,
+   "accuracy": 0.822429906542056,
    "key": [
     2,
     11
@@ -68,7 +109,7 @@
     "ɣ"
    ],
    "intended": "dobunmergentedeirgendyrkyryɣesyynenkyɣoɣasainaldarnereʤeketeialanɣoɣanereteikyɣyneberøgteɣeiydyɣyiøkinaʤuɣu",
-   "heard": "dobunmergentedeirgendyrkyrygesyynenkygorasainaldarnereʤeketealangoraneretekygeneberøktegeydygeøkinaʤugu"
+   "heard": "dobunmergentedeirgendyrkyrgesyynaikyxogasainaldarnereʤeketealanhoraneretekyʤyneverøktegeydygyøkinaʤugɵ"
   },
   {
    "id": "bardo",
@@ -87,34 +128,55 @@
   {
    "id": "bardo",
    "option": "B",
-   "accuracy": 0.806896551724138,
+   "accuracy": 0.3310344827586207,
    "key": [
-    9,
+    0,
     9
    ],
-   "missed": [],
+   "missed": [
+    "ʤ",
+    "ʦ",
+    "ʧ"
+   ],
    "intended": "zapʧøʒitrogoŋparaŋdrøleʧønjibardøseldeptødrølʧenmoʒeʤawaʒuksoʧøkunaŋwatajeøpakmeloŋʧøʣokupemaʒitrølhapemaʤuŋnetrylkudrowegønkusumlamanamlaʧakʦelo",
-   "heard": "zapʧoʃitrogonparanroleʧenibardoʃeldeptodrolʧenmoʧeʤawaʃuksoʧokunanwatejeopakmeloʧodokupemaʃitrolapemaʤunetrulkudrovegonkusumlamanamlaʧakʦelo"
+   "heard": "zapʦhouʃithoukongphalaŋʦouleiʦunipatouselteptoutuolytʃhiemouʃietʃauwaʃuksoutʃhoukunaŋwatejieouphakmeilongŋtʃhouʦaukupeimaʃitoulapeimaʦongneiʦikutouweikongnkuʦongmlamanamlatʃhaktʃaulou"
   },
   {
    "id": "ani",
    "option": "A",
-   "accuracy": 0.8787878787878788,
+   "accuracy": 0.9191919191919192,
    "key": [
-    5,
+    4,
     9
    ],
    "missed": [
     "q",
-    "x"
+    "x",
+    "ʧ"
    ],
    "intended": "hataemraunuperetemheruseʧesaxuperethajtemxeretneʧeraxetemimentetneferetʤedetheruenqeresaqemxetperet",
-   "heard": "hataemraunuperetemheruseʧʃasaxuperetaitemheretneʧaaxetemimentetneferetʤedetheroemkeresakemhetperet"
+   "heard": "hataemraunuperetemheruseʧesaxuperethaltemheretneʤeaxetemimentetnefertʤedetheruenkeresakemhetperet"
+  },
+  {
+   "id": "ani",
+   "option": "B",
+   "accuracy": 0.8484848484848485,
+   "key": [
+    3,
+    9
+   ],
+   "missed": [
+    "q",
+    "x",
+    "ʧ"
+   ],
+   "intended": "hataemraunuperetemheruseʧesaxuperethajtemxeretneʧeraxetemimentetneferetʤedetheruenqeresaqemxetperet",
+   "heard": "hadeemraunuperetemheruseʤetsaghuperedhaitemkertneʧeraxetemimentetneferedʤedetheruenkeresakemketpered"
   },
   {
    "id": "aqhat",
    "option": "A",
-   "accuracy": 0.7307692307692308,
+   "accuracy": 0.717948717948718,
    "key": [
     2,
     9
@@ -126,38 +188,65 @@
     "ʔ"
    ],
    "intended": "rapiʔiʔapuhaɣazruʔuzruʔilimajulaħimubiniqudʃijaduwajiʃkabujadupajalinuhanajomu",
-   "heard": "rapiapohagazrouzroilimajulahemobinilkoʧʃijaduwaeʃkabojadupajalinohanajomo"
+   "heard": "rapiapohagazrouzroilimajulahemobenilkoʧʃijaduwaeʃkabojadupajalinohanajomo"
   },
   {
    "id": "aqhat",
    "option": "C",
-   "accuracy": 0.858974358974359,
+   "accuracy": 0.8205128205128205,
    "key": [
-    4,
+    6,
     9
    ],
    "missed": [
     "q",
     "ɣ",
-    "ʃ",
     "ʔ"
    ],
    "intended": "rapiʔiʔapuhaɣazruʔuzruʔilimajulaħimubiniqudʃijaduwajiʃkabujadupajalinuhanajomu",
-   "heard": "rabiʔiabuharazruuzruʔilimajulaħemubnikuʧijaduwajiʃkabujadubajalinuhanajomu"
+   "heard": "rabiʔiʔabuharazruozruʔilimajulaħimubnihkotʃijaduwajiʃkabjadubajalinuhelnajomu"
   },
   {
    "id": "azatiwada",
    "option": "A",
-   "accuracy": 0.9181818181818182,
+   "accuracy": 0.9090909090909091,
    "key": [
-    6,
+    5,
     8
    ],
    "missed": [
     "ʦ"
    ],
    "intended": "amubawamadaaʦatiwaraspadanʦaanantuwaxakwipawataalantanʦaabatanʦaxarnisaantatamaxaaxijawaswakwadiwarijamalaasai",
-   "heard": "amubawamadaʔatʦatiwaraspadansaanantuwaxakuipawataalantansaabatanʦaxanisantatamaxaaxijawasuakwadiwariamalaasai"
+   "heard": "amubawamadaadsatiwaraspadanʦaanantuwaxakuipawataʔalantansaabatansaxanisaantatamaxaaxiawasuwakwadiwarijamalaʔasai"
+  },
+  {
+   "id": "hittite-laws",
+   "option": "A",
+   "accuracy": 0.7749077490774907,
+   "key": [
+    30,
+    31
+   ],
+   "missed": [
+    "ʦ"
+   ],
+   "intended": "takuluanaʃmamunusanʃulanaʦkuiʃkikuenʦiapunarnuʦiulimusagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuranaʃmagemeanʃulanaʦkuiʃkikuenʦiapunarnuʦiuminsagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuluanaʃmamunusanelamwalxʦikuiʃkinaʃakikeʃarʃiʃwaʃtaiapunarnuʦiuminsagdupaiparnaʃeaʃuwaiʦi",
+   "heard": "takoloanaʃmamonosanʃolanaʦskoiʃkekoenʦeapunanoʦiolimosagdopailuonakomonosnakopanaʃeʃuwiʦitakoeanaʃmagimenʃulanaʦkoiʃkikoenʦeapnanoʦiominsagdopalonakomunosnakopanaʃeraʃuaʦetakoloanaʃmamunosanelamwalxʦikojʃkinaʃakekeʃaʃeʃwaʃtaiapunanoiominsagdopajpanaʃeaʃuwaiʦe"
+  },
+  {
+   "id": "hittite-laws",
+   "option": "B",
+   "accuracy": 0.959409594095941,
+   "key": [
+    28,
+    31
+   ],
+   "missed": [
+    "ʦ"
+   ],
+   "intended": "takuluanaʃmamunusanʃulanaʦkuiʃkikuenʦiapunarnuʦiulimusagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuranaʃmagemeanʃulanaʦkuiʃkikuenʦiapunarnuʦiuminsagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuluanaʃmamunusanelamwalxʦikuiʃkinaʃakikeʃarʃiʃwaʃtaiapunarnuʦiuminsagdupaiparnaʃeaʃuwaiʦi",
+   "heard": "takuluanaʃmamunusanʃulanaskyiʃkikwenʦiapunarnuʦiulimusagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuiranaʃmagemeanʃulanaskuiʃkikwenʦiapunarnuʦiumnsagdupailunakumunusnakuparnaʃeaʃuwaiʦitakuluanaʃmamunusanelamwalxsikiʃkinaʃakikeʃarʃiʃvaʃtaiapunarnuʦiuminsagdupaitarnaʃeaʃuwaiʦi"
   },
   {
    "id": "king-list",
@@ -174,14 +263,14 @@
   {
    "id": "king-list",
    "option": "B",
-   "accuracy": 0.9782608695652174,
+   "accuracy": 0.9891304347826086,
    "key": [
     3,
     3
    ],
    "missed": [],
    "intended": "agadeʃarukinilubaninukirisagiurzababalugaladeluagademundualugalamuniagrimuʃdumuʃarukinmuniag",
-   "heard": "agadeʃarokinilubaninukirisagiurzababalugaladeluagademundualugalamuniagrimuʃdumuʃarokinmuniag"
+   "heard": "agadeʃarukinilubaninukirisagiorzababalugaladeluagademundualugalamuniagrimuʃdumuʃarukinmuniag"
   }
  ]
 }

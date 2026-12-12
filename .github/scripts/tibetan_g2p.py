@@ -31,12 +31,12 @@ def sentence_ssml(s):
     parts = []
     for w in s.get("words", []):
         say = (w.get("say") or "").strip()
+        if w.get("br") and parts:   # this word starts a new verse line
+            parts.append(",")
         for sw in spoken_words(say):
             p = ipa(sw)
             if p:
                 parts.append(_ph(p, sw))
-        if w.get("br"):           # a verse line ends after this word
-            parts.append(",")
     return "<speak>" + " ".join(parts) + "</speak>"
 
 

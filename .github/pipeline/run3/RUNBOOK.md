@@ -110,3 +110,8 @@ Never send email, never use Google Drive, never create, change or disable a rout
 work's files, `queue.txt`, or anything outside `.github/pipeline/<w>/`, the work's story and glossary files
 (for a work whose build cuts page images, its image folder `img/<w>/` is part of its story files),
 `stories.json`, and (via signs.py only) the sign glossaries and their embedded copies.
+
+## Numbers (2026-12-09)
+A number is a word: its `say` is the number word in the text's language, never a figure, and the gate refuses one
+that is (see "Numbers are words" in `../README.md`). Kebra Nagast and the King List fill it by script; the
+drafter of any other words-model work writes it, with `numNote` where the spoken form is uncertain.

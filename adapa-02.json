@@ -1,0 +1,6929 @@
+{
+ "language": "Akkadian (Middle Babylonian)",
+ "langCode": null,
+ "script": "cuneiform",
+ "work": "Adapa",
+ "workEn": "Adapa and the South Wind",
+ "id": "adapa-02",
+ "title": "𒀀𒁕𒉺",
+ "titleRead": "Adapa",
+ "titleEn": "Adapa and the South Wind — Adapa before Anu: the bread and water of life (lines 37–71)",
+ "part": "Adapa before Anu: the bread and water of life (lines 37–71)",
+ "provisional": true,
+ "draftNote": "Draft — the cuneiform and its readings are provisional, checked sign by sign against Schroeder's 1915 copy and Knudtzon's 1915 transliteration.",
+ "source": "The Amarna tablet of the myth of Adapa (Berlin, VAT 348; EA 356), written in Egypt in the 14th century BC, where it was found among the Amarna letters; lines 37–71. Readings after J. A. Knudtzon, Die El-Amarna-Tafeln I (Leipzig, 1915), pp. 964–969; signs read from O. Schroeder's hand copy, Vorderasiatische Schriftdenkmäler XII (Leipzig, 1915), no. 194. The beginning and end of the story were on other tablets, and the edges of this one are broken: lost and restored words are marked. Cuneiform in normalized Unicode (Neo-Assyrian forms), not the shapes of the tablet. Academic transliteration in modern subscript notation; pronunciation conventional reconstructed Babylonian. Fresh translations made directly from the Akkadian; Knudtzon's public-domain German consulted for sense only.",
+ "about": "The reverse of the Amarna tablet. Adapa goes up to heaven in mourning, as Ea told him; the gatekeepers Dumuzi and Gizzida ask why, are won over, and speak for him to Anu. Before Anu, Adapa tells how the South Wind sank him while he was fishing for Ea’s house. Anu’s anger cools; he asks why Ea has shown heaven and earth to mankind, and decides to offer Adapa the bread and water of life. Keeping Ea’s warning, Adapa refuses them, and Anu laughs at him and sends him back to the earth. The bottom of the tablet is broken; the end of the story is on other tablets, not edited here. The first part, the obverse, comes before.",
+ "numbering": "line",
+ "sentences": [
+  {
+   "ln": 37,
+   "t": "𒄯𒊏𒀭 𒊭𒈨𒂊 𒌑𒊺𒄑𒁉𒄑𒋢𒈠 𒀀𒈾 𒊭𒈨𒂊 𒄿𒇷𒈠",
+   "l": "[The-ro]ad of-[h]eaven he-made-him-take, and [t]o heaven he-we[nt-up].",
+   "words": [
+    {
+     "reading": "[ḫar-r]a-an",
+     "say": "ḫarrān",
+     "glyphs": [
+      {
+       "s": "𒄯",
+       "sign": "HAR",
+       "role": "phon",
+       "tr": "ḫar"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫarrānu",
+       "gloss": "road, way, journey",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[š]a-me-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, sky (a plural noun; genitive-accusative šamê)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₂-še-iṣ-bi-is-su-ma",
+     "say": "ušeṣbissuma",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iṣ"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "is"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṣabātu",
+       "gloss": "to seize, take hold of: ṣabtāta “you are holding (fast)” · Š-stem šuṣbutu “make seize”: ušeṣbissu ḫarrāna “he set him on the road”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[a]-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-me-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, sky (a plural noun; genitive-accusative šamê)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-l[i-ma]",
+     "say": "īlīma",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "elû",
+       "gloss": "to go up, ascend; ina elîka “when you go up” · īli “he went up”, ina elîšu “when he went up”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "He set him on the road to heaven, and up to heaven he went.",
+   "n": "The reverse of the tablet begins: Adapa goes up. The subject of the first verb is Ea, who sends him. ušeṣbissu is the Š-stem (causative) of ṣabātu “seize”, ušeṣbit + -šu “him” (t + š become ss): “he made him seize”; with ḫarrānu “road”, “he made him take the road”. ḫarrān šamê “the road of heaven”. īli is the preterite of elû “go up”, with -ma “and”; its last signs are written below the line on the tablet’s edge and are damaged. Knudtzon’s brackets mark the restored signs at the broken start.",
+   "p": true
+  },
+  {
+   "ln": 38,
+   "t": "𒀀𒈾 𒊭𒈨𒂊 𒄿𒈾 𒂊𒇷𒋗 𒀀𒈾 𒁀𒀊 𒀭𒀀𒉌 𒄿𒈾 𒋼𒄭𒋗\n𒄿𒈾 𒁀𒀀𒁍 𒀭𒀀𒉌 𒀭𒌉𒍣 𒀭𒄑𒍣𒁕 𒄑𒍝𒊍𒍪",
+   "l": "To heaven at his-going-up, to the-gate of-Anu at his-approaching, in the-gate of-Anu Dumuzi, Gizzida stand.",
+   "words": [
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-me-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, sky (a plural noun; genitive-accusative šamê)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-li-šu",
+     "say": "elîšu",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "elû",
+       "gloss": "to go up, ascend; ina elîka “when you go up” · īli “he went up”, ina elîšu “when he went up”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-ab",
+     "say": "bāb",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ab"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bābu",
+       "gloss": "gate, door",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-ni",
+     "say": "Ani",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te-ḫi-šu",
+     "say": "teḫîšu",
+     "glyphs": [
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "teḫû",
+       "gloss": "to draw near, approach; ina teḫîka “when you draw near”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ba-a-bu",
+     "say": "bābu",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bābu",
+       "gloss": "gate, door",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-ni",
+     "say": "Ani",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}DUMU.ZI",
+     "say": "Dumuzi",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌉",
+       "sign": "TUR",
+       "role": "log",
+       "tr": "DUMU",
+       "val": "Dumuzi"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Dumuzi",
+       "gloss": "Dumuzi (later Tammuz), the shepherd-god who dies and is mourned — written {d}DUMU.ZI",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}GIŠ.ZI.DA",
+     "say": "Gizzida",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "log",
+       "tr": "GIŠ",
+       "val": "Gizzida"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "log",
+       "tr": "DA",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Gizzida",
+       "gloss": "Gizzida (Ningišzida), a god of the underworld — written {d}GIŠ.ZI.DA",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iz-za-az-zu",
+     "say": "izzazzū",
+     "glyphs": [
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𒊍",
+       "sign": "AZ",
+       "role": "phon",
+       "tr": "az"
+      },
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "phon",
+       "tr": "zu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "izuzzu",
+       "gloss": "to stand: izzazzū “they stand”; ina uzuzzika “when you stand”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "When he went up to heaven and drew near to the gate of Anu, Dumuzi and Gizzida were standing at Anu’s gate.",
+   "n": "Ea’s forecast (lines 18–21) comes true word for word, now with -šu “his” where Ea said -ka “your”: ina elîšu “at his going up”, ina teḫîšu “at his drawing near”. bāb Ani “the gate of Anu”: bābu in the construct, bāb; after ina it stands again with the nominative ending, ba-a-bu. The two gods are listed without “and”. izzazzū “they stand” is a present, here in a scene-setting past."
+  },
+  {
+   "ln": 40,
+   "t": "𒄿𒈬𒊒𒋗𒈠 𒁹𒀀𒁕𒉺 𒅋𒋢𒌑 𒈾𒊏𒊒\n𒀉𒇻 𒀀𒈾 𒈠𒀭𒉌 𒅗𒀀 𒂊𒈠𒀀𒋫 𒀀𒁕𒉺\n𒀀𒈾 𒈠𒀭𒉌 𒅗𒅈𒊏 𒆷𒀊𒊭𒀀𒋫",
+   "l": "They-saw-him, Adapa, and cried “Help!”: “Young-man, for whom thus have-you-become, Adapa? For whom a-mourning-garment are-you-wearing?”",
+   "words": [
+    {
+     "reading": "i-mu-ru-šu-ma",
+     "say": "īmurūšuma",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "amāru",
+       "gloss": "to see: immarūka “they will see you” · īmur “he saw”, īmurū “they saw”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{m}a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{m}",
+       "gloss": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "il-su-u₂",
+     "say": "ilsû",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šasû",
+       "gloss": "to call, cry out; to summon: išassi “he calls”, ilsi “he cried”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-ra-ru",
+     "say": "narāru",
+     "glyphs": [
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒊒",
+       "sign": "RU",
+       "role": "phon",
+       "tr": "ru"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "narāru",
+       "gloss": "help, aid — also cried out as an alarm, “Help!”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "id-lu",
+     "say": "idlu",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "id"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "eṭlu",
+       "gloss": "young man, man (as a form of address), spelled with d in the Amarna tablet",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-an-ni",
+     "say": "manni",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mannu",
+       "gloss": "who?; ana manni “for whom?”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-a",
+     "say": "kâ",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kâ",
+       "gloss": "thus, like this",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "e-ma-a-ta",
+     "say": "emâta",
+     "glyphs": [
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "emû",
+       "gloss": "to become, become like: emâta “you have become (like this)”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ma-an-ni",
+     "say": "manni",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mannu",
+       "gloss": "who?; ana manni “for whom?”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ar-ra",
+     "say": "karra",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karru",
+       "gloss": "a garment — in the Adapa story the garb of mourning",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la-ab-ša-a-ta",
+     "say": "labšāta",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ab"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "labāšu",
+       "gloss": "to put on (clothes), be clothed: labšāta “you are clothed in”, litbaš “clothe yourself!” (Gt), ušalbiš “he clothed (someone)” (Š) · labšāku “I am clothed in”, ittalbaš “he clothed himself” (Gt)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "They saw him, Adapa, and cried out “Help!”: “Young man, for whose sake do you look like this, Adapa? For whom are you wearing a mourning garment?”",
+   "n": "īmurūšu “they saw him” (amāru, preterite, 3rd plural, -šu “him”), with Adapa named after the pronoun. ilsû “they cried” (šasû). narāru “Help!” is the same outcry as Anu’s in line 13. The question is word for word the one Ea foretold (lines 21–23); here Adapa is written without the personal determinative, and the statives are spelled with a long vowel, e-ma-a-ta, la-ab-ša-a-ta."
+  },
+  {
+   "ln": 43,
+   "t": "𒄿𒈾 𒈠𒋾 𒄿𒇻 𒊺𒂊𒈾 𒄩𒀠𒆪𒈠 𒀀𒈾𒆪 𒅗𒅈𒊏\n𒆷𒀊𒊭𒆪 𒈠𒀭𒉡 𒄿𒇻 𒅆𒈾 𒊭 𒄿𒈾 𒈠𒀀𒋾 𒄩𒀠𒆪",
+   "l": "“In the-land gods two have-vanished, and I a-mourning-garment am-wearing.” “Who are the-gods two who from the-land have-vanished?”",
+   "words": [
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-ti",
+     "say": "māti",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mātu",
+       "gloss": "land, country; mātini “our land”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-lu",
+     "say": "ilū",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilū “gods”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "še-e-na",
+     "say": "šenā",
+     "glyphs": [
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šinā",
+       "gloss": "two (also spelled šenā)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫa-al-ku-ma",
+     "say": "ḫalqūma",
+     "glyphs": [
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫalāqu",
+       "gloss": "to be lost, vanish, disappear: ḫalqū “they have vanished”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na-[k]u",
+     "say": "anāku",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "anāku",
+       "gloss": "I",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ar-ra",
+     "say": "karra",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karru",
+       "gloss": "a garment — in the Adapa story the garb of mourning",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la-ab-ša-ku",
+     "say": "labšāku",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ab"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "labāšu",
+       "gloss": "to put on (clothes), be clothed: labšāta “you are clothed in”, litbaš “clothe yourself!” (Gt), ušalbiš “he clothed (someone)” (Š) · labšāku “I am clothed in”, ittalbaš “he clothed himself” (Gt)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ma-an-nu",
+     "say": "mannu",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mannu",
+       "gloss": "who?; ana manni “for whom?”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-lu",
+     "say": "ilū",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ilu",
+       "gloss": "god; ilū “gods”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "š[i]-na",
+     "say": "šinā",
+     "glyphs": [
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šinā",
+       "gloss": "two (also spelled šenā)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (between two nouns)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[m]a-a-ti",
+     "say": "māti",
+     "glyphs": [
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mātu",
+       "gloss": "land, country; mātini “our land”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫa-al-ku",
+     "say": "ḫalqū",
+     "glyphs": [
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫalāqu",
+       "gloss": "to be lost, vanish, disappear: ḫalqū “they have vanished”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Two gods have vanished from the land, and so I am wearing a mourning garment.” “Who are the two gods who have vanished from the land?”",
+   "n": "Adapa answers as he was taught, but in plainer words than Ea gave him: anāku karra labšāku “I am wearing a mourning garment” — labšāku is the stative, 1st person, of labāšu (compare labšāta “you are wearing”). In the second question, ḫalqū has the subjunctive -u of a relative clause (ša … ḫalqū “who have vanished”). šinā “two” is spelled še-e-na and ši-na."
+  },
+  {
+   "ln": 45,
+   "t": "𒀭𒌉𒍣 𒀭𒄑𒍣𒁕 𒀀𒄩𒈪𒅖 𒅁𒉺𒀠𒋢𒈠\n𒄑𒍣𒉌𒄴𒄷 𒁹𒀀𒁕𒉺 𒀀𒈾 𒉺𒉌 𒀭𒀀𒉌 𒊬𒊑\n𒄿𒈾 𒆠𒊑𒁉𒋗 𒄿𒈬𒌨𒋗𒈠 𒀭𒀀𒉡 𒅋𒋛𒈠",
+   "l": "“Dumuzi, Gizzida.” Each-other they-looked-at, and were-amazed (?). Adapa, to the-face of-Anu the-king at his-drawing-near — he-saw-him, Anu, and called:",
+   "words": [
+    {
+     "reading": "{d}DUMU.ZI",
+     "say": "Dumuzi",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌉",
+       "sign": "TUR",
+       "role": "log",
+       "tr": "DUMU",
+       "val": "Dumuzi"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Dumuzi",
+       "gloss": "Dumuzi (later Tammuz), the shepherd-god who dies and is mourned — written {d}DUMU.ZI",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}GIŠ.ZI.DA",
+     "say": "Gizzida",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "log",
+       "tr": "GIŠ",
+       "val": "Gizzida"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "log",
+       "tr": "DA",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Gizzida",
+       "gloss": "Gizzida (Ningišzida), a god of the underworld — written {d}GIŠ.ZI.DA",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ḫa-mi-iš",
+     "say": "aḫāmiš",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒄩",
+       "sign": "HA",
+       "role": "phon",
+       "tr": "ḫa"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "aḫāmiš",
+       "gloss": "one another, each other",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ip-pa-al-su-ma",
+     "say": "ippalsūma",
+     "glyphs": [
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "palāsu",
+       "gloss": "N-stem naplusu “to look at”: aḫāmiš ippalsū “they looked at one another”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iṣ-ṣi-ni-iḫ-ḫu",
+     "say": "iṣṣiniḫḫū",
+     "glyphs": [
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iṣ"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "iḫ"
+      },
+      {
+       "s": "𒄷",
+       "sign": "HU",
+       "role": "phon",
+       "tr": "ḫu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iṣṣiniḫḫū",
+       "gloss": "iṣṣiniḫḫū — a verb, 3rd plural, root uncertain; sense perhaps “be astonished”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "{m}a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{m}",
+       "gloss": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pa-ni",
+     "say": "pāni",
+     "glyphs": [
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pānu",
+       "gloss": "face (a plural noun, pānū); ana pāni “before, into the presence of”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-ni",
+     "say": "Ani",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šar-ri",
+     "say": "šarri",
+     "glyphs": [
+      {
+       "s": "𒊬",
+       "sign": "SAR",
+       "role": "phon",
+       "tr": "šar"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šarru",
+       "gloss": "king",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ki-ri-bi-šu",
+     "say": "qerēbišu",
+     "glyphs": [
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qerēbu",
+       "gloss": "to draw near, approach; ina qerēbišu “when he drew near” (spelled ki-ri-bi-)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-mu-ur-šu-ma",
+     "say": "īmuršuma",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒌨",
+       "sign": "UR",
+       "role": "phon",
+       "tr": "ur"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "amāru",
+       "gloss": "to see: immarūka “they will see you” · īmur “he saw”, īmurū “they saw”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-nu",
+     "say": "Anu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "il-si-ma",
+     "say": "ilsīma",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒋛",
+       "sign": "SI",
+       "role": "phon",
+       "tr": "si"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šasû",
+       "gloss": "to call, cry out; to summon: išassi “he calls”, ilsi “he cried”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Dumuzi and Gizzida.” They looked at one another and were amazed (?). As Adapa drew near before Anu the king, Anu saw him and called:",
+   "n": "The gatekeepers react as Ea said they would (lines 25–26): aḫāmiš ippalsū “they looked at one another” (N-stem of palāsu, here as a past), and iṣṣiniḫḫū, the verb of uncertain sense that Knudtzon takes as astonishment. ina qerēbišu “at his drawing near” is the infinitive of qerēbu “approach” with -šu, written ki-ri-bi-šu: the KI sign for qe and the BI sign for b. Adapa is put first, then the clause turns to Anu: īmuršuma “he saw him, and”, ilsīma “he called, and”."
+  },
+  {
+   "ln": 48,
+   "t": "𒀠𒅗 𒁹𒀀𒁕𒉺 𒄠𒈪𒉌 𒊭 𒋗𒌑𒋾 𒅗𒀊𒉺𒊭\n𒋼𒂊𒌍𒁉𒅕 𒁹𒀀𒁕𒉺 𒀭𒀀𒈾 𒅁𒉺𒀠 𒁁𒉌",
+   "l": "“Come, Adapa! Why of the-South-Wind her-wing did-you-break?” Adapa Anu answers: “My-lord,",
+   "words": [
+    {
+     "reading": "al-ka",
+     "say": "alka",
+     "glyphs": [
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "alāku",
+       "gloss": "to go, come: tallak “you go, you will go”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{m}a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{m}",
+       "gloss": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "am-mi-ni",
+     "say": "ammīni",
+     "glyphs": [
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ammīni",
+       "gloss": "why?",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "š[a]",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (between two nouns)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-u₂-ti",
+     "say": "šūti",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šūtu",
+       "gloss": "the South Wind; also “the south” — in the Adapa story a winged being, spoken of as feminine",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ap-pa-ša",
+     "say": "kappaša",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ap"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kappu",
+       "gloss": "wing; kappaki “your (fem.) wing”, kappaša “her wing”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "te-e-eš-bi-ir",
+     "say": "tešbir",
+     "glyphs": [
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒌍",
+       "sign": "ESZ",
+       "role": "phon",
+       "tr": "eš"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "phon",
+       "tr": "ir"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šebēru",
+       "gloss": "to break (transitive; D-stem the same, of many or with force; N-stem “be broken”): išbir “he broke”, ištebir “he has broken”, lušebbir “let me break”, ittešbir “it was broken”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "{m}a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{m}",
+       "gloss": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-na",
+     "say": "Ana",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ip-pa-al",
+     "say": "ippal",
+     "glyphs": [
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "apālu",
+       "gloss": "to answer: ippalšu “he answers him” · ippal “he answers”, ippalū “they answer”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-li₂",
+     "say": "bēlī",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "li₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master; bēlī “my lord” (as a form of address)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Come here, Adapa! Why did you break the South Wind’s wing?” Adapa answers Anu: “My lord,",
+   "n": "alka “come!” is the imperative of alāku “go” with the ventive -a “hither”. tešbir (te-e-eš-bi-ir) “you broke”, preterite of šebēru, 2nd person. Anu, the object of ippal “he answers”, is written {d}a-na, with an a-ending for the accusative (in this passage the scribe keeps the three cases apart: Anu, Ana, Ani). ippal is the present of apālu.",
+   "p": true
+  },
+  {
+   "ln": 50,
+   "t": "𒀀𒈾 𒁉𒀉 𒁁𒉌𒅀 𒄿𒈾 𒂵𒀀𒀊𒆷𒀜 𒋫𒄠𒋾\n𒉡𒉌 𒀀𒁀𒅈 𒋫𒄠𒋫 𒄿𒈾 𒈪𒊺𒇷 𒅔𒅆𒅋𒈠\n𒋗𒌑𒌅 𒄿𒍣𒂵𒄠𒈠 𒅀𒀀𒅆 𒌓𒁲𒅁𒁀𒀭𒉌",
+   "l": "for the-house of-my-lord, in the-middle of-the-sea, fish I-was-catching. The-sea at half was-made-even (?), and the-South-Wind blew-hither, and me she-sank.",
+   "words": [
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bi-it",
+     "say": "bīt",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bītu",
+       "gloss": "house; household, estate — bīt bēli “the house of the lord”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-li₂-ia",
+     "say": "bēlīya",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "li₂"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master; bēlī “my lord” (as a form of address)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ga-a-ab-la-at",
+     "say": "qablāt",
+     "glyphs": [
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ab"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qablu",
+       "gloss": "middle; qablāt tâmti “the middle of the sea” (spelled with g for q)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-am-ti",
+     "say": "tâmti",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tâmtu",
+       "gloss": "sea",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nu-ni",
+     "say": "nūnī",
+     "glyphs": [
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nūnu",
+       "gloss": "fish (nūnī “fish”, plural)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-ba-ar",
+     "say": "abâr",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bâru",
+       "gloss": "to catch (fish, game): abâr “I catch, I was catching”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-am-ta",
+     "say": "tâmta",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tâmtu",
+       "gloss": "sea",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mi-[š]e-li",
+     "say": "mišli",
+     "glyphs": [
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒊺",
+       "sign": "SHE",
+       "role": "phon",
+       "tr": "še"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mišlu",
+       "gloss": "half; ina mišli “in half, at the middle” — in the Adapa tablet the sense of the phrase is uncertain",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "in-ši-il-ma",
+     "say": "inšilma",
+     "glyphs": [
+      {
+       "s": "𒅔",
+       "sign": "IN",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mašālu",
+       "gloss": "to be like, be equal, be even; N inšil — in the Adapa tablet said of the sea, sense uncertain",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-u₂-tu",
+     "say": "šūtu",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šūtu",
+       "gloss": "the South Wind; also “the south” — in the Adapa story a winged being, spoken of as feminine",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "i-zi-ga-am-ma",
+     "say": "izīqamma",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "zi"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "zâqu",
+       "gloss": "to blow (of wind): izīqa “it blew (toward)”, with the ventive",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ia-a-ši",
+     "say": "yâši",
+     "glyphs": [
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yâši",
+       "gloss": "me (independent pronoun, set first for emphasis)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "uṭ-ṭi-ib-ba-an-ni",
+     "say": "uṭṭibbanni",
+     "glyphs": [
+      {
+       "s": "𒌓",
+       "sign": "UD",
+       "role": "phon",
+       "tr": "uṭ"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "ṭi"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "phon",
+       "tr": "an"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṭebû",
+       "gloss": "to sink (intransitive); D-stem ṭubbû “sink (something)”: uṭṭibbanni “she sank me”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "for my lord’s house I was catching fish in the middle of the sea. The sea lay smooth (?); then the South Wind blew up and sank me.",
+   "n": "Adapa’s own account of what happened on the lost first lines of the tablet. bīt bēlīya “my lord’s house” (here bīt without the old case-ending; compare line 3). ina qablāt tâmti “in the middle of the sea”: qablātu “middle”, spelled with g for q. nūnī abâr “I was catching fish”: nūnu “fish” (plural), abâr the present of bâru “catch”, here of an action going on in the past. tâmta ina mišli inšil is not certain: inšil looks like the N-stem of mašālu “be like, be even”, and ina mišli is “in half”; together they seem to describe a calm, even sea before the storm. izīqamma “blew (hither), and” (zâqu with the ventive -am and -ma); yâši “me”, set first for emphasis; uṭṭibbanni “she sank me” is the D-stem of ṭebû “sink” with -anni “me” (the ventive form of the suffix)."
+  },
+  {
+   "ln": 53,
+   "t": "𒀀𒈾 𒁉𒀉 𒁁𒉌 𒌌𒋫𒄠𒍣𒅋 𒄿𒈾 𒊌𒂵𒀜 𒇷𒅁𒁉𒅀\n▢𒊭 𒀜𒋫𒍝𒅈 𒅁𒉺𒇻 𒄿𒁕𒋗 𒀭𒌉𒍣\n𒅇 𒀭𒄑𒍣𒁕 ▢ 𒍪 𒍪 ▢𒋫 𒀀𒈾 𒀭𒀀𒉌\n𒄿𒂵𒀊𒁍𒌑 𒀉𒌅𒄴 𒇷𒅁𒁀𒋗 𒄑𒍝 𒆪𒀜",
+   "l": "To the-house of-my-lord I-was-driven (?). In the-anger of-my-heart […] I-kept-watch (?).” They-answer at-his-side, [Du]m[uzi and] Gizzida […] … to Anu they-speak. Calmed his-heart … (?).",
+   "words": [
+    {
+     "reading": "[a-n]a",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bi-it",
+     "say": "bīt",
+     "glyphs": [
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bītu",
+       "gloss": "house; household, estate — bīt bēli “the house of the lord”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-li₂",
+     "say": "bēlī",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "li₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master; bēlī “my lord” (as a form of address)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ul-ta-am-ṣi-il",
+     "say": "ultamṣil",
+     "glyphs": [
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ušamṣilu",
+       "gloss": "ušamṣilu — a Š-stem (causative) verb of uncertain root and sense; context suggests “drove, made (someone) go (?)” · Št ultamṣil “I was driven (?)”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[u]g-ga-at",
+     "say": "uggat",
+     "glyphs": [
+      {
+       "s": "𒊌",
+       "sign": "UG",
+       "role": "phon",
+       "tr": "ug"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "uggatu",
+       "gloss": "anger, fury; ina uggat libbi “in the anger of the heart”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "li-ib-bi-ia",
+     "say": "libbiya",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒁉",
+       "sign": "BI",
+       "role": "phon",
+       "tr": "bi"
+      },
+      {
+       "s": "𒅀",
+       "sign": "IA",
+       "role": "phon",
+       "tr": "ia"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "libbu",
+       "gloss": "heart; inner part, mind",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]-[š]a",
+     "say": "…ša",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]-ša",
+       "gloss": "the end of a word (ša) whose beginning is broken away",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "at-ta-ṣa-ar",
+     "say": "attaṣar",
+     "glyphs": [
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "ṣa"
+      },
+      {
+       "s": "𒅈",
+       "sign": "AR",
+       "role": "phon",
+       "tr": "ar"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naṣāru",
+       "gloss": "to guard, watch, keep: attaṣar “I have kept watch (?)”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ip-pa-lu",
+     "say": "ippalū",
+     "glyphs": [
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "apālu",
+       "gloss": "to answer: ippalšu “he answers him” · ippal “he answers”, ippalū “they answer”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-da-š[u]",
+     "say": "idāšu",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "idu",
+       "gloss": "side; arm — idāšu “at his side, beside him”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[{d}DU]M[U.ZI]",
+     "say": "Dumuzi",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒌉",
+       "sign": "TUR",
+       "role": "log",
+       "tr": "DUMU",
+       "val": "Dumuzi"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Dumuzi",
+       "gloss": "Dumuzi (later Tammuz), the shepherd-god who dies and is mourned — written {d}DUMU.ZI",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ù]",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒅇",
+       "sign": "U3",
+       "role": "phon",
+       "tr": "ù"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "{d}GIŠ.ZI.[DA]",
+     "say": "Gizzida",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "log",
+       "tr": "GIŠ",
+       "val": "Gizzida"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "log",
+       "tr": "ZI",
+       "val": ""
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "log",
+       "tr": "DA",
+       "val": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Gizzida",
+       "gloss": "Gizzida (Ningišzida), a god of the underworld — written {d}GIŠ.ZI.DA",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "zu",
+     "say": "zu",
+     "glyphs": [
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "phon",
+       "tr": "zu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "zu z[u] r[a]t-[t]a",
+       "gloss": "damaged signs (Knudtzon zu zu rat-ta) that give no clear word",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "z[u]",
+     "say": "zu",
+     "glyphs": [
+      {
+       "s": "𒍪",
+       "sign": "ZU",
+       "role": "phon",
+       "tr": "zu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "zu z[u] r[a]t-[t]a",
+       "gloss": "damaged signs (Knudtzon zu zu rat-ta) that give no clear word",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "x-[t]a",
+     "say": "…ta",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "x"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "zu z[u] r[a]t-[t]a",
+       "gloss": "damaged signs (Knudtzon zu zu rat-ta) that give no clear word",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-[n]a",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-ni",
+     "say": "Ani",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-ga-ab-bu-u₂",
+     "say": "iqabbû",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ab"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "bu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qabû",
+       "gloss": "to say, speak, tell: iqbû “(when) he said”, iqabbû “they will say”, aqbâku “(that) I said to you”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "it-tu-u[ḫ]",
+     "say": "ittūḫ",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "𒌅",
+       "sign": "TU",
+       "role": "phon",
+       "tr": "tu"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "uḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nâḫu",
+       "gloss": "to rest, become calm: ittūḫ “it has become calm”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "li-ib-ba-šu",
+     "say": "libbašu",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "libbu",
+       "gloss": "heart; inner part, mind",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iz-za",
+     "say": "izza",
+     "glyphs": [
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iz"
+      },
+      {
+       "s": "𒍝",
+       "sign": "ZA",
+       "role": "phon",
+       "tr": "za"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iz-za KU-at",
+       "gloss": "two words not understood (iz-za and a sign read as the word-sign KU with -at)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "KU-at",
+     "say": "KU-at",
+     "glyphs": [
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "log",
+       "tr": "KU",
+       "val": ""
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iz-za KU-at",
+       "gloss": "two words not understood (iz-za and a sign read as the word-sign KU with -at)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "I was driven (?) to my lord’s house. In the anger of my heart […] I kept watch (?).” Beside him Dumuzi and Gizzida answer; […] … they speak to Anu. His heart grew calm; … (?)",
+   "n": "ultamṣil is the Št-stem of the verb that stood in line 3 (ušamṣilu): there a causative, here a passive or reflexive, “I was driven (?)”; its root and sense remain uncertain. ina uggat libbiya “in the anger of my heart” (uggatu “anger”, libbu “heart”): this is where Adapa must have told of his curse, but the beginning of line 54 is lost. attaṣar looks like the perfect of naṣāru “watch, guard”, “I have kept watch (?)”; Knudtzon notes that the first sign is probably at (not la) and that ṣa is clear on the tablet. Then the gatekeepers speak up, as Ea said they would: ippalū “they answer” (apālu, present), idāšu “at his side” (idu “side”, a dual). The names are partly broken: the end of Dumuzi and the start of line 55 are restored, and one sign is lost after Gizzida. zu z[u] r[a]t-[t]a (Knudtzon’s reading) are damaged signs that give no clear word; the sign he reads rat is shown as an unread sign (x), since it cannot be confirmed on the copy, and he judges the sign before a-na very probably ta. iqabbû “they speak” (g for q). ittūḫ libbašu “his heart grew calm”: the perfect of nâḫu “rest, be calm”, with libbu “heart”. The last two words, iz-za and a sign Knudtzon reads as a word-sign KU followed by -at, are not understood; they are left unread.",
+   "p": true
+  },
+  {
+   "ln": 57,
+   "t": "𒄠𒈪𒉌 𒀭𒂍𒀀 𒀀𒈪𒇻𒋫 𒆷 𒁀𒉌𒋫 𒊭 𒊭𒈨𒂊\n𒅇 𒅕𒍣𒂊𒋾 𒌑𒆠𒅋𒇷𒅔𒅆 𒇷𒅁𒁀\n𒅗𒀊𒊏 𒅖𒆪𒌦𒋗 𒋗𒌑𒈠 𒄿𒋼𒁍𒍚𒋢",
+   "l": "“Why has Ea to-mankind unseemly (the things) of heaven and earth shown? A-heart stout he-set-in-him; he-himself has-made-him (so).",
+   "words": [
+    {
+     "reading": "am-mi-ni",
+     "say": "ammīni",
+     "glyphs": [
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ammīni",
+       "gloss": "why?",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}e₂-a",
+     "say": "Ea",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "phon",
+       "tr": "e₂"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Ea",
+       "gloss": "Ea, the god of the fresh-water deep and of wisdom, lord of Eridu (written {d}É-a)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-mi-lu-ta",
+     "say": "amīlūta",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "amīlūtu",
+       "gloss": "mankind, humanity (feminine)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-ni-ta",
+     "say": "banīta",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "banû",
+       "gloss": "bright, fair, kindly (adjective): pānū banûtu “a kindly face” · lā banītu “unworthy” (lit. “not fair”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša",
+     "say": "ša",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ša",
+       "gloss": "who, which, that; of (between two nouns)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-me-e",
+     "say": "šamê",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamû",
+       "gloss": "heaven, sky (a plural noun; genitive-accusative šamê)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ù",
+     "say": "u",
+     "glyphs": [
+      {
+       "s": "𒅇",
+       "sign": "U3",
+       "role": "phon",
+       "tr": "ù"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "u",
+       "gloss": "and",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ir-ṣi-e-ti",
+     "say": "erṣeti",
+     "glyphs": [
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "erṣetu",
+       "gloss": "earth, land; the underworld — šamû u erṣetu “heaven and earth”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "u₂-ki-il-li-in-ši",
+     "say": "ukillinši",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒆠",
+       "sign": "KI",
+       "role": "phon",
+       "tr": "ki"
+      },
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒅔",
+       "sign": "IN",
+       "role": "phon",
+       "tr": "in"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kullumu",
+       "gloss": "to show (D-stem): ukallamūka “they will show you” · ukillin- (with the ventive) “he has shown”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "li-ib-ba",
+     "say": "libba",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ib"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "libbu",
+       "gloss": "heart; inner part, mind",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ap-ra",
+     "say": "kabra",
+     "glyphs": [
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ap"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kabru",
+       "gloss": "thick, stout, heavy (spelled ka-ap-ra in the Adapa tablet); libbu kabru “a stout heart” (?)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "iš-ku-un-šu",
+     "say": "iškunšu",
+     "glyphs": [
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒌦",
+       "sign": "UN",
+       "role": "phon",
+       "tr": "un"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šakānu",
+       "gloss": "to put, place, set: išakkan “he sets”, aškun “I set”; ṭēma šakānu “to give instructions”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šu-u₂-[m]a",
+     "say": "šūma",
+     "glyphs": [
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šū",
+       "gloss": "he; šūma “he himself, he indeed”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-te-pu-us-su",
+     "say": "ītepussu",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "pu"
+      },
+      {
+       "s": "𒍚",
+       "sign": "UZ3",
+       "role": "phon",
+       "tr": "us"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "epēšu",
+       "gloss": "to do, make: ipšēku (normally epšēku) “I am made, I am done (thus)” · ītepuš “he has made”, nippuš “we do, we shall do”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Why has Ea shown the things of heaven and earth to unworthy mankind? He has given him a stout heart; it is he who has made him so.",
+   "n": "Anu, now calm, speaks of Ea. amīlūtu “mankind”; lā banīta “not fair, unworthy” (banû, feminine banītu, agreeing with amīlūtu). ša šamê u erṣeti “what is of heaven and earth”, the object of ukillinši “he has shown to it”: ukillin- is the D-stem of kullumu “show” (preterite ukallim, here with i-colouring) plus the ventive -in(m) and -ši “to her/it”, referring to amīlūtu, which is feminine. ka-ap-ra is kabra “thick, stout” (kabru), written with p for b; libba kabra “a stout heart”, perhaps “a bold heart” — the sense of the phrase is not certain. iškunšu “he set (it) in him” (šakānu, -šu “him”, now Adapa). šūma “he himself” (šū + -ma, which singles it out). ītepussu “he has made him”: the perfect of epēšu with -šu (š + š written ss)."
+  },
+  {
+   "ln": 60,
+   "t": "𒉌𒉡 𒈪𒈾𒀀 𒉌𒅁𒁍𒍚𒋢 𒀀𒅗𒀠 𒁀𒆷𒁲\n𒇷𒂵𒉌𒋗𒌝𒈠 𒇷𒆰 𒀀𒅗𒀠 𒁀𒆷𒁲\n𒅋𒄖𒉌𒋗𒌝𒈠 𒌑𒌌 𒄿𒆪𒌌 𒈨𒂊 𒁀𒆷𒁲\n𒅋𒄖𒉌𒋗𒌝𒈠 𒌑𒌌 𒅋𒋾 𒇻𒁀𒊏\n𒅋𒄖𒉌𒋗𒌝𒈠 𒀉𒋫𒀠𒁀𒀸 𒊭𒄠𒈾\n𒅋𒄖𒉌𒋗𒌝𒈠 𒀉𒋫𒀊𒅆𒅖",
+   "l": "We, what shall-we-do-to-him? Bread of-life fetch-for-him, and let-him-eat!” Bread of-life they-fetched-for-him, and not he-ate; water of-life they-fetched-for-him, and not he-drank; a-garment they-fetched-for-him, and he-clothed-himself; oil they-fetched-for-him, and he-anointed-himself.",
+   "words": [
+    {
+     "reading": "ni-nu",
+     "say": "nīnu",
+     "glyphs": [
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nīnu",
+       "gloss": "we",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mi-na-a",
+     "say": "mīnâ",
+     "glyphs": [
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mīnu",
+       "gloss": "what? (mīnâ)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ni-ip-pu-us-[s]u",
+     "say": "nippussu",
+     "glyphs": [
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒅁",
+       "sign": "IB",
+       "role": "phon",
+       "tr": "ip"
+      },
+      {
+       "s": "𒁍",
+       "sign": "BU",
+       "role": "phon",
+       "tr": "pu"
+      },
+      {
+       "s": "𒍚",
+       "sign": "UZ3",
+       "role": "phon",
+       "tr": "us"
+      },
+      {
+       "s": "𒋢",
+       "sign": "SU",
+       "role": "phon",
+       "tr": "su"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "epēšu",
+       "gloss": "to do, make: ipšēku (normally epšēku) “I am made, I am done (thus)” · ītepuš “he has made”, nippuš “we do, we shall do”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ka-al",
+     "say": "akal",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akalu",
+       "gloss": "bread, food; akal mūti “the bread of death”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-la-ṭi",
+     "say": "balāṭi",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "ṭi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "balāṭu",
+       "gloss": "life; akal balāṭi, mê balāṭi “the bread of life, the water of life”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "li-ga-ni-šu-um-ma",
+     "say": "liqânišumma",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "li-kul",
+     "say": "līkul",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒆰",
+       "sign": "KUL",
+       "role": "phon",
+       "tr": "kul"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akālu",
+       "gloss": "to eat: lā takkal “do not eat!” · īkul “he ate”, tākul “you ate”, līkul “let him eat”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[a-k]a-al",
+     "say": "akal",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akalu",
+       "gloss": "bread, food; akal mūti “the bread of death”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-la-ṭi",
+     "say": "balāṭi",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "ṭi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "balāṭu",
+       "gloss": "life; akal balāṭi, mê balāṭi “the bread of life, the water of life”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[i]l-gu-ni-šu-um-ma",
+     "say": "ilqûnišumma",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "u₂-ul",
+     "say": "ul",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ul",
+       "gloss": "not (negates a plain statement)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-k[u]-ul",
+     "say": "īkul",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akālu",
+       "gloss": "to eat: lā takkal “do not eat!” · īkul “he ate”, tākul “you ate”, līkul “let him eat”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "me-e",
+     "say": "mê",
+     "glyphs": [
+      {
+       "s": "𒈨",
+       "sign": "ME",
+       "role": "phon",
+       "tr": "me"
+      },
+      {
+       "s": "𒂊",
+       "sign": "E",
+       "role": "phon",
+       "tr": "e"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mû",
+       "gloss": "water (a plural noun, genitive-accusative mê): mê mūti “the water of death”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ba-la-ṭi",
+     "say": "balāṭi",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒁲",
+       "sign": "DI",
+       "role": "phon",
+       "tr": "ṭi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "balāṭu",
+       "gloss": "life; akal balāṭi, mê balāṭi “the bread of life, the water of life”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[il]-gu-ni-šu-um-ma",
+     "say": "ilqûnišumma",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "u₂-ul",
+     "say": "ul",
+     "glyphs": [
+      {
+       "s": "𒌑",
+       "sign": "U2",
+       "role": "phon",
+       "tr": "u₂"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ul",
+       "gloss": "not (negates a plain statement)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "il-[t]i",
+     "say": "ilti",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šatû",
+       "gloss": "to drink: lā tašatti “do not drink!” · išti / tašti “he / you drank”, spelled il-ti, ta-al-ti (št becoming lt)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[l]u-ba-ra",
+     "say": "lubāra",
+     "glyphs": [
+      {
+       "s": "𒇻",
+       "sign": "LU",
+       "role": "phon",
+       "tr": "lu"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lubāru",
+       "gloss": "garment, clothing",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[il]-gu-ni-šu-um-ma",
+     "say": "ilqûnišumma",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "it-ta-al-[b]a-aš",
+     "say": "ittalbaš",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀸",
+       "sign": "AS",
+       "role": "phon",
+       "tr": "aš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "labāšu",
+       "gloss": "to put on (clothes), be clothed: labšāta “you are clothed in”, litbaš “clothe yourself!” (Gt), ušalbiš “he clothed (someone)” (Š) · labšāku “I am clothed in”, ittalbaš “he clothed himself” (Gt)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ša-am-na",
+     "say": "šamna",
+     "glyphs": [
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šamnu",
+       "gloss": "oil",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[il]-gu-ni-šu-um-ma",
+     "say": "ilqûnišumma",
+     "glyphs": [
+      {
+       "s": "𒅋",
+       "sign": "IL",
+       "role": "phon",
+       "tr": "il"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒌝",
+       "sign": "UM",
+       "role": "phon",
+       "tr": "um"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "it-ta-ap-ši-iš",
+     "say": "ittapšiš",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "it"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒀊",
+       "sign": "AB",
+       "role": "phon",
+       "tr": "ap"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      },
+      {
+       "s": "𒅖",
+       "sign": "ISH",
+       "role": "phon",
+       "tr": "iš"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pašāšu",
+       "gloss": "to anoint: piššaš “anoint yourself!” · ittapšiš “he anointed himself” (Gt)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "What shall we do with him? Fetch him the bread of life and let him eat!” They fetched him the bread of life, but he did not eat. They fetched him the water of life, but he did not drink. They fetched him a garment, and he put it on. They fetched him oil, and he anointed himself.",
+   "n": "The turn of the story. Anu offers not the bread and water of death that Ea foretold but akal balāṭi and mê balāṭi, “the bread of life” and “the water of life” (balāṭu “life”), and Adapa, keeping Ea’s word, refuses them. nīnu “we”, mīnâ “what?”, nippussu “shall we do to him” (epēšu, present, 1st plural nippuš, + -šu). li-ga-ni-šu-um-ma is the imperative plural of leqû “take, fetch” (liqâ) with the ventive -ni(m), -šum “for him” and -ma; līkul “let him eat” is the precative of akālu. Then the same pattern four times, as in Ea’s counsel (lines 29–32): ilqûnišumma “they fetched for him, and” (preterite, g for q) + what he did: ul īkul “he did not eat”, ul ilti “he did not drink” (išti, with št becoming lt), ittalbaš “he clothed himself” and ittapšiš “he anointed himself” (the Gt-stems of labāšu and pašāšu, the reflexive forms Ea had ordered).",
+   "p": true
+  },
+  {
+   "ln": 66,
+   "t": "𒀉𒄖𒌌𒋗𒈠 𒀭𒀀𒉡 𒄑𒍣𒄴 𒄿𒈾 𒈬𒄭𒋗",
+   "l": "He-looked-at-him, Anu, and laughed over him.",
+   "words": [
+    {
+     "reading": "id-gu-ul-[š]u-ma",
+     "say": "idgulšuma",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "id"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dagālu",
+       "gloss": "to look at, see: idgul “he looked at”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}a-nu",
+     "say": "Anu",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒉡",
+       "sign": "NU",
+       "role": "phon",
+       "tr": "nu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Anu",
+       "gloss": "Anu, the sky-god, king of the gods (genitive Ani)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iṣ-ṣi-iḫ",
+     "say": "iṣṣiḫ",
+     "glyphs": [
+      {
+       "s": "𒄑",
+       "sign": "GISH",
+       "role": "phon",
+       "tr": "iṣ"
+      },
+      {
+       "s": "𒍣",
+       "sign": "ZI",
+       "role": "phon",
+       "tr": "ṣi"
+      },
+      {
+       "s": "𒄴",
+       "sign": "AH",
+       "role": "phon",
+       "tr": "iḫ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṣiāḫu",
+       "gloss": "to laugh: iṣīḫ “he laughed”; ina muḫḫi “at (someone)”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-na",
+     "say": "ina",
+     "glyphs": [
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ina",
+       "gloss": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mu-ḫi-šu",
+     "say": "muḫḫišu",
+     "glyphs": [
+      {
+       "s": "𒈬",
+       "sign": "MU",
+       "role": "phon",
+       "tr": "mu"
+      },
+      {
+       "s": "𒄭",
+       "sign": "HI",
+       "role": "phon",
+       "tr": "ḫi"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "muḫḫu",
+       "gloss": "skull, top; ana muḫḫi “to, toward (a person)” · ina muḫḫi “over, at (someone)”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "Anu looked at him and laughed at him.",
+   "n": "idgulšu “he looked at him” (dagālu “look”, preterite idgul, + -šu). iṣṣiḫ is “he laughed” (ṣiāḫu, preterite iṣīḫ, here written with a double ṣ); ina muḫḫišu “over him, at him” (muḫḫu “skull, top”). The same root may lie behind the gatekeepers’ iṣṣiniḫḫū (lines 26, 46), but that form is not clear."
+  },
+  {
+   "ln": 67,
+   "t": "𒀠𒅗 𒁹𒀀𒁕𒉺 𒄠𒈪𒉌 𒆷 𒋫𒆪𒌌 𒆷 𒋫𒀠𒋾𒈠\n𒆷 𒁀𒀠𒁕𒋫 𒀀𒀀 𒉌𒅆 𒁕𒀀𒆷𒋾 𒀭𒂍𒀀 𒁁𒉌\n𒅅𒁀𒀀 𒆷 𒋫𒅗𒀠 𒆷 𒋫𒊭𒀜𒋾",
+   "l": "“Come, Adapa! Why not did-you-eat, not did-you-drink? Not are-you-alive! … people … (?)” “Ea, my-lord, said-to-me: ‘Do-not eat! Do-not drink!’”",
+   "words": [
+    {
+     "reading": "al-ka",
+     "say": "alka",
+     "glyphs": [
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "alāku",
+       "gloss": "to go, come: tallak “you go, you will go”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{m}a-da-pa",
+     "say": "Adapa",
+     "glyphs": [
+      {
+       "s": "𒁹",
+       "sign": "DISH",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒉺",
+       "sign": "PA",
+       "role": "phon",
+       "tr": "pa"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{m}",
+       "gloss": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Adapa",
+       "gloss": "Adapa, the sage of Eridu, servant of the god Ea",
+       "g": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "am-mi-ni",
+     "say": "ammīni",
+     "glyphs": [
+      {
+       "s": "𒄠",
+       "sign": "AM",
+       "role": "phon",
+       "tr": "am"
+      },
+      {
+       "s": "𒈪",
+       "sign": "MI",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ammīni",
+       "gloss": "why?",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-ku-ul",
+     "say": "tākul",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒆪",
+       "sign": "KU",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akālu",
+       "gloss": "to eat: lā takkal “do not eat!” · īkul “he ate”, tākul “you ate”, līkul “let him eat”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-al-ti-ma",
+     "say": "taltīma",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šatû",
+       "gloss": "to drink: lā tašatti “do not drink!” · išti / tašti “he / you drank”, spelled il-ti, ta-al-ti (št becoming lt)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ba-al-ṭa-t[a]",
+     "say": "balṭāta",
+     "glyphs": [
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      },
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "ṭa"
+      },
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "balāṭu-verb",
+       "gloss": "to live, be alive: balṭāta “you are alive” (stative); lā balṭāta “you shall not live”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-a",
+     "say": "ai",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "a-a",
+       "gloss": "a-a — perhaps the particle ai “not, may not”, or a cry; uncertain",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ni-ši",
+     "say": "nišī",
+     "glyphs": [
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "ni"
+      },
+      {
+       "s": "𒅆",
+       "sign": "IGI",
+       "role": "phon",
+       "tr": "ši"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nišū",
+       "gloss": "people, mankind (a plural noun; nišī)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-l[a-t]i",
+     "say": "dalāti",
+     "glyphs": [
+      {
+       "s": "𒁕",
+       "sign": "DA",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "da-a-la-ti",
+       "gloss": "da-a-la-ti — a damaged word of uncertain sense",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "{d}e₂-a",
+     "say": "Ea",
+     "glyphs": [
+      {
+       "s": "𒀭",
+       "sign": "AN",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𒂍",
+       "sign": "E2",
+       "role": "phon",
+       "tr": "e₂"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "{d}",
+       "gloss": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+       "g": [
+        0
+       ]
+      },
+      {
+       "lemma": "Ea",
+       "gloss": "Ea, the god of the fresh-water deep and of wisdom, lord of Eridu (written {d}É-a)",
+       "g": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "be-li₂",
+     "say": "bēlī",
+     "glyphs": [
+      {
+       "s": "𒁁",
+       "sign": "BAD",
+       "role": "phon",
+       "tr": "be"
+      },
+      {
+       "s": "𒉌",
+       "sign": "NI",
+       "role": "phon",
+       "tr": "li₂"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bēlu",
+       "gloss": "lord, master; bēlī “my lord” (as a form of address)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iq-ba-a",
+     "say": "iqbâ",
+     "glyphs": [
+      {
+       "s": "𒅅",
+       "sign": "IG",
+       "role": "phon",
+       "tr": "iq"
+      },
+      {
+       "s": "𒁀",
+       "sign": "BA",
+       "role": "phon",
+       "tr": "ba"
+      },
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qabû",
+       "gloss": "to say, speak, tell: iqbû “(when) he said”, iqabbû “they will say”, aqbâku “(that) I said to you”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-k[a]-al",
+     "say": "takkal",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒅗",
+       "sign": "KA",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𒀠",
+       "sign": "AL",
+       "role": "phon",
+       "tr": "al"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akālu",
+       "gloss": "to eat: lā takkal “do not eat!” · īkul “he ate”, tākul “you ate”, līkul “let him eat”",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "la",
+     "say": "lā",
+     "glyphs": [
+      {
+       "s": "𒆷",
+       "sign": "LA",
+       "role": "phon",
+       "tr": "la"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "lā",
+       "gloss": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-ša-at-ti",
+     "say": "tašatti",
+     "glyphs": [
+      {
+       "s": "𒋫",
+       "sign": "TA",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𒊭",
+       "sign": "SHA",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𒀜",
+       "sign": "AD",
+       "role": "phon",
+       "tr": "at"
+      },
+      {
+       "s": "𒋾",
+       "sign": "TI",
+       "role": "phon",
+       "tr": "ti"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šatû",
+       "gloss": "to drink: lā tašatti “do not drink!” · išti / tašti “he / you drank”, spelled il-ti, ta-al-ti (št becoming lt)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Come here, Adapa! Why did you not eat, why did you not drink? Now you will not live! … (?)” “Ea, my lord, told me: ‘Do not eat, do not drink.’”",
+   "n": "Anu’s question and Adapa’s answer. tākul “you ate” and taltī “you drank” (šatû; tašti with št becoming lt) are preterites, negated with lā in a question. lā balṭāta is the stative of balāṭu “live”, 2nd person, negated: “you are not alive, you shall not live” — the bread and water of life were refused. What follows is damaged: a-a may be the particle ai (“not”, or a cry), nišī is “people, mankind”, and da-a-la-ti is uncertain; Knudtzon marks several of these signs as damaged. Adapa’s reply quotes Ea: iqbâ “he said (to me)”, qabû with the ventive; lā takkal, lā tašatti are the very words of line 30–31.",
+   "p": true
+  },
+  {
+   "ln": 70,
+   "t": "𒇷𒄿𒂵𒋗𒈠 𒋼𒅕𒊏𒋗 𒀀𒈾 𒂵𒂵𒊑𒋗",
+   "l": "“Take-him, and bring-him-back to his-ground!”",
+   "words": [
+    {
+     "reading": "li-i-g[a-š]u-m[a]",
+     "say": "liqâšuma",
+     "glyphs": [
+      {
+       "s": "𒇷",
+       "sign": "LI",
+       "role": "phon",
+       "tr": "li"
+      },
+      {
+       "s": "𒄿",
+       "sign": "I",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      },
+      {
+       "s": "𒈠",
+       "sign": "MA",
+       "role": "phon",
+       "tr": "ma"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "leqû",
+       "gloss": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[te-i]r-ra-šu",
+     "say": "terrâšu",
+     "glyphs": [
+      {
+       "s": "𒋼",
+       "sign": "TE",
+       "role": "phon",
+       "tr": "te"
+      },
+      {
+       "s": "𒅕",
+       "sign": "IR",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "s": "𒊏",
+       "sign": "RA",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "târu",
+       "gloss": "to return, go back; D-stem turru “bring back”: terrâšu “bring him back!”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na",
+     "say": "ana",
+     "glyphs": [
+      {
+       "s": "𒀀",
+       "sign": "A",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𒈾",
+       "sign": "NA",
+       "role": "phon",
+       "tr": "na"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ana",
+       "gloss": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ga-ga-ri-šu",
+     "say": "qaqqarišu",
+     "glyphs": [
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒂵",
+       "sign": "GA",
+       "role": "phon",
+       "tr": "ga"
+      },
+      {
+       "s": "𒊑",
+       "sign": "RI",
+       "role": "phon",
+       "tr": "ri"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qaqqaru",
+       "gloss": "ground, earth (spelled ga-ga-ri with g for q)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "“Take him and bring him back to his earth!”",
+   "n": "Anu’s verdict. li-i-ga-šu-ma is the imperative plural of leqû “take” (liqâ, g for q) with -šu “him” and -ma; most of its signs are damaged. te-ir-ra-šu “bring him back” is the D-stem imperative plural of târu “return” (turrâ, here with an e-vowel), + -šu; its first signs are restored (Knudtzon finds no room for gi, which he once proposed). qaqqaru is “ground, earth”, spelled ga-ga-ri, g for q: Adapa is sent back to the earth, a mortal."
+  },
+  {
+   "ln": 71,
+   "t": "▢ 𒀉𒄖𒌌𒋗",
+   "l": "[…] he-looked-at-[him].",
+   "words": [
+    {
+     "reading": "[…]",
+     "say": "…",
+     "glyphs": [
+      {
+       "s": "▢",
+       "sign": "LACUNA",
+       "role": "punct",
+       "tr": "[…]"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "[…]",
+       "gloss": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[id-g]u-ul-[šu]",
+     "say": "idgulšu",
+     "glyphs": [
+      {
+       "s": "𒀉",
+       "sign": "A2",
+       "role": "phon",
+       "tr": "id"
+      },
+      {
+       "s": "𒄖",
+       "sign": "GU",
+       "role": "phon",
+       "tr": "gu"
+      },
+      {
+       "s": "𒌌",
+       "sign": "UL",
+       "role": "phon",
+       "tr": "ul"
+      },
+      {
+       "s": "𒋗",
+       "sign": "SHU",
+       "role": "phon",
+       "tr": "šu"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dagālu",
+       "gloss": "to look at, see: idgul “he looked at”",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "i": "[…] looked at him.",
+   "n": "Only the end of the line is left: [id-g]u-ul-[šu] “he looked at him”, as in line 66, and most of it damaged. Below it the rest of the reverse is broken away, and with it the end of the story on this tablet."
+  }
+ ],
+ "glossary": {
+  "Adapa": "Adapa, the sage of Eridu, servant of the god Ea",
+  "Anu": "Anu, the sky-god, king of the gods (genitive Ani)",
+  "Dumuzi": "Dumuzi (later Tammuz), the shepherd-god who dies and is mourned — written {d}DUMU.ZI",
+  "Ea": "Ea, the god of the fresh-water deep and of wisdom, lord of Eridu (written {d}É-a)",
+  "Gizzida": "Gizzida (Ningišzida), a god of the underworld — written {d}GIŠ.ZI.DA",
+  "[…]": "a lost stretch of text — a gap where the signs are broken away on the tablet",
+  "[…]-ša": "the end of a word (ša) whose beginning is broken away",
+  "a-a": "a-a — perhaps the particle ai “not, may not”, or a cry; uncertain",
+  "akalu": "bread, food; akal mūti “the bread of death”",
+  "akālu": "to eat: lā takkal “do not eat!” · īkul “he ate”, tākul “you ate”, līkul “let him eat”",
+  "alāku": "to go, come: tallak “you go, you will go”",
+  "ammīni": "why?",
+  "amāru": "to see: immarūka “they will see you” · īmur “he saw”, īmurū “they saw”",
+  "amīlūtu": "mankind, humanity (feminine)",
+  "ana": "to, toward, for; ana pāni “before”; ana muḫḫi “to (someone)”",
+  "anāku": "I",
+  "apālu": "to answer: ippalšu “he answers him” · ippal “he answers”, ippalū “they answer”",
+  "aḫāmiš": "one another, each other",
+  "balāṭu": "life; akal balāṭi, mê balāṭi “the bread of life, the water of life”",
+  "balāṭu-verb": "to live, be alive: balṭāta “you are alive” (stative); lā balṭāta “you shall not live”",
+  "banû": "bright, fair, kindly (adjective): pānū banûtu “a kindly face” · lā banītu “unworthy” (lit. “not fair”)",
+  "bâru": "to catch (fish, game): abâr “I catch, I was catching”",
+  "bābu": "gate, door",
+  "bēlu": "lord, master; bēlī “my lord” (as a form of address)",
+  "bītu": "house; household, estate — bīt bēli “the house of the lord”",
+  "da-a-la-ti": "da-a-la-ti — a damaged word of uncertain sense",
+  "dagālu": "to look at, see: idgul “he looked at”",
+  "elû": "to go up, ascend; ina elîka “when you go up” · īli “he went up”, ina elîšu “when he went up”",
+  "emû": "to become, become like: emâta “you have become (like this)”",
+  "epēšu": "to do, make: ipšēku (normally epšēku) “I am made, I am done (thus)” · ītepuš “he has made”, nippuš “we do, we shall do”",
+  "erṣetu": "earth, land; the underworld — šamû u erṣetu “heaven and earth”",
+  "eṭlu": "young man, man (as a form of address), spelled with d in the Amarna tablet",
+  "idu": "side; arm — idāšu “at his side, beside him”",
+  "ilu": "god; ilū “gods”",
+  "ina": "in, at, on; from (with verbs of moving away); ina + infinitive + suffix “when (he/you) …”",
+  "iz-za KU-at": "two words not understood (iz-za and a sign read as the word-sign KU with -at)",
+  "izuzzu": "to stand: izzazzū “they stand”; ina uzuzzika “when you stand”",
+  "iṣṣiniḫḫū": "iṣṣiniḫḫū — a verb, 3rd plural, root uncertain; sense perhaps “be astonished”",
+  "kabru": "thick, stout, heavy (spelled ka-ap-ra in the Adapa tablet); libbu kabru “a stout heart” (?)",
+  "kappu": "wing; kappaki “your (fem.) wing”, kappaša “her wing”",
+  "karru": "a garment — in the Adapa story the garb of mourning",
+  "kullumu": "to show (D-stem): ukallamūka “they will show you” · ukillin- (with the ventive) “he has shown”",
+  "kâ": "thus, like this",
+  "labāšu": "to put on (clothes), be clothed: labšāta “you are clothed in”, litbaš “clothe yourself!” (Gt), ušalbiš “he clothed (someone)” (Š) · labšāku “I am clothed in”, ittalbaš “he clothed himself” (Gt)",
+  "leqû": "to take, receive, fetch: lilqûnišu “let them fetch him here” (precative with ventive; spelled with g) · liqâ “take! fetch!” (imperative plural), ilqû “they fetched”",
+  "libbu": "heart; inner part, mind",
+  "lubāru": "garment, clothing",
+  "lā": "not — in questions, subordinate clauses and prohibitions (lā + present: “do not …!”)",
+  "mannu": "who?; ana manni “for whom?”",
+  "mašālu": "to be like, be equal, be even; N inšil — in the Adapa tablet said of the sea, sense uncertain",
+  "mišlu": "half; ina mišli “in half, at the middle” — in the Adapa tablet the sense of the phrase is uncertain",
+  "muḫḫu": "skull, top; ana muḫḫi “to, toward (a person)” · ina muḫḫi “over, at (someone)”",
+  "mû": "water (a plural noun, genitive-accusative mê): mê mūti “the water of death”",
+  "mātu": "land, country; mātini “our land”",
+  "mīnu": "what? (mīnâ)",
+  "narāru": "help, aid — also cried out as an alarm, “Help!”",
+  "naṣāru": "to guard, watch, keep: attaṣar “I have kept watch (?)”",
+  "nišū": "people, mankind (a plural noun; nišī)",
+  "nâḫu": "to rest, become calm: ittūḫ “it has become calm”",
+  "nīnu": "we",
+  "nūnu": "fish (nūnī “fish”, plural)",
+  "palāsu": "N-stem naplusu “to look at”: aḫāmiš ippalsū “they looked at one another”",
+  "pašāšu": "to anoint: piššaš “anoint yourself!” · ittapšiš “he anointed himself” (Gt)",
+  "pānu": "face (a plural noun, pānū); ana pāni “before, into the presence of”",
+  "qablu": "middle; qablāt tâmti “the middle of the sea” (spelled with g for q)",
+  "qabû": "to say, speak, tell: iqbû “(when) he said”, iqabbû “they will say”, aqbâku “(that) I said to you”",
+  "qaqqaru": "ground, earth (spelled ga-ga-ri with g for q)",
+  "qerēbu": "to draw near, approach; ina qerēbišu “when he drew near” (spelled ki-ri-bi-)",
+  "teḫû": "to draw near, approach; ina teḫîka “when you draw near”",
+  "tâmtu": "sea",
+  "târu": "to return, go back; D-stem turru “bring back”: terrâšu “bring him back!”",
+  "u": "and",
+  "uggatu": "anger, fury; ina uggat libbi “in the anger of the heart”",
+  "ul": "not (negates a plain statement)",
+  "ušamṣilu": "ušamṣilu — a Š-stem (causative) verb of uncertain root and sense; context suggests “drove, made (someone) go (?)” · Št ultamṣil “I was driven (?)”",
+  "yâši": "me (independent pronoun, set first for emphasis)",
+  "zu z[u] r[a]t-[t]a": "damaged signs (Knudtzon zu zu rat-ta) that give no clear word",
+  "zâqu": "to blow (of wind): izīqa “it blew (toward)”, with the ventive",
+  "{d}": "divine determinative (the AN sign, read dingir) — marks the following word as a god’s name; silent in reading",
+  "{m}": "personal determinative (a single upright wedge) — marks the following word as a man’s name; silent in reading",
+  "ša": "who, which, that; of (between two nouns)",
+  "šakānu": "to put, place, set: išakkan “he sets”, aškun “I set”; ṭēma šakānu “to give instructions”",
+  "šamnu": "oil",
+  "šamû": "heaven, sky (a plural noun; genitive-accusative šamê)",
+  "šarru": "king",
+  "šasû": "to call, cry out; to summon: išassi “he calls”, ilsi “he cried”",
+  "šatû": "to drink: lā tašatti “do not drink!” · išti / tašti “he / you drank”, spelled il-ti, ta-al-ti (št becoming lt)",
+  "šebēru": "to break (transitive; D-stem the same, of many or with force; N-stem “be broken”): išbir “he broke”, ištebir “he has broken”, lušebbir “let me break”, ittešbir “it was broken”",
+  "šinā": "two (also spelled šenā)",
+  "šū": "he; šūma “he himself, he indeed”",
+  "šūtu": "the South Wind; also “the south” — in the Adapa story a winged being, spoken of as feminine",
+  "ḫalāqu": "to be lost, vanish, disappear: ḫalqū “they have vanished”",
+  "ḫarrānu": "road, way, journey",
+  "ṣabātu": "to seize, take hold of: ṣabtāta “you are holding (fast)” · Š-stem šuṣbutu “make seize”: ušeṣbissu ḫarrāna “he set him on the road”",
+  "ṣiāḫu": "to laugh: iṣīḫ “he laughed”; ina muḫḫi “at (someone)”",
+  "ṭebû": "to sink (intransitive); D-stem ṭubbû “sink (something)”: uṭṭibbanni “she sank me”"
+ }
+}

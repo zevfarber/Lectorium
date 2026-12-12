@@ -9,6 +9,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'run3'))
 import r3lib as R
 import cun as C
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), 'scripts'))
+import numwords as N
 
 SRC = os.path.join(HERE, 'source', 'langdon-translit.json')
 COLS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
@@ -54,6 +56,9 @@ def assemble(p, units, gloss):
     sents, problems = [], []
     for k, u in enumerate(units['sentences']):
         words = C.fill_words(u, S, G, k, problems)
+        for w in words:   # numbers are said in Sumerian, never as figures (2026-12-09)
+            if N.is_number_word(w) and (not w.get('say') or N.DIGIT.search(w['say'])):
+                N.speak_sumerian(w)
         s = {'ln': u['ln'], 't': C.build_t(words), 'l': u['l'], 'words': words, 'col': u.get('col'), 'line': u.get('line', u['ln'])}
         for f in ('i', 'n', 'p', 'lost'):
             if u.get(f):

@@ -1,0 +1,60 @@
+# raziel-178: scan p. 40 lines 21-27 (fol. 20b). The moon's dwelling between two clouds like two bowls; how it is uncovered and covered through the month; sun and moon equal at the hour of their creation.
+EMEND = []
+U = [
+# 1
+("מדור הלבנה בין ענן וערפ׳, ועשויין כמו ב׳ קערות כסיאו׳ כפויין זה את זה, והוא בין עיניהם.",
+ "מְדוֹר הַלְּבָנָה בֵּין עָנָן וַעֲרָפֶל וַעֲשׂוּיִין כְּמוֹ שְׁתֵּי קְעָרוֹת כִּסּוּיוֹת כְּפוּיִין זֶה אֶת זֶה וְהוּא בֵּין עֵינֵיהֶם",
+ "Medor ha-levana bein anan va-arafel, va-asuyin kemo shetei ke'arot kissuyot kefuyin ze et ze, ve-hu bein eineihem.",
+ "The dwelling of the moon is between cloud and thick darkness, and they are made like two bowls, covers, turned over one upon the other, and it is between their eyes.",
+ "The moon lives between cloud and thick darkness, which are made like two bowls turned rim to rim, and the moon sits between them.",
+ "We cannot read כסיאו׳ with confidence; we take it as 'covers'. The print has עיניהם, 'their eyes', where the sense wants 'between them'; we translate the sense in the idiomatic line.",
+ {"p": True}),
+# 2
+("כשהו׳ מולד הלבנה, אלו ב׳ עננים הופכים את פניהם ברוח מערבי׳, והוא יוצא מבין שניהם כמין שופר; לילה הראשון מדת א׳, לילה השניה מדה שנית, וכן עד חציו של חדש, עד שיגל׳ כולו.",
+ "כְּשֶׁהוּא מוֹלַד הַלְּבָנָה אֵלּוּ שְׁנֵי עֲנָנִים הוֹפְכִים אֶת פְּנֵיהֶם בְּרוּחַ מַעֲרָבִית וְהוּא יוֹצֵא מִבֵּין שְׁנֵיהֶם כְּמִין שׁוֹפָר לַיְלָה הָרִאשׁוֹן מִדַּת אַחַת לַיְלָה הַשְּׁנִיָּה מִדָּה שֵׁנִית וְכֵן עַד חֶצְיוֹ שֶׁל חֹדֶשׁ עַד שֶׁיִּגָּלֶה כֻּלּוֹ",
+ "Ke-she-hu molad ha-levana, elu shenei ananim hofekhim et peneihem be-ruach ma'aravit, ve-hu yotse mi-bein sheneihem ke-min shofar; layla ha-rishon midda achat, layla ha-sheniyya midda shenit, ve-khen ad chetsyo shel chodesh, ad she-yiggale kullo.",
+ "When it is the birth of the moon, these two clouds turn their faces to the western side, and it comes out from between the two of them like a kind of horn; the first night one measure, the second night a second measure, and so on to the middle of the month, until it is all uncovered.",
+ "At the new moon the two clouds turn to face west, and the moon comes out from between them shaped like a horn. The first night one measure shows, the second night a second, and so on to the middle of the month, until all of it is uncovered.",
+ "The new crescent is pictured as a ram's horn (shofar) between two cloud-bowls. The print has מדת and מדה for the same word, 'measure'.",
+ {}),
+# 3
+("אלו ב׳ עננים הופכין פניהם ברוח מזרחי׳, פנת לבנה שיצאה מתחילה מתחיל לכנס ומכסת בין שניהם; בלילה ראשונ׳ מדה א׳, בשנית מדה שנית, וכן עד סוף, עד שיתכסה כולו.",
+ "אֵלּוּ שְׁנֵי עֲנָנִים הוֹפְכִין פְּנֵיהֶם בְּרוּחַ מִזְרָחִית פִּנַּת לְבָנָה שֶׁיָּצְאָה מִתְּחִלָּה מַתְחִיל לִכָּנֵס וּמִתְכַּסֶּה בֵּין שְׁנֵיהֶם בַּלַּיְלָה רִאשׁוֹן מִדָּה אַחַת בַּשֵּׁנִית מִדָּה שֵׁנִית וְכֵן עַד סוֹף עַד שֶׁיִּתְכַּסֶּה כֻּלּוֹ",
+ "Elu shenei ananim hofekhin peneihem be-ruach mizrachit, pinnat levana she-yats'a mi-techilla matchil likkanes u-mitkasse bein sheneihem; ba-layla rishon midda achat, ba-shenit midda shenit, ve-khen ad sof, ad she-yitkasse kullo.",
+ "These two clouds turn their faces to the eastern side; the corner of the moon that came out first begins to go in and is covered between the two of them; on the first night one measure, on the second a second measure, and so on to the end, until it is all covered.",
+ "Then the two clouds turn to face east, and the edge of the moon that came out first begins to go back in and is covered between them: one measure the first night, a second the next, and so on to the end of the month, until it is wholly covered.",
+ "The print has ומכסת, 'and covers'; we read it as 'is covered', which the sense needs. We cannot read פנת with confidence; we take it as 'corner, edge'.",
+ {}),
+# 4
+("מניין שהוא כמין עננים? שנ׳ אמר: בשומי ענן לבושו, וערפל חתולתו.",
+ "מִנַּיִן שֶׁהוּא כְּמִין עֲנָנִים שֶׁנֶּאֱמַר אָמַר בְּשׂוּמִי עָנָן לְבֻשׁוֹ וַעֲרָפֶל חֲתֻלָּתוֹ",
+ "Minnayin she-hu ke-min ananim? She-ne'emar amar: be-sumi anan levusho, va-arafel chatullato.",
+ "From where do we know that it is like a kind of clouds? For it is said, He said: when I made cloud its garment, and thick darkness its swaddling band.",
+ "How do we know it is a matter of clouds? Scripture says: when I made the cloud its garment and thick darkness its swaddling band.",
+ "Job 38:9, said there of the sea. The print has both שנ׳ ('it is said') at the end of one line and אמר ('He said') at the start of the next, probably a doubling at the line break.",
+ {}),
+# 5
+("מניין שהוא מתכסה כולו? שנ׳: תקעו בחודש שופר, בכסא ליום חגינו; בכסא, ביום שהוא מתכסה כלו.",
+ "מִנַּיִן שֶׁהוּא מִתְכַּסֶּה כֻּלּוֹ שֶׁנֶּאֱמַר תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר בַּכֶּסֶה לְיוֹם חַגֵּנוּ בַּכֶּסֶה בַּיּוֹם שֶׁהוּא מִתְכַּסֶּה כֻּלּוֹ",
+ "Minnayin she-hu mitkasse kullo? She-ne'emar: tik'u va-chodesh shofar, ba-kese le-yom chaggenu; ba-kese, ba-yom she-hu mitkasse kullo.",
+ "From where do we know that it is all covered? For it is said: blow the horn at the new moon, at the covering for the day of our feast; 'at the covering', on the day when it is all covered.",
+ "How do we know it is wholly covered? Scripture says: blow the horn at the new moon, at the time of covering, for our feast day. 'At the covering' means the day it is wholly covered.",
+ "Psalm 81:4, where ba-kese (spelled בכסה in the Psalm, בכסא here) is read as 'when the moon is covered', as in Rosh Hashanah 8a-b. The horn (shofar) of the verse also echoes the horn-shaped crescent of unit 2.",
+ {}),
+# 6
+("תקעו בחודש שופר: שינה אחת מיומו של הקב״ה באים חמה ולבנה שוים לתחלת ליל ד׳, שעת שבתי, בשעה שנבראו.",
+ "תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר שָׁנָה אַחַת מִיּוֹמוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא בָּאִים חַמָּה וּלְבָנָה שָׁוִים לִתְחִלַּת לֵיל רְבִיעִי שְׁעַת שַׁבְּתַאי בְּשָׁעָה שֶׁנִּבְרְאוּ",
+ "Tik'u va-chodesh shofar: shana achat mi-yomo shel ha-Kadosh-Barukh-Hu ba'im chamma u-levana shavim li-tchillat leil revi'i, she'at Shabbetai, be-sha'a she-nivre'u.",
+ "Blow the horn at the new moon: one year of the day of the Holy One, blessed be He, the sun and the moon come equal at the beginning of the eve of the fourth day, the hour of Saturn, at the hour that they were created.",
+ "Blow the horn at the new moon: once in a year of God's days, the sun and moon come back level at the start of Wednesday night, in the hour of Saturn, the hour in which they were created.",
+ "Berakhot 59b: every twenty-eight years the spring season returns to the hour of Saturn at the onset of Wednesday night, when the lights were made (Genesis 1:14-19, the fourth day). The print has שינה; we read שנה, 'year'. 'A year of God's days' is not explained here; we cannot read this clause with confidence.",
+ {"nmw": ["שבתי"]}),
+# 7
+("שלהבת לבנה מגעת לחמה ביום מ׳ מעלות, עובר לתוכו ומכהה את אורו.",
+ "שַׁלְהֶבֶת לְבָנָה מַגַּעַת לַחַמָּה בַּיּוֹם אַרְבָּעִים מַעֲלוֹת עוֹבֵר לְתוֹכוֹ וּמַכְהֶה אֶת אוֹרוֹ",
+ "Shalhevet levana magga'at la-chamma ba-yom arba'im ma'alot, over le-tokho u-makhhe et oro.",
+ "The flame of the moon reaches the sun in the day, forty degrees; it passes into it and dims its light.",
+ "The moon's flame reaches the sun by day within forty degrees, passes into it and dims its light.",
+ "We cannot read this sentence with confidence. It seems to describe the moon near the sun, its light swallowed by the sun's. The 'forty degrees' is as printed.",
+ {}),
+]

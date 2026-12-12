@@ -1,0 +1,25 @@
+{
+ "story": "medved",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 12,
+ "generated": "2026-12-11T10:32:44Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.4,
+   "cpc": 0.0968,
+   "heard": "В типору старик и старуха испугались.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 3,
+   "said": "Втепоры старик и старуха испугались."
+  }
+ ],
+ "residuePct": 8.33
+}

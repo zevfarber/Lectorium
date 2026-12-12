@@ -1,0 +1,30 @@
+{
+ "story": "lisa-lekarka",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 39,
+ "generated": "2026-12-11T09:39:13Z",
+ "status": "residue",
+ "rerolled": [
+  5,
+  6,
+  25,
+  33
+ ],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0983,
+   "heard": "Пошел старик из дома, Игорька плачет.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 3,
+   "said": "Пошёл старик из дому и горько плачет."
+  }
+ ],
+ "residuePct": 2.56
+}

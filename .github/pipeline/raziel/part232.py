@@ -1,0 +1,68 @@
+# raziel-232: scan p. 46 lines 35-42 and p. 47 line 1 (fol. 23b-24a). The order of the elements in Ecclesiastes 1 (earth, sun, wind, rivers) and in David's Psalms 33 and 104 (heavens, wind, sea, earth; light, heavens, clouds, wind), read from above to below.
+EMEND = []
+U = [
+# 1
+("אבל עקר בקהלת: והארץ לעולם עומדת, והזכיר תולדות הארץ: דור הלך שמת וישוב העפר כשהיה, ודור ודור בא לתחיית המתים והרוח תשוב.",
+ "אֲבָל עִקָּר בְּקֹהֶלֶת וְהָאָרֶץ לְעוֹלָם עוֹמֶדֶת וְהִזְכִּיר תּוֹלְדוֹת הָאָרֶץ דּוֹר הֹלֵךְ שֶׁמֵּת וְיָשׁוּב הֶעָפָר כְּשֶׁהָיָה וְדוֹר וְדוֹר בָּא לִתְחִיַּת הַמֵּתִים וְהָרוּחַ תָּשׁוּב",
+ "Aval ikkar be-Kohelet: ve-ha-arets le-olam omedet, ve-hizkir toledot ha-arets: dor holekh she-met ve-yashuv he-afar ke-she-haya, ve-dor ve-dor ba li-techiyyat ha-metim ve-ha-ruach tashuv.",
+ "But the main thing in Ecclesiastes: 'and the earth for ever stands', and he mentioned the generations of the earth: 'a generation goes', that dies, 'and the dust returns as it was'; 'and a generation, and a generation comes', to the reviving of the dead, 'and the spirit returns'.",
+ "But in Ecclesiastes the earth is the main thing: 'the earth stands for ever'. And he speaks of what the earth brings forth: 'a generation goes', that is, it dies and 'the dust returns as it was'; and 'a generation comes', at the resurrection of the dead, when 'the spirit returns'.",
+ "Ecclesiastes 1:4, joined with 12:7 ('the dust returns to the earth as it was, and the spirit returns to God'). The print has ודור twice; the verse has it once.",
+ {"p": True}),
+# 2
+("ואח״כ והארץ אמר תולדות, וזרח השמש; כי לא הוצרך שמים להזכיר, כי אין ניכרים כי אם על ידי שמש.",
+ "וְאַחַר-כָּךְ וְהָאָרֶץ אָמַר תּוֹלְדוֹת וְזָרַח הַשֶּׁמֶשׁ כִּי לֹא הוּצְרַךְ שָׁמַיִם לְהַזְכִּיר כִּי אֵין נִכָּרִים כִּי אִם עַל יְדֵי שֶׁמֶשׁ",
+ "Ve-achar-kakh ve-ha-arets amar toledot, ve-zarach ha-shemesh; ki lo hutsrakh shamayim le-hazkir, ki ein nikkarim ki im al yedei shemesh.",
+ "And afterwards, 'and the earth', he said generations, 'and the sun rises'; for he did not need to mention heavens, for they are not recognized except by means of the sun.",
+ "After 'the earth' and its generations he says 'the sun rises' (Eccl 1:5). He had no need to name the heavens, for they are known only through the sun.",
+ "",
+ {}),
+# 3
+("ואחר שמים רוח: סובב סובב הולך הרוח, ממש; כי הרוח לארבע פאות, כי הולך עם השמש. לאחר רוח מים: כי הנחלים הולכים אל הים.",
+ "וְאַחַר שָׁמַיִם רוּחַ סוֹבֵב סוֹבֵב הוֹלֵךְ הָרוּחַ מַמָּשׁ כִּי הָרוּחַ לְאַרְבַּע פֵּאוֹת כִּי הוֹלֵךְ עִם הַשֶּׁמֶשׁ לְאַחַר רוּחַ מַיִם כִּי הַנְּחָלִים הוֹלְכִים אֶל הַיָּם",
+ "Ve-achar shamayim ruach: sovev sovev holekh ha-ruach, mammash; ki ha-ruach le-arba pe'ot, ki holekh im ha-shemesh. Le-achar ruach mayim: ki ha-nechalim holekhim el ha-yam.",
+ "And after heavens, wind: 'round, round goes the wind', truly; for the wind is to four sides, for it goes with the sun. After wind, water: 'for the rivers go to the sea'.",
+ "After the heavens comes wind: 'round and round goes the wind' (Eccl 1:6), real wind, for the wind blows to all four sides, going round with the sun. After wind comes water: 'all the rivers run to the sea' (Eccl 1:7).",
+ "",
+ {}),
+# 4
+("ולפי שבקהלת סמכם, סיים: וכתוב יושר דברי אמת.",
+ "וּלְפִי שֶׁבְּקֹהֶלֶת סְמָכָם סִיֵּם וְכָתוּב יֹשֶׁר דִּבְרֵי אֱמֶת",
+ "U-lefi she-be-Kohelet semakham, siyyem: ve-khatuv yosher divrei emet.",
+ "And because in Ecclesiastes he set them side by side, he concluded: 'and written uprightly, words of truth'.",
+ "Because Ecclesiastes put them side by side in this order, it ends: 'and what was written was upright, words of truth' (Eccl 12:10).",
+ "",
+ {}),
+# 5
+("אבל דוד שסמכם בעניין אחר, כדכ׳ ה׳ שמי׳ נעשו וברו׳ פיו כל צבא׳, כונס כנד מי הים, ייראו מה׳ כל הארץ; לומר: ברוח שמי׳ שפרה.",
+ "אֲבָל דָּוִד שֶׁסְּמָכָם בְּעִנְיָן אַחֵר כִּדְכְתִיב אֲדֹנָי שָׁמַיִם נַעֲשׂוּ וּבְרוּחַ פִּיו כָּל צְבָאָם כֹּנֵס כַּנֵּד מֵי הַיָּם יִירְאוּ מֵאֲדֹנָי כָּל הָאָרֶץ לוֹמַר בְּרוּחַ שָׁמַיִם שִׁפְרָה",
+ "Aval David she-semakham be-inyan acher, kidkhetiv Adonay shamayim na'asu u-veruach piv kol tseva'am, kones kanned mei ha-yam, yire'u me-Adonay kol ha-arets; lomar: be-ruach shamayim shifra.",
+ "But David, who set them side by side in another matter, as is written: '[by the word of] the LORD heavens were made, and by the breath of his mouth all their host; he gathers as a heap the waters of the sea; let all the earth fear the LORD'; to say: 'by wind the heavens he made fair'.",
+ "But David set them side by side in another order: 'By the word of the LORD the heavens were made, and all their host by the breath of his mouth; he gathers the waters of the sea as in a heap; let all the earth fear the LORD' (Ps 33:6-8). That is: 'by his wind the heavens were made fair' (Job 26:13).",
+ "The print leaves out the first word of Psalm 33:6 (בדבר, 'by the word of'). Job 26:13 reads ברוחו, 'by his wind'; the print has ברוח.",
+ {}),
+# 6
+("לכן רוח, ארץ, מים; ואחר רוח ים, שהרוח מכנס גלים ושוברם; ואחר ים ארץ, על שם האותי לא תיראו נאם ה׳ אשר שמתי חול גבול לים.",
+ "לָכֵן רוּחַ אֶרֶץ מַיִם וְאַחַר רוּחַ יָם שֶׁהָרוּחַ מְכַנֵּס גַּלִּים וְשׁוֹבְרָם וְאַחַר יָם אֶרֶץ עַל שֵׁם הַאוֹתִי לֹא תִירָאוּ נְאֻם אֲדֹנָי אֲשֶׁר שָׂמְתִּי חוֹל גְּבוּל לַיָּם",
+ "Lakhen ruach, arets, mayim; ve-achar ruach yam, she-ha-ruach mekhannes gallim ve-shovram; ve-achar yam arets, al shem ha-oti lo tira'u ne'um Adonay asher samti chol gevul la-yam.",
+ "Therefore wind, earth, water; and after wind, sea, for the wind gathers waves and breaks them; and after sea, earth, on account of 'Will you not fear me, says the LORD, who set sand a bound for the sea?'",
+ "So the order is wind, then sea, for the wind gathers the waves and breaks them; then after the sea, the earth, because of 'Will you not fear me, says the LORD, who set the sand as a bound for the sea?' (Jer 5:22).",
+ "The words 'wind, earth, water' do not match the order the sentence goes on to give (wind, sea, earth); we keep them as printed. Jeremiah 5:22 ties the fear of Psalm 33:8 to the sea's boundary of sand, the earth.",
+ {}),
+# 7
+("ודוד שסמכם בעניין אחר: שמים, רוח, ארץ; וסדר אותן מלמעלה למטה: עוטה אור כשלמה, ונהורא עמיה שרי, למעלי׳.",
+ "וְדָוִד שֶׁסְּמָכָם בְּעִנְיָן אַחֵר שָׁמַיִם רוּחַ אֶרֶץ וְסִדֵּר אוֹתָן מִלְמַעְלָה לְמַטָּה עֹטֶה אוֹר כַּשַּׂלְמָה וּנְהוֹרָא עִמֵּהּ שְׁרֵי לְמַעְלָה",
+ "Ve-David she-semakham be-inyan acher: shamayim, ruach, arets; ve-sidder otan mi-lemaala le-matta: ote or ka-salma, u-nehora immeh sherei, le-maala.",
+ "And David, who set them side by side in another matter: heavens, wind, earth; and he ordered them from above to below: 'wrapping himself in light as a garment', and 'the light dwells with him', above.",
+ "And David, in another passage, sets them as heavens, wind, earth, and orders them from the top down: first 'he wraps himself in light as in a garment' (Ps 104:2), 'and the light dwells with him' (Dan 2:22), at the very top.",
+ "Daniel 2:22 is Aramaic and reads שרא; the print has שרי. We read למעלי׳ as an abbreviation of למעלה, 'above'.",
+ {}),
+# 8
+("נוטה שמים כיריעה: הם השמים העליונים. השם עבים רכובו: העננים שתחת השמים. ומהלך על כנפי רוח: כי כל האור מלא רוח תחת העננים; לכך כל עוף פורח למעלה, כי הרוח נותן לו כח לעוף.",
+ "נוֹטֶה שָׁמַיִם כִּירִיעָה הֵם הַשָּׁמַיִם הָעֶלְיוֹנִים הַשָּׂם עָבִים רְכוּבוֹ הָעֲנָנִים שֶׁתַּחַת הַשָּׁמַיִם וּמְהַלֵּךְ עַל כַּנְפֵי רוּחַ כִּי כָּל הָאֲוִיר מָלֵא רוּחַ תַּחַת הָעֲנָנִים לְכָךְ כָּל עוֹף פּוֹרֵחַ לְמַעְלָה כִּי הָרוּחַ נוֹתֵן לוֹ כֹּחַ לָעוּף",
+ "Note shamayim ka-yeri'a: hem ha-shamayim ha-elyonim. Ha-sam avim rekhuvo: ha-ananim she-tachat ha-shamayim. U-mehallekh al kanfei ruach: ki kol ha-avir male ruach tachat he-ananim; le-khakh kol of poreach le-maala, ki ha-ruach noten lo koach la-uf.",
+ "'Stretching out heavens like a curtain': they are the upper heavens. 'Who makes clouds his chariot': the clouds that are under the heavens. 'And walking on wings of wind': for all the air is full of wind under the clouds; therefore every bird flies upward, for the wind gives it strength to fly.",
+ "'He stretches out the heavens like a curtain' (Ps 104:2): these are the upper heavens. 'He makes the clouds his chariot' (104:3): the clouds below the heavens. 'He walks on the wings of the wind': for all the air under the clouds is full of wind, and that is why every bird can fly upward; the wind gives it strength to fly.",
+ "The print spells the air האור (usually 'the light'); the sense here is האויר, 'the air'. The page turns after the first word of the last clause (catchword מלא).",
+ {}),
+]

@@ -1,0 +1,25 @@
+{
+ "story": "raziel-010",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T13:58:01Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.364,
+   "cpc": 0.0685,
+   "heard": "מצאתי שנכתב בכל מקום שמקדוש וגומר, זהו והושם המפורש.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "מָצָאתִי שֶׁנִּכְתַּב בְּכֹל מָקוֹם שֵׁם הַקָּדוֹשׁ וְגוֹמֵר, זֶהוּ וְהוּא שֵׁם הַמְּפֹרָשׁ."
+  }
+ ],
+ "residuePct": 33.33
+}

@@ -1,0 +1,25 @@
+{
+ "story": "raziel-099",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T17:50:51Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0829,
+   "heard": "ירד לסיני, וירד הדונאי על הרסיני",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "יָרַד לְסִינַי, וַיֵּרֶד אֲדֹנָי עַל הַר סִינַי,"
+  }
+ ],
+ "residuePct": 33.33
+}

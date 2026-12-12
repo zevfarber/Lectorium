@@ -14,15 +14,15 @@
  "sentences": [
   {
    "t": "፴ ፡ በእንተ ፡ ዘመሐለ ፡ ላቲ ፡ ንጉሥ ፡ ሰሎሞን ።",
-   "tr": "30 bäʾnətä zämäḥälä lati nəguś sälomon",
+   "tr": "śälasa bäʾnətä zämäḥälä lati nəguś sälomon",
    "l": "30. Concerning that-which swore to-her king Solomon.",
    "i": "Chapter 30: Concerning the Oath King Solomon Swore to Her",
    "n": "Chapter heading. ፴ is 30 (spoken ሠላሳ, śälasa). በእንተ 'concerning' governs the relative clause ዘመሐለ 'that which he swore' (ዘ- relative + መሐለ 'swear', perfect 3rd masculine singular); ላቲ is 'to her' (ለ- + ቲ); ንጉሥ ሰሎሞን 'King Solomon' follows as the subject, without an article.",
    "p": true,
    "words": [
     {
-     "reading": "30",
-     "say": "30",
+     "reading": "śälasa",
+     "say": "salasa",
      "glyphs": [
       {
        "s": "፴",
@@ -39,7 +39,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "30",
+     "spoken": "ሠላሳ"
     },
     {
      "reading": "bäʾnətä",
@@ -230,7 +232,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ሠላሳ ፡ በእንተ ፡ ዘመሐለ ፡ ላቲ ፡ ንጉሥ ፡ ሰሎሞን ።"
   },
   {
    "t": "አውሥኣ ፡ ወይቤላ ፡ እምሕል ፡ ለኪ ፡ ከመ ፡ ኢይትኀየልኪ ፡ ወባሕቱ ፡ አንቲኒ ፡ መሐሊ ፡ ከመ ፡ ኢትትኀየሊ ፡ ኵሎ ፡ ዘውስተ ፡ ቤትየ ፤",
@@ -2289,7 +2292,7 @@
   },
   {
    "t": "ወይቤላ ፡ ለእመ ፡ አንቲ ፡ አምሐልክኒ ፡ መሐሊ ፡ ሊተ ፡ ወማሕላሰ ፡ ይደሉ ፡ ለ፪ ፡ ከመ ፡ ኢይትዓመፁ ፤",
-   "tr": "wäybela läʾmä ʾänti ʾämḥälkəni mäḥäli litä wämaḥlasä yədälu la-2 kämä ʾiytəʿamäṣ́u",
+   "tr": "wäybela läʾmä ʾänti ʾämḥälkəni mäḥäli litä wämaḥlasä yədälu läkləʾetu kämä ʾiytəʿamäṣ́u",
    "l": "And-he-said-to-her: If you you-made-me-swear, swear to-me; and-the-oath, it-is-fitting for-two that-not they-wrong-one-another;",
    "i": "He said to her: \"If you have made me swear, then swear to me as well. An oath is proper for both, so that neither wrongs the other;",
    "n": "ለእመ 'if'; አምሐልክኒ 'you made me swear' (አምሐለ 'cause to swear, adjure' + -ኒ 'me'; the ending -ከ is the masculine 'you', though the Queen, አንቲ, is meant, so the text levels the two genders (?)); መሐሊ ሊተ 'swear to me' (feminine imperative of መሐለ; ሊተ 'to me'). ማሕላሰ 'as for an oath' (ማሕላ + contrastive -ሰ). ይደሉ 'it is fitting' (ደለወ 'be fitting, right'). ለ፪ is the numeral 2 with ለ- 'for', spoken ለክልኤቱ (lä-kəlʾētu) 'for the two' (the parties). ከመ ኢይትዓመፁ 'that they not wrong each other' (reciprocal ተ-stem of ዐመፀ 'do wrong, act unjustly'; the long ዓ is a spelling variant of ዐ).",
@@ -2610,8 +2613,8 @@
      ]
     },
     {
-     "reading": "la-2",
-     "say": "la-2",
+     "reading": "läkləʾetu",
+     "say": "lakleetu",
      "glyphs": [
       {
        "s": "ለ",
@@ -2635,7 +2638,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "2",
+     "spoken": "ለክልኤቱ"
     },
     {
      "reading": "kämä",
@@ -2721,7 +2726,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወይቤላ ፡ ለእመ ፡ አንቲ ፡ አምሐልክኒ ፡ መሐሊ ፡ ሊተ ፡ ወማሕላሰ ፡ ይደሉ ፡ ለክልኤቱ ፡ ከመ ፡ ኢይትዓመፁ ፤"
   },
   {
    "t": "ወለእመ ፡ ኢያምሐልክኒ ፡ ኢያምሕለኪ ፡ አነሂ ።",
@@ -3473,7 +3479,7 @@
   },
   {
    "t": "ወዐርገ ፡ ንጉሥ ፡ ዲበ ፡ ምስካቡ ፡ በ፩ ፡ ገጽ ፡ ወላቲኒ ፡ አስተዳለዉ ፡ ላቲ ፡ ምስካበ ፡ በ፩ ፡ ገጽ ።",
-   "tr": "wäʿärgä nəguś dibä məskabu ba-1 gäṣ wälatini ʾästädaläwu lati məskabä ba-1 gäṣ",
+   "tr": "wäʿärgä nəguś dibä məskabu bäʾäḥädu gäṣ wälatini ʾästädaläwu lati məskabä bäʾäḥädu gäṣ",
    "l": "And-he-went-up, king, onto bed-his on one side, and-for-her-too they-prepared for-her bed on one side.",
    "i": "The king went up onto his bed on one side (of the room?), and for her too they prepared a bed on one side.",
    "n": "ወዐርገ 'and he went up' (ዐርገ 'ascend, mount'). ምስካብ 'bed, couch' (from ሰከበ 'lie down'). በ፩ ገጽ: the numeral ፩ is 'one', spoken አሐዱ (ʾaḥadu), agreeing with masculine ገጽ 'face, side, place': 'on one side', or 'in one place' (?). It is not clear whether the two beds stand at the same side of the room (so close together) or each at a side of its own; I keep the literal 'on one side' for both. ወላቲኒ 'and for her too' (ለ- + ቲ + -ኒ). አስተዳለዉ 'they prepared' (አስተዳለወ, 3rd masculine plural).",
@@ -3626,8 +3632,8 @@
      ]
     },
     {
-     "reading": "ba-1",
-     "say": "ba-1",
+     "reading": "bäʾäḥädu",
+     "say": "baahadu",
      "glyphs": [
       {
        "s": "በ",
@@ -3651,7 +3657,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "1",
+     "spoken": "በአሐዱ"
     },
     {
      "reading": "gäṣ",
@@ -3850,8 +3858,8 @@
      ]
     },
     {
-     "reading": "ba-1",
-     "say": "ba-1",
+     "reading": "bäʾäḥädu",
+     "say": "baahadu",
      "glyphs": [
       {
        "s": "በ",
@@ -3875,7 +3883,9 @@
         1
        ]
       }
-     ]
+     ],
+     "num": "1",
+     "spoken": "በአሐዱ"
     },
     {
      "reading": "gäṣ",
@@ -3905,7 +3915,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወዐርገ ፡ ንጉሥ ፡ ዲበ ፡ ምስካቡ ፡ በአሐዱ ፡ ገጽ ፡ ወላቲኒ ፡ አስተዳለዉ ፡ ላቲ ፡ ምስካበ ፡ በአሐዱ ፡ ገጽ ።"
   },
   {
    "t": "ወይቤሎ ፡ ለሕፃን ፡ ገብር ፡ ኅፅብ ፡ መቃልደ ፡ ወደይ ፡ ጻሕበ ፡ ማይ ፡ እንዘ ፡ ትሬኢ ፡ ንግሥት ፡ ወዕጸው ፡ ኀዋኅወ ፡ ወኑም ፤",
@@ -17095,7 +17106,7 @@
   },
   {
    "t": "ወነግሠት ፡ ፮ ፡ ዓመተ ፡ በብሔራ ፡ ወእንዘ ፡ ከመዝ ፡ ተድላሃ ፡ ወክብራ ፡ አንጽሐት ፡ ሥጋሃ ።",
-   "tr": "wänägśät 6 ʿamätä bäbḥera wäʾnəzä kämäz tädlaha wäkbəra ʾänṣəḥät śəgaha",
+   "tr": "wänägśät sədsətu ʿamätä bäbḥera wäʾnəzä kämäz tädlaha wäkbəra ʾänṣəḥät śəgaha",
    "l": "And-she-reigned 6 years in-her-land, and-while thus her-delight and-her-glory she-kept-pure body-her.",
    "i": "She had reigned six years in her land, and amid such delight and glory she had kept her body pure.",
    "n": "ነግሠት 'she reigned' (ነግሠ). ፮ is the numeral 6, spoken ስድስቱ (sədstu) as in ch. 23; before ዓመተ 'years' (accusative of ዓመት) the numeral may take its own accusative form (ስድስተ), so the exact spoken form is uncertain (?). በብሔራ 'in her land'. ወእንዘ ከመዝ ተድላሃ ወክብራ 'and while such [was] her delight and her glory' (ተድላ 'delight, pleasure'; ከመዝ 'thus'). አንጽሐት ሥጋሃ 'she purified / kept pure her body' (አንጽሐ 'make pure', causative of the root of ንጽሕት 'pure'; ሥጋ 'flesh, body'). The narrator is making a point of her chastity before the tale turns on it.",
@@ -17150,8 +17161,8 @@
      ]
     },
     {
-     "reading": "6",
-     "say": "6",
+     "reading": "sədsətu",
+     "say": "sedsetu",
      "glyphs": [
       {
        "s": "፮",
@@ -17168,7 +17179,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "6",
+     "spoken": "ስድስቱ"
     },
     {
      "reading": "ʿamätä",
@@ -17492,7 +17505,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወነግሠት ፡ ስድስቱ ፡ ዓመተ ፡ በብሔራ ፡ ወእንዘ ፡ ከመዝ ፡ ተድላሃ ፡ ወክብራ ፡ አንጽሐት ፡ ሥጋሃ ።"
   },
   {
    "t": "ወትበሎ ፡ ፈንወኒ ፡ እሖር ፡ ብሔርየ ፤",
@@ -17666,7 +17680,7 @@
   },
   {
    "t": "ወቦአ ፡ ኀበ ፡ ማኅደሩ ፡ ወወሀባ ፡ ኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ወብዕለ ፡ ወሠናያነ ፡ አልባሰ ፡ ዘየሀይድ ፡ አዕይንተ ፡ ወኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ወራኩባተ ፡ ወሰረገላተ ፡ መጠነ ፡ ፮ ፡ ሲሕ ፡ ዘጽዑን ፡ ምስለ ፡ ንዋየ ፡ ክብር ፡ ዘይትፈቀድ ፡ ወሰረገላተ ፡ እለ ፡ ይጼዐኑ ፡ ዲበ ፡ ኆጻ ፡ ወሰረገላ ፡ ዘየሐውር ፡ ዲበ ፡ ባሕር ፡ ወሰረገላ ፡ ዘይረውጽ ፡ በነፋሳት ፡ ዘገብረ ፡ በከመ ፡ ጥበብ ፡ ዘወሀቦ ፡ እግዚአብሔር ፨",
-   "tr": "wäboʾä ḫäbä maḫdäru wäwähäba kʷəlo zäytəfäqäd kəbrä wäbʿəlä wäśänayanä ʾälbasä zäyähäyd ʾäʿyəntä wäkʷlo zäytəfäqäd kəbrä läbḥerä ʾityop̣ya wärakubatä wäsärägälatä mäṭänä 6 siḥ zäṣʿun məslä nəwayä kəbr zäytəfäqäd wäsärägälatä ʾəlä yəṣeʿänu dibä ḫoṣa wäsärägäla zäyäḥäwr dibä baḥr wäsärägäla zäyräwṣ bänäfasat zägäbrä bäkämä ṭəbäb zäwähäbo ʾəgziʾäbḥer",
+   "tr": "wäboʾä ḫäbä maḫdäru wäwähäba kʷəlo zäytəfäqäd kəbrä wäbʿəlä wäśänayanä ʾälbasä zäyähäyd ʾäʿyəntä wäkʷlo zäytəfäqäd kəbrä läbḥerä ʾityop̣ya wärakubatä wäsärägälatä mäṭänä sədsətu siḥ zäṣʿun məslä nəwayä kəbr zäytəfäqäd wäsärägälatä ʾəlä yəṣeʿänu dibä ḫoṣa wäsärägäla zäyäḥäwr dibä baḥr wäsärägäla zäyräwṣ bänäfasat zägäbrä bäkämä ṭəbäb zäwähäbo ʾəgziʾäbḥer",
    "l": "And-he-entered to dwelling-his and-he-gave-her all what is-needed: honor and-wealth, and-beautiful garments which plunder eyes, and-all what is-needed, honor for-land-of Ethiopia, and-mounts-(?) and-carts about 6 thousand-(?) laden with goods-of honor which is-needed, and-carts which carry on sand-(?), and-cart which goes on sea, and-cart which runs on winds, which he-made according-to wisdom which gave-him God.",
    "i": "He went into his dwelling and gave her everything needed: honor and wealth, fine garments that dazzle the eyes, and all that was needed to honor the land of Ethiopia; and mounts (?) and carts, about six thousand (?) of them, laden with the honorable goods that were needed; and carts that carry their loads over sand (?), and a cart that goes on the sea, and a cart that runs upon the winds, which he made according to the wisdom God had given him.",
    "n": "ቦአ ኀበ ማኅደሩ 'he went into his dwelling' (ማኅደር 'dwelling, lodging'). ወወሀባ ኵሎ ዘይትፈቀድ 'and he gave her all that is needed' (ተፈቀደ 'be wished, needed'). ሠናያነ አልባሰ 'beautiful garments' (accusative plural); ዘየሀይድ አዕይንተ 'which plunder the eyes' (ሀየደ, as in unit 3), i.e. dazzle (?). ክብረ ለብሔረ ኢትዮጵያ 'honor for the land of Ethiopia'. ራኩባት I take as 'mounts, riding beasts' (the Arabic sense; camels?) (?). ሰረገላ 'cart, chariot, wagon'. መጠነ 'about, as much as'. ፮ ሲሕ: ፮ is 6, spoken ስድስቱ (sədstu); ሲሕ I read as 'thousand' (the Amharic and Tigrinya word is ሺህ), so 'six thousand' (?). ዘጽዑን 'laden' (ጸዐነ 'load'; ጽዑን, plural). ንዋየ ክብር 'goods of honor'. እለ ይጼዐኑ ዲበ ኆጻ: ኆጻ 'sand' (so glossed in an earlier part), here the ground of sand (?); ይጼዐኑ is the active 3rd plural imperfect of ጸዐነ 'carry, load', so 'which carry' (their loads or riders, the object being unstated) (?). The three carts, on land, sea and wind, are Solomon's own making by the wisdom God gave him (ዘወሀቦ 'which he gave him'); that is as far as the text goes, and no mechanism is given. The unit has about 44 words, kept whole because it has no ፤ to cut at; it ends at ፨.",
@@ -18526,8 +18540,8 @@
      ]
     },
     {
-     "reading": "6",
-     "say": "6",
+     "reading": "sədsətu",
+     "say": "sedsetu",
      "glyphs": [
       {
        "s": "፮",
@@ -18544,7 +18558,9 @@
         0
        ]
       }
-     ]
+     ],
+     "num": "6",
+     "spoken": "ስድስቱ"
     },
     {
      "reading": "siḥ",
@@ -19484,7 +19500,8 @@
       }
      ]
     }
-   ]
+   ],
+   "say": "ወቦአ ፡ ኀበ ፡ ማኅደሩ ፡ ወወሀባ ፡ ኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ወብዕለ ፡ ወሠናያነ ፡ አልባሰ ፡ ዘየሀይድ ፡ አዕይንተ ፡ ወኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ወራኩባተ ፡ ወሰረገላተ ፡ መጠነ ፡ ስድስቱ ፡ ሲሕ ፡ ዘጽዑን ፡ ምስለ ፡ ንዋየ ፡ ክብር ፡ ዘይትፈቀድ ፡ ወሰረገላተ ፡ እለ ፡ ይጼዐኑ ፡ ዲበ ፡ ኆጻ ፡ ወሰረገላ ፡ ዘየሐውር ፡ ዲበ ፡ ባሕር ፡ ወሰረገላ ፡ ዘይረውጽ ፡ በነፋሳት ፡ ዘገብረ ፡ በከመ ፡ ጥበብ ፡ ዘወሀቦ ፡ እግዚአብሔር ፨"
   }
  ],
  "glossary": {

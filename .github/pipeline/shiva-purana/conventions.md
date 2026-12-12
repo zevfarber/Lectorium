@@ -14,7 +14,27 @@ Lexical aids (public domain only): Monier-Williams (1899), Apte (1890), Whitney'
 The Purāṇa is not read front to back. Parts go by story (`group` in parts.json), one chapter (adhyāya) per part. Wave 1
 is seven famous Rudra Saṃhitā stories: Gaṇeśa (Kumāra 13–18), Satī and Dakṣa's sacrifice (Satī 26–43), the pillar of
 light (Sṛṣṭi 7–9), Kāma burned (Pārvatī 17–20), Pārvatī's penance (Pārvatī 21–28), Kārttikeya and Tāraka (Kumāra 1–12),
-Tripura (Yuddha 1–12). Later waves expand outward (the rest of the Rudra Saṃhitā, then other saṃhitās) — not yet planned.
+Tripura (Yuddha 1–12).
+
+After wave 1 the run carries on through the whole Purāṇa by itself (planned 2026-12-09 at Zev's request; `wave` in
+parts.json, 464 parts in all — every chapter of the edition):
+- wave 2: the rest of the Rudra Saṃhitā, in book order (Sṛṣṭi, Satī, Pārvatī, Kumāra, Yuddha; 134 chapters)
+- wave 3: Śatarudra Saṃhitā (42; Śiva's avatāras: Nandin, Bhairava, Śarabha, Hanumān, the Kirāta …)
+- wave 4: Koṭirudra Saṃhitā (43; the twelve jyotirliṅgas, Śivarātri)
+- wave 5: Umā Saṃhitā (51) · wave 6: Vidyeśvara Saṃhitā (25) · wave 7: Kailāsa Saṃhitā (23)
+- wave 8: Vāyavīya Saṃhitā (Pūrva Khaṇḍa 35, Uttara Khaṇḍa 41)
+- wave 9: the Māhātmya printed before the Purāṇa (7 chapters; its colophons say इति श्रीस्कान्दे महापुराणे …).
+The story names of later groups are the saṃhitā or khaṇḍa (`group`); the first chapter of each group carries the `about`.
+Saṃhitās printed without khaṇḍas (Vidyeśvara, Śatarudra, Koṭirudra, Umā, Kailāsa, the Māhātmya) have no `khanda`;
+titles then read "Śatarudra Saṃhitā 20". Vidyeśvara 18–25 name a Sādhyasādhana Khaṇḍa in their colophons; it is not
+used for numbering (the edition numbers the saṃhitā's chapters straight through).
+Leaf ranges for waves 2–9 were estimated from the OCR's colophons (2026-12-09; anchored where the OCR shows a colophon,
+interpolated elsewhere, with one or two leaves to spare). They are approximate: find the colophons. If a chapter runs
+past its range, read on into the next leaves (they are fetched with the next parts); never block for that alone.
+
+Scan pages arrive by themselves: `rolling-fetch.json` makes the runner fetch the leaves of the next 15 unpublished
+parts, four times a day; `r3.py next` hands out a part only when all its leaves are here, and passes the work over
+(`SKIP … wait for their scan pages`) if none is ready.
 
 ## Text (the establish step)
 - Devanagari exactly as printed, letter for letter, including the print's own spellings and anusvāra-for-nasal

@@ -1,0 +1,18 @@
+{
+ "story": "kozma-skorobogatoy-a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 46,
+ "generated": "2026-12-11T09:17:12Z",
+ "status": "clean",
+ "rerolled": [
+  15,
+  38
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

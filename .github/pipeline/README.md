@@ -2,6 +2,11 @@
 
 *Written 2026-09-14, the day this publishing model was proved.*
 
+**What is finished and what is left: read `/STATUS.md` at the repository root.** It is generated from
+the queues, `parts.json`, `DONE` and `BLOCKED` files by `.github/scripts/build_status.py` on every change,
+so it is always current. Status lines in plans, notes, memory or scheduled-task prompts go stale; never
+report status from them (2026-12-09).
+
 Lectorium's texts are prepared by scheduled Claude runs (routines at claude.ai/code) that have
 **this repository attached**, which is what lets them push. The site is GitHub Pages served from
 `main`, so a push to `main` is publication. Each language or work has its own folder here with:
@@ -106,8 +111,40 @@ favour of this model; the repository is the master now.
 
 `HEARTBEAT.md` is the record of the 2026-09-14 smoke test that proved a routine can push.
 
+## Numbers are words (Zev, 2026-12-09) — every work, every language
+
+"When there is a number, we show clearly how to pronounce the number word in that language." A number written
+as figures or number signs (cuneiform wedges, Ethiopic ፫፻, Hebrew letter-numbers, Roman or Greek numerals,
+Devanagari digits, hieroglyphic strokes) keeps its printed form in `t`, but everything the reader HEARS or READS
+ALOUD gives the number word of the text's own language:
+- the pronunciation layer (`say` on the word; the unit's `tr`) carries the number word, never the figure;
+- the word popup shows the figure's value (`num`) and how it is said (`say`), plus `numNote` where the spoken form
+  is reconstructed or uncertain;
+- the voice reads the number word (for a voice that reads the original script, the unit's `say` / the word's
+  `spoken` spell it out in that script).
+Where the language's number word is genuinely unknown (most Hittite numerals), do not invent one: use the reading
+scholars use aloud and say so in `numNote`. Where a figure is not a number at all (the Kalpasūtra's 2 = "say it
+again", Sanskrit ā3 = a drawn-out vowel), give what it stands for. Shared helpers and the check:
+`.github/scripts/numwords.py`; `run3/r3lib.words_checks` refuses a numeral word whose `say` is still a figure.
+
 ## Run 3 — the unusual texts (since 2026-10-12)
 
 A second, separate routine works through `queue-run3.txt` (Hammurabi, Kebra Nagast, Secret History, Mabinogi,
 Cid, Azatiwada, Sumerian King List) with its own tools in `run3/` — see `run3/README.md` and `run3/RUNBOOK.md`.
 It never reads or changes `queue.txt`, and the text pipeline never reads `queue-run3.txt`.
+
+## What comes next (Zev, 2026-12-09)
+
+- **The Rāmāyaṇa** (`ramayana/`, Kumbakonam edition, Nirṇayasāgar Press 1905) is on Run 3 after Afanasyev: one sarga
+  per part, in book order, all seven kāṇḍas (about 650 sargas); pages come by rolling fetch.
+- **The Śiva Purāṇa** goes on past its 63-chapter wave 1 through the whole Purāṇa (waves 2–9, 464 parts; see
+  `shiva-purana/conventions.md`), on Run 4.
+- **The Mahābhārata: not yet.** When the Nights run finishes, it becomes the next long "endless" run on that routine's
+  slot. Edition: a pre-1930 vulgate — the Bombay text (Nīlakaṇṭha's, e.g. Gaṇpat Kṛṣṇājī 1862–63 or a pre-1930
+  reprint) or the Calcutta edition (1834–39); not the Pune critical edition. (The Kumbakonam southern edition of
+  1906–14, by the Rāmāyaṇa's editors, is on archive.org too — a fallback if no vulgate scan is usable.) Pilot first,
+  as always.
+- **The Guru Granth Sahib: after the Mahābhārata** (Zev, 2026-12-09). Much shorter than the Mahābhārata (1,430 angs,
+  about 5,900 shabads; roughly 480 parts), so a finite run. Pilot first: Japji Sahib (angs 1–8). Edition, pronunciation
+  convention, rāga field, voice and the protocol defaults (no page images, scans kept out of the public repo) are in
+  `guru-granth-sahib/plan.md`. Planning only so far; not on any queue file.

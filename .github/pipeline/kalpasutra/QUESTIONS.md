@@ -10,3 +10,57 @@
 - 2026-12-07 · 006: Jacobi's Additions and Corrections emend three readings in this part — §34 payarāireya → payarāirega, §36 tanuya → taṇuya, laṃbhaṃta → laṃbaṃta (and cāmīkara, which the Wellcome copy already prints). Decided meanwhile as in 005: text as printed in the body, corrections reported in the notes (units 24, 43, 51) and glosses. Joins the 005 question: if the corrigenda are to be applied, one establish firing per affected part (re-pin, rebuild).
 - 2026-12-08 · 008: Jacobi's Additions and Corrections emend two readings in this part — §46 aṇuppainnaṃ → aṇupainnaṃ (B aṇupaiṃtaṃ), §50 sassirīyahiṃ → sassirīyāhiṃ. Decided meanwhile as in 005–007: text as printed, corrections reported in the notes and glosses. Joins the 005 question.
 - 2026-12-08 · 009 review: Jacobi's Additions and Corrections add a clause to §13 (p. 36 l. 4: "add icchiya-paḍicchiyam eyaṃ, Devāṇuppiyā! after Devāṇuppiyā!"); the published 003 does not report it. Decided meanwhile: 009 (unit 6) says so where the clause recurs in §54; 003 left untouched (another part, outside this firing's scope). Joins the 005 question on applying the corrigenda. No Additions entry falls in §§52–60 (the p. 50 ones are in §61, next part).
+- 2026-12-09 · 010 draft: the established text (pinned by the establish firing) differed from Jacobi's p. 50 in four places, checked on the page image: §61 niggae → niggao (print clear); first nāṇā-maṇi… → nāṇa (as printed; his Additions and Corrections give nāṇā, reported in the note, as 005–009); ṇhāṇa-maṃḍavaṃsi, ṇhāṇa-pīḍhaṃsi → nhāṇa (plain n as printed; fn 61.5/6 give ṇh as A/B readings; glossary 'nhāṇa snāna 61'). Corrected and re-pinned in this firing (761b8a… then ef316b…). vira (§61) kept as printed (the long mark is not clear; Jacobi's glossary vīra). Jacobi's Additions for p. 50 l. 19 (stray footnote figure) and p. 51 l. 8 (rayaṇa-bhatti, already hyphenated) noted. Joins the 005 question.
+- 2026-12-09 · 010 §61 rā’-īsara: kept as two members 'kings and lords' (printed hyphen, the commentary); Jacobi's glossary (p. 162) takes rāīsara as one word, rājeśvara 'crown prince' — mentioned in the note. If Zev prefers Jacobi's reading, unit 16 l/i and the gloss change.
+- 2026-12-09 · 010 review: the published 008 glossary has bhaddāsaṇa 'splendid seat, throne', against the house rendering 'chair of state' (009, 010). Another part's file, left untouched.
+
+## 2026-12-09 — push session (establish 012–019)
+- Jacobi prints dashes (—) in §§89, 117, 158; hooks.IAST_OK refuses the character, so the readers wrote commas. Decided meanwhile: commas stand; if dashes should show, add "—" to IAST_OK and restore them (logged per part).
+- §129 "samaṇe 3": the figure 3 abbreviates "samaṇe bhagavaṃ Mahāvīre". The drafter of 017 must give its spoken form (numbers rule) — check that numwords/words_checks accept it.
+- Square brackets: conventions.md says "missing in A and C"; in 013 (§§96–98), 015 (§§113, 115), 017 (§123), 019 (§153) Jacobi's footnotes give other meanings. Drafters follow the footnote of each place.
+- 011 review (2026-12-09): Jacobi's glossary gives the absolutive of dal- as dalittā (§§28, 83). 011 now says dalittā; the published 005 has ⟨dalaittā⟩ at §28. Decided meanwhile: follow Jacobi; 005's spoken form should be corrected to dalittā the next time 005 is touched.
+- 011: §76 corrected to Jacobi's cauddasanhaṃ (dental n; his footnote "ṇh E" confirms); the establisher had cauddasaṇhaṃ. Re-pinned ef0f4160a7ae. §78 has cauddasaṇhaṃ as printed.
+- 013 (2026-12-09): §97 "deva-sannivāyā" — the letters on p. 57 are damaged (6 minims after "sa", dot misplaced); Jacobi's glossary (p. 168) enters the word as saṃnivāya (saṃnipāta). Decided meanwhile: text kept as pinned (sannivāyā), the note gives saṃnivāyā as possibly the true reading. If Zev prefers the glossary's spelling, change the established text and re-pin.
+- 013: Jacobi contradicts himself on §98's bracketed sentence — fn 98.12 "not in the Mss." vs Note p. 109 "found only in CE and the Saṃdehaviṣauṣadhi and Kiraṇāvalī". The note quotes both.
+
+## 2026-12-09 — Run 3, draft 018
+- Fast formula: published 016 has `i` "fasting, without water, the fast of the sixth meal"; conventions (016) record "with a fast of the sixth meal, without water". Decided meanwhile: 018 (§147) follows conventions; 016 untouched.
+- Lunar mansions: the pilot says 27 nakṣatras; Jain astronomy also counts 28 (with Abhijit). Decided meanwhile: 018 keeps 27 for consistency with the pilot; worth settling for the whole work.
+- §148 kāle gacchai: kāle read as nominative ("time passes") with a locative reading noted as possible; glossary hedged.
+- 019 (2026-12-09, push session): a draft is in drafts/kalpasutra-019/units.json (45 units, main model, not yet reviewed). Jacobi's abbreviations in §§163–167 (ṇ. a. p. = ṇaṃ arahao purisādāṇīyassa; u. = ukkosiyā; s. h. = saṃpayā hotthā) are split into letters, "." becomes a daṇḍa, the letters get a virāma, and nothing is spoken; the single form "a" is both ya (§153) and the "a." of arahao. Needs a rule in hooks.py (abbreviation sign ०, `say` = the expansion, its own glossary key) before 019 can be glossed and built. Decided meanwhile: left for the next firing.
+
+## 2026-12-10 — Run 3, draft 019
+- Abbreviations (§§163–167): settled by a hooks.py rule (ABBR): each printed group is one word, ण॰अ॰प॰ / उ॰ / स॰ह॰, spoken and glossed as the full words. The reader's word pattern stops at ॰, so the glossary keys each initial; अ is shared with "a" (= ya) and carries both senses. If Zev wants another display (e.g. the words written out), change hooks.ABBR/dev_of and rebuild 019.
+- §165 addhuṭṭha-sayā: rendered 350 ("three and a half hundred", the usual sense of addhuṭṭha), but Jacobi's glossary (p. 131) gives ardhatṛtīya (= 250, also his equivalent for aḍḍhāijja; possibly a slip). Decided meanwhile: 350, the note reports Jacobi's equivalent.
+- §160 Jasevi: read Jase + vi, "Yaśas"; Jacobi's glossary enters Jasọvi n. pr. (one name). Decided meanwhile: "Yaśas", note gives both.
+- Cross-part jāvas: §151 (the dream story, §§3–88 / to §95), §154 (the birth festival, §§97–107) are named in the notes, not restored in `i` (they would be whole parts). The house rule "restore jāva in i" is applied to in-part-sized passages only (§112, §159 restored in full; unit 27's i ~3,300 chars). Decided meanwhile: as stated; Zev may want a size limit written down.
+
+## 2026-12-10 — Run 3, draft 020
+- "com. M. S." in Jacobi's footnotes to §§170–171: taken from his introduction as M = the Bombay manuscript with the Kiraṇāvalī, S = the Sandehaviṣauṣadhi; notes hedge it.
+- Footnote figures at viikkaṃtāiṃ (§169, printed 8, 9 meant?) and bhāriyāe (§171, printed 1, 2 meant?) appear misprinted; notes say so.
+- §§172, 174 'taṃ c’eva savvaṃ … jāva' restored in full in `i` (units 19, 29; 3,569 chars) following 019; the cross-part jāvas (dreams, birth festival, procession) only named. Same open size question as 019.
+
+## 2026-12-10 — Run 3, draft 021
+- §§189–194 "pannaṭṭhiṃ ca": read as sixty-five lakh years (following §187 "paṃcasaṭṭhiṃ lakkhā … evaṃ aggao jāva Seyaṃso tāva daṭṭhavvaṃ"), though Jacobi's footnote to §189 gives A B C H without saya ("sixty-five thousand"). Decided meanwhile: lakh, flagged in the notes.
+- "sesaṃ jahā Malissa / Sīyalassa" and icc’āi(yaṃ) are supplied in `i` from the sections that write the reckoning out (§§186–187, 195), each time said in the note; the same open size question as 019/020 does not arise (short).
+- sāgarovama / paliovama: `i` "ocean-measure" / "pit-measure" (as 001, 018, 020), the notes give sāgaropama / palyopama. Added to the house renderings; Zev may prefer the Sanskrit terms in `i`.
+- The published 001/002 gloss of ūṇiyāe gives "Skt ūnikā"; Jacobi's glossary has ūnita (021 follows Jacobi). Another part's file, left untouched.
+
+## 2026-12-11 — Run 3, draft 023
+- kāle gacchai: conventions.md (from 021) gives `i` "…this is the eightieth year: time is passing", but 018 and 021 published "and of the tenth hundred this is now the eightieth year passing". Decided meanwhile: 023 follows the published wording; conventions.md corrected to match. Zev may prefer the other and republish 018/021/023.
+- vāei / vāeṃti (Sthav. §1): read as vācayati "makes recite, teaches"; Jacobi's glossary (p. 165) derives it from vādayati. Decided meanwhile: vācayati, Jacobi reported in the note and the gloss.
+- Sthav. §3: Jacobi's text lacks the link "therassa ṇaṃ ajja-Ppabhavassa Kaccāyaṇa-sagottassa" before ajja-Sijjaṃbhave, with no variant reported. Decided meanwhile: translated as printed ("The elder's pupil was … Śayyambhava", Prabhava understood), the gap named in the note, nothing supplied in `i`.
+- avaccejjā: Jacobi's glossary prints "āvaccejja āpateya Th. 2" (long ā); reported as printed. Do not reuse the form "apatyeya" (a reviewer slip, caught).
+- The §226 note mentions, hedged, the later tradition that Marudevī was the first to reach liberation; the text itself does not say so.
+
+## 2026-12-11 · kalpasutra-024 (establish) — Jacobi's verse numbers
+Jacobi numbers the Sthavirāvalī's gāthās ‖ 1 ‖ … (continuing through the division). Decided meanwhile: dropped as
+editorial numbering, like the section numbers; the closing || kept. If Zev wants them shown, they could go in a
+note or a block field; nothing in the build uses them.
+
+## 2026-12-12 — Run 3, draft 024
+- Tuṃgiyāyaṇa: conventions.md (023) says the clan name is kept in Prakrit as "Tuṃgiyāyaṇa", but published 023 prints "Tuṅgiyāyana" in `l`/`i`. Decided meanwhile: 024 follows the published 023 form; conventions.md now says so. Zev may prefer the Prakrit spelling, and then 023 and 024 need republishing.
+- Chalue (§6): the commentary (Jacobi's note 6, reading Chulue) takes it as ṣaḍ-ulūka; the correspondence is irregular and Jacobi's glossary gives only "Chaluya n. pr.". Decided meanwhile: `l`/`i` "Chalua", the commentary's interpretation in the note. Same rule applied to Siriḍḍha (śrī + āḍhya or ṛddha?), Vomila, Balissaha, Veṇā, Reṇā and some branch names: Sanskrit form in `i` only where the equivalence is regular and secure.
+- §4 therassa ṇaṃ ajja-Jasabhaddāo printed in the ablative where the chain pattern wants the genitive (§5 has Jasabhaddassa); no variant reported. Decided meanwhile: translated as the chain's genitive sense, the printed case named in the note (like 023's Sijjaṃbhava slip).
+
+- 2026-12-12 (draft 025) · Nasal before a stop in Prakrit names in `l`/`i`: 023–025 write the class nasal (Tuṅgiyāyana, Uḍumbarijjiyā, Nandijja, Campijjiyā, Bambhalijja), but 016's `i` has Jaṃbhiyagāma. Decided meanwhile: class nasal in `l`/`i` for names kept in Prakrit, Jacobi's ṃ in notes and lemmas; 016 left as published. Zev to confirm one rule.

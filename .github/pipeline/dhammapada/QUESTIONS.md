@@ -2,3 +2,33 @@
 
 - 2026-12-06 · Pali voice not chosen; parts publish without audio meanwhile. First sample to try: the Sanskrit solution (Kannada voice, Kannada letters).
 - 2026-12-06 · Script: Devanagari main text with Fausbøll's romanization under it (as the Kalpasūtra and the Gita). Most readers of Pali read it in Roman letters; Zev may prefer the Roman on top.
+
+## 2026-12-09 · dhammapada-003 · v. 40 naṅgarūpamaṃ
+The 1855 print clearly has a tilde-n before g (naṅgarūpamaṃ); the 1900 edition and Fausbøll's own 1855 Latin ("arci
+similem") have nagara- "city, citadel". It looks like a misprint in 1855. Decided meanwhile: the established text keeps
+the letters as printed (edition-of-record rule); the drafter should translate "like a city/citadel" and say in the note
+that the 1855 print has naṅgara-, read as nagara- with the 1900 edition. Zev: keep, or correct the letter to nagarūpamaṃ?
+
+## 2026-12-10 · dhammapada-005 · v. 73 asataṃ bhāvanaṃ
+asataṃ as printed is the regular genitive plural ("esteem among / from the bad"); the traditional reading "unreal,
+undeserved esteem" would strictly need asatiṃ agreeing with bhāvanā. Decided meanwhile: l/i keep the traditional
+"undeserved esteem"; the note gives the genitive reading as equally possible. Zev: keep, or switch to the genitive?
+
+## 2026-12-10 · dhammapada-005 · commentary claims not checkable
+Notes in 004–005 attribute senses to the commentary (v. 72: ñatta 'knowledge or fame', the head = wisdom), worded as
+attributions and marked uncertain. The 1855 commentary excerpts exist only as page images, not text, so the reviewer
+cannot check them. Decided meanwhile: kept as attributions. Zev: extract Fausbøll's 1855 commentary excerpts as text
+so later parts can check such claims?
+
+## 2026-12-11 · dhammapada-007 · v. 97, the riddle verse
+Every word of v. 97 has a surface sense (faithless, ungrateful, house-breaker, who has destroyed his chances, who has
+vomited hope) and an intended one (needs no faith, knows the unmade, has cut the link to rebirth, has left no opening,
+has spat out longing). Decided meanwhile: l keeps the surface sense word for word, i gives the intended sense, and the
+note sets the two side by side (the intended sense attributed to the commentary, unchecked). This departs from the
+usual l/i split, where i is only a smoother l. Zev: keep, or put the intended sense in l as well?
+
+## 2026-12-12 · dhammapada-009 · v. 128 yatthaṭṭhitāṃ
+The 1855 print sets an acute over the a of -ṭhitaṃ in v. 128 (yatthaṭṭhitám); the grammar wants -ṭhitaṃ (acc. sg.,
+object of na-ppasahetha; v. 127 has yatthaṭṭhito) and 1900 has -tthitam. Decided meanwhile: the established text keeps
+the letter as printed (as naṅgarūpamaṃ in 003); the drafter should read -ṭhitaṃ and say so in the note. Zev: keep, or
+correct to yatthaṭṭhitaṃ?

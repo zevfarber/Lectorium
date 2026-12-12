@@ -13,7 +13,7 @@ C = {'kh': 'ख', 'gh': 'घ', 'ch': 'छ', 'jh': 'झ', 'ṭh': 'ठ', 'ḍh': 
      'k': 'क', 'g': 'ग', 'ṅ': 'ङ', 'c': 'च', 'j': 'ज', 'ñ': 'ञ', 'ṭ': 'ट', 'ḍ': 'ड', 'ṇ': 'ण', 't': 'त', 'd': 'द', 'n': 'न',
      'p': 'प', 'b': 'ब', 'm': 'म', 'y': 'य', 'r': 'र', 'l': 'ल', 'v': 'व', 'ś': 'श', 'ṣ': 'ष', 's': 'स', 'h': 'ह'}
 VIRAMA = '्'
-PUNCT = '‘’()[],.;:|!?'
+PUNCT = '‘’“”()[],.;:|!?'
 LETTERS = re.compile(r"[a-zāīūṃṇṭḍṅñśṣ]")
 WORD_DEV = re.compile(r'[ऀ-ॣॱ-ॿ]+')          # the reader's Devanagari word characters
 
@@ -47,7 +47,7 @@ def dev_punct(p):
     return p.replace('||', '॥').replace('|', '।').replace('.', '।').replace(';', '।').replace(':', '।')
 
 def split_punct(tok):
-    m = re.match(r'^([‘’(\[]*)(.*?)([’)\],.;:|!?]*)$', tok)
+    m = re.match(r'^([‘’“(\[]*)(.*?)([’”)\],.;:|!?]*)$', tok)
     lead, core, trail = m.groups()
     if core.startswith('’'):            # an elision mark at the head of a word belongs to the word (’mi)
         pass

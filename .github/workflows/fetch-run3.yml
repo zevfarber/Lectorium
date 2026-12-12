@@ -13,6 +13,10 @@ on:
       - '.github/pipeline/run3/fetch-requests.json'
       - '.github/scripts/fetch_run3.py'
       - '.github/workflows/fetch-run3.yml'
+      - '.github/pipeline/*/rolling-fetch.json'
+  # 2026-12-09: rolling fetches (scan pages a few parts ahead of the run; see fetch_run3.py). An idle run is seconds.
+  schedule:
+    - cron: '53 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:
@@ -42,4 +46,5 @@ jobs:
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           N=$(git diff --cached --name-only | wc -l | tr -d ' ')
           git commit -m "Run 3 sources fetched ($N file(s)) [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
+          # -X theirs: a concurrent run's fetch-log entries lose to ours rather than the whole fetch being lost (2026-12-09)
+          for i in 1 2 3; do (git pull --rebase -X theirs origin main || git rebase --abort) && git push && break; sleep 10; done

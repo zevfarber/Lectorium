@@ -169,9 +169,10 @@ def main():
 
             def _sp(w):
                 v = (w.get("say") or "").strip()
-                if not v and layer == "reading":
+                if not v and layer.startswith("reading"):
                     v = (w.get("reading") or "").strip()
-                    v = v.split(" ", 1)[1] if " " in v else v
+                    if layer == "reading-tail":     # "漢字 Roman": the romanized half
+                        v = v.split(" ", 1)[1] if " " in v else v
                 return v
             spoken = [(j, _sp(w)) for j, w in enumerate(ws)]
             spoken = [(j, w) for j, w in spoken if w]

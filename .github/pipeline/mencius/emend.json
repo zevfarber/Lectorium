@@ -1,11 +1,391 @@
 {
+ "mencius-01": [
+  {
+   "unit": 32,
+   "print": "矢",
+   "read": "矣",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 苗槁矢 'the sprouts wither arrow' in 1A.6; Zhao Qi's SBCK text (KR1h0002) reads 苗槁矣, the final particle. 矢 makes no sense here."
+  }
+ ],
+ "mencius-02": [
+  {
+   "unit": 15,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "1A.7 王之所大欲可知已 'Your Majesty's great desire can be known': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in the Analects); Zhu Xi's gloss on the word, printed 己語助辭 by the same confusion, calls it a particle, and Zhao Qi's SBCK text (KR1h0002) reads 巳 (= 已). 己 'oneself' makes no sense here."
+  },
+  {
+   "unit": 19,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "1A.7 放辟邪侈無不為已 'there is nothing they will not do': the same 己/已 confusion in the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 巳 (= 已). The sense allows only the final particle."
+  }
+ ],
+ "mencius-03": [
+  {
+   "unit": 5,
+   "print": "下今",
+   "read": "今",
+   "why": "A character of Zhu Xi's comment printed as text: the comment before 1B.1's 今王鼓樂 reads 此以下皆孟子之言也 'from here on all is Mencius' speech'; the transcription prints 此以皆孟子之言也 inside the brackets and 下 outside them. Zhao Qi's SBCK text (KR1h0002) has no 下."
+  },
+  {
+   "unit": 11,
+   "print": "場",
+   "read": "湯",
+   "why": "Kanripo's transcription of the Siku copy has 場 for 湯 in 1B.3 (是故湯事葛). Zhu Xi's own comment on the line reads 湯事見後篇, Zhao Qi's SBCK text (KR1h0002) reads 湯, and 場事葛 is not sense."
+  },
+  {
+   "unit": 15,
+   "print": "詩",
+   "read": "請",
+   "why": "Kanripo's transcription of the Siku copy has 王詩大之 for 王請大之 in 1B.3, answering 王請無好小勇 at the head of the same speech. Zhao Qi's SBCK text (KR1h0002) reads 請; 詩 makes no sense (the next unit opens 詩云)."
+  }
+ ],
+ "mencius-04": [
+  {
+   "unit": 0,
+   "print": "己",
+   "read": "已",
+   "why": "1B.5 毁諸已乎 'destroy it, or stop?': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in the Analects); Zhu Xi's comment paraphrases 王問當毁之乎且止乎, and Zhao Qi's SBCK text (KR1h0002) reads 已, glossed 巳止也. The sense allows only 已."
+  },
+  {
+   "unit": 6,
+   "print": "己",
+   "read": "已",
+   "why": "1B.6 王曰已之 'dismiss him': the Kanripo Siku transcription prints 己 (Zhu Xi's gloss on the word is printed 己罷去也 by the same confusion); Zhao Qi's SBCK text (KR1h0002) reads 已之, glossed 去之也. The sense allows only 已."
+  }
+ ],
+ "mencius-07": [
+  {
+   "unit": 6,
+   "print": "男",
+   "read": "勇",
+   "count": 1,
+   "why": "2A.2 子好勇乎 'do you love courage?': Kanripo's transcription of the Siku copy has 男 (the two characters share their lower part). Zhao Qi's SBCK text (KR1h0002) reads 子好勇乎, and the whole speech is about 大勇 'great courage'; 子好男乎 makes no sense."
+  },
+  {
+   "unit": 34,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "2A.4 禍福無不自己求之者 'there is no calamity or blessing not sought by oneself': the 己/已 confusion of the earlier emendations, here 已 for 己 (as 2A.7 in mencius-08). The slip is shared by the commentaries as transcribed: Zhu Xi's comment prints 福之自已求者 and 禍之自已求者, Zhao Qi's SBCK text (KR1h0002) prints 自已求之者 and his comment 禍福由已不專在天 — Zhao's transcription writes 已/巳 for 己 throughout this chapter (以惡聲加巳, 非已所好之君) — so no witness decides; 已 'already, to stop' gives no sense, only 己 'oneself' does."
+  },
+  {
+   "unit": 35,
+   "print": "水",
+   "read": "永",
+   "count": 1,
+   "why": "2A.4 quoting Odes 文王 永言配命: Kanripo's transcription of the Siku copy has 水. Zhu Xi's own comment on the line glosses 永長也, the same transcription prints the quotation correctly where Mencius repeats it in 4A.4, and Zhao Qi's SBCK text (KR1h0002) reads 永言配命; 水言 is not sense."
+  }
+ ],
+ "mencius-08": [
+  {
+   "unit": 17,
+   "print": "正已而後發發而不中不怨勝已",
+   "read": "正己而後發發而不中不怨勝己",
+   "why": "2A.7 射者正己而後發…不怨勝己者 'the archer sets himself straight … does not resent those who beat him': the Kanripo Siku transcription prints 已 for 己 twice (the copy confuses 己/已/巳, as in the Analects, 1A.7, 1B.5–6 and 2A.4), while the same line prints 求諸己 and 而已 correctly; Zhu Xi's comment on the line, 為仁由己, turns on 己. Neither witness prints 己 in these two places: Zhao Qi's SBCK text (KR1h0002) writes 已 for 己 throughout the passage (正已, 勝已, 求諸已, 舍已), so it does not decide. The correction rests on sense alone, and the sense allows only 己 'oneself'. One entry covers both characters because the build allows one note-opening per unit (as analects-06)."
+  },
+  {
+   "unit": 22,
+   "print": "詩",
+   "read": "諸",
+   "why": "Kanripo's transcription of the Siku copy has 取詩人以為善 in 2A.8; Zhao Qi's SBCK text (KR1h0002) reads 取諸人以為善, which repeats 取於人以為善 of Shun's praise just above with 諸 (= 之於) for 於. 取詩人 'take the poets' is not sense."
+  }
+ ],
+ "mencius-09": [
+  {
+   "unit": 8,
+   "print": "朱",
+   "read": "未",
+   "count": 1,
+   "why": "2B.2 丒見王之敬子也，未見所以敬王也 'I have seen the King respect you; I have not seen how you respect the King': Kanripo's transcription of the Siku copy prints 朱見 ('red see'), which is not sense; Zhao Qi's SBCK text (KR1h0002) reads 未見, the negative that answers the preceding 見."
+  }
+ ],
+ "mencius-10": [
+  {
+   "unit": 16,
+   "print": "使已為政不用則亦己矣",
+   "read": "使己為政不用則亦已矣",
+   "count": 1,
+   "why": "2B.10 季孫曰異哉子叔疑使己為政不用則亦已矣 'he had himself conduct the government; not used, that should have been the end of it': in the Kanripo Siku transcription 己 'oneself' and 已 'to stop' have changed places (the copy confuses 己/已/巳 throughout, as in 1A.7, 1B.5–6, 2A.4 and 2A.7). Neither witness prints the pair rightly: Zhao Qi's SBCK text (KR1h0002) reads 使已為政…則亦巳矣, with 已 in the first place and 巳 (a graphic form of 已) in the second, so it cannot decide; but his paraphrase 使我為政不用則亦自止矣 reads 己 then 已. The sense allows only 己 in the first place and only 已 in the second. One span entry, because the build allows one note-opening per unit."
+  },
+  {
+   "unit": 18,
+   "print": "書",
+   "read": "晝",
+   "count": 1,
+   "why": "2B.11 孟子去齊宿於晝: Kanripo's transcription of the Siku copy has 宿於書. Zhu Xi's own comment on the word reads 晝如字 (and 晝齊西南近邑也), Zhao Qi's SBCK text (KR1h0002) reads 宿於晝, and the same transcription prints 出晝 three times in 2B.12; 宿於書 is not sense."
+  }
+ ],
+ "mencius-11": [
+  {
+   "unit": 16,
+   "print": "枝",
+   "read": "校",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 貢者枝數歲之中 in 3A.3; Zhao Qi's SBCK text (KR1h0002) reads 校, and his comment repeats 校數歲以為常 'compares several years to make the fixed amount'. 枝 'branch' makes no sense; 校 jiào 'to compare, reckon' differs from it in one component."
+  }
+ ],
+ "mencius-12": [
+  {
+   "unit": 0,
+   "print": "塵",
+   "read": "廛",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 願受一塵而為氓 'receive one dust' in 3A.4; Zhu Xi's own comment on the line glosses the word as 廛 (廛民所居也 'a 廛 is where the people live'), and Zhao Qi's SBCK text (KR1h0002) reads 一廛, glossed 廛居也. The two characters look much alike (the same top, the same 土 below); 塵 'dust' makes no sense here."
+  },
+  {
+   "unit": 12,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "3A.4 不可尚已 'nothing can be added': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in 1A.7, 1B.5–6, 2A.4 and 2A.7); Zhu Xi's gloss 尚加也 'to add to' leaves the final particle as the only sense, and Zhao Qi's SBCK text (KR1h0002) reads 尚已."
+  }
+ ],
+ "mencius-13": [
+  {
+   "unit": 4,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "3B.1 枉己者未有能直人者也 'of those who bend themselves, none has been able to straighten others': the Kanripo Siku transcription prints 枉已 (the 己/已 confusion of 1A.7, 1B.5–6, 2A.4, 2A.7 and 2B.10). The witnesses share the slip: Zhao Qi's SBCK text (KR1h0002) also prints 枉已, and Zhu Xi's comments as transcribed print 屈已 (on the chapter's opening) and, quoting Yang Shi, 枉已. But Zhao Qi's comment on the line reads 己自枉曲何能正人 'if one is crooked oneself, how can one set others right?', and the saying sets bending oneself against straightening others; 已 'already, to stop' gives no sense, only 己 'oneself' does."
+  }
+ ],
+ "mencius-14": [
+  {
+   "unit": 4,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "3B.5 取其殘而已矣 'took their cruel ones, and that is all': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in 1A.7, 1B.5–6, 2A.4, 2A.7 and 3A.4); 而已矣 is the closing particle, and Zhao Qi's SBCK text (KR1h0002) reads 而巳矣, 巳 being the printers' form of 已. 己 'oneself' makes no sense here."
+  },
+  {
+   "unit": 7,
+   "print": "搏",
+   "read": "傅",
+   "count": 1,
+   "why": "3B.6 則使齊人傅諸 'would he have a man of Qi tutor him?': Kanripo's transcription of the Siku copy prints 搏 'to strike' (扌 for 亻, the rest of the character the same). The same lemma prints 傅 three times in the lines that follow (使楚人傅諸, 使齊人傅之, 一齊人傅之), Zhu Xi's comment glosses the word as 'to teach', and Zhao Qi's SBCK text (KR1h0002) reads 使齊人傅諸. 搏 makes no sense here."
+  },
+  {
+   "unit": 12,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "3B.7 君子之所養可知已矣 'what the gentleman nurtures can be known': the same 己/已 confusion in the Kanripo Siku transcription; 已矣 is the pair of final particles, and Zhao Qi's SBCK text (KR1h0002) reads 可知巳矣 (巳 = 已). 己 'oneself' makes no sense here."
+  },
+  {
+   "unit": 15,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "3B.8 如知其非義斯速已矣 'if one knows it is not right, then stop at once': the same 己/已 confusion in the Kanripo Siku transcription; the verb 已 'to stop' answers 然後已 in the line before, and Zhao Qi's SBCK text (KR1h0002) reads 斯速巳矣 (巳 = 已). 己 'oneself' makes no sense here."
+  }
+ ],
+ "mencius-15": [
+  {
+   "unit": 16,
+   "print": "百",
+   "read": "伯",
+   "count": 1,
+   "why": "3B.10 所食之粟伯夷之所樹與 'the grain he eats — was it what Boyi planted?': Kanripo's transcription of the Siku copy prints 百夷 'a hundred Yi', which is not sense. The same sentence prints 伯夷之所築與 two clauses before, Zhu Xi's comment at the end of the chapter speaks of 伯夷之所為, and Zhao Qi's SBCK text (KR1h0002) reads 伯夷 in both places."
+  },
+  {
+   "unit": 18,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "3B.10 己頻顣曰 'he himself frowned and said': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout, as in 1A.7, 1B.5–6, 2A.4, 2A.7, 2B.10 and 3A.4). Zhu Xi's own comment glosses the word as Zhongzi himself, printed 已仲子也 by the same confusion; Zhao Qi's SBCK text (KR1h0002) prints 巳, but his comment reads 己仲子也. 已 'to stop' gives no sense; 己 sets Zhongzi against his brother, who took the gift."
+  }
+ ],
+ "mencius-16": [
+  {
+   "unit": 14,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4A.2 二者皆法堯舜而已矣 'in both, model oneself on Yao and Shun, and that is all': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in 1A.7, 1B.5–6, 2A.4, 2A.7, 2B.10, 3A.4, 3B.1, 3B.5, 3B.7–8 and 3B.10); Zhao Qi's SBCK text (KR1h0002) reads 而巳矣 (巳 = 已). 己 'oneself' makes no sense before 矣."
+  },
+  {
+   "unit": 15,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4A.2 孔子曰道二仁與不仁而已矣: the same 己/已 confusion in the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 而巳矣. The sense allows only the final particle."
+  },
+  {
+   "unit": 22,
+   "print": "友",
+   "read": "反",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 愛人不親友其仁 in 4A.4, against the parallel 反其智 … 反其敬 in the same sentence. Zhu Xi's own comment on the line reads 反求諸己, and his comment on the next line sums up 反其仁反其智反其敬, and Zhao Qi's SBCK text (KR1h0002) reads 愛人不親反其仁. 友 and 反 look much alike; 友其仁 gives no sense here."
+  },
+  {
+   "unit": 36,
+   "print": "可失",
+   "read": "夫",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 可失人必自侮 in 4A.8, which gives no sense. Zhu Xi's own comment on the line marks 夫音扶, which shows his text had the particle 夫 here, and Zhao Qi's SBCK text (KR1h0002) reads 夫人必自侮然後人侮之. The 可 seems to have strayed out of Zhu Xi's comment just before, which the transcription prints 此類見 where the commentary as usually printed has 此類可見; 失 is 夫 misread."
+  }
+ ],
+ "mencius-17": [
+  {
+   "unit": 38,
+   "print": "己",
+   "read": "已",
+   "count": 2,
+   "why": "4A.27 生則惡可已也惡可已則不知足之蹈之手之舞之 'growing, how can it be stopped? since it cannot be stopped…': the Kanripo Siku transcription prints 己 both times (the copy confuses 己/已/巳 throughout, as in 1A.7, 2A.4, 3B.10 and 4A.2); Zhao Qi's SBCK text (KR1h0002) reads 惡可已 both times and his comment paraphrases 安可巳也. 己 'oneself' makes no sense after 惡可."
+  },
+  {
+   "unit": 39,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "4A.28 視天下悅而歸己猶草芥也 'looking on the world pleased and turning to him as on straw': the Kanripo Siku transcription prints 已 for 己 (the same confusion), though the same sentence prints 而將歸己 a few words before; Zhu Xi's own comment, printed 視天下之歸已 by the same confusion, means 'the world's turning to him'. Zhao Qi's SBCK text (KR1h0002) prints 已 both times, but his comment reads 天下將歸己. 已 'already, to stop' gives no sense after 歸."
+  }
+ ],
+ "mencius-18": [
+  {
+   "unit": 19,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4B.10 仲尼不為已甚者 'Zhongni did not do things to excess': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in 4A.27–28); Zhu Xi's gloss on the word, printed 己猶太也 by the same confusion, takes it as 'too, over-', and Zhao Qi's SBCK text (KR1h0002) reads 不爲已甚, his comment 不欲其已甚. 己 'oneself' gives no sense before 甚."
+  },
+  {
+   "unit": 43,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "4B.24 思天下惟羿為愈己 'thought that in the world only Yi was better than himself': the Kanripo Siku transcription prints 已 for 己 (the same 己/已/巳 confusion). Zhao Qi's SBCK text (KR1h0002) also prints 已, but that print confuses the pair as well (歸已 for 歸己 in 4A.28, where Zhao's own comment has 歸己; and in his comments on this half-book 養已 4B.7, 及已 4B.9, 巳得 and 若巳所自有 4B.14, all for 己), so its 已 is no evidence against 己; Zhu Xi glosses 愈猶勝也 'to surpass', which wants an object. Corrected by sense, as the precedent for this pair allows."
+  },
+  {
+   "unit": 44,
+   "print": "允矣夫問其僕曰追我者誰也其僕曰庾公之斯也曰吾生矣其僕曰庾公之斯衛之善射者也夫子曰吾生何謂也曰庾公之斯學射於尹公之他尹公之他學射於我夫尹公之他端人也其取友必端笑",
+   "read": "死矣夫問其僕曰追我者誰也其僕曰庾公之斯也曰吾生矣其僕曰庾公之斯衛之善射者也夫子曰吾生何謂也曰庾公之斯學射於尹公之他尹公之他學射於我夫尹公之他端人也其取友必端矣",
+   "count": 1,
+   "why": "4B.24, two single-character slips in one unit, entered as one span because the build requires the unit's note to open with each correction: 吾允矣夫 for 吾死矣夫 'I am a dead man!' and 其取友必端笑 for 其取友必端矣 'the friends he chooses are surely upright'. Zhu Xi's own comment on the passage marks 矣夫 as a final particle (矣夫…並音扶), which suits 死矣夫 and not 允 'truly', and paraphrases 知其取友必正; Zhao Qi's SBCK text (KR1h0002) reads 吾死矣夫 and 其取友必端矣. 允/死 and 笑/矣 are look-alike misreadings; 允 'truly' and 笑 'to laugh' give no sense."
+  }
+ ],
+ "mencius-19": [
+  {
+   "unit": 2,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4B.26 天下之言性也則故而已矣 'the world's talk of nature is of what is already so, and that is all': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout, as in 4A.27–28 and 4B.10); Zhao Qi's SBCK text (KR1h0002) reads 而巳矣 (巳, his form of 已). 己 'oneself' gives no sense before 矣."
+  },
+  {
+   "unit": 13,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4B.28 此亦妄人也已矣 'this is after all a reckless man, and that is all': the same 己/已 confusion in the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 也巳矣. The sense allows only the final particle."
+  },
+  {
+   "unit": 14,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4B.28 憂之如何如舜而已矣 'to be like Shun, and that is all': the same 己/已 confusion in the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 而巳矣. 己 'oneself' gives no sense before 矣."
+  },
+  {
+   "unit": 26,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "4B.30 是則章子已矣 'this, then, is all there is to Master Zhang': the same 己/已 confusion in the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 章子巳矣, and his comment paraphrases 是章子之行巳矣. 己 'oneself' gives no sense before 矣."
+  }
+ ],
+ "mencius-20": [
+  {
+   "unit": 7,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "5A.2 不識舜不知象之將殺己與 'did Shun not know that Xiang meant to kill him?': the Kanripo Siku transcription prints 已 for 己 (the same 己/已/巳 confusion). Zhao Qi's SBCK text (KR1h0002) also prints 已, but his comment paraphrases 不知象之將殺之與, with 之 'him' as the object, and in the next comment prints 象惡已 for 象惡己 'Xiang hated him' (and 解巳之憂 for 解己之憂 in 5A.1), so his print's 已 is no evidence against 己; Zhu Xi's own comment prints 舜非不知其將殺已 by the same confusion. 已 'already' gives no sense after 將 'about to'. Corrected by sense, as for 4B.24 (mencius-18)."
+  },
+  {
+   "unit": 10,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "5A.3 仁人之於弟也…親愛之而已矣 'he holds him dear and loves him, and that is all': the Kanripo Siku transcription prints 己 (the same 己/已/巳 confusion); Zhao Qi's SBCK text (KR1h0002) reads 而巳矣, and his comment 親愛之而巳. 己 'oneself' gives no sense before 矣."
+  }
+ ],
+ "mencius-21": [
+  {
+   "unit": 0,
+   "print": "客",
+   "read": "容",
+   "count": 1,
+   "why": "5A.4 舜見瞽瞍其容有蹙 'Shun, seeing the Blind Man, had a troubled look on his face': the Kanripo Siku transcription prints the like-shaped 客 'guest', which gives no sense in the story; Zhao Qi's SBCK text (KR1h0002) reads 其容有蹙 and his comment paraphrases 其容有蹙踖不自安也."
+  },
+  {
+   "unit": 7,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "5A.5 以行與事示之而已矣 'showed it by conduct and affairs, and that is all': the 己/已 confusion of the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 而已矣. 己 'oneself' gives no sense before 矣."
+  },
+  {
+   "unit": 8,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "5A.5, the same sentence repeated (故曰天不言以行與事示之而已矣): the same 己/已 confusion of the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 而已矣."
+  },
+  {
+   "unit": 16,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "5A.6 以聽伊尹之訓己也 'so as to heed Yi Yin's instructing him': the 己/已 confusion of the Kanripo Siku transcription, corrected by sense (the received reading; 已 'finished' before 也 gives no clear sense). Zhao Qi's SBCK text (KR1h0002) also prints 已, but his print confuses the pair throughout (his comments write 不汚已 in 5A.7 and 接待已 in 5B.4 for 己), and his paraphrase 以聽伊尹之敎訓已 is the same ambiguous graph."
+  }
+ ],
+ "mencius-22": [
+  {
+   "unit": 5,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "5A.7 若己推而内之溝中 'as if he himself had pushed them into a ditch': the 己/已 confusion of the Kanripo Siku transcription, corrected by sense. Zhao Qi's SBCK text (KR1h0002) also prints 已, but his comment paraphrases 如己推排內之溝壑中 with 己; 已 'already' gives no sense."
+  },
+  {
+   "unit": 6,
+   "print": "枉已",
+   "read": "枉己",
+   "count": 1,
+   "why": "5A.7 吾未聞枉己而正人者也 'I have never heard of one who bends himself and sets others straight': the 己/已 confusion of the Kanripo Siku transcription (Zhu Xi's comment prints 枉已 by the same confusion); 枉己 answers 辱己 in the next clause, and Zhao Qi's SBCK text (KR1h0002) reads 枉己, as does his comment. The print string includes 枉 because the unit's final 而已矣 is right."
+  }
+ ],
+ "mencius-23": [
+  {
+   "unit": 1,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "5B.1 若己推而内之溝中 'as if he himself had pushed them into a ditch' (the words of 5A.7 again): the 己/已 confusion of the Kanripo Siku transcription; Zhao Qi's SBCK text (KR1h0002) reads 如己推, with 己. 已 'already' gives no sense."
+  }
+ ],
+ "mencius-24": [
+  {
+   "unit": 16,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "5B.6 使己僕僕爾亟拜也 'made him(self) bob wearily, bowing again and again': the 己/已 confusion of the transcription; 已 'already' gives no sense here. Zhao Qi's print also has 已 (his paraphrase 鼎肉使已數拜), but that print confuses the pair throughout (his comment on 5B.4 writes 接待已 for 己)."
+  }
+ ],
  "mencius-25": [
   {
    "unit": 0,
    "print": "把柳",
    "read": "杞柳",
    "count": 2,
-   "why": "Kanripo's transcription of the Siku copy has 把 for 杞 in 6A.1 (four times; the third occurrence already reads 杞). Zhao Qi's SBCK text (KR1h0002) and every printing read 杞柳 'willow'; 把柳 is not a word."
+   "why": "Kanripo's transcription of the Siku copy has 把 for 杞 in 6A.1 (four times, twice in this unit and twice in the next; the fourth mention, 戕賊杞柳 in the next unit, already reads 杞, and Zhu Xi's comment has the same slip, 把柳柜柳). Zhao Qi's SBCK text (KR1h0002) and every printing read 杞柳 'willow'; 把柳 is not a word."
   },
   {
    "unit": 1,
@@ -13,6 +393,116 @@
    "read": "杞柳",
    "count": 2,
    "why": "as unit 0"
+  },
+  {
+   "unit": 4,
+   "print": "摶",
+   "read": "搏",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 摶 'to roll into a ball' in 6A.2 今夫水搏而躍之. Zhao Qi's SBCK text (KR1h0002) reads 搏 'to strike', and Zhu Xi's own comment marks the word 搏補各反 (its gloss 摶擊也 is printed with the same slip)."
+  },
+  {
+   "unit": 16,
+   "print": "左",
+   "read": "在",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 斯須之敬左鄉人 in 6A.5. Zhao Qi's SBCK text (KR1h0002) reads 在鄉人, matching 庸敬在兄 just before it, and Zhu Xi's comment reads 鄉人在賓客之位也; 左 'left' makes no sense."
+  }
+ ],
+ "mencius-27": [
+  {
+   "unit": 16,
+   "print": "犬",
+   "read": "大",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 養其犬者為大人 'he who nourishes his dog is a great man' in 6A.14, against 養其小者為小人 just before it. Zhao Qi's SBCK text (KR1h0002) reads 養其大者, and Zhu Xi's comment answers it (貴而大者心志也)."
+  },
+  {
+   "unit": 28,
+   "print": "梁",
+   "read": "粱",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 膏梁 'fat and bridge' in 6A.17. Zhao Qi's SBCK text (KR1h0002) reads 膏粱, and Zhu Xi's own gloss on the line reads 粱美榖 'fine grain'. 梁 is sometimes written for 粱 in old texts, but with Zhu Xi's gloss on this very line reading 粱, the 梁 is taken as the transcription's slip, not a graphic form of the edition."
+  }
+ ],
+ "mencius-28": [
+  {
+   "unit": 17,
+   "print": "已",
+   "read": "己",
+   "count": 2,
+   "why": "6B.3 則己談笑而道之 … 則己垂涕泣而道之 'he himself will tell of it laughing … weeping': the Kanripo Siku transcription prints 已 twice (the copy confuses 己/已/巳 throughout); Zhao Qi's SBCK text (KR1h0002) has 已 and 巳 by the same confusion of his print. 已 'already' gives no sense; emended by sense to 己."
+  }
+ ],
+ "mencius-29": [
+  {
+   "unit": 10,
+   "print": "把梁",
+   "read": "杞梁",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 華周把梁之妻 in 6B.6, 把 for 杞 as in 把柳 for 杞柳 (6A.1); Zhu Xi's comment as transcribed has the same slip (華周把梁二人). Zhao Qi's SBCK text (KR1h0002) reads 𣏌梁 (a form of 杞梁), Qi Liang, the minister of Qi whose wife wailed for him; 把梁 is not a name."
+  },
+  {
+   "unit": 13,
+   "print": "人其疆上地",
+   "read": "入其疆土地",
+   "count": 1,
+   "why": "Kanripo's transcription of the Siku copy has 秋省斂而助不給人其疆上地辟 in 6B.7, 人 for 入 and 上 for 土; the same words stand correctly a line later (入其疆土地荒蕪), and Zhao Qi's SBCK text (KR1h0002) reads 入其疆土地辟. One span covers both slips, because the build allows one 'The print has…' opening per unit (as mencius-18 unit 44)."
+  }
+ ],
+ "mencius-31": [
+  {
+   "unit": 22,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "7A.9 故士得己焉 'so the man of service keeps hold of himself': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout); Zhu Xi's comment on the line, printed 得已言不失已也 by the same confusion, explains it as 'not losing himself'; Zhao Qi's SBCK text (KR1h0002) has 巳 by the confusion of his print, and his comment 得巳之本性 'keeps his own nature' reads it as 己. 已 'already' gives no sense; emended by sense to 己."
+  },
+  {
+   "unit": 43,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "7A.19 正己而物正者也 'set themselves right and things are set right': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout); Zhao Qi's SBCK text (KR1h0002) reads 正己, and his comment 正己物正 too. 已 'already' gives no sense; emended by sense to 己."
+  },
+  {
+   "unit": 53,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "7A.22 則仁人以為己歸矣 'humane men take him as where they themselves go home to': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout); Zhu Xi's comment, printed 已歸謂已之所歸 by the same confusion, glosses it as 'where one oneself goes home to'; Zhao Qi's SBCK text (KR1h0002) reads 以爲己歸. 已 'already' gives no sense; emended by sense to 己."
+  }
+ ],
+ "mencius-32": [
+  {
+   "unit": 12,
+   "print": "三分",
+   "read": "三公",
+   "count": 1,
+   "why": "7A.28 柳下惠不以三公易其介 'Liuxia Hui would not trade his firmness for the Three Excellencies': the Kanripo Siku transcription prints 三分, which gives no sense ('three parts' traded for one's firmness); Zhao Qi's SBCK text (KR1h0002) reads 三公, and his comment 不以三公榮位易其大量 too. A slip of the copy (分 for 公); emended to 三公."
+  },
+  {
+   "unit": 41,
+   "print": "己",
+   "read": "已",
+   "count": 1,
+   "why": "7A.39 雖加一日愈於已 'even adding one day is better than stopping': the Kanripo Siku transcription prints 己 (the copy confuses 己/已/巳 throughout); Zhu Xi's comment 雖止得加一日猶勝不加 reads 'stopping', as with Gongsun Chou's 愈於已 earlier in the chapter (已猶止也); Zhao Qi's SBCK text (KR1h0002) has 巳 by the confusion of his print, and his comment 加益一日則愈於止 reads it as 'stopping'. 己 'oneself' gives no sense; emended by sense to 已."
+  }
+ ],
+ "mencius-33": [
+  {
+   "unit": 12,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "7B.4 各欲正己也 'each wanted him to set them right': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout); Zhu Xi's comment, printed 皆欲仁者來正已之國也 by the same confusion, glosses it as 'come and set right their own state'; Zhao Qi's SBCK text (KR1h0002) has 已 by the same confusion of his print, and his comment 各欲令武王來征己之國 reads it as 己. 已 'already' gives no sense; emended by sense to 己."
+  },
+  {
+   "unit": 51,
+   "print": "已",
+   "read": "己",
+   "count": 1,
+   "why": "7B.25 有諸己之謂信 'having it in oneself is called true': the Kanripo Siku transcription prints 已 (the copy confuses 己/已/巳 throughout); Zhu Xi's comment on the chapter writes 有諸己 (其有諸己者或未實也), and so does Master Cheng, quoted there; Zhao Qi's SBCK text (KR1h0002) reads 有諸己, and his comment 有之於己 too. 已 'already' gives no sense; emended by sense to 己."
   }
  ]
 }

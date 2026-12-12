@@ -1,0 +1,25 @@
+{
+ "story": "raziel-217",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 9,
+ "generated": "2026-12-09T20:40:38Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.667,
+   "cpc": 0.0663,
+   "heard": "וממעט לבוש את יראה אחורה על המים.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "וּמְמַעֵט לְבֹשֶׁת יָרֵחַ אוֹרָהּ עַל הַמַּיִם."
+  }
+ ],
+ "residuePct": 11.11
+}

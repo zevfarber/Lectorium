@@ -1,0 +1,515 @@
+{
+ "id": "enuma-elish-03",
+ "tablet": "I",
+ "copies": {
+  "KAR 117": "kar1-ebeling1919.pdf PDF page 203 (VAT 9677, reverse end; turned 90°)",
+  "King ii 10–11": "king1902-vol2.pdf PDF pages 39 and 41 (46803, reverse, Plates X–XI; the scribe writes some couplets on one line)",
+  "King ii 12–13": "king1902-vol2.pdf PDF pages 43 and 45 (82-9-18, 6879, reverse, Plates XII–XIII)",
+  "KAR 118": "kar1-ebeling1919.pdf PDF page 204 (VAT 9668, reverse = Tablet I 132–158; turned 90°)",
+  "CT 13, 3": "ct13-1901-a.pdf PDF page 17 (No. 93,015 reverse = Tablet I 143–161, lower copy on Plate 3)"
+ },
+ "lines": [
+  {
+   "ln": 103,
+   "t": "la-biš me-lam-me eš-rit ilāni ša-ḳiš it-bur",
+   "mss": "VAT 9677; VAT 9873",
+   "copy": "KAR 117",
+   "king": "",
+   "lost": false,
+   "note": "King's line 83 ([ . . . -r]a) cannot be matched by content."
+  },
+  {
+   "ln": 104,
+   "t": "[ ]-ḫa-a-ti ḫa-maṭ-si-na e-li-šu kam-ra",
+   "mss": "BM 46803; VAT 9873",
+   "copy": "King ii 10–11",
+   "king": "[ . . . -a]m-ra",
+   "lost": false,
+   "note": "Matched with King's line 84."
+  },
+  {
+   "ln": 105,
+   "t": ". . . . . . ma šârê irbitti u-al-lid {ilu}A-num",
+   "mss": "BM 46803; VAT 9873",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ] {ilu}A-num",
+   "lost": false,
+   "note": "King's line 85."
+  },
+  {
+   "ln": 106,
+   "t": ". . . . . . la a-ma-a-ri-ši mil-li",
+   "mss": "BM 46803; VAT 9873",
+   "copy": "King ii 10–11",
+   "king": "[ . . . mu-tir gi]-mil-li",
+   "lost": false,
+   "note": "King's line 86 (King restores mu-tir gi-)."
+  },
+  {
+   "ln": 107,
+   "t": ". . . . . . a-ga-am-ma i-dal-laḫ {ilat}Ti-amat",
+   "mss": "BM 46803; VAT 9873; VAT 10346",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ]-ga-am-ma i-dal-laḫ {ilu}Ti-amat",
+   "lost": false,
+   "note": "King's line 88 (his 87 is a wholly lost line that Langdon does not count). Langdon prints the a of a-ga in italics."
+  },
+  {
+   "ln": 108,
+   "t": ". . . . . . -mi-i du-ul-li",
+   "mss": "BM 46803; VAT 9873; VAT 10346",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ] i-du-ul-[li]",
+   "lost": false,
+   "note": "King's line 89."
+  },
+  {
+   "ln": 109,
+   "t": ". . . . . . da-a-ri-šam",
+   "mss": "BM 46803; VAT 9873; VAT 10346",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ] da-a-ri-šam",
+   "lost": false,
+   "note": "King's line 90."
+  },
+  {
+   "ln": 110,
+   "t": "li-mut-tum",
+   "mss": "BM 46803; VAT 9873; VAT 10346",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ] li-mut-tum",
+   "lost": false,
+   "note": "Langdon leaves the first part of the line blank (lost). King's line 91."
+  },
+  {
+   "ln": 111,
+   "t": ". . . . . . tur-ṣa iz-zak-kar",
+   "mss": "BM 46803; VAT 9873; VAT 10346",
+   "copy": "King ii 10–11",
+   "king": "[ . . . ] tur-ṣa iz-zak-kar",
+   "lost": false,
+   "note": "King's line 92."
+  },
+  {
+   "ln": 112,
+   "t": "[Apsa-am ḫar-]ma-ki i-na-ru-ma",
+   "mss": "BM 46803; 82-9-18, 6879; VAT 10346",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] [ . . ]-ba-ki i-na-ru-ma",
+   "lost": false,
+   "note": "King's line 93; from here King's number = Langdon's − 19 to line 161. The opening is Langdon's restoration."
+  },
+  {
+   "ln": 113,
+   "t": "[mar-ṣi-iš tab-b]a-ki-ma ḳa-li-iš tu-uš-ba",
+   "mss": "BM 46803; 82-9-18, 6879; VAT 10346",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ]-ki-ma ḳa-li-iš uš-bu",
+   "lost": false,
+   "note": "King reads uš-bu where Langdon reads tu-uš-ba."
+  },
+  {
+   "ln": 114,
+   "t": ". . . . . . ša pu-luḫ-tum",
+   "mss": "BM 46803; 82-9-18, 6879; VAT 10346",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] ša pu-luḫ-tum",
+   "lost": false,
+   "note": "Langdon prints ša in italics."
+  },
+  {
+   "ln": 115,
+   "t": "[a-di nu-te-ru gi-mil-la-šu] ul ni-ṣa-al-lal ni-i-ni",
+   "mss": "BM 46803; 82-9-18, 6879; VAT 10346",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] ul ni-ṣa-al-lal ni-i-ni",
+   "lost": false,
+   "note": "The opening is Langdon's restoration."
+  },
+  {
+   "ln": 116,
+   "t": "[in-na-nu im-ma-ḫaṣ-ṣu] Ap-su-ú ḫar-ma-ki",
+   "mss": "BM 46803; 82-9-18, 6879; VAT 10346",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] Ap-su-u ḫar-ba-[ . . ]",
+   "lost": false,
+   "note": "King reads ḫar-ba- where Langdon reads ḫar-ma-ki."
+  },
+  {
+   "ln": 117,
+   "t": "ù {ilu}Mu-um-mu ša ik-ka-mu-ú la e-diš aš-ba-a-ti",
+   "mss": "BM 46803; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ]-šu u {ilu}Mu-um-mu ša ik-ka-mu-u ina su-[ . . ]",
+   "lost": false,
+   "note": "King reads ina su-[ . . ] where Langdon reads la e-diš aš-ba-a-ti."
+  },
+  {
+   "ln": 118,
+   "t": "[ur-ru]-ḫi-iš ta-du-ul-li",
+   "mss": "BM 46803; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ]-ḫi-iš ta-du-ul-l[i]",
+   "lost": false
+  },
+  {
+   "ln": 119,
+   "t": "[nu-ta-ar gi-mil-la-šu-nu] i ni-iṣ-lal ni-i-ni",
+   "mss": "BM 46803; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] i ni-iṣ-lal ni-i-[ni]",
+   "lost": false,
+   "note": "Langdon: so 46803, but King ii Pl. 12 has . . . ul ta-ra-mi-na-[ši] (fn. 1)."
+  },
+  {
+   "ln": 120,
+   "t": "[tab-ku ma-'-ni] ḫu-um-mu-ra e-na-tu-ú-[ni]",
+   "mss": "BM 46803; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] [ḫ]u-[u]m-mu-ra e-na-tu-u-[ . . ]",
+   "lost": false
+  },
+  {
+   "ln": 121,
+   "t": "[nu-ta-ar gi-mil-la-šu-nu] i ni-iṣ-lal ni-i-ni",
+   "mss": "BM 46803; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] i ni-iṣ-lal ni-i-[ni]",
+   "lost": false
+  },
+  {
+   "ln": 122,
+   "t": ". . . . . . gi-mil-la-šu-nu tir-ri . . . . . .",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] gi-mil-la-šu-nu tir-ri-[ . . ]",
+   "lost": false
+  },
+  {
+   "ln": 123,
+   "t": ". . . . . . a-na za-ki-ḳu šu-uk-[ḳi-ši]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] a-na za-ki-ḳu šu-uk-[ . . . ]",
+   "lost": false
+  },
+  {
+   "ln": 124,
+   "t": "[iš-me-ma Ti-amat] a-ma-tum i-lu el-[lu]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] a-[m]a-tum i-lu el-[lu]",
+   "lost": false
+  },
+  {
+   "ln": 125,
+   "t": ". . . . . . lu ta-ad-di-nu i ni-pu-uš [muš-ma-ḫu]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] lu ta-ad-di-nu i ni-pu-uš [ . . ]",
+   "lost": false
+  },
+  {
+   "ln": 126,
+   "t": ". . . . . . ilāni ki-rib [an-duru-na]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] ilāni ki-rib [ . . . ]",
+   "lost": false
+  },
+  {
+   "ln": 127,
+   "t": "[. . . . . . i]-ṭaḫ-ḫa an ilāni ba-ni-[. . . . . .]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[ . . . ] an ilāni ba-ni-[ . . . ]",
+   "lost": false
+  },
+  {
+   "ln": 128,
+   "t": "[im-ma az-ru-]nim-ma i-du-uš Ti-amat ti-bi-[ú-ni]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[im-ma-aṣ-ru-nim-ma] i-du-uš Ti-amat ti-bi-[u-ni]",
+   "lost": false
+  },
+  {
+   "ln": 129,
+   "t": "[iz-]zu kap-du la sa-ki-pu mu-ša ù [im-ma]",
+   "mss": "82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[iz-zu kap-du la sa-ki-pu] mu-ša u [im-ma]",
+   "lost": false
+  },
+  {
+   "ln": 130,
+   "t": "[na-]šu-ú tam-ḫa-ri na-zar-bu-bu la-ab-bu",
+   "mss": "BM 45528; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[na-šu-u tam-ḫa-r]a na-zar-bu-bu la-[ab-bu]",
+   "lost": false
+  },
+  {
+   "ln": 131,
+   "t": "ukkin-na šit-ku-nu-ma i-ban-nu-ú ṣu-la-a-ti",
+   "mss": "BM 45528; 82-9-18, 6879",
+   "copy": "King ii 12–13",
+   "king": "[unken-na šit-ku-nu]-ma i-ban-nu-u ṣu-l[a-a-ti]",
+   "lost": false
+  },
+  {
+   "ln": 132,
+   "t": "um-ma ḫu-bur pa-ti-ḳa-at ka-la-[ma]",
+   "mss": "BM 45528; 82-9-18, 6879; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[Um-mu-Ḫu-bu]r pa-ti-ḳa-at ka-l[a-ma]",
+   "lost": false,
+   "note": "From here KAR 118 (VAT 9668) reverse."
+  },
+  {
+   "ln": 133,
+   "t": "[uš-rad-di] kak-ku la maḫ-ru it-ta-lad muš-maḫḫê",
+   "mss": "BM 45528; 82-9-18, 6879; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[uš-rad-di ka]k-ku la maḫ-ru it-t[a-l]ad ṣirmaḫē{pl}",
+   "lost": false,
+   "note": "King reads ṣirmaḫē where Langdon reads muš-maḫḫê (the same signs read two ways)."
+  },
+  {
+   "ln": 134,
+   "t": "[zaḳ-tu-ma] šin-ni la pa-du-ú at-ta-'a",
+   "mss": "BM 45528; 82-9-18, 6879; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[zaḳ-tu-ma ši]n-ni la pa-d[u-u] at-ta-['-i]",
+   "lost": false,
+   "note": "KAR 163 na (Langdon fn. 1); variants an-ta-'u, ta-at-'-u (fn. 2)."
+  },
+  {
+   "ln": 135,
+   "t": "[im-tu ki-ma] da-mu zu-mur-šu-nu uš ma-al-la",
+   "mss": "BM 45528; 82-9-18, 6879; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[im-tu ki-ma] da-mu zu-mur-[šu-nu] uš-ma-al-[li]",
+   "lost": false
+  },
+  {
+   "ln": 136,
+   "t": "[ušumgallê] na-ad-ru-tum pu-ul-ḫa-a-ti ú-šal-[biš-ma]",
+   "mss": "BM 45528; 82-9-18, 6879; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[ušumgallē{pl}] na-ad-ru-tum pu-ul-ḫa-[a]-ti u-šal-[biš-ma]",
+   "lost": false,
+   "note": "KAR 118 R. 4 ti and pul (Langdon fn. 3)."
+  },
+  {
+   "ln": 137,
+   "t": "[me-lam-me]uš-taš-ša-ša-a i-li-iš [um-taš-ši-il]",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[me-lam-m]e uš-daš-ša-a i-li-iš [um-taš-šil]",
+   "lost": false,
+   "note": "King reads uš-daš-ša-a where Langdon reads uš-taš-ša-ša-a."
+  },
+  {
+   "ln": 138,
+   "t": "[a-m]ir-šu-nu šar-ba-ba liš-ḫar-mi-mu",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[a-mi]r-šu-nu šar-ba-ba [l]iš-ḫ[ar-mi-im]",
+   "lost": false
+  },
+  {
+   "ln": 139,
+   "t": "zu-mur-šu-nu liš-taḫ-ḫi-ṭam-ma la i-ni-'ú [i-rat-su-nu]",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668",
+   "copy": "KAR 118",
+   "king": "[zu]-mur-šu-nu liš-taḫ-ḫi-dam-ma la i-ni-'-u [i-rat-su-un]",
+   "lost": false
+  },
+  {
+   "ln": 140,
+   "t": "uš-ziz ba-aš-mu mušruššû u {ilu}La-ḫa-mu",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668; VAT 10152",
+   "copy": "KAR 118",
+   "king": "[uš-zi]z ba-aš-mu ṣir-ruš u {ilu}[La-ḫa-mi]",
+   "lost": false,
+   "note": "King reads ṣir-ruš where Langdon reads mušruššû (the same signs)."
+  },
+  {
+   "ln": 141,
+   "t": "ugallum uridimmû ù akrab-amēlu (girtablili)",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668; VAT 10152",
+   "copy": "KAR 118",
+   "king": "[ugall]ē{pl} UR-BE{pl} akrab-am[ēlu]",
+   "lost": false,
+   "note": "Langdon: CT 13, 2 and KAR 118 ud-gal-meš = ugallê, KAR 162 R. 3 ú-gal-lum (fn. 1); KAR 162 ur-idim-mu-u, CT 13, 2 and 45528 ur-idim-meš (fn. 2). He gives girtablili, the Sumerian reading, in brackets and italics."
+  },
+  {
+   "ln": 142,
+   "t": "u-mi da-ap-ru-te kulilu ù ku-sa-rik-ḳu",
+   "mss": "BM 45528; BM 81-7-27, 80; VAT 9668; VAT 10152",
+   "copy": "KAR 118",
+   "king": "[u-m]e da-ab-ru-te nūn-amēlu u ku-[sa-rik-ḳu]",
+   "lost": false,
+   "note": "King reads nūn-amēlu where Langdon reads kulilu (the same signs)."
+  },
+  {
+   "ln": 143,
+   "t": "[na-]ši kak-ku la pa-du-ú la a-di-ru [ta-ḫa-zi]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "[na-š]i kak-ku la pa-du-u la a-di-ru [ta-ḫa-zi]",
+   "lost": false,
+   "note": "From here BM 93015 reverse (CT 13, 3)."
+  },
+  {
+   "ln": 144,
+   "t": "gap-ša te-ri-tu-ša la maḫ-ra ši-na-[a-ma]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "[gab-ša] te-ri-tu-ša la maḫ-ra ši-[na-a-ma]",
+   "lost": false
+  },
+  {
+   "ln": 145,
+   "t": "ap-pu-na-ma iš-ten eš-rit kima šu-a-ti uš-[tab-ši]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "[a]p-pu-na-ma iš-ten eš-rit kīma šu-a-ti u[š-tab-ši]",
+   "lost": false
+  },
+  {
+   "ln": 146,
+   "t": "i-na ilāni bu-uk-ri-ša šu-ut iš-ku-nu-[ši pu-uḫ-ri]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "i-na ilāni bu-uk-ri-ša šu-ut iš-ku-nu-[ši pu-uḫ-ri]",
+   "lost": false
+  },
+  {
+   "ln": 147,
+   "t": "ú-ša-aš-ḳi {ilu}Kin-gu ina bi-ri-šu-nu ša-a-šu uš-rab-[bi-iš]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "u-ša-aš-ki {ilu}Kin-gu ina bi-ri-šu-nu ša-a-š[u uš-rab-bi-iš]",
+   "lost": false,
+   "note": "Here begins K. 3938 reverse."
+  },
+  {
+   "ln": 148,
+   "t": "a-li-kut maḫ-ri pa-an um-ma-ni mu-'-ir-ru-tu pu-uḫ-[ri]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "a-li-kut maḫ-ri pa-an um-ma-ni mu-'-ir-ru-[ut puḫri]",
+   "lost": false
+  },
+  {
+   "ln": 149,
+   "t": "na-aš kakki ti-iṣ-bu-tu te-bu-u a-na-an-ta",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668; VAT 10152",
+   "copy": "CT 13, 3",
+   "king": "[na]-aš kakku ti-iṣ-bu-tu te-bu-[u] a-na-[an-tu]",
+   "lost": false
+  },
+  {
+   "ln": 150,
+   "t": "šu-ut tam-ḫa-ru ra-ab šik-ka-tu-tu",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "šu-ud tam-ḫa-ru ra-ab šik-ka-tu-tu",
+   "lost": false
+  },
+  {
+   "ln": 151,
+   "t": "ip-ḳid-ma ḳa-tuš-šu ú-še-ši-ba-aš-šu ina kar-ri",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "ip-ḳid-ma ḳa-tuš-šu u-še-ši-ba-aš-šu ina [kar-ri]",
+   "lost": false
+  },
+  {
+   "ln": 152,
+   "t": "a-di ta-a-ka ina puḫur ilāni u-šar-bi-ka",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "ad-di ta-a-ka ina puḫur ilāni{pl} u-šar-bi-ka",
+   "lost": false,
+   "note": "King reads ad-di where Langdon reads a-di."
+  },
+  {
+   "ln": 153,
+   "t": "ma-li-kut ilāni gim-ra-at-su-nu ḳa-tuk-ka uš mal-li",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "ma-li-kut ilāni{pl} gim-ra-at-su-nu ḳa-tuš-[šu uš-mal-li]",
+   "lost": false,
+   "note": "Langdon prints tuk in italics; King reads ḳa-tuš-[šu] 'into his hand' where Langdon reads ḳa-tuk-ka 'into your hand'."
+  },
+  {
+   "ln": 154,
+   "t": "lu šur-ba-ta-ma ḫa-'-i-ri e-du-ú at-ta",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "lu šur-ba-ta-ma ḫa-'-i-ri e-du-u at-ta",
+   "lost": false
+  },
+  {
+   "ln": 155,
+   "t": "li-ir-tab-bu-ú zik-ru-ka eli kali-šu-nu {ilu}A-nu-uk-ki",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "li-ir-tab-bu-u zik-ru-ka eli kalī-[šu-nu . . {ilu}A-nun-na-ki]",
+   "lost": false
+  },
+  {
+   "ln": 156,
+   "t": "id-din-šu-ma dupšîmâti i-rat-tuš ú-šat-mi-iḫ",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "id-din-šu-ma dupšīmāti{pl} i-ra-[tu-uš] u-šat-mi-iḫ",
+   "lost": false
+  },
+  {
+   "ln": 157,
+   "t": "ka-ta ḳibit-ka la in-nin-na-a li-kun [ṣi-it pi-i-ka]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "ka-ta ḳibīt-ka la in-nin-na-a l[i-kun ṣi-it pi-i-ka]",
+   "lost": false
+  },
+  {
+   "ln": 158,
+   "t": "e-nin-na {ilu}Kin-gu šu-uš-ḳu li-ḳu-u [{ilu}A-nu-ti]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; K. 3938; VAT 9668",
+   "copy": "CT 13, 3",
+   "king": "e-nin-na {ilu}Kin-gu šu-uš-ḳu-u li-ḳu-u [{ilu}A-nu-ti]",
+   "lost": false
+  },
+  {
+   "ln": 159,
+   "t": "ina ilāni [ma-]ri-e-šu ši-ma-ta [iš-ti-mu]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; BM 98909; K. 3938",
+   "copy": "CT 13, 3",
+   "king": "ina ilāni [ma-r]i-e-šu ši-ma-[ta iš-ti-mu]",
+   "lost": false
+  },
+  {
+   "ln": 160,
+   "t": "ip-ša pi-ku-nu {ilu}Gibil li-[ni-iḫ-ḫa]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; BM 98909; K. 3938",
+   "copy": "CT 13, 3",
+   "king": "ip-ša pi-ku-nu {ilu}Gibil l[i-ni-iḫ-ḫa]",
+   "lost": false
+  },
+  {
+   "ln": 161,
+   "t": "gašru ina kit-mu-ru ma-ag-ša-ru liš-[rab-bi-ib]",
+   "mss": "BM 45528; BM 81-7-27, 80; BM 93015; BM 98909; K. 3938",
+   "copy": "CT 13, 3",
+   "king": "nā'id ina kit-mu-ru ma-ag-ša-ru liš-[rab-bi-ib]",
+   "lost": false,
+   "note": "King reads nā'id where Langdon reads gašru. After this line Langdon prints, unnumbered, the catch-line ú-kab-bit-ma Ti-a-ma-tum [pi-ti-iḳ-šu] (the first line of Tablet II) and two colophons; they are not lines of Tablet I and are left out here."
+  }
+ ],
+ "gaps": []
+}

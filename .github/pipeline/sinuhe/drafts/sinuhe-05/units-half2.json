@@ -1,0 +1,9595 @@
+{
+ "titleEn": "",
+ "part": "",
+ "about": "",
+ "sentences": [
+  {
+   "ln": 2,
+   "p": true,
+   "l": "a-prayer · this-is · of · the-servant · here · to · his-lord · who-rescues (?) · from · the-West",
+   "i": "This is the prayer of the servant here to his lord, who rescues (?) from the West.",
+   "n": "Maspero p. 18 l. 2: Sinuhe's letter goes on after the wishes for the king. nḥ pw 'this is a prayer': nḥ is n with the guinea-fowl G21 (nḥ, approx) and ḥ as its complement, and the man with hand to mouth, the classifier of speech; pw (p, w) follows its noun as a copula, 'it is a prayer'. n bꜣk im 'of the servant here': the genitive n, and bꜣk im (the jabiru bꜣ, k, a man; i, m), the phrase with which Sinuhe names himself throughout the letter. n nb·f 'to his lord': nb (the basket V30) has the seated god A40 as its classifier, as the king is a god. The next group is Maspero's sign for šd 'take away, rescue' (Glossaire shadou): the readers coded its three pieces as the lizard I1, a fish-shaped blob K1 and the arm D36, which give no šd. They are read here as his forms of the waterskin šd, the hand d (printed dark and tapering, as d often is in this type) and the arm as classifier of action; the reading follows Maspero and the sense, and is marked (?). šd is taken as a participle, 'who rescues', said of the king; it could also be an infinitive, the content of the prayer, 'to rescue (me) from the West'. m imnt 'from the West': the West sign R14 (imn, approx) with t and the place classifier; the West is the land of the dead, and to die abroad, unburied in Egypt, is what Sinuhe asks to be spared.",
+   "words": [
+    {
+     "reading": "nḥ",
+     "say": "neh",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "G21",
+       "role": "phon",
+       "tr": "nḥ",
+       "approx": true
+      },
+      {
+       "sign": "V28",
+       "role": "comp",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḥ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "prayer, petition (noun; nḥ pw 'this is a prayer')"
+      }
+     ]
+    },
+    {
+     "reading": "pw",
+     "say": "pu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "this is (pw as copula after its noun: nḥ pw 'this is a prayer')"
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "to, for (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "nb·f",
+     "say": "nebef",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "lord, master (noun m.; here with the god classifier, of the king)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "šd",
+     "say": "shed",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "I1",
+       "role": "phon",
+       "tr": "šd"
+      },
+      {
+       "sign": "K1",
+       "role": "comp",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šd",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to take away, rescue (verb; here the participle, 'who rescues'; Maspero 'prendre, enlever, délivrer') (?)"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "from (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "imnt",
+     "say": "imenet",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "R14",
+       "role": "log",
+       "tr": "imn"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "imntt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "the West, the realm of the dead (noun f.; written here imnt, without the second t; Maspero 'l'Occident (lecture incertaine)')"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 3,
+   "l": "the-lord · of-perception · who-perceives · the-common-folk · perceives-he · as · the-Majesty · of · the-palace\nwhile-was · the-servant · here · afraid · to-say · it",
+   "i": "The lord of perception, who perceives the common folk, perceives (it) as the Majesty of the palace,\nwhile the servant here was afraid to say it.",
+   "n": "Maspero p. 18 l. 3. siꜣ 'perception' is the fringed cloth S32 (siꜣ, approx) with the man with hand to mouth: nb siꜣ, 'lord of perception', the god Sia's gift of knowing, used of the king. The same group then writes the verb, a participle: siꜣ rḫyt 'who perceives the common folk'. rḫyt is r, ḫ (the ring Aa1), t, then the lapwing G24 (approx), the classifier of the subject people, with a man, a woman and strokes; the two small raised marks after them are the call of Maspero's note 1 (Vogelsang's collation confirms the reading of PB l. 214), not two strokes. siꜣ·f 'he perceives' is the sḏm·f, with no object written. m ḥm n stp-sꜣ 'as the Majesty of the palace': m 'as, in the capacity of' (Maspero 'à l'état de, en qualité de'); ḥm is the club U36 with a stroke; stp-sꜣ 'the palace' is the adze on a block U21 (stp), the hobble V16 (sꜣ, approx) and the house O1. wnn bꜣk im snḏ ḏd st (Maspero p. 18 l. 4): wnn (the hare E34 wn with n, n) is the sḏm·f of wnn opening a clause of circumstance, 'while … was'; snḏ 'afraid' (the plucked goose G54, approx, and the man with hand to mouth) is the stative after its subject bꜣk im; ḏd 'to say' (the cobra ḏ and the hand d) is the infinitive after it, and st 'it' (s, t) its object. What the king perceives is what the servant did not dare to put into words.",
+   "words": [
+    {
+     "reading": "nb",
+     "say": "neb",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0
+       ],
+       "gloss": "lord (noun m.; nb siꜣ 'lord of perception')"
+      }
+     ]
+    },
+    {
+     "reading": "siꜣ",
+     "say": "sia",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "S32",
+       "role": "phon",
+       "tr": "siꜣ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "siꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "perception, understanding (noun m.; the noun of siꜣ 'perceive'; nb siꜣ 'lord of perception'; Maspero 'connaissance, sagesse')"
+      }
+     ]
+    },
+    {
+     "reading": "siꜣ",
+     "say": "sia",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "S32",
+       "role": "phon",
+       "tr": "siꜣ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "siꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to perceive, recognise (verb; here the participle, 'who perceives')"
+      }
+     ]
+    },
+    {
+     "reading": "rḫyt",
+     "say": "rekhit",
+     "q": "0:1*2-3-4*5:6",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G24",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "B1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rḫyt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "gloss": "common folk, subjects (noun f., collective; written with the lapwing; Maspero 'les sujets (de Pharaon)')"
+      }
+     ]
+    },
+    {
+     "reading": "siꜣ·f",
+     "say": "siaf",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "S32",
+       "role": "phon",
+       "tr": "siꜣ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "siꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to perceive, recognise (verb; here the sḏm·f, 'he perceives')"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "as, in the capacity of (preposition; Maspero 'à l'état de, en qualité de')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥm",
+     "say": "hem",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "U36",
+       "role": "log",
+       "tr": "ḥm"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥm",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Majesty (noun m.; ḥm n stp-sꜣ 'the Majesty of the palace', the king)"
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "stp-sꜣ",
+     "say": "setep-sa",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "U21",
+       "role": "log",
+       "tr": "stp",
+       "approx": true
+      },
+      {
+       "sign": "V16",
+       "role": "log",
+       "tr": "sꜣ",
+       "approx": true
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "stp-sꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "wnn",
+     "say": "wenen",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "E34",
+       "role": "phon",
+       "tr": "wn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wnn",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to be (verb; wnn, the sḏm·f opening a clause of circumstance, 'while … was')"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "snḏ",
+     "say": "senedj",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "G54",
+       "role": "phon",
+       "tr": "snḏ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "snḏ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to fear, be afraid (verb; here the stative after its subject, 'was afraid')"
+      }
+     ]
+    },
+    {
+     "reading": "ḏd",
+     "say": "djed",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "I10",
+       "role": "phon",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏd",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to say (verb; here the infinitive after snḏ, 'afraid to say')"
+      }
+     ]
+    },
+    {
+     "reading": "st",
+     "say": "set",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "st",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "it (3rd person dependent pronoun, object of a verb)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 4,
+   "l": "(iw) · like · a-thing · great · to-repeat · it",
+   "i": "It is like a great matter to repeat it.",
+   "n": "iw (i, w) opens the statement and is not translated. mi ḫt ꜥꜣ 'like a great thing': ḫt 'thing, matter' is the ring Aa1 (ḫ, here lightly hatched), t, the roll and strokes; ꜥꜣ 'great' is the column O29 (ꜥꜣ, approx) with ꜥ and ꜣ as complements and a knotted stroke. wḥm st 'to repeat it': wḥm is Maspero's sign for wḥm (a cross over a bone-like stick, coded Z9 and F25 as in the earlier parts; the cross is given no value) with m and the man with hand to mouth, the infinitive, with st 'it' as its object. Sinuhe means that it is a weighty thing to say again before the king what the king already knows.",
+   "words": [
+    {
+     "reading": "iw",
+     "say": "iu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "opens a statement (particle)"
+      }
+     ]
+    },
+    {
+     "reading": "mi",
+     "say": "mi",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "W19",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "sign": "M17",
+       "role": "comp",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mi",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫt",
+     "say": "khet",
+     "q": "0*1:2:3",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "thing, matter (noun f.)"
+      }
+     ]
+    },
+    {
+     "reading": "ꜥꜣ",
+     "say": "aa",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "O29",
+       "role": "phon",
+       "tr": "ꜥꜣ",
+       "approx": true
+      },
+      {
+       "sign": "D36",
+       "role": "comp",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "great (adjective, after its noun)"
+      }
+     ]
+    },
+    {
+     "reading": "wḥm",
+     "say": "wehem",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "Z9",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "F25",
+       "role": "phon",
+       "tr": "wḥm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wḥm",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to repeat, tell again (verb; here the infinitive, 'to repeat')"
+      }
+     ]
+    },
+    {
+     "reading": "st",
+     "say": "set",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "st",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "it (3rd person dependent pronoun, object of a verb)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 4,
+   "l": "the-god · great · the-likeness · of-Ra · is · making-wise · one-who-works-for-him · himself",
+   "i": "The great god, the likeness of Ra, himself gives understanding to the one who works for him.",
+   "n": "Maspero p. 18 ll. 4–5. nṯr ꜥꜣ 'the great god' is the king: nṯr is the flag R8 (printed Γ-shaped, approx), ꜥꜣ as before. mitw rꜥ 'the likeness of Ra': W19 (mi), t, w and a knotted stroke, the noun mitt 'likeness, equal' in a spelling with w (Maspero maouîtou 'image, copie'); rꜥ 'Ra' is r and ꜥ with the sun and the seated god. ḥr sšsꜣ: ḥr with the infinitive, the progressive 'is …ing', with nṯr ꜥꜣ as its subject. sšsꜣ is the bolt s (O34), the pool š (N37), the folded cloth s, the sign Aa18 (sꜣ, approx) with ꜣ, and the bubalis head F5 (šsꜣ, a new sign) over the roll: the causative of šsꜣ 'be skilled, wise', 'make wise, instruct' (Maspero's headword sâshsâou 'habileté' takes the bolt as the causative s-). bꜣk n·f 'one who works for him' (p. 18 l. 5): bꜣk is the jabiru and k with the arm as classifier of effort, here the verb 'work, serve' (Maspero 'travailler, fabriquer'), a participle, followed by n·f 'for him' (n, f), printed as one group with it. The last group is printed with the cobra ḏ, the hand d and f, which would give ḏd·f 'he says'; but no speech follows, and Maspero reads it zasou-f 'lui-même'. The print has the hand d, a misprint for the bolt s of ḏs·f 'himself', which is the only reading the sentence allows: the king himself instructs his servant.",
+   "words": [
+    {
+     "reading": "nṯr",
+     "say": "netjer",
+     "glyphs": [
+      {
+       "sign": "R8",
+       "role": "log",
+       "tr": "nṯr",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nṯr",
+       "g": [
+        0
+       ],
+       "gloss": "god (noun m.; nṯr ꜥꜣ 'the great god', the king)"
+      }
+     ]
+    },
+    {
+     "reading": "ꜥꜣ",
+     "say": "aa",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "O29",
+       "role": "phon",
+       "tr": "ꜥꜣ",
+       "approx": true
+      },
+      {
+       "sign": "D36",
+       "role": "comp",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "great (adjective, after its noun)"
+      }
+     ]
+    },
+    {
+     "reading": "mitw",
+     "say": "mitu",
+     "q": "0-1-2-3",
+     "glyphs": [
+      {
+       "sign": "W19",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mitt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "likeness, equal (noun; here written mitw, with t and w; mitw rꜥ 'the likeness of Ra'; Maspero 'image, copie')"
+      }
+     ]
+    },
+    {
+     "reading": "rꜥ",
+     "say": "Ra",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜥ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "Ra, the sun-god (god's name)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "on (preposition; ḥr + infinitive, the progressive 'is …ing')"
+      }
+     ]
+    },
+    {
+     "reading": "sšsꜣ",
+     "say": "seshesa",
+     "q": "0:1-2-3-4-5:6",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "Aa18",
+       "role": "phon",
+       "tr": "sꜣ",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "F5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sšsꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk n·f",
+     "say": "bak nef",
+     "q": "0:1-2:3:4",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "D36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to work, serve (verb; here the participle, 'one who works'; Maspero 'travailler, fabriquer')"
+      },
+      {
+       "lemma": "n",
+       "g": [
+        3
+       ],
+       "gloss": "for (preposition)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḏs·f",
+     "say": "djesef",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "I10",
+       "role": "phon",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏs",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "self (noun; ḏs·f 'himself'; here printed with the hand d, a misprint for the bolt s)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 5,
+   "l": "(iw) · the-servant · here · in · consulting (?) · the-mouth · about-it · one-gives · to-me · under · his-counsel · there (?)",
+   "i": "The servant here is taking counsel about it (?), and it is put to me under his guidance there (?).",
+   "n": "The least clear sentence of the letter; the reading of each word is given, the sense is marked (?). iw bꜣk im m + infinitive: m with an infinitive, 'engaged in'. The infinitive is Maspero's nazou-ra 'discuter, délibérer': nḏ rꜣ, 'consult, take counsel', from nḏ 'ask' and rꜣ 'mouth' (D21 with a stroke, p. 18 l. 6). The group for nḏ begins with an arm ꜥ (D36) over n, which is printed and not read (as the arm in Qedem); then the cobra ḏ, the spindle Aa27 (nḏ, approx), a small round pot (coded W24, approx; not read) and the man with hand to mouth. ḥr·f 'about it' is the face D2 (ḥr) with r and ·f (Maspero har-ra-f 'sur lui'). di·tw n·i: a high stroke, not read, then the forearm, read di (D37, by sense: Maspero's Glossaire dâdâî cites this line), with t and w: the sḏm·tw·f of rdi, 'one gives, it is given', and n·i 'to me'. ẖr sḫr·f 'under his counsel': ẖr is the stand T28 (approx) with r; sḫr is s, ḫ (the ring, printed empty), r, the man with hand to mouth and ·f, the noun 'plan, counsel' (Maspero 'examen, discussion'). The god of the last sentence is the most likely owner of ·f. im (i, m) is taken as the adverb 'there, therein' (Maspero 'là'), closing the clause (?). Sinuhe seems to say that he puts his case and leaves the decision to the king's counsel (?).",
+   "words": [
+    {
+     "reading": "iw",
+     "say": "iu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "opens a statement (particle)"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition; m + infinitive, 'in the act of', 'engaged in')"
+      }
+     ]
+    },
+    {
+     "reading": "nḏ",
+     "say": "nedj",
+     "q": "0:1-2:3*4-5",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "I10",
+       "role": "comp",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "Aa27",
+       "role": "phon",
+       "tr": "nḏ",
+       "approx": true
+      },
+      {
+       "sign": "W24",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḏ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "to ask, consult (verb; nḏ rꜣ 'consult, take counsel'; Maspero 'nazou-ra, discuter, délibérer'; here the infinitive) (?)"
+      }
+     ]
+    },
+    {
+     "reading": "rꜣ",
+     "say": "ra",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "log",
+       "tr": "rꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "mouth (noun m.; nḏ rꜣ 'take counsel')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥr·f",
+     "say": "heref",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "about, concerning (preposition)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "di·tw",
+     "say": "ditu",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D37",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rdi",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to give, put (verb; di, written without r; the forearm read di by sense)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n·i",
+     "say": "ni",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "to, for (preposition)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ẖr",
+     "say": "kher",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "T28",
+       "role": "log",
+       "tr": "ẖr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "under (preposition; ẖr sḫr·f 'under his counsel')"
+      }
+     ]
+    },
+    {
+     "reading": "sḫr·f",
+     "say": "sekheref",
+     "q": "0-1:2-3:4",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫr",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "plan, counsel (noun m.; Maspero 'examen, discussion')"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "there, therein (adverb) (?)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "p": true,
+   "l": "your-Majesty · is-as · Horus · who-takes · strong-are · your-arms · against · lands · all",
+   "i": "Your Majesty is Horus who takes possession; your arms are strong against all lands.",
+   "n": "Maspero p. 18 l. 6. ḥm·k m ḥr: the m of predication, 'X is (as) Y'; ḥm·k 'Your Majesty' (the club, a stroke, ·k); ḥr 'Horus' is the falcon G5 with the seated god (A51, approx), the king's god. iṯ 'who takes' is a participle: the doubled rope set on the walking legs (V15, iṯ, approx) with t and the arm as classifier of action; Maspero 'prendre, saisir, conquérir'. nḫt ꜥwy·k 'strong are your arms': an adjectival sentence with the adjective first; nḫt is n, the branch M3 (ḫt) with ḫ and t as complements and the man with a stick A24 (Maspero p. 18 l. 7 begins with ꜥwy·k); ꜥwy 'the two arms' is the arm with a stroke, w and the two strokes y of the dual, with ·k. r tꜣw nbw 'against all lands': tꜣ is written three times, each with its place classifier, for the plural; nbw 'all' (the basket and w) agrees with it. The stroke after nbw is printed dashed (coded Z3, a doubtful sign): Maspero's note 2 says the PB facsimile has two strokes and Erman reads a broken one.",
+   "words": [
+    {
+     "reading": "ḥm·k",
+     "say": "hemek",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "U36",
+       "role": "log",
+       "tr": "ḥm"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥm",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Majesty (noun m.; ḥm·k 'Your Majesty')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "as (preposition; the m of predication, 'X is (as) Y')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "Horus",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "G5",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Horus (god's name; the king as Horus)"
+      }
+     ]
+    },
+    {
+     "reading": "iṯ",
+     "say": "itj",
+     "q": "0:1*2",
+     "glyphs": [
+      {
+       "sign": "V15",
+       "role": "phon",
+       "tr": "iṯ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "D36",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iṯi",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to take, seize (verb; here the participle, 'who takes'; Maspero 'prendre, saisir, conquérir')"
+      }
+     ]
+    },
+    {
+     "reading": "nḫt",
+     "say": "nekhet",
+     "q": "0:1:2*3-4",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "M3",
+       "role": "phon",
+       "tr": "ḫt"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "A24",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "strong (adjective; here first in an adjectival sentence, 'strong are …')"
+      }
+     ]
+    },
+    {
+     "reading": "ꜥwy·k",
+     "say": "awik",
+     "q": "0:1-2-3:4",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "log",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "arm (noun m.; dual ꜥwy 'the two arms')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ],
+       "gloss": "against (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "tꜣw",
+     "say": "tau",
+     "q": "0*1:2*3:4*5",
+     "glyphs": [
+      {
+       "sign": "N16",
+       "role": "log",
+       "tr": "tꜣ"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N16",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N16",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "land (noun m.; plural tꜣw, written by setting the sign three times)"
+      }
+     ]
+    },
+    {
+     "reading": "nbw",
+     "say": "nebu",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z3",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "all, every (adjective, after its noun; plural nbw)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 7,
+   "p": true,
+   "l": "may-command · now · your-Majesty · causing · that-he-be-brought · Meki · from · Qedem · Khenti-aiaush · from · Khent-kashu · Menus · from · the-two-lands · of-the-Fenkhu",
+   "i": "Now let Your Majesty command that there be brought (?) Meki from Qedem, Khenti-aiaush from Khent-kashu, and Menus from the two lands of the Fenkhu.",
+   "n": "Maspero p. 18 l. 7. wḏ 'command' is the stick V25 (wḏ, approx) with w and a knotted stroke: a sḏm·f of wish, 'may … command', with its noun subject ḥm·k after the enclitic grt 'now' (the ring-stand W11, approx, r, t). The w is written but not read. rdit 'causing' (r, the arm printed like ꜥ and read di by sense, t) is the infinitive of rdi after wḏ; it takes a sḏm·f: in·tw·f, the vase W25 (in) with n, t and f, the passive sḏm·tw·f of ini 'bring' with the w of tw not written, 'that he be brought'. ·f has no noun before it; it is taken as pointing forward to each of the three men named (?). mki 'Meki' is the owl over the arm, k, i, a bent stick (T14, approx) and a man (Maspero Maâkouî, 'cheikh de Qadimâ'); the arm is written, not read, as in qdm 'Qedem' (Aa28, d, m, the arm, the hill; p. 18 l. 8). ḫnty-ꜣiꜥwš, said Khenti-aiaush, is the jars W17 (ḫnt, approx) with n and t, then ꜣ, i set on the arm ꜥ, w, š, the bent stick and a man (Maspero Khounti-iâoushou); his land ḫnt-kꜣšw, said Khent-kashu, is W17 with n and t, the face D19 (ḫnt) as classifier, the arms D28 (kꜣ) with k, š, w, the bent stick and the hill (Maspero Khounti-kaoushou, with w before š). mnws 'Menus' (p. 18 l. 9) is Y5 (mn), n, the pot nw, w, s, the bent stick and a man. tꜣwy 'the two lands' is tꜣ written twice; fnḫw 'Fenkhu' (f, n, ḫ, w, the bent stick, strokes) is Maspero's 'peuples de la Syrie'. The names are read by their signs; their vowels are not known.",
+   "words": [
+    {
+     "reading": "wḏ",
+     "say": "wedj",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "V25",
+       "role": "phon",
+       "tr": "wḏ",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wḏ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to command (verb; here a sḏm·f of wish, 'may … command'; the w is written, not read)"
+      }
+     ]
+    },
+    {
+     "reading": "grt",
+     "say": "geret",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "W11",
+       "role": "phon",
+       "tr": "g",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "grt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "now (enclitic particle)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥm·k",
+     "say": "hemek",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "U36",
+       "role": "log",
+       "tr": "ḥm"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥm",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Majesty (noun m.; ḥm·k 'Your Majesty')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rdit",
+     "say": "redit",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "di",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rdi",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to cause (verb; rdit, the infinitive; rdi + sḏm·f 'cause that …')"
+      }
+     ]
+    },
+    {
+     "reading": "in·tw·f",
+     "say": "intuf",
+     "q": "0-1:2:3",
+     "glyphs": [
+      {
+       "sign": "W25",
+       "role": "phon",
+       "tr": "in",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ini",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to bring, fetch (verb)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        2
+       ],
+       "gloss": "the tw of the passive sḏm·tw·f, here written t alone"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mki",
+     "say": "Meki",
+     "q": "0:1-2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mki",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "from (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "qdm",
+     "say": "Qedem",
+     "q": "0-1-2-3:4",
+     "glyphs": [
+      {
+       "sign": "Aa28",
+       "role": "phon",
+       "tr": "qd",
+       "approx": true
+      },
+      {
+       "sign": "D46",
+       "role": "comp",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qdm",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫnty-ꜣiꜥwš",
+     "say": "Khenti-aiaush",
+     "q": "0-1:2-3-4:5-6-7-8-9",
+     "glyphs": [
+      {
+       "sign": "W17",
+       "role": "phon",
+       "tr": "ḫnt",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫnty-ꜣiꜥwš",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "from (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ḫnt-kꜣšw",
+     "say": "Khent-kashu",
+     "q": "0-1:2-3-4:5:6-7-8:9",
+     "glyphs": [
+      {
+       "sign": "W17",
+       "role": "phon",
+       "tr": "ḫnt",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "D19",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "D28",
+       "role": "phon",
+       "tr": "kꜣ",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "comp",
+       "tr": "k"
+      },
+      {
+       "sign": "N37",
+       "role": "phon",
+       "tr": "š"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫnt-kꜣšw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mnws",
+     "say": "Menus",
+     "q": "0:1-2-3-4-5-6",
+     "glyphs": [
+      {
+       "sign": "Y5",
+       "role": "phon",
+       "tr": "mn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "comp",
+       "tr": "nw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mnws",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "from (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "tꜣwy",
+     "say": "tawi",
+     "q": "0:1:2*3",
+     "glyphs": [
+      {
+       "sign": "N16",
+       "role": "log",
+       "tr": "tꜣ"
+      },
+      {
+       "sign": "N16",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "land (noun m.; dual tꜣwy 'the two lands', written with the sign twice)"
+      }
+     ]
+    },
+    {
+     "reading": "fnḫw",
+     "say": "Fenkhu",
+     "q": "0:1:2-3-4:5",
+     "glyphs": [
+      {
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "fnḫw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 9,
+   "l": "rulers · they-are · witnesses (?) · each-one (?) · who-came-into-being · through · the-love · of-your-ka",
+   "i": "They are rulers, witnesses (?), every one (?) of whom came to be what he is through love of your ka.",
+   "n": "ḥqꜣw pw: the crook S38 (ḥqꜣ) with q and ꜣ, w, a man and strokes, and pw, 'they are rulers': in 'A pw B' the pw sentence names what the men just listed are. mtrw is the sign D53 (mt, approx) with t, r, w, two bent sticks, a knotted stroke and a man with strokes: 'witnesses', men who can speak for him (Maspero 'témoins, témoignage'); the word may also mean 'of good report' (?). tnw (p. 18 l. 10) is the rope V13, printed for t, with n, the pot nw, w and a dashed stroke: Maspero's 'comptes, nombres: tout ce qui', here 'each, every one' (?). ḫpr 'who came into being' is the scarab L1 (ḫpr) with r and strokes, a participle; m mrwt kꜣ·k 'through love of your ka' gives the cause: mrwt 'love' is the hoe U7 (mr, approx) with r, t, w and the man with hand to mouth, and kꜣ·k is the raised arms D28 (kꜣ) with a stroke and ·k, the ka standing, as often in addressing the king, for the king himself. The point seems to be that these princes owe their standing to their loyalty to Egypt (?).",
+   "words": [
+    {
+     "reading": "ḥqꜣw",
+     "say": "heqau",
+     "q": "0-1-2-3-4:5",
+     "glyphs": [
+      {
+       "sign": "S38",
+       "role": "phon",
+       "tr": "ḥqꜣ"
+      },
+      {
+       "sign": "N29",
+       "role": "comp",
+       "tr": "q"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥqꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "ruler (noun m.; plural ḥqꜣw)"
+      }
+     ]
+    },
+    {
+     "reading": "pw",
+     "say": "pu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "it is, they are (pw as copula: 'A pw B', 'B is A')"
+      }
+     ]
+    },
+    {
+     "reading": "mtrw",
+     "say": "metru",
+     "q": "0:1:2-3-4-5-6-7:8",
+     "glyphs": [
+      {
+       "sign": "D53",
+       "role": "phon",
+       "tr": "mt",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mtr",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "gloss": "witness; one of good report (?) (noun m. pl. mtrw; Maspero 'témoins, témoignage') (?)"
+      }
+     ]
+    },
+    {
+     "reading": "tnw",
+     "say": "tenu",
+     "q": "0:1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "V13",
+       "role": "phon",
+       "tr": "ṯ",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "comp",
+       "tr": "nw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "Z3",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tnw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "number; each, every (?) (noun; here written with the rope ṯ for t; Maspero 'comptes, nombres: tout ce qui') (?)"
+      }
+     ]
+    },
+    {
+     "reading": "ḫpr",
+     "say": "kheper",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "L1",
+       "role": "phon",
+       "tr": "ḫpr"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫpr",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to come into being (verb; here the participle, 'who came into being')"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "through, by (preposition, of the cause)"
+      }
+     ]
+    },
+    {
+     "reading": "mrwt",
+     "say": "merut",
+     "q": "0:1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mrwt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "kꜣ·k",
+     "say": "kak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "D28",
+       "role": "log",
+       "tr": "kꜣ",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "ka (noun m.; kꜣ·k 'your ka', said to the king for 'you')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 10,
+   "l": "not · is-great (?) · Tjenu · to-you · (iw)-it · the-like · of-your-hounds",
+   "i": "Tjenu is no great thing to you (?): it is the like of your hounds.",
+   "n": "n (the arms D35 over n) is the negation. ꜥꜣ is the column O29 with ꜥ and ꜣ, here with the man with hand to mouth as classifier, and Maspero has no entry for it. It is taken as the verb 'be great', denied: 'Tjenu is not great to you', it counts for nothing beside you (?); with the classifier of speech, 'Tjenu does not boast against you' is also possible (?). ṯnw 'Tjenu (?)' (V13, n, the pot nw, w, a bent stick, the bird with raised wings G41 and the hill, the last set over the next word) is spelled without r, as in the earlier parts (house rule: Tjenu where no r is written). n·k 'to you' (n, k). iw·s mitt ṯsmw·k (p. 18 l. 11): iw with ·s 'it', the land; mitt 'the like, the likeness' is W19 (mi) with two t and the roll (Maspero mahît); ṯsmw·k 'your hounds' is the rope ṯ, the bolt s, m, w, a classifier printed as a dark block on a thin stem (U22, approx), strokes and ·k. Maspero's note 4: PB l. 223 has a seated man after the word, which Vogelsang reports erased; Maspero leaves it out. The note at iw·s (n. 3) records that PB l. 222 writes it otherwise: a variant only. The foreign land is as obedient to the king as his dogs.",
+   "words": [
+    {
+     "reading": "n",
+     "say": "en",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "not (negation)"
+      }
+     ]
+    },
+    {
+     "reading": "ꜥꜣ",
+     "say": "aa",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "O29",
+       "role": "phon",
+       "tr": "ꜥꜣ",
+       "approx": true
+      },
+      {
+       "sign": "D36",
+       "role": "comp",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to be great; to make oneself great, boast (?) (verb; written with the man with hand to mouth; no entry in Maspero's Glossaire) (?)"
+      }
+     ]
+    },
+    {
+     "reading": "ṯnw",
+     "say": "Tjenu",
+     "q": "0:1:2-3-4-5-6",
+     "glyphs": [
+      {
+       "sign": "V13",
+       "role": "phon",
+       "tr": "ṯ",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "comp",
+       "tr": "nw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "G41",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṯnw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n·k",
+     "say": "nek",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "to, for (preposition)"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "iw·s",
+     "say": "ius",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "S29",
+       "role": "suff",
+       "tr": "·s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "opens a statement (particle; iw·s 'it is')"
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mitt",
+     "say": "mitet",
+     "q": "0-1*2:3",
+     "glyphs": [
+      {
+       "sign": "W19",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mitt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "the like, likeness (noun f.; iw·s mitt 'it is the like of')"
+      }
+     ]
+    },
+    {
+     "reading": "ṯsmw·k",
+     "say": "tjesemuk",
+     "q": "0:1-2-3-4-5:6",
+     "glyphs": [
+      {
+       "sign": "V13",
+       "role": "phon",
+       "tr": "ṯ",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "U22",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṯsm",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 11,
+   "p": true,
+   "l": "now · flight · this · which-made · the-servant · here · not · was-planned-it · not · it · in · my-heart",
+   "i": "Now this flight that the servant here made, it was not planned; it was not in my heart.",
+   "n": "Maspero p. 18 l. 11. is (i, s) is the particle ist 'now' that opens a statement, written here without its t. wꜥrt tn 'this flight': w, ꜥ, r, t and a bent leg (D56), with tn 'this' (t, n). Maspero's note 5: PB l. 223 writes wꜥrt in the plural; Maspero sets the singular after l. 229 (an emendation; no sign is marked). irt·n bꜣk im 'which the servant here made': the eye ir with t and n, the feminine relative form sḏm·n·f agreeing with wꜥrt, and its subject bꜣk im. im is Maspero's (n. 6): PB l. 223 has only bꜣk with the man, as on p. 17 l. 3, and the two signs of im are marked restored. n ḫmt·s 'it was not planned' (p. 18 l. 12): the negation n with ḫmt 'think, intend' (the ring ḫ over the sign D53 (mt, approx), t, three short dashes and the roll) and ·s; read as the passive sḏm·f, with ·s, the flight, as its subject: n with the passive, the negative of the past. Maspero 'sans y penser'. The next group (D35, n, s) is split: n s m ib·i 'it was not in my heart', the negation n with the dependent pronoun s(y) 'it' as subject and the adverbial m ib·i 'in my heart' (the heart, printed as a jar with two lugs, a stroke and ·i): a negative sentence without a verb.",
+   "words": [
+    {
+     "reading": "is",
+     "say": "is",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ist",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "now (particle opening a clause; here written is, without t; Maspero 'certes, mais')"
+      }
+     ]
+    },
+    {
+     "reading": "wꜥrt",
+     "say": "waret",
+     "q": "0-1:2:3-4",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wꜥrt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tn",
+     "say": "ten",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "irt·n",
+     "say": "ireten",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to do, make (verb; irt·n, the feminine relative form sḏm·n·f, 'which … made')"
+      },
+      {
+       "lemma": "sḏm·n·f",
+       "g": [
+        2
+       ],
+       "gloss": "the n of the relative form sḏm·n·f ('which … has …ed')"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i",
+       "restored": true
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m",
+       "restored": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "ḫmt·s",
+     "say": "khemetes",
+     "q": "0:1:2-3:4-5",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "D53",
+       "role": "phon",
+       "tr": "mt",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z3",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "S29",
+       "role": "suff",
+       "tr": "·s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫmt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "to think, plan, intend (verb; here the passive sḏm·f, 'it was planned')"
+      },
+      {
+       "lemma": "·s",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "not (negation; n + dependent pronoun + adverbial phrase, a negative statement)"
+      }
+     ]
+    },
+    {
+     "reading": "s",
+     "say": "es",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sy",
+       "g": [
+        0
+       ],
+       "gloss": "it (3rd fem. sg. dependent pronoun, written s; the subject after n)"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ib·i",
+     "say": "ibi",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "F34",
+       "role": "log",
+       "tr": "ib"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ib",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 12,
+   "l": "not · devised-I (?) · it · not · know-I · parted-I (?) · from · my-place",
+   "i": "I did not devise (?) it; I do not know what parted me (?) from my place.",
+   "n": "n qmd·i s 'I did not devise (?) it': the negation D35, set over the next sign, with the sḏm·f qmd·i, the negative of the past. qmd is q, m, d (one dark bar, read d) and the man with hand to mouth, with ·i; the last sign of the group, s, is split off as the dependent pronoun s(y) 'it', the flight, as object. Maspero reads qâmadou 's'affliger, prendre le deuil', 'je ne m'affligeai pas', which leaves the s unexplained; the classifier of thought and speech and the object point rather to a verb of planning, 'devise, think out' (?). n rḫ·i 'I do not know' (r, ḫ, the roll, ·i), with a sḏm·f as its object: the next group is the recumbent lion E23 (rw), w, w, d, the walking legs and ·i. Maspero reads aoudou 'se séparer, s'écarter de', but the lion gives no ꜣ; the signs give rwd, read here as a verb of going away, akin to rwi 'go away, depart from' (?), 'that I parted from' (p. 19 l. 1). r ist·i 'from my place': ist is the reed-bundle M40 (is, approx) with t and the house, Maspero's isît 'siège, place, habitation', a spelling of st 'place'. Maspero's note 1: PB l. 224 omits the ·i, which he supplies; it is marked restored.",
+   "words": [
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "qmd·i",
+     "say": "qemedi",
+     "q": "0-1-2-3-4",
+     "glyphs": [
+      {
+       "sign": "N29",
+       "role": "phon",
+       "tr": "q"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qmd",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "s",
+     "say": "es",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sy",
+       "g": [
+        0
+       ],
+       "gloss": "it (3rd fem. sg. dependent pronoun, written s; object of the verb)"
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "rḫ·i",
+     "say": "rekhi",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to know (verb)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rwd·i",
+     "say": "rudi",
+     "q": "0:1-2:3*4-5",
+     "glyphs": [
+      {
+       "sign": "E23",
+       "role": "phon",
+       "tr": "rw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rwd",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ],
+       "gloss": "from (preposition, after a verb of going away)"
+      }
+     ]
+    },
+    {
+     "reading": "ist·i",
+     "say": "isti",
+     "q": "0-1:2-3",
+     "glyphs": [
+      {
+       "sign": "M40",
+       "role": "phon",
+       "tr": "is",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i",
+       "restored": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "st",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "place, seat (noun f.; here written ist, with the reed-bundle M40 is; Maspero's isît 'siège, place, habitation')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 1,
+   "l": "(iw) · like · the-manner · of-a-dream",
+   "i": "It was like a dream.",
+   "n": "Maspero p. 19 l. 1. iw mi sšm rswt 'it was like the manner of a dream': sšm is the sign T31 (sšm, approx) with m, the noun sšmw 'manner, condition' written without its w (Maspero 'condition, état, mesure'). rswt 'dream' is a bar with a small tuft (coded Y1, approx; taken as the sign rs, which writes rs 'wake'), r and s as complements, w, t, the bent stick and a dark lens with a tail as classifier (coded Aa2, approx); Maspero rasouît 'rêve, songe'. The flight came over him as a dream does, without his will.",
+   "words": [
+    {
+     "reading": "iw",
+     "say": "iu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "opens a statement (particle)"
+      }
+     ]
+    },
+    {
+     "reading": "mi",
+     "say": "mi",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "W19",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "sign": "M17",
+       "role": "comp",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mi",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "sšm",
+     "say": "seshem",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "T31",
+       "role": "phon",
+       "tr": "sšm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sšmw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "manner, condition (noun m.; here written sšm, without w; mi sšm 'after the manner of'; Maspero 'condition, état, mesure')"
+      }
+     ]
+    },
+    {
+     "reading": "rswt",
+     "say": "resut",
+     "q": "0:1-2-3:4-5-6",
+     "glyphs": [
+      {
+       "sign": "Y1",
+       "role": "phon",
+       "tr": "rs",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Aa2",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rswt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 1,
+   "l": "like · sees · himself · a-Delta-man · in · Elephantine\na-man · of · the-marsh · in · the-Southern-Land",
+   "i": "as when a man of the Delta sees himself in Elephantine,\na man of the marshes in the Southern Land (?).",
+   "n": "mi mꜣꜣ sw idḥy m ꜣbw 'as a Delta-man sees himself in Elephantine': mi 'like, as' with a sḏm·f; mꜣꜣ 'see' is the sickle U1 (mꜣ) with the eye as classifier and ꜣ twice; sw 'him' (the sedge with w) is its object, here the subject himself, and the noun subject idḥy follows the pronoun, as Egyptian order wants. idḥy is i, d, ḥ, two reeds y and a classifier printed as sprays over a dish (coded Q7, approx; a clump of papyrus would be expected) with a man: a nisba, 'one of the Delta marshes (idḥw)', Maspero 'l'homme d'Adḥou, l'homme du Delta'. ꜣbw 'Elephantine' (p. 19 l. 2) is the sign U23 (ꜣb, approx) with b, w, a dark blob (coded Aa2, approx) and the hill: the town at the First Cataract, at the far south of Egypt. s n ḫꜣt 'a man of the marsh': s 'man' is the bolt with a seated man and a stroke; ḫꜣt is the leaf M12 (ḫꜣ) with w, t, the place classifier and strokes (w written, not read), Maspero's khâît 'le marais, la partie marécageuse de l'Égypte'. This one word is printed from the Ramesseum papyrus (PR l. 66): Maspero's note 2 says PB l. 226 writes it otherwise. m tꜣ-ḫnty 'in the Southern Land': tꜣ with its classifier, then the face D19 (ḫnt, approx) with t, the two strokes y and the hill, Maspero's ta-Khonti 'le pays de Nubie'; the reading tꜣ-ḫnty follows his and the signs (?). The two lines say the same thing twice: a man of the far north who finds himself at the far south, not knowing how he came there.",
+   "words": [
+    {
+     "reading": "mi",
+     "say": "mi",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "W19",
+       "role": "phon",
+       "tr": "mi"
+      },
+      {
+       "sign": "M17",
+       "role": "comp",
+       "tr": "i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mi",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mꜣꜣ",
+     "say": "maa",
+     "q": "0:1-2-3",
+     "glyphs": [
+      {
+       "sign": "U1",
+       "role": "phon",
+       "tr": "mꜣ"
+      },
+      {
+       "sign": "D4",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mꜣꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to see (verb; here the sḏm·f, 'sees')"
+      }
+     ]
+    },
+    {
+     "reading": "sw",
+     "say": "su",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M23",
+       "role": "phon",
+       "tr": "sw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "himself, him (3rd masc. sg. dependent pronoun, object of the verb; here of the subject himself)"
+      }
+     ]
+    },
+    {
+     "reading": "idḥy",
+     "say": "idehi",
+     "q": "0:1-2-3-4-5-6",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "Q7",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "idḥy",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ꜣbw",
+     "say": "Abu",
+     "q": "0-1-2-3:4",
+     "glyphs": [
+      {
+       "sign": "U23",
+       "role": "phon",
+       "tr": "ꜣb",
+       "approx": true
+      },
+      {
+       "sign": "D58",
+       "role": "comp",
+       "tr": "b"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Aa2",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣbw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "s",
+     "say": "se",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "s",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫꜣt",
+     "say": "khat",
+     "q": "0:1-2*3:4",
+     "glyphs": [
+      {
+       "sign": "M12",
+       "role": "phon",
+       "tr": "ḫꜣ",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫꜣt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "tꜣ-ḫnty",
+     "say": "Ta-khenti",
+     "q": "0:1*2-3*4*5:6",
+     "glyphs": [
+      {
+       "sign": "N16",
+       "role": "log",
+       "tr": "tꜣ"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D19",
+       "role": "phon",
+       "tr": "ḫnt",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z4",
+       "role": "phon",
+       "tr": "y"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ-ḫnty",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 2,
+   "p": true,
+   "l": "not · was-afraid-I · not · one-ran · after-me",
+   "i": "I was not afraid; no one ran after me.",
+   "n": "Maspero p. 19 l. 2. n snḏ·i 'I was not afraid': n sḏm·f, the negative of the past; snḏ is the plucked goose with the man with hand to mouth, and ·i. n sḫs·tw m-sꜣ·i 'no one ran after me': the negation D35 set over the bolt s, the ring ḫ (printed empty) and a second bolt s, then t and the walking legs: sḫs 'run' in the sḏm·tw·f, with the w of tw not written and the classifier printed after the t; n sḏm·tw·f, 'one did not run'. m-sꜣ·i 'after me' (p. 19 l. 3) is the owl m with the sign Aa18 (sꜣ, approx), a stroke and ·i: m-sꜣ 'behind, after'. Maspero's Glossaire has no entry for sḫs; 'run, hasten' is the verb's usual sense (?). He was not chased out of Egypt.",
+   "words": [
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "snḏ·i",
+     "say": "senedji",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "G54",
+       "role": "phon",
+       "tr": "snḏ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "snḏ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to fear, be afraid (verb)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "sḫs·tw",
+     "say": "sekhestu",
+     "q": "0:1:2-3*4",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḫs",
+       "g": [
+        0,
+        1,
+        2,
+        4
+       ]
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        3
+       ],
+       "gloss": "the tw of the sḏm·tw·f, here written t alone ('one …')"
+      }
+     ]
+    },
+    {
+     "reading": "m-sꜣ·i",
+     "say": "em-sai",
+     "q": "0-1:2-3",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "Aa18",
+       "role": "phon",
+       "tr": "sꜣ",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m-sꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "after, behind (compound preposition)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 3,
+   "l": "not · heard-I · a-saying · of-a-wretch · not · was-heard · my-name · in · the-mouth · of-the-herald",
+   "i": "I heard no word of a wretch, and my name was not heard in the mouth of the herald.",
+   "n": "The words of Sinuhe's account to Amunenshi in sinuhe-02 (Maspero p. 7 l. 3), here said again to the king, and rendered as there. n sḏm·i 'I did not hear': n sḏm·f, the negative of the past; sḏm is the ear (F21, approx; set under the negation) with m and ·i. ṯs ḥwrw 'a wretch's saying': ṯs is the knotted cloth S24 (ṯs, approx) with the bolt and the roll; ḥwrw 'wretch, a base man' is ḥ, the swallow G36 (wr) with r, w and a second long-tailed bird as classifier, perhaps the sparrow G37 of what is bad. n sḏm·tw rn·i 'my name was not heard': sḏm·tw (ear, m, t, w), the passive; rn·i 'my name' (r, n, ·i). m rꜣ wḥmw 'in the mouth of the herald' (p. 19 l. 4): wḥmw is the wḥm sign (the cross is given no value), m, w, the man with hand to mouth and a man. Maspero's note 3: PB l. 228 omits the last man, which he supplies; it is marked restored. No one spoke against him, and he was never named as a wrongdoer.",
+   "words": [
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "sḏm·i",
+     "say": "sedjemi",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "F21",
+       "role": "phon",
+       "tr": "sḏm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḏm",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ṯs",
+     "say": "tjes",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "S24",
+       "role": "phon",
+       "tr": "ṯs",
+       "approx": true
+      },
+      {
+       "sign": "O34",
+       "role": "comp",
+       "tr": "z"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ṯs",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "saying, utterance (noun m.)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥwrw",
+     "say": "huru",
+     "q": "0-1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "G36",
+       "role": "phon",
+       "tr": "wr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "G36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥwrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n sḏm·f, the negative of the past)"
+      }
+     ]
+    },
+    {
+     "reading": "sḏm·tw",
+     "say": "sedjemtu",
+     "q": "0-1-2-3",
+     "glyphs": [
+      {
+       "sign": "F21",
+       "role": "phon",
+       "tr": "sḏm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sḏm",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rn·i",
+     "say": "reni",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rn",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "rꜣ",
+     "say": "ra",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "log",
+       "tr": "rꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "mouth (noun m.)"
+      }
+     ]
+    },
+    {
+     "reading": "wḥmw",
+     "say": "wehemu",
+     "q": "0:1-2-3-4-5",
+     "glyphs": [
+      {
+       "sign": "Z9",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "F25",
+       "role": "phon",
+       "tr": "wḥm",
+       "approx": true
+      },
+      {
+       "sign": "G17",
+       "role": "comp",
+       "tr": "m"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": "",
+       "restored": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wḥmw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 4,
+   "l": "except-that · quivered (?) · my-limbs · my-feet · were · running\nmy-heart · was · leading-me",
+   "i": "Only my limbs were trembling (?), my feet were running,\nmy heart was leading me,",
+   "n": "wpw-ḥr 'except': the horns F13 (wp, approx) with p and w and a cross as classifier (Z9), then the face ḥr with a stroke; Maspero prints the two as separate groups (ouâpou ḥar, 'excepté') and they are joined here as the compound preposition. nftft is n, f, t, f, t (Maspero notes that the crosses at the heads of the vipers are their horns) and a long-tailed bird as classifier: the doubled verb that in sinuhe-01 described Sinuhe creeping into hiding; here Maspero gives 'tressauter', 'quiver, twitch' (?). It is the infinitive after wpw-ḥr, with ḥꜥw·i 'my limbs' (ḥ, ꜥ, the coil w, strokes, ·i) as its subject. Maspero's note 4: Vogelsang reads the nftft group as the original has it (PB l. 228). rdwy·i ḥr htht 'my feet were running' (p. 19 l. 5): rdwy is r, d, two legs D56 and ·i, the dual; ḥr with the infinitive, the progressive; htht is h (the square O4), t, h, t and the walking legs, a doubled verb of running, Maspero's ḥéthâîtou 'courir' (?). ib·i ḥr ḫrp·i 'my heart was leading me': ḫrp is the ring ḫ (printed empty), r, p and the arm as classifier of action, with ·i as its object; Maspero 'être le premier, dominer, conduire'. His body and his heart acted without him.",
+   "words": [
+    {
+     "reading": "wpw-ḥr",
+     "say": "wepu-her",
+     "q": "0:1-2-3-4:5",
+     "glyphs": [
+      {
+       "sign": "F13",
+       "role": "phon",
+       "tr": "wp",
+       "approx": true
+      },
+      {
+       "sign": "Q3",
+       "role": "comp",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "Z9",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wpw-ḥr",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nftft",
+     "say": "neftefet",
+     "q": "0:1:2-3:4-5",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nftft",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "to quiver, twitch (?) (verb; reduplicated; Maspero 'ramper; ici tressauter')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥꜥw·i",
+     "say": "haui",
+     "q": "0-1:2*3-4",
+     "glyphs": [
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "Z7",
+       "role": "phon",
+       "tr": "w",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥꜥw",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rdwy·i",
+     "say": "redwii",
+     "q": "0:1-2-3-4",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rd",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "foot, leg (noun m.; dual rdwy 'the two feet')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "on (preposition; ḥr + infinitive, the progressive 'were …ing')"
+      }
+     ]
+    },
+    {
+     "reading": "htht",
+     "say": "hetehet",
+     "q": "0:1-2:3-4",
+     "glyphs": [
+      {
+       "sign": "O4",
+       "role": "phon",
+       "tr": "h"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O4",
+       "role": "phon",
+       "tr": "h"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "htht",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ib·i",
+     "say": "ibi",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "F34",
+       "role": "log",
+       "tr": "ib"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ib",
+       "g": [
+        0,
+        1
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "on (preposition; ḥr + infinitive, the progressive 'was …ing')"
+      }
+     ]
+    },
+    {
+     "reading": "ḫrp·i",
+     "say": "kherepi",
+     "q": "0:1-2:3-4",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "D36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫrp",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to lead, direct (verb; here the infinitive after ḥr, with ·i as object; Maspero 'être le premier, dominer, conduire')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 5,
+   "l": "the-god · who-ordained · flight · this · was · drawing-me",
+   "i": "the god who had ordained this flight was drawing me on.",
+   "n": "nṯr šꜣ wꜥrt tn 'the god who ordained this flight': nṯr (the flag R8) as the subject; šꜣ 'ordain, decree' is the plant M8 (šꜣ) with ꜣ and a knotted stroke, a participle, with wꜥrt tn 'this flight' as its object (Maspero 'shâou, prédestiner, décréter'). ḥr stꜣ·i 'was drawing me': ḥr with the infinitive of stꜣ 'drag, draw along', written s, t, a small dark comma (coded F51, approx; not read), ꜣ twice, the spiral threaded on a bar V2 (stꜣ, approx) and the walking legs, with ·i as its object. In sinuhe-04 Sinuhe called on 'the god, whichever you are, who ordained my flight'; here he names the same god as the mover of it.",
+   "words": [
+    {
+     "reading": "nṯr",
+     "say": "netjer",
+     "glyphs": [
+      {
+       "sign": "R8",
+       "role": "log",
+       "tr": "nṯr",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nṯr",
+       "g": [
+        0
+       ],
+       "gloss": "god (noun m.)"
+      }
+     ]
+    },
+    {
+     "reading": "šꜣ",
+     "say": "sha",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "M8",
+       "role": "phon",
+       "tr": "šꜣ",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "šꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to ordain, decree (verb; here the participle, 'who ordained')"
+      }
+     ]
+    },
+    {
+     "reading": "wꜥrt",
+     "say": "waret",
+     "q": "0-1:2:3-4",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D56",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wꜥrt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "tn",
+     "say": "ten",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "on (preposition; ḥr + infinitive, the progressive 'was …ing')"
+      }
+     ]
+    },
+    {
+     "reading": "stꜣ·i",
+     "say": "setai",
+     "q": "0-1:2-3-4-5:6-7",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "F51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G1",
+       "role": "comp",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "V2",
+       "role": "phon",
+       "tr": "stꜣ",
+       "approx": true
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "stꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "gloss": "to drag, draw along (verb; here the infinitive after ḥr, with ·i as object, 'drawing me')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "p": true,
+   "l": "not · I · (is) · high · of-back · moreover",
+   "i": "Nor was I proud of heart (?).",
+   "n": "Maspero p. 19 l. 6. n ink is: the negation n with the independent pronoun ink 'I' and the particle is, the negation of a sentence without a verb, 'I am not …'. ink is written with the pot W24 (in, approx; set under the negation), k and the seated man, as in sinuhe-01; is is i and s. qꜣ sꜣ 'high of back': qꜣ 'high' is q, ꜣ and a man with raised arms (A28, approx), and sꜣ 'back' is the sign Aa18 with a stroke: Maspero 'qâouî-sâ, orgueilleux', a man who holds his back stiff, the proud (?). gr (the ring-stand W11, approx, with r) is Maspero's gârou 'or, mais, donc', the enclitic particle 'moreover, also', written without t; it is taken with this sentence, since an enclitic cannot open the next (?). Sinuhe did not leave out of pride or defiance.",
+   "words": [
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "D35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "not (negation; n … is, the negation of a sentence without a verb)"
+      }
+     ]
+    },
+    {
+     "reading": "ink",
+     "say": "inek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "W24",
+       "role": "phon",
+       "tr": "in",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ink",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "is",
+     "say": "is",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "is",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "indeed (particle stressing what precedes; n ink is 'I am not', the negation of a sentence without a verb)"
+      }
+     ]
+    },
+    {
+     "reading": "qꜣ",
+     "say": "qa",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "N29",
+       "role": "phon",
+       "tr": "q"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "A28",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "qꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "high (adjective; qꜣ sꜣ 'high of back', haughty; Maspero 'qâouî-sâ, orgueilleux')"
+      }
+     ]
+    },
+    {
+     "reading": "sꜣ",
+     "say": "sa",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "Aa18",
+       "role": "log",
+       "tr": "sꜣ",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "back (noun m.; qꜣ sꜣ 'high of back', haughty)"
+      }
+     ]
+    },
+    {
+     "reading": "gr",
+     "say": "ger",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "W11",
+       "role": "phon",
+       "tr": "g",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "gr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "also, moreover (enclitic particle; written without t; Maspero 'or, mais, donc, ainsi')"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "l": "fears · a-man · who-knows · the-land",
+   "i": "A man who knows his land is afraid (?).",
+   "n": "snḏ s rḫ tꜣ: snḏ (the goose, the man with hand to mouth) is the sḏm·f of a general truth, 'fears'; s 'a man' (the bolt with a seated man and a stroke) is its subject, and rḫ tꜣ 'who knows the land' (r, ḫ, the roll; the plain bar tꜣ with its classifier and a stroke) a participle with its object. The sense is taken from what follows: anyone who knows the country stands in awe of the king, whose fear is everywhere (?). Maspero has no rendering of the clause.",
+   "words": [
+    {
+     "reading": "snḏ",
+     "say": "senedj",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "G54",
+       "role": "phon",
+       "tr": "snḏ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "snḏ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to fear, be afraid (verb; here the sḏm·f of a general truth, 'fears')"
+      }
+     ]
+    },
+    {
+     "reading": "s",
+     "say": "se",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "O34",
+       "role": "phon",
+       "tr": "z"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "s",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "rḫ",
+     "say": "rekh",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to know (verb; here the participle, 'who knows')"
+      }
+     ]
+    },
+    {
+     "reading": "tꜣ",
+     "say": "ta",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "N17",
+       "role": "log",
+       "tr": "tꜣ"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "land (noun m.; here one's own land (?))"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 6,
+   "l": "has-put · Ra · the-fear-of-you · throughout · the-land\nthe-dread-of-you · in · foreign-land · every",
+   "i": "Ra has put the fear of you throughout the land,\nand the dread of you in every foreign land.",
+   "n": "di·n rꜥ snḏ·k ḫt tꜣ: the arm (printed like ꜥ, coded D36, approx) is read as the giving arm di by sense, with n: the sḏm·n·f of rdi 'give, put' without its r, 'Ra has put'. Maspero has no entry for the group. rꜥ is r, ꜥ, the sun and the seated god. snḏ·k 'the fear of you' (the goose, the man with hand to mouth, ·k): the suffix is the one feared. ḫt tꜣ 'throughout the land' (p. 19 l. 7): ḫt is the branch M3 (ḫt) with ḫ, t and the walking legs, the preposition 'through'; tꜣ, the plain bar with its classifier. ḥryt·k 'the dread of you' is ḥ, the face D2 (ḥr) with r, a small arch (V20, approx), the man with a stick and ·k, as in sinuhe-04; m ḫꜣst nbt 'in every foreign land': ḫꜣst is the hill sign with t and a stroke, nbt (the basket and t) agrees with it. Maspero's note 5: in PB l. 232 the t of nbt stands after another sign (a placement note).",
+   "words": [
+    {
+     "reading": "di·n",
+     "say": "dien",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "di",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rdi",
+       "g": [
+        0
+       ],
+       "gloss": "to give, put (verb; di, written without r; the arm, printed like ꜥ, read di by sense)"
+      },
+      {
+       "lemma": "sḏm·n·f",
+       "g": [
+        1
+       ],
+       "gloss": "the n of the sḏm·n·f, marking a completed action ('has …')"
+      }
+     ]
+    },
+    {
+     "reading": "rꜥ",
+     "say": "Ra",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜥ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "Ra, the sun-god (god's name)"
+      }
+     ]
+    },
+    {
+     "reading": "snḏ·k",
+     "say": "senedjek",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "G54",
+       "role": "phon",
+       "tr": "snḏ",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "snḏ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "fear (noun m.; snḏ·k 'the fear of you')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫt",
+     "say": "khet",
+     "q": "0:1*2:3",
+     "glyphs": [
+      {
+       "sign": "M3",
+       "role": "phon",
+       "tr": "ḫt"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "through, throughout (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "tꜣ",
+     "say": "ta",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "N17",
+       "role": "log",
+       "tr": "tꜣ"
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "land (noun m.)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥryt·k",
+     "say": "heritek",
+     "q": "0-1:2:3-4-5",
+     "glyphs": [
+      {
+       "sign": "V28",
+       "role": "comp",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "D2",
+       "role": "phon",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "V20",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A24",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥryt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "fear, dread (noun f.; ḥryt·k 'the dread of you'; Maspero 'crainte, effroi, terreur')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ḫꜣst",
+     "say": "khaset",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "N25",
+       "role": "log",
+       "tr": "ḫꜣst"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫꜣst",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nbt",
+     "say": "nebet",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "every (adjective, after its noun; f. nbt)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 7,
+   "l": "look · I · in · the-Residence · look · I · in · place · this",
+   "i": "Whether I am in the Residence or in this place,",
+   "n": "mk wi: the owl m over the arm, k and the seated man (Glossaire maâ-koui). mk 'look' is written with the arm, as in sinuhe-04 (the arm is written, not read); the seated man is split off as the dependent pronoun wi 'I', written with the man alone, as in sinuhe-04. mk takes a dependent pronoun as its subject and an adverbial predicate: mk wi m ẖnw 'look, I am in the Residence', ẖnw (the animal-belly sign F32, ẖ, approx, n, the pot nw, w and a small house) being Maspero's 'l'intérieur, la cour; le pays, la patrie'. mk wi m ist tn (p. 19 l. 8) 'look, I am in this place': ist is the reed-bundle with t and the house, as on p. 19 l. 1. Sinuhe is abroad, so the two clauses with mk are taken as alternatives, 'whether … or' (?): wherever he is, what follows holds.",
+   "words": [
+    {
+     "reading": "mk",
+     "say": "mek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mk",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "look (particle; here mk … mk, 'whether … or' (?))"
+      }
+     ]
+    },
+    {
+     "reading": "wi",
+     "say": "wi",
+     "glyphs": [
+      {
+       "sign": "A1",
+       "role": "log",
+       "tr": "wi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wi",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ẖnw",
+     "say": "khenu",
+     "q": "0:1-2-3-4",
+     "glyphs": [
+      {
+       "sign": "F32",
+       "role": "phon",
+       "tr": "ẖ",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "W24",
+       "role": "comp",
+       "tr": "nw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ẖnw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "the Residence, the royal city and court (noun m.; Maspero here 'le pays, la patrie')"
+      }
+     ]
+    },
+    {
+     "reading": "mk",
+     "say": "mek",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mk",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "look (particle; here mk … mk, 'whether … or' (?))"
+      }
+     ]
+    },
+    {
+     "reading": "wi",
+     "say": "wi",
+     "glyphs": [
+      {
+       "sign": "A1",
+       "role": "log",
+       "tr": "wi"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wi",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ist",
+     "say": "iset",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "M40",
+       "role": "phon",
+       "tr": "is",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "st",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "place, seat (noun f.; here written ist, with the reed-bundle M40 is; Maspero's isît 'siège, place, habitation')"
+      }
+     ]
+    },
+    {
+     "reading": "tn",
+     "say": "ten",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 8,
+   "l": "you · (is) · who-cover · horizon · this",
+   "i": "it is you who cover this horizon.",
+   "n": "ntk is ḥbs ꜣḫt tn: ntk 'you' (n, t, k) is the independent pronoun, which with a participle makes 'it is you who …'; is (i, s) is the particle that stresses what goes before it. ḥbs 'who covers' is ḥ, b, s and a cloth on two legs (coded S28, approx), the verb 'clothe, cover' (Maspero takes it as the noun 'étoffe, vêtement, voile'). ꜣḫt tn 'this horizon': the sun rising between the hills N27 (ꜣḫt, approx) with t and the house; Maspero 'horizon; ici la cour', the court as the place where the king rises like the sun. The king's protection spreads over the whole of the world the sun shines on.",
+   "words": [
+    {
+     "reading": "ntk",
+     "say": "netek",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ntk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "is",
+     "say": "is",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "is",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "indeed (particle stressing what precedes; ntk is 'it is you')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥbs",
+     "say": "hebes",
+     "q": "0-1-2-3",
+     "glyphs": [
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "S28",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥbs",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to cover, clothe (verb; here the participle after ntk, 'who covers'; Maspero 'étoffe, vêtement, voile')"
+      }
+     ]
+    },
+    {
+     "reading": "ꜣḫt",
+     "say": "akhet",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "N27",
+       "role": "log",
+       "tr": "ꜣḫ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜣḫt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "horizon (noun f.; here, in Maspero's reading, the court)"
+      }
+     ]
+    },
+    {
+     "reading": "tn",
+     "say": "ten",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tn",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 8,
+   "l": "rises · the-sun-disk · for · love-of-you\nthe-water · in · the-river · is-drunk-it · when-you-wish",
+   "i": "The sun rises for love of you;\nthe water in the river is drunk when you wish it.",
+   "n": "wbn itn n mrwt·k: wbn 'rise' (w, b, n and the sun) is the sḏm·f with itn 'the sun-disk' (i, t, n, the sun) as its subject. n mrwt·k 'for love of you': n with mrwt 'love' (the hoe, r, t, the man with hand to mouth, ·k); Maspero 'ne-marouîte-k, à ton gré'. mw m itrw 'the water in the river': mw is three ripples (N35A); itrw is i, t, r, w, the canal N36 (approx) and strokes (p. 19 l. 9). swr·tw·f 'it is drunk': s, the swallow wr with r, i, t, the man with hand to mouth and ·f, the passive sḏm·tw·f of swri 'drink', the w of tw not written and the i of the verb set before it. mr·k 'when you wish': the hoe, r, the man with hand to mouth and ·k, a sḏm·f in a clause of circumstance. The king is spoken of as the god on whom the sun and the river depend.",
+   "words": [
+    {
+     "reading": "wbn",
+     "say": "weben",
+     "q": "0-1-2:3",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "D58",
+       "role": "phon",
+       "tr": "b"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wbn",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "to rise, shine forth (verb; of the sun; here the sḏm·f)"
+      }
+     ]
+    },
+    {
+     "reading": "itn",
+     "say": "iten",
+     "q": "0-1:2:3",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "itn",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "for (preposition; n mrwt 'for love of, for the sake of')"
+      }
+     ]
+    },
+    {
+     "reading": "mrwt·k",
+     "say": "merutek",
+     "q": "0:1:2-3:4",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mrwt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mw",
+     "say": "mu",
+     "glyphs": [
+      {
+       "sign": "N35A",
+       "role": "log",
+       "tr": "mw"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mw",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "itrw",
+     "say": "iteru",
+     "q": "0-1:2-3-4:5",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "N36",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "itrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "gloss": "river (noun; the Nile, here the river in general (?); Maspero 'cours d'eau, fleuves, canaux')"
+      }
+     ]
+    },
+    {
+     "reading": "swr·tw·f",
+     "say": "surtuf",
+     "q": "0-1:2-3-4-5:6",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "G36",
+       "role": "phon",
+       "tr": "wr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "swri",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        5
+       ],
+       "gloss": "to drink (verb; its final i written before the tw and not read)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        4
+       ],
+       "gloss": "the tw of the passive sḏm·tw·f, here written t alone"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mr·k",
+     "say": "merek",
+     "q": "0:1-2:3",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mri",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to wish, desire (verb; here a sḏm·f in a clause of circumstance, 'when you wish')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 9,
+   "l": "the-air · in · the-sky · is-breathed-it · when-you-say",
+   "i": "The air in the sky is breathed when you say so.",
+   "n": "nfw m pt: nfw 'air, breath' is the sail P5 (approx) with w (house rule: nfw, not ṯꜣw); pt 'the sky' is p, t and the sky sign. ḫnm·tw·f 'it is breathed': ḫ (the ring, printed empty), n, i, m, t, the nose D19 (approx) and the man with hand to mouth, with ·f: the passive sḏm·tw·f of ḫnm 'smell, breathe in', the i written and not read and the w of tw not written. It is not ẖnm 'join' (written with the jug W9). ḏd·k 'when you say (so)' (p. 19 l. 10): the cobra ḏ, the hand d and ·k, a sḏm·f in a clause of circumstance, as mr·k above.",
+   "words": [
+    {
+     "reading": "nfw",
+     "say": "nefu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "P5",
+       "role": "log",
+       "tr": "nfw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nfw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "pt",
+     "say": "pet",
+     "q": "0*1:2",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pt",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫnm·tw·f",
+     "say": "khenemtuf",
+     "q": "0:1-2-3-4:5-6:7",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ",
+       "approx": true
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "D19",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫnm",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+       ],
+       "gloss": "to smell, breathe in (verb; written with the nose; the i between n and m is written and not read)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        4
+       ],
+       "gloss": "the tw of the passive sḏm·tw·f, here written t alone"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḏd·k",
+     "say": "djedek",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "I10",
+       "role": "phon",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏd",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to say, speak (verb; here a sḏm·f in a clause of circumstance, 'when you say (so)')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 10,
+   "p": true,
+   "l": "(iw) · the-servant · here · will · hand-over · my-dependants (?) · which-made · the-servant · here · in · place · this",
+   "i": "The servant here will hand over the dependants (?) that the servant here has gained in this place.",
+   "n": "Maspero p. 19 l. 10. iw bꜣk im r + infinitive: iw with a subject and r with an infinitive is the future, 'X will …'. swḏt 'hand over, bequeath' is s, the stick V25 (wḏ, approx), the cobra ḏ, t and the roll: the causative of wḏi, here the infinitive with its t; Maspero 'sâouâzît, léguer'. The next word is the uncertain one of the line: a bird with raised wings (coded G41, approx), t, a stroke, a man, a woman, strokes and a second man, read as ·i. Maspero reads it zaâtiou (?) 'compagnons, hommes-liges, comtes', and the reading ḏꜣtyw·i 'my dependants' follows him and the classifiers of people; the value ḏꜣ for the bird is his, not the sign's (?). ir·n bꜣk im 'which the servant here made': the eye ir with n, the relative form sḏm·n·f, its subject bꜣk im; 'made' of people, those he has gained (or begotten) abroad (?). m ist tn 'in this place' (p. 19 l. 11): ist as before. The walking legs printed after tn belong by sense to the next word, iwt (Maspero's Glossaire quotes them so, s.v. éiouît); the build keeps them where they are printed, in the group of tn, as a sign not read there. Sinuhe will settle his affairs abroad before he comes home.",
+   "words": [
+    {
+     "reading": "iw",
+     "say": "iu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "opens a statement (particle)"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ],
+       "gloss": "to (preposition; iw X r + infinitive, the future 'X will …')"
+      }
+     ]
+    },
+    {
+     "reading": "swḏt",
+     "say": "sewedjet",
+     "q": "0-1-2:3:4",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "V25",
+       "role": "phon",
+       "tr": "wḏ",
+       "approx": true
+      },
+      {
+       "sign": "I10",
+       "role": "comp",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "swḏ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḏꜣtyw·i",
+     "say": "djatiui",
+     "q": "0-1:2-3*4:5-6",
+     "glyphs": [
+      {
+       "sign": "G41",
+       "role": "phon",
+       "tr": "ḏꜣ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "B1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏꜣtyw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ir·n",
+     "say": "iren",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0
+       ],
+       "gloss": "to do, make (verb; ir·n, the relative form sḏm·n·f, 'which … made')"
+      },
+      {
+       "lemma": "sḏm·n·f",
+       "g": [
+        1
+       ],
+       "gloss": "the n of the relative form sḏm·n·f ('which … has …ed')"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "ist",
+     "say": "iset",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "M40",
+       "role": "phon",
+       "tr": "is",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "O1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "st",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "place, seat (noun f.; here written ist, with the reed-bundle M40 is; Maspero's isît 'siège, place, habitation')"
+      }
+     ]
+    },
+    {
+     "reading": "tn",
+     "say": "ten",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "D54",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tn",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "this (demonstrative, f. sg., after its noun; the walking legs printed after it belong by sense to iwt, the next word)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 11,
+   "l": "a-coming · it-is · what-is-done · for · the-servant · here\nwhat-does · your-Majesty · is-according-to · his-wish",
+   "i": "What is being done for the servant here is a homecoming (?);\nwhat Your Majesty does is as he wishes.",
+   "n": "iwt pw irt r bꜣk im: a sentence 'A pw B', 'B is A'. iwt 'a coming' is w and t (the reed not written, the walking legs printed with the word before: see the last unit; Maspero 'éiouît pou, puisqu'on est venu'). pw (p, w). irt (the eye ir with r and t) is taken as the feminine passive participle used as a noun, 'what is done', with r bꜣk im 'to, for the servant here': what is being done for him is a homecoming (?). Maspero's own paraphrase takes iwt pw as 'since one has come', and the clause is marked (?). irt ḥm·k m mrwt·f 'what Your Majesty does is as he wishes' (p. 19 l. 11): irt (eye, t) is the relative form used as a noun, with ḥm·k as its subject; m mrwt·f 'according to his wish' (the hoe, r, t, the man with hand to mouth, ·f; Maspero 'me marouîte-f, à son bon plaisir') is the adverbial predicate. The ·f is His Majesty, spoken of in the third person after the second.",
+   "words": [
+    {
+     "reading": "iwt",
+     "say": "iut",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iwi",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to come (verb; iwt, the infinitive, 'a coming'; written w and t, its reed not written and its walking legs printed with the word before) (?)"
+      }
+     ]
+    },
+    {
+     "reading": "pw",
+     "say": "pu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "it is (pw as copula: 'A pw B', 'B is A')"
+      }
+     ]
+    },
+    {
+     "reading": "irt",
+     "say": "iret",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to do (verb; irt, the feminine passive participle used as a noun, 'what is done'; irt r 'what is done to')"
+      }
+     ]
+    },
+    {
+     "reading": "r",
+     "say": "er",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "r",
+       "g": [
+        0
+       ],
+       "gloss": "to, for (preposition; of the person to whom something is done)"
+      }
+     ]
+    },
+    {
+     "reading": "bꜣk",
+     "say": "bak",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "G29",
+       "role": "phon",
+       "tr": "bꜣ"
+      },
+      {
+       "sign": "V31",
+       "role": "phon",
+       "tr": "k"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "bꜣk",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "im",
+     "say": "im",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "im",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "here (adverb; bꜣk im 'the servant here', a writer speaking of himself)"
+      }
+     ]
+    },
+    {
+     "reading": "irt",
+     "say": "iret",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to do (verb; irt, the feminine relative form used as a noun, 'what … does')"
+      }
+     ]
+    },
+    {
+     "reading": "ḥm·k",
+     "say": "hemek",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "U36",
+       "role": "log",
+       "tr": "ḥm"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥm",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Majesty (noun m.; ḥm·k 'Your Majesty')"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "according to (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "mrwt·f",
+     "say": "merutef",
+     "q": "0:1:2-3:4",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mrwt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "wish, desire (noun f.; m mrwt·f 'as he wishes'; Maspero 'me marouîte-f, à son bon plaisir')"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 11,
+   "l": "one-lives · on · the-breath · of · what-you-give",
+   "i": "One lives on the breath that you give.",
+   "n": "ꜥnḫ·tw: the ankh S34 (ꜥnḫ) with n and ḫ (an empty ring), then t and w (p. 19 l. 12), printed as two groups and joined here: the sḏm·tw·f with the impersonal tw, 'one lives'. Maspero's tou 'flexion du passif' is the same tw. m nfw 'on the breath' (the sail with w). n dd·k 'of what you give': the genitive n with dd, two arms (printed like ꜥ, coded D36, approx) read as d d by sense, and ·k: dd·k, the imperfective relative form of rdi, 'what you give', as after the genitive n in sinuhe-03 (house rendering). Life itself is the king's gift.",
+   "words": [
+    {
+     "reading": "ꜥnḫ·tw",
+     "say": "ankhtu",
+     "q": "0-1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "S34",
+       "role": "phon",
+       "tr": "ꜥnḫ"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥnḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to live (verb)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        3,
+        4
+       ],
+       "gloss": "the tw of the sḏm·tw·f, the impersonal 'one …'"
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "on, by (preposition; of what one lives on)"
+      }
+     ]
+    },
+    {
+     "reading": "nfw",
+     "say": "nefu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "P5",
+       "role": "log",
+       "tr": "nfw",
+       "approx": true
+      },
+      {
+       "sign": "G43",
+       "role": "comp",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nfw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ny",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "dd·k",
+     "say": "dedek",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rdi",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to give (verb; dd, the imperfective relative form, 'what … gives'; the two arms, printed like ꜥ, read d by sense)"
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 12,
+   "l": "love · Ra · Horus · Hathor · your-nose · this · august\nwho-is-loved-by · Montu · lord · of-Thebes · may-live-he · for-ever",
+   "i": "Ra, Horus and Hathor love this august nose of yours,\nbeloved of Montu, lord of Thebes. May he live for ever!",
+   "n": "mr 'love' is the hoe U7 (mr, approx) with r and the man with hand to mouth, the sḏm·f, with three gods as its subject. rꜥ 'Ra' (r, ꜥ, the sun, the seated god): Maspero's note 6 says PB l. 237 has only the sun and the god; he supplies r and ꜥ, which are marked restored. ḥr 'Horus' (the falcon with the god). ḥwt-ḥr 'Hathor' (p. 19 l. 12) is the enclosure O6 (ḥwt, approx) with t, the face ḥr with r, and a seated goddess (B1, approx): 'the house of Horus'. fnd·k pw špss 'this august nose of yours': fnd is f, n, d (for ḏ) and the nose D19 (approx), the nose that breathes the breath of life, standing for the king; pw follows the suffix as the demonstrative 'this'; špss 'august, noble' (p. 20 l. 1) is the seated noble A51 (šps, approx) with s, s and a knotted stroke. mrrw mnṯw 'beloved of Montu': the hoe with r, r, w and the man with hand to mouth, the imperfective passive participle of mri with the one who loves after it (Maspero takes it as 'celui qui aime'). mnṯw 'Montu' (the gaming-board mn, n, the rope ṯ, w and the seated god) is nb wꜣst 'lord of Thebes': wꜣst is the sceptre S40 (wꜣs), t and the town sign. ꜥnḫ·f ḏt 'may he live for ever' (the ankh with n, ḫ and ·f; the cobra ḏ, t and the bar of land): a sḏm·f of wish, the formula that follows the king. The letter ends here.",
+   "words": [
+    {
+     "reading": "mr",
+     "say": "mer",
+     "q": "0:1-2",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mri",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to love (verb; here the sḏm·f, 'love')"
+      }
+     ]
+    },
+    {
+     "reading": "rꜥ",
+     "say": "Ra",
+     "q": "0:1:2-3",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r",
+       "restored": true
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "ꜥ",
+       "restored": true
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rꜥ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "Ra, the sun-god (god's name)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "Horus",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "G5",
+       "role": "log",
+       "tr": "ḥr"
+      },
+      {
+       "sign": "A51",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "Horus (god's name)"
+      }
+     ]
+    },
+    {
+     "reading": "ḥwt-ḥr",
+     "say": "Hathor",
+     "q": "0*1-2:3-4",
+     "glyphs": [
+      {
+       "sign": "O6",
+       "role": "log",
+       "tr": "ḥwt",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "B1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥwt-ḥr",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "fnd·k",
+     "say": "fenedek",
+     "q": "0:1:2-3:4",
+     "glyphs": [
+      {
+       "sign": "I9",
+       "role": "phon",
+       "tr": "f"
+      },
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      },
+      {
+       "sign": "D46",
+       "role": "phon",
+       "tr": "d",
+       "approx": true
+      },
+      {
+       "sign": "D19",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "V31",
+       "role": "suff",
+       "tr": "·k"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "fnḏ",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "lemma": "·k",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pw",
+     "say": "pu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "Q3",
+       "role": "phon",
+       "tr": "p"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "pw",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "this (demonstrative, after its noun)"
+      }
+     ]
+    },
+    {
+     "reading": "špss",
+     "say": "shepses",
+     "q": "0-1-2-3",
+     "glyphs": [
+      {
+       "sign": "A51",
+       "role": "log",
+       "tr": "šps",
+       "approx": true
+      },
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "špss",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "noble, august (adjective; from špss 'be noble'; Maspero 'auguste, vénérable')"
+      }
+     ]
+    },
+    {
+     "reading": "mrrw",
+     "say": "mereru",
+     "q": "0:1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "U7",
+       "role": "phon",
+       "tr": "mr",
+       "approx": true
+      },
+      {
+       "sign": "D21",
+       "role": "comp",
+       "tr": "r"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A2",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mri",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "gloss": "to love (verb; mrrw, the imperfective passive participle, 'who is loved', with the one who loves after it)"
+      }
+     ]
+    },
+    {
+     "reading": "mnṯw",
+     "say": "Montu",
+     "q": "0:1:2-3-4",
+     "glyphs": [
+      {
+       "sign": "Y5",
+       "role": "phon",
+       "tr": "mn"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "V13",
+       "role": "phon",
+       "tr": "ṯ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A40",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mnṯw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nb",
+     "say": "neb",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0
+       ],
+       "gloss": "lord (noun m.; nb wꜣst 'lord of Thebes')"
+      }
+     ]
+    },
+    {
+     "reading": "wꜣst",
+     "say": "Waset",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "S40",
+       "role": "phon",
+       "tr": "wꜣs"
+      },
+      {
+       "sign": "X1",
+       "role": "comp",
+       "tr": "t"
+      },
+      {
+       "sign": "O49",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wꜣst",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ꜥnḫ·f",
+     "say": "ankhef",
+     "q": "0-1:2:3",
+     "glyphs": [
+      {
+       "sign": "S34",
+       "role": "phon",
+       "tr": "ꜥnḫ"
+      },
+      {
+       "sign": "N35",
+       "role": "comp",
+       "tr": "n"
+      },
+      {
+       "sign": "Aa1",
+       "role": "comp",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ꜥnḫ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to live (verb; here a sḏm·f of wish, 'may he live')"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḏt",
+     "say": "djet",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "I10",
+       "role": "phon",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "N17",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḏt",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "for ever (noun f. used as an adverb)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 1,
+   "p": true,
+   "l": "was-caused · that-I-spend · a-day · in · Iaa · in-the-act-of · handing-over · my-things · to · my-children",
+   "i": "I was allowed to spend a day in Iaa handing over my property to my children.",
+   "n": "Maspero p. 20 l. 1: the narrative takes up again after the letter. rdi·tw: r, the arm (printed like ꜥ, coded D36, approx) read di by sense, and t, the passive sḏm·tw·f of rdi with the w of tw not written, 'it was caused'; it takes the sḏm·f iry·i 'that I spend', the eye ir with two reeds y and ·i, the form of iri with its y written that stands after rdi. ir hrw 'make a day', spend a day: hrw is h (the square O4), r, w, the sun and a stroke. m iꜣꜣ 'in Iaa' (p. 20 l. 2): i, ꜣ, ꜣ, a plant clump (M2, approx) and the hill, the land the ruler of Tjenu gave Sinuhe (sinuhe-03). ḥr swḏt 'handing over': ḥr with the infinitive swḏt, as on p. 19 l. 10 (Maspero 'léguer'). ḫt·i 'my property' (the ring ḫ, t, the roll, strokes, ·i) n msw·i 'to my children': msw is the three skins F31 (ms, approx) with s, w, a child (A17, approx), a man, a woman, strokes and ·i.",
+   "words": [
+    {
+     "reading": "rdi·tw",
+     "say": "reditu",
+     "q": "0:1:2",
+     "glyphs": [
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "D36",
+       "role": "phon",
+       "tr": "di",
+       "approx": true
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "rdi",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "to cause, let (verb; rdi + sḏm·f 'cause that …'; the arm, printed like ꜥ, read di by sense)"
+      },
+      {
+       "lemma": "sḏm·tw·f",
+       "g": [
+        2
+       ],
+       "gloss": "the tw of the passive sḏm·tw·f, here written t alone"
+      }
+     ]
+    },
+    {
+     "reading": "iry·i",
+     "say": "irii",
+     "q": "0:1*2-3",
+     "glyphs": [
+      {
+       "sign": "D4",
+       "role": "phon",
+       "tr": "ir"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ir",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "to make; to spend (a day) (verb; iry·i, a sḏm·f with its y written, after rdi; ir hrw 'spend the day')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "hrw",
+     "say": "heru",
+     "q": "0:1-2-3:4",
+     "glyphs": [
+      {
+       "sign": "O4",
+       "role": "phon",
+       "tr": "h"
+      },
+      {
+       "sign": "D21",
+       "role": "phon",
+       "tr": "r"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "N5",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hrw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m",
+     "say": "em",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m",
+       "g": [
+        0
+       ],
+       "gloss": "in (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "iꜣꜣ",
+     "say": "Iaa",
+     "q": "0-1-2-3:4",
+     "glyphs": [
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "G1",
+       "role": "phon",
+       "tr": "ꜣ"
+      },
+      {
+       "sign": "M2",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "N25",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "iꜣꜣ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḥr",
+     "say": "her",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "D2",
+       "role": "log",
+       "tr": "ḥr",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḥr",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "on (preposition; ḥr + infinitive, 'in the act of …')"
+      }
+     ]
+    },
+    {
+     "reading": "swḏt",
+     "say": "sewedjet",
+     "q": "0-1-2:3:4",
+     "glyphs": [
+      {
+       "sign": "S29",
+       "role": "phon",
+       "tr": "s"
+      },
+      {
+       "sign": "V25",
+       "role": "phon",
+       "tr": "wḏ",
+       "approx": true
+      },
+      {
+       "sign": "I10",
+       "role": "comp",
+       "tr": "ḏ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "swḏ",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫt·i",
+     "say": "kheti",
+     "q": "0*1:2:3-4",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "thing, things, property (noun f.)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "n",
+     "say": "en",
+     "glyphs": [
+      {
+       "sign": "N35",
+       "role": "phon",
+       "tr": "n"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "n",
+       "g": [
+        0
+       ],
+       "gloss": "to (preposition)"
+      }
+     ]
+    },
+    {
+     "reading": "msw·i",
+     "say": "mesui",
+     "q": "0-1-2-3-4*5:6-7",
+     "glyphs": [
+      {
+       "sign": "F31",
+       "role": "phon",
+       "tr": "ms",
+       "approx": true
+      },
+      {
+       "sign": "S29",
+       "role": "comp",
+       "tr": "s"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "A17",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "B1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "msw",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "gloss": "children (noun m. pl.; msw·i 'my children')"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ln": 2,
+   "l": "my-son · eldest · over · my-tribe · my-tribe · my-things · all · in-his-hand",
+   "i": "My eldest son was over my tribe; my tribe and all my property were in his hand.",
+   "n": "sꜣ·i smsw m-sꜣ wḥwyt·i: sꜣ 'son' is the duck G39 (sꜣ) with a man and ·i; smsw 'eldest' is the old man with a stick A19 (approx) with a man, Maspero 'le fils aîné'. m-sꜣ (p. 20 l. 3) is the owl m with Aa18 (sꜣ) and a stroke, 'behind', Maspero 'derrière'; set after a person, it is taken as 'over, in charge of', the eldest son standing at the back of the tribe as its head (?). The sentence has no verb: an adverbial predicate, 'my son is at the back of my tribe'. wḥwyt 'tribe, clan' is w, ḥ, w, two reeds, t, the bent stick, a man and strokes, with ·i. The word is printed twice. Maspero's note 1 thinks the repetition deliberate, and his paraphrase makes the second wḥwyt·i the head of a new clause: 'Mon fils aîné fut chef de ma tribu, et ma tribu ainsi que tous mes biens lui dévolurent'. That is followed: wḥwyt·i ḫt·i nbt m-ꜥ·f 'my tribe and all my property are in his hand', the two nouns side by side with no 'and' written. A slip of the scribe, who wrote the word twice, is the other possibility (?). nbt 'all' agrees with ḫt (feminine); m-ꜥ·f 'in his hand' is the owl over the arm and ·f, the compound preposition m-ꜥ. The part ends here; the next sentence begins with ẖrdw 'children'.",
+   "words": [
+    {
+     "reading": "sꜣ·i",
+     "say": "sai",
+     "q": "0-1-2",
+     "glyphs": [
+      {
+       "sign": "G39",
+       "role": "phon",
+       "tr": "sꜣ"
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "sꜣ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "son (noun m.)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "smsw",
+     "say": "semsu",
+     "q": "0-1",
+     "glyphs": [
+      {
+       "sign": "A19",
+       "role": "log",
+       "tr": "smsw",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "smsw",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "m-sꜣ",
+     "say": "em-sa",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "Aa18",
+       "role": "phon",
+       "tr": "sꜣ",
+       "approx": true
+      },
+      {
+       "sign": "Z1",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m-sꜣ",
+       "g": [
+        0,
+        1,
+        2
+       ],
+       "gloss": "over, in charge of (compound preposition; literally 'at the back of'; Maspero 'derrière') (?)"
+      }
+     ]
+    },
+    {
+     "reading": "wḥwyt·i",
+     "say": "wehwiti",
+     "q": "0-1-2-3-4-5-6-7:8-9",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wḥwyt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "wḥwyt·i",
+     "say": "wehwiti",
+     "q": "0-1-2-3-4-5-6-7:8-9",
+     "glyphs": [
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "V28",
+       "role": "phon",
+       "tr": "ḥ"
+      },
+      {
+       "sign": "G43",
+       "role": "phon",
+       "tr": "w"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "M17",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "T14",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "A1",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "wḥwyt",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫt·i",
+     "say": "kheti",
+     "q": "0*1:2:3-4",
+     "glyphs": [
+      {
+       "sign": "Aa1",
+       "role": "phon",
+       "tr": "ḫ"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      },
+      {
+       "sign": "Y1",
+       "role": "det",
+       "tr": "",
+       "approx": true
+      },
+      {
+       "sign": "Z2",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "sign": "A1",
+       "role": "suff",
+       "tr": "·i"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ḫt",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "gloss": "thing, things, property (noun f.)"
+      },
+      {
+       "lemma": "·i",
+       "g": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "nbt",
+     "say": "nebet",
+     "q": "0:1",
+     "glyphs": [
+      {
+       "sign": "V30",
+       "role": "phon",
+       "tr": "nb"
+      },
+      {
+       "sign": "X1",
+       "role": "phon",
+       "tr": "t"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nb",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "all, every (adjective, after its noun; f. nbt)"
+      }
+     ]
+    },
+    {
+     "reading": "m-ꜥ·f",
+     "say": "em-af",
+     "q": "0-1:2",
+     "glyphs": [
+      {
+       "sign": "G17",
+       "role": "phon",
+       "tr": "m"
+      },
+      {
+       "sign": "D36",
+       "role": "log",
+       "tr": "ꜥ",
+       "approx": true
+      },
+      {
+       "sign": "I9",
+       "role": "suff",
+       "tr": "·f"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "m-ꜥ",
+       "g": [
+        0,
+        1
+       ],
+       "gloss": "in the hand of, in the keeping of (compound preposition)"
+      },
+      {
+       "lemma": "·f",
+       "g": [
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

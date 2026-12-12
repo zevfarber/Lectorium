@@ -1,0 +1,25 @@
+{
+ "story": "raziel-203",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 5,
+ "generated": "2026-12-09T20:24:03Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.429,
+   "cpc": 0.0655,
+   "heard": "ואם יראה הכפה של הבנה אדם דם כאש, זה הרות יגיד על סטאב גשם גדול.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "וְאִם יֵרָאֶה הֶקֵּפָה שֶׁל לְבָנָה אֲדַמְדָּם כָּאֵשׁ, זֶה הָאוֹת יַגִּיד עַל סְתָיו גֶּשֶׁם גָּדוֹל."
+  }
+ ],
+ "residuePct": 20.0
+}

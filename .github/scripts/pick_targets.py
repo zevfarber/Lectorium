@@ -17,19 +17,20 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wordre import sent_tokens
 
 VOICE_LANGS = {"de-DE", "fr-FR", "zh-CN", "ar-XA", "he-IL", "ko-KR", "ru-RU"}   # keep in sync with build_audio.py VOICES
-VOICE_LANGUAGES = {"Sanskrit", "Ge'ez (Classical Ethiopic)", "Old Spanish"}   # keep in sync with build_audio.py LANGUAGE_VOICES (by "language", langCode null)
+VOICE_LANGUAGES = {"Sanskrit", "Ge'ez (Classical Ethiopic)", "Old Spanish", "Ugaritic"}   # keep in sync with build_audio.py LANGUAGE_VOICES (by "language", langCode null)
 # Languages read by a carrier voice under IPA pins (build_pinned.py PINNED). A language goes in
 # PINNED_AUTO once its pilot reading is approved; before that only an explicit dispatch builds it.
 PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
                "Latin",             # approved by ear 2026-10-04 (audio-pilot/latin.html, Voice A)
                "Old East Slavic",   # the proem's hand method (July 2026), automatic from 2026-10-04
                "Akkadian (Old Babylonian)",   # German carrier chosen by ear 2026-10-11 (Hammurabi)
-               "Old English"}       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Old English",       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
+               "Luwian"}            # German carrier by phoneme check 2026-12-09 (Azatiwada, 91%)
 # Classical Tibetan (Bardo) is NOT automatic: Zev switched it to the Gemini voice on 2026-12-08, an hour after
 # choosing the German carrier (tibetan_g2p.py stays in build_pinned.PINNED for a dispatch by id only).
 _DISPATCH_OK = set()
 # Read by the Gemini voice (build_gemini.py LANGUAGES; keep in sync), chosen by phoneme check and Zev 2026-12-08.
-GEMINI_LANGUAGES = {"Classical Tibetan", "Middle Mongol", "Sumerian"}
+GEMINI_LANGUAGES = {"Classical K'iche'", 'Classical Tibetan', 'Hittite', 'Middle Egyptian', 'Middle Mongol', 'Middle Persian (Pahlavi)', 'Middle Welsh', 'Pali', 'Sumerian'}   # Hittite by phoneme check 2026-12-08
 
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly
 # allowance, which holds only part of the backlog each month, so the sweep takes stories in the order

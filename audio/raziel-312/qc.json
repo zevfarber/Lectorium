@@ -1,0 +1,34 @@
+{
+ "story": "raziel-312",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T22:45:52Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.0787,
+   "heard": "הגימל ממראישה",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "הֵא-גִּימֶל-מֵם-רֵישׁ-הֵא"
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.0704,
+   "heard": "הרב הגדול היה מתכנן והוא באמרו,  אה, אה, גו, יה, יא, אה, מוב.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "הָרַב הַגָּדוֹל הָיָה מִתְחַנֵּן, וְהוּא בְּאָמְרוֹ, אַאַא הַאַע אַגוֹ יַהוֹ יַעַב מוֹב."
+  }
+ ],
+ "residuePct": 66.67
+}

@@ -1,0 +1,20 @@
+# raziel-285: scan p. 53 lines 24-27 (fol. 27a). The seventy-two names explained, continued: Haa and Yarat. Vowels of the names follow the fixed rule used in part 263.
+EMEND = []
+U = [
+# 1
+("האא: מורה בג׳ מדות הכלול בשם אה״ה הנמורי׳; ועזאב״ה: ובכח א׳ ומדת אחת; וחבורו מורה בו׳ הכלולים מהם, וציורו ח׳ כחות המורים בדבר, בכל הכלול ביעקב, צורת חסד ואמת; וזהו סוד צורת בנין השלם, עליון וראשון ואחרון, למבין סודי הנורא.",
+ "הַאַא מוֹרֶה בְּשָׁלֹשׁ מִדּוֹת הַכָּלוּל בְּשֵׁם אֶהְיֶה הַגְּמוּרִים וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא וּבְכֹחַ אֶחָד וּמִדַּת אַחַת וְחִבּוּרוֹ מוֹרֶה בְּשִׁשָּׁה הַכְּלוּלִים מֵהֶם וְצִיּוּרוֹ שְׁמוֹנָה כֹּחוֹת הַמּוֹרִים בַּדָּבָר בְּכָל הַכָּלוּל בְּיַעֲקֹב צוּרַת חֶסֶד וֶאֱמֶת וְזֶהוּ סוֹד צוּרַת בִּנְיַן הַשָּׁלֵם עֶלְיוֹן וְרִאשׁוֹן וְאַחֲרוֹן לַמֵּבִין סוֹדֵי הַנּוֹרָא",
+ "Haa: moreh be-shalosh middot ha-kalul be-shem Ehye ha-gemurim; ve-al-ze-amar-barukh-hu: u-ve-khoach echad u-middat achat; ve-chibburo moreh be-shisha ha-kelulim mehem, ve-tsiyyuro shemona kochot ha-morim ba-davar, be-khol ha-kalul be-Ya'akov, tsurat chesed ve-emet; ve-zehu sod tsurat binyan ha-shalem, elyon ve-rishon ve-acharon, la-mevin sodei ha-nora.",
+ "Haa: it points to three complete attributes, which are included in the name Ehyeh; and of this he said, blessed be he: and with one power and one attribute; and its joining points to six that are included in them, and its form is eight powers that point to the matter, in all that is included in Jacob, the form of lovingkindness and truth; and this is the secret of the form of the whole building, highest and first and last, for one who understands the secrets of the Awesome One.",
+ "Haa points to the three complete attributes contained in the name Ehyeh. Of this it is said, blessed be he: in one power and one attribute. Its make-up points to six contained in them, and its form is eight powers that point to this, in all that Jacob contains, the shape of lovingkindness and truth. This is the secret of the shape of the whole building, highest, first and last, for one who understands the secrets of the Awesome One.",
+ "Ehyeh, 'I will be' (Exodus 3:14), written אה״ה in the print. Jacob stands for Tiferet, and 'lovingkindness and truth' (Micah 7:20, 'truth to Jacob, lovingkindness to Abraham') for its two sides. The print's הנמורי׳ is read as הגמורים, 'the complete ones'.",
+ {"p": True, "nmw": ["האא", "אה״ה"]}),
+# 2
+("ירת: מורה שכולה זזים, והוא אינו זז ממקומו, נצח; ועזאב״ה: ביחודו, שהוא קיים לעד; וחבורו מורה כב׳ מדות המקבלים זה מזה עד פחד; וציורו מורה כי הכל יתחבר בי׳ ובקוצו, כפוף שאינו זז נצח.",
+ "יַרַת מוֹרֶה שֶׁכֻּלָּהּ זָזִים וְהוּא אֵינוֹ זָז מִמְּקוֹמוֹ נֶצַח וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא בְּיִחוּדוֹ שֶׁהוּא קַיָּם לָעַד וְחִבּוּרוֹ מוֹרֶה כִּשְׁתֵּי מִדּוֹת הַמְקַבְּלִים זֶה מִזֶּה עַד פַּחַד וְצִיּוּרוֹ מוֹרֶה כִּי הַכֹּל יִתְחַבֵּר בְּיוֹד וּבְקוֹצוֹ כָּפוּף שֶׁאֵינוֹ זָז נֶצַח",
+ "Yarat: moreh she-kullah zazim, ve-hu eino zaz mi-mkomo, netsach; ve-al-ze-amar-barukh-hu: be-yichudo, she-hu kayyam la-ad; ve-chibburo moreh ki-shtei middot ha-mekabbelim ze mi-ze ad Pachad; ve-tsiyyuro moreh ki ha-kol yitchabber be-yod u-ve-kotso, kafuf she-eino zaz netsach.",
+ "Yarat: it points that all of it moves, and he does not move from his place, forever; and of this he said, blessed be he: in his oneness, that he endures forever; and its joining points like two attributes that receive one from the other as far as Pachad; and its form points that everything will be joined in the yod and its tip, bent, which never moves.",
+ "Yarat points to this: everything moves, but he does not move from his place, ever. Of this it is said, blessed be he: in his oneness, for he endures forever. Its make-up points to two attributes, each receiving from the other, as far as Pachad; its form points to everything being joined in the yod and its tip, bent over and never moving.",
+ "The tip (קוץ) of the yod is the smallest stroke of the letter, read by kabbalists as the highest point of the divine name. Pachad, 'Fear', is Gevurah. נצח here is both 'forever' and the sefirah Netsach.",
+ {"p": True, "nmw": ["ירת"]}),
+]

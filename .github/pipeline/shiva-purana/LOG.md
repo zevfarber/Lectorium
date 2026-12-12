@@ -2,3 +2,35 @@
 
 - 2026-12-06: set up for Run 4 after the Dhammapada. Pilot shiva-purana-001 (Kumāra 13, the birth of Gaṇeśa) established
   from leaves 461–463, drafted, published. Wave 1 planned: 63 chapters in seven story groups; leaves requested from the runner.
+- 2026-12-09: waves 2–9 planned (Zev: carry on to the rest of the Purāṇa after wave 1): 401 more chapters, every chapter of
+  the edition, 464 parts in all. Leaf ranges estimated from the OCR colophons. hooks.py handles saṃhitās without khaṇḍas;
+  leaves now come by rolling fetch (rolling-fetch.json); r3.py skips a part whose leaves are not here yet.
+- 2026-12-09 (attended push session): 002–009 established from the leaves and pinned (Kumāra 14–18, Satī 26–28), eight
+  readers in parallel; each part's establish-log.md lists its unsure akṣaras and kept misprints. Actual leaves written
+  back to parts.json; the Satī Khaṇḍa estimates ran 2–5 leaves early (ch. 26 is on 246–249, 28 on 252–254) — expect the
+  same drift for 010–024. House reading taken: the blob joined to the hook at the end of सर्वे is not an anusvāra (सर्वे);
+  the pilot 001 reads सर्वेंप्यस्मदीया twice — to be brought in line. 003–009 left established for Run 4's draft firings.
+- 2026-12-09: shiva-purana-002 published (Kumāra 14, "The quarrel of the gaṇas at the door", leaves 463–469): 89 units
+  (63 ślokas), 398 new glossary forms + 10 broadened. Review: pass 1 3 major / 13 minor / 6 style; pass 2 (mostly the
+  glosses) 5 major / 17 minor / 9 style. Glosser on Sonnet; drafter and reviewers on the strongest model.
+- 2026-12-09 (attended push, evening): 003–006 published — the rest of the Gaṇeśa story (Kumāra 15–18: the battle,
+  the beheading, the elephant head, Gaṇeśa made lord of the gaṇas and his caturthī vrata). 83/39/72/86 units;
+  novel glossary forms 420/231/347/487. Review majors: 003 0+0; 004 1+0; 005 1+1; 006 1+1 (pass 1 + pass 2), the rest
+  minor/style, all listed in each part's review.md. Four drafters / reviewers in parallel (strongest model), glossers
+  on Sonnet. Periphrastic perfects are glossed as two morphs (stem + auxiliary as); 002's ताडयामास is the odd one out.
+- 2026-12-09 (attended push): 007–009 published — Satī 26–28 (Dakṣa's quarrel with Śiva, with the group's about; the
+  sacrifice begun and Dadhīca's protest; Satī sets out). 66/64/56 units; novel forms 330/333/254. Review majors (pass
+  1 + pass 2): 007 0+0; 008 3+2; 009 2+1. Recalled Bhāgavata wording cut from notes; only hedged general remarks kept.
+- 2026-12-09 (attended push): 010 published (Satī 29, Satī rebukes Dakṣa and the gods; 76 units, 390 novel forms;
+  review majors 0+0; pass 2 merged entries that overlap the just-published 007–009 forms so they stay general).
+  011 (Satī 30, Satī gives up her body, 257–259) and 012 (Satī 31, the voice from the sky, 259–261) established and
+  pinned, left for Run 4 to draft. 013 blocked: the scan lacks pothi p. 108 verso (see QUESTIONS.md).
+  Learned: when a part's gloss keys were published meanwhile, the build overwrites the shared forms.json entry —
+  the pass-2 reviewer must merge them so they stay general.
+- 2026-12-09 (attended push, last): 011 (Satī 30, Satī gives up her body; 34 units) and 012 (Satī 31, the voice from
+  the sky; 41 units) published. Review majors 011 1+1, 012 0+0. 014–015 (Satī 33–34) established for Run 4. Push ended
+  at 1 AM Jerusalem. Next for Run 4: 013 is blocked (missing scan page); 014, 015 are ready to draft; 016 onward to establish.
+  016–019 (Satī 35–38) also established and pinned (leaves 266–278, no missing pages), released to Run 4.
+- 2026-12-10: 013 (Satī 32, Vīrabhadra's birth and Śiva's instructions) established and pinned: 59 ślokas (v. 43 a lone half-verse).
+  vv. 19 (from वाक्यं) – 39a read from the Nag 1986 photo-reprint (n103–n104), the rest from n0261–n0263; the two agree.
+- 2026-12-10: 013 published (68 units). Drafter, both reviews and the establishing on the strongest model; glosser on Sonnet. Review: pass 1 14 changes, pass 2 27 (300 new forms, 10 broadenings). The source statement names the Nag reprint for vv. 19–39a (parts.json sourceNote, read by hooks.py).

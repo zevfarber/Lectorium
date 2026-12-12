@@ -1,0 +1,25 @@
+{
+ "story": "raziel-269",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 3,
+ "generated": "2026-12-09T21:52:15Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.444,
+   "cpc": 0.0735,
+   "heard": "ועל זה עם בת, היא יהיה עם לבת והבת להם",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "וְעַל זֶה אִם בַּת, יִהְיֶה הָאֵם לַבַּת וְהַבַּת לָאֵם."
+  }
+ ],
+ "residuePct": 33.33
+}

@@ -105,3 +105,9 @@ Conventional reconstructed Sumerian. `langCode: null`. No voice chosen; parts pu
 - Langdon's šu-ši as 1/6 (VIII 4, 6) → "7⅙ (?) years and 7 days", the 60-reading in the note. Colophon šu PN (Langdon kat) → `l` "hand (of) PN", `i` "By the hand of PN".
 - Readings by sign, Langdon's form in the note: ᵈDungi → {d}šul-gi (DUN.GI); ᵈBur-ᵈSin → {d}amar-{d}suen (AMAR, Ur III) but {d}bur-{d}suen (BUR, Isin, flagged); Gimil-ᵈSin → šu-{d}suen; I-be → i-bi₂ (NE); Gir* → er₃ (ARAD, flagged); ᵈNinurta → {d}nin-urta (NIN.IB); ᵈNammu → {d}namma (ENGUR); Utu-ĝe-gál → utu-ḫe₂-ĝal₂; Ì-si-in → i₃-si-in{ki}; Nu-ùr-ᵈNin-subur → nu-ur₂-{d}nin-šubur.
 - English: Utuhegal, Ur-Namma, Shulgi, Amar-Suen, Shu-Suen, Ibi-Suen, Ishbi-Erra, Shu-ilishu, Idin-Dagan, Ishme-Dagan, Lipit-Ashdar, Ur-Ninurta, Bur-Suen, Lipit-Enlil, Erra-imiti, Enlil-bani, Zambiya, Iterpisha, Ur-dukuga, Suen-magir, Nur-Ninshubur; Isin.
+
+## Numbers, spoken (2026-12-09)
+Every numeral word's `say` is the Sumerian number words (numwords.sumerian: diš min eš limmu ia aš imin ussu
+ilimmu, u niš ušu nimin ninnu, ĝeš 60, ĝešu 600, šar 3,600, šaru 36,000, šargal 216,000; a count of a unit is
+"unit count": šar ussu = 28,800), `num` the value, `numNote` the caveat that the spoken form of long numbers is
+reconstructed. The hooks fill it; published parts were back-filled (backfill_numbers.py).

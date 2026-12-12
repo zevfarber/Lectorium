@@ -3,3 +3,65 @@
 - 2026-12-08 (pilot): Edition = first edition, read from the scan of Parts IV–V (Part IV in its 2nd printing, 1860). Parts I–III (scans narodnyiarusski01afangoog, iii-1860) and VIII (narodnyiarusski00afangoog) exist at the Internet Archive; Parts VI–VII still need a scan. Not fetched yet: waves 3+.
 - 2026-12-08 (pilot): The bear's stanza prints a mark over «На» in «На сметанѣ мѣшонъ»; read as a stray speck (no other stanza has it, and it cannot be a stress mark there), not transcribed.
 - 2026-12-08 (pilot): The fox's stanza prints a full stop after «пряжонъ» where the others have a comma; kept as printed, noted.
+- 2026-12-09 · doubtful readings left as decided by two readers: kurochka footnote 1 «Дѣдъ; билъ» (damaged semicolon?) and the first «побутусились» (и damaged); repka footnote 4 «рѣнка» (misprint for рѣпка, in a footnote, not emended); morozko «сгѝнулъ» (grave displaced: и or у?); vasilisa «старое бердо» (blot over о dropped), «а́ вся» (thin acute kept); italic letters in dialect words (завтря, охабочку) not marked.
+- 2026-12-09 · RESOLVED same day (validator fixed with Zev's go-ahead; the three published) · repka, terem-mukhi, kurochka set to `blocked` although drafted, reviewed and glossed (build passes): `validate_afanasyev.py` (a) locates a correction by the first token of `print`/`read`, so a punctuation-only correction (repka «дѣдка. дѣдко», terem-mukhi's four, kurochka «задворенкѣ.») is looked for in the wrong unit; (b) treats every verse unit as its own block, so kurochka's 47-line song cut into 9 stanza units "does not tile". The validator needs those two fixes (an attended session with the owner's say-so; the push session was not allowed to change the gate). Then rebuild the three and publish — drafts are complete.
+- 2026-12-09 · global mt keys to watch: все→всё, ее→её, всемъ→всём (safe while the print writes the plural всѣ), сестры→сёстры (wrong for a future gen. sg. сестры́), b→б and a→а (Latin-typed variant labels; better fixed in the source). Should an override be allowed per tale? Bracketed print readings (скота(ину), встрѣть(чать)) leave a stray ")" in the modern-spelling line; the voice is unaffected.
+- 2026-12-09 · decided meanwhile: footnote that is a whole variant (repka fn 4) sits where its marker stands, not at the first unit holding the word — reword the convention? Collector A. Kharitonov: unsourced identifications cut. titleEn without the Russian name for Repka/Teremok (printed title is not Теремокъ).
+
+## 2026-12-09 · after publishing the Fox parts, Winter Quarters, Cat-Cock-Fox, Alyonushka
+- lisichka-sestrichka-a…d carry titleEn "The Fox (part N)"; the conventions would suggest "Little Sister Fox". Changing needs parts.json and units.json together, then a rebuild.
+- In the Ukrainian passages of lisichka-b the voice reads the bracketed (Russian-leaning) forms, as everywhere else; reading the print's own form instead is the alternative.
+- sestritsa-alenushka: the emend «биралъ» → «бралъ» is a judgement call (could be a dialect form); шелкова stress (ё or not) unconfirmed.
+
+## 2026-12-09 · second readings of volk-i-koza, snegurushka-i-lisa, kot-i-lisa, lisa-i-petukh
+- kot-i-lisa p. 72: the first reader's «положплъ» (emended to положилъ) is an over-inked и (at 2400 dpi its counter is the slanted sliver of the и in «схорони» on the same line, not the open rectangle of the п beside it). The source now reads «положилъ» and the emend.json entry is removed: the scan's inking again, as in vasilisa.
+- Doubtful, decided meanwhile: snegurushka p. 35 a tiny upright dot over the а of «одна» (in «я одна у дѣдушки») taken as a speck, not a stress mark. If it is a worn acute, the text should read «одна́». Also p. 35 «соглашались,» has a faint tick above the comma, taken as a speck, not a semicolon.
+- lisa-i-petukh: the omission is printed as two lines of spaced dots (7 + 8) and is given as 15 dots in one run. The drafter may prefer to render it as a single «…» marked omission in `t`. Kept as printed for now. «Ахъ. лиса!» is a full stop (checked at 1600 dpi) and is kept, not emended.
+
+## 2026-12-09 · second readings of lisa-i-teterev, lisa-i-rak, zhuravl-i-tsaplya
+- lisa-i-teterev p. 30: the grave over «Бу̀» (second refrain), kept by the first reader, is dropped. At 1200 dpi it is a thin hairline floating above cap height, unlike the printer's solid accents set close to the letter (cf. «не́» p. 90), and like the stray ticks on the same page (one above the dash before the third refrain). If it is a worn grave, the text should read «Бу̀-бу-бу». The third refrain «бу бу-бу» (no hyphen) is kept as printed; not emended.
+- lisa-i-rak p. 31: «дабѣгла. а ракъ» full stop before lower case confirmed; kept, not emended (punctuation: could be an emend like repka's «дѣдка. дѣдко» if the drafter prefers).
+- zhuravl-i-tsaplya: «Выдь за меня замужъ. — Нѣтъ…» has no closing guillemet (the heron's reply runs on in dash form) and «кормить то» has no hyphen; both confirmed and kept as printed.
+
+## 2026-12-09 · second reading of kozma-skorobogatoy
+- Corrected against the first reading (image settles it): p. 43 «всё обѣдаютъ» (not объѣдаютъ); p. 44 «таки много жирнаго поѣла» (no second «я»); fn. p. 45 «не пріѣхалъ? — Ему» (no closing »); p. 49 «зеленый садъ. и стали» (full stop, no comma tail) and the tale's last word «испакостѝла.» (full stop). The two full stops before lower case are kept, not emended (like lisa-i-rak «дабѣгла. а»); the drafter may prefer a punctuation emend.
+- p. 48 «зять!, много»: hairline mark after «!» dropped as stray (not a comma; real commas in this sort are heavy with a tail).
+- Split proposed (not applied): ~1,390 words, no variants → kozma-skorobogatoy-a (pp. 42–44, the first printed paragraph) and -b (pp. 44–49, from «На другой день»), as vasilisa-prekrasnaya. The variant tale (fn. 5, ~1,450 words, Никита Македонской) stays a footnote in -b, where its marker («царевнѣ») stands, as kot-i-lisa fn. 3 and repka fn. 4; a third part for it is not provided for by conventions (only numbered variants become parts). Its note will be very long — decide whether such footnote-variants should become their own parts.
+
+## 2026-12-09 · second readings of lisa-placheya, bukhtan-bukhtanovich
+- bukhtan fn. 3 «веселымъ ппркомъ» (first reading) is an over-inked и: at 3600 dpi the second letter has the width of the и of «тому и» on the same line, narrower than the п before it, with a diagonal break in its counter. The source now reads «пиркомъ» (footnote, no emend needed).
+- bukhtan pp. 40–41 «некуды-|што» (italic, hyphen at the line end): compound hyphen or line-break hyphen («некудышто») can't be told apart. Kept as «некуды-што» for now.
+- bukhtan p. 40 «есть·ли»: the dot (19×18 px at 1200 dpi, set high) is smaller than the hyphen of «какое-нибудь» on that line (38×32 px), so it was dropped as a speck. If it is a worn hyphen, the text should read «есть-ли».
+- lisa-placheya fn. 1 «№ I, д.»: the printed glyph looks like a Latin d (the printer's stand-in for italic д). Given as д. Both emends («онять», «ухватилн») were confirmed at 2400 dpi as real н, not inking.
+
+## 2026-12-09 · second readings of medved-lisa-slepen-i-muzhik, lisa-lekarka
+- medved p. 61 «мужи́комъ»: a bold, well-formed acute stands over the second и (at 1200 dpi it is not a speck like the faint mark over «скажи» on the same line), though the stress is мужико́мъ. Kept as printed; the note should say it is a displaced accent. If the house rule is to drop misplaced accents, drop it.
+- lisa-lekarka: the first reading had «влѣзъ туда» (p. 33). The print has «взлѣзъ», fixed in the source (sha changed). Footnote 1 «Ко́чень» is an acute, not a grave (fixed).
+- lisa-lekarka collector's line «губерніи, шенкурскомъ уѣздѣ»: the mark is round but larger than the stop of «уѣздѣ.» and has a faint tail. Read as a comma, the same reading as «росъ, росъ, до полу/потолку» (sure there: a smaller teardrop that dips below the baseline). A full stop is possible on the image.
+- Title «ЛИСА—ЛѢКАРКА» is printed with a dash; parts.json titleRu uses a hyphen, «Лиса-лѣкарка».
+- medved is the longer of the two, around 70–80 units, under the ~90 limit. It has no collector's line and ends with eight dots.
+
+## 2026-12-09 · second readings of volk, volk-duren
+- Both agree with the first reading letter for letter; no source changes, no emends.
+- volk-duren p. 53 «голоднымъ»: an ink blot (solid black at 1200 dpi, no trace of letters) covers «од». Supplied from the gap (two letter widths) and the sense; `t` keeps «голоднымъ» plain, and the unit's note should say the letters «од» are hidden by a blot in the scan and supplied here. If the house prefers brackets in `t` («гол[од]нымъ»), that needs a convention first.
+- volk-duren p. 53 «пѣ́сенки»: a real acute (solid wedge), set slightly left over the ѣ; kept. p. 50 «жилъ·былъ»: the print's raised-dot hyphen sort, given as a hyphen. p. 52 hairline over «чего» and dot over «свинья» dropped as specks.
+
+## 2026-12-09 · second readings of gorshenya, foma-i-yerema
+- gorshenya: agrees with the first reading letter for letter. Also found: p. 156 «въ спорѣ дѣло» has a grave in the interline over р (not over a vowel), dropped as stray like the one over «всѣхъ»; a stress «спорѣ̀» (dialect спорé) is possible. Size: ~88 sentences in one paragraph-heavy dialogue, so likely at or just over ~90 units; there are no variants to split by, so kept as one part — the drafter should keep dialogue units together where it can.
+- foma-i-yerema: the first reading had dropped the printed line of 27 dots (omission, p. 158) and split the song into two blocks; restored as one block with a verse line of 27 dots, following lisa-i-petukh (dots kept in `t`). The drafter may prefer to render it in `l` as an omission mark.
+- foma-i-yerema footnote 1 «Пыпена» (е, н clear at 1200 dpi) is a misprint for «Пыпина» (A. N. Pypin); emend.json cannot hold footnote fixes (it matches text blocks only), so the drafter's note should give the correction. «№ 36, q.» kept.
+- foma-i-yerema titleRu keeps the printed capitals' «Ерему» (no diaeresis) although the song spells Ерёма throughout; «Ерёму» is the alternative if titles should follow the text's ё.
+
+## 2026-12-09 · second readings of svinya-i-volk, medved
+- Both agree with the first reading letter for letter; no source changes, no emends.
+- svinya-i-volk footnote «См. ниже № 36, z»: Latin z, confirmed (no. 36 on p. 115 letters its variants x, y, z; z is the pig variant). «ворота̀» grave confirmed.
+- medved p. 54 «старикъ да старуха»: an ink blot hides the letter before «а»; «да» supplied from the one-letter gap and the sense. The unit's note should say so (as for volk-duren «голоднымъ»).
+- medved footnote 4 «Увидалъ старуха медвѣдя» (1200 dpi: ъ clear): masculine verb with feminine subject, probably a misprint for «Увидала» or the teller's slip. Footnotes cannot be emended; kept as printed. The drafter's note on that unit should mention it.
+- medved «Втѣпоры» after the song opens flush left (same printed paragraph); given after a blank line as in kolobok.
+- 2026-12-09 koza / odnobokoy-baran (second reading). koza: the dot over the first «гнать» (p. 55) is round, not a wedge accent; dropped as a speck. odnobokoy-baran: (1) p. 66 «јихно́й» → «јихной»: the mark at the н/о junction is a small spur joined to the letter tops, far smaller than the accents on the same line; dropped (doubtful either way). (2) «штовза шолъ» (p. 65) removed from emend.json: a word-division slip, not a letter misprint; kept as printed, the drafter notes it. (3) Kept as first read, still doubtful: «вамъ же́» (acute on же, p. 65), «пиривяжутъ» (blotted и, OCR я), «јяны̀» grave (p. 66). titleRu set to the printed title «Сказка пра аннаво аннабокава барана» (TOC «Однобокой баранъ»).
+
+## 2026-12-09 · foma-i-yerema
+- «со высокія горы» is the old genitive singular (= высокой), but the global mt override высокія→высокие (right for the plural in kot-petukh-i-lisa) makes the modern line read «со высокие горы». A per-tale override (or a rule that leaves -ія alone after со/изъ) would fix it; the unit note explains the form.
+
+## 2026-12-09 · second reading of medved-sobaka-i-koshka
+- Second reading agrees with the first everywhere; no fixes. p. 77 line end «поживаешь-|хлѣбъ поѣдаешь»: a clear hyphen; kept as «поживаешь-хлѣбъ» (could be read as a comma-less pair «поживаешь, хлѣбъ поѣдаешь»; the drafter may note the formula).

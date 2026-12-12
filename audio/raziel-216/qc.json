@@ -1,0 +1,34 @@
+{
+ "story": "raziel-216",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 6,
+ "generated": "2026-12-09T20:25:23Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.375,
+   "cpc": 0.0661,
+   "heard": "שופריל על ספרי החיים על שם עם רי שפר",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "שׁוֹפְרִיאֵל עַל סִפְרֵי הַחַיִּים, עַל שֵׁם אִמְרֵי שָׁפֶר,"
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.0642,
+   "heard": "זכובי אל על זכויות ישראל",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "זְכוּבִיאֵל עַל זְכֻיּוֹת יִשְׂרָאֵל,"
+  }
+ ],
+ "residuePct": 33.33
+}

@@ -1,0 +1,19 @@
+{
+ "story": "terem-mukhi",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 63,
+ "generated": "2026-12-12T19:31:07Z",
+ "status": "clean",
+ "rerolled": [
+  0,
+  31,
+  56
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

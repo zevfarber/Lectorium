@@ -53,7 +53,7 @@
     "sent": "ನಮೋ ತಸ್ಸ ಭಗವತೋ ಅರಹತೋ ಸಮ್ಮಾಸಮ್ಬುದ್ಧಸ್ಸ . ಮನೋಪುಬ್ಬಙ್ಗಮಾ ಧಮ್ಮಾ, ಮನೋಸೇಟ್ಠಾ, ಮನೋಮಯಾ; ಮನಸಾ ಚೇ ಪದುಟ್ಠೇನ ಭಾಸತಿ ವಾ ಕರೋತಿ ವಾ, ತತೋ ನಂ ದುಕ್ಖಮನ್ವೇತಿ, ಚಕ್ಕಂ ವ ವಹತೋ ಪದಂ . ಮನೋಪುಬ್ಬಙ್ಗಮಾ ಧಮ್ಮಾ, ಮನೋಸೇಟ್ಠಾ, ಮನೋಮಯಾ; ಮನಸಾ ಚೇ ಪಸನ್ನೇನ ಭಾಸತಿ ವಾ ಕರೋತಿ ವಾ, ತತೋ ನಂ ಸುಖಮನ್ವೇತಿ ಛಾಯಾ ವ ಅನಪಾಯಿನೀ .",
     "ok": true,
     "phones": {
-     "heard": "n ʌ m uː t a s s a b h ə ɡ ɔ v a t u ʁ a r a h a t o s a m m a s ʌ m b u d s a m ʌ n uː p u b u ŋ ɡ ɔ m d a m m a m a n uː s e ɾ k a m ʌ n uː m aɪ j a m a n ə s a tʃ e p p ɔ d u ɖ t e n a b h a s a t i v a k a r o t i v t a t u n a ŋ d u k k ʌ m a n w e t i tʃ a k k a m v a v a h a t o p a d a m m ʌ n uː p u b u ŋ ɡ ɔ m a d a m a m ʌ n uː s e ɖ t a m ʌ n uː m aɪ j a m a n ə s a tʃ e p a s ɔ n e n a b h a s a t i v a k a r o t i a t a t u n a m s u k a m ə n v e t i tʃ a j a ʁ a ʁ a n a p a i n i",
+     "heard": "n ʌ m uː t a s s a b h ə ɡ ɔ v a t u ʁ a r a h a t o s a m m a s ʌ m b u d s a m ʌ n uː p u b u ŋ ɡ ɔ m d a m m a m a n uː s e ɾ k a m ʌ n uː m aɪ j a m a n ə s a tʃ e p ɔ d u ɖ t e n a b h a s a t i v a k a r o t i v t a t u n a ŋ d u k k ʌ m a n w e t i tʃ a k k a m v a v a h a t o p a d a m m ʌ n uː p u b u ŋ ɡ ɔ m a d a m a m ʌ n uː s e ɖ t a m ʌ n uː m aɪ j a m a n ə s a tʃ e p a s ɔ n e n a b h a s a t i v a k a r o t i a t a t u n a m s u k a m ə n v e t i tʃ a j a ʁ a ʁ a n a p a i n i",
      "accuracy": 0.821,
      "key": [
       4,
@@ -63,11 +63,22 @@
     }
    },
    "B": {
-    "label": "Gemini voice",
-    "ok": false,
-    "error": "'content'"
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Namo tassa bhagavato arahato sammāsambuddhassa. Manopubbaṅgamā dhammā, manoseṭṭhā, manomayā; manasā ce paduṭṭhena bhāsati vā karoti vā, tato naṃ dukkham anveti, cakkaṃ va vahato padaṃ. Manopubbaṅgamā dhammā, manoseṭṭhā, manomayā; manasā ce pasannena bhāsati vā karoti vā, tato naṃ sukham anveti chāyā va anapāyinī.",
+    "phones": {
+     "heard": "n a m o d a s e b a ɡ a v a t o a r a h a t o s a n m a s a m b u d h a s e m a n o b u b a ŋ ɡ a m a t a m m a m a n o s e t a m a n o m a j a m a n a s a dʒ e b a d u t e n a b a s a t i v a k a r o t i v a t a t o n a ŋ d u k a ŋ a n v e t i tʃ a k a ŋ v a v a h a t o b p a d a m u m a n o b u b a ŋ ɡ a m a d a m m aː m a n o e t a m a n o m a j a m a n a s a dʒ e p a s a n n e n a b a s a t i v a k a r o t i v aː d a t o n a ŋ s u k a ŋ a n v e t i tʃ a j a v a a n a b a j i n i",
+     "accuracy": 0.919,
+     "key": [
+      2,
+      4
+     ],
+     "missed": [
+      "ʧ"
+     ]
+    }
    },
-   "score": "Machine check (sounds heard as intended): A 82%, distinctive sounds 4 of 4."
+   "score": "Machine check (sounds heard as intended): A 82%, distinctive sounds 4 of 4; B 92%, distinctive sounds 2 of 4. Best: B."
   },
   {
    "id": "popol-vuh",
@@ -83,10 +94,10 @@
     "sent": "Are u xe ojer tsij waral Kiche ubi. Waral xchikatsibaj wi, xchikatikiba wi ojer tsij, utikaribal, uxenabal puch ronojel xban pa tinamit Kiche, ramak Kiche winak.",
     "ok": true,
     "phones": {
-     "heard": "a ɾ e e k s e o x e ɾ ts i u a ɾ a l k i tʃ e u β e i w a ɾ a l k i k a ts i β a x w i t i k a t i k i β a ɣ u o x e ɾ ts i u t i k a ɾ i β a l u k s e n a β a l p u tʃ o ɾ o n o x e l k i m a m p a t i n a m i t k i tʃ e p r a m a k k i tʃ e v i n a k",
-     "accuracy": 0.769,
+     "heard": "a ɾ e i k s e o x e ɾ ts i u a ɾ a l k i tʃ u b e i w a ɾ a l k i t i k a ts i β a ɣ w i k i tʃ i k a t i k i β a ɣ w i o x e r ts i u t i k a ɾ i β a l u k s e n a β a l p u x r o n o x e l k i tʃ e β a m p a t i n a m i t k i tʃ e r l a m a k k i tʃ e u n a k",
+     "accuracy": 0.736,
      "key": [
-      11,
+      10,
       21
      ],
      "missed": [
@@ -98,11 +109,23 @@
     }
    },
    "B": {
-    "label": "Gemini voice",
-    "ok": false,
-    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Are u xe ojer tsij waral Kiche ubi. Waral xchikats'ibaj wi, xchikatikiba wi ojer tsij, utikaribal, uxenabal puch ronojel xban pa tinamit Kiche, ramak Kiche winak.",
+    "phones": {
+     "heard": "a u ʃ e o x e r ts i x w a r a l k i tʃ e u b i w a r a l ʃ i k a ts i b a x i ʃ i k a t i k i b a x u i o x e r ts i x u t i k a r i v a l u ʃ e n a b a l p u ʃ r o n o x e l ʃ v a n p a t i n a m i t k i tʃ e r a m a k i tʃ e v i n a k",
+     "accuracy": 0.901,
+     "key": [
+      17,
+      21
+     ],
+     "missed": [
+      "ʔ",
+      "ʧ"
+     ]
+    }
    },
-   "score": "Machine check (sounds heard as intended): A 77%, distinctive sounds 11 of 21."
+   "score": "Machine check (sounds heard as intended): A 74%, distinctive sounds 10 of 21; B 90%, distinctive sounds 17 of 21. Best: B."
   },
   {
    "id": "arda-wiraz",
@@ -128,11 +151,20 @@
     }
    },
    "B": {
-    "label": "Gemini voice",
-    "ok": false,
-    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Pad nām ī yazdān. Ēdōn gōwēnd kū ēw-bār ahlaw Zardušt dēn ī padīrift andar gēhān rawāg be kard. Ud tā bawandagīh ī sēsad sāl dēn andar abēzagīh ud mardōm andar abē-gumānīh būd hēnd.",
+    "phones": {
+     "heard": "p a t n a m i j a z d a n e d o n ɡ o v e d k u e v b a r a h l aʊ z a r d o ʃ t d e n i p a d i r i f t a n d a r ɡ aɪ h a n r a v a ɡ p e k aɪ d u t a b a v a n d a ɡ i x i s e s a t ts a l d e n a n d a r a b eː z a ɡ i x u d m a r d o m a n d a r a b eː ɡ u m a n i x b uː d h e n d",
+     "accuracy": 0.875,
+     "key": [
+      1,
+      1
+     ],
+     "missed": []
+    }
    },
-   "score": "Machine check (sounds heard as intended): A 81%, distinctive sounds 1 of 1."
+   "score": "Machine check (sounds heard as intended): A 81%, distinctive sounds 1 of 1; B 88%, distinctive sounds 1 of 1. Best: B."
   },
   {
    "id": "secret-history",
@@ -164,8 +196,8 @@
     "ok": true,
     "sent": "Dobun Mergen tede irgen dür kürüġesü ünen kü γoγ̇a sain aldar nere jeketei Alan Γoγ̇a neretei küġün ne ber ögteġei üdüġüi ökin ažuγ̇u",
     "phones": {
-     "heard": "d o b u n m e r ɡ e n t e d e i r ɡ e n d y r k y r y ɡ e s y y n e n k y ɡ o r a s aɪ n a l d a r r n e r e dʒ e k e t eː a l a n ɡ o r a n e r e t e k y ɡ e n n e b e r ø k t e ɡ eː y d y ɡ eː ø k i n a dʒ u ɡ u",
-     "accuracy": 0.85,
+     "heard": "d o b u n m e r ɡ e n t e d e i r ɡ e n d y r k y r ɡ e s y y n aɪ k y x o ɡ a s aɪ n a l d a r n e r e dʒ e k e t e a l a n h o ʁ a n e r e t e k y dʒ y n e v e r ø k t e ɡ e y d y ɡ y ø k i n a dʒ u ɡ ɵ",
+     "accuracy": 0.822,
      "key": [
       2,
       11
@@ -175,7 +207,7 @@
      ]
     }
    },
-   "score": "Machine check (sounds heard as intended): A 74%, distinctive sounds 2 of 11; B 85%, distinctive sounds 2 of 11. Best: B."
+   "score": "Machine check (sounds heard as intended): A 74%, distinctive sounds 2 of 11; B 82%, distinctive sounds 2 of 11. Best: B."
   },
   {
    "id": "bardo",
@@ -207,16 +239,20 @@
     "ok": true,
     "sent": "zapchö zhitro gongpa rangdröl lé chönyi bardö seldep tödröl chenmo zhé jawa zhukso chöku nangwatayé öpakmé longchödzokku pema zhitrö lha pemajungné trülku drowé gön kusum lama nam la chaktsello",
     "phones": {
-     "heard": "z a p tʃ o ʃ i t r o ɡ o n p a r r a n r o l e tʃ e ɲ i b a r d o ʃ e l d e p t o d r o l tʃ e n m o tʃ e dʒ a w a ʃ u k s o tʃ o k u n a n w a t e j e o p a k m e l o tʃ o d o k u p e m a ʃ i t r o l a p e m a dʒ u n n e t r u l k u d r o v e ɡ o n k u s u m m l a m a n a m l a tʃ a k ts e l o",
-     "accuracy": 0.807,
+     "heard": "z ɑ5 p ts.h ou5 ɕ i5 th ou5 k onɡ5 ph ɑ5 l a5 ŋ ts. ou5 l ei5 ts. u5 n i5 p ɑ5 t ou5 s e l t e p t ou5 t uo5 l y5 tɕh iɛ5 m m ou5 ɕ iɛ5 tɕ ɑu5 w ɑ5 ɕ u k s ou5 tɕh ou5 k u5 n a5 ŋ w ɑ5 t eː j iɛ5 ou5 ph a k m eɪ l onɡ5 ŋ tɕh ou5 ts. ɑu5 k u5 p ei5 m ɑ5 ɕ i5 t ou5 l ɑ5 p ei5 m ɑ5 ts. onɡ5 n eɪ ts. i.5 k u5 t ou5 w ei5 k onɡ5 n k u5 ts onɡ5 m l ɑ5 m ɑ5 n a m l ɑ5 tɕh a k tɕ ɑu5 l l ou5",
+     "accuracy": 0.331,
      "key": [
-      9,
+      0,
       9
      ],
-     "missed": []
+     "missed": [
+      "ʤ",
+      "ʦ",
+      "ʧ"
+     ]
     }
    },
-   "score": "Machine check (sounds heard as intended): A 67%, distinctive sounds 6 of 9; B 81%, distinctive sounds 9 of 9. Best: B."
+   "score": "Machine check (sounds heard as intended): A 67%, distinctive sounds 6 of 9; B 33%, distinctive sounds 0 of 9. Best: A."
   },
   {
    "id": "ani",
@@ -232,24 +268,38 @@
     "sent": "hat a ɛm ˈraʊ nʊ ˈpɛrɛt ɛm ˈhɛrʊ ˈsɛtʃɛs ˈsaxʊ ˈpɛrɛt hajt ɛm ˈxɛrɛt ˈnɛtʃɛr ˈaxɛt ɛm ˈɪmɛntɛt ˈnɛfɛrɛt ˈdʒɛdɛt ˈhɛrʊ ɛn ˈkɛrɛs ak ɛm xɛt ˈpɛrɛt",
     "ok": true,
     "phones": {
-     "heard": "h a t a ə m r aʊ n uː p ɛ r ɛ t ɛ m h ɛ r ʊ s ɛ tʃ ʃ a s a x ʊ p ɛ r ɛ t aɪ t ɛ m h ɛ r ɛ t n ɛ tʃ a a x ɛ t ɛ m ɪ m ə n t ɛ t n ɛ f ə r ɛ t dʒ ɛ d ɛ t h ɛ r oː ɛ m k ɛ r ɛ s a k ɛ m h ɛ t p ɛ r ɛ t",
-     "accuracy": 0.879,
+     "heard": "h a t a ɛ m r aʊ n ʊ p ɛ r ɛ t ɛ m h ɛ r ʊ s ɛ tʃ ə s s a x ʊ p ɛ r ɛ t h a l t ɛ m h ɛ r ɛ t n ɛ dʒ ɜ a x ɛ t ɛ m ɪ m ə n t ɛ t n ɛ f ɛ r t dʒ ɛ d ə t h ɛ r ʊ ɛ n k ɛ r ə s a k ɛ m h ɛ t p ɛ r ə t",
+     "accuracy": 0.919,
      "key": [
-      5,
+      4,
       9
      ],
      "missed": [
       "q",
-      "x"
+      "x",
+      "ʧ"
      ]
     }
    },
    "B": {
-    "label": "Gemini voice",
-    "ok": false,
-    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "hat a em rau nu peret em heru setjes sakhu peret hayt em kheret netjer akhet em imentet neferet djedet heru en qeres aq em khet peret",
+    "phones": {
+     "heard": "h a d e e m r aʊ n u p e r e t e m h e r uː s e dʒ e t s a ɡ h u p e r e d h aɪ t e m k e r t n e tʃ e r a x e t e m i m e n t t e t n e f e r e d dʒ e d e t h e r uː e n k e r e s a k e m k e t p e r e d",
+     "accuracy": 0.848,
+     "key": [
+      3,
+      9
+     ],
+     "missed": [
+      "q",
+      "x",
+      "ʧ"
+     ]
+    }
    },
-   "score": "Machine check (sounds heard as intended): A 88%, distinctive sounds 5 of 9."
+   "score": "Machine check (sounds heard as intended): A 92%, distinctive sounds 4 of 9; B 85%, distinctive sounds 3 of 9. Best: A."
   },
   {
    "id": "aqhat",
@@ -265,8 +315,8 @@
     "sent": "ˈrapɪɪ ˈapʊha ˈgazrʊ ˈʊzrʊ ɪˈliːma jʊˈlahɪmʊ ˈbɪniː ˈkʊdʃɪ ˈjadu wa ˈjɪʃkabʊ ˈjadu pa jaˈliːnʊ ˈhana ˈjomʊ",
     "ok": true,
     "phones": {
-     "heard": "r a p i a p o h a ɡ a z r o u z r oɪ l i m a j u l a h e m o b i n i l k o tʃ ʃ i j a d uː w a e ʃ k a b o j a d uː p a j a l i n o h a n a j o m o",
-     "accuracy": 0.731,
+     "heard": "r a p i a p o h a ɡ a z r o u z r oɪ l i m a j u l a h e m o b e n i l k o tʃ ʃ i j a d uː w a e ʃ k a b o j a d uː p a j a l i n o h a n a j o m o",
+     "accuracy": 0.718,
      "key": [
       2,
       9
@@ -285,16 +335,15 @@
     "sent": "رَبِءِ أَبُّهَ غَزْرُ، أُزْرُ إِلِيمَ يُلَحِّمُ بِنِي قُدْشِ، يَدُو وَ يِشْكَبُ يَدُو بَ يَلِينُ، هَنَّ يُومُ،",
     "ok": true,
     "phones": {
-     "heard": "r a b b i ʔ i a b b u h aː ʁ a z r uː u z r uː ʔ i l iː m aː j u l a ħ e m u b n i k u tʃ i j a d uː w a j i ʃ k a b u j a d uː b a j a l iː n uː h a n n a j o m u",
-     "accuracy": 0.859,
+     "heard": "r a b i ʔ i ʔ a b b u h a ʁ a z r uː o z r uː ʔ i l i m a j u l a ħ i m u b n i h k o t ʃ i j a d uː w a j i ʃ k a b j a d u b a j a l i n uː h e l n a j o m u",
+     "accuracy": 0.821,
      "key": [
-      4,
+      6,
       9
      ],
      "missed": [
       "q",
       "ɣ",
-      "ʃ",
       "ʔ"
      ]
     }
@@ -304,7 +353,7 @@
     "ok": false,
     "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
    },
-   "score": "Machine check (sounds heard as intended): A 73%, distinctive sounds 2 of 9; C 86%, distinctive sounds 4 of 9. Best: C."
+   "score": "Machine check (sounds heard as intended): A 72%, distinctive sounds 2 of 9; C 82%, distinctive sounds 6 of 9. Best: C."
   },
   {
    "id": "azatiwada",
@@ -317,13 +366,13 @@
    "A": {
     "label": "German voice with exact sounds",
     "voice": "de-DE-Wavenet-B",
-    "sent": "ˈamʊbawamada atsˈtsatɪwaras paˈdantsa ˈanan tʊˈwaxa kwɪpaˈwata alanˈtantsa abaˈtantsa xarˈnɪsa ˈanta ˈtamaxa axɪjaˈwaswa ˈkwadɪ warɪjaˈmala ˈasaɪ",
+    "sent": "ˈamʊbawamada aˈtsatɪwaras paˈdantsa ˈanan tʊˈwaxa kwɪpaˈwata alanˈtantsa abaˈtantsa xarˈnɪsa ˈanta ˈtamaxa axɪjaˈwaswa ˈkwadɪ warɪjaˈmala ˈasaɪ",
     "ok": true,
     "phones": {
-     "heard": "a m u b a w a m a d a ʔ a t ts a t i w a r a s p a d a n s a a n a n t u w a x a k u i p a w a t a a l a n t a n s a a b a t a n ts a x a n i s a n t a t a m a x a a x i j a w a s uː a k w a d i w a r i a m a l a a s aɪ",
-     "accuracy": 0.918,
+     "heard": "a m u b a w a m a d a a d s a t i w a r a s p a d a n ts a a n a n t u w a x a k u i p a w a t a ʔ a l a n t a n s a a b a t a n s a x a n i s a a n t a t a m a x a a x i a w a s uː w a k w a d i w a r i j a m a l a ʔ a s aɪ",
+     "accuracy": 0.909,
      "key": [
-      6,
+      5,
       8
      ],
      "missed": [
@@ -334,9 +383,52 @@
    "B": {
     "label": "Gemini voice",
     "ok": false,
-    "error": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Model tried to generate text, but it should only be used for TTS. Make sure your instructions are clear to only generate audio from a given text transcript.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
    },
-   "score": "Machine check (sounds heard as intended): A 92%, distinctive sounds 6 of 8."
+   "score": "Machine check (sounds heard as intended): A 91%, distinctive sounds 5 of 8."
+  },
+  {
+   "id": "hittite-laws",
+   "title": "Hittite Laws",
+   "language": "Hittite",
+   "story": "hittite-laws-1-9",
+   "convention": "the classroom reading Hittitologists use: š as sh, z as ts, ḫ as German ch, doubled vowels long, double consonants held; Sumerian and Akkadian word-signs said as written.",
+   "shown": "takku LÚ an našma MUNUS an šullannaz kuiški kuenzi apūn arnuzi u limmu SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku ÌR an našma GÉME an šullannaz kuiški kuenzi apūn arnuzi u min SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku LÚ an našma MUNUS an ellam walḫzi kuiški naš aki keššaršiš waštai apūn arnuzi u min SAG.DU pāi parnaššea šuwāizzi",
+   "en": "If anyone kills a man or a woman in a quarrel, he shall bring the body and give four persons, men or women, and he shall be answerable with his house. If anyone kills a male or female slave in a quarrel, he shall bring the body and give two persons, men or women, and he shall be answerable with his house. If anyone strikes a free man or woman and he dies, but it was only his hand that did wrong, he shall bring the body and give two persons, and he shall be answerable with his house.",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈtakʊ lʊ an ˈnaʃma ˈmʊnʊs an ʃʊˈlanats kʊˈɪʃkɪ kʊˈɛntsɪ ˈapun ˈarnʊtsɪ ʊ ˈlɪmʊ ˈsagdʊ ˈpaːɪ lʊ ˈnakʊ ˈmʊnʊs ˈnakʊ parˈnaʃɛa ʃʊwaːˈɪtsɪ ˈtakʊ ɪr an ˈnaʃma ˈgemɛ an ʃʊˈlanats kʊˈɪʃkɪ kʊˈɛntsɪ ˈapun ˈarnʊtsɪ ʊ mɪn ˈsagdʊ ˈpaːɪ lʊ ˈnakʊ ˈmʊnʊs ˈnakʊ parˈnaʃɛa ʃʊwaːˈɪtsɪ ˈtakʊ lʊ an ˈnaʃma ˈmʊnʊs an ˈɛlam ˈwalxtsɪ kʊˈɪʃkɪ naʃ ˈakɪ kɛˈʃarʃɪʃ ˈwaʃtaɪ ˈapun ˈarnʊtsɪ ʊ mɪn ˈsagdʊ ˈpaːɪ parˈnaʃɛa ʃʊwaːˈɪtsɪ",
+    "ok": true,
+    "phones": {
+     "heard": "t a k o l o a n n a ʃ m a m o n o s a n ʃ o l a n a ts s k o i ʃ k e k o e n ts e a p uː n a n o ts i o l i m o s a ɡ d o p a i l u o n a k o m o n o s n a k o p a n a ʃ e ʃ u w i ts i t a k o e a n n a ʃ m a ɡ i m e n ʃ u l a n a ts k o i ʃ k i k o e n ts e a p n a n o ts i o m i n s a ɡ d o p a l o n a k o m u n o s n a k o p a n a ʃ e r a ʃ u a ts e t a k o l o a n n a ʃ m a m uː n o s a n e l a m w a l x ts i k o j ʃ k i n a ʃ a k e k e ʃ a ʃ e ʃ w a ʃ t aɪ a p uː n a n o i o m i n s a ɡ d o p a j p a n a ʃ e a ʃ u w a i ts e",
+     "accuracy": 0.775,
+     "key": [
+      30,
+      31
+     ],
+     "missed": [
+      "ʦ"
+     ]
+    }
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "takku LÚ an našma MUNUS an šullannaz kuiški kuenzi apūn arnuzi u limmu SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku ÌR an našma GÉME an šullannaz kuiški kuenzi apūn arnuzi u min SAG.DU pāi LÚ naku MUNUS naku parnaššea šuwāizzi takku LÚ an našma MUNUS an ellam walḫzi kuiški naš aki keššaršiš waštai apūn arnuzi u min SAG.DU pāi parnaššea šuwāizzi",
+    "phones": {
+     "heard": "t a k u l u a n a ʃ m a m u n u s a n ʃ u l a n a s k y i ʃ k i k w e n ts i a p u n a r n u ts i u l i m u s a ɡ d u p aɪ l uː n a k u m u n u s n a k u p a r n a ʃ e a ʃ u w aɪ ts i t a k u i r a n n a ʃ m a ɡ e m e a n ʃ u l a n a s k u i ʃ k i k w e n ts i a p u n a r n u ts i u m n s a ɡ d u p aɪ l uː n a k u m u n u s n a k u p a r n a ʃ e a ʃ u w aɪ ts i t a k u l u a n n a ʃ m a m u n u s a n e l l a m w a l x s i k i ʃ k i n a ʃ a k i k e ʃ a r ʃ i ʃ v a ʃ t aɪ a p u n a r n u ts i u m i n s a ɡ d u p aɪ t a r n a ʃ e a ʃ u w aɪ ts i",
+     "accuracy": 0.959,
+     "key": [
+      28,
+      31
+     ],
+     "missed": [
+      "ʦ"
+     ]
+    }
+   },
+   "score": "Machine check (sounds heard as intended): A 77%, distinctive sounds 30 of 31; B 96%, distinctive sounds 28 of 31. Best: B."
   },
   {
    "id": "king-list",
@@ -366,8 +458,8 @@
     "ok": true,
     "sent": "agade šarrukinilubani nukiri sagi urzababa lugal ade lu agade mundua lugalam mu niag rimuš dumu šarrukin mu niag",
     "phones": {
-     "heard": "a ɡ a d e ʃ a r o k i n n i l u b aː n i n u k i r i s a ɡ i u r z a b a b a l u ɡ a l a d e l u a ɡ a d e m u n d u aː l u ɡ a l a m m u n i a ɡ r i m u ʃ d u m u ʃ a r o k i n m u n i a ɡ",
-     "accuracy": 0.978,
+     "heard": "a ɡ a d e ʃ a r r u k i n i l u b a n i n u k i r i s a ɡ i o r z a b a b a l u ɡ a l a d e l u a ɡ a d e m u n d u a l u ɡ a l a m m u n i a ɡ r i m u ʃ d u m u ʃ a r u k i n m u n i a ɡ",
+     "accuracy": 0.989,
      "key": [
       3,
       3
@@ -375,7 +467,7 @@
      "missed": []
     }
    },
-   "score": "Machine check (sounds heard as intended): A 83%, distinctive sounds 3 of 3; B 98%, distinctive sounds 3 of 3. Best: B."
+   "score": "Machine check (sounds heard as intended): A 83%, distinctive sounds 3 of 3; B 99%, distinctive sounds 3 of 3. Best: B."
   }
  ]
 }

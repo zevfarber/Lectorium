@@ -2,7 +2,7 @@
 """Sound tables for reading layers with no g2p of their own (2026-12-08): a romanized or respelled `say`
 reading -> per-word IPA for the German carrier voice (de-DE, as Greek, Latin, Akkadian). First made for the
 sample readings (voices_pilot.py); the Bardo Thodol is voiced with it (Zev's pick, 2026-12-08).
-Languages: egy (Egyptological respelling), uga, luw, sux, pal, xng, bod (Lhasa-style respelling).
+Languages: egy (Egyptological respelling), uga, luw, hit, sux, pal, xng, bod (Lhasa-style respelling).
 """
 import re, unicodedata as U
 
@@ -23,6 +23,10 @@ LANG = {
     "uga": dict(dig={}, stress="heavy"),
     # Luwian (Melchert-style): z = [ts], h = velar fricative [x]; clitic chains read as one word.
     "luw": dict(dig={"z": "ts", "h": "x"}, stress="heavy"),
+    # Hittite (2026-12-08): the classroom reading Hittitologists use aloud: š as sh, z = [ts], ḫ = velar
+    # fricative [x], plene-written vowels long (macron in `say`), doubled consonants held; word-signs are said
+    # as written (LUGAL-uš "lugaluš", I-NA "ina").
+    "hit": dict(dig={"z": "ts", "h": "x"}, stress="heavy"),
     # Sumerian: conventional readings, ĝ = [ŋ], ḫ = [x]; sign indices dropped.
     "sux": dict(dig={}, stress="last"),
     # Middle Persian (MacKenzie's transcription): č ǰ x γ š ž; stress on the last syllable.
@@ -92,7 +96,7 @@ def ipa(word, lang):
         res += ("ˈ" if k == st and len(syls) > 1 else "") + piece
     for c in ("b", "d", "g", "k", "p", "t", "l", "m", "n", "r", "s", "z", "ʃ", "x", "f", "w", "h"):
         res = res.replace(c + "ˈ" + c, "ˈ" + c).replace(c + c, c)
-    return res
+    return res.replace("tsˈts", "ˈts").replace("tsts", "ts")
 
 
 
@@ -103,7 +107,7 @@ def ipa(word, lang):
 # (ġ -> g, ʿ -> nothing); here ġ is [ɣ], ʿ [ʕ], ḥ [ħ], ṯ [θ], and so on.
 IDEAL_C = {"ʾ": "ʔ", "ʿ": "ʕ", "ḥ": "ħ", "ḫ": "x", "ġ": "ɣ", "γ": "ɣ", "ṯ": "θ", "ḏ": "ð", "ẓ": "θˤ", "ṣ": "sˤ",
            "ṭ": "tˤ", "q": "q"}
-IDEAL_LANG = {"xng": {"q": "q", "γ": "ɣ"}, "pal": {}, "uga": {}, "luw": {}, "sux": {}, "egy": {}, "bod": {}}
+IDEAL_LANG = {"xng": {"q": "q", "γ": "ɣ"}, "pal": {}, "uga": {}, "luw": {}, "sux": {}, "egy": {}, "bod": {}, "hit": {}}
 
 
 def ideal_ipa(word, lang):

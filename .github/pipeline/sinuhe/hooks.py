@@ -199,7 +199,9 @@ def packet(p):
     out = [f'# Packet — {p["id"]}: {p["name"]}', '',
            f'Established from Maspero 1908, pp. {e["pages"][0]}–{e["pages"][1]}. Start: {json.dumps(e["start"], ensure_ascii=False)}. '
            f'End: {json.dumps(e["end"], ensure_ascii=False)}.',
-           'Left out: ' + ('; '.join(e.get('skipped', [])) or 'nothing') + '.', '',
+           'Manuscript and footnote notes (nothing is left out; these say which manuscript a stretch follows): ' + ('; '.join(
+               (f'p.{x.get("page")} l.{x.get("line")} fn {x.get("footnote")}: {x.get("note")}' if isinstance(x, dict) else str(x))
+               for x in e.get('skipped', [])) or 'none') + '.', '',
            'One line per word of the established text, in order: index · page/plate/line · signs (code=character, * = not yet in '
            'the sign glossary: add it with signs.py before building) · layout · Maspero\'s transliteration · his French '
            '(his 1908 understanding: a check on sense, never wording) · flags.',

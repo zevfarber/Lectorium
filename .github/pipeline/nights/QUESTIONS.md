@@ -3340,3 +3340,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 360 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
 - Emended: P1235L13 وتتلونى → وقتلونى (wa-qatalūnī, 'and killed me'; the prince turns the king's threat back on him), the print's final ى kept.
 - Kept as printed, read by sense and noted: P1234L17 الملَك with its printed fatḥa (spells al-malak, 'angel'; read al-malik); P1234L19 زمامك (zimām for dhimām, 'your inviolable right'); P1234L21 مالكك in اخذ مالكك — as set only mālikika, 'of your owner', no sense; translated 'your kingdom', most likely mamālikika with a mīm dropped (mālika/mulkika possible), so not emended; P1235L06 لا عجب read la-aʿjabu, split as printed. Nothing waits on the owner.
+
+## Night 361 (P1236L01–P1237L19, published 2026-12-12, unattended)
+- Library label: `Night 361 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
+- Emended: P1237L06 يعجنبي → يعجبني (lā yuʿjibunī, 'nothing pleases me'; transposed letters).
+- Kept as printed, read by sense and noted: P1236L02 قال لي ('said to me', in the narrator's voice; most likely for قال له, rendered 'to him' in the idiomatic layer only); P1236L12 بَما with its printed fatḥa (read bi-mā); P1237L05 رُكّابٌ خيل (the printed nunation treated as a slip for rukkābu khaylin); the horse (al-faras) feminine and masculine by turns; ماذكره run together; الذى/فى beside الذي/في. Nothing waits on the owner.

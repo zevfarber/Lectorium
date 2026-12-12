@@ -3335,3 +3335,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Nothing skipped: the princess embraces the prince and they lie down together (P1233L02), non-graphic; translated frankly.
 - Emended: P1233L14 يا بنته → با بنته (zawwajanī bi-ibnatihi, 'he has married me to his daughter'; two dots for one), the print's split kept.
 - Kept as printed, read by sense and noted: P1232L02–03 ليس لي احسن الّا من البيات (illā and comparative min mixed); P1233L02–03 هذا ما هوالذي خطبك (mā as negation, هوالذي run together); عنّقته (form II for ʿānaqathu); ورقدت هي وايّاه; سرايتها; P1234L08 ووجه (read wa-wajhun; wa-wajhuhu expected); ادرِكْ with the printed sukūn; ماالذي, ياسيدي, نرقط run together; شيأ. Nothing waits on the owner.
+
+## Night 360 (P1234L12–P1235L22, published 2026-12-12, unattended)
+- Library label: `Night 360 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
+- Emended: P1235L13 وتتلونى → وقتلونى (wa-qatalūnī, 'and killed me'; the prince turns the king's threat back on him), the print's final ى kept.
+- Kept as printed, read by sense and noted: P1234L17 الملَك with its printed fatḥa (spells al-malak, 'angel'; read al-malik); P1234L19 زمامك (zimām for dhimām, 'your inviolable right'); P1234L21 مالكك in اخذ مالكك — as set only mālikika, 'of your owner', no sense; translated 'your kingdom', most likely mamālikika with a mīm dropped (mālika/mulkika possible), so not emended; P1235L06 لا عجب read la-aʿjabu, split as printed. Nothing waits on the owner.

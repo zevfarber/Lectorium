@@ -28,5 +28,7 @@ glossary entries), except:
 - House renderings from sinuhe-02 (2026-12-11): the Asiatic chief is ꜥmw-nnši "Amunenshi" (the print begins with the arm ꜥ; replaces Imw-nnši above); km-wr "Kem-ur"; ptn "Peten"; qdm "Qedem"; iꜣkw "Iaku (?)"; ṯnw "Tjenu (?)" where the print has no r (Rṯnw "Retenu" only where r is written); n sḏm·n·f = general present ("no one spits at me").
 - House renderings from sinuhe-03 (2026-12-12): ḫꜣst / ḫꜣswt "foreign land(s)" (not "hill-land"); ꜥwt "flocks"; dd after the genitive n = imperfective relative form of rdi ("what the god gives"); O31 in the word for "door" read ꜥꜣ.
 
+- House renderings from sinuhe-04 (2026-12-12): mnmnt "cattle"; ḫrt (written with the ring Aa1) "condition, affairs", nḏ ḫrt "ask after the condition of", kept apart from ẖrt (T28); ngꜣw "long-horned bull" (n unwritten) keyed apart from gꜣw "lack"; ḫꜥw "weapons" as a second word beside "diadems"; ḥnwt-tꜣ "mistress of the land" (the queen); rwty wrty "the Great Double Gate"; the decree's ẖnm m smrw "join with the companions".
+
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

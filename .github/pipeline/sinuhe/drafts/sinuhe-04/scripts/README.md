@@ -8,3 +8,4 @@ words-*.spec format: key | reading | say | roles | morph   (see the comment at t
 units_text_*.py: UNITS = [(first_word, last_word, p, l, i, n[, extra]), ...]
 Once a reviewer edits units.json directly, these sources are STALE.
 Review pass 1 edits: pass1_review_a.py (units 0–46) and pass1_review_b.py (units 47–89), each run once on units.json (2026-12-12). review.md = review-1a.md + review-1b.md.
+Pass 2: pass2_a.py, pass2_b.py, then pass2_reconcile.py (each run once). review.md = review-1a + review-1b + review-2a + review-2b + reconciliation.

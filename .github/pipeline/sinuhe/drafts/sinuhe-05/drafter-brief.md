@@ -54,3 +54,4 @@ HALF=N UNITS=units-half<N>.json PYTHONDONTWRITEBYTECODE=1 python3 selfcheck.py
 Self-check errors must be "none"; validator errors from the stubbed glossary or the other half missing are expected
 only if they concern the other half. Do not edit build.py or selfcheck.py (if they are wrong, say so in your notes).
 Do not commit or push. Reply with: units, words, joins/splits, and the five least certain readings.
+(Coordinator's note, after drafting: the decree in fact ends at w94; the reply opens at p. 17 l. 5, w152. The half split by word index was unaffected.)

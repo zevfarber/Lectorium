@@ -68,3 +68,101 @@ Go deeper and Read together are options on a text you are reading through, not s
 ## Fit with project rules
 "Read", not "learn"; quiet library; nothing on the critical path. Everything beyond Browse is
 chosen per text and can be switched off.
+
+---
+
+# Learning mode reviews: design draft (Dec 12, 2026)
+
+Status: proposal for Zev. Design only, nothing built.
+
+Two supports, both only in Learning mode, both optional, both skippable in one tap, never
+blocking the text:
+
+- **Before** the next sitting: a content review, "Previously".
+- **Right after** a sitting: a language review, "Words from today".
+
+Each reader picks per text: Language, Content, Both or Neither (the choice Zev called tracks).
+
+## Worked example: Iliad 1.1–100, "The Wrath and the Plague"
+
+Say the reader read lines 1–52 yesterday and stopped. Today they open the Iliad.
+
+### Before reading: "Previously" (content)
+
+A card above the text, in the Learning-mode desk panel:
+
+> **Previously, Iliad 1.1–52**
+> The poet asks the goddess to sing Achilles' wrath. Agamemnon has insulted Chryses, a priest of
+> Apollo, who came with ransom for his captive daughter. Chryses prays to Apollo, and the god
+> comes down from Olympus and shoots plague into the Greek camp.
+>
+> *One question to settle in (optional):* Why is Apollo angry with the Greeks?
+> [ Show answer ]  ·  [ Start reading ]
+
+- Three or four sentences: who, what happened, where we stopped.
+- At most one question, about the story, not the language. Tapping "Show answer" just shows it;
+  nothing is scored. "Start reading" is always there.
+- It appears only if the last sitting was more than about 8 hours ago (Zev: is that right?).
+- Where the recap comes from: written once per part in the text pipeline, alongside the
+  translations. It costs nothing per reader, is checked once, and stays spoiler-free (it covers
+  only what the reader has read).
+
+### After reading: "Words from today" (language)
+
+When the reader finishes a sitting (taps "Done for today", closes the text, or reaches the day's
+pace), a short card:
+
+> **Words from today: 6 words you looked up**
+> μῆνιν — tap to recall → *μῆνις, wrath (esp. a god's)*
+> ἑλώρια — tap to recall → *ἑλώριον, prey, spoil*
+> ἠτίμασεν — tap to recall → *ἀτιμάζω, dishonour; aor. 3 sg.*
+> ἄποινα · οὐλομένην · ἐρίσαντε …
+>
+> **One line to try (optional):** ἐξ οὗ δὴ τὰ πρῶτα διαστήτην ἐρίσαντε (1.6)
+> [ ✍ Try it ]  ·  [ Done ]
+
+- The words are the ones this reader actually tapped today, so the review is about their gaps,
+  not a list someone else chose. Each shows the word in its line; a tap shows the meaning. That
+  is "recall", not a quiz: nothing is marked right or wrong.
+- "One line to try": a sentence where they opened the English. It uses the existing ✍ Try and
+  ✓ Check (the tutor judges meaning, not wording). Optional.
+- Words come back in later sittings when they appear again in the text. A word the reader meets
+  three times without tapping counts as **read unaided**.
+
+### Quiet milestones (the "not silly" gamified part)
+
+Shown on Home under the text, no points, badges, streaks or leaderboards:
+
+> Iliad Book 1 finished · 214 Greek words read unaided · 3 weeks on pace
+
+## Level: a starting guess, then refined by what you do
+
+- When Learning mode is first switched on for a language: "Which fits you best?" New to it /
+  read some with help / read it, a little rusty / read it comfortably.
+- Optional short sample: three lines from the text; the reader writes what they mean; the tutor
+  judges meaning only. That adjusts the starting guess.
+- After that the level follows the reader's own taps: fewer glossary taps and English peeks per
+  line → higher. It sets defaults only (e.g. English open by default for new readers, the
+  "Words from today" list longer or shorter); everything stays changeable.
+
+## Cost
+
+- Recaps: written once per part in the pipeline. No per-reader cost.
+- Words from today: built from the reader's own taps and the existing glossary. No cost.
+- "Try it" and the sample reading: the tutor (Haiku), a fraction of a cent each, so these sit
+  with the tutor in the paid tier.
+
+## Open choices for Zev
+
+1. Names: "Previously" and "Words from today"? (avoids "review", "quiz", "test")
+2. Per-text choice of Language / Content / Both / Neither: yes?
+3. Recap written ahead in the pipeline (recommended, free, checked), or by the tutor live?
+4. Is one optional question before reading too much? Or none at all?
+5. Milestones on Home: yes, or keep it to progress only?
+6. Level check: offer the 3-line sample, or rely on taps only?
+
+## Order to build (after Zev's choices)
+
+1. Words from today (no new content needed; uses taps already available).
+2. Previously, starting with one work (the Iliad) to prove the recap pipeline.
+3. Level and milestones.

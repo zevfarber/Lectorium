@@ -521,6 +521,8 @@
   .word.wordread { flex-direction: column; align-items: center; gap: 2px; }
   .glyphrow { display: inline-flex; align-items: flex-end; gap: 3px; white-space: nowrap; }
   .word.quad.wordread .glyphrow { align-items: flex-start; gap: 3px 12px; }
+  .pwHead { display: block; }
+  .pnum { margin-top: 6px; font-size: .85rem; line-height: 1.35; }
   .wordsay { font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .95rem; color: var(--ink); letter-spacing: .01em; margin-top: 1px; }
   body.hidetr .wordsay { display: none; }
   /* word popup: morpheme breakdown + classifier notes */
@@ -1263,6 +1265,7 @@ try { valMode = localStorage.getItem('valMode') === '1'; } catch(e) {}
 let nameMode = false;
 try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {}
 function signLabel(g){
+  if ((g.role || '') === 'num' && g.tr) return g.tr;   // a number sign is labelled with the number it writes (𒐉 → 4)
   const e = (signGlossaryFor(story) || {})[g.sign];
   return (e && e.label) || g.sign || '';
 }
@@ -6173,12 +6176,21 @@ function showWordPop(wordEl){
     $('popW').innerHTML = '<span class="pwTib">' + escapeHtml((w.glyphs || []).filter(x => (x.role || '') !== 'punct').map(x => x.s || '').join('').replace(/\u0F0B$/, '')) + '</span>'
       + '<div class="pwRow"><span class="pwk">letters</span><span class="pwv">' + escapeHtml(w.reading || '') + '</span></div>'
       + (w.say ? '<div class="pwRow say"><span class="pwk">said</span><span class="pwv">' + escapeHtml(w.say) + '</span></div>' : '');
+  } else if (w.num !== undefined) {
+    /* a number (2026-12-09): the figure as printed, then how it is said in the text's own language */
+    $('popW').innerHTML = '<span class="pwHead">' + escapeHtml(w.reading || '') + '</span>'
+      + (w.num !== undefined ? '<div class="pwRow"><span class="pwk">number</span><span class="pwv">' + escapeHtml(String(w.num)) + '</span></div>' : '')
+      + (w.say ? '<div class="pwRow say"><span class="pwk">said</span><span class="pwv">' + escapeHtml(w.say) + '</span></div>' : '');
   } else {
     $('popW').textContent = w.reading || '';
   }
+  if (story.script === 'cuneiform' && w.num !== undefined && !(w.reading || '').includes(String(w.num)))
+    $('popW').insertAdjacentHTML('beforeend', '<div class="pwRow"><span class="pwk">number</span><span class="pwv">' + escapeHtml(String(w.num)) + '</span></div>');
   let g = '<div class="pmorph">';
   (w.morph || []).forEach(m => { g += '<span class="pm"><span class="pmk">' + escapeHtml(m.lemma) + '</span> — ' + escapeHtml(m.gloss || '') + '</span>'; });
   g += '</div>';
+  if (w.numNote && !(w.morph || []).some(m => m.gloss === w.numNote))
+    g += '<div class="pnum spMuted">' + escapeHtml(w.numNote) + '</div>';
   const dets = (w.glyphs || []).filter(x => (x.role || '') === 'det');
   if (dets.length) {
     g += '<div class="pdet"><span class="spMuted">classifiers (unpronounced):</span>';

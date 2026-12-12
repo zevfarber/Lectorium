@@ -1,0 +1,2705 @@
+{
+ "id": "sinuhe-06",
+ "reader": "A",
+ "pages": [
+  20,
+  21
+ ],
+ "start": {
+  "page": 20,
+  "plate": "PB",
+  "line": 3,
+  "note": "first word after m-ꜥ.f: F32 D21 D46 G43 + det. (ẖrdw.i), runs into l.4"
+ },
+ "end": {
+  "page": 21,
+  "plate": "PB",
+  "line": 11,
+  "note": "end of p.21 last printed row (M17 N35); sentence not finished here, half 2 continues"
+ },
+ "skipped": [
+  "p.20 fn 2 (l.4): PB l.241 writes the word for 'children' differently, with scribe's correction (Erman's collation)",
+  "p.20 fn 3 (l.6): PB l.242 gives only the coil sign + X1 Z1, soldier, plural; Maspero prints Q3 F32 D21 in addition (phonetic complements supplied)",
+  "p.20 fn 4 (l.8): PB l.244 has A9 X1 D36 Z1 without the phonetic complements Maspero prints",
+  "p.20 fn 5 (l.8): PB l.245 has no determinative and no plural sign here (Maspero supplies them)",
+  "p.20 fn 6 (l.9): PB l.245 omits the foreign-land determinative N25 Maspero prints",
+  "p.20 fn 7 (l.10-12): PB l.246-247 written abbreviated; Maspero supplies phonetic complements and the suffix .i",
+  "p.21 fn 1 (l.1): PB has a stroke behind G43 at end of l.248 and nfr at top of next column; Maspero thinks nothing is missing",
+  "p.21 fn 2 (l.1): PB l.249 lacks phonetic complements Maspero prints",
+  "p.21 fn 3 (l.1): PB l.249 writes a word in error without final N35",
+  "p.21 fn 4 (l.3): PB l.251 without phonetic complements",
+  "p.21 fn 5 (l.7): PB l.255 lacks phonetic complements",
+  "p.21 fn 6 (l.10): PB l.257 has a different text; Maspero restored the phrase after the parallel phrase before it (words marked restored)"
+ ],
+ "words": [
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "F32",
+    "D21",
+    "D46",
+    "G43",
+    "A17",
+    "A1",
+    "B1",
+    "Z2",
+    "A1"
+   ],
+   "q": "0:1:2-3-4-5*6:7-8",
+   "unsure": "F32 over D21 over a flat hand (D46) and G43 end l.3; the determinative (large child A17, small man and woman over plural strokes) and the seated man (.i) begin l.4; fn 2 call after this word (PB l.241 different writing, corrected by the scribe)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "Y5",
+    "N35",
+    "Y5",
+    "N35",
+    "X1",
+    "E1",
+    "Z2",
+    "A1"
+   ],
+   "q": "0:1-2:3:4-5:6-7"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "V30",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "I10",
+    "N29",
+    "D21",
+    "M3",
+    "N33",
+    "Z2",
+    "A1"
+   ],
+   "q": "0:1:2-3:4:5-6",
+   "approx": [
+    "I10",
+    "N29",
+    "M3"
+   ],
+   "unsure": "top a long thin horizontal snake-like sign (taken as I10), under it a small curved thorn (taken as N29), D21; determinative a thick curved branch (taken as M3) over a round grain (N33) over three strokes"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "M30",
+    "X1",
+    "Z1"
+   ],
+   "q": "0:1*2",
+   "approx": [
+    "M30"
+   ],
+   "unsure": "first sign a horizontal stick with a loop at the left end (taken as M30, bnr)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "A1",
+    "V30"
+   ],
+   "q": "0:1",
+   "unsure": "small seated man set ABOVE a V30 basket in one group: may be the suffix .i of the preceding word stacked over nb"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D58",
+    "N35",
+    "D21",
+    "M17"
+   ],
+   "q": "0-1:2-3",
+   "unsure": "tall vertical leg with foot to the left (taken as D58); N35 over D21; M17"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "V28",
+    "D54",
+    "G43",
+    "X1"
+   ],
+   "q": "0-1-2-3",
+   "unsure": "V28 with flared cap; the X1 sits above, between G43 and the following Q3 (could belong to the next word); word division uncertain"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "Q3",
+    "G43"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D4",
+    "X1",
+    "N35"
+   ],
+   "q": "0:1:2",
+   "unsure": "top sign a thin horizontal eye-like form (taken as D4)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G29",
+    "V31",
+    "A2"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "G29"
+   ],
+   "unsure": "long-legged long-billed bird standing on a V31 basket with handle"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "W17",
+    "N35",
+    "X1",
+    "M17",
+    "M17",
+    "X1",
+    "P1"
+   ],
+   "q": "0-1:2-3-4-5:6",
+   "approx": [
+    "W17"
+   ],
+   "unsure": "three tall jar-like signs with crossed tops (taken as W17)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "V28",
+    "D58",
+    "D54",
+    "N35",
+    "A2"
+   ],
+   "q": "0-1-2:3-4",
+   "approx": [
+    "V28"
+   ],
+   "unsure": "first sign a vertical chain of four links ending in an X, standing over a flat dark bar (bar not identified, possibly part of the sign)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "D2 in Maspero's balloon-on-stem form over a short stroke"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G5",
+    "N31",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "N31"
+   ],
+   "unsure": "road sign drawn as a band with small T-shaped shrubs above and below, over a low hill line; then a broken vertical stroke"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "V16",
+    "Z11",
+    "G43",
+    "A12",
+    "A1"
+   ],
+   "q": "0:1-2-3-4",
+   "approx": [
+    "V16",
+    "Z11"
+   ],
+   "unsure": "top a spindle-shaped bar thickened at both ends with a knot in the middle (taken as V16), under it a horizontal bar with two short uprights (taken as Z11)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "N35",
+    "X1",
+    "Z4"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "small balloon-on-stem form with a dot above"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "Q3",
+    "F32",
+    "D21",
+    "F46",
+    "X1",
+    "Z1",
+    "A12",
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1-2:3:4*5-6-7:8",
+   "approx": [
+    "F46"
+   ],
+   "unsure": "D21 over a meander-like coil (taken as F46) over X1; fn 3 call after this word (PB l.242 gives only the coil + X1 Z1, soldier, plural)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "O4",
+    "G1",
+    "D58",
+    "D54",
+    "I9"
+   ],
+   "q": "0-1-2-3:4"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "F13",
+    "Q3",
+    "G43",
+    "X1",
+    "A2"
+   ],
+   "q": "0:1-2-3-4"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "E14",
+    "N35",
+    "W24",
+    "G43",
+    "O1"
+   ],
+   "q": "0:1-2-3-4",
+   "approx": [
+    "E14"
+   ],
+   "unsure": "a quadruped leaning forward with raised tail over N35 (taken as a dog, E14); O1 is set over the D21 of the next word"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D21"
+   ],
+   "unsure": "set under the O1 of the preceding word; this D21 = the preposition r"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D21",
+    "D37",
+    "X1"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1"
+   ],
+   "q": "0:1:2",
+   "unsure": "Aa1 printed as a ring with marking inside"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "X1",
+    "G43"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D21",
+    "D37",
+    "M17",
+    "N35"
+   ],
+   "q": "0:1-2:3"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "U36",
+    "Z1",
+    "I9"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D54",
+    "G43",
+    "X1"
+   ],
+   "q": "0-1-2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "G17",
+    "D21"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "M20",
+    "X1",
+    "G4",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "M20",
+    "G4"
+   ],
+   "unsure": "three reeds on a base (M20); bird with hooked beak (G4 or G1)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Y5",
+    "N35",
+    "Aa1",
+    "U22",
+    "Y1"
+   ],
+   "q": "0:1-2*3:4",
+   "unsure": "Aa1 printed as a plain ring"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "N35"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "M23",
+    "X1",
+    "N35",
+    "O1"
+   ],
+   "q": "0-1:2:3"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "P6",
+    "D36",
+    "G43",
+    "P1",
+    "Z2"
+   ],
+   "q": "0-1:2-3:4",
+   "unsure": "boat sign over a stroke-like group of three strokes"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "G1",
+    "X1",
+    "Q3",
+    "A9",
+    "X1",
+    "D36",
+    "Z2"
+   ],
+   "q": "0-1:2-3-4:5:6",
+   "approx": [
+    "A9"
+   ],
+   "unsure": "kneeling man with hand to a load on his head (A9); fn call printed '(4)' (looks like '(1)') after this word: fn 4, PB l.244 has only A9 X1 D36 Z1 without phonetic complements"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "V13",
+    "Aa1",
+    "D54",
+    "X1"
+   ],
+   "q": "0:1*2-3",
+   "approx": [
+    "V13"
+   ],
+   "unsure": "top a rope with a loop at left and pointed end (V13?); under it an open ring (Aa1?) and D54, X1 at right"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "I9",
+    "W12",
+    "D21"
+   ],
+   "q": "0:1:2",
+   "approx": [
+    "W12"
+   ],
+   "unsure": "middle sign a trapezoid stand with inner inverted V (nearest W12)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "Aa17",
+    "G43",
+    "X1"
+   ],
+   "q": "0:1*2",
+   "approx": [
+    "Aa17"
+   ],
+   "unsure": "group set between two curved marks like round brackets; top a dark trapezoid with fringe and feet (not identified, coded Aa17), under it a small bird and X1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D36",
+    "Z1",
+    "V10",
+    "Z2"
+   ],
+   "q": "0:1:2-3",
+   "approx": [
+    "V10"
+   ],
+   "unsure": "oblong ring with lines at both ends (V10?); three strokes set above N35:X1 of the next word; fn 5 call after (PB l.245 has here no determinative and no plural sign)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "N35",
+    "X1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "M23",
+    "X1",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "Aa1",
+    "D21",
+    "N35"
+   ],
+   "q": "0:1:2",
+   "unsure": "ring (Aa1?) over D21 over N35"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "S29",
+    "X1",
+    "E18",
+    "G1"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "S29",
+    "E18"
+   ],
+   "unsure": "tall narrow sign with rounded top (S29 form); then X1 over a square standard with an animal and arrow (not identified, coded E18); vulture holding something"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "Z1"
+   ],
+   "unsure": "tall thin slightly bent stroke at the end of the row, like a closing bracket; not identified"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1",
+   "unsure": "continuation of the preceding word from l.8 (determinative)?"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "D54",
+    "G43",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "G17",
+    "Aa18",
+    "Z1",
+    "A1"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "Aa18"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0-1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "balloon-on-stem form, stacked over O35 of the next word"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "O35",
+    "D58",
+    "X1",
+    "D54",
+    "A1"
+   ],
+   "q": "0-1-2:3-4"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "D21"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "G5",
+    "N31",
+    "N25",
+    "Z1"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "N31"
+   ],
+   "unsure": "same road group as l.5; fn 6 call after (PB l.245 omits the determinative of foreign place names)"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "I3",
+    "G43",
+    "Z5",
+    "A2"
+   ],
+   "q": "0:1*2-3",
+   "approx": [
+    "I3",
+    "Z5"
+   ],
+   "unsure": "top a long dark horizontal sign (crocodile/fish-like, coded I3), under it a small bird and a slanting stroke"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "N35",
+    "A17"
+   ],
+   "q": "0:1",
+   "approx": [
+    "A17"
+   ],
+   "unsure": "small seated child-like figure under N35"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "D37",
+    "Z1",
+    "D36",
+    "A1"
+   ],
+   "q": "0:1:2-3",
+   "approx": [
+    "D37"
+   ],
+   "unsure": "top a horizontal arm ending in a dot (D37?) over a stroke over D36"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "V30"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "D21",
+    "N35",
+    "I9"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "M17",
+    "G43"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "S34",
+    "G43",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2:3"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "V30",
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "V30 over balloon-on-stem form"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "M17",
+    "D21",
+    "X1",
+    "A28"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "A28"
+   ],
+   "unsure": "kneeling figure with both arms raised in a V"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "Y1",
+    "Z2",
+    "I9"
+   ],
+   "q": "0:1:2",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "top a flat bar with a small x-shaped mark in the middle"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "U16",
+    "Q3",
+    "D36"
+   ],
+   "q": "0-1:2",
+   "approx": [
+    "U16"
+   ],
+   "unsure": "slanted hatched parallelogram like a sledge (coded U16); Q3 over a horizontal arm. fn 7: PB l.246-247 abbreviated, Maspero adds complements"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "V4",
+    "G1",
+    "X1",
+    "N31"
+   ],
+   "q": "0-1-2:3",
+   "approx": [
+    "N31"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "I9",
+    "G1",
+    "A2"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "G1"
+   ],
+   "unsure": "I9 above a crested bird"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D36",
+    "N35",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1-2-3"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "Y1",
+    "G43"
+   ],
+   "q": "0-1",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "dark horizontal roll pierced by a vertical staff with a cord at top right; not identified"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "R1"
+   ],
+   "approx": [
+    "R1"
+   ],
+   "unsure": "hatched rectangle standing on two leg-like supports; not identified"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "Z9",
+    "D36",
+    "X1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D36",
+    "Aa1",
+    "A12"
+   ],
+   "q": "0:1-2",
+   "unsure": "D36 over an open ring"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "balloon form over stroke"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "U1",
+    "Aa11",
+    "D36",
+    "G43",
+    "Z4"
+   ],
+   "q": "0:1-2:3*4",
+   "approx": [
+    "G43"
+   ],
+   "unsure": "sickle over flat dark bar; D36 over a small crested bird with two short strokes"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "A1"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D21",
+    "F46",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1*2-3",
+   "approx": [
+    "F46"
+   ],
+   "unsure": "D21 over a curled coil with tail"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "Y1",
+    "V28",
+    "M17"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "Y1",
+    "V28"
+   ],
+   "unsure": "long dark horizontal bar with a knob at right; under it a small looped sign"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "N36",
+    "N35"
+   ],
+   "q": "0:1",
+   "approx": [
+    "N36"
+   ],
+   "unsure": "short dark horizontal sign with notched ends over N35"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "V12",
+    "D54",
+    "X1",
+    "G43",
+    "A12"
+   ],
+   "q": "0:1:2-3-4",
+   "approx": [
+    "V12"
+   ],
+   "unsure": "top a horizontal cord with two loops at left (V12?); PB form in fn 7 differs"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "N16",
+    "N16",
+    "N15"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "N16"
+   ],
+   "unsure": "two long bars stacked over two small anvil-like blocks; then a star in a circle (N15); fn 7 call after"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "S42",
+    "I10",
+    "N5"
+   ],
+   "q": "0-1:2",
+   "approx": [
+    "S42"
+   ],
+   "unsure": "vertical staff with a dark knot and a branch to upper left (S42?); cobra over sun disk"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "N35",
+    "X1",
+    "I9"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "N16",
+    "Z1"
+   ],
+   "q": "0-1",
+   "approx": [
+    "N16"
+   ]
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "N14",
+    "G1",
+    "N5",
+    "N33",
+    "Z2"
+   ],
+   "q": "0-1-2-3:4",
+   "approx": [
+    "N33"
+   ],
+   "unsure": "star; vulture; sun disk; ring with two small strokes inside over two strokes"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "M17",
+    "G43",
+    "D54",
+    "G43",
+    "X1"
+   ],
+   "q": "0-1-2-3-4"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "M17",
+    "G1"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 20,
+   "plate": "PB",
+   "line": 12,
+   "signs": [
+    "O36",
+    "A2",
+    "N35",
+    "A1",
+    "Z11",
+    "A1",
+    "Z2",
+    "G43"
+   ],
+   "q": "0:1-2:3-4:5-6-7",
+   "approx": [
+    "O36"
+   ],
+   "unsure": "hatched rectangle over a man with hand at head; series of words not divided; Z11 form a horizontal with two small uprights"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "D54",
+    "G43",
+    "X1",
+    "Z11",
+    "A1",
+    "Z2",
+    "G17"
+   ],
+   "q": "0-1-2:3:4-5-6",
+   "approx": [
+    "Z11"
+   ],
+   "unsure": "fn 1 call after this word (PB has a stroke behind G43 at end of l.248 and nfr at the top of the next column)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "R1",
+    "G17"
+   ],
+   "q": "0-1",
+   "approx": [
+    "R1"
+   ],
+   "unsure": "hatched rectangle on crossed legs"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "X1",
+    "D54"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ],
+   "unsure": "balloon form"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "S29",
+    "X1",
+    "F51",
+    "G1",
+    "V2",
+    "D54"
+   ],
+   "q": "0-1:2-3-4:5",
+   "approx": [
+    "S29",
+    "V2"
+   ],
+   "unsure": "S29 printed as a tall narrow arch; spiral pierced by a bar (V2); fn 2 call after (PB l.249 lacks the phonetic complements)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "A1",
+    "D21"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "D36",
+    "O11",
+    "O1"
+   ],
+   "q": "0-1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "Y1",
+    "O4",
+    "N35",
+    "D1"
+   ],
+   "q": "0:1-2:3",
+   "approx": [
+    "Y1",
+    "D1"
+   ],
+   "unsure": "long dark bar with knob over O4; N35 over a dark rounded head-like blob; fn 3 call after (PB l.249 writes this in error without final N35)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "N16",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "N16"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 1,
+   "signs": [
+    "F35",
+    "G43",
+    "X1"
+   ],
+   "q": "0-1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "U16",
+    "Q3",
+    "G43"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "U16"
+   ],
+   "unsure": "hatched slanted sledge-like sign over Q3"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "D41",
+    "M23"
+   ],
+   "q": "0-1",
+   "approx": [
+    "D41"
+   ],
+   "unsure": "horizontal arm with a long diagonal stroke rising from it"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "M2",
+    "S29",
+    "G43",
+    "A7",
+    "A1",
+    "B1",
+    "Z2"
+   ],
+   "q": "0-1-2-3-4*5:6",
+   "approx": [
+    "M2",
+    "S29"
+   ],
+   "unsure": "plant with three stems; tall narrow arch (S29); man seated leaning back"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "P6",
+    "D36",
+    "D54"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "G1",
+    "G43"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "Y1",
+    "X1",
+    "X1",
+    "O1"
+   ],
+   "q": "0:1*2:3",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "long bar with knob over two X1 over a wide rectangle open below"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "D2",
+    "Z1",
+    "D4",
+    "X1"
+   ],
+   "q": "0:1-2:3",
+   "approx": [
+    "D2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "I9",
+    "F35",
+    "G43"
+   ],
+   "q": "0*1-2",
+   "unsure": "horned viper crossing a tall lamp-like F35 form"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 2,
+   "signs": [
+    "N29",
+    "A1",
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "G43",
+    "A21"
+   ],
+   "q": "0:1-2-3-4:5-6-7",
+   "approx": [
+    "S29",
+    "U23",
+    "N29"
+   ],
+   "unsure": "small arched hook over A1; tall jar-on-stem form taken as U23; small falcon over D21"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1",
+   "unsure": "determinative/plural closing the preceding word"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "S29",
+    "X1",
+    "F51",
+    "G1",
+    "G43",
+    "V2",
+    "D54"
+   ],
+   "q": "0-1:2-3-4-5:6",
+   "approx": [
+    "S29",
+    "V2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "A1",
+    "Z2"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "A1",
+    "D21"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "V4",
+    "G1",
+    "Aa1"
+   ],
+   "q": "0-1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "M16",
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "M16",
+    "D2"
+   ],
+   "unsure": "plant with three flowers over a balloon form"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "O1",
+    "D36",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1:2-3",
+   "approx": [
+    "O1"
+   ],
+   "unsure": "small open rectangle over arm over X1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "D2",
+    "Z1",
+    "V4",
+    "G1",
+    "N31"
+   ],
+   "q": "0-1-2-3-4",
+   "approx": [
+    "D2",
+    "N31"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 3,
+   "signs": [
+    "X1",
+    "D36",
+    "E8",
+    "Z1",
+    "N35",
+    "W24",
+    "G43",
+    "T8"
+   ],
+   "q": "0:1:2-3-4:5-6-7",
+   "approx": [
+    "E8",
+    "T8"
+   ],
+   "unsure": "small fn call before (fn 4: PB l.251 without phonetic complements); a goat-like quadruped under D36; last a tall thin dark spindle"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "O1",
+    "G27",
+    "G17"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "G27"
+   ],
+   "unsure": "O1 over a long-legged bird with curved neck"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N35",
+    "A1"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "U36",
+    "Z1",
+    "I9"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "O36",
+    "X1",
+    "O1"
+   ],
+   "q": "0-1:2",
+   "approx": [
+    "O36"
+   ],
+   "unsure": "tall narrow dark hatched sign"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "G37",
+    "D21",
+    "X1",
+    "O1",
+    "G1",
+    "G43"
+   ],
+   "q": "0:1:2*3-4-5",
+   "approx": [
+    "G37"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "Y1",
+    "X1",
+    "X1",
+    "O1"
+   ],
+   "q": "0:1*2:3",
+   "approx": [
+    "Y1"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N35",
+    "X1",
+    "U6",
+    "G17"
+   ],
+   "q": "0:1-2-3",
+   "approx": [
+    "U6"
+   ],
+   "unsure": "tall sign with forked foot and hook at top"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "N1",
+    "N33",
+    "Z2"
+   ],
+   "q": "0:1:2",
+   "approx": [
+    "N1"
+   ],
+   "unsure": "arched sky-like band with fringe of dots"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 4,
+   "signs": [
+    "E34",
+    "N35",
+    "V31",
+    "A1",
+    "D21",
+    "I9"
+   ],
+   "q": "0:1-2:3-4:5",
+   "unsure": "hare over N35; basket over man; D21 over I9"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Y1",
+    "E34",
+    "N35",
+    "D54"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "long dark horizontal bar before the hare"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "V31",
+    "G43",
+    "A1"
+   ],
+   "q": "0:1*2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D2",
+    "Z1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "F32",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Aa1",
+    "G17",
+    "N29",
+    "N35",
+    "G43",
+    "A1"
+   ],
+   "q": "0-1-2:3-4-5",
+   "approx": [
+    "N29"
+   ],
+   "unsure": "open ring; a small wavy hill-like line over N35"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "D58",
+    "G29",
+    "G1",
+    "V28"
+   ],
+   "q": "0-1-2-3",
+   "approx": [
+    "G29"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "Y1",
+    "N17",
+    "I9"
+   ],
+   "q": "0:1:2",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "long bar with knob over a flat sign with small x over I9"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 5,
+   "signs": [
+    "R8",
+    "Q3",
+    "N35"
+   ],
+   "q": "0-1:2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D2",
+    "Z1",
+    "G43"
+   ],
+   "q": "0:1-2",
+   "approx": [
+    "D2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "I1",
+    "Y1",
+    "A2",
+    "A1"
+   ],
+   "q": "0:1-2-3",
+   "approx": [
+    "I1",
+    "Y1"
+   ],
+   "unsure": "lizard-like horizontal sign with legs over a flat roll"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D12",
+    "N35"
+   ],
+   "q": "0:1",
+   "approx": [
+    "D12"
+   ],
+   "unsure": "open ring over N35"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "U36",
+    "G17",
+    "G43"
+   ],
+   "q": "0-1-2",
+   "approx": [
+    "U36"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "D2",
+    "M17",
+    "G43",
+    "A1"
+   ],
+   "q": "0-1-2-3",
+   "unsure": "D2 here drawn as a frontal face in outline"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "S34",
+    "M17",
+    "Z11",
+    "A1",
+    "Z1"
+   ],
+   "q": "0-1-2:3-4",
+   "approx": [
+    "Z11"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 6,
+   "signs": [
+    "V12",
+    "D54",
+    "X1",
+    "G43",
+    "A12",
+    "G17"
+   ],
+   "q": "0:1:2-3-4-5",
+   "approx": [
+    "V12"
+   ],
+   "unsure": "cord with two loops over D54 over X1 (same group as p.20 l.12)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "D36",
+    "D12",
+    "D12",
+    "G43",
+    "O29"
+   ],
+   "q": "0:1*2-3-4",
+   "approx": [
+    "D12",
+    "O29"
+   ],
+   "unsure": "two open rings under the arm; a T-shaped sign with pendant (coded O29)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "Z5",
+    "G26",
+    "A24",
+    "A1"
+   ],
+   "q": "0-1-2-3",
+   "approx": [
+    "Z5",
+    "G26"
+   ],
+   "unsure": "small dark drop; ibis; man with raised stick"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "S29",
+    "X1",
+    "F51",
+    "G1",
+    "V2",
+    "D54"
+   ],
+   "q": "0-1:2-3-4:5",
+   "approx": [
+    "S29",
+    "V2"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "X1",
+    "G37"
+   ],
+   "q": "0:1",
+   "unsure": "fn 5 call after (PB l.255 lacks phonetic complements)"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "V28",
+    "D36",
+    "F46",
+    "Z2",
+    "A1"
+   ],
+   "q": "0-1:2*3-4",
+   "approx": [
+    "F46"
+   ],
+   "unsure": "arm over a small curl and three strokes"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 7,
+   "signs": [
+    "G1",
+    "Y1",
+    "G43",
+    "N29",
+    "X1",
+    "E23",
+    "Z4",
+    "W22",
+    "A1"
+   ],
+   "q": "0-1:2*3*4-5:6-7-8",
+   "approx": [
+    "Y1",
+    "E23",
+    "W22"
+   ],
+   "unsure": "lying lion over two strokes; small jar with handles"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "N1",
+    "N35",
+    "X1",
+    "I9",
+    "G17"
+   ],
+   "q": "0:1-2:3-4",
+   "approx": [
+    "N1"
+   ],
+   "unsure": "low arched line over N35"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "F32",
+    "X1",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D21",
+    "Aa1",
+    "Y1",
+    "A1"
+   ],
+   "q": "0:1:2-3"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "S34",
+    "N35",
+    "Aa1",
+    "D21",
+    "G17",
+    "X1"
+   ],
+   "q": "0-1:2:3-4-5"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "A24",
+    "I10",
+    "N35"
+   ],
+   "q": "0-1:2",
+   "unsure": "man with raised stick; cobra over N35"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "U36",
+    "Z1",
+    "I9",
+    "N35"
+   ],
+   "q": "0-1:2:3"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "D37",
+    "Z1",
+    "D36",
+    "G17"
+   ],
+   "q": "0:1:2-3",
+   "approx": [
+    "D37"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 8,
+   "signs": [
+    "M12",
+    "M12",
+    "N35"
+   ],
+   "q": "0*1:2",
+   "approx": [
+    "M12"
+   ],
+   "unsure": "two small reed-like signs with hooked tops over N35"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "S29",
+    "U23",
+    "G5",
+    "D21",
+    "G43",
+    "A21",
+    "A1",
+    "Z2"
+   ],
+   "q": "0-1-2:3-4-5-6:7",
+   "approx": [
+    "S29",
+    "U23"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "V12",
+    "Z11"
+   ],
+   "q": "0:1",
+   "approx": [
+    "V12",
+    "Z11"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "U17",
+    "D36"
+   ],
+   "q": "0:1",
+   "approx": [
+    "U17"
+   ],
+   "unsure": "Y-shaped sign with a pendant over an arm"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "M23",
+    "G43"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "M17",
+    "G17"
+   ],
+   "q": "0-1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "G17",
+    "D36"
+   ],
+   "q": "0:1"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "U36",
+    "Y1",
+    "G43",
+    "A2"
+   ],
+   "q": "0-1:2-3",
+   "approx": [
+    "Y1"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "I9",
+    "N35",
+    "A1"
+   ],
+   "q": "0:1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 9,
+   "signs": [
+    "I10",
+    "Y1",
+    "M17",
+    "N35"
+   ],
+   "q": "0:1-2:3",
+   "approx": [
+    "Y1"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "U36",
+    "Z1",
+    "I9"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "G17"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "D36",
+    "V31",
+    "X1",
+    "G43"
+   ],
+   "q": "0:1:2-3"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "D54",
+    "G43",
+    "X1"
+   ],
+   "q": "0-1-2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "V28",
+    "A21"
+   ],
+   "q": "0-1",
+   "approx": [
+    "A21"
+   ],
+   "unsure": "standing man with staff"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "D36",
+    "N35",
+    "V31"
+   ],
+   "q": "0:1:2"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "N25",
+    "X1",
+    "Z2",
+    "D4",
+    "N35",
+    "V31",
+    "G43"
+   ],
+   "q": "0:1*2-3:4:5-6",
+   "approx": [
+    "N25"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "D36",
+    "D21",
+    "X1",
+    "D56",
+    "Z1"
+   ],
+   "q": "0:1:2-3-4",
+   "approx": [
+    "D56"
+   ],
+   "unsure": "fn 6 call after; Maspero restored this phrase from the parallel phrase before (PB l.257 different)",
+   "restored": true
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "O4",
+    "Y1"
+   ],
+   "q": "0:1",
+   "approx": [
+    "Y1"
+   ],
+   "unsure": "O4 over a long dark bar with knob; under it a curved line",
+   "restored": true
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "M17",
+    "G17",
+    "V31"
+   ],
+   "q": "0-1:2",
+   "restored": true
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "V12",
+    "N35"
+   ],
+   "q": "0:1",
+   "approx": [
+    "V12"
+   ],
+   "restored": true
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 10,
+   "signs": [
+    "M17",
+    "Z1",
+    "A21"
+   ],
+   "q": "0-1-2",
+   "approx": [
+    "A21"
+   ],
+   "unsure": "bent man with staff",
+   "restored": true
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "I3",
+    "N29",
+    "N35",
+    "V31"
+   ],
+   "q": "0:1-2:3",
+   "approx": [
+    "I3",
+    "N29"
+   ],
+   "unsure": "dark curled animal-like sign over a small curved line"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "M17",
+    "G1",
+    "G43",
+    "X1",
+    "A21"
+   ],
+   "q": "0-1-2:3-4",
+   "approx": [
+    "A21"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "N1",
+    "N35",
+    "X1",
+    "D21",
+    "G37",
+    "Y1",
+    "D36"
+   ],
+   "q": "0:1:2-3:4-5:6",
+   "approx": [
+    "N1",
+    "Y1"
+   ],
+   "unsure": "low arched line, N35, hatched rectangle; D21 over a sparrow; long bar over arm"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D58",
+    "Z5",
+    "N17"
+   ],
+   "q": "0-1:2",
+   "approx": [
+    "Z5"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "M15",
+    "G1"
+   ],
+   "q": "0-1",
+   "approx": [
+    "M15"
+   ],
+   "unsure": "plant with a crescent-shaped top"
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "X1",
+    "W24",
+    "V31"
+   ],
+   "q": "0*1:2",
+   "approx": [
+    "W24"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "N1",
+    "N35"
+   ],
+   "q": "0:1",
+   "approx": [
+    "N1"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "D58",
+    "S29"
+   ],
+   "q": "0-1",
+   "approx": [
+    "S29"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "K1",
+    "V31"
+   ],
+   "q": "0:1",
+   "approx": [
+    "K1"
+   ]
+  },
+  {
+   "page": 21,
+   "plate": "PB",
+   "line": 11,
+   "signs": [
+    "M17",
+    "N35"
+   ],
+   "q": "0:1"
+  }
+ ]
+}

@@ -30,5 +30,7 @@ glossary entries), except:
 
 - House renderings from sinuhe-04 (2026-12-12): mnmnt "cattle"; ḫrt (written with the ring Aa1) "condition, affairs", nḏ ḫrt "ask after the condition of", kept apart from ẖrt (T28); ngꜣw "long-horned bull" (n unwritten) keyed apart from gꜣw "lack"; ḫꜥw "weapons" as a second word beside "diadems"; ḥnwt-tꜣ "mistress of the land" (the queen); rwty wrty "the Great Double Gate"; the decree's ẖnm m smrw "join with the companions".
 
+- House renderings from sinuhe-05 (2026-12-12): psḏt "the Ennead" (the nine strokes said psḏ, never a figure); idḥy "a man of the Delta"; ḥwt-ḥr "Hathor"; iwn "pillar" (Maspero anouou); bꜣḥwt kept apart from bꜣḥ "presence"; ḥr iꜣby "Horus the Easterner" (iꜣby, Ani's key); mitt n smi "copy of the answer" heads Sinuhe's letter (p. 17 l. 5); D35 N35 read n (negation) pending the owner's ruling (QUESTIONS 2026-12-12).
+
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

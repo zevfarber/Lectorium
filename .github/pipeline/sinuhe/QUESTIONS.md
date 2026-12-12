@@ -91,3 +91,13 @@ Decided meanwhile: established as above; the next firing drafts sinuhe-04.
 - Least certain: šꜣw ḥry (U2) against Maspero's ḥr·i; the couplet sḥw … ptr smn dyt gr (U3–4) and rḫ nt pw mi wꜥ (U9); ꜥḥꜥ·tw (PR) impersonal; dꜥbt "cleansing (?)" (U51, on Maspero); sfn / dqr read transitively as relative forms with the god as subject (Maspero has both intransitive); ṯꜣst "pronouncement (?)"; nnw read nni "weary" from the classifier only; dpw tp·s m nswyt (dpw Maspero's conjecture).
 - Two drafters and two reviewers per pass worked on halves of the part in parallel to fit one firing; the halves were checked together by selfcheck and the validator.
 Decided meanwhile: published as above.
+
+## 2026-12-12 · sinuhe-05 published — points for the owner
+- Remembered wording: pass 1 rebuilt 16 clauses of `i` and pass 2 three more (the decree and Sinuhe's answer are among the most translated passages); the glossary had none left.
+- Misprint rule (5b) applied once: w288 (p. 18 l. 5) is printed ḏd·f; read ḏs·f "himself" (no speech follows; Maspero "lui-même"). In this type the bolt and the hand D46 look alike, so the sign may be a misidentified bolt rather than a misprint; if a look at the page confirms the bolt, w288 could be recoded O34 in the established file and the misprint note dropped.
+- Forearm codes: the established file codes the forearm of rdi/di as D36 at w313, w414, w476 and w490 (read di/dd by sense in the units); sinuhe-02–04 and w296 here recoded such forearms D37. Codes not changed in this firing; a recode is an upstream (established-file) change for the owner.
+- D35 N35 is read as the negation n throughout (U10–12, U32), as in sinuhe-04, though it is the usual writing of nn and the future sense ("will not") fits nn better; the house rule n sḏm·f = past clashes in U11. Needs one ruling for the whole work. Kept meanwhile.
+- nḥḥ (U32): the bird is coded G1 (ꜣ) but read as part of nḥḥ by the word; if it is the guinea-fowl G21 the problem goes away. Worth a second look at p. 17 l. 13.
+- Least certain readings, all marked (?): the end of the decree (w87–94: nꜣ + ꜣw split of Maspero's nâîou; mḥꜥ keyed mḥi; ḏr·k "your wrapping"); iwnw "pillars" for Maspero's anouou (sign coded O26 approx, looks like O28); nwyw "mourners" (O40 read as w); msgt "sledge"; ḏꜣtyw "dependants" (bird value ḏꜣ is Maspero's); rwd·i "go away" (lion E23 cannot give Maspero's aoudou); qmd "contrive" against Maspero's "s'affliger"; šd group I1 K1 D36; ꜥꜣ "great thing" with the A2 classifier (U46-ish, w333–334).
+- `say` is inconsistent across published parts for s "man" (se/es) and rdwy·i (redwii/reduii); not settled here.
+Decided meanwhile: published as above.

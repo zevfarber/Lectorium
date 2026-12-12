@@ -64,3 +64,12 @@ Decided meanwhile: published as above.
 - Least certain readings: T12 in rwḏ (p. 9 l. 8, chosen for the sound, the type does not look like a bowstring); B7 in wꜥrt (p. 9 l. 10); the low X1 after ḥꜥꜥ.s (p. 8 l. 11); N33 in ꜥm-tyw.sn (p. 11 l. 5); the hooked-peak sign coded D54 (p. 10 l. 1, p. 11 l. 6); D41 in rqt-ib (p. 11 l. 14); O22 for the hatched classifier of sḥ (p. 11 l. 11); ḫꜣswt (p. 11 l. 1) stroke layout.
 - Maspero's Glossaire cites ramouîtou as p. 10 l. 10; it is p. 10 l. 8.
 Decided meanwhile: established as above; the next firing drafts sinuhe-03 (glosser on the strongest model, as decided after sinuhe-02).
+
+## 2026-12-12 · sinuhe-03 published — points for the owner
+- Remembered wording: review pass 1 found five clauses of `i` that echoed a modern English translation (the drafter had not opened one, but recalled it) and rebuilt them from the grammar; pass 2 found the same in the glossary (ꜥwt, inw). The reviewers now look for this specifically.
+- Least certain readings, all marked (?): ꜥmt·sn (U49; Z11 has no value ꜥm, reading after Maspero; taken as "provisions" from the classifiers, Maspero "servants"); ꜥb·f / sꜥb·i (P6 given ꜥ after Maspero; ꜥḥꜥ "stop" possible); rwḏ (T12 chosen for the sound); sdꜣdꜣt (both ꜣ unwritten); ḏꜣsi and štm (reading and sense Maspero's); ꜥwꜣ "the robbed one" against Maspero's "robber"; ink (U64).
+- O31 at p. 12 l. 1 read ꜥꜣ "door" where Maspero reads sbꜣ; both mean "door".
+- hꜣ n·f (U10) kept as an imperative; the misprint rule was not applied because the signs give valid Egyptian.
+- ḫmt is coded D52 here and D53 in sinuhe-02 (established signs, not changed); rnpwt's M4/X1 analysis is the published one; any change should cover the whole work.
+- Glosser on the strongest model this time (decided after sinuhe-02): pass 2 found 2 major and 6 minor glossary errors in 76 entries, fewer than the Sonnet glosser's 12 and 15 outright errors. It stays on the strongest model.
+Decided meanwhile: published as above.

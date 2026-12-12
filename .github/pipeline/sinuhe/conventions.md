@@ -26,6 +26,7 @@ glossary entries), except:
   "Amunenshi"; the king's titles as in the published Ani parts where they overlap. Add house renderings as parts publish.
 - House renderings from sinuhe-01 (2026-12-11): iry-pꜥt "member of the elite"; ḥꜣty-ꜥ "count"; sḏꜣwty bity "sealbearer of the King of Lower Egypt"; smr wꜥty "sole companion"; sḥtp-ib-rꜥ "Sehetepibre" (Amenemhat's throne name); ṯmḥw / ṯḥnw "Tjemehu" / "Tjehenu" (Libyan peoples, named in notes); ẖnmt-swt "Khenemet-sut" (Maspero: the pyramid); qꜣ-nfrw "Qa-neferu" (a place); nst nswt "the royal quarters (?)"; nfw "wind, breath" (not ṯꜣw); a spelling-only w keeps tr w but stays out of `reading`.
 - House renderings from sinuhe-02 (2026-12-11): the Asiatic chief is ꜥmw-nnši "Amunenshi" (the print begins with the arm ꜥ; replaces Imw-nnši above); km-wr "Kem-ur"; ptn "Peten"; qdm "Qedem"; iꜣkw "Iaku (?)"; ṯnw "Tjenu (?)" where the print has no r (Rṯnw "Retenu" only where r is written); n sḏm·n·f = general present ("no one spits at me").
+- House renderings from sinuhe-03 (2026-12-12): ḫꜣst / ḫꜣswt "foreign land(s)" (not "hill-land"); ꜥwt "flocks"; dd after the genitive n = imperfective relative form of rdi ("what the god gives"); O31 in the word for "door" read ꜥꜣ.
 
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.

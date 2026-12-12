@@ -103,3 +103,107 @@ No lemma spelling was changed. The new morph glosses are:
 - n (U63): "the negation of the past; n rḫ·i 'I do not know'".
 
 The glossary entry for **ḫꜣst** should give "foreign land; hill-country" in line with the published parts.
+
+## Pass 2
+
+Reviewer pass 2 makes a second full pass over units.json (69 units, 363 words, 1330 signs) and checks every entry of gloss.json (76 new entries and 17 "__broaden__" entries from the Sonnet glosser). The checks were against the packet (Maspero's transliteration and French) and the grammar. All edits were made by script, and each script asserts the text it replaces:
+- `scripts/pass2_gloss.py` edits gloss.json. Run it first.
+- `scripts/pass2_units.py` edits units.json. It reads the final gloss.json and asserts that every word whose lemma entry (known, new or broadened) has several senses carries its own morph gloss.
+
+Sign codes and their order are unchanged, as the script asserts. selfcheck.py reports 1330 signs in units, packet and established file alike, no self-check errors, and 0 validator errors and 0 warnings. The real validator was also run in memory with the real gloss.json, with nothing built. It reports 0 errors, 0 warnings, and 182 glossary entries for 182 lemmas. selfcheck.py's list of multi-sense lemmas without a morph gloss now names only mk and wn. It flags them because their Ani entries have several senses. Their sinuhe entries (in gloss.json) have only one sense, so the popup is right.
+
+### Pass 1's changes: verified
+- The rebuilt `i` lines in U11, 14, 17–18, 28–29 and 31 were upheld. Each was checked against the grammar again.
+- U4 dd as the imperfective relative form of rdi: upheld.
+- U25 ḏrw roles, U47 smw S29 comp: upheld.
+- (?) in U41, 51 and 61: upheld.
+- ḫꜣst "foreign land(s)" in U8, 11, 42 and 45, and "hill-country" in U29: upheld.
+
+ḫꜣst is a known lemma, and its known entry already reads "foreign land, hill-country". No broadening is needed.
+
+### Changes: units
+- **U8 · n · minor.**
+  - Wrong: n kꜣ·f (n sḏm·f) was rendered as a present, and the note did not name the form. Under the house rule, n sḏm·f is the past negation.
+  - Done: the note now says that n sḏm·f mostly denies the past. Beside the future of the clause before, it is read here as a lasting state (?).
+- **U11 · l · minor.**
+  - Wrong: bw nfr is two words, and `l` had one ("good").
+  - Done: `l` now reads "to-do · what-is · good · to".
+- **U39 · l, i · minor.**
+  - Wrong: the note and the iw construction say that iw·i di·i is what Sinuhe used to do, as with the iw sḏm·f of U37–38. `l` and `i` gave a single past act ("I gave").
+  - Done: `l` now reads "I · would-give · I"; `i` reads "I would give water to the thirsty,".
+- **U42 · n · minor.**
+  - Wrong: the form of wꜣ (`l` "who-fell") was not named.
+  - Done: the note now reads it as the participle describing the Asiatics, and gives the stative as possible (?).
+- **Morph glosses, units 2–68 · minor (counted once).**
+  - Wrong: these words had no morph gloss, although their lemma entry (known, new or broadened) has several senses. The popup would have shown the whole entry, for example "horn" under U37 ꜥb·f.
+  - Done: 55 morph glosses were added, each with the sense used:
+    - sḏm·n·f ×24: completed action. The script asserts that none follows the negation n.
+    - ir ×6
+    - nfr ×3
+    - ꜥꜣ ×2 (U22, U26)
+    - wꜣi ×2: U10 'be far', U42 'fall to'
+    - ·ti ×2
+    - one each: msi, rsy, mḥty, imi, tm, mni, stp, grt, ḥqꜣ (noun, U27), ẖrt, ꜣšr, wꜣḥ, ꜥb (with "not ꜥb 'horn'"), nḥm (U49), qn, wsṯn
+- **U2 · i · style.**
+  - Wrong: "He was a conqueror" made the sḏm·n·f iṯ·n·f into a noun.
+  - Done: `i` now reads "He conquered while he was still in the egg." Pass 1 had kept this line.
+- **U26 · l · style.**
+  - Wrong: dmit is 'what reached' in the note and in the gloss, but `l` had "what-came".
+  - Done: `l` now reads "what-reached".
+- **U30 · say · style.**
+  - Wrong: grg·tw was said "gergtu", without the e between the consonants.
+  - Done: the say is now "geregtu", as sinuhe-02 says wḥm·tw "wehemtu".
+- **U33 · i · style.**
+  - Wrong: pfst is 'cooking' in `l` and the note, but `i` had "prepared".
+  - Done: `i` now reads "milk cooked in every way".
+- **U44 · l · style.**
+  - Wrong: `l` had "this · ruler", against the Egyptian order of ḥqꜣ pn.
+  - Done: `l` now reads "ruler · this", as U5 has "land · this" and U62 has "ruler · that".
+- **U47 · i · style.**
+  - Wrong: smw has no suffix, but `i` had "its pastures".
+  - Done: `i` now reads "the pastures".
+- **U5 · morph gloss · style.**
+  - Wrong: ḥqꜣ·n·f's gloss gave the derivation "from ḥqꜣ 'ruler'", which is not supported.
+  - Done: the gloss is now "to rule, govern (verb)", in line with the glossary.
+
+Counts (units): major 0, minor 5, style 7.
+
+### Changes: glossary
+gloss.json still has exactly one entry for each of the 76 lemmas that are not in known-lemmas.json, and no other keys (the script asserts this). 8 entries were rewritten and 68 were kept as the glosser wrote them. Every "__broaden__" entry was checked: each keeps the old known entry whole + " · " + the new sense. Of the glosser's 17, 16 were kept and 1 (ḥqꜣ) was corrected. 2 new ones were added, so there are now 19.
+
+**Major**
+- **tm.** The glosser's example misnamed the construction: "tm·f ir 'he does not fail to do'". tm·f ir means 'he does not do'. 'He does not fail to do' is n tm·f ir, as in U11. Corrected.
+- **ꜥwt.** The entry had "ꜥwt ḫꜣst 'the game of the desert'". This is the remembered modern wording that pass 1 removed from U29, and it goes against the unit. The entry now gives 'the flocks of the hill-country', the beasts of the desert hills, with Maspero's 'chèvres sauvages'.
+
+**Minor**
+- **inw.** "the catch (of hunting)" is not a sense of the word. It was made to fit the remembered "catch of my hounds" that pass 1 removed. The entry now reads "what is brought: produce, gifts, tribute", with Maspero.
+- **ḏꜣsi.** "keep in check" changes the force of Maspero's 'diriger', as pass 1 found in U43. The entry now reads "to direct, govern (?)".
+- **msi.** "msyt, births" was given as if it were an established noun. It now carries (?), cites Maspero, and says that this msyt is not msyt 'supper'.
+- **mḥty.** The entry had "feminine and plural mḥtt", which conflates the forms, and an unsupported derivation from "mḥt 'north'". It now reads "plural mḥtyw, feminine mḥtt, the feminine plural also written mḥtt".
+- **Missing broadenings (2).**
+  - rwi: the known entry is "go away, escape", but U45 uses it with r, 'go off against (a land) (?)'. Added.
+  - wꜥ: the known entry is "one; someone", but U4 uses wꜥ pw, 'he is the only one'. Added "alone, unique".
+
+**Style**
+- **bꜣq.** "moringa" now carries (?), as in U22.
+- **ꜥwꜣ.** The participle note, which was pinned to the reading of U41, was made general: 'robber', or passive 'one who has been robbed'.
+- **ḥqꜣ (broaden).** The unsupported derivation "(from ḥqꜣ 'ruler')" was dropped. The U5 morph gloss was changed with it.
+
+Checked and kept as the glosser wrote them: the other 68 entries and 16 broadenings. They include:
+- grg: three senses, and the U30 morph gloss picks 'equip, prepare (?)'.
+- ẖry, sḥ, ꜣḫ, nty, ꜥꜣ, ḫt, smꜣ, tr, sbi, ir, ḫr, n, r, ḥr, ḥnꜥ, wr, nfr, sḏm·n·f, ꜥb: each broadening keeps the old entry whole.
+- wsṯn: "act rashly (?)" is kept, because it is the Ani glossary's sense of the word.
+
+Counts (glossary): major 2, minor 6 (4 wrong entries + 2 missing broadenings), style 3.
+
+**Total pass 2: major 2, minor 11, style 10.**
+
+### Findings considered and refused
+- **U10 `i` "as one who asks after him (?)".** "after him" is not in the Egyptian. However, the sense of šni is already marked doubtful, and the note gives Maspero's 'saluer'. Kept.
+- **U36 `i` "keeping his tribe in hand" for m dꜣir.** dꜣir means 'subdue, bring under control', and the English keeps that force. Kept.
+- **U67 `i` "or passed through".** The "or" is the English of a question of two alternatives, not an addition to the sense. In U37, pass 1 removed an "or" from a statement. Kept.
+- **U16 mni·f as a narrative sḏm·f after rdi·n·f.** No n is written (Y5 N35 is mn with its complement). The drafter's label is the plain reading of the signs. Kept.
+- **U12 D36 after ḥm and U0 X1 after ·s: phon with tr, not read.** This is the house practice for spelling-only signs (sinuhe-01's w). Kept.
+- **U64 ink with W24 read in.** This is marked (?), and the note gives Maspero's noukou. Signs are never changed. Kept.
+- **Say "nemtuti" (U51) and "renput" (U34, 44).** These agree with the published "nemtet" and "renpet". Kept.
+- **selfcheck.py's flags on mk and wn.** The flags come from the Ani entries. The sinuhe entries have one sense each. No change.

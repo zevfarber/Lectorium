@@ -73,3 +73,11 @@ Decided meanwhile: established as above; the next firing drafts sinuhe-03 (gloss
 - ḫmt is coded D52 here and D53 in sinuhe-02 (established signs, not changed); rnpwt's M4/X1 analysis is the published one; any change should cover the whole work.
 - Glosser on the strongest model this time (decided after sinuhe-02): pass 2 found 2 major and 6 minor glossary errors in 76 entries, fewer than the Sonnet glosser's 12 and 15 outright errors. It stays on the strongest model.
 Decided meanwhile: published as above.
+
+## 2026-12-12 · sinuhe-04 established (pinned) — points for the drafter and the owner
+- The part runs p. 12 l. 1 – p. 16 l. 2 (parts.json said pp. 11–15). sinuhe-05 starts at M17 G43 ("aou maini…") on p. 16 l. 2.
+- PR stretches: Maspero prints two phrases from PR that PB lacks (p. 12 l. 11 whole line; p. 13 l. 1 ꜥḥꜥ.n … l. 2 ḥꜣwt), admitting them "après avoir hésité longtemps" (Introduction pp. xxv–xxvi) and unsure of his restoration of the lost signs. Kept, plate PR; the note should say so. ḫꜥm.n.f wi (p. 13 l. 2) is PB again (Glossaire: PB l. 137).
+- Glossaire spelling differs from the type: kꜣfꜥ (p. 13 l. 7) has an extra G1 in the headword, not in the text; ḥr-r.i (p. 15 l. 1) has a stroke the headword lacks. Kept as printed in the text.
+- Least certain readings: the stepped cord ending in a spiral (p. 14 l. 12, V1 approx) and the tall cone (p. 14 l. 13, Aa28 approx), both without a Glossaire entry; the comb on two legs in dpw (p. 15 l. 11, Y5 approx); the insect in mirou (p. 12 l. 12, L2 approx); the last sign of poutiri (p. 12 l. 4, Y2 approx); the classifier of sꜥḫꜥr (p. 12 l. 9, T8 approx, looks like a fish); A40 vs A51 king classifiers (p. 14 l. 9 / p. 15); O42 Q3 D36 N35 I9 (p. 12 l. 13) probably šsp "receive", no entry cites the line.
+- A word whose Glossaire entry does not cite its line was given the same word's entry by copy (as sinuhe-03 did), e.g. ꜥḥꜣw "arme de jet" p. 13 l. 2; these are listed in drafts/sinuhe-04/third-pp1213.json "glossaire_pass2".
+Decided meanwhile: established as above; the next firing drafts sinuhe-04.

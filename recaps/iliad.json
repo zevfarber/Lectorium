@@ -1,66 +1,1479 @@
 {
-  "work": "The Iliad (Homer)",
-  "note": "Previously recaps (Zev, 2026-12-13). Written fresh from the Greek text and Lectorium's own translation, never from published translations. Each segment covers its part's sentences before index upTo (exclusive); the reader shows only segments the reader has already passed, so nothing ahead is given away. q is the one optional question, a its answer.",
-  "parts": {
-    "iliad-001": [
-      { "upTo": 29, "lines": "1.1–52",
-        "text": "The poet asks the goddess to sing the wrath of Achilles. The quarrel began when Agamemnon harshly refused Chryses, a priest of Apollo who came with ransom for his captive daughter. Chryses prayed, and Apollo came down from Olympus and shot plague into the Greek camp for nine days.",
-        "q": "Why is Apollo angry with the Greeks?",
-        "a": "Agamemnon dishonoured Apollo's priest Chryses, refusing to give back his daughter for ransom." },
-      { "upTo": 55, "lines": "1.53–100",
-        "text": "On the tenth day Achilles called an assembly to find the cause of the plague. The seer Calchas would speak only if Achilles swore to protect him, and then said it: the god will not relent until Agamemnon returns Chryses' daughter, without ransom, with a hecatomb for Apollo.",
-        "q": "What did Calchas ask of Achilles before he would speak?",
-        "a": "A promise to protect him, because his answer would anger the most powerful king, Agamemnon." }
-    ],
-    "iliad-002": [
-      { "upTo": 28, "lines": "1.101–147",
-        "text": "Agamemnon raged at Calchas, but agreed to give the girl back if he got another prize at once. Achilles told him there was nothing left to give and promised repayment after Troy fell. Agamemnon threatened to take the prize of Achilles, Ajax or Odysseus instead, and ordered a ship made ready to take Chryseis home.",
-        "q": "What does Agamemnon demand in return for giving up Chryseis?",
-        "a": "Another prize of honour, straight away, so that he alone is not left without one." },
-      { "upTo": 63, "lines": "1.148–205",
-        "text": "Achilles answered with fury: he has no quarrel with the Trojans, he fights only for Agamemnon's honour and gets the smaller share, and he will sail home to Phthia. Agamemnon told him to go, and said he would take Briseis, Achilles' own prize. Achilles began to draw his sword, and Athena, seen by him alone, caught him by the hair.",
-        "q": "Who stops Achilles as he draws his sword, and who sent her?",
-        "a": "Athena, sent by Hera, who cared for both men." }
-    ],
-    "iliad-003": [
-      { "upTo": 30, "lines": "1.206–246",
-        "text": "Athena told Achilles to put up his sword and fight with words, promising him gifts three times as great one day. He obeyed, then swore by the speaker's sceptre that the Greeks would one day long for him as they fell before Hector, and threw the sceptre down.",
-        "q": "What does Achilles swear by, and what does he swear?",
-        "a": "By the sceptre: that the Greeks will one day miss him badly when Hector kills them, and Agamemnon will regret dishonouring him." },
-      { "upTo": 69, "lines": "1.247–311",
-        "text": "Old Nestor of Pylos urged both men to yield, recalling the great heroes of his youth who had listened to him; Agamemnon should not take the girl, and Achilles should not defy a king. Neither gave way. Achilles said he would not fight over the girl but would kill anyone who touched his other goods. The assembly broke up, and Odysseus sailed with Chryseis and the hecatomb.",
-        "q": "Who is sent to take Chryseis home?",
-        "a": "Odysseus, as commander of the ship with the hecatomb." }
-    ],
-    "iliad-004": [
-      { "upTo": 22, "lines": "1.312–347",
-        "text": "The army purified itself and sacrificed to Apollo. Agamemnon sent his heralds Talthybius and Eurybates to fetch Briseis. Achilles did not blame them; he had Patroclus bring her out, and she went with them unwilling.",
-        "q": "Whom does Achilles blame when the heralds come for Briseis?",
-        "a": "Not the heralds, but Agamemnon who sent them." },
-      { "upTo": 59, "lines": "1.348–412",
-        "text": "Achilles wept alone by the sea and called on his mother, the sea-goddess Thetis. She rose from the water to comfort him, and he told her everything. He asked her to go to Zeus, who owed her a favour, and beg him to help the Trojans until the Greeks were pinned against their ships and Agamemnon saw what he had done.",
-        "q": "What favour does Achilles ask Thetis to win from Zeus?",
-        "a": "That Zeus help the Trojans and drive the Greeks back to their ships, so Agamemnon learns what it cost to dishonour him." }
-    ],
-    "iliad-005": [
-      { "upTo": 9, "lines": "1.413–429",
-        "text": "Thetis grieved for her son's short life and promised to go to Zeus when he came back from feasting with the Ethiopians in twelve days. Until then Achilles was to stay by his ships, angry, and keep out of the war.",
-        "q": "Why must Thetis wait before going to Zeus?",
-        "a": "Zeus and the gods were away feasting with the Ethiopians and would return in twelve days." },
-      { "upTo": 51, "lines": "1.430–510",
-        "text": "Odysseus brought Chryseis home to her father. Chryses prayed to Apollo again, this time to end the plague, and the god heard him; the Greeks sacrificed, feasted and sang to Apollo, and sailed back. Achilles sat apart, longing for battle. On the twelfth day Thetis went up to Olympus, clasped Zeus's knees, and begged him to honour her son by giving strength to the Trojans.",
-        "q": "What does Chryses pray for this time?",
-        "a": "That Apollo end the plague and ward off ruin from the Greeks." }
-    ],
-    "iliad-006": [
-      { "upTo": 19, "lines": "1.511–535",
-        "text": "Zeus was silent a long time, fearing trouble with Hera, but at last he nodded his head, the one sign of his that can never be taken back, and great Olympus shook. Thetis plunged back into the sea and Zeus went to his hall, where all the gods rose to meet him.",
-        "q": "Why is Zeus's nod so important?",
-        "a": "Whatever he nods to can never be taken back or fail to happen." },
-      { "upTo": 69, "lines": "1.536–611",
-        "text": "Hera saw at once that Thetis had been with Zeus and accused him of promising to honour Achilles at the Greeks' expense. Zeus told her to sit in silence or feel his hands. Hephaestus calmed his mother, reminding her how Zeus once flung him from heaven to Lemnos, and poured nectar for the gods; they laughed, feasted until sunset, and went to bed.",
-        "q": "How does Hephaestus make peace among the gods?",
-        "a": "He urges Hera to give way to Zeus, recalls being thrown from Olympus, and serves the gods nectar until they laugh." }
-    ]
-  }
+ "work": "The Iliad (Homer)",
+ "note": "Previously recaps (Zev, 2026-12-13). Written fresh from the Greek text and Lectorium's own translation, never from published translations. Each segment covers its part's sentences before index upTo (exclusive); the reader shows only segments the reader has already passed, so nothing ahead is given away. q is the one optional question, a its answer.",
+ "parts": {
+  "iliad-001": [
+   {
+    "upTo": 29,
+    "lines": "1.1–52",
+    "text": "The poet asks the goddess to sing the wrath of Achilles. The quarrel began when Agamemnon harshly refused Chryses, a priest of Apollo who came with ransom for his captive daughter. Chryses prayed, and Apollo came down from Olympus and shot plague into the Greek camp for nine days.",
+    "q": "Why is Apollo angry with the Greeks?",
+    "a": "Agamemnon dishonoured Apollo's priest Chryses, refusing to give back his daughter for ransom."
+   },
+   {
+    "upTo": 55,
+    "lines": "1.53–100",
+    "text": "On the tenth day Achilles called an assembly to find the cause of the plague. The seer Calchas would speak only if Achilles swore to protect him, and then said it: the god will not relent until Agamemnon returns Chryses' daughter, without ransom, with a hecatomb for Apollo.",
+    "q": "What did Calchas ask of Achilles before he would speak?",
+    "a": "A promise to protect him, because his answer would anger the most powerful king, Agamemnon."
+   }
+  ],
+  "iliad-002": [
+   {
+    "upTo": 28,
+    "lines": "1.101–147",
+    "text": "Agamemnon raged at Calchas, but agreed to give the girl back if he got another prize at once. Achilles told him there was nothing left to give and promised repayment after Troy fell. Agamemnon threatened to take the prize of Achilles, Ajax or Odysseus instead, and ordered a ship made ready to take Chryseis home.",
+    "q": "What does Agamemnon demand in return for giving up Chryseis?",
+    "a": "Another prize of honour, straight away, so that he alone is not left without one."
+   },
+   {
+    "upTo": 63,
+    "lines": "1.148–205",
+    "text": "Achilles answered with fury: he has no quarrel with the Trojans, he fights only for Agamemnon's honour and gets the smaller share, and he will sail home to Phthia. Agamemnon told him to go, and said he would take Briseis, Achilles' own prize. Achilles began to draw his sword, and Athena, seen by him alone, caught him by the hair.",
+    "q": "Who stops Achilles as he draws his sword, and who sent her?",
+    "a": "Athena, sent by Hera, who cared for both men."
+   }
+  ],
+  "iliad-003": [
+   {
+    "upTo": 30,
+    "lines": "1.206–246",
+    "text": "Athena told Achilles to put up his sword and fight with words, promising him gifts three times as great one day. He obeyed, then swore by the speaker's sceptre that the Greeks would one day long for him as they fell before Hector, and threw the sceptre down.",
+    "q": "What does Achilles swear by, and what does he swear?",
+    "a": "By the sceptre: that the Greeks will one day miss him badly when Hector kills them, and Agamemnon will regret dishonouring him."
+   },
+   {
+    "upTo": 69,
+    "lines": "1.247–311",
+    "text": "Old Nestor of Pylos urged both men to yield, recalling the great heroes of his youth who had listened to him; Agamemnon should not take the girl, and Achilles should not defy a king. Neither gave way. Achilles said he would not fight over the girl but would kill anyone who touched his other goods. The assembly broke up, and Odysseus sailed with Chryseis and the hecatomb.",
+    "q": "Who is sent to take Chryseis home?",
+    "a": "Odysseus, as commander of the ship with the hecatomb."
+   }
+  ],
+  "iliad-004": [
+   {
+    "upTo": 22,
+    "lines": "1.312–347",
+    "text": "The army purified itself and sacrificed to Apollo. Agamemnon sent his heralds Talthybius and Eurybates to fetch Briseis. Achilles did not blame them; he had Patroclus bring her out, and she went with them unwilling.",
+    "q": "Whom does Achilles blame when the heralds come for Briseis?",
+    "a": "Not the heralds, but Agamemnon who sent them."
+   },
+   {
+    "upTo": 59,
+    "lines": "1.348–412",
+    "text": "Achilles wept alone by the sea and called on his mother, the sea-goddess Thetis. She rose from the water to comfort him, and he told her everything. He asked her to go to Zeus, who owed her a favour, and beg him to help the Trojans until the Greeks were pinned against their ships and Agamemnon saw what he had done.",
+    "q": "What favour does Achilles ask Thetis to win from Zeus?",
+    "a": "That Zeus help the Trojans and drive the Greeks back to their ships, so Agamemnon learns what it cost to dishonour him."
+   }
+  ],
+  "iliad-005": [
+   {
+    "upTo": 9,
+    "lines": "1.413–429",
+    "text": "Thetis grieved for her son's short life and promised to go to Zeus when he came back from feasting with the Ethiopians in twelve days. Until then Achilles was to stay by his ships, angry, and keep out of the war.",
+    "q": "Why must Thetis wait before going to Zeus?",
+    "a": "Zeus and the gods were away feasting with the Ethiopians and would return in twelve days."
+   },
+   {
+    "upTo": 51,
+    "lines": "1.430–510",
+    "text": "Odysseus brought Chryseis home to her father. Chryses prayed to Apollo again, this time to end the plague, and the god heard him; the Greeks sacrificed, feasted and sang to Apollo, and sailed back. Achilles sat apart, longing for battle. On the twelfth day Thetis went up to Olympus, clasped Zeus's knees, and begged him to honour her son by giving strength to the Trojans.",
+    "q": "What does Chryses pray for this time?",
+    "a": "That Apollo end the plague and ward off ruin from the Greeks."
+   }
+  ],
+  "iliad-006": [
+   {
+    "upTo": 19,
+    "lines": "1.511–535",
+    "text": "Zeus was silent a long time, fearing trouble with Hera, but at last he nodded his head, the one sign of his that can never be taken back, and great Olympus shook. Thetis plunged back into the sea and Zeus went to his hall, where all the gods rose to meet him.",
+    "q": "Why is Zeus's nod so important?",
+    "a": "Whatever he nods to can never be taken back or fail to happen."
+   },
+   {
+    "upTo": 69,
+    "lines": "1.536–611",
+    "text": "Hera saw at once that Thetis had been with Zeus and accused him of promising to honour Achilles at the Greeks' expense. Zeus told her to sit in silence or feel his hands. Hephaestus calmed his mother, reminding her how Zeus once flung him from heaven to Lemnos, and poured nectar for the gods; they laughed, feasted until sunset, and went to bed.",
+    "q": "How does Hephaestus make peace among the gods?",
+    "a": "He urges Hera to give way to Zeus, recalls being thrown from Olympus, and serves the gods nectar until they laugh."
+   }
+  ],
+  "iliad-007": [
+   {
+    "upTo": 55,
+    "lines": "2.1–83",
+    "text": "Zeus, keeping his promise to Thetis, sent a deceiving Dream to Agamemnon in the shape of Nestor, telling him he could take Troy that very day. Agamemnon woke believing it and called the elders, planning first to test the army.",
+    "q": "What did the Dream tell Agamemnon?",
+    "a": "That the gods now agreed and he could capture Troy at once."
+   }
+  ],
+  "iliad-008": [
+   {
+    "upTo": 52,
+    "lines": "2.84–181",
+    "text": "To test the men, Agamemnon told the assembly to give up and sail home. The army rushed for the ships in joy, and Hera sent Athena to Odysseus, who was told to stop them.",
+    "q": "What happened when Agamemnon proposed going home?",
+    "a": "The army took him at his word and ran for the ships."
+   }
+  ],
+  "iliad-009": [
+   {
+    "upTo": 56,
+    "lines": "2.182–277",
+    "text": "Odysseus took Agamemnon's staff, turned back the chiefs with words and the common men with blows. Thersites, the ugliest and loudest man in the army, railed at Agamemnon, and Odysseus beat him with the staff while the soldiers laughed.",
+    "q": "How did Odysseus silence Thersites?",
+    "a": "He threatened him and struck him across the back with the royal staff."
+   }
+  ],
+  "iliad-010": [
+   {
+    "upTo": 49,
+    "lines": "2.278–368",
+    "text": "Odysseus reminded the army of the omen at Aulis: a snake ate eight sparrow chicks and their mother, and Calchas read it as nine years of war and victory in the tenth. Nestor then urged Agamemnon to array the men by tribe and clan.",
+    "q": "What did the nine sparrows mean?",
+    "a": "Nine years of fighting, with Troy taken in the tenth."
+   }
+  ],
+  "iliad-011": [
+   {
+    "upTo": 47,
+    "lines": "2.369–468",
+    "text": "Agamemnon praised Nestor and sent the men to eat and arm. He sacrificed an ox to Zeus, who accepted the offering but not the prayer, and the Greek host poured out onto the plain like flocks of birds.",
+    "q": "Did Zeus grant Agamemnon's prayer?",
+    "a": "No. He took the sacrifice but meant only more toil."
+   }
+  ],
+  "iliad-012": [
+   {
+    "upTo": 50,
+    "lines": "2.469–568",
+    "text": "The poet called on the Muses to name the leaders and their ships, since no mortal could count the whole host. The catalogue began with the Boeotians and ran through central Greece, Athens, Salamis, Argos and Tiryns.",
+    "q": "Why does the poet ask the Muses for help here?",
+    "a": "Only goddesses who were present know the full list of the leaders and ships."
+   }
+  ],
+  "iliad-013": [
+   {
+    "upTo": 57,
+    "lines": "2.569–675",
+    "text": "The catalogue went on: Agamemnon's Mycenae with the most ships, Menelaus' Sparta, Nestor's Pylos, Arcadia, Elis, Ithaca under Odysseus, Crete under Idomeneus, and the islands down to Syme.",
+    "q": "Who brought the largest contingent?",
+    "a": "Agamemnon, with a hundred ships from Mycenae."
+   }
+  ],
+  "iliad-014": [
+   {
+    "upTo": 67,
+    "lines": "2.676–779",
+    "text": "The last Greek contingents were named, ending with Achilles' Myrmidons, idle by their ships because of his anger, and Philoctetes left behind on Lemnos with a snakebite. The best men were Ajax while Achilles stayed away, and the best horses were Eumelus' mares.",
+    "q": "Why were the Myrmidons not marching out?",
+    "a": "Achilles was still angry with Agamemnon and kept them out of the war."
+   }
+  ],
+  "iliad-015": [
+   {
+    "upTo": 51,
+    "lines": "2.780–877",
+    "text": "Zeus sent Iris to Troy, where she urged Hector to marshal the allies. The Trojans armed and poured out, and the poet named the Trojan leaders and their allies, from Dardanians and Lycians to Carians.",
+    "q": "Who led the Trojans as the armies formed?",
+    "a": "Hector, with Aeneas leading the Dardanians."
+   }
+  ],
+  "iliad-016": [
+   {
+    "upTo": 44,
+    "lines": "3.1–83",
+    "text": "As the armies advanced, Alexander (Paris) stepped out to challenge the Greeks but shrank back on seeing Menelaus. Hector shamed him, and Alexander offered to fight Menelaus alone for Helen and her wealth.",
+    "q": "What did Alexander do when he saw Menelaus?",
+    "a": "He leapt back into the ranks in fear."
+   }
+  ],
+  "iliad-017": [
+   {
+    "upTo": 47,
+    "lines": "3.84–170",
+    "text": "Hector announced the duel and Menelaus accepted, asking for oaths sworn before Priam. Iris called Helen from her weaving to the Scaean Gate, where the old men marvelled at her beauty and Priam kindly called her to sit by him.",
+    "q": "What did the old men say about Helen?",
+    "a": "No blame for fighting over such a woman, but better she sailed home."
+   }
+  ],
+  "iliad-018": [
+   {
+    "upTo": 53,
+    "lines": "3.171–263",
+    "text": "From the wall Helen named the Greek chiefs for Priam: Agamemnon, Odysseus, Ajax, Idomeneus. She looked for her brothers Castor and Polydeuces, not knowing they were dead. A herald then brought Priam to the plain for the oaths.",
+    "q": "Why couldn't Helen find her brothers?",
+    "a": "They were already dead and buried in Sparta."
+   }
+  ],
+  "iliad-019": [
+   {
+    "upTo": 56,
+    "lines": "3.264–368",
+    "text": "Agamemnon swore the oaths over lambs and Priam drove back, unable to watch his son fight. Alexander's spear failed against Menelaus' shield; Menelaus pierced his armour, then his sword broke on the helmet.",
+    "q": "What happened to Menelaus' sword?",
+    "a": "It shattered on Alexander's helmet."
+   }
+  ],
+  "iliad-020": [
+   {
+    "upTo": 55,
+    "lines": "3.369–461",
+    "text": "Menelaus dragged Alexander by the helmet strap until Aphrodite broke it and whisked him off to his bedroom in a mist. She forced Helen to go to him; Helen scorned him but lay with him. Agamemnon claimed victory for Menelaus.",
+    "q": "Who saved Alexander from Menelaus?",
+    "a": "Aphrodite, who snapped his chin strap and carried him away in a mist."
+   }
+  ],
+  "iliad-021": [
+   {
+    "upTo": 49,
+    "lines": "4.1–84",
+    "text": "On Olympus Zeus teased Hera and Athena and suggested peace. Hera insisted Troy must fall, offering him her own cities in exchange, and Athena was sent down to make the Trojans break the truce.",
+    "q": "What did Hera give up to get Troy destroyed?",
+    "a": "She let Zeus destroy her favourite cities, Argos, Sparta and Mycenae, whenever he wished."
+   }
+  ],
+  "iliad-022": [
+   {
+    "upTo": 64,
+    "lines": "4.85–182",
+    "text": "Athena, disguised, persuaded the archer Pandarus to shoot at Menelaus. She turned the arrow aside so it only grazed him, but blood ran down his thigh. Agamemnon lamented, sure his brother would die and the truce was broken.",
+    "q": "Who shot Menelaus?",
+    "a": "Pandarus, the Lycian archer, urged on by Athena."
+   }
+  ],
+  "iliad-023": [
+   {
+    "upTo": 48,
+    "lines": "4.183–271",
+    "text": "The healer Machaon cleaned and treated the wound. Agamemnon went through the ranks, praising the eager and rebuking the slack, and praised Idomeneus and the two Ajaxes.",
+    "q": "Who tended Menelaus' wound?",
+    "a": "Machaon, son of Asclepius."
+   }
+  ],
+  "iliad-024": [
+   {
+    "upTo": 58,
+    "lines": "4.272–363",
+    "text": "Agamemnon found old Nestor setting chariots in front and weaker men in the middle. He then accused Odysseus and Menestheus of hanging back, and Odysseus angrily answered him.",
+    "q": "How did Odysseus take Agamemnon's rebuke?",
+    "a": "He answered back sharply, and Agamemnon took his words back."
+   }
+  ],
+  "iliad-025": [
+   {
+    "upTo": 54,
+    "lines": "4.364–456",
+    "text": "Agamemnon rebuked Diomedes for idleness, recalling his father Tydeus. Diomedes took it in silence, though Sthenelus protested. The armies then clashed with a roar like torrents meeting.",
+    "q": "How did Diomedes respond to the rebuke?",
+    "a": "He stayed silent out of respect for the king."
+   }
+  ],
+  "iliad-026": [
+   {
+    "upTo": 47,
+    "lines": "4.457–544",
+    "text": "The killing began: Antilochus slew the first Trojan, and many fell on both sides. Ajax killed young Simoeisius, and Odysseus, enraged at a friend's death, killed a son of Priam. Apollo rallied the Trojans, Athena the Greeks.",
+    "q": "Who killed the first man in the battle?",
+    "a": "Antilochus, son of Nestor."
+   }
+  ],
+  "iliad-027": [
+   {
+    "upTo": 55,
+    "lines": "5.1–110",
+    "text": "Athena filled Diomedes with strength and set fire on his helmet. He killed Phegeus, and the Greek leaders each took a man. Pandarus wounded Diomedes in the shoulder with an arrow, but he kept fighting.",
+    "q": "What sign of Athena's favour shone from Diomedes?",
+    "a": "A fire blazing from his helmet and shield."
+   }
+  ],
+  "iliad-028": [
+   {
+    "upTo": 60,
+    "lines": "5.111–216",
+    "text": "Diomedes prayed to Athena, who healed him, let him see gods in battle, and warned him to fight no god except Aphrodite. He raged like a lion among sheep. Aeneas found Pandarus, who complained his arrows were useless.",
+    "q": "Which god was Diomedes allowed to strike?",
+    "a": "Only Aphrodite."
+   }
+  ],
+  "iliad-029": [
+   {
+    "upTo": 61,
+    "lines": "5.217–317",
+    "text": "Aeneas and Pandarus charged Diomedes in one chariot. Diomedes' spear struck Pandarus through the face, cutting off his tongue. He then crushed Aeneas' hip with a huge stone, and Aphrodite wrapped her son in her robe.",
+    "q": "How did Pandarus die?",
+    "a": "Diomedes' spear went through his face and tongue."
+   }
+  ],
+  "iliad-030": [
+   {
+    "upTo": 52,
+    "lines": "5.318–415",
+    "text": "Sthenelus took Aeneas' horses. Diomedes chased Aphrodite and cut her wrist, and she fled to Olympus in Ares' chariot. Her mother Dione comforted her, while Athena and Hera mocked her.",
+    "q": "What did Diomedes do to Aphrodite?",
+    "a": "He wounded her hand with his spear."
+   }
+  ],
+  "iliad-031": [
+   {
+    "upTo": 56,
+    "lines": "5.416–518",
+    "text": "Apollo shielded Aeneas, threw Diomedes back three times, and carried Aeneas to his temple to heal, leaving a phantom for the armies to fight over. He then roused Ares, and the Trojans rallied around Hector.",
+    "q": "What did Apollo leave on the field in Aeneas' place?",
+    "a": "A phantom made to look like him."
+   }
+  ],
+  "iliad-032": [
+   {
+    "upTo": 64,
+    "lines": "5.519–626",
+    "text": "Aeneas returned healed. He killed the twins Crethon and Orsilochus, and Menelaus and Antilochus pushed back. Diomedes saw Ares beside Hector and called the Greeks to give ground.",
+    "q": "Why did Diomedes call for a retreat?",
+    "a": "He saw Ares fighting at Hector's side."
+   }
+  ],
+  "iliad-033": [
+   {
+    "upTo": 48,
+    "lines": "5.627–718",
+    "text": "Tlepolemus, son of Heracles, and Sarpedon, son of Zeus, met. Sarpedon killed him, though wounded in the thigh. Odysseus cut down several Lycians, and Hera, seeing the Greeks failing, turned to Athena.",
+    "q": "Who won the duel between the sons of Heracles and Zeus?",
+    "a": "Sarpedon killed Tlepolemus, though he was wounded."
+   }
+  ],
+  "iliad-034": [
+   {
+    "upTo": 55,
+    "lines": "5.719–813",
+    "text": "Hera yoked her chariot and Athena put on the aegis and armour. Zeus allowed them to oppose Ares. Athena found Diomedes tending his wound and goaded him by recalling his father's courage.",
+    "q": "What did Zeus allow Athena to do?",
+    "a": "To take on Ares in the battle."
+   }
+  ],
+  "iliad-035": [
+   {
+    "upTo": 57,
+    "lines": "5.814–909",
+    "text": "With Athena as his driver, Diomedes attacked Ares, and she drove his spear into the war god's belly. Ares bellowed like ten thousand men and fled to Olympus, where Zeus scolded him and had him healed.",
+    "q": "Who wounded Ares?",
+    "a": "Diomedes, with Athena guiding the spear."
+   }
+  ],
+  "iliad-036": [
+   {
+    "upTo": 60,
+    "lines": "6.1–115",
+    "text": "The Greeks pressed hard. Menelaus was about to spare Adrastus for ransom, but Agamemnon killed him. The seer Helenus told Hector to go to the city and have the women offer a robe to Athena.",
+    "q": "What did Helenus tell Hector to do?",
+    "a": "Go into Troy and have the women pray and offer a robe to Athena."
+   }
+  ],
+  "iliad-037": [
+   {
+    "upTo": 69,
+    "lines": "6.116–231",
+    "text": "Diomedes met Glaucus and asked who he was. Glaucus spoke of men as leaves and told the story of his grandfather Bellerophon. Their grandfathers had been guest-friends, so the two exchanged armour, gold for bronze.",
+    "q": "What did Glaucus and Diomedes do instead of fighting?",
+    "a": "They swore friendship and swapped armour, Glaucus giving gold for bronze."
+   }
+  ],
+  "iliad-038": [
+   {
+    "upTo": 54,
+    "lines": "6.232–331",
+    "text": "Hector reached Priam's palace. His mother Hecuba offered him wine; he refused and sent her to Athena's temple with the finest robe, but the goddess rejected the prayer. Hector found Alexander polishing his armour and rebuked him.",
+    "q": "Did Athena accept the Trojan women's robe?",
+    "a": "No. She refused their prayer."
+   }
+  ],
+  "iliad-039": [
+   {
+    "upTo": 62,
+    "lines": "6.332–439",
+    "text": "Alexander promised to follow, and Helen spoke bitterly of herself. Hector went home but found Andromache gone; she had run to the wall with their son. She begged him to fight from the wall rather than in the open.",
+    "q": "Where had Andromache gone?",
+    "a": "To the walls, frightened by news of the Trojans' losses."
+   }
+  ],
+  "iliad-040": [
+   {
+    "upTo": 49,
+    "lines": "6.440–529",
+    "text": "Hector said he could not shrink from battle and foresaw Troy's fall and her slavery. His helmet's plume frightened baby Astyanax; he laughed, took off the helmet and prayed for the boy. Then he and Alexander went back out.",
+    "q": "Why did Astyanax cry?",
+    "a": "He was frightened by the horsehair crest on his father's helmet."
+   }
+  ],
+  "iliad-041": [
+   {
+    "upTo": 49,
+    "lines": "7.1–91",
+    "text": "Hector and Alexander returned and killed several Greeks. Athena and Apollo agreed to stop the general fighting with a duel, and Helenus told Hector to challenge the best Greek. Hector proposed it, promising to return the body of whoever fell.",
+    "q": "What did Hector promise about the loser's body?",
+    "a": "It would be given back for burial, not kept or mutilated."
+   }
+  ],
+  "iliad-042": [
+   {
+    "upTo": 43,
+    "lines": "7.92–180",
+    "text": "The Greeks sat silent until Menelaus rose, and Agamemnon held him back. Nestor shamed them with a tale of his youth, and nine men stood. They cast lots in a helmet, and the lot of Ajax leapt out.",
+    "q": "How was Hector's opponent chosen?",
+    "a": "By lots shaken in a helmet; Ajax's came out."
+   }
+  ],
+  "iliad-043": [
+   {
+    "upTo": 55,
+    "lines": "7.181–282",
+    "text": "Ajax strode out with his tower-like shield. Spears and stones flew; Ajax pierced Hector's shield and knocked him down with a boulder, but Apollo raised him. Heralds stopped the duel at nightfall, and the two parted as friends, trading gifts.",
+    "q": "What gifts did Hector and Ajax exchange?",
+    "a": "Hector gave a silver-studded sword; Ajax gave a purple belt."
+   }
+  ],
+  "iliad-044": [
+   {
+    "upTo": 53,
+    "lines": "7.283–378",
+    "text": "In the Greek camp Nestor proposed burying the dead and building a wall and ditch around the ships. In Troy Antenor urged giving Helen back; Alexander refused but offered to return the treasure with more besides.",
+    "q": "What did Alexander offer the Greeks?",
+    "a": "All the treasure he took from Sparta and more, but not Helen."
+   }
+  ],
+  "iliad-045": [
+   {
+    "upTo": 62,
+    "lines": "7.379–482",
+    "text": "The Greeks refused Alexander's offer, but both sides agreed to a truce to burn their dead. The Greeks built their wall and ditch, and Poseidon complained to Zeus that it would outshine his own walls of Troy. All night Zeus thundered menacingly.",
+    "q": "Why was Poseidon angry about the wall?",
+    "a": "It was built without offerings to the gods and would eclipse the wall he built for Troy."
+   }
+  ],
+  "iliad-046": [
+   {
+    "upTo": 70,
+    "lines": "8.1–96",
+    "text": "Zeus forbade all the gods to join the fighting, boasting he could pull them all up on a golden chain. From Ida he weighed the fates in golden scales, and the Greek fate sank. Thunder routed the Greeks; old Nestor was trapped when a horse was shot.",
+    "q": "What did Zeus's golden scales show?",
+    "a": "The Greeks' day of doom sank down; the Trojans were favoured."
+   }
+  ],
+  "iliad-047": [
+   {
+    "upTo": 74,
+    "lines": "8.97–197",
+    "text": "Diomedes rescued Nestor and charged Hector, killing his driver. Zeus hurled a thunderbolt in front of Diomedes' horses, and Nestor persuaded him to turn back. Hector jeered and called on his horses to drive the Greeks to the ships.",
+    "q": "What made Diomedes turn back?",
+    "a": "A thunderbolt from Zeus landing before his chariot."
+   }
+  ],
+  "iliad-048": [
+   {
+    "upTo": 48,
+    "lines": "8.198–291",
+    "text": "Hera failed to persuade Poseidon to defy Zeus. The Greeks were penned behind their ditch. Agamemnon prayed for rescue, and Zeus sent an eagle carrying a fawn as a sign; the Greeks rallied. Teucer, behind Ajax's shield, shot down Trojan after Trojan.",
+    "q": "What omen did Zeus send in answer to Agamemnon?",
+    "a": "An eagle dropping a fawn by his altar."
+   }
+  ],
+  "iliad-049": [
+   {
+    "upTo": 48,
+    "lines": "8.292–380",
+    "text": "Teucer kept shooting at Hector but hit others, including his driver. Hector crushed Teucer's shoulder with a stone, and the Greeks were driven back again. Hera and Athena armed to go and help them.",
+    "q": "How did Hector stop Teucer?",
+    "a": "He struck him with a jagged stone near the collarbone."
+   }
+  ],
+  "iliad-050": [
+   {
+    "upTo": 52,
+    "lines": "8.381–468",
+    "text": "Zeus saw the goddesses leaving Olympus and sent Iris to threaten them with thunderbolts. They turned back. Zeus returned and foretold that Hector would not stop until Achilles rose up over the body of Patroclus.",
+    "q": "What did Zeus foretell would stop Hector?",
+    "a": "Achilles rising again when the fight is over Patroclus' body."
+   }
+  ],
+  "iliad-051": [
+   {
+    "upTo": 46,
+    "lines": "8.469–565",
+    "text": "Night fell. Hector held an assembly on the plain and had the Trojans camp there, lighting fires to watch for any Greek escape. A thousand fires burned across the plain like stars.",
+    "q": "Why did the Trojans camp on the plain?",
+    "a": "To keep the Greeks from slipping away by night and to attack at dawn."
+   }
+  ],
+  "iliad-052": [
+   {
+    "upTo": 77,
+    "lines": "9.1–113",
+    "text": "Panic gripped the Greeks. Agamemnon, weeping, proposed sailing home. Diomedes refused scornfully, and Nestor advised posting guards and making peace with Achilles. Agamemnon admitted his folly.",
+    "q": "What did Nestor advise?",
+    "a": "Post guards and win Achilles back with gifts and gentle words."
+   }
+  ],
+  "iliad-053": [
+   {
+    "upTo": 48,
+    "lines": "9.114–204",
+    "text": "Agamemnon listed vast gifts for Achilles: tripods, gold, horses, women, Briseis untouched, a daughter in marriage and seven cities. Phoenix, Ajax and Odysseus were sent and found Achilles playing the lyre.",
+    "q": "What was Achilles doing when the envoys arrived?",
+    "a": "Singing of men's glorious deeds to his lyre."
+   }
+  ],
+  "iliad-054": [
+   {
+    "upTo": 51,
+    "lines": "9.205–306",
+    "text": "Achilles welcomed them with a meal. Odysseus spoke first, describing the danger, repeating Agamemnon's offer word for word, and urging him to pity the Greeks if he hated Agamemnon.",
+    "q": "What did Odysseus leave out of Agamemnon's message?",
+    "a": "Agamemnon's demand that Achilles yield to him as the greater king."
+   }
+  ],
+  "iliad-055": [
+   {
+    "upTo": 66,
+    "lines": "9.307–429",
+    "text": "Achilles refused bluntly: he hated Agamemnon's gifts, honour went alike to coward and brave, and he would sail home. His mother had told him he could have a short life with glory or a long life without it.",
+    "q": "What two fates did Thetis tell Achilles of?",
+    "a": "Die young with undying fame at Troy, or go home and live long without it."
+   }
+  ],
+  "iliad-056": [
+   {
+    "upTo": 88,
+    "lines": "9.430–605",
+    "text": "Phoenix, Achilles' old tutor, wept and told of raising him. He spoke of the Prayers who follow Ruin and told the story of Meleager, who held out in anger and lost his gifts. Achilles asked him to stay the night.",
+    "q": "Whose story did Phoenix tell as a warning?",
+    "a": "Meleager's, who refused to fight until too late and got no gifts."
+   }
+  ],
+  "iliad-057": [
+   {
+    "upTo": 66,
+    "lines": "9.606–713",
+    "text": "Achilles told Phoenix not to side with Agamemnon. Ajax spoke bluntly of his hardness. Achilles said he would fight only when Hector reached his own ships. The envoys reported failure, and Diomedes said they would fight without him.",
+    "q": "When did Achilles say he would fight again?",
+    "a": "Only when Hector reached the Myrmidons' ships and set them on fire."
+   }
+  ],
+  "iliad-058": [
+   {
+    "upTo": 56,
+    "lines": "10.1–101",
+    "text": "Agamemnon could not sleep for worry. He and Menelaus rose and went to wake the chiefs. Agamemnon found Nestor and asked his counsel.",
+    "q": "Why was Agamemnon awake?",
+    "a": "He was anxious about the Trojan fires and the danger to the army."
+   }
+  ],
+  "iliad-059": [
+   {
+    "upTo": 60,
+    "lines": "10.102–193",
+    "text": "Nestor and Agamemnon woke Odysseus, Diomedes and others, and inspected the sentries, who were alert. The chiefs crossed the ditch to hold a council.",
+    "q": "Where did the chiefs meet?",
+    "a": "Beyond the ditch, in open ground."
+   }
+  ],
+  "iliad-060": [
+   {
+    "upTo": 95,
+    "lines": "10.194–294",
+    "text": "Nestor asked for a volunteer to spy on the Trojans. Diomedes offered and chose Odysseus as his companion. They armed, Odysseus with a boar's-tusk helmet, and set out after praying to Athena, who sent a heron as a sign.",
+    "q": "Whom did Diomedes choose to go with him?",
+    "a": "Odysseus."
+   }
+  ],
+  "iliad-061": [
+   {
+    "upTo": 56,
+    "lines": "10.295–389",
+    "text": "Hector also sought a spy, promising Achilles' horses. Dolon, ugly but swift, volunteered in a wolfskin. Diomedes and Odysseus let him pass, then chased him down and caught him.",
+    "q": "What reward did Hector promise the spy?",
+    "a": "Achilles' horses and chariot."
+   }
+  ],
+  "iliad-062": [
+   {
+    "upTo": 58,
+    "lines": "10.390–481",
+    "text": "Terrified, Dolon told them everything, including where the newly arrived Thracian king Rhesus slept with his splendid horses. Diomedes killed him anyway. They found the Thracians asleep.",
+    "q": "What did Dolon reveal?",
+    "a": "The Trojan layout and where Rhesus and his fine horses were."
+   }
+  ],
+  "iliad-063": [
+   {
+    "upTo": 69,
+    "lines": "10.482–579",
+    "text": "Diomedes killed twelve Thracians and King Rhesus while Odysseus led out the horses. Athena warned them to leave, and they galloped back, collecting Dolon's spoils, and were welcomed in camp.",
+    "q": "What did Odysseus and Diomedes bring back?",
+    "a": "Rhesus' white horses."
+   }
+  ],
+  "iliad-064": [
+   {
+    "upTo": 70,
+    "lines": "11.1–121",
+    "text": "Zeus sent Strife to the Greek ships. Agamemnon armed in splendour and the armies clashed evenly until midday. Then the Greeks broke through, and Agamemnon killed many, including two sons of Priam.",
+    "q": "Whom did Zeus send to rouse the Greeks?",
+    "a": "Strife (Eris)."
+   }
+  ],
+  "iliad-065": [
+   {
+    "upTo": 77,
+    "lines": "11.122–220",
+    "text": "Agamemnon raged on, killing suppliants and driving the Trojans to the Scaean gate. Zeus sent Iris to tell Hector to hold back until Agamemnon was wounded.",
+    "q": "What did Zeus tell Hector through Iris?",
+    "a": "Stay back until Agamemnon is wounded, then attack."
+   }
+  ],
+  "iliad-066": [
+   {
+    "upTo": 56,
+    "lines": "11.221–327",
+    "text": "Agamemnon killed Iphidamas, but his brother Coön stabbed Agamemnon's arm before being killed. In pain, Agamemnon withdrew. Hector surged forward, and Diomedes and Odysseus made a stand.",
+    "q": "Who wounded Agamemnon?",
+    "a": "Coön, son of Antenor."
+   }
+  ],
+  "iliad-067": [
+   {
+    "upTo": 75,
+    "lines": "11.328–433",
+    "text": "Diomedes struck Hector's helmet and stunned him. Alexander shot Diomedes through the foot, and he withdrew. Odysseus stood alone, surrounded, and was wounded by Socus, whom he killed.",
+    "q": "How was Diomedes wounded?",
+    "a": "Alexander's arrow pinned his foot to the ground."
+   }
+  ],
+  "iliad-068": [
+   {
+    "upTo": 59,
+    "lines": "11.434–542",
+    "text": "Odysseus called for help; Menelaus and Ajax came and Ajax covered his retreat. Alexander wounded the healer Machaon, and Nestor carried him away. Hector moved to attack Ajax.",
+    "q": "Who carried the wounded Machaon away?",
+    "a": "Nestor, in his chariot."
+   }
+  ],
+  "iliad-069": [
+   {
+    "upTo": 63,
+    "lines": "11.544–654",
+    "text": "Zeus put fear into Ajax, who gave ground slowly like a stubborn donkey. Eurypylus came to help and was shot by Alexander. Achilles saw Nestor's chariot and sent Patroclus to ask who was wounded.",
+    "q": "Why did Achilles send Patroclus to Nestor?",
+    "a": "To find out which wounded man Nestor had brought in."
+   }
+  ],
+  "iliad-070": [
+   {
+    "upTo": 83,
+    "lines": "11.655–803",
+    "text": "Nestor told Patroclus a long tale of his youthful cattle raid on the Epeians. He then urged Patroclus to persuade Achilles, or at least to borrow his armour and frighten the Trojans.",
+    "q": "What did Nestor suggest Patroclus do?",
+    "a": "Wear Achilles' armour into battle so the Trojans would think Achilles had returned."
+   }
+  ],
+  "iliad-071": [
+   {
+    "upTo": 26,
+    "lines": "11.804–848",
+    "text": "Running back, Patroclus met the wounded Eurypylus, who asked for help. Patroclus took him to his hut, cut out the arrow and treated the wound with herbs.",
+    "q": "Why did Patroclus delay returning to Achilles?",
+    "a": "He stopped to treat the wounded Eurypylus."
+   }
+  ],
+  "iliad-072": [
+   {
+    "upTo": 40,
+    "lines": "12.1–87",
+    "text": "The poet told how the Greek wall would later be swept away by the gods. Hector's horses balked at the ditch, and Polydamas advised leaving the chariots and attacking on foot. Hector agreed.",
+    "q": "What did Polydamas advise?",
+    "a": "Leave the chariots at the ditch and attack on foot."
+   }
+  ],
+  "iliad-073": [
+   {
+    "upTo": 46,
+    "lines": "12.88–181",
+    "text": "The Trojans formed five companies. Asius refused to leave his chariot and drove for an open gate, where two Lapith warriors held him off.",
+    "q": "Who defended the gate against Asius?",
+    "a": "The Lapiths Polypoetes and Leonteus."
+   }
+  ],
+  "iliad-074": [
+   {
+    "upTo": 55,
+    "lines": "12.182–276",
+    "text": "An eagle appeared holding a snake that bit it, so it dropped its prey. Polydamas read this as a warning to stop. Hector rejected it: one omen is best, to fight for one's country.",
+    "q": "What was Hector's answer to the omen?",
+    "a": "One omen is best: to fight for your country."
+   }
+  ],
+  "iliad-075": [
+   {
+    "upTo": 47,
+    "lines": "12.277–377",
+    "text": "Stones flew thick as snow. Sarpedon urged Glaucus that their honours as kings obliged them to fight in front, since death comes anyway. They attacked Menestheus' tower, and Ajax and Teucer came to help.",
+    "q": "Why did Sarpedon say kings must fight in front?",
+    "a": "They are honoured as kings, and must earn it; death comes for all."
+   }
+  ],
+  "iliad-076": [
+   {
+    "upTo": 50,
+    "lines": "12.378–471",
+    "text": "Ajax killed Epicles and Teucer wounded Glaucus, but Sarpedon tore down part of the parapet. Then Hector lifted a huge stone, smashed the gate and leapt through, and the Trojans poured in while the Greeks fled to the ships.",
+    "q": "How did Hector break into the camp?",
+    "a": "He shattered the gate with a huge stone."
+   }
+  ],
+  "iliad-077": [
+   {
+    "upTo": 46,
+    "lines": "13.1–80",
+    "text": "Zeus turned his eyes away, sure no god would interfere. Poseidon drove his chariot over the sea, and in the form of Calchas put strength into the two Ajaxes.",
+    "q": "Whose shape did Poseidon take to rally the Greeks?",
+    "a": "Calchas the seer."
+   }
+  ],
+  "iliad-078": [
+   {
+    "upTo": 60,
+    "lines": "13.81–168",
+    "text": "Poseidon went through the ranks urging the Greeks on. Hector rolled forward like a boulder down a hill but was stopped by the massed Greek line. Teucer killed Imbrius.",
+    "q": "What was Hector compared to as he charged?",
+    "a": "A boulder bounding down a hillside until it stops on level ground."
+   }
+  ],
+  "iliad-079": [
+   {
+    "upTo": 72,
+    "lines": "13.169–265",
+    "text": "Hector killed Amphimachus, Poseidon's grandson. Poseidon, disguised, urged on Idomeneus, who armed and met Meriones coming for a new spear.",
+    "q": "Why had Meriones left the fight?",
+    "a": "He had broken his spear and came to fetch another."
+   }
+  ],
+  "iliad-080": [
+   {
+    "upTo": 49,
+    "lines": "13.266–360",
+    "text": "Idomeneus and Meriones spoke of courage, how a brave man's colour does not change in ambush. They chose to fight on the left wing. The poet explained that Zeus favoured the Trojans for Achilles' sake while Poseidon helped the Greeks.",
+    "q": "Which wing did Idomeneus and Meriones choose?",
+    "a": "The left."
+   }
+  ],
+  "iliad-081": [
+   {
+    "upTo": 50,
+    "lines": "13.361–454",
+    "text": "Idomeneus killed Othryoneus, who had been promised Cassandra, and mocked him. He killed Asius and then Alcathous, whom Poseidon held spellbound, and challenged Deiphobus.",
+    "q": "What had Othryoneus been promised?",
+    "a": "Priam's daughter Cassandra, if he drove off the Greeks."
+   }
+  ],
+  "iliad-082": [
+   {
+    "upTo": 61,
+    "lines": "13.455–559",
+    "text": "Deiphobus fetched Aeneas, and a fierce fight broke out over Alcathous' body. Idomeneus, tiring, held his ground. Meriones wounded Deiphobus, and Antilochus killed Thoön.",
+    "q": "Who did Deiphobus bring to help him?",
+    "a": "Aeneas, Alcathous' brother-in-law."
+   }
+  ],
+  "iliad-083": [
+   {
+    "upTo": 52,
+    "lines": "13.560–659",
+    "text": "Antilochus escaped Adamas, whom Meriones killed. Menelaus killed Peisander after a speech against the insatiable Trojans. Meriones shot Harpalion, son of a Paphlagonian king.",
+    "q": "What did Menelaus say the Trojans never tire of?",
+    "a": "War and outrage, even more than sleep, love or song."
+   }
+  ],
+  "iliad-084": [
+   {
+    "upTo": 40,
+    "lines": "13.660–747",
+    "text": "Paris killed Euchenor, who had chosen death in war over disease at home. Hector's men were faltering on the left, and Polydamas advised calling a council of the leaders.",
+    "q": "What did Polydamas say about Hector's gifts?",
+    "a": "The gods give one man skill in war and another good counsel."
+   }
+  ],
+  "iliad-085": [
+   {
+    "upTo": 52,
+    "lines": "13.748–837",
+    "text": "Hector found many leaders dead or wounded and scolded Paris, who answered calmly. Ajax challenged Hector, and an eagle on the right encouraged the Greeks. Hector boasted Ajax would feed the dogs. Both armies shouted.",
+    "q": "How did Paris answer Hector's rebuke?",
+    "a": "Mildly, saying he had not been idle and would follow wherever Hector led."
+   }
+  ],
+  "iliad-086": [
+   {
+    "upTo": 61,
+    "lines": "14.1–108",
+    "text": "Nestor heard the noise and found the wounded Agamemnon, Diomedes and Odysseus. Agamemnon again proposed launching the ships to flee, but Odysseus rebuked him harshly.",
+    "q": "How did Odysseus answer Agamemnon's plan to flee?",
+    "a": "He called it shameful and said the men would lose heart."
+   }
+  ],
+  "iliad-087": [
+   {
+    "upTo": 63,
+    "lines": "14.109–221",
+    "text": "Diomedes advised the wounded kings to go and encourage the men. Poseidon cheered Agamemnon. Hera planned to seduce Zeus and borrowed from Aphrodite the embroidered strap holding love and desire.",
+    "q": "What did Hera borrow from Aphrodite?",
+    "a": "Her embroidered band holding love, longing and persuasion."
+   }
+  ],
+  "iliad-088": [
+   {
+    "upTo": 57,
+    "lines": "14.222–328",
+    "text": "Hera went to Sleep and promised him one of the Graces as wife if he would put Zeus to sleep. She met Zeus on Mount Ida, and he was overcome with desire, listing his past loves.",
+    "q": "What did Hera promise Sleep?",
+    "a": "Pasithea, one of the Graces, as his wife."
+   }
+  ],
+  "iliad-089": [
+   {
+    "upTo": 55,
+    "lines": "14.329–432",
+    "text": "Zeus made a golden cloud around them and fell asleep. Poseidon rallied the Greeks, who swapped armour so the best men had the best gear. Ajax hit Hector with a stone, and he was carried off spitting blood.",
+    "q": "What happened to Hector while Zeus slept?",
+    "a": "Ajax struck him with a stone and he was carried from the field."
+   }
+  ],
+  "iliad-090": [
+   {
+    "upTo": 52,
+    "lines": "14.433–522",
+    "text": "Hector was laid by the river. The Greeks pressed on and men traded kills and boasts: Ajax son of Oileus killed many, Peneleos beheaded Ilioneus. The Trojans were routed.",
+    "q": "Who killed the most fleeing Trojans?",
+    "a": "Ajax son of Oileus, the fastest runner."
+   }
+  ],
+  "iliad-091": [
+   {
+    "upTo": 41,
+    "lines": "15.1–91",
+    "text": "Zeus woke to see the Trojans routed and Hector stricken. He threatened Hera, who swore she had not set Poseidon on. He sent her to summon Iris and Apollo, and foretold Patroclus' death and Troy's fall.",
+    "q": "Whom did Zeus send Hera to fetch?",
+    "a": "Iris and Apollo."
+   }
+  ],
+  "iliad-092": [
+   {
+    "upTo": 56,
+    "lines": "15.92–183",
+    "text": "Hera told the gods of Zeus's anger. Ares, learning his son Ascalaphus was dead, wanted revenge, but Athena stopped him. Iris went to Poseidon with Zeus's order to leave the battle.",
+    "q": "What stopped Ares from avenging his son?",
+    "a": "Athena took his armour and warned him of Zeus's anger."
+   }
+  ],
+  "iliad-093": [
+   {
+    "upTo": 64,
+    "lines": "15.184–280",
+    "text": "Poseidon protested that he was Zeus's equal but withdrew. Apollo found Hector, healed him and breathed strength into him, and Hector returned to battle.",
+    "q": "How did Poseidon feel about Zeus's order?",
+    "a": "Resentful, claiming equal rank, but he obeyed."
+   }
+  ],
+  "iliad-094": [
+   {
+    "upTo": 45,
+    "lines": "15.281–376",
+    "text": "The Greeks were dismayed to see Hector back. Apollo went before the Trojans shaking the aegis, filling the Greeks with panic, and kicked down the bank of the ditch so the chariots could cross.",
+    "q": "What did Apollo do to the Greek ditch and wall?",
+    "a": "He kicked the ditch's bank in and knocked down the wall like a child's sandcastle."
+   }
+  ],
+  "iliad-095": [
+   {
+    "upTo": 51,
+    "lines": "15.377–470",
+    "text": "The Trojans reached the ships. Patroclus, still with Eurypylus, saw the danger and ran to Achilles. Teucer shot at Hector, but Zeus snapped his bowstring.",
+    "q": "What happened to Teucer's bow?",
+    "a": "Zeus broke its string as he aimed at Hector."
+   }
+  ],
+  "iliad-096": [
+   {
+    "upTo": 53,
+    "lines": "15.471–558",
+    "text": "Teucer took a spear instead. Hector and Ajax each made rallying speeches. Ajax killed Laodamas; Dolops attacked Meges, and Menelaus struck Dolops down from behind. Hector urged Melanippus on.",
+    "q": "Who killed Dolops?",
+    "a": "Menelaus, after Meges had fought him."
+   }
+  ],
+  "iliad-097": [
+   {
+    "upTo": 50,
+    "lines": "15.559–652",
+    "text": "Antilochus killed Melanippus. Hector charged like a wild beast, and Zeus gave him glory before his coming death. The Greeks fell back to the first line of ships.",
+    "q": "Why did Zeus give Hector this glory?",
+    "a": "Because Hector was soon to die."
+   }
+  ],
+  "iliad-098": [
+   {
+    "upTo": 51,
+    "lines": "15.653–746",
+    "text": "Nestor pleaded with the Greeks to stand. Ajax leapt from ship to ship with a long pike. Hector seized the stern of Protesilaus' ship and called for fire, and Ajax held them off alone.",
+    "q": "Whose ship did Hector seize?",
+    "a": "Protesilaus'."
+   }
+  ],
+  "iliad-099": [
+   {
+    "upTo": 55,
+    "lines": "16.1–100",
+    "text": "Patroclus came to Achilles weeping. Achilles mocked his tears but agreed to lend him his armour, telling him only to drive the Trojans from the ships and not to attack Troy itself.",
+    "q": "What did Achilles warn Patroclus not to do?",
+    "a": "Go on to attack Troy; he was only to drive the Trojans from the ships."
+   }
+  ],
+  "iliad-100": [
+   {
+    "upTo": 59,
+    "lines": "16.101–209",
+    "text": "Ajax was worn out and Hector cut off his spearhead. Fire caught the ship. Achilles urged Patroclus to arm; Patroclus took everything except Achilles' spear, which only Achilles could wield. The Myrmidons formed up.",
+    "q": "What did Patroclus not take from Achilles' armour?",
+    "a": "The great spear, which only Achilles could handle."
+   }
+  ],
+  "iliad-101": [
+   {
+    "upTo": 52,
+    "lines": "16.210–305",
+    "text": "Achilles poured wine and prayed to Zeus for Patroclus' glory and safe return. Zeus granted only the first. The Myrmidons attacked like wasps, and the Trojans fled from the ship, thinking Achilles was back.",
+    "q": "Which part of Achilles' prayer did Zeus grant?",
+    "a": "That Patroclus win glory, but not that he return safely."
+   }
+  ],
+  "iliad-102": [
+   {
+    "upTo": 64,
+    "lines": "16.306–393",
+    "text": "The Greek leaders each killed a man. Hector held out, then fled. Patroclus drove the Trojans across the ditch, wrecking chariots.",
+    "q": "Where did Patroclus drive the Trojans?",
+    "a": "Back across the ditch and toward the plain."
+   }
+  ],
+  "iliad-103": [
+   {
+    "upTo": 62,
+    "lines": "16.394–476",
+    "text": "Patroclus cut off the fleeing Trojans and killed many. Sarpedon came against him. Zeus considered saving his son, but Hera warned that the gods would resent it.",
+    "q": "What did Hera say if Zeus saved Sarpedon?",
+    "a": "Other gods would want to save their sons too."
+   }
+  ],
+  "iliad-104": [
+   {
+    "upTo": 53,
+    "lines": "16.477–568",
+    "text": "Zeus wept tears of blood for his son. Patroclus killed Sarpedon, who with his last words asked Glaucus to defend his body. Glaucus prayed to Apollo, who healed his wound.",
+    "q": "What did Sarpedon ask with his dying words?",
+    "a": "That Glaucus guard his body and armour."
+   }
+  ],
+  "iliad-105": [
+   {
+    "upTo": 59,
+    "lines": "16.569–675",
+    "text": "A fierce fight broke out over Sarpedon's body. Zeus decided Patroclus would fight a while longer. The Greeks took Sarpedon's armour, but Apollo, at Zeus's bidding, carried his body to Lycia with Sleep and Death.",
+    "q": "Who carried Sarpedon's body home?",
+    "a": "Sleep and Death, after Apollo washed it."
+   }
+  ],
+  "iliad-106": [
+   {
+    "upTo": 42,
+    "lines": "16.676–776",
+    "text": "Patroclus forgot Achilles' warning and pursued to Troy's walls. Three times he climbed them and Apollo pushed him back. He killed Cebriones, Hector's charioteer, and they fought over the body.",
+    "q": "Who stopped Patroclus at the wall?",
+    "a": "Apollo, who pushed him back three times."
+   }
+  ],
+  "iliad-107": [
+   {
+    "upTo": 52,
+    "lines": "16.777–867",
+    "text": "Apollo struck Patroclus from behind, knocking off his helmet and armour. Euphorbus wounded him and Hector killed him. Dying, Patroclus foretold Hector's death at Achilles' hands.",
+    "q": "What did Patroclus foretell to Hector?",
+    "a": "That Achilles would soon kill him."
+   }
+  ],
+  "iliad-108": [
+   {
+    "upTo": 47,
+    "lines": "17.1–105",
+    "text": "Menelaus stood over Patroclus' body and killed Euphorbus. Apollo sent Hector against him, and Menelaus withdrew to find Ajax.",
+    "q": "Whom did Menelaus kill over the body?",
+    "a": "Euphorbus, who had wounded Patroclus first."
+   }
+  ],
+  "iliad-109": [
+   {
+    "upTo": 49,
+    "lines": "17.106–197",
+    "text": "Hector stripped Patroclus' armour and was dragging the body when Ajax came. Glaucus taunted Hector for running from Ajax and for not avenging Sarpedon. Hector put on Achilles' armour.",
+    "q": "What did Hector put on?",
+    "a": "Achilles' armour, taken from Patroclus."
+   }
+  ],
+  "iliad-110": [
+   {
+    "upTo": 64,
+    "lines": "17.198–287",
+    "text": "Zeus pitied Hector, knowing he would not bring the armour home. Hector rallied the Trojans and allies. Ajax and Menelaus called for help, and the Greeks gathered around the body.",
+    "q": "Why did Zeus feel pity for Hector?",
+    "a": "He would never bring Achilles' armour home to Andromache."
+   }
+  ],
+  "iliad-111": [
+   {
+    "upTo": 49,
+    "lines": "17.288–383",
+    "text": "Ajax killed Hippothous. Apollo, as the herald Periphas, roused Aeneas, and the Trojans rallied. The fight over the body raged, with the gods' darkness spread around it.",
+    "q": "What disguise did Apollo take?",
+    "a": "The herald Periphas."
+   }
+  ],
+  "iliad-112": [
+   {
+    "upTo": 51,
+    "lines": "17.384–480",
+    "text": "The fight was like a tug-of-war over an oxhide. Achilles' immortal horses stood weeping for Patroclus. Zeus pitied them and gave them strength, and Automedon drove them into battle.",
+    "q": "Why were Achilles' horses weeping?",
+    "a": "For their driver Patroclus, who had been killed."
+   }
+  ],
+  "iliad-113": [
+   {
+    "upTo": 49,
+    "lines": "17.481–581",
+    "text": "Hector and Aeneas tried to capture the horses. Automedon killed Aretus. Athena, as Phoenix, strengthened Menelaus, who killed Podes.",
+    "q": "Whom did Athena disguise herself as?",
+    "a": "Phoenix."
+   }
+  ],
+  "iliad-114": [
+   {
+    "upTo": 53,
+    "lines": "17.582–672",
+    "text": "Apollo urged Hector on. Zeus shook the aegis and favoured the Trojans. Ajax prayed to Zeus to lift the mist so they could die in daylight, and he did. Menelaus went to find Antilochus.",
+    "q": "What did Ajax pray for?",
+    "a": "That Zeus lift the darkness, even if they must die in the light."
+   }
+  ],
+  "iliad-115": [
+   {
+    "upTo": 45,
+    "lines": "17.673–761",
+    "text": "Menelaus sent Antilochus to tell Achilles that Patroclus was dead. Menelaus and Meriones lifted the body while the two Ajaxes held off the Trojans.",
+    "q": "Who carried Patroclus' body back?",
+    "a": "Menelaus and Meriones, with the Ajaxes guarding."
+   }
+  ],
+  "iliad-116": [
+   {
+    "upTo": 61,
+    "lines": "18.1–96",
+    "text": "Antilochus told Achilles, who poured dust on his head and wailed. Thetis heard from the sea and came with the Nereids. Achilles said he would kill Hector, though she warned his own death would follow.",
+    "q": "What did Thetis warn Achilles of?",
+    "a": "His own death would come soon after Hector's."
+   }
+  ],
+  "iliad-117": [
+   {
+    "upTo": 62,
+    "lines": "18.97–201",
+    "text": "Achilles accepted his death and renounced his anger. Thetis went to get new armour from Hephaestus. Iris came from Hera telling Achilles to show himself at the ditch to save Patroclus' body.",
+    "q": "Why couldn't Achilles fight at once?",
+    "a": "He had no armour; Hector had it."
+   }
+  ],
+  "iliad-118": [
+   {
+    "upTo": 65,
+    "lines": "18.202–309",
+    "text": "Athena put the aegis on Achilles and a fire around his head. He shouted three times at the ditch, and twelve Trojans died in the panic. The body was rescued. Polydamas advised retreat into the city, but Hector refused.",
+    "q": "What did Achilles do at the ditch?",
+    "a": "He shouted three times, causing panic among the Trojans."
+   }
+  ],
+  "iliad-119": [
+   {
+    "upTo": 49,
+    "lines": "18.310–409",
+    "text": "The Trojans cheered Hector's decision. Achilles mourned over Patroclus all night and vowed to kill Hector and twelve Trojans at the pyre. Thetis reached Hephaestus' house.",
+    "q": "What did Achilles vow at Patroclus' body?",
+    "a": "To bring him Hector's armour and head and kill twelve Trojans at his pyre."
+   }
+  ],
+  "iliad-120": [
+   {
+    "upTo": 57,
+    "lines": "18.410–508",
+    "text": "Hephaestus received Thetis gratefully and agreed to make armour. He began a great shield showing earth, sky and sea, two cities, a wedding, and a lawsuit.",
+    "q": "What scenes were on the shield?",
+    "a": "The heavens and earth, a city at peace with a wedding and trial, and a city at war."
+   }
+  ],
+  "iliad-121": [
+   {
+    "upTo": 56,
+    "lines": "18.509–617",
+    "text": "The shield was finished: a city at war, ploughing, harvest, a vineyard, cattle attacked by lions, a sheepfold, a dance, and the ocean around the rim. Hephaestus made the rest of the armour, and Thetis took it.",
+    "q": "What runs around the shield's edge?",
+    "a": "The river Ocean."
+   }
+  ],
+  "iliad-122": [
+   {
+    "upTo": 39,
+    "lines": "19.1–73",
+    "text": "Thetis brought the armour at dawn and preserved Patroclus' body with ambrosia. Achilles called an assembly and renounced his anger, wishing Briseis had died before the quarrel.",
+    "q": "How did Thetis keep Patroclus' body from decay?",
+    "a": "She dripped ambrosia and nectar into its nostrils."
+   }
+  ],
+  "iliad-123": [
+   {
+    "upTo": 41,
+    "lines": "19.74–153",
+    "text": "Agamemnon blamed Ate, the goddess of delusion, telling how she even deceived Zeus at Heracles' birth. He offered all the promised gifts. Achilles wanted only to fight at once.",
+    "q": "Whom did Agamemnon blame for his folly?",
+    "a": "Ate, Delusion, who blinds even Zeus."
+   }
+  ],
+  "iliad-124": [
+   {
+    "upTo": 44,
+    "lines": "19.154–237",
+    "text": "Odysseus insisted the army must eat before fighting and that the gifts be brought out publicly. Achilles refused food until Patroclus was avenged; Odysseus said grief should be mourned for a day, then the men must eat.",
+    "q": "Why did Odysseus insist on a meal?",
+    "a": "Men cannot fight all day on an empty stomach."
+   }
+  ],
+  "iliad-125": [
+   {
+    "upTo": 55,
+    "lines": "19.238–337",
+    "text": "The gifts and Briseis were brought, and Agamemnon swore he had not touched her. Briseis lamented over Patroclus, who had been kind to her. Achilles still would not eat and mourned.",
+    "q": "Why did Briseis weep for Patroclus?",
+    "a": "He had always been gentle to her and promised she would be Achilles' wife."
+   }
+  ],
+  "iliad-126": [
+   {
+    "upTo": 54,
+    "lines": "19.338–424",
+    "text": "Athena fed Achilles with nectar. He armed, his shield shining like the moon. He reproached his horses, and Xanthus, given a voice by Hera, foretold his death. Achilles answered that he knew.",
+    "q": "What did the horse Xanthus tell Achilles?",
+    "a": "That his death was near, caused by a god and a man."
+   }
+  ],
+  "iliad-127": [
+   {
+    "upTo": 53,
+    "lines": "20.1–102",
+    "text": "Zeus allowed the gods to join the fighting so Achilles would not take Troy before its time. The gods took sides; the earth shook. Apollo urged Aeneas to face Achilles.",
+    "q": "Why did Zeus let the gods fight?",
+    "a": "He feared Achilles would storm Troy against fate."
+   }
+  ],
+  "iliad-128": [
+   {
+    "upTo": 71,
+    "lines": "20.103–198",
+    "text": "Aeneas went against Achilles. The gods watched from hills. Achilles taunted Aeneas, reminding him he once ran from him on Ida.",
+    "q": "What did Achilles remind Aeneas of?",
+    "a": "That Aeneas once fled from him on Mount Ida."
+   }
+  ],
+  "iliad-129": [
+   {
+    "upTo": 57,
+    "lines": "20.199–308",
+    "text": "Aeneas recited his lineage from Dardanus. They fought; Aeneas lifted a huge stone. Poseidon declared that Aeneas was fated to survive and rule the Trojans.",
+    "q": "Why did Poseidon save Aeneas?",
+    "a": "He was fated to survive and rule the Trojans."
+   }
+  ],
+  "iliad-130": [
+   {
+    "upTo": 54,
+    "lines": "20.309–418",
+    "text": "Poseidon lifted Aeneas away in a mist. Achilles killed Trojan after Trojan, including Polydorus, Priam's youngest son.",
+    "q": "Who was Polydorus?",
+    "a": "Priam's youngest son, whom Achilles killed."
+   }
+  ],
+  "iliad-131": [
+   {
+    "upTo": 48,
+    "lines": "20.419–503",
+    "text": "Hector came against Achilles, but Apollo snatched him away in mist. Achilles slaughtered many, his chariot wheels spattered with blood.",
+    "q": "How did Hector escape Achilles?",
+    "a": "Apollo hid him in a mist."
+   }
+  ],
+  "iliad-132": [
+   {
+    "upTo": 50,
+    "lines": "21.1–96",
+    "text": "Achilles split the Trojans and drove half into the river Xanthus. He took twelve young men alive for Patroclus. He caught Lycaon, a son of Priam he had once sold into slavery, who begged for his life.",
+    "q": "What did Achilles do with the twelve captives?",
+    "a": "Kept them to sacrifice at Patroclus' pyre."
+   }
+  ],
+  "iliad-133": [
+   {
+    "upTo": 60,
+    "lines": "21.97–199",
+    "text": "Achilles said that since Patroclus died, no Trojan would be spared, and killed Lycaon. He fought Asteropaeus, grandson of a river god, who wounded him slightly, and killed him.",
+    "q": "Who was Asteropaeus?",
+    "a": "A Paeonian warrior, grandson of the river Axius."
+   }
+  ],
+  "iliad-134": [
+   {
+    "upTo": 55,
+    "lines": "21.200–297",
+    "text": "The river god Scamander, angry at the corpses choking his waters, asked Achilles to stop. Achilles refused, and the river rose against him. Poseidon and Athena encouraged him.",
+    "q": "Why was the river angry?",
+    "a": "Achilles was filling it with corpses."
+   }
+  ],
+  "iliad-135": [
+   {
+    "upTo": 50,
+    "lines": "21.298–399",
+    "text": "Scamander called on Simois to help. Hera sent Hephaestus, whose fire scorched the plain and boiled the river until it yielded. The gods began fighting each other.",
+    "q": "How was the river defeated?",
+    "a": "Hephaestus burned it with fire."
+   }
+  ],
+  "iliad-136": [
+   {
+    "upTo": 63,
+    "lines": "21.400–501",
+    "text": "Athena struck Ares with a stone and knocked down Aphrodite. Poseidon challenged Apollo, who declined. Artemis rebuked her brother, and Hera boxed her ears with her own bow.",
+    "q": "What did Hera do to Artemis?",
+    "a": "She boxed her ears with her own bow."
+   }
+  ],
+  "iliad-137": [
+   {
+    "upTo": 62,
+    "lines": "21.502–611",
+    "text": "The gods returned to Olympus, except Apollo. Priam opened the gates for the fleeing Trojans. Agenor faced Achilles, and Apollo took his shape and led Achilles away.",
+    "q": "Whose shape did Apollo take?",
+    "a": "Agenor's."
+   }
+  ],
+  "iliad-138": [
+   {
+    "upTo": 47,
+    "lines": "22.1–89",
+    "text": "Apollo revealed himself to Achilles. Hector stood alone outside the gate. Priam and Hecuba begged him to come inside, Hecuba baring her breast.",
+    "q": "What did Hecuba do to plead with Hector?",
+    "a": "She bared the breast that had nursed him."
+   }
+  ],
+  "iliad-139": [
+   {
+    "upTo": 68,
+    "lines": "22.90–187",
+    "text": "Hector weighed his choices and stayed, ashamed to retreat. When Achilles came, he fled. They ran around the walls three times, and Zeus weighed whether to save him.",
+    "q": "How many times did they run around Troy?",
+    "a": "Three times."
+   }
+  ],
+  "iliad-140": [
+   {
+    "upTo": 63,
+    "lines": "22.188–288",
+    "text": "Zeus weighed their fates, and Hector's sank. Athena, as Deiphobus, deceived Hector into standing. Hector asked for a pact over the loser's body; Achilles refused, and they cast spears.",
+    "q": "Whom did Athena impersonate?",
+    "a": "Deiphobus, Hector's brother."
+   }
+  ],
+  "iliad-141": [
+   {
+    "upTo": 55,
+    "lines": "22.289–404",
+    "text": "Hector found no Deiphobus and knew he was doomed. Achilles speared him through the throat. Dying, Hector begged for his body's return and foretold Achilles' death. Achilles tied him behind his chariot and dragged him.",
+    "q": "What did Hector foretell?",
+    "a": "Achilles would be killed by Paris and Apollo at the Scaean gate."
+   }
+  ],
+  "iliad-142": [
+   {
+    "upTo": 60,
+    "lines": "22.405–515",
+    "text": "Priam and Hecuba wailed. Andromache, preparing a bath for Hector, heard the cries, ran to the wall and fainted at the sight. She lamented for Astyanax's future.",
+    "q": "What was Andromache doing when Hector died?",
+    "a": "Weaving and having a bath heated for his return."
+   }
+  ],
+  "iliad-143": [
+   {
+    "upTo": 55,
+    "lines": "23.1–98",
+    "text": "Achilles led the Myrmidons in mourning and held a funeral feast. Patroclus' ghost came to him in sleep and asked for burial, and that their bones lie in one urn.",
+    "q": "What did Patroclus' ghost ask?",
+    "a": "Quick burial, and that their bones share one urn."
+   }
+  ],
+  "iliad-144": [
+   {
+    "upTo": 70,
+    "lines": "23.99–191",
+    "text": "The Greeks cut wood for a great pyre. Achilles cut his hair for Patroclus and sacrificed animals and the twelve Trojans. Aphrodite and Apollo protected Hector's body.",
+    "q": "Who protected Hector's body?",
+    "a": "Aphrodite and Apollo."
+   }
+  ],
+  "iliad-145": [
+   {
+    "upTo": 65,
+    "lines": "23.192–286",
+    "text": "The pyre would not burn until Achilles prayed to the winds. Next day they gathered the bones and built a mound. Achilles set out prizes for funeral games.",
+    "q": "How did the pyre catch fire?",
+    "a": "Iris brought the North and West winds."
+   }
+  ],
+  "iliad-146": [
+   {
+    "upTo": 49,
+    "lines": "23.287–372",
+    "text": "Five men entered the chariot race: Eumelus, Diomedes, Menelaus, Antilochus and Meriones. Nestor advised Antilochus on the turn. They drew lots and set off.",
+    "q": "Who advised Antilochus on racing?",
+    "a": "His father Nestor."
+   }
+  ],
+  "iliad-147": [
+   {
+    "upTo": 57,
+    "lines": "23.373–481",
+    "text": "Apollo knocked away Diomedes' whip, Athena returned it and broke Eumelus' yoke. Antilochus forced Menelaus aside in a narrow place. Idomeneus and Ajax quarrelled about who was leading.",
+    "q": "How did Antilochus get ahead of Menelaus?",
+    "a": "By recklessly squeezing past him on a narrow road."
+   }
+  ],
+  "iliad-148": [
+   {
+    "upTo": 65,
+    "lines": "23.482–585",
+    "text": "Diomedes won. Achilles proposed giving second to Eumelus. Antilochus objected; Menelaus accused Antilochus of cheating.",
+    "q": "Who won the chariot race?",
+    "a": "Diomedes."
+   }
+  ],
+  "iliad-149": [
+   {
+    "upTo": 92,
+    "lines": "23.586–699",
+    "text": "Antilochus gave way to Menelaus, who then let him keep the prize. Achilles gave Nestor a gift of honour. Epeius won the boxing.",
+    "q": "Who won the boxing?",
+    "a": "Epeius."
+   }
+  ],
+  "iliad-150": [
+   {
+    "upTo": 59,
+    "lines": "23.700–796",
+    "text": "Ajax and Odysseus wrestled to a draw. In the foot race, Athena tripped Ajax son of Oileus into dung, and Odysseus won.",
+    "q": "How did Odysseus win the foot race?",
+    "a": "Athena tripped Ajax into cattle dung."
+   }
+  ],
+  "iliad-151": [
+   {
+    "upTo": 69,
+    "lines": "23.797–897",
+    "text": "Ajax and Diomedes fought in armour until the Greeks stopped it. Polypoetes won the weight throw, Meriones the archery. Achilles gave Agamemnon first prize in spear throwing without a contest.",
+    "q": "Why did Agamemnon receive a prize without competing?",
+    "a": "Achilles honoured him as the best."
+   }
+  ],
+  "iliad-152": [
+   {
+    "upTo": 70,
+    "lines": "24.1–92",
+    "text": "Achilles could not sleep and dragged Hector's body around the tomb each dawn, but Apollo kept it unharmed. The gods quarrelled; Zeus decided Priam should ransom the body.",
+    "q": "Why was Hector's body undamaged?",
+    "a": "Apollo protected it."
+   }
+  ],
+  "iliad-153": [
+   {
+    "upTo": 64,
+    "lines": "24.93–199",
+    "text": "Thetis carried Zeus's word to Achilles, who agreed to give back the body for ransom. Iris told Priam to go alone with a herald and gifts, promising divine protection.",
+    "q": "Who carried Zeus's message to Achilles?",
+    "a": "His mother Thetis."
+   }
+  ],
+  "iliad-154": [
+   {
+    "upTo": 52,
+    "lines": "24.200–301",
+    "text": "Hecuba begged Priam not to go. He loaded the wagon with ransom and scolded his surviving sons. They poured libations and saw an eagle sign.",
+    "q": "What sign encouraged Priam?",
+    "a": "An eagle on the right."
+   }
+  ],
+  "iliad-155": [
+   {
+    "upTo": 62,
+    "lines": "24.302–404",
+    "text": "Zeus sent Hermes, disguised as a young Myrmidon, who met Priam on the plain and offered to guide him safely.",
+    "q": "What disguise did Hermes take?",
+    "a": "A young Myrmidon squire."
+   }
+  ],
+  "iliad-156": [
+   {
+    "upTo": 68,
+    "lines": "24.405–506",
+    "text": "Hermes told Priam the body was unharmed and led him past the guards. Priam entered Achilles' hut and kissed his hands, asking him to remember his own father.",
+    "q": "How did Priam plead?",
+    "a": "He kissed Achilles' hands and asked him to remember his own father."
+   }
+  ],
+  "iliad-157": [
+   {
+    "upTo": 49,
+    "lines": "24.507–595",
+    "text": "Achilles wept with Priam, raised him up, and spoke of Zeus's two jars of good and evil. He had the body washed and covered.",
+    "q": "What are Zeus's two jars?",
+    "a": "One of good gifts, one of bad, which he mixes for mortals."
+   }
+  ],
+  "iliad-158": [
+   {
+    "upTo": 58,
+    "lines": "24.596–706",
+    "text": "Achilles told Priam the story of Niobe and they ate. Achilles granted eleven days' truce for the funeral. Hermes woke Priam in the night and led him home; Cassandra saw them first.",
+    "q": "Who first saw Priam returning?",
+    "a": "Cassandra."
+   }
+  ],
+  "iliad-159": [
+   {
+    "upTo": 56,
+    "lines": "24.707–804",
+    "text": "The city mourned. Andromache, Hecuba and Helen lamented, Helen saying Hector was always kind to her. For nine days they gathered wood; on the tenth they burned him and buried his bones.",
+    "q": "Why did Helen weep for Hector?",
+    "a": "He had always been gentle to her."
+   }
+  ]
+ }
 }

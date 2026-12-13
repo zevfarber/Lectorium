@@ -8997,6 +8997,7 @@ function prevSegments(wk){
   w.indices.forEach((mi, k) => { if (k > cur) return; (R.parts[MANIFEST[mi].id] || []).forEach(g => { if (k < cur || g.upTo <= pos) out.push(g); }); });
   return out.slice(-2);
 }
+function prevEnd(a, b){ const e = b.lines.split('\u2013').pop(), bk = s => s.lines.split('.')[0]; return (!e.includes('.') && bk(a) !== bk(b)) ? bk(b) + '.' + e : e; }
 function prevHtml(wk){
   const w = workOfKey(wk);
   if (RECAP_IDX && w && !RECAP_IDX[w.label]) return '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>';
@@ -9006,7 +9007,7 @@ function prevHtml(wk){
   const off = RP.off['_prev|' + wk];
   if (off && dayKey(new Date(off)) === dayKey()) return '<div class="rdRvNote"><button type="button" class="rdBtn" id="prevAgain">Show Previously</button></div>';
   const last = segs[segs.length - 1];
-  return '<div class="prevCard"><div class="prevHd">Previously' + (segs[0].lines ? ' <span>' + escapeHtml(segs[0].lines.split('\u2013')[0] + (segs.length > 1 || segs[0].lines.includes('\u2013') ? '\u2013' + last.lines.split('\u2013').pop() : '')) + '</span>' : '') + '</div>' +
+  return '<div class="prevCard"><div class="prevHd">Previously' + (segs[0].lines ? ' <span>' + escapeHtml(segs[0].lines.split('\u2013')[0] + (segs.length > 1 || segs[0].lines.includes('\u2013') ? '\u2013' + prevEnd(segs[0], last) : '')) + '</span>' : '') + '</div>' +
     segs.map(g => '<p>' + escapeHtml(g.text) + '</p>').join('') +
     (last.q ? '<div class="prevQ"><span class="prevQl">One question to settle in (optional)</span> ' + escapeHtml(last.q) +
       ' <button type="button" class="rdBtn" id="prevAns">Show answer</button><div class="prevA" id="prevA" style="display:none">' + escapeHtml(last.a || '') + '</div></div>' : '') +

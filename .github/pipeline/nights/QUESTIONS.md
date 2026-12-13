@@ -3355,3 +3355,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Library label: `Night 363 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
 - Emended: P1239L14 والمتون → والستون (night label, as flagged by the transcription run); P1239L21 قصير → قصر (qaṣri abīhi, 'his father's palace'); P1240L06 واحضارة → واحضاره (ة for ه).
 - Kept as printed, read by sense and noted: P1240L12–13 ابنة الملك صاحب ملك المدينة (read ṣāḥibi mulki al-madīnati; possibly a slip for ṣāḥibi al-madīnati); P1240L07 the unannounced change of subject (the prince summons the sage, the king withholds his daughter); P1240L19 لم … ويخفى read yukhfī (indicative after lam); P1240L20 ما بقيت اخلي (Middle Arabic, 'I will no longer leave'; what he will not leave is read as the horse); جري, تاخير, علي, الرأى, رأه (dagger alif). Nothing waits on the owner.
+
+## Night 364 (P1241L01–P1242L22, published 2026-12-13, unattended)
+- Library label: `Night 364 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
+- Kept as printed, read by sense and noted: P1241L12 هالكت (read hālikatan, f. participle with open tāʾ; possibly a slip for halaktu); P1241L04 ونزله (read nazzalahu, form II); P1241L06 لا هي ولا جواريها (nominative hiya where Classical wants iyyāhā); P1241L18 ملكي (mulkī; milkī possible); P1242L10 يسير with object (read yusayyiru, II); P1242L19 لاهيّأ (li-uhayyiʾa, hamza on alif).

@@ -4,7 +4,7 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| two-brothers-01 | Papyrus pages I–II | Moldenke 1909 pp. 1–6 | todo |
+| two-brothers-01 | Papyrus pages I–II | Moldenke 1909 pp. 1–6 | established |
 | two-brothers-02 | Papyrus pages III–IV | Moldenke 1909 pp. 6–12 | todo |
 | two-brothers-03 | Papyrus pages V–VI | Moldenke 1909 pp. 12–17 | todo |
 | two-brothers-04 | Papyrus pages VII–VIII | Moldenke 1909 pp. 17–23 | todo |

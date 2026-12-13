@@ -1,6 +1,6 @@
 """Build drafts/sinuhe-07/gloss.json and check it against units.json / known-lemmas.json.
 Run from drafts/sinuhe-07: python3 scripts/gloss.py
-Adapted from sinuhe-06's scripts/gloss.py. Senses checked against units.json after review pass 1 (review-1.md) and
+Adapted from sinuhe-06's scripts/gloss.py. Senses checked against units.json after review pass 1 (review-1.md); edited in review pass 2 (review-2.md) and
 Maspero's Glossaire French as the packet gives it. Where the Book of the Dead of Ani (the published ani-*.json
 glossaries) already has the key, its entry is taken over whole (the fullest published form) and widened for this part
 (AW below), so the two works read alike."""
@@ -39,7 +39,7 @@ ANI = ani_entries()
 
 E = {
  # --- the palace and the prince's house (units 0-6)
- "sqbbwy": "cool room, a pavilion for taking the cool (noun; formed from the causative of qbb 'be cool'; with the water jar, the water and the house as classifiers; Maspero sâqboubouî 'kiosque, pavillon où prendre le frais')",
+ "sqbbwy": "a room or pavilion for taking the cool, a cooling-room (noun; formed from the causative of qbb 'be cool'; with the water jar, the water and the house as classifiers; Maspero sâqboubouî 'kiosque, pavillon où prendre le frais')",
  "sḏꜣwt": "sealed goods, valuables kept under seal (?) (noun f. pl.; written with the seal on its cord, t and strokes; Maspero sazâouitou (?) 'les choses du sceau, les biens, les approvisionnements enfermés sous le sceau'; the group might also be read ḫtmt, from ḫtm 'seal', with the same sense)",
  "pr-ḥḏ": "the Treasury, 'the White House' (?) (noun m.; the mace ḥḏ written between two houses, the second taken as classifier; Maspero reads a dual, parouî-ḥazouî 'les deux maisons blanches, le trésor'; whether one house or two is meant is uncertain)",
  "sšr": "linen (?) (noun m.; written with the tied linen bag, a stroke, the papyrus roll and strokes; sšr nswt 'the king's linen' (?); Maspero reads the group shasou 'espèces, sortes, qualités'; reading and sense uncertain)",
@@ -63,12 +63,12 @@ E = {
  "ḫnt-š": "garden, wooded ground, pleasure-ground (?) (noun; written as ḫnt 'front' (the jar, n, t and the nose) followed by the pool š; a reading of all the signs as one word, not otherwise met in these parts; Maspero khounouît, subst. fém., 'terrain boisé, bois'; reading and sense uncertain)",
  # --- the statue and the end (units 27-32)
  "šnḏyt": "kilt, the short skirt worn by men (noun f.; also written with d for ḏ, šndyt; with the kilt as classifier; Maspero shandouît 'la shenti, le jupon court des Égyptiens')",
- "šwꜣ": "poor man, humble man (noun m.; plural šwꜣw; with the bad bird, a man and strokes as classifiers; Maspero shouâou 'pauvre, misérable')",
+ "šwꜣ": "poor man, wretch (noun m.; plural šwꜣw; with the bad bird, a man and strokes as classifiers; Maspero shouâou 'pauvre, misérable')",
 }
 
 AW = {  # keys the published Ani glossaries already have: Ani's entry whole, then " · " and this part's sense
  "ꜥḫm": "the divine image also written with ẖ for ḫ (ꜥẖmw), with grains and strokes as classifiers; ꜥḫmw nw pt 'images of heaven' (?) (Maspero âkhamouou 'ornements, images surtout des dieux')",
- "ꜥntyw": "masculine; written with the buzzard, with the jar as classifier (Maspero ânaatiou 'myrrhe')",
+ "ꜥntyw": "noun m.; written with the buzzard (tyw), with the jar as classifier (Maspero ânaatiou 'myrrhe')",
  "šnw": "a second word of the same spelling: hair (noun m.; with the lock of hair as classifier; Maspero shanou 'poil, cheveu')",
  "sd": "a second word of the same spelling: to be clothed, put on clothing (?) (verb; sd m 'clothe oneself in'; with the cloth as classifier; Maspero sadou 'se revêtir, se vêtir (avec me)')",
  "šꜥy": "also written šꜥ, the y not written, and with the pool of water for š (Maspero shââouî 'sable, et par suite désert')",
@@ -79,14 +79,12 @@ AW = {  # keys the published Ani glossaries already have: Ani's entry whole, the
 }
 
 B = {  # new senses appended to the whole known entry
- "m": "of, with (of the material: m inr 'of stone', m nbw 'with gold'; Maspero 'de, par, avec')",
  "ḥr": "at (of a place or a task: ḥr irt·f 'at his duty'; ntyw ḥr X 'who are at X') · from, off (swꜣ ḥr 'pass from') (?)",
  "n": "in (of time: n hrw 'in a day', a day)",
  "m-ḫt": "afterwards (as an adverb, without a following noun; with the walking legs as classifier; Maspero me-khaîtou 'après')",
  "r": "for, to fetch (of what one goes after) (?)",
  "pr": "the house of a tomb, its chapel (?)",
- "im": "im, the form of the preposition m before a suffix (im·f 'in it', im·s 'with it'; Maspero amou-f 'en lui', amou-s 'avec elle')",
- "tpy": "tpt, finest oil, oil of the first quality (the feminine used as a noun; with the oil jar as classifier; Maspero tapouâtiou 'essences fines, primes essences')",
+ "tpy": "tpt, the best oil, oil of the first quality (the feminine used as a noun; with the oil jar as classifier; Maspero tapouâtiou 'essences fines, primes essences')",
  "ꜥt": "a second word of the same spelling: room, chamber (noun f.; with the house as classifier; Maspero âît 'maison, chambre')",
  "nb": "owner (nb š 'owner of a garden plot (?)'; Maspero nabou-shâi 'maître d'un domaine')",
  "gs": "a second word of the same spelling: to anoint, rub (verb; with the arm as classifier; Maspero gâsou 'frotter, oindre (avec me)')",
@@ -98,9 +96,8 @@ B = {  # new senses appended to the whole known entry
  "šsp": "šsp sꜣṯw 'take the ground', lay out a site (?)",
  "sḏꜣwty": "sḏꜣwtyw, sealers, men of the treasury (?) (plural; Maspero 'hommes au collier et au sceau')",
  "ḏꜣi": "to cross, travel through (a land) (?) (ḏꜣt tꜣ; Maspero zâouî 'passer, franchir un cours d'eau, voyager dans un pays')",
- "rwḏ": "r rwḏ 'to make firm' (?), after a verb of giving (Maspero raoudou 'être fort, être vigoureux')",
  "ẖrt": "of a house or tomb, what it needs, its furnishings (?) (Maspero kharouît 'dépendances, propriétés, besoins')",
- "twt": "statue, image (the noun 'likeness' of a figure; with the standing mummy as classifier; Maspero taoutou 'statue, image')",
+ "twt": "statue, image (noun m.; a likeness made of a person; with the standing mummy as classifier; Maspero taoutou 'statue, image')",
  "in": "it is … who (particle that puts the subject first before a participle: in X sḏm 'it is X who hears'; Maspero ane 'particule qui introduit le sujet')",
  "iwi": "iw·f pw 'it has come', the formula that ends a book (Maspero éiou-f pou 'il est allé, il a fini, celui-ci')",
  "ḥꜣt": "beginning (ḥꜣt·f r pḥwy·fy 'its beginning to its end'; Maspero ḥâit 'avant, devant, commencement')",

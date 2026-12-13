@@ -36,3 +36,5 @@ glossary entries), except:
 
 ## Voice
 No voice is settled for Egyptian. Parts publish without audio, with `say` filled in. The run never builds audio.
+
+- House renderings from sinuhe-07 (2026-12-13): mr "pyramid" (with O24); šndyt "kilt" (S26, the supplied phonetic signs restored); sp ḫmt / sp fdw "three / four times" (strokes role N, said khemet / fedu); ḫnt-š "garden (?)" (Maspero khounouît); šwꜣ "poor man, wretch"; tpt "best oil"; iw·f pw … mi gmyt m sš, the colophon, "So it has come … like what was found in the written copy".

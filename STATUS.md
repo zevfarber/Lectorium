@@ -4,16 +4,16 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 365 | 21398 | 21398 | 93 | 365 | 294 |
+| Arabic | listened | 367 | 21443 | 21443 | 93 | 367 | 296 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
-| Ancient Greek | no-audio, phoneme | 692 | 11336 | 0 | 0 | 0 | 0 |
+| Ancient Greek | no-audio, phoneme | 692 | 11989 | 0 | 0 | 0 | 0 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Hebrew | listened | 325 | 2180 | 2180 | 236 | 325 | 208 |
+| Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
-| Russian | listened, no-audio | 43 | 1513 | 1513 | 48 | 36 | 26 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
 | Korean | listened | 9 | 395 | 395 | 21 | 9 | 1 |
@@ -22,7 +22,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Old Norse | no-listener | 4 | 164 | 0 | 0 | 0 | 0 |
 | Middle Egyptian | no-audio, no-listener | 58 | 42 | 0 | 0 | 0 | 0 |
 | Ugaritic | no-listener | 1 | 25 | 0 | 0 | 0 | 0 |
-| Prakrit | no-audio | 25 | 0 | 0 | 0 | 0 | 0 |
+| Prakrit | no-audio | 26 | 0 | 0 | 0 | 0 | 0 |
 | Luwian | no-audio | 4 | 0 | 0 | 0 | 0 | 0 |
 | Phoenician | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
 | Sumerian | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,8 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
 | Middle Persian (Pahlavi) | no-audio | 29 | 0 | 0 | 0 | 0 | 0 |
-| Pali | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
+| Pali | no-audio | 10 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Middle Babylonian) | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
 | Hittite | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Standard Babylonian) | no-audio | 17 | 0 | 0 | 0 | 0 | 0 |
+| Late Egyptian | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |

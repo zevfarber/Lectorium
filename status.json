@@ -102,7 +102,7 @@
 ]
 },
 "Prakrit": {
-"texts": 25,
+"texts": 26,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -182,7 +182,7 @@
 },
 "Ancient Greek": {
 "texts": 692,
-"clips": 11336,
+"clips": 11989,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 365,
-"clips": 21398,
-"checked": 21398,
+"texts": 367,
+"clips": 21443,
+"checked": 21443,
 "flagged": 93,
-"texts_done": 365,
-"texts_clean": 294,
+"texts_done": 367,
+"texts_clean": 296,
 "groups": [
 "listened"
 ]
@@ -292,7 +292,7 @@
 ]
 },
 "Pali": {
-"texts": 9,
+"texts": 10,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -304,14 +304,13 @@
 },
 "Russian": {
 "texts": 43,
-"clips": 1513,
-"checked": 1513,
-"flagged": 48,
-"texts_done": 36,
-"texts_clean": 26,
+"clips": 1826,
+"checked": 1826,
+"flagged": 49,
+"texts_done": 43,
+"texts_clean": 32,
 "groups": [
-"listened",
-"no-audio"
+"listened"
 ]
 },
 "Akkadian (Middle Babylonian)": {
@@ -338,6 +337,17 @@
 },
 "Akkadian (Standard Babylonian)": {
 "texts": 17,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Late Egyptian": {
+"texts": 2,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -3783,6 +3793,12 @@
 },
 {
 "id": "kalpasutra-025",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-026",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -11296,62 +11312,62 @@
 {
 "id": "iliad-051",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 46,
+"group": "phoneme"
 },
 {
 "id": "iliad-052",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 77,
+"group": "phoneme"
 },
 {
 "id": "iliad-053",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 48,
+"group": "phoneme"
 },
 {
 "id": "iliad-054",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "iliad-055",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 66,
+"group": "phoneme"
 },
 {
 "id": "iliad-056",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 88,
+"group": "phoneme"
 },
 {
 "id": "iliad-057",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 66,
+"group": "phoneme"
 },
 {
 "id": "iliad-058",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "phoneme"
 },
 {
 "id": "iliad-059",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 60,
+"group": "phoneme"
 },
 {
 "id": "iliad-060",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 95,
+"group": "phoneme"
 },
 {
 "id": "iliad-061",
@@ -17354,6 +17370,30 @@
 "done": true
 },
 {
+"id": "nights-365",
+"language": "Arabic",
+"clips": 21,
+"group": "listened",
+"checked": 21,
+"flagged": 0,
+"broken": 0,
+"worst": 0.065,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-366",
+"language": "Arabic",
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 0,
+"broken": 0,
+"worst": 0.062,
+"mean": 0.009,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -22202,6 +22242,12 @@
 "group": "no-audio"
 },
 {
+"id": "dhammapada-010",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "shiva-purana-001",
 "language": "Sanskrit",
 "clips": 49,
@@ -23842,14 +23888,26 @@
 {
 "id": "vasilisa-prekrasnaya-a",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 64,
+"group": "listened",
+"checked": 64,
+"flagged": 1,
+"broken": 0,
+"worst": 0.154,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "vasilisa-prekrasnaya-b",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 82,
+"group": "listened",
+"checked": 82,
+"flagged": 0,
+"broken": 0,
+"worst": 0.05,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "sestritsa-alenushka",
@@ -23914,8 +23972,14 @@
 {
 "id": "zimovye-zverey",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 55,
+"group": "listened",
+"checked": 55,
+"flagged": 0,
+"broken": 0,
+"worst": 0.111,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "kot-petukh-i-lisa",
@@ -23932,8 +23996,14 @@
 {
 "id": "volk-i-koza",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "listened",
+"checked": 25,
+"flagged": 0,
+"broken": 0,
+"worst": 0.059,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "snegurushka-i-lisa",
@@ -23974,8 +24044,14 @@
 {
 "id": "zhuravl-i-tsaplya",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 22,
+"group": "listened",
+"checked": 22,
+"flagged": 0,
+"broken": 0,
+"worst": 0.083,
+"mean": 0.018,
+"done": true
 },
 {
 "id": "kozma-skorobogatoy-a",
@@ -24100,14 +24176,26 @@
 {
 "id": "volk",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 9,
+"group": "listened",
+"checked": 9,
+"flagged": 0,
+"broken": 0,
+"worst": 0.036,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "volk-duren",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "listened",
+"checked": 56,
+"flagged": 0,
+"broken": 0,
+"worst": 0.047,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "svinya-i-volk",
@@ -24268,6 +24356,18 @@
 {
 "id": "sinuhe-07",
 "language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "two-brothers-01",
+"language": "Late Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "two-brothers-02",
+"language": "Late Egyptian",
 "clips": 0,
 "group": "no-audio"
 }

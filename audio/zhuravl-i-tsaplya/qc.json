@@ -1,0 +1,17 @@
+{
+ "story": "zhuravl-i-tsaplya",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 22,
+ "generated": "2026-12-13T09:42:12Z",
+ "status": "clean",
+ "rerolled": [
+  13
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

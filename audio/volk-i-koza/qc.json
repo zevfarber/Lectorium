@@ -1,0 +1,18 @@
+{
+ "story": "volk-i-koza",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 25,
+ "generated": "2026-12-13T09:39:43Z",
+ "status": "clean",
+ "rerolled": [
+  17,
+  24
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

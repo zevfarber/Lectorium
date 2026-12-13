@@ -28,7 +28,7 @@
 | kalpasutra-023 | Ṛṣabha’s two ages of ending and his nirvāṇa; the end of the Jinacaritra; the eleven gaṇadharas and the first elders | Jacobi pp. 76–77 | published |
 | kalpasutra-024 | The elders after Yaśobhadra: the short and the long reading of the list, and the first gaṇas and their branches | Jacobi pp. 78–80 | published |
 | kalpasutra-025 | The gaṇas and their branches and families: Uddeha, Cāraṇa, Uḍuvāḍiya, Vesavāḍiya, Māṇava and Koḍiya | Jacobi pp. 80–82 | published |
-| kalpasutra-026 |  | Jacobi pp. 82–83 | todo |
+| kalpasutra-026 | The last branches of the Koḍiya gaṇa, the line of elders to Śāṇḍilya, and the verses of homage to the elders down to Devarddhi | Jacobi pp. 82–85 | established |
 | kalpasutra-027 |  | Jacobi pp. 84–85 | todo |
 | kalpasutra-028 |  | Jacobi pp. 86–87 | todo |
 | kalpasutra-029 |  | Jacobi pp. 88–89 | todo |

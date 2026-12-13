@@ -64,3 +64,9 @@ note or a block field; nothing in the build uses them.
 - §4 therassa ṇaṃ ajja-Jasabhaddāo printed in the ablative where the chain pattern wants the genitive (§5 has Jasabhaddassa); no variant reported. Decided meanwhile: translated as the chain's genitive sense, the printed case named in the note (like 023's Sijjaṃbhava slip).
 
 - 2026-12-12 (draft 025) · Nasal before a stop in Prakrit names in `l`/`i`: 023–025 write the class nasal (Tuṅgiyāyana, Uḍumbarijjiyā, Nandijja, Campijjiyā, Bambhalijja), but 016's `i` has Jaṃbhiyagāma. Decided meanwhile: class nasal in `l`/`i` for names kept in Prakrit, Jacobi's ṃ in notes and lemmas; 016 left as published. Zev to confirm one rule.
+
+## 2026-12-13 · kalpasutra-026 (establish) — extent and the next part's pages
+§13 (the fourteen gāthās of homage) runs to p. 85 and closes the Sthavirāvalī, so 026 covers pp. 82–85. 027 is still
+listed as pp. 84–85; its establish packet will open at Sāmācārī §1 (p. 86) and, finding no section ending on p. 85,
+stop at the first section that ends after it. Decided meanwhile: left as is; the 027 establish firing should set its
+pages from where Sāmācārī actually starts (p. 86) and take the usual two pages.

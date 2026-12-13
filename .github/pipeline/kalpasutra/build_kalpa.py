@@ -64,7 +64,7 @@ for ui, u in enumerate(units):
             if wi == 0 and lidx > 0 and grp[0][2] != 'nl': die(f'unit {ui}: line break in draft where the source has none, at {core}')
             k += n
             # a punctuation-only token after the word (the verse's || ) belongs to it
-            while k < len(toks) and toks[k][0] == bi0 and re.fullmatch(r'[|.,;:]+', toks[k][1]):
+            while k < len(toks) and toks[k][0] == bi0 and re.fullmatch(r'[|.,;:—]+', toks[k][1]):
                 trail += ' ' + toks[k][1]; k += 1
             dev = K.to_dev(core)
             dtrail = K.dev_punct(trail).replace('। ॥', '॥').replace('। ।', '।').replace(' ', '') + ('-' if hy else '')

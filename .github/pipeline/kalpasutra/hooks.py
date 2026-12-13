@@ -58,7 +58,7 @@ def dev_of(core):
     return K.to_dev(core)
 
 
-IAST_OK = re.compile(r"^[a-zA-ZāīūṛṝḷṃṇṭḍṅñśṣĀĪŪṚṆṬḌŚṢ’‘\-\[\]().,;:|?!0-9 \n“”\"']+$")
+IAST_OK = re.compile(r"^[a-zA-ZāīūṛṝḷṃṇṭḍṅñśṣĀĪŪṚṆṬḌŚṢ’‘\-\[\]().,;:|?!0-9 \n“”\"'—]+$")
 
 
 # ---------------------------------------------------------------- established text
@@ -194,7 +194,7 @@ def words_of(t):
                 out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True,
                             'glue': raw.startswith('\u2060')})
                 continue
-            if re.fullmatch(r'[|.,;:?!\]]+', raw) and out:
+            if re.fullmatch(r'[|.,;:?!\]—]+', raw) and out:   # — : Jacobi's dash (Sām. §18), stands with the word before
                 out[-1]['raw'] += ' ' + raw
                 out[-1]['trail'] += ' ' + raw
                 continue

@@ -78,3 +78,11 @@ pages from where Sāmācārī actually starts (p. 86) and take the usual two pag
 - §10 Kāsava-gotteṇaṃ: `i` takes it with the nearest name (Vidyādharagopāla); the note says it may cover the first three, as 024 read §5.
 - Santiseṇiya, Seṇiya, Vairaseṇiya kept in Prakrit (Vairaseṇiya probably 024's Vajrasena; Seṇiya Senika or Śreṇika), as the 024 rule.
 - Known forms ajja-iṃdadinne / ajja-iṃdadinnassa (earlier part) give "Skt Indradatta" in the lemma; the units say Indradinna. Another part's entries, left untouched; worth a sweep.
+
+## 2026-12-13 · kalpasutra-027 (establish) — pages of the Sāmācārī parts, Jacobi's Roman numerals
+- The Sāmācārī (pp. 86–95) was spread over 027–032 starting at p. 84. Decided meanwhile: 027 = pp. 86–87 (§§1–18),
+  and the rest re-spread so each part has text: 028 pp. 88–89, 029 pp. 90–91, 030 p. 92, 031 p. 93, 032 pp. 94–95.
+  The establish packet takes any section running on past a part's last page whole, so the single-page parts may grow;
+  Zev may prefer fewer, longer parts (five parts for eight pages).
+- Jacobi groups the Sāmācārī's rules with Roman numerals after the section number ("(8.) I.", "(9.) II." … "(18.) VI.").
+  Decided meanwhile: dropped, like the verse numbers (024). If Zev wants them, they could go in the block's notes.

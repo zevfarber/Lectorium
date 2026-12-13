@@ -254,6 +254,9 @@ def assemble(p, units, gloss):
                 nw['q'] = w['q']
             if w.get('rubric'):
                 nw['rubric'] = True
+            for f in ('num', 'numNote'):
+                if w.get(f) not in (None, ''):
+                    nw[f] = w[f]
             words.append(nw)
         s = {'ln': u.get('ln'), 't': ' '.join(''.join(g['s'] for g in w['glyphs']) for w in words), 'words': words, 'l': u.get('l', '')}
         if u.get('p'):

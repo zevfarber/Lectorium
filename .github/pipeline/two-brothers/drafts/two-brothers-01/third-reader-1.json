@@ -1,0 +1,905 @@
+{
+ "decisions": [
+  {
+   "n": 1,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 1,
+     "signs": [
+      "G17",
+      "N35",
+      "X1",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2*3:4",
+     "rubric": true,
+     "_tr": "mntf"
+    }
+   ],
+   "why": "N35 on top; X1 below-left with Z7 tucked at its right (raised, under N35's right end), I9 at bottom; same block in 7/11/12/13 where the bracketed [Z7] at l.3 stands level beside X1; underlined"
+  },
+  {
+   "n": 2,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 1,
+     "signs": [
+      "T21",
+      "D36",
+      "Z1"
+     ],
+     "q": "0:1-2",
+     "_tr": "wꜥ",
+     "unsure": "the Z1 stroke after D36 is printed only as a faint dot in 1909; Moldenke 1898 transcription prints the full stroke"
+    }
+   ],
+   "why": "T21 over D36 followed by the (faintly printed) stroke Z1, as in the wꜥ just before and in the 1898 transcription"
+  },
+  {
+   "n": 3,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 1,
+     "signs": [
+      "G29",
+      "Z1",
+      "X1",
+      "X3",
+      "X4",
+      "Z2",
+      "A40"
+     ],
+     "q": "0-1-2:3-4:5-6",
+     "approx": [
+      "X3"
+     ],
+     "unsure": "after X1 an upright oval with a double cross-bar (Moldenke 1898 sign list: 'Pron. ta', among temple offerings; X3 nearest); then a long oblong loaf (X4, his det. of aqu/udennu/Batau) over three spaced strokes",
+     "_tr": "bꜣtꜣ"
+    }
+   ],
+   "why": "under X1 is an upright oval loaf crossed by a double band (X3), not the plain tall cone X2; X4 roll over Z2"
+  },
+  {
+   "n": 4,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 1,
+     "signs": [
+      "W11",
+      "D21",
+      "Z4",
+      "Y1"
+     ],
+     "q": "0:1-2:3",
+     "restored": true,
+     "unsure": "W11:D21 in brackets",
+     "_tr": "grg"
+    }
+   ],
+   "why": "g sign is the jar-stand (truncated cone with shaded inner wedge) = W11; spells grg; not T28"
+  },
+  {
+   "n": 5,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 1,
+     "signs": [
+      "W11",
+      "D21",
+      "Z4",
+      "Y1"
+     ],
+     "q": "0:1-2:3",
+     "restored": true,
+     "unsure": "Z4:Y1 in brackets at the start of the next row",
+     "_tr": "grg"
+    }
+   ],
+   "why": "same W11 jar-stand as in dispute 4"
+  },
+  {
+   "n": 6,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 2,
+     "signs": [
+      "W19",
+      "M17"
+     ],
+     "_tr": "mi"
+    }
+   ],
+   "why": "W19 + one M17; the next tall sign is S29 (folded cloth) which opens sḫrw, not a second reed"
+  },
+  {
+   "n": 7,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 2,
+     "signs": [
+      "G17",
+      "N35",
+      "X1",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2*3:4",
+     "unsure": "Z7 set right of N35",
+     "_tr": "mntf"
+    }
+   ],
+   "why": "same mntf block: N35 : X1*Z7 : I9"
+  },
+  {
+   "n": 8,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 2,
+     "signs": [
+      "V28",
+      "D58",
+      "S29",
+      "Z7",
+      "V6",
+      "Z2"
+     ],
+     "q": "0-1-2-3-4:5",
+     "unsure": "det a loop of cord crossed at the top (Moldenke 1898 sign list: cordage, det. of unkhu, hebesu), three strokes below",
+     "_tr": "ḥbsw"
+    }
+   ],
+   "why": "det is a single-line cord loop with ends crossing upward (V6), not a linen bag; three upright strokes in a row = Z2"
+  },
+  {
+   "n": 9,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 2,
+     "signs": [
+      "G17",
+      "Aa17",
+      "Z1"
+     ],
+     "_tr": "m-sꜣ"
+    }
+   ],
+   "why": "sꜣ sign is the lid form (broad top, narrower box below, knob on stalk) = Aa17"
+  },
+  {
+   "n": 10,
+   "choice": "new",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 2,
+     "signs": [
+      "M17",
+      "G1",
+      "Z7",
+      "X1",
+      "S39",
+      "F27",
+      "Z1"
+     ],
+     "q": "0-1-2:3-4-5-6",
+     "approx": [
+      "S39"
+     ],
+     "unsure": "type shows a straight staff topped by a crescent/fork enclosing a spiral, plain foot (no wꜣs fork); nearest standard sign S39 (ꜥwt crook)",
+     "versePoint": true,
+     "_tr": "ꜥwt"
+    }
+   ],
+   "why": "Z7 stands above X1 (so Z7 X1, as A); the staff has a crescent head with a spiral and no forked foot: crook S39, not wꜣs S40 (as B)"
+  },
+  {
+   "n": 11,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 3,
+     "signs": [
+      "G17",
+      "N35",
+      "X1",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2*3:4",
+     "restored": true,
+     "unsure": "the small curl right of N35 is in brackets",
+     "_tr": "mntf"
+    }
+   ],
+   "why": "N35 over X1 with bracketed [Z7] level at its right, I9 below"
+  },
+  {
+   "n": 12,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 3,
+     "signs": [
+      "G17",
+      "N35",
+      "X1",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2*3:4",
+     "unsure": "G17 at row end, rest next row",
+     "_tr": "mntf"
+    }
+   ],
+   "why": "same mntf block as dispute 1"
+  },
+  {
+   "n": 13,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 3,
+     "signs": [
+      "G17",
+      "N35",
+      "X1",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2*3:4",
+     "restored": true,
+     "unsure": "G17 at row end; I9 partly in brackets",
+     "_tr": "mntf"
+    }
+   ],
+   "why": "N35 over X1*Z7, bracketed [I9] below"
+  },
+  {
+   "n": 14,
+   "choice": "A",
+   "words": [
+    {
+     "page": 1,
+     "plate": "I",
+     "line": 3,
+     "signs": [
+      "F13",
+      "Q3",
+      "Z7",
+      "X1",
+      "Z9",
+      "A2"
+     ],
+     "q": "0:1*2-3:4-5",
+     "unsure": "first sign a V-shape with a knob at the base (F13 horns?); det seated man hand to mouth",
+     "_tr": "wpwt?",
+     "versePoint": true
+    }
+   ],
+   "why": "F13 over Q3 and Z7 side by side; X1 over Z9; then A2"
+  },
+  {
+   "n": 15,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 4,
+     "signs": [
+      "Aa28",
+      "D46",
+      "W24",
+      "Z7",
+      "Y1",
+      "I9"
+     ],
+     "q": "0-1:2*3-4:5",
+     "unsure": "Aa28 a tall narrow upright with a small notch at left",
+     "_tr": "qdnw.f (Moldenke qedenu)"
+    }
+   ],
+   "why": "Aa28; D46 spans over W24 (left) and Z7 (right, under D46's end); then Y1 over I9 — A's order, q corrected"
+  },
+  {
+   "n": 16,
+   "choice": "B",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 4,
+     "signs": [
+      "M36",
+      "D21",
+      "I9"
+     ],
+     "q": "0:1*2",
+     "_tr": "r-ḏr.f"
+    }
+   ],
+   "why": "M36 sits on top, D21 and I9 side by side beneath it"
+  },
+  {
+   "n": 17,
+   "choice": "B",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 4,
+     "signs": [
+      "O4",
+      "D21",
+      "Z7",
+      "N5",
+      "Z1"
+     ],
+     "q": "0-1:2*3-4",
+     "rubric": true,
+     "unsure": "a dashed vertical follows: taken as Moldenke's papyrus line-division mark, not coded",
+     "versePoint": true,
+     "_tr": "hrw"
+    }
+   ],
+   "why": "O4, then D21 spanning over Z7 and N5, then Z1; underlined; dashed verse-mark follows"
+  },
+  {
+   "n": 18,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 4,
+     "signs": [
+      "Aa17",
+      "Z1"
+     ],
+     "rubric": true,
+     "_tr": "(ḥr-)sꜣ"
+    }
+   ],
+   "why": "lid sign Aa17 + Z1; only two M22 stand at the row end and they belong with the N35 N35 opening the next row (nn) — A's extra 'M22 M22' word is a duplicate"
+  },
+  {
+   "n": 19,
+   "choice": "A",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 5,
+     "signs": [
+      "G17",
+      "Aa17",
+      "Z1"
+     ],
+     "restored": true,
+     "_tr": "m-sꜣ"
+    }
+   ],
+   "why": "same Aa17 lid sign, owl bracketed"
+  },
+  {
+   "n": 20,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 5,
+     "signs": [
+      "M17",
+      "G1",
+      "Z7",
+      "X1",
+      "S39",
+      "F27",
+      "Z1"
+     ],
+     "q": "0-1-2:3-4-5-6",
+     "approx": [
+      "S39"
+     ],
+     "unsure": "type shows a straight staff topped by a crescent/fork enclosing a spiral, plain foot (no wꜣs fork); nearest standard sign S39 (ꜥwt crook)",
+     "versePoint": true,
+     "_tr": "ꜥwt"
+    }
+   ],
+   "why": "as dispute 10: Z7 over X1, crescent-and-spiral crook S39"
+  },
+  {
+   "n": 21,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 5,
+     "signs": [
+      "O1",
+      "Z1"
+     ],
+     "_tr": "pr"
+    },
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 5,
+     "signs": [
+      "D21",
+      "X1",
+      "N35",
+      "W24",
+      "Z7",
+      "G41",
+      "Y1A"
+     ],
+     "q": "0-1:2:3-4-5-6",
+     "approx": [
+      "G41"
+     ],
+     "unsure": "bird alighting with raised wings, head down, set beside a ladder-like post with a crooked top (one type block, same in the 1898 glossary 'er tennu'); nearest G41",
+     "versePoint": true,
+     "_tr": "r-tnw"
+    }
+   ],
+   "why": "D21 is set under O1+Z1 but belongs to r-tnw (Moldenke 1898 glossary 'er tennu: each 5'; pr is O1 Z1 in l.1); bird is alighting with raised wings (G41 nearest) beside a perch; vertical papyrus roll with tie = Y1A"
+  },
+  {
+   "n": 22,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "S29",
+      "X1",
+      "Z4",
+      "M21",
+      "G17",
+      "Z7",
+      "M2"
+     ],
+     "q": "0-1:2-3-4-5:6",
+     "restored": true,
+     "approx": [
+      "M21"
+     ],
+     "unsure": "sign after X1/Z4 is a diagonal stick crossed by four short bars (hieratic-style sm-plant); no roots shown; nearest M21",
+     "versePoint": true,
+     "_tr": "smw (Moldenke stimu)"
+    },
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "V30"
+     ],
+     "_tr": "nb"
+    },
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "N35"
+     ],
+     "_tr": "n"
+    }
+   ],
+   "why": "diagonal stalk with four crossbars (hieratic sm, M21 nearest; not F37 backbone); det is a three-stemmed plant with small umbels, no base = M2 (Moldenke's 'un' plant, det. of stimu); the dashed line after it is the verse-mark, not Z1; V30 nb and N35 n are separate words"
+  },
+  {
+   "n": 23,
+   "choice": "new",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "G17",
+      "M3",
+      "X1",
+      "D54"
+     ],
+     "q": "0-1:2*3",
+     "_tr": "m-ḫt"
+    },
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "F18",
+      "D36",
+      "Z7",
+      "Y1",
+      "A24",
+      "A1",
+      "Z2"
+     ],
+     "q": "0:1-2:3-4-5:6",
+     "restored": true,
+     "approx": [
+      "F18"
+     ],
+     "unsure": "first sign is a flat ellipse with two horn-like curves rising from its ends; Moldenke reads it bḥ (glossary behâu, pl. *6); no matching standard sign, F18 (tusk, bḥ) used",
+     "_tr": "bḥꜣw (Moldenke behâu)"
+    }
+   ],
+   "why": "m-ḫt is one word (Moldenke glossary 'em khet: 6'); horned-ellipse sign read bḥ by Moldenke, F18 nearest (marked approx); A1 has three upright strokes = Z2"
+  },
+  {
+   "n": 24,
+   "choice": "A",
+   "words": [
+    {
+     "page": 2,
+     "plate": "I",
+     "line": 6,
+     "signs": [
+      "G17",
+      "D53",
+      "Y1"
+     ],
+     "q": "0-1:2",
+     "_tr": "m-bꜣḥ"
+    }
+   ],
+   "why": "horizontal shaft with hooked tip and double loop at the end = phallus D53, not a tusk"
+  },
+  {
+   "n": 25,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 7,
+     "signs": [
+      "Z11",
+      "G17",
+      "Z7",
+      "A2"
+     ],
+     "restored": true,
+     "unsure": "G17 in brackets; Z11 printed as a tall upright plank crossed by a bar",
+     "_tr": "ꜥm",
+     "versePoint": true
+    }
+   ],
+   "why": "tall plank crossed by a horizontal bar = Z11 (Moldenke reads âmu, so the sign supplies â/i, as Z11 im does)"
+  },
+  {
+   "n": 26,
+   "choice": "new",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 7,
+     "signs": [
+      "S29",
+      "M36",
+      "D21",
+      "A55",
+      "X1",
+      "Z7"
+     ],
+     "q": "0-1:2-3:4-5",
+     "restored": true,
+     "approx": [
+      "A55"
+     ],
+     "unsure": "type shows the lion-legged bed alone, no figure lying on it; nearest A55",
+     "versePoint": true,
+     "_tr": "sḏr"
+    }
+   ],
+   "why": "bed sign (lion bed, no mummy) — A55 nearest, not headrest Q4; the word lies inside the bracket that opens at mtw.f and closes after the following m, so restored"
+  },
+  {
+   "n": 27,
+   "choice": "new",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 7,
+     "signs": [
+      "G17",
+      "M17",
+      "A2",
+      "Z4",
+      "D21",
+      "Z1",
+      "G20",
+      "Z7"
+     ],
+     "q": "0-1-2-3:4:5-6-7",
+     "restored": true,
+     "_tr": "m-irm"
+    }
+   ],
+   "why": "owl (unbracketed) + [M17 A2, Z4 over D21 over Z1, owl-with-arm G20, Z7]; Z4 is on top of D21; one word as Moldenke's 'em airumau: together with *7' (like m-ḫt, m-sꜣ); the bird is the single G20 ligature, not G17+U1. A's separate m (Aidx 147) is absorbed here"
+  },
+  {
+   "n": 28,
+   "choice": "new",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 7,
+     "signs": [
+      "N35",
+      "G1",
+      "M17",
+      "M17",
+      "Z2",
+      "I9"
+     ],
+     "q": "0:1-2-3-4:5",
+     "_tr": "nꜣy.f"
+    },
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 7,
+     "signs": [
+      "M17",
+      "G1",
+      "Z7",
+      "S39",
+      "F27"
+     ],
+     "approx": [
+      "S39"
+     ],
+     "unsure": "type shows a straight staff topped by a crescent/fork enclosing a spiral, plain foot (no wꜣs fork); nearest standard sign S39 (ꜥwt crook)",
+     "versePoint": true,
+     "_tr": "ꜥwt"
+    },
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 8,
+     "signs": [
+      "G17",
+      "Y5",
+      "N35",
+      "X1",
+      "N5"
+     ],
+     "q": "0-1:2:3*4",
+     "restored": true,
+     "_tr": "m-mnt"
+    }
+   ],
+   "why": "nꜣy.f as both; ꜥwt with the crook S39 (no X1 here); after numeral 8, bracketed [owl, Y5 over N35 over X1*N5] = m-mnt, one word (Moldenke 'em ment: daily *8')"
+  },
+  {
+   "n": 29,
+   "choice": "B",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 8,
+     "signs": [
+      "T3",
+      "I10",
+      "N5"
+     ],
+     "q": "0-1:2",
+     "rubric": true,
+     "_tr": "ḥḏ"
+    }
+   ],
+   "why": "T3, then the cobra I10 whose head overhangs the small N5 tucked beneath it"
+  },
+  {
+   "n": 30,
+   "choice": "new",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 8,
+     "signs": [
+      "O4",
+      "D21",
+      "Z7",
+      "N5",
+      "Z1"
+     ],
+     "q": "0-1:2*3-4",
+     "rubric": true,
+     "versePoint": true,
+     "_tr": "hrw"
+    }
+   ],
+   "why": "O4, D21 spanning over Z7 and N5, Z1; underlined; dashed verse-mark follows"
+  },
+  {
+   "n": 31,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 8,
+     "signs": [
+      "M17",
+      "G43",
+      "Z2"
+     ],
+     "q": "0-1:2",
+     "_tr": "iw.w"
+    }
+   ],
+   "why": "G43 with three upright strokes in a row beneath = Z2"
+  },
+  {
+   "n": 32,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 8,
+     "signs": [
+      "G17",
+      "D53",
+      "Y1"
+     ],
+     "q": "0-1:2",
+     "_tr": "m-bꜣḥ"
+    }
+   ],
+   "why": "same D53 sign over Y1 as dispute 24"
+  },
+  {
+   "n": 33,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 9,
+     "signs": [
+      "N35",
+      "G1",
+      "M17",
+      "M17",
+      "Z2",
+      "I9"
+     ],
+     "q": "0:1-2-3-4:5",
+     "restored": true,
+     "unsure": "both reeds and the strokes over I9 in brackets",
+     "_tr": "nꜣy.f"
+    }
+   ],
+   "why": "bracketed [|||] three upright strokes over I9 = Z2"
+  },
+  {
+   "n": 34,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 9,
+     "signs": [
+      "Z11",
+      "G17",
+      "Z7",
+      "A2"
+     ],
+     "_tr": "ꜥm.w",
+     "versePoint": true
+    }
+   ],
+   "why": "same Z11 plank-cross as dispute 25"
+  },
+  {
+   "n": 35,
+   "choice": "A",
+   "words": [
+    {
+     "page": 3,
+     "plate": "I",
+     "line": 9,
+     "signs": [
+      "G17",
+      "Aa17",
+      "Z1"
+     ],
+     "_tr": "m-sꜣ"
+    }
+   ],
+   "why": "same Aa17 lid sign"
+  }
+ ],
+ "metadata": [
+  {
+   "Aidx": 2,
+   "page": 1,
+   "line": 1,
+   "plate": "I",
+   "rubric": true,
+   "restored": false,
+   "why": "Moldenke's underline runs under ir mntf and continues (broken) under the D21 of ḫr.tw; 1898 transcription underlines through ḫr.tw"
+  },
+  {
+   "Aidx": 147,
+   "page": 3,
+   "line": 7,
+   "plate": "I",
+   "rubric": false,
+   "restored": false,
+   "drop": true,
+   "why": "this is the unbracketed owl before [irm]; it is absorbed into the word m-irm of dispute 27 (B's 147 is a different word: the m of m-mnt, settled in dispute 28)"
+  },
+  {
+   "Aidx": 161,
+   "page": 3,
+   "line": 8,
+   "plate": "I",
+   "rubric": false,
+   "restored": true,
+   "why": "inside the bracket that opens before iw.f (end of row 6) and closes after ꜥqw (row 7)"
+  },
+  {
+   "Aidx": 162,
+   "page": 3,
+   "line": 8,
+   "plate": "I",
+   "rubric": false,
+   "restored": true,
+   "why": "same bracket as di.t"
+  }
+ ]
+}

@@ -166,3 +166,16 @@ Shown on Home under the text, no points, badges, streaks or leaderboards:
 1. Words from today (no new content needed; uses taps already available).
 2. Previously, starting with one work (the Iliad) to prove the recap pipeline.
 3. Level and milestones.
+
+## Zev's answers (Dec 13, 2026)
+1. Names "Previously" and "Words from today": fine for now.
+2. Reviews are off by default (no separate "Neither" choice); each text can switch on either or both.
+3. Recaps written ahead of time in the pipeline.
+4. One optional question before reading.
+5. Milestones: yes, in Learning mode only.
+6. No sample reading ("learn as you go"): everyone starts at the same level; the app adjusts from taps.
+
+Built Dec 13: the two switches in the Learning-mode desk panel, "Words from today" (from the
+reader's own taps that day, with "One line to try" from an English peek; opens on "Done for today"
+or when a part is finished), and milestones on Home ("✓ Book 1 finished"). "Previously" waits on
+the recaps; next step is writing them for one work (the Iliad) in the pipeline.

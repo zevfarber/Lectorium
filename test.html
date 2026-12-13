@@ -201,6 +201,10 @@
   /* Middle Persian: word images of the 1872 print above each unit's reading */
   .printline { direction: rtl; text-align: right; margin: 2px 0 6px; line-height: 0; }
   .printline img { height: 2.6em; width: auto; margin: 0 .28em .2em; vertical-align: middle; }
+  .scanfig { margin: 8px 0 10px; text-align: center; }
+  .w.hn { color: #7b4a96; text-decoration: underline dotted rgba(123,74,150,.5); text-underline-offset: 4px; }
+  .scanfig img { max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.15); background: #fff; }
+  .scanfig figcaption { font-size: .82em; opacity: .75; margin-top: 4px; font-style: italic; }
   .sent.rtlsent .translit { direction: ltr; text-align: left; }
   .sent.rtlsent .en, .sent.rtlsent .note, .sent.rtlsent .lit { direction: ltr; text-align: left; }
   /* the line-number / night marker belongs on the right in an RTL line */
@@ -423,6 +427,13 @@
   body[data-font="old-babylonian"] #popW {
     font-family: 'SantakkuM', 'Santakku', 'Noto Sans Cuneiform', serif;
   }
+  /* Hittite (2026-12-08): Old Babylonian cursive forms, the script the Hittite scribes took over */
+  body[data-font="hittite"] .gl, body[data-font="hittite"] .qgl,
+  body[data-font="hittite"] .tOrig, body[data-font="hittite"] .pdgl,
+  body[data-font="hittite"] .signGl, body[data-font="hittite"] .cgl,
+  body[data-font="hittite"] #popW {
+    font-family: 'Santakku', 'SantakkuM', 'Noto Sans Cuneiform', serif;
+  }
 
   .tr { font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .72rem; color: var(--muted); letter-spacing: .02em; }
   /* sounded-signs mode: a logogram showing its in-language value instead of its citation label */
@@ -469,6 +480,24 @@
   .stack.comp .gl { opacity: .78; }
   /* determinative — an unpronounced classifier: tinted glyph, a "det" tag instead of letters */
   .stack.det .gl { color: #6b4a9e; }
+  /* Hittite (2026-12-08): word-signs borrowed from Sumerian and Akkadian, each with its own colour, and the
+     determinative's own name shown small and raised above the line, as Hittitologists write it (ᴸᵁ́, ᵁᴿᵁ). */
+  .stack.lg-sum .gl { color: #9c3d1c; }
+  .stack.lg-sum .tr { color: #9c3d1c; font-style: normal; letter-spacing: .02em; }
+  .stack.lg-akk .gl { color: #1f5f8b; }
+  .stack.lg-akk .tr { color: #1f5f8b; font-style: italic; letter-spacing: .02em; }
+  .stack.rest .gl { opacity: .38; }   /* a sign broken off the tablet, restored by the editor */
+  .stack.det .tr.dettr { color: #7d5fae; font-size: .62rem; vertical-align: super; line-height: 1; letter-spacing: .04em; }
+  .lgLegend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: system-ui, 'Noto Sans', sans-serif; font-size: .78rem;
+              color: var(--muted); margin: 2px 0 12px; padding: 6px 10px; border: 1px solid var(--line, #e4ddd0); border-radius: 8px; }
+  .lgLegend b { font-weight: 600; }
+  .lgLegend .lgSum { color: #9c3d1c; } .lgLegend .lgAkk { color: #1f5f8b; font-style: italic; } .lgLegend .lgDet { color: #7d5fae; }
+  .pxr { margin-top: 8px; padding-top: 6px; border-top: 1px dotted var(--line, #d8d0c0); font-size: .86rem; }
+  .pxrow { display: block; margin: 3px 0; }
+  .pxk { font-weight: 600; } .pxk.sum { color: #9c3d1c; } .pxk.akk { color: #1f5f8b; font-style: italic; }
+  .pxlink { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+  .smGrid.smWide { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .smCell.csum .cgl { color: #9c3d1c; } .smCell.cakk .cgl { color: #1f5f8b; }
   .detmk { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .56rem; color: #7d5fae; text-transform: lowercase;
            border: 1px dotted #b7a3d6; border-radius: 3px; padding: 0 3px; line-height: 1.3; letter-spacing: .04em; }
   body.hidetr .detmk { display: none; }
@@ -492,6 +521,8 @@
   .word.wordread { flex-direction: column; align-items: center; gap: 2px; }
   .glyphrow { display: inline-flex; align-items: flex-end; gap: 3px; white-space: nowrap; }
   .word.quad.wordread .glyphrow { align-items: flex-start; gap: 3px 12px; }
+  .pwHead { display: block; }
+  .pnum { margin-top: 6px; font-size: .85rem; line-height: 1.35; }
   .wordsay { font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .95rem; color: var(--ink); letter-spacing: .01em; margin-top: 1px; }
   body.hidetr .wordsay { display: none; }
   /* word popup: morpheme breakdown + classifier notes */
@@ -694,6 +725,24 @@
   .pvEar { margin-top:0; color: var(--muted); }
   .pvEnd .pvMsg { margin-top:8px; min-height:1.2em; }
   .pvEnd .pvBtn { margin-top:12px; font:inherit; font-weight:600; padding:9px 16px; min-height:44px; border-radius:4px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
+  /* Read aloud (2026-12-12): the whole text read through, sentence after sentence */
+  .raBar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: -4px 0 16px;
+    font-family: system-ui, -apple-system, 'Noto Sans', sans-serif; font-size: .85rem; color: var(--muted); }
+  .raBar button { font-size: .85rem; }
+  .raBar .rdMain { font-weight: 600; }
+  .raBar .rdOpt { display: none; }
+  .raBar .rdWhere { display: none; }
+  .raBar label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; user-select: none; }
+  .raBar.on { position: fixed; left: 12px; right: 12px; bottom: 14px; z-index: 30; margin: 0 auto;
+    width: max-content; max-width: calc(100vw - 24px); box-sizing: border-box; justify-content: center;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 22px; padding: 7px 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.14); }
+  .raBar.on .rdOpt, .raBar.on .rdWhere { display: inline-flex; }
+  .raBar.on .rdHint { display: none; }
+  body.rdActive main { padding-bottom: 90px; }
+  .sent.reading { background: var(--focus-bg); box-shadow: inset 3px 0 0 var(--accent), 0 0 0 1px var(--border); }
+  body.rdFollowEN .sent.reading .en { display: block; }
+  .sent.reading .en { color: var(--ink); }
   .audioBadge { display:inline-block; font-family: system-ui, sans-serif; font-size:.6rem; font-weight:600; color: var(--muted); border:1px solid var(--border); border-radius:999px; padding:1px 7px; vertical-align: middle; }
   .draftBadge { display: inline-block; font-family: system-ui, 'Noto Sans', sans-serif; font-size: .6rem; font-weight: 600;
     text-transform: uppercase; letter-spacing: .08em; color: #8a5300; background: #fbe6c0;
@@ -754,6 +803,25 @@
   body.learningMode .modeSw button:not(.active):hover { background: rgba(255,255,255,.14); }
   body.learningMode .modeSw .mTxt small { color: rgba(242,247,244,.75); }
   body.learningMode #rdStrip { background: var(--panel); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 10px; padding: 12px 16px 14px; margin: 4px 0 22px; font-size: .88rem; }
+  .rdRv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--border); }
+  .rdRvLbl { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-right: 2px; }
+  .rdChip { font: inherit; font-size: .78rem; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
+  .rdChip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .rdRvNote { margin-top: 6px; font-size: .8rem; color: var(--muted); }
+  .wftBox { font-family: system-ui, 'Noto Sans', sans-serif; }
+  .wftW { display: block; width: 100%; text-align: left; padding: 9px 12px; margin: 0 0 7px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); cursor: pointer; font: inherit; }
+  .wftTop { display: flex; align-items: baseline; gap: 10px; }
+  .wftTop b { font-family: Georgia, 'Noto Serif', serif; font-size: 1.15rem; font-weight: 600; }
+  .wftM { display: none; color: var(--accent); font-size: .88rem; }
+  .wftTap { margin-left: auto; font-size: .72rem; color: var(--muted); }
+  .wftW.open .wftM { display: inline; } .wftW.open .wftTap { display: none; }
+  .wftCtx { display: block; margin-top: 3px; font-family: Georgia, 'Noto Serif', serif; font-size: .88rem; color: var(--muted); }
+  .wftCtx mark { background: var(--accent-soft); color: var(--ink); padding: 0 2px; border-radius: 3px; }
+  .wftTryBox { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .wftTryBox h4 { margin: 0 0 4px; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+  .wftTryHint { font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
+  .wftTryLine { font-family: Georgia, 'Noto Serif', serif; font-size: 1.05rem; margin-bottom: 10px; }
+  .wftLn { font-family: system-ui, sans-serif; font-size: .75rem; color: var(--muted); }
   .rdDeskLbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
   body.learningMode .rdBar { height: 6px; border-radius: 3px; }
   body.learningMode .rdOffer { border-left-width: 0; padding: 0; background: transparent; margin-top: 8px; }
@@ -775,6 +843,7 @@
   .hcTextTop { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; }
   .hcTextTop span { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
   .hcAdd { margin-top: 12px; }
+  .hcMile { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--accent); margin: 2px 0; }
   .rdPick { padding: 8px 10px; border: 1px solid var(--accent); border-radius: 8px; background: var(--panel); }
   .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
   .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
@@ -823,6 +892,14 @@
   <h1 class="storyTitle" id="stTitle"></h1>
   <div class="storySub" id="stSub"></div>
   <div class="storyLangLine" id="stLang" style="display:none"></div>
+  <div class="raBar" id="raBar" style="display:none" role="group" aria-label="Read aloud">
+    <button type="button" class="rdMain" id="rdMain" title="Hear the whole text read aloud in the original, one sentence after another, each word lit as it is spoken">🔊 Read aloud</button>
+    <button type="button" class="rdOpt" id="rdStop" title="Stop reading aloud">⏹ Stop</button>
+    <span class="rdHint" id="rdHint">the whole text, in the original, with each word lit as it is spoken</span>
+    <label class="rdOpt" title="Show the English of each sentence as it is read"><input type="checkbox" id="rdEN"> English</label>
+    <label class="rdOpt" title="Read more slowly"><input type="checkbox" id="rdSlow"> Slower</label>
+    <span class="rdWhere" id="rdWhere"></span>
+  </div>
   <div class="rdStrip" id="rdStrip" style="display:none"></div>
   <div class="scanLegend" id="scanLegend" style="display:none"><span class="lg" data-q="L"><span class="sylm"></span></span>long · <span class="lg" data-q="S"><span class="sylm"></span></span>short · <span class="lg" data-q="X"><span class="sylm"></span></span>last syllable, long or short · <span class="lgf"></span>foot · <span class="scaes"></span>main pause</div>
   <div class="draftBar" id="stDraft" style="display:none"></div>
@@ -846,12 +923,13 @@
     <dl class="how">
       <dt>English</dt><dd>In the top bar. Shows the English beside the original. You can choose the <b>natural</b> or the <b>literal</b> translation.</dd>
       <dt>Any word</dt><dd>Tap it for its meaning and pronunciation.</dd>
+      <dt>🔊 Read aloud</dt><dd>Under the title. Reads the whole text in the original, sentence after sentence, each word lit as it is spoken, and keeps your place on the screen. Tick <b>English</b> to see each sentence's English as it is read. It starts from the sentence you have selected.</dd>
       <dt>🔊 Listen</dt><dd>Hear the sentence in its original language. Tap again to pause, and again to resume.</dd>
       <dt>🐢 Slow</dt><dd>Plays the sentence slowly. <b>🐇 Regular</b> takes you back to normal speed.</dd>
       <dt>✍️ Try</dt><dd>Write your own translation, typed or dictated (🎤). <b>⇄ Compare</b> sets it beside ours. <b>✓ Check</b> asks the tutor to read it for meaning, and <b>why?</b> explains each point the tutor raises.</dd>
       <dt>🎓 Ask</dt><dd>Ask the tutor a question about that sentence.</dd>
     </dl>
-    <p class="howKeys">Keyboard: <kbd>↑</kbd>/<kbd>↓</kbd> move · <kbd>E</kbd> English · <kbd>L</kbd> listen · <kbd>S</kbd> slow · <kbd>N</kbd> note · <kbd>T</kbd> try · <kbd>A</kbd> ask · <kbd>Esc</kbd> stop.</p>
+    <p class="howKeys">Keyboard: <kbd>↑</kbd>/<kbd>↓</kbd> move · <kbd>E</kbd> English · <kbd>L</kbd> listen · <kbd>R</kbd> read aloud · <kbd>S</kbd> slow · <kbd>N</kbd> note · <kbd>T</kbd> try · <kbd>A</kbd> ask · <kbd>Esc</kbd> stop.</p>
     </div>
   </details>
   <div id="tutorSetup">
@@ -1042,6 +1120,16 @@
     <div class="glOthers" id="glOthers"></div>
   </div>
 </div>
+<div id="wftModal" class="signModal">
+  <div class="smBox wftBox">
+    <button class="pclose" onclick="closeWft()">✕</button>
+    <h3 class="smTitle">Words from today</h3>
+    <div class="smSub" id="wftSub"></div>
+    <div id="wftList"></div>
+    <div id="wftTryBox" class="wftTryBox"><h4>One line to try</h4><div class="wftTryHint">You opened the English for this line. Would you like to try it yourself?</div><div id="wftTryLine" class="wftTryLine"></div><button type="button" id="wftTry" class="fixSend">✍ Try it</button></div>
+    <div class="fixBtns"><button type="button" class="fixCopy" onclick="closeWft()">Done</button></div>
+  </div>
+</div>
 <div id="feedbackModal" class="signModal">
   <div class="smBox">
     <button class="pclose" onclick="closeFeedback()">✕</button>
@@ -1199,12 +1287,15 @@ let plainMode = false;
 try { plainMode = localStorage.getItem('plainLetters') === '1'; } catch(e) {}
 /* three-state glyph scripts (Luwian etc.): sounded-signs mode — logograms show their value, not their label */
 let valMode = false;
+let hitMode = false;   // Hittite stories: words with word-signs spelled as the Hittite word (w.hitRead)
+try { hitMode = localStorage.getItem('hitMode') === '1'; } catch(e) {}
 try { valMode = localStorage.getItem('valMode') === '1'; } catch(e) {}
 /* Akkadian cuneiform: sign-names mode — each glyph shows WHICH sign it is (DU, U₂, ŠÀ), as distinct
    from the transliteration (what value it has in this word: du, u₂, A.ŠÀ). 2026-10-11. */
 let nameMode = false;
 try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {}
 function signLabel(g){
+  if ((g.role || '') === 'num' && g.tr) return g.tr;   // a number sign is labelled with the number it writes (𒐉 → 4)
   const e = (signGlossaryFor(story) || {})[g.sign];
   return (e && e.label) || g.sign || '';
 }
@@ -4440,6 +4531,549 @@ const SIGN_GLOSSARIES = {
    "dun"
   ],
   "label": "DUN"
+ },
+ "DAG": {
+  "glyph": "𒁖",
+  "name": "ták, dag",
+  "type": "syllabogram",
+  "sound": "ták",
+  "determines": null,
+  "values": [
+   "Hittite: ták — in ták-ku “if”, the word that opens every Hittite law",
+   "dag, tak₄"
+  ],
+  "label": "DAG"
+ },
+ "ASH": {
+  "glyph": "𒀸",
+  "name": "aš — one",
+  "type": "syllabogram",
+  "sound": "aš",
+  "determines": null,
+  "values": [
+   "Hittite: aš (na-aš-ma “or”; -aš ending)",
+   "diš/aš — the number one, written lying down"
+  ],
+  "label": "AŠ"
+ },
+ "KAxUD": {
+  "glyph": "𒆉",
+  "name": "tooth (zú)",
+  "type": "logogram",
+  "sound": "zú",
+  "determines": null,
+  "values": [
+   "ZU₉ / ZÚ — “tooth”: KA “mouth” with UD inside",
+   "Hittite Laws: ZU₉-ŠU “his tooth” (§7–8)"
+  ],
+  "label": "KA×UD"
+ },
+ "IGIDIB": {
+  "glyph": "𒅇",
+  "name": "good (sig₅ / damqum)",
+  "type": "logogram",
+  "sound": "SIG₅",
+  "determines": null,
+  "values": [
+   "SIG₅ — “good, well”, Akkadian damqum: in Hittite SIG₅-attari “he gets well” (Laws §10)"
+  ],
+  "label": "IGI.DIB"
+ },
+ "KAxKAK": {
+  "glyph": "𒅯",
+  "name": "nose (kir₄)",
+  "type": "logogram",
+  "sound": "KIR₄",
+  "determines": null,
+  "values": [
+   "KIR₄ — “nose”: KA “mouth” with KAK inside",
+   "Hittite Laws: KIR₄-šet “his nose” (§13–14)"
+  ],
+  "label": "KA×KAK"
+ },
+ "UH": {
+  "glyph": "𒌔",
+  "name": "uḫ — syllable",
+  "type": "syllabogram",
+  "sound": "uḫ",
+  "determines": null,
+  "values": [
+   "uḫ (Hittite an-tu-uḫ-ša-aš “person”)"
+  ],
+  "label": "UḪ"
+ },
+ "KUN": {
+  "glyph": "𒆲",
+  "name": "tail (kun)",
+  "type": "logogram",
+  "sound": "KUN",
+  "determines": null,
+  "values": [
+   "KUN — “tail”: Hittite Laws §43, KUN GU₄ “the ox’s tail”"
+  ],
+  "label": "KUN"
+ },
+ "SEVEN": {
+  "glyph": "𒐌",
+  "name": "7 — seven wedges",
+  "type": "numeral",
+  "sound": "7",
+  "values": [
+   "7 — 7 ūmī “seven days” (Adapa, EA 356 line 6)"
+  ],
+  "label": "7"
+ },
+ "ASH2": {
+  "glyph": "𒀾",
+  "name": "aš₂ — ÁŠ",
+  "type": "syllabogram",
+  "sound": "aš",
+  "determines": null,
+  "values": [
+   "aš₂ — in aš₂-ku-nu-ka “(that) I gave you” and šu-bi-la-aš₂-šu “bring him!” (Adapa, EA 356 lines 33, 36)"
+  ],
+  "label": "ÁŠ"
+ },
+ "SIK2": {
+  "glyph": "𒋠",
+  "name": "wool (síg)",
+  "type": "logogram",
+  "sound": "SÍG",
+  "determines": null,
+  "values": [
+   "SÍG — “wool”: Hittite Laws UDU.SÍG.MUNUS “ewe” (§59)"
+  ],
+  "label": "SÍG"
+ },
+ "LAL3": {
+  "glyph": "𒇳",
+  "name": "làl; honey",
+  "type": "logogram",
+  "sound": "làl",
+  "determines": null,
+  "values": [
+   "làl",
+   "LÀL — “honey” (NIM.LÀL “bee”)"
+  ],
+  "label": "LÀL"
+ },
+ "MUL": {
+  "glyph": "𒀯",
+  "name": "mul; star",
+  "type": "logogram",
+  "sound": "mul",
+  "determines": null,
+  "values": [
+   "mul",
+   "MUL — “star”"
+  ],
+  "label": "MUL"
+ },
+ "ARAH": {
+  "glyph": "𒂓",
+  "name": "araḫ; storage pit, granary",
+  "type": "logogram",
+  "sound": "araḫ",
+  "determines": null,
+  "values": [
+   "araḫ",
+   "ARAḪ — “storage pit, granary” (also read ÉSAG)"
+  ],
+  "label": "ARAḪ"
+ },
+ "URUDA": {
+  "glyph": "𒍏",
+  "name": "urudu; copper",
+  "type": "determinative",
+  "sound": "urudu",
+  "determines": "copper and metal objects",
+  "values": [
+   "urudu",
+   "URUDU — “copper”"
+  ],
+  "label": "URUDU"
+ },
+ "PAP": {
+  "glyph": "𒉽",
+  "name": "pap; first; (with E) PA₅ canal",
+  "type": "logogram",
+  "sound": "pap",
+  "determines": null,
+  "values": [
+   "pap",
+   "PAP — “first”",
+   "PA₅ (PAP.E) — “canal”"
+  ],
+  "label": "PAP"
+ },
+ "GAD": {
+  "glyph": "𒃰",
+  "name": "kat; gad; linen",
+  "type": "syllabogram",
+  "sound": "kat",
+  "determines": null,
+  "values": [
+   "kat",
+   "gad",
+   "GAD — “linen”"
+  ],
+  "label": "GAD"
+ },
+ "GESHTIN": {
+  "glyph": "𒃾",
+  "name": "geštin; wine, vine",
+  "type": "logogram",
+  "sound": "geštin",
+  "determines": null,
+  "values": [
+   "geštin",
+   "GEŠTIN — “wine, vine”"
+  ],
+  "label": "GEŠTIN"
+ },
+ "MUSH": {
+  "glyph": "𒈲",
+  "name": "muš; snake",
+  "type": "logogram",
+  "sound": "muš",
+  "determines": null,
+  "values": [
+   "muš",
+   "MUŠ — “snake”"
+  ],
+  "label": "MUŠ"
+ },
+ "DUGUD": {
+  "glyph": "𒂂",
+  "name": "dugud; heavy, dignitary",
+  "type": "logogram",
+  "sound": "dugud",
+  "determines": null,
+  "values": [
+   "dugud",
+   "DUGUD — “heavy; (with LÚ) a dignitary”"
+  ],
+  "label": "DUGUD"
+ },
+ "SILA4": {
+  "glyph": "𒃢",
+  "name": "sila₄; lamb",
+  "type": "logogram",
+  "sound": "sila₄",
+  "determines": null,
+  "values": [
+   "sila₄",
+   "SILA₄ — “lamb”"
+  ],
+  "label": "SILA₄"
+ },
+ "SIMUG": {
+  "glyph": "𒌤",
+  "name": "simug; smith",
+  "type": "logogram",
+  "sound": "simug",
+  "determines": null,
+  "values": [
+   "simug",
+   "SIMUG — “smith”",
+   "de₂"
+  ],
+  "label": "SIMUG"
+ },
+ "ASHGAB": {
+  "glyph": "𒀿",
+  "name": "ašgab; leather-worker",
+  "type": "logogram",
+  "sound": "ašgab",
+  "determines": null,
+  "values": [
+   "ašgab",
+   "AŠGAB — “leather-worker”"
+  ],
+  "label": "AŠGAB"
+ },
+ "BAHAR2": {
+  "glyph": "𒁃",
+  "name": "baḫar; potter",
+  "type": "logogram",
+  "sound": "baḫar",
+  "determines": null,
+  "values": [
+   "baḫar",
+   "BAḪAR — “potter”"
+  ],
+  "label": "BAḪAR"
+ },
+ "DU6": {
+  "glyph": "𒇯",
+  "name": "du₆; túl, dul; mound",
+  "type": "syllabogram",
+  "sound": "túl",
+  "determines": null,
+  "values": [
+   "túl",
+   "dul",
+   "DU₆ — “mound, tell”"
+  ],
+  "label": "DU₆"
+ },
+ "LISH": {
+  "glyph": "𒇺",
+  "name": "liš",
+  "type": "syllabogram",
+  "sound": "liš",
+  "determines": null,
+  "values": [
+   "liš — in e-liš “above”, šap-liš “below” (Enuma Elish)"
+  ],
+  "label": "LIŠ"
+ },
+ "RAD": {
+  "glyph": "𒆝",
+  "name": "rad, rat (RAD)",
+  "type": "syllabogram",
+  "sound": "rat",
+  "determines": null,
+  "values": [
+   "rad",
+   "rat — in zak-rat “(she) was called” (Enuma Elish I 2)",
+   "raṭ"
+  ],
+  "label": "RAD (identification of the Unicode character tentative)"
+ },
+ "DIM2": {
+  "glyph": "𒁶",
+  "name": "dím, gim (DÍM)",
+  "type": "syllabogram",
+  "sound": "gim",
+  "determines": null,
+  "values": [
+   "dím — in Nu-dím-mud (Nudimmud)",
+   "gim — in gim-ri “all”, ri-gim “noise”",
+   "GIM = kīma “like”"
+  ],
+  "label": "DÍM / GIM"
+ },
+ "MAN": {
+  "glyph": "𒎙",
+  "name": "man, niš — two tens (20)",
+  "type": "syllabogram",
+  "sound": "niš",
+  "determines": null,
+  "values": [
+   "niš — in iš-te-niš “together”",
+   "man",
+   "20"
+  ],
+  "label": "MAN"
+ },
+ "MUD": {
+  "glyph": "𒂆",
+  "name": "mud, mut (MUD)",
+  "type": "syllabogram",
+  "sound": "mud",
+  "determines": null,
+  "values": [
+   "mud — in Nu-dím-mud (Nudimmud)",
+   "mut — in li-mut-ta “evil”"
+  ],
+  "label": "MUD (identification of the Unicode character tentative)"
+ },
+ "UNID": {
+  "glyph": "⬚",
+  "name": "a sign the edition reads but whose cuneiform character is not identified here",
+  "type": "marker",
+  "sound": null,
+  "determines": null,
+  "values": [],
+  "label": "⬚ (sign not identified)"
+ },
+ "NAG": {
+  "glyph": "𒅘",
+  "name": "nag, nak (NAG, KA×A)",
+  "type": "syllabogram",
+  "sound": "nak",
+  "determines": null,
+  "values": [
+   "nag",
+   "nak — in u-nak-kil “he made artfully” (Enuma Elish I 62)"
+  ],
+  "label": "NAG (identification from the value, tentative)"
+ },
+ "LIL": {
+  "glyph": "𒇸",
+  "name": "lil",
+  "type": "syllabogram",
+  "sound": "lil",
+  "determines": null,
+  "values": [
+   "lil — in ṣa-lil “(he) is asleep”, ú-ša-aṣ-lil (Enuma Elish I 64–65)"
+  ],
+  "label": "LIL"
+ },
+ "RAB": {
+  "glyph": "𒊐",
+  "name": "rab, rap",
+  "type": "syllabogram",
+  "sound": "rab",
+  "determines": null,
+  "values": [
+   "rab — in rab-ba-a-te “majesty” (Enuma Elish I 78)",
+   "rap"
+  ],
+  "label": "RAB"
+ },
+ "HUSH": {
+  "glyph": "𒍽",
+  "name": "ḫuš — fierce, furious",
+  "type": "logogram",
+  "sound": "ḫuš",
+  "determines": null,
+  "values": [
+   "ḫuš",
+   "MUŠ.ḪUŠ = mušḫuššu “furious snake” (Enuma Elish I 140)"
+  ],
+  "label": "ḪUŠ"
+ },
+ "IDIM": {
+  "glyph": "𒅂",
+  "name": "idim — wild, raging",
+  "type": "logogram",
+  "sound": "idim",
+  "determines": null,
+  "values": [
+   "idim",
+   "UR.IDIM = uridimmu “raging dog” (Enuma Elish I 141)"
+  ],
+  "label": "IDIM"
+ },
+ "UKKIN": {
+  "glyph": "𒇇",
+  "name": "ukkin — assembly (LAGAB×GUD+GUD)",
+  "type": "logogram",
+  "sound": "ukkin",
+  "determines": null,
+  "values": [
+   "UKKIN = puḫru, ukkinnu “assembly” (Enuma Elish II 18: UKKIN-na)"
+  ],
+  "label": "UKKIN (LAGAB×GUD+GUD; identification of the Unicode character tentative — LAGAB×SUM is ZAR)"
+ },
+ "USHUM": {
+  "glyph": "𒍘",
+  "name": "ušum — dragon (UŠUMₓ)",
+  "type": "logogram",
+  "sound": "ušum",
+  "determines": null,
+  "values": [
+   "UŠUM.GAL = ušumgallu “dragon” (Enuma Elish II 23)"
+  ],
+  "label": "UŠUM"
+ },
+ "ZIG": {
+  "glyph": "𒍨",
+  "name": "zig, zik, ziq",
+  "type": "syllabogram",
+  "sound": "zik",
+  "determines": null,
+  "values": [
+   "zik — in zik-ru-ka “your word” (Enuma Elish II 42)",
+   "zig, ziq"
+  ],
+  "label": "ZIG (identification from the value, tentative)"
+ },
+ "BAN": {
+  "glyph": "𒉼",
+  "name": "ban, pan — bow (BAN; Unicode PAN)",
+  "type": "syllabogram",
+  "sound": "ban",
+  "determines": null,
+  "values": [
+   "ban — in i-ban-na-a “he makes” (Enuma Elish VI 1)",
+   "pan",
+   "{giš}BAN = qaštu “bow” (Enuma Elish VI 62–67)"
+  ],
+  "label": "BAN (the bow sign, Unicode PAN)"
+ },
+ "LUL": {
+  "glyph": "𒈜",
+  "name": "lul — false; fox",
+  "type": "syllabogram",
+  "sound": "lul",
+  "determines": null,
+  "values": [
+   "lul — in i-lul “he hung” (Enuma Elish IV 51)",
+   "nar",
+   "LUL — “false”"
+  ],
+  "label": "LUL"
+ },
+ "PAN": {
+  "glyph": "𒉼",
+  "name": "ban — bow",
+  "type": "logogram",
+  "sound": "ban",
+  "determines": null,
+  "values": [
+   "BAN = qaštu “bow” ({giš}BAN, Enuma Elish IV 35, 38)",
+   "pan"
+  ],
+  "label": "BAN"
+ },
+ "NUNDUN": {
+  "glyph": "𒅻",
+  "name": "nundun — lip (KA×NUN)",
+  "type": "logogram",
+  "sound": "nundun",
+  "determines": null,
+  "values": [
+   "NUNDUN = šaptu “lip”; NUNDUN{meš} šaptā “lips” (Enuma Elish II 89)"
+  ],
+  "label": "NUNDUN (KA×NUN; identification of the Unicode character tentative)"
+ },
+ "MIR": {
+  "glyph": "𒂇",
+  "name": "mir (MIR)",
+  "type": "syllabogram",
+  "sound": "mir",
+  "determines": null,
+  "values": [
+   "mir — in gi-mir “all”, a-mir “one who sees” (Enuma Elish III 17, 29)"
+  ],
+  "label": "MIR (DUN₃ gunû gunû; identification of the Unicode character tentative)"
+ },
+ "EDIN": {
+  "glyph": "𒂔",
+  "name": "edin, ṣer, ṣir",
+  "type": "syllabogram",
+  "sound": "ṣir",
+  "determines": null,
+  "values": [
+   "edin — steppe",
+   "ṣer, ṣir — in ṣir-ri-sa “her nose-rope” (Enuma Elish VI 115)"
+  ],
+  "label": "EDIN (identification from the value)"
+ },
+ "NAB": {
+  "glyph": "𒀮",
+  "name": "nab (NAB)",
+  "type": "syllabogram",
+  "sound": "nab",
+  "determines": null,
+  "values": [
+   "nab, nap — in nap-ḫar “all” (Enuma Elish III 126)"
+  ],
+  "label": "NAB (AN over AN)"
+ },
+ "NINE": {
+  "glyph": "𒐎",
+  "name": "9 (nine)",
+  "type": "numeral",
+  "sound": "",
+  "determines": null,
+  "values": [
+   "9 — in [ûm 29]-kam “the 29th day” (Enuma Elish V 22, Langdon’s restoration)"
+  ],
+  "label": "9"
  }
 },
  "Egyptian hieroglyphs": {
@@ -4885,7 +5519,38 @@ const SIGN_GLOSSARIES = {
   "E20": {"glyph": "𓃩", "name": "Seth-animal", "type": "determinative/ideogram", "sound": "stẖ / swty (the god Seth)", "pron": null, "determines": "the god Seth; confusion, storm, violence, things Seth stands for"},
   "S10": {"glyph": "𓋜", "name": "headband", "type": "determinative/ideogram", "sound": "mḏḥ (headband); classifier in wꜣḥ / sšd \"fillet\"", "pron": null, "determines": "headbands, fillets, binding the head; crowning"},
   "F49": {"glyph": "𓄷", "name": "loop of intestine (horizontal)", "type": "determinative", "sound": "(variant of F46/F47: pẖr, qꜣb)", "pron": null, "determines": "turning, going round (pẖr \"go round\", qꜣb \"coil\")"},
-  "Z15F": {"glyph": "𓐀", "name": "seven strokes (numeral 7)", "type": "numeral", "sound": "7 (sfḫ)", "pron": null, "determines": "the number seven (sfḫ)"}
+  "Z15F": {"glyph": "𓐀", "name": "seven strokes (numeral 7)", "type": "numeral", "sound": "7 (sfḫ)", "pron": null, "determines": "the number seven (sfḫ)"},
+  "A12": {"glyph": "𓀎", "name": "soldier with bow and quiver", "type": "logogram/determinative", "sound": "mšꜥ army (as logogram)", "pron": null, "determines": "soldiers, the army, expeditions"},
+  "A23": {"glyph": "𓀛", "name": "king standing with staff and mace", "type": "determinative", "sound": null, "pron": null, "determines": "the king, the sovereign (ity, nb)"},
+  "G4": {"glyph": "𓅂", "name": "long-legged buzzard", "type": "biliteral", "sound": "tyw / ṯw", "pron": "'tju'", "determines": null},
+  "K3": {"glyph": "𓆝", "name": "mullet (fish)", "type": "biliteral/logogram", "sound": "ꜥḏ", "pron": "'adj'", "determines": null},
+  "N17": {"glyph": "𓇿", "name": "strip of land with grains of sand", "type": "logogram/determinative", "sound": "tꜣ land, earth", "pron": null, "determines": "land, earth, the ground"},
+  "S19": {"glyph": "𓋨", "name": "cylinder seal on a necklace", "type": "logogram/determinative", "sound": "sḏꜣwt seal; ḫtm seal (as logogram)", "pron": null, "determines": "seals, sealing; treasure"},
+  "U21": {"glyph": "𓍉", "name": "adze cutting a block of wood", "type": "triliteral", "sound": "stp", "pron": "'setep'", "determines": "choosing, cutting up"},
+  "Y2": {"glyph": "𓏝", "name": "papyrus roll tied and sealed (variant of Y1)", "type": "determinative", "sound": null, "pron": null, "determines": "writing, books; abstract notions"},
+  "D34": {"glyph": "𓂚", "name": "arms holding shield and battle-axe", "type": "biliteral/determinative", "sound": "ꜥḥꜣ", "pron": "aha", "determines": "fighting"},
+  "E29": {"glyph": "𓃴", "name": "gazelle", "type": "logogram/determinative", "sound": "gḥs gazelle", "pron": null, "determines": "gazelle"},
+  "F25": {"glyph": "𓄙", "name": "leg and hoof of ox", "type": "biliteral", "sound": "wḥm", "pron": "wehem", "determines": null},
+  "O11": {"glyph": "𓉥", "name": "palace with battlements", "type": "logogram/determinative", "sound": "ꜥḥ palace", "pron": null, "determines": "palace"},
+  "Z8": {"glyph": "𓏳", "name": "oval", "type": "determinative", "sound": null, "pron": null, "determines": "round things; a small filler sign"},
+  "B7": {"glyph": "𓁗", "name": "seated queen holding a flower", "type": "determinative", "sound": null, "pron": null, "determines": "a queen; a noble woman; women of rank"},
+  "T8": {"glyph": "𓌐", "name": "dagger", "type": "determinative", "sound": null, "pron": null, "determines": "a dagger or blade; weapons"},
+  "A32": {"glyph": "𓀤", "name": "man dancing", "type": "determinative", "sound": null, "pron": null, "determines": "dancing, rejoicing (e.g. ḫbb \"dance\")"},
+  "C9": {"glyph": "𓁥", "name": "goddess with horns and sun-disc", "type": "determinative", "sound": null, "pron": null, "determines": "the goddess Hathor"},
+  "D27": {"glyph": "𓂑", "name": "breast", "type": "determinative", "sound": null, "pron": null, "determines": "breast, suckling (e.g. šnbt \"breast\")"},
+  "E11": {"glyph": "𓃞", "name": "ram", "type": "determinative", "sound": null, "pron": null, "determines": "ram, sheep (e.g. sr \"ram\")"},
+  "F5": {"glyph": "𓄃", "name": "head of a hartebeest", "type": "biliteral", "sound": "šsꜣ", "pron": null, "determines": "skill, wisdom (šsꜣ \"skilled\")"},
+  "O7": {"glyph": "𓉞", "name": "enclosure with a small square in its corner", "type": "ideogram/biliteral", "sound": "ḥwt \"mansion\" (as O6)", "pron": null, "determines": null},
+  "Z15H": {"glyph": "𓐂", "name": "nine vertical strokes", "type": "numeral", "sound": "9", "pron": null, "determines": "the number nine (psḏ)"},
+  "U24": {"glyph": "𓍍", "name": "stone-borer, a drill weighted with stones", "type": "biliteral", "sound": "ḥm", "pron": null, "determines": "in ḥmww craftsmen, ḥmwt craft"},
+  "S18": {"glyph": "𓋧", "name": "menat, a bead necklace with counterpoise", "type": "logogram/determinative", "sound": "mnit", "pron": null, "determines": "the menat-necklace"},
+  "N39": {"glyph": "𓈜", "name": "pool with water", "type": "logogram", "sound": "š", "pron": "sh", "determines": "pools, lakes; uniliteral š (e.g. nb-š \"lord of a domain\")"},
+  "O24": {"glyph": "𓉴", "name": "pyramid", "type": "determinative", "sound": null, "pron": null, "determines": "pyramids and pyramid tombs (e.g. mr \"pyramid\")"},
+  "S26": {"glyph": "𓋯", "name": "apron, kilt", "type": "logogram", "sound": "šndyt", "pron": "shendyt", "determines": "the kilt (šndyt) and its wearing"},
+  "Z15C": {"glyph": "𓏽", "name": "four vertical strokes", "type": "numeral", "sound": "4", "pron": null, "determines": "the number four (fdw)"},
+  "Y1A": {"glyph": "𓏜", "name": "papyrus roll, upright variant", "type": "determinative", "sound": null, "pron": null, "determines": "abstract ideas; writing; books"},
+  "G20": {"glyph": "𓅖", "name": "owl with forearm", "type": "biliteral", "sound": "m (m-ꜥ)", "pron": "m (the owl with the arm: m + ꜥ, the preposition m-ꜥ / m)", "determines": null},
+  "X3": {"glyph": "𓏑", "name": "oval loaf of bread", "type": "determinative", "sound": null, "pron": null, "determines": "bread, cakes, food"}
  },
  "Anatolian hieroglyphs": {
   "A450": {"glyph": "𔗷", "name": "the a sign (*450)", "type": "syllabogram", "sound": "a", "pron": null, "determines": null},
@@ -5437,9 +6102,9 @@ function buildWordReadable(w, wi){
   (w.glyphs || []).forEach((g, gi) => {
     const role = g.role || 'phon';
     if (g.nl) row += LBRK;
-    row += '<span class="stack ' + role + '" data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '"><span class="gl">' + escapeHtml(g.s || '') + '</span></span>';
+    row += '<span class="stack ' + role + (g.lg ? ' lg-' + g.lg : '') + (g.rest ? ' rest' : '') + '" data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '"><span class="gl">' + escapeHtml(g.s || '') + '</span></span>';
   });
-  const say = w.say || w.reading || '';
+  const say = (hitMode && w.hitRead) || w.say || w.reading || '';
   return '<span class="word wordread" data-wi="' + wi + '" data-w="' + escapeHtml(key) + '"><span class="glyphrow">' + row + '</span><span class="wordsay">' + escapeHtml(say) + '</span></span>';
 }
 
@@ -5508,9 +6173,14 @@ function buildGlyphLinear(s, readable){
         sub = '<span class="tr"> </span>';   // no letters — the purple glyph marks it; blank keeps the glyph row level
       } else {
         const useVal = valMode && g.val;   // sounded-signs mode: known logogram values replace citation labels
-        sub = '<span class="tr' + (useVal ? ' lval' : '') + '">' + escapeHtml(useVal ? g.val : (g.tr || '')) + '</span>';
+        // Hittite: the 2nd, 3rd… sign of a word-sign whose Hittite word is known goes quiet (val "")
+        const quiet = valMode && g.val === '' && /^Hittite/.test(story.language || '');
+        sub = '<span class="tr' + (useVal ? ' lval' : '') + '">' + (quiet ? '&nbsp;' : escapeHtml(useVal ? g.val : (g.tr || ''))) + '</span>';
       }
-      inner += '<span class="stack ' + role + '"' + title + ' data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '">'
+      if (role === 'det' && g.tr && story.detLabels && !(nameMode && story.script === 'cuneiform'))
+        sub = '<span class="tr dettr">' + escapeHtml(g.tr) + '</span>';   // Hittite: the determinative named, raised
+      const lgc = (g.lg ? ' lg-' + g.lg : '') + (g.rest ? ' rest' : '');
+      inner += '<span class="stack ' + role + lgc + '"' + title + ' data-gi="' + gi + '" data-sign="' + escapeHtml(g.sign || '') + '" data-role="' + role + '">'
              + '<span class="gl">' + escapeHtml(g.s || '') + '</span>' + sub + '</span>';
     });
     const key = (w.morph && w.morph[0] && w.morph[0].lemma) || w.reading || '';
@@ -5545,12 +6215,21 @@ function showWordPop(wordEl){
     $('popW').innerHTML = '<span class="pwTib">' + escapeHtml((w.glyphs || []).filter(x => (x.role || '') !== 'punct').map(x => x.s || '').join('').replace(/\u0F0B$/, '')) + '</span>'
       + '<div class="pwRow"><span class="pwk">letters</span><span class="pwv">' + escapeHtml(w.reading || '') + '</span></div>'
       + (w.say ? '<div class="pwRow say"><span class="pwk">said</span><span class="pwv">' + escapeHtml(w.say) + '</span></div>' : '');
+  } else if (w.num !== undefined) {
+    /* a number (2026-12-09): the figure as printed, then how it is said in the text's own language */
+    $('popW').innerHTML = '<span class="pwHead">' + escapeHtml(w.reading || '') + '</span>'
+      + (w.num !== undefined ? '<div class="pwRow"><span class="pwk">number</span><span class="pwv">' + escapeHtml(String(w.num)) + '</span></div>' : '')
+      + (w.say ? '<div class="pwRow say"><span class="pwk">said</span><span class="pwv">' + escapeHtml(w.say) + '</span></div>' : '');
   } else {
     $('popW').textContent = w.reading || '';
   }
+  if (story.script === 'cuneiform' && w.num !== undefined && !(w.reading || '').includes(String(w.num)))
+    $('popW').insertAdjacentHTML('beforeend', '<div class="pwRow"><span class="pwk">number</span><span class="pwv">' + escapeHtml(String(w.num)) + '</span></div>');
   let g = '<div class="pmorph">';
   (w.morph || []).forEach(m => { g += '<span class="pm"><span class="pmk">' + escapeHtml(m.lemma) + '</span> — ' + escapeHtml(m.gloss || '') + '</span>'; });
   g += '</div>';
+  if (w.numNote && !(w.morph || []).some(m => m.gloss === w.numNote))
+    g += '<div class="pnum spMuted">' + escapeHtml(w.numNote) + '</div>';
   const dets = (w.glyphs || []).filter(x => (x.role || '') === 'det');
   if (dets.length) {
     g += '<div class="pdet"><span class="spMuted">classifiers (unpronounced):</span>';
@@ -5561,7 +6240,29 @@ function showWordPop(wordEl){
     });
     g += '</div>';
   }
+  if (Array.isArray(w.xr) && w.xr.length) {
+    /* Hittite (2026-12-08): each word-sign explained: Sumerogram or Akkadogram, the Hittite word it stands
+       for where that is known, its Akkadian reading, and a jump to the same word in the Laws of Hammurabi. */
+    g += '<div class="pxr"><span class="spMuted">word-signs (read as Hittite):</span>';
+    w.xr.forEach((x, k) => {
+      const kind = x.kind === 'akk' ? 'Akkadogram' : 'Sumerogram';
+      let r = '<span class="pxrow"><span class="pxk ' + escapeHtml(x.kind || 'sum') + '">' + escapeHtml(x.form || '') + '</span> — ' + kind;
+      if (x.what) r += ': ' + escapeHtml(x.what);
+      r += x.hit ? '. Hittite word: <b>' + escapeHtml(x.hit) + '</b>' : '. Hittite word: not known (the scribes always wrote it with the sign)';
+      if (x.akk) r += '. Akkadian: <i>' + escapeHtml(x.akk) + '</i>';
+      if (x.hmb && MANIFEST.some(m => m.id === x.hmb.id))
+        r += ' · <button type="button" class="pxlink" data-xr="' + k + '">see it in the Laws of Hammurabi ›</button>';
+      g += r + '</span>';
+    });
+    g += '</div>';
+  }
   $('popG').innerHTML = g;
+  $('popG').querySelectorAll('.pxlink').forEach(b => b.onclick = (ev) => {
+    ev.stopPropagation();
+    const x = w.xr[+b.dataset.xr]; if (!x || !x.hmb) return;
+    try { hidePop(); } catch(e) {}
+    openParallel({ id: x.hmb.id, ln: x.hmb.ln });
+  });
   /* Say it for words-model texts read by a carrier voice (Akkadian, 2026-10-11): the word's own clip
      (words.json is keyed by the lowercased reading), else its stretch of the sentence clip. */
   popSent = +se.dataset.i; popWi = +wordEl.dataset.wi;
@@ -5741,6 +6442,16 @@ function openSigns(){
     $('signModal').classList.add('open');
     return;
   }
+  if (story.script === 'cuneiform' && /^Hittite/.test(story.language || '')) {
+    $('smTitle').textContent = 'The Hittite signs in this text';
+    $('smSub').innerHTML = 'Hittite scribes wrote with Babylonian cuneiform. Most signs are <b>syllables</b>; some are '
+      + '<span style="color:#9c3d1c"><b>Sumerograms</b></span> (Sumerian word-signs) or <span style="color:#1f5f8b"><i><b>Akkadograms</b></i></span> '
+      + '(Akkadian spellings) that the reader turned into the Hittite word; <span style="color:#7d5fae"><b>determinatives</b></span> are silent classifiers. '
+      + 'Each sign is listed with the values it has in this text.';
+    $('smBody').innerHTML = renderHittiteSigns(sg);
+    $('signModal').classList.add('open');
+    return;
+  }
   $('smTitle').textContent = 'Sign reference';
   const groups = [
     ['The alphabet — uniliterals (one sound each)', e => e.type === 'uniliteral'],
@@ -5770,6 +6481,58 @@ function openSigns(){
   $('signModal').classList.add('open');
 }
 function closeSigns(){ $('signModal').classList.remove('open'); }
+
+/* Hittite sign list (2026-12-08): built from the open text itself, so it lists exactly the signs the reader meets,
+   grouped by how each is used here, with every value it takes in this text. */
+function renderHittiteSigns(sg){
+  const use = { phon: {}, det: {}, num: {} }, groups2 = { sum: {}, akk: {} };
+  story.sentences.forEach(s => (s.words || []).forEach(w => {
+    (w.glyphs || []).forEach(g => {
+      const role = g.role || 'phon';
+      if (role === 'log') return;
+      const grp = role === 'det' ? 'det' : role === 'num' ? 'num' : 'phon';
+      const key = g.sign || g.s;
+      const e = use[grp][key] || (use[grp][key] = { s: g.s, vals: new Set() });
+      if (g.tr) e.vals.add(grp === 'phon' ? g.tr.charAt(0).toLowerCase() + g.tr.slice(1) : g.tr);
+    });
+    // word-signs: listed as whole groups (KÙ.BABBAR, I-NA), with meaning and Hittite word
+    (w.xr || []).forEach(x => {
+      const kind = x.kind === 'akk' ? 'akk' : 'sum';
+      const parts = (x.form || '').replace(/^-/, '').split(/[.\-]/);
+      const gl = (w.glyphs || []).filter(g => g.role === 'log' && g.lg === kind && (parts.indexOf(g.tr) >= 0 || g.tr === ''));
+      const k = x.form;
+      if (!groups2[kind][k]) groups2[kind][k] = { s: gl.map(g => g.s).join(''), x: x };
+    });
+  }));
+  const syl = [
+    ['phon', 'Syllables — the Hittite is spelled with these (ták-ku, ku-iš-ki)', ''],
+    ['det', 'Determinatives — silent classifiers written before (or after) a word', ' cdet'],
+    ['num', 'Numbers', '']
+  ];
+  let body = '';
+  const cell = (glyph, val, name, cls) => '<div class="smCell' + cls + '"><span class="cgl">' + escapeHtml(glyph) + '</span>'
+    + '<span class="cbody"><span class="cval">' + escapeHtml(val) + '</span><br><span class="cname">' + escapeHtml(name) + '</span></span></div>';
+  const grpSyl = ([k, label, cls]) => {
+    const keys = Object.keys(use[k]); if (!keys.length) return;
+    keys.sort((a, b) => [...use[k][a].vals][0].localeCompare([...use[k][b].vals][0]));
+    body += '<div class="smGroup"><h4>' + escapeHtml(label) + '</h4><div class="smGrid">';
+    keys.forEach(key => { const u = use[k][key], e = sg[key] || {};
+      body += cell(u.s, [...u.vals].join(', ') || (e.label || key), k === 'det' ? ((e.determines || '') + ' · ' + (e.label || key)) : (e.label || key), cls); });
+    body += '</div></div>';
+  };
+  grpSyl(syl[0]);
+  [['sum', 'Sumerograms — Sumerian word-signs, read as the Hittite word', ' csum'],
+   ['akk', 'Akkadograms — Akkadian words spelled out, read as the Hittite word', ' cakk']].forEach(([k, label, cls]) => {
+    const keys = Object.keys(groups2[k]); if (!keys.length) return;
+    keys.sort((a, b) => a.localeCompare(b));
+    body += '<div class="smGroup"><h4>' + escapeHtml(label) + '</h4><div class="smGrid smWide">';
+    keys.forEach(key => { const u = groups2[k][key], x = u.x;
+      body += cell(u.s, key + (x.hit ? ' = ' + x.hit : ''), (x.what || '') + (x.hit ? '' : ' · its Hittite word is unknown'), cls); });
+    body += '</div></div>';
+  });
+  grpSyl(syl[1]); grpSyl(syl[2]);
+  return body;
+}
 
 /* ---- Suggest a correction (backend-free: prefilled GitHub issue + copy-to-clipboard) ---- */
 const CORRECTION_REPO = 'zevfarber/Lectorium';
@@ -5930,6 +6693,8 @@ function buildSentEl(s, i, showLit){
       const mpAlt = Array.isArray(s.wr) ? s.wr : null;
       const thtml = tokenize(s.t, scan, Array.isArray(s.mt) ? s.mt : mpAlt);
       de.innerHTML = lnChip + thtml;
+      // nm: word indices of divine, angelic and magical names (Sefer Raziel), drawn in their own colour
+      if (Array.isArray(s.nm)) s.nm.forEach(k => { const w = de.querySelector('.w[data-wi="' + k + '"]'); if (w) w.classList.add('hn'); });
       if (Array.isArray(s.img) && story.imgBase) {
         const pl = document.createElement('div'); pl.className = 'printline';
         pl.innerHTML = s.img.map(g => '<img alt="" loading="lazy" src="' + story.imgBase + g.f + '" width="' + g.w + '" height="' + g.h + '">').join('')
@@ -5991,6 +6756,15 @@ function buildSentEl(s, i, showLit){
     (s.i ? '<button data-a="idiom">' + (showLit ? '≈ natural' : '≈ literal') + '</button>' : '') +
     (s.n ? '<button data-a="note">📝 note</button>' : '') +
     '<button data-a="fix" title="Spotted an error? Suggest a correction">⚑ correction</button>';
+  if (Array.isArray(s.fig) && story.imgBase) {
+    // drawn figures (seals, amulets, diagrams) shown from the printed page, not transcribed
+    s.fig.forEach(g => {
+      const fg = document.createElement('figure'); fg.className = 'scanfig';
+      fg.innerHTML = '<img alt="" loading="lazy" src="' + story.imgBase + g.f + '" width="' + g.w + '" height="' + g.h + '">' +
+        (g.cap ? '<figcaption>' + escapeHtml(g.cap) + '</figcaption>' : '');
+      aux.appendChild(fg);
+    });
+  }
   aux.appendChild(tb);
   return div;
 }
@@ -6003,6 +6777,7 @@ function render(){
   const cite = story.khm ? 'Grimm ' + story.khm + ' · ' : '';
   $('stTitle').innerHTML = escapeHtml(cite + enTitle)
     + (story.audio ? '' : ' <span class="audioBadge">audio in preparation</span>');
+  rdUI();
   const sub = $('stSub');
   if (sub) {
     const oScript = story.title || '', oRead = story.titleRead || '';
@@ -6077,6 +6852,15 @@ function render(){
   $('rateWrap').style.display = tts ? '' : 'none';
   document.body.classList.toggle('allverse', story.sentences.every(x => x.v));
   const showLit = (mode === 'sbs' && enPref === 'lit');
+  if (story.signLegend) {
+    const lg = document.createElement('div');
+    lg.className = 'lgLegend';
+    lg.innerHTML = '<span><b>black</b> — Hittite, spelled in syllables</span>'
+      + '<span class="lgSum"><b>red-brown</b> — Sumerogram (a Sumerian word-sign, read as Hittite)</span>'
+      + '<span class="lgAkk"><b>blue</b> — Akkadogram (an Akkadian spelling, read as Hittite)</span>'
+      + '<span class="lgDet"><b>purple, raised</b> — determinative (a silent classifier)</span>';
+    box.appendChild(lg);
+  }
   story.sentences.forEach((s, i) => {
     box.appendChild(buildSentEl(s, i, showLit));
     const ins = s.gap && story._inserts && story._inserts[s.gap];
@@ -6176,7 +6960,7 @@ function highlightAt(i, t){
   if (wi >= 0){ const el = sentEl(i);
     /* .w = Latin/alphabetic tokens; .word = words-model units (Han, hieroglyphs, cuneiform) */
     const span = el && el.querySelector('.w[data-wi="' + wi + '"], .word[data-wi="' + wi + '"]');
-    if (span) span.classList.add('wnow'); }
+    if (span) { span.classList.add('wnow'); if (rdOn) rdKeepInView(span); } }
   hlWi = wi;
 }
 function seekToWord(i, wi){
@@ -6191,6 +6975,7 @@ function seekToWord(i, wi){
   highlightAt(i, arr[wi][0]);
 }
 function stopPlay(){
+  rdHalt();
   if (audioEl){ audioEl.pause(); try { audioEl.currentTime = 0; } catch(e){} }
   clearHighlight();
   setSpeakingIdx(-1);
@@ -6215,11 +7000,12 @@ function playSent(i){
   if (story.audio){                         // pre-rendered audio → real pause/resume
     const a = getAudio();
     a.pause();
-    a.src = audioSrc(i);
+    a.src = (rdOn && rdClipFor(i)) || audioSrc(i);
     a.playbackRate = slowPref[i] ? SLOW_RATE : 1;
     a.currentTime = 0;
     a.play().catch(() => {});
     setSpeakingIdx(i);
+    if (rdOn) rdMark(i);
     return;
   }
   if (!story.langCode) return;              // no TTS convention for this language
@@ -6253,9 +7039,198 @@ function speedAction(i){
   playSent(i);
 }
 
+/* ---------- Read aloud (2026-12-12) ----------
+   The whole text read through in the original from its prepared clips, one sentence after
+   another: karaoke on the words (align.json, as for Listen), the sentence being read marked and
+   kept on screen, its English shown beside it on request. At the end of a part it reads on into
+   the next part of the same work. Only for texts whose prepared audio has shipped: browser
+   speech is never the intended reading, so texts without clips simply have no button.
+   Built on the sentence player above: playSent() starts each clip, so Listen, pause, tap-a-word
+   and the speed buttons keep working while it reads. */
+let rdOn = false;          // reading aloud (playing, paused, or between sentences)
+let rdCur = -1;            // the sentence being read
+let rdNext = -1;           // set while waiting between sentences: the one that comes next
+let rdTimer = null;
+let rdHooked = false;
+let rdSlow = false, rdFollowEN = false;
+try { rdSlow = localStorage.getItem('rdSlow') === '1'; rdFollowEN = localStorage.getItem('rdEN') === '1'; } catch(e) {}
+/* The clips carry their own breath (about 0.15 s before and 0.3 s after the voice), so the
+   added pause is short. The next clip is fetched while the current one plays, so starting it
+   costs no wait on the network (Zev, 2026-12-12: the pause between paragraphs was too long). */
+const RD_GAP = 60, RD_PARA_GAP = 320, RD_PART_GAP = 1800;
+const rdClips = {};        // sentence index -> { p: Promise, url: blob URL once fetched }
+let rdClipsOf = '';
+function rdPrefetch(i){
+  if (!story || !story.audio || i < 0 || i >= story.sentences.length) return;
+  if (rdClipsOf !== story.id) rdDropClips();
+  rdClipsOf = story.id;
+  if (rdClips[i]) return;
+  const c = rdClips[i] = {};
+  c.p = fetch(audioSrc(i)).then(r => r.ok ? r.blob() : null)
+    .then(b => { if (b && rdClips[i] === c) c.url = URL.createObjectURL(b); }).catch(() => {});
+}
+function rdClipFor(i){ const c = rdClipsOf === (story && story.id) && rdClips[i]; return (c && c.url) || ''; }
+function rdDropClips(keepFrom){
+  Object.keys(rdClips).forEach(k => {
+    if (keepFrom !== undefined && +k >= keepFrom) return;
+    const c = rdClips[k]; if (c.url) URL.revokeObjectURL(c.url); delete rdClips[k];
+  });
+}
+
+function rdAvailable(){ return !!(story && story.audio && story.sentences && story.sentences.length); }
+function rdPaused(){ return rdOn && rdNext < 0 && (!audioEl || audioEl.paused); }
+function rdHook(){
+  if (rdHooked) return; rdHooked = true;
+  const a = getAudio();
+  a.addEventListener('ended', () => {
+    if (!rdOn || rdNext >= 0) return;
+    const nx = rdCur + 1, s = story.sentences[nx];
+    rdWait(nx, s && s.p ? RD_PARA_GAP : RD_GAP);
+  });
+  // a clip that is missing or fails to load is passed over, not a dead stop
+  a.addEventListener('error', () => {
+    if (!rdOn || rdCur < 0 || rdNext >= 0) return;
+    const want = rdClipFor(rdCur);
+    if (a.src && (want ? a.src !== want : a.src.indexOf('/' + rdCur + '.mp3') < 0)) return;
+    rdWait(rdCur + 1, RD_GAP);
+  });
+  a.addEventListener('play', rdUI);
+  a.addEventListener('pause', rdUI);
+}
+function rdWait(i, ms){
+  clearTimeout(rdTimer);
+  rdNext = i;
+  rdUI();
+  rdTimer = setTimeout(() => { rdTimer = null; if (rdOn && rdNext === i) rdPlay(i); }, ms);
+}
+function rdPlay(i){
+  rdNext = -1;
+  if (!rdAvailable()) { rdHalt(); return; }
+  if (i >= story.sentences.length) { rdEndOfPart(); return; }
+  playSent(i);                                    // marks it through rdMark()
+  rdDropClips(i);                                 // the ones already read are let go
+  rdPrefetch(i + 1); rdPrefetch(i + 2);
+  getAudio().playbackRate = rdSlow ? SLOW_RATE : 1;
+}
+function rdMark(i){
+  rdCur = i;
+  document.querySelectorAll('.sent.reading').forEach(el => el.classList.remove('reading'));
+  const el = sentEl(i);
+  if (el) {
+    el.classList.add('reading');
+    focusSent(i, false);                          // also keeps your place for next time
+    rdScrollTo(el);
+  }
+  rdUI();
+}
+function rdScrollTo(el){
+  const r = el.getBoundingClientRect(), vh = window.innerHeight;
+  const tall = r.height > vh * 0.6;
+  el.scrollIntoView({ block: tall ? 'start' : 'center', behavior: 'smooth' });
+}
+/* long verse units: if the lit word has run off the screen, bring it back */
+function rdKeepInView(span){
+  const r = span.getBoundingClientRect(), vh = window.innerHeight;
+  const hdr = document.querySelector('header'), top = hdr ? hdr.getBoundingClientRect().bottom : 0;
+  if (r.top < top + 8 || r.bottom > vh - 80) span.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+function rdStart(from){
+  if (!rdAvailable()) return;
+  rdHook();
+  rdOn = true;
+  document.body.classList.add('rdActive');
+  rdMedia();
+  rdPlay(from);
+}
+function rdToggle(){
+  if (!rdOn) {
+    const n = story.sentences.length;
+    rdStart(focusedIdx > 0 && focusedIdx < n - 1 ? focusedIdx : 0);
+    return;
+  }
+  if (rdNext >= 0) { clearTimeout(rdTimer); rdTimer = null; const i = rdNext; rdNext = -2 - i; rdUI(); return; }  // paused between sentences
+  if (rdNext <= -2) { rdPlay(-2 - rdNext); return; }
+  const a = getAudio();
+  if (a.paused) { a.play().catch(() => {}); audioPaused = false; }
+  else { a.pause(); audioPaused = true; }
+  if (speakingIdx >= 0) refreshListenBtn(speakingIdx);
+  rdUI();
+}
+/* end reading aloud: clears its marks; the caller decides what happens to the clip */
+function rdHalt(){
+  rdDropClips();
+  if (!rdOn && !document.querySelector('.sent.reading')) return;
+  rdOn = false; rdNext = -1; rdCur = -1;
+  clearTimeout(rdTimer); rdTimer = null;
+  document.body.classList.remove('rdActive');
+  document.querySelectorAll('.sent.reading').forEach(el => el.classList.remove('reading'));
+  rdUI();
+}
+function rdStopAll(){ rdHalt(); stopPlay(); }
+/* the end of a part: read on into the next part of the same work, if there is one */
+function rdEndOfPart(){
+  const sel = $('storySel');
+  let k = sel ? sel.selectedIndex + 1 : -1;
+  while (sel && k > 0 && k < sel.options.length && sel.options[k].disabled) k++;
+  if (story._full || !sel || k <= 0 || k >= sel.options.length) { rdHalt(); stopPlay(); rdUI('Finished.'); return; }
+  const nextIdx = +sel.options[k].value;
+  const m = MANIFEST[nextIdx];
+  rdNext = -1;
+  rdUI('Next: ' + ((m && (m.titleEn || m.title)) || 'the next part') + ' …');
+  clearTimeout(rdTimer);
+  rdTimer = setTimeout(async () => {
+    rdTimer = null;
+    if (!rdOn) return;
+    sel.selectedIndex = k;
+    await loadEntryByIndex(nextIdx);               // loadStory() halts; start again on the new part
+    if (story && m && story.id === m.id && rdAvailable()) { window.scrollTo({ top: 0 }); rdStart(0); }
+    else rdUI();
+  }, RD_PART_GAP);
+}
+/* lock-screen / headphone controls where the browser offers them */
+function rdMedia(){
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: story.titleEn || story.title || '', artist: story.workEn || story.work || 'Lectorium', album: story.language || '' });
+    navigator.mediaSession.setActionHandler('play', () => { if ((!rdOn && rdAvailable()) || rdPaused()) rdToggle(); });
+    navigator.mediaSession.setActionHandler('pause', () => { if (rdOn && !rdPaused()) rdToggle(); });
+    navigator.mediaSession.setActionHandler('stop', rdStopAll);
+  } catch(e) {}
+}
+function rdUI(msg){
+  const bar = $('raBar'); if (!bar) return;
+  const ok = rdAvailable();
+  bar.style.display = ok || typeof msg === 'string' ? '' : 'none';
+  bar.classList.toggle('on', rdOn);
+  const paused = rdOn && (rdNext <= -2 || (rdNext === -1 && (!audioEl || audioEl.paused)));
+  $('rdMain').textContent = !rdOn ? '🔊 Read aloud' : paused ? '▶ Resume' : '⏸ Pause';
+  $('rdMain').style.display = ok ? '' : 'none';
+  $('rdEN').checked = rdFollowEN;
+  $('rdEN').parentNode.style.display = mode === 'sbs' ? 'none' : '';   // the English column already shows it
+  $('rdSlow').checked = rdSlow;
+  document.body.classList.toggle('rdFollowEN', rdFollowEN && rdOn);
+  const w = $('rdWhere');
+  if (typeof msg === 'string') { w.textContent = msg; w.style.display = 'inline-flex'; }
+  else { w.textContent = rdOn && rdCur >= 0 && story ? (rdCur + 1) + ' / ' + story.sentences.length : ''; w.style.display = ''; }
+}
+$('rdMain').addEventListener('click', rdToggle);
+$('rdStop').addEventListener('click', rdStopAll);
+$('rdEN').addEventListener('change', ev => {
+  rdFollowEN = ev.target.checked;
+  try { localStorage.setItem('rdEN', rdFollowEN ? '1' : '0'); } catch(e) {}
+  rdUI();
+  const el = rdCur >= 0 && sentEl(rdCur); if (el && rdOn) rdScrollTo(el);
+});
+$('rdSlow').addEventListener('change', ev => {
+  rdSlow = ev.target.checked;
+  try { localStorage.setItem('rdSlow', rdSlow ? '1' : '0'); } catch(e) {}
+  if (rdOn && audioEl) audioEl.playbackRate = rdSlow ? SLOW_RATE : 1;
+});
+
 function toggleEN(i){
   const el = sentEl(i); if (!el) return;
   const on = el.classList.toggle('showEN');
+  if (on) try { rvPeek(i); } catch(e) {}
   const b = sentBtn(i, 'en');
   if (b) b.textContent = on ? 'hide EN' : 'EN';
 }
@@ -6348,12 +7323,13 @@ $('text').addEventListener('click', (ev) => {
 document.addEventListener('keydown', (ev) => {
   if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'SELECT' || ev.target.tagName === 'TEXTAREA') return;
   const n = story ? story.sentences.length : 0;
-  if (ev.key === 'Escape') { stopSpeech(); if (speakingIdx >= 0) setSpeakingIdx(-1); hidePop(); closeSigns(); closeFix(); }
+  if (ev.key === 'Escape') { rdHalt(); stopSpeech(); if (speakingIdx >= 0) setSpeakingIdx(-1); hidePop(); closeSigns(); closeFix(); }
   else if (ev.key === 'ArrowDown' || ev.key === 'j') { ev.preventDefault(); focusSent(Math.min(focusedIdx + 1, n - 1), true); }
   else if (ev.key === 'ArrowUp' || ev.key === 'k') { ev.preventDefault(); focusSent(Math.max(focusedIdx - 1, 0), true); }
   else if (focusedIdx >= 0) {
     if (ev.key === 'e' || ev.key === 'E') toggleEN(focusedIdx);
     else if (ev.key === 'l' || ev.key === 'L') listenAction(focusedIdx);
+    else if ((ev.key === 'r' || ev.key === 'R') && rdAvailable()) rdToggle();
     else if (ev.key === 's' || ev.key === 'S') speedAction(focusedIdx);
     else if (ev.key === 'n' || ev.key === 'N') toggleNote(focusedIdx);
     else if (ev.key === 't' || ev.key === 'T') toggleTry(focusedIdx);
@@ -6473,6 +7449,7 @@ function showPop(wEl){
   const key = wEl.dataset.w || popWord.toLowerCase();
   const gloss = glossFor(key);
   $('popW').textContent = popWord;
+  try { rvTap(key, popWord, gloss, popSent); } catch(e) {}
   $('popG').innerHTML = gloss ? escapeHtml(gloss)
     : '<span class="pmiss">Not in this story’s glossary — ask the 🎓 tutor.</span>';
   // per-word audio: play the word's OWN isolated clip (audio/<id>/w/<n>.mp3) when the
@@ -6607,7 +7584,7 @@ function openingOnly(m){
   const t = tierNow(), i = codeInfo() || {};
   if (t === 'none') return true;
   if (t === 'free') return !i.scope || workKeyOf(m) !== i.scope;
-  if (t === 'scholar') return (m.language || '') !== i.scope;
+  if (t === 'scholar') return shelfOf(m.language) !== shelfOf(i.scope);
   return false;
 }
 let offerP = null;
@@ -6921,6 +7898,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
+$('wftModal').addEventListener('click', e => { if (e.target === $('wftModal')) closeWft(); });
 document.querySelectorAll('#modeSw button').forEach(b => b.onclick = () => { const on = b.dataset.mode === 'learning'; if (on === learning()) return; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
 $('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk] = { del: 1, made: Date.now() }; closeGoals(); setThrough(goalWk, false); };
 ['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
@@ -7218,7 +8196,7 @@ function loadTrPref(){
 loadTrPref();
 function updateSpellSeg(){
   const seg = $('spellSeg'); if (!seg) return;
-  const st = plainMode ? 'read' : (nameMode ? 'name' : (valMode ? 'val' : 'sch'));
+  const st = hitMode ? 'hit' : plainMode ? 'read' : (nameMode ? 'name' : (valMode ? 'val' : 'sch'));
   seg.querySelectorAll('button[data-sp]').forEach(b => b.classList.toggle('active', b.dataset.sp === st));
 }
 function applyTr(){
@@ -7239,11 +8217,12 @@ $('trBtn').onclick = () => { hideTr = !hideTr; try { localStorage.setItem(trPref
 /* delegated: the segment's buttons are rebuilt per story (two-state ꜥnḫ|ankh, or three-state signs|sounds|words) */
 $('spellSeg').addEventListener('click', (ev) => {
   const b = ev.target.closest('button[data-sp]'); if (!b) return;
-  plainMode = (b.dataset.sp === 'read');
+  plainMode = (b.dataset.sp === 'read' || b.dataset.sp === 'hit');
+  hitMode = (b.dataset.sp === 'hit');
   valMode = (b.dataset.sp === 'val');
   nameMode = (b.dataset.sp === 'name');
   try { localStorage.setItem('egReadable', plainMode ? '1' : '0'); localStorage.setItem('valMode', valMode ? '1' : '0');
-        localStorage.setItem('nameMode', nameMode ? '1' : '0'); } catch(e) {}
+        localStorage.setItem('nameMode', nameMode ? '1' : '0'); localStorage.setItem('hitMode', hitMode ? '1' : '0'); } catch(e) {}
   updateSpellSeg();
   render();
   if (focusedIdx >= 0) focusSent(focusedIdx, false);
@@ -7258,6 +8237,9 @@ function progressText(p){
   return 'In progress \u2014 ' + p.published + (p.planned ? ' of ' + p.planned : '') +
          (p.published === 1 ? ' part' : ' parts') + ' published so far';
 }
+/* Library shelf (owner, 2026-12-09): every Akkadian text sits on one "Akkadian" shelf; the dialect
+   stays in the text's own language line, e.g. "Akkadian (Standard Babylonian) · Enuma Elish". */
+function shelfOf(lang){ return /^Akkadian\b/.test(lang || '') ? 'Akkadian' : (lang || 'Other'); }
 function workKeyOf(m){ return (m.language || 'Other') + '|' + (m.work || m.title || ''); }
 
 /* Build WORKS from MANIFEST and fill the work dropdown (grouped by language).
@@ -7268,7 +8250,7 @@ function fillLibrary(selIdx){
   MANIFEST.forEach((m, i) => {
     const k = workKeyOf(m);
     if (!byKey[k]) {
-      byKey[k] = { key: k, language: m.language || 'Other',
+      byKey[k] = { key: k, language: shelfOf(m.language),
                    label: m.workEn || m.work || m.titleEn || m.title, indices: [] };
       WORKS.push(byKey[k]);
     }
@@ -7519,6 +8501,7 @@ function loadStory(s){
   // vertical-text story: flips the word popup to its upright presentation
   document.body.classList.toggle('vtext', !!s.vertical);
   document.body.classList.toggle('rtl', !!s.rtl);
+  rdHalt();
   stopSpeech();
   speakingIdx = -1;
   slowPref = {};
@@ -7545,7 +8528,12 @@ function loadStory(s){
     // Akkadian cuneiform (logograms with values): signs | transliteration | words —
     // which sign each glyph is; what it reads as in this word; how the word is said.
     const akk = hasVals && s.script === 'cuneiform';
-    if (sseg) sseg.innerHTML = akk
+    const hit = akk && /^Hittite/.test(s.language || '');
+    if (sseg) sseg.innerHTML = hit
+      ? '<button data-sp="sch" title="Sounds — what each sign is read as here: Hittite syllables lowercase (ták-ku), Sumerian word-signs in capitals (LUGAL), Akkadian word-signs in italic capitals (I-NA)">sounds</button>'
+        + '<button data-sp="read" title="Words — the signs joined into words; word-signs stay in capitals with their small Hittite endings (takku, LUGAL-uš)">words</button>'
+        + '<button data-sp="hit" title="Hittite — whole Hittite words in Latin letters: a word-sign is replaced by the Hittite word it stands for, where that word is known (LUGAL-uš → ḫaššuš); the rest stay as written">Hittite</button>'
+      : akk
       ? '<button data-sp="name" title="Signs — the name of each sign (DU, U₂, ŠÀ), whatever it stands for in this word">signs</button>'
         + '<button data-sp="sch" title="Transliteration — what each sign reads as here: syllables lowercase (a-du), Sumerian word-signs in capitals (A.ŠÀ)">transliteration</button>'
         + '<button data-sp="read" title="Words — the word as it is pronounced (adi šinšerīšu)">words</button>'
@@ -7568,7 +8556,8 @@ function loadStory(s){
           : '<button data-sp="sch" title="Scholarly transliteration (ꜥnḫ)">ꜥnḫ</button>'
             + '<button data-sp="read" title="Readable spelling (ankh)">ankh</button>');
     if (!hasVals || akk) valMode = false;
-    if (!akk) nameMode = false;
+    if (!akk || hit) nameMode = false;
+    if (!hit) hitMode = false; else if (hitMode) plainMode = true;
     else { try { nameMode = localStorage.getItem('nameMode') === '1'; } catch(e) {} }
     if (rg) rg.style.display = 'inline-flex';
     pb.style.display = 'none';
@@ -7644,9 +8633,9 @@ function thOn(wk){ const t = RP.th && RP.th[wk]; return !!(t && t.on); }
    will offer the optional language and content reviews once built. App-wide, kept in th._mode
    ({on: 1} = Learning), which the service already merges by newest choice. Readers who already
    chose a text to read through start in Learning mode. */
-function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k !== '_mode' && thOn(k)); }
+function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k[0] !== '_' && thOn(k)); }
 function workingOn(wk){ return learning() && thOn(wk); }
-function myTexts(){ return Object.keys(RP.th || {}).filter(k => k !== '_mode' && thOn(k) && workOfKey(k)); }
+function myTexts(){ return Object.keys(RP.th || {}).filter(k => k[0] !== '_' && thOn(k) && workOfKey(k)); }
 function setMode2(on){
   if (!$('welcomeModal').classList.contains('open')) try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e) {}
   RP.th._mode = { on: on ? 1 : 0, t: Date.now() }; rpSave(); modeRender(); rpRender(); hmContinueRender(); refreshPartMarks();
@@ -7831,7 +8820,7 @@ function rpMarkRead(i){
   st.r = bmSet(st.r || '', i); st.n = (st.n || 0) + 1;
   const ws = workStats(rpCtx.wk), add = ws && ws.lines ? rpCtx.units[i] : 1;
   st.u = (st.u || 0) + rpCtx.units[i]; st.t = Date.now();
-  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) st.f = dayKey();   // the day this part was finished
+  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) { st.f = dayKey(); if (workingOn(rpCtx.wk) && rvOn(rpCtx.wk, 1) && wftList(rpCtx.wk).length) setTimeout(() => openWft(rpCtx.wk, true), 1200); }   // the day this part was finished
   const d = RP.d[dayKey()] || (RP.d[dayKey()] = {});
   d[rpCtx.wk] = (d[rpCtx.wk] || 0) + add;
   rpSave();
@@ -7904,7 +8893,12 @@ function rpRender(light){
   let h = '<div class="rdDeskLbl">Learning mode \u00b7 your text</div><div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
     '<div class="rdLine"><span class="rdStat">' + line + '</span>' +
     '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
-    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
+    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '') +
+    '<div class="rdRv"><span class="rdRvLbl">Reviews</span>' +
+      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 1) ? ' on' : '') + '" data-rv="1" title="After you read: the words you looked up today">' + (rvOn(rpCtx.wk, 1) ? '\u2713 ' : '') + 'Words from today</button>' +
+      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 2) ? ' on' : '') + '" data-rv="2" title="Before you read: a short recap of where the story is">' + (rvOn(rpCtx.wk, 2) ? '\u2713 ' : '') + 'Previously</button>' +
+      (rvOn(rpCtx.wk, 1) ? '<button type="button" class="rdBtn" id="rdDone">Done for today</button>' : '') + '</div>' +
+    (rvOn(rpCtx.wk, 2) ? '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>' : '');
   if (offer) {
     const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
     h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a pace for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
@@ -7916,6 +8910,8 @@ function rpRender(light){
   }
   box.innerHTML = h;
   $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
+  box.querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { const bit = +b.dataset.rv, k = '_rv|' + rpCtx.wk, cur = (RP.th[k] && RP.th[k].on) || 0; RP.th[k] = { on: cur ^ bit, t: Date.now() }; rpSave(); rpRender(); });
+  if ($('rdDone')) $('rdDone').onclick = () => openWft(rpCtx.wk, false);
   box.querySelectorAll('.rdOffer button').forEach(b => b.onclick = () => {
     const v = b.dataset.g;
     if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
@@ -7924,6 +8920,52 @@ function rpRender(light){
     RP.g[rpCtx.wk] = { kind: 'date', end: dayAdd(dayKey(), +v - 1), made: Date.now() }; rpSave(); rpRender();
   });
 }
+
+/* ---- Learning-mode reviews (Zev, 2026-12-13) ----
+   Off by default; each text in Learning mode can switch on "Words from today" (language, after
+   reading) and "Previously" (content, before reading; recaps are written ahead in the pipeline).
+   Stored as th['_rv|<work>'] = {on: bits (1 words, 2 previously), t}. Taps and English peeks are
+   kept in this browser only (lectTaps: {day: {work: {w: {key: [word, gloss, story, sentence]}, en: [[story, sentence]]}}}),
+   two weeks at most. Nothing is scored: a word shows its meaning when tapped, that is all. */
+const TAP_KEY = (TESTING ? 't_' : '') + 'lectTaps';
+function rvOn(wk, bit){ const t = RP.th && RP.th['_rv|' + wk]; return !!(t && (t.on & bit)); }
+function tapsRead(){ try { return JSON.parse(localStorage.getItem(TAP_KEY) || '{}') || {}; } catch(e) { return {}; } }
+function tapsWrite(o){ const days = Object.keys(o).sort(); while (days.length > 14) delete o[days.shift()]; try { localStorage.setItem(TAP_KEY, JSON.stringify(o)); } catch(e) {} }
+function tapDay(wk){ const o = tapsRead(), d = dayKey(); o[d] = o[d] || {}; o[d][wk] = o[d][wk] || { w: {}, en: [] }; return [o, o[d][wk]]; }
+function rvTap(key, word, gloss, i){
+  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
+  const [o, t] = tapDay(rpCtx.wk); if (!t.w[key]) t.w[key] = [word, gloss || '', story.id, i]; tapsWrite(o);
+}
+function rvPeek(i){
+  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
+  const [o, t] = tapDay(rpCtx.wk); t.en = t.en.filter(x => !(x[0] === story.id && x[1] === i)); t.en.push([story.id, i]); if (t.en.length > 30) t.en.shift(); tapsWrite(o);
+}
+function wftList(wk){ const t = (tapsRead()[dayKey()] || {})[wk]; return t ? Object.keys(t.w).map(k => ({ key: k, word: t.w[k][0], gloss: t.w[k][1], id: t.w[k][2], i: t.w[k][3] })) : []; }
+function wftLine(id, i, word){
+  const s = STORIES.find(x => x.id === id), sn = s && s.sentences && s.sentences[i]; if (!sn) return '';
+  let t = String(sn.t || '').replace(/\n/g, ' / '); const at = t.indexOf(word);
+  if (t.length > 110) { const a = Math.max(0, (at < 0 ? 0 : at) - 45); t = (a ? '\u2026' : '') + t.slice(a, a + 105) + (a + 105 < t.length ? '\u2026' : ''); }
+  const e = escapeHtml(t), we = escapeHtml(word); return at < 0 ? e : e.replace(we, '<mark>' + we + '</mark>');
+}
+function openWft(wk, finished){
+  const ws = workStats(wk), list = wftList(wk);
+  const t = (tapsRead()[dayKey()] || {})[wk] || { en: [] };
+  const peek = (t.en || []).slice().reverse().find(x => story && x[0] === story.id && story.sentences[x[1]]);
+  $('wftSub').textContent = (finished ? 'You finished a part. ' : '') + (ws ? ws.w.label + ' \u00b7 ' : '') +
+    (list.length ? list.length + (list.length === 1 ? ' word' : ' words') + ' you looked up today. Tap a word to recall what it means.' : 'You did not look anything up today.');
+  $('wftList').innerHTML = list.slice(0, 15).map((x, n) => '<button type="button" class="wftW" data-n="' + n + '"><span class="wftTop"><b>' + escapeHtml(x.word) + '</b><span class="wftM">' + escapeHtml(x.gloss || 'see the glossary') + '</span><span class="wftTap">tap to recall</span></span>' +
+    '<span class="wftCtx">' + wftLine(x.id, x.i, x.word) + '</span></button>').join('');
+  $('wftList').querySelectorAll('.wftW').forEach(b => b.onclick = () => b.classList.toggle('open'));
+  const tb = $('wftTry');
+  if (peek) {
+    const sn = story.sentences[peek[1]];
+    $('wftTryBox').style.display = '';
+    $('wftTryLine').innerHTML = escapeHtml(String(sn.t || '').replace(/\n/g, ' / ')) + (Number.isInteger(sn.ln) ? ' <span class="wftLn">(' + (story.numbering === 'stanza' ? 'stanza ' : story.numbering === 'clause' ? '\u00a7' : 'line ') + sn.ln + ')</span>' : '');
+    tb.onclick = () => { closeWft(); focusSent(peek[1], true); setTimeout(() => { try { toggleTry(peek[1]); } catch(e) {} }, 400); };
+  } else $('wftTryBox').style.display = 'none';
+  $('wftModal').classList.add('open');
+}
+function closeWft(){ $('wftModal').classList.remove('open'); }
 
 /* ---- the goal panel ---- */
 let goalWk = null;
@@ -8025,7 +9067,7 @@ function hmContinueRender(){
         const pct = ws.total ? Math.min(100, 100 * ws.read / ws.total) : 0;
         h += '<div class="hcText"><div class="hcTextTop"><b>' + escapeHtml(ws.w.label) + '</b><span>' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') : 'not started') + '</span></div>' +
           '<div class="rdBar"><span style="width:' + pct + '%"></span></div>' +
-          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' +
+          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' + hcMilestones(wk) +
           '<button type="button" class="hmBtn" data-openwk="' + escapeHtml(wk) + '">Continue</button></div>';
       });
       h += '<button type="button" class="rdBtn hcAdd" id="hcPick">Add another text</button>';
@@ -8043,6 +9085,14 @@ function hmContinueRender(){
 }
 /* Choosing a text: close Home on the current text, where Learning mode asks "Work on …?",
    with the work menu ready to pick another. */
+/* Quiet milestones (Learning mode only): what is finished, never points or streaks. */
+function hcMilestones(wk){
+  const C = workChapters(wk); if (!C) return '';
+  const done = C.list.filter(c => chState(c).fin);
+  if (!done.length) return '';
+  const names = done.length <= 2 ? done.map(c => c.label).join(' and ') : fmtN(done.length) + ' ' + C.nouns;
+  return '<div class="hcMile">\u2713 ' + escapeHtml(names) + ' finished</div>';
+}
 function hcPickGo(){ rpPick = true; closeWelcome(); rpRender(); setTimeout(() => { try { $('rdStrip').scrollIntoView({ block: 'center' }); $('workSel').focus({ preventScroll: true }); } catch(e) {} }, 80); }
 
 /* ---- keeping a signed-in reader's devices in step ---- */

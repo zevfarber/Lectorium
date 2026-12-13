@@ -803,6 +803,25 @@
   body.learningMode .modeSw button:not(.active):hover { background: rgba(255,255,255,.14); }
   body.learningMode .modeSw .mTxt small { color: rgba(242,247,244,.75); }
   body.learningMode #rdStrip { background: var(--panel); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 10px; padding: 12px 16px 14px; margin: 4px 0 22px; font-size: .88rem; }
+  .rdRv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--border); }
+  .rdRvLbl { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-right: 2px; }
+  .rdChip { font: inherit; font-size: .78rem; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
+  .rdChip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .rdRvNote { margin-top: 6px; font-size: .8rem; color: var(--muted); }
+  .wftBox { font-family: system-ui, 'Noto Sans', sans-serif; }
+  .wftW { display: block; width: 100%; text-align: left; padding: 9px 12px; margin: 0 0 7px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); cursor: pointer; font: inherit; }
+  .wftTop { display: flex; align-items: baseline; gap: 10px; }
+  .wftTop b { font-family: Georgia, 'Noto Serif', serif; font-size: 1.15rem; font-weight: 600; }
+  .wftM { display: none; color: var(--accent); font-size: .88rem; }
+  .wftTap { margin-left: auto; font-size: .72rem; color: var(--muted); }
+  .wftW.open .wftM { display: inline; } .wftW.open .wftTap { display: none; }
+  .wftCtx { display: block; margin-top: 3px; font-family: Georgia, 'Noto Serif', serif; font-size: .88rem; color: var(--muted); }
+  .wftCtx mark { background: var(--accent-soft); color: var(--ink); padding: 0 2px; border-radius: 3px; }
+  .wftTryBox { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .wftTryBox h4 { margin: 0 0 4px; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+  .wftTryHint { font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
+  .wftTryLine { font-family: Georgia, 'Noto Serif', serif; font-size: 1.05rem; margin-bottom: 10px; }
+  .wftLn { font-family: system-ui, sans-serif; font-size: .75rem; color: var(--muted); }
   .rdDeskLbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
   body.learningMode .rdBar { height: 6px; border-radius: 3px; }
   body.learningMode .rdOffer { border-left-width: 0; padding: 0; background: transparent; margin-top: 8px; }
@@ -824,6 +843,7 @@
   .hcTextTop { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; }
   .hcTextTop span { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
   .hcAdd { margin-top: 12px; }
+  .hcMile { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--accent); margin: 2px 0; }
   .rdPick { padding: 8px 10px; border: 1px solid var(--accent); border-radius: 8px; background: var(--panel); }
   .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
   .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
@@ -1098,6 +1118,16 @@
     <p class="glNote">A goal never locks anything, and there are no streaks to keep. If you miss a day, what is left is simply spread over the days that remain.</p>
     <p class="glNote" id="glSync"></p>
     <div class="glOthers" id="glOthers"></div>
+  </div>
+</div>
+<div id="wftModal" class="signModal">
+  <div class="smBox wftBox">
+    <button class="pclose" onclick="closeWft()">✕</button>
+    <h3 class="smTitle">Words from today</h3>
+    <div class="smSub" id="wftSub"></div>
+    <div id="wftList"></div>
+    <div id="wftTryBox" class="wftTryBox"><h4>One line to try</h4><div class="wftTryHint">You opened the English for this line. Would you like to try it yourself?</div><div id="wftTryLine" class="wftTryLine"></div><button type="button" id="wftTry" class="fixSend">✍ Try it</button></div>
+    <div class="fixBtns"><button type="button" class="fixCopy" onclick="closeWft()">Done</button></div>
   </div>
 </div>
 <div id="feedbackModal" class="signModal">
@@ -7200,6 +7230,7 @@ $('rdSlow').addEventListener('change', ev => {
 function toggleEN(i){
   const el = sentEl(i); if (!el) return;
   const on = el.classList.toggle('showEN');
+  if (on) try { rvPeek(i); } catch(e) {}
   const b = sentBtn(i, 'en');
   if (b) b.textContent = on ? 'hide EN' : 'EN';
 }
@@ -7418,6 +7449,7 @@ function showPop(wEl){
   const key = wEl.dataset.w || popWord.toLowerCase();
   const gloss = glossFor(key);
   $('popW').textContent = popWord;
+  try { rvTap(key, popWord, gloss, popSent); } catch(e) {}
   $('popG').innerHTML = gloss ? escapeHtml(gloss)
     : '<span class="pmiss">Not in this story’s glossary — ask the 🎓 tutor.</span>';
   // per-word audio: play the word's OWN isolated clip (audio/<id>/w/<n>.mp3) when the
@@ -7866,6 +7898,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
+$('wftModal').addEventListener('click', e => { if (e.target === $('wftModal')) closeWft(); });
 document.querySelectorAll('#modeSw button').forEach(b => b.onclick = () => { const on = b.dataset.mode === 'learning'; if (on === learning()) return; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
 $('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk] = { del: 1, made: Date.now() }; closeGoals(); setThrough(goalWk, false); };
 ['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
@@ -8600,9 +8633,9 @@ function thOn(wk){ const t = RP.th && RP.th[wk]; return !!(t && t.on); }
    will offer the optional language and content reviews once built. App-wide, kept in th._mode
    ({on: 1} = Learning), which the service already merges by newest choice. Readers who already
    chose a text to read through start in Learning mode. */
-function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k !== '_mode' && thOn(k)); }
+function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k[0] !== '_' && thOn(k)); }
 function workingOn(wk){ return learning() && thOn(wk); }
-function myTexts(){ return Object.keys(RP.th || {}).filter(k => k !== '_mode' && thOn(k) && workOfKey(k)); }
+function myTexts(){ return Object.keys(RP.th || {}).filter(k => k[0] !== '_' && thOn(k) && workOfKey(k)); }
 function setMode2(on){
   if (!$('welcomeModal').classList.contains('open')) try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e) {}
   RP.th._mode = { on: on ? 1 : 0, t: Date.now() }; rpSave(); modeRender(); rpRender(); hmContinueRender(); refreshPartMarks();
@@ -8787,7 +8820,7 @@ function rpMarkRead(i){
   st.r = bmSet(st.r || '', i); st.n = (st.n || 0) + 1;
   const ws = workStats(rpCtx.wk), add = ws && ws.lines ? rpCtx.units[i] : 1;
   st.u = (st.u || 0) + rpCtx.units[i]; st.t = Date.now();
-  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) st.f = dayKey();   // the day this part was finished
+  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) { st.f = dayKey(); if (workingOn(rpCtx.wk) && rvOn(rpCtx.wk, 1) && wftList(rpCtx.wk).length) setTimeout(() => openWft(rpCtx.wk, true), 1200); }   // the day this part was finished
   const d = RP.d[dayKey()] || (RP.d[dayKey()] = {});
   d[rpCtx.wk] = (d[rpCtx.wk] || 0) + add;
   rpSave();
@@ -8860,7 +8893,12 @@ function rpRender(light){
   let h = '<div class="rdDeskLbl">Learning mode \u00b7 your text</div><div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
     '<div class="rdLine"><span class="rdStat">' + line + '</span>' +
     '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
-    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '');
+    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '') +
+    '<div class="rdRv"><span class="rdRvLbl">Reviews</span>' +
+      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 1) ? ' on' : '') + '" data-rv="1" title="After you read: the words you looked up today">' + (rvOn(rpCtx.wk, 1) ? '\u2713 ' : '') + 'Words from today</button>' +
+      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 2) ? ' on' : '') + '" data-rv="2" title="Before you read: a short recap of where the story is">' + (rvOn(rpCtx.wk, 2) ? '\u2713 ' : '') + 'Previously</button>' +
+      (rvOn(rpCtx.wk, 1) ? '<button type="button" class="rdBtn" id="rdDone">Done for today</button>' : '') + '</div>' +
+    (rvOn(rpCtx.wk, 2) ? '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>' : '');
   if (offer) {
     const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
     h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a pace for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
@@ -8872,6 +8910,8 @@ function rpRender(light){
   }
   box.innerHTML = h;
   $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
+  box.querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { const bit = +b.dataset.rv, k = '_rv|' + rpCtx.wk, cur = (RP.th[k] && RP.th[k].on) || 0; RP.th[k] = { on: cur ^ bit, t: Date.now() }; rpSave(); rpRender(); });
+  if ($('rdDone')) $('rdDone').onclick = () => openWft(rpCtx.wk, false);
   box.querySelectorAll('.rdOffer button').forEach(b => b.onclick = () => {
     const v = b.dataset.g;
     if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
@@ -8880,6 +8920,52 @@ function rpRender(light){
     RP.g[rpCtx.wk] = { kind: 'date', end: dayAdd(dayKey(), +v - 1), made: Date.now() }; rpSave(); rpRender();
   });
 }
+
+/* ---- Learning-mode reviews (Zev, 2026-12-13) ----
+   Off by default; each text in Learning mode can switch on "Words from today" (language, after
+   reading) and "Previously" (content, before reading; recaps are written ahead in the pipeline).
+   Stored as th['_rv|<work>'] = {on: bits (1 words, 2 previously), t}. Taps and English peeks are
+   kept in this browser only (lectTaps: {day: {work: {w: {key: [word, gloss, story, sentence]}, en: [[story, sentence]]}}}),
+   two weeks at most. Nothing is scored: a word shows its meaning when tapped, that is all. */
+const TAP_KEY = (TESTING ? 't_' : '') + 'lectTaps';
+function rvOn(wk, bit){ const t = RP.th && RP.th['_rv|' + wk]; return !!(t && (t.on & bit)); }
+function tapsRead(){ try { return JSON.parse(localStorage.getItem(TAP_KEY) || '{}') || {}; } catch(e) { return {}; } }
+function tapsWrite(o){ const days = Object.keys(o).sort(); while (days.length > 14) delete o[days.shift()]; try { localStorage.setItem(TAP_KEY, JSON.stringify(o)); } catch(e) {} }
+function tapDay(wk){ const o = tapsRead(), d = dayKey(); o[d] = o[d] || {}; o[d][wk] = o[d][wk] || { w: {}, en: [] }; return [o, o[d][wk]]; }
+function rvTap(key, word, gloss, i){
+  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
+  const [o, t] = tapDay(rpCtx.wk); if (!t.w[key]) t.w[key] = [word, gloss || '', story.id, i]; tapsWrite(o);
+}
+function rvPeek(i){
+  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
+  const [o, t] = tapDay(rpCtx.wk); t.en = t.en.filter(x => !(x[0] === story.id && x[1] === i)); t.en.push([story.id, i]); if (t.en.length > 30) t.en.shift(); tapsWrite(o);
+}
+function wftList(wk){ const t = (tapsRead()[dayKey()] || {})[wk]; return t ? Object.keys(t.w).map(k => ({ key: k, word: t.w[k][0], gloss: t.w[k][1], id: t.w[k][2], i: t.w[k][3] })) : []; }
+function wftLine(id, i, word){
+  const s = STORIES.find(x => x.id === id), sn = s && s.sentences && s.sentences[i]; if (!sn) return '';
+  let t = String(sn.t || '').replace(/\n/g, ' / '); const at = t.indexOf(word);
+  if (t.length > 110) { const a = Math.max(0, (at < 0 ? 0 : at) - 45); t = (a ? '\u2026' : '') + t.slice(a, a + 105) + (a + 105 < t.length ? '\u2026' : ''); }
+  const e = escapeHtml(t), we = escapeHtml(word); return at < 0 ? e : e.replace(we, '<mark>' + we + '</mark>');
+}
+function openWft(wk, finished){
+  const ws = workStats(wk), list = wftList(wk);
+  const t = (tapsRead()[dayKey()] || {})[wk] || { en: [] };
+  const peek = (t.en || []).slice().reverse().find(x => story && x[0] === story.id && story.sentences[x[1]]);
+  $('wftSub').textContent = (finished ? 'You finished a part. ' : '') + (ws ? ws.w.label + ' \u00b7 ' : '') +
+    (list.length ? list.length + (list.length === 1 ? ' word' : ' words') + ' you looked up today. Tap a word to recall what it means.' : 'You did not look anything up today.');
+  $('wftList').innerHTML = list.slice(0, 15).map((x, n) => '<button type="button" class="wftW" data-n="' + n + '"><span class="wftTop"><b>' + escapeHtml(x.word) + '</b><span class="wftM">' + escapeHtml(x.gloss || 'see the glossary') + '</span><span class="wftTap">tap to recall</span></span>' +
+    '<span class="wftCtx">' + wftLine(x.id, x.i, x.word) + '</span></button>').join('');
+  $('wftList').querySelectorAll('.wftW').forEach(b => b.onclick = () => b.classList.toggle('open'));
+  const tb = $('wftTry');
+  if (peek) {
+    const sn = story.sentences[peek[1]];
+    $('wftTryBox').style.display = '';
+    $('wftTryLine').innerHTML = escapeHtml(String(sn.t || '').replace(/\n/g, ' / ')) + (Number.isInteger(sn.ln) ? ' <span class="wftLn">(' + (story.numbering === 'stanza' ? 'stanza ' : story.numbering === 'clause' ? '\u00a7' : 'line ') + sn.ln + ')</span>' : '');
+    tb.onclick = () => { closeWft(); focusSent(peek[1], true); setTimeout(() => { try { toggleTry(peek[1]); } catch(e) {} }, 400); };
+  } else $('wftTryBox').style.display = 'none';
+  $('wftModal').classList.add('open');
+}
+function closeWft(){ $('wftModal').classList.remove('open'); }
 
 /* ---- the goal panel ---- */
 let goalWk = null;
@@ -8981,7 +9067,7 @@ function hmContinueRender(){
         const pct = ws.total ? Math.min(100, 100 * ws.read / ws.total) : 0;
         h += '<div class="hcText"><div class="hcTextTop"><b>' + escapeHtml(ws.w.label) + '</b><span>' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') : 'not started') + '</span></div>' +
           '<div class="rdBar"><span style="width:' + pct + '%"></span></div>' +
-          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' +
+          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' + hcMilestones(wk) +
           '<button type="button" class="hmBtn" data-openwk="' + escapeHtml(wk) + '">Continue</button></div>';
       });
       h += '<button type="button" class="rdBtn hcAdd" id="hcPick">Add another text</button>';
@@ -8999,6 +9085,14 @@ function hmContinueRender(){
 }
 /* Choosing a text: close Home on the current text, where Learning mode asks "Work on …?",
    with the work menu ready to pick another. */
+/* Quiet milestones (Learning mode only): what is finished, never points or streaks. */
+function hcMilestones(wk){
+  const C = workChapters(wk); if (!C) return '';
+  const done = C.list.filter(c => chState(c).fin);
+  if (!done.length) return '';
+  const names = done.length <= 2 ? done.map(c => c.label).join(' and ') : fmtN(done.length) + ' ' + C.nouns;
+  return '<div class="hcMile">\u2713 ' + escapeHtml(names) + ' finished</div>';
+}
 function hcPickGo(){ rpPick = true; closeWelcome(); rpRender(); setTimeout(() => { try { $('rdStrip').scrollIntoView({ block: 'center' }); $('workSel').focus({ preventScroll: true }); } catch(e) {} }, 80); }
 
 /* ---- keeping a signed-in reader's devices in step ---- */

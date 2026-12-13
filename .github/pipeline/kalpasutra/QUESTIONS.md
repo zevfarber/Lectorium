@@ -70,3 +70,11 @@ note or a block field; nothing in the build uses them.
 listed as pp. 84–85; its establish packet will open at Sāmācārī §1 (p. 86) and, finding no section ending on p. 85,
 stop at the first section that ends after it. Decided meanwhile: left as is; the 027 establish firing should set its
 pages from where Sāmācārī actually starts (p. 86) and take the usual two pages.
+
+## 2026-12-13 — Run 3, draft 026
+- §11 Ajjanailī: the established text (pinned) reads Ajjanailī from a faint page; Jacobi's own glossary (p. 150) enters the branch as Nāilī (ajja°), with ā, beside Nāila n. pr. Decided meanwhile: published as established, the glossary's form reported in the note; a re-establish of §11 may read Ajjanāilī (unit 10's note would then need its first sentence adjusted).
+- v. 13 line division: the establish step set "tatto a" as line 1 and joined nāṇa-daṃsaṇa-caritta onto line 2; Jacobi's split after nāṇa-daṃsaṇa- is where a 12-mora first line would end. Left as established; Zev may prefer Jacobi's split.
+- Kosiya Dujjiṃta-kanhe (v. 1): `i` "the Kauśikas Dujjinta and Kṛṣṇa" (two names, as Jacobi's glossary), the one-man reading (plural of respect) in the note; it would also explain the singular taṃ of v. 2.
+- §10 Kāsava-gotteṇaṃ: `i` takes it with the nearest name (Vidyādharagopāla); the note says it may cover the first three, as 024 read §5.
+- Santiseṇiya, Seṇiya, Vairaseṇiya kept in Prakrit (Vairaseṇiya probably 024's Vajrasena; Seṇiya Senika or Śreṇika), as the 024 rule.
+- Known forms ajja-iṃdadinne / ajja-iṃdadinnassa (earlier part) give "Skt Indradatta" in the lemma; the units say Indradinna. Another part's entries, left untouched; worth a sweep.

@@ -42,3 +42,48 @@ Checked: tiling. The 35 units tile the 6 blocks exactly and in order. Every unit
 - §13 v. 13 line division (tatto a / nāṇa-daṃsaṇa-caritta-…): that line division belongs to the establish step; the note describes Jacobi's split correctly. Not changed here.
 
 Counts: major 1 · minor 13 · style 3 (17 change lines).
+
+## Pass 2
+
+Checked: units.json re-read in full: grammar labels, original → `l` word by word, `l` ↔ `i`, no remembered English, consistency with 024/025 and the house list. Each claim that cites 024/025 was checked against those parts (Jāīsare and Kosiya Indradinna in §4, Kāsava-gotteṇaṃ in §5, Uccānāgari/Uccairnāgara and Vajrasvāmin in 025). Pass 1's changes were found in place. Every one of the 164 gloss.json entries and the __broaden__ block was checked against the form in the text and against the units' notes. Every "Jacobi" tag was looked up in the glossary OCR (both scans). Spellings were checked on the page images where they mattered: pp. 135, 136, 145, 149, 150, 158, 164–166. novel-forms.json and gloss.json have the same keys. A script made the changes and asserted that every unit `t` and every gloss key stayed the same.
+
+### Changes — units.json
+- 10 · n · minor · Jacobi's glossary enters this branch as "Nāilī, name of a śākhā, ajja°, Th. 11", with a long ā (p. 150). It also lists "Nāila n. pr. Th. 4, 11". The note did not report this, although it bears on both the doubtful reading and the identity of the branch · reported. The text is kept as read from the page. "traced to Vajrasena himself" said as fact what unit 9 only calls probable · now "to Vairaseṇiya, probably Vajrasena himself".
+- 8 · n · minor · Jacobi's glossary prints Baṃbhadīviyā with ī (p. 158). This supports the doubtful long ī · added.
+- 4 · n · minor · Jacobi's glossary enters "Uccanāgarī n. of a çâkhâ Th. 9, 10" (p. 135), the form printed in §10 · added.
+- 31 · n · style · samyaktva: "tv → tt" → "ktv → tt".
+
+### Changes — gloss.json
+- jāisare, jāisarassa · lemma · major · "Jacobi: Jāisara". The glossary prints "Jâîsara (Jâissara) n. pr." (p. 145) · now "Jacobi: Jāīsara (Jāissara), n. pr.".
+- vaṃde · gloss · minor · "1st sg. present, the older form for vaṃdāmi". The form is the 1st sg. present middle (Skt vande) · corrected (Jacobi's glossary: vaṃd- "°e Th. 13").
+- ajja-vinhussa · gloss · minor · "gen. sg. in -assa" for a u-stem · "-ussa".
+- kāsava-gottaṃ, kāsava-guttaṃ, māḍhara-gottaṃ, goyama-guttaṃ · gloss · minor · "acc. sg. neut.". These are adjective compounds that agree with a masculine name (only the bare gottaṃ in Kāsavaṃ gottaṃ is neuter) · "acc. sg. masc. in -aṃ, agreeing with the name".
+- thira-carittaṃ · gloss · minor · "acc. sg. neut." for an adjective compound qualifying Desigaṇi · "acc. sg. masc.".
+- guṇoveyaṃ · lemma, gloss · minor · the gloss called it guṇa "with its final a elided" + "oveya". It is guṇa + uveya with a + u → o, and Jacobi's lemma is uveya (upeta) · corrected.
+- suvvaya-gutte, suvvaya-guttassa, suvvayaṃ · lemma · minor · "Jacobi: n. pr., here a gotra". The glossary has a separate entry, "Suvvaya name of a gotra Th. 12, 13"; its "Suvvaya n. pr." is the Jina of §163 · "Jacobi: name of a gotra".
+- dhaṇagirī, ajja-dhaṇagirī, ajja-dhaṇagirissa, dhaṇagiriṃ · lemma · minor · "Jacobi: Dhanagiri". The glossary prints Dhaṇagiri (p. 149) · "Jacobi: n. pr.".
+- aṇuoga-dharaṃ · lemma · minor · "Jacobi: anuoga". The glossary prints aṇuoga (p. 130) · corrected.
+- ajja-vinhū, ajja-vinhussa, viṇhuṃ · lemma · minor · Jacobi has two entries: "Viṇhu (nh) n. pr. Th. 13" (p. 165) and "Vinhu n. pr. Th. 12" (p. 166) · "Jacobi: Vinhu and Viṇhu (nh), n. pr.".
+- uccanāgarī · lemma · minor · this gave Skt "Uccairnāgarī", but the units keep the name in Prakrit and cite only Uccairnāgara for the line · "Skt uncertain; Jacobi: Uccanāgarī, name of a śākhā; the line called Uccairnāgara in Sanskrit sources".
+- baṃbhadīviyā · lemma · minor · "Jacobi enters Baṃbhadīviya as a name" · now "Jacobi: Baṃbhadīviyā, name of a śākhā"; the scan remark is dropped (it is in the unit note).
+- ajja-vairaseṇie, ajja-vairaseṇiehiṃto · lemma · minor · "compare Vajrasena, Jacobi: Vairasena, n. pr." read as if Jacobi identified the two. His Vairasena is the man of §4, and Vairaseṇiya is not entered · reworded.
+- ajjanailī · lemma · minor · "ajja + Nailī?" · now gives Jacobi's "Nāilī, ajja°, name of a śākhā", with the uncertainty kept.
+- dujjiṃta-kanhe (Kanha) · gloss · minor · gave only the dvandva reading, where unit 21 leaves it open · "perhaps rather a plural of respect for one man" added.
+- kosiya · gloss · minor · pinned to the line ("taken with the two names that follow") · "bare stem, no case ending, as verse allows".
+- vahai · gloss · style · "here a present used of the past" · "also used of the past".
+- gottaṃ · gloss · style · pinned quotation "Kāśyapa (as to) clan" · "also set beside a name, 'as to clan'".
+- uttama-saṃmatta-satta-saṃjuttaṃ (saṃmatta) · lemma · style · "tv → tt" · "ktv → tt".
+- __broaden__ bhaddaṃ, sīhaṃ, kāsava-gotte · minor · each ended with a quoted line of this part · the quotations were removed and the senses kept. All three are needed: the known glosses give only "good fortune", "lion" and nom. sg.
+- __broaden__ vi · minor · not needed: the known gloss already has "'both' with dunni (dunni vi therā)", and adding the same sense for dunha only duplicates it · removed.
+- __broaden__ ajjajayaṃtī (new) · minor · the known gloss says the branch is "named after the elder Jayanta" (024). Here it springs from Ratha (unit 10) · added "in the detailed reading traced to the elder Raha (Ratha), not to Jayanta".
+
+### Gloss entries verified (no change)
+The glossary confirms these entries: Piyagaṃtha, Isidatta, Arihadatta, Isipāliya, Kubera, Seṇiya, Saṃtiseṇiya, Raha, Phaggumitta, Sivabhūi, Kuccha, Nakkhatta, Nakkha, Rakkha, Nāga, Jehila, Vuḍḍha, Saṃpaliya, Saṃghavāliya, Hattha, Dhamma, Sīha, Jaṃbu, Naṃdiya, Desigaṇi, Deviḍḍhi, Dujjiṃta, Kanha and Bhaddaya, each n. pr.; Kālaga, Kālagaya and Kālaya; Goyama, Kāsava, Kosiya, Māḍhara, Vāsiṭṭha (name of a gotra) and Vaccha (Vatsa); do (Gen. doṇhaṃ, duṇhaṃ (ṇh)); ja (Gen. jassa); satta (sattva), dhīra, gimha, cetta, chatta, miu, maddava, uvautta, tatto, tava, dama, sāhaga, laddhi, saṃjutta and sammatta; namaṃs- (√namasy); dhara. Every other case, number and gender label matches the form as used. Each compound has one entry per member, in order.
+
+### Findings refused / open
+- OPEN for the lead: §11 Ajjanailī. The page is faint, and the establish log saw no circumflex. Jacobi's glossary, however, has Nāilī, with ā, for this very branch. The text was not changed (`t` is fixed at this stage). If the establish step agrees, the text should read Ajjanāilī; the unit 10 note would then need its first sentence adjusted.
+- Unit 21 note is 1608 characters (build WARN). It introduces the hymn, the three verbs and the Dujjiṃta-kanhe question, and gives the footnotes. Nothing in it is redundant, so it is not cut.
+- ajja-iṃdadinne / ajja-iṃdadinnassa (known): the lemma says "Skt Indradatta", while the units write Indradinna. These are published known forms, not this part's, and not changed. Noted for a later sweep.
+- Ajjaseṇiyā and the other branch lemmas without Jacobi's "ajja°" entries: not added. The lemmas are correct, and the addition would be ornamental.
+
+Counts (pass 2): units.json — major 0 · minor 3 · style 1. gloss.json — major 1 · minor 19 · style 3 (23 change lines).

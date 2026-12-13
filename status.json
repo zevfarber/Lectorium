@@ -13,7 +13,7 @@
 ]
 },
 "Middle Egyptian": {
-"texts": 55,
+"texts": 58,
 "clips": 42,
 "checked": 0,
 "flagged": 0,
@@ -92,18 +92,17 @@
 },
 "Sanskrit": {
 "texts": 147,
-"clips": 2927,
-"checked": 2927,
-"flagged": 1276,
-"texts_done": 93,
+"clips": 5211,
+"checked": 5211,
+"flagged": 2310,
+"texts_done": 147,
 "texts_clean": 0,
 "groups": [
-"listened",
-"no-audio"
+"listened"
 ]
 },
 "Prakrit": {
-"texts": 24,
+"texts": 25,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -183,7 +182,7 @@
 },
 "Ancient Greek": {
 "texts": 692,
-"clips": 10782,
+"clips": 11336,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -216,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 361,
-"clips": 21270,
-"checked": 21270,
-"flagged": 92,
-"texts_done": 361,
-"texts_clean": 291,
+"texts": 365,
+"clips": 21398,
+"checked": 21398,
+"flagged": 93,
+"texts_done": 365,
+"texts_clean": 294,
 "groups": [
 "listened"
 ]
@@ -293,7 +292,7 @@
 ]
 },
 "Pali": {
-"texts": 8,
+"texts": 9,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -305,11 +304,11 @@
 },
 "Russian": {
 "texts": 43,
-"clips": 1261,
-"checked": 1261,
-"flagged": 38,
-"texts_done": 30,
-"texts_clean": 22,
+"clips": 1513,
+"checked": 1513,
+"flagged": 48,
+"texts_done": 36,
+"texts_clean": 26,
 "groups": [
 "listened",
 "no-audio"
@@ -3778,6 +3777,12 @@
 },
 {
 "id": "kalpasutra-024",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-025",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -11231,62 +11236,62 @@
 {
 "id": "iliad-041",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "iliad-042",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 43,
+"group": "phoneme"
 },
 {
 "id": "iliad-043",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 55,
+"group": "phoneme"
 },
 {
 "id": "iliad-044",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 53,
+"group": "phoneme"
 },
 {
 "id": "iliad-045",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 62,
+"group": "phoneme"
 },
 {
 "id": "iliad-046",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 70,
+"group": "phoneme"
 },
 {
 "id": "iliad-047",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 74,
+"group": "phoneme"
 },
 {
 "id": "iliad-048",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 48,
+"group": "phoneme"
 },
 {
 "id": "iliad-049",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 48,
+"group": "phoneme"
 },
 {
 "id": "iliad-050",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 52,
+"group": "phoneme"
 },
 {
 "id": "iliad-051",
@@ -17301,6 +17306,54 @@
 "done": true
 },
 {
+"id": "nights-361",
+"language": "Arabic",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 0,
+"broken": 0,
+"worst": 0.057,
+"mean": 0.008,
+"done": true
+},
+{
+"id": "nights-362",
+"language": "Arabic",
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 0,
+"broken": 0,
+"worst": 0.077,
+"mean": 0.014,
+"done": true
+},
+{
+"id": "nights-363",
+"language": "Arabic",
+"clips": 21,
+"group": "listened",
+"checked": 21,
+"flagged": 0,
+"broken": 0,
+"worst": 0.028,
+"mean": 0.006,
+"done": true
+},
+{
+"id": "nights-364",
+"language": "Arabic",
+"clips": 40,
+"group": "listened",
+"checked": 40,
+"flagged": 1,
+"broken": 0,
+"worst": 0.158,
+"mean": 0.016,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -22143,6 +22196,12 @@
 "group": "no-audio"
 },
 {
+"id": "dhammapada-009",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "shiva-purana-001",
 "language": "Sanskrit",
 "clips": 49,
@@ -22157,68 +22216,134 @@
 {
 "id": "shiva-purana-002",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 89,
+"group": "listened",
+"checked": 89,
+"flagged": 40,
+"broken": 0,
+"worst": 1.4,
+"mean": 0.194,
+"done": true
 },
 {
 "id": "shiva-purana-003",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 83,
+"group": "listened",
+"checked": 83,
+"flagged": 40,
+"broken": 0,
+"worst": 0.379,
+"mean": 0.158,
+"done": true
 },
 {
 "id": "shiva-purana-004",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 39,
+"group": "listened",
+"checked": 39,
+"flagged": 20,
+"broken": 0,
+"worst": 0.333,
+"mean": 0.158,
+"done": true
 },
 {
 "id": "shiva-purana-005",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 72,
+"group": "listened",
+"checked": 72,
+"flagged": 18,
+"broken": 0,
+"worst": 1.364,
+"mean": 0.153,
+"done": true
 },
 {
 "id": "shiva-purana-006",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 86,
+"group": "listened",
+"checked": 86,
+"flagged": 40,
+"broken": 0,
+"worst": 0.299,
+"mean": 0.142,
+"done": true
 },
 {
 "id": "shiva-purana-007",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 66,
+"group": "listened",
+"checked": 66,
+"flagged": 28,
+"broken": 0,
+"worst": 0.4,
+"mean": 0.154,
+"done": true
 },
 {
 "id": "shiva-purana-008",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 64,
+"group": "listened",
+"checked": 64,
+"flagged": 27,
+"broken": 0,
+"worst": 0.225,
+"mean": 0.145,
+"done": true
 },
 {
 "id": "shiva-purana-009",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "listened",
+"checked": 56,
+"flagged": 27,
+"broken": 0,
+"worst": 0.364,
+"mean": 0.155,
+"done": true
 },
 {
 "id": "shiva-purana-010",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 76,
+"group": "listened",
+"checked": 76,
+"flagged": 27,
+"broken": 0,
+"worst": 0.342,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "shiva-purana-011",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 16,
+"broken": 0,
+"worst": 0.274,
+"mean": 0.151,
+"done": true
 },
 {
 "id": "shiva-purana-012",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "listened",
+"checked": 41,
+"flagged": 14,
+"broken": 0,
+"worst": 0.357,
+"mean": 0.131,
+"done": true
 },
 {
 "id": "shiva-purana-013",
@@ -22481,8 +22606,14 @@
 {
 "id": "repka",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 10,
+"group": "listened",
+"checked": 10,
+"flagged": 0,
+"broken": 0,
+"worst": 0.09,
+"mean": 0.034,
+"done": true
 },
 {
 "id": "kurochka",
@@ -22499,8 +22630,14 @@
 {
 "id": "terem-mukhi",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 63,
+"group": "listened",
+"checked": 63,
+"flagged": 1,
+"broken": 0,
+"worst": 0.154,
+"mean": 0.012,
+"done": true
 },
 {
 "id": "lisa-i-zhuravl",
@@ -23093,8 +23230,14 @@
 {
 "id": "ramayana-049",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "listened",
+"checked": 23,
+"flagged": 16,
+"broken": 0,
+"worst": 0.397,
+"mean": 0.173,
+"done": true
 },
 {
 "id": "ramayana-050",
@@ -23123,32 +23266,62 @@
 {
 "id": "ramayana-052",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 9,
+"broken": 0,
+"worst": 0.288,
+"mean": 0.14,
+"done": true
 },
 {
 "id": "ramayana-053",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "listened",
+"checked": 27,
+"flagged": 14,
+"broken": 0,
+"worst": 0.4,
+"mean": 0.173,
+"done": true
 },
 {
 "id": "ramayana-054",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 7,
+"broken": 0,
+"worst": 0.299,
+"mean": 0.141,
+"done": true
 },
 {
 "id": "ramayana-055",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 12,
+"broken": 0,
+"worst": 0.324,
+"mean": 0.129,
+"done": true
 },
 {
 "id": "ramayana-056",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "listened",
+"checked": 28,
+"flagged": 11,
+"broken": 0,
+"worst": 0.268,
+"mean": 0.146,
+"done": true
 },
 {
 "id": "ramayana-057",
@@ -23165,92 +23338,182 @@
 {
 "id": "ramayana-058",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "listened",
+"checked": 26,
+"flagged": 10,
+"broken": 0,
+"worst": 0.259,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "ramayana-059",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "listened",
+"checked": 23,
+"flagged": 9,
+"broken": 0,
+"worst": 0.217,
+"mean": 0.135,
+"done": true
 },
 {
 "id": "ramayana-060",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "listened",
+"checked": 35,
+"flagged": 17,
+"broken": 0,
+"worst": 0.23,
+"mean": 0.151,
+"done": true
 },
 {
 "id": "ramayana-061",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 14,
+"broken": 0,
+"worst": 0.25,
+"mean": 0.163,
+"done": true
 },
 {
 "id": "ramayana-062",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 29,
+"group": "listened",
+"checked": 29,
+"flagged": 12,
+"broken": 0,
+"worst": 0.405,
+"mean": 0.153,
+"done": true
 },
 {
 "id": "ramayana-063",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 30,
+"group": "listened",
+"checked": 30,
+"flagged": 13,
+"broken": 0,
+"worst": 0.236,
+"mean": 0.129,
+"done": true
 },
 {
 "id": "ramayana-064",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "listened",
+"checked": 23,
+"flagged": 11,
+"broken": 0,
+"worst": 0.278,
+"mean": 0.153,
+"done": true
 },
 {
 "id": "ramayana-065",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 37,
+"group": "listened",
+"checked": 37,
+"flagged": 11,
+"broken": 0,
+"worst": 0.281,
+"mean": 0.131,
+"done": true
 },
 {
 "id": "ramayana-066",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "listened",
+"checked": 28,
+"flagged": 16,
+"broken": 0,
+"worst": 0.247,
+"mean": 0.149,
+"done": true
 },
 {
 "id": "ramayana-067",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "listened",
+"checked": 28,
+"flagged": 13,
+"broken": 0,
+"worst": 0.278,
+"mean": 0.15,
+"done": true
 },
 {
 "id": "ramayana-068",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 20,
+"group": "listened",
+"checked": 20,
+"flagged": 6,
+"broken": 0,
+"worst": 0.333,
+"mean": 0.133,
+"done": true
 },
 {
 "id": "ramayana-069",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 19,
+"group": "listened",
+"checked": 19,
+"flagged": 8,
+"broken": 0,
+"worst": 0.291,
+"mean": 0.154,
+"done": true
 },
 {
 "id": "ramayana-070",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 19,
+"broken": 0,
+"worst": 0.368,
+"mean": 0.154,
+"done": true
 },
 {
 "id": "ramayana-071",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "listened",
+"checked": 25,
+"flagged": 13,
+"broken": 0,
+"worst": 0.231,
+"mean": 0.143,
+"done": true
 },
 {
 "id": "ramayana-072",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "listened",
+"checked": 26,
+"flagged": 16,
+"broken": 0,
+"worst": 0.309,
+"mean": 0.163,
+"done": true
 },
 {
 "id": "ramayana-073",
@@ -23267,8 +23530,14 @@
 {
 "id": "ramayana-074",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 26,
+"group": "listened",
+"checked": 26,
+"flagged": 19,
+"broken": 0,
+"worst": 0.389,
+"mean": 0.191,
+"done": true
 },
 {
 "id": "ramayana-075",
@@ -23285,44 +23554,86 @@
 {
 "id": "ramayana-076",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 25,
+"group": "listened",
+"checked": 25,
+"flagged": 11,
+"broken": 0,
+"worst": 0.239,
+"mean": 0.137,
+"done": true
 },
 {
 "id": "ramayana-077",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "listened",
+"checked": 31,
+"flagged": 11,
+"broken": 0,
+"worst": 0.262,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "ramayana-078",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "listened",
+"checked": 51,
+"flagged": 30,
+"broken": 0,
+"worst": 0.354,
+"mean": 0.159,
+"done": true
 },
 {
 "id": "ramayana-079",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 58,
+"group": "listened",
+"checked": 58,
+"flagged": 27,
+"broken": 0,
+"worst": 0.328,
+"mean": 0.149,
+"done": true
 },
 {
 "id": "ramayana-080",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "listened",
+"checked": 50,
+"flagged": 31,
+"broken": 0,
+"worst": 0.265,
+"mean": 0.157,
+"done": true
 },
 {
 "id": "ramayana-081",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 46,
+"group": "listened",
+"checked": 46,
+"flagged": 20,
+"broken": 0,
+"worst": 0.26,
+"mean": 0.141,
+"done": true
 },
 {
 "id": "ramayana-082",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 27,
+"group": "listened",
+"checked": 27,
+"flagged": 16,
+"broken": 0,
+"worst": 0.246,
+"mean": 0.157,
+"done": true
 },
 {
 "id": "ramayana-083",
@@ -23339,86 +23650,170 @@
 {
 "id": "ramayana-084",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 37,
+"group": "listened",
+"checked": 37,
+"flagged": 13,
+"broken": 0,
+"worst": 0.277,
+"mean": 0.141,
+"done": true
 },
 {
 "id": "ramayana-085",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 40,
+"group": "listened",
+"checked": 40,
+"flagged": 17,
+"broken": 0,
+"worst": 0.274,
+"mean": 0.146,
+"done": true
 },
 {
 "id": "ramayana-086",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 67,
+"group": "listened",
+"checked": 67,
+"flagged": 27,
+"broken": 0,
+"worst": 0.286,
+"mean": 0.14,
+"done": true
 },
 {
 "id": "ramayana-087",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 24,
+"broken": 0,
+"worst": 0.371,
+"mean": 0.165,
+"done": true
 },
 {
 "id": "ramayana-088",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "listened",
+"checked": 31,
+"flagged": 21,
+"broken": 0,
+"worst": 0.317,
+"mean": 0.178,
+"done": true
 },
 {
 "id": "ramayana-089",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 116,
+"group": "listened",
+"checked": 116,
+"flagged": 47,
+"broken": 0,
+"worst": 0.258,
+"mean": 0.144,
+"done": true
 },
 {
 "id": "ramayana-090",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 28,
+"group": "listened",
+"checked": 28,
+"flagged": 14,
+"broken": 0,
+"worst": 0.303,
+"mean": 0.147,
+"done": true
 },
 {
 "id": "ramayana-091",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 69,
+"group": "listened",
+"checked": 69,
+"flagged": 25,
+"broken": 0,
+"worst": 0.265,
+"mean": 0.143,
+"done": true
 },
 {
 "id": "ramayana-092",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 50,
+"group": "listened",
+"checked": 50,
+"flagged": 22,
+"broken": 0,
+"worst": 0.275,
+"mean": 0.143,
+"done": true
 },
 {
 "id": "ramayana-093",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 48,
+"group": "listened",
+"checked": 48,
+"flagged": 17,
+"broken": 0,
+"worst": 0.279,
+"mean": 0.135,
+"done": true
 },
 {
 "id": "ramayana-094",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 23,
+"group": "listened",
+"checked": 23,
+"flagged": 13,
+"broken": 0,
+"worst": 0.328,
+"mean": 0.167,
+"done": true
 },
 {
 "id": "ramayana-095",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 18,
+"broken": 0,
+"worst": 0.279,
+"mean": 0.152,
+"done": true
 },
 {
 "id": "ramayana-096",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "listened",
+"checked": 41,
+"flagged": 23,
+"broken": 0,
+"worst": 0.261,
+"mean": 0.145,
+"done": true
 },
 {
 "id": "ramayana-097",
 "language": "Sanskrit",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "listened",
+"checked": 56,
+"flagged": 34,
+"broken": 0,
+"worst": 0.28,
+"mean": 0.165,
+"done": true
 },
 {
 "id": "ramayana-098",
@@ -23459,8 +23854,14 @@
 {
 "id": "sestritsa-alenushka",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 72,
+"group": "listened",
+"checked": 72,
+"flagged": 9,
+"broken": 0,
+"worst": 0.235,
+"mean": 0.064,
+"done": true
 },
 {
 "id": "lisichka-sestrichka-a",
@@ -23537,8 +23938,14 @@
 {
 "id": "snegurushka-i-lisa",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 31,
+"group": "listened",
+"checked": 31,
+"flagged": 0,
+"broken": 0,
+"worst": 0.038,
+"mean": 0.003,
+"done": true
 },
 {
 "id": "kot-i-lisa",
@@ -23705,8 +24112,14 @@
 {
 "id": "svinya-i-volk",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 7,
+"group": "listened",
+"checked": 7,
+"flagged": 0,
+"broken": 0,
+"worst": 0.033,
+"mean": 0.01,
+"done": true
 },
 {
 "id": "medved",
@@ -23783,8 +24196,14 @@
 {
 "id": "sobaka-i-dyatel",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 69,
+"group": "listened",
+"checked": 69,
+"flagged": 0,
+"broken": 0,
+"worst": 0.061,
+"mean": 0.008,
+"done": true
 },
 {
 "id": "orel-i-vorona",
@@ -23830,6 +24249,24 @@
 },
 {
 "id": "sinuhe-04",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "sinuhe-05",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "sinuhe-06",
+"language": "Middle Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "sinuhe-07",
 "language": "Middle Egyptian",
 "clips": 0,
 "group": "no-audio"

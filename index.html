@@ -807,6 +807,14 @@
   .rdRvLbl { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-right: 2px; }
   .rdChip { font: inherit; font-size: .78rem; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
   .rdChip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .prevCard { margin-top: 10px; padding: 12px 14px; border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
+  .prevHd { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 700; margin-bottom: 4px; }
+  .prevHd span { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--muted); margin-left: 4px; }
+  .prevCard p { margin: 4px 0 8px; font-family: Georgia, 'Noto Serif', serif; font-size: .98rem; line-height: 1.5; }
+  .prevQ { font-size: .88rem; margin: 6px 0 10px; }
+  .prevQl { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 2px; }
+  .prevA { margin-top: 6px; color: var(--accent); }
+  .prevGo { font-family: system-ui, sans-serif; font-size: .9rem; padding: 7px 16px; border-radius: 6px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
   .rdRvNote { margin-top: 6px; font-size: .8rem; color: var(--muted); }
   .wftBox { font-family: system-ui, 'Noto Sans', sans-serif; }
   .wftW { display: block; width: 100%; text-align: left; padding: 9px 12px; margin: 0 0 7px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); cursor: pointer; font: inherit; }
@@ -8898,7 +8906,7 @@ function rpRender(light){
       '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 1) ? ' on' : '') + '" data-rv="1" title="After you read: the words you looked up today">' + (rvOn(rpCtx.wk, 1) ? '\u2713 ' : '') + 'Words from today</button>' +
       '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 2) ? ' on' : '') + '" data-rv="2" title="Before you read: a short recap of where the story is">' + (rvOn(rpCtx.wk, 2) ? '\u2713 ' : '') + 'Previously</button>' +
       (rvOn(rpCtx.wk, 1) ? '<button type="button" class="rdBtn" id="rdDone">Done for today</button>' : '') + '</div>' +
-    (rvOn(rpCtx.wk, 2) ? '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>' : '');
+    (rvOn(rpCtx.wk, 2) ? prevHtml(rpCtx.wk) : '');
   if (offer) {
     const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
     h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a pace for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
@@ -8912,6 +8920,9 @@ function rpRender(light){
   $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
   box.querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { const bit = +b.dataset.rv, k = '_rv|' + rpCtx.wk, cur = (RP.th[k] && RP.th[k].on) || 0; RP.th[k] = { on: cur ^ bit, t: Date.now() }; rpSave(); rpRender(); });
   if ($('rdDone')) $('rdDone').onclick = () => openWft(rpCtx.wk, false);
+  if ($('prevAns')) $('prevAns').onclick = () => { $('prevA').style.display = ''; $('prevAns').style.display = 'none'; };
+  if ($('prevGo')) $('prevGo').onclick = () => { RP.off['_prev|' + rpCtx.wk] = Date.now(); rpSave(); rpRender(); };
+  if ($('prevAgain')) $('prevAgain').onclick = () => { delete RP.off['_prev|' + rpCtx.wk]; rpSave(); rpRender(); };
   box.querySelectorAll('.rdOffer button').forEach(b => b.onclick = () => {
     const v = b.dataset.g;
     if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
@@ -8966,6 +8977,41 @@ function openWft(wk, finished){
   $('wftModal').classList.add('open');
 }
 function closeWft(){ $('wftModal').classList.remove('open'); }
+
+/* "Previously" (content, before reading). Recaps are written ahead in the pipeline, one file per
+   work (recaps/index.json maps work -> file); each part has segments, each covering its part up to
+   a sentence index. Only segments the reader has already passed are shown (no spoilers): the last
+   two, with the last one's optional question. Shown once a day per text; "Start reading" puts it
+   away until the next day, and "Previously" brings it back. */
+let RECAP_IDX = null; const RECAPS = {};
+const recapIdxP = fetch('recaps/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { RECAP_IDX = d || {}; }).catch(() => { RECAP_IDX = {}; });
+function recapFor(wk){
+  const w = workOfKey(wk); if (!w || !RECAP_IDX) return null;
+  const f = RECAP_IDX[w.label]; if (!f) return null;
+  if (RECAPS[f] === undefined) { RECAPS[f] = null; fetch(f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { RECAPS[f] = d || false; if (rpCtx && rpCtx.wk === wk) rpRender(); }).catch(() => { RECAPS[f] = false; }); }
+  return RECAPS[f];
+}
+function prevSegments(wk){
+  const R = recapFor(wk), w = workOfKey(wk); if (!R || !R.parts || !w || !story) return [];
+  const cur = w.indices.findIndex(i => MANIFEST[i].id === story.id), pos = rpPosOf(story.id), out = [];
+  w.indices.forEach((mi, k) => { if (k > cur) return; (R.parts[MANIFEST[mi].id] || []).forEach(g => { if (k < cur || g.upTo <= pos) out.push(g); }); });
+  return out.slice(-2);
+}
+function prevHtml(wk){
+  const w = workOfKey(wk);
+  if (RECAP_IDX && w && !RECAP_IDX[w.label]) return '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>';
+  const R = recapFor(wk); if (!R) return '';
+  const segs = prevSegments(wk);
+  if (!segs.length) return '<div class="rdRvNote">Previously: once you have read a little, a short recap of where the story stands will appear here before you read.</div>';
+  const off = RP.off['_prev|' + wk];
+  if (off && dayKey(new Date(off)) === dayKey()) return '<div class="rdRvNote"><button type="button" class="rdBtn" id="prevAgain">Show Previously</button></div>';
+  const last = segs[segs.length - 1];
+  return '<div class="prevCard"><div class="prevHd">Previously' + (segs[0].lines ? ' <span>' + escapeHtml(segs[0].lines.split('\u2013')[0] + (segs.length > 1 || segs[0].lines.includes('\u2013') ? '\u2013' + last.lines.split('\u2013').pop() : '')) + '</span>' : '') + '</div>' +
+    segs.map(g => '<p>' + escapeHtml(g.text) + '</p>').join('') +
+    (last.q ? '<div class="prevQ"><span class="prevQl">One question to settle in (optional)</span> ' + escapeHtml(last.q) +
+      ' <button type="button" class="rdBtn" id="prevAns">Show answer</button><div class="prevA" id="prevA" style="display:none">' + escapeHtml(last.a || '') + '</div></div>' : '') +
+    '<button type="button" class="hmBtn prevGo" id="prevGo">Start reading</button></div>';
+}
 
 /* ---- the goal panel ---- */
 let goalWk = null;
@@ -9128,7 +9174,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
     .then(r => r.ok ? r.json() : {}).then(d => { PROGRESS = (d && d.inProgress) || {}; }).catch(() => {});
   fetch('stories.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
-    .then(data => Promise.all([progressP, sizesP]).then(() => data))
+    .then(data => Promise.all([progressP, sizesP, recapIdxP]).then(() => data))
     .then(data => {
       MANIFEST = (data && data.stories) || [];
       let last = null;

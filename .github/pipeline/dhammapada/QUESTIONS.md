@@ -32,3 +32,8 @@ The 1855 print sets an acute over the a of -ṭhitaṃ in v. 128 (yatthaṭṭhi
 object of na-ppasahetha; v. 127 has yatthaṭṭhito) and 1900 has -tthitam. Decided meanwhile: the established text keeps
 the letter as printed (as naṅgarūpamaṃ in 003); the drafter should read -ṭhitaṃ and say so in the note. Zev: keep, or
 correct to yatthaṭṭhitaṃ?
+
+## 2026-12-13 · dhammapada-011 (establish) — v. 147 dhuvaṇ
+Fausbøll 1855 prints dhuvaṇ (dot under n) before ṭhiti; 1900 prints dhuvaṃ and footnotes "Sk dhuvaṇ". Kept as printed
+(the edition's letter); Devanagari will show ण. Decided meanwhile: the drafter reads it as dhuvaṃ "lasting" and says so
+in the note. If Zev prefers ṃ for display, change the one letter and re-pin.

@@ -14,7 +14,7 @@
 | dhammapada-008 | The Thousands | Dhp 100–115 | published |
 | dhammapada-009 | Evil | Dhp 116–128 | published |
 | dhammapada-010 | The Rod | Dhp 129–145 | published |
-| dhammapada-011 | Old Age | Dhp 146–156 | todo |
+| dhammapada-011 | Old Age | Dhp 146–156 | established |
 | dhammapada-012 | The Self | Dhp 157–166 | todo |
 | dhammapada-013 | The World | Dhp 167–178 | todo |
 | dhammapada-014 | The Buddha | Dhp 179–196 | todo |

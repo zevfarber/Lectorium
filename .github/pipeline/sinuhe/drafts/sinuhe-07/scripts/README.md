@@ -5,3 +5,4 @@ Build and check:  PYTHONDONTWRITEBYTECODE=1 python3 build.py && PYTHONDONTWRITEB
 words.spec format: key | reading | say | roles | morph   (see the head of ../../sinuhe-05/scripts/words-1.spec)
 units_text.py: TITLE, PART, ABOUT, UNITS = [(first_word, last_word, p, l, i, n[, extra]), ...]
 Once a reviewer edits units.json directly, these sources are STALE.
+NOTE: words.spec and units_text.py are STALE after review pass 1 (2026-12-13); units.json is the source.

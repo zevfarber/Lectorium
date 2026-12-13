@@ -3370,3 +3370,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1247L21: the adjudicator proposed الايآم (madda). At magnification the mark is a shadda with a fatha stroke over the ي, so it is archived as الايّام. The same line also carries faint marks on يوما and الى that neither pass recorded. They are left unrecorded as doubtful.
 - Misprints are archived as printed, for the publishing runs to judge: P1249L12 اصفا (sense اسفا), P1250L05 واقوا به (sense واتوا به), P1250L09 فلزس (sense فارس), P1250L11 اظوف (sense اطوف), P1251L19 برءها (the hamza has no و seat; P1251L07 prints برؤها), P1253L14 الجازية (sense الجارية), P1252L16 للمك (both passes; sense للملك).
 - Nothing waits on the owner.
+
+## Night 367 (P1245L14–P1247L13, published 2026-12-13, unattended)
+- Library label: `Night 367 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
+- Kept as printed, read by sense and noted: P1246L11 سمعتُ (the print's ḍamma would make it 'I heard'; read samiʿati, 'she heard', mark kept); P1245L17 ثمَ (printed fatḥa kept, shadda added); P1245L18 تركبها said to a woman (levelled 2fs, Middle Arabic); P1246L06 عرفتني read ʿarraftanī (form II; ʿaraftanī possible); P1246L09 وكان استولي عليها (subject read as the prince); كادان, فا متلأ, وشدّوثاقها as the print spaces them; مولائي, علي, استولي, صناعتى, اسوء, السوال as spelt. Nothing waits on the owner.

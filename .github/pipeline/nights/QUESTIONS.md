@@ -3363,3 +3363,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 366 (P1244L06–P1245L13, published 2026-12-13, unattended)
 - Library label: `Night 366 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
 - Kept as printed, read by sense and noted: P1244L12–13 فقصده (masculine -hu read as the perfume, al-ṭīb, not the feminine rāʾiḥa); P1245L05 قلت for قالت (dagger alif); P1245L08 فلونلتِ (fa-law nilti, run together); P1245L07 احداً (tanwīn on the alif as printed); علي, اتي, شيأ, ليهيّأ as the edition spells them. Glossary: existing entries for الْحَشِيشِ, فَقَصَدَهُ, فَعِنْدَهُ, نَالَهُ extended with this night's senses, not rewritten. Nothing waits on the owner.
+
+## Transcription PDF 1268–1275 (pp. 1246–1253, 2026-12-13, unattended)
+- Night labels 368 (P1247L14), 369 (P1249L15), 370 (P1252L04, الموفية للسبعين) are each on their own centred line, marked h, with the dagger alif in الثلٰثمائة. The ordinals are spelled correctly.
+- The adjudicator read the page joins and found two places where both passes agreed on a misreading. I checked each crop and corrected both by hand: P1247L01 مقالها (both passes had من الماء) and P1253L01 فيه (both had ليه).
+- P1247L21: the adjudicator proposed الايآم (madda). At magnification the mark is a shadda with a fatha stroke over the ي, so it is archived as الايّام. The same line also carries faint marks on يوما and الى that neither pass recorded. They are left unrecorded as doubtful.
+- Misprints are archived as printed, for the publishing runs to judge: P1249L12 اصفا (sense اسفا), P1250L05 واقوا به (sense واتوا به), P1250L09 فلزس (sense فارس), P1250L11 اظوف (sense اطوف), P1251L19 برءها (the hamza has no و seat; P1251L07 prints برؤها), P1253L14 الجازية (sense الجارية), P1252L17 للمك (both passes; sense للملك).
+- Nothing waits on the owner.

@@ -41,3 +41,41 @@ All 18 `t` fields checked by script against packet.md: byte-identical. `l` and `
 - Cross-references checked as true: v. 129 → v. 135 (herdsman's stick); v. 137 → vv. 138–140 lower-case starts; v. 142 → v. 141; v. 144 → v. 143b; v. 145 → v. 80 (only paṇḍitā/subbatā and namayantī differ). House renderings checked: dummedha, duppañña, kamma, niraya, samaṇa, bhikkhu, sīla, viriya, saddhā, gocara, nibbāna, usukāra, nettika, tacchaka, santa.
 
 Pass 1: 3 major, 10 minor, 3 style
+
+## Pass 2 (gloss + text)
+
+The keys match exactly: there are 120 non-broaden keys, and they are the same as novel-forms.json. Member counts per joined group or compound are in order.
+
+### Changes
+
+- sehi · gloss · major · lemma was "saka (Skt svaka)", glossed as "short form of sakehi". This contradicts the corrected note: sehi is the instrumental plural of sa. · Changed the lemma to "sa (Skt sva)" and the gloss to "instr. pl.; saka is the longer stem".
+- cittakkhepaṃ · gloss · major · The gloss said "the final t doubles before k". That grammar is invented: the k of the doubled kkh belongs to khepa. · Removed the claim from member 1 and put "kh doubled to kkh after the first member" on member 2.
+- pabhaṃguṇaṃ · gloss · major · The gloss offered "the adjective pabhaṅgu … in the accusative" as an alternative. The accusative of pabhaṅgu would be pabhaṅguṃ, so the alternative cannot produce this form. · Rewrote the entry: the lemma is now pabhaṅguṇa, a rare noun apparently from pa + bhañj beside the adjective pabhaṅgu, with the form marked uncertain and the sense resting on context. This matches the note.
+- rajovajallaṃ · gloss · major · The gloss lemmatised "vajalla" as a word. It is not a Pali dictionary form. · Member 2 is now jalla, "dirt", with the v marked as of unclear origin. I added the same to the v. 141 note in units.json.
+- appabodhati · gloss · major · The gloss still had the two-way analysis, with "p doubled after the prefix" and "the first is the likelier fit". Both were withdrawn in pass 1. · Replaced it with the three divisions from the note: apa-bodhati with the doubling unexplained, a- + pabodhati, and appa- + bodhati. None is given as certain.
+- ’si · gloss · minor · The lemma was "atthi / asi (Skt asi)": it mixes a form into the dictionary form. · Changed the lemma to "atthi (Skt asti)" and put asi in the gloss.
+- sārambhakathā, sārambho · lemma · minor · "(Skt sārambha)" is doubtful, since the Sanskrit counterpart is saṃrambha. · Removed the Sanskrit.
+- sace · lemma · minor · "(Skt sacet)" is not a secure Sanskrit equivalent. · Removed it.
+- thaṇḍilasāyikā · gloss · minor · sāyikā was labelled "nom. pl. fem." as if it were an adjective. -ikā is a feminine noun of the practice, singular or plural. · Corrected the label.
+- nāsakā · gloss · minor · The gloss added a speculative "destroyer, from nāseti" alternative. Nothing supports it and the note does not have it. · Dropped it; the hedge stays and matches the note.
+- kasāniviṭṭho · gloss · minor · "touched, struck" was given as certain. · Hedged as the note now is: the sense rests on context.
+- pahassatha · gloss · minor · The lemma was "pajahati / pahāti". The second form is doubtful. · Changed the lemma to "pajahati (Skt prajahāti)" and noted the future stem pahass- and that the word does not come from hasati.
+- neresi · gloss · minor · The gloss called the division "the editor's reading". That is unclear and does not match the note. · Changed it to "usually divided na + īresi … likely, not certain".
+- __broaden__ mā · minor · "mā karittha" is an example I cannot confirm as attested in this form. · Dropped it; the entry now reads "also with an aorist without the augment (as mā voca)".
+- __broaden__ taṃ · minor · "written taṃ for tvaṃ" was misleading: taṃ is an accusative form of tvaṃ in its own right, not a spelling of it. · Changed to "acc. sg. of tvaṃ, beside the form tvaṃ".
+- gocaraṃ · gloss · style · "nom./acc. sg. neut." was given, but gocara is masculine. · Dropped it.
+- paṃkā · gloss · style · The gender was missing. · Added "masc.".
+- niyato · gloss · style · "past participle of niyameti" is wrong: niyameti is the causative. · Changed to "past participle, ni + yam".
+- daṇḍassa, sabbe · gloss · style · The daṇḍassa gloss was pinned to this line ("the thing feared after verbs of fearing"). sabbe left out acc. pl. · Made both general.
+- __broaden__ dussati · style · The entry was a bare syntax remark and added no sense. · Reworded as a sense: "against someone (with the locative of the one wronged)".
+
+### Considered and refused
+
+- __broaden__ te, ca, atha: each is needed (te = "you" in v. 134, ca … ca in v. 135, atha "and yet" in v. 136), correct and general. Kept.
+- ghātaye "short ending -e" and pāpuṇe: consistent with the notes and the house practice (passe, -e for -eyya). Kept.
+- anappaka (Skt analpaka), kaṃsa, upahata (upahanati): the equivalents are secure. Kept.
+- anāsakā "nom. pl.": consistent with the note's "fastings". Kept.
+- dummedho "witless": the house `l` rendering. Kept.
+- Re-read units.json as a whole. Apart from rajovajallaṃ, the notes and glosses now agree on sehi, appabodhati, pabhaṃguṇaṃ, neresi, nāsakā, kasāniviṭṭho and pahassatha. No further text changes.
+
+Pass 2: 5 major, 10 minor, 5 style

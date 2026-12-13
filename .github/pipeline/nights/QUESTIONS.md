@@ -3359,3 +3359,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 364 (P1241L01–P1242L22, published 2026-12-13, unattended)
 - Library label: `Night 364 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
 - Kept as printed, read by sense and noted: P1241L12 هالكت (read hālikatan, f. participle with open tāʾ; possibly a slip for halaktu); P1241L04 ونزله (read nazzalahu, form II); P1241L06 لا هي ولا جواريها (nominative hiya where Classical wants iyyāhā); P1241L18 ملكي (mulkī; milkī possible); P1242L10 يسير with object (read yusayyiru, II); P1242L19 لاهيّأ (li-uhayyiʾa, hamza on alif).
+
+## Night 366 (P1244L06–P1245L13, published 2026-12-13, unattended)
+- Library label: `Night 366 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
+- Kept as printed, read by sense and noted: P1244L12–13 فقصده (masculine -hu read as the perfume, al-ṭīb, not the feminine rāʾiḥa); P1245L05 قلت for قالت (dagger alif); P1245L08 فلونلتِ (fa-law nilti, run together); P1245L07 احداً (tanwīn on the alif as printed); علي, اتي, شيأ, ليهيّأ as the edition spells them. Glossary: existing entries for الْحَشِيشِ, فَقَصَدَهُ, فَعِنْدَهُ, نَالَهُ, النَّافِعَةَ extended with this night's senses, not rewritten. Nothing waits on the owner.

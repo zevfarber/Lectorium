@@ -3,7 +3,7 @@
 Moldenke 1909 (hieroglyphic transcription), printed pp. 6–12 (PDF pages 18–24 of source/raw/moldenke1909.pdf; PDF page = printed page + 12).
 Papyrus pages expected (first pass from the running heads; confirm on the page): III–IV
 
-Start: right after the end of two-brothers-01 — but that part has no established file yet. Stop: release the claim and write this to QUESTIONS.md (parts must be established in order).
+Start: right after the last word established by two-brothers-01: its end is p. 6, papyrus page II, line 20, last word “nebd (with the suffix -sset)” (his elder brother's wife was sitting doing her hair; the next sentence (wn.in.f hr Dd, p. 6) runs on into papyrus page III).
 End: at the last sentence-end on your last page (Moldenke's text has no punctuation: the sentence ends where the grammar does — a new iw, ꜥḥꜥ·n, wn·in, or a verse-point/red dot if he prints one). Never stop inside a sentence. Read on to the next page as far as that needs.
 The page ranges in parts.json are a first pass: the page itself decides. Record the pages you really used.
 

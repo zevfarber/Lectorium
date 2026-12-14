@@ -46,3 +46,118 @@ Counts: major 0 · minor 20 · style 1.
 - Considered adding the commentary's reason for a-sittha (a deity is held to occupy an ascetic's body after the eighth meal). Refused: the note already says a reason exists and belongs to the commentary, not the text, and nothing is misattributed.
 - paḍiyā "also explained as pratijñā" (unit 33): not from Jacobi or the commentary, but it is offered only as an alternative and the sense is not affected. Left as is.
 - Sāmācārī group numbering ("§19, the seventh group"): Jacobi's VII follows §20, so §§19–20 form his seventh group. The wording is acceptable.
+
+## Pass 2
+
+Reviewer pass 2 (adversarial). Unit numbers are the 0-based index in units.json (§ given). Checked against the scan: text pp. 87–90 (PDF 103–106) with footnotes; Jacobi's notes 19–33 (OCR, checked against pass 1); glossary entries checked in the scan (PDF 154 evaiya, 163 tusodaya, 171 paripihittā/paripūya, 180 vagghāriya, 182 viyaḍa/viyaḍaga/viyaḍagiha) and the rest in the raw OCR. `t` untouched. Keys of gloss.json still exactly the novel forms; every list non-empty; every __broaden__ key is in known-forms.json.
+
+### Changes: units.json
+
+- unit 1 (§19) · n · minor · footnotes 4 (tattha CH for jattha) and 5 (ṇno A) left out · added.
+- unit 2 (§19) · n · minor · footnote 8 (nh BC, dental, in giṇhai) left out · added.
+- unit 12 (§25) · n · style · tao with a neuter: Jacobi's glossary gives trīṇi for §25, not cited · added.
+- unit 23 (§27) · n · minor · footnote 4 on ittae given as 'ettae AS'; the scan reads e° AS, ie C · corrected.
+- unit 29 (§29) · n · minor · '°ejjā A' put on uvāgacchijjā generally; fn 9 stands on the second uvāgacchijjā only. Footnotes 10–12 (ṇṇ A in ahā-channāṇi; °iṃsu A for pāṇiṃsi; °siā E, °si A for daga-phusiyā) left out · corrected and added.
+- unit 32 (§31) · n · style · 'printed in full form this time' misdescribes the abbreviation (it differs from unit 31's only by its final dot) · reworded.
+
+### Changes: gloss.json
+
+- gloss atthiṇaṃ · all entries · major · split into atthi 'is' + ṇaṃ 'indeed'; Jacobi's glossary equates the form with atthegaiyāṇaṃ 'of some', as units.json reads it · entry rewritten.
+- gloss pattiyāiṃ · lemma/gloss · minor · Skt given as 'pratyayika?' with 'Sanskrit uncertain'; Jacobi's glossary has pratyayita · entry rewritten.
+- gloss saḍḍhī · lemma/gloss · minor · invented Skt 'śraddhin' marked uncertain; Jacobi's glossary gives śrāddha · entry rewritten.
+- gloss vaittae · lemma/gloss · style · lemma was the inflected form itself, not the stem · entry rewritten.
+- gloss nannattha · lemma/gloss [0] · major · first member glossed na 'not', which reverses the sense; the commentary and Jacobi's glossary take the n as ornamental, and units.json reads nannattha = anyatra 'except' · entry rewritten.
+- gloss nannattha · gloss [1] · minor · gloss built on the na 'not' reading ('not otherwise than, only with') · entry rewritten.
+- gloss āyariya-veyāvacceṇa · lemma [1] · style · Jacobi's form is vaiyāvṛttya (tty), not vaiyāvṛtya · entry rewritten.
+- gloss uvajjhāya-tavassi-gilāṇa-veyāvacceṇa · lemma [3] · style · as above · entry rewritten.
+- gloss khuḍḍa-khuḍḍiyāe · lemma/gloss [0] · minor · cited 'Jacobi kṣudraka'; Jacobi's glossary has khuḍḍa kṣudra = śiṣya for §20 (kṣudraka is his khuḍḍaya, §38) · entry rewritten.
+- gloss khuḍḍa-khuḍḍiyāe · lemma/gloss [1] · minor · case given as loc./gen./dat. only; with nannattha the form stands beside instrumentals · entry rewritten.
+- gloss avaṃjaṇa-jāyaeṇaṃ · lemma/gloss [0] · minor · Skt marked '?' though Jacobi's glossary gives a-vyañjana-jāta(ka) · entry rewritten.
+- gloss avaṃjaṇa-jāyaeṇaṃ · lemma/gloss [1] · minor · stem written jāyaa; cited 'Jacobi's note' for what is in his glossary; 'masc./neut.' where the word is a person · entry rewritten.
+- gloss evaie · lemma/gloss · minor · 'Skt etāvat, Jacobi evaiya': Jacobi's glossary gives evatika (iyat); etāvat is not his · entry rewritten.
+- gloss puvvām eva · gloss [0] · style · said 'lengthened final' as a rule; it is only how Jacobi prints it here · entry rewritten.
+- gloss viyaḍagaṃ · lemma/gloss · minor · glossed 'a drink, water without admixture', against units.json, which follows the commentary ('pure food') · entry rewritten.
+- gloss saṃlihiya · lemma/gloss · minor · 'Skt saṃlih' / 'to lick clean, wipe out' (√lih 'lick'); the commentary's saṃlikhya, 'having scraped', is what units.json follows · entry rewritten.
+- gloss bhatt’-aṭṭheṇaṃ · gloss [1] · minor · 'for the purpose of the meal' does not give bhatt’-aṭṭha its sense 'meal', as units.json reads it · entry rewritten.
+- gloss vigiṭṭha-bhattiyassa · gloss [0] · style · 'cf. Skt vikṛṣṭa, uncertain' after a regular vikṛṣṭa in the lemma · entry rewritten.
+- gloss usseimaṃ · lemma/gloss · minor · gloss 'water in which something has been boiled or steeped' is not the commentary's sense that units.json follows; Jacobi's second Skt left out · entry rewritten.
+- gloss saṃseimaṃ · lemma/gloss · minor · Skt saṃsvedima given without its source (it is the commentary's; Jacobi's glossary sasvedima or saṃsekima); sense not the commentary's · entry rewritten.
+- gloss tusodagaṃ · lemma · minor · cited Jacobi for tuṣodaka; his glossary (tusodaya) prints tuṣyodaka · entry rewritten.
+- gloss āyāmaṃ · lemma/gloss · minor · 'Sanskrit uncertain' though Jacobi's glossary gives id.; the uncertainty is the sense · entry rewritten.
+- gloss suddha-viyaḍaṃ · lemma/gloss [1] · minor · attributed vi-kaṭaka (Jacobi's word for viyaḍaga) to viyaḍa; left out the commentary's and glossary's 'hot water', which units.json gives · entry rewritten.
+- gloss usiṇa-viyaḍe · lemma/gloss [1] · minor · 'loc. sg. in -e, or nom./acc.': it is the nominative subject of kappai, as units.json reads · entry rewritten.
+- gloss a-sitthe · gloss [1] · minor · 'nom./acc.': an -e ending in this Prakrit is nominative (acc. is -aṃ); agrees with usiṇa-viyaḍe · entry rewritten.
+- gloss sa-sitthe · gloss [1] · minor · 'nom./acc.': an -e ending in this Prakrit is nominative (acc. is -aṃ); agrees with usiṇa-viyaḍe · entry rewritten.
+- gloss paripūe · lemma/gloss · minor · 'Sanskrit uncertain' though Jacobi's glossary gives paripūta; 'nom./acc.' · entry rewritten.
+- gloss a-paripūe · lemma/gloss [1] · minor · 'nom./acc.' · entry rewritten.
+- gloss parinimie · lemma/gloss · minor · 'Skt parimita?; Jacobi reads parimia' with 'uncertain': the correction is certain (Additions and Corrections, glossary parimiya parimita); 'nom./acc.' · entry rewritten.
+- gloss a-parinimie · lemma/gloss [1] · minor · as parinimie · entry rewritten.
+- gloss bahu-saṃpunne · lemma/gloss [1] · minor · 'quite full' contradicts the commentary's 'almost full', which units.json follows; 'nom./acc.' · entry rewritten.
+- gloss a-bahu-saṃpunne · gloss [2] · minor · 'not quite full' is the reverse of the commentary's sense (the opposite of 'almost full') · entry rewritten.
+- gloss saṃkhā-dattiyassa · lemma/gloss [1] · style · 'Sanskrit uncertain' for a regular dattika; Jacobi enters °dattiya · entry rewritten.
+- gloss dattio · gloss · style · did not say the ending is printed short · entry rewritten.
+- gloss loṇā · lemma/gloss · major · parsed as 'nom. sg. fem. in -ā' with 'salted, a salty (dish)': loṇa is not feminine, and units.json leaves the form open · entry rewritten.
+- gloss sāyaṇa-mittam avi · gloss [1] · style · '-m- before avi' unclear; mitta 'measure' left out · entry rewritten.
+- gloss saṃkhaḍiṃ · lemma/gloss · major · invented Skt 'saṃkhaṇḍi'; Jacobi's glossary has saṃskṛti (odanapāka) · entry rewritten.
+- gloss saṃniyaṭṭa-cārissa · lemma/gloss [0] · minor · Jacobi not cited; gloss 'returned' without the commentary's 'from forbidden houses' · entry rewritten.
+- gloss saṃniyaṭṭa-cārissa · gloss [1] · minor · 'one who goes about and returns' is not the commentary's sense, which units.json follows · entry rewritten.
+- gloss ittae · lemma · style · lemma 'Skt i' bare · entry rewritten.
+- gloss evam āhaṃsu · lemma/gloss [1] · minor · lemma 'āh (Skt āha)' and 'perfect/aorist'; Jacobi equates āhaṃsu with āhus · entry rewritten.
+- gloss paraṃpareṇaṃ · lemma/gloss · minor · 'beyond, further on' is pareṇaṃ's sense, not this word's; 'instr./abl.' · entry rewritten.
+- gloss kaṇaga-phusiya-mittam avi · lemma/gloss [0] · major · lemma 'Skt kanaka' (gold); Jacobi's glossary takes kaṇaga in §§28, 30 as kaṇa · entry rewritten.
+- gloss kaṇaga-phusiya-mittam avi · lemma/gloss [1] · minor · invented Skt 'pṛṣata?'; Jacobi gives phusāra (!) · entry rewritten.
+- gloss kaṇaga-phusiya-mittam avi · gloss [2] · style · mitta 'measure' left out · entry rewritten.
+- gloss kaṇaga-phusiya-mittaṃ · lemma/gloss [0] · major · as above; gloss 'fine?, uncertain' · entry rewritten.
+- gloss kaṇaga-phusiya-mittaṃ · lemma/gloss [1] · minor · as above · entry rewritten.
+- gloss daga-phusiyā · lemma/gloss [1] · minor · invented Skt 'pṛṣata?' · entry rewritten.
+- gloss nivayamāṇaṃsi · lemma/gloss · minor · labelled 'present participle middle': -māṇa is the ordinary participle here, not a middle · entry rewritten.
+- gloss vuṭṭhi-kāe · lemma [1] · style · stem written kāa · entry rewritten.
+- gloss pajjosavemāṇassa · lemma/gloss · minor · lemma 'cf. Skt paryuṣ-' unlike the house lemma; gen./dat. · entry rewritten.
+- gloss nilijjijjā · lemma · style · Jacobi's form not given · entry rewritten.
+- gloss samāhaḍijjā · lemma · style · Jacobi's form not given · entry rewritten.
+- gloss dae · lemma/gloss · minor · cited 'Jacobi dae' (his glossary enters daya daka); stem written daa; 'masc.' asserted · entry rewritten.
+- gloss daga-rae · lemma [0] · style · daga is daka (Jacobi), not udaka itself · entry rewritten.
+- gloss daga-rae · lemma/gloss [1] · minor · stem written raa; sense not the commentary's 'a single drop' that units.json follows · entry rewritten.
+- gloss daga-phusiyā · lemma [0] · style · as daga-rae · entry rewritten.
+- gloss pariyāvajjai · lemma/gloss · minor · 'to be affected, suffer harm, be injured' against units.json 'falls upon' · entry rewritten.
+- gloss vagghāriya-vuṭṭhi-kāyaṃsi · lemma/gloss [0] · minor · Jacobi's vyudgrāhita? misspelt vyudgrahita?; pralambita left out · entry rewritten.
+- gloss piṃḍavāya-paḍiyāe · lemma/gloss [1] · major · invented Skt 'pratikā?' and left out Jacobi's patana; 'abl./dat.' · entry rewritten.
+- gloss nigijjhiya · lemma/gloss · minor · guessed 'ni-gṛdh? or ni-grah' though Jacobi's glossary gives nigṛhya (sthitvā) · entry rewritten.
+- gloss viyaḍa-gihaṃsi · gloss [1] · minor · 'an open house, a shed' not Jacobi's or the commentary's sense, which units.json gives · entry rewritten.
+- gloss puvvāutte · lemma/gloss [1] · minor · 'Skt āvṛtta or āyukta' with 'Sanskrit uncertain': Jacobi's glossary gives pūrvāyukta; āvṛtta invented; 'nom./acc.' · entry rewritten.
+- gloss pacchāutte · lemma/gloss [1] · minor · as puvvāutte · entry rewritten.
+- gloss cāulodaṇe · lemma/gloss · style · 'nom./acc.'; Jacobi's taṇḍulodana not cited · entry rewritten.
+- gloss bhiliṃga-sūve · lemma [0] · style · lemma 'Skt ?' · entry rewritten.
+- gloss bhiliṃga-sūve · lemma/gloss [1] · minor · 'nom./acc.' · entry rewritten.
+- gloss paḍigāhittā · lemma · style · lemma differs from the house lemma of paḍigāhittae · entry rewritten.
+- gloss paḍigāhiyā · lemma · style · stem written paḍigāhia · entry rewritten.
+- gloss āuso · lemma · style · stem form not said · entry rewritten.
+- gloss teṇiyaṃ · gloss · style · the doubt about the reading (faint dot; EM °iaṃ) that units.json states was not said · entry rewritten.
+- gloss nikkhamma · lemma · style · Jacobi's niṣkramya (glossary) not cited · entry rewritten.
+- gloss teṇ’ eva · __broaden__ · style · kept, reworded (the old text named no construction) · known gloss broadened.
+- gloss pajjosavittae · __broaden__ · minor · known gloss gives only 'enter upon the rains-residence'; units.json reads §§21, 26, 29 as 'rest content / stay' · known gloss broadened.
+- gloss pareṇaṃ · __broaden__ · minor · known gloss only 'highest, utmost' · known gloss broadened.
+- gloss ege · __broaden__ · minor · §27 ege = 'some'; the known gloss is singular only · known gloss broadened.
+- gloss kulāiṃ · __broaden__ · minor · here the families are lay households, not monastic lines · known gloss broadened.
+- gloss jaṃ · __broaden__ · minor · §21 jaṃ se … 'that he …' and §30 jaṃ kiṃci not covered · known gloss broadened.
+- gloss ya · __broaden__ · minor · units.json reads se ya + optative as a condition · known gloss broadened.
+- gloss jahā · __broaden__ · minor · §29 jahā 'so that' not covered · known gloss broadened.
+- gloss ṇaṃ · __broaden__ · minor · units.json (§29) reads ṇaṃ as probably 'it' · known gloss broadened.
+
+Counts, units: major 0 · minor 4 · style 2.
+Counts, gloss.json: major 7 · minor 51 · style 23 (one line per entry changed; a-sitthe and sa-sitthe counted separately).
+
+### Considered and refused
+
+- Units: pass 1's readings (pajjosavittae 'rest content/stay', §27 jāva = yāvat, parinimie read parimie, the §19 dialogue, puvvāutta) re-checked against notes 19–33 and the glossary: kept, for the reasons given in pass 1.
+- Unit 0: footnote 1 (y only after a, ā in some MSS for pattiyāiṃ, vesāsiyāiṃ) not added: an orthographic variant the part has noted elsewhere; not needed to read the words.
+- Unit 14: footnote 7 read 'E °e' in the note; the scan is blurred (°e or °o). Left as is.
+- Unit 33: footnote 5 '°ijjā A' is the same as the printed nivaijjā; the note reports it as printed. Not changed (a possible misprint in Jacobi, not ours to mend).
+- Unit 34: Jacobi's glossary enters viyaḍagiha as sthānamaṇḍapikā; the units note cites the commentary's āsthāna-maṇḍapikā, which is what his note 32 quotes. Correct as attributed; kept.
+- gloss cāulodagaṃ, cāulodaṇe, tilodagaṃ, tusodagaṃ, javodagaṃ: kept as one entry each, since Jacobi prints them closed up (no hyphen); the gloss names the members.
+- gloss nannattha: kept two entries (n' + annattha) rather than one, since the form contains the ornamental n; the gloss now says it has no meaning.
+- gloss pattiya etc. 'nom./acc. pl. neut.': kept: -āiṃ is both; here nom.
+- gloss vuṭṭhi-kāyaṃsi / ārāmaṃsi: Sanskrit and Jacobi agree; no change.
+- gloss usiṇa-viyaḍe: se in 'se vi ya ṇaṃ' left to the known gloss of se (which already has 'nom. sg. neut. with a neuter noun in -e').
+- __broaden__ for kim āhu ('why') refused: the known gloss already has 'what, why'.
+- __broaden__ for niggaṃthīṇa: its known gloss ('final aṃ shortened before ya') is odd, but a broaden can only append; reported here for the build owner.

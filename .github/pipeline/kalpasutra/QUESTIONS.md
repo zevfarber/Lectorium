@@ -94,3 +94,9 @@ The published glossary entry for nīsāe (from an earlier part) gives "Skt niśr
 From §21 on Jacobi prints p. for pajjosaviyassa and abbreviates the going-out formula (gāhāvai-kulaṃ bhattāe vā pāṇāe vā
 nikkhamittae vā pavisittae vā) in three lengths; once (§31) the last dot is missing ("p. v;"). Decided meanwhile: kept as
 printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups (longest first) and the "v;" variant.
+
+## 2026-12-14 · draft 028 — pajjosavittae of a meal, §27 jāva, the §19 dash
+- §§21, 26, 29: pajjosavittae takes a meal or a place, not the rains; `l` keeps "to-settle", `i` "keep to (that meal)" / "stay (there to eat)". Decided meanwhile: so published, the house rendering "enter upon" kept for the rains-residence; Zev may want one English verb throughout.
+- §27 jāva (roman type in Jacobi) read as the word yāvat "within", §28's italic jāva as the abbreviation. Decided meanwhile: as the commentary.
+- §19 "2? —": the build attaches Jacobi's dash to the word before, so unit 1 ends with it and the Devanagari prints "२?—". Cosmetic; left.
+- Known form niggaṃthīṇa has an odd gloss from an earlier part (pass 2 reviewer); not touched from here.

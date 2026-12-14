@@ -3386,3 +3386,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P1250L05 واقوا → واتوا (wa-ataw bihi); P1250L09 فلزس → فارس (bilād Fāris — two letters, but the sense allows only Persia); P1250L11 اظوف → اطوف (aṭūfu).
 - Kept as printed, read by sense and noted: P1251L03 بره (probably burʾ, 'cure'; cf. برؤها P1251L07); P1251L12 اخذ جعل (two inceptive verbs side by side); P1251L23 فرغت … دائها ودواءها (عرفت possible; translated as printed); P1250L14 في وقت فى الحاجة (second fī perhaps a slip); P1249L16–18 change of subject mid-sentence; P1251L02 يغنيني على (ʿalā for ʿan); P1251L16 احقني, تحتاج (masc. to a woman); P1251L20 تكلميه without -na; برءها, شيأ, رأها (dagger alif), منذكم and يافتى run together; the prince's false name حرجة vocalised Ḥarja (ours).
 - Glossary: بِمُرَادِي, لِي, بِالْجَارِيَةِ, بِنَفْسِهِ, بِهَا and ten more extended with this night's senses, not rewritten. Nothing waits on the owner.
+
+## Transcription PDF 1276–1283 (pp. 1254–1261, 2026-12-14, unattended)
+- Night 371's label (P1254L03) prints a bar over the alif of the article: archived as **آلثلٰثمائة** (adjudicator: "madda-like bar … may be damage"; I saw the same mark on the crop). `nights_index.py` reads it as 371 without change. The publishing run may treat the bar as print noise.
+- Labels 371–373 are own centred lines, marked h, with the dagger alif (P1257L15 and P1260L01 added by hand from the image; both passes had missed it). By hand from the image, also: sukūn on فرغتْ, وخرجتْ, انزعجتْ (P1259L01–03), as printed.
+- The Ebony Horse ends at P1254L21 (والملكوت). A new tale starts at P1255L01 (ومما يحكى, h), the running head being حكاية انس الوجود مع الورد في الاكمام.
+- The adjudicator found that verse prints long ي with sukūn (ـيْـ), restored at P1258L18 and P1261L01. It also found that مضاجعنا and اجسامنا are single words; the gaps are justification after alif.
+- Low confidence: P1256L03 اَرَمَانِيَ (the mark on the alif could be a fatha or a hamza); P1260L16 يَادَارُنْ (a stray kasra under ر/ن is not recorded).
+- Nothing waits on the owner.

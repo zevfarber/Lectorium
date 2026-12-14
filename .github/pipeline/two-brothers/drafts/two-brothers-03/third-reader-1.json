@@ -1,0 +1,509 @@
+{
+ "decisions": [
+  {
+   "n": 1,
+   "choice": "B",
+   "words": [
+    {
+     "page": 12,
+     "plate": "V",
+     "line": 41,
+     "signs": [
+      "M17",
+      "Z1",
+      "G47",
+      "G1",
+      "D40"
+     ],
+     "q": "0-1-2-3-4",
+     "_tr": "iṯꜣ",
+     "restored": true,
+     "approx": [
+      "D40"
+     ],
+     "unsure": "M17 then a separate plain upright stroke without serifs (not a bracket; Moldenke's brackets have serifs), coded Z1; duckling G47, vulture G1; det. in its own square brackets, the open box with hooked lower left end (hieratic arm with stick, house D40). The '[' before the preceding D21 at the end of the previous row has no visible closing bracket before G47, so the whole word is kept restored. Moldenke 1898 Glossary aza 41"
+    }
+   ],
+   "why": "Crop of p.12 row 9 start: after M17 there is a distinct plain vertical stroke (no serifs, so not a bracket) before the duckling G47; A omitted it."
+  },
+  {
+   "n": 2,
+   "choice": "new",
+   "words": [
+    {
+     "page": 12,
+     "plate": "V",
+     "line": 42,
+     "signs": [
+      "E34",
+      "N35",
+      "Aa1",
+      "Z7",
+      "V6",
+      "V12",
+      "Y1"
+     ],
+     "q": "0:1-2:3-4-5:6",
+     "_tr": "wnḫ",
+     "approx": [
+      "V12"
+     ],
+     "unsure": "after V6 (cord loop, house) a horizontal loop of string with two strands trailing down to the right, set over the roll Y1. Moldenke 1898 sign list (XXI Cordage) prints exactly this sign: 'Det.; see ârqu, unkhu, sekhaiu, seshed' — Gardiner's band of string (V12, det. of ꜥrq/sšd), V12 nearest; not a bag (V33) nor a lasso (V4)"
+    }
+   ],
+   "why": "p.12 last row: the sign after V6 is a horizontal string loop with two trailing strands. Moldenke's 1898 sign list files it under Cordage as det. of ârqu/unkhu/seshed, i.e. Gardiner V12 (band of string), so neither A's V33 nor B's V4."
+  },
+  {
+   "n": 3,
+   "choice": "A",
+   "words": [
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 42,
+     "signs": [
+      "G14",
+      "D21",
+      "B1"
+     ],
+     "q": "0-1:2",
+     "_tr": "mwt",
+     "unsure": "vulture at the end of p.13 row 2 with D21 printed over B1 to its right; no X1 (the next row begins with Aa1 over D21, the following word)"
+    }
+   ],
+   "why": "Crop of p.13 rows 2–3: G14 then D21 stacked over the seated woman B1; no X1 anywhere. The next row opens with Aa1 over D21 (next word), which B mistook for X1."
+  },
+  {
+   "n": 4,
+   "choice": "A",
+   "words": [
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 44,
+     "signs": [
+      "E34",
+      "N35"
+     ],
+     "q": "0:1",
+     "_tr": "wn",
+     "unsure": "E34 over N35, then N35 over I9 in a second column. Moldenke 1898 Glossary lists line 44 under 'un. Auxiliary verb: to be' (4, 25, 44, 127) and gives 'unen' (wn·n) only for line 58, so his division is wn / n·f; grammar could allow wn·n·f (one word)"
+    },
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 44,
+     "signs": [
+      "N35",
+      "I9"
+     ],
+     "q": "0:1",
+     "_tr": "n·f",
+     "unsure": "see the previous word"
+    }
+   ],
+   "why": "Signs agree (E34:N35, N35:I9). Division follows Moldenke: his 1898 Glossary puts line 44 under un 'to be' and keeps 'unen' for line 58 only, so wn + n·f. Doubt noted."
+  },
+  {
+   "n": 5,
+   "choice": "A",
+   "words": [
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 44,
+     "signs": [
+      "V28",
+      "A24",
+      "D40"
+     ],
+     "_tr": "ḥw",
+     "restored": true,
+     "approx": [
+      "D40"
+     ],
+     "unsure": "whole word in brackets: V28, man with raised stick (A24, house), then two parallel horizontal bars whose lower one runs into a long curved stick hanging down to the right — the hieratic arm-with-stick det. (house D40, approx). Moldenke 1898 sign list prints this sign with 'Det.; see hu' (Tools) and the arm-with-stick among body parts as det. of hu, khadbu. Moldenke 1898 Glossary hu *44",
+     "q": "0-1-2"
+    }
+   ],
+   "why": "Zoomed crop: third sign = two bars with a curved stick hanging right, the arm-with-stick det. (D40, house), which Moldenke's sign list gives as det. of hu; it is not a Z7."
+  },
+  {
+   "n": 6,
+   "choice": "B",
+   "words": [
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 45,
+     "signs": [
+      "W19"
+     ],
+     "_tr": "mi"
+    },
+    {
+     "page": 13,
+     "plate": "V",
+     "line": 45,
+     "signs": [
+      "M17",
+      "U23",
+      "D58",
+      "Z7",
+      "F27"
+     ],
+     "q": "0-1-2-3-4",
+     "_tr": "ꜣbw",
+     "approx": [
+      "U23"
+     ],
+     "versePoint": true,
+     "unsure": "after numeral 45: W19, then M17, Moldenke's âb sign (house U23), D58, Z7, the hide F27; no Z1 after F27; split W19 | M17… exactly as the parallel in line 28 (part 02: W19 | M17 U23 D58 Z7 F27 Z1); followed by Moldenke's dashed vertical mark, versePoint (house rule). Moldenke 1898 Glossary abu 45"
+    }
+   ],
+   "why": "Print: W19 M17 U23 D58 Z7 F27, then the dashed mark; no Z1. Signs agree; division follows the house precedent for the same phrase in line 28 (W19 | M17 U23 ...)."
+  },
+  {
+   "n": 7,
+   "choice": "new",
+   "words": [
+    {
+     "page": 14,
+     "plate": "V",
+     "line": 45,
+     "signs": [
+      "N35",
+      "U19",
+      "Z7",
+      "M17",
+      "M17",
+      "N34"
+     ],
+     "q": "0:1-2-3-4-5",
+     "_tr": "nwy",
+     "approx": [
+      "U19",
+      "N34"
+     ],
+     "unsure": "under N35 a flat forearm-like sign with a rounded curl at the left end and a small upright box at the right: Moldenke 1898 sign list (IV, body parts) gives this form as 'Pron.: nen', distinct from his D36 ('Pron.: â'); U19 (nw) nearest, so the word spells his 'nenui'. Det. the cup/crucible sign with curved right side, which his sign list (XXII Vessels) gives as 'Det.; see nenui, khemt': N34 nearest (same det. as in line 49). Moldenke nenui 'knife' 45"
+    }
+   ],
+   "why": "Crop p.14 row 2: second sign = curled-left forearm-like sign that Moldenke lists as 'nen' (not his â-arm D36), so U19 as A; but the det. is the crucible sign 'Det.; see nenui, khemt' — identical to line 49 — so N34, not T30 (both readers had T30 here)."
+  },
+  {
+   "n": 8,
+   "choice": "B",
+   "words": [
+    {
+     "page": 14,
+     "plate": "V",
+     "line": 45,
+     "signs": [
+      "N35",
+      "M16",
+      "G1",
+      "D1"
+     ],
+     "q": "0-1-2-3",
+     "_tr": "n-ḥꜣ",
+     "approx": [
+      "M16",
+      "D1"
+     ],
+     "unsure": "N35 and M16 (papyrus clump with dotted heads on a base) at the end of row 3; G1 and a small head in profile with wig (D1 nearest) at the start of row 4 after marginal 6. Compound preposition kept as one word like m-sꜣ and m-ḫt in parts 01–02. Moldenke 1898 en ha 'behind' 45"
+    }
+   ],
+   "why": "Signs agree (N35 M16 | G1 D1 across the row break, M16 confirmed in crop). Compound preposition n-ḥꜣ kept as one word, as the house does for m-sꜣ and m-ḫt; Moldenke glosses it as one item 'en ha'."
+  },
+  {
+   "n": 9,
+   "choice": "A",
+   "words": [
+    {
+     "page": 14,
+     "plate": "V",
+     "line": 46,
+     "signs": [
+      "Aa1",
+      "D46",
+      "D58",
+      "Z7",
+      "T30",
+      "D40"
+     ],
+     "q": "0:1-2-3-4:5",
+     "_tr": "ḫdb",
+     "approx": [
+      "Aa1",
+      "D40"
+     ],
+     "unsure": "first sign a spiked ball on a shaft ending in an oval knob, printed horizontal over D46: Moldenke 1898 sign list (XIX Implements of war) 'Pron.: kha'; not the smooth pear-mace T3 (ḥḏ). No Unicode sign: Aa1 for the value ḫ so the word spells Moldenke's khadbu. Det. knife T30 over the forearm with hanging stick (D40, which his list gives as det. of khadbu)"
+    }
+   ],
+   "why": "Crop: spiked (star-like) ball on a shaft = Moldenke's 'kha' sign, not T3 (smooth pear mace, ḥḏ). His transliteration khadbu requires ḫ, so Aa1 approx as A."
+  },
+  {
+   "n": 10,
+   "choice": "B",
+   "words": [
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 48,
+     "signs": [
+      "M17",
+      "Z7"
+     ],
+     "q": "0-1",
+     "_tr": "iw"
+    },
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 48,
+     "signs": [
+      "S29",
+      "Z7"
+     ],
+     "q": "0-1",
+     "_tr": "sw",
+     "unsure": "before marginal 'V. 8'; Moldenke 1898 su 'it (referring to the cow)' 48"
+    }
+   ],
+   "why": "Print: M17 Z7 S29 Z7 at the row end (signs agree). sw is the dependent pronoun, not a suffix, so it is its own word; Moldenke glosses su separately (48)."
+  },
+  {
+   "n": 11,
+   "choice": "B",
+   "words": [
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "T28",
+      "D21",
+      "Z4",
+      "Y1"
+     ],
+     "q": "0:1-2:3",
+     "_tr": "ḫr",
+     "unsure": "first sign a trapezoid with a dark wedge rising from the middle of the base: identical to Moldenke 1898 sign list (XVI House furniture) 'Pron.: kher' (T28), not his 'Pron.: g' sign (XXII Vessels, trapezoid with an open pointed arch inside); over D21, Z4 over Y1. Moldenke 1898 Glossary kheri 'with, possessing' lists 49"
+    }
+   ],
+   "why": "Crop p.15 row 4: trapezoid with solid dark central foot = Moldenke's 'kher' sign (T28); his 'g' sign has an open inner arch. His Glossary lists kheri for line 49."
+  },
+  {
+   "n": 12,
+   "choice": "A",
+   "words": [
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "N35",
+      "U19",
+      "Z7",
+      "M17",
+      "M17",
+      "N34"
+     ],
+     "q": "0:1-2-3-4-5",
+     "_tr": "nwy",
+     "approx": [
+      "U19",
+      "N34"
+     ],
+     "unsure": "as line 45: N35 over the curled-left 'nen' sign (U19 nearest); det. the cup/crucible sign, Moldenke 1898 sign list 'Det.; see nenui, khemt', N34 nearest"
+    }
+   ],
+   "why": "Crop p.15 row 4: second sign is the same curled 'nen' sign as l.45 (U19), det. the crucible sign of nenui/khemt (N34); no blade."
+  },
+  {
+   "n": 13,
+   "choice": "A",
+   "words": [
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "Aa1",
+      "D46",
+      "Z7",
+      "D58",
+      "Z7",
+      "T30",
+      "D40",
+      "V31"
+     ],
+     "q": "0:1:2-3-4-5:6-7",
+     "_tr": "ḫdb·k",
+     "approx": [
+      "Aa1",
+      "D40"
+     ],
+     "unsure": "the spiked ball on a shaft (Moldenke 'kha' sign; no Unicode sign, Aa1 for ḫ) over D46 over Z7; D58, Z7, knife T30 over the forearm with hanging stick (D40 nearest); V31 at the right"
+    },
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "D21",
+      "Z7",
+      "M17",
+      "D54"
+     ],
+     "q": "0:1-2-3",
+     "_tr": "rwi",
+     "unsure": "Moldenke rua \"to step aside, avoid\" 49; D54 printed over the V31 of the next word"
+    },
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "V31",
+      "X1",
+      "Z7"
+     ],
+     "q": "0-1:2",
+     "_tr": "ktw",
+     "unsure": "V31 under D54 of rwi, then X1 over Z7: Moldenke 1898 Glossary 'The ktu in line 49 is by a mistake of the scribe for tuk', i.e. a separate dependent pronoun; signs kept as printed (alternative: rwi·k tw)"
+    }
+   ],
+   "why": "Print: [Aa1-type kha sign:D46:Z7] D58 Z7 T30:D40 V31 | D21:Z7 M17 D54:V31 X1:Z7. First sign as dispute 9. Division follows Moldenke's explicit note that V31 X1 Z7 is ktu, a miswriting of the pronoun tuk, so V31 is not a suffix of rwi."
+  },
+  {
+   "n": 14,
+   "choice": "A",
+   "words": [
+    {
+     "page": 15,
+     "plate": "V",
+     "line": 49,
+     "signs": [
+      "E34",
+      "N35",
+      "M17",
+      "N35",
+      "I9"
+     ],
+     "q": "0:1-2-3:4",
+     "_tr": "wn·in·f",
+     "rubric": true,
+     "unsure": "underline under E34:N35 and M17 at the end of row 5 and under N35:I9 at the start of row 6; only two N35"
+    }
+   ],
+   "why": "Crops of row 5 end and row 6 start: hare over N35, M17 | N35 over I9 — only two N35 in all; B added one."
+  },
+  {
+   "n": 15,
+   "choice": "B",
+   "words": [
+    {
+     "page": 15,
+     "plate": "VI",
+     "line": 50,
+     "signs": [
+      "I10",
+      "D46",
+      "V13",
+      "M17",
+      "I9"
+     ],
+     "q": "0:1-2-3-4",
+     "_tr": "ḏd·ṯꜣ·f",
+     "approx": [
+      "V13"
+     ],
+     "unsure": "ḏd, the tall single loop (house V13) and M17, then I9; Moldenke 1898 zedtha 'participial form' 50; I9 kept in the word"
+    }
+   ],
+   "why": "Print: I10:D46 V13 M17 I9. Moldenke 1898 'zedtha' (participial form) 50 treats ḏd + ṯꜣ as one form; the house keeps V13 M17 inside the verb (pr·ṯꜣ, part 01 l.13); the suffix stays in the word."
+  },
+  {
+   "n": 16,
+   "choice": "B",
+   "words": [
+    {
+     "page": 15,
+     "plate": "VI",
+     "line": 50,
+     "signs": [
+      "M17",
+      "Z7",
+      "I9"
+     ],
+     "q": "0-1:2",
+     "_tr": "iw·f"
+    }
+   ],
+   "why": "Crop p.15 row 8: after G17 W19 X1 X1 Y1A there is M17 Z7 I9 before D2 D21 Z1; A skipped it."
+  },
+  {
+   "n": 17,
+   "choice": "B",
+   "words": [
+    {
+     "page": 15,
+     "plate": "VI",
+     "line": 50,
+     "signs": [
+      "T28",
+      "D21",
+      "Z4",
+      "Y1"
+     ],
+     "q": "0:1-2:3",
+     "_tr": "ḫr",
+     "unsure": "trapezoid with dark central foot = Moldenke's 'kher' sign (T28), as in line 49; Moldenke 1898 kheri 'at' 50"
+    }
+   ],
+   "why": "Crop p.15 row 9: the same dark-footed trapezoid as l.49 (Moldenke 'kher'), so T28; Moldenke's Glossary kheri lists 50."
+  },
+  {
+   "flag": 227,
+   "words": [
+    {
+     "page": 16,
+     "plate": "VI",
+     "line": 51,
+     "signs": [
+      "S29",
+      "D58",
+      "N14",
+      "G1",
+      "A24",
+      "M3",
+      "O1"
+     ],
+     "q": "0-1-2-3-4-5:6",
+     "_tr": "sbꜣ",
+     "unsure": "whole word at the top of p.16 after the marginal VI. 2 (p.15 ends with G40 G1); man with stick (A24) after G1, as in line 50"
+    }
+   ],
+   "why": "p.16 row 1 begins (after 'VI. 2') with S29 D58 N14 G1 A24 M3:O1; p.15 ends with G40 G1. The whole word is on p.16, so page 16 (A)."
+  },
+  {
+   "flag": 231,
+   "words": [
+    {
+     "page": 16,
+     "plate": "VI",
+     "line": 51,
+     "signs": [
+      "G17"
+     ],
+     "_tr": "m",
+     "restored": true,
+     "unsure": "inside the same square brackets as the det. of nwy; after the closing bracket a short broken (dashed) upright stroke stands at the left of the next group under the end of D46 — by the house rule recorded as versePoint, though it stands where no sentence ends; owl printed faint",
+     "versePoint": true
+    }
+   ],
+   "why": "Zoomed crop p.16 row 2: after '[N34 G17]' a short two-dash broken upright stroke stands left of D46/X1/I9 (the solid Z1 is at the right). This is Moldenke's dashed mark, so versePoint on m (B), per house rule."
+  }
+ ]
+}

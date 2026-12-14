@@ -1,0 +1,458 @@
+# Packet — two-brothers-04: Papyrus pages VII–VIII
+
+Established from Moldenke 1909, pp. 18–24. Start: {"page": 18, "plate": "VII", "line": 60, "note": "first word after part 03's pꜣ ꜥš: the red-underlined ḫr ir m-ḫt tꜣ … ('Now after …'), line 60"}. End: {"page": 24, "plate": "VIII", "line": 75, "lastWord": "s̲h̲erâu (šri, G37)", "note": "end of the sentence iw·f ḥms m gꜣs n pꜣy·f sn šri, 'and he sat mourning for his younger brother'; the next words, the red-underlined ḫr ir m-ḫt, begin a new sentence (p. 24 row 1)"}.
+Left out: nothing.
+
+One line per word of the established text, in order: index · page/plate/line · signs (code=character, * = not yet in the sign glossary: add it with signs.py before building) · layout · Moldenke's 1898 transliteration · his English (his 1898 understanding: a check on sense, never wording) · flags.
+Your units must use these signs in exactly this order (the build compares the whole sequence); you may join or split the established word groups where the grammar requires (say so in the note when you do).
+
+
+## Papyrus page VII, line 60 (p. 18)
+- w0 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er ȧr · “k̲h̲er ȧr: now it happened that” · rubric; UNSURE: hatched disk over D21 (Aa1), not the T28 trapezoid; Moldenke kher ar 'now it happened'
+- w1 · M17=𓇋 D21=𓂋 · q — · k̲h̲er ȧr · “k̲h̲er ȧr: now it happened that” · rubric
+- w2 · G17=𓅓 M3=𓆱 Aa1=𓐍 X1=𓏏 D54=𓂻 · q 0-1:2*3-4 · em k̲h̲et · “em k̲h̲et: after, when” · rubric
+- w3 · Z1=𓏤 N16=𓇾 N23=𓈇 · q 0-1:2 · ta · “Noun, masc.: land, earth, country” · rubric; approx N23; UNSURE: a single stroke Z1 stands alone at the baseline after D54 and before the dashed bar N16 (three dots under it) over the Z-shaped sign (N23 nearest, as part 03 l.58); the whole group printed BEFORE the mace T3 of ḥḏ; the stroke goes with tꜣ as in the pinned N16 Z1 N23 (part 01)
+- w4 · T3=𓌉 N5=𓇳 I10=𓆓 · q 0-1-2 · ḥez · “Verb: to shine, illumine” · rubric; UNSURE: T3 at the end of row 6; N5 and the cobra I10 at the start of row 7 (marginal 3)
+- w5 · Z15A=𓏻 N35=𓈖 · q 0:1 · sen · “Numeral: two” · rubric; UNSURE: two upright strokes over N35 (as part 01 line 8 'sen')
+- w6 · O4=𓉔 D21=𓂋 Z7=𓏲 N5=𓇳 Z1=𓏤 · q 0-1:2-3-4 · haru · “Noun, masc.: day” · rubric
+- w7 · L1=𓆣 D21=𓂋 Z7=𓏲 · q 0-1:2 · k̲h̲eperu · “Verb: to be, remain” · rubric; UNSURE: underline ends under this word
+- w8 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w9 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+
+## Papyrus page VII, line 61 (p. 18)
+- w10 · N5=𓇳 A40=𓀭 · q 0-1 · Râ-Ḥer-k̲h̲uti · “Proper name, masc.: Rā-Harmakhis (lit.: the sun, the Horus in the horizon)” · UNSURE: after the numeral 61 a small dot, then N5 printed faint, then the seated god
+- w11 · G5=𓅃 N27=𓈌 N27=𓈌 A40=𓀭 · q 0-1:2-3 · Râ-Ḥer-k̲h̲uti · “Proper name, masc.: Rā-Harmakhis (lit.: the sun, the Horus in the horizon)” · approx N27; UNSURE: two small flat ovals stacked like an 8 (house: the two horizons N27 N27, as line 53)
+- w12 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w13 · Z7=𓏲 D58=𓃀 N35=𓈖 N5=𓇳 A40=𓀭 · q 0-1-2:3-4 · uben · “Verb: to shine (with the determinative of the preceding word)” · UNSURE: Z7 in place of G43 of line 58
+- w14 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w15 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “uâ ... uâ: the one ... the other”
+- w16 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w17 · Q3=𓊪 X1=𓏏 D21=𓂋 M17=𓇋 M4=𓆳 D4=𓁹 · q 0*1:2-3-4-5 · pterȧ · “Verb: to see, view” · UNSURE: Q3 and X1 side by side over D21; M17 printed in broken outline; the thin curved stick with a tick (M4, house as line 26); eye D4 at the start of the next row
+- w18 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “uâ ... uâ: the one ... the other”
+- w19 · M17=𓇋 G17=𓅓 S29=𓋴 N35=𓈖 Z2=𓏥 · q 0-1-2-3:4 · ȧm-sen · “ȧm. Preposition: in, with, of, on (with personal pronouns) + sen. III. pers. comm. pl. suffix: they; them; their”
+- w20 · E34=𓃹 N35=𓈖 M17=𓇋 N35=𓈖 · q 0:1-2-3 · un ȧn · “un ȧn: then was, were” · rubric
+- w21 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w22 · D36=𓂝 I10=𓆓 D46=𓂧 Z7=𓏲 A17=𓀔 G37=𓅪 N35=𓈖 A1=𓀀 · q 0:1:2-3-4-5-6:7 · âzedu · “Noun, masc.: young man” · UNSURE: D36 over I10 over D46 at the end of row 9; Z7, child A17, G37, N35 over A1 on row 10 (same spelling as line 22; Moldenke: the last two signs n, i 'strange and inexplicable' in lines 22 and 61)
+- w23 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w24 · I10=𓆓 D46=𓂧 Z7=𓏲 A2=𓀁 · q 0-1:2-3 · zedu · “zedt. Verb: to say, speak; zedu: Verbal form” · approx I10; UNSURE: first sign the tall narrow open-topped teardrop (house I10 as line 25); D46 over Z7; A2; Moldenke zedu 'verbal form' 61. Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w25 · G17=𓅓 D37=𓂞 · q 0-1 · em du · “em du: with reference to, to” · UNSURE: D37 the forearm holding a triangular loaf (Moldenke em du 'with, to' 61)
+- w26 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his” · UNSURE: G40 G1 at the end of row 10; M17 M17 I9 at the start of row 11 (marginal 4)
+- w27 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother”
+- w28 · O29=𓉻 Y1=𓏛 · q 0:1 · âa · “Adjective: old, older”
+- w29 · G17=𓅓 · q — · em zed · “em zed: and said, namely, thus”
+- w30 · I10=𓆓 D46=𓂧 · q 0:1 · em zed · “em zed: and said, namely, thus”
+
+## Papyrus page VII, line 62 (p. 18)
+- w31 · M17=𓇋 Aa1=𓐍 Y1=𓏛 · q 0-1:2 · ȧk̲h̲ · “Interjection: what! oh!”
+- w32 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your” · UNSURE: G40 G1 at the end of row 11; M17 M17 V31 at the start of row 12
+- w33 · M18=𓇍 M17=𓇋 M17=𓇋 X1=𓏏 D54=𓂻 · q 0-1-2-3:4 · iuit · “Verb: to come”
+- w34 · G17=𓅓 Aa18=𓐠 Z1=𓏤 A1=𓀀 · q 0-1-2-3 · em sa-ȧ · “em sa: Prep.: after, behind + ȧ. Pronoun, first person, sing., masc., suffixed (after prepositions): I, me, my” · UNSURE: sꜣ-sign: box with a knob on a stalk on top over a smaller box hanging below (same type as p.10 l.34, coded Aa18 in parts 02 and 03; part 01 used Aa17); a small dot under Z1 is a speck
+- w35 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to”
+- w36 · Aa1=𓐍 D46=𓂧 D58=𓃀 Z7=𓏲 T30=𓌪 D40=𓂡 · q 0:1-2-3-4:5 · k̲h̲adbu · “Verb: to kill” · approx Aa1,D40; UNSURE: spiked ball on a shaft over D46 (house ḫdb); D58, Z7, the knife T30 over D40
+- w37 · G17=𓅓 · q — · em · “Preposition: with” · UNSURE: owl at the end of p. 18; grg follows at the top of p. 19
+- w38 · W11=𓎼 D21=𓂋 U17=𓍅 Y1=𓏛 G37=𓅪 Z2=𓏥 · q 0:1-2:3-4:5 · geru · “Noun, fem., pl.: wickedness” · approx U17; UNSURE: first sign a wide trapezoid with a curved base and an open (outlined) pointed arch inside: Moldenke's g-sign (W11 as house grg part 01 l.12), clearly different from the ḫr-sign T28 (narrow, solid dark wedge rising the full height, e.g. p.20 row 2 end); over D21; the pick U17 set on a flat bar over Y1; a small bird lying over three strokes (G37 nearest); Moldenke geru 'wickedness' 62
+- w39 · M17=𓇋 G43=𓅱 · q — · ȧu · “Aux. verb: to be (variant of the preceding)”
+- w40 · D35=𓂜 N35=𓈖 · q 0:1 · nen · “Negative: not” · UNSURE: D35 printed as a long bar with a small upright at its middle, over N35
+- w41 · F21=𓄔 Z7=𓏲 Y1=𓏛 V31=𓎡 · q 0-1:2:3 · setemu-k · “setem. Verb: to hear (setemu by mistake for setem) + k. II. pers. masc. sing. suffix: you; your” · approx F21; UNSURE: ear as a leaf with curled tip (house F21); Z7 over Y1 over V31 (Moldenke setemu by mistake for setem 62)
+- w42 · D21=𓂋 Z1=𓏤 A1=𓀀 · q 0:1-2 · ru-ȧ · “ru. Noun: mouth + ȧ. Pronoun, first person, sing., masc., suffixed (after nouns): I, me, my”
+- w43 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w44 · I10=𓆓 D46=𓂧 X1=𓏏 Z5=𓏯 A2=𓀁 · q 0-1:2*3-4 · zedt · “Verb: to say, speak” · approx I10; UNSURE: first sign the tall narrow teardrop (house I10 as line 25; line 40 has S43); D46 over X1, Z5 at the right; A2 at the start of row 2. At the right margin of row 1 'VII.' and a small figure (4?)
+- w45 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er · “Conjunction: for, and”
+- w46 · M17=𓇋 W24=𓏌 V31=𓎡 A1=𓀀 · q 0-1:2-3 · ȧnek · “Pers. pronoun, sing., masc.: I”
+- w47 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your”
+- w48 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother”
+- w49 · G37=𓅪 · q — · s̲h̲erȧu · “Adj.: young”
+- w50 · G17=𓅓 · q — · em râ · “em râ: in truth, surely” · UNSURE: owl at the end of row 2
+- w51 · D21=𓂋 D36=𓂝 Z1=𓏤 · q 0:1:2 · em râ · “em râ: in truth, surely” · UNSURE: m rꜥ 'truly' (Moldenke em ra 62), split by the preposition rule
+- w52 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er · “Conjunction: for, and”
+
+## Papyrus page VII, line 63 (p. 19)
+- w53 · X1=𓏏 Z7=𓏲 V31=𓎡 · q 0*1:2 · tuk · “tu. Particle forming pers. pronouns; tuk: II. masc. sing.: you”
+- w54 · G17=𓅓 D37=𓂞 A1=𓀀 · q 0-1:2 · em duȧ · “em duȧ: with reference to me”
+- w55 · G17=𓅓 · q — · em · “Preposition: in, on”
+- w56 · S29=𓋴 Aa1=𓐍 D21=𓂋 Z7=𓏲 Y1=𓏛 Z2=𓏥 · q 0-1:2-3:4:5 · sek̲h̲eru · “Noun, pl.: condition”
+- w57 · N35=𓈖 · q — · en · “Sign of the genitive” · UNSURE: at the end of row 3, before the marginal 5
+- w58 · M17=𓇋 X1=𓏏 I9=𓆑 A1=𓀀 · q 0-1:2-3 · ȧtef · “Noun, masc.: father”
+- w59 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er · “Conjunction: for, and”
+- w60 · X1=𓏏 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0:1-2-3-4 · taik · “Poss. pron., II. fem. sing.: your”
+- w61 · N41=𓈞 X1=𓏏 B1=𓁐 · q 0:1-2 · ḥemt · “Noun, fem.: wife”
+- w62 · G17=𓅓 D37=𓂞 A1=𓀀 · q 0-1:2 · em duȧ · “em duȧ: with reference to me”
+- w63 · G17=𓅓 · q — · em · “Preposition: in, on” · UNSURE: owl printed faint and broken
+- w64 · S29=𓋴 Aa1=𓐍 D21=𓂋 Z7=𓏲 Y1=𓏛 · q 0-1:2-3:4 · sek̲h̲eru · “Noun, pl.: condition” · UNSURE: S29 and Aa1 over D21 at the end of row 4; Z7 over Y1 at the start of row 5 with N35 under them
+- w65 · N35=𓈖 · q — · en · “Sign of the genitive” · UNSURE: N35 under Z7 and Y1 (Z7:Y1:N35 one stack)
+- w66 · G14=𓅐 D21=𓂋 X1=𓏏 B1=𓁐 · q 0:1-2:3 · mert or mut · “Noun, fem.: mother”
+- w67 · M17=𓇋 S29=𓋴 · q — · ȧs · “Interjection: behold! lo!”
+- w68 · D58=𓃀 N35=𓈖 · q 0:1 · ben · “Negative: not”
+- w69 · M17=𓇋 D21=𓂋 · q — · ȧr · “Conjunctive particle: now, when, well” · UNSURE: segmentation doubtful (iw? ir?)
+- w70 · G17=𓅓 M36=𓇥 D21=𓂋 Z7=𓏲 A1=𓀀 · q 0-1:2-3-4 · em teru-ȧ · “em teru: since, when, because + ȧ. Pronoun, first person, sing., masc., suffixed (after prepositions): I, me, my” · UNSURE: M36 (bundle with prongs and a loop at the right) over D21, then Z7 and A1 (Moldenke em teru 'since, when' 63)
+- w71 · O4=𓉔 G1=𓄿 D58=𓃀 D54=𓂻 V31=𓎡 · q 0-1-2-3:4 · hab-k · “hab. Verb: to go, walk + k. II. pers. masc. sing. suffix: you; your” · UNSURE: D54 printed as a plain inverted V over a shallow basket with a small hook at the right (V31) (Moldenke hab 'to go, send' 63)
+- w72 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to” · UNSURE: first sign of row 6
+- w73 · W25=𓏎 N35=𓈖 · q 0:1 · ȧn · “Verb: to bring, fetch” · approx W25
+- w74 · N35=𓈖 N35=𓈖 Z2=𓏥 · q 0:1:2 · en nu · “en nu: to us, for us, by us”
+- w75 · O1=𓉐 D21=𓂋 X1=𓏏 Z5=𓏯 U9=𓌽 Z2=𓏥 · q 0:1:2*3-4:5 · pert · “Noun: grain” · approx U9; UNSURE: as part 01 line 14: long bar O1 over D21; X1 and Z5 under; det. a flat bar with a box and a slanting stroke on top (U9) over three strokes
+- w76 · M17=𓇋 G43=𓅱 · q — · ȧu · “Aux. verb: to be (variant of the preceding)”
+- w77 · X1=𓏏 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0:1-2-3-4 · taik · “Poss. pron., II. fem. sing.: your”
+
+## Papyrus page VII, line 64 (p. 19)
+- w78 · N41=𓈞 X1=𓏏 B1=𓁐 · q 0:1-2 · ḥemt · “Noun, fem.: wife” · UNSURE: before the marginal 6
+- w79 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w80 · I10=𓆓 D46=𓂧 · q 0:1 · zed · “Verb: to say, tell”
+- w81 · N35=𓈖 A1=𓀀 · q 0:1 · en-ȧ · “en. Prep.: to (after verbs of speaking, giving, &c., to introduce the object) + ȧ. Pronoun, first person, sing., masc., suffixed (after prepositions): I, me, my”
+- w82 · G20=𓅖 M17=𓇋 Z4=𓏭 D54=𓂻 · q 0-1-2:3 · mâȧi · “Interj.: come!” · approx G20; UNSURE: owl with a forearm before it and a small box behind (house G20); M17; Z4 over D54 (Moldenke mâai 'come!' 64)
+- w83 · D4=𓁹 M17=𓇋 M17=𓇋 · q — · ȧri · “ȧr (ȧri). Verb: to make, do, work”
+- w84 · N35=𓈖 Z2=𓏥 · q 0:1 · nu · “Pers. and poss. pron. suffix, I. pers. comm. pl.: we, us; our”
+- w85 · E34=𓃹 N35=𓈖 W24=𓏌 X1=𓏏 N14=𓇼 N5=𓇳 Z1=𓏤 · q 0:1-2:3-4:5-6 · unnet · “Noun, fem.: hour” · UNSURE: star N14 over N5
+- w86 · S29=𓋴 M36=𓇥 D21=𓂋 A55=𓁀 N35=𓈖 Z2=𓏥 · q 0-1:2-3-4:5 · seter-nu · “seter. Verb: to recline, rest, lie, sleep + nu. Pers. and poss. pron. suffix, I. pers. comm. pl.: we, us; our” · approx A55; UNSURE: S29 at the end of row 7; M36 over D21, the bed det. (house A55), N35 over three strokes (no X1)
+- w87 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er · “Conjunction: for, and”
+- w88 · Q3=𓊪 X1=𓏏 D21=𓂋 M17=𓇋 M4=𓆳 D4=𓁹 · q 0*1:2-3-4-5 · pterȧ · “Interj.: behold!” · UNSURE: second reed printed as the thin curved stroke with a tick (house M4 in ptr, as line 61)
+- w89 · Q3=𓊪 N35=𓈖 D36=𓂝 P1A=𓊜* A24=𓀜 · q 0:1-2:3-4 · penâ · “Verb: to turn around, pervert, lie” · approx P1A; UNSURE: Q3 over N35; D36 over a flat slab with curved crossing strokes under it (the overturned boat, P1A nearest); a standing man holding something in front at waist height (A24 house) (Moldenke pena 'to turn around, pervert' 64)
+- w90 · M23=𓇓 Z7=𓏲 · q — · su · “Reflexive pron., sing. and pl.; instead of the pers. pron.: it; them” · UNSURE: tall stem with a hooked top and barbs at the foot (M23)
+- w91 · N35=𓈖 V31=𓎡 · q 0:1 · en-k · “en. Prep.: for, to, from + k. II. pers. masc. sing. suffix: you; your”
+- w92 · G17=𓅓 · q — · em · “Preposition: in, on”
+- w93 · V31=𓎡 X1=𓏏 Aa1=𓐍 Z9=𓏴 Y1=𓏛 · q 0:1-2-3:4 · ketk̲h̲u · “Noun, pl.: other things; with em: Adv.: otherwise, differently” · UNSURE: V31 over X1; then the hatched circle Aa1 at the baseline; the X-shaped cross Z9 over Y1 to its right; followed by Moldenke's dashed upright (versePoint, no sign). Moldenke 1898 Glossary 'ketkhu. Noun, pl.: other things. With em: adv. otherwise 64' — one word
+- w94 · E34=𓃹 N35=𓈖 M17=𓇋 N35=𓈖 I9=𓆑 · q 0:1-2-3:4 · un ȧn-f · “un ȧn: then was, were (with personal pronouns suffixed) + f. III. pers. masc. sing. suffix (after simple prepositions and particles): he; him” · rubric
+- w95 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w96 · D37=𓂞 X1=𓏏 · q 0:1 · dut · “du. Verb: to give, put, allow, let; dut: Verbal form”
+
+## Papyrus page VII, line 65 (p. 19)
+- w97 · D36=𓂝 U1=𓌳 G1=𓄿 G17=𓅓 Z7=𓏲 D4=𓁹 I9=𓆑 · q 0:1-2-3-4-5:6 · âmamu-f · “âmamu. Verb: to learn, know + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · UNSURE: after the numeral 65: D36 over a curved blade with a hooked notched tip and no handle = Moldenke 1898 sign list (XX Tools) 'Pron.: ma' (the sickle; his 'maâ' form adds the handle), U1, at the end of row 9; then G1, G17, Z7 and the eye D4 over I9 at the start of row 10; Moldenke ânamu 'to learn, know' 65 (eye det. part of the word)
+- w98 · G17=𓅓 · q — · em · “Preposition: in, on”
+- w99 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w100 · L1=𓆣 D21=𓂋 Z7=𓏲 · q 0-1:2 · k̲h̲eperu · “Verb: to happen, come to pass”
+- w101 · V30=𓎟 X1=𓏏 · q 0:1 · nebt · “neb. Adj.: all, every; nebt: fem.” · UNSURE: a shallow plain bowl (V30) over X1 (Moldenke pa nebt 65)
+- w102 · G17=𓅓 D37=𓂞 I9=𓆑 · q 0-1:2 · em duf · “em duf: with reference to him” · UNSURE: G17 at the end of row 10; D37 over I9 at the start of row 11
+- w103 · V28=𓎛 N35=𓈖 D36=𓂝 · q 0-1:2 · ḥenâ · “Prep.: with”
+- w104 · X1=𓏏 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0:1-2-3-4 · taif · “Pers. pron., III. masc. sing.: his; its”
+- w105 · N41=𓈞 X1=𓏏 B1=𓁐 · q 0:1-2 · ḥemt · “Noun, fem.: wife”
+- w106 · E34=𓃹 N35=𓈖 M17=𓇋 N35=𓈖 I9=𓆑 · q 0:1-2-3:4 · un ȧn-f · “un ȧn: then was, were (with personal pronouns suffixed) + f. III. pers. masc. sing. suffix (after simple prepositions and particles): he; him” · rubric
+- w107 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w108 · D36=𓂝 D21=𓂋 N29=𓈎 Z7=𓏲 V12=𓍼 I9=𓆑 · q 0:1:2*3-4:5 · ârqu-f · “ârqu. Verb: to swear + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · approx V12; UNSURE: D36 over D21 over N29 and Z7 at the end of row 11; at the start of row 12 a looped cord with a trailing strand (house V12) over I9 (Moldenke arqu 'to swear' 65); the I9 may be the suffix or begin n·f
+- w109 · N35=𓈖 · q — · en · “Prep.: by”
+- w110 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w111 · N5=𓇳 A40=𓀭 · q 0-1 · Râ-Ḥer-k̲h̲uti · “Proper name, masc.: Rā-Harmakhis (lit.: the sun, the Horus in the horizon)”
+- w112 · G5=𓅃 A40=𓀭 N27=𓈌 X1=𓏏 Z4=𓏭 O1=𓉐 O1=𓉐 A40=𓀭 A40=𓀭 · q 0-1-2:3*4-5:6-7-8 · Râ-Ḥer-k̲h̲uti · “Proper name, masc.: Rā-Harmakhis (lit.: the sun, the Horus in the horizon)” · approx O1; UNSURE: falcon, seated god; N27 over X1 and two slanting strokes; two long flat rectangles stacked, each with a gap in the middle of its lower side (an elongated house plan; O1 nearest); two seated gods (Moldenke Her-khuti 65)
+- w113 · G17=𓅓 · q — · em zed · “em zed: and said, namely, thus” · UNSURE: owl at the end of p. 19
+- w114 · I10=𓆓 D46=𓂧 · q 0:1 · em zed · “em zed: and said, namely, thus” · UNSURE: after the marginal 'VII. 8' (papyrus line 8)
+- w115 · M17=𓇋 D21=𓂋 · q — · ȧr · “Conjunctive particle: now, when, well”
+- w116 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+
+## Papyrus page VII, line 66 (p. 20)
+- w117 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your”
+- w118 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to”
+- w119 · Aa1=𓐍 D46=𓂧 D58=𓃀 Z7=𓏲 T30=𓌪 D40=𓂡 V31=𓎡 · q 0:1-2-3-4:5-6 · k̲h̲adbu-k · “k̲h̲adbu. Verb: to kill + k. II. pers. masc. sing. suffix: you; your” · approx Aa1,D40; UNSURE: spiked ball over D46 (house ḫdb), D58, Z7, T30 over D40, then V31
+- w120 · G17=𓅓 · q — · em · “Preposition: with”
+- w121 · W11=𓎼 D21=𓂋 U17=𓍅 Y1=𓏛 A24=𓀜 Z2=𓏥 · q 0:1-2:3-4-5 · geru · “Noun, fem., pl.: wickedness” · approx U17; UNSURE: W11 (the g-sign: wide trapezoid with curved base and outlined arch, not the T28 of ḫr printed at the end of the same row) over D21; the pick on a flat bar over Y1 (U17 nearest, as line 62); det. a man bent forward holding up an axe (A24 nearest) then three upright strokes (Moldenke geru 66)
+- w122 · M17=𓇋 G43=𓅱 V31=𓎡 · q 0-1:2 · ȧu-k · “ȧu. Aux. verb: to be (variant), with personal pronouns suffixed + k. II. pers. masc. sing. suffix: you; your” · UNSURE: a standing bird (chick?) over V31
+- w123 · T28=𓌨 D21=𓂋 Z4=𓏭 Y1=𓏛 · q 0:1-2:3 · k̲h̲eri · “Prep.: with, possessing” · UNSURE: trapezoid with dark foot (house T28) over D21 at the end of row 2; Z4 over Y1 at the start of row 3 (Moldenke kheri 'with' 66)
+- w124 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your”
+- w125 · N35=𓈖 U19=𓍇 Z7=𓏲 M17=𓇋 M17=𓇋 T30=𓌪 · q 0:1-2-3-4-5 · nenui · “Noun, masc.: knife” · approx U19,T30; UNSURE: N35 over the flat sign with a curled left end and a small upright at the right (house U19 in nwy); Z7; two reeds (the second with a tick); det. an upright curved blade with flat top, crescent edge sweeping to a point at the lower left: the same type as the det. of nwy in l.51 (p.16 row 2), coded T30 approx there (Moldenke nenui 'knife' 66)
+- w126 · T28=𓌨 D21=𓂋 Z4=𓏭 Y1=𓏛 · q 0:1-2:3 · k̲h̲eri · “Prep.: at” · UNSURE: Z4 printed faint
+- w127 · Q1=𓊨 X1=𓏏 O1=𓉐 · q 0-1:2 · ȧst · “Noun, fem.: place” · UNSURE: tall narrow L-shaped seat (house Q1), X1 printed faint over O1
+- w128 · D21=𓂋 Z1=𓏤 Z7=𓏲 Z4=𓏭 · q 0:1-2:3 · ruui · “ru. Noun: mouth; ruui: dual: the two doors of a gate” · UNSURE: D21 over Z1, Z7 above two slanting strokes (Moldenke ruui 'the two doors of a gate' 66)
+- w129 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w130 · D28=𓂓 X1=𓏏 Z5=𓏯 D3=𓁸 · q 0:1*2-3 · qat · “Noun: trick, cunning, artifice” · UNSURE: D28 over X1 and a slanting stroke; det. a curved line sweeping down from the upper left with three hooked strands hanging: Moldenke 1898 sign list (IV Parts of the Human Body) 'Det.; see ânnu, nebd, neshâu, shenti, qat, gasa' = the hair sign D3 (as house D3 in part 02 l.22) (Moldenke qat 'trick, cunning' 66)
+- w131 · X1=𓏏 G1=𓄿 · q 0:1 · ta · “Definite article fem. sing.: the”
+- w132 · V28=𓎛 Z7=𓏲 X1=𓏏 Aa2=𓐎 Z2=𓏥 · q 0-1:2-3:4 · ḥut · “Noun, fem.: misery, squalor” · approx Aa2; UNSURE: V28; Z7 over X1 with one stroke beside it; a faintly printed small blob with loops (Aa2, house) over two more strokes: the three evenly spaced baseline strokes read as the plural strokes Z2 (Moldenke hut 'misery, squalor' 66)
+- w133 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it”
+- w134 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w135 · W25=𓏎 N35=𓈖 · q 0:1 · ȧn · “Verb: to bring, fetch” · approx W25
+- w136 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one”
+- w137 · N35=𓈖 · q — · en · “Sign of the genitive” · UNSURE: before the marginal 9
+
+## Papyrus page VII, line 67 (p. 20)
+- w138 · S29=𓋴 I9=𓆑 N35=𓈖 D46=𓂧 T30=𓌪 D40=𓂡 · q 0-1:2:3-4:5 · sefend · “Noun: knife” · approx D40; UNSURE: S29, I9 over N35 over D46, the knife T30 over D40 (Moldenke sefend 'knife' 67)
+- w139 · W11=𓎼 N37=𓈙 M17=𓇋 G1=𓄿 · q 0:1-2-3 · ges̲h̲ȧ · “Adj.: sharp” · approx G1; UNSURE: W11 (g-sign with curved base and open arch, as grg) over N37 (two slanting strokes inside); M17; then a tall upright with two short bars at the top, a curl, and a triangular foot: Moldenke 1898 sign list (XX Tools) 'Det.; see hennu, geshâ'; no Unicode sign — G1 nearest (it has the shape of the hieratic vulture and gives the ꜣ of Moldenke's gesha); the following reed belongs to iw·f (Moldenke gesha 'sharp' 67)
+- w140 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it”
+- w141 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w142 · N37=𓈙 D36=𓂝 D46=𓂧 F37=𓄦 T30=𓌪 D40=𓂡 · q 0:1:2-3-4:5 · s̲h̲âd · “Verb: to cut off” · approx F37,D40; UNSURE: N37 over D36 over D46; the slanted stick crossed by three short hatches at the end of row 5 (Moldenke 1898 sign list 'Det.; see pesed, stimu, shâd' = house F37, as part 01 l.6, 10-11); knife T30 over the arm at the start of row 6 (Moldenke shad 'cut off' 67)
+- w143 · V28=𓎛 N35=𓈖 W24=𓏌 Z7=𓏲 G1=𓄿 F51=𓄹 I9=𓆑 · q 0-1:2-3-4-5:6 · ḥennu-f · “ḥennu. Noun: phallus + f. III. pers. masc. sing. suffix (after substantives and compound prepositions): his; him” · approx G1,F51; UNSURE: V28, N35 over W24, Z7; the tall special sign (bars at top, curl, triangular foot; Moldenke 'Det.; see hennu, geshâ'; G1 nearest as in gšꜣ); then a small hook ϱ over I9: Moldenke 1898 sign list (IV Parts of the Human Body) 'Det.; see âmam, mesu, neheb, rement, redui, hât, hennu, khekhui(u), zaza' = the body-part det., F51 nearest (D53 would also serve for the phallus sense) (Moldenke hennu 'phallus' 67)
+- w144 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it”
+- w145 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w146 · M12=𓆼 G1=𓄿 D36=𓂝 D54=𓂻 I9=𓆑 · q 0-1-2:3-4 · k̲h̲aâ-f · “k̲h̲aâ. Verb: to drop, let fall down, throw + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · UNSURE: M12 a tall stalk with a bud on a splayed base; I9 set over the D21 of the next word
+- w147 · D21=𓂋 · q — · er · “Prep.: into”
+- w148 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the” · UNSURE: G40 at the end of row 6, G1 at the start of row 7
+- w149 · N35A=𓈗 · q — · mu · “Noun, masc.: water”
+- w150 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w151 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w152 · N35=𓈖 D36=𓂝 D21=𓂋 Z7=𓏲 K1=𓆛 Z2=𓏥 · q 0:1:2-3-4-5 · nâru · “Noun, masc., pl.: nār-fishes” · approx K1; UNSURE: N35 over D36 over D21, Z7, a fish (det.; K1 nearest), three strokes (the last with a dot under it)
+- w153 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w154 · D36=𓂝 U1=𓌳 G1=𓄿 G17=𓅓 F1=𓃾 F51=𓄹 I9=𓆑 · q 0:1-2-3-4-5:6 · âmam-f · “âmam. Verb: to devour, eat, absorb + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · approx F1,F51; UNSURE: D36 over the hooked sickle without handle (Moldenke 'Pron.: ma', U1 as l.65) at the end of row 7; at the start of row 8 after the marginal VIII. 1: G1, G17, an ox head on a pole with a knotted foot (Moldenke 1898 sign list VI 'Det.; see âmam, khekhui(u)', F1 nearest), the small hook ϱ (body-part det., F51 nearest as in ḥnn·f) over I9; word begun on plate VII (Moldenke âmam 'to devour' 67)
+
+## Papyrus page VIII, line 67 (p. 20)
+- w155 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it”
+
+## Papyrus page VIII, line 68 (p. 20)
+- w156 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w157 · W11=𓎼 N35=𓈖 N35=𓈖 A7=𓀉 Z9=𓏴 G37=𓅪 · q 0:1:2-3-4:5 · genen · “Verb: to faint” · approx A7; UNSURE: the small g-sign (curved base, outlined arch: W11 as grg / gšꜣ) over two N35; a seated figure with arms hanging (A7 nearest); Z9 over G37 (Moldenke genen 'to faint' 68)
+- w158 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · UNSURE: M17 at the end of row 8; Z7 over I9 at the start of row 9
+- w159 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w160 · L1=𓆣 D21=𓂋 Z7=𓏲 · q 0-1:2 · k̲h̲eperu · “Verb: to become, begin”
+- w161 · Aa1=𓐍 O34=𓊃 G37=𓅪 · q 0:1:2 · k̲h̲as · “Adj.: weak” · approx Aa1; UNSURE: spiked ball on a shaft over a thin bar with a knot (O34) over G37 (Moldenke khas 'weak' 68)
+- w162 · M23=𓇓 Z7=𓏲 · q — · su · “Reflexive pron., sing. and pl.; instead of the pers. pron.: he; him”
+- w163 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w164 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your” · UNSURE: Moldenke: paik by mistake for paif in 68
+- w165 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother” · UNSURE: T22 at the end of row 9, A1 at the start of row 10
+- w166 · O29=𓉻 Y1=𓏛 · q 0:1 · âa · “Adjective: old, older”
+- w167 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w168 · V7=𓍲 W24=𓏌 Z7=𓏲 A24=𓀜 · q 0-1:2-3 · s̲h̲ennu · “Verb: to accuse” · approx V7; UNSURE: a staff with a ring at the top and a small dome at the foot (house V7); W24 over Z7; a man bent forward holding up an axe (A24 nearest); no N35 (Moldenke shennu 'to accuse' 68)
+- w169 · F4=𓄂 X1=𓏏 F34=𓄣 Z4=𓏭 I9=𓆑 · q 0:1-2:3*4 · ḥâti-f · “ḥâti. Noun, masc.: heart + f. III. pers. masc. sing. suffix (after substantives and compound prepositions): his; him” · UNSURE: lion forepart over X1; the heart (jar with two handles) over two slanting strokes and I9
+- w170 · D21=𓂋 · q — · er ȧqer ȧqer · “er ȧqer ȧqer: very”
+- w171 · M17=𓇋 N29=𓈎 D21=𓂋 Y1=𓏛 · q 0-1:2:3 · er ȧqer ȧqer · “er ȧqer ȧqer: very”
+- w172 · O50=𓊗 Z4=𓏭 · q 0:1 · er ȧqer ȧqer · “er ȧqer ȧqer: very” · UNSURE: a plain (not hatched) ring with two slanting strokes inside (O50, house) over two slanting strokes
+- w173 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix (after verbs): he, him, it” · UNSURE: end of row 10
+- w174 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w175 · P6=𓊢 D36=𓂝 D54=𓂻 · q 0-1:2 · âḥâ · “Verb: to stand, remain, tarry”
+- w176 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w177 · D21=𓂋 G17=𓅓 M17=𓇋 M17=𓇋 X1=𓏏 D9=𓁿 · q 0:1-2-3-4:5 · remit · “Verbal form: to cry, weep” · approx G17; UNSURE: D21 over a bird outline with a squarish open head and no face (Moldenke's faceless owl, G17 approx as house parts 02-03), two reeds, X1 over the weeping eye D9 (Moldenke remit 'to cry, weep' 68)
+- w178 · N35=𓈖 I9=𓆑 · q 0:1 · en-f · “en. Prep.: after verbs to introduce the subject + f. III. pers. masc. sing. suffix (after simple prepositions and particles): he; him”
+- w179 · N29=𓈎 G1=𓄿 A28=𓀠 Y1=𓏛 I9=𓆑 · q 0-1-2-3:4 · qa-f · “qa. Verb: to raise. Adj.: high. Adv.: exceedingly + f. III. pers. masc. sing. suffix (after substantives and compound prepositions): his; him” · UNSURE: N29, G1, the man with both arms raised (A28), Y1 over I9 (Moldenke qa 'exceedingly' 68); the Y1 and I9 may be a det. and suffix
+- w180 · D35=𓂜 N35=𓈖 · q 0:1 · nen · “Negative: not” · UNSURE: D35 as a long bar with a small upright, over N35
+- w181 · D21=𓂋 Aa1=𓐍 Y1=𓏛 I9=𓆑 · q 0:1-2:3 · rek̲h̲-f · “rek̲h̲. Verb: to be able, can + f. III. pers. masc. sing. suffix (after verbs): he, him, it”
+- w182 · U28=𓍑 G1=𓄿 M17=𓇋 M17=𓇋 P1=𓊛 · q 0-1-2-3-4 · zai · “Verb: to sail over, cross” · approx U28,P1; UNSURE: tall narrow teardrop on a small crossed base (U28 as house ꜥḏꜣ), G1, M17 M17; a flat boat-like bar with two small shapes on it (P1 nearest), set over the D21 of the next word
+- w183 · D21=𓂋 · q — · er · “Prep.: to” · UNSURE: D21 printed under the boat sign of ḏꜣy
+- w184 · G40=𓅮 G1=𓄿 · q — · pa enti · “pa enti: who, what”
+- w185 · N35=𓈖 X1=𓏏 Z4=𓏭 · q 0:1-2 · pa enti · “pa enti: who, what”
+- w186 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his” · UNSURE: G40 at the end of p. 20; G1 M17 M17 I9 at the top of p. 21
+- w187 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother” · UNSURE: at the right margin of this row Moldenke prints a second 'VIII. 1' (already printed at p. 20 row 8); plate kept VIII
+- w188 · G37=𓅪 · q — · s̲h̲erȧu · “Adj.: young”
+- w189 · M17=𓇋 G17=𓅓 · q — · ȧm · “enti ... ȧm: where”
+- w190 · G17=𓅓 M36=𓇥 D21=𓂋 · q 0-1:2 · em ter · “em ter: on account of” · UNSURE: Moldenke em ter 'on account of' 68
+- w191 · N35=𓈖 G1=𓄿 N35=𓈖 · q 0:1:2 · nan · “Definite article, masc. and fem., pl.: the” · UNSURE: N35 over G1 over a second N35 printed as broken peaks; the lower N35 unexplained
+- w192 · G17=𓅓 S29=𓋴 V28=𓎛 Z7=𓏲 I3=𓆊 Z2=𓏥 · q 0-1-2-3-4:5 · mesḥu · “Noun, masc., pl.: crocodiles” · UNSURE: G17 S29 V28 at the end of row 1 (before the marginal 'VIII. 1'); Z7 and the crocodile over three strokes at the start of row 2
+
+## Papyrus page VIII, line 69 (p. 21)
+- w193 · E34=𓃹 N35=𓈖 M17=𓇋 N35=𓈖 · q 0:1-2-3 · un ȧn · “un ȧn: then was, were” · rubric
+- w194 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his”
+- w195 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother”
+- w196 · G37=𓅪 · q — · s̲h̲erȧu · “Adj.: young”
+- w197 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w198 · D36=𓂝 N37=𓈙 A2=𓀁 · q 0:1-2 · âs̲h̲ · “Verb: to call, say” · UNSURE: N37 with two slanting strokes inside
+- w199 · N35=𓈖 I9=𓆑 · q 0:1 · en-f · “en. Prep.: to (after verbs of speaking, giving, &c., to introduce the object) + f. III. pers. masc. sing. suffix (after simple prepositions and particles): he; him”
+- w200 · G17=𓅓 · q — · em zed · “em zed: and said, namely, thus”
+- w201 · I10=𓆓 D46=𓂧 · q 0:1 · em zed · “em zed: and said, namely, thus”
+- w202 · M17=𓇋 S29=𓋴 X1=𓏏 Z7=𓏲 · q 0-1-2:3 · ȧstu · “ȧs. Interjection; ȧstu: now it happened that”
+- w203 · M17=𓇋 D21=𓂋 · q — · ȧr · “Conjunctive particle: now, when, well”
+- w204 · S29=𓋴 M12=𓆼 G1=𓄿 M17=𓇋 M17=𓇋 A2=𓀁 V31=𓎡 · q 0-1-2-3-4-5:6 · sek̲h̲ai-k · “sek̲h̲ai. Verb: to recollect, consider, think of + k. II. pers. masc. sing. suffix: you; your” · UNSURE: S29 M12 G1 at the end of row 3; M17 M17 and A2 set over V31 at the start of row 4
+- w205 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one”
+- w206 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w207 · D58=𓃀 M17=𓇋 N35=𓈖 G37=𓅪 · q 0-1-2:3 · bȧn · “Adj.: bad, wicked”
+- w208 · M17=𓇋 S29=𓋴 X1=𓏏 Z7=𓏲 · q 0-1-2:3 · ȧstu · “now it happened that”
+- w209 · D58=𓃀 Z7=𓏲 · q — · bu · “Negative: not”
+- w210 · D4=𓁹 D21=𓂋 Z7=𓏲 V31=𓎡 · q 0:1*2:3 · ȧru-k · “ȧr. Verb: to make, do, work (form ȧru) + k. II. pers. masc. sing. suffix: you; your” · UNSURE: D4 over D21 (a small faint Z7 at its right) over V31
+- w211 · S29=𓋴 M12=𓆼 G40=𓅮 M17=𓇋 M17=𓇋 A2=𓀁 · q 0-1-2-3-4-5 · sek̲h̲ai · “Verb: to recollect, consider, think of” · UNSURE: the bird is the pintail G40 here (G1 in the same word just before); A2 at the start of row 5
+- w212 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one”
+- w213 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w214 · F35=𓄤 I9=𓆑 D21=𓂋 · q 0-1:2 · nefer · “Adj.: good, beautiful”
+- w215 · G17=𓅓 D21=𓂋 Z1=𓏤 Q3=𓊪 Z7=𓏲 Y1A=𓏜 · q 0-1:2-3:4-5 · em rupu · “rupu. Conj.: or (with em)” · UNSURE: G17, D21 over Z1, Q3 over Z7, a tall narrow upright roll with a knot at the left (Y1A) (Moldenke em rupu 'or' 69)
+- w216 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one”
+- w217 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w218 · N35=𓈖 V31=𓎡 X1=𓏏 Y1=𓏛 Z9=𓏴 Z2=𓏥 · q 0:1:2-3:4*5 · nektu · “Noun, masc., pl.: things” · UNSURE: N35 over V31 with X1 under the left end of V31; Y1 (bar with tie and sprouts) over the X-cross Z9 and three strokes
+- w219 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w220 · D4=𓁹 M17=𓇋 M17=𓇋 A1=𓀀 · q 0-1-2-3 · ȧri-ȧ · “ȧr. Verb: to make, do, work (form ȧri) + ȧ. I. pers. masc. sing. suffix (after verbs): I, me”
+- w221 · M23=𓇓 Z7=𓏲 · q — · su · “Reflexive pron., instead of the pers. pron.: it; them”
+- w222 · N35=𓈖 V31=𓎡 · q 0:1 · en-k · “en. Prep.: for, to + k. II. pers. masc. sing. suffix: you; your”
+- w223 · M17=𓇋 Aa1=𓐍 Y1=𓏛 · q 0-1:2 · ȧk̲h̲ · “Interjection: what! oh!”
+- w224 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w225 · N40=𓈝 G17=𓅓 X1=𓏏 D54=𓂻 V31=𓎡 · q 0-1-2:3:4 · s̲h̲emt-k · “s̲h̲emt. Verb: to go + k. II. pers. masc. sing. suffix: you; your” · UNSURE: X1 (thin arc) over D54 over V31
+- w226 · D21=𓂋 · q — · er · “Prep.: to”
+- w227 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your”
+- w228 · O1=𓉐 Z1=𓏤 · q — · per · “Noun, masc.: house”
+- w229 · G17=𓅓 X1=𓏏 Z7=𓏲 V31=𓎡 · q 0-1*2:3 · em tuk · “em tuk: you” · UNSURE: X1 and Z7 side by side over V31 (Moldenke em tuk 'you' 69)
+
+## Papyrus page VIII, line 70 (p. 21)
+- w230 · N35=𓈖 U19=𓍇 W24=𓏌 Z7=𓏲 M17=𓇋 M17=𓇋 X1=𓏏 Y1=𓏛 A24=𓀜 A1=𓀀 Z2=𓏥 · q 0:1-2:3-4-5-6:7-8-9:10 · nennuitu · “Verb: to see to, tend to” · approx U19; UNSURE: after numeral 70: N35 over a low sign with an upturned hook at the left (U19 nearest), W24 over Z7, M17 M17 (marginal 3); X1 over Y1, a standing man with a stick (A24), A1 over three strokes at the start of row 8; reading 'look after' doubtful
+- w231 · N35=𓈖 G1=𓄿 M17=𓇋 M17=𓇋 Z2=𓏥 V31=𓎡 · q 0:1-2-3-4:5 · naik · “Poss. pron., II. comm. pl.: your”
+- w232 · M17=𓇋 G1=𓄿 Z7=𓏲 X1=𓏏 S39=𓋿 F27=𓄛 Z1=𓏤 · q 0-1-2:3-4-5-6 · ȧautu · “Noun, pl.: cattle, herd” · approx S39; UNSURE: Z7 over X1; a staff with a fork holding a curl (house S39); the hide F27 and a stroke. Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w233 · G40=𓅮 G1=𓄿 · q — · pa un · “pa un: for, if, because”
+- w234 · E34=𓃹 N35=𓈖 · q 0:1 · pa un · “pa un: for, if, because”
+- w235 · D35=𓂜 N35=𓈖 · q 0:1 · nen · “Negative: not” · UNSURE: D35 as a bar with a small upright at its middle, over N35, at the start of row 9
+- w236 · M17=𓇋 Z7=𓏲 A1=𓀀 · q — · ȧu-ȧ · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + ȧ. I. pers. masc. sing. suffix (after verbs): I, me”
+- w237 · P6=𓊢 D36=𓂝 D54=𓂻 · q 0-1:2 · âḥâ · “Verb: to stand, remain, tarry”
+- w238 · G17=𓅓 · q — · em · “Preposition: in, on”
+- w239 · Q1=𓊨 X1=𓏏 O1=𓉐 · q 0-1:2 · ȧst · “Noun, fem.: place”
+- w240 · M17=𓇋 G43=𓅱 V31=𓎡 · q 0-1:2 · ȧu-k · “ȧu. Aux. verb: to be (variant), with personal pronouns suffixed + k. II. pers. masc. sing. suffix: you; your”
+- w241 · M17=𓇋 G17=𓅓 · q — · ȧm · “Prep.: in, with, of, on (with personal pronouns)”
+- w242 · S29=𓋴 X1=𓏏 · q 0:1 · set · “III. pers. fem. sing. suffix: it” · UNSURE: S29 over a small X1; read st (dependent pronoun?)
+- w243 · M17=𓇋 Z7=𓏲 A1=𓀀 · q — · ȧu-ȧ · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + ȧ. I. pers. masc. sing. suffix (after verbs): I, me”
+- w244 · D21=𓂋 · q — · er · “Prep.: between auxiliary and verb to denote the future tense”
+- w245 · N40=𓈝 G17=𓅓 X1=𓏏 D54=𓂻 · q 0-1-2:3 · s̲h̲emt · “Verb: to go”
+- w246 · N35=𓈖 A1=𓀀 · q 0:1 · en-ȧ · “en. Prep.: for, to + ȧ. I. pers. masc. sing. suffix (after prepositions): me” · restored; UNSURE: N35 in square brackets over A1
+- w247 · D21=𓂋 · q — · er · “Prep.: to”
+- w248 · X1=𓏏 G1=𓄿 · q 0:1 · ta · “Definite article fem. sing.: the”
+- w249 · M17=𓇋 K1=𓆛 N35=𓈖 X1=𓏏 N25=𓈉 · q 0-1:2-3:4 · ȧnt · “Noun, fem.: valley, mountain” · approx N25
+- w250 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w251 · D36=𓂝 N37=𓈙 Aa2=𓐎 M1=𓆭 · q 0:1-2-3 · âs̲h̲ · “Noun, masc.: acacia” · approx Aa2,M1; UNSURE: D36 over N37; the small oval with two loops (Aa2 house); the tall teardrop crossed at its foot by a curved arrow (M1 house); no M3 or strokes here
+- w252 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er ȧr · “now it happened that”
+- w253 · M17=𓇋 D21=𓂋 · q — · k̲h̲er ȧr · “now it happened that”
+- w254 · G40=𓅮 G1=𓄿 · q — · pa enti · “pa enti: who”
+- w255 · N35=𓈖 X1=𓏏 Z4=𓏭 · q 0:1-2 · pa enti · “pa enti: who”
+- w256 · M17=𓇋 G43=𓅱 V31=𓎡 · q 0-1:2 · ȧu-k · “ȧu. Aux. verb: to be (variant), with personal pronouns suffixed + k. II. pers. masc. sing. suffix: you; your”
+- w257 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to”
+- w258 · D4=𓁹 D21=𓂋 I9=𓆑 · q 0:1:2 · ȧr-f · “ȧr. Verb: to make, do, work + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: D4 over D21 over I9 at the start of row 12
+- w259 · N35=𓈖 A1=𓀀 · q 0:1 · en-ȧ · “en. Prep.: for, to + ȧ. I. pers. masc. sing. suffix (after prepositions): me”
+- w260 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1-2-3-4 · paik · “Poss. pron., II. masc. sing.: your”
+- w261 · M18=𓇍 M17=𓇋 M17=𓇋 X1=𓏏 D54=𓂻 · q 0-1-2-3:4 · iuit · “Verb: to come”
+- w262 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to”
+- w263 · N35=𓈖 U19=𓍇 W24=𓏌 Z7=𓏲 M17=𓇋 M17=𓇋 X1=𓏏 Y1=𓏛 A24=𓀜 X1=𓏏 Z7=𓏲 A1=𓀀 · q 0:1-2:3-4-5-6:7-8-9:10-11 · nennuit-tuȧ · “nennuit: Verb: to hurt, harm + tuȧ: I. masc. sing.: me” · approx U19; UNSURE: N35 over U19, W24 over Z7, M17 M17, X1 over Y1 at the end of p. 21 row 12; A24, then X1 over Z7, then A1 at the start of p. 22 row 1 (marginal VIII. 4)
+- w264 · M17=𓇋 D21=𓂋 · q — · ȧr · “Conjunctive particle: now, when, well”
+
+## Papyrus page VIII, line 71 (p. 22)
+- w265 · D36=𓂝 U1=𓌳 G1=𓄿 Z7=𓏲 D4=𓁹 · q 0:1-2-3-4 · âma[m]u · “ânamu. Verb: to learn, know (âma[m]u by a mistake of the scribe)” · UNSURE: D36 over the curved stick with a zigzag top, printed as one ligature; it is Moldenke 1898 sign list p. 183 (Implements) 'Pron.: ma', i.e. the sickle U1 (mꜣ), and his glossary reads â-ma-mu, so U1 not T14; G1, Z7, the eye D4; no G17 here (Moldenke 1898 ama[m]u 'by a mistake of the scribe' 71); no suffix printed
+- w266 · D21=𓂋 · q — · er zed · “er zed: now” · UNSURE: D21 printed under the eye of the preceding word
+- w267 · I10=𓆓 D46=𓂧 · q 0:1 · er zed · “er zed: now”
+- w268 · E34=𓃹 N35=𓈖 Z7=𓏲 · q 0:1-2 · unu · “un. Auxiliary verb: to be (form unu)” · UNSURE: hare over N35, a Z7 at the right
+- w269 · N35=𓈖 V31=𓎡 X1=𓏏 Y1=𓏛 Z9=𓏴 Z2=𓏥 · q 0:1:2-3:4*5 · nektu · “Noun, masc., pl.: things” · UNSURE: N35 over V31 with X1 under it at the left; Y1 over Z9 and three strokes (as l. 69)
+- w270 · L1=𓆣 D21=𓂋 Z7=𓏲 · q 0-1:2 · k̲h̲eperu · “Verb: to happen, come to pass”
+- w271 · D21=𓂋 A1=𓀀 · q 0:1 · er-ȧ · “er. Prep.: about, concerning + ȧ. I. pers. masc. sing. suffix (after prepositions): me”
+- w272 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 A1=𓀀 · q 0-1-2-3-4 · paiȧ · “Poss. pron., I. masc. sing.: my”
+- w273 · F30=𓄞 D46=𓂧 A2=𓀁 · q 0:1-2 · s̲h̲ed · “Noun: transformation” · approx F30; UNSURE: a horizontal tied loop of cord with trailing strands over D46, then A2; Moldenke 1898 sign list p.183 (Cordage) gives this type 'Pron.: shed'; F30 is the Gardiner šd sign, nearest for the value (Moldenke shed 'transformation' 71)
+- w274 · F4=𓄂 X1=𓏏 Z4=𓏭 F34=𓄣 A1=𓀀 · q 0:1*2-3-4 · ḥâti · “Noun, masc.: heart” · UNSURE: lion forepart F4 over X1 and two slanting strokes at the end of row 2; a two-handled jar (heart, F34 nearest) and A1 at the start of row 3
+- w275 · G17=𓅓 X1=𓏏 Z7=𓏲 A1=𓀀 · q 0-1*2-3 · em tuȧ · “em tuȧ: I”
+- w276 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w277 · V29=𓎝 V28=𓎛 Y1=𓏛 I9=𓆑 · q 0-1-2:3 · ûᵃḥ-f · “ûᵃḥ. Verb: to place, put + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: V29 (swab with fan top), V28, Y1 over I9
+- w278 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: on”
+- w279 · U28=𓍑 G1=𓄿 U28=𓍑 G1=𓄿 D1=𓁶 · q 0-1-2-3-4 · zaza · “Noun: top” · approx U28; UNSURE: tall narrow teardrop on a small crossed base and G1, twice; the head D1 at the start of row 4 over the N35 of the next word (Moldenke zaza 'top' 71)
+- w280 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w281 · X1=𓏏 G1=𓄿 · q 0:1 · ta · “Definite article fem. sing.: the”
+- w282 · V28=𓎛 Y1=𓏛 E23=𓃭 Z1=𓏤 E23=𓃭 Z1=𓏤 M2=𓆰 · q 0:1-2:3-4:5-6 · ḥululu · “ḥululu. Noun, fem.: blossom, flower (pl. form)” · approx V28,M2; UNSURE: first a small tilted triangle over Y1: Moldenke 1898 sign list p.182 gives this triangle 'Pron.: ḥu' and files hululu under ḥ; no Unicode sign of that shape for ḥ(w), V28 taken for the value (X8 would spell di); two lying lions each over Z1; det. three stems with cup flowers (M2 nearest); followed by the dashed verse mark
+- w283 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w284 · D36=𓂝 N37=𓈙 Aa2=𓐎 M1=𓆭 · q 0:1-2-3 · âs̲h̲ · “Noun, masc.: acacia” · approx Aa2,M1
+- w285 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er ȧr · “now it happened that”
+- w286 · M17=𓇋 D21=𓂋 · q — · k̲h̲er ȧr · “now it happened that”
+- w287 · N37=𓈙 D36=𓂝 D46=𓂧 F37=𓄦 T30=𓌪 D40=𓂡 X1=𓏏 Z7=𓏲 · q 0:1:2-3-4:5-6:7 · s̲h̲âdtu · “s̲h̲âd. Verb: to cut off (s̲h̲âdtu: verbal form)” · approx F37,D40; UNSURE: N37 over D36 over D46; a diagonal stick crossed by short ticks (F37 nearest); T30 over D40; X1 over Z7
+- w288 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w289 · D36=𓂝 N37=𓈙 Aa2=𓐎 M1=𓆭 · q 0:1-2-3 · âs̲h̲ · “Noun, masc.: acacia” · approx Aa2,M1
+- w290 · G17=𓅓 X1=𓏏 Z7=𓏲 I9=𓆑 · q 0-1*2:3 · em tuf · “em tuf: he” · UNSURE: owl at the start of row 6 (marginal 5); X1 and Z7 over I9
+- w291 · O4=𓉔 G1=𓄿 M17=𓇋 M17=𓇋 X1=𓏏 D54=𓂻 · q 0-1-2-3-4:5 · hait · “Verb: to fall, drop” · UNSURE: X1 printed over D54 (Moldenke hait 'to fall' 71)
+- w292 · D21=𓂋 · q — · er · “Prep.: on”
+- w293 · E9=𓃛 Z7=𓏲 D46=𓂧 N35=𓈖 X1=𓏏 N23=𓈇 Z1=𓏤 · q 0:1-2:3-4:5-6 · âudent · “Noun, masc.: floor, ground, dust” · approx E9,N23; UNSURE: lying young antelope (house E9) over Z7 before the bold numeral 72; after it the flat hand D46 over N35, X1 over a small I-beam-like sign with a slanting middle (N23 nearest), a stroke (Moldenke âudent 'ground' 71/72; same spelling as line 52). Word straddles the numeral 72; line 71 kept
+
+## Papyrus page VIII, line 72 (p. 22)
+- w294 · G17=𓅓 X1=𓏏 Z7=𓏲 V31=𓎡 · q 0-1*2:3 · em tuk · “em tuk: you” · UNSURE: owl at the end of row 6; X1 and Z7 over V31 at the start of row 7
+- w295 · M18=𓇍 M17=𓇋 M17=𓇋 X1=𓏏 D54=𓂻 · q 0-1-2-3:4 · iuit · “Verb: to come” · UNSURE: first sign the bent-leg reed (M18, house iwt)
+- w296 · D21=𓂋 · q — · er · “Prep.: before verbs: to, in order to”
+- w297 · Z7=𓏲 M12=𓆼 G1=𓄿 Aa1=𓐍 D54=𓂻 I9=𓆑 · q 0-1-2-3:4-5 · uk̲h̲ak̲h̲-f · “uk̲h̲ak̲h̲. Verb: to seek, look for + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: M12 the stalk with a curled top on a splayed foot; Aa1 over D54
+- w298 · M17=𓇋 D21=𓂋 · q — · ȧr · “Conjunctive particle: now, when, well”
+- w299 · D4=𓁹 M17=𓇋 M17=𓇋 V31=𓎡 · q 0-1*2:3 · ȧri-k · “ȧr. Verb: to make, do, work (form ȧri) + k. II. pers. masc. sing. suffix: you; your” · UNSURE: D21 of ir printed over the eye; M17 M17 over V31
+- w300 · Z15F=𓐀 · q — · sek̲h̲ef or sefek̲h̲ · “Num.: seven” · rubric; UNSURE: seven strokes, four over three (Z15F), underlined
+- w301 · M4=𓆳 X1=𓏏 Z2=𓏥 Z1=𓏤 · q 0-1*2:3 · renpetu · “renpet. Noun: year (renpetu: pl.: years)” · rubric; approx M4; UNSURE: thin curved renp-stick (house M4) at the end of row 7; at the start of row 8 X1 and three strokes side by side on top, a single stroke Z1 under them; underlined
+- w302 · N35=𓈖 · q — · en · “Sign of the genitive” · rubric; UNSURE: N35 under the strokes, underlined (Late Egyptian n for m)
+- w303 · Z7=𓏲 M12=𓆼 G1=𓄿 Aa1=𓐍 D54=𓂻 I9=𓆑 · q 0-1-2-3:4-5 · uk̲h̲ak̲h̲-f · “uk̲h̲ak̲h̲. Verb: to seek, look for + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: first sign printed faint: an open arc with a small inner hook (a broken Z7 coil, no base line so not X1)
+- w304 · G17=𓅓 · q — · em duit · “em du. Negative: not (em duit)”
+- w305 · D37=𓂞 M17=𓇋 M17=𓇋 X1=𓏏 Y1=𓏛 · q 0-1-2-3:4 · em duit · “em du. Negative: not (em duit)” · UNSURE: negative imperative m di.t; house keeps G17 apart (part 02 ll. 21, 22)
+- w306 · I9=𓆑 X1=𓏏 A2=𓀁 · q 0:1-2 · fet · “Verb: to despair” · UNSURE: I9 over X1, A2 (Moldenke fet 'to despair' 72)
+- w307 · F4=𓄂 X1=𓏏 Z4=𓏭 F34=𓄣 V31=𓎡 · q 0:1*2-3:4 · ḥâti-k · “ḥâti. Noun, masc.: heart + k. II. pers. masc. sing. suffix: you; your” · UNSURE: F4 over X1 and Z4; the two-handled jar F34 over V31
+- w308 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er ȧr · “now it happened that”
+- w309 · M17=𓇋 D21=𓂋 · q — · k̲h̲er ȧr · “now it happened that”
+- w310 · M17=𓇋 G43=𓅱 V31=𓎡 · q 0-1:2 · ȧu-k · “ȧu. Aux. verb: to be (variant), with personal pronouns suffixed + k. II. pers. masc. sing. suffix: you; your”
+- w311 · G28=𓅠 G17=𓅓 Y1=𓏛 I9=𓆑 · q 0-1-2:3 · qem-f · “qem. Verb: to find + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: black ibis G28, owl, Y1 over I9
+- w312 · G17=𓅓 X1=𓏏 Z7=𓏲 V31=𓎡 · q 0-1*2:3 · em tuk · “em tuk: you” · UNSURE: owl at the end of row 9; X1 and Z7 over V31 at the start of row 10
+- w313 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w314 · D37=𓂞 X1=𓏏 Z7=𓏲 I9=𓆑 · q 0:1*2:3 · du-tuf · “du. Verb: to give, put, allow, let + tuf: it, its” · UNSURE: D37 over X1 and Z7 side by side over I9 (house du-tuf)
+- w315 · D21=𓂋 · q — · er · “Prep.: into”
+- w316 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one” · UNSURE: the harpoon T21 over D36 and Z1 (house)
+- w317 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w318 · T28=𓌨 G1=𓄿 M17=𓇋 M17=𓇋 W22=𓏊 · q 0-1-2-3-4 · gaiu · “gai. Noun: vessel, jar (gaiu: pl. for the sing.)” · approx W22; UNSURE: trapezoid with dark inner triangle (house T28 for g/ḫr), G1, M17 M17, a small jar with flared rim (W22 nearest) (Moldenke gai 'vessel'). Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w319 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w320 · N35A=𓈗 · q — · mu · “Noun, masc.: water”
+- w321 · N29=𓈎 D58=𓃀 V28=𓎛 W15=𓏁 N35A=𓈗 Y1A=𓏜 · q 0-1-2-3-4-5 · qebeḥ · “Adj.: pure, limpid, cold” · approx W15; UNSURE: N29, D58, V28, a tall water jar with a ridged neck (W15 nearest), three water lines, the upright roll with tie at the left (Y1A) (Moldenke qebeh 'cold' 72)
+- w322 · V31=𓎡 G1=𓄿 A2=𓀁 · q 0:1-2 · ka · “Adv.: certainly, surely, then”
+- w323 · S34=𓋹 N35=𓈖 Aa1=𓐍 A1=𓀀 · q 0-1:2-3 · ânk̲h̲-ȧ · “ânk̲h̲. Verb: to live + ȧ. I. pers. masc. sing. suffix (after verbs): I, me”
+- w324 · D36=𓂝 N35=𓈖 D54=𓂻 · q 0:1-2 · ân · “Adv.: again”
+- w325 · Z7=𓏲 D58=𓃀 N37=𓈙 D58=𓃀 X1=𓏏 Z9=𓏴 A2=𓀁 · q 0-1-2-3-4:5-6 · ubs̲h̲ebt · “us̲h̲ebtu. Verb: to answer (ubs̲h̲ebt, misspelled?)” · UNSURE: Z7 (faint) and D58 at the end of row 11; N37 (two slashes inside) at the start of row 12 (marginal 6), D58, X1 over Z9, A2 (Moldenke ushebtu, misspelled, 'to answer' 72)
+- w326 · A1=𓀀 N35=𓈖 · q 0:1 · en-ȧ · “en. Prep.: to (after verbs of speaking, giving, &c., to introduce the object) + ȧ. I. pers. masc. sing. suffix (after verbs): I, me” · UNSURE: printed A1 over N35 (the order of the type), read n·i
+
+## Papyrus page VIII, line 73 (p. 22)
+- w327 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w328 · X1=𓏏 O4=𓉔 G1=𓄿 D56=𓂾 D54=𓂻 X1=𓏏 Z7=𓏲 · q 0:1-2-3-4:5*6 · tehatu · “tehau. Noun: transgression (tehatu: verbal form, masc.)” · approx D56; UNSURE: X1 over O4, G1, a bent leg (D56), D54 with X1 and Z7 by it; reading doubtful (thꜣ 'transgress'?)
+- w329 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er · “Conjunction: for, and” · UNSURE: hatched disk over D21 at the end of p. 22 row 12
+- w330 · M17=𓇋 G43=𓅱 V31=𓎡 · q 0-1:2 · ȧu-k · “ȧu. Aux. verb: to be (variant), with personal pronouns suffixed + k. II. pers. masc. sing. suffix: you; your”
+- w331 · D36=𓂝 U1=𓌳 G1=𓄿 G17=𓅓 Z7=𓏲 D4=𓁹 · q 0:1-2-3-4-5 · ânamu · “Verb: to learn, know” · UNSURE: D36 over the curved stick with a zigzag top, printed as one ligature; it is Moldenke 1898 sign list p. 183 (Implements) 'Pron.: ma', i.e. the sickle U1 (mꜣ), and his glossary reads â-ma-mu, so U1 not T14; G1, G17, Z7, eye; no suffix printed (Moldenke anamu 73)
+- w332 · D21=𓂋 · q — · er zed · “er zed: now” · UNSURE: D21 printed under the eye
+- w333 · I10=𓆓 D46=𓂧 · q 0:1 · er zed · “er zed: now”
+- w334 · E34=𓃹 N35=𓈖 Z7=𓏲 · q 0:1-2 · unu · “un. Auxiliary verb: to be (form unu)”
+- w335 · N35=𓈖 V31=𓎡 X1=𓏏 Y1=𓏛 Z9=𓏴 Z2=𓏥 · q 0:1:2-3:4*5 · nektu · “Noun, masc., pl.: things” · UNSURE: N35 over V31 with X1 under it; Y1 over Z9 and three strokes; before the marginal VIII. 6
+- w336 · D21=𓂋 A1=𓀀 · q 0:1 · er-ȧ · “er. Prep.: from + ȧ. I. pers. masc. sing. suffix (after prepositions): me” · UNSURE: at the start of row 2
+- w337 · G17=𓅓 X1=𓏏 Z7=𓏲 X1=𓏏 Z7=𓏲 · q 0-1:2-3:4 · em tutu · “em tutu: there is, he is, they are” · UNSURE: owl, then two groups X1 over Z7
+- w338 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb” · UNSURE: face over D21 and stroke (house ḥr); unexpected after the conjunctive
+- w339 · D37=𓂞 X1=𓏏 · q 0:1 · dut · “du. Verb: to give, put, allow, let (dut: verbal form)”
+- w340 · N35=𓈖 V31=𓎡 · q 0:1 · en-k · “en. Prep.: to (after verbs of speaking, giving, &c., to introduce the object) + k. II. pers. masc. sing. suffix: you; your”
+- w341 · T21=𓌡 D36=𓂝 Z1=𓏤 · q 0:1-2 · uâ · “Adj.: indefinite article a; one”
+- w342 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w343 · V13=𓍿 D58=𓃀 Z7=𓏲 W22=𓏊 · q 0-1-2:3 · t̲h̲ebu · “Noun, masc., pl.: jugs, jars” · approx V13,W22; UNSURE: a horizontal double loop (V13, as in rṯw line 31) under N35; D58; Z7 over a small jar (W22 nearest) (Moldenke thebu 'jugs' 73). Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w344 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w345 · V28=𓎛 N29=𓈎 X1=𓏏 W22=𓏊 · q 0-1:2-3 · ḥeqt · “Noun: beer” · approx W22; UNSURE: V28 at the end of row 2; N29 over X1 and the small jar at the start of row 3 (Moldenke heqt 'beer' 73). Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w346 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: with”
+- w347 · D46=𓂧 X1=𓏏 Z1=𓏤 V31=𓎡 · q 0:1*2:3 · det-k · “det. Noun: hand + k. II. pers. masc. sing. suffix: you; your” · UNSURE: D46 on top; X1 with Z1 to its right; V31 under them
+- w348 · G17=𓅓 X1=𓏏 Z7=𓏲 I9=𓆑 · q 0-1*2:3 · em tuf · “em tuf: he”
+- w349 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w350 · D4=𓁹 D21=𓂋 · q 0:1 · ȧr · “Verb: to make, do, work”
+- w351 · O34=𓊃 X1=𓏏 I9=𓆑 D26=𓂐 Z2=𓏥 · q 0:1:2-3-4 · setef · “Noun: fermentation” · approx D26; UNSURE: O34 over X1 over I9; det. a dotted arc rising to a lip shape: Moldenke 1898 sign list p.179 (Parts of the Human Body) lists it as 'Det.: see beshu, sen(f), setef' and his glossary setef prints it, so a real det. (liquid from lips, D26), not a mark of effacement; three strokes
+- w352 · G17=𓅓 D4=𓁹 · q 0-1 · em ȧr · “Interj.: do not” · UNSURE: negative imperative (Moldenke em ar 'do not' 73)
+- w353 · P6=𓊢 D36=𓂝 D54=𓂻 · q 0-1:2 · âḥâ · “Verb: to stand, remain, tarry”
+- w354 · Aa1=𓐍 D21=𓂋 · q 0:1 · k̲h̲er râ · “k̲h̲er râ: truly, in truth”
+- w355 · D21=𓂋 D36=𓂝 Z1=𓏤 · q 0:1-2 · k̲h̲er râ · “k̲h̲er râ: truly, in truth” · UNSURE: D21 over D36 with Z1 under it (Moldenke kher ra 'in truth' 73)
+- w356 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix after verbs: he, him, it”
+- w357 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w358 · L1=𓆣 D21=𓂋 Z7=𓏲 · q 0-1:2 · k̲h̲eperu · “Verb: to happen, come to pass”
+- w359 · G17=𓅓 D37=𓂞 V31=𓎡 · q 0-1:2 · em duk · “em duk: with reference to you” · UNSURE: owl at the end of row 4; D37 over V31 at the start of row 5
+- w360 · E34=𓃹 N35=𓈖 M17=𓇋 N35=𓈖 I9=𓆑 · q 0:1-2-3:4 · un ȧn-f · “un ȧn: then was, were (with personal pronouns suffixed) + f. III. pers. masc. sing. suffix after simple prepositions and particles: he; him” · rubric
+- w361 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: before verbs to introduce the finite verb”
+- w362 · N40=𓈝 G17=𓅓 D54=𓂻 · q 0-1-2 · s̲h̲em · “s̲h̲emt. Verb: to go (s̲h̲em)” · UNSURE: the bird is an owl-shaped bird with ear tufts (house faceless G17)
+
+## Papyrus page VIII, line 74 (p. 23)
+- w363 · N35=𓈖 I9=𓆑 · q 0:1 · en-f · “en. Prep.: after verbs to introduce the subject + f. III. pers. masc. sing. suffix after simple prepositions and particles: he; him” · UNSURE: after the numeral 74; the following D21 (next word r) stands beside them, then a tiny speck (stroke with dot), not coded
+- w364 · D21=𓂋 · q — · er · “Prep.: to” · UNSURE: a small speck after it
+- w365 · X1=𓏏 G1=𓄿 · q 0:1 · ta · “Definite article fem. sing.: the”
+- w366 · M17=𓇋 K1=𓆛 N35=𓈖 X1=𓏏 N25=𓈉 · q 0-1:2-3:4 · ȧnt · “Noun, fem.: valley, mountain” · approx N25
+- w367 · G40=𓅮 G1=𓄿 · q — · pa · “Definite article, masc. sing.: the”
+- w368 · D36=𓂝 N37=𓈙 Aa2=𓐎 M1=𓆭 · q 0:1-2-3 · âs̲h̲ · “Noun, masc.: acacia” · approx Aa2,M1
+- w369 · M17=𓇋 Z7=𓏲 · q — · ȧu · “Auxiliary verb: to be”
+- w370 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his” · UNSURE: I9 at the start of row 7
+- w371 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother”
+- w372 · O29=𓉻 Y1=𓏛 · q 0:1 · âa · “Adjective: old, older”
+- w373 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w374 · N40=𓈝 G17=𓅓 X1=𓏏 D54=𓂻 · q 0-1-2:3 · s̲h̲emt · “Verb: to go”
+- w375 · N35=𓈖 I9=𓆑 · q 0:1 · en-f · “en. Prep.: after verbs to introduce the subject + f. III. pers. masc. sing. suffix after simple prepositions and particles: he; him”
+- w376 · D21=𓂋 · q — · er · “Prep.: to” · UNSURE: D21 printed under N35 and I9
+- w377 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his” · UNSURE: I9 at the start of row 8
+- w378 · O1=𓉐 Z1=𓏤 · q — · per · “Noun, masc.: house”
+- w379 · M17=𓇋 G43=𓅱 · q — · ȧu · “Aux. verb: to be (variant of the preceding)”
+- w380 · D46=𓂧 X1=𓏏 Z1=𓏤 I9=𓆑 · q 0:1*2:3 · det-f · “det. Noun: hand + f. III. pers. masc. sing. suffix after substantives: his; him” · UNSURE: D46 on top, X1 with Z1 to its right, I9 under
+- w381 · V29=𓎝 V28=𓎛 Y1A=𓏜 · q 0-1-2 · ûᵃḥ · “Verb: to place, put” · UNSURE: Y1A the upright roll with a knot at the left
+- w382 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: on”
+- w383 · U28=𓍑 G1=𓄿 U28=𓍑 G1=𓄿 D1=𓁶 F51=𓄹 I9=𓆑 · q 0-1-2-3-4*5:6 · zaza-f · “zaza: head + f. III. pers. masc. sing. suffix after substantives: his; him” · approx U28,F51; UNSURE: U28 G1 twice; head D1 with a small ϱ-shaped loop at its upper right, I9 under them. Moldenke 1898 sign list p.179 (Parts of the Human Body) lists this ϱ as 'Det.: see âmam, mesu, neheb, rement, redui, ḥât, ḥennu, khekhui(u), zaza' — a general body-part det., coded F51 (piece of flesh) approx
+- w384 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix after verbs: he, him, it” · UNSURE: at the start of row 9
+- w385 · G36=𓅨 D21=𓂋 V28=𓎛 Z7=𓏲 W22=𓏊 · q 0:1-2-3:4 · ûrḥu · “Verb: to strew, besmear” · approx G36,W22; UNSURE: a swallow-like bird (G36 nearest) over D21, V28, Z7 over the small jar (Moldenke ûrhu 'to besmear' 74). Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w386 · N35=𓈖 · q — · en · “Prep.: by”
+- w387 · E9=𓃛 Z7=𓏲 D46=𓂧 N35=𓈖 X1=𓏏 N23=𓈇 Z1=𓏤 · q 0:1-2:3-4:5-6 · âudent · “Noun, masc.: floor, ground, dust” · approx E9,N23; UNSURE: lying young antelope over Z7, D46 over N35, X1 over the I-beam-like sign, a stroke (Moldenke âudent 74)
+- w388 · F42=𓄭 D21=𓂋 D54=𓂻 · q 0:1:2 · sper · “Verb: to go, arrive” · approx F42; UNSURE: an arc with a small eye-like oval in it (rib, house F42) over D21 over D54
+- w389 · Q3=𓊪 Z7=𓏲 · q 0:1 · pu · “Auxiliary verb: to be” · UNSURE: Z7 printed faint
+- w390 · D4=𓁹 N35=𓈖 I9=𓆑 · q 0:1:2 · ȧr-en-f · “ȧr. Verb: to make, do, work + en: after verbs to introduce the subject + f. III. pers. masc. sing. suffix after verbs: he, him, it”
+- w391 · D21=𓂋 · q — · er · “Prep.: to”
+- w392 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his”
+- w393 · O1=𓉐 Z1=𓏤 · q — · per · “Noun, masc.: house”
+- w394 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix after verbs: he, him, it”
+- w395 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w396 · Aa1=𓐍 D46=𓂧 D58=𓃀 Z7=𓏲 T30=𓌪 D40=𓂡 · q 0:1-2-3-4:5 · k̲h̲adbu · “Verb: to kill” · approx Aa1,D40; UNSURE: spiked ball over D46 (house ḫdb), D58, Z7, T30 over D40 at the end of row 10
+
+## Papyrus page VIII, line 75 (p. 23)
+- w397 · X1=𓏏 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0:1-2-3-4 · taif · “Pers. pron., III. masc. sing.: his; its” · UNSURE: after numeral 75
+- w398 · N41=𓈞 X1=𓏏 B1=𓁐 · q 0:1-2 · ḥemt · “Noun, fem.: wife”
+- w399 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix after verbs: he, him, it”
+- w400 · D2=𓁷 D21=𓂋 Z1=𓏤 · q 0:1-2 · ḥer · “Prep.: to introduce the finite verb after ȧu”
+- w401 · M12=𓆼 G1=𓄿 D36=𓂝 D54=𓂻 · q 0-1-2:3 · k̲h̲aâ · “Verb: to drop, let fall down, throw”
+- w402 · S29=𓋴 X1=𓏏 · q 0:1 · set · “III. pers. fem. sing. suffix: she; her” · UNSURE: tall S29 over X1 at the end of row 11, before the marginal 8? (small '8' printed after it)
+- w403 · N35=𓈖 G1=𓄿 N35=𓈖 · q 0:1:2 · nan · “Definite article, masc. and fem., pl.: the” · UNSURE: one stacked group N35 over G1 over a second (broken) N35, as in line 68 (nꜣ msḥw); here the grammar wants the preposition n + nꜣ (ḫꜣꜥ st n nꜣ iwiw); kept as one word since the signs cannot be divided cleanly
+- w404 · E9=𓃛 Z7=𓏲 F27=𓄛 Z1=𓏤 · q 0:1-2-3 · âu(u) · “Noun, pl.: dogs” · approx E9; UNSURE: a lying animal with long ears and tail (same type as the young antelope E9; a dog/jackal intended) over Z7; the hide F27; a stroke (Moldenke auu 'dogs' 75). Followed by Moldenke's dashed vertical mark: no sign, versePoint
+- w405 · M17=𓇋 Z7=𓏲 I9=𓆑 · q 0-1:2 · ȧu-f · “ȧu. Auxiliary verb: to be, with personal pronoun suffixes + f. III. pers. masc. sing. suffix after verbs: he, him, it”
+- w406 · N41=𓈞 O34=𓊃 A50=𓀻 · q 0:1-2 · ḥems · “Verb: to sit, recline, remain” · approx A50; UNSURE: bowl with three points on the rim over O34 (house N41 in ḥms, parts 01 ll. 6, 20 and 03 l. 41); seated figure on a chair (A50, house)
+- w407 · G17=𓅓 · q — · em · “Preposition: in, on”
+- w408 · T28=𓌨 G1=𓄿 Aa17=𓐟 Z1=𓏤 D3=𓁸 · q 0-1-2-3-4 · gasa · “Noun: mourning, lamentation” · approx Aa17,D3; UNSURE: trapezoid with dark foot (house T28), G1, a box with a knob on a stalk over a smaller box (Moldenke 1898 sign list p.183 'Pron.: sa'; house Aa17 as in m-sꜣ), stroke, the tress D3 over the N35 of the next word (Moldenke gasa 'mourning' 75; 1898 sign list lists the hair sign as det. of gasa)
+- w409 · N35=𓈖 · q — · en · “Sign of the genitive”
+- w410 · G40=𓅮 G1=𓄿 M17=𓇋 M17=𓇋 I9=𓆑 · q 0-1-2-3-4 · paif · “Poss. pron., III. masc. sing.: his” · UNSURE: after the marginal 'VIII. 8'
+- w411 · T22=𓌢 A1=𓀀 · q — · sen · “Noun, masc.: brother”
+- w412 · G37=𓅪 · q — · s̲h̲erâu · “Adj.: young” · UNSURE: LAST WORD: the red-underlined ḫr ir m-ḫt follows (Aa1 D21 ...), a new sentence
+
+Signs not yet in signs-egyptian.json (1): P1A
+Lemmas already glossed in the published parts: 220 (this work's published parts; for the shared vocabulary reuse the lemma spellings of the Book of the Dead of Ani where the word is the same — list in known-lemmas.json).

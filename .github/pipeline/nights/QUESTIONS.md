@@ -3374,3 +3374,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 ## Night 367 (P1245L14–P1247L13, published 2026-12-13, unattended)
 - Library label: `Night 367 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped, no emends.
 - Kept as printed, read by sense and noted: P1246L11 سمعتُ (the print's ḍamma would make it 'I heard'; read samiʿati, 'she heard', mark kept); P1245L17 ثمَ (printed fatḥa kept, shadda added); P1245L18 تركبها said to a woman (levelled 2fs, Middle Arabic); P1246L06 عرفتني read ʿarraftanī (form II; ʿaraftanī possible); P1246L09 وكان استولي عليها (subject read as the prince); كادان, فا متلأ, وشدّوثاقها as the print spaces them; مولائي, علي, استولي, صناعتى, اسوء, السوال as spelt. Nothing waits on the owner.
+
+## Night 368 (P1247L14–P1249L14, published 2026-12-14, unattended)
+- Library label: `Night 368 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
+- Misprints corrected (emend.json): P1247L22 اصحابة → اصحابه (ة for the pronoun ه); P1249L12 اصفا → اسفا (asafan, ص for س).
+- Kept as printed, read by sense and noted: P1248L04 الراؤن (al-rāʾūna, defective spelling); P1249L05 رأه for رآه (dagger alif); فمالي and ياكسروي run together; الكسروى, فهى, فى with ى; رايت beside رأيت; P1249L07 ما رأيته قط احسن منها (loose speech, read 'I never saw anything finer').
+- Glossary: غَرِيبٍ, فَمَالِي, بِاسْمِ, حَكِيمًا, أَقْبَحَ, أَحْسَنَ, طَلَعُوا and the bi-/li- pronoun forms extended with this night's senses, not rewritten. Nothing waits on the owner.

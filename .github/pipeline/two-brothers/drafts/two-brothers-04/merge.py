@@ -17,7 +17,7 @@ for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ka, kb, autojunk=False).
             if i in flg:
                 ws = flg[i]['words']; out += ws; src += ['flag'] * len(ws); continue
             w = dict(A[i])
-            for f in ('rubric', 'restored'):
+            for f in ('rubric', 'restored', 'versePoint'):
                 if B[j].get(f) and not w.get(f): w[f] = True; w['unsure'] = (w.get('unsure', '') + f' [{f} per reader B only]').strip()
             out.append(w); src.append('eq')
         continue

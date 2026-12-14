@@ -37,3 +37,8 @@ correct to yatthaṭṭhitaṃ?
 Fausbøll 1855 prints dhuvaṇ (dot under n) before ṭhiti; 1900 prints dhuvaṃ and footnotes "Sk dhuvaṇ". Kept as printed
 (the edition's letter); Devanagari will show ण. Decided meanwhile: the drafter reads it as dhuvaṃ "lasting" and says so
 in the note. If Zev prefers ṃ for display, change the one letter and re-pin.
+
+## 2026-12-14 · dhammapada-012 (establish) — v. 162 otātaṃ
+Fausbøll 1855 prints a blotted mark (acute or ring) over the second a of otataṃ; read as ā (otātaṃ), unsure. 1900 prints
+otataṃ. Decided meanwhile: kept as ā (the edition's letter as best read); the drafter reads it as otataṃ "overspread"
+and says so in the note. Zev: keep, or correct the one letter to otataṃ and re-pin?

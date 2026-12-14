@@ -89,3 +89,8 @@ pages from where Sāmācārī actually starts (p. 86) and take the usual two pag
 
 ## 2026-12-14 · draft 027 — nīsāe lemma in the glossary
 The published glossary entry for nīsāe (from an earlier part) gives "Skt niśrāya" as if Jacobi's; Jacobi's notes show niśrāya is the commentary's gloss. Not changed from this part (a known form); 027 broadened the sense only. Decided meanwhile: leave it; a later firing touching nīsāe may correct the attribution.
+
+## 2026-12-14 · establish 028 — Jacobi's abbreviations p. and gāhāvai-k. bh. v. p. v. n. v. p. v.
+From §21 on Jacobi prints p. for pajjosaviyassa and abbreviates the going-out formula (gāhāvai-kulaṃ bhattāe vā pāṇāe vā
+nikkhamittae vā pavisittae vā) in three lengths; once (§31) the last dot is missing ("p. v;"). Decided meanwhile: kept as
+printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups (longest first) and the "v;" variant.

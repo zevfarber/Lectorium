@@ -30,7 +30,7 @@
 | kalpasutra-025 | The gaṇas and their branches and families: Uddeha, Cāraṇa, Uḍuvāḍiya, Vesavāḍiya, Māṇava and Koḍiya | Jacobi pp. 80–82 | published |
 | kalpasutra-026 | The last branches of the Koḍiya gaṇa, the line of elders to Śāṇḍilya, and the verses of homage to the elders down to Devarddhi | Jacobi pp. 82–85 | published |
 | kalpasutra-027 | The rains-residence: when it begins, how far a monk may go, and food in the rains | Jacobi pp. 86–87 | published |
-| kalpasutra-028 |  | Jacobi pp. 88–89 | todo |
+| kalpasutra-028 | The rains-residence: going out on fast days, the drinks allowed, and rain on the begging round | Jacobi pp. 88–89 | established |
 | kalpasutra-029 |  | Jacobi pp. 90–91 | todo |
 | kalpasutra-030 |  | Jacobi p. 92 | todo |
 | kalpasutra-031 |  | Jacobi p. 93 | todo |

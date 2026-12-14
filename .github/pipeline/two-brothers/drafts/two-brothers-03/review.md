@@ -71,3 +71,54 @@ Total: 1 major, 9 minor, 14 style.
 - **T28 (ll. 49, 50, 53; part 01 ll. 1, 14, 16).** T28 is ẖr in Gardiner's list. The preposition 'carrying, having, with (a thing)' is the same ẖr as 'under'. Parts 01–03 read it ḫr and file it under the lemma ḫr (part 03 now has ḫr 'with' twice and ẖr 'under' once, all three with T28). Should all T28 'with' be re-read ẖr, with the lemma ẖr broadened, in parts 01–03? This review left the house reading.
 - **w274 (l. 54), the group n + legs.** Its sense is unknown and it is left out of the English, but the drafter gave it the lemma nw 'see, look'. This attaches a meaning to it in the glossary. Pass 2 should decide with gloss.json whether it needs its own lemma, or a "(?)" clause in the nw entry that says it is unexplained.
 - **nn / bn.** Parts 01–03 transliterate the D35 + n writing of the Late Egyptian negative as nn, with the note saying it stands for bn. Usual practice would read bn. Say if you want bn throughout. That would mean changing the reading, lemma and tr in parts 01 and 02 as well.
+
+## Pass 2
+
+Reviewer pass 2 (adversarial). I went through units.json again on my own, unit by unit: every sign's role and tr against the reading, every reading against the signs and Moldenke 1898 (packet), every grammar label, `l` word by word, `i` against `l`, remembered English, house renderings and the numeral. I then checked gloss.json entry by entry against the units, and every known-lemmas.json entry against this part's uses. I compared with the published two-brothers-01/-02 (smw, ꜣby, ihꜣy, mwt, sḏr, iri·n, nn, ḥꜣt·f + strokes). Page image checked: Moldenke 1909 p. 16 (PDF 28), row 9: the group at w274 is N35 set over D54. All edits were made by script (json load / modify / dump, ensure_ascii=False, indent 1). No sign code or sign order was changed. Coverage by script after the edits: every morph lemma not in known-lemmas.json has exactly one gloss.json entry, there is no unused entry (pass 1's wpwt→wpt (lemma wpi) and bn→nn left nothing stale; bn is still used, correctly, for D58 N35 at U3, and is known), and every `__broaden__` value begins with the known entry verbatim + " · ". `drycheck.py` → OK (27 units, 394 words, 0 glossary errors, no WARN).
+
+### Changes
+
+Units (units.json):
+- U24 (w373 n) · morph · minor · The n in dit pꜣ […] n pꜣ mꜣꜥt had the lemma ny (genitive 'of'), but `l` ("to"), `i` ("to the one in the right") and the note ('to the right (one)') all read it as the dative after rdi 'give'. · Lemma ny → n.
+- U19 (w301) · reading, say, glyph, n · minor · The two strokes after the ·f of the first iwd were read as a sounded suffix ·fi (Z4 suff "i", reading iwd·fi, say `iudefi`). The note said "as at line 35", but at line 35 the published part 02 (ḥꜣt·f) keeps Z4 as det with empty tr, and its note says that Moldenke reads fi and that the strokes are not sounded. · Harmonised with part 02: reading iwd·f, say `iudef`, Z4 det "". The note now says: two strokes, which Moldenke reads with the f as fi, an old form of the suffix; not sounded here, as at line 35.
+- U17 (w274) · morph gloss, n · minor · Open question 2 of pass 1 is decided here. The group N35 + D54 had lemma nw, and the build would have glossed it 'to see, look', a meaning it does not have here. · The occurrence now has its own gloss: "an unexplained group (n with the walking legs); sense unknown, not translated (?)". The nw glossary entry gives it as a second group of the same spelling, of unknown sense (see below). The note now says that the reading nw is Moldenke's nu: the legs are taken as classifier, and no sign writes the w. To keep the note under 1600 characters, four short phrases were tightened ("printed apart, joined" etc.). Lemma kept as nw: the reading is what the signs and Moldenke give, and a lemma such as "?" would be worse.
+- U5 · l · style · "and-I · to · die" for the Third Future iw·i r mwt, a main clause. Elsewhere `l` gives the Third Future's iw no "and" (U25, U26). · "I · to · die".
+- U24 · l · style · "(was)" was used for ḥr in a clause that is future (wnn … ḥr wbn; iw·i ḥr wpt, which the note reads as future), and iw·i was given as "and-I" in the main clause. · "when-is · the · Disk · (on) · rising · I · (shall-be) · being-judged · with-you · before-him · and-I · (shall-be) · giving · the · […] · to · the · right".
+- U22 · l · style · "from · the · bank" for ḥr tꜣ rwiꜣt. ḥr is 'on', and the note says 'on the bank'. · `l` "on · the · bank". `i` keeps "called to him from the bank", which is English for where he stood.
+- U0 · n · style · "runs on from the end of part 01–02". · "the end of part 02".
+
+Glossary (gloss.json):
+- iwi · meaning · minor · "Late Egyptian also writes the verb with the owl-and-reeds spelling of ii": there is no owl in ii. It is written with the reed-and-legs sign M18 (U6, U9, U10). · "to come (verb; infinitive iwt, with the walking legs as classifier; the same verb as ii, which Late Egyptian writes with the reed-and-legs sign)".
+- ·kwi · grammar · minor · "I, me": the stative ending is only ever the subject, never 'me'. The spelling (basket, coil, kneeling man) was pinned to l. 41, and at wꜥ·kwi the ending is the seated woman alone. · "I (ending of the 1st person singular of the stative …; in later copies often written short)".
+- ḥtp · meaning · minor · "to set (of the sun), go to rest" only: this was too narrow for the lemma (be at peace, content; offering). · Made general.
+- wpi · meaning · minor · The primary sense 'open' was missing. · "to open; to separate, judge (between) … · wpi ḥnꜥ, to be judged with, contend at law with".
+- nw · meaning · minor · (pass 1, open question 2.) The entry put the unexplained group under 'see' as an "also". · Rewritten as a second group of the same spelling, of unknown sense (?), left untranslated, with the occurrence glossed on its own (above).
+- rꜥyw · meaning · minor · "perhaps 'facts'" is Moldenke's guess given as the gloss. · "a group of doubtful reading and unknown sense (?) (left untranslated)". The unit note keeps Moldenke's râiu.
+- ms · meaning · minor · "child (?) … doubtful": the word ms 'child' is not doubtful. The doubt (modern ink) belongs to the occurrence, and the U25 note says so. · "child, offspring (noun m.)".
+- ḥwi · grammar · style · "infinitive ḥw" was given as the form. It is a 3ae-inf. verb (ḥwt), with the t often not written. · Corrected.
+- wnḫ · meaning · style · "sense uncertain" put the doubt of l. 42 into the word's entry. · "to put on, dress, clothe (verb; of clothes)".
+- ink, mntk, ḥꜣwty, ẖr, iwdnt, trw · format · style · There were examples pinned to this part (bn ink tꜣy·k mwt; mntk pꜣ nty ḥr wpt; iḥ ḥꜣwty; "the same sign as ḫr"; "a second word for running") and a doubled doubt in iwdnt. · Made general. mntk now follows the shape of the known mntf entry, and ḥꜣwty adds the noun 'leader'.
+
+Broadenings (`__broaden__`):
+- mḥ · minor · new · 'to fill' did not cover the stative 'full (of)' (U19, iw·f mḥ msḥw). · Added "the stative, full (of)".
+- ḥḏ · minor · new · m ḥḏ 'at dawn' (U6), a noun, was not covered by 'white, bright' or by the idiom tꜣ ḥḏ. · Added "also dawn, early morning (noun; m ḥḏ 'at dawn')".
+- tw · minor · tw·k after a preposition (U12, r ḥꜣt tw·k) and the impersonal tw·tw (U6) were not covered. · Appended to the glosser's broadening.
+- wnn · style · The broadening's example was this part's own sentence (wnn pꜣ itn ḥr wbn). · "(wnn X ḥr sḏm 'when X hears')".
+
+Total: 0 major; 13 minor (3 units: U24, U19, U17; 7 entries: iwi, ·kwi, ḥtp, wpi, nw, rꜥyw, ms; 3 broadenings: mḥ, ḥḏ, tw); 8 style (U5, U24, U22, U0; ḥwi, wnḫ, the six pinned entries counted once; wnn).
+
+### Considered and refused
+- Pass 1's changes: re-checked and kept (U6 past reading and passive `i`; U0 label; wꜥ·kwi; U3; U15; wpt; U24 conjunctive; nn; the det reeds of sbꜣ, sꜣw, ḏdt·f).
+- nn before iw·i (r) sḏm (U25): no broadening. The known nn entry gives the negative of the future, and part 02's pass 2 judged the same construction (line 31, nn iw·i r ḏd) covered. The note explains the spelling.
+- n in wn n·f (U6): covered by the n broadening of part 02 ("the n of the old sḏm·n·f"), although its example is a relative form. Not broadened again.
+- U16 nwy with the slip ·f: I9 keeps role suff, tr ·f (what the papyrus writes), and is filed under nwy (the reading). This is the house formula "The papyrus writes X; read Y", as with sḏ/ḥḏ. Kept.
+- šnw (V7 phon, W24 phon "nw", Z7 comp): the n and the w are each carried twice, and wnwt has W24 comp. This is a cosmetic difference in roles, and the reading is right. Not changed.
+- The reed before ꜣby (U7) stays phon "i", the same as the published part 02 line 28 (a det would be more consistent with pass 1's practice, but it would break agreement with the published text). smw's X1 / Z4 phon t / i: the same as parts 01–02. Kept.
+- spr broadening also adds the verb 'petition, appeal', which this part does not use. It is a real sense and does no harm. Kept.
+- ꜣby, šmꜥ, iꜣwt, sḫr, ꜥꜣ ('elder'), pꜣy ('this'), m ('of them', partitive), wꜥ, rdi ('cause / put / give'), ḫr ('with'), ꜥḥꜥ (imperative, stative, ꜥḥꜥ for ꜥḥꜥ·n): all covered by the known entries.
+- part "papyrus pages 5–6", while the part runs into page VII (ll. 59–60). Part 02 likewise names only its main pages, and the `about` says "and the first lines of page 7". Left to the owner's convention.
+- The T28 question (ḫr 'with' vs ẖr): I agree with pass 1 that it should stay with the owner. Unchanged.
+
+### Open questions for the owner (pass 2)
+- w274 (N35 + D54, l. 54): it is decided for now as described above (reading nw after Moldenke, an occurrence gloss "unexplained", a homograph clause in nw). If you prefer, the group could be read n alone, with the legs as classifier and lemma n. I did not do that because it would attach the preposition's gloss to a group that is not shown to be the preposition.
+- Pass 1's open questions on T28 and on nn / bn stand unchanged.

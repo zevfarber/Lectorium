@@ -8,7 +8,7 @@
 | two-brothers-02 | Papyrus pages III–IV | Moldenke 1909 pp. 6–12 | published |
 | two-brothers-03 | Papyrus pages V–VI | Moldenke 1909 pp. 12–17 | published |
 | two-brothers-04 | Papyrus pages VII–VIII | Moldenke 1909 pp. 17–23 | published |
-| two-brothers-05 | Papyrus pages IX–X | Moldenke 1909 pp. 23–28 | todo |
+| two-brothers-05 | Papyrus pages IX–X | Moldenke 1909 pp. 23–28 | established |
 | two-brothers-06 | Papyrus pages XI–XII | Moldenke 1909 pp. 28–34 | todo |
 | two-brothers-07 | Papyrus pages XIII–XIV | Moldenke 1909 pp. 34–40 | todo |
 | two-brothers-08 | Papyrus pages XV–XVI | Moldenke 1909 pp. 40–46 | todo |

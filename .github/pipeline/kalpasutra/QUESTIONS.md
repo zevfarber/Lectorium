@@ -86,3 +86,6 @@ pages from where Sāmācārī actually starts (p. 86) and take the usual two pag
   Zev may prefer fewer, longer parts (five parts for eight pages).
 - Jacobi groups the Sāmācārī's rules with Roman numerals after the section number ("(8.) I.", "(9.) II." … "(18.) VI.").
   Decided meanwhile: dropped, like the verse numbers (024). If Zev wants them, they could go in the block's notes.
+
+## 2026-12-14 · draft 027 — nīsāe lemma in the glossary
+The published glossary entry for nīsāe (from an earlier part) gives "Skt niśrāya" as if Jacobi's; Jacobi's notes show niśrāya is the commentary's gloss. Not changed from this part (a known form); 027 broadened the sense only. Decided meanwhile: leave it; a later firing touching nīsāe may correct the attribution.

@@ -3380,3 +3380,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P1247L22 اصحابة → اصحابه (ة for the pronoun ه); P1249L12 اصفا → اسفا (asafan, ص for س).
 - Kept as printed, read by sense and noted: P1248L04 الراؤن (al-rāʾūna, defective spelling); P1249L05 رأه for رآه (dagger alif); فمالي and ياكسروي run together; الكسروى, فهى, فى with ى; رايت beside رأيت; P1249L07 ما رأيته قط احسن منها (loose speech, read 'I never saw anything finer').
 - Glossary: غَرِيبٍ, فَمَالِي, بِاسْمِ, حَكِيمًا, أَقْبَحَ, أَحْسَنَ, طَلَعُوا and the bi-/li- pronoun forms extended with this night's senses, not rewritten. Nothing waits on the owner.
+
+## Night 369 (P1249L15–P1252L03, published 2026-12-14, unattended)
+- Library label: `Night 369 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
+- Misprints corrected (emend.json): P1250L05 واقوا → واتوا (wa-ataw bihi); P1250L09 فلزس → فارس (bilād Fāris — two letters, but the sense allows only Persia); P1250L11 اظوف → اطوف (aṭūfu).
+- Kept as printed, read by sense and noted: P1251L03 بره (probably burʾ, 'cure'; cf. برؤها P1251L07); P1251L12 اخذ جعل (two inceptive verbs side by side); P1251L23 فرغت … دائها ودواءها (عرفت possible; translated as printed); P1250L14 في وقت فى الحاجة (second fī perhaps a slip); P1249L16–18 change of subject mid-sentence; P1251L02 يغنيني على (ʿalā for ʿan); P1251L16 احقني, تحتاج (masc. to a woman); P1251L20 تكلميه without -na; برءها, شيأ, رأها (dagger alif), منذكم and يافتى run together; the prince's false name حرجة vocalised Ḥarja (ours).
+- Glossary: بِمُرَادِي, لِي, بِالْجَارِيَةِ, بِنَفْسِهِ, بِهَا and ten more extended with this night's senses, not rewritten. Nothing waits on the owner.

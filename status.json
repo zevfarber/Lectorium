@@ -102,7 +102,7 @@
 ]
 },
 "Prakrit": {
-"texts": 26,
+"texts": 27,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -182,7 +182,7 @@
 },
 "Ancient Greek": {
 "texts": 692,
-"clips": 11989,
+"clips": 12655,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 367,
-"clips": 21443,
-"checked": 21443,
+"texts": 370,
+"clips": 21572,
+"checked": 21572,
 "flagged": 93,
-"texts_done": 367,
-"texts_clean": 296,
+"texts_done": 370,
+"texts_clean": 299,
 "groups": [
 "listened"
 ]
@@ -292,7 +292,7 @@
 ]
 },
 "Pali": {
-"texts": 10,
+"texts": 11,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -347,7 +347,7 @@
 ]
 },
 "Late Egyptian": {
-"texts": 2,
+"texts": 3,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -3799,6 +3799,12 @@
 },
 {
 "id": "kalpasutra-026",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-027",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -11372,62 +11378,62 @@
 {
 "id": "iliad-061",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "phoneme"
 },
 {
 "id": "iliad-062",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 58,
+"group": "phoneme"
 },
 {
 "id": "iliad-063",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 69,
+"group": "phoneme"
 },
 {
 "id": "iliad-064",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 70,
+"group": "phoneme"
 },
 {
 "id": "iliad-065",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 77,
+"group": "phoneme"
 },
 {
 "id": "iliad-066",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 56,
+"group": "phoneme"
 },
 {
 "id": "iliad-067",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 75,
+"group": "phoneme"
 },
 {
 "id": "iliad-068",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 59,
+"group": "phoneme"
 },
 {
 "id": "iliad-069",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 63,
+"group": "phoneme"
 },
 {
 "id": "iliad-070",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 83,
+"group": "phoneme"
 },
 {
 "id": "iliad-071",
@@ -17394,6 +17400,42 @@
 "done": true
 },
 {
+"id": "nights-367",
+"language": "Arabic",
+"clips": 39,
+"group": "listened",
+"checked": 39,
+"flagged": 0,
+"broken": 0,
+"worst": 0.085,
+"mean": 0.01,
+"done": true
+},
+{
+"id": "nights-368",
+"language": "Arabic",
+"clips": 41,
+"group": "listened",
+"checked": 41,
+"flagged": 0,
+"broken": 0,
+"worst": 0.047,
+"mean": 0.01,
+"done": true
+},
+{
+"id": "nights-369",
+"language": "Arabic",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 0,
+"broken": 0,
+"worst": 0.061,
+"mean": 0.008,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -22248,6 +22290,12 @@
 "group": "no-audio"
 },
 {
+"id": "dhammapada-011",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "shiva-purana-001",
 "language": "Sanskrit",
 "clips": 49,
@@ -24367,6 +24415,12 @@
 },
 {
 "id": "two-brothers-02",
+"language": "Late Egyptian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "two-brothers-03",
 "language": "Late Egyptian",
 "clips": 0,
 "group": "no-audio"

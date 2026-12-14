@@ -3394,3 +3394,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The adjudicator found that verse prints long ي with sukūn (ـيْـ), restored at P1258L18 and P1261L01. It also found that مضاجعنا and اجسامنا are single words; the gaps are justification after alif.
 - Low confidence: P1256L03 اَرَمَانِيَ (the mark on the alif could be a fatha or a hamza); P1260L16 يَادَارُنْ (a stray kasra under ر/ن is not recorded).
 - Nothing waits on the owner.
+
+## Night 370 (P1252L04–P1254L02, published 2026-12-14, unattended)
+- Library label: `Night 370 · The King with Three Daughters and the Three Sages, continued`. Nothing skipped.
+- Misprints corrected (emend.json): P1252L16 للمك → للملك; P1253L10 الية → اليه (ة for the pronoun ه); P1253L14 الجازية → الجارية.
+- Kept as printed, read by sense and noted: P1252L13 بِاَلطْف (the print's sukūn over ṭāʾ kept; read bi-alṭafi); وجدها فيه هي والفرس والحكيم (nouns pointed accusative, joined to -hā, as Night 262); اعقله عنها العارض (pronoun announcing its object, ʿaqala 'bind'); حتى انقل اليك (anqula, intransitive; passive unqala possible); دستور عن اذنك; وامن عليها (wa-amina; wa-ammana possible); فرك لولب الصعود; ولا زالوا به (lā for mā); شهر زاد set as two words in the dawn formula; كلما read kullu mā.
+- Nothing waits on the owner.

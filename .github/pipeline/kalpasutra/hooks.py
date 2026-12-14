@@ -35,7 +35,12 @@ DIV = {'jinacaritra': ('जिणचरिय', 'Jiṇacariya', 'Life of the Jin
 ABBR = {'ṇ. a. p.': 'ṇaṃ arahao purisādāṇīyassa', 'u.': 'ukkosiyā', 's. h.': 'saṃpayā hotthā',
         'a. p.': 'arahā purisādāṇīe', 'ṇ. A.': 'ṇaṃ Ariṭṭhanemissa', 'h.': 'hotthā',   # 020: a. p., ṇ. A., h.
         'd. y. v. s. a. a. s. k. g.': 'dasamassa ya vāsa-sayassa ayaṃ asīime saṃvacchare kāle gacchai',   # 021
-        'ṇ. a. K.': 'ṇaṃ arahao Kosaliyassa'}   # 022
+        'ṇ. a. K.': 'ṇaṃ arahao Kosaliyassa',   # 022
+        # 028 (Sāmācārī §§21–31): p. after vāsā-vāsaṃ; the going-out formula in three lengths ("v;" once, §31: words_of)
+        'p.': 'pajjosaviyassa',
+        'k. bh. v. p. v. n. v. p. v.': 'kulaṃ bhattāe vā pāṇāe vā nikkhamittae vā pavisittae vā',
+        'bh. v. p. v. n. v. p. v.': 'bhattāe vā pāṇāe vā nikkhamittae vā pavisittae vā',
+        'v. p. v. n. v. p. v.': 'vā pāṇāe vā nikkhamittae vā pavisittae vā'}
 ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particle ṇaṃ, then genitive singular)',
                 'u.': 'at its greatest (nominative singular feminine, with saṃpayā)',
                 's. h.': 'the community was (saṃpayā nominative singular feminine; hotthā 3rd singular past of hu-, "be")',
@@ -44,7 +49,29 @@ ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particl
                 'h.': 'was, there were (3rd singular past of hu-, "be")',
                 'd. y. v. s. a. a. s. k. g.': 'and of the tenth century this is the eightieth year: time is passing '
                                               '(the closing formula of §§183–185, written there in full)',
-                'ṇ. a. K.': 'of the Arhat of Kosala (the emphatic particle ṇaṃ, then genitive singular; written out in §§213–214)'}
+                'ṇ. a. K.': 'of the Arhat of Kosala (the emphatic particle ṇaṃ, then genitive singular; written out in §§213–214)',
+                'p.': 'of (a monk) who has entered upon (the rains-residence) (genitive singular masculine of the past '
+                      'participle of pajjosav-; written out in Sāmācārī §20)',
+                'k. bh. v. p. v. n. v. p. v.': '(into a householder’s) house, for food or for drink, to go out or to go in '
+                                               '(kulaṃ accusative; bhattāe, pāṇāe dative; nikkhamittae, pavisittae '
+                                               'infinitives; written out in Sāmācārī §§20–21)',
+                'bh. v. p. v. n. v. p. v.': 'for food or for drink, to go out or to go in (bhattāe, pāṇāe dative; '
+                                            'nikkhamittae, pavisittae infinitives; written out in Sāmācārī §§20–21)',
+                'v. p. v. n. v. p. v.': 'or for drink, to go out or to go in (vā "or"; pāṇāe dative; nikkhamittae, '
+                                        'pavisittae infinitives; written out in Sāmācārī §§20–21)'}
+
+
+def _abbr_at(toks, ab):
+    """The printed tokens are the group ab: '' if exactly, the punctuation if the last dot is printed as ';' (§31 "p. v;"),
+    None if not."""
+    if len(toks) != len(ab.split()):
+        return None
+    got = ' '.join(toks).lstrip('\u2060')
+    if got == ab:
+        return ''
+    if ab.endswith('.') and got.endswith(';') and got[:-1] + '.' == ab:
+        return ';'
+    return None
 
 
 def is_abbr(core):
@@ -54,7 +81,11 @@ def is_abbr(core):
 def dev_of(core):
     """Devanagari of a word core: an abbreviation is its initials, each with the abbreviation sign ॰."""
     if core in ABBR:
-        return ''.join(('अ' if x[0].lower() == 'a' else 'उ' if x[0] == 'u' else K.to_dev(x[0].lower() + 'a')) + '॰' for x in core.split())
+        out = ''
+        for x in core.split():
+            x = x.rstrip('.;').lower()     # the printed initial: one letter, or two for an aspirate (bh. 028)
+            out += ('अ' if x == 'a' else 'उ' if x == 'u' else K.to_dev(x + 'a')) + '॰'
+        return out
     return K.to_dev(core)
 
 
@@ -152,10 +183,12 @@ def words_of(t):
     for li, line in enumerate(t.split('\n')):
         toks = line.split()
         # 'ajjiyā-s. h.' (022 §§215–218): an abbreviation hyphen-joined to the noun before it -> 'ajjiyā-' + 's. h.'
+        # (028 §§22–24, 31: 'gāhāvai-k. bh. v. …' likewise, for any group of two or more initials)
         j = 0
         while j < len(toks):
-            m_ = re.fullmatch(r'(.+-)(s\.)', toks[j])
-            if m_ and j + 1 < len(toks) and toks[j + 1] == 'h.':
+            m_ = re.fullmatch(r'(.+-)([^-\s]+\.)', toks[j])
+            if m_ and any(len(ab.split()) > 1 and _abbr_at([m_.group(2)] + toks[j + 1:j + len(ab.split())], ab) is not None
+                          for ab in ABBR):
                 toks[j:j + 1] = [m_.group(1), '\u2060' + m_.group(2)]
             j += 1
         for ab in sorted(ABBR, key=len, reverse=True):        # an abbreviation group is one token
@@ -163,8 +196,9 @@ def words_of(t):
             j = 0
             while j + n_ <= len(toks):
                 glue = toks[j].startswith('\u2060')
-                if ' '.join(toks[j:j + n_]).lstrip('\u2060') == ab:
-                    toks[j:j + n_] = [('\u2060' if glue else '') + ab.replace(' ', '\u00a0')]
+                trail = _abbr_at(toks[j:j + n_], ab)
+                if trail is not None:
+                    toks[j:j + n_] = [('\u2060' if glue else '') + ab.replace(' ', '\u00a0') + ('\u2063' + trail if trail else '')]
                 j += 1
         k = 0
         while k < len(toks):
@@ -189,9 +223,10 @@ def words_of(t):
                 if raw.endswith('’') and depth > 0:
                     depth -= 1
             k += 1
-            if '\u00a0' in raw or raw.lstrip('\u2060') in ABBR:
-                core = raw.replace('\u00a0', ' ').lstrip('\u2060')
-                out.append({'raw': core, 'line': li, 'lead': '', 'trail': '', 'hy': False, 'core': core, 'abbr': True,
+            if '\u00a0' in raw or raw.lstrip('\u2060').split('\u2063')[0] in ABBR:
+                core, _, tr_ = raw.replace('\u00a0', ' ').lstrip('\u2060').partition('\u2063')
+                out.append({'raw': core[:-1] + tr_ if tr_ else core, 'line': li, 'lead': '', 'trail': tr_, 'hy': False,
+                            'core': core, 'abbr': True,
                             'glue': raw.startswith('\u2060')})
                 continue
             if re.fullmatch(r'[|.,;:?!\]—]+', raw) and out:   # — : Jacobi's dash (Sām. §18), stands with the word before
@@ -374,7 +409,7 @@ def assemble(p, units, gloss):
             words.append(ent)
             sep = '\n' if br else '' if w.get('glue') else ' '
             t_parts.append(sep + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
-            tr_parts.append(sep + ('⟨' + ABBR[c] + '⟩' if w.get('abbr') else w['raw']))
+            tr_parts.append(sep + ('⟨' + ABBR[c] + '⟩' + w['trail'] if w.get('abbr') else w['raw']))
         s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
         for f in ('i', 'n'):
             if (u.get(f) or '').strip():
@@ -424,7 +459,22 @@ def speak_figures(p, story):
         prev = (R.jload(os.path.join(R.ROOT, order[i - 1] + '.json')).get('sentences') or [None])[-1]
     for s in story['sentences']:
         NW.prakrit_figures(s, prev, learned)
+        _phrase_twice(s)
         prev = s
+
+
+def _phrase_twice(s):
+    """'X vā 2' (028, Sām. §19 imaṃ vā 2): the 2 repeats the pair 'X vā' ("X or X"), not the bare vā."""
+    ws = s.get('words') or []
+    for j, w in enumerate(ws):
+        if w.get('reading') == '2' and j > 1 and ws[j - 1].get('reading') == 'vā' and w.get('say') == 'vā':
+            x = ws[j - 2]['reading']
+            say = x + ' vā'
+            w['say'] = say
+            w['numNote'] = ('not a number: the scribes\' sign that the words before are said again ('
+                            + say + ' ' + say + ': “this or that”)')
+            w['morph'] = [{'lemma': '2', 'gloss': w['numNote'], 'g': [0]}]
+            s['tr'] = s.get('tr', '').replace('vā ⟨vā⟩', 'vā ⟨' + say + '⟩', 1)
 
 
 def validate(p, story):

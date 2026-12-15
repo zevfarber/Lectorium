@@ -66,3 +66,60 @@ or sensationalised.
 - U10 l "found" for a passive sḏm·f: kept; part 05 l. 81 shows the passive bare in l ("killed") and the note explains.
 - w322 sḫrw with Z7 unsounded although the reading has w: kept; identical to published part 05 l. 79.
 - w203 ḥn W24 tr n against qnw's W24 tr nw: kept; each matches its published precedent (part 02 l. 20, l. 23).
+
+## Pass 2
+
+Scope: a fresh read of units.json (all 49 units, 451 words: signs/roles/tr, readings, grammar labels, l, i, n, house
+renderings against parts 01–05; line references checked against the worklist's per-word lines) and a full check of
+gloss.json. Script check: every morph lemma not in known-lemmas.json has an entry (23 new lemmas, none missing, none
+extra); every __broaden__ key is a known lemma and each starts with the old entry whole. units.json unchanged (no spec
+edit, gen.py not re-run). drycheck.py: OK, 0 errors (0 missing-glossary).
+
+### Changes (gloss.json)
+- gloss · ḫpr (__broaden__) · major · the added sense "narrative wn·in + subject + ḥr + infinitive with ḫpr, 'it came
+  about that'" is invented: in U0 ḫpr m is "the scent came to be in (the clothes)", in U3 ḫpr takes an infinitive
+  (ḫrꜣwt) · rewritten: "also ḫpr m, to come to be in, get into … · also with an infinitive after it, to come to (doing)
+  (?) (iw·tw ḥr ḫpr ḫrꜣwt …)".
+- gloss · ḫrꜣ (__broaden__) · minor · ḫrꜣwt labelled "(noun)"; the notes (U1, U3, U6) read it as the infinitive, used
+  as a noun only in U6 · "also ḫrꜣwt, quarrelling, a quarrel (?) (the infinitive, also used as a noun)".
+- gloss · ḥmt (__broaden__) · minor · "copper, bronze (tools) (noun)" was appended to the 'female servant' sense, so it
+  read as a further sense of that word; house style marks a homonym · "a further word of the same spelling: copper,
+  bronze; tools of copper (noun; written with the ingot sign)".
+- gloss · ḥꜥw (__broaden__) · minor · "weapons" given as a sense of ḥꜥw 'body' with "the same spelling", but U47's note
+  says the wood classifier marks another word · "a second word of the same letters: weapons, gear (?) (noun m.; written
+  with the wood sign)".
+- gloss · šri (__broaden__) · minor · "daughter (šrit; noun f.)" implied the text writes šrit; it writes šri + the
+  seated woman (U14) · "also, with the woman as classifier, girl, daughter (noun f.; properly šrit)".
+- gloss · m-irm (__broaden__) · minor · "irm alone (written without the m)" was wrong: irm itself ends in m (G20); what
+  is missing is the m- in front · "also irm alone, 'with' (without the m- in front)".
+- gloss · nḏ · minor · labelled "(verb)" while giving a noun sense; "ask after the face" (the note's literal sense) lost
+  · "to ask after, greet (verb); nḏ ḥr, to greet, literally 'ask after the face' …; also used as a noun, a greeting
+  (?) (the reading is doubtful)".
+- gloss · ·tw (__broaden__, added) · minor · the known entry does not cover the spelling ·ṯi in hꜣy·ṯi (U9, morph ·tw)
+  · added "also written ·ṯi, with the rope ṯ and the reed (?) …".
+- gloss · tw (__broaden__, added) · style · tw·f 'himself' (U48) not in the entry, which has only tw·k 'yourself' ·
+  added "tw·f also 'himself' (reflexive object: fꜣi tw·f …)".
+- gloss · mw (__broaden__) · style · "(the water sign, said of the essence of a god)" no grammar, vague · "also the
+  fluid of procreation, seed (mw n nṯr nb 'the fluid of every god')".
+- gloss · wꜣḥ (__broaden__) · style · "to spare, leave alive (?) (verb)" · "also to leave (someone alive), spare (?)".
+- gloss · ḥwꜣ · style · the heart sense of U6 ("sick (?)") missing · added "of the heart, sick, wretched (?)".
+- gloss · ṯbwt · style · the lemma is shown under the reading ṯwy · added "also written ṯwy, without the b".
+
+Checked and kept: sty, sgnn, ḥry, mryt, smn, r-ꜥq, sš, wpwty, ḥm, mšꜥ, ṯnt-ḥtr, sꜥb, nhm, mri, dhn, šps, sksk, iꜥi,
+irp, ḫꜥw; broadenings m-sꜣ, rḫ, bw. Drafter's other broadening candidates are already covered by the known entries:
+ny (ny sw, nt, nw), ky (kti), ꜥn (again), m-di (spelling only), ḫr (carrying), ·st (written s alone, U26).
+
+### Units — no change
+Re-checked pass 1's settled points and found no new error. All "as at line N" references in this part agree with the
+per-word line numbers (e.g. nbd/ḥbsw at l. 94: line 94 begins at the n before tꜣ nbd).
+
+### Refused findings
+- U39 i "on the instant" for m tꜣ wnwt šrit: a little idiomatic, but no house rendering exists and the note gives the
+  literal 'in the small hour'; kept (owner may prefer "at once").
+- U26 w263 int·s with lemma ·st for a lone s: no ·s lemma exists in the house glossary, and ·st's entry covers the
+  feminine suffix; kept.
+- gloss m-sꜣ "because of (?)": kept with its "(?)", though l / i give "because of" without one; the sense is
+  Moldenke's and the hedge is harmless in a general entry.
+
+### Left for the owner (from pass 1, unchanged)
+w98 hꜣy·ṯi (·tw or stative); w157 nḏ ḥr·k; w264 nt before ṯnt-ḥtr; w339 sksk·f.

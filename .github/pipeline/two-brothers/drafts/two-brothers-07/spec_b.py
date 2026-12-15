@@ -32,7 +32,7 @@ WORDS = {
     257: ('sḫrw', 'sekheru', 'p:s p:ḫ p:r d d', 'sḫr:0..4'),
     # l. 130
     259: ('ḥms·kwi', 'hemeskui', 'p:ḥm p:z d s:·k s:w s:i', 'ḥms:0..2 ·kwi:3..5'),
-    261: ('psḏ', 'pesedj', 'p:p p:z p:d d d d', 'psḏ:0..5'),
+    261: ('psd', 'pesed', 'p:p p:z p:d d d d', 'psd:0..5'),
     262: ('i.irt', 'iiret', 'p:i d p:ir c:r p:t', 'ir:0..4'),
     264: ('šw', 'shu', 'p:šw c:w d d', 'šw:0..3'),
     266: ('wbn', 'weben', 'p:w p:b p:n d d', 'wbn:0..4'),
@@ -144,14 +144,14 @@ UNITS = [
  {'w': 258, 'ln': 130,
   'l': "and-you-shall · sit-I(?) · on · back · when · the · sun · (is) · rising",
   'i': "And you shall sit on my back (?) when the sun rises,",
-  'n': ("The papyrus writes psḏ with two classifiers too many; read psḏ 'back'. After p, the bolt s, d and the hatched "
+  'n': ("The papyrus writes psd with two classifiers too many; read psd 'back'. After p, the bolt s, d and the hatched "
         "stick approximated by F37 (the spine, the proper classifier) come the knife and a sign approximated by D40, "
         "which Moldenke says were 'added by a mistake of the scribe'; they are left unsounded. mtw·k 'and you shall' "
         "(owl, t, w, ·k), the conjunctive carrying on Bata's plan. ḥms·kwi: ḥms 'sit' (N41 ḥm, the bolt, the man on a "
         "chair approximated by A50) is followed by k, w and the kneeling man, the stative ending ·kwi 'I (am) …', "
         "Moldenke's kuȧ 'I, me'. After mtw·k this gives no good sense ('and you shall — I seated'); the sense wants "
         "'you shall sit on my back', and perhaps ·k 'you' was written with w and a seated man that belong as ·i 'my' "
-        "to psḏ. Kept as printed, doubtful. ḥr psḏ 'on (the) back'. i.irt pꜣ šw ḥr wbn 'when the sun rises': i.irt "
+        "to psd. Kept as printed, doubtful. ḥr psd 'on (the) back': the word is written with the hand d, not the cobra ḏ of psḏt 'Ennead'. i.irt pꜣ šw ḥr wbn 'when the sun rises': i.irt "
         "(reed, the man with hand to mouth, eye, r, t), Moldenke's ȧrt 'make, do' with a prothetic ȧ, is taken as ir "
         "'when, if' written with the prothetic reed, like the auxiliary i.ir, and a t, before the First Present pꜣ šw "
         "ḥr wbn 'the sun is rising' (?). pꜣ šw 'the sun' (the feather H6 šw, w, the sun, the seated god) as at line 47; "

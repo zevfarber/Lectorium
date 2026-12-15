@@ -5,7 +5,7 @@ TITLE_EN = "The Tale of the Two Brothers — Anubis finds Bata's heart"
 PART = "Anubis finds Bata's heart (papyrus pages 13–14)"
 ABOUT = ("Anubis reaches the Valley of the Cedar and finds his younger brother lying dead on his bed. He searches for "
          "Bata's heart under the cedar for three years, and in the fourth, as he is about to give up and go home, he "
-         "finds it, a small kernel, and puts it in a bowl of cool water. In the night the heart drinks up the water, "
+         "finds it, a kernel (?), and puts it in a bowl of cool water. In the night the heart drinks up the water, "
          "Bata stirs, drinks from the bowl and lives again, and tells his brother his plan: he will become a great bull and "
          "be taken to Pharaoh, where his wife is. Papyrus pages 13–14 (Moldenke's lines 117–133), after Anubis's beer "
          "has frothed and he has set out for the valley.")
@@ -206,16 +206,16 @@ UNITS = [
         "at lines 1 and 42; the man with a stick), Moldenke's mer 'dead'.")},
  {'w': 22, 'ln': 118,
   'l': "and-he · weeping · when · saw · brother · younger · lying · truly · dead",
-  'i': "He wept when he saw his younger brother lying truly dead,",
+  'i': "He wept when he saw his younger brother lying truly (?) dead,",
   'n': ("iw·f rmi 'he wept': iw + subject + infinitive without ḥr; rmi 'weep' (r, m, two reeds, the weeping eye D9), as "
         "rmit at line 68 but without the t; a dashed verse point follows. m-ḏr 'when' (owl, the bundle M36 ḏr, r, then "
         "t and two strokes, not sounded), Moldenke's em terti; written without t and strokes at line 68. ptr 'see' (p, "
         "t, r, reed, a thin stick, the eye) as at lines 26 and 84: the thin stick before the eye is not in Moldenke's "
         "spelling pterȧ, but it is printed (the readers checked it on a crop) and is the same group as there, "
         "unsounded. No subject is written after ptr, and no ·f; the sense gives 'he', Anubis, and the words are taken "
-        "as m-ḏr + a sḏm·f with its suffix left out (?). sn šri 'younger brother', here without pꜣy·f. sḏrt 'lying' "
+        "as m-ḏr + a sḏm·f with its suffix left out (?), or as m-ḏr + the infinitive, 'on seeing'. sn šri 'younger brother', here without pꜣy·f. sḏrt 'lying' "
         "(with t, as at line 76). m-rꜥ 'truly' (owl; r, the arm ꜥ, stroke), printed as two groups and joined, as at "
-        "line 62; Moldenke's em râ 'in truth'. mwt 'dead' as just above.")},
+        "line 62; Moldenke's em râ 'in truth'. The reading is not sure, as there. mwt 'dead' as just above.")},
  {'w': 32, 'ln': 118,
   'l': "and-he · (was) · going · to · seek · heart · of · his · brother · younger · under · the · cedar · which · his · brother · younger · lying · under-it · in · evening",
   'i': "and he went to look for his younger brother's heart under the cedar beneath which his younger brother had lain in the evening.",
@@ -240,12 +240,11 @@ UNITS = [
         "taken as 'and he would not find it', 'without finding it' (?).")},
  {'w': 61, 'ln': 120,
   'l': "now · when · had-received-he · the · (one) · of · four · years · and · heart-his · wishing · come · to · Egypt",
-  'i': "And when he had entered on the fourth year, his heart longed to go back to Egypt,",
+  'i': "And when he had entered on the fourth year, his heart wished to come (back) to Egypt,",
   'n': ("ḫr ir 'now when' (Aa1, r; reed, r), the ḫr ir of line 71, here of time. šsp·n·f 'he had received': šsp "
         "'receive, take' (the fence-like sign approximated by O42 šsp, p, the man with a stick), of a year 'enter on, "
         "begin'; Moldenke reads shep 'to finish'. The verb and n·f are printed as two groups (no ·f is written on the "
-        "verb) and joined here as the old sḏm·n·f; Moldenke too takes n as bringing in the subject. Taken as n·f 'for "
-        "him', the dative, šsp would have no subject. Not sure. tꜣ nty 4 rnpt 'the (one) of four years', the fourth "
+        "verb) and joined here as the old sḏm·n·f; Moldenke too takes n as bringing in the subject. Taken as šsp + the dative n·f 'for him', its subject would have to be tꜣ nty 4 rnpt after it (a dative pronoun stands before a noun subject), 'the fourth year was received (?) for him', which gives a poorer sense. Not sure. tꜣ nty 4 rnpt 'the (one) of four years', the fourth "
         "year: tꜣ (t, printed as an open arc, and the vulture), the feminine article for rnpt; nty 'which (is) of'; the "
         "numeral 4 (four strokes, said fdw); rnpt. The red begins inside nty and runs through rnpt; a dashed verse "
         "point follows. iw ḥꜣty·f ꜣb iit r Kmt 'his heart wished to come to Egypt': iw (reed, the chick G43 w) + noun "
@@ -270,18 +269,16 @@ UNITS = [
         "sun, stroke; no w written), ḫpr 'come about'. The red ends with ḫpr.")},
  {'w': 94, 'ln': 121,
   'l': "then-he · (was) · coming-about · going · under · the · cedar",
-  'i': "he took to walking under the cedar,",
+  'i': "he began to walk about under the cedar,",
   'n': ("wn·in·f ḥr ḫpr ḥr šmt 'then he came to be going': ḫpr 'come about, become' with a second ḥr + infinitive "
         "after it, 'begin to …', as ḫpr with an infinitive at line 95; Moldenke 'to become, begin'. šmt 'go' (pool, "
         "owl, t, legs), here walking about under the tree in the search. ẖr pꜣ ꜥš 'under the cedar' as at line 119.")},
  {'w': 102, 'ln': 122,
-  'l': "and-he · spending-the-day · at · seeking-it · and-he · (was) · returning · in · evening",
-  'i': "and he spent the day looking for it, and came back in the evening.",
+  'l': "and-he · spending-the-day · at · seeking-it · and-he · (was) · returning(?) · in · evening",
+  'i': "and he spent the day looking for it, and came back (?) in the evening.",
   'n': ("iw·f wrš ḥr wḫꜣ·f 'he spent the day seeking it': iw + subject + wrš 'spend the day (doing)' (a swallow-like "
         "bird approximated by G36 wr, r, an unsounded w, the pool š, the sun, stroke) as at lines 76 and 85, with ḥr + "
-        "infinitive for what is done. bḥꜥw 'return' (a horned sign approximated by F18 bḥ, the arm ꜥ, w, roll, the man "
-        "with a stick) is Moldenke's beḥâu 'to return', the group restored by him at line 5; the sense fits here and "
-        "at line 123. m rwhꜣ 'in the evening' as at line 5.")},
+        "infinitive for what is done. bḥꜥw (a horned sign approximated by F18, Moldenke's bḥ; the arm ꜥ, w, roll, the man with a stick) is the verb of lines 33 and 37, whose first sign is unidentified: Moldenke reads beḥâu 'to return', and the context shows a verb of coming back, but the reading is not known (?); so also at line 123. m rwhꜣ 'in the evening' as at line 5.")},
  {'w': 111, 'ln': 122,
   'l': "and-he · passing-time(?) · to · seek-it · again",
   'i': "And he spent the time (?) looking for it again.",
@@ -290,12 +287,11 @@ UNITS = [
         "nennu 'to pass the time', a word of time, and it is taken so, 'he passed the time (?)'. Not sure. r wḫꜣ·f 'to "
         "seek it'; ꜥn 'again' (ꜥ, n, legs).")},
  {'w': 116, 'ln': 123,
-  'l': "and-he · (was) · finding · a · kernel(?) · and-he · (was) · returning · for-him · carrying-it",
-  'i': "He found a kernel (?), and he came back with it;",
+  'l': "and-he · (was) · finding · a · kernel(?) · and-he · (was) · returning(?) · for-him · carrying-it",
+  'i': "He found a kernel (?), and he came back (?) with it;",
   'n': ("iw·f ḥr gm wꜥ iꜣr: wꜥ 'a' (the harpoon T21, ꜥ, stroke), the indefinite article, here without n. iꜣr (reed, the "
         "vulture ꜣ, the eye ir with r, a small circle N33 with a slanting stroke, strokes) is Moldenke's ȧȧr(u) 'fruit, "
-        "kernel'; the grain-like classifier fits a seed or berry. Reading and exact sense not sure. bḥꜥw n·f 'he came "
-        "back': bḥꜥw as at line 122, with n·f, the reflexive dative after a verb of motion. ḫr·st 'carrying it' (the "
+        "kernel'; the grain-like classifier fits a seed or berry. Reading and exact sense not sure. bḥꜥw n·f 'he came back (?)': the unread verb of line 122, with n·f, the reflexive dative after a verb of motion. ḫr·st 'carrying it' (the "
         "sign T28 ḫr, r, two strokes, roll, ·st): ḫr 'with, having' as at line 110; ·st 'it', the Late Egyptian suffix "
         "used for things as well.")},
  {'w': 126, 'ln': 123,
@@ -347,7 +343,7 @@ UNITS = [
         "approximated by F51, ·f) as at line 83; nb with its Late Egyptian t.")},
  {'w': 170, 'ln': 125,
   'l': "and-he · (was) · coming-about · looking · at · his · brother · elder · and · heart-his · in · the · faintness",
-  'i': "and he began to look at his elder brother, while his heart was still faint.",
+  'i': "and he began to look at his elder brother, while his heart was faint.",
   'n': ("iw·f ḥr ḫpr ḥr nw r 'he came to look at': ḫpr + ḥr + infinitive, as at line 121; the w of iw·f is in "
         "Moldenke's brackets (restored). nw 'see, look' (n; the tool U19 nw; the pot nw; w; the eye, printed over the r) "
         "as at line 50, with r 'at'. iw ḥꜣty·f m pꜣ gnn 'his heart being in the faintness': iw + noun subject + "

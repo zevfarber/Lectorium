@@ -70,6 +70,9 @@ def _segs(word, lang):
 
 
 def ipa(word, lang):
+    if lang == "gcy":                     # Arcado-Cypriot Greek (Idalion tablet, 2026-12-15): Greek letters
+        from cypriot_g2p import ipa as _gcy
+        return _gcy(word)
     segs = _segs(word, lang)
     vidx = [k for k, s in enumerate(segs) if s[0] == "V"]
     if not vidx:
@@ -116,6 +119,9 @@ IDEAL_LANG = {"peo": {"θ": "θ", "ç": "θr"}, "xng": {"q": "q", "γ": "ɣ"}, "
 
 def ideal_ipa(word, lang):
     """IPA of one word in the convention itself: no carrier substitutions, length kept, geminates kept."""
+    if lang == "gcy":                     # the Greek reconstruction's own sounds: aspirates as such
+        from cypriot_g2p import ideal_ipa as _gcy
+        return _gcy(word)
     w = U.normalize("NFC", word.lower()).replace("γ̇", "γ")
     w = re.sub(r"[₀-₉0-9{}\[\]().…,;:!?=\-–—“”‘]", "", w)
     dig = dict(LANG[lang]["dig"]); dig.update(IDEAL_LANG.get(lang, {}))

@@ -80,7 +80,7 @@ def ipa(word):
             elif b=='φ': c='p'+ASP
             elif b=='θ': c='t'+ASP
             elif b=='χ': c='k'+ASP
-            else: c={'β':'b','γ':'g','δ':'d','κ':'k','λ':'l','μ':'m','ν':'n','π':'p','ρ':'r','τ':'t'}.get(b,'')
+            else: c={'β':'b','γ':'g','δ':'d','κ':'k','λ':'l','μ':'m','ν':'n','π':'p','ρ':'r','τ':'t','ϝ':'w','j':'j'}.get(b,'')   # ϝ, j: Cypriot (2026-12-15)
             if not c: continue
             if out and out[-1][0]=='C' and out[-1][1]==c: continue   # geminate -> single
             out.append(('C',c))

@@ -187,6 +187,26 @@ def build_works():
          "the conventional scholarly reading of Old Persian: x as German ch, θ as th in 'thin', c as ch in "
          "'church', j as in 'judge', š as sh, ç a th-r sound, macron vowels long, vowels pure.",
          " ".join(x for x in w if x != ","), en)
+    # Arcado-Cypriot Greek (Idalion tablet, 2026-12-15): the German carrier reading the Homer convention's
+    # pins (cypriot_g2p.py, via say_g2p "gcy"), Gemini, and a modern Greek voice reading the Greek letters.
+    from cypriot_g2p import spoken_words as _gcy_words
+    w, en = [], []
+    for s_ in story("idalion-tablet")["sentences"][:2]:
+        for x in s_["words"]:
+            w += _gcy_words(x.get("say"))
+        w.append(",")
+        en.append(s_.get("i") or s_.get("l"))
+    en = " ".join(en)
+    work("idalion", "The Idalion Bronze Tablet", "Arcado-Cypriot Greek", "idalion-tablet",
+         dict(how="carrier", lang3="gcy", words=w, label="German voice with exact sounds (the Homer convention)"),
+         dict(text=" ".join(x for x in w if x != ",")),
+         "reconstructed classical Greek pronunciation as scholars read Homer (restored Attic, after Allen's Vox "
+         "Graeca), not modern Greek: φ θ χ as aspirated p t k, ζ as zd, υ as French u, η and ε as open e, ω as open o, "
+         "the circumflex and acute accents as stress; ϝ is w and j is the y in 'yes'.",
+         " ".join(x for x in w if x != ","), en)
+    WORKS[-1]["C"] = dict(how="voice", lang="el-GR", prefer=["el-GR-Chirp3-HD-Charon", "el-GR-Wavenet-A"],
+                          text=" ".join(x.replace("ϝ", "β").replace("j", "") for x in w).replace(" ,", ","),
+                          label="Modern Greek voice reading the Greek letters (modern pronunciation; ϝ read as v)")
     # Sumerian: German carrier.
     w, en = words_layer("king-list-akkad", 2)
     work("king-list", "Sumerian King List", "Sumerian", "king-list-akkad",

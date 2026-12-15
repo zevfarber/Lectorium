@@ -61,6 +61,8 @@ PINNED = {
                           "rate": 0.85, "espeak": "de"},
     # Hieroglyphic Luwian (Azatiwada), added 2026-12-09 by the phoneme check (luwian_g2p.py). Words-model.
     "Luwian": {"module": "luwian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
+    # Old Persian (Behistun), added 2026-12-15 by the phoneme check (82%; the Gemini sample gave no audio). Words-model.
+    "Old Persian": {"module": "oldpersian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }

@@ -47,4 +47,4 @@ word; restorations and line breaks come from the source only. It writes `/<id>.j
 ## Not yet decided
 - Column V (the later, badly damaged addition) conflicts with Zev's "no gappy texts" rule: ask before doing it.
 - The minor captions (DBa–DBk) are intact and could follow column IV.
-- Voice: none chosen yet. Run the phoneme check (voice-selection rule: higher score wins outright).
+- Voice (2026-12-15): German carrier de-DE-Wavenet-B under IPA pins (oldpersian_g2p.py, say_g2p "peo"), phoneme check 82%; the Gemini sample returned no audio. Automatic (pick_targets PINNED_AUTO).

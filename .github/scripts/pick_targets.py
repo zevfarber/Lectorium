@@ -25,7 +25,8 @@ PINNED_AUTO = {"Ancient Greek",     # approved by ear 2026-10-04 (WaveNet voice)
                "Old East Slavic",   # the proem's hand method (July 2026), automatic from 2026-10-04
                "Akkadian (Old Babylonian)",   # German carrier chosen by ear 2026-10-11 (Hammurabi)
                "Old English",       # American English carrier chosen by ear 2026-10-12 (Beowulf, Voice B)
-               "Luwian"}            # German carrier by phoneme check 2026-12-09 (Azatiwada, 91%)
+               "Luwian",            # German carrier by phoneme check 2026-12-09 (Azatiwada, 91%)
+               "Old Persian"}       # German carrier by phoneme check 2026-12-15 (Behistun, 82%; Gemini gave no audio)
 # Classical Tibetan (Bardo) is NOT automatic: Zev switched it to the Gemini voice on 2026-12-08, an hour after
 # choosing the German carrier (tibetan_g2p.py stays in build_pinned.PINNED for a dispatch by id only).
 _DISPATCH_OK = set()

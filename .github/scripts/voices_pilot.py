@@ -179,6 +179,14 @@ def build_works():
          "the classroom reading Hittitologists use: š as sh, z as ts, ḫ as German ch, doubled vowels long, "
          "double consonants held; Sumerian and Akkadian word-signs said as written.",
          " ".join(x for x in w if x != ","), en)
+    # Old Persian (Behistun, 2026-12-15): German carrier on King & Thompson's readings.
+    w, en = words_layer("behistun-01", 3)
+    work("behistun", "Behistun inscription", "Old Persian", "behistun-01",
+         dict(how="carrier", lang3="peo", words=w, label="German voice with exact sounds"),
+         dict(text=" ".join(x for x in w if x != ",")),
+         "the conventional scholarly reading of Old Persian: x as German ch, θ as th in 'thin', c as ch in "
+         "'church', j as in 'judge', š as sh, ç a th-r sound, macron vowels long, vowels pure.",
+         " ".join(x for x in w if x != ","), en)
     # Sumerian: German carrier.
     w, en = words_layer("king-list-akkad", 2)
     work("king-list", "Sumerian King List", "Sumerian", "king-list-akkad",

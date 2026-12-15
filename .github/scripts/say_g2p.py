@@ -34,6 +34,10 @@ LANG = {
     # Middle Mongol (Shiratori's reading): q and γ back fricatives, č ǰ affricates, front ö ü; initial stress.
     "xng": dict(dig={"q": "x", "γ": "g", "j": "dʒ", "ž": "dʒ"}, stress="first"),
     # Classical Tibetan, the say layer's Lhasa-style respelling (zapchö, rangdröl): ch [tʃ], zh [ʒ], ny, ng.
+    # Old Persian (Behistun, 2026-12-15): King & Thompson's readings in today's letters. c [tʃ], j [dʒ], x [x],
+    # θ as th in thin (the carrier has no θ: nearest s), ç a θr-like sound (K&T read it tr; carrier tr); stress
+    # unknown, the heavy-syllable rule as for Akkadian.
+    "peo": dict(dig={"c": "tʃ", "j": "dʒ", "θ": "s", "ç": "tr"}, stress="heavy"),
     "bod": dict(dig={"ch": "tʃ", "zh": "ʒ", "ny": "nj", "ng": "ŋ", "ts": "ts", "dz": "dz", "ph": "p", "th": "t",
                      "kh": "k", "j": "dʒ", "sh": "ʃ", "ky": "kj", "gy": "gj"}, stress="first"),
 }
@@ -43,7 +47,7 @@ def _segs(word, lang):
     w = U.normalize("NFC", word.lower())
     w = re.sub(r"[₀-₉0-9{}\[\]().…,;:!?=\-–—“”‘]", "", w)
     w = w.replace("γ̇", "γ")
-    w = "".join(ch for ch in U.normalize("NFD", w) if U.category(ch) != "Mn" or ch in "\u0304\u0302\u030c\u0307\u0308\u0301")
+    w = "".join(ch for ch in U.normalize("NFD", w) if U.category(ch) != "Mn" or ch in "\u0304\u0302\u030c\u0307\u0308\u0301\u0327")
     w = U.normalize("NFC", w)
     dig = LANG[lang]["dig"]
     out, i = [], 0
@@ -107,7 +111,7 @@ def ipa(word, lang):
 # (ġ -> g, ʿ -> nothing); here ġ is [ɣ], ʿ [ʕ], ḥ [ħ], ṯ [θ], and so on.
 IDEAL_C = {"ʾ": "ʔ", "ʿ": "ʕ", "ḥ": "ħ", "ḫ": "x", "ġ": "ɣ", "γ": "ɣ", "ṯ": "θ", "ḏ": "ð", "ẓ": "θˤ", "ṣ": "sˤ",
            "ṭ": "tˤ", "q": "q"}
-IDEAL_LANG = {"xng": {"q": "q", "γ": "ɣ"}, "pal": {}, "uga": {}, "luw": {}, "sux": {}, "egy": {}, "bod": {}, "hit": {}}
+IDEAL_LANG = {"peo": {"θ": "θ", "ç": "θr"}, "xng": {"q": "q", "γ": "ɣ"}, "pal": {}, "uga": {}, "luw": {}, "sux": {}, "egy": {}, "bod": {}, "hit": {}}
 
 
 def ideal_ipa(word, lang):

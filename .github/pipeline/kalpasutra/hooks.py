@@ -262,8 +262,9 @@ def forms(p):
 # ---------------------------------------------------------------- packets
 def establish_packet(p):
     e_prev = last_section(previous(p))
-    a, b = p['pages'].split('–')
-    pdfs = f'{int(a) + OFFSET}–{int(b) + OFFSET}'
+    a, _, b = p['pages'].partition('–')
+    b = b or a   # a one-page part (030, 031)
+    pdfs = f'{int(a) + OFFSET}–{int(b) + OFFSET}' if a != b else f'{int(a) + OFFSET}'
     return f"""# Establish — {p['id']} (Jacobi 1879, printed pp. {p['pages']} = PDF pp. {pdfs})
 
 The part opens with the section after {e_prev[0]} §{e_prev[1]} (the previous part's last) and runs to the end of the

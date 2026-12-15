@@ -3406,3 +3406,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1254L03 آلثلٰثمائة: the bar over the article's alif treated as print noise, read al-thalāthimiʾa; the note says so.
 - Kept as printed, read by sense and noted: P1255L09 انْتُصِبْ (verse, ḍamma on tāʾ; sense intaṣab); P1254L19 الذّ/واهناه/واَمْراه (hamza dropped, ahnāhu, amrāhu); P1257L13 نصصت (naṣaṣtu; قصصت possible); P1256L04 بُرْهَةً ('just now', uncertain); P1256L11 حَرَّرَتْ (subject unnamed); P1257L08 ما عرفها احد (-hā for al-amr); P1255L15 يجمع فيه الناس read active (passive equally possible).
 - Decided meanwhile: the reviewer flagged 'the Destroyer of Delights and the Sunderer of Companies' (death formula, unit 13) as Payne's wording and proposed a rewording. Not applied: Payne is public domain and the phrase is the library's established rendering (nights-357 and many earlier nights); changing it in one night would break consistency. If the owner wants a different rendering library-wide, that is one decision for an attended session. Nothing waits on the owner.
+
+## Night 372 (P1257L15–P1259L23, published 2026-12-15, unattended)
+- Library label: `Night 372 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped.
+- Misprints corrected (emend.json), all ة for the pronoun ه: P1259L06 and L07 سريرة → سريره; P1259L07 فقصدة → فقصده; P1259L08 and L10 يدة → يده; P1259L09 and L13 هذة → هذه.
+- Kept as printed, read by sense and noted: P1257L19 قلت for قالت (dagger alif); P1258L16 verse لٰكِنَّ مَنَعُ (print's ḍamma kept, read manʿa); P1259L05 واماما run together (wa-ammā mā); رأها/فرأها (dagger alif); P1257L17–18 تكتمين/اكتم للاسرار (li- marking the object); P1259L21 the second cause without anna (loose speech); يبكى, فى with ى.
+- Glossary: 26 shared entries (بِرِسَالَتِي, بِنَا, بِذٰلِكَ, لَكُمْ, قِصَّتِي, الْعَذُولُ, فَأَخَذْتُهَا, وَأَعْطَتْهَا and others) extended with this night's senses, not rewritten. Nothing waits on the owner.

@@ -17,7 +17,7 @@
 | dhammapada-011 | Old Age | Dhp 146–156 | published |
 | dhammapada-012 | The Self | Dhp 157–166 | published |
 | dhammapada-013 | The World | Dhp 167–178 | published |
-| dhammapada-014 | The Buddha | Dhp 179–196 | todo |
+| dhammapada-014 | The Buddha | Dhp 179–196 | established |
 | dhammapada-015 | Happiness | Dhp 197–208 | todo |
 | dhammapada-016 | The Dear | Dhp 209–220 | todo |
 | dhammapada-017 | Anger | Dhp 221–234 | todo |

@@ -47,3 +47,11 @@ and says so in the note. Zev: keep, or correct the one letter to otataṃ and re
 Fausbøll 1855 prints a dot under the l of bubbulakaṃ (clear at zoom 12; could be type or a speck); 1900 prints
 bubbulakaṃ. Decided meanwhile: kept as printed (bubbuḷakaṃ, Devanagari ळ); the drafter reads it as bubbula(ka)
 "bubble" and notes the letter. Zev: keep, or correct the one letter to bubbulakaṃ and re-pin?
+
+## 2026-12-15 · dhammapada-014 (establish)
+- **v. 185 patthañ ca** — Fausbøll 1855 prints patthañ (clear); his 1900 edition reads pantañ ca ("remote [lodging]").
+  Decided meanwhile: 1855 stands, as for every other place; the drafter is to say in the note that the word is hard to
+  construe as printed and that the other reading exists (without adopting it). Zev may prefer to treat it as a misprint.
+- **"Paṭhamakabhāṇavāraṃ."** — printed on p. 35 after the vagga's colophon, marking the end of the first recitation
+  section (bhāṇavāra). Decided meanwhile: kept as a second colophon block in part 014, so it is displayed and
+  translated ("The first recitation-section"). Later bhāṇavāra lines, if printed, will be handled the same way.

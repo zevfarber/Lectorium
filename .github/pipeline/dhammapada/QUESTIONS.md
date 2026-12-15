@@ -42,3 +42,8 @@ in the note. If Zev prefers ṃ for display, change the one letter and re-pin.
 Fausbøll 1855 prints a blotted mark (acute or ring) over the second a of otataṃ; read as ā (otātaṃ), unsure. 1900 prints
 otataṃ. Decided meanwhile: kept as ā (the edition's letter as best read); the drafter reads it as otataṃ "overspread"
 and says so in the note. Zev: keep, or correct the one letter to otataṃ and re-pin?
+
+## 2026-12-15 · dhammapada-013 (establish) — v. 170 bubbuḷakaṃ
+Fausbøll 1855 prints a dot under the l of bubbulakaṃ (clear at zoom 12; could be type or a speck); 1900 prints
+bubbulakaṃ. Decided meanwhile: kept as printed (bubbuḷakaṃ, Devanagari ळ); the drafter reads it as bubbula(ka)
+"bubble" and notes the letter. Zev: keep, or correct the one letter to bubbulakaṃ and re-pin?

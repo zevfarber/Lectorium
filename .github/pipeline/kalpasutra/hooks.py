@@ -460,7 +460,37 @@ def speak_figures(p, story):
     for s in story['sentences']:
         NW.prakrit_figures(s, prev, learned)
         _phrase_twice(s)
+        _four_foods(s)
         prev = s
+
+
+FOUR_FOODS = {'asaṇaṃ': 'pāṇaṃ vā khāimaṃ vā sāimaṃ vā'}
+
+
+def _four_foods(s):
+    """'asaṇaṃ vā 4' (029, Sām. §§42-43): the 4 stands for the rest of the four kinds of food, written out in §40
+    (asaṇaṃ vā pāṇaṃ vā khāimaṃ vā sāimaṃ vā); numwords would otherwise read it as a count (cattāri)."""
+    ws = s.get('words') or []
+    pos = 0
+    for j, w in enumerate(ws):
+        if w.get('reading') == '4' and j > 1 and ws[j - 1].get('reading') == 'vā' and ws[j - 2].get('reading') in FOUR_FOODS:
+            first = ws[j - 2]['reading']
+            say = FOUR_FOODS[first]
+            w['say'], w['num'] = say, '4'
+            w['numNote'] = ('not a number: the scribes\' sign for the rest of the list of the four kinds of food ('
+                            + first + ' vā ' + say + ': “food, drink, dainties or relishes”)')
+            w['morph'] = [{'lemma': '4', 'gloss': w['numNote'], 'g': [0]}]
+            tr = s.get('tr', '')
+            k = tr.find('vā cattāri', pos)
+            if k < 0:
+                k = tr.find('vā 4', pos)
+                old = 'vā 4'
+            else:
+                old = 'vā cattāri'
+            if k >= 0:
+                rep = 'vā ⟨' + say + '⟩'
+                s['tr'] = tr[:k] + rep + tr[k + len(old):]
+                pos = k + len(rep)
 
 
 def _phrase_twice(s):

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-15 03:41 UTC_
+_Last changed: 2026-12-15 09:51 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -37,7 +37,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Azatiwada Inscription (Karatepe) + The Azatiwada Inscription (Karatepe), Phoenician** (`azatiwada`) — FINISHED: 5 of 5 parts published
 - **Sumerian King List** (`king-list`) — FINISHED: 9 of 9 parts published
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
-- **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 28 of 32 parts published
+- **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 29 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — waiting in line: 9 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — waiting in line: 43 of 56 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 98 of 648 parts published
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 371 nights published. Last log line: 2026-12-15T04:15Z (unattended, publishing run) · Night 372 (P1257L15–P1259L23, 51 lines) · 34 units incl. 2 verse blocks, nothing skipped · 2 slices, check_slic
+- **The Thousand and One Nights** — in progress: 371 nights published. Last log line: 2026-12-15T09:10Z (unattended, transcribing run) · PDF 1284–1291 (pp. 1262–1269) · 163 lines · 62 disputes (7/15/6/13/2/3/5/11) · low: P1264L02, P1265L03, P1266
 
 ## Not on any queue, not finished
 

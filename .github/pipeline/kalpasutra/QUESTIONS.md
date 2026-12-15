@@ -100,3 +100,8 @@ printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups 
 - §27 jāva (roman type in Jacobi) read as the word yāvat "within", §28's italic jāva as the abbreviation. Decided meanwhile: as the commentary.
 - §19 "2? —": the build attaches Jacobi's dash to the word before, so unit 1 ends with it and the Devanagari prints "२?—". Cosmetic; left.
 - Known form niggaṃthīṇa has an odd gloss from an earlier part (pass 2 reviewer); not touched from here.
+
+## 2026-12-15 · draft 029 — two figures taught to hooks.py; kei's old lemma
+- 'niggaṃtheṇa vā 2' / 'niggaṃthāṇa vā 2' (§§44–45) stand for the pair in the other gender (… niggaṃthīe vā), not the same words twice. The shared numwords.py and the generic _phrase_twice would have said 'niggaṃtheṇa vā niggaṃtheṇa vā'. Decided meanwhile: taught in the work's own hooks.py (OTHER_GENDER, and FOUR_FOODS for 'asaṇaṃ vā 4'); numwords.py left alone as outside this run's scope. Zev may want both moved into numwords.prakrit_figures.
+- Known form kei: its lemma gives Skt kecit (plural) from an earlier part; 029 uses it as singular and broadened it with kaścit. A broaden only appends, so the old lemma stands; worth a sweep.
+- §43 se kāe: printed se ("his body") translated; EM's me ("my") reported in the note only.

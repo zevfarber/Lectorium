@@ -58,3 +58,88 @@ Counts: major 2 · minor 19 · style 4 (25 changes).
 - The note on unit 24 says "§132 (part 017)" for the aṇuddharī kunthu, and the cūrṇi's aṇu-dharī comes from Jacobi's note there. This is consistent with 017/018 as published.
 - Present tense in `i`: these are standing rules, so 027's past-tense rule for Mahāvīra does not apply.
 - gloss.json is present in the folder but is outside this pass (units only, as in 028's pass 1).
+
+## Pass 2
+
+Reviewer pass 2 (adversarial). Unit numbers are the 0-based index in units.json (§ given). Checked against the scan: text pp. 90–92 with all footnotes (re-read at zoom; footnote 4 of §§40–41 at zoom 12); Jacobi's notes on §45 (p. 124); glossary entries read in the scan (ukkaliy’aṃḍa, iha p. 135; ujjuya, uttiṃgaleṇa, udaga/udaya, uddaṃs’aṃḍa p. 136; bhiṃgu, bhuṃj. p. 159) and the rest in the raw OCR (agāra/agārī, aparinnaya, asaṇa, āyayaṇa, egayao/egao/egāyaya, oṭṭha, kaṇiyā, karaya, kiṇha, kei, khāima/sāima, khuḍḍaya/khuḍḍiyā, cau-bhaṃga, chinna, taddavva, tālamūlaya, theriyā, nīla, paṃcamaya, paḍiduvāra, paḍilehiyavva, paṇaga, pannatta, pāṇa, pipīliyā, puḍhavī, bīya, bhaṃḍaga, bhamuhā, mahiyā, lohiya, vaṭṭaṃti, vannaya, vigaya, saṃbukkāvaṭṭa, sasiṇiddha, sūriya, haratanuya, hariya, haliyā, hallohaliyā, hālidda, himaya, sukkila). Pass 1's changes were found in place. `t` untouched (checked by script). Keys of gloss.json are still exactly the novel forms; every __broaden__ key is in known-forms.json. No note is over 1200 characters (unit 36 is 1199).
+
+### Changes: units.json
+
+- unit 17 (§41) · n · minor · footnote 4 given as "A apaḍinnatte"; the scan prints apaḍinnato (single t) · corrected, "(so printed)".
+- unit 22 (§44) · n · minor · footnote 3 "°ha° M" was reported as "M writes °sahuma°"; it means suhama (ha for the second syllable) · corrected.
+- unit 18 (§42) · n · style · uda’ called udaga; Jacobi's glossary enters this place under udaya (udaka); the body stem was written kāa · now udaya, with the glossary cited, and kāya.
+- unit 30 (§45) · n · style · footnote 9 (jaṃ A, on je) left out · added.
+- unit 32 (§45) · n · style · footnote 9 (jaṃ A) left out · added.
+- unit 36 (§45) · n · minor · bhiṃgu given only as bhṛgu (the commentary's word); Jacobi's glossary has bhṛṅgu · both given, attributed.
+- unit 36 (§45) · n · style · stems ujjua, tāla-mūlaa against Jacobi's ujjuya, tālamūlaya; footnote 9 (jaṃ A) left out · corrected and added (wording trimmed to stay under the length limit).
+
+Counts, units: major 0 · minor 3 · style 4.
+
+### Changes: gloss.json
+
+- gloss egayao · lemma/gloss · major · "Skt ekataḥ", "-ao for Skt -atas": the error pass 1 removed from the units. Jacobi's glossary lists egayao with no Sanskrit and gives ekatas for the variant egao · rewritten, formation uncertain.
+- gloss uvassae · gloss · minor · labelled loc. sg. ("for -aṃsi"); in jeṇ’ eva uvassae teṇ’ eva it is the nominative, "where the lodging is", as units.json reads · rewritten.
+- gloss egāe · gloss · minor · "instr. sg. fem., 'with one'" only; units.json reads egāe niggaṃthīe (§38) as genitives with kappai · now gen. or instr.
+- gloss niggaṃthīe · gloss · minor · as egāe (§38 genitive; §44 instr. beside niggaṃtheṇa) · rewritten.
+- gloss khuḍḍae · lemma/gloss · minor · "kṣ → kkh" is wrong (kh); Jacobi's kṣullaka and śiṣya left out · rewritten.
+- gloss nhaṃ · lemma · minor · "Skt unknown"; Jacobi's glossary gives sma? (vākyālaṃkāra) for this place · rewritten.
+- gloss agārīe · lemma/gloss · minor · "Skt not certain", "instr." only; Jacobi gives agārin, = agāriṇī for §39, and units.json reads a genitive · rewritten.
+- gloss theriyā · lemma · minor · invented Skt sthavirikā; Jacobi's glossary has sthavirā · corrected.
+- gloss aparinnaeṇaṃ · lemma/gloss · minor · taught "pt → y" (the invented change pass 1 removed from the units) · rewritten as units.json: jñ → nn; -nnaya would rather answer to a-parijñāta; not quite certain.
+- gloss khāimaṃ · lemma/gloss · minor · "d → y/i": the d is lost; Jacobi's khādiman not cited · rewritten.
+- gloss siṇehāyayaṇā · gloss [1] · minor · "nom. pl. neut. in -ā": a neuter plural would be -āiṃ; the form is treated as masculine · rewritten.
+- gloss ahar’-oṭṭhā · gloss [1] · minor · "nom. in -ā, listed with the plural" left the number and gender open · nom. pl. masc.
+- gloss uttar’-oṭṭhā · gloss [1] · minor · as ahar’-oṭṭhā · rewritten.
+- gloss vigaodae · lemma/gloss · minor · first member given as "viga (vigata)", second as "odaa"; Jacobi has vigaya and enters the form under udaya · rewritten (vigaya + udaya, contracted).
+- gloss sukkile · gloss · minor · "-ila suffix": it is a vowel put into kl (śukla), k doubled; Jacobi's sukkila (°illa) not cited · rewritten.
+- gloss tad-davva-samāṇa-vannae · lemma/gloss [0], [3] · minor · lemma "ta" with "tad- before a vowel-less compound member" (meaningless); last member "vannaa (Skt varṇaka) = colour"; Jacobi has vannaya varṇa(ka) · rewritten.
+- gloss haliy’-aṃḍe · lemma [0] · minor · halikā attributed to the commentary; it is Jacobi's glossary (the commentary gives gṛhakokilā or brāhmaṇī) · rewritten.
+- gloss bhiṃgu-leṇe · lemma [0] · minor · "Skt bhṛgu" without source; Jacobi's glossary has bhṛṅgu, the commentary bhṛgu · both given.
+- gloss ussā · lemma · minor · "Skt avaśyāya; Jacobi": Jacobi prints avaśyā, avaśyāya is the commentary's (as pass 1 corrected in unit 37) · rewritten.
+- gloss mahiyā · lemma · minor · "Skt mihikā" is the commentary's; Jacobi has mahikā · rewritten.
+- gloss kei · __broaden__ · minor · the sense was right but the known lemma's Skt is kecit (plural); Jacobi gives kaścit for §§38–39 · added.
+- gloss puvva-gahieṇaṃ · lemma [1] · style · stem written gahia (Jacobi gahiya) · corrected.
+- gloss egāyayaṃ · lemma · style · member Sanskrit (āyata) and Jacobi's ekatra for egā- not given · rewritten.
+- gloss sūrie · lemma/gloss · style · stem sūria (Jacobi sūriya); gloss pinned to the locative absolute of one line · rewritten.
+- gloss niggaṃthīṇaṃ · gloss · style · pinned to one line ("here with dunha ya") · made general.
+- gloss khuḍḍiyā · lemma · style · Jacobi's "fem. of the preceding" not cited · added.
+- gloss agārassa · lemma · style · Jacobi's "= agārin S. 39" not cited · added.
+- gloss aparinnayassa · lemma · style · aligned with aparinnaeṇaṃ · rewritten.
+- gloss aparinnae · lemma · style · as aparinnayassa · rewritten.
+- gloss sāimaṃ · lemma · style · Jacobi's svādiman not cited · added.
+- gloss uda’-ulleṇa · lemma [0] · style · udaga for Jacobi's udaya (units.json changed to match) · corrected.
+- gloss sa-siṇiddheṇa · lemma · style · Jacobi's saṃsnigdha or sa-snigdha not cited · added.
+- gloss pannattā · gloss · style · gender not said · nom. pl. masc.
+- gloss suhumāiṃ · gloss · style · "kṣ → h": kṣm → hm, as units.json · corrected.
+- gloss biya-suhumaṃ · lemma/gloss [0] · style · the short i (most likely a misprint for bīya) not said · added.
+- gloss kinhe · lemma/gloss · style · Jacobi's kiṇha and the dental n of the print not said · added.
+- gloss nile · gloss · style · the short i of the print not said · added.
+- gloss lohie · lemma · style · stem lohia (Jacobi lohiya) · corrected.
+- gloss hālidde · lemma · style · Jacobi not cited, r → l not said · added.
+- gloss kaṇiyā-samāṇa-vannae · lemma/gloss · style · vannaa/varṇaka as tad-davva…; the commentary's nakhikā (which units.json follows) not given · rewritten.
+- gloss puḍhavī-samāṇa-vannae · lemma · style · vannaa/varṇaka; Jacobi's pṛthvī not given · rewritten.
+- gloss rukkha-samāṇa-vannae · lemma · style · vannaa/varṇaka · rewritten.
+- gloss jāvā · gloss · style · did not say the long ā is most likely a misprint · added.
+- gloss uddaṃs’-aṃḍe · lemma [0] · style · "Skt uddaṃśa" is the commentary's (Jacobi: see notes) · attributed.
+- gloss hallohaliy’-aṃḍe · lemma/gloss [0] · style · "Skt unknown" where Jacobi writes id.; "reading uncertain", though footnote 17 prints it plainly · rewritten.
+- gloss uttiṃga-leṇe · lemma [0] · style · "Skt unknown"; the commentary writes uttiṅga · rewritten.
+- gloss ujjue · lemma · style · stem ujjua (Jacobi ujjuya ṛjuka, "(bila)") · corrected.
+- gloss tāla-mūlae · lemma [1] · style · stem mūlaa; Jacobi's tālamūlaya tālamūla(ka) not given · corrected.
+- gloss himae · lemma · style · stem himaa (Jacobi himaya hima(ka)) · corrected.
+- gloss karae · lemma · style · stem karaa (Jacobi karaya) · corrected.
+- gloss harataṇue · lemma · style · stem harataṇua; haratanu credited only to the commentary (it is also Jacobi's glossary) · corrected.
+- gloss ya · __broaden__ · style · reworded to name the construction rather than quote one line.
+
+Counts, gloss.json: major 1 · minor 20 · style 31 (one line per entry changed).
+
+### Considered and refused
+
+- Units: pass 1's readings re-checked (egayao, aparinnaya, sa-paḍiduvāre, viyaḍaga, nigijjhiya, the jāva and figure expansions, present tense in `i`, the commentary attributions in §45 against p. 124): kept. `l`/`i` re-read against 027/028 (vāsā-vāsaṃ p., se kim āhu bhaṃte, kappai se, the shelter list): consistent.
+- Unit 9 `l` "with-one Nirgranthī" beside a note that calls the forms genitives: kept; the English needs "with", and the note gives the case.
+- Unit 20: "vigaa + udaa" in the note is kept against Jacobi's stems vigaya, udaya: it shows the two vowels that contract.
+- Unit 32: puḍhavī = pṛthivī kept in the note (it accounts for the i); the gloss gives Jacobi's pṛthvī beside it.
+- Unit 17: the final vowel of apaḍinnato is o or e at zoom 12 (it reads o); reported as printed.
+- Unit 35: footnotes 11 (°aṃti CH) and 12 (see 28¹) on the egg list not added: orthographic variants already reported elsewhere in the part, and the note is near the limit.
+- gloss -suhume "nom. sg. masc./neut. in -e" and paṃca-vihe "masc.": kept; suhuma is neuter in §44 (suhumāiṃ) and the house allows a neuter in -e (known gloss of se).
+- gloss velaṃ "final -aṃ with short a": harmless; kept.
+- __broaden__ paṃcame (nom. sg.; Jacobi has the variant paṃcamaya for §§38–39) and evaṃ: checked, kept. The known lemma of kei (Skt kecit) can only be appended to; reported for the build owner.

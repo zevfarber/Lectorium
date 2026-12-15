@@ -660,7 +660,7 @@
  "ya": [
   {
    "lemma": "ya (Skt ca)",
-   "gloss": "and · with an optative, 'and if' (se ya saṃtharijjā, 'and if he can manage')"
+   "gloss": "and · with an optative, 'and if' (se ya saṃtharijjā, 'and if he can manage') · also 'and (if)', opening a condition with atthi (atthi ya …, 'and if there is …')"
   }
  ],
  "māsehiṃ": [
@@ -1580,7 +1580,7 @@
  "evaṃ": [
   {
    "lemma": "evaṃ (Skt evam)",
-   "gloss": "thus, so · 'so (be it)', assent in a reply (evaṃ sāmi!, 'So be it, my lord!') · \"so, likewise\", bringing further objects under one ciccā · also paired, evaṃ … evaṃ, 'if so … then'"
+   "gloss": "thus, so · 'so (be it)', assent in a reply (evaṃ sāmi!, 'So be it, my lord!') · \"so, likewise\", bringing further objects under one ciccā · also paired, evaṃ … evaṃ, 'if so … then' · also 'so, then, in that case' (evaṃ kappai egayao ciṭṭhittae, 'then it is allowed to stay together'; evaṃ se kappai) · evaṃ cau-bhaṃgo, 'so the four combinations'"
   }
  ],
  "vayāsī": [
@@ -6440,7 +6440,7 @@
  "paṃcame": [
   {
    "lemma": "paṃcama (Skt pañcama)",
-   "gloss": "fifth (loc. sg. masc.)"
+   "gloss": "fifth (loc. sg. masc.) · also nom. sg. masc., 'fifth (person)', 'some fifth', in atthi ya ittha kei paṃcame; and 'the fifth' in … nāmaṃ paṃcame"
   }
  ],
  "āsoya-bahule": [
@@ -21254,7 +21254,7 @@
  "kei": [
   {
    "lemma": "kei (Skt kecit)",
-   "gloss": "any, whoever (nom. pl. masc.; je kei 'whatever, all that')"
+   "gloss": "any, whoever (nom. pl. masc.; je kei 'whatever, all that') · also nom. sg., 'some one' (Skt kaścit; Jacobi for this place)"
   }
  ],
  "uvasaggā": [
@@ -33163,6 +33163,896 @@
   {
    "lemma": "sūva (Skt sūpa; Jacobi)",
    "gloss": "soup, broth of pulses (nom. sg. masc. in -e)"
+  }
+ ],
+ "puvvāuttāiṃ": [
+  {
+   "lemma": "puvva (Skt pūrva)",
+   "gloss": "before, first"
+  },
+  {
+   "lemma": "āutta (Skt āyukta; Jacobi puvvautta pūrvāyukta)",
+   "gloss": "set on (to cook) (past participle; nom./acc. pl. neut. in -āiṃ); 'things set on before'"
+  }
+ ],
+ "vaṭṭaṃti": [
+  {
+   "lemma": "vaṭṭ (Skt vṛt)",
+   "gloss": "to be, be present, exist (vaṭṭaṃti: 3rd pl. present, 'they are'; rt → ṭṭ)"
+  }
+ ],
+ "pacchāuttāiṃ": [
+  {
+   "lemma": "pacchā (Skt paścāt)",
+   "gloss": "after, afterwards"
+  },
+  {
+   "lemma": "āutta (Skt āyukta; Jacobi)",
+   "gloss": "set on (to cook) (past participle; nom./acc. pl. neut. in -āiṃ); 'things set on after'"
+  }
+ ],
+ "paviṭṭhassa": [
+  {
+   "lemma": "paviṭṭha (Skt praviṣṭa)",
+   "gloss": "entered (past participle; gen./dat. sg. masc. in -ssa, 'of one who has gone in')"
+  }
+ ],
+ "puvva-gahieṇaṃ": [
+  {
+   "lemma": "puvva (Skt pūrva)",
+   "gloss": "before, already"
+  },
+  {
+   "lemma": "gahiya (Skt gṛhīta; Jacobi)",
+   "gloss": "received, taken (past participle; instr. sg. neut. in -eṇaṃ); 'received before'"
+  }
+ ],
+ "bhatta-pāṇeṇaṃ": [
+  {
+   "lemma": "bhatta (Skt bhakta)",
+   "gloss": "food, meal"
+  },
+  {
+   "lemma": "pāṇa (Skt pāna)",
+   "gloss": "drink (instr. sg. neut. in -eṇaṃ); bhatta-pāṇa 'food and drink'"
+  }
+ ],
+ "velaṃ": [
+  {
+   "lemma": "velā (Skt velā; Jacobi)",
+   "gloss": "time, the proper time (acc. sg. fem.; final -aṃ with short a)"
+  }
+ ],
+ "egāyayaṃ": [
+  {
+   "lemma": "ega (Skt eka; Jacobi takes egā- as ekatra, 'in one')",
+   "gloss": "one"
+  },
+  {
+   "lemma": "āyaya (Skt āyata; Jacobi: egāyaya ekatrāyata = subaddha)",
+   "gloss": "drawn together, tied (acc. sg. in -aṃ); egāyaya 'tied together in one (bundle)'; formation not certain"
+  }
+ ],
+ "bhaṃḍagaṃ": [
+  {
+   "lemma": "bhaṃḍaga (Skt bhāṇḍaka)",
+   "gloss": "gear, equipment, utensils (acc. sg. neut. in -aṃ)"
+  }
+ ],
+ "sāvasese": [
+  {
+   "lemma": "sa (Skt sa-)",
+   "gloss": "with"
+  },
+  {
+   "lemma": "avasesa (Skt avaśeṣa)",
+   "gloss": "remainder (loc. sg. masc. in -e); sāvasesa 'with something left'; locative absolute with sūrie"
+  }
+ ],
+ "sūrie": [
+  {
+   "lemma": "sūriya (Skt sūrya; Jacobi)",
+   "gloss": "sun (loc. sg. masc. in -e)"
+  }
+ ],
+ "uvassae": [
+  {
+   "lemma": "uvassaya (Skt upāśraya)",
+   "gloss": "lodging, residence of monks (nom. sg. masc. in -e; jeṇ’ eva uvassae, 'where the lodging is')"
+  }
+ ],
+ "tatth’ eva": [
+  {
+   "lemma": "tattha (Skt tatra)",
+   "gloss": "there"
+  },
+  {
+   "lemma": "eva (Skt eva)",
+   "gloss": "just, indeed (emphatic particle); tattha eva 'right there' (tattha before the vowel)"
+  }
+ ],
+ "egassa": [
+  {
+   "lemma": "ega (Skt eka)",
+   "gloss": "one (gen./dat. sg. masc. in -ssa)"
+  }
+ ],
+ "egāe": [
+  {
+   "lemma": "ega (Skt eka)",
+   "gloss": "one (gen. or instr. sg. fem. in -āe, 'of, for one'; 'with one')"
+  }
+ ],
+ "niggaṃthīe": [
+  {
+   "lemma": "niggaṃthī (Skt nirgranthī; Jacobi)",
+   "gloss": "Nirgrantha woman, a Jain nun (gen. or instr. sg. fem. in -īe: 'of, for a nun', 'by a nun')"
+  }
+ ],
+ "egayao": [
+  {
+   "lemma": "egayao (Skt uncertain; Jacobi's glossary gives none; cf. the variant egao, Skt ekatas)",
+   "gloss": "together, in one place (adverb; formation uncertain)"
+  }
+ ],
+ "ciṭṭhittae": [
+  {
+   "lemma": "ciṭṭh (Skt sthā, present stem tiṣṭh-)",
+   "gloss": "to stand, stay (ciṭṭhittae: infinitive in -ittae)"
+  }
+ ],
+ "niggaṃthīṇaṃ": [
+  {
+   "lemma": "niggaṃthī (Skt nirgranthī; Jacobi)",
+   "gloss": "Nirgrantha woman, a Jain nun (gen. pl. in -īṇaṃ, 'of, for nuns')"
+  }
+ ],
+ "dunhaṃ": [
+  {
+   "lemma": "do (Skt dvau, dve; the gen. pl. is doṇhaṃ, duṇhaṃ in Jacobi's glossary)",
+   "gloss": "two (gen. pl., here dunhaṃ with the final nasal, 'of the two')"
+  }
+ ],
+ "ittha": [
+  {
+   "lemma": "ittha (Skt atra; Jacobi)",
+   "gloss": "here"
+  }
+ ],
+ "khuḍḍae": [
+  {
+   "lemma": "khuḍḍaya (Skt kṣudraka or kṣullaka; Jacobi)",
+   "gloss": "small; a young monk, a junior (Jacobi: śiṣya, a pupil) (nom. sg. masc. in -e)"
+  }
+ ],
+ "khuḍḍiyā": [
+  {
+   "lemma": "khuḍḍiyā (Jacobi: fem. of khuḍḍaya; Skt kṣudrikā or kṣullikā)",
+   "gloss": "a young nun, a junior (nom. sg. fem. in -ā)"
+  }
+ ],
+ "annesiṃ": [
+  {
+   "lemma": "anna (Skt anya)",
+   "gloss": "other (annesiṃ: gen. pl. masc., Skt anyeṣām, 'of others')"
+  }
+ ],
+ "saṃloe": [
+  {
+   "lemma": "saṃloya (Skt saṃloka; Jacobi)",
+   "gloss": "range of sight, view (loc. sg. masc. in -e, 'in sight')"
+  }
+ ],
+ "sa-paḍiduvāre": [
+  {
+   "lemma": "sa (Skt sa-)",
+   "gloss": "with"
+  },
+  {
+   "lemma": "paḍiduvāra (Skt pratidvāra)",
+   "gloss": "doorway, door (loc. sg. in -e); sense of the whole uncertain, 'with a door' (open to view)"
+  }
+ ],
+ "nhaṃ": [
+  {
+   "lemma": "ṇhaṃ (printed nhaṃ with dental n; Jacobi: Skt sma?)",
+   "gloss": "particle, called by the commentary an ornament of speech (vākyālaṃkāra), with no meaning of its own; eva nhaṃ, perhaps 'so then'"
+  }
+ ],
+ "agārīe": [
+  {
+   "lemma": "agārī (Skt agārin; Jacobi: here = agāriṇī)",
+   "gloss": "laywoman, a woman of a household (gen. or instr. sg. fem. in -īe)"
+  }
+ ],
+ "cau-bhaṃgo": [
+  {
+   "lemma": "cau (Skt catur)",
+   "gloss": "four"
+  },
+  {
+   "lemma": "bhaṃga (Skt bhaṅga)",
+   "gloss": "combination, variation (nom. sg. masc. in -o); cau-bhaṃga 'the four combinations'"
+  }
+ ],
+ "theriyā": [
+  {
+   "lemma": "theriyā (Skt sthavirā; Jacobi; cf. thera, Skt sthavira)",
+   "gloss": "elder nun, senior nun (nom. sg. fem. in -ā)"
+  }
+ ],
+ "agārassa": [
+  {
+   "lemma": "agāra (Skt agāra, 'house'; Jacobi: here = agārin)",
+   "gloss": "layman, householder (gen. sg. masc. in -ssa)"
+  }
+ ],
+ "aparinnaeṇaṃ": [
+  {
+   "lemma": "aparinnaya (Skt a-parijñapta; Jacobi, with A's °nnatta)",
+   "gloss": "not told, not asked (past participle; instr. sg. masc. in -eṇaṃ, 'by one not asked'); jñ → nn; the printed -nnaya would rather answer to a-parijñāta, so the formation is not quite certain"
+  }
+ ],
+ "aparinnayassa": [
+  {
+   "lemma": "aparinnaya (Skt a-parijñapta; Jacobi, with A's °nnatta)",
+   "gloss": "not told, not asked; 'one who has not asked' (gen. sg. masc. in -ssa)"
+  }
+ ],
+ "asaṇaṃ": [
+  {
+   "lemma": "asaṇa (Skt aśana)",
+   "gloss": "food, staple food (acc. sg. neut. in -aṃ)"
+  }
+ ],
+ "pāṇaṃ": [
+  {
+   "lemma": "pāṇa (Skt pāna)",
+   "gloss": "drink (acc. sg. neut. in -aṃ); not pāṇa, 'living being'"
+  }
+ ],
+ "khāimaṃ": [
+  {
+   "lemma": "khāima (Skt khādima; Jacobi khādiman)",
+   "gloss": "something chewed, a dainty, fruit or sweets (acc. sg. neut. in -aṃ); d lost"
+  }
+ ],
+ "sāimaṃ": [
+  {
+   "lemma": "sāima (Skt svādima; Jacobi svādiman)",
+   "gloss": "something savoured, a relish, spices (acc. sg. neut. in -aṃ)"
+  }
+ ],
+ "icchā-paro": [
+  {
+   "lemma": "icchā (Skt icchā)",
+   "gloss": "wish, will"
+  },
+  {
+   "lemma": "para (Skt para)",
+   "gloss": "given to, led by (nom. sg. masc. in -o); icchā-para 'led by his wish', 'if he wishes'"
+  }
+ ],
+ "aparinnae": [
+  {
+   "lemma": "aparinnaya (Skt a-parijñapta; Jacobi, with A's °nnatta)",
+   "gloss": "not told, not asked; 'one who has not asked' (nom. sg. masc. in -e)"
+  }
+ ],
+ "bhuṃjijjā": [
+  {
+   "lemma": "bhuṃj (Skt bhuj)",
+   "gloss": "to eat (bhuṃjijjā: 3rd sg. optative, 'he may eat')"
+  }
+ ],
+ "uda’-ulleṇa": [
+  {
+   "lemma": "udaya (Skt udaka; Jacobi, who enters uda’ under udaya)",
+   "gloss": "water (uda’, cut short with the elision mark before ulla)"
+  },
+  {
+   "lemma": "ulla (Skt ārdra)",
+   "gloss": "wet (instr. sg. masc. in -eṇa); 'wet with water'"
+  }
+ ],
+ "sa-siṇiddheṇa": [
+  {
+   "lemma": "sa (Skt sa-; Jacobi: sasiṇiddha saṃsnigdha or sa-snigdha)",
+   "gloss": "with"
+  },
+  {
+   "lemma": "siṇiddha (Skt snigdha; Jacobi)",
+   "gloss": "moist, damp (instr. sg. masc. in -eṇa); sn → siṇ with a vowel put in; gdh → ddh"
+  }
+ ],
+ "kāeṇaṃ": [
+  {
+   "lemma": "kāya (Skt kāya)",
+   "gloss": "body (instr. sg. masc. in -eṇaṃ, 'with the body')"
+  }
+ ],
+ "siṇehāyayaṇā": [
+  {
+   "lemma": "siṇeha (Skt sneha)",
+   "gloss": "moisture (sn → siṇ with a vowel put in)"
+  },
+  {
+   "lemma": "āyayaṇa (Skt āyatana; Jacobi)",
+   "gloss": "seat, abode (nom. pl. in -ā, as a masculine; Skt āyatana is neuter); t → y; siṇeha-āyayaṇa 'abodes of moisture'"
+  }
+ ],
+ "pannattā": [
+  {
+   "lemma": "pannatta (Skt prajñapta; Jacobi)",
+   "gloss": "declared, taught (past participle; nom. pl. masc. in -ā); jñ → nn, pt → tt"
+  }
+ ],
+ "pāṇī": [
+  {
+   "lemma": "pāṇi (Skt pāṇi)",
+   "gloss": "hand (pāṇī: nom. pl., 'hands')"
+  }
+ ],
+ "pāṇi-lehā": [
+  {
+   "lemma": "pāṇi (Skt pāṇi)",
+   "gloss": "hand"
+  },
+  {
+   "lemma": "lehā (Skt lekhā)",
+   "gloss": "line (nom. pl. fem. in -ā); kh → h; 'the lines of the hands'"
+  }
+ ],
+ "nahā": [
+  {
+   "lemma": "naha (Skt nakha)",
+   "gloss": "nail (nom. pl. in -ā, 'nails'); kh → h"
+  }
+ ],
+ "naha-sihā": [
+  {
+   "lemma": "naha (Skt nakha)",
+   "gloss": "nail"
+  },
+  {
+   "lemma": "sihā (Skt śikhā)",
+   "gloss": "tip, point (nom. pl. in -ā); 'the tips of the nails'"
+  }
+ ],
+ "bhamuhā": [
+  {
+   "lemma": "bhamuhā (Jacobi: bhrū)",
+   "gloss": "eyebrow (nom. pl. in -ā, 'eyebrows')"
+  }
+ ],
+ "ahar’-oṭṭhā": [
+  {
+   "lemma": "ahara (Skt adhara)",
+   "gloss": "lower (ahar’ cut short before the vowel; dh → h)"
+  },
+  {
+   "lemma": "oṭṭha (Skt oṣṭha; Jacobi)",
+   "gloss": "lip (nom. pl. masc. in -ā, in the list; 'the lower lip'); ṣṭh → ṭṭh"
+  }
+ ],
+ "uttar’-oṭṭhā": [
+  {
+   "lemma": "uttara (Skt uttara)",
+   "gloss": "upper (uttar’ cut short before the vowel)"
+  },
+  {
+   "lemma": "oṭṭha (Skt oṣṭha; Jacobi)",
+   "gloss": "lip (nom. pl. masc. in -ā, in the list; 'the upper lip'); ṣṭh → ṭṭh"
+  }
+ ],
+ "jāṇijjā": [
+  {
+   "lemma": "jāṇ (Skt jñā)",
+   "gloss": "to know (jāṇijjā: 3rd sg. optative, 'he should know')"
+  }
+ ],
+ "vigaodae": [
+  {
+   "lemma": "vigaya (Skt vigata; Jacobi)",
+   "gloss": "gone, departed"
+  },
+  {
+   "lemma": "udaya (Skt udaka; Jacobi, who enters vigaodae under udaya)",
+   "gloss": "water (nom. sg. masc. in -e); vigaa + udaa contracted to vigaodaa (Jacobi's dotted ọ), 'one whose water is gone'"
+  }
+ ],
+ "kāe": [
+  {
+   "lemma": "kāya (Skt kāya)",
+   "gloss": "body (nom. sg. masc. in -e)"
+  }
+ ],
+ "chinna-siṇehe": [
+  {
+   "lemma": "chinna (Skt chinna)",
+   "gloss": "cut, cut off (past participle)"
+  },
+  {
+   "lemma": "siṇeha (Skt sneha)",
+   "gloss": "moisture (nom. sg. masc. in -e); chinna-siṇeha 'one whose moisture is cut off'"
+  }
+ ],
+ "iha": [
+  {
+   "lemma": "iha (Skt iha)",
+   "gloss": "here"
+  }
+ ],
+ "suhumāiṃ": [
+  {
+   "lemma": "suhuma (Skt sūkṣma; Jacobi)",
+   "gloss": "minute, subtle, tiny (adj.; nom./acc. pl. neut. in -āiṃ); kṣm → hm, with u put in"
+  }
+ ],
+ "chaumattheṇaṃ": [
+  {
+   "lemma": "chaumattha (Skt chadmastha; Jacobi)",
+   "gloss": "one still in chadma, 'covering', not yet omniscient (instr. sg. masc. in -eṇaṃ, 'by one not omniscient')"
+  }
+ ],
+ "niggaṃtheṇa": [
+  {
+   "lemma": "niggaṃtha (Skt nirgrantha)",
+   "gloss": "Nirgrantha, a Jain monk, 'without bonds' (instr. sg. masc. in -eṇa, 'by a monk')"
+  }
+ ],
+ "jāṇiyavvāiṃ": [
+  {
+   "lemma": "jāṇiyavva (gerundive of jāṇ, Skt jñā)",
+   "gloss": "to be known (gerundive in -iyavva; nom./acc. pl. neut. in -āiṃ)"
+  }
+ ],
+ "pāsiyavvāiṃ": [
+  {
+   "lemma": "pāsiyavva (gerundive of pās-, Skt paś)",
+   "gloss": "to be seen (gerundive in -iyavva; nom./acc. pl. neut. in -āiṃ)"
+  }
+ ],
+ "paḍilehiyavvāiṃ": [
+  {
+   "lemma": "paḍilehiyavva (gerundive of paḍileh-, Skt pratilekh)",
+   "gloss": "to be inspected, looked over closely (gerundive in -iyavva; nom./acc. pl. neut. in -āiṃ)"
+  }
+ ],
+ "pāṇa-suhumaṃ": [
+  {
+   "lemma": "pāṇa (Skt prāṇa)",
+   "gloss": "living being, creature, life"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); pāṇa-suhuma"
+  }
+ ],
+ "pāṇa-suhume": [
+  {
+   "lemma": "pāṇa (Skt prāṇa)",
+   "gloss": "living being, creature, life"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); pāṇa-suhuma"
+  }
+ ],
+ "paṇaga-suhumaṃ": [
+  {
+   "lemma": "paṇaga (Skt panaka)",
+   "gloss": "mould, mildew, fungus"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); paṇaga-suhuma"
+  }
+ ],
+ "paṇaga-suhume": [
+  {
+   "lemma": "paṇaga (Skt panaka)",
+   "gloss": "mould, mildew, fungus"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); paṇaga-suhuma"
+  }
+ ],
+ "biya-suhumaṃ": [
+  {
+   "lemma": "bīya (Skt bīja; Jacobi)",
+   "gloss": "seed (printed biya with short i, bīya in §45: most likely a misprint)"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); biya-suhuma"
+  }
+ ],
+ "hariya-suhumaṃ": [
+  {
+   "lemma": "hariya (Skt harita)",
+   "gloss": "green, green growth, shoot"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); hariya-suhuma"
+  }
+ ],
+ "hariya-suhume": [
+  {
+   "lemma": "hariya (Skt harita)",
+   "gloss": "green, green growth, shoot"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); hariya-suhuma"
+  }
+ ],
+ "puppha-suhumaṃ": [
+  {
+   "lemma": "puppha (Skt puṣpa)",
+   "gloss": "flower"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); puppha-suhuma"
+  }
+ ],
+ "puppha-suhume": [
+  {
+   "lemma": "puppha (Skt puṣpa)",
+   "gloss": "flower"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); puppha-suhuma"
+  }
+ ],
+ "aṃḍa-suhumaṃ": [
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); aṃḍa-suhuma"
+  }
+ ],
+ "aṃḍa-suhume": [
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); aṃḍa-suhuma"
+  }
+ ],
+ "leṇa-suhumaṃ": [
+  {
+   "lemma": "leṇa (Skt layana)",
+   "gloss": "dwelling, hole where creatures live"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); leṇa-suhuma"
+  }
+ ],
+ "leṇa-suhume": [
+  {
+   "lemma": "leṇa (Skt layana)",
+   "gloss": "dwelling, hole where creatures live"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); leṇa-suhuma"
+  }
+ ],
+ "siṇeha-suhumaṃ": [
+  {
+   "lemma": "siṇeha (Skt sneha)",
+   "gloss": "moisture"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom./acc. sg. neut. in -aṃ, naming the item); siṇeha-suhuma"
+  }
+ ],
+ "siṇeha-suhume": [
+  {
+   "lemma": "siṇeha (Skt sneha)",
+   "gloss": "moisture"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); siṇeha-suhuma"
+  }
+ ],
+ "paṇaga-sahume": [
+  {
+   "lemma": "paṇaga (Skt panaka)",
+   "gloss": "mould, mildew, fungus"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma); here printed sahume",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); sahume most likely a misprint for suhume"
+  }
+ ],
+ "puppa-suhume": [
+  {
+   "lemma": "puppha (Skt puṣpa); here printed puppa",
+   "gloss": "flower (puppa most likely a misprint for puppha)"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); puppha-suhuma"
+  }
+ ],
+ "paṃca-vihe": [
+  {
+   "lemma": "paṃca (Skt pañca)",
+   "gloss": "five"
+  },
+  {
+   "lemma": "viha (Skt vidha)",
+   "gloss": "kind, sort (nom. sg. masc. in -e); 'of five kinds'"
+  }
+ ],
+ "kinhe": [
+  {
+   "lemma": "kiṇha (Skt kṛṣṇa; Jacobi)",
+   "gloss": "black (nom. sg. masc. in -e); printed kinhe with dental n"
+  }
+ ],
+ "nile": [
+  {
+   "lemma": "nīla (Skt nīla; Jacobi)",
+   "gloss": "blue, dark blue (nom. sg. masc. in -e); printed nile with short i, most likely a misprint"
+  }
+ ],
+ "lohie": [
+  {
+   "lemma": "lohiya (Skt lohita; Jacobi)",
+   "gloss": "red (nom. sg. masc. in -e)"
+  }
+ ],
+ "hālidde": [
+  {
+   "lemma": "hālidda (Skt hāridra; Jacobi)",
+   "gloss": "yellow, turmeric-coloured (nom. sg. masc. in -e); r → l"
+  }
+ ],
+ "sukkile": [
+  {
+   "lemma": "sukkila (Skt śukla; Jacobi, also °illa)",
+   "gloss": "white (nom. sg. masc. in -e); a vowel put into kl, and k doubled"
+  }
+ ],
+ "jāṇiyavvā": [
+  {
+   "lemma": "jāṇiyavva (gerundive of jāṇ, Skt jñā)",
+   "gloss": "to be known (gerundive in -iyavva; nom. sg. fem. in -ā, agreeing with jā)"
+  }
+ ],
+ "pāsiyavvā": [
+  {
+   "lemma": "pāsiyavva (gerundive of pās-, Skt paś)",
+   "gloss": "to be seen (gerundive in -iyavva; nom. sg. fem. in -ā, agreeing with jā)"
+  }
+ ],
+ "paḍilehiyavvā": [
+  {
+   "lemma": "paḍilehiyavva (gerundive of paḍileh-, Skt pratilekh)",
+   "gloss": "to be inspected (gerundive in -iyavva; nom. sg. fem. in -ā, agreeing with jā)"
+  }
+ ],
+ "paḍilehiyavve": [
+  {
+   "lemma": "paḍilehiyavva (gerundive of paḍileh-, Skt pratilekh)",
+   "gloss": "to be inspected, looked over closely (gerundive in -iyavva; nom. sg. masc. in -e, agreeing with je)"
+  }
+ ],
+ "tad-davva-samāṇa-vannae": [
+  {
+   "lemma": "tad (Skt tad; Jacobi taddavva)",
+   "gloss": "that (stem form in composition)"
+  },
+  {
+   "lemma": "davva (Skt dravya; Jacobi)",
+   "gloss": "substance, thing"
+  },
+  {
+   "lemma": "samāṇa (Skt samāna; Jacobi)",
+   "gloss": "same, like"
+  },
+  {
+   "lemma": "vannaya (Skt varṇa(ka); Jacobi)",
+   "gloss": "colour; at the end of a compound 'having the colour (of …)' (nom. sg. masc. in -e)"
+  }
+ ],
+ "kaṇiyā-samāṇa-vannae": [
+  {
+   "lemma": "kaṇiyā (Skt kaṇikā; Jacobi)",
+   "gloss": "a small grain, particle; the commentary: the tip (nakhikā) of rice and other grains"
+  },
+  {
+   "lemma": "samāṇa (Skt samāna; Jacobi)",
+   "gloss": "same, like"
+  },
+  {
+   "lemma": "vannaya (Skt varṇa(ka); Jacobi)",
+   "gloss": "colour; at the end of a compound 'having the colour (of …)' (nom. sg. masc. in -e)"
+  }
+ ],
+ "puḍhavī-samāṇa-vannae": [
+  {
+   "lemma": "puḍhavī (Skt pṛthivī; Jacobi pṛthvī)",
+   "gloss": "earth"
+  },
+  {
+   "lemma": "samāṇa (Skt samāna; Jacobi)",
+   "gloss": "same, like"
+  },
+  {
+   "lemma": "vannaya (Skt varṇa(ka); Jacobi)",
+   "gloss": "colour; at the end of a compound 'having the colour (of …)' (nom. sg. masc. in -e)"
+  }
+ ],
+ "rukkha-samāṇa-vannae": [
+  {
+   "lemma": "rukkha (Skt vṛkṣa; Jacobi)",
+   "gloss": "tree"
+  },
+  {
+   "lemma": "samāṇa (Skt samāna; Jacobi)",
+   "gloss": "same, like"
+  },
+  {
+   "lemma": "vannaya (Skt varṇa(ka); Jacobi)",
+   "gloss": "colour; at the end of a compound 'having the colour (of …)' (nom. sg. masc. in -e)"
+  }
+ ],
+ "jāvā": [
+  {
+   "lemma": "jāva (Skt yāvat)",
+   "gloss": "up to, as far as; the sign that a passage is abbreviated (printed jāvā with long ā, here only: most likely a misprint)"
+  }
+ ],
+ "uddaṃs’-aṃḍe": [
+  {
+   "lemma": "uddaṃsa (the commentary uddaṃśa; Jacobi: see notes)",
+   "gloss": "a stinging insect (honey-bee, bug and the like, as the commentary explains; uddaṃs’ cut short before aṃḍe)"
+  },
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg (nom. sg. in -e)"
+  }
+ ],
+ "ukkaliy’-aṃḍe": [
+  {
+   "lemma": "ukkaliyā (Skt utkalikā; Jacobi)",
+   "gloss": "a kind of spider (the commentary's lūtāpuṭa; identification uncertain)"
+  },
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg (nom. sg. in -e)"
+  }
+ ],
+ "pipīliy’-aṃḍe": [
+  {
+   "lemma": "pipīliyā (Skt pipīlikā)",
+   "gloss": "ant"
+  },
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg (nom. sg. in -e); 'ant-egg'"
+  }
+ ],
+ "haliy’-aṃḍe": [
+  {
+   "lemma": "haliyā (Skt halikā; Jacobi)",
+   "gloss": "a house lizard (the commentary: gṛhakokilā, or the brāhmaṇī); identification uncertain"
+  },
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg (nom. sg. in -e)"
+  }
+ ],
+ "hallohaliy’-aṃḍe": [
+  {
+   "lemma": "hallohaliyā (Jacobi: id., no other Sanskrit)",
+   "gloss": "apparently a kind of lizard (the commentary gives only vernacular names: ahiloḍī, saraḍī, kakkiṇḍī)"
+  },
+  {
+   "lemma": "aṃḍa (Skt aṇḍa)",
+   "gloss": "egg (nom. sg. in -e)"
+  }
+ ],
+ "uttiṃga-leṇe": [
+  {
+   "lemma": "uttiṃga (the commentary uttiṅga; Jacobi: see notes)",
+   "gloss": "a creature (the commentary: bhūyaka, donkey-shaped), not certainly identified"
+  },
+  {
+   "lemma": "leṇa (Skt layana)",
+   "gloss": "dwelling, hole (nom. sg. in -e); 'the dwelling of the uttiṃga'"
+  }
+ ],
+ "bhiṃgu-leṇe": [
+  {
+   "lemma": "bhiṃgu (Jacobi bhṛṅgu; the commentary bhṛgu)",
+   "gloss": "a crack, fissure (in dry ground, as the commentary explains)"
+  },
+  {
+   "lemma": "leṇa (Skt layana)",
+   "gloss": "dwelling, hole (nom. sg. in -e); 'the crack-dwelling'"
+  }
+ ],
+ "ujjue": [
+  {
+   "lemma": "ujjuya (Skt ṛjuka; Jacobi, '(bila)' for this place)",
+   "gloss": "straight; a straight hole (nom. sg. in -e; M and the commentary read ujjae)"
+  }
+ ],
+ "tāla-mūlae": [
+  {
+   "lemma": "tāla (Skt tāla)",
+   "gloss": "palm tree"
+  },
+  {
+   "lemma": "mūlaya (Skt mūla(ka); Jacobi tālamūlaya tālamūla(ka))",
+   "gloss": "root (nom. sg. in -e); 'a hole shaped like a palm root'"
+  }
+ ],
+ "saṃbukkāvaṭṭe": [
+  {
+   "lemma": "saṃbukka (Skt śambūka)",
+   "gloss": "snail, snail shell"
+  },
+  {
+   "lemma": "āvaṭṭa (Skt āvarta)",
+   "gloss": "turn, whorl (nom. sg. in -e); 'snail-shell whorl'"
+  }
+ ],
+ "ussā": [
+  {
+   "lemma": "ussā (Jacobi: osā, avaśyā; the commentary osā, avaśyāya)",
+   "gloss": "dew (nom. sg. fem. in -ā)"
+  }
+ ],
+ "himae": [
+  {
+   "lemma": "himaya (Skt hima(ka); Jacobi)",
+   "gloss": "frost, frozen drops (nom. sg. in -e)"
+  }
+ ],
+ "mahiyā": [
+  {
+   "lemma": "mahiyā (Skt mahikā; Jacobi; the commentary mihikā)",
+   "gloss": "mist, fog (nom. sg. fem. in -ā)"
+  }
+ ],
+ "karae": [
+  {
+   "lemma": "karaya (Skt karaka; Jacobi)",
+   "gloss": "hail (nom. sg. in -e)"
+  }
+ ],
+ "harataṇue": [
+  {
+   "lemma": "harataṇuya (Skt haratanu; Jacobi haratanuya, and the commentary)",
+   "gloss": "drops resting on the tips of grass, rising from the earth, seen on young barley (nom. sg. in -e); formation uncertain"
+  }
+ ],
+ "bīya-suhume": [
+  {
+   "lemma": "bīya (Skt bīja)",
+   "gloss": "seed"
+  },
+  {
+   "lemma": "suhuma (Skt sūkṣma)",
+   "gloss": "minute, subtle, tiny (nom. sg. masc./neut. in -e); bīya-suhuma"
   }
  ]
 }

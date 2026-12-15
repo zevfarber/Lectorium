@@ -3431,3 +3431,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P1263L04 and P1264L02 شعرة → شعره (ة for the pronoun ه); P1264L07 ثلٰت → ثلٰث (missing dots; only 'three times' fits).
 - Kept as printed, read by sense and noted: P1263L06 اتْبِعّني (printed marks fit no form; read ittabiʿnī); P1263L05 مُغَرْغَرَتان; P1263L08 أثار (āthār, no madda); P1264L05 فصغى (ṣaghā for aṣghā); P1264L07 فصعد الزفرات (ṣaʿʿada); P1265L08 وغواشا (ghawāsh 'uproar', vowels a guess); verse P1264L14 مُحِيَتْ (subject unclear; حُمِيَتْ a guess); P1265L17 عَرَفْتُ بِهِ (عُرِفْتُ possible); hermit's poem: خَلِيُّ nom., فُنِي, لَا تَرْتَجِي, حَرَامْ; مركب with feminine pronouns; قلت pointed qālat (dagger alif); the prose star at P1263L11 dropped as furniture.
 - Nothing waits on the owner.
+
+## Night 375 (P1266L04–P1268L23, published 2026-12-15, unattended)
+- Library label: `Night 375 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped.
+- Misprint corrected (emend.json): P1267L21 فرعا → قرعا (qarʿ, gourds: the only reading that fills the net and 'dries on its roots'; the float the hermit makes).
+- Kept as printed, read by sense and noted: P1266L10 واما كان من امر (second ما missing; a whole word, not added); P1266L11 وادخلوه (masc. -hu where her or the palace is meant; doubtful); P1266L09 inna without its noun; verse P1266L21 خَالِ السَّلِيبِ (حال possible; flagged by transcription), P1267L02 اَلْفَ, P1267L05 لَسَلْسَالُ, P1267L11 مُكْتَتِمِ, P1267L17 مُخْبِرُهُمْ / انِّي; P1267L16 bare فى in verse pointed by us; P1268L06 فزقّه (spoken zaqqa 'push'; زفّه possible); شنف as a fibre net (lexicons give 'earring'); الدايخ, مقفولا, الثكلا, فرمتنى, المركب feminine, ريح masculine; prose stars dropped as furniture.
+- Nothing waits on the owner.

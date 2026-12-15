@@ -3419,3 +3419,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Low confidence: P1266L21 خَالِ (dot printed on the letter; sense wants حال — for the publishing run as a possible misprint); P1269L05 وحياة (final looks like ة; sense wants وحيّاه — likewise); P1264L02 شعرة (ة); P1265L03 على (one speck); P1267L17 انِّي; P1269L14 يَظْهَرُ.
 - Batch ends on PDF 1291 (p. 359); the next batch starts after the placeholder for p. 360, so its first join (1291→1293) is expected not to read as one sentence.
 - Nothing waits on the owner.
+
+## Night 373 (P1260L01–P1263L02, published 2026-12-15, unattended)
+- Library label: `Night 373 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped.
+- Misprint corrected (emend.json): P1263L01 شعرة → شعره (ة for the pronoun ه).
+- Kept as printed, read by sense and noted: P1260L02 السعيدان run together (al-saʿīdu anna); P1261L08 امرانس run together (amri Uns) and the printed star at the turn of the tale; P1260L16 verse يَادَارُنْ (read yā dāru); P1261L21 verse سَكَرَ (read sakira); P1262L03 اَوَارَى run together (aw arā); الاستخاره (ه for ة); الراؤن; عايلتها (tr follows the printed yāʾ, ʿāyila); مركبا عظيمة (markab feminine); رأه/راى (dagger alif / supplied hamza); P1261L04 madda for fitting out the ship (sense not certain).
+- Glossary: the shared entry لِزَوْجِهَا carried a doubled label "Also (Night 248): Also (Night 248)"; fixed deliberately. Nothing waits on the owner.

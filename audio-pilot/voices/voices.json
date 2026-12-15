@@ -466,6 +466,60 @@
    "score": "Machine check (sounds heard as intended): A 82%, distinctive sounds 29 of 52."
   },
   {
+   "id": "idalion",
+   "title": "The Idalion Bronze Tablet",
+   "language": "Arcado-Cypriot Greek",
+   "story": "idalion-tablet",
+   "convention": "reconstructed classical Greek pronunciation as scholars read Homer (restored Attic, after Allen's Vox Graeca), not modern Greek: φ θ χ as aspirated p t k, ζ as zd, υ as French u, η and ε as open e, ω as open o, the circumflex and acute accents as stress; ϝ is w and j is the y in 'yes'.",
+   "shown": "Ὅτε τὰν πτόλιν Ἐδάλιον κατέϝοργον Μᾶδοι κὰς Κετιῆϝες ἰν τῶι Φιλοκύπρων ϝέτει τῶ Ὀνασαγόραυ βασιλεὺς Στασίκυπρος κὰς ἁ πτόλις Ἐδαλιῆϝες ἄνωγον Ὀνάσιλον τὸν Ὀνασικύπρων τὸν ἰjατῆραν κὰς τὸς κασιγνήτος ἰjᾶσθαι τὸς ἀνθρώπος τὸς ἰν τᾶι μάχαι ἰκμαμένος ἄνευ μισθῶν",
+   "en": "When the Medes and the men of Kition were besieging the city of Edalion, in the year of Philokypros son of Onasagoras, King Stasikypros and the city, the people of Idalion, called on Onasilos son of Onasikypros, the physician, and his brothers to treat the men wounded in the fighting, without payment.",
+   "A": {
+    "label": "German voice with exact sounds (the Homer convention)",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈhotɛ tan pˈtolɪn ɛˈdalɪon kaˈtɛworgon ˈmaːdɔʏ kas kɛtɪˈɛwɛs ɪn ˈtɔɪ phɪloˈkʏprɔn ˈwɛtɛ tɔ onasaˈgoraʊ basɪˈlɛʊs staˈsɪkʏpros kas ha pˈtolɪs ɛdalɪˈɛwɛs ˈanɔgon oˈnasɪlon ton onasɪˈkʏprɔn ton ɪjaˈtɛran kas tos kasɪgˈnɛtos ɪˈjaːsthaɪ tos anˈthrɔpos tos ɪn taɪ ˈmakhaɪ ɪkmaˈmɛnos ˈanɛʊ mɪˈsthɔn",
+    "ok": true,
+    "phones": {
+     "heard": "h oː t ɛ t a n t uː l ə n ɛ d a l j ʊ n k a t eː ɔ ɡ ʊ n m a d oɪ k a s k ɛ t eː ɛ w ɛ s ɪ n t ɔ p iː l ʊ k y p ɾ r ɔ n v ɛ t ɛ t ɔ ʊ n a s a ɡ oː v aʊ v a s ɪ l eː s t a s iː k yː p r oː s k a s h a p d uː l ə s ɛ d a l w ɛ s a n oː ɡ ʊ n ʊ n a s ɪ l n t oː n ʊ n a s iː k y p r ɔ n t ʊ n iː a t r a n k a s t ʊ s k a s ɪ ɡ n ə t ʊ s iː a s t aɪ t ʊ s a t r ɔ p ʊ s t ʊ s ə n t aɪ m a k aɪ iː k m a m ə n oː s a n eː r oː m ɪ s t ɔ n",
+     "accuracy": 0.823,
+     "key": [
+      0,
+      0
+     ],
+     "missed": []
+    }
+   },
+   "C": {
+    "label": "Modern Greek voice reading the Greek letters (modern pronunciation; ϝ read as v)",
+    "voice": "el-GR-Chirp3-HD-Charon",
+    "sent": "Ὅτε τὰν πτόλιν Ἐδάλιον κατέβοργον Μᾶδοι κὰς Κετιῆβες ἰν τῶι Φιλοκύπρων βέτει τῶ Ὀνασαγόραυ, βασιλεὺς Στασίκυπρος κὰς ἁ πτόλις Ἐδαλιῆβες ἄνωγον Ὀνάσιλον τὸν Ὀνασικύπρων τὸν ἰατῆραν κὰς τὸς κασιγνήτος ἰᾶσθαι τὸς ἀνθρώπος τὸς ἰν τᾶι μάχαι ἰκμαμένος ἄνευ μισθῶν,",
+    "ok": true,
+    "phones": {
+     "heard": "o t e t a n k t o l i n e ð a ʎ i o n k a t e v o r ɣ o n m a v i k a s k e t i i v e i n t o i f i l o k i p r o n v e t i t o o n a s a ɣ o r a f v a s i l e f s t a s i k i p r o s k a s a p t o l i s e v a l i i v e s a n o ɡ o n o n a s i l o n t o n o n a s i k i p r o n t o n i a t i r a n k a s t o s k a s e ɡ n i t o s i a s t e t o s a n θ r o p o s t o s i n t a i m a x e k m a m e n o s a n e f m i s t o n",
+     "accuracy": 0.823,
+     "key": [
+      0,
+      0
+     ],
+     "missed": []
+    }
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Ὅτε τὰν πτόλιν Ἐδάλιον κατέϝοργον Μᾶδοι κὰς Κετιῆϝες ἰν τῶι Φιλοκύπρων ϝέτει τῶ Ὀνασαγόραυ βασιλεὺς Στασίκυπρος κὰς ἁ πτόλις Ἐδαλιῆϝες ἄνωγον Ὀνάσιλον τὸν Ὀνασικύπρων τὸν ἰjατῆραν κὰς τὸς κασιγνήτος ἰjᾶσθαι τὸς ἀνθρώπος τὸς ἰν τᾶι μάχαι ἰκμαμένος ἄνευ μισθῶν",
+    "phones": {
+     "heard": "o t e t a n p t o l i n e d a l i o n e ð a l j o n m a ð oɪ k a s k e t i e v e s i n t oɪ i f i l oɪ k i p r o n v e t e t o o n a s a ɣ o r aʊ u v a s i l e u s s t a s i k i p r o s k a s a p t o l i s e ð a l i e v e s a n o ɡ o n o n a s i l o n t o n o n a s i k i p r o n t o n i a t i r a n k a s t o s k a s i ɡ n i t u s i a s t aɪ i t o s a n θ r o p o s t o s i n t aɪ m a x aɪ k i x m a m e n o s a n e v m i s θ o n",
+     "accuracy": 0.836,
+     "key": [
+      0,
+      0
+     ],
+     "missed": []
+    }
+   },
+   "score": "Machine check (sounds heard as intended): A 82%; B 84%; C 82%. Best: B."
+  },
+  {
    "id": "king-list",
    "title": "Sumerian King List",
    "language": "Sumerian",

@@ -445,12 +445,14 @@
     "ok": true,
     "phones": {
      "heard": "a ɡ a d a ʃ a ʁ o k i n l o b a n e n o k e r e s a ɡ i o z a b a b a l o ɡ a l a d e l uː a ɡ a d e m u n d o a l u ɡ a l a m m u n i ʔ a ɡ r i m uː ʃ d u m u ʃ a ʁ o k i n m o n i ʔ a ɡ",
-     "accuracy": 0.826,
+     "accuracy": 0.748,
      "key": [
       3,
-      3
+      4
      ],
-     "missed": []
+     "missed": [
+      "ʃ"
+     ]
     }
    },
    "B": {
@@ -459,15 +461,17 @@
     "sent": "agade šarrukinilubani nukiri sagi urzababa lugal ade lu agade mundua lugalam mu niag rimuš dumu šarrukin mu niag",
     "phones": {
      "heard": "a ɡ a d e ʃ a r r u k i n i l u b a n i n u k i r i s a ɡ i o r z a b a b a l u ɡ a l a d e l u a ɡ a d e m u n d u a l u ɡ a l a m m u n i a ɡ r i m u ʃ d u m u ʃ a r u k i n m u n i a ɡ",
-     "accuracy": 0.989,
+     "accuracy": 0.883,
      "key": [
       3,
-      3
+      4
      ],
-     "missed": []
+     "missed": [
+      "ʃ"
+     ]
     }
    },
-   "score": "Machine check (sounds heard as intended): A 83%, distinctive sounds 3 of 3; B 99%, distinctive sounds 3 of 3. Best: B."
+   "score": "Machine check (sounds heard as intended): A 75%, distinctive sounds 3 of 4; B 88%, distinctive sounds 3 of 4. Best: B."
   }
  ]
 }

@@ -3425,3 +3425,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprint corrected (emend.json): P1263L01 شعرة → شعره (ة for the pronoun ه).
 - Kept as printed, read by sense and noted: P1260L02 السعيدان run together (al-saʿīdu anna); P1261L08 امرانس run together (amri Uns) and the printed star at the turn of the tale; P1260L16 verse يَادَارُنْ (read yā dāru); P1261L21 verse سَكَرَ (read sakira); P1262L03 اَوَارَى run together (aw arā); الاستخاره (ه for ة); الراؤن; عايلتها (tr follows the printed yāʾ, ʿāyila); مركبا عظيمة (markab feminine); رأه/راى (dagger alif / supplied hamza); P1261L04 madda for fitting out the ship (sense not certain).
 - Glossary: the shared entry لِزَوْجِهَا carried a doubled label "Also (Night 248): Also (Night 248)"; fixed deliberately. Nothing waits on the owner.
+
+## Night 374 (P1263L03–P1266L03, published 2026-12-15, unattended)
+- Library label: `Night 374 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped.
+- Misprints corrected (emend.json): P1263L04 and P1264L02 شعرة → شعره (ة for the pronoun ه); P1264L07 ثلٰت → ثلٰث (missing dots; only 'three times' fits).
+- Kept as printed, read by sense and noted: P1263L06 اتْبِعّني (printed marks fit no form; read ittabiʿnī); P1263L05 مُغَرْغَرَتان; P1263L08 أثار (āthār, no madda); P1264L05 فصغى (ṣaghā for aṣghā); P1264L07 فصعد الزفرات (ṣaʿʿada); P1265L08 وغواشا (ghawāsh 'uproar', vowels a guess); verse P1264L14 مُحِيَتْ (subject unclear; حُمِيَتْ a guess); P1265L17 عَرَفْتُ بِهِ (عُرِفْتُ possible); hermit's poem: خَلِيُّ nom., فُنِي, لَا تَرْتَجِي, حَرَامْ; مركب with feminine pronouns; قلت pointed qālat (dagger alif); the prose star at P1263L11 dropped as furniture.
+- Nothing waits on the owner.

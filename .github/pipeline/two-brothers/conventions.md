@@ -31,6 +31,7 @@ group-writing of foreign and late words. Spellings in Late Egyptian are often lo
 - pr-ꜥꜣ: "Pharaoh" (said `per-aa`), with a note the first time that the word means "the Great House".
 - pꜣ ꜥš: "the cedar" (doubtful tree; the note says "cedar or pine"); pꜣ int pꜣ ꜥš "the Valley of the Cedar".
 - tꜣ psḏt: "the Ennead"; Pꜣ-Rꜥ-Ḥr-ꜣḫty: "Pre-Harakhti".
+- ẖnmw: "Khnum"; tꜣ 7 ḥwt-ḥr: "the Seven Hathors"; pꜣ ym: "the sea" (part 05).
 Add house renderings here as parts are published.
 
 ## Content

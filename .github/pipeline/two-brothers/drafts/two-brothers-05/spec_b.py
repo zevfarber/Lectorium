@@ -11,6 +11,7 @@ WORDS = {
     196: ('rꜣ', 'ra', 'l:rꜣ d d d', 'rꜣ:0..3'),
     # l. 85
     198: ('i.irt', 'iiret', 'p:i d p:ir c:r p:t', 'ir:0..4'),
+    199: ('st', 'set', 's:·s s:t', '·st:0..1'),
     200: ('mwt', 'mut', 'p:m d', 'mwt:0..1'),
     202: ('mr', 'mer', 'p:m p:r d d', 'mr:0..3'),
     205: ('ꜣb·st', 'abset', 'p:ꜣb c:b d d s:·s s:t', 'ꜣbi:0..3 ·st:4..5'),
@@ -91,7 +92,7 @@ UNITS = [
   'n': ("wn·in (in red) tꜣ 7 Ḥwt-Ḥr ḥr iit ptr·st. The numeral 7 is seven strokes, four over three, as at line 72, "
         "said as the number word sfḫ. Ḥwt-Ḥr 'Hathor', literally 'House of Horus': the enclosure O6 ḥwt with t and "
         "the house, the face ḥr with r, then t, an egg approximated by H8 and a cobra, the classifiers of a goddess, "
-        "and strokes for the plural. The Seven Hathors take the singular article tꜣ, as a group (like tꜣ psḏt). iit "
+        "and strokes for the plural. The Seven Hathors take the feminine singular article tꜣ, perhaps as one group (like tꜣ psḏt). iit "
         "'come' as at line 62; ptr·st 'to see her', the infinitive with the suffix as its object, put straight after "
         "iit without r.")},
  {'w': 193, 'ln': 84,
@@ -103,8 +104,9 @@ UNITS = [
   'l': "(will)-do · she · dying · by(?) · killing(?)",
   'i': "'She will die a violent death (?).'",
   'n': ("The construction is not sure. i.irt (reed, the man with hand to mouth, eye, r, t) is the Late Egyptian "
-        "auxiliary iri 'do', written as at line 3 (part 01): i.ir + subject + verb is the Late Egyptian second tense, which puts the weight of the sentence on the adverbial phrase that follows, here r mr; st 'she' "
-        "(s, t) is the subject, and mwt 'die' (the owl drawn without a face, approximated, and the man with an axe, as "
+        "auxiliary iri 'do', written as at line 3 (part 01): i.ir + subject + verb is the Late Egyptian second tense, which puts the weight of the sentence on the adverbial phrase that follows, here r mr. st 'she' "
+        "(s, t) is its subject: after i.ir the subject is a suffix or a noun, and st is the suffix ·st printed as a "
+        "group apart (Moldenke too calls it the suffix), not the dependent pronoun; mwt 'die' (the owl drawn without a face, approximated, and the man with an axe, as "
         "at line 43) the infinitive: 'she will die'. r mr is Moldenke's 'by killing': a vulture approximated by G14, "
         "read m with him, r, then the knife and the arm with a stick as classifiers. The reading mr is doubtful; the "
         "classifiers point to a death by violence. The Hathors speak as the goddesses who fix a child's fate at birth.")},
@@ -188,7 +190,7 @@ UNITS = [
  {'w': 282, 'ln': 89,
   'l': "and · Bata · (was) · going · to · hunt · in · his · manner · which · day · every",
   'i': "Bata went to hunt, as he did every day,",
-  'n': ("iw Bꜣtꜣ ḥr šmt r bḥs: the narrative iw + ḥr + infinitive; šmt 'go' (the pool šm, m, t, legs); r bḥs 'to "
+  'n': ("iw Bꜣtꜣ ḥr šmt r bḥs: the narrative iw + subject + ḥr + infinitive; šmt 'go' (the pool šm, m, t, legs); r bḥs 'to "
         "hunt'. m pꜣy·f sḫr nty rꜥ nb 'in his manner which (is) every day', as at line 4. The red ink of the opening "
         "words ends before iw.")},
  {'w': 294, 'ln': 90,
@@ -222,8 +224,8 @@ UNITS = [
  {'w': 324, 'ln': 91,
   'l': "and-she · (was) · entering · her · house",
   'i': "and went into her house.",
-  'n': ("iw·st ḥr ꜥq pꜣy·st pr: ꜥq 'enter' (a bird approximated by G35 ꜥq, q, legs) with a direct object, as at "
-        "line 45.")},
+  'n': ("iw·st ḥr ꜥq pꜣy·st pr: ꜥq 'enter' (a bird approximated by G35 ꜥq, q, legs) with a direct object and no r "
+        "(at line 48 it takes r), spelled as at line 45.")},
  {'w': 329, 'ln': 91,
   'l': "then · the · sea · (was) · calling · to · the · cedar · saying · seize · for-me · of-her",
   'i': "Then the sea called to the cedar, 'Catch hold of her for me!'",
@@ -238,8 +240,8 @@ UNITS = [
   'i': "And the cedar brought a lock of her hair,",
   'n': ("The print has s, t, two strokes and the tress where Moldenke reads shenti 'hair'; the signs give no word, and "
         "šnty is read with him. iw pꜣ ꜥš ḥr in wꜥ nbd 'the cedar brought a lock': nbd 'lock, tress of hair' (n, b, d, "
-        "a sign like '(' not identified and approximated by T10, and the tress approximated by D3), the word of line 20 "
-        "spelled another way; wꜥ as the indefinite article, without n. m šnty·st 'from her hair', the tress again as "
+        "a sign like '(' not identified and approximated by T10, and the tress approximated by D3), here a noun, with the "
+        "letters of the verb nbd 'plait (the hair)' at line 19 and one more sign; wꜥ as the indefinite article, without n. m šnty·st 'from her hair', the tress again as "
         "classifier, with ·st.")},
  {'w': 351, 'ln': 92,
   'l': "then · the · sea · (was) · bringing-it · to · Egypt",
@@ -254,6 +256,6 @@ UNITS = [
         "plural article; rḫtyw 'washermen' (a nest of bird heads approximated by G23 rḫ, t, two strokes, a bird "
         "approximated by G14, the man with a stick, the seated man, strokes). n pr-ꜥꜣ 'of Pharaoh': pr-ꜥꜣ means 'the "
         "Great House' (the column ꜥꜣ printed above the house pr, the house again as classifier, then the seated figure), the palace "
-        "and so the king. ꜥnḫ wḏꜣ snb 'life, prosperity, health!' is the wish written after the king's name, each "
+        "and so the king. ꜥnḫ wḏꜣ snb 'life, prosperity, health!' is the wish written after the king's name or title, each "
         "word cut to one sign: the ankh, the drill U28 for wḏꜣ, and s for snb.")},
 ]

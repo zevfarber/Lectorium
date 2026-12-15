@@ -55,3 +55,44 @@ in spec_a.py / spec_b.py and gen.py re-run; drycheck.py: OK, only the 22 missing
 - w315 biꜣt with N29 approx: settled (approx flagged in the established file).
 - w55 ḫmt: the known entry is only the numeral "three", so no homograph entry is needed; w67 fdw new.
 - New lemmas now: biꜣt, fdw, grḥ, inw, iꜣr, nbw, nš, psd (not psḏ), qni, šsp, ḥꜥṯi.
+
+## Pass 2
+
+Checked afresh: every word of all 36 units against the established signs and Moldenke's 1898 transliteration/English
+(full side-by-side dump), roles/tr against parts 01–06 by script (every group whose sign sequence occurs in a published
+part has the house roles; the 53 groups without a precedent checked by hand), `say` against the published parts by
+script, every line reference in the notes by script against parts 01–06 and the packets (70 references), the grammar
+labels, `l` and `i` in every unit, and renderings against parts 01–06 (dawn formula, wꜥ … wꜥ im·sn, bḫn, ḫꜣꜥ, ꜥ.w.s.).
+gloss.json: every entry and broadening against the text and the grammar; by script every morph lemma not in
+known-lemmas.json has an entry (11), every broadening starts with the known entry whole. Changes in spec_a.py /
+spec_b.py / gloss.json, gen.py re-run; drycheck.py: OK, 0 errors.
+
+### Changes
+- U0 (w5) · l/i/n · minor · bḫn rendered "house"; the house rendering (part 05 ll. 77–78, l and i) is "mansion" · l, i "mansion"; note "'mansion, large house' … the mansion Bata built in the valley".
+- U13 (w144) · i · minor · "dropped it in": ḫꜣꜥ is rendered "threw" in parts 04 ll. 67, 74 and the l here has "throwing" · i "threw it in".
+- U5 (w63–64) · i · minor · "had entered on" stated as certain, while the note and gloss give šsp "enter on" of a year as doubtful · i "had entered on (?)".
+- U26 (w250) · l/i · minor · inw "colour" doubtful in the note but certain in l and i · l "colour(?)", i "every fine colour (?)".
+- U26 (w250) · roles · minor · W24 coded comp:nw, but no earlier sign carries the w (K1 is in): W24 brings the w in · W24 p:nw (N35 stays c:n, Z7 c:w); note "n repeated, the pot nw for the w".
+- U28 (w259) · say · minor · `hemeskui` against the rule and part 03 l. 41 `hemesekui` · `hemesekui`.
+- U30 (w277–279) · n · minor · "the conjunctive with ḥr after it, as at line 71": mtw·k ḥr dit·f stands in line 72 (part 04 packet w312) · "line 72".
+- U30 (w284) · n · style · "no ·f is written" unclear · "im stands alone, with no suffix, 'there'".
+- U28 (w259) · n · style · the alternative "perhaps ·k 'you' was written with w and a seated man that belong as ·i 'my' to psd" garbled (and the sign is the kneeling man) · "perhaps the k is ·k 'you', and the w and the kneeling man are a misplaced ·i 'my' that belongs to psd".
+- U21 (w209) · l · style · l "in" for r, while the note gives 'at its place' · l "at".
+- gloss ḥꜥṯi · minor · "noun m.": the gender is not known for a word read only from the signs · "(noun; …)".
+- gloss inw · minor · "noun m." for a doubtful reading · "(noun; the reading is doubtful)".
+- gloss __broaden__ ꜥn · minor · known entry has the active "give back" only; here the passive sḏm·f reading ꜥn n·i wšbt · added "the verb also with a passive sense, to be given back (… (?))".
+- gloss __broaden__ wꜥ · minor · known entry lacks wꜥ … wꜥ "the one … the other" (U23) · added.
+- gloss __broaden__ wšb · minor · known entry is the verb only; wšbt here a noun, "answer" · added "wšbt also as a noun, an answer".
+- gloss __broaden__ fꜣi · minor · known entry "lift, carry, bear" does not cover fꜣi tw·k m ḥḏ "load you with" (U32) · added "also to load (someone) with".
+
+### Gloss entries checked and left
+- ḥꜥṯi, šsp, fdw, iꜣr, grḥ, nš, qni, psd, nbw, biꜣt: right to the text, doubts marked; no invented forms or citations.
+- Broadenings bḥꜥ (context sense only, reading unknown, as pass 1 asked), nw (third group with the sun, (?)), ḥḏ (silver), ptr (imperative), gnn (noun): right, each starts with the known entry whole.
+- Not broadened, already covered: n 'in' for m (known), ir 'when' for i.irt (known particle), ir 'spend' (known), in 'said' (known), ḫr 'and' / ḫr 'carrying' (known), tw·k object / tw·tw (known), sḫr 'way, manner' (covers "ways"), ḫmt 'three' (known, no homograph needed), wꜥ n + noun with A1 (known indefinite article; "someone").
+
+### Refused / checked and left
+- U16 i "drank up" for ꜥm "swallow": fair English for water; l keeps "swallowing". Left.
+- U3 i "had lain" for the stative sḏr in the nty clause: past narrative; fair. Left.
+- U27 rḫ·tw `rekhtu`: house is mixed (ḫr·tw `khertu`, dm·tw `demetu`); left as the nearer precedent.
+- U28 i.irt as ir "when", U29 ꜥn n·i wšbt, U20 iw·f swri·f, U10 nw "pass the time": all kept doubtful as pass 1 left them; nothing better is supported by the signs.
+- U14, U8, U18, U22–U25, U31–U35: grammar labels, l and i checked; no change.

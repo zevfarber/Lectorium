@@ -187,12 +187,12 @@ GROUPS = {
 
 UNITS = [
  {'w': 0, 'ln': 117, 'p': True,
-  'l': "and-he · (was) · entering · into · the · house · of · his · brother · younger",
-  'i': "And he went into the house of his younger brother,",
+  'l': "and-he · (was) · entering · into · the · mansion · of · his · brother · younger",
+  'i': "And he went into the mansion of his younger brother,",
   'n': ("iw·f ḥr ꜥq r pꜣ bḫn n pꜣy·f sn šri: iw + subject + ḥr + infinitive, the narrative 'and he …'; ·f is Anubis, "
         "who set out for the Valley of the Cedar at line 116. ꜥq r 'enter into' (the cormorant G35 ꜥq, q, legs) as at "
-        "line 113. bḫn 'house, mansion' (b, the sieve ḫ, n, the pot nw, an unsounded w, the house sign) is the word of "
-        "line 77, Bata's house in the valley; Moldenke 'citadel, home, abode'. n 'of', the genitive. Moldenke's page 35 "
+        "line 113. bḫn 'mansion, large house' (b, the sieve ḫ, n, the pot nw, an unsounded w, the house sign) is the word of "
+        "line 77, the mansion Bata built in the valley; Moldenke 'citadel, home, abode'. n 'of', the genitive. Moldenke's page 35 "
         "begins inside pꜣ.")},
  {'w': 10, 'ln': 117,
   'l': "and-he · (was) · finding · his · brother · younger · lying · on · his · bed · and-he · dead",
@@ -240,7 +240,7 @@ UNITS = [
         "taken as 'and he would not find it', 'without finding it' (?).")},
  {'w': 61, 'ln': 120,
   'l': "now · when · had-received-he · the · (one) · of · four · years · and · heart-his · wishing · come · to · Egypt",
-  'i': "And when he had entered on the fourth year, his heart wished to come (back) to Egypt,",
+  'i': "And when he had entered on (?) the fourth year, his heart wished to come (back) to Egypt,",
   'n': ("ḫr ir 'now when' (Aa1, r; reed, r), the ḫr ir of line 71, here of time. šsp·n·f 'he had received': šsp "
         "'receive, take' (the fence-like sign approximated by O42 šsp, p, the man with a stick), of a year 'enter on, "
         "begin'; Moldenke reads shep 'to finish'. The verb and n·f are printed as two groups (no ·f is written on the "
@@ -304,7 +304,7 @@ UNITS = [
         "way of saying 'it is X'. The kernel is Bata's heart.")},
  {'w': 133, 'ln': 123,
   'l': "and-he · (was) · bringing · a · of · bowl · of · water · cool · and-he · (was) · throwing-it · into-it",
-  'i': "He fetched a bowl of cool water and dropped it in,",
+  'i': "He fetched a bowl of cool water and threw it in,",
   'n': ("in 'bring, fetch' (the ring-stand W25 in, n). wꜥ n gꜣy n mw qbḥ 'a bowl of cool water', the words Bata used at "
         "line 72. gꜣy 'bowl, vessel' (the g-sign, ꜣ, two reeds, a small jar approximated by W22): the g is coded W11 "
         "here, the sign of grg and gnn, where line 72 coded the same word's g T28. mw 'water' (the three ripples). qbḥ "

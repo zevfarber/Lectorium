@@ -27,11 +27,11 @@ WORDS = {
     # l. 129
     244: ('wꜥ', 'wa', 'p:wꜥ c:ꜥ d d', 'wꜥ:0..3'),
     246: ('kꜣ', 'ka', 'p:kꜣ d d', 'kꜣ:0..2'),
-    250: ('inw', 'inu', 'p:i p:in c:n c:nw c:w d', 'inw:0..5'),
+    250: ('inw', 'inu', 'p:i p:in c:n p:nw c:w d', 'inw:0..5'),
     255: ('rḫ·tw', 'rekhtu', 'p:r p:ḫ d s:·t s:w', 'rḫ:0..2 ·tw:3..4'),
     257: ('sḫrw', 'sekheru', 'p:s p:ḫ p:r d d', 'sḫr:0..4'),
     # l. 130
-    259: ('ḥms·kwi', 'hemeskui', 'p:ḥm p:z d s:·k s:w s:i', 'ḥms:0..2 ·kwi:3..5'),
+    259: ('ḥms·kwi', 'hemesekui', 'p:ḥm p:z d s:·k s:w s:i', 'ḥms:0..2 ·kwi:3..5'),
     261: ('psd', 'pesed', 'p:p p:z p:d d d d', 'psd:0..5'),
     262: ('i.irt', 'iiret', 'p:i d p:ir c:r p:t', 'ir:0..4'),
     264: ('šw', 'shu', 'p:šw c:w d d', 'šw:0..3'),
@@ -86,7 +86,7 @@ UNITS = [
         "iw·f ḥr sḏm but iw + a sḏm·f (?). 'He' is Bata, who drinks the water his heart lies in, from the bowl Anubis "
         "holds.")},
  {'w': 206, 'ln': 127,
-  'l': "and · heart-his · standing · in · place-its",
+  'l': "and · heart-his · standing · at · place-its",
   'i': "and his heart stood in its place,",
   'n': ("iw ḥꜣty·f ꜥḥꜥ r st·f: iw + noun subject + infinitive (or stative). ꜥḥꜥ 'stand' (the pillar P6 ꜥḥꜥ, ꜥ, legs). "
         "r st·f 'at its place': st 'place' (the seat Q1 st, t, the house) as at line 70, then t, w and ·f, printed as "
@@ -123,8 +123,8 @@ UNITS = [
   'n': ("wn·in (in red; again the underline runs under n, reed and n only) Bꜣtꜣ ḥr ḏd n pꜣy·f sn ꜥꜣ: wn·in + noun "
         "subject + ḥr + infinitive. Bata's speech runs to the end of the part.")},
  {'w': 239, 'ln': 129,
-  'l': "look · I · (shall-be) · becoming · as · one · of · bull · great · and-he · in · colour · every · fine",
-  'i': "'Look, I shall turn into a great bull with every fine colour,",
+  'l': "look · I · (shall-be) · becoming · as · one · of · bull · great · and-he · in · colour(?) · every · fine",
+  'i': "'Look, I shall turn into a great bull with every fine colour (?),",
   'n': ("ptr 'look!' (the group of line 118, with its thin stick), 'see' calling attention, Moldenke's 'behold!'. iw·i "
         "ḥr ḫpr m 'I shall become': iw + subject + ḥr + infinitive, in a plan for the future, where the Third Future "
         "iw·i r ḫpr is expected; ḥr is written for r, as in iw·i ḥr wpt 'I shall be judged' at line 58 (?). wꜥ n kꜣ ꜥꜣ "
@@ -132,7 +132,7 @@ UNITS = [
         "classifier, 'one (being)'; kꜣ 'bull' (the arms D28 kꜣ, the phallus sign approximated by D53, the bull) as at "
         "line 80; ꜥꜣ 'great' (the column O29, roll). iw·f m inw nb nfr 'he being in every fine colour': iw + subject + "
         "adverbial phrase, after an indefinite noun a relative clause, 'that has every fine colour'. inw (reed, the fish "
-        "K1 in, n, the pot nw, w, the tress D3) is Moldenke's ȧnnu 'colour'; the tress (hair, skin) suits the colour of "
+        "K1 in, n repeated, the pot nw for the w, w, the tress D3) is Moldenke's ȧnnu 'colour'; the tress (hair, skin) suits the colour of "
         "a hide. The reading is not sure. nb with its Late Egyptian t; nfr (F35, f, r).")},
  {'w': 253, 'ln': 129,
   'l': "and · not · will-know-one · his · ways",
@@ -150,8 +150,8 @@ UNITS = [
         "(owl, t, w, ·k), the conjunctive carrying on Bata's plan. ḥms·kwi: ḥms 'sit' (N41 ḥm, the bolt, the man on a "
         "chair approximated by A50) is followed by k, w and the kneeling man, the stative ending ·kwi 'I (am) …', "
         "Moldenke's kuȧ 'I, me'. After mtw·k this gives no good sense ('and you shall — I seated'); the sense wants "
-        "'you shall sit on my back', and perhaps ·k 'you' was written with w and a seated man that belong as ·i 'my' "
-        "to psd. Kept as printed, doubtful. ḥr psd 'on (the) back': the word is written with the hand d, not the cobra ḏ of psḏt 'Ennead'. i.irt pꜣ šw ḥr wbn 'when the sun rises': i.irt "
+        "'you shall sit on my back': perhaps the k is ·k 'you', and the w and the kneeling man are a misplaced ·i 'my' "
+        "that belongs to psd. Kept as printed, doubtful. ḥr psd 'on (the) back': the word is written with the hand d, not the cobra ḏ of psḏt 'Ennead'. i.irt pꜣ šw ḥr wbn 'when the sun rises': i.irt "
         "(reed, the man with hand to mouth, eye, r, t), Moldenke's ȧrt 'make, do' with a prothetic ȧ, is taken as ir "
         "'when, if' written with the prothetic reed, like the auxiliary i.ir, and a t, before the First Present pꜣ šw "
         "ḥr wbn 'the sun is rising' (?). pꜣ šw 'the sun' (the feather H6 šw, w, the sun, the seated god) as at line 47; "
@@ -172,8 +172,8 @@ UNITS = [
   'l': "and-you-shall · (be) · taking-me · to · the · (place) · which · one · (is) · there",
   'i': "And you shall take me to where his majesty is,",
   'n': ("The papyrus writes im with the seated king after it; read im 'there'. Moldenke says the classifier is carried "
-        "over from tw·tw, the word before; no ·f is written. mtw·k ḥr iṯꜣ·i 'and you shall take me': the conjunctive "
-        "with ḥr after it, as at line 71; iṯꜣ 'take' with ·i 'me' (the kneeling man), the suffix as object of the "
+        "over from tw·tw, the word before; im stands alone, with no suffix, 'there'. mtw·k ḥr iṯꜣ·i 'and you shall take me': the conjunctive "
+        "with ḥr after it, as at line 72; iṯꜣ 'take' with ·i 'me' (the kneeling man), the suffix as object of the "
         "infinitive. r pꜣ nty tw·tw im 'to the (place) where one is': tw·tw (t, w; t, w; the seated king) is the First "
         "Present with the impersonal ·tw, 'one is', and the king's figure shows that 'one' is the king, as with iw·tw "
         "at lines 94 and 108; Moldenke's tutu 'his majesty is'. English gives 'his majesty'.")},

@@ -3412,3 +3412,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json), all ة for the pronoun ه: P1259L06 and L07 سريرة → سريره; P1259L07 فقصدة → فقصده; P1259L08 and L10 يدة → يده; P1259L09 and L13 هذة → هذه.
 - Kept as printed, read by sense and noted: P1257L19 قلت for قالت (dagger alif); P1258L16 verse لٰكِنَّ مَنَعُ (print's ḍamma kept, read manʿa); P1259L05 واماما run together (wa-ammā mā); رأها/فرأها (dagger alif); P1257L17–18 تكتمين/اكتم للاسرار (li- marking the object); P1259L21 the second cause without anna (loose speech); يبكى, فى with ى.
 - Glossary: 26 shared entries (بِرِسَالَتِي, بِنَا, بِذٰلِكَ, لَكُمْ, قِصَّتِي, الْعَذُولُ, فَأَخَذْتُهَا, وَأَعْطَتْهَا and others) extended with this night's senses, not rewritten. Nothing waits on the owner.
+
+## Transcription PDF 1284–1291 (pp. 1262–1269, 2026-12-15, unattended)
+- Labels 374–376 (P1263L03, P1266L04, P1269L01) are own centred lines, marked h, with the dagger alif in الثلٰثمائة; both passes had missed the dagger on all three, and pass 1 the h on two. Set by hand after checking each on the image. P1263L03 prints فلماكانت with little or no gap; archived spaced, as every earlier label.
+- Several pass agents on pp. 1262–1265 read prose from the 1.3x bands rather than the crops, so the adjudicator also re-read those pages' prose against the crops: fixed فى البرية and فخشى (P1264L04, undotted ى) and اُنْسَ (P1265L15, verse marks), which both passes had wrong. Later waves were told to read every crop.
+- Low confidence: P1266L21 خَالِ (dot printed on the letter; sense wants حال — for the publishing run as a possible misprint); P1269L05 وحياة (final looks like ة; sense wants وحيّاه — likewise); P1264L02 شعرة (ة); P1265L03 على (one speck); P1267L17 انِّي; P1269L14 يَظْهَرُ.
+- Batch ends on PDF 1291 (p. 359); the next batch starts after the placeholder for p. 360, so its first join (1291→1293) is expected not to read as one sentence.
+- Nothing waits on the owner.

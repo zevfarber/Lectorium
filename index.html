@@ -27,6 +27,7 @@
      CC BY 4.0 (Zenodo 10.5281/zenodo.8342382). SantakkuM imitates the monumental script of the
      Hammurabi stele; Santakku the OB cursive. Signs outside them fall back to Noto (Neo-Assyrian). */
   @font-face { font-family: 'Noto Sans Ugaritic'; src: url('fonts/NotoSansUgaritic-Regular.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Noto Sans Cypriot'; src: url('fonts/NotoSansCypriot-Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+10100-1013F, U+10800-1083F; }
   @font-face { font-family: 'Noto Sans Phoenician'; src: url('fonts/NotoSansPhoenician-Regular.woff2') format('woff2'); font-display: swap; }
   @font-face { font-family: 'SantakkuM'; src: url('fonts/SantakkuM.woff') format('woff'); font-display: swap; }
   @font-face { font-family: 'Santakku';  src: url('fonts/Santakku.woff')  format('woff'); font-display: swap; }
@@ -86,7 +87,7 @@
     font-family: Georgia, 'Times New Roman', system-ui, 'Noto Serif', serif; }
   .storyLangLine { color: var(--muted); font-size: .85rem; margin: 1px 0 18px;
     font-family: system-ui, 'Noto Sans', sans-serif; }
-  .storySub .tOrig { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, serif; color: var(--ink); font-size: 1.25rem; }
+  .storySub .tOrig { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, serif; color: var(--ink); font-size: 1.25rem; }
   .storySub .tRead { color: var(--muted); font-style: italic; }
   .storySub .tSep { color: var(--muted); margin: 0 .5em; }
   .storyMeta { color: var(--muted); font-size: .85rem; font-family: system-ui, 'Noto Sans', sans-serif; margin-bottom: 24px; }
@@ -375,7 +376,7 @@
   #pop .pbtns button { font-size: .8rem; padding: 4px 10px; border-radius: 999px; }
   #pop .pclose { position: absolute; top: 6px; right: 10px; border: none; background: none; color: var(--muted); font-size: 1rem; padding: 2px 6px; }
   #pop .pmiss { color: var(--muted); font-style: italic; }
-  #popW { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; }
+  #popW { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; }
   /* vertical stories: the looked-up word shows UPRIGHT in the popup, in its natural shape */
   body.vtext #pop .pw { font-family: 'Noto Sans Mongolian', 'Mongolian Baiti', serif;
     font-size: 1.5rem; font-weight: 400; writing-mode: vertical-lr; max-height: 7em; margin: 0 auto 2px; }
@@ -386,7 +387,7 @@
   /* selected: light fill + brown ring, so role-coloured glyphs (purple determinatives,
      green suffixes) stay legible instead of vanishing on a dark fill (accessibility). */
   .stack.wsel { background: var(--focus-bg); box-shadow: 0 0 0 2px var(--accent); }
-  .gl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; font-size: 1.95rem; line-height: 1.05; }
+  .gl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; font-size: 1.95rem; line-height: 1.05; }
   /* cuneiform signs vary in height (numerals span two registers); relax the tight line-height so tall signs don't collide with the transcription below */
   body[data-script="cuneiform"] .gl, body[data-script="cuneiform"] .qgl { line-height: 1.75; }
   /* Han script: a CJK serif, a shade larger than the Latin body, with room for the pinyin row.
@@ -417,6 +418,19 @@
   body[data-script="tibetan"] .word .stack { padding: 1px 1px; }
   body[data-script="tibetan"] .glyphrow { gap: 0; }
   body[data-script="tibetan"] .stack.punct .gl { opacity: .65; }
+  /* Cypriot syllabary (Idalion tablet, 2026-12-15): signs a little larger; the divider stroke quiet; the
+     syllabary is right-to-left in Unicode, so each word is isolated and laid out left to right as presented */
+  body[data-script="cypriot"] .word { direction: ltr; unicode-bidi: isolate; }
+  body[data-script="cypriot"] .stack .gl { font-size: 1.75rem; }
+  body[data-script="cypriot"] .stack.punct .gl { opacity: .45; }
+  body[data-script="cypriot"] .stack.num .gl { color: #8a5a1c; }
+  body[data-script="cypriot"] .storySub .tOrig, body[data-script="cypriot"] .tOrig { direction: ltr; unicode-bidi: isolate-override; }
+  .cyTable { border-collapse: collapse; margin: 4px 0 10px; }
+  .cyTable th { font: 600 .75rem system-ui, sans-serif; color: var(--muted); padding: 2px 6px; }
+  .cyTable td { text-align: center; padding: 3px 6px; border: 1px solid var(--rule, #ddd); min-width: 46px; }
+  .cyTable td .cg { font-family: 'Noto Sans Cypriot', serif; font-size: 1.7rem; display: block; line-height: 1.1; }
+  .cyTable td .cv { font: .72rem system-ui, sans-serif; color: var(--muted); }
+  .cyTable td.empty { background: rgba(0,0,0,.03); }
   body[data-script="tibetan"] .de.words { gap: 6px 12px; }
   #signModal table.abc.dn.tib td.f, .signModal table.abc.dn.tib td.f { font-family: 'Noto Serif Tibetan', 'Jomolhari', 'Microsoft Himalaya', 'Kailasa', serif; font-size: 1.9rem; line-height: 1.8; }
   body[data-script="tibetan"] .stack.punct .tr { display: block; min-height: 1.15em; white-space: pre; }
@@ -515,7 +529,7 @@
   .quadblock .qh { display: inline-flex; flex-direction: row; align-items: center; gap: 1px; }
   .quadblock .qv { display: inline-flex; flex-direction: column; align-items: center; gap: 0; line-height: .82; }
   .quadblock .stack { padding: 0; }
-  .qgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.7rem; line-height: 1; }
+  .qgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.7rem; line-height: 1; }
   .qv .qgl { font-size: 1.18rem; }
   .qh .qgl { font-size: 1.35rem; }
   .qtr { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .72rem; color: var(--muted); margin-top: 2px; letter-spacing: .02em; }
@@ -536,9 +550,9 @@
   .pdet { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--border); font-size: .93em; }
   .pdet .pdrow { display: block; margin: 2px 0; }
   .pdet .pdg { color: #6b4a9e; }
-  .pdet .pdgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; margin-right: 5px; }
+  .pdet .pdgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; margin-right: 5px; }
   /* sign popup + reference browser */
-  .signGl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.5rem; margin-right: 6px; }
+  .signGl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.5rem; margin-right: 6px; }
   .spTag { display:inline-block; font-size:.58rem; font-weight:600; text-transform:uppercase; letter-spacing:.05em;
            padding:1px 7px; border-radius:10px; margin-left:6px; vertical-align:middle; background:#efe7fb; color:#6b4a9e; }
   .spRow { margin-top: 7px; }
@@ -556,7 +570,7 @@
   .smGroup h4 { margin:0 0 8px; font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); }
   .smGrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; }
   .smCell { display:flex; align-items:center; gap:9px; border:1px solid var(--border); border-radius:9px; padding:7px 9px; }
-  .smCell .cgl { font-family:'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size:1.7rem; line-height:1; }
+  .smCell .cgl { font-family:'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size:1.7rem; line-height:1; }
   .smCell .cbody { font-family:system-ui,'Noto Sans',sans-serif; font-size:.78rem; line-height:1.25; }
   .smCell .cval { font-weight:600; }
   .smCell .cname { color:var(--muted); }
@@ -1479,6 +1493,7 @@ const SIGN_GLOSSARIES = {
  "arabic": {letters:[["\u02bealif","\u0627","\u0101 / \u02be","long \u0101, and the seat for hamza"],["b\u0101\u02be","\u0628","b",""],["t\u0101\u02be","\u062a","t",""],["th\u0101\u02be","\u062b","th","as in think"],["j\u012bm","\u062c","j",""],["\u1e25\u0101\u02be","\u062d","\u1e25","breathy h, from the throat"],["kh\u0101\u02be","\u062e","kh","as in Bach"],["d\u0101l","\u062f","d","never joins to the left"],["dh\u0101l","\u0630","dh","as in this; never joins left"],["r\u0101\u02be","\u0631","r","never joins left"],["z\u0101y","\u0632","z","never joins left"],["s\u012bn","\u0633","s",""],["sh\u012bn","\u0634","sh",""],["\u1e63\u0101d","\u0635","\u1e63","emphatic s"],["\u1e0d\u0101d","\u0636","\u1e0d","emphatic d"],["\u1e6d\u0101\u02be","\u0637","\u1e6d","emphatic t"],["\u1e93\u0101\u02be","\u0638","\u1e93","emphatic dh"],["\u02bfayn","\u0639","\u02bf","a constriction in the throat, not a vowel"],["ghayn","\u063a","gh","like a French r"],["f\u0101\u02be","\u0641","f",""],["q\u0101f","\u0642","q","k made far back"],["k\u0101f","\u0643","k",""],["l\u0101m","\u0644","l",""],["m\u012bm","\u0645","m",""],["n\u016bn","\u0646","n",""],["h\u0101\u02be","\u0647","h",""],["w\u0101w","\u0648","w / \u016b","consonant w, or long \u016b; never joins left"],["y\u0101\u02be","\u064a","y / \u012b","consonant y, or long \u012b"]],marks:[["fat\u1e25a","\u0628\u064e","a","short a, written above"],["kasra","\u0628\u0650","i","short i, written below"],["\u1e0damma","\u0628\u064f","u","short u, written above"],["suk\u016bn","\u0628\u0652","\u2014","this letter carries no vowel"],["shadda","\u0628\u0651","bb","doubles the letter"],["tanw\u012bn","\u0628\u064b \u0628\u064d \u0628\u064c","an / in / un","the indefinite endings"],["madda","\u0622","\u0101","\u02bealif + \u0101 at the start of a word"],["dagger \u02bealif","\u0647\u0670","\u0101","long \u0101 written small (h\u0101dh\u0101)"],["hamza","\u0621","\u02be","the glottal catch; over or under its seat"]],special:[["t\u0101\u02be marb\u016b\u0163a","\u0629","a / at","the feminine ending; -at before a following noun"],["\u02bealif maq\u1e63\u016bra","\u0649","\u0101","final \u0101 written like y\u0101\u02be without dots"],["l\u0101m-\u02bealif","\u0644\u0627","l\u0101","the one ligature you must know"]]},
  "ethiopic": {orders:["ä", "u", "i", "a", "e", "ə", "o"],rows:[{cons:"h",cells:[{g:"ሀ",r:"hä"},{g:"ሁ",r:"hu"},{g:"ሂ",r:"hi"},{g:"ሃ",r:"ha"},{g:"ሄ",r:"he"},{g:"ህ",r:"hə"},{g:"ሆ",r:"ho"}]},{cons:"l",cells:[{g:"ለ",r:"lä"},{g:"ሉ",r:"lu"},{g:"ሊ",r:"li"},{g:"ላ",r:"la"},{g:"ሌ",r:"le"},{g:"ል",r:"lə"},{g:"ሎ",r:"lo"}]},{cons:"ḥ",cells:[{g:"ሐ",r:"ḥä"},{g:"ሑ",r:"ḥu"},{g:"ሒ",r:"ḥi"},{g:"ሓ",r:"ḥa"},{g:"ሔ",r:"ḥe"},{g:"ሕ",r:"ḥə"},{g:"ሖ",r:"ḥo"}]},{cons:"m",cells:[{g:"መ",r:"mä"},{g:"ሙ",r:"mu"},{g:"ሚ",r:"mi"},{g:"ማ",r:"ma"},{g:"ሜ",r:"me"},{g:"ም",r:"mə"},{g:"ሞ",r:"mo"}]},{cons:"ś",cells:[{g:"ሠ",r:"śä"},{g:"ሡ",r:"śu"},{g:"ሢ",r:"śi"},{g:"ሣ",r:"śa"},{g:"ሤ",r:"śe"},{g:"ሥ",r:"śə"},{g:"ሦ",r:"śo"}]},{cons:"r",cells:[{g:"ረ",r:"rä"},{g:"ሩ",r:"ru"},{g:"ሪ",r:"ri"},{g:"ራ",r:"ra"},{g:"ሬ",r:"re"},{g:"ር",r:"rə"},{g:"ሮ",r:"ro"}]},{cons:"s",cells:[{g:"ሰ",r:"sä"},{g:"ሱ",r:"su"},{g:"ሲ",r:"si"},{g:"ሳ",r:"sa"},{g:"ሴ",r:"se"},{g:"ስ",r:"sə"},{g:"ሶ",r:"so"}]},{cons:"q",cells:[{g:"ቀ",r:"qä"},{g:"ቁ",r:"qu"},{g:"ቂ",r:"qi"},{g:"ቃ",r:"qa"},{g:"ቄ",r:"qe"},{g:"ቅ",r:"qə"},{g:"ቆ",r:"qo"}]},{cons:"b",cells:[{g:"በ",r:"bä"},{g:"ቡ",r:"bu"},{g:"ቢ",r:"bi"},{g:"ባ",r:"ba"},{g:"ቤ",r:"be"},{g:"ብ",r:"bə"},{g:"ቦ",r:"bo"}]},{cons:"t",cells:[{g:"ተ",r:"tä"},{g:"ቱ",r:"tu"},{g:"ቲ",r:"ti"},{g:"ታ",r:"ta"},{g:"ቴ",r:"te"},{g:"ት",r:"tə"},{g:"ቶ",r:"to"}]},{cons:"ḫ",cells:[{g:"ኀ",r:"ḫä"},{g:"ኁ",r:"ḫu"},{g:"ኂ",r:"ḫi"},{g:"ኃ",r:"ḫa"},{g:"ኄ",r:"ḫe"},{g:"ኅ",r:"ḫə"},{g:"ኆ",r:"ḫo"}]},{cons:"n",cells:[{g:"ነ",r:"nä"},{g:"ኑ",r:"nu"},{g:"ኒ",r:"ni"},{g:"ና",r:"na"},{g:"ኔ",r:"ne"},{g:"ን",r:"nə"},{g:"ኖ",r:"no"}]},{cons:"ʾ",cells:[{g:"አ",r:"ʾä"},{g:"ኡ",r:"ʾu"},{g:"ኢ",r:"ʾi"},{g:"ኣ",r:"ʾa"},{g:"ኤ",r:"ʾe"},{g:"እ",r:"ʾə"},{g:"ኦ",r:"ʾo"}]},{cons:"k",cells:[{g:"ከ",r:"kä"},{g:"ኩ",r:"ku"},{g:"ኪ",r:"ki"},{g:"ካ",r:"ka"},{g:"ኬ",r:"ke"},{g:"ክ",r:"kə"},{g:"ኮ",r:"ko"}]},{cons:"w",cells:[{g:"ወ",r:"wä"},{g:"ዉ",r:"wu"},{g:"ዊ",r:"wi"},{g:"ዋ",r:"wa"},{g:"ዌ",r:"we"},{g:"ው",r:"wə"},{g:"ዎ",r:"wo"}]},{cons:"ʿ",cells:[{g:"ዐ",r:"ʿä"},{g:"ዑ",r:"ʿu"},{g:"ዒ",r:"ʿi"},{g:"ዓ",r:"ʿa"},{g:"ዔ",r:"ʿe"},{g:"ዕ",r:"ʿə"},{g:"ዖ",r:"ʿo"}]},{cons:"z",cells:[{g:"ዘ",r:"zä"},{g:"ዙ",r:"zu"},{g:"ዚ",r:"zi"},{g:"ዛ",r:"za"},{g:"ዜ",r:"ze"},{g:"ዝ",r:"zə"},{g:"ዞ",r:"zo"}]},{cons:"y",cells:[{g:"የ",r:"yä"},{g:"ዩ",r:"yu"},{g:"ዪ",r:"yi"},{g:"ያ",r:"ya"},{g:"ዬ",r:"ye"},{g:"ይ",r:"yə"},{g:"ዮ",r:"yo"}]},{cons:"d",cells:[{g:"ደ",r:"dä"},{g:"ዱ",r:"du"},{g:"ዲ",r:"di"},{g:"ዳ",r:"da"},{g:"ዴ",r:"de"},{g:"ድ",r:"də"},{g:"ዶ",r:"do"}]},{cons:"g",cells:[{g:"ገ",r:"gä"},{g:"ጉ",r:"gu"},{g:"ጊ",r:"gi"},{g:"ጋ",r:"ga"},{g:"ጌ",r:"ge"},{g:"ግ",r:"gə"},{g:"ጎ",r:"go"}]},{cons:"ṭ",cells:[{g:"ጠ",r:"ṭä"},{g:"ጡ",r:"ṭu"},{g:"ጢ",r:"ṭi"},{g:"ጣ",r:"ṭa"},{g:"ጤ",r:"ṭe"},{g:"ጥ",r:"ṭə"},{g:"ጦ",r:"ṭo"}]},{cons:"ṗ",cells:[{g:"ጰ",r:"ṗä"},{g:"ጱ",r:"ṗu"},{g:"ጲ",r:"ṗi"},{g:"ጳ",r:"ṗa"},{g:"ጴ",r:"ṗe"},{g:"ጵ",r:"ṗə"},{g:"ጶ",r:"ṗo"}]},{cons:"ṣ",cells:[{g:"ጸ",r:"ṣä"},{g:"ጹ",r:"ṣu"},{g:"ጺ",r:"ṣi"},{g:"ጻ",r:"ṣa"},{g:"ጼ",r:"ṣe"},{g:"ጽ",r:"ṣə"},{g:"ጾ",r:"ṣo"}]},{cons:"ṣ́",cells:[{g:"ፀ",r:"ṣ́ä"},{g:"ፁ",r:"ṣ́u"},{g:"ፂ",r:"ṣ́i"},{g:"ፃ",r:"ṣ́a"},{g:"ፄ",r:"ṣ́e"},{g:"ፅ",r:"ṣ́ə"},{g:"ፆ",r:"ṣ́o"}]},{cons:"f",cells:[{g:"ፈ",r:"fä"},{g:"ፉ",r:"fu"},{g:"ፊ",r:"fi"},{g:"ፋ",r:"fa"},{g:"ፌ",r:"fe"},{g:"ፍ",r:"fə"},{g:"ፎ",r:"fo"}]},{cons:"p",cells:[{g:"ፐ",r:"pä"},{g:"ፑ",r:"pu"},{g:"ፒ",r:"pi"},{g:"ፓ",r:"pa"},{g:"ፔ",r:"pe"},{g:"ፕ",r:"pə"},{g:"ፖ",r:"po"}]}]},
  "oldpersian": {"a": {"glyph": "𐎠", "name": "vowel a", "type": "vowel", "sound": "a", "determines": null}, "i": {"glyph": "𐎡", "name": "vowel i", "type": "vowel", "sound": "i", "determines": null}, "u": {"glyph": "𐎢", "name": "vowel u", "type": "vowel", "sound": "u", "determines": null}, "ka": {"glyph": "𐎣", "name": "sign ka", "type": "syllabogram", "sound": "ka", "determines": null, "note": ""}, "ku": {"glyph": "𐎤", "name": "sign ku", "type": "syllabogram", "sound": "ku", "determines": null}, "ga": {"glyph": "𐎥", "name": "sign ga", "type": "syllabogram", "sound": "ga", "determines": null, "note": ""}, "gu": {"glyph": "𐎦", "name": "sign gu", "type": "syllabogram", "sound": "gu", "determines": null}, "xa": {"glyph": "𐎧", "name": "sign xa", "type": "syllabogram", "sound": "xa", "determines": null, "note": "x — as ch in Scottish loch"}, "ca": {"glyph": "𐎨", "name": "sign ca", "type": "syllabogram", "sound": "ca", "determines": null, "note": "c — as ch in church"}, "ja": {"glyph": "𐎩", "name": "sign ja", "type": "syllabogram", "sound": "ja", "determines": null, "note": "j — as in judge"}, "ji": {"glyph": "𐎪", "name": "sign ji", "type": "syllabogram", "sound": "ji", "determines": null}, "ta": {"glyph": "𐎫", "name": "sign ta", "type": "syllabogram", "sound": "ta", "determines": null, "note": ""}, "tu": {"glyph": "𐎬", "name": "sign tu", "type": "syllabogram", "sound": "tu", "determines": null}, "da": {"glyph": "𐎭", "name": "sign da", "type": "syllabogram", "sound": "da", "determines": null, "note": ""}, "di": {"glyph": "𐎮", "name": "sign di", "type": "syllabogram", "sound": "di", "determines": null}, "du": {"glyph": "𐎯", "name": "sign du", "type": "syllabogram", "sound": "du", "determines": null}, "θa": {"glyph": "𐎰", "name": "sign θa", "type": "syllabogram", "sound": "θa", "determines": null, "note": "θ — as th in thin"}, "pa": {"glyph": "𐎱", "name": "sign pa", "type": "syllabogram", "sound": "pa", "determines": null, "note": ""}, "ba": {"glyph": "𐎲", "name": "sign ba", "type": "syllabogram", "sound": "ba", "determines": null, "note": ""}, "fa": {"glyph": "𐎳", "name": "sign fa", "type": "syllabogram", "sound": "fa", "determines": null, "note": "f"}, "na": {"glyph": "𐎴", "name": "sign na", "type": "syllabogram", "sound": "na", "determines": null, "note": ""}, "nu": {"glyph": "𐎵", "name": "sign nu", "type": "syllabogram", "sound": "nu", "determines": null}, "ma": {"glyph": "𐎶", "name": "sign ma", "type": "syllabogram", "sound": "ma", "determines": null, "note": ""}, "mi": {"glyph": "𐎷", "name": "sign mi", "type": "syllabogram", "sound": "mi", "determines": null}, "mu": {"glyph": "𐎸", "name": "sign mu", "type": "syllabogram", "sound": "mu", "determines": null}, "ya": {"glyph": "𐎹", "name": "sign ya", "type": "syllabogram", "sound": "ya", "determines": null, "note": "y — as in yes"}, "va": {"glyph": "𐎺", "name": "sign va", "type": "syllabogram", "sound": "va", "determines": null, "note": "v — probably like w"}, "vi": {"glyph": "𐎻", "name": "sign vi", "type": "syllabogram", "sound": "vi", "determines": null}, "ra": {"glyph": "𐎼", "name": "sign ra", "type": "syllabogram", "sound": "ra", "determines": null, "note": ""}, "ru": {"glyph": "𐎽", "name": "sign ru", "type": "syllabogram", "sound": "ru", "determines": null}, "la": {"glyph": "𐎾", "name": "sign la", "type": "syllabogram", "sound": "la", "determines": null, "note": "l — only in foreign names"}, "sa": {"glyph": "𐎿", "name": "sign sa", "type": "syllabogram", "sound": "sa", "determines": null, "note": ""}, "za": {"glyph": "𐏀", "name": "sign za", "type": "syllabogram", "sound": "za", "determines": null, "note": ""}, "ša": {"glyph": "𐏁", "name": "sign ša", "type": "syllabogram", "sound": "ša", "determines": null, "note": "š — as sh in ship"}, "ça": {"glyph": "𐏂", "name": "sign ça", "type": "syllabogram", "sound": "ça", "determines": null, "note": "ç — a sound of its own, read like θr (King and Thompson read it tr; it answers to θr in Avestan)"}, "ha": {"glyph": "𐏃", "name": "sign ha", "type": "syllabogram", "sound": "ha", "determines": null, "note": "h"}, "N1": {"glyph": "𐏑", "name": "number 1", "type": "numeral", "sound": "1", "determines": null}, "N2": {"glyph": "𐏒", "name": "number 2", "type": "numeral", "sound": "2", "determines": null}, "N10": {"glyph": "𐏓", "name": "number 10", "type": "numeral", "sound": "10", "determines": null}, "N20": {"glyph": "𐏔", "name": "number 20", "type": "numeral", "sound": "20", "determines": null}, "N100": {"glyph": "𐏕", "name": "number 100", "type": "numeral", "sound": "100", "determines": null}, "DIV": {"glyph": "𐏐", "name": "word divider", "type": "marker", "sound": null, "determines": "word boundary", "note": "A single slanting wedge written after every word. Unpronounced."}, "LACUNA": {"glyph": "[ ]", "name": "damaged", "type": "marker", "sound": null, "determines": "lost signs", "note": "The rock is broken here and the edition does not restore the signs."}, "_rows": [["k", "ka", null, "ku"], ["g", "ga", null, "gu"], ["x", "xa", null, null], ["c", "ca", null, null], ["j", "ja", "ji", null], ["t", "ta", null, "tu"], ["d", "da", "di", "du"], ["θ", "θa", null, null], ["p", "pa", null, null], ["b", "ba", null, null], ["f", "fa", null, null], ["n", "na", null, "nu"], ["m", "ma", "mi", "mu"], ["y", "ya", null, null], ["v", "va", "vi", null], ["r", "ra", null, "ru"], ["l", "la", null, null], ["s", "sa", null, null], ["z", "za", null, null], ["š", "ša", null, null], ["ç", "ça", null, null], ["h", "ha", null, null]]},
+ "cypriot": {"A": {"glyph": "𐠀", "name": "the a sign", "type": "syllabogram", "sound": "a", "determines": null}, "E": {"glyph": "𐠁", "name": "the e sign", "type": "syllabogram", "sound": "e", "determines": null}, "I": {"glyph": "𐠂", "name": "the i sign", "type": "syllabogram", "sound": "i", "determines": null}, "O": {"glyph": "𐠃", "name": "the o sign", "type": "syllabogram", "sound": "o", "determines": null}, "U": {"glyph": "𐠄", "name": "the u sign", "type": "syllabogram", "sound": "u", "determines": null}, "JA": {"glyph": "𐠅", "name": "the ja sign", "type": "syllabogram", "sound": "ja", "determines": null}, "JO": {"glyph": "𐠈", "name": "the jo sign", "type": "syllabogram", "sound": "jo", "determines": null}, "KA": {"glyph": "𐠊", "name": "the ka sign", "type": "syllabogram", "sound": "ka", "determines": null}, "KE": {"glyph": "𐠋", "name": "the ke sign", "type": "syllabogram", "sound": "ke", "determines": null}, "KI": {"glyph": "𐠌", "name": "the ki sign", "type": "syllabogram", "sound": "ki", "determines": null}, "KO": {"glyph": "𐠍", "name": "the ko sign", "type": "syllabogram", "sound": "ko", "determines": null}, "KU": {"glyph": "𐠎", "name": "the ku sign", "type": "syllabogram", "sound": "ku", "determines": null}, "LA": {"glyph": "𐠏", "name": "the la sign", "type": "syllabogram", "sound": "la", "determines": null}, "LE": {"glyph": "𐠐", "name": "the le sign", "type": "syllabogram", "sound": "le", "determines": null}, "LI": {"glyph": "𐠑", "name": "the li sign", "type": "syllabogram", "sound": "li", "determines": null}, "LO": {"glyph": "𐠒", "name": "the lo sign", "type": "syllabogram", "sound": "lo", "determines": null}, "LU": {"glyph": "𐠓", "name": "the lu sign", "type": "syllabogram", "sound": "lu", "determines": null}, "MA": {"glyph": "𐠔", "name": "the ma sign", "type": "syllabogram", "sound": "ma", "determines": null}, "ME": {"glyph": "𐠕", "name": "the me sign", "type": "syllabogram", "sound": "me", "determines": null}, "MI": {"glyph": "𐠖", "name": "the mi sign", "type": "syllabogram", "sound": "mi", "determines": null}, "MO": {"glyph": "𐠗", "name": "the mo sign", "type": "syllabogram", "sound": "mo", "determines": null}, "MU": {"glyph": "𐠘", "name": "the mu sign", "type": "syllabogram", "sound": "mu", "determines": null}, "NA": {"glyph": "𐠙", "name": "the na sign", "type": "syllabogram", "sound": "na", "determines": null}, "NE": {"glyph": "𐠚", "name": "the ne sign", "type": "syllabogram", "sound": "ne", "determines": null}, "NI": {"glyph": "𐠛", "name": "the ni sign", "type": "syllabogram", "sound": "ni", "determines": null}, "NO": {"glyph": "𐠜", "name": "the no sign", "type": "syllabogram", "sound": "no", "determines": null}, "NU": {"glyph": "𐠝", "name": "the nu sign", "type": "syllabogram", "sound": "nu", "determines": null}, "PA": {"glyph": "𐠞", "name": "the pa sign", "type": "syllabogram", "sound": "pa", "determines": null}, "PE": {"glyph": "𐠟", "name": "the pe sign", "type": "syllabogram", "sound": "pe", "determines": null}, "PI": {"glyph": "𐠠", "name": "the pi sign", "type": "syllabogram", "sound": "pi", "determines": null}, "PO": {"glyph": "𐠡", "name": "the po sign", "type": "syllabogram", "sound": "po", "determines": null}, "PU": {"glyph": "𐠢", "name": "the pu sign", "type": "syllabogram", "sound": "pu", "determines": null}, "RA": {"glyph": "𐠣", "name": "the ra sign", "type": "syllabogram", "sound": "ra", "determines": null}, "RE": {"glyph": "𐠤", "name": "the re sign", "type": "syllabogram", "sound": "re", "determines": null}, "RI": {"glyph": "𐠥", "name": "the ri sign", "type": "syllabogram", "sound": "ri", "determines": null}, "RO": {"glyph": "𐠦", "name": "the ro sign", "type": "syllabogram", "sound": "ro", "determines": null}, "RU": {"glyph": "𐠧", "name": "the ru sign", "type": "syllabogram", "sound": "ru", "determines": null}, "SA": {"glyph": "𐠨", "name": "the sa sign", "type": "syllabogram", "sound": "sa", "determines": null}, "SE": {"glyph": "𐠩", "name": "the se sign", "type": "syllabogram", "sound": "se", "determines": null}, "SI": {"glyph": "𐠪", "name": "the si sign", "type": "syllabogram", "sound": "si", "determines": null}, "SO": {"glyph": "𐠫", "name": "the so sign", "type": "syllabogram", "sound": "so", "determines": null}, "SU": {"glyph": "𐠬", "name": "the su sign", "type": "syllabogram", "sound": "su", "determines": null}, "TA": {"glyph": "𐠭", "name": "the ta sign", "type": "syllabogram", "sound": "ta", "determines": null}, "TE": {"glyph": "𐠮", "name": "the te sign", "type": "syllabogram", "sound": "te", "determines": null}, "TI": {"glyph": "𐠯", "name": "the ti sign", "type": "syllabogram", "sound": "ti", "determines": null}, "TO": {"glyph": "𐠰", "name": "the to sign", "type": "syllabogram", "sound": "to", "determines": null}, "TU": {"glyph": "𐠱", "name": "the tu sign", "type": "syllabogram", "sound": "tu", "determines": null}, "WA": {"glyph": "𐠲", "name": "the wa sign", "type": "syllabogram", "sound": "wa", "determines": null}, "WE": {"glyph": "𐠳", "name": "the we sign", "type": "syllabogram", "sound": "we", "determines": null}, "WI": {"glyph": "𐠴", "name": "the wi sign", "type": "syllabogram", "sound": "wi", "determines": null}, "WO": {"glyph": "𐠵", "name": "the wo sign", "type": "syllabogram", "sound": "wo", "determines": null}, "XA": {"glyph": "𐠷", "name": "the xa sign", "type": "syllabogram", "sound": "xa", "determines": null}, "XE": {"glyph": "𐠸", "name": "the xe sign", "type": "syllabogram", "sound": "xe", "determines": null}, "ZA": {"glyph": "𐠼", "name": "the za sign", "type": "syllabogram", "sound": "za", "determines": null}, "ZO": {"glyph": "𐠿", "name": "the zo sign", "type": "syllabogram", "sound": "zo", "determines": null}, "N1": {"glyph": "𐄇", "name": "one stroke", "type": "numeral", "sound": "1", "determines": null}, "N2": {"glyph": "𐄈", "name": "two strokes", "type": "numeral", "sound": "2", "determines": null}, "N4": {"glyph": "𐄊", "name": "four strokes", "type": "numeral", "sound": "4", "determines": null}, "DIV": {"glyph": "𐄀", "name": "word divider", "type": "marker", "sound": null, "determines": "a short upright stroke between words; often left out after the article and in close groups of words"}},
  "ugaritic": {
  "ALPA": {
   "glyph": "𐎀",
@@ -6254,6 +6269,12 @@ function showWordPop(wordEl){
     $('popW').innerHTML = sgn + '</div>'
       + '<div class="pwRow"><span class="pwk">signs</span><span class="pwv">' + escapeHtml(w.reading || '') + '</span></div>'
       + (w.say ? '<div class="pwRow say"><span class="pwk">read</span><span class="pwv">' + escapeHtml(w.say) + '</span></div>' : '');
+  } else if (story.script === 'cypriot') {
+    // the Greek word; the syllables the signs spell; how it is said in plain letters
+    $('popW').innerHTML = '<span class="pwHead">' + escapeHtml(w.gr || w.say || '') + '</span>'
+      + '<div class="pwRow"><span class="pwk">signs</span><span class="pwv">' + escapeHtml(w.reading || '') + '</span></div>'
+      + (w.num !== undefined ? '<div class="pwRow"><span class="pwk">number</span><span class="pwv">' + escapeHtml(String(w.num)) + '</span></div>' : '')
+      + ((w.rom || w.say) ? '<div class="pwRow say"><span class="pwk">said</span><span class="pwv">' + escapeHtml(w.num !== undefined ? (w.say + ' · ' + (w.rom || '')) : (w.rom || w.say)) + '</span></div>' : '');
   } else if (story.script === 'tibetan') {
     // the word in its own script, then its letters (Wylie) and how it is said
     $('popW').innerHTML = '<span class="pwTib">' + escapeHtml((w.glyphs || []).filter(x => (x.role || '') !== 'punct').map(x => x.s || '').join('').replace(/\u0F0B$/, '')) + '</span>'
@@ -6493,6 +6514,16 @@ function openSigns(){
     $('signModal').classList.add('open');
     return;
   }
+  if (story.script === 'cypriot') {
+    $('smTitle').textContent = 'The Cypriot syllabary';
+    $('smSub').innerHTML = 'Every sign is a whole syllable: a vowel alone, or a consonant + vowel. One sign serves for '
+      + '<b>p, b, ph</b>; one for <b>t, d, th</b>; one for <b>k, g, kh</b>. A consonant at the end of a word or before another '
+      + 'consonant is written with a silent vowel (πτόλιν = po-to-li-ne), and n before a consonant is left out. '
+      + 'Signs in this text are dark; the rest of the syllabary is faded.';
+    $('smBody').innerHTML = renderCypriotSigns(sg);
+    $('signModal').classList.add('open');
+    return;
+  }
   if (story.script === 'cuneiform' && /^Hittite/.test(story.language || '')) {
     $('smTitle').textContent = 'The Hittite signs in this text';
     $('smSub').innerHTML = 'Hittite scribes wrote with Babylonian cuneiform. Most signs are <b>syllables</b>; some are '
@@ -6532,6 +6563,34 @@ function openSigns(){
   $('signModal').classList.add('open');
 }
 function closeSigns(){ $('signModal').classList.remove('open'); }
+
+/* Cypriot syllabary (2026-12-15): the full grid of consonant rows x vowel columns, signs used in the open text
+   dark, the rest faded; then the numerals and the word divider. */
+function renderCypriotSigns(sg){
+  const used = new Set();
+  story.sentences.forEach(s => (s.words || []).forEach(w => (w.glyphs || []).forEach(g => used.add(g.sign))));
+  const V = ['a', 'e', 'i', 'o', 'u'];
+  const rows = [['', 'vowels'], ['j', 'j (y)'], ['k', 'k g kh'], ['l', 'l'], ['m', 'm'], ['n', 'n'], ['p', 'p b ph'],
+                ['r', 'r'], ['s', 's'], ['t', 't d th'], ['w', 'w (ϝ)'], ['x', 'x (ks)'], ['z', 'z']];
+  let h = '<div class="smGroup"><h4>The syllabary</h4><table class="cyTable"><tr><th></th>' + V.map(v => '<th>' + v + '</th>').join('') + '</tr>';
+  rows.forEach(([c, label]) => {
+    h += '<tr><th>' + escapeHtml(label) + '</th>';
+    V.forEach(v => {
+      const k = (c + v).toUpperCase(), e = sg[k];
+      if (!e) { h += '<td class="empty"></td>'; return; }
+      const on = used.has(k);
+      h += '<td' + (on ? '' : ' style="opacity:.35"') + ' title="' + escapeHtml(e.name) + (on ? ' — in this text' : '') + '"><span class="cg">'
+         + escapeHtml(e.glyph) + '</span><span class="cv">' + escapeHtml(c + v) + '</span></td>';
+    });
+    h += '</tr>';
+  });
+  h += '</table></div>';
+  h += '<div class="smGroup"><h4>Numbers and the divider</h4><div class="smGrid">';
+  ['N1', 'N2', 'N4', 'DIV'].forEach(k => { const e = sg[k]; if (!e) return;
+    h += '<div class="smCell' + (k === 'DIV' ? ' cdet' : '') + '"><span class="cgl">' + escapeHtml(e.glyph) + '</span><span class="cbody"><span class="cval">'
+       + escapeHtml(e.sound || e.determines || '') + '</span><br><span class="cname">' + escapeHtml(e.name) + '</span></span></div>'; });
+  return h + '</div></div>';
+}
 
 /* Hittite sign list (2026-12-08): built from the open text itself, so it lists exactly the signs the reader meets,
    grouped by how each is used here, with every value it takes in this text. */
@@ -8290,7 +8349,7 @@ function progressText(p){
 }
 /* Library shelf (owner, 2026-12-09): every Akkadian text sits on one "Akkadian" shelf; the dialect
    stays in the text's own language line, e.g. "Akkadian (Standard Babylonian) · Enuma Elish". */
-function shelfOf(lang){ return /^Akkadian\b/.test(lang || '') ? 'Akkadian' : (lang || 'Other'); }
+function shelfOf(lang){ return /^Akkadian\b/.test(lang || '') ? 'Akkadian' : /Cypriot Greek$/.test(lang || '') ? 'Ancient Greek' : (lang || 'Other'); }
 function workKeyOf(m){ return (m.language || 'Other') + '|' + (m.work || m.title || ''); }
 
 /* Build WORKS from MANIFEST and fill the work dropdown (grouped by language).
@@ -8592,6 +8651,9 @@ function loadStory(s){
       ? '<button data-sp="sch" title="Scholarly sign labels — logograms shown by their citation names (CAPUT)">signs</button>'
         + '<button data-sp="val" title="Sounded signs — each logogram shows its value in the language (ziti); signs whose reading is unknown keep their labels">sounds</button>'
         + '<button data-sp="read" title="Readable words — the interpreted word beneath each written word (Azzattiwadas)">words</button>'
+      : story.script === 'cypriot'
+      ? '<button data-sp="sch" title="Syllables — the sound of each sign as written (pa-si-le-u-se)">pa-si-le-u-se</button>'
+        + '<button data-sp="read" title="Greek — the signs read as Greek words, in Greek letters; letters in brackets are not written on the bronze (βασιλεύς)">βασιλεύς</button>'
       : (story.script === 'oldpersian'
           ? '<button data-sp="sch" title="Sign by sign — what each sign stands for, as the rock writes it (a-da-ma)">a-da-ma</button>'
             + '<button data-sp="read" title="As read — the word as it is read, with the vowels and nasals the script leaves out filled in (adam)">adam</button>'

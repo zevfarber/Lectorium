@@ -155,7 +155,7 @@ UNITS = [
         "Egyptian bn (the house writes nn as printed), here before a noun, 'there is not'; the reed of iw is restored "
         "by Moldenke. wꜥ 'one, anyone' (the harpoon wꜥ, ꜥ, stroke); ḥnꜥ·f 'with him' (V28 ḥ, n, ꜥ, ·f).")},
  {'w': 20, 'ln': 76,
-  'l': "and · spent-the-day-he · hunting · cattle · of · desert",
+  'l': "and · spent-the-day-he · hunting · game · of · desert",
   'i': "He would spend the day hunting the game of the desert,",
   'n': ("The papyrus writes bḥw; read bḥs 'hunt', as Moldenke does (he calls beḥu a mistake of the scribe). The w-coil "
         "keeps its sound in the signs. iw wrš·f bḥs: wrš 'spend the day (doing something)' (a swallow-like bird "
@@ -167,15 +167,15 @@ UNITS = [
         "'country'.")},
  {'w': 26, 'ln': 76,
   'l': "came-he · to · lie-down · under · the · cedar · which · heart-his · (was) · on · top · of · its · flower · in · evening",
-  'i': "and he would come to spend the night under the cedar, on the top of whose flower his heart was, in the evening.",
+  'i': "and in the evening he would come to lie down under the cedar on the top of whose flower his heart was.",
   'n': ("iwt·f r sḏrt 'he came to lie down': iwt 'come', the walking legs read iw, w, t and the legs again, with ·f. "
         "The form is not sure: a sḏm·f of iwi written with its t, or the infinitive with the suffix as subject; the "
         "sense, 'he came', is clear. r sḏrt 'to lie down, spend the night' (s, the bundle ḏr with r, the bed "
         "approximated by A55, t, and a man with a stick approximated by A24). ẖr pꜣ ꜥš 'under the cedar': T28 ẖr with "
-        "r and strokes, as at line 50; Moldenke here glosses it 'at'. pꜣ ꜥš nty ḥꜣty·f ḥr ḏꜣḏꜣ n tꜣy·f ḥrrt "
+        "r and strokes, as at line 50; Moldenke here glosses it 'at'. pꜣ ꜥš nty ḥꜣty·f ḥr ḏꜣḏꜣ n tꜣy·f ḥrr "
         "'the cedar which his heart (was) on the top of its flower': nty + a clause with no verb, and tꜣy·f takes up "
         "the cedar, so 'on the top of whose flower his heart was'. ḥꜣty·f 'his heart' (the lion's forepart ḥꜣt, t, "
-        "the ending -y, the jar) is Bata's; ḏꜣḏꜣ 'head, top' and ḥrrt 'flower' as at line 71 (the stroke of ḥr is "
+        "the ending -y, the jar) is Bata's; ḏꜣḏꜣ 'head, top' and ḥrr 'flower' (for ḥrrt) as at line 71 (the stroke of ḥr is "
         "restored). This is the hiding-place Bata told Anubis of at line 71. m rwhꜣ 'in the evening' (r, w, h, ꜣ, the "
         "sky with the sun) closes the sentence.")},
  {'w': 41, 'ln': 76, 'p': True,
@@ -184,7 +184,7 @@ UNITS = [
   'n': OPEN_NOTE + " This time m-ḫt is printed without the legs, and papyrus page 9 has begun."},
  {'w': 48, 'ln': 77,
   'l': "then-he · (was) · building · for-him · a · mansion · in · hand-his · (in) · the · valley · the · cedar",
-  'i': "he built himself a house with his own hands in the Valley of the Cedar,",
+  'i': "he built himself a mansion with his own hand in the Valley of the Cedar,",
   'n': ("wn·in·f ḥr qd (in red) 'then he built': wn·in + ḥr + infinitive, the narrative 'then'. qd 'build' is the man "
         "building a wall, written as a word-sign, with a standing man holding a stick (approximated by A24) as a second "
         "classifier. n·f 'for himself', the reflexive dative. wꜥ bḫn 'a mansion': wꜥ as the indefinite article; bḫn "
@@ -199,7 +199,7 @@ UNITS = [
         "'good' (the heart-and-windpipe sign nfr with f and r). n ꜣb grg n·f pr: n 'because of', here before an "
         "infinitive; ꜣb 'wish, desire' (the chisel U23 ꜣb with b, an unsounded w, the man with hand to mouth). grg "
         "'found, establish' is the same spelling as grg 'lie' at line 62 (g, r, the pick U17 grg, roll, the man with "
-        "an axe approximated by A24), here the second word of that spelling; Moldenke reads ger 'be possessed of'. "
+        "an axe approximated by A24), here a different word; Moldenke reads ger 'be possessed of'. "
         "grg pr 'to found a house' is to set up a household, a home with a wife in it, which is what follows.")},
  {'w': 71, 'ln': 78,
   'l': "going-out · it-is · did-he · from · his · mansion · and-he · (was) · meeting · the · Ennead",
@@ -219,7 +219,7 @@ UNITS = [
         "line 60; ḏr·f 'its entirety' (the bundle ḏr, r, ·f), 'all of it'.")},
  {'w': 92, 'ln': 79,
   'l': "then · the · Ennead · (was) · speaking · by(?) · one · of-them · (was) · speaking · to-him",
-  'i': "Then the Ennead spoke, one of them speaking to him (for the rest):",
+  'i': "Then the Ennead spoke through (?) one of them, who said to him,",
   'n': ("wn·in tꜣ psḏt ḥr ḏd (in red) 'then the Ennead spoke'. What follows is not sure: n wꜥ im·sn ḥr ḏd n·f. "
         "Moldenke reads n 'to', which gives 'spoke to one of them', but the speech that follows is addressed to Bata. "
         "n is taken here as 'by, through' (n for m, as at line 74), 'through one of them, (who was) saying to him', "
@@ -234,7 +234,7 @@ UNITS = [
         "in (reed, n) opens a question; Moldenke reads it 'but'. iw·k dy 'you (are) here': dy 'here' (hand, two "
         "strokes, a small sign approximated by U38), as at line 58. wꜥ·ṯi 'being alone': wꜥ (harpoon, ꜥ, stroke, the "
         "sparrow) with the stative ending ·ṯi written with the rope ṯ and a reed, as sḫm·ṯi at line 38; the ending of "
-        "the 2nd person, 'you being alone'. Moldenke takes it as feminine, Bata calling himself a woman as at line 87.")},
+        "the 2nd person, 'you being alone'. Moldenke takes it as feminine (his uât̲h̲â); the same ending serves the 3rd person feminine, but here the gods are speaking to Bata.")},
  {'w': 113, 'ln': 80,
   'l': "having · left-you · town-your · at · front · of · the · wife · of · Anubis · your · brother · elder",
   'i': "having left your town because of the wife of Anubis your elder brother?",
@@ -257,8 +257,8 @@ UNITS = [
         "legs; at line 72 'again'), without ḥr. n·f 'to him' is Anubis. wšbt 'answer' (w, š, b, t, crossed strokes, "
         "the man with hand to mouth), Moldenke's 'declare', is the word of line 72. thꜣw nb r·k 'every wrong against "
         "you': thꜣ 'transgress, do wrong' (t, h, ꜣ, a bent leg approximated by D56, legs, strokes) as a plural noun; "
-        "nb with a t, the Late Egyptian habit; r·k 'against you' (r, ·k). Taken as: by his words at the water (lines "
-        "61–66) Bata answered Anubis for every wrong done to him, and Anubis has now killed his wife. A dashed verse "
+        "nb with a t, the Late Egyptian habit; r·k 'against you' (r, ·k). Taken as: Bata's words at the water (lines "
+        "61–66) answered every wrong done to him, and Anubis, moved by them, has now killed the wife who wronged him; at line 72 Bata foretold that the wrong done to him would be answered. A dashed verse "
         "point follows wšbt. The gods' words end here.")},
  {'w': 137, 'ln': 81,
   'l': "and · hearts-their · distressed(?) · for-him · to · excellence · twice",

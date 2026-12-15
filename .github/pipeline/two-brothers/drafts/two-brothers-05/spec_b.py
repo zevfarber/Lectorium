@@ -47,7 +47,7 @@ WORDS = {
     315: ('m-sꜣ·st', 'em-saset', 'p:m l:sꜣ d s:·s s:t', 'm-sꜣ:0..2 ·st:3..4'),
     318: ('fꜣi', 'fai', 'p:f p:ꜣ d', 'fꜣi:0..2'),
     321: ('sḫsḫ', 'sekhsekh', 'p:s p:ḫ p:s p:ḫ d d d', 'sḫsḫ:0..6'),
-    323: ('ḥꜣt·f', 'hatef', 'p:ḥꜣt c:t d p:t d s:·f', 'ḥꜣt:0..4 ·f:5'),
+    323: ('ḥꜣt·f', 'hatef', 'p:ḥꜣt c:t d c:t d s:·f', 'ḥꜣt:0..4 ·f:5'),
     326: ('ꜥq', 'aq', 'p:ꜥq c:q d', 'ꜥq:0..2'),
     # l. 92
     333: ('ꜥš', 'ash', 'p:ꜥ p:š d d', 'ꜥš:0..3'),
@@ -80,7 +80,7 @@ GROUPS = {
 UNITS = [
  {'w': 182, 'ln': 84,
   'l': "and · god · every · in-her",
-  'i': "and (something of) every god was in her.",
+  'i': "and every god was in her.",
   'n': ("iw nṯr nb im·st 'every god (being) in her': iw + noun subject + an adverbial phrase, a First Present made "
         "into a circumstance. nṯr 'god' (the flag-pole R8 as word-sign, with the seated god); nb 'every', with its "
         "Late Egyptian t. Moldenke takes nṯr nbt as one entry, 'godhead, divine essence'. im·st 'in her' (reed and "
@@ -96,14 +96,14 @@ UNITS = [
         "iit without r.")},
  {'w': 193, 'ln': 84,
   'l': "and-they · (were) · saying · mouth · one",
-  'i': "and they said with one voice,",
+  'i': "and they said with one mouth,",
   'n': ("iw·sn ḥr ḏd rꜣ wꜥ 'they said (with) one mouth': rꜣ 'mouth' (mouth, a stroke, w, two strokes), spelled as "
         "at line 66; Moldenke reads it ruui, a dual 'mouths'. wꜥ 'one' begins line 85. All seven speak together.")},
  {'w': 198, 'ln': 85,
   'l': "(will)-do · she · dying · by(?) · killing(?)",
   'i': "'She will die a violent death (?).'",
   'n': ("The construction is not sure. i.irt (reed, the man with hand to mouth, eye, r, t) is the Late Egyptian "
-        "auxiliary iri 'do', written as at line 3 (part 01), which puts its subject before an infinitive; st 'she' "
+        "auxiliary iri 'do', written as at line 3 (part 01): i.ir + subject + verb is the Late Egyptian second tense, which puts the weight of the sentence on the adverbial phrase that follows, here r mr; st 'she' "
         "(s, t) is the subject, and mwt 'die' (the owl drawn without a face, approximated, and the man with an axe, as "
         "at line 43) the infinitive: 'she will die'. r mr is Moldenke's 'by killing': a vulture approximated by G14, "
         "read m with him, r, then the knife and the arm with a stick as classifiers. The reading mr is doubtful; the "
@@ -119,7 +119,7 @@ UNITS = [
   'n': ("iw·st ḥms m pꜣy·f pr: iw + ·st + the stative of ḥms 'sit, dwell', with both the man on a chair and the "
         "seated woman as classifiers (Moldenke notes the doubled classifier).")},
  {'w': 214, 'ln': 85,
-  'l': "while · spent-the-day-he · (in) · hunting · cattle · of · desert · (in) · bringing · placing · before-her",
+  'l': "while · spent-the-day-he · (in) · hunting · game · of · desert · (in) · bringing · placing · before-her",
   'i': "while he spent the day hunting the game of the desert, bringing it and setting it down before her.",
   'n': ("iw wrš·f ḥr bḥs iꜣwt n ḫꜣst as at line 76, this time with ḥr and with bḥs spelled right (b, ḥ, s, knife, "
         "arm); wrš is written without the w. A dashed verse point follows iꜣwt. ḥr in wꜣḥ m-bꜣḥ·st 'bringing (and) "
@@ -144,8 +144,8 @@ UNITS = [
         "duckling G47 ṯꜣ, ꜣ, a sign approximated by D40) with ·t 'you' (feminine), written with the seated woman.")},
  {'w': 237, 'ln': 87,
   'l': "for · not · I · able-I · rescue-you · from-it",
-  'i': "for I could not rescue you from it,",
-  'n': ("ḫr nn iw·i rḫ·i nḥm·t m-di·f: nn stands for bn, negating a future: 'I shall not be able …'. rḫ 'know, be "
+  'i': "for I shall not be able to rescue you from it,",
+  'n': ("ḫr nn iw·i rḫ·i nḥm·t m-di·f: nn stands for bn: bn iw·i (r) + infinitive is the negative of the Third Future iw·f r sḏm, here without the r: 'I shall not be able …'. rḫ 'know, be "
         "able' (r, ḫ, an upright roll) is written with the suffix ·i again; it is read 'able-I' with Moldenke and "
         "is not fully explained. nḥm 'rescue, save' (n, the well N41 ḥm, m, an unsounded w, roll, the man with a "
         "stick approximated by A24) with ·t 'you', the seated woman. m-di·f 'from it' (owl, the giving hand, ·f), "
@@ -154,14 +154,14 @@ UNITS = [
   'l': "because · I · woman · like · form-your",
   'i': "because I am a woman like you.",
   'n': ("pꜣ wn 'because' (two groups, as at line 70). tw·i st-ḥmt mi qd·t 'I (am) a woman like you': tw·i 'I' "
-        "(t, w, the seated man), the First Present with a noun after it. st-ḥmt as at line 82. mi qd·t 'like your "
+        "(t, w, the seated man), the First Present pronoun, here with a noun after it (st-ḥmt, without an m of predication) and the adverbial mi qd·t. st-ḥmt as at line 82. mi qd·t 'like your "
         "form', 'like you': mi 'like' (the jar W19 mi, i); qd 'form, likeness' (a notched sign approximated by Aa28 "
         "qd, d; the pot nw and w, which Moldenke reads in his qedenu, are not sounded here), with ·t 'your' (fem.), the "
-        "seated woman. Bata, who cut off his phallus at line 67, says he cannot fight the sea as a man would.")},
+        "seated woman. Bata, who cut off his phallus at line 67, calls himself a woman like her.")},
  {'w': 249, 'ln': 87,
   'l': "and · heart-my · placed · on · top · of · the · flower · the · cedar",
   'i': "And my heart is placed on the top of the flower of the cedar,",
-  'n': ("ḫr ḥꜣty·i wꜣḥ ḥr ḏꜣḏꜣ n tꜣ ḥrrt pꜣ ꜥš: noun subject + the stative wꜣḥ 'placed', as at line 74. tꜣ ḥrrt pꜣ "
+  'n': ("ḫr ḥꜣty·i wꜣḥ ḥr ḏꜣḏꜣ n tꜣ ḥrr pꜣ ꜥš: noun subject + the stative wꜣḥ 'placed', as at line 74. tꜣ ḥrr pꜣ "
         "ꜥš 'the flower of the cedar', the two nouns set side by side, the direct genitive.")},
  {'w': 259, 'ln': 88,
   'l': "and · if · finds · it · other · I · fighting(?) · with-him",
@@ -169,9 +169,9 @@ UNITS = [
   'n': ("ḫr ir gm sw ky 'and if another finds it': ir 'if' + a sḏm·f; gm 'find' (ibis, m, roll). The object sw 'it' "
         "(the heart) stands before the noun subject ky 'another' (basket k, two reeds, the seated man), the order the "
         "dependent pronoun keeps in a sḏm·f. iw·i ḫrꜣ m-ꜥ·f 'I (shall) fight with him': iw·i + an "
-        "infinitive without r, with the future sense of line 73. ḫrꜣ is Moldenke's khera 'fight': the first group is "
+        "infinitive, the Third Future (iw·f r sḏm) without its r, as at line 73. ḫrꜣ is Moldenke's khera 'fight': the first group is "
         "a sign not clear in the print, coded Aa1 D21 approx, then ꜣ and the man with an axe, the classifier of "
-        "force. The sense 'fight' is plain from the classifier; the reading is not sure. m-ꜥ·f 'with him': the owl "
+        "force. The sense 'fight' is plain from the classifier; the reading is not sure. The usual verb 'fight' with ꜣ and this classifier is ꜥḥꜣ, and the unclear group may stand for its ꜥḥ, but the print does not show it. m-ꜥ·f 'with him': the owl "
         "with the arm, G20 m-ꜥ, and ·f.")},
  {'w': 267, 'ln': 88,
   'l': "then-he · (was) · opening · to-her · heart-his · in · form-its · all",
@@ -215,7 +215,7 @@ UNITS = [
   'i': "and she took herself off, running before it,",
   'n': ("The papyrus writes ḥꜣt with a second t and w before the f (the print has F4, t, stroke, then t, w and f); "
         "read ḥꜣt·f. Moldenke reads ḥât + tuf 'its'. The extra t-w may be the Late Egyptian way of writing a "
-        "feminine t before a suffix, or a misprint; it is kept and not sounded. iw·st ḥr fꜣi st r sḫsḫ 'she took "
+        "feminine t before a suffix, or a misprint; it is kept, the second t read as one more complement of ḥꜣt and the w unsounded. iw·st ḥr fꜣi st r sḫsḫ 'she took "
         "herself to running': fꜣi 'lift, carry' (f, the vulture ꜣ, the man with a load) with st 'herself' (s, t), "
         "an idiom for running off; sḫsḫ 'run, hurry' (s, ḫ twice, the bent leg, legs, strokes) as at line 52. r ḥꜣt·f "
         "'in front of it', kept as two words as at line 48.")},
@@ -235,7 +235,7 @@ UNITS = [
         "(reed and owl, s, t).")},
  {'w': 342, 'ln': 92,
   'l': "and · the · cedar · (was) · bringing · a · lock · from · hair-her",
-  'i': "And the cedar brought away a lock of her hair,",
+  'i': "And the cedar brought a lock of her hair,",
   'n': ("The print has s, t, two strokes and the tress where Moldenke reads shenti 'hair'; the signs give no word, and "
         "šnty is read with him. iw pꜣ ꜥš ḥr in wꜥ nbd 'the cedar brought a lock': nbd 'lock, tress of hair' (n, b, d, "
         "a sign like '(' not identified and approximated by T10, and the tress approximated by D3), the word of line 20 "
@@ -253,7 +253,7 @@ UNITS = [
         "nꜣ rḫtyw 'in the place of the washermen' (st 'place', the seat, t, house; the direct genitive): nꜣ, the "
         "plural article; rḫtyw 'washermen' (a nest of bird heads approximated by G23 rḫ, t, two strokes, a bird "
         "approximated by G14, the man with a stick, the seated man, strokes). n pr-ꜥꜣ 'of Pharaoh': pr-ꜥꜣ means 'the "
-        "Great House' (the column ꜥꜣ written first in honour over the house twice, then the seated figure), the palace "
+        "Great House' (the column ꜥꜣ printed above the house pr, the house again as classifier, then the seated figure), the palace "
         "and so the king. ꜥnḫ wḏꜣ snb 'life, prosperity, health!' is the wish written after the king's name, each "
         "word cut to one sign: the ankh, the drill U28 for wḏꜣ, and s for snb.")},
 ]

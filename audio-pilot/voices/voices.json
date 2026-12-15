@@ -431,6 +431,41 @@
    "score": "Machine check (sounds heard as intended): A 77%, distinctive sounds 30 of 31; B 96%, distinctive sounds 28 of 31. Best: B."
   },
   {
+   "id": "behistun",
+   "title": "Behistun inscription",
+   "language": "Old Persian",
+   "story": "behistun-01",
+   "convention": "the conventional scholarly reading of Old Persian: x as German ch, θ as th in 'thin', c as ch in 'church', j as in 'judge', š as sh, ç a th-r sound, macron vowels long, vowels pure.",
+   "shown": "adam Dārayavauš xšāyaθiya vazraka xšāyaθiya xšāyaθiyānām xšāyaθiya Pārsaiy xšāyaθiya dahyunām Vištāspahyā puça Aršāmahyā napā Haxāmanišiya θātiy Dārayavauš xšāyaθiya manā pitā Vištāspa Vištāspahyā pitā Aršāma Aršāmahyā pitā Ariyāramna Ariyāramnahyā pitā Cišpiš Cišpāiš pitā Haxāmaniš θātiy Dārayavauš xšāyaθiya avahyarādiy vayam Haxāmanišiyā θahyāmahy hacā paruviyata āmātā amahy hacā paruviyata hyā amāxam taumā xšāyaθiyā āha",
+   "en": "I am Darius, the great king, king of kings, king in Persia, king of the lands, son of Hystaspes, grandson of Arsames, an Achaemenid. Darius the king declares: My father is Hystaspes. The father of Hystaspes was Arsames; the father of Arsames, Ariaramnes; the father of Ariaramnes, Teispes; the father of Teispes, Achaemenes. Darius the king declares: That is why we are called Achaemenids. From long ago we have been men of rank (?); from long ago our family has been royal.",
+   "A": {
+    "label": "German voice with exact sounds",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "ˈadam ˈdaːrajavaʊʃ ˈxʃaːjasɪja ˈvazraka ˈxʃaːjasɪja xʃaːjasɪˈjaːnaːm ˈxʃaːjasɪja ˈpaːrsaɪj ˈxʃaːjasɪja ˈdahjʊnaːm vɪʃtaːsˈpahjaː ˈpʊtra arʃaːˈmahjaː ˈnapaː haˈxaːmanɪʃɪja ˈsaːtɪj ˈdaːrajavaʊʃ ˈxʃaːjasɪja ˈmanaː ˈpɪtaː vɪʃˈtaːspa vɪʃtaːsˈpahjaː ˈpɪtaː arˈʃaːma arʃaːˈmahjaː ˈpɪtaː arɪjaːˈramna arɪjaːramˈnahjaː ˈpɪtaː ˈtʃɪʃpɪʃ tʃɪʃˈpaːɪʃ ˈpɪtaː haˈxaːmanɪʃ ˈsaːtɪj ˈdaːrajavaʊʃ ˈxʃaːjasɪja avahjaˈraːdɪj ˈvajam haˈxaːmanɪʃɪjaː sahˈjaːmahj ˈhatʃaː ˈparʊvɪjata aːˈmaːtaː ˈamahj ˈhatʃaː ˈparʊvɪjata hjaː aˈmaːxam ˈtaʊmaː ˈxʃaːjasɪjaː ˈaːha",
+    "ok": true,
+    "phones": {
+     "heard": "a d a m d a r a j a v ɑ ʃ ʃ a j a s i j a v a z r a k a x ʃ a j a s i j a x ʃ a j a s i j a n a m ʃ a j a s i a p a s a x ʃ a j a s i j a d a h u n a m v i ʃ t a s p a h a p u t r a a ʃ a m a h a n a b a h a x a m a n ʃ i j a s a t i d a r a j a v ɑ l ʃ ʃ a j a s i a m a n a p i t a v i ʃ t a s b a b i ʃ t a s p h i a p i t a a ʃ a m a ʃ a m a h a p i t a ʔ a r i j a r a m a a r i a r a m n a h j a p i t a t ʃ i ʃ b i ʃ t i ʃ b a l ʃ p i t a h a x a m a n i ʃ s a t i d a r a j a v ɑ l ʃ ʃ a j s i j a a v a h i a v a d i v a j a m h a x a m a n i ʃ i a t s a h i a m a h i h a ʃ a p a r uː v i j t a ʔ a m a t a a m a h i h a ʃ a p a r u v i j a t a h i a a m a x a m t ɑ m a x ʃ a j a s i j a q a h a",
+     "accuracy": 0.82,
+     "key": [
+      29,
+      52
+     ],
+     "missed": [
+      "x",
+      "ʃ",
+      "ʧ",
+      "θ"
+     ]
+    }
+   },
+   "B": {
+    "label": "Gemini voice",
+    "ok": false,
+    "error": "no audio in the answer: [{\"finishReason\": \"OTHER\", \"index\": 0}]"
+   },
+   "score": "Machine check (sounds heard as intended): A 82%, distinctive sounds 29 of 52."
+  },
+  {
    "id": "king-list",
    "title": "Sumerian King List",
    "language": "Sumerian",

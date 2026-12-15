@@ -493,16 +493,26 @@ def _four_foods(s):
                 pos = k + len(rep)
 
 
+# 029 (Sām. §§44-45): 'niggaṃtheṇa vā 2' = niggaṃtheṇa vā niggaṃthīe vā, the pair in the other gender.
+OTHER_GENDER = {'niggaṃtheṇa': 'niggaṃthīe', 'niggaṃthāṇa': 'niggaṃthīṇa', 'niggaṃthāṇaṃ': 'niggaṃthīṇaṃ'}
+
+
 def _phrase_twice(s):
     """'X vā 2' (028, Sām. §19 imaṃ vā 2): the 2 repeats the pair 'X vā' ("X or X"), not the bare vā."""
     ws = s.get('words') or []
     for j, w in enumerate(ws):
         if w.get('reading') == '2' and j > 1 and ws[j - 1].get('reading') == 'vā' and w.get('say') == 'vā':
             x = ws[j - 2]['reading']
-            say = x + ' vā'
-            w['say'] = say
-            w['numNote'] = ('not a number: the scribes\' sign that the words before are said again ('
-                            + say + ' ' + say + ': “this or that”)')
+            if x in OTHER_GENDER:
+                say = OTHER_GENDER[x] + ' vā'
+                w['say'] = say
+                w['numNote'] = ('not a number: the scribes\' sign for the same pair in the other gender ('
+                                + x + ' vā ' + say + ': “monk or nun”)')
+            else:
+                say = x + ' vā'
+                w['say'] = say
+                w['numNote'] = ('not a number: the scribes\' sign that the words before are said again ('
+                                + say + ' ' + say + ': “this or that”)')
             w['morph'] = [{'lemma': '2', 'gloss': w['numNote'], 'g': [0]}]
             s['tr'] = s.get('tr', '').replace('vā ⟨vā⟩', 'vā ⟨' + say + '⟩', 1)
 

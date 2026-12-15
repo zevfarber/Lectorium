@@ -228,8 +228,9 @@ UNITS = [
  {'w': 46, 'ln': 95,
   'l': "and · not · knew-they · that · which · they-(would) · do-it",
   'i': "and they did not know what they should do.",
-  'n': ("iw nn rḫ·sn: nn (the arms D35 with n) stands for Late Egyptian bn, as the house writes it; bn + sḏm·f is the "
-        "negative 'they do not know', here after iw, 'and they did not know'. rḫ 'know' (r, ḫ, the roll standing "
+  'n': ("iw nn rḫ·sn: nn (the arms D35 with n) stands for Late Egyptian bn, as the house writes it, here before "
+        "the sḏm·f rḫ·sn: with rḫ 'know' the negated form means 'they do not know' (elsewhere bn + sḏm·f is "
+        "mostly the negative of the future), and after iw it is 'and they did not know'. rḫ 'know' (r, ḫ, the roll standing "
         "upright) with ·sn. pꜣ nty iw·sn irt·f 'that which they would do': pꜣ nty 'that which', the article with the "
         "relative nty (n, t, two strokes), printed as two groups; iw·sn irt·f is iw + subject + infinitive, the Third "
         "Future (iw·f r sḏm) without its r, 'they will do', and ·f 'it' takes up pꜣ nty. irt 'do' (eye, r, t). Papyrus "
@@ -244,7 +245,7 @@ UNITS = [
         "stroke), without the article; Moldenke merit 'shore, bank'.")},
  {'w': 66, 'ln': 96,
   'l': "and · heart-his · foul(?) · to · excellence · twice · because-of · the · quarrels(?) · with-him · daily",
-  'i': "his heart very sick (?) at the quarrels with him day after day.",
+  'i': "his heart very sick (?) at the quarrelling (?) with him every day.",
   'n': ("iw ḥꜣty·f ḥwꜣwt: iw + noun subject + a word of quality, 'his heart being …'. ḥwꜣwt (V28 ḥ, the lasso V4 wꜣ, "
         "ꜣ, w, t, a small sign approximated by Aa2, strokes) is Moldenke's ḥûaut 'miserable, perplexed'; the same group "
         "at line 115 is 'stench', said of the wine, and Moldenke wonders whether the two are one word. It is taken so: "
@@ -280,7 +281,7 @@ UNITS = [
         "(the ring-stand W25 in, n, ·st 'it', the feminine nbd), as at line 92.")},
  {'w': 103, 'ln': 98,
   'l': "found · scent · sweet · to · excellence · twice",
-  'i': "and a scent that was sweet beyond measure was found.",
+  'i': "and a scent that was very sweet indeed was found.",
   'n': ("gm sty nḏm: gm 'find' (the ibis G28 gm, m, the upright roll) has no subject written; it is taken as a passive "
         "sḏm·f with sty as its subject, 'a sweet scent was found', as ḫdb tꜣy·f ḥmt 'his wife has been killed' at line "
         "81. It could also be 'he found' with the iw·f left out. nḏm 'sweet' (a cord approximated by M29 nḏm, m, the "

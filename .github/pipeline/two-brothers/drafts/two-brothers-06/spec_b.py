@@ -16,7 +16,7 @@ WORDS = {
     289: ('kmt', 'Kemet', 'p:km c:m p:t d', 'kmt:0..3'),
     290: ('irm·st', 'iremset', 'p:i d d p:r d p:m d s:·s s:t', 'm-irm:0..6 ·st:7..8'),
     292: ('nhm', 'nehem', 'p:n p:h d p:m d d d d', 'nhm:0..7'),
-    304: ('mrwt·st', 'meruset', 'p:mr c:r p:w p:t d s:·s s:t', 'mri:0..4 ·st:5..6'),
+    304: ('mrwt·st', 'merutset', 'p:mr c:r p:w p:t d s:·s s:t', 'mri:0..4 ·st:5..6'),
     # l. 108
     310: ('dhn·st', 'dehenset', 'p:d p:h d p:n d d s:·s s:t', 'dhn:0..5 ·st:6..7'),
     312: ('šps', 'shepes', 'l:šps d c:s d d', 'šps:0..4'),
@@ -50,7 +50,6 @@ WORDS = {
     395: ('ꜥq', 'aq', 'p:ꜥq c:q d', 'ꜥq:0..2'),
     # l. 114
     402: ('iꜥ', 'ia', 'p:i p:ꜥ d', 'iꜥi:0..2'),
-    409: N_TO,
     410: ('ṯbw', 'tjebu', 'p:ṯ p:b p:w d d', 'ṯbw:0..4'),
     412: ('ḥqt', 'heqet', 'p:ḥ p:q p:t d', 'ḥqt:0..3'),
     416: ('stf', 'setef', 'p:z p:t p:f d d', 'stf:0..4'),
@@ -99,7 +98,7 @@ UNITS = [
         "82; im·sn 'among them' (reed, owl, ·sn).")},
  {'w': 272, 'ln': 106,
   'l': "and · (one-was) · giving · to-her · ornaments(?) · all · fine · of · woman · in · hand-her",
-  'i': "and all the fine ornaments (?) of a woman had been put into her hand.",
+  'i': "and all the fine ornaments (?) of a woman were put into her hand.",
   'n': ("iw ḥr dit n·st: iw + ḥr + infinitive with no subject written; read as if impersonal, 'one gave her', like "
         "iw·tw ḥr dit at line 102. n·st 'to her' (n, the bolt and s, t). sꜥb 'ornaments, trinkets (?)' (s, ꜥ, b, a cup "
         "on a stem approximated by P6, stroke, roll, strokes) is Moldenke's sâbu; the reading and sense are his and "

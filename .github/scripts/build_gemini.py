@@ -69,6 +69,13 @@ LANGUAGES = {
         "the conventional Egyptological pronunciation, with helping e's between consonants: w as English w, "
         "tj as ch, dj as j, kh as German ch, sh as sh, s always soft."},
     # No Google voice for Welsh exists; Gemini is the only sample.
+    # Arcado-Cypriot Greek (Idalion tablet), 2026-12-15, by the phoneme check: Gemini 84% vs German carrier 82%
+    # vs modern Greek voice 82%. The spoken layer is each word's Greek reading (`say`); brackets the editors
+    # supply (τὰ(ν), τά(λαντον)) are spoken, and the tablet's line ends are not pauses ("plain").
+    "Arcado-Cypriot Greek": {"layer": "say", "espeak": "grc", "plain": True, "convention":
+        "reconstructed classical Greek as scholars read Homer, not modern Greek: β δ γ as b d g, φ θ χ as "
+        "aspirated p t k (never f, th or German ch), ζ as zd, υ as French u, η as open e, ω as open o, ει as e, "
+        "ου as u, the accents as stress; ϝ is w and j is the y in 'yes'."},
     "Middle Welsh": {"layer": "t", "espeak": "cy", "convention":
         "Middle Welsh read in modern Welsh sounds, but with the medieval spelling resolved: u between vowels or "
         "at the start of a mutated word is v or f, single d after a vowel is dd (as th in 'this'), k is c, "
@@ -113,6 +120,8 @@ def word_reading(w, layer):
     v = (w.get(layer.replace("-tail", "")) or w.get("say") or "").strip()
     if layer == "reading-tail" and " " in v:
         v = v.split(" ", 1)[1]
+    if LANG_OF_STORY.get("plain"):
+        v = re.sub(r"[()΄]", "", v)
     return _numbers(v.replace("=", "").replace("(n)", "n"), LANG_OF_STORY["lang"])
 
 
@@ -130,7 +139,7 @@ def spoken(s, layer):
             if w.get("br") and parts and not parts[-1].endswith(","):   # br: this word starts a new verse line
                 parts[-1] += ","
             if v:
-                parts.append(v + ("," if w.get("nl") else ""))           # nl: a line ends after this word
+                parts.append(v + ("," if w.get("nl") and not LANG_OF_STORY.get("plain") else ""))   # nl: a line ends after this word
         return " ".join(parts).strip(" ,")
     return s.get("say") if isinstance(s.get("say"), str) else s["t"]
 
@@ -183,7 +192,7 @@ def main(sid=None):
     sid = sid or sys.argv[1]
     story = json.load(open(sid + ".json", encoding="utf-8"))
     cfg = LANGUAGES[story["language"]]
-    LANG_OF_STORY["lang"] = story["language"]; LANG_OF_STORY["transform"] = cfg.get("transform")
+    LANG_OF_STORY["lang"] = story["language"]; LANG_OF_STORY["transform"] = cfg.get("transform"); LANG_OF_STORY["plain"] = cfg.get("plain")
     if not ENABLED:
         print("GEMINI: %s waits; Gemini voicing is not switched on yet (build_gemini.ENABLED)" % sid)
         return

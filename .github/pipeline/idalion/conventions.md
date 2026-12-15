@@ -38,3 +38,9 @@ tablet, sides A and B, 31 lines, 24 sense units. Build: `python3 .github/pipelin
 ## Voice
 - Candidates (voices_pilot.py "idalion"): A German carrier with greek_g2p pins via cypriot_g2p.py (the Homer
   convention + ϝ = w, j = y), B Gemini, C modern Greek voice. Zev's rule: the higher phoneme-check score wins.
+- Result 2026-12-15 (audio-pilot/voices.html): Gemini 84%, German carrier 82%, modern Greek 82% -> Gemini.
+  Wired: build_gemini.py LANGUAGES "Arcado-Cypriot Greek" (layer say, "plain": brackets spoken, no pause at
+  tablet line ends; production prompt forbids modern-Greek sounds) + pick_targets GEMINI_LANGUAGES. Audio
+  waits on build_gemini ENABLED, like the other Gemini works. Caveat: the recognizer heard the Gemini sample
+  use modern-Greek fricatives (v, ð, θ, x) and still scored it highest; the broad-class check does not
+  separate stops from fricatives well enough to police the Homer convention.

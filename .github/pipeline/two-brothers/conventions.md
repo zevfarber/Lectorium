@@ -32,6 +32,7 @@ group-writing of foreign and late words. Spellings in Late Egyptian are often lo
 - pꜣ ꜥš: "the cedar" (doubtful tree; the note says "cedar or pine"); pꜣ int pꜣ ꜥš "the Valley of the Cedar".
 - tꜣ psḏt: "the Ennead"; Pꜣ-Rꜥ-Ḥr-ꜣḫty: "Pre-Harakhti".
 - ẖnmw: "Khnum"; tꜣ 7 ḥwt-ḥr: "the Seven Hathors"; pꜣ ym: "the sea" (part 05).
+- Part 08: šwꜣb "persea (tree)"; ḫprw "form, transformation"; the two-stroke numeral + n is split into snwy + genitive n (as part 02 l. 27), the dawn formula sn n hrw kept as snnw; the looped-curve classifier of rmn / rwy.t is V1 approx.
 Add house renderings here as parts are published.
 
 ## Content

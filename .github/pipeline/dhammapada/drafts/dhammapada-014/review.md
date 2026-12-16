@@ -43,3 +43,59 @@ Counts: major 2, minor 13, style 4.
 - about · "which the tradition holds to be the summary of every Buddha's teaching". This is attributed to the tradition, not to the commentary, and the v. 183 note gives the name (the exhortation pātimokkha). Kept.
 - Colophon 2 · "(vāra is otherwise masculine)". This is correct per the dictionaries, and the note says the -aṃ is as printed. Kept.
 - House renderings deva "the gods", sāsana "instruction"/"teaching", kusala "the wholesome", gocara "pasture", dhīra "the steadfast", samaṇa "renunciant", tādin/tādisa, nibbuta "quenched" all agree with conventions.md. No change.
+
+# Review — dhammapada-014 — pass 2 (gloss + text)
+
+Checked: every gloss.json entry (111 novel forms and __broaden__) for member split, headword, Sanskrit, grammatical label and agreement with units.json. The forms were compared with source/forms.json (the published glossaries of 001–012) and drafts/dhammapada-013/gloss.json, in particular muddham assa, athav’ assa, kañci, kiñci, pahātave, nīyanti, yadivā, akataṃ, akāriyaṃ, n’ eva, saṃkhatadhammānaṃ and terasamo. units.json was read again for grammar labels, l↔i and note/gloss agreement. Edits made by script (json, ensure_ascii=False, indent=1, no trailing newline as before). Validated afterwards: both files parse; `t` is identical to the packet's 20 blocks and to the pre-pass file; l/i line counts equal t; the gloss keys equal novel-forms.json (same order) plus __broaden__, and every broadened form is in known-forms.json.
+
+### Changes — gloss.json
+1. jhānapasutā · pasuta · minor · The entry gave "Skt prasṛta" and "past participle of pasavati". pasavati is "to bring forth", and its participle is pasūta, "born". pasuta, "intent on", answers to Skt prasita. · Now "pasuta (Skt prasita)", "intent on, devoted to, engaged in (past participle; nom. pl. masc.)".
+2. sakkā · minor · It was labelled "nom. sg. fem. / nom. pl. masc." of an adjective sakka. With an infinitive, sakkā is used as an indeclinable, "it is possible". · Now "sakkā (cf. Skt śakya)", "it is possible, one can (indeclinable, with an infinitive; na sakkā, it is not possible)".
+3. im’ ettam api · etta · minor · "etta (Skt etāvat)" gave a Sanskrit equation that cannot be supported (etāvat is the source of ettāvatā, not of ettaka). The gloss did not say that the sense is the commentary's or that the division is uncertain, both of which the v. 196 note says. · Now "etta (= ettaka)", "this much, so much (ettaṃ, ṃ written m before a vowel; so the commentary is reported to take it; division and sense uncertain)". The ima member now has the house headword "ayaṃ / ima (Skt ayam / idam)" and names the case of imaṃ.
+4. jitam assa · assa · minor · The pronoun was called "enclitic", and the optative was added loosely ("also would be"). · Now worded exactly as athav’ assa in 010: "ayaṃ / ima (Skt ayam / idam)", "this; he, him (assa: gen./dat. sg. masc./neut. …) · the same letters also spell assa, 3rd sg. optative of atthi: he/it would be". jita's "m before a vowel" is now "ṃ written m before a vowel".
+5. kenaci · lemma · minor · The headword was "kenaci / ka + ci (Skt kenacit)", which is an inflected form. · Now under koci, as kañci is: "koci / ka + ci (Skt kaścit)", "anyone, anything (instr. sg. masc./neut. kenaci: by anyone, by anything)".
+6. saṃkhātuṃ · lemma/gloss · minor · The headword "saṃkhāti" copied the printed anusvāra, and the gloss gave only the infinitive. · Now "saṅkhāti (printed saṃkh-; Skt saṃkhyāti)", "counts, reckons (infinitive saṃkhātuṃ: to count, to reckon)". This follows the pattern of saṅkhāta in saṃkhatadhammānaṃ (007).
+7. tam buddham · minor · ta was said to have m "before a vowel or by the metre". tam stands before b, and m for ṃ is the print's spelling, not the metre's. · Now "ṃ written m before b". buddha also notes "ṃ written m".
+8. apadaṃ · minor · The lemma was "a- / an-", and pada was labelled only "acc. sg. neut.". In the verse, a-pada is an adjective agreeing with buddhaṃ ("trackless"). · Now "a- (Skt a-)" and "(nom./acc. sg. neut.; as the adjective a-pada, footless, trackless, acc. sg. masc.)".
+9. akaraṇaṃ · split · minor · It was one entry, although this file splits apadaṃ, anupavādo and anupaghāto, and 012–013 split a- negatives. · Now a- + karaṇa, "doing, making (nom./acc. sg. neut.): a-karaṇa, the not doing".
+10. akutobhaye · split/lemma · minor · "akuto (Skt akutas)" is not a headword. · Now a- + kuto (Skt kutas), "from where?, whence (in compound: a-kuto, from nowhere)" + bhaya, "fear (acc. pl. masc.): akuto-bhaya, having fear from no quarter, fearless". This agrees with the v. 196 note.
+11. yadiva · vā · minor · "yadi + vā, i + v run together" describes a sandhi that does not exist. What happens is that vā is printed short. · Now "or (printed short, va, after yadi; yadi vā, or)". This follows yadivā in 008.
+12. pūjārahe · pūjā · minor · "a + a run into ā" was wrong, since pūjā ends in long ā. Pass 1 corrected the same slip in the note. · Now "ā + a run into ā".
+13. mattaññutā · minor · "matta + aññu + -tā" split the word wrongly. · Now "matta, measure, + -ññu, knowing, + the abstract ending -tā".
+14. kiccho, kicchaṃ · minor · "rare" is not a dictionary sense of kiccha. It was read in from the verse. · Now "hard, difficult, painful; hardship, trouble". kicchaṃ adds acc. sg. masc. (See also no. 33.)
+15. satīmataṃ · lemma · minor · The headword was "satīmant", the metrical form. · Now "satimant (Skt smṛtimat)", "mindful (gen./dat. pl. masc.; satī- with the i lengthened for the metre)", which agrees with the note.
+16. viheṭhayanto · minor · The verb was called a "causative". viheṭheti is an -e- verb, not the causative of a simple verb in use (compare aheṭhayaṃ in 010). · "causative" dropped. (See also no. 35.)
+17. patthañ ca · pattha · minor · It gave "a level upland", which is the Sanskrit sense, labelled the form "acc. sg. masc./neut." although the verse is a list of nominatives, and did not say that the reading is uncertain. · Now "a measure of capacity; a lonely stretch of land, the wilds (chiefly in vana-pattha) (nom./acc. sg. neut.; acc. sg. masc.; ṃ written ñ before c) · its sense in Dhp 185 is uncertain", which agrees with the note.
+18. paṭhamakabhāṇavāraṃ · split/lemma · minor · "bhāṇavāra (Skt bhāṇavāra)" was given as one member with an invented Sanskrit, while the note speaks of three members. · Now paṭhamaka + bhāṇa ("reciting, recitation (from bhaṇati, speaks)") + vāra (Skt vāra), "turn, time … (masc.; here printed with the neuter ending -aṃ, nom./acc. sg.)".
+19. cuddasamo · lemma · minor · "Skt caturdaśama" is not standard. · Now "cuddasama (Skt caturdaśa, the ordinal)", following 013's terasama.
+20. __broaden__ tesaṃ · minor · This was missing. The known gloss gives only "of them, their (gen. pl.)", but after pihayanti the form is dative, as the v. 181 note says. · Added "to them, for them (dat. pl.)".
+21. appassādā · minor · assāda was labelled as a bare noun in the nom. pl. masc., without saying that the compound is an adjective agreeing with kāmā, and the sandhi was not given. · Now appa "(in compound; appa + assāda, the two a's merge)" and assāda "(nom. pl. masc.): app-assāda, having little sweetness".
+22. dhammañ ca · dhamma · minor · "the way things are" is a modern paraphrase. · Now "the teaching, the Buddha's teaching; law, nature", as in 013.
+23. jālinī · style · The lemma was "jālinī / jālin" and the label order was "fem. nom. sg.". · Now "jālin (Skt jālin)", "having a net, ensnaring (nom. sg. fem. jālinī; jālinī, the ensnarer, also a name of craving)".
+24. nessatha, netave · style · Both were glossed only with English forms ("you will lead", "to lead") under a bare "neti". · The headword is now "neti / nayati (Skt nayati)" as in 006/013, and the glosses read "leads (future 2nd pl., stem ness-: you will lead)" and "leads (infinitive in -tave, an old ending kept in verse, = netuṃ: to lead)", following pahassatha and pahātave.
+25. kuhiñci · style · Now "anywhere, in any place (indefinite adverb, from kuhiṃ, where?; ṃ written ñ before c)".
+26. anantagocaraṃ, tiṇṇasokapariddave, sayanāsanaṃ · style · The adjectival (bahuvrīhi) sense and the sandhi of the whole compound were added to the last member, as 012–013 do. tiṇṇasokapariddave's Sanskrit is now parideva, not paridevana.
+27. n’ etaṃ · style · The elision was described under eta. · It is now on na, as in n’ eva: "not (its a elided before etaṃ, marked by the apostrophe)".
+28. saraṇam uttamaṃ, saraṇam āgamma, sukham edhati · style · "m before a vowel" is now the house wording, "ṃ written m before a vowel".
+29. sammappaññāya · style · samma- is now named, and paññāya leads with the case the note reads (instr.), adding that the same form serves the other oblique cases. This follows iddhiyā in 013.
+30. taṇhakkhayarato, ariyañ c’ aṭṭhaṃgikaṃ, cattāri, pātimokkhe, visattikā, sabbapāpassa, nāvajīyati · style · Small tidies: "k doubled at the join"; "aṭṭhaṅgika (printed aṭṭhaṃgika …)"; "nom./acc. pl. neut."; pātimokkha "loc. sg. neut." (it is a neuter noun); label order "nom. sg. fem."; pāpa "gen./dat."; "is undone" added to avajīyati so that the gloss matches l.
+31. __broaden__ etaṃ, nibbānaṃ · style · The added senses were pinned to the line ("this is …", "nibbāna is …"). · Now "this (nom. sg. neut.)" and "also nom. sg. neut.". te is now "those, them (acc. pl. masc.)".
+
+### Changes — units.json
+32. v. 179 · n · minor · "(relative and enclitic genitive)" for yassa … assa. assa is the genitive of the pronoun ayaṃ, not an enclitic. · Now "(genitive of the relative ya and of the pronoun ayaṃ, 'this, he')", which agrees with gloss no. 4.
+33. v. 182 · n · minor · kiccha was glossed "'hard, difficult, rare'", which put the context into the word. The note's next sentence already discusses "rare". · Now "'hard, difficult'".
+34. v. 181 · n · minor · satīmataṃ was called "genitive plural" two sentences after the note says that pihayanti takes the dative. · Now "dative/genitive plural".
+35. v. 184 · n · minor · "of the causative viheṭheti" (see no. 16). · Now "of viheṭheti".
+
+Counts (pass 2): major 0, minor 26, style 9.
+
+### Considered and refused
+- patthañ ca · the reading is still left untranslated. Pass 1 kept the drafter's decision. The gloss now gives both dictionary senses and marks the crux. Kept.
+- im’ ettam api · the division imaṃ/ime + ettaṃ + api is the natural reading of the print, and units.json hedges it. Kept (only the Sanskrit and the hedge changed in the gloss).
+- nāvajīyati, pamuccati · kept as their own passive headwords (avajīyati, pamuccati), as both dictionaries list them. vijjati (known) is treated the same way. Kept.
+- tapo "tapa / tapas", with "heat" in the gloss · the dictionaries give the literal sense, and the v. 184 note uses it. Kept.
+- nekkhamma (Skt naiṣkramya), pariyodapana (Skt paryavadāpana), visattikā (Skt viṣaktikā), viheṭheti (Skt viheṭhayati), upasampadā (Skt upasaṃpadā) · these are Buddhist Sanskrit forms, and they are the cognates the dictionaries give. Kept.
+- kuhiñci without a Sanskrit cognate · a Vedic kuha exists, but the glosser's omission is safe. Kept.
+- dukhā, maccāna, buddhāna, khantī, jāyatī · the metrical and spelling labels agree with the notes, which pass 1 checked against the metre. Kept.
+- v. 181 l "even-the-gods of-them long-for" · l keeps the shape that the dative and genitive share. The note now names the dative. Kept.
+- Other known forms (yassa, jitaṃ, no, yāti, koci, ratā, pihayanti, so, bahuṃ, yo, gato, taṃ, puññaṃ and others) · their glosses already cover this part's uses. No further broadening.

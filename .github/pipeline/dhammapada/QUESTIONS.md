@@ -55,3 +55,8 @@ bubbulakaṃ. Decided meanwhile: kept as printed (bubbuḷakaṃ, Devanagari ळ
 - **"Paṭhamakabhāṇavāraṃ."** — printed on p. 35 after the vagga's colophon, marking the end of the first recitation
   section (bhāṇavāra). Decided meanwhile: kept as a second colophon block in part 014, so it is displayed and
   translated ("The first recitation-section"). Later bhāṇavāra lines, if printed, will be handled the same way.
+
+## 2026-12-16 · dhammapada-014 (draft) — v. 185 patthañ ca, as published
+Published with patthaṃ left in Pali in l and i ("patthaṃ bed and seat"); the note gives pattha as a measure (Skt prastha)
+or "the wilds" (vana-pattha) and reports 1900's pantañ "remote" without adopting it. Zev: keep, or adopt pantaṃ as a
+misprint correction?

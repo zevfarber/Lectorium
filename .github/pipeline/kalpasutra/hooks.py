@@ -82,6 +82,10 @@ def _abbr_at(toks, ab):
         return ''
     if ab.endswith('.') and got.endswith(';') and got[:-1] + '.' == ab:
         return ';'
+    # 030 (Sām. §46): punctuation after the last dot ("v.,", "v.;", "v.’;"): returned with the dot kept in front
+    m_ = re.fullmatch(re.escape(ab) + r'([,;:’]+)', got)
+    if ab.endswith('.') and m_:
+        return '.' + m_.group(1)
     return None
 
 
@@ -236,7 +240,8 @@ def words_of(t):
             k += 1
             if '\u00a0' in raw or raw.lstrip('\u2060').split('\u2063')[0] in ABBR:
                 core, _, tr_ = raw.replace('\u00a0', ' ').lstrip('\u2060').partition('\u2063')
-                out.append({'raw': core[:-1] + tr_ if tr_ else core, 'line': li, 'lead': '', 'trail': tr_, 'hy': False,
+                out.append({'raw': core[:-1] + tr_ if tr_ else core, 'line': li, 'lead': '',
+                            'trail': tr_[1:] if tr_.startswith('.') else tr_, 'hy': False,
                             'core': core, 'abbr': True,
                             'glue': raw.startswith('\u2060')})
                 continue

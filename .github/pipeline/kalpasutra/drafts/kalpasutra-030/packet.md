@@ -1,7 +1,7 @@
 # Draft packet — kalpasutra-030: The rains-residence: asking the teacher's leave — to go out, to take rich food, for treatment, for austerity, and for the last fast (Jacobi pp. 92–93)
 
 Model of shape and register: kalpasutra-001.json (the pilot). Conventions: conventions.md.
-48 novel forms (novel-forms.json), 34 known (known-forms.json — reuse their glosses).
+44 novel forms (novel-forms.json), 34 known (known-forms.json — reuse their glosses).
 
 ## The established text (cut your units from it by script; never retype)
 

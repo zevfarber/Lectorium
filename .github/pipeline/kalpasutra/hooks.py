@@ -466,6 +466,7 @@ def speak_figures(p, story):
 
 
 FOUR_FOODS = {'asaṇaṃ': 'pāṇaṃ vā khāimaṃ vā sāimaṃ vā'}
+FOUR_FOODS_BARE = {'asaṇaṃ': 'pāṇaṃ khāimaṃ sāimaṃ'}
 
 
 def _four_foods(s):
@@ -492,6 +493,22 @@ def _four_foods(s):
                 rep = 'vā ⟨' + say + '⟩'
                 s['tr'] = tr[:k] + rep + tr[k + len(old):]
                 pos = k + len(rep)
+        elif w.get('reading') == '4' and j > 0 and ws[j - 1].get('reading') in FOUR_FOODS_BARE:
+            # 030 (Sām. §51): 'asaṇaṃ 4' with no vā = the bare list asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ.
+            first = ws[j - 1]['reading']
+            say = FOUR_FOODS_BARE[first]
+            w['say'], w['num'] = say, '4'
+            w['numNote'] = ('not a number: the scribes\' sign for the rest of the list of the four kinds of food ('
+                            + first + ' ' + say + ': “food, drink, dainties and relishes”)')
+            w['morph'] = [{'lemma': '4', 'gloss': w['numNote'], 'g': [0]}]
+            tr = s.get('tr', '')
+            for old in (first + ' cattāri', first + ' 4'):
+                k = tr.find(old, pos)
+                if k >= 0:
+                    rep = first + ' ⟨' + say + '⟩'
+                    s['tr'] = tr[:k] + rep + tr[k + len(old):]
+                    pos = k + len(rep)
+                    break
 
 
 # 029 (Sām. §§44-45): 'niggaṃtheṇa vā 2' = niggaṃtheṇa vā niggaṃthīe vā, the pair in the other gender.

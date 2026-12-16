@@ -60,3 +60,10 @@ bubbulakaṃ. Decided meanwhile: kept as printed (bubbuḷakaṃ, Devanagari ळ
 Published with patthaṃ left in Pali in l and i ("patthaṃ bed and seat"); the note gives pattha as a measure (Skt prastha)
 or "the wilds" (vana-pattha) and reports 1900's pantañ "remote" without adopting it. Zev: keep, or adopt pantaṃ as a
 misprint correction?
+
+## dhammapada-015 (Sukhavagga) — 2026-12-16, establish
+- v. 207 "dhīro ca sukhasaṃvāso": the printed text (all manuscripts, per Fausbøll's 1900 note) is kept; Fausbøll in 1900
+  accepts Max Müller's correction "sukho ca dhīrasaṃvāso". Decided meanwhile: translate the printed text, note the
+  proposed correction and the difficulty.
+- v. 208 "Tasmā hi:" is printed on its own line above the verse number. Decided meanwhile: kept as the first line of
+  the v. 208 block (five lines). If Zev prefers it as a separate block or attached to v. 207, it is a one-line move.

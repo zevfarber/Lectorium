@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-16 13:39 UTC_
+_Last changed: 2026-12-16 17:17 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -25,8 +25,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Enuma Elish** (`enuma-elish`) — FINISHED: 17 of 17 parts published
 - **The Story of Sinuhe** (`sinuhe`) — FINISHED: 7 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
-- **The Tale of the Two Brothers** (`two-brothers`) — WORKING NOW: 8 of 9 parts published
-- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — waiting in line: 319 of 321 parts published
+- **The Tale of the Two Brothers** (`two-brothers`) — FINISHED: 9 of 9 parts published
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — WORKING NOW: 319 of 321 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -88,6 +88,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | German | Grimms’ Fairy Tales | 210 |
 | German | Struwwelpeter | 11 |
 | Hebrew | Pirkei Avot (Ethics of the Fathers) | 6 |
+| Late Egyptian | The Tale of the Two Brothers | 9 |
 | Latin | Aeneid (Virgil) | 99 |
 | Latin | Eclogues (Virgil) | 10 |
 | Latin | Georgics (Virgil) | 21 |

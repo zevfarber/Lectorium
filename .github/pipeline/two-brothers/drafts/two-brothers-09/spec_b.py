@@ -63,7 +63,7 @@ WORDS = {
     529: ('iry', 'iri', 'p:i p:r p:y d d d', 'iry:0..5'),
     530: ('ḫrꜣwt', 'kheraut', 'p:ḫ p:r p:ꜣ p:w p:t d d', 'ḫrꜣ:0..6'),
     # l. 184
-    543: ('sty-mr-n-ptḥ', 'Seti-Merenptah', 'l:sty c:i c:i p:mr p:n p:p p:t p:ḥ d', 'sty-mr-n-ptḥ:0..8'),
+    543: ('sty-mr-n-ptḥ', 'Seti-Merenptah', 'l:sty c:y c:y p:mr p:n p:p p:t p:ḥ d', 'sty-mr-n-ptḥ:0..8'),
     # l. 185
     553: ('sꜣ-nswt', 'sa-nesut', 'l:nsw p:t c:n l:sꜣ d d', 'nswt:0..2 sꜣ:3..5'),
     # ll. 186-188
@@ -71,9 +71,9 @@ WORDS = {
           'morph': 'mḏw:0 sfḫ:1..7', 'num': 17},
     560: ('ḥtp', 'hetep', 'l:ḥtp', 'ḥtp:0'),
     561: {'reading': 'dyw', 'say': 'diu', 'roles': 'n:dyw n: n: n: n:', 'morph': 'dyw:0..4', 'num': 50},
-    564: ('ḥwt-nṯr', 'hut-netjer', 'l:nṯr l:ḥwt c:t d', 'nṯr:0 ḥwt:1..3'),
+    564: ('ḥwt-nṯr', 'hut-netjer', 'l:nṯr l:ḥwt c:t d', 'ḥwt-nṯr:0..3'),   # reviewer: the known ḥwt is 'filth'
     565: {'reading': 'ḥmw ḫmnw', 'say': 'hemu khemenu',
-          'roles': 'n:ḥmw n: n:ḫmnw n: n: n: n:ḥmw n: n:ḫmnw n: n: n:',
+          'roles': 'n:ḥmw n: n:ḫmnw n: n: n: n: n: n: n: n: n:',
           'morph': 'ḥmw:0..1,6..7 ḫmnw:2..5,8..11', 'num': 48},
 }
 
@@ -320,3 +320,38 @@ UNITS = [
         "written first out of respect; the enclosure O6 ḥwt, t, the house). 48: two rows each of two hobbles and four "
         "strokes, said ḥmw ḫmnw, 'forty (and) eight'. This is the last word of the papyrus.")},
 ]
+
+
+# ---- Reviewer, pass 1 (2026-12-16): corrections to the units, applied as exact replacements (each must match once) ----
+def _fix(units, w, field, old, new):
+    u = [x for x in units if x['w'] == w]
+    assert len(u) == 1, w
+    assert u[0][field].count(old) == 1, (w, field, old)
+    u[0][field] = u[0][field].replace(old, new)
+
+
+_fix(UNITS, 334, 'n', "Moldenke reads renen-f 'his name' and gives the sense 'gave the child a name'; the signs spell no verb 'give' (ḫpr is the scarab), so the reading here takes rnn as the verb (?).",
+     "Moldenke reads renen-f 'his name', files ḫpr here as 'to make' and gives the sense 'gave the child a name'; but "
+     "ḫpr is 'come into being, become', not 'make', so the reading here takes rnn 'rear' as the verb after ḫpr m (?). "
+     "The reading is doubtful.")
+_fix(UNITS, 356, 'i', "he appointed him king's son of Kush (?)", "he appointed him noble king's son of Kush (?)")
+_fix(UNITS, 374, 'l', "causing-him · as · prince", "causing-him · (as) · prince")
+_fix(UNITS, 374, 'n', "ḥr dit·f r rpꜥt:", "ḥr dit·f rpꜥt:")
+_fix(UNITS, 374, 'n', "with ·f 'him'; r 'as', 'into (the office of)'.",
+     "with ·f 'him'; no r 'as' is written before rpꜥt (nor at line 179): 'made him (into) crown prince'.")
+_fix(UNITS, 386, 'n', "m pꜣ tꜣ ḏr·f 'in the whole land' (tꜣ and ḏr·f in red;",
+     "m tꜣ ḏr·f 'in the whole land', here without pꜣ (tꜣ and ḏr·f in red;")
+_fix(UNITS, 450, 'n', "iw·f ḥr dit·f r rpꜥt 'he made him crown prince': dit·f (hand, t, w, ·f) as at line 174, here with w written, Moldenke's du-tuf 'him'.",
+     "iw·f ḥr dit·f rpꜥt 'he made him crown prince', with no r written: dit·f (hand, t, w, ·f) as at line 174, here "
+     "with w written, Moldenke's du-tuf 'him'; t, w, ·f may instead be the dependent pronoun tw·f 'him' after the "
+     "infinitive di, as in tw·f at line 171 (?).")
+_fix(UNITS, 465, 'n', "the old plural form of the genitive.",
+     "the old plural form of the genitive, which Late Egyptian also writes after a singular noun.")
+_fix(UNITS, 478, 'i', "on the day of his death.", "on the day of mooring (his death).")
+_fix(UNITS, 493, 'l', "by · ka · of", "for(?) · ka · of")
+_fix(UNITS, 493, 'i', "by (the) ka of the scribe", "for (?) the ka of the scribe")
+_fix(UNITS, 493, 'n', "in kꜣ n 'by the ka of', i.e. for the person of: in 'by' (reed, n), Moldenke's ȧn 'by';",
+     "in kꜣ n 'for the ka of' (?), i.e. dedicated to the persons named: in (reed, n), Moldenke's ȧn 'by', is taken as "
+     "the preposition n 'to, for' written with the reed, as Late Egyptian sometimes writes n before a noun (?); the "
+     "next line names the copyist ('made by the scribe Ennana'), so 'by' would make these three the makers as well; "
+     "Moldenke's 'by' is the alternative;")

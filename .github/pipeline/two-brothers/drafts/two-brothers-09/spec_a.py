@@ -190,7 +190,7 @@ COMMON_09 = {
     ('G14',): ('mr', 'mer', 'l:mr', 'imy-r:0'),
     ('A51', 'Z1'): ('šps', 'shepes', 'l:šps d', 'šps:0..1'),
     ('R14', 'G17', 'V1', 'N35'): ('wnmy', 'wenemi', 'l:wnm c:m d c:n', 'wnmy:0..3'),
-    ('G47', 'G1', 'M17', 'M17', 'D53'): ('ṯꜣy', 'tjay', 'p:ṯꜣ c:ꜣ p:y p:y d', 'ṯꜣy:0..4'),
+    ('G47', 'G1', 'M17', 'M17', 'D53'): ('ṯꜣy', 'tjay', 'p:ṯꜣ c:ꜣ p:y p:y d', 'ṯꜣi:0..4'),   # reviewer: 'carry' (ṯꜣi), not ṯꜣy 'male'
     ('S37', 'M17', 'M17', 'A40'): ('ḫwy', 'khui', 'l:ḫw p:y p:y d', 'ḫw:0..3'),
     ('D37', 'X1', 'Z7', 'I9'): ('dit·f', 'ditef', 'p:di p:t d s:·f', 'rdi:0..2 ·f:3'),
     ('F35', 'I9', 'D21', 'A40'): ('nfr', 'nefer', 'p:nfr c:f c:r d', 'nfr:0..3'),
@@ -592,3 +592,30 @@ UNITS = [
         "passive, Moldenke's mesitu 'to be brought forth'; n·k 'to you' (n, the basket k). wꜥ n sꜣ ṯꜣy 'a male child' "
         "as before.")},
 ]
+
+
+# ---- Reviewer, pass 1 (2026-12-16): corrections to the units, applied as exact replacements (each must match once) ----
+def _fix(units, w, field, old, new):
+    u = [x for x in units if x['w'] == w]
+    assert len(u) == 1, w
+    assert u[0][field].count(old) == 1, (w, field, old)
+    u[0][field] = u[0][field].replace(old, new)
+
+
+_fix(UNITS, 39, 'l', "and-one · (made) · offerings · to-them", "and-one · offering · to-them")
+_fix(UNITS, 39, 'l', "and-one · rejoiced · over-them", "and-one · rejoicing · over-them")
+_fix(UNITS, 39, 'n', "the noun of line 149, stands where a verb is expected, with no ḥr: 'one (was at) offerings to them' (?).",
+     "is taken as the infinitive of wdn 'offer', the verb from which the noun of line 149 comes (Late Egyptian often "
+     "writes an infinitive with w and plural strokes), with ḥr left out as with nhm in the clause before: 'one offered "
+     "to them'.")
+_fix(UNITS, 103, 'i', "and it spoke to his wife:", "and it (?) spoke to his wife:")
+_fix(UNITS, 103, 'n', "the speaker is the tree, which is Bata.",
+     "the speaker is taken to be the tree, which is Bata (?). The grammar would also let ḥr ḏdt carry on ḥm·f, 'his "
+     "majesty … was talking with his wife'; the words that follow are Bata's, so the tree is taken as the speaker.")
+_fix(UNITS, 159, 'i', "the Noble Lady was standing (in attendance) at the table", "the Noble Lady was standing at the table")
+_fix(UNITS, 159, 'i', "and the king was pleased with her.", "and his majesty was kind (?) to her.")
+_fix(UNITS, 159, 'n', "'Was good with her' is taken as 'was pleased with her' (?).",
+     "'Was good with her' is rendered 'was kind (?) to her', as at line 146 (part 08).")
+_fix(UNITS, 174, 'l', "give · oath · to-me · by · god", "cause · swear · to-me · by · god")
+_fix(UNITS, 174, 'i', "'Swear to me by god, saying,", "'Swear to me by God, saying,")
+_fix(UNITS, 189, 'i', "As for whatever", "“As for whatever")

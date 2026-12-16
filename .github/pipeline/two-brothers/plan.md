@@ -12,4 +12,4 @@
 | two-brothers-06 | Papyrus pages XI–XII | Moldenke 1909 pp. 28–34 | published |
 | two-brothers-07 | Papyrus pages XIII–XIV | Moldenke 1909 pp. 34–40 | published |
 | two-brothers-08 | Papyrus pages XV–XVI | Moldenke 1909 pp. 40–46 | published |
-| two-brothers-09 | Papyrus pages XVII–XIX | Moldenke 1909 pp. 46–52 | todo |
+| two-brothers-09 | Papyrus pages XVII–XX and verso | Moldenke 1909 pp. 44–52 | established |

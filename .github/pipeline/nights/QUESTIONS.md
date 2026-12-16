@@ -3445,3 +3445,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The line detector did badly on these verse-heavy pages (crops merged or missed lines); the passes read from eight 3x strips per page cut from the 600 ppi scan (not committed). Both passes agreed on every page's line count.
 - For the publishing run (kept as printed): P1273L06 جَبَسُوْنِي (dot under the first letter; sense حبسوني); P1278L02 طِفّلٌ (shadda on fāʾ); تفص on p. 1270 (for قفص); وزبر P1278L15 (for وزير); الثكلا P1278/P1279; P1277 prose ة for the pronoun ه (شعرة, عسكرة, بوزيرة, وامرة, عندة, عقدة, واعطاة, هذة). Low confidence: P1273L11 اَلْقَى (stroke like a dagger alif), P1276L11 كُلّ, P1276L13 وأَنَّ, P1276L14 مُعَصْفَرِةِ.
 - Nothing waits on the owner.
+
+## Night 376 (P1269L01–P1272L02, published 2026-12-16, unattended)
+- Library label: `Night 376 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped; no missing page inside the night (pp. 359–362 all present in the corrected scan order).
+- Misprints corrected (emend.json): P1269L05 وحياة → وحياه (ḥayyāhu); P1270L08 شعرة → شعره, تفص → قفص, فوجدة → فوجده; P1270L09 هذة → هذه.
+- Kept as printed, read by sense and noted: verse P1269L14 يَظْهَرُ (sense yuẓhiru); P1269L20 عَسَى لَعَلَّ ٱللّٰهُ; P1269L13 تَخَلَّفْتَ بِهِمْ (doubtful); P1270L06 تُرَى (read as 'mark you', doubtful); P1270L11 قَلَقُوا; P1270L13 قَيَّدَنِي ends both half-lines; P1270L17 يَرِي (tr keeps yarī, sense yarā); P1271L02 الْمُشْتَكى (mushtakī; -kā possible); P1271L04 يُرْوِي; P1271L09 hypermetric; P1271L15 اُقْرِئْكَ; P1269L17 فاختا/الفاخت without ة; the line-end و at P1269L07 kept separate (tr wa- al-aṭyāru, as nights-50).
+- Nothing waits on the owner.

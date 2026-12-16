@@ -355,3 +355,7 @@ _fix(UNITS, 493, 'n', "in kꜣ n 'by the ka of', i.e. for the person of: in 'by'
      "the preposition n 'to, for' written with the reed, as Late Egyptian sometimes writes n before a noun (?); the "
      "next line names the copyist ('made by the scribe Ennana'), so 'by' would make these three the makers as well; "
      "Moldenke's 'by' is the alternative;")
+
+
+# ---- Reviewer, pass 2 (2026-12-16): further corrections, same method ----
+_fix(UNITS, 559, 'i', "Loaves, ḥtp-loaves: 50.", "Loaves, hetep-loaves: 50.")

@@ -45,3 +45,45 @@ Left doubtful, with (?) in l / i or the doubt in the note: w4 tpyt · w67–w68 
 ### For pass 2 / the owner
 - gloss.json needs `ṯꜣi` and `ḥwt-nṯr`. The ṯꜣy entry must be "male" only. Broadenings: `in` ("for", in the colophon in kꜣ n, if the owner accepts it), `wdnw` (infinitive "offering"), plus the drafter's list (biꜣt, wḏꜣ "depart", iwi, grg, ḥtp loaf, kꜣ·k, mni).
 - Owner: U45 in kꜣ n "for (?) the ka of" against Moldenke's "by" (major change, flagged doubtful).
+
+## Pass 2
+
+Unit changes are a "Reviewer, pass 2" block at the end of `spec_a.py` and `spec_b.py` (same `_fix` method). `gen.py`
+was re-run (53 units, 559 words, 1858 signs). `gloss.json` was checked entry by entry against the text and rewritten
+where wrong (the Sonnet file is kept in the scratchpad only). By script: 154 lemmas used, 43 not in known-lemmas.json,
+all 43 now have an entry, and no entry or broadening is unused. `drycheck.py`: 0 errors of any kind, no warnings, OK.
+
+### Changes: gloss.json
+- ḥmw, ḫmnw, mḏw, dyw · gloss · major · The four number words of the verso memoranda (17 = mḏw sfḫ, 50 = dyw, 48 = ḥmw ḫmnw) were glossed as made-up nouns: ḥmw "temple (?)", ḫmnw "a kind of loaf (?)", mḏw "loaves, large loaves (?)", dyw "offering-loaves (?)". They are numerals (morph on the `num` signs, NUMNOTE) · Now "forty", "eight", "ten", "fifty" (number), in the style of the known sfḫ "seven (number)".
+- ṯꜣi, ḥwt-nṯr · gloss · major · These two lemmas (from pass 1's renaming) were missing · Added: ṯꜣi "to take, carry, bear (verb); ṯꜣy ḫw 'fan-bearer', a court title"; ḥwt-nṯr "temple, literally 'god's mansion' (noun f.; nṯr written first, out of respect)".
+- ṯꜣy · gloss · minor · The entry also carried the verb "to carry" (ṯꜣy-ḫw), which is now the lemma ṯꜣi · Now "male" only ("male (noun and adjective; sꜣ ṯꜣy 'male child, boy')").
+- ḫw · gloss · minor · "fan … ḫw ḥr wnmy nswt 'fan-bearer on the king's right'" gave the title without its verb ṯꜣy and named ṯꜣy as "bearer" · Now "fan, sunshade (noun; in the title ṯꜣy ḫw ḥr wnmy nswt …)".
+- msi · gloss · minor · "infinitive msi/mst" is an unsupported form note · Now "to give birth, bear (a child) (verb)".
+- ḫbꜣ · gloss · minor · "to wrong, harm, destroy (?)" did not give the sense the note uses ("damage, diminish") · Now "to diminish, damage, harm, wrong (?) (verb; the sense is doubtful)".
+- imy-r · gloss · minor · "one who is in the mouth/charge of" is an etymology the brief forbids, and the Late Egyptian writing mr (used here) was not mentioned · Now "overseer (title: imy-r X …; imy-r mšꜥ 'overseer of the army, general'; Late Egyptian often writes it mr)".
+- ḫsbḏ · gloss · minor · "fem. ḫsbḏt in Late Egyptian" invented a gender; the note says only that the word is spelled with d and an extra t · Now "(noun m.; Late Egyptian also writes it ḫsbd, with d and an added t)".
+- tpy · gloss · style · a bare trailing "(?)" and no sense for "first-rate" · Now "first, foremost, chief; of things, the best, first-rate (?) (adjective, the nisba of tp 'head'; fem. tpyt)".
+- sšd, ḫḫ, ḏꜥm, skm · gloss · style · "(?)" on words whose sense is settled (pass 1 settled sšd and ḏꜥm; ḫḫ "neck" and skm "complete, spend (time)" are known words) · "(?)" removed.
+- __broaden__ · gloss · minor · Checked each broadening: the old entry is copied whole (now built by script from known-lemmas.json) · biꜣt (plural biꜣyw), wḏꜣ (verb "go, depart") and mni (mniwt "mooring, death") kept with light rewording; grg's addition reworded ("a liar, the false one (?)"); ḥtp now also "peace (noun; m ḥtp 'in peace')", which the colophon uses and the known entry lacked, beside the ḥtp-loaf.
+- in, wdnw, iwi, n · __broaden__ · minor · Known entries did not cover this part's use · Added: in "also 'to, for' (?), the preposition n written with the reed (in kꜣ n 'for the ka of', dedicating a copy)"; wdnw "also the infinitive of wdn, to offer, make offerings (verb)"; iwi "also iw pw, 'it has come (to its end)', closing a copied book (colophon formula)"; n "also 'by', naming the agent after a passive participle or an infinitive (ir n N 'made by N')" (l. 182, and n pr-ꜥꜣ at l. 160) and "also 'from' (?), after a verb of departing" (l. 180, flagged doubtful in the unit).
+- Not broadened (the known entry covers the use): kꜣ (ka, bull and the particle kꜣ are all in it), ꜥm (swallow and know), mtw (narrative of the past, with its (?)), sḫr (fell, and sḫrw "matters"), ny (nw after a singular), tw (tw·f "him" after an infinitive), sr, rḫ, nb (owner), ḫpr (ḫpr m + infinitive).
+
+### Changes: units
+- U6 (w66) · i, n · minor · mḥ "filled" (?) was in l but lost in i, which ran "with a wreath (?)" · i "decked (?) with a wreath (?) of every flower about his neck"; the note says that "decked" renders mḥ "filled (with)" (?).
+- U8 (w96) · i · style · "with a team of horses" added "of horses", which ḥtr does not say · i "with a team (of horses)".
+- U52 (w553) · i · style · i used the transliteration "ḥtp-loaves", the only diacritic word in an `i` of parts 01–09 · i "hetep-loaves" (Moldenke's "hetep-bread"; the l keeps "offering-loaves").
+
+### Re-read of units.json against packet.md: checked, no change
+- All 53 units read in full with every word's signs, roles, tr and morph. The sign order matches the packet (gen.py copies it, the build compares it). Readings agree with Moldenke, or the note says why not (the scribal slips w17, w155, w223, w230, w271, w292, w361, w475, as pass 1 listed). Rubric notes match the flags.
+- Grammar labels checked: wn·in (+ ·tw / ·st / noun) + ḥr + infinitive; iw·f ḥr sḏm narrative; the Third Future iw·i r sḏm·f (U16); the conjunctive mtw (U7, flagged; U18 after imi); iw + sḏm·f of circumstance (U35); auxiliary i.irt as relative (U16, doubtful); the stative (U3 rd, U10 ꜥnḫ·kwi); the impersonal ·tw with the seated king (U4, U14, U29, U30, U32); wꜥ n as indefinite article.
+- Gaps U24 (l. 168) and U50 (l. 185): as pass 1 found; nothing to add.
+
+### Refused / not changed
+- U10 i "though wronged (?) by you" against l "wronged(?) · against(?)-you": the clause is doubtful in l, i and note; any English that keeps r "against" literally makes no sense. Left for the owner below.
+- U23 i "flew off": "off" adds no sense the Egyptian lacks (the splinter flies from the tree being cut); kept.
+- U43 i "Then he departed (?)": "then" for the narrative iw·f is the usage of parts 01–08; kept.
+- U30 l "sat · on · making" (ḥr rendered "on" where other units write "(was) …ing"): ḥms has no ḥr of its own here, so the ḥr belongs to the infinitive irt; the l is literal and readable; kept.
+
+### For the owner
+- U46 in kꜣ n "for (?) the ka of" against Moldenke's "by" (pass 1's major change; the gloss now broadens `in` to match; the owner may prefer the lemma n).
+- U10 ḫbꜣ·tw r·t: i "wronged (?) by you" versus the literal "against you"; the clause is unclear.

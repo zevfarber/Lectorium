@@ -619,3 +619,11 @@ _fix(UNITS, 159, 'n', "'Was good with her' is taken as 'was pleased with her' (?
 _fix(UNITS, 174, 'l', "give · oath · to-me · by · god", "cause · swear · to-me · by · god")
 _fix(UNITS, 174, 'i', "'Swear to me by god, saying,", "'Swear to me by God, saying,")
 _fix(UNITS, 189, 'i', "As for whatever", "“As for whatever")
+
+
+# ---- Reviewer, pass 2 (2026-12-16): further corrections, same method ----
+_fix(UNITS, 56, 'i', "lapis lazuli, with a wreath (?) of every flower about his neck,",
+     "lapis lazuli, decked (?) with a wreath (?) of every flower about his neck,")
+_fix(UNITS, 56, 'n', "Moldenke's meḥ 'to wear'.",
+     "Moldenke's meḥ 'to wear'; 'filled (with)', i.e. decked with, is the sense the English gives (?).")
+_fix(UNITS, 91, 'i', "came out with a team of horses behind Pharaoh", "came out with a team (of horses) behind Pharaoh")

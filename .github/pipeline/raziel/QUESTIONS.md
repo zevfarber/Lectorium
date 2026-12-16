@@ -1,2 +1,3 @@
 # Sefer Raziel HaMalakh — questions for the owner
-(none yet)
+- 2026-12-16, raziel-319: the boundary rule says to end at the last paragraph end on the page. This part stops at "והנה נקרא הראשון:" (p. 57 line 18), because the rest of p. 57 is a dense list of "וציורו…" lines with columns of the 72 names in the margin. raziel-320 is added for it. Meanwhile: the next run does that list, with the margin columns cropped as figures.
+- 2026-12-16, raziel-319: two possible misprints are left as printed and explained in the notes, because neither is certain. גבור״ת and הה״ת (p. 57 line 8) may be meant for גבור״ה and הה״ה, since ה and ת look alike in this font. ישר׳ (line 10) is read as ישראל, but it may stand for ישאר.

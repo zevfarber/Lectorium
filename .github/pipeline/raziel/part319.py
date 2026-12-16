@@ -1,0 +1,77 @@
+# raziel-319: scan p. 57 lines 6-18 (fol. 29a). The complete four-letter Name found in Yah spelled out and in its sums; power and act; Yahu, the name of the essence; the Explicit Name that unrolls into seventy-two (י, יה, יהו, יהוה), the seventy elders, and "their king shall pass before them" (Micah 2:13). Four boxes (מפ | ריש, יה | וה) are printed beside the passage. The page goes on with a list of the "forms" of the names (next part).
+EMEND = [(5, "כל אית", "כל אות"), (8, "חזקנים", "הזקנים")]
+CAP = ", as printed, fol. 29a"
+U = [
+# 1
+("ובזה נמצא שם של ארבע אותיות שלם, בשם י״ה במילואו, כמו ו״ה כחשבונו; עם ו״ה עולה כ״א, מוסיף בו ה׳, הוה שם שלם;",
+ "וּבָזֶה נִמְצָא שֵׁם שֶׁל אַרְבַּע אוֹתִיּוֹת שָׁלֵם בְּשֵׁם יָהּ בְּמִלּוּאוֹ כְּמוֹ וָו־הֵא כְּחֶשְׁבּוֹנוֹ עִם וָו־הֵא עוֹלֶה עֶשְׂרִים־וְאֶחָד מוֹסִיף בּוֹ הֵא הֹוֶה שֵׁם שָׁלֵם",
+ "u-va-ze nimtsa shem shel arba otiyyot shalem, be-shem Yah be-millu'o, kemo vav-he ke-cheshbono; im vav-he ole esrim ve-echad, mosif bo he, hove shem shalem;",
+ "and in this is found a name of four letters, complete, in the name Yah in its filling, like vav-he by its count; with vav-he it rises [to] twenty-one, [one] adds to it he, it is a complete name;",
+ "In this the complete four-letter Name is found in the name Yah spelled out in full, as in vav-he by its plain count. With vav-he it comes to twenty-one; add a he to it, and it is a complete Name.",
+ "Yah spelled out in full (יוד הא: 10 + 6 + 4 + 5 + 1) comes to 26, the value of the four-letter Name. The next sums are less clear: Yah (15) with vav (6) makes 21, the value of יהו, and a he (5) more makes 26 again; but the print says 'with vav-he', which would give 26, not 21. We translate as printed. כ״א is the letter-number 21.",
+ {"p": True, "nm": [8, 11, 14]}),
+# 2
+("כי הכח הוא י״ה, וכתיב: בי״ה ה׳ צור עולמים; וה׳ רמז אל הה״ת, שהם בינ״ה גבור״ת מלכות, ג׳ לג׳ מדות אחרונות;",
+ "כִּי הַכֹּחַ הוּא יָהּ וּכְתִיב בְּיָהּ אֲדֹנָי צוּר עוֹלָמִים וְהֵא רֶמֶז אֶל הַהֵאוֹת שֶׁהֵם בִּינָה גְּבוּרַת מַלְכוּת שָׁלֹשׁ לְשָׁלֹשׁ מִדּוֹת אַחֲרוֹנוֹת",
+ "ki ha-koach hu Yah, u-khetiv: be-Yah Adonay tsur olamim; ve-he remez el ha-he'ot, she-hem Bina Gevurat Malkhut, shalosh li-shlosh middot acharonot;",
+ "for the power is Yah, and it is written: in Yah the LORD [is] a rock of ages; and he [is] a hint to the he's, which are Binah, Gevurah, Malkhut, three for three last attributes;",
+ "For the power is Yah, as it is written: 'in Yah the LORD is an everlasting rock' (Isaiah 26:4). And the he points to the he's, which are Binah, Gevurah and Malkhut: three for the three last attributes.",
+ "Isaiah 26:4 (כי ביה ה׳ צור עולמים). הה״ת is read as 'the he's', the letter's name in the plural; a guess. בינ״ה and גבור״ת carry marks as if they were abbreviations; we read Binah and Gevurah, two of the ten sefirot, with Malkhut, the last of them. The last letter of גבור״ת (and of הה״ת) looks like ת, but in this font ה and ת are hard to tell apart, so it may be meant as גבור״ה; we keep ת as printed. What 'three for three last attributes' means is not clear.",
+ {"nm": [3, 5, 6]}),
+# 3
+("והפועל הוא ו״ה; כתיב: אם לא בריתי; כי אין זה בלא זה, כמו שכתוב לעיל.",
+ "וְהַפּוֹעַל הוּא וָו־הֵא כְּתִיב אִם לֹא בְרִיתִי כִּי אֵין זֶה בְּלֹא זֶה כְּמוֹ שֶׁכָּתוּב לְעֵיל",
+ "ve-ha-po'al hu vav-he; ketiv: im lo veriti; ki ein ze be-lo ze, kemo she-katuv le-eil.",
+ "and the act is vav-he; it is written: if not my covenant; for there is not this without this, as is written above.",
+ "And the act is vav-he; it is written, 'If my covenant were not…' (Jeremiah 33:25), for neither is without the other, as was written above.",
+ "Power and act, the covenant of day and night, and 'neither without the other' come from the passage just before (part 317).",
+ {"nm": [2]}),
+# 4
+("כי על זה נקרא עצם, כי כל אות לעצמו, כמו ה׳ פעמים י״ה ישר׳, ה׳ קיימת.",
+ "כִּי עַל זֶה נִקְרָא עֶצֶם כִּי כָּל אוֹת לְעַצְמוֹ כְּמוֹ חָמֵשׁ פְּעָמִים יָהּ יִשְׂרָאֵל הֵא קַיֶּמֶת",
+ "ki al ze nikra etsem, ki kol ot le-atsmo, kemo chamesh pe'amim Yah Yisra'el, he kayyemet.",
+ "for on this [account] it is called essence, for every letter [is] by itself, like five times Yah Israel, he [remains] standing.",
+ "This is why it is called the essence: every letter stands by itself, as with 'five times Yah, Israel', the he remaining.",
+ "Not understood. ישר׳ has an abbreviation mark; we read it as Israel, but it may stand for ישאר, 'will remain' ('five times Yah, the he will remain'). We translate as printed and offer no sum. ה׳ before פעמים is the number five.",
+ {"nm": [12]}),
+# 5
+("וכן כל אות מתחלף ה׳ לה׳ לבריאות התחתוני׳; בה׳ בראש עומד בגבורה בוראנו ברוך הוא.",
+ "וְכֵן כָּל אוֹת מִתְחַלֵּף הֵא לְהֵא לִבְרִיאוֹת הַתַּחְתּוֹנִים בְּהֵא בָּרֹאשׁ עוֹמֵד בִּגְבוּרָה בּוֹרְאֵנוּ בָּרוּךְ הוּא",
+ "ve-khen kol ot mitchallef he le-he li-vri'ot ha-tachtonim; be-he ba-rosh omed bi-gvura bore'enu barukh hu.",
+ "and so every letter changes, he to he, for the creations of the lower ones; with he at the head stands in might our Creator, blessed [be] he.",
+ "So too every letter changes, he for he, for the creatures below; with he at the head our Creator, blessed be he, stands in might.",
+ "The print has אית, a misprint for אות, corrected here. Obscure. The lower world made with he recalls Menachot 29b, 'this world was created with he' (העולם הזה נברא בה״א). We take each ה׳ here as the letter he, not the Name; that is a choice, and בה׳ בראש could also be read 'with the LORD at the head'.",
+ {}),
+# 6
+("והיה ראוי לאמר כי שם העצם הוא יה״ו, וכבר מפורש הוא במקום אחר בסוד עשרה אותיות, והם עשר ספירות;",
+ "וְהָיָה רָאוּי לֵאמֹר כִּי שֵׁם הָעֶצֶם הוּא יָהוּ וּכְבָר מְפֹרָשׁ הוּא בְּמָקוֹם אַחֵר בְּסוֹד עֲשָׂרָה אוֹתִיּוֹת וְהֵם עֶשֶׂר סְפִירוֹת",
+ "ve-haya ra'uy lemor ki shem ha-etsem hu Yahu, u-khevar meforash hu be-makom acher be-sod asara otiyyot, ve-hem eser sefirot;",
+ "and it would be fitting to say that the name of the essence is Yahu, and already it is explained in another place, in the secret of ten letters, and they are ten sefirot;",
+ "It would be right to say that the name of the essence is Yahu; this has been explained elsewhere, in the secret of the ten letters, which are the ten sefirot.",
+ "יה״ו, the first three letters of the Name, here with a mark; we read Yahu. The 'ten letters' may be the Name spelled out in full (יוד הא ואו הא has ten letters), but the text does not say so.",
+ {"nm": [7]}),
+# 7
+("ונקרא מפורש בעבור כי הוא מגלגל לשבעים ושנים; זה הוא מפורש, כמו שכתוב: לישועתך קויתי ה׳; ואמ׳ דוד: לישועתך קויתי ה׳; ואמר: אורך ימים אשביעהו ואראהו; י, יה, יהו, יהוה.",
+ "וְנִקְרָא מְפֹרָשׁ בַּעֲבוּר כִּי הוּא מְגַלְגֵּל לְשִׁבְעִים וּשְׁנַיִם זֶה הוּא מְפֹרָשׁ כְּמוֹ שֶׁכָּתוּב לִישׁוּעָתְךָ קִוִּיתִי אֲדֹנָי וְאָמַר דָּוִד לִישׁוּעָתְךָ קִוִּיתִי אֲדֹנָי וְאָמַר אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ יוֹד יוֹד־הֵא יוֹד־הֵא־וָו אֲדֹנָי",
+ "ve-nikra meforash ba-avur ki hu megalgel le-shiv'im u-shenayim; ze hu meforash, kemo she-katuv: li-shu'atkha kivviti Adonay; ve-amar David: li-shu'atkha kivviti Adonay; ve-amar: orekh yamim asbi'ehu ve-ar'ehu; yod, yod-he, yod-he-vav, Adonay.",
+ "and it is called explicit because it rolls [out] to seventy-two; this is the explicit [name], as it is written: for your salvation I have hoped, LORD; and David said: for your salvation I have hoped, LORD; and he said: length of days I will satisfy him and I will show him; yod, yod-he, yod-he-vav, the LORD.",
+ "It is called the Explicit Name because it unrolls into seventy-two. This is the Explicit Name, as it is written: 'I have waited for your salvation, O LORD' (Genesis 49:18), and David said, 'I have waited for your salvation, O LORD'; and he said, 'With length of days I will satisfy him, and show him' (Psalm 91:16): yod, yod-he, yod-he-vav, the LORD.",
+ "Shem ha-meforash, 'the Explicit Name'; Rashi (on Sukkah 45a) speaks of a name of seventy-two drawn from Exodus 14:19-21. The four steps set at the end in large type, י, יה, יהו, יהוה, add up to 72 (10 + 15 + 21 + 26), which may be the point here. Genesis 49:18 is Jacob's verse; the print sets it twice, the second time as David's words, and the words are not in the Psalms in this form (compare Psalm 119:166, שברתי לישועתך ה׳). Psalm 91:16 goes on 'my salvation' (בישועתי). Why these verses are cited is not explained. The steps are said by letter names, the last as Adonay.",
+ {"nm": [15, 20, 26, 27, 28, 29]}),
+# 8
+("ומשם יוצאים שבעים איש הזקנים, אשר כל העדה כלם קדושים ובתוכם יהוה, כל א׳ וא׳ בגדולתו ובגבורתו, איש חרבו על ירכו;",
+ "וּמִשָּׁם יוֹצְאִים שִׁבְעִים אִישׁ הַזְּקֵנִים אֲשֶׁר כָּל הָעֵדָה כֻּלָּם קְדוֹשִׁים וּבְתוֹכָם אֲדֹנָי כָּל אֶחָד וְאֶחָד בִּגְדֻלָּתוֹ וּבִגְבוּרָתוֹ אִישׁ חַרְבּוֹ עַל יְרֵכוֹ",
+ "u-mi-sham yots'im shiv'im ish ha-zekenim, asher kol ha-eda kullam kedoshim u-ve-tokham Adonay, kol echad ve-echad bi-gdullato u-vi-gvurato, ish charbo al yerekho;",
+ "and from there go out seventy men, the elders, for all the congregation, all of them [are] holy, and among them [is] the LORD, each one and one in his greatness and in his might, each man his sword on his thigh;",
+ "From there go out seventy men of the elders (Numbers 11:16), for 'all the congregation are holy, every one of them, and the LORD is among them' (Numbers 16:3), each in his greatness and his might, 'every man with his sword upon his thigh' (Song of Songs 3:8).",
+ "The print has חזקנים, a misprint for הזקנים, corrected here. 'Every man his sword on his thigh' is also Exodus 32:27. Sanhedrin 17a reckons the elders of Numbers 11 as seventy-two, six from each tribe. The print sets the Name in ובתוכם יהוה in large type. כל א׳ וא׳ is כל אחד ואחד, 'each one'.",
+ {"nm": [11]}),
+# 9
+("והם הולכים באור הא׳ המלך, אחר הצורה הנזכרת למטה, להוציא לאור יפיו ושבחו, ושם קדושתן בצורת׳, עליהם מלכם, שכתוב: ויעבר מלכם לפניהם וה׳ בראשם. והנה נקרא הראשון:",
+ "וְהֵם הוֹלְכִים בְּאוֹר הָרִאשׁוֹן הַמֶּלֶךְ אַחַר הַצּוּרָה הַנִּזְכֶּרֶת לְמַטָּה לְהוֹצִיא לָאוֹר יָפְיוֹ וְשִׁבְחוֹ וְשֵׁם קְדֻשָּׁתָן בְּצוּרָתָן עֲלֵיהֶם מַלְכָּם שֶׁכָּתוּב וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם וַאדֹנָי בְּרֹאשָׁם וְהִנֵּה נִקְרָא הָרִאשׁוֹן",
+ "ve-hem holkhim be-or ha-rishon ha-melekh, achar ha-tsura ha-nizkeret le-matta, le-hotsi la-or yofyo ve-shivcho, ve-shem kedushatan bi-tsuratan, aleihem malkam, she-katuv: va-ya'avor malkam lifneihem va-Adonay be-rosham. ve-hinne nikra ha-rishon:",
+ "and they walk in the light of the first, the King, according to the form mentioned below, to bring out to light his beauty and his praise, and the name of their holiness in their form, over them their king, as it is written: and their king passed before them and the LORD at their head. And behold, the first is called:",
+ "They walk in the light of the First, the King, after the figure given below, to bring his beauty and praise to light, with the name of their holiness in their form and their king over them, as it is written: 'Their king shall pass before them, and the LORD at their head' (Micah 2:13). And the first is called:",
+ "Micah 2:13. הא׳ (the alef with a mark, which can also mean 'the first') is read as a title of God, as in 'I am the first' (Isaiah 44:6); a guess. בצורת׳ is read 'in their form'. ושם may also be read וְשָׂם, 'and he set (their holiness in their form)'. The sentence ends on a colon: what follows on the page is a list of the 'forms' of the names, with names of the seventy-two in the margin, which begins the next part. The four boxes printed beside this passage hold מפ | ריש above and יה | וה below; the text does not explain them.",
+ {"nm": [3, 22], "fig": [{"f": "boxes.png", "w": 500, "h": 418, "cap": "Four boxes printed beside this passage: מפ | ריש above, יה | וה below" + CAP}]}),
+]

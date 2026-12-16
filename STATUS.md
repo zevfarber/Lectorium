@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-15 23:38 UTC_
+_Last changed: 2026-12-16 01:41 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -37,7 +37,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Azatiwada Inscription (Karatepe) + The Azatiwada Inscription (Karatepe), Phoenician** (`azatiwada`) — FINISHED: 5 of 5 parts published
 - **Sumerian King List** (`king-list`) — FINISHED: 9 of 9 parts published
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
-- **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 29 of 32 parts published
+- **The Kalpasūtra** (`kalpasutra`) — WORKING NOW: 30 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — waiting in line: 9 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — waiting in line: 43 of 56 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 98 of 648 parts published
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 374 nights published. Last log line: 2026-12-15T19:05Z (unattended, publishing run) · Night 374 (P1263L03–P1266L03, 58 lines) · 33 units incl. 3 verse blocks, nothing skipped · 2 slices, check_slic
+- **The Thousand and One Nights** — in progress: 374 nights published. Last log line: 2026-12-15T23:55Z (unattended, publishing run) · Night 375 (P1266L04–P1268L23, 62 lines) · 37 units incl. 2 verse blocks, nothing skipped · 2 slices, check_slic
 
 ## Not on any queue, not finished
 

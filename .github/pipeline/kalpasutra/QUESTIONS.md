@@ -105,3 +105,9 @@ printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups 
 - 'niggaṃtheṇa vā 2' / 'niggaṃthāṇa vā 2' (§§44–45) stand for the pair in the other gender (… niggaṃthīe vā), not the same words twice. The shared numwords.py and the generic _phrase_twice would have said 'niggaṃtheṇa vā niggaṃtheṇa vā'. Decided meanwhile: taught in the work's own hooks.py (OTHER_GENDER, and FOUR_FOODS for 'asaṇaṃ vā 4'); numwords.py left alone as outside this run's scope. Zev may want both moved into numwords.prakrit_figures.
 - Known form kei: its lemma gives Skt kecit (plural) from an earlier part; 029 uses it as singular and broadened it with kaścit. A broaden only appends, so the old lemma stands; worth a sweep.
 - §43 se kāe: printed se ("his body") translated; EM's me ("my") reported in the note only.
+
+## 2026-12-16 · draft 030 — p. as pajjosavie; bare asaṇaṃ 4; the §51 list
+- §§48–51 'vāsā-vāsaṃ p. bhikkhū ya icchijjā': p. stands before the nominative bhikkhū, where §46 writes pajjosavie. Decided meanwhile: the build expands p. there as pajjosavie (hooks.ABBR_BEFORE, keyed on the next word); 028/029 keep pajjosaviyassa. Jacobi's footnote says ABCH abbreviate it.
+- §51 'asaṇaṃ 4' without vā: spoken asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ (hooks.FOUR_FOODS_BARE). Both four-foods figures still live in the work's hooks.py, not numwords.py (as 029).
+- §51: a monk in pāovagamaṇa who also wishes to go out, eat, study — the note leaves open whether the wishes belong to the state or its preparation. Open for Zev.
+- The glosser (Sonnet) cannot read Jacobi's glossary (image-only PDF; no text layer). The reviewer checked every entry against the page images instead (8 major fixes). Worth giving future glossers an OCR of pp. 131 ff., or keeping the reviewer's full check.

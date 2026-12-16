@@ -56,3 +56,53 @@ Changes (unit index · field · severity · what was wrong · what was done). No
 ## For the run
 - novel-forms/gloss: the glossary entry for pajjosavie should be the nominative participle (it is the written §46 form and now also the spoken p. of §§48–51); check that hooks.ABBR/the build give "p." the gloss of pajjosavie and not of pajjosaviyassa in this part.
 - The source line in the part's JSON says "His footnotes of variant readings are not reproduced" — still true of the text; the notes report them, as in 028/029.
+
+# Pass 2
+
+Checked against Jacobi's glossary (printed pp. 131 ff., PDF +16; entries read from the page images, e.g. pp. 134, 153, 161, with the OCR in source/raw used only to find the page). No `t` changed.
+
+## units.json
+- 13 · i · minor · "naming this much …": the house rendering of taṃ jahā is "namely" · now "namely, this much, or this many times."
+- Fresh re-read with nothing further changed. Checked: the grammar labels in every note, l word by word, l ↔ i, jāva and taṃ c'eva restorations, and 028/029 formulas (se kim āhu bhaṃte "Why is that, venerable sir?"; the going-out phrase; "and-if" for ya). Refusals from pass 1 stand.
+
+## gloss.json (44 forms = novel-forms.json exactly, in its order; 2 broadens)
+- paccavāyaṃ · lemma · major · Skt given as pratyavāya; Jacobi has pratyapāya, and the commentary turns on apāya · now "paccavāya (Skt pratyapāya; Jacobi)", and the gloss adds the commentary's "also the warding off of it".
+- teicchiṃ · lemma · major · stem given as teicchā, which does not fit the acc. in -iṃ; Jacobi enters teicchi · now "teicchi (Skt cikitsā; Jacobi)".
+- purao-kāuṃ · lemma/gloss · major · kāuṃ was labelled "absolutive in -uṃ" with lemma Skt kṛtvā · now lemma kar- (kāuṃ in form = kartum); gloss "infinitive in form, absolutive in sense".
+- āuṭṭittae · gloss · major · "to undertake, to apply" was invented; Jacobi gives kārayitum · now "to have (it) done, to undergo … sense uncertain", lemma "Skt uncertain, perhaps ā + √vṛt; Jacobi: = kārayitum".
+- jūsie (in the long compound) · gloss · major · "devoted to, practising" contradicted the commentary (kṣapita-śarīra) · now "wasted, emaciated (by the commentary …)", with the Skt marked uncertain. Jacobi gives no Skt, only "see notes".
+- māraṇ’ (same compound) · lemma · major · "māraṇa (Skt māraṇa) dying, death": Skt māraṇa means "killing" · now "= maraṇa, Skt maraṇa; the long ā by the commentary an old-language vṛddhi".
+- aṃtiya (same compound) · lemma · minor · "Skt āntika; perhaps" · now "Skt antika, as in Jacobi's māraṇāntika".
+- paḍiyāikkhie · lemma/gloss · major · given as pratyākhyāta "renounced"; Jacobi has pratyākhyāyin, and published 028 has paḍiyāikkhiya (pratyākhyāyin; Jacobi) · now the same lemma, noting the commentary's pratyākhyāta, glossed "one who has renounced".
+- vihāra-bhūmiṃ · gloss · major · "perhaps for study (sense uncertain)" was invented · now "ground for walking; by the commentary a going to the shrines".
+- viyāra-bhūmiṃ · lemma/gloss · minor · "perhaps vicāra … sense uncertain": Jacobi gives vicāra, and the commentary is explicit · now "Skt vicāra; Jacobi", "going out", plus the commentary's sense.
+- dūijjattae · lemma/gloss · minor · "to go away, travel on … per Jacobi's reading" misstates the source · now the commentary's hiṇḍitum, "to wander", with Jacobi's two guesses as guesses; "-ttae" relabelled as an unusual -attae.
+- pavattiṃ · lemma/gloss · minor · "perhaps pravartin … sense uncertain": Jacobi gives pravartaka, and the commentary defines the office · now "Jacobi: pravartaka; the i-stem may rather answer to pravartin, uncertain", and the gloss gives the commentary's sense.
+- vigaiṃ · lemma/gloss · minor · "perhaps vikṛti" (Jacobi gives vikṛti); "(such as milk, ghee, oil) 'delicacy'" · now "Skt vikṛti; Jacobi", "a rich food, 'transformation', one of the vikṛtis" (as 027).
+- evaiyaṃ · lemma · minor · "Skt uncertain; perhaps evatika" · now "Jacobi: evatika, iyat".
+- evaikhutto · lemma · minor · split as "evai + khutto" with "perhaps kṛtvas" · now "evaikhutto (Skt iyatkṛtvas; Jacobi)", -khutto = kṛtvas as in tikkhutto.
+- ābbhaṇunnāe · lemma · minor · lemma built on the misprint (ābbhaṇunnāa) · now "abbhaṇunnāya (Skt abhyanujñāta; Jacobi); printed here with ā, probably a misprint".
+- aṇāpucchittā · lemma/gloss · minor · "a-ṇa + āpuch" garbled · now "Skt an-āpṛcchya; Jacobi"; negative absolutive aṇ- + āpucch-.
+- āpucchiuṃ, āpucchittā · lemma/gloss · minor · "āpuch (Skt ā-pracch)", "infinitive in -uṃ" · now "āpucch- (Skt ā + √pracch; Jacobi)", "infinitive in -iuṃ, Skt -tum".
+- viyarejjā · lemma/gloss · minor · "perhaps vi-tṝ", "optative 3rd" · now "vi + √tṝ; Jacobi: = vitareyuḥ"; -ejjā serves sg. and pl., here 3rd pl.
+- pajjosavie · lemma · minor · "Skt uncertain; perhaps paryuṣita" · now in the form of 027's pajjosaviya lemma (past participle of pajjosav-, Jacobi pari + √vas; cf. Skt paryuṣita).
+- gaṇaharaṃ · gloss · minor · did not match the house rendering · now "'troop-holder', gaṇadhara, head of a gaṇa" (019).
+- gaṇāvaccheyayaṃ · gloss · minor · "division-leader" was a guess · now the commentary's office (leads parties out and provides for them); Jacobi credited for the Skt.
+- uvajjhāyaṃ · gloss · style · matched to 001 ("Upādhyāya, a monk who teaches the scriptures").
+- tavo-kammaṃ · lemma/gloss · minor · lemma "tavo" · now "tava (Skt tapas)", with tavo- = tapo- as the first member (as 026); kamma "work, act", tavo-kamma "a work of austerity".
+- tubbhehiṃ · gloss · style · added Skt yuṣmābhiḥ and the respectful plural (as 003).
+- annaṃ, paoyaṇaṃ, evaiyaṃ, orālaṃ · gloss · minor · "acc. sg. neut." · now "nom./acc. sg. neut.", general to the form.
+- annayariṃ · lemma · minor · lemma given as the feminine annayarī · now "annayara (Skt anyatara; fem. annayarī)".
+- orālaṃ · gloss · style · "severe" dropped (it was pinned to this line) · now "great, noble, grand", as 001.
+- uvasaṃpajjittā, aṇavakaṃkhamāṇe, pariṭṭhāvittae, pāovagae, uccāraṃ, apacchima, saṃlehaṇā · lemma/gloss · style · Jacobi's equivalents credited; "causative" added to pariṭṭhāv-; "feces" dropped; saṃlehaṇā glossed as in the notes.
+- __broaden__ taṃ · minor · removed: "taṃ jahā" is already covered by the known gloss "that (nom./acc. sg. neut.)" (001 l "that as-follows"), and the known form jahā carries "namely".
+- __broaden__ kālaṃ · minor · "also 'death'" stated an interpretation as a sense · now "also as object, 'the time (of death)' … an interpretation".
+- __broaden__ jaṃ · kept: the known gloss lacks acc. sg. masc. "whom".
+
+## Refused (pass 2)
+- bhikkhū, icchijjā, āyariyaṃ, icchāmi, jāṇaṃti, gāmāṇugāmaṃ, viharittae, pāsavaṇaṃ, sajjhāyaṃ, karittae, jāgarittae, and the members bhatta and pāṇa: correct as given (Jacobi icch- √iṣ, āyariya ācārya, jāgarittae jāgaritum, pāsavaṇa prasravaṇa, etc.); left unchanged.
+- jūsaṇā "perhaps joṣaṇā": kept with "perhaps" and "Jacobi: see notes"; no better source.
+- pavatti: Jacobi's pravartaka is credited, and pravartin is offered only as uncertain, not as a correction of Jacobi.
+
+## Open
+- None blocking. (Pass 1's points are answered: the "p." gloss comes from hooks.ABBR_BEFORE, and °rāgaṃ BE stays as printed.)

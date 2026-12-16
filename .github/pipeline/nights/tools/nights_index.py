@@ -247,7 +247,11 @@ SKIPPED_IN_PRINT = {261}
 # (2026-11-29) Likewise Night 240: vol. 2 pp. 42-43 (PDF 974-975) are missing from the scan, and
 # they held the end of Night 239 and the formula and opening of Night 240. Night 239 ends at the
 # foot of p. 41 (P951L23) with its ending lost; Night 240 begins at the head of p. 44 (P954L01).
-LOST_OPENINGS = {"P914L01": 220, "P932L01": 231, "P954L01": 240}
+# (2026-12-16) Likewise Night 378: vol. 2 pp. 364-365 (not 360 and 365 as pagemap.json first had it;
+# see pagemap.py, PRINTED_OVERRIDE) are missing from the scan, and they held the end of Night 377 and
+# the formula and opening of Night 378. Night 377 ends at the foot of p. 363 (P1273L21, mid-poem) with
+# its ending lost; Night 378 begins at the head of p. 366 (P1276L01, mid-poem).
+LOST_OPENINGS = {"P914L01": 220, "P932L01": 231, "P954L01": 240, "P1276L01": 378}
 # Archived lines that belong to no night: a night ends before them (2026-11-27). The vol. 1
 # colophon: the "rest of the tale is in the second quarter" heading and the editor's afterword.
 NOT_STORY = {"P909L06": "end of vol. 1: continuation heading and editor's colophon, P909L06-P910L21"}
@@ -259,11 +263,16 @@ def _page(ref):
 
 def _scan_missing():
     """Archive page numbers of vol. 2 pages absent from the scan (910 + printed page)."""
-    try:
-        with open(os.path.join(os.path.dirname(ARCHIVE), "source", "pagemap.json"), encoding="utf-8") as fh:
-            return {910 + n for n in json.load(fh).get("missing_printed_vol2", [])}
-    except (OSError, ValueError):
-        return set()
+    try:  # pagemap.missing_printed carries the 2026-12-16 correction (p. 364 missing, not p. 360)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from pagemap import missing_printed
+        return missing_printed()
+    except Exception:
+        try:
+            with open(os.path.join(os.path.dirname(ARCHIVE), "source", "pagemap.json"), encoding="utf-8") as fh:
+                return {910 + n for n in json.load(fh).get("missing_printed_vol2", [])}
+        except (OSError, ValueError):
+            return set()
 
 
 SCAN_MISSING = _scan_missing()

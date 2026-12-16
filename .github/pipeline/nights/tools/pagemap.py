@@ -20,9 +20,28 @@ def excluded(pdf_page):
     return pdf_page in EXCLUDE
 
 
+# Reading-order correction for vol. 2 pp. 359-366 (2026-12-16, transcribing run; see QUESTIONS.md).
+# pagemap.json's `uncertain` note asked the first run that read these pages to archive them in the
+# order the text runs. The page joins settle it: PDF 1294 (header blotted, "36?") carries on the
+# 2nd-cage poem of p. 359 and introduces the nightingale whose poem opens PDF 1293 (p. 361), so it
+# is p. 360; PDF 1296 (header read 364) ends "هذا ما كان" and PDF 1295 (p. 363) begins "من امر انس
+# الوجود", so it is p. 362. Pages 360-363 are all present; the two pages the scan lacks are 364 and
+# 365 (between p. 363, ending mid-poem to the fisherman, and p. 366). source/ is not edited by runs,
+# so the correction lives here: PRINTED_OVERRIDE maps those PDF pages to their archive page, and
+# MISSING_FIX corrects missing_printed_vol2 (360 -> 364).
+PRINTED_OVERRIDE = {1294: 1270, 1293: 1271, 1296: 1272, 1295: 1273}
+MISSING_FIX = {'drop': {360}, 'add': {364}}
+
+
+def printed(pdf_page):
+    """Archive page number of an absolute PDF page (PDF - 22, except the overrides above)."""
+    return PRINTED_OVERRIDE.get(pdf_page, pdf_page + PDF_TO_PRINTED)
+
+
 def missing_printed():
     """Archive page numbers (910+n) of the volume-2 pages absent from the scan."""
-    return {VOL2_OFFSET + n for n in _PM['missing_printed_vol2']}
+    ns = (set(_PM['missing_printed_vol2']) - MISSING_FIX['drop']) | MISSING_FIX['add']
+    return {VOL2_OFFSET + n for n in ns}
 
 
 def volume(pdf_page):

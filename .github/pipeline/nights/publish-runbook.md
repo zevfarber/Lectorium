@@ -248,6 +248,8 @@ pages as the print numbers them (archive pp. 915–921 → "vol. 2, Calcutta 183
 volume 1 into volume 2 cites both ("vol. 1, printed pp. 905–910, and vol. 2, printed pp. 4–6").
 
 Some volume-2 pages are missing from the only scan (`source/pagemap.json`, `missing_printed_vol2`).
+(2026-12-16: for vol. 2 pp. 359–366 the missing pages are 364 and 365, not 360 and 365 as that list
+says; `tools/pagemap.py` `missing_printed()` carries the correction — use it, not the raw list.)
 A night that spans one is published with the gap, marked the way step 2 of the skipped-passage
 procedure above marks one: end the sense unit at the last line before the missing page, close its
 `l` and `i` with ` […]`, give it the `n` "A passage is skipped here for now." (append it if the unit

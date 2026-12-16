@@ -18,7 +18,7 @@ every low-confidence verdict, for the LOG.
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pagemap import excluded, volume  # vol. 2 and its excluded pages (2026-11-20)
+from pagemap import excluded, volume, printed  # vol. 2, its excluded pages (2026-11-20), reading-order overrides (2026-12-16)
 
 PDF_TO_PRINTED = -22  # from PDF 460 on (vol. 1 scan has three duplicate leaves; check each header)
 
@@ -52,9 +52,8 @@ def main():
         k = next((n for n, x in enumerate(pages[p]) if prev and x['t'].strip() == prev.strip()), None)
         pages[p].insert(0 if k is None else k + 1, L)
     lines = []
-    for p in range(p0, p1 + 1):
-        if excluded(p): continue
-        pp = p + PDF_TO_PRINTED
+    for p in sorted((q for q in range(p0, p1 + 1) if not excluded(q)), key=printed):  # archive in reading order
+        pp = printed(p)
         for n, L in enumerate(pages[p], 1):
             e = {'ref': f'P{pp:02d}L{n:02d}', 't': L['t']}
             for k in ('v', 'h'):
@@ -65,7 +64,7 @@ def main():
                        + (' — vol. 2 pages are archived as 910 + the printed page number' if v2 else ''),
             'scan': 'archive.org aliflailaorbook02unkngoog, 600 ppi bilevel, re-ordered (source/pagemap.json)' if v2
                     else 'archive.org aliflailaorbooko01macn, 300 ppi',
-            'pages': f'printed pp. {p0 + PDF_TO_PRINTED}-{p1 + PDF_TO_PRINTED} (PDF pages {p0}-{p1})',
+            'pages': f'printed pp. {min(printed(q) for q in pages)}-{max(printed(q) for q in pages)} (PDF pages {p0}-{p1})',
             'method': 'Tesseract draft (tools/td/calc.traineddata) corrected against 2x line crops and page bands by one agent; independent second full transcription; disagreements adjudicated by a third agent against the images. Prose is the bare rasm as printed; verse carries the edition\'s vowel marks, hemistichs separated by " * " (v); headings and night labels marked h; trailing filler written "—".',
             'lines': lines}
     json.dump(arch, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

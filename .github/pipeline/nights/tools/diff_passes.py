@@ -11,7 +11,9 @@ where i1/i2 are 0-based indices into pass1/pass2 (None when a line exists in onl
 kind is "word" (a differing word span) or "MISSING LINE". Prints a summary. The adjudicator
 agent (prompts/adjudicate.md) decides each entry from the images.
 """
-import json, re, sys, difflib
+import json, os, re, sys, difflib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pagemap import excluded  # placeholder pages are never transcribed (2026-12-16)
 
 def norm(s):
     return re.sub(r'\s+', ' ', s.replace('—', ' — ')).strip()
@@ -20,6 +22,7 @@ def main():
     run, p0, p1 = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
     disputes, total = {}, 0
     for p in range(p0, p1 + 1):
+        if excluded(p): continue
         a = json.load(open(f'{run}/p{p:03d}/pass1.json', encoding='utf-8'))
         b = json.load(open(f'{run}/p{p:03d}/pass2.json', encoding='utf-8'))
         A = [norm(x['t']) for x in a]; B = [norm(x['t']) for x in b]

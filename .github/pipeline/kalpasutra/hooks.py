@@ -67,8 +67,20 @@ ABBR_BEFORE = {('p.', 'bhikkhū'): ('pajjosavie', 'who has entered upon (the rai
                                                 'the past participle of pajjosav-, with bhikkhū; written out in Sāmācārī §46)')}
 
 
-def abbr_exp(c, nxt):
-    """The words an abbreviation stands for here, and their meaning: (expansion, meaning)."""
+# 031 (Sām. §§53, 55, 56): 'vāsā-vāsaṃ p. (no) kappai niggaṃthāṇa vā niggaṃthīṇa vā' — where the rule is for the
+# Nirgranthas in the plural, p. stands for the genitive plural pajjosaviyāṇaṃ, as Sāmācārī §§9, 10, 17 write it out
+# ('vāsā-vāsaṃ pajjosaviyāṇaṃ (no) kappai niggaṃthāṇa vā niggaṃthīṇa vā'). Keyed on niggaṃthāṇa within the next
+# three words. (028 §27 and 029 §§40, 42, 44 were published with pajjosaviyassa there: QUESTIONS.md, 2026-12-16.)
+P_PLURAL = ('pajjosaviyāṇaṃ', 'of (the monks and nuns) who have entered upon (the rains-residence) (genitive plural of '
+                              'the past participle of pajjosav-, with niggaṃthāṇa vā niggaṃthīṇa vā; written out in '
+                              'Sāmācārī §§9, 10 and 17)')
+
+
+def abbr_exp(c, nxt, after=()):
+    """The words an abbreviation stands for here, and their meaning: (expansion, meaning).
+    nxt is the next word's core; after, the cores of the next few words (nxt first)."""
+    if c == 'p.' and 'niggaṃthāṇa' in list(after)[:3]:
+        return P_PLURAL
     return ABBR_BEFORE.get((c, nxt)) or (ABBR[c], ABBR_MEANING[c])
 
 
@@ -396,7 +408,8 @@ def assemble(p, units, gloss):
             br = k > 0 and w['line'] != got[k - 1]['line']
             if w.get('abbr'):
                 dev = dev_of(c)
-                exp, meaning = abbr_exp(c, got[k + 1]['core'] if k + 1 < len(got) else None)
+                exp, meaning = abbr_exp(c, got[k + 1]['core'] if k + 1 < len(got) else None,
+                                         [x['core'] for x in got[k + 1:k + 4]])
                 note = (f'not a word: Jacobi’s abbreviation (as in the manuscripts) of “{exp}”, '
                         f'{meaning}; said in full')
                 morph = [{'lemma': exp, 'gloss': note, 'g': [0]}]

@@ -33,5 +33,5 @@
 | kalpasutra-028 | The rains-residence: going out on fast days, the drinks allowed, and rain on the begging round | Jacobi pp. 88–89 | published |
 | kalpasutra-029 | The rains-residence: shelter from rain, company under one roof, food unassigned, a wet body, and the eight minute things | Jacobi pp. 90–91 | published |
 | kalpasutra-030 | The rains-residence: asking the teacher's leave — to go out, to take rich food, for treatment, for austerity, and for the last fast | Jacobi p. 92 | published |
-| kalpasutra-031 |  | Jacobi p. 93 | todo |
+| kalpasutra-031 | The rains-residence: leave to go out while robes dry, and the care of beds, seats and the ground | Jacobi p. 93 | established |
 | kalpasutra-032 |  | Jacobi pp. 94–95 | todo |

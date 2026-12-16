@@ -229,6 +229,8 @@ def words_of(t):
                     break
                 if re.match(r'[\[(‘0-9]', toks[k + 1]):   # never join into a bracket, a quotation or a figure
                     break
+                if re.search(r'[.,;:?!]’$', raw):    # 031 (Sām. §52): a ’ after punctuation closes a quotation, even one
+                    break                            # Jacobi never opened ('ṭhāittae.’ atthi'); it is never an elision
                 if raw.endswith('’') and not re.match(r'[aāiīuūeo]', toks[k + 1]):   # an elision ’ stands before a vowel;
                     break                                                         # before a consonant it closes a quotation
                 k += 1

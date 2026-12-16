@@ -111,3 +111,9 @@ printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups 
 - §51 'asaṇaṃ 4' without vā: spoken asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ (hooks.FOUR_FOODS_BARE). Both four-foods figures still live in the work's hooks.py, not numwords.py (as 029).
 - §51: a monk in pāovagamaṇa who also wishes to go out, eat, study — the note leaves open whether the wishes belong to the state or its preparation. Open for Zev.
 - The glosser (Sonnet) cannot read Jacobi's glossary (image-only PDF; no text layer). The reviewer checked every entry against the page images instead (8 major fixes). Worth giving future glossers an OCR of pp. 131 ff., or keeping the reviewer's full check.
+
+## 2026-12-16 · draft 031 — p. as pajjosaviyāṇaṃ; 028/029 published with the singular
+- §§53, 55, 56 'vāsā-vāsaṃ p. (no) kappai niggaṃthāṇa vā niggaṃthīṇa vā': where the rule is for the Nirgranthas in the plural, Sām. §§9, 10, 17 write pajjosaviyāṇaṃ. Decided meanwhile: hooks.abbr_exp now expands p. as pajjosaviyāṇaṃ whenever niggaṃthāṇa is among the next three words. The same construction was published with pajjosaviyassa (spoken and glossed) in 028 §27 and 029 §§40, 42, 44 ('p. iha khalu niggaṃthāṇa'); those stories were not rebuilt (outside one part per firing). A rebuild of 028 and 029 would correct them; open for Zev.
+- §56 has no kappai: understood from §55, shown as '(are allowed)' in `i`.
+- §52's closing ’ after ṭhāittae with no opening quote: read as a stray mark (the rule is not a speech); `l`/`i` use no quotation marks there.
+- The §53/§54 lists (aṇuccā-kuiya, aṇaṭṭhā-baṃdhi, amiyāsaṇiya, aṇātāviya) are rendered after the commentary as Jacobi reports it (notes pp. 124–125); the long ā of aṭṭhā- stays unexplained.

@@ -54,3 +54,51 @@ Count (one per row of the table): **major 3** (unit 1 ṭhāittae; units 7 and 9
 - **Unit 4 `i` "If he agrees"**: kept, as in 030 ("If they grant him leave").
 - **"the samitis … walking, speaking, taking and setting down"** (unit 7): standard and not attributed to anyone. Kept.
 - **The establish-log flags** (vihāra-bhūmiṃ, sejjāsaṇieṇaṃ): these concern `t`, which is out of scope. Not touched.
+
+## Pass 2
+
+Units numbered from 0 as in Pass 1. `t` not touched (asserted). Edited by script (json load/dump, ensure_ascii=False,
+indent 1). Jacobi's notes on §§52–56 (pp. 124–125 = PDF 140–141) and every glossary entry cited below were read
+again from the page images at zoom 3 (apaḍinnavittā at 8).
+
+### Changes
+
+| file · unit/form | field | severity | what was wrong | what was done |
+|---|---|---|---|---|
+| units · 1 | n | minor | Jacobi's glossary was quoted as "a-pratijñāpya". The print (p. 131) has a-pratijñapya. | Quoted as printed, and the form named as the causative absolutive of prati-jñā. |
+| units · 7 | n | minor | The note said the commentary "takes kuc as 'to move'". The commentary writes "kuñca parispande", a root kuñc, and analyses uccā + akucā as one feminine compound agreeing with the bed, which accounts for the long ā. | Corrected to the commentary's root and analysis. |
+| units · 7 | n | minor | The commentary on an-arthaka-bandhin was given as "once or two, three, four times". The commentary has ekavāro 'pi, "even once". | Changed to "even once, or two, three or four times". |
+| units · 7 | n | minor | The samitis were listed as "walking, speaking, taking and setting down", which leaves out begging and voiding (five samitis). | The list was completed. |
+| units · 8 | n | style | Tahā tahā was glossed "so and so", which in English means an unnamed person. | Changed to "so, so", as in `l`. |
+| units · 8 | n | minor | durārāhae was given only as durārādhaka. Jacobi's glossary gives ārāhaya, with ārādhaka beside it, as ārādhya (dur° §53, su° §54). | Jacobi's entry was added. |
+| gloss · ṭhāittae | lemma, gloss | major | It was called the "causative of ṭhā", with "to set up, take up (a posture)". That is pass 1's error in units. Jacobi has ṭhāittae = sthātum. | Changed to ṭhā- (√sthā), "to stand", the infinitive, with ṭhāṇaṃ ṭhāittae "to stand a stance". |
+| gloss · __broaden__ ṭhāṇaṃ | — | major | The gloss was "posture … 'to take up a posture'", which follows the same causative misreading. | Changed to "stance: by the commentary the upright stance (ūrdhvasthāna) of kāyotsarga". It adds to the known gloss "place, state". |
+| gloss · aṇuccā-kuiyassa, uccā-kuiyassa | all | major | "kuiya (uncertain)", "second member uncertain", and the members split as aṇuccā + kuiya. Jacobi has aṇucca/ucca and akuiya = a-kucika, and the commentary explains them. | Members are now aṇucca/ucca + akuiya, the long ā explained, and the sense given from the commentary: not high and steady / high and steady (bed of laths). |
+| gloss · aṇaṭṭhā-baṃdhissa, aṭṭhā-baṃdhissa | all | major | aṭṭhā was "perhaps artha or aṣṭa, uncertain" and baṃdhi was marked "uncertain". The commentary has an-arthaka-bandhin. | aṭṭhā is now = artha by the commentary, with the long ā unexplained; the sense is "needlessly" / "for a purpose"; baṃdhi = bandhin. |
+| gloss · aṇātāviyassa, āyāviyassa | lemma, gloss | major | "Skt (an-)ātāpika or -ātāpita, uncertain" offered an invented ātāpika. Jacobi has ātāviya = ātāpita, the participle (āyāv-, °iya part.). | Lemma corrected to ātāpita, the participle of the causative. Gloss "(not) sunned; one who has (not) sunned his things", with the commentary's sense. |
+| gloss · amiyāsaṇiyassa, miyāsaṇiyassa | all | minor | One entry for two members, marked "uncertain". Jacobi has amiya/miya = (a-)mita and °āsaṇiya, an adjective from āsaṇa. | Split into amiya/miya + āsaṇiya, as sejjāsaṇiya is split. The commentary's abaddhāsana "whose seat is not fixed" was added. |
+| gloss · apaḍinnavittā | lemma, gloss | minor | "prati-jñāpay- or pari-jñāpay-": pari- is invented. | Changed to Jacobi's a-pratijñapya, a- + the absolutive of the causative of prati-√jñā, with the sense marked uncertain as in the units. |
+| gloss · pāya-puṃchaṇaṃ | lemma | minor | "proñchana; as Jacobi's glossary, uncertain". Jacobi gives proñchana without doubt; the doubt is over what the thing is. | Lemma "Skt proñchana; Jacobi". The doubt (foot-wiper or dust-whisk) was moved into the gloss. |
+| gloss · khela-mattae | lemma | minor | "Skt kheṭa or śleṣman": kheṭa is invented. | Changed to "Jacobi: śleṣman; the Sanskrit form behind it uncertain", as in unit 16. |
+| gloss · uccāra-/pāsavaṇa-/khela-mattae | lemma, gloss | minor | The lemma was "mattaa", and the ending was given as "nom. sg. masc." without comment, though mattagāiṃ in the same rule is neuter. | Lemma mattaga (mātraka; Jacobi). Gloss: nom. sg. in -e, g lost; the masculine ending although the plural is neuter. |
+| gloss · osaṇṇaṃ | lemma, gloss | minor | Only "utsanna or avasanna; uncertain"; Jacobi's prāyeṇa was missing. | Jacobi's prāyeṇa and the commentary's bāhulyena were added. The derivation is still marked uncertain. |
+| gloss · āyāṇam eyaṃ | gloss | minor | "entrance (of fault or karma)": the karma sense has no source; pass 1 removed it from the units. | Changed to Jacobi's ādāna = kāraṇa, "cause, source (of fault)". |
+| gloss · suārāhae | lemma | minor | "Skt su-ārādhaka" is not a Sanskrit form; the stem was "ārāhaa". | Changed to suārāhaya (su- + ārāhaya, Skt ārādhaka; Jacobi ārādhya). |
+| gloss · ahā-sannihie | lemma, gloss | minor | The member was "sannihia"; Jacobi has ahāsannihiya. No form label was given. | Changed to sannihiya, labelled as the past participle. |
+| gloss · muhuttagaṃ | lemma | minor | "Skt muhūrta + the suffix -ga" mixes Prakrit and Sanskrit. | Changed to "Skt muhūrtaka; Jacobi muhūrta(ka)"; adverbial of time. |
+| gloss · payāvittae | lemma | style | "causative of pa + tap; Skt pratāpay-" put the Prakrit prefix into the analysis. | Changed to "pra + √tap"; Jacobi pratāpitum added. |
+| gloss · kā’-ussaggaṃ, kā’-ussagaṃ | lemma | style | A lemma "kā" is not a stem. | Changed to kāya, written kā’ (y lost, a elided before the vowel). |
+| gloss · uccāra-pāsavaṇa-bhūmīo | lemma | style | The lemma was "bhūmī". | Changed to the stem bhūmi. |
+
+Count: **units: major 0, minor 4, style 1** (5 changes). **gloss: major 5, minor 10, style 3** (18 rows; paired forms counted once per row).
+
+### Considered and refused
+- Unit 1 "the one that marks kāyotsarga" for the commentary's "tac ca kāyotsargalakṣaṇam": a fair rendering. Kept.
+- Unit 11: the commentary reads "tau uccārapāsavaṇabhūmīo" and "tao mattaya (!)" (§56). These are readings of the commentary, not of the text, and do not need a note.
+- Jacobi's glossary also lists a positive paḍinnavittā = pratijñaptvā at "S. 18". The text of §18 (part 027) has vinnav-, so the reference is probably to a variant. It was not cited, to avoid confusion.
+- __broaden__ tahā ("tahā tahā (repeated), 'so, so', in each case in that measure"): a real addition to "so, thus; correlative of jahā". Kept.
+- gloss hemaṃta-gimhāsu (the -āsu "after vāsāsu", uncertain): agrees with the hedged unit 12 note. Kept.
+- Unit 0 `i` "his foot-wiper" despite the doubt over the dust-whisk: the note carries the doubt. Kept, as in pass 1.
+- gloss taṇā "nom. pl. in -ā; Skt tṛṇa is neuter": correct as stated. Kept.
+
+Check by script: every form in novel-forms.json has a non-empty gloss entry; both __broaden__ keys are in known-forms.json.

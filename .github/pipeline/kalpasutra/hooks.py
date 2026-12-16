@@ -61,6 +61,17 @@ ABBR_MEANING = {'ṇ. a. p.': 'of the Arhat, chosen of men (the emphatic particl
                                         'pavisittae infinitives; written out in Sāmācārī §§20–21)'}
 
 
+# 030 (Sām. §§48–51): 'vāsā-vāsaṃ p. bhikkhū ya icchijjā' — before the nominative bhikkhū, p. stands for the nominative
+# pajjosavie, as §46 writes it out ('vāsā-vāsaṃ pajjosavie bhikkhū ya icchijjā'), not the genitive of 028/029.
+ABBR_BEFORE = {('p.', 'bhikkhū'): ('pajjosavie', 'who has entered upon (the rains-residence) (nominative singular masculine of '
+                                                'the past participle of pajjosav-, with bhikkhū; written out in Sāmācārī §46)')}
+
+
+def abbr_exp(c, nxt):
+    """The words an abbreviation stands for here, and their meaning: (expansion, meaning)."""
+    return ABBR_BEFORE.get((c, nxt)) or (ABBR[c], ABBR_MEANING[c])
+
+
 def _abbr_at(toks, ab):
     """The printed tokens are the group ab: '' if exactly, the punctuation if the last dot is printed as ';' (§31 "p. v;"),
     None if not."""
@@ -378,14 +389,14 @@ def assemble(p, units, gloss):
             br = k > 0 and w['line'] != got[k - 1]['line']
             if w.get('abbr'):
                 dev = dev_of(c)
-                exp = ABBR[c]
+                exp, meaning = abbr_exp(c, got[k + 1]['core'] if k + 1 < len(got) else None)
                 note = (f'not a word: Jacobi’s abbreviation (as in the manuscripts) of “{exp}”, '
-                        f'{ABBR_MEANING[c]}; said in full')
+                        f'{meaning}; said in full')
                 morph = [{'lemma': exp, 'gloss': note, 'g': [0]}]
                 for part in K.WORD_DEV.findall(dev):     # the reader's word pattern stops at ॰: key each initial
                     if part in glossary and exp not in glossary[part]:
                         glossary[part] += ' · (with ॰) ' + c + ' = ' + exp
-                    glossary.setdefault(part, c + ' — abbreviation of ' + exp + ' (' + ABBR_MEANING[c] + ')')
+                    glossary.setdefault(part, c + ' — abbreviation of ' + exp + ' (' + meaning + ')')
             elif re.fullmatch(r'[0-9]+', c):
                 dev = c.translate(str.maketrans('0123456789', '०१२३४५६७८९'))
                 morph = [{'lemma': c, 'gloss': 'repeat the word before (the manuscripts’ sign that it is said twice)', 'g': [0]}]
@@ -404,13 +415,13 @@ def assemble(p, units, gloss):
                      ([{'s': dtrail, 'tr': ' ', 'role': 'punct'}] if dtrail else [])
             ent = {'reading': c, 'glyphs': glyphs, 'morph': morph}
             if w.get('abbr'):
-                ent['say'] = ABBR[c]
+                ent['say'] = exp
             if br:
                 ent['br'] = True
             words.append(ent)
             sep = '\n' if br else '' if w.get('glue') else ' '
             t_parts.append(sep + w['lead'] + dev + (' ' + dtrail if dtrail and dtrail[0] in '।॥' else dtrail))
-            tr_parts.append(sep + ('⟨' + ABBR[c] + '⟩' + w['trail'] if w.get('abbr') else w['raw']))
+            tr_parts.append(sep + ('⟨' + exp + '⟩' + w['trail'] if w.get('abbr') else w['raw']))
         s = {'t': ''.join(t_parts).strip(' '), 'tr': ''.join(tr_parts).strip(' '), 'l': (u.get('l') or '').strip(), 'words': words}
         for f in ('i', 'n'):
             if (u.get(f) or '').strip():

@@ -1,7 +1,9 @@
 # King & Thompson 1907, "The Persian Text", Column IV — transliteration as printed, read from the page images
 # (archive.org sculpturesinscri00brituoft, leaves 180–197). One rock line per line, "N<TAB>text". Notation as in kt1907-col1.txt.
-# Only §51–69 (ll. 1–88) so far. §70 (ll. 88–92, the paragraph about the inscription itself) is badly worn and is
-# not transcribed yet: l. 88 stops after §69 (par[ibar]â). Small changes from the print, all mechanical:
+# §70 (ll. 88–92, the paragraph about the inscription itself) is badly worn; Zev chose (2026-12-17) to include it with
+# the gaps marked. Where the print runs a gap straight into a restored word (ll. 89–90 "dipi[ . . . . . ty]âm",
+# "âkhar[ . . . . . niyap]išam", "iš[ . . y]âdâ", l. 92 "dahyâ[va . . ]ara"), the gap and the restored word are written
+# as two words. Small changes from the print, all mechanical:
 #   gaps printed with 2, 3 or 5 dots are written with the standard lacuna mark [. . . .] (ll. 44, 49, 54, 65, 68, 69,
 #   76, 88); where the print runs a gap into a word, the gap is set off as its own word only where K&T's notes show a
 #   division wedge (l. 44 "Auramazd[â] [. . . .]rtaiyiya", l. 65 "šakauri[m] [. . . .]t[u]nuvatam", l. 68
@@ -10,7 +12,7 @@
 #   l. 53: a broken t in "tya" is read as t;
 #   ll. 71–72: the print marks both halves of "da(?)-|tas(?)" as uncertain; the (?) marks are left out here and the
 #   doubt is given in the unit's note;
-#   §§ LXVIII and LXIX (ll. 80, 86) are printed without the full stop after the numeral; it is added.
+#   §§ LXVIII, LXIX and LXX (ll. 80, 86, 88) are printed without the full stop after the numeral; it is added.
 # Kept as printed: ahy (ll. 37, 68, 87; the rock spells a-h-y); Auramazdâtay (l. 58; K&T's cuneiform type shows
 # a-u-r-m-z-d-a-t-y, without the i of taiy); Nabunitahya (ll. 14, 30).
 # Printed misprints are kept as printed and corrected in build.py EMEND: Darayavauš (l. 59), bi[y]a (l. 75; their
@@ -102,4 +104,8 @@
 85	g[â]bignah[yâ p]utra Pârsa B[agab]ukhša nâma [Dadu]hyahyâ putra Pârsa
 86	Ar[duma]n[iš nâma] Vahau[kahya p]utra Pârsa § LXIX. thâtiy Dârayavauš khšâyath-
 87	iya tuvam [kâ] khšâya[th]iya hya aparam ahy tyâm imišâm martiya u-
-88	[. . . .] imâm [. . . .]a[. . . .] par[ibar]â
+88	[. . . .] imâm [. . . .]a[. . . .] par[ibar]â § LXX. thâtiy Dârayavauš khšâyathiya vašnâ [A]u-
+89	[ramaz]dâ[ha] i[yam] dipi[. . . .] [ty]âm akunavam [. . . .]tišam a[. . . .]a[. . . .]t[. . . .] avast-
+90	[â]ya[m] [. . . .]âkhar[. . . .] [niyap]išam iya dipi[. . . .]nam athahavaja [. . . .]iš[. . . .] [y]âdâ
+91	[. . . .]m utâ [. . . .]i[. . . .]i[. . . .]â[. . . .]taiy [. . . .]ya [. . . .]i[. . . .]iyâ mâ[m] pasâva ima d-
+92	ipi[. . . .]ima [. . . .]avatâ [. . . .] a(n)tar dahyâ[va] [. . . .]ara hama amakhamatâ

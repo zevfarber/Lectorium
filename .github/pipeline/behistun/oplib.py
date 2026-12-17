@@ -30,7 +30,7 @@ SIGNS = {  # key: (glyph, transliteration)
 CI = set('dmvj')
 CU = set('kgtdnmr')
 # words in which K&T's "tr" is the sign ç (stems)
-CWORDS = ('putr', 'khšatr')
+CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr')
 ROMAN = {'I': 1, 'V': 5, 'X': 10}
 
 

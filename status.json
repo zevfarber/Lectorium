@@ -102,7 +102,7 @@
 ]
 },
 "Prakrit": {
-"texts": 31,
+"texts": 32,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -182,7 +182,7 @@
 },
 "Ancient Greek": {
 "texts": 692,
-"clips": 14758,
+"clips": 15299,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 380,
-"clips": 21906,
-"checked": 21906,
+"texts": 382,
+"clips": 21969,
+"checked": 21938,
 "flagged": 93,
-"texts_done": 380,
-"texts_clean": 309,
+"texts_done": 381,
+"texts_clean": 310,
 "groups": [
 "listened"
 ]
@@ -237,11 +237,11 @@
 ]
 },
 "Hebrew": {
-"texts": 327,
-"clips": 2210,
-"checked": 2210,
-"flagged": 247,
-"texts_done": 327,
+"texts": 329,
+"clips": 2275,
+"checked": 2275,
+"flagged": 265,
+"texts_done": 329,
 "texts_clean": 208,
 "groups": [
 "listened"
@@ -292,7 +292,7 @@
 ]
 },
 "Pali": {
-"texts": 15,
+"texts": 16,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -357,17 +357,6 @@
 "no-audio"
 ]
 },
-"Old Persian": {
-"texts": 1,
-"clips": 12,
-"checked": 0,
-"flagged": 0,
-"texts_done": 0,
-"texts_clean": 0,
-"groups": [
-"no-listener"
-]
-},
 "Arcado-Cypriot Greek": {
 "texts": 1,
 "clips": 0,
@@ -377,6 +366,17 @@
 "texts_clean": 0,
 "groups": [
 "no-audio"
+]
+},
+"Old Persian": {
+"texts": 23,
+"clips": 246,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-listener"
 ]
 }
 },
@@ -3851,6 +3851,12 @@
 },
 {
 "id": "kalpasutra-031",
+"language": "Prakrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalpasutra-032",
 "language": "Prakrit",
 "clips": 0,
 "group": "no-audio"
@@ -11724,62 +11730,62 @@
 {
 "id": "iliad-111",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "iliad-112",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 51,
+"group": "phoneme"
 },
 {
 "id": "iliad-113",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "iliad-114",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 53,
+"group": "phoneme"
 },
 {
 "id": "iliad-115",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 45,
+"group": "phoneme"
 },
 {
 "id": "iliad-116",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 61,
+"group": "phoneme"
 },
 {
 "id": "iliad-117",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 62,
+"group": "phoneme"
 },
 {
 "id": "iliad-118",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 65,
+"group": "phoneme"
 },
 {
 "id": "iliad-119",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "iliad-120",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 57,
+"group": "phoneme"
 },
 {
 "id": "iliad-121",
@@ -17602,6 +17608,30 @@
 "done": true
 },
 {
+"id": "nights-380",
+"language": "Arabic",
+"clips": 32,
+"group": "listened",
+"checked": 32,
+"flagged": 0,
+"broken": 0,
+"worst": 0.069,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-381",
+"language": "Arabic",
+"clips": 31,
+"group": "listened",
+"checked": 0,
+"flagged": 0,
+"broken": 0,
+"worst": null,
+"mean": null,
+"done": false
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -21610,6 +21640,30 @@
 "done": true
 },
 {
+"id": "raziel-321",
+"language": "Hebrew",
+"clips": 32,
+"group": "listened",
+"checked": 32,
+"flagged": 12,
+"broken": 0,
+"worst": 0.409,
+"mean": 0.134,
+"done": true
+},
+{
+"id": "raziel-322",
+"language": "Hebrew",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 6,
+"broken": 0,
+"worst": 0.311,
+"mean": 0.085,
+"done": true
+},
+{
 "id": "popol-vuh-001",
 "language": "Classical K'iche'",
 "clips": 0,
@@ -22505,6 +22559,12 @@
 },
 {
 "id": "dhammapada-015",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-016",
 "language": "Pali",
 "clips": 0,
 "group": "no-audio"
@@ -24676,16 +24736,148 @@
 "group": "no-audio"
 },
 {
+"id": "idalion-tablet",
+"language": "Arcado-Cypriot Greek",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "behistun-01",
 "language": "Old Persian",
 "clips": 12,
 "group": "no-listener"
 },
 {
-"id": "idalion-tablet",
-"language": "Arcado-Cypriot Greek",
-"clips": 0,
-"group": "no-audio"
+"id": "behistun-02",
+"language": "Old Persian",
+"clips": 16,
+"group": "no-listener"
+},
+{
+"id": "behistun-03",
+"language": "Old Persian",
+"clips": 12,
+"group": "no-listener"
+},
+{
+"id": "behistun-04",
+"language": "Old Persian",
+"clips": 11,
+"group": "no-listener"
+},
+{
+"id": "behistun-05",
+"language": "Old Persian",
+"clips": 9,
+"group": "no-listener"
+},
+{
+"id": "behistun-06",
+"language": "Old Persian",
+"clips": 11,
+"group": "no-listener"
+},
+{
+"id": "behistun-07",
+"language": "Old Persian",
+"clips": 15,
+"group": "no-listener"
+},
+{
+"id": "behistun-08",
+"language": "Old Persian",
+"clips": 11,
+"group": "no-listener"
+},
+{
+"id": "behistun-09",
+"language": "Old Persian",
+"clips": 11,
+"group": "no-listener"
+},
+{
+"id": "behistun-10",
+"language": "Old Persian",
+"clips": 15,
+"group": "no-listener"
+},
+{
+"id": "behistun-11",
+"language": "Old Persian",
+"clips": 14,
+"group": "no-listener"
+},
+{
+"id": "behistun-12",
+"language": "Old Persian",
+"clips": 10,
+"group": "no-listener"
+},
+{
+"id": "behistun-13",
+"language": "Old Persian",
+"clips": 9,
+"group": "no-listener"
+},
+{
+"id": "behistun-14",
+"language": "Old Persian",
+"clips": 16,
+"group": "no-listener"
+},
+{
+"id": "behistun-15",
+"language": "Old Persian",
+"clips": 13,
+"group": "no-listener"
+},
+{
+"id": "behistun-16",
+"language": "Old Persian",
+"clips": 12,
+"group": "no-listener"
+},
+{
+"id": "behistun-17",
+"language": "Old Persian",
+"clips": 7,
+"group": "no-listener"
+},
+{
+"id": "behistun-18",
+"language": "Old Persian",
+"clips": 5,
+"group": "no-listener"
+},
+{
+"id": "behistun-19",
+"language": "Old Persian",
+"clips": 8,
+"group": "no-listener"
+},
+{
+"id": "behistun-20",
+"language": "Old Persian",
+"clips": 8,
+"group": "no-listener"
+},
+{
+"id": "behistun-21",
+"language": "Old Persian",
+"clips": 7,
+"group": "no-listener"
+},
+{
+"id": "behistun-22",
+"language": "Old Persian",
+"clips": 9,
+"group": "no-listener"
+},
+{
+"id": "behistun-23",
+"language": "Old Persian",
+"clips": 5,
+"group": "no-listener"
 }
 ]
 }

@@ -67,3 +67,9 @@ misprint correction?
   proposed correction and the difficulty.
 - v. 208 "Tasmā hi:" is printed on its own line above the verse number. Decided meanwhile: kept as the first line of
   the v. 208 block (five lines). If Zev prefers it as a separate block or attached to v. 207, it is a one-line move.
+
+## 2026-12-17 · dhammapada-016 (draft) — vv. 217/218
+Fausbøll 1855 ends v. 217 with a semicolon and opens v. 218 with a small c (chandajāto), as if one sentence ran on.
+Decided meanwhile: translated as two separate verses (they have different subjects: the one people hold dear / the
+"upstream-goer"); the v. 218 note says how the print sets them. v. 218 puṭho is read as phuṭṭha "touched", printed shape
+uncertain (1900 phuṭo). Zev: keep as two sentences?

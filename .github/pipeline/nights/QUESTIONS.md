@@ -3469,3 +3469,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed for the publishing run: P1280L21 الي (sense اني; tall undotted stroke) and اريدان solid; فلماكانت solid in the labels of 380 and 381; وساربه solid (P1281L07, P1282L02); قاكثرت (P1284L20) and قاخرا (P1286L12) with ق; solid فيمنادمة, فيالاكمام, حاضرفى, وممايحكى (heading), كَمَاحَبَانِيْ; P1280L08 and P1285L11 بِأٰثَارِهِمْ / فَأٰنْسِيْ (hamza with an upright stroke, low). The gate warns on 24 prose words with shadda (and الٰهي, ثلٰثة); all came through both passes or the adjudicator and are kept as printed.
 - Two passes this batch carried hamzas and vowels supplied from expectation (the verse block of P1282, PDF 1304); the adjudicator re-read that block mark by mark and removed every unprinted one. Wave 2's prompts added an explicit reminder; it helped.
 - Nothing waits on the owner.
+
+## Night 379 (P1278L14–P1281L04, published 2026-12-17, unattended)
+- Library label: `Night 379 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped; no missing page inside the night.
+- Misprints corrected (emend.json): P1278L15 and L16 وزبر → وزير; P1279L07 فىه → فيه (undotted medial yāʾ); P1280L16 هشبته → غشيته ('his swoon'); P1280L21 الي → اني (the transcription run kept الي as printed; the sense allows only innī before اريد ان).
+- Kept as printed, read by sense and noted: حبّت (ḥabbat), نجى, مشي, الخدّامين, الثكلا/ثكلا; run-together زادبها, امرانس, ماكان, اريدان, verse مَاذَاقُوهُ (hyphenated in tr); verse رَأَهَا (tr raʾāhā, noted), مَشْؤُمَيْ, بُومَةٍ in rhyme, اطْفَاءَ; verse اَمَّا kept as ammā in tr — the reviewer found the half-line scans only with a single long syllable, and the note says so (doubtful); the first half of the line حَتَّى اَتَاهَا الصَّبُّ does not scan as ramal (noted). The prose star at P1280L14 dropped as furniture.
+- Nothing waits on the owner.

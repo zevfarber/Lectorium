@@ -73,3 +73,7 @@ Fausbøll 1855 ends v. 217 with a semicolon and opens v. 218 with a small c (cha
 Decided meanwhile: translated as two separate verses (they have different subjects: the one people hold dear / the
 "upstream-goer"); the v. 218 note says how the print sets them. v. 218 puṭho is read as phuṭṭha "touched", printed shape
 uncertain (1900 phuṭo). Zev: keep as two sentences?
+
+## 2026-12-17 · dhammapada-017 (establish) — v. 227 atulaṃ
+Fausbøll 1855 prints atulaṃ ("incomparable", with etaṃ); 1900 prints the vocative Atula (a name, after the commentary's
+story) from two manuscripts. Decided meanwhile: 1855 stands; the drafter construes atulaṃ and reports Atula in the note.

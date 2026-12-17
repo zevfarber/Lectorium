@@ -28,6 +28,7 @@ EMEND = {
     'vašna': ('vašnâ', 'The print has vašna, a misprint for vašnâ “by the will”, corrected here (their cuneiform has the final a).'),
     'gaubatiy': ('gaubataiy', 'The print has gaubatiy, a misprint for gaubataiy “calls himself”, corrected here.'),
     'Dâdarsim': ('[Dâda]ršim', 'The print has [Dâda]rsim, a misprint for Dâdaršim, corrected here.'),
+    'Auramazdamaiy': ('A[uramazd]âmaiy', 'The print has A[uramazd]amaiy, without the long mark, a misprint for Auramazdâmaiy, corrected here.'),
     'avamšam': ('avam|šâm', 'The print has avamšam, a misprint for avamšâm “of them”, corrected here (their cuneiform has the long a).'),
 }
 NUMWORDS = {

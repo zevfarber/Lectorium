@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-17 09:00 UTC_
+_Last changed: 2026-12-17 09:02 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -57,7 +57,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
-- **The Behistun Inscription of Darius** (`behistun`) — 13 of 15 parts published
+- **The Behistun Inscription of Darius** (`behistun`) — 14 of 15 parts published
 - **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
 - **The Idalion Bronze Tablet** (`idalion`) — 1 parts published

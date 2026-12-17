@@ -3475,3 +3475,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P1278L15 and L16 وزبر → وزير; P1279L07 فىه → فيه (undotted medial yāʾ); P1280L16 هشبته → غشيته ('his swoon'); P1280L21 الي → اني (the transcription run kept الي as printed; the sense allows only innī before اريد ان).
 - Kept as printed, read by sense and noted: حبّت (ḥabbat), نجى, مشي, الخدّامين, الثكلا/ثكلا; run-together زادبها, امرانس, ماكان, اريدان, verse مَاذَاقُوهُ (hyphenated in tr); verse رَأَهَا (tr raʾāhā, noted), مَشْؤُمَيْ, بُومَةٍ in rhyme, اطْفَاءَ; verse اَمَّا kept as ammā in tr — the reviewer found the half-line scans only with a single long syllable, and the note says so (doubtful); the first half of the line حَتَّى اَتَاهَا الصَّبُّ does not scan as ramal (noted). The prose star at P1280L14 dropped as furniture.
 - Nothing waits on the owner.
+
+## Night 380 (P1281L05–P1284L04, published 2026-12-17, unattended)
+- Library label: `Night 380 · Uns al-Wujūd and al-Ward fī al-Akmām, continued`. Nothing skipped; no missing page inside the night.
+- Misprints corrected (emend.json): P1283L02 شعرة → شعره; P1283L11 عسكرة → عسكره.
+- Kept as printed, read by sense and noted: run-together فلماكانت, وساربه (×2), اولا; ان لم يكن الحاجة (masculine verb); الآت (P1283L13) pointed أَلَآتِ and read ālāt, the printed madda being on the second alif; verse بَأكُوْنَ (bākūna), رَأَيْنَامِنَ and مَاكَانَ solid, وَصَالِ and اَحْزَانُ without tanwīn, وَتُمْحِي (sense tumḥā), صَبَوْنَا (sense ṣabarnā, doubtful), حِيلِي (ḥaylī possible), اُرَجّعُ after اَنِّيْ, the rhymes بَشَائِرُنَا/مَدَامِعُنَا breaking -anā; المطربات read as 'the women singers' ('delights' possible).
+- Nothing waits on the owner.

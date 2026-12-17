@@ -34,4 +34,4 @@
 | kalpasutra-029 | The rains-residence: shelter from rain, company under one roof, food unassigned, a wet body, and the eight minute things | Jacobi pp. 90–91 | published |
 | kalpasutra-030 | The rains-residence: asking the teacher's leave — to go out, to take rich food, for treatment, for austerity, and for the last fast | Jacobi p. 92 | published |
 | kalpasutra-031 | The rains-residence: leave to go out while robes dry, and the care of beds, seats and the ground | Jacobi p. 93 | published |
-| kalpasutra-032 |  | Jacobi pp. 94–95 | todo |
+| kalpasutra-032 | The rains-residence: hair, quarrels and forgiveness, three lodgings, the sick, the bounds of travel; the end of the Pajjosavaṇākappa | Jacobi pp. 94–95 | established |

@@ -117,3 +117,7 @@ printed, like ṇ. a. p. in 019; the draft firing teaches hooks.ABBR the groups 
 - §56 has no kappai: understood from §55, shown as '(are allowed)' in `i`.
 - §52's closing ’ after ṭhāittae with no opening quote: read as a stray mark (the rule is not a speech); `l`/`i` use no quotation marks there.
 - The §53/§54 lists (aṇuccā-kuiya, aṇaṭṭhā-baṃdhi, amiyāsaṇiya, aṇātāviya) are rendered after the commentary as Jacobi reports it (notes pp. 124–125); the long ā of aṭṭhā- stays unexplained.
+
+## 2026-12-17 · establish 032 — the colophon; ajj’ ’eva
+- Jacobi's centred colophon "pajjosavaṇā-kappo samatto." (p. 95) is established as a last block with empty sec, inside §64. Decided meanwhile: it is part of the text (the manuscripts' close); the draft gives it its own unit.
+- §59 prints "ajj’ ’eva" with two marks; established as ajj’ eva. Open if Zev reads the second mark otherwise.

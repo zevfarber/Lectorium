@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-17 08:38 UTC_
+_Last changed: 2026-12-17 08:39 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -51,13 +51,13 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 379 nights published. Last log line: 2026-12-17T04:05Z (unattended, publishing run) · Night 379 (P1278L14–P1281L04, 55 lines) · 27 units incl. 2 verse blocks, nothing skipped · 2 slices, check_slic
+- **The Thousand and One Nights** — in progress: 379 nights published. Last log line: 2026-12-17T08:55Z (unattended, publishing run) · Night 380 (P1281L05–P1284L04, 65 lines) · 32 units incl. 2 verse blocks, nothing skipped · 2 slices, check_slic
 
 ## Not on any queue, not finished
 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
-- **The Behistun Inscription of Darius** (`behistun`) — 2 of 2 parts published
+- **The Behistun Inscription of Darius** (`behistun`) — 3 of 4 parts published
 - **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
 - **The Idalion Bronze Tablet** (`idalion`) — 1 parts published

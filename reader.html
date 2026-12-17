@@ -87,6 +87,8 @@
     font-family: Georgia, 'Times New Roman', system-ui, 'Noto Serif', serif; }
   .storyLangLine { color: var(--muted); font-size: .85rem; margin: 1px 0 18px;
     font-family: system-ui, 'Noto Sans', sans-serif; }
+  .storyDialect { color: var(--muted); font-size: .85rem; line-height: 1.45; margin: -12px 0 18px; max-width: 42em;
+    font-family: system-ui, 'Noto Sans', sans-serif; }
   .storySub .tOrig { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, serif; color: var(--ink); font-size: 1.25rem; }
   .storySub .tRead { color: var(--muted); font-style: italic; }
   .storySub .tSep { color: var(--muted); margin: 0 .5em; }
@@ -919,6 +921,7 @@
   <h1 class="storyTitle" id="stTitle"></h1>
   <div class="storySub" id="stSub"></div>
   <div class="storyLangLine" id="stLang" style="display:none"></div>
+  <p class="storyDialect" id="stDialect" style="display:none"></p>
   <div class="raBar" id="raBar" style="display:none" role="group" aria-label="Read aloud">
     <button type="button" class="rdMain" id="rdMain" title="Hear the whole text read aloud in the original, one sentence after another, each word lit as it is spoken">🔊 Read aloud</button>
     <button type="button" class="rdOpt" id="rdStop" title="Stop reading aloud">⏹ Stop</button>
@@ -6915,6 +6918,7 @@ function render(){
     langLine.textContent = bits.join(' · ');
     langLine.style.display = bits.length ? '' : 'none';
   }
+  showDialectNote(story.language);
   // Content advisory. story.advisory is either a string (one sentence) or
   // {lede, more}. story.advisoryGate:true additionally hides the text behind a
   // reveal button — off everywhere by default; a single field turns it on.
@@ -7713,6 +7717,7 @@ function previewForthcoming(m){
   $('stTitle').textContent = m.titleEn || m.title || '';
   if ($('stSub')) { $('stSub').textContent = ''; $('stSub').style.display = 'none'; }
   if ($('stLang')) { $('stLang').textContent = [m.language, m.workEn || m.work].filter(Boolean).join(' \u00b7 '); $('stLang').style.display = ''; }
+  showDialectNote(m.language);
   $('text').innerHTML = '<div class="pvEnd"><b>Forthcoming.</b> This text is in the library and its reading is still being checked. It opens as soon as the check is done.</div>';
 }
 async function previewChoose(m, btn, msg){
@@ -8350,8 +8355,26 @@ function progressText(p){
          (p.published === 1 ? ' part' : ' parts') + ' published so far';
 }
 /* Library shelf (owner, 2026-12-09): every Akkadian text sits on one "Akkadian" shelf; the dialect
-   stays in the text's own language line, e.g. "Akkadian (Standard Babylonian) · Enuma Elish". */
-function shelfOf(lang){ return /^Akkadian\b/.test(lang || '') ? 'Akkadian' : /Cypriot Greek$/.test(lang || '') ? 'Ancient Greek' : (lang || 'Other'); }
+   stays in the text's own language line, e.g. "Akkadian (Standard Babylonian) · Enuma Elish".
+   Owner, 2026-12-17: the same for Egyptian. Middle and Late Egyptian share one "Egyptian" shelf, and
+   each text's page explains its stage of the language (DIALECT_NOTES below). Story language strings
+   are left as they are, because the audio scripts key on them. */
+function shelfOf(lang){ lang = lang || ''; return /^Akkadian\b/.test(lang) ? 'Akkadian' : /Cypriot Greek$/.test(lang) ? 'Ancient Greek' : /^(Old|Middle|Late) Egyptian$/.test(lang) ? 'Egyptian' : (lang || 'Other'); }
+/* One short line under the language line, for texts whose language is a dialect or stage of the
+   shelf's language: what it is, when, and how it differs from its neighbours on the shelf. */
+const DIALECT_NOTES = {
+  'Middle Egyptian': 'Middle Egyptian is the classical stage of the language. It was spoken in the Middle Kingdom (about 2000\u20131650 BC) and kept for centuries afterwards as the language of literature, religion and monuments, which is why New Kingdom scribes still copied the Book of the Dead in it.',
+  'Late Egyptian': 'Late Egyptian is the language as it was spoken in the New Kingdom (about 1350\u2013700 BC). Next to the classical Middle Egyptian of Sinuhe it has articles (p\ua723, t\ua723, n\ua723 \u201cthe\u201d), new verb forms built with helping verbs, and looser spellings. The Two Brothers survives in a papyrus copied about 1200 BC.',
+  'Akkadian (Old Babylonian)': 'Old Babylonian is the Akkadian of Babylonia in the time of Hammurabi (about 1900\u20131600 BC), the form later scribes treated as classical.',
+  'Akkadian (Middle Babylonian)': 'Middle Babylonian is the Akkadian of about 1600\u20131000 BC, when it was also the language of letters between kingdoms; the Adapa tablet was found among the Amarna letters in Egypt.',
+  'Akkadian (Standard Babylonian)': 'Standard Babylonian is the literary Akkadian of the great poems, a learned style modelled on Old Babylonian and copied by scribes into the first millennium BC.',
+  'Arcado-Cypriot Greek': 'Arcado-Cypriot is the Greek dialect of ancient Cyprus, close kin to the Greek of Arcadia in the Peloponnese. It was written in the Cypriot syllabary, a sign for each syllable, not in the Greek alphabet.'
+};
+function showDialectNote(lang){
+  const el = $('stDialect'); if (!el) return;
+  const t = DIALECT_NOTES[lang || ''];
+  el.textContent = t || ''; el.style.display = t ? '' : 'none';
+}
 function workKeyOf(m){ return (m.language || 'Other') + '|' + (m.work || m.title || ''); }
 
 /* Build WORKS from MANIFEST and fill the work dropdown (grouped by language).

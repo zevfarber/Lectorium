@@ -1,0 +1,105 @@
+# King & Thompson 1907, "The Persian Text", Column IV — transliteration as printed, read from the page images
+# (archive.org sculpturesinscri00brituoft, leaves 180–197). One rock line per line, "N<TAB>text". Notation as in kt1907-col1.txt.
+# Only §51–69 (ll. 1–88) so far. §70 (ll. 88–92, the paragraph about the inscription itself) is badly worn and is
+# not transcribed yet: l. 88 stops after §69 (par[ibar]â). Small changes from the print, all mechanical:
+#   gaps printed with 2, 3 or 5 dots are written with the standard lacuna mark [. . . .] (ll. 44, 49, 54, 65, 68, 69,
+#   76, 88); where the print runs a gap into a word, the gap is set off as its own word only where K&T's notes show a
+#   division wedge (l. 44 "Auramazd[â] [. . . .]rtaiyiya", l. 65 "šakauri[m] [. . . .]t[u]nuvatam", l. 68
+#   "[zu]rakara [. . . .] ahat-", l. 64–65 "upariy-|[. . . .] naiy");
+#   l. 42: the print spaces "manâk artam"; written manâ kartam;
+#   l. 53: a broken t in "tya" is read as t;
+#   ll. 71–72: the print marks both halves of "da(?)-|tas(?)" as uncertain; the (?) marks are left out here and the
+#   doubt is given in the unit's note;
+#   §§ LXVIII and LXIX (ll. 80, 86) are printed without the full stop after the numeral; it is added.
+# Kept as printed: ahy (ll. 37, 68, 87; the rock spells a-h-y); Auramazdâtay (l. 58; K&T's cuneiform type shows
+# a-u-r-m-z-d-a-t-y, without the i of taiy); Nabunitahya (ll. 14, 30).
+# Printed misprints are kept as printed and corrected in build.py EMEND: Darayavauš (l. 59), bi[y]a (l. 75; their
+# cuneiform has the final a).
+1	§ LI. thâtiy Dâraya[vauš] khšâyathiya ima t-
+2	ya manâ kartam [Bâbirau]v § LII. thâtiy D-
+3	ârayavauš khš[âyathi]ya ima tya adam akuna-
+4	vam vašnâ Aura[mazdâha] âha hamahyâyâ thar-
+5	da pasâva yathâ kh[šâyathiyâ] abavam XIX hamaran-
+6	â akunavam vašn[â Aura]mazdâha adamšim a-
+7	janam utâ IX khš[âyathiy]â agarbâyam I Gaumâta
+8	nâma Maguš âha [hauv ad]urujiya avathâ athaha adam
+9	Bardiya amiy [hya Ku]rauš putra hauv Pârsam ha-
+10	mitriyam akunau[š I Atri]na nâma Uvajiya hauv adu-
+11	rujiya avathâ a[thaha adam] khšâyathiya amiy Uvajaiy
+12	hauv Uvajam ha[mitriya]m akunauš [ma]nâ [I Na]ditabira n-
+13	âma Bâbiruviya hauv adurujiya avathâ athaha
+14	adam Nabukudra[cara amiy] hya Nabunitahya putra
+15	hauv Bâbirum [hami]triyam akunauš I Martiya nâ-
+16	ma Pârsa hauv [ad]u[ruj]iya avathâ athaha adam Imani-
+17	š amiy Uvajai[y khšâya]thiya hauv Uvajam hamitriya-
+18	m akunauš I Fravar[ti]š nâma Mâda hauv adurujiya
+19	avathâ athaha a[da]m [Kh]š[athr]ita amiy Uvakhšatarahya taumây-
+20	â hauv Mâdam [hamitriyam] akunauš I Citra(n)takhma nâma Asa-
+21	gartiya hauv [adu]rujiya avathâ athaha adam khšâyath-
+22	iya amiy Asaga[rtaiy] Uvakhšatarahya taumâyâ hauv
+23	Asagartam hamitri[yam] akunauš I Frâda nâma
+24	Mârgava hauv a[d]u[r]ujiya avathâ athaha adam
+25	khšâyathiya a[miy Mar]gauv hauv Margum hamitri-
+26	yam akunauš [I Vahya]zdâta nâma Pârsa hauv a-
+27	durujiya ava[thâ athaha] adam Bardiya amiy hya Ku-
+28	rauš putra ha[uv Pâr]sam hamitriyam akunauš I Ara-
+29	kha nâma Armin[iya hauv] adurujiya avathâ athaha adam Nab-
+30	ukudracara amiy [hya Nabu]nitahya putra hauv Bâbirum ham-
+31	itriyam akunauš § LIII. thâtiy Dârayavauš khšâyathiya imaiy
+32	IX khšâyathiyâ [ada]m agarbâyam a(n)tar imâ hamaranâ
+33	§ LIV. thâtiy Dâraya[vauš khšâ]yathiya dahyâva imâ tyâ hamitriy-
+34	â abava drauga di[š hamitriy]â akunauš tya imaiy kâram adur-
+35	ujiyaša pasâva di[š Auramaz]dâ manâ dastayâ akunauš yathâ mâm k-
+36	âma avathâ di[š akunavam] § LV. thâtiy Dârayavauš khšâyathi-
+37	ya tuvam kâ kh[šâyathiya h]ya aparam ahy hacâ draugâ daršam
+38	patipayauvâ mart[iya hya drau]jana ahatiy avam ufraštam parsâ ya-
+39	diy avathâ man[iyâhy] dahyâušmaiy duruvâ ahati-
+40	y § LVI. thâtiy Dâ[raya]va[uš] khšâyathiya ima tya adam akunavam
+41	vašnâ Auramazdâha [ha]ma[h]yâyâ tharda akunavam tuvam kâ hya
+42	aparam imâm dipi[m] patiparsâhy tya manâ kartam varnavatâm
+43	thuvâm mâtya [duruj]iyâhy § LVII. thâtiy Dârayavauš khšâ-
+44	yathiya Auramazd[â] [. . . .]rtaiyiya yathâ ima hašiyam naiy duru-
+45	khtam adam akuna[vam hama]hyâyâ tharda § LVIII. thâtiy Dârayavauš khšâya-
+46	thiya vašnâ Aura[mazdâha ap]imaiy aniyašciy vasiy astiy karta-
+47	m ava ahyâyâ d[i]p[iy]â naiy nipištam avahyarâdiy naiy n-
+48	ipištam mât[ya hya apa]ram imâm dipim patiparsâtiy avah-
+49	yâ paruv tha[dutiy tya] manâ kartam naiš[. . . .]im varnavâtaiy d-
+50	urukhtam maniyâ[tiy] § LIX. thâtiy Dârayavauš khšâyathiya tyaiy
+51	paruvâ khšâyath[iyâ y]âtâ âha avaišâm avâ naiy astiy kar-
+52	tam yathâ manâ va[šnâ] Auramazdâha hamahyâyâ tharda kartam § LX. thâ-
+53	tiy Dârayavauš kh[šâ]yathiya nuram thuvâm varnavatâm tya man-
+54	â kartam avathâ sa[. . . .]d [. . . .]âdiy mâ apagaudaya yadiy imâm
+55	ha(n)dugâm naiy [a]pa[gau]da[yâh]y kârahyâ thâhy Auramazdâ thuvâm
+56	dauštâ biyâ utâ[ta]iy taumâ vasiy biyâ utâ dra(n)gam jivâ
+57	§ LXI. thâtiy Dârayavauš [khšâya]thiya yadiy imâm ha(n)dugâm apagaudayâ-
+58	hy naiy thâhy [k]âr[ahyâ] Auramazdâtay jatâ biyâ utâtaiy taum-
+59	â mâ biyâ § LXII. thâtiy Darayavauš khšâyathiya ima tya adam akunavam
+60	hamahyâyâ tharda [vašn]â Auramazdâha akunavam Auramazdâmaiy upas-
+61	tâm abara utâ an[iyâha ba]gâha tyaiy ha(n)tiy § LXIII. thâtiy Dârayavau-
+62	š khšâyathiya avah[ya]râ[diy] Auramazdâ upastâm abara utâ ani-
+63	yâha bagâha tyai[y ha(n)tiy yath]â naiy arai[ka] âham naiy draujana âham na-
+64	iy zurakara âham [naiy a]da[m na]imaiy taumâ upariy ârštâm upariy-
+65	[. . . .] naiy šakauri[m] [. . . .]t[u]nuvatam zura akunavam martiya hamata-
+66	khšatâ manâ v(i)thi[yâ a]vam ubartam a[ba]ram hya viyanâ[sa]ya ava ufrasta-
+67	m aparsam § LXIV. thâtiy Dârayavauš khšâyathiya tuvam [kâ] khšâyathiya
+68	hya aparam ahy martiya [hya] draujana ahatiy hyavâ [zu]rakara [. . . .] ahat-
+69	iy avaiy mâ dauštâ [. . . .]â ufraštâdiy parsâ § LXV. thâtiy Dâra-
+70	yavauš khšâyathiya [tu]vam kâ hya aparam imâm dipim vainâhy ty-
+71	âm adam niyapi[ša]m [i]maivâ patikarâ mâtya visanâhy yâvâ da-
+72	tas ahy avathâštâ par[iba]râ § LXVI. thâtiy Dârayavauš khšâyathiya ya-
+73	[diy] imâm di[pim] vainâ[hy] imaivâ patikarâ naiydiš visanâhy utâ-
+74	taiy yâvâ taumâ [ahatiy] paribarâhadiš Auramazdâ thuvâm dauštâ biy-
+75	â utâtaiy tau[mâ] vasiy bi[y]a utâ dra(n)gam jivâ utâ tya kunavâhy
+76	avataiy Auramazdâ [. . . .]m kunutuv § LXVII. thâtiy Dârayavauš khšâ-
+77	yathiya yadiy im[â]m dipim imaivâ patikarâ vainâhy visanâhadiš ut-
+78	âtaiy yâvâ tau[m]â ahati[y nai]ydiš paribarâhy Auramazdâtaiy jatâ b-
+79	iyâ utâtaiy taum[â mâ biyâ] utâ tya kunavâhy avataiy Auramazd-
+80	â nika(n)tuv § LXVIII. thâtiy Dâ[r]ayavauš khšâyathiya imaiy martiyâ tyaiy
+81	adakaiy avadâ [â]ha(n)tâ yâthâ adam Gaumâtam tyam Magum avâjanam
+82	hya Bardiya aga[uba]tâ adakai[y] imaiy martiyâ hamatakhšatâ anušiyâ man-
+83	â Vi(n)dafranâ nâ[ma] Vâ[ya]sp[âra]hyâ putra Pâr[sa U]tâ[na n]âma Thukhrah[y]â
+84	[putra] Pârsa [Gaubar]uva nâma Marduniyahya [putra] [P]ârsa [Vi]darna nâma Ba-
+85	g[â]bignah[yâ p]utra Pârsa B[agab]ukhša nâma [Dadu]hyahyâ putra Pârsa
+86	Ar[duma]n[iš nâma] Vahau[kahya p]utra Pârsa § LXIX. thâtiy Dârayavauš khšâyath-
+87	iya tuvam [kâ] khšâya[th]iya hya aparam ahy tyâm imišâm martiya u-
+88	[. . . .] imâm [. . . .]a[. . . .] par[ibar]â

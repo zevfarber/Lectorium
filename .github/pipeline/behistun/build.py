@@ -37,6 +37,9 @@ EMEND = {
     'Babirum': ('Bâbirum', 'The print has Babirum, a misprint for Bâbirum “to Babylon”, corrected here (their cuneiform has the long a).'),
     'fraišayam': ('frâišayam', 'The print has fraišayam, a misprint for frâišayam “I sent”, corrected here (their cuneiform has the long a).'),
     'aha(n)tâ': ('âha(n)tâ', 'The print has aha(n)tâ, a misprint for âha(n)tâ “they were”, corrected here.'),
+    # column IV
+    'Atrina': ('[Âtri]na', 'The print has Atrina, a misprint for Âtrina (as in column I, line 74), corrected here.'),
+    'biya': ('bi[y]â', 'The print has biya, a misprint for biyâ “may (it) be”, corrected here (their cuneiform has the final a).'),
     'avamšam': ('avam|šâm', 'The print has avamšam, a misprint for avamšâm “of them”, corrected here (their cuneiform has the long a).'),
 }
 NUMWORDS = {
@@ -51,6 +54,8 @@ NUMWORDS = {
                        'reconstruction (Avestan čaθrudasa), given for reading aloud.'),  # Old Persian writes numbers only as figures; the words are reconstructed (numNote says so)
     8: ('*aštā', 'Old Persian writes numbers only as figures, so the word itself is not attested; *aštā is the '
                  'Old Iranian word (Avestan ašta), given here for reading aloud.'),
+    19: ('*navadaθa', 'Old Persian writes numbers only as figures; the word is not attested. *navadaθa is a '
+                      'reconstruction (Avestan navadasa), given for reading aloud.'),
     9: ('*nava', 'Old Persian writes numbers only as figures; *nava is the Old Iranian word (Avestan nava; '
                  'compare navama "ninth"), given for reading aloud.'),
     23: ('*vīsatiy-çayah', 'Old Persian writes numbers only as figures; the word is not attested. Read here as '

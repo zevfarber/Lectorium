@@ -111,6 +111,24 @@ favour of this model; the repository is the master now.
 
 `HEARTBEAT.md` is the record of the 2026-09-14 smoke test that proved a routine can push.
 
+## Background intro (Zev, 2026-12-17) — every work
+
+Every work in the library has a plain reader-facing intro in `works.json` at the root of the
+repository, keyed by the work's `workEn` in `stories.json`. The reader shows it at the top of the
+Background box on **every** part of the work. Three to six sentences, in plain English, that say:
+
+1. **what the text is** (epic, scripture, law code, fairy-tale collection, inscription…);
+2. **what tradition or religion it belongs to** (Jain, Confucian, Zoroastrian, Canaanite…);
+3. **roughly when it was written** (and by whom, where known; say "tradition ascribes" where it does);
+4. **what it is about.**
+
+Edition and publication history does not belong in the intro: it stays in each part's `source`
+field (shown folded under "Edition and sources") and on the Editions page. A part's own `about`
+is for that part ("This part: …"); a one-part work may carry its intro in `about` alone.
+
+A run that publishes the **first part of a new work** adds its `works.json` entry in the same
+commit. `STATUS.md` lists any work still missing one under "Works missing a background intro".
+
 ## Numbers are words (Zev, 2026-12-09) — every work, every language
 
 "When there is a number, we show clearly how to pronounce the number word in that language." A number written

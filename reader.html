@@ -9330,6 +9330,32 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
       $('stSub').textContent = 'The story list loads over the hosted site. Please try again in a moment.';
     });
 })();
+
+/* Fresh library on return (2026-12-17): the library lists (stories.json, progress.json) were read
+   only when the page opened, so a tab or home-screen app left open for a day kept showing yesterday's
+   library (Zev saw Two Brothers still "in progress" after it was finished). When the reader comes
+   back after 10+ minutes away, read both again and refresh the work/text pickers in place, without
+   reloading the text being read. */
+let libHiddenAt = 0;
+function refreshLibraryData(){
+  const pP = fetch('progress.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const sP = fetch('stories.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([pP, sP]).then(([p, s]) => {
+    let changed = false;
+    if (p && p.inProgress && JSON.stringify(p.inProgress) !== JSON.stringify(PROGRESS)) { PROGRESS = p.inProgress; changed = true; }
+    const list = s && s.stories;
+    if (Array.isArray(list) && list.length && JSON.stringify(list) !== JSON.stringify(MANIFEST)) { MANIFEST = list; changed = true; }
+    if (!changed || !MANIFEST.length) return;
+    let i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1;
+    if (i < 0) i = +$('storySel').value;
+    try { fillLibrary(i >= 0 && MANIFEST[i] ? i : null); } catch(e) {}
+  });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') { libHiddenAt = Date.now(); return; }
+  if (libHiddenAt && Date.now() - libHiddenAt > 10 * 60 * 1000) refreshLibraryData();
+  libHiddenAt = 0;
+});
 </script>
 </body>
 </html>

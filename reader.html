@@ -7675,7 +7675,7 @@ const AUDIO_URL = 'https://lectorium-audio.lectorium.workers.dev/';
 function clipUrl(rel){ return AUDIO_URL && rel.indexOf('audio/') === 0 ? AUDIO_URL + rel : rel; }
 /* Preview mode (2026-12-02) — first step of the lock, shown only with ?preview=1 (off again with ?preview=0).
    It is the reader as a visitor with no code will get it: the library is open, every text stops after its
-   opening, a text whose audio has not passed the listening check is listed as forthcoming, and a text in a
+   opening, a text whose audio has not passed the listening check opens with an "audio coming" note (was: forthcoming, closed, until 2026-12-17), and a text in a
    language no machine can check carries a note. A saved invite code is ignored while it is on. */
 const PREVIEW_N = 10;
 const previewOn = (function(){ try {
@@ -7740,6 +7740,11 @@ function earNote(lang){
 function previewDecorate(){
   if (!gated() || !story) return;
   const box = $('text');
+  if (story._audioComing) {
+    const n = document.createElement('div'); n.className = 'pvEar';
+    n.innerHTML = '<b>Audio coming.</b> The reading aloud of this text is still being prepared and checked. Listen turns on here as soon as it is ready.';
+    box.insertBefore(n, box.firstChild);
+  }
   if (offerOf(story.id) === 'ear' && !LIVING_LANGS[story.language]) {
     const n = document.createElement('div'); n.className = 'pvEar';
     n.innerHTML = '<b>About the reading aloud.</b> ' + earNote(story.language) +
@@ -8410,7 +8415,7 @@ function fillLibrary(selIdx){
     og.label = lang;
     groups[lang].forEach(wi => {
       const o = document.createElement('option');
-      o.value = wi; o.textContent = WORKS[wi].label + (WORKS[wi].indices.every(i => offerOf(MANIFEST[i].id) === 'soon') ? ' \u00b7 forthcoming' : progressOf(WORKS[wi].label) ? ' \u00b7 in progress' : '');
+      o.value = wi; o.textContent = WORKS[wi].label + (progressOf(WORKS[wi].label) ? ' \u00b7 in progress' : '');
       og.appendChild(o);
     });
     ws.appendChild(og);
@@ -8456,7 +8461,7 @@ function fillStorySel(wi, selIdx){
   const useGroups = order.some(g => g !== '');
   const addOpt = (parent, i) => {
     const o = document.createElement('option');
-    o.value = i; o.textContent = storyLabel(MANIFEST[i]) + (offerOf(MANIFEST[i].id) === 'soon' ? ' \u00b7 forthcoming' : '') + partMark(MANIFEST[i].id);
+    o.value = i; o.textContent = storyLabel(MANIFEST[i]) + partMark(MANIFEST[i].id);
     parent.appendChild(o);
   };
   order.forEach(g => {
@@ -8524,7 +8529,10 @@ function openParallel(par){
 async function loadEntryByIndex(i){
   const m = MANIFEST[i];
   if (!m) return;
-  if (gated()) { await offerReady(); if (offerOf(m.id) === 'soon') { previewForthcoming(m); return; } }
+  // Zev, 2026-12-17: a text whose audio is not ready (offer "soon") opens for everyone, with a note
+  // that its audio is coming and Listen off until the audio passes its check. It used to be closed.
+  let audioComing = false;
+  if (gated()) { await offerReady(); audioComing = offerOf(m.id) === 'soon'; }
   let s = STORIES.find(x => x.id === m.id);
   if (!s) {
     if (m.story) { s = m.story; STORIES.push(s); }   // ad-hoc (file-loaded) entry carries its object
@@ -8546,6 +8554,7 @@ async function loadEntryByIndex(i){
   await ensureGlossary(s);
   await loadOwnerInserts(s);
   await probeAudio(s);
+  if (audioComing) s = Object.assign({}, s, { audio: null, langCode: null, _audioComing: true });
   if (gated() && openingOnly(m) && s.sentences.length > PREVIEW_N) s = Object.assign({}, s, { sentences: s.sentences.slice(0, PREVIEW_N), _full: s.sentences.length });
   loadStory(s);
 }
@@ -8967,7 +8976,7 @@ function rpMarkRead(i){
   rpSave();
   rpRender(true);
   const ss = $('storySel'), mi = MANIFEST.findIndex(x => x.id === rpCtx.id), o = ss && Array.from(ss.options).find(x => +x.value === mi);
-  if (o) { const t = storyLabel(MANIFEST[mi]) + (offerOf(MANIFEST[mi].id) === 'soon' ? ' · forthcoming' : '') + partMark(MANIFEST[mi].id); if (o.textContent !== t) o.textContent = t; }
+  if (o) { const t = storyLabel(MANIFEST[mi]) + partMark(MANIFEST[mi].id); if (o.textContent !== t) o.textContent = t; }
 }
 /* Once a second: sentences sitting in the middle of the screen gather reading time; one counts as
    read after about a second per 30 characters (2 to 15 seconds). The sentence across the 40% line
@@ -8995,7 +9004,7 @@ setInterval(() => {
 
 function refreshPartMarks(){
   const ss = $('storySel'); if (!ss) return;
-  Array.from(ss.options).forEach(o => { const m = MANIFEST[+o.value]; if (!m) return; const t = storyLabel(m) + (offerOf(m.id) === 'soon' ? ' \u00b7 forthcoming' : '') + partMark(m.id); if (o.textContent !== t) o.textContent = t; });
+  Array.from(ss.options).forEach(o => { const m = MANIFEST[+o.value]; if (!m) return; const t = storyLabel(m) + partMark(m.id); if (o.textContent !== t) o.textContent = t; });
 }
 let rpPick = false;   // the reader chose "Choose a text to read through" on Home
 /* ---- the reading strip under the title ---- */
@@ -9317,7 +9326,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
       if (idx < 0) idx = 0;
       if (MANIFEST.length && gated()) {
         offerReady().then(() => {
-          if (last == null || offerOf(MANIFEST[idx].id) === 'soon') { let j = MANIFEST.findIndex(x => x.id === 'odyssey-001' && offerOf(x.id) !== 'soon'); if (j < 0) j = MANIFEST.findIndex(x => offerOf(x.id) !== 'soon'); if (j >= 0) idx = j; }
+          if (last == null) { let j = MANIFEST.findIndex(x => x.id === 'odyssey-001' && offerOf(x.id) !== 'soon'); if (j < 0) j = MANIFEST.findIndex(x => offerOf(x.id) !== 'soon'); if (j >= 0) idx = j; }
           fillLibrary(idx); loadEntryByIndex(idx);
         });
       }

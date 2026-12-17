@@ -190,6 +190,21 @@ def main():
             continue
         key = (s.get("language") or "?", t)
         by_work[key] = by_work.get(key, 0) + 1
+    # Every work needs a plain background intro in works.json (owner, 2026-12-17): what the work is,
+    # its tradition or religion, roughly when it was written, what it is about. A new work's first
+    # publication should add one; until it does, it is listed here.
+    try:
+        intros = json.load(open("works.json", encoding="utf-8")).get("works", {})
+    except (OSError, ValueError):
+        intros = {}
+    no_intro = sorted({s.get("workEn") for s in stories if s.get("workEn") and not (intros.get(s.get("workEn")) or {}).get("intro")})
+    md.append("## Works missing a background intro")
+    md.append("")
+    md.append("Each work needs an entry in `works.json` (see `.github/pipeline/README.md`, \"Background intro\").")
+    md.append("")
+    md.extend([f"- **{t}**" for t in no_intro] or ["- *None.*"])
+    md.append("")
+
     md.append("## Finished and live")
     md.append("")
     md.append("Every other work in the library (`stories.json`), with its number of published parts.")

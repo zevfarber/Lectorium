@@ -115,8 +115,11 @@
   .ownerInsert .oiOrig { font-size: 1.15em; line-height: 1.9; margin-bottom: 8px; }
   .ownerInsert .oiEn { margin-bottom: 6px; }
   .ownerInsert .oiNote { color: var(--muted); font-size: .9em; }
-  #aboutBody .aboutAbout { margin-bottom: 10px; }
-  #aboutBody .aboutSource { color: var(--muted); }
+  #aboutBody .aboutWork, #aboutBody .aboutAbout { margin-bottom: 10px; color: var(--ink); }
+  #aboutBody .aboutSrc { color: var(--muted); }
+  #aboutBody .aboutSrc > summary { cursor: pointer; font-weight: 600; }
+  #aboutBody .aboutSource { margin-top: 6px; }
+  #aboutBody .aboutSrc a { color: inherit; }
   #aboutBody .aboutLbl { font-weight: 600; }
   .hint { color: var(--muted); font-size: .82rem; font-family: system-ui, 'Noto Sans', sans-serif;
     background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 26px; line-height: 1.5; }
@@ -1181,6 +1184,7 @@
 <script>
 /* Lectorium — hierarchical library build (language → work → text) */
 const STORIES = [];   // runtime cache of fully-loaded story objects
+let WORK_INTROS = {};// workEn -> {intro}: the plain background on every part of a work (works.json)
 let PROGRESS = {};  // workEn -> {published, planned} for works still being produced (progress.json)
 let MANIFEST = [];    // {id,title,titleEn,language,work,workEn,part,file} from stories.json
 let WORKS = [];       // derived: {key,language,label,indices:[manifest idx]}
@@ -6940,22 +6944,32 @@ function render(){
     }
     $('text').style.display = gated ? 'none' : '';
   }
+  /* Background (owner, 2026-12-17): first what the work is (its tradition, roughly when it was
+     written, what it is about) from works.json, the same on every part; then this part's own note;
+     the edition and source history last, folded away, since few readers want it. */
   const aboutBox = $('aboutBox'), aboutBody = $('aboutBody');
   if (aboutBox && aboutBody) {
     aboutBody.innerHTML = '';
-    if (story.about) {
-      const p = document.createElement('div');
-      p.className = 'aboutAbout';
-      p.textContent = story.about;
+    const mEnt = manifestOf(story.id) || {};
+    const wKey = mEnt.workEn || story.workEn || '';
+    const wInfo = WORK_INTROS[wKey] || null;
+    const nParts = wKey ? MANIFEST.filter(x => x.workEn === wKey).length : 0;
+    const add = (cls, lbl, txt) => {
+      const p = document.createElement('div'); p.className = cls;
+      p.innerHTML = (lbl ? '<span class="aboutLbl">' + lbl + '</span> ' : '') + escapeHtml(txt);
       aboutBody.appendChild(p);
-    }
+    };
+    // A one-part work whose own note already introduces it needs no second introduction.
+    const intro = (wInfo && wInfo.intro && !(nParts <= 1 && story.about)) ? wInfo.intro : '';
+    if (intro) add('aboutWork', story.about ? 'The work:' : '', intro);
+    if (story.about) add('aboutAbout', intro ? 'This part:' : '', story.about);
     if (story.source) {
-      const p = document.createElement('div');
-      p.className = 'aboutSource';
-      p.innerHTML = '<span class="aboutLbl">Source &amp; edition:</span> ' + escapeHtml(story.source);
-      aboutBody.appendChild(p);
+      const d = document.createElement('details'); d.className = 'aboutSrc';
+      d.innerHTML = '<summary>Edition and sources</summary><div class="aboutSource">' + escapeHtml(story.source)
+        + ' <a href="editions.html">All editions</a></div>';
+      aboutBody.appendChild(d);
     }
-    aboutBox.style.display = (story.about || story.source) ? '' : 'none';
+    aboutBox.style.display = (intro || story.about || story.source) ? '' : 'none';
   }
   renderArtifactFigs();
   const dr = $('stDraft');
@@ -9328,9 +9342,11 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
   setMode(m);
   const progressP = fetch('progress.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : {}).then(d => { PROGRESS = (d && d.inProgress) || {}; }).catch(() => {});
+  const worksP = fetch('works.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : {}).then(d => { WORK_INTROS = (d && d.works) || {}; }).catch(() => {});
   fetch('stories.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
-    .then(data => Promise.all([progressP, sizesP, recapIdxP]).then(() => data))
+    .then(data => Promise.all([progressP, sizesP, recapIdxP, worksP]).then(() => data))
     .then(data => {
       MANIFEST = (data && data.stories) || [];
       let last = null;

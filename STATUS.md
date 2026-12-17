@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-17 09:28 UTC_
+_Last changed: 2026-12-17 09:30 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -57,7 +57,6 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
-- **The Behistun Inscription of Darius** (`behistun`) — 23 of 23 parts published
 - **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
 - **The Idalion Bronze Tablet** (`idalion`) — 1 parts published
@@ -103,6 +102,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
 | Old Norse | Hávamál | 4 |
+| Old Persian | The Behistun Inscription of Darius | 23 |
 | Old Spanish | The Song of the Cid | 51 |
 | Phoenician | The Azatiwada Inscription (Karatepe), Phoenician | 1 |
 | Sanskrit | The Bhagavad Gītā | 18 |

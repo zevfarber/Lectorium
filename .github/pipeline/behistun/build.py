@@ -148,7 +148,10 @@ def build(pid):
                     if g['rest']: gg['rest'] = True
                     if g['nl']: gg['nl'] = True
                     glyphs.append(gg)
-                ww = {'reading': O.reading(G), 'say': O.normal(tok)}
+                say = O.normal(tok)
+                if '…' in say and len(say.replace('…', '')) < 3:
+                    say = ''   # a lost word (or a lone surviving sign): shown, not spoken
+                ww = {'reading': O.reading(G), 'say': say}
             ww['glyphs'] = glyphs + [{'s': O.SIGNS['DIV'][0], 'sign': 'DIV', 'role': 'det', 'tr': ''}]
             ww['morph'] = [{'lemma': lem, 'gloss': gl, 'g': list(range(len(glyphs)))} for lem, gl in morph]
             for lem, gl in morph:

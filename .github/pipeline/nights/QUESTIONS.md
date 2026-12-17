@@ -3488,3 +3488,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json): P1284L16 and P1285L17 شعرة → شعره; P1284L20 قاكثرت → فاكثرت; P1286L12 قاخرا → فاخرا.
 - Kept as printed, read by sense and noted: فَأٰنْسِيْ (P1285L11, read fa-ānasanī, doubtful); بِالْطَافِ (sukūn on lām); فِى الوَصْلُ (nominative after fī); غِنَاءُ (sense ghanāʾ, 'sufficiency'); اسْتَتَّمَ (shadda printed on the second tāʾ); ومولائي; اَذُ وْمَالِ (misplaced space); تَجْلي; run-together السعيدان, فيمنادمة, فيالاكمام, غيراحد, يلهوويطرب, خدّناضر, ابونواس, ممايحكى (heading).
 - Nothing waits on the owner.
+
+## Transcription PDF 1310–1317 (pp. 1288–1295, 2026-12-17, unattended)
+- **Night labels set to h and their spacing read from the image.** Both passes left the own-line labels of 383 (P1290L08) and 384 (P1292L10) unflagged; the run set `h` on both, as on every earlier own-line label. Both passes also split 384 and 385 as فلما كانت where the print sets فلماكانت solid (383 is spaced); corrected from the line images before applying. 385 (P1295L01) prints الثلثمائة without the dagger alif; 383 and 384 have it.
+- Kept as printed for the publishing run: P1292L21→P1293L01 «ولو علمت بذلك / لنسا مليتك علي حالك» (the adjudicator reads the join as continuous but the words garbled; both passes agree on the letters; a publishing run should treat it as a possible misprint, not certain); P1289L04 جَيَّاهُ (sense حَيَّاهُ; dot printed); P1290L01 الآلاف (final ف clear, sense may want الآلات); P1294L19 first انمّ (one dot) beside اتمّ; P1288 verse يَكُوْنُ نَقِيُّ (damma on the ن, ungrammatical); P1295 verse بَلَا (sense فلا). Run-together قدحين, بلابله, ابونواس kept solid.
+- The Abū Nuwās anecdote (pp. 1288–1290) continues the verse praising the beardless youths' beauty that Night 381's run partly set aside under §0a; the publishing run for Night 382 should read it with that precedent in mind.
+- Nothing waits on the owner.

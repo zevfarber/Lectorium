@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-17 18:45 UTC_
+_Last changed: 2026-12-17 20:19 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -61,6 +61,12 @@ Production folders with no `DONE` file that no scheduled run is working through 
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
 - **The Idalion Bronze Tablet** (`idalion`) — 1 parts published
 - **The Tale of Aqhat** — 1 part(s) published; one excerpt published; the rest waits for a usable edition of the tablets
+
+## Works missing a background intro
+
+Each work needs an entry in `works.json` (see `.github/pipeline/README.md`, "Background intro").
+
+- *None.*
 
 ## Finished and live
 

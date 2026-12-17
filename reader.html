@@ -8022,6 +8022,28 @@ $('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk
 document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
 $('goalModal').addEventListener('click', e => { if (e.target === $('goalModal')) closeGoals(); });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+/* Saved-copy notice (2026-12-17). When the site cannot be reached, sw.js answers from the copy saved on
+   this device and marks it. Say so plainly, with the date, instead of showing an old library silently. */
+function savedCopyCheck(){
+  if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return;
+  fetch('progress.json', { cache: 'no-store' }).then(r => {
+    const saved = r.headers.get('X-Lectorium-Saved');
+    let bar = document.getElementById('savedBar');
+    if (!saved) { if (bar) bar.remove(); return; }
+    let when = '';
+    const d = new Date(saved); if (!isNaN(d)) when = ' from ' + d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'savedBar'; bar.setAttribute('role', 'status');
+      bar.style.cssText = 'position:sticky;top:0;z-index:9999;font:14px/1.45 system-ui,sans-serif;background:#fff4d6;color:#4a3b00;border-bottom:1px solid #e0c46c;padding:8px 14px;text-align:center';
+      document.body.insertBefore(bar, document.body.firstChild);
+    }
+    bar.textContent = 'This device cannot reach Lectorium right now, so you are seeing the copy saved on it' + when +
+      '. New texts and fixes will appear once it connects again. If this lasts, an antivirus or internet filter may be blocking lectorium.guide.';
+  }).catch(() => {});
+}
+window.addEventListener('load', () => setTimeout(savedCopyCheck, 1500));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') savedCopyCheck(); });
+window.addEventListener('online', savedCopyCheck);
 
 /* ---------- in-app tutor (Claude API, token-diet by design) ---------- */
 const TUTOR_MODEL = 'claude-haiku-4-5';

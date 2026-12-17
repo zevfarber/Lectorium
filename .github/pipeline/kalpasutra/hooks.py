@@ -543,7 +543,8 @@ def _four_foods(s):
 
 
 # 029 (Sām. §§44-45): 'niggaṃtheṇa vā 2' = niggaṃtheṇa vā niggaṃthīe vā, the pair in the other gender.
-OTHER_GENDER = {'niggaṃtheṇa': 'niggaṃthīe', 'niggaṃthāṇa': 'niggaṃthīṇa', 'niggaṃthāṇaṃ': 'niggaṃthīṇaṃ'}
+# 032 (Sām. §58): the nominative 'je ṇaṃ niggaṃtho vā 2' = niggaṃtho vā niggaṃthī vā.
+OTHER_GENDER = {'niggaṃtho': 'niggaṃthī', 'niggaṃtheṇa': 'niggaṃthīe', 'niggaṃthāṇa': 'niggaṃthīṇa', 'niggaṃthāṇaṃ': 'niggaṃthīṇaṃ'}
 
 
 def _phrase_twice(s):

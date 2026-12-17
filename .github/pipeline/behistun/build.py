@@ -24,6 +24,11 @@ EMEND = {
                            '“afterwards”, as everywhere else on the rock, and the s is shown faded here.'),
     'athiy': ('abiy', 'The print has athiy, a misprint for abiy “to, toward”, corrected here.'),
     'pašâva': ('pasâva', 'The print has pašâva, a misprint for pasâva “afterwards”, corrected here.'),
+    # column II
+    'vašna': ('vašnâ', 'The print has vašna, a misprint for vašnâ “by the will”, corrected here (their cuneiform has the final a).'),
+    'gaubatiy': ('gaubataiy', 'The print has gaubatiy, a misprint for gaubataiy “calls himself”, corrected here.'),
+    'Dâdarsim': ('[Dâda]ršim', 'The print has [Dâda]rsim, a misprint for Dâdaršim, corrected here.'),
+    'avamšam': ('avam|šâm', 'The print has avamšam, a misprint for avamšâm “of them”, corrected here (their cuneiform has the long a).'),
 }
 NUMWORDS = {
     1: ('aiva', 'The rock writes the figure 1; the Old Persian word for “one”, aiva, is attested elsewhere in the inscription.'),
@@ -38,9 +43,19 @@ NUMWORDS = {
     8: ('*aštā', 'Old Persian writes numbers only as figures, so the word itself is not attested; *aštā is the '
                  'Old Iranian word (Avestan ašta), given here for reading aloud.'),
     9: ('*nava', 'Old Persian writes numbers only as figures; *nava is the Old Iranian word (Avestan nava; '
-                 'compare navama "ninth" just before), given for reading aloud.'),
+                 'compare navama "ninth"), given for reading aloud.'),
     23: ('*vīsatiy-çayah', 'Old Persian writes numbers only as figures; the word is not attested. Read here as '
                            'twenty + three in reconstructed Old Persian (Avestan vīsaiti, θrayō).'),
+    27: ('*vīsatiy-hafta', 'Old Persian writes numbers only as figures; the word is not attested. Read here as twenty + '
+                           'seven in reconstructed Old Persian (Avestan vīsaiti, hapta), given for reading aloud.'),
+    18: ('*aštādaθa', 'Old Persian writes numbers only as figures; the word is not attested. *aštādaθa is a '
+                      'reconstruction (Avestan aštadasa), given for reading aloud.'),
+    15: ('*pancadaθa', 'Old Persian writes numbers only as figures; the word is not attested. *pancadaθa is a '
+                       'reconstruction (Avestan pančadasa), given for reading aloud.'),
+    25: ('*vīsatiy-panca', 'Old Persian writes numbers only as figures; the word is not attested. Read here as twenty + '
+                           'five in reconstructed Old Persian (Avestan vīsaiti, panča), given for reading aloud.'),
+    22: ('*vīsatiy-duvā', 'Old Persian writes numbers only as figures; the word is not attested. Read here as twenty + '
+                          'two in reconstructed Old Persian (Avestan vīsaiti, duua), given for reading aloud.'),
 }
 
 

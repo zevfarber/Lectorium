@@ -30,7 +30,7 @@ SIGNS = {  # key: (glyph, transliteration)
 CI = set('dmvj')
 CU = set('kgtdnmr')
 # words in which K&T's "tr" is the sign ç (stems)
-CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr', 'âtr', 'atr')
+CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr', 'âtr', 'atr', 'tritiy', 'citr')
 ROMAN = {'I': 1, 'V': 5, 'X': 10}
 
 
@@ -139,7 +139,8 @@ def normal(word):
     lw = w.lower()
     for c in CWORDS:
         if lw.startswith(c.lower()):
-            w = w[:len(c) - 2] + 'ç' + w[len(c):]   # putra -> puça, khšatram -> khšaçam
+            i = c.lower().index('tr')
+            w = w[:i] + 'ç' + w[i + 2:]   # putra -> puça, khšatram -> khšaçam, tritiyam -> çitiyam
             break
     w = re.sub('Kh', 'X', w); w = w.replace('kh', 'x')
     w = re.sub('Th', 'Θ', w); w = w.replace('th', 'θ')

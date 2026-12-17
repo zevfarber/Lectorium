@@ -31,7 +31,7 @@ CI = set('dmvj')
 CU = set('kgtdnmr')
 # words in which K&T's "tr" is the sign ç (stems)
 CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr', 'âtr', 'atr', 'tritiy', 'citr')
-ROMAN = {'I': 1, 'V': 5, 'X': 10}
+ROMAN = {'I': 1, 'V': 5, 'X': 10, 'L': 50}
 
 
 def roman(s):

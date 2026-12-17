@@ -29,6 +29,14 @@ EMEND = {
     'gaubatiy': ('gaubataiy', 'The print has gaubatiy, a misprint for gaubataiy “calls himself”, corrected here.'),
     'Dâdarsim': ('[Dâda]ršim', 'The print has [Dâda]rsim, a misprint for Dâdaršim, corrected here.'),
     'Auramazdamaiy': ('A[uramazd]âmaiy', 'The print has A[uramazd]amaiy, without the long mark, a misprint for Auramazdâmaiy, corrected here.'),
+    # column III
+    'upastam': ('upastâm', 'The print has upastam, a misprint for upastâm “help”, corrected here.'),
+    'Pârsiya': ('Pârsaiy', 'The print has Pârsiya, a misprint for Pârsaiy “in Persia” (the signs are the same), corrected here.'),
+    'Darayavauš': ('Dârayavauš', 'The print has Darayavauš, a misprint for Dârayavauš, corrected here.'),
+    'pasava': ('pasâva', 'The print has pasava, a misprint for pasâva “afterwards”, corrected here.'),
+    'Babirum': ('Bâbirum', 'The print has Babirum, a misprint for Bâbirum “to Babylon”, corrected here (their cuneiform has the long a).'),
+    'fraišayam': ('frâišayam', 'The print has fraišayam, a misprint for frâišayam “I sent”, corrected here (their cuneiform has the long a).'),
+    'aha(n)tâ': ('âha(n)tâ', 'The print has aha(n)tâ, a misprint for âha(n)tâ “they were”, corrected here.'),
     'avamšam': ('avam|šâm', 'The print has avamšam, a misprint for avamšâm “of them”, corrected here (their cuneiform has the long a).'),
 }
 NUMWORDS = {
@@ -47,6 +55,14 @@ NUMWORDS = {
                  'compare navama "ninth"), given for reading aloud.'),
     23: ('*vīsatiy-çayah', 'Old Persian writes numbers only as figures; the word is not attested. Read here as '
                            'twenty + three in reconstructed Old Persian (Avestan vīsaiti, θrayō).'),
+    5: ('*panca', 'Old Persian writes numbers only as figures; *panca is the Old Iranian word (Avestan panča), '
+                  'given for reading aloud.'),
+    7: ('*hafta', 'Old Persian writes numbers only as figures; *hafta is the Old Iranian word (Avestan hapta), '
+                  'given for reading aloud.'),
+    12: ('*dvādaθa', 'Old Persian writes numbers only as figures; the word is not attested. *dvādaθa is a '
+                     'reconstruction (Avestan dvadasa), given for reading aloud.'),
+    13: ('*θridaθa', 'Old Persian writes numbers only as figures; the word is not attested. *θridaθa is a '
+                     'reconstruction (compare Sanskrit trayodaśa), given for reading aloud.'),
     27: ('*vīsatiy-hafta', 'Old Persian writes numbers only as figures; the word is not attested. Read here as twenty + '
                            'seven in reconstructed Old Persian (Avestan vīsaiti, hapta), given for reading aloud.'),
     18: ('*aštādaθa', 'Old Persian writes numbers only as figures; the word is not attested. *aštādaθa is a '

@@ -6,7 +6,7 @@ spelling rules of the Old Persian script, then checked by eye against their prin
 K&T notation (source/kt1907-*.txt):
   â  long a (written with the a-sign after the syllable)     kh = x     th = θ     š c j as usual
   tr = the sign ç in the words listed in CWORDS (puça "son", xšaça "kingdom"); elsewhere t + r
-  (i) after a consonant: the Ci sign without a following i-sign;   (m) (n): a nasal the script does not write
+  (i)/(u) after a consonant: the Ci/Cu sign without a following i/u-sign;   (m) (n): a nasal the script does not write
   [ ] restored by K&T;  […] lost and not restored;  a hyphen at a line end: the word runs on to the next line
 Spelling rules (the script itself):
   a consonant + a -> its Ca sign;  + â -> Ca + a;  + i -> Ci sign (d m v j have one) else Ca, then i;
@@ -30,7 +30,7 @@ SIGNS = {  # key: (glyph, transliteration)
 CI = set('dmvj')
 CU = set('kgtdnmr')
 # words in which K&T's "tr" is the sign ç (stems)
-CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr')
+CWORDS = ('putr', 'khšatr', 'hamitr', 'niyatr', 'âtr', 'atr')
 ROMAN = {'I': 1, 'V': 5, 'X': 10}
 
 
@@ -67,7 +67,7 @@ def tokens(word):
         if ch == '(':
             j = w.index(')', i); inner = w[i + 1:j]
             for c in inner:
-                out.append((c.lower(), dict(rest=rest, brk=brk, silent=(c in 'mn'), inh=(c == 'i'))))
+                out.append((c.lower(), dict(rest=rest, brk=brk, silent=(c in 'mn'), inh=(c in 'iu'))))
                 brk = False
             i = j + 1; continue
         low = w[i:].lower()
@@ -103,7 +103,7 @@ def spell(word):
         nxt = T[k + 1] if k + 1 < len(T) else None
         c = ph
         if nxt and nxt[1].get('inh'):
-            emit(c + 'i', fl, ph); k += 2; continue
+            emit(c + nxt[0], fl, ph); k += 2; continue
         if nxt and nxt[0] in VOW and not nxt[1].get('silent'):
             v = VOW[nxt[0]]
             if v == 'a':
@@ -143,4 +143,4 @@ def normal(word):
             break
     w = re.sub('Kh', 'X', w); w = w.replace('kh', 'x')
     w = re.sub('Th', 'Θ', w); w = w.replace('th', 'θ')
-    return w.replace('â', 'ā').replace('î', 'ī').replace('û', 'ū')
+    return w.replace('Â', 'Ā').replace('â', 'ā').replace('î', 'ī').replace('û', 'ū')

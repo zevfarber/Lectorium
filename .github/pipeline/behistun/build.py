@@ -22,12 +22,17 @@ WORK = json.load(open(os.path.join(HERE, 'work.json'), encoding='utf-8'))
 EMEND = {
     'pa·âva': ('pa[s]âva', 'King and Thompson print pa·âva, with a point where the s should be; the word is pasāva '
                            '“afterwards”, as everywhere else on the rock, and the s is shown faded here.'),
+    'athiy': ('abiy', 'The print has athiy, a misprint for abiy “to, toward”, corrected here.'),
     'pašâva': ('pasâva', 'The print has pašâva, a misprint for pasâva “afterwards”, corrected here.'),
 }
 NUMWORDS = {
     1: ('aiva', 'The rock writes the figure 1; the Old Persian word for “one”, aiva, is attested elsewhere in the inscription.'),
     10: ('*daθa', 'Old Persian writes numbers only as figures; *daθa is the reconstructed Old Persian word (Avestan dasa), '
                   'given for reading aloud.'),
+    2: ('*duvā', 'Old Persian writes numbers only as figures; *duvā is the reconstructed Old Persian word (compare '
+                 'duvitīya- “second”), given for reading aloud.'),
+    26: ('*vīsatiy-xšvaš', 'Old Persian writes numbers only as figures; the word is not attested. Read here as twenty + six '
+                           'in reconstructed Old Persian (Avestan vīsaiti, xšvaš), given for reading aloud.'),
     14: ('*caθrudaθa', 'Old Persian writes numbers only as figures; the word is not attested. *caθrudaθa is a '
                        'reconstruction (Avestan čaθrudasa), given for reading aloud.'),  # Old Persian writes numbers only as figures; the words are reconstructed (numNote says so)
     8: ('*aštā', 'Old Persian writes numbers only as figures, so the word itself is not attested; *aštā is the '

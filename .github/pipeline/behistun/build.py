@@ -199,6 +199,7 @@ def build(pid):
              'language': H['language'], 'langCode': None, 'script': 'oldpersian',
              'work': H['work'], 'workEn': H['workEn'], 'part': part['part'], 'numbering': 'clause',
              'source': WORK['sourceStatement'].replace('{range}', part['range']), 'about': D.ABOUT,
+             'images': WORK.get('images', []),
              'sentences': sents, 'glossary': dict(sorted(gloss.items()))}
     errs = NW.check_story(story) + problems
     for s in sents:

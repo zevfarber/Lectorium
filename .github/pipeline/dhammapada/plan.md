@@ -19,7 +19,7 @@
 | dhammapada-013 | The World | Dhp 167–178 | published |
 | dhammapada-014 | The Buddha | Dhp 179–196 | published |
 | dhammapada-015 | Happiness | Dhp 197–208 | published |
-| dhammapada-016 | The Dear | Dhp 209–220 | todo |
+| dhammapada-016 | The Dear | Dhp 209–220 | established |
 | dhammapada-017 | Anger | Dhp 221–234 | todo |
 | dhammapada-018 | Stains | Dhp 235–255 | todo |
 | dhammapada-019 | The Just | Dhp 256–272 | todo |

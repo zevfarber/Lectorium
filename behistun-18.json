@@ -1,0 +1,4355 @@
+{
+ "id": "behistun-18",
+ "title": "𐏃𐏁𐎡𐎹𐎶",
+ "titleRead": "hašiyam",
+ "titleEn": "The Behistun Inscription — §56–58: “Not lies, all of it I did”",
+ "language": "Old Persian",
+ "langCode": null,
+ "script": "oldpersian",
+ "work": "Bagastāna (DB)",
+ "workEn": "The Behistun Inscription of Darius",
+ "part": "§56–58 · “Not lies, all of it I did” (col. IV 40–50)",
+ "numbering": "clause",
+ "source": "The Old Persian text of Darius I's inscription on the rock of Behistun (Bīsotūn, western Iran, c. 520 BC; the scholars' siglum DB), §56–58 (column IV, lines 40–50), after L. W. King and R. C. Thompson, The Sculptures and Inscription of Darius the Great on the Rock of Behistûn in Persia: a new collation of the Persian, Susian and Babylonian texts (London: British Museum, 1907), pp. 1–91 — a collation made on the rock itself in 1904. Their transliteration is followed sign for sign; the cuneiform shown is generated from it by the spelling rules of the script and checked against their printed cuneiform. Signs they restored are shown faded; where they could not restore a word the gap is shown. Readings are theirs, written in today's letters (ā, x for their kh, θ for their th, ç for the sign they read tr); where a reading is understood differently today, the note says so. Pronunciation: the conventional scholarly reading of Old Persian as written here (x as in Scottish loch, θ as in thin, c as ch, ç a θr-like sound, which King and Thompson read tr); the script leaves short vowels and some nasals unwritten, and these readings fill them in by convention. Cuneiform in Noto Sans Old Persian (SIL Open Font License). Fresh translations made directly from the Old Persian; King and Thompson's English consulted for sense only.",
+ "about": "Darius insists that his account is true. He has done all of it in one year; the reader must believe it and not call it a lie. He swears by Ahuramazda, and adds that he has left out much else he did, so that his deeds would not seem too many to believe. Here the inscription talks about itself as a written text, a dipi-, a word Old Persian took over from Elamite.",
+ "sentences": [
+  {
+   "t": "𐎰𐎠𐎫𐎡𐎹𐏐𐎭𐎠𐎼𐎹𐎺𐎢𐏁𐏐𐎧𐏁𐎠𐎹𐎰𐎡𐎹𐏐𐎡𐎶𐏐𐎫𐎹𐏐𐎠𐎭𐎶𐏐𐎠𐎤𐎢𐎴𐎺𐎶𐏐𐎺𐏁𐎴𐎠𐏐𐎠𐎢𐎼𐎶𐏀𐎭𐎠𐏃𐏐𐏃𐎶𐏃𐎹𐎠𐎹𐎠𐏐𐎰𐎼𐎭𐏐𐎠𐎤𐎢𐎴𐎺𐎶𐏐",
+   "l": "Declares Darius the-king: this (is) what I did; by-the-will of-Ahuramazda in-one-and-the-same year I-did (it).",
+   "i": "Darius the king declares: This is what I did. By the will of Ahuramazda I did it all in one and the same year.",
+   "n": "The claim of §52 again. Part of hamahyāyā is restored.",
+   "ln": 56,
+   "col": "IV",
+   "line": 40,
+   "p": true,
+   "words": [
+    {
+     "reading": "θa-a-ta-i-ya",
+     "say": "θātiy",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θātiy",
+       "gloss": "says, declares (θah- “say”, 3rd person singular present) — opens every section",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-[ra-ya]-va-[u-ša]",
+     "say": "Dārayavauš",
+     "glyphs": [
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u",
+       "rest": true
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Dārayavauš",
+       "gloss": "Darius (Greek Dareios), king of Persia 522–486 BC; perhaps “he who holds firm the good”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "xa-ša-a-ya-θa-i-ya",
+     "say": "xšāyaθiya",
+     "glyphs": [
+      {
+       "s": "𐎧",
+       "sign": "xa",
+       "role": "phon",
+       "tr": "xa"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "xšāyaθiya-",
+       "gloss": "king (nominative xšāyaθiya)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-ma",
+     "say": "ima",
+     "glyphs": [
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ima",
+       "gloss": "this (neuter, nominative/accusative)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-ya",
+     "say": "tya",
+     "glyphs": [
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tya",
+       "gloss": "what, which; that (relative and linking pronoun, neuter)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-da-ma",
+     "say": "adam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "adam",
+       "gloss": "I (pronoun, nominative)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ku-u-na-va-ma",
+     "say": "akunavam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎤",
+       "sign": "ku",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akunavam",
+       "gloss": "I made, I did (kar- “make, do”, 1st person imperfect)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "va-ša-na-a",
+     "say": "vašnā",
+     "glyphs": [
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vašnā",
+       "gloss": "by the will, by the favour (instrumental of vašna-)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "a-u-ra-ma-za-da-a-ha",
+     "say": "Auramazdāha",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏀",
+       "sign": "za",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Auramazdāha",
+       "gloss": "of Ahuramazda (genitive)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ha]-ma-[ha]-ya-a-ya-a",
+     "say": "hamahyāyā",
+     "glyphs": [
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha",
+       "rest": true
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hamahyāyā",
+       "gloss": "in one and the same (locative feminine of hama- “same, one”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "θa-ra-da",
+     "say": "θarda",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θard-",
+       "gloss": "year (locative θardā, “in the year”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ku-u-na-va-ma",
+     "say": "akunavam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎤",
+       "sign": "ku",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akunavam",
+       "gloss": "I made, I did (kar- “make, do”, 1st person imperfect)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𐎬𐎢𐎺𐎶𐏐𐎣𐎠𐏐𐏃𐎹𐏐𐎠𐎱𐎼𐎶𐏐𐎡𐎶𐎠𐎶𐏐𐎮𐎡𐎱𐎡𐎶𐏐𐎱𐎫𐎡𐎱𐎼𐎿𐎠𐏃𐎹𐏐𐎫𐎹𐏐𐎶𐎴𐎠𐏐𐎣𐎼𐎫𐎶𐏐𐎺𐎼𐎴𐎺𐎫𐎠𐎶𐏐𐎰𐎢𐎺𐎠𐎶𐏐𐎶𐎠𐎫𐎹𐏐𐎯𐎢𐎽𐎢𐎪𐎡𐎹𐎠𐏃𐎹𐏐",
+   "l": "You, whoever, who hereafter this inscription will-read, what by-me (was) done let-it-convince you; lest you-call-it-a-lie.",
+   "i": "You who shall read this inscription hereafter, let what I have done convince you. Do not think it a lie.",
+   "n": "dipi-, “inscription”, came into Old Persian from Elamite tippi, itself from Sumerian dub “tablet”. Part of dipim and of durujiyāhy is restored.",
+   "ln": 56,
+   "col": "IV",
+   "line": 41,
+   "words": [
+    {
+     "reading": "tu-u-va-ma",
+     "say": "tuvam",
+     "glyphs": [
+      {
+       "s": "𐎬",
+       "sign": "tu",
+       "role": "phon",
+       "tr": "tu"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tuvam",
+       "gloss": "you (nominative singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-a",
+     "say": "kā",
+     "glyphs": [
+      {
+       "s": "𐎣",
+       "sign": "ka",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "kā",
+       "gloss": "a particle that generalizes: tuvam kā “you, whoever you are”",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ha-ya",
+     "say": "hya",
+     "glyphs": [
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hya",
+       "gloss": "who, the one who; the (relative and linking pronoun, masculine)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-pa-ra-ma",
+     "say": "aparam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "aparam",
+       "gloss": "later, hereafter (adverb)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "i-ma-a-ma",
+     "say": "imām",
+     "glyphs": [
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "imām",
+       "gloss": "this (accusative feminine of ima-)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "di-i-pa-i-[ma]",
+     "say": "dipim",
+     "glyphs": [
+      {
+       "s": "𐎮",
+       "sign": "di",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dipi-",
+       "gloss": "inscription, writing (accusative dipim; a loanword from Elamite tippi)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pa-ta-i-pa-ra-sa-a-ha-ya",
+     "say": "patiparsāhy",
+     "glyphs": [
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎿",
+       "sign": "sa",
+       "role": "phon",
+       "tr": "sa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "patiparsāhy",
+       "gloss": "you read (pati + pars- “examine, read”, subjunctive 2nd person singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ta-ya",
+     "say": "tya",
+     "glyphs": [
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tya",
+       "gloss": "what, which; that (relative and linking pronoun, neuter)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-na-a",
+     "say": "manā",
+     "glyphs": [
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manā",
+       "gloss": "of me, my; here “against me” (genitive of adam “I”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ra-ta-ma",
+     "say": "kartam",
+     "glyphs": [
+      {
+       "s": "𐎣",
+       "sign": "ka",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karta-",
+       "gloss": "done, made (past participle of kar- “do, make”)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "va-ra-na-va-ta-a-ma",
+     "say": "varnavatām",
+     "glyphs": [
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "varnavatām",
+       "gloss": "let it convince, let it be believed (var- “convince”, imperative 3rd person middle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "θa-u-va-a-ma",
+     "say": "θuvām",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θuvām",
+       "gloss": "you (accusative singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "nl": true
+    },
+    {
+     "reading": "ma-a-ta-ya",
+     "say": "mātya",
+     "glyphs": [
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mātya",
+       "gloss": "lest, so that … not",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[du-u-ru-u-ji]-i-ya-a-ha-ya",
+     "say": "durujiyāhy",
+     "glyphs": [
+      {
+       "s": "𐎯",
+       "sign": "du",
+       "role": "phon",
+       "tr": "du",
+       "rest": true
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u",
+       "rest": true
+      },
+      {
+       "s": "𐎽",
+       "sign": "ru",
+       "role": "phon",
+       "tr": "ru",
+       "rest": true
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u",
+       "rest": true
+      },
+      {
+       "s": "𐎪",
+       "sign": "ji",
+       "role": "phon",
+       "tr": "ji",
+       "rest": true
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "durujiyāhy",
+       "gloss": "you call it a lie, you think it false (duruj- “lie”, subjunctive 2nd person singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𐎰𐎠𐎫𐎡𐎹𐏐𐎭𐎠𐎼𐎹𐎺𐎢𐏁𐏐𐎧𐏁𐎠𐎹𐎰𐎡𐎹𐏐𐎠𐎢𐎼𐎶𐏀𐎭𐎠𐏐[ ]𐎼𐎫𐎡𐎹𐎡𐎹𐏐𐎹𐎰𐎠𐏐𐎡𐎶𐏐𐏃𐏁𐎡𐎹𐎶𐏐𐎴𐎡𐎹𐏐𐎯𐎢𐎽𐎢𐎧𐎫𐎶𐏐𐎠𐎭𐎶𐏐𐎠𐎤𐎢𐎴𐎺𐎶𐏐𐏃𐎶𐏃𐎹𐎠𐎹𐎠𐏐𐎰𐎼𐎭𐏐",
+   "l": "Declares Darius the-king: Ahuramazda … (I swear?), that this true, not false, I did in-one-and-the-same year.",
+   "i": "Darius the king declares: I call Ahuramazda to witness that this is true, not lies: I did it all in one and the same year.",
+   "n": "A gap of four or five signs breaks the oath. King and Thompson translate “I call Ahuramazda to witness”; later editors read Auramazdāha ragam vartaiyaiy, “I swear by Ahuramazda”. Part of the name and of akunavam hamahyāyā is restored.",
+   "ln": 57,
+   "col": "IV",
+   "line": 43,
+   "p": true,
+   "words": [
+    {
+     "reading": "θa-a-ta-i-ya",
+     "say": "θātiy",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θātiy",
+       "gloss": "says, declares (θah- “say”, 3rd person singular present) — opens every section",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-ra-ya-va-u-ša",
+     "say": "Dārayavauš",
+     "glyphs": [
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Dārayavauš",
+       "gloss": "Darius (Greek Dareios), king of Persia 522–486 BC; perhaps “he who holds firm the good”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "xa-ša-a-ya-θa-i-ya",
+     "say": "xšāyaθiya",
+     "glyphs": [
+      {
+       "s": "𐎧",
+       "sign": "xa",
+       "role": "phon",
+       "tr": "xa"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "nl": true
+      },
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "xšāyaθiya-",
+       "gloss": "king (nominative xšāyaθiya)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-u-ra-ma-za-da-[a]",
+     "say": "Auramazdā",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏀",
+       "sign": "za",
+       "role": "phon",
+       "tr": "za"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Auramazdā",
+       "gloss": "Ahuramazda, “the Wise Lord”, the great god of the Persians",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "…-ra-ta-i-ya-i-ya",
+     "say": "…rtaiyiya",
+     "glyphs": [
+      {
+       "s": "[ ]",
+       "sign": "LACUNA",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "…rtaiyiya",
+       "gloss": "a verb, start lost: King and Thompson translate “I call to witness”; later editors read (ragam) vartaiyaiy “I swear (by)”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ya-θa-a",
+     "say": "yaθā",
+     "glyphs": [
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "yaθā",
+       "gloss": "as, when; after",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-ma",
+     "say": "ima",
+     "glyphs": [
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ima",
+       "gloss": "this (neuter, nominative/accusative)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ha-ša-i-ya-ma",
+     "say": "hašiyam",
+     "glyphs": [
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hašiya-",
+       "gloss": "true, real (neuter hašiyam)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-ya",
+     "say": "naiy",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naiy",
+       "gloss": "not",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "du-u-ru-u-xa-ta-ma",
+     "say": "duruxtam",
+     "glyphs": [
+      {
+       "s": "𐎯",
+       "sign": "du",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎽",
+       "sign": "ru",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎧",
+       "sign": "xa",
+       "role": "phon",
+       "tr": "xa",
+       "nl": true
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "duruxta-",
+       "gloss": "lied, false (past participle of duruj- “lie”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-da-ma",
+     "say": "adam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "adam",
+       "gloss": "I (pronoun, nominative)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ku-u-na-[va-ma]",
+     "say": "akunavam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎤",
+       "sign": "ku",
+       "role": "phon",
+       "tr": "ku"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va",
+       "rest": true
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "akunavam",
+       "gloss": "I made, I did (kar- “make, do”, 1st person imperfect)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ha-ma]-ha-ya-a-ya-a",
+     "say": "hamahyāyā",
+     "glyphs": [
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha",
+       "rest": true
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma",
+       "rest": true
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hamahyāyā",
+       "gloss": "in one and the same (locative feminine of hama- “same, one”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "θa-ra-da",
+     "say": "θarda",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θard-",
+       "gloss": "year (locative θardā, “in the year”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𐎰𐎠𐎫𐎡𐎹𐏐𐎭𐎠𐎼𐎹𐎺𐎢𐏁𐏐𐎧𐏁𐎠𐎹𐎰𐎡𐎹𐏐𐎺𐏁𐎴𐎠𐏐𐎠𐎢𐎼𐎶𐏀𐎭𐎠𐏃𐏐𐎠𐎱𐎡𐎶𐎡𐎹𐏐𐎠𐎴𐎡𐎹𐏁𐎨𐎡𐎹𐏐𐎺𐎿𐎡𐎹𐏐𐎠𐎿𐎫𐎡𐎹𐏐𐎣𐎼𐎫𐎶𐏐𐎠𐎺𐏐𐎠𐏃𐎹𐎠𐎹𐎠𐏐𐎮𐎡𐎱𐎡𐎹𐎠𐏐𐎴𐎡𐎹𐏐𐎴𐎡𐎱𐎡𐏁𐎫𐎶𐏐",
+   "l": "Declares Darius the-king: by-the-will of-Ahuramazda also-by-me other-things much is done; that in-this inscription not (is) written.",
+   "i": "Darius the king declares: By the will of Ahuramazda I did much else besides, which is not written in this inscription.",
+   "n": "Parts of Auramazdāha, apimaiy and dipiyā are restored.",
+   "ln": 58,
+   "col": "IV",
+   "line": 45,
+   "p": true,
+   "words": [
+    {
+     "reading": "θa-a-ta-i-ya",
+     "say": "θātiy",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θātiy",
+       "gloss": "says, declares (θah- “say”, 3rd person singular present) — opens every section",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "da-a-ra-ya-va-u-ša",
+     "say": "Dārayavauš",
+     "glyphs": [
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Dārayavauš",
+       "gloss": "Darius (Greek Dareios), king of Persia 522–486 BC; perhaps “he who holds firm the good”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "xa-ša-a-ya-θa-i-ya",
+     "say": "xšāyaθiya",
+     "glyphs": [
+      {
+       "s": "𐎧",
+       "sign": "xa",
+       "role": "phon",
+       "tr": "xa"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa",
+       "nl": true
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "xšāyaθiya-",
+       "gloss": "king (nominative xšāyaθiya)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "va-ša-na-a",
+     "say": "vašnā",
+     "glyphs": [
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vašnā",
+       "gloss": "by the will, by the favour (instrumental of vašna-)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-u-ra-[ma-za-da-a-ha]",
+     "say": "Auramazdāha",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma",
+       "rest": true
+      },
+      {
+       "s": "𐏀",
+       "sign": "za",
+       "role": "phon",
+       "tr": "za",
+       "rest": true
+      },
+      {
+       "s": "𐎭",
+       "sign": "da",
+       "role": "phon",
+       "tr": "da",
+       "rest": true
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "Auramazdāha",
+       "gloss": "of Ahuramazda (genitive)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[a-pa]-i-ma-i-ya",
+     "say": "apimaiy",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "apiy",
+       "gloss": "also, besides",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "-maiy",
+       "gloss": "by me (enclitic)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-na-i-ya-ša-ca-i-ya",
+     "say": "aniyašciy",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎨",
+       "sign": "ca",
+       "role": "phon",
+       "tr": "ca"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "aniya-",
+       "gloss": "other",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "lemma": "-ciy",
+       "gloss": "also, even: aniyašciy “much else”",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "va-sa-i-ya",
+     "say": "vasiy",
+     "glyphs": [
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎿",
+       "sign": "sa",
+       "role": "phon",
+       "tr": "sa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "vasiy",
+       "gloss": "greatly, much; many",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-sa-ta-i-ya",
+     "say": "astiy",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎿",
+       "sign": "sa",
+       "role": "phon",
+       "tr": "sa"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "astiy",
+       "gloss": "is (ah- “be”, 3rd person singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ra-ta-ma",
+     "say": "kartam",
+     "glyphs": [
+      {
+       "s": "𐎣",
+       "sign": "ka",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma",
+       "nl": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karta-",
+       "gloss": "done, made (past participle of kar- “do, make”)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-va",
+     "say": "ava",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ava",
+       "gloss": "that (demonstrative, neuter)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-ha-ya-a-ya-a",
+     "say": "ahyāyā",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ahyāyā",
+       "gloss": "in this (locative feminine of ima- “this”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "di-[i]-pa-[i-ya]-a",
+     "say": "dipiyā",
+     "glyphs": [
+      {
+       "s": "𐎮",
+       "sign": "di",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dipiyā",
+       "gloss": "in the inscription (locative of dipi-)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-ya",
+     "say": "naiy",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naiy",
+       "gloss": "not",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-pa-i-ša-ta-ma",
+     "say": "nipištam",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nipišta-",
+       "gloss": "written, inscribed (past participle of ni + pis- “write, paint”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "𐎠𐎺𐏃𐎹𐎼𐎠𐎮𐎡𐎹𐏐𐎴𐎡𐎹𐏐𐎴𐎡𐎱𐎡𐏁𐎫𐎶𐏐𐎶𐎠𐎫𐎹𐏐𐏃𐎹𐏐𐎠𐎱𐎼𐎶𐏐𐎡𐎶𐎠𐎶𐏐𐎮𐎡𐎱𐎡𐎶𐏐𐎱𐎫𐎡𐎱𐎼𐎿𐎠𐎫𐎡𐎹𐏐𐎠𐎺𐏃𐎹𐎠𐏐𐎱𐎽𐎢𐎺𐏐𐎰𐎯𐎢𐎫𐎡𐎹𐏐𐎫𐎹𐏐𐎶𐎴𐎠𐏐𐎣𐎼𐎫𐎶𐏐𐎴𐎡𐏁[ ]𐎡𐎶𐏐𐎺𐎼𐎴𐎺𐎠𐎫𐎡𐎹𐏐𐎯𐎢𐎽𐎢𐎧𐎫𐎶𐏐𐎶𐎴𐎡𐎹𐎠𐎫𐎡𐎹𐏐",
+   "l": "For-that-reason not (is it) written, lest (he) who hereafter this inscription reads, to-him too-much seem what by-me (was) done; not-him (will) it-convince; false he-(will)-think (it).",
+   "i": "It is not written for this reason: so that whoever reads this inscription hereafter will not find what I have done too much, and be unconvinced, and think it a lie.",
+   "n": "A modest-sounding boast: he did more than he wrote, so as not to be disbelieved. Two worn signs stand inside naiš…im; later editors read naišim ima “this … not … him”. Parts of mātya hya aparam and θadutiy tya are restored.",
+   "ln": 58,
+   "col": "IV",
+   "line": 47,
+   "words": [
+    {
+     "reading": "a-va-ha-ya-ra-a-di-i-ya",
+     "say": "avahyarādiy",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎮",
+       "sign": "di",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "avahyarādiy",
+       "gloss": "on that account, therefore (avahya “of that” + rādiy “for the sake of”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-ya",
+     "say": "naiy",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naiy",
+       "gloss": "not",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-pa-i-ša-ta-ma",
+     "say": "nipištam",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i",
+       "nl": true
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "nipišta-",
+       "gloss": "written, inscribed (past participle of ni + pis- “write, paint”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-a-ta-[ya]",
+     "say": "mātya",
+     "glyphs": [
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "mātya",
+       "gloss": "lest, so that … not",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ha-ya]",
+     "say": "hya",
+     "glyphs": [
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "hya",
+       "gloss": "who, the one who; the (relative and linking pronoun, masculine)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[a-pa]-ra-ma",
+     "say": "aparam",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a",
+       "rest": true
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa",
+       "rest": true
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "aparam",
+       "gloss": "later, hereafter (adverb)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "i-ma-a-ma",
+     "say": "imām",
+     "glyphs": [
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "imām",
+       "gloss": "this (accusative feminine of ima-)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "di-i-pa-i-ma",
+     "say": "dipim",
+     "glyphs": [
+      {
+       "s": "𐎮",
+       "sign": "di",
+       "role": "phon",
+       "tr": "di"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "dipi-",
+       "gloss": "inscription, writing (accusative dipim; a loanword from Elamite tippi)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pa-ta-i-pa-ra-sa-a-ta-i-ya",
+     "say": "patiparsātiy",
+     "glyphs": [
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎿",
+       "sign": "sa",
+       "role": "phon",
+       "tr": "sa"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "patiparsātiy",
+       "gloss": "will read (pati + pars-, subjunctive 3rd person singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "a-va-ha-ya-a",
+     "say": "avahyā",
+     "glyphs": [
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏃",
+       "sign": "ha",
+       "role": "phon",
+       "tr": "ha"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "nl": true
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "avahyā",
+       "gloss": "of that, of him (genitive of ava-)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "pa-ru-u-va",
+     "say": "paruv",
+     "glyphs": [
+      {
+       "s": "𐎱",
+       "sign": "pa",
+       "role": "phon",
+       "tr": "pa"
+      },
+      {
+       "s": "𐎽",
+       "sign": "ru",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "paruv",
+       "gloss": "much, too much",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "θa-[du-u-ta-i-ya]",
+     "say": "θadutiy",
+     "glyphs": [
+      {
+       "s": "𐎰",
+       "sign": "θa",
+       "role": "phon",
+       "tr": "θa"
+      },
+      {
+       "s": "𐎯",
+       "sign": "du",
+       "role": "phon",
+       "tr": "du",
+       "rest": true
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u",
+       "rest": true
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta",
+       "rest": true
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "θadutiy",
+       "gloss": "may seem (θad-, subjunctive 3rd person singular; King and Thompson’s restoration)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "[ta-ya]",
+     "say": "tya",
+     "glyphs": [
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "tya",
+       "gloss": "what, which; that (relative and linking pronoun, neuter)",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-na-a",
+     "say": "manā",
+     "glyphs": [
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "manā",
+       "gloss": "of me, my; here “against me” (genitive of adam “I”)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ka-ra-ta-ma",
+     "say": "kartam",
+     "glyphs": [
+      {
+       "s": "𐎣",
+       "sign": "ka",
+       "role": "phon",
+       "tr": "ka"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "karta-",
+       "gloss": "done, made (past participle of kar- “do, make”)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "na-i-ša-…-i-ma",
+     "say": "naiš…im",
+     "glyphs": [
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐏁",
+       "sign": "ša",
+       "role": "phon",
+       "tr": "ša"
+      },
+      {
+       "s": "[ ]",
+       "sign": "LACUNA",
+       "role": "det",
+       "tr": ""
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "naiy",
+       "gloss": "not",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "lemma": "-šim",
+       "gloss": "him (enclitic); traces of two signs stand between",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "va-ra-na-va-a-ta-i-ya",
+     "say": "varnavātaiy",
+     "glyphs": [
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎼",
+       "sign": "ra",
+       "role": "phon",
+       "tr": "ra"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎺",
+       "sign": "va",
+       "role": "phon",
+       "tr": "va"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "varnavātaiy",
+       "gloss": "may convince, may be believed (var-, subjunctive 3rd person middle)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "du-u-ru-u-xa-ta-ma",
+     "say": "duruxtam",
+     "glyphs": [
+      {
+       "s": "𐎯",
+       "sign": "du",
+       "role": "phon",
+       "tr": "du"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u",
+       "nl": true
+      },
+      {
+       "s": "𐎽",
+       "sign": "ru",
+       "role": "phon",
+       "tr": "ru"
+      },
+      {
+       "s": "𐎢",
+       "sign": "u",
+       "role": "phon",
+       "tr": "u"
+      },
+      {
+       "s": "𐎧",
+       "sign": "xa",
+       "role": "phon",
+       "tr": "xa"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta"
+      },
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "duruxta-",
+       "gloss": "lied, false (past participle of duruj- “lie”)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ma-na-i-ya-a-[ta-i-ya]",
+     "say": "maniyātiy",
+     "glyphs": [
+      {
+       "s": "𐎶",
+       "sign": "ma",
+       "role": "phon",
+       "tr": "ma"
+      },
+      {
+       "s": "𐎴",
+       "sign": "na",
+       "role": "phon",
+       "tr": "na"
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i"
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya"
+      },
+      {
+       "s": "𐎠",
+       "sign": "a",
+       "role": "phon",
+       "tr": "a"
+      },
+      {
+       "s": "𐎫",
+       "sign": "ta",
+       "role": "phon",
+       "tr": "ta",
+       "rest": true
+      },
+      {
+       "s": "𐎡",
+       "sign": "i",
+       "role": "phon",
+       "tr": "i",
+       "rest": true
+      },
+      {
+       "s": "𐎹",
+       "sign": "ya",
+       "role": "phon",
+       "tr": "ya",
+       "rest": true
+      },
+      {
+       "s": "𐏐",
+       "sign": "DIV",
+       "role": "det",
+       "tr": ""
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "maniyātiy",
+       "gloss": "may think, should think (man-, subjunctive 3rd person singular)",
+       "g": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": {
+  "-ciy": "also, even: aniyašciy “much else”",
+  "-maiy": "by me (enclitic)",
+  "-šim": "him (enclitic); traces of two signs stand between",
+  "Auramazdā": "Ahuramazda, “the Wise Lord”, the great god of the Persians",
+  "Auramazdāha": "of Ahuramazda (genitive)",
+  "Dārayavauš": "Darius (Greek Dareios), king of Persia 522–486 BC; perhaps “he who holds firm the good”",
+  "adam": "I (pronoun, nominative)",
+  "ahyāyā": "in this (locative feminine of ima- “this”)",
+  "akunavam": "I made, I did (kar- “make, do”, 1st person imperfect)",
+  "aniya-": "other",
+  "aparam": "later, hereafter (adverb)",
+  "apiy": "also, besides",
+  "astiy": "is (ah- “be”, 3rd person singular)",
+  "ava": "that (demonstrative, neuter)",
+  "avahyarādiy": "on that account, therefore (avahya “of that” + rādiy “for the sake of”)",
+  "avahyā": "of that, of him (genitive of ava-)",
+  "dipi-": "inscription, writing (accusative dipim; a loanword from Elamite tippi)",
+  "dipiyā": "in the inscription (locative of dipi-)",
+  "durujiyāhy": "you call it a lie, you think it false (duruj- “lie”, subjunctive 2nd person singular)",
+  "duruxta-": "lied, false (past participle of duruj- “lie”)",
+  "hamahyāyā": "in one and the same (locative feminine of hama- “same, one”)",
+  "hašiya-": "true, real (neuter hašiyam)",
+  "hya": "who, the one who; the (relative and linking pronoun, masculine)",
+  "ima": "this (neuter, nominative/accusative)",
+  "imām": "this (accusative feminine of ima-)",
+  "karta-": "done, made (past participle of kar- “do, make”)",
+  "kā": "a particle that generalizes: tuvam kā “you, whoever you are”",
+  "maniyātiy": "may think, should think (man-, subjunctive 3rd person singular)",
+  "manā": "of me, my; here “against me” (genitive of adam “I”)",
+  "mātya": "lest, so that … not",
+  "naiy": "not",
+  "nipišta-": "written, inscribed (past participle of ni + pis- “write, paint”)",
+  "paruv": "much, too much",
+  "patiparsāhy": "you read (pati + pars- “examine, read”, subjunctive 2nd person singular)",
+  "patiparsātiy": "will read (pati + pars-, subjunctive 3rd person singular)",
+  "tuvam": "you (nominative singular)",
+  "tya": "what, which; that (relative and linking pronoun, neuter)",
+  "varnavatām": "let it convince, let it be believed (var- “convince”, imperative 3rd person middle)",
+  "varnavātaiy": "may convince, may be believed (var-, subjunctive 3rd person middle)",
+  "vasiy": "greatly, much; many",
+  "vašnā": "by the will, by the favour (instrumental of vašna-)",
+  "xšāyaθiya-": "king (nominative xšāyaθiya)",
+  "yaθā": "as, when; after",
+  "θadutiy": "may seem (θad-, subjunctive 3rd person singular; King and Thompson’s restoration)",
+  "θard-": "year (locative θardā, “in the year”)",
+  "θuvām": "you (accusative singular)",
+  "θātiy": "says, declares (θah- “say”, 3rd person singular present) — opens every section",
+  "…rtaiyiya": "a verb, start lost: King and Thompson translate “I call to witness”; later editors read (ragam) vartaiyaiy “I swear (by)”"
+ }
+}

@@ -3523,3 +3523,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints kept as printed in the archive (a publishing run may emend under README rule 5b): P1301L01 بالنهاو (for بالنهار), P1301L06 يرالي (for يراني), P1301L19 واحذته (undotted ح), P1302L20 قراق (for فراق), P1304L22 هاون (for هارون). The adjudicator noted the join P1302→P1303 (احتال في قراق زوجي / لم تتزوّج بي) runs on but لم reads oddly, perhaps for ثم; kept as printed.
 - These pages set many shaddas and some vowels on prose words (the gate warns on about 50, mostly pp. 1303–1305). Both passes read them independently and agreed, so they are kept, per the 2026-10-04 ruling.
 - Three passes (p. 1321 both passes, p. 1326 pass 1) read the bands only and skipped the line crops; they were rerun from the crops before the diff. Nothing waits on the owner.
+
+## Night 385 (P1295L01–P1295L20, published 2026-12-18, unattended)
+- Library label: `Night 385 · The Boy and the Girl at School, continued`; title/titleEn as Night 384.
+- **Lost ending, marked as a gap** (as for Nights 230 and 239). The night breaks off at P1295L20 (…وكتب كتابها على); the rest, with its closing formula, stood on vol. 2 pp. 386–387 (PDF 1318–1319), missing from the scan. The last unit closes `l`/`i` with " […]", its note says "A passage is skipped here for now." and that the pages are missing, and it carries `"gap": "End of Night 385 (after P1295L20): not in the scan"`, with a matching entry in root `gaps.json`.
+- Misprints corrected (emend.json): P1295L14 verse بلا → فلا (ammā … fa-lā, as on L19); P1295L20 سيدي → سيد (sayyidu al-jāriya, as on L15; singular verb).
+- Doubtful, kept as printed and noted: verse سَقَمُ (lone ḍamma, read saqamun); بَلِى (baliya 'worn out', or buliya 'afflicted'); اَعْرَضَ in L19 (taken as 'more large-hearted'; possibly mocking); الآخر in L17 ('the other' = the master; odd wording); يَكُوْنُ after law.
+- Review item not applied: it asked to drop "A passage is skipped here for now." from the last note; the publish runbook and the Night 230/239 precedents require it.
+- Night 386 (lost opening) is next. Nothing waits on the owner.

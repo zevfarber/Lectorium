@@ -1,4024 +1,4025 @@
 {
- "work": "Sefer Raziel HaMalakh",
- "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), HebrewBooks.org 44550",
- "source": "source/hb44550-raziel-amsterdam-1701.pdf (94 scan pages: p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book; pp. 93-94 modern catalogue cards, not part of the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
- "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. raziel-intro (the printer's preface) is done last.",
- "parts": [
-  {
-   "id": "raziel-000",
-   "seq": 0,
-   "scanPages": [
-    4,
-    4
-   ],
-   "name": "The Book of the Garment (fol. 2b)",
-   "status": "published",
-   "start": "ספר המלבוש",
-   "end": "שבנה קין אחיו:",
-   "file": "raziel-000.json"
-  },
-  {
-   "id": "raziel-001",
-   "seq": 1,
-   "scanPages": [
-    5,
-    5
-   ],
-   "name": "The Prayer of Adam (fol. 3a)",
-   "status": "published",
-   "start": "זו תפלת אדם הראשון",
-   "end": "והחזיק בו בקדושה ובטהרה:",
-   "file": "raziel-001.json"
-  },
-  {
-   "id": "raziel-002",
-   "seq": 2,
-   "scanPages": [
-    5,
-    6
-   ],
-   "name": "The Rite of the Doves, and Enoch and Noah (fol. 3a–b)",
-   "status": "published",
-   "start": "ואלה הם דברי הספר",
-   "end": "מלך מלכי המלכים הקב״ה:",
-   "file": "raziel-002.json"
-  },
-  {
-   "id": "raziel-003",
-   "seq": 3,
-   "scanPages": [
-    7,
-    7
-   ],
-   "name": "Purity, the Four Seasons, and the Name of the Earth (fol. 4a, upper half)",
-   "status": "published",
-   "start": "כי כל (top of scan p. 7; the virtues of the book continue)",
-   "end": "ואתה תעשה ותצליח:",
-   "file": "raziel-003.json"
-  },
-  {
-   "id": "raziel-004",
-   "seq": 4,
-   "scanPages": [
-    7,
-    7
-   ],
-   "name": "The Names of the Four Seasons (fol. 4a, lower half)",
-   "status": "published",
-   "start": "אם בתקופה ראשונה נפשך למיעבד (lower half of scan p. 7: the angels and names of each season)",
-   "end": "במאמר קדוש וזקוקי שמשא:",
-   "claimedAt": "2026-12-09T12:03:20Z",
-   "claimedBy": "attended thread",
-   "file": "raziel-004.json"
-  },
-  {
-   "id": "raziel-005",
-   "seq": 5,
-   "scanPages": [
-    7,
-    8
-   ],
-   "name": "Cattle, Birds, Rain and Springs (fol. 4b)",
-   "status": "published",
-   "start": "ואם בתקופה ראשונה נפשך למיסר בעירא דכיא (last line of scan p. 7; the fifth paragraph, first season again, fifth day)",
-   "end": "ובעי מנהון ואינון עבדין:",
-   "claimedAt": "2026-12-09T12:08:55Z",
-   "claimedBy": "attended thread",
-   "file": "raziel-005.json"
-  },
-  {
-   "id": "raziel-006",
-   "seq": 6,
-   "scanPages": [
-    8,
-    9
-   ],
-   "name": "Day and Night, Sun, Heavens, Earth and Winds (fol. 5a)",
-   "status": "published",
-   "start": "ואם בתקופה רביעית בימא נפשך למיעבד (last paragraph of scan p. 8: the sea, fourth season; runs onto p. 9)",
-   "end": "שבתי צדק מאדים חמה נוגה ככב לבנה:",
-   "claimedAt": "2026-12-09T12:16:45Z",
-   "claimedBy": "attended thread",
-   "file": "raziel-006.json"
-  },
-  {
-   "id": "raziel-007",
-   "seq": 7,
-   "scanPages": [
-    9,
-    10
-   ],
-   "name": null,
-   "status": "published",
-   "start": "במעון השביעי משרת בו שבתי ומלאכו מיכאל (last line of scan p. 9; the seven heavens, continues p. 10)",
-   "end": null,
-   "title": "The Seven Heavens, the Signs and the Months (fol. 5b)"
-  },
-  {
-   "id": "raziel-008",
-   "seq": 8,
-   "scanPages": [
-    11,
-    12
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואלה שמות כוכבי המזלות (top of scan p. 11)",
-   "end": null,
-   "title": "The Stars of the Signs, the Days, the Winds and the Sea (fol. 6a)"
-  },
-  {
-   "id": "raziel-009",
-   "seq": 9,
-   "scanPages": [
-    12,
-    12
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואלה שמות התהום (2nd line of scan p. 12; the first line ends raziel-008)",
-   "end": null,
-   "title": "The Deep, Fire, Rain and the Rites of the Names (fol. 6b)"
-  },
-  {
-   "id": "raziel-010",
-   "seq": 10,
-   "scanPages": [
-    13,
-    13
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מצאתי שנכתב בכל מקום (top of scan p. 13)",
-   "end": null,
-   "title": "The Explicit Name and Its Amulet (fol. 7a)"
-  },
-  {
-   "id": "raziel-011",
-   "seq": 11,
-   "scanPages": [
-    14,
-    14
-   ],
-   "name": null,
-   "status": "published",
-   "start": "זהו ספר רזיאל הגדול (top of scan p. 14)",
-   "end": null,
-   "title": "The Great Book of Raziel: The Three Fears (fol. 7b)"
-  },
-  {
-   "id": "raziel-012",
-   "seq": 12,
-   "scanPages": [
-    14,
-    15
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שיש די בידו למה לפי שבקשת תפילתך (last line of scan p. 14)",
-   "end": null,
-   "title": "Shaddai on the Mezuzah and the Tefillin (fol. 8a)"
-  },
-  {
-   "id": "raziel-013",
-   "seq": 13,
-   "scanPages": [
-    15,
-    16
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד י׳ כנגד אברהם לפי שצפה הקב״ה (last line of scan p. 15)",
-   "end": null,
-   "title": "The Ten Sefirot, the Three Fears and the Roots of Piety (fol. 8b)"
-  },
-  {
-   "id": "raziel-014",
-   "seq": 14,
-   "scanPages": [
-    16,
-    17
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שורש המצות בח׳ דברים (second-last line of scan p. 16)",
-   "end": null,
-   "title": "The Eight Threads and the Roots of Fear, Love and Humility"
-  },
-  {
-   "id": "raziel-015",
-   "seq": 15,
-   "scanPages": [
-    17,
-    18
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואל יהגה לב האדם בעצמו (last line of scan p. 17)",
-   "end": null,
-   "title": "The Secret of Creation: Alef and Bet"
-  },
-  {
-   "id": "raziel-016",
-   "seq": 16,
-   "scanPages": [
-    18,
-    19
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולכן שם שם יאמר אלף (line 35 of scan p. 18, after \"במלכותו ברוך הוא:\")",
-   "end": null,
-   "title": "Alef, the Vowel Points and the Spirit of Speech"
-  },
-  {
-   "id": "raziel-017",
-   "seq": 17,
-   "scanPages": [
-    19,
-    19
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עשר ספירות בלימה אחת רוח אלהים חיים (line 10 of scan p. 19)",
-   "end": null,
-   "title": "Spirit, Voice and Speech"
-  },
-  {
-   "id": "raziel-018",
-   "seq": 18,
-   "scanPages": [
-    19,
-    20
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הנפש מתחלק לשני חלקים (line 28 of scan p. 19)",
-   "end": null,
-   "title": "The Parts of the Soul"
-  },
-  {
-   "id": "raziel-019",
-   "seq": 19,
-   "scanPages": [
-    20,
-    20
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מרוח הוא רוח נבואה (line 7 of scan p. 20)",
-   "end": null,
-   "title": "The Kinds of Spirit"
-  },
-  {
-   "id": "raziel-020",
-   "seq": 20,
-   "scanPages": [
-    20,
-    20
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכל הלמוד בקול (line 18 of scan p. 20)",
-   "end": null,
-   "title": "The Sounds of the Letters and the Making of Man"
-  },
-  {
-   "id": "raziel-021",
-   "seq": 21,
-   "scanPages": [
-    20,
-    21
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הגה האש והאויר (bracketed gloss, line 33 of scan p. 20)",
-   "end": null,
-   "title": "The Heart and the Ten Gifts"
-  },
-  {
-   "id": "raziel-022",
-   "seq": 22,
-   "scanPages": [
-    21,
-    21
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ששה קולות הן (line 11 of scan p. 21)",
-   "end": null,
-   "title": "Alef, King over Spirit"
-  },
-  {
-   "id": "raziel-023",
-   "seq": 23,
-   "scanPages": [
-    21,
-    21
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרוח מתוך הלב (line 23 of scan p. 21)",
-   "end": null,
-   "title": "Where Spirit Comes From"
-  },
-  {
-   "id": "raziel-024",
-   "seq": 24,
-   "scanPages": [
-    21,
-    22
-   ],
-   "name": null,
-   "status": "published",
-   "start": "heading ענין רוח, then רוח שלש אותיות (line 35 of scan p. 21)",
-   "end": null,
-   "title": "The Wind and Its Power"
-  },
-  {
-   "id": "raziel-025",
-   "seq": 25,
-   "scanPages": [
-    22,
-    22
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והמלך לשין אלף (line 2 of scan p. 22)",
-   "end": null,
-   "title": "Man, Woman and the Weight of the Wind"
-  },
-  {
-   "id": "raziel-026",
-   "seq": 26,
-   "scanPages": [
-    22,
-    22
-   ],
-   "name": null,
-   "status": "published",
-   "end": null,
-   "title": "Wind, Water and the Letter Mem",
-   "start": "ובכלם כתיב בריה (line 12 of scan p. 22)"
-  },
-  {
-   "id": "raziel-027",
-   "seq": 27,
-   "scanPages": [
-    22,
-    22
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואומר בספר יצירה המליך את מ׳ (line 25 of scan p. 22)",
-   "end": null,
-   "title": "Mem the King, and the Fire of Shin"
-  },
-  {
-   "id": "raziel-028",
-   "seq": 28,
-   "scanPages": [
-    22,
-    23
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואמר בספר יצירה המליך את ש״ן (line 36 of scan p. 22)",
-   "end": null,
-   "title": "Shin the King, and the Fire of Heaven"
-  },
-  {
-   "id": "raziel-029",
-   "seq": 29,
-   "scanPages": [
-    23,
-    23
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ויאמר ה׳ בלבו אין כבוד למלך (line 6 of scan p. 23)",
-   "end": null,
-   "title": "The Torah, Tool of Creation"
-  },
-  {
-   "id": "raziel-030",
-   "seq": 30,
-   "scanPages": [
-    23,
-    23
-   ],
-   "name": null,
-   "status": "published",
-   "start": "תדע שכל היום יהגה בתורה (line 15 of scan p. 23)",
-   "end": null,
-   "title": "Day and Night in the Torah"
-  },
-  {
-   "id": "raziel-031",
-   "seq": 31,
-   "scanPages": [
-    23,
-    23
-   ],
-   "name": null,
-   "status": "published",
-   "start": "heading בראשית, then ברא אלהים פתח בב׳ (line 28 of scan p. 23)",
-   "end": null,
-   "title": "Why the Torah Begins with Bet"
-  },
-  {
-   "id": "raziel-032",
-   "seq": 32,
-   "scanPages": [
-    23,
-    23
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the gloss column headed (הגה), left column of scan p. 23 from line 33",
-   "end": null,
-   "title": "A Gloss on the First Letters"
-  },
-  {
-   "id": "raziel-033",
-   "seq": 33,
-   "scanPages": [
-    23,
-    24
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וחשך זהו העבים (right column of scan p. 23, line 16 of the column)",
-   "end": null,
-   "title": "Darkness, Fire and the First Waters"
-  },
-  {
-   "id": "raziel-034",
-   "seq": 34,
-   "scanPages": [
-    24,
-    24
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולקח שם שני והוציא ממנו ג׳ טפי אורה (line 7 of scan p. 24)",
-   "end": null,
-   "title": "Three Names: Water, Light and Fire"
-  },
-  {
-   "id": "raziel-035",
-   "seq": 35,
-   "scanPages": [
-    24,
-    24
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומן הדבור שהיה העולם רק רוח מים אש (line 15 of scan p. 24)",
-   "end": null,
-   "title": "Let There Be Light, and the Air"
-  },
-  {
-   "id": "raziel-036",
-   "seq": 36,
-   "scanPages": [
-    24,
-    24
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שמים תלויים באויר (line 23 of scan p. 24)",
-   "end": null,
-   "title": "Earth Hung on Air, and the Green Line"
-  },
-  {
-   "id": "raziel-037",
-   "seq": 37,
-   "scanPages": [
-    24
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובצול הים יכול להביט מקצה אל קצה (line 30 of scan p. 24)",
-   "end": null,
-   "title": "The Sea's Height and the Hidden Light"
-  },
-  {
-   "id": "raziel-038",
-   "seq": 38,
-   "scanPages": [
-    24,
-    25
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אך כאשר קבלה אבותינו בידינו נגיד (line 36 of scan p. 24)",
-   "end": null,
-   "title": "Light Made from Water"
-  },
-  {
-   "id": "raziel-039",
-   "seq": 39,
-   "scanPages": [
-    25
-   ],
-   "name": null,
-   "status": "published",
-   "start": "heading העולם, then שליש מים שליש מדברות (line 11 of scan p. 25)",
-   "end": null,
-   "title": "The World and the Heavens"
-  },
-  {
-   "id": "raziel-040",
-   "seq": 40,
-   "scanPages": [
-    25
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ניסן ראשון לחדשי השנה (line 19 of scan p. 25)",
-   "end": null,
-   "title": "The Signs and the Elements"
-  },
-  {
-   "id": "raziel-041",
-   "seq": 41,
-   "scanPages": [
-    25
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכשקרא האור אמר לו לשר של חושך (line 27 of scan p. 25)",
-   "end": null,
-   "title": "The Prince of Darkness and the Twelve Signs"
-  },
-  {
-   "id": "raziel-042",
-   "seq": 42,
-   "scanPages": [
-    25
-   ],
-   "name": null,
-   "status": "published",
-   "start": "heading ועתה, then נחזור לקדמותינו (line 37 of scan p. 25)",
-   "end": null,
-   "title": "Back to the First Signs"
-  },
-  {
-   "id": "raziel-043",
-   "seq": 43,
-   "scanPages": [
-    25,
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שנים עשר מזלות ברא הקב״ה (line 41 of scan p. 25)",
-   "end": null,
-   "title": "How the Signs Rise and Set"
-  },
-  {
-   "id": "raziel-044",
-   "seq": 44,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "heading זה, then סדר שמשמשין (line 6 of scan p. 26)",
-   "end": null,
-   "title": "The Seasons of the Signs"
-  },
-  {
-   "id": "raziel-045",
-   "seq": 45,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואין אדם שידע עיקר שרש המזלות (line 12 of scan p. 26)",
-   "end": null,
-   "title": "The Root of the Signs"
-  },
-  {
-   "id": "raziel-046",
-   "seq": 46,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ד׳ למעלה ולמטה כנגד י״ב (line 14 of scan p. 26)",
-   "end": null,
-   "title": "The Twelves"
-  },
-  {
-   "id": "raziel-047",
-   "seq": 47,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "לכן י״ב שעות ביום (line 18 of scan p. 26)",
-   "end": null,
-   "title": "Twelve Loaves and the Praises of Wisdom"
-  },
-  {
-   "id": "raziel-048",
-   "seq": 48,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכשם שחלוקי׳ המזלות לד׳ (line 25 of scan p. 26)",
-   "end": null,
-   "title": "Four Times for the Torah"
-  },
-  {
-   "id": "raziel-049",
-   "seq": 49,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והולד מכסה בבטן אמו (line 27 of scan p. 26)",
-   "end": null,
-   "title": "The Rock That Bore You"
-  },
-  {
-   "id": "raziel-050",
-   "seq": 50,
-   "scanPages": [
-    26
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד ד׳ (line 30 of scan p. 26)",
-   "end": null,
-   "title": "The Elements Above and Below"
-  },
-  {
-   "id": "raziel-051",
-   "seq": 51,
-   "scanPages": [
-    26,
-    27
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וד׳ תקופות בשנה (line 40 of scan p. 26)",
-   "end": null,
-   "title": "The Four Elements of World and Body"
-  },
-  {
-   "id": "raziel-052",
-   "seq": 52,
-   "scanPages": [
-    27
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והתורה כתוב באש (line 9 of scan p. 27)",
-   "end": null,
-   "title": "The Torah Before the World"
-  },
-  {
-   "id": "raziel-053",
-   "seq": 53,
-   "scanPages": [
-    27
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הן לה׳ אלהיך השמים (line 18 of scan p. 27)",
-   "end": null,
-   "title": "Snow from Beneath the Throne"
-  },
-  {
-   "id": "raziel-054",
-   "seq": 54,
-   "scanPages": [
-    27
-   ],
-   "name": null,
-   "status": "published",
-   "start": "פירש מים מרוח (line 26 of scan p. 27)",
-   "end": null,
-   "title": "Stone Made from Water"
-  },
-  {
-   "id": "raziel-055",
-   "seq": 55,
-   "scanPages": [
-    27
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וסמניך (line 37 of scan p. 27)",
-   "end": null,
-   "title": "Sealed with His Name"
-  },
-  {
-   "id": "raziel-056",
-   "seq": 56,
-   "scanPages": [
-    27,
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכשדור כרא השיתין (line 41 of scan p. 27)",
-   "end": null,
-   "title": "David and the Stone over the Deep"
-  },
-  {
-   "id": "raziel-057",
-   "seq": 57,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועתה (heading, line 10 of scan p. 28)",
-   "end": null,
-   "title": "Do Not Busy Yourself with Hidden Things"
-  },
-  {
-   "id": "raziel-058",
-   "seq": 58,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והמים התחתונים על מי בראשית (line 16 of scan p. 28)",
-   "end": null,
-   "title": "The Weeping Waters"
-  },
-  {
-   "id": "raziel-059",
-   "seq": 59,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומלאך הממונ׳ עליו (line 22 of scan p. 28)",
-   "end": null,
-   "title": "Erets and Adamah"
-  },
-  {
-   "id": "raziel-060",
-   "seq": 60,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומלאך הממונה על אדמה (line 26 of scan p. 28)",
-   "end": null,
-   "title": "Haravah, the Dry Earth"
-  },
-  {
-   "id": "raziel-061",
-   "seq": 61,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למעלה מחרבה (line 29 of scan p. 28)",
-   "end": null,
-   "title": "Yabbashah, the Dry Ground"
-  },
-  {
-   "id": "raziel-062",
-   "seq": 62,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למעלה מן היבשה (line 32 of scan p. 28)",
-   "end": null,
-   "title": "Arka and Gehinnom"
-  },
-  {
-   "id": "raziel-063",
-   "seq": 63,
-   "scanPages": [
-    28
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכמה נהרי אש (line 37 of scan p. 28)",
-   "end": null,
-   "title": "The Rivers of Fire"
-  },
-  {
-   "id": "raziel-064",
-   "seq": 64,
-   "scanPages": [
-    28,
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למעלה מן ארקא (line 41 of scan p. 28)",
-   "end": null,
-   "title": "Tevel, the Inhabited World"
-  },
-  {
-   "id": "raziel-065",
-   "seq": 65,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למעלה מן תבל (line 4 of scan p. 29)",
-   "end": null,
-   "title": "Heled, the Seventh Earth"
-  },
-  {
-   "id": "raziel-066",
-   "seq": 66,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וד׳ רוחות העולם הן (line 8 of scan p. 29)",
-   "end": null,
-   "title": "The Four Quarters of the World"
-  },
-  {
-   "id": "raziel-067",
-   "seq": 67,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וברא עולם ששת אלפים שנה (line 12 of scan p. 29)",
-   "end": null,
-   "title": "Sixes: Torah, Blessing, Guarding"
-  },
-  {
-   "id": "raziel-068",
-   "seq": 68,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובזכות ששומרים התורה (line 16 of scan p. 29)",
-   "end": null,
-   "title": "The Garden and Gehinnom by Number"
-  },
-  {
-   "id": "raziel-069",
-   "seq": 69,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ורע כי גיהנם וגן עדן סמוכי׳ (line 19 of scan p. 29)",
-   "end": null,
-   "title": "Where the Garden and Gehinnom Lie"
-  },
-  {
-   "id": "raziel-070",
-   "seq": 70,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומתוקף הרתיכה (line 24 of scan p. 29)",
-   "end": null,
-   "title": "The Firmament Called Olam"
-  },
-  {
-   "id": "raziel-071",
-   "seq": 71,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וגם הרקיע מקיף ג״ע (line 29 of scan p. 29)",
-   "end": null,
-   "title": "The World a Sixtieth of the Garden"
-  },
-  {
-   "id": "raziel-072",
-   "seq": 72,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בכ״ב אותיות התור׳ (line 32 of scan p. 29)",
-   "end": null,
-   "title": "Six Thousand"
-  },
-  {
-   "id": "raziel-073",
-   "seq": 73,
-   "scanPages": [
-    29
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובזכות ג׳ אבות (line 36 of scan p. 29)",
-   "end": null,
-   "title": "The Six Thousand Years"
-  },
-  {
-   "id": "raziel-074",
-   "seq": 74,
-   "scanPages": [
-    29,
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כתיב ה׳ בחכמה יסד ארץ (line 41 of scan p. 29)",
-   "end": null,
-   "title": "Wisdom, Understanding, Knowledge"
-  },
-  {
-   "id": "raziel-075",
-   "seq": 75,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שבע ביום הללתיך (line 5 of scan p. 30)",
-   "end": null,
-   "title": "The LORD Loves Sevens"
-  },
-  {
-   "id": "raziel-076",
-   "seq": 76,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "תחת כל הארצות שכינתו (line 12 of scan p. 30)",
-   "end": null,
-   "title": "One, with No Second"
-  },
-  {
-   "id": "raziel-077",
-   "seq": 77,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומראה כבודו בשמים ממעל (line 15 of scan p. 30)",
-   "end": null,
-   "title": "Holy Above, Blessed Below"
-  },
-  {
-   "id": "raziel-078",
-   "seq": 78,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בשעה שאמ׳ הקב״ה ועשו לי מקדש (line 17 of scan p. 30)",
-   "end": null,
-   "title": "Make Me a Sanctuary"
-  },
-  {
-   "id": "raziel-079",
-   "seq": 79,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכנגד אותיות אברהם (line 24 of scan p. 30)",
-   "end": null,
-   "title": "Seventy-Two Letters"
-  },
-  {
-   "id": "raziel-080",
-   "seq": 80,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מחבק ומנשק דיוקנו של יעקב (line 25 of scan p. 30)",
-   "end": null,
-   "title": "The Image of Jacob"
-  },
-  {
-   "id": "raziel-081",
-   "seq": 81,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואומר ק׳ק׳ק׳ שלשה פעמים (line 28 of scan p. 30)",
-   "end": null,
-   "title": "Holy Three Times"
-  },
-  {
-   "id": "raziel-082",
-   "seq": 82,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכנגדן ג׳ (line 31 of scan p. 30)",
-   "end": null,
-   "title": "I Was Looking"
-  },
-  {
-   "id": "raziel-083",
-   "seq": 83,
-   "scanPages": [
-    30
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והתפלה י״ח ברכות (line 35 of scan p. 30)",
-   "end": null,
-   "title": "Eighteen"
-  },
-  {
-   "id": "raziel-084",
-   "seq": 84,
-   "scanPages": [
-    30,
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכשם שבורא יצר הכל (line 39 of scan p. 30)",
-   "end": null,
-   "title": "Eighteen Thousand Round About"
-  },
-  {
-   "id": "raziel-085",
-   "seq": 85,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וד׳ אלפי׳ ות״ק לרוח צפון (line 3 of scan p. 31)",
-   "end": null,
-   "title": "Full of Glory and Splendor"
-  },
-  {
-   "id": "raziel-086",
-   "seq": 86,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואחר י״ח אלפי׳ עולמות הללו (line 9 of scan p. 31)",
-   "end": null,
-   "title": "The rings around the worlds"
-  },
-  {
-   "id": "raziel-087",
-   "seq": 87,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובכל יום ויום הקב״ה רוכב על כרוב (line 17 of scan p. 31)",
-   "end": null,
-   "title": "Riding on a cherub"
-  },
-  {
-   "id": "raziel-088",
-   "seq": 88,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואותן י״ח עולמות מקום ועד לצדיקים (line 20 of scan p. 31)",
-   "end": null,
-   "title": "Three hundred and ten worlds"
-  },
-  {
-   "id": "raziel-089",
-   "seq": 89,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the letter heading ח: דורש בא״ב של ר׳ עקיבא (line 23 of scan p. 31)",
-   "end": null,
-   "title": "Lovingkindness, and the Curtain"
-  },
-  {
-   "id": "raziel-090",
-   "seq": 90,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וילון ושמים נדבקים יחד (line 27 of scan p. 31)",
-   "end": null,
-   "title": "Three hundred and ninety firmaments"
-  },
-  {
-   "id": "raziel-091",
-   "seq": 91,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וילון רוק ועתה השמים מהלך ת״ק שנה (line 30 of scan p. 31)",
-   "end": null,
-   "title": "Jacob's ladder"
-  },
-  {
-   "id": "raziel-092",
-   "seq": 92,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והשמים נבראו מאש ומים (line 32 of scan p. 31)",
-   "end": null,
-   "title": "Fire and water"
-  },
-  {
-   "id": "raziel-093",
-   "seq": 93,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכן מחנות מלאכי חימה (line 33 of scan p. 31)",
-   "end": null,
-   "title": "The first firmament"
-  },
-  {
-   "id": "raziel-094",
-   "seq": 94,
-   "scanPages": [
-    31
-   ],
-   "name": null,
-   "status": "published",
-   "start": "תחת השוטר הראשון שבעים שרים (line 37 of scan p. 31)",
-   "end": null,
-   "title": "The first three overseers"
-  },
-  {
-   "id": "raziel-095",
-   "seq": 95,
-   "scanPages": [
-    31,
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "תחת השוטר הרביעי (line 40 of scan p. 31)",
-   "end": null,
-   "title": "The last four overseers"
-  },
-  {
-   "id": "raziel-096",
-   "seq": 96,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the heading עמואל: המלאך הממונה על הוילון (line 4 of scan p. 32)",
-   "end": null,
-   "title": "Amuel and the roads of heaven"
-  },
-  {
-   "id": "raziel-097",
-   "seq": 97,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בכל מקום שכתוב השמים או בשמים (line 8 of scan p. 32)",
-   "end": null,
-   "title": "The heavens like a dome"
-  },
-  {
-   "id": "raziel-098",
-   "seq": 98,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וחתם השמי׳ והארץ בטבע׳ (right column, scan p. 32)",
-   "end": null,
-   "title": "Sealed with Ehyeh"
-  },
-  {
-   "id": "raziel-099",
-   "seq": 99,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומה שפתח צפון שבו ירדה שכינה (right column, scan p. 32)",
-   "end": null,
-   "title": "The open north"
-  },
-  {
-   "id": "raziel-100",
-   "seq": 100,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואותיות החותם כמראה הבזק (lower block, scan p. 32)",
-   "end": null,
-   "title": "The letters of the seal"
-  },
-  {
-   "id": "raziel-101",
-   "seq": 101,
-   "scanPages": [
-    32
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the gloss (הגה): י״ב אותיות אלה נ״ל (left box, scan p. 32)",
-   "end": null,
-   "title": "Gloss: three Ehyehs"
-  },
-  {
-   "id": "raziel-102",
-   "seq": 102,
-   "scanPages": [
-    32,
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובספר יצירה (foot of scan p. 32)",
-   "end": null,
-   "title": "The six seals and the throne"
-  },
-  {
-   "id": "raziel-103",
-   "seq": 103,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולמעלה מן השמים ים (line 1 of scan p. 33)",
-   "end": null,
-   "title": "The calf's foot"
-  },
-  {
-   "id": "raziel-104",
-   "seq": 104,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ודע כי כאשר ציירנו (line 7 of scan p. 33)",
-   "end": null,
-   "title": "The likeness of the Throne"
-  },
-  {
-   "id": "raziel-105",
-   "seq": 105,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "לכך בא״ב של ר׳ עקיבא (line 10 of scan p. 33)",
-   "end": null,
-   "title": "The Throne and the footstool"
-  },
-  {
-   "id": "raziel-106",
-   "seq": 106,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועיקר הדבר נבאר (line 16 of scan p. 33)",
-   "end": null,
-   "title": "Kemuel, captain of the host"
-  },
-  {
-   "id": "raziel-107",
-   "seq": 107,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the letter heading ט: כנגד הרקיע המבדיל (line 18 of scan p. 33)",
-   "end": null,
-   "title": "Tet: nine"
-  },
-  {
-   "id": "raziel-108",
-   "seq": 108,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למעלה מן השמים רקיע שקבועים בו (line 20 of scan p. 33)",
-   "end": null,
-   "title": "The second firmament"
-  },
-  {
-   "id": "raziel-109",
-   "seq": 109,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וברקיע י״ב מעלות (line 24 of scan p. 33)",
-   "end": null,
-   "title": "The twelve steps"
-  },
-  {
-   "id": "raziel-110",
-   "seq": 110,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על מעלה שנייה (line 29 of scan p. 33)",
-   "end": null,
-   "title": "Steps two and three"
-  },
-  {
-   "id": "raziel-111",
-   "seq": 111,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על מעלה הרביעית (line 33 of scan p. 33)",
-   "end": null,
-   "title": "Steps four and five"
-  },
-  {
-   "id": "raziel-112",
-   "seq": 112,
-   "scanPages": [
-    33
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על מעלה ששית (line 37 of scan p. 33)",
-   "end": null,
-   "title": "Steps six and seven"
-  },
-  {
-   "id": "raziel-113",
-   "seq": 113,
-   "scanPages": [
-    33,
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על מעלה שמינית (line 41 of scan p. 33)",
-   "end": null,
-   "title": "Steps eight and ten"
-  },
-  {
-   "id": "raziel-114",
-   "seq": 114,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על מעלה י״א (line 3 of scan p. 34)",
-   "end": null,
-   "title": "Steps eleven and twelve"
-  },
-  {
-   "id": "raziel-115",
-   "seq": 115,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ברקיע אהל יפה (line 6 of scan p. 34)",
-   "end": null,
-   "title": "The sun's tent and the planets' angels"
-  },
-  {
-   "id": "raziel-116",
-   "seq": 116,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שב״תי קר ויבש (small type under the list, scan p. 34)",
-   "end": null,
-   "title": "The nature of the planets"
-  },
-  {
-   "id": "raziel-117",
-   "seq": 117,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "באלו ד׳ מעונות (scan p. 34, the line after the small type)",
-   "end": null,
-   "title": "The years of a man's life"
-  },
-  {
-   "id": "raziel-118",
-   "seq": 118,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שבת״י ממונה על הריוח (scan p. 34)",
-   "end": null,
-   "title": "Saturn, Jupiter and Mars"
-  },
-  {
-   "id": "raziel-119",
-   "seq": 119,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כוכ״ב נוג״ה ממונה על החן (scan p. 34)",
-   "end": null,
-   "title": "Venus and Mercury"
-  },
-  {
-   "id": "raziel-120",
-   "seq": 120,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חמ״ה ממונה להבדיל (scan p. 34)",
-   "end": null,
-   "title": "The Sun and the Moon"
-  },
-  {
-   "id": "raziel-121",
-   "seq": 121,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואעפ״י שהן ממונים (scan p. 34)",
-   "end": null,
-   "title": "No power of their own"
-  },
-  {
-   "id": "raziel-122",
-   "seq": 122,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מכאן אמרו רבותינו ז״ל (scan p. 34)",
-   "end": null,
-   "title": "The angels of the hours"
-  },
-  {
-   "id": "raziel-123",
-   "seq": 123,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שבת״י משמש עם כל מזל ומזל (scan p. 34)",
-   "end": null,
-   "title": "How long each planet stays"
-  },
-  {
-   "id": "raziel-124",
-   "seq": 124,
-   "scanPages": [
-    34
-   ],
-   "name": null,
-   "status": "published",
-   "start": "סדר שבעה הככבים (heading, scan p. 34)",
-   "end": null,
-   "title": "The order of the seven planets"
-  },
-  {
-   "id": "raziel-125",
-   "seq": 125,
-   "scanPages": [
-    34,
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מעלה שלישית היא (last line of scan p. 34)",
-   "end": null,
-   "title": "The spheres of Venus and the Sun"
-  },
-  {
-   "id": "raziel-126",
-   "seq": 126,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מעלה חמשית היא (line 3 of scan p. 35)",
-   "end": null,
-   "title": "The spheres of Mars, Jupiter and Saturn"
-  },
-  {
-   "id": "raziel-127",
-   "seq": 127,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נמצא ממעון לבנה עד מעון שבתי (line 8 of scan p. 35)",
-   "end": null,
-   "title": "From the Moon to Saturn"
-  },
-  {
-   "id": "raziel-128",
-   "seq": 128,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חכמי ישראל (side heading, line 12 of scan p. 35)",
-   "end": null,
-   "title": "What the sages of Israel say"
-  },
-  {
-   "id": "raziel-129",
-   "seq": 129,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "צדק (side heading, line 17 of scan p. 35)",
-   "end": null,
-   "title": "Why Jupiter is temperate"
-  },
-  {
-   "id": "raziel-130",
-   "seq": 130,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נוגה קר מקור כוכב (line 19 of scan p. 35)",
-   "end": null,
-   "title": "Venus, Mercury and the Moon"
-  },
-  {
-   "id": "raziel-131",
-   "seq": 131,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חמה (side heading, line 24 of scan p. 35)",
-   "end": null,
-   "title": "Weathers, lands and signs"
-  },
-  {
-   "id": "raziel-132",
-   "seq": 132,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שבת״י וכוכב חמ״ה שולטין במזלות רוח (line 27 of scan p. 35)",
-   "end": null,
-   "title": "To rule by day and by night"
-  },
-  {
-   "id": "raziel-133",
-   "seq": 133,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "צדק (side heading, line 31 of scan p. 35)",
-   "end": null,
-   "title": "Friends, enemies and the signs"
-  },
-  {
-   "id": "raziel-134",
-   "seq": 134,
-   "scanPages": [
-    35
-   ],
-   "name": null,
-   "status": "published",
-   "start": "יו״ד (side heading, line 36 of scan p. 35)",
-   "end": null,
-   "title": "The hosts of the signs"
-  },
-  {
-   "id": "raziel-135",
-   "seq": 135,
-   "scanPages": [
-    35,
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולמשול שבעה מערכות (line 41 of scan p. 35)",
-   "end": null,
-   "title": "Kimah, Kesil and the Teli"
-  },
-  {
-   "id": "raziel-136",
-   "seq": 136,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הנה חכם אחד במזלו׳ (line 5 of scan p. 36)",
-   "end": null,
-   "title": "Behind the curtain"
-  },
-  {
-   "id": "raziel-137",
-   "seq": 137,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרקיע הזה עלינו (line 10 of scan p. 36)",
-   "end": null,
-   "title": "The firmament like a tent"
-  },
-  {
-   "id": "raziel-138",
-   "seq": 138,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואין מי שיוכל לעבור בו (line 15 of scan p. 36)",
-   "end": null,
-   "title": "Beyond the Ocean"
-  },
-  {
-   "id": "raziel-139",
-   "seq": 139,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרוצה לדעת באיזה מקום ראש התלי (line 18 of scan p. 36)",
-   "end": null,
-   "title": "Finding the head of the Teli"
-  },
-  {
-   "id": "raziel-140",
-   "seq": 140,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מן ראש התלי עומד במזל (line 21 of scan p. 36)",
-   "end": null,
-   "title": "Male and female signs"
-  },
-  {
-   "id": "raziel-141",
-   "seq": 141,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "טא״ק אש (line 25 of scan p. 36)",
-   "end": null,
-   "title": "Fire, air, water, earth"
-  },
-  {
-   "id": "raziel-142",
-   "seq": 142,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שנים עשר מזלות (heading, line 30 of scan p. 36)",
-   "end": null,
-   "title": "The twelve signs"
-  },
-  {
-   "id": "raziel-143",
-   "seq": 143,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כוכב משהתחיל טלה לשקוע (line 33 of scan p. 36)",
-   "end": null,
-   "title": "Each in its own bounds"
-  },
-  {
-   "id": "raziel-144",
-   "seq": 144,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וזהו סדר תשמישן (line 36 of scan p. 36)",
-   "end": null,
-   "title": "Sowing and harvest"
-  },
-  {
-   "id": "raziel-145",
-   "seq": 145,
-   "scanPages": [
-    36
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נמצאת אומר מעת הזרע (line 40 of scan p. 36)",
-   "end": null,
-   "title": "From sowing to harvest"
-  },
-  {
-   "id": "raziel-146",
-   "seq": 146,
-   "scanPages": [
-    37
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the top of scan p. 37",
-   "end": null,
-   "title": "The drawing of the signs and spheres"
-  },
-  {
-   "id": "raziel-147",
-   "seq": 147,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "the top of scan p. 38",
-   "end": null,
-   "title": "Who makes Ash, Kesil and Kimah"
-  },
-  {
-   "id": "raziel-148",
-   "seq": 148,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובספר שבת״י (line 4 of scan p. 38)",
-   "end": null,
-   "title": "The firmament as a dome"
-  },
-  {
-   "id": "raziel-149",
-   "seq": 149,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "line 9 of scan p. 38",
-   "end": null,
-   "title": "The chambers of the south"
-  },
-  {
-   "id": "raziel-150",
-   "seq": 150,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ונחש בריח (line 13 of scan p. 38)",
-   "end": null,
-   "title": "The straight serpent and the twisting serpent"
-  },
-  {
-   "id": "raziel-151",
-   "seq": 151,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובשעה שמתפשט (line 17 of scan p. 38)",
-   "end": null,
-   "title": "A third sea, a third desert, a third settled land"
-  },
-  {
-   "id": "raziel-152",
-   "seq": 152,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והארץ ממקום מזרח (line 18 of scan p. 38)",
-   "end": null,
-   "title": "The high rim and its windows"
-  },
-  {
-   "id": "raziel-153",
-   "seq": 153,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובאמצע כחוון (line 21 of scan p. 38)",
-   "end": null,
-   "title": "The named windows of the sun"
-  },
-  {
-   "id": "raziel-154",
-   "seq": 154,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "next part (line 26 of scan p. 38)",
-   "end": null,
-   "title": "The sun's path at Tishri and Tevet"
-  },
-  {
-   "id": "raziel-155",
-   "seq": 155,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ונחשבות מתחלת הקרן (line 29 of scan p. 38)",
-   "end": null,
-   "title": "The count of the windows"
-  },
-  {
-   "id": "raziel-156",
-   "seq": 156,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והשמש הוא החמה (line 31 of scan p. 38)",
-   "end": null,
-   "title": "Dawn and dusk"
-  },
-  {
-   "id": "raziel-157",
-   "seq": 157,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חלון א׳ יש באמצע הרקיע (line 34 of scan p. 38)",
-   "end": null,
-   "title": "The window Mezarim"
-  },
-  {
-   "id": "raziel-158",
-   "seq": 158,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "line 36 of scan p. 38",
-   "end": null,
-   "title": "The four faces of the sun"
-  },
-  {
-   "id": "raziel-159",
-   "seq": 159,
-   "scanPages": [
-    38
-   ],
-   "name": null,
-   "status": "published",
-   "start": "line 38 of scan p. 38",
-   "end": null,
-   "title": "The sun's four turnings"
-  },
-  {
-   "id": "raziel-160",
-   "seq": 160,
-   "scanPages": [
-    38,
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ושבעה הם מעדנות כימה (line 41 of scan p. 38)",
-   "end": null,
-   "title": "The bonds of Kimah and the cords of Kesil"
-  },
-  {
-   "id": "raziel-161",
-   "seq": 161,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "תאומי׳ סוף הז׳ (line 1 of scan p. 39)",
-   "end": null,
-   "title": "The Wagon and the Teli"
-  },
-  {
-   "id": "raziel-162",
-   "seq": 162,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חוזרין וזורחין (line 4 of scan p. 39)",
-   "end": null,
-   "title": "Who brings out their host by number"
-  },
-  {
-   "id": "raziel-163",
-   "seq": 163,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וחשבון י״ב מזלות (line 5 of scan p. 39)",
-   "end": null,
-   "title": "Can you bind the bonds of Kimah"
-  },
-  {
-   "id": "raziel-164",
-   "seq": 164,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כימה הוא מזל שור (line 9 of scan p. 39)",
-   "end": null,
-   "title": "Kimah, Ash and Kesil"
-  },
-  {
-   "id": "raziel-165",
-   "seq": 165,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולכימה יש ז׳ כוכבים (line 11 of scan p. 39)",
-   "end": null,
-   "title": "Ash and her children"
-  },
-  {
-   "id": "raziel-166",
-   "seq": 166,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כשמתחיל מזל האחד לזרוח (line 13 of scan p. 39)",
-   "end": null,
-   "title": "Signs rising and setting in pairs"
-  },
-  {
-   "id": "raziel-167",
-   "seq": 167,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "לעולם הו׳ מזלות (line 16 of scan p. 39)",
-   "end": null,
-   "title": "The bound and the loosed"
-  },
-  {
-   "id": "raziel-168",
-   "seq": 168,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עש הוא וכסיל הוא (line 19 of scan p. 39)",
-   "end": null,
-   "title": "Why the verse names Kimah and Kesil"
-  },
-  {
-   "id": "raziel-169",
-   "seq": 169,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ללמדך להביט לרקיע (line 22 of scan p. 39)",
-   "end": null,
-   "title": "The cords of Kesil"
-  },
-  {
-   "id": "raziel-170",
-   "seq": 170,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד על שזורחת הכימה (line 24 of scan p. 39)",
-   "end": null,
-   "title": "The seven bonds"
-  },
-  {
-   "id": "raziel-171",
-   "seq": 171,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וע״ז נאמר מושכות (line 27 of scan p. 39)",
-   "end": null,
-   "title": "The cords pull the bonds"
-  },
-  {
-   "id": "raziel-172",
-   "seq": 172,
-   "scanPages": [
-    39
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרי למדת מכימה (line 30 of scan p. 39)",
-   "end": null,
-   "title": "The edges of His ways"
-  },
-  {
-   "id": "raziel-173",
-   "seq": 173,
-   "scanPages": [
-    39,
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועתה אשכילך על ענייני החמה (line 35 of scan p. 39)",
-   "end": null,
-   "title": "The sun's windows and its night road"
-  },
-  {
-   "id": "raziel-174",
-   "seq": 174,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בימות החמה קרנותיו (line 2 of scan p. 40)",
-   "end": null,
-   "title": "The sun's faces of fire and hail"
-  },
-  {
-   "id": "raziel-175",
-   "seq": 175,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כנגדה יוצר׳ ח׳ פעמים אור (line 10 of scan p. 40)",
-   "end": null,
-   "title": "Eight times light, eight words of El Adon"
-  },
-  {
-   "id": "raziel-176",
-   "seq": 176,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בבקר בבקר טבילו השמש (line 13 of scan p. 40)",
-   "end": null,
-   "title": "Galgaliel and the sun's wheel"
-  },
-  {
-   "id": "raziel-177",
-   "seq": 177,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "זהו שאמרו חז״ל (line 18 of scan p. 40)",
-   "end": null,
-   "title": "Ofaniel and the moon's wheel"
-  },
-  {
-   "id": "raziel-178",
-   "seq": 178,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מדור הלבנה בין ענן (line 21 of scan p. 40)",
-   "end": null,
-   "title": "The moon between two clouds"
-  },
-  {
-   "id": "raziel-179",
-   "seq": 179,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "רבי נהוראי אמר (line 28 of scan p. 40)",
-   "end": null,
-   "title": "Rabbi Nehorai on eclipses"
-  },
-  {
-   "id": "raziel-180",
-   "seq": 180,
-   "scanPages": [
-    40
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אור הלבנה פעמים נכסה (line 30 of scan p. 40)",
-   "end": null,
-   "title": "The houses of the planets"
-  },
-  {
-   "id": "raziel-181",
-   "seq": 181,
-   "scanPages": [
-    40,
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והכל תלוי בתלי (line 38 of scan p. 40)",
-   "end": null,
-   "title": "Everything hangs on the Teli"
-  },
-  {
-   "id": "raziel-182",
-   "seq": 182,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והוא מאש וממים (line 2 of scan p. 41)",
-   "end": null,
-   "title": "The Teli known only by tradition"
-  },
-  {
-   "id": "raziel-183",
-   "seq": 183,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ודע כי הגלגל המגלגל המזלות (line 5 of scan p. 41)",
-   "end": null,
-   "title": "The wheel and the Teli across it"
-  },
-  {
-   "id": "raziel-184",
-   "seq": 184,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והעגלה נתונה מצד צפון לתלי (line 8 of scan p. 41)",
-   "end": null,
-   "title": "The Wagon and the seven wheels"
-  },
-  {
-   "id": "raziel-185",
-   "seq": 185,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מגלגל העגלה המנהגת את התלי (line 15 of scan p. 41)",
-   "end": null,
-   "title": "By His spirit: the barred serpent"
-  },
-  {
-   "id": "raziel-186",
-   "seq": 186,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והאל״ת קרא שמות הכוכבים (line 18 of scan p. 41)",
-   "end": null,
-   "title": "No wisdom like this"
-  },
-  {
-   "id": "raziel-187",
-   "seq": 187,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "א״ת ארי״ה ושמושו (line 23 of scan p. 41)",
-   "end": null,
-   "title": "Leo, Taurus and Libra: rulers and princes"
-  },
-  {
-   "id": "raziel-188",
-   "seq": 188,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "חכ״ק (נ״א תכק) תאומים (line 25 of scan p. 41)",
-   "end": null,
-   "title": "Gemini, Virgo and Cancer"
-  },
-  {
-   "id": "raziel-189",
-   "seq": 189,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "קד״ש קש״ת אש (line 27 of scan p. 41)",
-   "end": null,
-   "title": "Sagittarius to Scorpio: end of the list"
-  },
-  {
-   "id": "raziel-190",
-   "seq": 190,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אלמדך אותות השמש (line 31 of scan p. 41)",
-   "end": null,
-   "title": "Signs of the sun at its rising"
-  },
-  {
-   "id": "raziel-191",
-   "seq": 191,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יזרח השמש מתוך העננים (line 34 of scan p. 41)",
-   "end": null,
-   "title": "The sun out of the clouds"
-  },
-  {
-   "id": "raziel-192",
-   "seq": 192,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יבא השמש ואם ישוב (line 36 of scan p. 41)",
-   "end": null,
-   "title": "Clouds at sunset"
-  },
-  {
-   "id": "raziel-193",
-   "seq": 193,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יהיו אותם עננים (line 38 of scan p. 41)",
-   "end": null,
-   "title": "A black sky and a ring round the sun"
-  },
-  {
-   "id": "raziel-194",
-   "seq": 194,
-   "scanPages": [
-    41
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וכאשר יזרח השמש כמו שעה (line 41 of scan p. 41)",
-   "end": null,
-   "title": "Rain with hail; the setting sun"
-  },
-  {
-   "id": "raziel-195",
-   "seq": 195,
-   "scanPages": [
-    41,
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יבער השמ׳ (line 42 of scan p. 41)",
-   "end": null,
-   "title": "The north wind clears the air"
-  },
-  {
-   "id": "raziel-196",
-   "seq": 196,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אם תראה הירח מיום הראשון (line 4 of scan p. 42)",
-   "end": null,
-   "title": "Weather signs of the moon"
-  },
-  {
-   "id": "raziel-197",
-   "seq": 197,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כשיהיה הירח (line 8 of scan p. 42)",
-   "end": null,
-   "title": "When to watch the moon"
-  },
-  {
-   "id": "raziel-198",
-   "seq": 198,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יתראה במעט ויתראה מסביבותיו (line 14 of scan p. 42)",
-   "end": null,
-   "title": "The moon's ring and halo"
-  },
-  {
-   "id": "raziel-199",
-   "seq": 199,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואם יהיו ב׳ או ג׳ (line 17 of scan p. 42)",
-   "end": null,
-   "title": "Two or three halos"
-  },
-  {
-   "id": "raziel-200",
-   "seq": 200,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "רע כי באותו היום יהיה גשם (line 20 of scan p. 42)",
-   "end": null,
-   "title": "Signs of rain at sunrise"
-  },
-  {
-   "id": "raziel-201",
-   "seq": 201,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ודע אם נפלה תקופה (line 24 of scan p. 42)",
-   "end": null,
-   "title": "A season's weather by its planet"
-  },
-  {
-   "id": "raziel-202",
-   "seq": 202,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "סדור הלוך המזלות המשמשים בתחלה (line 27 of scan p. 42)",
-   "end": null,
-   "title": "The planets of the hours"
-  },
-  {
-   "id": "raziel-203",
-   "seq": 203,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד אשכילך להבין (line 32 of scan p. 42)",
-   "end": null,
-   "title": "More rain signs from the moon"
-  },
-  {
-   "id": "raziel-204",
-   "seq": 204,
-   "scanPages": [
-    42
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד נלמד להבין ולידע (line 37 of scan p. 42)",
-   "end": null,
-   "title": "Rain signs from the sun"
-  },
-  {
-   "id": "raziel-205",
-   "seq": 205,
-   "scanPages": [
-    42,
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד חכמה (line 41 of scan p. 42)",
-   "end": null,
-   "title": "Animals that foretell long rain"
-  },
-  {
-   "id": "raziel-206",
-   "seq": 206,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובעת שהלבנה (line 4 of scan p. 43)",
-   "end": null,
-   "title": "The lesser light and the stars"
-  },
-  {
-   "id": "raziel-207",
-   "seq": 207,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומתחלת העולם צרף האותיות (line 6 of scan p. 43)",
-   "end": null,
-   "title": "The reckoning before creation"
-  },
-  {
-   "id": "raziel-208",
-   "seq": 208,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אעפ״י שמנה כוכבי ומזלו (line 12 of scan p. 43)",
-   "end": null,
-   "title": "No fixed fortune"
-  },
-  {
-   "id": "raziel-209",
-   "seq": 209,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובמזלות המאורים (line 16 of scan p. 43)",
-   "end": null,
-   "title": "Who changes the times"
-  },
-  {
-   "id": "raziel-210",
-   "seq": 210,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "למד כנגד ה׳ המאורות (line 20 of scan p. 43)",
-   "end": null,
-   "title": "The River of Fire"
-  },
-  {
-   "id": "raziel-211",
-   "seq": 211,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "זהו ויבדל אלהים (line 25 of scan p. 43)",
-   "end": null,
-   "title": "Light, darkness and the River of Fire"
-  },
-  {
-   "id": "raziel-212",
-   "seq": 212,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עליהם נאמר (line 29 of scan p. 43)",
-   "end": null,
-   "title": "The 360 degrees and the fine divisions"
-  },
-  {
-   "id": "raziel-213",
-   "seq": 213,
-   "scanPages": [
-    43
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בחילי דראק״ון (line 34 of scan p. 43)",
-   "end": null,
-   "title": "The Teli and the River of Fire"
-  },
-  {
-   "id": "raziel-214",
-   "seq": 214,
-   "scanPages": [
-    44
-   ],
-   "name": null,
-   "status": "published",
-   "start": "על כן (line 1 of scan p. 44)",
-   "end": null,
-   "title": "Rahatiel and Raziel"
-  },
-  {
-   "id": "raziel-215",
-   "seq": 215,
-   "scanPages": [
-    44
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובו מלאכי׳ על החדשים (line 5 of scan p. 44)",
-   "end": null,
-   "title": "The princes of the months"
-  },
-  {
-   "id": "raziel-216",
-   "seq": 216,
-   "scanPages": [
-    44
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נורי״אל על דינור (line 11 of scan p. 44)",
-   "end": null,
-   "title": "Angels named for their rule"
-  },
-  {
-   "id": "raziel-217",
-   "seq": 217,
-   "scanPages": [
-    44
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולפי שהשמש (line 14 of scan p. 44)",
-   "end": null,
-   "title": "Sun, moon and stars from the River of Fire"
-  },
-  {
-   "id": "raziel-218",
-   "seq": 218,
-   "scanPages": [
-    44
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וברקיע השני (line 21 of scan p. 44)",
-   "end": null,
-   "title": "The River of Fire around the waters"
-  },
-  {
-   "id": "raziel-219",
-   "seq": 219,
-   "scanPages": [
-    44,
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כך מה היה לכל מזל ומזל (line 26 of scan p. 44)",
-   "end": null,
-   "title": "How the firmament was made"
-  },
-  {
-   "id": "raziel-220",
-   "seq": 220,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומן הרקיע עצמו (line 3 of scan p. 45)",
-   "end": null,
-   "title": "The beams of heaven"
-  },
-  {
-   "id": "raziel-221",
-   "seq": 221,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וגם תוכל להבין (line 14 of scan p. 45)",
-   "end": null,
-   "title": "The River of Fire above the beams"
-  },
-  {
-   "id": "raziel-222",
-   "seq": 222,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "יהי מאורות (line 20 of scan p. 45)",
-   "end": null,
-   "title": "The doors of the east"
-  },
-  {
-   "id": "raziel-223",
-   "seq": 223,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "זהו מוצא חמה ממקומה (line 27 of scan p. 45)",
-   "end": null,
-   "title": "The sun from its place"
-  },
-  {
-   "id": "raziel-224",
-   "seq": 224,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ודע שהכוכבים עומדים (line 33 of scan p. 45)",
-   "end": null,
-   "title": "The stars by day"
-  },
-  {
-   "id": "raziel-225",
-   "seq": 225,
-   "scanPages": [
-    45
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובהליכתם הם מהללים (line 38 of scan p. 45)",
-   "end": null,
-   "title": "The paths of the stars"
-  },
-  {
-   "id": "raziel-226",
-   "seq": 226,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "scan p. 46 line 1",
-   "end": null,
-   "title": "Water"
-  },
-  {
-   "id": "raziel-227",
-   "seq": 227,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וחלק המים לג׳ חלקים (line 7 of scan p. 46)",
-   "end": null,
-   "title": "The three parts of the waters"
-  },
-  {
-   "id": "raziel-228",
-   "seq": 228,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובסוטה י״א פעמים מים (line 13 of scan p. 46)",
-   "end": null,
-   "title": "Water eleven times"
-  },
-  {
-   "id": "raziel-229",
-   "seq": 229,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "פלג אלהים מלא מים (line 20 of scan p. 46)",
-   "end": null,
-   "title": "God's channel"
-  },
-  {
-   "id": "raziel-230",
-   "seq": 230,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "לכן בישעיה פתח (line 25 of scan p. 46)",
-   "end": null,
-   "title": "The order of water, heaven and earth"
-  },
-  {
-   "id": "raziel-231",
-   "seq": 231,
-   "scanPages": [
-    46
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בסדר המזלות (line 28 of scan p. 46)",
-   "end": null,
-   "title": "The signs and their elements in order"
-  },
-  {
-   "id": "raziel-232",
-   "seq": 232,
-   "scanPages": [
-    46,
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אבל עקר בקהלת (line 35 of scan p. 46)",
-   "end": null,
-   "title": "The order of the elements in Ecclesiastes and Psalms"
-  },
-  {
-   "id": "raziel-233",
-   "seq": 233,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עושה מלאכיו רוחות (line 1 of scan p. 47)",
-   "end": null,
-   "title": "He makes his angels winds"
-  },
-  {
-   "id": "raziel-234",
-   "seq": 234,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מי צרר מים לאחר הרוח (line 6 of scan p. 47)",
-   "end": null,
-   "title": "Who has bound up the waters"
-  },
-  {
-   "id": "raziel-235",
-   "seq": 235,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולפי שארץ יסוד (line 11 of scan p. 47, after the side heading)",
-   "end": null,
-   "title": "Since the earth is the foundation"
-  },
-  {
-   "id": "raziel-236",
-   "seq": 236,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובאיוב ארץ מים שמים רוח (line 16 of scan p. 47)",
-   "end": null,
-   "title": "In Job: earth, water, heavens, wind"
-  },
-  {
-   "id": "raziel-237",
-   "seq": 237,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובאיוב מים שמים וארץ רוח (line 19 of scan p. 47)",
-   "end": null,
-   "title": "In Job: water, heavens, earth, wind"
-  },
-  {
-   "id": "raziel-238",
-   "seq": 238,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובאיוב ארץ מים שמים ולא רוח (line 21 of scan p. 47)",
-   "end": null,
-   "title": "In Job: earth, water, heavens, and no wind"
-  },
-  {
-   "id": "raziel-239",
-   "seq": 239,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד אינה בריאה (line 25 of scan p. 47)",
-   "end": null,
-   "title": "Not about creation"
-  },
-  {
-   "id": "raziel-240",
-   "seq": 240,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כמו כן בכאן עושה ארץ (line 30 of scan p. 47)",
-   "end": null,
-   "title": "So too here: the nations and their angels"
-  },
-  {
-   "id": "raziel-241",
-   "seq": 241,
-   "scanPages": [
-    47
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומשיב עושה ארץ בכחו (line 33 of scan p. 47, printed זמשיב)",
-   "end": null,
-   "title": "He made the earth by his power: against Babylon"
-  },
-  {
-   "id": "raziel-242",
-   "seq": 242,
-   "scanPages": [
-    47,
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומה שאומר נוטה שמים (line 38 of scan p. 47)",
-   "end": null,
-   "title": "He stretched out the heavens"
-  },
-  {
-   "id": "raziel-243",
-   "seq": 243,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מוצא כולן שוין (line 1 of scan p. 48)",
-   "end": null,
-   "title": "Heaven first, water before wind"
-  },
-  {
-   "id": "raziel-244",
-   "seq": 244,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובאיוב כתיב ארץ ושמים רוח ימים (line 5 of scan p. 48)",
-   "end": null,
-   "title": "Job 28: the wind given its weight"
-  },
-  {
-   "id": "raziel-245",
-   "seq": 245,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "דכתיב מי מדד בשעלו מים (line 8 of scan p. 48)",
-   "end": null,
-   "title": "Who measured the waters in his hand"
-  },
-  {
-   "id": "raziel-246",
-   "seq": 246,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ידי יסדה ארץ (line 12 of scan p. 48)",
-   "end": null,
-   "title": "My hand founded the earth: mountains called heavens"
-  },
-  {
-   "id": "raziel-247",
-   "seq": 247,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובכל מקום שכתוב ביסוד ארץ (line 16 of scan p. 48)",
-   "end": null,
-   "title": "To plant the heavens"
-  },
-  {
-   "id": "raziel-248",
-   "seq": 248,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואף זה כתוב בישעיה (line 22 of scan p. 48)",
-   "end": null,
-   "title": "Zion, herald of good news"
-  },
-  {
-   "id": "raziel-249",
-   "seq": 249,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עד שהעלה הקב״ה המים העליונים (line 24 of scan p. 48)",
-   "end": null,
-   "title": "The upper waters"
-  },
-  {
-   "id": "raziel-250",
-   "seq": 250,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כל שכן מפני חום השמש (line 29 of scan p. 48)",
-   "end": null,
-   "title": "Male waters, female deeps"
-  },
-  {
-   "id": "raziel-251",
-   "seq": 251,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרקיע ממונה חרדני״אל (line 34 of scan p. 48, after a side heading)",
-   "end": null,
-   "title": "Hardaniel, angel of the firmament"
-  },
-  {
-   "id": "raziel-252",
-   "seq": 252,
-   "scanPages": [
-    48
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נ׳ זה הקב״ה שיש לו חמשים שערי בינה (line 37 of scan p. 48, side heading נון)",
-   "end": null,
-   "title": "The letter nun"
-  },
-  {
-   "id": "raziel-253",
-   "seq": 253,
-   "scanPages": [
-    48,
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובחכמתו הגדולה קשר ז׳ ארצות (line 39 of scan p. 48)",
-   "end": null,
-   "title": "The earths and heavens tied together"
-  },
-  {
-   "id": "raziel-254",
-   "seq": 254,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מה שהיה לכם עזרה (line 1 of scan p. 49)",
-   "end": null,
-   "title": "Why Shehakim is different"
-  },
-  {
-   "id": "raziel-255",
-   "seq": 255,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וסולם נצב בשחקים (line 8 of scan p. 49)",
-   "end": null,
-   "title": "The ladder in Shehakim"
-  },
-  {
-   "id": "raziel-256",
-   "seq": 256,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ד״א שחקים מלמד (end of line 13 of scan p. 49)",
-   "end": null,
-   "title": "The camps that sing in Shehakim"
-  },
-  {
-   "id": "raziel-257",
-   "seq": 257,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הרקיע השלישי מלא אוצרות ערפל (line 18 of scan p. 49; הרקיע is a side heading)",
-   "end": null,
-   "title": "The third firmament"
-  },
-  {
-   "id": "raziel-258",
-   "seq": 258,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אלה שמות השרים המשרתים במעון השלישי (line 22 of scan p. 49; אלה is a side heading)",
-   "end": null,
-   "title": "The princes of the third heaven"
-  },
-  {
-   "id": "raziel-259",
-   "seq": 259,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואלה גם הם שמות המלאכים (line 27 of scan p. 49; ואלה is a side heading)",
-   "end": null,
-   "title": "The angels of the flames, the seven dwellings and the sea"
-  },
-  {
-   "id": "raziel-260",
-   "seq": 260,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ואלה מושלים על המטר (line 33 of scan p. 49; ואלה is a side heading)",
-   "end": null,
-   "title": "The angels over the rain"
-  },
-  {
-   "id": "raziel-261",
-   "seq": 261,
-   "scanPages": [
-    49
-   ],
-   "name": null,
-   "status": "published",
-   "start": "זהו שם המפורש (heading, line 35 of scan p. 49; the text beside it begins והוא ראשית לכל השמות)",
-   "end": null,
-   "title": "The Explicit Name"
-  },
-  {
-   "id": "raziel-262",
-   "seq": 262,
-   "scanPages": [
-    49,
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אלה השמות התחייבו לפי צרופם (line 41 of scan p. 49; אלה is a side heading)",
-   "end": null,
-   "title": "The forty-two-letter name"
-  },
-  {
-   "id": "raziel-263",
-   "seq": 263,
-   "scanPages": [
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והו ילי סיט עלם (line 4 of scan p. 50, the first line of the 72 three-letter names in large type)",
-   "end": null,
-   "title": "The seventy-two names"
-  },
-  {
-   "id": "raziel-264",
-   "seq": 264,
-   "scanPages": [
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "דע כי אלה השמו׳ כולם אשר הם מצורפי׳ (line 9 of scan p. 50, small type below the seventy-two names)",
-   "end": null,
-   "title": "The secret of the seventy-two names"
-  },
-  {
-   "id": "raziel-265",
-   "seq": 265,
-   "scanPages": [
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וסוד מלאך אלהים (in the middle of line 15 of scan p. 50)",
-   "end": null,
-   "title": "The secrets in the three verses"
-  },
-  {
-   "id": "raziel-266",
-   "seq": 266,
-   "scanPages": [
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והלילה הכלולה מכולם (in the middle of line 20 of scan p. 50)",
-   "end": null,
-   "title": "The night, the two camps and the seventy-two spirits"
-  },
-  {
-   "id": "raziel-267",
-   "seq": 267,
-   "scanPages": [
-    50
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ועוד הם חלוקים (line 30 of scan p. 50; ועוד is a side heading)",
-   "end": null,
-   "title": "The divisions of the names and the hidden name"
-  },
-  {
-   "id": "raziel-268",
-   "seq": 268,
-   "scanPages": [
-    50,
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומאחר שהכל נאצל מסוד ארבעה יסודות (in the middle of line 38 of scan p. 50)",
-   "end": null,
-   "title": "Joining the names in holiness"
-  },
-  {
-   "id": "raziel-269",
-   "seq": 269,
-   "scanPages": [
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ותדע כי כל כח שם הנכבד והנורא (line 13 of scan p. 51; ותדע is a side heading)",
-   "end": null,
-   "title": "The hidden power of the name"
-  },
-  {
-   "id": "raziel-270",
-   "seq": 270,
-   "scanPages": [
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "או אם תבין סוד הה״א בציורה (line 17 of scan p. 51; the page then splits into three columns)",
-   "end": null,
-   "title": "The letter he and the joined letters"
-  },
-  {
-   "id": "raziel-271",
-   "seq": 271,
-   "scanPages": [
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ה׳ ראשונה של שם (right column of scan p. 51, lines 19-29; then the left column עשו יהיה, then ולעמ״ר below the columns)",
-   "end": null,
-   "title": "The two he's and the ten sefirot in yehi"
-  },
-  {
-   "id": "raziel-272",
-   "seq": 272,
-   "scanPages": [
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עשו יהיה לקפ״ח (left column of scan p. 51, from line 17)",
-   "end": null,
-   "title": "Esau, peace and the soul in gematria"
-  },
-  {
-   "id": "raziel-273",
-   "seq": 273,
-   "scanPages": [
-    51
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ולעמ״ר ל״ך יו״ם אף שנ׳ (below the columns of scan p. 51, after הכרובים)",
-   "end": null,
-   "title": "Isaac in the middle, and the ladder"
-  },
-  {
-   "id": "raziel-274",
-   "seq": 274,
-   "scanPages": [
-    51,
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והחכמה מאין תמצא (line 39 of scan p. 51; a side heading over a short last paragraph)",
-   "end": null,
-   "title": "Wisdom from nothing, and the secret of the offerings"
-  },
-  {
-   "id": "raziel-275",
-   "seq": 275,
-   "scanPages": [
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והו מורה כשם הגדול (line 9 of scan p. 52; the first of the 72 names, printed as a side heading)",
-   "end": null,
-   "title": "The seventy-two names explained: Vaho to Alam"
-  },
-  {
-   "id": "raziel-276",
-   "seq": 276,
-   "scanPages": [
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מהש מורה סוד ארבעה כתים שבתפילין (line 19 of scan p. 52; מהש is a side heading)",
-   "end": null,
-   "title": "Mahash, Lala, Akha"
-  },
-  {
-   "id": "raziel-277",
-   "seq": 277,
-   "scanPages": [
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כהת מורה כאשר אמר בעל הפעולה (line 28 of scan p. 52; כהת is a side heading)",
-   "end": null,
-   "title": "Kahat, Hazi"
-  },
-  {
-   "id": "raziel-278",
-   "seq": 278,
-   "scanPages": [
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אלד מורה מרכבה למרכבה לא׳ תפארת (line 35 of scan p. 52; אלד is a side heading)",
-   "end": null,
-   "title": "Alad, Lao"
-  },
-  {
-   "id": "raziel-279",
-   "seq": 279,
-   "scanPages": [
-    52
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ההע מורה מה שמורה בעל הפעולה (line 39 of scan p. 52; ההע is a side heading)",
-   "end": null,
-   "title": "Haha, Yazal"
-  },
-  {
-   "id": "raziel-280",
-   "seq": 280,
-   "scanPages": [
-    52,
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מבה מורה כי שם הגדול שם כחו (line 42 of scan p. 52; מבה is a side heading)",
-   "end": null,
-   "title": "Mava, Hari, Hakam"
-  },
-  {
-   "id": "raziel-281",
-   "seq": 281,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "לאו מורה שלשתם בתפאר׳ (line 6 of scan p. 53; לאו is a side heading)",
-   "end": null,
-   "title": "Lao, Kali, Lov"
-  },
-  {
-   "id": "raziel-282",
-   "seq": 282,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "פהל מורה בשני פועלים זה בתוך זה (line 11 of scan p. 53; פהל is a side heading)",
-   "end": null,
-   "title": "Pahal, Nalakh"
-  },
-  {
-   "id": "raziel-283",
-   "seq": 283,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ייי מורה חג׳ בסוד ג׳ נקודות (line 15 of scan p. 53; ייי is a side heading)",
-   "end": null,
-   "title": "Yeyay, Mala"
-  },
-  {
-   "id": "raziel-284",
-   "seq": 284,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ההו מורה בארבע יסודות (line 19 of scan p. 53; ההו is a side heading)",
-   "end": null,
-   "title": "Haho, Nata"
-  },
-  {
-   "id": "raziel-285",
-   "seq": 285,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "האא מורה בג׳ מדות הכלול בשם אה״ה (line 24 of scan p. 53; האא is a side heading)",
-   "end": null,
-   "title": "Haa, Yarat"
-  },
-  {
-   "id": "raziel-286",
-   "seq": 286,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "שאה מורה נצח בתפארת (line 28 of scan p. 53; שאה is a side heading)",
-   "end": null,
-   "title": "Shaa, Riyyi"
-  },
-  {
-   "id": "raziel-287",
-   "seq": 287,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אום מורה בשני פועלים הנקראים (line 32 of scan p. 53; אום is a side heading)",
-   "end": null,
-   "title": "Om, Lakhav"
-  },
-  {
-   "id": "raziel-288",
-   "seq": 288,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ושר ... קיום השבועה (line 35 of scan p. 53; ושר is a side heading)",
-   "end": null,
-   "title": "Vashar, Yacho, Lahach"
-  },
-  {
-   "id": "raziel-289",
-   "seq": 289,
-   "scanPages": [
-    53
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כוק מורה השם עם הדינים (line 39 of scan p. 53; כוק is a side heading)",
-   "end": null,
-   "title": "Kok, Manad"
-  },
-  {
-   "id": "raziel-290",
-   "seq": 290,
-   "scanPages": [
-    53,
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "אני מורה כי זה מלה מזה (line 42 of scan p. 53; אני is a side heading)",
-   "end": null,
-   "title": "Ani, Chaam, Raha"
-  },
-  {
-   "id": "raziel-291",
-   "seq": 291,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ייז מורה באותיות כ״ב (line 6 of scan p. 54; ייז is a side heading)",
-   "end": null,
-   "title": "Yeyaz, Haha"
-  },
-  {
-   "id": "raziel-292",
-   "seq": 292,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מיך מורה שלשה עשיות גלגל מלאך ולבוש (line 8 of scan p. 54; מיך is a side heading inside the line)",
-   "end": null,
-   "title": "Mikh, Vaval"
-  },
-  {
-   "id": "raziel-293",
-   "seq": 293,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ילה מורה עילאה ותת״אה חכמה (line 12 of scan p. 54; ילה is a side heading)",
-   "end": null,
-   "title": "Yala, Sael"
-  },
-  {
-   "id": "raziel-294",
-   "seq": 294,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ערי מורה כי העטרה לה שבעים מעלות (line 16 of scan p. 54; ערי is a side heading)",
-   "end": null,
-   "title": "Ari, Ashal"
-  },
-  {
-   "id": "raziel-295",
-   "seq": 295,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מיה מורה בשני פועלים ליחוד אחד (line 20 of scan p. 54; מיה is a side heading)",
-   "end": null,
-   "title": "Miya, Vaho"
-  },
-  {
-   "id": "raziel-296",
-   "seq": 296,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "דני מורה שהיא שורש ג׳ שמות (line 24 of scan p. 54; דני is a side heading)",
-   "end": null,
-   "title": "Dani, Hachash"
-  },
-  {
-   "id": "raziel-297",
-   "seq": 297,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "עמם מורה לענפי האילן (line 27 of scan p. 54; עמם is a side heading inside the line)",
-   "end": null,
-   "title": "Amam, Nana"
-  },
-  {
-   "id": "raziel-298",
-   "seq": 298,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "נית מורה בסוד הת״ת (line 32 of scan p. 54; נית is a side heading)",
-   "end": null,
-   "title": "Nit, Mava"
-  },
-  {
-   "id": "raziel-299",
-   "seq": 299,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "פוי מורה בעצמו ובכבודו (line 35 of scan p. 54; פוי is a side heading inside the line)",
-   "end": null,
-   "title": "Poi, Namam"
-  },
-  {
-   "id": "raziel-300",
-   "seq": 300,
-   "scanPages": [
-    54
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ייל מורה כי יתעלה היו״ד על כל אשר ברא (line 39 of scan p. 54; ייל is a side heading inside the line)",
-   "end": null,
-   "title": "Yeyal, Harach, Matsar"
-  },
-  {
-   "id": "raziel-301",
-   "seq": 301,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ומב מורה ד׳ כחות של השם (line 1 of scan p. 55; ומב is a side heading)",
-   "end": null,
-   "title": "Vamav, Yahah"
-  },
-  {
-   "id": "raziel-302",
-   "seq": 302,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ענו מורה כי שקולה כנסת ישראל (line 4 of scan p. 55; ענו is a side heading)",
-   "end": null,
-   "title": "Anu, Machi"
-  },
-  {
-   "id": "raziel-303",
-   "seq": 303,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "דמב מורה שבעה נרות מן התפארת (line 10 of scan p. 55; דמב is a side heading)",
-   "end": null,
-   "title": "Damav, Manak"
-  },
-  {
-   "id": "raziel-304",
-   "seq": 304,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "איע מורה בשני פועלי׳ והפכ׳ משה (line 14 of scan p. 55; איע is a side heading inside the line)",
-   "end": null,
-   "title": "Ayya, Chavu"
-  },
-  {
-   "id": "raziel-305",
-   "seq": 305,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ראה מורים על שמנה שמות השבעה (line 19 of scan p. 55; ראה is a side heading)",
-   "end": null,
-   "title": "Raa, Yabam"
-  },
-  {
-   "id": "raziel-306",
-   "seq": 306,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "היי מורה כי הבנה גרמה (line 23 of scan p. 55; היי is a side heading)",
-   "end": null,
-   "title": "Hayyay"
-  },
-  {
-   "id": "raziel-307",
-   "seq": 307,
-   "scanPages": [
-    55
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מום מורה כי חתם בשני פועלי׳ (line 30 of scan p. 55; מום is a side heading)",
-   "end": null,
-   "title": "Mom"
-  },
-  {
-   "id": "raziel-308",
-   "seq": 308,
-   "scanPages": [
-    55,
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הנה נשאם סוד שם המפורש הנשגב (line 33 of scan p. 55; הנה is a side heading)",
-   "end": null,
-   "title": "The secret of the Explicit Name and the fifty gates of Understanding"
-  },
-  {
-   "id": "raziel-309",
-   "seq": 309,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "בכח ובפועל כל כח ופועל עליון (line 3 of scan p. 56)",
-   "end": null,
-   "title": "The Throne, Aravot and Ma'on"
-  },
-  {
-   "id": "raziel-310",
-   "seq": 310,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וגם כל דבר כי הוא כסא וכסא ה׳ (line 11 of scan p. 56)",
-   "end": null,
-   "title": "The twenty-seven letters and the form of alef"
-  },
-  {
-   "id": "raziel-311",
-   "seq": 311,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "וזה הכלי קרא סוד עשר ספירות (line 17 of scan p. 56)",
-   "end": null,
-   "title": "The thirty-two paths, and a warning"
-  },
-  {
-   "id": "raziel-312",
-   "seq": 312,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הגמ״רה: אלהים משמים השקיף על בני אדם (line 24 of scan p. 56; הגמ״רה is a centred heading, אלהים a large initial word)",
-   "end": null,
-   "title": "God looked down from heaven"
-  },
-  {
-   "id": "raziel-313",
-   "seq": 313,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "מגדול אתה וגדול שמך בגבורה (line 27 of scan p. 56)",
-   "end": null,
-   "title": "Your right hand, LORD, glorious in power"
-  },
-  {
-   "id": "raziel-314",
-   "seq": 314,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ושם נתגלה הסוד הנורא והנעלם (line 30 of scan p. 56)",
-   "end": null,
-   "title": "The secret of the mighty acts of his name"
-  },
-  {
-   "id": "raziel-315",
-   "seq": 315,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ויהיה הסוד הזה אשר נאמר (line 33 of scan p. 56)",
-   "end": null,
-   "title": "What house could you build for me"
-  },
-  {
-   "id": "raziel-316",
-   "seq": 316,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "הוא התהום הגדול באמרו (line 35 of scan p. 56)",
-   "end": null,
-   "title": "A garden locked, a fountain sealed"
-  },
-  {
-   "id": "raziel-317",
-   "seq": 317,
-   "scanPages": [
-    56
-   ],
-   "name": null,
-   "status": "published",
-   "start": "והחכמה מאין תמצא ואיזה מקום בינה (line 38 of scan p. 56; the first words are a large side heading)",
-   "end": null,
-   "title": "But wisdom, where shall it be found?"
-  },
-  {
-   "id": "raziel-318",
-   "seq": 318,
-   "scanPages": [
-    56,
-    57
-   ],
-   "name": null,
-   "status": "published",
-   "start": "כי הכל הולך אל מקום אחד (line 41 of scan p. 56, after the word מש and a short worn word read as וגם; the passage runs on over p. 57 lines 1-4 with no sentence break yet)",
-   "end": null,
-   "title": "The sanctuary above and below"
-  },
-  {
-   "id": "raziel-319",
-   "seq": 319,
-   "scanPages": [
-    57
-   ],
-   "name": null,
-   "status": "published",
-   "start": "ובזה נמצא שם של ארבע אותיות שלם (last word of line 6 of scan p. 57)",
-   "end": "והנה נקרא הראשון: (line 18 of scan p. 57, before the list of ציורו lines with the marginal names)",
-   "file": "raziel-319.json",
-   "title": "The complete Name and the Explicit Name"
-  },
-  {
-   "id": "raziel-320",
-   "seq": 320,
-   "scanPages": [
-    57
-   ],
-   "name": "The forms of the seventy-two names, 1–20",
-   "status": "published",
-   "start": "וציורו ודיו מורה על יהו״ה (line 19 of scan p. 57)",
-   "end": "וציורו מורה שני הויות ושם של אהי״ה עם שלשה אותיות עצמן: (line 42, the last line of scan p. 57; the list of forms goes on at the top of p. 58 with the twenty-first name)",
-   "file": "raziel-320.json",
-   "title": "The forms of the seventy-two names, 1–20"
-  },
-  {
-   "id": "raziel-321",
-   "seq": 321,
-   "scanPages": [
-    58
-   ],
-   "name": "The forms of the seventy-two names, 21–44",
-   "status": "published",
-   "start": "וציורו מורה עצם ושבעים שמות (line 1 of scan p. 58, beside the margin name נלך)",
-   "end": "וציורו יכוד״י מורה על ב׳ הויות ... ואת כל אלה יד״י: (line 41 of scan p. 58, the entry on ילה; the last line, the entry on סאל, runs onto p. 59)",
-   "file": "raziel-321.json",
-   "title": "The forms of the seventy-two names, 21–44"
-  },
-  {
-   "id": "raziel-322",
-   "seq": 322,
-   "scanPages": [
-    58,
-    59
-   ],
-   "name": "The forms of the seventy-two names, 45–63",
-   "status": "published",
-   "start": "וציורו ב״ו כ״ו הוא שבכתוב היכל ה׳ (line 42, the last line of scan p. 58, beside the margin name סאל)",
-   "end": "וציורו נגנ״ו כ״ו כ״ו ... כי שם בלל ה׳: (lines 41-42 of scan p. 59, the entry on ענו, the sixty-third name; the last line of the page)",
-   "file": "raziel-322.json",
-   "title": "The forms of the seventy-two names, 45–63"
-  },
-  {
-   "id": "raziel-323",
-   "seq": 323,
-   "scanPages": [
-    60
-   ],
-   "name": "The forms of the seventy-two names, 64–72",
-   "status": "published",
-   "start": "וציורו כור״ו י״ם ב׳ ב׳ קדושות (line 1 of scan p. 60, beside the margin name מחי, the sixty-fourth name)",
-   "end": "וצדקתך אלהים עד מרום ומשפטיך תהום רבה: (line 31 of scan p. 60, the end of the entry on מום, the seventy-second name, and of the list)",
-   "file": "raziel-323.json",
-   "title": "The forms of the seventy-two names, 64–72"
-  },
-  {
-   "id": "raziel-324",
-   "seq": 324,
-   "scanPages": [
-    60,
-    61
-   ],
-   "name": "The tradition of the names and the twenty-two letters",
-   "status": "published",
-   "start": "כבר נשלם פירוש חבור וציור מספר חשבון (line 32 of scan p. 60, fol. 30b, the large marginal word כבר after the list of the seventy-two names)",
-   "end": "ברוך ה׳ לעולם אמן ואמן: (line 22 of scan p. 61, fol. 31a, just above the centred heading הפעולות)",
-   "file": "raziel-324.json",
-   "title": "The tradition of the names and the twenty-two letters"
-  },
-  {
-   "id": "raziel-325",
-   "seq": 325,
-   "scanPages": [
-    61
-   ],
-   "name": "The workings: the charge to the wise son",
-   "status": "published",
-   "start": "the centred heading הפעולות (line 23 of scan p. 61, fol. 31a), then אבא בגבורות ה׳ אלהים (the large marginal word אבא)",
-   "end": "וכי יפול הנופל מי יקימנו: (line 42, the last line of scan p. 61; the catchword ועתה follows)",
-   "file": "raziel-325.json",
-   "title": "The workings: the charge to the wise son"
-  },
-  {
-   "id": "raziel-326",
-   "seq": 326,
-   "scanPages": [
-    62
-   ],
-   "name": null,
-   "status": "todo",
-   "start": "top of scan p. 62 (fol. 31b): the large marginal word ועתה (ועתה שמע אלי בני החכם...), the rest of the charge to the wise son, then the heading הפעולה הראשונה",
-   "end": null
-  },
-  {
-   "id": "raziel-intro",
-   "seq": -1,
-   "scanPages": [
-    2,
-    3
-   ],
-   "name": "The printer's preface (הקדמה דבעל המגיה)",
-   "status": "todo",
-   "start": "top of scan p. 2",
-   "end": "end of scan p. 3",
-   "last": true
-  }
- ]
+  "work": "Sefer Raziel HaMalakh",
+  "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), HebrewBooks.org 44550",
+  "source": "source/hb44550-raziel-amsterdam-1701.pdf (94 scan pages: p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book; pp. 93-94 modern catalogue cards, not part of the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
+  "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. raziel-intro (the printer's preface) is done last.",
+  "parts": [
+    {
+      "id": "raziel-000",
+      "seq": 0,
+      "scanPages": [
+        4,
+        4
+      ],
+      "name": "The Book of the Garment (fol. 2b)",
+      "status": "published",
+      "start": "ספר המלבוש",
+      "end": "שבנה קין אחיו:",
+      "file": "raziel-000.json"
+    },
+    {
+      "id": "raziel-001",
+      "seq": 1,
+      "scanPages": [
+        5,
+        5
+      ],
+      "name": "The Prayer of Adam (fol. 3a)",
+      "status": "published",
+      "start": "זו תפלת אדם הראשון",
+      "end": "והחזיק בו בקדושה ובטהרה:",
+      "file": "raziel-001.json"
+    },
+    {
+      "id": "raziel-002",
+      "seq": 2,
+      "scanPages": [
+        5,
+        6
+      ],
+      "name": "The Rite of the Doves, and Enoch and Noah (fol. 3a–b)",
+      "status": "published",
+      "start": "ואלה הם דברי הספר",
+      "end": "מלך מלכי המלכים הקב״ה:",
+      "file": "raziel-002.json"
+    },
+    {
+      "id": "raziel-003",
+      "seq": 3,
+      "scanPages": [
+        7,
+        7
+      ],
+      "name": "Purity, the Four Seasons, and the Name of the Earth (fol. 4a, upper half)",
+      "status": "published",
+      "start": "כי כל (top of scan p. 7; the virtues of the book continue)",
+      "end": "ואתה תעשה ותצליח:",
+      "file": "raziel-003.json"
+    },
+    {
+      "id": "raziel-004",
+      "seq": 4,
+      "scanPages": [
+        7,
+        7
+      ],
+      "name": "The Names of the Four Seasons (fol. 4a, lower half)",
+      "status": "published",
+      "start": "אם בתקופה ראשונה נפשך למיעבד (lower half of scan p. 7: the angels and names of each season)",
+      "end": "במאמר קדוש וזקוקי שמשא:",
+      "claimedAt": "2026-12-09T12:03:20Z",
+      "claimedBy": "attended thread",
+      "file": "raziel-004.json"
+    },
+    {
+      "id": "raziel-005",
+      "seq": 5,
+      "scanPages": [
+        7,
+        8
+      ],
+      "name": "Cattle, Birds, Rain and Springs (fol. 4b)",
+      "status": "published",
+      "start": "ואם בתקופה ראשונה נפשך למיסר בעירא דכיא (last line of scan p. 7; the fifth paragraph, first season again, fifth day)",
+      "end": "ובעי מנהון ואינון עבדין:",
+      "claimedAt": "2026-12-09T12:08:55Z",
+      "claimedBy": "attended thread",
+      "file": "raziel-005.json"
+    },
+    {
+      "id": "raziel-006",
+      "seq": 6,
+      "scanPages": [
+        8,
+        9
+      ],
+      "name": "Day and Night, Sun, Heavens, Earth and Winds (fol. 5a)",
+      "status": "published",
+      "start": "ואם בתקופה רביעית בימא נפשך למיעבד (last paragraph of scan p. 8: the sea, fourth season; runs onto p. 9)",
+      "end": "שבתי צדק מאדים חמה נוגה ככב לבנה:",
+      "claimedAt": "2026-12-09T12:16:45Z",
+      "claimedBy": "attended thread",
+      "file": "raziel-006.json"
+    },
+    {
+      "id": "raziel-007",
+      "seq": 7,
+      "scanPages": [
+        9,
+        10
+      ],
+      "name": null,
+      "status": "published",
+      "start": "במעון השביעי משרת בו שבתי ומלאכו מיכאל (last line of scan p. 9; the seven heavens, continues p. 10)",
+      "end": null,
+      "title": "The Seven Heavens, the Signs and the Months (fol. 5b)"
+    },
+    {
+      "id": "raziel-008",
+      "seq": 8,
+      "scanPages": [
+        11,
+        12
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואלה שמות כוכבי המזלות (top of scan p. 11)",
+      "end": null,
+      "title": "The Stars of the Signs, the Days, the Winds and the Sea (fol. 6a)"
+    },
+    {
+      "id": "raziel-009",
+      "seq": 9,
+      "scanPages": [
+        12,
+        12
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואלה שמות התהום (2nd line of scan p. 12; the first line ends raziel-008)",
+      "end": null,
+      "title": "The Deep, Fire, Rain and the Rites of the Names (fol. 6b)"
+    },
+    {
+      "id": "raziel-010",
+      "seq": 10,
+      "scanPages": [
+        13,
+        13
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מצאתי שנכתב בכל מקום (top of scan p. 13)",
+      "end": null,
+      "title": "The Explicit Name and Its Amulet (fol. 7a)"
+    },
+    {
+      "id": "raziel-011",
+      "seq": 11,
+      "scanPages": [
+        14,
+        14
+      ],
+      "name": null,
+      "status": "published",
+      "start": "זהו ספר רזיאל הגדול (top of scan p. 14)",
+      "end": null,
+      "title": "The Great Book of Raziel: The Three Fears (fol. 7b)"
+    },
+    {
+      "id": "raziel-012",
+      "seq": 12,
+      "scanPages": [
+        14,
+        15
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שיש די בידו למה לפי שבקשת תפילתך (last line of scan p. 14)",
+      "end": null,
+      "title": "Shaddai on the Mezuzah and the Tefillin (fol. 8a)"
+    },
+    {
+      "id": "raziel-013",
+      "seq": 13,
+      "scanPages": [
+        15,
+        16
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד י׳ כנגד אברהם לפי שצפה הקב״ה (last line of scan p. 15)",
+      "end": null,
+      "title": "The Ten Sefirot, the Three Fears and the Roots of Piety (fol. 8b)"
+    },
+    {
+      "id": "raziel-014",
+      "seq": 14,
+      "scanPages": [
+        16,
+        17
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שורש המצות בח׳ דברים (second-last line of scan p. 16)",
+      "end": null,
+      "title": "The Eight Threads and the Roots of Fear, Love and Humility"
+    },
+    {
+      "id": "raziel-015",
+      "seq": 15,
+      "scanPages": [
+        17,
+        18
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואל יהגה לב האדם בעצמו (last line of scan p. 17)",
+      "end": null,
+      "title": "The Secret of Creation: Alef and Bet"
+    },
+    {
+      "id": "raziel-016",
+      "seq": 16,
+      "scanPages": [
+        18,
+        19
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולכן שם שם יאמר אלף (line 35 of scan p. 18, after \"במלכותו ברוך הוא:\")",
+      "end": null,
+      "title": "Alef, the Vowel Points and the Spirit of Speech"
+    },
+    {
+      "id": "raziel-017",
+      "seq": 17,
+      "scanPages": [
+        19,
+        19
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עשר ספירות בלימה אחת רוח אלהים חיים (line 10 of scan p. 19)",
+      "end": null,
+      "title": "Spirit, Voice and Speech"
+    },
+    {
+      "id": "raziel-018",
+      "seq": 18,
+      "scanPages": [
+        19,
+        20
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הנפש מתחלק לשני חלקים (line 28 of scan p. 19)",
+      "end": null,
+      "title": "The Parts of the Soul"
+    },
+    {
+      "id": "raziel-019",
+      "seq": 19,
+      "scanPages": [
+        20,
+        20
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מרוח הוא רוח נבואה (line 7 of scan p. 20)",
+      "end": null,
+      "title": "The Kinds of Spirit"
+    },
+    {
+      "id": "raziel-020",
+      "seq": 20,
+      "scanPages": [
+        20,
+        20
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכל הלמוד בקול (line 18 of scan p. 20)",
+      "end": null,
+      "title": "The Sounds of the Letters and the Making of Man"
+    },
+    {
+      "id": "raziel-021",
+      "seq": 21,
+      "scanPages": [
+        20,
+        21
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הגה האש והאויר (bracketed gloss, line 33 of scan p. 20)",
+      "end": null,
+      "title": "The Heart and the Ten Gifts"
+    },
+    {
+      "id": "raziel-022",
+      "seq": 22,
+      "scanPages": [
+        21,
+        21
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ששה קולות הן (line 11 of scan p. 21)",
+      "end": null,
+      "title": "Alef, King over Spirit"
+    },
+    {
+      "id": "raziel-023",
+      "seq": 23,
+      "scanPages": [
+        21,
+        21
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרוח מתוך הלב (line 23 of scan p. 21)",
+      "end": null,
+      "title": "Where Spirit Comes From"
+    },
+    {
+      "id": "raziel-024",
+      "seq": 24,
+      "scanPages": [
+        21,
+        22
+      ],
+      "name": null,
+      "status": "published",
+      "start": "heading ענין רוח, then רוח שלש אותיות (line 35 of scan p. 21)",
+      "end": null,
+      "title": "The Wind and Its Power"
+    },
+    {
+      "id": "raziel-025",
+      "seq": 25,
+      "scanPages": [
+        22,
+        22
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והמלך לשין אלף (line 2 of scan p. 22)",
+      "end": null,
+      "title": "Man, Woman and the Weight of the Wind"
+    },
+    {
+      "id": "raziel-026",
+      "seq": 26,
+      "scanPages": [
+        22,
+        22
+      ],
+      "name": null,
+      "status": "published",
+      "end": null,
+      "title": "Wind, Water and the Letter Mem",
+      "start": "ובכלם כתיב בריה (line 12 of scan p. 22)"
+    },
+    {
+      "id": "raziel-027",
+      "seq": 27,
+      "scanPages": [
+        22,
+        22
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואומר בספר יצירה המליך את מ׳ (line 25 of scan p. 22)",
+      "end": null,
+      "title": "Mem the King, and the Fire of Shin"
+    },
+    {
+      "id": "raziel-028",
+      "seq": 28,
+      "scanPages": [
+        22,
+        23
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואמר בספר יצירה המליך את ש״ן (line 36 of scan p. 22)",
+      "end": null,
+      "title": "Shin the King, and the Fire of Heaven"
+    },
+    {
+      "id": "raziel-029",
+      "seq": 29,
+      "scanPages": [
+        23,
+        23
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ויאמר ה׳ בלבו אין כבוד למלך (line 6 of scan p. 23)",
+      "end": null,
+      "title": "The Torah, Tool of Creation"
+    },
+    {
+      "id": "raziel-030",
+      "seq": 30,
+      "scanPages": [
+        23,
+        23
+      ],
+      "name": null,
+      "status": "published",
+      "start": "תדע שכל היום יהגה בתורה (line 15 of scan p. 23)",
+      "end": null,
+      "title": "Day and Night in the Torah"
+    },
+    {
+      "id": "raziel-031",
+      "seq": 31,
+      "scanPages": [
+        23,
+        23
+      ],
+      "name": null,
+      "status": "published",
+      "start": "heading בראשית, then ברא אלהים פתח בב׳ (line 28 of scan p. 23)",
+      "end": null,
+      "title": "Why the Torah Begins with Bet"
+    },
+    {
+      "id": "raziel-032",
+      "seq": 32,
+      "scanPages": [
+        23,
+        23
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the gloss column headed (הגה), left column of scan p. 23 from line 33",
+      "end": null,
+      "title": "A Gloss on the First Letters"
+    },
+    {
+      "id": "raziel-033",
+      "seq": 33,
+      "scanPages": [
+        23,
+        24
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וחשך זהו העבים (right column of scan p. 23, line 16 of the column)",
+      "end": null,
+      "title": "Darkness, Fire and the First Waters"
+    },
+    {
+      "id": "raziel-034",
+      "seq": 34,
+      "scanPages": [
+        24,
+        24
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולקח שם שני והוציא ממנו ג׳ טפי אורה (line 7 of scan p. 24)",
+      "end": null,
+      "title": "Three Names: Water, Light and Fire"
+    },
+    {
+      "id": "raziel-035",
+      "seq": 35,
+      "scanPages": [
+        24,
+        24
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומן הדבור שהיה העולם רק רוח מים אש (line 15 of scan p. 24)",
+      "end": null,
+      "title": "Let There Be Light, and the Air"
+    },
+    {
+      "id": "raziel-036",
+      "seq": 36,
+      "scanPages": [
+        24,
+        24
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שמים תלויים באויר (line 23 of scan p. 24)",
+      "end": null,
+      "title": "Earth Hung on Air, and the Green Line"
+    },
+    {
+      "id": "raziel-037",
+      "seq": 37,
+      "scanPages": [
+        24
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובצול הים יכול להביט מקצה אל קצה (line 30 of scan p. 24)",
+      "end": null,
+      "title": "The Sea's Height and the Hidden Light"
+    },
+    {
+      "id": "raziel-038",
+      "seq": 38,
+      "scanPages": [
+        24,
+        25
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אך כאשר קבלה אבותינו בידינו נגיד (line 36 of scan p. 24)",
+      "end": null,
+      "title": "Light Made from Water"
+    },
+    {
+      "id": "raziel-039",
+      "seq": 39,
+      "scanPages": [
+        25
+      ],
+      "name": null,
+      "status": "published",
+      "start": "heading העולם, then שליש מים שליש מדברות (line 11 of scan p. 25)",
+      "end": null,
+      "title": "The World and the Heavens"
+    },
+    {
+      "id": "raziel-040",
+      "seq": 40,
+      "scanPages": [
+        25
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ניסן ראשון לחדשי השנה (line 19 of scan p. 25)",
+      "end": null,
+      "title": "The Signs and the Elements"
+    },
+    {
+      "id": "raziel-041",
+      "seq": 41,
+      "scanPages": [
+        25
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכשקרא האור אמר לו לשר של חושך (line 27 of scan p. 25)",
+      "end": null,
+      "title": "The Prince of Darkness and the Twelve Signs"
+    },
+    {
+      "id": "raziel-042",
+      "seq": 42,
+      "scanPages": [
+        25
+      ],
+      "name": null,
+      "status": "published",
+      "start": "heading ועתה, then נחזור לקדמותינו (line 37 of scan p. 25)",
+      "end": null,
+      "title": "Back to the First Signs"
+    },
+    {
+      "id": "raziel-043",
+      "seq": 43,
+      "scanPages": [
+        25,
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שנים עשר מזלות ברא הקב״ה (line 41 of scan p. 25)",
+      "end": null,
+      "title": "How the Signs Rise and Set"
+    },
+    {
+      "id": "raziel-044",
+      "seq": 44,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "heading זה, then סדר שמשמשין (line 6 of scan p. 26)",
+      "end": null,
+      "title": "The Seasons of the Signs"
+    },
+    {
+      "id": "raziel-045",
+      "seq": 45,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואין אדם שידע עיקר שרש המזלות (line 12 of scan p. 26)",
+      "end": null,
+      "title": "The Root of the Signs"
+    },
+    {
+      "id": "raziel-046",
+      "seq": 46,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ד׳ למעלה ולמטה כנגד י״ב (line 14 of scan p. 26)",
+      "end": null,
+      "title": "The Twelves"
+    },
+    {
+      "id": "raziel-047",
+      "seq": 47,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "לכן י״ב שעות ביום (line 18 of scan p. 26)",
+      "end": null,
+      "title": "Twelve Loaves and the Praises of Wisdom"
+    },
+    {
+      "id": "raziel-048",
+      "seq": 48,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכשם שחלוקי׳ המזלות לד׳ (line 25 of scan p. 26)",
+      "end": null,
+      "title": "Four Times for the Torah"
+    },
+    {
+      "id": "raziel-049",
+      "seq": 49,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והולד מכסה בבטן אמו (line 27 of scan p. 26)",
+      "end": null,
+      "title": "The Rock That Bore You"
+    },
+    {
+      "id": "raziel-050",
+      "seq": 50,
+      "scanPages": [
+        26
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד ד׳ (line 30 of scan p. 26)",
+      "end": null,
+      "title": "The Elements Above and Below"
+    },
+    {
+      "id": "raziel-051",
+      "seq": 51,
+      "scanPages": [
+        26,
+        27
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וד׳ תקופות בשנה (line 40 of scan p. 26)",
+      "end": null,
+      "title": "The Four Elements of World and Body"
+    },
+    {
+      "id": "raziel-052",
+      "seq": 52,
+      "scanPages": [
+        27
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והתורה כתוב באש (line 9 of scan p. 27)",
+      "end": null,
+      "title": "The Torah Before the World"
+    },
+    {
+      "id": "raziel-053",
+      "seq": 53,
+      "scanPages": [
+        27
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הן לה׳ אלהיך השמים (line 18 of scan p. 27)",
+      "end": null,
+      "title": "Snow from Beneath the Throne"
+    },
+    {
+      "id": "raziel-054",
+      "seq": 54,
+      "scanPages": [
+        27
+      ],
+      "name": null,
+      "status": "published",
+      "start": "פירש מים מרוח (line 26 of scan p. 27)",
+      "end": null,
+      "title": "Stone Made from Water"
+    },
+    {
+      "id": "raziel-055",
+      "seq": 55,
+      "scanPages": [
+        27
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וסמניך (line 37 of scan p. 27)",
+      "end": null,
+      "title": "Sealed with His Name"
+    },
+    {
+      "id": "raziel-056",
+      "seq": 56,
+      "scanPages": [
+        27,
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכשדור כרא השיתין (line 41 of scan p. 27)",
+      "end": null,
+      "title": "David and the Stone over the Deep"
+    },
+    {
+      "id": "raziel-057",
+      "seq": 57,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועתה (heading, line 10 of scan p. 28)",
+      "end": null,
+      "title": "Do Not Busy Yourself with Hidden Things"
+    },
+    {
+      "id": "raziel-058",
+      "seq": 58,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והמים התחתונים על מי בראשית (line 16 of scan p. 28)",
+      "end": null,
+      "title": "The Weeping Waters"
+    },
+    {
+      "id": "raziel-059",
+      "seq": 59,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומלאך הממונ׳ עליו (line 22 of scan p. 28)",
+      "end": null,
+      "title": "Erets and Adamah"
+    },
+    {
+      "id": "raziel-060",
+      "seq": 60,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומלאך הממונה על אדמה (line 26 of scan p. 28)",
+      "end": null,
+      "title": "Haravah, the Dry Earth"
+    },
+    {
+      "id": "raziel-061",
+      "seq": 61,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למעלה מחרבה (line 29 of scan p. 28)",
+      "end": null,
+      "title": "Yabbashah, the Dry Ground"
+    },
+    {
+      "id": "raziel-062",
+      "seq": 62,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למעלה מן היבשה (line 32 of scan p. 28)",
+      "end": null,
+      "title": "Arka and Gehinnom"
+    },
+    {
+      "id": "raziel-063",
+      "seq": 63,
+      "scanPages": [
+        28
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכמה נהרי אש (line 37 of scan p. 28)",
+      "end": null,
+      "title": "The Rivers of Fire"
+    },
+    {
+      "id": "raziel-064",
+      "seq": 64,
+      "scanPages": [
+        28,
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למעלה מן ארקא (line 41 of scan p. 28)",
+      "end": null,
+      "title": "Tevel, the Inhabited World"
+    },
+    {
+      "id": "raziel-065",
+      "seq": 65,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למעלה מן תבל (line 4 of scan p. 29)",
+      "end": null,
+      "title": "Heled, the Seventh Earth"
+    },
+    {
+      "id": "raziel-066",
+      "seq": 66,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וד׳ רוחות העולם הן (line 8 of scan p. 29)",
+      "end": null,
+      "title": "The Four Quarters of the World"
+    },
+    {
+      "id": "raziel-067",
+      "seq": 67,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וברא עולם ששת אלפים שנה (line 12 of scan p. 29)",
+      "end": null,
+      "title": "Sixes: Torah, Blessing, Guarding"
+    },
+    {
+      "id": "raziel-068",
+      "seq": 68,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובזכות ששומרים התורה (line 16 of scan p. 29)",
+      "end": null,
+      "title": "The Garden and Gehinnom by Number"
+    },
+    {
+      "id": "raziel-069",
+      "seq": 69,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ורע כי גיהנם וגן עדן סמוכי׳ (line 19 of scan p. 29)",
+      "end": null,
+      "title": "Where the Garden and Gehinnom Lie"
+    },
+    {
+      "id": "raziel-070",
+      "seq": 70,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומתוקף הרתיכה (line 24 of scan p. 29)",
+      "end": null,
+      "title": "The Firmament Called Olam"
+    },
+    {
+      "id": "raziel-071",
+      "seq": 71,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וגם הרקיע מקיף ג״ע (line 29 of scan p. 29)",
+      "end": null,
+      "title": "The World a Sixtieth of the Garden"
+    },
+    {
+      "id": "raziel-072",
+      "seq": 72,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בכ״ב אותיות התור׳ (line 32 of scan p. 29)",
+      "end": null,
+      "title": "Six Thousand"
+    },
+    {
+      "id": "raziel-073",
+      "seq": 73,
+      "scanPages": [
+        29
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובזכות ג׳ אבות (line 36 of scan p. 29)",
+      "end": null,
+      "title": "The Six Thousand Years"
+    },
+    {
+      "id": "raziel-074",
+      "seq": 74,
+      "scanPages": [
+        29,
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כתיב ה׳ בחכמה יסד ארץ (line 41 of scan p. 29)",
+      "end": null,
+      "title": "Wisdom, Understanding, Knowledge"
+    },
+    {
+      "id": "raziel-075",
+      "seq": 75,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שבע ביום הללתיך (line 5 of scan p. 30)",
+      "end": null,
+      "title": "The LORD Loves Sevens"
+    },
+    {
+      "id": "raziel-076",
+      "seq": 76,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "תחת כל הארצות שכינתו (line 12 of scan p. 30)",
+      "end": null,
+      "title": "One, with No Second"
+    },
+    {
+      "id": "raziel-077",
+      "seq": 77,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומראה כבודו בשמים ממעל (line 15 of scan p. 30)",
+      "end": null,
+      "title": "Holy Above, Blessed Below"
+    },
+    {
+      "id": "raziel-078",
+      "seq": 78,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בשעה שאמ׳ הקב״ה ועשו לי מקדש (line 17 of scan p. 30)",
+      "end": null,
+      "title": "Make Me a Sanctuary"
+    },
+    {
+      "id": "raziel-079",
+      "seq": 79,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכנגד אותיות אברהם (line 24 of scan p. 30)",
+      "end": null,
+      "title": "Seventy-Two Letters"
+    },
+    {
+      "id": "raziel-080",
+      "seq": 80,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מחבק ומנשק דיוקנו של יעקב (line 25 of scan p. 30)",
+      "end": null,
+      "title": "The Image of Jacob"
+    },
+    {
+      "id": "raziel-081",
+      "seq": 81,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואומר ק׳ק׳ק׳ שלשה פעמים (line 28 of scan p. 30)",
+      "end": null,
+      "title": "Holy Three Times"
+    },
+    {
+      "id": "raziel-082",
+      "seq": 82,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכנגדן ג׳ (line 31 of scan p. 30)",
+      "end": null,
+      "title": "I Was Looking"
+    },
+    {
+      "id": "raziel-083",
+      "seq": 83,
+      "scanPages": [
+        30
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והתפלה י״ח ברכות (line 35 of scan p. 30)",
+      "end": null,
+      "title": "Eighteen"
+    },
+    {
+      "id": "raziel-084",
+      "seq": 84,
+      "scanPages": [
+        30,
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכשם שבורא יצר הכל (line 39 of scan p. 30)",
+      "end": null,
+      "title": "Eighteen Thousand Round About"
+    },
+    {
+      "id": "raziel-085",
+      "seq": 85,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וד׳ אלפי׳ ות״ק לרוח צפון (line 3 of scan p. 31)",
+      "end": null,
+      "title": "Full of Glory and Splendor"
+    },
+    {
+      "id": "raziel-086",
+      "seq": 86,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואחר י״ח אלפי׳ עולמות הללו (line 9 of scan p. 31)",
+      "end": null,
+      "title": "The rings around the worlds"
+    },
+    {
+      "id": "raziel-087",
+      "seq": 87,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובכל יום ויום הקב״ה רוכב על כרוב (line 17 of scan p. 31)",
+      "end": null,
+      "title": "Riding on a cherub"
+    },
+    {
+      "id": "raziel-088",
+      "seq": 88,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואותן י״ח עולמות מקום ועד לצדיקים (line 20 of scan p. 31)",
+      "end": null,
+      "title": "Three hundred and ten worlds"
+    },
+    {
+      "id": "raziel-089",
+      "seq": 89,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the letter heading ח: דורש בא״ב של ר׳ עקיבא (line 23 of scan p. 31)",
+      "end": null,
+      "title": "Lovingkindness, and the Curtain"
+    },
+    {
+      "id": "raziel-090",
+      "seq": 90,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וילון ושמים נדבקים יחד (line 27 of scan p. 31)",
+      "end": null,
+      "title": "Three hundred and ninety firmaments"
+    },
+    {
+      "id": "raziel-091",
+      "seq": 91,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וילון רוק ועתה השמים מהלך ת״ק שנה (line 30 of scan p. 31)",
+      "end": null,
+      "title": "Jacob's ladder"
+    },
+    {
+      "id": "raziel-092",
+      "seq": 92,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והשמים נבראו מאש ומים (line 32 of scan p. 31)",
+      "end": null,
+      "title": "Fire and water"
+    },
+    {
+      "id": "raziel-093",
+      "seq": 93,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכן מחנות מלאכי חימה (line 33 of scan p. 31)",
+      "end": null,
+      "title": "The first firmament"
+    },
+    {
+      "id": "raziel-094",
+      "seq": 94,
+      "scanPages": [
+        31
+      ],
+      "name": null,
+      "status": "published",
+      "start": "תחת השוטר הראשון שבעים שרים (line 37 of scan p. 31)",
+      "end": null,
+      "title": "The first three overseers"
+    },
+    {
+      "id": "raziel-095",
+      "seq": 95,
+      "scanPages": [
+        31,
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "תחת השוטר הרביעי (line 40 of scan p. 31)",
+      "end": null,
+      "title": "The last four overseers"
+    },
+    {
+      "id": "raziel-096",
+      "seq": 96,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the heading עמואל: המלאך הממונה על הוילון (line 4 of scan p. 32)",
+      "end": null,
+      "title": "Amuel and the roads of heaven"
+    },
+    {
+      "id": "raziel-097",
+      "seq": 97,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בכל מקום שכתוב השמים או בשמים (line 8 of scan p. 32)",
+      "end": null,
+      "title": "The heavens like a dome"
+    },
+    {
+      "id": "raziel-098",
+      "seq": 98,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וחתם השמי׳ והארץ בטבע׳ (right column, scan p. 32)",
+      "end": null,
+      "title": "Sealed with Ehyeh"
+    },
+    {
+      "id": "raziel-099",
+      "seq": 99,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומה שפתח צפון שבו ירדה שכינה (right column, scan p. 32)",
+      "end": null,
+      "title": "The open north"
+    },
+    {
+      "id": "raziel-100",
+      "seq": 100,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואותיות החותם כמראה הבזק (lower block, scan p. 32)",
+      "end": null,
+      "title": "The letters of the seal"
+    },
+    {
+      "id": "raziel-101",
+      "seq": 101,
+      "scanPages": [
+        32
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the gloss (הגה): י״ב אותיות אלה נ״ל (left box, scan p. 32)",
+      "end": null,
+      "title": "Gloss: three Ehyehs"
+    },
+    {
+      "id": "raziel-102",
+      "seq": 102,
+      "scanPages": [
+        32,
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובספר יצירה (foot of scan p. 32)",
+      "end": null,
+      "title": "The six seals and the throne"
+    },
+    {
+      "id": "raziel-103",
+      "seq": 103,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולמעלה מן השמים ים (line 1 of scan p. 33)",
+      "end": null,
+      "title": "The calf's foot"
+    },
+    {
+      "id": "raziel-104",
+      "seq": 104,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ודע כי כאשר ציירנו (line 7 of scan p. 33)",
+      "end": null,
+      "title": "The likeness of the Throne"
+    },
+    {
+      "id": "raziel-105",
+      "seq": 105,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "לכך בא״ב של ר׳ עקיבא (line 10 of scan p. 33)",
+      "end": null,
+      "title": "The Throne and the footstool"
+    },
+    {
+      "id": "raziel-106",
+      "seq": 106,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועיקר הדבר נבאר (line 16 of scan p. 33)",
+      "end": null,
+      "title": "Kemuel, captain of the host"
+    },
+    {
+      "id": "raziel-107",
+      "seq": 107,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the letter heading ט: כנגד הרקיע המבדיל (line 18 of scan p. 33)",
+      "end": null,
+      "title": "Tet: nine"
+    },
+    {
+      "id": "raziel-108",
+      "seq": 108,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למעלה מן השמים רקיע שקבועים בו (line 20 of scan p. 33)",
+      "end": null,
+      "title": "The second firmament"
+    },
+    {
+      "id": "raziel-109",
+      "seq": 109,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וברקיע י״ב מעלות (line 24 of scan p. 33)",
+      "end": null,
+      "title": "The twelve steps"
+    },
+    {
+      "id": "raziel-110",
+      "seq": 110,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על מעלה שנייה (line 29 of scan p. 33)",
+      "end": null,
+      "title": "Steps two and three"
+    },
+    {
+      "id": "raziel-111",
+      "seq": 111,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על מעלה הרביעית (line 33 of scan p. 33)",
+      "end": null,
+      "title": "Steps four and five"
+    },
+    {
+      "id": "raziel-112",
+      "seq": 112,
+      "scanPages": [
+        33
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על מעלה ששית (line 37 of scan p. 33)",
+      "end": null,
+      "title": "Steps six and seven"
+    },
+    {
+      "id": "raziel-113",
+      "seq": 113,
+      "scanPages": [
+        33,
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על מעלה שמינית (line 41 of scan p. 33)",
+      "end": null,
+      "title": "Steps eight and ten"
+    },
+    {
+      "id": "raziel-114",
+      "seq": 114,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על מעלה י״א (line 3 of scan p. 34)",
+      "end": null,
+      "title": "Steps eleven and twelve"
+    },
+    {
+      "id": "raziel-115",
+      "seq": 115,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ברקיע אהל יפה (line 6 of scan p. 34)",
+      "end": null,
+      "title": "The sun's tent and the planets' angels"
+    },
+    {
+      "id": "raziel-116",
+      "seq": 116,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שב״תי קר ויבש (small type under the list, scan p. 34)",
+      "end": null,
+      "title": "The nature of the planets"
+    },
+    {
+      "id": "raziel-117",
+      "seq": 117,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "באלו ד׳ מעונות (scan p. 34, the line after the small type)",
+      "end": null,
+      "title": "The years of a man's life"
+    },
+    {
+      "id": "raziel-118",
+      "seq": 118,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שבת״י ממונה על הריוח (scan p. 34)",
+      "end": null,
+      "title": "Saturn, Jupiter and Mars"
+    },
+    {
+      "id": "raziel-119",
+      "seq": 119,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כוכ״ב נוג״ה ממונה על החן (scan p. 34)",
+      "end": null,
+      "title": "Venus and Mercury"
+    },
+    {
+      "id": "raziel-120",
+      "seq": 120,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חמ״ה ממונה להבדיל (scan p. 34)",
+      "end": null,
+      "title": "The Sun and the Moon"
+    },
+    {
+      "id": "raziel-121",
+      "seq": 121,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואעפ״י שהן ממונים (scan p. 34)",
+      "end": null,
+      "title": "No power of their own"
+    },
+    {
+      "id": "raziel-122",
+      "seq": 122,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מכאן אמרו רבותינו ז״ל (scan p. 34)",
+      "end": null,
+      "title": "The angels of the hours"
+    },
+    {
+      "id": "raziel-123",
+      "seq": 123,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שבת״י משמש עם כל מזל ומזל (scan p. 34)",
+      "end": null,
+      "title": "How long each planet stays"
+    },
+    {
+      "id": "raziel-124",
+      "seq": 124,
+      "scanPages": [
+        34
+      ],
+      "name": null,
+      "status": "published",
+      "start": "סדר שבעה הככבים (heading, scan p. 34)",
+      "end": null,
+      "title": "The order of the seven planets"
+    },
+    {
+      "id": "raziel-125",
+      "seq": 125,
+      "scanPages": [
+        34,
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מעלה שלישית היא (last line of scan p. 34)",
+      "end": null,
+      "title": "The spheres of Venus and the Sun"
+    },
+    {
+      "id": "raziel-126",
+      "seq": 126,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מעלה חמשית היא (line 3 of scan p. 35)",
+      "end": null,
+      "title": "The spheres of Mars, Jupiter and Saturn"
+    },
+    {
+      "id": "raziel-127",
+      "seq": 127,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נמצא ממעון לבנה עד מעון שבתי (line 8 of scan p. 35)",
+      "end": null,
+      "title": "From the Moon to Saturn"
+    },
+    {
+      "id": "raziel-128",
+      "seq": 128,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חכמי ישראל (side heading, line 12 of scan p. 35)",
+      "end": null,
+      "title": "What the sages of Israel say"
+    },
+    {
+      "id": "raziel-129",
+      "seq": 129,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "צדק (side heading, line 17 of scan p. 35)",
+      "end": null,
+      "title": "Why Jupiter is temperate"
+    },
+    {
+      "id": "raziel-130",
+      "seq": 130,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נוגה קר מקור כוכב (line 19 of scan p. 35)",
+      "end": null,
+      "title": "Venus, Mercury and the Moon"
+    },
+    {
+      "id": "raziel-131",
+      "seq": 131,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חמה (side heading, line 24 of scan p. 35)",
+      "end": null,
+      "title": "Weathers, lands and signs"
+    },
+    {
+      "id": "raziel-132",
+      "seq": 132,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שבת״י וכוכב חמ״ה שולטין במזלות רוח (line 27 of scan p. 35)",
+      "end": null,
+      "title": "To rule by day and by night"
+    },
+    {
+      "id": "raziel-133",
+      "seq": 133,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "צדק (side heading, line 31 of scan p. 35)",
+      "end": null,
+      "title": "Friends, enemies and the signs"
+    },
+    {
+      "id": "raziel-134",
+      "seq": 134,
+      "scanPages": [
+        35
+      ],
+      "name": null,
+      "status": "published",
+      "start": "יו״ד (side heading, line 36 of scan p. 35)",
+      "end": null,
+      "title": "The hosts of the signs"
+    },
+    {
+      "id": "raziel-135",
+      "seq": 135,
+      "scanPages": [
+        35,
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולמשול שבעה מערכות (line 41 of scan p. 35)",
+      "end": null,
+      "title": "Kimah, Kesil and the Teli"
+    },
+    {
+      "id": "raziel-136",
+      "seq": 136,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הנה חכם אחד במזלו׳ (line 5 of scan p. 36)",
+      "end": null,
+      "title": "Behind the curtain"
+    },
+    {
+      "id": "raziel-137",
+      "seq": 137,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרקיע הזה עלינו (line 10 of scan p. 36)",
+      "end": null,
+      "title": "The firmament like a tent"
+    },
+    {
+      "id": "raziel-138",
+      "seq": 138,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואין מי שיוכל לעבור בו (line 15 of scan p. 36)",
+      "end": null,
+      "title": "Beyond the Ocean"
+    },
+    {
+      "id": "raziel-139",
+      "seq": 139,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרוצה לדעת באיזה מקום ראש התלי (line 18 of scan p. 36)",
+      "end": null,
+      "title": "Finding the head of the Teli"
+    },
+    {
+      "id": "raziel-140",
+      "seq": 140,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מן ראש התלי עומד במזל (line 21 of scan p. 36)",
+      "end": null,
+      "title": "Male and female signs"
+    },
+    {
+      "id": "raziel-141",
+      "seq": 141,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "טא״ק אש (line 25 of scan p. 36)",
+      "end": null,
+      "title": "Fire, air, water, earth"
+    },
+    {
+      "id": "raziel-142",
+      "seq": 142,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שנים עשר מזלות (heading, line 30 of scan p. 36)",
+      "end": null,
+      "title": "The twelve signs"
+    },
+    {
+      "id": "raziel-143",
+      "seq": 143,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כוכב משהתחיל טלה לשקוע (line 33 of scan p. 36)",
+      "end": null,
+      "title": "Each in its own bounds"
+    },
+    {
+      "id": "raziel-144",
+      "seq": 144,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וזהו סדר תשמישן (line 36 of scan p. 36)",
+      "end": null,
+      "title": "Sowing and harvest"
+    },
+    {
+      "id": "raziel-145",
+      "seq": 145,
+      "scanPages": [
+        36
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נמצאת אומר מעת הזרע (line 40 of scan p. 36)",
+      "end": null,
+      "title": "From sowing to harvest"
+    },
+    {
+      "id": "raziel-146",
+      "seq": 146,
+      "scanPages": [
+        37
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the top of scan p. 37",
+      "end": null,
+      "title": "The drawing of the signs and spheres"
+    },
+    {
+      "id": "raziel-147",
+      "seq": 147,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "the top of scan p. 38",
+      "end": null,
+      "title": "Who makes Ash, Kesil and Kimah"
+    },
+    {
+      "id": "raziel-148",
+      "seq": 148,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובספר שבת״י (line 4 of scan p. 38)",
+      "end": null,
+      "title": "The firmament as a dome"
+    },
+    {
+      "id": "raziel-149",
+      "seq": 149,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "line 9 of scan p. 38",
+      "end": null,
+      "title": "The chambers of the south"
+    },
+    {
+      "id": "raziel-150",
+      "seq": 150,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ונחש בריח (line 13 of scan p. 38)",
+      "end": null,
+      "title": "The straight serpent and the twisting serpent"
+    },
+    {
+      "id": "raziel-151",
+      "seq": 151,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובשעה שמתפשט (line 17 of scan p. 38)",
+      "end": null,
+      "title": "A third sea, a third desert, a third settled land"
+    },
+    {
+      "id": "raziel-152",
+      "seq": 152,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והארץ ממקום מזרח (line 18 of scan p. 38)",
+      "end": null,
+      "title": "The high rim and its windows"
+    },
+    {
+      "id": "raziel-153",
+      "seq": 153,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובאמצע כחוון (line 21 of scan p. 38)",
+      "end": null,
+      "title": "The named windows of the sun"
+    },
+    {
+      "id": "raziel-154",
+      "seq": 154,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "next part (line 26 of scan p. 38)",
+      "end": null,
+      "title": "The sun's path at Tishri and Tevet"
+    },
+    {
+      "id": "raziel-155",
+      "seq": 155,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ונחשבות מתחלת הקרן (line 29 of scan p. 38)",
+      "end": null,
+      "title": "The count of the windows"
+    },
+    {
+      "id": "raziel-156",
+      "seq": 156,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והשמש הוא החמה (line 31 of scan p. 38)",
+      "end": null,
+      "title": "Dawn and dusk"
+    },
+    {
+      "id": "raziel-157",
+      "seq": 157,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חלון א׳ יש באמצע הרקיע (line 34 of scan p. 38)",
+      "end": null,
+      "title": "The window Mezarim"
+    },
+    {
+      "id": "raziel-158",
+      "seq": 158,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "line 36 of scan p. 38",
+      "end": null,
+      "title": "The four faces of the sun"
+    },
+    {
+      "id": "raziel-159",
+      "seq": 159,
+      "scanPages": [
+        38
+      ],
+      "name": null,
+      "status": "published",
+      "start": "line 38 of scan p. 38",
+      "end": null,
+      "title": "The sun's four turnings"
+    },
+    {
+      "id": "raziel-160",
+      "seq": 160,
+      "scanPages": [
+        38,
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ושבעה הם מעדנות כימה (line 41 of scan p. 38)",
+      "end": null,
+      "title": "The bonds of Kimah and the cords of Kesil"
+    },
+    {
+      "id": "raziel-161",
+      "seq": 161,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "תאומי׳ סוף הז׳ (line 1 of scan p. 39)",
+      "end": null,
+      "title": "The Wagon and the Teli"
+    },
+    {
+      "id": "raziel-162",
+      "seq": 162,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חוזרין וזורחין (line 4 of scan p. 39)",
+      "end": null,
+      "title": "Who brings out their host by number"
+    },
+    {
+      "id": "raziel-163",
+      "seq": 163,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וחשבון י״ב מזלות (line 5 of scan p. 39)",
+      "end": null,
+      "title": "Can you bind the bonds of Kimah"
+    },
+    {
+      "id": "raziel-164",
+      "seq": 164,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כימה הוא מזל שור (line 9 of scan p. 39)",
+      "end": null,
+      "title": "Kimah, Ash and Kesil"
+    },
+    {
+      "id": "raziel-165",
+      "seq": 165,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולכימה יש ז׳ כוכבים (line 11 of scan p. 39)",
+      "end": null,
+      "title": "Ash and her children"
+    },
+    {
+      "id": "raziel-166",
+      "seq": 166,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כשמתחיל מזל האחד לזרוח (line 13 of scan p. 39)",
+      "end": null,
+      "title": "Signs rising and setting in pairs"
+    },
+    {
+      "id": "raziel-167",
+      "seq": 167,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "לעולם הו׳ מזלות (line 16 of scan p. 39)",
+      "end": null,
+      "title": "The bound and the loosed"
+    },
+    {
+      "id": "raziel-168",
+      "seq": 168,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עש הוא וכסיל הוא (line 19 of scan p. 39)",
+      "end": null,
+      "title": "Why the verse names Kimah and Kesil"
+    },
+    {
+      "id": "raziel-169",
+      "seq": 169,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ללמדך להביט לרקיע (line 22 of scan p. 39)",
+      "end": null,
+      "title": "The cords of Kesil"
+    },
+    {
+      "id": "raziel-170",
+      "seq": 170,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד על שזורחת הכימה (line 24 of scan p. 39)",
+      "end": null,
+      "title": "The seven bonds"
+    },
+    {
+      "id": "raziel-171",
+      "seq": 171,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וע״ז נאמר מושכות (line 27 of scan p. 39)",
+      "end": null,
+      "title": "The cords pull the bonds"
+    },
+    {
+      "id": "raziel-172",
+      "seq": 172,
+      "scanPages": [
+        39
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרי למדת מכימה (line 30 of scan p. 39)",
+      "end": null,
+      "title": "The edges of His ways"
+    },
+    {
+      "id": "raziel-173",
+      "seq": 173,
+      "scanPages": [
+        39,
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועתה אשכילך על ענייני החמה (line 35 of scan p. 39)",
+      "end": null,
+      "title": "The sun's windows and its night road"
+    },
+    {
+      "id": "raziel-174",
+      "seq": 174,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בימות החמה קרנותיו (line 2 of scan p. 40)",
+      "end": null,
+      "title": "The sun's faces of fire and hail"
+    },
+    {
+      "id": "raziel-175",
+      "seq": 175,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כנגדה יוצר׳ ח׳ פעמים אור (line 10 of scan p. 40)",
+      "end": null,
+      "title": "Eight times light, eight words of El Adon"
+    },
+    {
+      "id": "raziel-176",
+      "seq": 176,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בבקר בבקר טבילו השמש (line 13 of scan p. 40)",
+      "end": null,
+      "title": "Galgaliel and the sun's wheel"
+    },
+    {
+      "id": "raziel-177",
+      "seq": 177,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "זהו שאמרו חז״ל (line 18 of scan p. 40)",
+      "end": null,
+      "title": "Ofaniel and the moon's wheel"
+    },
+    {
+      "id": "raziel-178",
+      "seq": 178,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מדור הלבנה בין ענן (line 21 of scan p. 40)",
+      "end": null,
+      "title": "The moon between two clouds"
+    },
+    {
+      "id": "raziel-179",
+      "seq": 179,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "רבי נהוראי אמר (line 28 of scan p. 40)",
+      "end": null,
+      "title": "Rabbi Nehorai on eclipses"
+    },
+    {
+      "id": "raziel-180",
+      "seq": 180,
+      "scanPages": [
+        40
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אור הלבנה פעמים נכסה (line 30 of scan p. 40)",
+      "end": null,
+      "title": "The houses of the planets"
+    },
+    {
+      "id": "raziel-181",
+      "seq": 181,
+      "scanPages": [
+        40,
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והכל תלוי בתלי (line 38 of scan p. 40)",
+      "end": null,
+      "title": "Everything hangs on the Teli"
+    },
+    {
+      "id": "raziel-182",
+      "seq": 182,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והוא מאש וממים (line 2 of scan p. 41)",
+      "end": null,
+      "title": "The Teli known only by tradition"
+    },
+    {
+      "id": "raziel-183",
+      "seq": 183,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ודע כי הגלגל המגלגל המזלות (line 5 of scan p. 41)",
+      "end": null,
+      "title": "The wheel and the Teli across it"
+    },
+    {
+      "id": "raziel-184",
+      "seq": 184,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והעגלה נתונה מצד צפון לתלי (line 8 of scan p. 41)",
+      "end": null,
+      "title": "The Wagon and the seven wheels"
+    },
+    {
+      "id": "raziel-185",
+      "seq": 185,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מגלגל העגלה המנהגת את התלי (line 15 of scan p. 41)",
+      "end": null,
+      "title": "By His spirit: the barred serpent"
+    },
+    {
+      "id": "raziel-186",
+      "seq": 186,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והאל״ת קרא שמות הכוכבים (line 18 of scan p. 41)",
+      "end": null,
+      "title": "No wisdom like this"
+    },
+    {
+      "id": "raziel-187",
+      "seq": 187,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "א״ת ארי״ה ושמושו (line 23 of scan p. 41)",
+      "end": null,
+      "title": "Leo, Taurus and Libra: rulers and princes"
+    },
+    {
+      "id": "raziel-188",
+      "seq": 188,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "חכ״ק (נ״א תכק) תאומים (line 25 of scan p. 41)",
+      "end": null,
+      "title": "Gemini, Virgo and Cancer"
+    },
+    {
+      "id": "raziel-189",
+      "seq": 189,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "קד״ש קש״ת אש (line 27 of scan p. 41)",
+      "end": null,
+      "title": "Sagittarius to Scorpio: end of the list"
+    },
+    {
+      "id": "raziel-190",
+      "seq": 190,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אלמדך אותות השמש (line 31 of scan p. 41)",
+      "end": null,
+      "title": "Signs of the sun at its rising"
+    },
+    {
+      "id": "raziel-191",
+      "seq": 191,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יזרח השמש מתוך העננים (line 34 of scan p. 41)",
+      "end": null,
+      "title": "The sun out of the clouds"
+    },
+    {
+      "id": "raziel-192",
+      "seq": 192,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יבא השמש ואם ישוב (line 36 of scan p. 41)",
+      "end": null,
+      "title": "Clouds at sunset"
+    },
+    {
+      "id": "raziel-193",
+      "seq": 193,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יהיו אותם עננים (line 38 of scan p. 41)",
+      "end": null,
+      "title": "A black sky and a ring round the sun"
+    },
+    {
+      "id": "raziel-194",
+      "seq": 194,
+      "scanPages": [
+        41
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וכאשר יזרח השמש כמו שעה (line 41 of scan p. 41)",
+      "end": null,
+      "title": "Rain with hail; the setting sun"
+    },
+    {
+      "id": "raziel-195",
+      "seq": 195,
+      "scanPages": [
+        41,
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יבער השמ׳ (line 42 of scan p. 41)",
+      "end": null,
+      "title": "The north wind clears the air"
+    },
+    {
+      "id": "raziel-196",
+      "seq": 196,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אם תראה הירח מיום הראשון (line 4 of scan p. 42)",
+      "end": null,
+      "title": "Weather signs of the moon"
+    },
+    {
+      "id": "raziel-197",
+      "seq": 197,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כשיהיה הירח (line 8 of scan p. 42)",
+      "end": null,
+      "title": "When to watch the moon"
+    },
+    {
+      "id": "raziel-198",
+      "seq": 198,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יתראה במעט ויתראה מסביבותיו (line 14 of scan p. 42)",
+      "end": null,
+      "title": "The moon's ring and halo"
+    },
+    {
+      "id": "raziel-199",
+      "seq": 199,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואם יהיו ב׳ או ג׳ (line 17 of scan p. 42)",
+      "end": null,
+      "title": "Two or three halos"
+    },
+    {
+      "id": "raziel-200",
+      "seq": 200,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "רע כי באותו היום יהיה גשם (line 20 of scan p. 42)",
+      "end": null,
+      "title": "Signs of rain at sunrise"
+    },
+    {
+      "id": "raziel-201",
+      "seq": 201,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ודע אם נפלה תקופה (line 24 of scan p. 42)",
+      "end": null,
+      "title": "A season's weather by its planet"
+    },
+    {
+      "id": "raziel-202",
+      "seq": 202,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "סדור הלוך המזלות המשמשים בתחלה (line 27 of scan p. 42)",
+      "end": null,
+      "title": "The planets of the hours"
+    },
+    {
+      "id": "raziel-203",
+      "seq": 203,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד אשכילך להבין (line 32 of scan p. 42)",
+      "end": null,
+      "title": "More rain signs from the moon"
+    },
+    {
+      "id": "raziel-204",
+      "seq": 204,
+      "scanPages": [
+        42
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד נלמד להבין ולידע (line 37 of scan p. 42)",
+      "end": null,
+      "title": "Rain signs from the sun"
+    },
+    {
+      "id": "raziel-205",
+      "seq": 205,
+      "scanPages": [
+        42,
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד חכמה (line 41 of scan p. 42)",
+      "end": null,
+      "title": "Animals that foretell long rain"
+    },
+    {
+      "id": "raziel-206",
+      "seq": 206,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובעת שהלבנה (line 4 of scan p. 43)",
+      "end": null,
+      "title": "The lesser light and the stars"
+    },
+    {
+      "id": "raziel-207",
+      "seq": 207,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומתחלת העולם צרף האותיות (line 6 of scan p. 43)",
+      "end": null,
+      "title": "The reckoning before creation"
+    },
+    {
+      "id": "raziel-208",
+      "seq": 208,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אעפ״י שמנה כוכבי ומזלו (line 12 of scan p. 43)",
+      "end": null,
+      "title": "No fixed fortune"
+    },
+    {
+      "id": "raziel-209",
+      "seq": 209,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובמזלות המאורים (line 16 of scan p. 43)",
+      "end": null,
+      "title": "Who changes the times"
+    },
+    {
+      "id": "raziel-210",
+      "seq": 210,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "למד כנגד ה׳ המאורות (line 20 of scan p. 43)",
+      "end": null,
+      "title": "The River of Fire"
+    },
+    {
+      "id": "raziel-211",
+      "seq": 211,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "זהו ויבדל אלהים (line 25 of scan p. 43)",
+      "end": null,
+      "title": "Light, darkness and the River of Fire"
+    },
+    {
+      "id": "raziel-212",
+      "seq": 212,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עליהם נאמר (line 29 of scan p. 43)",
+      "end": null,
+      "title": "The 360 degrees and the fine divisions"
+    },
+    {
+      "id": "raziel-213",
+      "seq": 213,
+      "scanPages": [
+        43
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בחילי דראק״ון (line 34 of scan p. 43)",
+      "end": null,
+      "title": "The Teli and the River of Fire"
+    },
+    {
+      "id": "raziel-214",
+      "seq": 214,
+      "scanPages": [
+        44
+      ],
+      "name": null,
+      "status": "published",
+      "start": "על כן (line 1 of scan p. 44)",
+      "end": null,
+      "title": "Rahatiel and Raziel"
+    },
+    {
+      "id": "raziel-215",
+      "seq": 215,
+      "scanPages": [
+        44
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובו מלאכי׳ על החדשים (line 5 of scan p. 44)",
+      "end": null,
+      "title": "The princes of the months"
+    },
+    {
+      "id": "raziel-216",
+      "seq": 216,
+      "scanPages": [
+        44
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נורי״אל על דינור (line 11 of scan p. 44)",
+      "end": null,
+      "title": "Angels named for their rule"
+    },
+    {
+      "id": "raziel-217",
+      "seq": 217,
+      "scanPages": [
+        44
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולפי שהשמש (line 14 of scan p. 44)",
+      "end": null,
+      "title": "Sun, moon and stars from the River of Fire"
+    },
+    {
+      "id": "raziel-218",
+      "seq": 218,
+      "scanPages": [
+        44
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וברקיע השני (line 21 of scan p. 44)",
+      "end": null,
+      "title": "The River of Fire around the waters"
+    },
+    {
+      "id": "raziel-219",
+      "seq": 219,
+      "scanPages": [
+        44,
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כך מה היה לכל מזל ומזל (line 26 of scan p. 44)",
+      "end": null,
+      "title": "How the firmament was made"
+    },
+    {
+      "id": "raziel-220",
+      "seq": 220,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומן הרקיע עצמו (line 3 of scan p. 45)",
+      "end": null,
+      "title": "The beams of heaven"
+    },
+    {
+      "id": "raziel-221",
+      "seq": 221,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וגם תוכל להבין (line 14 of scan p. 45)",
+      "end": null,
+      "title": "The River of Fire above the beams"
+    },
+    {
+      "id": "raziel-222",
+      "seq": 222,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "יהי מאורות (line 20 of scan p. 45)",
+      "end": null,
+      "title": "The doors of the east"
+    },
+    {
+      "id": "raziel-223",
+      "seq": 223,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "זהו מוצא חמה ממקומה (line 27 of scan p. 45)",
+      "end": null,
+      "title": "The sun from its place"
+    },
+    {
+      "id": "raziel-224",
+      "seq": 224,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ודע שהכוכבים עומדים (line 33 of scan p. 45)",
+      "end": null,
+      "title": "The stars by day"
+    },
+    {
+      "id": "raziel-225",
+      "seq": 225,
+      "scanPages": [
+        45
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובהליכתם הם מהללים (line 38 of scan p. 45)",
+      "end": null,
+      "title": "The paths of the stars"
+    },
+    {
+      "id": "raziel-226",
+      "seq": 226,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "scan p. 46 line 1",
+      "end": null,
+      "title": "Water"
+    },
+    {
+      "id": "raziel-227",
+      "seq": 227,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וחלק המים לג׳ חלקים (line 7 of scan p. 46)",
+      "end": null,
+      "title": "The three parts of the waters"
+    },
+    {
+      "id": "raziel-228",
+      "seq": 228,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובסוטה י״א פעמים מים (line 13 of scan p. 46)",
+      "end": null,
+      "title": "Water eleven times"
+    },
+    {
+      "id": "raziel-229",
+      "seq": 229,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "פלג אלהים מלא מים (line 20 of scan p. 46)",
+      "end": null,
+      "title": "God's channel"
+    },
+    {
+      "id": "raziel-230",
+      "seq": 230,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "לכן בישעיה פתח (line 25 of scan p. 46)",
+      "end": null,
+      "title": "The order of water, heaven and earth"
+    },
+    {
+      "id": "raziel-231",
+      "seq": 231,
+      "scanPages": [
+        46
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בסדר המזלות (line 28 of scan p. 46)",
+      "end": null,
+      "title": "The signs and their elements in order"
+    },
+    {
+      "id": "raziel-232",
+      "seq": 232,
+      "scanPages": [
+        46,
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אבל עקר בקהלת (line 35 of scan p. 46)",
+      "end": null,
+      "title": "The order of the elements in Ecclesiastes and Psalms"
+    },
+    {
+      "id": "raziel-233",
+      "seq": 233,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עושה מלאכיו רוחות (line 1 of scan p. 47)",
+      "end": null,
+      "title": "He makes his angels winds"
+    },
+    {
+      "id": "raziel-234",
+      "seq": 234,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מי צרר מים לאחר הרוח (line 6 of scan p. 47)",
+      "end": null,
+      "title": "Who has bound up the waters"
+    },
+    {
+      "id": "raziel-235",
+      "seq": 235,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולפי שארץ יסוד (line 11 of scan p. 47, after the side heading)",
+      "end": null,
+      "title": "Since the earth is the foundation"
+    },
+    {
+      "id": "raziel-236",
+      "seq": 236,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובאיוב ארץ מים שמים רוח (line 16 of scan p. 47)",
+      "end": null,
+      "title": "In Job: earth, water, heavens, wind"
+    },
+    {
+      "id": "raziel-237",
+      "seq": 237,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובאיוב מים שמים וארץ רוח (line 19 of scan p. 47)",
+      "end": null,
+      "title": "In Job: water, heavens, earth, wind"
+    },
+    {
+      "id": "raziel-238",
+      "seq": 238,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובאיוב ארץ מים שמים ולא רוח (line 21 of scan p. 47)",
+      "end": null,
+      "title": "In Job: earth, water, heavens, and no wind"
+    },
+    {
+      "id": "raziel-239",
+      "seq": 239,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד אינה בריאה (line 25 of scan p. 47)",
+      "end": null,
+      "title": "Not about creation"
+    },
+    {
+      "id": "raziel-240",
+      "seq": 240,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כמו כן בכאן עושה ארץ (line 30 of scan p. 47)",
+      "end": null,
+      "title": "So too here: the nations and their angels"
+    },
+    {
+      "id": "raziel-241",
+      "seq": 241,
+      "scanPages": [
+        47
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומשיב עושה ארץ בכחו (line 33 of scan p. 47, printed זמשיב)",
+      "end": null,
+      "title": "He made the earth by his power: against Babylon"
+    },
+    {
+      "id": "raziel-242",
+      "seq": 242,
+      "scanPages": [
+        47,
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומה שאומר נוטה שמים (line 38 of scan p. 47)",
+      "end": null,
+      "title": "He stretched out the heavens"
+    },
+    {
+      "id": "raziel-243",
+      "seq": 243,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מוצא כולן שוין (line 1 of scan p. 48)",
+      "end": null,
+      "title": "Heaven first, water before wind"
+    },
+    {
+      "id": "raziel-244",
+      "seq": 244,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובאיוב כתיב ארץ ושמים רוח ימים (line 5 of scan p. 48)",
+      "end": null,
+      "title": "Job 28: the wind given its weight"
+    },
+    {
+      "id": "raziel-245",
+      "seq": 245,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "דכתיב מי מדד בשעלו מים (line 8 of scan p. 48)",
+      "end": null,
+      "title": "Who measured the waters in his hand"
+    },
+    {
+      "id": "raziel-246",
+      "seq": 246,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ידי יסדה ארץ (line 12 of scan p. 48)",
+      "end": null,
+      "title": "My hand founded the earth: mountains called heavens"
+    },
+    {
+      "id": "raziel-247",
+      "seq": 247,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובכל מקום שכתוב ביסוד ארץ (line 16 of scan p. 48)",
+      "end": null,
+      "title": "To plant the heavens"
+    },
+    {
+      "id": "raziel-248",
+      "seq": 248,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואף זה כתוב בישעיה (line 22 of scan p. 48)",
+      "end": null,
+      "title": "Zion, herald of good news"
+    },
+    {
+      "id": "raziel-249",
+      "seq": 249,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עד שהעלה הקב״ה המים העליונים (line 24 of scan p. 48)",
+      "end": null,
+      "title": "The upper waters"
+    },
+    {
+      "id": "raziel-250",
+      "seq": 250,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כל שכן מפני חום השמש (line 29 of scan p. 48)",
+      "end": null,
+      "title": "Male waters, female deeps"
+    },
+    {
+      "id": "raziel-251",
+      "seq": 251,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרקיע ממונה חרדני״אל (line 34 of scan p. 48, after a side heading)",
+      "end": null,
+      "title": "Hardaniel, angel of the firmament"
+    },
+    {
+      "id": "raziel-252",
+      "seq": 252,
+      "scanPages": [
+        48
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נ׳ זה הקב״ה שיש לו חמשים שערי בינה (line 37 of scan p. 48, side heading נון)",
+      "end": null,
+      "title": "The letter nun"
+    },
+    {
+      "id": "raziel-253",
+      "seq": 253,
+      "scanPages": [
+        48,
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובחכמתו הגדולה קשר ז׳ ארצות (line 39 of scan p. 48)",
+      "end": null,
+      "title": "The earths and heavens tied together"
+    },
+    {
+      "id": "raziel-254",
+      "seq": 254,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מה שהיה לכם עזרה (line 1 of scan p. 49)",
+      "end": null,
+      "title": "Why Shehakim is different"
+    },
+    {
+      "id": "raziel-255",
+      "seq": 255,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וסולם נצב בשחקים (line 8 of scan p. 49)",
+      "end": null,
+      "title": "The ladder in Shehakim"
+    },
+    {
+      "id": "raziel-256",
+      "seq": 256,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ד״א שחקים מלמד (end of line 13 of scan p. 49)",
+      "end": null,
+      "title": "The camps that sing in Shehakim"
+    },
+    {
+      "id": "raziel-257",
+      "seq": 257,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הרקיע השלישי מלא אוצרות ערפל (line 18 of scan p. 49; הרקיע is a side heading)",
+      "end": null,
+      "title": "The third firmament"
+    },
+    {
+      "id": "raziel-258",
+      "seq": 258,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אלה שמות השרים המשרתים במעון השלישי (line 22 of scan p. 49; אלה is a side heading)",
+      "end": null,
+      "title": "The princes of the third heaven"
+    },
+    {
+      "id": "raziel-259",
+      "seq": 259,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואלה גם הם שמות המלאכים (line 27 of scan p. 49; ואלה is a side heading)",
+      "end": null,
+      "title": "The angels of the flames, the seven dwellings and the sea"
+    },
+    {
+      "id": "raziel-260",
+      "seq": 260,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ואלה מושלים על המטר (line 33 of scan p. 49; ואלה is a side heading)",
+      "end": null,
+      "title": "The angels over the rain"
+    },
+    {
+      "id": "raziel-261",
+      "seq": 261,
+      "scanPages": [
+        49
+      ],
+      "name": null,
+      "status": "published",
+      "start": "זהו שם המפורש (heading, line 35 of scan p. 49; the text beside it begins והוא ראשית לכל השמות)",
+      "end": null,
+      "title": "The Explicit Name"
+    },
+    {
+      "id": "raziel-262",
+      "seq": 262,
+      "scanPages": [
+        49,
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אלה השמות התחייבו לפי צרופם (line 41 of scan p. 49; אלה is a side heading)",
+      "end": null,
+      "title": "The forty-two-letter name"
+    },
+    {
+      "id": "raziel-263",
+      "seq": 263,
+      "scanPages": [
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והו ילי סיט עלם (line 4 of scan p. 50, the first line of the 72 three-letter names in large type)",
+      "end": null,
+      "title": "The seventy-two names"
+    },
+    {
+      "id": "raziel-264",
+      "seq": 264,
+      "scanPages": [
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "דע כי אלה השמו׳ כולם אשר הם מצורפי׳ (line 9 of scan p. 50, small type below the seventy-two names)",
+      "end": null,
+      "title": "The secret of the seventy-two names"
+    },
+    {
+      "id": "raziel-265",
+      "seq": 265,
+      "scanPages": [
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וסוד מלאך אלהים (in the middle of line 15 of scan p. 50)",
+      "end": null,
+      "title": "The secrets in the three verses"
+    },
+    {
+      "id": "raziel-266",
+      "seq": 266,
+      "scanPages": [
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והלילה הכלולה מכולם (in the middle of line 20 of scan p. 50)",
+      "end": null,
+      "title": "The night, the two camps and the seventy-two spirits"
+    },
+    {
+      "id": "raziel-267",
+      "seq": 267,
+      "scanPages": [
+        50
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ועוד הם חלוקים (line 30 of scan p. 50; ועוד is a side heading)",
+      "end": null,
+      "title": "The divisions of the names and the hidden name"
+    },
+    {
+      "id": "raziel-268",
+      "seq": 268,
+      "scanPages": [
+        50,
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומאחר שהכל נאצל מסוד ארבעה יסודות (in the middle of line 38 of scan p. 50)",
+      "end": null,
+      "title": "Joining the names in holiness"
+    },
+    {
+      "id": "raziel-269",
+      "seq": 269,
+      "scanPages": [
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ותדע כי כל כח שם הנכבד והנורא (line 13 of scan p. 51; ותדע is a side heading)",
+      "end": null,
+      "title": "The hidden power of the name"
+    },
+    {
+      "id": "raziel-270",
+      "seq": 270,
+      "scanPages": [
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "או אם תבין סוד הה״א בציורה (line 17 of scan p. 51; the page then splits into three columns)",
+      "end": null,
+      "title": "The letter he and the joined letters"
+    },
+    {
+      "id": "raziel-271",
+      "seq": 271,
+      "scanPages": [
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ה׳ ראשונה של שם (right column of scan p. 51, lines 19-29; then the left column עשו יהיה, then ולעמ״ר below the columns)",
+      "end": null,
+      "title": "The two he's and the ten sefirot in yehi"
+    },
+    {
+      "id": "raziel-272",
+      "seq": 272,
+      "scanPages": [
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עשו יהיה לקפ״ח (left column of scan p. 51, from line 17)",
+      "end": null,
+      "title": "Esau, peace and the soul in gematria"
+    },
+    {
+      "id": "raziel-273",
+      "seq": 273,
+      "scanPages": [
+        51
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ולעמ״ר ל״ך יו״ם אף שנ׳ (below the columns of scan p. 51, after הכרובים)",
+      "end": null,
+      "title": "Isaac in the middle, and the ladder"
+    },
+    {
+      "id": "raziel-274",
+      "seq": 274,
+      "scanPages": [
+        51,
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והחכמה מאין תמצא (line 39 of scan p. 51; a side heading over a short last paragraph)",
+      "end": null,
+      "title": "Wisdom from nothing, and the secret of the offerings"
+    },
+    {
+      "id": "raziel-275",
+      "seq": 275,
+      "scanPages": [
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והו מורה כשם הגדול (line 9 of scan p. 52; the first of the 72 names, printed as a side heading)",
+      "end": null,
+      "title": "The seventy-two names explained: Vaho to Alam"
+    },
+    {
+      "id": "raziel-276",
+      "seq": 276,
+      "scanPages": [
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מהש מורה סוד ארבעה כתים שבתפילין (line 19 of scan p. 52; מהש is a side heading)",
+      "end": null,
+      "title": "Mahash, Lala, Akha"
+    },
+    {
+      "id": "raziel-277",
+      "seq": 277,
+      "scanPages": [
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כהת מורה כאשר אמר בעל הפעולה (line 28 of scan p. 52; כהת is a side heading)",
+      "end": null,
+      "title": "Kahat, Hazi"
+    },
+    {
+      "id": "raziel-278",
+      "seq": 278,
+      "scanPages": [
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אלד מורה מרכבה למרכבה לא׳ תפארת (line 35 of scan p. 52; אלד is a side heading)",
+      "end": null,
+      "title": "Alad, Lao"
+    },
+    {
+      "id": "raziel-279",
+      "seq": 279,
+      "scanPages": [
+        52
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ההע מורה מה שמורה בעל הפעולה (line 39 of scan p. 52; ההע is a side heading)",
+      "end": null,
+      "title": "Haha, Yazal"
+    },
+    {
+      "id": "raziel-280",
+      "seq": 280,
+      "scanPages": [
+        52,
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מבה מורה כי שם הגדול שם כחו (line 42 of scan p. 52; מבה is a side heading)",
+      "end": null,
+      "title": "Mava, Hari, Hakam"
+    },
+    {
+      "id": "raziel-281",
+      "seq": 281,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "לאו מורה שלשתם בתפאר׳ (line 6 of scan p. 53; לאו is a side heading)",
+      "end": null,
+      "title": "Lao, Kali, Lov"
+    },
+    {
+      "id": "raziel-282",
+      "seq": 282,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "פהל מורה בשני פועלים זה בתוך זה (line 11 of scan p. 53; פהל is a side heading)",
+      "end": null,
+      "title": "Pahal, Nalakh"
+    },
+    {
+      "id": "raziel-283",
+      "seq": 283,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ייי מורה חג׳ בסוד ג׳ נקודות (line 15 of scan p. 53; ייי is a side heading)",
+      "end": null,
+      "title": "Yeyay, Mala"
+    },
+    {
+      "id": "raziel-284",
+      "seq": 284,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ההו מורה בארבע יסודות (line 19 of scan p. 53; ההו is a side heading)",
+      "end": null,
+      "title": "Haho, Nata"
+    },
+    {
+      "id": "raziel-285",
+      "seq": 285,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "האא מורה בג׳ מדות הכלול בשם אה״ה (line 24 of scan p. 53; האא is a side heading)",
+      "end": null,
+      "title": "Haa, Yarat"
+    },
+    {
+      "id": "raziel-286",
+      "seq": 286,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "שאה מורה נצח בתפארת (line 28 of scan p. 53; שאה is a side heading)",
+      "end": null,
+      "title": "Shaa, Riyyi"
+    },
+    {
+      "id": "raziel-287",
+      "seq": 287,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אום מורה בשני פועלים הנקראים (line 32 of scan p. 53; אום is a side heading)",
+      "end": null,
+      "title": "Om, Lakhav"
+    },
+    {
+      "id": "raziel-288",
+      "seq": 288,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ושר ... קיום השבועה (line 35 of scan p. 53; ושר is a side heading)",
+      "end": null,
+      "title": "Vashar, Yacho, Lahach"
+    },
+    {
+      "id": "raziel-289",
+      "seq": 289,
+      "scanPages": [
+        53
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כוק מורה השם עם הדינים (line 39 of scan p. 53; כוק is a side heading)",
+      "end": null,
+      "title": "Kok, Manad"
+    },
+    {
+      "id": "raziel-290",
+      "seq": 290,
+      "scanPages": [
+        53,
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "אני מורה כי זה מלה מזה (line 42 of scan p. 53; אני is a side heading)",
+      "end": null,
+      "title": "Ani, Chaam, Raha"
+    },
+    {
+      "id": "raziel-291",
+      "seq": 291,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ייז מורה באותיות כ״ב (line 6 of scan p. 54; ייז is a side heading)",
+      "end": null,
+      "title": "Yeyaz, Haha"
+    },
+    {
+      "id": "raziel-292",
+      "seq": 292,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מיך מורה שלשה עשיות גלגל מלאך ולבוש (line 8 of scan p. 54; מיך is a side heading inside the line)",
+      "end": null,
+      "title": "Mikh, Vaval"
+    },
+    {
+      "id": "raziel-293",
+      "seq": 293,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ילה מורה עילאה ותת״אה חכמה (line 12 of scan p. 54; ילה is a side heading)",
+      "end": null,
+      "title": "Yala, Sael"
+    },
+    {
+      "id": "raziel-294",
+      "seq": 294,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ערי מורה כי העטרה לה שבעים מעלות (line 16 of scan p. 54; ערי is a side heading)",
+      "end": null,
+      "title": "Ari, Ashal"
+    },
+    {
+      "id": "raziel-295",
+      "seq": 295,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מיה מורה בשני פועלים ליחוד אחד (line 20 of scan p. 54; מיה is a side heading)",
+      "end": null,
+      "title": "Miya, Vaho"
+    },
+    {
+      "id": "raziel-296",
+      "seq": 296,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "דני מורה שהיא שורש ג׳ שמות (line 24 of scan p. 54; דני is a side heading)",
+      "end": null,
+      "title": "Dani, Hachash"
+    },
+    {
+      "id": "raziel-297",
+      "seq": 297,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "עמם מורה לענפי האילן (line 27 of scan p. 54; עמם is a side heading inside the line)",
+      "end": null,
+      "title": "Amam, Nana"
+    },
+    {
+      "id": "raziel-298",
+      "seq": 298,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "נית מורה בסוד הת״ת (line 32 of scan p. 54; נית is a side heading)",
+      "end": null,
+      "title": "Nit, Mava"
+    },
+    {
+      "id": "raziel-299",
+      "seq": 299,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "פוי מורה בעצמו ובכבודו (line 35 of scan p. 54; פוי is a side heading inside the line)",
+      "end": null,
+      "title": "Poi, Namam"
+    },
+    {
+      "id": "raziel-300",
+      "seq": 300,
+      "scanPages": [
+        54
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ייל מורה כי יתעלה היו״ד על כל אשר ברא (line 39 of scan p. 54; ייל is a side heading inside the line)",
+      "end": null,
+      "title": "Yeyal, Harach, Matsar"
+    },
+    {
+      "id": "raziel-301",
+      "seq": 301,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ומב מורה ד׳ כחות של השם (line 1 of scan p. 55; ומב is a side heading)",
+      "end": null,
+      "title": "Vamav, Yahah"
+    },
+    {
+      "id": "raziel-302",
+      "seq": 302,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ענו מורה כי שקולה כנסת ישראל (line 4 of scan p. 55; ענו is a side heading)",
+      "end": null,
+      "title": "Anu, Machi"
+    },
+    {
+      "id": "raziel-303",
+      "seq": 303,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "דמב מורה שבעה נרות מן התפארת (line 10 of scan p. 55; דמב is a side heading)",
+      "end": null,
+      "title": "Damav, Manak"
+    },
+    {
+      "id": "raziel-304",
+      "seq": 304,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "איע מורה בשני פועלי׳ והפכ׳ משה (line 14 of scan p. 55; איע is a side heading inside the line)",
+      "end": null,
+      "title": "Ayya, Chavu"
+    },
+    {
+      "id": "raziel-305",
+      "seq": 305,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ראה מורים על שמנה שמות השבעה (line 19 of scan p. 55; ראה is a side heading)",
+      "end": null,
+      "title": "Raa, Yabam"
+    },
+    {
+      "id": "raziel-306",
+      "seq": 306,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "היי מורה כי הבנה גרמה (line 23 of scan p. 55; היי is a side heading)",
+      "end": null,
+      "title": "Hayyay"
+    },
+    {
+      "id": "raziel-307",
+      "seq": 307,
+      "scanPages": [
+        55
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מום מורה כי חתם בשני פועלי׳ (line 30 of scan p. 55; מום is a side heading)",
+      "end": null,
+      "title": "Mom"
+    },
+    {
+      "id": "raziel-308",
+      "seq": 308,
+      "scanPages": [
+        55,
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הנה נשאם סוד שם המפורש הנשגב (line 33 of scan p. 55; הנה is a side heading)",
+      "end": null,
+      "title": "The secret of the Explicit Name and the fifty gates of Understanding"
+    },
+    {
+      "id": "raziel-309",
+      "seq": 309,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "בכח ובפועל כל כח ופועל עליון (line 3 of scan p. 56)",
+      "end": null,
+      "title": "The Throne, Aravot and Ma'on"
+    },
+    {
+      "id": "raziel-310",
+      "seq": 310,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וגם כל דבר כי הוא כסא וכסא ה׳ (line 11 of scan p. 56)",
+      "end": null,
+      "title": "The twenty-seven letters and the form of alef"
+    },
+    {
+      "id": "raziel-311",
+      "seq": 311,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "וזה הכלי קרא סוד עשר ספירות (line 17 of scan p. 56)",
+      "end": null,
+      "title": "The thirty-two paths, and a warning"
+    },
+    {
+      "id": "raziel-312",
+      "seq": 312,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הגמ״רה: אלהים משמים השקיף על בני אדם (line 24 of scan p. 56; הגמ״רה is a centred heading, אלהים a large initial word)",
+      "end": null,
+      "title": "God looked down from heaven"
+    },
+    {
+      "id": "raziel-313",
+      "seq": 313,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "מגדול אתה וגדול שמך בגבורה (line 27 of scan p. 56)",
+      "end": null,
+      "title": "Your right hand, LORD, glorious in power"
+    },
+    {
+      "id": "raziel-314",
+      "seq": 314,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ושם נתגלה הסוד הנורא והנעלם (line 30 of scan p. 56)",
+      "end": null,
+      "title": "The secret of the mighty acts of his name"
+    },
+    {
+      "id": "raziel-315",
+      "seq": 315,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ויהיה הסוד הזה אשר נאמר (line 33 of scan p. 56)",
+      "end": null,
+      "title": "What house could you build for me"
+    },
+    {
+      "id": "raziel-316",
+      "seq": 316,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "הוא התהום הגדול באמרו (line 35 of scan p. 56)",
+      "end": null,
+      "title": "A garden locked, a fountain sealed"
+    },
+    {
+      "id": "raziel-317",
+      "seq": 317,
+      "scanPages": [
+        56
+      ],
+      "name": null,
+      "status": "published",
+      "start": "והחכמה מאין תמצא ואיזה מקום בינה (line 38 of scan p. 56; the first words are a large side heading)",
+      "end": null,
+      "title": "But wisdom, where shall it be found?"
+    },
+    {
+      "id": "raziel-318",
+      "seq": 318,
+      "scanPages": [
+        56,
+        57
+      ],
+      "name": null,
+      "status": "published",
+      "start": "כי הכל הולך אל מקום אחד (line 41 of scan p. 56, after the word מש and a short worn word read as וגם; the passage runs on over p. 57 lines 1-4 with no sentence break yet)",
+      "end": null,
+      "title": "The sanctuary above and below"
+    },
+    {
+      "id": "raziel-319",
+      "seq": 319,
+      "scanPages": [
+        57
+      ],
+      "name": null,
+      "status": "published",
+      "start": "ובזה נמצא שם של ארבע אותיות שלם (last word of line 6 of scan p. 57)",
+      "end": "והנה נקרא הראשון: (line 18 of scan p. 57, before the list of ציורו lines with the marginal names)",
+      "file": "raziel-319.json",
+      "title": "The complete Name and the Explicit Name"
+    },
+    {
+      "id": "raziel-320",
+      "seq": 320,
+      "scanPages": [
+        57
+      ],
+      "name": "The forms of the seventy-two names, 1–20",
+      "status": "published",
+      "start": "וציורו ודיו מורה על יהו״ה (line 19 of scan p. 57)",
+      "end": "וציורו מורה שני הויות ושם של אהי״ה עם שלשה אותיות עצמן: (line 42, the last line of scan p. 57; the list of forms goes on at the top of p. 58 with the twenty-first name)",
+      "file": "raziel-320.json",
+      "title": "The forms of the seventy-two names, 1–20"
+    },
+    {
+      "id": "raziel-321",
+      "seq": 321,
+      "scanPages": [
+        58
+      ],
+      "name": "The forms of the seventy-two names, 21–44",
+      "status": "published",
+      "start": "וציורו מורה עצם ושבעים שמות (line 1 of scan p. 58, beside the margin name נלך)",
+      "end": "וציורו יכוד״י מורה על ב׳ הויות ... ואת כל אלה יד״י: (line 41 of scan p. 58, the entry on ילה; the last line, the entry on סאל, runs onto p. 59)",
+      "file": "raziel-321.json",
+      "title": "The forms of the seventy-two names, 21–44"
+    },
+    {
+      "id": "raziel-322",
+      "seq": 322,
+      "scanPages": [
+        58,
+        59
+      ],
+      "name": "The forms of the seventy-two names, 45–63",
+      "status": "published",
+      "start": "וציורו ב״ו כ״ו הוא שבכתוב היכל ה׳ (line 42, the last line of scan p. 58, beside the margin name סאל)",
+      "end": "וציורו נגנ״ו כ״ו כ״ו ... כי שם בלל ה׳: (lines 41-42 of scan p. 59, the entry on ענו, the sixty-third name; the last line of the page)",
+      "file": "raziel-322.json",
+      "title": "The forms of the seventy-two names, 45–63"
+    },
+    {
+      "id": "raziel-323",
+      "seq": 323,
+      "scanPages": [
+        60
+      ],
+      "name": "The forms of the seventy-two names, 64–72",
+      "status": "published",
+      "start": "וציורו כור״ו י״ם ב׳ ב׳ קדושות (line 1 of scan p. 60, beside the margin name מחי, the sixty-fourth name)",
+      "end": "וצדקתך אלהים עד מרום ומשפטיך תהום רבה: (line 31 of scan p. 60, the end of the entry on מום, the seventy-second name, and of the list)",
+      "file": "raziel-323.json",
+      "title": "The forms of the seventy-two names, 64–72"
+    },
+    {
+      "id": "raziel-324",
+      "seq": 324,
+      "scanPages": [
+        60,
+        61
+      ],
+      "name": "The tradition of the names and the twenty-two letters",
+      "status": "published",
+      "start": "כבר נשלם פירוש חבור וציור מספר חשבון (line 32 of scan p. 60, fol. 30b, the large marginal word כבר after the list of the seventy-two names)",
+      "end": "ברוך ה׳ לעולם אמן ואמן: (line 22 of scan p. 61, fol. 31a, just above the centred heading הפעולות)",
+      "file": "raziel-324.json",
+      "title": "The tradition of the names and the twenty-two letters"
+    },
+    {
+      "id": "raziel-325",
+      "seq": 325,
+      "scanPages": [
+        61
+      ],
+      "name": "The workings: the charge to the wise son",
+      "status": "published",
+      "start": "the centred heading הפעולות (line 23 of scan p. 61, fol. 31a), then אבא בגבורות ה׳ אלהים (the large marginal word אבא)",
+      "end": "וכי יפול הנופל מי יקימנו: (line 42, the last line of scan p. 61; the catchword ועתה follows)",
+      "file": "raziel-325.json",
+      "title": "The workings: the charge to the wise son"
+    },
+    {
+      "id": "raziel-326",
+      "seq": 326,
+      "scanPages": [
+        62
+      ],
+      "name": null,
+      "status": "claimed",
+      "start": "top of scan p. 62 (fol. 31b): the large marginal word ועתה (ועתה שמע אלי בני החכם...), the rest of the charge to the wise son, then the heading הפעולה הראשונה",
+      "end": null,
+      "claimedAt": "2026-12-18T06:45:13Z"
+    },
+    {
+      "id": "raziel-intro",
+      "seq": -1,
+      "scanPages": [
+        2,
+        3
+      ],
+      "name": "The printer's preface (הקדמה דבעל המגיה)",
+      "status": "todo",
+      "start": "top of scan p. 2",
+      "end": "end of scan p. 3",
+      "last": true
+    }
+  ]
 }

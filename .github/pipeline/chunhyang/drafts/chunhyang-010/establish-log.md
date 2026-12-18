@@ -42,3 +42,11 @@ Speaker attribution in paras 2–3 is uncertain (who says 글시 듯계 / 베면
 ## For the orchestrator
 - Name for parts.json: "Mok's verdict on the writing; Mongnyong goes by night to Chunhyang's house" (not written there).
 - Join with 011: it should start at 잇듸 (잇ᄯᆡ?) 도련임 on 0021-L col 1.
+
+## Corrections from the review image check (pass 1)
+Against the page images (zoomed crops): 0019-L col 5 웃갓고→옷갓고 (ㅗ clear; initial ㅇ/ㅅ unsure); 0019-L col 5–6 부족하 | 면 발길노
+(col 6 starts 면, not 몃) → 부족하면 발길노; 0020-R col 5 하엿{싸}오나→하여{싸}오나 (no ㅅ under 여), 글러다고→글란다고 (ㅏ);
+0020-R col 7–8 노와 | 소조곰 → 노와소 조곰 (col 8 starts 소, no ㄴ); col 10 춘향의 집→춘향으 집; col 11 상방의→상방으;
+0020-L col 8 침셕의→침셕으; col 10 살작→살ᄶᅡᆨ; col 11 삼작→삼ᄶᅡᆨ (ㅅ clear); col 13 부그럼→북그럼; 0021-R col 4 얼겁결으→언겁결으;
+col 5 불너 무라 뉘가 → 불너 뭇ᄂᆞᆫ 마리 뉘가 (two syllables had been dropped); col 9 일캇더니→일칼더니; col 12 모양이 단졍하고 →
+모양이며 단졍하고 (a small 며 squeezed in). Re-pinned.

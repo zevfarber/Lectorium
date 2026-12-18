@@ -21,7 +21,7 @@
 | dhammapada-015 | Happiness | Dhp 197–208 | published |
 | dhammapada-016 | The Dear | Dhp 209–220 | published |
 | dhammapada-017 | Anger | Dhp 221–234 | published |
-| dhammapada-018 | Stains | Dhp 235–255 | todo |
+| dhammapada-018 | Stains | Dhp 235–255 | established |
 | dhammapada-019 | The Just | Dhp 256–272 | todo |
 | dhammapada-020 | The Path | Dhp 273–289 | todo |
 | dhammapada-021 | Miscellany | Dhp 290–305 | todo |

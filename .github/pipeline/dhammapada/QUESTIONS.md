@@ -80,3 +80,6 @@ story) from two manuscripts. Decided meanwhile: 1855 stands; the drafter constru
 
 ## 2026-12-18 · dhammapada-017 (draft) — vv. 229/230 and v. 227
 vv. 229–230 are one sentence (Yañ ce … ko taṃ ninditum arahati?) printed across two verses, v. 230 opening with a small n. Decided meanwhile: two units as printed; v. 229 l/i end on a comma, v. 230 i begins "like a coin of Jambu-river gold", and both notes explain the run-on. v. 227 atulaṃ construed as printed ("beyond compare"), 1900's vocative Atula and the commentary's story reported in the note. Zev: keep?
+
+## 2026-12-18 · dhammapada-018 (draft) — "stain" vs 017's "impurities"
+018 sets mala = "stain" (the chapter "Stains", nimmala "without stain"), but the published 017 colophon note calls the next chapter "the chapter of impurities". Decided meanwhile: 018 uses "stain" throughout; 017 left as published (a run does not reopen a published part unasked). Zev: align 017's note to "Stains"?

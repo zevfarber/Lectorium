@@ -4,19 +4,19 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 384 | 22019 | 22019 | 93 | 384 | 313 |
-| Ancient Greek | no-audio, phoneme | 692 | 16389 | 0 | 0 | 0 | 0 |
+| Arabic | listened | 385 | 22059 | 22059 | 93 | 385 | 314 |
+| Ancient Greek | no-audio, phoneme | 692 | 17016 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
-| Hebrew | listened | 332 | 2378 | 2378 | 271 | 332 | 208 |
+| Hebrew | listened | 334 | 2446 | 2446 | 276 | 334 | 208 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
-| Korean | listened | 10 | 458 | 458 | 26 | 10 | 1 |
+| Korean | listened | 11 | 502 | 502 | 28 | 11 | 1 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
 | Old Persian | no-listener | 23 | 246 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |

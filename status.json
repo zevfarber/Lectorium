@@ -182,7 +182,7 @@
 },
 "Ancient Greek": {
 "texts": 692,
-"clips": 16389,
+"clips": 17016,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 384,
-"clips": 22019,
-"checked": 22019,
+"texts": 385,
+"clips": 22059,
+"checked": 22059,
 "flagged": 93,
-"texts_done": 384,
-"texts_clean": 313,
+"texts_done": 385,
+"texts_clean": 314,
 "groups": [
 "listened"
 ]
@@ -237,11 +237,11 @@
 ]
 },
 "Hebrew": {
-"texts": 332,
-"clips": 2378,
-"checked": 2378,
-"flagged": 271,
-"texts_done": 332,
+"texts": 334,
+"clips": 2446,
+"checked": 2446,
+"flagged": 276,
+"texts_done": 334,
 "texts_clean": 208,
 "groups": [
 "listened"
@@ -281,11 +281,11 @@
 ]
 },
 "Korean": {
-"texts": 10,
-"clips": 458,
-"checked": 458,
-"flagged": 26,
-"texts_done": 10,
+"texts": 11,
+"clips": 502,
+"checked": 502,
+"flagged": 28,
+"texts_done": 11,
 "texts_clean": 1,
 "groups": [
 "listened"
@@ -11910,62 +11910,62 @@
 {
 "id": "iliad-141",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 55,
+"group": "phoneme"
 },
 {
 "id": "iliad-142",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 60,
+"group": "phoneme"
 },
 {
 "id": "iliad-143",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 55,
+"group": "phoneme"
 },
 {
 "id": "iliad-144",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 70,
+"group": "phoneme"
 },
 {
 "id": "iliad-145",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 65,
+"group": "phoneme"
 },
 {
 "id": "iliad-146",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 49,
+"group": "phoneme"
 },
 {
 "id": "iliad-147",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 57,
+"group": "phoneme"
 },
 {
 "id": "iliad-148",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 65,
+"group": "phoneme"
 },
 {
 "id": "iliad-149",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 92,
+"group": "phoneme"
 },
 {
 "id": "iliad-150",
 "language": "Ancient Greek",
-"clips": 0,
-"group": "no-audio"
+"clips": 59,
+"group": "phoneme"
 },
 {
 "id": "iliad-151",
@@ -17656,6 +17656,18 @@
 "done": true
 },
 {
+"id": "nights-384",
+"language": "Arabic",
+"clips": 40,
+"group": "listened",
+"checked": 40,
+"flagged": 0,
+"broken": 0,
+"worst": 0.071,
+"mean": 0.013,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -21724,6 +21736,30 @@
 "done": true
 },
 {
+"id": "raziel-326",
+"language": "Hebrew",
+"clips": 47,
+"group": "listened",
+"checked": 47,
+"flagged": 4,
+"broken": 0,
+"worst": 0.188,
+"mean": 0.048,
+"done": true
+},
+{
+"id": "raziel-327",
+"language": "Hebrew",
+"clips": 21,
+"group": "listened",
+"checked": 21,
+"flagged": 1,
+"broken": 0,
+"worst": 0.192,
+"mean": 0.042,
+"done": true
+},
+{
 "id": "popol-vuh-001",
 "language": "Classical K'iche'",
 "clips": 0,
@@ -22327,6 +22363,18 @@
 "broken": 0,
 "worst": 0.222,
 "mean": 0.051,
+"done": true
+},
+{
+"id": "chunhyang-011",
+"language": "Korean",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 2,
+"broken": 0,
+"worst": 0.167,
+"mean": 0.042,
 "done": true
 },
 {

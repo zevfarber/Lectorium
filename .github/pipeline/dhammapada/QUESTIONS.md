@@ -77,3 +77,6 @@ uncertain (1900 phuṭo). Zev: keep as two sentences?
 ## 2026-12-17 · dhammapada-017 (establish) — v. 227 atulaṃ
 Fausbøll 1855 prints atulaṃ ("incomparable", with etaṃ); 1900 prints the vocative Atula (a name, after the commentary's
 story) from two manuscripts. Decided meanwhile: 1855 stands; the drafter construes atulaṃ and reports Atula in the note.
+
+## 2026-12-18 · dhammapada-017 (draft) — vv. 229/230 and v. 227
+vv. 229–230 are one sentence (Yañ ce … ko taṃ ninditum arahati?) printed across two verses, v. 230 opening with a small n. Decided meanwhile: two units as printed; v. 229 l/i end on a comma, v. 230 i begins "like a coin of Jambu-river gold", and both notes explain the run-on. v. 227 atulaṃ construed as printed ("beyond compare"), 1900's vocative Atula and the commentary's story reported in the note. Zev: keep?

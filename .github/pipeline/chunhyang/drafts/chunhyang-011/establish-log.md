@@ -31,3 +31,25 @@
 - 0022-R c13 / 0022-L c1: 어렵ᄯᅩ다 — the final consonant of 렵 could be ㄴ (련).
 - 0022-L c3: 먹건야 (or 먹건냐).
 - 0023-R c1: 벼련난듸 (= 벌여 놓았는데?); c9: 황졍경 일던 (일/의); c10: 올녀 (녀/여).
+
+## Review corrections (reviewer, pass 1, 2026-12-18)
+Every column of 0021-L, 0022-R, 0022-L, 0023-R and 0023-L col. 1 compared with crops at 2–6×. Seventeen readings changed:
+- 0021-L c2 · 무료이 → **무류이** · ㄹ over a bar with two legs (ㅠ). (The opening glyphs read 비회 고ᄃᆡ, with ㅇ drawn as a triangle and this cutter's 고 like ㅍ; the reading 배회 고대 is secure.)
+- 0022-R c1 · 츄이런 → **쥬어런** · ㅈ with no top tick; 어 and 런 both have the ㅓ stroke (cf. 슈심어 just above).
+- 0022-R c2 · 되졉 → **{대}졉** · ㄷ + ㅣ with a touch, no ㅗ: the edition's ᄃᆡ.
+- 0022-R c3 · ᄯᅥ〻마다 → **{때}〻마다** · ㅅ + ㄷ + ㅣ with the dot of ㆍ plain under the ㄷ (ᄯᅥ셔 in c2 has the ㅓ stroke instead).
+- 0022-R c4 · 놀녀마다 → **놀 {때}마다** · the same ᄯᆡ glyph, dot plain: 놀 때마다.
+- 0022-R c5 · 덕기 → **ᄯᅥᆨ기** · ㅅ + ㄷ + ㅓ + ㄱ.
+- 0022-R c7 · 덕 바리고 → **ᄯᅥᆨ 바리고** · same ᄯ.
+- 0022-R c7–8 · 다리 고정 겁〻 → **다리로 징겁〻** · 로 (ㄹ, not ㄱ) ends 다리; the next syllable is 징 (a small nub on the ㅣ might be ㅓ: 정 is possible).
+- 0022-R c11 · 졔을 → **져을** · one vertical with two ticks (ㅕ).
+- 0022-L c4 · 북그려우 → **북그러우** · one tick (ㅓ); 북그려이 in c1 does have ㅕ.
+- 0023-R c1 · 가세수리 → **긔세수리** · ㄱ with a flat stroke to the ㅣ, no ㅏ tick (ᄀᆡ possible).
+- 0023-R c1 · 벼련난듸 → **버려 난듸** · 버 (one tick) + 려 (two ticks, no final) + 난 + 듸.
+- 0023-R c1 · 보쳐 → **붓쳐** · ㅂ + ㅜ + ㅅ.
+- 0023-R c2 · 부쳐쓰되 → **붓쳐쓰되** · final ㅅ under 부.
+- 0023-R c8 · 상졔고가 → **상졔고거** · the tick is left of the ㅣ (ㅓ); 강 below has it on the right.
+- 0023-R c9 · 일던 → **의던** · ㅇ + ㅡ + ㅣ, no ㄹ.
+- 0023-R c10 · 올녀 → **올여** · triangle ㅇ.
+Looked at and kept: 방지 (ㅣ plain; a slip — c1 prints 방자); 지{내} (ㄴ + ㅣ with one touch); 엇더{하}오; 글헐 (헐 clear); 간공이의 (the final of 간 may be a cramped ㄹ); 일난초, 봉미장, ᄲᅵ여나고 (clear); 금엽 (final ㅂ or ㄴ); 소사난 듯 (듯 doubtful: no ㅅ visible); 반기하교 (교/고 hard to tell in this cutter); 어렵ᄯᅩ다 (ㅂ clear); 먹건야 (clear); 여간 (ㄱ, not ㅈ); 봉장; 셰간; 직여 (final ㄱ); 황학젼 (학's final is a flat stroke); 0023-L c1 라.
+`r3.py pin` and `r3.py packet` rerun: 247 novel / 81 known forms.

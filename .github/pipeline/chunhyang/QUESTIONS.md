@@ -4,3 +4,6 @@
 - 006: 0011-L c11 "ᄂᆡ가 너 마를" — the reader may have swapped ᄂᆡ / 너 (sense 네가 내 말을); 0012-L c3 "방자 이만의" may be "방자이 면의". Notes in the units say so.
 - 006: ᄐᆡ written where the print shows 티 with no dot (월ᄐᆡ화용, ᄐᆡ도) — beyond notes.md's hidden-dot rule (the dot is absent, not hidden). Decided meanwhile: kept, the note states the print. Rule it in notes.md if it recurs.
 - 007 (drafted, push session): {새}빗 뒤에 may be 새 비 뒤에 (two words); 0014-R c9 무어시며 may be 무어시면.
+
+## 2026-12-18 — chunhyang-011 (published)
+- Phrases on 0022-R / 0023-R whose sense is still unexplained after the image check: 슈심어 쥬어런, 반들 ᄯᅥᆨ기, 금엽 상봉셔 (엽/연), 져을, 상졔고거 강졀조의, 자기. Decided meanwhile: printed as read, l/i hedge, notes say the sense is unclear. Re-read when convenient.

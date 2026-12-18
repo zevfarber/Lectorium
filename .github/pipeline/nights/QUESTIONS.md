@@ -3503,3 +3503,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, read by sense and noted: الآلاف (P1290L01; i follows the likelier ālāt, 'musicians'); طغرا (P1290L06, meaning uncertain); يجعل without wa-; verse يَكُوْنُ نَقِيُّ after ḥattā; المدامه with ه; حاضرفى pointed nominative; فوجد واجميع (print's split); run-together السعيدان, ابونواس/ابانواس, لاشك.
 - Shared glossary fix: الرَّاحَ said rāḥ was masculine; corrected to feminine (Lane; the verse here and the existing الرَّاحِ entry agree).
 - Nothing waits on the owner.
+
+## Night 383 (P1290L08–P1292L09, published 2026-12-18, unattended)
+- Library label: `Night 383 · Abū Nuwās and the Three Youths ends / The Man of Basra and His Slave-Girl / The Lover of the Banū ʿUdhra begins`; title/titleEn follow the tale that begins (حِكَايَةُ رَجُلٍ مِنْ بَنِي عُذْرَةَ / The Lover of the Banū ʿUdhra), as Nights 299 and 351 did. Headings P1291L01 and P1292L03 (ومما يحكى) are their own units with `h`. Nothing skipped (the Caliph's punishment of Abū Nuwās is humiliation, not sexual); no missing page.
+- Misprints corrected (emend.json): P1290L20 الي→اني, P1291L06 خالك→حالك, P1291L10 بخمسائة→بخمسمائة, P1291L11 الحارية→الجارية.
+- Kept as printed, read by sense and noted: طغرا (P1290L11, again; crupper ثفر the likeliest sense), مُقودا with printed ḍamma, رأه/ملأن, شفقتُ, كأبتهما, run-together اضرّبه/لاكنت/لايدركه/لاتزال/عبدالله, وألزم الوساد (form IV), the dawn formula's من الكلام (for the usual عن), and in verse التَّفَكُّرُ with ḍamma at a kasra rhyme, يَشَاءُ after an, سَلَامُ without tanwīn, هَنِيأً/شَيْأً.
+- ʿAbd Allāh ibn Maʿmar pointed accusative as the predicate of kāna (وكان اسمه …). Shared glossary: 47 existing entries extended with "Also (Night 383)" senses rather than overwritten; بِعْنِي's "1s indirect object" corrected to "1s object suffix, the one sold".
+- Nothing waits on the owner.

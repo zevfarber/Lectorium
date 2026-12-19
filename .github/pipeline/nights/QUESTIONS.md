@@ -3539,3 +3539,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emend (emend.json): P1298L09 verse فظرتني → نظرتني (wrong sort, ف for ن; the only reading that fits sense and metre; the printed vowels kept).
 - Doubtful, kept as printed and noted: verse غِزَالِ (ghizāli for ghazālin), تَرَكْتَكَ (read tarakatka, 'she left you'), عَنْكَ masculine in a line to a woman, عُجْبًا (ʿujban; ʿajaban possible), الرّدَا without vowel, masculine هَزَّ with rīḥ, اَلْغَاوُوْنَ with fatḥa on the article (Qurʾān 26:224–226 as printed); P1300L10 رأيت في رجلها كبرا وانت تغيب عندها وقت الحاجة is obscure and possibly corrupt: read as a jest on her large foot, candidates named in the note.
 - Night 387 is next. Nothing waits on the owner.
+
+## Night 387 (P1300L13–P1302L16, published 2026-12-19, unattended)
+- Library label: `Night 387 · Muṣʿab ibn al-Zubayr and ʿĀʾisha bint Ṭalḥa ends / Abū al-Aswad's Slave-Girl / Hārūn al-Rashīd and the Two Slave-Girls / Hārūn al-Rashīd and the Three Slave-Girls / The Miller and His Wife begins`; title/titleEn follow the tale that begins (حِكَايَةُ الطَّحَّانِ وَزَوْجَتِهِ / The Miller and His Wife). The anecdotes have no headings of their own beyond ومما يحكى / وبلغني / وحكي, so the run named them by content; change `part` here and in stories.json if the owner prefers.
+- Emends (7, emend.json): P1301L07 بالنهاو→بالنهار, يرالي→يراني; P1301L10 الاسودا شترى→الاسود اشترى (alif set on the wrong word); P1301L20 واحذته→واخذته; P1301L21 ين→بن; P1302L08 وسل→وسلم. (The transcription note above gives some of these under wrong line refs.)
+- Doubtful, kept as printed and noted: verse رَزَاحُ (radāḥ, 'heavy-hipped', named as candidate); verse مُوَاتاً printed with ḍamma (muwātan for mawātan).
+- Nothing waits on the owner. Night 388 is next.

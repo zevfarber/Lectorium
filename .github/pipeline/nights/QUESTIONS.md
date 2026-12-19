@@ -3545,3 +3545,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emends (7, emend.json): P1301L07 بالنهاو→بالنهار, يرالي→يراني; P1301L10 الاسودا شترى→الاسود اشترى (alif set on the wrong word); P1301L20 واحذته→واخذته; P1301L21 ين→بن; P1302L08 وسل→وسلم. (The transcription note above gives some of these under wrong line refs.)
 - Doubtful, kept as printed and noted: verse رَزَاحُ (radāḥ, 'heavy-hipped', named as candidate); verse مُوَاتاً printed with ḍamma (muwātan for mawātan).
 - Nothing waits on the owner. Night 388 is next.
+
+## PDF 1328–1335 (pp. 1306–1313, transcribed 2026-12-19, unattended)
+- Six of the sixteen first-round passes (P1 on 1328, 1330, 1332, 1333; P2 on 1329, 1334) read most lines from the bands instead of the 2x crops, despite step 2 of `prompts/correct.md`; each was rerun with an explicit "open every crop" instruction before the diff. Decided meanwhile: the run re-instructs and reruns such passes. If this keeps happening, add the "open every crop" sentence to `prompts/correct.md` itself.
+- P1309L10 "قول الشاعر" was dropped by the line detector (GATE flag); both passes and the adjudicator recovered it from band 2.
+- Join 1328→1329 (P1306L22/P1307L01) reads "ولم يركب حتى / لعصرها واعطاها" — printed as such, awkward (perhaps احضرها intended); no line missing. Left for the publishing run to note.
+- Kept as printed (misprints for the publishing run's emend list to consider): P1309L14 مند (for منذ), P1310L22 ذكو (for ذكر).
+- Nothing waits on the owner.

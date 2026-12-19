@@ -150,7 +150,7 @@ scan anomaly turns up later in the volume.
 | … | … | … | … | one archive per run |
 | end | ~933–938 (offset now −20; recheck near the end) | ~913–920 | | then create `DONE` |
 
-**Last PDF page done: 1327 (archive p. 1305 = vol. 2 p. 395). Archive pp. 1274–1275 and 1296–1297 (vol. 2 pp. 364–365, 386–387) are missing from the scan; pp. 360–363 are present (reading order corrected 2026-12-16, see QUESTIONS.md). Volume 1 complete (archive ends at printed p. 910, the colophon). Next: PDF 1328–1335 (archive pp. 1306–1313). 304 vol. 2 PDF pages left after 1327 (302 real), about 38 runs. Lines archived: 28528 (2026-12-18: 28356 + 172). calc.traineddata last
+**Last PDF page done: 1335 (archive p. 1313 = vol. 2 p. 403). Archive pp. 1274–1275 and 1296–1297 (vol. 2 pp. 364–365, 386–387) are missing from the scan; pp. 360–363 are present (reading order corrected 2026-12-16, see QUESTIONS.md). Volume 1 complete (archive ends at printed p. 910, the colophon). Next: PDF 1336–1343 (archive pp. 1314–1321). 296 vol. 2 PDF pages left after 1335 (294 real), about 37 runs. Lines archived: 28701 (2026-12-19: 28528 + 173). calc.traineddata last
 successfully retrained 2026-09-19/20 (still the committed model — the 2026-09-26 pp.119-126 retrain
 attempt regressed (CER 8.64%→10.40%, discarded); a second 2026-09-26 attempt, from 140 new
 verified line pairs (pp. 127-131, 133-134 prose only, verse/heading excluded; p. 132 excluded, its

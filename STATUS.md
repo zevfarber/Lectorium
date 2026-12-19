@@ -4,19 +4,19 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 389 | 22207 | 22207 | 93 | 389 | 318 |
+| Arabic | listened | 390 | 22261 | 22261 | 93 | 390 | 319 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
-| Hebrew | listened | 339 | 2661 | 2661 | 298 | 339 | 208 |
+| Hebrew | listened | 340 | 2693 | 2693 | 302 | 340 | 208 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
-| Korean | listened | 12 | 540 | 540 | 31 | 12 | 1 |
+| Korean | listened | 13 | 583 | 583 | 32 | 13 | 1 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
 | Old Persian | no-listener | 23 | 246 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |
@@ -32,7 +32,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
 | Middle Persian (Pahlavi) | no-audio | 29 | 0 | 0 | 0 | 0 | 0 |
-| Pali | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
+| Pali | no-audio | 19 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Middle Babylonian) | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
 | Hittite | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Standard Babylonian) | no-audio | 17 | 0 | 0 | 0 | 0 | 0 |

@@ -4,12 +4,12 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 388 | 22143 | 22143 | 93 | 388 | 317 |
+| Arabic | listened | 389 | 22207 | 22207 | 93 | 389 | 318 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
-| Hebrew | listened | 337 | 2554 | 2554 | 283 | 337 | 208 |
+| Hebrew | listened | 339 | 2661 | 2661 | 298 | 339 | 208 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |

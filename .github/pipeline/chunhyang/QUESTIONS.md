@@ -10,3 +10,6 @@
 
 ## 2026-12-19 — chunhyang-012 (published)
 - Phrases whose sense is still unexplained after the image check: 뒤사을 몰나 뒤을 늘너 (0024-L c6), 옥축지박이 (0025-R c4), 소문어려 (c8; 소박하려 expected but the print does not show it), 군역 노리 ᄲᅵ야진 (c10), {다}러하{하}고 and 사{다}이 (lone ᄃ). Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, l/i hedge, notes say so. Re-read when convenient.
+
+## 2026-12-19 — chunhyang-013 (established)
+- The feast catalogue (0026-R c1–c13, 0026-L c1–c5) has many dish and vessel names read with low confidence (see establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–012.

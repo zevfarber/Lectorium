@@ -15,7 +15,7 @@
 | chunhyang-010 | Mok's verdict on the writing; Mongnyong goes by night to Chunhyang's house | scan 0019-L to 0021-R | published |
 | chunhyang-011 | Chunhyang's mother leads the young master to Chunhyang's rooms | scan 0021-L to 0023-R | published |
 | chunhyang-012 | Chunhyang's mother tells the young master who Chunhyang is | scan 0023-L to 0025-R | published |
-| chunhyang-013 |  | scan 0025-L to 0027-R | todo |
+| chunhyang-013 |  | scan 0025-L to 0027-R | established |
 | chunhyang-014 |  | scan 0027-L to 0029-R | todo |
 | chunhyang-015 |  | scan 0029-L to 0031-R | todo |
 | chunhyang-016 |  | scan 0031-L to 0033-R | todo |

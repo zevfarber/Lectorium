@@ -23,7 +23,7 @@
 | dhammapada-017 | Anger | Dhp 221–234 | published |
 | dhammapada-018 | Stains | Dhp 235–255 | published |
 | dhammapada-019 | The Just | Dhp 256–272 | published |
-| dhammapada-020 | The Path | Dhp 273–289 | todo |
+| dhammapada-020 | The Path | Dhp 273–289 | established |
 | dhammapada-021 | Miscellany | Dhp 290–305 | todo |
 | dhammapada-022 | Hell | Dhp 306–319 | todo |
 | dhammapada-023 | The Elephant | Dhp 320–333 | todo |

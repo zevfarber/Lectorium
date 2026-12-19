@@ -3552,3 +3552,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Join 1328→1329 (P1306L22/P1307L01) reads "ولم يركب حتى / لعصرها واعطاها" — printed as such, awkward (perhaps احضرها intended); no line missing. Left for the publishing run to note.
 - Kept as printed (misprints for the publishing run's emend list to consider): P1309L14 مند (for منذ), P1310L22 ذكو (for ذكر).
 - Nothing waits on the owner.
+
+## Night 389 (P1305L12–P1308L05, published 2026-12-19, unattended)
+- Library label: `Night 389 · Hārūn al-Rashīd, Zubayda and the Bat ends / Al-Ḥākim bi-Amr Allāh and the Generous Merchant / Kisrā Anūshirwān and the Village Girl begins`; title/titleEn follow the tale that begins (حِكَايَةُ كِسْرَى أَنُوشِرْوَانَ وَالصَّبِيَّةِ / Kisrā Anūshirwān and the Village Girl). The anecdotes have no headings beyond ومما يحكى, so the run named them by content; change `part` here and in stories.json if the owner prefers.
+- Emends (5, emend.json): P1306L13 إرسلت→ارسلت (hamza below); P1306L19 الحمد الله→الحمد لله; P1306L20 وعسكرة→وعسكره; P1307L13 and P1307L14 كدرة→كدره.
+- Doubtful, kept as printed and noted: P1306L22–P1307L01 ولم يركب حتى لعصرها (read li-ʿaṣrihā; احضرها named as the likely intended word); P1308L03 ليخرج (read passive li-yukhraja; لتخرج named); P1308L04 فاستعجبها (فاستعجلها named); printed marks kept: الملكِ (kasra on a subject), وِشربها (kasra on the wāw), شيءُ after لأيّ, ناشىٌ.
+- Glossary: the existing key الْفُرْجَةِ glossed only 'outing'; the sense 'gap (in the ceiling)' for Nights 388–389 was appended. زبدية vocalised zubdiyya to match the shared glossary.
+- Nothing waits on the owner. Night 390 is next.

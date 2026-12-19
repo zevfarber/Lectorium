@@ -33,3 +33,30 @@ Columns: 13 per page.
   c12 귀히〻, 월노의 (원 / 월); c13 쳔말 년 (쳔만 expected).
 - 0027-L c3 기션 후.
 This part was read faster than 010–012 (two-column crops, few glyphs at high zoom); expect corrections at review.
+
+## Review corrections (review pass 1, 2026-12-19)
+Every column 0025-L c1 – 0027-L c4 compared with the images (three or four columns by half a page at 1.1×, 0025-L again two
+columns by half a page at 1.5–1.6×; every doubtful glyph at 3–8×). This cutter's ㅇ is a small triangle, often open at the
+apex, and its ㆍ a triangular dot. Corrections (column · old → new · why):
+- 0025-L c6–7 · 엄에마수 → 엄에 마소 · the first glyph of c7 has the short stroke above the long one (ㅗ), not below it (ㅜ);
+  마소 ‘do not’ is a word of its own, as 염녀 말고 before it.
+- 0025-L c7 · 듸졉부면 난 → {대}장부 먹난 · triangular dot under ᄃ (ᄃᆡ, the edition's 대); the second glyph is ㅈ + ㅏ with a
+  triangular ㅇ below (장), not 졉; the fourth has a hooked final ㄱ (먹), not ㄴ. = 대장부 먹는 (마음).
+- 0025-L c7 · {행}실이 슬손가 → {행}실 잇슬손가 · a separate ㅅ under 이, before the ㅅ of 슬.
+- 0025-L c12 · 졀기 → 져기 · no ㄹ under 져 (ㅈ + ㅕ, then 기); 산쥬 → 산주 · ㅜ with one leg, the same glyph as 주반 in c11.
+- 0026-L c1 · 알한가 → 알안자 · second glyph ㅇ (no cap stroke), third ㅈ with its leg, the same glyphs as 알안자 in c2.
+- 0026-L c5 · 둥실 → 덩실 · ㄷ + ㅓ (tick to the left of the stem), ㅇ below.
+- 0026-L c7 · 그야 외하는 → 금야외 하는 · a small ㅁ box under 그 (금야 今夜 ‘tonight’); 외 = -의/-에.
+- 0026-L c8 · 엿자오듸 → 엿자오{대} · the dot under ᄃ is plain at 8×.
+- 0027-R c1 · 앙모 ᄯᅩ록 → 아모ᄯᅩ록 · no ㅇ under 아; = 아무쪼록, one word.
+- 0027-R c2 · 김삭모 → 김사모 · no final under 사.
+- 0027-R c13 · 쳔말 년 → 쳔말 연 · initial ㅇ (triangle), not ㄴ.
+- 0027-L c1 · 번셩하야 → 번셩{하}야 · no ㅏ stroke on ㅎ, dot below.
+- 0027-L c4 · 연분이졔 → 연분이계 · ㄱ with no right leg (ㅈ in this cut has one).
+Checked and kept: 분으난 달을 망졍; 에길더니; 엄 (c6; 염 possible: the lower stroke of ㅇ runs into the stem); 슬손가 → see above;
+션이 몽조가; 상단아 주반; 투효; 표음식; 가리졈; 염 풀〻 (0026-R c1); 염포도 동나는; 소려 노코; {생}치다리 (the small mark is kept as 치);
+분안기; 셕유 긴 자쥰시; 쳥슐이롤 칫슈; 틔졀 (clear: ㅌ + ㅡ + ㅣ, 졀); 목진; 쳔은 알안자; 가잘쎄고; 살임쳐사; 박문쥬; 닝슈 쏠난;
+불한불열; 셕듯 ×2; 금슬우지 (crowded but the expected glyphs); 젹기 사랑의; 쥭마고우 (쥭 clear); 길기실; {배}화 (dot plain); 나셜셕
+기미라; 심써 갈쳐; 기구녁 (녁 clear); 드러셔라 (the ㅓ tick merges with ㄹ); 여형 (clear); 귀히〻; 월노 (ㄹ cramped, 원 not excluded);
+죄암〻〻 달강〻〻; 기션 후.
+Re-pinned: 19f025d48b95; packet rerun: 296 novel / 77 known forms.

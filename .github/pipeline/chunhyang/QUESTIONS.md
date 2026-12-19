@@ -13,3 +13,7 @@
 
 ## 2026-12-19 — chunhyang-013 (established)
 - The feast catalogue (0026-R c1–c13, 0026-L c1–c5) has many dish and vessel names read with low confidence (see establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–012.
+
+## 2026-12-19 — chunhyang-013 (published)
+- Feast catalogue and closing toast: readings clear in the print whose sense is still unexplained — 투효, 산주, 표음식, 쳥슐이롤, 알안자 (wine kettle?), 가잘쎄고, 쏠난, 셕듯/셕여, 나셜셕 기미라, 김사모, 삼무리라, 기션 후. Glyphs still slightly doubtful: 0025-L c6 엄 (염?), c7 {대}장부 (장), c12 져기; 0026-L c9 금슬우지; 0027-R c9 드러셔라, c12 월노; 0027-L c4 연분이계 (ㄱ/ㅈ). Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
+- 상단 / 향단: 004, 005 and 013 give 향단 (the glossary's modern form); the published 010 alone keeps 상단 (Sangdana). Not changed (outside this firing's part); for Zev to rule.

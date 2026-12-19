@@ -3559,3 +3559,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: P1306L22–P1307L01 ولم يركب حتى لعصرها (read li-ʿaṣrihā; احضرها named as the likely intended word); P1308L03 ليخرج (read passive li-yukhraja; لتخرج named); P1308L04 فاستعجبها (فاستعجلها named); printed marks kept: الملكِ (kasra on a subject), وِشربها (kasra on the wāw), شيءُ after لأيّ, ناشىٌ.
 - Glossary: the existing key الْفُرْجَةِ glossed only 'outing'; the sense 'gap (in the ceiling)' for Nights 388–389 was appended. زبدية vocalised zubdiyya to match the shared glossary.
 - Nothing waits on the owner. Night 390 is next.
+
+## Night 390 (P1308L06–P1309L18, published 2026-12-19, unattended)
+- Library label: `Night 390 · Kisrā Anūshirwān and the Village Girl ends / The Water-Carrier and the Goldsmith's Wife begins`; title/titleEn follow the tale that begins (حِكَايَةُ السَّقَّاءِ وَزَوْجَةِ الصَّائِغِ / The Water-Carrier and the Goldsmith's Wife). The anecdote has no heading beyond ومما يحكى, so the run named it by content; change `part` here and in stories.json if the owner prefers.
+- Emend (emend.json): P1309L14 مند→منذ.
+- Doubtful, kept as printed and noted: الموفيه (hā for tāʾ marbūṭa); اعوادِ with a single printed kasra; ما كان اضمر لهم عليه (loose construction); verse تَضْرِمُ and tanwīn on the diptotes سَوَاعِدٍ, اَسَاوِرٍ (metre). Unit 2's note observes that the print's استعجل here supports reading Night 389's فاستعجبها as a slip for فاستعجلها; Night 389's note already names that candidate, so it was not changed.
+- Nothing waits on the owner. Night 391 is next.

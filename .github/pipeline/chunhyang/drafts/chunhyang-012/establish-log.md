@@ -49,3 +49,24 @@ quadrant and column crops at 2–6×. Columns: 13 per page on all four pages.
 - 0025-R c10 고은 (ㅍ-like: 고 or 표); 군역 노리 ᄲᅵ야진 듯 (sense unclear).
 - 0025-R c12 니경이 말과: 이 and the ㅁ of 말 are under an ink blot; two syllables' height between 경 and 과.
 - 0025-R c13 디우 (ink over 우; sense 더욱); 고난두 번; 염녀 (녀 drawn box-like).
+
+## Review corrections (reviewer, pass 1, 2026-12-19)
+Every column of 0023-L (from ᄯᅩ 한 곳), 0024-R, 0024-L, 0025-R and 0025-L c1 compared word for word with the text, in crops of
+two to four columns by half a page at 1.1–1.4×, and each doubtful glyph again at 3–9×. Corrected where the print is clear:
+- ㆎ with its dot plain under ㄴ / ㅁ, written as the edition's regular spelling (as {내} in parts 006–009; known forms ᄂᆡ, 자ᄂᆡ):
+  0023-L 보니기로 → **보{내}기로**; 0024-R c2 자니 ᄯᅡᆯ, 자니의 → **자{내} ᄯᅡᆯ, 자{내}의**; 0024-R 보니들 → **보{내}들**;
+  0024-L c1 니 ᄯᅡᆯ리라, c11 ᄯᅩ 니 말, c12 니 ᄯᅡᆯ 심곡; 0025-R c3, c5, c9, c11 니 ᄯᅡᆯ; c12 니경이 → **{내}** each (nine places);
+  0024-L c3 느져 가미 → **가{매}** (cf. the plain 미 of 미혼젼, 미장젼).
+- 0024-L c1 · 만사름 → **만사를** · Z-shaped ㄹ, as in 를 elsewhere on the page.
+- 0024-L c6 · 뒹을 → **뒤을** · one ㅇ only, under the ㅟ; no final.
+- 0024-L c7 · 기가 미커 → **기가 {매}켜** · dot under the ㅁ; ㅋ + ㅕ (two ticks).
+- 0025-R c8 · 그셕 → **금셕** · a small ㅁ under the ㅡ; · 소문이려 → **소문어려** · the ㅇ carries the ㅓ tick (몰이 above has none).
+- 0025-R c12 · 갓텃진듸 → **갓털진듸** · final ㄹ (Z-shaped), not ㅅ.
+- 0025-R c13 · 디우 → **더옥** · ㅓ tick plain; ㅇ + ㅗ, the ㄱ partly under the blot. · 고난두 번 → **그난 두 번** · one descender
+  under the ㅡ (this cutter's 고 has two, as in 고은, 고으를); 두 a separate word.
+Looked at and kept: 바리보리; 추동강; 연역키 (ㄴ final clear); 쳔상우의 (쳔 and 상 clear); 방가위지; ᄯᅳ손; 용임; 보리 왓건이와; 보후로 (clear);
+{맷}고자 (dot plain); 잠실 (실 clear); 말시고; 놀시다 (ㄹ clear); 뒤사을; 늘너; {다}러하{하}고, 사{다}이, 답{다}하야 (lone ᄃ, no vowel stroke
+visible in any of the three); 알계 (ㄱ: the second stroke runs down-left, not ㅈ's right leg); 옥축지박이; 고으를 회칙; 몰이 (plain 이); 문치 (no
+dot under the ㅊ); 고은 (this cutter's 고); 군역 노리 ᄲᅵ야진 (clear); 경이 말 under the blot (ㅇ and the ㅏ of 말 visible); 0025-L c1 소. 0024-L c6
+하니 has a mark under its ㄴ like the dot of ᄂᆡ, but 하니 is wanted and the plain 니 of 가라치니 shows the cut varies; kept.
+`r3.py pin` → PINNED 59e069f82096; `r3.py packet` rerun: 214 novel / 88 known forms.

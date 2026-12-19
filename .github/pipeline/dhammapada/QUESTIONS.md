@@ -83,3 +83,6 @@ vv. 229–230 are one sentence (Yañ ce … ko taṃ ninditum arahati?) printed 
 
 ## 2026-12-18 · dhammapada-018 (draft) — "stain" vs 017's "impurities"
 018 sets mala = "stain" (the chapter "Stains", nimmala "without stain"), but the published 017 colophon note calls the next chapter "the chapter of impurities". Decided meanwhile: 018 uses "stain" throughout; 017 left as published (a run does not reopen a published part unasked). Zev: align 017's note to "Stains"?
+
+## 2026-12-19 · dhammapada-019 (draft) — v. 272 vissāsam āpādi
+Fausbøll 1855 spaces the letters as vissāsam āpādi ("you have come to trust"), with no prohibitive mā; 1900 prints vissāsa mâpādi (mā āpādi, "do not come to trust"). The letters are the same either way. Decided meanwhile: t keeps the 1855 spacing; l and i follow the mā reading ("monk, do not settle into trust while you have not reached the ending of the taints"), as v. 40 read nagar-ūpamaṃ against the print; the note gives both. Also: dhammaṭṭha is "just" in i for vv. 256–257 (a court scene) while l keeps the house "standing in the teaching"; vissaṃ (266) read as Skt viśva "whole", uncertain. Zev: keep?

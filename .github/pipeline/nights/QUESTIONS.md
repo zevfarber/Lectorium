@@ -3578,3 +3578,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Agreed by both passes but doubtful on the image (not disputed, so not adjudicated): P1315L13 وتجدت (sense unclear; perhaps a misprint), P1315L21 last word تفعل (could be تقعد: "a fish cannot stay alive so long"); P1316L02 opens "فا فاض" (a doubled-looking فا, kept as printed); P1318L04 بلاقعر, P1318L12 ساقع (ق/ت hard to tell in this type); P1321L15 لاقضين (ق/ت).
 - Night labels on their own centred lines marked h, as in the previous batches; P1314L09 and P1319L05 print الثلثمائة without the dagger alif (both passes agree).
 - No line missing; the detector's GATE flags on pp. 1338, 1339, 1343 were merged crops. Nothing waits on the owner.
+
+## Night 392 (P1312L09–P1314L08, published 2026-12-20, unattended)
+- Library label: `Night 392 · Yaḥyā ibn Khālid and the Needy Man ends / Jaʿfar ibn Mūsā al-Hādī and the Lute-Girl / Saʿīd ibn Sālim al-Bāhilī and the Barmakids begins`; title/titleEn follow the tale that begins (حِكَايَةُ سَعِيدِ بْنِ سَالِمٍ الْبَاهِلِيِّ مَعَ الْبَرَامِكَةِ / Saʿīd ibn Sālim al-Bāhilī and the Barmakids). The anecdotes have no headings beyond ومما يحكى, so the run named them by content; change `part` here and in stories.json if the owner prefers.
+- Emend (emend.json): P1312L11 لوا→لو.
+- Doubtful, kept as printed and noted: verse P1312L15 الَّذِي (likely النَّدَى, 'Generosity', but verse stays as printed); P1313L07 يكثر (read passive yukthara; يكثروا named); P1314L01 احتاطت ببابي (Lane: = أحاط); حيلي (ḥiyalī, ḥīlī named); ة for ه in دهرة, حضورة and ه for ة in الباهره, متعسره (edition's habits).
+- Nothing waits on the owner. Night 393 is next.

@@ -237,11 +237,11 @@
 ]
 },
 "Hebrew": {
-"texts": 342,
-"clips": 2735,
-"checked": 2735,
-"flagged": 306,
-"texts_done": 342,
+"texts": 344,
+"clips": 2792,
+"checked": 2792,
+"flagged": 315,
+"texts_done": 344,
 "texts_clean": 209,
 "groups": [
 "listened"
@@ -281,11 +281,11 @@
 ]
 },
 "Korean": {
-"texts": 13,
-"clips": 583,
-"checked": 583,
-"flagged": 32,
-"texts_done": 13,
+"texts": 14,
+"clips": 629,
+"checked": 629,
+"flagged": 36,
+"texts_done": 14,
 "texts_clean": 1,
 "groups": [
 "listened"
@@ -21940,6 +21940,30 @@
 "done": true
 },
 {
+"id": "raziel-336",
+"language": "Hebrew",
+"clips": 24,
+"group": "listened",
+"checked": 24,
+"flagged": 7,
+"broken": 0,
+"worst": 0.229,
+"mean": 0.09,
+"done": true
+},
+{
+"id": "raziel-337",
+"language": "Hebrew",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 2,
+"broken": 0,
+"worst": 0.261,
+"mean": 0.057,
+"done": true
+},
+{
 "id": "popol-vuh-001",
 "language": "Classical K'iche'",
 "clips": 0,
@@ -22579,6 +22603,18 @@
 "broken": 0,
 "worst": 0.24,
 "mean": 0.054,
+"done": true
+},
+{
+"id": "chunhyang-014",
+"language": "Korean",
+"clips": 46,
+"group": "listened",
+"checked": 46,
+"flagged": 4,
+"broken": 0,
+"worst": 0.183,
+"mean": 0.047,
 "done": true
 },
 {

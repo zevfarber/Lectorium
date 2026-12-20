@@ -9,14 +9,14 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
-| Hebrew | listened | 342 | 2735 | 2735 | 306 | 342 | 209 |
+| Hebrew | listened | 344 | 2792 | 2792 | 315 | 344 | 209 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
-| Korean | listened | 13 | 583 | 583 | 32 | 13 | 1 |
+| Korean | listened | 14 | 629 | 629 | 36 | 14 | 1 |
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
 | Old Persian | no-listener | 23 | 246 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |

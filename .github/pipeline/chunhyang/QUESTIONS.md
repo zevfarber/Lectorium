@@ -22,3 +22,7 @@
 - The establish firing skipped a whole column (0028-R c9, eye-skip between two line-final 츈향); the reviewer restored it. Earlier parts may hide the same slip: worth a column count against the images when convenient.
 - Readings clear in the print whose sense is still unexplained: 사슐인이, 영갑, 교절하야, 보젼/보견을, 경이, 자양을, 예구부시, 퐁포하게, 셕 놋틴이, 쳠음아릴, 골 십닐 졔, 진경 한무. 도련임 거동을 보라 하고: taken as 보랴 (he wants to look), the narrator's "look!" given in the note. Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
 - 이리 (일이 / 이리) gets one word clip per printed form, so the clip for 'this way' says 일이. Build limitation; for Zev if it matters.
+
+## 2026-12-20 — chunhyang-015 (established)
+- A glyph that looks like 셔 stands four times where the sense needs ᄯ- (떠 노는, 떠날, 떠 놀거든, 때마다). Decided meanwhile: written ᄯᅥ / {때} (the ㄷ of ᄯ cut as two ticks); the reviewer checks each on the image. If the print really has 셔, the text and mt can be changed back.
+- The death-song catalogue has many phrases whose reading or sense is unsure (establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–014.

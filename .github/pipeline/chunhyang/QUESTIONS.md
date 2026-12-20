@@ -17,3 +17,8 @@
 ## 2026-12-19 — chunhyang-013 (published)
 - Feast catalogue and closing toast: readings clear in the print whose sense is still unexplained — 투효, 산주, 표음식, 쳥슐이롤, 알안자 (wine kettle?), 가잘쎄고, 쏠난, 셕듯/셕여, 나셜셕 기미라, 김사모, 삼무리라, 기션 후. Glyphs still slightly doubtful: 0025-L c6 엄 (염?), c7 {대}장부 (장), c12 져기; 0026-L c9 금슬우지; 0027-R c9 드러셔라, c12 월노; 0027-L c4 연분이계 (ㄱ/ㅈ). Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
 - 상단 / 향단: 004, 005 and 013 give 향단 (the glossary's modern form); the published 010 alone keeps 상단 (Sangdana). Not changed (outside this firing's part); for Zev to rule.
+
+## 2026-12-20 — chunhyang-014 (published)
+- The establish firing skipped a whole column (0028-R c9, eye-skip between two line-final 츈향); the reviewer restored it. Earlier parts may hide the same slip: worth a column count against the images when convenient.
+- Readings clear in the print whose sense is still unexplained: 사슐인이, 영갑, 교절하야, 보젼/보견을, 경이, 자양을, 예구부시, 퐁포하게, 셕 놋틴이, 쳠음아릴, 골 십닐 졔, 진경 한무. 도련임 거동을 보라 하고: taken as 보랴 (he wants to look), the narrator's "look!" given in the note. Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
+- 이리 (일이 / 이리) gets one word clip per printed form, so the clip for 'this way' says 일이. Build limitation; for Zev if it matters.

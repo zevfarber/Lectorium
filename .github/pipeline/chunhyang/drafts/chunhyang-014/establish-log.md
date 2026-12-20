@@ -35,3 +35,32 @@ four columns by half a page at 1.3–1.4×, doubtful glyphs at 2–4×. Columns:
 - 0028-L c2 옷슨 ᄭᅳᆯ녀 (ᄭ / ᄊ); c3 ᄭᅧ여, 눌으며 (one glyph 눌, not 누르); c4 지〻기; c5 덩니, 더할소나 (나, not 냐);
   c8 누어 쳐고리 (ㅊ / ㅈ); c9 녑 (= 옆?); c10 누워; c11 골 십닐 졔 (sense and division unclear); c12 쳥그릉 졍〻.
 - 0029-R c4 사랑가〻 되야구나; c8 완월 (완 / 원), 진경 한무; c9 월렴 간의; c13 얼기고.
+
+## Review corrections (review pass 1, 2026-12-20)
+Every column 0027-L c4 – 0029-L c1 compared with the images (three or four columns by half a page at 1.2–1.5×; every listed
+unsure reading and every other doubtful glyph at 3–5×). In this cut ㆍ is a short slanted dash set low, under-left of the
+consonant (ᄋᆡ, ᄀᆡ, ᄆᆡᆨ, ᄇᆡᆨ), and 셕 is drawn with the final ㄱ fused into the stem (a third bar), as 구셕 on 0028-L c9.
+Corrections (column · old → new · why):
+- 0027-L c7 · 믹기는 → {맥}기는 · a separate dot under-left of ㅁ, before the final ㄱ (the same build as {백} of {백}엽지 in the
+  same column); = 맥기는, the dialect 맡기는.
+- 0027-L c8 · 의비 → {애}비 · under ㅇ a short slanted dot, not the long ㅡ of 의 (compare 여식의, c7); = 애비 ‘father’.
+- 0028-R c1 · 원앙금침 → 원낭금침 · the second glyph is ㄴ + ㅏ + ㅇ (ㄴ plain), the linking spelling of 원앙.
+- 0028-R c9 · a whole column was skipped (eye-skip from 츈향 at the foot of c8 to 츈향 at the foot of c9): restored
+  "가은 허리을 담슉 안고 나상을 버셔라 츈향" — the text now runs "…두 손길 셕 놋틴이 츈향 가은 허리을 담슉 안고 나상을 버셔라
+  츈향이가 쳠음아릴 ᄲᅮᆫ 안이라…". Glyphs clear (가은 = 가는; 담슉 = 담쑥; 나상 = 羅裳).
+- 0028-R c13 · 소〻옷 → 속옷 · the mark under 소 is a ㄱ (a bar to the right, then a stroke down-left, touching the ㅇ of 옷),
+  not the repeat mark, which in this cut is a small "<" of two strokes (차〻, 봉〻학).
+- 0028-L c4 · 지〻기 → 지〻{개} · ㄱ, a separate dot under-left, ㅣ: the same build as {개}와 on 0028-R c2; = 지지개 (기지개).
+- 0028-L c5 · 더할소나 → 더할소냐 · two ticks on the stem (ㅑ).
+- 0028-L c11 · 츄고 → 추고 · ㅜ with one leg.
+- 0029-R c5 · 거시엿다 → 거시엿ᄯᅡ · ㅅ beside ㄷ (ᄯ) before the ◐.
+- 0029-R c8 · 완월 → 원월 · ㅇ, ㅜ, ㅓ, ㄴ; no ㅏ tick.
+- 0029-R c9 · 츄소하던 → 취소하던 · ㅊ + one-legged ㅜ + ㅣ (취, 吹), against 츄산 in c8 with two legs.
+- 0029-R c9 · 월렴 → 월염 · the second glyph is ㅇ (triangle) + ㅕ + ㅁ.
+- 0029-R c13 · 얼기고 → 얼키고 · ㅋ (a second bar across the ㄱ).
+Checked and kept: 마루{래}계 (dot visible); 사슐인이 (clear); 먹조 (ㅗ); {백}엽지 (엽 plain, final ㅂ); 절너 ×2; 잇{대}을;
+영갑 (final ㅂ with its middle bar); 교절 (clear); 쥬면셔; 방지 ×2 (the mark at the ㅈ is its own right leg; not separable from a
+dot); 나 닷치고 (나 clear); 보젼 / 보견 (c1 unclear, c2 견); 시길계; 경이; 요광; {대}양; 자양 (clear); 예구부시; 바드〻시;
+퐁포하게 (two ㅍ-glyphs; 포 or 표 not decidable); 셕 놋틴이 (셕 with the fused ㄱ; 틴); 쳠음아릴; 꼼슐 져리; 쵸미; 계쳐;
+옷슨 ᄭᅳᆯ녀; ᄭᅧ여 (ᄶ not excluded); 눌으며; 덩니; 보라 (one tick); 쳐고리 (ㅊ); 녑; 골 십닐 졔; 쳥그릉 졍〻 (졍 / 징 not
+decidable); 사랑가〻 되야구나; 노픈; 오산젼; 진경 한무; 유〻 낙일 (the ㄱ of 낙 fused with the stem); 영평바{대}; 밋친.

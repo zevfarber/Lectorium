@@ -3572,3 +3572,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: اجعلني (masculine imperative to a woman); من حواشى السلف (sense not certain); احدُ رجلهِ with the print's marks; ألاف (P1311L18, against آلاف elsewhere); خازن دارة (read khāzindārahu, ة for ـه; khāzina dārihi named); خاف ان يحيى يأخذ (anna + indicative).
 - Decided meanwhile: خسرو is pointed خُسْرَوْ (Khusraw), so the bare-letter pointing matches the romanisation; later nights should reuse the key.
 - Nothing waits on the owner. The next firing transcribes (no complete night queued).
+
+## PDF 1336–1343 (pp. 1314–1321, transcribed 2026-12-20, unattended)
+- Kept as printed, for the publishing run to consider (emend or note): P1319L12 لخرج (adjudicator: printed ل, sense wants فخرج; low confidence); P1319L02 منزّة (ة vs ه unclear; low confidence).
+- Agreed by both passes but doubtful on the image (not disputed, so not adjudicated): P1315L13 وتجدت (sense unclear; perhaps a misprint), P1315L21 last word تفعل (could be تقعد: "a fish cannot stay alive so long"); P1316L02 opens "فا فاض" (a doubled-looking فا, kept as printed); P1318L04 بلاقعر, P1318L12 ساقع (ق/ت hard to tell in this type); P1321L15 لاقضين (ق/ت).
+- Night labels on their own centred lines marked h, as in the previous batches; P1314L09 and P1319L05 print الثلثمائة without the dagger alif (both passes agree).
+- No line missing; the detector's GATE flags on pp. 1338, 1339, 1343 were merged crops. Nothing waits on the owner.

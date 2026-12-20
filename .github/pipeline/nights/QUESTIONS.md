@@ -3590,3 +3590,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Decided meanwhile, not emended: P1315L03 الف درهم ('a thousand dirhams' from the treasury). The letter's total, 3,300,000, works only if this was الف الف (a million); a dropped الف is likely but inserting a word goes beyond a clear misprint, so the print is kept, translated as printed, and the note gives the arithmetic. Emend to الف الف if the owner prefers.
 - Doubtful, kept as printed and noted: P1315L13 وتجدت (pointed وَتَّجَدَتْ, 'she turned out to be (absent)'; وقعدت named as likeliest, ووجدت and وتمادت also named); P1315L06 ما له (mā lahu; mālihi named); P1314L09 الثلثمائة without the dagger alif (supplied in the pointing); يسآل with printed madda.
 - Nothing waits on the owner. Night 394 is next.
+
+## Night 394 (P1315L18–P1317L13, published 2026-12-21, unattended)
+- Library label: `Night 394 · The Wife and the Fish ends / Daniel and the Two Elders / Hārūn al-Rashīd and the Old Man from Basra begins`; title/titleEn follow the tale that begins (حِكَايَةُ هَارُونَ الرَّشِيدِ مَعَ الشَّيْخِ الْبَصْرِيِّ / Hārūn al-Rashīd and the Old Man from Basra). The anecdotes have no headings beyond ومما يحكى, so the run named them by content (the Daniel anecdote is the Susanna story); change `part` here and in stories.json if the owner prefers.
+- Emends (emend.json): P1316L02 فا فاض → فاض (start of the word set twice); P1316L11 تمكيننا → تمكنينا (ي/ن transposed).
+- Doubtful, kept as printed and noted: P1315L21 تفعل (sense wants 'stay/live'; تقعد, تعيش named; ان read as anna with indicative tafʿalu); verse مُدَى (print's damma, madā expected); عليكَ (masculine fatḥa to a woman); يفجرِ (print's kasra); تلك المصلى (fem. demonstrative); اثنى عشر سنة; سأل على.
+- Nothing waits on the owner. Night 395 is next.

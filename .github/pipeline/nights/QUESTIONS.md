@@ -3565,3 +3565,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emend (emend.json): P1309L14 مند→منذ.
 - Doubtful, kept as printed and noted: الموفيه (hā for tāʾ marbūṭa); اعوادِ with a single printed kasra; ما كان اضمر لهم عليه (loose construction); verse تَضْرِمُ and tanwīn on the diptotes سَوَاعِدٍ, اَسَاوِرٍ (metre). Unit 2's note observes that the print's استعجل here supports reading Night 389's فاستعجبها as a slip for فاستعجلها; Night 389's note already names that candidate, so it was not changed.
 - Nothing waits on the owner. Night 391 is next.
+
+## Night 391 (P1309L19–P1312L08, published 2026-12-20, unattended)
+- Library label: `Night 391 · The Water-Carrier and the Goldsmith's Wife ends / Khusraw, Shīrīn and the Fisherman / Yaḥyā ibn Khālid and the Needy Man begins`; title/titleEn follow the tale that begins (حِكَايَةُ يَحْيَى بْنِ خَالِدٍ مَعَ الرَّجُلِ الْمُحْتَاجِ / Yaḥyā ibn Khālid and the Needy Man).
+- Emend (emend.json): P1310L22 ذكو→ذكر.
+- Doubtful, kept as printed and noted: اجعلني (masculine imperative to a woman); من حواشى السلف (sense not certain); احدُ رجلهِ with the print's marks; ألاف (P1311L18, against آلاف elsewhere); خازن دارة (read khāzindārahu, ة for ـه; khāzina dārihi named); خاف ان يحيى يأخذ (anna + indicative).
+- Decided meanwhile: خسرو is pointed خُسْرَوْ (Khusraw), so the bare-letter pointing matches the romanisation; later nights should reuse the key.
+- Nothing waits on the owner. The next firing transcribes (no complete night queued).

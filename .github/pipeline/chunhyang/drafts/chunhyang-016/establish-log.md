@@ -37,3 +37,22 @@ last syllable checked against the next column's first (joins: 0031-L c13 노라�
   {대}졍궁; c13 문쳔하득하실 젹기, 할양궁 (할 / 함).
 - 0033-R c2 셔벽궁 (셔 / 서); c5 서슈룡궁의 (서 / 셔), {내} 으심쥴 (힘줄 is the sense; 으 = ᄋ over ㅡ, no ㅎ tick seen;
   쥴 / 줄 / 즐); c8 어북져리나 (져 / 저); c12 예라 (예 / 셰), 어붐질이졔야; c13 겨집아{하}야 (ᄒ with no vowel seen).
+
+## Review corrections (pass 1, 2026-12-21)
+Every column of 0031-L c1–13, 0032-R c1–13, 0032-L c1–13 and 0033-R c1–13 compared word for word with the text, in crops of
+three or four columns by half a page at 1.3×, doubtful glyphs at 2–5×. 13 columns on every page; page joins checked (노라보 | 자;
+일졍 실 | 졍; 그 | 져): no column skipped. Three readings and one word division corrected:
+- 0031-L c10 · 방긋〻〻 → **ᄲᅡᆼ긋〻〻** (ㅅ written beside ㅂ: ᄲ, as in ᄲᅮᆫ on 0032-L c6) = 빵긋빵긋.
+- 0031-L c11 · word division 피고 자흔 듯 → **피고자 흔 듯** (피고자 한 듯 ‘as if meaning to open’).
+- 0032-R c2 · 어 안니 → **어이 안니**: the column ends 하니 어 이 — the last ㅇ with its ㅣ sits at the foot of the column, the ㅣ
+  running on from the stem of 어; c3 opens 안니. 어이 아니 is the expected phrase.
+- 0032-R c3 · 유〻 원각졍 → **유〻의 원각졍**: between the repeat mark and 원 is a separate syllable 의 (ㅇ over a long ㅡ, with ㅣ),
+  like the -의 of 하교의 in the next line.
+Looked at and kept: 녀 (two strokes like ㅅ, still doubtful); 구먹; ᄭᅩᆺ숭 (clear); 사랑〻〻 and ᄲᅡᆼ긋〻〻 (two marks each); 에세
+(c10 opens 세, one tick: not 셰); 밥만 (the final looks like ㅂ, still doubtful); 자흔 (ᄒ + a bar that may be ㅡ or the top of ㄴ —
+still doubtful); 보셔 (one or two ticks); 들러셔라; 송군남포; 쳐 (cut ㄴ over ㅡ, ㅈ, ㅕ); 이{하}졍 — the ㅇ of 이 has a short mark
+under it, so ᄋᆡ{하}졍 is possible (kept 이, note hedged); 만찬 (ㅊ with its tick, not ᄒ); 졍 ᄶᅩᆨ은; 쥬지{객}; 할양궁 (ㄹ plain);
+한평{생} (a tick left of ㅣ, i.e. ㆍ, so {생}); 셔/서슈룡궁; 으심쥴 (no ㅎ tick). The ◐ marks of the songs fall between items
+and agree with the units' division.
+Re-pinned 58bfe98a5fe3; packet rerun: 192 novel / 93 known (novel now has ᄲᅡᆼ긋〻〻, 유〻의, 피고자, 흔 and no longer 방긋〻〻,
+어, 피고, 자흔; known now has 어이 and no longer 유〻).

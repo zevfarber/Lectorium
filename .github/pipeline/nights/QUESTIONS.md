@@ -3619,3 +3619,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Glossary: existing entries corrected deliberately — مُدَّةُ (read "udda"; now mudda) and وَفَاءَ (wrongly split as wa- + wafāʾ; the و is radical).
 - Verse note hedged: the line is usually attributed in part to al-Ḥuṭayʾa (from general knowledge, flagged as such).
 - Nothing waits on the owner.
+
+## Night 398 (P1323L01–P1325L03, published 2026-12-21, unattended)
+- Library label: `Night 398 · Al-Maʾmūn and the Pyramids ends / The Shopkeeper and the Thief begins`; title/titleEn follow the tale that begins (حِكَايَةُ صَاحِبِ الدُّكَّانِ وَاللِّصِّ / The Shopkeeper and the Thief). The anecdote has no heading beyond ومما يحكى, so the run named it by content; change `part` here and in stories.json if the owner prefers.
+- Emends: none.
+- Doubtful, kept as printed and noted: اَجتهد (print's fatḥa on a joining alif; romanised ijtahada); ذراعِ (single kasra for tanwīn); صورَ read as the passive ṣuwwira because of the print's fatḥa (noun ṣuwaru named); the measurements passage P1323L12–L14 (no clear main clause after حتى اذا; من اواخرها obscure; what the 300 cubits measure is unstated); مملؤُة with printed ḍamma; مائه for مائة; تحصل read with الاشعار as subject; verse فَتَصْرَعُ (print's active; passive sense translated); verse كُلُّمَا = kullu mā.
+- الحدثان is pointed ḥidthān in the verse (the print's own marks) and ḥadathān in the prose (as in earlier nights); the verse note explains it.
+- Verse attributions in the notes (ʿUmāra al-Yamanī, 'usually attributed'; al-Mutanabbī) come from general knowledge, not looked up.
+- Nothing waits on the owner. Night 399 is next.

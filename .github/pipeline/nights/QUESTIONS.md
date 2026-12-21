@@ -3611,3 +3611,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not applied: the reviewer proposed noting that the verse's ذَوِي (P1319L11) is usually quoted ذُرَى; it quoted the poem from memory, unverified, so the note only says the print's ذوي is irregular with a singular ابن.
 - Doubtful, kept as printed and noted: ملكت (P1320L02; سلكت 'I followed (a road)' would read more naturally); المسيربين run together; جري (jariyy); يرمى, يتهادي, يتولّي, يقضى (ى/ي habits); هذه البلد; وجوة (ة for ه); وقل (قل for قال); the prose * after اليك (P1319L20) kept as in Nights 391 and 393. The verse note names Ibn al-Rūmī as the usual ascription.
 - Nothing waits on the owner. No complete night is left (397's tail is not yet transcribed); the next firing transcribes.
+
+## Night 397 (P1321L04–P1322L22, published 2026-12-21, unattended)
+- Library label: `Night 397 · ʿUmar ibn al-Khaṭṭāb and the Young Man ends / Al-Maʾmūn and the Pyramids begins`.
+- Emends (emend.json): P1321L19 قبل→اقبل (alif dropped after idhā, as in Night 395); P1322L02 نقال→فقال (ن for ف); P1322L07 قصدة→قصده (ة for ه on the pronoun); P1322L11 واستبتشر→واستبشر (stray ت).
+- Doubtful, kept as printed and noted: اوزال run together (aw zāla); الاثنية read al-athniya, plural of thanāʾ (rare plural; ours); عرفتهم read ʿarraftuhum (form II; no shadda printed); وفيت read form I wafaytu (form II possible); قال الشباب for the two brothers (al-shābbān expected); the print's unshadded ذر; ان الشاب (P1321L05) left without a predicate; الثلٰثة ايام; the verse's يَصْنَعُ (ḍamma where conditional man wants the jussive) kept as printed.
+- Glossary: existing entries corrected deliberately — مُدَّةُ (read "udda"; now mudda) and وَفَاءَ (wrongly split as wa- + wafāʾ; the و is radical).
+- Verse note hedged: the line is usually attributed in part to al-Ḥuṭayʾa (from general knowledge, flagged as such).
+- Nothing waits on the owner.

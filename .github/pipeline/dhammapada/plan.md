@@ -25,7 +25,7 @@
 | dhammapada-019 | The Just | Dhp 256–272 | published |
 | dhammapada-020 | The Path | Dhp 273–289 | published |
 | dhammapada-021 | Miscellany | Dhp 290–305 | published |
-| dhammapada-022 | Hell | Dhp 306–319 | todo |
+| dhammapada-022 | Hell | Dhp 306–319 | established |
 | dhammapada-023 | The Elephant | Dhp 320–333 | todo |
 | dhammapada-024 | Craving | Dhp 334–359 | todo |
 | dhammapada-025 | The Monk | Dhp 360–382 | todo |

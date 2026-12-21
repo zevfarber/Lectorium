@@ -18,7 +18,7 @@
 | chunhyang-013 | The mother consents and lays out the wedding feast; the young master's toast | scan 0025-L to 0027-R | published |
 | chunhyang-014 | The wedding night; the love song begins | scan 0027-L to 0029-R | published |
 | chunhyang-015 | The love song: what each will become after death | scan 0029-L to 0031-R | published |
-| chunhyang-016 |  | scan 0031-L to 0033-R | todo |
+| chunhyang-016 | The love games: the jeong song, the palace song, and piggyback | scan 0031-L to 0033-R | established |
 | chunhyang-017 |  | scan 0033-L to 0035-R | todo |
 | chunhyang-018 |  | scan 0035-L to 0037-R | todo |
 | chunhyang-019 |  | scan 0037-L to 0039-R | todo |

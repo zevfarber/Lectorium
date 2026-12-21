@@ -30,3 +30,6 @@
 ## 2026-12-21 — chunhyang-015 (published)
 - Readings clear or nearly clear in the print whose sense is still unexplained: 쳥 처지고, 넘노난 이 황봉, 격을로, 팔고 시 어듸 (팔 곳이?), 일셩 진〻 쳐져, 쳥{해} 비{해} (worn; 청학 백학 likely), 질마져 (길마재?), ᄶᅵᆨ귀, 도기{매}, 방{애}고가, 밋셔을 (its 셔 cut like the ᄯ glyphs; 맷손 expected). Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
 - The woodblock distinguishes ㅠ (two legs) from ㅜ (one leg): this part's reviewer found 죽어 printed beside 쥭어. Earlier parts may have normalised to 쥭; worth checking when convenient.
+
+## 2026-12-21 — chunhyang-016 (established)
+- The 情 and 宮 catalogues (0032-R, 0032-L c9–c13, 0033-R c1–c5) hold many phrases read with low confidence or unclear sense (establish-log.md "Unsure readings"); three columns of 0032-R (c10–c12) have a blank stretch of the block. 字 is printed ᄶᆞ (0031-L c13) and ᄶᅪ (four times); written as seen. Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–015.

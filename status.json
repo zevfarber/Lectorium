@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 396,
-"clips": 22457,
-"checked": 22457,
+"texts": 397,
+"clips": 22488,
+"checked": 22488,
 "flagged": 96,
-"texts_done": 396,
-"texts_clean": 322,
+"texts_done": 397,
+"texts_clean": 323,
 "groups": [
 "listened"
 ]
@@ -237,11 +237,11 @@
 ]
 },
 "Hebrew": {
-"texts": 347,
-"clips": 2901,
-"checked": 2901,
-"flagged": 338,
-"texts_done": 347,
+"texts": 349,
+"clips": 2967,
+"checked": 2967,
+"flagged": 354,
+"texts_done": 349,
 "texts_clean": 209,
 "groups": [
 "listened"
@@ -292,7 +292,7 @@
 ]
 },
 "Pali": {
-"texts": 21,
+"texts": 22,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -17800,6 +17800,18 @@
 "done": true
 },
 {
+"id": "nights-396",
+"language": "Arabic",
+"clips": 31,
+"group": "listened",
+"checked": 31,
+"flagged": 0,
+"broken": 0,
+"worst": 0.034,
+"mean": 0.007,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -22048,6 +22060,30 @@
 "done": true
 },
 {
+"id": "raziel-341",
+"language": "Hebrew",
+"clips": 22,
+"group": "listened",
+"checked": 22,
+"flagged": 2,
+"broken": 0,
+"worst": 0.206,
+"mean": 0.053,
+"done": true
+},
+{
+"id": "raziel-342",
+"language": "Hebrew",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 14,
+"broken": 0,
+"worst": 0.6,
+"mean": 0.121,
+"done": true
+},
+{
 "id": "popol-vuh-001",
 "language": "Classical K'iche'",
 "clips": 0,
@@ -23051,6 +23087,12 @@
 },
 {
 "id": "dhammapada-021",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-022",
 "language": "Pali",
 "clips": 0,
 "group": "no-audio"

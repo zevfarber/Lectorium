@@ -4,12 +4,12 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened | 396 | 22457 | 22457 | 96 | 396 | 322 |
+| Arabic | listened | 397 | 22488 | 22488 | 96 | 397 | 323 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
 | Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
-| Hebrew | listened | 347 | 2901 | 2901 | 338 | 347 | 209 |
+| Hebrew | listened | 349 | 2967 | 2967 | 354 | 349 | 209 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2456 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Russian | listened | 43 | 1826 | 1826 | 49 | 43 | 32 |
@@ -32,7 +32,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
 | Middle Persian (Pahlavi) | no-audio | 29 | 0 | 0 | 0 | 0 | 0 |
-| Pali | no-audio | 21 | 0 | 0 | 0 | 0 | 0 |
+| Pali | no-audio | 22 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Middle Babylonian) | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
 | Hittite | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Standard Babylonian) | no-audio | 17 | 0 | 0 | 0 | 0 | 0 |

@@ -3603,3 +3603,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: تعافي (read passive tuʿāfā); حمارة (ḥimārihi, ة for ه); العافيه; متْ (print's sukūn, for mutta); هون (hūn, 'mortar'); ساقع الذقن (sāqiʿ, 'cold', i.e. witless — probable); خذلك and بلاقعر run together as printed; ريان (Rayyān, uncertain); منزّة (ة for ه); مننا (minanan). The transcription run's P1319L12 لخرج belongs to Night 396.
 - The old man's reply (a fart and a curse about excrement) is translated plainly, not softened.
 - Nothing waits on the owner. Night 396 is next.
+
+## Night 396 (P1319L05–P1321L03, published 2026-12-21, unattended)
+- Library label: `Night 396 · ʿUmar ibn al-Khaṭṭāb and the Young Man, continued`.
+- Emends (emend.json): P1319L12 لخرج→فخرج (ل set for ف; the transcription run had flagged it); P1320L03 خدائقها→حدائقها (dot on خ for ح; rhymes with طرائقها).
+- Review judgement applied: P1320L20 وطالبك read as the verb wa-ṭālabaka ('and the little one will demand his due of you'), not the noun ṭālibuka; same letters.
+- Not applied: the reviewer proposed noting that the verse's ذَوِي (P1319L11) is usually quoted ذُرَى; it quoted the poem from memory, unverified, so the note only says the print's ذوي is irregular with a singular ابن.
+- Doubtful, kept as printed and noted: ملكت (P1320L02; سلكت 'I followed (a road)' would read more naturally); المسيربين run together; جري (jariyy); يرمى, يتهادي, يتولّي, يقضى (ى/ي habits); هذه البلد; وجوة (ة for ه); وقل (قل for قال); the prose * after اليك (P1319L20) kept as in Nights 391 and 393. The verse note names Ibn al-Rūmī as the usual ascription.
+- Nothing waits on the owner. No complete night is left (397's tail is not yet transcribed); the next firing transcribes.

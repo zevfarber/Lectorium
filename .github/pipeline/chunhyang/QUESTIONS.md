@@ -26,3 +26,7 @@
 ## 2026-12-20 — chunhyang-015 (established)
 - A glyph that looks like 셔 stands four times where the sense needs ᄯ- (떠 노는, 떠날, 떠 놀거든, 때마다). Decided meanwhile: written ᄯᅥ / {때} (the ㄷ of ᄯ cut as two ticks); the reviewer checks each on the image. If the print really has 셔, the text and mt can be changed back.
 - The death-song catalogue has many phrases whose reading or sense is unsure (establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–014.
+
+## 2026-12-21 — chunhyang-015 (published)
+- Readings clear or nearly clear in the print whose sense is still unexplained: 쳥 처지고, 넘노난 이 황봉, 격을로, 팔고 시 어듸 (팔 곳이?), 일셩 진〻 쳐져, 쳥{해} 비{해} (worn; 청학 백학 likely), 질마져 (길마재?), ᄶᅵᆨ귀, 도기{매}, 방{애}고가, 밋셔을 (its 셔 cut like the ᄯ glyphs; 맷손 expected). Decided meanwhile: printed as read, mt keeps the printed shape where no intended word is secure, notes say so.
+- The woodblock distinguishes ㅠ (two legs) from ㅜ (one leg): this part's reviewer found 죽어 printed beside 쥭어. Earlier parts may have normalised to 쥭; worth checking when convenient.

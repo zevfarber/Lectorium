@@ -44,3 +44,27 @@ skipped — each column's first and last words checked against the next column's
   들난 날린; c8 밋퇴로만 (퇴 / 틔), 될난인ᄭᅵ (ᄭ / ᄶ), 저미 (one tick: 저, not 져; = 재미); c9 쓰거소, 쥭거우로
   (division and sense unclear; 우 has a short stroke under the ㅡ); c10 도기{매} (sense: 돌매?), 웃ᄶᅡᆨ / 밋ᄶᅡᆨ (ㄱ
   faint); c11 더리, 밋셔을 (셔 / 셰; sense unclear).
+
+## Review corrections (review pass 1, 2026-12-21)
+Every column 0029-L c1 – 0031-R c13 and 0031-L c1 compared with the images (three or four columns by half a page at 1.4–1.6×;
+every listed unsure reading and every other doubtful glyph at 3–5×). 13 columns on each page, every join checked; no column
+skipped. In this cut ㅠ has two legs (쥭, 0030-R) and ㅜ one (죽, 0030-L, 0031-R); ᄋᆡ has a short triangular dot under the ㅇ where
+의 has a long ㅡ (경신시의, 녹수의).
+Corrections (column · old → new · why):
+- 0029-L c6 · 노슈쳥강 → 녹슈쳥강 · a ㄱ (bar and down-stroke) under the ㅗ of 노, the build of 녹 in 녹수의 (0030-L c3).
+- 0029-L c7 · 둥〻실 → 둥실 · no repeat mark: 둥 (ㄷ, ㅡ, leg, ㅇ) is followed straight by 실 (compare 둥〻 on c12).
+- 0029-L c10 · 다나라 → 당나라 · the ㅇ of 당 stands under 다, a little apart; it was taken for a gap.
+- 0030-R c11 · 던져두고 → 더져두고 · ㄷ + ㅓ, no final ㄴ (더지다, the older form of 던지다).
+- 0030-L c6 ×2, c8 · 쥭어 → 죽어 (그러면 너 죽어, 너는 죽어 경쥬, 나는 죽어 인경) · one leg under the ㅡ.
+- 0030-L c9 · 이십팔슉을 → 이십팔숙을 · one leg.
+- 0031-R c2 ×2, c3, c9, c10 ×2 · 쥭어 / 쥭거 → 죽어 / 죽거 (너 죽어, 너는 죽어 방, 나는 죽어 방, 너 죽거, 너는 죽어 도기, 나는 죽어 밋) · one leg in all six.
+- 0031-R c2 · 방의 → 방{애} · short triangular dot under ㅇ, not the long ㅡ of 의 (경신시의 on c4).
+- 0031-R c3 · 방의고가 → 방{애}고가 · the same.
+- 0031-R c9 · 쥭거우로 → 죽거 우로 · word division: 죽거 = 죽어 (spelled as said), 우로 = 위로.
+Looked at and kept: 혼슐; 셰{내}가; 쳥 처지고; 노젹 (c3 노 plain; 젹 with its ㄱ fused as a bar); 넘노난 이 (이 clear); 격을로 (ㄱ ㅕ with a
+cramped final); 칠얼 (얼 clear); 가는; 오느라; 시 어듸 (시); 셩젼 (final ㄴ, not ㄹ); 쳬집; 쳐{자}/여{자}; 졔이비; 진〻 쳐져; 칠연; {새}가;
+쳥{해} 비{해} (worn: a stroke under each ᄒ may be a final ㄱ, and a dash beside the ㅂ may be ㆍ — not decidable); {대}붕조; 원앙조라
+(원); the four ᄯᅥ/{때} glyphs (ㅅ + a ㄷ-bracket + stem, the same cut each time, unlike plain 셔 of 셔지고/업셔/잇셔); 질마져; 안경 (안
+clear); 듯기여는; 맛나 (맛); 츈향 뎅 도련임 뎅 (no repeat marks); ᄭᅮ덩; ᄶᅵᆨ귀; 밋퇴; 될난인ᄭᅵ (ᄭ); 저미; 도기{매}; 웃ᄶᅡᆨ / 밋ᄶᅡᆨ;
+더리; 밋셔을 (its 셔 has the ㄷ-bracket of the ᄯᅥ glyphs, so 밋ᄯᅥ을 is possible; sense unclear either way — kept as established).
+`r3.py pin` → PINNED 114a4a524118; `r3.py packet` → 208 novel / 74 known forms (was 207 / 73).

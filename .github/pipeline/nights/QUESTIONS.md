@@ -3596,3 +3596,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Emends (emend.json): P1316L02 فا فاض → فاض (start of the word set twice); P1316L11 تمكيننا → تمكنينا (ي/ن transposed).
 - Doubtful, kept as printed and noted: P1315L21 تفعل (sense wants 'stay/live'; تقعد, تعيش named; ان read as anna with indicative tafʿalu); verse مُدَى (print's damma, madā expected); عليكَ (masculine fatḥa to a woman); يفجرِ (print's kasra); تلك المصلى (fem. demonstrative); اثنى عشر سنة; سأل على.
 - Nothing waits on the owner. Night 395 is next.
+
+## Night 395 (P1317L14–P1319L04, published 2026-12-21, unattended)
+- Library label: `Night 395 · Hārūn al-Rashīd and the Old Man from Basra ends / ʿUmar ibn al-Khaṭṭāb and the Young Man begins`; title/titleEn follow the tale that begins (حِكَايَةُ عُمَرَ بْنِ الْخَطَّابِ وَالشَّابِّ / ʿUmar ibn al-Khaṭṭāb and the Young Man), named by content; change `part` here and in stories.json if the owner prefers.
+- Emends (emend.json): P1318L01 اضفه→اصفه (ض/ص); P1318L08 السطح→انسطح (ن set as ل; as printed the lammā clause has no main verb — the one correction that is a judgment call, kept because insaṭaḥa fits and nothing else does; revert to a note if the owner prefers); P1318L19 قبل→اقبل (alif dropped after idhā, as already emended in Nights 341 and 346).
+- Doubtful, kept as printed and noted: تعافي (read passive tuʿāfā); حمارة (ḥimārihi, ة for ه); العافيه; متْ (print's sukūn, for mutta); هون (hūn, 'mortar'); ساقع الذقن (sāqiʿ, 'cold', i.e. witless — probable); خذلك and بلاقعر run together as printed; ريان (Rayyān, uncertain); منزّة (ة for ه); مننا (minanan). The transcription run's P1319L12 لخرج belongs to Night 396.
+- The old man's reply (a fart and a curse about excrement) is translated plainly, not softened.
+- Nothing waits on the owner. Night 396 is next.

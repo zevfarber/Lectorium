@@ -3668,3 +3668,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P. 94: the scan cuts off the left edge and the foot, so Night 13 marks gaps with [...]. Another copy of the 1839 volume would fill them.
 - Vision drafts were requested for PDF 31-310 so that the remaining nights can be compared with the page.
 - Settled the same day, book-wide: Sharkān, ifrit, Shahrazād, Dunyāzād, Jaʿfar (see reading-conventions.md).
+
+## Night 402 (P1331L07–P1334L15, published 2026-12-22, unattended)
+- Library label: `Night 402 · The Pious Son of Hārūn al-Rashīd ends / The Foolish Schoolmaster begins`. The new anecdote has no heading beyond ومما يحكى; the Arabic title is the page headline of pp. 423–424, حكاية قلة عقل معلم الصبيان ('the schoolmaster's want of sense'). Change `part` here and in stories.json if the owner prefers.
+- Emends (emend.json): P1332L18 يزرو→يزور; P1332L21 قد فعتها→فدفعتها (two entries); P1333L01 وغائب→وغاب; P1333L02 آسير→اسير; P1334L08 اقارنك→اقاربك and نسبتة→نسبته. The run looked at each on the page image. نسبتة is a joined ة with both dots clearly printed, so it is a real misprint and not the ه misreading recorded above for PDF 1352–1359.
+- Doubtful, kept as printed and noted: P1331L16 جيبه (perhaps for جبته); الخدمة read al-khadama, 'servants'; ويكابد بالامتحان; the half-line وليس لي احد يأوي الى احد; اَفْضَالِه (plural of faḍl); صديقك فلان (nominative); فٰذنت (= fa-adhinat). Printed verse vowels that look wrong (يَزَوْلُ, تَضْمرُهُ, فَاِنَنَا, اُنَا, اُعَمِرُّهَا, مُدَى, يا اُمِّ) are kept; the romanisation gives the right word, except ummi and yanfudu, which follow the print.
+- P1331L17 ألافا is pointed أَٰلَافًا (small alif supplied) so that it reads ālāfan. Night 391 has the same spelling without the small alif; not changed.
+- Glossary: existing entry corrected deliberately — عَقْلِ opened with 'binding' (a one-off misprint for ʿaqd); it now opens with 'reason, sense'.
+- Nothing waits on the owner. Night 403 is next.

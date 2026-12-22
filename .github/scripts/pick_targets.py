@@ -201,7 +201,7 @@ def stale_alignment():
     return out + take
 
 
-STALE_TEXT_PER_RUN = 25
+STALE_TEXT_PER_RUN = 40
 STALE_TEXT_SKIP = set()   # languages left out while a text is being transcribed again
 
 
@@ -240,8 +240,14 @@ def stale_text():
                 out.append((changed, sid))
         except Exception as e:  # noqa: BLE001
             print("changed-text check failed for %s: %s" % (sid, e))
-    # Fewest changed sentences first, so a few corrections do not wait behind a whole re-read work.
-    out = [sid for _, sid in sorted(out)]
+    # Works take turns, fewest changed sentences first within each, so a few corrections do not wait
+    # behind a whole re-read work.
+    turn, order = {}, []
+    for changed, sid in sorted(out):
+        work = sid.split("-")[0]
+        turn[work] = turn.get(work, 0) + 1
+        order.append((turn[work], changed, sid))
+    out = [sid for _, _, sid in sorted(order)]
     take = out[:STALE_TEXT_PER_RUN]
     if out:
         print("clips older than the text: %d story/ies; re-voicing %d this run: %s"

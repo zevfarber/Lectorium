@@ -3635,3 +3635,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - شهر زاد in two words is romanised Shahrazāda; earlier nights vary between that and `Shahra Zāda`.
 - For a later sweep, not changed: the glossary's older وَيَحْسِبُ glossed 'reckons' looks like a mispointing of yaḥsubu.
 - Nothing waits on the owner. Night 400 is next.
+
+## Night 400 (P1326L19–P1328L06, published 2026-12-22, unattended)
+- Library label: `Night 400 · Masrūr and Ibn al-Qāribī, continued` (the anecdote ends in the first lines of Night 401).
+- Emends (emend.json): P1326L21 اَلضحك→اَتضحك (ل for ت; the same words stand correctly at the end of Night 399); P1327L10 الثلت→الثلث; P1327L19 فضرخ→فصرخ.
+- Decided meanwhile, not emended: P1327L10 لك الثلث ولي الثلثان gives Masrūr one third, though he has just refused a half, and at P1327L23 Ibn al-Qāribī reports the shares the other way round. لك and لي have probably changed places, but that is more than a clear misprint, so the print is kept, translated as printed, and both notes say so.
+- Doubtful, kept as printed and noted: استحقّيت (Middle Arabic); شرط for شرطا (P1327L22, pointed شَرْطً); زلطات and القاربي (vowels ours); رطلان (raṭl; riṭl possible); الدجلة with the article; السخرية (sukhriyya); بدالك run together; الموفيه, الضربه (ه for ة); استلقي (ي for ى).
+- Glossary: existing entry corrected deliberately — الثُّلُثُ (read "thulth"; now thuluth, as its key is pointed).

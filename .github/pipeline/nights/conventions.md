@@ -42,6 +42,7 @@ Nothing is normalised, repaired, vocalised or emended.
 - **Copy the dots.** `ة`/`ه` and `ى`/`ي` exactly as printed: the edition writes `اخوة` "his
   brother", `وحدة` "alone", `رآة` "he saw him"; `قل` for `قال` throughout; `عندك` where the sense
   wants `عندي`. These are the text.
+- **Standalone ه is not ة (corrected 2026-12-22; overrides the `اخوة`/`وحدة`/`رآة` examples above and below).** After a non-joining letter this type's plain ه has a notched, square top that looks like two dots merged into the letter. A real ة has the same body **plus a separate pair of dots above it** (compare المروة and قصده, P1322L07). No separate pair of dots: write ه.
 - **Spacing as printed.** A prefixed `و` is attached (`وكان`). Kashida inside a word is not a
   space. Where the print runs two words together ambiguously, follow the ink; the adjudicator
   decides the disputes.

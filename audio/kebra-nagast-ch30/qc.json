@@ -1,0 +1,367 @@
+{
+ "story": "kebra-nagast-ch30",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 41,
+ "generated": "2026-12-22T16:45:49Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1588,
+   "heard": "Salah sahbain tazamahallalatinubussalamul",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሠላሳ ፡ በእንተ ፡ ዘመሐለ ፡ ላቲ ፡ ንጉሥ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "Ausa webe la hume de l'ecke,  Camaye taïe l'Kawabat, Antini,  Mahali, Camaye taïe l'ecole,  Zawus tab'etia.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "አውሥኣ ፡ ወይቤላ ፡ እምሕል ፡ ለኪ ፡ ከመ ፡ ኢይትኀየልኪ ፡ ወባሕቱ ፡ አንቲኒ ፡ መሐሊ ፡ ከመ ፡ ኢትትኀየሊ ፡ ኵሎ ፡ ዘውስተ ፡ ቤትየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1283,
+   "heard": "et l'un des plus importants de l'économie est la réunison de la réunison de la ville.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሰሐቀት ፡ ንግሥት ፡ ወትቤሎ ፡ እንዘ ፡ ጠቢብ ፡ አንተ ፡ ለምንት ፡ ከመ ፡ አብድ ፡ ትትናገር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1527,
+   "heard": "C'est ce que j'ai dit à l'un de mes enfants.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እሰርቅኑ ፡ ወሚመ ፡ አሀይድ ፡ ቤተ ፡ ንጉሥ ፡ ዘኢወሀበኒ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Je vous remercie de vous dire que vous avez apprécié le tour du pays et que vous avez apprécié le tour du pays.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ኢይምሰልከ ፡ እግዚእየ ፡ በፍቅረ ፡ ንዋይ ፡ ዘመጻእኩ ፡ ዝየ ፡ ወመንግሥትየኒ ፡ ብዕልት ፡ በጸጋከ ፡ ወአልቦ ፡ ዘይትኀጥአኒ ፡ እምዘ ፡ ፈቀድኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1636,
+   "heard": "A la dame ou masakoube, à la sate-babe.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "አላ ፡ ዳእሙ ፡ መጻእኩ ፡ በኀሢሠ ፡ ጥበብከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Vous avez le droit de faire des contrats pour les hommes, mais vous n'avez pas le droit de faire des contrats pour les hommes.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይቤላ ፡ ለእመ ፡ አንቲ ፡ አምሐልክኒ ፡ መሐሊ ፡ ሊተ ፡ ወማሕላሰ ፡ ይደሉ ፡ ለክልኤቱ ፡ ከመ ፡ ኢይትዓመፁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.145,
+   "heard": "et qu'il n'y a pas de maire, et qu'il n'y a pas de maire.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወለእመ ፡ ኢያምሐልክኒ ፡ ኢያምሕለኪ ፡ አነሂ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1886,
+   "heard": "Wamahala, la tiwa mahala",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወመሐለ ፡ ላቲ ፡ ወአምሐላ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1567,
+   "heard": "Et le jour où les gens n'ont pas le droit de faire du mal,  ils n'ont pas le droit de faire du mal.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወዐርገ ፡ ንጉሥ ፡ ዲበ ፡ ምስካቡ ፡ በአሐዱ ፡ ገጽ ፡ ወላቲኒ ፡ አስተዳለዉ ፡ ላቲ ፡ ምስካበ ፡ በአሐዱ ፡ ገጽ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "Et bien, le plus grand nombre de gens qui ont été en train de faire des tests,  c'est le plus grand nombre de gens qui ont été en train de faire des tests.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለሕፃን ፡ ገብር ፡ ኅፅብ ፡ መቃልደ ፡ ወደይ ፡ ጻሕበ ፡ ማይ ፡ እንዘ ፡ ትሬኢ ፡ ንግሥት ፡ ወዕጸው ፡ ኀዋኅወ ፡ ወኑም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1479,
+   "heard": "Je ne veux pas le faire, mais je ne veux pas le faire !",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ዘይቤሎ ፡ በካልእ ፡ ልሳን ፡ ዘኢታአምር ፡ ንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1772,
+   "heard": "Wagabra kamahu wa n'oume",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወገብረ ፡ ከማሁ ፡ ወኖመ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1389,
+   "heard": "et ne bousses pas d'eux, ni de m'envoyer les cibles, ni de m'envoyer les astagènes.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወንጉሥሰ ፡ ዓዲሁ ፡ ኢኖመ ፡ ወይሬሲ ፡ ርእሶ ፡ ከመ ፡ ንዉም ፡ ወያስተሓይጽ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Vous avez vu que le nom du nom de l'homme est un peu bien, il est très malade, il est très malade, il est très malade, il est très malade, il est très malade, il est très malade.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወንግሥትኒ ፡ ኖመት ፡ ንስቲተ ፡ ወሶበ ፡ ነቅሀት ፡ የብሰ ፡ አፉሃ ፡ በጽምእ ፡ እስመ ፡ በጥበቡ ፡ ዘወሀባ ፡ መጻምአ ፡ ወፈድፋደ ፡ ጸምአት ፡ ወየብሰ ፡ አፉሃ ፡ ወአርመስመሰት ፡ አፉሃ ፡ ወኢረከበት ፡ ጠለ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1421,
+   "heard": "Et là, il ne s'est pas pu s'assurer, il s'est pas pu s'assurer.  Il s'est pas pu s'assurer.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወኀለየት ፡ ሰቲየ ፡ ማይ ፡ ዘርእየት ፡ ወአስተሓየጸት ፡ ወነጸረት ፡ ኀበ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወመሰላ ፡ ዘኖመ ፡ ጽኑዐ ፡ ንዋመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Et je suis là pour vous, pour vous dire que je suis là pour vous.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ ኢኖመ ፡ አላ ፡ ይጸንሕ ፡ እስከ ፡ ትትነሣእ ፡ ከመ ፡ ትስርቅ ፡ ማየ ፡ ለጽምኣ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "Et vous pouvez vous montrer que ce n'est pas le cas avec la maire de l'Ontario.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወተንሥአት ፡ እንዘ ፡ ኢታደምፅ ፡ በእገሪሃ ፡ ወሖረት ፡ ኀበ ፡ ውእቱ ፡ ማየ ፡ መቅለድ ፡ ወአንሥአት ፡ ከመ ፡ ትስተይ ፡ ማየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "Et vous avez déjà vu ce qu'il y a à la fin de la vidéo.  Vous n'avez pas de problème avec ce qu'il y a à la fin de la vidéo.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወአኀዛ ፡ እዴሃ ፡ ዘእንበለ ፡ ትስተይ ፡ ማየ ፡ ወይቤላ ፡ ለምንት ፡ ተዐደውኪ ፡ ማሕላ ፡ ዘመሐልኪ ፡ ከመ ፡ ኢትትኀየሊ ፡ ኵሎ ፡ ዘውስተ ፡ ቤትየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et au sein de la fredonne et de la bouche et de la bouche,  et de la bouche, et de la bouche,",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአውሥአት ፡ በፍርሀት ፡ ወትቤ ፡ ቦኑ ፡ ተዐድዎ ፡ ማሕላ ፡ በሰቲየ ፡ ማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1391,
+   "heard": "et le plus important est que l'on puisse se rapprocher de ce qui s'est passé.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወይቤላ ፡ ንጉሥ ፡ ቦኑ ፡ ዘርኢኪ ፡ ዘይኄይስ ፡ እምነ ፡ ማይ ፡ በታሕተ ፡ ሰማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1268,
+   "heard": "Et vous avez des collègues qui vous ont dit que vous êtes importants de la mairie, et que vous avez des collègues qui vous ont dit que vous êtes importants de la mairie.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወትቤ ፡ አበስኩ ፡ ለርእስየ ፡ ወአንተሰ ፡ ንጹሕ ፡ እምነ ፡ ማሕላ ፡ ወኅድገኒ ፡ እስተይ ፡ ማየ ፡ ለጽምእየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1575,
+   "heard": "Et je ne veux pas que vous puissiez être un grand-mère de l'Empire.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይቤላ ፡ ዮጊኬ ፡ ኮንኩኑ ፡ ንጹሐ ፡ እማሕላኪ ፡ ዘአምሐልክኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1338,
+   "heard": "Et je ne peux pas faire de la même chose que moi, je n'ai pas de la même chose.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ ንግሥት ፡ ኩን ፡ ንጹሐ ፡ እማሕላ ፡ ወባሕቱ ፡ ኅድገኒ ፡ እስተይ ፡ ማየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "Et si tu n'es pas le seul à l'étranger, tu n'es pas le seul à l'étranger.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወኀደጋ ፡ ትስተይ ፡ ማየ ፡ ወእምድኅረ ፡ ሰትየት ፡ ማየ ፡ ገብረ ፡ ፈቃዶ ፡ ወኖሙ ፡ ኅቡረ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et c'est la fin de la fin de l'histoire de l'Israël.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ኖመ ፡ አስተርአዮ ፡ ለሰሎሞን ፡ ንጉሥ ፡ ፀሐይ ፡ ብሩህ ፡ ወረደት ፡ እምሰማያት ፡ ወአብርሀት ፡ ላዕለ ፡ እስራኤል ፡ ፈድፋደ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1267,
+   "heard": "Le monde de l'État a aussi été réveillé et a été réveillé pour l'église du monde.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ጐንዲያ ፡ ግብተ ፡ ተመሥጠት ፡ ወሰረረት ፡ እስከ ፡ ብሔረ ፡ ኢትዮጵያ ፡ ወአብርሀት ፡ በህየኒ ፡ ፈድፋደ ፡ እስከ ፡ ለዓለም ፡ እስመ ፡ አፍቀረት ፡ ነቢረ ፡ ህየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Et ce n'est pas le cas avec l'Ouest de l'Israël.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወጐንደይኩ ፡ እመ ፡ ትገብእ ፡ ውስተ ፡ እስራኤል ፡ ወኢገብአት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "Vacca Baguandio Sarreca Berhan,  Wower Raditz Aiemsa,  Mayat Husta,  Berehudawabri,  Fadfada Imqadimu.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ጐንዲዮ ፡ ሠረቀ ፡ ብርሃን ፡ ወወረደ ፡ ፀሐይ ፡ እምሰማያት ፡ ውስተ ፡ ብሔረ ፡ ይሁዳ ፡ ወአብርሀ ፡ ፈድፋደ ፡ እምቀዲሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1209,
+   "heard": "Avec l'asile, les enfants et les enfants ont pu s'amuser, en plus,",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወእስራኤልሰ ፡ አስተአከይዎ ፡ ለፀሐይ ፡ እምላህቡ ፡ ወኢሖሩ ፡ በብርሃኑ ፡ ወውእቱኒ ፡ ፀሐይ ፡ ተሀየዮሙ ፡ ለእስራኤል ፡ ወእሙንቱሂ ፡ ቀንኡ ፡ ላዕሌሁ ፡ ወተስእነ ፡ ሰላም ፡ ማእከሌሆሙ ፡ ወማእከለ ፡ ፀሐይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Et on se fait de la même chose comme le jeu de la fin du jeu, comme le jeu de l'éthique et le jeu de la salle de l'éthique.  Et on se fait de la même chose comme le jeu de l'éthique et le jeu de l'éthique.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወአንሥኡ ፡ እደዊሆሙ ፡ ላዕሌሁ ፡ ምስለ ፡ አብትር ፡ ወመጣብሕ ፡ ወፈቀዱ ፡ ከመ ፡ ያጥፍእዎ ፡ ለፀሐይ ፡ ወአጽለምዋ ፡ ለኵሉ ፡ ዓለም ፡ በድልቅልቅ ፡ ወጊሜ ፡ ወመሰሎሙ ፡ ዘኢይሠርቅ ፡ ሎሙ ፡ ዳግመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1496,
+   "heard": "Et à ce moment-là, le gouvernement n'a pas reçu la preuve de l'économie.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወአማሰኑ ፡ ብርሃኖ ፡ ወደበይዎ ፡ ወዐቀቡ ፡ ዝኅሮ ፡ ኀበ ፡ ወደይዎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Et à l'heure où il a été venu à l'hôpital, il a appris qu'il n'y avait pas de faute pour le pays.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወወፅአ ፡ እምኀበ ፡ ኢተሐዘብዎ ፡ ወአብርሀ ፡ ኵሎ ፡ ዓለመ ፡ ወፈድፋድሰ ፡ በቀዳሚ ፡ ባሕር ፡ ወበደኃሪ ፡ ባሕር ፡ ለኢትዮጵያ ፡ ወለሮም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1459,
+   "heard": "et l'Israël se dévouille et se dévouille en un petit moment.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወለእስራኤልሰ ፡ ተሀየዮሙ ፡ ፈድፋደ ፡ ወዐርገ ፡ ዲበ ፡ መንበሩ ፡ ዘትካት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1394,
+   "heard": "et qui a été réveillé par l'État,  et qui a été réveillé par l'État,  et qui a été réveillé par l'État,",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ራእየ ፡ ሶበ ፡ ርእየ ፡ እንዘ ፡ ንዉም ፡ ሰሎሞን ፡ ንጉሥ ፡ ደንገፀት ፡ ነፍሱ ፡ ወተመሥጠት ፡ ኅሊናሁ ፡ ከመ ፡ መብረቅ ፡ ወነቅሀ ፡ ድንጉፁ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.13,
+   "heard": "Et je vous remercie pour vous, je vous remercie et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አንከረ ፡ በእንተ ፡ ንግሥት ፡ እስመ ፡ ጽኑዕ ፡ ኀይላ ፡ ወሠናይ ፡ ላሕያ ፡ ወንጽሕት ፡ በድንግልናሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Mais je ne peux pas dire que tu es un des humains de la France,  et que tu es un des humains de la France.",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "ወነግሠት ፡ ስድስቱ ዓመተ ፡ በብሔራ ፡ ወእንዘ ፡ ከመዝ ፡ ተድላሃ ፡ ወክብራ ፡ አንጽሐት ፡ ሥጋሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1491,
+   "heard": "et la fête de l'Ouf et de l'Eurbeheure.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ ፈንወኒ ፡ እሖር ፡ ብሔርየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1268,
+   "heard": "En plus, il faut bien s'embrasser en fearful que le banque est de faute,  son embryo n'est pas du tout faute,  il faut avoir une vie d'épidémie,  et s'en faire un plus grand.  Il faut s'en aller,  s'en aller, s'en aller,  et s'en aller.",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "ወቦአ ፡ ኀበ ፡ ማኅደሩ ፡ ወወሀባ ፡ ኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ወብዕለ ፡ ወሠናያነ ፡ አልባሰ ፡ ዘየሀይድ ፡ አዕይንተ ፡ ወኵሎ ፡ ዘይትፈቀድ ፡ ክብረ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ወራኩባተ ፡ ወሰረገላተ ፡ መጠነ ፡ ስድስቱ ፡ ሲሕ ፡ ዘጽዑን ፡ ምስለ ፡ ንዋየ ፡ ክብር ፡ ዘይትፈቀድ ፡ ወሰረገላተ ፡ እለ ፡ ይጼዐኑ ፡ ዲበ ፡ ኆጻ ፡ ወሰረገላ ፡ ዘየሐውር ፡ ዲበ ፡ ባሕር ፡ ወሰረገላ ፡ ዘይረውጽ ፡ በነፋሳት ፡ ዘገብረ ፡ በከመ ፡ ጥበብ ፡ ዘወሀቦ ፡ እግዚኣብሔር ፨"
+  }
+ ],
+ "residuePct": 95.12
+}

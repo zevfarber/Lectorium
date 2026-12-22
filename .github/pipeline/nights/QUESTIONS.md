@@ -3667,4 +3667,4 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - An entry whose `print` and `read` are the same letters frees a pointed verse word whose vowels were mistranscribed, so that it can follow the page.
 - P. 94: the scan cuts off the left edge and the foot, so Night 13 marks gaps with [...]. Another copy of the 1839 volume would fill them.
 - Vision drafts were requested for PDF 31-310 so that the remaining nights can be compared with the page.
-- Still open, book-wide: Sharkān (Nights 45-86) and Sharrukān (87 on); efrit and ifrit.
+- Settled the same day, book-wide: Sharkān, ifrit, Shahrazād, Dunyāzād, Jaʿfar (see reading-conventions.md).

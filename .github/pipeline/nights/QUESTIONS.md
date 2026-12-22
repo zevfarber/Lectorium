@@ -3627,3 +3627,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - الحدثان is pointed ḥidthān in the verse (the print's own marks) and ḥadathān in the prose (as in earlier nights); the verse note explains it.
 - Verse attributions in the notes (ʿUmāra al-Yamanī, 'usually attributed'; al-Mutanabbī) come from general knowledge, not looked up.
 - Nothing waits on the owner. Night 399 is next.
+
+## Night 399 (P1325L04–P1326L18, published 2026-12-22, unattended)
+- Library label: `Night 399 · The Shopkeeper and the Thief ends / Masrūr and Ibn al-Qāribī begins`; title/titleEn follow the tale that begins (حِكَايَةُ مَسْرُورٍ وَابْنِ الْقَارِبِيِّ / Masrūr and Ibn al-Qāribī). The anecdote has no heading beyond ومما يحكى, so the run named it by content; Ibn al-Qāribī himself first appears in Night 400 (the `about` says so). Change `part` here and in stories.json if the owner prefers.
+- Emends (emend.json): P1325L07 وجدة→وجده (ة for ه on the pronoun, as in Night 397); P1326L02 اى→الى (lām lost).
+- Doubtful, kept as printed and noted: مقاولة الجمال على الرزم (no bargaining mentioned earlier); ما صنع (subject open); الموردة (mawrida; mawrada possible); انكر ('found strange' rather than 'denied'); وعرفه (form II); وضع (active; wuḍiʿa possible); الاربع رزم القماش; لم تنفك ('had not come undone'); نزل القماش (form II nazzala; form I possible); وداعة الله (a blessing, used like wadīʿa); شيٌ. الجمال without shadda (P1325L17, P1326L06) read as the camel-driver.
+- شهر زاد in two words is romanised Shahrazāda; earlier nights vary between that and `Shahra Zāda`.
+- For a later sweep, not changed: the glossary's older وَيَحْسِبُ glossed 'reckons' looks like a mispointing of yaḥsubu.
+- Nothing waits on the owner. Night 400 is next.

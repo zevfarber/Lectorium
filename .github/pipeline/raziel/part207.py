@@ -1,5 +1,7 @@
 # raziel-207: scan p. 43 lines 6-12 (fol. 22a). From the beginning God combined the letters and reckoned stars, signs, seasons and cycles, and assigned each person a star and sign by his future deeds.
-EMEND = []
+EMEND = [
+    (4, "דע", "רע"),
+]
 U = [
 # 1
 ("ומתחלת העולם צרף האותיות וגלגל הדבורים, וחשבונם ומניינם ומספר׳;",
@@ -31,7 +33,7 @@ U = [
  "Kodem beri'ut olam, kedei lehavin ma'ase kol adam ve-tsidkato ve-rish'ato, ve-ligzor al kol echad ve-echad lefi ma'asav he-atid la'asot, bein tov u-vein ra.",
  "Before the creation of the world, in order to understand the deeds of every person, and his righteousness and his wickedness, and to decree upon each and every one according to his deeds that he is going to do, whether good or bad.",
  "This was before the world was created, so as to know every person's deeds, righteous and wicked, and to decree for each one according to what he would do, good or bad.",
- "",
+ "The print has דע for רע.",
  {}),
 # 5
 ("ומנה כוכבי׳ ומזלות עליהם, ומנה כוכבו ומזלו שיזרע בשעת זריעתו ובשעת מולדו, בין טוב ובין רע.",

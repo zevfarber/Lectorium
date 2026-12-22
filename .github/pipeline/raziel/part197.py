@@ -10,12 +10,12 @@ U = [
  "We cannot read this passage with confidence. The print has וממולח, which we take as וממולא, 'filled'. The stages are the quarters of the moon, each about seven days.",
  {"p": True}),
 # 2
-("בזמן שיהיה קרוב לשמש יהיה הרוח, או במזל הרביעי למזל שהולך עם השמש יהיה השנוי לרוחות לימים שבעה, כי כן נתכררו באותות הירח.",
+("בזמן שיהיה קרוב לשמש יהיה הרוח, או במזל הרביעי למזל שהולך עם השמש יהיה השנוי לרוחות לימים שבעה, כי כן נתבררו באותות הירח.",
  "בִּזְמַן שֶׁיִּהְיֶה קָרוֹב לַשֶּׁמֶשׁ יִהְיֶה הָרוּחַ אוֹ בַּמַּזָּל הָרְבִיעִי לַמַּזָּל שֶׁהוֹלֵךְ עִם הַשֶּׁמֶשׁ יִהְיֶה הַשִּׁנּוּי לָרוּחוֹת לְיָמִים שִׁבְעָה כִּי כֵן נִתְבָּרְרוּ בְּאוֹתוֹת הַיָּרֵחַ",
  "Bi-zman she-yihye karov la-shemesh yihye ha-ruach, o ba-mazzal ha-revi'i la-mazzal she-holekh im ha-shemesh yihye ha-shinnui la-ruchot le-yamim shiv'a, ki khen nitbareru be-otot ha-yareach.",
  "At the time that it is near the sun there will be the wind, or in the fourth sign from the sign that goes with the sun there will be the change of the winds, for seven days; for so they were made clear by the signs of the moon.",
  "When the moon is near the sun the wind will come; and when it stands in the fourth sign from the sun's sign, the winds will change, for seven days. This is what the signs of the moon have shown.",
- "The fourth sign from the sun is a quarter of the zodiac away, that is, the half moon. The print has נתכררו for נתבררו, 'were made clear' (כ for ב).",
+ "The fourth sign from the sun is a quarter of the zodiac away, that is, the half moon.",
  {}),
 # 3
 ("והירח ראוי לראות ולהבין ולהשכיל אותות סימנים מטר ג׳ ימים למולדת, או לאחר ג׳ ימים למולדה, למלואה להיות שלמה, ולמחצה הירח להיות חציו של ירח ממדת מלואו.",
@@ -34,11 +34,11 @@ U = [
  "The print has מועדו, read מועדי, 'the set times of'.",
  {}),
 # 5
-("אם הירח רקיק זך ושחור, ולא יראה בו מאומה עופל, יגיד על תכונות האויר ויושרו.",
+("אם הירח רקיק זך וטהור, ולא יראה בו מאומה עופל, יגיד על תכונות האויר ויושרו.",
  "אִם הַיָּרֵחַ רָקִיק זַךְ וְטָהוֹר וְלֹא יֵרָאֶה בּוֹ מְאוּמָה אֹפֶל יַגִּיד עַל תְּכוּנוֹת הָאֲוִיר וְיָשְׁרוֹ",
  "Im ha-yareach rakik zakh ve-tahor, ve-lo yera'e bo me'uma ofel, yaggid al tekhunot ha-avir ve-yoshro.",
  "If the moon is thin, clear and pure, and no darkness at all is seen in it, it tells of the conditions of the air and its fairness.",
  "If the moon is thin, clear and bright with no shadow in it at all, it foretells fair weather.",
- "The print seems to have ושחור, 'and black', which cannot be right next to 'clear'; we read וטהור, 'and pure', and cannot read it with confidence. עופל is read as ofel, 'darkness'.",
+ "עופל is read as ofel, 'darkness'.",
  {}),
 ]

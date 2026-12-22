@@ -18,9 +18,9 @@ U = [
  "",
  {}),
 # 3
-("לכן כ״ב ממין בפסוק: ויאמר ה׳ אל משה אמור אל אהרן קח מטך ונטה את ידך על מימי מצרים על נהרותם על יאוריהם ועל אגמיהם וגו׳.",
- "לָכֵן עֶשְׂרִים-וּשְׁתַּיִם מֵמִין בַּפָּסוּק וַיֹּאמֶר אֲדֹנָי אֶל מֹשֶׁה אֱמֹר אֶל אַהֲרֹן קַח מַטְּךָ וּנְטֵה אֶת יָדְךָ עַל מֵימֵי מִצְרַיִם עַל נַהֲרֹתָם עַל יְאֹרֵיהֶם וְעַל אַגְמֵיהֶם וְגוֹמֵר",
- "Lakhen esrim-u-shtayim memin ba-pasuk: va-yomer Adonay el Moshe emor el Aharon kach mattekha u-nete et yadekha al meimei Mitsrayim al naharotam al ye'oreihem ve-al agmeihem ve-gomer.",
+("לכך כ״ב ממין בפסוק: ויאמר ה׳ אל משה אמור אל אהרן קח מטך ונטה את ידך על מימי מצרים על נהרותם על יאוריהם ועל אגמיהם וגו׳.",
+ "לְכָךְ עֶשְׂרִים-וּשְׁתַּיִם מֵמִין בַּפָּסוּק וַיֹּאמֶר אֲדֹנָי אֶל מֹשֶׁה אֱמֹר אֶל אַהֲרֹן קַח מַטְּךָ וּנְטֵה אֶת יָדְךָ עַל מֵימֵי מִצְרַיִם עַל נַהֲרֹתָם עַל יְאֹרֵיהֶם וְעַל אַגְמֵיהֶם וְגוֹמֵר",
+ "Lekhakh esrim-u-shtayim memin ba-pasuk: va-yomer Adonay el Moshe emor el Aharon kach mattekha u-nete et yadekha al meimei Mitsrayim al naharotam al ye'oreihem ve-al agmeihem ve-gomer.",
  "Therefore twenty-two mems in the verse: 'And the Lord said to Moses: say to Aaron, take your staff and stretch out your hand over the waters of Egypt, over their rivers, over their canals and over their pools', etc.",
  "That is why the verse has twenty-two mems: 'The Lord said to Moses, Say to Aaron, Take your staff and stretch out your hand over the waters of Egypt, over their rivers, their canals and their pools', and so on.",
  "Exodus 7:19. The whole verse does contain twenty-two mems, counting final mems.",

@@ -1,5 +1,7 @@
 # raziel-199: scan p. 42 lines 17-20 (fol. 21b). Two or three halos; their colours and cracks; a round halo round the rising sun.
-EMEND = []
+EMEND = [
+    (2, "ותתבעקנה", "ותתבקענה"),
+]
 U = [
 # 1
 ("ואם יהיו ב׳ או ג׳, מגידת על סתיו וגשם ורוח.",
@@ -15,7 +17,7 @@ U = [
  "Im yihyu mekhurkamot ke-donag ve-titbakka'na mi-tsad echad, me-oto ha-tsad yavo'u avim.",
  "If they are sallow like wax and split open on one side, from that side the clouds will come.",
  "If the halos are yellow as wax and break open on one side, the clouds will come from that side.",
- "",
+ "The print has ותתבעקנה for ותתבקענה.",
  {}),
 # 3
 ("ואם יהיו מועלט (נ״א מועטות) ועבות, או ירקרקות ומכורכמות, או שחורות, ותראה כמבוקעות כולנה, וכמו שתהיינה גדולות כן יהיה אף סערת האויר ושנוי לרוב.",

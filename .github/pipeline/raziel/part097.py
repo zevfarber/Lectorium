@@ -9,7 +9,9 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (8, "הארץ קצותם", "השמים קצותם"),
+]
 
 U = [
 # 1
@@ -74,6 +76,6 @@ U = [
  "Hen ha-shamayim ketsotam le-matta ve-tokhan le-ma'la, kol ha-beriyyot yoshvim tachteihen ka-ohel lashavet.",
  "Behold the heavens: their ends below and their middle above; all the creatures sit beneath them, as a tent to dwell in.",
  "So it is with the heavens: their edges are down and their middle is up, and every creature lives beneath them as in a tent.",
- "The close repeats Isaiah 40:22 from unit 3.",
+ "The close repeats Isaiah 40:22 from unit 3. The print has הארץ for השמים.",
  {}),
 ]

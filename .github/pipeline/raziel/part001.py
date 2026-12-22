@@ -4,10 +4,11 @@
 # Each unit: (t, v, tr, l, i, n, flags)
 
 EMEND = [
-    # (unit, printed, read) — clear misprints / damaged type, corrected in t and named in the note
     (9, "לעבור", "לעבוד"),
     (16, "חכול", "חמול"),
     (17, "הכסה", "תכסה"),
+    (1, "שיגרש", "שנגרש"),
+    (5, "השואני", "השיאני"),
 ]
 
 U = [
@@ -17,7 +18,7 @@ U = [
  "Zo tfilat Adam ha-rishon she-hitpalel be-sha'a she-nigrash mi-Gan Eden ve-ad she-nitan lo ha-sefer ha-kadosh ha-ze.",
  "This is the prayer of Adam the First, that he prayed at the hour that he was driven from the Garden of Eden, and until this holy book was given to him.",
  "This is the prayer that Adam, the first man, prayed from the hour he was driven out of the Garden of Eden until this holy book was given to him.",
- "The first four words are the heading, set in a decorated frame in the print (shown below); the sentence runs straight on from it. אדם הראשון, 'the first Adam', is the rabbinic name for Adam as the first human being. ועד שנתן לו: the prayer covers the whole time from the expulsion until the book came. שנתן is read here as the passive נִתַּן, 'was given'; it could also be נָתַן, 'he (the angel) gave'.",
+ "The first four words are the heading, set in a decorated frame in the print (shown below); the sentence runs straight on from it. אדם הראשון, 'the first Adam', is the rabbinic name for Adam as the first human being. ועד שנתן לו: the prayer covers the whole time from the expulsion until the book came. שנתן is read here as the passive נִתַּן, 'was given'; it could also be נָתַן, 'he (the angel) gave'. The print has שיגרש for שנגרש.",
  {"p": True, "fig": [{"f": "title.png", "w": 765, "h": 303, "cap": "The heading as printed: זו תפלת אדם הראשון (Amsterdam 1701, fol. 3a)"}]}),
 # 2
 ("ויתחנן לפני הגבורה ויאמר: ה׳ אלהי העולם, אתה בראת את כל העולם להדר יקר חסין, ותעשה כרצונך, ומלכותך נצח נצחים, ותפארתך לדור ודור.",
@@ -48,7 +49,7 @@ U = [
  "Ve-ha-nachash he-arum ha-arur hishi'ani be-ets ta'ava chemed, ve-od she-eshet cheiki hishi'a oti,",
  "And the serpent, the cunning, the cursed, beguiled me with the tree of desire [and] delight, and further, that the wife of my bosom beguiled me,",
  "But the cunning, cursed serpent led me astray with the tree of desire and delight, and the wife of my bosom led me astray too,",
- "Every word picks up Genesis 3. The serpent was ערום, 'cunning' (3:1), and was cursed, ארור (3:14). The tree was תאוה, 'a desire', to the eyes and נחמד, 'desirable' (3:6). Eve's excuse was הנחש השיאני, 'the serpent beguiled me' (3:13); here Adam uses the same verb of the serpent and then of her. אשת חיקך, 'the wife of your bosom', is from Deut 13:7.",
+ "Every word picks up Genesis 3. The serpent was ערום, 'cunning' (3:1), and was cursed, ארור (3:14). The tree was תאוה, 'a desire', to the eyes and נחמד, 'desirable' (3:6). Eve's excuse was הנחש השיאני, 'the serpent beguiled me' (3:13); here Adam uses the same verb of the serpent and then of her. אשת חיקך, 'the wife of your bosom', is from Deut 13:7. The print has השואני for השיאני.",
  {}),
 # 6
 ("ולא הודעתני מה יהיה, ומה יהיה לבני, ומה יבא עלי ולדורות הבאים אחרי.",
@@ -59,7 +60,7 @@ U = [
  "This is Adam's real complaint, and the subject of the whole book: he does not know the future. Raziel's answer will be a book that tells it.",
  {}),
 # 7
-("וידעתי ובינותי כי לא יצדק לפניך כל חי, ומה כחי להעיז פני נגדך?",
+("וידעתי ובינותו כי לא יצדק לפניך כל חי, ומה כחי להעיז פני נגדך?",
  "וְיָדַעְתִּי וּבִינוֹתִי כִּי לֹא יִצְדַּק לְפָנֶיךָ כָּל חָי וּמַה כֹּחִי לְהָעֵז פָּנַי נֶגְדְּךָ",
  "Ve-yadati u-vinoti ki lo yitsdak lefanekha kol chai, u-ma kochi le-ha'ez panai negdekha?",
  "And I knew and I understood that no living one will be righteous before you, and what is my strength to make bold my face against you?",
@@ -99,12 +100,12 @@ U = [
  "ואני בער ולא אדע is Ps 73:22 word for word. The irony is deliberate: the tree of knowledge took his knowledge away. This is the frame of the whole book. What Adam lost at the expulsion, knowledge of the world's workings and of the future, Raziel's book gives back.",
  {}),
 # 12
-("ועתה אל רחום וחנון, שוב ברחמיך הרבים על ראש יצירתיך, ועל רוח שנפחת, ועל נפש שנתת; קרבני בחסדך,",
- "וְעַתָּה אֵל רַחוּם וְחַנּוּן שׁוּב בְּרַחֲמֶיךָ הָרַבִּים עַל רֹאשׁ יְצִירוֹתֶיךָ וְעַל רוּחַ שֶׁנָּפַחְתָּ וְעַל נֶפֶשׁ שֶׁנָּתַתָּ קָרְבֵנִי בְּחַסְדֶּךָ",
- "Ve-ata, El rachum ve-chanun, shuv be-rachamekha ha-rabim al rosh yetsirotekha, ve-al ruach she-nafachta, ve-al nefesh she-natata; korveni be-chasdekha,",
- "And now, God merciful and gracious, return in your many mercies upon the head of your creations, and upon the breath that you blew, and upon the soul that you gave; bring me near in your kindness,",
- "And now, merciful and gracious God, turn again in your great mercy to the first of your creatures, to the breath you breathed and the soul you gave. Draw me near in your loving-kindness,",
- "The print sets אל as a single ligature letter (ﭏ), common in old Hebrew type. אל רחום וחנון is from Exod 34:6. ראש יצירתיך, 'the head of your creatures', is Adam himself, first made and set over the rest. רוח שנפחת recalls Gen 2:7, וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים. קרבני is read here as an imperative, קָרְבֵנִי, 'bring me near'; it could also go with what comes before ('the soul you set within me'), and the unpointed print does not decide.",
+("ועתה אל רחום וחנון, שוב ברחמיך הרבים על ראש יצירתיך, ועל רוח שנפחת, ועל נפש שנתת; קדמני בחסדך,",
+ "וְעַתָּה אֵל רַחוּם וְחַנּוּן שׁוּב בְּרַחֲמֶיךָ הָרַבִּים עַל רֹאשׁ יְצִירוֹתֶיךָ וְעַל רוּחַ שֶׁנָּפַחְתָּ וְעַל נֶפֶשׁ שֶׁנָּתַתָּ קַדְּמֵנִי בְּחַסְדֶּךָ",
+ "Ve-ata, El rachum ve-chanun, shuv be-rachamekha ha-rabim al rosh yetsirotekha, ve-al ruach she-nafachta, ve-al nefesh she-natata; kadmeni be-chasdekha,",
+ "And now, God merciful and gracious, return in your many mercies upon the head of your creations, and upon the breath that you blew, and upon the soul that you gave; come to meet me in your kindness,",
+ "And now, merciful and gracious God, turn again in your great mercy to the first of your creatures, to the breath you breathed and the soul you gave. Come to meet me with your loving-kindness,",
+ "The print sets אל as a single ligature letter (ﭏ), common in old Hebrew type. אל רחום וחנון is from Exod 34:6. ראש יצירתיך, 'the head of your creatures', is Adam himself, first made and set over the rest. רוח שנפחת recalls Gen 2:7, וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים.",
  {"p": True}),
 # 13
 ("כי אתה חסיד, ארך אפים ורב חסד.",
@@ -243,9 +244,9 @@ U = [
  "ויקרא באזני, 'read in the ears of', is to read aloud to someone, as Moses read the book of the covenant באזני העם at Sinai (Exod 24:7).",
  {"p": True}),
 # 30
-("ויהי כשמע אדם את דברי הספר הקדוש הזה מפי רזיאל המלאך, ויפול על פניו מרעיד.",
- "וַיְהִי כִּשְׁמוֹעַ אָדָם אֶת דִּבְרֵי הַסֵּפֶר הַקָּדוֹשׁ הַזֶּה מִפִּי רָזִיאֵל הַמַּלְאָךְ וַיִּפּוֹל עַל פָּנָיו מַרְעִיד",
- "Va-yehi ki-shmo'a Adam et divrei ha-sefer ha-kadosh ha-ze mi-pi Razi'el ha-mal'akh, va-yipol al panav mar'id.",
+("ויהי כשמעו אדם את דברי הספר הקדוש הזה מפי רזיאל המלאך, ויפול על פניו מרעיד.",
+ "וַיְהִי כְּשָׁמְעוֹ אָדָם אֶת דִּבְרֵי הַסֵּפֶר הַקָּדוֹשׁ הַזֶּה מִפִּי רָזִיאֵל הַמַּלְאָךְ וַיִּפּוֹל עַל פָּנָיו מַרְעִיד",
+ "Va-yehi ke-shom'o Adam et divrei ha-sefer ha-kadosh ha-ze mi-pi Razi'el ha-mal'akh, va-yipol al panav mar'id.",
  "And it was, when Adam heard the words of this holy book from the mouth of Raziel the angel, and he fell on his face trembling.",
  "When Adam heard the words of this holy book from the angel Raziel's mouth, he fell on his face, trembling.",
  "Daniel again: in Dan 10:9–11 Daniel falls on his face at the angel's words and then stands up מַרְעִיד, 'trembling'. ויהי כ... ויפול: biblical narrative, 'and it came to pass when..., that he fell'; English drops the second 'and'.",

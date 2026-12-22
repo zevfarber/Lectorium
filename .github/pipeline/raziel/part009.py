@@ -9,7 +9,9 @@
 # Each unit: (t, v, tr, l, i, n, flags).
 from part007 import NAME_V
 
-EMEND = []
+EMEND = [
+    (6, "וכרבום", "וכרכום"),
+]
 
 CAP = " as printed (Amsterdam 1701): the names are read from worn type, so check them here"
 FIG = {
@@ -199,3 +201,37 @@ for _k, (_t, _v, _tr, _nm, _l, _i, _n, _p) in enumerate(S, 1):
     if _nm:
         _fl["nmw"] = _nm
     U.append((_t, _fill(_v, _nm), _fill(_tr, _nm, True), _l, _i, _n, _fl))
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (0, 0, "ואלה שמות התהום: נתקתר אחד, ושרה צפניאל; בשנית סיספטן, ושרה אתיאל; בשלישית אשר ש״ך, ושרה אבאבאות; ברביעית האי״תוב, ושרה בפניאל:"),
+    (0, 1, "וְאֵלֶּה שְׁמוֹת הַתְּהוֹם נַתַקַתַר אֶחָד וְשָׂרָהּ צַפַנִיאֵל בַּשֵּׁנִית סִיסַפַטַן וְשָׂרָהּ אַתִיאֵל בַּשְּׁלִישִׁית אַשַׁר שַׁךְ וְשָׂרָהּ אַבַאַבַאוֹת בָּרְבִיעִית הַאִיתוֹב וְשָׂרָהּ בַּפַנִיאֵל"),
+    (0, 2, "Ve-ele shemot ha-tehom: Natakatar echad, ve-sara Tsafaniel; ba-shenit Sisafatan, ve-sara Atiel; ba-shlishit Ashar Shakh, ve-sara Ava'avaot; ba-revi'it Haitov, ve-sara Bafaniel:"),
+    (0, 3, "And these [are] the names of the deep: Natakatar [is] one, and its prince Tsafaniel; in the second, Sisafatan, and its prince Atiel; in the third, Ashar Shakh, and its prince Ava'avaot; in the fourth, Haitov, and its prince Bafaniel."),
+    (0, 4, "These are the names of the deep: Natakatar in the first season, with its prince Tsafaniel; Sisafatan in the second, with Atiel; Ashar Shakh in the third, with Ava'avaot; and Haitov in the fourth, with Bafaniel."),
+    (0, 6, {'p': True, 'fig': [{'f': 'p12b.png', 'w': 1200, 'h': 86, 'cap': 'The deep and the angels of fire as printed (Amsterdam 1701): the names are read from worn type, so check them here'}], 'nmw': ['נתקתר', 'צפניאל', 'סיספטן', 'אתיאל', 'אשר', 'ש״ך', 'אבאבאות', 'האי״תוב', 'בפניאל']}),
+    (3, 0, "ואלה הם המלאכי׳ המשרתים בים ובכל חיות: שבוקיתי״אל זכורתי״אל תרכי״אל. אם בקשת להשליך דבר בים, כתוב השמות האלה, נקיטי״אל רגונה, עם שמות התקופה, ותשליך לים, ועשה חפצך אם רע, וכתוב בציץ של כסף:"),
+    (3, 1, "וְאֵלֶּה הֵם הַמַּלְאָכִים הַמְשָׁרְתִים בַּיָּם וּבְכָל חַיּוֹת שַׁבוֹקִיתִיאֵל זַכוֹרַתִיאֵל תַרַכִיאֵל אִם בִּקַּשְׁתָּ לְהַשְׁלִיךְ דָּבָר בַּיָּם כְּתֹב הַשֵּׁמוֹת הָאֵלֶּה נַקִיטִיאֵל רַגוּנָה עִם שְׁמוֹת הַתְּקוּפָה וְתַשְׁלִיךְ לַיָּם וַעֲשֵׂה חֶפְצְךָ אִם רַע וּכְתֹב בְּצִיץ שֶׁל כֶּסֶף"),
+    (3, 2, "Ve-ele hem ha-mal'akhim ha-meshartim ba-yam u-ve-khol chayot: Shavokitiel Zakhoratiel Tarakhiel. Im bikashta lehashlikh davar ba-yam, ktov ha-shemot ha-ele, Nakitiel Raguna, im shemot ha-tkufa, ve-tashlikh la-yam, va-ase cheftsekha im ra, u-khtov be-tsits shel kesef:"),
+    (3, 3, "And these are the angels who serve in the sea and in all living creatures: Shavokitiel, Zakhoratiel, Tarakhiel. If you have sought to throw a thing into the sea, write these names, Nakitiel Raguna, with the names of the season, and you will throw [it] into the sea, and do your desire, even if evil; and write [it] on a plate of silver."),
+    (3, 4, "These are the angels who serve in the sea and in all its creatures: Shavokitiel, Zakhoratiel and Tarakhiel. If you want to throw something into the sea, write these names, Nakitiel Raguna, with the names of the season, throw it into the sea, and do what you want, even something harmful. Write them on a silver plate."),
+    (3, 6, {'p': True, 'fig': [{'f': 'p12c.png', 'w': 1200, 'h': 86, 'cap': 'The angels of the sea as printed (Amsterdam 1701): the names are read from worn type, so check them here'}], 'nmw': ['שבוקיתי״אל', 'זכורתי״אל', 'תרכי״אל', 'נקיטי״אל', 'רגונה']}),
+    (4, 0, "אלה הם המלאכים המושלים על המטר: אם יהיה בצורת ובקשת להתפלל על מטר, עשה זאת, והתפלל ואמור בשם מערוכות מלכי׳אל מרמרמ׳ות נוהטי׳אל סבני׳אל קכתי׳אל תני״אל גדי״אל כרמי״אל ישעי״ה מטרי׳אל ליתי׳אל;"),
+    (4, 1, "אֵלֶּה הֵם הַמַּלְאָכִים הַמּוֹשְׁלִים עַל הַמָּטָר אִם יִהְיֶה בַּצֹּרֶת וּבִקַּשְׁתָּ לְהִתְפַּלֵּל עַל מָטָר עֲשֵׂה זֹאת וְהִתְפַּלֵּל וֶאֱמֹר בְּשֵׁם מַעַרוֹכוֹת מַלְכִּיאֵל מַרַמַרַמוֹת נוֹהַטִיאֵל סַבַנִיאֵל קַכַתִיאֵל תַנִיאֵל גַדִיאֵל כַּרְמִיאֵל יַשַׁעִיָה מַטַרִיאֵל לִיתִיאֵל"),
+    (4, 2, "Ele hem ha-mal'akhim ha-moshlim al ha-matar: im yihye batsoret u-vikashta lehitpalel al matar, ase zot, ve-hitpalel ve-emor be-shem Maarokhot Malkiel Maramaramot Nohatiel Savaniel Kakhatiel Taniel Gadiel Karmiel Yashaia Matariel Litiel;"),
+    (4, 5, ""),
+    (5, 5, "שכוי is the rooster of Job 38:36, as the rabbis read it. Covering the blood is the biblical law for slaughtered birds (Lev 17:13). Myrrh and frankincense are the Temple's incense spices. ודבש is read for a worn word that looks like ורבש; 'honey' comes back in the next paragraph. The print has וכרבום for וכרכום."),
+    (8, 0, "אלה הם המלאכים המושלים בכל חיות רעות, כגון דובים ואריות וזאבים, שהמזכיר כנגדם יסגרו ויסתמו את פיהם ממך; ואלה הם: מתני״אל אפתי״אל ובהיל״אל ומכמי״אל. סגרו פום חיותא אלין ממני במימר קדוש רב, ובחז׳אל ושמשי״אל, ועבור ואל תירא:"),
+    (8, 1, "אֵלֶּה הֵם הַמַּלְאָכִים הַמּוֹשְׁלִים בְּכָל חַיּוֹת רָעוֹת כְּגוֹן דֻּבִּים וַאֲרָיוֹת וּזְאֵבִים שֶׁהַמַּזְכִּיר כְּנֶגְדָּם יִסָּגְרוּ וְיִסָּתְמוּ אֶת פִּיהֶם מִמְּךָ וְאֵלֶּה הֵם מַתַנִיאֵל אַפַתִיאֵל וּבַּהִילַאֵל וּמַכַמִיאֵל סְגֻרוּ פּוּם חֵיוָתָא אִלֵּין מִמֶּנִּי בְּמֵימַר קַדִּישׁ רַב וּבַּחַזַאֵל וּשִׁמְשִׁיאֵל וַעֲבֹר וְאַל תִּירָא"),
+    (8, 2, "Ele hem ha-mal'akhim ha-moshlim be-khol chayot ra'ot, kegon dubim va-arayot u-ze'evim, she-ha-mazkir kenegdam yissageru ve-yisatmu et pihem mimkha; ve-ele hem: Mataniel Afatiel u-Bahilael u-Makhamiel. Sguru pum cheivata ilein mimeni be-meimar kadish rav, u-Bachazael u-Shimshiel, va-avor ve-al tira:"),
+    (8, 3, "These are the angels who rule over all evil beasts, such as bears and lions and wolves, that he who mentions [them] against them, they will be shut and their mouth will be stopped from you; and these are they: Mataniel, Afatiel, and Bahilael, and Makhamiel. 'Shut the mouth of these beasts from me, by the word of the great Holy One', and Bachazael, and Shimshiel; and pass on and do not fear."),
+    (8, 5, "The spell's words are Aramaic: סגרו פום חיותא אלין, 'shut the mouth of these beasts', as Daniel says of the lions (Dan 6:23, וּסְגַר פֻּם אַרְיָוָתָא)."),
+    (12, 0, "ובלכתך בדרך ונפלו עליך רודפי׳ בדרך, וראית׳ טרם יראוך, וסרת מן הדרך אל השד׳, ושמת שתי ידיך על ראשך, וקראת את השמש בתקופתו, עוד לא ייראוך; ואם טרם ראיתם ראוך, אמור את השם ג׳ פעמים, ועוד לא יראוך; ואם תפשוך ונפילת בידם, אמור את השם למפרע, ותמלט:"),
+    (16, 0, "ואם לא נשמעו דבריך, וידעת כי פשע ועון יש בידך, או פנים הכלמת, או מצוה איחרת לעשו׳ ושכבת, והתפלל התפלה האמורה בספר הזה, והזכרת את השם שיעלה על לבבך, וישברו אויבך לפניך, ותצדק:"),
+    (16, 1, "וְאִם לֹא נִשְׁמְעוּ דְּבָרֶיךָ וְיָדַעְתָּ כִּי פֶּשַׁע וְעָוֹן יֵשׁ בְּיָדְךָ אוֹ פָּנִים הִכְלַמְתָּ אוֹ מִצְוָה אֵחַרְתָּ לַעֲשׂוֹת וְשָׁכַבְתָּ וְהִתְפַּלֵּל הַתְּפִלָּה הָאֲמוּרָה בַּסֵּפֶר הַזֶּה וְהִזְכַּרְתָּ אֶת הַשֵּׁם שֶׁיַּעֲלֶה עַל לְבָבְךָ וְיִשָּׁבְרוּ אוֹיְבֶיךָ לְפָנֶיךָ וְתִצְדַּק"),
+    (16, 2, "Ve-im lo nishme'u devarekha, ve-yadata ki pesha ve-avon yesh be-yadkha, o panim hikhlamta, o mitsva icharta la'asot ve-shakhavta, ve-hitpalel ha-tfila ha-amura ba-sefer ha-ze, ve-hizkarta et ha-shem she-ya'ale al levavkha, ve-yishavru oyvekha lefanekha, ve-titsdak:"),
+    (16, 3, "And if your words were not heard, and you knew that transgression and iniquity are in your hand, or you shamed a face, or a commandment you delayed to do, then lie down and pray the prayer said in this book, and you mentioned the name that comes up on your heart, and your enemies will be broken before you, and you will be justified."),
+    (16, 4, "If your words are not heard, and you know that there is sin and guilt on you, that you have shamed someone, or put off a commandment, then lie down and pray the prayer given in this book and say the name that comes to your mind, and your enemies will be broken before you, and you will be in the right."),
+    (18, 0, "ואם תחפץ לעמוד על סימא להעלות כסף וזהב הטמונים בארץ, ולקחת ציץ זהב מזוקק שבעתים, וכתוב עליו כ״א אות מהשם הזה הקדוש והטהור, וקשרתו בפתיל תכלת;"),
+    (18, 5, "סימא is Aramaic for a treasure. 'Refined sevenfold' is from Ps 12:7, and the blue thread (פתיל תכלת) is the thread of the tassels (Num 15:38). כ״א is the letter-numeral 21, read 'twenty-one'."),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

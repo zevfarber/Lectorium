@@ -1,5 +1,7 @@
 # raziel-209: scan p. 43 lines 16-20 (fol. 22a). Why the evening prayer says 'who changes the times'; the rooster and the clouds; three stars make night (Amos 4:13).
-EMEND = []
+EMEND = [
+    (1, "שבת", "שבה"),
+]
 U = [
 # 1
 ("ובמזלות המאורים שבה יראו כל הזמנים; לכך אומרי׳ בלילה: ומחליף את הזמנים ומשתנה העתים, ולא בשחרית.",
@@ -7,15 +9,15 @@ U = [
  "U-ve-mazzelot ha-me'orim she-bah yera'u kol ha-zemannim; lekhakh omerim ba-layla: u-machalif et ha-zemannim u-meshanne ha-ittim, ve-lo be-shacharit.",
  "And in the signs of the lights that are in it all the times are seen; therefore they say at night: and He changes the seasons and alters the times, and not in the morning prayer.",
  "In the night, by the stars and signs, all the seasons can be seen. That is why the evening prayer says 'who alters the times and changes the seasons', and the morning prayer does not.",
- "The first blessing of the evening service (Ma'ariv Aravim) praises God 'who in wisdom opens the gates, and in understanding alters the times and changes the seasons'; the morning blessing has no such words. The print has ומשתנה, read as the Piel ומשנה.",
+ "The first blessing of the evening service (Ma'ariv Aravim) praises God 'who in wisdom opens the gates, and in understanding alters the times and changes the seasons'; the morning blessing has no such words. The print has ומשתנה, read as the Piel ומשנה. The print has שבת for שבה.",
  {"p": True}),
 # 2
-("והתרנגול כשממשכים לקרוא בלילה, ישתנה הזמן, ולמחר יהיו עננים, כי הענן נכנס בחרטומו.",
- "וְהַתַּרְנְגוֹל כְּשֶׁמַּמְשִׁיךְ לִקְרוֹא בַּלַּיְלָה יִשְׁתַּנֶּה הַזְּמַן וּלְמָחָר יִהְיוּ עֲנָנִים כִּי הֶעָנָן נִכְנָס בְּחַרְטוּמוֹ",
- "Ve-ha-tarnegol ke-she-mamshikh likro ba-layla, yishtanne ha-zeman, u-le-machar yihyu ananim, ki he-anan nikhnas be-chartumo.",
- "And the rooster, when it keeps on calling at night, the weather will change, and tomorrow there will be clouds, for the cloud enters its beak.",
- "When the rooster keeps crowing at night, the weather will change and there will be clouds the next day, because the cloud gets into its beak.",
- "The print has כשממשכים, plural; we read it as the singular.",
+("והתרנגול כשמשכים לקרוא בלילה, ישתנה הזמן, ולמחר יהיו עננים, כי הענן נכנס בחרטומו.",
+ "וְהַתַּרְנְגוֹל כְּשֶׁמַּשְׁכִּים לִקְרוֹא בַּלַּיְלָה יִשְׁתַּנֶּה הַזְּמַן וּלְמָחָר יִהְיוּ עֲנָנִים כִּי הֶעָנָן נִכְנָס בְּחַרְטוּמוֹ",
+ "Ve-ha-tarnegol ke-she-mashkim likro ba-layla, yishtanne ha-zeman, u-le-machar yihyu ananim, ki he-anan nikhnas be-chartumo.",
+ "And the rooster, when it rises early to call at night, the weather will change, and tomorrow there will be clouds, for the cloud enters its beak.",
+ "When the rooster rises early and crows at night, the weather will change and there will be clouds the next day, because the cloud gets into its beak.",
+ "",
  {}),
 # 3
 ("ופעמים לבנה בלילה, פעמים אינה מאירה; זהו ומחליף את הזמנים ומשנה עתים.",
@@ -26,7 +28,7 @@ U = [
  "",
  {}),
 # 4
-("ובשלשה כוכבים לילה, וזהו המבדיל בין יום ובין לילה; אבל בבקר, אף על פי שראו עשרה, חשוב יום.",
+("ובשלשה כוכבים לילה, זהו המבדיל בין יום ובין לילה; אבל בבקר, אף על פי שראו עשרה, חשוב יום.",
  "וּבִשְׁלֹשָׁה כּוֹכָבִים לַיְלָה וְזֶהוּ הַמַּבְדִּיל בֵּין יוֹם וּבֵין לַיְלָה אֲבָל בַּבֹּקֶר אַף עַל פִּי שֶׁרָאוּ עֲשָׂרָה חָשׁוּב יוֹם",
  "U-vi-shelosha kokhavim layla, ve-zehu ha-mavdil bein yom u-vein layla; aval ba-boker, af al pi she-ra'u asara, chashuv yom.",
  "And with three stars it is night, and this is what divides between day and night; but in the morning, even though they saw ten, it is counted day.",

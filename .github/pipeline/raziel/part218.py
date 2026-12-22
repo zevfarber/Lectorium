@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("וברקיע השני נהר דינור אחד, שהמזלות נרונין ממנו;",
- "וּבָרָקִיעַ הַשֵּׁנִי נְהַר דִּינוּר אֶחָד שֶׁהַמַּזָּלוֹת נִזּוֹנִין מִמֶּנּוּ",
- "U-va-rakia ha-sheni nehar dinur echad, she-ha-mazzalot nizzonin mimmennu;",
- "And in the second firmament is one River of Fire, that the signs are fed from it;",
- "In the second firmament there is a River of Fire, and the signs draw their sustenance from it;",
- "The print has נרונין; we read ניזונין, 'are fed' (ר and ז are easily confused in worn type), but we cannot read the word with confidence.",
+("וברקיע השני נהר דינור אחד, שהמזלות נדונין ממנו;",
+ "וּבָרָקִיעַ הַשֵּׁנִי נְהַר דִּינוּר אֶחָד שֶׁהַמַּזָּלוֹת נִדּוֹנִין מִמֶּנּוּ",
+ "U-va-rakia ha-sheni nehar dinur echad, she-ha-mazzalot nidonin mimmennu;",
+ "And in the second firmament is one River of Fire, that the signs are judged by it;",
+ "In the second firmament there is a River of Fire, and the signs are judged by it;",
+ "נדונין is 'are judged'; in Daniel 7:10 too the river of fire flows before the throne of judgment.",
  {"p": True}),
 # 2
 ("שאמרו רבותינו: אלמלא זנב כימה בדינור, אין ניצול מפני הקור.",
@@ -82,11 +82,11 @@ U = [
  "Water thick and dark below, clear above: like Psalm 18:12, 'darkness of waters, thick clouds of the skies'.",
  {}),
 # 11
-("כתיב: ולחשך קרא לילה, כלומר במקר חשכת נקרא מקום לילה, כשהיה חמה הולך שם בלילה.",
+("כתיב: ולחשך קרא לילה, כלומר במקו׳ חשכת נקרא מקום לילה, כשהיה חמה הולך שם בלילה.",
  "כְּתִיב וְלַחֹשֶׁךְ קָרָא לָיְלָה כְּלוֹמַר בִּמְקוֹם חֶשְׁכַת נִקְרָא מְקוֹם לַיְלָה כְּשֶׁהָיָה חַמָּה הוֹלֵךְ שָׁם בַּלַּיְלָה",
  "Ketiv: ve-la-choshekh kara layla, kelomar bi-mkom cheshkhat nikra mekom layla, ke-she-haya chamma holekh sham ba-layla.",
  "It is written: 'and the darkness He called night', that is, in the place of the darkness of is called the place of night, when the sun was going there at night.",
  "As it is written, 'the darkness He called night': the place of the dark waters is called the place of night, because the sun was to travel there at night.",
- "Genesis 1:5. The print has במקר; we read במקום, 'in the place of'. חשכת is a construct form left hanging; we read it as 'the darkness [of the waters]'.",
+ "Genesis 1:5. במקו׳ is short for במקום, 'in the place of'. חשכת is a construct form left hanging; we read it as 'the darkness [of the waters]'.",
  {}),
 ]

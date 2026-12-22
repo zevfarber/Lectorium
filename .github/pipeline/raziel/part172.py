@@ -42,12 +42,12 @@ U = [
  "",
  {"nmw": ["כסיל"]}),
 # 6
-("וקודם ימות החמה הפרי עוקצו אצל שני, וכסיל מחממת ומגדלו, ומושך הנוף מן הגין לעוקץ.",
- "וְקוֹדֶם יְמוֹת הַחַמָּה הַפְּרִי עֻקְצוֹ אֵצֶל שֵׁנִי וּכְסִיל מְחַמֶּמֶת וּמְגַדְּלוֹ וּמוֹשֵׁךְ הַנּוֹף מִן הַגִּין לָעֹקֶץ",
- "Ve-kodem yemot ha-chamma ha-peri uktso etsel sheni, u-Khsil mechammemet u-megaddelo, u-moshekh ha-nof min ha-gin la-okets.",
- "And before the days of heat the fruit, its stalk is beside [the] second; and Kesil warms and makes it grow, and draws the bough from the [?] to the stalk.",
- "Before the hot season the fruit is still close on its stalk; then Kesil warms it and makes it grow, drawing it out along the branch to the stalk.",
- "We cannot read אצל שני or הגין with confidence and translate them word for word.",
+("וקודם ימות החמה הפרי עיקצו אצל שני, וכסיל מחממת ומגדלו, ומושך הנוף מן הנץ לעיקץ.",
+ "וְקוֹדֶם יְמוֹת הַחַמָּה הַפְּרִי עֻקְצוֹ אֵצֶל שֵׁנִי וּכְסִיל מְחַמֶּמֶת וּמְגַדְּלוֹ וּמוֹשֵׁךְ הַנּוֹף מִן הַנֵּץ לָעֹקֶץ",
+ "Ve-kodem yemot ha-chamma ha-peri uktso etsel sheni, u-Khsil mechammemet u-megaddelo, u-moshekh ha-nof min ha-nets la-okets.",
+ "And before the days of heat the fruit, its stalk is beside [the] second; and Kesil warms and makes it grow, and draws the bough from the blossom to the stalk.",
+ "Before the hot season the fruit is still close on its stalk; then Kesil warms it and makes it grow, drawing the branch out from the blossom to the stalk.",
+ "We cannot read אצל שני with confidence and translate it word for word.",
  {"nmw": ["וכסיל"]}),
 # 7
 ("הן אלה קצות דרכיו, ברוך הוא ומבורך שמו, אמן.",

@@ -42,12 +42,12 @@ U = [
  "Psalm 81:4, where ba-kese (spelled בכסה in the Psalm, בכסא here) is read as 'when the moon is covered', as in Rosh Hashanah 8a-b. The horn (shofar) of the verse also echoes the horn-shaped crescent of unit 2.",
  {}),
 # 6
-("תקעו בחודש שופר: שינה אחת מיומו של הקב״ה באים חמה ולבנה שוים לתחלת ליל ד׳, שעת שבתי, בשעה שנבראו.",
- "תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר שָׁנָה אַחַת מִיּוֹמוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא בָּאִים חַמָּה וּלְבָנָה שָׁוִים לִתְחִלַּת לֵיל רְבִיעִי שְׁעַת שַׁבְּתַאי בְּשָׁעָה שֶׁנִּבְרְאוּ",
- "Tik'u va-chodesh shofar: shana achat mi-yomo shel ha-Kadosh-Barukh-Hu ba'im chamma u-levana shavim li-tchillat leil revi'i, she'at Shabbetai, be-sha'a she-nivre'u.",
- "Blow the horn at the new moon: one year of the day of the Holy One, blessed be He, the sun and the moon come equal at the beginning of the eve of the fourth day, the hour of Saturn, at the hour that they were created.",
- "Blow the horn at the new moon: once in a year of God's days, the sun and moon come back level at the start of Wednesday night, in the hour of Saturn, the hour in which they were created.",
- "Berakhot 59b: every twenty-eight years the spring season returns to the hour of Saturn at the onset of Wednesday night, when the lights were made (Genesis 1:14-19, the fourth day). The print has שינה; we read שנה, 'year'. 'A year of God's days' is not explained here; we cannot read this clause with confidence.",
+("תקעו בחודש שופר: שעה אחת מיומו של הקב״ה באים חמה ולבנה שוים לתחלת ליל ד׳, שעת שבתי, בשעה שנבראו.",
+ "תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר שָׁעָה אַחַת מִיּוֹמוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא בָּאִים חַמָּה וּלְבָנָה שָׁוִים לִתְחִלַּת לֵיל רְבִיעִי שְׁעַת שַׁבְּתַאי בְּשָׁעָה שֶׁנִּבְרְאוּ",
+ "Tik'u va-chodesh shofar: sha'a achat mi-yomo shel ha-Kadosh-Barukh-Hu ba'im chamma u-levana shavim li-tchillat leil revi'i, she'at Shabbetai, be-sha'a she-nivre'u.",
+ "Blow the horn at the new moon: one hour of the day of the Holy One, blessed be He, the sun and the moon come equal at the beginning of the eve of the fourth day, the hour of Saturn, at the hour that they were created.",
+ "Blow the horn at the new moon: at one hour of God's day, the sun and moon come back level at the start of Wednesday night, in the hour of Saturn, the hour in which they were created.",
+ "Berakhot 59b: every twenty-eight years the spring season returns to the hour of Saturn at the onset of Wednesday night, when the lights were made (Genesis 1:14-19, the fourth day). 'A year of God's days' is not explained here; we cannot read this clause with confidence.",
  {"nmw": ["שבתי"]}),
 # 7
 ("שלהבת לבנה מגעת לחמה ביום מ׳ מעלות, עובר לתוכו ומכהה את אורו.",

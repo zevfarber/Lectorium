@@ -1,5 +1,7 @@
 # raziel-158: scan p. 38 lines 36-37 (fol. 19b). The sun's great cycle; its four faces.
-EMEND = []
+EMEND = [
+    (2, "במגלול", "כמגלול"),
+]
 U = [
 # 1
 ("ואין חמה יוצאת ונכנסת בו אלא פעם אחת של מחזור הגדול, שבו נבראת חמה.",
@@ -15,7 +17,7 @@ U = [
  "Chamma gelalah hi ki-mgallol ve-nir'e gelula, ve-yesh lah arba'a panim le-arba'a tsedadin.",
  "The sun, its body is like a roller, and it appears round, and it has four faces toward four sides.",
  "The sun is a body like a rolling drum and looks round, and it has four faces turned to the four sides.",
- "We cannot read this clause with confidence. We take גללה as 'its body, its ball', and read the print's ונרצה as ונראה, 'and appears'.",
+ "We cannot read this clause with confidence. We take גללה as 'its body, its ball', and read the print's ונרצה as ונראה, 'and appears'. The print has במגלול for כמגלול.",
  {}),
 # 3
 ("הצד א׳ כחו חם ולח, הצד ב׳ חם ויבש, הצד ג׳ קר ויבש, הצד ד׳ קר ולח, כנגד ד׳ תקופות השנה.",

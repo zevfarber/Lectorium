@@ -18,11 +18,11 @@ U = [
  "Nisan is the first month of the year, and it is fire; fire comes before everything, for light was the first of all things.",
  None, {"p": True}),
 # 2
-("ניסן ראש לתמימות השנה, וטלה אש, והוא מזלו של ניסן, כי טא״ק:",
- "נִיסָן רֹאשׁ לִתְמִימוּת הַשָּׁנָה וְטָלֶה אֵשׁ וְהוּא מַזָּלוֹ שֶׁל נִיסָן כִּי טָלֶה־אַרְיֵה־קֶשֶׁת",
- "Nisan rosh li-tmimut ha-shana, ve-tale esh, ve-hu mazalo shel Nisan, ki tale-arye-keshet.",
- "Nisan is head of the whole year, and the Lamb is fire, and it is the sign of Nisan; for Lamb-Lion-Bow (are fire).",
- "Nisan heads the full round of the year. The Lamb (Aries), the sign of Nisan, is fire, for the fire signs are the Lamb, the Lion and the Bow.",
+("ניסן ראש לחמימות השנה, וטלה אש, והוא מזלו של ניסן, כי טא״ק:",
+ "נִיסָן רֹאשׁ לַחֲמִימוּת הַשָּׁנָה וְטָלֶה אֵשׁ וְהוּא מַזָּלוֹ שֶׁל נִיסָן כִּי טָלֶה־אַרְיֵה־קֶשֶׁת",
+ "Nisan rosh la-chamimut ha-shana, ve-tale esh, ve-hu mazalo shel Nisan, ki tale-arye-keshet.",
+ "Nisan is the head, for the warmth of the year, and the Lamb is fire, and it is the sign of Nisan; for Lamb-Lion-Bow (are fire).",
+ "Nisan comes first, for the warmth of the year. The Lamb (Aries), the sign of Nisan, is fire, for the fire signs are the Lamb, the Lion and the Bow.",
  "טא״ק = טלה, אריה, קשת: Aries, Leo and Sagittarius, the fire signs.",
  {}),
 # 3
@@ -63,12 +63,12 @@ U = [
  "The Bow, sign of Kislev, is fire; the Kid, sign of Tevet, earth; the Bucket, sign of Shevat, air; the Fish, sign of Adar, water.",
  None, {}),
 # 8
-("וסימנך שש״ת כא״ב מא״ק גד״ר:",
+("וסימנך שש״ת סאב מא״ק גד״ר:",
  "וְסִימָנְךָ טָלֶה־שׁוֹר־תְּאוֹמִים סַרְטָן־אַרְיֵה־בְּתוּלָה מֹאזְנַיִם־עַקְרָב־קֶשֶׁת גְּדִי־דְּלִי־דָּגִים",
  "Ve-simankha tale-shor-te'omim sartan-arye-betula moznayim-akrav-keshet gedi-deli-dagim.",
  "And your mnemonic: Lamb-Ox-Twins, Crab-Lion-Maiden, Scales-Scorpion-Bow, Kid-Bucket-Fish.",
  "To remember them: Lamb, Ox, Twins; Crab, Lion, Maiden; Scales, Scorpion, Bow; Kid, Bucket, Fish.",
- "The mnemonic is printed שש״ת כא״ב מא״ק גד״ר; worn and lookalike letters stand for טש״ת סא״ב מע״ק גד״ד, the initials of the twelve signs in order, and it is read that way.",
+ "The mnemonic is printed שש״ת סאב מא״ק גד״ר; worn and lookalike letters stand for טש״ת סא״ב מע״ק גד״ד, the initials of the twelve signs in order, and it is read that way.",
  {}),
 # 9
 ("לכן בפסוק סדר שמים ארץ עפר רוח אלהים מרחפת על פני המים:",

@@ -18,7 +18,7 @@ U = [
  "Compare Genesis Rabbah 6:6 and Pirkei de-Rabbi Eliezer 6, where the sun passes through water, or hail, to temper its heat.",
  {}),
 # 3
-("ביום הרביעי הוצא מנהר דינור חמה, ואח״כ לבנה, ואח״כ כוכבי׳, ושתלו ברקיע.",
+("ביום הרביעי הוצא מנהר דינור חמה, ואח״כ לבנה, ואח״כ ככבי, ושתלו ברקיע.",
  "בַּיּוֹם הָרְבִיעִי הוּצָא מִנְּהַר דִּינוּר חַמָּה וְאַחַר-כָּךְ לְבָנָה וְאַחַר-כָּךְ כּוֹכָבִים וּשְׁתָלוֹ בָּרָקִיעַ",
  "Ba-yom ha-revi'i hutsa mi-nehar dinur chamma, ve-achar-kakh levana, ve-achar-kakh kokhavim, u-shetalo ba-rakia.",
  "On the fourth day the sun was brought out of the River of Fire, and afterward the moon, and afterward stars, and He planted it in the firmament.",
@@ -26,12 +26,12 @@ U = [
  "",
  {}),
 # 4
-("ובדינין מדינור שרותת וזורקו אחריה רתיכה, לכן כוכבים הולכי׳ לצד אחד.",
- "וּבְדִינִין מִדִּינוּר שֶׁרוֹתַחַת וְזוֹרְקוֹ אַחֲרֶיהָ רְתִיחָה לָכֵן כּוֹכָבִים הוֹלְכִים לְצַד אֶחָד",
- "U-ve-dinin mi-dinur she-rotachat ve-zorko achareha reticha, lakhen kokhavim holkhim le-tsad echad.",
+("ובדינין מדינור שרותח וזורקו אחריה רתיכה, לכך כוכבים הולכי׳ לצד אחד.",
+ "וּבְדִינִין מִדִּינוּר שֶׁרוֹתֵחַ וְזוֹרְקוֹ אַחֲרֶיהָ רְתִיחָה לְכָךְ כּוֹכָבִים הוֹלְכִים לְצַד אֶחָד",
+ "U-ve-dinin mi-dinur she-rote'ach ve-zorko achareha reticha, lekhakh kokhavim holkhim le-tsad echad.",
  "And in judgments(?), from the Fire that boils, and throws it after it a boiling, therefore stars go to one side.",
  "From the boiling River of Fire, which flings its seething out behind it, the stars were thrown off; that is why they all move to one side.",
- "We cannot read this sentence with confidence. We read שרותת as שרותחת, 'that boils', and רתיכה as רתיחה, 'boiling'; ובדינין is unclear.",
+ "We cannot read this sentence with confidence. שרותח is 'that boils', and we read רתיכה as רתיחה, 'boiling'; ובדינין is unclear.",
  {}),
 # 5
 ("כאדם המתקן גבינה: תחלה יוציא מן החלב הגבינ׳, וממה שנשא׳ מחלב מבשל ויהיה כמו גבינה, אינו כל כך לבן;",
@@ -42,9 +42,9 @@ U = [
  "שנשא׳ is read as שנשאר, 'what remains'.",
  {}),
 # 6
-("לכן החמה לבן מירח, וירח מכוכבי׳.",
- "לָכֵן הַחַמָּה לָבָן מִיָּרֵחַ וְיָרֵחַ מִכּוֹכָבִים",
- "Lakhen ha-chamma lavan mi-yare'ach, ve-yare'ach mi-kokhavim.",
+("לכך החמה לבן מירח, וירח מכוכבי׳.",
+ "לְכָךְ הַחַמָּה לָבָן מִיָּרֵחַ וְיָרֵחַ מִכּוֹכָבִים",
+ "Lekhakh ha-chamma lavan mi-yare'ach, ve-yare'ach mi-kokhavim.",
  "Therefore the sun is whiter than the moon, and the moon than the stars.",
  "So the sun is brighter than the moon, and the moon brighter than the stars.",
  "",

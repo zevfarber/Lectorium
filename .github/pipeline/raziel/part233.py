@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("עושה מלאכיו רוחות: תשלכים בארץ על ענייני העולם; והואיל והזכיר המלאכים משוטטים בעולם, הזכיר משרתיו שם לפניו, אש לוהט.",
- "עוֹשֶׂה מַלְאָכָיו רוּחוֹת הַשְּׁלוּחִים בָּאָרֶץ עַל עִנְיְנֵי הָעוֹלָם וְהוֹאִיל וְהִזְכִּיר הַמַּלְאָכִים מְשׁוֹטְטִים בָּעוֹלָם הִזְכִּיר מְשָׁרְתָיו שָׁם לְפָנָיו אֵשׁ לוֹהֵט",
- "Ose mal'akhav ruchot: ha-sheluchim ba-arets al inyenei ha-olam; ve-ho'il ve-hizkir ha-mal'akhim meshotetim ba-olam, hizkir mesharetav sham lefanav, esh lohet.",
- "'Making his angels winds': [those] sent in the earth on the matters of the world; and since he mentioned the angels roaming in the world, he mentioned 'his ministers' there before him, 'flaming fire'.",
- "'He makes his angels winds' (Ps 104:4): those sent about the earth on the business of the world. And having named the angels who roam the world, he names next the ministers who stand before him: 'his ministers, a flaming fire'.",
- "We cannot read the word printed תשלכים with confidence; we take it as השלוחים, 'those sent'. The angels as winds roam the world; the ministers of fire serve before God.",
+("עושה מלאכיו רוחות: הנשלכים בארץ על ענייני העולם; והואיל והזכיר המלאכים משוטטים בעולם, הזכיר משרתיו שם לפניו, אש לוהט.",
+ "עוֹשֶׂה מַלְאָכָיו רוּחוֹת הַנִּשְׁלָכִים בָּאָרֶץ עַל עִנְיְנֵי הָעוֹלָם וְהוֹאִיל וְהִזְכִּיר הַמַּלְאָכִים מְשׁוֹטְטִים בָּעוֹלָם הִזְכִּיר מְשָׁרְתָיו שָׁם לְפָנָיו אֵשׁ לוֹהֵט",
+ "Ose mal'akhav ruchot: ha-nishlakhim ba-arets al inyenei ha-olam; ve-ho'il ve-hizkir ha-mal'akhim meshotetim ba-olam, hizkir mesharetav sham lefanav, esh lohet.",
+ "'Making his angels winds': those cast in the earth on the matters of the world; and since he mentioned the angels roaming in the world, he mentioned 'his ministers' there before him, 'flaming fire'.",
+ "'He makes his angels winds' (Ps 104:4): those cast about the earth on the business of the world. And having named the angels who roam the world, he names next the ministers who stand before him: 'his ministers, a flaming fire'.",
+ "The angels as winds roam the world; the ministers of fire serve before God.",
  {"p": True}),
 # 2
 ("יסד ארץ על מכוניה: הארץ שאנו עליה. תהום כלבוש כסיתו: אלו שבעה תהומות שהם בין ד׳ ארצות. על הרים יעמדו מים: היא תחת הארץ מים, דכתיב לרוקע הארץ על המים; והמים על ההרים, וההרים תלויין בסערה.",

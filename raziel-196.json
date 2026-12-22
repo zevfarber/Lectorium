@@ -11,8 +11,8 @@
  "rtl": true,
  "trStyle": "line",
  "provisional": true,
- "draftNote": "Pilot. The text is transcribed by the editor from a scan of the 1701 printing and has not yet had a second reader's check against the page. Use ⚑ correction on any unit to report a problem.",
- "source": "Text: the first edition, ספר רזיאל המלאך (זה ספרא דאדם קדמאה שנתן לו רזיאל המלאך), Amsterdam: Moshe ben Avraham Mendes Coutinho, [5]461 (1701), Sefer Raziel, Amsterdam 1701, fol. 21b (scan p. 42), read from the scan at HebrewBooks.org (no. 44550). The print is unpointed and is given letter for letter: its spellings are kept, including defective ones; the ligature ﭏ is written אל; the printer's ה׳ and his abbreviation marks are kept. Clear misprints are corrected in the text and named in the note. Punctuation (commas, full stops, question marks, semicolons, parentheses) is the editor's; the colons that close the paragraphs are the print's, the others the editor's. Units are the editor's sense-units; paragraphs follow the print. Drawings, seals, amulets and magical alphabets are shown as images from the scan, not transcribed. Divine, angelic and magical names are marked in colour; many have no known meaning, and the glossary says so. Vocalization, used for the romanization and the audio, is the editor's. Romanization: simplified, following Modern Israeli pronunciation. Pronunciation convention: Modern Israeli Hebrew, as for Pirkei Avot. Translations made fresh from the Hebrew and Aramaic; no translation of the book was consulted. Audio: Google Cloud TTS, Modern Israeli Hebrew voice, reading the editor's vocalization; the divine name is read Adonay; magical names are read as the editor vocalizes them, which is often a guess.",
+ "draftNote": "Pilot. The text is transcribed by the editor from a scan of the 1701 printing, and every word has been compared with the page a second time. Many words of the book remain obscure. Use ⚑ correction on any unit to report a problem.",
+ "source": "Text: the first edition, ספר רזיאל המלאך (זה ספרא דאדם קדמאה שנתן לו רזיאל המלאך), Amsterdam: Moshe ben Avraham Mendes Coutinho, [5]461 (1701), Sefer Raziel, Amsterdam 1701, fol. 21b (scan p. 42), read from the scan of the copy at the University of Pennsylvania Libraries (public domain). The print is unpointed and is given letter for letter: its spellings are kept, including defective ones; the ligature ﭏ is written אל; the printer's ה׳ and his abbreviation marks are kept. Clear misprints are corrected in the text and named in the note. Punctuation (commas, full stops, question marks, semicolons, parentheses) is the editor's; the colons that close the paragraphs are the print's, the others the editor's. Units are the editor's sense-units; paragraphs follow the print. Drawings, seals, amulets and magical alphabets are shown as images from the scan, not transcribed. Divine, angelic and magical names are marked in colour; many have no known meaning, and the glossary says so. Vocalization, used for the romanization and the audio, is the editor's. Romanization: simplified, following Modern Israeli pronunciation. Pronunciation convention: Modern Israeli Hebrew, as for Pirkei Avot. Translations made fresh from the Hebrew and Aramaic; no translation of the book was consulted. Audio: Google Cloud TTS, Modern Israeli Hebrew voice, reading the editor's vocalization; the divine name is read Adonay; magical names are read as the editor vocalizes them, which is often a guess.",
  "about": "Sefer Raziel ha-Malakh, 'the Book of the Angel Raziel', claims to be the book the angel Raziel gave Adam after the expulsion from Eden: the secrets of creation, of the stars and their angels, and of the holy names, passed from Adam to Seth, Enoch, Noah, Abraham and on to Solomon. It is really an anthology, put together over centuries from older Hebrew and Aramaic material: Merkavah mysticism, the ancient Sefer ha-Razim, astrology, the writings of the medieval German pietists, and practical magic with angel names, seals and amulets. Its sections come from different periods and do not always agree. It was first printed in Amsterdam in 1701, and that is the edition read here. The book has a strange afterlife: many Jewish homes keep a copy because it is held to protect a house from fire, and far more people own it than read it. Weather signs from the moon: which horn is hidden at the new moon, a clear half moon, mist round the small moon, a thick moon, upright horns on the fourth day, and cracks that show where the wind will come from. A note on honesty: the text is often obscure, the print has errors, and much of the book's vocabulary (angel names, magical names) has no settled meaning. The notes say so where it matters. The names of God: ה׳ is the printer's sign for the four-letter name, read Adonay.",
  "sentences": [
   {
@@ -33,11 +33,11 @@
    "say": "וְאִם יִסָּתֵר הַקֶּרֶן הַתַּחְתּוֹן, יַגִּיד כִּי יִשֹּׁב רוּחַ הַנֶּגֶב."
   },
   {
-   "t": "ואם יראה הלבנה בימי מחציתו, יגיד על תכונת טוהר האויר.",
-   "tr": "Ve-im yera'e ha-levana bi-ymei mechetsito, yaggid al tekhunat tohar ha-avir.",
-   "l": "And if the moon is seen in the days of its half, it tells of the state of purity of the air.",
+   "t": "ואם יראה הלבנה כימי מחציתו, יגיד על תכונת טוהר האויר.",
+   "tr": "Ve-im yera'e ha-levana ki-ymei mechetsito, yaggid al tekhunat tohar ha-avir.",
+   "l": "And if the moon is seen as in the days of its half, it tells of the state of purity of the air.",
    "i": "If the moon shows clearly at the half moon, it tells of clear air.",
-   "say": "וְאִם יֵרָאֶה הַלְּבָנָה בִּימֵי מֶחֱצִיתוֹ, יַגִּיד עַל תְּכוּנַת טֹהַר הָאֲוִיר."
+   "say": "וְאִם יֵרָאֶה הַלְּבָנָה כִּימֵי מֶחֱצִיתוֹ, יַגִּיד עַל תְּכוּנַת טֹהַר הָאֲוִיר."
   },
   {
    "t": "ואם יראה בימי קטנות הירח ערפלו ועננו זך וטוהר לרוב מאד, יגידו כי ישתנה הרוח אשר נושב באותו יום.",
@@ -62,11 +62,10 @@
    "say": "וְאִם יֵרָאֶה הַיָּרֵחַ בְּיוֹם רְבִיעִי לַמּוֹלָד זָקוּף בְּקַרְנוֹתָיו עַד נְשִׁיבַת הָרוּחַ מֵהָרוּחוֹת הַמַּעֲרָבִיִּים, יַגִּידוּ עַל חֹרֶף וּסְתָיו."
   },
   {
-   "t": "ואם תראת כי יש לירח כמו בקעים, מאותו מקום שנראין הבקועים יגיד כי משם ישיב הרוח.",
+   "t": "ואם תראה כי יש לירח כמו בקעים, מאותו מקום שנראין הבקועים יגיד כי משם ישיב הרוח.",
    "tr": "Ve-im tir'e ki yesh la-yareach kemo beka'im, me-oto makom she-nir'in ha-bekuim yaggid ki mi-sham yashiv ha-ruach.",
    "l": "And if you see that the moon has something like cracks, from that same place where the cracks are seen, it tells that from there the wind will blow.",
    "i": "If you see what look like cracks in the moon, the wind will blow from the side where the cracks appear.",
-   "n": "The print has תראת for תראה (a wide he printed like a tav); read silently.",
    "say": "וְאִם תִּרְאֶה כִּי יֵשׁ לַיָּרֵחַ כְּמוֹ בְּקָעִים, מֵאוֹתוֹ מָקוֹם שֶׁנִּרְאִין הַבְּקוּעִים יַגִּיד כִּי מִשָּׁם יַשִּׁיב הָרוּחַ."
   }
  ],
@@ -95,12 +94,13 @@
   "הכוכב": "הַנֶּגֶב",
   "יראה": "יֵרָאֶה",
   "הלבנה": "הַלְּבָנָה",
-  "בימי": "בִּימֵי",
+  "כימי": "כִּימֵי",
   "מחציתו": "מֶחֱצִיתוֹ",
   "על": "עַל",
   "תכונת": "תְּכוּנַת",
   "טוהר": "טֹהַר",
   "האויר": "הָאֲוִיר",
+  "בימי": "בִּימֵי",
   "קטנות": "קַטְנוּת",
   "ערפלו": "עַרְפִלּוֹ",
   "ועננו": "וַעֲנָנוֹ",
@@ -130,7 +130,6 @@
   "מהרוחות": "מֵהָרוּחוֹת",
   "המערביים": "הַמַּעֲרָבִיִּים",
   "חורף": "חֹרֶף",
-  "תראת": "תִּרְאֶה",
   "לירח": "לַיָּרֵחַ",
   "כמו": "כְּמוֹ",
   "בקעים": "בְּקָעִים",

@@ -19,7 +19,7 @@ U = [
  "Exodus 25:8. רבש״ע is the abbreviation of רבונו של עולם, 'Master of the world'; טומא is טומאה, 'impurity', without its final he. Compare the angels' protest at the giving of the Torah (Talmud Shabbat 88b).",
  {"p": True}),
 # 2
-("מוטב לך לשכון בינינו, שאנו טהורים ואנו בסקים טהרה שרויים; שכון בינינו ואל תשכון בתוכם:",
+("מוטב לך לשכון בינינו, שאנו טהורים ואנו במקים טהרה שרויים; שכון בינינו ואל תשכון בתוכם:",
  "מוּטָב לְךָ לִשְׁכּוֹן בֵּינֵינוּ שֶׁאָנוּ טְהוֹרִים וְאָנוּ בִּמְקוֹם טָהֳרָה שְׁרוּיִים שְׁכוֹן בֵּינֵינוּ וְאַל תִּשְׁכּוֹן בְּתוֹכָם",
  "Mutav lekha lishkon beinenu, she-anu tehorim ve-anu bi-mkom tohora sheruyim; shekhon beinenu ve-al tishkon be-tokham.",
  "It is better for you to dwell among us, for we are pure, and we dwell in a place of purity; dwell among us and do not dwell in their midst.",
@@ -27,12 +27,12 @@ U = [
  "בסקים is read במקום, 'in a place of' (the type is worn).",
  {}),
 # 3
-("אמר להם הקב״ה: יש לי אדם למטה ששקול כנגד כולכם; אתם משוררי׳ לפני ברתו, שנא׳ רנו שמים כי עשה ה׳ הריעו תחתיות ארץ:",
+("אמר להם הקב״ה: יש לי אדם למטה ששקול כנגד כולכם; אתם משוררי׳ לפני ברנו, שנא׳ רנו שמים כי עשה ה׳ הריעו תחתיות ארץ:",
  "אָמַר לָהֶם הַקָּדוֹשׁ־בָּרוּךְ־הוּא יֵשׁ לִי אָדָם לְמַטָּה שֶׁשָּׁקוּל כְּנֶגֶד כֻּלְּכֶם אַתֶּם מְשׁוֹרְרִים לְפָנַי בְּרִנָּה שֶׁנֶּאֱמַר רָנּוּ שָׁמַיִם כִּי עָשָׂה אֲדֹנָי הָרִיעוּ תַּחְתִּיּוֹת אָרֶץ",
  "Amar lahem ha-Kadosh-barukh-hu: yesh li adam le-matta she-shakul keneged kulkhem; attem meshorerim lefanai be-rinna, she-ne'emar ronnu shamayim ki asa Adonay, hari'u tachtiyyot arets.",
  "The Holy One, blessed be he, said to them: I have a man below who weighs against all of you. You sing before me with song, as it is said: 'Sing, heavens, for the LORD has done it; shout, lowest parts of the earth'.",
  "The Holy One, blessed be he, answered them: 'I have a man below who outweighs all of you. You sing before me, as it is said, \"Sing, O heavens, for the LORD has done it; shout, you depths of the earth.\"'",
- "Isaiah 44:23. 'A man below' means the people Israel (compare Ezekiel 34:31, 'you are adam'). ברתו is unclear; it is read ברנה, 'with song', which fits the verse that follows.",
+ "Isaiah 44:23. 'A man below' means the people Israel (compare Ezekiel 34:31, 'you are adam'). ברנו is unclear; it is read ברנה, 'with song', which fits the verse that follows.",
  {}),
 # 4
 ("רנו שמים אלו המלאכי׳, הריעו תחתיות ארץ אלו ישראל, שהם משוררים למטה:",

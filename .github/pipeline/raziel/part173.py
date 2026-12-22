@@ -1,5 +1,7 @@
 # raziel-173: scan p. 39 lines 35-42 and p. 40 line 1 (fol. 20a-20b). The sun's 366 windows, its bowing in the west, its night path around the ocean, the letters on its heart.
-EMEND = []
+EMEND = [
+    (6, "אינון", "אינן"),
+]
 U = [
 # 1
 ("ועתה אשכילך על ענייני החמה: שס״ו חלונות, והם מעלות; קפ״ג ימים עלה ברוח מזרחית, וקפ״ג יורד ברוח מערבית, כפי ימות שנת החמה.",
@@ -26,12 +28,12 @@ U = [
  "Tishri and Tevet are the seasons that begin at the autumn equinox and the winter solstice. The print abbreviates דרומי׳, read in full. On Okeanos around the earth, see part 138. The sentence switches between feminine (sovevet) and masculine (maggi'a) for the sun, as the print does.",
  {"nmw": ["אוקיינוס"]}),
 # 4
-("ובתקופת ניסן ותמוז סובב בקרן צפונית במימי אוקיינוס, בין קצוות דרום, וסובב אל צפון; הלך לצפון כתקופת תשרי וטבת, וסובב אל צפון בתקופת ניסן; ששה חדשי׳ בקרן דרומי, ששה חדשים בקרן צפונית.",
+("ובתקופת ניסן ותמוז סובב בקרן צפונית במימי אוקיינוס, בין קצוות דרום, וסובב אל צפון; הלך לצפון בתקופת תשרי וטבת, וסובב אל צפון בתקופת ניסן; ששה חדשי׳ בקרן דרומי, ששה חדשים בקרן צפונית.",
  "וּבִתְקוּפַת נִיסָן וְתַמּוּז סוֹבֵב בְּקֶרֶן צְפוֹנִית בְּמֵימֵי אוֹקְיָנוֹס בֵּין קְצוֹת דָּרוֹם וְסוֹבֵב אֶל צָפוֹן הוֹלֵךְ לַצָּפוֹן בִּתְקוּפַת תִּשְׁרֵי וְטֵבֵת וְסוֹבֵב אֶל צָפוֹן בִּתְקוּפַת נִיסָן שִׁשָּׁה חֳדָשִׁים בְּקֶרֶן דְּרוֹמִית שִׁשָּׁה חֳדָשִׁים בְּקֶרֶן צְפוֹנִית",
  "U-vi-tkufat Nisan ve-Tammuz sovev be-keren tsefonit be-meimei Okyanos, bein ketsot darom, ve-sovev el tsafon; holekh la-tsafon bi-tkufat Tishrei ve-Tevet, ve-sovev el tsafon bi-tkufat Nisan; shisha chodashim be-keren deromit, shisha chodashim be-keren tsefonit.",
  "And in the season of Nisan and Tammuz it goes around in the northern corner in the waters of Okeanos, between the ends of the south, and goes around toward the north; it went to the north in the season of Tishri and Tevet, and goes around toward the north in the season of Nisan; six months in the southern corner, six months in the northern corner.",
  "In the spring and summer seasons it circles through the northern corner in the waters of the Ocean. The rest of the sentence, as printed, is confused. What it plainly ends with is this: six months it runs in the southern corner, and six months in the northern.",
- "Nisan and Tammuz are the seasons that begin at the spring equinox and the summer solstice. The middle of this sentence ('between the ends of the south ... in the season of Nisan') repeats itself and does not fit the plain sense; it may be a corrupted line. We give it word for word and cannot read it with confidence. The print has כתקופת for בתקופת the first time (כ for ב), and the short forms חדשי׳ and דרומי, read in full.",
+ "Nisan and Tammuz are the seasons that begin at the spring equinox and the summer solstice. The middle of this sentence ('between the ends of the south ... in the season of Nisan') repeats itself and does not fit the plain sense; it may be a corrupted line. We give it word for word and cannot read it with confidence.",
  {"nmw": ["אוקיינוס"]}),
 # 5
 ("ועל סביבותיו בחלונות שבמזר׳ שב; הרוח החמה, שלש אותיות מהשם כתובים על לבו.",
@@ -42,19 +44,19 @@ U = [
  "Compare Ecclesiastes 1:6, 'and on its circuits the wind returns (ve-al sevivotav shav ha-ruach)', which this sentence seems to echo, so we read שב as 'returns'. We cannot read this sentence with confidence. The print has סביבוהיו and בחלונוה, with ת printed like ה; read silently. On the letters of the Name on the sun, compare the tradition (Pirkei de-Rabbi Eliezer 6) that letters of the Name are written on its heart and angels lead it.",
  {}),
 # 6
-("והמלאכים מנהיגי אותו; אלו שמנהיגים ביום אינן מנהיגי בלילה.",
- "וְהַמַּלְאָכִים מַנְהִיגֵי אוֹתוֹ אֵלּוּ שֶׁמַּנְהִיגִים בַּיּוֹם אֵינָן מַנְהִיגֵי בַּלַּיְלָה",
- "Ve-ha-mal'akhim manhigei oto; elu she-manhigim ba-yom einan manhigei ba-layla.",
+("והמלאכים מנהיגי אותו; אלו שמנהיגי ביום אינן מנהיגי בלילה.",
+ "וְהַמַּלְאָכִים מַנְהִיגֵי אוֹתוֹ אֵלּוּ שֶׁמַּנְהִיגֵי בַּיּוֹם אֵינָן מַנְהִיגֵי בַּלַּיְלָה",
+ "Ve-ha-mal'akhim manhigei oto; elu she-manhigei ba-yom einan manhigei ba-layla.",
  "And the angels lead it; those that lead by day are not the leaders by night.",
  "Angels lead it, and the ones who lead it by day are not the ones who lead it by night.",
- "Pirkei de-Rabbi Eliezer 6 has the same: the angels who lead the sun by day do not lead it by night.",
+ "Pirkei de-Rabbi Eliezer 6 has the same: the angels who lead the sun by day do not lead it by night. The print has אינון for אינן.",
  {}),
 # 7
-("והחמה עולה במרכבה, ורוכב ומעוטר כחתן, שנאמר: בחתן יכהן פאר, כחתן יוצא מחופתו.",
+("והחמה עולה במרכבה, ורוכב ומעוטר כחתן, שנאמר: כחתן יכהן פאר, כחתן יוצא מחופתו.",
  "וְהַחַמָּה עוֹלָה בְּמֶרְכָּבָה וְרוֹכֵב וּמְעֻטָּר כְּחָתָן שֶׁנֶּאֱמַר כְּחָתָן יְכַהֵן פְּאֵר כְּחָתָן יוֹצֵא מֵחֻפָּתוֹ",
  "Ve-ha-chamma ola be-merkava, ve-rokhev u-me'uttar ke-chatan, she-ne'emar: ke-chatan yekhahen pe'er, ke-chatan yotse me-chuppato.",
  "And the sun goes up in a chariot, and rides and is crowned like a bridegroom, as it is said: like a bridegroom who puts on a priestly turban, like a bridegroom going out from his canopy.",
  "The sun rises in a chariot, riding and crowned like a bridegroom, as Scripture says: like a bridegroom wearing his headdress, like a bridegroom coming out of his canopy.",
- "Two verses are joined: Isaiah 61:10, 'as a bridegroom puts on a priestly turban (ke-chatan yekhahen pe'er)', and Psalm 19:6 on the sun, 'which is like a bridegroom coming out of his canopy'. The print has בחתן for כחתן the first time (ב for כ); read here as kaf. Psalm 19 has יֹצֵא without vav, the print has יוצא. The last words run over to the top of scan p. 40.",
+ "Two verses are joined: Isaiah 61:10, 'as a bridegroom puts on a priestly turban (ke-chatan yekhahen pe'er)', and Psalm 19:6 on the sun, 'which is like a bridegroom coming out of his canopy'. Psalm 19 has יֹצֵא without vav, the print has יוצא. The last words run over to the top of scan p. 40.",
  {}),
 ]

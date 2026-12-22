@@ -7,11 +7,13 @@
 # Worn lookalike letters (ד/ר, ה/ח) are read by sense; the print's own spellings of the verses are kept.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "חסינו", "החסינו"),
+]
 
 U = [
 # 1
-("וכנגדן ג׳: חזית הויות עד די כרסון רמיו, ועתיק יומין יתיב, לבושיה כתלג חיור, ושער רישיה כעמר נקי, כורסיה שביבין דינור, גלגלוהי נור דלק, א׳:",
+("וכנגדן ג׳: חזית הויות עד די כרסיון רמיו, ועתיק יומין יתיב, לבושיה כתלג חיור, ושער רישיה כעמר נקי, כורסיה שביבין דינור, גלגלוהי נור דלוק, א׳:",
  "וּכְנֶגְדָּן שָׁלֹשׁ חָזֵה הֲוֵית עַד דִּי כָרְסָוָן רְמִיו וְעַתִּיק יוֹמִין יְתִב לְבוּשֵׁהּ כִּתְלַג חִוָּר וּשְׂעַר רֵאשֵׁהּ כַּעֲמַר נְקֵא כָּרְסְיֵהּ שְׁבִיבִין דִּי־נוּר גַּלְגִּלּוֹהִי נוּר דָּלִק אַחַת",
  "U-khnegdan shalosh: chaze havet ad di khorsavan remiv, ve-attik yomin yetiv, levushe ki-tlag chivvar, u-se'ar reshe ka-amar neke, korseye shevivin di-nur, galgillohi nur dalik, achat.",
  "And against them, three: 'I was looking until thrones were set, and the Ancient of Days sat; his garment like white snow, and the hair of his head like pure wool; his throne flames of fire, its wheels burning fire', one.",
@@ -19,7 +21,7 @@ U = [
  "Daniel 7:9, in Aramaic. The three are the visions of Daniel 7 that begin 'I was looking' (7:9 and 7:13) and the judgment of 7:22. The verses are quoted with the print's own spellings (חזית הויות for חזה הוית).",
  {"p": True}),
 # 2
-("חזי הויות כהדו ליליא וארו עם ענני שמיא כבר נש אתי הוה, ועד עתיק יומא מטא, וקדמוהי הקריבוה, ב׳:",
+("חזי הויות כהדו ליליא וארו עם ענני שמיא כבר נש אתי הוה, ועד עתיק יומא מטא, וקדמוהי הקרבוה, ב׳:",
  "חָזֵה הֲוֵית בְּחֶזְוֵי לֵילְיָא וַאֲרוּ עִם עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה וְעַד עַתִּיק יוֹמַיָּא מְטָה וּקְדָמוֹהִי הַקְרְבוּהִי שְׁתַּיִם",
  "Chaze havet be-chezvei leilya va-aru im ananei shemayya ke-var enash ate hava, ve-ad attik yomayya meta, u-kedamohi hakrevuhi, shtayim.",
  "'I was looking in the night visions, and behold, with the clouds of heaven one like a son of man was coming, and he reached the Ancient of Days, and before him they brought him near', two.",
@@ -27,12 +29,12 @@ U = [
  "Daniel 7:13. The print has כהדו where the verse has בחזוי, 'in the visions of'.",
  {}),
 # 3
-("עד דאתא עתיק יומיא ודינא יהיב לקדישין עליונין, וזמנא מטו מלכות זה החסינו קדישין, ג׳:",
+("עד דאתא עתיק יומיא ודינא יהיב לקדישין עליונין, וזימנא מטו מלכות זה החסינו קדישין, ג׳:",
  "עַד דַּאֲתָא עַתִּיק יוֹמַיָּא וְדִינָא יְהִב לְקַדִּישִׁין עֶלְיוֹנִין וְזִמְנָא מְטוֹ מַלְכוּת זֶה הֶחֱסִנוּ קַדִּישִׁין שָׁלֹשׁ",
  "Ad da-ata attik yomayya ve-dina yehiv le-kaddishin elyonin, ve-zimna meto malkhut ze hechesinu kaddishin, shalosh.",
  "'Until the Ancient of Days came, and judgment was given to the holy ones of the Most High, and the time arrived, the kingdom, this, the holy ones took possession of', three.",
  "'Until the Ancient of Days came and judgment was given for the holy ones of the Most High, and the time came for the holy ones to possess the kingdom' (three).",
- "Daniel 7:22, quoted loosely: the verse has ומלכותא, 'and the kingdom', where the print has מלכות זה, 'this kingdom'.",
+ "Daniel 7:22, quoted loosely: the verse has ומלכותא, 'and the kingdom', where the print has מלכות זה, 'this kingdom'. The print has חסינו for החסינו.",
  {}),
 # 4
 ("כנגדן בהשכמה אומרים ג׳ פעמים ק׳ק׳ק׳: אהר׳ ביוצר, וא׳ בעמידה בתפלה, א׳ בסדר קדושה:",

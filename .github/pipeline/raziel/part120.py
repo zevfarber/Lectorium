@@ -17,9 +17,9 @@ U = [
  "The Sun's tasks echo Genesis 1:14-18: to divide day from night and to be for days and years. Here חמ״ה alone is the Sun; with כוכב before it (part 119) it is Mercury.",
  {"p": True, "nmw": ["חמ״ה"]}),
 # 2
-("ועל כתב של כל לשון, לגלות בו גלוית מעיר לעיר ממדינה למדינה:",
- "וְעַל כְּתָב שֶׁל כָּל לָשׁוֹן לִגְלוֹת בּוֹ גָּלֻיּוֹת מֵעִיר לְעִיר מִמְּדִינָה לִמְדִינָה",
- "ve-al ketav shel kol lashon, ligelot bo galuyyot me-ir le-ir mi-medina li-mdina.",
+("ועל כתב של כל לשון, לגלות בו גלוית מעיר לעיר מדינה למדינה:",
+ "וְעַל כְּתָב שֶׁל כָּל לָשׁוֹן לִגְלוֹת בּוֹ גָּלֻיּוֹת מֵעִיר לְעִיר מְדִינָה לִמְדִינָה",
+ "ve-al ketav shel kol lashon, ligelot bo galuyyot me-ir le-ir medina li-mdina.",
  "and over the writing of every tongue; to go into exile by it, exiles from city to city, from province to province.",
  "and it is set over the writing of every language, and over exiles wandering by it from city to city and land to land.",
  "גלוית is read גליות, 'exiles' (two letters printed in the wrong order). Travellers and exiles go by the sun.",

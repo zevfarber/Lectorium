@@ -9,7 +9,12 @@
 # Each unit: (t, v, tr, l, i, n, flags).
 
 CAP = " (Amsterdam 1701), shown as printed"
-EMEND = []
+EMEND = [
+    (9, "יונים", "יומים"),
+    (10, "והלבישו אור", "והלבישו עור"),
+    (14, "ערוס", "ערום"),
+    (16, "בחדותיך", "בחרותיך"),
+]
 
 U = [
 # 1
@@ -20,13 +25,13 @@ U = [
  "All study is done aloud, and a man's voice rises from his spirit.",
  None, {"p": True}),
 # 2
-("וכל אות ששת קולות, כגון א קמץ, א פתח, א צרי, א שבא, א שורק, או חולם;",
- "וְכָל אוֹת שֵׁשֶׁת קוֹלוֹת כְּגוֹן אָ קָמֶץ אַ פַּתָּח אֵ צֵרֵי אְ שְׁבָא אֻ שׁוּרֶק אוֹ חוֹלֶם",
- "Ve-khol ot sheshet kolot, kegon a kamets, a patach, e tsere, e shva, u shuruk, o cholem;",
+("וכל אות ששה קולות, כגון א קמץ, א פתח, א צרי, א שבא, א שורק, או חולם;",
+ "וְכָל אוֹת שִׁשָּׁה קוֹלוֹת כְּגוֹן אָ קָמֶץ אַ פַּתָּח אֵ צֵרֵי אְ שְׁבָא אֻ שׁוּרֶק אוֹ חוֹלֶם",
+ "Ve-khol ot shisha kolot, kegon a kamets, a patach, e tsere, e shva, u shuruk, o cholem;",
  "And every letter six sounds, such as alef qamats, alef patach, alef tsere, alef sheva, alef shuruq, alef-vav holam;",
  "Every letter has six sounds: alef with qamats, with patach, with tsere, with sheva, with shuruq, and with holam;",
  "The print sets the sample letters with their vowel points (see the figure); in the plain text they are written bare and the vowels are given in the vocalized line. The names are the old ones: שבא for sheva, and שורק for the u-sound, here printed under the alef.",
- {"fig": [{"f": "vowels.png", "w": 1200, "h": 147, "cap": "The six sounds on alef" + CAP}]}),
+ {"fig": [{"f": "vowels.png", "w": 1200, "h": 79, "cap": "The six sounds on alef" + CAP}]}),
 # 3
 ("אור מן מאורות צפעוני; אדם, אם רחץ, אם הדרך, אני, אור.",
  "אוֹר מִן מְאוּרַת צִפְעוֹנִי אָדָם אִם רָחַץ אֵם הַדֶּרֶךְ אֲנִי אוֹר",
@@ -81,7 +86,7 @@ U = [
  "Ve-kha'asher yir'e adam me-atsmo she-gufo notsar min ha-tinuf, tipat zera, ve-na'asa achar-kakh ke-ein chatikhat basar, ve-nupach bo ru'ach shiv'im yomim,",
  "And when a man sees from himself that his body was formed from the filth, a drop of seed, and became afterward like a piece of flesh, and spirit was breathed into it seventy days,",
  "And when a man sees in himself that his body was formed from filth, a drop of seed, that then became something like a lump of flesh, and that spirit was breathed into it after seventy days,",
- "א״כ = אחר כך, 'afterward'. ע׳ = 70; the Talmud speaks of forty days for the forming of the embryo. יומים is printed so, for 'days'.",
+ "א״כ = אחר כך, 'afterward'. ע׳ = 70; the Talmud speaks of forty days for the forming of the embryo. The print has יונים for יומים.",
  {}),
 # 10
 ("ונוצר בו עצמות, ונמתח הגידין, והרוה הגידין בדם, ועצמות נתמלאו במוח, והלבישו עור;",
@@ -89,7 +94,7 @@ U = [
  "Ve-notsar bo atsamot, ve-nimtach ha-gidin, ve-hirva ha-gidin be-dam, va-atsamot nitmal'u be-mo'ach, ve-hilbisho or;",
  "and there were formed in it bones, and the sinews were stretched, and he watered the sinews with blood, and bones were filled with marrow, and they clothed him with skin;",
  "and bones were formed in it, sinews stretched over them and filled with blood, the bones filled with marrow, and the whole clothed in skin;",
- "Compare Job 10:10-11: 'you clothed me with skin and flesh, and wove me together with bones and sinews'.",
+ "Compare Job 10:10-11: 'you clothed me with skin and flesh, and wove me together with bones and sinews'. The print has אור for עור.",
  {}),
 # 11
 ("ואיך נוצר קלסתר פנים, וקימת אפים ונחירים, איך נקובים לפנים לגרון להנשים ולהריח; ואזניו לשמוע; חורי עינים, ופרצופי עינים מכמה גוונים,",
@@ -120,7 +125,7 @@ U = [
  "Ve-eikh asur tish'a chodashim ba-beten, ve-yatsa arom ve-iver u-fise'ach cheresh chiger; yomar el libo:",
  "and how he was bound nine months in the belly, and came out naked and blind and lame, deaf, crippled; let him say to his heart:",
  "and how he was shut up nine months in the womb and came out naked, blind, lame, deaf and crippled; then let him say to himself:",
- None, {}),
+ "The print has ערוס for ערום.", {}),
 # 15
 ("מי פקחך, מי פתח אזניך, מי שם דבור בפיך, מי נתן לך כח הילוך ומשמש ידים ורגלים וחכמה ובינה?",
  "מִי פְקָחֲךָ מִי פָתַח אָזְנֶיךָ מִי שָׂם דִּבּוּר בְּפִיךָ מִי נָתַן לְךָ כֹּחַ הִלּוּךְ וּמִשְׁמוּשׁ יָדַיִם וְרַגְלַיִם וְחָכְמָה וּבִינָה",
@@ -135,6 +140,6 @@ U = [
  "U-vimei bechurotekha mi hishchir sa'arei roshkha? Ki tirchats be-khol minei neter u-vorit, ein ata yakhol le-hashchir se'ar echad, ve-ein ata yakhol le-halbin afilu se'ar echad, u-ve-ziknutkha yalbinu kol sa'arotekha.",
  "And in the days of your youth who blackened the hairs of your head? For though you wash with all kinds of natron and lye, you cannot blacken one hair, and you cannot whiten even one hair, and in your old age all your hairs will whiten.",
  "In the days of your youth, who made the hair of your head black? Wash with every kind of soda and soap: you cannot make a single hair black, nor a single hair white; yet in your old age all your hair turns white.",
- "Compare Jeremiah 2:22: 'though you wash with natron and use much lye'.",
+ "Compare Jeremiah 2:22: 'though you wash with natron and use much lye'. The print has בחדותיך for בחרותיך.",
  {}),
 ]

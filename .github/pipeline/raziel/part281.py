@@ -18,11 +18,11 @@ U = [
  "The four doors are the four letters of the divine name, or the four quarters of the world above.",
  {"p": True, "nmw": ["כלי"]}),
 # 3
-("לוו: מורה כמאמר כ״ח הנשבע ב׳, וציורו מורה כן, החקוק בי״ב מזלות של ישראל.",
- "לוֹו מוֹרֶה כְּמַאֲמַר כֹּחַ הַנִּשְׁבָּע בּוֹ וְצִיּוּרוֹ מוֹרֶה כֵּן הֶחָקוּק בִּשְׁנֵים-עָשָׂר מַזָּלוֹת שֶׁל יִשְׂרָאֵל",
- "Lov: moreh ke-ma'amar koach ha-nishba bo, ve-tsiyyuro moreh ken, he-chakuk bi-shneim-asar mazzalot shel Yisra'el.",
- "Lov: it points as the saying of the power one swears by, and its form points so, engraved in the twelve constellations of Israel.",
- "Lov points to the power by which one swears, and its form points the same way: it is engraved in the twelve signs of Israel.",
- "We cannot read כ״ח הנשבע ב׳ with confidence; כ״ח is taken as כח, 'power', and ב׳ as בו, 'by it'. The twelve signs of Israel are the zodiac matched with the twelve tribes (part 047).",
+("לוו: מורה כמאמר כה הנשבע ב׳, וציורו מורה כן, החקוק בי״ב מזלות של ישראל.",
+ "לוֹו מוֹרֶה כְּמַאֲמַר כֹּה הַנִּשְׁבָּע בּוֹ וְצִיּוּרוֹ מוֹרֶה כֵּן הֶחָקוּק בִּשְׁנֵים-עָשָׂר מַזָּלוֹת שֶׁל יִשְׂרָאֵל",
+ "Lov: moreh ke-ma'amar ko ha-nishba bo, ve-tsiyyuro moreh ken, he-chakuk bi-shneim-asar mazzalot shel Yisra'el.",
+ "Lov: it points as the saying 'thus' of the one who swears by it, and its form points so, engraved in the twelve constellations of Israel.",
+ "Lov points, like the word 'thus', to the one who swears by it, and its form points the same way: it is engraved in the twelve signs of Israel.",
+ "ב׳ is taken as בו, 'by it'.",
  {"p": True, "nmw": ["לוו"]}),
 ]

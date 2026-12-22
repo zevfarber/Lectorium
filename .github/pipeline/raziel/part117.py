@@ -18,7 +18,7 @@ U = [
  "ד׳ = 4. Which 'four dwellings' are meant is unclear, since five planets follow. החוזים, 'the seers', are the astrologers.",
  {"p": True}),
 # 2
-("כיצד איך יודעים החוזים חיי האדם? בשעה שהולד יוצא לעולם, המזל הצומח העולה מן המזרח הוא בית חייו.",
+("כיצד איך יודעים החוזים חיי האדם? בשעה שהולד יוצא לעולם, המזל הצומח העולה מן המזרח הוא בית חיו.",
  "כֵּיצַד אֵיךְ יוֹדְעִים הַחוֹזִים חַיֵּי הָאָדָם בְּשָׁעָה שֶׁהַוָּלָד יוֹצֵא לָעוֹלָם הַמַּזָּל הַצּוֹמֵחַ הָעוֹלֶה מִן הַמִּזְרָח הוּא בֵּית חַיָּיו",
  "Keitsad? Eikh yod'im ha-chozim chayyei ha-adam? Be-sha'a she-ha-vvalad yotse la-olam, ha-mazzal ha-tsome'ach ha-ole min ha-mizrach hu beit chayyav.",
  "How? How do the seers know the life of the man? At the hour that the child comes out into the world, the sign sprouting, rising from the east, is the house of his life.",
@@ -34,11 +34,11 @@ U = [
  "נ״ז = 57, ע״ט = 79, ס״ו = 66: these are the 'greatest years' of the planets in ancient astrology. After each figure a small raised letter is printed (א׳, ב׳, ג׳, then ד׳ and ח׳); their meaning is unclear, perhaps a running count; they are read here by their number values. מארי״ם is read מאדים, Mars (ר and ד look alike in this type).",
  {"nmw": ["שב״תי", "צדק", "מארי״ם"]}),
 # 4
-("אם כוכ״ב נוג״ה, שניו יהיו כ״ב ד׳; ואם כוכ״ב חמ״ת, יהיו שניו ע״ז ח׳; ובלבד שיהין המזל בביתו:",
- "אִם כּוֹכַב נֹגַהּ שָׁנָיו יִהְיוּ עֶשְׂרִים־וּשְׁתַּיִם אַרְבַּע וְאִם כּוֹכַב חַמָּה יִהְיוּ שָׁנָיו שִׁבְעִים־וָשֶׁבַע שְׁמוֹנֶה וּבִלְבַד שֶׁיִּהְיֶה הַמַּזָּל בְּבֵיתוֹ",
- "im Kokhav Nogah, shanav yihyu esrim-u-shtayim, arba; ve-im Kokhav Chamma, yihyu shanav shiv'im-va-sheva, shemone; u-vilvad she-yihye ha-mazzal be-veito.",
+("אם כוכ״ב נוג״ה, שניו יהיו כ״ב ד׳; ואם כוכ״ב חמ״ת, יהיו שניו ע״ז ח׳; ובלבד שיהיו המזל בביתו:",
+ "אִם כּוֹכַב נֹגַהּ שָׁנָיו יִהְיוּ עֶשְׂרִים־וּשְׁתַּיִם אַרְבַּע וְאִם כּוֹכַב חַמָּה יִהְיוּ שָׁנָיו שִׁבְעִים־וָשֶׁבַע שְׁמוֹנֶה וּבִלְבַד שֶׁיִּהְיוּ הַמַּזָּל בְּבֵיתוֹ",
+ "im Kokhav Nogah, shanav yihyu esrim-u-shtayim, arba; ve-im Kokhav Chamma, yihyu shanav shiv'im-va-sheva, shemone; u-vilvad she-yihyu ha-mazzal be-veito.",
  "if the star Venus, his years will be twenty-two (4); and if the star of the Sun, his years will be seventy-seven (8); provided only that the sign is in its house.",
  "if of Venus, twenty-two; and if of Mercury, seventy-seven; provided only that the planet is in its own house.",
- "כ״ב = 22 and ע״ז = 77. The usual 'greatest years' are 82 for Venus and 76 for Mercury; the print's figures are kept. כוכב חמה, 'the star of the sun', is a Hebrew name for Mercury, which stays close to the sun; חמ״ת is read חמה (ת and ה look alike in this type). שיהין is printed so; read שיהיה, 'that it be'.",
+ "כ״ב = 22 and ע״ז = 77. The usual 'greatest years' are 82 for Venus and 76 for Mercury; the print's figures are kept. כוכב חמה, 'the star of the sun', is a Hebrew name for Mercury, which stays close to the sun; חמ״ת is read חמה (ת and ה look alike in this type).",
  {"nmw": ["כוכ״ב", "נוג״ה", "חמ״ת"]}),
 ]

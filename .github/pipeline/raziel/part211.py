@@ -18,12 +18,12 @@ U = [
  "Genesis 1:5. The first three days of creation came before the sun and moon were set in place on the fourth.",
  {}),
 # 3
-("שאם לא תאמר כן, כאי ויהי ערב ויהי בקר, והרי נחלו המאורות?",
+("שאם לא תאמר כן, מאי ויהי ערב ויהי בקר, והרי נחלו המאורות?",
  "שֶׁאִם לֹא תֹאמַר כֵּן מַאי וַיְהִי עֶרֶב וַיְהִי בֹקֶר וַהֲרֵי נִתְלוּ הַמְּאוֹרוֹת",
  "She-im lo tomar ken, mai va-yehi erev va-yehi voker, va-harei nitlu ha-me'orot?",
  "For if you do not say so, what is 'and there was evening and there was morning', when the lights were [only later] hung?",
  "Otherwise, what could 'there was evening and there was morning' mean, when the lights were hung only later?",
- "The print has כאי for מאי, 'what is', and נחלו for נתלו, 'were hung'; both are lookalike letters, read silently. The sense of 'והרי' here needs 'only later', which we supply in brackets.",
+ "",
  {}),
 # 4
 ("אלא נהר דינור מהלך כמו עתה החמה; כלומר: לאור יום, נהר דינור; ולחשך קרא לילה, לחשכת מים, שהם דרך החמה.",
@@ -34,9 +34,9 @@ U = [
  "",
  {}),
 # 5
-("וכהשכמה יהיה אור נהר דינור עד חצי יום, שנהר דינור עולה למזרח ולמערב.",
- "וּכְהַשְׁכָּמָה יִהְיֶה אוֹר נְהַר דִּינוּר עַד חֲצִי יוֹם שֶׁנְּהַר דִּינוּר עוֹלֶה לְמִזְרָח וּלְמַעֲרָב",
- "U-khe-hashkama yihye or nehar dinur ad chatsi yom, she-nehar dinur ole le-mizrach u-le-ma'arav.",
+("ובהשכמה יהיה אור נהר דינור עד חצי יום, שנהר דינור עולה למזרח ולמערב.",
+ "וּבְהַשְׁכָּמָה יִהְיֶה אוֹר נְהַר דִּינוּר עַד חֲצִי יוֹם שֶׁנְּהַר דִּינוּר עוֹלֶה לְמִזְרָח וּלְמַעֲרָב",
+ "U-ve-hashkama yihye or nehar dinur ad chatsi yom, she-nehar dinur ole le-mizrach u-le-ma'arav.",
  "And at the early rising the light of the River of Fire would be until half the day, for the River of Fire goes up to the east and to the west.",
  "From dawn the light of the River of Fire would rise until midday, for the River of Fire climbs on the east and on the west.",
  "We cannot read this sentence with confidence.",

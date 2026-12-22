@@ -6,7 +6,10 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (1, "ך״ט", "ר״ט"),
+    (5, "וז", "וו׳"),
+]
 
 U = [
 # 1
@@ -15,7 +18,7 @@ U = [
  "Nimtsa mi-me'on Levana ad me'on Shabbetai rum elef shmone-me'ot-shmonim-ve-echad chevel be-chevel ha-shamayim, she-hem matayim-ve-tish'a ribbo va-elef u-shmone-me'ot chevel be-chavlei ha-arets.",
  "It is found (that) from the dwelling of the Moon to the dwelling of Saturn (is) a height of one thousand eight hundred and eighty-one cords by the cord of heaven, which are two hundred and nine myriads and a thousand and eight hundred cords by the cords of the earth.",
  "So from the Moon's dwelling up to Saturn's is a height of one thousand eight hundred and eighty-one cords of heaven, which is two million ninety-one thousand eight hundred cords of earth.",
- "תתפ״א = 1,881; ר״ט רבוא = 209 × 10,000. These totals do not match the figures given level by level (which add up to 2,613 cords of heaven and 405,719 cords of earth); they are kept as printed.",
+ "תתפ״א = 1,881; ר״ט רבוא = 209 × 10,000. These totals do not match the figures given level by level (which add up to 2,613 cords of heaven and 405,719 cords of earth); they are kept as printed. The print has ך״ט for ר״ט.",
  {"p": True, "nmw": ["לבנה", "שבתי"]}),
 # 2
 ("כל חבל הארץ נ׳ אמה, ארבעים חבלי׳ מיל, וכל מיל אלפים אמה, נמצא ע״ב אלף וחמש מאות מ״ו מיל פחות חבל אחת.",
@@ -26,12 +29,12 @@ U = [
  "נ׳ = 50, ע״ב = 72, מ״ו = 46. The rabbinic mil is two thousand cubits. This total cannot be squared with the one before (2,091,800 cords would be about 52,295 miles); it is kept as printed.",
  {}),
 # 3
-("(ואחר משמונה כמיל וא׳ מב׳ מיל שהם קי״ט יום ומחצה וא׳ ממ׳ מיל זה עובי רקיע)",
- "וְאֶחָד מִשְּׁמוֹנָה בְּמִיל וְאֶחָד מִשְּׁנַיִם מִיל שֶׁהֵם מֵאָה־וְתִשְׁעָה־עָשָׂר יוֹם וּמֶחֱצָה וְאֶחָד מֵאַרְבָּעִים מִיל זֶה עֳבִי רָקִיעַ",
- "(Ve-echad mi-shmona be-mil ve-echad mi-shnayim mil, she-hem me'a-ve-tish'a-asar yom u-mechetsa, ve-echad me-arba'im mil: ze ovi rakia.)",
- "(And one of eight in a mile, and one of two miles, which are a hundred and nineteen days and a half, and one of forty miles: this is the thickness of the firmament.)",
- "(... a hundred and nineteen and a half days ... this is the thickness of the firmament.)",
- "A bracketed note in the print. We cannot read it with confidence: ואחר is read ואחד, 'and one', and כמיל is read במיל, 'in a mile' (ר and ד, כ and ב look alike in this type), but the fractions do not make a clear sum. קי״ט = 119.",
+("(ואחד משמונה במיל וא׳ מב׳ מיל שהם קע״ט יום ומחצה וא׳ ממ׳ מיל זה עובי רקיע)",
+ "וְאֶחָד מִשְּׁמוֹנָה בְּמִיל וְאֶחָד מִשְּׁנַיִם מִיל שֶׁהֵם מֵאָה־וְשִׁבְעִים־וְתִשְׁעָה יוֹם וּמֶחֱצָה וְאֶחָד מֵאַרְבָּעִים מִיל זֶה עֳבִי רָקִיעַ",
+ "(Ve-echad mi-shmona be-mil ve-echad mi-shnayim mil, she-hem me'a-ve-shiv'im-ve-tish'a yom u-mechetsa, ve-echad me-arba'im mil: ze ovi rakia.)",
+ "(And one of eight in a mile, and one of two miles, which are a hundred and seventy-nine days and a half, and one of forty miles: this is the thickness of the firmament.)",
+ "(... a hundred and seventy-nine and a half days ... this is the thickness of the firmament.)",
+ "A bracketed note in the print. קע״ט = 179.",
  {}),
 # 4
 ("חללה עולם מן הארץ עד לרקיע תש״ל חבל בחבל השמים, כל חבל ישנו קנ״ו חבל בחבל הא״ץ, נמצא כלם י״א רבוא וג׳ אלפים ותת״ף חבלי ארץ,",
@@ -42,11 +45,11 @@ U = [
  "חללה עולם is read חלל העולם, 'the hollow of the world' (the ה is printed on the wrong word). These are the Moon's figures from part 124; the sum checks. הא״ץ is shortened for הארץ.",
  {"p": True}),
 # 5
-("שהם שני אלפים תת״מו מיל, מהלך ע״א יום וו׳ מיל:",
- "שֶׁהֵם שְׁנֵי אֲלָפִים שְׁמוֹנֶה־מֵאוֹת־אַרְבָּעִים־וְשִׁשָּׁה מִיל מַהֲלַךְ שִׁבְעִים־וְאֶחָד יוֹם וְשִׁשָּׁה מִיל",
- "she-hem shenei alafim shmone-me'ot-arba'im-ve-shisha mil, mahalakh shiv'im-ve-echad yom ve-shisha mil.",
- "which are two thousand eight hundred and forty-six miles, a journey of seventy-one days and six miles.",
- "which is two thousand eight hundred and forty-six miles: a journey of seventy-one days and six miles.",
- "תת״מו = 2,846 with the thousands; ע״א = 71. At forty cords to the mile, 113,880 cords make 2,847 miles; at forty miles a day (the rabbinic day's walk), 71 days and 6 miles is 2,846 miles, so the print agrees with itself to within a mile.",
+("שהם שני אלפים תת״מז מיל, מהלך ע״א יום וו׳ מיל:",
+ "שֶׁהֵם שְׁנֵי אֲלָפִים שְׁמוֹנֶה־מֵאוֹת־אַרְבָּעִים־וְשִׁבְעָה מִיל מַהֲלַךְ שִׁבְעִים־וְאֶחָד יוֹם וְשִׁשָּׁה מִיל",
+ "she-hem shenei alafim shmone-me'ot-arba'im-ve-shiv'a mil, mahalakh shiv'im-ve-echad yom ve-shisha mil.",
+ "which are two thousand eight hundred and forty-seven miles, a journey of seventy-one days and six miles.",
+ "which is two thousand eight hundred and forty-seven miles: a journey of seventy-one days and six miles.",
+ "תת״מז = 2,847 with the thousands; ע״א = 71. At forty cords to the mile, 113,880 cords make 2,847 miles, as the print says. At forty miles a day (the rabbinic day's walk), 71 days and 6 miles is 2,846 miles, so the print agrees with itself to within a mile. The print has וז for וו׳.",
  {}),
 ]

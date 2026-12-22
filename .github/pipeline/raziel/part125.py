@@ -10,12 +10,12 @@ EMEND = []
 
 U = [
 # 1
-("מעלה שלישית היא מעון נוגה, וכה סובבת כל הרקיע, גובהה ממעון נ״ח חבל בחבל השמים,",
+("מעלה שלישית היא מעון נוגה, ובה סובבת כל הרקיע, גובהה ממעון נ״ח חבל בחבל השמים,",
  "מַעֲלָה שְׁלִישִׁית הִיא מְעוֹן נֹגַהּ וּבָהּ סוֹבֶבֶת כָּל הָרָקִיעַ גָּבְהָהּ מִמָּעוֹן חֲמִשִּׁים־וּשְׁמוֹנָה חֶבֶל בְּחֶבֶל הַשָּׁמַיִם",
  "Ma'ala shelishit hi me'on Nogah, u-vah sovevet kol ha-rakia, govhah mi-ma'on chamishim-u-shmona chevel be-chevel ha-shamayim,",
  "The third step is the dwelling of Venus, and in it she goes round all the firmament; its height above the (lower) dwelling, fifty-eight cords by the cord of heaven;",
  "The third level is Venus's dwelling, in which she circles the whole firmament. It stands fifty-eight cords of heaven above the level below,",
- "The page turns after מעלה שלישית היא; the next page begins with the catchword מעון. וכה is read ובה, 'and in it' (כ and ב look alike in this type). The time Venus takes to go round is not given. נ״ח = 58.",
+ "The page turns after מעלה שלישית היא; the next page begins with the catchword מעון. The time Venus takes to go round is not given. נ״ח = 58.",
  {"p": True, "nmw": ["נוגה"]}),
 # 2
 ("כל חבל וחבל פ״ד חבלי׳ בחבל הארץ, נמצא כולם ארבעה אלפי׳ תק״נב:",

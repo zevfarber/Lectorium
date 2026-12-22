@@ -27,7 +27,7 @@ U = [
  "Zevul is the fourth of the seven heavens (Hagigah 12b), so three lie above it and three below.",
  {}),
 # 3
-("וכתיב חזקים כראי מוצקים, א״כ למה אין רואה בעבר האחד? לפי שהן כמראה של עופרת בצד האחד, על כן אין רואין:",
+("וכתיב חזקים כראו מוצקים, א״כ למה אין רואה בעבר האחד? לפי שהן כמראה של עופרת בצד האחד, על כן אין רואין:",
  "וּכְתִיב חֲזָקִים כִּרְאִי מוּצָקִים אִם־כֵּן לָמָּה אֵין רוֹאֶה בְּעֵבֶר הָאֶחָד לְפִי שֶׁהֵן כְּמַרְאָה שֶׁל עוֹפֶרֶת בְּצַד הָאֶחָד עַל כֵּן אֵין רוֹאִין",
  "U-khtiv chazakim ki-r'i mutsakim; im-ken lama ein ro'e be-ever ha-echad? lefi she-hen ke-mar'a shel oferet be-tsad ha-echad, al ken ein ro'in.",
  "And it is written, 'strong as a cast mirror'; if so, why does one not see through to the one side? Because they are like a mirror with lead on the one side; therefore one does not see.",
@@ -43,7 +43,7 @@ U = [
  "Isaiah 40:12. A span (zeret) is counted as three handbreadths.",
  {}),
 # 5
-("ולקח הקב״ה אש צח ומים צחים ועירבן וברא שמים, כי ברא שמים האש: בראשית ברא אלהים את השמים ואת הארץ:",
+("ולקח הקב״ה אש צח ומים צחים וערבן וברא שמים, כי ברא שמים האש: בראשית ברא אלהים את השמים ואת הארץ:",
  "וְלָקַח הַקָּדוֹשׁ־בָּרוּךְ־הוּא אֵשׁ צַח וּמַיִם צַחִים וְעֵרְבָן וּבָרָא שָׁמַיִם כִּי בָּרָא שָׁמַיִם הָאֵשׁ בְּרֵאשִׁית בָּרָא אֱלֹהִים אֶת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
  "Ve-lakach ha-kadosh-barukh-hu esh tsach u-mayim tsachim ve-erevan u-vara shamayim, ki bara shamayim ha-esh: bereshit bara Elohim et ha-shamayim ve-et ha-arets.",
  "And the Holy One, blessed be he, took pure fire and pure water and mixed them and created heavens, for he created the heavens (of) the fire: 'In the beginning God created the heavens and the earth'.",
@@ -51,15 +51,15 @@ U = [
  "שמים, heavens, is read as אש, fire, plus מים, water (compare Hagigah 12a). The words כי ברא שמים האש are hard to construe and are translated literally.",
  {}),
 # 6
-("והתקין ז׳ מעונות למעלה וז׳ למטה; נטה שמים למעלה כפרגן הגדול:",
+("והתקין ז׳ מעונות למעלה וז׳ למטה; נטה שמים למעלה כפתן הגדול:",
  "וְהִתְקִין שִׁבְעָה מְעוֹנוֹת לְמַעְלָה וְשִׁבְעָה לְמַטָּה נָטָה שָׁמַיִם לְמַעְלָה כְּפַרְגּוֹד הַגָּדוֹל",
  "Ve-hitkin shiv'a me'onot le-ma'la ve-shiv'a le-mata; nata shamayim le-ma'la ke-fargod ha-gadol.",
  "And he set up seven dwellings above and seven below; he stretched the heavens above like the great curtain.",
  "He set up seven dwellings above and seven below, and stretched out the heavens above like a great curtain.",
- "כפרגן is printed so, with worn letters; read here as כפרגוד, 'like the curtain', which is a guess.",
+ "כפתן is printed so.",
  {}),
 # 7
-("וילון אינו משמש כלום, שנ׳ הנוטה כדוק שמים; וילון דומה ליריעה שמשימין אותו על פתח פלטין בשעה שהמלך נכנס לפלטין שלו, ומכסין אותו, ובשעה שהוא יוצא מעבירין אותו:",
+("וילון אינו משמש כלום, שנ׳ הנוטה כדוק שמים; וילון דומה ליריעה שמשימן אותו על פתח פלטין בשעה שהמלך נכנס לפלטין שלו, ומכסין אותו, ובשעה שהוא יוצא מעבירין אותו:",
  "וִילוֹן אֵינוֹ מְשַׁמֵּשׁ כְּלוּם שֶׁנֶּאֱמַר הַנּוֹטֶה כַדֹּק שָׁמַיִם וִילוֹן דּוֹמֶה לִירִיעָה שֶׁמְּשִׂימִין אוֹתוֹ עַל פֶּתַח פַּלְטִין בְּשָׁעָה שֶׁהַמֶּלֶךְ נִכְנָס לְפַלְטִין שֶׁלּוֹ וּמְכַסִּין אוֹתוֹ וּבְשָׁעָה שֶׁהוּא יוֹצֵא מַעֲבִירִין אוֹתוֹ",
  "Vilon eino meshamesh klum, she-ne'emar ha-note kha-dok shamayim; vilon dome li-ry'a she-mesimin oto al petach palatin be-sha'a she-ha-melekh nikhnas le-palatin shelo, u-mekhasin oto, u-ve-sha'a she-hu yotse ma'avirin oto.",
  "Vilon (the curtain) does no service at all, as it is said, 'who stretches out the heavens like a gauze'; Vilon is like a curtain that they put over the entrance of a palace when the king enters his palace, and they cover it, and when he goes out they take it away.",

@@ -18,7 +18,7 @@ U = [
  "Tevel, 'world', is heard as Babel, where the tongues were confused (Gen 11:9). Jeremiah 50:45 begins לכן שמעו עצת ה׳; the print has בכל לשון שמעי עצת, which we keep and read with doubt.",
  {}),
 # 3
-("ונבוכדנצר כתיב בישעיה: אמרת בלבך השמים אעלה; אי אפשר לו, אלא שהיה מתקן כרכים על ההרים, כדכתיב ערים גדולות ובצורת בשמים.",
+("ונבוכדנצר כתיב בישעיה: אמרת בלבך השמים אעלה; אי אפשר לו, אלא שהיה מתקן כרכים על ההרים, כדכתיב ערים גדולות ובצרת בשמים.",
  "וּנְבוּכַדְנֶצַּר כְּתִיב בִּישַׁעְיָה אָמַרְתָּ בְּלִבְּךָ הַשָּׁמַיִם אֶעֱלֶה אִי אֶפְשָׁר לוֹ אֶלָּא שֶׁהָיָה מְתַקֵּן כְּרַכִּים עַל הֶהָרִים כִּדְכְתִיב עָרִים גְּדוֹלוֹת וּבְצוּרֹת בַּשָּׁמַיִם",
  "U-Nevukhadnetsar ketiv bi-Yesha'ya: amarta be-libbekha ha-shamayim e'ele; i efshar lo, ella she-haya metakken kerakhim al he-harim, kidkhetiv arim gedolot u-vetsurot ba-shamayim.",
  "And Nebuchadnezzar, it is written in Isaiah: 'you said in your heart, to the heavens I will go up'; it was impossible for him, but he was building walled cities on the mountains, as is written 'cities great and fortified in the heavens'.",

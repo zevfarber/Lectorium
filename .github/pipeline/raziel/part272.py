@@ -26,7 +26,7 @@ U = [
  "The verse is Genesis 32:12. Sums: אחי = 1 + 8 + 10 = 19; 376 + 19 = 395 = נשמה (50 + 300 + 40 + 5). מיד = 40 + 10 + 4 = 54 (ד״ן = 54). צחק = 90 + 8 + 100 = 198 = (395 + 1) ÷ 2. הצילני = 195 and קץ = 190: 'with its letters' is meant to close the gap, but we cannot make that count come out. The print's חצו is read חצי, 'half'.",
  {}),
 # 4
-("ונזכרה ליושב בשמים יצחק להם, תגל׳ מלכותו עלינו; ורמז ביצחק בתוספת יו״ד הוא כת״ר, כידוע; וישם כתר מלכות בראשה וימליכה תחת ושתי. עשו בגי׳ מוש״ל, של״ום.",
+("ונזכרה ליושב בשמים יצחק להם, תגל׳ מלכותו עלינו; ורמז ביצחק בתוספת יו״ד הוא כת״ר, כידוע; וישם כתר מלכות בראשה וימליכיה תחת ושתי. עשו בגי׳ מוש״ל, של״ום.",
  "וְנִזְכְּרָה לַיּוֹשֵׁב בַּשָּׁמַיִם יִצְחָק לָהֶם תִּגָּלֶה מַלְכוּתוֹ עָלֵינוּ וְרֶמֶז בְּיִצְחָק בְּתוֹסֶפֶת יוֹד הוּא כֶּתֶר כַּיָּדוּעַ וַיָּשֶׂם כֶּתֶר מַלְכוּת בְּרֹאשָׁהּ וַיַּמְלִיכֶהָ תַּחַת וַשְׁתִּי עֵשָׂו בְּגִימַטְרִיָּא מוֹשֵׁל שָׁלוֹם",
  "Ve-nizkera la-yoshev ba-shamayim Yitschak lahem, tiggale malkhuto aleinu; ve-remez be-Yitschak be-tosefet yod hu keter, ka-yadu'a; va-yasem keter malkhut be-rosha va-yamlikheha tachat Vashti. Esav be-gimatriyya moshel, shalom.",
  "And let it be remembered to the one who sits in heaven, Isaac (laughs) at them; may his kingdom be revealed over us; and the hint in Isaac with the addition of yod is keter, as is known; and he set the crown of kingship on her head and made her queen instead of Vashti. Esau in gematria is moshel, shalom.",

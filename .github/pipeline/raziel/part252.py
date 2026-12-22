@@ -10,12 +10,12 @@ U = [
  "נון stands as a side heading in the margin. The fifty gates of understanding, all but one given to Moses: Rosh Hashanah 21b and Nedarim 38a.",
  {"p": True}),
 # 2
-("נ׳ רוכץ, נ׳ זקוף; ואומר בא״ב של רבי עקיבא: זה הקב״ה הנאמן, יושב נאמן, עומד גוזר ומקיים.",
+("נ׳ רובץ, נ׳ זקוף; ואומר בא״ב של רבי עקיבא: זה הקב״ה הנאמן, יושב נאמן, עומד גוזר ומקיים.",
  "נוּן רוֹבֵץ נוּן זָקוּף וְאוֹמֵר בְּאָלֶף-בֵּית שֶׁל רַבִּי עֲקִיבָא זֶה הַקָּדוֹשׁ-בָּרוּךְ-הוּא הַנֶּאֱמָן יוֹשֵׁב נֶאֱמָן עוֹמֵד גּוֹזֵר וּמְקַיֵּם",
  "Nun rovets, nun zakuf; ve-omer be-alef-beit shel Rabbi Akiva: ze ha-Kadosh-barukh-hu ha-ne'eman, yoshev ne'eman, omed gozer u-mekayyem.",
  "Nun crouching, nun upright; and he says in the Alphabet of Rabbi Akiva: this is the Holy One, blessed be He, the faithful one: sitting faithful, standing, decreeing and fulfilling.",
  "There is a crouching nun and an upright nun. The Alphabet of Rabbi Akiva says: this is the Holy One, blessed be He, the Faithful One, faithful when he sits, and when he stands he decrees and fulfils.",
- "The bent nun (נ) and the straight final nun (ן). The print has רוכץ; we read רובץ, 'crouching' (כ printed for ב).",
+ "The bent nun (נ) and the straight final nun (ן).",
  {}),
 # 3
 ("הקב״ה יושב, מלאכים עומדים כמו ן׳, שאין להם קופצין, שנ׳ שרפים עומדי׳ ממעל לו.",

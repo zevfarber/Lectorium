@@ -2,11 +2,11 @@
 EMEND = []
 U = [
 # 1
-("אלד: מורה מרכבה למרכבה לא׳ תפארת; ועזאב״ה: כי יתעלה למעלה, וחבורו ג׳ כחות חסד ותפארת נתפארת עליון בבינה; וציורו ששה צורות, עטית תפארת לאחד.",
- "אַלַד מוֹרֶה מֶרְכָּבָה לַמֶּרְכָּבָה לְאַחַת תִּפְאֶרֶת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא כִּי יִתְעַלֶּה לְמַעְלָה וְחִבּוּרוֹ שְׁלֹשָׁה כֹּחוֹת חֶסֶד וְתִפְאֶרֶת נִתְפָּאֶרֶת עֶלְיוֹן בְּבִינָה וְצִיּוּרוֹ שִׁשָּׁה צוּרוֹת עֲטֶרֶת תִּפְאֶרֶת לְאֶחָד",
- "Alad: moreh merkava la-merkava le-achat Tif'eret; ve-al-ze-amar-barukh-hu: ki yit'alle le-ma'la, ve-chibburo shelosha kochot Chesed ve-Tif'eret nitpa'eret elyon be-Vina; ve-tsiyyuro shisha tsurot, ateret Tif'eret le-echad.",
- "Alad: it points to a chariot for the chariot, for the one, Tiferet; and of this he said, blessed be he: for he is exalted above, and its joining is three powers, Chesed and Tiferet, glorified on high in Binah; and its form is six forms, the crown of Tiferet, as one.",
- "Alad points to a chariot for the chariot, for the One, Tiferet. Of this it is said, blessed be he: he is exalted on high. Its make-up is three powers, Chesed and Tiferet, glorified above in Binah; its form is six shapes, the crown of Tiferet, made one.",
+("אלד: מורה מרכבה למרכבה לא׳ תפארת; ועזאב״ה: כי יתעלה למעלה, וחבורו ג׳ כחות חסד ותפארת בתפארת עליון בבינה; וציורו ששה צורות, עטית תפארת לאחד.",
+ "אַלַד מוֹרֶה מֶרְכָּבָה לַמֶּרְכָּבָה לְאַחַת תִּפְאֶרֶת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא כִּי יִתְעַלֶּה לְמַעְלָה וְחִבּוּרוֹ שְׁלֹשָׁה כֹּחוֹת חֶסֶד וְתִפְאֶרֶת בְּתִפְאֶרֶת עֶלְיוֹן בְּבִינָה וְצִיּוּרוֹ שִׁשָּׁה צוּרוֹת עֲטֶרֶת תִּפְאֶרֶת לְאֶחָד",
+ "Alad: moreh merkava la-merkava le-achat Tif'eret; ve-al-ze-amar-barukh-hu: ki yit'alle le-ma'la, ve-chibburo shelosha kochot Chesed ve-Tif'eret be-Tif'eret elyon be-Vina; ve-tsiyyuro shisha tsurot, ateret Tif'eret le-echad.",
+ "Alad: it points to a chariot for the chariot, for the one, Tiferet; and of this he said, blessed be he: for he is exalted above, and its joining is three powers, Chesed and Tiferet, in Tiferet on high in Binah; and its form is six forms, the crown of Tiferet, as one.",
+ "Alad points to a chariot for the chariot, for the One, Tiferet. Of this it is said, blessed be he: he is exalted on high. Its make-up is three powers, Chesed and Tiferet, in Tiferet above, in Binah; its form is six shapes, the crown of Tiferet, made one.",
  "The print has עטית; v reads עטרת, 'crown' (the letters are squeezed, with a dot between ט and ת). לא׳ is read as 'for the one'. Chesed, Tiferet and Binah are sefirot.",
  {"p": True, "nmw": ["אלד"]}),
 # 2

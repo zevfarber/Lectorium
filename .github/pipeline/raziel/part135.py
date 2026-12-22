@@ -10,7 +10,7 @@ EMEND = []
 
 U = [
 # 1
-("ולמשול שבעה מערכות: כימה ראש השור, כוכבים רבים יחד מקובצים כאחד כאפרוחים תחת התרנגולת; כימה ראש הוא מזל שור. כסיל הוא העגלה, ועש זה ההולך אחר כימה.",
+("ולמשול שבעה מערכות: כימה ראש השור, כוכבים רבים יחד מקיבצים כאחד כאפרוחים תחת התרנגולת; כימה ראש הוא מזל שור. כסיל הוא העגלה, ועש זה ההולך אחר כימה.",
  "וְלִמְשֹׁל שִׁבְעָה מַעֲרָכוֹת כִּימָה רֹאשׁ הַשּׁוֹר כּוֹכָבִים רַבִּים יַחַד מְקֻבָּצִים כְּאֶחָד כְּאֶפְרוֹחִים תַּחַת הַתַּרְנְגֹלֶת כִּימָה רֹאשׁ הוּא מַזַּל שׁוֹר כְּסִיל הוּא הָעֲגָלָה וְעָשׁ זֶה הַהוֹלֵךְ אַחַר כִּימָה",
  "Ve-limshol shiv'a ma'arakhot: Kima rosh ha-shor, kokhavim rabbim yachad mekubbatsim ke-echad ke-efrochim tachat ha-tarnegolet; Kima rosh hu mazzal shor. Kesil hu ha-agala, ve-Ash ze ha-holekh achar Kima.",
  "'And to rule': seven arrays. Kimah, the head of the Bull: many stars together, gathered as one, like chicks under the hen; Kimah is the head of the sign Bull. Kesil is the Wagon, and Ash is the one that goes after Kimah.",
@@ -34,12 +34,12 @@ U = [
  "The verses are Genesis 1:16 and Psalm 136:8-9; with 'and to rule over the day and over the night' (Genesis 1:18), which opened the paragraph, they make the five. The quotations are loose: the print writes לממשלות for Genesis' לממשלת. The print has ובחולי׳; the quotations that follow are from Psalms, so we read ובתהלי׳, 'and in Psalms', though we cannot see how the letters went astray.",
  {}),
 # 4
-("יום ב׳ יום ב״ה תלי מתגלגל ברקיע, והתלי הולך ומהפך עם כל המזלו׳, לומר מש״ב חכמי׳ אחור שאין ממשלו׳ המזלות אלא כפי חפץ מלך מלכי המלכים הקב״ה שבראם, ולחכמת המזלות אין קץ.",
+("יום ב׳ יום ב״ה תלי מתגלגל ברקיע, והתלי הולך ומהפך עם כל המזלו׳, לומר משיב חכמי׳ אחור שאין ממשלו׳ המזלות אלא כפי חפץ מלך מלכי המלכים הקב״ה שבראם, ולחכמת המזלות אין קץ.",
  "יוֹם בֵּית יוֹם בֵּית-הֵא תְּלִי מִתְגַּלְגֵּל בָּרָקִיעַ וְהַתְּלִי הוֹלֵךְ וּמִתְהַפֵּךְ עִם כָּל הַמַּזָּלוֹת לוֹמַר מֵשִׁיב חֲכָמִים אֲחֵרִים שֶׁאֵין מֶמְשֶׁלֶת הַמַּזָּלוֹת אֶלָּא כְּפִי חֵפֶץ מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ-בָּרוּךְ-הוּא שֶׁבְּרָאָם וּלְחָכְמַת הַמַּזָּלוֹת אֵין קֵץ",
  "Yom bet yom bet-he teli mitgalgel ba-raki'a, ve-ha-teli holekh u-mithappekh im kol ha-mazzalot, lomar meshiv chakhamim acherim she-ein memshelet ha-mazzalot ella kefi chefets melekh malkhei ha-melakhim ha-Kadosh-barukh-hu she-bera'am, u-le-chokhmat ha-mazzalot ein kets.",
  "Day bet (?), day bet-he (?): the Teli revolves in the firmament, and the Teli goes and turns about with all the signs; to say, answering (?) other sages, that the rule of the signs is only according to the will of the King of the kings of kings, the Holy One, blessed be He, who created them, and to the wisdom of the signs there is no end.",
  "[...] The Teli revolves in the firmament and turns about with all the signs. This answers other sages (?): the signs rule only as the King of kings, the Holy One, blessed be He, who created them, wills it; and the wisdom of the signs has no end.",
- "We cannot read the opening words, יום ב׳ יום ב״ה, with confidence; they are given as printed, the letters read by name. Nor can we read לומר מש״ב חכמי׳ אחור with confidence: we take מש״ב as משיב, 'answering', and אחור as אחרים, 'other', both guesses. The Teli is the great 'dragon' of the heavens in Sefer Yetsirah 6, 'the Teli in the universe is like a king on his throne'; it is usually taken as the lunar nodes or the constellation Draco. מהפך is read מתהפך, 'turns about'.",
+ "We cannot read the opening words, יום ב׳ יום ב״ה, with confidence; they are given as printed, the letters read by name. The Teli is the great 'dragon' of the heavens in Sefer Yetsirah 6, 'the Teli in the universe is like a king on his throne'; it is usually taken as the lunar nodes or the constellation Draco. מהפך is read מתהפך, 'turns about'.",
  {"p": True, "nmw": ["תלי", "והתלי"]}),
 # 5
 ("על כן כל איש אשר נשמ׳ רוח חיים באפיו יבין בלבו כי הקב״ה יודע מה ילד יום ומה שיהיה.",

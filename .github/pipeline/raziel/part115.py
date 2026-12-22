@@ -18,12 +18,12 @@ U = [
  "The verse is Psalm 19:5. לשמים, 'for the heavens', may be a slip for לשמש, 'for the sun', as the verse goes on. שנאמ׳ is shortened for שנאמר.",
  {"p": True}),
 # 2
-("והרקיע חלק עוביו לז׳ כוכבי׳, ושבתי למעלה ככולם, כן:",
- "וְהָרָקִיעַ חִלֵּק עָבְיוֹ לְשִׁבְעָה כּוֹכָבִים וְשַׁבְּתַאי לְמַעְלָה מִכֻּלָּם כֵּן",
- "Ve-ha-rakia chillek ovyo le-shiv'a kokhavim, ve-Shabbetai lema'la mi-kullam, ken:",
+("והרקיע חלק עוביו לז׳ כוכבי׳, ושבתי למעלה מכולם, כך:",
+ "וְהָרָקִיעַ חִלֵּק עָבְיוֹ לְשִׁבְעָה כּוֹכָבִים וְשַׁבְּתַאי לְמַעְלָה מִכֻּלָּם כָּךְ",
+ "Ve-ha-rakia chillek ovyo le-shiv'a kokhavim, ve-Shabbetai lema'la mi-kullam, kakh:",
  "And the firmament divided its thickness for the seven stars, and Saturn (is) above all of them, thus:",
  "The firmament shares out its depth among the seven planets, with Saturn highest of all, as follows:",
- "The seven 'stars' are the seven planets of ancient astronomy, the sun and moon among them. ככולם is read מכולם, 'than all of them' (כ and מ look alike in this type). כוכבי׳ is shortened for כוכבים.",
+ "The seven 'stars' are the seven planets of ancient astronomy, the sun and moon among them. כוכבי׳ is shortened for כוכבים.",
  {"nmw": ["ושבתי"]}),
 # 3
 ("מיכאל על שבתי ממונה, ברכיאל על צדק ממונה,",

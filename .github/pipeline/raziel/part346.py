@@ -8,6 +8,7 @@ EMEND = [
     (9, "כמי דג", "כמו דג"),
     (13, "הבופים", "הבוכים"),
     (41, "ומעין תלויים", "ומעון תלויים"),
+    (2, "עשרה", "עשה"),
 ]
 U = [
 # 1
@@ -16,7 +17,7 @@ U = [
  "Ve-Khagvi'el be-rosh sarim hallalu, ve-zimra ve-ta'am shir ve-tushbachot bi-gron kullam.",
  "And Kagviel [is] at [the] head of these princes, and song and [the] melody of song and praises [are] in the throat of them all.",
  "Kagviel stands at the head of these princes, and song, melody and praises are in the throats of them all.",
- "Kagviel is the name of an angel; its meaning is unknown and its vowels here are a guess. The name returns, as כגביא״ל, further down this page. 'These princes' have not been named: the paragraph before this one, at the end of raziel-345, is about the fires of the underworld, so the passage seems to have been taken from another place. הללו is read hallalu, 'these'; it could also be hallelu, 'praise!', which would give 'at the head of princes: praise and song'. טעם is 'taste', and also the chant or melody of a text.",
+ "Keruviel is an angel's name built on כרוב, 'cherub', with אל, 'God'. 'These princes' have not been named: the paragraph before this one, at the end of raziel-345, is about the fires of the underworld, so the passage seems to have been taken from another place. הללו is read hallalu, 'these'; it could also be hallelu, 'praise!', which would give 'at the head of princes: praise and song'. טעם is 'taste', and also the chant or melody of a text.",
  {"p": True, "nm": [0]}),
 # 2
 ("ויעש לו בהם נתיבות, ולהם דרכים עשה.",
@@ -363,3 +364,13 @@ _ch("ערבות", Q, "בכפה", NV, N, ("עֲרָבוֹת", "וַעֲרָבוֹ
  "The two angelic praises of the Kedushah: 'Holy, holy, holy' (Isaiah 6:3) and 'Blessed be the glory of the Lord from His place' (Ezekiel 3:12). The same two close a ring of whirlwind and storm in raziel-345.",
  {}),
 ]
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (0, 0, "וכרוביאל בראש שרים הללו, וזמרה וטעם שיר ותושבחות בגרון כולם."),
+    (0, 1, "וּכְרוּבִיאֵל בְּרֹאשׁ שָׂרִים הַלָּלוּ וְזִמְרָה וְטַעַם שִׁיר וְתֻשְׁבָּחוֹת בִּגְרוֹן כֻּלָּם"),
+    (0, 2, "U-Khruvi'el be-rosh sarim hallalu, ve-zimra ve-ta'am shir ve-tushbachot bi-gron kullam."),
+    (0, 3, "And Keruviel [is] at [the] head of these princes, and song and [the] melody of song and praises [are] in the throat of them all."),
+    (0, 4, "Keruviel stands at the head of these princes, and song, melody and praises are in the throats of them all."),
+    (1, 5, "The subject is not named; it is taken to be God. נתיבות and דרכים, 'paths' and 'ways', are a pair of Hebrew poetry (Proverbs 3:17). The print has עשרה for עשה."),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

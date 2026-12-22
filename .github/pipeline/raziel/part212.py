@@ -50,11 +50,11 @@ U = [
  "The print has הככבו׳ for הכוכבים and והעולם for והעולים; we read by sense. The seven planets are given in their usual order, from the highest sphere down.",
  {}),
 # 7
-("וכל אחר ואחר יש לו חלק בכל האחד מן אלו הכוכבי׳.",
+("וכל אחר ואחד יש לו חלק בכל האחד מן אלו הכוכבי׳.",
  "וְכָל אֶחָד וְאֶחָד יֵשׁ לוֹ חֵלֶק בְּכָל הָאֶחָד מִן אֵלּוּ הַכּוֹכָבִים",
  "Ve-khol echad ve-echad yesh lo chelek be-khol ha-echad min ellu ha-kokhavim.",
  "And each and every one has a share in each one of these stars.",
  "and each sign has a share in each one of these planets.",
- "The print has אחר ואחר; we read אחד ואחד (ר printed for ד). It is not clear whether 'each one' means each sign or each degree; we take it as each sign.",
+ "",
  {}),
 ]

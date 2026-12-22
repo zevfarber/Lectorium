@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("וע״ז נאמר מושכות ומושבות, הן למערנות נחשבות עם הכסיל.",
+("וע״ז נאמר מושכות ומושבות, הן למעדנות נחשבות עם הכסיל.",
  "וְעַל-זֶה נֶאֱמַר מוֹשְׁכוֹת וּמוֹשָׁבוֹת הֵן לַמַּעֲדַנּוֹת נֶחְשָׁבוֹת עִם הַכְּסִיל",
  "Ve-al-ze ne'emar moshekhot u-moshavot, hen la-ma'adannot nechshavot im ha-Kesil.",
  "And on this is said 'cords' and 'seats': they are counted with the bonds, together with Kesil.",
  "That is why the text speaks of 'cords' (and the print sometimes of 'seats'): they are counted with the bonds, together with Kesil.",
- "The print plays on, or confuses, moshekhot, 'cords', and moshavot, 'seats' (parts 163-169). It has למערנות for למעדנות (ר for ד).",
+ "The print plays on, or confuses, moshekhot, 'cords', and moshavot, 'seats' (parts 163-169).",
  {"p": True, "nmw": ["הכסיל"]}),
 # 2
 ("ה׳ מושכות המערנות ממערב למזרח בזמן שהכסיל במזרח, הם מושכות למעדנות, ועקרב שוקע למערב בסוף ה׳ מזלות שהן בצד צפון.",

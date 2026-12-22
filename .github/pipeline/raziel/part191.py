@@ -2,11 +2,11 @@
 EMEND = []
 U = [
 # 1
-("ואם יזרח השמש מתוך העננים כמו מתוך המים, כאשר יזרח יראה כמו להב, יגידו על חורף וכחו.",
- "וְאִם יִזְרַח הַשֶּׁמֶשׁ מִתּוֹךְ הָעֲנָנִים כְּמוֹ מִתּוֹךְ הַמַּיִם כַּאֲשֶׁר יִזְרַח יֵרָאֶה כְּמוֹ לַהַב יַגִּידוּ עַל חֹרֶף וְכֹחוֹ",
- "Ve-im yizrach ha-shemesh mi-tokh he-ananim kemo mi-tokh ha-mayim, ka-asher yizrach yera'eh kemo lahav, yaggidu al choref ve-khocho.",
- "And if the sun shines from within the clouds as from within the water, when it shines it appears like a flame, they will tell of winter and its force.",
- "If the sun rises out of the clouds as if out of water and looks like a flame as it rises, it foretells a hard winter.",
+("ואם יזרח השמש מתוך העננים כמו מתוך המים, כאשר יזרח יראה כמו להב, יגידו על חורף וסתיו.",
+ "וְאִם יִזְרַח הַשֶּׁמֶשׁ מִתּוֹךְ הָעֲנָנִים כְּמוֹ מִתּוֹךְ הַמַּיִם כַּאֲשֶׁר יִזְרַח יֵרָאֶה כְּמוֹ לַהַב יַגִּידוּ עַל חֹרֶף וּסְתָיו",
+ "Ve-im yizrach ha-shemesh mi-tokh he-ananim kemo mi-tokh ha-mayim, ka-asher yizrach yera'eh kemo lahav, yaggidu al choref u-stav.",
+ "And if the sun shines from within the clouds as from within the water, when it shines it appears like a flame, they will tell of winter and autumn.",
+ "If the sun rises out of the clouds as if out of water and looks like a flame as it rises, it foretells winter and autumn.",
  "",
  {}),
 # 2

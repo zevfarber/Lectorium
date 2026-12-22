@@ -26,11 +26,11 @@ U = [
  "The moon's nodes do move backward, westward through the signs, against the order of the planets.",
  {}),
 # 3
-("וכן הכוכבים כשמהלכי׳ לפניהם, כל הנולר בהן הולך לאחור ולא לפנים.",
+("וכן הכוכבים כשמהלכי׳ לפניהם, כל הנולד בהן הולך לאחור ולא לפנים.",
  "וְכֵן הַכּוֹכָבִים כְּשֶׁמְּהַלְּכִים לִפְנֵיהֶם כָּל הַנּוֹלָד בָּהֶן הוֹלֵךְ לְאָחוֹר וְלֹא לְפָנִים",
  "Ve-khen ha-kokhavim ke-she-mehallekhim lifneihem, kol ha-nolad bahen holekh le-achor ve-lo le-fanim.",
  "And so the planets, when they go before them, everyone who is born in them goes backward and not forward.",
  "So too with the planets: when they go this way, anyone born under them goes backward in life and not forward.",
- "'Goes backward and not forward' is Jeremiah 7:24. The sense seems to be the planets' backward (retrograde) motion, held to be a bad sign for a birth, though the print says 'before them'. The print has הנולר; we read הנולד, 'born' (ר and ד look alike in this type).",
+ "'Goes backward and not forward' is Jeremiah 7:24. The sense seems to be the planets' backward (retrograde) motion, held to be a bad sign for a birth, though the print says 'before them'.",
  {}),
 ]

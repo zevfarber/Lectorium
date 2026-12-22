@@ -2,7 +2,7 @@
 EMEND = []
 U = [
 # 1
-("אעפ״י שמנה כוכבי ומזלו של כל אדם טרם שיברא העולם לפי מעשיו שעתיד אדם לעשות, ולא נתן הקב״ה לכוכבים ולמזלות רשיון להרע או להטיב תחלה, עד שראה שהאדם לבראות שלא היה נכון בלא יצר, דכתיב: כי יצר לב האדם רע מנעריו.",
+("אעפ״י שמנה כוכבי ומזלו של כל אדם טרם שיברא העולם לפי מעשיו שעתיד אדם לעשות, ולא נתן הקב״ה לכוכבים ולמזלות רשיון להרע או להטיב תחלה, עד שראה שהאדם לבראות שלא היה נכון בלא יצר, דכתיב: כי יצר לב האדם רע מנעוריו.",
  "אַף־עַל־פִּי שֶׁמִּנָּה כּוֹכָבוֹ וּמַזָּלוֹ שֶׁל כָּל אָדָם טֶרֶם שֶׁיִּבָּרֵא הָעוֹלָם לְפִי מַעֲשָׂיו שֶׁעָתִיד אָדָם לַעֲשׂוֹת וְלֹא נָתַן הַקָּדוֹשׁ־בָּרוּךְ־הוּא לַכּוֹכָבִים וְלַמַּזָּלוֹת רִשְׁיוֹן לְהָרַע אוֹ לְהֵיטִיב תְּחִלָּה עַד שֶׁרָאָה שֶׁהָאָדָם לְהִבָּרְאוֹת שֶׁלֹּא הָיָה נָכוֹן בְּלֹא יֵצֶר דִּכְתִיב כִּי יֵצֶר לֵב הָאָדָם רַע מִנְּעֻרָיו",
  "Af-al-pi she-minna kokhavo u-mazzalo shel kol adam terem she-yibbare ha-olam lefi ma'asav she-atid adam la'asot, ve-lo natan ha-Kadosh-Barukh-Hu la-kokhavim ve-la-mazzalot rishyon lehara o leheitiv techilla, ad she-ra'a she-ha-adam lehibbarot she-lo haya nakhon be-lo yetser, di-khtiv: ki yetser lev ha-adam ra mi-ne'urav.",
  "Even though He appointed the star and sign of every person before the world was created, according to the deeds that a person is going to do, the Holy One, blessed be He, did not give the stars and signs permission to do harm or to do good at first, until He saw that the man to be created could not be without an inclination, as it is written: for the inclination of man's heart is evil from his youth.",

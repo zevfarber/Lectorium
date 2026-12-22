@@ -19,12 +19,12 @@ U = [
  "Retikha is the Aramaic word for the merkavah, the divine Chariot. מתגלגלי׳, ומזלו׳, והמי׳ and ויורדו׳ are abbreviations of מתגלגלים, ומזלות, והמים, ויורדות. What 'another matter' refers to is not said; perhaps the hot springs of the previous part.",
  {}),
 # 2
-("לכך הולכין ממזר׳ למערב וחוזרין חרילה:",
+("לכך הולכין ממזר׳ למערב וחוזרין חלילה:",
  "לְכָךְ הוֹלְכִין מִמִּזְרָח לַמַּעֲרָב וְחוֹזְרִין חֲלִילָה",
  "Lekhakh holekhin mi-mizrach la-ma'arav ve-chozerin chalila.",
  "Therefore they go from east to west and return round again.",
  "That is why they travel from east to west and come round again.",
- "ממזר׳ is the abbreviation of ממזרח, 'from the east'. The print has חרילה; it is read חלילה, 'round and round'.",
+ "ממזר׳ is the abbreviation of ממזרח, 'from the east'.",
  {}),
 # 3
 ("והרקיע שעלינו מהלך ת״ק שנה, ונקר׳ עולם, שהו׳ קמ״ו רבו רבבן אמה כמניין עולם:",

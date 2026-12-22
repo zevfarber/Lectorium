@@ -10,12 +10,12 @@ EMEND = []
 
 U = [
 # 1
-("וכשם שבורא יצר הכל וממלא כל אוירים כבודו ומתגאה על חיות הקדש בשמים, כן נהדר בכבוד קדושתו על החיות למט׳, בכא מול כסא כבודו:",
- "וּכְשֵׁם שֶׁבּוֹרֵא יָצַר הַכֹּל וּמְמַלֵּא כָּל אֲוִירִים כְּבוֹדוֹ וּמִתְגָּאֶה עַל חַיּוֹת הַקֹּדֶשׁ בַּשָּׁמַיִם כֵּן נֶהְדָּר בִּכְבוֹד קְדֻשָּׁתוֹ עַל הַחַיּוֹת לְמַטָּה בְּכִסֵּא מוּל כִּסֵּא כְבוֹדוֹ",
- "U-khe-shem she-bore yatsar ha-kol u-memalle kol avirim kevodo u-mitga'e al chayyot ha-kodesh ba-shamayim, ken nehdar bi-khvod kedushato al ha-chayyot le-matta, be-khisse mul kisse khevodo.",
+("וכשם שבורא יצר הכל וממלא כל אוירים כבודו ומתגאה על חיות הקדש בשמים, כן נהדר בכבוד קדושתו על החיות למט׳, כסא מול כסא כבודו:",
+ "וּכְשֵׁם שֶׁבּוֹרֵא יָצַר הַכֹּל וּמְמַלֵּא כָּל אֲוִירִים כְּבוֹדוֹ וּמִתְגָּאֶה עַל חַיּוֹת הַקֹּדֶשׁ בַּשָּׁמַיִם כֵּן נֶהְדָּר בִּכְבוֹד קְדֻשָּׁתוֹ עַל הַחַיּוֹת לְמַטָּה כִּסֵּא מוּל כִּסֵּא כְבוֹדוֹ",
+ "U-khe-shem she-bore yatsar ha-kol u-memalle kol avirim kevodo u-mitga'e al chayyot ha-kodesh ba-shamayim, ken nehdar bi-khvod kedushato al ha-chayyot le-matta, kisse mul kisse khevodo.",
  "And just as the Creator formed all, and his glory fills all the airs, and he is exalted over the holy Living Creatures in the heavens, so he is glorious in the glory of his holiness over the Living Creatures below, on a throne facing his Throne of Glory.",
  "Just as the Creator formed all things, fills every air with his glory, and is exalted over the holy Living Creatures in heaven, so he is glorious in his holiness over the Living Creatures below, on a throne facing his Throne of Glory.",
- "This takes up again the Presence beneath the lowest earth (part 77). בכא is read בכסא, 'on a throne' (the ס is missing); למט׳ is the abbreviation of למטה.",
+ "This takes up again the Presence beneath the lowest earth (part 77). למט׳ is the abbreviation of למטה.",
  {"p": True}),
 # 2
 ("כבודו למטה כמו למעלה, ששם שכינתו, דכתי׳ השמים כסאי והארץ הלום רגלי, וכתיב ותהלתו מלאה הארץ:",

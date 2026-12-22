@@ -7,7 +7,9 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (5, "חסד", "חסר"),
+]
 
 U = [
 # 1
@@ -48,12 +50,12 @@ U = [
  "U-khtiv va-yishava be-chei ha-olamim: shmona-asar elef olamot yesh la-Kadosh-barukh-hu she-ro'e bahen be-khol yom, ve-hen ne'elamim; al ken le-olam chaser ketiv, she-hen ne'elamim.",
  "And it is written, 'and he swore by the Life (chei) of the worlds': eighteen thousand worlds the Holy One, blessed be he, has, which he looks at every day, and they are hidden; therefore 'le-olam' is written defective, for they are hidden.",
  "And it is written, 'he swore by him who lives (chei) for ever': chei is eighteen, for the Holy One, blessed be he, has eighteen thousand worlds that he looks upon every day, and they are hidden. That is why le-olam, 'for ever', is written without its vav, like le-alem, 'to hide': they are hidden.",
- "Daniel 12:7. חי = 8 + 10 = 18. The eighteen thousand worlds: Talmud Avodah Zarah 3b. 'This is my name le-olam' (Exodus 3:15) is spelled without vav and read 'to be hidden' (Talmud Pesachim 50a). The print has נאלמים; it is read נעלמים.",
+ "Daniel 12:7. חי = 8 + 10 = 18. The eighteen thousand worlds: Talmud Avodah Zarah 3b. 'This is my name le-olam' (Exodus 3:15) is spelled without vav and read 'to be hidden' (Talmud Pesachim 50a). The print has נאלמים; it is read נעלמים. The print has חסד for חסר.",
  {}),
 # 6
-("נ״א ע״כ לעולם י״ח ברכות בעמידה שכתוב לעלם וכו׳, ס״א נ״א ע״כ לעולם י״ח פרקים בכסא שכתיב לעלם וכו׳:",
- "נֻסְחָא־אַחֲרִינָא עַל־כֵּן לְעוֹלָם שְׁמוֹנֶה־עֶשְׂרֵה בְּרָכוֹת בַּעֲמִידָה שֶׁכָּתוּב לְעֹלָם וְכוּלֵּי סֵפֶר־אַחֵר נֻסְחָא־אַחֲרִינָא עַל־כֵּן לְעוֹלָם שְׁמוֹנָה־עָשָׂר פְּרָקִים בַּכִּסֵּא שֶׁכְּתִיב לְעֹלָם וְכוּלֵּי",
- "Nuscha-acharina al-ken le-olam shmone-esre berakhot ba-amida she-katuv le-olam ve-khulle, sefer-acher nuscha-acharina al-ken le-olam shmona-asar perakim ba-kisse she-ketiv le-olam ve-khulle.",
+("נ״א ע״כ לעולם י״ח ברכות בעמידה שכתוב לעלם וכו׳, ס״א נ״א ע״כ לעולם י״ח פרקים בכסא שכתוב לעלם וכו׳:",
+ "נֻסְחָא־אַחֲרִינָא עַל־כֵּן לְעוֹלָם שְׁמוֹנֶה־עֶשְׂרֵה בְּרָכוֹת בַּעֲמִידָה שֶׁכָּתוּב לְעֹלָם וְכוּלֵּי סֵפֶר־אַחֵר נֻסְחָא־אַחֲרִינָא עַל־כֵּן לְעוֹלָם שְׁמוֹנָה־עָשָׂר פְּרָקִים בַּכִּסֵּא שֶׁכָּתוּב לְעֹלָם וְכוּלֵּי",
+ "Nuscha-acharina al-ken le-olam shmone-esre berakhot ba-amida she-katuv le-olam ve-khulle, sefer-acher nuscha-acharina al-ken le-olam shmona-asar perakim ba-kisse she-katuv le-olam ve-khulle.",
  "Another version: therefore always eighteen blessings in the standing prayer, for it is written 'le-olam' and so on; another book, another version: therefore always eighteen joints in the Throne, for it is written 'le-olam' and so on.",
  "(Another reading: 'that is why there are always eighteen blessings in the Amidah, as it is written le-olam'; and another book reads: 'that is why there are always eighteen joints in the Throne, as it is written le-olam.')",
  "Variant readings, printed in parentheses. נ״א is the abbreviation of נוסחא אחרינא, 'another version'; ס״א of ספר אחר, 'another book'; ע״כ of על כן, 'therefore'; וכו׳ of וכולי, 'and so on'. Perakim can mean 'joints' or 'chapters'.",

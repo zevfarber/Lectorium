@@ -1,5 +1,7 @@
 # raziel-187: scan p. 41 lines 23-25 (fol. 21a). The signs by their ruling planets: Leo with the Sun (prince Michael), Taurus and Libra with Venus (prince Anael).
-EMEND = []
+EMEND = [
+    (2, "אז תקופת", "או תקופת"),
+]
 U = [
 # 1
 ("א״ת: ארי״ה, ושמושו מחקרו העולם וגלגל המזלות ותלי אין חכמה חמה;",
@@ -15,15 +17,15 @@ U = [
  "Im yihyeh bahem molad o tekufat, kullam chammim vi-veshim ka-esh, ve-ha-sar Mikha'el.",
  "If there is in them a birth or a season, all of them are hot and dry like fire, and the prince is Michael.",
  "If a birth or the turn of a season falls in them, they are all hot and dry like fire, and their prince is Michael.",
- "מולד is a birth (or a new moon) and תקופה the turning point of a season; the sign in which either falls gives it its nature. תקופת is printed in the construct form where תקופה is expected; it is kept.",
+ "מולד is a birth (or a new moon) and תקופה the turning point of a season; the sign in which either falls gives it its nature. תקופת is printed in the construct form where תקופה is expected; it is kept. The print has אז for או.",
  {"nmw": ["מיכ׳אל"]}),
 # 3
-("שכו: שור עפר, מאזניים רוח, שמושו נגה;",
- "שִׁין־כָּף־וָו שׁוֹר עָפָר מֹאזְנַיִם רוּחַ שִׁמּוּשׁוֹ נֹגַהּ",
- "Shin-Kaf-Vav: Shor afar, Moznayim ruach, shimmusho Nogah;",
- "Sh-K-V: Taurus earth, Libra air, its service Venus;",
- "Key letters shin-kaf-vav: Taurus, of earth, and Libra, of air, ruled by Venus.",
- "The key should be made of the initials of Taurus, Libra and Venus (ש, מ, נ); שכו seems to be a garbled form of it, and we cannot read it with confidence. רוח here is the element air.",
+("שמו: שור עפר, מאזניים רוח, שמושו נוגה;",
+ "שִׁי״ן־מֵ״ם־וָ״ו שׁוֹר עָפָר מֹאזְנַיִם רוּחַ שִׁמּוּשׁוֹ נֹגַהּ",
+ "Shin-Mem-Vav: Shor afar, Moznayim ruach, shimmusho Nogah;",
+ "Sh-M-V: Taurus earth, Libra air, its service Venus;",
+ "Key letters shin-mem-vav: Taurus, of earth, and Libra, of air, ruled by Venus.",
+ "The key should be made of the initials of Taurus, Libra and Venus (ש, מ, נ); שמו seems to be a garbled form of it, and we cannot read it with confidence. רוח here is the element air.",
  {}),
 # 4
 ("אם יהיה בהם מולד או תקופות, מבולבלין ורטובין, והרוח מזיל מים מנוגה וממטר, ושר ענ״אל.",

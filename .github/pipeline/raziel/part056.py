@@ -8,7 +8,9 @@
 # read in v, noted. Letter-numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (2, "השיחין", "השיתין"),
+]
 
 U = [
 # 1
@@ -25,7 +27,7 @@ U = [
  "Nitgalgel ha-tseror ve-yats'u ha-mayim u-male kol ha-olam, nafal David al panav ve-amar shir ha-ma'alot mi-ma'amakkim keratikha Adonay, ve-yarad ha-shitin ad me'od, ve-he'ela ba-chamisha-asar shir ha-ma'alot, chuts mi-kol shir ha-ma'alot le-David o li-Shlomo, oto ein lachshov.",
  "The stone rolled away and the waters came out and filled the whole world. David fell on his face and said: 'A song of ascents: from the depths I have called you, LORD'; and it went down the shafts very far; and he brought it up with fifteen songs of ascents, except every song of ascents 'of David' or 'of Solomon': that one is not to be counted.",
  "The stone rolled aside, the waters burst out and filled the whole world. David fell on his face and said, 'A song of ascents: out of the depths I call to you, LORD,' and the water sank far down the shafts; and he raised it up again with the fifteen Songs of Ascents, not counting those headed 'of David' or 'of Solomon'.",
- "Psalm 130:1. The Songs of Ascents are Psalms 120-134; Sukkah 53a ties them to this story. ממעמקי׳ is the abbreviation of ממעמקים, 'from the depths'.",
+ "Psalm 130:1. The Songs of Ascents are Psalms 120-134; Sukkah 53a ties them to this story. ממעמקי׳ is the abbreviation of ממעמקים, 'from the depths'. The print has השיחין for השיתין.",
  {}),
 # 3
 ("וכן לה׳ נגד שם שכותבין על החרס, י״ט אותיו׳ בו, ושים י״ד אותיות וי״ה, הרי לה׳ אותיות, שבהם התהום נח מזעפו:",

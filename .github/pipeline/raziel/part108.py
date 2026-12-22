@@ -11,12 +11,12 @@ EMEND = []
 
 U = [
 # 1
-("למעלה מן השמים רקיע, שקבועים בו חמה ולבנה וכימה וכסיל וטבכים וכל מזלות מושלים, וכל תהום,",
+("למעלה מן השמים רקיע, שקבועים בו חמה ולבנה וכימה וכסיל וכוכבים וכל מזלות מושלים, וכל תהום,",
  "לְמַעְלָה מִן הַשָּׁמַיִם רָקִיעַ שֶׁקְּבוּעִים בּוֹ חַמָּה וּלְבָנָה וְכִימָה וּכְסִיל וְכוֹכָבִים וְכָל מַזָּלוֹת מוֹשְׁלִים וְכָל תְּהוֹם",
  "Le-ma'la min ha-shamayim rakia, she-kevu'im bo chamma u-levana ve-khima u-khesil ve-khokhavim ve-khol mazzalot moshlim, ve-khol tehom,",
  "Above the heavens (is) Raqia, in which are fixed sun and moon and Pleiades and Orion and stars and all the ruling signs, and every deep,",
  "Above the heavens is the firmament called Raqia, in which are set the sun, the moon, the Pleiades, Orion, the stars and all the ruling signs of the zodiac, and every deep;",
- "Raqia is the second of the seven firmaments (Hagigah 12b: 'Raqia, in which are set the sun, moon, stars and signs'). Kimah and Kesil are named in Amos 5:8 and Job 9:9. The print has וטבכים; read וכוכבים, 'and stars'.",
+ "Raqia is the second of the seven firmaments (Hagigah 12b: 'Raqia, in which are set the sun, moon, stars and signs'). Kimah and Kesil are named in Amos 5:8 and Job 9:9.",
  {"p": True}),
 # 2
 ("וסולם גדול נצב ברקיע ראשו מגיע לשחקים, ומלאכם כאשים, ושרים נכבדים ממונים עליו, והם ז׳,",
@@ -43,12 +43,12 @@ U = [
  "ז׳ = 7 and ו׳ = 6; with the six on the north, twenty-six princes in all.",
  {}),
 # 5
-("וברקיע השני בו כפור וקיטור, ואוצרות שלג ואוצרות ברד, ומלאכי אש ומלאכי ד׳נ׳, ורוחות אימה ורוחות יראה.",
+("וברקיע השני בו כפור וקטור, ואוצרות שלג ואוצרות ברד, ומלאכי אש ומלאכי דיני, ורוחות אימה ורוחות יראה.",
  "וּבָרָקִיעַ הַשֵּׁנִי בּוֹ כְּפוֹר וְקִיטוֹר וְאוֹצְרוֹת שֶׁלֶג וְאוֹצְרוֹת בָּרָד וּמַלְאֲכֵי אֵשׁ וּמַלְאֲכֵי דִּין וְרוּחוֹת אֵימָה וְרוּחוֹת יִרְאָה",
  "U-va-rakia ha-sheni bo kefor ve-kitor, ve-otsrot sheleg ve-otsrot barad, u-mal'akhei esh u-mal'akhei din, ve-ruchot eima ve-ruchot yir'a.",
  "And in the second firmament there are frost and smoke, and stores of snow and stores of hail, and angels of fire and angels of judgment, and spirits of dread and spirits of fear.",
  "In the second firmament are frost and smoke, storehouses of snow and of hail, angels of fire and angels of judgment, and spirits of dread and of fear.",
- "Psalm 148:8 ('fire and hail, snow and smoke') and Job 38:22 ('the storehouses of snow... of hail'). ד׳נ׳ is read דין, 'judgment', a guess at the abbreviation.",
+ "Psalm 148:8 ('fire and hail, snow and smoke') and Job 38:22 ('the storehouses of snow... of hail').",
  {}),
 # 6
 ("ואותו הרקיע מלא פחד, כי בתוכו מלאכים עומדים לאין חקר עשויים צבאות, ועליהם שרים נכבדים ושוטרים.",

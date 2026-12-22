@@ -9,7 +9,10 @@
 # alike; such letters are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (13, "בקול שדי", "כקול שדי"),
+    (14, "שותף", "שוטף"),
+]
 
 U = [
 # 1
@@ -67,7 +70,7 @@ U = [
  "Everywhere he spoke to his prophets gently, 'as a man speaks to his friend', as it is written, 'the LORD spoke to Moses face to face' (Exod 33:11);",
  None, {}),
 # 8
-("והקול שומעים ולא רואים, לכך קוראים בת קול; ודומה כאדם ההולך בין הרים בבקעה, והרים למעל נקודים;",
+("והקיל שומעים ולא רואים, לכך קוראים בת קול; ודומה כאדם ההולך בין הרים בבקעה, והרים למעל נקודים;",
  "וְהַקּוֹל שׁוֹמְעִים וְלֹא רוֹאִים לְכָךְ קוֹרְאִים בַּת קוֹל וְדוֹמֶה כְּאָדָם הַהוֹלֵךְ בֵּין הָרִים בְּבִקְעָה וְהָרִים לְמַעְלָה נְקוּדִים",
  "Ve-ha-kol shom'im ve-lo ro'im, lekhakh kor'im bat kol; ve-dome ke-adam ha-holekh bein harim be-vik'a, ve-harim lemala nekudim;",
  "And the voice they hear and do not see; therefore they call it 'daughter of a voice'; and it is like a man who walks between mountains in a valley, and the mountains above are hollowed;",
@@ -75,7 +78,7 @@ U = [
  "בת קול, 'daughter of a voice', is the rabbis' term for a heavenly voice heard after prophecy ceased. The author explains it as an echo. למעל is short for למעלה; נקודים here seems to mean pitted, full of hollows.",
  {}),
 # 9
-("וכשמדבר האדם, יכנס הדבור עם הרוח בנקודים, ר״ל באותן נקודים של ההר; וכשישתוק, יענה לו ההר לכל דברים; ואם מדבר בקול רם, יענה בקול רם, ואם נמוך, יענה נמוך;",
+("וכשמדבר האדם, יכנס הדבור עם הרוח בנקודם, ר״ל באותן נקודים של ההר; וכשישתוק, יענה לו ההר לכל דברים; ואם מדבר בקול רם, יענה בקול רם, ואם נמוך, יענה נמוך;",
  "וּכְשֶׁמְּדַבֵּר הָאָדָם יִכָּנֵס הַדִּבּוּר עִם הָרוּחַ בַּנְּקוּדִים רְצוֹנוֹ־לוֹמַר בְּאוֹתָן נְקוּדִים שֶׁל הָהָר וּכְשֶׁיִּשְׁתּוֹק יַעֲנֶה לוֹ הָהָר לְכָל דְּבָרִים וְאִם מְדַבֵּר בְּקוֹל רָם יַעֲנֶה בְּקוֹל רָם וְאִם נָמוּךְ יַעֲנֶה נָמוּךְ",
  "U-khe-she-medaber ha-adam, yikanes ha-dibur im ha-ru'ach ba-nekudim, retsono-lomar be-otan nekudim shel ha-har; u-khe-she-yishtok, ya'ane lo ha-har le-khol dvarim; ve-im medaber be-kol ram, ya'ane be-kol ram, ve-im namukh, ya'ane namukh;",
  "And when the man speaks, the speech goes in with the wind into the hollows, that is, into those hollows of the mountain; and when he falls silent, the mountain answers him all the words; and if he speaks with a loud voice, it answers with a loud voice, and if low, it answers low;",
@@ -111,14 +114,14 @@ U = [
  "U-khtiv ke-kol mayim, ke-kol Shaddai be-lekhtam, u-khtiv ve-kol dvarav ke-kol hamon; harei kol gvurot,",
  "And it is written, 'like the voice of waters', 'like the voice of Shaddai in their going', and it is written, 'and the voice of his words like the voice of a multitude'; so, all mighty deeds,",
  "It is written, 'like the sound of waters, like the voice of the Almighty as they went' (Ezek 1:24), and 'the sound of his words was like the sound of a multitude' (Dan 10:6). So voice is all might;",
- None, {}),
+ "The print has בקול for כקול.", {}),
 # 14
 ("וכתיב בדבר ה׳ שמים נעשו וברוח פיו; הרי דבור ורוח; וכתיב וברוח אפך נערמו מים, וכתיב נשפת ברוחך, וכתיב ורוחו כנחל שוטף;",
  "וּכְתִיב בִּדְבַר אֲדֹנָי שָׁמַיִם נַעֲשׂוּ וּבְרוּחַ פִּיו הֲרֵי דִּבּוּר וְרוּחַ וּכְתִיב וּבְרוּחַ אַפֶּיךָ נֶעֶרְמוּ מַיִם וּכְתִיב נָשַׁפְתָּ בְרוּחֲךָ וּכְתִיב וְרוּחוֹ כְּנַחַל שׁוֹטֵף",
  "U-khtiv bi-dvar Adonay shamayim na'asu u-ve-ru'ach piv; harei dibur ve-ru'ach; u-khtiv u-ve-ru'ach apekha ne'ermu mayim, u-khtiv nashafta ve-ruchakha, u-khtiv ve-rucho ke-nachal shotef;",
  "And it is written, 'by the word of the LORD the heavens were made, and by the breath of his mouth'; so, speech and breath; and it is written, 'and by the breath of your nostrils the waters were heaped up', and it is written, 'you blew with your wind', and it is written, 'and his breath like an overflowing stream';",
  "and it is written, 'by the word of the LORD the heavens were made, and by the breath of his mouth' (Ps 33:6): speech and breath. And, 'at the blast of your nostrils the waters piled up' and 'you blew with your wind' (Exod 15:8, 10), and 'his breath is like a flooding torrent' (Isa 30:28);",
- None, {}),
+ "The print has שותף for שוטף.", {}),
 # 15
 ("וממנה הכיר ליציר כפיו, שנאמר ותחסרהו מעט מאלהים;",
  "וּמִמֶּנָּה הַכִּיר לִיצִיר כַּפָּיו שֶׁנֶּאֱמַר וַתְּחַסְּרֵהוּ מְעַט מֵאֱלֹהִים",
@@ -143,7 +146,7 @@ U = [
  "ח״ה abbreviates חיה, 'living'.",
  {}),
 # 18
-("נפש אדם היא מעלה מכל חי בארץ: נפש החיים, רוח טהור, נשמת חיים מאת ה׳; היא נר ה׳, ויודעת דעת ועצות ומזימות, ושומעת ורואה וטועמת ומריח ומששת בכל הגוף, ומבקשת עניני הגוף;",
+("נפש אדם היא מעלה מכל חי בארץ: נפש החיים, רוח טהור, נשמת חיים מאת ה׳; היא נר ה׳, ויודעת דעת ועצות ומזימות, ושומעת ורואה וטועמת ומריח וממשת בכל הגוף, ומבקשת עניני הגוף;",
  "נֶפֶשׁ אָדָם הִיא מְעֻלָּה מִכָּל חַי בָּאָרֶץ נֶפֶשׁ הַחַיִּים רוּחַ טָהוֹר נִשְׁמַת חַיִּים מֵאֵת אֲדֹנָי הִיא נֵר אֲדֹנָי וְיוֹדַעַת דַּעַת וְעֵצוֹת וּמְזִמּוֹת וְשׁוֹמַעַת וְרוֹאָה וְטוֹעֶמֶת וּמֵרִיחַ וּמְמַשֶּׁשֶׁת בְּכָל הַגּוּף וּמְבַקֶּשֶׁת עִנְיְנֵי הַגּוּף",
  "Nefesh adam hi me'ula mi-kol chai ba-arets: nefesh ha-chayim, ru'ach tahor, nishmat chayim me-et Adonay; hi ner Adonay, ve-yoda'at da'at ve-etsot u-mezimot, ve-shoma'at ve-ro'a ve-to'emet u-meri'ach u-memashe-shet be-khol ha-guf, u-mevakeshet inyenei ha-guf;",
  "The soul of man is superior to every living thing on earth: the soul of life, a pure spirit, a breath of life from the LORD; it is the lamp of the LORD, and it knows knowledge and counsels and schemes, and it hears and sees and tastes and smells and feels in all the body, and seeks the needs of the body;",
@@ -181,7 +184,7 @@ U = [
  "And when Scripture says 'its blood is in its life', it means while the two are joined: the spirit blowing through their union.",
  None, {}),
 # 23
-("כשיאכל וישתה תאות נפש, הגידין פותחים פיהם, ויחממו הקנה, ומרוב חימום יתעכל המאכל, והפלת שבמאכל יכנס בגידין, ומהם יתקיים הנפש מחמימות הדמים; וזהו דמים בנפשו.",
+("כשיאכל וישתה תאות נפש, הגידין פותחים פיהם, ויחממו הקנה, ומרוב חימום יתעכל המאכל, והפלת שבמאכל יכנס בגידין, ומהם יתקיים הנפש מחמימות הדמים; זהו דמים בנפשו.",
  "כְּשֶׁיֹּאכַל וְיִשְׁתֶּה תַּאֲוַת נֶפֶשׁ הַגִּידִין פּוֹתְחִים פִּיהֶם וִיחַמְּמוּ הַקָּנֶה וּמֵרֹב חִמּוּם יִתְעַכֵּל הַמַּאֲכָל וְהַסֹּלֶת שֶׁבַּמַּאֲכָל יִכָּנֵס בַּגִּידִין וּמֵהֶם יִתְקַיֵּם הַנֶּפֶשׁ מֵחֲמִימוּת הַדָּמִים וְזֶהוּ דָּמִים בְּנַפְשׁוֹ",
  "Ke-she-yokhal ve-yishte ta'avat nefesh, ha-gidin pot'chim pihem, vi-chamemu ha-kane, u-me-rov chimum yit'akel ha-ma'akhal, ve-ha-solet she-ba-ma'akhal yikanes ba-gidin, u-mehem yitkayem ha-nefesh me-chamimut ha-damim; ve-zehu damim be-nafsho.",
  "When he eats and drinks the desire of the soul, the vessels open their mouths, and they warm the gullet, and from much heating the food is digested, and the fine part that is in the food goes into the vessels, and from them the soul is sustained, from the warmth of the blood; and this is 'blood in its soul'.",

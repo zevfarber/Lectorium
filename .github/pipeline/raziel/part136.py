@@ -34,12 +34,12 @@ U = [
  "The demons 'hear from behind the curtain' (Hagigah 16a), the curtain before God's throne where decrees are announced. The print has דבר אחר, 'another word'; we read אחד, 'one word' (ר and ד look alike in this type). It also has בשבט איש, 'with a man's rod'; we read אש, 'fire', which the sense needs; the rods of fire are perhaps the shooting stars.",
  {}),
 # 4
-("וכל הכוכבים וכל המזלות נבראו בליל רביעי בתחלתן, ולא קרם זה לזה אלא בי׳ ידות שעה.",
+("וכל הכוכבים וכל המזלות נבראו בליל רביעי בתחלתן, ולא קדם זה לזה אלא בי׳ ידות שעה.",
  "וְכָל הַכּוֹכָבִים וְכָל הַמַּזָּלוֹת נִבְרְאוּ בְּלֵיל רְבִיעִי בִּתְחִלָּתָן וְלֹא קָדַם זֶה לָזֶה אֶלָּא בְּעֶשֶׂר יָדוֹת שָׁעָה",
  "Ve-khol ha-kokhavim ve-khol ha-mazzalot nivre'u be-leil revi'i bi-techillatan, ve-lo kadam ze la-ze ella be-eser yadot sha'a.",
  "And all the planets and all the signs were created on the night of the fourth [day], at their beginning, and this did not precede that except by ten parts of an hour.",
  "All the planets and all the signs were created at the start of the night that begins the fourth day, and none came before another by more than ten parts of an hour.",
- "The lights were made on the fourth day (Genesis 1:14-19); the Hebrew day begins at nightfall, so the 'night of the fourth' is the evening that opens it. The print has קרם; we read קדם, 'preceded'. בי׳ ידות is read 'ten parts' (ידות is the Mishnah's word for fractions); it might also be ב׳ ידות, which in the Mishnah means two-thirds. We cannot be sure which.",
+ "The lights were made on the fourth day (Genesis 1:14-19); the Hebrew day begins at nightfall, so the 'night of the fourth' is the evening that opens it. בי׳ ידות is read 'ten parts' (ידות is the Mishnah's word for fractions); it might also be ב׳ ידות, which in the Mishnah means two-thirds. We cannot be sure which.",
  {}),
 # 5
 ("לכן כל מעשה החמה במתינות, וכל מעשה הלבנה בזריזות. וחמה ולבנה הם שני מאורות הגדולים.",

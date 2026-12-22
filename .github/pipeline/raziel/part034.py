@@ -6,7 +6,10 @@
 # v = the editor's vocalization, word for word with t; letter-numbers as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (2, "והלקו", "וחלקו"),
+    (8, "לז", "לד׳"),
+]
 
 U = [
 # 1
@@ -22,7 +25,7 @@ U = [
  "Ve-lakach shem shlishi ve-hotsi mimenu shalosh tipei esh, va-chalako li-shlosha: me-achat nivre'u ha-mal'akhim, u-me-achat chayot ha-kodesh, u-me-achat esh lo nupach.",
  "And he took a third Name and brought out from it three drops of fire, and divided it into three: from one the angels were created, and from one the holy creatures, and from one 'a fire not blown'.",
  "He took a third Name and drew from it three drops of fire, and divided them in three: from one the angels were made, from one the holy creatures, and from one 'a fire that needs no fanning'.",
- "Job 20:26, 'a fire not blown', read as heavenly fire that burns without fuel or bellows.",
+ "Job 20:26, 'a fire not blown', read as heavenly fire that burns without fuel or bellows. The print has והלקו for וחלקו.",
  {}),
 # 3
 ("הרי נתמלא העול׳ מים אור ואש: היה מימנו אש, ומשמאלו אור, מתחתיו מים:",
@@ -40,7 +43,7 @@ U = [
  "Fire (esh) and water (mayim) in shamayim, as in part 27.",
  {"p": True}),
 # 5
-("דכתיב ה׳ בחכמה יסד ארץ: מניין חכמה ע״ג, אלו ע״ג שמות של הקב״ה החקיקי׳ על זרועו של הקב״ה;",
+("דכתיב ה׳ בחכמה יסד ארץ: מניין חכמה ע״ג, אלו ע״ג שמות של הקב״ה החקוקי על זרועו של הקב״ה;",
  "דִּכְתִיב אֲדֹנָי בְּחָכְמָה יָסַד אֶרֶץ מִנְיַן חָכְמָה שִׁבְעִים־וְשָׁלֹשׁ אֵלּוּ שִׁבְעִים־וְשָׁלֹשׁ שֵׁמוֹת שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא הַחֲקוּקִים עַל זְרוֹעוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא",
  "Di-khtiv Adonay be-chokhma yasad arets: minyan chokhma shiv'im-ve-shalosh, elu shiv'im-ve-shalosh shemot shel ha-Kadosh-barukh-hu ha-chakukim al zro'o shel ha-Kadosh-barukh-hu;",
  "As it is written, 'The LORD by wisdom founded the earth': the number of chokhmah is seventy-three, these are the seventy-three Names of the Holy-One-blessed-be-He engraved on the arm of the Holy-One-blessed-be-He;",
@@ -64,12 +67,12 @@ U = [
  "Book of Formation 1:9-13. פ׳ is read פירוש, 'that is'. The print has ותפצו, read וחפצו (ח/ת lookalike).",
  {"p": True}),
 # 8
-("שנים: רוח קדשו, כרוח אויר, ומרוח הקודש שלא יצא רוח, וילך לד׳ רוחות, רוח ממש; ומן הדבו׳ יצא רוח:",
- "שְׁנַיִם רוּחַ קָדְשׁוֹ כְּרוּחַ אֲוִיר וּמֵרוּחַ הַקֹּדֶשׁ שֶׁלֹּא יָצָא רוּחַ וַיֵּלֶךְ לְאַרְבַּע רוּחוֹת רוּחַ מַמָּשׁ וּמִן הַדִּבּוּר יָצָא רוּחַ",
- "Shnayim: ru'ach kodsho, ke-ru'ach avir, u-me-ru'ach ha-kodesh she-lo yatsa ru'ach, va-yelekh le-arba ruchot, ru'ach mamash; u-min ha-dibbur yatsa ru'ach.",
- "Two: his holy spirit, like a wind of air; and from the holy spirit, which had not gone out as wind, it went to four directions, real wind; and from the speech went out wind.",
- "Two is his holy spirit, as a wind of the air: from the holy spirit, which was not yet wind, it went out to the four directions as real wind; wind came out of the speech.",
- "The numeral of 'four directions' is worn and might be read ז׳; the sense needs four. The sentence's syntax is uncertain.",
+("שנים: רוח קדשו, מרוח אויר, ומרוח הקודש שלא יצא רוח, וילך לד׳ רוחות, רוח ממש; ומן הדבו׳ יצא רוח:",
+ "שְׁנַיִם רוּחַ קָדְשׁוֹ מֵרוּחַ אֲוִיר וּמֵרוּחַ הַקֹּדֶשׁ שֶׁלֹּא יָצָא רוּחַ וַיֵּלֶךְ לְאַרְבַּע רוּחוֹת רוּחַ מַמָּשׁ וּמִן הַדִּבּוּר יָצָא רוּחַ",
+ "Shnayim: ru'ach kodsho, me-ru'ach avir, u-me-ru'ach ha-kodesh she-lo yatsa ru'ach, va-yelekh le-arba ruchot, ru'ach mamash; u-min ha-dibbur yatsa ru'ach.",
+ "Two: his holy spirit, from a wind of air; and from the holy spirit, which had not gone out as wind, it went to four directions, real wind; and from the speech went out wind.",
+ "Two is his holy spirit, from the wind of the air: from the holy spirit, which was not yet wind, it went out to the four directions as real wind; wind came out of the speech.",
+ "The numeral of 'four directions' is worn and might be read ז׳; the sense needs four. The sentence's syntax is uncertain. The print has לז for לד׳.",
  {}),
 # 9
 ("שלשי׳ מים מרוח, היא רטיבת לחלוח הדבו׳: רביעית אש ממים, הוא עיקר החום אצל הדבור:",

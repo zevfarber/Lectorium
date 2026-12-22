@@ -2,10 +2,10 @@
 EMEND = []
 U = [
 # 1
-("נית: מורה בסוד התי״ו, שהוא נותן רשות לסתכל, תהפך לברכה על ישראל; ועזאב״ה: כי הוא צדי״ק אשר לו כח הי׳, ומשם לעולם הידוע, והכל חותם אחד; וחבורו מורה כך, וציורו ד׳ כחות המורה יחוד שלם.",
- "נִית מוֹרֶה בְּסוֹד הַתָּו שֶׁהוּא נוֹתֵן רְשׁוּת לְהִסְתַּכֵּל תֵּהָפֵךְ לִבְרָכָה עַל יִשְׂרָאֵל וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא כִּי הוּא צַדִּיק אֲשֶׁר לוֹ כֹּחַ הַיּוֹד וּמִשָּׁם לָעוֹלָם הַיָּדוּעַ וְהַכֹּל חוֹתָם אֶחָד וְחִבּוּרוֹ מוֹרֶה כָּךְ וְצִיּוּרוֹ אַרְבָּעָה כֹּחוֹת הַמּוֹרֶה יִחוּד שָׁלֵם",
- "Nit: moreh be-sod ha-tav, she-hu noten reshut lehistakkel, tehafekh li-vrakha al Yisra'el; ve-al-ze-amar-barukh-hu: ki hu Tsaddik asher lo koach ha-yod, u-mi-sham la-olam ha-yadua, ve-ha-kol chotam echad; ve-chibburo moreh kakh, ve-tsiyyuro arba'a kochot ha-moreh yichud shalem.",
- "Nit: it points in the secret of the tav, which gives permission to gaze, it will be turned to blessing upon Israel; and of this he said, blessed be he: for he is the Righteous One who has the power of the yod, and from there to the known world, and everything is one seal; and its joining points so, and its form is four powers, which point to a whole union.",
+("נית: מורה בסוד התי״ו, שהוא נותן רשות לסתכל, ונהפך לברכה על ישראל; ועזאב״ה: כי הוא צדי״ק אשר לו כח הי׳, ומשם לעולם הידוע, והכל חותם אחד; וחבורו מורה כך, וציורו ד׳ כחות המורה יחוד שלם.",
+ "נִית מוֹרֶה בְּסוֹד הַתָּו שֶׁהוּא נוֹתֵן רְשׁוּת לְהִסְתַּכֵּל וְנֶהְפָּךְ לִבְרָכָה עַל יִשְׂרָאֵל וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא כִּי הוּא צַדִּיק אֲשֶׁר לוֹ כֹּחַ הַיּוֹד וּמִשָּׁם לָעוֹלָם הַיָּדוּעַ וְהַכֹּל חוֹתָם אֶחָד וְחִבּוּרוֹ מוֹרֶה כָּךְ וְצִיּוּרוֹ אַרְבָּעָה כֹּחוֹת הַמּוֹרֶה יִחוּד שָׁלֵם",
+ "Nit: moreh be-sod ha-tav, she-hu noten reshut lehistakkel, ve-nehpakh li-vrakha al Yisra'el; ve-al-ze-amar-barukh-hu: ki hu Tsaddik asher lo koach ha-yod, u-mi-sham la-olam ha-yadua, ve-ha-kol chotam echad; ve-chibburo moreh kakh, ve-tsiyyuro arba'a kochot ha-moreh yichud shalem.",
+ "Nit: it points in the secret of the tav, which gives permission to gaze, and it is turned to blessing upon Israel; and of this he said, blessed be he: for he is the Righteous One who has the power of the yod, and from there to the known world, and everything is one seal; and its joining points so, and its form is four powers, which point to a whole union.",
  "Nit points to the secret of the tav, which gives leave to gaze, and it is turned into a blessing for Israel. Of this it is said, blessed be he: he is the Righteous One, who has the power of the yod and passes it on to the known world; all of it is one seal. Its make-up points the same way, and its form is four powers that show a complete union.",
  "The tav (spelled out תי״ו) is the last letter, the seal; 'the seal of the Holy One is truth', אמת, which ends in tav (Shabbat 55a). Tsaddik is Yesod. לסתכל is the print's spelling of להסתכל.",
  {"p": True, "nmw": ["נית"]}),

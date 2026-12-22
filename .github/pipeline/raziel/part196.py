@@ -18,10 +18,10 @@ U = [
  "The print has 'if the lower wind (רוח) is hidden ... the wind of the star (הכוכב)', which makes no sense; the pattern of the sentence before calls for 'the lower horn' and 'the south wind' (רוח הנגב), and we read so. We cannot read this sentence with confidence.",
  {}),
 # 3
-("ואם יראה הלבנה בימי מחציתו, יגיד על תכונת טוהר האויר.",
- "וְאִם יֵרָאֶה הַלְּבָנָה בִּימֵי מֶחֱצִיתוֹ יַגִּיד עַל תְּכוּנַת טֹהַר הָאֲוִיר",
- "Ve-im yera'e ha-levana bi-ymei mechetsito, yaggid al tekhunat tohar ha-avir.",
- "And if the moon is seen in the days of its half, it tells of the state of purity of the air.",
+("ואם יראה הלבנה כימי מחציתו, יגיד על תכונת טוהר האויר.",
+ "וְאִם יֵרָאֶה הַלְּבָנָה כִּימֵי מֶחֱצִיתוֹ יַגִּיד עַל תְּכוּנַת טֹהַר הָאֲוִיר",
+ "Ve-im yera'e ha-levana ki-ymei mechetsito, yaggid al tekhunat tohar ha-avir.",
+ "And if the moon is seen as in the days of its half, it tells of the state of purity of the air.",
  "If the moon shows clearly at the half moon, it tells of clear air.",
  "",
  {}),
@@ -50,11 +50,11 @@ U = [
  "",
  {}),
 # 7
-("ואם תראת כי יש לירח כמו בקעים, מאותו מקום שנראין הבקועים יגיד כי משם ישיב הרוח.",
+("ואם תראה כי יש לירח כמו בקעים, מאותו מקום שנראין הבקועים יגיד כי משם ישיב הרוח.",
  "וְאִם תִּרְאֶה כִּי יֵשׁ לַיָּרֵחַ כְּמוֹ בְּקָעִים מֵאוֹתוֹ מָקוֹם שֶׁנִּרְאִין הַבְּקוּעִים יַגִּיד כִּי מִשָּׁם יַשִּׁיב הָרוּחַ",
  "Ve-im tir'e ki yesh la-yareach kemo beka'im, me-oto makom she-nir'in ha-bekuim yaggid ki mi-sham yashiv ha-ruach.",
  "And if you see that the moon has something like cracks, from that same place where the cracks are seen, it tells that from there the wind will blow.",
  "If you see what look like cracks in the moon, the wind will blow from the side where the cracks appear.",
- "The print has תראת for תראה (a wide he printed like a tav); read silently.",
+ "",
  {}),
 ]

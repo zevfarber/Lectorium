@@ -18,12 +18,12 @@ U = [
  "Psalm 33:6. The Talmud (Hagigah 12a) reads שמים as אש ומים, 'fire and water'.",
  {"p": True}),
 # 2
-("כיצד, כשדבר הקב״ה, כח האש חום הדבר ורטיבת לחלות הדבור, וברא בו השמים,",
- "כֵּיצַד כְּשֶׁדִּבֵּר הַקָּדוֹשׁ־בָּרוּךְ־הוּא כֹּחַ הָאֵשׁ חוֹם הַדָּבָר וּרְטִיבוּת לַחְלוּחִית הַדִּבּוּר וּבָרָא בוֹ הַשָּׁמַיִם",
- "Keitsad? Ke-she-dibber ha-kadosh-barukh-hu, koach ha-esh chom ha-davar u-retivut lachluchit ha-dibbur, u-vara vo ha-shamayim,",
+("כיצד, כשדבר הקב״ה, כח האש חום הדבר ורטיבת לחלוח הדבור, וברא בו השמים,",
+ "כֵּיצַד כְּשֶׁדִּבֵּר הַקָּדוֹשׁ־בָּרוּךְ־הוּא כֹּחַ הָאֵשׁ חוֹם הַדָּבָר וּרְטִיבוּת לַחְלוּחַ הַדִּבּוּר וּבָרָא בוֹ הַשָּׁמַיִם",
+ "Keitsad? Ke-she-dibber ha-kadosh-barukh-hu, koach ha-esh chom ha-davar u-retivut lachluach ha-dibbur, u-vara vo ha-shamayim,",
  "How? When the Holy One, blessed be he, spoke, the force of the fire (was) the heat of the word, and the wetness (was) the moisture of the speech, and he created with it the heavens,",
  "How so? When the Holy One, blessed be he, spoke, the fire was the heat of his word and the water was the moist breath of his speech, and with it he created the heavens.",
- "Speech is warm breath with moisture in it; so God's word holds both fire and water. The print has ורטיבת and לחלות, short spellings of ורטיבות, 'and wetness', and לחלוחית, 'moisture'.",
+ "Speech is warm breath with moisture in it; so God's word holds both fire and water.",
  {}),
 # 3
 ("ושמי׳ אשר תחת הרקיע, שא מים, שם הרקיע הראשון.",

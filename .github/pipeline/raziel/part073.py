@@ -7,7 +7,9 @@
 # Lookalike letters read by sense; unclear words kept in t, read in v, noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (8, "מנינן", "מנין"),
+]
 
 U = [
 # 1
@@ -35,23 +37,23 @@ U = [
  "The sum checks: 259 + 466 + 46 + 30 + 830 + 95 + 152 + 54 + 156 + 570 + 7 + 501 = 3166, with זבולן and בנימן spelled as printed.",
  {}),
 # 4
-("ישראל ישורון י״א מאות וזי, חורה נביאים כתובים שלשה, הרי ששה אלפים שנה שהעולם עומד:",
+("ישראל ישורן י״א מאות וזי, תורה נביאים כתובים שלשה, הרי ששה אלפים שנה שהעולם עומד:",
  "יִשְׂרָאֵל יְשֻׁרוּן אַחַת־עֶשְׂרֵה מֵאוֹת וְזוֹ תּוֹרָה נְבִיאִים כְּתוּבִים שְׁלֹשָׁה הֲרֵי שִׁשָּׁה אֲלָפִים שָׁנָה שֶׁהָעוֹלָם עוֹמֵד",
  "Yisra'el Yeshurun achat-esre me'ot ve-zo, Tora Nevi'im Ketuvim shlosha, harei shisha alafim shana she-ha-olam omed.",
  "Israel, Jeshurun: eleven hundred, and this; Torah, Prophets, Writings: three; that makes six thousand years that the world stands.",
  "Israel and Jeshurun come to eleven hundred; and the three parts of Scripture, Torah, Prophets and Writings; that makes the six thousand years the world stands.",
- "ישראל + ישורון = 541 + 572 = 1113, a little over eleven hundred, and the running total is rough: 638 + 1086 + 3166 + 1113 = 6003. The print has וזי, which is unclear: perhaps וזו, 'and this', or a worn number. חורה is read תורה (ח and ת look alike).",
+ "The print has וזי, which is unclear: perhaps וזו, 'and this', or a worn number.",
  {}),
 # 5
-("אפרים מנשה ישראל בא״ח כ״ש אלף ל״ה, הרי שבעה אלפים, כנגד ששה אלפי שיהיה העולם, ואלף ז׳ ההו:",
+("אפרים מנשה ישראל באת בש אלף ל״ה, הרי שבעה אלפים, כנגד ששה אלפי שיהיה העולם, ואלף ז׳ תהו:",
  "אֶפְרַיִם מְנַשֶּׁה יִשְׂרָאֵל בְּאַת בַּשׁ אֶלֶף שְׁלֹשִׁים־וְחָמֵשׁ הֲרֵי שִׁבְעָה אֲלָפִים כְּנֶגֶד שִׁשָּׁה אַלְפֵי שֶׁיִּהְיֶה הָעוֹלָם וְאֶלֶף הַשְּׁבִיעִי תֹּהוּ",
  "Efrayim Menashe Yisra'el be-at bash elef shloshim-ve-chamesh, harei shiv'a alafim, keneged shisha alfei she-yihye ha-olam, ve-elef ha-shevi'i tohu.",
  "Ephraim, Manasseh, Israel in at-bash: a thousand and thirty-five; that makes seven thousand: against six thousand that the world will be, and the seventh thousand, void.",
  "Ephraim, Manasseh and Israel in the at-bash cipher come to one thousand and thirty-five, which brings it to seven thousand: six thousand years for the world to exist, and the seventh thousand desolate.",
- "The at-bash sum checks: אפרים becomes תוגמי (459), מנשה becomes יטבצ (111), ישראל becomes מבגתכ (465); 459 + 111 + 465 = 1035. The print has בא״ח כ״ש, read באת בש (ח/ת and כ/ב look alike), and ההו, read תהו, 'void'. Six thousand years of the world and one of desolation: Talmud Sanhedrin 97a.",
+ "The at-bash sum checks: אפרים becomes תוגמי (459), מנשה becomes יטבצ (111), ישראל becomes מבגתכ (465); 459 + 111 + 465 = 1035. Six thousand years of the world and one of desolation: Talmud Sanhedrin 97a.",
  {}),
 # 6
-("לכן נמי יותר ל״ה, כנגד ה׳ שביעית: שבעה רקיעים, שבעה כוכבי לכת, שבעה ארצות, שבעה תהומות, שבעה שיהיה עולם תהו:",
+("לכן נמי יותר ל״ה, כנגד ה׳ שביעית: שבעה רקיעים, שבעה כוכבי לכת, שבעה ארצות, שבעה תהומות, שבעה שהיה עולם תהו:",
  "לָכֵן נַמִּי יוֹתֵר שְׁלֹשִׁים־וְחָמֵשׁ כְּנֶגֶד חָמֵשׁ שְׁבִיעִיּוֹת שִׁבְעָה רְקִיעִים שִׁבְעָה כּוֹכְבֵי לֶכֶת שִׁבְעָה אֲרָצוֹת שִׁבְעָה תְּהוֹמוֹת שִׁבְעָה שֶׁיִּהְיֶה עוֹלָם תֹּהוּ",
  "Lakhen nammi yoter shloshim-ve-chamesh, keneged chamesh shevi'iyyot: shiv'a reki'im, shiv'a kokhvei lekhet, sheva aratsot, shiv'a tehomot, shiv'a she-yihye olam tohu.",
  "Therefore also the extra thirty-five, against five sevens: seven firmaments, seven wandering stars, seven earths, seven deeps, seven when the world will be void.",
@@ -72,6 +74,6 @@ U = [
  "Hinne minyan sheva aratsot ve-sheva tehomot beineihem ve-shiv'a reki'im.",
  "Behold the count: seven earths, and seven deeps between them, and seven firmaments.",
  "Here is the count: seven earths, seven deeps between them, and seven firmaments.",
- "The seven earths were described in parts 59 to 65. וז׳ is 'and seven'.",
+ "The seven earths were described in parts 59 to 65. וז׳ is 'and seven'. The print has מנינן for מנין.",
  {}),
 ]

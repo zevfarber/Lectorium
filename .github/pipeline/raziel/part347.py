@@ -146,7 +146,7 @@ U = [
  "u-le-achar ha-esh ve-ha-mayim, Tahariel, Nuriel, Kagviel.",
  "and after the fire and the water, Tahariel, Nuriel, Kagviel.",
  "and beyond the fire and the water, Tahariel, Nuriel and Kagviel.",
- "Three angel names, with nothing said of what the angels do. Tahariel suggests טהר, 'to be pure', and Nuriel the Aramaic נור, 'fire', each with אל, 'God'; Kagviel is not understood. raziel-346, at the top of this same page, begins with 'And Kagviel is at the head of these princes', though no princes have been named there. That passage may once have followed this line, but the print does not say so. The vowels are guesses.",
+ "Three angel names, with nothing said of what the angels do. Tahariel suggests טהר, 'to be pure', and Nuriel the Aramaic נור, 'fire', each with אל, 'God'; Kagviel is not understood. The vowels are guesses.",
  {"nmw": ["טהרי״אל", "נוריא״ל", "כגביא״ל"]}),
 # 17
 ("ואחר שמנה עשר עולמים אלו מקיפין האש והמים,",

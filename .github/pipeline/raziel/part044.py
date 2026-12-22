@@ -40,7 +40,7 @@ U = [
  "Half the Lamb, the Ox and half the Twins serve at harvest, sixty-one days.",
  None, {}),
 # 5
-("וחצי תאומים וסרטן וחצי אריה אלו משמשין בימי הקיץ ס״א יום;",
+("חצי תאומים וסרטן וחצי אריה אלו משמשין בימי הקיץ ס״א יום;",
  "וַחֲצִי תְּאוֹמִים וְסַרְטָן וַחֲצִי אַרְיֵה אֵלּוּ מְשַׁמְּשִׁין בִּימֵי הַקַּיִץ שִׁשִּׁים־וְאֶחָד יוֹם",
  "Va-chatsi te'omim ve-sartan va-chatsi arye elu meshamshin bi-ymei ha-kayits shishim-ve-echad yom.",
  "And half the Twins and the Crab and half the Lion, these serve in the days of summer sixty-one days.",

@@ -11,12 +11,12 @@ EMEND = []
 
 U = [
 # 1
-("ומלאך הממונ׳ עליו ארצי״ציאו, ונקרא ארץ שרצת׳ ליעשו׳ דבר מלך שלטון:",
+("ומלאך הממונ׳ עליו ארצי״ציאו, ונקרא ארץ שרצת׳ לעשו דבר מלך שלטון:",
  "וּמַלְאָךְ הַמְמֻנֶּה עָלָיו אַרְצִיצִיאוֹ וְנִקְרָא אֶרֶץ שֶׁרָצְתָה לַעֲשׂוֹת דְּבַר מֶלֶךְ שִׁלְטוֹן",
  "U-mal'akh ha-memunne alav Artsitsio, ve-nikra Erets she-ratseta la'asot devar melekh shilton.",
  "And the angel appointed over it: Artsitsio; and it is called Erets, because it was willing to do 'the word of a king is power'.",
  "The angel set over it is Artsitsio. It is called Erets, 'earth', because it was glad (ratsta) to do the king's word, for 'the word of a king is power'.",
- "Ecclesiastes 8:4. The name Erets is heard in ratsta, 'she was willing'. The angel's name is read from worn type. שרצת׳ ליעשו׳ are abbreviations, read שרצתה לעשות.",
+ "Ecclesiastes 8:4. The name Erets is heard in ratsta, 'she was willing'. The angel's name is read from worn type.",
  {"p": True, "nmw": ["ארצי״ציאו"]}),
 # 2
 ("למעל׳ מן הארץ התחתונ׳: תהום על תהום, תהו על תהו, בהו על בהו, ים על ים, מים על מים:",

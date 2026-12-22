@@ -20,9 +20,9 @@ U = [
  "Amos 4:13; Psalm 148:4-5 (quoted loosely, with 'firmament' for 'heavens'); Isaiah 45:7. ובחשך is set in small type in the print.",
  {"p": True}),
 # 2
-("למה ורוח אלהים מרחפת על פני המים? להודיע שהרוח על המים; לכן אל תתמה שבימי אליהו ככף איש עולה מן הים, שהרוח שם.",
- "לָמָּה וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל פְּנֵי הַמָּיִם לְהוֹדִיעַ שֶׁהָרוּחַ עַל הַמַּיִם לָכֵן אַל תִּתְמַהּ שֶׁבִּימֵי אֵלִיָּהוּ כְּכַף אִישׁ עוֹלָה מִן הַיָּם שֶׁהָרוּחַ שָׁם",
- "Lama ve-ru'ach Elohim merachefet al pnei ha-mayim? Lehodi'a she-ha-ru'ach al ha-mayim; lakhen al titmah she-bimei Eliyahu ke-khaf ish ola min ha-yam, she-ha-ru'ach sham.",
+("למה ורוח אלהים מרחפת על פני המים? להודיע שהרוח על המים; לכך אל תתמה שבימי אליהו ככף איש עולה מן הים, שהרוח שם.",
+ "לָמָּה וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל פְּנֵי הַמָּיִם לְהוֹדִיעַ שֶׁהָרוּחַ עַל הַמַּיִם לְכָךְ אַל תִּתְמַהּ שֶׁבִּימֵי אֵלִיָּהוּ כְּכַף אִישׁ עוֹלָה מִן הַיָּם שֶׁהָרוּחַ שָׁם",
+ "Lama ve-ru'ach Elohim merachefet al pnei ha-mayim? Lehodi'a she-ha-ru'ach al ha-mayim; lekhakh al titmah she-bimei Eliyahu ke-khaf ish ola min ha-yam, she-ha-ru'ach sham.",
  "Why 'and the wind of God hovering over the face of the water'? To make known that the wind is over the water; therefore do not wonder that in the days of Elijah 'like a man's palm, rising from the sea', for the wind is there.",
  "Why 'the spirit of God hovering over the face of the waters'? To show that wind belongs over water. So do not wonder that in Elijah's day 'a cloud as small as a man's hand' rose from the sea: the wind is there.",
  "1 Kings 18:44, the small cloud that brought the storm after the drought.",
@@ -59,7 +59,7 @@ U = [
  "Exodus 14:21.",
  {}),
 # 7
-("כי בראשית מלאכת המים היו על ידי רוח, שע״י רוח נעשה רטיבות ולחלוחית האויר;",
+("כי בראשית מלאכת המים היו על ידי רוח, שע״י רוח נעשה רטיבת ולחלוחת האויר;",
  "כִּי בְּרֵאשִׁית מְלֶאכֶת הַמַּיִם הָיוּ עַל יְדֵי רוּחַ שֶׁעַל־יְדֵי רוּחַ נַעֲשָׂה רְטִיבוּת וְלַחְלוּחִית הָאֲוִיר",
  "Ki be-reshit melekhet ha-mayim hayu al yedei ru'ach, she-al-yedei ru'ach na'asa retivut ve-lachluchit ha-avir;",
  "For at the beginning the work of the waters was by means of wind, for by means of wind the wetness and moisture of the air was made;",
@@ -67,7 +67,7 @@ U = [
  "שע״י = שעל ידי, 'for by means of'.",
  {"p": True}),
 # 8
-("כנס את מי הלחלוחית לצד אחד, וחצב ממנו תהו: קו הירוק המקיף כל העולם, כמין ירוק שעל פני המים; ובהו: הם אבנים המפולמות, ומלחלוחית המשוקעות בתהום המים יוצאים:",
+("כנס את מי הלחלוחת לצד אחד, וחצב ממנו תהו: קו הירוק המקיף כל העולם, כמין ירוק שעל פני המים; ובהו: הם אבנים המפולמות, ומלחלוחות המשוקעות בתהום המים יוצאים:",
  "כָּנַס אֶת מֵי הַלַּחְלוּחִית לְצַד אֶחָד וְחָצַב מִמֶּנּוּ תֹּהוּ קַו הַיָּרֹק הַמַּקִּיף כָּל הָעוֹלָם כְּמִין יָרֹק שֶׁעַל פְּנֵי הַמַּיִם וּבֹהוּ הֵם אֲבָנִים הַמְפֻלָּמוֹת וּמִלַּחְלוּחִית הַמְשֻׁקָּעוֹת בַּתְּהוֹם הַמַּיִם יוֹצְאִים",
  "Kanas et mei ha-lachluchit le-tsad echad, ve-chatsav mimenu tohu: kav ha-yarok ha-makif kol ha-olam, ke-min yarok she-al pnei ha-mayim; u-vohu: hem avanim ha-mefulamot, u-mi-lachluchit ha-meshuka'ot ba-tehom ha-mayim yots'im.",
  "He gathered the waters of the moisture to one side, and hewed from it tohu: the green line that surrounds the whole world, like a kind of green that is on the face of the water; and bohu: they are the slimy stones, and from the moisture of those sunk in the deep the waters come out.",

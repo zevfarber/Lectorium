@@ -62,11 +62,11 @@ U = [
  "The four-letter Name is written in the print with abbreviation marks so as not to write it out; it is read here by its letters, never pronounced.",
  {"nmw": ["ביה״וה", "י״ה", "ו״ה"]}),
 # 7
-("וסימן ישמחו השמי׳ ותגל הארץ, י״ה למעלה ו״ה למטה בחלרת האותיות שם בן ד׳ אותיות.",
- "וְסִימָן יִשְׂמְחוּ הַשָּׁמַיִם וְתָגֵל הָאָרֶץ יוֹד־הֵא לְמַעְלָה וָו־הֵא לְמַטָּה בַּחֲלֻקַּת הָאוֹתִיּוֹת שֵׁם בֶּן אַרְבַּע אוֹתִיּוֹת",
- "Ve-siman: yismechu ha-shamayim ve-tagel ha-arets; yod-he le-ma'la vav-he le-matta, ba-chalukkat ha-otiyyot shem ben arba otiyyot.",
- "And the sign: 'Let the heavens rejoice and the earth be glad': yod-he above, vav-he below, in the division of the letters of the Name of four letters.",
- "The sign is 'Let the heavens rejoice and the earth be glad': the first letters spell the four-letter Name, yod-he in the heavens and vav-he on earth.",
+("וסימן ישמחו השמי׳ ותגל הארץ, וה למעלה ו״ה למטה בחלרת האותיות שם כן ד׳ אותיות.",
+ "וְסִימָן יִשְׂמְחוּ הַשָּׁמַיִם וְתָגֵל הָאָרֶץ וָו־הֵא לְמַעְלָה וָו־הֵא לְמַטָּה בַּחֲלֻקַּת הָאוֹתִיּוֹת שֵׁם כֵּן אַרְבַּע אוֹתִיּוֹת",
+ "Ve-siman: yismechu ha-shamayim ve-tagel ha-arets; vav-he le-ma'la vav-he le-matta, ba-chalukkat ha-otiyyot shem ken arba otiyyot.",
+ "And the sign: 'Let the heavens rejoice and the earth be glad': vav-he above, vav-he below, in the division of the letters of the Name of four letters.",
+ "The sign is 'Let the heavens rejoice and the earth be glad': the first letters spell the four-letter Name, vav-he in the heavens and vav-he on earth.",
  "Psalm 96:11: the initials of ישמחו השמים ותגל הארץ are י ה ו ה. The print marks each initial with a sign, left out here. בחלרת is unclear (a wide tav prints like רת); read בחלוקת, 'in the division', a guess.",
- {"nmw": ["י״ה", "ו״ה"]}),
+ {"nmw": ["וה", "ו״ה"]}),
 ]

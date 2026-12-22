@@ -10,12 +10,12 @@ U = [
  "We cannot read מניח נהיגת with confidence; it seems to say that the Wagon passes the Teli's driving on to the wheels below.",
  {}),
 # 2
-("שנאמר: ברוחו שמים שפרה, חוללה ידו נחש בריח, זה התלי;",
- "שֶׁנֶּאֱמַר בְּרוּחוֹ שָׁמַיִם שִׁפְרָה חֹלְלָה יָדוֹ נָחָשׁ בָּרִיחַ זֶה הַתְּלִי",
- "she-ne'emar: Be-rucho shamayim shifrah, cholalah yado nachash bariach, zeh ha-Teli;",
- "as it is said: By His spirit the heavens are fair; His hand pierced the barred serpent; this is the Teli;",
+("שנאמר: ברוח שמים שפרה, חוללה ידו נחש בריח, זה התלי;",
+ "שֶׁנֶּאֱמַר בְּרוּחַ שָׁמַיִם שִׁפְרָה חֹלְלָה יָדוֹ נָחָשׁ בָּרִיחַ זֶה הַתְּלִי",
+ "she-ne'emar: Be-ruach shamayim shifrah, cholalah yado nachash bariach, zeh ha-Teli;",
+ "as it is said: By wind the heavens are fair; His hand pierced the barred serpent; this is the Teli;",
  "as it is written, 'By His wind the heavens were made fair; His hand pierced the fleeing serpent' (Job 26:13): that serpent is the Teli.",
- "Job 26:13. The 'barred' or 'fleeing' serpent was read in the astronomical tradition as the Teli, the dragon of the sky (compare Isaiah 27:1).",
+ "Job 26:13. The 'barred' or 'fleeing' serpent was read in the astronomical tradition as the Teli, the dragon of the sky (compare Isaiah 27:1). The verse has ברוחו, 'by His wind'.",
  {}),
 # 3
 ("וכתיב: ברבר ה׳ שמים נעשו וברוח פיו כל צבאם.",

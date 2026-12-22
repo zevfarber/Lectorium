@@ -7,7 +7,10 @@
 # v = the editor's vocalization, word for word with t. Real misprints are kept in t, read in v and noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (1, "ובנין", "ובגין"),
+    (4, "כדשאים", "בדשאים"),
+]
 
 U = [
 # 1
@@ -16,7 +19,7 @@ U = [
  "Ve-omer be-Sefer Yetsira: himlikh et mem, ve-kashar lo keter, u-tserafo ze ba-ze, ve-hetsifo erets la-olam, kor ba-shana, u-veten ba-nefesh, zakhar u-nekeva.",
  "And he says in the Book of Formation: 'He made mem king, and bound a crown to it, and combined it one with another, and made it flow out as earth for the world, cold in the year, and belly in the soul, male and female.'",
  "The Book of Formation says: 'He made mem king, tied a crown on it, joined its letters one with another, and let it pour out as earth in the world, cold in the year, and the belly in the body, male and female.'",
- "Book of Formation 3:8 (in most copies 'and sealed with them', not 'made it flow out'). The print has ובגין, read here as ובטן, 'and belly', which the text itself has two lines on.",
+ "Book of Formation 3:8 (in most copies 'and sealed with them', not 'made it flow out'). The print has ובנין for ובגין.",
  {"p": True}),
 # 2
 ("פירש שם מ׳ בראש הדיבור, וצירוף האותיות ביחד ועשאן שני דברות, ויקרא האחד מאש והשני משא;",
@@ -39,14 +42,14 @@ U = [
  "Zakhar me-esh u-nekeva be-masa: yesh erets she-molida dvarim, bein ba-briyot bein ba-dsha'im bein be-khol davar, ki yesh nekeva le-khol davar.",
  "Male from me'esh and female in massa: there is earth that gives birth to things, whether in creatures, whether in grasses, whether in anything, for there is a female for every thing.",
  "Male comes from me'esh and female from massa: the earth gives birth, to creatures, to plants, to everything, for everything has its female.",
- None, {}),
+ "The print has כדשאים for בדשאים.", {}),
 # 5
-("וכמו אדם שמדבר בימות הגשמים שהוא קור, ורוחו חם, יש בו לחלוחית בהבל פיו; כך יתעלה דבורו אש אוכלה, יצא מרטיבת דבוריסים;",
- "וּכְמוֹ אָדָם שֶׁמְּדַבֵּר בִּימוֹת הַגְּשָׁמִים שֶׁהוּא קֹר וְרוּחוֹ חַם יֵשׁ בּוֹ לַחְלוּחִית בְּהֶבֶל פִּיו כָּךְ יִתְעַלֶּה דִּבּוּרוֹ אֵשׁ אוֹכְלָה יָצָא מֵרְטִיבַת דִּבּוּרִים",
- "U-khmo adam she-medaber bi-mot ha-geshamim she-hu kor, ve-rucho cham, yesh bo lachluchit be-hevel piv; kakh yit'ale dibburo esh okhla, yatsa me-retivat dibburim;",
+("וכמו אדם שמדבר בימות הגשמים שהוא קור, ורוחו חם, יש בו לחלוחת בהבל פיו; כך יתעלה דבורו אש אוכלה, יצא מרטיבת דבורי;",
+ "וּכְמוֹ אָדָם שֶׁמְּדַבֵּר בִּימוֹת הַגְּשָׁמִים שֶׁהוּא קֹר וְרוּחוֹ חַם יֵשׁ בּוֹ לַחְלוּחִית בְּהֶבֶל פִּיו כָּךְ יִתְעַלֶּה דִּבּוּרוֹ אֵשׁ אוֹכְלָה יָצָא מֵרְטִיבַת דִּבּוּרֵי",
+ "U-khmo adam she-medaber bi-mot ha-geshamim she-hu kor, ve-rucho cham, yesh bo lachluchit be-hevel piv; kakh yit'ale dibburo esh okhla, yatsa me-retivat diburei;",
  "And as a man who speaks in the days of rain, when it is cold, and his breath is warm, there is moisture in the vapour of his mouth; so the Exalted: his speech, a consuming fire, went out from the wetness of speech;",
  "When someone speaks in the cold of the rainy season, his warm breath is moist and you can see it; so with the Exalted One: his speech, a consuming fire, came out of the moisture of speech;",
- "The print has דבוריסים, read as דבורים, 'speech'. 'A consuming fire': Deuteronomy 4:24.",
+ "'A consuming fire': Deuteronomy 4:24.",
  {"p": True}),
 # 6
 ("לכך לא נאמר היאך נבראו; לכך כתיב קול ה׳ על המים: הם היו ראשונים אשר קבלו את המלך בקילוס, ואמרו אדיר במרום ה׳:",
@@ -65,12 +68,12 @@ U = [
  "Isaiah 55:1. The print has שהוא and מיועצות; read as שהיא, 'for she', and מיועצת, 'counsellor'.",
  {"p": True}),
 # 8
-("לכך למ׳ יום קבל משה עשרת הדברות, וא״כ הירה עוד ארבעים יום אחרים: שני פעמים מ׳ ועשרת הדברות, הרי מים:",
+("לכך למ׳ יום קבל משה עשרת הדברות, וא״כ הידה עוד ארבעים יום אחרים: שני פעמים מ׳ ועשרת הדברות, הרי מים:",
  "לְכָךְ לְאַרְבָּעִים יוֹם קִבֵּל מֹשֶׁה עֲשֶׂרֶת הַדִּבְּרוֹת וְאַחַר־כָּךְ הָיָה עוֹד אַרְבָּעִים יוֹם אֲחֵרִים שְׁנֵי פְּעָמִים אַרְבָּעִים וַעֲשֶׂרֶת הַדִּבְּרוֹת הֲרֵי מַיִם",
  "Lekhakh le-arba'im yom kibel Moshe aseret ha-dibrot, ve-achar-kakh haya od arba'im yom acherim: shnei pe'amim arba'im va-aseret ha-dibrot, harei mayim.",
  "Therefore at forty days Moses received the Ten Commandments, and afterward he was another forty more days: two times forty and the Ten Commandments: behold, mayim.",
  "So Moses received the Ten Commandments after forty days, and then stayed another forty: twice forty, and ten for the commandments, spell mayim, 'water'.",
- "Mem is forty and yod ten: mem-yod-mem, מים. The print seems to read הירה; read as היה, 'he was'. Exodus 24:18 and 34:28.",
+ "Mem is forty and yod ten: mem-yod-mem, מים. The print has הידה; read as היה, 'he was'. Exodus 24:18 and 34:28.",
  {}),
 # 9
 ("וברטוב הדבור נתמלא כל העולם מים, ורוח מרחפת עליהם: ממים אש, ומים מרוח דבור קדשו:",
@@ -88,7 +91,7 @@ U = [
  "The print has תהכסא, with a stray letter; read as הכסא, 'the throne'.",
  {}),
 # 11
-("ושי״ן למעלה פתוחה: זו אש שהפוכה לשמים, שה״א של אש; ושורקת בקריעתה, משמעת קול, סימן לאש: בשעת הבערתו מוציא קול;",
+("ושי״ן למעלה פתוחה: זו אש שהפוכה לשמים, שהיא של אש; ושורקת בקריעתה, משמעת קול, סימן לאש: בשעת הבערתו מוציא קול;",
  "וְשִׁין לְמַעְלָה פְּתוּחָה זוֹ אֵשׁ שֶׁהֲפוּכָה לַשָּׁמַיִם שֶׁהִיא שֶׁל אֵשׁ וְשׁוֹרֶקֶת בִּקְרִיאָתָהּ מַשְׁמַעַת קוֹל סִימָן לָאֵשׁ בִּשְׁעַת הַבְעָרָתוֹ מוֹצִיא קוֹל",
  "Ve-shin le-ma'la ptucha: zo esh she-hafukha la-shamayim, she-hi shel esh; ve-shoreket bi-kri'ata, mashma'at kol, siman la-esh: bi-sh'at hav'arato motsi kol;",
  "And shin is open above: this is fire, which is turned to the heavens, for it is of fire; and it hisses in its reading, making a sound heard, a sign for fire: at the time of its burning it gives out a sound;",

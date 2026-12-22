@@ -7,14 +7,18 @@
 # third list with no heading), ending "the secret of the allusion of the Name is complete" and Psalm 89:53.
 # Many words in the adjuration are doubtful; the notes say so.
 CAP = ", as printed in the right margin, fol. 34a"
-EMEND = [(4, "אלהים אברהם", "אלהי אברהם"), (7, "בירת", "ברית"), (9, "האמתי האט״ד הבינה מעתה", "מעתה"), (17, "וכשיהה", "וכשיהיה")]
+EMEND = [
+    (4, "אלהים אברהם", "אלהי אברהם"),
+    (9, "האמתי האט״ד הבינה מעתה", "מעתה"),
+    (17, "וכשיהה", "וכשיהיה"),
+]
 U = [
 # 1
-("שמענו, סובב הלוחות, מטטרי״ן, שר הפנים, שר צבאות, בתנועה הגלגל;",
- "שָׁמְעֵנוּ סוֹבֵב הַלּוּחוֹת מֵטַטְרִין שַׂר הַפָּנִים שַׂר צְבָאוֹת בִּתְנוּעָה הַגַּלְגַּל",
- "Shom'enu, sovev ha-luchot, Metatrin, sar ha-panim, sar tseva'ot, bi-tnu'a ha-galgal;",
- "Hear us, [you who] go around the tablets (?), Metatrin, prince of the Presence, prince of hosts, in the motion [of] the sphere;",
- "Hear us, you who circle the tablets (?), Metatrin, prince of the Presence, prince of hosts, in the turning of the sphere;",
+("שמענו, סובב הלוחות, מטטר״ון, שר הפנים, שר צבאות, בתנועה הגלגל;",
+ "שָׁמְעֵנוּ סוֹבֵב הַלּוּחוֹת מֵטַטְרוֹן שַׂר הַפָּנִים שַׂר צְבָאוֹת בִּתְנוּעָה הַגַּלְגַּל",
+ "Shom'enu, sovev ha-luchot, Metatron, sar ha-panim, sar tseva'ot, bi-tnu'a ha-galgal;",
+ "Hear us, [you who] go around the tablets (?), Metatron, prince of the Presence, prince of hosts, in the motion [of] the sphere;",
+ "Hear us, you who circle the tablets (?), Metatron, prince of the Presence, prince of hosts, in the turning of the sphere;",
  "Beside this paragraph, in the right margin, the four-letter name is printed with a mark over the vav (shown here as a picture). שמענו is read as the imperative with a suffix, שָׁמְעֵנוּ, 'hear us', since what follows is an adjuration; it could also be שָׁמַעְנוּ, 'we have heard'. סובב הלוחות, 'who goes around the tablets', is not explained: לוחות may be the tablets of the Law or the 'tablets' of the heavens. The name is printed מטטרי״ן, with yod, where earlier parts print מטטר״ון; it is voiced as printed and is plainly Metatron, who is called שר הפנים, 'prince of the Presence' (of God's face), in the Hekhalot texts. בתנועה הגלגל, 'in the motion of the sphere', is printed with the article on both words and does not construe smoothly; it recalls part 335 (unit 15), where Metatron rules 'by the power of the turning of the wheel over the water and fire' (בכח מחזור גלגל על המים ואש).",
  {"p": True, "nmw": ["מטטרי״ן"], "fig": [{"f": "forms-1.png", "w": 200, "h": 115, "cap": "The four-letter name, beside the paragraph שמענו סובב הלוחות" + CAP}]}),
 # 2
@@ -58,12 +62,12 @@ U = [
  "'Teach me the world to come' is terse: perhaps 'teach me what the world to come is', or 'teach me [the way to] the world to come'; the text does not say.",
  {}),
 # 7
-("ושתלמדני מן הכלך סוד אחד, שאלו אני בן ברית:",
- "וְשֶׁתְּלַמְּדֵנִי מִן הַכֹּלְךָ סוֹד אֶחָד שֶׁאִלּוּ אֲנִי בֶּן בְּרִית",
- "ve-she-telammedeni min ha-kolkha sod echad, she-illu ani ben brit:",
- "and that you teach me from the all (?) one secret, for (?) I [am] a son of the covenant:",
- "and that you teach me one secret out of all (?), for I am a son of the covenant.",
- "The print has בירת, a misprint for ברית, corrected here (two letters out of order; the first letter could also be כ). הכלך is printed so, with a dot between the כ and the ל (its last letter could also be ן), and is not understood; 'from the all' is a guess (perhaps מן הכל, with a stray letter), and the voicing is a guess too. שאלו is 'that if' (שֶׁ + אִלּוּ), which does not fit; the sense seems to want 'for I am', and the translation keeps the print with a query. בן ברית, 'son of the covenant', is one who is circumcised, a Jew.",
+("ושתלמדני מן הנ׳לך סוד אחד, שאלו אני בן בית:",
+ "וְשֶׁתְּלַמְּדֵנִי מִן הַנִּלְךָ סוֹד אֶחָד שֶׁאִלּוּ אֲנִי בֶּן בַּיִת",
+ "ve-she-telammedeni min ha-nilkha sod echad, she-illu ani ben bayit:",
+ "and that you teach me from ... (?) one secret, for (?) I [am] a son of the house:",
+ "and that you teach me one secret from ... (?), for I am one of the household.",
+ "הנ׳לך is printed so and is not understood. בן בית, 'son of the house', is one who belongs to the household.",
  {}),
 # 8
 ("אלהי, לדעת דרכיו העצומים, ולדעת דרכי הקדומים,",
@@ -130,12 +134,12 @@ U = [
  "שורק קטן lacks the ב, 'in', of the other rules. שבא is a spelling of שווא, sheva (the vowel ְ); the second list spells it שוא (unit 19). 'To kill' is translated as written; the text says nothing more.",
  {}),
 # 16
-("ההא: כשבא בקמץ, לעשות אהבה; וכשיהיה בפתח, לנתוש ולנתוץ;",
- "הַהֵא כְּשֶׁבָּא בְּקָמָץ לַעֲשׂוֹת אַהֲבָה וּכְשֶׁיִּהְיֶה בְּפַתָּח לִנְתּוֹשׁ וְלִנְתּוֹץ",
- "Ha-he: kshe-ba be-kamats, la'asot ahava; u-khshe-yihye be-patach, lintosh ve-lintots;",
- "The he: when it comes in kamats, to bring about love; and when it is in patah, to uproot and to pull down;",
- "The he: under kamats, to bring about love; under patah, to uproot and to pull down;",
- "ההא, 'the he', begins the list for the second letter of the Name. כשבא, 'when it comes', is printed with a first letter that looks like ב (בשבא would be 'in sheva'); ב and כ look alike in this font, and with בקמץ following the sense wants כשבא, as in unit 19 (וכשבא). לנתוש ולנתוץ is Jeremiah 1:10, לנתוש ולנתוץ ולהאביד ולהרוס, 'to uproot and to pull down, to destroy and to overthrow'.",
+("ההא: בשבא בקמץ, לעשות אהבה; וכשיהיה בפתח, לנתוש ולנתוץ;",
+ "הַהֵא בִּשְׁבָא בְּקָמָץ לַעֲשׂוֹת אַהֲבָה וּכְשֶׁיִּהְיֶה בְּפַתָּח לִנְתּוֹשׁ וְלִנְתּוֹץ",
+ "Ha-he: bi-shva be-kamats, la'asot ahava; u-khshe-yihye be-patach, lintosh ve-lintots;",
+ "The he: in sheva, in kamats, to bring about love; and when it is in patah, to uproot and to pull down;",
+ "The he: under sheva and under kamats, to bring about love; under patah, to uproot and to pull down;",
+ "ההא, 'the he', begins the list for the second letter of the Name. In בשבא בקמץ, 'in sheva, in kamats', two vowel points are named together. לנתוש ולנתוץ is Jeremiah 1:10, לנתוש ולנתוץ ולהאביד ולהרוס, 'to uproot and to pull down, to destroy and to overthrow'.",
  {}),
 # 17
 ("וכשיהיה בצירי, לממשלה; וכשיהיה בסגול, לעלות על; וכשיהיה בחולם, להעשיר;",
@@ -202,3 +206,8 @@ U = [
  "Psalm 89:53, the verse that closes the third book of Psalms. It stands on a line of its own; after it a new section begins with the heading תפלה נוראה וקדושה (raziel-337).",
  {"nmw": ["ה׳"]}),
 ]
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (0, 6, {'p': True, 'nmw': ['מטטר״ון'], 'fig': [{'f': 'forms-1.png', 'w': 200, 'h': 115, 'cap': 'The four-letter name, beside the paragraph שמענו סובב הלוחות, as printed in the right margin, fol. 34a'}]}),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

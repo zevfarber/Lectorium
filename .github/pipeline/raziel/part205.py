@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("ועוד חכמה שם על סתיו וגשם לאורך ימים: אם החזרים או העזים עשו תשמיש הזכרי׳ עם הנקבות, ובשעה שיכלו ויפסקו התשמיש עשים עצמם עד גרצים להשתמש;",
- "וְעוֹד חָכְמָה שָׁם עַל סְתָיו וְגֶשֶׁם לְאֹרֶךְ יָמִים אִם הַחֲזִירִים אוֹ הָעִזִּים עָשׂוּ תַּשְׁמִישׁ הַזְּכָרִים עִם הַנְּקֵבוֹת וּבְשָׁעָה שֶׁיְּכַלּוּ וְיַפְסִיקוּ הַתַּשְׁמִישׁ עוֹשִׂים עַצְמָם עוֹד רוֹצִים לְהִשְׁתַּמֵּשׁ",
- "Ve-od chokhma sham al setav ve-geshem le-orekh yamim: im ha-chazirim o ha-izzim asu tashmish ha-zekharim im ha-nekevot, u-ve-sha'a she-yekhallu ve-yafsiku ha-tashmish osim atsmam od rotsim lehishtammesh;",
- "And further wisdom is there about a rainy season and rain for length of days: if the pigs or the goats, the males, mated with the females, and at the time that they finish and stop the mating they make themselves still wanting to mate;",
+("ועוד חכמה שם על סתיו וגשם לאורך ימים: אם החזרים או העזים עשו תשמיש הזכרי׳ עם הנקבות, ובשעה שיכלו ויפסקו התשמיש עשים עצמם עוד נרצים להשתמש;",
+ "וְעוֹד חָכְמָה שָׁם עַל סְתָיו וְגֶשֶׁם לְאֹרֶךְ יָמִים אִם הַחֲזִירִים אוֹ הָעִזִּים עָשׂוּ תַּשְׁמִישׁ הַזְּכָרִים עִם הַנְּקֵבוֹת וּבְשָׁעָה שֶׁיְּכַלּוּ וְיַפְסִיקוּ הַתַּשְׁמִישׁ עוֹשִׂים עַצְמָם עוֹד נִרְצִים לְהִשְׁתַּמֵּשׁ",
+ "Ve-od chokhma sham al setav ve-geshem le-orekh yamim: im ha-chazirim o ha-izzim asu tashmish ha-zekharim im ha-nekevot, u-ve-sha'a she-yekhallu ve-yafsiku ha-tashmish osim atsmam od nirtsim lehishtammesh;",
+ "And further wisdom is there about a rainy season and rain for length of days: if the pigs or the goats, the males, mated with the females, and at the time that they finish and stop the mating they make themselves still willing to mate;",
  "Here is more lore on how to tell a long spell of rain. If pigs or goats mate, and when they have finished they act as though they still want to;",
- "'And further wisdom' (ve-od chokhma) is printed large as a side heading. The print has החזרים for החזירים, 'the pigs'. We cannot read עשים עצמם עד גרצים with confidence; we take it as 'act as if they still want'. Lists of animal weather signs like these go back to the Greek weather lore of Aratus and Theophrastus.",
+ "'And further wisdom' (ve-od chokhma) is printed large as a side heading. The print has החזרים for החזירים, 'the pigs'. Lists of animal weather signs like these go back to the Greek weather lore of Aratus and Theophrastus.",
  {"p": True}),
 # 2
 ("או אם נתלכלכו במקומות המים או ברפש וטיט, ורוצים להתלכלך יותר;",

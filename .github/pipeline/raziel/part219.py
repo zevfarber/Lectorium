@@ -10,12 +10,12 @@ U = [
  "The print has בצר; we read בצד, 'at the side' (ר printed for ד). Upper chambers in the waters echo Psalm 104:3, 'who lays the beams of His upper chambers in the waters'.",
  {}),
 # 2
-("שהרקיע הקצה מהרקיע לקח מאשו הגדולה ומלחלות דבר קדשו ורוח קדשו, וערב יחד, ובא כמו זכוכית זהיה לח, ורקעו וטפחו, דכתיב ימינו טפחה שמים.",
- "שֶׁהָרָקִיעַ הַקָּצֶה מֵהָרָקִיעַ לָקַח מֵאִשּׁוֹ הַגְּדוֹלָה וּמִלַּחְלוּחוֹת דְּבַר קָדְשׁוֹ וְרוּחַ קָדְשׁוֹ וְעֵרֵב יַחַד וּבָא כְּמוֹ זְכוּכִית שֶׁהָיָה לַח וּרְקָעוֹ וְטִפְּחוֹ דִּכְתִיב יְמִינוֹ טִפְּחָה שָׁמַיִם",
- "She-ha-rakia ha-katse me-ha-rakia lakach me-isho ha-gedola u-mi-lachluchot devar kodsho ve-ruach kodsho, ve-erev yachad, u-va kemo zekhukhit she-haya lach, u-reka'o ve-tippecho, di-khtiv yemino tippecha shamayim.",
- "For the firmament, the edge of the firmament, He took from His great fire and from the moistures of His holy word and His holy breath, and mixed together, and it came like glass that was wet, and He beat it out and spread it, as it is written: His right hand spread the heavens.",
+("שהרקיע הקצה מהרקיע לקח מאשו הגדולה ומלחלוח דבר קדשו ורוח קדשו, וערב יחד, ובא כמו זכוכית והיה לח, ורקעו וטפחו, דכתיב ימינו טפחה שמים.",
+ "שֶׁהָרָקִיעַ הַקָּצֶה מֵהָרָקִיעַ לָקַח מֵאִשּׁוֹ הַגְּדוֹלָה וּמִלַּחְלוּחַ דְּבַר קָדְשׁוֹ וְרוּחַ קָדְשׁוֹ וְעֵרֵב יַחַד וּבָא כְּמוֹ זְכוּכִית וְהָיָה לַח וּרְקָעוֹ וְטִפְּחוֹ דִּכְתִיב יְמִינוֹ טִפְּחָה שָׁמַיִם",
+ "She-ha-rakia ha-katse me-ha-rakia lakach me-isho ha-gedola u-mi-lachluach devar kodsho ve-ruach kodsho, ve-erev yachad, u-va kemo zekhukhit ve-haya lach, u-reka'o ve-tippecho, di-khtiv yemino tippecha shamayim.",
+ "For the firmament, the edge of the firmament, He took from His great fire and from the moisture of His holy word and His holy breath, and mixed together, and it came like glass, and was wet, and He beat it out and spread it, as it is written: His right hand spread the heavens.",
  "For the firmament, out to its very edge, He took from His great fire and from the moisture of His holy word and holy breath, and mixed them together; it came out like molten glass, and He beat it out and spread it, as it is written, 'My right hand spread out the heavens'.",
- "We cannot read the opening words or ומלחלות with confidence; we take the last as 'moistures'. Fire mixed with water as the stuff of heaven recalls Hagigah 12a (shamayim = esh u-mayim). Isaiah 48:13. The print has זהיה; we read שהיה, 'that was'.",
+ "We cannot read the opening words with confidence. Fire mixed with water as the stuff of heaven recalls Hagigah 12a (shamayim = esh u-mayim). Isaiah 48:13. The print has זהיה; we read שהיה, 'that was'.",
  {}),
 # 3
 ("וכשנתייבש הרקיע, זהו הרקיע עשו לשחקים, כלומר הרקיע כשהיה לח; חזקים כראי מוצק, זהו כשנתייבש.",
@@ -26,12 +26,12 @@ U = [
  "Job 37:18. The print has הרקיע עשו for the verse's תרקיע עמו; we read the verse.",
  {}),
 # 4
-("נוטה שמים לבדו ורורך על במתי ים, זהו כשנתייב׳ לאחר.",
+("נוטה שמים לבדו ודורך על במתי ים, זהו כשנתייב׳ לאחר.",
  "נוֹטֶה שָׁמַיִם לְבַדּוֹ וְדוֹרֵךְ עַל בָּמֳתֵי יָם זֶהוּ כְּשֶׁנִּתְיַבֵּשׁ לְאַחַר",
  "Note shamayim levaddo ve-dorekh al bamotei yam, zehu ke-she-nityabbesh le-achar.",
  "'Who stretches out the heavens alone and treads on the heights of the sea': this is when it had dried, afterward.",
  "'He alone stretches out the heavens and treads on the crests of the sea' speaks of the time after it had dried.",
- "Job 9:8. The print has ורורך; we read ודורך, 'and treads' (ר printed for ד).",
+ "Job 9:8.",
  {}),
 # 5
 ("וימתחם כאהל לשבת, שמתח השפע, והכל על ידי הרוח, כדכתיב ברוחו שמים שפרה.",

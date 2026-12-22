@@ -4,7 +4,9 @@
 # Where a doubtful printed form is kept in t, v gives the reading the note proposes (נפקא, הרהטום, מנים).
 # Each unit: (t, v, tr, l, i, n, flags); flags may give nmw (name tokens, all occurrences marked).
 
-EMEND = []
+EMEND = [
+    (28, "ומלחמת", "ומלחמה"),
+]
 
 U = [
 # 1
@@ -40,20 +42,20 @@ U = [
  "From Job 28:16–17, on wisdom: לֹא תְסֻלֶּה בְּכֶתֶם אוֹפִיר ... לֹא יַעַרְכֶנָּה זָהָב, 'it cannot be weighed against the gold of Ophir ... gold cannot equal it'. Ophir is the distant land of gold in the Bible. אין חקר לתבונתו is Isa 40:28, said there of God; here of the book.",
  {}),
 # 5
-("כהאלהים כן כל יודעיו, כגדודי אש כן כל החוקר בו, כשרי מרום כן כל חקור׳ בו,",
+("כהאלהים כן כל יודעיו, כגדודי אש כן כל החוקר בו, כשרי מרום כן כל הקור בו,",
  "כְּהָאֱלֹהִים כֵּן כָּל יוֹדְעָיו כִּגְדוּדֵי אֵשׁ כֵּן כָּל הַחוֹקֵר בּוֹ כְּשָׂרֵי מָרוֹם כֵּן כָּל חוֹקְרֵי בוֹ",
  "Ke-ha-Elohim ken kol yod'av, ki-gdudei esh ken kol ha-choker bo, ke-sarei marom ken kol chokrei vo,",
  "Like God, so [are] all its knowers; like troops of fire, so [is] everyone searching in it; like princes of [the] height, so [are] all searchers in it;",
  "All who know it are like God; whoever searches in it is like the hosts of fire; all who search it are like the princes on high.",
- "כהאלהים: 'like God' or 'like the divine beings'. The serpent promised Adam and Eve, וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע, 'you will be like God, knowing good and evil' (Gen 3:5); the book offers the same, by the right road. גדודי אש, 'troops of fire', and שרי מרום, 'princes of the height', are the angels. חקור׳ is abbreviated in the print; read חוקרי (or חוקריו), 'those who search'.",
+ "כהאלהים: 'like God' or 'like the divine beings'. The serpent promised Adam and Eve, וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע, 'you will be like God, knowing good and evil' (Gen 3:5); the book offers the same, by the right road. גדודי אש, 'troops of fire', and שרי מרום, 'princes of the height', are the angels. הקור is printed so; read חוקרי (or חוקריו), 'those who search'.",
  {"nmw": ["כהאלהים"]}),
 # 6
-("עץ חיים היא למחזיקי׳ בה, שומריו ישמרו כבבת עין, מכובדיו כבוד ינחלו, מוצאו ימצאו חיים, משכיליו ישכילו לקח,",
+("עץ חיים היא למחזיקי׳ בה, שומריו ישמרו כבבת עין, מכובדיו כבוד ינחלו, מצאו ימצאו חיים, משכיליו ישכילו לקח,",
  "עֵץ חַיִּים הִיא לְמַחֲזִיקִים בָּהּ שׁוֹמְרָיו יִשָּׁמְרוּ כְּבָבַת עַיִן מְכַבְּדָיו כָּבוֹד יִנְחָלוּ מוֹצְאָיו יִמְצְאוּ חַיִּים מַשְׂכִּילָיו יַשְׂכִּילוּ לֶקַח",
  "Ets chayim hi la-machazikim ba, shomrav yishamru ke-vavat ayin, mekhabdav kavod yinchalu, mots'av yimtse'u chayim, maskilav yaskilu lekach,",
  "A tree of life it [is] to [those] holding fast to it; its keepers will be kept like the apple of [the] eye; its honorers will inherit honor; its finders will find life; its students will gain-insight [into] teaching;",
  "It is a tree of life to those who hold fast to it. Those who keep it will be kept like the apple of the eye; those who honor it will inherit honor; those who find it will find life; those who study it will gain insight into teaching.",
- "Prov 3:18, said of wisdom and in the synagogue of the Torah: עֵץ חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ. Here it is said of the book, and the text then shifts from feminine (היא, בה, as in the verse) to masculine (שומריו, 'its keepers', for ספר). למחזיקי׳ is abbreviated in the print. כבבת עין, 'like the apple of the eye', Zech 2:12. מוצאו ימצאו חיים echoes Prov 8:35, כִּי מֹצְאִי מָצָא חַיִּים, 'whoever finds me finds life'; מוצאו is probably מוצאיו, 'its finders', written short.",
+ "Prov 3:18, said of wisdom and in the synagogue of the Torah: עֵץ חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ. Here it is said of the book, and the text then shifts from feminine (היא, בה, as in the verse) to masculine (שומריו, 'its keepers', for ספר). למחזיקי׳ is abbreviated in the print. כבבת עין, 'like the apple of the eye', Zech 2:12.",
  {}),
 # 7
 ("מציל נוצריו ממות, ממל׳ נפשם משחת, מגביר זרועם ביר׳ ה׳, מלמד׳ מוסר השכל, ממלא לבם שכל, משיכם לחיי העה״ב, מרבה שרשם עד עקב, מעשה חלקם בגן עדן,",
@@ -229,7 +231,7 @@ U = [
  "Im al migdal gavo'ah ve-choma btsura haya mazkiro, haya nofel la-arets pit'om, ve-im al ets pri haya mazkiro, haya noten pri be-lo ito, ve-im al krav u-milchama haya mazkiro, hayu nasim mi-lefanav.",
  "If over a high tower and a fortified wall he was pronouncing it, it was falling to the ground suddenly; and if over a fruit tree he was pronouncing it, it was giving fruit not in its time; and if over battle and war he was pronouncing it, they were fleeing from before him.",
  "If he spoke it over a high tower or a fortified wall, it fell suddenly to the ground; if over a fruit tree, it bore fruit out of season; if over battle and war, the enemy fled before him.",
- "Isa 2:15, עַל כָּל־מִגְדָּל גָּבֹהַּ וְעַל כָּל־חוֹמָה בְצוּרָה, 'against every high tower and every fortified wall'; the falling wall recalls Jericho (Josh 6:20). בלא עתו, 'out of its season', reverses Ps 1:3, אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ, 'that gives its fruit in its season'.",
+ "Isa 2:15, עַל כָּל־מִגְדָּל גָּבֹהַּ וְעַל כָּל־חוֹמָה בְצוּרָה, 'against every high tower and every fortified wall'; the falling wall recalls Jericho (Josh 6:20). בלא עתו, 'out of its season', reverses Ps 1:3, אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ, 'that gives its fruit in its season'. The print has ומלחמת for ומלחמה.",
  {}),
 # 29
 ("וגם כל דבר היה יודע והיה ידוע לו מרוח קדש הזה, אם למות אם לחיים, אם להטיב אם להרע,",
@@ -248,7 +250,7 @@ U = [
  "תקופות are the four turning points of the solar year (solstices and equinoxes), the basis of the calendar; יובלים, 'jubilees', the fifty-year cycles of Lev 25, used in apocalyptic writing to count the ages of the world. Astronomy, astrology and the calendar fill a large part of the book. The colon is the print's and closes the second paragraph.",
  {}),
 # 31
-("ובעמוד שת בנו כשהיה בן עשר שנים, חנכו על פי דרכו, והבינו כל אותיות החרותות בספר הקדוש הזה, והגיד לו כל גבורותיו ומה כחו ונפלאותיו וכאשר עשה עמו,",
+("ובעמוד שת בנו כשהיה בן עשר שנים, חנכו על פי דרכו, והבינו כל אותיות החרותות בספר הקדוש הזה, והגד לו כל גבורותיו ומה כחו ונפלאותיו וכאשר עשה עמו,",
  "וּבַעֲמֹד שֵׁת בְּנוֹ כְּשֶׁהָיָה בֶּן עֶשֶׂר שָׁנִים חֲנָכוֹ עַל פִּי דַּרְכּוֹ וַהֲבִינוֹ כָּל אוֹתִיּוֹת הַחֲרוּתוֹת בַּסֵּפֶר הַקָּדוֹשׁ הַזֶּה וְהִגִּיד לוֹ כָּל גְּבוּרוֹתָיו וּמַה כֹּחוֹ וְנִפְלְאוֹתָיו וְכַאֲשֶׁר עָשָׂה עִמּוֹ",
  "U-va-amod Shet bno ke-she-haya ben eser shanim, chanakho al pi darko, va-havino kol otiyot ha-charutot ba-sefer ha-kadosh ha-ze, ve-higid lo kol gvurotav u-ma kocho ve-nifle'otav ve-kha-asher asa imo,",
  "And when Seth his son stood, when he was ten years old, he trained him according to his way, and made-him-understand all [the] letters engraved in this holy book, and told him all its mighty-deeds, and what its power [was], and its wonders, and as it had done with him;",
@@ -256,7 +258,7 @@ U = [
  "Seth, Adam's third son (Gen 4:25, 5:3), is the next link in the chain that carries the book. חנכו על פי דרכו is Prov 22:6, חֲנֹךְ לַנַּעַר עַל־פִּי דַרְכּוֹ, 'train a child in the way he should go'. ובעמוד, 'and when (Seth) stood', in late Hebrew means 'when he arose, came of age'. החרותות, 'engraved', as in Exod 32:16, חָרוּת עַל־הַלֻּחֹת, 'engraved on the tablets'.",
  {"p": True}),
 # 32
-("והודיעו כי בנקרת הצור שמו, ולמדו כי בעת אשר ידבר בו יהיה נוטר עצמו בכל יום משש שבועות ימים,",
+("והדיעו כי בנקרת הצור שמו, ולמדו כי בעת אשר ידבר בו יהיה נוטר עצמו בכל יום משש שבועות ימים,",
  "וְהוֹדִיעוֹ כִּי בְּנִקְרַת הַצּוּר שָׂמוֹ וְלִמְּדוֹ כִּי בָּעֵת אֲשֶׁר יְדַבֵּר בּוֹ יִהְיֶה נוֹטֵר עַצְמוֹ בְּכָל יוֹם מִשֵּׁשׁ שָׁבוּעוֹת יָמִים",
  "ve-hodi'o ki be-nikrat ha-tsur samo, ve-limdo ki ba-et asher yedaber bo yihye noter atsmo be-khol yom mi-shesh shavu'ot yamim,",
  "and made-known-to-him that in the cleft of the rock he had put it, and taught him that at the time that he would speak with it he should be guarding himself every day of six weeks of days;",

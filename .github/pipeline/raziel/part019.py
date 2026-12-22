@@ -7,7 +7,9 @@
 # alike; such letters are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (13, "שלוחן", "שלוחין"),
+]
 
 U = [
 # 1
@@ -19,10 +21,10 @@ U = [
  "Genesis 41:38, said of Joseph. מרוח picks up the last word of the section before: the beast has breath (רוח), and above breath is the spirit of prophecy.",
  {"p": True}),
 # 2
-("הנה יעקב, ברוב צער של יוסף נסתלקה רוח נבואה ממנו, והיה כאדם מבוהל, ואמר נסתרה דרכי מה׳;",
- "הִנֵּה יַעֲקֹב בְּרֹב צַעַר שֶׁל יוֹסֵף נִסְתַּלְּקָה רוּחַ נְבוּאָה מִמֶּנּוּ וְהָיָה כְּאָדָם מְבֹהָל וְאָמַר נִסְתְּרָה דַרְכִּי מֵאֲדֹנָי",
- "Hine Ya'akov, be-rov tsa'ar shel Yosef nistalka ru'ach nevu'a mimenu, ve-haya ke-adam mevohal, ve-amar nistera darki me-Adonay;",
- "Behold Jacob: in the greatness of the sorrow of Joseph the spirit of prophecy departed from him, and he was like a man dismayed, and he said, 'My way is hidden from the LORD';",
+("הנה יעקב, מרוב צער של יוסף נסתלקה רוח נבואה ממנו, והיה כאדם מבוהל, ואמר נסתרה דרכי מה׳;",
+ "הִנֵּה יַעֲקֹב מֵרֹב צַעַר שֶׁל יוֹסֵף נִסְתַּלְּקָה רוּחַ נְבוּאָה מִמֶּנּוּ וְהָיָה כְּאָדָם מְבֹהָל וְאָמַר נִסְתְּרָה דַרְכִּי מֵאֲדֹנָי",
+ "Hine Ya'akov, me-rov tsa'ar shel Yosef nistalka ru'ach nevu'a mimenu, ve-haya ke-adam mevohal, ve-amar nistera darki me-Adonay;",
+ "Behold Jacob: from the greatness of the sorrow of Joseph the spirit of prophecy departed from him, and he was like a man dismayed, and he said, 'My way is hidden from the LORD';",
  "Look at Jacob: in his deep grief over Joseph the spirit of prophecy left him, and he was like a man in panic, and he said, 'My way is hidden from the LORD';",
  "'My way is hidden from the LORD' is Isaiah 40:27, where 'Jacob' is the people; here it is put in the patriarch's mouth. The rabbis taught that the Presence does not rest on a man in sadness, and that the spirit left Jacob for all the years Joseph was lost.",
  {}),
@@ -109,15 +111,15 @@ U = [
  "Ru'ach mesharet shel ha-Kadosh-barukh-hu: ve-ru'ach nasa me-et Adonay, va-yahafokh Adonay ru'ach yam chazak me'od, ve-hine ru'ach gedola; shluchin hen, kemo ose mal'akhav ruchot.",
  "Spirit, servant of the Holy-One-blessed-be-He: 'and a wind went out from the LORD', 'and the LORD turned a very strong sea wind', 'and behold, a great wind'; messengers they are, as '(he) makes his angels winds'.",
  "Spirit as servant of the Holy One, blessed be he: 'a wind went out from the LORD', 'the LORD turned a very strong west wind', 'and there was a great wind'; these are messengers, as it says, 'he makes the winds his messengers'.",
- "Numbers 11:31, Exodus 10:19, 1 Kings 19:11, Psalm 104:4. רוח is both 'spirit' and 'wind', and מלאך both 'angel' and 'messenger'; a 'sea wind' is a west wind, from the Mediterranean.",
+ "Numbers 11:31, Exodus 10:19, 1 Kings 19:11, Psalm 104:4. רוח is both 'spirit' and 'wind', and מלאך both 'angel' and 'messenger'; a 'sea wind' is a west wind, from the Mediterranean. The print has שלוחן for שלוחין.",
  {"p": True}),
 # 14
-("אבל בעניין יחזקאל, שאמר ורוח נשאתני ותשא אותי רוח ה׳, הרוח ההוא הנושאות כיסא רם ונישא עם החיות, שנאמר אל אשר יהיה שמה הרוח ללכת, כי רוח החיה באופנים;",
+("אבל בעניין יחזקאל, שאמר ורוח נשאתני ותשא אותי רוח ה׳, הרוח ההוא הנישאות כיסא רם ונישא עם החיות, שנאמר אל אשר יהיה שמה הרוח ללכת, כי רוח החיה באופנים;",
  "אֲבָל בְּעִנְיַן יְחֶזְקֵאל שֶׁאָמַר וְרוּחַ נְשָׂאַתְנִי וַתִּשָּׂא אוֹתִי רוּחַ אֲדֹנָי הָרוּחַ הַהוּא הַנּוֹשְׂאוֹת כִּסֵּא רָם וְנִשָּׂא עִם הַחַיּוֹת שֶׁנֶּאֱמַר אֶל אֲשֶׁר יִהְיֶה שָׁמָּה הָרוּחַ לָלֶכֶת כִּי רוּחַ הַחַיָּה בָּאוֹפַנִּים",
  "Aval be-inyan Yechezkel, she-amar ve-ru'ach nesa'atni va-tisa oti ru'ach Adonay, ha-ru'ach ha-hu ha-nos'ot kise ram ve-nisa im ha-chayot, she-ne'emar el asher yihye shama ha-ru'ach lalekhet, ki ru'ach ha-chaya ba-ofanim;",
  "But in the matter of Ezekiel, who said 'and a spirit lifted me' and 'a spirit of the LORD lifted me', that spirit is [among] those bearing the throne high and lifted up with the living creatures, as it is said, 'wherever the spirit would be, there to go', 'for the spirit of the living creature was in the wheels';",
  "But with Ezekiel, who says 'a spirit lifted me up' and 'the spirit of the LORD lifted me', that spirit is what bears the high and exalted throne together with the living creatures, as it is said, 'wherever the spirit was to go, they went', 'for the spirit of the living creature was in the wheels';",
- "Ezekiel 3:14 and 8:3, quoted loosely; the throne 'high and lifted up' is Isaiah 6:1; the wheels, Ezekiel 1:20. הנושאות, 'the ones bearing', is a feminine plural, as if the writer were thinking of the creatures.",
+ "Ezekiel 3:14 and 8:3, quoted loosely; the throne 'high and lifted up' is Isaiah 6:1; the wheels, Ezekiel 1:20.",
  {"p": True}),
 # 15
 ("כי כל פעם שנגלה הקב״ה בכח גבורות מרכבתו והחיות והאופנים, מכחו מתנשא יחזקאל;",

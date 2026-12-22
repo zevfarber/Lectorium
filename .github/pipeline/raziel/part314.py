@@ -10,11 +10,11 @@ U = [
  "'Awesome in the council of the holy ones' echoes Psalm 89:8; 'he alone is exalted', Isaiah 2:11.",
  {"p":True}),
 # 2
-("שמעו שם שם ה׳ צבאות יושב הכרובים, ואשר לו ראו כבוד אלהים חיים, ושם גבורות, באמרו לו: נורא אלהים; אמנם שם נתגלה סוד גבורות שמו לאיש נאמן ועניו, באמרו: בכל ביתי נאמן הוא.",
- "שָׁמְעוּ שָׁם שֵׁם אֲדֹנָי צְבָאוֹת יוֹשֵׁב הַכְּרוּבִים וַאֲשֶׁר לוֹ רָאוּ כְּבוֹד אֱלֹהִים חַיִּים וְשָׁם גְּבוּרוֹת בְּאָמְרוֹ לוֹ נוֹרָא אֱלֹהִים אָמְנָם שָׁם נִתְגַּלָּה סוֹד גְּבוּרוֹת שְׁמוֹ לְאִישׁ נֶאֱמָן וְעָנָיו בְּאָמְרוֹ בְּכָל בֵּיתִי נֶאֱמָן הוּא",
- "shame'u sham shem Adonay tseva'ot yoshev ha-keruvim, va-asher lo ra'u kevod Elohim chayyim, ve-sham gevurot, be-omro lo: nora Elohim; omnam sham nitgalla sod gevurot shemo le-ish ne'eman ve-anav, be-omro: be-khol beiti ne'eman hu.",
- "they heard there the name of the LORD of hosts who sits on the cherubim, and that to him they saw the glory of the living God, and there mighty acts, in his saying to him: awesome is God; truly there was revealed the secret of the mighty acts of his name to a man faithful and humble, in his saying: in all my house he is faithful.",
- "There they heard the name of the LORD of hosts, enthroned on the cherubim (1 Samuel 4:4), and saw the glory of the living God, and there were mighty acts, as it says of him: 'Awesome is God' (Psalm 68:36). Yet it was there that the secret of the mighty acts of his name was revealed to a faithful and humble man, as it says: 'In all my house he is faithful' (Numbers 12:7).",
- "The 'faithful and humble man' is Moses (Numbers 12:3, 12:7). The words נורא אלהים at the end of a printed line are worn; we read them by the verse they quote.",
+("שמעו שם שם ה׳ צבאות יושב הכרובים, ואשר לו ראו כבוד אלהים חיים, ושם גבורות, באמרו לו: נודעתי אלהים; אמנם שם נתגלה סוד גבורות שמו לאיש נאמן ועניו, באמרו: בכל ביתי נאמן הוא.",
+ "שָׁמְעוּ שָׁם שֵׁם אֲדֹנָי צְבָאוֹת יוֹשֵׁב הַכְּרוּבִים וַאֲשֶׁר לוֹ רָאוּ כְּבוֹד אֱלֹהִים חַיִּים וְשָׁם גְּבוּרוֹת בְּאָמְרוֹ לוֹ נוֹדַעְתִּי אֱלֹהִים אָמְנָם שָׁם נִתְגַּלָּה סוֹד גְּבוּרוֹת שְׁמוֹ לְאִישׁ נֶאֱמָן וְעָנָיו בְּאָמְרוֹ בְּכָל בֵּיתִי נֶאֱמָן הוּא",
+ "shame'u sham shem Adonay tseva'ot yoshev ha-keruvim, va-asher lo ra'u kevod Elohim chayyim, ve-sham gevurot, be-omro lo: noda'ti Elohim; omnam sham nitgalla sod gevurot shemo le-ish ne'eman ve-anav, be-omro: be-khol beiti ne'eman hu.",
+ "they heard there the name of the LORD of hosts who sits on the cherubim, and that to him they saw the glory of the living God, and there mighty acts, in his saying to him: I was known [as] God; truly there was revealed the secret of the mighty acts of his name to a man faithful and humble, in his saying: in all my house he is faithful.",
+ "There they heard the name of the LORD of hosts, enthroned on the cherubim (1 Samuel 4:4), and saw the glory of the living God, and there were mighty acts, as he says to him that he was made known as God (compare Exodus 6:3). Yet it was there that the secret of the mighty acts of his name was revealed to a faithful and humble man, as it says: 'In all my house he is faithful' (Numbers 12:7).",
+ "The 'faithful and humble man' is Moses (Numbers 12:3, 12:7).",
  {}),
 ]

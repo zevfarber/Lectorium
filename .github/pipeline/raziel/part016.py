@@ -11,7 +11,10 @@
 # look alike; such letters are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (14, "במסכתת", "במסכת"),
+    (16, "כת דברי", "כה דברי"),
+]
 CAP = " (Amsterdam 1701), shown as printed"
 
 U = [
@@ -64,18 +67,18 @@ U = [
  "Yod is ten (the sefirot); vav is six, often read as the six directions or the six days. The sample letters with their vowels are shown in the figure.",
  {"fig": [{"f": "points-c.png", "w": 1200, "h": 56, "cap": "The sample letters 'o, i, u'" + CAP}]}),
 # 7
-("וא׳ בעצמו הוא שב״א, צר״י, פת״ח, חיר״ק, חול״ם, מלאפו״ם, חטף פת״ח; קו היא פתח, שני יודין היא שב״א, היא חטף פתח;",
- "וְאָלֶף בְּעַצְמוֹ הוּא שְׁבָא צֵרֵי פַּתָּח חִירִק חוֹלָם מְלָאפוּם חֲטַף פַּתָּח קַו הִיא פַּתָּח שְׁנֵי יוֹדִין הִיא שְׁבָא הִיא חֲטַף פַּתָּח",
- "Ve-alef be-atsmo hu shva, tsere, patach, chirik, cholam, melafum, chataf patach; kav hi patach, shnei yodin hi shva, hi chataf patach;",
+("וא׳ בעצמו היא שב״א, צר״י, פת״ח, חיר״ק, חול״ם, מלאפו״ם, חטף פת״ח; קו היא פתח, שני יודין היא שב״א, היא חטף פתח;",
+ "וְאָלֶף בְּעַצְמוֹ הִיא שְׁבָא צֵרֵי פַּתָּח חִירִק חוֹלָם מְלָאפוּם חֲטַף פַּתָּח קַו הִיא פַּתָּח שְׁנֵי יוֹדִין הִיא שְׁבָא הִיא חֲטַף פַּתָּח",
+ "Ve-alef be-atsmo hi shva, tsere, patach, chirik, cholam, melafum, chataf patach; kav hi patach, shnei yodin hi shva, hi chataf patach;",
  "And alef itself is sheva, tsere, patah, hiriq, holam, melafum, hataf patah: a line is patah; two yods is sheva; it is hataf patah;",
  "Alef itself holds all the vowels, sheva, tsere, patah, hiriq, holam, shuruq and hataf patah: a stroke is patah, two dots are sheva, and the two together are hataf patah;",
  "The 'yods' are the dots of the vowel signs, which the author sees as tiny yods; the 'line' (קו) is a stroke such as the patah. This page break falls inside the list (p. 19 begins at שני יודין).",
  {"fig": [{"f": "points-d.png", "w": 1200, "h": 58, "cap": "The shapes of the vowel points, top of fol. 10a" + CAP}]}),
 # 8
-("הקו אם יו״ד לכתרה היא קמ״ץ; עם יו״ד למעלה מוי״ו היא חול״ם; עם היו״ד אמצע הקו היא מלאפו״ם; באם היא תחת הקו היא חיר״ק; בלא קו שב״א או צר״י; עם הקו שלשה היא סג״ל.",
- "הַקַּו אִם יוֹד לְכִתְרָהּ הִיא קָמָץ עִם יוֹד לְמַעְלָה מִוָּו הִיא חוֹלָם עִם הַיּוֹד אֶמְצַע הַקַּו הִיא מְלָאפוּם בְּאִם הִיא תַּחַת הַקַּו הִיא חִירִק בְּלֹא קַו שְׁבָא אוֹ צֵרֵי עִם הַקַּו שְׁלֹשָׁה הִיא סֶגּוֹל",
- "Ha-kav im yod le-khitra hi kamats; im yod lemala mi-vav hi cholam; im ha-yod emtsa ha-kav hi melafum; be-im hi tachat ha-kav hi chirik; be-lo kav shva o tsere; im ha-kav shlosha hi segol.",
- "The line, if a yod is at its crown, is qamats; with a yod above the vav it is holam; with the yod in the middle of the line it is melafum; if it is under the line it is hiriq; without a line, sheva or tsere; with the line, three is segol.",
+("הקו אם יו״ד למטה היא קמ״ץ; עם יו״ד למעלה מוי״ו היא חול״ם; עם היו״ד אמצע הקו היא מלאפו״ם; באם היא תחת הקו היא חיר״ק; בלא קו שב״א או צר״י; עם הקו שלשה היא סג״ל.",
+ "הַקַּו אִם יוֹד לְמַטָּה הִיא קָמָץ עִם יוֹד לְמַעְלָה מִוָּו הִיא חוֹלָם עִם הַיּוֹד אֶמְצַע הַקַּו הִיא מְלָאפוּם בְּאִם הִיא תַּחַת הַקַּו הִיא חִירִק בְּלֹא קַו שְׁבָא אוֹ צֵרֵי עִם הַקַּו שְׁלֹשָׁה הִיא סֶגּוֹל",
+ "Ha-kav im yod le-mata hi kamats; im yod lemala mi-vav hi cholam; im ha-yod emtsa ha-kav hi melafum; be-im hi tachat ha-kav hi chirik; be-lo kav shva o tsere; im ha-kav shlosha hi segol.",
+ "The line, if a yod is below it, is qamats; with a yod above the vav it is holam; with the yod in the middle of the line it is melafum; if it is under the line it is hiriq; without a line, sheva or tsere; with the line, three is segol.",
  "A stroke with a dot hanging from it is qamats; a dot above the vav is holam; a dot in the middle of the vav is shuruq; a dot below is hiriq; two dots without a stroke are sheva or tsere; and three are segol.",
  "The description follows the shapes of the Tiberian vowel signs, each built from dots ('yods') and strokes ('lines'). The details are not all clear in the print.",
  {}),
@@ -111,7 +114,7 @@ U = [
  "The speech slides from 'his kingdom' to 'fear of me', as the print has it. 'For their good all the days' echoes Deut 6:24.",
  {}),
 # 13
-("וכשדבר אדון הכל, הוציא רוח מרוח קדשו, והוא ראש לכל הבריות;",
+("וכשידבר אדון הכל, הוציא רוח מרוח קדשו, והוא ראש לכל הבריות;",
  "וּכְשֶׁדִּבֵּר אֲדוֹן הַכֹּל הוֹצִיא רוּחַ מֵרוּחַ קָדְשׁוֹ וְהוּא רֹאשׁ לְכָל הַבְּרִיּוֹת",
  "U-khe-she-diber Adon ha-kol, hotsi ru'ach me-ru'ach kodsho, ve-hu rosh le-khol ha-briyot;",
  "And when the Lord of all spoke, he brought out spirit from his holy spirit, and it is the head of all the creatures;",
@@ -124,7 +127,7 @@ U = [
  "Kmo she-adam medaber motsi ru'ach mi-piv; lekhakh ein ruchot ne'etsarim, kid-ita be-masekhet Ta'anit u-ve-sefer Yetsira.",
  "As a man speaking brings out breath from his mouth; therefore winds are not held back, as it is in the tractate Taanit and in the Book of Formation.",
  "just as a man who speaks breathes out from his mouth. That is why the winds are never held back, as the tractate Taanit and the Book of Formation say.",
- "The Talmud (Taanit 3a-b) teaches that the winds, unlike rain and dew, are never withheld from the world. מוצא is read מוציא, 'brings out'.",
+ "The Talmud (Taanit 3a-b) teaches that the winds, unlike rain and dew, are never withheld from the world. מוצא is read מוציא, 'brings out'. The print has במסכתת for במסכת.",
  {}),
 # 15
 ("הרי מדבורו רוח אש ומים; כשאדם מדבר דוחק השפתים בחוזק להוציא קול, ויוצאים נצוצות ברוח;",
@@ -140,13 +143,13 @@ U = [
  "Lekhakh ne'emar ke-fatish yefotsets sela, ve-yots'im nitsotsot shel avanim, ve-esh mi-ko'ach ha-nitsotsot ha-ba'im min ha-pe; lekhakh ktiv ha-lo kho dvari ka-esh.",
  "Therefore it is said, 'like a hammer it shatters rock', and sparks of stones go out, and fire from the force of the sparks that come from the mouth; therefore it is written, 'is not my word like fire?'",
  "That is why it says, 'like a hammer that shatters rock': sparks fly from the stones, and fire from the force of the sparks that come from the mouth. And so it is written, 'Is not my word like fire?' (Jer 23:29).",
- None, {}),
+ "The print has כת for כה.", {}),
 # 17
-("הרי מכח קול האדם רוח ומים, בהם האש; כל שכן כדבר אש אוכלה אש.",
- "הֲרֵי מִכֹּחַ קוֹל הָאָדָם רוּחַ וּמַיִם בָּהֶם הָאֵשׁ כָּל שֶׁכֵּן כְּדִבּוּר אֵשׁ אוֹכְלָה אֵשׁ",
- "Harei mi-ko'ach kol ha-adam ru'ach u-mayim, bahem ha-esh; kol she-ken ke-dibbur esh okhla esh.",
- "So from the force of a man's voice, spirit and water, in them the fire; all the more so the speech of 'a fire that consumes fire'.",
- "So the force of a man's voice brings forth breath and moisture, with fire in them; how much more the speech of the one who is 'a fire that consumes fire'.",
+("הרי מכח קול האדם רוח ומים, וחום האש; כל שכן מדבר אש אוכלה אש.",
+ "הֲרֵי מִכֹּחַ קוֹל הָאָדָם רוּחַ וּמַיִם וְחֹם הָאֵשׁ כָּל שֶׁכֵּן מִדְּבַר אֵשׁ אוֹכְלָה אֵשׁ",
+ "Harei mi-ko'ach kol ha-adam ru'ach u-mayim, ve-chom ha-esh; kol she-ken mi-devar esh okhla esh.",
+ "So from the force of a man's voice, spirit and water, and the heat of the fire; all the more so from the speech of 'a fire that consumes fire'.",
+ "So the force of a man's voice brings forth breath, moisture and the heat of fire; how much more the speech of the one who is 'a fire that consumes fire'.",
  "'A fire that consumes fire' is the Talmud's phrase for the fire of heaven, and for God himself (Yoma 21b). The water is the moisture of the breath.",
  {}),
 # 18

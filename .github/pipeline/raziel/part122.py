@@ -10,21 +10,21 @@ EMEND = []
 
 U = [
 # 1
-("מכאן אמרו רבותינו ז״ל: מנהג החמה וחק הלבנה ויערן המזלו׳ וחשבון חקיפות ומרות הימים וחשבון השעות ומחלקותם, תרו הראשונים וחקרו, כי עז בינתם.",
+("מכאן אמרו רבותינו ז״ל: מנהג החמה וחק הלבנה ועדן המזלו׳ וחשבון תקופות ומדות הימים וחשבון השעות ומחלקותם, תרו הראשונים וחקרו, כי עז בינתם.",
  "מִכָּאן אָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם־לִבְרָכָה מִנְהַג הַחַמָּה וְחֹק הַלְּבָנָה וְעִדַּן הַמַּזָּלוֹת וְחֶשְׁבּוֹן תְּקוּפוֹת וּמִדּוֹת הַיָּמִים וְחֶשְׁבּוֹן הַשָּׁעוֹת וּמַחְלְקוֹתָם תָּרוּ הָרִאשׁוֹנִים וְחָקְרוּ כִּי עַז בִּינָתָם",
  "Mi-kan ameru rabbotenu zikhronam-livrakha: minhag ha-chamma ve-chok ha-levana ve-iddan ha-mazzalot ve-cheshbon tekufot u-middot ha-yamim ve-cheshbon ha-sha'ot u-machlekotam, taru ha-rishonim ve-chakeru, ki az binatam.",
  "From here our rabbis, of blessed memory, said: the conduct of the sun, and the law of the moon, and the season (?) of the signs, and the reckoning of the seasons and the measures of the days, and the reckoning of the hours and their divisions, the first ones explored and searched out, for their understanding was strong.",
  "So our sages, of blessed memory, said: the course of the sun, the law of the moon, the times of the signs, the reckoning of the seasons and the length of the days, the reckoning of the hours and their divisions: all these the ancients explored and searched out, for their understanding was great.",
- "ז״ל is shortened for זכרונם לברכה, 'of blessed memory'. We cannot read ויערן with confidence; it is read here as ועידן, 'and the time of'. חקיפות is read תקופות, 'seasons', and ומרות is read ומדות, 'measures' (ח and ת, ר and ד look alike in this type). המזלו׳ is shortened for המזלות.",
+ "ז״ל is shortened for זכרונם לברכה, 'of blessed memory'. ועדן is 'and the time of'. המזלו׳ is shortened for המזלות.",
  {"p": True}),
 # 2
-("חמ״ה מיכ״אל, כוכ״ב ברקי״אל, וס״א חסרי״אל, לבנ״ה גברי״אל, שבת״י —",
+("חמ״ה מיכ״אל, כוכ״ב ברקי״אל, וס״א חסדי״אל, לבנ״ה גברי״אל, שבת״י —",
  "חַמָּה מִיכָאֵל כּוֹכָב בָּרְקִיאֵל וְסֵפֶר־אַחֵר חַסְדִּיאֵל לְבָנָה גַּבְרִיאֵל שַׁבְּתַאי",
  "Chamma Mikha'el, Kokhav Barki'el, ve-sefer-acher Chasdi'el, Levana Gavri'el, Shabbetai —",
  "The Sun: Michael; the Star: Barkiel, and another book (has) Chasdiel; the Moon: Gabriel; Saturn —",
  "The Sun [?]: Michael. The Star: Barkiel (another book has Chasdiel). The Moon: Gabriel. Saturn:",
  "A second list of the planets' angels, set apart by raised dots in the print. It does not match the list in part 115: the Sun is named twice (here Michael, below Raphael). In the common lists Raphael is the Sun's angel and Michael Mercury's, so חמ״ה here may stand for כוכב חמה, Mercury. ס״א is shortened for ספר אחר, 'another book', a variant reading. חסרי״אל is read חסדיאל (ר and ד look alike in this type). Saturn's angel is not named.",
- {"p": True, "nmw": ["חמ״ה", "מיכ״אל", "כוכ״ב", "ברקי״אל", "חסרי״אל", "לבנ״ה", "גברי״אל", "שבת״י"]}),
+ {"p": True, "nmw": ["חמ״ה", "מיכ״אל", "כוכ״ב", "ברקי״אל", "חסדי״אל", "לבנ״ה", "גברי״אל", "שבת״י"]}),
 # 3
 ("שבת״י משמש כל המזלות בשלשים שנה.",
  "שַׁבְּתַאי מְשַׁמֵּשׁ כָּל הַמַּזָּלוֹת בִּשְׁלֹשִׁים שָׁנָה",

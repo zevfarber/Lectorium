@@ -11,12 +11,12 @@ EMEND = []
 
 U = [
 # 1
-("ואותן י״ח עולמות מקום ועד לצדיק יהן בסוף יחזקאל.",
+("ואותן י״ח עולמות מקום ועד לצדיק והן בסוף יחזקאל.",
  "וְאוֹתָן שְׁמוֹנָה־עָשָׂר עוֹלָמוֹת מְקוֹם וַעַד לַצַּדִּיקִים וְהֵן בְּסוֹף יְחֶזְקֵאל",
  "Ve-otan shemona-asar olamot mekom va'ad la-tsaddikim ve-hen be-sof Yechezkel.",
  "And those eighteen (thousand) worlds are a place of meeting for the righteous, and they are at the end of Ezekiel.",
  "Those eighteen thousand worlds are where the righteous gather; they are the ones named at the end of Ezekiel.",
- "The print has לצדיק יהן; read לצדיקים והן, 'for the righteous, and they' (the letters seem to have slipped). The end of Ezekiel (48:35) gives the city's circuit as 'eighteen thousand', which the Talmud (Sukkah 45b) reads as the eighteen thousand rows of the righteous before God. 'Thousand' is understood from the last parts.",
+ "The end of Ezekiel (48:35) gives the city's circuit as 'eighteen thousand', which the Talmud (Sukkah 45b) reads as the eighteen thousand rows of the righteous before God. 'Thousand' is understood from the last parts.",
  {"p": True}),
 # 2
 ("ואין לומר שיש עולמות קטנות כלילות באלה, כי אותם אחרים,",
@@ -35,11 +35,11 @@ U = [
  "Proverbs 8:21, 'to cause those who love me to inherit yesh (substance)', is read by number: יש = י 10 + ש 300 = 310, the three hundred and ten worlds each righteous person inherits (Mishnah Uqtsin 3:12). The sum checks. Isaiah 56:5, שם עולם, 'an everlasting name', is read as 'a name of worlds'.",
  {}),
 # 4
-("ובזוהר הכבוד שרואה ממקום בבא כבודו והזוהר סביביו מברכין, זהו ברוך כבוד ה׳ ממקימו,",
- "וּבְזֹהַר הַכָּבוֹד שֶׁרוֹאֶה מִמָּקוֹם בְּבֹא כְּבוֹדוֹ וְהַזֹּהַר סְבִיבָיו מְבָרְכִין זֶהוּ בָּרוּךְ כְּבוֹד אֲדֹנָי מִמְּקוֹמוֹ",
- "U-ve-zohar ha-kavod she-ro'e mi-makom be-vo khevodo ve-ha-zohar sevivav mevarekhin, zehu barukh kevod Adonay mi-mekomo,",
- "And at the radiance of the glory that he sees from (its) place when his glory comes, and the radiance around him, they bless: that is 'Blessed be the glory of the LORD from his place',",
- "And at the radiance of the glory, seen from its place as his glory arrives, with the radiance all around him, they bless; this is 'Blessed be the glory of the LORD from his place.'",
+("ובזוהר הכבוד שרואה ממקום בכסא כבודו והזוהר סביביו מברכין, זהו ברוך כבוד ה׳ ממקימו,",
+ "וּבְזֹהַר הַכָּבוֹד שֶׁרוֹאֶה מִמָּקוֹם בְּכִסֵּא כְּבוֹדוֹ וְהַזֹּהַר סְבִיבָיו מְבָרְכִין זֶהוּ בָּרוּךְ כְּבוֹד אֲדֹנָי מִמְּקוֹמוֹ",
+ "U-ve-zohar ha-kavod she-ro'e mi-makom be-khise khevodo ve-ha-zohar sevivav mevarekhin, zehu barukh kevod Adonay mi-mekomo,",
+ "And at the radiance of the glory that he sees from (its) place in the throne of his glory, and the radiance around him, they bless: that is 'Blessed be the glory of the LORD from his place',",
+ "And at the radiance of the glory, seen from its place on the throne of his glory, with the radiance all around him, they bless; this is 'Blessed be the glory of the LORD from his place.'",
  "This takes up the angels' blessing from the end of the last part. The verse is Ezekiel 3:12. The print has ממקימו for ממקומו (י and ו look alike). The sentence is compressed; 'they' are the angels.",
  {}),
 # 5

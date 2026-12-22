@@ -19,11 +19,11 @@ U = [
  "כמראה הבזק is Ezekiel 1:14. A parasang is a Persian mile. 'His height' (קומתו) recalls the Shi'ur Qomah, the mystical measure of God's body.",
  {"p": True}),
 # 2
-("ומפני שחקוקים באצבעו קשורים כהרים של זיקי זוהר והאורה.",
- "וּמִפְּנֵי שֶׁחֲקוּקִים בְּאֶצְבָּעוֹ קְשׁוּרִים כֶּהָרִים שֶׁל זִיקֵי זֹהַר וְהָאוֹרָה",
- "U-mipnei she-chakukim be-etsba'o keshurim ke-harim shel zikei zohar ve-ha-ora.",
- "And because they are engraved by his finger, they are bound like mountains of sparks of radiance and of light.",
- "Because they are engraved by his finger they hold fast, like mountains of sparks of radiance and light.",
+("ומפני שחקוקים באצבעו קשורים כתרים של זיקי זוהר והאורה.",
+ "וּמִפְּנֵי שֶׁחֲקוּקִים בְּאֶצְבָּעוֹ קְשׁוּרִים כְּתָרִים שֶׁל זִיקֵי זֹהַר וְהָאוֹרָה",
+ "U-mipnei she-chakukim be-etsba'o keshurim ketarim shel zikei zohar ve-ha-ora.",
+ "And because they are engraved by his finger, they are bound, crowns of sparks of radiance and of light.",
+ "Because they are engraved by his finger they are bound together, crowns of sparks of radiance and light.",
  "The finger recalls the tablets 'written with the finger of God' (Exodus 31:18).",
  {}),
 # 3

@@ -96,12 +96,12 @@ U = [
  "יום א׳ = 'day one', Sunday. As the first two sevens were 'the measure of Moses' and 'the measure of Aaron' (part 327), this third seven is 'the measure of Abraham'; kindness (חסד) is Abraham's measure in rabbinic and kabbalistic tradition (Micah 7:20, חסד לאברהם). ביומו ובשעתו are printed like כיומו וכשעתו (ב and כ are alike). 'His day … his hour … his angel' are Abraham's (compare unit 21, where the fourth day is Isaac's); which angel is meant is not said. לבד, 'alone', ends the line; אברהם is printed like אנרהם (ב/נ). המפחד, 'who is afraid', is voiced as the Piel participle; the meaning of the phrase (afraid of being alone, or simply afraid) is not certain, and לבד may instead go with the remedy: the names are good 'by themselves' for a frightened child.",
  {}),
 # 12 (Yeyay)
-("ייי מורה ג׳ שבתות יי׳ כנגד ג׳ פעמים אהיה, כי האחרון הוא העליון בלשון נקיה;",
+("ייי מורה ג׳ שבתות יי׳ כנגד ג׳ פעמים אהיה, כי האחרון הוא העליון בלשון נקייה;",
  "יֵיַי מוֹרֶה שָׁלֹשׁ שַׁבְּתוֹת אֲדֹנָי כְּנֶגֶד שָׁלֹשׁ פְּעָמִים אֶהְיֶה כִּי הָאַחֲרוֹן הוּא הָעֶלְיוֹן בְּלָשׁוֹן נְקִיָּה",
  "Yeyay more shalosh shabbetot Adonai keneged shalosh pe'amim Ehye, ki ha-acharon hu ha-elyon be-lashon nekiyya;",
  "Yeyay indicates three Sabbaths of the LORD, corresponding to three times Ehyeh, for the last [one] is the highest, in clean language;",
  "Yeyay shows three Sabbaths of the LORD, answering to the three times 'Ehyeh', for the last is the highest, to put it decently;",
- "ייי (Yeyay), the twenty-second name, printed small inside the line: three yods, as the name's own letters. Three yods is also a common scribal way of writing the four-letter name; here it is the twenty-second of the seventy-two and is voiced as such. Most of this entry is not understood. 'Three times Ehyeh' is Exodus 3:14, where God names himself אהיה three times (אהיה אשר אהיה … אהיה שלחני). The three yods may be taken to stand for the three Ehyehs. 'Three Sabbaths of the LORD' is obscure: שבתות ה׳ is Leviticus 23:38, but why three, and what they have to do with the yods, is not said. יי׳, the printer's abbreviation of the four-letter name, is read Adonai. בלשון נקיה, 'in clean language', is the rabbinic phrase for a euphemism (Pesahim 3a); what is being said decently here is unclear.",
+ "ייי (Yeyay), the twenty-second name, printed small inside the line: three yods, as the name's own letters. Three yods is also a common scribal way of writing the four-letter name; here it is the twenty-second of the seventy-two and is voiced as such. Most of this entry is not understood. 'Three times Ehyeh' is Exodus 3:14, where God names himself אהיה three times (אהיה אשר אהיה … אהיה שלחני). The three yods may be taken to stand for the three Ehyehs. 'Three Sabbaths of the LORD' is obscure: שבתות ה׳ is Leviticus 23:38, but why three, and what they have to do with the yods, is not said. יי׳, the printer's abbreviation of the four-letter name, is read Adonai.",
  {"p": True, "nmw": ["ייי", "יי׳", "אהיה"]}),
 # 13
 ("רמז למדה אחרונה, והיא מכח נצחיה, ורומז לג׳ קדושות השם, והוא הכל כח אחד, וכח העולם לרמוז העליוני׳.",
@@ -136,12 +136,12 @@ U = [
  "נתה (Nata), the twenty-fifth name, in the right margin. This entry is not understood. It seems to speak of letters: the tav (the last letter, as in part 327's התי״ו), the resh, and the he and vav (ה״ו, voiced by their letter names). Of these, only the tav and the he are letters of the name נתה; the resh and the vav are not, and how they connect is not said. עצם may mean 'substance, essence' or 'bone'. צדק יקראהו לרגלו is Isaiah 41:2 (מי העיר ממזרח צדק יקראהו לרגלו), which the rabbis read of Abraham. כליל, 'complete', from two measures, and צדיק, 'righteous', may point to the measure of the righteous one (Proverbs 10:25, וצדיק יסוד עולם); a guess. The two אבל, 'but', are as printed.",
  {"p": True, "nmw": ["נתה"]}),
 # 17 (Haa)
-("האא מורה כי י״ג מדות כולל אותם במדה אחת וכח אחד לכתר, תקרא גמורים:",
- "הָאָא מוֹרֶה כִּי שְׁלֹשׁ־עֶשְׂרֵה מִדּוֹת כּוֹלֵל אוֹתָם בְּמִדָּה אַחַת וְכֹחַ אֶחָד לַכֶּתֶר תִּקְרָא גְּמוּרִים",
- "Haa more ki shelosh-esre middot kolel otam be-midda achat ve-khoach echad la-keter, tikra gemurim:",
- "Haa indicates that thirteen measures, [he] includes them in one measure and one power for the crown; you shall call [them] complete.",
- "Haa shows that the thirteen measures are gathered into one measure and one power for the Crown; call them 'the complete ones'.",
- "האא (Haa), the twenty-sixth name, inside the line in large type. י״ג = 13: the thirteen measures of mercy (Exodus 34:6-7; Rosh Hashanah 17b). כתר, 'crown', is perhaps the Crown of the kabbalists, the highest of the ten sefirot; a guess. The first letter of תקרא (the start of p. 63 line 13) is the ה/ת look-alike of this font; read 'you shall call', though הקרא is possible, and the sense may want ונקרא, 'and they are called'. גמורים is printed with the ג/נ look-alike (נמורים); read by sense.",
+("האא מורה כי י״ג מדות כולל אותם במדה אחת וכח אחד לכתר, הנקרא גמורים:",
+ "הָאָא מוֹרֶה כִּי שְׁלֹשׁ־עֶשְׂרֵה מִדּוֹת כּוֹלֵל אוֹתָם בְּמִדָּה אַחַת וְכֹחַ אֶחָד לַכֶּתֶר הַנִּקְרָא גְּמוּרִים",
+ "Haa more ki shelosh-esre middot kolel otam be-midda achat ve-khoach echad la-keter, ha-nikra gemurim:",
+ "Haa indicates that thirteen measures, [he] includes them in one measure and one power for the crown, which is called complete.",
+ "Haa shows that the thirteen measures are gathered into one measure and one power for the Crown, which is called 'complete'.",
+ "האא (Haa), the twenty-sixth name, inside the line in large type. י״ג = 13: the thirteen measures of mercy (Exodus 34:6-7; Rosh Hashanah 17b). כתר, 'crown', is perhaps the Crown of the kabbalists, the highest of the ten sefirot; a guess. גמורים is printed with the ג/נ look-alike (נמורים); read by sense.",
  {"p": True, "nmw": ["האא"]}),
 # 18 (Yarat)
 ("ירת מורה ביחודו של שם שהו קיים לעד:",

@@ -19,12 +19,12 @@ U = [
  "Isaiah 6:3; Deuteronomy 4:39.",
  {"p": True}),
 # 2
-("לומר שאין כמוהו בעליונים ותחתנים ובאויר אמצעי:",
+("לומר שאין כמוהו בעליונים ותחתונים ובאויר אמצעי:",
  "לוֹמַר שֶׁאֵין כָּמוֹהוּ בָּעֶלְיוֹנִים וְתַחְתּוֹנִים וּבָאֲוִיר אֶמְצָעִי",
  "Lomar she-ein kamohu ba-elyonim ve-tachtonim u-va-avir emtsa'i.",
  "To say that there is none like him among the upper ones and lower ones and in the middle air.",
  "That is, there is none like him above, below, or in the air between.",
- "ותחתנים is ותחתונים, 'and lower ones', spelled without vav.",
+ "",
  {}),
 # 3
 ("וכנגרי שלשה יחודין שאנו אומרים שמע ישראל ה׳ אלהינו ה׳ אחד: בברכת קידם איזהו מקימן, ובק״ש בבקר, וכן בערב:",
@@ -35,7 +35,7 @@ U = [
  "Deuteronomy 6:4. 'Eizehu mekoman' (Mishnah Zevachim 5) is read early in the morning service, after a first recital of the Shema. The print has וכנגרי, קידם and מקימן, read וכנגד, קודם and מקומן (lookalike letters). ק״ש is the abbreviation of קריאת שמע, the Shema.",
  {}),
 # 4
-("מי פעל ועשה קורא הדורות מראש, א׳; אני ה׳ ראשון ואני אחרון, ב׳; כה אמר ה׳ מלך ישראל וגואלו ה׳ צבאות אני ראשון ואני אחרון ומבלעדי אין אלהים, ג׳:",
+("מי פעל עשה קורא הדורות מראש, א׳; אני ה׳ ראשון ואני אחרון, ב׳; כה אמר ה׳ מלך ישראל וגואלו ה׳ צבאות אני ראשון ואני אחרון ומבלעדי אין אלהים, ג׳:",
  "מִי פָעַל וְעָשָׂה קֹרֵא הַדֹּרוֹת מֵרֹאשׁ אַחַת אֲנִי אֲדֹנָי רִאשׁוֹן וַאֲנִי אַחֲרוֹן שְׁתַּיִם כֹּה אָמַר אֲדֹנָי מֶלֶךְ יִשְׂרָאֵל וְגֹאֲלוֹ אֲדֹנָי צְבָאוֹת אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן וּמִבַּלְעָדַי אֵין אֱלֹהִים שָׁלֹשׁ",
  "Mi fa'al ve-asa kore ha-dorot me-rosh, achat; ani Adonay rishon va-ani acharon, shtayim; ko amar Adonay melekh Yisra'el ve-go'alo Adonay tseva'ot ani rishon va-ani acharon u-mi-bal'adai ein Elohim, shalosh.",
  "'Who has acted and done, calling the generations from the beginning?' one; 'I the LORD am first and I am last', two; 'Thus says the LORD, King of Israel and his redeemer, the LORD of hosts: I am first and I am last, and besides me there is no God', three.",

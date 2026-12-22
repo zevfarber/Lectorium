@@ -1,5 +1,7 @@
 # raziel-248: scan p. 48 lines 22-24 (fol. 24b). Isaiah 40:9 and 52:7: Jerusalem brings the news to the other cities of Judah that he is coming; the one who brings good news on the mountains is the King Messiah, and Zion, on a high mountain, tells the cities of Judah: here is the King in his glory.
-EMEND = []
+EMEND = [
+    (2, "גבורה", "גבוה"),
+]
 U = [
 # 1
 ("ואף זה כתוב בישעיה: אמרו לערי יהודה הנה אלהיכם; כך מבשרת ירושלים, כלומר ירושלם למקומות אחרים שיבא.",
@@ -15,6 +17,6 @@ U = [
  "Le-khakh pasuk echad omer: ma na'vu al he-harim raglei mevasser, perresh ha-melekh ha-mashiach; katuv acher omer: al har gavoha ali lakh mevasseret Tsiyyon, perresh Tsiyyon ha-mevasseret imru le-arei Yehuda hinne ha-melekh bi-khvodo hu.",
  "Therefore one verse says: 'how lovely on the mountains are the feet of a bringer of good news', he explained: the King Messiah; another verse says: 'go up on a high mountain, bringer of good news to Zion', he explained: Zion the bringer of news, 'say to the cities of Judah', here is the King in his glory.",
  "So one verse says, 'How lovely on the mountains are the feet of the one who brings good news' (Isa 52:7): that is the King Messiah. Another says, 'Climb a high mountain, Zion, herald of good news' (Isa 40:9): Zion is the herald, who says to the cities of Judah, 'Here is the King in his glory.'",
- "The print has התה for הנה, 'here is'; we read it silently as הנה.",
+ "The print has התה for הנה, 'here is'; we read it silently as הנה. The print has גבורה for גבוה.",
  {}),
 ]

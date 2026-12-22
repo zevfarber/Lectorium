@@ -2,28 +2,32 @@
 """Scan tools for Sefer Raziel (run from this folder).
 
   python3 page.py next                      -> the next part to do (first in parts.json not published; raziel-intro last)
-  python3 page.py tiles <scanpage> [outdir]  -> renders the page at 500 dpi and cuts it into overlapping tiles,
+  python3 page.py tiles <scanpage> [outdir]  -> fetches the page image and cuts it into overlapping tiles,
                                                right half (R) and left half (L), ~5 lines each, to read one by one
-  python3 page.py zoom <scanpage> x0 y0 x1 y1 [out.png]  -> a crop of the 500-dpi render (for doubtful letters)
+  python3 page.py zoom <scanpage> x0 y0 x1 y1 [out.png]  -> a crop of the page image (for doubtful letters)
   python3 page.py fig <scanpage> x0 y0 x1 y1 <part-num> <name.png> [width]
-                                            -> crops a drawing/seal/amulet from the 500-dpi render into
-                                               ../../../img/raziel-<num>/<name>, 1-bit, scaled to width (default 800);
+                                            -> crops a drawing/seal/amulet from the page image into
+                                               ../../../img/raziel-<num>/<name>, 16 greys, scaled to width (default 800);
                                                prints the {f,w,h} for the unit's "fig"
-Needs pdftoppm (poppler) and Pillow.
+The images are Penn Libraries' scan of the 1701 printing (source/penn-pages.json). Needs Pillow.
 """
-import json, os, subprocess, sys
+import json, os, sys, urllib.request
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF = os.path.join(HERE, "source", "hb44550-raziel-amsterdam-1701.pdf")
+PAGES = json.load(open(os.path.join(HERE, "source", "penn-pages.json"), encoding="utf-8"))
 TMP = "/tmp/raziel-pages"
 
 
 def render(p):
+    """Scan page p (p. 1 = title page), full size."""
     os.makedirs(TMP, exist_ok=True)
-    out = os.path.join(TMP, "p%02d" % p)
-    if not os.path.exists(out + ".png"):
-        subprocess.run(["pdftoppm", "-r", "500", "-f", str(p), "-l", str(p), "-png", "-singlefile", PDF, out], check=True)
-    return Image.open(out + ".png")
+    out = os.path.join(TMP, "p%02d.jpg" % p)
+    if not os.path.exists(out):
+        url = "https://iiif-images.library.upenn.edu/iiif/3/%s/full/max/0/default.jpg" % PAGES["images"][p + PAGES["firstScanPage"]]
+        with urllib.request.urlopen(url, timeout=120) as r, open(out + ".part", "wb") as f:
+            f.write(r.read())
+        os.replace(out + ".part", out)
+    return Image.open(out)
 
 
 cmd = sys.argv[1]
@@ -56,7 +60,8 @@ elif cmd == "fig":
     im = render(p).convert("L").crop(box)
     if im.size[0] > width:
         im = im.resize((width, round(im.size[1] * width / im.size[0])), Image.LANCZOS)
-    im = im.point(lambda v: 255 if v > 140 else 0).convert("1")
+    # paper to white, ink to black, 16 greys
+    im = im.point(lambda v: max(0, min(255, round((v - 65) * 255 / 125)))).convert("P", palette=Image.ADAPTIVE, colors=16)
     d = os.path.join(HERE, "..", "..", "..", "img", "raziel-" + num); os.makedirs(d, exist_ok=True)
     im.save(os.path.join(d, name), optimize=True)
     print(json.dumps({"f": name, "w": im.size[0], "h": im.size[1]}))

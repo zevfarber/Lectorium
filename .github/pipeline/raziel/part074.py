@@ -7,7 +7,9 @@
 # read in v, noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "עשרה", "עשה"),
+]
 
 U = [
 # 1
@@ -27,11 +29,11 @@ U = [
  "Proverbs 3:19 goes on: 'he established the heavens by understanding (tevuna)'. 'One who understands a thing from within a thing' is the Talmud's definition of understanding (Hagigah 14a).",
  {}),
 # 3
-("וכתהומות שיש להם רעת להוציא שני טיפין כנגד כל טפה וטפה, אמר דעת בתהומות, וספר גדלו, והכל עשה לכבודו:",
+("ובתהומות שיש להם דעת להוציא שני טיפין כנגד כל טפה וטפה, אמר דעת בתהומות, וספר גדלו, והכל עשה לכבודו:",
  "וּבַתְּהוֹמוֹת שֶׁיֵּשׁ לָהֶם דַּעַת לְהוֹצִיא שְׁנֵי טִיפִּין כְּנֶגֶד כָּל טִפָּה וְטִפָּה אָמַר דַּעַת בַּתְּהוֹמוֹת וְסִפֵּר גָּדְלוֹ וְהַכֹּל עָשָׂה לִכְבוֹדוֹ",
  "U-va-tehomot she-yesh lahem da'at le-hotsi shnei tippin keneged kol tippa ve-tippa, amar da'at ba-tehomot, ve-sipper godlo, ve-ha-kol asa li-khvodo.",
  "And in the deeps, which have knowledge to bring out two drops against each and every drop, he said 'knowledge' of the deeps; and he told his greatness, and all he made for his glory.",
  "And of the deeps, which know to send up two drops for every single drop that falls, it says 'knowledge'. So he told of his greatness; and all things he made for his glory.",
- "Proverbs 3:20: 'by his knowledge the deeps were split open'. The deep rises to meet every drop of rain: Talmud Ta'anit 25b. 'All he made for his glory': compare Avot 6:11. The print has וכתהומות and רעת; they are read ובתהומות and דעת (ב/כ and ד/ר look alike).",
+ "Proverbs 3:20: 'by his knowledge the deeps were split open'. The deep rises to meet every drop of rain: Talmud Ta'anit 25b. 'All he made for his glory': compare Avot 6:11. The print has עשרה for עשה.",
  {}),
 ]

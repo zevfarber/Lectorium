@@ -35,11 +35,11 @@ U = [
  "The sums check: 100 + 200 + 300 + 400 = 1000, so 1500; the five final letters add 3500, making 5000; alef read as elef, 'a thousand', makes 6000. ס׳ in the print is read ם׳, final mem (the two look alike in this type).",
  {}),
 # 4
-("וזהו בראשית ברא אלהים, ר״ת בכא, ובבא בא״ת ב״ש ששה: יש כמה רמוזים, ששת אלפים קיימי עלמא:",
- "וְזֶהוּ בְּרֵאשִׁית בָּרָא אֱלֹהִים רָאשֵׁי־תֵבוֹת בֵּית־בֵּית־אָלֶף וּבֵית־בֵּית־אָלֶף בְּאַת בַּשׁ שֵׁשֶׁת יֵשׁ כַּמָּה רְמוּזִים שֵׁשֶׁת אֲלָפִים קַיְמֵי עָלְמָא",
+("וזהו בראשית ברא אלהים, ר״ת בבא, ובבא בא״ת ב״ש ששת: יש כמה רמוזים, ששת אלפים קיימי עלמא:",
+ "וְזֶהוּ בְּרֵאשִׁית בָּרָא אֱלֹהִים רָאשֵׁי־תֵבוֹת בֵּי״ת־בֵּי״ת־אָלֶ״ף וּבֵית־בֵּית־אָלֶף בְּאַת בַּשׁ שֵׁשֶׁת יֵשׁ כַּמָּה רְמוּזִים שֵׁשֶׁת אֲלָפִים קַיְמֵי עָלְמָא",
  "Ve-zehu Bereshit bara Elohim, rashei-tevot bet-bet-alef, u-vet-bet-alef be-at bash sheshet: yesh kamma remuzim, sheshet alafim kaymei alma.",
  "And this is 'In the beginning God created': the initials bet-bet-alef, and bet-bet-alef in at-bash is sheshet, 'six': there are several hints, six thousand the world stands.",
  "This is hinted in 'In the beginning God created': its initials are bet, bet, alef, and in the at-bash cipher bet, bet, alef become shin, shin, tav, sheshet, 'six'. There are several such hints that the world stands for six thousand years.",
- "Genesis 1:1. In at-bash the alphabet is folded on itself (alef = tav, bet = shin), so בבא becomes ששת. 'The world lasts six thousand years': Talmud Sanhedrin 97a. קיימי עלמא is Aramaic, 'the world stands'. The print has בכא and ששה; they are read בבא and ששת (ב/כ and ה/ת look alike). ר״ת is the abbreviation of ראשי תבות, 'initials'.",
+ "Genesis 1:1. 'The world lasts six thousand years': Talmud Sanhedrin 97a. קיימי עלמא is Aramaic, 'the world stands'. ר״ת is the abbreviation of ראשי תבות, 'initials'.",
  {}),
 ]

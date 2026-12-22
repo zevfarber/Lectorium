@@ -18,7 +18,7 @@ U = [
  "The Wagon (agalah) is the Great Bear, which circles the north. We translate the distances as printed; we have not been able to check them.",
  {}),
 # 3
-("עגלה לצפון ועקר׳ לדרום, וזורחת עגול כלפי דרום ושוקעת עגול כלפי צפון, ובצפון עגלה חוזרת ומשרת את התלי.",
+("עגלה לצפון ועקר׳ לדרום, וזורחת עגול כלפי דרום ושיקעות עגול כלפי צפון, ובצפון עגלה חוזרת ומשרת את התלי.",
  "עֲגָלָה לַצָּפוֹן וְעַקְרָב לַדָּרוֹם וְזוֹרַחַת עָגֹל כְּלַפֵּי דָּרוֹם וְשׁוֹקַעַת עָגֹל כְּלַפֵּי צָפוֹן וּבַצָּפוֹן עֲגָלָה חוֹזֶרֶת וּמְשָׁרֶתֶת אֶת הַתְּלִי",
  "Agala la-tsafon ve-Akrav la-darom, ve-zorachat agol kelappei darom ve-shokaat agol kelappei tsafon, u-va-tsafon agala chozeret u-meshar'tet et ha-Teli.",
  "The Wagon to the north and the Scorpion to the south; and it rises in a circle toward the south and sets in a circle toward the north, and in the north the Wagon turns and serves the Teli.",
@@ -34,11 +34,11 @@ U = [
  "The print has בגלגל רלי; we read כגלגל דלי, 'like the wheel of a bucket' (ב for כ, ר for ד): the bucket-wheel that lifts water.",
  {"nmw": ["והתלי"]}),
 # 5
-("והמזלות כסרטן, ותלי כמלך, ועגלה כמנהיג, וכולן ברוח, שעומד כרוח שמים שפרה חוללה ידו נחש בריח, זה התלי.",
- "וְהַמַּזָּלוֹת כְּסַרְטָן וּתְלִי כְּמֶלֶךְ וַעֲגָלָה כְּמַנְהִיג וְכֻלָּן בָּרוּחַ שֶׁעוֹמֵד בְּרוּחוֹ שָׁמַיִם שִׁפְרָה חֹלְלָה יָדוֹ נָחָשׁ בָּרִיחַ זֶה הַתְּלִי",
- "Ve-ha-mazzalot ke-Sartan, u-Teli ke-melekh, va-Agala ke-manhig, ve-khullan ba-ruach, she-omed be-rucho shamayim shifra cholela yado nachash bariach, ze ha-Teli.",
- "And the signs are like the Crab, and the Teli like a king, and the Wagon like a leader, and all of them [stand] by the wind, which stands: 'By His wind the heavens are fair; His hand pierced the bar-serpent'; this is the Teli.",
+("והמזלות כסרטן, ותלי כמלך, ועגלה כמנהיג, וכולן ברוח, שעומד ברוח שמים שפרה חוללה ידו נחש בריח, זה התלי.",
+ "וְהַמַּזָּלוֹת כְּסַרְטָן וּתְלִי כְּמֶלֶךְ וַעֲגָלָה כְּמַנְהִיג וְכֻלָּן בָּרוּחַ שֶׁעוֹמֵד בְּרוּחַ שָׁמַיִם שִׁפְרָה חֹלְלָה יָדוֹ נָחָשׁ בָּרִיחַ זֶה הַתְּלִי",
+ "Ve-ha-mazzalot ke-Sartan, u-Teli ke-melekh, va-Agala ke-manhig, ve-khullan ba-ruach, she-omed be-ruach shamayim shifra cholela yado nachash bariach, ze ha-Teli.",
+ "And the signs are like the Crab, and the Teli like a king, and the Wagon like a leader, and all of them [stand] by the wind, which stands: 'By wind the heavens are fair; His hand pierced the bar-serpent'; this is the Teli.",
  "The signs are like the Crab, the Teli like a king and the Wagon like a captain, and all of them are held up by the wind, as Scripture says: 'By His breath the heavens are made bright; His hand pierced the straight serpent', that is, the Teli.",
- "Job 26:13. Compare Sefer Yetsirah, 'the Teli in the world is like a king on his throne'. We cannot tell what 'the signs are like the Crab' means and translate it as printed. The print has כרוח; we read the verse's ברוחו.",
+ "Job 26:13. Compare Sefer Yetsirah, 'the Teli in the world is like a king on his throne'. We cannot tell what 'the signs are like the Crab' means and translate it as printed. The verse (Job 26:13) has ברוחו, 'by His wind'.",
  {"nmw": ["ותלי", "התלי"]}),
 ]

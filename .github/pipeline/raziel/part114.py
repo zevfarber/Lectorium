@@ -6,16 +6,18 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (1, "ליוצדם", "ליוצרם"),
+]
 
 U = [
 # 1
-("על מעלה י״א עומדי׳ י״ו שרים בגדולה, ולהם מתנות, משרתי׳ במרום על פיהם, והם אש, מעלין פאר ומעופפין ונותנין הלל ליוצרם:",
- "עַל מַעֲלָה אַחַת־עֶשְׂרֵה עוֹמְדִים שִׁשָּׁה־עָשָׂר שָׂרִים בִּגְדֻלָּה וְלָהֶם מַתָּנוֹת מְשָׁרְתִים בַּמָּרוֹם עַל פִּיהֶם וְהֵם אֵשׁ מַעֲלִין פְּאֵר וּמְעוֹפְפִין וְנוֹתְנִין הַלֵּל לְיוֹצְרָם",
- "Al ma'ala achat-esre omdim shisha-asar sarim bi-gdulla, ve-lahem mattanot, meshartim ba-marom al pihem, ve-hem esh, ma'alin pe'er u-me'ofefin ve-notenin hallel le-yotsram.",
- "On the eleventh step stand sixteen princes in greatness, and gifts are theirs; they serve on high by their word; and they are fire; they raise up splendour and fly and give praise to their Maker.",
- "On the eleventh step stand sixteen princes in greatness. Gifts are theirs, and they serve on high at their own word. They are fire: they offer up splendour, and fly, and give praise to their Maker.",
- "י״א = 11 and י״ו = 16. The first letter of משרתי׳ is smudged. The verbs ending in ין are the Aramaic-style plural, common in this book.",
+("על מעלה י״א עומדי׳ י״ו שרים בגדולה, ולהם מחנות, משרתי׳ במרום על פיהם, והם אש, מעלין פאר ומעופפין ונותנין הלל ליוצרם:",
+ "עַל מַעֲלָה אַחַת־עֶשְׂרֵה עוֹמְדִים שִׁשָּׁה־עָשָׂר שָׂרִים בִּגְדֻלָּה וְלָהֶם מַחֲנוֹת מְשָׁרְתִים בַּמָּרוֹם עַל פִּיהֶם וְהֵם אֵשׁ מַעֲלִין פְּאֵר וּמְעוֹפְפִין וְנוֹתְנִין הַלֵּל לְיוֹצְרָם",
+ "Al ma'ala achat-esre omdim shisha-asar sarim bi-gdulla, ve-lahem machanot, meshartim ba-marom al pihem, ve-hem esh, ma'alin pe'er u-me'ofefin ve-notenin hallel le-yotsram.",
+ "On the eleventh step stand sixteen princes in greatness, and camps are theirs, serving on high by their word; and they are fire; they raise up splendour and fly and give praise to their Maker.",
+ "On the eleventh step stand sixteen princes in greatness. They have camps that serve on high at their word. They are fire: they offer up splendour, and fly, and give praise to their Maker.",
+ "י״א = 11 and י״ו = 16. The first letter of משרתי׳ is smudged. The verbs ending in ין are the Aramaic-style plural, common in this book. The print has ליוצדם for ליוצרם.",
  {"p": True}),
 # 2
 ("על מעלה י״ב עומדים ך׳ שרי׳, מקיפין צדק, וקרני הוד בראשיהן, מלאים תבונה, מוכנים להללו, עומדים מחצה ומחצה:",
@@ -26,11 +28,11 @@ U = [
  "י״ב = 12. ך׳ = 20, the number written with the final form of kaf. 'Horns' of light recall Moses' shining face (Exodus 34:29, קרן עור פניו). שרי׳ is shortened for שרים.",
  {"p": True}),
 # 3
-("חציים משוררים וחציים עונים אחריהם, מרפא רבורם חובש, וכל אשר יזכרו תהיה רפואה.",
+("חציים משוררים וחציים עונים אחריהם, מרפא דבורם חובש, וכל אשר יזכרו תהיה רפואה.",
  "חֶצְיָם מְשׁוֹרְרִים וְחֶצְיָם עוֹנִים אַחֲרֵיהֶם מַרְפֵּא דִּבּוּרָם חוֹבֵשׁ וְכָל אֲשֶׁר יַזְכִּירוּ תִּהְיֶה רְפוּאָה",
  "Chetsyam meshorerim ve-chetsyam onim achareihem; marpe dibburam chovesh, ve-khol asher yazkiru tihye refu'a.",
  "half of them sing, and half of them answer after them; their speech (is) healing, binding up; and all whom they mention, there will be healing.",
  "half of them sing and half answer after them. Their speech heals and binds up wounds, and whoever they name is healed.",
- "רבורם is read דבורם, 'their speech' (ר and ד look alike in this type). The print has no stop after רפואה; the next words begin a new matter.",
+ "The print has no stop after רפואה; the next words begin a new matter.",
  {}),
 ]

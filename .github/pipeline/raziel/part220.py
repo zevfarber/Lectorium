@@ -1,5 +1,7 @@
 # raziel-220: scan p. 45 lines 3-14 (fol. 23a). The beams of heaven: the firmament juts out in beams, and the spaces between them are the upper chambers that hold the waters (Ps 104:3); the beams are of one piece with heaven, like the offsets and copings of Solomon's Temple walls (1 Kings 6:6; 7:9).
-EMEND = []
+EMEND = [
+    (4, "ברחך", "כרחך"),
+]
 U = [
 # 1
 ("ומן הרקיע עצמו למעלה היה מוצא כחו קורות שהן בולטין,",
@@ -31,7 +33,7 @@ U = [
  "Ve-al korchakha atta tsarikh lomar she-ha-korot min ha-shamayim atsmo u-mechubbarim;",
  "And against your will you must say that the beams are from the heavens themselves and joined;",
  "You are bound to say that the beams are part of heaven itself and joined to it;",
- "",
+ "The print has ברחך for כרחך.",
  {}),
 # 5
 ("שאם כך שם קורות על השמים, הלא כתיב וימינו טפחה שמים.",
@@ -82,9 +84,9 @@ U = [
  "",
  {}),
 # 11
-("לכן כתיב: היציע התחתונה חמש באמה רחבה, והתיכונה שש באמה, והשלישית שבע באמה רחבה.",
- "לָכֵן כְּתִיב הַיָּצִיעַ הַתַּחְתֹּנָה חָמֵשׁ בָּאַמָּה רָחְבָּהּ וְהַתִּיכֹנָה שֵׁשׁ בָּאַמָּה וְהַשְּׁלִישִׁית שֶׁבַע בָּאַמָּה רָחְבָּהּ",
- "Lakhen ketiv: ha-yatsia ha-tachtona chamesh ba-amma rochbah, ve-ha-tikhona shesh ba-amma, ve-ha-shelishit sheva ba-amma rochbah.",
+("לכך כתיב: היציע התחתונה חמש באמה רחבה, והתיכונה שש באמה, והשלישית שבע באמה רחבה.",
+ "לְכָךְ כְּתִיב הַיָּצִיעַ הַתַּחְתֹּנָה חָמֵשׁ בָּאַמָּה רָחְבָּהּ וְהַתִּיכֹנָה שֵׁשׁ בָּאַמָּה וְהַשְּׁלִישִׁית שֶׁבַע בָּאַמָּה רָחְבָּהּ",
+ "Lekhakh ketiv: ha-yatsia ha-tachtona chamesh ba-amma rochbah, ve-ha-tikhona shesh ba-amma, ve-ha-shelishit sheva ba-amma rochbah.",
  "Therefore it is written: the lowest storey, five by the cubit its breadth, and the middle six by the cubit, and the third seven by the cubit its breadth.",
  "That is why it is written: 'the lowest storey was five cubits wide, the middle one six cubits, and the third seven cubits wide'.",
  "1 Kings 6:6.",

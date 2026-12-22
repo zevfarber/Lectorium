@@ -2,20 +2,20 @@
 EMEND = []
 U = [
 # 1
-("רע כי באותו היום יהיה גשם: ואם יזרח השמש מתוך עננים ובזריחתו חם כלבת אש, יהיה חורף וסתיו.",
+("דע כי באותו היום יהיה גשם: ואם יזרח השמש מתוך עננים ובזריחתו חם כלבת אש, יהיה חורף וסתיו.",
  "דַּע כִּי בְּאוֹתוֹ הַיּוֹם יִהְיֶה גֶּשֶׁם וְאִם יִזְרַח הַשֶּׁמֶשׁ מִתּוֹךְ עֲנָנִים וּבִזְרִיחָתוֹ חַם כְּלַבַּת אֵשׁ יִהְיֶה חֹרֶף וּסְתָיו",
  "Da ki be-oto ha-yom yihye geshem: ve-im yizrach ha-shemesh mi-tokh ananim u-vi-zricháto cham ke-labbat esh, yihye choref u-setav.",
  "Know that on that day there will be rain: and if the sun rises out of clouds and in its rising is hot like a flame of fire, there will be winter and rainy season.",
  "Know when a day will bring rain. If the sun rises out of clouds and is hot as a flame as it rises, winter and the rainy season will follow.",
- "'A flame of fire' (labbat esh) is Exodus 3:2. The print has רע for דע, 'know' (ר for ד).",
+ "'A flame of fire' (labbat esh) is Exodus 3:2.",
  {"p": True}),
 # 2
-("וכזרוח השמש יהיה אדמדם וירתת, יגיד על רוח.",
+("וכזרוח השמש יהיה אדמדם וירתח, יגיד על רוח.",
  "וְכִזְרֹחַ הַשֶּׁמֶשׁ יִהְיֶה אֲדַמְדָּם וְיִרְתַּח יַגִּיד עַל רוּחַ",
  "U-khi-zroach ha-shemesh yihye adamdam ve-yirtach, yaggid al ruach.",
  "And when the sun rises, if it is reddish and seethes, it tells of wind.",
  "If the rising sun is reddish and seems to boil, it foretells wind.",
- "The print has וירתת, with ח printed like ת; read silently as 'seethes'.",
+ "",
  {}),
 # 3
 ("אם בבקר יראה השמש גדול ורב, יהיה חורף וסתיו.",

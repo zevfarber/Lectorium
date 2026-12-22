@@ -19,7 +19,7 @@ U = [
  "Three of the year's four seasons, about nine months. The letter groups ב״ר נט״ט are unclear and are read letter by letter. Ecclesiastes 11:5, 'the bones in the full womb'.",
  {"p": True}),
 # 2
-("לה׳ חדשי׳ תש״י רבוא ור״ם חלקי׳, מתחרף לשעה; זהו צור ילדתך תש״י:",
+("לה׳ חדשי׳ תש״י רבוא ור״מ חלקי׳, מתחרף לשעה; זהו צור ילדתך תש״י:",
  "לַחֲמִשָּׁה חֳדָשִׁים שְׁבַע־מֵאוֹת־וְעֶשֶׂר רִבּוֹא וּמָאתַיִם־וְאַרְבָּעִים חֲלָקִים מִתְחַלֵּק לְשָׁעָה זֶהוּ צוּר יֹלַדְתְּךָ תֶּשִׁי",
  "La-chamisha chodashim sh'va-me'ot-ve-eser ribbo u-matayim-ve-arba'im chalakim, mitchallek le-sha'a; zehu tsur yoladtekha teshi.",
  "For five months, seven hundred and ten myriads and two hundred and forty parts, divided into the hour; that is 'the Rock that bore you, you forgot (teshi)'.",

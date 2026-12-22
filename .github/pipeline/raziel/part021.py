@@ -11,15 +11,15 @@ EMEND = []
 
 U = [
 # 1
-("(הגה: האש והאויר והמים והעפר נבראו כלם יחד בתחילת יצירתו;",
- "הַגָּהָה הָאֵשׁ וְהָאֲוִיר וְהַמַּיִם וְהֶעָפָר נִבְרְאוּ כֻּלָּם יַחַד בִּתְחִלַּת יְצִירָתוֹ",
- "(Hagaha: ha-esh ve-ha-avir ve-ha-mayim ve-he-afar nivre'u kulam yachad bi-tchilat yetsirato;",
+("(הגה: האש והאויר והמים ועפר נבראו כלם יחד בתחילת יצירתו;",
+ "הַגָּהָה הָאֵשׁ וְהָאֲוִיר וְהַמַּיִם וְעָפָר נִבְרְאוּ כֻּלָּם יַחַד בִּתְחִלַּת יְצִירָתוֹ",
+ "(Hagaha: ha-esh ve-ha-avir ve-ha-mayim ve-afar nivre'u kulam yachad bi-tchilat yetsirato;",
  "(Gloss: The fire and the air and the water and the earth were all created together at the beginning of his forming;",
  "(A gloss: fire, air, water and earth were all created together when man was first formed;",
  "The bracketed passage is marked הגה, short for הגהה, 'gloss', an added note set into the text. The four elements are traced in man's body, as in the medieval medicine of the time.",
  {"p": True}),
 # 2
-("יגדל בשרו ועצמו ועורו וגידו ועורקיו וקרומיו וכל שהיה ממנו הכל בבת אחת, לא זה בפני עצמו ולא זה בפני עצמו, כי אם הכל ביחד וטבע אחד;",
+("יגדל בשרו ועצמו ועורו וגידו וערקיו וקרומיו וכל שהיה ממנו הכל בבת אחת, לא זה בפני עצמו ולא זה בפני עצמו, כי אם הכל ביחד וטבע אחד;",
  "יִגְדַּל בְּשָׂרוֹ וְעַצְמוֹ וְעוֹרוֹ וְגִידוֹ וְעוֹרְקָיו וְקְרוּמָיו וְכָל שֶׁהָיָה מִמֶּנּוּ הַכֹּל בְּבַת אַחַת לֹא זֶה בִּפְנֵי עַצְמוֹ וְלֹא זֶה בִּפְנֵי עַצְמוֹ כִּי אִם הַכֹּל בְּיַחַד וְטֶבַע אֶחָד",
  "Yigdal besaro ve-atsmo ve-oro ve-gido ve-orkav u-krumav ve-khol she-haya mimenu ha-kol be-vat achat, lo ze bifnei atsmo ve-lo ze bifnei atsmo, ki im ha-kol be-yachad ve-teva echad;",
  "his flesh grows, and his bone and his skin and his sinew and his veins and his membranes and all that was of him, everything at once, not this by itself and not that by itself, but everything together and one nature;",
@@ -50,10 +50,10 @@ U = [
  "הרטיבת is printed so, for הרטיבות, 'the moisture'. Hot and wet is the old physics of air; fire was hot and dry, water cold and wet, earth cold and dry.",
  {}),
 # 6
-("והו וידעת היום והשבות אל לבבך מי הוא פעל את כל אלה; אלהים הוא פעל, אשר אין דומה לו; הוא פעל והוא ברא כל ומלא כל:",
- "וְהוּא וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ מִי הוּא פָּעַל אֶת כָּל אֵלֶּה אֱלֹהִים הוּא פָּעַל אֲשֶׁר אֵין דּוֹמֶה לוֹ הוּא פָּעַל וְהוּא בָרָא כֹּל וּמָלֵא כֹּל",
- "Ve-hu: ve-yadata ha-yom va-hashevota el levavekha mi hu pa'al et kol ele; Elohim hu pa'al, asher ein dome lo; hu pa'al ve-hu vara kol u-male kol.",
- "And it: 'and you shall know this day and return to your heart' who it is that made all these; God, he made, to whom there is none like; he made and he created all and fills all.",
+("זהו וידעת היום והשבות אל לבבך מי הוא פעל את כל אלה; אלהים הוא פעל, אשר אין דומה לו; הוא פעל והוא ברא כל ומלא כל:",
+ "זֶהוּ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ מִי הוּא פָּעַל אֶת כָּל אֵלֶּה אֱלֹהִים הוּא פָּעַל אֲשֶׁר אֵין דּוֹמֶה לוֹ הוּא פָּעַל וְהוּא בָרָא כֹּל וּמָלֵא כֹּל",
+ "Zehu: ve-yadata ha-yom va-hashevota el levavekha mi hu pa'al et kol ele; Elohim hu pa'al, asher ein dome lo; hu pa'al ve-hu vara kol u-male kol.",
+ "This is it: 'and you shall know this day and return to your heart' who it is that made all these; God, he made, to whom there is none like; he made and he created all and fills all.",
  "'Know this day, and lay it to your heart': who made all these things? God made them, and there is none like him; he made, he created everything, and he fills everything.",
  "Deuteronomy 4:39. והו is printed so at the end of a line, perhaps for והוא ('and it [says]'); it is read so.",
  {"p": True}),

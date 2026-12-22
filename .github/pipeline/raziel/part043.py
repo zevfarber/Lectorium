@@ -26,12 +26,12 @@ U = [
  "The first words are terse and unclear; translated literally.",
  {}),
 # 3
-("עלה בו בזורח ושקיעה, כוכב מזה ומזה לזה, ומזה לזה על זה, כולו שוקע זה;",
+("עלה בו בזרזה ושקיעה, כוכב מזה ומזה לזה, ומזה לזה על זה, כולו שוקע זה;",
  "עָלָה בּוֹ בִּזְרִיחָה וּשְׁקִיעָה כּוֹכָב מִזֶּה וּמִזֶּה לָזֶה וּמִזֶּה לָזֶה עַל זֶה כֻּלּוֹ שׁוֹקֵעַ זֶה",
  "Ala bo bi-zricha u-shki'a, kokhav mi-ze u-mi-ze la-ze, u-mi-ze la-ze al ze, kullo shoke'a ze.",
  "It went up in it in rising and setting, a star from this one and from this one to that, and from this one to that over this one; this one sets entirely.",
  "Each sign rises and sets in its turn, star after star passing from one to the next, until the whole of one sign has set.",
- "בזורח is printed so, read as בזריחה, 'in rising'. The sentence is compressed and the idiomatic line gives its sense.",
+ "בזרזה is printed so, read as בזריחה, 'in rising'. The sentence is compressed and the idiomatic line gives its sense.",
  {}),
 # 4
 ("זהו סדר עלייתן: טלה ומאזנים, בזמן שטלה עומד במזרח מאזנים שוקע במערב;",
@@ -56,9 +56,9 @@ U = [
  "So too the Ox and the Scorpion, the Twins and the Bow, the Crab and the Kid, the Lion and the Bucket, the Maiden and the Fish.",
  None, {}),
 # 7
-("וכולן יוצאין במספר ונכנסין במספר; כיצד? עולין מן מזרח במספר ושוקעין במערב במספר, ואין אחד מהם משנה את סידורין, ואין נכנס בתחומו של חבירו:",
- "וְכֻלָּן יוֹצְאִין בְּמִסְפָּר וְנִכְנָסִין בְּמִסְפָּר כֵּיצַד עוֹלִין מִן מִזְרָח בְּמִסְפָּר וְשׁוֹקְעִין בְּמַעֲרָב בְּמִסְפָּר וְאֵין אֶחָד מֵהֶם מְשַׁנֶּה אֶת סִידּוּרָן וְאֵין נִכְנָס בִּתְחוּמוֹ שֶׁל חֲבֵרוֹ",
- "Ve-khullan yots'in be-mispar ve-nikhnasin be-mispar; keitsad? olin min mizrach be-mispar ve-shok'in be-ma'arav be-mispar, ve-ein echad mehem meshanne et siduran, ve-ein nikhnas bi-tchumo shel chavero.",
+("וכולן יוצאין במספר ונכנסין במספר; כיצד? עולין מן מזרח במספר ושוקעין במערב במספר, ואין אחד מהם משנה את סידורין, ואין נכנס בתחומא של חבירו:",
+ "וְכֻלָּן יוֹצְאִין בְּמִסְפָּר וְנִכְנָסִין בְּמִסְפָּר כֵּיצַד עוֹלִין מִן מִזְרָח בְּמִסְפָּר וְשׁוֹקְעִין בְּמַעֲרָב בְּמִסְפָּר וְאֵין אֶחָד מֵהֶם מְשַׁנֶּה אֶת סִידּוּרָן וְאֵין נִכְנָס בִּתְחוּמָא שֶׁל חֲבֵרוֹ",
+ "Ve-khullan yots'in be-mispar ve-nikhnasin be-mispar; keitsad? olin min mizrach be-mispar ve-shok'in be-ma'arav be-mispar, ve-ein echad mehem meshanne et siduran, ve-ein nikhnas bi-tchuma shel chavero.",
  "And all of them go out by number and come in by number; how? they rise from the east by number and set in the west by number, and none of them changes their order, and none enters the boundary of its fellow.",
  "All of them go out and come in by number: they rise in the east and set in the west in counted order, none of them changes its place in the order, and none crosses into another's bounds.",
  "Isaiah 40:26, 'who brings out their host by number'.",

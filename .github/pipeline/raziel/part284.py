@@ -2,11 +2,11 @@
 EMEND = []
 U = [
 # 1
-("ההו: מורה בארבע יסודות אשר תחת היו״ד מכח הת״ת; ועזאב״ה: מכח ארבעה יסודו׳; וחבורו מורה כפרת אהרן, המתקרב על יד ה׳ אחרונה בתפארת; וציורו ה׳ כחות המורים בדבר ובכל הבניין.",
- "הַהוֹ מוֹרֶה בְּאַרְבַּע יְסוֹדוֹת אֲשֶׁר תַּחַת הַיּוֹד מִכֹּחַ הַתִּפְאֶרֶת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא מִכֹּחַ אַרְבָּעָה יְסוֹדוֹת וְחִבּוּרוֹ מוֹרֶה כַּפָּרַת אַהֲרֹן הַמִּתְקָרֵב עַל יַד הֵא אַחֲרוֹנָה בְּתִפְאֶרֶת וְצִיּוּרוֹ חֲמִשָּׁה כֹּחוֹת הַמּוֹרִים בַּדָּבָר וּבְכָל הַבִּנְיָן",
- "Haho: moreh be-arba yesodot asher tachat ha-yod mi-koach ha-Tif'eret; ve-al-ze-amar-barukh-hu: mi-koach arba'a yesodot; ve-chibburo moreh kapparat Aharon, ha-mitkarev al yad he acharona be-Tif'eret; ve-tsiyyuro chamisha kochot ha-morim ba-davar u-ve-khol ha-binyan.",
- "Haho: it points to the four elements that are under the yod, from the power of Tiferet; and of this he said, blessed be he: from the power of four elements; and its joining points to the atonement of Aaron, who draws near by way of the last he in Tiferet; and its form is five powers that point to the matter and to the whole building.",
- "Haho points to the four elements beneath the yod, from the power of Tiferet. Of this it is said, blessed be he: from the power of the four elements. Its make-up points to Aaron's atonement, drawing near through the last he within Tiferet; its form is five powers that point to this and to the whole structure.",
+("ההו: מורה בארבע יסודות אשר תחת היו״ד מכח הת״ת; ועזאב״ה: מכח ארבעה יסודו׳; וחבורו מורה במדת אהרן, המתקרב על יד ה׳ אחרונה בתפארת; וציורו ה׳ כחות המורים בדבר ובכל הבניין.",
+ "הַהוֹ מוֹרֶה בְּאַרְבַּע יְסוֹדוֹת אֲשֶׁר תַּחַת הַיּוֹד מִכֹּחַ הַתִּפְאֶרֶת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא מִכֹּחַ אַרְבָּעָה יְסוֹדוֹת וְחִבּוּרוֹ מוֹרֶה בְּמִדַּת אַהֲרֹן הַמִּתְקָרֵב עַל יַד הֵא אַחֲרוֹנָה בְּתִפְאֶרֶת וְצִיּוּרוֹ חֲמִשָּׁה כֹּחוֹת הַמּוֹרִים בַּדָּבָר וּבְכָל הַבִּנְיָן",
+ "Haho: moreh be-arba yesodot asher tachat ha-yod mi-koach ha-Tif'eret; ve-al-ze-amar-barukh-hu: mi-koach arba'a yesodot; ve-chibburo moreh be-midat Aharon, ha-mitkarev al yad he acharona be-Tif'eret; ve-tsiyyuro chamisha kochot ha-morim ba-davar u-ve-khol ha-binyan.",
+ "Haho: it points to the four elements that are under the yod, from the power of Tiferet; and of this he said, blessed be he: from the power of four elements; and its joining points by the attribute of Aaron, who draws near by way of the last he in Tiferet; and its form is five powers that point to the matter and to the whole building.",
+ "Haho points to the four elements beneath the yod, from the power of Tiferet. Of this it is said, blessed be he: from the power of the four elements. Its make-up points by the attribute of Aaron, who draws near through the last he within Tiferet; its form is five powers that point to this and to the whole structure.",
  "Aaron's atonement is the high priest's rite on the Day of Atonement (Leviticus 16). The last he is the second he of the divine name, Malkhut.",
  {"p": True, "nmw": ["ההו"]}),
 # 2

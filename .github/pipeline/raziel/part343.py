@@ -74,12 +74,12 @@ U = [
  "",
  {}),
 # 8
-("ועל המים חלד: אדם ובהמה וחית השדה ועף השמים ודגי הים, ותורה ומעשים טובים ויראת שמים,",
+("ועל המים חלד: אדם ובהמה וחית השדה ועוף השמים ודגי הים, ותורה ומעשים טובים ויראת שמים,",
  "וְעַל הַמַּיִם חֶלֶד אָדָם וּבְהֵמָה וְחַיַּת הַשָּׂדֶה וְעוֹף הַשָּׁמַיִם וּדְגֵי הַיָּם וְתוֹרָה וּמַעֲשִׂים טוֹבִים וְיִרְאַת שָׁמַיִם",
  "ve-al ha-mayim Cheled: adam u-vehema ve-chayyat ha-sade ve-of ha-shamayim u-dgei ha-yam, ve-Tora u-ma'asim tovim ve-yir'at shamayim,",
  "and upon the water, Heled: man and beast and [the] beast[s] of the field and [the] bird[s] of the sky and [the] fish of the sea, and Torah and good deeds and fear of Heaven,",
  "and upon the water is Heled, with man and beast, the wild animals, the birds of the sky and the fish of the sea, and the Torah, good deeds and the fear of Heaven,",
- "Heled, the seventh and highest earth, is the one we live on (raziel-065). The creatures echo Genesis 1:26-28 and Psalm 8:8-9; Torah, good deeds and the fear of Heaven are named only for this earth, as in raziel-065. The print has ורני, a misprint for ודגי, 'and the fish of', corrected here. It also has ארם, read אדם by sense (ר for ד), and spells ועף without the ו of עוף; it is voiced וְעוֹף.",
+ "Heled, the seventh and highest earth, is the one we live on (raziel-065). The creatures echo Genesis 1:26-28 and Psalm 8:8-9; Torah, good deeds and the fear of Heaven are named only for this earth, as in raziel-065. The print has ורני, a misprint for ודגי, 'and the fish of', corrected here.",
  {}),
 # 9
 ("שנ׳ האזינו כל יושבי חלד.",

@@ -1,5 +1,8 @@
 # raziel-238: scan p. 47 lines 21-25 (fol. 24a). Job 38 orders earth, water, heavens, with no wind: the foundation first, then the sea shut in around it, then the laws of the heavens joined to the sea; wind is left out because it cannot be seen.
-EMEND = []
+EMEND = [
+    (1, "קדמי", "קדמה"),
+    (2, "הייתי", "היית"),
+]
 U = [
 # 1
 ("ובאיוב: ארץ, מים, שמים, ולא רוח; לפי שהזכיר יסוד, קדמה הארץ שהיא יסוד, ואח״כ הים שהיה סביב לה, ואח״כ שמים שמחובר בים.",
@@ -7,15 +10,15 @@ U = [
  "U-ve-Iyyov: arets, mayim, shamayim, ve-lo ruach; lefi she-hizkir yesod, kadma ha-arets she-hi yesod, ve-achar-kakh ha-yam she-haya saviv lah, ve-achar-kakh shamayim she-mechubbar ba-yam.",
  "And in Job: earth, water, heavens, and not wind; because he mentioned foundation, the earth came first, which is foundation, and afterwards the sea which was round about it, and afterwards heavens, which is joined to the sea.",
  "In yet another place in Job the order is earth, water, heavens, with no wind. Because it speaks of founding, the earth, which is the foundation, comes first; then the sea that surrounds it; then the heavens, which are joined to the sea.",
- "The passage is God's answer from the storm, Job 38.",
+ "The passage is God's answer from the storm, Job 38. The print has קדמי for קדמה.",
  {"p": True}),
 # 2
-("איפה היית ביסדי ארץ, ומי ירה אבן פנתו; מה יש סביב לה? הים: ויסר האש בדלתים; יש לשם אחוז׳ כנפות הארץ; ואחר כך הידעת חקות שמים, שקשור בים.",
- "אֵיפֹה הָיִיתָ בְּיָסְדִי אֶרֶץ וּמִי יָרָה אֶבֶן פִּנָּתוֹ מַה יֵּשׁ סָבִיב לָהּ הַיָּם וַיָּסֶךְ הָאֵשׁ בִּדְלָתַיִם יֵשׁ לְשָׁם לֶאֱחֹז כַּנְפוֹת הָאָרֶץ וְאַחַר כָּךְ הֲיָדַעְתָּ חֻקּוֹת שָׁמַיִם שֶׁקָּשׁוּר בַּיָּם",
- "Eifo hayita be-yasdi arets, u-mi yara even pinnatah; ma yesh saviv lah? Ha-yam: va-yasekh ha-esh bi-delatayim; yesh le-sham le-echoz kanfot ha-arets; ve-achar kakh ha-yadata chukkot shamayim, she-kashur ba-yam.",
- "'Where were you when I founded earth', and 'who laid its corner-stone'; what is round about it? The sea: 'and he shut in' the fire(?) 'with doors'; there is thither 'to take hold of the corners of the earth'; and afterwards 'do you know the laws of heavens', which is bound to the sea.",
- "'Where were you when I laid the foundations of the earth? Who laid its cornerstone?' (Job 38:4, 6). What surrounds it? The sea: 'he shut in the sea with doors' (38:8), and then 'to take hold of the corners of the earth' (38:13). After that, 'Do you know the laws of the heavens?' (38:33), for heaven is bound to the sea.",
- "We cannot read ויסר האש with confidence; Job 38:8 has ויסך בדלתים ים, 'he shut in the sea with doors'. The print has פנתו for the verse's פנתה, and יש לשם is unclear to us; אחוז׳ is short for לאחוז, 'to take hold'.",
+("אפה היית ביוסדי ארץ, ומי ירה אבן פנתו; מה יש סביב לה? הים: ויסר האש בדלתים; יש לשם אחוזים כנפות הארץ; ואחר כך הידעת חקות שמים, שקשור בים.",
+ "אֵיפֹה הָיִיתָ בְּיָסְדִי אֶרֶץ וּמִי יָרָה אֶבֶן פִּנָּתוֹ מַה יֵּשׁ סָבִיב לָהּ הַיָּם וַיָּסֶךְ הָאֵשׁ בִּדְלָתַיִם יֵשׁ לְשָׁם אֲחוּזִים כַּנְפוֹת הָאָרֶץ וְאַחַר כָּךְ הֲיָדַעְתָּ חֻקּוֹת שָׁמַיִם שֶׁקָּשׁוּר בַּיָּם",
+ "Eifo hayita be-yasdi arets, u-mi yara even pinnatah; ma yesh saviv lah? Ha-yam: va-yasekh ha-esh bi-delatayim; yesh le-sham achuzim kanfot ha-arets; ve-achar kakh ha-yadata chukkot shamayim, she-kashur ba-yam.",
+ "'Where were you when I founded earth', and 'who laid its corner-stone'; what is round about it? The sea: 'and he shut in' the fire(?) 'with doors'; there are thither held 'the corners of the earth'; and afterwards 'do you know the laws of heavens', which is bound to the sea.",
+ "'Where were you when I laid the foundations of the earth? Who laid its cornerstone?' (Job 38:4, 6). What surrounds it? The sea: 'he shut in the sea with doors' (38:8), and there the corners of the earth are held (compare 38:13). After that, 'Do you know the laws of the heavens?' (38:33), for heaven is bound to the sea.",
+ "We cannot read ויסר האש with confidence; Job 38:8 has ויסך בדלתים ים, 'he shut in the sea with doors'. The print has פנתו for the verse's פנתה, and יש לשם is unclear to us. The print has הייתי for היית.",
  {}),
 # 3
 ("ולפי שהזכי׳ מוסדי ארץ ומים, לומ׳ שרקע הארץ ואח״כ ברא שמי׳, ולא הזכיר רוח, שאין ניכר לעין.",

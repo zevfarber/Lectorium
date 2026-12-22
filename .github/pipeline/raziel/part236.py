@@ -1,5 +1,7 @@
 # raziel-236: scan p. 47 lines 16-19 (fol. 24a). Job 26 orders earth, water, heavens, wind: the earth hung over nothing and spread on the waters, the circle drawn on the waters, the pillars of heaven on Okeanos, heaven made fair by his wind; read from below upward.
-EMEND = []
+EMEND = [
+    (1, "תילה", "תולה"),
+]
 U = [
 # 1
 ("ובאיוב: ארץ, מים, שמים, רוח. תולה ארץ על בלימה, וכתיב לרוקע הארץ על המים; לכך אמר אחריו חק חוג על פני המים.",
@@ -7,7 +9,7 @@ U = [
  "U-ve-Iyyov: arets, mayim, shamayim, ruach. Tole arets al belima, u-khetiv le-roka ha-arets al ha-mayim; le-khakh amar acharav chok chug al penei ha-mayim.",
  "And in Job: earth, water, heavens, wind. 'Hanging earth on nothing', and it is written 'to him who spreads the earth on the waters'; therefore he said after it 'he drew a circle on the face of the waters'.",
  "In Job the order is earth, water, heavens, wind. 'He hangs the earth over nothing' (Job 26:7), and it is written 'who spread the earth on the waters' (Ps 136:6); so Job goes on, 'he drew a circle on the face of the waters' (26:10).",
- "",
+ "The print has תילה for תולה.",
  {"p": True}),
 # 2
 ("עמדי שמים על אוקייאנוס; לכך סמך עמודי שמים ירופפו. ואח״כ ברוחו שמים שפרה.",

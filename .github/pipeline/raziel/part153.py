@@ -2,20 +2,20 @@
 EMEND = []
 U = [
 # 1
-("ובאמצע כחוון בין צ״א חלונות שבקרן דרומי לכן צ״א שבקרן צפוני יש חלון א׳ באמצע, ושמה חלון נוגה.",
- "וּבָאֶמְצַע כִּוּוּן בֵּין תִּשְׁעִים-וְאֶחָד חַלּוֹנוֹת שֶׁבַּקֶּרֶן דְּרוֹמִי לְבֵין תִּשְׁעִים-וְאֶחָד שֶׁבַּקֶּרֶן צְפוֹנִי יֵשׁ חַלּוֹן אֶחָד בָּאֶמְצַע וּשְׁמָהּ חַלּוֹן נֹגַהּ",
- "U-va-emtsa kivvun bein tish'im-ve-echad chalonot she-ba-keren deromi le-vein tish'im-ve-echad she-ba-keren tsefoni yesh chalon echad ba-emtsa, u-shemah chalon Nogah.",
- "And in the middle, exactly between ninety-one windows that are in the southern corner and ninety-one that are in the northern corner, there is one window in the middle, and its name is the window Nogah.",
+("ובאמצע בתווך בין צ״א חלונות שבקרן דרומי לכן צ״א שבקרן צפוני יש חלון א׳ באמצע, ושמה חלון נוגה.",
+ "וּבָאֶמְצַע בַּתָּוֶךְ בֵּין תִּשְׁעִים-וְאֶחָד חַלּוֹנוֹת שֶׁבַּקֶּרֶן דְּרוֹמִי לְבֵין תִּשְׁעִים-וְאֶחָד שֶׁבַּקֶּרֶן צְפוֹנִי יֵשׁ חַלּוֹן אֶחָד בָּאֶמְצַע וּשְׁמָהּ חַלּוֹן נֹגַהּ",
+ "U-va-emtsa ba-tavekh bein tish'im-ve-echad chalonot she-ba-keren deromi le-vein tish'im-ve-echad she-ba-keren tsefoni yesh chalon echad ba-emtsa, u-shemah chalon Nogah.",
+ "And in the middle, in the midst between ninety-one windows that are in the southern corner and ninety-one that are in the northern corner, there is one window in the middle, and its name is the window Nogah.",
  "Right in the middle, between the ninety-one windows of the southern corner and the ninety-one of the northern, there is a single window called the Window of Brightness.",
- "We read the print's כחוון as כיוון, 'exactly', and its לכן as לבין, 'and between'; we cannot read either with confidence. Nogah means 'brightness'. 91 + 1 + 91 = 183 windows on the east, as in Pirkei de-Rabbi Eliezer 6, which gives the sun 366 windows, 183 east and 183 west.",
+ "We read the print's לכן as לבין, 'and between'. Nogah means 'brightness'. 91 + 1 + 91 = 183 windows on the east, as in Pirkei de-Rabbi Eliezer 6, which gives the sun 366 windows, 183 east and 183 west.",
  {"p": True, "nmw": ["נוגה"]}),
 # 2
-("ובצד חלון זאת מצד צפוני שלה יש חלון שבקרן, ושמה תעלומה, וכה האור יוצא, שנאמ׳: ותעלומה יוציא אור.",
+("ובצד חלון זאת מצד צפוני שלה יש חלון שבקרן, ושמה תעלומה, ובה האור יוצא, שנאמ׳: ותעלומה יוציא אור.",
  "וּבְצַד חַלּוֹן זֹאת מִצַּד צְפוֹנִי שֶׁלָּהּ יֵשׁ חַלּוֹן שֶׁבַּקֶּרֶן וּשְׁמָהּ תַּעֲלוּמָה וּבָהּ הָאוֹר יוֹצֵא שֶׁנֶּאֱמַר וְתַעֲלֻמָה יוֹצִיא אוֹר",
  "U-ve-tsad chalon zot mi-tsad tsefoni shelah yesh chalon she-ba-keren, u-shemah Ta'aluma, u-vah ha-or yotse, she-ne'emar: ve-ta'aluma yotsi or.",
  "And beside this window, on its northern side, there is a window that is in the corner, and its name is Ta'alumah, and through it the light goes out, as it is said: 'and the hidden thing He brings out to light'.",
  "Beside this window, on its north side, is a corner window called the Hidden One, and the light comes out through it, as Scripture says: 'What is hidden He brings out into the light'.",
- "Job 28:11, 'and the hidden thing (ta'alumah) He brings out to light'. The print has וכה; we read ובה, 'and through it'.",
+ "Job 28:11, 'and the hidden thing (ta'alumah) He brings out to light'.",
  {"nmw": ["תעלומה"]}),
 # 3
 ("והיא בקרן מזרחי דרומי של תקופת טבת נקרא שמה בלגה.",

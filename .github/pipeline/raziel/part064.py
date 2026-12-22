@@ -7,7 +7,9 @@
 # read in v, noted. Angel names are read from worn type; their vowels are guesses. Numbers in v as words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (5, "באלו", "כאלו"),
+]
 
 U = [
 # 1
@@ -48,6 +50,6 @@ U = [
  "Ve-al Tevel atid ha-Kadosh-barukh-hu lishpot, she-ne'emar yishpot tevel be-tsedek, vi-ychayye otan benei adam, u-min he-afar she-hayu osin atsman ke-illu shokhnim be-afar, vi-ychallek lahem sakhar tov, u-manchilam afillu be-khis'o, she-ne'emar mekim me-afar dal ve-khisse khavod yanchilem.",
  "And on Tevel the Holy One, blessed be he, is going to judge, as it is said: 'he will judge the world in righteousness'; and he will revive those human beings, from the dust, who used to make themselves as though dwelling in the dust; and he will give them a good reward, and give them inheritance even in his throne, as it is said: 'he raises the poor from the dust ... and makes them inherit a throne of glory'.",
  "On Tevel the Holy One, blessed be he, will one day sit in judgement, as it is said, 'He will judge the world with righteousness.' He will raise from the dust those who made themselves lowly as if they lived in the dust, give them a good reward and grant them a share even in his own throne, as it is said: 'He raises the poor from the dust, and gives them a throne of glory to inherit.'",
- "Psalm 9:9 and 1 Samuel 2:8. שכנים is read שוכנים, 'dwelling'.",
+ "Psalm 9:9 and 1 Samuel 2:8. שכנים is read שוכנים, 'dwelling'. The print has באלו for כאלו.",
  {}),
 ]

@@ -26,11 +26,11 @@ U = [
  "The Teli was identified with the lunar nodes, the 'head' and 'tail' of the dragon, which move backward through the signs, against the order of the planets.",
  {}),
 # 4
-("והם ארוכ׳ בו המזלו׳, ששה מצד דרום וששה מצר צפון.",
- "וְהֵם עֲרוּכִים בּוֹ הַמַּזָּלוֹת שִׁשָּׁה מִצַּד דָּרוֹם וְשִׁשָּׁה מִצַּד צָפוֹן",
- "Ve-hem arukhim bo ha-mazzalot, shishah mi-tsad darom ve-shishah mi-tsad tsafon.",
- "And they are arranged in it, the signs, six on the south side and six on the north side.",
- "The signs are ranged along it, six on the south side and six on the north.",
- "ארוכ׳ is read ערוכים, 'arranged' (spelled with א for ע and ק for כ; the same spelling, ארוקים, comes again two lines below). The print has מצר the second time; we read מצד, 'side' (ר for ד).",
+("והם אדוקי בו המזלו׳, ששה מצד דרום וששה מצר צפון.",
+ "וְהֵם אֲדוּקִים בּוֹ הַמַּזָּלוֹת שִׁשָּׁה מִצַּד דָּרוֹם וְשִׁשָּׁה מִצַּד צָפוֹן",
+ "Ve-hem adukim bo ha-mazzalot, shishah mi-tsad darom ve-shishah mi-tsad tsafon.",
+ "And they are fastened to it, the signs, six on the south side and six on the north side.",
+ "The signs are fastened to it, six on the south side and six on the north.",
+ "The print has מצר the second time; we read מצד, 'side' (ר for ד).",
  {}),
 ]

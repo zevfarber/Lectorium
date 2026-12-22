@@ -8,7 +8,9 @@
 # ו/י look alike; such letters are read silently by sense. Letter-numbers are read as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (12, "בוערת", "נעורת"),
+]
 
 U = [
 # 1
@@ -27,10 +29,10 @@ U = [
  "For people's minds differ: one is at home in Scripture, one in the Mishnah, one in the Talmud, one in the legends, one in worldly ways, one in the secrets. That is 'giving the wind its weight': each spirit gets its measure.",
  None, {}),
 # 3
-("זכר באמ״ש, כי מ׳ הממוצע בין אלף לשין היא מתחלפת בא״ת ב״ש יו״ד, הרי אי״ש, איש;",
- "זָכָר בְּאֶמֶשׁ כִּי מֵם הַמְּמֻצָּע בֵּין אָלֶף לְשִׁין הִיא מִתְחַלֶּפֶת בְּאַת בַּשׁ יוֹד הֲרֵי אִישׁ אִישׁ",
- "Zakhar be-emesh, ki mem ha-memutsa bein alef le-shin hi mitchalefet be-at bash yod, harei ish, ish;",
- "Male with AMSh, for the mem that is in the middle between alef and shin is exchanged in atbash for yod: behold AYSh, ish, 'man';",
+("זכר באמ״ש, כי מ׳ הממוצע בין אלף לשין היא מתחלפת בא״ת ב״ש יו״ד, הרי אמש, איש;",
+ "זָכָר בְּאֶמֶשׁ כִּי מֵם הַמְּמֻצָּע בֵּין אָלֶף לְשִׁין הִיא מִתְחַלֶּפֶת בְּאַת בַּשׁ יוֹד הֲרֵי אמ״ש אִישׁ",
+ "Zakhar be-emesh, ki mem ha-memutsa bein alef le-shin hi mitchalefet be-at bash yod, harei emesh, ish;",
+ "Male with AMSh, for the mem that is in the middle between alef and shin is exchanged in atbash for yod: behold, AMSh [becomes] ish, 'man';",
  "The male is alef-mem-shin, for the mem between alef and shin turns into yod in the atbash cipher, and you have ish, 'man';",
  "In atbash the alphabet is folded (alef for tav, bet for shin...), and mem and yod change places.",
  {"p": True}),
@@ -99,10 +101,10 @@ U = [
  "Ve-yadu'a, im yitchamemu mayim bi-khli zekhukhit nekiya, ve-yutnu ba-chama bi-tkufat Tamuz bi-mdinot she-aviram cham, yukhal le-hadlik ne'oret heimenu;",
  "And it is known: if water is warmed in a clean glass vessel and placed in the sun in the season of Tammuz in lands whose air is hot, one can light tow from it;",
  "And it is well known that if water in a clear glass vessel is set in the sun at midsummer in a hot country, it can light a wick;",
- "The water-filled glass acts as a burning lens. נעורת, 'tow', is printed like בוערת; המינו is printed so, for הימנו, 'from it'.",
+ "The water-filled glass acts as a burning lens. המינו is printed so, for הימנו, 'from it'. The print has בוערת for נעורת.",
  {}),
 # 13
-("וכן מאש אבנים: אם יחמם מים בקומקמוס וירתח בו ימים רבים, ימצא בתחתית הכלי כמו חתיכות אבן; וזהו סברת הדעת:",
+("וכן מאש אבנים: אם יחמם מים בקומקמוס וירתח בו ימים רבים, ימצא בתחתית הכלי כמו חתיכות אבן; זהו סברת הדעת:",
  "וְכֵן מֵאֵשׁ אֲבָנִים אִם יְחַמֵּם מַיִם בְּקוּמְקְמוֹס וְיִרְתַּח בּוֹ יָמִים רַבִּים יִמְצָא בְּתַחְתִּית הַכְּלִי כְּמוֹ חֲתִיכוֹת אֶבֶן וְזֶהוּ סְבָרַת הַדַּעַת",
  "Ve-khen me-esh avanim: im yechamem mayim be-kumkemos ve-yirtach bo yamim rabim, yimtsa be-tachtit ha-kli kemo chatikhot even; ve-zehu svarat ha-da'at.",
  "And so from fire, stones: if one heats water in a kettle and it boils in it many days, he will find at the bottom of the vessel something like pieces of stone; and this is reasoning of the mind.",

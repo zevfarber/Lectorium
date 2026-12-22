@@ -1,5 +1,7 @@
 # raziel-266: scan p. 50 lines 20-29 (fol. 25b). The night that holds all, lighting from the light and darkening from the fire, separating the outer camp of Egypt from the pure powers; the waters gathered, Michael and Gabriel at right and left; Moses' hand, the seven streams (Isa. 11:15); all these powers come from Binah; the 72 spirits in three parts of 24 and ten parts of seven.
-EMEND = []
+EMEND = [
+    (6, "בכקומם", "במקומם"),
+]
 U = [
 # 1
 ("והלילה הכלולה מכולם להאיר מן האור ולהחשיך מן האש, ובזה יבדל מחנה מצרים החיצונית מכחות הטהורות הדבוקות בה, ויאיר האצילות הלילה להאיר להם כמותם.",
@@ -18,13 +20,13 @@ U = [
  "'One did not come near the other' is Exodus 14:20; 'let the waters be gathered' and 'he called the dry land earth' are Genesis 1:9-10; 'one called to the other' is Isaiah 6:3, where the angels give each other leave to sing (as in the Kedushah prayer). The print's ואז וקרא has an extra ו.",
  {"nmw": ["מיכ״אל","וגברי״אל"]}),
 # 3
-("וגם מקור המים, והנה כי טוב, כל״ת, וי״ט משה, ציורו הנתעלה בנצחו, אשר הכם לז׳ נחלים שברוח הקדומה, וכח קדוש הנעלם בכל הוי״ת והוי״ת.",
- "וְגַם מְקוֹר הַמַּיִם וְהִנֵּה כִּי טוֹב כַּף-לָמֶד-תָּו וַיֵּט מֹשֶׁה צִיּוּרוֹ הַנִּתְעַלֶּה בְּנִצְחוֹ אֲשֶׁר הִכָּם לְשִׁבְעָה נְחָלִים שֶׁבָּרוּחַ הַקְּדוּמָה וְכֹחַ קָדוֹשׁ הַנֶּעְלָם בְּכָל הֲוָיַת וַהֲוָיַת",
- "Ve-gam mekor ha-mayim, ve-hinne ki tov, kaf-lamed-tav, va-yet Moshe, tsiyyuro ha-nit'alle be-nitscho, asher hikkam le-shiv'a nechalim she-ba-ruach ha-keduma, ve-khoach kadosh ha-ne'lam be-khol havayat va-havayat.",
- "And also the source of the waters, and behold, that it is good, kaf-lamed-tav, and Moses stretched out, his exalted form in his Netsah, which struck them into seven streams that are in the east wind, and the holy hidden power in every being and being.",
- "So too the source of the waters, 'and behold, it was good', kaf-lamed-tav, 'and Moses stretched out (his hand)': his form, exalted in his Netsah, which struck the sea into seven streams by the east wind; and the holy power hidden in each and every being.",
- "A chain of hints, hard to follow. 'That it was good' is Genesis 1:10; 'and Moses stretched out' is Exodus 14:21 (וי״ט, marked as a key word); 'struck into seven streams' echoes Isaiah 11:15. We cannot read כל״ת with confidence (it is marked as an abbreviation or a number, 450), so v gives its letter names. We take הוי״ת והוי״ת as 'every being'. The print's הגתעלה is הנתעלה (ג and נ look alike).",
- {"nmw": ["כל״ת"]}),
+("וגם מקור המים, והנה כי טוב, כל״ח, וי״ט משה, ציורו הנתעלה בנצחו, אשר הכם לז׳ נחלים שברוח הקדומה, וכח קדוש הנעלם בכל הוי״ה והוי״ה.",
+ "וְגַם מְקוֹר הַמַּיִם וְהִנֵּה כִּי טוֹב כַּף-לָמֶד-חֵית וַיֵּט מֹשֶׁה צִיּוּרוֹ הַנִּתְעַלֶּה בְּנִצְחוֹ אֲשֶׁר הִכָּם לְשִׁבְעָה נְחָלִים שֶׁבָּרוּחַ הַקְּדוּמָה וְכֹחַ קָדוֹשׁ הַנֶּעְלָם בְּכָל הֲוָיָה וַהֲוָיָה",
+ "Ve-gam mekor ha-mayim, ve-hinne ki tov, kaf-lamed-chet, va-yet Moshe, tsiyyuro ha-nit'alle be-nitscho, asher hikkam le-shiv'a nechalim she-ba-ruach ha-keduma, ve-khoach kadosh ha-ne'lam be-khol Havaya va-havaya.",
+ "And also the source of the waters, and behold, that it is good, kaf-lamed-chet, and Moses stretched out, his exalted form in his Netsah, which struck them into seven streams that are in the east wind, and the holy hidden power in every being and being.",
+ "So too the source of the waters, 'and behold, it was good', kaf-lamed-chet, 'and Moses stretched out (his hand)': his form, exalted in his Netsah, which struck the sea into seven streams by the east wind; and the holy power hidden in each and every being.",
+ "A chain of hints, hard to follow. 'That it was good' is Genesis 1:10; 'and Moses stretched out' is Exodus 14:21 (וי״ט, marked as a key word); 'struck into seven streams' echoes Isaiah 11:15. We cannot read כל״ת with confidence (it is marked as an abbreviation or a number, 450), so v gives its letter names. The print's הגתעלה is הנתעלה (ג and נ look alike).",
+ {"nmw": ["כל״ח"]}),
 # 4
 ("וכל אלו הם סודות פליאות נוראות, כחות עליונות שיוצאים כולם מכח הבינה שהוציאם לאור הנתיבות.",
  "וְכָל אֵלּוּ הֵם סוֹדוֹת פְּלִיאוֹת נוֹרָאוֹת כֹּחוֹת עֶלְיוֹנוֹת שֶׁיּוֹצְאִים כֻּלָּם מִכֹּחַ הַבִּינָה שֶׁהוֹצִיאָם לְאוֹר הַנְּתִיבוֹת",
@@ -47,6 +49,6 @@ U = [
  "Hem shiv'im-u-shtayim ruchot nora'ot elyonot, chalukot u-shelosha chalakim le-esrim-ve-arba'a esrim-ve-arba'a shemot, ve-khol chelek koach bifnei atsmah; ve-od hem chalukim la-asara chalakim, shiv'a be-khol chelek, kol echad koach nisgav bifnei atsmo, u-mi-kol chelek pe'ullot nora'ot va-chazakot mi-koach chibbur shemot, tsiyyuram ve-chocham ha-meforashim bi-mkomam la-mevin.",
  "They are seventy-two awesome upper spirits, divided, and three parts of twenty-four, twenty-four names, and each part a power by itself; and further they are divided into ten parts, seven in each part, each one a lofty power by itself; and from each part come awesome and strong works by the power of joining names, their form and their power that are spelled out in their place, for one who understands.",
  "They are seventy-two awesome, exalted spirits, divided into three parts of twenty-four names each, each part a power of its own. They are also divided into ten parts of seven, each one a lofty power of its own; and each part works awesome, mighty deeds through the power of joining names, whose forms and powers are set out in their place for one who understands.",
- "ע״ב = seventy-two; כ״ד = twenty-four; ז׳ = seven. As before, three times twenty-four is seventy-two, but ten times seven is seventy; the count is kept as printed. חלוקות ושלשה may be a misprint for חלוקות לשלשה, 'divided into three'.",
+ "ע״ב = seventy-two; כ״ד = twenty-four; ז׳ = seven. As before, three times twenty-four is seventy-two, but ten times seven is seventy; the count is kept as printed. חלוקות ושלשה may be a misprint for חלוקות לשלשה, 'divided into three'. The print has בכקומם for במקומם.",
  {}),
 ]

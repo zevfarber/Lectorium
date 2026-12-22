@@ -37,11 +37,11 @@ U = [
  "Job 10:22. The tablets six handbreadths long: Talmud Bava Batra 14a.",
  {}),
 # 4
-("הלות ששה טפחים על ששה רצועות, יהא אורך כל אחד ששה, ובחרבה טפח תעשה כל רצועת לששה חלקי׳, הרי ל״ו טפחים טפח על טפח, ועכיין ג׳ טפחים, ג׳ פעמים ל״ו הם ק״ח, כמניין גיהנם, שנצולו ממנו:",
- "הַלּוּחוֹת שִׁשָּׁה טְפָחִים עַל שִׁשָּׁה רְצוּעוֹת יְהֵא אֹרֶךְ כָּל אֶחָד שִׁשָּׁה וּבְרָחְבָּהּ טֶפַח תַּעֲשֶׂה כָּל רְצוּעָה לְשִׁשָּׁה חֲלָקִים הֲרֵי שְׁלֹשִׁים־וְשִׁשָּׁה טְפָחִים טֶפַח עַל טֶפַח וְעָבְיָן שְׁלֹשָׁה טְפָחִים שָׁלֹשׁ פְּעָמִים שְׁלֹשִׁים־וְשִׁשָּׁה הֵם מֵאָה־וּשְׁמוֹנָה כְּמִנְיַן גֵּיהִנֹּם שֶׁנִּצּוֹלוּ מִמֶּנּוּ",
- "Ha-luchot shisha tefachim al shisha retsu'ot, yehe orekh kol echad shisha, u-ve-rochbah tefach ta'ase kol retsu'a le-shisha chalakim, harei shloshim-ve-shisha tefachim tefach al tefach, ve-ovyan shlosha tefachim, shalosh pe'amim shloshim-ve-shisha hem me'a-u-shmona, ke-minyan Geihinnom, she-nitsolu mimmennu.",
- "The tablets: six handbreadths by six strips; let the length of each one be six, and in its width a handbreadth: make every strip into six parts; so thirty-six handbreadths, a handbreadth by a handbreadth; and their thickness three handbreadths: three times thirty-six are a hundred and eight, the number of Gehinnom, from which they were saved.",
+("הלוח ששה טפחים על ששה רצועות, יהא אורך כל אחד ששה, ובחרבה טפח תעשה כל רצועה לששה חלקי׳, הרי ל״ו טפחים טפח על טפח, ועכיין ג׳ טפחים, ג׳ פעמים ל״ו הם ק״ח, כמניין גיהנם, שנצולו ממנו:",
+ "הַלּוּחַ שִׁשָּׁה טְפָחִים עַל שִׁשָּׁה רְצוּעוֹת יְהֵא אֹרֶךְ כָּל אֶחָד שִׁשָּׁה וּבְרָחְבָּהּ טֶפַח תַּעֲשֶׂה כָּל רְצוּעָה לְשִׁשָּׁה חֲלָקִים הֲרֵי שְׁלֹשִׁים־וְשִׁשָּׁה טְפָחִים טֶפַח עַל טֶפַח וְעָבְיָן שְׁלֹשָׁה טְפָחִים שָׁלֹשׁ פְּעָמִים שְׁלֹשִׁים־וְשִׁשָּׁה הֵם מֵאָה־וּשְׁמוֹנָה כְּמִנְיַן גֵּיהִנֹּם שֶׁנִּצּוֹלוּ מִמֶּנּוּ",
+ "Ha-luach shisha tefachim al shisha retsu'ot, yehe orekh kol echad shisha, u-ve-rochbah tefach ta'ase kol retsu'a le-shisha chalakim, harei shloshim-ve-shisha tefachim tefach al tefach, ve-ovyan shlosha tefachim, shalosh pe'amim shloshim-ve-shisha hem me'a-u-shmona, ke-minyan Geihinnom, she-nitsolu mimmennu.",
+ "The tablet: six handbreadths by six strips; let the length of each one be six, and in its width a handbreadth: make every strip into six parts; so thirty-six handbreadths, a handbreadth by a handbreadth; and their thickness three handbreadths: three times thirty-six are a hundred and eight, the number of Gehinnom, from which they were saved.",
  "Lay out the tablets as six strips, each six handbreadths long and one wide, and cut each strip into six: that gives thirty-six squares of a handbreadth. Their thickness is three handbreadths, and three times thirty-six is a hundred and eight, the value of Gehinnom, from which they are saved.",
- "The sum checks: 6 × 6 = 36, × 3 = 108, and גיהנם = 3 + 10 + 5 + 50 + 40 = 108. הלות is read הלוחות, 'the tablets'; ובחרבה is read וברחבה, 'and in its width'; רצועת is read רצועה; ועכיין is read ועביין, 'their thickness'.",
+ "The sum checks: 6 × 6 = 36, × 3 = 108, and גיהנם = 3 + 10 + 5 + 50 + 40 = 108. ובחרבה is read וברחבה, 'and in its width'; ועכיין is read ועביין, 'their thickness'.",
  {}),
 ]

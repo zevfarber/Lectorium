@@ -7,7 +7,9 @@
 # v = the editor's vocalization, word for word with t. Lookalike letters (ב/כ, ג/נ, ד/ר) are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (6, "שכברה", "שכבתה"),
+]
 
 U = [
 # 1
@@ -53,7 +55,7 @@ U = [
  "Yesh ba-esh: chama ke-gachelet aduma, levana ke-shalhevet levana, raki'a ke-ein gachelet she-kavta.",
  "There is in fire: the sun like a red coal, the moon like a white flame, the firmament like the look of a coal that has gone out.",
  "Fire has all three: the sun is like a red-hot coal, the moon like a white flame, and the sky like a coal gone out.",
- "לבנה is both 'moon' and 'white' (feminine): a play on words.",
+ "לבנה is both 'moon' and 'white' (feminine): a play on words. The print has שכברה for שכבתה.",
  {}),
 # 7
 ("שי״ן שלשה ענפים, כי עם שי״ן נוצר אש, שיש בו שלשה: שלהבת ועשן וגחלת;",

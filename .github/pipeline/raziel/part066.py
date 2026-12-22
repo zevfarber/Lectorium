@@ -43,11 +43,11 @@ U = [
  "The Presence in the west: Bava Batra 25a. 'Every turn you make should be to the right': Talmud Yoma 15b. פנויות is read פניות, 'turnings'.",
  {}),
 # 5
-("כמו ו׳ קרימות כתיב בתורה, להוריעך שבסדרי משנה נתיעץ וברא עולמו בששת ימי בראשית:",
+("כמו ו׳ קדימות כתיב בתורה, להודיעך שבסדרי משנה נתיעץ וברא עולמו בששת ימי בראשית:",
  "כְּמוֹ שֵׁשׁ קְדִימוֹת כְּתִיב בַּתּוֹרָה לְהוֹדִיעֲךָ שֶׁבְּסִדְרֵי מִשְׁנָה נִתְיָעֵץ וּבָרָא עוֹלָמוֹ בְּשֵׁשֶׁת יְמֵי בְרֵאשִׁית",
  "Kmo shesh kedimot ketiv ba-Tora, le-hodi'akha she-be-sidrei Mishna nityaets u-vara olamo be-sheshet yemei Bereshit.",
  "As six 'firsts' are written in the Torah, to let you know that with the orders of the Mishnah he took counsel and created his world in the six days of the Beginning.",
  "This is like the six ... written in the Torah, to teach you that he took counsel with the six orders of the Mishnah and made his world in the six days of creation.",
- "The six orders of the Mishnah matched to the six days of creation. קרימות is read קדימות (ד and ר look alike), but the word is unclear here and the idiomatic version leaves a gap. להוריעך is read להודיעך, 'to let you know'.",
+ "The six orders of the Mishnah matched to the six days of creation. The word קדימות, 'firsts', is unclear here, and the idiomatic version leaves a gap.",
  {}),
 ]

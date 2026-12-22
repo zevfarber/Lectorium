@@ -3652,3 +3652,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Removed as doubtful marks (low confidence): a hairline over the ت of وعادت (P1337L06) and فظننت (P1337L14).
 - Kept as printed, for the publishing runs to consider (emend or note): P1331L04 اَبْعَدَنْهُ (ن for ت) and عفَّةٌ; P1332L15 مَنِّيَ; P1332L16 فَاِنَنَا; P1332L18 يزرو (for يزور); P1332L21 قد فعتْها (for فدفعتها; the word space is a judgement call); P1333L02 آسير; P1333L07 اُنَا; P1333L14 القرأٰت; P1334L01 وقٰلت (for وقالت); P1334L03 فٰذنت (for فاذنت); P1334L08 اقارنك (for اقاربك); P1334L10 هوا حسن (هو احسن); P1336L10 المرأه; P1336L20 الطمى; P1337L08 ومكمره.
 - Low confidence: P1331L17 ألافا (hamza or madda), P1333L01 وغائب (smeared hamza).
+
+## Night 401 (P1328L07–P1331L06, published 2026-12-22, unattended)
+- Library label: `Night 401 · Masrūr and Ibn al-Qāribī ends / The Pious Son of Hārūn al-Rashīd begins`; title/titleEn follow the tale that begins (حِكَايَةُ ابْنِ هَارُونَ الرَّشِيدِ الزَّاهِدِ / The Pious Son of Hārūn al-Rashīd). The anecdote has no heading beyond ومما يحكى, so the run named it by content; change `part` here and in stories.json if the owner prefers.
+- Emend (emend.json): P1331L04 ابعدنه→ابعدته (ن for ت, in the verse).
+- Misplaced printed shaddas kept where the print sets them, as the rule on printed prose marks requires, and explained in the notes: بُنّي (P1329L02, for bunayya), فلّما (P1330L05, for fa-lammā). The romanisation gives the right word; the machine voice may stumble on the two.
+- Doubtful, kept as printed and noted: الواجل (wajil expected); مما انت عليه (min of cause); لابيه امير المؤمنين (apposition; address possible); ارا حسن (= ar aḥsan, wrongly divided); اذّن العصر (active; passive possible); السبت الثالث (nominative with yawm); فتغسلني (form II; form I possible); تفتش after تفتقها with no 'and'; the half-line لان قربته من لثم يمناكا (terse; qurba read as an act that brings one near to God).
+- Glossary: existing entry corrected deliberately — بَلِّغْ (read "ballagh"; now balligh, as its key is pointed).
+- Nothing waits on the owner. Night 402 is next.

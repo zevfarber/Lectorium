@@ -1,0 +1,87 @@
+# The Iroquois creation story (Mohawk version) — conventions
+
+Set up 2026-12-22 at the owner's request (scoping: /mnt/project-files/claude/iroquois-creation-scoping.md in the
+project's files; thread "Scope the Iroquois creation story"). These rules hold for every part until a published part
+or the owner changes them; copy new house renderings in at the end.
+
+## The text
+- **Edition:** J. N. B. Hewitt, *Iroquoian Cosmology, First Part* (BAE 21st Annual Report, 1903), "A Mohawk
+  Version", pp. 255–339. Told by Seth Newhouse at Grand River (Six Nations), 1896–97. Hewitt (Tuscarora) wrote it
+  down. Scan: `source/raw/hewitt1903-ia_bw.pdf` (Library of Congress copy, archive.org; public domain; record in
+  `../text-sources.json`).
+- **Layout of the print:** each page has Hewitt's free English translation on top, then the Mohawk in numbered lines
+  with Hewitt's English gloss under every word. We take ONLY the Mohawk. Footnotes are Hewitt's; not reproduced
+  (the drafter may use them as meaning checks).
+- **Faithful to the print:** Hewitt's letters, marks, punctuation, capitals and paragraph indents, exactly. Clear
+  misprints follow the house rule (pipeline README rule 5b): the reader sees the corrected form and the note opens
+  "The print has X, a misprint for Y, corrected here." Hewitt's inconsistencies of marking (the same word with and
+  without a mark) are NOT misprints: keep them.
+
+## The letters
+Hewitt's alphabet (his key, p. 139–140 of the volume, PDF pages 19–20) in the characters we use. All are precomposed
+NFC; the reader treats every one as part of the word.
+- plain letters a e h i k n o r s t w y, and the digraphs dj (as in judge), tc (as ch in church), hw (as wh in what);
+- vowels and consonants with marks exactly as Hewitt prints them (ĕ, ĭ, ŭ, ä, â, ī, ñ = ng, ç = th in health …;
+  his key gives each sound); combining marks only where no precomposed letter exists;
+- **ⁿ** (U+207F, superscript n) after a vowel: the vowel is nasal (eⁿ, oⁿ). Hewitt prints it as a small raised n;
+- **ʻ** (U+02BB) for Hewitt's breath mark (a raised turned comma; "an aspiration or soft emission of breath");
+- **ʼ** (U+02BC) for his glottal stop ("a sudden closure of the glottis"; a raised comma-like mark);
+- **ˊ** (U+02CA) for his stress mark ("marks the accented syllable of every word"; a thin raised stroke after the
+  stressed vowel, like ′). Never type ' ’ ´ or ′ for any of these three: the gate refuses them.
+- Breath vs glottal stop: the two raised marks are very close in this scan. Decide by shape on a crop at --zoom 8;
+  where you cannot tell, take the reading the same word has elsewhere in the part or in published parts, and log it
+  UNSURE.
+- Line-end hyphens are joined. Hewitt's real hyphens (inside a word, not at a line end) are kept.
+
+## Establishing a part
+Two independent readers on the strongest model, from the page images only; disagreements settled on the image and
+logged (`drafts/<id>/establish-log.md`); UNSURE readings logged and mentioned in the drafter's notes. The OCR
+(`source/raw/hewitt1903-ia_djvu.txt`) is only for finding your place. `hooks.py` refuses a part without both
+readings and the log.
+
+## Units and translation
+- **Unit:** a sentence of Hewitt's punctuation; a long chain cut at its strongest pause (Mohawk words are long: aim
+  for at most about 25 words). Paragraphs follow Hewitt's indents (`p`, set by the build).
+- **`l` (literal):** structurally transparent. A Mohawk verb is a whole clause (pronoun prefix + incorporated noun +
+  verb root + aspect); the literal layer shows the pieces where it helps, hyphenated ("she-sky-lived",
+  "they-two-dwelt"), but stays readable English. Keep Mohawk's particles (ne, kaˊti, dji, ok) as "the", "so then",
+  "where", "and" etc., consistently.
+- **`i` (idiomatic):** on every unit. Plain, quietly old-fashioned storytelling English; never childish.
+- **`n` (notes):** what the reader needs to read these words: how a long verb is built (pronoun prefix, incorporated
+  noun, root, aspect suffix); the pronoun genders Hewitt marks (masculine, feminine-indefinite, "zoic" =
+  feminine/animal/thing); repeated particles ("you'll see this constantly" the first few times, then a nudge);
+  cultural background (the longhouse, clan mothers, the ohwachira = a family line through the mother, corn bread,
+  marriage by exchange of baskets). Notes admit uncertainty: Hewitt's spellings are pre-modern, his marks
+  inconsistent, and some words are not understood; say so plainly. Where a modern Mohawk spelling helps the reader
+  recognise a word (e.g. kaˊti = kati), it may be given in a note as "today spelled …", only when certain.
+- **Sole source:** the Mohawk on the page. Hewitt's interlinear glosses and free translation are public domain and
+  may be read as a meaning check on a hard passage, never copied for wording: build `l` from the Mohawk's grammar
+  and `i` from `l`. No modern translation or retelling is opened.
+- **Names** stay in Mohawk as printed (the twins, Sky Woman's names, etc.), glossed in the glossary and explained in
+  a note on first appearance. Hewitt's "man-being", "woman-being" for the Mohawk words for the beings of the sky
+  world: translate the Mohawk freshly; do not adopt his coinages as house wording unless the Mohawk itself needs
+  them (decide in part 01 and record it below).
+- **Glossary** (`iroquois-creation-glossary.json`, flat `{form: entry}`): every form, lowercased; entry = "root or
+  stem (if identifiable) — meaning of the whole form (person/gender, aspect)". Say "uncertain" where it is. 100%
+  coverage is gated.
+
+## Honesty note (part 01, in `about`)
+Part 01's `about` says plainly, in two or three sentences: this is one telling, Seth Newhouse's, written down in 1896–97
+by Hewitt in his own phonetic alphabet before Mohawk had a standard spelling; some forms and marks are uncertain and
+some words are best guesses; Haudenosaunee tellings differ from community to community. Use the word "speculative" or
+"uncertain" (the gate checks for one).
+
+## Respect
+- The story is openly told and published by Haudenosaunee teachers; it is not restricted ceremonial material.
+- **No images of the medicine faces (false-face masks), ever** (Haudenosaunee Grand Council, 1995). If the story
+  reaches the Creator's meeting with the great Face-being, translate it as written and add a short, respectful note
+  that the masks themselves are not shown or sold by request of the Haudenosaunee. No `fig` images anywhere in this work.
+- Credit Seth Newhouse as the teller in every part's source (the build does this).
+
+## Audio
+None yet. No speech synthesis exists for Mohawk. When the owner wants it, choose by the phoneme check
+(`phone_score.py`: carrier voice with IPA pins, French and German, against Gemini; higher score wins), with a
+mapping from Hewitt's letters to modern Mohawk pronunciation (the 1993 standard). The run never builds audio.
+
+## House renderings
+(added by publishing runs)

@@ -1271,6 +1271,10 @@ const WORD_CLASS = 'A-Za-zÀ-ÖØ-öø-ÿ\\u0100-\\u024F\\u0300-\\u036F\\u1E00-\
   /* Latin Extended-D: the colonial Maya letters of the Popol Vuh manuscript — ꜩ (tz), ꜫ (q'),
      ꜭ (k'), ꜯ (tz') — are letters INSIDE a word, and the rest of the block comes along with them. */
   + '\\uA720-\\uA7FF'
+  /* Spacing modifier letters (U+02B0-02FF) and superscript n (U+207F), 2026-12-22: Hewitt's Mohawk
+     (Iroquoian Cosmology, 1903) writes nasal vowels with a raised n (eⁿ), breath and glottal stops with
+     raised commas (ʻ ʽ) and the stress mark (ˊ) INSIDE the word. No published text used these before. */
+  + '\\u02B0-\\u02FF\\u207F'
   + 'Ά-ϿЀ-ӿ\\u1F00-\\u1FFF\\u1820-\\u1877\\u180B-\\u180E'
   /* Arabic: letters, tatweel and the tashkil marks, which are PART of the word — a token
      must carry its own vowels or the bare-script view would have nothing to strip.

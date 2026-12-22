@@ -21,6 +21,9 @@ WORD_CLASS = (
     # Latin Extended-D: the Popol Vuh manuscript's colonial letters ꜩ ꜫ ꜭ ꜯ are letters inside a word
     # (reader.html since 2026-10-26; copied here 2026-11-20, when the Popol Vuh went on the queue).
     '\uA720-\uA7FF'
+    # Spacing modifier letters and superscript n (2026-12-22): Hewitt's Mohawk marks nasal vowels (ⁿ), breath,
+    # glottal stop and stress (ʻ ʽ ˊ) inside the word. Mirrors reader.html.
+    '\u02B0-\u02FF\u207F'
     # Greek, Cyrillic, Greek Extended, Mongolian + its invisible shaping controls
     'Ά-ϿЀ-ӿἀ-῿ᠠ-ᡷ᠋-᠎'
     # Arabic: letters, tatweel and tashkil (part of the word); not U+0600-061F, not digits/punct.

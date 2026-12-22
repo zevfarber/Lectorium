@@ -4,11 +4,13 @@ Distilled from the project's `geez-kebra-nagast-conventions.md` (2026-07-23) and
 `kebra-nagast-ch1.json` (Chapter 1), which is the model of shape and register.
 
 ## Source and the sole-source rule
-- Text: Carl Bezold, *Kebra Nagast: Die Herrlichkeit der Könige* (Munich 1905) — public domain. The Geʿez is
-  Ran HaCohen's Unicode text of Bezold (tau.ac.il/~hacohen/KN, from Michal Jerabek's 1995 digitization),
-  archived 2026-10-12 as `source/kebra-nagast-bezold1905.json` (chapters 1–117 + the colophon, paragraphs as
-  in HaCohen). Checked: chapter 1 is character-identical to the published pilot; chapter 82 was compared
-  with Bezold's printed page by eye and agrees. Never retype the Geʿez; cut it from the source by script.
+- Text: Carl Bezold, *Kebra Nagast: Die Herrlichkeit der Könige* (Munich 1905) — public domain. The Geʿez was
+  transcribed for Lectorium in December 2026 from the page images of the University of Bonn copy
+  (public domain mark, digital object 7639171), all 173 pages: one reading of each page, then every place where
+  an older typed copy differed was looked at again on the page, and the page decided. The readings, line by
+  line as printed, are in `established/chNNN.txt`; `source/kebra-nagast-bezold1905.json` holds the same text by
+  chapter (ch. 118 = the colophon), with plain misprints corrected (ch. 106, p. 154: አሕሳብ for አሕዛብ) and named in the note. The opening prayer on p. 1
+  stands before the heading of chapter 1. Never retype the Geʿez; cut it from the source by script.
 - Lexical aid: Dillmann, *Lexicon Linguae Aethiopicae* (1865). Budge's 1922 English may be consulted
   silently as a meaning check on a hard passage only — never for wording. Modern translations are never opened.
 
@@ -54,7 +56,7 @@ the source statement says so.
 - Uncertain words are said to be uncertain; cruxes resolved against Dillmann say so.
 
 ## Honesty
-A 1905 critical edition, digitized; the Geʿez is proofed against HaCohen's text; word-level romanization is
+A 1905 critical edition; the Geʿez is read from its pages; word-level romanization is
 mechanical; translations are fresh. The owner reads some Geʿez (2026-10-11) but no text waits for a human
 check (his ruling, 2026-10-11).
 

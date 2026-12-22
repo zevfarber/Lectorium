@@ -6,23 +6,24 @@
  "workEn": "The Glory of Kings",
  "id": "kebra-nagast-ch99",
  "title": "ክብረ ነገሥት",
- "draftNote": "Geʿez as in HaCohen's Unicode text of Bezold (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
+ "draftNote": "Geʿez read from Bezold's printed pages (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
  "titleEn": "The Glory of Kings — The Two Servants: the Proud and the Humble (ch. 99)",
  "part": "ch. 99 — The Two Servants: the Proud and the Humble",
- "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 99; the 1905 book is in the public domain. The Geʿez here was not transcribed from the book by us: it is copied from Ran HaCohen's Unicode version (tau.ac.il/~hacohen/KN), which corrects and reformats Michal Jerabek's 1995 digitization. It has not yet been compared with Bezold's printed page. Notice that comes with the digitization, for the Geʿez text: “1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague. Permission to use, copy, and distribute this text, for any NONCOMMERCIAL purpose is hereby granted without fee, provided that the copyright notice and this permission notice appear in all copies of this text. This text cannot be sold under any circumstances.” Unicode version © Ran HaCohen, free for noncommercial use. For this reason the Kebra Nagast is free to every reader of Lectorium. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
+ "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 99; the 1905 book is in the public domain. The Geʿez of this chapter was transcribed for Lectorium directly from the pages of the 1905 book (pp. 141–142, scan of the University of Bonn library), read from the page images; every place where an older typed copy differed was then looked at again on the page. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
  "about": "A short parable: a king with two servants, one proud and strong who strikes the humble one, one humble and weak. The king casts down the proud and raises the humble, and the chronicler explains it as Christ, Satan and Adam, closing with the maxim that glory and loss are with the king, who gives them as he wishes.",
  "sentences": [
   {
-   "t": "፺፻ ፡ በእንተ ፡ ክልኤቱ ፡ አግብርት ።",
-   "tr": "täsʿa məʾt bäʾnətä kəlʾetu ʾägbərt",
-   "l": "99 (printed ninety-hundred). Concerning two servants.",
+   "t": "፺፱ ፡ በእንተ ፡ ክልኤቱ ፡ አግብርት ።",
+   "tr": "täsʿa wätäsʿätu bäʾnətä kəlʾetu ʾägbərt",
+   "l": "99. Concerning two servants.",
    "i": "Chapter 99: Concerning the Two Servants.",
-   "n": "Chapter heading. The numeral ፺፻ is printed as the source has it (strictly 'ninety hundred'); it stands for chapter 99, and is kept as printed. በእንተ 'concerning' governs the genitive-like chain ክልኤቱ አግብርት 'the two (of) servants': ክልኤቱ is the masculine 'two' in the construct state before the plural noun አግብርት 'servants'.",
+   "n": "Chapter heading. ፺፱ is 99, the number of the chapter. በእንተ 'concerning' governs the genitive-like chain ክልኤቱ አግብርት 'the two (of) servants': ክልኤቱ is the masculine 'two' in the construct state before the plural noun አግብርት 'servants'.",
    "p": true,
    "words": [
     {
-     "reading": "täsʿa məʾt",
-     "say": "tasa met",
+     "reading": "täsʿa wätäsʿätu",
+     "say": "tasa watasatu",
+     "num": "99",
      "glyphs": [
       {
        "s": "፺",
@@ -31,24 +32,23 @@
        "tr": "90"
       },
       {
-       "s": "፻",
-       "sign": "NUMBER HUNDRED",
+       "s": "፱",
+       "sign": "DIGIT NINE",
        "role": "num",
-       "tr": "100"
+       "tr": "9"
       }
      ],
      "morph": [
       {
-       "lemma": "፺፻",
-       "gloss": "'ninety-hundred', the chapter number 99 as printed (numeral ፺ 90 written together with ፻ 100; stands for 99, kept as printed) (numeral)",
+       "lemma": "፺፱",
+       "gloss": "99, spoken ተስዓ ወተስዐቱ (täsʿa wä-täsʿatu) 'ninety-nine'; chapter number (numeral)",
        "g": [
         0,
         1
        ]
       }
      ],
-     "num": "9000",
-     "spoken": "ተስዓ ምእት"
+     "spoken": "ተስዓ ወተስዐቱ"
     },
     {
      "reading": "bäʾnətä",
@@ -184,7 +184,7 @@
      ]
     }
    ],
-   "say": "ተስዓ ምእት ፡ በእንተ ፡ ክልኤቱ ፡ አግብርት ።"
+   "say": "ተስዓ ወተስዐቱ ፡ በእንተ ፡ ክልኤቱ ፡ አግብርት ።"
   },
   {
    "t": "እስመ ፡ ብእሲ ፡ ንጉሥ ፡ ከመ ፡ ዘቦቱ ፡ ፪አግብርተ ፡ ፩ዕቡይ ፡ ወጽኑዕ ፡ ወ፩ትሑት ፡ ወድኩም ፡ ወተኀየሎ ፡ ውእቱ ፡ ዕቡይ ፡ ለውእቱ ፡ ትሑት ፡ ወዘበጦ ፡ ወቀተሎ ፡ ወሰለቦ ፤",
@@ -925,11 +925,11 @@
    "say": "እስመ ፡ ብእሲ ፡ ንጉሥ ፡ ከመ ፡ ዘቦቱ ፡ ክልኤቱ አግብርተ ፡ አሐዱ ዕቡይ ፡ ወጽኑዕ ፡ ወአሐዱ ትሑት ፡ ወድኩም ፡ ወተኀየሎ ፡ ውእቱ ፡ ዕቡይ ፡ ለውእቱ ፡ ትሑት ፡ ወዘበጦ ፡ ወቀተሎ ፡ ወሰለቦ ፤"
   },
   {
-   "t": "ወርእዮሙ ፡ ንጉሥ ፡ እምልዑል ፡ መንበሩ ፡ ወካዕበ ፡ ውእቱ ፡ ንጉሥ ፡ ወሪዶ ፡ አኀዞ ፡ ለውእቱ ፡ ዕቡይ ፡ ወዘበጦ ፡ ወቀጥቀጦ ፡ ወአሰሮ ፡ ወወደዮ ፡ ውስተ ፡ ቤተ ፡ ጽልመት ፡ ወለውእቱሰ ፡ ትሑት ፡ ወድኩም ፡ ገብሩ ፡ አንሥኦ ፡ ወሐቀፎ ፡ ወነገፎ ፡ ጸበሎ ፡ ወኀፀቦ ፡ ወሶጠ ፡ ቅብአ ፡ ወወይነ ፡ ለቊስሉ ፡ ወጸዐኖ ፡ ዲበ ፡ አድጉ ፡ ወአብጽሖ ፡ ውስተ ፡ ህገሩ ፡ ወአዕረጎ ፡ ዲበ ፡ መንበሩ ፡ ወአንበሮ ፡ በየማኑ ፡ ንጉሥሰ ፡ ክርስቶስ ፡ ውእቱ ፡ በአማን ፡ ወአግብርትኒ ፡ ዘእቤ ፡ ሰይጣን ፡ ዕቡይ ፡ ወአዳም ፡ ትሑት ፤",
-   "tr": "wärʾəyomu nəguś ʾəmləʿul mänbäru wäkaʿbä wəʾtu nəguś wärido ʾäḫäzo läwʾətu ʿəbuy wäzäbäṭo wäqäṭqäṭo wäʾäsäro wäwädäyo wəstä betä ṣəlmät wäläwʾətusä təḥut wädkum gäbru ʾänśəʾo wäḥäqäfo wänägäfo ṣäbälo wäḫäṣ́äbo wäsoṭä qəbʾä wäwäynä läqʷislu wäṣäʿäno dibä ʾädgu wäʾäbṣəḥo wəstä həgäru wäʾäʿrägo dibä mänbäru wäʾänbäro bäyämanu nəguśsä kərsətos wəʾtu bäʾäman wäʾägbərtəni zäʾbe säyṭan ʿəbuy wäʾädam təḥut",
+   "t": "ወርእዮሙ ፡ ንጉሥ ፡ እምልዑል ፡ መንበሩ ፡ ወካዕበ ፡ ውእቱ ፡ ንጉሥ ፡ ወሪዶ ፡ አኀዞ ፡ ለውእቱ ፡ ዕቡይ ፡ ወዘበጦ ፡ ወቀጥቀጦ ፡ ወአሰሮ ፡ ወወደዮ ፡ ውስተ ፡ ቤተ ፡ ጽልመት ፡ ወለውእቱሰ ፡ ትሑት ፡ ወድኩም ፡ ገብሩ ፡ አንሥኦ ፡ ወሐቀፎ ፡ ወነገፎ ፡ ጸበሎ ፡ ወኀፀቦ ፡ ወሶጠ ፡ ቅብአ ፡ ወወይነ ፡ ለቍስሉ ፡ ወጸዐኖ ፡ ዲበ ፡ አድጉ ፡ ወአብጽሖ ፡ ውስተ ፡ ሀገሩ ፡ ወአዕረጎ ፡ ዲበ ፡ መንበሩ ፡ ወአንበሮ ፡ በየማኑ ። ንጉሥሰ ፡ ክርስቶስ ፡ ውእቱ ፡ በአማን ፡ ወአግብርትኒ ፡ ዘእቤ ፡ ሰይጣን ፡ ዕቡይ ፡ ወአዳም ፡ ትሑት ፤",
+   "tr": "wärʾəyomu nəguś ʾəmləʿul mänbäru wäkaʿbä wəʾtu nəguś wärido ʾäḫäzo läwʾətu ʿəbuy wäzäbäṭo wäqäṭqäṭo wäʾäsäro wäwädäyo wəstä betä ṣəlmät wäläwʾətusä təḥut wädkum gäbru ʾänśəʾo wäḥäqäfo wänägäfo ṣäbälo wäḫäṣ́äbo wäsoṭä qəbʾä wäwäynä läqʷsəlu wäṣäʿäno dibä ʾädgu wäʾäbṣəḥo wəstä hägäru wäʾäʿrägo dibä mänbäru wäʾänbäro bäyämanu nəguśsä kərsətos wəʾtu bäʾäman wäʾägbərtəni zäʾbe säyṭan ʿəbuy wäʾädam təḥut",
    "l": "And-saw-them king from-high throne-his, and-again that king, descending, seized-him to-that proud, and-struck-him, and-crushed-him, and-bound-him, and-put-him into house-of darkness; and-as-for-that humble and-weak, servant-his raised-him, and-embraced-him, and-shook(?)-him, sprinkled(?)-him and-washed-him, and-poured oil and-wine for-wound-his, and-loaded-him upon donkey-his, and-brought-him into city-his, and-made-ascend-him upon throne-his, and-seated-him at-right-hand-his; the-king indeed Christ is in-truth, and-the-servants also, which I-said: Satan proud, and-Adam humble;",
    "i": "And the king saw them from his high throne, and again that king came down and seized the proud one, and struck him and crushed him, and bound him and cast him into the house of darkness; but the humble and weak one, his servant, he raised up, and embraced him, and shook him (?), and sprinkled (?) and washed him; and he poured oil and wine on his wound, and loaded him on his donkey, and brought him to his city, and set him up on his throne, and seated him at his right hand. The king, in truth, is Christ; and the servants, of whom I spoke, are Satan, the proud one, and Adam, the humble one;",
-   "n": "Long unit kept whole: the source has no ፤ inside it. ወርእዮሙ is 'and he saw them' with the -ሙ suffix 'them'; እምልዑል መንበሩ 'from the high throne of him' (እም- 'from' + adjective + noun + 'his'). ወሪዶ is the gerund 'descending' (the first ወ is a root letter of ወረደ, not 'and'); the chain of verbs that follows (አኀዞ, ወዘበጦ, ወቀጥቀጦ, ወአሰሮ, ወወደዮ) is a string of perfects, each with the object suffix -ኦ 'him' merged into the last consonant of the verb. ዘበጦ is ዘበጠ 'struck' + ኦ, the same verb as in unit 1, not a relative 'the one who struck'; ቀጥቀጦ is the quadriliteral ቀጥቀጠ 'crush, shatter'. ወለውእቱሰ ትሑት: ለ- marks the object, -ሰ is 'as for' (contrast). The details of the tending (oil and wine poured on the wound, the beast, the carrying to safety) recall the Good Samaritan (Luke 10:34), though here the king takes the man to his own city and throne; ወሐቀፎ 'and he embraced him' (ሐቀፈ + ኦ). ወነገፎ is ወ- + ነገፈ + ኦ 'and he shook him', as in the book's earlier uses; what shaking means in a tending sequence is unclear to me (?). ጸበሎ (no ወ) is ጸበለ + ኦ 'sprinkled him' (?), and ወኀፀቦ 'and he washed him' (ኀፀበ + ኦ). ሶጠ is 'he poured out'; ቅብአ is 'ointment, oil' (accusative). Here the parable is explained: ውእቱ በአማን 'is, in truth'; ወአግብርትኒ ዘእቤ 'and the servants (also), of whom I said'.",
+   "n": "ወርእዮሙ is 'and he saw them' with the -ሙ suffix 'them'; እምልዑል መንበሩ 'from the high throne of him' (እም- 'from' + adjective + noun + 'his'). ወሪዶ is the gerund 'descending' (the first ወ is a root letter of ወረደ, not 'and'); the chain of verbs that follows (አኀዞ, ወዘበጦ, ወቀጥቀጦ, ወአሰሮ, ወወደዮ) is a string of perfects, each with the object suffix -ኦ 'him' merged into the last consonant of the verb. ዘበጦ is ዘበጠ 'struck' + ኦ, the same verb as just before, not a relative 'the one who struck'; ቀጥቀጦ is the quadriliteral ቀጥቀጠ 'crush, shatter'. ወለውእቱሰ ትሑት: ለ- marks the object, -ሰ is 'as for' (contrast). The details of the tending (oil and wine poured on the wound, the beast, the carrying to safety) recall the Good Samaritan (Luke 10:34), though here the king takes the man to his own city and throne; ወሐቀፎ 'and he embraced him' (ሐቀፈ + ኦ). ወነገፎ is ወ- + ነገፈ + ኦ 'and he shook him', as in the book's earlier uses; what shaking means in a tending sequence is unclear to me (?). ጸበሎ (no ወ) is ጸበለ + ኦ 'sprinkled him' (?), and ወኀፀቦ 'and he washed him' (ኀፀበ + ኦ). ሶጠ is 'he poured out'; ቅብአ is 'ointment, oil' (accusative). Here the parable is explained: ውእቱ በአማን 'is, in truth'; ወአግብርትኒ ዘእቤ 'and the servants (also), of whom I said'.",
    "words": [
     {
      "reading": "wärʾəyomu",
@@ -2129,8 +2129,8 @@
      ]
     },
     {
-     "reading": "läqʷislu",
-     "say": "laqwislu",
+     "reading": "läqʷsəlu",
+     "say": "laqwselu",
      "glyphs": [
       {
        "s": "ለ",
@@ -2139,10 +2139,10 @@
        "tr": "lä"
       },
       {
-       "s": "ቊ",
-       "sign": "QWI",
+       "s": "ቍ",
+       "sign": "QWE",
        "role": "phon",
-       "tr": "qʷi"
+       "tr": "qʷə"
       },
       {
        "s": "ስ",
@@ -2159,8 +2159,8 @@
      ],
      "morph": [
       {
-       "lemma": "ቊስል",
-       "gloss": "for (on) his wound (ለ- 'to, for' + noun ቊስል 'wound' + -ሁ '3ms his')",
+       "lemma": "ቍስል",
+       "gloss": "for (on) his wound (ለ- 'to, for' + noun ቍስል 'wound' + -ሁ '3ms his')",
        "g": [
         0,
         1,
@@ -2360,14 +2360,14 @@
      ]
     },
     {
-     "reading": "həgäru",
-     "say": "hegaru",
+     "reading": "hägäru",
+     "say": "hagaru",
      "glyphs": [
       {
-       "s": "ህ",
-       "sign": "HE",
+       "s": "ሀ",
+       "sign": "HA",
        "role": "phon",
-       "tr": "hə"
+       "tr": "hä"
       },
       {
        "s": "ገ",
@@ -2385,7 +2385,7 @@
      "morph": [
       {
        "lemma": "ሀገር",
-       "gloss": "his city (noun, variant spelling ህገር, + -ሁ '3ms his')",
+       "gloss": "his city, 'the city of' (noun + -ሁ '3ms his', anticipating ለንጉሥ)",
        "g": [
         0,
         1,
@@ -3031,7 +3031,7 @@
    "tr": "wärʾəyo zäkämä täḫäyälo wäʾäwdäqo wärädä ʾəmləʿul mänbäru wäʾänśəʾo läʾädam gäbru wäʾäsäro läsäyṭansä wəstä räʿadä siʾol",
    "l": "And-saw-him how he-prevailed-over-him and-threw-him-down, came-down from-high throne-his and-raised-him to-Adam servant-his, and-bound-him to-Satan-indeed into dread(?)-of Sheol;",
    "i": "And he saw how the proud one had prevailed over him and thrown him down, and he came down from his high throne and raised up Adam, his servant, and bound Satan in the dread (?) of Sheol;",
-   "n": "The second half of the explanation, now with the figures named. ዘከመ is 'how, in the way that'; ተኀየሎ is the verb of unit 1, and አውደቆ 'threw him down' is the causative of ወድቀ 'fall'; both have Satan (the proud one) as subject and Adam as object. ወአንሥኦ ለአዳም ገብሩ: ለ- marks the object, 'Adam, his servant'. ወአሰሮ ለሰይጣንሰ 'and he bound Satan' (-ሰ again 'as for'). ረዓደ ሲኦል is 'dread of Sheol' in the construct state; ረዓደ is read as a noun in the construct state, 'dread, trembling' (the noun ረዓድ; a reading from the form and context, not confirmed (?)).",
+   "n": "The second half of the explanation, now with the figures named. ዘከመ is 'how, in the way that'; ተኀየሎ is the verb earlier, and አውደቆ 'threw him down' is the causative of ወድቀ 'fall'; both have Satan (the proud one) as subject and Adam as object. ወአንሥኦ ለአዳም ገብሩ: ለ- marks the object, 'Adam, his servant'. ወአሰሮ ለሰይጣንሰ 'and he bound Satan' (-ሰ again 'as for'). ረዓደ ሲኦል is 'dread of Sheol' in the construct state; ረዓደ is read as a noun in the construct state, 'dread, trembling' (the noun ረዓድ; a reading from the form and context, not confirmed (?)).",
    "words": [
     {
      "reading": "wärʾəyo",
@@ -4613,11 +4613,11 @@
    ]
   },
   {
-   "t": "እስመ ፡ አውደቆ ፡ ለዕቡይ ፡ ወ ፡ አንሥኦ ፡ ለትሑት ፡ አኅሰሮ ፡ ለዕቡይ ፡ ወአክበሮ ፡ ለትሑት ፡ አስቆረሮ ፡ ለዕቡይ ፡ ወአፍቀሮ ፡ ለትሑት ፡ ተህየዮ ፡ ለዝኁር ፡ ወመሐሮ ፡ ለነዳይ ፡ እምልዕልና ፡ አውደቆ ፡ ለዕቡይ ፡ ወእመሬት ፡ አንሥኦ ፡ ለምስኪን ፡ እምክብሩ ፡ ነሠቶ ፡ ለኀያል ፡ ወእሙስና ፡ አንሥኦ ፡ ለነዳይ ፤",
-   "tr": "ʾəsmä ʾäwdäqo läʿbuy wä ʾänśəʾo lätḥut ʾäḫsäro läʿbuy wäʾäkbäro lätḥut ʾäsqoräro läʿbuy wäʾäfqäro lätḥut tähyäyo läzḫur wämäḥäro länäday ʾəmləʿləna ʾäwdäqo läʿbuy wäʾmäret ʾänśəʾo lämsəkin ʾəmkəbru näśäto läḫäyal wäʾmusna ʾänśəʾo länäday",
-   "l": "For he-threw-down-him to-the-proud and raised-him to-the-humble: he-diminished-him to-the-proud and-honoured-him to-the-humble, made-loathsome-him to-the-proud and-loved-him to-the-humble, turned-away-from(?)-him to-the-haughty(?) and-had-mercy-on-him to-the-poor; from-height threw-down-him to-the-proud, and-from-ground raised-him to-the-needy, from-glory-his removed(?)-him to-the-mighty, and-from-corruption raised-him to-the-poor;",
-   "i": "For he threw down the proud and raised up the humble: he diminished the proud and honoured the humble, rejected the proud and loved the humble, turned away from the haughty (?) and had mercy on the poor. From the height he threw down the proud, and from the ground he raised up the needy; from his glory he removed the mighty (?), and from corruption he raised up the poor;",
-   "n": "A run of parallel clauses: each verb carries the object suffix -ኦ 'him' (merged into its last consonant) and the object is doubled with ለ-, the proud (ዕቡይ) set against the humble (ትሑት). The turning of the high and the low is of the kind of Psalm 113:7 and the Magnificat (Luke 1:52), named only as the nearest parallels; the renderings here come from the forms. The stray ወ ፡ before አንሥኦ is a space in the source, kept as printed. አኅሰሮ 'he diminished him' (causative of ኀሰረ 'lack, suffer loss'; the source spells it with ኅ). አስቆረሮ is አስቆረረ + ኦ, 'he made him loathsome, rejected him', the verb used of God rejecting Cain's offering earlier in the book (a causative of ቈረረ 'be cold'), here against አፍቀሮ 'he loved him'. ተህየዮ is ተሀየየ + ኦ (spelled with ህ): ተሀየየ is 'turn away from' elsewhere in the book, a sense that is itself uncertain (?), and it stands against ወመሐሮ 'and had mercy on him'; ዝኁር is read 'haughty' (?), as ዝኁራነ beside ዕቡያነ in an earlier part, its lemma unconfirmed. ነዳይ is 'poor' and ምስኪን 'needy' (the two are kept apart throughout). እምልዕልና 'from height' (እም- 'from' + ልዕልና); ወእመሬት 'and from the ground'. ነሠቶ is ነሠተ + ኦ 'him': ነሠተ is 'take away, tear down' in the book, so 'removed him from his glory' (?), the glory presumably the mighty one's own. እሙስና is እም- 'from' + ሙስና 'corruption', the word of ዘእንበለ ሙስና 'without corruption' elsewhere. The repeated እም- 'from' marks the starting point of each raising or casting down.",
+   "t": "እስመ ፡ አውደቆ ፡ ለዕቡይ ፡ ወአንሥኦ ፡ ለትሑት ፡ አኅሰሮ ፡ ለዕቡይ ፡ ወአክበሮ ፡ ለትሑት ፡ አስቆረሮ ፡ ለዕቡይ ፡ ወአፍቀሮ ፡ ለትሑት ፡ ተሀየዮ ፡ ለዝኁር ፡ ወመሐሮ ፡ ለነዳይ ፡ እምልዕልና ፡ አውደቆ ፡ ለዕቡይ ፡ ወእመሬት ፡ አንሥኦ ፡ ለምስኪን ፡ እምክብሩ ፡ ነሠቶ ፡ ለኀያል ፡ ወእሙስና ፡ አንሥኦ ፡ ለነዳይ ፤",
+   "tr": "ʾəsmä ʾäwdäqo läʿbuy wäʾänśəʾo lätḥut ʾäḫsäro läʿbuy wäʾäkbäro lätḥut ʾäsqoräro läʿbuy wäʾäfqäro lätḥut tähäyäyo läzḫur wämäḥäro länäday ʾəmləʿləna ʾäwdäqo läʿbuy wäʾmäret ʾänśəʾo lämsəkin ʾəmkəbru näśäto läḫäyal wäʾmusna ʾänśəʾo länäday",
+   "l": "For he-threw-down-him to-the-proud and raised-him to-the-humble: he-diminished-him to-the-proud and-honoured-him to-the-humble, made-loathsome-him to-the-proud and-loved-him to-the-humble, disregarded-him to-the-haughty(?) and-had-mercy-on-him to-the-poor; from-height threw-down-him to-the-proud, and-from-ground raised-him to-the-needy, from-glory-his removed(?)-him to-the-mighty, and-from-corruption raised-him to-the-poor;",
+   "i": "For he threw down the proud and raised up the humble: he diminished the proud and honoured the humble, rejected the proud and loved the humble, disregarded the haughty (?) and had mercy on the poor. From the height he threw down the proud, and from the ground he raised up the needy; from his glory he removed the mighty (?), and from corruption he raised up the poor;",
+   "n": "A run of parallel clauses: each verb carries the object suffix -ኦ 'him' (merged into its last consonant) and the object is doubled with ለ-, the proud (ዕቡይ) set against the humble (ትሑት). The turning of the high and the low is of the kind of Psalm 113:7 and the Magnificat (Luke 1:52), named only as the nearest parallels; the renderings here come from the forms. አኅሰሮ 'he diminished him' (causative of ኀሰረ 'lack, suffer loss'; አስቆረሮ is አስቆረረ + ኦ, 'he made him loathsome, rejected him', the verb used of God rejecting Cain's offering earlier in the book (a causative of ቈረረ 'be cold'), here against አፍቀሮ 'he loved him'. ተሀየዮ is ተሀየየ 'disregard, neglect' + ኦ 'him', and it stands against ወመሐሮ 'and had mercy on him'; ዝኁር is read 'haughty' (?), as ዝኁራነ beside ዕቡያነ in an earlier chapter, its lemma unconfirmed. ነዳይ is 'poor' and ምስኪን 'needy' (the two are kept apart throughout). እምልዕልና 'from height' (እም- 'from' + ልዕልና); ወእመሬት 'and from the ground'. ነሠቶ is ነሠተ + ኦ 'him': ነሠተ is 'take away, tear down' in the book, so 'removed him from his glory' (?), the glory presumably the mighty one's own. እሙስና is እም- 'from' + ሙስና 'corruption', the word of ዘእንበለ ሙስና 'without corruption' elsewhere. The repeated እም- 'from' marks the starting point of each raising or casting down.",
    "words": [
     {
      "reading": "ʾəsmä",
@@ -4739,30 +4739,15 @@
      ]
     },
     {
-     "reading": "wä",
-     "say": "wa",
+     "reading": "wäʾänśəʾo",
+     "say": "waanseo",
      "glyphs": [
       {
        "s": "ወ",
        "sign": "WA",
        "role": "phon",
        "tr": "wä"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "ወ",
-       "gloss": "and (conjunction, written as a separate word before ይቤሉ) · also a separate word before በደኃሪ ባሕር ('and in the last sea') · also a separate word before አንሥኦ ('and he raised', ወ ፡ አንሥኦ ለትሑት)",
-       "g": [
-        0
-       ]
-      }
-     ]
-    },
-    {
-     "reading": "ʾänśəʾo",
-     "say": "anseo",
-     "glyphs": [
+      },
       {
        "s": "አ",
        "sign": "GLOTTAL A",
@@ -4791,12 +4776,13 @@
      "morph": [
       {
        "lemma": "አንሥአ",
-       "gloss": "he raised him up (3ms perfect, causative አ- stem, n-ś-ʾ; + -ኦ 'him')",
+       "gloss": "and he raised him (ወ- + 3ms perfect, causative, n-ś-ʾ + -ኦ 'him'; subject not stated) · or here perhaps ወ- + infinitive አንሥኦ 'and to lift up', before ኵናቶ (?)",
        "g": [
         0,
         1,
         2,
-        3
+        3,
+        4
        ]
       }
      ]
@@ -5201,8 +5187,8 @@
      ]
     },
     {
-     "reading": "tähyäyo",
-     "say": "tahyayo",
+     "reading": "tähäyäyo",
+     "say": "tahayayo",
      "glyphs": [
       {
        "s": "ተ",
@@ -5211,10 +5197,10 @@
        "tr": "tä"
       },
       {
-       "s": "ህ",
-       "sign": "HE",
+       "s": "ሀ",
+       "sign": "HA",
        "role": "phon",
-       "tr": "hə"
+       "tr": "hä"
       },
       {
        "s": "የ",
@@ -5232,7 +5218,7 @@
      "morph": [
       {
        "lemma": "ተሀየየ",
-       "gloss": "he turned away from him (?) (3ms perfect, tä-stem, h-y-y, + -ኦ 'him'; spelled with ህ here, lemma as in earlier parts, ch. 30 ተሀየዮሙ); sense uncertain (?)",
+       "gloss": "he disregarded, neglected him (3ms perfect, tä-stem + -ኦ 'him')",
        "g": [
         0,
         1,
@@ -5910,11 +5896,11 @@
    ]
   },
   {
-   "t": "እስመ ፡ ኀቤሁ ፡ ክብር ፡ ወኀሳር ፡ ለዘ ፡ ፈቀደ ፡ ያከብር ፡ ወለዘፈቀደ ፡ ያኀስር ፨ ፨ ፨ ፨ ፨ ፨",
+   "t": "እስመ ፡ ኀቤሁ ፡ ክብር ፡ ወኀሳር ፡ ለዘ ፡ ፈቀደ ፡ ያከብር ፡ ወለዘፈቀደ ፡ ያኀስር ፨",
    "tr": "ʾəsmä ḫäbehu kəbr wäḫäsar läzä fäqädä yakäbr wäläzäfäqädä yaḫäsr",
    "l": "For with-him glory and-loss: to-the-one-who wished he-honours, and-to-the-one-who wished he-diminishes.",
    "i": "For with him are glory and loss: whom he wishes he honours, and whom he wishes he diminishes.",
-   "n": "A closing maxim. እስመ ኀቤሁ 'for with him' (ኀቤ 'beside, with' + 'him'; the 'him' is the king, Christ in the explanation just given). ክብር 'glory, honour' against ኀሳር 'loss, disgrace, diminishing'. ለዘ ፈቀደ ያከብር (printed ለዘ ፡ ፈቀደ with a space, but ወለዘፈቀደ joined) 'to whom he wished (he) honours': ዘ- relative + perfect ፈቀደ 'he wished' + the imperfect ያከብር 'he honours'; the same pattern ወለዘፈቀደ ያኀስር follows. The six ፨ signs at the end are the scribal mark that closes the chapter and are not translated.",
+   "n": "A closing maxim. እስመ ኀቤሁ 'for with him' (ኀቤ 'beside, with' + 'him'; the 'him' is the king, Christ in the explanation just given). ክብር 'glory, honour' against ኀሳር 'loss, disgrace, diminishing'. ለዘ ፈቀደ ያከብር (printed ለዘ ፡ ፈቀደ with a space, but ወለዘፈቀደ joined) 'to whom he wished (he) honours': ዘ- relative + perfect ፈቀደ 'he wished' + the imperfect ያከብር 'he honours'; the same pattern ወለዘፈቀደ ያኀስር follows.",
    "words": [
     {
      "reading": "ʾəsmä",
@@ -6270,10 +6256,10 @@
   }
  ],
  "glossary": {
-  "ህገሩ": "ሀገር — his city (noun, variant spelling ህገር, + -ሁ '3ms his')",
+  "ሀገሩ": "ሀገር — his city, 'the city of' (noun + -ሁ '3ms his', anticipating ለንጉሥ)",
   "ለምስኪን": "ምስኪን — to the needy, poor (ለ- + noun)",
   "ለሰይጣንሰ": "ሰይጣን — Satan, as for Satan (ለ- marking the object + proper name + -ሰ 'as for')",
-  "ለቊስሉ": "ቊስል — for (on) his wound (ለ- 'to, for' + noun ቊስል 'wound' + -ሁ '3ms his')",
+  "ለቍስሉ": "ቍስል — for (on) his wound (ለ- 'to, for' + noun ቍስል 'wound' + -ሁ '3ms his')",
   "ለትሑት": "ትሑት — the humble one (ለ- marking the object + adjective used as a noun)",
   "ለኀያል": "ኀያል — the mighty one (ለ- marking the object + adjective used as a noun)",
   "ለነዳይ": "ነዳይ — to the poor (ለ- + adjective used as a noun)",
@@ -6296,7 +6282,7 @@
   "በየማኑ": "የማን — at his right hand (በ- + noun + -ሁ '3ms his')",
   "ቤተ": "ቤት — house (noun, construct state 'house-of') · accusative 'the house' as object of a verb (የኀድጋ ቤተ 'they leave the house')",
   "ብእሲ": "ብእሲ — man, husband (noun)",
-  "ተህየዮ": "ተሀየየ — he turned away from him (?) (3ms perfect, tä-stem, h-y-y, + -ኦ 'him'; spelled with ህ here, lemma as in earlier parts, ch. 30 ተሀየዮሙ); sense uncertain (?)",
+  "ተሀየዮ": "ተሀየየ — he disregarded, neglected him (3ms perfect, tä-stem + -ኦ 'him')",
   "ተኀየሎ": "ተኀየለ — he prevailed over him (3ms perfect, tä-stem, ḥ-y-l, + -ኦ 'him')",
   "ትሑት": "ትሑት — humble, lowly (adj.) · the humble one, used as a noun (ለውእቱ ትሑት 'that humble one'; ትሑት 'Adam the humble one')",
   "ኀቤሁ": "ኀበ — to him (preposition + -hu, ኀቤሁ) · also 'of him' after ሰአለ 'ask' (ሰአለ ኀቤሁ 'he asked of him') · 'with him, in his hand' expressing possession or disposal (እስመ ኀቤሁ ክብር ወኀሳር 'for with him are glory and loss')",
@@ -6326,7 +6312,6 @@
   "ክርስቶስ": "ክርስቶስ — Christ",
   "ክብር": "ክብር — glory, honour, majesty",
   "ኵሎሙ": "ኵሉ — all of them (+ -omu) · before a noun, 'all' (ኵሎሙ አድያመ ኢትዮጵያ 'all the regions of Ethiopia', ch. 55) · 'all those' as antecedent of the relative እለ (እምነ ኵሎሙ እለ ፈጠረ 'above (?) all those whom he created')",
-  "ወ": "ወ — and (conjunction, written as a separate word before ይቤሉ) · also a separate word before በደኃሪ ባሕር ('and in the last sea') · also a separate word before አንሥኦ ('and he raised', ወ ፡ አንሥኦ ለትሑት)",
   "ወለሥጋ": "ሥጋ — and the flesh (ወ- + ለ- marking the object + noun ሥጋ 'flesh', construct before አዳም)",
   "ወለውእቱሰ": "ውእቱ — and as for that (one) (ወ- 'and' + ለ- marking the object + demonstrative ውእቱ 'that' + -ሰ 'as for, indeed')",
   "ወለዘፈቀደ": "ዘ — and to whom he wished (ወ- 'and' + ለ- 'to' + relative ዘ- + 3ms perfect ፈቀደ 'wished')",
@@ -6384,6 +6369,6 @@
   "ፈጠረ": "ፈጠረ — he created (3ms perfect, G, f-ṭ-r)",
   "፩ዕቡይ": "ዕቡይ — one proud one (Ethiopic numeral ፩ '1' attached to the adjective ዕቡይ used as a noun) (numeral + adj.)",
   "፪አግብርተ": "ገብር — two servants (Ethiopic numeral ፪ '2' attached to አግብርተ, plural of ገብር 'servant', accusative) (numeral + noun)",
-  "፺፻": "፺፻ — 'ninety-hundred', the chapter number 99 as printed (numeral ፺ 90 written together with ፻ 100; stands for 99, kept as printed) (numeral)"
+  "፺፱": "፺፱ — 99, spoken ተስዓ ወተስዐቱ (täsʿa wä-täsʿatu) 'ninety-nine'; chapter number (numeral)"
  }
 }

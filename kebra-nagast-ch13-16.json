@@ -6,10 +6,10 @@
  "workEn": "The Glory of Kings",
  "id": "kebra-nagast-ch13-16",
  "title": "ክብረ ነገሥት",
- "draftNote": "Geʿez as in HaCohen's Unicode text of Bezold (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
+ "draftNote": "Geʿez read from Bezold's printed pages (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
  "titleEn": "The Glory of Kings — Abraham to David: the Line of Kings (ch. 13–16)",
  "part": "ch. 13–16 — Abraham to David: the Line of Kings",
- "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 13–16; the 1905 book is in the public domain. The Geʿez here was not transcribed from the book by us: it is copied from Ran HaCohen's Unicode version (tau.ac.il/~hacohen/KN), which corrects and reformats Michal Jerabek's 1995 digitization. It has not yet been compared with Bezold's printed page. Notice that comes with the digitization, for the Geʿez text: “1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague. Permission to use, copy, and distribute this text, for any NONCOMMERCIAL purpose is hereby granted without fee, provided that the copyright notice and this permission notice appear in all copies of this text. This text cannot be sold under any circumstances.” Unicode version © Ran HaCohen, free for noncommercial use. For this reason the Kebra Nagast is free to every reader of Lectorium. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
+ "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 13–16; the 1905 book is in the public domain. The Geʿez of these chapters was transcribed for Lectorium directly from the pages of the 1905 book (pp. 7–9, scan of the University of Bonn library), read from the page images; every place where an older typed copy differed was then looked at again on the page. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
  "about": "Abram refuses his father's idols and is called by the one God, is renamed Abraham, and leaves for Salem; the covenant promise includes the coming of the Ark. The kingship then passes from Isaac and Jacob to Judah, since Reuben, the firstborn, forfeits it, and runs down through Perez and the genealogy to David.",
  "sentences": [
   {
@@ -351,7 +351,7 @@
    ]
   },
   {
-   "t": "ወሶበ ፡ ኮነ ፡ ሎቱ ፡ ፲ወ፪ ፡ ዓመተ ፡ ለአኮ ፡ አቡሁ ፡ ታራ ፡ ከመ ፡ ይሢጥ ፡ ጣዖተ ፤",
+   "t": "ወሶበ ፡ ኮነ ፡ ሎቱ ፡ ፲ወ፪ዓመተ ፡ ለአኮ ፡ አቡሁ ፡ ታራ ፡ ከመ ፡ ይሢጥ ፡ ጣዖተ ፤",
    "tr": "wäsobä konä lotu ʿäśärtu wäkləʾetu ʿamätä läʾäko ʾäbuhu tara kämä yəśiṭ ṭaʿotä",
    "l": "And-when was to-him 12 years, sent-him his-father Terah that he-sell idols;",
    "i": "And when he was twelve years old, his father Terah sent him to sell idols;",
@@ -449,8 +449,9 @@
      ]
     },
     {
-     "reading": "ʿäśärtu wäkləʾetu",
-     "say": "asartu wakleetu",
+     "reading": "ʿäśärtu wäkləʾetu ʿamätä",
+     "say": "asartu wakleetu amata",
+     "num": "12",
      "glyphs": [
       {
        "s": "፲",
@@ -469,26 +470,7 @@
        "sign": "DIGIT TWO",
        "role": "num",
        "tr": "2"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "፲ወ፪",
-       "gloss": "12, spoken ዐሠርቱ ወክልኤቱ (ʿäśärtu wä-kəlʾetu) 'twelve' (numeral)",
-       "g": [
-        0,
-        1,
-        2
-       ]
-      }
-     ],
-     "num": "12",
-     "spoken": "ዐሠርቱ ወክልኤቱ"
-    },
-    {
-     "reading": "ʿamätä",
-     "say": "amata",
-     "glyphs": [
+      },
       {
        "s": "ዓ",
        "sign": "PHARYNGEAL AA",
@@ -511,14 +493,18 @@
      "morph": [
       {
        "lemma": "ዓመት",
-       "gloss": "year (accusative/construct, noun)",
+       "gloss": "twelve years, spoken ዐሠርቱ ወክልኤቱ ዓመተ (ʿäśärtu wä-kəlʾetu ʿamätä) 'twelve years' (numeral ፲ወ፪ + accusative of ዓመት, written as one word)",
        "g": [
         0,
         1,
-        2
+        2,
+        3,
+        4,
+        5
        ]
       }
-     ]
+     ],
+     "spoken": "ዐሠርቱ ወክልኤቱ ዓመተ"
     },
     {
      "reading": "läʾäko",
@@ -717,7 +703,7 @@
      ]
     }
    ],
-   "say": "ወሶበ ፡ ኮነ ፡ ሎቱ ፡ ዐሠርቱ ወክልኤቱ ፡ ዓመተ ፡ ለአኮ ፡ አቡሁ ፡ ታራ ፡ ከመ ፡ ይሢጥ ፡ ጣዖተ ፤"
+   "say": "ወሶበ ፡ ኮነ ፡ ሎቱ ፡ ዐሠርቱ ወክልኤቱ ዓመተ ፡ ለአኮ ፡ አቡሁ ፡ ታራ ፡ ከመ ፡ ይሢጥ ፡ ጣዖተ ፤"
   },
   {
    "t": "ወይቤ ፡ አብራም ፡ ዝሰ ፡ ኢኮነ ፡ አምላክ ፡ ዘያድኅን ፤",
@@ -1218,7 +1204,7 @@
    "tr": "wäybelomu läʾlä yəśäyṭ lomu bonu zätśayäṭu zäʾiyadḫən ʾämlak ʿəṣ́ wäʾbən wäḫäṣin wäbrət zägäbro ʾədä kenya",
    "l": "And-he-said-to-them to-those who he-sells to-them: 'Is-it (so) that-what you-buy, which-not saves, (is) a-god — wood and-stone and-iron and-bronze(?) — that made-it the-hand-of the-craftsman(?);",
    "i": "And he said to those to whom he sold, 'Is what you buy, which cannot save, a god — wood and stone and iron and bronze — which a craftsman's hand made?",
-   "n": "ለእለ ይሠይጥ ሎሙ 'to those to whom he sells (to them)': እለ 'those who' is the plural relative, and the resumptive ሎሙ 'to them' repeats it, as Geʿez often does. ቦኑ = ቦ 'is there' + -ኑ (question particle): 'is it so that…?', here a rhetorical question. ዘትሣየጡ 'which you buy' (root ś-y-ṭ, as in ይሠይጥ above and ተሣይጦ below). The list ዕፅ ወእብን ወኀጺን ወብርት: ዕፅ wood, እብን stone, ኀጺን iron; ብርት I take as 'bronze', as in ch. 9–12 (ወብርት); the exact metal is uncertain without Dillmann. ዘገብሮ እደ ኬንያ: ገብሮ 'made it'; ኬንያ is the craftsman/fashioner word (the same noun as ወኬንያሃ 'her fashioner' in ch. 1); እደ is the construct of the singular እድ 'hand' (plural እደው, as in ch. 13's ሰፍሐ እደዊሁ), so 'the hand of a craftsman' agrees with the singular verb ገብሮ; the -o 'it' is resumptive for ዘ. Echoes the prophetic polemic against idols (Psalm 115:4; Isaiah 44).",
+   "n": "ለእለ ይሠይጥ ሎሙ 'to those to whom he sells (to them)': እለ 'those who' is the plural relative, and the resumptive ሎሙ 'to them' repeats it, as Geʿez often does. ቦኑ = ቦ 'is there' + -ኑ (question particle): 'is it so that…?', here a rhetorical question. ዘትሣየጡ 'which you buy' (root ś-y-ṭ, as in ይሠይጥ above and ተሣይጦ below). The list ዕፅ ወእብን ወኀጺን ወብርት: ዕፅ wood, እብን stone, ኀጺን iron; ብርት I take as 'bronze', as in ch. 9–12 (ወብርት); the exact metal is uncertain. ዘገብሮ እደ ኬንያ: ገብሮ 'made it'; ኬንያ is the craftsman/fashioner word (the same noun as ወኬንያሃ 'her fashioner' in ch. 1); እደ is the construct of the singular እድ 'hand' (plural እደው, as in ch. 13's ሰፍሐ እደዊሁ), so 'the hand of a craftsman' agrees with the singular verb ገብሮ; the -o 'it' is resumptive for ዘ. Echoes the prophetic polemic against idols (Psalm 115:4; Isaiah 44).",
    "words": [
     {
      "reading": "wäybelomu",
@@ -1811,7 +1797,7 @@
    ]
   },
   {
-   "t": "ወአበይዎ ፡ ተሣይጦ ፡ ለአብራም ፡ እስመ ፡ ለሊሁ ፡ አርኰሶሙ ፡ ለግልፈዋተ ፡ አቡሁ ፡ ወእንዘ ፡ ያአትዎሙ ፡ ተግሕሠ ፡ እምፍኖት ፡ ወአንበሮሙ ፡ ወነጸሮሙ ፡ ወይቤሎሙ ፤",
+   "t": "ወአበይዎ ፡ ተሣይጦ ፡ ለአብራም ፡ እስመ ፡ ለሊሁ ፡ አርኰሶሙ ፡ ለግልፈዋተ ፡ አቡሁ ። ወእንዘ ፡ ያአትዎሙ ፡ ተግሕሠ ፡ እምፍኖት ፡ ወአንበሮሙ ፡ ወነጸሮሙ ፡ ወይቤሎሙ ፤",
    "tr": "wäʾäbäywo täśayṭo läʾäbram ʾəsmä lälihu ʾärkʷäsomu lägləfäwatä ʾäbuhu wäʾnəzä yaʾätwomu tägḥəśä ʾəmfənot wäʾänbäromu wänäṣäromu wäybelomu",
    "l": "And-they-refused-him buying from-Abram, because he-himself had-defiled the-carved-images-of his-father; and-while he-was-bringing-them-in he-turned-aside from-the-road and-set-them and-looked-at-them and-said to-them:",
    "i": "But they refused to buy from Abram, because he himself had defiled his father's carved images; and while he was bringing them in, he turned off the road, set them down, looked at them, and said to them,",
@@ -4420,7 +4406,7 @@
    ]
   },
   {
-   "t": "ወከንቱ ፡ እለ ፡ ያመልኩክሙ ፡ ወአንሰ ፡ አስተሐቀርኩክሙ ፡ ወኢትኩኑኒ ፡ አምላኪየ ፡ ወአርአየ ፡ ገጾ ፡ ለምሥራቅ ፡ ወሰፍሐ ፡ እደዊሁ ፡ ወይቤ ፤",
+   "t": "ወከንቱ ፡ እለ ፡ ያመልኩክሙ ፡ ወአንሰ ፡ አስተሐቀርኩክሙ ፡ ወኢትኩኑኒ ፡ አምላኪየ ። ወአርአየ ፡ ገጾ ፡ ለምሥራቅ ፡ ወሰፍሐ ፡ እደዊሁ ፡ ወይቤ ፤",
    "tr": "wäkäntu ʾəlä yamälkukmu wäʾänsä ʾästäḥäqärkukmu wäʾitkununi ʾämlakiyä wäʾärʾäyä gäṣo lämśəraq wäsäfḥä ʾədäwihu wäybe",
    "l": "Vain (are) those-who worship-you; as-for-me I-despise-you, and-be-not-to-me my-god.' And-he-showed his-face to-the-east and-spread his-hands and-said:",
    "i": "Vain are those who worship you. As for me, I despise you; do not be my god.' And he turned his face to the east, spread out his hands, and said,",
@@ -5024,7 +5010,7 @@
    ]
   },
   {
-   "t": "አምላኪየሰ ፡ ኩነኒ ፡ አንተ ፡ እግዚኦ ፡ ፈጣሬ ፡ ሰማያት ፡ ወምድር ፡ ፈጣሬ ፡ ፀሐይ ፡ ወወርኅ ፡ ፈጣሬ ፡ ባሕር ፡ ወየብስ ፡ ገባሬ ፡ ሰርጐ ፡ ሰማይ ፡ ወምድር ፡ ዘያስተርኢ ፡ ወዘኢያስተርኢ ፡ ገባሬ ፡ ኵሉ ፡ ኩነኒ ፡ አምላኪየ ፡ ወኪያከ ፡ ተአመንኩ ፡ ወባዕደሰ ፡ አልብየ ፡ ዘእትአመን ፡ ዘእንበሌከ ፡ እምዮም ፡ ወእምዝ ፡ አስተርአዮ ፡ ሰረገላ ፡ ዘእሳት ፡ ዘይነድድ ፡ ወፈርሀ ፡ አብራም ፡ ወወድቀ ፡ በገጹ ፡ ውስተ ፡ ምድር ፤",
+   "t": "አምላኪየሰ ፡ ኩነኒ ፡ አንተ ፡ እግዚኦ ፡ ፈጣሬ ፡ ሰማያት ፡ ወምድር ፡ ፈጣሬ ፡ ፀሐይ ፡ ወወርኅ ፡ ፈጣሬ ፡ ባሕር ፡ ወየብስ ፡ ገባሬ ፡ ሰርጐ ፡ ሰማይ ፡ ወምድር ፡ ዘያስተርኢ ፡ ወዘኢያስተርኢ ፡ ገባሬ ፡ ኵሉ ፡ ኩነኒ ፡ አምላኪየ ፡ ወኪያከ ፡ ተአመንኩ ፡ ወባዕደሰ ፡ አልብየ ፡ ዘእትአመን ፡ ዘእንበሌከ ፡ እምዮም ። ወእምዝ ፡ አስተርአዮ ፡ ሰረገላ ፡ ዘእሳት ፡ ዘይነድድ ፡ ወፈርሀ ፡ አብራም ፡ ወወድቀ ፡ በገጹ ፡ ውስተ ፡ ምድር ፤",
    "tr": "ʾämlakiyäsä kunäni ʾäntä ʾəgziʾo fäṭare sämayat wämdər fäṭare ṣ́äḥäy wäwärḫ fäṭare baḥr wäyäbs gäbare särgʷä sämay wämdər zäyastärʾi wäzäʾiyastärʾi gäbare kʷəlu kunäni ʾämlakiyä wäkiyakä täʾämänku wäbaʿdäsä ʾälbəyä zäʾtəʾämän zäʾnəbälekä ʾəmyom wäʾməz ʾästärʾäyo särägäla zäʾsat zäynädd wäfärhä ʾäbram wäwädqä bägäṣu wəstä mədr",
    "l": "'As-for-my-god, be-to-me you, O-Lord, creator-of heavens and-earth, creator-of sun and-moon, creator-of sea and-dry-land, maker-of adornment-of heaven and-earth, that-which appears and-that-which not-appears, maker-of all; be-to-me my-god. And-you I-believed-in; and-another-indeed there-is-not-to-me in-whom-I-believe, apart-from-you, from-today.' And-then appeared-to-him a-chariot of-fire which burns; and-feared Abram, and-fell on-his-face to the-ground;",
    "i": "'As for my God — be my God, you, O Lord, Creator of the heavens and the earth, Creator of sun and moon, Creator of sea and dry land, Maker of the adornment of heaven and earth, of what is seen and what is unseen, Maker of all; be my God. In you I have believed, and I have no other in whom to believe besides you, from this day.' And after this a chariot of fire, blazing, appeared to him; and Abram was afraid and fell with his face to the ground;",
@@ -6762,11 +6748,11 @@
    ]
   },
   {
-   "t": "ወአንሥኦ ፡ ወይቤሎ ፡ ኢትፍራህ ፡ ቁም ፡ ርቱዐ ፡ ወአእተተ ፡ እምኔሁ ፡ ፍርሀተ ፨ ፨ ፨ ፨",
+   "t": "ወአንሥኦ ፡ ወይቤሎ ፡ ኢትፍራህ ፡ ቁም ፡ ርቱዐ ፡ ወአእተተ ፡ እምኔሁ ፡ ፍርሀተ ፨",
    "tr": "wäʾänśəʾo wäybelo ʾitfərah qum rətuʿä wäʾäʾtätä ʾəmnehu fərhätä",
    "l": "And-he-raised-him and-said-to-him: 'Do-not-fear; stand upright'; and-removed from-him fear. . . .",
    "i": "He raised him up and said to him, 'Do not be afraid; stand upright'; and he took the fear from him. . . .",
-   "n": "No subject is stated; the verbs are 3rd masculine singular, and I take the one in the chariot to be meant (UNCERTAIN: ሰረገላ is itself masculine, so the chariot is a grammatical possibility). አንሥኦ 'he raised him' (አንሥአ). ኢትፍራህ 'do not fear' (ኢ- + subjunctive/jussive ትፍራህ, 2ms), the usual 'fear not' formula of Scripture. ቁም 'stand'. ርቱዐ 'upright' (accusative -ä, adverbial). ፍርሀተ 'fear' (accusative of ፍርሀት); አእተተ 'he removed' with እምኔሁ 'from him' (እም + ኔ- + -ሁ). The ፨ ፨ ፨ ፨ run marks the end of the chapter.",
+   "n": "No subject is stated; the verbs are 3rd masculine singular, and I take the one in the chariot to be meant (UNCERTAIN: ሰረገላ is itself masculine, so the chariot is a grammatical possibility). አንሥኦ 'he raised him' (አንሥአ). ኢትፍራህ 'do not fear' (ኢ- + subjunctive/jussive ትፍራህ, 2ms), the usual 'fear not' formula of Scripture. ቁም 'stand'. ርቱዐ 'upright' (accusative -ä, adverbial). ፍርሀተ 'fear' (accusative of ፍርሀት); አእተተ 'he removed' with እምኔሁ 'from him' (እም + ኔ- + -ሁ).",
    "words": [
     {
      "reading": "wäʾänśəʾo",
@@ -7445,7 +7431,7 @@
    ]
   },
   {
-   "t": "ኢትፍራህ ፡ እምዮም ፡ ገብርየ ፡ አንተ ፡ ወኣቀውም ፡ ኪዳንየ ፡ ምስሌከ ፡ ወምስለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ ወኣበዝኅ ፡ ዘርአከ ፡ ወኣዐቢ ፡ ስምከ ፡ ፈድፋደ ፡ ወኣወርዳ ፡ ለታቦተ ፡ ኪዳንየ ፡ ዲበ ፡ ምድር ፡ በ፯ ፡ ትውልድ ፡ እምድኅሬከ ፡ ወታንሶሱ ፡ ምስለ ፡ ዘርእከ ፡ ወትከውን ፡ መድኀኒተ ፡ ለዘመድከ ፤",
+   "t": "ኢትፍራህ ፡ እምዮም ፡ ገብርየ ፡ አንተ ፡ ወኣቀውም ፡ ኪዳንየ ፡ ምስሌከ ፡ ወምስለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ ወኣበዝኅ ፡ ዘርአከ ፡ ወኣዐቢ ፡ ስምከ ፡ ፈድፋደ ፡ ወኣወርዳ ፡ ለታቦተ ፡ ኪዳንየ ፡ ዲበ ፡ ምድር ፡ በ፯ትውልድ ፡ እምድኅሬከ ፡ ወታንሶሱ ፡ ምስለ ፡ ዘርእከ ፡ ወትከውን ፡ መድኀኒተ ፡ ለዘመድከ ፤",
    "tr": "ʾitfərah ʾəmyom gäbrəyä ʾäntä wäʾaqäwm kidanyä məslekä wämsəlä zärʾəkä ʾəmdəḫrekä wäʾabäzḫ zärʾäkä wäʾaʿäbi səmkä fädfadä wäʾawärda lätabotä kidanyä dibä mədr bäsäbʿätu təwləd ʾəmdəḫrekä wätansosu məslä zärʾəkä wätkäwn mädḫänitä läzämädkä",
    "l": "'Do-not-fear from-today; my-servant you; and-I-will-establish my-covenant with-you and-with your-seed after-you, and-I-will-multiply your-seed and-I-will-make-great your-name exceedingly; and-I-will-bring-down her, the-ark-of my-covenant, upon earth in 7 generation(s) after-you, and-she-will-walk with your-seed; and-you-will-be saviour for-your-kin;",
    "i": "'Do not be afraid from this day: you are my servant. I will establish my covenant with you and with your seed after you; I will multiply your seed and make your name very great. And I will bring down the Ark of my covenant upon the earth in seven generations after you, and it will go about with your seed; and you will be a saviour for your kin.",
@@ -8299,8 +8285,9 @@
      ]
     },
     {
-     "reading": "bäsäbʿätu",
-     "say": "basabatu",
+     "reading": "bäsäbʿätu təwləd",
+     "say": "basabatu tewled",
+     "num": "7",
      "glyphs": [
       {
        "s": "በ",
@@ -8313,25 +8300,7 @@
        "sign": "DIGIT SEVEN",
        "role": "num",
        "tr": "7"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "፯",
-       "gloss": "in 7, spoken በሰብዐቱ (bä-säbʿätu) 'in seven' (በ- + cardinal numeral; ፯ ትውልድ 'in seven generations', not an ordinal 'seventh')",
-       "g": [
-        0,
-        1
-       ]
-      }
-     ],
-     "num": "7",
-     "spoken": "በሰብዐቱ"
-    },
-    {
-     "reading": "təwləd",
-     "say": "tewled",
-     "glyphs": [
+      },
       {
        "s": "ት",
        "sign": "TE",
@@ -8360,15 +8329,18 @@
      "morph": [
       {
        "lemma": "ትውልድ",
-       "gloss": "generation (noun)",
+       "gloss": "in seven generations, spoken በሰብዐቱ ትውልድ (bä-säbʿätu təwləd) 'in seven generations' (በ- + numeral ፯ + noun, written as one word)",
        "g": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
        ]
       }
-     ]
+     ],
+     "spoken": "በሰብዐቱ ትውልድ"
     },
     {
      "reading": "ʾəmdəḫrekä",
@@ -8700,10 +8672,10 @@
      ]
     }
    ],
-   "say": "ኢትፍራህ ፡ እምዮም ፡ ገብርየ ፡ አንተ ፡ ወኣቀውም ፡ ኪዳንየ ፡ ምስሌከ ፡ ወምስለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ ወኣበዝኅ ፡ ዘርአከ ፡ ወኣዐቢ ፡ ስምከ ፡ ፈድፋደ ፡ ወኣወርዳ ፡ ለታቦተ ፡ ኪዳንየ ፡ ዲበ ፡ ምድር ፡ በሰብዐቱ ፡ ትውልድ ፡ እምድኅሬከ ፡ ወታንሶሱ ፡ ምስለ ፡ ዘርእከ ፡ ወትከውን ፡ መድኀኒተ ፡ ለዘመድከ ፤"
+   "say": "ኢትፍራህ ፡ እምዮም ፡ ገብርየ ፡ አንተ ፡ ወኣቀውም ፡ ኪዳንየ ፡ ምስሌከ ፡ ወምስለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ ወኣበዝኅ ፡ ዘርአከ ፡ ወኣዐቢ ፡ ስምከ ፡ ፈድፋደ ፡ ወኣወርዳ ፡ ለታቦተ ፡ ኪዳንየ ፡ ዲበ ፡ ምድር ፡ በሰብዐቱ ትውልድ ፡ እምድኅሬከ ፡ ወታንሶሱ ፡ ምስለ ፡ ዘርእከ ፡ ወትከውን ፡ መድኀኒተ ፡ ለዘመድከ ፤"
   },
   {
-   "t": "ወእምድኅሬሁ ፡ እፌኑ ፡ ቃልየ ፡ ለመድኀኒተ ፡ አዳም ፡ ወደቂቁ ፡ እስከ ፡ ለዓለም ፡ ወይእዜኒ ፡ እሉ ፡ አዝማዲከ ፡ ዐላዊያን ፡ ወአበዩ ፡ አምልኮትየ ፡ በርትዕ ፤",
+   "t": "ወእምድኅሬሁ ፡ እፌኑ ፡ ቃልየ ፡ ለመድኀኒተ ፡ አዳም ፡ ወደቂቁ ፡ እስከ ፡ ለዓለም ። ወይእዜኒ ፡ እሉ ፡ አዝማዲከ ፡ ዐላዊያን ፡ ወአበዩ ፡ አምልኮትየ ፡ በርትዕ ፤",
    "tr": "wäʾmədḫərehu ʾəfenu qalyä lämädḫänitä ʾädam wädäqiqu ʾəskä läʿaläm wäyʾəzeni ʾəlu ʾäzmadikä ʿälawiyan wäʾäbäyu ʾämləkotyä bärtəʿ",
    "l": "And-after-him I-will-send my-word for-salvation-of Adam and-his-children until for-ever. And-now these your-kinsmen (are) unjust, and-they-refused my-worship in-uprightness;",
    "i": "After him I will send my Word for the salvation of Adam and his children for ever. And now, these kinsmen of yours are unjust, and have refused my worship in uprightness.",
@@ -9370,7 +9342,7 @@
    ]
   },
   {
-   "t": "ወአንተሰ ፡ ዕለት ፡ እምዕለት ፡ ከመ ፡ ኢያስሕቱከ ፡ ነዓ ፡ ፃእ ፡ እምዛቲ ፡ ምድር ፡ ምድረ ፡ አበዊከ ፡ ውስተ ፡ ምድር ፡ ዘኣርእየከ ፡ አነ ፡ ወእሁቦሙ ፡ ለዘርእከ ፡ እምድኅሬከ ፡ ወሰገደ ፡ አብራም ፡ ለእግዚኣብሔር ፡ ወተአዘዘ ፡ ለአምላኩ ፤",
+   "t": "ወአንተሰ ፡ ዕለት ፡ እምዕለት ፡ ከመ ፡ ኢያስሕቱከ ፡ ነዓ ፡ ፃእ ፡ እምዛቲ ፡ ምድር ፡ ምድረ ፡ አበዊከ ፡ ውስተ ፡ ምድር ፡ ዘኣርእየከ ፡ አነ ፡ ወእሁቦሙ ፡ ለዘርእከ ፡ እምድኅሬከ ። ወሰገደ ፡ አብራም ፡ ለእግዚኣብሔር ፡ ወተአዘዘ ፡ ለአምላኩ ፤",
    "tr": "wäʾäntäsä ʿəlät ʾəmʿəlät kämä ʾiyasḥətukä näʿa ṣ́aʾ ʾəmzati mədr mədrä ʾäbäwikä wəstä mədr zäʾarʾəyäkä ʾänä wäʾhubomu läzärʾəkä ʾəmdəḫrekä wäsägädä ʾäbram läʾgəziʾabḥer wätäʾäzäzä läʾämlaku",
    "l": "But-you, day from-day, lest they-lead-you-astray: come, go-out from-this land, land-of your-fathers, to the-land which I-will-show-you, I; and-I-will-give-them to-your-seed after-you.' And-bowed Abram to-God and-obeyed his-God;",
    "i": "But you — day after day, lest they lead you astray — come, go out from this land, the land of your fathers, to the land which I will show you; and I will give it to your seed after you.' And Abram bowed down to God and obeyed his God;",
@@ -10370,7 +10342,7 @@
    "tr": "wäybelo yəkun səmkä ʾäbrəham wäwähäbo sälamä wäʿärgä wəstä sämayat",
    "l": "And-said-to-him: 'Let-be your-name Abraham'; and-he-gave-him peace and-ascended into heavens.",
    "i": "And he said to him, 'Let your name be Abraham'; and he gave him peace and went up into heaven.",
-   "n": "Genesis 17:5, the renaming አብራም → አብርሃም: from here Abraham. ይኩን 'let it be' (jussive of ኮነ). ወሀቦ 'he gave him'; ሰላመ 'peace' (a farewell blessing). ሰማያት 'heavens' is a plural form with a singular sense in English. The ፨ here ends the unit but not the paragraph.",
+   "n": "Genesis 17:5, the renaming አብራም → አብርሃም: from here Abraham. ይኩን 'let it be' (jussive of ኮነ). ወሀቦ 'he gave him'; ሰላመ 'peace' (a farewell blessing). ሰማያት 'heavens' is a plural form with a singular sense in English.",
    "words": [
     {
      "reading": "wäybelo",
@@ -13265,7 +13237,7 @@
    ]
   },
   {
-   "t": "ወቦሙ ፡ ይመውእ ፡ ፀሮ ፡ ወአዕረፈ ፡ በክብር ፡ በእግዚኣብሔር ፡ ወኀየሰ ፡ ወተሞገሰ ፡ እምእለ ፡ ቅድሜሁ ፤",
+   "t": "ወቦሙ ፡ ይመውእ ፡ ፀሮ ። ወአዕረፈ ፡ በክብር ፡ በእግዚኣብሔር ፡ ወኀየሰ ፡ ወተሞገሰ ፡ እምእለ ፡ ቅድሜሁ ፤",
    "tr": "wäbomu yəmäwʾ ṣ́äro wäʾäʿräfä bäkbər bäʾgəziʾabḥer wäḫäyäsä wätämogäsä ʾəmʾəlä qədmehu",
    "l": "And-with-them he-overcame his-enemy, and-rested in-glory in-God, and-excelled and-was-praised above those before-him;",
    "i": "With them he defeated his enemy, and he rested in glory in God, and he surpassed and was esteemed above those before him;",
@@ -13715,11 +13687,11 @@
    ]
   },
   {
-   "t": "ኀየሰ ፡ ወከብረ ፡ ወተለዐለ ፨ ፨ ፨ ፨ ፨ ፨",
+   "t": "ኀየሰ ፡ ወከብረ ፡ ወተለዐለ ፨",
    "tr": "ḫäyäsä wäkäbrä wätäläʿälä",
    "l": "He-excelled and-became-glorious and-was-exalted. . . .",
    "i": "He excelled and was honoured and was exalted. . . .",
-   "n": "ተለዐለ 'he was exalted' (the ተ- stem of a verb ለዐለ 'be high', from the root of ላዕል 'high, above'); ከብረ 'he was honoured / became glorious' — the verb of the book's title word ክብር 'glory'. A six-fold ፨ ends the chapter.",
+   "n": "ተለዐለ 'he was exalted' (the ተ- stem of a verb ለዐለ 'be high', from the root of ላዕል 'high, above'); ከብረ 'he was honoured / became glorious' — the verb of the book's title word ክብር 'glory'.",
    "words": [
     {
      "reading": "ḫäyäsä",
@@ -14031,7 +14003,7 @@
    "say": "ዐሠርቱ ወኀምስቱ ፡ በእንተ ፡ ይስሐቅ ፡ ወያዕቆብ ።"
   },
   {
-   "t": "ወነግሠ ፡ ይስሐቅ ፡ ወልዱ ፡ ወውእቱኒ ፡ ኢተዐደወ ፡ እምትእዛዙ ፡ ለእግዚኣብሔር ፡ ወኮነ ፡ ንጹሕ ፡ በነፍሱ ፡ ወበሥጋሁ ፡ ወአዕረፈ ፡ በክብር ፡ ወነግሠ ፡ ያዕቆብ ፡ ወልዱ ፡ ወውእቱኒ ፡ ኢተዐደወ ፡ እምትእዛዙ ፡ ለእግዚኣብሔር ፤",
+   "t": "ወነግሠ ፡ ይስሐቅ ፡ ወልዱ ፡ ወውእቱኒ ፡ ኢተዐደወ ፡ እምትእዛዙ ፡ ለእግዚኣብሔር ፡ ወኮነ ፡ ንጹሕ ፡ በነፍሱ ፡ ወበሥጋሁ ፡ ወአዕረፈ ፡ በክብር ። ወነግሠ ፡ ያዕቆብ ፡ ወልዱ ፡ ወውእቱኒ ፡ ኢተዐደወ ፡ እምትእዛዙ ፡ ለእግዚኣብሔር ፤",
    "tr": "wänägśä yəsḥäq wäldu wäwʾətuni ʾitäʿädäwä ʾəmtəʾzazu läʾgəziʾabḥer wäkonä nəṣuḥ bänäfsu wäbäśgahu wäʾäʿräfä bäkbər wänägśä yaʿqob wäldu wäwʾətuni ʾitäʿädäwä ʾəmtəʾzazu läʾgəziʾabḥer",
    "l": "And-reigned Isaac his-son, and-he-also not-transgressed from-his-commandment of-God, and-was pure in-his-self and-in-his-body, and-rested in-glory. And-reigned Jacob his-son, and-he-also not-transgressed from-his-commandment of-God;",
    "i": "And his son Isaac reigned, and he also did not transgress the commandment of God; he was pure in soul and in body, and he rested in glory. And his son Jacob reigned, and he also did not transgress the commandment of God;",
@@ -14979,11 +14951,11 @@
    ]
   },
   {
-   "t": "ወኮነ ፡ ብዙኅ ፡ ንዋዩ ፡ ወደቂቁ ፡ ወባረኮ ፡ እግዚኣብሔር ፡ ወአዕረፈ ፡ በክብር ፨ ፨ ፨ ፨ ፨ ፨ ፨ ፨",
+   "t": "ወኮነ ፡ ብዙኅ ፡ ንዋዩ ፡ ወደቂቁ ፡ ወባረኮ ፡ እግዚኣብሔር ፡ ወአዕረፈ ፡ በክብር ፨",
    "tr": "wäkonä bəzuḫ nəwayu wädäqiqu wäbaräko ʾəgziʾabḥer wäʾäʿräfä bäkbər",
    "l": "and-was many his-wealth and-his-sons, and-God blessed-him, and-rested in-glory. . . .",
    "i": "and his wealth and his sons became many, and God blessed him, and he rested in glory. . . .",
-   "n": "ኮነ ብዙኅ ንዋዩ ወደቂቁ: 'was many his goods and his sons' — the verb and adjective stay singular before a compound subject. ንዋይ 'goods, wealth' (ንዋዩ = ንዋይ + -ሁ); ደቂቅ 'sons, children' (plural of ወልድ in the sense 'sons'). The eightfold ፨ is the printed run; it ends the chapter.",
+   "n": "ኮነ ብዙኅ ንዋዩ ወደቂቁ: 'was many his goods and his sons' — the verb and adjective stay singular before a compound subject. ንዋይ 'goods, wealth' (ንዋዩ = ንዋይ + -ሁ); ደቂቅ 'sons, children' (plural of ወልድ in the sense 'sons'). it ends the chapter.",
    "words": [
     {
      "reading": "wäkonä",
@@ -15456,11 +15428,11 @@
    "say": "ዐሠርቱ ወስድስቱ ፡ በእንተ ፡ ሮቤል ።"
   },
   {
-   "t": "ወእምድኅሬሁ ፡ ሮቤል ፡ በኰሩ ፡ ለያዕቆብ ፡ ተዐደወ ፡ ትእዛዘ ፡ እግዚኣብሔር ፡ ወፈለሰት ፡ መንግሥት ፡ እምኔሁ ፡ ወእምዘርኡ ፡ በእንተ ፡ ዘአርኰሰ ፡ ብእሲተ ፡ አቡሁ ፡ እስመ ፡ ኢርቱዕ ፡ ተዐድዎ ፡ ሕግ ፡ ዘአዘዘ ፡ እግዚኣብሔር ፤",
-   "tr": "wäʾmədḫərehu robel bäkʷäru läyaʿqob täʿädäwä təʾzazä ʾəgziʾabḥer wäfäläsät mängəśt ʾəmnehu wäʾməzärʾu bäʾnətä zäʾärkʷäsä bəʾsitä ʾäbuhu ʾəsmä ʾirtuʿ täʿädwo ḥəg zäʾäzäzä ʾəgziʾabḥer",
+   "t": "ወእምድኅሬሁ ፡ ሮቤል ፡ በኵሩ ፡ ለያዕቆብ ፡ ተዐደወ ፡ ትእዛዘ ፡ እግዚኣብሔር ፡ ወፈለሰት ፡ መንግሥት ፡ እምኔሁ ፡ ወእምዘርኡ ፡ በእንተ ፡ ዘአርኰሰ ፡ ብእሲተ ፡ አቡሁ ፡ እስመ ፡ ኢርቱዕ ፡ ተዐድዎ ፡ ሕግ ፡ ዘአዘዘ ፡ እግዚኣብሔር ፤",
+   "tr": "wäʾmədḫərehu robel bäkʷru läyaʿqob täʿädäwä təʾzazä ʾəgziʾabḥer wäfäläsät mängəśt ʾəmnehu wäʾməzärʾu bäʾnətä zäʾärkʷäsä bəʾsitä ʾäbuhu ʾəsmä ʾirtuʿ täʿädwo ḥəg zäʾäzäzä ʾəgziʾabḥer",
    "l": "And-after-him Reuben, his-firstborn of-Jacob, transgressed the-commandment-of God, and-passed the-kingdom from-him and-from-his-seed because-he defiled the-wife-of his-father, since not (was) right the-transgressing (of) the-law which commanded God;",
    "i": "After him, Reuben, Jacob's firstborn, transgressed the commandment of God, and the kingdom passed from him and from his seed, because he defiled his father's wife; for it was not right to transgress the law that God had commanded.",
-   "n": "በኰሩ ለያዕቆብ 'his firstborn, Jacob's' (the suffix + ለ- genitive again). ተዐደወ ትእዛዘ 'he transgressed the commandment' — ተዐደወ takes the accusative directly here (elsewhere እም- 'away from'). ፈለሰት 'it moved, passed' is feminine, agreeing with መንግሥት 'kingdom'. Genesis 35:22 and 49:3–4 (Reuben loses the firstborn's rights). ዘአርኰሰ ብእሲተ አቡሁ 'that he defiled the wife of his father'; በእንተ ዘ- 'because of the fact that'. ኢርቱዕ 'not right' (ኢ- + ርቱዕ 'straight, right'), the predicate of a nominal clause. ተዐድዎ I read as the verbal noun of ተዐደወ, 'the transgressing' (compare ተዐዲዎ ማሕላ in ch. 11, and ተሣይጦ in ch. 13): 'it was not right to transgress the law'. UNCERTAIN: the same letters could also be a perfect with -o ('they transgressed it'), but the ch. 11 parallel favours the verbal noun. ዘአዘዘ እግዚኣብሔር 'which commanded God': verb before subject.",
+   "n": "በኵሩ ለያዕቆብ 'his firstborn, Jacob's' (the suffix + ለ- genitive again). ተዐደወ ትእዛዘ 'he transgressed the commandment' — ተዐደወ takes the accusative directly here (elsewhere እም- 'away from'). ፈለሰት 'it moved, passed' is feminine, agreeing with መንግሥት 'kingdom'. Genesis 35:22 and 49:3–4 (Reuben loses the firstborn's rights). ዘአርኰሰ ብእሲተ አቡሁ 'that he defiled the wife of his father'; በእንተ ዘ- 'because of the fact that'. ኢርቱዕ 'not right' (ኢ- + ርቱዕ 'straight, right'), the predicate of a nominal clause. ተዐድዎ I read as the verbal noun of ተዐደወ, 'the transgressing' (compare ተዐዲዎ ማሕላ in ch. 11, and ተሣይጦ in ch. 13): 'it was not right to transgress the law'. UNCERTAIN: the same letters could also be a perfect with -o ('they transgressed it'), but the ch. 11 parallel favours the verbal noun. ዘአዘዘ እግዚኣብሔር 'which commanded God': verb before subject.",
    "p": true,
    "words": [
     {
@@ -15562,8 +15534,8 @@
      ]
     },
     {
-     "reading": "bäkʷäru",
-     "say": "bakwaru",
+     "reading": "bäkʷru",
+     "say": "bakwru",
      "glyphs": [
       {
        "s": "በ",
@@ -15572,10 +15544,10 @@
        "tr": "bä"
       },
       {
-       "s": "ኰ",
-       "sign": "KWA",
+       "s": "ኵ",
+       "sign": "KWE",
        "role": "phon",
-       "tr": "kʷä"
+       "tr": "kʷə"
       },
       {
        "s": "ሩ",
@@ -15587,7 +15559,7 @@
      "morph": [
       {
        "lemma": "በኵር",
-       "gloss": "his firstborn (noun + -u 'his'; ሮቤል በኰሩ ለያዕቆብ 'Reuben, his firstborn, Jacob's')",
+       "gloss": "his firstborn (noun + -ሁ '3ms his', contracted)",
        "g": [
         0,
         1,
@@ -16411,11 +16383,11 @@
    ]
   },
   {
-   "t": "ወረገሞ ፡ አቡሁ ፡ ወተምዖ ፡ እግዚአብሔር ፡ ወኮነ ፡ ሕጹጸ ፡ እምአኀዊሁ ፡ ወደቂቁ ፡ ኮኑ ፡ ዝልጉሳነ ፡ ወዕቡቃነ ፤",
-   "tr": "wärägämo ʾäbuhu wätämʿo ʾəgziʾäbḥer wäkonä ḥəṣuṣä ʾəmʾäḫäwihu wädäqiqu konu zəlgusanä wäʿbuqanä",
+   "t": "ወረገሞ ፡ አቡሁ ፡ ወተምዖ ፡ እግዚኣብሔር ፡ ወኮነ ፡ ሕጹጸ ፡ እምአኀዊሁ ፡ ወደቂቁ ፡ ኮኑ ፡ ዝልጉሳነ ፡ ወዕቡቃነ ፤",
+   "tr": "wärägämo ʾäbuhu wätämʿo ʾəgziʾabḥer wäkonä ḥəṣuṣä ʾəmʾäḫäwihu wädäqiqu konu zəlgusanä wäʿbuqanä",
    "l": "And-cursed-him his-father, and-God was-angry-at-him, and-he-became inferior to-his-brothers, and-his-sons became ዝልጉሳን and ዕቡቃን;",
    "i": "His father cursed him, and God was angry with him, and he became inferior to his brothers; and his sons became feeble and contemptible;",
-   "n": "ረገሞ 'he cursed him'; ተምዖ 'he was angry with him' (ተምዐ). ሕጹጸ 'lacking, deficient', the predicate accusative after ኮነ; እምአኀዊሁ 'than his brothers' (comparative እም-). UNCERTAIN: ዝልጉሳነ ወዕቡቃነ — two rare plural accusatives that I cannot check without Dillmann; the sense 'feeble, debased' is a guess from context (the sons suffer for the father's sin). They are predicates after ኮኑ 'they became'.",
+   "n": "ረገሞ 'he cursed him'; ተምዖ 'he was angry with him' (ተምዐ). ሕጹጸ 'lacking, deficient', the predicate accusative after ኮነ; እምአኀዊሁ 'than his brothers' (comparative እም-). UNCERTAIN: ዝልጉሳነ ወዕቡቃነ — two rare plural accusatives that I cannot check; the sense 'feeble, debased' is a guess from context (the sons suffer for the father's sin). They are predicates after ኮኑ 'they became'.",
    "words": [
     {
      "reading": "wärägämo",
@@ -16537,7 +16509,7 @@
      ]
     },
     {
-     "reading": "ʾəgziʾäbḥer",
+     "reading": "ʾəgziʾabḥer",
      "say": "egziabher",
      "glyphs": [
       {
@@ -16559,10 +16531,10 @@
        "tr": "zi"
       },
       {
-       "s": "አ",
-       "sign": "GLOTTAL A",
+       "s": "ኣ",
+       "sign": "GLOTTAL AA",
        "role": "phon",
-       "tr": "ʾä"
+       "tr": "ʾa"
       },
       {
        "s": "ብ",
@@ -16896,11 +16868,11 @@
    ]
   },
   {
-   "t": "ወእንዘ ፡ ለሊሁ ፡ በኴር ፡ ተሀይደ ፡ መንግሥት ፡ እምኔሁ ፡ ወነግሠ ፡ ይሁዳ ፡ እኁሁ ፡ ዘይንእስ ፤",
-   "tr": "wäʾnəzä lälihu bäkʷer tähäydä mängəśt ʾəmnehu wänägśä yəhuda ʾəḫuhu zäynəʾs",
+   "t": "ወእንዘ ፡ ለሊሁ ፡ በኵር ፡ ተሀይደ ፡ መንግሥት ፡ እምኔሁ ። ወነግሠ ፡ ይሁዳ ፡ እኁሁ ፡ ዘይንእስ ፤",
+   "tr": "wäʾnəzä lälihu bäkʷr tähäydä mängəśt ʾəmnehu wänägśä yəhuda ʾəḫuhu zäynəʾs",
    "l": "And-while he-himself (was) firstborn, was-taken-away the-kingdom from-him, and-reigned Judah his-brother, who (is) younger;",
    "i": "Though he himself was the firstborn, the kingdom was taken away from him, and Judah, his younger brother, reigned;",
-   "n": "እንዘ ለሊሁ በኴር 'while he himself (was) firstborn' (a concessive 'although'); the 'to be' verb is left out, as usual in nominal clauses. ተሀይደ 'was taken away' (passive of ሀይደ). ዘይንእስ 'who is small / younger'. Judah is Jacob's fourth son (Genesis 49:8–10, the sceptre of Judah).",
+   "n": "እንዘ ለሊሁ በኵር 'while he himself (was) firstborn' (a concessive 'although'); the 'to be' verb is left out, as usual in nominal clauses. ተሀይደ 'was taken away' (passive of ሀይደ). ዘይንእስ 'who is small / younger'. Judah is Jacob's fourth son (Genesis 49:8–10, the sceptre of Judah).",
    "words": [
     {
      "reading": "wäʾnəzä",
@@ -16980,8 +16952,8 @@
      ]
     },
     {
-     "reading": "bäkʷer",
-     "say": "bakwer",
+     "reading": "bäkʷr",
+     "say": "bakwr",
      "glyphs": [
       {
        "s": "በ",
@@ -16990,10 +16962,10 @@
        "tr": "bä"
       },
       {
-       "s": "ኴ",
-       "sign": "KWEE",
+       "s": "ኵ",
+       "sign": "KWE",
        "role": "phon",
-       "tr": "kʷe"
+       "tr": "kʷə"
       },
       {
        "s": "ር",
@@ -17453,7 +17425,7 @@
    ]
   },
   {
-   "t": "ወተባረከ ፡ ዘርኡ ፡ ወሠነየ ፡ መንግሥቱ ፡ ወተባረኩ ፡ ደቂቁ ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ፋሬስ ፡ ወልዱ ፤",
+   "t": "ወተባረከ ፡ ዘርኡ ፡ ወሠነየ ፡ መንግሥቱ ፡ ወተባረኩ ፡ ደቂቁ ። ወእምድኅሬሁ ፡ ነግሠ ፡ ፋሬስ ፡ ወልዱ ፤",
    "tr": "wätäbaräkä zärʾu wäśänäyä mängəśtu wätäbaräku däqiqu wäʾmədḫərehu nägśä fares wäldu",
    "l": "And-was-blessed his-seed, and-was-fair his-kingdom, and-were-blessed his-sons; and-after-him reigned Perez his-son;",
    "i": "His seed was blessed, his kingdom was fair, and his sons were blessed; and after him his son Perez reigned;",
@@ -18278,15 +18250,15 @@
    ]
   },
   {
-   "t": "ወእም ፡ ድኅሬሁ ፡ ነግሠ ፡ አራም ፡ ወልዱ ፤",
-   "tr": "wäʾm dəḫrehu nägśä ʾäram wäldu",
+   "t": "ወእምድኅሬሁ ፡ ነግሠ ፡ አራም ፡ ወልዱ ፤",
+   "tr": "wäʾmədḫərehu nägśä ʾäram wäldu",
    "l": "and-after-him reigned Aram his-son;",
    "i": "and after him his son Aram reigned;",
-   "n": "ወእም ፡ ድኅሬሁ is printed with a space between እም and ድኅሬሁ — one word split in the source (እምድኅሬሁ); I keep the source as is. አራም Aram (Matthew 1:3–4, Ram).",
+   "n": "ወእምድኅሬሁ 'and after him' (እም- + ድኅረ + -ሁ); አራም Aram (Matthew 1:3–4, Ram).",
    "words": [
     {
-     "reading": "wäʾm",
-     "say": "wam",
+     "reading": "wäʾmədḫərehu",
+     "say": "wamedherehu",
      "glyphs": [
       {
        "s": "ወ",
@@ -18305,24 +18277,7 @@
        "sign": "ME",
        "role": "phon",
        "tr": "mə"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "እም",
-       "gloss": "and from (ወ- 'and' + preposition; here with the next word, ወእም ድኅረ 'and after')",
-       "g": [
-        0,
-        1,
-        2
-       ]
-      }
-     ]
-    },
-    {
-     "reading": "dəḫrehu",
-     "say": "dehrehu",
-     "glyphs": [
+      },
       {
        "s": "ድ",
        "sign": "DE",
@@ -18351,12 +18306,15 @@
      "morph": [
       {
        "lemma": "ድኅረ",
-       "gloss": "after him (preposition/noun + -hu 'him')",
+       "gloss": "and after him (ወ- 'and' + እም- 'from' + preposition with 3ms suffix -ሁ)",
        "g": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6
        ]
       }
      ]
@@ -19375,7 +19333,7 @@
    ]
   },
   {
-   "t": "ወእምድኅሬሁ ፡ ነግሠ ፡ እሴይ ፡ ወልዱ ፡ ወመንግሥተ ፡ ዘእቤ ፡ በረከተ ፡ አብ ፡ ላዕለ ፡ ወልድ ፡ ከመ ፡ ይትባረክ ፡ በሠናይ ፤",
+   "t": "ወእምድኅሬሁ ፡ ነግሠ ፡ እሴይ ፡ ወልዱ ። ወመንግሥተ ፡ ዘእቤ ፡ በረከተ ፡ አብ ፡ ላዕለ ፡ ወልድ ፡ ከመ ፡ ይትባረክ ፡ በሠናይ ፤",
    "tr": "wäʾmədḫərehu nägśä ʾəsey wäldu wämängəśtä zäʾbe bäräkätä ʾäb laʿlä wäld kämä yətbaräk bäśänay",
    "l": "and-after-him reigned Jesse his-son; and-the-kingdom which I-speak-of (is) blessing-of father upon son, that he-be-blessed in-good;",
    "i": "and after him his son Jesse reigned; and the kingdom I speak of is a father's blessing upon a son, that he may be blessed with what is good;",
@@ -19906,7 +19864,7 @@
    "tr": "wämängəśtəsä laʿlä ʾəsraʾel ʾəmdəḫrä motä ʾəsey nägśä dawit bäṣdəq wäbärtəʿ wäbäyäwhät",
    "l": "And-the-kingdom indeed over Israel, after died Jesse, reigned David in-righteousness and-in-uprightness and-in-simplicity.",
    "i": "As for the kingdom over Israel, after Jesse died, David reigned in righteousness, uprightness, and simplicity.",
-   "n": "መንግሥትሰ 'as for the kingdom' (topic with -ሰ). እምድኅረ ሞተ እሴይ 'after died Jesse' (verb before subject, the usual order). ነግሠ ዳዊት 'reigned David'. የውሀት 'gentleness, innocence' (cf. Psalm 78:72). ፨ ends the part.",
+   "n": "መንግሥትሰ 'as for the kingdom' (topic with -ሰ). እምድኅረ ሞተ እሴይ 'after died Jesse' (verb before subject, the usual order). ነግሠ ዳዊት 'reigned David'. የውሀት 'gentleness, innocence' (cf. Psalm 78:72).",
    "words": [
     {
      "reading": "wämängəśtəsä",
@@ -20449,12 +20407,12 @@
   "በእግዚኣብሔር": "እግዚአብሔር — in God (በ- + noun)",
   "በከመ": "ከመ — according as, just as (በ- + ከመ, conjunction)",
   "በክብር": "ክብር — in/by glory, honour (በ- + noun)",
-  "በኰሩ": "በኵር — his firstborn (noun + -u 'his'; ሮቤል በኰሩ ለያዕቆብ 'Reuben, his firstborn, Jacob's')",
-  "በኴር": "በኵር — firstborn (noun/adjective)",
+  "በኵሩ": "በኵር — his firstborn (noun + -ሁ '3ms his', contracted)",
+  "በኵር": "በኵር — firstborn (noun/adjective)",
   "በዝጋናተ": "ዝጋና — with collars, neck-chains (በ- + noun, plural; uncertain)",
   "በገጹ": "ገጽ — on his face (በ- + noun + -u 'his')",
   "በጽድቅ": "ጽድቅ — in righteousness (በ- + noun)",
-  "በ፯": "፯ — in 7, spoken በሰብዐቱ (bä-säbʿätu) 'in seven' (በ- + cardinal numeral; ፯ ትውልድ 'in seven generations', not an ordinal 'seventh')",
+  "በ፯ትውልድ": "ትውልድ — in seven generations, spoken በሰብዐቱ ትውልድ (bä-säbʿätu təwləd) 'in seven generations' (በ- + numeral ፯ + noun, written as one word)",
   "ባሕር": "ባሕር — sea (noun)",
   "ባረኮ": "ባረከ — he blessed him (3ms perfect, b-r-k + -ኦ 'him')",
   "ባዖስ": "ባዖስ — Boaz (proper name)",
@@ -20473,7 +20431,6 @@
   "ትሰመዩ": "ተሰምየ — you are called (2mp imperfect, passive of ሰመየ)",
   "ትእዛዘ": "ትእዛዝ — commandment (noun; construct 'commandment of')",
   "ትክሉ": "ክህለ — you are able (2mp imperfect, k-h-l)",
-  "ትውልድ": "ትውልድ — generation (noun)",
   "ኀየሰ": "ኀየሰ — he excelled, was good (3ms perfect, ḫ-y-s)",
   "ኅብስተ": "ኅብስት — bread (noun; accusative)",
   "ነአሶን": "ነአሶን — Nahshon (proper name)",
@@ -20545,7 +20502,6 @@
   "እንዘ": "እንዘ — while, whilst (conjunction) · concessive 'although' (እንዘ ለሊሁ በኴር 'although he himself was firstborn'; ch. 16)",
   "እደ": "እድ — hand (noun; construct 'hand of')",
   "እደዊሁ": "እድ — his hands (noun, plural እደው + -hu)",
-  "እግዚአብሔር": "እግዚአብሔር — God, the Lord",
   "እግዚኣብሔር": "እግዚአብሔር — God, the Lord",
   "እግዚኦ": "እግዚእ — O Lord (vocative of እግዚእ)",
   "እፌኑ": "ፈነወ — I will send (1s imperfect, f-n-w)",
@@ -20622,7 +20578,6 @@
   "ወኣወርዳ": "አወረደ — and I will bring her down (ወ- 'and' + 1s imperfect, causative አ- stem of ወረደ, w-r-d; + -ኣ 'her')",
   "ወኣዐቢ": "አዐበየ — and I will make great (ወ- + 1s imperfect, causative, ʿ-b-y)",
   "ወእሁቦሙ": "ወሀበ — and I will give them (ወ- + 1s imperfect, w-h-b + -ሙ 'them')",
-  "ወእም": "እም — and from (ወ- 'and' + preposition; here with the next word, ወእም ድኅረ 'and after')",
   "ወእምዘርኡ": "ዘርእ — and from his seed (ወ- + እም- + noun + -u 'his')",
   "ወእምዝ": "እምዝ — and then, thereafter",
   "ወእምድኅሬሁ": "ድኅረ — and after him (ወ- 'and' + እም- 'from' + preposition with 3ms suffix -ሁ)",
@@ -20664,7 +20619,6 @@
   "ውእቱኒ": "ውእቱ — he also (3ms pronoun + enclitic -ኒ)",
   "ዐላዊያን": "ዐላዊ — unjust, wrongdoing (adjective/noun, plural)",
   "ዐሠርተ": "ዐሠርቱ — ten (numeral; construct/accusative ዐሠርተ)",
-  "ዓመተ": "ዓመት — year (accusative/construct, noun)",
   "ዕለት": "ዕለት — day (noun)",
   "ዕፅ": "ዕፅ — wood, tree (noun)",
   "ዘርአከ": "ዘርእ — your seed (noun + -ka '2ms your')",
@@ -20708,7 +20662,6 @@
   "ዲበ": "ዲበ — upon, on (preposition)",
   "ዲባጋተ": "ዲባግ — brocade, fine garment (noun, plural accusative; uncertain)",
   "ዳዊት": "ዳዊት — David (proper name)",
-  "ድኅሬሁ": "ድኅረ — after him (preposition/noun + -hu 'him')",
   "ገቢረ": "ገብረ — to do, doing (infinitive/verbal noun of ገብረ, accusative)",
   "ገባሬ": "ገባሪ — doer, worker (construct 'worker of')",
   "ገብርየ": "ገብር — my servant (noun + -ya '1s my')",
@@ -20726,7 +20679,7 @@
   "ፈጣሬ": "ፈጣሪ — creator (construct 'creator of')",
   "ፋሬስ": "ፋሬስ — Perez (proper name)",
   "ፍርሀተ": "ፍርሀት — fear (construct 'fear of')",
-  "፲ወ፪": "፲ወ፪ — 12, spoken ዐሠርቱ ወክልኤቱ (ʿäśärtu wä-kəlʾetu) 'twelve' (numeral)",
+  "፲ወ፪ዓመተ": "ዓመት — twelve years, spoken ዐሠርቱ ወክልኤቱ ዓመተ (ʿäśärtu wä-kəlʾetu ʿamätä) 'twelve years' (numeral ፲ወ፪ + accusative of ዓመት, written as one word)",
   "፲ወ፫": "፲ወ፫ — 13, spoken ዐሠርቱ ወሠለስቱ (ʿäśärtu wä-śälästu) 'thirteen' (numeral)",
   "፲ወ፬": "፲ወ፬ — 14, spoken ዐሠርቱ ወአርባዕቱ (ʿäśärtu wä-ʾärbaʿtu) 'fourteen' (numeral)",
   "፲ወ፭": "፲ወ፭ — 15, spoken ዐሠርቱ ወኀምስቱ (ʿäśärtu wä-ḫaməstu) 'fifteen' (numeral)",

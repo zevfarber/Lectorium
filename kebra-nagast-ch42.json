@@ -6,14 +6,14 @@
  "workEn": "The Glory of Kings",
  "id": "kebra-nagast-ch42",
  "title": "ክብረ ነገሥት",
- "draftNote": "Geʿez as in HaCohen's Unicode text of Bezold (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
+ "draftNote": "Geʿez read from Bezold's printed pages (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
  "titleEn": "The Glory of Kings — The Ten Commandments and the Forbidden Unions (ch. 42)",
  "part": "ch. 42 — The Ten Commandments and the Forbidden Unions",
- "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 42; the 1905 book is in the public domain. The Geʿez here was not transcribed from the book by us: it is copied from Ran HaCohen's Unicode version (tau.ac.il/~hacohen/KN), which corrects and reformats Michal Jerabek's 1995 digitization. It has not yet been compared with Bezold's printed page. Notice that comes with the digitization, for the Geʿez text: “1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague. Permission to use, copy, and distribute this text, for any NONCOMMERCIAL purpose is hereby granted without fee, provided that the copyright notice and this permission notice appear in all copies of this text. This text cannot be sold under any circumstances.” Unicode version © Ran HaCohen, free for noncommercial use. For this reason the Kebra Nagast is free to every reader of Lectorium. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
+ "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 42; the 1905 book is in the public domain. The Geʿez of this chapter was transcribed for Lectorium directly from the pages of the 1905 book (pp. 41–44, scan of the University of Bonn library), read from the page images; every place where an older typed copy differed was then looked at again on the page. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
  "about": "The commandments of Exodus 20 are recited in the voice of God, followed by the laws of forbidden sexual unions from Leviticus 18, worked through relative by relative, and a closing charge to sanctify body and soul to the Lord, ending in praise.",
  "sentences": [
   {
-   "t": "፵፪ ፡ በእንተ ፡ ፲ ፡ ቃላት ።",
+   "t": "፵፪ ፡ በእንተ ፡ ፲ቃላት ።",
    "tr": "ʾärbəʿa wäkləʾetu bäʾnətä ʿäśärtu qalat",
    "l": "42. Concerning 10 words.",
    "i": "Chapter 42: Concerning the Ten Words",
@@ -93,32 +93,16 @@
      ]
     },
     {
-     "reading": "ʿäśärtu",
-     "say": "asartu",
+     "reading": "ʿäśärtu qalat",
+     "say": "asartu qalat",
+     "num": "10",
      "glyphs": [
       {
        "s": "፲",
        "sign": "NUMBER TEN",
        "role": "num",
        "tr": "10"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "፲",
-       "gloss": "10, spoken ዐሠርቱ (ʿäśärtu) 'ten' (numeral)",
-       "g": [
-        0
-       ]
-      }
-     ],
-     "num": "10",
-     "spoken": "ዐሠርቱ"
-    },
-    {
-     "reading": "qalat",
-     "say": "qalat",
-     "glyphs": [
+      },
       {
        "s": "ቃ",
        "sign": "QAA",
@@ -141,17 +125,19 @@
      "morph": [
       {
        "lemma": "ቃል",
-       "gloss": "word, utterance (plural ቃላት, external fem. plural, genitive after በእንተ)",
+       "gloss": "ten words, the Ten Commandments, spoken ዐሠርቱ ቃላት (ʿäśärtu qalat) 'ten words' (numeral ፲ + plural of ቃል 'word', written as one word)",
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
-     ]
+     ],
+     "spoken": "ዐሠርቱ ቃላት"
     }
    ],
-   "say": "አርብዓ ወክልኤቱ ፡ በእንተ ፡ ዐሠርቱ ፡ ቃላት ።"
+   "say": "አርብዓ ወክልኤቱ ፡ በእንተ ፡ ዐሠርቱ ቃላት ።"
   },
   {
    "t": "ወስምዑ ፡ እስራኤል ፡ ዘተአዘዘ ፡ እምእግዚኣብሔር ፡ ከመ ፡ ትዕቀቡ ፡ ኪያሁ ።",
@@ -490,7 +476,7 @@
    "tr": "wäybe ʾänä wəʾtu ʾəgziʾabḥer ʾämlakkä zäʾäwṣ́aʾkukä ʾəmnä mədrä gəbṣ wäʾmənä betä qəne",
    "l": "And-said: I he God, your-God, who-I-brought-out-you from land-of Egypt and-from house-of servitude;",
    "i": "And he said: I am the Lord your God, who brought you out of the land of Egypt and out of the house of servitude;",
-   "n": "Exodus 20:2. ይቤ 'he said' is the suppletive perfect of ብህለ (no ordinary perfect of ብህለ is used), and the speaker is God. አነ ውእቱ is 'I, he', the pronoun doing the work of 'am'. እግዚኣብሔር is the divine name: 'God' in l (the house rendering), 'the Lord' in i while God himself speaks in scriptural quotation. The suffix -ከ 'your (2ms)' on አምላክከ will recur on almost every noun in this chapter. ዘአውፃእኩከ is ዘ- 'who' + አውፃእኩ, the 1cs perfect of the causative of ወፅአ 'go out' ('I caused to go out, I brought out'), + -ከ 'you'; the verb agrees with 'I' even after ዘ. ምድረ ግብጽ and ቤተ ቅኔ are construct chains ('land-of Egypt', 'house-of ቅኔ'); ቅኔ here I take as 'service, servitude' (?), the same word as in ግብረ ቅኔ in sentence 9; hence 'house of servitude' (a noun of forced service; it can also mean 'poetry', which does not fit).",
+   "n": "Exodus 20:2. ይቤ 'he said' is the suppletive perfect of ብህለ (no ordinary perfect of ብህለ is used), and the speaker is God. አነ ውእቱ is 'I, he', the pronoun doing the work of 'am'. እግዚኣብሔር is the divine name: 'God' in the literal line, 'the Lord' in the other while God himself speaks in scriptural quotation. The suffix -ከ 'your (2ms)' on አምላክከ will recur on almost every noun in this chapter. ዘአውፃእኩከ is ዘ- 'who' + አውፃእኩ, the 1cs perfect of the causative of ወፅአ 'go out' ('I caused to go out, I brought out'), + -ከ 'you'; the verb agrees with 'I' even after ዘ. ምድረ ግብጽ and ቤተ ቅኔ are construct chains ('land-of Egypt', 'house-of ቅኔ'); ቅኔ here I take as 'service, servitude' (?), the same word as in ግብረ ቅኔ in sentence 9; hence 'house of servitude' (a noun of forced service; it can also mean 'poetry', which does not fit).",
    "words": [
     {
      "reading": "wäybe",
@@ -2699,7 +2685,7 @@
    ]
   },
   {
-   "t": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ፼ ፡ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።",
+   "t": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ፼ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።",
    "tr": "wäʾgäbr məḥrätä ʾəskä ʿäśärtu ʾäʾlaf təwləd läʾlä yafäqruni wäyäʿäqbu təʾzazyä",
    "l": "And-I-do mercy until 10,000 generation to-those who-love-me and-keep my-commandment.",
    "i": "and I show mercy, as far as ten thousand generations, to those who love me and keep my commandment.",
@@ -2832,32 +2818,16 @@
      ]
     },
     {
-     "reading": "ʿäśärtu ʾäʾlaf",
-     "say": "asartu alaf",
+     "reading": "ʿäśärtu ʾäʾlaf təwləd",
+     "say": "asartu alaf tewled",
+     "num": "10000",
      "glyphs": [
       {
        "s": "፼",
        "sign": "NUMBER TEN THOUSAND",
        "role": "num",
        "tr": "10000"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "፼",
-       "gloss": "10,000, spoken ዐሠርቱ አእላፍ (ʿäśärtu ʾäʾəlaf) 'ten thousand' (?) (numeral, Ethiopic digit ፼; the exact spoken word is uncertain, ትእልፊት being another word for a myriad (?))",
-       "g": [
-        0
-       ]
-      }
-     ],
-     "num": "10000",
-     "spoken": "ዐሠርቱ አእላፍ"
-    },
-    {
-     "reading": "təwləd",
-     "say": "tewled",
-     "glyphs": [
+      },
       {
        "s": "ት",
        "sign": "TE",
@@ -2886,15 +2856,17 @@
      "morph": [
       {
        "lemma": "ትውልድ",
-       "gloss": "generation (noun, singular)",
+       "gloss": "ten thousand generations, spoken ዐሠርቱ አእላፍ ትውልድ (ʿäśärtu ʾäʾəlaf təwləd) 'ten thousand generations' (numeral ፼ + noun, written as one word)",
        "g": [
         0,
         1,
         2,
-        3
+        3,
+        4
        ]
       }
-     ]
+     ],
+     "spoken": "ዐሠርቱ አእላፍ ትውልድ"
     },
     {
      "reading": "läʾlä",
@@ -3079,7 +3051,7 @@
      ]
     }
    ],
-   "say": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ዐሠርቱ አእላፍ ፡ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።"
+   "say": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ዐሠርቱ አእላፍ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።"
   },
   {
    "t": "ወኢትምሐል ፡ ስመ ፡ እግዚኣብሔር ፡ አምላክከ ፡ በሐሰት ፡ እስመ ፡ ኢያነጽሕ ፡ እግዚኣብሔር ፡ ለዘ ፡ ይምሕል ፡ ስሞ ፡ በሐሰት ።",
@@ -7766,11 +7738,11 @@
    ]
   },
   {
-   "t": "ዝነገር ፡ ዘነገረ ፡ እግዚኣብሔር ፡ ሕጎ ፡ ወሥርዐቶ ፡ ወለእለኒ ፡ ይኤብሱ ፡ ገሥጾሙ ፡ ከመ ፡ ኢይጽንዑ ፡ ውስተስሒት ፡ ወይትዐገሱ ፡ እምርኵስ ፡ ዘኢሠምረ ፡ እግዚኣብሔር ፤",
-   "tr": "zənägär zänägärä ʾəgziʾabḥer ḥəgo wäśrəʿäto wäläʾläni yəʾebsu gäśṣomu kämä ʾiyṣənʿu wəstäsḥit wäytəʿägäsu ʾəmrəkʷs zäʾiśämrä ʾəgziʾabḥer",
+   "t": "ዝነገር ፡ ዘነገረ ፡ እግዚኣብሔር ፡ ሕጎ ፡ ወሥርዐቶ ፡ ወለእለኒ ፡ ይኤብሱ ፡ ገሥጾሙ ፡ ከመ ፡ ኢይጽንዑ ፡ ውስተ ፡ ስሒት ፡ ወይትዐገሱ ፡ እምርኵስ ፡ ዘኢሠምረ ፡ እግዚኣብሔር ፤",
+   "tr": "zənägär zänägärä ʾəgziʾabḥer ḥəgo wäśrəʿäto wäläʾläni yəʾebsu gäśṣomu kämä ʾiyṣənʿu wəstä səḥit wäytəʿägäsu ʾəmrəkʷs zäʾiśämrä ʾəgziʾabḥer",
    "l": "This-matter which-spoke God, his-law and-his-ordinance; and-as-for-those-who-also are-stubborn(?), rebuke-them, so-that not they-persist in-error and-they-hold-back from-uncleanness which-not-was-pleased God;",
    "i": "This is the matter that God spoke, his law and his ordinance. And as for those who are stubborn, rebuke them, so that they do not persist in error and so that they hold back from the uncleanness with which God is displeased;",
-   "n": "Here the speech turns to Leviticus 18. ዝነገር is ዝ 'this' and ነገር 'matter, word' written together. ዘነገረ is ዘ + ነገረ 'spoke' (3ms perfect); ሕጎ and ሥርዐቶ are 'his law' and 'his ordinance' (ሕግ, ሥርዓት + -ሁ), in apposition to the matter. ወለእለኒ is ወ- + ለእለ 'to/for those who' + the enclitic -ኒ 'also, as for'. ይኤብሱ is uncertain (?): a 3mp imperfect whose root I cannot fix; from the context ('rebuke them, that they not persist') it is a verb of stubbornness or wrongdoing. ገሥጾሙ is the 2ms imperative of ገሠጸ 'rebuke, admonish' + -ሙ 'them'; it is spelled with 1st-order ገ where ግ is expected, as in chapter 41, so the vowels here are the edition's. ከመ ኢይጽንዑ is ከመ + ኢ + the 3mp subjunctive of ጸንዐ 'be firm, persist'. ውስተስሒት is ውስተ 'into' + ስሒት 'error' written together (ስሒት from ሰሀተ 'err, go astray'); the same run-together is common in this text. ይትዐገሱ is the 3mp imperfect of the reflexive of a verb of restraint (ዐገሠ), 'hold back, forbear'. እምርኵስ 'from uncleanness' (ርኵስ). ዘኢሠምረ is ዘ + ኢ + ሠምረ 'was pleased with', i.e. 'which he did not approve'.",
+   "n": "Here the speech turns to Leviticus 18. ዝነገር is ዝ 'this' and ነገር 'matter, word' written together. ዘነገረ is ዘ + ነገረ 'spoke' (3ms perfect); ሕጎ and ሥርዐቶ are 'his law' and 'his ordinance' (ሕግ, ሥርዓት + -ሁ), in apposition to the matter. ወለእለኒ is ወ- + ለእለ 'to/for those who' + the enclitic -ኒ 'also, as for'. ይኤብሱ is uncertain (?): a 3mp imperfect whose root I cannot fix; from the context ('rebuke them, that they not persist') it is a verb of stubbornness or wrongdoing. ገሥጾሙ is the 2ms imperative of ገሠጸ 'rebuke, admonish' + -ሙ 'them'; it is spelled with 1st-order ገ where ግ is expected, as in chapter 41, so the vowels here are the edition's. ከመ ኢይጽንዑ is ከመ + ኢ + the 3mp subjunctive of ጸንዐ 'be firm, persist'. ውስተ ስሒት 'into error' (ስሒት from ስሕተ 'err, go astray'). ይትዐገሱ is the 3mp imperfect of the reflexive of a verb of restraint (ዐገሠ), 'hold back, forbear'. እምርኵስ 'from uncleanness' (ርኵስ). ዘኢሠምረ is ዘ + ኢ + ሠምረ 'was pleased with', i.e. 'which he did not approve'.",
    "words": [
     {
      "reading": "zənägär",
@@ -8207,8 +8179,8 @@
      ]
     },
     {
-     "reading": "wəstäsḥit",
-     "say": "westashit",
+     "reading": "wəstä",
+     "say": "westa",
      "glyphs": [
       {
        "s": "ው",
@@ -8227,7 +8199,24 @@
        "sign": "TA",
        "role": "phon",
        "tr": "tä"
-      },
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ውስተ",
+       "gloss": "in, within, into (preposition)",
+       "g": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "səḥit",
+     "say": "sehit",
+     "glyphs": [
       {
        "s": "ስ",
        "sign": "SE",
@@ -8249,15 +8238,12 @@
      ],
      "morph": [
       {
-       "lemma": "ውስተ",
-       "gloss": "into, in (preposition, run together with ስሒት 'error, going astray', from ሰሀተ)",
+       "lemma": "ስሒት",
+       "gloss": "error, going astray (noun, from ስሕተ 'err, go astray')",
        "g": [
         0,
         1,
-        2,
-        3,
-        4,
-        5
+        2
        ]
       }
      ]
@@ -14672,11 +14658,11 @@
    ]
   },
   {
-   "t": "ወብእሲተ ፡ ምስለ ፡ እኅታ ፡ ኢታውስብ ፡ ከመ ፡ ታስተቃንዖን ፡ ወከመ ፡ ትክሥትኀፍረቶን ፡ ለዛቲኒ ፡ ወዘእንታክቲኒ ፡ እንዘ ፡ ዓዲሃ ፡ ቀዳሚት ፡ ሕያውት ፡ ይእቲ ፤",
-   "tr": "wäbʾəsitä məslä ʾəḫta ʾitawsəb kämä tastäqanʿon wäkämä təkśətḫäfräton läzatini wäzäʾnətaktini ʾənzä ʿadiha qädamit ḥəyawt yəʾti",
+   "t": "ወብእሲተ ፡ ምስለ ፡ እኅታ ፡ ኢታውስብ ፡ ከመ ፡ ታስተቃንዖን ፡ ወከመ ፡ ትክሥት ፡ ኀፍረቶን ፡ ለዛቲኒ ፡ ወዘእንታክቲኒ ፡ እንዘ ፡ ዓዲሃ ፡ ቀዳሚት ፡ ሕያውት ፡ ይእቲ ፤",
+   "tr": "wäbʾəsitä məslä ʾəḫta ʾitawsəb kämä tastäqanʿon wäkämä təkśət ḫäfräton läzatini wäzäʾnətaktini ʾənzä ʿadiha qädamit ḥəyawt yəʾti",
    "l": "And-a-woman with her-sister not-you-marry, so-that you-make-them-rivals(?) and-so-that you-uncover-their-nakedness(?), for-this-one-also and-of-that-one-also, while still-she the-first living she;",
    "i": "And do not marry a woman together with her sister, so as to make rivals of them and to uncover their nakedness, the one and the other, while the first is still alive;",
-   "n": "Leviticus 18:18. ኢታውስብ is the 2ms jussive of አውሰበ 'take a wife, marry'. ታስተቃንዖን is uncertain (?): it looks like a 2ms subjunctive (ታ- ... ከመ) of a causative-reflexive stem of ቀነአ 'be jealous' (with ዐ written for አ), + -ን 'them (f.)', i.e. 'make them jealous rivals'. ወከመ ትክሥትኀፍረቶን is run together for ወከመ ትክሥት ኀፍረቶን, 'and so that you uncover their nakedness'. ለዛቲኒ ወዘእንታክቲኒ is ለዛቲ 'for this one (f.)' + -ኒ 'also' and ወዘእንታክቲኒ 'and of that one (f.) also', with ዘ- an unclear 'of' (?). እንዘ 'while', ዓዲሃ 'still she' (ዓዲ + -ሃ), ቀዳሚት 'the first (f.)', ሕያውት 'living (f.)'.",
+   "n": "Leviticus 18:18. ኢታውስብ is the 2ms jussive of አውሰበ 'take a wife, marry'. ታስተቃንዖን is uncertain (?): it looks like a 2ms subjunctive (ታ- ... ከመ) of a causative-reflexive stem of ቀነአ 'be jealous' (with ዐ written for አ), + -ን 'them (f.)', i.e. 'make them jealous rivals'. ወከመ ትክሥት ኀፍረቶን, 'and so that you uncover their nakedness'. ለዛቲኒ ወዘእንታክቲኒ is ለዛቲ 'for this one (f.)' + -ኒ 'also' and ወዘእንታክቲኒ 'and of that one (f.) also', with ዘ- an unclear 'of' (?). እንዘ 'while', ዓዲሃ 'still she' (ዓዲ + -ሃ), ቀዳሚት 'the first (f.)', ሕያውት 'living (f.)'.",
    "words": [
     {
      "reading": "wäbʾəsitä",
@@ -14973,8 +14959,8 @@
      ]
     },
     {
-     "reading": "təkśətḫäfräton",
-     "say": "teksethafraton",
+     "reading": "təkśət",
+     "say": "tekset",
      "glyphs": [
       {
        "s": "ት",
@@ -14999,7 +14985,25 @@
        "sign": "TE",
        "role": "phon",
        "tr": "tə"
-      },
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ከሠተ",
+       "gloss": "uncover, reveal (2ms subjunctive)",
+       "g": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "ḫäfräton",
+     "say": "hafraton",
+     "glyphs": [
       {
        "s": "ኀ",
        "sign": "XA",
@@ -15033,18 +15037,14 @@
      ],
      "morph": [
       {
-       "lemma": "ከሠተ",
-       "gloss": "uncover, reveal (2ms subjunctive; run together with ኀፍረቶን 'their nakedness', i.e. ኀፍረት + -ቶን 'their', 3fp)",
+       "lemma": "ኀፍረት",
+       "gloss": "shame, nakedness (noun + -ቶን 'their', 3fp)",
        "g": [
         0,
         1,
         2,
         3,
-        4,
-        5,
-        6,
-        7,
-        8
+        4
        ]
       }
      ]
@@ -17055,11 +17055,11 @@
    ]
   },
   {
-   "t": "ወኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ወኢትስክብ ፡ ከመ ፡ ታ ፡ ውፅእ ፡ ዘርአከ ፡ ላዕሌሁ ፡ ከመ ፡ ኢትርኰስ ፡ ቦቱ ፡ ወብእሲትኒ ፡ ኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ከመ ፡ ይስክባ ፡ እስመ ፡ ርኵስ ፡ ውእቱ ።",
-   "tr": "wäʾitḥor ḫäbä ʾənsəsa wäʾitsəkb kämä ta wəṣ́ʾ zärʾäkä laʿlehu kämä ʾitrəkʷäs botu wäbʾəsitni ʾitḥor ḫäbä ʾənsəsa kämä yəskəba ʾəsmä rəkʷs wəʾtu",
+   "t": "ወኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ወኢትስክብ ፡ ከመ ፡ ታውፅእ ፡ ዘርአከ ፡ ላዕሌሁ ፡ ከመ ፡ ኢትርኰስ ፡ ቦቱ ፡ ወብእሲትኒ ፡ ኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ከመ ፡ ይስክባ ፡ እስመ ፡ ርኵስ ፡ ውእቱ ።",
+   "tr": "wäʾitḥor ḫäbä ʾənsəsa wäʾitsəkb kämä tawṣ́əʾ zärʾäkä laʿlehu kämä ʾitrəkʷäs botu wäbʾəsitni ʾitḥor ḫäbä ʾənsəsa kämä yəskəba ʾəsmä rəkʷs wəʾtu",
    "l": "And-not-you-go to a-beast and-not-you-lie so-that you-emit your-seed upon-it so-that not you-be-defiled by-it; and-a-woman-also not-she-go to a-beast so-that it-lie-with-her, for unclean it.",
    "i": "And do not go to a beast, and do not lie so as to emit your seed upon it, that you not be defiled by it; and a woman also must not go to a beast so that it lies with her, for it is unclean.",
-   "n": "Leviticus 18:23. The printed ታ ፡ ውፅእ is ታውፅእ, the 2ms subjunctive of አውፅአ 'bring out, emit' (the wordspace is the edition's, and the build treats it as two words) (?). ዘርአከ is 'your seed' (accusative ዘርአ + -ከ), where ዘርእከ above has the 6th-order vowel. ላዕሌሁ 'upon it'. ኢትርኰስ is the 2ms subjunctive of ረኰሰ 'be defiled' (G stem, the verb of ረኵሱ in the next sentence; the passive of አርኰሰ would be ትትርኰስ); ቦቱ 'in/by it'. ወብእሲትኒ is ብእሲት + -ኒ 'also'. ከመ ይስክባ is ከመ + the 3ms subjunctive of ሰከበ + -ሃ 'her': the beast is the subject.",
+   "n": "Leviticus 18:23. ታውፅእ is the 2ms subjunctive of አውፅአ 'bring out, emit'. ዘርአከ is 'your seed' (accusative ዘርአ + -ከ), where ዘርእከ above has the 6th-order vowel. ላዕሌሁ 'upon it'. ኢትርኰስ is the 2ms subjunctive of ረኰሰ 'be defiled' (G stem, the verb of ረኵሱ in the next sentence; the passive of አርኰሰ would be ትትርኰስ); ቦቱ 'in/by it'. ወብእሲትኒ is ብእሲት + -ኒ 'also'. ከመ ይስክባ is ከመ + the 3ms subjunctive of ሰከበ + -ሃ 'her': the beast is the subject.",
    "words": [
     {
      "reading": "wäʾitḥor",
@@ -17265,30 +17265,15 @@
      ]
     },
     {
-     "reading": "ta",
-     "say": "ta",
+     "reading": "tawṣ́əʾ",
+     "say": "tawse",
      "glyphs": [
       {
        "s": "ታ",
        "sign": "TAA",
        "role": "phon",
        "tr": "ta"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "አውፅአ",
-       "gloss": "bring out, emit (?) (the prefix ታ- of ታውፅእ, 2ms subjunctive, spaced off from ውፅእ by the edition (?))",
-       "g": [
-        0
-       ]
-      }
-     ]
-    },
-    {
-     "reading": "wəṣ́ʾ",
-     "say": "wes",
-     "glyphs": [
+      },
       {
        "s": "ው",
        "sign": "WE",
@@ -17311,11 +17296,12 @@
      "morph": [
       {
        "lemma": "አውፅአ",
-       "gloss": "bring out, emit (?) (the stem remainder of ታውፅእ, 2ms subjunctive, causative of ወፅአ; spaced off by the edition (?))",
+       "gloss": "you bring out, emit (2ms subjunctive, causative of ወፅአ 'go out')",
        "g": [
         0,
         1,
-        2
+        2,
+        3
        ]
       }
      ]
@@ -19077,11 +19063,11 @@
    ]
   },
   {
-   "t": "እስመ ፡ ቅዱስ ፡ ወግሩም ፡ ወልዑል ፡ ውእቱ ፡ ወመሓሪ ፡ ወመስተሣህል ፡ ውእቱ ፡ ወሎቱ ፡ ይደሉ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨ ፨ ፨ ፨ ፨ ፨ ፨ ፨",
+   "t": "እስመ ፡ ቅዱስ ፡ ወግሩም ፡ ወልዑል ፡ ውእቱ ፡ ወመሓሪ ፡ ወመስተሣህል ፡ ውእቱ ፡ ወሎቱ ፡ ይደሉ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨",
    "tr": "ʾəsmä qədus wägrum wälʿul wəʾtu wämäḥari wämästäśahl wəʾtu wälotu yədälu səbḥät läʿalämä ʿaläm ʾämen",
    "l": "For holy and-awesome and-exalted he, and-merciful and-compassionate he, and-to-him it-is-fitting praise for-age-of age. Amen. ፨ ፨ ፨ ፨ ፨ ፨ ፨ ፨",
    "i": "For he is holy, awesome, and exalted; he is merciful and compassionate; and to him praise is due for ever and ever. Amen.",
-   "n": "The closing doxology. ግሩም 'awesome, to be feared' and ልዑል 'exalted'; መሓሪ is an active participle, 'one who forgives, merciful', and መስተሣህል 'compassionate'. ይደሉ is the 3ms imperfect of ደለወ 'be fitting, be due', so 'it is fitting for him: praise'. ለዓለመ ዓለም is 'for the age of age', the formula for 'forever'. The run of ፨ at the end is the edition's closing mark, not words.",
+   "n": "The closing doxology. ግሩም 'awesome, to be feared' and ልዑል 'exalted'; መሓሪ is an active participle, 'one who forgives, merciful', and መስተሣህል 'compassionate'. ይደሉ is the 3ms imperfect of ደለወ 'be fitting, be due', so 'it is fitting for him: praise'. ለዓለመ ዓለም is 'for the age of age', the formula for 'forever'.",
    "words": [
     {
      "reading": "ʾəsmä",
@@ -19678,13 +19664,13 @@
   "ሰንበት": "ሰንበት — Sabbath (noun)",
   "ሰዱሰ": "ሰዱስ — sixth, used loosely as 'six' (?) (ordinal numeral, accusative; the cardinal would be ስድስቱ)",
   "ሳብዕት": "ሳብዕት — seventh (ordinal numeral, fem. sg.)",
+  "ስሒት": "ስሒት — error, going astray (noun, from ስሕተ 'err, go astray')",
   "ስመ": "ስም — name (noun, construct / accusative)",
   "ስምዐ": "ስምዕ — testimony, witness (noun, accusative)",
   "ስሞ": "ስም — name (noun + -ሁ 'his', 3ms, object-case form -o)",
   "ስብሐት": "ስብሐት — praise, glory (noun, fem.)",
   "ቀናኢ": "ቀናኢ — jealous, zealous (adjective, participial, from ቀነአ; masc. sg.)",
   "ቀዳሚት": "ቀዳሚ — first (adjective / ordinal, fem. ቀዳሚት)",
-  "ቃላት": "ቃል — word, utterance (plural ቃላት, external fem. plural, genitive after በእንተ)",
   "ቅኔ": "ቅኔ — service, servitude (?) (noun, genitive after construct; also 'poetry' but that does not fit here)",
   "ቅዱስ": "ቅዱስ — holy",
   "በሐሰት": "ሐሰት — falsehood, lie (noun; በ- 'in': 'falsely')",
@@ -19707,15 +19693,14 @@
   "ቦቱ": "በ — in, by (preposition + -ቱ 'him, it', 3ms)",
   "ተባዕት": "ተባዕት — male (noun / adjective, masc.)",
   "ተወልደት": "ተወልደ — be born (3fs perfect, passive T stem)",
-  "ታ": "አውፅአ — bring out, emit (?) (the prefix ታ- of ታውፅእ, 2ms subjunctive, spaced off from ውፅእ by the edition (?))",
   "ታስተቃንዖን": "ቀነአ — be jealous (?); 'make them jealous rivals' (?) (2ms subjunctive of a causative-reflexive stem (?) + -ን 'them', 3fp (?); unsure (?))",
+  "ታውፅእ": "አውፅአ — you bring out, emit (2ms subjunctive, causative of ወፅአ 'go out')",
   "ትረክብ": "ረከበ — find (2ms imperfect)",
   "ትስክብ": "ሰከበ — lie down, lie with (2ms subjunctive)",
   "ትቀድሳ": "ቀደሰ — sanctify, make holy (2ms subjunctive + -ሃ 'it', 3fs object)",
   "ትንጻሕ": "ነጽሐ — be clean (3fs subjunctive)",
   "ትእዛዝየ": "ትእዛዝ — commandment (noun, singular, possibly collective; from አዘዘ; + -የ 'my', 1cs)",
   "ትክሥት": "ከሠተ — uncover, reveal (2ms subjunctive)",
-  "ትክሥትኀፍረቶን": "ከሠተ — uncover, reveal (2ms subjunctive; run together with ኀፍረቶን 'their nakedness', i.e. ኀፍረት + -ቶን 'their', 3fp)",
   "ትክት": "ትክት — a woman's impurity or sickness (?) (noun (?); sense inferred from context only (?))",
   "ትውልድ": "ትውልድ — generation (noun, singular)",
   "ትዕቀቡ": "ዐቀበ — keep, guard (2mp subjunctive, G stem; after ከመ)",
@@ -19873,10 +19858,9 @@
   "ወግሩም": "ግሩም — awesome, to be feared (adjective, masc. sg.; ወ- 'and')",
   "ውሉድ": "ወልድ — son, child (noun, plural ውሉድ 'children')",
   "ውሉድከ": "ወልድ — son, child (noun, plural ውሉድ + -ከ 'your', 2ms)",
-  "ውስተስሒት": "ውስተ — into, in (preposition, run together with ስሒት 'error, going astray', from ሰሀተ)",
+  "ውስተ": "ውስተ — in, within, into (preposition)",
   "ውስቴታ": "ውስተ — in it/her (+ -ha)",
   "ውእቱ": "ውእቱ — he, it (3ms independent pronoun; also serves as copula 'is')",
-  "ውፅእ": "አውፅአ — bring out, emit (?) (the stem remainder of ታውፅእ, 2ms subjunctive, causative of ወፅአ; spaced off by the edition (?))",
   "ዓለም": "ዓለም — age, world, eternity (noun)",
   "ዓዲ": "ዓዲ — still, yet (adverb)",
   "ዓዲሃ": "ዓዲ — still, yet (adverb + -ሃ 'she', 3fs)",
@@ -19921,8 +19905,8 @@
   "ግብረከ": "ግብር — work, deed (noun, accusative; + -ከ 'your', 2ms)",
   "ግብጽ": "ግብጽ — Egypt (proper name; genitive after construct)",
   "ጽድቀ": "ጽድቅ — righteousness (noun, accusative)",
-  "፲": "፲ — 10, spoken ዐሠርቱ (ʿäśärtu) 'ten' (numeral)",
+  "፲ቃላት": "ቃል — ten words, the Ten Commandments, spoken ዐሠርቱ ቃላት (ʿäśärtu qalat) 'ten words' (numeral ፲ + plural of ቃል 'word', written as one word)",
   "፵፪": "፵፪ — 42, spoken አርብዓ ወክልኤቱ (ʾärbəʿa wä-kəlʾetu) 'forty-two'; chapter number (numeral)",
-  "፼": "፼ — 10,000, spoken ዐሠርቱ አእላፍ (ʿäśärtu ʾäʾəlaf) 'ten thousand' (?) (numeral, Ethiopic digit ፼; the exact spoken word is uncertain, ትእልፊት being another word for a myriad (?))"
+  "፼ትውልድ": "ትውልድ — ten thousand generations, spoken ዐሠርቱ አእላፍ ትውልድ (ʿäśärtu ʾäʾəlaf təwləd) 'ten thousand generations' (numeral ፼ + noun, written as one word)"
  }
 }

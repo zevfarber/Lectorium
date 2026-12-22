@@ -3660,3 +3660,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: الواجل (wajil expected); مما انت عليه (min of cause); لابيه امير المؤمنين (apposition; address possible); ارا حسن (= ar aḥsan, wrongly divided); اذّن العصر (active; passive possible); السبت الثالث (nominative with yawm); فتغسلني (form II; form I possible); تفتش after تفتقها with no 'and'; the half-line لان قربته من لثم يمناكا (terse; qurba read as an act that brings one near to God).
 - Glossary: existing entry corrected deliberately — بَلِّغْ (read "ballagh"; now balligh, as its key is pointed).
 - Nothing waits on the owner. Night 402 is next.
+
+## Corrections to published nights (2026-12-22, attended; owner: "Always correct errors")
+- **The first months' transcription (pp. 3-290 or so, before the Vision drafts) has many slips.** The commonest: a joined د read as ل (علمت for عدمت, غلاة for غداة), wrong dots, and whole lines skipped at the head or foot of a page (e.g. the first line of p. 118, three verse lines at the head of p. 96, one on p. 59). Earlier nights explained several of these to the reader as misprints or odd words; they are not.
+- The archive files are left as they were. Each slip is put right through `emend.json`, with `why` beginning "transcription slip: the page has ...". A real misprint keeps `why` beginning "misprint". A restored line is an entry whose `read` holds several words. Only entries of the second kind get a "The print has X" note.
+- An entry whose `print` and `read` are the same letters frees a pointed verse word whose vowels were mistranscribed, so that it can follow the page.
+- P. 94: the scan cuts off the left edge and the foot, so Night 13 marks gaps with [...]. Another copy of the 1839 volume would fill them.
+- Vision drafts were requested for PDF 31-310 so that the remaining nights can be compared with the page.
+- Still open, book-wide: Sharkān (Nights 45-86) and Sharrukān (87 on); efrit and ifrit.

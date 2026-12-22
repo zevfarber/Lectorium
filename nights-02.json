@@ -12,7 +12,7 @@
  "workEn": "The Thousand and One Nights",
  "part": "Night 2 (printed pp. 14–20)",
  "source": "William Hay Macnaghten, ed., The Alif Laila, or Book of the Thousand Nights and One Night, vol. 1, Calcutta 1839 (“Calcutta II”), printed pp. 14–20, transcribed from the 300 ppi scan (archive.org aliflailaorbooko01macn) by the project’s own two-pass-plus-adjudication pipeline; the edition’s own OCR is unusable. The edition prints the prose essentially unpointed: ALL VOCALIZATION (tashkīl) IS EDITORIAL — ours, not the edition’s — and the alphabet button strips it back to the bare rasm as Macnaghten prints it, except where a clear misprint has been corrected (each is noted). Romanization is simplified IJMES. Spelling, including the edition’s Middle Arabic forms, is preserved; clear misprints are corrected in the text, and the note on each gives the print’s reading. Obscure or doubtful forms are kept as printed, vocalized by evident sense and flagged in the notes. 17) where a wa- proclitic was set at the very end of a printed line and its host word continues on the next; both are kept as the two separate tokens the edition itself prints. Read-aloud audio, where it exists elsewhere in this library, follows the convention of a Modern Standard Arabic reading; none is attached to this file yet.",
- "about": "This night finishes the First Sheikh’s tale of the enchanted calf and the gazelle who is his own cousin, then gives in full the Second Sheikh’s tale of his two brothers turned into dogs by his wife, a jinniyah, and the Third Sheikh’s tale of the wife who turned her unfaithful husband into a dog and was in turn transformed into a mule; each tale wins its teller a further third of the pardon owed the frame’s own condemned merchant, until the jinni forgives him outright. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language toward Classical Arabic here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit. Non-Classical forms and a few probable compositor’s slips are vocalized as printed and flagged in the notes rather than silently repaired. The tales are frank about magic, violence, and adultery, and are translated that way.",
+ "about": "This night finishes the First Sheikh’s tale of the enchanted calf and the gazelle who is his own cousin, then gives in full the Second Sheikh’s tale of his two brothers turned into dogs by his wife, a jinniyah, and the Third Sheikh’s tale of the unfaithful wife who turned her husband into a dog and was in turn transformed into a mule; each tale wins its teller a further third of the pardon owed the frame’s own condemned merchant, until the jinni forgives him outright. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language toward Classical Arabic here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit. Non-Classical forms and a few probable compositor’s slips are kept and pointed out in the notes rather than silently repaired. The tales are frank about magic, violence, and adultery, and are translated that way.",
  "glossaryFile": "nights-glossary.json",
  "sentences": [
   {
@@ -37,10 +37,10 @@
   },
   {
    "t": "فَقَالَتْ بَلَغَنِي أَيُّهَا الْمَلِكُ السَّعِيدُ وَالْوَلِيُّ الرَّشِيدُ أَنَّهُ لَمَّا أَرَادَ أَنْ يَذْبَحَ الْعِجْلَ حَنَّ قَلْبُهُ وَقَالَ لِلرَّاعِي أَبْقِ هَذَا الْعِجْلَ بَيْنَ الْبَهَائِمِ",
-   "tr": "fa-qālat balaghanī ayyuhā al-maliku al-saʿīdu wa-al-waliyyu al-rashīdu annahu lammā arāda an yadhbaḥa al-ʿijla ḥanna qalbuhu wa-qāla li-al-rāʿī abqi hādhā al-ʿijla bayna al-bahāʾ imi",
-   "l": "She said: 'It has reached me, O happy King, the rightly-guided custodian, that when he wished to slaughter the calf, his qab (see note) softened, and he said to the herdsman: \"Leave this calf among the cattle.\"'",
+   "tr": "fa-qālat balaghanī ayyuhā al-maliku al-saʿīdu wa-al-waliyyu al-rashīdu annahu lammā arāda an yadhbaḥa al-ʿijla ḥanna qalbuhu wa-qāla li-al-rāʿī abqi hādhā al-ʿijla bayna al-bahāʾimi",
+   "l": "She said: 'It has reached me, O happy King, the rightly-guided custodian, that when he wished to slaughter the calf, his heart softened, and he said to the herdsman: \"Leave this calf among the cattle.\"'",
    "i": "She said, 'It is told, O happy King, guided rightly, that when he meant to slaughter the calf, his heart was moved with pity, and he said to the herdsman, \"Leave this calf among the herd.\"'",
-   "n": "The print has قابه, a misprint for قلبه, corrected here. This resumes a tale-within-a-tale already under way from Night One: an old man -- the 'owner of the gazelle' -- is recounting to a jinni (inside the merchant's own story) how he once kept a calf that turns out to be no ordinary animal."
+   "n": "This picks up the tale begun in Night One: the owner of the gazelle is telling the jinni, inside the merchant's own story, how he came to spare a calf that is really his son."
   },
   {
    "t": "كُلُّ ذَلِكَ وَالشَّيْخُ يَحْكِي إِلَى الْجِنِّيِّ وَالْجِنِّيُّ يَتَعَجَّبُ مِنْ ذَلِكَ الْكَلَامِ الْعَجِيبِ",
@@ -57,18 +57,18 @@
    "n": "ibnatu 'ammi, 'my paternal uncle's daughter', is the standard term for a female first cousin; that this particular cousin is now a gazelle is the enchantment this speaker is about to explain."
   },
   {
-   "t": "فَلَمْ يَهُونُ عَلَيَّ أَنْ أَذْبَحَهُ وَأَمَرْتُ الرَّاعِيَ أَنْ يَأْخُذَهُ فَأَخَذَهُ وَتَوَجَّهَ بِهِ",
-   "tr": "fa-lam yahūnu ʿalayya an adhbaḥahu wa-amartu al-rā˻iya an yaʾakhudhahu fa-akhadhahu wa-tawajjaha bihi",
-   "l": "So it was not easy upon me that I slaughter it; and I ordered the herdsman to take it, and he took it and set off with it.",
+   "t": "فَلَمْ يُهَوَّنْ عَلَيَّ أَنْ أَذْبَحَهُ وَأَمَرْتُ الرَّاعِيَ أَنْ يَأْخُذَهُ فَأَخَذَهُ وَتَوَجَّهَ بِهِ",
+   "tr": "fa-lam yuhawwan ʿalayya an adhbaḥahu wa-amartu al-rāʿiya an yaʾkhudhahu fa-akhadhahu wa-tawajjaha bihi",
+   "l": "So it was not made-easy for me that I slaughter it; and I ordered the herdsman to take it, and he took it and set off with it.",
    "i": "I could not bring myself to slaughter it, so I ordered the herdsman to take it away; he took it and went off with it.",
-   "n": "yahunu is the plain indicative, not the classical jussive yahun expected after lam; the Nights regularly keeps weak verbs in their full form after negating particles rather than applying the classical apocopation -- a recurring Middle Arabic feature, not an error."
+   "n": "yuhawwan is the passive of hawwana, 'to make easy': 'it was not made easy for me', that is, I had not the heart to do it. The print doubles the wāw."
   },
   {
    "t": "فَفِي ثَانِي الْيَوْمِ أَنَا جَالِسٌ وَإِذَا بِالرَّاعِي مُقْبِلٌ إِلَى عِنْدِي وَقَالَ يَا سَيِّدِي أَقُولُ لَكَ شَيْئًا تُسَرُّ بِهِ وَلِيَ الْبِشَارَةُ",
-   "tr": "fa-fī thānī al-yawmi anā jālisun wa-idhā bi-al-rāʿī muqbilun ilā ʿindī wa-qāla yā sayyidī aqūlu laka shayʺn tusarru bihi wa-liya al-bishāratu",
-   "l": "So on the second day I was sitting, and behold, the herdsman was coming toward me; and he said: 'O my master, I shall tell you something that will gladden you, and I have the good news.'",
-   "i": "The next day, as I sat there, suddenly the herdsman came toward me and said, 'My master, let me tell you something that will delight you -- I have good news for you.'",
-   "n": "wa-idha bi-, 'and behold, there was...', is the same startling-turn construction already met in the frame story and in Night One."
+   "tr": "fa-fī thānī al-yawmi anā jālisun wa-idhā bi-al-rāʿī muqbilun ilā ʿindī wa-qāla yā sayyidī aqūlu laka shayʾan tusarru bihi wa-liya al-bishāratu",
+   "l": "So on the second day I was sitting, and behold, the herdsman was coming toward me; and he said: 'O my master, I shall tell you something that will gladden you, and mine is the good-news [reward].'",
+   "i": "The next day, as I sat there, suddenly the herdsman came toward me and said, 'My master, let me tell you something that will delight you -- and I shall want my reward for the good news.'",
+   "n": "bishāra is good news and also the present given to the one who brings it; wa-liya al-bishāra, 'and the bishāra is mine', asks for the reward in advance. wa-idhā bi-, 'and behold, there was…', is the storyteller's usual turn for a sudden arrival."
   },
   {
    "t": "فَقُلْتُ نَعَمْ",
@@ -88,11 +88,11 @@
    "i": "Then yesterday, when you gave me the calf, I went in to her, and my daughter looked at it, covered her face, and burst into tears."
   },
   {
-   "t": "ثُمَّ إِنَّهَا ضَحِكَتْ وَقَالَتْ يَا أَبَتِ بَخْسُ قَدْرِي عِنْدَكَ حَتَّى أَنَّكَ تُدْخِلُ عَلَيَّ الرِّجَالَ الْأَجَانِبَ",
-   "tr": "thumma innahā ḍaḥikat wa-qālat yā abati bakhsu qadrī ʿindaka ḥattā annaka tudkhilu ʿalayya al-rijāla al-ajāniba",
-   "l": "Then she laughed and said: 'O my father, [how] my worth is diminished in your eyes, that you should bring in to me strange men!'",
+   "t": "ثُمَّ إِنَّهَا ضَحِكَتْ وَقَالَتْ يَا أَبَتِ بُخِسَ قَدْرِي عِنْدَكَ حَتَّى أَنَّكَ تُدْخِلُ عَلَيَّ الرِّجَالَ الْأَجَانِبَ",
+   "tr": "thumma innahā ḍaḥikat wa-qālat yā abati bukhisa qadrī ʿindaka ḥattā annaka tudkhilu ʿalayya al-rijāla al-ajāniba",
+   "l": "Then she laughed and said: 'O my father, my worth has been cheapened in your eyes, so much that you bring in to me strange men!'",
    "i": "Then she laughed and said, 'O father, how little you must think of me, that you bring strange men in to me!'",
-   "n": "bakhsu qadri is read here as a nominal exclamation ('the diminishing of my worth...!') since the printed rasm (three letters, b-kh-s) lacks the ending a finite verb 'you undervalued' would need; ya abati is the old vocative for 'father', using a vowelled ta where 'my brother' would use a possessive ya."
+   "n": "bukhisa is passive, 'has been cheapened, undervalued'; the print marks its ḍamma. yā abati is the old form of address for 'father', with a vowelled t in place of the ending -ī, 'my'."
   },
   {
    "t": "فَقُلْتُ لَهَا وَأَيْنَ الرِّجَالُ الْأَجَانِبُ وَلِمَا ذَا بَكَيْتِ وَضَحِكْتِ",
@@ -105,21 +105,21 @@
    "tr": "fa-qālat lī inna hādhā al-ʿijla alladhī maʿaka ibnu ustādhinā wa-huwa masḥūrun wa-qad saḥarathu zawjatu abīhi huwa wa-ummuhu",
    "l": "She said to me: 'This calf that is with you is the son of our master, and he is enchanted; his father's wife has bewitched him -- him and his mother.'",
    "i": "She said to me, 'This calf you have is the son of our master; he is under a spell -- his father's wife has bewitched him, both him and his mother.'",
-   "n": "'Our master' is the speaker's own employer -- that is, the narrator himself; the herdsman's daughter does not yet know she is describing his own household to his face. 'His father' two lines on is likewise the narrator."
+   "n": "She is speaking to her father, the herdsman, who is now reporting it all to the sheikh; 'our master' and 'his father' are both the sheikh himself."
   },
   {
    "t": "فَهَذَا سَبَبُ ضَحِكِي وَأَمَّا سَبَبُ بُكَائِي فَمِنْ أَجْلِ أَنَّهُ كَيْفَ ذَبَحَهَا أَبُوهُ",
    "tr": "fa-hādhā sababu ḍaḥikī wa-ammā sababu bukāʾī fa-min ajli annahu kayfa dhabaḥahā abūhu",
    "l": "This then is the reason for my laughter; but as for the reason for my weeping, it is on account of how his father slaughtered her.",
    "i": "That is the reason for my laughing. But the reason for my weeping is over how his father came to slaughter her.",
-   "n": "The 'her' slaughtered here is the boy's mother, transformed -- the listener now realizes that he himself, unknowingly, is the father in this account."
+   "n": "The 'her' slaughtered here is the boy's mother in the shape of the cow, and the father who slaughtered her is the sheikh to whom the herdsman is now telling this."
   },
   {
    "t": "فَتَعَجَّبْتُ مِنْ ذَلِكَ غَايَةَ الْعَجَبِ وَمَا صَدَّقْتُ بِطُلُوعِ الصَّبَاحِ حَتَّى جِئْتُ إِلَيْكَ أُعْلِمُكَ",
    "tr": "fa-taʿajjabtu min dhālika ghāyata al-ʿajabi wa-mā ṣaddaqtu bi-ṭulūʿi al-ṣabāḥi ḥattā jiʾtu ilayka uʿlimuka",
-   "l": "And I marveled at that to the utmost of wonder, and I did not credit the break of morning until I came to you to inform you.",
-   "i": "I marveled at this beyond all measure, and could scarcely believe day had broken before I came to tell you.",
-   "n": "The print has غابة, a misprint for غاية, corrected here."
+   "l": "And I marveled at that to the utmost of wonder, and I did not credit the rising of the morning until I came to you to inform you.",
+   "i": "I marveled at this beyond all measure, and could hardly wait for daybreak to come and tell you.",
+   "n": "mā ṣaddaqtu … ḥattā, literally 'I did not believe … until', is the idiom for impatient waiting: he could hardly wait for morning."
   },
   {
    "t": "فَلَمَّا سَمِعْتُ أَيُّهَا الْجِنِّيُّ هَذَا الْكَلَامَ مِنَ الرَّاعِي خَرَجْتُ مَعَهُ وَأَنَا سَكْرَانُ مِنْ غَيْرِ مُدَامٍ مِنْ كَثْرَةِ الْفَرَحِ وَالسُّرُورِ الَّذِي حَصَلَ لِي إِلَى أَنْ أَتَيْتُ إِلَى دَارِهِ",
@@ -145,21 +145,21 @@
    "tr": "fa-qultu li-ibnati al-rāʿī a-ḥaqqun mā taqūlīhi ʿan dhālika al-ʿijli",
    "l": "I said to the herdsman's daughter: 'Is what you say about that calf true?'",
    "i": "I asked the herdsman's daughter, 'Is what you say about that calf true?'",
-   "n": "taquliihi keeps a Middle Arabic 2nd-feminine ending -i (rather than Classical -ina with the energetic nun, taqulinahu); the same pattern recurs just below in khallastiihi."
+   "n": "taqūlīhi stands for Classical taqūlīnahu, 'you (a woman) say it', with the ending -na dropped, as often in this text."
   },
   {
-   "t": "قَالَتْ نَعَمْ يَا سَيِّدِي إِنَّهُ ابْنُكَ وَحَشَاشَةُ كَبِدِكَ",
-   "tr": "qālat naʿam yā sayyidī innahu ibnuka wa-ḥashāshatu kabidika",
-   "l": "She said: 'Yes, my master, he is your son, and the fresh flesh of your liver.'",
+   "t": "قَالَتْ نَعَمْ يَا سَيِّدِي إِنَّهُ ابْنُكَ وَحُشَاشَةُ كَبِدِكَ",
+   "tr": "qālat naʿam yā sayyidī innahu ibnuka wa-ḥushāshatu kabidika",
+   "l": "She said: 'Yes, my master, he is your son, and the last-breath of your liver.'",
    "i": "She said, 'Yes, my master -- he is your own son, the very core of your heart.'",
-   "n": "'The fresh flesh of your liver' (hashashatu kabidika) is a classical term of endearment for one's own dearest child, roughly 'your heart's blood'."
+   "n": "'The last breath of your liver' (ḥushāshatu kabidika) is a term of endearment for one's own dearest child, roughly 'your heart's blood'."
   },
   {
    "t": "فَقُلْتُ لَهَا أَيَّتُهَا الصَّبِيَّةُ إِنْ أَنْتِ خَلَّصْتِيهِ فَلَكِ عِنْدِي مَا تَحْتَ يَدِ أَبِيكِ مِنَ الْمَوَاشِي وَالْأَمْوَالِ",
    "tr": "fa-qultu lahā ayyatuhā al-ṣabiyyatu in anti khallaṣtīhi fa-laki ʿindī mā taḥta yadi abīki mina al-mawāshī wa-al-amwāli",
    "l": "I said to her: 'O girl, if you free him, then you shall have from me whatever is under your father's hand of cattle and wealth.'",
    "i": "I said to her, 'O girl, if you free him, you shall have from me all that is in your father's keeping -- the cattle and the wealth alike.'",
-   "n": "khallastiihi again shows the Middle Arabic -ti ending noted above."
+   "n": "khallaṣtīhi is Classical khallaṣtihi, 'you (a woman) freed him', with the ending -ti lengthened to -tī, as in speech."
   },
   {
    "t": "فَتَبَسَّمَتْ وَقَالَتْ يَا سَيِّدِي لَيْسَ لِي رَغْبَةٌ فِي الْمَالِ إِلَّا بِشَرْطَيْنِ",
@@ -168,11 +168,11 @@
    "i": "She smiled and said, 'My master, I have no wish for the wealth, save on two conditions.'"
   },
   {
-   "t": "الْأَوَّلُ أَنْ تُزَوِّجَنِي بِهِ وَالثَّانِي إِنَّ السِّحْرَ مَنْ سَحَرَتْهُ وَاحْبِسْهَا وَإِلَّا فَلَسْتُ آمِنًا مِنْ مَكْرِهَا",
-   "tr": "al-awwalu an tuzawwijanī bihi wa-al-thānī anna al-siḥra man saḥarathu wa-iḥbis-hā wa-illā fa-lastu āminan min makrihā",
-   "l": "The first: that you marry me to him. And the second: that the sorcery -- whoever performed it on him -- you confine her! Otherwise I am not safe from her cunning.",
-   "i": "The first is that you give me to him in marriage. The second is that whoever worked this sorcery on him, you must imprison her -- for otherwise I can never be safe from her cunning.",
-   "n": "tuzawwijani bihi uses the causative zawwaja ('to marry X off to Y'), not the reflexive 'to marry' -- she is asking to be given to the calf/boy in marriage, not to marry the narrator. The sentence also slips from an indirect 'that' clause into a direct command (ihbis-ha, 'imprison her!') -- a loose, spoken-register turn typical of the storytelling voice."
+   "t": "الْأَوَّلُ أَنْ تُزَوِّجَنِي بِهِ وَالثَّانِي أَنْ أَسْحَرَ مَنْ سَحَرَتْهُ وَأَحْبِسَهَا وَإِلَّا فَلَسْتُ آمِنًا مِنْ مَكْرِهَا",
+   "tr": "al-awwalu an tuzawwijanī bihi wa-al-thānī an asḥara man saḥarathu wa-aḥbisahā wa-illā fa-lastu āminan min makrihā",
+   "l": "The first: that you marry me to him. And the second: that I enchant the one who enchanted him and confine her; otherwise I am not safe from her cunning.",
+   "i": "The first is that you give me to him in marriage. The second is that I may cast a spell on the woman who bewitched him, and shut her up -- for otherwise I can never be safe from her cunning.",
+   "n": "tuzawwijanī bihi uses the causative zawwaja ('to marry X off to Y'): she is asking to be given in marriage to the boy who is now a calf."
   },
   {
    "t": "فَلَمَّا سَمِعْتُ أَيُّهَا الْجِنِّيُّ كَلَامَ بِنْتِ الرَّاعِي فَقُلْتُ وَلَكِ فَوْقَ مَا طَلَبْتِ جَمِيعُ مَا تَحْتَ يَدِ أَبِيكِ مِنَ الْأَنْعَامِ وَالْأَمْوَالِ",
@@ -181,15 +181,15 @@
    "i": "When I heard, O jinni, the herdsman's daughter's words, I said, 'You shall have even more than you asked -- all that your father holds, the livestock and the wealth together.'"
   },
   {
-   "t": "وَأَمَّا بِنْتُ عَمِّي فَلَحْمُهَا لَكِ مُبَاحٌ",
-   "tr": "wa-ammā bintu ʿammī fa-laḥmuhā laki mubāḥun",
-   "l": "As for my cousin, then her flesh is permitted to you.",
-   "i": "And as for my cousin -- she is yours to deal with as you please.",
-   "n": "'Her flesh is permitted to you' licenses the sorceress to do with the gazelle-cousin as she likes, presumably in payment for undoing the spell."
+   "t": "وَأَمَّا بِنْتُ عَمِّي فَدَمُهَا لَكِ مُبَاحٌ",
+   "tr": "wa-ammā bintu ʿammī fa-damuhā laki mubāḥun",
+   "l": "As for my cousin, then her blood is permitted to you.",
+   "i": "And as for my cousin -- her blood is yours to take.",
+   "n": "'Her blood is permitted to you' is the phrase for one who may be killed with impunity: the sheikh gives his wife up entirely to the girl's justice."
   },
   {
    "t": "فَلَمَّا سَمِعَتْ كَلَامِي أَخَذَتْ طَاسَةً وَمَلَأَتْهَا مَاءًا",
-   "tr": "fa-lammā samiʿat kalāmī akhadhat ṭāsatan wa-malaʾathā māʺn",
+   "tr": "fa-lammā samiʿat kalāmī akhadhat ṭāsatan wa-malaʾathā māʾan",
    "l": "Then, when she heard my words, she took a basin and filled it with water.",
    "i": "Hearing this, she took a basin and filled it with water."
   },
@@ -198,14 +198,14 @@
    "tr": "thumma innahā ʿazamat ʿalayhā wa-rashshat bihi al-ʿijla wa-qālat lahu in kunta ʿijlan wa-anta ʿalā",
    "l": "Then she recited a charge over it, and sprinkled the calf with it, and said to it: 'If you are a calf, and you are upon...'",
    "i": "Then she pronounced a charm over the water, sprinkled the calf with it, and said to it, 'If you are truly a calf, and you remain as you were...'",
-   "n": "The archived slice breaks off here, mid-formula; the standard shape of such a spell ('if you are a calf by nature, keep this form -- but if you are enchanted, return to your own shape') evidently continues beyond this excerpt."
+   "n": "The charm runs on into the next sentence: 'and you are upon the creation of God…', that is, if you are a calf because God made you one."
   },
   {
-   "t": "خِلْقَةِ اللَّهِ تَعَالَى دَمٌ عَلَى هَذِهِ الصِّفَةِ وَلَا تَتَغَيَّرْ وَإِنْ كُنْتَ مَسْحُورًا فَعُدْ إِلَى خِلْقَتِكَ الْأُولَى بِإِذْنِ اللَّهِ تَعَالَى",
-   "tr": "khilqati Allāhi taʿālā damun ʿalā hādhihi al-ṣifati wa-lā tataghayyar wa-in kunta masḥūran fa-ʿud ilā khilqatika al-ūlā bi-idhni Allāhi taʿālā",
-   "l": "…the creation of God, Exalted is He: blood, in this manner, and it does not change; but if you have been enchanted, then return to your first creation, by the permission of God, Exalted is He.",
-   "i": "…by God's own creation, this is flesh and blood, just as it is — let it not change; but if you have been bewitched, return to your first form, by the leave of God, Exalted is He.",
-   "n": "This sentence continues directly from the previous slice, where the herdsman's daughter, having sprinkled the calf, said: 'If you are truly a calf, being of the creation of God, Exalted is He...' — a single conditional charm covering both possibilities, ordinary animal or enchanted human, at once; the transformation in the next line answers which was true."
+   "t": "خِلْقَةِ اللَّهِ تَعَالَى دُمْ عَلَى هَذِهِ الصِّفَةِ وَلَا تَتَغَيَّرْ وَإِنْ كُنْتَ مَسْحُورًا فَعُدْ إِلَى خِلْقَتِكَ الْأُولَى بِإِذْنِ اللَّهِ تَعَالَى",
+   "tr": "khilqati Allāhi taʿālā dum ʿalā hādhihi al-ṣifati wa-lā tataghayyar wa-in kunta masḥūran fa-ʿud ilā khilqatika al-ūlā bi-idhni Allāhi taʿālā",
+   "l": "…the creation of God, Exalted is He: remain in this form, and do not change; but if you have been enchanted, then return to your first creation, by the permission of God, Exalted is He.",
+   "i": "…by God's own creation, then remain in this shape, and do not change; but if you have been bewitched, return to your first form, by the leave of God, Exalted is He.",
+   "n": "dum is the command of dāma, 'to last, remain'; the print marks its ḍamma. The charm covers both possibilities, an ordinary animal or an enchanted human being, and what happens next shows which was true."
   },
   {
    "t": "وَإِذَا بِهِ انْتَفَضَ وَصَارَ إِنْسَانًا",
@@ -214,11 +214,10 @@
    "i": "And all at once he shivered, and turned into a man."
   },
   {
-   "t": "فَوَقَعْتُ عَلَيْهِ وَقُلْتُ لَهُ بِاللَّهِ عَلَيْكَ احْكِ عَلَيَّ مَا صَنَعَتْ بِكَ بِنْتُ عَمِّي وَبِآمِّكَ",
-   "tr": "fa-waqaʿtu ʿalayhi wa-qultu lahu bi-Allāhi ʿalayka iḥki ʿalayya mā ṣanaʿat bika bintu ʿammī wa-bi-āmmik",
+   "t": "فَوَقَعْتُ عَلَيْهِ وَقُلْتُ لَهُ بِاللَّهِ عَلَيْكَ احْكِ عَلَيَّ مَا صَنَعَتْ بِكَ بِنْتُ عَمِّي وَبِأُمِّكَ",
+   "tr": "fa-waqaʿtu ʿalayhi wa-qultu lahu bi-Allāhi ʿalayka iḥki ʿalayya mā ṣanaʿat bika bintu ʿammī wa-bi-ummik",
    "l": "So I fell upon him, and said to him: 'By God upon you, tell me what my cousin did to you, and to your mother.'",
-   "i": "So I threw myself upon him and said, 'I adjure you by God — tell me what my cousin did to you, and to your mother.'",
-   "n": "وَبِآمِّكَ prints a precomposed hamza (آ) for what is read here as a colloquial contraction of بِأُمِّكَ, 'to your mother' — a Middle Arabic spelling kept exactly as the archive gives it rather than normalized to the Classical form."
+   "i": "So I threw myself upon him and said, 'I adjure you by God — tell me what my cousin did to you, and to your mother.'"
   },
   {
    "t": "فَحَكَى عَلَيَّ مَا جَرَى لَهُمَا",
@@ -227,10 +226,10 @@
    "i": "So he told me all that had befallen the two of them."
   },
   {
-   "t": "فَقُلْتُ يَا وَلَدِي قَدْ بَعَثَ اللَّهُ لَكَ مَنْ خَلَّصَكَ وَخَلَّصَ حَظَّكَ",
-   "tr": "fa-qultu yā waladī qad baʿatha Allāhu laka man khallaṣaka wa-khallaṣa ḥaẓẓaka",
-   "l": "So I said: 'O my son, God has indeed sent you one who delivered you and delivered your fortune.'",
-   "i": "So I said, 'My son, God has truly sent you someone who has saved you, and secured your fortune with you.'"
+   "t": "فَقُلْتُ يَا وَلَدِي قَدْ بَعَثَ اللَّهُ لَكَ مَنْ خَلَّصَكَ وَخَلَّصَ حَقَّكَ",
+   "tr": "fa-qultu yā waladī qad baʿatha Allāhu laka man khallaṣaka wa-khallaṣa ḥaqqaka",
+   "l": "So I said: 'O my son, God has indeed sent you one who delivered you and rescued your right.'",
+   "i": "So I said, 'My son, God has truly sent you someone who has saved you, and won back what was yours by right.'"
   },
   {
    "t": "ثُمَّ إِنِّي أَيُّهَا الْجِنِّيُّ زَوَّجْتُ ابْنَةَ الرَّاعِي بِهِ",
@@ -295,14 +294,14 @@
    "tr": "wa-qāla li-al-jinniyyi in ḥakaytu laka mā jarā lī maʿa akhawayya hādhayni al-kalbayni wa-raʾaytahā aghraba ḥikāyatan wa-aʿjaba tahabu lī thulutha dhanbihi",
    "l": "And he said to the jinni: 'If I relate to you what happened to me with these two brothers of mine, these two dogs, and you find it a stranger and more wondrous tale, will you grant me a third of his guilt?'",
    "i": "And he said to the jinni, 'If I tell you what happened to me with these two brothers of mine, these two dogs, and you find it a stranger, more marvelous tale — will you grant me a third of his due?'",
-   "n": "The archive prints ذَنْب, 'sin, guilt', here rather than the دَم, 'blood', used for the same bargain elsewhere in this frame; vocalized as dhanb ('guilt') rather than dhanab ('tail', which the dogs might otherwise suggest), since 'his tail' cannot sensibly refer back to the merchant. Genuinely uncertain; flagged for the reviewer."
+   "n": "ذَنْب, 'sin, guilt', stands here where the other bargains in this story have دَم, 'blood': a third of the merchant's guilt."
   },
   {
    "t": "فَقَالَ لَهُ إِنْ كُنْتَ حِكَايَتُكَ أَعْجَبَ وَأَغْرَبَ فَلَكَ ذَلِكَ",
    "tr": "fa-qāla lahu in kunta ḥikāyatuka aʿjaba wa-aghraba fa-laka dhālika",
    "l": "So he said to him: 'If you — your story is more wondrous and stranger — then that is yours.'",
    "i": "He replied, 'If your story turns out more wondrous and stranger yet, then it is yours.'",
-   "n": "إِنْ كُنْتَ حِكَايَتُكَ..., literally 'if you [were], your story [more wondrous]', is a loose construction in which كان agrees with the addressee rather than with the following noun clause's own subject; it recurs across the sheikhs' bargains in this night and is read as printed rather than emended to kānat."
+   "n": "إِنْ كُنْتَ حِكَايَتُكَ..., literally 'if you [were], your story [more wondrous]', is a loose construction in which كان agrees with the addressee rather than with the following noun clause's own subject, where Classical usage would have kānat; it comes back in the other sheikhs' bargains."
   },
   {
    "t": "فَقَالَ لَهُ الشَّيْخُ اعْلَمْ يَا سَيِّدَ مُلُوكِ الْجَانِّ أَنَّ هَذَيْنِ الْكَلْبَيْنِ إِخْوَتِي وَأَنَا ثَالِثُهُمْ",
@@ -324,10 +323,10 @@
    "i": "So I opened a shop of my own, buying and selling in it; and my brothers did the same — each one opened his own shop."
   },
   {
-   "t": "فَمَا تَعَلَّلْتُ كَثِيرًا إِلَّا وَأَخِي الْكَبِيرُ أَحَدُ هَؤُلَاءِ الْكَلْبَيْنِ بَاعَ مَتَاعَ دُكَّانِهِ بِأَلْفِ دِينَارٍ وَاشْتَرَى بَضَائِعَ وَمَتْجَرًا وَسَافَرَ فَغَابَ عَنَّا سَنَةً كَامِلَةً",
-   "tr": "fa-mā taʿallaltu kathīran illā wa-akhī al-kabīru aḥadu hāʾulāʾi al-kalbayni bāʿa matāʿa dukkānihi bi-alfi dīnārin wa-ishtarā baḍāʾiʿa wa-matjaran wa-sāfara fa-ghāba ʿannā sanatan kāmilatan",
-   "l": "And I had not lingered long, except that my elder brother — one of these two dogs — sold the goods of his shop for a thousand dinars, and bought merchandise and trade-goods, and traveled; and he was absent from us a whole year.",
-   "i": "I had scarcely settled into this when my elder brother — one of these very dogs — sold off the stock of his shop for a thousand dinars, bought merchandise and trade-goods, and set off traveling; and he was gone from us a full year.",
+   "t": "فَمَا قَعَدْتُ كَثِيرًا إِلَّا وَأَخِي الْكَبِيرُ أَحَدُ هَؤُلَاءِ الْكَلْبَيْنِ بَاعَ مَتَاعَ دُكَّانِهِ بِأَلْفِ دِينَارٍ وَاشْتَرَى بَضَائِعَ وَمَتْجَرًا وَسَافَرَ فَغَابَ عَنَّا سَنَةً كَامِلَةً",
+   "tr": "fa-mā qaʿadtu kathīran illā wa-akhī al-kabīru aḥadu hāʾulāʾi al-kalbayni bāʿa matāʿa dukkānihi bi-alfi dīnārin wa-ishtarā baḍāʾiʿa wa-matjaran wa-sāfara fa-ghāba ʿannā sanatan kāmilatan",
+   "l": "And I had not sat long, except that my elder brother — one of these two dogs — sold the goods of his shop for a thousand dinars, and bought merchandise and trade-goods, and traveled; and he was absent from us a whole year.",
+   "i": "I had not been sitting there long when my elder brother — one of these very dogs — sold off the stock of his shop for a thousand dinars, bought merchandise and trade-goods, and set off traveling; and he was gone from us a full year.",
    "n": "مَا…إِلَّا وَ, literally 'not…except that/but', is this text's idiom for 'no sooner had…than', built here with illā wa- rather than the ḥattā used for the same idiom elsewhere in the frame."
   },
   {
@@ -357,11 +356,11 @@
    "i": "So I got up, welcomed him warmly, and brought him into the shop."
   },
   {
-   "t": "فَسَأَلْتُهُ عَنْ حَالِهِ فَأَجَابَنِي لَا تَسْأَلْ لِأَنَّ الْمَالَ مَالٌ وَالْحَالَ حَالٌ",
-   "tr": "fa-saʾaltuhu ʿan ḥālihi fa-ajābanī lā tasʾal li-anna al-māla mālun wa-al-ḥāla ḥālun",
-   "l": "So I asked him about his condition, and he answered me: 'Do not ask — for wealth is wealth, and condition is condition.'",
-   "i": "I asked him how he fared, and he answered, 'Do not ask — money comes and goes, and fortune is fortune.'",
-   "n": "لَا تَسْأَلْ لِأَنَّ الْمَالَ مَالٌ وَالْحَالَ حَالٌ, literally 'do not ask, for wealth is wealth and condition is condition', is a resigned commonplace deflecting a question about loss or ruin — roughly 'such is life'."
+   "t": "فَسَأَلْتُهُ عَنْ حَالِهِ فَأَجَابَنِي لَا تَسْأَلْ لِأَنَّ الْمَالَ مَالَ وَالْحَالَ حَالَ",
+   "tr": "fa-saʾaltuhu ʿan ḥālihi fa-ajābanī lā tasʾal li-anna al-māla māla wa-al-ḥāla ḥāla",
+   "l": "So I asked him about his condition, and he answered me: 'Do not ask — for the wealth has slipped away and the condition has changed.'",
+   "i": "I asked him how he fared, and he answered, 'Do not ask — the money has gone and my luck has turned.'",
+   "n": "A play on words: māl, 'money', and ḥāl, 'condition', are each followed by a verb that sounds the same: māla, 'it leaned away', and ḥāla, 'it changed'."
   },
   {
    "t": "فَقُمْتُ أَدْخَلْتُهُ الْحَمَّامَ وَأَلْبَسْتُهُ بَذْلَةً مِنْ مَلَابِسِي وَأَطْلَعْتُهُ عِنْدِي",
@@ -372,8 +371,8 @@
   {
    "t": "ثُمَّ كَشَفْتُ حِسَابِي وَبَيْعَ دُكَّانِي فَوَجَدْتُ قَدْ كَسَبْتُ أَلْفَ دِينَارٍ وَرَأْسُ مَالِي أَلْفَيْ دِينَارٍ",
    "tr": "thumma kashaftu ḥisābī wa-bayʿa dukkānī fa-wajadtu qad kasabtu alfa dīnārin wa-raʾsu mālī alfay dīnārin",
-   "l": "Then I examined my accounts and the selling of my shop, and I found that I had gained a thousand dinars, and the total of my capital was two thousand dinars.",
-   "i": "Then I went over my accounts and the sale of my shop, and found that I had earned a thousand dinars, and that my capital now stood at two thousand dinars.",
+   "l": "Then I examined my accounts and the sales of my shop, and I found that I had gained a thousand dinars, and the total of my capital was two thousand dinars.",
+   "i": "Then I went over my accounts and my shop's sales, and found that I had earned a thousand dinars, and that my capital now stood at two thousand dinars.",
    "n": "رَأْسُ مَالِي, literally 'the head of my capital', is the standing idiom for one's principal or total capital, formed the same way as رَأْسُ سَنَةٍ, 'the head of a year', elsewhere in this tale."
   },
   {
@@ -399,20 +398,21 @@
    "tr": "wa-qumtu ayyāman wa-layāliya",
    "l": "And I remained days and nights.",
    "i": "And so it went on for some days and nights.",
-   "n": "قُمْتُ here, unlike its usual sense 'I rose, stood up', seems used loosely for 'I remained, carried on' — the same root spelled أَقَمْتُ ('I dwelt') elsewhere in this tale, but printed here without the initial alif; read as it stands rather than corrected."
+   "n": "قُمْتُ, 'I rose', is used here for أَقَمْتُ, 'I stayed, went on'."
   },
   {
-   "t": "ثُمَّ بَعْدَ ذَلِكَ قَامَ أَخِي الثَّانِي وَهُوَ الذَّٰهِبُ الْآخَرُ بَاعَ مَا كَانَ عِنْدَهُ وَجَمِيعَ مَالِهِ وَأَرَادَ السَّفَرَ فَمَنَعْنَاهُ فَلَمْ",
-   "tr": "thumma baʿda dhālika qāma akhī al-thānī wa-huwa al-dhāhibu al-ākharu bāʿa mā kāna ʿindahu wa-jamīʿa mālihi wa-arāda al-safara fa-manaʿnāhu fa-lam",
-   "l": "Then after that, my second brother arose — he being the other one to travel — and sold what he had, and all his property, and wanted to travel; and we forbade him, but not—",
-   "i": "Then, after that, my second brother rose up — he too meaning to travel — and sold everything he owned, all his property, and made ready to leave; but we forbade him, yet—",
-   "n": "The sentence breaks off at the slice boundary on فَلَمْ, 'but not/yet did not'; it continues beyond this excerpt as لَمْ يَمْتَنِعْ, 'he did not relent'. الذَّاهِب is read here for the printed الذهب, with its medial alif dropped as elsewhere in this text (compare ثلاثة), meaning 'the one going, the traveler' — parallel to the elder brother's journey earlier; read at face value the letters would spell 'the gold', which cannot sensibly describe a brother, so this reading is offered with real uncertainty and flagged for the reviewer."
+   "t": "ثُمَّ بَعْدَ ذَلِكَ قَامَ أَخِي الثَّانِي وَهُوَ الْكَلْبُ الْآخَرُ بَاعَ مَا كَانَ عِنْدَهُ وَجَمِيعَ مَالِهِ وَأَرَادَ السَّفَرَ فَمَنَعْنَاهُ فَلَمْ",
+   "tr": "thumma baʿda dhālika qāma akhī al-thānī wa-huwa al-kalbu al-ākharu bāʿa mā kāna ʿindahu wa-jamīʿa mālihi wa-arāda al-safara fa-manaʿnāhu fa-lam",
+   "l": "Then after that, my second brother arose — he being the other dog — and sold what he had, and all his property, and wanted to travel; and we forbade him, but not—",
+   "i": "Then, after that, my second brother — he is the other dog — sold everything he owned, all his property, and made ready to leave; we tried to stop him, but he would not",
+   "n": "The sheikh points at the second of the two dogs beside him: the first was the elder brother. The sentence runs on into the next word, yamtaniʿ: 'and he did not desist'."
   },
   {
-   "t": "يَمْتَنِعُ",
-   "tr": "yamtaniʿu",
-   "l": "...he would not desist.",
-   "n": "The final word of a sentence begun in the previous night's slice (not available here); the subject and the rest of the clause lie just before this excerpt, so the rendering here is necessarily provisional."
+   "t": "يَمْتَنِعْ",
+   "tr": "yamtaniʿ",
+   "l": "…desist.",
+   "n": "This completes the sentence before it: fa-lam yamtaniʿ, 'and he did not desist'.",
+   "i": "be stopped."
   },
   {
    "t": "فَاشْتَرَى تِجَارَةً وَسَافَرَ مَعَ الْأَسْفَارِ وَغَابَ عَنَّا سَنَةً كَامِلَةً",
@@ -428,18 +428,17 @@
    "n": "'His elder brother' is the first of the narrator's two prodigal brothers, already returned home in the same fashion; the two are being treated in turn."
   },
   {
-   "t": "فَقُلْتُ لَهُ يَا أَخِي آمَا نَصَحْتُكَ بِأَنْ لَا تُسَافِرَ",
-   "tr": "fa-qultu lahu yā akhī amā naṣaḥtuka bi-an lā tusāfira",
+   "t": "فَقُلْتُ لَهُ يَا أَخِي أَمَا نَصَحْتُكَ بِأَنْ لَا تُسَافِرَ",
+   "tr": "fa-qultu lahu yā akhī a-mā naṣaḥtuka bi-an lā tusāfira",
    "l": "So I said to him: 'O my brother, did I not counsel you not to travel?'",
-   "i": "So I said to him, 'My brother, did I not warn you not to travel?'",
-   "n": "The edition spells this reproachful particle amā with a madda, آما, kept precomposed as printed."
+   "i": "So I said to him, 'My brother, did I not warn you not to travel?'"
   },
   {
-   "t": "فَبَكَى وَقَالَ يَا أَخِي هَذَا مُقَدَّرُوهَا",
-   "tr": "fa-bakā wa-qāla yā akhī hādhā muqaddarūhā",
-   "l": "So he wept and said: 'O my brother, this is its allotted measure.'",
-   "i": "He wept and said, 'My brother, such was fate's portion for me.'",
-   "n": "مُقَدَّرُوهَا is obscure as it stands: apparently مُقَدَّر ('decreed, fated') plus some form of the 3fs suffix -hā, but the letter order (ر before و) matches no recognized pattern — مقدورها ('its fated lot') would be the expected word. Vocalized as printed; read loosely as 'such was my fated lot.'"
+   "t": "فَبَكَى وَقَالَ يَا أَخِي هَذَا مُقَدَّرٌ وَهَا",
+   "tr": "fa-bakā wa-qāla yā akhī hādhā muqaddarun wa-hā",
+   "l": "So he wept and said: 'O my brother, this is decreed; and behold,",
+   "i": "He wept and said, 'My brother, this was fated; and here",
+   "n": "هَا goes with the next word: wa-hā anā, 'and here I am'."
   },
   {
    "t": "أَنَا فَقِيرٌ لَمْ أَمْلِكِ الدِّرْهَمَ الْفَرْدَ عُرْيَانٌ مَا عَلَيَّ الْقَمِيصُ",
@@ -506,11 +505,10 @@
    "n": "qāmū ʿalayya, 'they rose up against/upon me', is the idiom for insistent pressuring rather than literal standing."
   },
   {
-   "t": "فَقَامَ فِعْلٌ",
-   "tr": "fa-qāma fiʿlun",
-   "l": "So — a deed came about.",
-   "i": "So, in the end, I agreed.",
-   "n": "فقام فعل is opaque as printed: a bare verb 'he arose' followed by the noun/verb 'deed/he did', with no clear subject or object. It may telescope a first-person 'so I did as they wished' (perhaps fa-qultu afʿalu or fa-faʿaltu), matching the agreement that follows — but this is a guess, not a restoration, and is flagged for the reviewer."
+   "t": "فَلَمْ أَفْعَلْ",
+   "tr": "fa-lam afʿal",
+   "l": "But I did not do [it].",
+   "i": "But I would not."
   },
   {
    "t": "وَقُلْتُ لَهُمْ أَيْشَ كَسَبْتُمْ أَنْتُمْ فِي سَفَرِكُمْ حَتَّى أَكْسِبَ أَنَا",
@@ -552,18 +550,17 @@
    "n": "hātū, 'bring! give!', is a defective imperative verb with no ordinary triliteral conjugation of its own."
   },
   {
-   "t": "فَلَمْ أَجِدِ مَعَهُمْ شَيْئًا بَلْ وَدَّرُوا كُلَّ شَيْءٍ",
-   "tr": "fa-lam ajidi maʿahum shayʾan bal waddarū kulla shayʾin",
+   "t": "فَلَمْ أَجِدْ مَعَهُمْ شَيْئًا بَلْ وَدَّرُوا كُلَّ شَيْءٍ",
+   "tr": "fa-lam ajid maʿahum shayʾan bal waddarū kulla shayʾin",
    "l": "But I found nothing with them; rather, they had squandered everything.",
    "i": "But I found nothing at all with them — they had squandered every bit of it.",
-   "n": "waddarū, 'they squandered', is the Egyptian colloquial verb waddara (to waste money), not a Classical root; vocalized as the text's own word rather than corrected to a Classical equivalent like baddarū."
+   "n": "waddarū, 'they squandered', is the Egyptian colloquial verb waddara, to waste money; the Classical word is badhdharū."
   },
   {
    "t": "لِأَنَّهُمْ كَانُوا مُتَعَكِّفِينَ عَلَى الْأَكْلِ وَ الشُّرْبِ وَالْمَلَذَّاتِ",
    "tr": "li-annahum kānū mutaʿakkifīna ʿalā al-akli wa al-shurbi wa-al-malaḏḏāti",
    "l": "because they had been devoted to eating and drinking and pleasures.",
-   "i": "because they had done nothing but give themselves over to eating, drinking, and pleasure.",
-   "n": "The archive's line breaks here so that wa- is printed alone at the end of one line and its noun begins the next (ʿalā al-akli wa / al-shurbi); the two are kept as the archive's own separate tokens rather than rejoined."
+   "i": "because they had done nothing but give themselves over to eating, drinking, and pleasure."
   },
   {
    "t": "فَمَا كَلَّمْتُهُمْ وَلَا قُلْتُ لَهُمْ شَيْئًا",
@@ -588,8 +585,7 @@
    "t": "فَوَجَدْتُ مَعِي سِتَّةَ أَلَافِ دِينَارٍ",
    "tr": "fa-wajadtu maʿī sittata alāfi dīnārin",
    "l": "So I found with me six thousand dinars,",
-   "i": "and found that I had six thousand dinars in all.",
-   "n": "The edition here spells 'thousands' without the madda it prints two lines below for the same word (آلاف); its hamza is supplied as a combining mark on the bare alif, the same drop-and-restore pattern as رَأْس and شَاطِئ."
+   "i": "and found that I had six thousand dinars in all."
   },
   {
    "t": "فَفَرِحْتُ وَقُمْتُ قَسَمْتُهَا نِصْفَيْنِ",
@@ -601,8 +597,8 @@
    "t": "وَقُلْتُ لَهُمْ هَذِهِ، ثَلٰثَةُ آلَافِ دِينَارٍ لِي وَلَكُمْ لِكَيْ نَتَاجَرَ بِهَا",
    "tr": "wa-qultu lahum hādhihi, thalāthatu ālāfi dīnārin lī wa-lakum li-kay natājara bihā",
    "l": "and said to them: 'This — three thousand dinars — is mine and yours, that we may trade with it.'",
-   "i": "and said to them, 'Here — three thousand dinars are for the two of us, to trade with,",
-   "n": "The edition prints ثلثة for thalātha throughout, without its medial alif; pointed here with the dagger alif, which reads correctly and strips back to the rasm as printed."
+   "i": "and said to them, 'Here — these three thousand dinars are for me and you both, to trade with,",
+   "n": "lakum, 'for you', is plural: the money is for him and his two brothers, a thousand each. ثلثة is an old spelling of thalātha, 'three', without its alif; the dagger alif shows the sound."
   },
   {
    "t": "وَقُمْتُ دَفَنْتُ الثَّلٰثَةَ آلَافِ دِينَارٍ الْأُخْرَى",
@@ -617,11 +613,11 @@
    "i": "in case what had happened to them should happen to me too,"
   },
   {
-   "t": "فَاجِي ثَلٰثَةَ آلَافِ دِينَارٍ نَفْتَحُ بِهَا دَكَاكِينَنَا",
-   "tr": "fa-ajī thalāthata ālāfi dīnārin naftaḥu bihā dakākīnanā",
-   "l": "so [that] I come by three thousand dinars, [with which] we open our shops.'",
+   "t": "فَأَجِي أُبْقِي ثَلٰثَةَ آلَافِ دِينَارٍ نَفْتَحُ بِهَا دَكَاكِينَنَا",
+   "tr": "fa-ajī ubqī thalāthata ālāfi dīnārin naftaḥu bihā dakākīnanā",
+   "l": "so [that] I come [and] keep three thousand dinars, [with which] we open our shops.'",
    "i": "so that I would still have three thousand dinars to open our shops with again.'",
-   "n": "ajī is the colloquial Egyptian verb 'to come' (yijī/ajī), used here loosely for 'to come by, to have on hand' — a different verb from Classical jāʾa, not a spelling variant of it."
+   "n": "ajī ubqī, 'I come, I keep', sets two verbs side by side without 'and', as in speech: 'then I shall still have…'."
   },
   {
    "t": "وَاِرْتَضَوْا كُلُّهُمْ فَأَعْطَيْتُ كُلَّ وَاحِدٍ أَلْفَ دِينَارٍ",
@@ -636,11 +632,11 @@
    "i": "keeping a thousand dinars for myself, the same as each of them."
   },
   {
-   "t": "فَتَحَوَّجْنَا الْبَضَائِعَ الْوَاجِبَةَ وَجَهَّزْنَا الْمُسْفَرَ",
-   "tr": "fa-taḥawwajnā al-baḍāʾiʿa al-wājibata wa-jahhaznā al-musfara",
-   "l": "So we procured the necessary goods, and we made ready [our] travel-gear,",
+   "t": "فَتَحَوَّجْنَا الْبَضَائِعَ الْوَاجِبَةَ وَجَهَّزْنَا لِلسَّفَرِ",
+   "tr": "fa-taḥawwajnā al-baḍāʾiʿa al-wājibata wa-jahhaznā lil-safari",
+   "l": "So we procured the necessary goods, and we made ready for the journey,",
    "i": "So we laid in the goods we needed and made everything ready for the journey,",
-   "n": "taḥawwajnā ('we sought out, procured what was needed'), from ḥāja ('need'), and al-musfar used here as a noun for the journey's preparations rather than 'the traveler', are both this narrator's own non-Classical usages."
+   "n": "taḥawwajnā, 'we bought what we needed', is a colloquial verb from ḥāja, 'need'."
   },
   {
    "t": "وَ أَكْرَيْنَا مَرْكَبًا وَنَقَلْنَا فِيهِ حَوَايِجَنَا وَسَافَرْنَا أَوَّلَ يَوْمٍ وَثَانِيَ يَوْمٍ مُدَّةَ شَهْرٍ كَامِلٍ",
@@ -694,8 +690,8 @@
    "i": "for I have given myself over to you; so grant me this kindness."
   },
   {
-   "t": "وَأَمَّا أَنَا مِمَّنْ يَفْعَلُ مَعَهُ الْمَعْرُوفُ وَالْحَسَنَةُ وَأُجَازِيكَ عَلَيْهِمَا",
-   "tr": "wa-ammā anā mimman yafʿalu maʿahu al-maʿrūfu wa-al-ḥasanatu wa-ujāzīka ʿalayhimā",
+   "t": "وَأَمَّا أَنَا مِمَّنْ يُفْعَلُ مَعَهُ الْمَعْرُوفُ وَالْحَسَنَةُ وَأُجَازِيكَ عَلَيْهِمَا",
+   "tr": "wa-ammā anā mimman yufʿalu maʿahu al-maʿrūfu wa-al-ḥasanatu wa-ujāzīka ʿalayhimā",
    "l": "As for me, I am one with whom kindness and favor are done, and I shall reward you for the two of them,",
    "i": "for I am one to whom kindness and favor are done in return — I shall repay you for both,",
    "n": "The turn is on ammā anā ('as for me'): she means that she herself is deserving of such kindness and will repay it — not, as the word order might first suggest, that she is the one who does kindness to others."
@@ -711,15 +707,13 @@
    "t": "فَلَمَّا سَمِعْتُ",
    "tr": "fa-lammā samiʿtu",
    "l": "And when I heard...",
-   "i": "And when I heard this...",
-   "n": "The sentence breaks off here at the slice boundary; its continuation follows in the next portion of the tale."
+   "i": "And when I heard"
   },
   {
-   "t": "فَلَمَّا حَنَّ لَهَا قَلْبِي لِأَمْرٍ يُرِيدُهُ اللَّهُ عَزَّ وَجَلَّ فَأَخْدِمُهَا وَكَسَوْتُهَا وَفَرَشْتُ لَهَا فِي الْمَرْكَبِ فَرْشًا حَسَنًا",
-   "tr": "fa-lammā ḥanna lahā qalbī li-amrin yurīduhu Allāhu ʿazza wa-jalla fa-akhdimuhā wa-kasawtuhā wa-farashtu lahā fī al-markabi farshan ḥasanan",
-   "l": "So when my heart inclined tenderly toward her, for a matter God — Mighty and Majestic — willed, I serve her and clothed her and I spread for her, on the ship, fine bedding.",
-   "i": "When my heart was moved with tenderness for her, for a purpose God, Mighty and Glorious, intended, I saw to her needs, clothed her, and laid out fine bedding for her aboard the ship.",
-   "n": "fa-akhdimuhā slips into the present tense amid a run of past-tense verbs — a vivid 'narrative present' this text uses now and then; the idiomatic layer smooths it back to a simple past."
+   "t": "كَلَامَهَا حَنَّ لَهَا قَلْبِي لِأَمْرٍ يُرِيدُهُ اللَّهُ عَزَّ وَجَلَّ فَأَخَذْتُهَا وَكَسَوْتُهَا وَفَرَشْتُ لَهَا فِي الْمَرْكَبِ فَرْشًا حَسَنًا",
+   "tr": "kalāmahā ḥanna lahā qalbī li-amrin yurīduhu Allāhu ʿazza wa-jalla fa-akhadhtuhā wa-kasawtuhā wa-farashtu lahā fī al-markabi farshan ḥasanan",
+   "l": "her words, my heart inclined tenderly toward her, for a matter God — Mighty and Majestic — willed; so I took her and clothed her and spread for her, on the ship, fine bedding.",
+   "i": "her words, my heart was moved with tenderness for her, for a purpose God, Mighty and Glorious, intended; so I took her with me, clothed her, and laid out fine bedding for her aboard the ship."
   },
   {
    "t": "وَأَقْبَلْتُ عَلَيْهَا وَأَكْرَمْتُهَا وَسَافَرْنَا وَقَدْ أَحَبَّهَا قَلْبِي مَحَبَّةً عَظِيمَةً",
@@ -734,11 +728,11 @@
    "i": "I became inseparable from her, night and day, and let her occupy all my attention to the neglect of my brothers, until they grew jealous of me."
   },
   {
-   "t": "وَحَسَدُونِي عَلَى مَالِي وَكَثْرَةِ بِضَاعَتِي فَسُيِّرَتْ عُيُونُهُمْ فِي الْمَالِ جَمِيعِهِ",
-   "tr": "wa-ḥasadūnī ʿalā mālī wa-kathrati biḍāʿatī fa-suyyirat ʿuyūnuhum fī al-māli jamīʿihi",
-   "l": "And they envied me for my wealth and the abundance of my merchandise, so their eyes were made to rove over all the wealth.",
-   "i": "They envied me my wealth and my abundant merchandise, until their eyes could fix on nothing but all of it.",
-   "n": "fa-suyyirat ʿuyūnuhum, literally 'their eyes were set roving', is this text's idiom for covetous fixation — they could not look away from it."
+   "t": "وَحَسَدُونِي عَلَى مَالِي وَكَثْرَةِ بِضَاعَتِي فَسَهِرَتْ عُيُونُهُمْ فِي الْمَالِ جَمِيعِهِ",
+   "tr": "wa-ḥasadūnī ʿalā mālī wa-kathrati biḍāʿatī fa-sahirat ʿuyūnuhum fī al-māli jamīʿihi",
+   "l": "And they envied me for my wealth and the abundance of my merchandise, so their eyes lay awake over all the wealth.",
+   "i": "They envied me my wealth and my abundant merchandise, until the thought of it all would not let them sleep.",
+   "n": "fa-sahirat ʿuyūnuhum, literally 'their eyes stayed awake', pictures greed as sleeplessness: they lay awake thinking of his money."
   },
   {
    "t": "فَتَحَدَّثُوا فِي قَتْلِي وَأَخْذِ مَالِي وَقَالُوا نَقْتُلُ أَخَانَا وَيَصِيرُ الْمَالُ جَمِيعُهُ لَنَا وَزَيَّنَ لَهُمْ الشَّيْطَانُ أَعْمَالَهُمْ",
@@ -765,13 +759,13 @@
    "tr": "wa-ʿādat ʿinda al-ṣabāḥi wa-qālat hā anā jāriyatuka anā allatī ḥamaltuka wa-najjaytuka mina al-qatli bi-idhni Allāhi taʿālā",
    "l": "And she returned at daybreak and said: 'Here I am, your slave-girl; I am the one — I carried you and I saved you from death, by the leave of God, Most High.'",
    "i": "She came back at dawn and said, 'Here I am — I am your handmaid, the one who carried you off and saved your life, by the leave of God the Most High.'",
-   "n": "anā allatī ḥamaltuka, 'I am the one who [I] carried you', keeps the verb in the first person to agree with anā rather than shifting to 'she' — normal for a relative clause describing a pronoun. jāriyatuka, 'your slave-girl', recalls the guise — a purchased slave-girl — in which he first knew her, before this reveal that she is a jinniyya."
+   "n": "anā allatī ḥamaltuka, 'I am the one who [I] carried you', keeps the verb in the first person to agree with anā rather than shifting to 'she' — normal for a relative clause describing a pronoun. jāriyatuka, 'your girl, your handmaid', recalls the ragged girl he met on the shore and married, before she shows herself to be a jinniyya."
   },
   {
-   "t": "وَاعْلَمْ أَنِّي جِنِّيَّةٌ فَحَبَّكَ قَلْبِي لِلَّهِ وَأَنَا مُؤْمِنَةٌ بِاللَّهِ وَرَسُولِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
-   "tr": "wa-iʿlam annī jinniyyatun fa-ḥabbaka qalbī li-llāhi wa-anā muʾminatun bi-Allāhi wa-rasūlihi ṣallā Allāhu ʿalayhi wa-sallama",
-   "l": "And know that I am a jinniyya; so my heart loved you for God's sake, and I am a believer in God and His Messenger — God bless him and grant him peace.",
-   "i": "Know that I am a jinniyya; my heart loved you for God's sake alone, for I am a believer in God and His Messenger, God bless him and grant him peace."
+   "t": "وَاعْلَمْ أَنِّي جِنِّيَّةٌ رَأَيْتُكَ فَحَبَّكَ قَلْبِي لِلَّهِ وَأَنَا مُؤْمِنَةٌ بِاللَّهِ وَرَسُولِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "tr": "wa-iʿlam annī jinniyyatun raʾaytuka fa-ḥabbaka qalbī li-llāhi wa-anā muʾminatun bi-Allāhi wa-rasūlihi ṣallā Allāhu ʿalayhi wa-sallama",
+   "l": "And know that I am a jinniyya; I saw you, and my heart loved you for God's sake, and I am a believer in God and His Messenger — God bless him and grant him peace.",
+   "i": "Know that I am a jinniyya; I saw you, and my heart loved you for God's sake alone, for I am a believer in God and His Messenger, God bless him and grant him peace."
   },
   {
    "t": "فَجِئْتُكَ بِالَّذِي رَأَيْتَنِي فِيهِ فَتَزَوَّجْتَ بِي",
@@ -823,9 +817,9 @@
    "i": "So I pleaded with her; then she took me up and flew off, setting me down on the roof of my own house."
   },
   {
-   "t": "فَتَحْتُ الْأَبْوَابَ وَأَخْرَجْتُ الَّذِي خَبَّيْتُهُ تَحْتَ الْأَرْضِ",
-   "tr": "fataḥtu al-abwāba wa-akhrajtu alladhī khabbaytuhu taḥta al-arḍi",
-   "l": "I opened the doors, and I brought out that which I had hidden beneath the ground.",
+   "t": "فَفَتَحْتُ الْأَبْوَابَ وَأَخْرَجْتُ الَّذِي خَبَّيْتُهُ تَحْتَ الْأَرْضِ",
+   "tr": "fa-fataḥtu al-abwāba wa-akhrajtu alladhī khabbaytuhu taḥta al-arḍi",
+   "l": "So I opened the doors, and I brought out that which I had hidden beneath the ground.",
    "i": "I opened the doors and dug up what I had hidden underground.",
    "n": "khabbaytuhu uses the colloquial verb khabbā, 'to hide', in place of Classical khabaʾa — a Middle Arabic/colloquial form to watch for again."
   },
@@ -861,18 +855,18 @@
    "i": "I said, 'And who did this to them?'"
   },
   {
-   "t": "قَالَتْ أَنَا أَرْسَلْتُ إِلَى أُخْتِي فَتَعَلَّتْ بِهِمْ فَذَلِكَ وَمَا يَتَخَلَّصُوا إِلَّا بَعْدَ عَشْرِ سَنَوَاتٍ",
-   "tr": "qālat anā arsaltu ilā ukhtī fa-taʿallat bihim fa-dhālika wa-mā yatakhallaṣū illā baʿda ʿashri sanawātin",
-   "l": "She said: 'I sent to my sister, and she prevailed upon them; and that is why they will not be freed except after ten years.'",
-   "i": "She said, 'I sent word to my sister, and it is she who did this to them; for that, they cannot be freed for ten years.'",
-   "n": "fa-taʿallat bihim is an obscure or possibly corrupt form; read here as taʿallat, 'she worked her will/prevailed over them' (root ʿ-l-w), though a slip for fa-faʿalat, 'she did [it] to them', cannot be ruled out. yatakhallaṣū also drops the imperfect plural's final nūn, a recurring Middle Arabic feature in this text."
+   "t": "قَالَتْ أَنَا أَرْسَلْتُ إِلَى أُخْتِي فَفَعَلَتْ بِهِمْ ذَلِكَ وَمَا يَتَخَلَّصُوا إِلَّا بَعْدَ عَشْرِ سَنَوَاتٍ",
+   "tr": "qālat anā arsaltu ilā ukhtī fa-faʿalat bihim dhālika wa-mā yatakhallaṣū illā baʿda ʿashri sanawātin",
+   "l": "She said: 'I sent to my sister, and she did that to them; and they will not be freed except after ten years.'",
+   "i": "She said, 'I sent word to my sister, and it is she who did this to them; they cannot be freed for ten years.'",
+   "n": "yatakhallaṣū drops the final -na of the Classical plural, as often in this text."
   },
   {
-   "t": "فَجِيتُ وَأَنَا سَايِرٌ إِلَيْهَا تَخَالُصَهُمْ بَعْدَ إِقَامَتِهِمْ عَشْرِ سَنَوَاتٍ فِي هَذِهِ الْحَالِ",
-   "tr": "fa-jītu wa-anā sāyirun ilayhā takhāluṣahum baʿda iqāmatihim ʿashri sanawātin fī hādhihi al-ḥāli",
-   "l": "So I came, while I am going to her, [for] their release, after their remaining ten years in this state.",
-   "i": "So now I have come, on my way to her, to see to their release, once they have spent these ten years in this condition.",
-   "n": "jītu and sāyirun are colloquial forms (for jiʾtu, sāʾirun) that smooth the Classical hamza into a glide — the same feature seen a few lines back in khabbaytuhu. takhāluṣahum, 'their release', is grammatically loose here; the exact construction is uncertain."
+   "t": "فَجِيتُ وَأَنَا سَايِرٌ إِلَيْهَا تُخَلِّصُهُمْ بَعْدَ إِقَامَتِهِمْ عَشْرِ سَنَوَاتٍ فِي هَذِهِ الْحَالِ",
+   "tr": "fa-jītu wa-anā sāyirun ilayhā tukhalliṣuhum baʿda iqāmatihim ʿashri sanawātin fī hādhihi al-ḥāli",
+   "l": "So I came, being on my way to her [that] she may free them, after their staying ten years in this state.",
+   "i": "So now I have come, on my way to her to have her set them free, now that they have spent ten years in this condition.",
+   "n": "tukhalliṣuhum, 'she frees them', follows directly on 'on my way to her' with no word for 'so that', a loose spoken turn. jītu and sāyirun are colloquial forms of jiʾtu and sāʾirun, with the hamza softened to a glide."
   },
   {
    "t": "فَرَأَيْتُ هَذَا الْفَتَى فَأَخْبَرَنِي بِمَا جَرَى لَهُ",
@@ -979,8 +973,7 @@
    "t": "فَلَمَّا رَأنِي صَاحِبُ الدُّكَّانِ أَخَذَنِي وَدَخَلَ بِي بَيْتَهُ",
    "tr": "fa-lammā raʾānī ṣāḥibu al-dukkāni akhadhanī wa-dakhala bī baytahu",
    "l": "And when the owner of the shop saw me, he took me, and brought me, with him, into his house.",
-   "i": "When the shop's owner saw me, he took me in and brought me home with him.",
-   "n": "رَآنِي prints without any hamza indication at all for raʾānī, 'he saw me' — not even the alif-madda that would normally mark the fused hamza-and-long-vowel — as with آكُلُ ('I eat') and أَخِر ('end') later in this same slice."
+   "i": "When the shop's owner saw me, he took me in and brought me home with him."
   },
   {
    "t": "فَلَمَّا رَأَتْنِي بِنْتُ الْجَزَّارِ غَطَّتْ وَجْهَهَا مِنِّي",
@@ -1014,8 +1007,8 @@
    "i": "And when her father heard her words,"
   },
   {
-   "t": "قَالَ بِاللَّهِ عَلَيْكَ يَا بِنْتِي خَلِّصِيهِ",
-   "tr": "qāla bi-Allāhi ʿalayka yā bintī khalliṣīhi",
+   "t": "قَالَ بِاللَّهِ عَلَيْكِ يَا بِنْتِي خَلِّصِيهِ",
+   "tr": "qāla bi-Allāhi ʿalayki yā bintī khalliṣīhi",
    "l": "he said: 'By God, upon you, my daughter — release him!'",
    "i": "he said: 'By God, I adjure you, my daughter — set him free!'"
   },
@@ -1024,7 +1017,7 @@
    "tr": "fa-akhadhat kūzan fīhi māʾun",
    "l": "So she took a jug, in it water,",
    "i": "So she took a jug of water,",
-   "n": "فاخذت is spelled identically whether it means '(s)he took' or 'I took'; here, continuing straight on from her father's command, it is the daughter who acts, while the very same spelling recurs below (unit 30) as the sheikh's own 'I took' once the narration returns to his voice — the same kind of unpointed ambiguity already met in this corpus for qataltu/qatalta."
+   "n": "فاخذت could be read 'she took' or 'I took'; after her father's command it is the daughter who acts."
   },
   {
    "t": "وَتَكَلَّمَتْ عَلَيْهِ وَرَشَّتْ عَلَيَّ مِنْهُ قَلِيلًا",
@@ -1051,16 +1044,16 @@
    "i": "and I kissed her hand and said to her:"
   },
   {
-   "t": "أُرِيدُ أَنْ تَسْحَرِي زَوْجَتِي كَمَا سَحَرْتِنِي فَأَعْطَتْنِي قَلِيلًا مِنَ الْمَاءِ",
-   "tr": "urīdu an tasḥarī zawjatī kamā saḥartinī fa-aʿṭatnī qalīlan mina al-māʾi",
-   "l": "'I want that you enchant my wife, as you enchanted me.' So she gave me a little of the water, and said: 'When",
-   "i": "'I want you to enchant my wife, just as you enchanted me.' So she gave me a little of the water and said: 'When"
+   "t": "أُرِيدُ أَنْ تَسْحَرِي زَوْجَتِي كَمَا سَحَرَتْنِي فَأَعْطَتْنِي قَلِيلًا مِنَ الْمَاءِ",
+   "tr": "urīdu an tasḥarī zawjatī kamā saḥaratnī fa-aʿṭatnī qalīlan mina al-māʾi",
+   "l": "'I want that you enchant my wife, as she enchanted me.' So she gave me a little of the water,",
+   "i": "'I want you to enchant my wife, just as she enchanted me.' So she gave me a little of the water"
   },
   {
    "t": "وَقَالَتْ إِذَا رَأَيْتَهَا نَائِمَةً",
    "tr": "wa-qālat idhā raʾaytahā nāʾimatan",
-   "l": "you see her asleep,",
-   "i": "you see her asleep,"
+   "l": "and she said: 'When you see her asleep,",
+   "i": "and said: 'When you see her asleep,"
   },
   {
    "t": "رُشَّ هَذَا الْمَاءَ عَلَيْهَا وَتَكَلَّمْ مَعَهَا بِكَلَامٍ أَرَدْتَهُ",
@@ -1069,11 +1062,11 @@
    "i": "sprinkle this water on her, and say to her whatever words you wish,"
   },
   {
-   "t": "فَإِنَّهَا تَصِيرُ بِهَا أَنْتَ طَالِبٌ",
-   "tr": "fa-innahā taṣīru bihā anta ṭālibun",
-   "l": "for she will become, through it, [that] which you are wanting.'",
-   "i": "and by it she will turn into whatever you desire.'",
-   "n": "The construction anta ṭālib ('you are one wanting') is left loosely attached rather than given a proper predicate for taṣīru; the sense — she will turn into whatever you wish — is clear even where the grammar is not fully worked out."
+   "t": "فَإِنَّهَا تَصِيرُ بِمَا أَنْتَ طَالِبٌ",
+   "tr": "fa-innahā taṣīru bimā anta ṭālibun",
+   "l": "for she will become what you are wanting.'",
+   "i": "and she will turn into whatever you desire.'",
+   "n": "taṣīru bi-mā, literally 'she will become with what', is loose; Classical usage would have taṣīru mā."
   },
   {
    "t": "فَأَخَذْتُ الْمَاءَ وَدَخَلْتُ إِلَى زَوْجَتِي",
@@ -1104,27 +1097,27 @@
    "tr": "ayyuhā al-sulṭānu wa-raʾīsu mulūki al-jānni",
    "l": "O Sultan, and chief of the kings of the jinn.'",
    "i": "O Sultan, chief of the kings of the jinn.'",
-   "n": "Here the sheikh's closing address enlarges the jinni's title to 'chief of the kings of the jinn,' echoing the very words the first sheikh used for him at the start of the night ('crown of the kings of the jinn'), though at the opening of his own tale this sheikh had simply said 'chief of the jinn.'"
+   "n": "The sheikh is addressing the jinni."
   },
   {
-   "t": "وَقٰلَ لَهَا هَذَا عَجِيبٌ",
-   "tr": "wa-qāla lahā hādhā ʿajībun",
-   "l": "And he said to her: 'This is strange.'",
-   "i": "And the jinni said to her: 'This is a wonder.'",
-   "n": "قل is again the edition's defective spelling of qāla, missing its medial alif, pointed here with the dagger alif; the subject is the jinni, marveling at the mule and addressing her directly, since she cannot answer him in speech."
+   "t": "وَقٰلَ لَهَا هَذَا صَحِيحٌ",
+   "tr": "wa-qāla lahā hādhā ṣaḥīḥun",
+   "l": "And he said to her: '[Is] this true?'",
+   "i": "And the jinni said to her: 'Is this true?'",
+   "n": "The jinni turns to the mule and asks her to confirm the story; she cannot speak, so she answers with a nod."
   },
   {
    "t": "فَهَزَّتْ رَأْسَهَا",
    "tr": "fa-hazzat raʾsahā",
-   "l": "So she shook her head,",
-   "i": "So she — the mule — shook her head,"
+   "l": "So she moved her head,",
+   "i": "And she nodded"
   },
   {
-   "t": "وَقُلْتُ بِالْإِشَارَةِ يَعْنِي أَيْ وَاللَّهِ هَذَا حَدِيثِي",
-   "tr": "wa-qultu bi-al-ishārati yaʿnī ay wa-Allāhi hādhā ḥadīthī",
-   "l": "and I said, by the gesture — meaning: 'Yes, by God!' — this is my story,",
-   "i": "and I read her gesture to mean: 'Yes, by God — this is my story,",
-   "n": "أَيْ وَاللَّهِ, 'yes, by God,' is a fixed pair of exclamations; the sheikh explains the mule's headshake as though it had voiced this very phrase."
+   "t": "وَقَالَتْ بِالْإِشَارَةِ يَعْنِي إِيْ وَاللَّهِ هَذَا حَدِيثِي",
+   "tr": "wa-qālat bi-al-ishārati yaʿnī ī wa-Allāhi hādhā ḥadīthī",
+   "l": "and she said by gesture, meaning: 'Yes, by God!' — 'This is my story,",
+   "i": "and answered by signs, as if to say, 'Yes, by God!' — 'This is my story,",
+   "n": "ī wa-Allāhi, 'yes, by God', is what the mule's nod means. 'This is my story' is the sheikh again, closing his tale."
   },
   {
    "t": "وَمَا جَرَى لِي",
@@ -1147,10 +1140,10 @@
    "n": "The same night-closing formula as at the end of Night One, rhyming al-ṣabāḥ/al-mubāḥ, recurs essentially unchanged at the end of every night."
   },
   {
-   "t": "فَقَالَتْ لَهَا أُخْتُهَا يَا أُخْتِي مَا أَحْلَى حَدِيثَكِ وَأَطْيَبَهُ وَاللَّهِ وَأَعْذَبَهُ",
-   "tr": "fa-qālat lahā ukhtuhā yā ukhtī mā aḥlā ḥadīthaki wa-aṭyabahu wa-Allāhi wa-aʿdhabahu",
-   "l": "Then her sister said to her: 'O my sister, how sweet is your story, and how pleasant, by God, and how delightful!'",
-   "i": "Then her sister said to her: 'O my sister, how sweet your tale is — how pleasant, by God, and how delightful!'"
+   "t": "فَقَالَتْ لَهَا أُخْتُهَا يَا أُخْتِي مَا أَحْلَى حَدِيثَكِ وَأَطْيَبَهُ وَأَلَذَّهُ وَأَعْذَبَهُ",
+   "tr": "fa-qālat lahā ukhtuhā yā ukhtī mā aḥlā ḥadīthaki wa-aṭyabahu wa-aladhdhahu wa-aʿdhabahu",
+   "l": "Then her sister said to her: 'O my sister, how sweet is your story, and how pleasant, and how delicious, and how delightful!'",
+   "i": "Then her sister said to her: 'O my sister, how sweet your tale is — how pleasant, how delicious, how delightful!'"
   },
   {
    "t": "فَقَالَتْ وَأَيْنَ هَذَا مِمَّا أُحَدِّثُكُمْ بِهِ اللَّيْلَةَ الْقَابِلَةَ إِنْ عِشْتُ وَأَبْقَانِي الْمَلِكُ",
@@ -1164,7 +1157,7 @@
    "tr": "fa-qāla al-maliku wa-Allāhi lā aqtuluhā ḥattā asmaʿa baqiyyata ḥadīthihā li-annahu ʿajībun",
    "l": "Then the king said: 'By God, I will not kill her until I hear the rest of her story, for it is wondrous.'",
    "i": "Then the king said: 'By God, I will not kill her until I have heard the rest of her tale — it is too wondrous to miss.'",
-   "n": "Night One's parallel has the king muse this fī nafsihi, 'within himself,' and negates with mā; here the archive omits 'within himself' and negates with lā instead, and adds a new clause, li-annahu ʿajīb ('for it is wondrous'), to justify his mercy this time."
+   "n": "In Night One the king says this to himself; here he adds a reason, li-annahu ʿajīb, 'for it is wondrous'."
   },
   {
    "t": "ثُمَّ بَاتُوا تِلْكَ اللَّيْلَةَ مُتَعَانِقِينَ إِلَى الصَّبَاحِ",
@@ -1178,18 +1171,18 @@
    "tr": "fa-kharaja al-maliku maḥalla ḥukmihi",
    "l": "Then the king went out to the place of his judgment,",
    "i": "Then the king went out to his hall of judgment,",
-   "n": "Night One's parallel line reads fa-kharaja al-maliku ilā maḥalli ḥukmihi, with the preposition ilā written; here the archive omits it, leaving maḥalla ḥukmihi as a bare accusative of place, vocalized as printed rather than silently restoring the preposition."
+   "n": "maḥalla ḥukmihi, 'to the place of his judgment', is a bare accusative of place; Night One has the same line with ilā, 'to'."
   },
   {
-   "t": "وَطَالَعَ الْعَسْكَرَ وَالْوَزِيرَ وَاحْتَبَكَ الدِّيوَانُ",
-   "tr": "wa-ṭālaʿa al-ʿaskara wa-al-wazīra wa-iḥtabaka al-dīwānu",
-   "l": "and reviewed the army and the vizier, and the council thronged [with people].",
-   "i": "and reviewed the troops and received the vizier, while the council chamber filled with people.",
-   "n": "ṭālaʿa is the same verb met in the frame story's opening formula (wa-yuṭālaʿa ḥadītha al-umami, 'to peruse the accounts of nations'); here it describes the king reviewing his troops and receiving the vizier — a different morning scene from Night One's account of the vizier's own arrival with the shroud, which this line does not mention."
+   "t": "وَطَلَعَ الْعَسْكَرُ وَالْوَزِيرُ وَاحْتَبَكَ الدِّيوَانُ",
+   "tr": "wa-ṭalaʿa al-ʿaskaru wa-al-wazīru wa-iḥtabaka al-dīwānu",
+   "l": "and the troops and the vizier came up, and the council thronged [with people].",
+   "i": "and the troops and the vizier came up to attend him, and the council chamber filled with people.",
+   "n": "ṭalaʿa, 'to go up', is the usual verb for coming to court, which stood in the citadel above the town."
   },
   {
-   "t": "فَحَكَمَ الْمَلِكُ وَوَلَّى وَعَزَلَ وَنَهَى وَأَمَرَ إِلَى أَخِرِ النَّهَارِ",
-   "tr": "fa-ḥakama al-maliku wa-wallā wa-ʿazala wa-nahā wa-amara ilā akhiri al-nahāri",
+   "t": "فَحَكَمَ الْمَلِكُ وَوَلَّى وَعَزَلَ وَنَهَى وَأَمَرَ إِلَى آخِرِ النَّهَارِ",
+   "tr": "fa-ḥakama al-maliku wa-wallā wa-ʿazala wa-nahā wa-amara ilā ākhiri al-nahāri",
    "l": "Then the king judged, and appointed and dismissed, and forbade and commanded, until the end of the day.",
    "i": "Then the king spent the day dispensing judgment — appointing men to office and removing them, forbidding and commanding — until the day's end.",
    "n": "walla wa-ʿazala is the same idiom for a ruler's routine business of state met in Night One; wa-nahā wa-amara ('forbade and commanded') pairs with it here, the standard formula for wielding authority, elsewhere more often given in the order amara wa-nahā."

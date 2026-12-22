@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -731,7 +731,7 @@
   },
   {
    "v": true,
-   "t": "एतस्माज्जायते प्रणो मनः सर्वेन्द्रियाणि च ।\nखं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी ॥",
+   "t": "एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च ।\nखं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी ॥",
    "tr": "etasmāt jāyate prāṇaḥ manaḥ sarva-indriyāṇi ca\nkham vāyuḥ jyotiḥ āpaḥ pṛthivī viśvasya dhāriṇī",
    "words": [
     {
@@ -763,14 +763,14 @@
      "reading": "prāṇaḥ",
      "glyphs": [
       {
-       "s": "प्रणो",
+       "s": "प्राणो",
        "tr": "prāṇaḥ"
       }
      ],
      "morph": [
       {
        "lemma": "prāṇa",
-       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; -aḥ + m- → -o m-; the print writes प्रणो for प्राणो, see the note)",
+       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; -aḥ + m- → -o m-)",
        "g": [
         0
        ]
@@ -957,25 +957,25 @@
    "l": "From this (Person) is born breath, mind and all the senses; space, wind, light, the waters, the earth, bearer of all.",
    "ln": 3,
    "i": "From him are born breath and mind and all the senses, and space, wind, fire, water, and the earth that bears all things.",
-   "n": "The print has प्रणो, a misprint for प्राणो (prāṇaḥ), 'breath', as Śaṅkara reads and as the list of the faculties requires; the reading gives prāṇaḥ. Etasmāj jāyate is etasmāt jāyate, -t + j- → -j j-, 'from this (Person) is born'; the singular verb serves all its subjects, as at 1.1.9. Sarvendriyāṇi is sarva-indriyāṇi, a + i fusing to e. Vāyur jyotir āpaḥ is vāyuḥ jyotiḥ āpaḥ; āpaḥ, 'the waters', is a feminine used in the plural. The second line gives the five elements in their order of arising: kha, 'space' (literally a hollow, an opening), wind, light (that is, fire), water and earth. The Person of verse 2, without breath and without mind, is the source of breath and mind, of the senses and of the elements alike."
+   "n": "Etasmāj jāyate is etasmāt jāyate, -t + j- → -j j-, 'from this (Person) is born'; the singular verb serves all its subjects, as at 1.1.9. Sarvendriyāṇi is sarva-indriyāṇi, a + i fusing to e. Vāyur jyotir āpaḥ is vāyuḥ jyotiḥ āpaḥ; āpaḥ, 'the waters', is a feminine used in the plural. The second line gives the five elements in their order of arising: kha, 'space' (literally a hollow, an opening), wind, light (that is, fire), water and earth. The Person of verse 2, without breath and without mind, is the source of breath and mind, of the senses and of the elements alike."
   },
   {
    "v": true,
-   "t": "अग्नीर्मूर्धा चक्षुषी चन्द्रसूर्यौ\nदिशः श्रोत्रे वाग् विवृताश्च वेदाः ।\nवायुः प्रणो हृदयं विश्वमस्य पद्भ्यां\nपृथिवी ह्येष सर्वभूतान्तरात्मा ॥",
+   "t": "अग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौ\nदिशः श्रोत्रे वाग् विवृताश्च वेदाः ।\nवायुः प्राणो हृदयं विश्वमस्य पद्भ्यां\nपृथिवी ह्येष सर्वभूतान्तरात्मा ॥",
    "tr": "agniḥ mūrdhā cakṣuṣī candra-sūryau\ndiśaḥ śrotre vāk vivṛtāḥ ca vedāḥ\nvāyuḥ prāṇaḥ hṛdayam viśvam asya padbhyām\npṛthivī hi eṣaḥ sarva-bhūta-antar-ātmā",
    "words": [
     {
      "reading": "agniḥ mūrdhā",
      "glyphs": [
       {
-       "s": "अग्नीर्मूर्धा",
+       "s": "अग्निर्मूर्धा",
        "tr": "agniḥ mūrdhā"
       }
      ],
      "morph": [
       {
        "lemma": "agni",
-       "gloss": "fire; Agni, the god of fire (agniḥ: nom. sg. masc.; -iḥ + m- → -ir m-; the print writes अग्नीर् for अग्निर्, see the note)",
+       "gloss": "fire; Agni, the god of fire (agniḥ: nom. sg. masc.; -iḥ + m- → -ir m-)",
        "g": [
         0
        ]
@@ -1158,14 +1158,14 @@
      "reading": "prāṇaḥ",
      "glyphs": [
       {
-       "s": "प्रणो",
+       "s": "प्राणो",
        "tr": "prāṇaḥ"
       }
      ],
      "morph": [
       {
        "lemma": "prāṇa",
-       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; -aḥ + h- → -o h-; the print writes प्रणो for प्राणो, see the note)",
+       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; -aḥ + h- → -o h-)",
        "g": [
         0
        ]
@@ -1325,7 +1325,7 @@
    "l": "Fire (is his) head, (his) eyes the moon and sun, the quarters (his) ears, speech the revealed Vedas, the wind (his) breath, his heart the all; from (his) feet the earth — for this (is) the inner self of all beings.",
    "ln": 4,
    "i": "Fire is his head, the moon and the sun are his eyes, the quarters of the sky his ears, the revealed Vedas his speech, the wind his breath, the whole world his heart; from his feet came the earth. He is the inner self of all beings.",
-   "n": "The print has अग्नीर्मूर्धा, a misprint for अग्निर्मूर्धा (agnir mūrdhā; the nominative singular of agni is agniḥ, agnir before m-), and, as in verse 3, प्रणो, a misprint for प्राणो (prāṇaḥ); the reading gives agniḥ mūrdhā and prāṇaḥ. The verse lists the parts of a body and leaves the verb and, but for asya 'his' in the third line, the possessive to be supplied. Cakṣuṣī and śrotre are neuter duals, 'the two eyes', 'the two ears'; candrasūryau is a dvandva, 'moon and sun'. Vāg vivṛtāś ca vedāḥ is vāk vivṛtāḥ ca vedāḥ, 'speech the Vedas laid open'; the final -k of vāk becomes -g before v-, and the print sets it apart from the next word. Padbhyām is an ablative dual, 'from the two feet', and pṛthivī 'the earth' is supplied with 'came' or 'was born'; the phrase is that of the Puruṣa hymn of the Ṛgveda (10.90.14), padbhyāṃ bhūmiḥ, 'from his feet the earth', where the world is likewise made from the body of the cosmic Person. For agni, 'fire', as the head, Śaṅkara takes the fire to be the heavenly world, citing the Chāndogya's 'that world is a fire' (5.4.1). Hy eṣa is hi eṣaḥ; sarvabhūtāntarātmā, 'the inner self of all beings', is the compound of Kaṭha 2.2.9–12."
+   "n": "The verse lists the parts of a body and leaves the verb and, but for asya 'his' in the third line, the possessive to be supplied. Cakṣuṣī and śrotre are neuter duals, 'the two eyes', 'the two ears'; candrasūryau is a dvandva, 'moon and sun'. Vāg vivṛtāś ca vedāḥ is vāk vivṛtāḥ ca vedāḥ, 'speech the Vedas laid open'; the final -k of vāk becomes -g before v-. Padbhyām is an ablative dual, 'from the two feet', and pṛthivī 'the earth' is supplied with 'came' or 'was born'; the phrase is that of the Puruṣa hymn of the Ṛgveda (10.90.14), padbhyāṃ bhūmiḥ, 'from his feet the earth', where the world is likewise made from the body of the cosmic Person. For agni, 'fire', as the head, Śaṅkara takes the fire to be the heavenly world, citing the Chāndogya's 'that world is a fire' (5.4.1). Hy eṣa is hi eṣaḥ; sarvabhūtāntarātmā, 'the inner self of all beings', is the compound of Kaṭha 2.2.9–12."
   },
   {
    "v": true,
@@ -1995,7 +1995,7 @@
   },
   {
    "v": true,
-   "t": "तस्माच्च देवा बहुधा संप्रसूताः\nसाध्या मनुष्याः पशवो वयांसि ।\nप्राणापानौ व्रीहियवौ तपश्च\nश्रद्ध सत्यं ब्रह्मचर्यं विधिश्च ॥",
+   "t": "तस्माच्च देवा बहुधा संप्रसूताः\nसाध्या मनुष्याः पशवो वयांसि ।\nप्राणापानौ व्रीहियवौ तपश्च\nश्रद्धा सत्यं ब्रह्मचर्यं विधिश्च ॥",
    "tr": "tasmāt ca devāḥ bahudhā samprasūtāḥ\nsādhyāḥ manuṣyāḥ paśavaḥ vayāṃsi\nprāṇa-apānau vrīhi-yavau tapaḥ ca\nśraddhā satyam brahma-caryam vidhiḥ ca",
    "words": [
     {
@@ -2235,14 +2235,14 @@
      "reading": "śraddhā",
      "glyphs": [
       {
-       "s": "श्रद्ध",
+       "s": "श्रद्धा",
        "tr": "śraddhā"
       }
      ],
      "morph": [
       {
        "lemma": "śraddhā",
-       "gloss": "faith, trust, reverent conviction (śraddhā: nom. sg. fem.; the print writes श्रद्ध for श्रद्धा, see the note)",
+       "gloss": "faith, trust, reverent conviction (śraddhā: nom. sg. fem.)",
        "g": [
         0
        ]
@@ -2327,7 +2327,7 @@
    "l": "And from him the gods, in many ways, (were) brought forth, the Sādhyas, men, beasts, birds, breath and down-breath, rice and barley, and austerity, faith, truth, the Veda-student's life, and rule.",
    "ln": 7,
    "i": "From him too came forth the gods in their many kinds, the Sādhyas, men, beasts and birds, breathing in and breathing out, rice and barley, austerity, faith and truth, the chaste life of the Veda student, and the rule of right conduct.",
-   "n": "The print has श्रद्ध, a misprint for श्रद्धा (śraddhā), 'faith', a nominative in a list of nominatives, as Śaṅkara reads; the reading gives śraddhā. Tasmāc ca is tasmāt ca, -t + c- → -c c-; devā bahudhā is devāḥ bahudhā. The Sādhyas are a class of celestial beings, named in the Ṛgveda's Puruṣa hymn (10.90.16) with the gods. Prāṇāpānau is a dvandva of prāṇa and apāna, the two chief currents of breath; which of them is the breath drawn in and which the breath let out is taken differently in different texts, and the pair stands for breathing as a whole. Vrīhiyavau, 'rice and barley', stands for food, on which the breath lives. Brahmacarya is the life of the student of the Veda, chaste and in his teacher's service, as at Kaṭha 1.2.15. Vidhi is rule, the injunction that tells one what to do. The list moves from beings to the life that sustains them and the virtues by which they live."
+   "n": "Tasmāc ca is tasmāt ca, -t + c- → -c c-; devā bahudhā is devāḥ bahudhā. The Sādhyas are a class of celestial beings, named in the Ṛgveda's Puruṣa hymn (10.90.16) with the gods. Prāṇāpānau is a dvandva of prāṇa and apāna, the two chief currents of breath; which of them is the breath drawn in and which the breath let out is taken differently in different texts, and the pair stands for breathing as a whole. Vrīhiyavau, 'rice and barley', stands for food, on which the breath lives. Brahmacarya is the life of the student of the Veda, chaste and in his teacher's service, as at Kaṭha 1.2.15. Vidhi is rule, the injunction that tells one what to do. The list moves from beings to the life that sustains them and the virtues by which they live."
   },
   {
    "v": true,

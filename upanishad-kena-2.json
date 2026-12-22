@@ -10,12 +10,12 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
-   "t": "यदि मन्यसे सुवेदेति दहरमेवापि\nनूनं त्वं वेत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं यदस्य देवेष्वथ नु\nमीमाँस्येमेव ते मन्ये विदितम् ॥",
-   "tr": "yadi manyase su veda iti daharam eva api\nnūnam tvam vettha brahmaṇaḥ rūpam\nyat asya tvam yat asya deveṣu atha nu\nmīmāṃsyam eva te manye viditam",
+   "t": "यदि मन्यसे सुवेदेति दहरमेवापि\nनूनं त्वं वेत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं यदस्य च देवेष्वथ नु\nमीमाँस्यमेव ते मन्ये विदितम् ॥",
+   "tr": "yadi manyase su veda iti daharam eva api\nnūnam tvam vettha brahmaṇaḥ rūpam\nyat asya tvam yat asya ca deveṣu atha nu\nmīmāṃsyam eva te manye viditam",
    "words": [
     {
      "reading": "yadi",
@@ -283,6 +283,24 @@
      ]
     },
     {
+     "reading": "ca",
+     "glyphs": [
+      {
+       "s": "च",
+       "tr": "ca"
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ca",
+       "gloss": "and (indeclinable)",
+       "g": [
+        0
+       ]
+      }
+     ]
+    },
+    {
      "reading": "deveṣu atha",
      "glyphs": [
       {
@@ -329,14 +347,14 @@
      "reading": "mīmāṃsyam eva",
      "glyphs": [
       {
-       "s": "मीमाँस्येमेव",
+       "s": "मीमाँस्यमेव",
        "tr": "mīmāṃsyam eva"
       }
      ],
      "morph": [
       {
        "lemma": "mīmāṃs",
-       "gloss": "to reflect on, examine, inquire into (desiderative of man 'think'; mīmāṃsya: gerundive 'to be inquired into'; mīmāṃsyam: nom. sg. neut.; the Vedic candrabindu ँ is written for the anusvāra before s; the text's -ye- (ये) stands where mīmāṃsyam eva requires -ya- (य), see the note)",
+       "gloss": "to reflect on, examine, inquire into (desiderative of man 'think'; mīmāṃsya: gerundive 'to be inquired into'; mīmāṃsyam: nom. sg. neut.; the Vedic candrabindu ँ is written for the anusvāra before s)",
        "g": [
         0
        ]
@@ -414,7 +432,7 @@
    "l": "If you think 'I know (it) well', surely you know only a little — the form of brahman: what of it (is) you, and what of it (is) among the gods. Then now (it is) still to-be-inquired-into by you. — I think (it is) known.",
    "ln": 1,
    "i": "If you think, 'I know it well', then surely you know only a little of the form of brahman: the form of it that is you, and the form of it among the gods. So you must still inquire into it. — The pupil: I think it is known.",
-   "n": "Suvedeti is su veda iti, 'I know well', with veda + iti fusing to vede-; veda and vettha are the presents of vid 'know', which take perfect-type endings. Daharam evāpi is daharam eva api, dahara 'small', going with rūpam or used adverbially; Śaṅkara's text reads dabhram here, with the same meaning, which he glosses alpam 'little'. The two yad asya clauses spell out the form (rūpam) that is known: the form of brahman that 'you' are, and the form of it in the gods; for Śaṅkara, brahman as limited in the individual and as limited in the divine powers, both of them small. मीमाँस्येमेव is to be read mīmāṃsyam eva, mīmāṃsya being the gerundive of mīmāṃs 'inquire', the desiderative of man, with te 'by you' as its agent; the printed text writes the vowel sign -e (स्ये) where the words require -ya (स्य), the expected spelling being मीमाँस्यमेव, and the candrabindu ँ stands for the anusvāra before s. Śaṅkara divides the line in two: the teacher's verdict ends with mīmāṃsyam eva te 'it is still for you to inquire into', and manye viditam 'I think it is known' is the pupil's answer after he has reflected. The teacher warns that whatever one 'knows well' is an object, and brahman, the knower itself, is never an object."
+   "n": "Suvedeti is su veda iti, 'I know well', with veda + iti fusing to vede-; veda and vettha are the presents of vid 'know', which take perfect-type endings. Daharam evāpi is daharam eva api, dahara 'small', going with rūpam or used adverbially; Śaṅkara's text reads dabhram here, with the same meaning, which he glosses alpam 'little'. The two yad asya clauses spell out the form (rūpam) that is known: the form of brahman that 'you' are, and the form of it in the gods; for Śaṅkara, brahman as limited in the individual and as limited in the divine powers, both of them small. मीमाँस्येमेव is to be read mīmāṃsyam eva, mīmāṃsya being the gerundive of mīmāṃs 'inquire', the desiderative of man, with te 'by you' as its agent; the candrabindu ँ stands for the anusvāra before s. Śaṅkara divides the line in two: the teacher's verdict ends with mīmāṃsyam eva te 'it is still for you to inquire into', and manye viditam 'I think it is known' is the pupil's answer after he has reflected. The teacher warns that whatever one 'knows well' is an object, and brahman, the knower itself, is never an object."
   },
   {
    "v": true,

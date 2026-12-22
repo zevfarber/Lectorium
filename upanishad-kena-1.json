@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -1179,7 +1179,7 @@
   },
   {
    "v": true,
-   "t": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं\nस उ प्राणस्य प्राणः चक्षुषश्चक्षुः ।\nअतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥",
+   "t": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं\nस उ प्राणस्य प्राणश्चक्षुषश्चक्षुः ।\nअतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥",
    "tr": "śrotrasya śrotram manasaḥ manaḥ yat vācaḥ ha vācam\nsaḥ u prāṇasya prāṇaḥ cakṣuṣaḥ cakṣuḥ\natimucya dhīrāḥ pretya asmāt lokāt amṛtāḥ bhavanti",
    "words": [
     {
@@ -1371,29 +1371,11 @@
      ]
     },
     {
-     "reading": "prāṇaḥ",
+     "reading": "prāṇaḥ cakṣuṣaḥ cakṣuḥ",
      "glyphs": [
       {
-       "s": "प्राणः",
-       "tr": "prāṇaḥ"
-      }
-     ],
-     "morph": [
-      {
-       "lemma": "prāṇa",
-       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; the visarga is left unchanged before c-, where regular sandhi would give prāṇaś)",
-       "g": [
-        0
-       ]
-      }
-     ]
-    },
-    {
-     "reading": "cakṣuṣaḥ cakṣuḥ",
-     "glyphs": [
-      {
-       "s": "चक्षुषश्चक्षुः",
-       "tr": "cakṣuṣaḥ cakṣuḥ"
+       "s": "प्राणश्चक्षुषश्चक्षुः",
+       "tr": "prāṇaḥ cakṣuṣaḥ cakṣuḥ"
       },
       {
        "s": "।",
@@ -1402,6 +1384,13 @@
       }
      ],
      "morph": [
+      {
+       "lemma": "prāṇa",
+       "gloss": "breath, the vital breath (prāṇaḥ: nom. sg. masc.; -aḥ + c- → -aś c-)",
+       "g": [
+        0
+       ]
+      },
       {
        "lemma": "cakṣus",
        "gloss": "eye (cakṣuṣaḥ: gen. sg. 'of the eye'; -aḥ + c- → -aś c-)",
@@ -1521,7 +1510,7 @@
    "l": "The ear of the ear, the mind of the mind, what indeed (is) the speech of speech — that also (is) the breath of the breath, the eye of the eye. Having let go, the wise, having departed from this world, become immortal.",
    "ln": 2,
    "i": "It is the ear of the ear, the mind of the mind, the speech of speech; it is the breath of the breath and the eye of the eye. Letting these go, the wise depart from this world and become immortal.",
-   "n": "A relative-correlative sentence: yad … sa u, 'what … that also'; sa is masculine by attraction to prāṇaḥ. Each pair is a genitive with a nominative of the same word (śrotrasya śrotram 'the ear of the ear'), but vācam stands in the accusative, which Śaṅkara says is to be read as a nominative, vāk, like the rest. The text writes prāṇaḥ cakṣuṣaś with the visarga unchanged before c-, where regular sandhi gives prāṇaś cakṣuṣaś. Pretyāsmāl lokād amṛtāḥ is pretya asmāt lokāt amṛtāḥ, with -t + l- → -l l-. The answer: what hears, thinks, speaks, breathes and sees through the faculties is not one more faculty but the Self that makes them work. Śaṅkara takes atimucya as giving up the habit of taking the ear and the rest for oneself, and pretya not as dying but as turning away from this world of 'I' and 'mine'."
+   "n": "A relative-correlative sentence: yad … sa u, 'what … that also'; sa is masculine by attraction to prāṇaḥ. Each pair is a genitive with a nominative of the same word (śrotrasya śrotram 'the ear of the ear'), but vācam stands in the accusative, which Śaṅkara says is to be read as a nominative, vāk, like the rest. Prāṇaś cakṣuṣaś cakṣuḥ is prāṇaḥ cakṣuṣaḥ cakṣuḥ, -aḥ becoming -aś before c-. Pretyāsmāl lokād amṛtāḥ is pretya asmāt lokāt amṛtāḥ, with -t + l- → -l l-. The answer: what hears, thinks, speaks, breathes and sees through the faculties is not one more faculty but the Self that makes them work. Śaṅkara takes atimucya as giving up the habit of taking the ear and the rest for oneself, and pretya not as dying but as turning away from this world of 'I' and 'mine'."
   },
   {
    "v": true,

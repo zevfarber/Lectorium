@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -1151,7 +1151,7 @@
   },
   {
    "v": true,
-   "t": "प्रणवो धनुः शारो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।\nअप्रमत्तेन वेद्धव्यं शरवत् तन्मयो भवेत् ॥",
+   "t": "प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।\nअप्रमत्तेन वेद्धव्यं शरवत् तन्मयो भवेत् ॥",
    "tr": "praṇavaḥ dhanuḥ śaraḥ hi ātmā brahma tat lakṣyam ucyate\napramattena veddhavyam śaravat tad-mayaḥ bhavet",
    "words": [
     {
@@ -1194,14 +1194,14 @@
      "reading": "śaraḥ",
      "glyphs": [
       {
-       "s": "शारो",
+       "s": "शरो",
        "tr": "śaraḥ"
       }
      ],
      "morph": [
       {
        "lemma": "śara",
-       "gloss": "arrow; reed (śaraḥ: nom. sg. masc.; -aḥ + h- → -o h-; the print writes शारो for शरो, see the note)",
+       "gloss": "arrow; reed (śaraḥ: nom. sg. masc.; -aḥ + h- → -o h-)",
        "g": [
         0
        ]
@@ -1395,7 +1395,7 @@
    "l": "Om (is) the bow, the arrow indeed (is) the self, brahman is called the target; by the heedful (it is) to be pierced; like the arrow, one should become made-of-that.",
    "ln": 4,
    "i": "Om is the bow, the self is the arrow, and brahman, they say, is the mark. It must be struck by one who does not waver; then, as the arrow is lost in the mark, he becomes one with it.",
-   "n": "The print has शारो, a misprint for शरो (śaraḥ), 'the arrow', the word of verse 3 (śaram) and of śaravat in the next line, as Śaṅkara reads. The reading gives śaraḥ. Praṇava, from pra-nu 'sound forth', is the syllable Om. Śaro hy ātmā is śaraḥ hi ātmā, hi + ā- → hy ā-: for Śaṅkara the arrow is the self as it is found in the body, the individual self, which, sped by Om, reaches brahman, its own true being. Tal lakṣyam ucyate is tat lakṣyam ucyate, -t + l- → -l l-. Apramattena veddhavyam is a gerundive with the agent in the instrumental, 'it is to be pierced by the heedful one'; apramatta is the word of Kaṭha 2.3.11. Śaravat tanmayo bhavet: as the arrow, once it has struck, is one with the target, so the self should become tanmaya, 'made of that', one with brahman."
+   "n": "Praṇava, from pra-nu 'sound forth', is the syllable Om. Śaro hy ātmā is śaraḥ hi ātmā, hi + ā- → hy ā-: for Śaṅkara the arrow is the self as it is found in the body, the individual self, which, sped by Om, reaches brahman, its own true being. Tal lakṣyam ucyate is tat lakṣyam ucyate, -t + l- → -l l-. Apramattena veddhavyam is a gerundive with the agent in the instrumental, 'it is to be pierced by the heedful one'; apramatta is the word of Kaṭha 2.3.11. Śaravat tanmayo bhavet: as the arrow, once it has struck, is one with the target, so the self should become tanmaya, 'made of that', one with brahman."
   },
   {
    "v": true,
@@ -2872,7 +2872,7 @@
   },
   {
    "v": true,
-   "t": "हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् ।\nतच्छुभ्रं ज्योतिषं ज्योतिस्तद् यदात्मविदो विदुः ॥",
+   "t": "हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् ।\nतच्छुभ्रं ज्योतिषां ज्योतिस्तद् यदात्मविदो विदुः ॥",
    "tr": "hiraṇmaye pare kośe virajam brahma niṣkalam\ntat śubhram jyotiṣām jyotiḥ tat yat ātma-vidaḥ viduḥ",
    "words": [
     {
@@ -3018,14 +3018,14 @@
      "reading": "jyotiṣām",
      "glyphs": [
       {
-       "s": "ज्योतिषं",
+       "s": "ज्योतिषां",
        "tr": "jyotiṣām"
       }
      ],
      "morph": [
       {
        "lemma": "jyotis",
-       "gloss": "light (jyotiṣām: gen. pl. neut. 'of lights'; final -m written as anusvāra before j-; the print writes ज्योतिषं for ज्योतिषां, see the note)",
+       "gloss": "light (jyotiṣām: gen. pl. neut. 'of lights'; final -m written as anusvāra before j-)",
        "g": [
         0
        ]
@@ -3116,7 +3116,7 @@
    "l": "In the golden highest sheath (is) brahman, stainless, without parts; that (is) the bright, the light of lights, that which the knowers of the Self know.",
    "ln": 9,
    "i": "In the highest sheath, the golden one, is brahman, stainless and undivided. It is pure, the light of all lights; it is what those who know the Self know.",
-   "n": "The print has ज्योतिषं, a misprint for ज्योतिषां (jyotiṣām), 'of lights', the genitive plural that jyotiṣāṃ jyotiḥ, 'the light of lights', requires and that Śaṅkara reads; jyotiṣam is no form of jyotis. The reading gives jyotiṣām. Hiraṇmaya, 'golden', is a shortening of hiraṇya-maya; for Śaṅkara the golden, highest sheath is the luminous understanding, the inmost of the sheaths that wrap the Self, where the Self is seen. Virajam, 'stainless', is the word of Kaṭha 2.3.18 (virajaḥ); niṣkalam is niṣ-kala, 'without parts'. Tac chubhram is tat śubhram, -t + ś- → -c ch-. Brahman is the light by which every other light, the sun, the moon, fire, gives light, as the next verse says. Yad ātmavido viduḥ is yat ātmavidaḥ viduḥ, 'which the knowers of the Self know'; viduḥ is a perfect with present sense."
+   "n": "Hiraṇmaya, 'golden', is a shortening of hiraṇya-maya; for Śaṅkara the golden, highest sheath is the luminous understanding, the inmost of the sheaths that wrap the Self, where the Self is seen. Virajam, 'stainless', is the word of Kaṭha 2.3.18 (virajaḥ); niṣkalam is niṣ-kala, 'without parts'. Tac chubhram is tat śubhram, -t + ś- → -c ch-. Brahman is the light by which every other light, the sun, the moon, fire, gives light, as the next verse says. Yad ātmavido viduḥ is yat ātmavidaḥ viduḥ, 'which the knowers of the Self know'; viduḥ is a perfect with present sense."
   },
   {
    "v": true,

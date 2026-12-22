@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (केनोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -991,11 +991,11 @@
    "l": "Of it this (is) the teaching by likeness: that which flashed forth from the lightning — 'Ā!' — and (which) made (the eye) shut — 'Ā!' Thus (it is) with regard to the deities.",
    "ln": 4,
    "i": "This is how it is taught by likeness. It is what flashes out in the lightning: ah! It is what shuts the eye in a wink: ah! So much concerning the gods.",
-   "n": "Tasyaiṣa ādeśo is tasya eṣaḥ ādeśaḥ, tasya 'of it', brahman; ādeśa is a teaching that points to brahman through a likeness. Yad etad vidyuto vyadyutad is yat etat vidyutaḥ vyadyutat, 'what flashed from the lightning', vyadyutat the aorist of vi-dyut. The figure ३ after ā is the pluta: the vowel drawn out to three measures, as in a cry or a call, here 'ah!' of wonder. A pluta vowel takes no sandhi, so ā३ iti keeps the gap. Itīn nyamīmiṣat is iti it nyamīmiṣat: it is the old Vedic particle id (it in pause, its -t becoming -n before n-), taken here as 'and also'; nyamīmiṣat is the reduplicated aorist of ni-miṣ 'wink, shut the eyes', 'it made (the eye) shut'. The tradition also takes ā as a word of likeness, 'as', reading 'as lightning flashes, as the eye winks'. Either way the point is the instant: brahman shows itself as suddenly as the wonder of the story appeared and vanished, and that is the teaching adhidaivatam, in the sphere of the gods and the powers of nature."
+   "n": "Tasyaiṣa ādeśo is tasya eṣaḥ ādeśaḥ, tasya 'of it', brahman; ādeśa is a teaching that points to brahman through a likeness. Yad etad vidyuto vyadyutad is yat etat vidyutaḥ vyadyutat, 'what flashed from the lightning', vyadyutat the aorist of vi-dyut. The figure ३ after ā is the pluta: the vowel drawn out to three measures, as in a cry or a call, here 'ah!' of wonder. A pluta vowel takes no sandhi, so ā३ iti keeps the gap. Itīn nyamīmiṣat is iti it nyamīmiṣat: it is the old Vedic particle id (it in pause, its -t becoming -n before n-), taken here as 'and also'; nyamīmiṣat is the reduplicated aorist of ni-miṣ 'wink, shut the eyes', 'it made (the eye) shut'. Some old editions print इतीति, iti iti, for इतीन्. The tradition also takes ā as a word of likeness, 'as', reading 'as lightning flashes, as the eye winks'. Either way the point is the instant: brahman shows itself as suddenly as the wonder of the story appeared and vanished, and that is the teaching adhidaivatam, in the sphere of the gods and the powers of nature."
   },
   {
    "v": true,
-   "t": "अथाध्यात्मं यद्देतद्गच्छतीव च मनोऽनेन\nचैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥",
+   "t": "अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन\nचैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥",
    "tr": "atha adhyātmam yat etat gacchati iva ca manaḥ anena\nca etat upasmarati abhīkṣṇam saṅkalpaḥ",
    "words": [
     {
@@ -1027,14 +1027,14 @@
      "reading": "yat etat gacchati iva",
      "glyphs": [
       {
-       "s": "यद्देतद्गच्छतीव",
+       "s": "यदेतद्गच्छतीव",
        "tr": "yat etat gacchati iva"
       }
      ],
      "morph": [
       {
        "lemma": "yad",
-       "gloss": "which, that which (yat: nom. sg. neut.; the print writes यद्दे- with the द doubled, see the note)",
+       "gloss": "which, that which (yat: nom. sg. neut.)",
        "g": [
         0
        ]
@@ -1172,7 +1172,7 @@
    "l": "Now with regard to the self: that this mind as it were goes (to it), and by this (mind) (one) calls it to mind again and again — the conceiving.",
    "ln": 5,
    "i": "Now concerning the self. It is that to which the mind seems to go, and by the mind one calls it to mind again and again: the mind's own conceiving.",
-   "n": "The print has यद्देतद्, a misprint for यदेतद् (yad etad), the द written twice; the words are yat etat, as in paragraph 4 (less likely, यद्धैतद्, yad dha etad, with the particle ha). Athādhyātmaṃ is atha adhyātmam, 'now, with regard to the self', answering adhidaivatam. Gacchatīva is gacchati iva, 'goes, as it were'; mano 'nena is manaḥ anena, 'mind; by this (mind)'; caitad upasmaraty abhīkṣṇaṃ is ca etat upasmarati abhīkṣṇam, 'and one calls it to mind again and again', the candrabindu standing for the final -m before s-. The sentence names three things and joins them loosely: the mind's going towards brahman, the remembering of it, and saṅkalpa, the mind's forming of a thought. In each, the traditional reading says, brahman shows itself, because it is what lights up every act of the mind; as lightning and the wink were its likeness among the gods, these are its likeness within."
+   "n": "Athādhyātmaṃ is atha adhyātmam, 'now, with regard to the self', answering adhidaivatam. Gacchatīva is gacchati iva, 'goes, as it were'; mano 'nena is manaḥ anena, 'mind; by this (mind)'; caitad upasmaraty abhīkṣṇaṃ is ca etat upasmarati abhīkṣṇam, 'and one calls it to mind again and again', the candrabindu standing for the final -m before s-. The sentence names three things and joins them loosely: the mind's going towards brahman, the remembering of it, and saṅkalpa, the mind's forming of a thought. In each, the traditional reading says, brahman shows itself, because it is what lights up every act of the mind; as lightning and the wink were its likeness among the gods, these are its likeness within."
   },
   {
    "v": true,
@@ -1661,21 +1661,21 @@
   },
   {
    "v": true,
-   "t": "तसै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि\nसत्यमायतनम् ॥",
+   "t": "तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि\nसत्यमायतनम् ॥",
    "tr": "tasyai tapaḥ damaḥ karma iti pratiṣṭhā vedāḥ sarva-aṅgāni\nsatyam āyatanam",
    "words": [
     {
      "reading": "tasyai",
      "glyphs": [
       {
-       "s": "तसै",
+       "s": "तस्यै",
        "tr": "tasyai"
       }
      ],
      "morph": [
       {
        "lemma": "tad",
-       "gloss": "that; she, it (tasyai: dat. sg. fem., here in the sense of the genitive, 'of it', the secret teaching; the print writes तसै for तस्यै, see the note)",
+       "gloss": "that; she, it (tasyai: dat. sg. fem., here in the sense of the genitive, 'of it', the secret teaching)",
        "g": [
         0
        ]
@@ -1839,7 +1839,7 @@
    "l": "Of it austerity, self-restraint, (ritual) work (are) the footing; the Vedas (are) all (its) limbs; truth (is its) home.",
    "ln": 8,
    "i": "Austerity, self-restraint and ritual works are its foundation, the Vedas all its limbs, and truth its dwelling.",
-   "n": "The print has तसै, a misprint for तस्यै (tasyai), 'of it', the dative feminine used in the sense of the genitive and referring to the secret teaching. Tapo is tapaḥ before d-; karmeti is karma iti, iti closing the list. The sentence pictures the teaching as a body: it stands on austerity, restraint and works, the Vedas are its limbs, and truth is the house it lives in. Vedāḥ sarvāṅgāni can also be read, as the tradition takes it, 'the Vedas and all the auxiliary sciences' (the vedāṅgas, aṅga being also the word for them). For Śaṅkara these disciplines make the mind fit to receive the knowledge of brahman; they are its support, not the knowledge itself."
+   "n": "Tasyai, 'of it', is a dative feminine used in the sense of the genitive and refers to the secret teaching. Tapo is tapaḥ before d-; karmeti is karma iti, iti closing the list. The sentence pictures the teaching as a body: it stands on austerity, restraint and works, the Vedas are its limbs, and truth is the house it lives in. Vedāḥ sarvāṅgāni can also be read, as the tradition takes it, 'the Vedas and all the auxiliary sciences' (the vedāṅgas, aṅga being also the word for them). For Śaṅkara these disciplines make the mind fit to receive the knowledge of brahman; they are its support, not the knowledge itself."
   },
   {
    "v": true,
@@ -2161,7 +2161,7 @@
   },
   {
    "v": true,
-   "t": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः\nश्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ।\nसर्वं ब्रह्मौपनिषदं\nमाऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकारोदनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य\nउपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।",
+   "t": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः\nश्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ।\nसर्वं ब्रह्मौपनिषदं\nमाऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य\nउपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।",
    "tr": "om āpyāyantu mama aṅgāni vāk prāṇaḥ cakṣuḥ\nśrotram atho balam indriyāṇi ca sarvāṇi\nsarvam brahma aupaniṣadam\nmā aham brahma nirākuryām mā mā brahma\nnirākarot anirākaraṇam astu anirākaraṇam me astu\ntad-ātmani nirate ye\nupaniṣatsu dharmāḥ te mayi santu te mayi santu",
    "words": [
     {
@@ -2513,14 +2513,14 @@
      "reading": "nirākarot anirākaraṇam astu anirākaraṇam",
      "glyphs": [
       {
-       "s": "निराकारोदनिराकरणमस्त्वनिराकरणं",
+       "s": "निराकरोदनिराकरणमस्त्वनिराकरणं",
        "tr": "nirākarot anirākaraṇam astu anirākaraṇam"
       }
      ],
      "morph": [
       {
        "lemma": "nir-ā-kṛ",
-       "gloss": "to reject, repudiate (nirākarot: 3rd sg., the print writing -kāro- for -karo-, see the note; read as the augmentless injunctive used with mā, 'let it not reject'; formally it could also be the imperfect with the augment merged into the long ā; -t + a- → -d a-)",
+       "gloss": "to reject, repudiate (nirākarot: 3rd sg.; read as the augmentless injunctive used with mā, 'let it not reject'; formally it could also be the imperfect with the augment merged into the long ā; -t + a- → -d a-)",
        "g": [
         0
        ]
@@ -2784,7 +2784,7 @@
    "l": "Om. Let them grow strong, my limbs — speech, breath, eye, ear, and also strength, and the senses, all. All (is) the brahman of-the-Upanishads. May I not reject brahman; may brahman not reject me. Let there be non-rejection; let there be non-rejection for me. In (me), delighting in that Self, the dharmas which (are) in the Upanishads — let them be in me, let them be in me.",
    "p": true,
    "i": "Om. May my limbs grow strong: my speech, my breath, my eyes and ears, my strength and all my senses. All is the brahman that the Upanishads teach. May I never reject brahman, and may brahman never reject me. Let there be no rejecting, no rejecting on my part. In me, who delight in that Self, may the dharmas taught in the Upanishads be present; may they be present in me.",
-   "n": "The print has निराकारोदनिराकरणमस्त्वनिराकरणं, a misprint for निराकरोदनिराकरणमस्त्वनिराकरणं (nirākarot anirākaraṇam astu anirākaraṇam), as the invocation reads at the opening. The peace invocation repeated at the close; explained at the start of the first section (its unit 2)."
+   "n": "The peace invocation repeated at the close; explained at the start of the first section (its unit 2)."
   },
   {
    "v": true,

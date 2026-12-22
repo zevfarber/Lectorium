@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/द्वितीयोध्यायः/तृतीयवल्ली), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998), in source/witness/; a note gives that text's reading wherever it differs in a word. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/द्वितीयोध्यायः/तृतीयवल्ली), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998); a note gives that text's reading wherever it differs in a word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -918,7 +918,7 @@
   },
   {
    "v": true,
-   "t": "इह चेदशकद्बोद्धुं प्राक्षरीरस्य विस्रसः ।\nततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥",
+   "t": "इह चेदशकद्बोद्धुं प्राक्शरीरस्य विस्रसः ।\nततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥",
    "tr": "iha cet aśakat boddhum prāk śarīrasya visrasaḥ\ntataḥ sargeṣu lokeṣu śarīratvāya kalpate",
    "words": [
     {
@@ -975,14 +975,14 @@
      "reading": "prāk śarīrasya",
      "glyphs": [
       {
-       "s": "प्राक्षरीरस्य",
+       "s": "प्राक्शरीरस्य",
        "tr": "prāk śarīrasya"
       }
      ],
      "morph": [
       {
        "lemma": "prāñc",
-       "gloss": "forward, in front; as adverb prāk, before (with the ablative) (prāk: indeclinable; the print writes क्ष where prāk śarīrasya needs क्श, see the note)",
+       "gloss": "forward, in front; as adverb prāk, before (with the ablative) (prāk: indeclinable)",
        "g": [
         0
        ]
@@ -1119,7 +1119,7 @@
    "l": "If here one was able to know (it), before the falling apart of the body, (one is freed; if not,) then in the created worlds one is fit for embodiment.",
    "ln": 4,
    "i": "If a man can know it here, before his body falls away, he is set free; if not, he is bound to take a body again in the worlds of creation.",
-   "n": "The print has प्राक्षरीरस्य, a misprint for प्राक्शरीरस्य (prāk śarīrasya), 'before the body', as the witness reads (prākśarīrasya); kṣ cannot come from k + ś. Iha ced aśakad boddhuṃ is iha cet aśakat boddhum: aśakat, an aorist of śak 'be able', has here the sense 'is able', and boddhum is the infinitive of budh, 'to know'. Prāk takes the ablative visrasaḥ, from visras 'falling apart', the body's decay at death. The verse states one case and leaves the other to be supplied: Śaṅkara supplies 'he is freed from bondage; if he is not able to know,' before tataḥ, 'then'. Sargeṣu lokeṣu are the created worlds, where beings are born; śarīratvāya kalpate, 'is fit for embodiment', echoes 2.2.7."
+   "n": "Iha ced aśakad boddhuṃ is iha cet aśakat boddhum: aśakat, an aorist of śak 'be able', has here the sense 'is able', and boddhum is the infinitive of budh, 'to know'. Prāk takes the ablative visrasaḥ, from visras 'falling apart', the body's decay at death. The verse states one case and leaves the other to be supplied: Śaṅkara supplies 'he is freed from bondage; if he is not able to know,' before tataḥ, 'then'. Sargeṣu lokeṣu are the created worlds, where beings are born; śarīratvāya kalpate, 'is fit for embodiment', echoes 2.2.7."
   },
   {
    "v": true,
@@ -2677,7 +2677,7 @@
    "l": "When the five knowings stand still together with the mind, and the intellect does not stir — that they call the highest goal.",
    "ln": 10,
    "i": "When the five senses of knowing are still, and the mind with them, and the intellect does not stir, that, they say, is the highest goal.",
-   "n": "Pañcāvatiṣṭhante is pañca avatiṣṭhante, a + a → ā; ava-sthā is 'stand still, come to rest'. Jñānāni, 'knowings', are the five senses through which one knows, named by what they do; manasā saha, 'together with the mind', adds the mind they serve. Buddhiś ca is buddhiḥ ca, 'and the intellect', which in the chariot of 1.3.3 is the charioteer: when it too is still, nothing moves. Tām āhuḥ paramāṃ gatim, 'that they call the highest goal', has tām in the feminine to agree with gatim; gati, 'going', is the goal and the state reached, as in 1.3.11. The witness reads viceṣṭati, the active, for viceṣṭate."
+   "n": "Pañcāvatiṣṭhante is pañca avatiṣṭhante, a + a → ā; ava-sthā is 'stand still, come to rest'. Jñānāni, 'knowings', are the five senses through which one knows, named by what they do; manasā saha, 'together with the mind', adds the mind they serve. Buddhiś ca is buddhiḥ ca, 'and the intellect', which in the chariot of 1.3.3 is the charioteer: when it too is still, nothing moves. Tām āhuḥ paramāṃ gatim, 'that they call the highest goal', has tām in the feminine to agree with gatim; gati, 'going', is the goal and the state reached, as in 1.3.11. Old editions also print viceṣṭati, the active, for viceṣṭate."
   },
   {
    "v": true,
@@ -3607,21 +3607,21 @@
   },
   {
    "v": true,
-   "t": "यथा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।\nअथ मर्त्योऽमृतो भवत्येतावद्ध्यनुशासनम् ॥",
-   "tr": "yathā sarve prabhidyante hṛdayasya iha granthayaḥ\natha martyaḥ amṛtaḥ bhavati etāvat hi anuśāsanam",
+   "t": "यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।\nअथ मर्त्योऽमृतो भवत्येतावद्ध्यनुशासनम् ॥",
+   "tr": "yadā sarve prabhidyante hṛdayasya iha granthayaḥ\natha martyaḥ amṛtaḥ bhavati etāvat hi anuśāsanam",
    "words": [
     {
-     "reading": "yathā",
+     "reading": "yadā",
      "glyphs": [
       {
-       "s": "यथा",
-       "tr": "yathā"
+       "s": "यदा",
+       "tr": "yadā"
       }
      ],
      "morph": [
       {
-       "lemma": "yathā",
-       "gloss": "as, how (indeclinable; here standing where 'when' is expected; the witness reads yadā, see the note)",
+       "lemma": "yadā",
+       "gloss": "when (indeclinable, answered by atha)",
        "g": [
         0
        ]
@@ -3801,10 +3801,10 @@
      ]
     }
    ],
-   "l": "As all the knots of the heart are cut here, then the mortal becomes immortal. This much (is) the teaching.",
+   "l": "When all the knots of the heart are cut here, then the mortal becomes immortal. This much (is) the teaching.",
    "ln": 15,
    "i": "When all the knots of the heart are cut here in this life, the mortal becomes immortal. This is the whole of the teaching.",
-   "n": "The print has yathā, 'as', where the witness reads yadā, 'when', which the atha of the second line and the yadā of verse 14 lead one to expect; yathā may be a slip for yadā, but it can stand, and the print is kept. Hṛdayasyeha is hṛdayasya iha, a + i → e. The granthis, 'knots', are the ties of the heart, the false notions, such as 'I am this body', that bind a man. Bhavaty etāvad dhy anuśāsanam is bhavati etāvat hi anuśāsanam, -t + h- → -d dh-: 'for this much is the teaching', and nothing more is needed."
+   "n": "Hṛdayasyeha is hṛdayasya iha, a + i → e. The granthis, 'knots', are the ties of the heart, the false notions, such as 'I am this body', that bind a man. Bhavaty etāvad dhy anuśāsanam is bhavati etāvat hi anuśāsanam, -t + h- → -d dh-: 'for this much is the teaching', and nothing more is needed."
   },
   {
    "v": true,

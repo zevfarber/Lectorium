@@ -12,7 +12,7 @@
  "workEn": "The Thousand and One Nights",
  "part": "Night 3 (printed pp. 20–25)",
  "source": "William Hay Macnaghten, ed., The Alif Laila, or Book of the Thousand Nights and One Night, vol. 1, Calcutta 1839 (“Calcutta II”), printed pp. 20–25, transcribed from the 300 ppi scan (archive.org aliflailaorbooko01macn) by the project’s own two-pass-plus-adjudication pipeline; the edition’s own OCR is unusable. The edition prints the prose essentially unpointed: ALL VOCALIZATION (tashkīl) IS EDITORIAL — ours, not the edition’s — and the alphabet button strips it back to the bare rasm as Macnaghten prints it, except where a clear misprint has been corrected (each is noted). Romanization is simplified IJMES. Spelling, including the edition’s Middle Arabic forms, is preserved; clear misprints are corrected in the text, and the note on each gives the print’s reading. Obscure or doubtful forms are kept as printed, vocalized by evident sense and flagged in the notes. Read-aloud audio is a Modern Standard Arabic reading of this vocalised text, synthesized automatically once this file is published, with word-by-word timing generated the same way.",
- "about": "This night closes the frame's third-sheikh sequence — the jinni, won over, pardons the rest of the condemned merchant's life outright, and the sheikhs part ways — then opens the Story of the Fisherman: an old, poor fisherman who casts his net only four times a day pulls up, in turn, a dead donkey, a jar of sand, and a heap of broken pottery, before his fourth cast brings a sealed copper jar stamped with Solomon's seal. Opening it releases a rebellious jinni whom Solomon once imprisoned there, and who now, after long ages awaiting rescue, has resolved to kill whoever finally frees him; the night breaks off as the fisherman, having talked the efrit into naming his own death, turns the tables with a challenge sworn on Solomon's own Greatest Name. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language toward Classical Arabic here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit. The tale is frank about violence and mortal threat, and is translated that way.",
+ "about": "This night closes the frame's third-sheikh sequence — the jinni, won over, pardons the rest of the condemned merchant's life outright, and the sheikhs part ways — then opens the Story of the Fisherman: an old, poor fisherman who casts his net only four times a day pulls up, in turn, a dead donkey, a jar of sand, and a heap of broken pottery, before his fourth cast brings a sealed copper jar stamped with Solomon's seal. Opening it releases a rebellious jinni whom Solomon once imprisoned there, and who now, after long ages awaiting rescue, has resolved to kill whoever finally frees him; the night breaks off as the fisherman, seeing no mercy to be had, turns to his wits and, swearing the efrit by the Greatest Name on Solomon's seal, asks how so huge a creature could ever have fitted in the jar. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language toward Classical Arabic here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit. The tale is frank about violence and mortal threat, and is translated that way.",
  "glossaryFile": "nights-glossary.json",
  "sentences": [
   {
@@ -48,7 +48,7 @@
    "tr": "fa-aqbala al-tājiru ʿalā al-shuyūkhi wa-shakarahum wa-hannawhu bi-al-salāmati",
    "l": "So the merchant turned to the sheikhs and thanked them, and they congratulated him on the safety.",
    "i": "The merchant then turned to the sheikhs and thanked them, and they wished him joy of his deliverance.",
-   "n": "The subject shifts silently from the merchant (شَكَرَهُمْ, 'he thanked them') to the sheikhs (هَنَّوْهُ, 'they congratulated him') without a new pronoun stated, as is normal in this terse narrative style. هَنَّوْهُ is a Form II verb from a root spelled here with wāw (هنو) rather than the more familiar hamza-spelling هنأ, kept as the edition prints it."
+   "n": "The subject shifts silently from the merchant (شَكَرَهُمْ, 'he thanked them') to the sheikhs (هَنَّوْهُ, 'they congratulated him') without a new pronoun stated, as is normal in this terse narrative style. هَنَّوْهُ is Classical هَنَّأُوهُ, from هَنَّأَ, 'to congratulate', with the hamza dropped as in everyday speech; the wāw is the plural ending, 'they'."
   },
   {
    "t": "وَرَجَعَ كُلُّ وَاحِدٍ إِلَى بَلَدِهِ",
@@ -78,11 +78,11 @@
    "p": true
   },
   {
-   "t": "قَالَتْ أَيُّهَا الْمَلِكُ السَّعِيدُ إِنَّهُ كَانَ رَجُلًا صَيَّادًا وَكَانَ طَاعِنًا فِي السِّنِّ وَلَهُ زَوْجَةٌ وَثَلٰثَةُ أَوْلَادٍ وَهُوَ فَقِيرُ الْحَالِ",
-   "tr": "qālat ayyuhā al-maliku al-saʿīdu innahu kāna rajulan ṣayyādan wa-kāna ṭāʿinan fī al-sinni wa-lahu zawjatun wa-thalāthatu awlādin wa-huwa faqīru al-ḥāli",
-   "l": "She said: O fortunate king, indeed he was a man, a fisherman, and he was advanced in the tooth, and he had a wife and three children, and he (was) poor of the state.",
-   "i": "She said: O fortunate king, there was once a man, a fisherman, well on in years; he had a wife and three children, and he was poor in circumstance.",
-   "n": "طَاعِنًا فِي السِّنِّ, literally 'thrusting into the tooth,' is the fixed idiom for being advanced in years — worth flagging here since it may recur. Note إِنَّهُ here opens fresh narration after قالت, unlike the أَنَّهُ of the next unit, which genuinely completes 'it was his custom that...'"
+   "t": "قَالَتْ بَلَغَنِي أَيُّهَا الْمَلِكُ السَّعِيدُ أَنَّهُ كَانَ رَجُلًا صَيَّادًا وَكَانَ طَاعِنًا فِي السِّنِّ وَلَهُ زَوْجَةٌ وَثَلٰثَةُ أَوْلَادٍ وَهُوَ فَقِيرُ الْحَالِ",
+   "tr": "qālat balaghanī ayyuhā al-maliku al-saʿīdu annahu kāna rajulan ṣayyādan wa-kāna ṭāʿinan fī al-sinni wa-lahu zawjatun wa-thalāthatu awlādin wa-huwa faqīru al-ḥāli",
+   "l": "She said: It has reached me, O fortunate king, that there was a man, a fisherman, and he was advanced in the tooth, and he had a wife and three children, and he (was) poor of the state.",
+   "i": "She said: It has reached me, O fortunate king, that there was once a man, a fisherman, well on in years; he had a wife and three children, and he was poor in circumstance.",
+   "n": "طَاعِنًا فِي السِّنِّ, literally 'thrusting into the tooth', is the fixed idiom for being advanced in years."
   },
   {
    "t": "وَكَانَ مِنْ عَادَتِهِ أَنَّهُ يَرْمِي شَبَكَتَهُ كُلَّ يَوْمٍ أَرْبَعَ مَرَّاتٍ لَا غَيْرُ",
@@ -92,11 +92,11 @@
    "n": "لَا غَيْرُ, literally 'nothing else,' is a fixed tail-phrase meaning simply 'only, no more.'"
   },
   {
-   "t": "ثُمَّ إِنَّهُ خَرَجَ يَوْمًا مِنْ بَعْضِ الْأَيَّامِ فِي وَقْتِ الظُّهْرِ وَأَتَى إِلَى شَاطِئِ الْبَحْرِ وَحَطَّ مَقْعَدَتَهُ وَشَمَّرَ قَمِيصَهُ",
-   "tr": "thumma innahu kharaja yawman min baʿḍi al-ayyāmi fī waqti al-ẓuhri wa-atā ilā shāṭiʾi al-baḥri wa-ḥaṭṭa maqʿadatahu wa-shammara qamīṣahu",
-   "l": "Then he went out one day, from some of the days, at the time of noon, and came to the shore of the sea, and set down his gear, and rolled up his shirt.",
-   "i": "Then one day he went out at noontide, came to the seashore, set down his gear, and rolled up his shirt.",
-   "n": "يَوْمًا مِنْ بَعْضِ الْأَيَّامِ, literally 'a day from some of the days,' is a stock way of saying simply 'one day' — the first of several such padded phrases in this tale. مَقْعَدَتَهُ literally means 'his seat, his place of sitting'; it is rendered here by sense as his gear or stool, since no single common English word for a fisherman's tackle is a safe literal match. ثُمَّ إِنَّهُ is the same narrative connective used in the frame's opening ('then, thereupon'), not real emphasis."
+   "t": "ثُمَّ إِنَّهُ خَرَجَ يَوْمًا مِنْ بَعْضِ الْأَيَّامِ فِي وَقْتِ الظُّهْرِ وَأَتَى إِلَى شَاطِئِ الْبَحْرِ وَحَطَّ مِقْطَفَهُ وَشَمَّرَ قَمِيصَهُ",
+   "tr": "thumma innahu kharaja yawman min baʿḍi al-ayyāmi fī waqti al-ẓuhri wa-atā ilā shāṭiʾi al-baḥri wa-ḥaṭṭa miqṭafahu wa-shammara qamīṣahu",
+   "l": "Then he went out one day, from some of the days, at the time of noon, and came to the shore of the sea, and set down his basket, and rolled up his shirt.",
+   "i": "Then one day he went out at noontide, came to the seashore, set down his basket, and rolled up his shirt.",
+   "n": "يَوْمًا مِنْ بَعْضِ الْأَيَّامِ, literally 'a day from some of the days', is a stock way of saying simply 'one day'. A miqṭaf is a large basket of palm leaves, here for the catch. ثُمَّ إِنَّهُ is the usual narrative link, 'then', with no real emphasis."
   },
   {
    "t": "وَخَاضَ فِي الْبَحْرِ وَطَرَحَ شَبَكَتَهُ وَصَبَرَ إِلَى أَنِ اسْتَقَرَّتْ فِي الْمَاءِ وَجَمَعَ خِيطَانَهَا",
@@ -130,11 +130,10 @@
    "i": "He rejoiced, climbed out, dressed himself, and went to the net."
   },
   {
-   "t": "فَوَجَلَ فِيهَا حِمَارًا مَيِّتًا وَقَدْ خَرَقَ الشَّبَكَةَ",
-   "tr": "fa-wajala fīhā ḥimāran mayyitan wa-qad kharaqa al-shabakata",
+   "t": "فَوَجَدَ فِيهَا حِمَارًا مَيِّتًا وَقَدْ خَرَقَ الشَّبَكَةَ",
+   "tr": "fa-wajada fīhā ḥimāran mayyitan wa-qad kharaqa al-shabakata",
    "l": "And he found in it a dead donkey, and it had torn the net.",
-   "i": "And in it he found a dead donkey, which had torn the net.",
-   "n": "فَوَجَلَ prints و-ج-ل where sense requires وَجَدَ, 'he found' — a non-standard spelling kept as printed rather than silently corrected to the expected root."
+   "i": "And in it he found a dead donkey, which had torn the net."
   },
   {
    "t": "فَلَمَّا رَأَى ذَلِكَ حَزِنَ وَقَالَ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
@@ -148,26 +147,26 @@
    "tr": "thumma inna al-ṣayyāda qāla inna hādhā al-rizqa ʿajībun wa-anshada yaqūlu",
    "l": "Then indeed the fisherman said: Indeed this the provision (is) strange. And he recited, saying:",
    "i": "Then the fisherman said, 'This catch is a strange business indeed!' And he recited these lines:",
-   "n": "الرِّزْق, 'provision, daily sustenance,' stands here for whatever the sea has brought him — his catch or fortune for the night; the verse he recites follows in the next unit of the archive."
+   "n": "الرِّزْق, 'provision, daily sustenance', stands here for whatever the sea has brought him, his catch."
   },
   {
-   "t": "يَا خَائِضًا فِي ظَلَامِ اللَّيْلِ وَالْهَلَكَهْ * انْصُرْ عَنَاكَ فَلَيْسَ الرِّزْقُ بِالْحَرَكَهْ\nاَمَا تَرَى الْبَحْرَ وَالصَّيَّادَ مُنْتَصِبًا * لِرِزْقِهِ وَنُجُومُ اللَّيْلِ مُتَبِّكَهْ\nقَدْ خَاضَ فِي وَسْطِهِ وَالْمَوْجُ يَلْطِمُهُ * وَعَيْنُهُ لَمْ تَزَلْ فِي كَلِّ الشَّبَكَهْ\nحَتَّى اِذَا بَاتَ مَسْرُورًا بِلَيْلَتِهِ * بِالْحُوتِ قَدْ شَقَّ سَفُودُ الرَّدَى حَنَكَهْ\nابْتَاعَهُ مِنْهُ مَنْ قَدْ بَاتَ لَيْلَتَهُ * سَالِمٌ مِنَ الْبَرْدِ فِي خَيْرٍ مِنَ الْبَرَكَهْ\nسُبْحَانَ رَبِّي يُعْطِي ذَا وَيَحْرِمُ ذَا * هَذَا يَصِيدُ وَهَذَا يَاكُلُ السَّمَكَهْ",
-   "tr": "yā khāʾiḍan fī ẓalāmi al-layli wa-al-halakah * unṣur ʿanāka fa-laysa al-rizqu bi-al-ḥarakah\namā tarā al-baḥra wa-al-ṣayyāda muntaṣiban * li-rizqihi wa-nujūmu al-layli mutabbikah\nqad khāḍa fī wasṭihi wa-al-mawju yalṭimuhu * wa-ʿaynuhu lam tazal fī kalli al-shabakah\nḥattā idhā bāta masrūran bi-laylatihi * bi-al-ḥūti qad shaqqa safūdu al-radā ḥanakah\nibtāʿahu minhu man qad bāta laylatahu * sālimun mina al-bardi fī khayrin mina al-barakah\nsubḥāna rabbī yuʿṭī dhā wa-yaḥrimu dhā * hādhā yaṣīdu wa-hādhā yaʾkulu al-samakah",
-   "l": "O one-wading in-the-darkness of-the-night and-the-perdition * Help your-toil, for the-provision is-not by-the-exertion\nDo-you-not see the-sea and-the-fisherman standing-erect * for-his-provision, while-stars-of the-night are-crowded\nIndeed he-has-waded into its-midst while-the-wave buffets-him * and-his-eye has-not-ceased (to be fixed) on all-of the-net\nUntil when he-spent-the-night rejoicing in-his-night('s catch) * with-the-fish — indeed the-spit-of destruction has-already-split its-jaw\nOne-who spent his-night bought-it from-him, * safe from-the-cold, in good from-the-abundance\nGlory-be-to my-Lord: He-gives this-one and-deprives that-one * this-one hunts, and-this-one eats the-fish",
-   "i": "O you who wade through the darkness of night and peril, give some ease to your toil — for one's bread does not come by mere exertion.\nDo you not see the sea, and the fisherman standing there for his living, while the stars of night crowd the sky above him?\nHe has waded into its depths while the waves buffet him, and his eye never leaves the net.\nUntil, when he passes the night rejoicing over his catch, the spit of death has already pierced that very fish's jaw.\nIt is bought from him by one who has spent his night safe from the cold, in comfort and plenty.\nGlory to my Lord, who gives to one and withholds from another: this one does the fishing, and that one eats the fish.",
-   "n": "Fully pointed by the edition itself, unlike most of this slice's prose. سَفُود (“safūd”) is a butcher's iron roasting-spit — the dark point of line 4 is that the very fish the fisherman rejoices over is already, in effect, skewered for someone else's table, confirmed by line 5, where another man, warm and comfortable, buys it from him. مُتَبِّكَهْ (“mutabbikah,” l.2) matches no known root in this shape; the sense wanted is “crowded/jumbled together,” and the likeliest explanation is a printer's transposition of مُرْتَبِكَة (“murtabikah,” entangled, from ر-ب-ك), reproduced here exactly as Macnaghten prints it. كَلِّ (l.3) is likewise printed with fatḥa where one expects كُلِّ (“all/every”) — kept as pointed, read with the ordinary sense.",
+   "t": "يَا خَائِضًا فِي ظَلَامِ اللَّيْلِ وَالْهَلَكَهْ * اِقْصِرْ عَنَاكَ فَلَيْسَ الرِّزْقُ بِالْحَرَكَهْ\nاَمَا تَرَى الْبَحْرَ وَالصَّيَّادَ مُنْتَصِبًا * لِرِزْقِهِ وَنُجُومُ اللَّيْلِ مُحْتَبِكَهْ\nقَدْ خَاضَ فِي وَسْطِهِ وَالْمَوْجُ يَلْطِمُهُ * وَعَيْنُهُ لَمْ تَزَلْ فِي كَلْكَلِ الشَّبَكَهْ\nحَتَّى اِذَا بَاتَ مَسْرُورًا بِلَيْلَتِهِ * بِالْحُوتِ قَدْ شَقَّ سَفُّودُ الرَّدَى حَنَكَهْ\nابْتَاعَهُ مِنْهُ مَنْ قَدْ بَاتَ لَيْلَتَهُ * سَالِمٌ مِنَ الْبَرْدِ فِي خَيْرٍ مِنَ الْبَرَكَهْ\nسُبْحَانَ رَبِّي يُعْطِي ذَا وَيَحْرِمُ ذَا * هَذَا يَصِيدُ وَهَذَا يَاكُلُ السَّمَكَهْ",
+   "tr": "yā khāʾiḍan fī ẓalāmi al-layli wa-al-halakah * iqṣir ʿanāka fa-laysa al-rizqu bi-al-ḥarakah\namā tarā al-baḥra wa-al-ṣayyāda muntaṣiban * li-rizqihi wa-nujūmu al-layli muḥtabikah\nqad khāḍa fī wasṭihi wa-al-mawju yalṭimuhu * wa-ʿaynuhu lam tazal fī kalkali al-shabakah\nḥattā idhā bāta masrūran bi-laylatihi * bi-al-ḥūti qad shaqqa saffūdu al-radā ḥanakah\nibtāʿahu minhu man qad bāta laylatahu * sālimun mina al-bardi fī khayrin mina al-barakah\nsubḥāna rabbī yuʿṭī dhā wa-yaḥrimu dhā * hādhā yaṣīdu wa-hādhā yaʾkulu al-samakah",
+   "l": "O one-wading in-the-darkness of-the-night and-the-perdition * Cut-short your-toil, for the-provision is-not by-the-exertion\nDo-you-not see the-sea and-the-fisherman standing-erect * for-his-provision, while-stars-of the-night are-closely-woven\nIndeed he-has-waded into its-midst while-the-wave buffets-him * and-his-eye has-not-ceased (to be fixed) on the-breast-of the-net\nUntil when he-spent-the-night rejoicing in-his-night('s catch) * with-the-fish — indeed the-spit-of destruction has-already-split its-jaw\nOne-who spent his-night bought-it from-him, * safe from-the-cold, in good from-the-abundance\nGlory-be-to my-Lord: He-gives this-one and-deprives that-one * this-one hunts, and-this-one eats the-fish",
+   "i": "O you who wade through the darkness of night and peril, spare yourself your toil — for one's bread does not come by mere exertion.\nDo you not see the sea, and the fisherman standing there for his living, while the stars of night are woven close above him?\nHe has waded into its depths while the waves buffet him, and his eye never leaves the belly of the net.\nUntil, when he passes the night rejoicing over his catch, the spit of death has already pierced that very fish's jaw.\nIt is bought from him by one who has spent his night safe from the cold, in comfort and plenty.\nGlory to my Lord, who gives to one and withholds from another: this one does the fishing, and that one eats the fish.",
+   "n": "The print points this poem. كَلْكَل, 'breast', is the bulging middle of the net. سَفُّود is an iron roasting-spit: the fish the fisherman rejoices over is already as good as skewered for someone else's table, and in line 5 another man, warm and comfortable, buys it from him.",
    "v": true
   },
   {
-   "t": "ثُمَّ قَالَ هَيَا لَا بَلْ مِنْ كَرَامَةٍ إِنْ شَاءَ اللَّهُ تَعَالَى وَأَنْشَدَ يَقُولُ",
-   "tr": "thumma qāla hayā — lā bal min karāmatin in shāʾa Allāhu taʿālā wa-anshada yaqūlu",
-   "l": "Then he-said, 'Hayā — no, rather out-of an-honor, if God Most-High wills,' and-he-recited, saying:",
-   "i": "Then he said, 'Enough of that — no, it is rather a mark of grace, God willing,' and recited, saying:",
-   "n": "هَيَا (“hayā”) is obscure: no other occurrence in the archive fixes its sense, and there is no way to resolve it with confidence. It is vocalised here as printed, by evident sense, and read as an exclamatory interjection — something like colloquial “hayya,” “come now!/enough!” — the likeliest candidate; it could equally be a corrupt or dialectal spelling of another word. “Then he said … and recited, saying:” is this narrator's standing formula for introducing a quoted poem; it recurs at units 27, 31 and 37."
+   "t": "ثُمَّ قَالَ هَيَّا لَا بُدَّ مِنْ كَرَامَةٍ إِنْ شَاءَ اللَّهُ تَعَالَى وَأَنْشَدَ يَقُولُ",
+   "tr": "thumma qāla hayyā lā budda min karāmatin in shāʾa Allāhu taʿālā wa-anshada yaqūlu",
+   "l": "Then he-said, 'Come-on! There-is-no escape from a-bounty, if God Most-High wills,' and-he-recited, saying:",
+   "i": "Then he said, 'Up, then! Some kindness is sure to come, God willing,' and he recited these lines:",
+   "n": "هَيَّا, 'come on!', is the fisherman urging himself to cast again. لَا بُدَّ مِنْ, 'there is no escape from', means that a thing is bound to come."
   },
   {
    "t": "وَاِذَا بُلِيتَ بِعُسْرَةٍ فَالْبَسْ لَهَا * صَبْرَ الْكَرِيمِ فَاِنَّ ذَلِكَ اَحْزَمُ\nلَا تَشْكُوَنَّ اِلَى الْعِبَادِ فَاِنَّمَا * تَشْكُوا الرَّحِيمَ اِلَى الَّذِي لَا يَرْحَمُ",
-   "tr": "wa-idhā buliyta biʿusratin fa-albis lahā * ṣabra al-karīmi fa-inna dhālika aḥzamu\nlā tashkuwanna ilā al-ʿibādi fa-innamā * tashkū al-raḥīma ilā alladhī lā yarḥamu",
+   "tr": "wa-idhā buliyta bi-ʿusratin fa-albis lahā * ṣabra al-karīmi fa-inna dhālika aḥzamu\nlā tashkuwanna ilā al-ʿibādi fa-innamā * tashkū al-raḥīma ilā alladhī lā yarḥamu",
    "l": "And-when you-are-afflicted with-a-hardship, then-clothe (yourself) with-it * (with) the-patience-of the-noble-one, for indeed that is-more-prudent\nDo-not complain-at-all to the-servants (of God), for-rather * you-would-be-complaining-of the-Merciful-One to him-who does-not show-mercy",
    "i": "When hardship befalls you, meet it with the patience of the noble-hearted, for that is the wiser course. Do not carry your complaint to mere creatures, for in doing so you would only be complaining of the Merciful One to one who shows no mercy at all.",
    "n": "A well-known proverb-couplet: since God alone is truly merciful, complaining of one's lot to a fellow creature (الْعِبَاد, lit. “the servants,” i.e. God's other servants) gains nothing — it is complaining about the Merciful to someone with no mercy to give.",
@@ -178,14 +177,14 @@
    "tr": "thumma khallaṣahu mina al-shabakati wa-ʿaṣarahā fa-lammā faragha min ʿaṣrihā nasharahā wa-khāḍa al-baḥra",
    "l": "Then he-freed-it from the-net and-wrung-it-out; then-when he-finished from wringing-it-out, he-spread-it-out and-waded (into) the-sea.",
    "i": "Then he freed it from the net and wrung the net dry; and when he had finished wringing it, he spread it out and waded into the sea.",
-   "n": "“It” (خَلَّصَهُ, masc.) is the dead donkey his net brought up on the earlier cast, told in the previous slice; the “it” that follows (عَصَرَهَا, fem.) is the net itself, wrung dry before the next cast."
+   "n": "“It” (خَلَّصَهُ, masc.) is the dead donkey; the “it” that follows (عَصَرَهَا, fem.) is the net itself, wrung dry before the next cast."
   },
   {
    "t": "وَقَالَ بِسْمِ اللَّهِ وَطَرَحَهَا وَصَبَرَ عَلَيْهَا حَتَّى اسْتَقَرَّتْ فَثَقُلَتْ وَرَسَخَتْ أَكْثَرَ مِنَ الْأَوَّلِ",
    "tr": "wa-qāla bismi Allāhi wa-ṭaraḥahā wa-ṣabara ʿalayhā ḥattā istaqarrat fa-thaqulat wa-rasakhat akthara mina al-awwali",
    "l": "And-he-said, 'In-the-name of-God,' and-cast-it, and-was-patient over-it until it-settled; so-it-became-heavy and-lodged-fast, more than the-first(-time).",
    "i": "And he said, 'In the name of God,' cast it, and waited patiently until it had settled; and it grew heavier and lodged faster than the first time.",
-   "n": "بِسْمِ اللَّهِ (“in the name of God”) is the basmala, spoken before beginning an action; the fisherman says it before each of his four casts (again at unit 35)."
+   "n": "بِسْمِ اللَّهِ (“in the name of God”) is the basmala, spoken before beginning an action; the fisherman says it before each of his four casts."
   },
   {
    "t": "فَظَنَّ أَنَّهُ سَمَكٌ فَرَبَطَ الشَّبَكَةَ وَتَعَرَّى وَنَزَلَ وَغَطَسَ إِلَى أَنْ خَلَّصَهَا",
@@ -206,11 +205,11 @@
    "l": "Then when he saw that, he grieved, and recited, saying:"
   },
   {
-   "t": "خَرَجْتُ أَطْلُبُ رِزْقِي * وَجَدْتُ رِزْقِي نَوْفِي\nكَمْ جَاهِلٍ فِي الثُّرَيَّا * وَعَالِمٍ فِي الثَّرَى مَخْفِي",
-   "tr": "kharajtu aṭlubu rizqī * wajadtu rizqī nawfī\nkam jāhilin fī al-thurayyā * wa-ʿālimin fī al-tharā makhfī",
-   "l": "I-went-out seeking my-provision * I-found my-provision (to be) my-full-measure\nHow-many an-ignorant-one (there is) amid the-Pleiades * and-a-learned-one, in-the-dust, hidden",
-   "i": "I went out to seek my livelihood, and found that my livelihood was already my full portion. How many a fool sits among the Pleiades, while a scholar lies hidden in the dust!",
-   "n": "نَوْفِي (“nawfī”) is uncertain: read here from the root ن-و-ف (“nawf,” excess/abundance), giving “I found my provision (to be) my full measure” — fitting the poem's bitter irony (a jar of mud counted as his ‘full share’) — but no other attestation confirms this reading. The couplet turns on a pun between الثُّرَيَّا (“al-thurayyā,” the Pleiades, standing for high station) and الثَّرَى (“al-tharā,” the dust/earth, standing for lowliness) — near-homophones classical Arabic often pairs for exactly this proverb about undeserved fortune.",
+   "t": "يَا حُرْقَةَ الدَّهْرِ كُفِّي * اِنْ لَمْ تَكُفِّي فَعُفِّي\nخَرَجْتُ أَطْلُبُ رِزْقِي * وَجَدْتُ رِزْقِي تُوُفِّي\nكَمْ جَاهِلٍ فِي الثُّرَيَّا * وَعَالِمٍ فِي الثَّرَى مَخْفِي",
+   "tr": "yā ḥurqata al-dahri kuffī * in lam takuffī fa-ʿuffī\nkharajtu aṭlubu rizqī * wajadtu rizqī tuwuffī\nkam jāhilin fī al-thurayyā * wa-ʿālimin fī al-tharā makhfī",
+   "l": "O burning of-fate, hold-back! * If you-do-not hold-back, then-forbear!\nI-went-out seeking my-provision * I-found my-provision had-died\nHow-many an-ignorant-one (there is) amid the-Pleiades * and-a-learned-one, in-the-dust, hidden",
+   "i": "Scorching fate, have done! Or if you will not have done, at least be merciful. I went out to seek my living and found that my living had passed away. How many a fool sits among the Pleiades, while a scholar lies hidden in the dust!",
+   "n": "تُوُفِّي, 'has died', is what is said of a person taken by God: the fisherman went to look for his livelihood and found it dead. The last line plays on the likeness of الثُّرَيَّا (“al-thurayyā,” the Pleiades, standing for high station) and الثَّرَى (“al-tharā,” the dust, standing for lowliness).",
    "v": true
   },
   {
@@ -218,7 +217,7 @@
    "tr": "thumma innahu ramā al-zīra wa-ʿaṣara shabakatahu, wa-naẓẓafahā wa-istaghfara Allāha taʿālā",
    "l": "Then indeed-he threw the-jar and-wrung-out his-net, and-cleaned-it and-asked-forgiveness-of God Most-High.",
    "i": "Then he tossed the jar aside and wrung out his net, cleaned it, and asked God Most High's forgiveness.",
-   "n": "The comma after شَبَكَتَهُ is print punctuation in the edition itself (rare in this text) and is kept here as furniture, not a word. Asking forgiveness after venting his frustration in verse is a pious reflex, not an admission of real fault."
+   "n": "Asking forgiveness after venting his frustration in verse is a pious reflex, not an admission of real fault."
   },
   {
    "t": "وَعَادَ إِلَى الْبَحْرِ ثَالِثَ مَرَّةٍ وَرَمَى الشَّبَكَةَ وَصَبَرَ عَلَيْهَا حَتَّى اسْتَقَرَّتْ وَجَذَبَهَا",
@@ -231,14 +230,14 @@
    "tr": "fa-wajada fīhā shaqāfan wa-qawārīra wa-ʿiẓāman fa-ightāẓa jiddan wa-bakā wa-anshada yaqūlu",
    "l": "And-he-found in-it potsherds and-bottles and-bones; so-he-became-enraged greatly, and-wept, and-recited, saying:",
    "i": "And he found in it potsherds, bottles, and bones; so he flew into a rage, wept, and recited, saying:",
-   "n": "شَقَاف (spelled with the long ا, rather than the more usual شَقَف) are broken shards of pottery; along with the bottles and bones, this second haul of rubbish escalates the futility of the first (a jar of sand and mud) before the fourth cast finally brings up the copper jar, in the next slice."
+   "n": "شَقَاف are broken shards of pottery. This is the third haul of rubbish, after the dead donkey and the jar of sand and mud; the fourth cast will bring up the brass jar."
   },
   {
-   "t": "هُوَ الرِّزْقُ لَا حَلٌّ لَدَيْكَ وَلَا رَبْطُ * وَلَا أَدَبٌ يُعْطِيكَ رِزْقًا وَلَا خَطَأُ\nوَلَا الْحَظُّ وَالْأَرْزَاقُ إِلَّا مُقَسَّمُ * فَأَرْضٌ بِهَا خِصْبٌ وَأَرْضٌ بِهَا قَحْطُ\nتُحِيطُ صُرُوفُ الدَّهْرِ كُلَّ مُهَذَّبٍ * وَتَرْفَعُ مَنْ لَا يَسْتَحِقُّ لَهُ الْخَطُّ\nفَيَا مَوْتُ زُرْ اِنَّ الْحَيَوةَ ذَمِيمَةٌ * اِذَا انْحَطَّتِ الْبَازَاتُ وَارْتَفَعَ الْبَطُّ\nفَلَا عَجَبًا إِنْ كُنْتَ عَايَنْتَ فَاضِلًا * فَقِيرًا وَذَا نَقْصٍ بِلَهْ وَلَتُهُ يَسْطُو\nفَطَيْرٌ يَطُوفُ الْأَرْضَ شَرْقًا وَمَغْرِبًا * وَآخَرُ يُعْطَى الطَّيِّبَاتِ وَلَا يَخْطُو",
-   "tr": "huwa al-rizqu lā ḥallun ladayka wa-lā rabṭu * wa-lā adabun yuʿṭīka rizqan wa-lā khaṭaʾu\nwa-lā al-ḥaẓẓu wa-al-arzāqu illā muqassamu * fa-arḍun bihā khiṣbun wa-arḍun bihā qaḥṭu\ntuḥīṭu ṣurūfu al-dahri kulla muhadhdhabin * wa-tarfaʿu man lā yastaḥiqqu lahu al-khaṭṭu\nfa-yā mawtu zur inna al-ḥayāta dhamīmatun * idhā inḥaṭṭati al-bāzātu wa-irtafaʿa al-baṭṭu\nfa-lā ʿajaban in kunta ʿāyanta fāḍilan * faqīran wa-dhā naqṣin bilah wa-latuhu yasṭū\nfa-ṭayrun yaṭūfu al-arḍa sharqan wa-maghriban * wa-ākharu yuʿṭā al-ṭayyibāti wa-lā yakhṭū",
-   "l": "It (is) the-provision: there-is neither untying with-you nor tying, * nor (does) refinement give-you provision, nor (does) error (take-it-away).\nNor (is) fortune and-the-provisions anything but apportioned: * for-a-land has-in-it fertility, and-a-land has-in-it drought.\nThe-turns of-time encompass every refined-one, * and-raise-up (one) who does-not deserve that the-rank (be) his.\nSo-O death, pay-a-visit! Indeed life is-blameworthy, * when the-falcons sink-down and-the-ducks rise-up.\nSo (it is) no wonder, if you-have witnessed a-man-of-excellence, * poor, and-one-possessed-of a-defect [uncertain: ‘foolish’?] — his-sway prevails.\nFor-a-bird roams the-earth, east and-west, * while-another is-given the-good-things and-does-not (even) step.",
-   "i": "Such is fortune: you can neither loose it nor bind it; no refinement wins you your bread, and no fault costs you it. Luck, like every portion, is nothing but a thing allotted — one land lies fertile, another lies parched. Time's turns close in on every man of breeding, and raise up one who has earned no claim to rank at all. So come, O Death, and pay your visit — for life itself is a vile thing, when the falcons are brought low and the ducks are raised on high. Small wonder, then, if you have seen with your own eyes a worthy man reduced to poverty, while some base fool's sway runs unchecked. One bird wears itself out roaming the earth from east to west, while another is given every good thing and never takes a step.",
-   "n": "بِلَهْ وَلَتُهُ (l.5) resists a confident reading: the vocalisation as printed gives “bilah walatuhu,” and the likeliest sense — “a foolish man, whose sway/dominion (a metrical contraction of وِلَايَتُهُ) prevails” — is offered here without full confidence; the line may be corrupt. الْبَازَاتُ / الْبَطُّ (falcons/ducks, l.4) is a stock image for the noble brought low and the common man raised up — the same point the whole poem makes about undeserved fortune. الْحَيَوةَ is the older spelling of الْحَيَاة with wāw for the long ā (as in الصَّلَوة elsewhere in this pipeline); the wāw is silent.",
+   "t": "هُوَ الرِّزْقُ لَا حَلٌّ لَدَيْكَ وَلَا رَبْطُ * وَلَا أَدَبٌ يُعْطِيكَ رِزْقًا وَلَا خَطُّ\nوَلَا الْحَظُّ وَالْأَرْزَاقُ إِلَّا مُقَسَّمُ * فَأَرْضٌ بِهَا خِصْبٌ وَأَرْضٌ بِهَا قَحْطُ\nتَحُطُّ صُرُوفُ الدَّهْرِ كُلَّ مُهَذَّبٍ * وَتَرْفَعُ مَنْ لَا يَسْتَحِقُّ لَهُ الْخَطُّ\nفَيَا مَوْتُ زُرْ اِنَّ الْحَيَوةَ ذَمِيمَةٌ * اِذَا انْحَطَّتِ الْبَازَاتُ وَارْتَفَعَ الْبَطُّ\nفَلَا عَجَبًا إِنْ كُنْتَ عَايَنْتَ فَاضِلًا * فَقِيرًا وَذَا نَقْصٍ بِدَوْلَتِهِ يَسْطُو\nفَطَيْرٌ يَطُوفُ الْأَرْضَ شَرْقًا وَمَغْرِبًا * وَآخَرُ يُعْطَى الطَّيِّبَاتِ وَلَا يَخْطُو",
+   "tr": "huwa al-rizqu lā ḥallun ladayka wa-lā rabṭu * wa-lā adabun yuʿṭīka rizqan wa-lā khaṭṭu\nwa-lā al-ḥaẓẓu wa-al-arzāqu illā muqassamu * fa-arḍun bihā khiṣbun wa-arḍun bihā qaḥṭu\ntaḥuṭṭu ṣurūfu al-dahri kulla muhadhdhabin * wa-tarfaʿu man lā yastaḥiqqu lahu al-khaṭṭu\nfa-yā mawtu zur inna al-ḥayāta dhamīmatun * idhā inḥaṭṭati al-bāzātu wa-irtafaʿa al-baṭṭu\nfa-lā ʿajaban in kunta ʿāyanta fāḍilan * faqīran wa-dhā naqṣin bi-dawlatihi yasṭū\nfa-ṭayrun yaṭūfu al-arḍa sharqan wa-maghriban * wa-ākharu yuʿṭā al-ṭayyibāti wa-lā yakhṭū",
+   "l": "It (is) the-provision: there-is neither untying with-you nor tying, * nor (does) learning give-you provision, nor (does) penmanship.\nNor (is) fortune and-the-provisions anything but apportioned: * for-a-land has-in-it fertility, and-a-land has-in-it drought.\nThe-turns of-time bring-down every refined-one, * and-raise-up (one) who does-not deserve that the-rank (be) his.\nSo-O death, pay-a-visit! Indeed life is-blameworthy, * when the-falcons sink-down and-the-ducks rise-up.\nSo (it is) no wonder, if you-have witnessed a-man-of-excellence, * poor, and-one-possessed-of a-defect holding-sway in-his-power.\nFor-a-bird roams the-earth, east and-west, * while-another is-given the-good-things and-does-not (even) step.",
+   "i": "Such is fortune: you can neither loose it nor bind it; neither learning nor a fine hand will win you your bread. Luck, like every portion, is nothing but a thing allotted — one land lies fertile, another lies parched. Time's turns bring down every man of breeding, and raise up one who has earned no claim to rank at all. So come, O Death, and pay your visit — for life itself is a vile thing, when the falcons are brought low and the ducks are raised on high. Small wonder, then, if you have seen with your own eyes a worthy man reduced to poverty, while some worthless man lords it in his good fortune. One bird wears itself out roaming the earth from east to west, while another is given every good thing and never takes a step.",
+   "n": "خَطّ in the first line is 'handwriting', the clerk's skill: neither culture nor a good hand earns a man his bread. In the third line the same word means 'rank'. دَوْلَة is a man's turn of power and good fortune. الْبَازَاتُ / الْبَطُّ, falcons and ducks, are a stock image for the noble brought low and the common raised up. الْحَيَوةَ is the older spelling of الْحَيَاة; the wāw is silent.",
    "v": true
   },
   {
@@ -268,15 +267,15 @@
    "n": "اشْتَبَكَتْ (“ishtabakat,” became entangled) shares its root with الشَّبَكَة (“the net”) itself — the net is, in a sense, netted."
   },
   {
-   "t": "فَقَالَ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ ثُمَّ أَنْشَدَ يَقُولُ",
-   "tr": "fa-qāla lā ḥawla wa-lā quwwata illā bi-Allāhi thumma anshada yaqūlu",
-   "l": "And-he-said, 'There-is-no power and-no strength except with-God'; then he-recited, saying:",
-   "i": "And he said, 'There is no power nor strength save in God'; then he recited, saying:",
+   "t": "فَقَالَ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ ثُمَّ أَنْشَدَ",
+   "tr": "fa-qāla lā ḥawla wa-lā quwwata illā bi-Allāhi thumma anshada",
+   "l": "And-he-said, 'There-is-no power and-no strength except with-God'; then he-recited:",
+   "i": "And he said, 'There is no power nor strength save in God'; then he recited:",
    "n": "The same ḥawqala recited a few lines earlier, at a like moment of frustration."
   },
   {
-   "t": "أُفٍّ لِلدُّنْيَا إِذَا كَانَتْ كَذَا * أَنَا فِيهَا فِي بَلَاءٍ وَأَذَى\nإِنْ صَفَا عَيْشُ امْرِئٍ فِي صُبْحِهَا * جَرَعَتْهُ مُمْسِيًا كَأْسَ الرَّدَى\nوَلَقَدْ كُنْتُ إِذَا مَا قِيلَ مَنْ * أَنْعَمُ الْعَالَمِ عَيْشًا قِيلَ ذَا",
-   "tr": "uffin li-al-dunyā idhā kānat kadhā * anā fīhā fī balāʾin wa-adhā\nin ṣafā ʿayshu imriʾin fī ṣubḥihā * jaraʿathu mumsiyan kaʾsa al-radā\nwa-laqad kuntu idhā mā qīla man * anʿamu al-ʿālami ʿayshan qīla dhā",
+   "t": "أُفٍّ لِلدُّنْيَا إِذَا كَانَتْ كَذَا * أَنَا فِيهَا فِي بَلَاءٍ وَأَذَى\nإِنْ صَفَا عَيْشُ امْرِئٍ فِي صُبْحِهَا * جَرَّعَتْهُ مُمْسِيًا كَأْسَ الرَّدَى\nوَلَقَدْ كُنْتُ إِذَا مَا قِيلَ مَنْ * أَنْعَمُ الْعَالَمِ عَيْشًا قِيلَ ذَا",
+   "tr": "uffin li-al-dunyā idhā kānat kadhā * anā fīhā fī balāʾin wa-adhā\nin ṣafā ʿayshu imriʾin fī ṣubḥihā * jarraʿathu mumsiyan kaʾsa al-radā\nwa-laqad kuntu idhā mā qīla man * anʿamu al-ʿālami ʿayshan qīla dhā",
    "l": "Fie on-the-world, when it-is thus! * I (am) in-it, in affliction and-harm,\nIf the-life of-a-man is-clear in-its-morning, * it-makes-him-drink, at-evening, the-cup of-destruction,\nAnd-indeed I-was — whenever it-was-said, 'Who (is) * the-most-thriving-of the-world in-living?' — it-was-said, '(It is) this-one.'",
    "i": "Shame on this world, when it behaves so! I live in it amid affliction and harm. If a man's life is untroubled in its morning, the world makes him drain the cup of death by evening. And there was a time when, if it were asked, ‘Who lives most blessed in all the world?’ the answer given was, ‘This man’ — meaning myself.",
    "n": "كَأْسَ الرَّدَى (“the cup of destruction/death”) is a stock image for a fatal reversal, drunk like a cup handed to a guest. The poem turns on the same reversal-of-fortune theme as the rest of the night: the speaker was once named the most fortunate man alive, and now finds himself the opposite.",
@@ -291,8 +290,8 @@
   {
    "t": "وَفَتَحَ الشَّبَكَةَ فَوَجَدَ فِيهَا قُمْقُمَ نُحَاسٍ أَصْفَرَ مَلْأٰنَ وَفَمُهُ مَخْتُومٌ بِرَصَاصٍ",
    "tr": "wa-fataḥa al-shabakata fa-wajada fīhā qumquma nuḥāsin aṣfara malʾāna wa-famuhu makhtūmun bi-raṣāṣ",
-   "l": "And he opened the net, and found in it a jar of copper, yellow, full, its mouth sealed with lead.",
-   "i": "He opened the net and found in it a jar of yellow copper, sealed at the mouth with lead.",
+   "l": "And he opened the net, and found in it a jar of yellow copper [i.e. brass], full, its mouth sealed with lead.",
+   "i": "He opened the net and found in it a brass jar, full, its mouth sealed with lead.",
    "n": "قمقم (qumqum) is a narrow-necked flask or jar — the vessel type traditionally imagined as able to imprison a jinni."
   },
   {
@@ -343,18 +342,18 @@
    "n": "The same intensifying accusative-of-degree construction (غاية العجب, 'the utmost of wonder') used earlier this night."
   },
   {
-   "t": "صَعَدَ إِلَى عَنَانِ السَّمَاءِ وَمَشَى عَلَى وَجْهِ الْأَرْضِ",
-   "tr": "ṣaʿada ilā ʿanāni al-samāʾi wa-mashā ʿalā wajhi al-arḍ",
+   "t": "صَعِدَ إِلَى عَنَانِ السَّمَاءِ وَمَشَى عَلَى وَجْهِ الْأَرْضِ",
+   "tr": "ṣaʿida ilā ʿanāni al-samāʾi wa-mashā ʿalā wajhi al-arḍ",
    "l": "It-rose to (the) canopy (of) the-sky and-walked upon (the) face (of) the-ground.",
    "i": "rising to the vault of heaven and walking upon the face of the earth.",
    "n": "عنان السماء (‘the vault of heaven’) is a set idiom for the height of the sky."
   },
   {
-   "t": "وَبَعْدَ ذٰلِكَ تَكَامَلَ الدُّخَانُ وَاِجْتَمَعَ وَاِلْتَمَّ وَاِنْتَفَضَ فَصَارَ عِفْرِينًا",
-   "tr": "wa-baʿda dhālika takāmala al-dukhānu wa-ijtamaʿa wa-iltamma wa-intafaḍa fa-ṣāra ʿifrīnā",
+   "t": "وَبَعْدَ ذٰلِكَ تَكَامَلَ الدُّخَانُ وَاِجْتَمَعَ وَاِلْتَمَّ وَاِنْتَفَضَ فَصَارَ عِفْرِيتًا",
+   "tr": "wa-baʿda dhālika takāmala al-dukhānu wa-ijtamaʿa wa-iltamma wa-intafaḍa fa-ṣāra ʿifrītan",
    "l": "And-after that, the-smoke became-complete and-gathered and-became-whole and-shook-itself, and-it-became an-efrit,",
    "i": "and after that the smoke drew itself together, gathered, grew whole, and gave a shudder, and became an efrit —",
-   "n": "عفرينا, printed here with ن, is most likely a genuine variant of the more familiar عفريت (‘efrit’), the standard word for a powerful, malevolent jinni; Lane records several augmented forms of the root (عِفْر, عِفْرِية, عِفْريت) and this may be another. It is vocalized here as printed rather than emended."
+   "n": "The print has عفرينا, a misprint for عفريتا, corrected here. An ʿifrīt, 'efrit', is a powerful and malevolent jinni."
   },
   {
    "t": "رَأْسُهُ فِي السَّحَابِ وَرِجْلَاهُ فِي التُّرَابِ",
@@ -381,7 +380,7 @@
    "tr": "fa-lammā raʾāhu al-ʿifrītu qāla lā ilāha illā Allāhu Sulaymānu nabiyyu Allāh",
    "l": "And-when saw-him the-efrit, he-said, ‘No god except God — Solomon, prophet (of) God!’",
    "i": "When the efrit saw him, he cried out, ‘There is no god but God — Solomon, prophet of God!’",
-   "n": "The efrit, finding a man standing over the very jar Solomon once sealed, at first takes him for Solomon himself, returned alive — hence this cry of astonishment. It is not a settled belief that survives the next few lines: two units on, the fisherman corrects him, and the efrit accepts the correction at once."
+   "n": "The efrit, finding a man standing over the very jar Solomon once sealed, at first takes him for Solomon himself, returned alive — hence this cry of astonishment. It is not a settled belief that survives the next few lines: a moment later the fisherman corrects him, and the efrit accepts the correction at once."
   },
   {
    "t": "ثُمَّ قَالَ الْعِفْرِيتُ يَا نَبِيَّ اللّهِ لَا تَقْتُلْنِي فَإِنِّي لَا عُدْتُ أُخَالِفُ لَكَ قَوْلًا وَلَا أَعْصِي لَكَ أَمْرًا",
@@ -390,11 +389,11 @@
    "i": "Then the efrit said, ‘O prophet of God, do not kill me — never again will I contradict a word of yours or disobey a command of yours.’"
   },
   {
-   "t": "فَقَالَ لَهُ الصَّيَّادُ أَيُّهَا الْمَارِدُ نَقُولُ سُلَيْمَانُ نَبِيُّ اللّهِ وَسُلَيْمَانُ مَاتَ مِنْ مُدَّةِ أَلْفِ وَثَمَانِمِأْيَةِ سَنَةٍ وَنَحْنُ فِي آخِرِ الزَّمَانِ",
-   "tr": "fa-qāla lahu al-ṣayyādu ayyuhā al-māridu naqūlu Sulaymānu nabiyyu Allāhi wa-Sulaymānu māta min muddati alfi wa-thamānimiʾyati sanatin wa-naḥnu fī ākhiri al-zamān",
-   "l": "And-said to-him the-fisherman, ‘O rebellious-one, we-say (indeed) Solomon (is) prophet (of) God; but-Solomon died since a-period (of) a-thousand and-eight-hundred year, and-we (are) in (the) last (of) the-age.’",
-   "i": "The fisherman said to him, ‘O rebellious one — yes, we do say Solomon is the prophet of God, but Solomon died some eighteen hundred years ago, and we are living in the latter days.’",
-   "n": "ثمانمئة (‘eight hundred’) is spelled here with an extra glide before the ة, closer to the colloquial pronunciation miyya than to the classical miʾa — a small window onto the spoken register behind the written text."
+   "t": "فَقَالَ لَهُ الصَّيَّادُ أَيُّهَا الْمَارِدُ تَقُولُ سُلَيْمَانُ نَبِيُّ اللّهِ وَسُلَيْمَانُ مَاتَ مِنْ مُدَّةِ أَلْفِ وَثَمَانِمِأْيَةِ سَنَةٍ وَنَحْنُ فِي آخِرِ الزَّمَانِ",
+   "tr": "fa-qāla lahu al-ṣayyādu ayyuhā al-māridu taqūlu Sulaymānu nabiyyu Allāhi wa-Sulaymānu māta min muddati alfi wa-thamānimiʾyati sanatin wa-naḥnu fī ākhiri al-zamān",
+   "l": "And-said to-him the-fisherman, ‘O rebellious-one, you-say, “Solomon (is) prophet (of) God”; but-Solomon died since a-period (of) a-thousand and-eight-hundred year, and-we (are) in (the) last (of) the-age.’",
+   "i": "The fisherman said to him, ‘O rebellious one — you say ‘Solomon is the prophet of God’, but Solomon died some eighteen hundred years ago, and we are living in the latter days.’",
+   "n": "The print has نقول, 'we say', a misprint for تقول, 'you say', corrected here: the fisherman is throwing the efrit's own words back at him."
   },
   {
    "t": "فَمَا قِصَّتُكَ وَمَا حَدِيثُكَ وَمَا سَبَبُ دُخُولِكَ فِي هٰذَا الْقُمْقُمِ",
@@ -459,7 +458,7 @@
    "tr": "qāla al-ṣayyādu qul wa-awjiz fī al-kalāmi fa-inna rūḥī waṣalat ilā anfī",
    "l": "He-said, the-fisherman: say (it), and-be-brief in the-speech, for indeed my-soul has-reached to my-nose.",
    "i": "The fisherman said, “Speak, then, and be brief about it — my soul has all but reached my nose!”",
-   "n": "“مy soul has reached my nose” is an idiom of extremity — being at the very last gasp, worn out with dread or impatience; compare the more common ‘reached the throat/collarbones’."
+   "n": "“My soul has reached my nose” is an idiom of extremity — being at the very last gasp, worn out with dread or impatience; compare the more common ‘reached the throat/collarbones’."
   },
   {
    "t": "فَقَالَ اعْلَمْ يَا صَيَّادُ إِنِّي مِنَ الْجِنِّ الْمَارِقِينَ",
@@ -488,7 +487,7 @@
    "i": "He set me standing before him, and the moment Solomon saw me, he sought refuge in God against me."
   },
   {
-   "t": "وَأَعْرَضَ عَلَيَّ الْإِيمَانَ وَالدَّخُولَ تَحْتَ طَاعَتِهِ فَأَبَيْتُ",
+   "t": "وَأَعْرَضَ عَلَيَّ الْإِيمَانَ وَالدُّخُولَ تَحْتَ طَاعَتِهِ فَأَبَيْتُ",
    "tr": "wa-aʿraḍa ʿalayya al-īmāna wa-al-dukhūla taḥta ṭāʿatihi fa-abaytu",
    "l": "And-he-presented upon-me the-faith and-the-entering under his-obedience, but-I-refused.",
    "i": "He pressed the faith upon me, and submission to his authority, but I refused."
@@ -510,7 +509,7 @@
    "tr": "fa-aqamtu miʾata ʿāmin wa-qultu fī qalbī kullu man khallaṣanī aghnaytuhu ilā al-abadi",
    "l": "So-I-remained a-hundred (of) a-year, and-I-said in my-heart: every-one who frees-me, I-will-enrich-him to the-forever.",
    "i": "So I remained a hundred years, and I said to myself, ‘Whoever frees me, I will make him rich for as long as he lives.’",
-   "n": "The edition spells مائة (‘a hundred’) as مايه throughout this passage — the hamza-bearing يا for standard ئا, and a plain ه where classical spelling has ة. This Middle Arabic ductus for the numeral is preserved as printed rather than normalised; it recurs at idx 74 and 76."
+   "n": "The edition writes مائة, 'a hundred', as مايه all through this passage, as it was pronounced: miya."
   },
   {
    "t": "فَمَرَّتْ مِائَهُ عَامٍ وَلَمْ يُخَلِّصْنِي أَحَدٌ وَدَخَلْتُ عَلَى مِائَهٍ أُخْرَى",
@@ -553,14 +552,14 @@
    "tr": "thumma qāla al-ṣayyādu li-al-ʿifrīti uʿfu ʿan qatlī yaʿfu Allāhu ʿan qatlik",
    "l": "Then the fisherman said to the efrit: 'Forgive [me] concerning my killing; God will forgive [you] concerning your killing.'",
    "i": "Then the fisherman said to the efrit: 'Spare my life, and God will spare yours.'",
-   "n": "The imperative followed directly by a jussive (uʿfu … yaʿfu, with no connecting 'and') is the standard way this prose states an implicit condition: 'forgive my killing, [and, if you do,] God will forgive yours.' You will meet this jussive-as-response-to-a-request pattern again in the next unit."
+   "n": "The imperative followed directly by a jussive (uʿfu … yaʿfu, with no connecting 'and') is the standard way this prose states an implicit condition: 'forgive my killing, [and, if you do,] God will forgive yours.' The next sentence does the same."
   },
   {
    "t": "وَلَا تُهْلِكْنِي يُسَلِّطِ اللَّهُ عَلَيْكَ مَنْ يُهْلِكُكَ",
    "tr": "wa-lā tuhliknī yusalliṭi Allāhu ʿalayka man yuhlikuk",
    "l": "And do not destroy me; God will give power over you to one who will destroy you.",
    "i": "And do not kill me, or God will set over you one who will destroy you.",
-   "n": "The same construction as the previous unit: a negative command answered by a jussive verb, 'do not do X, [or] Y will follow.'"
+   "n": "The same construction as the previous sentence: a negative command answered by a jussive verb, 'do not do X, [or] Y will follow.'"
   },
   {
    "t": "فَقَالَ الْمَارِدُ لَابُدَّ مِنْ قَتْلِكَ",
@@ -574,27 +573,26 @@
    "tr": "fa-tamanna ʿalayya ayya mawtatin tamūtuhā",
    "l": "So make your wish known to me: whichever death you shall die it.",
    "i": "So tell me — choose whatever manner of death you would die.",
-   "n": "The same 'choose your own death' offer the efrit himself made moments before, now turned back on him."
+   "n": "The efrit repeats the offer he has already made. In the next night the fisherman will turn it back on him."
   },
   {
-   "t": "فَلَمَّا تَحَقَّقَ ذَلِكَ مِنْهُ الصَّيَّادُ رَاجَعَ الْعِفْرِيتَ وَقَالَ اعْفُ عَنِّي إِكْرَامًا",
-   "tr": "fa-lammā taḥaqqaqa dhālika minhu al-ṣayyādu rājaʿa al-ʿifrīta wa-qāla uʿfu ʿannī ikrāman",
-   "l": "And when the fisherman had made certain of that from him, he appealed to the efrit once more and said: 'Forgive me, as an act of generosity.'",
-   "i": "When the fisherman was certain of this from him, he turned to the efrit once more and said: 'Forgive me, out of generosity.'"
+   "t": "فَلَمَّا تَحَقَّقَ ذَلِكَ مِنْهُ الصَّيَّادُ رَاجَعَ الْعِفْرِيتَ وَقَالَ اعْفُ عَنِّي إِكْرَامًا لِمَا أَعْتَقْتُكَ",
+   "tr": "fa-lammā taḥaqqaqa dhālika minhu al-ṣayyādu rājaʿa al-ʿifrīta wa-qāla uʿfu ʿannī ikrāman li-mā aʿtaqtuka",
+   "l": "And when the fisherman had made certain of that from him, he appealed to the efrit once more and said: 'Forgive me, in honour of my having freed you.'",
+   "i": "When the fisherman was certain of this from him, he turned to the efrit once more and said: 'Pardon me, in return for my having set you free.'"
   },
   {
-   "t": "فَقَالَ الْعِفْرِيتُ لَمَّا أَعْتَقْتَنِي وَأَنَا مَا أَقْتُلُكَ إِلَّا لِأَجْلِ مَا خَلَّصْتَنِي",
-   "tr": "fa-qāla al-ʿifrītu lammā aʿtaqtanī wa-anā mā aqtuluka illā li-ajli mā khallaṣtanī",
-   "l": "Then the efrit said: since you freed me — yet I do not kill you except for that you freed me.",
-   "i": "Then the efrit said: 'It was you who set me free — and it is for that very reason, and no other, that I mean to kill you.'",
-   "n": "The print has اعتقتك, a misprint for أعتقتني, corrected here."
+   "t": "فَقَالَ الْعِفْرِيتُ وَأَنَا مَا أَقْتُلُكَ إِلَّا لِأَجْلِ مَا خَلَّصْتَنِي",
+   "tr": "fa-qāla al-ʿifrītu wa-anā mā aqtuluka illā li-ajli mā khallaṣtanī",
+   "l": "Then the efrit said: 'And I do not kill you except for that you freed me.'",
+   "i": "The efrit said: 'But it is just because you set me free that I am killing you.'"
   },
   {
-   "t": "فَقَالَ لَهُ الصَّيَّادُ يَا شَيْخَ الْعَفَارِيتِ أَصْنَعُ مَعَكَ مَلِيًّا تُقَابِلُنِي بِالْقَبِيحِ",
-   "tr": "fa-qāla lahu al-ṣayyādu yā shaykha al-ʿafārīti aṣnaʿu maʿaka maliyyan tuqābilunī bi-al-qabīḥ",
+   "t": "فَقَالَ لَهُ الصَّيَّادُ يَا شَيْخَ الْعَفَارِيتِ أَصْنَعُ مَعَكَ مَلِيحًا تُقَابِلُنِي بِالْقَبِيحِ",
+   "tr": "fa-qāla lahu al-ṣayyādu yā shaykha al-ʿafārīti aṣnaʿu maʿaka malīḥan tuqābilunī bi-al-qabīḥ",
    "l": "So the fisherman said to him: 'O chief of the efrits, I do with you a good turn — you meet me with foulness.'",
    "i": "The fisherman said to him: 'O chief of the efrits — I have done you a kindness, and you repay me with wickedness!'",
-   "n": "مَلِيًّا ordinarily means 'for a long while' or '(one) of substance', neither of which parses cleanly here; the phrase is most likely a non-standard variant of the common idiom اصنع معك جميلا / معروفا, 'to do someone a fine turn.' Its exact sense is uncertain; it is translated here by evident sense as a reproach for an unrewarded kindness."
+   "n": "Ordinary speech sets the two halves side by side without a link: 'I do you a good turn, you meet me with a foul one'. مَلِيح, 'fair', and قَبِيح, 'foul', are the usual pair for good and evil dealing."
   },
   {
    "t": "وَلَكِنْ لَمْ يَكْذِبِ الْمَثَلُ حَيْثُ قَالَ هَذَا الشِّعْرَ",
@@ -603,11 +601,11 @@
    "i": "And indeed the old proverb held true, as the following verse has it:"
   },
   {
-   "t": "وَمَنْ يَفْعَلِ الْمَعْرُوفَ مَعَ غَيْرِ اَهْلِهِ * يُجَازَى كَمَا يُجَازَى مُجِيرُ اُمِّ عَامِرِ",
-   "tr": "wa-man yafʿali al-maʿrūfa maʿa ghayri ahlihi * yujāzā kamā yujāzā mujīru Ummi ʿĀmirin",
+   "t": "وَمَنْ يَفْعَلِ الْمَعْرُوفَ مَعَ غَيْرِ اَهْلِهِ * يُجَازَى كَمَا جُوزِيْ مُجِيرُ اُمِّ عَامِرِ",
+   "tr": "wa-man yafʿali al-maʿrūfa maʿa ghayri ahlihi * yujāzā kamā jūzī mujīru Ummi ʿĀmirin",
    "l": "And whoever does the kindness with other than its people (with one not fit for it) * is repaid as the protector of Umm ʿĀmir was repaid.",
    "i": "Whoever does a kindness to one unworthy of it will be repaid as was the man who gave shelter to Umm ʿĀmir.",
-   "n": "“Umm ʿĀmir” (‘the mother of ʿĀmir’) is a traditional Arabic byname for the hyena, recorded as such in the old lexicons (the kind of general lexical fact Lane's Arabic-English Lexicon preserves), not a coinage of any modern translation. The proverb behind this verse tells of a man who gave the hyena shelter or freed it from a trap, only to be killed by the very animal he had helped — مُجِير, 'one who grants protection', is from أَجَارَ, 'to give quarter, to protect'. The point mirrors, almost exactly, the efrit's own reasoning two units earlier: gratitude answered with betrayal.",
+   "n": "“Umm ʿĀmir” (‘the mother of ʿĀmir’) is a traditional Arabic byname for the hyena, recorded as such in the old lexicons (the kind of general lexical fact Lane's Arabic-English Lexicon preserves), not a coinage of any modern translation. The proverb behind this verse tells of a man who gave the hyena shelter or freed it from a trap, only to be killed by the very animal he had helped — مُجِير, 'one who grants protection', is from أَجَارَ, 'to give quarter, to protect'. The point mirrors, almost exactly, the efrit's own reasoning just before: gratitude answered with betrayal.",
    "v": true
   },
   {
@@ -633,7 +631,7 @@
    "tr": "thumma qāla li-al-ʿifrīti lā budda min qatlī",
    "l": "Then he said to the efrit: 'There is no escape from my killing.'",
    "i": "Then he said to the efrit: 'Is there truly no escape from my death?'",
-   "n": "No interrogative particle is written, but the efrit's answer in the next unit ('Yes') shows the line is meant as a question — a statement standing in for a question, as this narrative style sometimes allows."
+   "n": "No interrogative particle is written, but the efrit's answer in the next sentence ('Yes') shows the line is meant as a question — a statement standing in for a question, as this narrative style sometimes allows."
   },
   {
    "t": "قَالَ نَعَمْ",
@@ -645,7 +643,7 @@
    "tr": "fa-qāla lahu bi-al-ismi al-aʿẓami al-manqūshi ʿalā khātami Sulaymāna bni Dāwūda ʿalayhimā al-salāmu asʾaluka ʿan shayin wa-tuṣaddiqunī fīhi",
    "l": "So he said to him: 'By the Greatest Name engraved upon the seal of Solomon son of David — upon the two of them be peace — I ask you about a thing, and you shall confirm the truth of it to me.'",
    "i": "Then he said to him: 'By the Greatest Name graven upon the seal of Solomon, son of David — peace be upon them both — answer me truly about one thing.'",
-   "n": "The ‘Greatest Name’ (al-ism al-aʿẓam) is the supreme, secret Name of God by which Solomon was traditionally said to command the jinn; invoking it here binds the efrit to answer truthfully, as his visible fright in the next unit confirms. The edition prints شي with no hamza letter at all (not merely the hamza sign, but the whole seat) — a colloquial spelling of شَيْء, 'thing'; it is vocalized here on its two printed letters alone and read as shayin."
+   "n": "The ‘Greatest Name’ (al-ism al-aʿẓam) is the supreme, secret Name of God by which Solomon was traditionally said to command the jinn; invoking it here binds the efrit to answer truthfully, as his visible fright below confirms. The edition prints شي with no hamza letter at all (not merely the hamza sign, but the whole seat) — a colloquial spelling of شَيْء, 'thing'; it is vocalized here on its two printed letters alone and read as shayin."
   },
   {
    "t": "قَالَ نَعَمْ",
@@ -660,10 +658,10 @@
    "n": "سَلْ is the irregular imperative of سَأَلَ, 'to ask' — the medial hamza is simply dropped, unlike the regular imperative pattern. The efrit's visible terror confirms that the fisherman's stratagem, invoking Solomon's own Name, has taken hold."
   },
   {
-   "t": "فَقَالَ لَهُ أَنْتَ كُنْتَ فِي هَذَا الْقُمْقُمِ وَالْقُمْقُمُ لَا يَسَعُ يَدَكَ وَلَا رِجْلَكَ فَكَيْفَ يَسَعُكَ",
-   "tr": "fa-qāla lahu anta kunta fī hādhā al-qumqumi wa-al-qumqumu lā yasaʿu yadaka wa-lā rijlaka fa-kayfa yasaʿuk",
-   "l": "So he said to him: 'You were in this jar — and the jar does not hold your hand, nor your foot — so how could it hold you?'",
-   "i": "Then he said to him: 'You were inside this jar? Why, the jar could not hold so much as your hand or your foot — how then could it hold you?'",
+   "t": "فَقَالَ لَهُ أَنْتَ كُنْتَ فِي هَذَا الْقُمْقُمِ وَالْقُمْقُمُ لَا يَسَعُ يَدَكَ وَلَا رِجْلَكَ فَكَيْفَ يَسَعُكَ كُلَّكَ",
+   "tr": "fa-qāla lahu anta kunta fī hādhā al-qumqumi wa-al-qumqumu lā yasaʿu yadaka wa-lā rijlaka fa-kayfa yasaʿuka kullak",
+   "l": "So he said to him: 'You were in this jar — and the jar does not hold your hand, nor your foot — so how could it hold you, all of you?'",
+   "i": "Then he said to him: 'You were inside this jar? Why, the jar could not hold so much as your hand or your foot — how then could it hold the whole of you?'",
    "n": "قُمْقُم is the narrow-necked flask or jar used, in tales like this one, to imprison a jinni once it has been sealed with Solomon's seal."
   },
   {

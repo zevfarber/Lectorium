@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-22 18:11 UTC_
+_Last changed: 2026-12-22 18:14 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -76,7 +76,6 @@ Texts whose edition or digital file is not recorded or may not be used commercia
 - **Aesop's Fables** — 358 part(s) live, 0 withheld: Needs the link to the scan it was read from.
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** — 17 part(s) live, 0 withheld: Needs the University of Tokyo's permission, or a free scan of the same printing.
 - **Hávamál** — 4 part(s) live, 0 withheld: Needs the link to the scan it was read from.
-- **Pirkei Avot (Ethics of the Fathers)** — 1 part(s) live, 0 withheld: Needs a free text of chapter 6: the 1913 Vilna printing is marked public domain on Sefaria.
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** — 349 part(s) live, 0 withheld: Needs a free scan: Penn Libraries has the same 1701 printing marked "No Copyright - United States".
 - **The Azatiwada Inscription (Karatepe)** — 4 part(s) live, 0 withheld: Needs the corpus editor's permission; no edition before 1930 exists.
 - **The Azatiwada Inscription (Karatepe), Phoenician** — 1 part(s) live, 0 withheld: Needs the editors' permission, or a reading from photographs we may use; no edition before 1930 exists.

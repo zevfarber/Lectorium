@@ -11,7 +11,7 @@ Glossaries, stories.json, and non-Latin-TTS texts are skipped.
 
 Writes `ids=<space separated>` to $GITHUB_OUTPUT.
 """
-import json, os, subprocess, sys
+import json, os, subprocess, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wordre import sent_tokens
@@ -201,6 +201,52 @@ def stale_alignment():
     return out + take
 
 
+STALE_TEXT_PER_RUN = 25
+# Ge'ez waits: the Kebra Nagast is being transcribed again (2026-12-22) and will be re-voiced then.
+STALE_TEXT_SKIP = {"Ge'ez (Classical Ethiopic)"}
+
+
+def _words_only(text):
+    """The clip text without punctuation and spacing; letters, vowel signs and digits are kept."""
+    return "".join(ch for ch in (text or "") if unicodedata.category(ch)[0] in "LMN")
+
+
+def stale_text():
+    """Story ids whose recorded clips say other words than the story does now.
+
+    GitHub keeps one waiting run per queue, and a newer push cancels it. The newer run only looks at
+    its own push, so the stories the cancelled run would have built were forgotten and kept the old
+    reading (2026-12-22: corrected Nights 1-20 and several Upanishads). This compares every story
+    build_audio.py voices with its audio/<id>/texts.json. Differences in punctuation alone are left.
+    """
+    import build_audio
+    out = []
+    for f in sorted(os.listdir(".")):
+        if not f.endswith(".json"):
+            continue
+        sid = f[:-5]
+        tp = os.path.join("audio", sid, "texts.json")
+        if not os.path.exists(tp):
+            continue
+        try:
+            story = json.load(open(f, encoding="utf-8"))
+            lang, lc = story.get("language"), story.get("langCode")
+            if lang in STALE_TEXT_SKIP or not (lc in VOICE_LANGS or (not lc and lang in VOICE_LANGUAGES)):
+                continue
+            prev = json.load(open(tp, encoding="utf-8"))
+            build_audio.FROM_WORDS[0] = not lc and bool(build_audio.LANGUAGE_VOICES[lang].get("fromWords"))
+            if any(_words_only(prev.get(str(i))) != _words_only(build_audio.spoken_text(s))
+                   for i, s in enumerate(story["sentences"])):
+                out.append(sid)
+        except Exception as e:  # noqa: BLE001
+            print("changed-text check failed for %s: %s" % (sid, e))
+    take = out[:STALE_TEXT_PER_RUN]
+    if out:
+        print("clips older than the text: %d story/ies; re-voicing %d this run: %s"
+              % (len(out), len(take), " ".join(take)))
+    return take
+
+
 DIVIDER_PER_RUN = 80   # stories per run re-voiced for the divider fix below (first batch of 25 took 14 minutes)
 
 
@@ -379,6 +425,7 @@ def main():
                 elif sid:
                     ids.append(sid)
         ids.extend(stale_alignment())
+        ids.extend(stale_text())
         ids.extend(spoken_divider())
         ids.extend(word_clips_missing())
 

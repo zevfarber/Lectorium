@@ -104,3 +104,7 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 ## 2026-12-22 · dhammapada-023 (draft) — vv. 323, 329–330, 332
 - v. 323: the 1855 line cannot be construed. Decided meanwhile: t keeps the print; l and i follow Fausbøll's own suggestion (attanā sudantena, danto dantena), said in the note. vv. 329–330 mātaṅgarañño: t keeps the print; l and i read mātaṅg’ araññe "in the forest" (commentary, 1900). Zev: keep the print in t in both places?
 - v. 332: matteyyatā etc. follow the commentary ("honouring one's mother …"); by form they could be "motherhood …", which the note leaves open. Zev: keep?
+
+## 2026-12-22 · dhammapada-024 (establish) — corrigendum to v. 339; a wrong verse number in the 023 entry
+- v. 339: 1855 prints chattiṃsatīsotā as one word; Fausbøll's corrigenda (p. 467) divide it, -satī sotā. Decided meanwhile, as for 023: t keeps the print, the letters being the same; his division goes into the note. It belongs with the open question about adopting the p. 467 corrigenda.
+- Correction to the 023 (establish) entry above: the p. 442 emendation listed there under v. 338 is for v. 388 (pabbājayam for pabbājay; the small figures are blurred, but the word stands in v. 388). It concerns part 026, not 024. The other two hold: v. 349 tasiṇā for taṇhā, v. 350 viyantikāhiti for vyantikāhiti, both for the metre.

@@ -27,7 +27,7 @@
 | dhammapada-021 | Miscellany | Dhp 290–305 | published |
 | dhammapada-022 | Hell | Dhp 306–319 | published |
 | dhammapada-023 | The Elephant | Dhp 320–333 | published |
-| dhammapada-024 | Craving | Dhp 334–359 | todo |
+| dhammapada-024 | Craving | Dhp 334–359 | established |
 | dhammapada-025 | The Monk | Dhp 360–382 | todo |
 | dhammapada-026 | The Brahmin (I) | Dhp 383–403 | todo |
 | dhammapada-027 | The Brahmin (II) | Dhp 404–423 | todo |

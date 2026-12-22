@@ -7714,7 +7714,7 @@ function gated(){ return tierNow() !== 'beta'; }
    on them is done (.github/pipeline/text-sources.json). */
 const FREE_WORKS = { "Ge'ez (Classical Ethiopic)|Kebra Nagast": 1, "Hebrew|ספר רזיאל המלאך": 1,
   "Middle Persian (Pahlavi)|Ardā Wirāz Nāmag": 1, "Korean|열여츈향슈졀가": 1 };
-const FREE_TEXTS = { "avot-ch6": 1 };
+const FREE_TEXTS = {};   // single texts, by id
 function freeWork(m){ return !!(m && (FREE_WORKS[workKeyOf(m)] || FREE_TEXTS[m.id])); }
 function openingOnly(m){
   if (freeWork(m)) return false;

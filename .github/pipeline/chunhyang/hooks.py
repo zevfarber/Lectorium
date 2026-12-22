@@ -123,8 +123,12 @@ def check_established(p):
             bad = sorted(set(ch for ch in t if not TEXT_OK.match(ch)))
             errs.append(f'paragraph {n}: characters that are not Hangul ({bad}) — no punctuation, no figures, '
                         f'no Chinese characters (the print has none in the text)')
-        elif re.search(r'[가-힣]〻〻〻', t):
-            errs.append(f'paragraph {n}: three repeat marks in a row — check the reading')
+        else:
+            # a run of three or more marks passes only if the reader confirmed that word on the image ("marksChecked")
+            for w in re.findall(r'\S*[가-힣]〻〻〻+\S*', t):
+                if w not in e.get('marksChecked', []):
+                    errs.append(f'paragraph {n}: three repeat marks in a row ({w}) — check the reading; if the '
+                                f'print has them, list the word in "marksChecked"')
     nw = sum(len(words(x)) for x in e.get('paras', []))
     if nw and nw < 60 and p['id'] != R.parts_doc(WORK)['parts'][-1]['id']:
         errs.append(f'only {nw} words for four pages — a page is missing?')

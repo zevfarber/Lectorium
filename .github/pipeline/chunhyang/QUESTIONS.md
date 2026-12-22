@@ -33,3 +33,7 @@
 
 ## 2026-12-21 — chunhyang-016 (established)
 - The 情 and 宮 catalogues (0032-R, 0032-L c9–c13, 0033-R c1–c5) hold many phrases read with low confidence or unclear sense (establish-log.md "Unsure readings"); three columns of 0032-R (c10–c12) have a blank stretch of the block. 字 is printed ᄶᆞ (0031-L c13) and ᄶᅪ (four times); written as seen. Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–015.
+
+## 2026-12-22 — chunhyang-017 (established)
+- The pin check refused every run of three repeat marks, but the print has four after 버셔라 and three after 흐르릉. Decided meanwhile: hooks.py accepts such a run only for words the reader confirmed on the image and listed in the established file's "marksChecked"; all others are still refused.
+- About 25 readings are unsure (establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–016.

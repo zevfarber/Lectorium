@@ -70,3 +70,4 @@
 - Second reading agrees with the first; no text changes. Two emends, both certain at 1200 dpi: p. 146 «пе хотѣла» → «не», p. 148 «Я вѣдьму» → «А».
 - p. 147, the second «высятъ»: the last letter is a broken sort that looks like ь. Read as ъ (the first «высятъ», a few lines above, is clear); not emended.
 - p. 148 «не осталось отъ ней слѣда, ни памяти» (no «ни» before «слѣда») and p. 147 «говоритъ тоже» (one word) are kept as printed, not emended.
+- belaya-utochka, decided meanwhile: titleEn is "The Little White Duck" (was "The White Duckling" in the plan): уточка is a fond word for a grown duck. Uncertain senses are said to be so in the notes: «пласточки» (from пластъ?), «огни калиновые», who «велите» is addressed to. The global override темну→тёмну assumes the stress тёмну; a tale with the folk stress темну́ would need another way.

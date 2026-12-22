@@ -196,8 +196,7 @@ UNITS = [
   'l': 'Afterwards the-people all rebellious became; from Cambyses to him went, both Persia and Media and the-other lands.',
   'i': 'Then all the people rose in revolt and went over from Cambyses to him: Persia, Media and the other lands.',
   'n': ('hamiçiya “rebellious” is written with the sign King and Thompson read tr (they print hamitriya). hacā Kambujiyā '
-        'abiy avam, “from Cambyses to him”: the ablative after hacā, the accusative after abiy. The verb ašiyava is singular '
-        'with the whole list as its subject.')},
+        'abiy avam, “from Cambyses to him”: the ablative after hacā, the accusative after abiy. The verb ašiyava can stand for “went” or, with the unwritten final -n, for ašiyava(n) “they went”; the whole list is its subject.')},
  {'ln': 11, 'words': W('khšatram hauv agarbâyatâ Garmapadahya mâhyâ IX raucabiš thakatâ âha avathâ khšatram agarbâyatâ pasâva Ka(m)bujiya uvâmaršiyuš amariyatâ'),
   'l': 'The-kingdom he seized; of-Garmapada in-the-month 9 days gone were, then the-kingdom he-seized. Afterwards Cambyses his-own-death died.',
   'i': 'He seized the kingdom. Nine days of the month Garmapada had passed when he seized the kingdom. After that Cambyses died his own death.',

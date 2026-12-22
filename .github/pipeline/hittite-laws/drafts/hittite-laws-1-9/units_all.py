@@ -40,7 +40,7 @@ units = [
    WASTAI('[wa-aš-t]a-i'), APUN(nl=True), ARNUZI(), U3(), N('2'), SAGDU(), PAI, PARN(), SUWAI()],
    l='If a-man or a-woman free strikes anyone and-he dies, (and) his-hand errs, that-one he-brings and 2 heads he-gives, and-to-his-house he-looks.',
    i='If anyone strikes a free man or woman and he dies, but it was only his hand that did wrong, he shall bring the body and give two persons, and he shall be answerable with his house.',
-   n='“His hand errs”: the blow was not meant to kill. Compare §1, where the killing happens in a quarrel: an accident costs two persons, not four. Here “his hand” is spelled out in Hittite, ki-eš-šar-ši-iš (keššaršiš); in the next law the same word is written with the Sumerian word-sign ŠU. EL-LAM, “free”, is an Akkadogram: the Akkadian word ellam, which the reader turned into the Hittite word as he read.'),
+   n='“His hand errs”: the blow was not meant to kill. Compare §1, where the killing happens in a quarrel: an accident costs two persons, not four. Here “his hand” is spelled out in Hittite, ki-eš-šar-ši-iš (keššaršiš); in the next law the same word is written in Akkadian, QA-AS-SÚ. EL-LAM, “free”, is an Akkadogram: the Akkadian word ellam, which the reader turned into the Hittite word as he read.'),
  dict(ln=4, line=8, p=True, words=[TAKKU('[ták]-ku'), IRAN(), NASMA, GEMEAN, KUISKI, WALHZI, NAS, AKI,
    W('ŠU-ZU', 'ŠU-zu', [['ŠU', 'hand (Sumerogram; Hittite keššar)'], ['-ZU', 'his — the Sumerian “your”, which Hittite scribes write for “his, her”']],
      xr=[dict(kind='sum', form='ŠU', what='hand', hit='keššar', akk='qātum'), dict(kind='sum', form='-ZU', what='“his”: the Sumerian suffix “your”, used by Hittite scribes for any possessor', hit='-šši-', akk=None)], hit='keššar'),

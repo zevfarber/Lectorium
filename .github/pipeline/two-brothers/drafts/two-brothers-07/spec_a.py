@@ -274,11 +274,11 @@ UNITS = [
         "after it, 'begin to …', as ḫpr with an infinitive at line 95; Moldenke 'to become, begin'. šmt 'go' (pool, "
         "owl, t, legs), here walking about under the tree in the search. ẖr pꜣ ꜥš 'under the cedar' as at line 119.")},
  {'w': 102, 'ln': 122,
-  'l': "and-he · spending-the-day · at · seeking-it · and-he · (was) · returning(?) · in · evening",
-  'i': "and he spent the day looking for it, and came back (?) in the evening.",
+  'l': "and-he · spending-the-day · at · seeking-it · and-he · (was) · returning-home · in · evening",
+  'i': "and he spent the day looking for it, and came home in the evening.",
   'n': ("iw·f wrš ḥr wḫꜣ·f 'he spent the day seeking it': iw + subject + wrš 'spend the day (doing)' (a swallow-like "
         "bird approximated by G36 wr, r, an unsounded w, the pool š, the sun, stroke) as at lines 76 and 85, with ḥr + "
-        "infinitive for what is done. bḥꜥw (a horned sign approximated by F18, Moldenke's bḥ; the arm ꜥ, w, roll, the man with a stick) is the verb of lines 33 and 37, whose first sign is unidentified: Moldenke reads beḥâu 'to return', and the context shows a verb of coming back, but the reading is not known (?); so also at line 123. m rwhꜣ 'in the evening' as at line 5.")},
+        "infinitive for what is done. bḥꜥw (a horned sign approximated by F18, Moldenke's bḥ; the arm ꜥ, w, roll, the man with a stick) is the verb of lines 33 and 37: Moldenke reads beḥâu 'to return', and it is read wḥꜥ today, 'return home (from work)'; so also at line 123. m rwhꜣ 'in the evening' as at line 5.")},
  {'w': 111, 'ln': 122,
   'l': "and-he · passing-time(?) · to · seek-it · again",
   'i': "And he spent the time (?) looking for it again.",
@@ -287,11 +287,11 @@ UNITS = [
         "nennu 'to pass the time', a word of time, and it is taken so, 'he passed the time (?)'. Not sure. r wḫꜣ·f 'to "
         "seek it'; ꜥn 'again' (ꜥ, n, legs).")},
  {'w': 116, 'ln': 123,
-  'l': "and-he · (was) · finding · a · kernel(?) · and-he · (was) · returning(?) · for-him · carrying-it",
-  'i': "He found a kernel (?), and he came back (?) with it;",
+  'l': "and-he · (was) · finding · a · kernel(?) · and-he · (was) · returning-home · for-him · carrying-it",
+  'i': "He found a kernel (?), and he came home with it;",
   'n': ("iw·f ḥr gm wꜥ iꜣr: wꜥ 'a' (the harpoon T21, ꜥ, stroke), the indefinite article, here without n. iꜣr (reed, the "
         "vulture ꜣ, the eye ir with r, a small circle N33 with a slanting stroke, strokes) is Moldenke's ȧȧr(u) 'fruit, "
-        "kernel'; the grain-like classifier fits a seed or berry. Reading and exact sense not sure. bḥꜥw n·f 'he came back (?)': the unread verb of line 122, with n·f, the reflexive dative after a verb of motion. ḫr·st 'carrying it' (the "
+        "kernel'; the grain-like classifier fits a seed or berry. Reading and exact sense not sure. bḥꜥw n·f 'he came home': the verb of line 122, with n·f, the reflexive dative after a verb of motion. ḫr·st 'carrying it' (the "
         "sign T28 ḫr, r, two strokes, roll, ·st): ḫr 'with, having' as at line 110; ·st 'it', the Late Egyptian suffix "
         "used for things as well.")},
  {'w': 126, 'ln': 123,

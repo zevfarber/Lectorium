@@ -141,14 +141,7 @@ UNITS = [
 (79, 84, False,
  "grew-light · the-land · Tjenu · had-come · had-stirred-up (?)-it · its-tribes",
  "When the land grew light, Tjenu had come; it had stirred up (?) its tribes",
- "ḥḏ·n tꜣ 'the land grew light', the usual way of saying 'at dawn': ḥḏ is a stick with a knot (coded T3, ḥḏ, approx) "
- "with ḏ (the cobra, arched over the sun N5, the classifier) and n, the sḏm·n·f with tꜣ 'land' (dark bar over the "
- "Z-shaped place sign and a stroke) as its subject. ṯnw 'Tjenu (?)' is ṯ, n, the pot (nw) with w, a thin stick, a bird "
- "and the hill sign, spelled as before and without r (house rendering). ii·t 'had come' is a reed with legs (M18, ii) "
- "with i, t and the legs: the stative, its feminine ending written t, Tjenu being taken as a land; Maspero 'venir'. "
- "ḏdb·n·s is the cobra ḏ, d, b, an arm, n and ·s (p. 12 l. 10 begins after it): Maspero's zadabou 'assembler (lecture "
- "incertaine)'; 'stir up, gather' (?). wḥwywt·s 'its tribes' is w, ḥ, w, two reeds, t, a thin stick (approx T14), a man, "
- "a woman, strokes and ·s: wḥwyt 'tribe' as in the last part, here plural."),
+ "ḥḏ·n tꜣ 'the land grew light', the usual way of saying 'at dawn': ḥḏ is a stick with a knot (coded T3, ḥḏ, approx) with ḏ (the cobra, arched over the sun N5, the classifier) and n, the sḏm·n·f with tꜣ 'land' (dark bar over the Z-shaped place sign and a stroke) as its subject. ṯnw 'Tjenu (?)' is ṯ, n, the pot (nw) with w, a thin stick, a bird and the hill sign, spelled as before and without r. ii·t 'had come' is a reed with legs (M18, ii) with i, t and the legs: the stative, its feminine ending written t, Tjenu being taken as a land; Maspero 'venir'. ḏdb·n·s is the cobra ḏ, d, b, an arm, n and ·s (p. 12 l. 10 begins after it): Maspero's zadabou 'assembler (lecture incertaine)'; 'stir up, gather' (?). wḥwywt·s 'its tribes' is w, ḥ, w, two reeds, t, a thin stick (approx T14), a man, a woman, strokes and ·s: wḥwyt 'tribe' as in the last part, here plural."),
 (85, 88, False,
  "had-gathered-it · the-foreign-lands · of · its-two-sides",
  "and gathered the foreign lands of both its halves (?);",

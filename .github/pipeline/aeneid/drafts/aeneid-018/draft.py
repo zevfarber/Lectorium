@@ -293,7 +293,7 @@ U = [
 ((167, 'sedes;'),
 "these are our own seats;",
 "This is our own home;",
-"'hae nobis propriae sedes' has 'sunt' understood, and 'nobis' is a dative of possession, 'ours' (as in the pilot's 'sunt mihi'), and 'propriae' means 'our very own, permanent'."),
+"'hae nobis propriae sedes' has 'sunt' understood, and 'nobis' is a dative of possession, 'ours' (as in 'sunt mihi'), and 'propriae' means 'our very own, permanent'."),
 
 ((168, 'nostrum.'),
 "from here Dardanus rose,\nand father Iasius, from whom as founder our race.",

@@ -104,7 +104,7 @@ UNITS = [
   'i': 'Darius the king declares: There are eight of my family who were kings before me. I am the ninth. Nine of us have been kings, in two branches (?).',
   'n': ('Old Persian writes numbers in figures: here a sign for 2 four times over makes 8, and four 2s and a 1 make 9. '
         'The words are not attested; the pronunciation line gives the Old Iranian words. taumāyā is “of the family”, '
-        'and tyaiy is the plural relative “who”. The verb āha is singular again, with a plural subject. duvitāparnam '
+        'and tyaiy is the plural relative “who”. The verb āha here is plural, “were”: Old Persian does not write the final -n of the 3rd person plural, so āha(n) “they were” looks just like āha “was”. duvitāparnam '
         'is one of the inscription’s famous puzzles: it seems to contain duvitā- “two, double”, and King and Thompson '
         'took it as “in two lines”, which would make the nine kings two lines of one house; others have read it as '
         '“one after another” or “of old”. Which eight kings Darius means is also debated.'),

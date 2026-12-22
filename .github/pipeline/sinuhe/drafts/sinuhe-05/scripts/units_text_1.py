@@ -79,16 +79,7 @@ UNITS = [
 (39, 47, False,
  "being-placed · on · a-sledge (?) · oxen · in-the-act-of · drawing-you · musicians · at · your-front",
  "you placed on a sledge (?), oxen drawing you, musicians before you.",
- "dit is the forearm of rdi (printed like the ꜥ arm; coded D37 by sense, the house rule) with t: the infinitive, "
- "'being placed'. m msgt 'on a msgt': the three fox skins F31 (ms, approx) with s, a flat-topped stand (approx W11, g), "
- "a sign like a forearm (approx D36) and t. Maspero reads masgâît and guesses 'sapin (?), cyprès (?)', a tree. Here the "
- "forearm is taken as a classifier, and the word as the sledge or bier on which the coffin was drawn, from the oxen in "
- "the next words; both reading and sense are uncertain (?). kꜣw 'oxen' is the bull E1 with strokes. ḥr itḥ·k 'drawing "
- "you': ḥr with the infinitive, 'in the act of'; itḥ is the reed, t, ḥ and the arm as classifier, 'draw, drag', with ·k "
- "as object. šmꜥw 'musicians' is the sign M26 (šmꜥ, approx) with ꜥ, w, the man with hand to mouth, a man and strokes. "
- "Maspero reads qâmâou (?) 'chanteurs', and the packet notes that M26 reads šmꜥ, not qm; šmꜥ 'make music' gives the "
- "same sense, so the sign is read as printed. ẖr ḥꜣt·k 'before you' (p. 16 l. 7): ẖr is the small trapezoid T28 (approx) "
- "with r; ḥꜣt 'front' is a dark animal head on a long neck (approx F4) with t, and ·k."),
+ "dit is the forearm of rdi (printed like the ꜥ arm; coded D37 by sense) with t: the infinitive, 'being placed'. m msgt 'on a msgt': the three fox skins F31 (ms, approx) with s, a flat-topped stand (approx W11, g), a sign like a forearm (approx D36) and t. Maspero reads masgâît and guesses 'sapin (?), cyprès (?)', a tree. Here the forearm is taken as a classifier, and the word as the sledge or bier on which the coffin was drawn, from the oxen in the next words; both reading and sense are uncertain (?). kꜣw 'oxen' is the bull E1 with strokes. ḥr itḥ·k 'drawing you': ḥr with the infinitive, 'in the act of'; itḥ is the reed, t, ḥ and the arm as classifier, 'draw, drag', with ·k as object. šmꜥw 'musicians' is the sign M26 (šmꜥ, approx) with ꜥ, w, the man with hand to mouth, a man and strokes. Maspero reads qâmâou (?) 'chanteurs', and M26 reads šmꜥ, not qm; šmꜥ 'make music' gives the same sense, so the sign is read as printed. ẖr ḥꜣt·k 'before you' (p. 16 l. 7): ẖr is the small trapezoid T28 (approx) with r; ḥꜣt 'front' is a dark animal head on a long neck (approx F4) with t, and ·k."),
 (48, 53, False,
  "is-performed · the-dance · of-the-mourners (?) · at · the-door · of-your-tomb",
  "The dance of the mourners (?) will be performed at the door of your tomb.",
@@ -136,11 +127,7 @@ UNITS = [
 (70, 74, False,
  "not · there-is · your-dying · on · a-foreign-land",
  "There will be no dying for you in a foreign land;",
- "n wn: the negation (the arms D35 with n) and the hare wn with n. n wn followed by a noun says that something does not "
- "or will not exist: 'there is no …'. The noun is mwt·k 'your dying', the round-headed owl m, t, a kneeling man with "
- "raised arms (approx A14) and ·k, the infinitive of 'die' with ·k as its subject. Maspero 'ane-ouânou maoute-k, il ne "
- "sera pas que tu meures'. ḥr ḫꜣst 'on a foreign land' (p. 16 l. 10): the hill sign (approx N25) with t and a stroke, "
- "the house rendering 'foreign land'."),
+ "n wn: the negation (the arms D35 with n) and the hare wn with n. n wn followed by a noun says that something does not or will not exist: 'there is no …'. The noun is mwt·k 'your dying', the round-headed owl m, t, a kneeling man with raised arms (approx A14) and ·k, the infinitive of 'die' with ·k as its subject. Maspero 'ane-ouânou maoute-k, il ne sera pas que tu meures'. ḥr ḫꜣst 'on a foreign land' (p. 16 l. 10): the hill sign (approx N25) with t and a stroke, the rendering used throughout 'foreign land'."),
 (75, 77, False,
  "not · shall-inter-you · Asiatics",
  "Asiatics will not inter you (?);",
@@ -200,13 +187,7 @@ UNITS = [
 (105, 110, False,
  "I-put · myself · on · my-belly · I-touched · the-ground",
  "and I threw myself on my belly; I touched the ground",
- "Maspero p. 17 l. 1. di·n·i 'I put' is the forearm of rdi (D37 by sense, the house rule) with n and ·i. Maspero's n. 1 "
- "says that PB (l. 200) writes the group with a double n (a variant only). wi 'myself' (w with the seated man), the "
- "dependent pronoun as object. ḥr ẖt·i 'on my belly': ḥr is the face with a stroke, and ẖt is the round spiky body "
- "(approx F32, ẖ) with t and ·i. dmi·n·i is the long hand d, a reed, the jar W19 (mi), a thin stick (approx T14) as "
- "classifier, n and ·i: dmi 'touch', Maspero 'joindre, toucher'. sꜣṯw 'the ground' is the bolt s, the pintail G39 (sꜣ) "
- "with ꜣ, w, t, the land sign (approx N25) and a stroke. The word is usually spelt with ṯ; Maspero has sââouît 'sol'. "
- "Sinuhe greets the decree as he would the king himself."),
+ "Maspero p. 17 l. 1. di·n·i 'I put' is the forearm of rdi (D37 by sense) with n and ·i. Maspero's n. 1 says that PB (l. 200) writes the group with a double n (a variant only). wi 'myself' (w with the seated man), the dependent pronoun as object. ḥr ẖt·i 'on my belly': ḥr is the face with a stroke, and ẖt is the round spiky body (approx F32, ẖ) with t and ·i. dmi·n·i is the long hand d, a reed, the jar W19 (mi), a thin stick (approx T14) as classifier, n and ·i: dmi 'touch', Maspero 'joindre, toucher'. sꜣṯw 'the ground' is the bolt s, the pintail G39 (sꜣ) with ꜣ, w, t, the land sign (approx N25) and a stroke. The word is usually spelt with ṯ; Maspero has sââouît 'sol'. Sinuhe greets the decree as he would the king himself."),
 (111, 115, False,
  "I-put · it · spread-open (?) · on · my-breast",
  "and I laid it open (?) upon my breast.",

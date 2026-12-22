@@ -60,8 +60,7 @@ UNITS = [
  {'ln': 38, 'p': True, 'words': W(TDK + 'Marguš nâmâ dahyâuš hauvmaiy hamitriyâ abava'),
   'l': 'Declares Darius the-king: Margiana by-name a-land, it-against-me rebellious became.',
   'i': 'Darius the king declares: A land called Margiana rose against me.',
-  'n': ('Margiana was the oasis of Merv, in today’s Turkmenistan; it was one of the nine lands listed in §21. The '
-        'plural hamiçiyā goes with the people of the land.')},
+  'n': ('Margiana was the oasis of Merv, in today’s Turkmenistan; it was one of the nine lands listed in §21. hamiçiyā “rebellious” is feminine singular here, agreeing with dahyāuš “land” and hauv “it”.')},
  {'ln': 38, 'words': W('I martiya Frâda nâma Mârgava avam mathištam akunavatâ'),
   'l': '1 man, Frāda by-name, a-Margian, him chief they-made.',
   'i': 'They made a Margian named Frāda their leader.',

@@ -215,5 +215,5 @@ U = [
 (386, 'iubebant.',
  "All together with one mouth were roaring\nthe Trojans, and to be given back to the man the promised things were ordering.",
  "All the Trojans together roared with one voice, and called for what was promised to be handed over to the man.",
- "The mark that stands at the head of this unit in t is the misprinted end of Dares's speech (see the note on 385). 'Dardanidae' is 'sons of Dardanus', the Trojans, a Greek patronymic form. 'Ore' is an ablative, 'with (one) mouth'. 'Reddi… promissa iubebant' is 'ordered the promised things to be given' (a passive infinitive after 'iubeo'; 'promissa' is neuter plural, the prize); 'viro' is a dative."),
+ "The mark that stands at the head of the text here is the misprinted end of Dares's speech (see the note on 385). 'Dardanidae' is 'sons of Dardanus', the Trojans, a Greek patronymic form. 'Ore' is an ablative, 'with (one) mouth'. 'Reddi… promissa iubebant' is 'ordered the promised things to be given' (a passive infinitive after 'iubeo'; 'promissa' is neuter plural, the prize); 'viro' is a dative."),
 ]

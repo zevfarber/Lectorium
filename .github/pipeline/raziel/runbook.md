@@ -4,7 +4,8 @@ This work sits on the shared text pipeline's queue (`../queue.txt`) with its **o
 `python3 ../run3/r3.py next main` answers `OWN-RUNBOOK` for it. One firing = one part. Run every command from this
 folder. Read `conventions.md`, then `part001.py` (the model), before anything else.
 
-1. `git pull --rebase origin main`. `python3 page.py next` names the part and where the previous part ended.
+1. `git pull --rebase origin main`. If `python3 ../../scripts/check_sources.py --work raziel` says REFUSED, stop.
+   `python3 page.py next` names the part and where the previous part ended.
    If it says ALL PUBLISHED: `touch DONE`, commit "Sefer Raziel: DONE", push, stop.
    If the scan PDF is missing, write one line to QUESTIONS.md, push, stop.
 2. **Claim**: set the part's `status` to `"claimed"` with `"claimedAt"` (UTC) in parts.json; commit

@@ -21,6 +21,7 @@ Every command refuses, changing nothing, when something is wrong.
 import json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import r3lib as R
+import check_sources  # .github/scripts (on the path through r3lib)
 
 QUEUE = os.path.join(R.PIPE, 'queue-run3.txt')
 # Run 4 (2026-11-12) is a second routine on this same machinery with its own list: `r3.py next run4`
@@ -45,6 +46,10 @@ def cmd_next(name=None):
         R.die('unknown queue', name)
     for w in queue(name):
         if os.path.exists(os.path.join(R.PIPE, w, 'DONE')):
+            continue
+        why = check_sources.work_problems(w)      # no tokens go into a text we may not publish (owner, 2026-12-22)
+        if why:
+            print(f'SKIP {w}: source record (.github/pipeline/text-sources.json): {why[0]}; going on')
             continue
         if not os.path.exists(os.path.join(R.PIPE, w, 'work.json')):
             # a work with its own pipeline (queue.txt mixes both kinds since 2026-11-20)
@@ -83,6 +88,9 @@ def cmd_next(name=None):
 
 def cmd_claim(work, pid, phase):
     R.part(work, pid)
+    why = check_sources.work_problems(work)
+    if why:
+        R.die(f'{work}: source record (.github/pipeline/text-sources.json): {why[0]}')
     if R.live_claim(work, pid):
         R.die(pid, 'is already claimed')
     with open(os.path.join(R.claims_dir(work), pid + '.md'), 'w', encoding='utf-8') as f:

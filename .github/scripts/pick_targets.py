@@ -385,7 +385,22 @@ def main():
     _write_ids(sorted(set(ids), key=_order))
 
 
+def _allowed(ids):
+    """Leave out parts the source check keeps off the site (owner, 2026-12-22): no paid audio for them."""
+    try:
+        import check_sources
+        off = {s["id"] for s, _, live in check_sources.refused() if not live}
+    except Exception as e:  # noqa: BLE001
+        print("source check skipped:", e)
+        return ids
+    for x in ids:
+        if x in off:
+            print("%s: withheld by the source check, not voiced" % x)
+    return [x for x in ids if x not in off]
+
+
 def _write_ids(ids):
+    ids = _allowed(ids)
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
         with open(gh_out, "a") as g:

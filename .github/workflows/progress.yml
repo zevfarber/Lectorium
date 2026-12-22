@@ -16,6 +16,8 @@ on:
       - '.github/pipeline/**/parts.json'
       - '.github/scripts/build_progress.py'
       - '.github/scripts/build_status.py'
+      - '.github/scripts/check_sources.py'
+      - '.github/pipeline/text-sources.json'
       - '.github/pipeline/**/BLOCKED'
       - '.github/pipeline/queue*.txt'
       - '.github/pipeline/nights/LOG.md'

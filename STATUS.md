@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-22 19:18 UTC_
+_Last changed: 2026-12-22 19:23 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -77,7 +77,7 @@ Texts whose edition or digital file is not recorded or may not be used commercia
 - **The Azatiwada Inscription (Karatepe)** — 4 part(s) live, 0 withheld: Needs the corpus editor's permission; no edition before 1930 exists.
 - **The Azatiwada Inscription (Karatepe), Phoenician** — 1 part(s) live, 0 withheld: Needs the editors' permission, or a reading from photographs we may use; no edition before 1930 exists.
 - **The Glory of Kings** — 86 part(s) live, 0 withheld: Still the typed file (Ran HaCohen, after Michal Jerabek 1995; noncommercial use only), not yet re-read from the 1905 pages. Free to every reader until then (owner, 2026-12-22).
-- **The Stele of Yisüngge (the ‘Chinggis Stone’)** — 1 part(s) live, 0 withheld: Needs its five-line reading checked against a reading from before 1930.
+- **The Stele of Yisüngge (the ‘Chinggis Stone’)** — 1 part(s) live, 0 withheld: Checked against Banzarov 1851: most of the reading agrees, but noyad, ontudur, aldas and ontudulaγa rest on a later reading. Decision pending.
 - **The Tale of Aqhat** — 1 part(s) live, 0 withheld: Needs a publisher's permission; no edition before 1930 exists.
 
 ## Finished and live

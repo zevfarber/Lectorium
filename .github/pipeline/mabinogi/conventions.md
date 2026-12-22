@@ -19,7 +19,9 @@ Later editions (Ifor Williams 1930 onward) are in copyright and are not the edit
 - Manuscript spelling kept: `k` for /k/, `u`/`v` for /v/, `w` for the 6-shaped w, `y` for /ɨ/ and /ə/, `d` for
   /d/ and /ð/, final -t -c -p for /d g b/, `ss`/`s` for long s, `ll` and `rh` as written. Evans's dotted ẏ printed
   plain y; his underlinings not reproduced.
-- Word division and punctuation are ours: proclitics separated (a oed, a doeth, ym penn); fused forms with an
+- Punctuation (redone 2026-12-22 from the 1907 book): a stop or comma stands where Evans prints the manuscript's point;
+  the only commas of ours are round speech (“…,” heb ef), address and oaths. Never take punctuation from the witness.
+- Word division is ours: proclitics separated (a oed, a doeth, ym penn); fused forms with an
   apostrophe (a'y, y'r, o'r, i'th, a'm, a'th, y'm, ni'th, o'y) — the reader splits them and glosses each half.
   Speech in “ ”. Capitals: sentence starts and proper names only.
 - Manuscript defects shown, not mended: a word the sense requires that the White Book omits is supplied from the

@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 399,
-"clips": 22550,
-"checked": 22550,
+"texts": 401,
+"clips": 22616,
+"checked": 22616,
 "flagged": 96,
-"texts_done": 399,
-"texts_clean": 325,
+"texts_done": 401,
+"texts_clean": 327,
 "groups": [
 "listened"
 ]
@@ -237,11 +237,11 @@
 ]
 },
 "Hebrew": {
-"texts": 351,
-"clips": 3024,
-"checked": 3024,
-"flagged": 356,
-"texts_done": 351,
+"texts": 355,
+"clips": 3220,
+"checked": 3161,
+"flagged": 387,
+"texts_done": 354,
 "texts_clean": 210,
 "groups": [
 "listened"
@@ -281,18 +281,18 @@
 ]
 },
 "Korean": {
-"texts": 16,
-"clips": 705,
-"checked": 705,
-"flagged": 40,
-"texts_done": 16,
+"texts": 17,
+"clips": 757,
+"checked": 757,
+"flagged": 41,
+"texts_done": 17,
 "texts_clean": 1,
 "groups": [
 "listened"
 ]
 },
 "Pali": {
-"texts": 22,
+"texts": 23,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -17836,6 +17836,30 @@
 "done": true
 },
 {
+"id": "nights-399",
+"language": "Arabic",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 0,
+"broken": 0,
+"worst": 0.103,
+"mean": 0.018,
+"done": true
+},
+{
+"id": "nights-400",
+"language": "Arabic",
+"clips": 33,
+"group": "listened",
+"checked": 33,
+"flagged": 0,
+"broken": 0,
+"worst": 0.071,
+"mean": 0.014,
+"done": true
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -22132,6 +22156,54 @@
 "done": true
 },
 {
+"id": "raziel-345",
+"language": "Hebrew",
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 10,
+"broken": 0,
+"worst": 0.32,
+"mean": 0.085,
+"done": true
+},
+{
+"id": "raziel-346",
+"language": "Hebrew",
+"clips": 53,
+"group": "listened",
+"checked": 53,
+"flagged": 14,
+"broken": 0,
+"worst": 0.346,
+"mean": 0.086,
+"done": true
+},
+{
+"id": "raziel-347",
+"language": "Hebrew",
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 7,
+"broken": 0,
+"worst": 0.714,
+"mean": 0.11,
+"done": true
+},
+{
+"id": "raziel-348",
+"language": "Hebrew",
+"clips": 59,
+"group": "listened",
+"checked": 0,
+"flagged": 0,
+"broken": 0,
+"worst": null,
+"mean": null,
+"done": false
+},
+{
 "id": "popol-vuh-001",
 "language": "Classical K'iche'",
 "clips": 0,
@@ -22810,6 +22882,18 @@
 "done": true
 },
 {
+"id": "chunhyang-017",
+"language": "Korean",
+"clips": 52,
+"group": "listened",
+"checked": 52,
+"flagged": 1,
+"broken": 0,
+"worst": 0.21,
+"mean": 0.035,
+"done": true
+},
+{
 "id": "upanishad-isha",
 "language": "Sanskrit",
 "clips": 25,
@@ -23153,6 +23237,12 @@
 },
 {
 "id": "dhammapada-022",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-023",
 "language": "Pali",
 "clips": 0,
 "group": "no-audio"

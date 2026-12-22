@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-22 16:42 UTC_
+_Last changed: 2026-12-22 16:44 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -26,7 +26,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Story of Sinuhe** (`sinuhe`) — FINISHED: 7 of 7 parts published
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — FINISHED: 9 of 9 parts published
-- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — WORKING NOW: 349 of 351 parts published
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — ON HOLD, source record (see below): 349 of 351 parts published
+- *Nothing left on this queue: the run is idle.*
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -38,8 +39,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Sumerian King List** (`king-list`) — FINISHED: 9 of 9 parts published
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
-- **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — WORKING NOW: 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — waiting in line: 43 of 56 parts published
+- **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 43 of 56 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 98 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
@@ -67,6 +68,26 @@ Production folders with no `DONE` file that no scheduled run is working through 
 Each work needs an entry in `works.json` (see `.github/pipeline/README.md`, "Background intro").
 
 - *None.*
+
+## Source record problems
+
+Texts whose edition or digital file is not recorded or may not be used commercially (`.github/pipeline/text-sources.json`; see the pipeline README, "Source records"). Parts that were live when the problem was found stay up until the owner decides; new parts are withheld.
+
+- **Aesop's Fables** — 358 part(s) live, 0 withheld: Needs the link to the scan it was read from.
+- **Chunhyang (The Song of the Faithful Wife Chunhyang)** — 17 part(s) live, 0 withheld: Needs the University of Tokyo's permission, or a free scan of the same printing.
+- **Grimms’ Fairy Tales** — 1 part(s) live, 0 withheld: Needs the 1857 text put back (archived in sources/khm-021-source.json).
+- **Hávamál** — 4 part(s) live, 0 withheld: Needs the link to the scan it was read from.
+- **Pirkei Avot (Ethics of the Fathers)** — 1 part(s) live, 0 withheld: Needs a free text of chapter 6: the 1913 Vilna printing is marked public domain on Sefaria.
+- **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** — 349 part(s) live, 0 withheld: Needs a free scan: Penn Libraries has the same 1701 printing marked "No Copyright - United States".
+- **The Azatiwada Inscription (Karatepe)** — 4 part(s) live, 0 withheld: Needs the corpus editor's permission; no edition before 1930 exists.
+- **The Azatiwada Inscription (Karatepe), Phoenician** — 1 part(s) live, 0 withheld: Needs the editors' permission, or a reading from photographs we may use; no edition before 1930 exists.
+- **The Bhagavad Gītā** — 18 part(s) live, 0 withheld: Needs a printed edition from before 1930 recorded and checked.
+- **The Book of Arda Viraf (Ardā Wirāz Nāmag)** — 29 part(s) live, 0 withheld: Needs a free scan of the same 1872 book.
+- **The Four Branches of the Mabinogi** — 14 part(s) live, 0 withheld: Needs its punctuation redone from the 1907 book.
+- **The Glory of Kings** — 87 part(s) live, 0 withheld: Needs a new transcription from the 1905 pages. Free to every reader until then (owner, 2026-12-22).
+- **The Stele of Yisüngge (the ‘Chinggis Stone’)** — 1 part(s) live, 0 withheld: Needs its five-line reading checked against a reading from before 1930.
+- **The Tale of Aqhat** — 1 part(s) live, 0 withheld: Needs a publisher's permission; no edition before 1930 exists.
+- **The Upanishads** — 18 part(s) live, 0 withheld: Needs a printed edition from before 1930 recorded and checked.
 
 ## Finished and live
 

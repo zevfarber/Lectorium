@@ -3733,8 +3733,23 @@
   "note": "Satī 32 missing page search (Zev 2026-12-10): Nag 1986 reprint, Satī Khaṇḍa pages"
  },
  {
-  "url": "https://repository.si.edu/bitstreams/1a75fdba-de8c-4cc6-a687-d3349703c407/download",
-  "dest": ".github/pipeline/iroquois-creation/source/raw/hewitt1903-si.pdf",
-  "note": "Hewitt, Iroquoian Cosmology First Part (BAE 21st Annual Report, 1903), pp. 127-339; Smithsonian Research Online, No Copyright - United States. Mohawk version (Seth Newhouse) pp. 255-339. Added 2026-12-22 for the Iroquois creation story."
+  "url": "https://archive.org/metadata/iroquoiancosmolo00hewi",
+  "dest": ".github/pipeline/run3/probe/ia-iroquoiancosmolo00hewi.json",
+  "note": "Iroquois creation story: scan terms check (2026-12-22)"
+ },
+ {
+  "url": "https://archive.org/metadata/annualreportofbu2118smit",
+  "dest": ".github/pipeline/run3/probe/ia-annualreportofbu2118smit.json",
+  "note": "Iroquois creation story: scan terms check (2026-12-22)"
+ },
+ {
+  "url": "https://archive.org/download/iroquoiancosmolo00hewi/iroquoiancosmolo00hewi_bw.pdf",
+  "dest": ".github/pipeline/iroquois-creation/source/raw/hewitt1903-ia_bw.pdf",
+  "note": "Hewitt, Iroquoian Cosmology First Part (1903), offprint scan; Mohawk version (Seth Newhouse). The Smithsonian copy refused the runner (403)."
+ },
+ {
+  "url": "https://archive.org/download/iroquoiancosmolo00hewi/iroquoiancosmolo00hewi_djvu.txt",
+  "dest": ".github/pipeline/iroquois-creation/source/raw/hewitt1903-ia_djvu.txt",
+  "note": "OCR of the same scan, an aid only; the page images decide."
  }
 ]

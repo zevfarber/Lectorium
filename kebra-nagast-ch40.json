@@ -6,10 +6,10 @@
  "workEn": "The Glory of Kings",
  "id": "kebra-nagast-ch40",
  "title": "ክብረ ነገሥት",
- "draftNote": "Geʿez as in HaCohen's Unicode text of Bezold (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
+ "draftNote": "Geʿez read from Bezold's printed pages (1905); translations original. The word-level romanization is generated mechanically and approximate; per-word glosses are best-effort — readers can suggest corrections with the ⚑ button.",
  "titleEn": "The Glory of Kings — Zadok Sets Out Blessing and Curse (ch. 40)",
  "part": "ch. 40 — Zadok Sets Out Blessing and Curse",
- "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 40; the 1905 book is in the public domain. The Geʿez here was not transcribed from the book by us: it is copied from Ran HaCohen's Unicode version (tau.ac.il/~hacohen/KN), which corrects and reformats Michal Jerabek's 1995 digitization. It has not yet been compared with Bezold's printed page. Notice that comes with the digitization, for the Geʿez text: “1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague. Permission to use, copy, and distribute this text, for any NONCOMMERCIAL purpose is hereby granted without fee, provided that the copyright notice and this permission notice appear in all copies of this text. This text cannot be sold under any circumstances.” Unicode version © Ran HaCohen, free for noncommercial use. For this reason the Kebra Nagast is free to every reader of Lectorium. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
+ "source": "Carl Bezold, Kebra Nagast: Die Herrlichkeit der Könige (Munich, 1905), ch. 40; the 1905 book is in the public domain. The Geʿez of this chapter was transcribed for Lectorium directly from the pages of the 1905 book (pp. 38–40, scan of the University of Bonn library), read from the page images; every place where an older typed copy differed was then looked at again on the page. Per-sign transliteration derived mechanically from Unicode; word-level romanization auto-generated (schwa-reduced) and approximate. Transliteration convention: ś = ሠ-series, ʿ = ዐ-series, ə = 6th order, 1st order ä, 4th order a. Translations made fresh from the Geʿez; Dillmann's Lexicon (1865) the lexical aid. Pronunciation: the traditional Ethiopian church reading (the throat letters ሀ ሐ ኀ, አ ዐ and the pairs ሰ/ሠ, ጸ/ፀ sound alike); audio read by an Amharic voice.",
  "about": "Zadok the priest charges David, Solomon's son and the new king of Ethiopia, to hear the word of God. He sets out the curses for disobedience, closely following Deuteronomy 28 (barren fields, hunger, a brazen sky, defeat, plague, loss of wife, house, vineyard and children), then the blessings for obedience, and ends by praising God as lord of death and life. Several disease names and a few rare words are uncertain and marked (?).",
  "sentences": [
   {
@@ -2977,8 +2977,8 @@
    ]
   },
   {
-   "t": "ርጉመ ፡ ይከውን ፡ ፍሬምድርከ ፡ ርጉመ ፡ ይከውን ፡ ፍሬ ፡ ከርሥከ ፡ ወዓዕጻደ ፡ ላህምከ ፡ ወመራዕየ ፡ አባግዒከ ፤",
-   "tr": "rəgumä yəkäwn fəremdərkä rəgumä yəkäwn fəre kärśəkä wäʿaʿṣadä lahməkä wämäraʿyä ʾäbagʿikä",
+   "t": "ርጉመ ፡ ይከውን ፡ ፍሬ ፡ ምድርከ ፡ ርጉመ ፡ ይከውን ፡ ፍሬ ፡ ከርሥከ ፡ ወአዕጻደ ፡ ላህምከ ፡ ወመራዕየ ፡ አባግዒከ ፤",
+   "tr": "rəgumä yəkäwn fəre mədrəkä rəgumä yəkäwn fəre kärśəkä wäʾäʿṣadä lahməkä wämäraʿyä ʾäbagʿikä",
    "l": "Cursed will-be fruit-of-your-land, cursed will-be fruit-of your-belly, and-pens-of your-oxen and-pastures-of your-sheep;",
    "i": "Cursed will be the fruit of your land, cursed the fruit of your womb, the folds of your cattle and the pastures of your sheep.",
    "n": "Construct chains: ፍሬ 'fruit' + ምድርከ; ዓዕጻደ 'enclosures of' (plural of ዐጸድ) + ላህምከ; መራዕየ 'pastures of' (plural of መርዔት) + አባግዒከ. Both are accusative in form though they stand as subjects, with 'cursed will be' understood. The 3rd masc. ይከውን agrees with ፍሬ. ከርሥ is 'belly, womb'. Deuteronomy 28:17-18.",
@@ -3061,8 +3061,8 @@
      ]
     },
     {
-     "reading": "fəremdərkä",
-     "say": "feremderka",
+     "reading": "fəre",
+     "say": "fere",
      "glyphs": [
       {
        "s": "ፍ",
@@ -3075,7 +3075,23 @@
        "sign": "REE",
        "role": "phon",
        "tr": "re"
-      },
+      }
+     ],
+     "morph": [
+      {
+       "lemma": "ፍሬ",
+       "gloss": "fruit (noun, construct 'fruit of')",
+       "g": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "reading": "mədrəkä",
+     "say": "medreka",
+     "glyphs": [
       {
        "s": "ም",
        "sign": "ME",
@@ -3103,15 +3119,13 @@
      ],
      "morph": [
       {
-       "lemma": "ፍሬ",
-       "gloss": "fruit of your land (construct ፍሬ + ምድር + -ከ '2ms your', written as one word)",
+       "lemma": "ምድር",
+       "gloss": "your land (noun + -ከ '2ms your')",
        "g": [
         0,
         1,
         2,
-        3,
-        4,
-        5
+        3
        ]
       }
      ]
@@ -3264,7 +3278,7 @@
      ]
     },
     {
-     "reading": "wäʿaʿṣadä",
+     "reading": "wäʾäʿṣadä",
      "say": "waasada",
      "glyphs": [
       {
@@ -3274,10 +3288,10 @@
        "tr": "wä"
       },
       {
-       "s": "ዓ",
-       "sign": "PHARYNGEAL AA",
+       "s": "አ",
+       "sign": "GLOTTAL A",
        "role": "phon",
-       "tr": "ʿa"
+       "tr": "ʾä"
       },
       {
        "s": "ዕ",
@@ -3301,7 +3315,7 @@
      "morph": [
       {
        "lemma": "ዐጸድ",
-       "gloss": "and enclosures, pens of (ወ- + plural ዓዕጻድ, construct, accusative)",
+       "gloss": "and enclosures, pens of (ወ- + plural አዕጻድ, construct)",
        "g": [
         0,
         1,
@@ -5001,8 +5015,8 @@
    ]
   },
   {
-   "t": "ወትትቀተል ፡ በቅድመ ፡ ፀርከ ፡ በአሐቲ ፡ ፍናው ፡ ትወፅእ ፡ ኀቤሆሙ ፡ ወበስብዕ ፡ ፍናው ፡ ትነትዕ ፡ እምቅድመ ፡ ገጾሙ ፡ ወትከውን ፡ ዝርወ ፡ ወአብድንቲከኒ ፡ መብልዐ ፡ ለአዕዋፈ ፡ ሰማይ ፡ ወዓልቦ ፡ ዘይቀብረከ ፤",
-   "tr": "wättəqätäl bäqdəmä ṣ́ärkä bäʾäḥäti fənaw təwäṣ́ʾ ḫäbehomu wäbäsbəʿ fənaw tənätʿ ʾəmqədmä gäṣomu wätkäwn zərwä wäʾäbdəntikäni mäbləʿä läʾäʿwafä sämay wäʿalbo zäyqäbräkä",
+   "t": "ወትትቀተል ፡ በቅድመ ፡ ፀርከ ፡ በአሐቲ ፡ ፍናው ፡ ትወፅእ ፡ ኀቤሆሙ ፡ ወበስብዕ ፡ ፍናው ፡ ትነትዕ ፡ እምቅድመ ፡ ገጾሙ ፡ ወትከውን ፡ ዝርወ ፡ ወአብድንቲከኒ ፡ መብልዐ ፡ ለአዕዋፈ ፡ ሰማይ ፡ ወአልቦ ፡ ዘይቀብረከ ፤",
+   "tr": "wättəqätäl bäqdəmä ṣ́ärkä bäʾäḥäti fənaw təwäṣ́ʾ ḫäbehomu wäbäsbəʿ fənaw tənätʿ ʾəmqədmä gäṣomu wätkäwn zərwä wäʾäbdəntikäni mäbləʿä läʾäʿwafä sämay wäʾälbo zäyqäbräkä",
    "l": "And-you-will-be-killed before your-enemy; by-one way you-will-go-out to-them and-by-seven ways you-will-flee from-before their-faces, and-you-will-be scattered and-your-corpses-also food for-birds-of heaven, and-there-is-none who-buries-you;",
    "i": "You will be killed before your enemy. By one road you will go out to them, and by seven roads you will flee from their faces. You will be scattered, and your corpses will be food for the birds of the sky, with no one to bury you.",
    "n": "Deuteronomy 28:25-26. ትትቀተል is the passive-reflexive (ተቀትለ) 'you will be killed'. ፍናው is the plural of ፍኖት 'way, road', here used after 'one' as well as 'seven' (?). ትነትዕ 'you will flee' (?). ዝርወ is the accusative of ዝርው 'scattered' (passive participle of ዘርወ), predicate of ትከውን. አብድንት is the plural of a word for 'corpse' (?); ለአዕዋፈ ሰማይ 'for birds of heaven'. ዓልቦ is አልቦ 'there is not'.",
@@ -5792,7 +5806,7 @@
      ]
     },
     {
-     "reading": "wäʿalbo",
+     "reading": "wäʾälbo",
      "say": "waalbo",
      "glyphs": [
       {
@@ -5802,10 +5816,10 @@
        "tr": "wä"
       },
       {
-       "s": "ዓ",
-       "sign": "PHARYNGEAL AA",
+       "s": "አ",
+       "sign": "GLOTTAL A",
        "role": "phon",
-       "tr": "ʿa"
+       "tr": "ʾä"
       },
       {
        "s": "ል",
@@ -5823,7 +5837,7 @@
      "morph": [
       {
        "lemma": "አልቦ",
-       "gloss": "and there is not, none (ወ- + ዓልቦ, written with ዓ-)",
+       "gloss": "and there is not (ወ- 'and' + negative existential)",
        "g": [
         0,
         1,
@@ -11263,11 +11277,11 @@
    ]
   },
   {
-   "t": "ይኤዝዝ ፡ ወይመልክ ፡ ኵሎ ፡ ዓለመ ፡ በጥበቡ ፡ ወበክሂሎቱ ፡ ወበመዝራዕቱ ፨ ፨ ፨ ፨ ፨ ፨",
+   "t": "ይኤዝዝ ፡ ወይመልክ ፡ ኵሎ ፡ ዓለመ ፡ በጥበቡ ፡ ወበክሂሎቱ ፡ ወበመዝራዕቱ ፨",
    "tr": "yəʾezz wäymälk kʷəlo ʿalämä bäṭbäbu wäbäkhilotu wäbämäzraʿtu",
    "l": "He-commands and-he-rules all world by-his-wisdom and-by-his-power and-by-his-arm.",
    "i": "He commands and rules the whole world by his wisdom, his power and his arm.'",
-   "n": "ይኤዝዝ (አዘዘ 'command'; the አ- is a root letter) and ይመልክ 'rule' are imperfects. ዓለመ 'world' (accusative). Each noun carries በ- 'by' and a suffix: ጥበቡ 'his wisdom', ክሂሎቱ 'his power', መዝራዕቱ 'his arm'. The ፨ ፨ ፨ ፨ ፨ ፨ closes the part.",
+   "n": "ይኤዝዝ (አዘዘ 'command'; the አ- is a root letter) and ይመልክ 'rule' are imperfects. ዓለመ 'world' (accusative). Each noun carries በ- 'by' and a suffix: ጥበቡ 'his wisdom', ክሂሎቱ 'his power', መዝራዕቱ 'his arm'.",
    "words": [
     {
      "reading": "yəʾezz",
@@ -11731,6 +11745,7 @@
   "ወአብድንቲከኒ": "አብድንት — and your corpses also (ወ- + plural noun, 'corpse(s)' (?) + -ከ '2ms your' + enclitic -ኒ 'also') (?)",
   "ወአዋልዲከ": "ወለት — and your daughters (ወ- + plural አዋልድ + -ከ '2ms your')",
   "ወአውሥአ": "አውሥአ — and he answered (ወ- + 3ms perfect, causative of ወሥአ)",
+  "ወአዕጻደ": "ዐጸድ — and enclosures, pens of (ወ- + plural አዕጻድ, construct)",
   "ወኢለፀጋም": "ፀጋም — and not to the left (ወ- + ኢ- + ለ- + noun 'left')",
   "ወኢታምልክ": "አምለከ — and do not worship (ወ- + ኢ- + 2ms jussive of አምለከ, a verb made from አምላክ 'god': 'worship, serve as god')",
   "ወኢትረክብ": "ረክበ — and you will not find (ወ- + ኢ- + 2ms imperfect, G, r-k-b)",
@@ -11741,8 +11756,6 @@
   "ወኢትክል": "ክህለ — and you will not be able (ወ- + ኢ- + 2ms imperfect, G, k-h-l)",
   "ወኢያገብኡ": "አገብአ — and they will not return, restore (ወ- + ኢ- + 3mp subjunctive, causative of ገብአ)",
   "ወእስከ": "እስከ — and until (ወ- + conjunction)",
-  "ወዓልቦ": "አልቦ — and there is not, none (ወ- + ዓልቦ, written with ዓ-)",
-  "ወዓዕጻደ": "ዐጸድ — and enclosures, pens of (ወ- + plural ዓዕጻድ, construct, accusative)",
   "ወየሀይደካሃ": "ሀይደ — and he will seize her from you (ወ- + 3ms imperfect, G, h-y-d, + -ከ 'you' + -ሃ 'her')",
   "ወየሀይዱ": "ሀይደ — and they will drive off, seize (ወ- + 3mp imperfect, G, h-y-d)",
   "ወያፈቅሮ": "አፍቀረ — and he loves him (ወ- + 3ms imperfect, ʾ-f-q-r, + -ኦ 'him')",
@@ -11803,7 +11816,6 @@
   "ፀር": "ፀር — enemy (noun; genitive after the construct አህጉረ, 'of the enemy') · nominative, collective 'an enemy' (ወይበልዕ ፀር እለ ኢታአምር 'an enemy you do not know will eat')",
   "ፀርከ": "ፀር — your enemy (noun + -ከ '2ms your')",
   "ፍሬ": "ፍሬ — fruit (noun, construct 'fruit of')",
-  "ፍሬምድርከ": "ፍሬ — fruit of your land (construct ፍሬ + ምድር + -ከ '2ms your', written as one word)",
   "ፍርሀት": "ፍርሀት — fear (noun)",
   "ፍናው": "ፍኖት — way, road (noun, fem.; plural ፍናው, here used after 'one' and 'seven' alike) (?)",
   "፵": "፵ — 40, spoken አርብዓ (ʾärbəʿa) 'forty'; chapter number (numeral)"

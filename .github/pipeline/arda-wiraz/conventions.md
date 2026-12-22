@@ -5,7 +5,8 @@ First Middle Persian text in Lectorium. Pilot 2026-11-13 (chapter 1); the owner'
 
 ## Edition of record
 **Hoshangji Jamaspji Asa, Martin Haug and E. W. West, *The Book of Arda Viraf* (Bombay and London, 1872)**,
-archive.org `bookofardaviraf00haug`. Page images of the whole Pahlavi text are in `source/pages/` (leaves
+archive.org `dli.ministry.09816` (page 111: `india.history.resource.85596`), aligned to the page frame
+the cut files were made on (2026-12-22; the first scan carried a non-commercial licence, do not go back to it). Page images of the whole Pahlavi text are in `source/pages/` (leaves
 n104–n239; leaf = printed page + 101; the text ends about n237). Each page: the Pahlavi in Pahlavi type,
 Haug's Roman reading under it, manuscript variants at the foot.
 

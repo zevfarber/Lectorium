@@ -12,6 +12,11 @@ Distilled from the project's `geez-kebra-nagast-conventions.md` (2026-07-23) and
 - Lexical aid: Dillmann, *Lexicon Linguae Aethiopicae* (1865). Budge's 1922 English may be consulted
   silently as a meaning check on a hard passage only — never for wording. Modern translations are never opened.
 
+- **Licence (2026-12-22):** the digitization is offered for noncommercial use only, its notice must travel with every
+  copy, and it "cannot be sold". So the Kebra Nagast is open in full to every reader (`FREE_WORKS` in the reader), and
+  each part's `source` carries the notice. This ends only when the Geʿez is our own transcription of the 1905 pages.
+  Only ch. 82 and the opening of ch. 1 have been compared with print.
+
 ## Data model
 Words model with a MECHANICAL interlinear (`hooks.py`): the drafter writes sense-units `{t, l, i, n, p?}`;
 the build makes each word's per-sign transliteration from Unicode names, the word `reading` (schwa rule:

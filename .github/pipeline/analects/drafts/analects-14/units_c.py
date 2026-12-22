@@ -102,7 +102,7 @@ dict(pas="14.35", w="子/the Master | 曰：「/said | ^驥=jì/a thoroughbred |
 dict(pas="14.36", w="或/someone | 曰：「/said | ^以/(by) using | 徳/virtue | 報=bào/to repay | 怨，/resentment — | 何如？」=hé rú/how is it",
   l="Someone said: “Repaying resentment with virtue — how is it?”",
   i="Someone said: “What do you say to answering a grudge with kindness?”",
-  n="以徳報怨 'with virtue to repay resentment': 以 'by means of' comes first, then the verb 報 bào 'to repay, to answer' and its object 怨 'resentment, a grudge' — the wrong someone has done one. Zhu Xi: this was a saying people quoted, now found in the book of Laozi (或人所稱今見老子書; Daodejing 63 has 報怨以德); here 徳 means a kindness done, a favour (徳謂恩惠也), and the i says 'kindness' for it. 何如 'how is it?' (1.15)."),
+  n="以徳報怨 'with virtue to repay resentment': 以 'by means of' comes first, then the verb 報 bào 'to repay, to answer' and its object 怨 'resentment, a grudge' — the wrong someone has done one. Zhu Xi: this was a saying people quoted, now found in the book of Laozi (或人所稱今見老子書; Daodejing 63 has 報怨以德); here 徳 means a kindness done, a favour (徳謂恩惠也), and the freer line says 'kindness' for it. 何如 'how is it?' (1.15)."),
 dict(w="子/the Master | 曰：「/said | ^何/what | 以/with | 報=bào/(would one) repay | 徳？」/virtue",
   l="The Master said: “Then with what does one repay virtue?”",
   i="The Master said: “Then what would you answer kindness with?”",

@@ -151,7 +151,7 @@ U = [
 ((89,"atra."),
 "on the sea a black night lies.",
 "black night broods over the sea.",
-"'incubat' — 'lies upon, broods over' — is from the same verb as 'incubuere' in line 84: the winds fall on the sea, and now night settles on it. 'ponto' is dative with the compound verb. 'atra' agrees with 'nox' and is held to the end of the line."),
+"'incubat' — 'lies upon, broods over' — is from 'incubo', a close relative of 'incumbo', the verb of 'incubuere' in line 84: the winds fall on the sea, and now night settles on it. 'ponto' is dative with the compound verb. 'atra' agrees with 'nox' and is held to the end of the line."),
 ((91,"mortem."),
 "The poles have thundered, and with frequent fires flashes the upper air,\nand present to the men everything holds out death.",
 "The vault of heaven thunders, the sky flickers with fire upon fire, and everything the men see threatens them with death close at hand.",

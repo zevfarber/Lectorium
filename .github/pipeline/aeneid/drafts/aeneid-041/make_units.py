@@ -185,11 +185,11 @@ while advice you seek and at our threshold hang.""",
  """Thus at last the groves of Styx and the realms impassable to the living
 you will behold.”""",
  """Only so will you at last look upon the groves of the Styx and the realms closed to the living.”""",
- """The print has 'aspicies. ”Dixit', a misprint for 'aspicies.” Dixit', corrected here. The mark closing the Sibyl's speech is set after a space and joined to the next word, so t keeps the print and the mark stands at the head of the next unit, while l and i close the speech after 'aspicies.'. 'Sic demum' is 'only so, and then', 'lucos Stygis' are 'the groves of Styx' ('Stygis' is the genitive of 'Styx'), and 'invia vivis' is 'impassable to the living', a dative. 'Aspicies' is a future."""),
+ """The print has 'aspicies. ”Dixit', a misprint for 'aspicies.” Dixit', corrected here. The mark closing the Sibyl's speech is set after a space and joined to the next word, so the text here keeps the print and the mark stands at the head of the next unit, while the translations close the speech after 'aspicies.'. 'Sic demum' is 'only so, and then', 'lucos Stygis' are 'the groves of Styx' ('Stygis' is the genitive of 'Styx'), and 'invia vivis' is 'impassable to the living', a dative. 'Aspicies' is a future."""),
 (155, 'ore.',
  """She spoke, and with her mouth pressed shut fell dumb.""",
  """So she spoke, and with her lips pressed shut fell mute.""",
- """The print has 'aspicies. ”Dixit', a misprint for 'aspicies.” Dixit', corrected here; the mark at the head of t belongs to the speech just ended, so l and i carry none. 'Dixit' is 'she has spoken', the formula that closes a speech. 'Pressoque… ore' is an ablative absolute, 'her mouth pressed (shut)'; 'obmutuit' is an inchoative perfect, 'became dumb'."""),
+ """The print has 'aspicies. ”Dixit', a misprint for 'aspicies.” Dixit', corrected here; the mark at the head of the text belongs to the speech just ended, so the translations carry none. 'Dixit' is 'she has spoken', the formula that closes a speech. 'Pressoque… ore' is an ablative absolute, 'her mouth pressed (shut)'; 'obmutuit' is an inchoative perfect, 'became dumb'."""),
 (158, 'secum.',
  """Aeneas, with sad countenance, fixed as to his eyes,
 goes forward, leaving the cave, and blind

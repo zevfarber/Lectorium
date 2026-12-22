@@ -149,10 +149,7 @@ UNITS = [
 (97, 101, True,
  "gave · me · land · to · land",
  "Foreign land passed me on to foreign land.",
- "rdi·n wi ḫꜣst n ḫꜣst 'land gave me to land': rdi·n (r, the giving arm, n) with the object wi before the noun subject "
- "ḫꜣst. ḫꜣst 'foreign land, hill-country' is the hill sign N25 (here as a word-sign) with t; the second time with strokes. "
- "n 'to'. Maspero reads the hill sign as sait, samît 'la montagne, les pays étrangers', not ḫꜣst; the sense is the "
- "same, and the reading ḫꜣst follows the published part. Sinuhe wanders from one foreign country to the next."),
+ "rdi·n wi ḫꜣst n ḫꜣst 'land gave me to land': rdi·n (r, the giving arm, n) with the object wi before the noun subject ḫꜣst. ḫꜣst 'foreign land, hill-country' is the hill sign N25 (here as a word-sign) with t; the second time with strokes. n 'to'. Maspero reads the hill sign as sait, samît 'la montagne, les pays étrangers', not ḫꜣst; the sense is the same, and the reading ḫꜣst follows the earlier part. Sinuhe wanders from one foreign country to the next."),
 (102, 107, False,
  "set-out · I · from (?) · Sunu (?) · went (?) · I · to · Qedem",
  "I set out from Sunu (?) and went on (?) to Qedem.",
@@ -169,14 +166,7 @@ UNITS = [
 (112, 119, False,
  "brought · me · Amunenshi · a-ruler · he-is · of · Tjenu (?) · upper",
  "Amunenshi fetched me; he was a ruler of Upper Tjenu (?).",
- "in·n wi 'brought me' is the vase W25 (in) with n, and n again for the sḏm·n·f, with the object wi before the noun "
- "subject. The name is ꜥ, m, the water sign (three ripples, mw) with two strokes, n, n, š, i, the throw-stick and a man: "
- "read ꜥmw-nnši, said Amunenshi (Maspero Ammouîanashi, 'the chief of Upper Tonou'). The house list of names gives it as "
- "Imw-nnši; the signs begin with the arm ꜥ, so the reading follows them. ḥqꜣ pw 'he was a ruler' is the crook S38 with q, "
- "ꜣ and a man, and pw (p, w): A pw, 'he is A', a sentence without a verb. n ṯnw ḥryt 'of Upper Tjenu': the land is "
- "written ṯ, n, the pot nw, w, throw-stick, bird and hill, which is Maspero's Tonou ('le Tonou supérieur'). No r is "
- "printed, so the reading is ṯnw (?); whether this is the land elsewhere called Retenu (Rṯnw) is left open. ḥryt "
- "'upper' is ḥr with r, t and the sky, the nisba of ḥr 'on, over'."),
+ "in·n wi 'brought me' is the vase W25 (in) with n, and n again for the sḏm·n·f, with the object wi before the noun subject. The name is ꜥ, m, the water sign (three ripples, mw) with two strokes, n, n, š, i, the throw-stick and a man: read ꜥmw-nnši, said Amunenshi (Maspero Ammouîanashi, 'the chief of Upper Tonou'). It is given in these notes as Imw-nnši; the signs begin with the arm ꜥ, so the reading follows them. ḥqꜣ pw 'he was a ruler' is the crook S38 with q, ꜣ and a man, and pw (p, w): A pw, 'he is A', a sentence without a verb. n ṯnw ḥryt 'of Upper Tjenu': the land is written ṯ, n, the pot nw, w, throw-stick, bird and hill, which is Maspero's Tonou ('le Tonou supérieur'). No r is printed, so the reading is ṯnw (?); whether this is the land elsewhere called Retenu (Rṯnw) is left open. ḥryt 'upper' is ḥr with r, t and the sky, the nisba of ḥr 'on, over'."),
 (120, 128, False,
  "said · he · to-me · well · you · with-me · will-hear · you · the-speech · of · Egypt",
  "He said to me, 'You will be well with me; you will hear the speech of Egypt.'",

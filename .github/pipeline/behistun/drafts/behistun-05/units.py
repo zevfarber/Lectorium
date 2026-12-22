@@ -38,7 +38,7 @@ LEX.update({
  'hyašâm': [('hya', 'who (relative)'), ('-šām', 'of them (enclitic genitive plural)')],
  'mathišta': [('maθišta-', 'greatest; the chief, the leader')],
  'utâšim': [('utā', 'and'), ('-šim', 'him (enclitic accusative)')],
- 'avâjana': [('avājana', 'killed (ava + jan- “strike, kill”, imperfect)')],
+ 'avâjana': [('avājana', 'they killed (ava + jan- “strike, kill”, 3rd person plural imperfect; the final n is not written)')],
 })
 def W(s):
     return [(w, LEX[w]) for w in s.split()]
@@ -80,8 +80,7 @@ UNITS = [
   'l': 'He rose-up in-Elam; to-the-people thus he-said: “I Imani am, in-Elam king.”',
   'i': 'He rose up in Elam and said to the people: “I am Imani, king in Elam.”',
   'n': ('A Persian claiming the Elamite throne takes an Elamite royal name: Imani is Elamite Ummanniš, and the Elamite '
-        'version of the inscription calls him that. Darius uses aθaha “said”, not adurujiya “lied”, as he did for '
-        'Açina.')},
+        'version of the inscription calls him that. As with Açina in §16, Darius uses aθaha “said”, not adurujiya “lied”, the word he used for Nidintu-Bel.')},
  {'ln': 23, 'p': True, 'words': W(TDK + 'adakaiy adam ašnaiy âham abiy Uvajam'),
   'l': 'Declares Darius the-king: at-that-time I near was to Elam.',
   'i': 'Darius the king declares: At that time I was close to Elam.',
@@ -91,6 +90,5 @@ UNITS = [
   'l': 'Afterwards of-me were-afraid the-Elamites; that Martiya they-seized, who-of-them chief was, and-him they-killed.',
   'i': 'Then the Elamites grew afraid of me. They seized Martiya, who was their leader, and killed him.',
   'n': ('hacāma atarsa, “feared from me”: Old Persian fears “from” someone. hyašām is hya “who” + -šām “of them”: '
-        '“who was the chief of them”. maθišta- “greatest” is the word for a leader or commander. The verbs are singular '
-        'with the plural Ūvjiyā, as in §16. The second Elamite revolt ends without a battle.')},
+        '“who was the chief of them”. maθišta- “greatest” is the word for a leader or commander. The verbs are 3rd person plural. The final -n of the ending is not written, so atarsa(n) and agarbāya(n) look like singulars, as in §16; but avājana(n) “they killed” differs in writing from avāja “he killed”. The second Elamite revolt ends without a battle.')},
 ]

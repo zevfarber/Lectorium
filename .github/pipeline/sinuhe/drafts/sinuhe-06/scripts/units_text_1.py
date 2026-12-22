@@ -14,29 +14,11 @@ UNITS = [
 (0, 6, True,
  "my-children · my-cattle · all · my-fruit · my-trees · all · sweet",
  "My children, all my cattle, my fruit, all my sweet trees (?).",
- "Maspero p. 20 l. 3: the part begins in the middle of Sinuhe's handing over of his household in Iaa. The last part "
- "ended with 'my tribe and all my things were in his hand', his eldest son's; this list has no verb and is read as "
- "going on with it, the rest of what passed into the son's hand (?). ẖrdw·i 'my children' is the animal belly F32 "
- "(ẖ, approx), r, the long hand D46 (d), w, a child (approx A17), a man and a woman over strokes, and ·i (p. 20 l. 4 "
- "begins with the child), as in sinuhe-03. Maspero's n. 2 says that PB (l. 241) writes the word otherwise, with a "
- "scribe's correction: a variant only. mnmnt·i nbt 'all my cattle': the gaming-board Y5 (mn) with n twice, t, the "
- "ox and strokes (house rendering 'cattle'); nbt 'all' (the basket with t) agrees with the feminine noun. dqrw·i 'my "
- "fruit' is the long hand d, the wedge N29 (q), r, a bent stick (approx T14) and a grain with strokes, as in sinuhe-03, "
- "Maspero 'légumes et fruits qui poussent sur des arbrisseaux'. ḫt·i 'my trees' is the branch M3 (ḫt, approx) with t, "
- "a stroke and ·i (the small seated man is printed over the next sign). nb bnr 'all … sweet': nb is the basket alone; "
- "bnr is b, n, r, a reed and the fruit sign M30 (approx), the adjective 'sweet', Maspero 'doux (des arbres fruitiers, "
- "de préférence des dattiers)'. The reed is not read. ḫt bnr 'sweet tree' is a fruit tree, the date-palm in "
- "Maspero's view, and nb stands between noun and adjective as the print has it."),
+ "Maspero p. 20 l. 3: the part begins in the middle of Sinuhe's handing over of his household in Iaa. The last part ended with 'my tribe and all my things were in his hand', his eldest son's; this list has no verb and is read as going on with it, the rest of what passed into the son's hand (?). ẖrdw·i 'my children' is the animal belly F32 (ẖ, approx), r, the long hand D46 (d), w, a child (approx A17), a man and a woman over strokes, and ·i (p. 20 l. 4 begins with the child), as in part 3. Maspero's n. 2 says that PB (l. 241) writes the word otherwise, with a scribe's correction: a variant only. mnmnt·i nbt 'all my cattle': the gaming-board Y5 (mn) with n twice, t, the ox and strokes (elsewhere 'cattle'); nbt 'all' (the basket with t) agrees with the feminine noun. dqrw·i 'my fruit' is the long hand d, the wedge N29 (q), r, a bent stick (approx T14) and a grain with strokes, as in part 3, Maspero 'légumes et fruits qui poussent sur des arbrisseaux'. ḫt·i 'my trees' is the branch M3 (ḫt, approx) with t, a stroke and ·i (the small seated man is printed over the next sign). nb bnr 'all … sweet': nb is the basket alone; bnr is b, n, r, a reed and the fruit sign M30 (approx), the adjective 'sweet', Maspero 'doux (des arbres fruitiers, de préférence des dattiers)'. The reed is not read. ḫt bnr 'sweet tree' is a fruit tree, the date-palm in Maspero's view, and nb stands between noun and adjective as the print has it."),
 (7, 13, True,
  "coming · it-is · what-did · the-servant · here · in · going-south",
  "Then the servant here came south (lit. coming is what the servant here did, in going south).",
- "Maspero p. 20 l. 4. iwt pw irt·n bꜣk im 'coming is what the servant here did': a sentence with pw, an infinitive "
- "first and the relative form of iri 'do' after pw, the usual way of telling the next step of a journey ('he came'). "
- "iwt is the walking legs (iw) with w and t (the t is printed high); pw is p with w; irt·n (p. 20 l. 5) is the eye ir "
- "with t and n, the relative form with its feminine t, 'what … did'. bꜣk im 'the servant here' (the jabiru G29, bꜣ, "
- "approx, with k and the seated man; the reed and the owl) is Sinuhe speaking of himself, as in his letter. m ḫntyt "
- "'in going south' is the rack of jars W17 (ḫnt, approx) with n and t, two reeds, t and the boat: the infinitive of "
- "ḫnti 'go upstream, south', written as in sinuhe-01. From Syria the road runs south-west to the border of Egypt."),
+ "Maspero p. 20 l. 4. iwt pw irt·n bꜣk im 'coming is what the servant here did': a sentence with pw, an infinitive first and the relative form of iri 'do' after pw, the usual way of telling the next step of a journey ('he came'). iwt is the walking legs (iw) with w and t (the t is printed high); pw is p with w; irt·n (p. 20 l. 5) is the eye ir with t and n, the relative form with its feminine t, 'what … did'. bꜣk im 'the servant here' (the jabiru G29, bꜣ, approx, with k and the seated man; the reed and the owl) is Sinuhe speaking of himself, as in his letter. m ḫntyt 'in going south' is the rack of jars W17 (ḫnt, approx) with n and t, two reeds, t and the boat: the infinitive of ḫnti 'go upstream, south', written as in part 1. From Syria the road runs south-west to the border of Egypt."),
 (14, 16, False,
  "halted-I · at · the-Ways-of-Horus",
  "I halted at the Ways of Horus.",
@@ -130,16 +112,7 @@ UNITS = [
 (65, 68, False,
  "took-I · the-road · carried · me · the-wind",
  "I set out (lit. took the road), and the wind carried me,",
- "šsp·n·i is the sign O42 (šsp, approx, printed lightly) with p, an arm as classifier, n and ·i: 'I took', with wꜣt "
- "'the road' as object (the rope V4, wꜣ, with ꜣ, t and the road sign). fꜣ·n wi nfw 'the wind carried me' (p. 20 l. 11): "
- "f, ꜣ, the kneeling man with a load (A9, approx, the word-sign of fꜣi 'lift, carry'), the arm as classifier and n; "
- "then w with a seated man, the dependent pronoun wi 'me'; then nfw 'wind', the sail P5 (approx) with w (house "
- "rendering nfw). The pronoun object stands before the noun subject, as Egyptian order requires. The packet's "
- "one group is split here into the verb fꜣ·n and the pronoun wi. Maspero reads "
- "'fâou-nou-î nifouou, les vents m'emportèrent'. His n. 7 says that PB (ll. 246–247) abbreviates the whole passage: "
- "šsp is written without wꜣt, which he supplies (so all four signs of wꜣt are marked as restored), and fꜣ·n wi is "
- "written with the kneeling man and the seated man only, without f, ꜣ and w, which he supplies and are marked as "
- "restored."),
+ "šsp·n·i is the sign O42 (šsp, approx, printed lightly) with p, an arm as classifier, n and ·i: 'I took', with wꜣt 'the road' as object (the rope V4, wꜣ, with ꜣ, t and the road sign). fꜣ·n wi nfw 'the wind carried me' (p. 20 l. 11): f, ꜣ, the kneeling man with a load (A9, approx, the word-sign of fꜣi 'lift, carry'), the arm as classifier and n; then w with a seated man, the dependent pronoun wi 'me'; then nfw 'wind', the sail P5 (approx) with w. The pronoun object stands before the noun subject, as Egyptian order requires. The transcription's one group is split here into the verb fꜣ·n and the pronoun wi. Maspero reads 'fâou-nou-î nifouou, les vents m'emportèrent'. His n. 7 says that PB (ll. 246–247) abbreviates the whole passage: šsp is written without wꜣt, which he supplies (so all four signs of wꜣt are marked as restored), and fꜣ·n wi is written with the kneeling man and the seated man only, without f, ꜣ and w, which he supplies and are marked as restored."),
 (69, 77, False,
  "mixing (?) · brewing (?) · at-the-head · of-my-side · until · my-reaching · the-town · of · Itj-tawy",
  "with mixing and brewing (?) going on beside me, until I reached the town of Itj-tawy.",
@@ -176,17 +149,7 @@ UNITS = [
 (85, 96, False,
  "men · four · as · coming · men · four · as · going · in-the-act-of · leading-me · to · the-palace",
  "four men to come for me and four men to go with me (?), leading me to the palace.",
- "s fdw 'four men': s 'man' is the bolt s with a seated man and a stroke; fdw 'four' is four strokes, printed two over "
- "two (Glossaire fadouou 'quatre'). The number is said by its Egyptian word, fedu, never as a figure. m iwt 'as coming' "
- "(the owl, then the legs with w and t, the infinitive; p. 21 l. 1 begins with it). The pair is printed twice: s fdw "
- "m iwt, s fdw m šmt, 'four men in coming, four men in going'. šmt is the sign N40 (šm, approx, as šmt in sinuhe-03) "
- "with m, t and the legs. It is read as four men who came to fetch him and four who went with him (?). Maspero's n. 1 "
- "on p. 21: PB l. 248 ends with a stroke after the owl, and l. 249 has nfr 'good' at the head of the column, the mark "
- "of a reviser who saw that nothing was missing. ḥr stꜣ·i r ꜥḥ 'leading me to the palace': ḥr with the infinitive "
- "stꜣ 'draw, lead along' (the bolt s, t, a small sign coded F51 (approx), ꜣ, the sign V2 (stꜣ, approx), the legs) and "
- "·i as its object; Maspero 'aller ou tirer à la cordelle, passer, conduire'. His n. 2 says that PB (l. 249) lacks s, "
- "t, the F51 sign and ꜣ, which he supplies, so those four signs are marked as restored. ꜥḥ 'palace' is the arm, the "
- "crenellated building O11 (ꜥḥ, approx) and a small house, as in the earlier parts."),
+ "s fdw 'four men': s 'man' is the bolt s with a seated man and a stroke; fdw 'four' is four strokes, printed two over two (Glossaire fadouou 'quatre'). The number is said by its Egyptian word, fedu, never as a figure. m iwt 'as coming' (the owl, then the legs with w and t, the infinitive; p. 21 l. 1 begins with it). The pair is printed twice: s fdw m iwt, s fdw m šmt, 'four men in coming, four men in going'. šmt is the sign N40 (šm, approx, as šmt in part 3) with m, t and the legs. It is read as four men who came to fetch him and four who went with him (?). Maspero's n. 1 on p. 21: PB l. 248 ends with a stroke after the owl, and l. 249 has nfr 'good' at the head of the column, the mark of a reviser who saw that nothing was missing. ḥr stꜣ·i r ꜥḥ 'leading me to the palace': ḥr with the infinitive stꜣ 'draw, lead along' (the bolt s, t, a small sign coded F51 (approx), ꜣ, the sign V2 (stꜣ, approx), the legs) and ·i as its object; Maspero 'aller ou tirer à la cordelle, passer, conduire'. His n. 2 says that PB (l. 249) lacks s, t, the F51 sign and ꜣ, which he supplies, so those four signs are marked as restored. ꜥḥ 'palace' is the arm, the crenellated building O11 (ꜥḥ, approx) and a small house, as in the earlier parts."),
 (97, 100, False,
  "touched-with-my-forehead-I · the-ground · between · the-statues (?)",
  "I touched the ground with my forehead between the statues (?).",
@@ -240,16 +203,7 @@ UNITS = [
 (126, 134, False,
  "was-I · then · stretched-out-I · on · my-belly · knew-not · myself · in · his-presence",
  "There I was, stretched out on my belly; I did not know myself (?) in his presence.",
- "wn·kwi rf dwn·kwi: wn is the hare E34 (wn) with n, then k and the seated man, the stative ending ·kwi 'I' (its w "
- "not written): 'I was'. rf (r, f) is the enclitic particle 'then, now'. dwn·kwi (p. 21 l. 5) is the long hand d, the "
- "hare wn with n, the legs and k, w with the seated man: the stative of dwn 'stretch out', 'I was stretched out', "
- "Maspero 'ouânou-koui-raf dounou-koui, je m'étendis'. ḥr ẖt·i 'on my belly' (the belly F32 with t and ·i), as in "
- "the last part, where he lay so before the decree. ḫm·n wi: ḫm is the ring ḫ (approx), the owl m and the arms of "
- "negation D35 (the classifier of 'not knowing'), with n; wi is w with the seated man. ḫm 'not know', Maspero "
- "'khoumou, ignorer', and his Glossaire takes wi as the object, 'moi'. It is read as the sḏm·n·f with its suffix ·i "
- "not written, 'I did not know myself', I was beside myself (?). m bꜣḥ·f 'in his presence': bꜣḥ is b, the jabiru "
- "G29 (bꜣ) with ꜣ, ḥ, the knobbed bar D52 (approx, the phallus, the classifier the word shares with bꜣḥwt) over a "
- "low roll, and ·f; Maspero 'me-bahou-f, devant lui'. The house keeps bꜣḥ 'presence' apart from bꜣḥwt 'virility'."),
+ "wn·kwi rf dwn·kwi: wn is the hare E34 (wn) with n, then k and the seated man, the stative ending ·kwi 'I' (its w not written): 'I was'. rf (r, f) is the enclitic particle 'then, now'. dwn·kwi (p. 21 l. 5) is the long hand d, the hare wn with n, the legs and k, w with the seated man: the stative of dwn 'stretch out', 'I was stretched out', Maspero 'ouânou-koui-raf dounou-koui, je m'étendis'. ḥr ẖt·i 'on my belly' (the belly F32 with t and ·i), as in the last part, where he lay so before the decree. ḫm·n wi: ḫm is the ring ḫ (approx), the owl m and the arms of negation D35 (the classifier of 'not knowing'), with n; wi is w with the seated man. ḫm 'not know', Maspero 'khoumou, ignorer', and his Glossaire takes wi as the object, 'moi'. It is read as the sḏm·n·f with its suffix ·i not written, 'I did not know myself', I was beside myself (?). m bꜣḥ·f 'in his presence': bꜣḥ is b, the jabiru G29 (bꜣ) with ꜣ, ḥ, the knobbed bar D52 (approx, the phallus, the classifier the word shares with bꜣḥwt) over a low roll, and ·f; Maspero 'me-bahou-f, devant lui'. The translation keeps bꜣḥ 'presence' apart from bꜣḥwt 'virility'."),
 (135, 139, False,
  "god · this · in-the-act-of · addressing-me · breathing (?)",
  "This god was speaking to me, breathing hard (?),",
@@ -285,42 +239,19 @@ UNITS = [
 (150, 157, False,
  "my-heart · not · it (?) · in · my-body · that-I-might-know · life · from · death",
  "my heart was not in my body, that I might know life from death.",
- "ḥꜣty·i 'my heart' is the forepart of a lion F4 (ḥꜣty, approx) with t, two slanting strokes y, the heart and ·i, as "
- "in sinuhe-02. n tf m ẖt·i (p. 21 l. 8): the arms of negation D35 with n, then t and f, then m and ẖt·i 'my body' "
- "(the belly F32 with t and ·i). The packet prints D35 N35 X1 I9 as one group; it is split here into the negation n "
- "(D35 N35, read n pending the owner's ruling) and tf. The same words stand in sinuhe-02 (p. 7 l. 2), where Maspero "
- "takes tf as a slip for a pronoun, 'it was not in my body', and that sense is kept (?); his Glossaire here reads "
- "anouitou-f. rḫ·i ꜥnḫ r mwt 'that I might know life from death': rḫ (r, the ring ḫ, a low roll) with ·i, the sḏm·f "
- "after the clause before; ꜥnḫ 'life' (the ankh with n and ḫ); r 'from', of separation; mwt 'death' (the owl, t and "
- "a crouching man with a stick, approx A24). With his heart gone from him, he could not tell whether he was alive "
- "or dead."),
+ "ḥꜣty·i 'my heart' is the forepart of a lion F4 (ḥꜣty, approx) with t, two slanting strokes y, the heart and ·i, as in part 2. n tf m ẖt·i (p. 21 l. 8): the arms of negation D35 with n, then t and f, then m and ẖt·i 'my body' (the belly F32 with t and ·i). The transcription prints D35 N35 X1 I9 as one group; it is split here into the negation n (D35 N35, read n pending the owner's ruling) and tf. The same words stand in part 2 (p. 7 l. 2), where Maspero takes tf as a slip for a pronoun, 'it was not in my body', and that sense is kept (?); his Glossaire here reads anouitou-f. rḫ·i ꜥnḫ r mwt 'that I might know life from death': rḫ (r, the ring ḫ, a low roll) with ·i, the sḏm·f after the clause before; ꜥnḫ 'life' (the ankh with n and ḫ); r 'from', of separation; mwt 'death' (the owl, t and a crouching man with a stick, approx A24). With his heart gone from him, he could not tell whether he was alive or dead."),
 (158, 165, False,
  "then-said · His-Majesty · to · one · of · these · companions",
  "Then His Majesty said to one of these companions:",
- "ḏd·in 'then said' is the cobra ḏ and the long hand d, with the reed and n: the sḏm·in·f, here with a noun subject, "
- "ḥm·f. The packet prints ḏd and in as two groups; they are joined here as one verb form, as ḏd·in·f in sinuhe-03. "
- "Maspero takes in as the particle that brings in the subject ('zadou ane-ḥonou-f'). n wꜥ m nn n smrw 'to one of these "
- "companions': n 'to' (printed under the ·f); wꜥ 'one' (the harpoon, approx T21, a stroke and ꜥ); m 'of, from among'. "
- "nn n is two rush stems with curled tops (M22, approx, n each) over n: the demonstrative nn 'these', which takes the "
- "genitive n before its noun. The three signs are stacked as one group, so they are kept as one word. smrw "
- "'companions' (p. 21 l. 9) is spelled as on p. 21 l. 2."),
+ "ḏd·in 'then said' is the cobra ḏ and the long hand d, with the reed and n: the sḏm·in·f, here with a noun subject, ḥm·f. The transcription prints ḏd and in as two groups; they are joined here as one verb form, as ḏd·in·f in part 3. Maspero takes in as the particle that brings in the subject ('zadou ane-ḥonou-f'). n wꜥ m nn n smrw 'to one of these companions': n 'to' (printed under the ·f); wꜥ 'one' (the harpoon, approx T21, a stroke and ꜥ); m 'of, from among'. nn n is two rush stems with curled tops (M22, approx, n each) over n: the demonstrative nn 'these', which takes the genitive n before its noun. The three signs are stacked as one group, so they are kept as one word. smrw 'companions' (p. 21 l. 9) is spelled as on p. 21 l. 2."),
 (166, 170, True,
  "raise · him · let · speak-he · to-me",
  "'Raise him up; let him speak to me.'",
- "ṯs sw 'raise him': the looped cord V13 (ṯ, approx), the bolt s (tr z by house rule), a Y-shaped fork on a thin "
- "stem with a foot (the ṯs sign, printed as approx F13) and the arm: the imperative of ṯs 'raise, lift up', Maspero "
- "'lever, soulever, relever'. sw 'him' is the sedge with w, the dependent pronoun as object. imi mdw·f n·i 'let him "
- "speak to me': imi is the reed, the owl, a small bird (w) and the arm (as in sinuhe-03), the imperative of rdi used "
- "before a sḏm·f, 'let …'; Maspero 'ammâ, donne que, fais que'. mdw·f is the staff S43 (md, approx) with d, w, the "
- "man with hand to mouth and ·f, the sḏm·f after imi. n·i 'to me' (n with the seated man)."),
+ "ṯs sw 'raise him': the looped cord V13 (ṯ, approx), the bolt s (tr z throughout), a Y-shaped fork on a thin stem with a foot (the ṯs sign, printed as approx F13) and the arm: the imperative of ṯs 'raise, lift up', Maspero 'lever, soulever, relever'. sw 'him' is the sedge with w, the dependent pronoun as object. imi mdw·f n·i 'let him speak to me': imi is the reed, the owl, a small bird (w) and the arm (as in part 3), the imperative of rdi used before a sḏm·f, 'let …'; Maspero 'ammâ, donne que, fais que'. mdw·f is the staff S43 (md, approx) with d, w, the man with hand to mouth and ·f, the sḏm·f after imi. n·i 'to me' (n with the seated man)."),
 (171, 176, True,
  "then-said · His-Majesty · look · you · have-come",
  "Then His Majesty said: 'Look, you have come,",
- "ḏd·in ḥm·f 'then His Majesty said' as on p. 21 l. 8, the two groups ḏd and in joined again (p. 21 l. 10 begins "
- "with ḥm·f). The king now speaks to Sinuhe. mk tw iw·ti 'look, you have come': mk is the owl, the arm and k (the "
- "arm written, not read, as in sinuhe-03 to -05); tw 'you' (t, w) is the dependent pronoun, the subject after mk; "
- "iw·ti is the walking legs with w and t, the stative of iwi with the ending ·ti of the second person, written t. "
- "Maspero's Glossaire reads 'maâ-kou-tou', and éouît 'venir (forme féminine)', which is the same t."),
+ "ḏd·in ḥm·f 'then His Majesty said' as on p. 21 l. 8, the two groups ḏd and in joined again (p. 21 l. 10 begins with ḥm·f). The king now speaks to Sinuhe. mk tw iw·ti 'look, you have come': mk is the owl, the arm and k (the arm written, not read, as in part 3 to -05); tw 'you' (t, w) is the dependent pronoun, the subject after mk; iw·ti is the walking legs with w and t, the stative of iwi with the ending ·ti of the second person, written t. Maspero's Glossaire reads 'maâ-kou-tou', and éouît 'venir (forme féminine)', which is the same t."),
 (177, 183, False,
  "having-struck-you · the-foreign-lands · having-made-you · flight · has-fallen · on-you · old-age",
  "after roaming (lit. striking) the foreign lands and making your flight. Old age has fallen upon you;",

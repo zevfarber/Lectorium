@@ -70,7 +70,7 @@ E = [
  (33, 'n', "the '-is' accusative plural, 'keen'.", "the '-is' accusative plural, 'keen', scanned ā-crīs, both long."),
  # 827 misprint notes in the house form of aeneid-041/042 (the print's reading quoted with its mark)
  (45, 'n', "The last words of Camilla's speech, 'Iamque vale', 'and now farewell', the ordinary leave-taking of Romans at a grave as well as in life. The speech closes here, though the print sets its closing mark after a space, joined to the next word (see the next unit); l and i close the speech after 'vale.'. No elisions.",
-           "The print has 'vale. ”Simul', a misprint for 'vale.” Simul', corrected here. The mark closing Camilla's speech is set after a space and joined to the next word, so t keeps the print and the mark stands at the head of the next unit, while l and i close the speech after 'vale.'. 'Iamque vale', 'and now farewell', is the ordinary Roman leave-taking, in life and at a funeral (Aeneas to the dead Pallas, 'aeternumque vale', XI.98). No elisions."),
+           "The print has 'vale. ”Simul', a misprint for 'vale.” Simul', corrected here. The mark closing Camilla's speech is set after a space and joined to the next word, so the text here keeps the print and the mark stands at the head of the next unit, while the translations close the speech after 'vale.'. 'Iamque vale', 'and now farewell', is the ordinary Roman leave-taking, in life and at a funeral (Aeneas to the dead Pallas, 'aeternumque vale', XI.98). No elisions."),
  (46, 'n', "The print has 'vale. Simul' with the closing double mark joined to 'Simul', a misprint for the mark set straight after 'vale.', corrected here;",
            "The print has 'vale. ”Simul', a misprint for 'vale.” Simul', corrected here;"),
 

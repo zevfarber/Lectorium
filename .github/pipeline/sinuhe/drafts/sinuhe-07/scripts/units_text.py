@@ -31,14 +31,7 @@ UNITS = [
 (10, 14, False,
  "went-we · afterwards · to · the-Double-Gate · Great",
  "Afterwards we went to the Great Double Gate.",
- "šm·n is the hatched pool on walking legs (šm), the owl m, n and strokes. The n with strokes is the suffix ·n "
- "'we', the king's children and Sinuhe. With one n the form is read as a sḏm·f, 'we went' (?); a sḏm·n·f would "
- "need a second n, so the scribe may have written the n once for both (?). Maspero 'shamou, -anou, nous'. m-ḫt "
- "is the owl with the branch M3 (ḫt), the ring ḫ (approx), t and the walking legs: the compound preposition "
- "'after', used here without a noun, as an adverb, 'afterwards'. r rwty wrty 'to the Great Double Gate' (the "
- "house rendering): rwty is r, w, t, two strokes and the sky sign (approx N1) as classifier, the dual of rwt "
- "'gate'; wrty is the swallow wr with r, t and the same signs, the adjective 'great' in the feminine dual, agreeing "
- "with it. The gate of the palace through which Sinuhe came in is the one he now leaves by."),
+ "šm·n is the hatched pool on walking legs (šm), the owl m, n and strokes. The n with strokes is the suffix ·n 'we', the king's children and Sinuhe. With one n the form is read as a sḏm·f, 'we went' (?); a sḏm·n·f would need a second n, so the scribe may have written the n once for both (?). Maspero 'shamou, -anou, nous'. m-ḫt is the owl with the branch M3 (ḫt), the ring ḫ (approx), t and the walking legs: the compound preposition 'after', used here without a noun, as an adverb, 'afterwards'. r rwty wrty 'to the Great Double Gate': rwty is r, w, t, two strokes and the sky sign (approx N1) as classifier, the dual of rwt 'gate'; wrty is the swallow wr with r, t and the same signs, the adjective 'great' in the feminine dual, agreeing with it. The gate of the palace through which Sinuhe came in is the one he now leaves by."),
 (15, 20, True,
  "was-put-I · in · the-house · of-a-king's-son · costly-things · in-it",
  "I was lodged in the house of a king's son, with costly things in it,",
@@ -124,17 +117,7 @@ UNITS = [
 (54, 61, False,
  "(statement) · gave-I · the-grime · to · the-desert · the-clothes · to-the-travellers · of-the-sand",
  "I gave back the grime to the desert, and the clothes to the sand-travellers.",
- "iw is the reed and the quail chick: the particle that opens a statement. rdi·i is r, the forearm (D37 by sense) and "
- "the seated man: Maspero's footnote 4 says that PB (l. 291) writes iw rdi without the pronoun, so the seated man is "
- "his and is marked as restored. iw with a sḏm·f is read here of what happened (?). sbwt is the bolt on walking "
- "legs (O35, sb), b, t, the legs, a small bird with a long forked tail (approx G37, the bad bird) and strokes: "
- "'dirt, grime', Maspero sibouîtou 'crasse, saleté' (?). n ḫꜣst 'to the desert': n 'to', and ḫꜣst, the hill-land "
- "N25 (approx) with t and a stroke, the house rendering 'foreign land', here the desert from which Sinuhe has come. "
- "ḥbsw 'the clothes' is the wick ḥ, b, the bolt s, w, the cloth and strokes. nmiw-šꜥ 'the sand-travellers' (as in "
- "the earlier parts) is two printed groups: n, a small dark knife (approx T34, nm), the owl m, the reed i, w, a "
- "forearm with a bent stick (approx D40), a man and strokes; then (p. 24 l. 8) the pool š (printed dark), the arm ꜥ, "
- "grains and strokes, šꜥ 'sand'. The dative n 'to' is not written apart: the n before nm, a complement, may stand "
- "for it as well (?). The second clause has no verb of its own; rdi·i governs both."),
+ "iw is the reed and the quail chick: the particle that opens a statement. rdi·i is r, the forearm (D37 by sense) and the seated man: Maspero's footnote 4 says that PB (l. 291) writes iw rdi without the pronoun, so the seated man is his and is marked as restored. iw with a sḏm·f is read here of what happened (?). sbwt is the bolt on walking legs (O35, sb), b, t, the legs, a small bird with a long forked tail (approx G37, the bad bird) and strokes: 'dirt, grime', Maspero sibouîtou 'crasse, saleté' (?). n ḫꜣst 'to the desert': n 'to', and ḫꜣst, the hill-land N25 (approx) with t and a stroke, the rendering used throughout 'foreign land', here the desert from which Sinuhe has come. ḥbsw 'the clothes' is the wick ḥ, b, the bolt s, w, the cloth and strokes. nmiw-šꜥ 'the sand-travellers' (as in the earlier parts) is two printed groups: n, a small dark knife (approx T34, nm), the owl m, the reed i, w, a forearm with a bent stick (approx D40), a man and strokes; then (p. 24 l. 8) the pool š (printed dark), the arm ꜥ, grains and strokes, šꜥ 'sand'. The dative n 'to' is not written apart: the n before nm, a complement, may stand for it as well (?). The second clause has no verb of its own; rdi·i governs both."),
 (62, 67, False,
  "was-clothed-I · in · fine-linen · was-anointed-I · with · finest-oil",
  "I was dressed in fine linen and anointed with finest oil;",
@@ -146,11 +129,7 @@ UNITS = [
 (68, 70, False,
  "slept-I · on · a-bed",
  "I slept on a bed.",
- "sḏr·kwi is the bolt s, a curved bundle (approx M36, ḏr), r, a bed (approx A55) and ·kwi: sḏr 'lie down, spend the "
- "night, sleep', in the stative. ḥr 'on' (p. 24 l. 9) is the face with a stroke. ḥnkyt 'bed' is the wick ḥ, a small "
- "flowering plant (approx M2, ḥn), n, k, two reeds, t, a low bed (approx A55) and the cloth; Maspero ḥounkaît 'lit, "
- "couche'. The packet notes that the plant is not matched exactly. Sinuhe sleeps in a bed after years on the ground "
- "of the desert."),
+ "sḏr·kwi is the bolt s, a curved bundle (approx M36, ḏr), r, a bed (approx A55) and ·kwi: sḏr 'lie down, spend the night, sleep', in the stative. ḥr 'on' (p. 24 l. 9) is the face with a stroke. ḥnkyt 'bed' is the wick ḥ, a small flowering plant (approx M2, ḥn), n, k, two reeds, t, a low bed (approx A55) and the cloth; Maspero ḥounkaît 'lit, couche'. The plant is not matched exactly. Sinuhe sleeps in a bed after years on the ground of the desert."),
 (71, 80, False,
  "gave-I · the-sand · to · those-who-are-in-it · the-oil · of · wood · to · one-who-anoints · with-it",
  "I gave up the sand to those who live in it, and the tree-oil to him who anoints himself with it.",
@@ -177,14 +156,7 @@ UNITS = [
 (91, 95, False,
  "(statement) · builders (?) · many · at · building-it",
  "Many builders (?) were at work on it,",
- "Maspero p. 24 l. 11. iw opens the statement. brwt is the foot b, a lying lion with a thin bar over its back (coded "
- "E23, rw, approx), t, a small dark disc, a man and strokes. Maspero reads bâatiou 'briquetiers', and his footnote 5 "
- "says that his reading of this group of PB (l. 296) is uncertain. The lion does not give his â, and the word is "
- "read here as the signs are coded, brwt; the sense 'builders, workmen' rests on the verb that follows (?). ꜥšꜣ "
- "'many' is the lizard I1 (ꜥšꜣ) with ꜣ and a dashed stroke. ḥr qd·f 'building it': ḥr with the infinitive, the "
- "progressive; qd is the man building a wall (A35) with a forearm and ·f. The forearm stands where the hand d is "
- "usually written (the packet notes that the type prints a forearm, not the flat hand); it is read as a classifier "
- "here, and the reading qd 'build' is not affected. ·f is the house, the object of the infinitive."),
+ "Maspero p. 24 l. 11. iw opens the statement. brwt is the foot b, a lying lion with a thin bar over its back (coded E23, rw, approx), t, a small dark disc, a man and strokes. Maspero reads bâatiou 'briquetiers', and his footnote 5 says that his reading of this group of PB (l. 296) is uncertain. The lion does not give his â, and the word is read here as the signs are coded, brwt; the sense 'builders, workmen' rests on the verb that follows (?). ꜥšꜣ 'many' is the lizard I1 (ꜥšꜣ) with ꜣ and a dashed stroke. ḥr qd·f 'building it': ḥr with the infinitive, the progressive; qd is the man building a wall (A35) with a forearm and ·f. The forearm stands where the hand d is usually written (the type prints a forearm, not the flat hand); it is read as a classifier here, and the reading qd 'build' is not affected. ·f is the house, the object of the infinitive."),
 (96, 100, False,
  "its-timber · all · was-made-firm · as · new",
  "and all its woodwork was made sound again.",
@@ -198,24 +170,11 @@ UNITS = [
 (101, 110, True,
  "(statement) · were-brought · to-me · meals (?) · from · the-palace · times-three · times-four · in · a-day",
  "Meals (?) were brought to me from the palace three or four times a day,",
- "Maspero p. 24 l. 12. iw opens the statement. in·tw is the jar-stand with legs W25 (in) with n and t: ini 'bring', "
- "the passive sḏm·tw·f with tw written t alone, as dm·tw in the last part, 'were brought'. n·i 'to me'. šꜣbw is the "
- "lotus pool M8 (šꜣ), ꜣ, b, then a bar on a stand with long hanging pendants (coded X4, approx), grains and strokes: "
- "'food, meals' (?), Maspero shâbou 'mets fins, friandises'. The packet notes that the classifier has no exact "
- "match. m ꜥḥ 'from the palace': ꜥḥ is the arm ꜥ, the palace sign O11 (ꜥḥ, approx) and the house. sp ḫmt sp fdw 'three "
- "times, four times': each group is the bolt s, p, the threshing floor O50 (sp) and strokes, three strokes and then "
- "four. The strokes are numbers, said as the Egyptian number words ḫmt 'three' and fdw 'four' (khemet, fedu); the "
- "four strokes are set high over the n that follows. Two numbers side by side give 'three or four times'. n hrw 'in "
- "a day': n 'in, for' and hrw, the courtyard sign O4 (h, printed as a square spiral), r, w and the sun."),
+ "Maspero p. 24 l. 12. iw opens the statement. in·tw is the jar-stand with legs W25 (in) with n and t: ini 'bring', the passive sḏm·tw·f with tw written t alone, as dm·tw in the last part, 'were brought'. n·i 'to me'. šꜣbw is the lotus pool M8 (šꜣ), ꜣ, b, then a bar on a stand with long hanging pendants (coded X4, approx), grains and strokes: 'food, meals' (?), Maspero shâbou 'mets fins, friandises'. The classifier has no exact match. m ꜥḥ 'from the palace': ꜥḥ is the arm ꜥ, the palace sign O11 (ꜥḥ, approx) and the house. sp ḫmt sp fdw 'three times, four times': each group is the bolt s, p, the threshing floor O50 (sp) and strokes, three strokes and then four. The strokes are numbers, said as the Egyptian number words ḫmt 'three' and fdw 'four' (khemet, fedu); the four strokes are set high over the n that follows. Two numbers side by side give 'three or four times'. n hrw 'in a day': n 'in, for' and hrw, the courtyard sign O4 (h, printed as a square spiral), r, w and the sun."),
 (111, 114, False,
  "besides · what-gave · the-king's-children",
  "besides what the king's children gave,",
- "ḥrw-r joins two printed groups: ḥrw is the wick ḥ, the face ḥr, r, w, a small arch (approx V20) and the double "
- "bar with shrubs (approx N31), as in the third part; r is the mouth set after it. Together they are the compound "
- "preposition ḥrw-r 'besides, apart from', so the two groups are made one word here, as in sinuhe-03. ddt (p. 24 l. "
- "13) is two forearms over t: dd, the stem of rdi 'give', in the relative form with t, 'what … gave'. The two "
- "forearms are coded D37 by sense. msw nswt 'the king's children', the subject of the relative form, as at the "
- "opening of the part."),
+ "ḥrw-r joins two printed groups: ḥrw is the wick ḥ, the face ḥr, r, w, a small arch (approx V20) and the double bar with shrubs (approx N31), as in the third part; r is the mouth set after it. Together they are the compound preposition ḥrw-r 'besides, apart from', so the two groups are made one word here, as in part 3. ddt (p. 24 l. 13) is two forearms over t: dd, the stem of rdi 'give', in the relative form with t, 'what … gave'. The two forearms are coded D37 by sense. msw nswt 'the king's children', the subject of the relative form, as at the opening of the part."),
 (115, 119, False,
  "without · a-moment · of · making · a-pause",
  "without a moment's halt.",
@@ -228,17 +187,7 @@ UNITS = [
 (120, 128, True,
  "(statement) · was-built · for-me · a-pyramid · of · stone · in · the-midst · of-the-pyramids",
  "A pyramid of stone was built for me in the midst of the pyramids.",
- "Maspero p. 24 l. 13 – p. 25 l. 1: the tomb. iw opens the statement. ḫꜥs is the ring ḫ (approx), the arm ꜥ, the "
- "folded cloth s, w and a second plain forearm as classifier: the verb 'build', usually spelt ḫws. As in the decree "
- "of the fifth part, the print has ꜥ where the word has w, and Maspero's khâousou keeps it; the w after s is "
- "spelling only. It is taken as the passive sḏm·f, 'was built'. The packet re-divided this group: the second arm, "
- "set over the n of n·i, closes ḫws, as in the Glossaire's own headword. n·i 'for me' is n and the seated man, the "
- "last word of p. 24. mr 'pyramid' (p. 25 l. 1) is the pick U23 (mr, approx), m, r and the pyramid O24 as "
- "classifier, Maspero mirou 'pyramide, mastaba surmonté d'une pyramide'; a second word of the same spelling as mr "
- "'be sick'. m inr 'of stone': m of the material, and inr, the reed, n, r and a stone block (O39). m qꜣb mrw 'in the "
- "midst of the pyramids': qꜣb is the slope q, ꜣ, b, a long loop (approx F46) and a roll (approx Y1), as in the last "
- "parts; mrw is mr with w, the pyramid and strokes, the plural. The decree of the fifth part promised Sinuhe a tomb "
- "among the king's children; here it is built."),
+ "Maspero p. 24 l. 13 – p. 25 l. 1: the tomb. iw opens the statement. ḫꜥs is the ring ḫ (approx), the arm ꜥ, the folded cloth s, w and a second plain forearm as classifier: the verb 'build', usually spelt ḫws. As in the decree of the fifth part, the print has ꜥ where the word has w, and Maspero's khâousou keeps it; the w after s is spelling only. It is taken as the passive sḏm·f, 'was built'. The transcription re-divided this group: the second arm, set over the n of n·i, closes ḫws, as in the Glossaire's own headword. n·i 'for me' is n and the seated man, the last word of p. 24. mr 'pyramid' (p. 25 l. 1) is the pick U23 (mr, approx), m, r and the pyramid O24 as classifier, Maspero mirou 'pyramide, mastaba surmonté d'une pyramide'; a second word of the same spelling as mr 'be sick'. m inr 'of stone': m of the material, and inr, the reed, n, r and a stone block (O39). m qꜣb mrw 'in the midst of the pyramids': qꜣb is the slope q, ꜣ, b, a long loop (approx F46) and a roll (approx Y1), as in the last parts; mrw is mr with w, the pyramid and strokes, the plural. The decree of the fifth part promised Sinuhe a tomb among the king's children; here it is built."),
 (129, 134, False,
  "the-overseer · of-surveyors (?) · of-His-Majesty (?) · at · taking · its-ground",
  "His Majesty's overseer of surveyors (?) took in hand its site,",
@@ -336,19 +285,7 @@ UNITS = [
 (177, 184, True,
  "(statement) · my-statue · was-adorned · with · gold · its-kilt · of · electrum",
  "My statue was adorned with gold, its kilt of electrum;",
- "Maspero p. 25 l. 6. iw opens the statement. twt·i 'my statue' is t, w, t (one t low before the quail chick and one "
- "high after it), a standing mummiform figure (approx A53) and the seated man ·i: twt 'likeness, image', here a "
- "statue for the tomb. sẖr is the folded cloth s, the round spiky body F32 (ẖ, approx), r, a dark lying spindle (T8, "
- "approx) and a forearm as classifiers. It is the verb of the fourth part, sḫkr (there written sẖkr, with k) "
- "'adorn, deck out', Maspero sâkhakarou 'faire orner, décorer'. The packet re-read the group at high zoom and finds "
- "no k in the type: the sign under the spindle is the forked forearm, not Maspero's k-basket. The word is read as "
- "printed, sẖr, without the k (?), and taken as a passive, 'was adorned'. m nbw 'with gold': nbw is the collar of gold "
- "S12 with grains and strokes. šndyt·f 'its kilt' is the coil V7 (šn), n, the hand d, two reeds, t, ·f and an apron "
- "with a knot (approx S26) as classifier: šnḏyt, the short kilt of Egyptian men, also written with d for ḏ; ·f is "
- "the statue. Maspero's footnote 6 says that PB (l. 308) has only the kilt sign, and that the sounds šn, n, d, y, "
- "t are his: those six signs are marked as restored. m ḏꜥm 'of electrum' (p. 25 l. 7): ḏꜥm is the sceptre S40, the "
- "owl m and the collar of gold with grains and strokes, 'fine gold, electrum', as in the last part; Maspero ouâsemou "
- "'or, peut-être électrum'."),
+ "Maspero p. 25 l. 6. iw opens the statement. twt·i 'my statue' is t, w, t (one t low before the quail chick and one high after it), a standing mummiform figure (approx A53) and the seated man ·i: twt 'likeness, image', here a statue for the tomb. sẖr is the folded cloth s, the round spiky body F32 (ẖ, approx), r, a dark lying spindle (T8, approx) and a forearm as classifiers. It is the verb of the fourth part, sḫkr (there written sẖkr, with k) 'adorn, deck out', Maspero sâkhakarou 'faire orner, décorer'. The transcription re-read the group at high zoom and finds no k in the type: the sign under the spindle is the forked forearm, not Maspero's k-basket. The word is read as printed, sẖr, without the k (?), and taken as a passive, 'was adorned'. m nbw 'with gold': nbw is the collar of gold S12 with grains and strokes. šndyt·f 'its kilt' is the coil V7 (šn), n, the hand d, two reeds, t, ·f and an apron with a knot (approx S26) as classifier: šnḏyt, the short kilt of Egyptian men, also written with d for ḏ; ·f is the statue. Maspero's footnote 6 says that PB (l. 308) has only the kilt sign, and that the sounds šn, n, d, y, t are his: those six signs are marked as restored. m ḏꜥm 'of electrum' (p. 25 l. 7): ḏꜥm is the sceptre S40, the owl m and the collar of gold with grains and strokes, 'fine gold, electrum', as in the last part; Maspero ouâsemou 'or, peut-être électrum'."),
 (185, 188, False,
  "it-is · His-Majesty · who-caused · its-making",
  "it was His Majesty who had it made.",

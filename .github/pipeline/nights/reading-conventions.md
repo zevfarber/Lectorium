@@ -208,3 +208,10 @@ waits for the clips, and never spends time checking them.
 built, but every word-timing list was empty, because the aligner's word splitter knew no Arabic
 letters. That is fixed in `.github/scripts/wordre.py`, and the published nights were switched on in
 one pass that day.)
+
+## Name and term spellings, settled 2026-12-22 (attended)
+
+In every English layer and in the romanisation: Shahrazād, Dunyāzād, Jaʿfar, Sharkān (never Sharrukān or
+Sharrkān: the text is pointed شَرْكَان), ḍawʾ al-makān, ifrit (not efrit). A word the page only stretches with a
+long rule to fill the line (الم—باح, يق—ول, شع—را) is one word: join it through `emend.json` and write
+no note about it. شيء is printed with the hamza over the ya; it is not شيٌ. مَغْشِيًّا, not مُغْشِيًّا.

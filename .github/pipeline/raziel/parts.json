@@ -1,7 +1,7 @@
 {
  "work": "Sefer Raziel HaMalakh",
- "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), HebrewBooks.org 44550",
- "source": "source/hb44550-raziel-amsterdam-1701.pdf (94 scan pages: p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book; pp. 93-94 modern catalogue cards, not part of the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
+ "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), copy at the University of Pennsylvania Libraries",
+ "source": "Penn Libraries scan, public domain: fetch pages with page.py (source/penn-pages.json). Scan page numbers here are the ones page.py takes (p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
  "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. raziel-intro (the printer's preface) is done last.",
  "parts": [
   {

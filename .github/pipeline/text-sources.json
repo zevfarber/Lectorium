@@ -531,20 +531,20 @@
    "editionException": "Shiratori died in 1942: public domain in Japan since 1993 (recorded in the work's source statement)."
   },
   "The Stele of Yisüngge (the ‘Chinggis Stone’)": {
-   "edition": null,
-   "editionYear": null,
+   "edition": "The inscription itself (c. 1225), with D. Banzarov's reading, Zapiski Imp. Arkheol. Obshchestva 3 (St Petersburg)",
+   "editionYear": 1851,
    "file": {
-    "kind": "typed",
-    "name": "I. de Rachewiltz, East Asian History 42 (2010), and photographs of the stone",
-    "url": "https://www.eastasianhistory.org/42/rachewiltz",
-    "licence": "UNKNOWN",
-    "terms": "Modern article; terms not recorded."
+    "kind": "photo",
+    "name": "Photograph of the cast in the Inner Mongolia Museum (BabelStone, Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Museum_stele_of_Yisungge.jpg",
+    "licence": "CC-BY-SA",
+    "terms": "CC BY-SA 3.0: commercial use allowed with credit; credited under the picture."
    },
-   "checked": "2026-12-22",
-   "hold": "Checked against Banzarov 1851: most of the reading agrees, but noyad, ontudur, aldas and ontudulaγa rest on a later reading. Decision pending.",
-   "live": [
-    "yisungge-stele"
-   ]
+   "witnesses": [
+    "Banzarov 1851, reprinted 1891, p. 99: https://altaica.ru/LIBRARY/banzarov/Isunke.pdf (compared 2026-12-22)",
+    "I. de Rachewiltz, East Asian History 42 (2010), consulted for readings only: noyad, ontudur, aldas and ontudulaγa follow later scholarship, not Banzarov (approved by the owner 2026-12-22)"
+   ],
+   "checked": "2026-12-22"
   },
   "The Thousand and One Nights": {
    "folder": "nights",

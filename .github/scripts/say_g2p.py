@@ -73,6 +73,9 @@ def ipa(word, lang):
     if lang == "gcy":                     # Arcado-Cypriot Greek (Idalion tablet, 2026-12-15): Greek letters
         from cypriot_g2p import ipa as _gcy
         return _gcy(word)
+    if lang == "nav":                     # Navajo (The Story of an Orphan, 2026-12-22)
+        from navajo_g2p import ipa as _nav
+        return _nav(word)
     segs = _segs(word, lang)
     vidx = [k for k, s in enumerate(segs) if s[0] == "V"]
     if not vidx:
@@ -122,6 +125,9 @@ def ideal_ipa(word, lang):
     if lang == "gcy":                     # the Greek reconstruction's own sounds: aspirates as such
         from cypriot_g2p import ideal_ipa as _gcy
         return _gcy(word)
+    if lang == "nav":
+        from navajo_g2p import ideal_ipa as _nav
+        return _nav(word)
     w = U.normalize("NFC", word.lower()).replace("γ̇", "γ")
     w = re.sub(r"[₀-₉0-9{}\[\]().…,;:!?=\-–—“”‘]", "", w)
     dig = dict(LANG[lang]["dig"]); dig.update(IDEAL_LANG.get(lang, {}))

@@ -3676,3 +3676,8 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1331L17 ألافا is pointed أَٰلَافًا (small alif supplied) so that it reads ālāfan. Night 391 has the same spelling without the small alif; not changed.
 - Glossary: existing entry corrected deliberately — عَقْلِ opened with 'binding' (a one-off misprint for ʿaqd); it now opens with 'reason, sense'.
 - Nothing waits on the owner. Night 403 is next.
+
+## Night 403 (P1334L16–P1337L10, published 2026-12-22, unattended)
+- Three schoolmaster anecdotes. The page headline gives them all one title, حكاية قلة عقل معلم الصبيان, so `title` is the same as Night 402's and `titleEn` is 'Three Foolish Schoolmasters'. The names of the second and third in the library label (The Schoolmaster Who Maimed Himself, The Schoolmaster Who Could Not Read) are ours. Change them here and in stories.json if the owner prefers others; Night 404 continues the third.
+- No emends. Doubtful, kept as printed and noted: مكمرة (read mikmara, 'coverlet'; vowels and exact sense uncertain); اتذكّر في ('reflect on', where أتفكّر is expected); هذين البيضتين (masculine demonstrative); الحظّ taken as 'good cheer'; كلام كذب read as apposition; مجاور taken as a mosque-lodger.
+- Nothing waits on the owner.

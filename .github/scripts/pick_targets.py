@@ -202,8 +202,7 @@ def stale_alignment():
 
 
 STALE_TEXT_PER_RUN = 25
-# Ge'ez waits: the Kebra Nagast is being transcribed again (2026-12-22) and will be re-voiced then.
-STALE_TEXT_SKIP = {"Ge'ez (Classical Ethiopic)"}
+STALE_TEXT_SKIP = set()   # languages left out while a text is being transcribed again
 
 
 def _words_only(text):

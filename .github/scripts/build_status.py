@@ -9,6 +9,8 @@ Run from the repository root:  python3 .github/scripts/build_status.py
 """
 import datetime, json, os, re
 
+import check_sources
+
 PIPE = ".github/pipeline"
 QUEUES = [("Text pipeline", "queue.txt"), ("Run 3", "queue-run3.txt"), ("Run 4", "queue-run4.txt")]
 NOT_A_WORK = {"run3", "nights", "audio-pilot"}
@@ -127,6 +129,8 @@ def main():
             w = work_info(name, stories)
             if w["done"]:
                 state = "FINISHED"
+            elif check_sources.work_problems(name):
+                state = "ON HOLD, source record (see below)"
             elif not current_marked:
                 state = "WORKING NOW"
                 current_marked = True
@@ -203,6 +207,19 @@ def main():
     md.append("Each work needs an entry in `works.json` (see `.github/pipeline/README.md`, \"Background intro\").")
     md.append("")
     md.extend([f"- **{t}**" for t in no_intro] or ["- *None.*"])
+    md.append("")
+
+    md.append("## Source record problems")
+    md.append("")
+    md.append("Texts whose edition or digital file is not recorded or may not be used commercially "
+              "(`.github/pipeline/text-sources.json`; see the pipeline README, \"Source records\"). Parts that were "
+              "live when the problem was found stay up until the owner decides; new parts are withheld.")
+    md.append("")
+    rows = {}
+    for s, why, live in check_sources.refused():
+        rows.setdefault((s.get("workEn") or s["id"], why[0]), [0, 0])[0 if live else 1] += 1
+    md.extend([f"- **{t}** — {live} part(s) live, {held} withheld: {why}" for (t, why), (live, held) in sorted(rows.items())]
+              or ["- *None.*"])
     md.append("")
 
     md.append("## Finished and live")

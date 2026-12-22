@@ -54,6 +54,12 @@ jobs:
           test "$n" -eq 0
           du -sm --exclude=.git --exclude=.github . | tail -1
 
+      # A text whose edition and digital file are not recorded, or may not be used commercially, does not
+      # go out (owner, 2026-12-22; .github/pipeline/README.md, "Source records"). Only the refused parts
+      # are left out, in this checkout; the rest of the site publishes as usual.
+      - name: Leave out texts without a good source record
+        run: python3 .github/scripts/check_sources.py --withhold
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

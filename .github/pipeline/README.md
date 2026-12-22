@@ -97,6 +97,7 @@ What a run does first, before reading anything else:
 
     git pull
     for each name in .github/pipeline/queue.txt, in order:
+        if its source record is refused (check_sources.py --work <name>) → pass it over
         if .github/pipeline/<name>/DONE does not exist → this is the work; open its runbook.md and follow it
     if every listed work has a DONE marker → stop at once
 
@@ -128,6 +129,32 @@ is for that part ("This part: …"); a one-part work may carry its intro in `abo
 
 A run that publishes the **first part of a new work** adds its `works.json` entry in the same
 commit. `STATUS.md` lists any work still missing one under "Works missing a background intro".
+
+## Source records (Zev, 2026-12-22) — every work, before its first part
+
+A public-domain book is not enough: the **digital file** the text is taken from must be free for
+commercial use too. Read the original from scans of the old book by default. A typed or OCR'd file made
+by someone else may be used only if its own terms allow commercial use. A file with its own copyright
+notice, a non-commercial licence, or no stated terms is off limits, also when "only the signs" are taken.
+
+Every work has a record in `text-sources.json` in this folder, keyed by `workEn`: `folder`, `edition`,
+`editionYear` (before 1930, or `editionException` saying why not), `file` (`kind` scan / typed / photo,
+`name`, `url`, `licence`, `terms`), `checked` (the date the terms were read) and `witnesses` (other texts
+it was compared with). `licence` is one of `PD`, `PDM`, `CC0`, `CC-BY`, `CC-BY-SA`, `PG`, or `PERMISSION`
+with a `permission` line; anything else is refused. Open the page that states the terms; do not assume
+them (Internet Archive, HebrewBooks and university libraries all have items that forbid commercial use).
+
+**Add the record when a text is chosen, before any transcription.** Then:
+
+- `python3 .github/scripts/check_sources.py --work <folder>` says OK or REFUSED. `r3.py next` and
+  `r3.py claim` ask it and pass over a refused work, so no run spends anything on it.
+- The publish workflow leaves every refused part off the site, and the audio workflow does not voice it.
+- `STATUS.md` lists the problems.
+
+`hold` (a whole work) and `partHolds` (single parts) state a known problem in plain words. `live` lists the
+parts that were already published when it was found: they stay up until the owner decides. When a held work
+is re-made from a good file, point the record at that file, remove `hold`, and list the parts not yet
+re-made in `partHolds`. Never clear a hold only to get a part out.
 
 ## Numbers are words (Zev, 2026-12-09) — every work, every language
 

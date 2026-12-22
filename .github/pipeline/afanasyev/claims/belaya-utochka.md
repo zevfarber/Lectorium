@@ -1,1 +1,1 @@
-2026-12-22 · establishing
+2026-12-22 · drafting

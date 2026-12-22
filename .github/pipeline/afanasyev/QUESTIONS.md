@@ -65,3 +65,8 @@
 
 ## 2026-12-09 · second reading of medved-sobaka-i-koshka
 - Second reading agrees with the first everywhere; no fixes. p. 77 line end «поживаешь-|хлѣбъ поѣдаешь»: a clear hyphen; kept as «поживаешь-хлѣбъ» (could be read as a comma-less pair «поживаешь, хлѣбъ поѣдаешь»; the drafter may note the formula).
+
+## 2026-12-22 · second reading of belaya-utochka
+- Second reading agrees with the first; no text changes. Two emends, both certain at 1200 dpi: p. 146 «пе хотѣла» → «не», p. 148 «Я вѣдьму» → «А».
+- p. 147, the second «высятъ»: the last letter is a broken sort that looks like ь. Read as ъ (the first «высятъ», a few lines above, is clear); not emended.
+- p. 148 «не осталось отъ ней слѣда, ни памяти» (no «ни» before «слѣда») and p. 147 «говоритъ тоже» (one word) are kept as printed, not emended.

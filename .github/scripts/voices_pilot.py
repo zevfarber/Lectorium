@@ -207,6 +207,21 @@ def build_works():
     WORKS[-1]["C"] = dict(how="voice", lang="el-GR", prefer=["el-GR-Chirp3-HD-Charon", "el-GR-Wavenet-A"],
                           text=" ".join(x.replace("ϝ", "β").replace("j", "") for x in w).replace(" ,", ","),
                           label="Modern Greek voice reading the Greek letters (modern pronunciation; ϝ read as v)")
+    # Navajo (The Story of an Orphan, 2026-12-22): the opening paragraph, typed from the page image for this check only
+    # (the text itself is established by the run). German carrier (navajo_g2p.py) against Gemini.
+    t = ("Tʼah ʼánístsʼíísígo shimá ńtʼééʼ ʼádin jiní. Tʼáadoo yiiłtsą́ą́ dóó tʼáadoo baa ʼáhoniizį́į́ʼ da. "
+         "Tʼah shį́į́ ʼawééʼ nishłį́įgo shimá ʼádin. Shizhéʼé tʼéiyá hólǫ́. Shimá sání dóʼ hólǫ́. "
+         "Ńléí shimá ʼádin silį́į́ʼ dóó shį́į́ haʼátʼéego shį́į́ shiyaa hazlį́į́ʼ, hóla.")
+    w = re.findall(r"[^\s,.]+|[,.]", t)
+    work("orphan-story", "The Story of an Orphan (Nancy Woodman)", "Navajo", "orphan-story-01",
+         dict(how="carrier", lang3="nav", words=w, label="German voice with the nearest sounds (no ejectives, ł, glottal stop, nasal vowels or tone)"),
+         dict(text=t),
+         "Navajo (Diné bizaad) as native speakers of Arizona say it: an acute accent marks high tone, a hook under a "
+         "vowel marks it nasal, double vowels are long, ʼ is a glottal stop, tʼ kʼ tsʼ chʼ tłʼ are ejectives, ł is a "
+         "breathed l as Welsh ll, gh is a soft voiced sound at the back of the mouth, zh is the s in 'measure'.",
+         t, "While I was still small my mother died, they say. I never saw her, and I never knew of her. I must still have "
+            "been a baby when she was gone. There was only my father. There was my grandmother too. How I grew up after my "
+            "mother was gone, I do not know.")
     # Sumerian: German carrier.
     w, en = words_layer("king-list-akkad", 2)
     work("king-list", "Sumerian King List", "Sumerian", "king-list-akkad",

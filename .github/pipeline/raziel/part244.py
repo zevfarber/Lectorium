@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("ובאיוב כתיב: ארץ, ושמים, רוח, ימים; שם בעניין הגזרה שהקב״ה גחר: אלהים הבין דרכה, והוא ידע את מקומה, באיזה מקום ישלח הגשם וכמה; כי הוא לקצות הארץ יביט, שאין צריך למצוא, שתחת כל השמים יביט.",
+("ובאיוב כתיב: ארץ, ושמים, רוח, ימים; שם בעניין הגזרה שהקב״ה גוזר: אלהים הבין דרכה, והוא ידע את מקומה, באיזה מקום ישלח הגשם וכמה; כי הוא לקצות הארץ יביט, שאין צריך למצוא, שתחת כל השמים יביט.",
  "וּבְאִיּוֹב כְּתִיב אֶרֶץ וְשָׁמַיִם רוּחַ יַמִּים שָׁם בְּעִנְיָן הַגְּזֵרָה שֶׁהַקָּדוֹשׁ-בָּרוּךְ-הוּא גּוֹזֵר אֱלֹהִים הֵבִין דַּרְכָּהּ וְהוּא יָדַע אֶת מְקוֹמָהּ בְּאֵיזֶה מָקוֹם יִשְׁלַח הַגֶּשֶׁם וְכַמָּה כִּי הוּא לִקְצוֹת הָאָרֶץ יַבִּיט שֶׁאֵין צָרִיךְ לִמְצֹא שֶׁתַּחַת כָּל הַשָּׁמַיִם יַבִּיט",
  "U-ve-Iyyov ketiv: arets, ve-shamayim, ruach, yammim; sham be-inyan ha-gezera she-ha-Kadosh-barukh-hu gozer: Elohim hevin darkah, ve-hu yada et mekomah, be-eize makom yishlach ha-geshem ve-khamma; ki hu li-ktsot ha-arets yabbit, she-ein tsarikh limtso, she-tachat kol ha-shamayim yabbit.",
  "And in Job it is written: earth, and heavens, wind, seas; there in the matter of the decree that the Holy One, blessed be He, decrees: 'God understood its way, and he knew its place', in which place he will send the rain, and how much; 'for he looks to the ends of the earth', that he need not search, for 'under all the heavens' he looks.",
  "In Job the order is earth, heavens, wind, seas, because the passage is about what the Holy One, blessed be He, decrees: 'God understands the way to it, and he knows its place' (Job 28:23), where to send the rain and how much; 'for he looks to the ends of the earth' (28:24) without having to search, and sees everything 'under the whole heaven'.",
- "The print has גחר; we read גוזר, 'decrees'. Job 28:24 ends יראה, 'he sees'; the print repeats יביט.",
+ "Job 28:24 ends יראה, 'he sees'; the print repeats יביט.",
  {"p": True}),
 # 2
 ("לעשות לרוח משקל: כמו שלפוחי׳ שהולך לים, זרת ארכו וזרת רחבו, ויעמוד מלאך וימלאהו מים; וקב״ה מכין מיד הרוח.",
@@ -18,10 +18,10 @@ U = [
  "We read מיד, 'at once', with some doubt; it could also be 'from the hand of'.",
  {}),
 # 3
-("וכזה כנשב שמתחלק בטיפת ס״י; תמלא שלפוחת נוצות, וינושב בו, יפרדו.",
- "וְכָזֶה כְּשֶׁנּוֹשֵׁב שֶׁמִּתְחַלֵּק בְּטִפַּת סָמֶךְ-יוֹד תְּמַלֵּא שַׁלְפּוּחִית נוֹצוֹת וְיִנָּשֵׁב בּוֹ יִפָּרְדוּ",
- "Ve-khaze ke-she-noshev she-mitchallek be-tippat samekh-yod; temalle shalpuchit notsot, ve-yinnashev bo, yipparedu.",
- "And like this, when it blows, that it is divided in a drop of samekh-yod; you fill a bladder with feathers, and it is blown into, they scatter.",
+("וכזה מנשב שמתחלק בטיפת ס״י; תמלא שלפוחת נוצות, וינושב בו, יפרדו.",
+ "וְכָזֶה מְנַשֵּׁב שֶׁמִּתְחַלֵּק בְּטִפַּת סָמֶךְ-יוֹד תְּמַלֵּא שַׁלְפּוּחִית נוֹצוֹת וְיִנָּשֵׁב בּוֹ יִפָּרְדוּ",
+ "Ve-khaze menashev she-mitchallek be-tippat samekh-yod; temalle shalpuchit notsot, ve-yinnashev bo, yipparedu.",
+ "And like this it blows, that it is divided in a drop of samekh-yod; you fill a bladder with feathers, and it is blown into, they scatter.",
  "It is like this: when the wind blows it splits up [the water] into drops. Fill a bladder with feathers and blow into it, and they scatter.",
  "We cannot read this sentence with confidence. ס״י may be a number (seventy) or an abbreviation we do not know; we give the letter names.",
  {}),

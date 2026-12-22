@@ -27,7 +27,7 @@ U = [
  "The Book of Heikhalot ('Palaces') is the Heikhalot Rabbati, an early mystical work, which tells this scene. 'A little sanctuary' (Ezekiel 11:16) is the synagogue (Talmud Megillah 29a). 'The name of his image' is odd; perhaps the image itself is meant.",
  {}),
 # 3
-("ואשיבם שתי זרועותיו על שתי זרועותיו של יעקב, ואמר: אשרי האב שמקלסין אותו בניו בקדוש׳ הללו:",
+("ואשיבם שתי זרעותיו על שתי זרועותיו של יעקב, ואמר: אשרי האב שמקלסין אותו בניו בקדוש׳ הללו:",
  "וּמֵשִׂים שְׁתֵּי זְרוֹעוֹתָיו עַל שְׁתֵּי זְרוֹעוֹתָיו שֶׁל יַעֲקֹב וְאָמַר אַשְׁרֵי הָאָב שֶׁמְּקַלְּסִין אוֹתוֹ בָּנָיו בִּקְדֻשּׁוֹת הַלָּלוּ",
  "U-mesim shtei zero'otav al shtei zero'otav shel Ya'akov, ve-amar: ashrei ha-av she-mekallesin oto banav bi-kdushot ha-lalu.",
  "And he puts his two arms upon the two arms of Jacob, and said: Happy the father whose sons laud him with these sanctifications!",
@@ -51,9 +51,9 @@ U = [
  "Song of Songs 2:6. The sum checks: לראשי = 30 + 200 + 1 + 300 + 10 = 541 = ישראל (10 + 300 + 200 + 1 + 30).",
  {}),
 # 6
-("לכן נאמר תהי ידך על איש ימינך, ע״ל אי״ש ימינ״ך בגימטרי׳ ישראל:",
- "לָכֵן נֶאֱמַר תְּהִי יָדְךָ עַל אִישׁ יְמִינֶךָ עַל אִישׁ יְמִינְךָ בְּגִימַטְרִיָּא יִשְׂרָאֵל",
- "Lakhen ne'emar tehi yadkha al ish yeminekha, al ish yeminkha be-gimatriyya Yisra'el.",
+("לכך נאמר תהי ידך על איש ימינך, ע״ל אי״ש ימינ״ך בגימטרי׳ ישראל:",
+ "לְכָךְ נֶאֱמַר תְּהִי יָדְךָ עַל אִישׁ יְמִינֶךָ עַל אִישׁ יְמִינְךָ בְּגִימַטְרִיָּא יִשְׂרָאֵל",
+ "Lekhakh ne'emar tehi yadkha al ish yeminekha, al ish yeminkha be-gimatriyya Yisra'el.",
  "Therefore it is said: 'Let your hand be upon the man of your right hand'; 'al ish yeminkha' in gematria is Israel.",
  "That is why it says, 'Let your hand be upon the man at your right hand': 'upon the man at your right hand' adds up to Israel.",
  "Psalm 80:18. The sum checks: על איש ימינך = 100 + 311 + 130 = 541 = ישראל.",

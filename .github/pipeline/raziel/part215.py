@@ -52,3 +52,18 @@ m("אדררי״אל", "אַדְרְרִיאֵל", "Adreri'el", "אדר", "אֲד
  "The month's blessing is shown from the book of Esther: Esther won 'grace and kindness' (Esther 2:17), the king's 'book of records' was read (6:1), Mordecai 'spoke peace' and was 'second to the king' (10:3). The sentence is a string of catchwords; the idiomatic line fills in what they point to.",
  {}),
 ]
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (3, 0, "ארינא״ור נשיא על סיון ועמו ס״ה מלאכים;"),
+    (3, 1, "אֲרִינָאוֹר נָשִׂיא עַל סִיוָן וְעִמּוֹ שִׁשִּׁים-וַחֲמִשָּׁה מַלְאָכִים"),
+    (3, 2, "Arinaor nasi al Sivan ve-immo shishim-va-chamisha mal'akhim;"),
+    (3, 3, "Arinaor, prince over Sivan, and with him sixty-five angels;"),
+    (3, 4, "Arinaor is prince over Sivan, with sixty-five angels under him;"),
+    (10, 0, "אברכי״אל נשיא על אדר ועמו כ״ח מלאכי׳;"),
+    (10, 1, "אַבְרְכִיאֵל נָשִׂיא עַל אֲדָר וְעִמּוֹ עֶשְׂרִים-וּשְׁמוֹנָה מַלְאָכִים"),
+    (10, 2, "Avrkhi'el nasi al Adar ve-immo esrim-u-shemona mal'akhim;"),
+    (10, 3, "Avrkhiel, prince over Adar, and with him twenty-eight angels;"),
+    (10, 4, "Avrkhiel is prince over Adar, with twenty-eight angels under him;"),
+    (10, 6, {'nmw': ['אברכי״אל']}),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

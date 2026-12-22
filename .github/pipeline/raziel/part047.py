@@ -11,9 +11,9 @@ EMEND = []
 
 U = [
 # 1
-("לכן י״ב שעות ביום, שתעסוק באלו י״ב סדרי תורה, ואז יזדמן לך לחם לאכול:",
- "לָכֵן שְׁתֵּים־עֶשְׂרֵה שָׁעוֹת בַּיּוֹם שֶׁתַּעֲסֹק בְּאֵלּוּ שְׁנֵים־עָשָׂר סִדְרֵי תוֹרָה וְאָז יִזְדַּמֵּן לְךָ לֶחֶם לֶאֱכוֹל",
- "Lakhen shteim-esre sha'ot ba-yom, she-ta'asok be-elu shneim-asar sidrei tora, ve-az yizdamen lekha lechem le'ekhol.",
+("לכך י״ב שעות ביום, שתעסוק באלו י״ב סדרי תורה, ואז יזדמן לך לחם לאכול:",
+ "לְכָךְ שְׁתֵּים־עֶשְׂרֵה שָׁעוֹת בַּיּוֹם שֶׁתַּעֲסֹק בְּאֵלּוּ שְׁנֵים־עָשָׂר סִדְרֵי תוֹרָה וְאָז יִזְדַּמֵּן לְךָ לֶחֶם לֶאֱכוֹל",
+ "Lekhakh shteim-esre sha'ot ba-yom, she-ta'asok be-elu shneim-asar sidrei tora, ve-az yizdamen lekha lechem le'ekhol.",
  "Therefore twelve hours in the day, that you should busy yourself with these twelve orders of the Torah, and then bread to eat will come to you.",
  "So there are twelve hours in the day, for you to spend on these twelve praises of the Torah, and then you will have bread to eat.",
  None, {"p": True}),

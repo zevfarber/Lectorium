@@ -7,7 +7,7 @@ folder. Read `conventions.md`, then `part001.py` (the model), before anything el
 1. `git pull --rebase origin main`. If `python3 ../../scripts/check_sources.py --work raziel` says REFUSED, stop.
    `python3 page.py next` names the part and where the previous part ended.
    If it says ALL PUBLISHED: `touch DONE`, commit "Sefer Raziel: DONE", push, stop.
-   If the scan PDF is missing, write one line to QUESTIONS.md, push, stop.
+   If the page images cannot be fetched, write one line to QUESTIONS.md, push, stop.
 2. **Claim**: set the part's `status` to `"claimed"` with `"claimedAt"` (UTC) in parts.json; commit
    "Sefer Raziel: claim <id>" and push. A claim older than 12 hours may be taken over.
 3. **Read the page(s)**: `python3 page.py tiles <scanpage>`; read every tile in order (R then L for each row,
@@ -17,7 +17,7 @@ folder. Read `conventions.md`, then `part001.py` (the model), before anything el
 4. **Second reading** (strongest model, independent — a subagent if you can start one): it reads the same tiles
    with the transcription beside it and lists every disagreement; decide each from a tight zoom. Record the count
    of corrections in LOG.md.
-5. **Figures**: crop each drawing/seal/amulet/alphabet with `page.py fig` (coordinates are in the 500-dpi render;
+5. **Figures**: crop each drawing/seal/amulet/alphabet with `page.py fig` (coordinates are in the page image, 3380 x 4038;
    find them with a zoom), and attach as `fig` per conventions.md.
 6. **Draft** `part<num>.py` in exactly the pilot's shape (`EMEND`, `U` with (t, v, tr, l, i, n, flags));
    flags may hold `p`, `fig`, `nm`. Add the part's entry to `PART` in meta.py (Hebrew heading or opening words,

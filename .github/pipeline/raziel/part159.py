@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("בתקופת ניסן נהפך הצד של חמה שהיא חס ר׳ זמני השנה חם ולח להיותו למטה לארץ, ויהיה העת חם ולח עד ג׳ חדשים.",
- "בִּתְקוּפַת נִיסָן נֶהְפָּךְ הַצַּד שֶׁל חַמָּה שֶׁהִיא מִן אַרְבָּעָה זְמַנֵּי הַשָּׁנָה חַם וְלַח לִהְיוֹתוֹ לְמַטָּה לָאָרֶץ וְיִהְיֶה הָעֵת חַם וְלַח עַד שְׁלֹשָׁה חֳדָשִׁים",
- "Bi-tkufat Nisan nehpakh ha-tsad shel chamma she-hi min arba'a zemanei ha-shana cham ve-lach lihyoto le-matta la-arets, ve-yihye ha-et cham ve-lach ad shelosha chodashim.",
+("בתקופת ניסן נהפך הצד של חמה שהיא חם ד׳ זמני השנה חם ולח להיותו למטה לארץ, ויהיה העת חם ולח עד ג׳ חדשים.",
+ "בִּתְקוּפַת נִיסָן נֶהְפָּךְ הַצַּד שֶׁל חַמָּה שֶׁהִיא חַם אַרְבָּעָה זְמַנֵּי הַשָּׁנָה חַם וְלַח לִהְיוֹתוֹ לְמַטָּה לָאָרֶץ וְיִהְיֶה הָעֵת חַם וְלַח עַד שְׁלֹשָׁה חֳדָשִׁים",
+ "Bi-tkufat Nisan nehpakh ha-tsad shel chamma she-hi cham arba'a zemanei ha-shana cham ve-lach lihyoto le-matta la-arets, ve-yihye ha-et cham ve-lach ad shelosha chodashim.",
  "In the Nisan season the side of the sun which is, of the four times of the year, hot and moist is turned to be downward toward the earth, and the time will be hot and moist for three months.",
  "At the spring equinox the sun turns its hot and moist face, the one belonging to that season of the four, down toward the earth, and for three months the weather is hot and moist.",
- "'Bi-tkufat' stands in the margin as a side heading. We cannot read the print's חס ר׳ with confidence; we take it as 'of the four (ד׳)'.",
+ "'Bi-tkufat' stands in the margin as a side heading.",
  {"p": True}),
 # 2
 ("בתקופת תמוז נהפך צד החמה שהוא חם ויבש להיותו למטה עלה לארץ, ויהיה העת עד ג׳ חדשים חם ויבש.",

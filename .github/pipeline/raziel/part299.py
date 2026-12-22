@@ -2,11 +2,11 @@
 EMEND = []
 U = [
 # 1
-("פוי: מורה בעצמו ובכבודו שעבר במצרים; ועזאב״ה: שקולים הם העשר מכות כעשר הדברות; וחבורו מקדש תוך מקדש, וחבור שני פועלי׳, וציורו ד׳ כחות; ומתוך כחות אלו תבין הפעולות.",
- "פּוֹי מוֹרֶה בְּעַצְמוֹ וּבִכְבוֹדוֹ שֶׁעָבַר בְּמִצְרַיִם וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא שְׁקוּלִים הֵם הָעֶשֶׂר מַכּוֹת כַּעֲשֶׂרֶת הַדִּבְּרוֹת וְחִבּוּרוֹ מִקְדָּשׁ תּוֹךְ מִקְדָּשׁ וְחִבּוּר שְׁנֵי פּוֹעֲלִים וְצִיּוּרוֹ אַרְבָּעָה כֹּחוֹת וּמִתּוֹךְ כֹּחוֹת אֵלּוּ תָּבִין הַפְּעֻלּוֹת",
- "Poi: moreh be-atsmo u-vi-khvodo she-avar be-Mitsrayim; ve-al-ze-amar-barukh-hu: shekulim hem ha-eser makkot ka-aseret ha-dibberot; ve-chibburo mikdash tokh mikdash, ve-chibbur shenei po'alim, ve-tsiyyuro arba'a kochot; u-mi-tokh kochot ellu tavin ha-pe'ullot.",
- "Poi: it points to him, himself and in his glory, who passed through Egypt; and of this he said, blessed be he: the ten plagues are equal to the ten commandments; and its joining is a sanctuary inside a sanctuary, and the joining of two workers, and its form is four powers; and out of these powers you will understand the workings.",
- "Poi points to the one who passed through Egypt himself, in his own glory. Of this it is said, blessed be he: the ten plagues weigh the same as the Ten Commandments. Its make-up is a sanctuary within a sanctuary, the joining of two workings, and its form is four powers. From these powers you will understand the workings.",
+("פוי: מורה בעצמו ובכבודו שפעל במצרים; ועזאב״ה: שקולים הם העשר מכות כעשר הדברות; וחבורו מקדש תוך מקדש, וחבור שני פועלי׳, וציורו ד׳ כחות; ומתוך כחות אלו תבין הפעולות.",
+ "פּוֹי מוֹרֶה בְּעַצְמוֹ וּבִכְבוֹדוֹ שֶׁפָּעַל בְּמִצְרַיִם וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא שְׁקוּלִים הֵם הָעֶשֶׂר מַכּוֹת כַּעֲשֶׂרֶת הַדִּבְּרוֹת וְחִבּוּרוֹ מִקְדָּשׁ תּוֹךְ מִקְדָּשׁ וְחִבּוּר שְׁנֵי פּוֹעֲלִים וְצִיּוּרוֹ אַרְבָּעָה כֹּחוֹת וּמִתּוֹךְ כֹּחוֹת אֵלּוּ תָּבִין הַפְּעֻלּוֹת",
+ "Poi: moreh be-atsmo u-vi-khvodo she-pa'al be-Mitsrayim; ve-al-ze-amar-barukh-hu: shekulim hem ha-eser makkot ka-aseret ha-dibberot; ve-chibburo mikdash tokh mikdash, ve-chibbur shenei po'alim, ve-tsiyyuro arba'a kochot; u-mi-tokh kochot ellu tavin ha-pe'ullot.",
+ "Poi: it points to him, himself and in his glory, who worked in Egypt; and of this he said, blessed be he: the ten plagues are equal to the ten commandments; and its joining is a sanctuary inside a sanctuary, and the joining of two workers, and its form is four powers; and out of these powers you will understand the workings.",
+ "Poi points to the one who worked in Egypt himself, in his own glory. Of this it is said, blessed be he: the ten plagues weigh the same as the Ten Commandments. Its make-up is a sanctuary within a sanctuary, the joining of two workings, and its form is four powers. From these powers you will understand the workings.",
  "'I myself, and not an angel' passed through Egypt is the Passover Haggadah's reading of Exodus 12:12. A few worn words after ד׳ כחות cannot be read and are left out of t.",
  {"p": True, "nmw": ["פוי"]}),
 # 2

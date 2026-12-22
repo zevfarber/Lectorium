@@ -10,12 +10,12 @@ U = [
  "",
  {"p": True, "nmw": ["הכימה"]}),
 # 2
-("ומתחיל וזורחת מן הכימה וגומר בעקרב, על שהכימה זורח מצפון ועקרב זורחת מדרום, ושאר המזלות זוריחן מן המזרח, לכימה למזרחו של מערב.",
+("ומתחיל וזורחת מן הכימה וגומר בעקרב, על שהכימה זורח מצפון ועקרב זורחת מדרום, ושאר המזלות זורחין מן המזרח, לכימה למזרחו של מערב.",
  "וּמַתְחִיל וְזוֹרַחַת מִן הַכִּימָה וְגוֹמֵר בְּעַקְרָב עַל שֶׁהַכִּימָה זוֹרֵחַ מִצָּפוֹן וְעַקְרָב זוֹרַחַת מִדָּרוֹם וּשְׁאָר הַמַּזָּלוֹת זוֹרְחִין מִן הַמִּזְרָח לְכִימָה לְמִזְרָחוֹ שֶׁל מַעֲרָב",
  "U-matchil ve-zorachat min ha-Kima ve-gomer be-Akrav, al she-ha-Kima zoreach mi-tsafon ve-Akrav zorachat mi-darom, u-she'ar ha-mazzalot zorchin min ha-mizrach, le-Khima le-mizracho shel ma'arav.",
  "And it begins and rises from Kimah and ends at the Scorpion, because Kimah rises from the north and the Scorpion rises from the south, and the rest of the signs rise from the east, toward Kimah, to the east of the west.",
  "The rising starts from Kimah and ends at the Scorpion, because Kimah rises in the north and the Scorpion in the south, while the other signs rise from the east in between.",
- "The last words, 'toward Kimah, to the east of the west', are unclear and we translate them as printed. The print's זוריחן is read זורחין, 'rise'.",
+ "The last words, 'toward Kimah, to the east of the west', are unclear and we translate them as printed.",
  {"nmw": ["הכימה", "שהכימה", "לכימה"]}),
 # 3
 ("הרי למדת ז׳ מעדנות והם מושכות.",

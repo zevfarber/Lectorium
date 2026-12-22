@@ -26,9 +26,9 @@ U = [
  "Daniel 2:22 and Psalm 104:2.",
  {}),
 # 3
-("כ״א כאדם שבונה בית סגור ומאיר נר להאיר בבית, כן גזר על המים להאיר לצלית׳ הרוח, האויר הדומה לערפל:",
- "כִּי־אִם כְּאָדָם שֶׁבּוֹנֶה בַּיִת סָגוּר וּמֵאִיר נֵר לְהָאִיר בַּבַּיִת כֵּן גָּזַר עַל הַמַּיִם לְהָאִיר לְצַלִּילוּת הָרוּחַ הָאֲוִיר הַדּוֹמֶה לָעֲרָפֶל",
- "Ki-im ke-adam she-bone bayit sagur u-me'ir ner leha'ir ba-bayit, ken gazar al ha-mayim leha'ir le-tsalilut ha-ru'ach, ha-avir ha-dome la-arafel.",
+("כ״א כאדם שבונה בית סגור ומאיר נר להאיר בבית, כך גזר על המים להאיר לצלית׳ הרוח, האויר הדומה לערפל:",
+ "כִּי־אִם כְּאָדָם שֶׁבּוֹנֶה בַּיִת סָגוּר וּמֵאִיר נֵר לְהָאִיר בַּבַּיִת כָּךְ גָּזַר עַל הַמַּיִם לְהָאִיר לְצַלִּילוּת הָרוּחַ הָאֲוִיר הַדּוֹמֶה לָעֲרָפֶל",
+ "Ki-im ke-adam she-bone bayit sagur u-me'ir ner leha'ir ba-bayit, kakh gazar al ha-mayim leha'ir le-tsalilut ha-ru'ach, ha-avir ha-dome la-arafel.",
  "But as a man who builds a closed house and lights a lamp to give light in the house, so he decreed over the water to give light for the clearing of the wind, the air that is like thick cloud.",
  "Rather, as someone who builds a closed house lights a lamp to see inside, so he decreed light over the waters, to clear the wind, the air that was like a thick fog.",
  "לצלית׳ is printed short and its reading is uncertain; 'clearing' is a guess.",
@@ -66,7 +66,7 @@ U = [
  "A hard sentence; the translation follows the words as closely as they allow.",
  {}),
 # 8
-("ועוד: בימות החורף, שהאויר קור, לגוף חם יוצא ניהור מפיו של אדם לחוץ, כמו עשן דק; אבל בימי קיץ, שהאויר חם והגוף חם, לא יובדל זה מזה:",
+("ועוד: בימות החורף, שהאויר קור, לגוף חם יוצא ניהור מפיו של אדם לחוץ, כמו עשן דק; אבל בימי קיץ, שהאויר חם והגיף חם, לא יובדל זה מזה:",
  "וְעוֹד בִּימוֹת הַחֹרֶף שֶׁהָאֲוִיר קַר לַגּוּף חַם יוֹצֵא נִיהוֹר מִפִּיו שֶׁל אָדָם לַחוּץ כְּמוֹ עָשָׁן דַּק אֲבָל בִּימֵי קַיִץ שֶׁהָאֲוִיר חַם וְהַגּוּף חַם לֹא יֻבְדַּל זֶה מִזֶּה",
  "Ve-od: bi-mot ha-choref, she-ha-avir kar, la-guf cham yotse nihor mi-piv shel adam la-chuts, kmo ashan dak; aval bi-mei kayits, she-ha-avir cham ve-ha-guf cham, lo yuvdal ze mi-ze.",
  "And further: in the days of winter, when the air is cold, to the warm body, vapour goes out from a man's mouth outside, like fine smoke; but in the days of summer, when the air is warm and the body warm, the one is not distinguished from the other.",

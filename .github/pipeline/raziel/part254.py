@@ -50,11 +50,11 @@ U = [
  "The print has ובברכה, 'and in blessing'; we read ובברקת, 'and emerald', with doubt.",
  {}),
 # 7
-("וירושלים ובית המקדש עומדים ותלויים בשלשלאות של אש בשחקים, וביום הולך ומבהיקים בגלגל חמה, ומלאכי צבאות מחנות מחנות בתוכו.",
- "וִירוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ עוֹמְדִים וּתְלוּיִים בְּשַׁלְשְׁלָאוֹת שֶׁל אֵשׁ בַּשְּׁחָקִים וּבַיּוֹם הוֹלֵךְ וּמַבְהִיקִים בְּגַלְגַּל חַמָּה וּמַלְאֲכֵי צְבָאוֹת מַחֲנוֹת מַחֲנוֹת בְּתוֹכוֹ",
- "Vi-Yrushalayim u-veit ha-mikdash omdim u-teluyim be-shalshela'ot shel esh ba-shechakim, u-va-yom holekh u-mavhikim be-galgal chamma, u-mal'akhei tseva'ot machanot machanot be-tokho.",
- "And Jerusalem and the Temple stand and hang on chains of fire in the skies, and by day it goes and they shine in the wheel of the sun, and angels of hosts, camps upon camps, within it.",
- "The [upper] Jerusalem and Temple stand hanging on chains of fire in Shehakim; by day they move and shine with the wheel of the sun, and camp upon camp of the angels of the hosts are within.",
+("וירושלים ובית המקדש עומדים ותלויים בשלשלאות של אש בשחקים, וביום הולך ומבהיקים בגלגל חמה, ומלאכי צבאות מחנות כתות בתוכו.",
+ "וִירוּשָׁלַיִם וּבֵית הַמִּקְדָּשׁ עוֹמְדִים וּתְלוּיִים בְּשַׁלְשְׁלָאוֹת שֶׁל אֵשׁ בַּשְּׁחָקִים וּבַיּוֹם הוֹלֵךְ וּמַבְהִיקִים בְּגַלְגַּל חַמָּה וּמַלְאֲכֵי צְבָאוֹת מַחֲנוֹת כִּתּוֹת בְּתוֹכוֹ",
+ "Vi-Yrushalayim u-veit ha-mikdash omdim u-teluyim be-shalshela'ot shel esh ba-shechakim, u-va-yom holekh u-mavhikim be-galgal chamma, u-mal'akhei tseva'ot machanot kitot be-tokho.",
+ "And Jerusalem and the Temple stand and hang on chains of fire in the skies, and by day it goes and they shine in the wheel of the sun, and angels of hosts, camps, companies, within it.",
+ "The [upper] Jerusalem and Temple stand hanging on chains of fire in Shehakim; by day they move and shine with the wheel of the sun, and camps and companies of the angels of the hosts are within.",
  "The heavenly Jerusalem and Temple stand over the earthly ones (Taanit 5a; Hagigah 12b puts the altar in Zevul).",
  {}),
 ]

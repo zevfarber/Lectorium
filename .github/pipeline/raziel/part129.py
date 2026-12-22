@@ -9,12 +9,12 @@ EMEND = []
 
 U = [
 # 1
-("צדק, שהוא קרוב לשב״תי, יקבל הקור שקרובה למים, והחום של מאדים, הרי הוא מתוין בין קור לחום,",
+("צדק, שהוא קרוב לשב״תי, יקבל הקור שקרובה למים, והחום של מאדים, הרי הוא מתווך בין קור לחום,",
  "צֶדֶק שֶׁהוּא קָרוֹב לְשַׁבְּתַאי יְקַבֵּל הַקֹּר שֶׁקְּרוֹבָה לַמַּיִם וְהַחֹם שֶׁל מַאְדִּים הֲרֵי הוּא מְתֻוָּךְ בֵּין קֹר לְחֹם",
  "Tsedek, she-hu karov le-Shabbetai, yekabbel ha-kor she-kerova la-mayim, ve-ha-chom shel Ma'dim; harei hu metuvvakh bein kor le-chom;",
  "Jupiter, which is near to Saturn, receives the cold that is near to the waters, and the heat of Mars; behold, it is set in between cold and heat;",
  "Jupiter, lying next to Saturn, takes in the cold that comes from near the waters, and the heat of Mars, so it stands between cold and heat.",
- "צדק is set in large type in the margin as a heading. We cannot read מתוין with confidence; it is read מתווך, 'set in between', a guess from the sense.",
+ "צדק is set in large type in the margin as a heading. מתווך is 'set in between'.",
  {"p": True, "nmw": ["צדק", "לשב״תי", "מאדים"]}),
 # 2
 ("לכך כחו ממוסך בינוני, לא חם לרוב ולא קר לרוב.",

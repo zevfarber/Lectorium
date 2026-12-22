@@ -18,11 +18,11 @@ U = [
  "בגב, 'at the back', may be a slip for בנגב, 'in the south'.",
  {}),
 # 3
-("ואם מכל צדי השמש לפנות ערב יהיו כמו עננים אדומים וצחים מזוהרים כשמש, הם העננים יגידו על רוחות חזקות ומיעוטות.",
+("ואם מכל צדי השמש לפנות ערב יהיו כמו עננים אדומים וצחים מזוהרים כשמש, הם העננים יגידו על רוחות חזקות ומעוטות.",
  "וְאִם מִכָּל צִדֵּי הַשֶּׁמֶשׁ לִפְנוֹת עֶרֶב יִהְיוּ כְּמוֹ עֲנָנִים אֲדֻמִּים וְצַחִים מְזֹהָרִים כַּשֶּׁמֶשׁ הֵם הָעֲנָנִים יַגִּידוּ עַל רוּחוֹת חֲזָקוֹת וּמְעוּטוֹת",
  "Ve-im mi-kol tsiddei ha-shemesh li-fnot erev yihyu kemo ananim adummim ve-tsachim mezoharim ka-shemesh, hem he-ananim yaggidu al ruchot chazakot u-me'utot.",
  "And if on all sides of the sun toward evening there are as it were red and clear clouds shining like the sun, those clouds will tell of strong and few winds.",
  "If toward evening there are red, bright clouds all around the sun, shining like the sun itself, those clouds foretell strong winds, though few.",
- "ומיעוטות, 'and few', is printed so; the sense is unclear.",
+ "",
  {}),
 ]

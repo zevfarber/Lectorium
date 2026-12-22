@@ -10,11 +10,11 @@ U = [
  "The print writes the sefirah names with a mark (עטר״ת, תפאר״ת, בינ״ה), as it does for words it wants read as names. במלכות prints like במלכורת, with a wide tav.",
  {"p": True, "nmw": ["כוק"]}),
 # 2
-("מנד: מורה כשעלה משה למרום, וכבר הוא מפורש עם חבורו וציורו, שהבינ״ה פועלת בחסד בכ׳ פועלי׳ ומשפיעים.",
+("מנד: מורה כשעלה משה למרום, וכבר הוא מפורש עם חבורו וציורו, שהבינ״ה פועלת בחסד בב פועלי׳ ומשפיעים.",
  "מַנַד מוֹרֶה כְּשֶׁעָלָה מֹשֶׁה לַמָּרוֹם וּכְבָר הוּא מְפֹרָשׁ עִם חִבּוּרוֹ וְצִיּוּרוֹ שֶׁהַבִּינָה פּוֹעֶלֶת בְּחֶסֶד בִּשְׁנֵי פּוֹעֲלִים וּמַשְׁפִּיעִים",
  "Manad: moreh ke-she-ala Moshe la-marom, u-khevar hu meforash im chibburo ve-tsiyyuro, she-ha-Bina po'elet be-chesed bi-shnei po'alim u-mashpi'im.",
  "Manad: it points to when Moses went up on high, and it is already spelled out with its joining and its form, that Binah works in lovingkindness through two workers, and they let flow.",
  "Manad points to Moses' going up on high. This has already been spelled out, with its make-up and its form: Binah works in lovingkindness through two workings, and they let the flow come down.",
- "Moses went up to receive the Torah (Exodus 19-24; Psalm 68:19, 'you went up on high'). The print has בכ׳ for בב׳, 'two', b and k look alike in this type; v reads 'two'.",
+ "Moses went up to receive the Torah (Exodus 19-24; Psalm 68:19, 'you went up on high'). בב is 'in two', the second ב being the number 2.",
  {"p": True, "nmw": ["מנד"]}),
 ]

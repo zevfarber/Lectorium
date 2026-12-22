@@ -51,9 +51,9 @@ U = [
  "Song of Songs 6:11. The 'nut' was a favourite image of the German pietists for the mysteries of the divine chariot.",
  {}),
 # 6
-("לכן וידא על כנפי הרוח, שהם קלים; שהרוח ראש לכל הבריו׳, ואין הרוח שולט אלא במקום רווח; לכן נקרא רוח.",
- "לָכֵן וַיֵּדֶא עַל כַּנְפֵי הָרוּחַ שֶׁהֵם קַלִּים שֶׁהָרוּחַ רֹאשׁ לְכָל הַבְּרִיּוֹת וְאֵין הָרוּחַ שׁוֹלֵט אֶלָּא בְּמָקוֹם רֶוַח לָכֵן נִקְרָא רוּחַ",
- "Lakhen va-yede al kanfei ha-ru'ach, she-hem kalim; she-ha-ru'ach rosh le-khol ha-briyot, ve-ein ha-ru'ach sholet ela be-makom revach; lakhen nikra ru'ach.",
+("לכך וידא על כנפי הרוח, שהם קלים; שהרוח ראש לכל הבריו׳, ואין הרוח שולט אלא במקום רווח; לכך נקרא רוח.",
+ "לְכָךְ וַיֵּדֶא עַל כַּנְפֵי הָרוּחַ שֶׁהֵם קַלִּים שֶׁהָרוּחַ רֹאשׁ לְכָל הַבְּרִיּוֹת וְאֵין הָרוּחַ שׁוֹלֵט אֶלָּא בְּמָקוֹם רֶוַח לְכָךְ נִקְרָא רוּחַ",
+ "Lekhakh va-yede al kanfei ha-ru'ach, she-hem kalim; she-ha-ru'ach rosh le-khol ha-briyot, ve-ein ha-ru'ach sholet ela be-makom revach; lekhakh nikra ru'ach.",
  "Therefore 'and he flew on the wings of the wind', for they are light; for the spirit is head to all the creatures, and the spirit does not rule except in a place of space; therefore it is called ruach.",
  "So 'he soared on the wings of the wind', for they are light. Spirit is the chief of all creatures, and it holds sway only where there is open space (revach); that is why it is called ruach.",
  "Psalm 18:11. The play is on רוח, 'spirit, wind', and רווח, 'space'.",

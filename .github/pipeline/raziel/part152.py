@@ -18,11 +18,11 @@ U = [
  "We cannot read רבון with confidence; it may be a corruption of כבנין, 'like a building'. On Okeanos see part 137.",
  {"nmw": ["אוקיינוס"]}),
 # 3
-("וזה הגבוה פתוח חלונות חלונות במזרח וחלונות חלונות במערב, ממקום מזרח תקופת תשרי שהוא מזרחי דרומי של תקופת טבת ועד המזרחי התיכוני והאמצעי של תקופת תמוז.",
+("וזה הגבוה פתוח חלונות חלונות במזרח וחלונות חלונות במערב, ממקום מזרח תקופת תשרי שהוא מזרחי דרומי של תקופת טבת ועוד המזרחי התיכוני והאמצעי של תקופת תמוז.",
  "וְזֶה הַגָּבוֹהַּ פָּתוּחַ חַלּוֹנוֹת חַלּוֹנוֹת בַּמִּזְרָח וְחַלּוֹנוֹת חַלּוֹנוֹת בַּמַּעֲרָב מִמְּקוֹם מִזְרַח תְּקוּפַת תִּשְׁרֵי שֶׁהוּא מִזְרָחִי דְּרוֹמִי שֶׁל תְּקוּפַת טֵבֵת וְעַד הַמִּזְרָחִי הַתִּיכוֹנִי וְהָאֶמְצָעִי שֶׁל תְּקוּפַת תַּמּוּז",
  "Ve-ze ha-gavoha patuach chalonot chalonot ba-mizrach ve-chalonot chalonot ba-ma'arav, mi-mekom mizrach tekufat Tishri she-hu mizrachi deromi shel tekufat Tevet ve-ad ha-mizrachi ha-tikhoni ve-ha-emtsa'i shel tekufat Tammuz.",
  "And this high [rim] is open, windows upon windows in the east and windows upon windows in the west, from the place of the rising of the Tishri season, which is south-east of the Tevet season, and up to the middle and central east of the Tammuz season.",
  "This high rim is pierced with row upon row of windows in the east and in the west, running from the sunrise of the autumn equinox, by way of the south-east of the winter solstice, to the eastern point of the summer solstice.",
- "Tishri, Tevet and Tammuz are the autumn equinox, winter solstice and summer solstice. The order of places is confused in the print and we translate it as it stands. An ink blot after ועד may hide a short word.",
+ "Tishri, Tevet and Tammuz are the autumn equinox, winter solstice and summer solstice. The order of places is confused in the print and we translate it as it stands.",
  {}),
 ]

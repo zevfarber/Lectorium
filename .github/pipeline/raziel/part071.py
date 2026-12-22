@@ -11,28 +11,28 @@ EMEND = []
 
 U = [
 # 1
-("וגם הרקיע מקיף ג״ע לעניין זוהר, וחוץ לקליפו׳ רמעל׳ כסא הכבוד ולמט׳ רוח סערה, ואין דבר מקיף את הקליפו׳:",
- "וְגַם הָרָקִיעַ מַקִּיף גַּן־עֵדֶן לְעִנְיַן זֹהַר וְחוּץ לַקְּלִיפּוֹת לְמַעְלָה כִּסֵּא הַכָּבוֹד וּלְמַטָּה רוּחַ סְעָרָה וְאֵין דָּבָר מַקִּיף אֶת הַקְּלִיפּוֹת",
- "Ve-gam ha-raki'a makkif Gan-Eden le-inyan zohar, ve-chuts la-kelippot le-ma'la kisse ha-kavod u-le-matta ruach se'ara, ve-ein davar makkif et ha-kelippot.",
+("וגם הרקיע מקיף ג״ע לעניין זוהר, וחוץ לקליפו׳ למעל כסא הכבוד ולמט׳ רוח סערה, ואין דבר מקיף את הקליפו׳:",
+ "וְגַם הָרָקִיעַ מַקִּיף גַּן־עֵדֶן לְעִנְיַן זֹהַר וְחוּץ לַקְּלִיפּוֹת לְמַעַל כִּסֵּא הַכָּבוֹד וּלְמַטָּה רוּחַ סְעָרָה וְאֵין דָּבָר מַקִּיף אֶת הַקְּלִיפּוֹת",
+ "Ve-gam ha-raki'a makkif Gan-Eden le-inyan zohar, ve-chuts la-kelippot le-ma'al kisse ha-kavod u-le-matta ruach se'ara, ve-ein davar makkif et ha-kelippot.",
  "And also the firmament surrounds the Garden of Eden as regards brightness; and outside the shells, above, the Throne of Glory, and below, a storm wind; and no thing surrounds the shells.",
  "The firmament also encloses the Garden of Eden with its radiance. Outside the shells, above them, is the Throne of Glory, and below them a storm wind; and nothing at all encloses the shells.",
- "The storm wind: Ezekiel 1:4. ג״ע is the abbreviation of גן עדן. רמעל׳ is read למעלה, 'above' (printed with ר); ולמט׳ is the abbreviation of ולמטה, 'and below'; לקליפו׳ and הקליפו׳ of הקליפות, 'the shells'.",
+ "The storm wind: Ezekiel 1:4. ג״ע is the abbreviation of גן עדן. ולמט׳ is the abbreviation of ולמטה, 'and below'; לקליפו׳ and הקליפו׳ of הקליפות, 'the shells'.",
  {"p": True}),
 # 2
-("כי בפנים ג״ע וגיהנ׳ וארוקין בזה העול׳, ודרך יש לנהר דינור שנכנ׳ קצת בגיהנ׳:",
+("כי בפנים ג״ע וגיהנ׳ ואדוקין בזה העול׳, ודרך יש לנהר דינור שנכנ׳ קצת בגיהנ׳:",
  "כִּי בִּפְנִים גַּן־עֵדֶן וְגֵיהִנֹּם וַאֲדוּקִין בָּזֶה הָעוֹלָם וְדֶרֶךְ יֵשׁ לִנְהַר דִּינוּר שֶׁנִּכְנָס קְצָת בְּגֵיהִנֹּם",
  "Ki bi-fnim Gan-Eden ve-Geihinnom va-adukin ba-ze ha-olam, ve-derekh yesh li-nhar dinur she-nikhnas ketsat be-Geihinnom.",
  "For inside are the Garden of Eden and Gehinnom, and joined to this world; and there is a way for the river of fire, which enters a little into Gehinnom.",
  "For the Garden of Eden and Gehinnom are inside, joined to this world; and the river of fire has a channel by which it runs a little way into Gehinnom.",
- "The print has וארוקין; it is read ואדוקין, 'joined, attached' (ר and ד look alike). The river of fire comes down on the heads of the wicked in Gehinnom: Talmud Hagigah 13b. וגיהנ׳ and בגיהנ׳ are abbreviations of גיהנם; שנכנ׳ of שנכנס.",
+ "The river of fire comes down on the heads of the wicked in Gehinnom: Talmud Hagigah 13b. וגיהנ׳ and בגיהנ׳ are abbreviations of גיהנם; שנכנ׳ of שנכנס.",
  {}),
 # 3
-("והמזלו׳ אצל הנה׳ דינור, וכו טובלין:",
+("והמזלו׳ אצל הנה׳ דינור, ובו טובלין:",
  "וְהַמַּזָּלוֹת אֵצֶל הַנָּהָר דִּינוּר וּבוֹ טוֹבְלִין",
  "Ve-ha-mazzalot etsel ha-nahar dinur, u-vo tovlin.",
  "And the constellations are beside the river Dinur, and in it they immerse.",
  "The constellations stand beside the river of fire, and they bathe in it.",
- "הנה׳ is the abbreviation of הנהר, 'the river'. וכו is read ובו, 'and in it' (כ and ב look alike). Compare Genesis Rabbah 78:1, where angels are made each day out of the river of fire.",
+ "הנה׳ is the abbreviation of הנהר, 'the river'. Compare Genesis Rabbah 78:1, where angels are made each day out of the river of fire.",
  {}),
 # 4
 ("ועלה אחד מששים בגן, וגן אחד מס׳ בעדן, ועדן א׳ מס׳ בגיהנם:",

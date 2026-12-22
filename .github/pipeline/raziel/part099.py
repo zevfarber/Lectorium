@@ -6,7 +6,9 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (1, "לרעות", "לראות"),
+]
 
 U = [
 # 1
@@ -15,7 +17,7 @@ U = [
  "U-ma she-patach tsafon? She-bo yareda shekhina levalbel ha-lashon: va-yered Adonay lir'ot et ha-ir ve-gomer.",
  "And why did he open the north? For through it the Presence came down to confuse the language: 'and the LORD came down to see the city', etc.",
  "Why was the north left open? Because through it the Presence came down to confuse the languages, as it is written, 'The LORD came down to see the city' and so on.",
- "Genesis 11:5, the tower of Babel. וגומר, 'and so on', points to the rest of the verse. The north is the open quarter of the last part.",
+ "Genesis 11:5, the tower of Babel. וגומר, 'and so on', points to the rest of the verse. The north is the open quarter of the last part. The print has לרעות for לראות.",
  {"p": True}),
 # 2
 ("ירד לסיני, וירד ה׳ על הר סיני,",

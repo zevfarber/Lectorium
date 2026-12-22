@@ -1,5 +1,7 @@
 # raziel-203: scan p. 42 lines 32-36 (fol. 21b). More rain signs from the moon: dark horns on the third and fourth days, a red ring, a dark spot at the full, two or three halos.
-EMEND = []
+EMEND = [
+    (5, "סביסותיה", "סביבותיה"),
+]
 U = [
 # 1
 ("ועוד אשכילך להבין דאם יהיה סתיו או גשם מאותות הלבנה: ביום שלישי שלבנה חדשה ממולד שלה, אם יהיו קרני הלבנה כמו פחים וחשוכים ועלוטים, זה האות יגיד על גשם מטרות.",
@@ -39,6 +41,6 @@ U = [
  "Ve-im yihye mi-kol sevivoteha kemo goren agulla, o shenayim o shelosha agullot, ze yaggid al setav ve-geshem gadol.",
  "And if there is all around it something like a round threshing floor, or two or three round ones, this tells of rainy season and great rain.",
  "If a round halo surrounds it, or two or three, it foretells the rainy season and heavy rain.",
- "Compare part 199, where two or three halos foretell rain and wind.",
+ "Compare part 199, where two or three halos foretell rain and wind. The print has סביסותיה for סביבותיה.",
  {}),
 ]

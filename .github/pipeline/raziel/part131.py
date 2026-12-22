@@ -10,20 +10,20 @@ EMEND = []
 
 U = [
 # 1
-("חמה אש. כוכ״ב חורב. צד״ק רוח. נוג״ה מטר. לבנ״ה צינן. שבת״י יותר מכנה. מארי״ם רותח.",
- "חַמָּה אֵשׁ כּוֹכָב חֹרֶב צֶדֶק רוּחַ נֹגַהּ מָטָר לְבָנָה צִנָּן שַׁבְּתַאי יוֹתֵר מַכָּה מַאְדִּים רוֹתֵחַ",
- "Chamma esh. Kokhav chorev. Tsedek ruach. Nogah matar. Levana tsinnan. Shabbetai yoter makka. Ma'dim rote'ach.",
- "The Sun: fire. Mercury: drought. Jupiter: wind. Venus: rain. The Moon: chill. Saturn: more (?) ... Mars: boiling.",
- "The Sun brings fire; Mercury, drought; Jupiter, wind; Venus, rain; the Moon, cold; Saturn, [?]; Mars, scorching heat.",
- "חמה is set in large type in the margin and also begins the list. The entries are divided by raised dots. We cannot read Saturn's entry, יותר מכנה, with confidence; מכנה is read מכה, 'a blow', a guess. צינן is 'chill', as in צינה.",
+("חמה אש. כוכ״ב חורב. צד״ק רוח. נוג״ה מטר. לבנ״ה צונן. שבת״י יותר ממנה. מארי״ם רותח.",
+ "חַמָּה אֵשׁ כּוֹכָב חֹרֶב צֶדֶק רוּחַ נֹגַהּ מָטָר לְבָנָה צִנָּן שַׁבְּתַאי יוֹתֵר מִמֶּנָּה מַאְדִּים רוֹתֵחַ",
+ "Chamma esh. Kokhav chorev. Tsedek ruach. Nogah matar. Levana tsinnan. Shabbetai yoter mimena. Ma'dim rote'ach.",
+ "The Sun: fire. Mercury: drought. Jupiter: wind. Venus: rain. The Moon: chill. Saturn: more than it Mars: boiling.",
+ "The Sun brings fire; Mercury, drought; Jupiter, wind; Venus, rain; the Moon, cold; Saturn, still more cold; Mars, scorching heat.",
+ "חמה is set in large type in the margin and also begins the list. The entries are divided by raised dots.",
  {"p": True, "nmw": ["חמה", "כוכ״ב", "צד״ק", "נוג״ה", "לבנ״ה", "שבת״י", "מארי״ם"]}),
 # 2
-("חמ״ה חלקי הארץ נוג׳. כוכ״ב דרום ארץ ככטאכ״ית. נוג״ה אר״ם. לבנ״ה שנער. צד״ק אר״ום. ומאדים כפתור. שבת״י הודו.",
- "חַמָּה חֶלְקֵי הָאָרֶץ נוֹג כּוֹכָב דְּרוֹם אֶרֶץ כְּכַטְאָכִית נֹגַהּ אֲרָם לְבָנָה שִׁנְעָר צֶדֶק אֱדוֹם וּמַאְדִּים כַּפְתּוֹר שַׁבְּתַאי הֹדּוּ",
- "Chamma chelkei ha-arets Nog. Kokhav derom erets Kekhatakhit. Nogah Aram. Levana Shin'ar. Tsedek Edom. U-Ma'dim Kaftor. Shabbetai Hoddu.",
- "The Sun: the parts of the land of Nog (?). Mercury: the south of the land of ... (?). Venus: Aram. The Moon: Shinar. Jupiter: Edom. And Mars: Caphtor. Saturn: India.",
- "Each planet's lands: the Sun, the regions of [?]; Mercury, the south of [?]; Venus, Aram; the Moon, Shinar; Jupiter, Edom; Mars, Caphtor; Saturn, India.",
- "These are the 'seven lands' of part 128. We cannot read נוג׳ or ככטאכ״ית with confidence; they are given as printed, with vowels guessed. Aram is Syria, Shinar is Babylonia, Caphtor is the Bible's name for Crete or the Aegean, Hoddu is India (Esther 1:1). אר״ום is read אדום, Edom (ר and ד look alike in this type); in medieval Hebrew Edom often stands for Rome and Christendom.",
+("חמ״ה חלקי הארץ גוג. כוכ״ב דרום ארץ כבטאב״ית. נוג״ה אר״ם. לבנ״ה שנער. צד״ק אר״ום. ומאדים כפתור. שבת״י הודו.",
+ "חַמָּה חֶלְקֵי הָאָרֶץ גּוֹג כּוֹכָב דְּרוֹם אֶרֶץ כְּבַטְאָבִית נֹגַהּ אֲרָם לְבָנָה שִׁנְעָר צֶדֶק אֱדוֹם וּמַאְדִּים כַּפְתּוֹר שַׁבְּתַאי הֹדּוּ",
+ "Chamma chelkei ha-arets Gog. Kokhav derom erets Kevat'avit. Nogah Aram. Levana Shin'ar. Tsedek Edom. U-Ma'dim Kaftor. Shabbetai Hoddu.",
+ "The Sun: the parts of the land of Gog. Mercury: the south of the land of ... (?). Venus: Aram. The Moon: Shinar. Jupiter: Edom. And Mars: Caphtor. Saturn: India.",
+ "Each planet's lands: the Sun, the regions of Gog; Mercury, the south of [?]; Venus, Aram; the Moon, Shinar; Jupiter, Edom; Mars, Caphtor; Saturn, India.",
+ "These are the 'seven lands' of part 128. We cannot read כבטאב״ית with confidence; they are given as printed, with vowels guessed. Aram is Syria, Shinar is Babylonia, Caphtor is the Bible's name for Crete or the Aegean, Hoddu is India (Esther 1:1). אר״ום is read אדום, Edom (ר and ד look alike in this type); in medieval Hebrew Edom often stands for Rome and Christendom.",
  {"p": True, "nmw": ["חמ״ה", "כוכ״ב", "נוג״ה", "לבנ״ה", "צד״ק", "ומאדים", "שבת״י"]}),
 # 3
 ("חמ״ה וצד״ק שולטין במזלות אש, וחמה ביום, צד״ק הלילה. נוג״ה ולבנה שולטין במזלות מים, נוג״ה ביום ולבנה בלילה.",

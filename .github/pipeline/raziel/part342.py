@@ -103,9 +103,9 @@ U = [
  "הע״הז and והע״ה are the print's abbreviations for העולם הזה, 'this world', and העולם הבא, 'the world to come'; the second is cut short in the print (unit 17 has the fuller העה״ב). מלמד, 'it teaches', is the formula that draws a lesson from a verse.",
  {}),
 # 12
-("לכן נאמר בראשית.",
- "לָכֵן נֶאֱמַר בְּרֵאשִׁית",
- "Lakhen ne'emar bereshit.",
+("לכך נאמר בראשית.",
+ "לְכָךְ נֶאֱמַר בְּרֵאשִׁית",
+ "Lekhakh ne'emar bereshit.",
  "Therefore 'bereshit' is said.",
  "That is why it says 'bereshit'.",
  "",

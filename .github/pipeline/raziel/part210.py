@@ -10,12 +10,12 @@ U = [
  "Lamed is the only letter that rises above the line. We cannot read כנגד ה׳ המאורות with confidence: ה׳ may be the Name, as we read it, or the number five ('the five lights'); 'the lights' may be a heading for what follows.",
  {"p": True}),
 # 2
-("במאמ׳ יהי אור, זהו נהר דינור שממנו הולכי׳ כל המאורו׳, כדאמרינן בהוראה: אלמלא זנב כימה בנהר דינור אין כריה יכולה לעמוד בקור.",
- "בְּמַאֲמַר יְהִי אוֹר זֶהוּ נְהַר דִּינוּר שֶׁמִּמֶּנּוּ הוֹלְכִים כָּל הַמְּאוֹרוֹת כִּדְאָמְרִינַן בַּהוֹרָאָה אִלְמָלֵא זְנַב כִּימָה בִּנְהַר דִּינוּר אֵין בְּרִיָּה יְכוֹלָה לַעֲמוֹד בַּקֹּר",
- "Be-ma'amar yehi or, zehu nehar dinur she-mimmennu holekhim kol ha-me'orot, ki-d'amrinan ba-hora'a: ilmale zenav Kima bi-nhar dinur ein beriyya yekhola la'amod ba-kor.",
- "At the saying 'let there be light': that is the River of Fire, from which all the lights go, as we say in the teaching: were it not for the tail of Kimah in the River of Fire, no creature could stand the cold.",
- "The word 'Let there be light' made the River of Fire, from which all the lights come. As the teaching has it: if Kimah's tail did not lie in the River of Fire, no creature could survive the cold.",
- "Genesis 1:3. The River of Fire (nehar dinur) is from Daniel 7:10. Berakhot 58b has 'were it not for the tail of Scorpio lying in the River of Fire, no creature could survive a scorpion's sting', and 'were it not for the heat of Kimah the world could not survive the cold of Scorpio'; this sentence joins the two. The print has כריה for בריה, 'creature' (כ for ב). We cannot read בהוראה with confidence; we take it as 'in the teaching'.",
+("במאמ׳ יהי אור, זהו נהר דינור שממנו הולכי׳ כל המאורו׳, כדאמרינן בהרואה: אלמלא זנב כימה בנהר דינור אין בריה יכולה לעמוד בקור.",
+ "בְּמַאֲמַר יְהִי אוֹר זֶהוּ נְהַר דִּינוּר שֶׁמִּמֶּנּוּ הוֹלְכִים כָּל הַמְּאוֹרוֹת כִּדְאָמְרִינַן בְּהָרוֹאֶה אִלְמָלֵא זְנַב כִּימָה בִּנְהַר דִּינוּר אֵין בְּרִיָּה יְכוֹלָה לַעֲמוֹד בַּקֹּר",
+ "Be-ma'amar yehi or, zehu nehar dinur she-mimmennu holekhim kol ha-me'orot, ki-d'amrinan be-ha-ro'e: ilmale zenav Kima bi-nhar dinur ein beriyya yekhola la'amod ba-kor.",
+ "At the saying 'let there be light': that is the River of Fire, from which all the lights go, as we say in 'He who sees': were it not for the tail of Kimah in the River of Fire, no creature could stand the cold.",
+ "The word 'Let there be light' made the River of Fire, from which all the lights come. As the Talmud says in the chapter 'He who sees': if Kimah's tail did not lie in the River of Fire, no creature could survive the cold.",
+ "הרואה, 'He who sees', is the last chapter of the tractate Berakhot; the saying is on folio 58b.",
  {"nmw": ["כימה"]}),
 # 3
 ("ולכן חמה ולבנה וכוכבי׳ נראין אדומ׳; ומה שאתה הולכות חמה ביום, היתה הולכות נהר דינור.",

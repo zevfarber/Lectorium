@@ -7,7 +7,11 @@
 # of Moses. Names 64-72 follow without a paragraph of their own; the seventy-second (מום) closes the list with God who
 # feeds and sustains all and whom the kings of the earth praise (Psalm 148:11). The next paragraph (ועתה, line 30) is a
 # new section. Many entries are obscure, and the notes say so.
-EMEND = []
+EMEND = [
+    (17, "כב זה", "ג״כ זה"),
+    (34, "ת במחשבה", "ח׳ במחשבה"),
+    (41, "ווה", "וזה"),
+]
 U = [
 # 1 (Amam)
 ("עמם מורה שבעים כתות תחת השם, ומהם כח לז׳ ככבי לכת המנענים ה׳ למערכת:",
@@ -143,7 +147,7 @@ U = [
  "Metsar more gam ken ze Adonai keneged ze, ve-hu koach echad:",
  "Metsar indicates likewise: this, Adonai, against this, and it is one power.",
  "Metsar likewise shows this name and Adonai set against each other, and they are one power.",
- "מצר (Metsar), the sixtieth name, in the right margin. ג״כ is the abbreviation of גם כן, 'also, likewise' (printed like ג״ב; ב and כ are alike in this font). אד״ני, Adonai, is printed with ר for ד and the printer's strokes. 'This … against this' is not explained; it may mean the four-letter name and Adonai, the name as written and as read aloud (Pesahim 50a), which together are one. That reading is a guess.",
+ "מצר (Metsar), the sixtieth name, in the right margin. ג״כ is the abbreviation of גם כן, 'also, likewise'. אד״ני, Adonai, is printed with ר for ד and the printer's strokes. 'This … against this' is not explained; it may mean the four-letter name and Adonai, the name as written and as read aloud (Pesahim 50a), which together are one. That reading is a guess. The print has כב for ג״כ.",
  {"p": True, "nmw": ["מצר", "אד״ני"]}),
 # 18 (Vamav)
 ("ומב מורה כי השם נותן כח בשעות להנהיגם יומם ולילה, ממזרח למערב:",
@@ -234,19 +238,19 @@ U = [
  "מחי (Mechi), the sixty-fourth name, inside the line in large type. The angels' sanctification above and Israel's below are matched in the Kedushah prayer; 'the ministering angels do not say their song above until Israel says it below' (Hullin 91b). שמקדשי׳ is the printer's abbreviation of שמקדשים. כדי כח is printed so; כח looks out of place and may be a stray word. ויהיה למשכן אחד echoes Exodus 26:6, והיה המשכן אחד, 'and the tabernacle shall be one'.",
  {"p": True, "nmw": ["מחי"]}),
 # 29 (Damav)
-("דמב מורה כשם שמאירי׳ ז׳ כתות למעלה, גם כן שבע למטה מאירים לפני השם בצדקת׳, וכן כל צדיק.",
- "דַּמַב מוֹרֶה כְּשֵׁם שֶׁמְּאִירִים שֶׁבַע כִּתּוֹת לְמַעְלָה גַּם כֵּן שֶׁבַע לְמַטָּה מְאִירִים לִפְנֵי הַשֵּׁם בְּצִדְקָתָם וְכֵן כָּל צַדִּיק",
- "Damav more ke-shem she-me'irim sheva kittot le-ma'la, gam ken sheva le-matta me'irim lifnei ha-Shem be-tsidkatam, ve-khen kol tsaddik:",
+("דמב מורה כשם שמאירי׳ ז׳ כתות למעלה, גם כן שבע למטה מאירים לפני השם בצדקת׳, וכך כל צדיק.",
+ "דַּמַב מוֹרֶה כְּשֵׁם שֶׁמְּאִירִים שֶׁבַע כִּתּוֹת לְמַעְלָה גַּם כֵּן שֶׁבַע לְמַטָּה מְאִירִים לִפְנֵי הַשֵּׁם בְּצִדְקָתָם וְכָךְ כָּל צַדִּיק",
+ "Damav more ke-shem she-me'irim sheva kittot le-ma'la, gam ken sheva le-matta me'irim lifnei ha-Shem be-tsidkatam, ve-khakh kol tsaddik:",
  "Damav indicates [that] just as seven classes shine above, so also seven below shine before the Name in their righteousness, and so every righteous [one].",
  "Damav shows that as seven companies shine on high, so seven below shine before the Name in their righteousness, and so does every righteous man.",
  "דמב (Damav), the sixty-fifth name, inside the line in large type. ז׳ = 7. The seven classes (כתות) of the righteous who will stand before God, their faces shining like the sun, the moon and the stars, are in Sifre Deuteronomy 10 and Leviticus Rabbah 30:2. כתות is printed with a mark inside, as in unit 1. שמאירי׳ and בצדקת׳ are the printer's abbreviations of שמאירים and בצדקתם. The last words, 'and so every righteous man', end the line, and the print gives no more; the thought seems cut short. צדיק is printed like צדים (worn type). The closing full stop is the editor's.",
  {"p": True, "nmw": ["דמב"]}),
 # 30 (Manak)
-("מנק מורה כי בע׳ חילות אלה כתות סביב לכסא, הם משליחות השם תמיד, ומהם משפיע בג״ע כח האלהית:",
- "מַנַק מוֹרֶה כִּי בְּשִׁבְעִים חֲיָלוֹת אֵלֶּה כִּתּוֹת סָבִיב לַכִּסֵּא הֵם מִשְּׁלִיחוּת הַשֵּׁם תָּמִיד וּמֵהֶם מַשְׁפִּיעַ בְּגַן־עֵדֶן כֹּחַ הָאֱלֹהִית",
- "Manak more ki be-shiv'im chayalot elle kittot saviv la-kisse, hem mi-shelichut ha-Shem tamid, u-mehem mashpi'a be-Gan Eden koach ha-elohit:",
- "Manak indicates that in seventy hosts these classes [are] around the throne; they [are] of the mission of the Name always, and from them flows into the Garden of Eden the divine power.",
- "Manak shows that these companies stand around the throne in seventy hosts; they are always on the Name's errands, and from them the divine power flows into the Garden of Eden.",
+("מנק מורה כי בע׳ חיילות אלה כחות סביב לכסא, הם משליחות השם תמיד, ומהם משפיע בג״ע כח האלהית:",
+ "מַנַק מוֹרֶה כִּי בְּשִׁבְעִים חֲיָלוֹת אֵלֶּה כֹּחוֹת סָבִיב לַכִּסֵּא הֵם מִשְּׁלִיחוּת הַשֵּׁם תָּמִיד וּמֵהֶם מַשְׁפִּיעַ בְּגַן־עֵדֶן כֹּחַ הָאֱלֹהִית",
+ "Manak more ki be-shiv'im chayalot elle kochot saviv la-kisse, hem mi-shelichut ha-Shem tamid, u-mehem mashpi'a be-Gan Eden koach ha-elohit:",
+ "Manak indicates that in seventy hosts these powers [are] around the throne; they [are] of the mission of the Name always, and from them flows into the Garden of Eden the divine power.",
+ "Manak shows that these powers stand around the throne in seventy hosts; they are always on the Name's errands, and from them the divine power flows into the Garden of Eden.",
  "מנק (Manak), the sixty-sixth name, in the right margin. בע׳ is read 'in seventy' (ע׳ = 70), taking up the seventy companies of unit 1; it is not certain. בג״ע is the abbreviation of בגן עדן, 'in the Garden of Eden'. כח האלהית, 'the divine power', has a feminine adjective after כח, as in units 13-15. Angels as God's messengers: מלאך means 'messenger'.",
  {"p": True, "nmw": ["מנק"]}),
 # 31 (Aya)
@@ -274,12 +278,12 @@ U = [
  "ראה (Re'eh), the sixty-ninth name, inside the line in large type. 'Here' and 'the prophet' are not named; unit 35, 'he called him a child', points to Isaiah 9:5, כי ילד ילד לנו (the second ילד pointed יֻלַּד) בן נתן לנו … ויקרא שמו פלא יועץ אל גבור אביעד שר שלום, 'for a child is born to us, a son is given to us … and his name is called Wonderful, Counsellor, God, Mighty, Father of eternity, Prince of peace'. The ten sefirot are the ten powers of Sefer Yetsirah (1:2) and of Kabbalah. יתעלה, 'may he be exalted', is the usual blessing after God's name.",
  {"p": True, "nmw": ["ראה", "האל"]}),
 # 34
-("כי הם ח׳ במחשבה, והג׳ הכח מהו׳, והם עשרה, שהם שמונה במחשבה;",
- "כִּי הֵם שְׁמוֹנֶה בְּמַחֲשָׁבָה וְהַשְּׁלֹשָׁה הַכֹּחַ מַהוּת וְהֵם עֲשָׂרָה שֶׁהֵם שְׁמוֹנֶה בְּמַחֲשָׁבָה",
- "ki hem shemone be-machashava, ve-ha-shelosha ha-koach mahut, ve-hem asara, she-hem shemone be-machashava;",
- "for they [are] eight in thought, and the three the power [of] essence(?), and they [are] ten, that they [are] eight in thought;",
- "for they are eight in thought, and the three are the power of the essence (?), and they are ten, of which eight are in thought;",
- "Not understood. ח׳ = 8, ג׳ = 3. The eight may be the words of the name in Isaiah 9:5 (פלא יועץ אל גבור אביעד שר שלום: seven words, eight if אבי עד is split), but eight and three make eleven, not ten, and the arithmetic is not explained. מהו׳ is an abbreviation that is not clear; it is voiced and translated as מהות, 'essence', which is only a guess.",
+("כי הם ח׳ במחשבה, והג׳ הכח מהז׳, והם עשרה, שהם שמונה במחשבה;",
+ "כִּי הֵם שְׁמוֹנֶה בְּמַחֲשָׁבָה וְהַשְּׁלֹשָׁה הַכֹּחַ מֵהַשִּׁבְעָה וְהֵם עֲשָׂרָה שֶׁהֵם שְׁמוֹנֶה בְּמַחֲשָׁבָה",
+ "ki hem shemone be-machashava, ve-ha-shelosha ha-koach me-ha-shiv'a, ve-hem asara, she-hem shemone be-machashava;",
+ "for they [are] eight in thought, and the three the power from the seven, and they [are] ten, that they [are] eight in thought;",
+ "for they are eight in thought, and the three are the power from the seven, and they are ten, of which eight are in thought;",
+ "Not understood. ח׳ = 8, ג׳ = 3. The eight may be the words of the name in Isaiah 9:5 (פלא יועץ אל גבור אביעד שר שלום: seven words, eight if אבי עד is split), but eight and three make eleven, not ten, and the arithmetic is not explained. The print has ת for ח׳.",
  {}),
 # 35
 ("וקרא אותו ילד בעבור השפע, וכן בעבור הכח, כי הבן הוא איש, ואיש הוא עליון:",
@@ -330,12 +334,12 @@ U = [
  "The verse is Joel 3:3, ונתתי מופתים בשמים ובארץ, 'and I will give wonders in the heavens and on the earth'; the print has ונתנו, 'and they gave', and the verse is kept as printed; ונתנו could also be pointed וְנִתְּנוּ, 'and wonders were given'. מכות גדולות ונאמנות is Deuteronomy 28:59, said there of the curses. ונאמנות is printed with a first letter like ת (ו and נ run together); read by sense.",
  {}),
 # 41
-("וזהו שכתוב: כה תאמר אל בני ישראל אהי״ה שלחני, וזה שמי לעולם, לכל באי העה״ז, ולעולמי עד, וזה זכרי לדור ודור, לתחיית המתים,",
+("וזהו שכתוב: כה תאמר אל בני ישראל אהי״ה שלחני, זה שמי לעולם, לכל באי העה״ז, ולעולמי עד, וזה זכרי לדור ודור, לתחיית המתים,",
  "וְזֶהוּ שֶׁכָּתוּב כֹּה תֹאמַר אֶל בְּנֵי יִשְׂרָאֵל אֶהְיֶה שְׁלָחַנִי וְזֶה שְׁמִי לְעוֹלָם לְכָל בָּאֵי הָעוֹלָם־הַזֶּה וּלְעוֹלְמֵי עַד וְזֶה זִכְרִי לְדוֹר וָדוֹר לִתְחִיַּת הַמֵּתִים",
  "ve-zehu she-katuv: ko tomar el benei Yisra'el Ehye shelachani, ve-ze shemi le-olam, le-khol ba'ei ha-olam ha-ze, u-le-olmei ad, ve-ze zikhri le-dor va-dor, li-tchiyyat ha-metim,",
  "And this is what is written: 'Thus you shall say to the children of Israel, Ehyeh sent me', and 'this is my name forever': for all who come into this world, and to worlds without end; 'and this is my remembrance to generation and generation': to the resurrection of the dead,",
  "And this is what is written: 'Thus shall you say to the children of Israel: Ehyeh has sent me', and 'This is my name for ever', for all who come into this world, and for ever and ever; 'and this is my remembrance from generation to generation', until the resurrection of the dead,",
- "Exodus 3:14-15, with glosses woven in (the verse has לבני ישראל for the print's אל בני ישראל, and ends שלחני אליכם): 'for ever' is explained as 'for all who come into this world and for ever and ever', and 'from generation to generation' (the verse has לדר דר) as reaching to the resurrection. אהי״ה, Ehyeh ('I will be'), is written with the printer's strokes. העה״ז is the abbreviation of העולם הזה, 'this world'.",
+ "Exodus 3:14-15, with glosses woven in (the verse has לבני ישראל for the print's אל בני ישראל, and ends שלחני אליכם): 'for ever' is explained as 'for all who come into this world and for ever and ever', and 'from generation to generation' (the verse has לדר דר) as reaching to the resurrection. אהי״ה, Ehyeh ('I will be'), is written with the printer's strokes. The print has ווה for וזה.",
  {"nmw": ["אהי״ה"]}),
 # 42
 ("ודר דר ששת אלפים, כל ימי חייך, לעולם עד דור, לשמטה שנייה הב׳;",

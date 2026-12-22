@@ -2,13 +2,13 @@
 EMEND = []
 U = [
 # 1
-("וסולם נצב בשחקים וראשו מגיע לזבול; מלאכים קדושים י״א ושרים נכבדים ממונים עליו ועל שערי שחקים: רוח שערי צפון ששה שרים, לשערי דרום ששה שרים, לשערי מזרח ששה שרים, ולמערב ששה שרים; וברחי״אל שר הצבא ממונה עליו.",
- "וְסֻלָּם נִצָּב בַּשְּׁחָקִים וְרֹאשׁוֹ מַגִּיעַ לִזְבוּל מַלְאָכִים קְדוֹשִׁים אַחַד-עָשָׂר וְשָׂרִים נִכְבָּדִים מְמֻנִּים עָלָיו וְעַל שַׁעֲרֵי שְׁחָקִים רוּחַ שַׁעֲרֵי צָפוֹן שִׁשָּׁה שָׂרִים לְשַׁעֲרֵי דָּרוֹם שִׁשָּׁה שָׂרִים לְשַׁעֲרֵי מִזְרָח שִׁשָּׁה שָׂרִים וּלְמַעֲרָב שִׁשָּׁה שָׂרִים וּבַרְחִיאֵל שַׂר הַצָּבָא מְמֻנֶּה עָלָיו",
- "Ve-sullam nitsav ba-shechakim ve-rosho maggi'a li-Zvul; mal'akhim kedoshim achad-asar ve-sarim nikhbadim memunnim alav ve-al sha'arei shechakim: ruach sha'arei tsafon shisha sarim, le-sha'arei darom shisha sarim, le-sha'arei mizrach shisha sarim, u-le-ma'arav shisha sarim; u-Varchiel sar ha-tsava memunne alav.",
- "And a ladder stands in Shehakim and its head reaches to Zevul; eleven holy angels and noble princes are appointed over it and over the gates of Shehakim: the side of the northern gates, six princes; for the southern gates six princes; for the eastern gates six princes; and for the west six princes; and Barchiel, the captain of the host, is appointed over it.",
- "A ladder stands in Shehakim with its top reaching Zevul, the heaven above. Eleven holy angels and noble princes are set over it and over the gates of Shehakim: six princes at the northern gates, six at the southern, six at the eastern and six at the western; and Barchiel, captain of the host, is over it all.",
+("וסולם נצב בשחקים וראשו מגיע לזבול; מלאכים קדושים י״א ושרים נכבדים ממונים עליו ועל שערי שחקים: רוח שערי צפון ששה שרים, לשערי דרום ששה שרים, לשערי מזרח ששה שרים, ולמערב ששה שרים; וברזי״אל שר הצבא ממונה עליו.",
+ "וְסֻלָּם נִצָּב בַּשְּׁחָקִים וְרֹאשׁוֹ מַגִּיעַ לִזְבוּל מַלְאָכִים קְדוֹשִׁים אַחַד-עָשָׂר וְשָׂרִים נִכְבָּדִים מְמֻנִּים עָלָיו וְעַל שַׁעֲרֵי שְׁחָקִים רוּחַ שַׁעֲרֵי צָפוֹן שִׁשָּׁה שָׂרִים לְשַׁעֲרֵי דָּרוֹם שִׁשָּׁה שָׂרִים לְשַׁעֲרֵי מִזְרָח שִׁשָּׁה שָׂרִים וּלְמַעֲרָב שִׁשָּׁה שָׂרִים וּבַרְזִיאֵל שַׂר הַצָּבָא מְמֻנֶּה עָלָיו",
+ "Ve-sullam nitsav ba-shechakim ve-rosho maggi'a li-Zvul; mal'akhim kedoshim achad-asar ve-sarim nikhbadim memunnim alav ve-al sha'arei shechakim: ruach sha'arei tsafon shisha sarim, le-sha'arei darom shisha sarim, le-sha'arei mizrach shisha sarim, u-le-ma'arav shisha sarim; u-Varzi'el sar ha-tsava memunne alav.",
+ "And a ladder stands in Shehakim and its head reaches to Zevul; eleven holy angels and noble princes are appointed over it and over the gates of Shehakim: the side of the northern gates, six princes; for the southern gates six princes; for the eastern gates six princes; and for the west six princes; and Varziel, the captain of the host, is appointed over it.",
+ "A ladder stands in Shehakim with its top reaching Zevul, the heaven above. Eleven holy angels and noble princes are set over it and over the gates of Shehakim: six princes at the northern gates, six at the southern, six at the eastern and six at the western; and Varziel, captain of the host, is over it all.",
  "We cannot read the captain's name with confidence; it may be ברתיאל. Its vowels are a guess. י״א = eleven.",
- {"p": True, "nmw": ["וברחי״אל"]}),
+ {"p": True, "nmw": ["וברזי״אל"]}),
 # 2
 ("ולמה נקרא שחקים? ששם שוחקים מן לצדיקים, וטל ומטר, ויגיל לישראל בעולם הזה ובעולם הבא.",
  "וְלָמָּה נִקְרָא שְׁחָקִים שֶׁשָּׁם שׁוֹחֲקִים מָן לַצַּדִּיקִים וְטַל וּמָטָר וְיָגִיל לְיִשְׂרָאֵל בָּעוֹלָם הַזֶּה וּבָעוֹלָם הַבָּא",

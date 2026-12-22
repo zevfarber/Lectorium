@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("בימות החמה קרנותיו ופניו מביטות לארץ של אש, קרנותיו מביטות ופניו למעל׳ של ברד; אלולי חברד שהוא מכסה אותו היה העולם נשרף, שנ׳: ואין נסתר מחמתו.",
+("בימות החמה קרנותיו ופניו מביטות לארץ של אש, קרנותיו מביטות ופניו למעל׳ של ברד; אלולי הברד שהוא מכסה אותו היה העולם נשרף, שנ׳: ואין נסתר מחמתו.",
  "בִּימוֹת הַחַמָּה קַרְנוֹתָיו וּפָנָיו מַבִּיטוֹת לָאָרֶץ שֶׁל אֵשׁ קַרְנוֹתָיו מַבִּיטוֹת וּפָנָיו לְמַעְלָה שֶׁל בָּרָד אִלּוּלֵי הַבָּרָד שֶׁהוּא מְכַסֶּה אוֹתוֹ הָיָה הָעוֹלָם נִשְׂרָף שֶׁנֶּאֱמַר וְאֵין נִסְתָּר מֵחַמָּתוֹ",
  "Bi-ymot ha-chamma karnotav u-fanav mabbitot la-arets shel esh, karnotav mabbitot u-fanav le-ma'la shel barad; illulei ha-barad she-hu mekhasse oto haya ha-olam nisraf, she-ne'emar: ve-ein nistar me-chammato.",
  "In the days of summer, its rays and its face that look to the earth are of fire; its rays that look and its face upward are of hail; were it not for the hail that covers it, the world would have been burned, as it is said: and nothing is hidden from its heat.",
  "In summer the rays and face that it turns toward the earth are fire, and the rays and face it turns upward are hail. Without the hail covering it, the world would burn up, as Scripture says: nothing is hidden from its heat.",
- "Psalm 19:7. 'The days of the sun' (yemot ha-chamma) is the usual rabbinic name for summer, as 'the days of rain' is for winter. A sun with one face of fire and one of hail is an old midrashic picture. The print has חברד; ח and ה look alike in this type, and we read הברד.",
+ "Psalm 19:7. 'The days of the sun' (yemot ha-chamma) is the usual rabbinic name for summer, as 'the days of rain' is for winter. A sun with one face of fire and one of hail is an old midrashic picture.",
  {"p": True}),
 # 2
 ("ובחורף הופך את פניו של מעלה למטה; אלולי האש שמחמם פניו של ברד לא היה העולם יכול לעמוד מפני הקור, שנאמר: לפני קרתו מי יעמוד.",
@@ -26,12 +26,12 @@ U = [
  "The tent is from Psalm 19:5, 'for the sun He set a tent in them'. Part 173 gave the sun 366 windows; here the count is 365, the days of the solar year. We cannot read the last letter of נאה with confidence; the type is broken.",
  {}),
 # 4
-("לכך ס״ת של׳ שמותיו שס״ה: שמ״ש, תר״ס, חמ״ה.",
+("לכך ס״ת של׳ שמותיו שס״ה: שמ״ש, חר״ס, חמ״ה.",
  "לְכָךְ סוֹפֵי־תֵּבוֹת שְׁלֹשֶׁת שְׁמוֹתָיו שְׁלֹשׁ־מֵאוֹת־שִׁשִּׁים־וְחָמֵשׁ שֶׁמֶשׁ חֶרֶס חַמָּה",
  "Lekhakh sofei-tevot sheloshet shemotav shelosh-me'ot-shishim-ve-chamesh: shemesh, cheres, chamma.",
  "Therefore the final letters of its three names are three hundred and sixty-five: shemesh, cheres, chammah.",
  "That is why the last letters of its three names add up to three hundred and sixty-five: shemesh, cheres and chammah.",
- "The three Hebrew names of the sun are shemesh, cheres (Job 9:7) and chammah. Their final letters are shin (300), samekh (60) and he (5), which spell שס״ה, 365; the sum checks. The print has תר״ס; ת and ח look alike in this type, and we read חרס.",
+ "The three Hebrew names of the sun are shemesh, cheres (Job 9:7) and chammah. Their final letters are shin (300), samekh (60) and he (5), which spell שס״ה, 365; the sum checks. ת and ח look alike in this type, and we read חרס.",
  {}),
 # 5
 ("ובכל יום חמה ולבנה מכסות עיניהם מאורה של מעלה, ומשליכין בו חצים; וכשהוא יוצא הוא גבור, והוא חלש מעוונותיהן של בריות.",

@@ -1,5 +1,7 @@
 # raziel-229: scan p. 46 lines 20-25 (fol. 23b). Heading 'Peleg': 'God's channel is full of water' (Ps 65:10): God split the waters, half in the firmament and half in the Ocean; the firmament like a pool under a sweating dome; the upper waters exceed the lower by thirty measures; upper waters male, lower female, three fingerbreadths apart.
-EMEND = []
+EMEND = [
+    (2, "ומחמת", "ומחממת"),
+]
 U = [
 # 1
 ("פלג: פלג אלהים מלא מים, מלמד שפלג האלהים את המים ונותנן חצי ברקיע וחציים באוקיינוס.",
@@ -15,7 +17,7 @@ U = [
  "Ha-rakia dome li-vrekha, u-le-ma'la min ha-berekha kippa, u-mechammemet ha-berekha;",
  "The firmament is like a pool, and above the pool a dome, and it warms the pool;",
  "The firmament is like a pool with a dome above it, and the dome warms the pool;",
- "",
+ "The print has ומחמת for ומחממת.",
  {}),
 # 3
 ("כיפה מזעת, והיא מזעת טפין עבות, והם יורדים לתוך המים המלוחי׳.",
@@ -26,12 +28,12 @@ U = [
  "Like the lid over a heated pot, the dome collects drops that fall back as rain or into the sea.",
  {}),
 # 4
-("והמים העליוני׳ צלולי׳ מכל דבר, ומים העליוני׳ יתרים ממים התחתונים שלשים מרות; זהו בין מים למים: שלשי׳.",
+("והמים העליוני׳ צלולי׳ מכל דבר, ומים העליוני׳ יתרים ממים התחתונים שלשים מדות; זהו בין מים למים: שלשי׳.",
  "וְהַמַּיִם הָעֶלְיוֹנִים צְלוּלִים מִכָּל דָּבָר וּמַיִם הָעֶלְיוֹנִים יְתֵרִים מִמַּיִם הַתַּחְתּוֹנִים שְׁלֹשִׁים מִדּוֹת זֶהוּ בֵּין מַיִם לָמָיִם שְׁלֹשִׁים",
  "Ve-ha-mayim ha-elyonim tselulim mi-kol davar, u-mayim ha-elyonim yeterim mi-mayim ha-tachtonim sheloshim middot; zehu bein mayim la-mayim: sheloshim.",
  "And the upper waters are clear of every thing, and the upper waters exceed the lower waters by thirty measures; this is 'between water and water' (la-mayim): thirty.",
  "The upper waters are clear of everything, and they exceed the lower waters by thirty measures: that is 'between water and water' (la-mayim), where the lamed of la-mayim stands for thirty.",
- "Genesis 1:6. The print has מרות; we read מדות, 'measures' (ר printed for ד). The letter lamed has the value thirty; this seems to be the point, but we cannot read it with confidence.",
+ "Genesis 1:6. The letter lamed has the value thirty; this seems to be the point, but we cannot read it with confidence.",
  {}),
 # 5
 ("מים זה שיר למעלות: ל׳ מעלות, מה שיש למעלה מלמטה.",

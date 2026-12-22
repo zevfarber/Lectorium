@@ -10,9 +10,9 @@ U = [
  "The Wagon is the Great Bear. The print has הררומיים; we read הדרומיים, 'southern' (ר for ד).",
  {"p": True}),
 # 2
-("ובכח התלי מתגלגל מנהיג קצה העגלה הדבוק בטבעת התלי, ומתגלגל הגלגל המזלות הקבועים בגלגל ממזרח למערב, ומצפונית ממערב למזרח, מעולם ועד העולם.",
- "וּבְכֹחַ הַתְּלִי מִתְגַּלְגֵּל מַנְהִיג קְצֵה הָעֲגָלָה הַדָּבוּק בְּטַבַּעַת הַתְּלִי וּמִתְגַּלְגֵּל הַגַּלְגַּל הַמַּזָּלוֹת הַקְּבוּעִים בַּגַּלְגַּל מִמִּזְרָח לְמַעֲרָב וּמִצְּפוֹנִית מִמַּעֲרָב לְמִזְרָח מֵעוֹלָם וְעַד הָעוֹלָם",
- "U-vekhoach ha-Teli mitgalgel manhig ketseh ha-agalah ha-davuk be-tabba'at ha-Teli, u-mitgalgel ha-galgal ha-mazzalot ha-kevu'im ba-galgal mi-mizrach le-ma'arav, u-mi-tsefonit mi-ma'arav le-mizrach, me-olam ve-ad ha-olam.",
+("ומכח התלי מתגלגל מנהיג קצה העגלה הדבוק בטבעת התלי, ומתגלגל הגלגל המזלות הקבועים בגלגל ממזרח למערב, ומצפונית ממערב למזרח, מעולם ועד העולם.",
+ "וּמִכֹּחַ הַתְּלִי מִתְגַּלְגֵּל מַנְהִיג קְצֵה הָעֲגָלָה הַדָּבוּק בְּטַבַּעַת הַתְּלִי וּמִתְגַּלְגֵּל הַגַּלְגַּל הַמַּזָּלוֹת הַקְּבוּעִים בַּגַּלְגַּל מִמִּזְרָח לְמַעֲרָב וּמִצְּפוֹנִית מִמַּעֲרָב לְמִזְרָח מֵעוֹלָם וְעַד הָעוֹלָם",
+ "U-mi-koach ha-Teli mitgalgel manhig ketseh ha-agalah ha-davuk be-tabba'at ha-Teli, u-mitgalgel ha-galgal ha-mazzalot ha-kevu'im ba-galgal mi-mizrach le-ma'arav, u-mi-tsefonit mi-ma'arav le-mizrach, me-olam ve-ad ha-olam.",
  "And by the power of the Teli rolls the leader, the end of the Wagon that is fastened in the ring of the Teli, and the wheel rolls, the signs that are fixed in the wheel, from east to west, and northward from west to east, from ever and to ever.",
  "By the Teli's power the leading end of the Wagon, which is fastened to the Teli's ring, is turned; and so the wheel turns, with the signs fixed in it, from east to west, and on the north side from west to east, for ever.",
  "The sentence is hard to follow as printed. מנהיג, 'leader', seems to name the end of the Wagon that pulls; ומצפונית, 'and northward', may mean the turning as seen on the north side of the sky.",

@@ -11,16 +11,19 @@
 # ד/ר, ה/ח/ת, כ/מ/ב, ם/ס and ו/י look alike; such letters are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (27, "מאחר", "מאחד"),
+    (29, "לי והוא", "לו והוא"),
+]
 
 U = [
 # 1
-("ואל יהגה לב האדם בעצמו כשישמע שמשבחין אותו, ולא ישבח עצמו, דכתיב יהללך זר ולא פיך.",
- "וְאַל יֶהְגֶּה לֵב הָאָדָם בְּעַצְמוֹ כְּשֶׁיִּשְׁמַע שֶׁמְּשַׁבְּחִין אוֹתוֹ וְלֹא יְשַׁבַּח עַצְמוֹ דִּכְתִיב יְהַלֶּלְךָ זָר וְלֹא פִיךָ",
- "Ve-al yehge lev ha-adam be-atsmo ke-she-yishma she-meshabchin oto, ve-lo yeshabach atsmo, di-khtiv yehallelkha zar ve-lo fikha.",
- "And let not the heart of a man muse on himself when he hears that they praise him, and let him not praise himself, as it is written, 'let a stranger praise you and not your mouth'.",
- "A man should not let his heart dwell on himself when he hears himself praised, and he should not praise himself, as it is written, 'Let another praise you, and not your own mouth' (Prov 27:2).",
- "The last word of p. 17 is crushed against the margin; it is read כשישמע, 'when he hears', which the catchword at the foot of the page (שמשבחין, the first word of p. 18) supports. יהגה, 'muse, murmur', may be a misprint for יגבה, 'be lifted up' (the usual phrase for pride, 2 Chr 26:16); the sense is the same.",
+("ואל יהגה לב האדם בעצמו בשעה שמשבחן אותו, ולא ישבח עצמו, דכתיב יהללוך זר ולא פיך.",
+ "וְאַל יֶהְגֶּה לֵב הָאָדָם בְּעַצְמוֹ בְּשָׁעָה שֶׁמְּשַׁבְּחִין אוֹתוֹ וְלֹא יְשַׁבַּח עַצְמוֹ דִּכְתִיב יְהַלֶּלְךָ זָר וְלֹא פִיךָ",
+ "Ve-al yehge lev ha-adam be-atsmo be-sha'a she-meshabchin oto, ve-lo yeshabach atsmo, di-khtiv yehallelkha zar ve-lo fikha.",
+ "And let not the heart of a man muse on himself at the time that they praise him, and let him not praise himself, as it is written, 'let a stranger praise you and not your mouth'.",
+ "A man should not let his heart dwell on himself when others praise him, and he should not praise himself, as it is written, 'Let another praise you, and not your own mouth' (Prov 27:2).",
+ "The last word of p. 17 is crushed against the margin. יהגה, 'muse, murmur', may be a misprint for יגבה, 'be lifted up' (the usual phrase for pride, 2 Chr 26:16); the sense is the same.",
  {"p": True}),
 # 2
 ("אלא לחבירו ותלמידו, שילמוד מדרכיו, יוכל לשבח עצמו, שנאמ׳ ואהיה תמים עמו, כי שמרתי דרכי ה׳, נאם הגבר הוקם על;",
@@ -31,11 +34,11 @@ U = [
  "All three verses are David speaking of himself; the print has ואהיה where the psalm reads וָאֱהִי, 'and I was'.",
  {}),
 # 3
-("וכן במה הארכת ימים? ותגיד להם במה האריך, כדי שיעשה גם הם.",
- "וְכֵן בַּמֶּה הֶאֱרַכְתָּ יָמִים וְתַגִּיד לָהֶם בַּמֶּה הֶאֱרִיךְ כְּדֵי שֶׁיַּעֲשׂוּ גַּם הֵם",
- "Ve-khen ba-me he'erakhta yamim? Ve-tagid lahem ba-me he'erikh, kedei she-ya'asu gam hem.",
- "And so, 'by what did you lengthen days?' And you shall tell them by what he lengthened, so that they too will do.",
- "So too, when a sage is asked, 'How did you merit long life?', he may tell them how, so that they will do the same.",
+("וכן במה הארכת ימים? והגיד להם במה האריך, כדי שיעשה גם הם.",
+ "וְכֵן בַּמֶּה הֶאֱרַכְתָּ יָמִים וְהִגִּיד לָהֶם בַּמֶּה הֶאֱרִיךְ כְּדֵי שֶׁיַּעֲשׂוּ גַּם הֵם",
+ "Ve-khen ba-me he'erakhta yamim? Ve-higgid lahem ba-me he'erikh, kedei she-ya'asu gam hem.",
+ "And so, 'by what did you lengthen days?' And he told them by what he lengthened, so that they too will do.",
+ "So too, when a sage is asked, 'How did you merit long life?', he told them how, so that they will do the same.",
  "The Talmud tells of several sages asked 'by what have you lengthened your days?', who answer by listing their own good habits (Megillah 27b-28a). שיעשה (singular) is read as the plural שיעשו.",
  {}),
 # 4
@@ -176,12 +179,12 @@ U = [
  "And I will write the book called 'The Secret', to make known the might of the world's Creator.",
  None, {}),
 # 22
-("ואשרי הודעי, שכל מי שיודע רזו וירא ה׳ מובטח לו שה״א בן העולם הבא.",
- "וְאַשְׁרֵי יוֹדְעֵי שֶׁכָּל מִי שֶׁיּוֹדֵעַ רָזוֹ וִירֵא אֲדֹנָי מֻבְטָח לוֹ שֶׁהוּא בֶּן הָעוֹלָם הַבָּא",
- "Ve-ashrei yod'ei, she-kol mi she-yode'a razo vi-re Adonay muvtach lo she-hu ben ha-olam ha-ba.",
+("ואשרי היודעי, שכל מי שיודע רזו וירא ה׳ מובטח לו שה״א בן העולם הבא.",
+ "וְאַשְׁרֵי הַיּוֹדְעֵי שֶׁכָּל מִי שֶׁיּוֹדֵעַ רָזוֹ וִירֵא אֲדֹנָי מֻבְטָח לוֹ שֶׁהוּא בֶּן הָעוֹלָם הַבָּא",
+ "Ve-ashrei ha-yod'ei, she-kol mi she-yode'a razo vi-re Adonay muvtach lo she-hu ben ha-olam ha-ba.",
  "And happy are those who know, for whoever knows his secret and fears the LORD is promised that he is a son of the world to come.",
  "Happy are those who know it: whoever knows his secret and fears the LORD is assured of a share in the world to come.",
- "הודעי is printed for יודעי, 'those who know' (ה and י confused by the printer). שה״א = שהוא, 'that he is'.",
+ "שה״א = שהוא, 'that he is'.",
  {}),
 # 23
 ("ואכתוב לך על פה השערים כל מה שיש למעלה; וידע יחוד הכבוד, ותן לבבך על מוראו, ותשתחו לו, כי הוא אחד ואין שני לו, ברוך הוא:",
@@ -220,12 +223,12 @@ U = [
  "Ve-amar me-echad chad, u-me-ribo ribo, di-khtiv bi-Yechezkel ve-diber echad el echad, u-ve-Daniyel ktiv ve-ribo rivvan kodamohi yekumin;",
  "And he said, from 'echad', 'chad', and from 'ribo', 'ribbo', as it is written in Ezekiel, 'and one spoke to one', and in Daniel it is written, 'and ten thousand times ten thousand stood before him';",
  "Scripture also drops the alef: from אחד it makes חד, and from רבוא it makes רבו. So Ezekiel writes 'and one spoke to another' (Ezek 33:30), and Daniel, 'ten thousand times ten thousand stood before him' (Dan 7:10);",
- "In Ezekiel the verse actually reads וְדִבֶּר חַד אֶת אַחַד, with חד, 'one', spelled without its alef, which is the point here; the print quotes it as אחד אל אחד. Daniel's Aramaic has רִבּוֹ, 'ten thousand', without the alef of רבוא; the print spells the rest of the verse in its own way (Daniel: רִבְבָן קֳדָמוֹהִי יְקוּמוּן).",
+ "In Ezekiel the verse actually reads וְדִבֶּר חַד אֶת אַחַד, with חד, 'one', spelled without its alef, which is the point here; the print quotes it as אחד אל אחד. Daniel's Aramaic has רִבּוֹ, 'ten thousand', without the alef of רבוא; the print spells the rest of the verse in its own way (Daniel: רִבְבָן קֳדָמוֹהִי יְקוּמוּן). The print has מאחר for מאחד.",
  {}),
 # 28
-("הרי נופל האל״ף שה״א בראש המנוי אחד, שיאמר חד; רבו, ויפל א׳ שבסוף רבוא, שיאמר רבו.",
- "הֲרֵי נוֹפֵל הָאָלֶף שֶׁהוּא בְּרֹאשׁ הַמִּנּוּי אֶחָד שֶׁיֹּאמַר חַד רִבּוֹ וְיִפֹּל אָלֶף שֶׁבְּסוֹף רִבּוֹא שֶׁיֹּאמַר רִבּוֹ",
- "Harei nofel ha-alef she-hu be-rosh ha-minui echad, she-yomar chad; ribo, ve-yipol alef she-be-sof ribo, she-yomar ribo.",
+("הרי נופל האל״ף שהיא בראש המנוי אחד, שיאמר חד; רבו, ויפל א׳ שבסיף רבוא, שיאמר רבו.",
+ "הֲרֵי נוֹפֵל הָאָלֶף שֶׁהִיא בְּרֹאשׁ הַמִּנּוּי אֶחָד שֶׁיֹּאמַר חַד רִבּוֹ וְיִפֹּל אָלֶף שֶׁבְּסוֹף רִבּוֹא שֶׁיֹּאמַר רִבּוֹ",
+ "Harei nofel ha-alef she-hi be-rosh ha-minui echad, she-yomar chad; ribo, ve-yipol alef she-be-sof ribo, she-yomar ribo.",
  "So the alef falls, which is at the head of the number 'one', so that it says 'chad'; 'ribbo': and the alef that is at the end of 'ribo' falls, so that it says 'ribbo'.",
  "So the alef at the head of the number 'one' drops out, and it reads חד; and in רבו the alef at the end of רבוא drops out, and it reads רבו.",
  None, {}),
@@ -235,7 +238,7 @@ U = [
  "Ve-hodi'a li-vnei ha-adam she-hu echad ve-ein sheni lo, ve-hu rishon ve-hu acharon, ke-alef she-hu be-rosh ha-cheshbon u-ve-sof ha-cheshbon.",
  "And he made known to the sons of man that he is one and there is no second to him, and he is first and he is last, like alef, which is at the head of the count and at the end of the count.",
  "So he made known to mankind that he is one and has no second, that he is the first and the last, like alef, which stands at the start of the count and at its end.",
- None, {}),
+ "The print has לי for לו.", {}),
 # 30
 ("ועוד א׳ בראש א׳ב׳ ג׳ד׳, וא׳ בסוף תשר״ק צפע״ס; וקריאתו בג׳ אותיות, דהיינו אל״ף:",
  "וְעוֹד אָלֶף בְּרֹאשׁ אָלֶף־בֵּית גִּימֶל־דָּלֶת וְאָלֶף בְּסוֹף תַּשְׁרַק צַפְעַס וּקְרִיאָתוֹ בְּשָׁלֹשׁ אוֹתִיּוֹת דְּהַיְינוּ אָלֶף",
@@ -261,15 +264,15 @@ U = [
  "Printed with the letter shapes in mind: in square script the alef's strokes seem to face away from the letters that follow. The second ואחרון, 'and last', seems to be used as 'and finally'.",
  {}),
 # 33
-("כשברא העולם הפך פניו מן העולם, שנאמר וירא און ולא יתבונן, לפי שצפה בחרבן הבית, ואמר אין לי הנאה בעולמי, אסתיר פני ממנו.",
- "כְּשֶׁבָּרָא הָעוֹלָם הָפַךְ פָּנָיו מִן הָעוֹלָם שֶׁנֶּאֱמַר וַיַּרְא אָוֶן וְלֹא יִתְבּוֹנָן לְפִי שֶׁצָּפָה בְּחֻרְבַּן הַבַּיִת וְאָמַר אֵין לִי הֲנָאָה בְּעוֹלָמִי אַסְתִּיר פָּנַי מִמֶּנּוּ",
- "Ke-she-bara ha-olam hafakh panav min ha-olam, she-ne'emar va-yar aven ve-lo yitbonan, lefi she-tsafa be-churban ha-bayit, ve-amar ein li hana'a be-olami, astir panai mimenu.",
+("כשברא העולם הפך פניו מן העולם, שנאמר וירא און ולא יתבונן, לפי שצפה בחרבן הבית, ואמר אין לי הניה בעולמי, אסתיר פני ממנו.",
+ "כְּשֶׁבָּרָא הָעוֹלָם הָפַךְ פָּנָיו מִן הָעוֹלָם שֶׁנֶּאֱמַר וַיַּרְא אָוֶן וְלֹא יִתְבּוֹנָן לְפִי שֶׁצָּפָה בְּחֻרְבַּן הַבַּיִת וְאָמַר אֵין לִי הֲנָיָה בְּעוֹלָמִי אַסְתִּיר פָּנַי מִמֶּנּוּ",
+ "Ke-she-bara ha-olam hafakh panav min ha-olam, she-ne'emar va-yar aven ve-lo yitbonan, lefi she-tsafa be-churban ha-bayit, ve-amar ein li hanaya be-olami, astir panai mimenu.",
  "When he created the world he turned his face from the world, as it is said, 'and he saw iniquity and did not consider', because he foresaw the destruction of the House, and said, 'I have no pleasure in my world; I will hide my face from it'.",
  "When he created the world he turned his face away from it, as it is said, 'he saw iniquity and would not look on it' (Job 11:11), because he foresaw the destruction of the Temple and said, 'I have no joy in my world; I will hide my face from it.'",
  "'The House' (הבית) is the Temple in Jerusalem.",
  {}),
 # 34
-("תדע שבתחלת בריאת העולם רמז חורבן הבית, כי ב׳ של בראשית גדולה, לומר ב׳ ראשית, זה בית המקדש, שכתוב בו מרום מראשון מקום מקדשנו:",
+("תדע שבתחלת בריאת העולם רמז חורבן הבית, כי ב׳ של בראשית גדולה, לומר ב׳ ראשית, זה בית המקדש, שכתוב בו מרום מראשון מקום מקדשינו:",
  "תֵּדַע שֶׁבִּתְחִלַּת בְּרִיאַת הָעוֹלָם רָמַז חֻרְבַּן הַבַּיִת כִּי בֵּית שֶׁל בְּרֵאשִׁית גְּדוֹלָה לוֹמַר בֵּית רֵאשִׁית זֶה בֵּית הַמִּקְדָּשׁ שֶׁכָּתוּב בּוֹ מָרוֹם מֵרִאשׁוֹן מְקוֹם מִקְדָּשֵׁנוּ",
  "Teda she-bi-tchilat bri'at ha-olam ramaz churban ha-bayit, ki bet shel Bereshit gdola, lomar bet reshit, ze beit ha-mikdash, she-katuv bo marom me-rishon mekom mikdashenu.",
  "Know that at the beginning of the creation of the world he hinted at the destruction of the House, for the bet of 'Bereshit' is large, to say 'bet reshit', this is the House of the Sanctuary, of which it is written, 'on high from the first, the place of our sanctuary'.",

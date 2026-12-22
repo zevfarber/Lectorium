@@ -6,14 +6,16 @@
 # forty-ninth (והו) the seventh seven: for asking mercy in every undertaking, for favour with a king or any man, with a
 # prayer ending in Psalm 19:15, on the sixth day. Then names 50-51 (דני, החש); the page ends at a paragraph end, with the
 # catchword עמם (the fifty-second name). Many entries are obscure, and the notes say so.
-EMEND = [(10, "ובחו", "ובכחו"), (38, "והגין", "והגיון")]
+EMEND = [
+    (38, "והגין", "והגיון"),
+]
 U = [
 # 1 (Riyyi)
-("ריי מורה עשרים ושתים אותיות התורה בכח שם אהי״ה, שהם למעלה משבת האחרון, והם סוד שבת שלישית:",
- "רִיִּי מוֹרֶה עֶשְׂרִים וּשְׁתַּיִם אוֹתִיּוֹת הַתּוֹרָה בְּכֹחַ שֵׁם אֶהְיֶה שֶׁהֵם לְמַעְלָה מִשַּׁבָּת הָאַחֲרוֹן וְהֵם סוֹד שַׁבָּת שְׁלִישִׁית",
- "Riyyi more esrim u-shtayim otiyyot ha-Tora be-khoach shem Ehye, she-hem le-ma'la mi-Shabbat ha-acharon, ve-hem sod Shabbat shelishit:",
- "Riyyi indicates [the] twenty-two letters of the Torah in the power of the name Ehyeh, that they [are] above from the last Sabbath, and they [are] the secret of a third Sabbath.",
- "Riyyi shows the twenty-two letters of the Torah, in the power of the name Ehyeh; they stand above the last Sabbath, and they are the secret of a third Sabbath.",
+("ריי מורה עשרים ושתים אותיות התורה מכח שם אהי״ה, שהם למעלה משבת האחרון, והם סוד שבת שלישית:",
+ "רִיִּי מוֹרֶה עֶשְׂרִים וּשְׁתַּיִם אוֹתִיּוֹת הַתּוֹרָה מִכֹּחַ שֵׁם אֶהְיֶה שֶׁהֵם לְמַעְלָה מִשַּׁבָּת הָאַחֲרוֹן וְהֵם סוֹד שַׁבָּת שְׁלִישִׁית",
+ "Riyyi more esrim u-shtayim otiyyot ha-Tora mi-koach shem Ehye, she-hem le-ma'la mi-Shabbat ha-acharon, ve-hem sod Shabbat shelishit:",
+ "Riyyi indicates [the] twenty-two letters of the Torah from the power of the name Ehyeh, that they [are] above from the last Sabbath, and they [are] the secret of a third Sabbath.",
+ "Riyyi shows the twenty-two letters of the Torah, from the power of the name Ehyeh; they stand above the last Sabbath, and they are the secret of a third Sabbath.",
  "ריי (Riyyi), the twenty-ninth of the seventy-two names, in the right margin. The twenty-two letters of the Hebrew alphabet, of which the Torah is written, are the building-blocks of creation in Sefer Yetsirah (2:2). אהי״ה, Ehyeh ('I will be', Exodus 3:14), is written with the printer's strokes. The rest is not understood: 'the last Sabbath' and 'a third Sabbath' are not explained, though part 328 also spoke of 'three Sabbaths of the LORD' and 'three times Ehyeh'. האחרון is masculine after the feminine שבת, as printed.",
  {"p": True, "nmw": ["ריי", "אהי״ה"]}),
 # 2 (Om)
@@ -81,12 +83,12 @@ U = [
  "א׳ = 'one'. Silver plates were used for the first seven too (part 327). 'Forgetting one's learning' is a classic rabbinic worry, and charms against it were common in the Middle Ages. שכחה is printed with a wide ה. Translated as written; not a remedy.",
  {}),
 # 10
-("ביום שני, במדתו ובכחו ושעתו, כתובים בקדושה ובטהרה:",
- "בְּיוֹם שֵׁנִי בְּמִדָּתוֹ וּבְכֹחוֹ וְשַׁעְתּוֹ כְּתוּבִים בִּקְדֻשָּׁה וּבְטָהֳרָה",
- "be-yom sheni, be-middato u-ve-khocho ve-sha'to, ketuvim bi-kdusha u-ve-tahora:",
- "on the second day, in its measure and in its power and its hour, written in holiness and in purity.",
+("ביום שני, במדתו וכחו ושעתו, כתובים בקדושה ובטהרה:",
+ "בְּיוֹם שֵׁנִי בְּמִדָּתוֹ וְכֹחוֹ וְשַׁעְתּוֹ כְּתוּבִים בִּקְדֻשָּׁה וּבְטָהֳרָה",
+ "be-yom sheni, be-middato ve-khocho ve-sha'to, ketuvim bi-kdusha u-ve-tahora:",
+ "on the second day, in its measure and its power and its hour, written in holiness and in purity.",
  "on the second day of the week, in its measure, its power and its hour; they are written in holiness and purity.",
- "The print has ובחו, a misprint for ובכחו, corrected here (the כ is dropped; part 328 has ובמדתו ובכחו for the same formula). The first seven of p. 63 were under Abraham on the first day, the next under Isaac on the fourth (part 328); here no patriarch is named, so 'its measure' is taken as that of the day (or of the names), not a person's; by the pattern one might expect Jacob, but he is not named. במדתו is printed with ר for ד; ושעתו lacks the ב of the other phrases, as printed.",
+ "The first seven of p. 63 were under Abraham on the first day, the next under Isaac on the fourth (part 328); here no patriarch is named, so 'its measure' is taken as that of the day (or of the names), not a person's; by the pattern one might expect Jacob, but he is not named. במדתו is printed with ר for ד; ושעתו lacks the ב of the other phrases, as printed.",
  {}),
 # 11 (Manad)
 ("מנד מורה כשעלה משה למרום ונמסר לו כל חכמה ובינה ולב נתיבות החכמה,",
@@ -153,19 +155,19 @@ U = [
  "ייז (Yeyaz), the fortieth name, inside the line. הי׳ is read 'the ten' (ה + י׳ = 10); the ten measures are perhaps the ten things by which the world was created (Hagigah 12a) or the ten sefirot of Sefer Yetsirah. ה״א is the letter He, the fifth letter, voiced by its name. Why the ten powers are 'in the He' is not explained; שבאות is read שֶׁבָּאוֹת, 'that are in the letter', though it could also be read 'that come'.",
  {"p": True, "nmw": ["ייז"]}),
 # 19 (Haha)
-("ההה מורה לכח ג׳ מדות השם ל״א, וכח החיה הרפה מהם, והיא כח החיונים מאת השם:",
- "הָהָה מוֹרֶה לְכֹחַ שָׁלֹשׁ מִדּוֹת הַשֵּׁם שְׁלֹשִׁים־וְאֶחָד וְכֹחַ הַחַיָּה הָרָפָה מֵהֶם וְהִיא כֹּחַ הַחִיּוּנִים מֵאֵת הַשֵּׁם",
- "Haha more le-khoach shalosh middot ha-shem shloshim-ve-echad, ve-khoach ha-chayya ha-rafa mehem, ve-hi koach ha-chiyyunim me-et ha-Shem:",
- "Haha indicates to the power [of] three measures, the name thirty-one, and the power of the living [creature], the weak [one], from them, and it [is] the power of the vital forces from the Name.",
+("ההה מורה לכח ג׳ מדות השם ל״א, וכח החיה הרפה מהם, והיא כח החיונית מאת השם:",
+ "הָהָה מוֹרֶה לְכֹחַ שָׁלֹשׁ מִדּוֹת הַשֵּׁם שְׁלֹשִׁים־וְאֶחָד וְכֹחַ הַחַיָּה הָרָפָה מֵהֶם וְהִיא כֹּחַ הַחִיּוּנִית מֵאֵת הַשֵּׁם",
+ "Haha more le-khoach shalosh middot ha-shem shloshim-ve-echad, ve-khoach ha-chayya ha-rafa mehem, ve-hi koach ha-chiyunit me-et ha-Shem:",
+ "Haha indicates to the power [of] three measures, the name thirty-one, and the power of the living [creature], the weak [one], from them, and it [is] the vital power from the Name.",
  "Haha shows the power of three measures, the name whose number is thirty-one, and the power of life that is weaker than they; and that is the power of life that comes from God.",
- "ההה (Haha), the forty-first name, in the right margin. ל״א = 31, the letter-value of אל, El (1+30); 'the name thirty-one' is probably that name. השם is printed with ח (חשם). Most of this entry is not understood: החיה הרפה מהם is read 'the life (or living creature) weaker than they', taking רפה as 'weak' (its last letter looks more like ת or ח, with a dot above, so the word is read by sense); it may instead come from רפא, 'heal', with the aleph dropped ('the life that heals'). חיונים, 'vital forces', is a medieval word.",
+ "ההה (Haha), the forty-first name, in the right margin. ל״א = 31, the letter-value of אל, El (1+30); 'the name thirty-one' is probably that name. השם is printed with ח (חשם). Most of this entry is not understood: החיה הרפה מהם is read 'the life (or living creature) weaker than they', taking רפה as 'weak' (its last letter looks more like ת or ח, with a dot above, so the word is read by sense); it may instead come from רפא, 'heal', with the aleph dropped ('the life that heals'). חיונית, 'vital', is a medieval word.",
  {"p": True, "nmw": ["ההה", "ל״א"]}),
 # 20 (Mikh)
-("מיך מורה כי עם ג׳ קדושות עוזר עליון ותחתון בכח שבעים שמות.",
- "מִיךְ מוֹרֶה כִּי עִם שָׁלֹשׁ קְדֻשּׁוֹת עוֹזֵר עֶלְיוֹן וְתַחְתּוֹן בְּכֹחַ שִׁבְעִים שֵׁמוֹת",
- "Mikh more ki im shalosh kedushot ozer elyon ve-tachton be-khoach shiv'im shemot.",
- "Mikh indicates that with three sanctifications [he] helps upper and lower by the power of seventy names.",
- "Mikh shows that with the threefold 'holy' he helps those above and those below by the power of seventy names.",
+("מיך מורה כי עם ג׳ קדושות עומד עליון ותחתון בכח שבעים שמות.",
+ "מִיךְ מוֹרֶה כִּי עִם שָׁלֹשׁ קְדֻשּׁוֹת עוֹמֵד עֶלְיוֹן וְתַחְתּוֹן בְּכֹחַ שִׁבְעִים שֵׁמוֹת",
+ "Mikh more ki im shalosh kedushot omed elyon ve-tachton be-khoach shiv'im shemot.",
+ "Mikh indicates that with three sanctifications [he] stands, upper and lower, by the power of seventy names.",
+ "Mikh shows that with the threefold 'holy' he stands above and below by the power of seventy names.",
  "מיך (Mikh), the forty-second name, in the right margin. 'Three sanctifications' is probably the threefold קדוש of Isaiah 6:3 (as in part 328). 'Seventy names' are perhaps the seventy names of God listed in later midrash (Midrash Aggadah to Numbers 11:16), or a round figure for the seventy-two; it is not said. The print has no closing mark here; the full stop is the editor's, and the paragraph on the sixth seven follows.",
  {"p": True, "nmw": ["מיך"]}),
 # 21
@@ -177,12 +179,12 @@ U = [
  "The seven are names 36-42, Manad to Mikh (the sixth seven). A 'dream question' (שאלת חלום) is a well-known medieval practice: a question put before sleep, to be answered in a dream. חלו״ם is printed with strokes, probably marking a word to be noticed rather than an abbreviation. פעמים, 'at times', is clearly printed; the sense might rather want 'inner' (פנימים), but that is a guess.",
  {}),
 # 22
-("ואם יכתבם ויזכירם עם הפסוק ויבא בין, או עם מזמור לדוד ה׳ רועה יתר, ויראה דברים נפלאים מפוארים,",
- "וְאִם יִכְתְּבֵם וְיַזְכִּירֵם עִם הַפָּסוּק וַיָּבֹא בֵּין אוֹ עִם מִזְמוֹר לְדָוִד אֲדֹנָי רוֹעֶה יֶתֶר וְיִרְאֶה דְּבָרִים נִפְלָאִים מְפֹאָרִים",
- "ve-im yikhtevem ve-yazkirem im ha-pasuk vayyavo bein, o im mizmor le-David Adonai ro'e yeter, ve-yir'e devarim nifla'im mefo'arim,",
- "and if he writes them and mentions them with the verse 'and it came between', or with 'A psalm of David, the LORD [is my] shepherd', [the] rest, he will see wonderful, glorious things,",
- "If he writes them and invokes them with the verse 'And it came between', or with 'A psalm of David: The LORD is my shepherd' and the rest, he will see wonderful and glorious things,",
- "'A psalm of David: The LORD is my shepherd' is Psalm 23:1 (מזמור לדוד ה׳ רעי); the print has רועה, 'shepherd', for רעי, 'my shepherd', and יתר, read here as 'the rest [of it]', the psalm to be said to the end; the last letter of יתר is squarish and could be ד (יתד, or יחד 'together'), so the reading is uncertain. The other verse, ויבא בין, is Exodus 14:20 (ויבא בין מחנה מצרים ובין מחנה ישראל, 'and it came between the camp of Egypt and the camp of Israel'), the middle of the three verses (Exodus 14:19-21) from which the seventy-two names are drawn (part 326); only its opening words are given. ה׳ is read Adonai.",
+("ואם יכתבם ויזכירם עם הפסוק ויבא בין, או עם מזמור לדוד ה׳ רועה יחד, ויראה דברים נפלאים מפוארים,",
+ "וְאִם יִכְתְּבֵם וְיַזְכִּירֵם עִם הַפָּסוּק וַיָּבֹא בֵּין אוֹ עִם מִזְמוֹר לְדָוִד אֲדֹנָי רוֹעֶה יַחַד וְיִרְאֶה דְּבָרִים נִפְלָאִים מְפֹאָרִים",
+ "ve-im yikhtevem ve-yazkirem im ha-pasuk vayyavo bein, o im mizmor le-David Adonai ro'e yachad, ve-yir'e devarim nifla'im mefo'arim,",
+ "and if he writes them and mentions them with the verse 'and it came between', or with 'A psalm of David, the LORD [is my] shepherd', together, he will see wonderful, glorious things,",
+ "If he writes them and invokes them with the verse 'And it came between', or with 'A psalm of David: The LORD is my shepherd', together, he will see wonderful and glorious things,",
+ "The print has רועה, 'shepherd', for the verse's רעי, 'my shepherd' (Psalm 23:1).",
  {"nmw": ["ה׳"]}),
 # 23
 ("בקדוש׳ ובטהר׳ גדולה הזכירם, ובסדינים טהורים לבנים, והקלף טהור והדיו;",
@@ -249,11 +251,11 @@ U = [
  "Probably the thirteen measures of mercy, which open ה׳ ה׳ אל רחום וחנון, 'The LORD, the LORD, God, merciful and gracious' (Exodus 34:6): the two four-letter names are taken as pure mercy, and the third name, אל, as 'composite'. The print gives only ה׳ אל; the reading is a guess. ה׳ is read Adonai.",
  {"nmw": ["ה׳", "אל"]}),
 # 31 (Ari)
-("ערי מורה המעלות, שבעים כשבעה רקיעים, אבל עד העשירי קדש, כולם כפולים:",
- "עָרִי מוֹרֶה הַמַּעֲלוֹת שִׁבְעִים כְּשִׁבְעָה רְקִיעִים אֲבָל עַד הָעֲשִׂירִי קֹדֶשׁ כֻּלָּם כְּפוּלִים",
- "Ari more ha-ma'alot, shiv'im ke-shiv'a reki'im, aval ad ha-asiri kodesh, kullam kefulim:",
- "Ari indicates the steps, seventy, like seven firmaments, but up to the tenth [is] holy, all of them doubled.",
- "Ari shows the steps, seventy as the seven heavens; but up to the tenth is holy, and all of them are doubled.",
+("ערי מורה המעלות, שבעים בשבעה רקיעים, אבל עד העשירי קדש, כולם כפולים:",
+ "עָרִי מוֹרֶה הַמַּעֲלוֹת שִׁבְעִים בְּשִׁבְעָה רְקִיעִים אֲבָל עַד הָעֲשִׂירִי קֹדֶשׁ כֻּלָּם כְּפוּלִים",
+ "Ari more ha-ma'alot, shiv'im be-shiv'a reki'im, aval ad ha-asiri kodesh, kullam kefulim:",
+ "Ari indicates the steps, seventy, in seven firmaments, but up to the tenth [is] holy, all of them doubled.",
+ "Ari shows the steps, seventy in the seven heavens; but up to the tenth is holy, and all of them are doubled.",
  "ערי (Ari), the forty-sixth name, inside the line in large type. Not understood. שבעים is read 'seventy' (perhaps seven heavens times ten; compare 'the tenth' below, and part 321, 'seventy steps' under Raha); it could also be voiced שָׁבֻעִים, 'sevens' (Daniel 9:24). The seven firmaments (רקיעים) are in Hagigah 12b. העשירי קדש is from Leviticus 27:32, 'the tenth shall be holy' (of the tithe of the flock). 'All of them doubled' is not explained. רקיעים is worn, and קדש printed with ר for ד.",
  {"p": True, "nmw": ["ערי"]}),
 # 32 (Eshal)

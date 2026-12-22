@@ -12,7 +12,7 @@ EMEND = []
 
 U = [
 # 1
-("עמואל, המלאך הממונה על הוילון רקיע, שממונה על י״ב אלפים מלאכים,",
+("עמואל, המלאך הממונה על הוילין רקיע, שממונה על י״ב אלפים מלאכים,",
  "עַמּוּאֵל הַמַּלְאָךְ הַמְּמֻנֶּה עַל הַוִּילוֹן רָקִיעַ שֶׁמְּמֻנֶּה עַל שְׁנֵים־עָשָׂר אֲלָפִים מַלְאָכִים",
  "Ammu'el, ha-mal'akh ha-memunne al ha-vilon rakia, she-memunne al shenem-asar alafim mal'akhim,",
  "Amuel: the angel appointed over the Curtain firmament, who is appointed over twelve thousand angels,",
@@ -20,12 +20,12 @@ U = [
  "The name is printed large beside the paragraph as its heading. י״ב = י 10 + ב 2 = 12; the sum checks. The vowels of the name are a guess.",
  {"p": True, "nmw": ["עמואל"]}),
 # 2
-("והרבה דרכים בשמים, וכשמארין הדרך באורך באש שחור,",
- "וְהַרְבֵּה דְּרָכִים בַּשָּׁמַיִם וּכְשֶׁמְּאִירִין הַדֶּרֶךְ בְּאוֹרָן בְּאֵשׁ שְׁחוֹרָה",
- "Ve-harbe derakhim ba-shamayim, u-khe-she-me'irin ha-derekh be-oran be-esh shechora,",
- "And many roads (there are) in the heavens, and when they light the road with their light, with black fire,",
- "There are many roads in heaven, and they light them with their own light, with black fire;",
- "The print has וכשמארין and באורך; read וכשמאירין, 'and when they light', and באורן, 'with their light' (ך and ן look alike). שחור, 'black', is masculine beside the feminine אש; read שחורה.",
+("והרבה דרכים שממונה, וכשמאריך הדרך באורך באש שחור,",
+ "וְהַרְבֵּה דְּרָכִים שֶׁמְּמֻנֶּה וּכְשֶׁמַּאֲרִיךְ הַדֶּרֶךְ בְּאוֹרָן בְּאֵשׁ שְׁחוֹרָה",
+ "Ve-harbe derakhim she-memune, u-khe-she-ma'arikh ha-derekh be-oran be-esh shechora,",
+ "And many roads (there are) over which he is appointed, and when he lengthens the road in length, with black fire,",
+ "He is set over many roads, and when he lengthens a road he does it with black fire;",
+ "שחור, 'black', is masculine beside the feminine אש; read שחורה.",
  {}),
 # 3
 ("ובמקום שפוסק יש הר גדול של אש לבנה, מפסיק אש צח בלא ראות,",

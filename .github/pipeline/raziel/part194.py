@@ -10,11 +10,11 @@ U = [
  "",
  {}),
 # 2
-("וכאשר יהיה בשקיעתו סלו (נ״א כלו), מגיד על מטר יחד עם רוח, והרו׳ מאריך תחלה באויר הז״ל.",
- "וְכַאֲשֶׁר יִהְיֶה בִּשְׁקִיעָתוֹ סָלוּ נֻסָּח-אַחֵר כֻּלּוֹ מַגִּיד עַל מָטָר יַחַד עִם רוּחַ וְהָרוּחַ מַאֲרִיךְ תְּחִלָּה בָּאֲוִיר הַנִּזְכָּר-לְעֵיל",
- "Ve-kha'asher yihyeh bi-shki'ato salu (nusach-acher kullo), maggid al matar yachad im ruach, ve-ha-ruach ma'arikh techillah ba-avir ha-nizkar-le'eil.",
- "And when it is in its setting salu (another version: all of it), it tells of rain together with wind, and the wind lasts long first in the aforementioned air.",
+("וכאשר יהיה בשקיעתו סלו (נ״א כלו), מגיד על מטר יחד עם רוח, והרו׳ מאריך תחלה באויר העול.",
+ "וְכַאֲשֶׁר יִהְיֶה בִּשְׁקִיעָתוֹ סָלוּ נֻסָּח-אַחֵר כֻּלּוֹ מַגִּיד עַל מָטָר יַחַד עִם רוּחַ וְהָרוּחַ מַאֲרִיךְ תְּחִלָּה בָּאֲוִיר הָעוֹלָם",
+ "Ve-kha'asher yihyeh bi-shki'ato salu (nusach-acher kullo), maggid al matar yachad im ruach, ve-ha-ruach ma'arikh techillah ba-avir ha-olam.",
+ "And when it is in its setting salu (another version: all of it), it tells of rain together with wind, and the wind lasts long first in the air of the world.",
  "When it has wholly set, it foretells rain with wind, the wind lingering first in the air.",
- "סלו is unclear; the variant כלו, 'all of it', gives the sense 'when it has wholly set'. We cannot read הז״ל with confidence; we take it as הנ״ל, 'mentioned above'. The sentence after this one runs on to the next page.",
+ "סלו is unclear; the variant כלו, 'all of it', gives the sense 'when it has wholly set'. העול is read העולם, 'the world'. The sentence after this one runs on to the next page.",
  {}),
 ]

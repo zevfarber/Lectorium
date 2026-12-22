@@ -7,7 +7,9 @@
 # read in v, noted. א״ל here = אמר לו.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "חסר", "תסור"),
+]
 
 U = [
 # 1
@@ -18,9 +20,9 @@ U = [
  "When he called forth the light, he said to the prince of darkness: Stand aside, for I want to create my world in light.",
  None, {"p": True}),
 # 2
-("אמר לו: מפני מה ברא אותו קודם מפני?",
- "אָמַר לוֹ מִפְּנֵי מָה בָּרָא אוֹתוֹ קוֹדֵם מִפָּנַי",
- "Amar lo: mipnei ma bara oto kodem mi-panai?",
+("אמר לו: מפני מה ברא אותו קודם ממני?",
+ "אָמַר לוֹ מִפְּנֵי מָה בָּרָא אוֹתוֹ קוֹדֵם מִמֶּנִּי",
+ "Amar lo: mipnei ma bara oto kodem mimeni?",
  "He said to him: Why did he create it before me?",
  "The prince answered: Why was it created before me?",
  "The question is in the third person ('he created'), as the print has it.",
@@ -31,17 +33,17 @@ U = [
  "Amar lo: im lo tasur hareini go'er bekha u-me'abedkha min ha-olam, ki ani bor'o ba-or, tale, she-hu esh, mazal Nisan.",
  "He said to him: If you do not turn aside, behold, I rebuke you and destroy you from the world, for I create it with light: the Lamb, which is fire, the sign of Nisan.",
  "God said: If you do not stand aside, I will rebuke you and wipe you out of the world, for I am creating it with light: the Lamb, which is fire, the sign of Nisan.",
- None, {}),
+ "The print has חסר for תסור.", {}),
 # 4
-("אמר: אחרי האור מה אתה בורא? א״ל: איתן חושך, דומה לשור, מזל אייר:",
- "אָמַר אַחֲרֵי הָאוֹר מָה אַתָּה בּוֹרֵא אָמַר־לוֹ אֵיתָן חֹשֶׁךְ דּוֹמֶה לְשׁוֹר מַזַּל אִיָּר",
- "Amar: acharei ha-or ma ata bore? amar-lo: eitan choshekh, dome le-shor, mazal Iyyar.",
- "He said: After the light, what do you create? He said to him: A strong one, dark, like an ox, the sign of Iyyar.",
- "The prince asked: After the light, what will you create? He answered: Something strong and dark, like an ox: the sign of Iyyar.",
- "איתן ('strong') is read by sense from a worn word.",
+("אמר: אחרי האור מה אתה בורא? א״ל: אותך חושך, דומה לשור, מזל אייר:",
+ "אָמַר אַחֲרֵי הָאוֹר מָה אַתָּה בּוֹרֵא אָמַר־לוֹ אוֹתְךָ חֹשֶׁךְ דּוֹמֶה לְשׁוֹר מַזַּל אִיָּר",
+ "Amar: acharei ha-or ma ata bore? amar-lo: otkha choshekh, dome le-shor, mazal Iyyar.",
+ "He said: After the light, what do you create? He said to him: You, darkness, like an ox, the sign of Iyyar.",
+ "The prince asked: After the light, what will you create? He answered: You, darkness, who are like an ox: the sign of Iyyar.",
+ "",
  {}),
 # 5
-("ואחרי מה אתה בורא? א״ל: תאומי׳, מזל סיון, אדם שמשתמש באור ובחשך, ובו אתן שני לוחות:",
+("ואחרי מה אתה בורא? א״ל: תאומי׳, מזל סיון, אדם שמשתמ׳ באור ובחשך, ובו אתן שני לוחות:",
  "וְאַחֲרָיו מָה אַתָּה בּוֹרֵא אָמַר־לוֹ תְּאוֹמִים מַזַּל סִיוָן אָדָם שֶׁמִּשְׁתַּמֵּשׁ בָּאוֹר וּבַחֹשֶׁךְ וּבוֹ אֶתֵּן שְׁנֵי לוּחוֹת",
  "Ve-acharav ma ata bore? amar-lo: te'omim, mazal Sivan, adam she-mishtamesh ba-or u-va-choshekh, u-vo eten shnei luchot.",
  "And after (it) what do you create? He said to him: the Twins, the sign of Sivan, a man who makes use of light and darkness; and in it I will give two tablets.",
@@ -56,11 +58,11 @@ U = [
  "And after that? The Crab, which is water, the sign of Tammuz, for everything needs water.",
  None, {}),
 # 7
-("ואחריו מה? אמר ליה: אריה, מזל אב, כשאדם מקמץ כגבר כארי:",
- "וְאַחֲרָיו מָה אָמַר לֵיהּ אַרְיֵה מַזַּל אָב כְּשֶׁאָדָם מְקַמֵּץ כְּגֶבֶר כָּאֲרִי",
- "Ve-acharav ma? amar leih: arye, mazal Av, ke-she-adam mekammets ke-gever ka-ari.",
- "And after it, what? He said to him: the Lion, the sign of Av, when a man gathers himself like a hero, like a lion.",
- "And after that? The Lion, the sign of Av: when a man gathers his strength like a hero, like a lion.",
+("ואחריו מה? אמר ליה: אריה, מזל אב, כשאדם מקמץ מגבר כארי:",
+ "וְאַחֲרָיו מָה אָמַר לֵיהּ אַרְיֵה מַזַּל אָב כְּשֶׁאָדָם מְקַמֵּץ מִתְגַּבֵּר כָּאֲרִי",
+ "Ve-acharav ma? amar leih: arye, mazal Av, ke-she-adam mekammets mitgaber ka-ari.",
+ "And after it, what? He said to him: the Lion, the sign of Av, when a man gathers himself and grows strong like a lion.",
+ "And after that? The Lion, the sign of Av: when a man gathers his strength and grows mighty like a lion.",
  "מקמץ is printed so; the sense seems to be 'gathers himself, braces'. Compare 'mighty as a lion' (Avot 5:20).",
  {}),
 # 8
@@ -102,11 +104,11 @@ U = [
  "And after that? The Kid, the sign of Tevet: you might think that one who has been down in Gehinnom and come up has no strength left and his face is blackened, but no, he skips up like a young goat.",
  None, {}),
 # 13
-("ואחריו מה? א״ל: דלי, מזל שבט, שאני זורק מים טהורים לטהרם מעונם:",
- "וְאַחֲרָיו מָה אָמַר־לוֹ דְּלִי מַזַּל שְׁבָט שֶׁאֲנִי זוֹרֵק מַיִם טְהוֹרִים לְטַהֲרָם מֵעֲוֹנָם",
- "Ve-acharav ma? amar-lo: deli, mazal Shevat, she-ani zorek mayim tehorim letaharam me-avonam.",
- "And after it, what? He said to him: the Bucket, the sign of Shevat, for I sprinkle pure water to purify them from their sin.",
- "And after that? The Bucket, the sign of Shevat, for I sprinkle clean water on them to purify them of their sin.",
+("ואחריו מה? א״ל: דלי, מזל שבט, שאני זורק מים טהורים לטהרם מעונתם:",
+ "וְאַחֲרָיו מָה אָמַר־לוֹ דְּלִי מַזַּל שְׁבָט שֶׁאֲנִי זוֹרֵק מַיִם טְהוֹרִים לְטַהֲרָם מֵעֲוֹנָתָם",
+ "Ve-acharav ma? amar-lo: deli, mazal Shevat, she-ani zorek mayim tehorim letaharam me-avonatam.",
+ "And after it, what? He said to him: the Bucket, the sign of Shevat, for I sprinkle pure water to purify them from their sins.",
+ "And after that? The Bucket, the sign of Shevat, for I sprinkle clean water on them to purify them of their sins.",
  "Ezekiel 36:25.",
  {}),
 # 14

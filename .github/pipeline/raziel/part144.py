@@ -10,12 +10,12 @@ EMEND = []
 
 U = [
 # 1
-("וזהו סדר תשמישן: חצי מאזנים ועקרב וחצי קשת משמשין בעת הזרע כ״א יום.",
+("וזהו סדר תשמישן: חצי מאזנים ועקרב וחצי קשת משמשין בעת הזרע ס״א יום.",
  "וְזֶהוּ סֵדֶר תַּשְׁמִישָׁן חֲצִי מֹאזְנַיִם וְעַקְרָב וַחֲצִי קֶשֶׁת מְשַׁמְּשִׁין בְּעֵת הַזֶּרַע שִׁשִּׁים-וְאֶחָד יוֹם",
  "Ve-zehu seder tashmishan: chatsi moznayim ve-akrav va-chatsi keshet meshammeshin be-et ha-zera shishim-ve-echad yom.",
  "And this is the order of their service: half Libra and Scorpio and half Sagittarius serve at the time of sowing, sixty-one days.",
  "This is the order in which they serve. Half of Libra, Scorpio and half of Sagittarius serve at sowing time, sixty-one days.",
- "The six seasons are those of Genesis 8:22: 'sowing and harvest, cold and heat, summer and winter'. Each takes two signs (a half, a whole and a half), and six times sixty-one is 366 days, about a year. The print gives twenty-one (כ״א) here and for summer, and sixty-one (ס״א) for the other seasons; we read sixty-one throughout, since two signs take about sixty-one days (ס and כ are close in worn type).",
+ "The six seasons are those of Genesis 8:22: 'sowing and harvest, cold and heat, summer and winter'. Each takes two signs (a half, a whole and a half), and six times sixty-one is 366 days, about a year. Two signs take the sun about sixty-one days.",
  {"p": True}),
 # 2
 ("וצבאותיה חצי קשת וגדי וחצי דלי משמשין בימי החורף ס״א יום, ואע״פי שאין ראיה לרבר.",
@@ -34,7 +34,7 @@ U = [
  None,
  {}),
 # 4
-("חצי טלה ושור וחצי תאומים משמשין בעת הקציר ס״א יום, וכן הוא אומר: והבאת את עומר ראשית קצירכם אל הכהן.",
+("חצי טלה ושור וחצי תאומים משמשין בעת הקציר ס״א יום, וכן הוא אומר: והבאת את עומר ראשית קצרכם אל הכהן.",
  "חֲצִי טָלֶה וְשׁוֹר וַחֲצִי תְּאוֹמִים מְשַׁמְּשִׁין בְּעֵת הַקָּצִיר שִׁשִּׁים-וְאֶחָד יוֹם וְכֵן הוּא אוֹמֵר וַהֲבֵאתֶם אֶת עֹמֶר רֵאשִׁית קְצִירְכֶם אֶל הַכֹּהֵן",
  "Chatsi tale ve-shor va-chatsi te'omim meshammeshin be-et ha-katsir shishim-ve-echad yom, ve-khen hu omer: va-haveitem et omer reshit ketsirkhem el ha-kohen.",
  "Half Aries and Taurus and half Gemini serve at the time of harvest, sixty-one days, and so it says: 'and you shall bring the omer of the first of your harvest to the priest'.",
@@ -50,7 +50,7 @@ U = [
  "The verse is Joshua 3:15, where Israel crosses the Jordan in flood in Nisan (Joshua 4:19). The omer was brought on the sixteenth of Nisan; ביום may stand for בי״ו, 'on the sixteenth', but we give it as printed.",
  {}),
 # 6
-("חצי תאומים וסרטן וחצי אריה בעת הקיץ כ״א יום.",
+("חצי תאומים וסרטן וחצי אריה בעת הקיץ ס״א יום.",
  "חֲצִי תְּאוֹמִים וְסַרְטָן וַחֲצִי אַרְיֵה בְּעֵת הַקַּיִץ שִׁשִּׁים-וְאֶחָד יוֹם",
  "Chatsi te'omim ve-sartan va-chatsi arye be-et ha-kayits shishim-ve-echad yom.",
  "Half Gemini and Cancer and half Leo at the time of summer, sixty-one days.",

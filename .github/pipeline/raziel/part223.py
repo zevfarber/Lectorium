@@ -34,12 +34,12 @@ U = [
  "Genesis 19:23; Judges 5:31.",
  {}),
 # 5
-("ששה ביום ד׳ מנהר דינור שהיה עומד בין הקליפות: הקפיא נהר דינור בגבינה וברא את השמ׳,",
+("ששה ביום ד׳ מנהר דינור שהיה עומד בין הקליפות: הקפיא נהר דינור כגבינה וברא את השמ׳,",
  "עָשָׂה בְּיוֹם רְבִיעִי מִנְּהַר דִּינוּר שֶׁהָיָה עוֹמֵד בֵּין הַקְּלִפּוֹת הִקְפִּיא נְהַר דִּינוּר כִּגְבִינָה וּבָרָא אֶת הַשֶּׁמֶשׁ",
  "Asa be-yom revi'i mi-nehar dinur she-haya omed bein ha-klippot: hikpi nehar dinur ki-gvina u-vara et ha-shemesh,",
  "He made on the fourth day from the River of Fire that was standing between the shells: He congealed the River of Fire as cheese and created the sun,",
  "On the fourth day He worked with the River of Fire that stood between the shells: He set it like cheese and made the sun from it,",
- "The print has ששה; we read עשה, 'He made'. We read בגבינה as כגבינה, 'like cheese' (ב for כ). The cheese image continues part 217.",
+ "The print has ששה; we read עשה, 'He made'. The cheese image continues part 217.",
  {}),
 # 6
 ("ונשתחררה מראית דנור כחלב שכבר נעשית הגבינה;",

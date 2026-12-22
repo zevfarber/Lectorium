@@ -5,7 +5,9 @@
 # foot of the page; the catchword וכגביאל opens the next paragraph (scan p. 73).
 # t = the print, letter for letter (unpointed), with editor's punctuation; no correction was needed (EMEND is empty).
 # v = the editor's vocalization, word for word with t. Worn look-alike letters are read by sense.
-EMEND = []
+EMEND = [
+    (15, "והבין", "והכין"),
+]
 U = [
 # 1
 ("ובשני, פלג את המים: מהם לקח למטה, ומהם לקח למעלה,",
@@ -287,3 +289,8 @@ for _k in range(6):
               "The fire of %s, it [is] strong sixty-one [times] more than the fire of %s." % (a[3], b[3]),
               "The fire of %s is sixty-one times stronger than the fire of %s." % (a[4], b[4]),
               _N.get(_k, ""), {"p": True} if _k == 0 else {}))
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (14, 5, "The first word is badly damaged at the end of a line: only the feet of its first letters, parts of the next and the ending ין are left. From here the subject is the angels ('hosts') and no longer the sixth day. ואח׳ is shortened for ואחד. The print has והבין for והכין."),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

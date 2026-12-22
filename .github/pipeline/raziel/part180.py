@@ -1,5 +1,7 @@
 # raziel-180: scan p. 40 lines 30-38 (fol. 20b). The moon's paths are not fixed like the sun's; the houses of the planets; Rahatiel over the signs and Kokhaviel over the stars.
-EMEND = []
+EMEND = [
+    (7, "עשרה", "עשה"),
+]
 U = [
 # 1
 ("אור הלבנה פעמים נכסה ופעמי׳ נגלה, אבל אור החמה לעולם גלוי לכל העמים.",
@@ -18,12 +20,12 @@ U = [
  "",
  {}),
 # 3
-("אלא פעמי׳ שהיא מהלכת את המזל בקצרה, פעמים בארוכה; כיצד? פעמים שהיא מצפונית את הלוכה, הרי היא בארוכ׳; ופעמי׳ שהיא בדרומי׳ את הלוכה, הרי היא בקצר׳.",
- "אֶלָּא פְּעָמִים שֶׁהִיא מְהַלֶּכֶת אֶת הַמַּזָּל בִּקְצָרָה פְּעָמִים בַּאֲרוּכָּה כֵּיצַד פְּעָמִים שֶׁהִיא מַצְפִּינָה אֶת הִלּוּכָהּ הֲרֵי הִיא בַּאֲרוּכָּה וּפְעָמִים שֶׁהִיא מַדְרִימָה אֶת הִלּוּכָהּ הֲרֵי הִיא בִּקְצָרָה",
- "Ella pe'amim she-hi mehallekhet et ha-mazzal bi-ktsara, pe'amim ba-arukka; keitsad? Pe'amim she-hi matspina et hillukhah, harei hi ba-arukka; u-fe'amim she-hi madrima et hillukhah, harei hi bi-ktsara.",
+("אלא פעמי׳ שהיא מהלכת את המזל בקצרה, פעמים בארוכה; כיצד? פעמים שהיא מצפינית את הלוכה, הרי היא בארוכ׳; ופעמי׳ שהיא מדרומי׳ את הלוכה, הרי היא בקצר׳.",
+ "אֶלָּא פְּעָמִים שֶׁהִיא מְהַלֶּכֶת אֶת הַמַּזָּל בִּקְצָרָה פְּעָמִים בַּאֲרוּכָּה כֵּיצַד פְּעָמִים שֶׁהִיא מַצְפִּינִית אֶת הִלּוּכָהּ הֲרֵי הִיא בַּאֲרוּכָּה וּפְעָמִים שֶׁהִיא מַדְרוֹמִית אֶת הִלּוּכָהּ הֲרֵי הִיא בִּקְצָרָה",
+ "Ella pe'amim she-hi mehallekhet et ha-mazzal bi-ktsara, pe'amim ba-arukka; keitsad? Pe'amim she-hi matspinit et hillukhah, harei hi ba-arukka; u-fe'amim she-hi madromit et hillukhah, harei hi bi-ktsara.",
  "But sometimes it goes through the sign by a short way, sometimes by a long one; how so? Sometimes, when it takes its course northward, it is on the long way; and sometimes, when it takes its course southward, it is on the short way.",
  "Sometimes it crosses a sign by a short road and sometimes by a long one. How? When it runs its course to the north it takes the long road, and when it runs to the south it takes the short one.",
- "This follows Rosh Hashanah 20b-21a and the Baraita de-Shmuel on the moon taking a long or short road. The print has מצפונית and בדרומי׳; we read them as the verbs matspina, 'goes north', and madrima, 'goes south', which the sense needs.",
+ "This follows Rosh Hashanah 20b-21a and the Baraita de-Shmuel on the moon taking a long or short road.",
  {}),
 # 4
 ("ואע״פי שאין ראיה לדבר, זכר לדבר, שנ׳: עשה ירח למועדים, שמש ידע מבואו.",
@@ -34,12 +36,12 @@ U = [
  "Psalm 104:19. The moon needs to be 'made' for its seasons, while the sun 'knows' its own way: Rosh Hashanah 25a reads the verse the same way.",
  {}),
 # 5
-("וכה סדר הלוכה: לא ביתו של זה כביתו של זה. בית שב״תי: גדי, דלי; צד״ק: קש״ת ודג״ים; מאדי״ם: טל״ה ועקר״ב; נוג״ה: שו״ר ומאזנ״יים; כוכ״ב: תאומי״ם, בתול״ה; חמ״ה; לבנ״ה: כרט״ן.",
+("וכה סדר הלוכה: לא ביתו של זה כביתו של זה. בית שב״תי: גדי, דלי; צד״ק: קש״ת ודג״ים; מאדי״ם: טל״ה ועקר״ב; נוג״ה: שו״ר ומאזנ״יים; כוכ״ב: תאומי״ם, בתול״ה; חמ״ה; לבנ״ה: סרטן.",
  "וְכֹה סֵדֶר הִלּוּכָהּ לֹא בֵּיתוֹ שֶׁל זֶה כְּבֵיתוֹ שֶׁל זֶה בֵּית שַׁבְּתַאי גְּדִי דְּלִי צֶדֶק קֶשֶׁת וְדָגִים מַאְדִּים טָלֶה וְעַקְרָב נֹגַהּ שׁוֹר וּמֹאזְנַיִם כּוֹכָב תְּאוֹמִים בְּתוּלָה חַמָּה לְבָנָה סַרְטָן",
  "Ve-kho seder hillukhah: lo beito shel ze ke-veito shel ze. Beit Shabbetai: gedi, deli; Tsedek: keshet ve-dagim; Ma'adim: tale ve-akrav; Noga: shor u-moznayim; Kokhav: te'omim, betula; Chamma; Levana: sartan.",
  "And thus is the order of its course: the house of this one is not like the house of that one. The house of Saturn: Capricorn, Aquarius; Jupiter: Sagittarius and Pisces; Mars: Aries and Scorpio; Venus: Taurus and Libra; Mercury: Gemini, Virgo; the Sun; the Moon: Cancer.",
  "This is the order of their houses, each planet with its own. Saturn: Capricorn and Aquarius. Jupiter: Sagittarius and Pisces. Mars: Aries and Scorpio. Venus: Taurus and Libra. Mercury: Gemini and Virgo. The Sun [Leo]. The Moon: Cancer.",
- "These are the planetary 'houses' (domiciles) of ancient astrology. The print leaves out the Sun's sign, Leo (אריה); the scheme needs it, and we add it only in the idiomatic line. The print has כרט״ן for סרטן, Cancer. The words carry gershayim to mark them as names, not as abbreviations.",
+ "These are the planetary 'houses' (domiciles) of ancient astrology. The print leaves out the Sun's sign, Leo (אריה); the scheme needs it, and we add it only in the idiomatic line. The words carry gershayim to mark them as names, not as abbreviations.",
  {"nmw": ["שב״תי", "צד״ק", "מאדי״ם", "נוג״ה", "כוכ״ב"]}),
 # 6
 ("רהטי״אל השר הממונה על המזלות, ועמו ע״ב מלאכים רבים ונכבדים; הוא מרהיט את המזלות במסילותם, ממזרח למערב וממערב למזרח.",
@@ -55,7 +57,7 @@ U = [
  "Shevil asa ha-Kadosh-Barukh-Hu la-kokhavim ve-la-mazzalot, she-hem holekhim ba-layla mi-mizrach le-ma'arav u-mi-ma'arav le-mizrach.",
  "A path the Holy One, blessed be He, made for the stars and for the signs, that they go at night from east to west and from west to east.",
  "The Holy One, blessed be He, made a path for the stars and signs, along which they travel by night from east to west and back from west to east.",
- "",
+ "The print has עשרה for עשה.",
  {}),
 # 8
 ("וכוכבי״אל השר הממונה, ועמו שס״ה אלפים של רבבות של מלאכים שהם גדולים ונכבדים, שהם מריצים את הכוכבי׳ מעיר לעיר וממדינה למדינ׳ ברקיע השמים.",

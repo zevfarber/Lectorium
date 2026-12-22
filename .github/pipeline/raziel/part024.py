@@ -7,7 +7,10 @@
 # ו/י look alike; such letters are read silently by sense. Letter-numbers are read as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (13, "עמשאי", "עמשי"),
+    (14, "ה רוח נביאים", "ח׳ רוח נביאים"),
+]
 
 U = [
 # 1
@@ -58,7 +61,7 @@ U = [
  "Isaiah 11:2, where the fourth is 'might' (גבורה) rather than 'insight' (תבונה). The print has עיני, read מיני, 'kinds'. The numbering letters are read as number words.",
  {}),
 # 7
-("ח׳ ברוח, ח׳ מיני רוחות הן: א׳ רוח נקמה, לא ידון רוחי;",
+("ח׳ ברוח, ח׳ מיני רוחות הן: א׳ רוח נקמה, לא ידין רוחי;",
  "חֵית בְּרוּחַ שְׁמוֹנָה מִינֵי רוּחוֹת הֵן אַחַת רוּחַ נְקָמָה לֹא יָדוֹן רוּחִי",
  "Chet be-ru'ach, shmona minei ruchot hen: achat ru'ach nekama, lo yadon ruchi;",
  "Chet in ruach: eight kinds of spirits there are: one, a spirit of vengeance, 'my spirit shall not abide';",
@@ -111,7 +114,7 @@ U = [
  "Sheva ru'ach aritsut, she-eino yare mipnei kol, afilu chalash yesh lo ru'ach aritsut, ve-zehu ve-ru'ach lavsha et Amasai.",
  "seven, a spirit of boldness, that he fears nothing, even a weak man has a spirit of boldness; and this is 'and a spirit clothed Amasai'.",
  "seventh, the spirit of daring, which fears nothing, so that even a weakling has the spirit of daring: that is 'a spirit came over Amasai'.",
- "1 Chronicles 12:19.",
+ "1 Chronicles 12:19. The print has עמשאי for עמשי.",
  {}),
 # 14
 ("ח׳ רוח נביאים, שנ׳ ואתן את רוחי עליה, רוח אליהו, ונחה עליו רוח ה׳, אשפוך רוחי על כל בשר; הרי ח׳ מיני רוחות:",
@@ -119,6 +122,6 @@ U = [
  "Shmone ru'ach nevi'im, she-ne'emar ve-eten et ruchi alav, ru'ach Eliyahu, ve-nacha alav ru'ach Adonay, eshpokh ruchi al kol basar; harei shmona minei ruchot.",
  "eight, the spirit of prophets, as it is said, 'and I have put my spirit upon him', 'the spirit of Elijah', 'and the spirit of the LORD shall rest upon him', 'I will pour out my spirit upon all flesh'; behold eight kinds of spirits.",
  "eighth, the spirit of the prophets, as it is said, 'I have put my spirit upon him', 'the spirit of Elijah rests on Elisha', 'the spirit of the LORD shall rest upon him', 'I will pour out my spirit on all flesh'. These are the eight kinds of spirit.",
- "Isaiah 42:1, 2 Kings 2:15, Isaiah 11:2, Joel 3:1. The print has עליה, 'upon her', read עליו, 'upon him', as in the verse.",
+ "Isaiah 42:1, 2 Kings 2:15, Isaiah 11:2, Joel 3:1. The print has עליה, 'upon her', read עליו, 'upon him', as in the verse. The print has ה for ח׳.",
  {}),
 ]

@@ -34,12 +34,12 @@ U = [
  None,
  {}),
 # 4
-("וזה הלבנה כוכבת, הרקיע גבוה מן הארץ תש״ל חבלים בחבל השמים,",
- "וְזֶה הַלְּבָנָה כּוֹכֶבֶת הָרָקִיעַ גָּבוֹהַּ מִן הָאָרֶץ שְׁבַע־מֵאוֹת־וּשְׁלֹשִׁים חֲבָלִים בְּחֶבֶל הַשָּׁמַיִם",
- "Ve-ze ha-levana kokhevet, ha-rakia gavoah min ha-arets shva-me'ot-u-shloshim chavalim be-chevel ha-shamayim,",
- "And this (is) the Moon, a star (?); the firmament (is) high from the earth seven hundred and thirty cords by the cord of heaven;",
- "This is the Moon's sphere: it stands seven hundred and thirty cords above the earth, measured by the cord of heaven,",
- "We cannot read וזה הלבנה כוכבת with confidence; כוכבת may be 'a star' or a misprint. תש״ל = 730. A חבל, 'cord', is a measuring line; the book uses a large 'cord of heaven' worth many 'cords of earth'.",
+("וזה הלבנה סובבת, הרקיע גבוה מן הארץ תש״ל חבלים בחבל השמים,",
+ "וְזֶה הַלְּבָנָה סוֹבֶבֶת הָרָקִיעַ גָּבוֹהַּ מִן הָאָרֶץ שְׁבַע־מֵאוֹת־וּשְׁלֹשִׁים חֲבָלִים בְּחֶבֶל הַשָּׁמַיִם",
+ "Ve-ze ha-levana sovevet, ha-rakia gavoah min ha-arets shva-me'ot-u-shloshim chavalim be-chevel ha-shamayim,",
+ "And this (is) the Moon, circling the firmament, high from the earth seven hundred and thirty cords by the cord of heaven;",
+ "This is the Moon, which circles the firmament; it stands seven hundred and thirty cords above the earth, measured by the cord of heaven,",
+ "תש״ל = 730. A חבל, 'cord', is a measuring line; the book uses a large 'cord of heaven' worth many 'cords of earth'.",
  {}),
 # 5
 ("כל חבל יש לו קנ״ו חבלים בחבל ארץ, נמצאו כולן י״א רבוא ג׳ אלפים ותת״ף בחבל הארץ:",

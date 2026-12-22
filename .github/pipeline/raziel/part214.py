@@ -18,11 +18,11 @@ U = [
  "",
  {}),
 # 3
-("אך כל ברא להנאות העולם, ומן כח תנור של כוכבי׳ רצים במסילתם, וגם המזלו׳ והמאורי׳ רצוא.",
- "אַךְ כֹּל בָּרָא לַהֲנָאוֹת הָעוֹלָם וּמִן כֹּחַ תַּנּוּר שֶׁל כּוֹכָבִים רָצִים בִּמְסִלָּתָם וְגַם הַמַּזָּלוֹת וְהַמְּאוֹרוֹת רָצוֹא",
- "Akh kol bara la-hana'ot ha-olam, u-min koach tannur shel kokhavim ratsim bi-mesillatam, ve-gam ha-mazzalot ve-ha-me'orot ratso.",
- "But all He created for the benefits of the world; and from the force of the furnace of the stars they run in their paths, and also the signs and the lights, running.",
- "But He made everything for the good of the world. Driven by the force of their furnace, the stars run in their courses, and the signs and the lights run with them.",
+("אך כל ברא להנאות העולם, ומן כח הנור של כוכבי׳ רצים במסילתם, וגם המזלו׳ והמאורי׳ רצוא.",
+ "אַךְ כֹּל בָּרָא לַהֲנָאוֹת הָעוֹלָם וּמִן כֹּחַ הַנּוּר שֶׁל כּוֹכָבִים רָצִים בִּמְסִלָּתָם וְגַם הַמַּזָּלוֹת וְהַמְּאוֹרוֹת רָצוֹא",
+ "Akh kol bara la-hana'ot ha-olam, u-min koach ha-nur shel kokhavim ratsim bi-mesillatam, ve-gam ha-mazzalot ve-ha-me'orot ratso.",
+ "But all He created for the benefits of the world; and from the force of the fire of the stars they run in their paths, and also the signs and the lights, running.",
+ "But He made everything for the good of the world. Driven by the force of their fire, the stars run in their courses, and the signs and the lights run with them.",
  "'Running' (ratso) echoes Ezekiel 1:14, 'the living creatures ran and returned'.",
  {}),
 # 4

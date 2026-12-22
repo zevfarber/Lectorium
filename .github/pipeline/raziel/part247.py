@@ -1,5 +1,7 @@
 # raziel-247: scan p. 48 lines 16-22 (fol. 24b). Wherever founding is spoken of, earth comes before heaven; but in Isaiah 51:16, 'to plant the heavens', the heavens are the high mountains to be settled again after Sennacherib took the fortified cities of Judah; Zion's people did not flee, and Hezekiah brought the exiles back for the Passover.
-EMEND = []
+EMEND = [
+    (4, "אדמת", "אדמתו"),
+]
 U = [
 # 1
 ("ובכל מקום שכתוב ביסוד ארץ, מזכיר תחלה ארץ ואח״כ שמים.",
@@ -10,12 +12,12 @@ U = [
  "",
  {"p": True}),
 # 2
-("ומה שכתוב בישעיה כאנכי ואנכי: ואשים דברי׳ בפיך ובצל ידי כסיתיך לנטוע שמים וליסוד ארץ ולאמר לציון עמי אתה; מה לשון לנטוע אצל שמים, והלא הם נטועי׳ ועומדי׳? אלא שמים הם הרים גבוהים, יהיו מיושבין.",
+("ומה שכתוב בישעיה באנכי ואנכי: ואשים דברי׳ בפיך ובצל ידי כסיתיך לנטוע שמים וליסוד ארץ ולאמר לציון עמי אתה; מה לשון לנטוע אצל שמים, והלא הם נטועי׳ ועומדי׳? אלא שמים הם הרים גבוהים, יהיו מיושבין.",
  "וּמַה שֶּׁכָּתוּב בִּישַׁעְיָה בְּאָנֹכִי אָנֹכִי וָאָשִׂים דְּבָרַי בְּפִיךָ וּבְצֵל יָדִי כִּסִּיתִיךָ לִנְטֹעַ שָׁמַיִם וְלִיסֹד אֶרֶץ וְלֵאמֹר לְצִיּוֹן עַמִּי אָתָּה מַה לָּשׁוֹן לִנְטֹעַ אֵצֶל שָׁמַיִם וַהֲלֹא הֵם נְטוּעִים וְעוֹמְדִים אֶלָּא שָׁמַיִם הֵם הָרִים גְּבוֹהִים יִהְיוּ מְיֻשָּׁבִין",
  "U-ma she-katuv bi-Yesha'ya be-anokhi anokhi: va-asim devarai be-fikha u-ve-tsel yadi kissitikha linto'a shamayim ve-lisod arets ve-lemor le-Tsiyyon ammi atta; ma lashon linto'a etsel shamayim, va-halo hem netu'im ve-omdim? Ella shamayim hem harim gevohim, yihyu meyushavin.",
  "And what is written in Isaiah: in 'I, I': 'and I have put my words in your mouth, and in the shadow of my hand I covered you, to plant heavens and to found earth, and to say to Zion, you are my people'; what kind of language is 'to plant' beside heavens, are they not planted and standing? But heavens are high mountains: they will be settled.",
  "And in Isaiah's chapter 'I, I am he who comforts you' (Isa 51:12) it says: 'I have put my words in your mouth and covered you in the shadow of my hand, to plant the heavens and lay the foundations of the earth, and to say to Zion, You are my people' (Isa 51:16). Why 'plant' the heavens, when they are already planted and standing? Because here the heavens are the high mountains, which will be settled again.",
- "The print has כאנכי ואנכי; we read it as באנכי אנכי, 'in [the passage] I, I', naming the chapter by Isaiah 51:12 (כ printed for ב).",
+ "",
  {}),
 # 3
 ("לפי שסנחריב תפש כל הבצורות שבערי יהודה, דכתיב ויהי בארבעה עשר שנה למלך חזקיה עלה סנחרב מלך אשור על כל ערי יהודה הבצורות ויתפשם, וברחו כל ישראל מן הערים; לכך נאמר לאמר לציון עמי אתה, שלא ברחו.",
@@ -31,6 +33,6 @@ U = [
  "Ve-al ellu she-be-arei Yehuda she-barchu, ketiv bi-Mlakhim va-yigel Yisra'el me-al admato Ashura ad ha-yom ha-ze; u-ve-Divrei ha-Yamim nishma she-hechziram Chizkiyya, kidkhetiv va-yishlach Chizkiyyahu al kol Yisra'el vi-Yhuda lavo le-veit Adonay bi-Yrushalayim la'asot Pesach la-Adonay Elohei Yisra'el.",
  "And about those in the cities of Judah who fled, it is written in Kings 'and Israel was exiled from its land to Assyria until this day'; and in Chronicles it is heard that Hezekiah brought them back, as is written 'and Hezekiah sent to all Israel and Judah to come to the house of the LORD in Jerusalem to make Passover to the LORD God of Israel'.",
  "Of those from the cities of Judah who fled, Kings says, 'Israel was exiled from its land to Assyria, to this day' (2 Kgs 17:23). But Chronicles tells that Hezekiah brought them back: 'Hezekiah sent word to all Israel and Judah to come to the house of the LORD in Jerusalem to keep the Passover to the LORD God of Israel' (2 Chr 30:1).",
- "We read שהחזירה as שהחזירם, 'that he brought them back'.",
+ "We read שהחזירה as שהחזירם, 'that he brought them back'. The print has אדמת for אדמתו.",
  {}),
 ]

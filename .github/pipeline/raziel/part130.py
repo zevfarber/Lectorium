@@ -5,7 +5,9 @@
 # v = the editor's vocalization, word for word with t.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "הקיד", "הקיר"),
+]
 
 U = [
 # 1
@@ -30,7 +32,7 @@ U = [
  "Levana memussakh me'orav: kar ka-sheleg, ki mekabbelet ha-kor min ha-mayim ha-tachtonim u-min ha-ruach she-bein ha-arets, ve-nikpa ha-kor shellah ka-sheleg;",
  "The Moon (is) blended, mixed: cold like snow, for it receives the cold from the lower waters and from the wind that is between the earth, and its cold freezes like snow;",
  "The Moon is a mixture. It is cold as snow, for it takes in cold from the lower waters and from the wind around the earth, and its cold freezes like snow;",
- "מקבלות is printed as a plural; read מקבלת, 'it receives'. הקיר is read הקור, 'the cold' (י and ו look alike in this type).",
+ "מקבלות is printed as a plural; read מקבלת, 'it receives'. The print has הקיד for הקיר.",
  {"p": True, "nmw": ["לבנה"]}),
 # 4
 ("והיא ממוסכת החום שהיא מקבלת מחום המזלות, ולפי שהיא גבוהה מן הארץ אינה קרה כשב״תי,",

@@ -12,7 +12,7 @@ EMEND = []
 
 U = [
 # 1
-("הן לה׳ אלהיך השמים ושמי השמים הארץ וכל אשר בה: הפסוק מתחיל בה״י ומסיים בה״י:",
+("הן לה׳ אלהיך השמים ושמי השמים הארץ וכל אשר בה: הפסוק מתחיל בה׳ ומסיים בה׳:",
  "הֵן לַאדֹנָי אֱלֹהֶיךָ הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמַיִם הָאָרֶץ וְכָל אֲשֶׁר בָּהּ הַפָּסוּק מַתְחִיל בְּהֵא וּמְסַיֵּם בְּהֵא",
  "Hen la-Adonay Elohekha ha-shamayim u-shmei ha-shamayim, ha-arets ve-khol asher bah: ha-pasuk matchil be-he u-mesayyem be-he.",
  "Behold, to the LORD your God the heavens and the heavens of the heavens, the earth and all that is in it: the verse begins with he and ends with he.",
@@ -60,12 +60,12 @@ U = [
  "Genesis 8:22 for the six 'statutes'. ומרה is read ומה, 'and as' (a wide he prints like רה in this type). שלג׳ ויקרנות is unclear in the print; 'snow and ice' is a guess.",
  {}),
 # 7
-("ואומר בספר יצירה: מים מרוח, חקקו והצב בהן תהו ובהו, רפש וטיט, עשאן כמין ערוגה, הציגן כמו חומה, וסבבן כמו מעזיבה, ויצג שלג עליהן ונעשה עפר, שנאמר כי לשלג יאמר הוי ארץ:",
+("ואומר בספר יצירה: מים מרוח, חקקו והצב בהן תהו ובהו, רפש וטיט, עשאן כמין ערוגה, הצינן כמו חומה, וסבבן כמו מעזיבה, ויצג שלג עליהן ונעשה עפר, שנאמר כי לשלג יאמר הוי ארץ:",
  "וְאוֹמֵר בְּסֵפֶר יְצִירָה מַיִם מֵרוּחַ חֲקָקוֹ וְחָצַב בָּהֶן תֹּהוּ וָבֹהוּ רֶפֶשׁ וָטִיט עֲשָׂאָן כְּמִין עֲרוּגָה הִצִּיבָן כְּמוֹ חוֹמָה וְסִבְּבָן כְּמוֹ מַעֲזִיבָה וְיָצַק שֶׁלֶג עֲלֵיהֶן וְנַעֲשָׂה עָפָר שֶׁנֶּאֱמַר כִּי לַשֶּׁלֶג יֹאמַר הֱוֵי אָרֶץ",
  "Ve-omer be-Sefer Yetsira: mayim me-ruach, chakako ve-chatsav bahen tohu va-vohu, refesh va-tit, asa'an ke-min aruga, hitsivan kmo choma, ve-sibbevan kmo ma'aziva, ve-yatsak sheleg aleihen ve-na'asa afar, she-ne'emar ki la-sheleg yomar hevei arets.",
  "And it says in the Book of Formation: water from wind; he engraved it and hewed in them chaos and void, mire and clay; he made them like a kind of garden bed, set them up like a wall, and surrounded them like a plastered roof; and he poured snow upon them and it became dust, as it is said: for to the snow he says 'be earth'.",
  "The Book of Formation says: water came from wind. He engraved and hewed in it chaos and void, mire and clay; he laid them out like a garden bed, set them up like a wall, and covered them over like a plastered roof; then he poured snow on them and it became dust, as it is said: 'To the snow he says: Be earth!'",
- "Sefer Yetsirah 1:11. והצב is read וחצב, 'and hewed' (ה and ח look alike); הציגן is read הציבן, 'set them up'; ויצג is read ויצק, 'and poured'. A ma'azivah is the plastered layer of a flat roof.",
+ "Sefer Yetsirah 1:11. והצב is read וחצב, 'and hewed' (ה and ח look alike); הצינן is read הציבן, 'set them up'; ויצג is read ויצק, 'and poured'. A ma'azivah is the plastered layer of a flat roof.",
  {}),
 # 8
 ("תהו זה קו ירק שמקיף את העולם, בוהו אלו אבנים המפולמות המשוקעות בתהום שמשם המים יוצאים:",

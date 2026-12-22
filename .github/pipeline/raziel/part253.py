@@ -1,5 +1,7 @@
 # raziel-253: scan p. 48 lines 39-42 and p. 49 line 1 (fol. 24b-25a). The chain of earths and heavens: the seven earths tied together, the highest earth (Heled) hung on the storm-wind and tied to the dome of Vilon, and so up through the firmaments to Aravot, tied to the arm of the Holy One; Shehakim, where righteousness is and the manna is ground for the righteous.
-EMEND = []
+EMEND = [
+    (1, "תלויי", "תלויה"),
+]
 U = [
 # 1
 ("ובחכמתו הגדולה קשר ז׳ ארצות יחד; והארץ עליונה חלד תלויה בסערה, וקשור׳ בכפת וילון; וילון תלוי בסערה, וקשורה בכפת הרקיע.",
@@ -7,7 +9,7 @@ U = [
  "U-ve-chokhmato ha-gedola kashar sheva aratsot yachad; ve-ha-arets elyona Cheled teluya bi-se'ara, u-keshura be-khippat Vilon; Vilon talui bi-se'ara, u-keshura be-khippat ha-raki'a.",
  "And in his great wisdom he tied seven earths together; and the upper earth, Heled, is hung on a storm-wind and tied to the dome of Vilon; Vilon is hung on a storm-wind and tied to the dome of the firmament.",
  "In his great wisdom God tied the seven earths together. The highest earth, Heled, hangs on the storm-wind and is tied to the dome of Vilon, the first heaven; Vilon hangs on the storm-wind and is tied to the dome of Raki'a, the firmament.",
- "The seven earths and seven heavens are named earlier in the book; the heavens run Vilon, Raki'a, Shehakim, Zevul, Ma'on, Makhon, Aravot (Hagigah 12b).",
+ "The seven earths and seven heavens are named earlier in the book; the heavens run Vilon, Raki'a, Shehakim, Zevul, Ma'on, Makhon, Aravot (Hagigah 12b). The print has תלויי for תלויה.",
  {"p": True}),
 # 2
 ("ורקיע ת״ל כס׳ וק׳ כב׳ (נ״א תלוי בס׳ וק׳ בב׳); מכון ומכון תלוי בס׳ וק׳ בב׳; ערבות וערבות תלוי ב״ס, וקשור בזרוע של הקב״ה.",

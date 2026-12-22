@@ -11,7 +11,7 @@ EMEND = []
 
 U = [
 # 1
-("וחשך: זהו העבים, כמו חשכ׳ מים עבי שחקים; וקרא לעבים חושך, שמונע אור ומחשך המראה, כמו הנה אנכי בא אליך בעב הענן;",
+("וחשך: זהו העבים, כמו חשכ׳ מים עבי שחקים; וקרא לעבים חושך, שמונע אור ומחשיך המראה, כמו הנה אנכי בא אליך בעב הענן;",
  "וְחֹשֶׁךְ זֶהוּ הֶעָבִים כְּמוֹ חֶשְׁכַת מַיִם עָבֵי שְׁחָקִים וְקָרָא לֶעָבִים חֹשֶׁךְ שֶׁמּוֹנֵעַ אוֹר וּמַחְשִׁיךְ הַמַּרְאֶה כְּמוֹ הִנֵּה אָנֹכִי בָּא אֵלֶיךָ בְּעַב הֶעָנָן",
  "Ve-choshekh: zehu he-avim, kmo cheshkhat mayim avei shchakim; ve-kara la-avim choshekh, she-mone'a or u-machshikh ha-mar'e, kmo hine anokhi ba elekha be-av he-anan;",
  "'And darkness': this is the clouds, as in 'darkness of waters, thick clouds of the skies'; and he called the clouds darkness, for they hold back light and darken the sight, as in 'behold, I come to you in the thick of the cloud';",
@@ -34,7 +34,7 @@ U = [
  "The last word of fol. 12a, ומה, is followed by the catchword שאמר, which begins fol. 12b.",
  {}),
 # 4
-("ועוד: העולם מתחלה היה חשך שיש בו ממשות, כענין ממש חשך; היה כמה אלפים רבבות, שאין ראש;",
+("ועוד: העולם מתחלה היה חשך שיש בו ממשות, כעניין ממש חשך; היה כמה אלפים רבבות, שאין ראש;",
  "וְעוֹד הָעוֹלָם מִתְּחִלָּה הָיָה חֹשֶׁךְ שֶׁיֵּשׁ בּוֹ מַמָּשׁוּת כְּעִנְיַן מַמָּשׁ חֹשֶׁךְ הָיָה כַּמָּה אֲלָפִים רְבָבוֹת שֶׁאֵין רֹאשׁ",
  "Ve-od: ha-olam mi-tchila haya choshekh she-yesh bo mamashut, ke-inyan mamash choshekh; haya kama alafim revavot, she-ein rosh;",
  "And further: the world at first was darkness that had substance in it, in the sense of 'tangible darkness'; it was so many thousands of myriads, which have no beginning;",
@@ -66,15 +66,15 @@ U = [
  "The Torah of black and white fire is a well-known midrash (Jerusalem Talmud Shekalim 6:1; Tanchuma). האך = היאך, 'how' (ן/ך lookalike). שמורת is printed so; 'kept' is a guess. 'From his right hand a fiery law': Deuteronomy 33:2.",
  {}),
 # 8
-("והיה יחיד בעולמו, ויפן כה וכה וירא כי אין איש, ונתאוה לעול׳ לבדו, שנ׳ והוא באחד ומי ישיבנו ונפשו אותה ויעש:",
- "וְהָיָה יָחִיד בְּעוֹלָמוֹ וַיִּפֶן כֹּה וָכֹה וַיַּרְא כִּי אֵין אִישׁ וְנִתְאַוָּה לְעוֹלָם לְבַדּוֹ שֶׁנֶּאֱמַר וְהוּא בְאֶחָד וּמִי יְשִׁיבֶנּוּ וְנַפְשׁוֹ אִוְּתָה וַיָּעַשׂ",
- "Ve-haya yachid be-olamo, va-yifen ko va-kho va-yar ki ein ish, ve-nit'ava le-olam levado, she-ne'emar ve-hu ve-echad u-mi yeshivenu ve-nafsho ivta va-ya'as.",
+("והיה יחיד בעולמו, ויפן כה וכה וירא כי אין איש, ונתאוה לעול׳ לבדו, שנ׳ והוא אחד ומי ישיבנו ונפשו אותה ויעש:",
+ "וְהָיָה יָחִיד בְּעוֹלָמוֹ וַיִּפֶן כֹּה וָכֹה וַיַּרְא כִּי אֵין אִישׁ וְנִתְאַוָּה לְעוֹלָם לְבַדּוֹ שֶׁנֶּאֱמַר וְהוּא אֶחָד וּמִי יְשִׁיבֶנּוּ וְנַפְשׁוֹ אִוְּתָה וַיָּעַשׂ",
+ "Ve-haya yachid be-olamo, va-yifen ko va-kho va-yar ki ein ish, ve-nit'ava le-olam levado, she-ne'emar ve-hu echad u-mi yeshivenu ve-nafsho ivta va-ya'as.",
  "And he was alone in his world, 'and he turned this way and that, and saw that there was no man', and he, alone, desired a world, as it is said, 'but he is one, and who can turn him back? And what his soul desires, he does'.",
  "He was alone in his world: 'he looked this way and that, and saw no one'; and alone, he longed for a world, as it is said, 'he is one, and who can turn him? what he desires, that he does'.",
  "Exodus 2:12 and Job 23:13.",
  {"p": True}),
 # 9
-("מיד פשט ידו ולקח שם אחד, והוציא ממנו שלש טיפין של מים, ונתמלא כל העולם כלו מים, ושכינה על המים, שנ׳ ורוח אלהים מרחפת על פני המים:",
+("מיד פשט ידו ולקח שם אחד, והוציא ממנו שלש טיפין של מים, ונתמל׳ כל העולם כלו מים, ושכינה על המים, שנ׳ ורוח אלהים מרחפת על פני המים:",
  "מִיָּד פָּשַׁט יָדוֹ וְלָקַח שֵׁם אֶחָד וְהוֹצִיא מִמֶּנּוּ שָׁלֹשׁ טִיפִּין שֶׁל מַיִם וְנִתְמַלֵּא כָּל הָעוֹלָם כֻּלּוֹ מַיִם וּשְׁכִינָה עַל הַמַּיִם שֶׁנֶּאֱמַר וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל פְּנֵי הַמָּיִם",
  "Miyad pashat yado ve-lakach shem echad, ve-hotsi mimenu shalosh tipin shel mayim, ve-nitmale kol ha-olam kulo mayim, u-Shkhina al ha-mayim, she-ne'emar ve-ru'ach Elohim merachefet al pnei ha-mayim.",
  "At once he stretched out his hand and took one Name, and brought out from it three drops of water, and the whole world, all of it, was filled with water, and the Presence over the water, as it is said, 'and the spirit of God hovering over the face of the water'.",

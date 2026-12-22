@@ -27,12 +27,12 @@ U = [
  "The ladder again recalls Jacob's (Genesis 28:12) and part 91.",
  {}),
 # 3
-("ומלאכים קרושים ושרים נכברים ממונים עליו.",
+("ומלאכים קרושים ושרים נכבדים ממונים עליו.",
  "וּמַלְאָכִים קְדוֹשִׁים וְשָׂרִים נִכְבָּדִים מְמֻנִּים עָלָיו",
  "U-mal'akhim kedoshim ve-sarim nikhbadim memunnim alav.",
  "And holy angels and honored princes are appointed over it.",
  "Holy angels and honored princes are in charge of it.",
- "The print has קרושים and נכברים for קדושים, 'holy', and נכבדים, 'honored' (ר and ד look alike in this type).",
+ "",
  {}),
 # 4
 ("ומלאכים ממונים על שערי צפון הן ה׳, הם ו׳ ועל שערי דרום, הם ו׳ על שערי מזרח, הם ו׳ על שערי מערב.",
@@ -67,12 +67,12 @@ U = [
  "The Targum of Ezekiel 1:7 renders עגל, 'calf', as סגלגלא, 'round'. הפליטית is unclear; perhaps 'the sole' or 'the flat part'; read as printed with a guess.",
  {}),
 # 8
-("כף רגל, ומה שרגליהם רגל עגול, כי החשך ראש לבריארת ורמותו כשור,",
+("כף רגל, ומה שרגליהם רגל עגול, כי החשך ראש לבריארת ודמותו כשור,",
  "כַּף רֶגֶל וּמַה שֶּׁרַגְלֵיהֶם רֶגֶל עָגוֹל כִּי הַחֹשֶׁךְ רֹאשׁ לַבְּרִיאוֹת וּדְמוּתוֹ כְּשׁוֹר",
  "Kaf regel; u-ma she-ragleihem regel agol, ki ha-choshekh rosh la-beri'ot u-dmuto ke-shor,",
  "The sole of the foot: and why their feet are a round foot? Because darkness is the head of the creatures, and its likeness is like an ox,",
  "As for the sole of the foot, and why their feet are round: darkness came first among created things, and its likeness is an ox;",
- "The print has ורמותו for ודמותו, 'and its likeness' (ר and ד), and a wide tav in לבריאות. The link between darkness and the ox is not explained here.",
+ "The link between darkness and the ox is not explained here.",
  {}),
 # 9
 ("לכך עשה שלמה י״ב בקר תחת הים.",

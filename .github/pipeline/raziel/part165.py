@@ -2,7 +2,7 @@
 EMEND = []
 U = [
 # 1
-("ולכימה יש ז׳ כוכבים, והם מערנות כימה.",
+("ולכימה יש ז׳ ככבים, והם מערנות כימה.",
  "וּלְכִימָה יֵשׁ שִׁבְעָה כּוֹכָבִים וְהֵם מַעֲדַנּוֹת כִּימָה",
  "U-le-Khima yesh shiv'a kokhavim, ve-hem ma'adannot Kima.",
  "And Kimah has seven stars, and they are the bonds of Kimah.",
@@ -26,11 +26,11 @@ U = [
  "",
  {"nmw": ["מעש"]}),
 # 4
-("ועל זה הולך עש אחר כימה לבקש בניה, יעוש שהוא עש, וזהו: ועש על בניה תנחם, לעולם.",
- "וְעַל זֶה הוֹלֵךְ עָשׁ אַחַר כִּימָה לְבַקֵּשׁ בָּנֶיהָ עַיִשׁ שֶׁהוּא עָשׁ וְזֶהוּ וְעַיִשׁ עַל בָּנֶיהָ תַנְחֵם לְעוֹלָם",
- "Ve-al ze holekh Ash achar Kima levakkesh baneha, Ayish she-hu Ash, ve-zehu: ve-Ayish al baneha tanchem, le-olam.",
+("ועל זה הולך עש אחר כימה לבקש בניה, יעוש שהוא עש, וזהו: עש על בניה תנחם, לעולם.",
+ "וְעַל זֶה הוֹלֵךְ עָשׁ אַחַר כִּימָה לְבַקֵּשׁ בָּנֶיהָ עַיִשׁ שֶׁהוּא עָשׁ וְזֶהוּ עַיִשׁ עַל בָּנֶיהָ תַנְחֵם לְעוֹלָם",
+ "Ve-al ze holekh Ash achar Kima levakkesh baneha, Ayish she-hu Ash, ve-zehu: Ayish al baneha tanchem, le-olam.",
  "And because of this Ash goes after Kimah, to seek her children; Ayish, that is Ash; and this is: 'And Ayish with her children, will you guide them?', forever.",
  "That is why Ash forever follows Kimah, asking for her children back. Ayish is another name for Ash, and this is the verse: 'Can you lead Ayish with her children?'",
  "Job 38:32. In Berakhot 58b Ash says to Kimah, 'Give me my children!' The print spells the name יעוש; we read עיש, as in the verse. The verb tanchem, 'lead', is read here as if from nechamah, 'comfort'.",
- {"nmw": ["עש", "כימה", "יעוש", "עש", "ועש"]}),
+ {"nmw": ["עש", "כימה", "יעוש", "עש", "עש"]}),
 ]

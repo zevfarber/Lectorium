@@ -7,7 +7,9 @@
 # read in v, noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (7, "בבצה", "כבצה"),
+]
 
 U = [
 # 1
@@ -18,7 +20,7 @@ U = [
  "But we will tell it as our fathers' tradition has come down to us: how he commanded the waters to shine by his holy word. Here is a parable.",
  None, {"p": True}),
 # 2
-("אמר כאדם שחקק האותיות מן דמות אותם המלאכי׳ שנטרדו וניער בהם הקב״ה והפילם משמי מרום, מצאם אדם הראשון ושב וחקק את דמותם מאל״ף עד ת״ו:",
+("אמר כאדם שחקק האותיות מן דמות אותם המלאכי׳ שנטרדו ונער בהם הקב״ה והפילם משמי מרום, מצאם אדם הראשון ושב וחקק את דמותם מאל״ף עד ת״ו:",
  "אָמַר כְּאָדָם שֶׁחָקַק הָאוֹתִיּוֹת מִן דְּמוּת אוֹתָם הַמַּלְאָכִים שֶׁנִּטְרְדוּ וְנִעֵר בָּהֶם הַקָּדוֹשׁ־בָּרוּךְ־הוּא וְהִפִּילָם מִשְּׁמֵי מָרוֹם מְצָאָם אָדָם הָרִאשׁוֹן וְשָׁב וְחָקַק אֶת דְּמוּתָם מֵאָלֶף עַד תָּו",
  "Amar: ke-adam she-chakak ha-otiyyot min dmut otam ha-mal'akhim she-nitredu ve-ni'er bahem ha-kadosh-barukh-hu ve-hipilam mi-shmei marom; metsa'am adam ha-rishon ve-shav ve-chakak et dmutam me-alef ad tav.",
  "He said: like Adam, who carved the letters from the likeness of those angels that were driven out, when the Holy One, blessed be he, shook them off and cast them down from the heights of heaven; the first Adam found them, and went back and carved their likeness, from alef to tav.",
@@ -41,44 +43,44 @@ U = [
  "צורה is printed so; read as צוה, 'commanded'. Genesis 1:3.",
  {}),
 # 5
-("שציר מופלא בידינו שהאור נברא מן המים, שבהרבה מקומות נקראו המים אור, שנאמר יפיץ ענן אורו, על כפים ככה אור;",
+("שציר מופלא בידינו שהאור נברא מן המים, שבהרבה מקומות נקראו המים אור, שנאמר יפיץ ענן אורו, על כפים כסה אור;",
  "שֶׁצִּיר מֻפְלָא בְּיָדֵינוּ שֶׁהָאוֹר נִבְרָא מִן הַמַּיִם שֶׁבְּהַרְבֵּה מְקוֹמוֹת נִקְרְאוּ הַמַּיִם אוֹר שֶׁנֶּאֱמַר יָפִיץ עֲנַן אוֹרוֹ עַל כַּפַּיִם כִּסָּה אוֹר",
  "She-tsir mufla be-yadeinu she-ha-or nivra min ha-mayim, she-be-harbe mekomot nikre'u ha-mayim or, she-ne'emar yafits anan oro, al kapayim kisa or.",
  "For a wondrous [teaching] is in our hands, that the light was created from the waters, for in many places the waters are called light, as it is said: 'he scatters the cloud of his light', 'upon the palms he covered light'.",
  "We hold a wondrous tradition that light was created from water: in many places water is called light, as it says, 'he scatters his cloud of light', and 'he covers the light upon his palms'.",
- "שציר is printed so and is unclear; the sense seems to be 'a wondrous teaching'. Job 37:11 and Job 36:32; ככה is printed for כסה.",
+ "שציר is printed so and is unclear; the sense seems to be 'a wondrous teaching'. Job 37:11 and Job 36:32.",
  {}),
 # 6
-("כמו עין מאור ובו מעין מים, תדע כלו בדמעות עיני; לכד אור נכרא יום, לשון ים, מים; זהו יהי אור:",
+("כמו עין מאור ובו מעין מים, תדע כלו בדמעות עיני; לכך אור נקרא יום, לשון ים, מים; זהו יהי אור:",
  "כְּמוֹ עַיִן מָאוֹר וּבוֹ מַעְיַן מַיִם תֵּדַע כֻּלּוֹ בְּדִמְעוֹת עֵינִי לְכָךְ אוֹר נִקְרָא יוֹם לְשׁוֹן יָם מַיִם זֶהוּ יְהִי אוֹר",
  "Kmo ayin ma'or u-vo ma'yan mayim, teda kulo be-dim'ot eini; lekhakh or nikra yom, leshon yam, mayim; zehu yehi or.",
  "Like the eye, a light, and in it a spring of water: you know it all by the tears of my eye. Therefore light is called 'day', a word like 'sea', water: that is 'let there be light'.",
  "It is like the eye: it is a light, and in it is a spring of water, as tears show. That is why light is called 'day' (yom), a word like 'sea' (yam), that is, water: this is 'let there be light'.",
- "Genesis 1:5, 'God called the light day'; the author hears ים, sea, in יום. לכד and נכרא are printed so; read לכך, 'therefore', and נקרא, 'is called'.",
+ "Genesis 1:5, 'God called the light day'; the author hears ים, sea, in יום.",
  {}),
 # 7
-("ילכו חשכת עבים ורוח המקשרת על המים, והאיר בין הקליפות, כי שמים ביום כבצה בתוך עולה בלא קליפה הלבנה, ככדור שמים למעלה ולמטה, העולם מוקף לרקיע כך:",
+("ילכו חשכת עבים ורוח המקשרת על המים, והאיר בין הקליפות, כי שמים ביום כבצה בתוך עולה בלא קליפה הלבנה, ככדור שמים למעלה למטה, העולם מוקף לרקיע כך:",
  "יֵלְכוּ חֶשְׁכַת עָבִים וְרוּחַ הַמְקַשֶּׁרֶת עַל הַמַּיִם וְהֵאִיר בֵּין הַקְּלִיפּוֹת כִּי שָׁמַיִם בַּיּוֹם כְּבֵיצָה בְּתוֹךְ עוֹפָהּ בְּלֹא קְלִיפָּה הַלְּבָנָה כְּכַדּוּר שָׁמַיִם לְמַעְלָה וּלְמַטָּה הָעוֹלָם מֻקָּף לָרָקִיעַ כָּךְ",
  "Yelkhu cheshkhat avim ve-ruach ha-mekasheret al ha-mayim, ve-he'ir bein ha-kelipot, ki shamayim ba-yom ke-veitsa be-tokh ofah be-lo kelipa ha-levana, ke-khaddur shamayim le-ma'la u-le-mata, ha-olam mukaf la-raki'a kakh.",
  "The darkness of clouds goes, and the wind that binds upon the waters, and he gave light between the shells; for the heavens on that day were like an egg inside its bird, without the white shell, like a ball: heaven above and below, the world surrounded by the firmament, thus:",
  "The dark clouds and the wind that binds the waters move away, and light shines between the shells. For on that day the heavens were like an egg still inside the hen, before its white shell forms: a ball, with heaven above and below and the world enclosed by the firmament, like this:",
- "עולה is printed so; read here as עופה, 'its bird' (an egg still in the hen, without its shell), which is a guess. 'Thus' points to the drawing printed beside the text.",
+ "עולה is printed so; read here as עופה, 'its bird' (an egg still in the hen, without its shell), which is a guess. 'Thus' points to the drawing printed beside the text. The print has בבצה for כבצה.",
  {"fig": [{"f": "layers.png", "w": 560, "h": 475, "cap": "The drawing printed beside this passage (Amsterdam 1701, fol. 13a), shown as printed: bands labelled אור, ארץ על and מים (light; earth upon water). The second word in the top band, רגלאן, is unclear."}]}),
 # 8
-("ובין כל הקליפות אור, ונבראו האור מלחלוחית הדבו׳; ברא המים מאוצרות מים, מטר וברד ואוצרות שלג:",
- "וּבֵין כָּל הַקְּלִיפּוֹת אוֹר וְנִבְרָא הָאוֹר מִלַּחְלוּחִית הַדִּבּוּר בָּרָא הַמַּיִם מֵאוֹצְרוֹת מַיִם מָטָר וּבָרָד וְאוֹצְרוֹת שֶׁלֶג",
- "U-vein kol ha-kelipot or, ve-nivra ha-or mi-lachluchit ha-dibbur; bara ha-mayim me-otsrot mayim, matar u-varad ve-otsrot sheleg.",
- "And between all the shells, light; and the light was created from the moisture of the speech; he created the waters from treasuries of water, rain and hail, and treasuries of snow.",
- "Between all the shells there is light, and the light was made from the moisture of speech. He made the waters out of the storehouses of water, rain and hail, and the storehouses of snow.",
+("ובין כל הקליפות אור, ונבראו האור מלחלוחית הדבו׳; ברא מים מאוצרות מים, מטר וברק ואוצרות שלג:",
+ "וּבֵין כָּל הַקְּלִיפּוֹת אוֹר וְנִבְרָא הָאוֹר מִלַּחְלוּחִית הַדִּבּוּר בָּרָא מַיִם מֵאוֹצְרוֹת מַיִם מָטָר וּבָרָק וְאוֹצְרוֹת שֶׁלֶג",
+ "U-vein kol ha-kelipot or, ve-nivra ha-or mi-lachluchit ha-dibbur; bara mayim me-otsrot mayim, matar u-varak ve-otsrot sheleg.",
+ "And between all the shells, light; and the light was created from the moisture of the speech; he created the waters from treasuries of water, rain and lightning, and treasuries of snow.",
+ "Between all the shells there is light, and the light was made from the moisture of speech. He made the waters out of the storehouses of water, rain and lightning, and the storehouses of snow.",
  "הדבו׳ is short for הדבור, 'the speech' (compare the breath-vapour of speech in part 36). ונבראו is printed plural. Job 38:22.",
  {"p": True}),
 # 9
-("יש מקום שהמים מאירים ושם אין חושך, וכן שלג ומן מטר שבא בברקים, והברקים מחמת הסימות האורים;",
- "יֵשׁ מָקוֹם שֶׁהַמַּיִם מְאִירִים וְשָׁם אֵין חֹשֶׁךְ וְכֵן שֶׁלֶג וּמִן מָטָר שֶׁבָּא בִּבְרָקִים וְהַבְּרָקִים מֵחֲמַת הַחֲמִימוּת הָאוֹרִים",
- "Yesh makom she-ha-mayim me'irim ve-sham ein choshekh, ve-khen sheleg u-min matar she-ba bi-vrakim, ve-ha-berakim me-chamat ha-chamimut ha-orim.",
+("יש מקום שהמים מאירים ושם אין חושך, וכן שלג ומן מטר שבא בברקים, והברקים מחמת חמימות האורים;",
+ "יֵשׁ מָקוֹם שֶׁהַמַּיִם מְאִירִים וְשָׁם אֵין חֹשֶׁךְ וְכֵן שֶׁלֶג וּמִן מָטָר שֶׁבָּא בִּבְרָקִים וְהַבְּרָקִים מֵחֲמַת חֲמִימוּת הָאוֹרִים",
+ "Yesh makom she-ha-mayim me'irim ve-sham ein choshekh, ve-khen sheleg u-min matar she-ba bi-vrakim, ve-ha-berakim me-chamat chamimut ha-orim.",
  "There is a place where the waters shine and there is no darkness there; and so snow, and from rain that comes with lightnings; and the lightnings are from the heat of the lights.",
  "There is a place where the waters shine and there is no darkness; so too with snow, and with rain that comes with lightning; and the lightning comes from the heat of the lights.",
- "הסימות is printed so; read as החמימות, 'the heat'.",
+ "",
  {}),
 # 10
 ("וקרא אור על שם אויר מנוקב מחשך, והאור צריך עם כל פעולה; לכך בכולן כתיב ויהי כן, ובאור כתי׳ ויהי אור, שכולן צריכין לאור:",

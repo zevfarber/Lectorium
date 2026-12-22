@@ -7,7 +7,12 @@
 # v = the editor's vocalization, word for word with t. ה׳ is read Adonay; abbreviations are read in full.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "ותלב", "וחלב"),
+    (12, "בורקין", "בודקין"),
+    (12, "העושת", "העושה"),
+    (20, "ירי", "ידי"),
+]
 
 U = [
 # 1
@@ -19,12 +24,12 @@ U = [
  "The running head of this leaf and the next calls the whole book ספר רזיאל הגדול, 'the Great Book of Raziel'. What follows is the opening of a second book within it, written in the plain Hebrew prose of the medieval sages, very different from the season lists before it.",
  {"p": True}),
 # 2
-("ברוך חכם הרזים אשר חלק מחכמתו ליראיו, ונתן לנו תורת אמת להודיע לבני האדם גבורותיו וכבוד הדר שכינתו וכח מעשיו, יסיר מעליונים ותחתונים:",
- "בָּרוּךְ חֲכַם הָרָזִים אֲשֶׁר חָלַק מֵחָכְמָתוֹ לִירֵאָיו וְנָתַן לָנוּ תּוֹרַת אֱמֶת לְהוֹדִיעַ לִבְנֵי הָאָדָם גְּבוּרוֹתָיו וּכְבוֹד הֲדַר שְׁכִינָתוֹ וְכֹחַ מַעֲשָׂיו יָסִיר מֵעֶלְיוֹנִים וְתַחְתּוֹנִים",
- "Barukh chakham ha-razim asher chalak me-chokhmato lire'av, ve-natan lanu torat emet lehodi'a livnei ha-adam gevurotav u-khvod hadar shekhinato ve-khoach ma'asav, yasir me-elyonim ve-tachtonim:",
- "Blessed [be] the Wise One of the secrets, who shared of his wisdom with those who fear him, and gave us a Torah of truth to make known to the sons of man his mighty deeds and the glory of the splendour of his Presence and the power of his works; he will remove(?) from the upper ones and the lower ones.",
- "Blessed is the Knower of secrets, who has shared his wisdom with those who fear him and given us a true Torah, to make known to mankind his mighty deeds, the glorious splendour of his Presence, and the power of his works, above and below.",
- "חכם הרזים, 'the Wise One of the secrets', echoes the blessing said on seeing a great crowd, ברוך חכם הרזים (Talmud Berakhot 58a). The last words, יסיר מעליונים ותחתונים, are unclear as printed, 'he will remove from the upper and lower ones'; the idiomatic version takes them loosely as 'above and below'.",
+("ברוך חכם הרזים אשר חלק מחכמתו ליראיו, ונתן לנו תורת אמת להודיע לבני האדם גבורותיו וכבוד הדר שכינתו וכח מעשיו, יסוד מעליונים ותחתונים:",
+ "בָּרוּךְ חֲכַם הָרָזִים אֲשֶׁר חָלַק מֵחָכְמָתוֹ לִירֵאָיו וְנָתַן לָנוּ תּוֹרַת אֱמֶת לְהוֹדִיעַ לִבְנֵי הָאָדָם גְּבוּרוֹתָיו וּכְבוֹד הֲדַר שְׁכִינָתוֹ וְכֹחַ מַעֲשָׂיו יְסוֹד מֵעֶלְיוֹנִים וְתַחְתּוֹנִים",
+ "Barukh chakham ha-razim asher chalak me-chokhmato lire'av, ve-natan lanu torat emet lehodi'a livnei ha-adam gevurotav u-khvod hadar shekhinato ve-khoach ma'asav, yesod me-elyonim ve-tachtonim:",
+ "Blessed [be] the Wise One of the secrets, who shared of his wisdom with those who fear him, and gave us a Torah of truth to make known to the sons of man his mighty deeds and the glory of the splendour of his Presence and the power of his works; the foundation of the upper ones and the lower ones.",
+ "Blessed is the Knower of secrets, who has shared his wisdom with those who fear him and given us a true Torah, to make known to mankind his mighty deeds, the glorious splendour of his Presence, and the power of his works, the foundation of things above and below.",
+ "חכם הרזים, 'the Wise One of the secrets', echoes the blessing said on seeing a great crowd, ברוך חכם הרזים (Talmud Berakhot 58a).",
  {"p": True}),
 # 3
 ("כבוד אלהים הסתר דבר, דבש וחלב תחת לשונך, יהי לך לבדך ואין לזרים אתך.",
@@ -32,7 +37,7 @@ U = [
  "Kevod Elohim haster davar, dvash ve-chalav tachat leshonekh, yehi lekha levadekha ve-ein le-zarim itakh.",
  "The glory of God [is] to conceal a thing; honey and milk under your tongue; let it be yours alone, and not for strangers with you.",
  "It is the glory of God to conceal a matter. Keep it like honey and milk under your tongue: let it be yours alone, and not for strangers with you.",
- "Three verses joined: 'It is the glory of God to conceal a thing' (Prov 25:2); 'honey and milk are under your tongue' (Song 4:11), which the rabbis read of secret teachings that stay under the tongue (Talmud Hagigah 13a); and 'let them be yours alone, and not strangers' with you' (Prov 5:17).",
+ "Three verses joined: 'It is the glory of God to conceal a thing' (Prov 25:2); 'honey and milk are under your tongue' (Song 4:11), which the rabbis read of secret teachings that stay under the tongue (Talmud Hagigah 13a); and 'let them be yours alone, and not strangers' with you' (Prov 5:17). The print has ותלב for וחלב.",
  {}),
 # 4
 ("אין מוסרין הספר הזה הנקרא סודי רזיאל אלא למי שהוא צנוע, ועומד בחצי ימיו, ואינו כועס, ואינו משתכר, ומעביר על מדותיו, וירא אלהים וסר מרע, והולך בדרכי קונו, ורודף צדק.",
@@ -75,7 +80,7 @@ U = [
  "'Fear of Heaven' (יראת שמים) is the rabbis' term for reverence for God. The three kinds take their names from three names of God in Scripture.",
  {"p": True}),
 # 9
-("ירא ה׳ זה שאוהב שמו של הקב״ה שעובד מאהבה; תדע, שהרי כתיב אשרי איש ירא ה׳, ירא אלהים אין כתיב כאן אלא ירא ה׳, וזהו עובד מאהבה, דכתיב במצותיו חפץ מאד, שמחשב בלבו מי יתן לי שיזדמן לעשות מצוה, שחפץ מאד במצות.",
+("ירא ה׳ זה שאוהב שמו של הקב״ה שעובד מאהבה; תדע, שהרי כתיב אשרי איש ירא ה׳, ירא אלהים אין כתיב כאן אלא ירא ה׳, וזהו עובד מאהבה, דכתיב במצותיו חפץ מאד, שמחשב בלבו מי יתן לי שיזדמין לעשות מצוה, שחפץ מאד במצות.",
  "יְרֵא אֲדֹנָי זֶה שֶׁאוֹהֵב שְׁמוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא שֶׁעוֹבֵד מֵאַהֲבָה תֵּדַע שֶׁהֲרֵי כְּתִיב אַשְׁרֵי אִישׁ יָרֵא אֲדֹנָי יְרֵא אֱלֹהִים אֵין כְּתִיב כָּאן אֶלָּא יְרֵא אֲדֹנָי וְזֶהוּ עוֹבֵד מֵאַהֲבָה דִּכְתִיב בְּמִצְוֹתָיו חָפֵץ מְאֹד שֶׁמְּחַשֵּׁב בְּלִבּוֹ מִי יִתֵּן לִי שֶׁיִּזְדַּמֵּן לַעֲשׂוֹת מִצְוָה שֶׁחָפֵץ מְאֹד בַּמִּצְוֹת",
  "Yere Adonay ze she-ohev shmo shel ha-kadosh-barukh-hu she-oved me-ahava; teda, she-harei ktiv ashrei ish yare Adonay, yere Elohim ein ktiv kan ela yere Adonay, ve-zehu oved me-ahava, di-khtiv be-mitsvotav chafets me'od, she-mechashev be-libo mi yiten li she-yizdamen la'asot mitsva, she-chafets me'od ba-mitsvot.",
  "One who fears the LORD, that is one who loves the name of the Holy One, blessed be he, who serves from love; know it, for behold it is written, 'happy is the man who fears the LORD': 'who fears God' is not written here, but 'who fears the LORD'; and that is one who serves from love, as it is written, 'in his commandments he delights greatly': who thinks in his heart, 'would that it came my way to do a commandment', for he delights greatly in the commandments.",
@@ -104,7 +109,7 @@ U = [
  "Ki-de'amar be-Sota perek Ke-shem she-ha-mayim bodkin: yere Elohim ha-amur be-Avraham me-ahava. Mai ika bein ha-ose me-ahava la-ose mi-yir'a? She-ze talui le-elef dor, ve-ze talui la-alafim le-ohavav.",
  "As it says in Sotah, chapter 'Just as the water tests': 'one who fears God' said of Abraham [is] from love. What is there between one who does from love and one who does from fear? That this one depends for a thousand generations, and that one depends for thousands, for those who love him.",
  "As the Talmud says in tractate Sotah, in the chapter 'Just as the water tests': 'fearing God', said of Abraham, means out of love. What is the difference between serving out of love and serving out of fear? The one lasts for a thousand generations, the other for two thousand, 'to those who love him'.",
- "The passage is in Talmud Sotah 31a. Its proof: for those who fear him God keeps faith 'to a thousand generations' (Deut 7:9), but for 'those who love him' 'to thousands' (Exod 20:6), at least two thousand. The print gives the two halves briefly.",
+ "The passage is in Talmud Sotah 31a. Its proof: for those who fear him God keeps faith 'to a thousand generations' (Deut 7:9), but for 'those who love him' 'to thousands' (Exod 20:6), at least two thousand. The print gives the two halves briefly. The print has בורקין for בודקין. The print has העושת for העושה.",
  {}),
 # 13
 ("ואמרינן נמי במדרש: שלשה מיני קרבנות הן, עולה שלמים וחטאת, ושלשה כתות הם של צדקים, אהבה ובקשה ויראה. העולה כנגד האהבה: שלמים כנגד הבקשה: החטאת כנגד היראה:",
@@ -147,12 +152,12 @@ U = [
  "המקום, 'the Place', is a rabbinic name of God. 'A sensible wife is from the LORD' (Prov 19:14). The colon is the print's.",
  {"p": True}),
 # 18
-("ואיזה היא היראה? מי שעובד הקב״ה באימה גדול ופחד מרובה, להנצל מן הקללות הכתובות בתורה על העוברים פקודיו של המקום ברוך הוא, בין בעה״ז בין בעה״ב:",
- "וְאֵיזֶה הִיא הַיִּרְאָה מִי שֶׁעוֹבֵד הַקָּדוֹשׁ־בָּרוּךְ־הוּא בְּאֵימָה גָּדוֹל וּפַחַד מְרֻבֶּה לְהִנָּצֵל מִן הַקְּלָלוֹת הַכְּתוּבוֹת בַּתּוֹרָה עַל הָעוֹבְרִים פִּקּוּדָיו שֶׁל הַמָּקוֹם בָּרוּךְ הוּא בֵּין בָּעוֹלָם־הַזֶּה בֵּין בָּעוֹלָם־הַבָּא",
- "Ve-eize hi ha-yir'a? Mi she-oved ha-kadosh-barukh-hu be-eima gadol u-fachad meruba, lehinatsel min ha-klalot ha-ktuvot ba-Tora al ha-ovrim pikudav shel ha-makom barukh hu, bein ba-olam-ha-ze bein ba-olam-ha-ba:",
+("ואיזה היא היראה? מי שעובד הקב״ה באימה גדול ופחד מרובה, להנצל מן הקללות הכתובות בתורה על העוברים פקודיו של המקום ברוך הוא, בין בעה״ז בין לע״הב:",
+ "וְאֵיזֶה הִיא הַיִּרְאָה מִי שֶׁעוֹבֵד הַקָּדוֹשׁ־בָּרוּךְ־הוּא בְּאֵימָה גָּדוֹל וּפַחַד מְרֻבֶּה לְהִנָּצֵל מִן הַקְּלָלוֹת הַכְּתוּבוֹת בַּתּוֹרָה עַל הָעוֹבְרִים פִּקּוּדָיו שֶׁל הַמָּקוֹם בָּרוּךְ הוּא בֵּין בָּעוֹלָם־הַזֶּה בֵּין לָעוֹלָם־הַבָּא",
+ "Ve-eize hi ha-yir'a? Mi she-oved ha-kadosh-barukh-hu be-eima gadol u-fachad meruba, lehinatsel min ha-klalot ha-ktuvot ba-Tora al ha-ovrim pikudav shel ha-makom barukh hu, bein ba-olam-ha-ze bein la-olam-ha-ba:",
  "And which is fear? One who serves the Holy One, blessed be he, in great dread and much terror, to be saved from the curses written in the Torah against those who transgress the precepts of the Place, blessed be he, whether in this world or in the world to come.",
  "What is fear? It is serving the Holy One in great dread and terror, to escape the curses the Torah writes against those who break God's commands, both in this world and in the world to come.",
- "The curses are those of Lev 26 and Deut 28. בעה״ז and בעה״ב abbreviate בעולם הזה, 'in this world', and בעולם הבא, 'in the world to come'; the print sets them in a worn and garbled form, here written in full. The colon is the print's.",
+ "The curses are those of Lev 26 and Deut 28. בעה״ז and לע״הב abbreviate בעולם הזה, 'in this world', and לעולם הבא, 'in the world to come'; the print sets them in a worn and garbled form, here written in full. The colon is the print's.",
  {"p": True}),
 # 19
 ("בעה״ז, מן החלאים ומן המכות והמכאובות, שלא יצטרכו לבריות, ושלא ימשלו בם זרים, ולא יבא מיתה או דבר רע בבניהם ובבנותיהם, וכדי שימלאו ימיהם בטוב ובברכה; ובעולם הבא, להנצל מן הפורענות ומשחית, ומן קידת אש של גהנם העתידה ללהט ולבער את הרשעים ליום הדין הגדול; והיא היראה, ועליה החטאת נקרבת.",
@@ -163,12 +168,12 @@ U = [
  "קידת is printed so; the vocalized line reads יקידת, 'burning' (Isa 10:16, יְקֹד כִּיקוֹד אֵשׁ). Gehenna (גיהנם) is the place of punishment of the wicked.",
  {}),
 # 20
-("שלשה קרבנות האלה, בין עולה בין שלמים ובין חטאת, מקריבים בבית אחד על ידי כהן אחד לשם אל אחד, ושלשתם שוים; תחת צדיקים, בין באהבה, בין בבקשה, בין ביראה, שוין אלו ואלו, שכולן בצל הקב״ה חסים, ואוהב אותו אוהב, והמבקש ממנו מבקש, והמתירא ממנו מתירא.",
- "שְׁלֹשָׁה קָרְבָּנוֹת הָאֵלֶּה בֵּין עוֹלָה בֵּין שְׁלָמִים וּבֵין חַטָּאת מַקְרִיבִים בְּבַיִת אֶחָד עַל יְדֵי כֹּהֵן אֶחָד לְשֵׁם אֵל אֶחָד וּשְׁלָשְׁתָּם שָׁוִים תַּחַת צַדִּיקִים בֵּין בְּאַהֲבָה בֵּין בְּבַקָּשָׁה בֵּין בְּיִרְאָה שָׁוִין אֵלּוּ וָאֵלּוּ שֶׁכֻּלָּן בְּצֵל הַקָּדוֹשׁ־בָּרוּךְ־הוּא חוֹסִים וְאוֹהֵב אוֹתוֹ אוֹהֵב וְהַמְבַקֵּשׁ מִמֶּנּוּ מְבַקֵּשׁ וְהַמִּתְיָרֵא מִמֶּנּוּ מִתְיָרֵא",
- "Shlosha korbanot ha-ele, bein ola bein shlamim u-vein chatat, makrivim be-vayit echad al yedei kohen echad le-shem El echad, u-shloshtam shavim; tachat tsadikim, bein be-ahava, bein be-vakasha, bein be-yir'a, shavin elu va-elu, she-kulan be-tsel ha-kadosh-barukh-hu chosim, ve-ohev oto ohev, ve-ha-mevakesh mimenu mevakesh, ve-ha-mityare mimenu mityare.",
+("שלשה קרבנות האלה, בין עולה בין שלמים ובין חטאת, מקריבים בבית אחד על ידי כהן אחד לשם אל אחד, ושלשתם שוים; תחת צדיקים, בין באהבה, בין בבקשה, בין ביראה, שוין אלו ואלו, שכולן בצל הקב״ה החסים, ואוהב אותו אוהב, והמבקש ממנו מבקש, והמתירא ממנו מתירא.",
+ "שְׁלֹשָׁה קָרְבָּנוֹת הָאֵלֶּה בֵּין עוֹלָה בֵּין שְׁלָמִים וּבֵין חַטָּאת מַקְרִיבִים בְּבַיִת אֶחָד עַל יְדֵי כֹּהֵן אֶחָד לְשֵׁם אֵל אֶחָד וּשְׁלָשְׁתָּם שָׁוִים תַּחַת צַדִּיקִים בֵּין בְּאַהֲבָה בֵּין בְּבַקָּשָׁה בֵּין בְּיִרְאָה שָׁוִין אֵלּוּ וָאֵלּוּ שֶׁכֻּלָּן בְּצֵל הַקָּדוֹשׁ־בָּרוּךְ־הוּא הַחוֹסִים וְאוֹהֵב אוֹתוֹ אוֹהֵב וְהַמְבַקֵּשׁ מִמֶּנּוּ מְבַקֵּשׁ וְהַמִּתְיָרֵא מִמֶּנּוּ מִתְיָרֵא",
+ "Shlosha korbanot ha-ele, bein ola bein shlamim u-vein chatat, makrivim be-vayit echad al yedei kohen echad le-shem El echad, u-shloshtam shavim; tachat tsadikim, bein be-ahava, bein be-vakasha, bein be-yir'a, shavin elu va-elu, she-kulan be-tsel ha-kadosh-barukh-hu ha-chosim, ve-ohev oto ohev, ve-ha-mevakesh mimenu mevakesh, ve-ha-mityare mimenu mityare.",
  "These three offerings, whether burnt offering or peace offerings or sin offering, they offer in one house, by the hand of one priest, to the name of one God, and the three of them are equal; in place of the righteous, whether in love, whether in request, whether in fear, these and those are equal, for all of them shelter in the shadow of the Holy One, blessed be he; and one who loves him loves, and one who asks of him asks, and one who fears him fears.",
  "These three offerings, burnt, peace and sin offering, are brought in one house, by one priest, to one God, and all three are equal. So too the righteous, whether they serve out of love, asking or fear: they are all equal, for all of them shelter in the shadow of the Holy One. Whoever loves him loves, whoever asks of him asks, whoever fears him fears.",
- "תחת צדיקים, 'in place of the righteous', seems to mean that the three offerings stand for the three kinds of righteous people. בצל is read for a worn word; 'in the shadow of your wings I take shelter' (Ps 57:2) lies behind it.",
+ "תחת צדיקים, 'in place of the righteous', seems to mean that the three offerings stand for the three kinds of righteous people. בצל is read for a worn word; 'in the shadow of your wings I take shelter' (Ps 57:2) lies behind it. The print has ירי for ידי.",
  {"p": True}),
 # 21
 ("וזהו תחלת חכמה יראת ה׳, היא אהבת שמים, שלב הצדיק בוער כאש להבה לעשות המצות; זהו יראת ה׳, והוא מה ה׳ אלהיך שואל מעמך כי אם ליראה. איני יודע אם שכר מיראה הוא או מאהבה, אלא ממה שכתוב מיראה ולאהבה אותו, ש״מ בעושה מאהבה הכתוב מדבר:",

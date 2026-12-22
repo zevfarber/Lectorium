@@ -7,7 +7,11 @@
 # words (maqaf-joined); unclear words kept in t, read in v, noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (2, "סער", "סע״ד"),
+    (5, "ברא", "ברה"),
+    (5, "ה טהורה", "ח׳ טהורה"),
+]
 
 U = [
 # 1
@@ -24,14 +28,14 @@ U = [
  "Tale-arye-keshet esh, shor-betula-gedi afar, te'omim-moznayim-deli ruach, sartan-akrav-dagim mayim; shneim-asar mazalot keneg'dan.",
  "Lamb-Lion-Bow fire, Ox-Maiden-Kid earth, Twins-Scales-Bucket air, Crab-Scorpion-Fish water: twelve signs matching them.",
  "Lamb, Lion and Bow are fire; Ox, Maiden and Kid, earth; Twins, Scales and Bucket, air; Crab, Scorpion and Fish, water: twelve signs matching the four.",
- None, {}),
+ "The print has סער for סע״ד.", {}),
 # 3
-("אות ג׳ שבו מתחילין הריינין, שהוא סוף האותיות שאויינין, ג׳ אותיות בלא דינין דהוות ם׳ ספקר:",
- "אוֹת גִּימֶל שֶׁבּוֹ מַתְחִילִין הַדַּיָּינִין שֶׁהוּא סוֹף הָאוֹתִיּוֹת שֶׁאוֹיְינִין שָׁלֹשׁ אוֹתִיּוֹת בְּלֹא דִּינִין דַּהֲווֹת מֵם סְפַקֵּר",
- "Ot gimel she-bo matchilin ha-dayyanin, she-hu sof ha-otiyyot she-oyenin, shalosh otiyyot be-lo dinin da-havot mem sfaker.",
- "The letter gimel, with which the judges begin, which is the end of the letters that ...; three letters without judgments, which were: mem, ...",
- "The letter gimel, with which the judges begin, is the end of the letters ...; three letters are without judgments ... (the rest of the sentence is unclear).",
- "This sentence is garbled in the print. הריינין (read הדיינין, 'the judges'), שאויינין, דהוות, ם׳ and ספקר are kept as printed; their vowels are guesses and the translation is tentative.",
+("אות ג׳ שבו מתחילין הריינין, שהוא סוף האותיות שאזיינין, ג׳ אותיות בלא זיינין דהוה ם׳ ספקר:",
+ "אוֹת גִּימֶל שֶׁבּוֹ מַתְחִילִין הַדַּיָּינִין שֶׁהוּא סוֹף הָאוֹתִיּוֹת שֶׁאַזַּיְינִין שָׁלֹשׁ אוֹתִיּוֹת בְּלֹא זַיְינִין דַּהֲווֹת מֵם סְפַקֵּר",
+ "Ot gimel she-bo matchilin ha-dayyanin, she-hu sof ha-otiyyot she-azaynin, shalosh otiyyot be-lo zaynin dahavot mem sfaker.",
+ "The letter gimel, with which the judges begin, which is the end of the letters that bear zayins (crownlets); three letters without zayins, which were: mem, ...",
+ "The letter gimel, with which the judges begin, is the end of the letters that bear crownlets; three letters are without crownlets ... (the rest of the sentence is unclear).",
+ "This sentence is garbled in the print. הריינין (read הדיינין, 'the judges'), דהוה, ם׳ and ספקר are kept as printed; their vowels are guesses and the translation is tentative. The zayins are the small strokes that crown certain letters in a Torah scroll.",
  {}),
 # 4
 ("וכן י״ב חדשי׳, וי״ב חוליות גדולות בידים ורגלי׳, וי״ב שבטי׳, וי״ב מלכים מקיפין כסא הכבוד, וי״ב ברכות מוסיפין בכל תפלה, וי״ב סדרי תורה:",
@@ -47,6 +51,6 @@ U = [
  "Elu hen: torat Adonay temima achat, meshivat nefesh shtayim, ne'emana shalosh, machkimat arba, yesharim chamesh, mesamchei lev shesh, bara sheva, me'irat shmone, tehora tesha, omedet eser, emet achat-esre, tsadku shteim-esre.",
  "These are they: 'the Torah of the LORD is perfect', one; 'restoring the soul', two; 'faithful', three; 'making wise', four; 'upright', five; 'rejoicing the heart', six; 'pure', seven; 'enlightening', eight; 'clean', nine; 'enduring', ten; 'truth', eleven; 'righteous', twelve.",
  "These are they: 'the Torah of the LORD is perfect' (one), 'restoring the soul' (two), 'sure' (three), 'making wise' (four), 'right' (five), 'gladdening the heart' (six), 'pure' (seven), 'giving light' (eight), 'clean' (nine), 'enduring' (ten), 'true' (eleven), 'righteous' (twelve).",
- "Psalm 19:8-10, its praises of the Torah counted one to twelve by letter-numerals.",
+ "Psalm 19:8-10, its praises of the Torah counted one to twelve by letter-numerals. The print has ברא for ברה. The print has ה for ח׳.",
  {}),
 ]

@@ -3,8 +3,9 @@
 The model for everything is the pilot: `part001.py` (data), `raziel-001.json` (output). Read both first.
 
 ## Edition and source
-- First printing, Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), scan HebrewBooks.org 44550 =
-  `source/hb44550-raziel-amsterdam-1701.pdf`. Scan p. 1 title page, pp. 2–3 printer's preface, pp. 4–92 the book,
+- First printing, Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), scan of the copy at the
+  University of Pennsylvania Libraries (https://colenda.library.upenn.edu/catalog/81431-p30863b74, rights: No Copyright, United States).
+  `page.py` fetches the page images. Scan p. 1 title page, pp. 2–3 printer's preface, pp. 4–92 the book,
   pp. 93–94 modern catalogue cards (not the book). Folio = the Hebrew leaf letter at the top right of a recto.
 - Sole-source: the print plus public-domain lexical aids only (Jastrow 1903, BDB, Levy). **Never** consult or
   paraphrase Savedow's English (2000), Rebiger's German edition/translation, or any modern translation.

@@ -18,12 +18,12 @@ U = [
  None,
  {"p": True}),
 # 2
-("וכמו מעבר לאוקינ״וס יהיה תהו וכהו, וכה מרובקי׳ קצות הרקיע, כדכתיב בספר איוב: או מי ירה אבן פינתה; וישעי׳ אמר: בורא קצות הארץ.",
- "וּכְמוֹ מֵעֵבֶר לְאוֹקְיָנוֹס יִהְיֶה תֹהוּ וָבֹהוּ וְכֹה מְרֻבָּקִים קְצוֹת הָרָקִיעַ כִּדְכְתִיב בְּסֵפֶר אִיּוֹב אוֹ מִי יָרָה אֶבֶן פִּנָּתָהּ וִישַׁעְיָה אָמַר בּוֹרֵא קְצוֹת הָאָרֶץ",
- "U-khemo me-ever le-Okyanos yihye tohu va-vohu, ve-kho merubbakim ketsot ha-raki'a, ki-dekhtiv be-sefer Iyyov: o mi yara even pinnatah; vi-Yesha'ya amar: bore ketsot ha-arets.",
+("וכמו מעבר לאוקינ״וס יהיה תהו ובהו, וכה מדובקי׳ קצות הרקיע, כדכתיב בספר איוב: או מי ירה אבן פינתה; וישעי׳ אמר: בורא קצות הארץ.",
+ "וּכְמוֹ מֵעֵבֶר לְאוֹקְיָנוֹס יִהְיֶה תֹהוּ וָבֹהוּ וְכֹה מְדֻבָּקִים קְצוֹת הָרָקִיעַ כִּדְכְתִיב בְּסֵפֶר אִיּוֹב אוֹ מִי יָרָה אֶבֶן פִּנָּתָהּ וִישַׁעְיָה אָמַר בּוֹרֵא קְצוֹת הָאָרֶץ",
+ "U-khemo me-ever le-Okyanos yihye tohu va-vohu, ve-kho medubakim ketsot ha-raki'a, ki-dekhtiv be-sefer Iyyov: o mi yara even pinnatah; vi-Yesha'ya amar: bore ketsot ha-arets.",
  "And likewise beyond Okeanos there will be formless and void, and thus the ends of the firmament are fastened, as it is written in the book of Job: 'or who laid its cornerstone'; and Isaiah said: 'Creator of the ends of the earth'.",
  "Beyond Ocean there is only chaos, empty and void, and there the ends of the firmament are fastened down, as the book of Job says, 'or who laid its cornerstone?', and Isaiah, 'the Creator of the ends of the earth'.",
- "'Formless and void' is Genesis 1:2; the verses are Job 38:6 and Isaiah 40:28. The print has וכהו, which we read ובהו (ב and כ, ה and ת look alike in this type). מרובקים, 'fastened, glued', is the Mishnah's word for things stuck together.",
+ "'Formless and void' is Genesis 1:2; the verses are Job 38:6 and Isaiah 40:28. מדובקי׳ is short for מדובקים, 'fastened, joined'.",
  {"nmw": ["לאוקינ״וס"]}),
 # 3
 ("והארץ הזאת נבראת למושב לצד צפון, הארץ גבוה ער לכיפה, ומרובק לו הרקיע לכל צד, ותלי באמצא הרקיע ומגלגל המזלות, והחמה היא ראש והלבנה הזנב:",

@@ -42,7 +42,7 @@ U = [
  "The upper waters are those 'above the firmament' of Genesis 1:7.",
  {"p": True, "nmw": ["שבת״י"]}),
 # 5
-("והוא מרוחק מן החמה ואינו מקבל כלל מחומו, ע״כ הוא קר ויבש כקרח וככפור:",
+("והוא מרוחק מן החמה ואינו מקבל כלל מחומו, ע״כ הוא קר ויבש כקרח וככפיר:",
  "וְהוּא מְרֻחָק מִן הַחַמָּה וְאֵינוֹ מְקַבֵּל כְּלָל מֵחֻמּוֹ עַל־כֵּן הוּא קַר וְיָבֵשׁ כְּקֶרַח וְכִכְפוֹר",
  "ve-hu meruchak min ha-chamma ve-eino mekabbel kelal me-chummo, al-ken hu kar ve-yavesh ke-kerach ve-khi-khfor.",
  "and it is far from the sun and does not receive any of its heat; therefore it is cold and dry like ice and like frost.",

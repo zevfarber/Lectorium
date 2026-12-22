@@ -8,7 +8,9 @@
 # read in v, noted.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (5, "ובו", "וכו"),
+]
 
 U = [
 # 1
@@ -28,44 +30,44 @@ U = [
  "The scale that builds up in a kettle. שאין ברא is compressed in the print; the sense is 'that stone could be made from water'. אבן מנחשת, 'a stone of copper', is read אגן, 'a basin' (a guess from the vessel broken later).",
  {}),
 # 3
-("וכן באדם ובהמה תמצא אבנים דקות מלחלוחית הגוף, מרתות המכה נעשה אבן בכבד או בכליות או במקום אחר:",
- "וְכֵן בְּאָדָם וּבְהֵמָה תִּמְצָא אֲבָנִים דַּקּוֹת מִלַּחְלוּחִית הַגּוּף מֵרְתִיחוֹת הַמַּכָּה נַעֲשֶׂה אֶבֶן בַּכָּבֵד אוֹ בַּכְּלָיוֹת אוֹ בְּמָקוֹם אַחֵר",
- "Ve-khen be-adam u-vi-hema timtsa avanim dakkot mi-lachluchit ha-guf, me-retichot ha-makka na'ase even ba-kaved o ba-kelayot o be-makom acher.",
+("וכן באדם ובהמה תמצא אבנים דקות מלחלוחית הגוף, מרתוח המכה נעשה אבן בכבד או בכליות או במקום אחר:",
+ "וְכֵן בְּאָדָם וּבְהֵמָה תִּמְצָא אֲבָנִים דַּקּוֹת מִלַּחְלוּחִית הַגּוּף מֵרִתּוּחַ הַמַּכָּה נַעֲשֶׂה אֶבֶן בַּכָּבֵד אוֹ בַּכְּלָיוֹת אוֹ בְּמָקוֹם אַחֵר",
+ "Ve-khen be-adam u-vi-hema timtsa avanim dakkot mi-lachluchit ha-guf, me-rituach ha-makka na'ase even ba-kaved o ba-kelayot o be-makom acher.",
  "And so in man and beast you will find fine stones from the moisture of the body; from the heats of the blow a stone is made in the liver or in the kidneys or in another place.",
  "So too in people and animals you find small stones formed from the body's moisture: from the heat of an affliction a stone forms in the liver, the kidneys or elsewhere.",
- "Gallstones and kidney stones. מרתות is read מרתיחות, 'from the heats, boilings' (a guess).",
+ "Gallstones and kidney stones.",
  {}),
 # 4
-("כ״ש שהקב״ה שהוא אש אוכלה בדבריו נעשו המים הרים וסלעים ועפר, כשהבדיל רטיבתו והוציא ממנו מים, והית העפר:",
- "כָּל־שֶׁכֵּן שֶׁהַקָּדוֹשׁ־בָּרוּךְ־הוּא שֶׁהוּא אֵשׁ אוֹכְלָה בִּדְבָרָיו נַעֲשׂוּ הַמַּיִם הָרִים וּסְלָעִים וְעָפָר כְּשֶׁהִבְדִּיל רְטִיבָתוֹ וְהוֹצִיא מִמֶּנּוּ מַיִם וְהָיְתָה הֶעָפָר",
- "Kol-she-ken she-ha-Kadosh-barukh-hu, she-hu esh okhla, bi-dvarav na'asu ha-mayim harim u-sela'im ve-afar, ke-she-hivdil retivato ve-hotsi mimmennu mayim, ve-hayeta he-afar.",
+("כ״ש שהקב״ה שהוא אש אוכלה בדבריו נעשו המים הרים וסלעים ועפר, כשהבדיל רטיבתו והוציא ממנו מים, והיה העפר:",
+ "כָּל־שֶׁכֵּן שֶׁהַקָּדוֹשׁ־בָּרוּךְ־הוּא שֶׁהוּא אֵשׁ אוֹכְלָה בִּדְבָרָיו נַעֲשׂוּ הַמַּיִם הָרִים וּסְלָעִים וְעָפָר כְּשֶׁהִבְדִּיל רְטִיבָתוֹ וְהוֹצִיא מִמֶּנּוּ מַיִם וְהָיָה הֶעָפָר",
+ "Kol-she-ken she-ha-Kadosh-barukh-hu, she-hu esh okhla, bi-dvarav na'asu ha-mayim harim u-sela'im ve-afar, ke-she-hivdil retivato ve-hotsi mimmennu mayim, ve-haya he-afar.",
  "All the more so the Holy One, blessed be he, who is a consuming fire: by his words the water became mountains and rocks and dust, when he separated its wetness and brought water out of it, and the dust came to be.",
  "How much more the Holy One, blessed be he, who is a consuming fire: at his word the water became mountains, rocks and dust, when he drew off its wetness and took the water out of it, and dry dust was left.",
- "'A consuming fire': Deuteronomy 4:24. כ״ש is כל שכן, 'all the more so'. והית is read והיתה.",
+ "'A consuming fire': Deuteronomy 4:24. כ״ש is כל שכן, 'all the more so'.",
  {}),
 # 5
-("וחהו המקיף נראה למעיין, וכו נאחזים עמוד שמים שהוא תולדות אש עם עמודי הארץ שהם יצאו מן המים:",
+("ותהו המקיף נראה למעיין, וכו נאחזים עמוד שמים שהוא תולדות אש עם עמודי הארץ שהם יצאו מן המים:",
  "וְתֹהוּ הַמַּקִּיף נִרְאֶה לַמְעַיֵּן וְכֵן נֶאֱחָזִים עַמּוּד שָׁמַיִם שֶׁהוּא תּוֹלְדוֹת אֵשׁ עִם עַמּוּדֵי הָאָרֶץ שֶׁהֵם יָצְאוּ מִן הַמַּיִם",
  "Ve-tohu ha-makkif nir'e la-me'ayyen, ve-khen ne'echazim ammud shamayim she-hu toldot esh im ammudei ha-arets she-hem yats'u min ha-mayim.",
  "And the tohu that surrounds is visible to one who looks; and so are held together the pillar of heaven, which is offspring of fire, with the pillars of the earth, which came out of the water.",
  "The tohu that circles the world can be seen by anyone who looks; and so the pillar of heaven, born of fire, is joined to the pillars of the earth, which came out of the water.",
- "וחהו is read ותהו (ח and ת look alike); וכו is read וכן, 'and so'. 'The pillars of the earth': Job 9:6; 'the pillars of heaven': Job 26:11.",
+ "'The pillars of the earth': Job 9:6; 'the pillars of heaven': Job 26:11. The print has ובו for וכו.",
  {}),
 # 6
-("ובהקלץ המים יחד עשו רפש וטיט ועפרורית, ועשאן כמין ערוגה בעומק, והציגו כמו חומה, וסבבו כמו מעזיבה, מכה אותו רפש וטיט כמין חתיכת מעזיבה, ויצג שלג עליהן וקפאו ונעשו עפר, כמו שנא׳ כי לשלג יאמר הוי ארץ:",
- "וּבְהִקָּבֵץ הַמַּיִם יַחַד עָשׂוּ רֶפֶשׁ וָטִיט וַעֲפָרוּרִית וַעֲשָׂאָן כְּמִין עֲרוּגָה בָּעֹמֶק וְהִצִּיבוֹ כְּמוֹ חוֹמָה וְסִבְּבוֹ כְּמוֹ מַעֲזִיבָה מַכֶּה אוֹתוֹ רֶפֶשׁ וָטִיט כְּמִין חֲתִיכַת מַעֲזִיבָה וְיָצַק שֶׁלֶג עֲלֵיהֶן וְקָפְאוּ וְנַעֲשׂוּ עָפָר כְּמוֹ שֶׁנֶּאֱמַר כִּי לַשֶּׁלֶג יֹאמַר הֱוֵי אָרֶץ",
- "U-ve-hikkavets ha-mayim yachad asu refesh va-tit va-afrurit, va-asa'an ke-min aruga ba-omek, ve-hitsivo kmo choma, ve-sibbevo kmo ma'aziva, makke oto refesh va-tit ke-min chatikhat ma'aziva, ve-yatsak sheleg aleihen ve-kaf'u ve-na'asu afar, kmo she-ne'emar ki la-sheleg yomar hevei arets.",
- "And when the waters gathered together they made mire and clay and fine dust; and he made them like a kind of garden bed in the depth, and set it up like a wall, and surrounded it like a roof-plaster, beating it, mire and clay, like a piece of roof-plaster; and he poured snow upon them and they froze and became dust, as it is said: for to the snow he says 'be earth'.",
- "When the waters gathered together they made mire, clay and fine dust. He laid them out like a garden bed in the deep, set it up like a wall, and covered it round like a plastered roof, beating the mire and clay down like a slab of roof-plaster; then he poured snow over them, and they froze and became dust, as it is said: 'To the snow he says: Be earth!'",
- "A gloss on Sefer Yetsirah 1:11 (see the previous part). ובהקלץ is read ובהקבץ, 'when they gathered'; והציגו is read והציבו, ויצג is read ויצק, as before.",
+("ובהקבץ המים יחד עשו רפש וטיט ועפרורית, ועשאן כמין ערוגה בעומק, והציגו כמו חומה, וסבבו כמו מעזיבה, מכח אותו רפש וטיט כמין חתיכת מעזיבה, ויצג שלג עליהן וקפאו ונעשו עפר, כמו שנא׳ כי לשלג יאמר הוי ארץ:",
+ "וּבְהִקָּבֵץ הַמַּיִם יַחַד עָשׂוּ רֶפֶשׁ וָטִיט וַעֲפָרוּרִית וַעֲשָׂאָן כְּמִין עֲרוּגָה בָּעֹמֶק וְהִצִּיבוֹ כְּמוֹ חוֹמָה וְסִבְּבוֹ כְּמוֹ מַעֲזִיבָה מִכֹּחַ אוֹתוֹ רֶפֶשׁ וָטִיט כְּמִין חֲתִיכַת מַעֲזִיבָה וְיָצַק שֶׁלֶג עֲלֵיהֶן וְקָפְאוּ וְנַעֲשׂוּ עָפָר כְּמוֹ שֶׁנֶּאֱמַר כִּי לַשֶּׁלֶג יֹאמַר הֱוֵי אָרֶץ",
+ "U-ve-hikkavets ha-mayim yachad asu refesh va-tit va-afrurit, va-asa'an ke-min aruga ba-omek, ve-hitsivo kmo choma, ve-sibbevo kmo ma'aziva, mi-koach oto refesh va-tit ke-min chatikhat ma'aziva, ve-yatsak sheleg aleihen ve-kaf'u ve-na'asu afar, kmo she-ne'emar ki la-sheleg yomar hevei arets.",
+ "And when the waters gathered together they made mire and clay and fine dust; and he made them like a kind of garden bed in the depth, and set it up like a wall, and surrounded it like a roof-plaster, by the force of that mire and clay, like a piece of roof-plaster; and he poured snow upon them and they froze and became dust, as it is said: for to the snow he says 'be earth'.",
+ "When the waters gathered together they made mire, clay and fine dust. He laid them out like a garden bed in the deep, set it up like a wall, and covered it round like a plastered roof, by the force of that mire and clay, like a slab of roof-plaster; then he poured snow over them, and they froze and became dust, as it is said: 'To the snow he says: Be earth!'",
+ "A gloss on Sefer Yetsirah 1:11 (see the previous part). והציגו is read והציבו, ויצג is read ויצק, as before.",
  {}),
 # 7
-("זהו שאומ׳ בספ׳ יצירה: עשה מתהו ממש, מסה שהיו תהו עשה ממש, ורפש וטיט וארץ קבע בהן שיש בהן ממש:",
+("זהו שאומ׳ בספ׳ יצירה: עשה מתהו ממש, ממה שהיו תהו עשה ממש, ורפש וטיט וארץ קבע בהן שיש בהן ממש:",
  "זֶהוּ שֶׁאוֹמֵר בְּסֵפֶר יְצִירָה עָשָׂה מִתֹּהוּ מַמָּשׁ מִמַּה שֶׁהָיוּ תֹהוּ עָשָׂה מַמָּשׁ וְרֶפֶשׁ וָטִיט וָאָרֶץ קָבַע בָּהֶן שֶׁיֵּשׁ בָּהֶן מַמָּשׁ",
  "Zehu she-omer be-Sefer Yetsira: asa mi-tohu mammash, mi-ma she-hayu tohu asa mammash, ve-refesh va-tit va-arets kava bahen she-yesh bahen mammash.",
  "This is what it says in the Book of Formation: he made from chaos substance; from what was chaos he made substance; and mire and clay and earth he fixed in them, that there is substance in them.",
  "This is what the Book of Formation means by 'he made substance out of chaos': out of what had been chaos he made something solid, and set mire, clay and earth in it, so that it has substance.",
- "Sefer Yetsirah 2:6. בספ׳ is the abbreviation of בספר, 'in the book'. מסה is read ממה, 'from what'.",
+ "Sefer Yetsirah 2:6. בספ׳ is the abbreviation of בספר, 'in the book'.",
  {}),
 # 8
 ("הרי עשה את הארץ וברא את הצור על התהום, וחקק עליו שם המפורש במ״ב אותיות, וקבע אותו על פני תהום כדי לעכב מימיה:",

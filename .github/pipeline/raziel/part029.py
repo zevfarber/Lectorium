@@ -8,7 +8,9 @@
 # letters named as letters by their names. Lookalike letters (ב/כ, ד/ר, ג/נ) are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (4, "הי״ת", "ח״ית"),
+]
 
 U = [
 # 1
@@ -41,7 +43,7 @@ U = [
  "Teda: be-milluy chokhma, chet kaf mem he, be-gimatriya shesh-me'ot-u-shlosh-esre.",
  "Know: in the spelling-out of chokhmah, chet kaf mem he, in gematria six hundred and thirteen.",
  "See: spell out the letters of chokhmah, 'wisdom', as chet, kaf, mem, he, and they come to six hundred and thirteen, the number of the commandments.",
- "The letter-names are printed חית כף מם הה. By the usual values they add to 608, not 613; the book's count may follow another spelling.",
+ "The letter-names are printed חית כף מם הה. By the usual values they add to 608, not 613; the book's count may follow another spelling. The print has הי״ת for ח״ית.",
  {}),
 # 5
 ("וכתיב בראשית ברא אלהים: אין ראשית אלא תורה, דכתיב ה׳ קנני ראשית דרכו:",
@@ -52,17 +54,17 @@ U = [
  "Genesis 1:1 and Proverbs 8:22, again Wisdom speaking.",
  {"p": True}),
 # 6
-("בראשית בגימטריא תורה יצא, ללמדך שבתורה יצר עולמו:",
- "בְּרֵאשִׁית בְּגִימַטְרִיָּא תּוֹרָה יָצָא לְלַמֶּדְךָ שֶׁבַּתּוֹרָה יָצַר עוֹלָמוֹ",
- "Bereshit be-gimatriya Tora yatsa, lelamedkha she-ba-Tora yatsar olamo.",
- "'Bereshit' in gematria 'Torah' came out, to teach you that with the Torah he formed his world.",
- "Bereshit comes out as 'Torah' in gematria, to teach you that he formed his world with the Torah.",
- "By the usual values בראשית is 913 and תורה 611; the claim does not work as printed.",
+("בראשית בגימטריא תורה יצר, ללמדך שבתורה יצר עולמו:",
+ "בְּרֵאשִׁית בְּגִימַטְרִיָּא תּוֹרָה יָצַר לְלַמֶּדְךָ שֶׁבַּתּוֹרָה יָצַר עוֹלָמוֹ",
+ "Bereshit be-gimatriya Tora yatsar, lelamedkha she-ba-Tora yatsar olamo.",
+ "'Bereshit' in gematria [is] 'Torah, he formed', to teach you that with the Torah he formed his world.",
+ "Bereshit in gematria equals 'with the Torah he formed', to teach you that he formed his world with the Torah.",
+ "By the usual values בראשית is 913 and תורה 611; the claim does not work as printed. בראשית adds up to 913, the same as בתורה יצר, 'with the Torah he formed'.",
  {}),
 # 7
-("תדע: אל״ף אחד, ב״ת שנים, הרי שלשה; גימ״ל שלשה, הרי ו׳; ד׳ ארבע, הרי י׳; ה׳ חמשה, הרי ט״ו; ו׳ ששה, הרי עשרים ואחד; ז׳ שבעה, הרי כח; ח׳ שמונה, הרי שלשים ושש; ט׳ תשעה, הרי חמשה וארבעים: שים אותה לצד אחד:",
- "תֵּדַע אָלֶף אֶחָד בֵּית שְׁנַיִם הֲרֵי שְׁלֹשָׁה גִּימֶל שְׁלֹשָׁה הֲרֵי שִׁשָּׁה דָּלֶת אַרְבַּע הֲרֵי עֲשָׂרָה הֵא חֲמִשָּׁה הֲרֵי חֲמִשָּׁה־עָשָׂר וָו שִׁשָּׁה הֲרֵי עֶשְׂרִים וְאֶחָד זַיִן שִׁבְעָה הֲרֵי עֶשְׂרִים־וּשְׁמוֹנָה חֵית שְׁמוֹנָה הֲרֵי שְׁלֹשִׁים וָשֵׁשׁ טֵית תִּשְׁעָה הֲרֵי חֲמִשָּׁה וְאַרְבָּעִים שִׂים אוֹתָהּ לְצַד אֶחָד",
- "Teda: alef echad, bet shnayim, harei shlosha; gimel shlosha, harei shisha; dalet arba, harei asara; he chamisha, harei chamisha-asar; vav shisha, harei esrim ve-echad; zayin shiv'a, harei esrim-u-shmona; chet shmona, harei shloshim va-shesh; tet tish'a, harei chamisha ve-arba'im: sim ota le-tsad echad.",
+("תדע: אל״ף אחד, ב״ת שנים, הרי שלשה; גימ״ל שלשה, הרי ו׳; ד׳ ארבע, הרי י׳; ה׳ חמשה, הרי ט״ו; ו׳ ששה, הרי עשרים ואחד; ז׳ שבעה, הרי כח; ח׳ שמונה, הרי שלשים וששה; ט׳ תשעה, הרי חמשה וארבעים: שים אותה לצד אחד:",
+ "תֵּדַע אָלֶף אֶחָד בֵּית שְׁנַיִם הֲרֵי שְׁלֹשָׁה גִּימֶל שְׁלֹשָׁה הֲרֵי שִׁשָּׁה דָּלֶת אַרְבַּע הֲרֵי עֲשָׂרָה הֵא חֲמִשָּׁה הֲרֵי חֲמִשָּׁה־עָשָׂר וָו שִׁשָּׁה הֲרֵי עֶשְׂרִים וְאֶחָד זַיִן שִׁבְעָה הֲרֵי עֶשְׂרִים־וּשְׁמוֹנָה חֵית שְׁמוֹנָה הֲרֵי שְׁלֹשִׁים וְשִׁשָּׁה טֵית תִּשְׁעָה הֲרֵי חֲמִשָּׁה וְאַרְבָּעִים שִׂים אוֹתָהּ לְצַד אֶחָד",
+ "Teda: alef echad, bet shnayim, harei shlosha; gimel shlosha, harei shisha; dalet arba, harei asara; he chamisha, harei chamisha-asar; vav shisha, harei esrim ve-echad; zayin shiv'a, harei esrim-u-shmona; chet shmona, harei shloshim ve-shisha; tet tish'a, harei chamisha ve-arba'im: sim ota le-tsad echad.",
  "Know: alef one, bet two, behold three; gimel three, behold six; dalet four, behold ten; he five, behold fifteen; vav six, behold twenty-one; zayin seven, behold twenty-eight; chet eight, behold thirty-six; tet nine, behold forty-five: put it to one side.",
  "Count it: alef is one and bet two, three in all; gimel three makes six; dalet four makes ten; he five, fifteen; vav six, twenty-one; zayin seven, twenty-eight; chet eight, thirty-six; tet nine, forty-five. Set that aside.",
  "A running total of the first nine letters, the units.",
@@ -91,7 +93,7 @@ U = [
  "Rabbinic tradition measures distances in the world as 'a journey of five hundred years' (e.g. Hagigah 13a).",
  {}),
 # 11
-("זהו שכתוב אם לא בריתי יומם ולילה חקות שמים וארץ לא שמתי: בתורה מדבר הכתוב, שנ׳ והגית בו יומם ולילה:",
+("זהו שכתוב אם לא בריתי יומם ולילה חקות שמים וארץ לא שמתי: בתורה מדבר הכתוב, שנ׳ והגיתי בו יומם ולילה:",
  "זֶהוּ שֶׁכָּתוּב אִם לֹא בְרִיתִי יוֹמָם וָלַיְלָה חֻקּוֹת שָׁמַיִם וָאָרֶץ לֹא שָׂמְתִּי בַּתּוֹרָה מְדַבֵּר הַכָּתוּב שֶׁנֶּאֱמַר וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה",
  "Zehu she-katuv im lo vriti yomam va-layla chukot shamayim va-arets lo samti: ba-Tora medaber ha-katuv, she-ne'emar ve-hagita bo yomam va-layla.",
  "This is what is written, 'If not my covenant day and night, the laws of heaven and earth I would not have set': the verse speaks of the Torah, as it is said, 'and you shall meditate in it day and night'.",

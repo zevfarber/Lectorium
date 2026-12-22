@@ -10,11 +10,11 @@ U = [
  "The verse is Proverbs 10:25, read by kabbalists as naming the sefirah Yesod, 'Foundation', also called Tsaddik, 'the Righteous One'. בא׳ is read as 'in one'; שהוא עוד להם is kept as printed and we cannot read it with confidence.",
  {"p": True, "nmw": ["אום"]}),
 # 2
-("לכב: מורה כסא לכסא א׳; ועזאב״ה: הרוכב על החיות; וחבורו מורה לעטרה בין החכמה והבינה, וציורו חמשה כחות דבוקות עם תפארת, וח״ט בר״ת רפ״ס.",
- "לַכַב מוֹרֶה כִּסֵּא לְכִסֵּא אֶחָד וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא הָרוֹכֵב עַל הַחַיּוֹת וְחִבּוּרוֹ מוֹרֶה לָעֲטָרָה בֵּין הַחָכְמָה וְהַבִּינָה וְצִיּוּרוֹ חֲמִשָּׁה כֹּחוֹת דְּבוּקוֹת עִם תִּפְאֶרֶת וְחֵית-טֵית בְּרָאשֵׁי-תֵּבוֹת רֵישׁ-פֵּא-סָמֶךְ",
- "Lakhav: moreh kisse le-khisse echad; ve-al-ze-amar-barukh-hu: ha-rokhev al ha-chayyot; ve-chibburo moreh la-Atara bein ha-Chokhma ve-ha-Bina, ve-tsiyyuro chamisha kochot devukot im Tif'eret, ve-chet-tet be-rashei-tevot resh-pe-samekh.",
- "Lakhav: it points to a throne for one throne; and of this he said, blessed be he: the one who rides upon the living creatures; and its joining points to the Crown between Chokhmah and Binah, and its form is five powers joined with Tiferet, and Ch-T in initials R-P-S.",
- "Lakhav points to a throne for the one throne. Of this it is said, blessed be he: the one who rides on the living creatures. Its make-up points to the Crown between Chokhmah and Binah; its form is five powers joined to Tiferet, and Ch-T, by the initials R-P-S.",
- "The living creatures (חיות) are those of Ezekiel's chariot vision (Ezekiel 1); the print's letters here are worn and read as החיות. We cannot read the last clause, וח״ט בר״ת רפ״ס, with confidence: בר״ת is taken as 'by initials' (ראשי תבות) and the rest is said by its letter names.",
+("לכב: מורה כסא לכסא א׳; ועזאב״ה: הרוכב על האבות; וחבורו מורה לעטרה בין החכמה והבינה, וציורו חמשה כחות דבוקות עם תפארת, וח״ט ברח דפי״ס.",
+ "לַכַב מוֹרֶה כִּסֵּא לְכִסֵּא אֶחָד וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא הָרוֹכֵב עַל הָאָבוֹת וְחִבּוּרוֹ מוֹרֶה לָעֲטָרָה בֵּין הַחָכְמָה וְהַבִּינָה וְצִיּוּרוֹ חֲמִשָּׁה כֹּחוֹת דְּבוּקוֹת עִם תִּפְאֶרֶת וְחֵית-טֵית בֵּי״ת־רֵי״שׁ־חֵי״ת דָּלֶ״ת־פֵּ״א־יוֹ״ד־סָמֶ״ךְ",
+ "Lakhav: moreh kisse le-khisse echad; ve-al-ze-amar-barukh-hu: ha-rokhev al ha-avot; ve-chibburo moreh la-Atara bein ha-Chokhma ve-ha-Bina, ve-tsiyyuro chamisha kochot devukot im Tif'eret, ve-chet-tet bet-resh-chet dalet-pe-yod-samekh.",
+ "Lakhav: it points to a throne for one throne; and of this he said, blessed be he: the one who rides upon the fathers; and its joining points to the Crown between Chokhmah and Binah, and its form is five powers joined with Tiferet, and Ch-T B-R-Ch D-P-Y-S (?).",
+ "Lakhav points to a throne for the one throne. Of this it is said, blessed be he: the one who rides on the fathers. Its make-up points to the Crown between Chokhmah and Binah; its form is five powers joined to Tiferet; the last words are not understood.",
+ "The living creatures (חיות) are those of Ezekiel's chariot vision (Ezekiel 1); the sages call the fathers God's chariot. We cannot read the last clause, וח״ט ברח דפי״ס, with confidence: it is said by its letter names.",
  {"p": True, "nmw": ["לכב"]}),
 ]

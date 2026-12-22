@@ -7,7 +7,9 @@
 # v = the editor's vocalization, word for word with t; letter-numbers are read as number words (maqaf-joined).
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (11, "בשבועה", "בשבוע"),
+]
 
 U = [
 # 1
@@ -92,7 +94,7 @@ U = [
  "Esrim-ve-arba'a sfarim neged esrim-ve-arba sha'ot ba-yom u-va-layla; shisha sdarim ke-neged sheshet yemei ha-Shabbat; arba'a sdarim yesh lahem gemara, neged arba'a yamim ba-shavu'a be-lo kri'at ha-Tora, ve-arba'a sdarim ma'amidam.",
  "Twenty-four books against the twenty-four hours in the day and in the night; six orders against the six days of the week; four orders have Gemara, against four days in the week without the reading of the Torah, and four orders sustain them.",
  "The twenty-four books of Scripture match the twenty-four hours of day and night; the six orders of the Mishnah, the six weekdays; four of the orders have a Gemara, matching the four weekdays with no public Torah reading, and those four orders keep them.",
- "The Torah is read in public on Monday, Thursday and the Sabbath, leaving four weekdays without it. 'Days of the Sabbath' means days of the week. The last clause is unclear; 'sustain them' is a guess.",
+ "The Torah is read in public on Monday, Thursday and the Sabbath, leaving four weekdays without it. 'Days of the Sabbath' means days of the week. The last clause is unclear; 'sustain them' is a guess. The print has בשבועה for בשבוע.",
  {}),
 # 12
 ("ובתורה היה עצת מלך מלכי המלכים הקב״ה; ברוך ה׳ לעולם אמן ואמן:",

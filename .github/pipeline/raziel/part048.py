@@ -10,7 +10,7 @@ EMEND = []
 
 U = [
 # 1
-("וכשם שחלוקי׳ המזלות לד׳ כן התורה, לשקוד על דלתותי יום יום: בשבתך א׳, ובלכתך ב׳, ובקומך ג׳, ובשכבך ד׳:",
+("וכשם שחלוקי׳ המזלות לד׳ כן התורה, לשקוד על דלתותי יום יום: בשבתך א׳, ובלכתך ב׳, ובקומיך ג׳, ובשכבך ד׳:",
  "וּכְשֵׁם שֶׁחֲלוּקִים הַמַּזָּלוֹת לְאַרְבָּעָה כֵּן הַתּוֹרָה לִשְׁקֹד עַל דַּלְתֹתַי יוֹם יוֹם בְּשִׁבְתְּךָ אַחַת וּבְלֶכְתְּךָ שְׁתַּיִם וּבְקוּמֶךָ שָׁלֹשׁ וּבְשָׁכְבְּךָ אַרְבַּע",
  "U-khe-shem she-chalukim ha-mazalot le-arba'a ken ha-tora, lishkod al daltotai yom yom: be-shivtekha achat, u-ve-lekhtekha shtayim, u-ve-kumekha shalosh, u-ve-shokhbekha arba.",
  "And just as the signs are divided into four, so the Torah: 'to watch at my doors day by day': 'when you sit' one, 'and when you walk' two, 'and when you rise' three, 'and when you lie down' four.",

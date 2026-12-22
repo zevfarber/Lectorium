@@ -50,11 +50,11 @@ U = [
  "Psalm 147:18.",
  {}),
 # 7
-("ואחר מים אש, כי סרטן כים, ואחריו אש אריה, שהוא אש, שהמים מכבין את האש.",
- "וְאַחַר מַיִם אֵשׁ כִּי סַרְטָן כַּיָּם וְאַחֲרָיו אֵשׁ אַרְיֵה שֶׁהוּא אֵשׁ שֶׁהַמַּיִם מְכַבִּין אֶת הָאֵשׁ",
- "Ve-achar mayim esh, ki sartan ka-yam, ve-acharav esh arye, she-hu esh, she-ha-mayim mekhabbin et ha-esh.",
- "And after water fire, for the Crab is like the sea, and after it fire, the Lion, which is fire, for water puts out fire.",
- "Round the wheel, fire follows water: Cancer is like the sea, and after it comes Leo, which is fire; for water puts out fire.",
+("ואחר מים אש, כי סרטן מים, ואחריו אש אריה, שהוא אש, שהמים מכבין את האש.",
+ "וְאַחַר מַיִם אֵשׁ כִּי סַרְטָן מַיִם וְאַחֲרָיו אֵשׁ אַרְיֵה שֶׁהוּא אֵשׁ שֶׁהַמַּיִם מְכַבִּין אֶת הָאֵשׁ",
+ "Ve-achar mayim esh, ki sartan mayim, ve-acharav esh arye, she-hu esh, she-ha-mayim mekhabbin et ha-esh.",
+ "And after water fire, for the Crab is water, and after it fire, the Lion, which is fire, for water puts out fire.",
+ "Round the wheel, fire follows water: Cancer is water, and after it comes Leo, which is fire; for water puts out fire.",
  "From here the author goes round the wheel sign by sign, setting each element beside the one it masters.",
  {}),
 # 8

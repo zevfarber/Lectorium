@@ -27,9 +27,9 @@ U = [
  "",
  {}),
 # 4
-("והתלי נטוי בו מקצה אל קצה כבריח, והתלי עשוי באמצע הגלגל כן.",
- "וְהַתְּלִי נָטוּי בּוֹ מִקָּצֶה אֶל קָצֶה כִּבְרִיחַ וְהַתְּלִי עָשׂוּי בְּאֶמְצַע הַגַּלְגַּל כֵּן",
- "Ve-ha-Teli natuy bo mi-katseh el katseh ki-vriach, ve-ha-Teli asuy be-emtsa ha-galgal ken.",
+("והתלי נטוי בו מקצה אל קצה כבריח, והתלי עשוי באמצע הגלגל כך.",
+ "וְהַתְּלִי נָטוּי בּוֹ מִקָּצֶה אֶל קָצֶה כִּבְרִיחַ וְהַתְּלִי עָשׂוּי בְּאֶמְצַע הַגַּלְגַּל כָּךְ",
+ "Ve-ha-Teli natuy bo mi-katseh el katseh ki-vriach, ve-ha-Teli asuy be-emtsa ha-galgal kakh.",
  "And the Teli is stretched in it from end to end like a bar, and the Teli is made in the middle of the wheel thus.",
  "The Teli stretches across it from end to end like a bar; it lies across the middle of the wheel, like this:",
  "'Like a bar' (bariach) echoes the 'barred serpent' (nachash bariach) of Job 26:13, which the book quotes below for the Teli. The drawing beside the text shows a circle marked גלגל, 'wheel', crossed by bands marked תלי, 'Teli', ארץ, 'earth', and מים, 'water'.",

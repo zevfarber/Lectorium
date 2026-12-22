@@ -10,7 +10,11 @@
 # In this type ד and ר, ה and ח, ח and ת, ם and ס, ן and ך look alike; such letters are read silently by sense.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (1, "שנקשת", "שבקשת"),
+    (21, "בברתי", "בבתי"),
+    (46, "כלליה", "כליה"),
+]
 
 KUZU = ["כוזו", "כו״זו", "כוז״ו", "במוכ״סז", "מצפ״ץ"]
 
@@ -21,15 +25,15 @@ U = [
  "She-yesh dai be-yado, lama? Lefi she-bikashta tefilatkha ve-amarta lo machsi u-metsudati, u-ve-khol bakasha Shaddai, be-yado dai.",
  "For there is enough in his hand. Why? Because you asked your prayer and said to him, 'My refuge and my fortress'; and in every request, Shaddai: in his hand [is] enough.",
  "[He will save you,] for he has enough in his hand. Why? Because you made your prayer and said to him, 'My refuge and my fortress.' In every request, Shaddai: he has enough in hand.",
- "This sentence finishes the last line of the page before (fol. 7b), which ended with Psalm 91:3, 'he will save you from the fowler's snare'. It reads the name שדי (Shaddai) as שֶׁ־דַּי, 'who has enough': God has all that is needed to give. 'My refuge and my fortress' is Psalm 91:2, the psalm that names Shaddai in its first verse.",
+ "This sentence finishes the last line of the page before (fol. 7b), which ended with Psalm 91:3, 'he will save you from the fowler's snare'. It reads the name שדי (Shaddai) as שֶׁ־דַּי, 'who has enough': God has all that is needed to give. 'My refuge and my fortress' is Psalm 91:2, the psalm that names Shaddai in its first verse. The print has שנקשת for שבקשת.",
  {"p": True}),
 # 2
-("מאל אביך ויעזרך ואל שדי יברכך, בפריה ורביה; ואל שדי נראה אלי בלוז, הני מפרך והרבתיך.",
+("מאל אביך ויעזרך ואל שדי יברכך, בפריה ורביה; ואל שדי נראה אלי בלוז, הנני מפרך והרבתיך.",
  "מֵאֵל אָבִיךָ וְיַעְזְרֶךָּ וְאֵל שַׁדַּי יְבָרְכֶךָּ בִּפְרִיָּה וּרְבִיָּה וְאֵל שַׁדַּי נִרְאָה אֵלַי בְּלוּז הִנְנִי מַפְרְךָ וְהִרְבִּיתִךָ",
  "Me-El avikha ve-ya'zreka ve-El Shaddai yevarkheka, bi-fria u-rvia; ve-El Shaddai nir'a elai be-Luz, hineni mafrekha ve-hirbitikha.",
  "'From the God of your father, and he will help you, and God Shaddai will bless you', with being-fruitful and multiplying; and 'God Shaddai appeared to me in Luz: behold, I make-you-fruitful and I-will-multiply-you.'",
  "'By the God of your father, who will help you, and by Shaddai, who will bless you': that is, with children. And 'God Almighty appeared to me at Luz: I will make you fruitful and multiply you.'",
- "Two verses where Shaddai blesses with children: Jacob's blessing of Joseph (Gen 49:25, quoted with ואל for the Bible's ואת) and Jacob's words to Joseph (Gen 48:3-4). The print has הני for the Bible's הנני, 'behold, I', and והרבתיך for והרביתך; the reading follows the verse.",
+ "Two verses where Shaddai blesses with children: Jacob's blessing of Joseph (Gen 49:25, quoted with ואל for the Bible's ואת) and Jacob's words to Joseph (Gen 48:3-4).",
  {}),
 # 3
 ("למה כן? לפי כשתקח את הנעלם הנולד ממנו, ותסיר האב הגלוי לך, כגון שדי: י״ן ל״ת וד׳ עולה ת״ק.",
@@ -80,12 +84,12 @@ U = [
  "Balaam (Num 24:4) and Job (Job 6:14, quoted on the page before) are counted by the rabbis among the seven prophets of the nations (Talmud Bava Batra 15b).",
  {"p": True}),
 # 9
-("ושם שדי שומר מן המזיקין: בצל שדי יתלונן נאמר בשיר של פגעים, ולכך כותבין במזוזה שדי, ובחל שעל המזוזה נוקבין כדי שיהיה נקרא וניכר שם שדי לתברית המזיקין.",
- "וְשֵׁם שַׁדַּי שׁוֹמֵר מִן הַמַּזִּיקִין בְּצֵל שַׁדַּי יִתְלוֹנָן נֶאֱמַר בְּשִׁיר שֶׁל פְּגָעִים וּלְכָךְ כּוֹתְבִין בַּמְּזוּזָה שַׁדַּי וּבֶחָלָל שֶׁעַל הַמְּזוּזָה נוֹקְבִין כְּדֵי שֶׁיִּהְיֶה נִקְרָא וְנִכָּר שֵׁם שַׁדַּי לִתְבִירַת הַמַּזִּיקִין",
- "Ve-shem Shaddai shomer min ha-mazikin: be-tsel Shaddai yitlonan ne'emar be-shir shel pega'im, u-lekhakh kotvin ba-mezuza Shaddai, u-ve-chalal she-al ha-mezuza nokvin kedei she-yihye nikra ve-nikar shem Shaddai litvirat ha-mazikin.",
- "And the name Shaddai guards from the harmful-ones: 'in the shadow of Shaddai he lodges' is said in the Song of Mishaps; and therefore they write on the mezuzah Shaddai, and in the hollow that is on the mezuzah they pierce, so that the name Shaddai will be read and recognized, for the breaking of the harmful-ones.",
- "The name Shaddai guards against demons. 'He dwells in the shadow of the Almighty' is said in the Song against Mishaps, and that is why Shaddai is written on the mezuzah, and a hole is made in the mezuzah's case so that the name Shaddai can be seen and read, to break the demons' power.",
- "Psalm 91 was called the Song of Mishaps (שיר של פגעים), recited against demons (Talmud Shevuot 15b). The name Shaddai is written on the back of the mezuzah scroll and shown through a small window in its case. The first word is printed ובחל and is read as ובחלל, 'and in the hollow (of the case)'; לתברית is the Aramaic לתבירת, 'for breaking'.",
+("ושם שדי שומר מן המזיקין: בצל שדי יתלונן נאמר בשיר של פגעים, ולכך כותבין במזוזה שדי, וברזל שעל המזוזה נוקבין כדי שיהיה נקרא וניכר שם שדי להבריח המזיקין.",
+ "וְשֵׁם שַׁדַּי שׁוֹמֵר מִן הַמַּזִּיקִין בְּצֵל שַׁדַּי יִתְלוֹנָן נֶאֱמַר בְּשִׁיר שֶׁל פְּגָעִים וּלְכָךְ כּוֹתְבִין בַּמְּזוּזָה שַׁדַּי וּבַרְזֶל שֶׁעַל הַמְּזוּזָה נוֹקְבִין כְּדֵי שֶׁיִּהְיֶה נִקְרָא וְנִכָּר שֵׁם שַׁדַּי לְהַבְרִיחַ הַמַּזִּיקִין",
+ "Ve-shem Shaddai shomer min ha-mazikin: be-tsel Shaddai yitlonan ne'emar be-shir shel pega'im, u-lekhakh kotvin ba-mezuza Shaddai, u-varzel she-al ha-mezuza nokvin kedei she-yihye nikra ve-nikar shem Shaddai le-havriach ha-mazikin.",
+ "And the name Shaddai guards from the harmful-ones: 'in the shadow of Shaddai he lodges' is said in the Song of Mishaps; and therefore they write on the mezuzah Shaddai, and the iron that is on the mezuzah they pierce, so that the name Shaddai will be read and recognized, to drive away the harmful-ones.",
+ "The name Shaddai guards against demons. 'He dwells in the shadow of the Almighty' is said in the Song against Mishaps, and that is why Shaddai is written on the mezuzah, and the iron cover of the mezuzah is pierced so that the name Shaddai can be seen and read, to drive the demons away.",
+ "Psalm 91 was called the Song of Mishaps (שיר של פגעים), recited against demons (Talmud Shevuot 15b). The name Shaddai is written on the back of the mezuzah scroll and shown through a small window in its case.",
  {}),
 # 10
 ("כי יהו״ה באת בש מצפ״ץ, ש׳ עולה; שי״ן משדי עלה עד ש׳ בשם של יה״וה, שעולה שי״ן באת בש של שם הקדוש; וד״י כנגד י״ד אותיות של כוזו במוכ״סז כו״זו שכותבין במזוזה:",
@@ -152,9 +156,9 @@ U = [
  "The thirteen attributes are God's qualities of mercy in Exod 34:6-7. The 'name of 63' (ס״ג) is the four-letter name with its letters spelled out with yods and one alef (יוד הי ויו הי), which the kabbalists link to the sefirah Binah. The print has נגד for כנגד, 'against'.",
  {}),
 # 18
-("לכן נאמר וארא אל אברהם אל יצחק ואל יעקב באל שדי.",
- "לָכֵן נֶאֱמַר וָאֵרָא אֶל אַבְרָהָם אֶל יִצְחָק וְאֶל יַעֲקֹב בְּאֵל שַׁדָּי",
- "Lakhen ne'emar va-era el Avraham el Yitschak ve-el Ya'akov be-El Shaddai.",
+("לכך נאמר וארא אל אברהם אל יצחק ואל יעקב באל שדי.",
+ "לְכָךְ נֶאֱמַר וָאֵרָא אֶל אַבְרָהָם אֶל יִצְחָק וְאֶל יַעֲקֹב בְּאֵל שַׁדָּי",
+ "Lekhakh ne'emar va-era el Avraham el Yitschak ve-el Ya'akov be-El Shaddai.",
  "Therefore it is said: 'And I appeared to Abraham, to Isaac and to Jacob as God Shaddai.'",
  "That is why it says, 'I appeared to Abraham, to Isaac and to Jacob as God Almighty' (Exod 6:3).",
  "",
@@ -181,7 +185,7 @@ U = [
  "Ve-lama shin be-vatei tefilin she-ba-rosh? She-hayta shkula keneged Ya'akov, she-katuv Yisra'el asher bekha etpa'ar, u-tefilin nikre'u pe'er, she-ne'emar pe'erkha chavosh alekha.",
  "And why [is] shin on the houses of the tefillin that are on the head? Because it was weighed against Jacob, as it is written, 'Israel, in whom I will be glorified'; and tefillin are called 'glory', as it is said, 'your glory bind on you'.",
  "Why is the shin on the boxes of the head tefillin? Because it is the equal of Jacob. Scripture says, 'Israel, in whom I will be glorified' (Isa 49:3), and tefillin are called 'glory', as it says, 'Bind your glory on you' (Ezek 24:17).",
- "That the 'glory' (פאר) of Ezek 24:17 means the tefillin is the Talmud's reading (Berakhot 11a; Sukkah 25a).",
+ "That the 'glory' (פאר) of Ezek 24:17 means the tefillin is the Talmud's reading (Berakhot 11a; Sukkah 25a). The print has בברתי for בבתי.",
  {"p": True}),
 # 22
 ("ובחורבן השליכן לארץ, דכתיב השליך משמים ארץ תפארת ישראל.",
@@ -200,17 +204,17 @@ U = [
  "Two words at the turn of the line are unclear in the print: נרת, which is not a known word and may be damaged, and דרן, read as דרך, 'the way (of the LORD)'. נרת is left untranslated and its vowels are a guess. How 'tefillin' holds the letters of פאר is not explained.",
  {}),
 # 24
-("לכן בתשעה באב נותנין אפר במקום תפילין, ולימות המשיח לתת להם פאר תחת אפר.",
- "לָכֵן בְּתִשְׁעָה בְּאָב נוֹתְנִין אֵפֶר בִּמְקוֹם תְּפִלִּין וְלִימוֹת הַמָּשִׁיחַ לָתֵת לָהֶם פְּאֵר תַּחַת אֵפֶר",
- "Lakhen be-tish'a be-Av notnin efer bi-mkom tefilin, ve-li-mot ha-mashi'ach latet lahem pe'er tachat efer.",
+("לכך בתשעה באב נותנין אפר במקום תפילין, ולימות המשיח לתת להם פאר תחת אפר.",
+ "לְכָךְ בְּתִשְׁעָה בְּאָב נוֹתְנִין אֵפֶר בִּמְקוֹם תְּפִלִּין וְלִימוֹת הַמָּשִׁיחַ לָתֵת לָהֶם פְּאֵר תַּחַת אֵפֶר",
+ "Lekhakh be-tish'a be-Av notnin efer bi-mkom tefilin, ve-li-mot ha-mashi'ach latet lahem pe'er tachat efer.",
  "Therefore on the ninth of Av they put ashes in the place of tefillin; and for the days of the Messiah, to give them glory instead of ashes.",
  "That is why on the Ninth of Av, the fast for the Temple, ashes are put where the tefillin go; and in the days of the Messiah he will 'give them a garland instead of ashes' (Isa 61:3).",
  "The Talmud (Bava Batra 60b) tells of putting ashes on the head, 'on the place of the tefillin', in mourning for Jerusalem. Isaiah's פאר תחת אפר is a play on the same letters: פאר, 'glory, garland', and אפר, 'ashes'. The print has ולימות and לתרת for לתת, 'to give'; the latter is read as worn type.",
  {}),
 # 25
-("ואומר בספר יצירה: המליך את ש׳ וקשר לו כתר וצר בו שמים, שהן של אש; לכן דמות יעקב בשמים, ובש׳ בראתי אש וברא בו אש.",
- "וְאוֹמֵר בְּסֵפֶר יְצִירָה הִמְלִיךְ אֶת שִׁין וְקָשַׁר לוֹ כֶּתֶר וְצָר בּוֹ שָׁמַיִם שֶׁהֵן שֶׁל אֵשׁ לָכֵן דְּמוּת יַעֲקֹב בַּשָּׁמַיִם וּבְשִׁין בָּרָאתִי אֵשׁ וּבָרָא בוֹ אֵשׁ",
- "Ve-omer be-sefer yetsira: himlikh et shin ve-kashar lo keter ve-tsar bo shamayim, she-hen shel esh; lakhen dmut Ya'akov ba-shamayim, u-ve-shin barati esh u-vara vo esh.",
+("ואומר בספר יצירה: המליך את ש׳ וקשר לו כתר וצר בו שמים, שהן של אש; לכך דמות יעקב בשמים, ובש׳ בראתי אש וברא בו אש.",
+ "וְאוֹמֵר בְּסֵפֶר יְצִירָה הִמְלִיךְ אֶת שִׁין וְקָשַׁר לוֹ כֶּתֶר וְצָר בּוֹ שָׁמַיִם שֶׁהֵן שֶׁל אֵשׁ לְכָךְ דְּמוּת יַעֲקֹב בַּשָּׁמַיִם וּבְשִׁין בָּרָאתִי אֵשׁ וּבָרָא בוֹ אֵשׁ",
+ "Ve-omer be-sefer yetsira: himlikh et shin ve-kashar lo keter ve-tsar bo shamayim, she-hen shel esh; lekhakh dmut Ya'akov ba-shamayim, u-ve-shin barati esh u-vara vo esh.",
  "And it says in the Book of Formation: he made shin king and tied to it a crown and formed with it the heavens, which are of fire; therefore the likeness of Jacob [is] in the heavens; and with shin, 'I created fire', and he created with it fire.",
  "And the Book of Formation says: 'He made the letter shin king, bound a crown to it, and formed with it the heavens', which are of fire. That is why Jacob's likeness is in heaven. And by shin, 'I created fire': he created fire with it.",
  "Sefer Yetsirah, the Book of Formation, makes three 'mother letters' kings: א for air, מ for water, ש for fire and the heavens. 'Jacob's likeness in heaven' is the rabbinic image of Jacob's face engraved on the Throne of Glory (Genesis Rabbah 68:12). The words ובש׳ בראתי אש are unclear and are taken as a quotation.",
@@ -296,9 +300,9 @@ U = [
  "The Mishnah (Hullin 1:4; 2:1) says the throat is the place of ritual slaughter, while a bird offering was killed by 'nipping' (מליקה), the priest's thumbnail at the back of the neck.",
  {}),
 # 36
-("לכן מגלחין הצואר, כדי שתהא הרצועה על בשרו.",
- "לָכֵן מְגַלְּחִין הַצַּוָּאר כְּדֵי שֶׁתְּהֵא הָרְצוּעָה עַל בְּשָׂרוֹ",
- "Lakhen megalchin ha-tsavar, kedei she-tehe ha-retsu'a al besaro.",
+("לכך מגלחין הצואר, כדי שתהא הרצועה על בשרו.",
+ "לְכָךְ מְגַלְּחִין הַצַּוָּאר כְּדֵי שֶׁתְּהֵא הָרְצוּעָה עַל בְּשָׂרוֹ",
+ "Lekhakh megalchin ha-tsavar, kedei she-tehe ha-retsu'a al besaro.",
  "Therefore they shave the neck, so that the strap will be on his flesh.",
  "That is why the neck is shaved, so that the strap lies on the bare skin.",
  "",
@@ -320,9 +324,9 @@ U = [
  "In the Talmud (Hagigah 12b) Zevul, the fourth of the seven heavens, holds the heavenly Jerusalem, Temple and altar. The print has רביע, read רביעי, 'fourth'.",
  {}),
 # 39
-("וכן היו למשכן ד׳ כסות: א׳ יריעות תכלת, ב׳ יריעות עזים, ג׳ ועורות אלים, ד׳ ומכסה תחשים; ושכינה תחתיהם.",
- "וְכֵן הָיוּ לַמִּשְׁכָּן אַרְבַּע כְּסוּיוֹת אַחַת יְרִיעוֹת תְּכֵלֶת שְׁתַּיִם יְרִיעוֹת עִזִּים שָׁלֹשׁ וְעוֹרֹת אֵילִים אַרְבַּע וּמִכְסֵה תְחָשִׁים וּשְׁכִינָה תַּחְתֵּיהֶם",
- "Ve-khen hayu la-mishkan arba kesuyot: achat yeri'ot tekhelet, shtayim yeri'ot izim, shalosh ve-orot eilim, arba u-mikhse tchashim; u-shkhina tachteihem.",
+("וכך היו למשכן ד׳ כסות: א׳ יריעות תכלת, ב׳ יריעות עזים, ג׳ ועורות אלים, ד׳ ומכסה תחשים; ושכינה תחתיהם.",
+ "וְכָךְ הָיוּ לַמִּשְׁכָּן אַרְבַּע כְּסוּיוֹת אַחַת יְרִיעוֹת תְּכֵלֶת שְׁתַּיִם יְרִיעוֹת עִזִּים שָׁלֹשׁ וְעוֹרֹת אֵילִים אַרְבַּע וּמִכְסֵה תְחָשִׁים וּשְׁכִינָה תַּחְתֵּיהֶם",
+ "Ve-khakh hayu la-mishkan arba kesuyot: achat yeri'ot tekhelet, shtayim yeri'ot izim, shalosh ve-orot eilim, arba u-mikhse tchashim; u-shkhina tachteihem.",
  "And so the Tabernacle had four coverings: one, curtains of blue; two, curtains of goats' hair; three, and rams' skins; four, and a covering of tachash-skins; and the Presence under them.",
  "So too the Tabernacle had four coverings: first, the blue curtains; second, the curtains of goats' hair; third, the rams' skins; fourth, the covering of tachash skins; and the Presence dwelt beneath them.",
  "The four layers of the Tabernacle roof are in Exod 26:1-14. כסות is read as כסויות, 'coverings'. What animal the tachash was is unknown.",
@@ -376,15 +380,15 @@ U = [
  "In Sefer Yetsirah the twelve 'simple' letters are matched to the signs of the zodiac; yod is Virgo (בתולה, 'the virgin'), the sign of the month Elul.",
  {}),
 # 46
-("ונוצר עם יו״ד כליה, כוליא, שהעליזה והעצה מן הכליות, דכתיב והעלוזנה כליותי, וכתיב לעומת העצה יסרונה, כנגד הכליות שיעצות.",
+("ונוצר עם יו״ד כליה, כוליא, שהעליזה והעצה מן הכליות, דכתיב ותעלוזנה כליותי, וכתיב לעומת העצה יסירנה, כנגד הכליות שיעצות.",
  "וְנוֹצַר עִם יוֹד כִּלְיָה כּוּלְיָא שֶׁהָעֲלִיזָה וְהָעֵצָה מִן הַכְּלָיוֹת דִּכְתִיב וְתַעֲלֹזְנָה כִלְיוֹתַי וּכְתִיב לְעֻמַּת הָעֵצָה יְסָרוּנָה כְּנֶגֶד הַכְּלָיוֹת שֶׁיּוֹעֲצוֹת",
  "Ve-notsar im yod kilya, kulya, she-ha-aliza ve-ha-etsa min ha-klayot, di-khtiv ve-ta'alozna khilyotai, u-khtiv le-umat ha-etsa yesaruna, keneged ha-klayot she-yo'atsot.",
  "And with yod was formed the kidney, kulya, for the joy and the counsel [are] from the kidneys, as it is written, 'and my kidneys will rejoice', and it is written, 'over against the counsel, they instruct', against the kidneys that counsel.",
  "With yod the kidney was formed (kulya, as the Book of Formation calls it), for joy and counsel come from the kidneys: as it says, 'My heart will rejoice' (Prov 23:16), and, of counsel, 'they instruct me', that is, the kidneys that give counsel.",
- "Sefer Yetsirah pairs each of the twelve simple letters with an organ, using the Aramaic כוליא, 'kidney'. The rabbis say 'the kidneys counsel' (Talmud Berakhot 61a), from Ps 16:7, 'I bless the LORD who has counselled me; at night my kidneys instruct me'. The print has והעלוזנה for the verse's ותעלזנה (Prov 23:16), and the second quotation, לעומת העצה יסרונה, does not match any verse exactly.",
+ "Sefer Yetsirah pairs each of the twelve simple letters with an organ, using the Aramaic כוליא, 'kidney'. The rabbis say 'the kidneys counsel' (Talmud Berakhot 61a), from Ps 16:7, 'I bless the LORD who has counselled me; at night my kidneys instruct me'. The first quotation is Prov 23:16. The print has כלליה for כליה.",
  {}),
 # 47
-("ואומר בשוחר טוב על אברהם: אביו לא למדו ורב לא למדו, אלא נעשה כליותיו כשתי מעינות ונובעות חכמה.",
+("ואומר בשוחר טוב על אברהם: אביו לא למדו רב לא למדו, אלא נעשה כליותיו כשתי מעינות ונובעות חכמה.",
  "וְאוֹמֵר בְּשׁוֹחֵר טוֹב עַל אַבְרָהָם אָבִיו לֹא לִמְּדוֹ וְרַב לֹא לִמְּדוֹ אֶלָּא נַעֲשׂוּ כִלְיוֹתָיו כִּשְׁתֵּי מַעְיָנוֹת וְנוֹבְעוֹת חָכְמָה",
  "Ve-omer be-Shocher Tov al Avraham: aviv lo limdo ve-rav lo limdo, ela na'asu khilyotav ki-shtei ma'yanot ve-nov'ot chokhma.",
  "And it says in Shocher Tov about Abraham: his father did not teach him and a master did not teach him, but his kidneys became like two springs and flowed wisdom.",

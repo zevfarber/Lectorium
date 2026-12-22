@@ -43,7 +43,7 @@ U = [
  "This sentence is short and unclear in the print and is translated literally.",
  {}),
 # 5
-("סרטן בתמוז כנגד המים ששם גדולו, וכל תולדות הארץ תלוי במזלות;",
+("סרטון בתמוז כנגד המים ששם גדולו, וכל תולדות הארץ תלוי במזלות;",
  "סַרְטָן בְּתַמּוּז כְּנֶגֶד הַמַּיִם שֶׁשָּׁם גִּדּוּלוֹ וְכָל תּוֹלְדוֹת הָאָרֶץ תָּלוּי בַּמַּזָּלוֹת",
  "Sartan be-Tammuz ke-neged ha-mayim she-sham gidulo, ve-khol toldot ha-arets talui ba-mazalot.",
  "The Crab in Tammuz, matching the waters, for there is its growing; and all the offspring of the earth hang on the signs.",

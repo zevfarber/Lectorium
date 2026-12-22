@@ -6,15 +6,17 @@
 # v = the editor's vocalization, word for word with t.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (2, "נקייאנוס", "אוקייאנוס"),
+]
 
 U = [
 # 1
-("ובספר שבת״י שפירש ברית חשמואל: הרקיע הזה עשוי בכפה דומה לאהל הפרוס על הארץ, שנ׳: וימתחם כאהל לשבת.",
- "וּבְסֵפֶר שַׁבְּתַאי שֶׁפֵּרֵשׁ בְּרִית חַשְׁמוּאֵל הָרָקִיעַ הַזֶּה עָשׂוּי בְּכִפָּה דּוֹמֶה לְאֹהֶל הַפָּרוּס עַל הָאָרֶץ שֶׁנֶּאֱמַר וַיִּמְתָּחֵם כָּאֹהֶל לָשָׁבֶת",
- "U-ve-sefer Shabbetai she-perash berit Chashmu'el: ha-raki'a ha-ze asuy be-khippa dome le-ohel ha-parus al ha-arets, she-ne'emar: va-yimtachem ka-ohel lashavet.",
- "And in the book of Shabbetai, who explained 'the covenant of Chashmuel' (?): this firmament is made as a dome, like a tent spread over the earth, as it is said: 'and He spread them like a tent to dwell in'.",
- "In the book of Shabbetai, who explained [?], it says: this firmament is made as a dome, like a tent spread over the earth, as Scripture says, 'He spread them out like a tent to live in'.",
+("ובספר שבת״י שמפרש ברית חשמואל: הרקיע הזה עשוי בכפה דומה לאהל הפרוס על הארץ, שנ׳: וימתחם כאהל לשבת.",
+ "וּבְסֵפֶר שַׁבְּתַאי שֶׁמְּפָרֵשׁ בְּרִית חַשְׁמוּאֵל הָרָקִיעַ הַזֶּה עָשׂוּי בְּכִפָּה דּוֹמֶה לְאֹהֶל הַפָּרוּס עַל הָאָרֶץ שֶׁנֶּאֱמַר וַיִּמְתָּחֵם כָּאֹהֶל לָשָׁבֶת",
+ "U-ve-sefer Shabbetai she-mefaresh berit Chashmu'el: ha-raki'a ha-ze asuy be-khippa dome le-ohel ha-parus al ha-arets, she-ne'emar: va-yimtachem ka-ohel lashavet.",
+ "And in the book of Shabbetai, which explains 'the covenant of Chashmuel' (?): this firmament is made as a dome, like a tent spread over the earth, as it is said: 'and He spread them like a tent to dwell in'.",
+ "In the book of Shabbetai, which explains [?], it says: this firmament is made as a dome, like a tent spread over the earth, as Scripture says, 'He spread them out like a tent to live in'.",
  "Shabbetai is probably Shabbetai Donnolo (10th century, southern Italy), whose Sefer Hakhmoni, a commentary on Sefer Yetsirah, describes the heavens as a dome. We cannot read ברית חשמואל with confidence; it is given as printed. The verse is Isaiah 40:22.",
  {"p": True}),
 # 2
@@ -23,7 +25,7 @@ U = [
  "Ketsotav le-matta ve-tokho le-ma'la be-khippa dome le-ohel, ve-khol ha-arets tachtav, ve-yam Okyanos mi-saviv, ve-saviv yesh erets tohu va-vohu.",
  "Its ends below and its middle above, as a dome like a tent, and all the earth beneath it, and the sea Okeanos round about, and round about there is a land of formless void.",
  "Its edges are down and its middle up, a dome like a tent, with all the earth beneath it and the Ocean all round, and beyond that a land of empty waste.",
- "Compare part 138, where beyond the Ocean is 'formless and void'.",
+ "Compare part 138, where beyond the Ocean is 'formless and void'. The print has נקייאנוס for אוקייאנוס.",
  {"nmw": ["אוקייאנוס"]}),
 # 3
 ("דכתיב בספר ישעיהו: הלא ידעת אם לא שמעת, אלהי עולם ה׳ בורא קצות הארץ.",

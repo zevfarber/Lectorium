@@ -2,12 +2,12 @@
 EMEND = []
 U = [
 # 1
-("ומדרום כתומה פנתו כחדר סתומה עגולה, כדכתיב: עושה גדולות עד אין חקר, עושה עש כסיל וכימה וחדרי תימן.",
+("ומדרום סתומה פנתו כחדר סתומה עגולה, כדכתיב: עושה גדולות עד אין חקר, עושה עש כסיל וכימה וחדרי תימן.",
  "וּמִדָּרוֹם סְתוּמָה פִּנָּתוֹ כְּחֶדֶר סְתוּמָה עֲגֻלָּה כִּדְכְתִיב עוֹשֶׂה גְּדוֹלוֹת עַד אֵין חֵקֶר עוֹשֶׂה עָשׁ כְּסִיל וְכִימָה וְחַדְרֵי תֵימָן",
  "U-mi-darom setuma pinnato ke-cheder setuma agulla, ki-di-khtiv: ose gedolot ad ein cheker, ose Ash Kesil ve-Khima ve-chadrei Teman.",
  "And on the south its corner is closed, like a closed round chamber, as it is written: 'Who does great things past searching out'; 'Who makes Ash, Kesil and Kimah, and the chambers of the south'.",
  "On the south side its corner is shut, like a round closed room, as Scripture says: 'He does great things beyond all searching', 'He made the Bear, Orion and the Pleiades, and the chambers of the south'.",
- "Job 9:10 and 9:9, cited in reverse order. The print has כתומה; we read סתומה, 'closed', as in the next words. 'Chambers of the south' (chadrei teman) is read here as the closed southern corner of the dome. On Ash, Kesil and Kimah see parts 135 and 147.",
+ "Job 9:10 and 9:9, cited in reverse order. 'Chambers of the south' (chadrei teman) is read here as the closed southern corner of the dome. On Ash, Kesil and Kimah see parts 135 and 147.",
  {"p": True, "nmw": ["עש", "כסיל", "וכימה"]}),
 # 2
 ("ממזרח וממערב מיוסד הרקיע על הארץ, דכתיב בדבריעמוס: בונה בשמי׳ מעלתו ואגודתו על ארץ יסדה.",
@@ -18,12 +18,12 @@ U = [
  "Amos 9:6. The print runs בדברי עמוס together as one word. So three sides are closed (south shut, east and west resting on the earth), and the north is open (part 148).",
  {}),
 # 3
-("וכימה וחדרי תימן, שהרחו׳ טמוני׳ בתוכן בימות הגשמי׳ כשמשין.",
- "וְכִימָה וְחַדְרֵי תֵימָן שֶׁהָרוּחוֹת טְמוּנִים בְּתוֹכָן בִּימוֹת הַגְּשָׁמִים כְּשֶׁמְּשַׁמְּשִׁין",
- "Ve-Khima ve-chadrei Teman, she-ha-ruchot temunim be-tokhan bi-ymot ha-geshamim ke-she-meshammeshin.",
+("וכימה וחדרי תימן, שהרחו׳ טמוני׳ בתוכן בימות הגשמי׳ משמשין.",
+ "וְכִימָה וְחַדְרֵי תֵימָן שֶׁהָרוּחוֹת טְמוּנִים בְּתוֹכָן בִּימוֹת הַגְּשָׁמִים מְשַׁמְּשִׁין",
+ "Ve-Khima ve-chadrei Teman, she-ha-ruchot temunim be-tokhan bi-ymot ha-geshamim meshammeshin.",
  "And 'Kimah and the chambers of the south': that the winds are hidden within them in the days of rain, when they are in service.",
  "And 'Kimah and the chambers of the south' means that the winds lie hidden in them during the rainy season, when those stars are at work.",
- "שהרחו׳ is an abbreviation; we read שהרוחות, 'that the winds'. The print has כשמשין; we read כשמשמשין, 'when they serve', matching 'Kimah serves in the rainy season' below, but we cannot read this word with confidence.",
+ "שהרחו׳ is an abbreviation; we read שהרוחות, 'that the winds'.",
  {"nmw": ["וכימה"]}),
 # 4
 ("קב״ה אמ׳ לאיוב: המבינותך יאבר נץ פרוש כנפיו, כדי שתכנס הבא מן הדרו׳ תחת כנפיו ויעמדנו, ויהא בו כח לעוף.",

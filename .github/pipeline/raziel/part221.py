@@ -42,12 +42,12 @@ U = [
  "כב׳ is read as 'like two'. Compare the two shells in the drawing of part 218.",
  {}),
 # 6
-("וזהו שכתוב: נהר דינור נגיד ונפיק מן קרמוהי, אלף אלפין ישמשוניה, כמו את נהר דינור, המלאכים שמשמשין אותו להוליך לכל מזל,",
+("וזהו שכתוב: נהר דינור נגיד ונפיק מן קדמוהי, אלף אלפין ישמשוניה, כמו את נהר דינור, המלאכים שמשמשין אותו להוליך לכל מזל,",
  "וְזֶהוּ שֶׁכָּתוּב נְהַר דִּי-נוּר נָגֵד וְנָפֵק מִן קֳדָמוֹהִי אֶלֶף אַלְפִין יְשַׁמְּשׁוּנֵּהּ כְּמוֹ אֶת נְהַר דִּינוּר הַמַּלְאָכִים שֶׁמְּשַׁמְּשִׁין אוֹתוֹ לְהוֹלִיךְ לְכָל מַזָּל",
  "Ve-zehu she-katuv: nehar di-nur naged ve-nafek min kodamohi, elef alfin yeshammeshunneh, kemo et nehar dinur, ha-mal'akhim she-meshammeshin oto le-holikh le-khol mazzal,",
  "And this is what is written: 'a river of fire flowed and came out from before Him; a thousand thousands served Him', as it were the River of Fire: the angels who serve it to carry to every sign,",
  "That is the verse 'A river of fire flowed out from before Him; a thousand thousands served Him': 'served it', that is, the River of Fire, for the angels serve it, carrying it to every sign,",
- "Daniel 7:10, in Aramaic. The author reads 'served Him' as 'served it', the river. The print has קרמוהי for קדמוהי (ר printed for ד).",
+ "Daniel 7:10, in Aramaic. The author reads 'served Him' as 'served it', the river.",
  {}),
 # 7
 ("ורבו רבבן קרמוהי יקומון לפני נהר דינור להכניס כל נקב ונקב.",

@@ -35,11 +35,11 @@ U = [
  "סרקי׳ and סרק are read סדקים, סדק, 'cracks' (ד and ר look alike); כדר is read כדי, 'jars of'. The doubled חור in 'seven thousand holes, cracks' is printed so.",
  {}),
 # 4
-("כשאדם נוגע בו נבקע, ומלאכי חבלה מתיין אותו ודנין אותו כל רגע, וחצי שנה באש וחצי בברד ושלג, והצנה קשה לו מן האש, זה חלק אדם רשע:",
- "כְּשֶׁאָדָם נוֹגֵעַ בּוֹ נִבְקָע וּמַלְאֲכֵי חַבָּלָה מְמִיתִין אוֹתוֹ וְדָנִין אוֹתוֹ כָּל רֶגַע וַחֲצִי שָׁנָה בָּאֵשׁ וַחֲצִי בְּבָרָד וָשֶׁלֶג וְהַצִּנָּה קָשָׁה לוֹ מִן הָאֵשׁ זֶה חֵלֶק אָדָם רָשָׁע",
- "Ke-she-adam noge'a bo nivka, u-mal'akhei chabbala memitin oto ve-danin oto kol rega, va-chatsi shana ba-esh va-chatsi be-varad va-sheleg, ve-ha-tsinna kasha lo min ha-esh, ze chelek adam rasha.",
- "When a man touches it he bursts; and the angels of destruction kill him and judge him every moment, and half a year in fire and half in hail and snow; and the cold is harder for him than the fire. This is the portion of a wicked man.",
- "Whoever touches it bursts apart. The angels of destruction put him to death and judge him every moment, half the year in fire and half in hail and snow, and the cold is harder for him than the fire. This is the portion of the wicked.",
- "מתיין is read ממיתין, 'put to death' (a guess). Half the year in fire and half in snow: compare Jerusalem Talmud Sanhedrin 10:3 on Job 24:19.",
+("כשאדם נוגע בו נבקע, ומלאכי חבלה מחיין אותו ודנין אותו כל רגע, וחצי שנה באש וחצי בברד ושלג, והצנה קשה לו מן האש, זה חלק אדם רשע:",
+ "כְּשֶׁאָדָם נוֹגֵעַ בּוֹ נִבְקָע וּמַלְאֲכֵי חַבָּלָה מְחַיִּין אוֹתוֹ וְדָנִין אוֹתוֹ כָּל רֶגַע וַחֲצִי שָׁנָה בָּאֵשׁ וַחֲצִי בְּבָרָד וָשֶׁלֶג וְהַצִּנָּה קָשָׁה לוֹ מִן הָאֵשׁ זֶה חֵלֶק אָדָם רָשָׁע",
+ "Ke-she-adam noge'a bo nivka, u-mal'akhei chabbala mechayin oto ve-danin oto kol rega, va-chatsi shana ba-esh va-chatsi be-varad va-sheleg, ve-ha-tsinna kasha lo min ha-esh, ze chelek adam rasha.",
+ "When a man touches it he bursts; and the angels of destruction revive him and judge him every moment, and half a year in fire and half in hail and snow; and the cold is harder for him than the fire. This is the portion of a wicked man.",
+ "Whoever touches it bursts apart. The angels of destruction bring him back to life and judge him every moment, half the year in fire and half in hail and snow, and the cold is harder for him than the fire. This is the portion of the wicked.",
+ "Half the year in fire and half in snow: compare Jerusalem Talmud Sanhedrin 10:3 on Job 24:19.",
  {}),
 ]

@@ -25,13 +25,13 @@ U = [
  "Jupiter is the 'great fortune' of astrology, Saturn the 'great misfortune'.",
  {"p": True, "nmw": ["צד״ק"]}),
 # 3
-("מארי״ם ממונה על הדם ועל החרב ועל הרשע ועל השטן ועל המלחמה ועל הנקמה ועל הקנאה ועל בעלי ריבות,",
+("מאדים ממונה על הדם ועל החרב ועל הרשע ועל השטן ועל המלחמה ועל הנקמה ועל הקנאה ועל בעלי רבות,",
  "מַאְדִּים מְמֻנֶּה עַל הַדָּם וְעַל הַחֶרֶב וְעַל הָרֶשַׁע וְעַל הַשָּׂטָן וְעַל הַמִּלְחָמָה וְעַל הַנְּקָמָה וְעַל הַקִּנְאָה וְעַל בַּעֲלֵי רִיבוֹת",
  "Ma'dim memunne al ha-dam ve-al ha-cherev ve-al ha-resha ve-al ha-satan ve-al ha-milchama ve-al ha-nekama ve-al ha-kin'a ve-al ba'alei rivot,",
  "Mars is appointed over blood, and over the sword, and over wickedness, and over the Satan, and over war, and over vengeance, and over jealousy, and over masters of quarrels,",
  "Mars is set over blood and the sword, wickedness and the Satan, war, vengeance and jealousy, and quarrelsome men,",
  "מארי״ם is read מאדים, Mars, 'the reddish one' (ר and ד look alike in this type); hence blood and the sword.",
- {"p": True, "nmw": ["מארי״ם"]}),
+ {"p": True, "nmw": ["מאדים"]}),
 # 4
 ("ועל המכות ועל הפצעים ועל הברזל ועל האש ועל המים ועל המפולת:",
  "וְעַל הַמַּכּוֹת וְעַל הַפְּצָעִים וְעַל הַבַּרְזֶל וְעַל הָאֵשׁ וְעַל הַמַּיִם וְעַל הַמַּפֹּלֶת",

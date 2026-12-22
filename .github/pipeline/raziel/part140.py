@@ -6,7 +6,9 @@
 # v = the editor's vocalization, word for word with t.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (4, "עלמות", "עולה"),
+]
 
 U = [
 # 1
@@ -34,20 +36,20 @@ U = [
  "The signs are named by their initials in groups of three, one group for each element and quarter of the world: טא״ק Aries, Leo, Sagittarius (fire, east); שב״ג Taurus, Virgo, Capricorn (earth, south); סע״ד Cancer, Scorpio, Pisces (water, north); תמ״ד Gemini, Libra, Aquarius (air, west).",
  {"p": True}),
 # 4
-("נפרש: טא״ק שהן כמזרח, למה שמותם זכרי׳? מפני שפנתן מזרח, שהיא עולה, והיא תחלת המזלות, וכל דבר שהיא העלייה תחלה הוא זכר.",
+("נפרש: טא״ק שהן במזרח, למה שמותם זכרי׳? מפני שפנתן מזרח, שהיא עולה, והיא תחלת המזלות, וכל דבר שהיא העלייה תחלה הוא זכר.",
  "נְפָרֵשׁ טָלֶה-אַרְיֵה-קֶשֶׁת שֶׁהֵן בַּמִּזְרָח לָמָּה שְׁמוֹתָם זְכָרִים מִפְּנֵי שֶׁפִּנָּתָן מִזְרָח שֶׁהִיא עוֹלָה וְהִיא תְּחִלַּת הַמַּזָּלוֹת וְכָל דָּבָר שֶׁהִיא הָעֲלִיָּה תְּחִלָּה הוּא זָכָר",
  "Nefaresh: tale-arye-keshet she-hen ba-mizrach, lamma shemotam zekharim? Mipnei she-pinnatan mizrach, she-hi ola, ve-hi techillat ha-mazzalot, ve-khol davar she-hi ha-aliyya techilla hu zakhar.",
  "Let us explain: T-A-K, which are in the east, why are their names males? Because their corner is the east, which rises, and it is the beginning of the signs, and every thing that is the rising first is male.",
  "Let us explain. Aries, Leo and Sagittarius belong to the east: why are they called male? Because their quarter is the east, where things rise, and it is where the signs begin; and whatever rises first is male.",
- "The print has כמזרח; we read במזרח, 'in the east' (ב and כ look alike in this type). Aries, the first of the signs, is the sign of spring and the east.",
+ "Aries, the first of the signs, is the sign of spring and the east. The print has עלמות for עולה.",
  {}),
 # 5
-("שכ״נ מפני מה הן נקבות? מפני שפינה פנת דרום, יורדת לכל דבר, שבירידה היא נקבה, בנקבה שהיא למטה.",
+("שכ״ג מפני מה הן נקבות? מפני שפינה פנת דרום, יורדת לכל דבר, שבירידה היא נקבה, בנקבה שהיא למטה.",
  "שׁוֹר-בְּתוּלָה-גְּדִי מִפְּנֵי מָה הֵן נְקֵבוֹת מִפְּנֵי שֶׁפִּנָּתָן פִּנַּת דָּרוֹם יוֹרֶדֶת לְכָל דָּבָר שֶׁבִּירִידָה הִיא נְקֵבָה כִּנְקֵבָה שֶׁהִיא לְמַטָּה",
  "Shor-betula-gedi mipnei ma hen nekevot? Mipnei she-pinnatan pinnat darom, yoredet le-khol davar, she-bi-yerida hi nekeva, ki-nekeva she-hi le-matta.",
  "Sh-B-G, why are they females? Because their corner is the corner of the south, descending in every thing, for in descent it is female, like the female who is beneath.",
  "Taurus, Virgo and Capricorn: why are they female? Because their quarter is the south, which goes down in everything, and what goes down is female, like the female who lies beneath.",
- "The print has שכ״נ; we read שב״ג, the initials of Taurus, Virgo and Capricorn (ב and כ, ג and נ look alike in this type). It also has שפינה and בנקבה; we read שפינתן, 'their corner', and כנקבה, 'like the female'. The south was thought of as low, the north as high.",
+ "The print has שכ״ג; we read שב״ג, the initials of Taurus, Virgo and Capricorn (ב and כ look alike in this type). It also has שפינה and בנקבה; we read שפינתן, 'their corner', and כנקבה, 'like the female'. The south was thought of as low, the north as high.",
  {}),
 # 6
 ("סע״ד צפון, מנטוי בתהו, ובתחתוני׳ דמי כנקבות.",
@@ -58,11 +60,11 @@ U = [
  "'He stretches the north over chaos' is Job 26:7. The north is the one quarter the rabbis said God left open (Bava Batra 25b). דמי is Aramaic, 'resembles'.",
  {}),
 # 7
-("תמ״ר מערב, והם זכרים, מפני שפנתן פנת מערבי, ושכינה במערב, ואין כבוד שיהיו אלא זכרים.",
+("תמ״ד מערב, והם זכרים, מפני שפנתן פנת מערבי, ושכינה במערב, ואין כבוד שיהיו אלא זכרים.",
  "תְּאוֹמִים-מֹאזְנַיִם-דְּלִי מַעֲרָב וְהֵם זְכָרִים מִפְּנֵי שֶׁפִּנָּתָן פִּנַּת מַעֲרָבִי וּשְׁכִינָה בַּמַּעֲרָב וְאֵין כָּבוֹד שֶׁיִּהְיוּ אֶלָּא זְכָרִים",
  "Te'omim-moznayim-deli ma'arav, ve-hem zekharim, mipnei she-pinnatan pinnat ma'aravi, u-Shekhina ba-ma'arav, ve-ein kavod she-yihyu ella zekharim.",
  "T-M-D: west, and they are males, because their corner is the western corner, and the Presence is in the west, and it is no honour that they should be other than males.",
  "Gemini, Libra and Aquarius belong to the west, and they are male, because their quarter is the west, where the Divine Presence dwells, and it would not be fitting for them to be anything but male.",
- "The print has תמ״ר; we read תמ״ד, the initials of Gemini, Libra and Aquarius (ר and ד look alike in this type). 'The Presence is in the west' is a saying of the Talmud (Bava Batra 25a); the Holy of Holies stood at the west end of the Temple. As in Greek astrology, the fire and air signs are male and the earth and water signs female.",
+ "תמ״ד is made of the initials of Gemini, Libra and Aquarius. 'The Presence is in the west' is a saying of the Talmud (Bava Batra 25a); the Holy of Holies stood at the west end of the Temple. As in Greek astrology, the fire and air signs are male and the earth and water signs female.",
  {}),
 ]

@@ -10,10 +10,10 @@ EMEND = []
 
 U = [
 # 1
-("שב״תי קר ויבש כקרח וכפור. צד״ק חם ולח, ממוסך, בינוני. מאד״ים חם ויבש כאש.",
- "שַׁבְּתַאי קַר וְיָבֵשׁ כְּקֶרַח וּכְפוֹר צֶדֶק חַם וְלַח מְמֻסָּךְ בֵּינוֹנִי מַאְדִּים חַם וְיָבֵשׁ כָּאֵשׁ",
- "Shabbetai kar ve-yavesh ke-kerach u-khfor. Tsedek cham ve-lach, memussakh, beinoni. Ma'dim cham ve-yavesh ka-esh.",
- "Saturn: cold and dry like ice and frost. Jupiter: hot and moist, mixed, middling. Mars: hot and dry like fire.",
+("שב״תי קר ויבש כקרח וככפור. צד״ק חם ולח, ממוסך, בינוני. מאד״ים חם ויבש כאש.",
+ "שַׁבְּתַאי קַר וְיָבֵשׁ כְּקֶרַח וְכִכְפוֹר צֶדֶק חַם וְלַח מְמֻסָּךְ בֵּינוֹנִי מַאְדִּים חַם וְיָבֵשׁ כָּאֵשׁ",
+ "Shabbetai kar ve-yavesh ke-kerach ve-khi-khfor. Tsedek cham ve-lach, memussakh, beinoni. Ma'dim cham ve-yavesh ka-esh.",
+ "Saturn: cold and dry like ice and like frost. Jupiter: hot and moist, mixed, middling. Mars: hot and dry like fire.",
  "Saturn is cold and dry, like ice and frost. Jupiter is hot and moist, well mixed and moderate. Mars is hot and dry, like fire.",
  "Each planet is given the qualities of the four humours (hot or cold, moist or dry), as in the astrology of the time. The printer sets the planet names with a mark (״) inside the word; it is kept as printed. The entries are separated by raised dots in the print.",
  {"p": True, "nmw": ["שב״תי", "צד״ק", "מאד״ים"]}),

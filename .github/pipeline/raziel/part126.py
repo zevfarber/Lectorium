@@ -34,19 +34,19 @@ U = [
  "המעון is read ממעון, 'above the dwelling of'. תר״יב = 612 and ק״יב = 112. ותק״מר is read ותקמ״ד, 544 (ר and ד look alike in this type), and then the sum checks: 612 × 112 = 68,544.",
  {"p": True, "nmw": ["צדק", "מאדים"]}),
 # 4
-("מעלה שביעי׳ היא עליונה, וכה שבתי וסובב הרקיע לשלשי׳ שנה, גבוה ממעון צדק תש״ן חבל בחבל השמים,",
+("מעלה שביעי׳ היא עליונה, ובה שבתי וסובב הרקיע לשלשי׳ שנה, גבוה ממעון צדק תש״ן חבל בחבל השמים,",
  "מַעֲלָה שְׁבִיעִית הִיא עֶלְיוֹנָה וּבָהּ שַׁבְּתַאי וְסוֹבֵב הָרָקִיעַ לִשְׁלֹשִׁים שָׁנָה גָּבוֹהַּ מִמְּעוֹן צֶדֶק שְׁבַע־מֵאוֹת־וַחֲמִשִּׁים חֶבֶל בְּחֶבֶל הַשָּׁמַיִם",
  "Ma'ala shevi'it hi elyona, u-vah Shabbetai ve-sovev ha-rakia li-shloshim shana, gavoah mi-me'on Tsedek shva-me'ot-va-chamishim chevel be-chevel ha-shamayim,",
  "The seventh step is the highest, and in it (is) Saturn, and he goes round the firmament in thirty years; high above the dwelling of Jupiter seven hundred and fifty cords by the cord of heaven;",
  "The seventh level is the highest. In it is Saturn, which goes round the firmament in thirty years. It stands seven hundred and fifty cords of heaven above Jupiter's dwelling,",
- "וכה is read ובה, 'and in it'. תש״ן = 750. שביעי׳ and לשלשי׳ are shortened words.",
+ "תש״ן = 750. שביעי׳ and לשלשי׳ are shortened words.",
  {"p": True, "nmw": ["שבתי", "צדק"]}),
 # 5
-("כל חבל ישנו קנ״ו חבל בחבל הארץ, נמצא כלם י״א רבוא וז׳ אלפים חבלי׳ א״ץ:",
+("כל חבל ישנו קנ״ו חבל בחבל הארץ, נמצא כלם י״א רבוא וז׳ אלפים חבלי׳ ארץ:",
  "כָּל חֶבֶל יֶשְׁנוֹ מֵאָה־חֲמִשִּׁים־וְשִׁשָּׁה חֶבֶל בְּחֶבֶל הָאָרֶץ נִמְצָא כֻּלָּם אַחַד־עָשָׂר רִבּוֹא וְשִׁבְעַת אֲלָפִים חַבְלֵי אֶרֶץ",
  "kol chevel yeshno me'a-chamishim-ve-shisha chevel be-chevel ha-arets, nimtsa kullam achad-asar ribbo ve-shiv'at alafim chavlei arets.",
  "every cord has in it a hundred and fifty-six cords by the cord of the earth; it is found (that) all of them (are) eleven myriads and seven thousand cords of earth.",
  "each worth a hundred and fifty-six cords of earth: a hundred and seventeen thousand cords of earth in all.",
- "The sum checks: 750 × 156 = 117,000. א״ץ is shortened for ארץ, 'earth'.",
+ "The sum checks: 750 × 156 = 117,000.",
  {}),
 ]

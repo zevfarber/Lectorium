@@ -1,5 +1,7 @@
 # raziel-290: scan p. 53 line 42 and p. 54 lines 1-5 (fol. 27a-27b). The seventy-two names explained, continued: Ani, Chaam, Raha. Vowels of the names follow the fixed rule used in part 263.
-EMEND = []
+EMEND = [
+    (2, "החעם", "חעם"),
+]
 U = [
 # 1
 ("אני: מורה כי זה מלה מזה להיות היו״ד שלם וכליל מן הי׳ ומחמשים שערים; ועזאב״ה: כגון קדש שלמעלה; וחבורו בת היו״ד דבוק בבינה, וציורו ה׳ כחות המורים בדבר.",
@@ -10,12 +12,12 @@ U = [
  "The fifty gates are the fifty gates of understanding (Binah), Rosh Hashanah 21b. אני is also the ordinary word 'I'. We read the print's מלה as מלא, 'full'; the line runs over to the next page.",
  {"p": True, "nmw": ["אני"]}),
 # 2
-("חעם: מורה בכח כחות מתנות לבנה בי״ב שבטי ישראל, והת״ת בין שני מדות לא׳; ועזאב״ה: החקוקים בשם, כי הכל ממנו ובו; וחבורו מורה בכל הבניין, וציורו שבעה כחות המורים בדבר.",
- "חַעַם מוֹרֶה בְּכֹחַ כֹּחוֹת מַתָּנוֹת לִלְבָנָה בִּשְׁנֵים-עָשָׂר שִׁבְטֵי יִשְׂרָאֵל וְהַתִּפְאֶרֶת בֵּין שְׁתֵּי מִדּוֹת לְאַחַת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא הַחֲקוּקִים בַּשֵּׁם כִּי הַכֹּל מִמֶּנּוּ וּבוֹ וְחִבּוּרוֹ מוֹרֶה בְּכָל הַבִּנְיָן וְצִיּוּרוֹ שִׁבְעָה כֹּחוֹת הַמּוֹרִים בַּדָּבָר",
- "Chaam: moreh be-khoach kochot mattanot li-lvana bi-shneim-asar shivtei Yisra'el, ve-ha-Tif'eret bein shetei middot le-achat; ve-al-ze-amar-barukh-hu: ha-chakukim ba-shem, ki ha-kol mimmennu u-vo; ve-chibburo moreh be-khol ha-binyan, ve-tsiyyuro shiv'a kochot ha-morim ba-davar.",
- "Chaam: it points by the power of powers, gifts to the moon, in the twelve tribes of Israel, and Tiferet between two attributes as one; and of this he said, blessed be he: those engraved in the name, for everything is from him and in him; and its joining points in all the building, and its form is seven powers that point to the matter.",
- "Chaam points to the power of the powers given as gifts to the moon, in the twelve tribes of Israel, with Tiferet between two attributes, making them one. Of this it is said, blessed be he: they are engraved in the name, for everything is from him and in him. Its make-up points throughout the whole structure, and its form is seven powers that point to this.",
- "The moon (לבנה) is Malkhut, which receives the gifts of the sefirot above it; the twelve tribes stand for the twelve diagonal boundaries (part 280).",
+("חעם: מורה בכח כחות מחנות לבנה בי״ב שבטי ישראל, והת״ת בין שני מדות לא׳; ועזאב״ה: החקוקים בשם, כי הכל ממנו ובו; וחבורו מורה בכל הבניין, וציורו שבעה כחות המורים בדבר.",
+ "חַעַם מוֹרֶה בְּכֹחַ כֹּחוֹת מַחֲנוֹת לִלְבָנָה בִּשְׁנֵים-עָשָׂר שִׁבְטֵי יִשְׂרָאֵל וְהַתִּפְאֶרֶת בֵּין שְׁתֵּי מִדּוֹת לְאַחַת וְעַל-זֶה-אָמַר-בָּרוּךְ-הוּא הַחֲקוּקִים בַּשֵּׁם כִּי הַכֹּל מִמֶּנּוּ וּבוֹ וְחִבּוּרוֹ מוֹרֶה בְּכָל הַבִּנְיָן וְצִיּוּרוֹ שִׁבְעָה כֹּחוֹת הַמּוֹרִים בַּדָּבָר",
+ "Chaam: moreh be-khoach kochot machanot li-lvana bi-shneim-asar shivtei Yisra'el, ve-ha-Tif'eret bein shetei middot le-achat; ve-al-ze-amar-barukh-hu: ha-chakukim ba-shem, ki ha-kol mimmennu u-vo; ve-chibburo moreh be-khol ha-binyan, ve-tsiyyuro shiv'a kochot ha-morim ba-davar.",
+ "Chaam: it points by the power of powers, the camps of the moon, in the twelve tribes of Israel, and Tiferet between two attributes as one; and of this he said, blessed be he: those engraved in the name, for everything is from him and in him; and its joining points in all the building, and its form is seven powers that point to the matter.",
+ "Chaam points to the power of the powers, the camps of the moon, in the twelve tribes of Israel, with Tiferet between two attributes, making them one. Of this it is said, blessed be he: they are engraved in the name, for everything is from him and in him. Its make-up points throughout the whole structure, and its form is seven powers that point to this.",
+ "The moon (לבנה) is Malkhut, which receives the gifts of the sefirot above it; the twelve tribes stand for the twelve diagonal boundaries (part 280). The print has החעם for חעם.",
  {"p": True, "nmw": ["חעם"]}),
 # 3
 ("רהע: מורה ה׳ הרוכב בערבות על היו״ד, החיות והשרפים והענפים, והכל תחתיו, וסודו כי הכל מרכבה לי׳, וגם הכל לת״ת; ועזאב״ה: ושם בן ד׳ על הכל; וחבורו וציורו מורים בדבר.",

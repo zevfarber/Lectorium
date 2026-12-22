@@ -43,11 +43,11 @@ U = [
  "1 Samuel 2:9; the names of the underworld come from Psalms 40:3, 55:24, 107:18 and Job 26:6, 38:17 (seven names of Gehinnom, Eruvin 19a). ומ׳ is read as the number forty (or it may be an abbreviation); כחוסה is read כחומה, 'like a wall' (ס and ם look alike).",
  {}),
 # 5
-("ותשאול חציה אש וחציה ברד, והם אינם כלים, שנא׳ וצורם לבלות שאול, ונשמתן לא כלה, שנא׳ תולעתם לא תמות:",
+("והשאול חציה אש וחציה ברד, והם אינם כלים, שנא׳ וצורם לבלות שאול, ונשמתן לא כלה, שנא׳ תולעתם לא תמות:",
  "וְהַשְּׁאוֹל חֶצְיָהּ אֵשׁ וְחֶצְיָהּ בָּרָד וְהֵם אֵינָם כָּלִים שֶׁנֶּאֱמַר וְצוּרָם לְבַלּוֹת שְׁאוֹל וְנִשְׁמָתָן לֹא כָלָה שֶׁנֶּאֱמַר תּוֹלַעְתָּם לֹא תָמוּת",
  "Ve-ha-She'ol chetsyah esh ve-chetsyah barad, ve-hem einam kalim, she-ne'emar ve-tsuram levallot she'ol, ve-nishmatan lo khala, she-ne'emar tola'tam lo tamut.",
  "And Sheol: half of it fire and half of it hail; and they are not consumed, as it is said: 'and their form, for Sheol to wear away'; and their soul is not consumed, as it is said: 'their worm shall not die'.",
  "Sheol is half fire and half hail, and the wicked there are never used up, as it is said, 'their form shall be for Sheol to wear away'; nor are their souls consumed, as it is said, 'their worm shall not die.'",
- "Psalm 49:15 and Isaiah 66:24. ותשאול is read והשאול (ה and ת look alike).",
+ "Psalm 49:15 and Isaiah 66:24.",
  {}),
 ]

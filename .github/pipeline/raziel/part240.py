@@ -10,11 +10,11 @@ U = [
  "The angels are the princes set over the nations. The print has יראו תם הטוב for the verse's ירעו וגם היטב; v gives the verse.",
  {"p": True}),
 # 2
-("לקצפו תרעש הארץ ולא יבילו גוים זעמו; מה יעשה להם? יאבדו מארעא, מעיירות ובכרכין, ומן תחות שמיא, מעצירת גשמים שיביא עליהם.",
- "מִקִּצְפּוֹ תִּרְעַשׁ הָאָרֶץ וְלֹא יָכִלוּ גוֹיִם זַעְמוֹ מַה יַּעֲשֶׂה לָהֶם יֵאבְדוּ מֵאַרְעָא מֵעֲיָרוֹת וּבִכְרַכִּין וּמִן תְּחוֹת שְׁמַיָּא מֵעֲצִירַת גְּשָׁמִים שֶׁיָּבִיא עֲלֵיהֶם",
- "Mi-kitspo tir'ash ha-arets ve-lo yakhilu goyim za'mo; ma ya'ase lahem? Ye'bedu me-ar'a, me-ayarot u-vi-kherakhin, u-min techot shemayya, me-atsirat geshamim she-yavi aleihem.",
+("לקצפו תרעש הארץ ולא יכולו גוים זעמו; מה יעשה להם? יאבדו מארעא, מעיירות ומכרכין, ומן תחות שמיא, מעצירת גשמים שיביא עליהם.",
+ "מִקִּצְפּוֹ תִּרְעַשׁ הָאָרֶץ וְלֹא יָכִלוּ גוֹיִם זַעְמוֹ מַה יַּעֲשֶׂה לָהֶם יֵאבְדוּ מֵאַרְעָא מֵעֲיָרוֹת וּמִכְּרַכִּין וּמִן תְּחוֹת שְׁמַיָּא מֵעֲצִירַת גְּשָׁמִים שֶׁיָּבִיא עֲלֵיהֶם",
+ "Mi-kitspo tir'ash ha-arets ve-lo yakhilu goyim za'mo; ma ya'ase lahem? Ye'bedu me-ar'a, me-ayarot u-mi-kerakin, u-min techot shemayya, me-atsirat geshamim she-yavi aleihem.",
  "'At his wrath the earth quakes, and nations cannot bear his fury'; what will he do to them? 'They will perish from the earth', from towns and from cities, 'and from under the heavens', by the holding back of rains that he will bring on them.",
  "'At his wrath the earth quakes, and the nations cannot endure his fury' (Jer 10:10). What will he do to them? 'They shall perish from the earth', from towns and cities, 'and from under the heavens' (10:11), through the drought he will bring on them.",
- "Jeremiah 10:11 is in Aramaic; the text weaves its own words into it. The print has לקצפו for מקצפו and יבילו for יכלו (ב printed for כ).",
+ "Jeremiah 10:11 is in Aramaic; the text weaves its own words into it. The print has לקצפו for מקצפו.",
  {}),
 ]

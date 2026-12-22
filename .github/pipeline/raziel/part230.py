@@ -2,9 +2,9 @@
 EMEND = []
 U = [
 # 1
-("לכן בישעיה פתח מי מדד בשעלו מים לשכם: מים, שמים וארץ, רוח, בסדר עולם;",
- "לָכֵן בִּישַׁעְיָה פָּתַח מִי מָדַד בְּשָׁעֳלוֹ מַיִם לְשֶׁכֶם מַיִם שָׁמַיִם וָאָרֶץ רוּחַ בְּסֵדֶר עוֹלָם",
- "Lakhen bi-Yesha'ya patach mi madad be-sho'olo mayim le-shekhem: mayim, shamayim va-arets, ruach, be-seder olam;",
+("לכך בישעיה פתח מי מדד בשעלו מים לשכם: מים, שמים וארץ, רוח, בסדר עולם;",
+ "לְכָךְ בִּישַׁעְיָה פָּתַח מִי מָדַד בְּשָׁעֳלוֹ מַיִם לְשֶׁכֶם מַיִם שָׁמַיִם וָאָרֶץ רוּחַ בְּסֵדֶר עוֹלָם",
+ "Lekhakh bi-Yesha'ya patach mi madad be-sho'olo mayim le-shekhem: mayim, shamayim va-arets, ruach, be-seder olam;",
  "Therefore in Isaiah he opened with 'who measured the waters in the hollow of his hand', at the shoulder: water, heavens and earth, wind, in the order of the world;",
  "That is why Isaiah opens with 'Who measured the waters in the hollow of his hand', putting water first: water, then heaven and earth, then wind, in the order of the world;",
  "Isaiah 40:12-13. We cannot read לשכם with confidence; we take it as 'at the head, first'.",

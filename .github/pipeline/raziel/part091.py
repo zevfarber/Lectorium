@@ -6,7 +6,9 @@
 # v = the editor's vocalization, word for word with t. Numbers in v as number words.
 # Each unit: (t, v, tr, l, i, n, flags).
 
-EMEND = []
+EMEND = [
+    (3, "בשעולים", "כשעולים"),
+]
 
 U = [
 # 1
@@ -31,6 +33,6 @@ U = [
  "Ve-sarim nikhbadim memunnim, shiv'at ha-sarisim memunnim al ha-aratsot, ke-she-olim ve-yordim yesh lahem lehavi otam Metatron.",
  "And honored princes are appointed: the seven chamberlains appointed over the lands; when they go up and come down, there is (one) to bring them: Metatron.",
  "Honored princes are appointed there, the seven chamberlains set over the lands; when they go up and down, it is Metatron who brings them.",
- "The angels 'going up and coming down' on the ladder (Genesis 28:12) are read as the princes of the lands; the midrash (Genesis Rabbah 68) makes them the princes of the nations. The seven chamberlains recall Esther 1:10 and the seven earths. Metatron is the chief angel, the heavenly scribe. The print marks מטטר׳ון with a sign over the ר.",
+ "The angels 'going up and coming down' on the ladder (Genesis 28:12) are read as the princes of the lands; the midrash (Genesis Rabbah 68) makes them the princes of the nations. The seven chamberlains recall Esther 1:10 and the seven earths. Metatron is the chief angel, the heavenly scribe. The print marks מטטר׳ון with a sign over the ר. The print has בשעולים for כשעולים.",
  {}),
 ]

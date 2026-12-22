@@ -1,5 +1,7 @@
 # raziel-234: scan p. 47 lines 6-10 (fol. 24a). Proverbs 30:4 read on (water after wind, for wind brings the rains; earth last, for the clouds empty their water on it); then Proverbs 3:19-20, where wind is left out: earth first, made from snow thrown on the waters, then heavens from fire and water, then the deeps and the dew, and where dew comes there is no wind.
-EMEND = []
+EMEND = [
+    (3, "בערוגה", "כערוגה"),
+]
 U = [
 # 1
 ("מי צרר מים: לאחר הרוח, הרוח, ישב רוחו יזלו מים; הגשמים באים ע״י רוח. הקים כל אפסי ארץ: שהעננים מימיהן על הארץ יריקו.",
@@ -23,7 +25,7 @@ U = [
  "Ve-od hitchil yesod arets: she-zarak sheleg ba-mayim ve-na'asa refesh ka-aruga; zehu Adonay be-chokhma yasad arets.",
  "And further, he began the foundation of earth: that he threw snow into the waters and it became mire like a garden-bed; this is 'the LORD by wisdom founded earth'.",
  "Besides, he began with the founding of the earth: God threw snow into the waters and it became mire, like the soil of a garden bed. That is 'The LORD founded the earth by wisdom' (Prov 3:19).",
- "The snow from under the Throne thrown on the waters is the tradition told earlier in the book (Pirkei de-Rabbi Eliezer 3).",
+ "The snow from under the Throne thrown on the waters is the tradition told earlier in the book (Pirkei de-Rabbi Eliezer 3). The print has בערוגה for כערוגה.",
  {}),
 # 4
 ("ואח״כ כונן שמים בתבונה: שלקח כח אש מצחצחות המראה ומים הזכים, וברא בתבונה השמים.",

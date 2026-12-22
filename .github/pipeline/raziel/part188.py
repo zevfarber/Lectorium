@@ -2,11 +2,11 @@
 EMEND = []
 U = [
 # 1
-("חכ״ק (נ״א תכק): תאומים רוח, בתולה עפר, ושמושן כוכב;",
- "חֵית־כָּף־קוֹף נֻסָּח-אַחֵר תָּו־כָּף־קוֹף תְּאוֹמִים רוּחַ בְּתוּלָה עָפָר וְשִׁמּוּשָׁן כּוֹכָב",
- "Chet-Kaf-Kof (nusach-acher Tav-Kaf-Kof): Te'omim ruach, Betulah afar, ve-shimmushan Kokhav;",
- "Ch-K-Q (another version: T-K-Q): Gemini air, Virgo earth, and their service Mercury;",
- "Key letters chet-kaf-qof (another version: tav-kaf-qof): Gemini, of air, and Virgo, of earth, ruled by Mercury.",
+("חכ״ק (נ״א תבק): תאומים רוח, בתולה עפר, ושמושן כוכב;",
+ "חֵית־כָּף־קוֹף נֻסָּח-אַחֵר תָּ״ו־בֵּי״ת־קוֹ״ף תְּאוֹמִים רוּחַ בְּתוּלָה עָפָר וְשִׁמּוּשָׁן כּוֹכָב",
+ "Chet-Kaf-Kof (nusach-acher Tav-Bet-Kof): Te'omim ruach, Betulah afar, ve-shimmushan Kokhav;",
+ "Ch-K-Q (another version: T-B-Q): Gemini air, Virgo earth, and their service Mercury;",
+ "Key letters chet-kaf-qof (another version: tav-bet-qof): Gemini, of air, and Virgo, of earth, ruled by Mercury.",
  "The key should be made of the initials of Gemini, Virgo and Mercury (ת, ב, כ); neither the printed form nor the variant quite matches, and we cannot read it with confidence. כוכב alone is Mercury.",
  {}),
 # 2
@@ -26,11 +26,11 @@ U = [
  "ס״ל stands for ס[רטן] ל[בנה], Cancer and the Moon.",
  {}),
 # 4
-("אם יהיה הו תקופת או מולד, כולן לחיים, והשר גברי״אל.",
+("אם יהיה בו תקופת או מולד, כולן לחיים, והשר גברי״אל.",
  "אִם יִהְיֶה בּוֹ תְּקוּפַת אוֹ מוֹלָד כֻּלָּן לְחַיִּים וְהַשַּׂר גַּבְרִיאֵל",
  "Im yihyeh bo tekufat o molad, kullan le-chayyim, ve-ha-sar Gavri'el.",
  "If there is in it a season or a birth, all of them are for life, and the prince is Gabriel.",
  "If a season or a birth falls in it, all of them bode life; and its prince is Gabriel.",
- "The print has הו; we read בו, 'in it'.",
+ "",
  {"nmw": ["גברי״אל"]}),
 ]

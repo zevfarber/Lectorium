@@ -1,5 +1,7 @@
 # raziel-311: scan p. 56 lines 17-23 (fol. 28b). Ten sefirot and twenty-two letters, the thirty-two paths; a warning to come to this way only with firm tradition, and the promise of Psalm 91:14-16. Ends the section with Psalm 89:53.
-EMEND = []
+EMEND = [
+    (3, "בישועתו", "בישועתי"),
+]
 U = [
 # 1
 ("וזה הכלי קרא סוד עשר ספירות ועשרים ושתים אותיות נוראות, הם סוד שני לל״ב נתיבות נוראות ונעלמות בחכמה, ובקוצו של יו״ד הם קץ ימים עליוני׳ ונעלמי׳, הנקרא הללויה.",
@@ -23,7 +25,7 @@ U = [
  "ve-alav ne'emar: ki vi chashak va-afalletehu, asaggevehu ki yada shemi; yikra'eni ve-e'enehu, immo anokhi ve-tsara, achalletsehu va-akhabbedehu; orekh yamim asbi'ehu, ve-ar'ehu bi-shu'ati.",
  "and about him it is said: For in me he desired, and I will rescue him; I will set him high, for he knew my name; he will call me and I will answer him, with him am I in trouble, I will free him and honour him; with length of days I will satisfy him, and I will show him my salvation.",
  "Of him it is said: 'Because he has set his desire on me, I will rescue him; I will set him on high, for he knows my name. He will call on me and I will answer him; I am with him in trouble, I will free him and honour him. With long life I will satisfy him, and show him my salvation' (Psalm 91:14-16).",
- "",
+ "The print has בישועתו for בישועתי.",
  {}),
 # 4
 ("ברוך ה׳ לעולם אמן ואמן:",

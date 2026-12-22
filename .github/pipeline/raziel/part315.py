@@ -2,7 +2,7 @@
 EMEND = []
 U = [
 # 1
-("ויהיה הסוד הזה אשר נאמר תמיד עולם סלה, באמרו: איזה בית אשר תבנו לי ואיזה מקום מנוחתי, ואת כל אלה ידי עשתה; כי בי״ה ה׳ צור עולמים;",
+("ויהיה הסוד הזה אשר נאמר תמיד עולם סלה, באמרו: איזה בית אשר תבנו לי ואיזה מקום מנוחותי, ואת כל אלה ידי עשתה; כי בי״ה ה׳ צור עולמים;",
  "וְיִהְיֶה הַסּוֹד הַזֶּה אֲשֶׁר נֶאֱמַר תָּמִיד עוֹלָם סֶלָה בְּאָמְרוֹ אֵי-זֶה בַיִת אֲשֶׁר תִּבְנוּ לִי וְאֵי-זֶה מָקוֹם מְנוּחָתִי וְאֶת כָּל אֵלֶּה יָדִי עָשָׂתָה כִּי בְּיָהּ אֲדֹנָי צוּר עוֹלָמִים",
  "ve-yihye ha-sod ha-ze asher ne'emar tamid olam sela, be-omro: ei-ze vayit asher tivnu li ve-ei-ze makom menuchati, ve-et kol elle yadi asata; ki be-Yah Adonay tsur olamim;",
  "and this secret which was said will be always, for ever, selah, in his saying: which is the house that you will build for me, and which is the place of my rest, and all these my hand made; for in Yah the LORD is a rock of ages;",

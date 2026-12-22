@@ -10,15 +10,15 @@ EMEND = []
 
 U = [
 # 1
-("שבת״י וכוכב חמ״ה שולטין במזלות רוח, שבת״י ביום וכוכ״ב בלילה, ומארי״ת שולטין במזלות מים בלילה.",
+("שבת״י וכוכב חמ״ה שולטין במזלות רוח, שבת״י ביום וכוכ״ב בלילה, ומאדי״ם שולטין במזלות מים בלילה.",
  "שַׁבְּתַאי וְכוֹכַב חַמָּה שׁוֹלְטִין בְּמַזָּלוֹת רוּחַ שַׁבְּתַאי בַּיּוֹם וְכוֹכָב בַּלַּיְלָה וּמַאְדִּים שׁוֹלְטִין בְּמַזָּלוֹת מַיִם בַּלַּיְלָה",
  "Shabbetai ve-Khokhav Chamma sholtin be-mazzalot ruach, Shabbetai ba-yom ve-Khokhav ba-layla; u-Ma'dim sholtin be-mazzalot mayim ba-layla.",
  "Saturn and Mercury rule in the signs of air, Saturn by day and Mercury by night; and Mars rules in the signs of water by night.",
  "Saturn and Mercury rule the air signs, Saturn by day and Mercury by night; and Mars rules the water signs by night.",
  "כוכב חמה is Mercury. ומארי״ת is read ומאדים, 'and Mars'. In the usual scheme Mars, not the Moon, is the night ruler of the water signs, so this line seems to correct the one before (part 131).",
- {"nmw": ["שבת״י", "וכוכב", "חמ״ה", "וכוכ״ב", "ומארי״ת"]}),
+ {"nmw": ["שבת״י", "וכוכב", "חמ״ה", "וכוכ״ב", "ומאדי״ם"]}),
 # 2
-("וזהו למשול ביום ובלילה, וז׳ מלאכי׳ ממונים עליהם, לכך ז׳ תגי״ן על שי״ן של ולמשול ביום ובלילה,",
+("זהו למשול ביום ובלילה, וז׳ מלאכי׳ ממונים עליהם, לכך ז׳ תגי״ן על שי״ן של ולמשול ביום ובלילה,",
  "וְזֶהוּ לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וְשִׁבְעָה מַלְאָכִים מְמֻנִּים עֲלֵיהֶם לְכָךְ שִׁבְעָה תָּגִין עַל שִׁין שֶׁל וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה",
  "Ve-zehu limshol ba-yom u-va-layla, ve-shiv'a mal'akhim memunnim aleihem; le-khakh shiv'a tagin al shin shel ve-limshol ba-yom u-va-layla,",
  "And this is 'to rule by day and by night'; and seven angels are appointed over them; therefore (there are) seven crownlets on the shin of 'and to rule by day and by night',",
@@ -34,13 +34,13 @@ U = [
  "The first letter of וגבורה is worn and looks like yod.",
  {}),
 # 4
-("מארי״ם ולבנה אוהבת זה לזה, חמה וצדק שונאים זה לזה.",
+("מאדים ולבנה אוהבת זה לזה, חמה וצדק שונאים זה לזה.",
  "מַאְדִּים וּלְבָנָה אוֹהֶבֶת זֶה לָזֶה חַמָּה וְצֶדֶק שׂוֹנְאִים זֶה לָזֶה",
  "Ma'dim u-Levana ohevet ze la-ze; Chamma ve-Tsedek son'im ze la-ze.",
  "Mars and the Moon love one another; the Sun and Jupiter hate one another.",
  "Mars and the Moon love each other; the Sun and Jupiter hate each other.",
  "אוהבת, 'loves', is singular and feminine in the print.",
- {"p": True, "nmw": ["מארי״ם", "ולבנה", "חמה", "וצדק"]}),
+ {"p": True, "nmw": ["מאדים", "ולבנה", "חמה", "וצדק"]}),
 # 5
 ("שבתי ומארים כאחד: במקום יפה כאחד טובים, במקום רע רעים, שהם לטובה ולרעה:",
  "שַׁבְּתַאי וּמַאְדִּים כְּאֶחָד בְּמָקוֹם יָפֶה כְּאֶחָד טוֹבִים בְּמָקוֹם רַע רָעִים שֶׁהֵם לְטוֹבָה וּלְרָעָה",

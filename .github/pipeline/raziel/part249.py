@@ -1,10 +1,12 @@
 # raziel-249: scan p. 48 lines 24-29 (fol. 24b). The upper waters: God raised them to protect the creatures from the great fire above the upper heavens; the waters cool the world from the fire and the fire warms it from their cold; they hang in the air five hundred years' journey from the firmament; God will purify his people with them (Ezek 36:25); and the heat of the dome makes them sweat out rain, like a vessel in a bathhouse.
-EMEND = []
+EMEND = [
+    (3, "דם תלויים", "הם תלויים"),
+]
 U = [
 # 1
-("עד שהעלה הקב״ה המים העליונים לתקן את הבריות אשר בארץ, שלא היו יכולין לחיות אפילו רגע מועט מפני כח האש הגדולה שעל השמים העליונים.",
- "עַד שֶׁהֶעֱלָה הַקָּדוֹשׁ-בָּרוּךְ-הוּא הַמַּיִם הָעֶלְיוֹנִים לְתַקֵּן אֶת הַבְּרִיּוֹת אֲשֶׁר בָּאָרֶץ שֶׁלֹּא הָיוּ יְכוֹלִין לִחְיוֹת אֲפִילּוּ רֶגַע מוּעָט מִפְּנֵי כֹּחַ הָאֵשׁ הַגְּדֹלָה שֶׁעַל הַשָּׁמַיִם הָעֶלְיוֹנִים",
- "Ad she-he'ela ha-Kadosh-barukh-hu ha-mayim ha-elyonim le-takken et ha-beriyyot asher ba-arets, she-lo hayu yekholin lichyot afilu rega mu'at mi-penei koach ha-esh ha-gedola she-al ha-shamayim ha-elyonim.",
+("עד שהעלה הקב״ה המים העליונים לתקן את הבריות אשר בארץ, שלא היו יכולין לחיות אפילו רגע מזער מפני כח האש הגדולה שעל השמים העליונים.",
+ "עַד שֶׁהֶעֱלָה הַקָּדוֹשׁ-בָּרוּךְ-הוּא הַמַּיִם הָעֶלְיוֹנִים לְתַקֵּן אֶת הַבְּרִיּוֹת אֲשֶׁר בָּאָרֶץ שֶׁלֹּא הָיוּ יְכוֹלִין לִחְיוֹת אֲפִילּוּ רֶגַע מִזְעָר מִפְּנֵי כֹּחַ הָאֵשׁ הַגְּדֹלָה שֶׁעַל הַשָּׁמַיִם הָעֶלְיוֹנִים",
+ "Ad she-he'ela ha-Kadosh-barukh-hu ha-mayim ha-elyonim le-takken et ha-beriyyot asher ba-arets, she-lo hayu yekholin lichyot afilu rega miz'ar mi-penei koach ha-esh ha-gedola she-al ha-shamayim ha-elyonim.",
  "Until the Holy One, blessed be He, raised the upper waters to set right the creatures that are on the earth, who could not live even a short moment because of the strength of the great fire that is above the upper heavens.",
  "So the Holy One, blessed be He, raised up the upper waters to protect the creatures of the earth, who could not have lived even a moment under the force of the great fire above the upper heavens.",
  "",
@@ -23,7 +25,7 @@ U = [
  "Ha-mayim ha-elyonim mekarer et ha-olam me-esh mi-lemaala, ve-esh she-le-maala mechammem et ha-olam mi-kor mayim ha-elyonim; ve-ha-mayim hem teluyim ba-avir, u-rechokim min ha-raki'a mahalakh chamesh-me'ot shana.",
  "The upper waters cool the world from the fire from above, and the fire that is above warms the world from the cold of the upper waters; and the waters are hanging in the air, and far from the firmament a journey of five hundred years.",
  "The upper waters cool the world against the fire above, and the fire above warms the world against the cold of the upper waters. The waters hang in the air, five hundred years' journey from the firmament.",
- "ת״ק = 500.",
+ "ת״ק = 500. The print has דם for הם.",
  {}),
 # 4
 ("ומאותם יטהר את עמו, שכתיב אמר וזרקתי עליכם מים טהורי׳.",

@@ -26,12 +26,12 @@ U = [
  "Galgaliel ('wheel of God') is named in the Hekhalot literature as the angel of the sun. The 365,000 parasangs answer the 365 days. The print seems to have גלגל חלה the second time; we read חמה.",
  {"nmw": ["וגלגלי״אל"]}),
 # 4
-("ומאיר השמש במקום הטינופות ואין מזיק לו; והוא טובלות מאור של מעלה, ואין עין יכולה לראות, ברכתיב: לא יראני האדם וחי.",
+("ומאיר השמש במקום הטינופות ואין מזיק לו; והוא טובלות מאור של מעלה, ואין עין יכולה לראות, כדכתיב: לא יראני האדם וחי.",
  "וּמֵאִיר הַשֶּׁמֶשׁ בִּמְקוֹם הַטִּנּוּפוֹת וְאֵין מַזִּיק לוֹ וְהוּא טוֹבֵל מֵאוֹר שֶׁל מַעְלָה וְאֵין עַיִן יְכוֹלָה לִרְאוֹת כִּדְכְתִיב לֹא יִרְאַנִי הָאָדָם וָחָי",
  "U-me'ir ha-shemesh bi-mkom ha-tinnufot ve-ein mazzik lo; ve-hu tovel me-or shel ma'la, ve-ein ayin yekhola lir'ot, ki-dkhetiv: lo yir'ani ha-adam va-chai.",
  "And the sun shines on the place of filth and it does not harm it; and it bathes in the light from above, and no eye can see it, as it is written: no man shall see Me and live.",
  "The sun shines even on filthy places and takes no harm. It bathes in the light from on high, which no eye can look at, as Scripture says: no one can see Me and live.",
- "Exodus 33:20. The print has טובלות, which does not fit; we read טובל, 'bathes', and cannot read it with confidence. The print has ברכתיב for כדכתיב, 'as it is written' (ב for כ, ר for ד).",
+ "Exodus 33:20. The print has טובלות, which does not fit; we read טובל, 'bathes', and cannot read it with confidence.",
  {}),
 # 5
 ("כך עומדת הלבנה, לפי שהכסא עגול מאחוריו כזה כ׳, ועשוי כמו חצי לבנה סביבות השכינה; ענן ומים, וכן ענן וערפל סביב.",

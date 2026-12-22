@@ -37,7 +37,7 @@ U = [("סדור הלוך המזלות המשמשים בתחלה",
       "The order of the course of the planets that serve first",
       "The order in which the planets take their turns, hour by hour",
       "A heading. 'Mazzalot' here means the seven planets. Each hour of the day and of the night is served by one planet in turn, and the planet of the first hour gives its name to that day or night.",
-      {"p": True, "fig": [{"f": "table.png", "w": 1000, "h": 120, "cap": "The table of planetary hours on fol. 21b (Amsterdam 1701), shown as printed"}]})]
+      {"p": True, "fig": [{"f": "table.png", "w": 1200, "h": 179, "cap": "The table of planetary hours on fol. 21b (Amsterdam 1701), shown as printed"}]})]
 for k, t in enumerate(ROWS):
     v, tr, en = row(t)
     U.append((t, " ".join(v), " ".join(tr), en, None, NOTES.get(k, ""), {}))

@@ -9,7 +9,10 @@
 # These things are not to be explained except to a high priest who knows the Urim and Thummim; anyone else who comes
 # near is burned by fire from heaven. It closes with Deuteronomy 29:27-28 and Psalm 112:1. Many readings are doubtful
 # and much is not understood; the notes say so.
-EMEND = [(1, "האנתיות", "האותיות")]
+EMEND = [
+    (1, "האנתיות", "האותיות"),
+    (3, "וכשנגדר", "וכשנגרר"),
+]
 U = [
 # 1
 ("וגם תקון האותיות הוא כך: האל״ף והמ״ם והתי״ו, שהם בדרך אחד, והשם עליהם,",
@@ -33,7 +36,7 @@ U = [
  "U-khe-she-nigrar ha-Shem immahem, chotem im le-rachamim im le-din,",
  "And when the Name is drawn with them, [it] seals, whether for mercy or for judgment,",
  "When the Name is drawn along with them, it seals, whether for mercy or for judgment;",
- "וכשנגרר, 'when it is drawn along', is read as printed; the fourth letter could also be ד (וכשנגדר), which gives no better sense. The sentence seems to say that the letters joined with the Name make a seal, but it is not clear.",
+ "The sentence seems to say that the letters joined with the Name make a seal, but it is not clear. The print has וכשנגדר for וכשנגרר.",
  {}),
 # 4
 ("וכשתחברם נקראים אמת, והוא שארז״ל: כי אמת חותמו של הקב״ה,",
@@ -60,12 +63,12 @@ U = [
  "Obscure. 'Its letters' are the letters of אמת. בכפא is printed so, and not understood; בכסא, 'in the throne', would suit the book's language (the letters engraved in the Throne, part 331), but the print has פ, not ס, and the voicing is a guess. מדת, 'measure', is printed with a letter like ר. The clause שאינם כך למטה, 'which are not so below', is translated word for word. Compare the Talmud on the letters of truth, which stand on broad bases, and those of falsehood, which stand on one foot (Shabbat 104a).",
  {}),
 # 7
-("כי הא׳ יש לו ג׳ אותיות; הכ׳ ב׳ ג׳ כר׳ שוכבת על דרך א׳,",
- "כִּי הָאָלֶף יֵשׁ לוֹ שָׁלֹשׁ אוֹתִיּוֹת הַכָּף בֵּית גִּימֶל כָּף־רֵישׁ שׁוֹכֶבֶת עַל דֶּרֶךְ אֶחָד",
- "ki ha-alef yesh lo shalosh otiyyot; ha-kaf bet gimel kaf-resh shokhevet al derekh echad,",
- "for the alef has three letters; the kaf, bet, gimel, kaf-resh (?) lies along one way,",
- "for alef has three letters; kaf, bet, gimel, kaf-resh (?) lie along one line,",
- "Obscure. The letter alef is commonly analysed as made of three letters (a slanting vav between two yods), which may be the point; its name אלף also has three letters. ג׳ is printed like נ׳ ('fifty') and read 'three' by sense. הכ׳ ב׳ ג׳ כר׳ is printed so (the first letter may be ב): it looks like a list of letters, voiced by their names; כר׳ may stand for כו׳, 'and so on'. The singular שוכבת, 'lies', may mean that each of these letters lies on a flat base; this is a guess.",
+("כי הא׳ יש לו ג׳ אותיות; הב׳ ב׳ ג׳ בד׳ שוכבת על דרך א׳,",
+ "כִּי הָאָלֶף יֵשׁ לוֹ שָׁלֹשׁ אוֹתִיּוֹת הַבֵּי״ת בֵּית גִּימֶל בְּדָלֶ״ת שׁוֹכֶבֶת עַל דֶּרֶךְ אֶחָד",
+ "ki ha-alef yesh lo shalosh otiyyot; ha-bet bet gimel be-dalet shokhevet al derekh echad,",
+ "for the alef has three letters; the bet, bet, gimel, in dalet (?) lies along one way,",
+ "for alef has three letters; the bet, bet, gimel, in dalet (?) lie along one line,",
+ "Obscure. The letter alef is commonly analysed as made of three letters (a slanting vav between two yods), which may be the point; its name אלף also has three letters. ג׳ is printed like נ׳ ('fifty') and read 'three' by sense. הב׳ ב׳ ג׳ בד׳ looks like a list of letters, and it is voiced by their names. The singular שוכבת, 'lies', may mean that each of these letters lies on a flat base; this is a guess.",
  {}),
 # 8
 ("ואין לה חבור, כי הוא אות קדוש השם ד״י.",
@@ -92,12 +95,12 @@ U = [
  "From here single letters are named, each with a word on its nature, and much of it is not understood. ו׳ may be the letter vav, whose name means 'hook' (the hooks of the pillars of the tabernacle, ווי העמדים, Exodus 27:10), or the number six. ח׳ ח׳ is printed so and is not understood; the order of the letters (ו, then ט) would lead one to expect ז׳ before ח׳, but the print has ח׳ twice. The voice reads the letter names.",
  {}),
 # 11
-("ט׳ כך חבורו והגרה ציורו, כי אחרון לחשבון,",
- "טֵית כָּךְ חִבּוּרוֹ וְהַגְּרָה צִיּוּרוֹ כִּי אַחֲרוֹן לַחֶשְׁבּוֹן",
- "Tet: kakh chibburo ve-ha-gera tsiyyuro, ki acharon la-cheshbon,",
- "Tet: so [is] its joining, and ... (?) its form, for [it is] last for the count,",
- "Tet: such is its joining, and its form ... (?), for it is the last in the count;",
- "ט is 9, the last of the units, which may be what 'last in the count' means. והגרה is printed so (the second letter may be ת) and is not understood; the voicing is a guess. והנה, 'and behold', would give 'and behold its form', but has one letter fewer.",
+("ט׳ כך חבורו והנה ציורו, כי אחרון לחשבון,",
+ "טֵית כָּךְ חִבּוּרוֹ וְהִנֵּה צִיּוּרוֹ כִּי אַחֲרוֹן לַחֶשְׁבּוֹן",
+ "Tet: kakh chibburo ve-hinne tsiyyuro, ki acharon la-cheshbon,",
+ "Tet: so [is] its joining, and behold its form, for [it is] last for the count,",
+ "Tet: such is its joining, and here is its form, for it is the last in the count;",
+ "ט is 9, the last of the units, which may be what 'last in the count' means.",
  {}),
 # 12
 ("וממנו נברא התהום הרשע, כי ממנו יצא החשך לעולם, ושם נידונ״ין רשעי אומות העולם.",
@@ -124,12 +127,12 @@ U = [
  "A list that is not understood. כ״ו, 26, is the numerical value of the four-letter name (10+5+6+5). י״ב is 12. ר״ו is 206. What these numbers stand for is not known. נג after ע׳ is printed without a mark and voiced by letter names; it could be the number 53. Both קודש and קדש, 'holiness', are printed. ש׳ אבות, 'shin, the Fathers', may refer to the three heads of the letter shin as the three Patriarchs; this is a guess. Of the letters before ל, ב, ג, כ (unit 7), ד (unit 8), ו, ח, ט (units 10-11) and י (unit 13) were named above; ה, ז and מ are not given a word of their own here (mem appears in unit 1 only as part of אמת).",
  {}),
 # 15
-("כי כל דבר מכוון כנגד מעלה,",
+("כי כל דבר מכוין כנגד מעלה,",
  "כִּי כָּל דָּבָר מְכֻוָּן כְּנֶגֶד מַעְלָה",
  "ki kol davar mekhuvvan ke-neged ma'la,",
  "for every thing [is] aligned facing above,",
  "for everything is set to correspond to what is above,",
- "מכוון כנגד, 'set facing, corresponding to': each thing below has its counterpart above.",
+ "",
  {}),
 # 16
 ("וארבע אבות המרכבה לד׳ רוחות העולם, כי הם עמודים שעומד עליהם העולם בצדקתו.",
@@ -164,20 +167,20 @@ U = [
  "Why the heikhal of Metatron is called Jacob's is not explained. Rabbinic tradition has Jacob's likeness engraved on high (Genesis Rabbah 68:12; Hullin 91b), on the Throne of Glory (Targum Pseudo-Jonathan to Genesis 28:12).",
  {"nmw": ["מטטר״ון"]}),
 # 20
-("הוא מטטר״ון הוא שכל הפועל, והוא כח שד״י, והכל כח אחד, תקרא מטטר״ון,",
- "הוּא מֵטַטְרוֹן הוּא שֵׂכֶל הַפּוֹעֵל וְהוּא כֹּחַ שַׁדַּי וְהַכֹּל כֹּחַ אֶחָד תִּקָּרֵא מֵטַטְרוֹן",
- "Hu Metatron, hu sekhel ha-po'el, ve-hu koach Shaddai, ve-ha-kol koach echad, tikkare Metatron,",
- "He [is] Metatron; he [is the] active intellect, and he [is the] power of Shaddai, and all [is] one power; [it] is called Metatron,",
+("הוא מטטר״ון הוא שכל הפועל, והוא כח שד״י, והכל כח אחד, ונקרא מטטר״ון,",
+ "הוּא מֵטַטְרוֹן הוּא שֵׂכֶל הַפּוֹעֵל וְהוּא כֹּחַ שַׁדַּי וְהַכֹּל כֹּחַ אֶחָד וְנִקְרָא מֵטַטְרוֹן",
+ "Hu Metatron, hu sekhel ha-po'el, ve-hu koach Shaddai, ve-ha-kol koach echad, ve-nikra Metatron,",
+ "He [is] Metatron; he [is the] active intellect, and he [is the] power of Shaddai, and all [is] one power; and [it] is called Metatron,",
  "He is Metatron; he is the active intellect and the power of Shaddai. It is all one power, and it is called Metatron,",
- "The 'active intellect', שכל הפועל, is in medieval philosophy the lowest of the separate intellects, through which knowledge comes to man; here it is said to be Metatron. Rashi (to Exodus 23:21, 'my name is in him') says that Metatron's name is like his Master's, since מטטרון and שדי have the same numerical value, 314; the book does not say this here. אחד is printed with letters like ה and ר and read by sense. תקרא is printed so (compare part 328, where it is read 'you shall call'); here it is voiced תִּקָּרֵא, 'it is called', though תִּקְרָא, 'you shall call [it]', is possible.",
+ "The 'active intellect', שכל הפועל, is in medieval philosophy the lowest of the separate intellects, through which knowledge comes to man; here it is said to be Metatron. Rashi (to Exodus 23:21, 'my name is in him') says that Metatron's name is like his Master's, since מטטרון and שדי have the same numerical value, 314; the book does not say this here. אחד is printed with letters like ה and ר and read by sense.",
  {"nmw": ["מטטר״ון", "שד״י"]}),
 # 21
-("כי מלמטה בא, כי הוא זך ונקי ונפרד מן החומר, ובא לשם אשר היא מקומו, אל מקום מחצבה.",
- "כִּי מִלְּמַטָּה בָּא כִּי הוּא זַךְ וְנָקִי וְנִפְרָד מִן הַחֹמֶר וּבָא לְשָׁם אֲשֶׁר הִיא מְקוֹמוֹ אֶל מְקוֹם מַחְצָבָהּ",
- "ki mi-lematta ba, ki hu zakh ve-naki ve-nifrad min ha-chomer, u-va le-sham asher hi mekomo, el mekom machtsavah.",
+("כי מלמטה בא, כי הוא זך ונקי ונפרד מן החומר, ובא לשם אשר הוא מקומו, אל מקום מחצבה.",
+ "כִּי מִלְּמַטָּה בָּא כִּי הוּא זַךְ וְנָקִי וְנִפְרָד מִן הַחֹמֶר וּבָא לְשָׁם אֲשֶׁר הוּא מְקוֹמוֹ אֶל מְקוֹם מַחְצָבָהּ",
+ "ki mi-lematta ba, ki hu zakh ve-naki ve-nifrad min ha-chomer, u-va le-sham asher hu mekomo, el mekom machtsavah.",
  "for from below [he] came, for he [is] pure and clean and separated from matter, and came to there, which is his place, to [the] place of her quarry.",
  "for he came from below: he is pure and clean and parted from matter, and he came there, to his own place, the place from which it was hewn.",
- "'He came from below' agrees with the tradition that Metatron was once Enoch, the man whom God 'took' (Genesis 5:24); Targum Pseudo-Jonathan there calls him Metatron, the great scribe. מקום מחצבה, 'the place of its quarry', is the source from which a soul is hewn (compare Isaiah 51:1, 'the rock from which you were hewn'). היא and מחצבה are feminine, as if the soul (next unit) were meant.",
+ "'He came from below' agrees with the tradition that Metatron was once Enoch, the man whom God 'took' (Genesis 5:24); Targum Pseudo-Jonathan there calls him Metatron, the great scribe. מקום מחצבה, 'the place of its quarry', is the source from which a soul is hewn (compare Isaiah 51:1, 'the rock from which you were hewn').",
  {}),
 # 22
 ("היא הנשמה הטהורה, והוא עולם ג״ע של מעלה, הזך והישר, והכל כח אל עליון.",
@@ -196,13 +199,13 @@ U = [
  "לאין חקר, 'past searching', as in עשה גדלות ואין חקר, 'who does great things past searching' (Job 5:9), and ולגדלתו אין חקר (Psalm 145:3).",
  {}),
 # 24
-("וראה כי הכל הוא א׳: הי״ד ו״ו הוא ראש כל הכחות העליונות.",
- "וּרְאֵה כִּי הַכֹּל הוּא אֶחָד הֵא־יוֹד־דָּלֶת וָו־וָו הוּא רֹאשׁ כָּל הַכֹּחוֹת הָעֶלְיוֹנוֹת",
- "U-re'e ki ha-kol hu echad: he-yod-dalet vav-vav hu rosh kol ha-kochot ha-elyonot.",
- "And see that all is one: H-Y-D V-V (?) is [the] head of all the upper powers.",
- "See that all is one: H Y D, V V (?), is the head of all the powers above.",
- "Not understood. הי״ד ו״ו is printed so; the middle letter of הי״ד is broken and may not be י. Perhaps the spelled-out letters of the four-letter name (יו״ד ה״א וי״ו ה״א) are meant, but that is a guess. The letter-strings are voiced by letter names and marked as names.",
- {"nmw": ["הי״ד", "ו״ו"]}),
+("וראה כי הכל הוא א׳: היוד ו״ו הוא ראש כל הכחות העליונות.",
+ "וּרְאֵה כִּי הַכֹּל הוּא אֶחָד הַיּוֹד וָו־וָו הוּא רֹאשׁ כָּל הַכֹּחוֹת הָעֶלְיוֹנוֹת",
+ "U-re'e ki ha-kol hu echad: ha-yod vav-vav hu rosh kol ha-kochot ha-elyonot.",
+ "And see that all is one: the yod [and] vav is [the] head of all the upper powers.",
+ "See that all is one: the yod and vav is the head of all the powers above.",
+ "Not understood. The letter-strings are voiced by letter names and marked as names.",
+ {"nmw": ["היוד", "ו״ו"]}),
 # 25
 ("נתחבר צורות הא׳ מהם בזמן שעלה משה לקבל תורה,",
  "נִתְחַבֵּר צוּרוֹת הָאֶחָד מֵהֶם בִּזְמַן שֶׁעָלָה מֹשֶׁה לְקַבֵּל תּוֹרָה",
@@ -212,12 +215,12 @@ U = [
  "נתחבר is singular with the plural צורות. הא׳ מהם is read 'the one of them', that is, each of them; it could also be 'the alef of them'. בזמן is printed with letters like בוכן and read by sense. The print has a point after תורה.",
  {}),
 # 26
-("וידעו כי משה היה רוצה ליורדם מכ׳ זלת׳ ומקדוש׳,",
- "וְיָדְעוּ כִּי מֹשֶׁה הָיָה רוֹצֶה לְהוֹרִידָם מִכָּל זוּלָתָם וּמִקְּדֻשָּׁתָם",
- "ve-yade'u ki Moshe haya rotse le-horidam mi-kol zulatam u-mi-kedushatam,",
- "and they knew that Moses wanted to bring them down from all (?) besides (?) and from their holiness,",
- "and they knew that Moses wished to bring them down from ... (?) and from their holiness,",
- "Obscure. ליורדם is read 'to bring them down' (להורידם). מכ׳ זלת׳ is printed so, with abbreviation strokes (the first is faint), and is not understood; the voicing מכל זולתם, 'from all besides them', is a guess. ומקדוש׳ is read ומקדושתם, 'and from their holiness'. וידעו is printed with a letter like ר and read by sense. Behind this and the next units is the rabbinic story of Moses' ascent, when the ministering angels protested that the Torah should not be given to a man (Shabbat 88b-89a).",
+("וידעו כי משה היה רוצה ליורדם ממעלת ממעלת׳ ומקדוש׳,",
+ "וְיָדְעוּ כִּי מֹשֶׁה הָיָה רוֹצֶה לְהוֹרִידָם מִמַּעֲלַת מִמַּעֲלָתָם וּמִקְּדֻשָּׁתָם",
+ "ve-yade'u ki Moshe haya rotse le-horidam mi-ma'alat mi-ma'alatam u-mi-kedushatam,",
+ "and they knew that Moses wanted to bring them down from the height, from their height, and from their holiness,",
+ "and they knew that Moses wished to bring them down from their height and their holiness,",
+ "Obscure. ליורדם is read 'to bring them down' (להורידם). ומקדוש׳ is read ומקדושתם, 'and from their holiness'. וידעו is printed with a letter like ר and read by sense. Behind this and the next units is the rabbinic story of Moses' ascent, when the ministering angels protested that the Torah should not be given to a man (Shabbat 88b-89a).",
  {}),
 # 27
 ("ונתחרטו הרבו, ורצו לשורפו.",
@@ -228,12 +231,12 @@ U = [
  "ונתחרטו, 'regretted', and הרבו, read as רבו, 'myriad' (Jonah 4:11), are printed so; הרבו may also stand for הרבה, 'much' ('they regretted greatly'); the sense of the clause is uncertain. In the Talmud Moses fears that the angels will burn him with the breath of their mouths (שמא ישרפוני בהבל שבפיהם, Shabbat 88b). The print has a colon-like mark after לשורפו.",
  {}),
 # 28
-("אבל צוה השם עליהם שירת לעולם החומר, ורמז להם בעבדי משה,",
- "אֲבָל צִוָּה הַשֵּׁם עֲלֵיהֶם שִׁירַת לְעוֹלַם הַחֹמֶר וְרָמַז לָהֶם בְּעַבְדִּי מֹשֶׁה",
- "aval tsivva ha-Shem aleihem shirat le-olam ha-chomer, ve-ramaz lahem be-avdi Moshe,",
- "but the Name commanded upon them [a] song (?) to the world of matter, and hinted to them in 'my servant Moses',",
- "But the Name laid on them a song (?) for the world of matter, and pointed them to 'my servant Moses',",
- "שירת, 'song of', is printed so and does not fit well; שירד, 'that he should go down' (ת for ד), or שירדו, 'that they go down', would suit the sense, but the print has ת. עבדי משה, 'my servant Moses', is Numbers 12:7, לא כן עבדי משה בכל ביתי נאמן הוא, 'not so my servant Moses: he is trusted in all my house'.",
+("אבל צוה השם עליהם שירדו לעולם החומר, ורמז להם בעבדי משה,",
+ "אֲבָל צִוָּה הַשֵּׁם עֲלֵיהֶם שֶׁיֵּרְדוּ לְעוֹלַם הַחֹמֶר וְרָמַז לָהֶם בְּעַבְדִּי מֹשֶׁה",
+ "aval tsivva ha-Shem aleihem she-yerdu le-olam ha-chomer, ve-ramaz lahem be-avdi Moshe,",
+ "but the Name commanded upon them that they go down to the world of matter, and hinted to them in 'my servant Moses',",
+ "But the Name commanded them to go down to the world of matter, and pointed them to 'my servant Moses',",
+ "עבדי משה, 'my servant Moses', is Numbers 12:7, לא כן עבדי משה בכל ביתי נאמן הוא, 'not so my servant Moses: he is trusted in all my house'.",
  {}),
 # 29
 ("כי נפשות הצדיקים גם הם נלקחים מן העליונים ומן הקדוש להיותם בתוך גוף האדם, ועל זה יש להם מעלה משאר כחות מעלה,",
@@ -308,12 +311,12 @@ U = [
  "א׳ and אחד, 'one', stand side by side, the first abbreviated.",
  {}),
 # 38
-("וכל אלו כחות עליונות, דברים נוראים, סודות כתומות וחתומות, מסגר על מסגר, חזקות ועצמות, יקרות כפורים, עמוקים מאד,",
- "וְכָל אֵלּוּ כֹּחוֹת עֶלְיוֹנוֹת דְּבָרִים נוֹרָאִים סוֹדוֹת כְּתוּמוֹת וַחֲתוּמוֹת מַסְגֵּר עַל מַסְגֵּר חֲזָקוֹת וַעֲצוּמוֹת יְקָרוֹת כִּפּוּרִים עֲמֻקִּים מְאֹד",
- "Ve-khol ellu kochot elyonot, devarim nora'im, sodot ketumot va-chatumot, masger al masger, chazakot va-atsumot, yekarot kippurim, amukkim me'od,",
- "And all these [are] upper powers, awesome things, secrets closed (?) and sealed, lock upon lock, strong and mighty, precious, atonements (?), very deep,",
- "All these are powers on high, awesome matters, secrets closed and sealed, lock upon lock, strong and mighty, precious ... (?), very deep,",
- "כחות is printed with a damaged final letter and read by sense. כתומות is printed so; it is translated as if סתומות, 'closed', as in סתמים וחתמים הדברים, 'the words are closed and sealed' (Daniel 12:9). כפורים, 'atonements', does not fit and is not understood (perhaps for כפנינים, 'like pearls', after Proverbs 3:15; a guess). מסגר, 'lock' or 'prison' (Isaiah 42:7). כפורי זהב, 'bowls of gold', are in Ezra 1:10 and 8:27; 'precious [as] bowls' is possible but also a guess.",
+("וכל אלו כחות עליונות, דברים נוראים, סודות סתומות וחתומות, מסגר על מסגר, חזקות ועצמות, יקרות ספורים, עמוקים מאד,",
+ "וְכָל אֵלּוּ כֹּחוֹת עֶלְיוֹנוֹת דְּבָרִים נוֹרָאִים סוֹדוֹת סְתוּמוֹת וַחֲתוּמוֹת מַסְגֵּר עַל מַסְגֵּר חֲזָקוֹת וַעֲצוּמוֹת יְקָרוֹת סִפּוּרִים עֲמֻקִּים מְאֹד",
+ "Ve-khol ellu kochot elyonot, devarim nora'im, sodot setumot va-chatumot, masger al masger, chazakot va-atsumot, yekarot sippurim, amukkim me'od,",
+ "And all these [are] upper powers, awesome things, secrets closed and sealed, lock upon lock, strong and mighty, precious, accounts (?), very deep,",
+ "All these are powers on high, awesome matters, secrets closed and sealed, lock upon lock, strong and mighty, precious accounts (?), very deep,",
+ "ספורים, 'accounts', could also be meant for ספירים, 'sapphires'.",
  {}),
 # 39
 ("ורחוקים לבאר אותם לרבים וגם ליחידים, כי אם לאיש כהן גדול ויודע אורים ותומים,",

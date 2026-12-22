@@ -268,3 +268,28 @@ _n("טיטפ״ח, פיללא״ל, כא״ל שם השם:",
  "Isaiah 26:19; the verse opens 'Your dead shall live' and ends וארץ רפאים תפיל, 'and the earth shall bring forth the shades'. The Bible has טלך; the print's טליך has an extra י. אורות can be 'lights' or, as in 2 Kings 4:39, 'herbs'; the old readers and the moderns divide over it. The Talmud proves the dew from another verse, Psalm 68:10. The next paragraph turns to the bow above Aravot.",
  {}),
 ]
+# readings corrected from the clearer Penn copy: (unit index, field, text)
+for _i, _f, _s in [
+    (25, 0, "אחיא״ל, אניא״ל, וחזקיא״ל, מדגפיא״ל, שתפיא״ל, ומתננ״אל,"),
+    (25, 1, "אֲחִיאֵל אֲנִיאֵל וְחִזְקִיאֵל מַדְגַּפִיאֵל שַׁתֲפִיאֵל וּמַתְנַנְאֵל"),
+    (25, 2, "Achiel, Aniel, ve-Chizkiel, Madgafiel, Shatafi'el, u-Matnanel,"),
+    (25, 3, "Achiel, Aniel, and Chizkiel, Madgafiel, Shatafiel, and Matnanel,"),
+    (25, 4, "Achiel, Aniel, Chizkiel, Madgafiel, Shatafiel and Matnanel;"),
+    (31, 0, "טרפיא״ל, בהליא״ל, דנצא״ל, הממא״ל, קלב״ם, אטרו״ן (נ״א אנורו״ן),"),
+    (31, 1, "טַרְפִּיאֵל בַּהֲלִיאֵל דַנַצַאֵל הֲמֵמָאֵל קַלְבָּם אַטְרוֹן נֻסָּח־אַחֵר אַנוּרוֹן"),
+    (31, 2, "Tarpiel, Bahaliel, Danatsa'el, Hamema'el, Kalbam, Atron (nussach acher: Anuron),"),
+    (31, 3, "Tarpiel, Bahaliel, Danatsael, Hamema'el, Kalbam, Atron (another version: Anuron),"),
+    (31, 4, "Tarpiel, Bahaliel, Danatsael, Hamema'el, Kalbam and Atron (another version: Anuron);"),
+    (31, 5, "Again nearly the list of the east of Makhon: Danatsael, Hamema'el and Atron stand where that has Baggega'el, Romema'el and Asron. נ״א, for נוסח אחר, 'another version', is the print's own note of a variant, in the print's own brackets."),
+    (34, 0, "אלוהק״נא, אסתק״נא, לובקי״ם, טומכ״ם, יהלא״ל,"),
+    (34, 1, "אַלוֹהַקְנָא אַסְתַּקְנָא לוּבְקִים טוֹמְכָם יַהֲלָאֵל"),
+    (34, 2, "Alohakna, Astakna, Luvkim, Tomkham, Yahala'el,"),
+    (34, 3, "Alohakna, Astakna, Luvkim, Tomkham, Yahala'el,"),
+    (34, 4, "Alohakna, Astakna, Luvkim, Tomkham and Yahala'el;"),
+    (45, 0, "שמשיא״ל, וברקיא״ל, ירעשיא״ל, הדריא״ל, ושרפיא״ל, ויהנ״ק, רב״א,"),
+    (45, 1, "שִׁמְשִׁיאֵל וּבַרְקִיאֵל יִרְעֲשִׁיאֵל הַדְרִיאֵל וְשַׂרְפִיאֵל וְיַהֲנַק רַבָּא"),
+    (45, 2, "Shimshiel, u-Varkiel, Yir'ashiel, Hadri'el, ve-Sarfiel, ve-Yahanak, Rabba,"),
+    (45, 3, "Shimshiel, and Barkiel, Yir'ashiel, Hadriel, and Sarfiel, and Yahanak, Rabba,"),
+    (45, 4, "Shimshiel, Barkiel, Yir'ashiel, Hadriel, Sarfiel, Yahanak and Rabba;"),
+]:
+    U[_i] = U[_i][:_f] + (_s,) + U[_i][_f + 1:]

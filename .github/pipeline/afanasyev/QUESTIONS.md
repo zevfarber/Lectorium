@@ -74,3 +74,4 @@
 
 ## 2026-12-22 · second reading of baran-kozel-volki-i-medved
 - Second reading agrees with the first everywhere; no emends. p. 82 «накосить»: a slanting stroke high above the gap between и and т is taken as a stray mark (a displaced accent on и cannot be wholly excluded). «въ кулю» beside «въ кулѣ», «цѣлой» beside «цѣлый» are as printed.
+- baran-kozel-volki-i-medved, decided meanwhile: «Здравствуй, Козьма Микитичъ!» (no quotes or dash in the print) is given to the wolves; the goat’s name is Kozma Mikitich. The bear is «Mikhailo» here and in kot-i-lisa, but «Mikhaylo» in zimovye-zverey: one spelling should be chosen (published tale left alone).

@@ -234,11 +234,14 @@ def stale_text():
                 continue
             prev = json.load(open(tp, encoding="utf-8"))
             build_audio.FROM_WORDS[0] = not lc and bool(build_audio.LANGUAGE_VOICES[lang].get("fromWords"))
-            if any(_words_only(prev.get(str(i))) != _words_only(build_audio.spoken_text(s))
-                   for i, s in enumerate(story["sentences"])):
-                out.append(sid)
+            changed = sum(_words_only(prev.get(str(i))) != _words_only(build_audio.spoken_text(s))
+                          for i, s in enumerate(story["sentences"]))
+            if changed:
+                out.append((changed, sid))
         except Exception as e:  # noqa: BLE001
             print("changed-text check failed for %s: %s" % (sid, e))
+    # Fewest changed sentences first, so a few corrections do not wait behind a whole re-read work.
+    out = [sid for _, sid in sorted(out)]
     take = out[:STALE_TEXT_PER_RUN]
     if out:
         print("clips older than the text: %d story/ies; re-voicing %d this run: %s"

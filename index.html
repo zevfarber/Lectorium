@@ -1055,7 +1055,7 @@
       <h2 class="hmH2">Three ways to read</h2>
       <p id="hmPlansLead">The library is open. Subscriptions begin soon.</p>
       <ul class="hmTiers">
-        <li><b>Free</b> <span>The opening lines of every text, and the whole of the Kebra Nagast. No sign-up.</span></li>
+        <li><b>Free</b> <span>The opening lines of every text, and four works in full: the Kebra Nagast, Sefer Raziel, the Book of Arda Viraf and Chunhyang. No sign-up.</span></li>
         <li><b>Free sign-up</b> <span>The opening of every text, and one whole text of your choice.</span></li>
         <li><b>Full access</b> <span>$5 a month or $40 a year, renewing until you cancel. Read every text in full. Ask the tutor 125 questions a month, or 1,500 a year on the yearly plan. You can buy more when they run out.</span></li>
       </ul>
@@ -7710,10 +7710,12 @@ function codeInfo(){ try { return JSON.parse(codeStore().getItem(ik()) || 'null'
 function setCodeInfo(d){ try { codeStore().setItem(ik(), JSON.stringify({ tier: d.tier || 'beta', scope: d.scope || null, scopeLabel: d.scopeLabel || null, questions: d.questions == null ? null : d.questions, plan: d.plan || null, periodEnd: d.periodEnd || null, cancelAt: d.cancelAt || null, subStatus: d.subStatus || null })); } catch(e) {} if (typeof acctRender === 'function') acctRender(); try { rpSyncSoon(1500); } catch(e) {} }
 function tierNow(){ if (!inviteCode()) return 'none'; const i = codeInfo(); return (i && i.tier) || 'beta'; }
 function gated(){ return tierNow() !== 'beta'; }
-/* Works open in full to every reader, signed in or not (2026-12-22, Zev). The Kebra Nagast's Ge'ez text is a
-   digitization licensed for noncommercial use only; it stays here until we have our own transcription of the 1905 book. */
-const FREE_WORKS = { "Ge'ez (Classical Ethiopic)|Kebra Nagast": 1 };
-function freeWork(m){ return !!(m && FREE_WORKS[workKeyOf(m)]); }
+/* Works and single texts open in full to every reader, signed in or not (2026-12-22, Zev), until the source work
+   on them is done (.github/pipeline/text-sources.json). */
+const FREE_WORKS = { "Ge'ez (Classical Ethiopic)|Kebra Nagast": 1, "Hebrew|ספר רזיאל המלאך": 1,
+  "Middle Persian (Pahlavi)|Ardā Wirāz Nāmag": 1, "Korean|열여츈향슈졀가": 1 };
+const FREE_TEXTS = { "avot-ch6": 1 };
+function freeWork(m){ return !!(m && (FREE_WORKS[workKeyOf(m)] || FREE_TEXTS[m.id])); }
 function openingOnly(m){
   if (freeWork(m)) return false;
   const t = tierNow(), i = codeInfo() || {};

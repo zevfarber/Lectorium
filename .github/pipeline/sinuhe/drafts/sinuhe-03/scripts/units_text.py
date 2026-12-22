@@ -93,17 +93,13 @@ UNITS = [
  "words of p. 5 l. 3: ptpt is p, t, p, t with the man with a stick; nmiw-šꜥ is two groups, nmiw (n, the knife T34 nm "
  "with m, i, w) and šꜥ (š, ꜥ, a grain, throw-stick, man and strokes), one name for the desert peoples."),
 (54, 63, False,
- "go-down · to-him · let · know · he · your-name · as · one-who-asks · far · from · his-Majesty",
- "Go to him (?); let him know your name, as one who asks after him (?) though far from His Majesty.",
- "hꜣ is h (the square spiral O4, approx), ꜣ and a small hooked sign (coded D54, approx), Maspero's 'descendre, aller "
- "contre': read as the imperative of hꜣi 'go down', with n·f 'to him' (?). His n. 2 gives the Berlin papyrus's own "
+ "send(?) · to-him · let · know · he · your-name · do-not · utter · a-curse(?) · against · his-Majesty",
+ "Send to him (?); let him know your name. Do not utter a curse (?) against His Majesty.",
+ "hꜣ is h (the square spiral O4, approx), ꜣ and a small hooked sign (coded D54, approx), Maspero's 'descendre, aller contre', which would be hꜣi 'go down'; it is usually read hꜣb 'send', the imperative, with n·f 'to him' (?). His n. 2 gives the Berlin papyrus's own "
  "spelling and a variant hꜣw from the Ramesseum papyrus. imi 'cause, let' (p. 9 l. 6) is i, m, a w and the arm: the "
  "imperative of rdi, followed by a sḏm·f, rḫ·f 'that he know' (r, ḫ printed as an empty ring, the roll, ·f); the w is "
- "spelling only and is not read. rn·k 'your name' (r, n and the basket ·k). m šni 'as one who asks': šni is the ring V7 "
- "(šn) with n, two strokes and the man with hand to mouth; the word means ask, inquire, and Maspero gives 'saluer', so "
- "the sense 'ask after, greet' is marked (?). wꜣ r ḥm·f 'far from His Majesty': wꜣ is the lasso V4 (wꜣ) with ꜣ and the "
- "double-barred road sign (coded N31), the participle of wꜣi 'be far'; r 'from'; ḥm·f 'His Majesty' is the club U36 "
- "(ḥm) with ·f and a stroke after it. Sinuhe urges Amunenshi to make himself known to the king from where he is."),
+ "spelling only and is not read. rn·k 'your name' (r, n and the basket ·k). m šni 'do not utter': m is the negative imperative, and šni is the ring V7 (šn) with n, two strokes and the man with hand to mouth, 'ask, conjure, utter'. wꜣ r ḥm·f 'a curse (?) against His Majesty': wꜣ is the lasso V4 (wꜣ) with ꜣ and the double-barred road sign (coded N31), taken as a noun for evil speech or a plot; r 'against'; ḥm·f 'His Majesty' is the club U36 "
+ "(ḥm) with ·f and a stroke after it. Another way to take it, closer to Maspero, is 'as one who asks after him, though far from His Majesty', with m 'as' and wꜣ r 'far from'. Either way Sinuhe urges Amunenshi to make himself known to the king from where he is."),
 (64, 74, False,
  "not · fails · he · to-do · good · to · a-hill-land · which-will-be · on · his-water",
  "He will not fail to do good to a land that will be loyal to him.",
@@ -300,22 +296,19 @@ UNITS = [
  "action going on. dꜣir is d, ꜣ, i, r with the looped cord (approx V6) and the man with a stick, as in the last part; a t "
  "printed before the man is not read (?). wḥwyt·f 'his tribe'."),
 (216, 223, False,
- "the-messenger · going-north · going-south · to · the-Residence · would-halt (?) · he · with-me",
+ "the-messenger · going-north · going-south · to · the-Residence · would-stay · he · with-me",
  "The messenger who went north, or south to the Residence, would halt (?) with me,",
  "wpwty 'messenger' is the horns F13 (wp) with p, t, two strokes y, the legs and a man. ḫdd 'going north' (p. 10 l. 8) "
  "is ḫ (a plain ring), d twice and a boat: the participle of ḫdi with its d doubled for the imperfective, 'one who goes "
  "north'. ḫnt 'going south' is the rack W17 (ḫnt, approx) with n, t and a boat, the participle of ḫnti. r ẖnw 'to the "
- "Residence' (ẖ printed as a leaping animal, coded F32, approx; n, nw, w and a house). ꜥb·f is a dark jar on a stand "
- "(coded P6) with a thin post with a foot (coded D58, b, approx), the legs and ·f: read with Maspero as ꜥb 'stop, halt' "
- "(?), since P6 elsewhere writes ꜥḥꜥ 'stand', and the value ꜥ given to it here rests on his reading. ḥr·i 'with me': ḥr "
+ "Residence' (ẖ printed as a leaping animal, coded F32, approx; n, nw, w and a house). ꜥb·f is a dark sign (coded P6 here) with a thin post with a foot (coded D58, b, approx), the legs and ·f. The transliteration keeps Maspero's ꜥb, but the word is ꜣb 'stop, linger, stay', written with the chisel U23 ꜣb: 'he would stay'. ḥr·i 'with me': ḥr "
  "(the face with its stroke) with r and ·i, printed by Maspero as two groups and joined here. The sḏm·f tells what "
  "happened again and again."),
 (224, 227, False,
- "would-make-halt (?) · I · people · all",
- "and I would give lodging (?) to everyone.",
+ "would-make-stay · I · people · all",
+ "and I would have everyone stay.",
  "iw sꜥb·i: the bolt s (set low under the reed and quail-chick of iw), the jar on its stand, the post b, a knotted stroke "
- "(approx Z1) and the seated man ·i: the causative of ꜥb, 'make halt', which Maspero takes as 'bien accueillir, donner "
- "l'hospitalité' (?). rmṯ nbt 'all people': rmṯ (r, ṯ, man, woman, strokes) is a collective and takes nbt in the "
+ "(approx Z1) and the seated man ·i: the causative of the same verb, sꜣb 'make stay' (Maspero's sꜥb): Sinuhe gives every traveller lodging, as Maspero's 'donner l'hospitalité' has it. rmṯ nbt 'all people': rmṯ (r, ṯ, man, woman, strokes) is a collective and takes nbt in the "
  "feminine (p. 10 l. 9)."),
 (228, 232, False,
  "I · gave · I · water · to · the-thirsty",
@@ -392,13 +385,11 @@ UNITS = [
  "approx) with r, a man and a woman with strokes, and ·s: the nisba ẖry 'one who is under', Maspero 'les gens qui sont "
  "sous quelqu'un, subordonnés, sujets'."),
 (279, 280, False,
- "took-away · I · their-provisions (?)",
- "I took away their food (?);",
+ "took-away · I · their-food",
+ "I took away their food;",
  "nḥm·n·i as on p. 10 l. 10; Maspero's n. 1: the Berlin papyrus writes only nḥm, and the n and ·i are his. The object "
  "is a tall stem crossed by a short bar (coded Z11, approx), t, the man with hand to mouth, a t over a tied roll with "
- "strokes, a small dark drop (coded N33, approx) and ·sn: Maspero's âmouîtiou, 'le mange-pains, le domestique'. Z11 has "
- "no value ꜥm, and the reading ꜥmt rests on Maspero (?). The classifiers (mouth, bread, grain) point to food, and the "
- "word is taken as 'their provisions' (?); Maspero's 'their servants' is the other possible sense."),
+ "strokes, a small dark drop (coded N33, approx) and ·sn: Maspero's âmouîtiou, 'le mange-pains, le domestique'. The crossed sign Z11 also writes wnm in wnm 'eat', and with the mouth, bread and grain classifiers the word is wnmt 'food'; the transliteration ꜥmt keeps Maspero's reading."),
 (281, 283, False,
  "killed · I · people · in-it",
  "I slew the people in it",

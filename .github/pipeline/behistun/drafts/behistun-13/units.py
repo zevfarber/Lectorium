@@ -49,7 +49,7 @@ UNITS = [
  {'ln': 42, 'words': W('utâ avam Vahyazdâtam agarbâya utâ martiyâ tyaišaiy fratamâ anušiyâ âha(n)ta agarbâya'),
   'l': 'And that Vahyazdāta they-seized, and the-men who-his foremost followers were they-seized.',
   'i': 'They captured Vahyazdāta, and they captured the men who were his chief followers.',
-  'n': ('agarbāya, “seized”, is singular with the army as subject. King and Thompson print āhanta here, without the '
+  'n': ('agarbāya here is plural, “they seized”: the final -n of the 3rd person plural is not written, so agarbāya(n) looks like the singular. The subject is Darius’s soldiers. King and Thompson print āhanta here, without the '
         'final long ā of āhantā elsewhere.')},
  {'ln': 43, 'p': True, 'words': W(TDK + 'pasâva adam avam Vahyazdâtam utâ martiyâ tyaišaiy fratamâ anušiyâ âha(n)ta'),
   'l': 'Declares Darius the-king: afterwards I that Vahyazdāta and the-men who-his foremost followers were,',

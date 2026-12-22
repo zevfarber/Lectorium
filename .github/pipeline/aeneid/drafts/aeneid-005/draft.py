@@ -156,7 +156,7 @@ U = [
 ((462, 'tangunt.'),
 "are tears of happenings, and the mind the mortal things touch.",
 "There are tears for what befalls, and the mind is stirred by the lot of mortals.",
-"A set piece listed in conventions.md; the rendering is proposed in new-renderings.md for the owner to confirm. It was built from the Latin alone and kept clear of the familiar English versions. 'sunt lacrimae rerum' — 'there are tears of (for) happenings': 'rerum' is the genitive plural of 'res', and the genitive is deliberately open: tears that belong to events, tears shed for events, tears that events draw out; 'res' in the sense of 'fortunes, circumstances' (as at 452 'adflictis rebus'). 'et mentem mortalia tangunt' — 'mortalia' is a neuter plural adjective used as a noun, 'mortal things, human affairs', the subject; 'mentem' the object, 'the mind'; 'tangunt' 'touch, strike, move'. The two halves are parallel and the line begins with 'sunt', repeating 'sunt' of 461."),
+"'sunt lacrimae rerum' — 'there are tears of (for) happenings': 'rerum' is the genitive plural of 'res', and the genitive is deliberately open: tears that belong to events, tears shed for events, tears that events draw out; 'res' in the sense of 'fortunes, circumstances' (as at 452 'adflictis rebus'). 'et mentem mortalia tangunt' — 'mortalia' is a neuter plural adjective used as a noun, 'mortal things, human affairs', the subject; 'mentem' the object, 'the mind'; 'tangunt' 'touch, strike, move'. The two halves are parallel and the line begins with 'sunt', repeating 'sunt' of 461."),
 ((463, 'salutem.”'),
 "Loose your fears; will bring, this fame, some safety to you.”",
 "Put away your fears; this fame will bring you some measure of safety.”",

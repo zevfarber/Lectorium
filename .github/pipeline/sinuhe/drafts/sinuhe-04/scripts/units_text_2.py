@@ -17,26 +17,11 @@ UNITS = [
 (268, 274, False,
  "good · my-house · broad · my-place · my-remembrance · in · the-palace",
  "My house is good, my place is broad, my remembrance is in the palace.",
- "Maspero p. 14 l. 2. Two adjectival sentences, the adjective first: nfr pr·i 'good is my house', wsḫ st·i 'broad is my "
- "place'. nfr is the heart-and-windpipe F35 alone. pr·i 'my house' is r and the house plan O1 (pr) with ·i; a very flat "
- "arc printed over the r (coded X1, approx) is not read. wsḫ 'be broad' is w, s, ḫ (an open ring, Aa1 approx), the cup "
- "W10 as classifier and Maspero's flat roll. st·i 'my place' is the seat Q1 (st) with t, the house classifier and ·i. "
- "sḫꜣw·i m ꜥḥ 'my remembrance is in the palace' has an adverbial predicate: sḫꜣw is the causative s with the leaf M12 "
- "(ḫꜣ), ꜣ, w, two reeds and the man with hand to mouth, a noun from sḫꜣ 'remember' (Maspero 'rester dans le souvenir "
- "de'); the two reeds are not read (?). ꜥḥ 'palace' is the forearm laid across the crenellated front O11 (ꜥḥ, approx) "
- "with the house O1, as in sinuhe-02. This closes the comparison."),
+ "Maspero p. 14 l. 2. Two adjectival sentences, the adjective first: nfr pr·i 'good is my house', wsḫ st·i 'broad is my place'. nfr is the heart-and-windpipe F35 alone. pr·i 'my house' is r and the house plan O1 (pr) with ·i; a very flat arc printed over the r (coded X1, approx) is not read. wsḫ 'be broad' is w, s, ḫ (an open ring, Aa1 approx), the cup W10 as classifier and Maspero's flat roll. st·i 'my place' is the seat Q1 (st) with t, the house classifier and ·i. sḫꜣw·i m ꜥḥ 'my remembrance is in the palace' has an adverbial predicate: sḫꜣw is the causative s with the leaf M12 (ḫꜣ), ꜣ, w, two reeds and the man with hand to mouth, a noun from sḫꜣ 'remember' (Maspero 'rester dans le souvenir de'); the two reeds are not read (?). ꜥḥ 'palace' is the forearm laid across the crenellated front O11 (ꜥḥ, approx) with the house O1, as in part 2. This closes the comparison."),
 (275, 284, True,
  "god · whatever · who-ordained · my-flight · make-for-me · your-grace · may-you-put · me · in · the-Residence",
  "O god, whichever you are, who ordained my flight: show me your grace, and set me in the Residence.",
- "Maspero p. 14 l. 2–3. Sinuhe turns from his boast to a prayer. nṯr nb 'whatever god': the flag R8 alone and the "
- "basket nb 'every, any' with three strokes set over it, which Maspero's Glossaire takes as the plural nbw; the singular "
- "participle and the ·k that follow speak to one god. šꜣ 'who ordained' is the pool with lotus M8 (šꜣ) with ꜣ and a "
- "stroke, the participle of šꜣ 'ordain' (šꜣt 'destiny' in sinuhe-02). wꜥrw·i 'my flight' is w, ꜥ, r, w with the bent "
- "leg and the walking legs, and ·i: the verb wꜥr 'flee' used as a noun, as wꜥrt·i 'my flight' in sinuhe-02, with w "
- "for t. ir n·i ḥtp·k 'make for me your grace': the imperative ir (the eye) with n·i 'for me' (one group in the print), "
- "and ḥtp·k (ḥ, the loaf on the mat R4 ḥtp, t, p, ·k), the god's favour. di·k wi r ẖnw 'may you put me in the "
- "Residence': di is the forearm, coded D37 by sense (the type prints it without the loaf, as everywhere in this "
- "edition), with ·k, a sḏm·f of wish; wi 'me'; ẖnw 'the Residence' (F32 ẖ, n, the pot nw, w, the house)."),
+ "Maspero p. 14 l. 2–3. Sinuhe turns from his boast to a prayer. nṯr nb 'whatever god': the flag R8 alone and the basket nb 'every, any' with three strokes set over it, which Maspero's Glossaire takes as the plural nbw; the singular participle and the ·k that follow speak to one god. šꜣ 'who ordained' is the pool with lotus M8 (šꜣ) with ꜣ and a stroke, the participle of šꜣ 'ordain' (šꜣt 'destiny' in part 2). wꜥrw·i 'my flight' is w, ꜥ, r, w with the bent leg and the walking legs, and ·i: the verb wꜥr 'flee' used as a noun, as wꜥrt·i 'my flight' in part 2, with w for t. ir n·i ḥtp·k 'make for me your grace': the imperative ir (the eye) with n·i 'for me' (one group in the print), and ḥtp·k (ḥ, the loaf on the mat R4 ḥtp, t, p, ·k), the god's favour. di·k wi r ẖnw 'may you put me in the Residence': di is the forearm, coded D37 by sense (the type prints it without the loaf, as everywhere in this edition), with ·k, a sḏm·f of wish; wi 'me'; ẖnw 'the Residence' (F32 ẖ, n, the pot nw, w, the house)."),
 (285, 292, False,
  "surely-you (?) · to · cause · I-see · the-place · spends-the-day · my-heart · there",
  "Surely (?) you will let me see the place where my heart spends its days.",
@@ -51,16 +36,7 @@ UNITS = [
 (293, 301, False,
  "what · great · the-cleansing (?) · of-my-body · in · the-land · was-born-I · in-it",
  "What a great thing it would be, the cleansing (?) of my body in the land where I was born!",
- "ptr 'what?, behold' is p, t, r and a tall hooked staff (the palm-rib type, M4 approx), Maspero 'particule adverbiale "
- "employée pour attirer l'attention sur ce qui suit'. wrt 'great' (G36 wr, r, t) is the adjective in the feminine, "
- "used of a thing. No r 'than' is written, so the sentence is read as an exclamation, not a comparison (?). dꜥbt (?): "
- "the long lying hand d, the forearm ꜥ, b, t, a dark curved horn (F16, approx) and Maspero's roll, his one word "
- "dââbouît 'purifier, nettoyer'; the reading and the sense rest on him (?), perhaps the washing of the body for "
- "burial. ḫꜣt·i 'my body': the leaf M12 (ḫꜣ, approx), ꜣ, t, the flesh sign F51 (approx), dashes and ·i: the word ẖꜣt "
- "'corpse' (so the Ani glossary), here spelled with ḫꜣ and read as printed. m tꜣ ms·kwi im·f 'in the land in which I "
- "was born' (Maspero p. 14 l. 5): ms·kwi joins two of the packet's groups, the fox-skins F31 (ms) with s, the child "
- "(A17, approx), k, and w with the seated man: the stative of msi with the ending ·kwi, 'I was born'. The packet takes "
- "w and the man as the pronoun wi, but ms·k wi 'you bore me' gives no sense here. im·f 'in it' takes tꜣ up."),
+ "ptr 'what?, behold' is p, t, r and a tall hooked staff (the palm-rib type, M4 approx), Maspero 'particule adverbiale employée pour attirer l'attention sur ce qui suit'. wrt 'great' (G36 wr, r, t) is the adjective in the feminine, used of a thing. No r 'than' is written, so the sentence is read as an exclamation, not a comparison (?). dꜥbt (?): the long lying hand d, the forearm ꜥ, b, t, a dark curved horn (F16, approx) and Maspero's roll, his one word dââbouît 'purifier, nettoyer'; the reading and the sense rest on him (?), perhaps the washing of the body for burial. ḫꜣt·i 'my body': the leaf M12 (ḫꜣ, approx), ꜣ, t, the flesh sign F51 (approx), dashes and ·i: the word ẖꜣt 'corpse' (so the Ani glossary), here spelled with ḫꜣ and read as printed. m tꜣ ms·kwi im·f 'in the land in which I was born' (Maspero p. 14 l. 5): ms·kwi joins two groups of the transcription, the fox-skins F31 (ms) with s, the child (A17, approx), k, and w with the seated man: the stative of msi with the ending ·kwi, 'I was born'. The transcription takes w and the man as the pronoun wi, but ms·k wi 'you bore me' gives no sense here. im·f 'in it' takes tꜣ up."),
 (302, 311, False,
  "come · after · this · may-come-about · an-occasion · good · may-give-to-me · the-god · grace",
  "Come! After this may a good time come about; may the god grant me grace.",
@@ -115,16 +91,7 @@ UNITS = [
 (337, 348, False,
  "may-turn-he · the-hand · to · the-place · struck-he · the-ground · in-it · to · the-place · his-bringing · him · from-there",
  "May he turn his hand to the place where he set foot (?), to the place he brought him from.",
- "Maspero p. 14 l. 8. wdb·f 'may he turn': w, d (the lying hand), b, the lying coil F46 (approx, the classifier of "
- "turning, as in pẖr) and the legs, with ·f; Maspero 'tourner, retourner, renvoyer'. ꜥ 'arm, hand' is the forearm with "
- "a stroke (the packet splits it from the r after it, with the Glossaire 'ouâdbou-f âou ra bou'). r bw 'to the "
- "place': bw (b, w) is Maspero's own, because PB l. 164 leaves it out (n. 2: 'ou un mot masculin de même sens'), so both "
- "signs are marked as restored. ḥw·n·f tꜣ im·f: ḥ with a man holding a staff (A24, approx) and the forearm as "
- "classifiers, then n and ·f: the relative form sḏm·n·f of ḥwi 'strike', with tꜣ 'the ground' as object and im·f "
- "taking bw up, 'where he struck the ground'; taken as 'where he set foot' (?). r bw int·f sw im 'to the place of his "
- "bringing him from there': int·f is the jar-stand W25 (in) with n, t and ·f, the infinitive of ini 'bring' with ·f as "
- "subject; sw 'him' (the sedge and w); im 'from there'. Who 'he' and 'him' are is not said; most simply the god who "
- "took Sinuhe out of Egypt and Sinuhe himself (?)."),
+ "Maspero p. 14 l. 8. wdb·f 'may he turn': w, d (the lying hand), b, the lying coil F46 (approx, the classifier of turning, as in pẖr) and the legs, with ·f; Maspero 'tourner, retourner, renvoyer'. ꜥ 'arm, hand' is the forearm with a stroke (the transcription splits it from the r after it, with the Glossaire 'ouâdbou-f âou ra bou'). r bw 'to the place': bw (b, w) is Maspero's own, because PB l. 164 leaves it out (n. 2: 'ou un mot masculin de même sens'), so both signs are marked as restored. ḥw·n·f tꜣ im·f: ḥ with a man holding a staff (A24, approx) and the forearm as classifiers, then n and ·f: the relative form sḏm·n·f of ḥwi 'strike', with tꜣ 'the ground' as object and im·f taking bw up, 'where he struck the ground'; taken as 'where he set foot' (?). r bw int·f sw im 'to the place of his bringing him from there': int·f is the jar-stand W25 (in) with n, t and ·f, the infinitive of ini 'bring' with ·f as subject; sw 'him' (the sedge and w); im 'from there'. Who 'he' and 'him' are is not said; most simply the god who took Sinuhe out of Egypt and Sinuhe himself (?)."),
 (349, 353, False,
  "may-be-gracious · to-me · the-king · of · Egypt",
  "May the king of Egypt be gracious to me.",
@@ -166,13 +133,7 @@ UNITS = [
 (370, 375, False,
  "since-it · old-age · has-come-down · feebleness · has-rushed-it · on-me",
  "for old age has come down, and feebleness has rushed upon me.",
- "Maspero p. 14 l. 11. ntt 'since, for' (n, t, t) is the conjunction made from nty, here with ·f, 'since it …', the "
- "·f taking up iꜣw that follows (?); Maspero 'car elle est venue la vieillesse'. iꜣw 'old age' is reed, ꜣ, w and the "
- "bent man leaning on a staff A19, the classifier of old age. hꜣ·w 'has come down': h (the shelter O4), ꜣ, the w "
- "ending of the stative (3rd masculine) and the walking legs. wgg 'feebleness' is w, two ring-stands g (W11, approx) "
- "and the sparrow; Maspero 'usure, débilité sénile, faiblesse'. ꜣs·n·f wi 'it has rushed on me': ꜣs 'hasten, rush' (ꜣ, "
- "s, the threaded spiral S24, approx, and the legs) in the sḏm·n·f, with ·f taking up wgg, which is put in front; wi "
- "'me' opens l. 12. Compare ꜣs·n·s wi in sinuhe-02."),
+ "Maspero p. 14 l. 11. ntt 'since, for' (n, t, t) is the conjunction made from nty, here with ·f, 'since it …', the ·f taking up iꜣw that follows (?); Maspero 'car elle est venue la vieillesse'. iꜣw 'old age' is reed, ꜣ, w and the bent man leaning on a staff A19, the classifier of old age. hꜣ·w 'has come down': h (the shelter O4), ꜣ, the w ending of the stative (3rd masculine) and the walking legs. wgg 'feebleness' is w, two ring-stands g (W11, approx) and the sparrow; Maspero 'usure, débilité sénile, faiblesse'. ꜣs·n·f wi 'it has rushed on me': ꜣs 'hasten, rush' (ꜣ, s, the threaded spiral S24, approx, and the legs) in the sḏm·n·f, with ·f taking up wgg, which is put in front; wi 'me' opens l. 12. Compare ꜣs·n·s wi in part 2."),
 (376, 383, False,
  "my-eyes · not · remember (?) · my-arms · are-weary (?) · my-legs · have-given-up-they · following",
  "My eyes do not remember (?), my arms are weary (?), my legs have given up following;",
@@ -304,19 +265,11 @@ UNITS = [
 (473, 479, False,
  "look · is-brought · to-you · decree · this · of · the-king",
  "Look, this decree of the king is brought to you",
- "Maspero p. 15 l. 7. mk 'look' (m, ꜥ, k; Maspero 'maâ-kou, voici que toi'). in·tw 'is brought': in (W25) with n and "
- "t, the t read as the tw of the passive sḏm·tw·f, as in sinuhe-03. n·k 'to you'. wḏ pn n nswt 'this decree of the "
- "king': the genitive n after the demonstrative pn; nswt with the seated figure holding a flail (A51, approx)."),
+ "Maspero p. 15 l. 7. mk 'look' (m, ꜥ, k; Maspero 'maâ-kou, voici que toi'). in·tw 'is brought': in (W25) with n and t, the t read as the tw of the passive sḏm·tw·f, as in part 3. n·k 'to you'. wḏ pn n nswt 'this decree of the king': the genitive n after the demonstrative pn; nswt with the seated figure holding a flail (A51, approx)."),
 (480, 490, False,
  "to · cause · you-know · that · have-gone-round-you · the-foreign-lands · going-out · from · Qedem · to · Tjenu",
  "to let you know that you have travelled round the foreign lands, going out from Qedem to Tjenu (?).",
- "r rdit rḫ·k 'to make you know': r with the infinitive rdit (r, the forearm read di, t), and the sḏm·f rḫ·k (r, ḫ, "
- "the flat roll, ·k). ntt 'that' brings in what he is to know. pẖr·n·k 'you have gone round': p, ẖ (the animal belly "
- "F32, approx), r and the lying meander F46 (pẖr, approx) with the legs, then n and ·k: a sḏm·n·f. ḫꜣswt 'the foreign "
- "lands' (Maspero p. 15 l. 8; the hill sign, t, strokes). prt 'going out' (the house O1 pr, r, t, the legs) is the "
- "infinitive of pri. m qdm 'from Qedem': Aa28 (qd, approx), d, m, a forearm ꜥ printed and not read, and the hill "
- "classifier, as in sinuhe-02. r ṯnw 'to Tjenu (?)': ṯ (the rope V13), n, the pot nw, w, a double stick and the bird "
- "with raised wings; no r is written, so ṯnw (house rule)."),
+ "r rdit rḫ·k 'to make you know': r with the infinitive rdit (r, the forearm read di, t), and the sḏm·f rḫ·k (r, ḫ, the flat roll, ·k). ntt 'that' brings in what he is to know. pẖr·n·k 'you have gone round': p, ẖ (the animal belly F32, approx), r and the lying meander F46 (pẖr, approx) with the legs, then n and ·k: a sḏm·n·f. ḫꜣswt 'the foreign lands' (Maspero p. 15 l. 8; the hill sign, t, strokes). prt 'going out' (the house O1 pr, r, t, the legs) is the infinitive of pri. m qdm 'from Qedem': Aa28 (qd, approx), d, m, a forearm ꜥ printed and not read, and the hill classifier, as in part 2. r ṯnw 'to Tjenu (?)': ṯ (the rope V13), n, the pot nw, w, a double stick and the bird with raised wings; no r is written, so ṯnw."),
 (491, 501, False,
  "foreign-land · gave · you · foreign-land · to · foreign-land · under · the-counsel · of · your-heart · for-you",
  "Land has handed you on to land (?), at the counsel of your own heart.",
@@ -338,11 +291,7 @@ UNITS = [
 (506, 509, False,
  "not · cursed-you · one-repels · your-speech",
  "You did not curse, that your words should be thrown back;",
- "n (the arms D35) with wꜥꜣ·k: the past negation n sḏm·f, 'you did not …' (house rule). wꜥꜣ 'curse, revile' is w, the "
- "harpoon T21 (wꜥ, approx), ꜥ, ꜣ, the man with hand to mouth and ·k; Maspero 'crier, prononcer une conjuration, "
- "calomnier, blasphémer'. ḫsf·tw 'one should repel': the spindle U34 (ḫsf) with f, a man with a stick (A24, approx), t "
- "and w, the sḏm·tw·f in a clause of result. mdt·k 'your speech' is the staff S43 (md, approx), d, t, the man with hand "
- "to mouth and ·k."),
+ "n (the arms D35) with wꜥꜣ·k: the past negation n sḏm·f, 'you did not …'. wꜥꜣ 'curse, revile' is w, the harpoon T21 (wꜥ, approx), ꜥ, ꜣ, the man with hand to mouth and ·k; Maspero 'crier, prononcer une conjuration, calomnier, blasphémer'. ḫsf·tw 'one should repel': the spindle U34 (ḫsf) with f, a man with a stick (A24, approx), t and w, the sḏm·tw·f in a clause of result. mdt·k 'your speech' is the staff S43 (md, approx), d, t, the man with hand to mouth and ·k."),
 (510, 518, False,
  "not · spoke-you · in · the-council · of · the-officials · one-opposes · utterance · of-yours (?)",
  "you did not speak in the council of the officials, that your words should be opposed (?).",
@@ -390,14 +339,7 @@ UNITS = [
 (544, 550, False,
  "you-shall-set-aside (?) · the-riches · which-they · for-you · you-shall-live · on · their-abundance",
  "You shall set aside (?) the riches that are yours and live on their abundance.",
- "wꜣḥ·k: the twisted swab V29 (wꜣḥ) with ḥ, the roll and ·k: 'set down, lay aside; lay up, add', a sḏm·f of what is to "
- "be (?). Maspero 'ouâhou-k shopsousou, tu abandonneras les richesses', of the wealth Sinuhe has abroad; 'store up' "
- "is also possible (?). špssw 'riches' is the seated noble with a flail (A51, approx; šps) with s, s, the flat roll and "
- "strokes. ntt·sn n·k 'which are yours' (Maspero p. 15 l. 13): ntt, the relative adjective in the feminine, as often "
- "after a plural noun, with ·sn 'they' as its subject and n·k 'to you' as its predicate (the packet keeps ·sn in the "
- "group, with the Glossaire 'nétitou-senou-nak'). ꜥnḫ·k m ꜣwt·sn 'you will live on their abundance': ꜣwt is the F40 "
- "sign (ꜣw, approx) with w and t; Maspero's 'largeur, plénitude, abondance', though his entry does not cite this line. "
- "·sn may be the riches or the queen's children (?)."),
+ "wꜣḥ·k: the twisted swab V29 (wꜣḥ) with ḥ, the roll and ·k: 'set down, lay aside; lay up, add', a sḏm·f of what is to be (?). Maspero 'ouâhou-k shopsousou, tu abandonneras les richesses', of the wealth Sinuhe has abroad; 'store up' is also possible (?). špssw 'riches' is the seated noble with a flail (A51, approx; šps) with s, s, the flat roll and strokes. ntt·sn n·k 'which are yours' (Maspero p. 15 l. 13): ntt, the relative adjective in the feminine, as often after a plural noun, with ·sn 'they' as its subject and n·k 'to you' as its predicate (the transcription keeps ·sn in the group, with the Glossaire 'nétitou-senou-nak'). ꜥnḫ·k m ꜣwt·sn 'you will live on their abundance': ꜣwt is the F40 sign (ꜣw, approx) with w and t; Maspero's 'largeur, plénitude, abondance', though his entry does not cite this line. ·sn may be the riches or the queen's children (?)."),
 (551, 558, False,
  "make-for-yourself · a-coming · to · Egypt · may-see-you · the-Residence · came-into-being-you · in-it",
  "Make your way to Egypt, so that you may see the Residence in which you grew up,",

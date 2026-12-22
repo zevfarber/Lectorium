@@ -49,7 +49,7 @@ E = {
  'wꜣḥ': "to set, lay down, place; to add (verb; of food, to set before someone) · also to endure, last, remain (verb)",
  'inw': "what is brought: produce, gifts, tribute; the catch (of hunting) (noun m., plural in form; from ini 'bring')",
  'ṯsm': "hound, hunting dog (noun m.; plural ṯsmw)",
- 'sꜥb': "to make (someone) halt; to give lodging, receive as a guest (?) (verb; causative of ꜥb 'halt' (?); Maspero 'bien accueillir, donner l'hospitalité'; the reading rests on Maspero)",
+ 'sꜥb': "to make (someone) stay; to give lodging, receive as a guest (verb; Maspero's sꜥb, read sꜣb today, the causative of ꜣb 'stay')",
  'ibi': "to be thirsty (verb; participle ib 'one who is thirsty'; cf. ibt 'thirst')",
  'dnm': "to stray, go astray, lose one's way (?) (verb; perhaps a spelling of tnm 'stray, err'; participle 'one who has strayed'; Maspero 'égaré, dévoyé')",
  'nḥm': "to take away, carry off, snatch · also to rescue, save (from) (verb)",
@@ -63,7 +63,7 @@ E = {
  'smw': "herbs, plants, vegetables; herbage, pasture (noun m.)",
  'ḫnmt': "well, cistern (noun f.; plural ḫnmwt)",
  'ẖry': "who is under, lower (nisba adjective of ẖr 'under') · ẖryw, those under someone: dependents, subjects (noun m. pl.)",
- 'ꜥmt': "provisions, food (?) or dependents, servants (?) (noun; Maspero's âmouîtiou 'le mange-pains, le domestique, le sujet'; reading and sense uncertain)",
+ 'ꜥmt': "food (noun; Maspero's âmouîtiou, read wnmt today, from wnm 'eat')",
  'ꜣḫ': "to be effective, useful; to be glorious, esteemed (verb; ꜣḫ n 'be of use to', ꜣḫ m ib 'be esteemed in the heart of') · also spirit, the glorified dead (noun m.) · also effective, glorious (adjective)",
  'qn': "to be brave, valiant, strong (verb); brave (adjective) · qnw, brave deeds, valour (noun m. pl.)",
  'iwi': "to come (verb; infinitive iwt 'coming'; participle iw 'one who comes')",
@@ -82,7 +82,7 @@ E = {
  'wpwt': "errand, mission, commission, message (noun f.)",
 }
 BROADEN = {
- 'ꜥb': "a second word of the same spelling: to stop, halt, stay (?) (verb; Maspero's âbou 's'arrêter, se poser, cesser'; the reading rests on Maspero; causative sꜥb)",
+ 'ꜥb': "a second word of the same spelling: to stop, linger, stay (verb; Maspero's âbou, read ꜣb today; causative sꜥb, read sꜣb)",
  'r': "against (of going out against a land or an enemy)",
  'ḥr': "in (a state: ḥr rnnwt 'in exultation') · with, at the side of (of persons: ḥr·i 'with me') · ḥr mw 'on the water of', loyal to (idiom)",
  'sḏm·n·f': "also the n of the relative form sḏm·n·f ('which he has …', 'that he …')",

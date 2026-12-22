@@ -108,15 +108,12 @@ UNITS = [
         "silent w, the man striking). pꜣy·sn rꜣ-ꜥ-bꜣk 'their labour', the compound of line 16; Moldenke prints rꜣ-ꜥ and bꜣk "
         "as two groups (and lists them as one entry), and they are joined here into one word.")},
  {'w': 256, 'ln': 33, 'p': True,
-  'l': "now · as-for · afterwards · at · time · of · evening · then · his · brother · elder · returning(?) · to · his · house",
-  'i': "Now afterwards, at the time of evening, his elder brother went back (?) to his house,",
+  'l': "now · as-for · afterwards · at · time · of · evening · then · his · brother · elder · returning-home · to · his · house",
+  'i': "Now afterwards, at the time of evening, his elder brother went home to his house,",
   'n': ("A new paragraph, in red from ḫr ir to wn·in: ḫr ir 'now', m-ḫt 'after(wards)' (m and the branch M3 ḫt with ḫ, t and "
         "the legs, as at line 4), ḥr tr n rwhꜣ 'at the time of evening' (tr 'time' as at line 12; rwhꜣ 'evening' as at line 5). "
         "m-ḫt has no clause after it here and is taken as the adverb 'afterwards'; Moldenke takes m-ḫt ḥr together as "
-        "'after'. wn·in pꜣy·f sn ꜥꜣ bḥꜥw: the narrative wn·in with a noun subject, here without ḥr. The verb is the word of "
-        "line 6 whose first sign is unidentified (approximated by the tusk F18, Moldenke's bḥ, with ꜥ, w, roll, the man "
-        "striking, a man and strokes); the context shows a verb of coming home, as Moldenke's 'return' has it, but its reading "
-        "is not known. r pꜣy·f pr 'to his house' (r and pꜣy·f restored).")},
+        "'after'. wn·in pꜣy·f sn ꜥꜣ bḥꜥw: the narrative wn·in with a noun subject, here without ḥr. The verb is wḥꜥ 'return home (from work)', the usual word for it in this tale (also at line 6): Moldenke read its first sign as bḥ (approximated here by the tusk F18), so the transliteration has his bḥꜥw, but the sign is the wḥꜥ sign; then come ꜥ, w, roll, the man striking, a man and strokes. r pꜣy·f pr 'to his house' (r and pꜣy·f restored).")},
  {'w': 271, 'ln': 34,
   'l': "while · his · brother · younger · behind · his · cattle · and-he · (was) · loading-himself · with · things · all · of · field",
   'i': "while his younger brother was behind his cattle, and he loaded himself with all the things of the field,",
@@ -144,15 +141,13 @@ UNITS = [
         "pꜣ smi i.ḏd n·st 'the speech that she had said': the noun follows snd·ṯi with no preposition written ('afraid of'); "
         "i.ḏd n·st as at line 29.")},
  {'w': 313, 'ln': 36,
-  'l': "then-she · (was) · fetching · fat · grime(?) · and-she · (was) · becoming · like · who · beaten · by · wrongdoer",
-  'i': "Then she fetched fat and grime (?), and she became like one who has been beaten by a criminal,",
+  'l': "then-she · (was) · fetching · fat · grease(?) · and-she · (was) · becoming · like · who · beaten · in · falsehood",
+  'i': "Then she fetched fat and grease (?), and made herself look, falsely, like one who has been beaten,",
   'n': ("wn·in·st ḥr in 'then she fetched', in red. ꜥd 'fat, grease': the spool V26, whose value is ꜥḏ, with d, a silent w, a "
-        "small ring approximated by Aa2 and strokes. qdr (q, d, two strokes, r, stroke and a small jar approximated by W22) is "
-        "a word not otherwise known; Moldenke gives 'dirt, filth', and the reading and the sense are uncertain. The two nouns "
+        "small ring approximated by Aa2 and strokes. qdr (q, d, two strokes, r, stroke and a small jar approximated by W22) is a word not otherwise known; Moldenke gives 'dirt, filth', but the usual reading today is pdr, a second word for fat or grease. The two nouns "
         "stand side by side without 'and'. iw·st ḥr ḫpr mi nty qnqn·ṯi 'and she became like one who has been beaten': nty "
         "'who' after mi 'like', and qnqn 'beat' (q, n, q, n, crossed strokes and the arm) in the stative with ·ṯi, 'she has "
-        "been beaten'. n ꜥḏꜣ 'by a wrongdoer': n is the agent preposition in, written without its reed; ꜥḏꜣ 'wrongdoer, "
-        "criminal' (ꜥ, the spindle U28 ḏꜣ, approximated, ꜣ, a silent w, the roll, the man striking, a man and strokes).")},
+        "been beaten'. n ꜥḏꜣ 'in falsehood, falsely': she was not beaten, she only made it look so. ꜥḏꜣ is 'wrong, falsehood' and also 'wrongdoer', and Moldenke's edition can also be taken as 'by a criminal', with n for the agent preposition in (ꜥ, the spindle U28 ḏꜣ, approximated, ꜣ, a silent w, the roll, the man striking, a man and strokes).")},
  {'w': 326, 'ln': 36,
   'l': "wishing · say · to · her · husband · (it-is) · your · brother · younger · who-did · beating",
   'i': "meaning to say to her husband, 'It was your younger brother who beat me.'",
@@ -163,21 +158,18 @@ UNITS = [
         "'do', and the infinitive qnqn. The m is read as the particle in that opens such a sentence, which Late Egyptian often "
         "writes m; Moldenke takes it as a slip for m-ḏd 'saying'. No 'me' is written after qnqn.")},
  {'w': 337, 'ln': 37,
-  'l': "and · her · husband · (was) · returning(?) · in · evening · in · his · manner · which · day · every",
-  'i': "Her husband came back (?) in the evening, as he did every day;",
-  'n': ("iw pꜣy·st hꜣy ḥr bḥꜥw: iw + noun + ḥr + infinitive, the narrative 'and her husband came back (?)', with the unread "
-        "verb of line 33. m rwhꜣ 'in the evening' (Moldenke prints the sun and stroke of rwhꜣ after his numeral 38, but the "
+  'l': "and · her · husband · (was) · returning-home · in · evening · in · his · manner · which · day · every",
+  'i': "Her husband came home in the evening, as he did every day;",
+  'n': ("iw pꜣy·st hꜣy ḥr bḥꜥw: iw + noun + ḥr + infinitive, the narrative 'and her husband came home', with the verb of line 33, wḥꜥ 'return home (from work)'. m rwhꜣ 'in the evening' (Moldenke prints the sun and stroke of rwhꜣ after his numeral 38, but the "
         "word belongs to line 37). m pꜣy·f sḫr nty rꜥ nb 'in his manner which (is) every day', as at line 5 (Moldenke takes m "
         "… sḫr together as 'according to … wont'). hꜣy has the same classifier as in line 36.")},
  {'w': 350, 'ln': 38,
-  'l': "and-he · (was) · reaching · to · his · house · and-he · (was) · finding · his · wife · lying · overpowered(?) · by · wrongdoer",
-  'i': "and he reached his house and found his wife lying (there), overpowered (?) by a criminal.",
+  'l': "and-he · (was) · reaching · to · his · house · and-he · (was) · finding · his · wife · lying · ill(?) · in · falsehood",
+  'i': "and he reached his house and found his wife lying (there), pretending to be ill (?).",
   'n': ("iw·f ḥr spr … iw·f ḥr gm 'and he reached … and he found': the narrative chain iw·f ḥr sḏm. gm 'find' (the ibis, "
         "m, an upright roll). tꜣy·f ḥmt 'his wife'. sḏr·ṯi 'lying': sḏr with an unsounded t and the stative ending ·ṯi. "
         "sḫm·ṯi: the first sign, a staff with a ring between two bars, is approximated by S42 sḫm; then the owl (drawn without "
-        "a face, approximated) as m, the sparrow of bad things, and the stative ending (the rope approximated). It is read sḫm "
-        "'have power over', in the stative 'overpowered', with n ꜥḏꜣ 'by a wrongdoer' as at line 36; Moldenke reads sḫmr "
-        "'distressed', with an r the signs do not have. The reading is uncertain. The ꜣ and the w-coil of ꜥḏꜣ are restored.")},
+        "a face, approximated) as m, the sparrow of bad things, and the stative ending (the rope approximated). The letters printed here, sḫm, would give 'overpowered', and Moldenke reads sḫmr 'distressed', with an r the signs do not have; but the word is usually read mr·ti 'ill', which the sparrow of bad things suits, with n ꜥḏꜣ 'falsely' as at line 36: she is feigning illness. The reading of the first sign is uncertain. The ꜣ and the w-coil of ꜥḏꜣ are restored.")},
  {'w': 365, 'ln': 38,
   'l': "and-she · not-doing · give · water · on · hand-his · in · his · manner",
   'i': "She did not pour water over his hands as was his custom,",

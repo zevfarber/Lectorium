@@ -151,7 +151,7 @@ U = [
 (781, 'inquit.',
  """And Mnestheus: “Where next your flight, where are you directing?” he says.""",
  """And Mnestheus cried, “Where are you running now? Where are you heading?”""",
- """The print has 'tenditis? ”inquit', a misprint for 'tenditis?” inquit', corrected here: the closing mark is joined to the next word (as at 423); t keeps the print. 'Et Mnestheus', 'and Mnestheus (says)', the verb of speaking left out and then supplied by 'inquit' after the first question. 'Quo deinde', 'where next?'; 'deinde' is two syllables. 'fugam… tenditis', 'are you directing your flight', with 'quo… quo' repeated in reproach. No elisions."""),
+ """The print has 'tenditis? ”inquit', a misprint for 'tenditis?” inquit', corrected here: the closing mark is joined to the next word (as at 423); the text here keeps the print. 'Et Mnestheus', 'and Mnestheus (says)', the verb of speaking left out and then supplied by 'inquit' after the first question. 'Quo deinde', 'where next?'; 'deinde' is two syllables. 'fugam… tenditis', 'are you directing your flight', with 'quo… quo' repeated in reproach. No elisions."""),
 (782, 'habetis?',
  """“What other walls, what further now fortifications do you have?""",
  """“What other walls, what defences have you left beyond these?""",

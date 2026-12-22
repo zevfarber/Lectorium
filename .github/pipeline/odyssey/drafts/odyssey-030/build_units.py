@@ -59,7 +59,7 @@ u((14,'ἀμφὶ'),
 u(18,
  "But when he was then about to enter the delightful city,\nthere met him the goddess, gleaming-eyed Athena,\nlike to a maiden, a young girl, holding a jar.",
  "But just as he was about to enter the delightful city, the goddess, gleaming-eyed Athena, met him there, made like a young maiden carrying a jar.",
- "ἔμελλε with an infinitive is 'was about to', and δύσεσθαι is the future infinitive of δύομαι 'enter'. ἐραννήν is 'delightful' (the house word for ἐραννός, kept apart from ἐρατεινός 'lovely'). ἀντεβόλησε 'met' takes the dative οἱ. ἐικυῖα is the perfect participle of ἔοικα, 'being like', with the dative παρθενικῇ … νεήνιδι 'a maiden, a young girl'; κάλπιν ἐχούσῃ 'holding a jar' (κάλπις, a water-jar) agrees with that dative. The goddess is called θεά, γλαυκῶπις Ἀθήνη, 'the goddess, gleaming-eyed Athena', in her stock formula.")
+ "ἔμελλε with an infinitive is 'was about to', and δύσεσθαι is the future infinitive of δύομαι 'enter'. ἐραννήν is 'delightful' (the usual word for ἐραννός, kept apart from ἐρατεινός 'lovely'). ἀντεβόλησε 'met' takes the dative οἱ. ἐικυῖα is the perfect participle of ἔοικα, 'being like', with the dative παρθενικῇ … νεήνιδι 'a maiden, a young girl'; κάλπιν ἐχούσῃ 'holding a jar' (κάλπις, a water-jar) agrees with that dative. The goddess is called θεά, γλαυκῶπις Ἀθήνη, 'the goddess, gleaming-eyed Athena', in her stock formula.")
 u(21,
  "She stood before him, and he questioned her, heavenly Odysseus:",
  "She stopped in front of him, and heavenly Odysseus questioned her:",
@@ -89,7 +89,7 @@ u(28,
 u(30,
  "But go in silence, so, and I will lead the way,\nand at any of men do not look, nor question.",
  "But go on in silence, and I will lead the way, and do not look toward anyone or question anyone.",
- "ἴθι is the imperative of εἶμι 'go', and σιγῇ 'in silence' is a dative. τοῖον is an adverb, taken as 'so, thus'; its exact force here is not certain, and it is kept in the literal layer only. ἡγεμονεύσω is the future of ἡγεμονεύω 'lead', with ὁδόν 'the way'. The two prohibitions, μηδέ … προτιόσσεο and μηδ’ ἐρέεινε, are imperatives after μηδέ. προτιόσσομαι is 'look toward, look at' (some take it as 'address'), and ἐρέεινε is the imperative of ἐρεείνω 'ask'.")
+ "ἴθι is the imperative of εἶμι 'go', and σιγῇ 'in silence' is a dative. τοῖον is an adverb, taken as 'so, thus'; its exact force here is not certain, and it is kept in the literal line only. ἡγεμονεύσω is the future of ἡγεμονεύω 'lead', with ὁδόν 'the way'. The two prohibitions, μηδέ … προτιόσσεο and μηδ’ ἐρέεινε, are imperatives after μηδέ. προτιόσσομαι is 'look toward, look at' (some take it as 'address'), and ἐρέεινε is the imperative of ἐρεείνω 'ask'.")
 u(32,
  "For strangers these people do not very much put up with,\nnor, gladly welcoming, treat kindly whoever from elsewhere comes.",
  "For the people here do not much put up with strangers, nor do they gladly welcome and treat kindly whoever comes from elsewhere.",
@@ -152,7 +152,7 @@ u(54,
 u(56,
  "Nausithous first Poseidon the earth-shaker\nbegot, and Periboea, in form the best of women,\nthe youngest daughter of great-spirited Eurymedon,\nwho once over the high-spirited Giants was king.",
  "First Poseidon the earth-shaker and Periboea became the parents of Nausithous — Periboea the best of women in looks, the youngest daughter of great-spirited Eurymedon, who was once king over the high-spirited Giants.",
- "Ποσειδάων is the epic form of Ποσειδῶν, with ἐνοσίχθων 'earth-shaker'. γείνατο is the aorist middle of γείνομαι 'beget, bear', with both parents for subject, so 'became the parents of'; μὲν πρῶτα is 'first'. γυναικῶν εἶδος ἀρίστη is 'best of women in looks', εἶδος an accusative of respect. ὁπλοτάτη is 'youngest', and μεγαλήτορος 'great-spirited'. ὑπερθύμοισι is a dative plural in -οισι, 'high-spirited', the house word for ὑπέρθυμος; the context makes it a reproach against the Giants, but the fixed rendering is kept. Γιγάντεσσιν is a dative plural in -εσσιν, 'the Giants'.")
+ "Ποσειδάων is the epic form of Ποσειδῶν, with ἐνοσίχθων 'earth-shaker'. γείνατο is the aorist middle of γείνομαι 'beget, bear', with both parents for subject, so 'became the parents of'; μὲν πρῶτα is 'first'. γυναικῶν εἶδος ἀρίστη is 'best of women in looks', εἶδος an accusative of respect. ὁπλοτάτη is 'youngest', and μεγαλήτορος 'great-spirited'. ὑπερθύμοισι is a dative plural in -οισι, 'high-spirited', the usual word for ὑπέρθυμος; the context makes it a reproach against the Giants, but the fixed rendering is kept. Γιγάντεσσιν is a dative plural in -εσσιν, 'the Giants'.")
 u(60,
  "But he destroyed his wanton people, and himself perished;",
  "But he destroyed his wanton people and perished himself;",

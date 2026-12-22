@@ -108,8 +108,7 @@ UNITS = [
   'l': 'Afterwards the-Elamites rebellious became; to him, Açina, they-went; he king became in-Elam.',
   'i': 'Then the Elamites rose in revolt and went over to Açina, and he became king in Elam.',
   'n': ('The same three steps as in Gaumata’s story, and in every revolt that follows: the people become rebellious '
-        '(hamiçiyā abava), go over to the rebel (abiy avam ašiyava), and he becomes king. The singular verb abava goes '
-        'with the plural Ūvjiyā, as often.')},
+        '(hamiçiyā abava), go over to the rebel (abiy avam ašiyava), and he becomes king. With the plural Ūvjiyā the verbs are plural too: the final -n of the 3rd person plural is not written, so abava(n) “they became” and ašiyava(n) “they went” look like the singulars.')},
  {'ln': 16, 'words': W('utâ I martiya Bâbiruviya Naditabira nâma Ainairahyâ putra hauv udapatatâ Bâbirauv kâram avathâ adurujiya adam Nabuk(u)dracara amiy hya Nabunaitahyâ putra'),
   'l': 'And 1 man, a-Babylonian, Nidintu-Bel by-name, of-Ainaira son, he rose-up in-Babylon; the-people thus he-deceived: “I Nebuchadnezzar am, the of-Nabonidus son.”',
   'i': 'And a Babylonian named Nidintu-Bel, son of Ainaira, rose up in Babylon. He lied to the people: “I am Nebuchadnezzar, the son of Nabonidus.”',

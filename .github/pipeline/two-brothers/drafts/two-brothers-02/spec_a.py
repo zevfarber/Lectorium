@@ -303,7 +303,7 @@ UNITS = [
   'l': "what · this · wrong · great · which-said · to-me",
   'i': "What is this great wrong that you have said to me?",
   'n': ("iḫ pꜣy bṯꜣ ꜥꜣ 'what is this great wrong?': iḫ 'what?' as at line 24; pꜣy 'this', the demonstrative (G40, G1 and two "
-        "strokes), not the possessive article; bṯꜣ 'wrong, crime' is spelled b, t and a pot approximated by U30 tꜣ, with ꜣ, a "
+        "strokes), not the possessive article; btꜣ, for bṯꜣ 'wrong, crime', is spelled b, t and a pot approximated by U30 tꜣ, with ꜣ, a "
         "silent w, crossed strokes and the sparrow of bad things — Late Egyptian writes t for ṯ. i.ḏd n·i 'which was said to "
         "me': the relative form i.ḏd has no subject written, and the 'you' of the English is understood. i.ḏd runs across from "
         "papyrus page III to page IV.")},

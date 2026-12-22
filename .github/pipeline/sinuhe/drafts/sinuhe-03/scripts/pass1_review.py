@@ -112,7 +112,7 @@ put(29, 'i', 'cooked meat and roast fowl, besides the game of the desert.',
 sub(29, 'n', "Maspero 'chèvres sauvages': the game of the desert.", "Maspero 'chèvres sauvages': the beasts of the desert hills.")
 put(31, 'i', 'besides the catch of my hounds.', 'besides what my hounds brought in.')
 put(37, 'i', 'The messenger who went north, or south to the Residence, would halt (?) with me,',
-    'The messenger going north and going south to the Residence would halt (?) with me,')
+    'The messenger going north and going south to the Residence would stay with me,')
 put(43, 'i', 'I kept their movements in check (?).', 'I directed (?) their movements.')
 put(44, 'i', 'This ruler of Tjenu had me spend many years as the commander of his army.',
     'This ruler of Tjenu made me spend many years as commander of his army.')

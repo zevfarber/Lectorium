@@ -100,3 +100,7 @@ The 1855 volume carries corrections by Fausbøll that no earlier log mentions: "
 - v. 317 bhayadassīno: our note calls the long ī "probably a type fault", but his note on p. 399 lists "Bhayadassīno, cf. note on v. 94; A and B -dassino", so the long ī is his deliberate reading. That sentence of the 022 note is wrong.
 Still to come: 60, 12 -satī sotā (part 024); p. 442 vv. 338, 349, 350. The next establish and draft firings should read these pages and the notes to their verses.
 Decided meanwhile: nothing published is changed (a run does not reopen a published part unasked); from 023 on, the printed verse text stays in t and his corrections go into the establish log and, where they matter, the note. In 023 this concerns v. 323 (he calls the line corrupt; his conjecture attanā … danto is what 1900 prints) and v. 324 (kaṭukapabhedano). Zev: adopt the corrigenda of p. 467 in the text, since they are the editor's own corrections of this edition? Correct the v. 317 note?
+
+## 2026-12-22 · dhammapada-023 (draft) — vv. 323, 329–330, 332
+- v. 323: the 1855 line cannot be construed. Decided meanwhile: t keeps the print; l and i follow Fausbøll's own suggestion (attanā sudantena, danto dantena), said in the note. vv. 329–330 mātaṅgarañño: t keeps the print; l and i read mātaṅg’ araññe "in the forest" (commentary, 1900). Zev: keep the print in t in both places?
+- v. 332: matteyyatā etc. follow the commentary ("honouring one's mother …"); by form they could be "motherhood …", which the note leaves open. Zev: keep?

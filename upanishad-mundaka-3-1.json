@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. No second digital witness of this Upanishad was at hand; the drafter and reviewer check doubtful readings against Śaṅkara's commentary as quoted in it. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (मुण्डकोपनिषद्), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -955,21 +955,21 @@
   },
   {
    "v": true,
-   "t": "प्रणो ह्येष यः सर्वभूतैर्विभाति\nविजानन् विद्वान् भवते नातिवादी ।\nआत्मक्रीड आत्मरतिः क्रियावा-\nनेष ब्रह्मविदां वरिष्ठः ॥",
+   "t": "प्राणो ह्येष यः सर्वभूतैर्विभाति\nविजानन् विद्वान् भवते नातिवादी ।\nआत्मक्रीड आत्मरतिः क्रियावा-\nनेष ब्रह्मविदां वरिष्ठः ॥",
    "tr": "prāṇaḥ hi eṣaḥ yaḥ sarva-bhūtaiḥ vibhāti\nvijānan vidvān bhavate na ativādī\nātma-krīḍaḥ ātma-ratiḥ kriyāvān\neṣaḥ brahma-vidām variṣṭhaḥ",
    "words": [
     {
      "reading": "prāṇaḥ",
      "glyphs": [
       {
-       "s": "प्रणो",
+       "s": "प्राणो",
        "tr": "prāṇaḥ"
       }
      ],
      "morph": [
       {
        "lemma": "prāṇa",
-       "gloss": "breath, the vital breath; here the life of all that lives (prāṇaḥ: nom. sg. masc.; -aḥ + h- → -o h-; the print writes प्रणो for प्राणो, see the note)",
+       "gloss": "breath, the vital breath; here the life of all that lives (prāṇaḥ: nom. sg. masc.; -aḥ + h- → -o h-)",
        "g": [
         0
        ]
@@ -1276,7 +1276,7 @@
    "l": "For this (is) the breath which shines forth through all beings; knowing (this), the knower becomes no outtalker; having play in the Self, delight in the Self, active — this one (is) the best of the knowers of brahman.",
    "ln": 4,
    "i": "He is the life that shines out through all beings. The wise man who understands this does not talk on beyond it. His play is in the Self, his delight is in the Self, and he is active: such a one is the best of those who know brahman.",
-   "n": "The print has प्रणो, a misprint for प्राणो (prāṇaḥ), 'breath', as Śaṅkara reads (prāṇo hy eṣa), the same misprint as at 2.1.3–4 (mundaka-2-1, units 4 and 5); the reading gives prāṇaḥ. Hy eṣa is hi eṣaḥ. The breath here is the Lord of verses 2–3, the life by which all beings live and through which he shines out in them; sarvabhūtair vibhāti is sarvabhūtaiḥ vibhāti, 'shines forth through all beings'. Bhavate is a middle where the active bhavati is usual, the received form. Nātivādī is na ativādī: an ativādin is one who 'speaks beyond', who outdoes others in talk; Śaṅkara explains that one who knows all as the Self has nothing beyond it to speak of. Ātmakrīḍa ātmaratiḥ keeps the hiatus after ātmakrīḍaḥ has lost its visarga: two bahuvrīhis, 'whose play is in the Self, whose delight is in the Self', words the Chāndogya Upaniṣad (7.25.2) also uses. The line break splits क्रियावा- / नेष, which is kriyāvān eṣaḥ, the final -n of kriyāvān written at the start of the next line. Kriyāvat is 'active, given to works'; for Śaṅkara the works are knowledge, meditation and detachment, not the rites. Brahmavidāṃ variṣṭhaḥ is a genitive with a superlative, 'the best of the knowers of brahman'."
+   "n": "Hy eṣa is hi eṣaḥ. The breath here is the Lord of verses 2–3, the life by which all beings live and through which he shines out in them; sarvabhūtair vibhāti is sarvabhūtaiḥ vibhāti, 'shines forth through all beings'. Bhavate is a middle where the active bhavati is usual, the received form. Nātivādī is na ativādī: an ativādin is one who 'speaks beyond', who outdoes others in talk; Śaṅkara explains that one who knows all as the Self has nothing beyond it to speak of. Ātmakrīḍa ātmaratiḥ keeps the hiatus after ātmakrīḍaḥ has lost its visarga: two bahuvrīhis, 'whose play is in the Self, whose delight is in the Self', words the Chāndogya Upaniṣad (7.25.2) also uses. The line break splits क्रियावा- / नेष, which is kriyāvān eṣaḥ, the final -n of kriyāvān written at the start of the next line. Kriyāvat is 'active, given to works'; for Śaṅkara the works are knowledge, meditation and detachment, not the rites. Brahmavidāṃ variṣṭhaḥ is a genitive with a superlative, 'the best of the knowers of brahman'."
   },
   {
    "v": true,
@@ -1948,8 +1948,8 @@
   },
   {
    "v": true,
-   "t": "बृहच्च तद् दिव्यमचिन्त्यरूपं\nसूक्ष्माच्च तत् सूक्ष्मतरं विभाति ।\nदूरात् सुदूरे तदिहान्तिके च\nपश्यन्त्विहैव निहितं गुहायाम् ॥",
-   "tr": "bṛhat ca tat divyam acintya-rūpam\nsūkṣmāt ca tat sūkṣmataram vibhāti\ndūrāt su-dūre tat iha antike ca\npaśyantu iha eva nihitam guhāyām",
+   "t": "बृहच्च तद् दिव्यमचिन्त्यरूपं\nसूक्ष्माच्च तत् सूक्ष्मतरं विभाति ।\nदूरात् सुदूरे तदिहान्तिके च\nपश्यत्स्विहैव निहितं गुहायाम् ॥",
+   "tr": "bṛhat ca tat divyam acintya-rūpam\nsūkṣmāt ca tat sūkṣmataram vibhāti\ndūrāt su-dūre tat iha antike ca\npaśyatsu iha eva nihitam guhāyām",
    "words": [
     {
      "reading": "bṛhat ca",
@@ -2206,17 +2206,17 @@
      ]
     },
     {
-     "reading": "paśyantu iha eva",
+     "reading": "paśyatsu iha eva",
      "glyphs": [
       {
-       "s": "पश्यन्त्विहैव",
-       "tr": "paśyantu iha eva"
+       "s": "पश्यत्स्विहैव",
+       "tr": "paśyatsu iha eva"
       }
      ],
      "morph": [
       {
        "lemma": "dṛś",
-       "gloss": "to see (paśyantu: present imperative 3rd pl. 'let them see'; -u + i- → -v i-; for the reading paśyatsu 'in those who see', see the note)",
+       "gloss": "to see (paśyat: present participle 'seeing'; paśyatsu: loc. pl. masc. 'in those who see'; -u + i- → -v i-)",
        "g": [
         0
        ]
@@ -2280,14 +2280,14 @@
      ]
     }
    ],
-   "l": "Vast (is) that, divine, of unthinkable form; and than the subtle that shines forth subtler; farther than the far, and that (is) here, near; let them see (it) set right here in the cave.",
+   "l": "Vast (is) that, divine, of unthinkable form; and than the subtle that shines forth subtler; farther than the far, and that (is) here, near; in those who see, set right here in the cave.",
    "ln": 7,
-   "i": "It is vast and divine, its form beyond thought, and it shines out finer than the finest. It is farther than the farthest, and it is here, close at hand: let them see it, set right here in the cave.",
-   "n": "Bṛhac ca tad divyam is bṛhat ca tat divyam, -t + c- → -c c- and -t + d- → -d d-, the d printed apart; acintyarūpa, 'of unthinkable form', is a bahuvrīhi. Sūkṣmāc ca tat sūkṣmataram is 'and subtler than the subtle', the ablative of comparison, as aṇor aṇīyān at Kaṭha 1.2.20. Dūrāt sudūre, 'farther than the far', and ihāntike, iha antike, 'here, near', make the paradox of Īśa 5, 'it is far, it is near': far for those who do not know it, near for those who do. पश्यन्त्विहैव is paśyantu iha eva, 'let them see (it) right here', paśyantu an imperative; the text as Śaṅkara comments on it reads पश्यत्स्विहैव, paśyatsu iha eva, 'in those who see, right here', a locative plural, and the print's form may be a misprint for it. Since paśyantu makes sense as it stands, it is kept and translated here, and the doubt is left open; either way, what is farthest is set in the cave of the heart. Nihitaṃ guhāyām, 'placed in the cave', is the phrase of 2.1.10."
+   "i": "It is vast and divine, its form beyond thought, and it shines out finer than the finest. It is farther than the farthest, and it is here, close at hand, set right here in the cave of the heart of those who see.",
+   "n": "Bṛhac ca tad divyam is bṛhat ca tat divyam, -t + c- → -c c- and -t + d- → -d d-, the d printed apart; acintyarūpa, 'of unthinkable form', is a bahuvrīhi. Sūkṣmāc ca tat sūkṣmataram is 'and subtler than the subtle', the ablative of comparison, as aṇor aṇīyān at Kaṭha 1.2.20. Dūrāt sudūre, 'farther than the far', and ihāntike, iha antike, 'here, near', make the paradox of Īśa 5, 'it is far, it is near': far for those who do not know it, near for those who do. Paśyatsv ihaiva is paśyatsu iha eva, 'in those who see, right here': paśyatsu is a present participle in the locative plural, as Śaṅkara explains it. What is farthest is set in the cave of the heart. Nihitaṃ guhāyām, 'placed in the cave', is the phrase of 2.1.10."
   },
   {
    "v": true,
-   "t": "न चक्षुषा गृह्यते नापि वाचा\nनान्यैर्देवैस्तपसा कर्मण वा ।\nज्ञानप्रसादेन विशुद्धसत्त्व-\nस्ततस्तु तं पश्यते निष्कलं\nध्यायमानः ॥",
+   "t": "न चक्षुषा गृह्यते नापि वाचा\nनान्यैर्देवैस्तपसा कर्मणा वा ।\nज्ञानप्रसादेन विशुद्धसत्त्व-\nस्ततस्तु तं पश्यते निष्कलं\nध्यायमानः ॥",
    "tr": "na cakṣuṣā gṛhyate na api vācā\nna anyaiḥ devaiḥ tapasā karmaṇā vā\njñāna-prasādena viśuddha-sattvaḥ\ntataḥ tu tam paśyate niṣkalam\ndhyāyamānaḥ",
    "words": [
     {
@@ -2431,14 +2431,14 @@
      "reading": "karmaṇā",
      "glyphs": [
       {
-       "s": "कर्मण",
+       "s": "कर्मणा",
        "tr": "karmaṇā"
       }
      ],
      "morph": [
       {
        "lemma": "karman",
-       "gloss": "act, work, ritual work (karmaṇā: instr. sg. neut. 'by work'; the print writes कर्मण for कर्मणा, see the note)",
+       "gloss": "act, work, ritual work (karmaṇā: instr. sg. neut. 'by work')",
        "g": [
         0
        ]
@@ -2627,7 +2627,7 @@
    "l": "Not by the eye is (he) grasped, nor by speech, nor by the other gods, by austerity or by work; by the clearness of knowledge, (one) whose being (is) purified, then indeed sees him, the partless, meditating.",
    "ln": 8,
    "i": "He is not grasped by the eye, nor by speech, nor by the other senses, nor by austerity or ritual work. When knowledge grows clear and a man's being is made pure, then, in meditation, he sees him, the one without parts.",
-   "n": "The print has कर्मण, a misprint for कर्मणा (karmaṇā), 'by work', the instrumental beside tapasā, as Śaṅkara reads; karmaṇa is no form of karman. The reading gives karmaṇā. Nāpi is na api, 'nor'; nānyair devais tapasā is na anyaiḥ devaiḥ tapasā: the 'other gods' are, for Śaṅkara, the other senses, as the devāḥ of Īśa 4. Jñānaprasāda, 'the clearness of knowledge', is the understanding made clear when the stains of desire are gone. The line break splits विशुद्धसत्त्व- / स्ततस्तु, which is viśuddhasattvaḥ tataḥ tu, the s of -as t- printed at the start of the next line; viśuddhasattva is a bahuvrīhi, 'one whose being is purified', sattva here the mind, the inner being. Paśyate is the middle again, as in verse 3. Niṣkala, 'without parts', is said of brahman at 2.2.9. The print sets ध्यायमानः, 'meditating', on a line of its own, so the verse has five lines; the participle goes with the subject of paśyate: the purified man sees him as he meditates."
+   "n": "Nāpi is na api, 'nor'; nānyair devais tapasā is na anyaiḥ devaiḥ tapasā: the 'other gods' are, for Śaṅkara, the other senses, as the devāḥ of Īśa 4. Jñānaprasāda, 'the clearness of knowledge', is the understanding made clear when the stains of desire are gone. The line break splits विशुद्धसत्त्व- / स्ततस्तु, which is viśuddhasattvaḥ tataḥ tu, the s of -as t- printed at the start of the next line; viśuddhasattva is a bahuvrīhi, 'one whose being is purified', sattva here the mind, the inner being. Paśyate is the middle again, as in verse 3. Niṣkala, 'without parts', is said of brahman at 2.2.9. The print sets ध्यायमानः, 'meditating', on a line of its own, so the verse has five lines; the participle goes with the subject of paśyate: the purified man sees him as he meditates."
   },
   {
    "v": true,
@@ -3335,7 +3335,7 @@
    "l": "Whatever world (one) whose being (is) purified pictures with the mind, and whatever desires he desires, that very world he wins, and those desires; therefore one desiring prosperity should honour the knower of the Self.",
    "ln": 10,
    "i": "Whatever world the man whose being is pure calls up in his mind, and whatever he desires, that world he wins, and those desires. So whoever wants to prosper should honour the one who knows the Self.",
-   "n": "Yaṃ yaṃ … taṃ taṃ is a doubled relative with its doubled correlative, 'whatever world … that very world'. Saṃvibhāti is sam-vi-bhā, 'shine, appear', here 'make appear in the mind, picture'; Śaṅkara takes it as resolving upon, for oneself or for another. Yāṃś ca and tāṃś ca are yān ca and tān ca, -n + c- → -ṃś c-; the line break splits कामां- / स्तस्मादात्मज्ञं, which is kāmān tasmāt ātmajñam, -n + t- → -ṃs t-, the s printed at the start of the next line. Jayate is the middle again, as in verse 6. Hy arcayet is hi arcayet, the optative of the causative of arc, 'should honour'; the print leaves its -t unvoiced before bhūtikāmaḥ, where sandhi gives arcayed bhūtikāmaḥ. Bhūtikāma, 'desiring prosperity', is a bahuvrīhi. The knower whose mind is pure gains whatever he wills, so whoever seeks well-being should honour and serve him."
+   "n": "Yaṃ yaṃ … taṃ taṃ is a doubled relative with its doubled correlative, 'whatever world … that very world'. Saṃvibhāti is sam-vi-bhā, 'shine, appear', here 'make appear in the mind, picture'; Śaṅkara takes it as resolving upon, for oneself or for another. Yāṃś ca and tāṃś ca are yān ca and tān ca, -n + c- → -ṃś c-; the line break splits कामां- / स्तस्मादात्मज्ञं, which is kāmān tasmāt ātmajñam, -n + t- → -ṃs t-, the s printed at the start of the next line. Jayate is the middle again, as in verse 6 (some old editions print jāyate). Hy arcayet is hi arcayet, the optative of the causative of arc, 'should honour'; the print leaves its -t unvoiced before bhūtikāmaḥ, where sandhi gives arcayed bhūtikāmaḥ. Bhūtikāma, 'desiring prosperity', is a bahuvrīhi. The knower whose mind is pure gains whatever he wills, so whoever seeks well-being should honour and serve him."
   },
   {
    "v": true,

@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998), in source/witness/; a note gives that text's reading wherever it differs in a word. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998); a note gives that text's reading wherever it differs in a word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -6553,8 +6553,8 @@
   },
   {
    "v": true,
-   "t": "देवैरत्रापि विचिकित्सितं किल\nत्वं च मृत्यो यन्न सुज्ञेयमात्थ ।\nवक्ता चास्य त्वादृगन्यो न लभ्यो\nनान्यो वरस्तुल्य एतस्य कश्चित् ॥",
-   "tr": "devaiḥ atra api vicikitsitam kila\ntvam ca mṛtyo yat na su-jñeyam āttha\nvaktā ca asya tvādṛk anyaḥ na labhyaḥ\nna anyaḥ varaḥ tulyaḥ etasya kaḥ cit",
+   "t": "देवैरत्रापि विचिकित्सितं किल\nत्वं च मृत्यो यन्न सुविज्ञेयमात्थ ।\nवक्ता चास्य त्वादृगन्यो न लभ्यो\nनान्यो वरस्तुल्य एतस्य कश्चित् ॥",
+   "tr": "devaiḥ atra api vicikitsitam kila\ntvam ca mṛtyo yat na su-vijñeyam āttha\nvaktā ca asya tvādṛk anyaḥ na labhyaḥ\nna anyaḥ varaḥ tulyaḥ etasya kaḥ cit",
    "words": [
     {
      "reading": "devaiḥ atra api",
@@ -6705,11 +6705,11 @@
      ]
     },
     {
-     "reading": "su-jñeyam āttha",
+     "reading": "su-vijñeyam āttha",
      "glyphs": [
       {
-       "s": "सुज्ञेयमात्थ",
-       "tr": "su-jñeyam āttha"
+       "s": "सुविज्ञेयमात्थ",
+       "tr": "su-vijñeyam āttha"
       },
       {
        "s": "।",
@@ -6726,8 +6726,8 @@
        ]
       },
       {
-       "lemma": "jñā",
-       "gloss": "to know (jñeya: gerundive 'to be known'; su-jñeyam: nom. sg. neut. 'easy to know')",
+       "lemma": "vi-jñā",
+       "gloss": "to understand, know (vijñeya: gerundive 'to be understood'; su-vijñeyam: nom. sg. neut. 'easy to understand')",
        "g": [
         0
        ]
@@ -6949,7 +6949,7 @@
    "l": "Even by the gods here, indeed, (it) was doubted, and you, Death, say that (it is) not easy to know; and a teacher of it like you, another, is not to be found; no other boon at all is equal to this.",
    "ln": 22,
    "i": "'Even the gods had their doubts about this, they say, and you yourself, Death, say it is not easy to understand. But no other teacher of it like you is to be found, and no other boon is equal to this one.'",
-   "n": "Naciketas throws Yama's words back at him. Kila marks report, 'so it is said'; yan na sujñeyam āttha is yat na sujñeyam āttha, -t + n- → -n n-, āttha being the perfect of ah 'say' used as a present, 'you say'. Tvādṛg anyo is tvādṛk anyaḥ, 'another such as you', -k + a- → -g a-; labhyaḥ is a gerundive, 'to be found'. Tulya 'equal' takes the genitive etasya, 'to this'; kaścit with na is 'none at all'. The difficulty Yama gives as his reason to refuse becomes the boy's reason to insist: a hard question needs the one teacher who can answer it."
+   "n": "Naciketas throws Yama's words back at him. Kila marks report, 'so it is said'; yan na suvijñeyam āttha is yat na suvijñeyam āttha, -t + n- → -n n-, āttha being the perfect of ah 'say' used as a present, 'you say'. Tvādṛg anyo is tvādṛk anyaḥ, 'another such as you', -k + a- → -g a-; labhyaḥ is a gerundive, 'to be found'. Tulya 'equal' takes the genitive etasya, 'to this'; kaścit with na is 'none at all'. The difficulty Yama gives as his reason to refuse becomes the boy's reason to insist: a hard question needs the one teacher who can answer it."
   },
   {
    "v": true,

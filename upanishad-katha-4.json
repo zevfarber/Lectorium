@@ -10,7 +10,7 @@
  "langCode": null,
  "script": "devanagari",
  "numbering": "stanza",
- "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/द्वितीयोध्यायः/प्रथमवल्ली), fetched 2026-11-20 and kept in the repository; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) are listed in source/manifest.json and change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998), in source/witness/; a note gives that text's reading wherever it differs in a word. Collation against a pre-1930 printed edition is still to be done. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
+ "source": "Text: the received (vulgate) text as given by Sanskrit Wikisource (कठोपनिषत्/द्वितीयोध्यायः/प्रथमवल्ली), fetched 2026-11-20; the few changes made to it (a missing verse number supplied, one verse split across two blocks rejoined, page headings dropped) change no word. Collated against the GRETIL text of the Kaṭha (input by the Vienna University Student Team, after Olivelle 1998); a note gives that text's reading wherever it differs in a word. Checked word by word against two printed editions, Twenty-eight Upanishads (Bombay: Nirnaya Sagar Press, 1906) and B. D. Basu's edition (Allahabad: Panini Office, 1911), and corrected from them; where they print another accepted reading, the note says so. Transliteration: IAST. The reading under each word gives the words with sandhi undone and compound members hyphenated, in the manner of the traditional pada-pāṭha. Pronunciation convention: classical Sanskrit as described in Whitney's Sanskrit Grammar (1889); audio read by Google's Kannada voice from the text converted letter for letter into Kannada script, every written vowel sounded. Translations made fresh from the Sanskrit with Monier-Williams (1899), Apte (1890) and Śaṅkara's commentaries for the traditional sense; no modern translation consulted.",
  "sentences": [
   {
    "v": true,
@@ -3069,8 +3069,8 @@
   },
   {
    "v": true,
-   "t": "अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।\nईशानं भूतभव्यस्य न ततो विजुगुप्सते ।\nएतद्वै तत् ॥",
-   "tr": "aṅguṣṭha-mātraḥ puruṣaḥ madhye ātmani tiṣṭhati\nīśānam bhūta-bhavyasya na tataḥ vijugupsate\netat vai tat",
+   "t": "अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।\nईशानो भूतभव्यस्य न ततो विजुगुप्सते ।\nएतद्वै तत् ॥",
+   "tr": "aṅguṣṭha-mātraḥ puruṣaḥ madhye ātmani tiṣṭhati\nīśānaḥ bhūta-bhavyasya na tataḥ vijugupsate\netat vai tat",
    "words": [
     {
      "reading": "aṅguṣṭha-mātraḥ",
@@ -3175,17 +3175,17 @@
      ]
     },
     {
-     "reading": "īśānam",
+     "reading": "īśānaḥ",
      "glyphs": [
       {
-       "s": "ईशानं",
-       "tr": "īśānam"
+       "s": "ईशानो",
+       "tr": "īśānaḥ"
       }
      ],
      "morph": [
       {
        "lemma": "īś",
-       "gloss": "to rule, be master (īśāna: present participle middle 'ruling', used as a noun, 'lord'; īśānam: acc. sg. masc., as in verse 5; the witness reads the nominative īśāno)",
+       "gloss": "to rule, be master (īśāna: present participle middle 'ruling', used as a noun, 'lord'; īśānaḥ: nom. sg. masc.; -aḥ + bh- → -o bh-)",
        "g": [
         0
        ]
@@ -3327,10 +3327,10 @@
      ]
     }
    ],
-   "l": "A Person the size of a thumb stands in the middle of the self (the body). (Knowing him as) the lord of what has been and what is to be, after that one does not shrink away. This, truly, is That.",
+   "l": "A Person the size of a thumb stands in the middle of the self (the body). (He is) the lord of what has been and what is to be; after (knowing) that one does not shrink away. This, truly, is That.",
    "ln": 12,
-   "i": "A Person no bigger than a thumb stands in the middle of the body. One who knows him as lord of what has been and what will be shrinks from nothing after that. This, truly, is That.",
-   "n": "Aṅguṣṭhamātraḥ is aṅguṣṭha-mātraḥ, 'having the measure of a thumb'. Śaṅkara explains the size by the place: the lotus of the heart is about the size of a thumb, and the Self, known within the mind that sits there, is spoken of as that size, as the space inside a bamboo joint is spoken of as the size of the joint. Madhya ātmani is madhye ātmani, the -e becoming -a before ā- with the hiatus kept; ātman here is the body. The second line repeats verse 5, and the print keeps its accusative īśānam, which has nothing to govern it here unless 'knowing (him)' is carried over from verse 5, as the translation does. The witness reads īśāno, the nominative, 'the lord', in apposition to the Person as in verse 13. The print's īśānaṃ may be a slip carried over from verse 5; it is left as printed."
+   "i": "A Person no bigger than a thumb stands in the middle of the body. He is the lord of what has been and what will be, and one who knows him shrinks from nothing after that. This, truly, is That.",
+   "n": "Aṅguṣṭhamātraḥ is aṅguṣṭha-mātraḥ, 'having the measure of a thumb'. Śaṅkara explains the size by the place: the lotus of the heart is about the size of a thumb, and the Self, known within the mind that sits there, is spoken of as that size, as the space inside a bamboo joint is spoken of as the size of the joint. Madhya ātmani is madhye ātmani, the -e becoming -a before ā- with the hiatus kept; ātman here is the body. The second line echoes verse 5, but with īśāno, the nominative, 'the lord', in apposition to the Person, as in verse 13, where verse 5 has the accusative."
   },
   {
    "v": true,

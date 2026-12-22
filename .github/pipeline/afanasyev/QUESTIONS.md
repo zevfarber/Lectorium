@@ -71,3 +71,6 @@
 - p. 147, the second «высятъ»: the last letter is a broken sort that looks like ь. Read as ъ (the first «высятъ», a few lines above, is clear); not emended.
 - p. 148 «не осталось отъ ней слѣда, ни памяти» (no «ни» before «слѣда») and p. 147 «говоритъ тоже» (one word) are kept as printed, not emended.
 - belaya-utochka, decided meanwhile: titleEn is "The Little White Duck" (was "The White Duckling" in the plan): уточка is a fond word for a grown duck. Uncertain senses are said to be so in the notes: «пласточки» (from пластъ?), «огни калиновые», who «велите» is addressed to. The global override темну→тёмну assumes the stress тёмну; a tale with the folk stress темну́ would need another way.
+
+## 2026-12-22 · second reading of baran-kozel-volki-i-medved
+- Second reading agrees with the first everywhere; no emends. p. 82 «накосить»: a slanting stroke high above the gap between и and т is taken as a stray mark (a displaced accent on и cannot be wholly excluded). «въ кулю» beside «въ кулѣ», «цѣлой» beside «цѣлый» are as printed.

@@ -520,6 +520,50 @@
    "score": "Machine check (sounds heard as intended): A 82%; B 84%; C 82%. Best: B."
   },
   {
+   "id": "orphan-story",
+   "title": "The Story of an Orphan (Nancy Woodman)",
+   "language": "Navajo",
+   "story": "orphan-story-01",
+   "convention": "Navajo (Diné bizaad) as native speakers of Arizona say it: an acute accent marks high tone, a hook under a vowel marks it nasal, double vowels are long, ʼ is a glottal stop, tʼ kʼ tsʼ chʼ tłʼ are ejectives, ł is a breathed l as Welsh ll, gh is a soft voiced sound at the back of the mouth, zh is the s in 'measure'.",
+   "shown": "Tʼah ʼánístsʼíísígo shimá ńtʼééʼ ʼádin jiní. Tʼáadoo yiiłtsą́ą́ dóó tʼáadoo baa ʼáhoniizį́į́ʼ da. Tʼah shį́į́ ʼawééʼ nishłį́įgo shimá ʼádin. Shizhéʼé tʼéiyá hólǫ́. Shimá sání dóʼ hólǫ́. Ńléí shimá ʼádin silį́į́ʼ dóó shį́į́ haʼátʼéego shį́į́ shiyaa hazlį́į́ʼ, hóla.",
+   "en": "While I was still small my mother died, they say. I never saw her, and I never knew of her. I must still have been a baby when she was gone. There was only my father. There was my grandmother too. How I grew up after my mother was gone, I do not know.",
+   "A": {
+    "label": "German voice with the nearest sounds (no ejectives, ł, glottal stop, nasal vowels or tone)",
+    "voice": "de-DE-Wavenet-B",
+    "sent": "tah anɪstsiːsɪgo ʃɪma nte adɪn dʒɪnɪ taːdo jiːltsaː do taːdo baː ahoniːziː da tah ʃiː awe nɪʃliːgo ʃɪma adɪn ʃɪʒɛɛ tɛɪja holo ʃɪma sanɪ do holo nlɛɪ ʃɪma adɪn sɪliː do ʃiː haatego ʃiː ʃɪjaː hazliː hola",
+    "ok": true,
+    "phones": {
+     "heard": "t a h a n s ts i s i ɡ o ʃ i m a n t i a d e n dʒ e n e t a d oː j iː ts aː d o t a d uː b a ʔ a h u n i z i d a t a h ʃ iː a w u j i n i ʃ l i ɡ o ʃ m a a d e n ʃ e ʃ e e t e i j a h l o ʃ i m a s a n e d oː h o l o l eː ʃ i m a ʔ a d e n s i l i d o ʃ i h aː t i ɡ o ʃ iː ʃ i j a h a z l iː h uː l a",
+     "accuracy": 0.787,
+     "key": [
+      15,
+      26
+     ],
+     "missed": [
+      "ʔ"
+     ]
+    }
+   },
+   "B": {
+    "label": "Gemini voice, told the pronunciation in words",
+    "ok": true,
+    "sent": "Tʼah ʼánístsʼíísígo shimá ńtʼééʼ ʼádin jiní. Tʼáadoo yiiłtsą́ą́ dóó tʼáadoo baa ʼáhoniizį́į́ʼ da. Tʼah shį́į́ ʼawééʼ nishłį́įgo shimá ʼádin. Shizhéʼé tʼéiyá hólǫ́. Shimá sání dóʼ hólǫ́. Ńléí shimá ʼádin silį́į́ʼ dóó shį́į́ haʼátʼéego shį́į́ shiyaa hazlį́į́ʼ, hóla.",
+    "phones": {
+     "heard": "t a a n i s ts i5 s iː ɡ o ɕ i m a ə n t e a d ɪ n dʒ i n i t a d uː j iː l ts a ɡ o d o t a d uː b a aʊ h o n iː z i5 j i d e t a ɕ i5 i ɕ i a w ei5 n i ɕ l i ŋ n i ɡ o ɕ i5 m ɑ5 a d i n ɕ i5 ʒ i.5 e t e j iɑ5 x o l ɕ i m a s a n iː d o x l ə l eɪ ɕ i m a ɑ5 d i n s i l iː d o ɕ i5 ɕ i5 h a t eɪ ɡ o ɕ i ɕ i5 j a h a z l iː j i h ɔ l a",
+     "accuracy": 0.731,
+     "key": [
+      12,
+      26
+     ],
+     "missed": [
+      "ʃ",
+      "ʔ"
+     ]
+    }
+   },
+   "score": "Machine check (sounds heard as intended): A 79%, distinctive sounds 15 of 26; B 73%, distinctive sounds 12 of 26. Best: A."
+  },
+  {
    "id": "king-list",
    "title": "Sumerian King List",
    "language": "Sumerian",

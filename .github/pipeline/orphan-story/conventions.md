@@ -56,7 +56,10 @@ are ours, made without a Navajo speaker, and some are uncertain; corrections fro
   add no ceremonial detail. No `fig` images.
 
 ## Audio
-None yet. Chosen by the phoneme check (`voices_pilot.py`, work id `orphan-story`; higher score wins). The run never builds audio.
+None yet. Phoneme check 2026-12-22 on the opening paragraph: German carrier voice (`navajo_g2p.py`) 79%, Gemini 73%. But
+the check does not score tone, nasal vowels or ejectives, and the carrier has none of them, nor ł or the glottal stop: in
+Navajo these tell words apart. So the text ships without a voice until the owner decides (a Navajo reader's recording is
+the better answer). The run never builds audio.
 
 ## House renderings
 (added by publishing runs)

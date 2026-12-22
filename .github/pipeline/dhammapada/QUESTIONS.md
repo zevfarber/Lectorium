@@ -108,3 +108,8 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 ## 2026-12-22 · dhammapada-024 (establish) — corrigendum to v. 339; a wrong verse number in the 023 entry
 - v. 339: 1855 prints chattiṃsatīsotā as one word; Fausbøll's corrigenda (p. 467) divide it, -satī sotā. Decided meanwhile, as for 023: t keeps the print, the letters being the same; his division goes into the note. It belongs with the open question about adopting the p. 467 corrigenda.
 - Correction to the 023 (establish) entry above: the p. 442 emendation listed there under v. 338 is for v. 388 (pabbājayam for pabbājay; the small figures are blurred, but the word stands in v. 388). It concerns part 026, not 024. The other two hold: v. 349 tasiṇā for taṇhā, v. 350 viyantikāhiti for vyantikāhiti, both for the metre.
+
+## 2026-12-22 · dhammapada-024 (draft) — vv. 339, 344, 352
+- v. 339: chattiṃsatīsotā manāpassa vanā bhusā. Decided meanwhile: t keeps the print; l and i take vanā as a feminine singular, "desire", with the other two words agreeing, as the commentary Fausbøll prints does. His corrigendum (-satī sotā) and the 1900 manāpassavanā ("the thirty-six streams, flowing to what pleases, are strong") are smoother and are told in the note. Zev: keep the print's construal, or follow 1900 in l and i?
+- v. 344: nibbanato (1900 nibbanatho, "free of the thicket"). Decided meanwhile: l and i follow Fausbøll's 1855 note (= nibbānato), keeping the forest pun of v. 283; this is the least certain line of the part, and the note gives the easier 1900 reading. Zev: keep?
+- v. 352: mahāpuriso is in all Fausbøll's manuscripts, but he calls it a gloss and brackets it in 1900. Decided meanwhile: kept in t and translated, with the note saying so. Zev: keep?

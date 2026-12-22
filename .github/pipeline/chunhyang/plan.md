@@ -20,7 +20,7 @@
 | chunhyang-015 | The love song: what each will become after death | scan 0029-L to 0031-R | published |
 | chunhyang-016 | The love games: the jeong song, the palace song, and piggyback | scan 0031-L to 0033-R | published |
 | chunhyang-017 | Piggyback, and the game of guessing what she is | scan 0033-L to 0035-R | published |
-| chunhyang-018 |  | scan 0035-L to 0037-R | todo |
+| chunhyang-018 | Sour apricots, her turn to carry him, and the riding song | scan 0035-L to 0037-R | established |
 | chunhyang-019 |  | scan 0037-L to 0039-R | todo |
 | chunhyang-020 |  | scan 0039-L to 0041-R | todo |
 | chunhyang-021 |  | scan 0041-L to 0043-R | todo |

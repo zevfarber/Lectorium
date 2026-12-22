@@ -30,3 +30,15 @@ columns by half a page at 1.9×, doubtful glyphs at 1.7× more. 13 columns on ev
 - 0035-R c1 갓ᄭᅳᆫ (ᄭᅳᆫ / ᄭᅩᆫ); c2 경{행}으, 지환 벌; c4 {대}모 간 큰; c4–5 광{해}왕 (廣利王 expected); c5 산호 그 (a small ㄱ over ㅡ at
   the foot of the column; 산호도 would fit the sense); c8 기올잇가; c10 먹그랴고; c11 {생}율 (율 cut short at the foot, looks
   like 윤; 숙율 in c12 is plain); c13 드난 칼노.
+
+## Review corrections (2026-12-22)
+The reviewer compared every column with the images; no column skipped. Four readings corrected in source/established/chunhyang-017.json:
+- 0034-R c3 · 오식 → **오ᄉᆡᆨ**: a separate dot under the right leg of ㅅ, as in ᄉᆡᆼ (0035-R c7).
+- 0034-L c4 · 육츌기계 → **육츌기게**: one tick; 나계, 곱계, 계집 have two.
+- 0034-L c11 · 안이여든 → **안이녀든**: ㄴ with two ticks, no circle (the 안이여든 of 0035-R c7 stays).
+- 0035-R c9 · 네 어만이 → **너 어만이**: one stem, as in 너을 below it.
+Re-pinned 23b6bb9117e1; packet rerun.
+Still doubtful: 헐신 (0033-L c1); 그 (0035-R c5, foot); ᄉᆡᆼ율 (0035-R c11, foot); 구〻 (0033-L c12, foot), whose sign is a plain ㄷ shape and
+not the double wedge of the other repeat marks. 
+Word division (after pass 1): 0033-L c10 · 어툰 난 → **어툰난**, one word like 늠논난 / 늠노난 in the same list (= 어르는, a reading of
+the sense; the ㅌ is plain). Established text re-pinned, packet rerun.

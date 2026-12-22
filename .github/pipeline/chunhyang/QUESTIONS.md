@@ -37,3 +37,6 @@
 ## 2026-12-22 — chunhyang-017 (established)
 - The pin check refused every run of three repeat marks, but the print has four after 버셔라 and three after 흐르릉. Decided meanwhile: hooks.py accepts such a run only for words the reader confirmed on the image and listed in the established file's "marksChecked"; all others are still refused.
 - About 25 readings are unsure (establish-log.md "Unsure readings"). Decided meanwhile: best reading pinned; the draft firing's reviewer checks every listed item on the image and corrects/re-pins, as for 010–016.
+
+## 2026-12-22 — chunhyang-017 (published)
+- Readings still doubtful in the print: 헐신 (0033-L c1, first syllable oddly cut; 훨신 possible), 구〻 (0033-L c12 foot: the mark looks like a bare ㄷ), 산호 그 (0035-R c5 foot), ᄉᆡᆼ율 (0035-R c11 foot, the final cut short; read from 숙율 in c12). Clear in the print, sense unexplained or unsure: 어툰난 (taken as 어르는), 오송간 (五松 / 梧松), 잡치고, 복ᄶᅵᆷᄒᆞ야, 한ᄭᅳᆺ (한껏 / 한끝), 순금장 (欌 / 帳), 간 큰, 반간지. Decided meanwhile: printed as read, l/i hedge, notes say so (ᄉᆡᆼ율 only in the records). Re-read when convenient.

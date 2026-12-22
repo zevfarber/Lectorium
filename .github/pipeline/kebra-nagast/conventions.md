@@ -17,6 +17,11 @@ Distilled from the project's `geez-kebra-nagast-conventions.md` (2026-07-23) and
   each part's `source` carries the notice. This ends only when the Geʿez is our own transcription of the 1905 pages.
   Only ch. 82 and the opening of ch. 1 have been compared with print.
 
+- **Own transcription (from 2026-12-22):** `established/chNNN.txt` holds our reading of the 1905 pages, line by line (Univ.
+  Bonn scan 7639171, public domain). Readers work blind from page images only; the typed file is compared by script
+  afterwards and only sends us back to the page. Done: ch. 30 (8 slips found in the typed file, 4 of them ቤ typed as በ).
+  Watch ኣ/አ (ኣ has the shorter left leg), ፮/፯, and faint ፀ.
+
 ## Data model
 Words model with a MECHANICAL interlinear (`hooks.py`): the drafter writes sense-units `{t, l, i, n, p?}`;
 the build makes each word's per-sign transliteration from Unicode names, the word `reading` (schwa rule:

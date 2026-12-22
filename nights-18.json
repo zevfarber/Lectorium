@@ -12,20 +12,19 @@
  "workEn": "The Thousand and One Nights",
  "part": "Night 18",
  "source": "William Hay Macnaghten, ed., The Alif Laila, or Book of the Thousand Nights and One Night, vol. 1, Calcutta 1839 (“Calcutta II”), printed pp. 128–139 (Night 18, continuing directly from nights-17), transcribed from the 300 ppi scan (archive.org aliflailaorbooko01macn) by the editors' own transcription. The edition prints the prose essentially unpointed: ALL VOCALIZATION (tashkīl) IS EDITORIAL — ours, not the edition's — and the alphabet button strips it back to the bare rasm as Macnaghten prints it, except where a clear misprint has been corrected (each is noted). Romanization is simplified IJMES. Spelling, including the edition’s Middle Arabic forms, is preserved; clear misprints are corrected in the text, and the note on each gives the print’s reading. Obscure or doubtful forms are kept as printed, vocalized by evident sense and flagged in the notes. Read-aloud audio is a Modern Standard Arabic reading of this vocalised text, synthesized by machine, with word-by-word timing generated the same way.",
- "about": "Night 18 closes the youngest sister's tale (the serpent-jinn, the two sisters turned into black dogs, and the daily beating) and gives the tale of the second lady, whose scarred body the caliph asks about. A wealthy widow, she is lured by an old woman to a splendid house and married to a handsome youth on his oath that she look at no other man; a shopkeeper's price for cloth is a kiss, he bites her cheek, and her husband, discovering the wound, has her beaten by slaves and left half-dead. Verse abounds and is copied as printed. The night ends when the caliph, having heard all three ladies, has the story recorded, and dawn cuts Shahrazād off. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit.",
+ "about": "Night 18 closes the youngest sister's tale (the serpent-jinn, the two sisters turned into black dogs, and the daily beating) and gives the tale of the second lady, whose scarred body the caliph asks about. A wealthy widow, she is lured by an old woman to a splendid house and married to a handsome youth on his oath that she look at no other man; a shopkeeper's price for cloth is a kiss, he bites her cheek, and her husband, discovering the wound, has her beaten by slaves and left half-dead. The night ends when the caliph, having heard all three ladies, has the story recorded, and dawn cuts Shahrazād off. As with every printed edition of the Nights, this one belongs to the late Egyptian recension (ZER) — an eighteenth-century expansion padded out to a literal 1001 nights; no printed edition is a medieval text, and Macnaghten regularized the language here and there, so some of the original Middle Arabic texture is a nineteenth-century retrofit.",
  "glossaryFile": "nights-glossary.json",
  "sentences": [
   {
-   "t": "فَلَمَّا كَانَتِ اللَّيْلَةُ الثَّامِنَةَ عَشَرَ قَٰلَتْ",
+   "t": "فَلَمَّا كَانَتِ اللَّيْلَةُ الثَّامِنَةَ عَشَرَ قَالَتْ",
    "tr": "fa-lammā kānati al-laylatu al-thāminata ʿashara qālat",
-   "l": "So when it was the eighteenth night, she said:",
-   "n": "The edition prints قل, which would be قُلْتُ 'I said'. Because this is the regular night formula, and Shahrazād is the one speaking, it is read as the defective spelling of قَالَتْ 'she said' (the dagger alif marks the missing alif)."
+   "l": "So when it was the eighteenth night, she said:"
   },
   {
-   "t": "بَلَغَنِي أَيُّهَا الْمَلِكُ السَّعِيدُ أَنَّ الصَّبِيَّةَ مَا زَالَتْ تُحَسِّنُ لِلشَّابِّ التَّوَجُّهَ مَعَنَا حَتَّى قَالَ لِي نَعَمْ",
-   "tr": "balaghanī ayyuhā al-maliku al-saʿīdu anna al-ṣabiyyata mā zālat tuḥassinu li-al-shābbi al-tawajjuha maʿanā ḥattā qāla lī naʿam",
-   "l": "It has reached me, O fortunate king, that the girl did not cease making-fair to the youth the going-off with us, until he said to me: Yes.",
-   "i": "It has reached me, O fortunate King, that the girl never ceased to urge the youth to come away with us, until at last he said to me, \"Yes.\"",
+   "t": "بَلَغَنِي أَيُّهَا الْمَلِكُ السَّعِيدُ أَنَّ الصَّبِيَّةَ مَا زَالَتْ تُحَسِّنُ لِلشَّابِّ التَّوَجُّهَ مَعَهَا حَتَّى قَالَ لِي نَعَمْ",
+   "tr": "balaghanī ayyuhā al-maliku al-saʿīdu anna al-ṣabiyyata mā zālat tuḥassinu li-al-shābbi al-tawajjuha maʿahā ḥattā qāla lī naʿam",
+   "l": "It has reached me, O fortunate king, that the girl did not cease making-fair to the youth the going-off with her, until he said to me: Yes.",
+   "i": "It has reached me, O fortunate King, that the girl never ceased to urge the youth to come away with her, until at last he said to me, \"Yes.\"",
    "n": "مَا زَالَ plus a verb means 'kept on doing', literally 'did not cease'. The girl speaking in the tale is the one telling it to the caliph; Shahrazād here narrates her words in the third person for a moment."
   },
   {
@@ -62,11 +61,11 @@
    "n": "أَكْثَرُ كَانَ is not Classical (one would expect أَكْثَرُ فَرَحِي كَانَ or كَانَ فَرَحِي أَكْثَرَ); it is read as 'the greater part of my joy was in the youth', and بِـ means 'in, on account of'."
   },
   {
-   "t": "وَأَقَمْنَا نَنْتَظِرُ الرِّيحَ فَطَابَ لَنَا الرِّيحُ فَرَفَعْنَا الْقُلُوعَ وَسَافَرْنَا فَقَعَدَتْ أَخَوَاتِي عِنْدَنَا وَصِرْنَا نَتَحَدَّثُ",
-   "tr": "wa-aqamnā nantaẓiru al-rīḥa fa-ṭāba lanā al-rīḥu fa-rafaʿnā al-qulūʿa wa-sāfarnā fa-qaʿadat akhawātī ʿindanā wa-ṣirnā nataḥaddathu",
-   "l": "And we stayed, waiting for the wind, and the wind became-good for us, so we raised the sails and set out; and my brothers sat with us, and we began conversing.",
-   "i": "We stayed waiting for a wind, and the wind turned fair for us; so we hoisted the sails and put to sea. My sisters sat down beside us, and we fell to talking.",
-   "n": "The print has اخواني, a misprint for أخواتي, corrected here. The feminine verb قَعَدَتْ and the following فَقَالَتَا show that the two sisters are meant, so this is a slip for أَخَوَاتِي. طَابَ لَنَا الرِّيحُ 'the wind became pleasant to us' is the ordinary sailor's phrase for a fair wind; الرِّيح is treated as masculine here."
+   "t": "وَأَقَمْنَا نَنْتَظِرُ الرِّيحَ فَطَابَ لَنَا الرِّيحُ فَأَفْرَدْنَا الْقُلُوعَ وَسَافَرْنَا فَقَعَدَتْ أَخَوَاتِي عِنْدَنَا وَصِرْنَا نَتَحَدَّثُ",
+   "tr": "wa-aqamnā nantaẓiru al-rīḥa fa-ṭāba lanā al-rīḥu fa-afradnā al-qulūʿa wa-sāfarnā fa-qaʿadat akhawātī ʿindanā wa-ṣirnā nataḥaddathu",
+   "l": "And we stayed, waiting for the wind, and the wind became-good for us, so we spread the sails and set out; and my sisters sat with us, and we began conversing.",
+   "i": "We stayed waiting for a wind, and the wind turned fair for us; so we spread the sails and put to sea. My sisters sat down beside us, and we fell to talking.",
+   "n": "The print has اخواني, a misprint for أخواتي, corrected here. أَفْرَدَ الْقُلُوعَ, 'to spread the sails', is an everyday use of a verb that elsewhere means 'to set apart'. طَابَ لَنَا الرِّيحُ, 'the wind became pleasant to us', is the ordinary phrase for a fair wind; الرِّيح is treated as masculine here."
   },
   {
    "t": "فَقَالَتَا لِي يَا أُخْتَنَا مَا تَصْنَعِينَ مَعَ هَذَا الشَّابِّ الْحَسَنِ فَقُلْتُ لَهُمْ قَصْدِي أَتَّخِذُهُ بَعْلًا",
@@ -94,7 +93,7 @@
    "tr": "fa-qāla samʿan wa ṭāʿatan",
    "l": "So he said: Hearing and obedience.",
    "i": "He answered with hearing and obedience.",
-   "n": "The edition prints a stray و apart from طَاعَةً (a line break separates them). سَمْعًا وَطَاعَةً is an accusative pair of verbal nouns ('I give hearing and obedience'), the standard formula of assent."
+   "n": "سَمْعًا وَطَاعَةً is an accusative pair of verbal nouns ('I give hearing and obedience'), the standard formula of assent."
   },
   {
    "t": "وَالْتَفَتُّ إِلَى أَخَوَاتِي وَقُلْتُ لَهُمْ يَكْفِينِي هَذَا الشَّابُّ وَكُلُّ مَنْ كَسَبَ شَيْئًا فَهُوَ لَهُ",
@@ -114,7 +113,7 @@
    "tr": "lākinnahum aḍmarū lī al-sharra wa-lam nazal sāʾirīna",
    "l": "But they hid-inwardly for me the evil, and we did not cease going-on.",
    "i": "But they hid evil against me in their hearts, and we sailed on without pause.",
-   "n": "The edition prints ولم and نزل on separate lines; they are one phrase, وَلَمْ نَزَلْ 'and we did not cease'. Again لَكِنَّهُمْ is masculine for the two sisters. أَضْمَرَ لَهُ الشَّرَّ 'to harbour evil for him' takes لِـ of the person harmed."
+   "n": "لَكِنَّهُمْ is masculine for the two sisters. أَضْمَرَ لَهُ الشَّرَّ 'to harbour evil for him' takes لِـ of the person harmed."
   },
   {
    "t": "وَطَابَ لَنَا الرِّيحُ حَتَّى خَرَجْنَا مِنْ بَحْرِ الْخَوْفِ وَدَخَلْنَا الْأَمَانَ",
@@ -129,11 +128,11 @@
    "i": "We voyaged a few days more, until we drew near the city of Basra and its walls came into view; and evening overtook us."
   },
   {
-   "t": "فَلَمَّا أَخَذَنَا النَّوْمُ قَامَتْ أَخَوَاتِي وَحَمَلُونِي بِفِرَاشِي وَرَمَتْنِي فِي الْبَحْرِ وَكَذَلِكَ فَعَلُوا بِالشَّابِّ وَكَانَ لَا يُحْسِنُ الْعَوْمَ فَغَرِقَ وَكَتَبَهُ اللَّهُ مِنَ الشُّهَدَاءِ",
-   "tr": "fa-lammā akhadhanā al-nawmu qāmat akhawātī wa-ḥamalūnī bi-firāshī wa-ramatnī fī al-baḥri wa-ka-dhālika faʿalū bi-al-shābbi wa-kāna lā yuḥsinu al-ʿawma fa-ghariqa wa-katabahu Allāhu mina al-shuhadāʾi",
-   "l": "So when sleep took us, my sisters rose, and they carried me with my bedding, and she threw me into the sea; and likewise they did with the youth, and he was not skilled at swimming, so he drowned, and God wrote him among the martyrs.",
+   "t": "فَلَمَّا أَخَذَنَا النَّوْمُ قَامَتْ أَخَوَاتِي وَحَمَلُونِي بِفِرَاشِي وَرَمَوْنِي فِي الْبَحْرِ وَكَذَلِكَ فَعَلُوا بِالشَّابِّ وَكَانَ لَا يُحْسِنُ الْعَوْمَ فَغَرِقَ وَكَتَبَهُ اللَّهُ مِنَ الشُّهَدَاءِ",
+   "tr": "fa-lammā akhadhanā al-nawmu qāmat akhawātī wa-ḥamalūnī bi-firāshī wa-ramawnī fī al-baḥri wa-ka-dhālika faʿalū bi-al-shābbi wa-kāna lā yuḥsinu al-ʿawma fa-ghariqa wa-katabahu Allāhu mina al-shuhadāʾi",
+   "l": "So when sleep took us, my sisters rose, and they carried me with my bedding, and they threw me into the sea; and likewise they did with the youth, and he was not skilled at swimming, so he drowned, and God wrote him among the martyrs.",
    "i": "When sleep had taken us, my sisters rose and lifted me up together with my bedding and cast me into the sea. They did the same to the youth, who could not swim; so he drowned, and God recorded him among the martyrs.",
-   "n": "The verbs shift between masculine plural (وَحَمَلُونِي, فَعَلُوا) and feminine singular (قَامَتْ, وَرَمَتْنِي) for the same two sisters, as printed. كَتَبَهُ اللَّهُ مِنَ الشُّهَدَاءِ 'God wrote him (down) among the martyrs': a drowned man is counted a martyr in Islamic tradition."
+   "n": "The verbs shift from the feminine singular (قَامَتْ) to the masculine plural (وَحَمَلُونِي, وَرَمَوْنِي, فَعَلُوا) for the same two sisters. كَتَبَهُ اللَّهُ مِنَ الشُّهَدَاءِ, 'God wrote him (down) among the martyrs': a drowned man is counted a martyr in Islamic tradition."
   },
   {
    "t": "وَأَمَّا أَنَا لَيْتَنِي كُنْتُ غَرِقْتُ مَعَهُ وَلَكِنْ قَدَّرَ اللَّهُ أَنِّي كُنْتُ مِنَ السَّالِمِينَ",
@@ -163,11 +162,11 @@
    "n": "سَاعَتَيْنِ is printed in the oblique dual although it is the subject of بَقِيَ (Classical سَاعَتَانِ); it is kept as printed. The 'hours' are travelling time, i.e. about two hours' walk."
   },
   {
-   "t": "وَإِذَا أَنَا بِحَيَّةٍ عَامِلَةٍ عَلَيَّ وَهِيَ فِي غِلَظِ النَّخْلَةِ تَسْعَى سَعْيًا مُسْرِعًا وَقَدْ أَقْبَلَتْ نَحْوِي فَرَأَيْتُهَا تَأْخُذُ يَمِينًا وَشِمَالًا حَتَّى وَصَلَتْ عِنْدِي",
-   "tr": "wa-idhā anā bi-ḥayyatin ʿāmilatin ʿalayya wa-hiya fī ghilaẓi al-nakhlati tasʿā saʿyan musriʿan wa-qad aqbalat naḥwī fa-raʾaytuhā taʾkhudhu yamīnan wa-shimālan ḥattā waṣalat ʿindī",
-   "l": "And behold, I was with a serpent working upon me, and she was in the thickness of a palm-tree, running a hastening running, and she had come toward me; and I saw her taking right and left until she reached at me.",
-   "i": "And behold, there was a serpent bearing down on me, as thick as a palm-trunk, running at a great speed. She had come straight toward me; I saw her swerving right and left until she came right up to me.",
-   "n": "وَإِذَا أَنَا بِـ ... 'and behold, I was with...' is the formula of sudden surprise: the بِـ only marks what appears, here the serpent. عَامِلَةً عَلَيَّ, literally 'working upon me', means she was making at me, bearing down on me. In the tale this serpent is a female jinn in serpent form, so the feminine is used throughout."
+   "t": "وَإِذَا أَنَا بِحَيَّةٍ عَامِدَةٍ عَلَيَّ وَهِيَ فِي غِلَظِ النَّخْلَةِ تَسْعَى سَعْيًا مُسْرِعًا وَقَدْ أَقْبَلَتْ نَحْوِي فَرَأَيْتُهَا تَأْخُذُ يَمِينًا وَشِمَالًا حَتَّى وَصَلَتْ عِنْدِي",
+   "tr": "wa-idhā anā bi-ḥayyatin ʿāmidatin ʿalayya wa-hiya fī ghilaẓi al-nakhlati tasʿā saʿyan musriʿan wa-qad aqbalat naḥwī fa-raʾaytuhā taʾkhudhu yamīnan wa-shimālan ḥattā waṣalat ʿindī",
+   "l": "And behold, I was with a serpent making-straight for me, and she was in the thickness of a palm-tree, running a hastening running, and she had come toward me; and I saw her taking right and left until she reached at me.",
+   "i": "And behold, there was a serpent making straight for me, as thick as a palm-trunk, running at a great speed. She had come straight toward me; I saw her swerving right and left until she came right up to me.",
+   "n": "وَإِذَا أَنَا بِـ ... 'and behold, I was with...' is the formula of sudden surprise: the بِـ only marks what appears, here the serpent. عَامِدَةٍ is from عَمَدَ, 'to head for, make for'. In the tale this serpent is a female jinni in serpent form, so the feminine is used throughout."
   },
   {
    "t": "فَإِذَا بِلِسَانِهَا قَدْ تَدَلَّى عَلَى الْأَرْضِ مِقْدَارَ شِبْرٍ وَتَجْرُفُ التُّرَابَ بِطُولِهَا",
@@ -177,25 +176,25 @@
    "n": "فَإِذَا بِلِسَانِهَا: again إِذَا + بِـ of surprise, 'and behold, her tongue'; the بِـ adds nothing but the sense of a sudden sight. In the last clause بِـ means 'with', i.e. 'by means of her length'."
   },
   {
-   "t": "وَ خَلْفَهَا ثُعْبَانٌ طَارَدَهَا وَهُوَ طَوِيلٌ رَقِيقٌ طُولَ رُمْحٍ وَهِيَ هَارِبَةٌ مِنْهُ وَ تَلْتَفِتُ يَمِينًا وَشِمَالًا وَقَدْ قَبَضَ ذَنَبَهَا وَسَالَتْ دَمْعَهَا وَقَدْ تَدَلَّى لِسَانُهَا مِنْ شِدَّةِ الْهَرَبِ",
-   "tr": "wa-khalfahā thuʿbānun ṭārada-hā wa-huwa ṭawīlun raqīqun ṭūla rumḥin wa-hiya hāribatun minhu wa-taltafitu yamīnan wa-shimālan wa-qad qabaḍa dhanabahā wa-sālat damʿahā wa-qad tadallā lisānuhā min shiddati al-harabi",
+   "t": "وَ خَلْفَهَا ثُعْبَانٌ طَارَدَهَا وَهُوَ طَوِيلٌ رَقِيقٌ طُولَ رُمْحٍ وَهِيَ هَارِبَةٌ مِنْهُ وَ تَلْتَفِتُ يَمِينًا وَشِمَالًا وَقَدْ قَبَضَ ذَنَبَهَا وَسَالَتْ دَمْعُهَا وَقَدْ تَدَلَّى لِسَانُهَا مِنْ شِدَّةِ الْهَرَبِ",
+   "tr": "wa-khalfahā thuʿbānun ṭārada-hā wa-huwa ṭawīlun raqīqun ṭūla rumḥin wa-hiya hāribatun minhu wa-taltafitu yamīnan wa-shimālan wa-qad qabaḍa dhanabahā wa-sālat damʿuhā wa-qad tadallā lisānuhā min shiddati al-harabi",
    "l": "And behind her a great-snake, chasing her, and he was long, slender, the length of a spear; and she was fleeing from him, and turning right and left; and he had seized her tail, and her tear flowed, and her tongue had hung down from the intensity of the flight.",
    "i": "Behind her came a great snake in pursuit, long and slender, as long as a spear. She was fleeing from him, glancing right and left, for he had caught hold of her tail; her tears ran down, and her tongue hung out from the violence of her flight.",
-   "n": "The printed قبض ذنبها may be read either قَبَضَ ذَنَبَهَا 'he had seized her tail' (taken here) or قُبِضَ ذَنَبُهَا 'her tail was seized'; the sense is nearly the same. سَالَتْ دَمْعَهَا puts 'her tear' in the accusative after a verb that should take it as subject (سَالَ دَمْعُهَا); this is kept as printed. The ثُعْبَان is a large snake, and the tale calls it a male jinn."
+   "n": "قبض ذنبها may be read either قَبَضَ ذَنَبَهَا 'he had seized her tail' (taken here) or قُبِضَ ذَنَبُهَا 'her tail was seized'; the sense is nearly the same. In سَالَتْ دَمْعُهَا the verb is feminine although دَمْع is masculine: the word is felt as 'tears'. The ثُعْبَان is a large snake, and the tale makes it a male jinni."
   },
   {
-   "t": "فَأَخَذَتْنِي الشَّفَقَةُ عَلَيْهَا فَعَمِلْتُ إِلَى حَجَرٍ وَأَلْقَيْتُهُ عَلَى رَأْسِ الثُّعْبَانِ فَمَاتَ مِنْ وَقْتِهِ فَفَتَحَتِ الْحَيَّةُ جَنَاحَيْنِ وَطَارَتْ فِي الْجَوِّ حَتَّى غَابَتْ مِنْ عَيْنِي",
-   "tr": "fa-akhadhatnī al-shafaqatu ʿalayhā fa-ʿamiltu ilā ḥajarin wa-alqaytuhu ʿalā raʾsi al-thuʿbāni fa-māta min waqtihi fa-fataḥati al-ḥayyatu janāḥayni wa-ṭārat fī al-jawwi ḥattā ghābat min ʿaynī",
-   "l": "So pity took me for her, and I worked to a stone and threw it upon the head of the great-snake, and he died from his time; and the serpent opened two wings and flew in the air until she was absent from my eye.",
-   "i": "Pity for her seized me. I went for a stone and hurled it at the snake's head, and he died on the spot. Then the serpent spread two wings and flew into the air, until she was lost to my sight.",
-   "n": "عَمِلْتُ إِلَى حَجَرٍ, literally 'I worked to a stone', means 'I made for a stone, I set about getting one': عَمِلَ إِلَى is a Middle Arabic use. مِنْ وَقْتِهِ 'from his time' means 'at that very moment'."
+   "t": "فَأَخَذَتْنِي الشَّفَقَةُ عَلَيْهَا فَعَمَدْتُ إِلَى حَجَرٍ وَأَلْقَيْتُهُ عَلَى رَأْسِ الثُّعْبَانِ فَمَاتَ مِنْ وَقْتِهِ فَفَتَحَتِ الْحَيَّةُ جَنَاحَيْنِ وَطَارَتْ فِي الْجَوِّ حَتَّى غَابَتْ مِنْ عَيْنِي",
+   "tr": "fa-akhadhatnī al-shafaqatu ʿalayhā fa-ʿamadtu ilā ḥajarin wa-alqaytuhu ʿalā raʾsi al-thuʿbāni fa-māta min waqtihi fa-fataḥati al-ḥayyatu janāḥayni wa-ṭārat fī al-jawwi ḥattā ghābat min ʿaynī",
+   "l": "So pity took me for her, and I made for a stone and threw it upon the head of the great-snake, and he died from his time; and the serpent opened two wings and flew in the air until she was absent from my eye.",
+   "i": "Pity for her seized me. I made for a stone and hurled it at the snake's head, and he died on the spot. Then the serpent spread two wings and flew into the air, until she was lost to my sight.",
+   "n": "عَمَدَ إِلَى is 'to make for, turn one's hand to'. مِنْ وَقْتِهِ, 'from his time', means 'at that very moment'."
   },
   {
    "t": "وَجَلَسْتُ أَتَعَجَّبُ مِنْ ذَلِكَ وَقَدْ تَعِبْتُ وَ لَحِقَنِي النُّعَاسُ فَنِمْتُ مَوْضِعِي سَاعَةً",
    "tr": "wa-jalastu ataʿajjabu min dhālika wa-qad taʿibtu wa laḥiqanī al-nuʿāsu fa-nimtu mawḍiʿī sāʿatan",
    "l": "And I sat marvelling at that, and I had grown tired, and drowsiness overtook me, so I slept in my place an hour.",
    "i": "I sat down, marvelling at what I had seen. I was weary, and drowsiness overtook me, so I slept where I was for an hour.",
-   "n": "The edition prints a stray و before لَحِقَنِي, which begins a new clause ('and drowsiness overtook me'); it is kept as printed. مَوْضِعِي is accusative of place, 'in my place'."
+   "n": "مَوْضِعِي is accusative of place, 'in my place'."
   },
   {
    "t": "فَلَمَّا أَفَقْتُ وَجَدْتُ تَحْتَ رِجْلَيَّ جَارِيَةً وَمَعَهَا كَلْبَتَانِ وَهِيَ تَكْبِسُ رِجْلَيَّ فَاسْتَحْيَيْتُ مِنْهَا وَقَعَدْتُ جَالِسًا وَقُلْتُ لَهَا يَا أُخْتِي مَنْ تَكُونِي",
@@ -212,17 +211,17 @@
    "n": "مَا أَسْرَعَ مَا نَسِيتِنِي 'how quick (it is) that you forgot me': the first مَا is the exclamatory 'how!', and the second is the verbal-noun particle."
   },
   {
-   "t": "أَنَا الَّتِي عَمِلْتِ مَعِي الْجَمِيلَ وَزَرَعْتِ الْمَعْرُوفَ وَقَتَلْتِ عَلْوِي فَأَنَا الْحَيَّةُ الَّتِي خَلَّصْتِنِي مِنَ الثُّعْبَانِ",
-   "tr": "anā allatī ʿamilti maʿī al-jamīla wa-zaraʿti al-maʿrūfa wa-qataltī ʿAlwī fa-anā al-ḥayyatu allatī khallaṣtinī mina al-thuʿbāni",
-   "l": "I am she who did with me the kindness, and sowed the good, and killed ʿAlwī; so I am the serpent who delivered me from the great-snake.",
-   "i": "\"I am the one to whom you did that kindness, and sowed that good deed, and killed ʿAlwī. I am the serpent you saved from the snake.",
-   "n": "The verbs after اَلَّتِي are second person feminine (عَمِلْتِ, زَرَعْتِ, قَتَلْتِ, خَلَّصْتِنِي), addressed to the listener, while اَلَّتِي is third person; the agreement follows the sense, 'I am the one for whom you did...'. عَمِلَ مَعَهُ الْجَمِيلَ 'to do a kindness with him'. عَلْوِي is a personal name of the snake-jinn (perhaps ʿAlwī); the vocalisation is a guess. زَرَعَ الْمَعْرُوفَ 'sowed the good' is the image of a kindness that will bear fruit."
+   "t": "أَنَا الَّذِي عَمِلْتِ مَعِي الْجَمِيلَ وَزَرَعْتِ الْمَعْرُوفَ وَقَتَلْتِ عَدُوِّي فَأَنَا الْحَيَّةُ الَّتِي خَلَّصْتِنِي مِنَ الثُّعْبَانِ",
+   "tr": "anā alladhī ʿamilti maʿī al-jamīla wa-zaraʿti al-maʿrūfa wa-qatalti ʿaduwwī fa-anā al-ḥayyatu allatī khallaṣtinī mina al-thuʿbāni",
+   "l": "I am the one with whom you did the kindness, and you sowed the good, and you killed my enemy; for I am the serpent whom you delivered from the great-snake.",
+   "i": "\"I am the one to whom you did that kindness, and sowed that good deed, and killed my enemy. I am the serpent you saved from the snake.",
+   "n": "الَّذِي is masculine though a female jinni is speaking; Middle Arabic often lets it stand for any 'who'. The verbs after it are second person feminine, addressed to the listener: 'the one with whom you did...'. زَرَعَ الْمَعْرُوفَ, 'to sow the good', is the image of a kindness that will bear fruit."
   },
   {
-   "t": "فَإِنِّي جِنِّيَّةٌ وَهَذَا الثُّعْبَانُ جِنِّيٌّ وَهُوَ عَلْوِي وَمَا نَجَاتِي مِنْهُ إِلَّا بِكِ",
-   "tr": "fa-innī jinniyyatun wa-hādhā al-thuʿbānu jinniyyun wa-huwa ʿAlwī wa-mā najātī minhu illā bi-ki",
-   "l": "For I am a female jinni, and this great-snake is a jinni, and he is ʿAlwī, and my deliverance from him is not except through you.",
-   "i": "I am a she-jinni, and this snake was a jinni, that ʿAlwī; and I could not have escaped him but for you.",
+   "t": "فَإِنِّي جِنِّيَّةٌ وَهَذَا الثُّعْبَانُ جِنِّيٌّ وَهُوَ عَدُوِّي وَمَا نَجَاتِي مِنْهُ إِلَّا بِكِ",
+   "tr": "fa-innī jinniyyatun wa-hādhā al-thuʿbānu jinniyyun wa-huwa ʿaduwwī wa-mā najātī minhu illā bi-ki",
+   "l": "For I am a female jinni, and this great-snake is a jinni, and he is my enemy, and my deliverance from him is not except through you.",
+   "i": "I am a she-jinni, and this snake was a jinni and my enemy; and I could not have escaped him but for you.",
    "n": "إِلَّا بِكِ 'except by you': the بِـ marks the means, 'through you'."
   },
   {
@@ -230,7 +229,7 @@
    "tr": "fa-lammā najjaytinī minhu ṭirtu fī al-rīḥi wa-ruḥtu ilā al-markabi allatī ramawki minhā akhawātuki fa-naqaltu jamīʿa mā fīhā ilā baytiki wa-gharraqtuhā wa-ammā akhawātuki fa-jaʿaltuhumā kalbatayni sūdan fa-innī ʿaraftu jamīʿa mā jarā laki maʿahum",
    "l": "So when you saved me from him, I flew in the wind, and went to the ship, the one they threw you from, your sisters; and I moved all that was in it to your house, and sank it; and as for your sisters, I made them two bitches, black; for I knew all that had run to you with them.",
    "i": "When you had saved me from him, I flew off on the wind and went to the ship from which your sisters had thrown you. I carried everything in it to your house, and sank the ship. As for your sisters, I turned them into two black bitches, for I knew all that they had done to you.",
-   "n": "رَمَوْكِ مِنْهَا أَخَوَاتُكِ has a masculine plural verb followed by its subject, the same looseness as above. الْمَرْكَب is treated as feminine (الَّتِي), as ships usually are. سُودًا 'black' (plural) stands beside a dual object; in the earlier sentence of this night the edition prints السُّودِ. جَعَلْتُهُمَا كَلْبَتَيْنِ 'I made them into two bitches': جَعَلَ takes two objects. مَعَهُمْ 'with them' means 'at their hands', and they are again masculine plural."
+   "n": "رَمَوْكِ مِنْهَا أَخَوَاتُكِ has a masculine plural verb followed by its subject, the same looseness as above. الْمَرْكَب is treated as feminine (الَّتِي), as ships usually are. سُودًا 'black' (plural) stands beside a dual object. جَعَلْتُهُمَا كَلْبَتَيْنِ 'I made them into two bitches': جَعَلَ takes two objects. مَعَهُمْ 'with them' means 'at their hands', and they are again masculine plural."
   },
   {
    "t": "وَأَمَّا الشَّابُّ فَإِنَّهُ غَرِقَ",
@@ -243,14 +242,14 @@
    "tr": "thumma ḥamalatnī wa al-kalbatayni wa-ramatnā fawqa saṭḥi dārī fa-raʾaytu jamīʿa mā kāna fī al-markabi mina al-amwāli fī wasaṭi baytī wa-lam yaḍiʿ minhu shayʾun",
    "l": "Then she carried me and the two bitches, and threw us on top of the roof of my house; and I saw all that was in the ship, of the wealth, in the middle of my house, and nothing was lost of it.",
    "i": "Then she picked me up, with the two bitches, and flung us onto the roof of my house. There I saw all the wealth that had been in the ship, in the middle of my house, and not a thing of it was lost.",
-   "n": "The edition prints a stray و (apart from الْكَلْبَتَيْنِ) after حَمَلَتْنِي; it is the ordinary 'and' in 'me and the two bitches'. The 'I' now speaking is the first sister, the narrator of the tale. مِنَ الْأَمْوَالِ 'of the wealth' explains مَا 'all that was'."
+   "n": "The 'I' now speaking is the first sister, the narrator of the tale. مِنَ الْأَمْوَالِ 'of the wealth' explains مَا 'all that was'."
   },
   {
    "t": "ثُمَّ إِنَّ الْحَيَّةَ قَالَتْ لِي وَ حَقِّ النَّقْشِ الَّذِي عَلَى خَاتَمِ سَيِّدِنَا سُلَيْمَانَ عَلَيْهِ السَّلَامُ إِذَا لَمْ تَضْرِبِي كُلَّ وَاحِدَةٍ مِنْهُنَّ كُلَّ يَوْمٍ ثَلَٰثَمِائَةَ سَوْطٍ جِئْتُ وَجَعَلْتُكِ مِثْلَهُمَا",
    "tr": "thumma inna al-ḥayyata qālat lī wa-ḥaqqi al-naqshi alladhī ʿalā khātami sayyidinā Sulaymāna ʿalayhi al-salāmu idhā lam taḍribī kulla wāḥidatin minhunna kulla yawmin thalāthamiʾata sawṭin jiʾtu wa-jaʿaltuki mithlahumā",
    "l": "Then the serpent said to me: And by the right of the engraving which is upon the seal of our master Solomon, upon him peace: if you do not beat each one of them each day three hundred lashes, I will come and make you like the two of them.",
    "i": "Then the serpent said to me, \"By the truth of the engraving on the seal of our lord Solomon, peace be upon him: if you do not beat each of them three hundred lashes every day, I shall come and turn you into the likeness of those two.\"",
-   "n": "وَ حَقِّ النَّقْشِ: the edition prints the و apart from its host (a line break); it is the و of oath, 'by the right of...', and the genitive حَقِّ follows from it. The engraving is the Greatest Name of God said to be cut in Solomon's seal, by which he ruled the jinn. ثَلَٰثَمِائَةَ is printed ثلثمائة without an alif after the second ل; the dagger alif supplies it. تَضْرِبِي addresses a woman in the subjunctive, and the printed spelling omits the nūn as Classical grammar requires after إِذَا لَمْ."
+   "n": "The وَ of وَحَقِّ is the و of oath, 'by the right of...', and the genitive follows from it. The engraving is the Greatest Name of God said to be cut in Solomon's seal, by which he ruled the jinn. ثَلَٰثَمِائَةَ is an old short spelling; the small alif shows the long ā. تَضْرِبِي is jussive after لَمْ, so it rightly has no final ن."
   },
   {
    "t": "فَقُلْتُ سَمْعًا وَطَاعَةً",
@@ -266,11 +265,10 @@
    "n": "أَنَّ مَا لِي ذَنْبٌ, literally 'that not to me a fault', means 'that I have no fault'; مَا negates a noun sentence, as often in Middle Arabic. أَشْفَقَ عَلَيْهِ 'to pity him' takes عَلَى."
   },
   {
-   "t": "وَهَذِةِ قِصَّتِي وَحِكَايَتِي",
+   "t": "وَهَذِهِ قِصَّتِي وَحِكَايَتِي",
    "tr": "wa-hādhihi qiṣṣatī wa-ḥikāyatī",
    "l": "And this is my story and my tale.",
-   "i": "That is my story and my tale.",
-   "n": "هَذِةِ is the edition's spelling of هَذِهِ (ة for ه); it is read hādhihi."
+   "i": "That is my story and my tale."
   },
   {
    "t": "قَالَ صَاحِبُ الْحِكَايَةِ فَتَعَجَّبَ الْخَلِيفَةُ مِنْ ذَلِكَ",
@@ -308,11 +306,11 @@
    "n": "عَمِلْتُ 'I made (had made)' takes the suits as object. بِأَلْفِ دِينَارٍ 'at a thousand dinars': بِـ gives the price."
   },
   {
-   "t": "فَبَيْنَمَا أَنَا جَالِسَةٌ فِي يَوْمٍ مِنَ الْأَيَّامِ إِذْ دَخَلَتْ عَلَيَّ عَجُوزٌ بِخَدٍّ مَشْمُوطٍ وَحَاجِبٍ مَمْقُوطٍ وَعُيُونٍ مُغْبَرَّةٍ وَأَسْنَانٍ مُكَسَّرَةٍ وَوَجْهٍ أَنْمَشَ وَلَحْظٍ أَعْمَشَ وَرَأْسٍ مُجَصَّصٍ وَشَعْرٍ أَشْهَبَ وَجِسْمٍ أَجْرَبَ وَقَدٍّ مَائِلٍ وَلَوْنٍ حَائِلٍ وَمُخَاطٍ سَائِلٍ",
-   "tr": "fa-baynamā anā jālisatun fī yawmin mina al-ayyāmi idh dakhalat ʿalayya ʿajūzun bi-khaddin mashmūṭin wa-ḥājibin mamqūṭin wa-ʿuyūnin mughbarratin wa-asnānin mukassaratin wa-wajhin anmasha wa-laḥẓin aʿmasha wa-raʾsin mujaṣṣaṣin wa-shaʿrin ashhaba wa-jismin ajraba wa-qaddin māʾilin wa-lawnin ḥāʾilin wa-mukhāṭin sāʾilin",
-   "l": "So while I was sitting one day of the days, when there entered upon me an old woman, with a cheek plucked-and-streaked, and a brow plucked-out, and eyes dust-covered, and teeth broken, and a face freckled, and a glance bleary, and a head plastered-white, and hair grizzled, and a body mangy, and a stature stooped, and a colour faded, and snot running.",
-   "i": "One day, as I sat at home, an old woman came in to me, with a blotched cheek and a plucked brow, dusty eyes and broken teeth, a freckled face and a bleary gaze, a whitewashed head and grizzled hair, a mangy body, a stooping frame, a faded hue, and snot running.",
-   "n": "The print has وقل, a misprint for وقد, corrected here. This is a list of rhymed ugliness, each phrase built as بِـ + a noun + an adjective ending in -ā-ʾil or -ūṭ, and the sajʿ falls on the last syllables. Each بِـ and وَ introduces a further feature of the old woman: 'with (having) a cheek...'. The meanings of مَشْمُوطٍ and مَمْقُوطٍ are uncertain; ممقوط seems to mean 'plucked of hair' and مشموط 'streaked, blotched' but both are unsure. مُجَصَّصٍ is 'plastered with gypsum', i.e. Chalk-white with age or lime. It is best read as a slip for قَدٍّ 'stature', matching مَائِلٍ 'leaning, stooped'. إِذْ after بَيْنَمَا 'while... When' introduces the sudden event."
+   "t": "فَبَيْنَمَا أَنَا جَالِسَةٌ فِي يَوْمٍ مِنَ الْأَيَّامِ إِذْ دَخَلَتْ عَلَيَّ عَجُوزٌ بِخَدٍّ مَشْمُوطٍ وَحَاجِبٍ مَمْقُوطٍ وَعُيُونٍ مُفَجَّرَةٍ وَأَسْنَانٍ مُكَسَّرَةٍ وَوَجْهٍ أَنْمَشَ وَلَحْظٍ أَعْمَشَ وَرَأْسٍ مُجَصَّصٍ وَشَعْرٍ أَشْهَبَ وَجِسْمٍ أَجْرَبَ وَقَدٍّ مَائِلٍ وَلَوْنٍ حَائِلٍ وَمُخَاطٍ سَائِلٍ",
+   "tr": "fa-baynamā anā jālisatun fī yawmin mina al-ayyāmi idh dakhalat ʿalayya ʿajūzun bi-khaddin mashmūṭin wa-ḥājibin mamqūṭin wa-ʿuyūnin mufajjaratin wa-asnānin mukassaratin wa-wajhin anmasha wa-laḥẓin aʿmasha wa-raʾsin mujaṣṣaṣin wa-shaʿrin ashhaba wa-jismin ajraba wa-qaddin māʾilin wa-lawnin ḥāʾilin wa-mukhāṭin sāʾilin",
+   "l": "So while I was sitting one day of the days, when there entered upon me an old woman, with a cheek plucked-and-streaked, and a brow plucked-out, and eyes burst-open, and teeth broken, and a face freckled, and a glance bleary, and a head plastered-white, and hair grizzled, and a body mangy, and a stature stooped, and a colour faded, and snot running.",
+   "i": "One day, as I sat at home, an old woman came in to me, with a blotched cheek and a plucked brow, running eyes and broken teeth, a freckled face and a bleary gaze, a whitewashed head and grizzled hair, a mangy body, a stooping frame, a faded hue, and snot running.",
+   "n": "This is a portrait in rhymed prose (sajʿ): the adjectives rhyme in pairs, -ūṭ, -ara, -mash, -āʾil. The بِـ means 'with, having', and each وَ adds a further feature. مَشْمُوطٍ and مَمْقُوطٍ are uncertain; they seem to mean 'streaked, blotched' and 'plucked of hair'. مُفَجَّرَةٍ, 'made to burst forth', is said of springs, so the eyes are streaming. مُجَصَّصٍ is 'plastered with gypsum', that is, chalk-white. إِذْ after بَيْنَمَا ('while... when') introduces the sudden event."
   },
   {
    "t": "كَمَا قَالَ فِيهَا الْقَائِلُ شِعْرٌ",
@@ -323,10 +321,10 @@
   },
   {
    "t": "عَجُوزُ النَّحْسِ لَا يُرْحَمُ صِبَاهَا * وَلَا يُغْفَرُ لَهَا يَوْمًا تَمُوتُ\nتَقُودُ مِنَ السِّيَاسَةِ أَلْفَ بَغْلٍ * إِذَا نَفَرُوا بِخَيْطِ الْعَنْكَبُوتِ",
-   "tr": "ʿajūzu al-naḥsi lā yurḥamu ṣibāhā * wa-lā yughfaru lahā yawman tamūtu\ntaqūdu mina al-siyāsati alfa baghlin * idhā nafarū bi-khaywi al-ʿankabūti",
-   "l": "The hag of ill-luck: her youth is not pitied * and it is not forgiven her, a day she dies,\nShe leads, out of statecraft, a thousand mules * when they bolt at a spider's thread.",
-   "i": "Ah, the hag of ill luck! No pity is shown to her youth, and no pardon to her on the day she dies. Such is her cunning that she could lead a thousand mules, though they bolt at a spider's thread.",
-   "n": "The first line is obscure and I have vocalised it as two passives, taking the youth (صِبَاهَا) as that of the hag's victim or of the hag herself; either reading is only a guess, and the words may be corrupt. The point of the couplet is the old go-between's power: مِنَ السِّيَاسَةِ 'out of statecraft' means she manages by cunning what force could not.",
+   "tr": "ʿajūzu al-naḥsi lā yurḥamu ṣibāhā * wa-lā yughfaru lahā yawman tamūtu\ntaqūdu mina al-siyāsati alfa baghlin * idhā nafarū bi-khayṭi al-ʿankabūti",
+   "l": "The hag of ill-luck: her youth is not pitied * and it is not forgiven her, a day she dies,\nShe leads, out of statecraft, a thousand mules * when they bolt, with the thread of the spider.",
+   "i": "Ah, the hag of ill luck! No pity is shown to her youth, and no pardon to her on the day she dies. Such is her cunning that she could lead a thousand bolting mules by a spider's thread.",
+   "n": "The first line is obscure. It is pointed here with two passives, and صِبَاهَا may be the youth of the hag herself or of her victim. In the second, بِخَيْطِ الْعَنْكَبُوتِ goes with تَقُودُ, 'she leads... by a spider's thread': مِنَ السِّيَاسَةِ, 'out of management', she does by cunning what force could not.",
    "v": true
   },
   {
@@ -344,11 +342,11 @@
    "n": "جِلَاهَا is read as the 'unveiling' or public display of the bride (jilwa); the printed spelling has no hamza after the alif, so the exact form is a guess, but the sense is clear from the wedding context. عِنْدِي 'with me' is the ordinary way of saying 'I have'."
   },
   {
-   "t": "فَارْجِى الْأَجْرَ وَالثَّوَابَ بِأَنَّكِ تَحْضُرِي جِلَاهَا حَتَّى تَسْمَعُوا اسِتَّاتُ مَدِينَتِنَا بِأَنَّكِ حَضَرْتِي فَيَحْضُرْنَ فَتَكُونِي جَبْرَةَ خَاطِرِهَا فَإِنَّهَا مَكْسُورَةُ الْخَاطِرِ لَيْسَ لَهَا إِلَّا اللَّهُ تَعَالَى",
-   "tr": "fa-irjī al-ajra wa-al-thawāba bi-annaki taḥḍurī jilāhā ḥattā tasmaʿū sittātu madīnatinā bi-annaki ḥaḍartī fa-yaḥḍurna fa-takūnī jabrata khāṭirihā fa-innahā maksūratu al-khāṭiri laysa lahā illā Allāhu taʿālā",
-   "l": "So hope for the reward and the recompense by that-you attend her display, until they hear, the ladies of our city, that you have attended, so that they attend, and you be the mending of her heart; for she is broken of heart; she has none but God, exalted.",
-   "i": "So look for reward and recompense in attending her display, so that the ladies of our city may hear that you have come and come themselves, and you will have mended her heart. For she is broken-hearted and has no one but God, the Exalted.",
-   "n": "Several Middle Arabic habits meet here. The final -na is dropped in تَحْضُرِي and فَتَكُونِي, where Classical Arabic would have تَحْضُرِينَ and the subjunctive فَتَكُونِي only after certain particles; حَضَرْتِي carries a long -ī that the Classical form lacks; and تَسْمَعُوا is a plural verb standing before its noun. اسِتَّاتُ is read as سِتَّاتُ 'ladies' (from sitt, 'lady') with a stray initial alif. فَارْجِى may be the imperative 'hope for!' as read here, or 'I hope for' (أَرْجُو) spelled with ى; the sense is nearly the same."
+   "t": "فَارْبَحِى الْأَجْرَ وَالثَّوَابَ بِأَنَّكِ تَحْضُرِي جِلَاهَا حَتَّى تَسْمَعُوا اسِتَّاتُ مَدِينَتِنَا بِأَنَّكِ حَضَرْتِي فَيَحْضُرْنَ فَتَكُونِي جَبْرَةَ خَاطِرِهَا فَإِنَّهَا مَكْسُورَةُ الْخَاطِرِ لَيْسَ لَهَا إِلَّا اللَّهُ تَعَالَى",
+   "tr": "fa-irbaḥī al-ajra wa-al-thawāba bi-annaki taḥḍurī jilāhā ḥattā tasmaʿū sittātu madīnatinā bi-annaki ḥaḍartī fa-yaḥḍurna fa-takūnī jabrata khāṭirihā fa-innahā maksūratu al-khāṭiri laysa lahā illā Allāhu taʿālā",
+   "l": "So gain the reward and the recompense by that-you attend her display, until they hear, the ladies of our city, that you have attended, so that they attend, and you be the mending of her heart; for she is broken of heart; she has none but God, exalted.",
+   "i": "So earn reward and recompense by attending her display, so that the ladies of our city may hear that you have come and come themselves, and you will have mended her heart. For she is broken-hearted and has no one but God, the Exalted.",
+   "n": "Several Middle Arabic habits meet here. تَحْضُرِي and فَتَكُونِي have no final ن; حَضَرْتِي writes out a long -ī that the Classical form lacks; and تَسْمَعُوا is a masculine plural standing before its subject, 'the ladies of our city'. اسِتَّاتُ is سِتَّاتُ 'ladies' (from sitt, 'lady') with an extra alif in front. فَارْبَحِى is the imperative 'gain!', with ى for ي."
   },
   {
    "t": "وَبَكَتْ وَقَبَّلَتْ رِجْلَيَّ وَجَعَلَتْ تَقُولُ هَٰذِهِ الْأَبْيَاتَ",
@@ -365,10 +363,10 @@
   },
   {
    "t": "فَأَخَذَتْنِي الرَّحْمَةُ وَالرَّأْفَةُ فَقُلْتُ سَمْعًا وَطَاعَةً وَقُلْتُ لَهَا أَنَا أَعْمَلُ مَعَهَا شَيْءٌ مَعَ مَشِيئَةِ اللَّهِ تَعَالَى وَمَا أُجَلِّيهَا إِلَّا بِحُلَلِي وَمَصَاغِي وَ تَرَاكِبِي",
-   "tr": "fa-akhadhatnī al-raḥmatu wa-al-raʾfatu fa-qultu samʿan wa-ṭāʿatan wa-qultu lahā anā aʿmalu maʿahā shayʾun maʿa mashīʾati Allāhi taʿālā wa-mā ajallīhā illā bi-ḥulalī wa-maṣāghī wa tarākibī",
+   "tr": "fa-akhadhatnī al-raḥmatu wa-al-raʾfatu fa-qultu samʿan wa-ṭāʿatan wa-qultu lahā anā aʿmalu maʿahā shayʾun maʿa mashīʾati Allāhi taʿālā wa-mā ujallīhā illā bi-ḥulalī wa-maṣāghī wa tarākibī",
    "l": "And mercy and compassion took me, so I said: with hearing and obedience; and I said to her: I, I will do something with her, with the will of God, exalted, and I shall not display her except in my robes and my jewellery and my settings.",
-   "i": "Pity and tenderness took hold of me, and I said, with hearing and obedience. I told her that I would do something for the girl, God willing, and that I would present her in none but my own robes, jewels and ornaments.",
-   "n": "شَيْءٌ is left in the nominative, as printed; Classical Arabic would want the accusative شَيْئًا after أَعْمَلُ. The last word, تَرَاكِبِي, is uncertain: I take it as a plural of a word for jewel-settings or fittings (perhaps تَرْكِيبَة), but the reading is a guess. Note too the edition's stray وَ before it, kept as printed."
+   "i": "Pity and tenderness took hold of me, and I said, \"I hear and obey.\" I told her that I would do something for the girl, God willing, and that I would present her in none but my own robes, jewels and ornaments.",
+   "n": "شَيْءٌ is nominative after أَعْمَلُ, where Classical Arabic would want the accusative شَيْئًا. تَرَاكِبِي is uncertain: it looks like a plural of a word for jewel-settings or fittings (perhaps تَرْكِيبَة)."
   },
   {
    "t": "فَفَرِحَتِ الْعَجُوزُ وَطَأْطَأَتْ عَلَى رِجْلَيَّ تُقَبِّلُهُمْ وَقَالَتْ",
@@ -389,14 +387,14 @@
    "tr": "wa-lākin sayyidatī lā takallafī khidmataki min hādhā al-waqti wa-lākin tajahhazī li-al-ʿashāʾi ḥattā ajīʾa ākhudhaki",
    "l": "But, my lady, do not burden-yourself-with your service from this time; but make-yourself-ready for the supper until I come, take you.",
    "i": "But, my lady, do not trouble yourself with serving us from this hour; only make ready for the evening, and I will come and fetch you.",
-   "n": "The first clause is not fully clear. I take تَكَلَّفِي (Form V, 'put yourself to trouble over') with خِدْمَتَكِ as 'do not go to the trouble of attending upon us yet'. Note also أَجِيءَ آخُذَكِ 'I come, take you' with no 'and', a Middle Arabic run-on."
+   "n": "The first clause is not fully clear. تَكَلَّفِي (Form V, 'put yourself to trouble over') with خِدْمَتَكِ seems to be 'do not go to the trouble of attending upon us yet'. أَجِيءَ آخُذَكِ is 'I come, take you' with no 'and', a Middle Arabic run-on."
   },
   {
-   "t": "وَبَاسَتْ يَدَيَّ وَذَهَبَتْ فَقُمْتُ عَلَّنْتُ نَفْسِي وَحَالِي وَإِذَا بِالْعَجُوزِ قَدْ أَقْبَلَتْ وَقَالَتْ",
-   "tr": "wa-bāsat yadayya wa-dhahabat fa-qumtu ʿallantu nafsī wa-ḥālī wa-idhā bi-al-ʿajūzi qad aqbalat wa-qālat",
-   "l": "And she kissed my two hands and went off; so I rose, I-ʿallantu myself and my state, and behold, the old woman had come forward, and she said:",
+   "t": "وَبَاسَتْ يَدَيَّ وَذَهَبَتْ فَقُمْتُ عَدَّلْتُ نَفْسِي وَحَالِي وَإِذَا بِالْعَجُوزِ قَدْ أَقْبَلَتْ وَقَالَتْ",
+   "tr": "wa-bāsat yadayya wa-dhahabat fa-qumtu ʿaddaltu nafsī wa-ḥālī wa-idhā bi-al-ʿajūzi qad aqbalat wa-qālat",
+   "l": "And she kissed my two hands and went off; so I rose, I set-right myself and my state, and behold, the old woman had come forward, and she said:",
    "i": "She kissed my hands and left. I got up and set myself and my affairs in order, and behold, the old woman was back, and she said:",
-   "n": "عَلَّنْتُ is obscure. It may be a misprint, or a garbled form of a verb for 'make ready, put in order' (perhaps عَمِلْتُ or a dialect word), and I have read it as Form II of عَلَنَ 'to make plain'; the sense 'I got ready' is what the context asks for. The verbs فَقُمْتُ عَلَّنْتُ follow without 'and', another Middle Arabic run-on. وَإِذَا بِـ ('and behold') is the surprise formula: the بِـ merely marks what appears."
+   "n": "عَدَّلَ is 'to put straight, set in order'. فَقُمْتُ عَدَّلْتُ follow each other without 'and', a Middle Arabic run-on. وَإِذَا بِـ ('and behold') is the surprise formula: the بِـ merely marks what appears."
   },
   {
    "t": "يَا سَيِّدَتِي إِنَّ سِتَّاتِ الْبَلَدِ قَدْ حَضَرْنَ وَ أَخْبَرْتُهُمْ بِحُضُورِكِ فَفَرِحُوا وَهُمْ فِي انْتِظَارِكِ مُتَطَلِّعِينَ قُدُومَكِ",
@@ -410,21 +408,21 @@
    "tr": "wa taʾazzartu fa-qumtu wa-akhadhtu jawāriya maʿī wa-sirtu ḥattā ataynā ilā zuqāqin maknūsin marshūshin habba fīhi al-nasīmu wa-rāqa",
    "l": "And I wrapped-myself-in-the-izār, and I rose and took my slave-girls with me and went on until we came to an alley, swept, sprinkled, in which the breeze blew, and it was pleasant.",
    "i": "I wrapped myself in my izar, rose, took my maids with me, and walked on until we came to an alley, swept and sprinkled with water, where the breeze blew softly and all was pleasant.",
-   "n": "The edition prints a stray وَ at the end of the previous line, apart from the word it belongs to; it is kept here as a separate word. تَأَزَّرَ is 'to put on the izār', the large outer wrap women wore in the street. Sprinkling the ground with water to lay the dust is still a sign of a house prepared for guests."
+   "n": "تَأَزَّرَ is 'to put on the izār', the large outer wrap women wore in the street. Sprinkling the ground with water lays the dust, and is a sign of a house prepared for guests."
   },
   {
    "t": "فَقَدِمْنَا إِلَى بَابٍ مُقَنْطَرٍ بِقُبَّةٍ مِنَ الرُّخَامِ شَدِيدَةِ الْبُنْيَانِ عَلَى بَابِ الْقَصْرِ قَدْ قَامَ مِنَ التُّرَابِ وَ تَعَلَّقَ بِالسَّحَابِ مَكْتُوبٌ عَلَى الْبَابِ هَٰذِهِ الْأَبْيَاتُ شِعْرٌ",
    "tr": "fa-qadimnā ilā bābin muqanṭarin bi-qubbatin mina al-rukhāmi shadīdati al-bunyāni ʿalā bābi al-qaṣri qad qāma mina al-turābi wa taʿallaqa bi-al-saḥābi maktūbun ʿalā al-bābi hādhihi al-abyātu shiʿrun",
    "l": "So we came to a gate, arched with a dome of marble, strong of structure, upon the gate of the palace, which had risen from the dust and hung to the clouds; written on the gate: these verses. Verse:",
    "i": "We came to a gate arched over with a dome of marble, massively built, the gate of the palace; it had risen from the dust and clung to the clouds. On the gate these verses were written:",
-   "n": "The gate is described in the stock language of sajʿ: it 'rose from the dust and hung to the clouds'. The stray وَ before تَعَلَّقَ is the edition's, kept as printed."
+   "n": "The gate is described in the stock language of rhymed prose (sajʿ): it 'rose from the dust and hung to the clouds'."
   },
   {
    "t": "أَنَا دَارٌ بُنِيتُ لِلْأَفْرَاحِ * طُولَ دَهْرِي لِلْبَسْطِ وَالِانْشِرَاحِ\nوَبِوَسْطِي فَسْقِيَّةٌ تَتَدَفَّقُ * بِمِيَاهٍ تُزِيلُ بِالْأَتْرَاحِ\nوَعَلَيْهَا مِنَ الشَّقِيقِ زُهُورُ * وَرْدٍ آسٍ وَنَرْجِسٍ وَأُقَاحِ",
    "tr": "anā dārun bunītu li-al-afrāḥi * ṭūla dahrī li-al-basṭi wa-al-inshirāḥi\nwa-bi-wasṭī fasqiyyatun tatadaffaqu * bi-miyāhin tuzīlu bi-al-atrāḥi\nwa-ʿalayhā mina al-shaqīqi zuhūru * wardin āsin wa-narjisin wa-uqāḥi",
    "l": "I am a house built for joys * all the length of my age for expansion and gladness,\nAnd in my middle a basin gushing * with waters that remove griefs,\nAnd upon it, of anemones, flowers * of rose, myrtle, narcissus and camomile.",
    "i": "I am a house built for delights, given all my days to mirth and gladness. In my midst a fountain gushes with waters that drive griefs away, and about it bloom anemones, roses, myrtle, narcissus and camomile.",
-   "n": "The house speaks in the first person. In the second couplet the بِـ before الْأَتْرَاحِ is odd (تُزِيلُ takes a direct object); I read it as a loose 'with', so the waters 'remove griefs'. In the third I have taken زُهُورُ as the first word of an annexation, 'flowers of rose, myrtle ...', so that the line can end on the rhyme in -ḥi, and the list is left without 'and' between وَرْدٍ and آسٍ as printed.",
+   "n": "The house speaks in the first person. In the second couplet the بِـ before الْأَتْرَاحِ is odd (تُزِيلُ takes a direct object); a loose 'with' fits, so that the waters 'remove griefs'. In the third, زُهُورُ is pointed as the first word of an annexation, 'flowers of rose, myrtle ...', so that the line can end on the rhyme in -ḥi; there is no 'and' between وَرْدٍ and آسٍ.",
    "v": true
   },
   {
@@ -445,14 +443,14 @@
    "tr": "fa-mashaynā mina al-dihlīzi ilā an dakhalnā qāʿatan lā yūjadu lahā naẓīrun mafrūshatan bi-al-firāshi al-ḥarīri muʿallaqun fīhā al-qanādīlu mawqūdatan wa al-shumūʿu saffayni wa-fī ṣadri al-qāʿati sarīrun mina al-ʿarʿari muraṣṣaʿun bi-al-durri wa al-jawhari",
    "l": "So we walked from the vestibule until we entered a hall, no equal to it is found, spread with the silk bedding, hung in it the lamps, lit, and the candles in two rows; and in the upper part of the hall a couch of juniper-wood, studded with pearls and jewels.",
    "i": "We walked on from the vestibule until we entered a hall without its equal, spread with silken carpets and hung with burning lamps, and the candles stood in two rows. At the head of the hall was a couch of juniper wood, studded with pearls and gems,",
-   "n": "الْعَرْعَر is juniper, a fragrant, costly wood. The two stray وَ before الشُّمُوعُ and الْجَوْهَرِ are the edition's line-break slips, kept as printed. لَا يُوجَدُ لَهَا نَظِيرٌ 'no equal is found for it' is a stock phrase for a hall without rival."
+   "n": "الْعَرْعَر is juniper, a fragrant, costly wood. لَا يُوجَدُ لَهَا نَظِيرٌ 'no equal is found for it' is a stock phrase for a hall without rival."
   },
   {
    "t": "وَعَلَيْهِ بَشْخَانَةُ أَطْلَسٍ مُزَرَّرٍ وَلَمْ نَشْعُرْ حَتَّى خَرَجَتْ صَبِيَّةٌ مِنَ الْبَشْخَانَةِ",
    "tr": "wa-ʿalayhi bashkhānatu aṭlasin muzarrarin wa-lam nashʿur ḥattā kharajat ṣabiyyatun mina al-bashkhānati",
    "l": "And over it a bashkhāna of satin, buttoned; and we did not perceive until a girl came out from the bashkhāna.",
    "i": "and above it a canopy of buttoned satin. We had noticed nothing when a young girl came out from under the canopy.",
-   "n": "بَشْخَانَة is a curtained canopy or pavilion (from Persian pīshkhāna); I take مُزَرَّر as 'fastened with loops or buttons'. The reading is a best guess from the context."
+   "n": "بَشْخَانَة is a curtained canopy or pavilion (from Persian pīshkhāna); مُزَرَّر is 'fastened with loops or buttons', a best guess from the context."
   },
   {
    "t": "فَنَظَرْتُ إِلَيْهَا يَا أَمِيرَ الْمُؤْمِنِينَ فَإِذَا هِيَ أَكْمَلُ مِنَ الْبَدْرِ إِذَا بَدَرَ بِجَبِينٍ أَزْهَرَ كَالصُّبْحِ إِذَا أَسْفَرَ كَمَا قَالَ الشَّاعِرُ حَيْثُ يَقُولُ",
@@ -466,7 +464,7 @@
    "tr": "anti ʿalā al-qaṣarāti al-qayṣariyyāti * khūdun mina al-khafirāti al-kisrawiyyāti\ntabdū dalāʾilu khaddayhā muwarradatan * yā ḥusna tilka al-khudūdi al-ʿandamiyyāti\nhayfāʾu fātiratu al-alḥāẓi nāʿisatun * ḥāzat mina al-ḥusni anwāʿa al-malāḥāti\nka-anna ṭurratahā min fawqi ghurratihā * laylu al-humūmi ʿalā ṣubḥi al-masarrāti",
    "l": "You, upon the qaṣarāt, the Caesarean-ones, * a lissom girl of the modest-ones, the Chosroan-ones,\nThe tokens of her two cheeks appear rose-tinted * O the beauty of those cheeks, the dragon's-blood-red ones,\nSlender-waisted, languid of glances, drowsy, * she has won, of beauty, kinds of comeliness,\nAs if her forelock above her blaze * were the night of cares upon the morning of joys.",
    "i": "You, standing among Caesar's halls, are a slender girl of the modest maidens of Chosroes' line; the tokens of her cheeks show rosy, ah, the beauty of those cheeks, red as dragon's blood! Slender of waist, languid of glance and drowsy-eyed, she has won every kind of loveliness; and her forelock above her brow is like the night of cares laid over the morning of joys.",
-   "n": "The first line is obscure. I read الْقَصَرَات as a plural of قَصْر 'palace', but the word is also found for 'necks' and I cannot be certain; 'Caesarean' and 'Chosroan' (Roman and Persian) simply mean 'princely, of the grandest sort'. Some of the words carry a stray spelling: the last hemistich prints عَلَيٰ for عَلَىٰ (ʿalā, 'upon'), a Middle Arabic slip kept as printed and given the dagger alif. عَنْدَم is dragon's blood, a red dye; الْعَنْدَمِيَّات 'the dragon's-blood-red ones' means 'flushed'.",
+   "n": "The first line is obscure. الْقَصَرَات is pointed as a plural of قَصْر 'palace', but the word is also found for 'necks'; 'Caesarean' and 'Chosroan' (Roman and Persian) simply mean 'princely, of the grandest sort'. عَنْدَم is dragon's blood, a red dye; الْعَنْدَمِيَّات 'the dragon's-blood-red ones' means 'flushed'.",
    "v": true
   },
   {
@@ -491,39 +489,39 @@
    "i": "Then she sat down and said to me:"
   },
   {
-   "t": "يَا أُخْتِي إِنَّ لِي أَخًا وَقَدْ رَأَكِ فِي بَعْضِ الْأَفْرَاحِ وَالْمَوَاسِمِ وَهُوَ شَابٌّ أَحْسَنُ مِنِّي",
-   "tr": "yā ukhtī inna lī akhan wa-qad raʾaki fī baʿḍi al-afrāḥi wa-al-mawāsimi wa-huwa shābbun aḥsanu minnī",
+   "t": "يَا أُخْتِي إِنَّ لِي أَخًا وَقَدْ رَآكِ فِي بَعْضِ الْأَفْرَاحِ وَالْمَوَاسِمِ وَهُوَ شَابٌّ أَحْسَنُ مِنِّي",
+   "tr": "yā ukhtī inna lī akhan wa-qad raʾāki fī baʿḍi al-afrāḥi wa-al-mawāsimi wa-huwa shābbun aḥsanu minnī",
    "l": "O my sister, I have a brother, and he has seen you at some of the weddings and festivals, and he is a youth more handsome than I.",
    "i": "Sister, I have a brother, who saw you at one of the weddings or festivals; he is a young man handsomer than I.",
-   "n": "رَأَكِ is printed without the long vowel Classical Arabic has in رَآكِ; the edition's spelling is kept (and it is one of the words the edition itself prints with hamza). أَحْسَنُ مِنِّي 'more beautiful than I' is a comparative, with مِنْ 'than'."
+   "n": "أَحْسَنُ مِنِّي 'more beautiful than I' is a comparative, with مِنْ 'than'."
   },
   {
    "t": "وَقَدْ حَبَّكِ قَلْبُهُ حُبًّا شَدِيدًا لِأَنَّكِ حُزْتِ مِنَ الْحُسْنِ وَالْجَمَالِ أَوْفَى نَصِيبٍ وَسَمِعَ أَنَّكِ سَيِّدَةُ قَوْمِكِ وَهُوَ أَيْضًا سَيِّدُ قَوْمِهِ",
-   "tr": "wa-qad ḥabbaki qalbuhu ḥubban shadīdan li-annaki ḥuzti mina al-ḥusni wa-al-jamāli awfā naṣībin wa-samiʿa annaki sayyidatu qawmiki wa-huwa aydan sayyidu qawmihi",
+   "tr": "wa-qad ḥabbaki qalbuhu ḥubban shadīdan li-annaki ḥuzti mina al-ḥusni wa-al-jamāli awfā naṣībin wa-samiʿa annaki sayyidatu qawmiki wa-huwa ayḍan sayyidu qawmihi",
    "l": "And his heart has loved you with an intense love, because you have gained of beauty and comeliness the fullest share, and he heard that you are the lady of your people, and he too is the lord of his people.",
    "i": "His heart has loved you with a fierce love, because you have won the fullest share of beauty and grace; and he has heard that you are the lady of your people, and he too is the lord of his.",
-   "n": "حَبَّكِ is the simple verb with a direct object, 'he loved you' (a spoken form; Classical would say أَحَبَّكِ), and I have vocalised it as printed."
+   "n": "حَبَّكِ is the simple verb with a direct object, 'he loved you', a spoken form; Classical Arabic would say أَحَبَّكِ."
   },
   {
    "t": "فَأَرَادَ أَنْ يَصِلَ حَبْلَهُ بِحَبْلِكِ وَأَعْطَى هَٰذِهِ الْحِيلَةَ لِأَجْلِ اجْتِمَاعِي بِكِ وَيُرِيدُ يَتَزَوَّجُ بِكِ بِسُنَّةِ اللَّهِ وَرَسُولِهِ وَمَا فِي الْحَلَالِ مِنْ عَيْبٍ",
    "tr": "fa-arāda an yaṣila ḥablahu bi-ḥablaki wa-aʿṭā hādhihi al-ḥīlata li-ajli ijtimāʿī bi-ki wa-yurīdu yatazawwaju bi-ki bi-sunnati Allāhi wa-rasūlihi wa-mā fī al-ḥalāli min ʿaybin",
    "l": "So he wished to join his rope with your rope, and he gave this ruse for the sake of my meeting with you; and he wants he marries with you by the custom of God and His messenger, and in the lawful is no fault.",
    "i": "So he wished to join his fortunes to yours, and he devised this stratagem so that I might meet you. He wants to marry you according to the law of God and His Messenger, and there is no blame in what is lawful.",
-   "n": "Joining rope to rope is an image for a bond of kinship or alliance. وَأَعْطَى هَٰذِهِ الْحِيلَةَ is literally 'and gave this ruse'; I take it as 'contrived' but the wording is loose. يُرِيدُ يَتَزَوَّجُ 'he wants, he marries' has no أَنْ, a very common Middle Arabic pattern, and تَزَوَّجَ بِـ ('marry with') takes بِـ where Classical Arabic has a direct object."
+   "n": "Joining rope to rope is an image for a bond of kinship or alliance. وَأَعْطَى هَٰذِهِ الْحِيلَةَ is literally 'and gave this ruse', that is, 'contrived it', though the wording is loose. يُرِيدُ يَتَزَوَّجُ 'he wants, he marries' has no أَنْ, a very common Middle Arabic pattern, and تَزَوَّجَ بِـ ('marry with') takes بِـ where Classical Arabic has a direct object."
   },
   {
    "t": "قَالَتْ فَلَمَّا سَمِعْتُ كَلَامَهَا وَرَأَيْتُ نَفْسِي قَدْ نَجَوَّبَتْ فِي الدَّارِ قُلْتُ لِلصَّبِيَّةِ سَمْعًا وَطَاعَةً",
    "tr": "qālat fa-lammā samiʿtu kalāmahā wa-raʾaytu nafsī qad najawwabat fī al-dāri qultu li-al-ṣabiyyati samʿan wa-ṭāʿatan",
    "l": "She said: So when I heard her words and saw myself to have najawwabat in the house, I said to the girl: hearing and obedience.",
-   "i": "She said: When I had heard her words, and saw that I was now well inside the house, I told the girl, with hearing and obedience.",
-   "n": "نَجَوَّبَتْ is not a word I can identify: it may be a garbled spelling (perhaps of تَجَوَّبَتْ 'was entered, was pierced through', or of a verb meaning 'was shut in'). The clause is left as printed, and my English gives only the sense the context needs, that the narrator finds herself committed, inside the house. Note that نَفْسِي 'my self' takes a feminine verb."
+   "i": "She said: When I had heard her words, and saw that I was now well inside the house, I told the girl, \"I hear and obey.\"",
+   "n": "نَجَوَّبَتْ is not a known word. It may be a misprint for تَجَوَّبَتْ, or for a verb meaning 'was shut in'; the context asks for something like 'saw that I was caught in the house'. نَفْسِي 'my self' takes a feminine verb."
   },
   {
    "t": "فَفَرِحَتْ وَصَفَّقَتْ عَلَى يَدَيْهَا وَفَتَحَتْ بَابًا وَخَرَجَ مِنْهُ شَابٌّ مَلِيحُ الشَّبَابِ نَقِيُّ الْأَثْوَابِ بِقَدٍّ وَاعْتِدَالٍ وَحُسْنٍ وَجَمَالٍ وَبَهَاءٍ وَكَمَالٍ وَرَخِيمُ الدَّلَالِ بِحَاجِبٍ كَقَوْسِ نَبَّالٍ وَعُيُونٍ تَخْتَلِسُ الْقُلُوبَ بِالسِّحْرِ الْحَلَالِ",
    "tr": "fa-fariḥat wa-ṣaffaqat ʿalā yadayhā wa-fataḥat bāban wa-kharaja minhu shābbun malīḥu al-shabābi naqiyyu al-athwābi bi-qaddin wa-iʿtidālin wa-ḥusnin wa-jamālin wa-bahāʾin wa-kamālin wa-rakhīmu al-dalāli bi-ḥājibin ka-qawsi nabbālin wa-ʿuyūnin takhtalisu al-qulūba bi-al-siḥri al-ḥalāli",
    "l": "So she rejoiced and clapped upon her hands and opened a door, and there came out from it a youth, fair of youth, clean of garments, with stature and evenness and beauty and comeliness and radiance and perfection, and soft of coquetry, with a brow like an archer's bow, and eyes that snatch the hearts with lawful magic.",
    "i": "She was delighted; she clapped her hands together and opened a door, and out came a young man, comely in his youth and spotless in his clothes, of graceful, even stature, beauty, comeliness, radiance and perfection, and tender in his airs, with a brow like an archer's bow and eyes that stole hearts with lawful sorcery.",
-   "n": "The description runs in rhymed prose (sajʿ) on -āl, with a string of nouns after بِـ ('with stature, evenness, beauty ...'). I read رَخِيمُ الدَّلَالِ as one more adjective of the youth ('soft of coquetry'), and قَوْسِ نَبَّالٍ as 'an archer's bow'. السِّحْرُ الْحَلَالُ 'lawful magic' is a stock phrase for the charm of a beautiful glance, called lawful because it is not sorcery."
+   "n": "The description runs in rhymed prose (sajʿ) on -āl, with a string of nouns after بِـ ('with stature, evenness, beauty ...'). رَخِيمُ الدَّلَالِ is one more adjective of the youth ('soft of coquetry'), and قَوْسِ نَبَّالٍ is 'an archer's bow'. السِّحْرُ الْحَلَالُ 'lawful magic' is a stock phrase for the charm of a beautiful glance, called lawful because it is not sorcery."
   },
   {
    "t": "كَمَا قَالَ فِيهِ بَعْضُ وَاصِفِيهِ شِعْرٌ",
@@ -555,11 +553,11 @@
    "v": true
   },
   {
-   "t": "فَلَمَّا نَظَرْتُ إِلَيْهِ مَالَ قَلْبِي لَهُ وَحَبَّبْتُهُ فَجَلَسَ بِجَانِبِي وَتَحَدَّثْتُ مَعَهُ سَاعَةً",
-   "tr": "fa-lammā naẓartu ilayhi māla qalbī lahu wa-ḥabbabtuhu fa-jalasa bi-jānibī wa-taḥaddathtu maʿahu sāʿatan",
-   "l": "So when I looked at him, my heart inclined to him, and I made-him-dear; and he sat at my side, and I talked with him an hour.",
-   "i": "When I looked at him, my heart went out to him and I took a liking to him. He sat down beside me and I talked with him for an hour.",
-   "n": "وَحَبَّبْتُهُ (form II) is 'I made him beloved', that is, 'I grew fond of him'."
+   "t": "فَلَمَّا نَظَرْتُ إِلَيْهِ مَالَ قَلْبِي لَهُ وَحَبَبْتُهُ فَجَلَسَ بِجَانِبِي وَتَحَدَّثْتُ مَعَهُ سَاعَةً",
+   "tr": "fa-lammā naẓartu ilayhi māla qalbī lahu wa-ḥababtuhu fa-jalasa bi-jānibī wa-taḥaddathtu maʿahu sāʿatan",
+   "l": "So when I looked at him, my heart inclined to him, and I loved him; and he sat at my side, and I talked with him an hour.",
+   "i": "When I looked at him, my heart went out to him and I loved him. He sat down beside me and I talked with him for an hour.",
+   "n": "حَبَبْتُهُ is the simple verb, as in حَبَّكِ قَلْبُهُ earlier in the girl's speech; Classical Arabic prefers أَحْبَبْتُهُ."
   },
   {
    "t": "ثُمَّ صَفَّقَتِ الصَّبِيَّةُ ثَانِي مَرَّةٍ وَإِذَا بِخُرَسْتَانٍ قَدِ انْفَتَحَ وَخَرَجَ مِنْهُ قَاضٍ وَمَعَهُ أَرْبَعُ شُهُودٍ",
@@ -573,7 +571,7 @@
    "tr": "fa-sallamū wa-jalasū wa-katabtu al-kitāba ʿalā al-shābbi wa-inṣarafū",
    "l": "So they greeted, and sat, and I wrote the writing upon the youth, and they went away.",
    "i": "They gave their greeting and sat down; the marriage-contract was written between the youth and me, and then they departed.",
-   "n": "وَكَتَبْتُ is printed with ت and so reads 'I wrote'; the sense is that the marriage contract was drawn up ('كَتَبَ الْكِتَابَ عَلَى' is the idiom for binding a man to a marriage contract). A reading 'they wrote' (وَكَتَبُوا) is what one expects, but the printed letters say 'I', and that is what is pointed here. The stray وَ before انْصَرَفُوا is the edition's own spacing, kept."
+   "n": "كَتَبَ الْكِتَابَ عَلَى, 'to write the writing upon', is the idiom for drawing up a marriage contract. The verb is 'I wrote', where 'they wrote' (وَكَتَبُوا) would be expected of the judge and witnesses."
   },
   {
    "t": "فَالْتَفَتَ الشَّابُّ إِلَيَّ وَقَالَ لِي لَيْلَةٌ مُبَارَكَةٌ ثُمَّ قَالَ يَا سَيِّدَتِي أَشْرِطُ عَلَيْكِ شَرْطًا فَقُلْتُ يَا سَيِّدِي وَمَا الشَّرْطُ",
@@ -609,11 +607,11 @@
    "i": "After the month I asked his leave to go to the market and buy some cloth, and he gave me leave to go."
   },
   {
-   "t": "فَتَزَيَّنْتُ وَأَخَذْتُ الْعَجُوزَ مَعِي وَجَارِيَةً وَنَزَلْتُ إِلَى السُّوقِ فَجَلَسْتُ عَلَى دُكَّانِ شَابٍّ تَاجِرٍ تَعْرِفُهُ الْعَجُوزُ",
-   "tr": "fa-tazayyantu wa-akhadhtu al-ʿajūza maʿī wa-jāriyatan wa-nazaltu ilā al-sūqi fa-jalastu ʿalā dukkāni shābbin tājirin taʿrifuhu al-ʿajūzu",
-   "l": "So I adorned myself, and took the old woman with me and a slave-girl, and went down to the market, and sat at the shop of a youth, a merchant, whom the old woman knew.",
-   "i": "I dressed myself finely, took the old woman and a maid with me, and went down to the market. There I sat down at the shop of a young merchant whom the old woman knew.",
-   "n": "The print has فتزيرت, a misprint for فتزينت, corrected here."
+   "t": "فَتَزَيَّرْتُ وَأَخَذْتُ الْعَجُوزَ مَعِي وَجَارِيَةً وَنَزَلْتُ إِلَى السُّوقِ فَجَلَسْتُ عَلَى دُكَّانِ شَابٍّ تَاجِرٍ تَعْرِفُهُ الْعَجُوزُ",
+   "tr": "fa-tazayyartu wa-akhadhtu al-ʿajūza maʿī wa-jāriyatan wa-nazaltu ilā al-sūqi fa-jalastu ʿalā dukkāni shābbin tājirin taʿrifuhu al-ʿajūzu",
+   "l": "So I wrapped-myself-in-the-izār, and took the old woman with me and a slave-girl, and went down to the market, and sat at the shop of a youth, a merchant, whom the old woman knew.",
+   "i": "I wrapped myself in my izar, took the old woman and a maid with me, and went down to the market. There I sat down at the shop of a young merchant whom the old woman knew.",
+   "n": "تَزَيَّرَ is an everyday form of تَأَزَّرَ, 'to put on the izār', the outer wrap she wore to the wedding house and will hide her face with below."
   },
   {
    "t": "وَقَالَتْ لِي هَذَا وَلَدٌ صَغِيرٌ مَاتَ أَبُوهُ وَخَلَّفَ لَهُ مَالًا كَثِيرًا وَعِنْدَهُ مَتْجَرٌ عَظِيمٌ وَمَا طَلَبْتِهِ تَجِدُهُ وَمَا عِنْدَ أَحَدٍ فِي السُّوقِ أَحْسَنُ مِنْ قُمَاشِهِ",
@@ -672,18 +670,18 @@
    "n": "مَا تَعْرِفِي is the Middle Arabic negative present (Classical لَا تَعْرِفِينَ / لَمْ تَعْرِفِي), with -ī for -īna again."
   },
   {
-   "t": "فَقَالَتْ خَلِّيهِ يَبُوسُكِ وَأَنْتِ سَاكِتَةٌ وَ لَا عَلَيْكِ شَيْءٌ وَتَأْخُذِي هَذِهِ الدَّرَاهِمَ وَلَا زَٰلَتْ تُحَسِّنُ لِي هَذَا الْأَمْرَ حَتَّى أَدْخَلْتُ رَأْسِي الْجِرَابَ وَرَضِيتُ بِذَلِكَ",
+   "t": "فَقَالَتْ خَلِّيهِ يَبُوسُكِ وَأَنْتِ سَاكِتَةٌ وَ لَا عَلَيْكِ شَيْءٌ وَتَأْخُذِي هَذِهِ الدَّرَاهِمَ وَلَا زَالَتْ تُحَسِّنُ لِي هَذَا الْأَمْرَ حَتَّى أَدْخَلْتُ رَأْسِي الْجِرَابَ وَرَضِيتُ بِذَلِكَ",
    "tr": "fa-qālat khallihi yabūsuki wa-anti sākitatun wa lā ʿalayki shayʾun wa-taʾkhudhī hādhihi al-darāhima wa-lā zālat tuḥassinu lī hādhā al-amra ḥattā adkhaltu raʾsī al-jirāba wa-raḍītu bi-dhālika",
    "l": "So she said: Let him kiss you while you are silent, and nothing is upon you, and you take these dirhams. And she did not cease to make this matter fair to me until I put my head in the bag and was content with that.",
-   "i": "She said, Let him kiss you while you keep quiet. No blame falls on you, and you take the coins. And she went on making the thing seem harmless to me until I put my head in the bag, and agreed to it.",
-   "n": "وَلَا زَٰلَتْ is printed without the alif of زَالَتْ; the dagger alif supplies it ('she did not cease'). أَدْخَلْتُ رَأْسِي الْجِرَابَ is a saying about putting one's head into the bag, that is, walking into the trap; the sense here is 'I gave in'. The stray وَ before لَا is the edition's line-end spacing, kept. رَضِيتُ بِذَلِكَ: the verb رَضِيَ takes بِـ for what one is content with."
+   "i": "She said, Let him kiss you while you keep quiet. No blame falls on you, and you keep this money. And she went on making the thing seem harmless to me until I put my head in the bag, and agreed to it.",
+   "n": "أَدْخَلْتُ رَأْسِي الْجِرَابَ, 'I put my head in the bag', is a saying for walking into the trap; the sense here is 'I gave in'. The verb رَضِيَ takes بِـ for what one is content with."
   },
   {
-   "t": "ثُمَّ إِنِّي غَطَّيْتُ عَيْنِي وَدَارَيْتُ بِطَرَفِ إِزَارِي مِنَ النَّاسِ وَحَطَّ فَمَهُ تَحْتَ إِزَارِي عَلَى حَدِّي",
-   "tr": "thumma innī ghaṭṭaytu ʿaynī wa-dāraytu bi-ṭarafi izārī mina al-nāsi wa-ḥaṭṭa famahu taḥta izārī ʿalā ḥaddī",
+   "t": "ثُمَّ إِنِّي غَطَّيْتُ عَيْنِي وَدَارَيْتُ بِطَرَفِ إِزَارِي مِنَ النَّاسِ وَحَطَّ فَمَهُ تَحْتَ إِزَارِي عَلَى خَدِّي",
+   "tr": "thumma innī ghaṭṭaytu ʿaynī wa-dāraytu bi-ṭarafi izārī mina al-nāsi wa-ḥaṭṭa famahu taḥta izārī ʿalā khaddī",
    "l": "Then I covered my eye and screened myself with the edge of my wrap from the people, and he put his mouth under my wrap upon my cheek.",
    "i": "Then I covered my eyes and screened myself from the crowd with the edge of my wrap, and he put his mouth under it, against my cheek.",
-   "n": "عَلَى حَدِّي is printed with ح; the following sentence shows that خَدِّي, 'my cheek', is meant. The letters are kept as printed."
+   "n": "The print has حدي, a misprint for خدي, corrected here."
   },
   {
    "t": "فَلَمَّا بَاسَنِى عَضَّنِي عَضَّةً قَوِيَّةً قَطَعَ مِنْ خَدِّي اللَّحْمَةَ فَغُشِيَ عَلَيَّ",
@@ -697,11 +695,11 @@
    "tr": "thumma akhadhatnī al-ʿajūzu fī ḥiḍnihā fa-lammā afaqtu wajadtu al-dukkāna maqfūlatan wa-al-ʿajūzu tuẓhiru lī al-ḥuzna wa-taqūlu dafaʿa Allāhu mākāna aʿẓama",
    "l": "Then the old woman took me into her lap; and when I came to, I found the shop locked, and the old woman showing me grief and saying: God has warded off what was greater.",
    "i": "Then the old woman took me in her arms. When I came round I found the shop shut up, and the old woman putting on a show of grief and saying, God be praised, it might have been far worse.",
-   "n": "الدُّكَّانَ مَقْفُولَةً treats دُكَّان as feminine ('shut', f.), which Classical does not. دَفَعَ اللَّهُ مَاكَانَ أَعْظَمَ is 'God repelled what would have been greater', a phrase of consolation, 'it could have been worse'. مَاكَانَ is printed as one run."
+   "n": "الدُّكَّانَ مَقْفُولَةً treats دُكَّان as feminine. دَفَعَ اللَّهُ مَاكَانَ أَعْظَمَ is 'God repelled what would have been greater', a phrase of consolation, 'it could have been worse'. مَاكَانَ is مَا كَانَ, printed as one word."
   },
   {
    "t": "ثُمَّ قَالَتْ لِي قُومِي بِنَا إِلَى الْبَيْتِ وَشُدِّي رُوحَكِ لِئَلَّا تَنْفَضِحِي",
-   "tr": "thumma qālat lī qūmī binā ilā al-bayti wa-shuddī rūḥaki li-iʾallā tanfaḍiḥī",
+   "tr": "thumma qālat lī qūmī binā ilā al-bayti wa-shuddī rūḥaki li-allā tanfaḍiḥī",
    "l": "Then she said to me: Arise with us to the house, and brace your soul lest you be disgraced.",
    "i": "Then she said to me, Get up and come home with me, and pull yourself together, or you will be shamed.",
    "n": "رُوحَكِ 'your soul' is the common Middle Arabic reflexive, 'yourself' (here and below). قُومِي بِنَا, 'rise with us', means 'come along'."
@@ -709,9 +707,9 @@
   {
    "t": "فَإِذَا وَصَلْتِ إِلَى الْبَيْتِ ارْقُدِي وَتَضَاعَفِي رُوحَكِ مَرِيضَةً وَارْمِي عَلَيْكِ الْغَطَا وَأَنَا أَجِيءُ لَكِ بِدَوَاءٍ تُدَاوِي بِهِ هَذِهِ الْعَضَّةَ فَتَبْرَىءُ سَرِيعًا",
    "tr": "fa-idhā waṣalti ilā al-bayti irqudī wa-taḍāʿafī rūḥaki marīḍatan wa-irmī ʿalayki al-ghaṭā wa-anā ajīʾu laki bi-dawāʾin tudāwī bihi hādhihi al-ʿaḍḍata fa-tabraʾu sarīʿan",
-   "l": "So when you reach the house, lie down, and double yourself, your soul, sick, and cast the cover over you, and I will come to you with a medicine with which you treat this bite, and it will heal quickly.",
+   "l": "So when you reach the house, lie down, and feign-weak your soul, sick, and cast the cover over you, and I will come to you with a medicine with which you treat this bite, and it will heal quickly.",
    "i": "When you reach the house, lie down, make yourself out to be ill, and draw the coverlet over you. I will bring you a medicine to treat this bite, and it will soon mend.",
-   "n": "وَتَضَاعَفِي is obscure. As printed it is the imperative of form VI, which would be 'make yourself double'. It is read here as 'pretend, make yourself out to be' (compare تَمَارَضَ 'feign illness'), but the printing may hide another verb. الْغَطَا is spelled without the final hamza of الْغِطَاءِ. فَتَبْرَىءُ is printed with ى before the hamza; it is read as تَبْرَأُ 'it (the bite) heals', though 'you will recover' (تَبْرَئِينَ) is also possible. بِدَوَاءٍ after أَجِيءُ: جَاءَ بِـ means 'bring'."
+   "n": "تَضَاعَفِي is from ضَعِيف, 'weak', which in everyday Arabic is also 'ill': Form VI here is 'pretend to be', as in تَمَارَضَ 'to feign illness'. رُوحَكِ is 'yourself'. الْغَطَا is the everyday form of الْغِطَاءِ. فَتَبْرَىءُ is تَبْرَأُ, 'it (the bite) heals'. جَاءَ بِـ, 'come with', means 'bring'."
   },
   {
    "t": "فَبَعْدَ سَاعَةٍ قُمْتُ مِنْ مَكَانِي وَأَنَا فِي غَايَةِ الْفِكْرِ وَاشْتَدَّ بِي الْخَوْفُ وَمَشَيْتُ قَلِيلًا قَلِيلًا حَتَّى وَصَلْتُ الْبَيْتَ وَصِرْتُ فِي حَالَةِ الْمَرَضِ",
@@ -762,18 +760,18 @@
    "n": "بِاللَّهِ عَلَيْكَ is an entreaty: بِـ is the oath-preposition, 'by God (I beg) you'. فَعَثَرَ بِي, 'it stumbled with me', means it stumbled while I was riding. Note the contradiction with her first story: she now blames a donkey, not a camel of firewood."
   },
   {
-   "t": "فَقَالَ غَدًا أَطْلَعُ لِجَعْفَرٍ الْبَرْمَكِيِّ وَأَحْكِي لَهُ الْحِكَايَةَ فَيَقْتُلُ كُلَّ حِمَارٍ فِي هَذِهِ الْمَدِينَةِ",
-   "tr": "fa-qāla ghadan aṭlaʿu li-Jaʿfarin al-Barmakiyyi wa-aḥkī lahu al-ḥikāyata fa-yaqtulu kulla ḥimārin fī hādhihi al-madīnati",
-   "l": "So he said: Tomorrow I go up to Jaʿfar the Barmakid and tell him the tale, and he kills every donkey in this city.",
-   "i": "He said, Tomorrow I will go up to Jaʿfar the Barmakid and tell him the story, and he will have every donkey in this city killed.",
-   "n": "لِجَعْفَرٍ: لِـ after أَطْلَعُ marks the person one goes up to. جَعْفَر الْبَرْمَكِي is the vizier of Hārūn al-Rashīd, and so of the caliph to whom the woman is telling her story."
+   "t": "فَقَالَ غَدًا أَطْلَعُ لِجَعْفَرٍ الْبَرْمَكِيِّ وَأَحْكِي لَهُ الْحِكَايَةَ فَيَقْتُلُ كُلَّ حَمَّارٍ فِي هَذِهِ الْمَدِينَةِ",
+   "tr": "fa-qāla ghadan aṭlaʿu li-Jaʿfarin al-Barmakiyyi wa-aḥkī lahu al-ḥikāyata fa-yaqtulu kulla ḥammārin fī hādhihi al-madīnati",
+   "l": "So he said: Tomorrow I go up to Jaʿfar the Barmakid and tell him the tale, and he kills every donkey-driver in this city.",
+   "i": "He said, Tomorrow I will go up to Jaʿfar the Barmakid and tell him the story, and he will have every donkey-driver in this city killed.",
+   "n": "حَمَّارٍ is 'donkey-driver', as حَطَّاب, whom he threatened before, is 'woodcutter': the pattern names a man by his trade. لِـ after أَطْلَعُ marks the person one goes up to. جَعْفَر الْبَرْمَكِي is the vizier of Hārūn al-Rashīd, and so of the caliph to whom the woman is telling her story."
   },
   {
    "t": "فَقُلْتُ أَنْتَ تُضِيعُ النَّاسَ كُلَّهُمْ بِسَبَبِي وَ هَذَا الَّذِي جَرَى لِى بِقَضَاءِ اللَّهِ وَقَدَرِهِ",
    "tr": "fa-qultu anta tuḍīʿu al-nāsa kullahum bi-sababī wa hādhā al-ladhī jarā lī bi-qaḍāʾi Allāhi wa-qadarihi",
    "l": "So I said: You ruin all the people because of me, and this that has happened to me is by the decree of God and His ordaining.",
    "i": "I said, Will you ruin everybody on my account? What has happened to me came by the decree of God and his ordaining.",
-   "n": "بِسَبَبِي 'because of me' uses بِـ for cause; بِقَضَاءِ اللَّهِ uses it for the means, 'by' God's decree. The stray وَ before هَذَا is the edition's line-end spacing, kept."
+   "n": "بِسَبَبِي 'because of me' uses بِـ for cause; بِقَضَاءِ اللَّهِ uses it for the means, 'by' God's decree."
   },
   {
    "t": "فَقَالَ لَابُدَّ مِنْ ذَلِكَ وَلَحَّ عَلَيَّ بِالْكَلَامِ وَنَهَضَ قَائِمًا فَنَفَرْتُ مِنْهُ وَأَغْلَظْتُ كَلَامِي عَلَيْهِ",
@@ -830,26 +828,26 @@
    "i": "His anger grew hotter still, and he recited these lines:"
   },
   {
-   "t": "إِنْ كَانَ لِي فِيمَنْ أُحِبُّ مُشَارِكًا * مَنَعْتُ الْهَوَى رُوحِي وَلَوْا تَلَفَهُ وَجْدِي\nوَقُلْتُ لَهَا يَا نَفْسُ مُوتِي كَرِيمَةً * فَلَا خَيْرَ فِي حُبٍّ يَكُونُ عَلَى ضِدٍّ",
-   "tr": "in kāna lī fīman uḥibbu mushārikan * manaʿtu al-hawā rūḥī wa-law-ā talafahu wajdī\nwa-qultu lahā yā nafsu mūtī karīmatan * fa-lā khayra fī ḥubbin yakūnu ʿalā ḍiddin",
+   "t": "إِنْ كَانَ لِي فِيمَنْ أُحِبُّ مُشَارِكًا * مَنَعْتُ الْهَوَى رُوحِي وَلَوْ أَتْلَفَهُ وَجْدِي\nوَقُلْتُ لَهَا يَا نَفْسُ مُوتِي كَرِيمَةً * فَلَا خَيْرَ فِي حُبٍّ يَكُونُ عَلَى ضِدٍّ",
+   "tr": "in kāna lī fīman uḥibbu mushārikan * manaʿtu al-hawā rūḥī wa-law atlafahu wajdī\nwa-qultu lahā yā nafsu mūtī karīmatan * fa-lā khayra fī ḥubbin yakūnu ʿalā ḍiddin",
    "l": "If there be to me, in the one I love, a sharer * I have forbidden love to my soul, even-if my longing ruin it,\nAnd I said to her: O soul, die noble * for there is no good in a love that is against an opposite.",
-   "i": "If I must share the one I love, then I forbid my soul love, though longing should waste it away; and I said to it, 'O soul, die nobly, for there is no good in a love that is that has a rival.'",
-   "n": "The archive prints ولوا تلفه with the alif on the wrong word; the sense is وَلَوْ أَتْلَفَهُ 'even if it destroyed it'. The words are kept as printed, with the first vocalised as وَلَوْا and the second as تَلَفَهُ, so read them together as 'even if my longing destroyed it'. ضِدٍّ 'an opposite, a rival' is the last word of the couplet, and the line seems to say that a love that shares its object is a love working against itself.",
+   "i": "If I must share the one I love, then I forbid my soul love, though longing should waste it away; and I said to it, 'O soul, die nobly, for there is no good in a love that has a rival.'",
+   "n": "وَلَوْ أَتْلَفَهُ وَجْدِي is 'even if my longing destroyed it'; the 'it' is the soul, رُوحِي, taken here as masculine. ضِدٍّ is 'an opposite, a rival': a love with a rival in it is not worth having. مُشَارِكًا is accusative where the subject of كَانَ would be nominative.",
    "v": true
   },
   {
-   "t": "ثُمَّ قَٰلَ لِلْعَبْدِ أَخْبِرْنَا يَا سَعْدُ",
-   "tr": "thumma qāla li-al-ʿabdi akhbirnā yā Saʿdu",
-   "l": "Then he said to the slave: 'Inform us, O Saʿd.'",
-   "i": "Then he said to the slave, 'Tell us, Saʿd.'",
-   "n": "The young man is speaking, and he addresses his slave, Saʿd."
+   "t": "ثُمَّ قَالَ لِلْعَبْدِ اضْرِبْهَا يَا سَعْدُ",
+   "tr": "thumma qāla li-al-ʿabdi iḍribhā yā Saʿdu",
+   "l": "Then he said to the slave: 'Strike her, O Saʿd.'",
+   "i": "Then he said to the slave, 'Strike her, Saʿd.'",
+   "n": "The young husband is speaking, and Saʿd is one of the slaves."
   },
   {
    "t": "فَلَمَّا تَحَقَّقَ الْعَبْدُ جَلَسَ عَلَيَّ وَقَالَ يَا سَيِّدَتِي اذْكُرِي الشَّهَادَةَ وَمَاكَانَ لَكِ مِنَ الْحَوَائِجِ أَخْبِرِينَابِهِ",
    "tr": "fa-lammā taḥaqqaqa al-ʿabdu jalasa ʿalayya wa-qāla yā sayyidatī udhkurī al-shahādata wa-mākāna laki mina al-ḥawāʾiji akhbirīnābihi",
    "l": "So when the slave was certain, he sat upon me and said: O my lady, mention the testimony, and what there was for you of needs, inform-us-of-it,",
-   "i": "When the slave was satisfied of it, he sat down upon me and said, 'My lady, pronounce the profession of faith, and tell us of any wants you have,",
-   "n": "Two pairs of words are printed run together, and both are read as two words without changing a letter: وَمَاكَانَ is وَمَا كَانَ 'and what there was', and أَخْبِرِينَابِهِ is أَخْبِرِينَا بِهِ 'tell us of it'. اذْكُرِي الشَّهَادَةَ, 'mention the testimony', means to say the Muslim profession of faith before death. The clause continues into the next unit."
+   "i": "When the slave was sure of the order, he sat down upon me and said, 'My lady, pronounce the profession of faith, and tell us of any wants you have,",
+   "n": "اذْكُرِي الشَّهَادَةَ, 'mention the testimony', means to say the Muslim profession of faith before death. وَمَاكَانَ and أَخْبِرِينَابِهِ are each two words printed as one: وَمَا كَانَ, أَخْبِرِينَا بِهِ."
   },
   {
    "t": "فَإِنَّ هَذَا آخِرُ حَيَوٰتِكِ",
@@ -879,26 +877,26 @@
    "i": "and he looked at me with an eye of anger, and recited:"
   },
   {
-   "t": "قُلْ لِمَنْ مَلَّ وَصْلَنَا وَجَفَانَا * وَارْتَضَى فِي الْهَوَى خَلِيلًا سِوَانَا\nبْٔسُنَا مِنْكَ قَبْلَ بْٔسِكَ مِنَّا * الَّذِي كَانَ بَيْنَنَا قَدْ كَفَانَا",
-   "tr": "qul li-man malla waṣlanā wa-jafānā * wa-irtaḍā fī al-hawā khalīlan siwānā\nbaʾsunā minka qabla baʾsika minnā * alladhī kāna baynanā qad kafānā",
-   "l": "Say to him who wearied of our joining and shunned us * and was content, in love, with a friend other than us:\nOur distress from you, before your distress from us * what was between us has already sufficed us.",
-   "i": "Say to him who grew weary of our company, who shunned us and settled in love upon another friend: our distress over you came before your distress over us; what lay between us is enough for us.",
-   "n": "The printed words بسنا and بسك are obscure, and the archive gives no vowel or hamza. They are read here as بَْٔسُنَا 'our distress' and بَْٔسِكَ 'your distress', from the root بأس 'distress, hardship', which gives a tolerable sense ('our distress over you came before yours over us'). The word may instead be a slip for يَئِسْنَا 'we despaired' and يَأْسِكَ 'your despair', which would give 'we despaired of you before you despaired of us'; take the reading with caution.",
+   "t": "قُلْ لِمَنْ مَلَّ وَصْلَنَا وَجَفَانَا * وَارْتَضَى فِي الْهَوَى خَلِيلًا سِوَانَا\nبَسُّنَا مِنْكَ قَبْلَ بَسِّكَ مِنَّا * الَّذِي كَانَ بَيْنَنَا قَدْ كَفَانَا",
+   "tr": "qul li-man malla waṣlanā wa-jafānā * wa-irtaḍā fī al-hawā khalīlan siwānā\nbassunā minka qabla bassika minnā * alladhī kāna baynanā qad kafānā",
+   "l": "Say to him who wearied of our joining and shunned us * and was content, in love, with a friend other than us:\nOur enough of you, before your enough of us * what was between us has already sufficed us.",
+   "i": "Say to him who grew weary of our company, who shunned us and settled in love upon another friend: we had had enough of you before you had enough of us; what lay between us is enough for us.",
+   "n": "بَسّ is the everyday word for 'enough'. With a pronoun it is 'enough for us', 'enough for you', and مِنْ marks what one has had enough of. The next words say the same in Classical dress: قَدْ كَفَانَا, 'has sufficed us'.",
    "v": true
   },
   {
-   "t": "فَلَمَّا سَمِعْتُهُ يَا أَمِيرَ الْمُؤْمِنِينَ بَكَيْتُ وَنَظَرْتُ إِلَيْهِ وَأَنْشَدْتُ أَقُولُ هَذِةِ الْأَبْيَاتَ شِعْرٌ —",
+   "t": "فَلَمَّا سَمِعْتُهُ يَا أَمِيرَ الْمُؤْمِنِينَ بَكَيْتُ وَنَظَرْتُ إِلَيْهِ وَأَنْشَدْتُ أَقُولُ هَذِهِ الْأَبْيَاتَ شِعْرٌ —",
    "tr": "fa-lammā samiʿtuhu yā amīra al-muʾminīna bakaytu wa-naẓartu ilayhi wa-anshadtu aqūlu hādhihi al-abyāta shiʿrun —",
    "l": "So when I heard him, O commander of the believers, I wept, and looked at him, and recited, saying these verses: verse —",
    "i": "When I heard him, Commander of the Faithful, I wept and looked at him, and I recited these verses:",
-   "n": "هَذِةِ is printed هذة, with ة for the usual ه, and is read hādhihi. The stray word شِعْرٌ 'poetry' after the verses is a kind of label, left as printed, and the dash marks that the verses follow."
+   "n": "شِعْرٌ, 'verse', is a heading for the lines that follow."
   },
   {
    "t": "أَقَمْتُمْ فِرَاقِي فِي الْهَوَى وَقَعَدْتُمْ * وَأَسْهَرْتُمْ جَفْنِي الْقَرِيحَ وَنِمْتُمْ\nوَأَلْفَيْتُمْ بَيْنَ السُّهَادِ وَنَاظِرِي * فَلَا الْقَلْبُ يَسْلَاكُمْ وَلَا الدَّمْعُ يَكْتُمُ\nوَعَاهَدْتُمُونِي أَنَّكُمْ تُحْسِنُوا الْوَفَا * فَلَمَّا تَمَلَّكْتُمْ فُؤَادِي غَدَرْتُمْ\nعَشِقْتُكُمْ طِفْلًا فَلَمْ أَدْرِ مَا الْهَوَى * فَلَا تَقْتُلُونِي إِنَّنِي مُتَعَلِّمُ\nسَأَلْتُكُمُوا بِاللَّهِ إِنْ مُتُّ فَاكْتُبُوا * عَلَى لَوْحِ قَبْرِي إِنَّ هَذَا مُتَيَّمُ\nلَعَلَّ شَجِيًّا عَارِفًا لَوْعَةَ الْهَوَى * يَمُرُّ عَلَى قَلْبِ الْمُحِبِّ فَيَرْحَمُ",
-   "tr": "aqamtum firāqī fī al-hawā wa-qaʿadtum * wa-asharhtum jafnī al-qarīḥa wa-nimtum\nwa-alfaytum bayna al-suhādi wa-nāẓirī * fa-lā al-qalbu yaslākum wa-lā al-damʿu yaktumu\nwa-ʿāhadtumūnī annakum tuḥsinū al-wafā * fa-lammā tamallaktum fuʾādī ghadartum\nʿashiqtukum ṭiflan fa-lam adri mā al-hawā * fa-lā taqtulūnī innanī mutaʿallimu\nsaʾaltukumū bi-allāhi in muttu fa-uktubū * ʿalā lawḥi qabrī inna hādhā mutayyamu\nlaʿalla shajiyyan ʿārifan lawʿata al-hawā * yamurru ʿalā qalbi al-muḥibbi fa-yarḥamu",
+   "tr": "aqamtum firāqī fī al-hawā wa-qaʿadtum * wa-ashartum jafnī al-qarīḥa wa-nimtum\nwa-alfaytum bayna al-suhādi wa-nāẓirī * fa-lā al-qalbu yaslākum wa-lā al-damʿu yaktumu\nwa-ʿāhadtumūnī annakum tuḥsinū al-wafā * fa-lammā tamallaktum fuʾādī ghadartum\nʿashiqtukum ṭiflan fa-lam adri mā al-hawā * fa-lā taqtulūnī innanī mutaʿallimu\nsaʾaltukumū bi-allāhi in muttu fa-uktubū * ʿalā lawḥi qabrī inna hādhā mutayyamu\nlaʿalla shajiyyan ʿārifan lawʿata al-hawā * yamurru ʿalā qalbi al-muḥibbi fa-yarḥamu",
    "l": "You raised-up my parting in love, and you sat * and you kept my sore eyelid wakeful, and you slept,\nAnd you found [me] between the sleeplessness and my eye * so the heart does not forget you, nor does the tear conceal.\nAnd you made a covenant with me that you would do good the faith * then when you had taken-possession of my heart, you betrayed.\nI loved you as a child and did not know what love is * so do not kill me; I am a learner.\nI ask you by God: if I die, then write * upon the tablet of my grave: 'This one was love-enslaved,'\nPerhaps a sorrowful one, knowing the anguish of love * will pass by the heart of the lover, and have mercy.",
    "i": "You brought about my parting in love and then sat idle; you kept my sore eyelid wakeful and slept yourselves. You left me between sleeplessness and my own eyes, so that my heart cannot forget you, nor my tears keep the secret. You swore to me that you would keep faith well, and once you had taken possession of my heart, you betrayed it. I loved you as a child, not knowing what love is; do not kill me, I am still a learner. I beg you by God: if I die, write upon my gravestone, 'This one was love-enslaved,' that perhaps some sorrowing soul who knows the anguish of love will pass by the lover's heart and take pity.",
-   "n": "The first two lines are hard, and the wording of the first, أَقَمْتُمْ فِرَاقِي, is taken loosely: 'you set my parting going' while you stayed seated. In the second line أَلْفَيْتُمْ is read 'you found' (or 'left') and the sense is a guess. تُحْسِنُوا has lost its final nūn after أَنَّ, where Classical Arabic requires تُحْسِنُونَ, and سَأَلْتُكُمُوا keeps an old -kumū plural ending; both are printed so and are pointed as printed. In line four the printed rhyme word is مُتَعَلِّمُ, read with the rhyme-vowel damma.",
+   "n": "The first two lines are hard, and the wording of the first, أَقَمْتُمْ فِرَاقِي, is taken loosely: 'you set my parting going' while you stayed seated. In the second line أَلْفَيْتُمْ is read 'you found' (or 'left') and the sense is a guess. تُحْسِنُوا has lost its final nūn after أَنَّ, where Classical Arabic requires تُحْسِنُونَ, and سَأَلْتُكُمُوا keeps an old -kumū plural ending; the metre asks for both.",
    "v": true
   },
   {
@@ -922,11 +920,11 @@
    "v": true
   },
   {
-   "t": "فَلَمَّا فَرَغَ مِنْ شِعْرِةِ بَكَيْتُ وَتَضَرَّعْتُ لَهُ وَقُلْتُ فِي نَفْسِي اخْدَعِيهِ بِالْكَلَامِ لَعَلَّهُ يُعْتِقُنِي مِنَ الْقَتْلِ وَلَوْ كَانَ يَأْخُذُ جَمِيعَ مَا أَمْلِكُ",
+   "t": "فَلَمَّا فَرَغَ مِنْ شِعْرِهِ بَكَيْتُ وَتَضَرَّعْتُ لَهُ وَقُلْتُ فِي نَفْسِي اخْدَعِيهِ بِالْكَلَامِ لَعَلَّهُ يُعْتِقُنِي مِنَ الْقَتْلِ وَلَوْ كَانَ يَأْخُذُ جَمِيعَ مَا أَمْلِكُ",
    "tr": "fa-lammā faragha min shiʿrihi bakaytu wa-taḍarraʿtu lahu wa-qultu fī nafsī ikhdaʿīhi bi-al-kalāmi laʿallahu yuʿtiqunī mina al-qatli wa-law kāna yaʾkhudhu jamīʿa mā amluku",
    "l": "So when he had finished from his verse, I wept and humbled myself to him, and I said in myself: deceive him with speech, perhaps he will free me from the killing, even if he were to take everything that I own.",
    "i": "When he had finished his verses I wept and pleaded with him, and I said to myself, 'Beguile him with words; perhaps he will spare me from being killed, even if he takes everything I own.'",
-   "n": "شِعْرِةِ is printed with ة for the pronoun ـه, and is read shiʿrihi 'his poem'. اخْدَعِيهِ is feminine: the speaker is addressing herself."
+   "n": "اخْدَعِيهِ is feminine: the speaker is addressing herself."
   },
   {
    "t": "ثُمَّ شَكَوْتُ إِلَيْهِ مَا أَجِدُهُ وَأَنْشَدْتُ أَقُولُ هَذِهِ الْأَبْيَاتَ",
@@ -950,11 +948,11 @@
    "n": "نَظَرَنِي is printed with a direct object, 'he looked me', where Classical Arabic would say نَظَرَ إِلَيَّ 'he looked at me'; it is read as printed."
   },
   {
-   "t": "تَشَاغَلْتُمْ عَنَّا بِصُحْبَةِ غَيْرِنَا * وَأَظْهَرْتُمُ الْهِجْرَانَ مَا هَكَذَا كُنَّا\nسَأَتْرُكُمْ مِنْ حَيْثُ مَا قَدْ تَرَكْتُمُوا * وَنَصْبِرُ عَنْكُمْ حَقَّ صَبْرِكُمْ عَنَّا\nوَنَشْغَلُ عَنْكُمْ مُذْ شُغِلْتُمْ بِغَيْرِنَا * وَنَجْعَلُ قَطْعَ الْوَصْلِ مِنْكُمْ وَلَا مِنَّا",
-   "tr": "tashāghaltum ʿannā bi-ṣuḥbati ghayrinā * wa-aẓhartumu al-hijrāna mā hākadhā kunnā\nsa-atrukum min ḥaythu mā qad taraktumū * wa-naṣbiru ʿankum ḥaqqa ṣabrikum ʿannā\nwa-nashghalu ʿankum mundhu shughiltum bi-ghayrinā * wa-najʿalu qaṭʿa al-waṣli minkum wa-lā minnā",
+   "t": "تَشَاغَلْتُمْ عَنَّا بِصُحْبَةِ غَيْرِنَا * وَأَظْهَرْتُمُ الْهِجْرَانَ مَا هَكَذَا كُنَّا\nسَأَتْرُكُكُمْ مِنْ حَيْثُ مَا قَدْ تَرَكْتُمُوا * وَنَصْبِرُ عَنْكُمْ حَقَّ صَبْرِكُمْ عَنَّا\nوَنَشْغَلُ عَنْكُمْ مُذْ شُغِلْتُمْ بِغَيْرِنَا * وَنَجْعَلُ قَطْعَ الْوَصْلِ مِنْكُمْ وَلَا مِنَّا",
+   "tr": "tashāghaltum ʿannā bi-ṣuḥbati ghayrinā * wa-aẓhartumu al-hijrāna mā hākadhā kunnā\nsa-atrukukum min ḥaythu mā qad taraktumū * wa-naṣbiru ʿankum ḥaqqa ṣabrikum ʿannā\nwa-nashghalu ʿankum mudh shughiltum bi-ghayrinā * wa-najʿalu qaṭʿa al-waṣli minkum wa-lā minnā",
    "l": "You busied yourselves away from us with the company of others than us * and you showed the desertion; not thus were we.\nI shall leave you from where you left * and we shall be patient away from you as the due of your patience away from us.\nAnd we shall be occupied away from you since you were occupied with others than us * and we shall make the cutting-off of union be from you, and not from us.",
    "i": "You busied yourselves with other company than ours and showed open desertion; that was not how we were. So I will leave you where you left us, and bear your absence as truly as you bore ours. We will busy ourselves elsewhere, now that you are busy with others, and lay the breaking of the bond at your door, not ours.",
-   "n": "These three lines are the young man's parting verses, spoken before he orders the girl killed. They arrive unpointed, so the vowels are ours. سَأَتْرُكُمْ is printed with one ك where 'I shall leave you' (atrukukum) would need two; it is read as printed. The poem shifts from 'I' (سَأَتْرُكُمْ) to 'we' (وَنَصْبِرُ), which is common in verse. مُذْ شُغِلْتُمْ is 'since you were occupied' (passive, with بِـ 'with, by' for the thing that occupied them).",
+   "n": "These are the young man's parting verses, spoken before he orders the girl killed. The poem shifts from 'I' (سَأَتْرُكُكُمْ) to 'we' (وَنَصْبِرُ), which is common in verse. مُذْ شُغِلْتُمْ is 'since you were occupied' (passive, with بِـ for the thing that occupied them).",
    "v": true
   },
   {
@@ -962,7 +960,7 @@
    "tr": "fa-lammā faragha min shiʿrihi ṣarakha ʿalā al-ʿabdi wa-qāla lahu wassiṭhā wa-rayyiḥnā minhā",
    "l": "So when he had finished from his verse, he cried out at the slave and said to him: 'Middle her, and give-us-rest from her,",
    "i": "When he had finished his verses, he shouted at the slave and said, 'Cut her in two, and rid us of her,",
-   "n": "وَسِّطْهَا is 'cut her through the middle' (from وَسَط 'middle'), the Nights' stock verb for cutting a person in half. The young man's speech runs on into the next unit."
+   "n": "وَسِّطْهَا is 'cut her through the middle' (from وَسَط 'middle'), the Nights' stock verb for cutting a person in half."
   },
   {
    "t": "فَلَيْسَ لَنَا فِيهَا فَائِدَةٌ",
@@ -975,7 +973,7 @@
    "tr": "fa-baynamā naḥnu yā amīra al-muʾminīna natashājaru bi-al-ashʿāri wa-qad taḥaqqaqtu bi-al-mawti wa-ayistu mina al-ḥayāti wa-sallamtu amrī li-Allāhi taʿālā",
    "l": "So while we, O commander of the believers, were quarrelling with verses, and I had become certain of death and had despaired of life and had handed over my affair to God, exalted is He,",
    "i": "And while we went on wrangling in verse, O Commander of the Faithful, I certain of death, despairing of life, and having given my affair over to God Most High,",
-   "n": "بَيْنَمَا 'while' opens a clause that is finished by وَإِذَا 'and suddenly' in the next unit. تَحَقَّقَ بِـ 'be sure of' takes بِـ with the thing known. The narrator is the beaten woman speaking to the caliph."
+   "n": "بَيْنَمَا 'while' opens a clause that is finished by وَإِذَا 'and suddenly' in the next sentence. تَحَقَّقَ بِـ is 'be sure of'. The narrator is the beaten woman speaking to the caliph."
   },
   {
    "t": "وَإِذَا بِالْعَجُوزِ دَخَلَتْ وَرَمَتْ نَفْسَهَا عَلَى أَقْدَامِ الشَّابِّ وَبَاسَتْهُمْ وَ بَكَتْ وَقَالَتْ",
@@ -1015,11 +1013,11 @@
    "tr": "wa-ayshi hādhihi al-wasikhatu utrukhā ʿanka wa-ʿan bālika wa-qalbika",
    "l": "And what is this filthy-one? Leave her away from you, and from your mind and your heart.",
    "i": "And what is this dirty creature to you? Leave her, and put her out of your mind and your heart.",
-   "n": "أَيْشِ is the colloquial 'what?' (from أَيُّ شَيْءٍ 'which thing'), a Middle Arabic form that the reader will meet again. الْوَسِخَةُ is 'the filthy woman', the old woman's contemptuous word for the girl. Here she is pleading for the girl's life."
+   "n": "أَيْشِ is the everyday 'what?' (from أَيُّ شَيْءٍ 'which thing'). الْوَسِخَةُ, 'the filthy one', is the old woman's word for the girl, though she is pleading for her life."
   },
   {
    "t": "ثُمَّ بَكَتْ وَلَمْ تَزَلْ تُلِحُّ عَلَيْهِ حَتَّى رَضِيَ وَقَالَ",
-   "tr": "thumma bakat wa-lam tazal tulliḥḥu ʿalayhi ḥattā raḍiya wa-qāla",
+   "tr": "thumma bakat wa-lam tazal tuliḥḥu ʿalayhi ḥattā raḍiya wa-qāla",
    "l": "Then she wept, and did not cease pressing upon him until he was content, and said:",
    "i": "Then she wept, and kept pressing him until he relented, and said:"
   },
@@ -1037,11 +1035,11 @@
    "i": "Then he ordered the slaves, and they dragged me and stretched me out, once they had stripped me of my clothes,"
   },
   {
-   "t": "وَجَاسَتِ الْعَبِيدُ عَلَيَّ وَقَامَ الْغُلَامُ وَأَحْضَرَ قَضِيبًا مِنْ فَتَرَجَّلَ وَنَزَلَ بِهِ عَلَى جَسَدِي بِالضَّرْبِ",
-   "tr": "wa-jāsati al-ʿabīdu ʿalayya wa-qāma al-ghulāmu wa-aḥḍara qaḍīban min fa-tarajjala wa-nazala bihi ʿalā jasadī bi-al-ḍarbi",
-   "l": "And the slaves went about upon me, and the young man rose and brought a rod of, then he went-on-foot, and came down with it upon my body with beating,",
-   "i": "The slaves held me down, and the young man got up and fetched a rod; then, on his feet, he brought it down on my body with blows,",
-   "n": "Two spots are doubtful. وَجَاسَتِ 'went about, trod' is probably a slip for جَلَسَتِ 'sat' (the slaves sat on her to hold her down); it is read as printed and given the sense that suits the scene. قَضِيبًا مِنْ breaks off after مِنْ, as if the material of the rod (a cane, say) had dropped out; the next word فَتَرَجَّلَ 'then he dismounted, went on foot' is read as printed, and may hide a different word. Read them as rough spots, not as your mistake."
+   "t": "وَجَلَسَتِ الْعَبِيدُ عَلَيَّ وَقَامَ الْغُلَامُ وَأَحْضَرَ قَضِيبًا مِنْ سَفَرْجَلٍ وَنَزَلَ بِهِ عَلَى جَسَدِي بِالضَّرْبِ",
+   "tr": "wa-jalasati al-ʿabīdu ʿalayya wa-qāma al-ghulāmu wa-aḥḍara qaḍīban min safarjalin wa-nazala bihi ʿalā jasadī bi-al-ḍarbi",
+   "l": "And the slaves sat upon me, and the young man rose and brought a rod of quince, and came down with it upon my body with beating,",
+   "i": "The slaves sat on me, and the young man got up, fetched a rod of quince-wood, and brought it down on my body in blow after blow,",
+   "n": "سَفَرْجَل is the quince; its wood is hard. نَزَلَ بِهِ, 'he came down with it', is 'he brought it down'."
   },
   {
    "t": "وَلَمْ يَزَلْ يَضْرِبُنِي عَلَى ظَهْرِي وَأَجْنَابِي حَتَّى غِبْتُ عَنِ الْوُجُودِ مِنْ شِدَّةِ الضَّرْبِ وَقَدْ أَيِسْتُ مِنْ حَيَوٰتِي",
@@ -1064,11 +1062,11 @@
    "n": "أَمَرَ بِـ 'command (a thing)' takes بِـ for the thing commanded, so أَمَرَهُمْ بِهِ is 'he commanded them it'."
   },
   {
-   "t": "وَلَازَمْتُ أَنَا فِي غَشْوَتِي إِلَّا وَالصَّبَاحُ قَدْ لَاحَ",
-   "tr": "wa-lāzamtu anā fī ghashwatī illā wa-al-ṣabāḥu qad lāḥa",
-   "l": "And I kept-to, I, in my swoon, except that the morning had shone.",
+   "t": "وَلَازِلْتُ أَنَا فِي غَشْوَتِي إِلَّا وَالصَّبَاحُ قَدْ لَاحَ",
+   "tr": "wa-lā ziltu anā fī ghashwatī illā wa-al-ṣabāḥu qad lāḥa",
+   "l": "And I did not cease, I, in my swoon, except that the morning had shone.",
    "i": "And I lay there in my swoon until the morning had dawned.",
-   "n": "إِلَّا وَ... here means 'until, only when' ('I stayed in my swoon; it was only when the morning had dawned...'), a Middle Arabic use of إِلَّا with a following state clause. The sentence stops short of saying what happened at dawn; the next unit supplies it."
+   "n": "وَلَازِلْتُ is وَلَا زِلْتُ, 'and I did not cease', printed as one word. إِلَّا وَ... here means 'until, only when' ('it was only when the morning had dawned...'), a Middle Arabic use of إِلَّا with a following state clause."
   },
   {
    "t": "فَلَاطَفْتُ حَالِي فِى الْمَرَاهِمِ وَالْأَدْوِيَةِ وَدَاوَيْتُ جِسْمِي وَبَقِيَتْ أَضْلَاعِي كَأَنَّهَا مَضْرُوبَةٌ بِالْمَقَارِعِ كَمَا تَرَي",
@@ -1099,11 +1097,11 @@
    "n": "كِيمَانًا is the plural of كَوْم / كُوم 'heap, mound'; in the Egyptian idiom of the Nights, 'mounds of rubble'."
   },
   {
-   "t": "فَجِئْتُ إِلَى أُخْتِي هَٰذِهِ الَّتِي مِنْ أَبِي فَوَجَدْتُ عِنْدَهَا هَانَيْنِ الْكَلْبَتَيْنِ السُّودِ فَسَلَّمْتُ عَلَيْهَا وَأَخْبَرْتُهَا بِخَبَرِي وَجَمِيعِ حَدِيثِي",
-   "tr": "fa-jiʾtu ilā ukhtī hādhihi allatī min abī fa-wajadtu ʿindahā hānayni al-kalbatayni al-sūdi fa-sallamtu ʿalayhā wa-akhbartuhā bi-khabarī wa-jamīʿi ḥadīthī",
+   "t": "فَجِئْتُ إِلَى أُخْتِي هَٰذِهِ الَّتِي مِنْ أَبِي فَوَجَدْتُ عِنْدَهَا هَاتَيْنِ الْكَلْبَتَيْنِ السُّودِ فَسَلَّمْتُ عَلَيْهَا وَأَخْبَرْتُهَا بِخَبَرِي وَجَمِيعِ حَدِيثِي",
+   "tr": "fa-jiʾtu ilā ukhtī hādhihi allatī min abī fa-wajadtu ʿindahā hātayni al-kalbatayni al-sūdi fa-sallamtu ʿalayhā wa-akhbartuhā bi-khabarī wa-jamīʿi ḥadīthī",
    "l": "So I came to my sister, this one, who is from my father, and I found with her these two bitches, the black-ones, and I greeted her, and informed her of my news and all my tale,",
    "i": "Then I went to my sister here, the one by my father's side, and found with her these two black bitches. I greeted her and told her my news and the whole of my tale,",
-   "n": "هَانَيْنِ is printed with ن where Classical Arabic has هَاتَيْنِ 'these two (f.)'; it is read as printed and is a slip or dialect form. السُّودِ is a plural adjective beside a dual noun, as in the opening of the story. أَخْبَرَ بِـ 'inform of' takes بِـ with what is told. أُخْتِي هَٰذِهِ الَّتِي مِنْ أَبِي is 'my sister, the one from my father', that is, a half-sister on the father's side."
+   "n": "The print has هانين, a misprint for هاتين, corrected here. السُّودِ is a plural adjective beside a dual noun. أَخْبَرَ بِـ 'inform of' takes بِـ with what is told. أُخْتِي هَٰذِهِ الَّتِي مِنْ أَبِي is 'my sister, the one from my father', that is, a half-sister on the father's side."
   },
   {
    "t": "فَقَالَتْ لِي يَا أُخْتِي مَنْ ذَا الَّذِي مِنْ نَكَبَاتِ الزَّمَانِ سَلِمَ الْحَمْدُ لِلَّهِ الَّذِي جَاءَ الْأَمْرُ بِسَلَامَةٍ",
@@ -1120,10 +1118,10 @@
   },
   {
    "t": "وَمَا الدَّهْرُ إِلَّا هَكَذَا فَاصْطَبِرْ بِهِ * إِذَا رُزِيتَ بِمَالٍ أَوْ فِرَاقِ حَبِيبِ",
-   "tr": "wa-mā al-dahru illā hākadhā fa-iṣṭabir bihi * idhā ruziyta bi-mālin aw firāqi ḥabībi",
+   "tr": "wa-mā al-dahru illā hākadhā fa-iṣṭabir bihi * idhā ruzīta bi-mālin aw firāqi ḥabībi",
    "l": "And time is nothing but thus, so be patient with it * when you are afflicted in property or in the parting of a beloved.",
    "i": "Such is Time, and nothing else; so bear it with patience when you are struck by loss of wealth or the parting of a friend.",
-   "n": "The verse is unpointed in the archive, so the vowels are ours. رُزِيتَ is printed without the hamza that رُزِئْتَ 'you were afflicted' has; it is read as printed. رُزِئَ بِـ 'be afflicted with (a loss)' takes بِـ with the loss. The final -i of حَبِيبِ follows the rhyme.",
+   "n": "رُزِيتَ is the everyday form, without hamza, of رُزِئْتَ 'you were afflicted'; رُزِئَ بِـ is 'to be afflicted with (a loss)'. The final -i of حَبِيبِ follows the rhyme.",
    "v": true
   },
   {
@@ -1141,9 +1139,9 @@
   {
    "t": "ثُمَّ صَاحِبَتُنَا هَٰذِهِ الصَّبِيَّةُ الْخُوشْكَاشَةُ فِي كُلِّ يَوْمٍ تَخْرُجُ تَشْتَرِي لَنَا مَا نَحْتَاجُ إِلَيْهِ مِنَ الْمَصَالِحِ فِي يَوْمِنَا وَلَيْلَتِنَا",
    "tr": "thumma ṣāḥibatunā hādhihi al-ṣabiyyatu al-khūshkāshatu fī kulli yawmin takhruju tashtarī lanā mā naḥtāju ilayhi mina al-maṣāliḥi fī yawminā wa-laylatinā",
-   "l": "Then our companion, this girl, the khūshkāsha, in every day would go out, buying for us what we need of the needs of our day and our night.",
-   "i": "Then our companion, this girl, our comrade, went out every day to buy what we needed for our day and night.",
-   "n": "الْخُوشْكَاشَةُ is obscure. It may be the Persian-Turkish khōshdāsh 'comrade, fellow-servant' in a corrupt spelling; I render it 'comrade' and cannot be sure. The verb takhruju is a habitual present ('used to go out')."
+   "l": "Then our companion, this girl, the marketing-girl, in every day would go out, buying for us what we need of the needs of our day and our night.",
+   "i": "Then our companion, this girl, who does our marketing, went out every day to buy what we needed for our day and night.",
+   "n": "الْخُوشْكَاشَةُ is a word of uncertain origin that the tale uses for the sister who does the shopping. The present تَخْرُجُ is habitual, 'used to go out'."
   },
   {
    "t": "وَصِرْنَا عَلَى هَٰذِهِ الْحَالَةِ إِلَى هَٰذِهِ اللَّيْلَةِ الَّتِي مَضَتْ",
@@ -1202,11 +1200,11 @@
    "i": "and we forgave them, and they took their leave of us,"
   },
   {
-   "t": "وَمَا نَشْعُرُ الْيَوْمَ حَتَّى حَضَرْنَا بَيْنَ يَدَيْكَ وَهَٰذِةْ حِكَايَتُنَا",
+   "t": "وَمَا نَشْعُرُ الْيَوْمَ حَتَّى حَضَرْنَا بَيْنَ يَدَيْكَ وَهَٰذِهِ حِكَايَتُنَا",
    "tr": "wa-mā nashʿuru al-yawma ḥattā ḥaḍarnā bayna yadayka wa-hādhihi ḥikāyatunā",
    "l": "and we did not perceive, today, until we were present between your two hands; and this is our story.",
    "i": "and before we knew it today, we stood in your presence. That is our story.",
-   "n": "هَٰذِةْ is the edition's spelling with ة for هَٰذِهِ 'this (f.)'; it is read as printed, with the ending dropped as at a pause. بَيْنَ يَدَيْكَ 'between your two hands' is the stock phrase for 'in your presence'."
+   "n": "بَيْنَ يَدَيْكَ 'between your two hands' is the stock phrase for 'in your presence'."
   },
   {
    "t": "فَتَعَجَّبَ الْخَلِيفَةُ مِنْهَا وَجَعَلَ لَهَا تَارِيخًا فِي خِزَانَتِهِ",

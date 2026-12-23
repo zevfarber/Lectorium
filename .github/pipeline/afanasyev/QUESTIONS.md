@@ -566,3 +566,7 @@
 - «упряжъ-то» (p. 24) is printed with ъ where the word now has ь (упряжь): a spelling, not corrected; the modern spelling gives «упряжь-то».
 - Decided on enlargements: an acute, not a grave, in «до́ смерти» (p. 23; the only acute of the tale, and the least certain sign); «ноги!» with an exclamation mark whose point is worn away (p. 23).
 - English title is provisional.
+
+## 2026-12-23 · gusak (no. 2) published
+- For the voice, when audio resumes, worth a listen: «сто̀итъ» may be read стои́т (unit 10; the printed accent is not in `say`); тёплы, дохтур, эдаком are folk forms kept in `mt`; «въ волю» stays two words (unit 33).
+- Not confirmed in a dictionary: обоймище ‘a pair of arms’ reach’ (footnote 2, unit 29); from the sense.

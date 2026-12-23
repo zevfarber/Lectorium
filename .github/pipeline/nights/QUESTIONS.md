@@ -3746,3 +3746,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Review 2026-12-23: a small extra mark on the alif of الَيْكِ (P1350L20: a hamza, a fatḥa or a blot) is not in the archive; left alone.
 - Drafted by the run itself as one slice (34 lines), then reviewed by a separate agent, as for Nights 407–409.
 - Nothing waits on the owner. Night 411 is next.
+
+## Night 411 (P1351L07–P1353L07, drafted 2026-12-23, unattended)
+- Library label: `Night 411 · Al-Qāsim ibn ʿAdī and the Two Lovers ends / Al-Mubarrad and the Madman begins`. The Arabic title is the page headline of vol. 2 pp. 440–441; the second tale's headline (p. 442) is حكاية ابي العباس المبرد في امر العشق, and 'the Madman' is ours. That tale runs on for five lines into Night 412 (P1353L09–L13), so the label says 'begins'; Night 412's label should say it ends there.
+- No corrections in `emend.json`.
+- Kept as printed and noted: اُوَدِّعُهَا with -u after كي (P1352L19); اَنَقُضْ for anquḍ (P1352L20); يَضُمُّ لَهَا (P1352L10).
+- Doubtful, decided meanwhile: دير هرقل (P1351L21) kept as Hariql, with Dayr Hizqil, the monastery known for its madmen, named in the note as the likely one meant; قصدت البريد (P1351L20) taken as 'the post-station', perhaps a place name; the note says it is a guess.
+- P1352L07 مَنْ اَرَاكَ اللّٰهُ صُوْرَتَهُ: kept as printed; one expects اَرَاهُ, and the note says so.
+- Review 2026-12-23: the marks of هَرِقْل, اَرَاكَ, يَضُمُّ لَهَا, اُوَدِّعُهَا and اَنَقُضْ were confirmed on the 600 ppi scan.
+- Nothing waits on the owner. Night 412 is next.

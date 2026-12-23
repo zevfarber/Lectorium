@@ -17,3 +17,5 @@
 2026-12-23 iroquois-creation-04 established (Hewitt pp. 273–279.3): 519 words, 8 paragraphs; two readers, 12 differences and 41 listed doubts settled on the image; 19 readings UNSURE (p. 277 is very faint). Part 03 starts at 267.1 and part 04 at 273.1, neither indented; part 05 starts in the middle of line 279.3 (Eʼthoˊneʼ kaˊtĭʼ), not a new paragraph.
 
 2026-12-23 iroquois-creation-02 published (Hewitt pp. 261–266, "The Dead Father Speaks"): 59 units, 183 new glossary forms. Pre-drafted (units and glossary) before part 01 was out, then reviewed against the page images and matched to part 01. Review: 6 major; the rest minor or style (drafts/<id>/review.md); all glossary entries recast in part 01's form. All UNSURE readings are in the notes.
+
+2026-12-23 iroquois-creation-03 published (Hewitt pp. 267–272, "At the Chief's House"): 62 units, 182 new glossary forms. Pre-drafted (units and glossary) before parts 01 and 02 were out, then reviewed against the page images and matched to them. Review: 5 major (3 in the units, 2 in the glossary); the rest minor or style (drafts/<id>/review.md); all glossary entries recast. All 5 UNSURE readings are in the notes.

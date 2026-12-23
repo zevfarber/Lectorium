@@ -106,3 +106,12 @@ Decided in part 02 (2026-12-23):
 - kiʼˊ · "it-seems" in l; often left out in i.
 - okˊsăʼ, aˊreʼ, noñˊwăʼ, toˊkăʼ in l · "at-once", "again", "this-time", "perhaps".
 - ci- / căʼ- (c is "sh") and shăʼ- · "when" in front of a verb.
+
+Decided in part 03 (2026-12-23):
+- iaˊkĕⁿʼ · "they-say" (l); in i once, then left out · the teller's mark of what he has heard told.
+- iakoʻtĕñtioñʻhăˊtieʼ · "she-goes-on-her-way" · ciˊiĕⁿʼ "she-kept-going" (make-up uncertain).
+- nakwăʻˊ djiˊ niˊioʻt neˊ iăʻˊ … · "the-very where so-it-was the not …" (l), "for all the world as if …" (i).
+- -kowanĕⁿ- with roñwă- · "they-have-him-as-chief" (l), "chief" (i).
+- -tsenĕⁿ- · "animal" one keeps (the dogs of part 04); not Hewitt's "slave".
+- kanĕⁿʻhanawĕⁿʻˊtoⁿʻ · "boiled corn" (i) · -djĭskw- "mush" · -theʼser- "meal".
+- căʼ- · "when", the same as shăʼ-.

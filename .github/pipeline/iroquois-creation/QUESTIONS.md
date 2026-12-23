@@ -14,3 +14,7 @@
   Nothing needed from you.
 - 2026-12-23, part 02, 263.10 and 265.11: "her father" is printed once with roñwă- and otherwise with ro-. Both are kept and the note says the reason
   is uncertain. Nothing needed from you.
+- 2026-12-23, part 03, 272.13 (unit 61): the chief calls "aketsenĕⁿʼˊshoⁿʼ". Hewitt translates "my slaves"; we have "my animals", because two dogs come
+  out at the start of part 04. The note gives Hewitt's word. Nothing needed from you.
+- 2026-12-23, part 03, glossary: the pre-drafted entries again needed recasting (2 major errors), so for this work the glossary goes to the strongest
+  model from part 04 on. Nothing needed from you.

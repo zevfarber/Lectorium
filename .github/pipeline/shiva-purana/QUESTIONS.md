@@ -92,3 +92,12 @@
 - 2026-12-23 · shiva-purana-013: compared with the leaves; nine places corrected (establish-log.md). Clear misprints (README rule 5b), published as printed with the
   correction in the unit's note: v. 7 दक्षेन → दक्षेण, v. 18 वृतं → वृत्तं. The misprints earlier noted in vv. 17, 35, 55 and 56 (ज्वांलया) are not in the print; notes gone.
   Sense uncertain, marked "[?]": v. 12 दयमानभवाद्भयात्. Doubtful letter, kept: v. 56 विश्वाद्या, whose last ा is not clear at the line end in either printing.
+- 2026-12-23 · shiva-purana-020 (Satī 39): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 31 विस्मयाथाय → विस्मयार्थाय; v. 34 जगत्स्तुवमजं → जगत्स्तुतमजं; v. 39 योद्ध्रुम् → योद्धुम्;
+  v. 44 दिनतरो → दीनतरो; v. 50 स्फुट → स्फुटं; spacing only: v. 16 तत्रविप्रे, v. 19 सर्वास्त्राणिक्रमाद्धरिः, v. 30 दधीचश्शैव सत्तमः.
+  The Liṅga Purāṇa, Pūrvabhāga 36, has the same passage; compared in review on old prints (Calcutta 1885, pp. 158–161, page images; Veṅkaṭeśvara Press 1924, OCR only).
+  Print kept, translation follows the emendation and the note says so. With the Liṅga Purāṇa's support: v. 12 राजेन्द्र क्षुवात् प्रतिसहस्य च (विप्रेन्द्र क्षुवं प्रति सदस्यथ),
+  v. 23 वज्रास्थि (वज्रास्थिः), v. 39 सत्कामायामिमां (त्यक्त्वा मायामिमां), v. 42 अवारयंतं … पद्मयोनिं (अवारयत्तं … पद्मयोनिर्). Guesses: v. 38 ददाह (जगाद; the Liṅga Purāṇa has another
+  verb of speaking), v. 45 दुर्लक्ष्ये (दुर्लक्ष्यो), v. 46 सुरणगस्य (सुरगणस्य, so the Nag reprint).
+  Print kept and translated, the likely reading only in the note: v. 20 निर्वीर्य्यमानुषम् (निर्वीर्य्यमायुधम्), v. 26 नारायणेन्दु- (नारायणेन्द्र-), v. 43 ब्राह्मणो न (ब्राह्मणेन).
+  v. 19, first line: out of place, nearly the same as v. 20, second line. Sense uncertain, marked "[?]": v. 53 second line (the Liṅga Purāṇa differs there and does not help).

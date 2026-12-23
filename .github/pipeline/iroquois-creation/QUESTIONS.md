@@ -20,3 +20,5 @@
   model from part 04 on. Nothing needed from you.
 - 2026-12-23, part 04, 277.3–277.5 (units 42–44): three verbs with -ietchi- can mean "you all … them" or "they … you all". We follow the first, as in part 02 (she and hers call the
   people together, share out the meat, tell them about the roofs); Hewitt's word glosses have the second. The notes to 42 and 43 say so. Nothing needed from you.
+- 2026-12-23, part 05, 280.9–280.10 (unit 14): "their people were married": raoñnoñkweˊtăʼ looks like "their people", Hewitt's gloss has "his kindred". We follow the form; the note says
+  that whose people are meant is uncertain. Nothing needed from you.

@@ -123,3 +123,11 @@ Decided in part 04 (2026-12-23):
 - -ʼwaʻr- "meat"; ioʼwăʻratˊhĕⁿʻ "dried-meat" · -ʼther- "basket" · -tkeʻt- "carrying-strap" ("strap" in i).
 - skăʻˊneʻ · "together" · shăʼtĕⁿiāwĕñˊneʼ "likewise-will-it-happen" · Oñˊwaʼ first in the sentence: "only then" (i).
 - oʼnĕⁿsteʼ · "corn"; Hewitt's "hail" only in the note.
+
+Decided in part 05 (2026-12-23):
+- -roñt- + -ot- + -ko- (aesewaroñtotaˊkoʼ etc.) · "uproot-the-tree" (l), "pull up the tree" (i) · note: "un-stand the tree".
+- roˊneʼ · "his-wife" / "her-husband" (l and i) · one word for either spouse; not Hewitt's "spouse".
+- -noⁿʻhwăkˊt- · "it-makes-me/him/one-ill" (l), "be taken ill" (i) · -ieʼwĕñˊtăʼ- "recover" (l), "get well" (i).
+- oʻshoñˊwăkoⁿʻ · "into-the-hole" · not Hewitt's "abyss".
+- akaoñkweˊtăʼ / raoñkweˊtăʼ · "her-people" / "his-people" (part 01's "her-own-person" is the one relative) · Taˊ "so" · aʼnioʻˊ "seemingly" · -(i)etchisewa- "he … you all".
+- -tci- · "again".

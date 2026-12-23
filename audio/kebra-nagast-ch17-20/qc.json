@@ -1,0 +1,295 @@
+{
+ "story": "kebra-nagast-ch17-20",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 33,
+ "generated": "2026-12-23T05:11:28Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.166,
+   "heard": "Açartou wa sabatou b'antakabr'alas'oun",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ወሰብዐቱ ፡ በእንተ ፡ ክብራ ፡ ለጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "et la fin de sa vie en ce moment,  est la fin de sa vie en ce moment.  Je vous remercie et je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወለጽዮንሰ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ አቅዲሙ ፡ ሰማየ ፡ ሣረረ ፡ ወሠምረ ፡ ትኩን ፡ በምድር ፡ ማኅደረ ፡ ስብሐቲሁ ። ፈቂዶ ፡ አውረዳ ፡ ለምድር ፡ ወወሀቦ ፡ ለሙሴ ፡ በአርአያ ፡ ይግበራ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "Et par la suite du nez, il s'est réunit sur le site d'un petit peu de la base,  pour qu'il ne sache pas de faire de l'abri, comme le nez s'est réunit sur les sondages.  Et puis, il s'est réunit sur la base, la base s'est réunit sur les sondages.  Et nous avons prit le pays et la ville aussi.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ግበር ፡ ታቦተ ፡ እምዕፅ ፡ ዘኢይነቅዝ ፡ ወትለብጦ ፡ በወርቅ ፡ ንጡፍ ፡ ወታነብር ፡ ውስቴታ ፡ ቃለ ፡ ሕግ ፡ ዘኪዳን ፡ ዘጸሐፍኩ ፡ በአጻብዕየ ፡ ከመ ፡ ይዕቀቡ ፡ ሕግየ ፡ ክልኤ ፡ ጽላተ ፡ ዘኪዳን ። ወሰማያዊትኒ ፡ መንፈሳዊት ፡ ውስቴታ ፡ ዘሕብራ ፡ ወግብራ ፡ ነኪር ፡ ትመስል ፡ ጥልማ ፡ ወወከይ ፡ ወወራውሬ ፡ ወዘውሀር ፡ ወብሉረ ፡ ወብርሃነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1431,
+   "heard": "Wata haida yinta wat kabt wat saliblibba",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወተሀይድ ፡ አዕይንተ ፡ ወትከብት ፡ ወትሰልብ ፡ ልበ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "En tant que médecin de la chambre, vous avez été de l'exemple de la chambre et de l'exemple de l'assassin.  Et vous avez été de l'exemple de l'assassin.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እንተ ፡ በኅሊና ፡ እግዚኣብሔር ፡ ተገብረት ፡ ወአኮ ፡ በእደ ፡ ኬንያ ፡ ዘሰብእ ፡ አላ ፡ ለሊሁ ፡ ፈጠራ ፡ ለማኅደረ ፡ ስብሐቲሁ ። ወመንፈሳዊት ፡ ይእቲ ፡ ወምልእተ ፡ ምሕረት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1474,
+   "heard": "Samayawit hiratihum litabirhan",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ሰማያዊት ፡ ይእቲ ፡ ወምልእተ ፡ ብርሃን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "A-Ga-Az-Di-Ti wa Ma-Dara Ma-Lakot zaba samayat ma-Hid-Ra wababdit-Ra tan-sosu wamisla sabta-adr wamisla ma laq-Tag politicale tsa b-madhanit wa la mem-Fassqad-us ma-Hid-Ra  Wa-ws-Ti-Tani gomur zawar-ka-Saffur mana zawar ad-am samayat",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "አግዓዚት ፡ ይእቲ ፡ ወማኅደረ ፡ መለኮት ፡ ዘበሰማያት ፡ ማኅደራ ፡ ወበምድር ፡ ታንሶሱ ፡ ወምስለ ፡ ሰብእ ፡ ተኀድር ፡ ወምስለ ፡ መላእክት ፡ ሀገሪተ ፡ ሰብእ ፡ መድኀኒት ፡ ወለመንፈስ ፡ ቅዱስ ፡ ማኅደር ። ወውስቴታኒ ፡ ጎሞር ፡ ዘወርቅ ፡ ስፉር ፡ መና ፡ ዘወረደ ፡ እምሰማያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1216,
+   "heard": "Et vous avez été très heureux de voir ce qu'on a fait.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወበትረ ፡ አሮን ፡ እንተ ፡ ጸገየት ፡ እምድኅረ ፡ የብሰት ፡ ዘእንበለ ፡ ይስቅይዋ ፡ ማየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "et nous avons été très heureux et nous avons été très heureux.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወውእቱኒ ፡ ሰበራ ፡ ክልኤተ ፡ ስብረተ ፡ ወኮነት ፡ ሠለስተ ፡ በትረ ፡ እንዘ ፡ አሐቲ ፡ ይእቲ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1625,
+   "heard": "Waka fa la paewark n'touff wa rasaya latima tsaura wa mamas ta wa mamas ka",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወቀፈላ ፡ በወርቅ ፡ ንጡፍ ፡ ወረሰየ ፡ ላቲ ፡ መጻውረ ፡ ወመማሥጠ ፡ ወመማስቀ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Et que cette chanson de son attention de veces n'est pas puissante.  Et que c'est pour cela que les sourds du Jordan d'un nom ont les écrans de la chanson.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይጸውርዋ ፡ ቅድመ ፡ ሕዝብ ፡ እስከ ፡ ያበውእዋ ፡ ምድረ ፡ ርስት ፡ እንተ ፡ ይእቲ ፡ ኢየሩሳሌም ፡ ሀገረ ፡ ጽዮን ። ወእንዘ ፡ ተዐዱ ፡ ዮርዳኖስ ፡ ወይጸውርዋ ፡ ካህናት ፡ ቆመ ፡ ማይ ፡ ከመ ፡ አረፍት ፡ እስከ ፡ የዐዱ ፡ ኵሉ ፡ ሕዝብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Le plus grand des chansons de l'Etat, c'est le maire de l'Etat, qui a été réveillé par le maire de l'Etat.  Le maire de l'Etat a été réveillé par le maire de l'Etat, qui a été réveillé par le maire de l'Etat.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ዐደዉ ፡ ኵሉ ፡ ሕዝብ ፡ ዐደዉ ፡ ካህናት ፡ ጸዊሮሙ ፡ ታቦተ ፡ ወአንበርዋ ፡ ውስተ ፡ ሀገረ ፡ ይሁዳ ፡ ምድረ ፡ ርስት ። ወተመልአኩ ፡ ነቢያት ፡ በውስተ ፡ ደብተራ ፡ ስምዕ ፡ ላዕሌሆሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወካህናትኒ ፡ ይጸውሩ ፡ ኤፉደ ፡ ከመ ፡ ይትለአኩ ፡ ለደብተራ ፡ መርጡል ፡ ወሊቃነ ፡ ካህናትኒ ፡ ያዐርጉ ፡ መሥዋዕተ ፡ ከመ ፡ ያስተስርዩ ፡ በእንተ ፡ ኀጢአቶሙ ፡ ወእምዝ ፡ በእንተ ፡ ኀጢአተ ፡ ሕዝብ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1457,
+   "heard": "Et si vous avez des idées, vous pouvez vous donner des idées pour votre médecin.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወአዘዞሙ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ወለአሮን ፡ ከመ ፡ ይግበሩ ፡ ንዋየ ፡ ቅድሳት ፡ ለደብተራ ፡ ስምዕ ፡ ዘይሠራዕ ፡ በውስተ ፡ ቅድስተ ፡ ቅዱሳን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1284,
+   "heard": "dans un pays comme l'Eglise par rapport à l'hypothèse des riches de la Création.  Alors, le Parlement a moins deiralité,  alors que les verres, les gens ne sont pas malade.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ንዋየ ፡ ወርቅ ፡ ጸሀራተ ፡ ወጽዋዓተ ፡ ኰሳኵሳተ ፡ ወጥርጴዛተ ፡ ሠቃሥቃተ ፡ ወአርእስተ ፡ አዕማዳት ፡ ቀናዲለ ፡ ወመሳቅየ ፡ መኃትወ ፡ ወመሳውረ ፡ መራናተ ፡ ወመማሥጠ ፡ አዕያገ ፡ ወአብሕርተ ፡ ዲባጋተ ፡ ወአልባሰ ፡ አክሊላተ ፡ ወአክሚማተ ፡ ደርከኖ ፡ ወምጺጺተ ፡ ብሳጣተ ፡ ወሕብረ ፡ ከብድ ፡ ዕፍረተ ፡ ዘቅብአ ፡ ክህነት ፡ ወመንግሥት ፡ ወያክንተ ፡ ወሜላተ ፡ ነተ ፡ ክዑበ ፡ ወቡሱስ ፡ ጸጕረ ፡ ጠሊ ፡ ወማእሰ ፡ በግዕ ፡ ሕሱይ ፡ ወእብነ ፡ ሰርድዮን ፡ ወከርከዴን ፡ ወዘሰንፔር ፡ ወመረግድ ፡ በውስተ ፡ ደብተራ ፡ ዘስምዕ ፡ ኀበ ፡ ትነብር ፡ ጽዮን ፡ ማኅደረ ፡ ስብሐቲሁ ። ወይግበሩ ፡ ላቲ ፡ ከርሠ ፡ ሐመር ፡ ምስለ ፡ ክልኤ ፡ ጽላት ፡ እለ ፡ ጽሑፋን ፡ በአጽባዕተ ፡ እግዚኣብሔር ፡ ወትነብር ፡ ጽዮን ፡ ላዕሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Le combat de l'affaire en France a été fait jusque de temps et de temps.  Et l'affaire en France a été fait pour la province de l'Israël.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ከመዝ ፡ አዘዞ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ በደብረ ፡ ሲና ፡ ወአርአዮ ፡ ግብራ ፡ ወሥርዐታ ፡ ወሕብራ ፡ ለደብተራ ፡ ከመ ፡ ይግበር ። ወከብረት ፡ ወዐብየት ፡ ፈድፋደ ፡ በውስተ ፡ እስራኤል ፡ ወበኀበ ፡ እግዚኣብሔር ፡ ተአምነት ፡ ለማኅደረ ፡ ስብሐቲሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Et il s'agit de lui, et de lui, de lui, de lui, de lui, de lui, de lui, de lui.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይወርድ ፡ ለሊሁ ፡ ውስተ ፡ ደብረ ፡ መቅደሱ ፡ ወይትናገሮሙ ፡ ለኅሩያኒሁ ፡ ወይፈትሕ ፡ ሎሙ ፡ ለአድኅኖ ፡ ወያድኅኖሙ ፡ እምእደ ፡ ፀሮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1507,
+   "heard": "Et il faut que la Chambre de l'État soit en train de faire le travail pour les autres.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይትናገሮሙ ፡ በዐምደ ፡ ደመና ፡ ከመ ፡ ይዕቀቡ ፡ ሕጎ ፡ ወሥርዐቶ ፡ ወይሖሩ ፡ በትእዛዙ ፡ ለእግዚኣብሔር ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "Açartou wassamantouhabehibroabaoubabaasad",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ወሰመንቱ ፡ ኀበ ፡ ኀብሩ ፡ አበው ፡ ጳጳሳት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "C'est le cas de l'Ossam et de l'Oam.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ካዕበ ፡ አውሥኡ ፡ ማኅበረ ፡ ሠለስቱ ምእት ወዐሠርቱ ወሰመንቱ ፡ ወይቤሉ ፡ አሜን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "Zaté Kéé, éti et madani tombe, l'édicique Adam Smyth, tabouta, heg'gou l'exiabheur, m'aura d'etat sam'yusababe'etou l'exiabheur.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ዛቲኬ ፡ ይእቲ ፡ መድኀኒቶሙ ፡ ለደቂቀ ፡ አዳም ፡ እስመ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እምከመ ፡ ወረደት ፡ ተሰምዩ ፡ ሰብአ ፡ ቤቱ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1643,
+   "heard": "Becquame ibedavit wa ma hederu iustasyun.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ዳዊት ፡ ወማኅደሮሂ ፡ ውስተ ፡ ጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Vaka bebebafa manfas kadusvamadrizyir sumaharikwa, wadabar kumulakanaat hea waastafasumulana dayaniha.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ በአፈ ፡ መንፈስ ፡ ቅዱስ ፡ ወማኅደርየ ፡ ዝየ ፡ እስመ ፡ ኀረይክዋ ፡ ወእባርኮሙ ፡ ለካህናቲሃ ፡ ወኣስተፈሥሖሙ ፡ ለነዳያኒሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Et il y a un autre côté de la montagne,  et le verre est en train de se dépasser  comme un petit verre de la montagne.  Et il y a un petit verre de la montagne.  Et il y a un petit verre de la montagne.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወለዳዊትኒ ፡ እሁቦ ፡ ዘርአ ፡ በውስቴታ ፡ በዲበ ፡ ምድርኒ ፡ ዘይከውን ፡ ንጉሠ ፡ ወበሰማያትኒ ፡ ይነግሥ ፡ እምዘርኡ ፡ በሥጋ ፡ ዲበ ፡ መንበረ ፡ መለኮት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et je me suis dit que je ne peux pas faire de la paix et que je ne peux pas faire de la paix.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወጸላእቱኒ ፡ ይገብኡ ፡ ታሕተ ፡ መከይደ ፡ እገሪሁ ፡ ወይትኀተሙ ፡ በማኅተመ ፡ ዚአሁ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1545,
+   "heard": "Açartou wa saatou be' entahabat rakabat zati mas gaf",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ወትስዐቱ ፡ በእንተ ፡ ኀበ ፡ ተረከበት ፡ ዛቲ ፡ መጽሐፍ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1822,
+   "heard": "VEI BEI LIQUA PASAT ZARU MEDIN MATEUS",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ሊቀ ፡ ጳጳሳት ፡ ዘሮሜ ፡ ድማትዮስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1482,
+   "heard": "Ainsi, nous avons pris en sorte d'imager le tocar sur le terrain et de discuter avec les gens de la France et l'Ontario.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "አንሰ ፡ ረከብኩ ፡ መጽሐፈ ፡ በውስተ ፡ ቤተ ፡ ሶፍያ ፡ እምውስተ ፡ መጻሕፍት ፡ ወመዛግብተ ፡ ንጉሥ ፡ ከመ ፡ ኵላ ፡ መንግሥተ ፡ ዓለም ፡ ለንጉሠ ፡ ሮሜ ፡ ወለንጉሠ ፡ ኢትዮጵያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1553,
+   "heard": "C'est le plus rapide que je peux faire.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ዕሥራ ፡ በእንተ ፡ ክፍለ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Amen fâq'alai Yerusalim walam dabbou ba'âsqa mas al-saraqawi kuflulân gusarum.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "እመንፈቃ ፡ ለኢየሩሳሌም ፡ ወእምደቡባ ፡ እስከ ፡ መስዕ ፡ ሠረቃዊ ፡ ክፍሉ ፡ ለንጉሠ ፡ ሮም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Ecoute bien, les Sons de la Fondation de L'Etat de l'État de l'État de l'État des Dames de l'Etat de l'Etat,  le Godot de l'État, est à la fois un portail de la gestion,  qui est au point d'inquiétiser les deux emplois du monde entre eux.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወእመንፈቃ ፡ ለኢየሩሳሌም ፡ እምደቡባ ፡ እስከ ፡ መስዕ ፡ ወህንድ ፡ ዐረባዊ ፡ ክፍሉ ፡ ለንጉሠ ፡ ኢትዮጵያ ። እስመ ፡ ክልኤሆሙ ፡ ዘርአ ፡ ሴም ፡ ወልደ ፡ ኖሕ ፡ ዘርአ ፡ አብርሃም ፡ ዘርአ ፡ ዳዊት ፡ ደቂቀ ፡ ሰሎሞን ፡ እሙንቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1424,
+   "heard": "On a bien entendu le nom de la chanteur d'Amélie de l'Al-Raz.  On a bien entendu le nom de la chanteur d'Amélie de l'Al-Raz.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "እስመ ፡ እግዚኣብሔር ፡ ወሀቦሙ ፡ ክብረ ፡ ለዘርአ ፡ ሴም ፡ በእንተ ፡ በረከተ ፡ አቡሆሙ ፡ ኖሕ ። ንጉሠ ፡ ሮምሂ ፡ ወልደ ፡ ሰሎሞን ፡ ውእቱ ፡ ወንጉሠ ፡ ኢትዮጵያ ፡ ወልደ ፡ ሰሎሞን ፡ በኵሩ ፡ ውእቱ ፡ ዘይልህቅ ፨"
+  }
+ ],
+ "residuePct": 93.94
+}

@@ -138,3 +138,8 @@
   The Bhāgavata Purāṇa was not opened (see the entry on part 021).
 - 2026-12-23 · shiva-purana-025 (Sṛṣṭi 7), vv. 42–43: the print puts the speaker line ब्रह्मोवाच inside v. 43, after its first half-line (अहं त्वां सर्वदुःखेभ्यो रक्षिष्यामि न संशयः), which is still Viṣṇu's. A block needs two lines and a number may stand only once, so that half-line
   is set as the third line of v. 42; no word is moved, only the number's place differs from the print, and the note to v. 42 says so. Decided meanwhile; Zev may prefer another arrangement.
+- 2026-12-23 · shiva-purana-025 (Sṛṣṭi 7): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 6 चतुमुर्खो → चतुर्मुखो;
+  v. 14 क्षणमात्र → क्षणमात्रं; v. 21 महाबाहु → महाबाहुं; v. 25 सस्थितं → संस्थितं; v. 36 चतुर्वक्र and v. 39 चतुवर्क्र → चतुर्वक्त्र; v. 41 पंकजं → पंचकं (so the Liṅga Purāṇa; the translation follows it); v. 58 तदधौ → तदधो;
+  spacing only: vv. 5, 7, 32, 36, 37, 39, 40, 42, 48, 49, 51, 52, 58, 67, 68.
+  Print kept and translated, the likely reading only in the note: v. 29 विष्णुसंभवम् (विश्वसंभवम्), "[?]"; v. 38 अद्य (यद्यद्); v. 40 प्रभावात् … अंगानि (प्रसादात् … अण्डानि), "[?]"; v. 61 अरिसूदन (अरिसूदनः); v. 63 चांतं (श्रांतः);
+  v. 69 मदम् (perhaps दमम्, a guess). The Liṅga Purāṇa, Pūrvabhāga 17, was read on the page images of the Calcutta print of 1885.

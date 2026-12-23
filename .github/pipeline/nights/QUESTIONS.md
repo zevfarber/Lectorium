@@ -3717,3 +3717,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Two corrections in `emend.json`, both checked on the page: P1342L22 ثلٰت → ثلٰث (as in Night 406); P1345L02 شديدا جد → شديد اجد (misplaced space, entered as two lines).
 - Kept as printed and noted: قَلِيْلً (P1343L11, low confidence in the archive); طَاهِرٌ (P1344L17); مَنَاف without its last vowel (P1344L19); صديق after كان (P1344L05); نفقت for انفقت (P1344L22); الحماقه.
 - Doubtful, decided meanwhile: شارع يعرف بالحرم read al-Ḥaram (Night 408 should use the same); what height Manāf means; عِطْفُ taken as ʿaṭf, 'sympathy'.
+
+## PDF 1368–1375 (pp. 1346–1353, transcribed 2026-12-23, unattended)
+- Two readers, not three: the second reader worked blind and then settled the 22 disputes from enlargements. The archive's `method` line says so.
+- Kept as printed, likely misprints for the publishing runs to consider in `emend.json`: P1346L16 والحديت; P1347L04 نصليت (فصليت); P1347L11 وَاحْتَزَقْ (وَاحْتَرَقْ); P1348L14 ثقيم (تقيم); P1348L19 يذيه (يديه); P1350L02 قاجتمعنا and P1351L02 قاحسّ (ف); P1350L08 صرتا (صرنا); P1350L20 الَيْكِ; P1353L17 نرية (قرية).
+- Doubtful: P1346L21 وجها, with a speck over the kashida that could be a nūn dot (وجهنا); P1352L09 اَللّهُ, shadda blurred; P1351L21 هَرِقْل, the marks sit between letters and could be هِرَقْل; P1352L17 a small stray mark after عيْسَهُمُ, not transcribed.
+- Nothing waits on the owner.

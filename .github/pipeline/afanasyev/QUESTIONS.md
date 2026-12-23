@@ -128,3 +128,9 @@
 
 ## 2026-12-23 · dokuchnye-skazki published
 - Decided meanwhile: «съ конца» (‘from the end’) is kept as printed and explained as the joke and the rhyme, not corrected to съ начала; «я(е)лѐцъ» is voiced елец (Afanasyev's bracketed letter, as before); the rhyme сѣнца́ / польца́ / конца is explained in the notes and not imitated in English.
+
+## 2026-12-23 · second reading of bayka-pro-starinu (no. 38, pp. 116–118)
+- The second reading agrees with the first letter for letter, footnotes included. No emends.
+- «бычка» (p. 117): the stroke joined to the top of the к looks like a printed acute set one letter early (for «бычка́»). It is left out of the text; the stress is the ordinary one, so nothing depends on it.
+- «Устрѣ̀лили» and «ловя̀тъ»: clear graves over ѣ and я. The commas that look like stops («помахиваетъ,», «поитъ,», «примолотъ,») are narrower than the full stops of the same page and reach below the line; read as commas. The poem ends with four points, as printed.
+- titleEn "A Yarn of Old, Old Times": стародавнюю doubles the ‘old’ of старину. старина́ is also the singers' own word for an old epic song (bylina), which the note can say.

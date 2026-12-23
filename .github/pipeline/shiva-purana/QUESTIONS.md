@@ -115,3 +115,10 @@
   Sense uncertain, marked "[?]": vv. 12, 14, 19 (परं मूढं विरोधिनम्), 28, 31, 42, 46. v. 26 रमणैर्विहरंतीनां is a restoration of broken type, and the note says so.
   The Bhāgavata Purāṇa 4.6 tells the same scene and would probably settle most of these. It is not among the aids named in conventions.md, so it was not opened;
   if Zev allows it (a public-domain Sanskrit print, no translation), compare vv. 6, 12, 14, 19, 22, 28, 31, 33, 42, 45, 46.
+- 2026-12-23 · shiva-purana-022 (Satī 41): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established
+  text: v. 19 इर्शाय → ईशाय; v. 51 नाम्यथा → नान्यथा; v. 50 भवतानुग्रहीतानां (-अनुगृहीतानां); spacing only: v. 1 कृपयातव, v. 17 रसायांबुमयायते, v. 22 सर्व भूतानां, v. 31 देवा ग्रेवधाय,
+  v. 36 देवाद्यवन कारिणे, v. 43 त्व त्तस्संप्रसूता, v. 45 वातो यं.
+  Probable, the translation follows the likely reading and the note says so: v. 20 प्रवृत्ताय (अमृताय, so Liṅga Purāṇa, Pūrvabhāga 41.32, in the OCR of the Calcutta 1885 and Veṅkaṭeśvara 1924 prints;
+  vv. 17–21a are nearly the same hymn there). Guesses followed, marked "[?]": v. 8 यशस् (यज्ञास्), v. 10 त्वच्च (त्वन्न).
+  Print kept and translated: v. 41 शोकाय (perhaps अशोकाय), "[?]". Sense uncertain, marked "[?]": v. 7 (स्वपरं तु मुखे, हितं मिश्रं).
+  Bhāgavata Purāṇa 4.6 would probably settle vv. 7, 8 and 10 (see the entry on part 021: not opened, waiting for Zev's leave).

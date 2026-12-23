@@ -4217,3 +4217,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1424L23, whose hands are felt is left open, and the note says so. P1423L14 الرأس with a feminine verb: kept, with a note.
 - Looked up on review: the ear-bones, 'hyoid' and 'dragoman', raḍfa, kuʿbura, ḥarqafa, iḥqawqafa. By the drafter: Qurʾān 69:46 and al-Qurṭubī on it, Ibn al-Jawzī's forgeries, al-Bukhārī 52, Hippocrates, Prognostic 17. From memory: pelvis as 'basin'; the plain senses of qaṣaba, shaẓiyya and zand; three ear-bones counted now.
 - Nothing waits on the owner. Night 451 (from P1425L05) is next.
+
+## Night 451 (P1425L05–P1426L18, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1425L22 فال → قال (one dot, seen on the scan).
+- Night 450, P1425L03 وتحقف الظهر: support for الظفر, 'nail', is now found. Avicenna, Canon I (Würzburg Arabic–Latin corpus, Avic_Canon_ar_1, printed p. 185), says that something perceived outwardly may point to something inward, as تحدب الظفر points to an ulcer of the lung; the six rules of this night follow two pages later. The note on Night 450 now says so. Two words differ from the print, so the text is not changed.
+- Kept as printed, each with a note: P1425L13 يتمسّ (jussive after لا; no dictionary example with supper was found); L14 الردى, read as ridā(ʾ), 'cloak', from the old saying; L17 يرفق (two dots; perhaps برفق); P1426L12 تَشْرِبَنْ and L13 تَظْفُرُ, with the print's vowels; P1426L17 الصلوٰه.
+- P1426L05–06, medicine as managing 'sick' bodies and restoring them: Avicenna's two ends are to keep health and to remove sickness, so 'sick' may stand for 'healthy'. Our guess, marked 'perhaps'. P1426L10, the new vessel as unglazed clay, is our inference and the note says so.
+- Looked up on review: the Canon for the six rules (swelling fourth, position fifth), the two ends of medicine and black bile drawn to the spleen; sirsām in Lisān al-ʿarab under برسم; the rising of Saʿd al-Suʿūd as the start of spring; Qurʾān 4:4; the saying on thirds (al-Tirmidhī; the number 2380 from search listings only). By the drafter: 'whoever would remain', stomach and diet, barda, Qurʾān 17:37 and 31:18. Searched for and not found: the two lines of verse. Not searched: the saying of Galen. From memory: the Greek words behind qānūn and mālīkhūliyā.
+- Nothing waits on the owner. Night 452 (from P1426L19) is next.

@@ -233,3 +233,10 @@
 - Decided on enlargements: «что́ старика» (p. 103) has an acute, «что̀ старца-попа» (p. 104) a grave; the tick over «берегъ» (p. 101) is a speck.
 - P. 114 of the print (PDF 299, variant c) is smeared sideways in our scan. The words that stay uncertain there must be marked when -c is established; another copy of the 1861 printing would settle them.
 - English titles are provisional.
+
+## 2026-12-23 · sivka-burka-2 published
+- «Не продажная, а завѣтная» / «Сколько завѣту?»: translated ‘not for sale; under a vow’ / ‘How much is the vow?’. завѣтъ is here the condition set instead of a price; the notes say so.
+- «мезинцу», «мезинцовъ», «шолудивую», «вкопаный» are older spellings, kept in the text; the modern line and the voice have мизинцу, мизинцев, шелудивую, вкопанный.
+- «карги» (p. 78): Afanasyev’s footnote gives ‘crows’. The glossary has the headword карга́; the stress of the plural is not marked.
+- «пока на мелкія части изломаются» (p. 80) is taken as ‘until they break’, without the не of today.
+- Two inferences are marked "it seems" in the notes: the gloves hide the cut hands (p. 81), and the company in the carriage sees the fool change (p. 81).

@@ -451,3 +451,8 @@
 - The riddle is not explained in the tale; the note to unit 23 gives our reading and says so.
 - Stresses found in no source consulted, given from knowledge: Като́ма, раскручи́ниться, накла́дена, по́ру-вре́мячко. Worth a listen.
 - The notes on wedding crowns (42), the boyars’ council (29) and breaking in a horse (43) rest on general knowledge.
+
+## 2026-12-23 · beznogoy-i-slepoy-bogatyri-2 (no. 35, part 2) published
+- «съ просонокъ» and «въ припрыжку» stay two words in the modern line (today спросонок, вприпрыжку), because the number of words may not change. «неужли», «милостина», «прыскучему», «замѣсто», «смертію» (смертию) keep their form.
+- Stresses found in no source consulted, given from knowledge: прыску́чий, сильномогу́чий, богода́нный, жела́ться, убо́женький, ми́лостина, короле́внин. Worth a listen.
+- «названная» is read на́званная by its modern spelling; songs and tales say назва́ная. The glossary gives both.

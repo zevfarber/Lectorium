@@ -50,7 +50,7 @@
 | shiva-purana-044 |  |  | published |
 | shiva-purana-045 |  |  | published |
 | shiva-purana-046 |  |  | published |
-| shiva-purana-047 |  |  | todo |
+| shiva-purana-047 |  |  | established |
 | shiva-purana-048 |  |  | todo |
 | shiva-purana-049 |  |  | todo |
 | shiva-purana-050 |  |  | todo |

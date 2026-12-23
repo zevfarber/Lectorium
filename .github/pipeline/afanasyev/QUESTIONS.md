@@ -404,3 +404,11 @@
 - «наѣдками»: the stress нае́дками is by analogy; no dictionary consulted has the word. Worth a listen.
 - «посмотри-ко, Горе» (p. 161): the print’s mark after «ко» looks like a point and is taken as a comma, as the source file says.
 - The notes on the gold coin (16), name-days (27), mead (34), the shut-in boaster of other tales (65) and Novgorod province (69) rest on general knowledge.
+
+## 2026-12-23 · ivan-suchenko (no. 54) established in three parts, part 1 published
+- Split at the print’s own paragraphs: pp. 241–244, 245–247, 247–250 (about 960, 710 and 760 words). The later Part V orders moved up by two.
+- «а́жъ» (p. 244, once): the stroke is higher than the other accents and may be a flaw; kept, as both readings have it. «разомъ родили» (p. 241): the wedge between the words is taken as a speck, not a hyphen.
+- «проживать-дни» and «взялъ-половою» (p. 243) look like dashes printed as hyphens; kept in the text and the modern line, with notes. «по своему» stays two words in the modern line.
+- «огладала» (for оглодала) is kept as printed, with a note, not treated as a misprint. «ковета» is unexplained: Afanasyev put his own «(?)» after it.
+- The stresses Суче́нко, Поваре́нко, Царе́нко, Поля́нин are a choice; the print marks none. The voice gets no stress marks. Worth a listen.
+- The Sonnet glosser had 20 of 161 entries corrected in review (mostly the stress of the names, one invented meaning). All were caught before publishing; recent tales had the glossary written by the drafter with 0–2 corrections. If part 2 shows the same, move the role back to the strongest model (README, "Models").

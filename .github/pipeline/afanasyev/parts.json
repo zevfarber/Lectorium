@@ -723,17 +723,52 @@
       "sha256": "9c4fd8c5fb1df784052cbe47a4780998d75ebde5542af456b7e8d62ffc4dbc2c"
     },
     {
-      "id": "yorsh-shchetinnikov",
-      "titleRu": "Ершъ Щетинниковъ",
-      "titleEn": "Ruff Shchetinnikov",
+      "id": "yorsh-shchetinnikov-a",
+      "titleRu": "Сказка объ Ершѣ Ершовичѣ, сынѣ Щетинниковѣ",
+      "titleEn": "The Tale of Ruff Ruffovich Shchetinnikov (first telling)",
       "vyp": "IV",
       "no": 32,
-      "pages": "94–",
+      "pages": "94–96",
       "scan": "source/raw/narodnyiarusski02afangoog.pdf",
       "pdfOffset": 5,
       "group": "Part IV",
-      "status": "todo",
-      "order": 46
+      "status": "established",
+      "order": 46,
+      "pdfPages": "99–101",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 32a, pp. 94–96 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "0038a54253b7e28e9ba2827dc88edadab6d422302133e946d69198cbfd3144fb"
+    },
+    {
+      "id": "yorsh-shchetinnikov-b",
+      "titleRu": "Сказка объ Ершѣ Ершовичѣ, сынѣ Щетинниковѣ",
+      "titleEn": "The Tale of Ruff Ruffovich Shchetinnikov (second telling)",
+      "vyp": "IV",
+      "no": 32,
+      "pages": "96–99",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 5,
+      "group": "Part IV",
+      "status": "established",
+      "order": 47,
+      "pdfPages": "101–104",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 32b, pp. 96–99 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "f9bfb1b6702d6b40e9283e7675f6ed73ed23ed6a6f8db687efa63289c0a4047a"
+    },
+    {
+      "id": "yorsh-shchetinnikov-c",
+      "titleRu": "Сказка объ Ершѣ Ершовичѣ, сынѣ Щетинниковѣ",
+      "titleEn": "The Tale of Ruff Ruffovich Shchetinnikov (third telling)",
+      "vyp": "IV",
+      "no": 32,
+      "pages": "99–105",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 5,
+      "group": "Part IV",
+      "status": "established",
+      "order": 48,
+      "pdfPages": "104–110",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 32c, pp. 99–105 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "8d09a17fb1e28cd2c4167b099a61e6f56f163285250b964560ec51f5773f89c6"
     },
     {
       "id": "puzyr-solominka-i-lapot",
@@ -746,7 +781,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "published",
-      "order": 47,
+      "order": 49,
       "pdfPages": "110–111",
       "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 33, pp. 105–106 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
       "sha256": "5332f132610527505255ff85c4321b1b2f7dca08842071bc08bac20e80fbb1ae"
@@ -762,7 +797,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 48
+      "order": 50
     },
     {
       "id": "pribautki",
@@ -775,7 +810,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 49
+      "order": 51
     },
     {
       "id": "dokuchnye-skazki",
@@ -788,7 +823,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 50
+      "order": 52
     },
     {
       "id": "bayka-pro-starinu",
@@ -801,7 +836,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 51
+      "order": 53
     },
     {
       "id": "solntse-mesyats-i-voron",
@@ -814,7 +849,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 52
+      "order": 54
     },
     {
       "id": "vazuza-i-volga",
@@ -827,7 +862,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 53
+      "order": 55
     },
     {
       "id": "kobylyachya-golova",
@@ -840,7 +875,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 54
+      "order": 56
     },
     {
       "id": "starukha-govorukha",
@@ -853,7 +888,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 55
+      "order": 57
     },
     {
       "id": "chudesnye-koni",
@@ -866,7 +901,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 56
+      "order": 58
     }
   ]
 }

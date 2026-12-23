@@ -80,3 +80,9 @@
 - Second reading agrees with the first but for one mark. p. 86 «скуютъ ко-|су»: a thin even stroke touches the first о. Compared at 1200 dpi with the printed acutes (wedges) and with the stray stroke above «нитки» on the same page: a stray stroke, read «косу» without an accent.
 - One emend, certain at 1200 dpi: p. 85 «далъ нитки» → «дамъ». Kept as printed: «дай листу» (the only лист- form with no accent), «спышѝтъ ни сдышѝтъ» (p. 86 l. 1) and «поди, курочка къ кузнецамъ» without their commas, the first two pleas without quotation marks, and Ла́яна / Ла̀яна side by side.
 - kuritsa-i-petukh, decided meanwhile: the infinitives спыша́ть, сдыша́ть, сжале́ться are inferred from the printed forms and the glossary says so. The note to the last unit says the tale does not state the cock’s death; that the water came too late is given as an inference.
+
+## 2026-12-23 · yorsh-shchetinnikov (no. 32) established in three parts
+- The three tellings (print: a, b, c; pp. 94–105) are three parts, -a, -b, -c, per the conventions (one part per variant when the number runs over ~90 units). Two independent readings agree letter for letter on a and b; five small differences on c, all settled on the image.
+- Emends: a «въ тотъ свидѣтели» → «въ томъ», «дошечди» → «дошедчи»; c p. 102, the line «Почему меня на судъ повѣщали?»» set a second time inside the judge's sentence is left out (its words are the ruff's, and the sentence «разселился … въ здѣшнемъ Ростовскомъ озерѣ» runs straight across it).
+- Doubtful, decided: p. 96 «большое» (faint tick, read as dirt; a worn «бо̀льшое» cannot be excluded); p. 105 note 1 «сля́мзить» (clogged я, could be а); p. 104 note 3 «инуть» kept as printed (probably «пнуть»).
+- titleEn: "The Tale of Ruff Ruffovich Shchetinnikov (first/second/third telling)", after "Raven Ravenovich"; the surname is from щетина ‘bristle’, for the fish's spines.

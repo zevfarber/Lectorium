@@ -3897,3 +3897,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked up: Abū al-ʿAynāʾ (died 896) in an encyclopaedia of Islam; Muḥammad ibn ʿAbd Allāh ibn Ṭāhir (governor of Baghdad, died 867) in an online encyclopaedia; the saying on beards and tresses, which is handed down in several forms and rejected by critics of hadith.
 - Library label: four parts, since the night ends one tale, holds two whole and begins a fourth. 'The Two Women and Their Lovers' is our name, as the print has no running header for it; 'ʿAlī the Egyptian' shortens the header حكاية التاجر علي المصري ابن حسن الجوهري البغدادي. The story's title is the header of the first tale told whole.
 - Nothing waits on the owner. Night 425 is next.
+
+## Night 425 (P1376L16–P1378L09, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1377L21 قدفنوه → فدفنوه. The two dots of the ق are clear at 600 ppi, and the print leaves a small space after the د; the sense wants the plain fa-dafanūhu, 'and they buried him'.
+- Kept as printed: P1377L18 وفهق, read wa-fahaqa, 'and he gasped'. In the same phrase the edition elsewhere has شهق (as in وشهق شهقة ففارق الدنيا), but فهق also occurs earlier in the edition and makes sense, so it is not treated as a misprint. The note says that shahaqa is commoner.
+- Kept as printed: P1377L20 وتشهيله, tashhīl, 'making ready', later and spoken Arabic, a near-synonym of tajhīz before it. P1377L23 الجمع is read al-jumaʿ, 'the Fridays' (the mourning Fridays up to the fortieth day), beside al-khatamāt; al-jamʿ, 'the gathering', is less likely.
+- P1378L06 كان صحبتهم ابليس: ṣuḥbatahum is read as an accusative used like a preposition, 'along with them', as elsewhere in the edition (وكان صحبته جماعة).
+- Qurʾān references looked up and confirmed: 3:185, 21:35, 29:57 (every soul shall taste of death); 9:129 (Lord of the mighty Throne); 73:20 (what is easy of the Qurʾān); 7:20 and 20:120 (the Devil's whispering).
+- Nothing waits on the owner. Night 426 is next.

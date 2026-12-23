@@ -4386,3 +4386,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words set without a visible gap are joined, as before (وانالا, نراثر twice, لايساوي, الّاونحن, نقفواثره, انمااشتريتك, غائبافدعت, يرفى, حمدالله, مااولاه, وساردون, قدابطأ, الحمدلله, مَابِيْ, السعيدان). A و, ف, با or لا that stands off from its own word is joined to it (فوالله, ابالي, ولطالما, يتناعس). The night labels and the heading ومما يحكى (P1459L20, P1462L09) are archived spaced, as earlier ones are.
 - The signature mark at the foot of p. 1463 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 466 (P1455L16–P1457L21, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on p. 547, حكاية المرأة الصالحة فى الكعبة مع بعض السادة; the English is shortened. The `part` line names both tales.
+- One printed vowel corrected: P1457L10 لُطَفك, read luṭfaka; the note says so. The letters are the same, so `emend.json` has no entry.
+- P1457L16 يخط is not a misprint for يغط: khaṭṭa fī nawmihi is ‘to snore’ (Dozy cites this very use from the Nights; khaṭīṭ beside ghaṭīṭ in Ibn al-Athīr). Kept, with a note.
+- Kept, with a note: P1456L13 وَيَظْهَرُ (read yuẓhiru); P1456L15 سَخَطَ; P1456L17 الْاِلَهَ; P1456L19 امرأه, seen without dots at 600 dpi; words run together.
+- Our readings: ibtalā with God as subject; P1456L15 al-ḥaqqu, ‘the Truth’, as a name of God (the note gives wa-yuẓhiru al-ḥaqqa as possible); P1457L17 hālat of a sea that surges; the judge knowing her only by eyes, voice and bearing.
+- Looked up: Qurʾān 3:26, 12:58, 59:23 (alquran.cloud); iḥtasaba, niqāb (Lane); khaṭṭa, hāla (Dozy), all through arabiclexicon.hawramani.com. From general knowledge: raghiba with fī, ʿan and ilā; ḥanīn of a camel; amat Allāh as an address; ʿamdan in law; sayyid as a descendant of the Prophet.
+- Nothing waits on the owner. Night 467 (from P1458L01) is next.

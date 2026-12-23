@@ -4,8 +4,8 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| tain-001 |  | Windisch pp. 3–9 | todo |
-| tain-002 |  | Windisch pp. 11–19 | todo |
+| tain-001 | The Pillow Talk | Windisch pp. 3–9 | established |
+| tain-002 | The Cause of the Raid | Windisch pp. 11–21 | established |
 | tain-003 |  | Windisch pp. 21–25 | todo |
 | tain-004 |  | Windisch pp. 27–37 | todo |
 | tain-005 |  | Windisch pp. 39–45 | todo |

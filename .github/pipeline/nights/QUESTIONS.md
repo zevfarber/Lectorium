@@ -3828,3 +3828,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks not taken as marks: P1376L05 a dot high above رجع; P1376L06 a speck over خلص; P1377L07 a thin stroke at the sukūn of وكُنْ; P1376L20 a speck over ولدى.
 - Final ya with only a filled bowl and no separate dots is written ى: P1371L03 واحلٰى, P1377L06 صلى.
 - Nothing waits on the owner.
+
+## Night 418 (P1363L15–P1365L16, drafted and reviewed 2026-12-23, unattended)
+- No corrections in `emend.json`.
+- P1363L18 فَكْفكَفَ, a prose word the print points itself: checked on the 600 ppi scan, the sukūn stands over the first ك, not over the second ف where kafkafa needs it. The marks stay where the print sets them, as the rule on printed prose marks requires (precedents: قتُلا in Night 224, بُنّي and فلّما in Night 401); a mark cannot be listed in `emend.json`. The second ف is left bare, the note explains, and the romanisation gives fa-kafkafa. The machine voice may stumble on it.
+- Doubtful, kept as printed and noted: P1364L12 لِحِيْنِيْ (clear on the page) is translated as li-ḥaynī, 'to my undoing', the likelier sense; the print's li-ḥīnī would have to mean something like 'at once'. P1364L02 فَدَانِيَةٌ is taken with 'eye', the feminine noun just before it; it could also be the girl. P1365L13 الضَّمِيْرَِ has both a fatḥa and a kasra on the ر, both clear; the object needs the fatḥa. It is read as al-Amīn's own secret mind, but could be the singer's heart.
+- Verse pointing that looks wrong, kept and noted: اِنَّيْ (innī), الْمَحَّبَةَ (al-maḥabbata), وَاَنْكَشَفْ (wa-inkashaf), حَقَّا without tanwīn; vowels left out in الْعَيْن, شيْءٌ, وَالَّا, فَانْ, مَضى.
+- Library label: the new tale is called 'Al-Amīn and His Uncle Ibrāhīm', after the running header حكاية الامين مع عمه ابراهيم بن المهدي في امر الجارية.
+- Nothing waits on the owner. Night 419 is next; its label is printed as the 409th.

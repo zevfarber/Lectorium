@@ -116,3 +116,7 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 
 ## 2026-12-23 · dhammapada-025 (establish) — vv. 371, 372
 - v. 371: 1855 prints mā ca pamādo and bhavassu; 1900 has pāmado and bhamassu. v. 372: 1855 prints paññañ ca, an accusative form where the grammar needs the nominative; Fausbøll's note (p. 423) keeps it as the reading of all his manuscripts but suggests paññā ca, which 1900 prints. Decided meanwhile, as in 023 and 024: t keeps the 1855 print in all these places; the drafter says so in the notes and follows the sense in l and i. Zev: keep?
+
+## 2026-12-23 · dhammapada-025 (draft) — vv. 371, 377, 379
+- v. 371: bhavassu is 2nd person by form, but the subject seems to be cittaṃ; gilī and kandī can be 2nd or 3rd person. Decided meanwhile: l and i take bhavassu as "let your mind be" (the commentary, and Fausbøll in 1855) and gilī, kandī as "do not swallow / cry out" (his 1900 Latin; in 1855 he had the 3rd person). The note tells both, and that 1900 prints bhamassu. Zev: keep?
+- v. 377 vippamuñcetha read as 2nd plural (commentary, 1900) against Fausbøll's 3rd singular of 1855; v. 379 paṭimāse as 2nd person (1900) against his 3rd singular of 1855. Both notes give the other reading. Zev: keep?

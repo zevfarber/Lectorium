@@ -192,3 +192,6 @@
 - 2026-12-23 · shiva-purana-037 (Pārvatī 26): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 38 आरोपत्यपुरा → आरोपयत्पुरा (probable). Spacing only: vv. 4, 26, 27, 35, colophon.
   Irregular, told in the note: v. 27 तदसौ, v. 37 प्राप्नुम्.
   Sense uncertain, marked "[?]": v. 34 मेनका (nominative without a verb; 'and Menakā is her mother' supplied). Open choices, told in the notes: v. 10 प्रपदैः, v. 13 विधा, v. 22 तत्प्रभावतः, v. 24 न बुद्धं, v. 28 first half.
+- 2026-12-23 · shiva-purana-038 (Pārvatī 27): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 38 निर्वर्तय → निवर्तय. Spacing only: vv. 2, 3, 15, 16, 29, 35.
+  Irregular, told in the note: v. 5 कांक्षती, v. 8 तस्य (translated as तस्यै), v. 12 -कृत्तिना, v. 18 भागप्रदानाय, colophon वर्णनं.
+  Sense uncertain, marked "[?]": v. 11 गुरुधर्म्मतः ('as teachers hand it down'); v. 28 चरा ('who come and go'; perhaps वरा). Open choice, told in the note: v. 7 second half.

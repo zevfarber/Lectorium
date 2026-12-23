@@ -291,3 +291,11 @@
 - «зміиной» keeps its и in the modern line (змииной): the print’s bookish form, beside «змѣй».
 - Kiev, not Kyiv, in the English of a Russian tale of 1861; the glossary gives both.
 - Order: morskoy-tsar-i-vasilisa-premudraya-c (order 71) comes before this tale and is not yet pinned or drafted; p. 114 of the print is smeared in our scan. It was passed over in this firing, not blocked, and nothing of it is left out for the reader: the library shows the tales in the order of parts.json, so it will take its own place.
+
+## 2026-12-23 · malchik-s-palchik published
+- The name: "Finger-Boy" in the story, "The Boy as Small as a Finger" as the title. Easy to change by script if another name is preferred.
+- «напаскудѣлъ» (p. 88) is напаскудел in the modern line and the voice; the usual form is напаскудил.
+- «орётъ (пашетъ)» is read out with its bracket, as printed.
+- «Мальчикъ съ-пальчикъ» (p. 89) is left without its first hyphen; the note says so.
+- «сердешной», «отсюдова», «въ четверомъ» keep their form in the modern line.
+- «рублевъ» is now рублёв in the modern line and the voice. emelya-durak-1, published earlier, still has «рублев» in both and was not rebuilt here: a rebuild would put it right, and its audio would be made again.

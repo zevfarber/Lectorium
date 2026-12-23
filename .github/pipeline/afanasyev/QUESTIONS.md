@@ -168,3 +168,6 @@
 ## 2026-12-23 · starukha-govorukha (no. 43, pp. 131–132) established
 - «заболитъ» (p. 131): a short stroke stands over the т, perhaps the accent of «заболи́тъ» set one letter late; left out, since it stands over no vowel.
 - «бѣжи» (p. 131): the ж is an italic letter from another fount; read as ж.
+
+## 2026-12-23 · starukha-govorukha published
+- «заведенныя гусли» is read as ‘wound up’ (as a clock is); ‘struck up’ is possible. «перевертывается» is read as ‘turns about’. Both are marked in the notes as our reading.

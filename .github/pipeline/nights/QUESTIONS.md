@@ -3836,3 +3836,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Verse pointing that looks wrong, kept and noted: اِنَّيْ (innī), الْمَحَّبَةَ (al-maḥabbata), وَاَنْكَشَفْ (wa-inkashaf), حَقَّا without tanwīn; vowels left out in الْعَيْن, شيْءٌ, وَالَّا, فَانْ, مَضى.
 - Library label: the new tale is called 'Al-Amīn and His Uncle Ibrāhīm', after the running header حكاية الامين مع عمه ابراهيم بن المهدي في امر الجارية.
 - Nothing waits on the owner. Night 419 is next; its label is printed as the 409th.
+
+## Night 419 (P1365L17–P1367L08, drafted and reviewed 2026-12-23, unattended)
+- `emend.json`: P1365L17 التاسعة → التاسعة عشر. The print's label reads 'the 409th' (clear on the 600 ppi scan); عشر is supplied without its feminine ending, as Nights 411–418 print it. This settles the entries of 2026-12-01 and of PDF 1384–1391.
+- Doubtful, kept as printed and noted: P1366L13 مارجاء, stretched to fill the line. The last mark is a small blob of the size of a hamza, too small for this type's ه, so the archive's reading stands; the verb rajā has no hamza, and rajāhu may have been meant. The sense is the same.
+- P1367L07 قلت is pointed qālat ('she said'), one of the print's spellings without alif, and not qultu ('I said'), although the tale has a first-person narrator: Night 420 opens by saying that the shaykh 'answered her' with these words.
+- P1366L15 اذكي (adhkā, 'keener') is the print's ي for ى; kept. The round mark after المشائخ (P1366L17) is the print's own pause mark; kept as the archive's asterisk.
+- P1366L08 فضّ الخاتم is noted as having both senses, the wine jar's seal and the girl's virginity.
+- Persons and dates: al-Mutawakkil (847–861) and al-Fatḥ's death in 861 were checked in an online encyclopaedia, Yūḥannā ibn Māsawayh (died 857, a Christian, physician to several caliphs) in a library's biographical list. The text says only 'Yūḥannā the physician', so the note calls the identification most likely. 561 AH was calculated: 7 November 1165 to 27 October 1166.
+- Library label: the third tale is called 'The Woman Preacher in Ḥamāh', after the running header حكاية المرأة الواعظة في حماة اسمها سيدة المشائخ. The story's title is the header of the one tale told whole in this night.
+- Nothing waits on the owner. Night 420 is next.

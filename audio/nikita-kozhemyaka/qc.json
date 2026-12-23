@@ -1,0 +1,27 @@
+{
+ "story": "nikita-kozhemyaka",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 38,
+ "generated": "2026-12-23T15:55:23Z",
+ "status": "residue",
+ "rerolled": [
+  23
+ ],
+ "failed": [
+  {
+   "wer": 0.6,
+   "cpc": 0.0883,
+   "heard": "А вось на их слезы жалобится.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 3,
+   "said": "авось на их слёзы сжалобится!"
+  }
+ ],
+ "residuePct": 2.63
+}

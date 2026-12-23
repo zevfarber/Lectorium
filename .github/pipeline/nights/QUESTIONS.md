@@ -3789,3 +3789,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and noted: السعيدان, فمارأيت, فمارأينا, امران as one word; واخفى for the command, as in Night 413; بالمرأه; نستدعى.
 - Review 2026-12-23: the whole night was read against the scan (300 ppi); no difference from the archive was found.
 - Nothing waits on the owner. Night 415 is next.
+
+## Night 415 (P1358L12–P1360L13, drafted and reviewed 2026-12-23, unattended)
+- Two corrections in `emend.json`, both checked on the page: P1359L11 ممأرأى → ممارأى (a hamza too many); P1360L09 البيبين → البيتين.
+- Doubtful, kept as printed and noted: مجالسة (P1359, first verse): the dot of the jīm is clear; مخالسة, 'by stealth', would suit the line but is a conjecture. مشغف, pointed mushghif, for the usual mashghūf. تفقد, pointed with -i, so read as 'has not yet lost'; with -u it would be 'when she loses'. زوانيا has no vowel on its ن. حرام is pointed with tanwīn against the rhyme, and يصدهن with -hunnu.
+- Decided meanwhile: السندية read as 'of Sind'; there was also a village al-Sindiyya near Baghdad, but Yāqūt gives its people the by-name Sindawānī, to keep them apart from Sindī. بواط على صدورهم taken as wine bowls held against the chest. بالشدقين taken as 'with her mouth wide open'; the phrase is unusual.
+- Middle Arabic or spelling kept as printed and noted: لم ترا, النأيات (hamza over the alif, clear on the page), المغنيون, السعيدان, معدلك, عمروبن.
+- Persons: Maʿbad 'died about 743' was checked in a reference work (he was at the court of al-Walīd II, 743, at the end of his life); ʿAmr ibn Maʿdī Karib (died about 642) carries no date in the note, only 'the first years of Islam'.
+- Nothing waits on the owner. Night 416 is open: it needs the next transcription, PDF 1384–1391.

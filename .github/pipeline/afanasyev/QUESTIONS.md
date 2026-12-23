@@ -570,3 +570,7 @@
 ## 2026-12-23 · gusak (no. 2) published
 - For the voice, when audio resumes, worth a listen: «сто̀итъ» may be read стои́т (unit 10; the printed accent is not in `say`); тёплы, дохтур, эдаком are folk forms kept in `mt`; «въ волю» stays two words (unit 33).
 - Not confirmed in a dictionary: обоймище ‘a pair of arms’ reach’ (footnote 2, unit 29); from the sense.
+
+## 2026-12-23 · skryaga (no. 3) published
+- For the voice, when audio resumes, worth a listen: «до гола̀» may be read го́ла (unit 22) and «нѐ отдалъ» loses its accent (unit 56), since the printed accents are not in `say`; «въ займы» may be read за́ймы for взаймы́ (unit 8), as in neumoyka. Folk forms kept in `mt`: богатой, бедной, всякой, хошь, горючьми, возжалел.
+- Not confirmed in a dictionary: снарядить ‘dress (the dead)’ (unit 37), горю́чьми, возжале́ть.

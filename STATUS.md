@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 19:57 UTC_
+_Last changed: 2026-12-23 20:03 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -27,8 +27,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — FINISHED: 9 of 9 parts published
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — FINISHED: 406 of 406 parts published
-- **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — WORKING NOW: 14 of 14 parts published
-- **The Story of an Orphan (Navajo)** (`orphan-story`) — waiting in line: 0 of 5 parts published
+- **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
+- **The Story of an Orphan (Navajo)** (`orphan-story`) — WORKING NOW: 0 of 5 parts published
 - **Kalīla and Dimna** (`kalila`) — waiting in line: 0 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 0 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 0 of 104 parts published
@@ -127,6 +127,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Middle Mongol | The Stele of Yisüngge (the ‘Chinggis Stone’) | 1 |
 | Middle Persian (Pahlavi) | The Book of Arda Viraf (Ardā Wirāz Nāmag) | 29 |
 | Middle Welsh | The Four Branches of the Mabinogi | 14 |
+| Mohawk | The Iroquois Creation Story (Mohawk) | 14 |
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
 | Old Persian | The Behistun Inscription of Darius | 23 |

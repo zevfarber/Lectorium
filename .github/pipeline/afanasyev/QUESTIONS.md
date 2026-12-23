@@ -462,3 +462,11 @@
 - The voice may misread «спа̀ла» (спа́ла ‘fell’, not спала́ ‘slept’), «на̀ тебѣ» (на́), «за̀ косы» (за́ косы) and «погоню» in unit 43 (погоню́ ‘I shall drive’, not пого́ню ‘pursuit’). Worth a listen.
 - Stresses found in no source consulted, given from knowledge: сграба́стать, целю́щий, живу́щий, сми́рненько, спа́ла, волоса́, уве́дать, возмоли́ться.
 - The notes on searching the head for lice (8), scattering a witch’s ashes (20) and dead and living water in other tales (22) rest on general knowledge.
+
+## 2026-12-23 · tsarevich-i-ego-sluga (no. 37) established
+- Split decided meanwhile: -1 (to «напраслину наговаривають.»», p. 182) and -2 (from «Вотъ задумалъ царь», p. 182), at a paragraph end of the print.
+- Corrected as a misprint: «змѣиней» (p. 183), for «змѣиной».
+- Decided on enlargements: «казни;» (footnote, p. 179) is a semicolon; no accent on «думать-гадать» (p. 181), where a detached stroke stands high over the у.
+- The print sets single letters in italic to mark dialect sounds («узялъ», «хфунтъ», «посылаить», «Доклада̀ють», «отвѣчаеть», «дочерю», «страженіе», «вгодно» …): these forms are kept and are not misprints; the italic itself is recorded in the source comments, not in the text.
+- Kept as printed: «накормила-напоила» at a line end (p. 182; perhaps a lost comma); «сдѣлалъ-таки-сдѣлалъ»; «тоже» for то же (p. 182); «думаетъ;» and «царицу;» in the footnote.
+- English title is provisional.

@@ -3915,3 +3915,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1379L14 والقهوجيه is read al-qahwajiyya, plural, with ه for ة, a spelling habit and not a misprint.
 - Looked up: the Nilometer (octagonal column in a well, at the southern tip of al-Rawḍa) on the Egyptian monuments site and in a blog of the Berlin academy; the coming of coffee to Cairo (sixteenth century) in an online encyclopaedia. The father's words that the notes recall were checked against Night 425.
 - Nothing waits on the owner. Night 427 is next.
+
+## Night 427 (P1380L17–P1383L13, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1381L19 فاقلم → فاقام. At 600 ppi the tall stroke is joined to the م, so the print has a ل; no sense of قلم fits, and the merchant of Damietta is told of in the same way (فمكث عنده مدة, P1381L15).
+- `emend.json`: P1383L06 بسكنه → يسكنه. One dot below at 600 ppi; after ولم only a verb can stand.
+- P1382L05 وما حصل باب المدينة: unpointed; read ḥaṣṣala, form II, 'got to', with باب as its object. A spoken use; the note says the reading is ours.
+- P1382L02 ولم ينج منهم الّا القليل: minhum is taken as 'of them' (the caravan); 'from them' (the robbers) is also possible, and the note says so.
+- P1382L02 فاخذو اكامل is kept as spaced in print (فاخذوا كامل); P1383L05 معمور is 'inhabited', that is, by jinn: 'haunted'. P1381L03 مؤنة is 'provision' here, not 'trouble' as in the older glossary entry, which was extended.
+- Nothing waits on the owner. Night 428 is next.

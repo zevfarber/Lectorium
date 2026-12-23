@@ -1,0 +1,169 @@
+{
+ "story": "kebra-nagast-ch37",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 17,
+ "generated": "2026-12-23T06:25:02Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1573,
+   "heard": "Salâça wa Saba Tuhabbat as-Salaamun la Waldu",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሠላሳ ወሰብዐቱ ፡ ኀበ ፡ ተስእሎ ፡ ሰሎሞን ፡ ለወልዱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1209,
+   "heard": "Et le Cahar a été mis à la place de Dieu et a été venu à l'Esprit pour le pays.  Et il a été venu à l'Esprit pour le pays.  Et il a été venu à l'Esprit pour le pays.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ነገሮ ፡ እንተ ፡ ባሕቲቱ ፡ ሰሎሞን ፡ ወይቤሎ ፡ ለወልዱ ፡ ለምንት ፡ ትፈቅድ ፡ ከመ ፡ ትርሐቅ ፡ እምኔየ ፡ ምንተ ፡ ኀጣእከ ፡ ከመ ፡ ትሖር ፡ ብሔረ ፡ አረሚ ፡ ወምንት ፡ አጽሀቀከ ፡ ከመ ፡ ትኅድግ ፡ መንግሥተ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1326,
+   "heard": "Ausa wa ldu waibalu ekaunani imbarzia  a la aurhaba amya inzan tathadirani",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ወልዱ ፡ ወይቤሎ ፡ ኢይከውነኒ ፡ እንበር ፡ ዝየ ፡ አላ ፡ እሖር ፡ ኀበ ፡ እምየ ፡ እንዘ ፡ አንተ ፡ ትድኅረኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1258,
+   "heard": "Le nom de l'enfant de l'enfant est le nom de l'enfant de l'enfant, mais il n'est pas le nom de l'enfant.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ብከ ፡ ወልደ ፡ ዘይኄይስ ፡ እምኔየ ፡ ኢዮርብዓም ፡ ዘተወልደ ፡ በሕግ ፡ እምብእሲትከ ፡ ወእምየሰ ፡ ኢኮነት ፡ እንቲአከ ፡ ብእሲተ ፡ ዘበሕግ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Il ne s'est pas fait que la salle ne la voit pas, c'est qu'il a une main qui s'est retrouvée.  Il a été très fort, il a été très fort...  Et il a été très fort en tout cas.  Et il a été très fort en tout cas.  Et il a été très fort en tout cas.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "አውሥኦ ፡ ንጉሥ ፡ ወይቤሎ ፡ ወለእመ ፡ ትቤ ፡ ከመዝ ፡ አነሂ ፡ ኢኮንኩ ፡ ዘበሕግ ፡ ውሉዶ ፡ ለአቡየ ፡ ዳዊት ፡ እስመ ፡ ነሥአ ፡ ብእሲተ ፡ ባዕድ ፡ ወአቅተሎ ፡ ኪያሁኒ ፡ በውስተ ፡ ፀብእ ፡ ወወለደኒ ፡ ኪያየ ፡ እምኔሃ ፡ እስመ ፡ እግዚኣብሔር ፡ መሓሪ ፡ ሰረየ ፡ ሎቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1294,
+   "heard": "Et on ne peut pas dire que c'est un homme.  On ne peut pas dire que c'est un homme.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወመኑ ፡ ዘየአኪ ፡ ወየአብድ ፡ እምነ ፡ እጓለ ፡ እመሕያው ፡ ወመኑ ፡ ዘይምሕር ፡ ወይጠብብ ፡ ከመ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Je vous remercie beaucoup de votre soutien, et je vous remercie beaucoup de votre soutien.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ሊተኒ ፡ እምአቡየ ፡ ወለከኒ ፡ እምኔየ ፡ ገብረ ፡ እግዚኣብሔር ፡ በከመ ፡ ፈቀደ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1252,
+   "heard": "Vous avez fait le mal à faire ça, mais vous avez aussi la chance de vous aborder.  Vous avez aussi la chance de vous aborder.  Vous avez aussi la chance de vous aborder.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወአንተሰ ፡ ኦወልድየ ፡ ፍርሆ ፡ ለእግዚኣብሔር ፡ አምላክነ ፡ ኢትግፋዕ ፡ ገጸ ፡ አቡከ ፡ ከመ ፡ ኢትርከብከ ፡ በደኃሪ ፡ ግፍዕ ፡ እምነ ፡ ዘይወፅእ ፡ እምነ ፡ ሐቌከ ፡ ወከመ ፡ ይሠኒ ፡ ዘርእከ ፡ በዲበ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Et vous aussi, vous avez des choses à faire pour que vous puissiez avoir des choses à faire.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ ኢዮርብዓም ፡ ሕፃን ፡ ዘስድስቱ ፡ ዓም ፡ ወአንተ ፡ ቀዳሜ ፡ በኵርየ ፡ ወበጻሕከ ፡ ለነጊሥ ፡ ወአንሥኦ ፡ ኲናቶ ፡ ለዘ ፡ ወለደከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1234,
+   "heard": "C'est un moment de la paix, je ne veux pas que tout le monde se fasse de la paix, mais je ne veux pas que tout le monde se fasse de la paix.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወአንሰ ፡ ነዋ ፡ ዕሥራ ወተስዐቱ ፡ ዓመት ፡ እምዘ ፡ ነገሥኩ ፡ ወበሳብዕ ፡ ዓመተ ፡ መንግሥትየ ፡ መጽአት ፡ እምከ ፡ ኀቤየ ፡ ወለእመ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ያበጽሐኒ ፡ ኀበ ፡ አምጣነ ፡ መዋዕለ ፡ አቡየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1264,
+   "heard": "Et peut-être que ce que vous avez fait pour les amis et les personnes qui ont été réunis dans l'Israël, vous pouvez nous présenter à l'écran.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወእምከመ ፡ ተወሰኩ ፡ ኀበ ፡ አበዊየ ፡ ወትነብር ፡ አንተ ፡ ዲበ ፡ መንበርየ ፡ ወትነግሥ ፡ አንተ ፡ ህየንቴየ ፡ ወሊቃውንተ ፡ እስራኤልኒ ፡ ፈድፋደ ፡ ያፈቅሩከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1563,
+   "heard": "Je vous ai appris de la fin de cette vidéo  et de la fin de la vidéo.  Je vous l'ai dit !",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወእገብር ፡ ለከ ፡ ከብካበ ፡ ወእሁበከ ፡ ንግሥታተ ፡ ወዕቁባተ ፡ መጠነ ፡ ፈቀድከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1271,
+   "heard": "Et le plus important, c'est que l'on puisse faire des choses pour les autres.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወትትባረክ ፡ በዛቲ ፡ ምድረ ፡ ርስት ፡ ቡርክት ፡ እንተ ፡ ወሀበ ፡ እግዚኣብሔር ፡ ለአበዊነ ፡ በከመ ፡ ተካየደ ፡ ምስለ ፡ ኖሕ ፡ ገብሩ ፡ ወምስለ ፡ አብርሃም ፡ ፍቁሩ ፡ ወጻድቃን ፡ ደቂቆሙ ፡ እምድኅሬሆሙ ፡ እስከ ፡ ዳዊት ፡ አቡየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "Et je veux que tu puisses faire ce qui est en train de faire la même chose pour les autres.  Je veux que tu puisses faire ce qui est en train de faire la même chose pour les autres.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወትሬእየኒ ፡ አነ ፡ ድኩም ፡ ዲበ ፡ መንበሮሙ ፡ ለአበዊየ ፡ ወትከውን ፡ ከማየ ፡ እምድኅሬየ ፡ ወትኴንን ፡ አሕዛበ ፡ ዘአልቦ ፡ ኆልቈ ፡ ወአንጋደ ፡ ዘአልቦ ፡ መስፈርተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1251,
+   "heard": "Générique",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወታቦተ ፡ አምላከ ፡ እስራኤልኒ ፡ ለከ ፡ ወለዘርእከ ፡ ውእቱ ፡ ኀበ ፡ ትገብር ፡ ምሥዋዐ ፡ ወታዐርግ ፡ ጸሎተ ፡ ወእግዚኣብሔር ፡ የኀድር ፡ ውስቴታ ፡ ለዝሉፉ ፡ ወይሰምዕ ፡ ጸሎትከ ፡ በውስቴታ ፡ ወትገብር ፡ ሥምረቶ ፡ ለእግዚኣብሔር ፡ በውስቴታ ፡ ወዝክርከኒ ፡ ለትውልደ ፡ ትውልድ ፡ በማእከላ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.125,
+   "heard": "Il s'est rendu compte que l'enfer de l'enfer est assez frappé à la fois d'en plus.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ወልዱ ፡ ወይቤሎ ፡ ኦእግዚእየ ፡ ኢይከውነኒ ፡ እኅድግ ፡ ብሔርየ ፡ ወእምየ ፡ እስመ ፡ አምሕሎ ፡ አምሐለተኒ ፡ እምየ ፡ በአጥባቲሃ ፡ ከመ ፡ ኢይቁም ፡ ዝየ ፡ አላ ፡ እግባእ ፡ ኀቤሃ ፡ ፍጡነ ፡ ወበዝየኒ ፡ ኢያውስብ ፡ ብእሲተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1279,
+   "heard": "Et vous avez été très heureux pour l'Asraël.  Vous avez été très heureux pour la question de la vie.  Vous avez été très heureux pour la vie.  Et vous avez été très heureux pour la vie.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወታቦተ ፡ አምላከ ፡ እስራኤልሂ ፡ ትባርከኒ ፡ በኀበ ፡ ሀለውኩ ፡ ወጸሎትከኒ ፡ ትትልወኒ ፡ በኀበ ፡ ሖርኩ ፡ እስመ ፡ ፈተውኩ ፡ እርአይ ፡ ገጸከ ፡ ወእስማዕ ፡ ቃለከ ፡ ወእንሣእ ፡ በረከትከ ፡ ወእሖር ፡ ኀበ ፡ እምየ ፡ በዳኅን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

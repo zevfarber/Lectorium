@@ -1,0 +1,331 @@
+{
+ "story": "kebra-nagast-ch38-39",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 36,
+ "generated": "2026-12-23T06:29:33Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1615,
+   "heard": "Salahsa wassamantuhabah makkara nubusifan wa ldomes ladaki kumu.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሠላሳ ወሰመንቱ ፡ ኀበ ፡ መከረ ፡ ንጉሥ ፡ ይፈኑ ፡ ወልዶ ፡ ምስለ ፡ ደቂቆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1297,
+   "heard": "C'est le moment où s'il s'est passé, il allait en courant, et il s'est sauvé par la maison.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ገብአ ፡ ውስተ ፡ ቤቱ ፡ ሰሎሞን ፡ ንጉሥ ፡ ወአስተጋብኦሙ ፡ ለመማክርቲሁ ፡ ወለመገብቱ ፡ ወለመላህቅተ ፡ ቤተ ፡ መንግሥቱ ፡ ወይቤሎሙ ፡ ስእንኩ ፡ ኦሆ ፡ አብሎቶ ፡ ለዝንቱ ፡ ወልድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ስምዑኒ ፡ ዘእነግረክሙ ፡ ሀቡ ፡ ናንግሦ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ምስለ ፡ ደቂቅክሙ ፡ እለ ፡ ትነብሩ ፡ በየማንየ ፡ ወበፀጋምየ ፡ ከማሁ ፡ ይንበሩ ፡ ደቂቅክሙ ፡ መላህቅት ፡ በየማኑ ፡ ወበፀጋሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Et si tu n'as pas vu ce que tu as vu, tu n'as pas vu ce que tu as vu.  Tu n'as pas vu ce que tu as vu.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወኵልክሙ ፡ መማክርት ፡ ወመኳንንት ፡ ሀቡ ፡ ነሀብ ፡ ደቂቅክሙ ፡ በኵረ ፡ ወይከውን ፡ ለነ ፡ ክልኤ ፡ መንግሥት ፡ ወአንሰ ፡ ምስሌክሙ ፡ በዝየ ፡ እትለአክ ፡ ወደቂቅነሂ ፡ ይነግሡ ፡ በሂየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.145,
+   "heard": "Qu'est-ce qui se passe sur le nom de la Romaine comme son père,  si elle ne le connaît pas et si elle ne le connaît pas tout le monde ?",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ የኀሥሥ ፡ በልጣሶር ፡ ንጉሠ ፡ ሮሜ ፡ ከመ ፡ አሀቦ ፡ ወልድየ ፡ ለወለቱ ፡ ወያንግሦ ፡ ሊተ ፡ ምስለ ፡ ወለቱ ፡ ላዕለ ፡ ኵሉ ፡ ሀገረ ፡ ሮሜ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1398,
+   "heard": "A la fin de la vidéo, je vous remercie d'avoir regardé cette vidéo.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ አልቦ ፡ ውሉደ ፡ ዘርአ ፡ ዘእንበሌሃ ፡ ወመሐለ ፡ ከመ ፡ ኢያንግሥ ፡ ዘእንበለ ፡ እምዘርአ ፡ ዳዊት ፡ አቡየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "et qu'on ne peut pas s'attendre à l'église.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወለእመ ፡ አንገሥነ ፡ ህየኒ ፡ ንከውን ፡ ሠለስተ ፡ ንጉሠ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et il y a 4 ans, c'est le soleil de l'Israël,  qui a été fait pour les enfants de l'Asraie,  qui ont fait des rues de l'Asraie,  qui ont fait des rues de l'Asraie,  qui ont fait des rues de l'Asraie,",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወኢዮርብዓምኒ ፡ ይነግሥ ፡ ዝየ ፡ ለእስራኤል ፡ እስመ ፡ ከመዝ ፡ ትንቢቱ ፡ ለዳዊት ፡ አቡየ ፡ ይከውን ፡ ዘርኡ ፡ ለሰሎሞን ፡ ሠለስቱ ፡ አርእስተ ፡ መንግሥት ፡ በዲበ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1237,
+   "heard": "Et vous avez mis le nom de la chaîne et le nom de la chambre de l'Etat,  l'Etat est le premier de l'Etat,  mais il est le premier de l'Etat, il est le premier de l'Etat.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንፌኑ ፡ ሎሙ ፡ ካህናተ ፡ ወንሥራዕ ፡ ሎሙ ፡ ሕገጋተ ፡ ወያምልኩ ፡ ወይግነዩ ፡ ለአምላከ ፡ እስራኤል ፡ ውስተ ፡ አርእስተ ፡ መንግሥት ፡ ወይሴባሕ ፡ እግዚኣብሔር ፡ በዘመደ ፡ ሕዝቡ ፡ እስራኤል ፡ ወይትሌዐል ፡ በኵሉ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "Bek'k'am'as a'f'abwiywus't'am'as a'founzayb'il balwomul a'zab k'am'er gziab'ir n'agsa",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "በከመ ፡ ጸሐፈ ፡ አቡየ ፡ ውስተ ፡ መጽሐፉ ፡ እንዘ ፡ ይብል ፡ በልዎሙ ፡ ለአሕዛብ ፡ ከመ ፡ እግዚኣብሔር ፡ ነግሠ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1508,
+   "heard": "Et que ce soit le plus grand et le plus grand du monde.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ወንግርዎሙ ፡ ለአሕዛብ ፡ ምግባሮ ፡ ሰብሕዎ ፡ ወዘምሩ ፡ ሎቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1425,
+   "heard": "Et il y a des choses qui s'arrêtent.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ሰብሕዎ ፡ ለእግዚኣብሔር ፡ ስብሐተ ፡ ሐዲሰ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1204,
+   "heard": "Ce matin, il a été réveillé à l'étranger de l'Asraël en l'un des deux cas de l'Asraël.  Il a été réveillé à l'un des deux cas de l'Asraël.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ስብሐቲሁ ፡ በማኅበረ ፡ ጻድቃኑ ፡ ይትፌሣሕ ፡ እስራኤል ፡ በፈጣሪሁ ፡ ለነ ፡ ይእቲ ፡ ክብረ ፡ መንግሥት ፡ ወንሴብሕ ፡ ለፈጣሪነ ፡ ወይርአዩ ፡ ኪያነ ፡ አሕዛብ ፡ እለ ፡ ያመልኩ ፡ ጣዖተ ፡ ወይፍርሁነ ፡ ወያንግሡነ ፡ ወይሴብሕዎ ፡ ለእግዚኣብሔር ፡ ወይፍርህዎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1445,
+   "heard": "Et je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ሀቡ ፡ ናንግሦ ፡ ወንፈንዎ ፡ ምስለ ፡ ደቂቅክሙ ፡ እለ ፡ ብክሙ ፡ ምርካበ ፡ ወሢመተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.151,
+   "heard": "Becqu'a mas himat qu'mu wa m'rqab qu'mu baziay kun kamahul adaki qu'mu bahia.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "በከመ ፡ ሢመትክሙ ፡ ወምርካብክሙ ፡ በዝየ ፡ ይኩን ፡ ከማሁ ፡ ለደቂቅክሙ ፡ በህየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "On veut que l'église soit la plus grande et la plus grande et la plus belle.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወይርአዩ ፡ ሕገ ፡ መንግሥት ፡ ወንረስዮሙ ፡ በከመ ፡ ሕግነ ፡ ወነአዝዞሙ ፡ ሕገ ፡ ወትእዛዛተ ፡ ወንፈንዎሙ ፡ ይንገሡ ፡ በህየ ፨"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.141,
+   "heard": "...",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወአውሥኡ ፡ ወይቤሉ ፡ ካህናት ፡ ወመኳንንት ፡ ወመማክርት ፡ ለንጉሥ ፡ አንተ ፡ ትፌንዎ ፡ ለበኵርከ ፡ ወንሕነ ፡ ንፌኑ ፡ ደቂቅነ ፡ እለ ፡ ብነ ፡ በከመ ፡ ፈቀድከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "Je ne veux pas que tu te démarres, je ne veux pas que tu te démarres.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "መኑ ፡ የአቢ ፡ ትእዛዞ ፡ ለእግዚኣብሔር ፡ ወለንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1461,
+   "heard": "Je suis là pour vous, je ne veux pas vous dire que je ne veux pas vous dire.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "እስመ ፡ አግብርቲከ ፡ እሙንቱ ፡ ለከ ፡ ወለዘርእከ ፡ በከመ ፡ ነበብከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1508,
+   "heard": "L'aima faqqad k'am mas y'et komu k'amay kon waqq bur tamas l'aima tihomu.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ለእመ ፡ ፈቀድከ ፡ እምሤጥኮሙ ፡ ከመ ፡ ይኩኑ ፡ አግብርተ ፡ ምስለ ፡ እማቲሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "Et je vous dis à la prochaine et à la prochaine !",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአልቦ ፡ ዘንትዐደው ፡ እምትእዛዝከ ፡ ወእምትእዛዘ ፡ እግዚኣብሔር ፡ አምላክከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1322,
+   "heard": "et que les gens de l'Etat ne puissent pas s'acheter dans ce pays.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አስተዳለዉ ፡ ከመ ፡ ይግበሩ ፡ ሎሙ ፡ ዘበሕግ ፡ ወይፈንውዎሙ ፡ ውስተ ፡ ብሔረ ፡ ኢትዮጵያ ፡ ወይንገሡ ፡ በህየ ፡ ወይንበሩ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "Amontu wazar uamulatuliddatulid",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "እሙንቱ ፡ ወዘርኦሙ ፡ ለትውልደ ፡ ትውልድ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Salah saut et sautu haban,  Gassoul,  Waldasaloumun.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ሠላሳ ወተስዐቱ ፡ ኀበ ፡ አንገሥዎ ፡ ለወልደ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1359,
+   "heard": "Je vous remercie pour votre pardon et pour votre attention.  Je vous remercie pour votre attention.  Je vous remercie pour votre attention.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወአስተዳለዉ ፡ ዕፍረተ ፡ ቅብአ ፡ መንግሥት ፡ ወተነፍኀ ፡ ቃለ ፡ ቀርን ፡ ወብዕዛ ፡ ወዕንዚራ ፡ ወመሰንቆ ፡ ወከበሮ ፡ ወጸርኀት ፡ ሀገር ፡ በውውዓ ፡ በትፍሥሕት ፡ ወበይባቤ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1223,
+   "heard": "Mais auprès de cette personne, j'ai toujours voulu ouvrir le monde du monde de la maire.  J'ai toujours voulu ouvrir l'État, et j'ai toujours voulu ouvrir la Mélanie,  et j'ai toujours voulu ouvrir le monde du monde de la maire.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወአብእዎ ፡ ውስተ ፡ ቅድስተ ፡ ቅዱሳን ፡ ወተእኅዘ ፡ በአቅርንተ ፡ ምሥዋዕ ፡ ወተውህቦ ፡ መንግሥት ፡ በአፈ ፡ ሳዶቅ ፡ ካህን ፡ ወበአፈ ፡ ኢዮአስ ፡ ካህን ፡ መልአከ ፡ ኀይሉ ፡ ለንጉሥ ፡ ሰሎሞን ፡ ወቀብኦ ፡ እምነ ፡ ቅዱስ ፡ ቅብአ ፡ ዕፍረት ፡ ለመንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Et ça c'est tout pour le moment que je vous remercie de vous, vous méritez de vous dire que vous êtes dans la même maison.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወወፅአ ፡ እምነ ፡ ቤተ ፡ እግዚኣብሔር ፡ ወሰመይዎ ፡ ስሞ ፡ ዳዊት ፡ እስመ ፡ በሕግ ፡ ረከቦ ፡ ስመ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1369,
+   "heard": "Et je suis très content de voir ce qu'on a fait pour les autres.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወአጽዐንዎ ፡ ዲበ ፡ በቅለ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወአዖድዎ ፡ ሀገረ ፡ እንዘ ፡ ይብሉ ፡ ሤምናከ ፡ እምዝየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.147,
+   "heard": "et amusez-vous de la paix et de la négatie.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ይቤልዎ ፡ ባሕ ፡ ሕየው ፡ አበ ፡ ነጋሢ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1387,
+   "heard": "Et le qui ne se démarre pas, c'est qu'il y a des idées qui sont à l'aise de la somme,  et qui sont en train de faire le travail pour les enfants.  Et qui sont en train de faire le travail pour les enfants.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወቦ ፡ እለ ፡ ይብሉ ፡ ርቱዕ ፡ ይደልዎ ፡ እምፈለገ ፡ ግብጽ ፡ እስከ ፡ ምዕራበ ፡ ፀሐይ ፡ ይኩን ፡ ሢመትከ ፡ ኢትዮጵያ ፡ ቡሩክ ፡ ዘርእከ ፡ በዲበ ፡ ምድር ፡ ወእምሴዋ ፡ ደቡባዊ ፡ እስከ ፡ ሠረቀ ፡ ህንድ ፡ ዘታሠምሮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1245,
+   "heard": "et je vous remercie de votre soutien à l'Israël et de votre soutien.  Je vous remercie de vous bien.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወእግዚኣብሔር ፡ አምላከ ፡ እስራኤል ፡ ይኩንከ ፡ መርሐ ፡ ወታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ኀበ ፡ ኵሉ ፡ ዘአንጸርከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et il faut que nous puissions manger et que le sang et le salat soient en place et qu'il soit en train de faire le travail.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወይኩኑከ ፡ ግሩራነ ፡ ኵሎሙ ፡ ፀርከ ፡ ወጸላእትከ ፡ በቅድሜከ ፡ ወይኩንከ ፡ ፍጽመ ፡ ወኳላ ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ወትኴንን ፡ ብዙኃነ ፡ አሕዛበ ፡ ወለከሰ ፡ አልቦ ፡ ዘይኴንነከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.14,
+   "heard": "Et le grand grand grand papa de la ville de l'Ottawa, le grand grand grand de l'Ottawa",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ባረኮ ፡ አቡሁ ፡ ወይቤሎ ፡ በረከተ ፡ ሰማይ ፡ ወምድር ፡ ይኩን ፡ በረከትከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1476,
+   "heard": "Et bien, bienvenue à l'Israël. Amen.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወይቤሉ ፡ ማኅበረ ፡ እስራኤል ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Je suis très heureux de voir ce qu'il a fait pour lui et je suis très content de voir ce qu'il a fait.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አቡሁኒ ፡ ይቤሎ ፡ ለሰዶቅ ፡ ካህን ፡ አይድኦኬ ፡ ወንግሮ ፡ ፍትሖ ፡ ወኵነኔሁ ፡ ለእግዚኣብሔር ፡ ከመ ፡ ይዕቀብ ፡ በህየ ፨"
+  }
+ ],
+ "residuePct": 97.22
+}

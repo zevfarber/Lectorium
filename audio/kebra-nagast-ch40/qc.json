@@ -1,0 +1,259 @@
+{
+ "story": "kebra-nagast-ch40",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 27,
+ "generated": "2026-12-23T06:36:20Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1556,
+   "heard": "Araba Aba Azazou s'adacte qu'a hen l'adavit nougous.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ፡ ኀበ ፡ አዘዞ ፡ ሳዶቅ ፡ ካህን ፡ ለዳዊት ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1504,
+   "heard": "et à un moment où les gens de l'Université sont s'opposés à ce que les gens de l'Université soient en zone de l'Université sont en zone de l'Université",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ሰዶቅ ፡ ካህን ፡ ወይቤሎ ፡ ስማዕ ፡ ዘእነግረከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1192,
+   "heard": "Wala magabar kata'i wala qzi'abir wala masaygabar kika'sfaka qzi'abir wa taq'un hussu salamina kulu'a'zab wa tattimaw'a'asar kwe maingha su'uminik wa taq'un dinghusa wazunawamumma balib kwan wa amkaniza imbala ad'at wa t'inaa",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወለእመ ፡ ገበርከ ፡ ተሐዩ ፡ ለእግዚኣብሔር ፡ ወለእመሰ ፡ ኢገበርከ ፡ ይቀሥፈከ ፡ እግዚኣብሔር ፡ ወትከውን ፡ ሕጹጸ ፡ እምነ ፡ ኵሉ ፡ አሕዛብ ፡ ወትትመዋእ ፡ በፀርከ ፡ ወይመይጥ ፡ ገጾ ፡ እምኔከ ፡ ወትከውን ፡ ድንጉፀ ፡ ወሕዙነ ፡ ወሕሙመ ፡ በልብከ ፡ ወንዋምከኒ ፡ ዘእንበለ ፡ ህድአት ፡ ወጥዒና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "et vous devez écouter l'économie de l'économie, et vous devez s'occuper de l'économie et de l'économie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወስማዕ ፡ ቃለ ፡ እግዚኣብሔር ፡ ወግበር ፡ ወኢትትገሐሥ ፡ ኢለየማን ፡ ወኢለፀጋም ፡ እምዘ ፡ ንኤዝዘከ ፡ ዮም ፡ ወኢታምልክ ፡ አማልክተ ፡ ባዕድ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "Voilà, c'est la fin de la vidéo.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወለእመ ፡ ኢሰማዕከ ፡ ቃለ ፡ እግዚኣብሔር ፡ ስማዕ ፡ ዘይረክበከ ፡ ዝንቱ ፡ ኵሉ ፡ መርገም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "Régumatik kawin bahakir",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ርጉመ ፡ ትከውን ፡ በሐቅል ፡ ርጉመ ፡ ትከውን ፡ በሀገር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1436,
+   "heard": "Régoumaiikaunfremedirka, regoumaiikaunfrekarsikwatsadalahmkwamiraiabagit",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ርጉመ ፡ ይከውን ፡ ፍሬ ፡ ምድርከ ፡ ርጉመ ፡ ይከውን ፡ ፍሬ ፡ ከርሥከ ፡ ወአዕጻደ ፡ ላህምከ ፡ ወመራዕየ ፡ አባግዒከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et bien, il y a un grand nombre d'héros, qui se dévient et qui se dévient.  Et bien, il y a un grand nombre d'héros, qui se dévient et qui se dévient.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይፌኑ ፡ ላዕሌከ ፡ እግዚኣብሔር ፡ ረኃበ ፡ ወብድብደ ፡ ወይጠፍእ ፡ ኵሉ ፡ ዘወደይከ ፡ እዴከ ፡ እስከ ፡ ያጠፍአከ ፡ እስመ ፡ ኢሰማዕከ ፡ ቃሎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Et il y a une grande partie de la population qui s'est annulée pour nous.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወይከውነከ ፡ ሰማይ ፡ በመልዕልተ ፡ ርእስከ ፡ ብርተ ፡ ወምድር ፡ በታሕቴከ ፡ ኀጺነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1467,
+   "heard": "Et si vous avez des idées, vous devez vous donner des conseils pour vous et vous devez vous donner des conseils pour vous",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወይሬስዮ ፡ እግዚኣብሔር ፡ ለዝናመ ፡ ምድርከ ፡ ቆባረ ፡ ወመሬት ፡ ይወርድ ፡ እምሰማይ ፡ ላዕሌከ ፡ እስከ ፡ ይደፍነከ ፡ ወእስከ ፡ ያጠፍአከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "et les animaux de Guissel est le propriéton de l'Ontario  L'Ontario a été le conseiller d'envoyer le fleuve des oeuvres  pour le Jour de l'Île de la Vega",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወትትቀተል ፡ በቅድመ ፡ ፀርከ ፡ በአሐቲ ፡ ፍናው ፡ ትወፅእ ፡ ኀቤሆሙ ፡ ወበስብዕ ፡ ፍናው ፡ ትነትዕ ፡ እምቅድመ ፡ ገጾሙ ፡ ወትከውን ፡ ዝርወ ፡ ወአብድንቲከኒ ፡ መብልዐ ፡ ለአዕዋፈ ፡ ሰማይ ፡ ወአልቦ ፡ ዘይቀብረከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1365,
+   "heard": "Vous avez rencontré votre grand-père, une fois la place d'un petit petit chien,  un petit petit grand-père qui aodorise et est condamnée de avoir un petit petit déjeuner,  mais il est pas possible que tu souffres de votre grand-père,  il est présent.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይቀሥፈከ ፡ በዐበቅ ፡ በደዌ ፡ ሲሕ ፡ ወበፈፀንት ፡ ወበመቅሠፍተ ፡ ግብጽ ፡ ወበዐዊር ፡ ወበድንጋፄ ፡ ልብ ፡ ወታረመስስ ፡ መዐልተ ፡ ከመ ፡ ዕዉር ፡ በውስተ ፡ ጽልመት ፡ ወኢትረክብ ፡ ዘይረድአከ ፡ በግፍዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1653,
+   "heard": "Qu'est-ce que c'est que ça ?",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወታወስብ ፡ ብእሲተ ፡ ወየሀይደካሃ ፡ ካልእ ፡ ብእሲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1554,
+   "heard": "Qu'est-ce qu'il y a dans la salle de l'État ?",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወትነድቅ ፡ ቤተ ፡ ወኢትነብር ፡ ውስቴቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1418,
+   "heard": "et qu'il ne soit pas à l'aise.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወትተክል ፡ ወይነ ፡ ወኢትቀሥም ፡ አስካሎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et établir la main pour la fin de la fin et de la fin de la fin.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይጠብሑ ፡ ላህመከ ፡ ሥቡሐ ፡ በቅድሜከ ፡ ወኢትበልዕ ፡ እምኔሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1577,
+   "heard": "Où est-ce que vous avez vu ce que je vous ai dit ?",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወየሀይዱ ፡ አድገከ ፡ ወኢያገብኡ ፡ ለከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et je veux que tu puisses quitter le trac comme tu veux.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይገብእ ፡ አባግዒከ ፡ ለአግብርት ፡ ወለፀርከ ፡ ወኢትረክብ ፡ ዘይረድአከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "Et je vous remercie de vous pour votre soutien,  et je vous remercie de vous pour votre soutien.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይገብኡ ፡ ደቂቅከ ፡ ወአዋልዲከ ፡ ለካልእ ፡ ሕዝብ ፡ ትሬኢ ፡ በአዕይንቲከ ፡ እንዘ ፡ ይኰርዕዎሙ ፡ ወአልቦ ፡ ዘትክል ፡ ገቢረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1444,
+   "heard": "Et il faut qu'il soit en train de faire le travail,  de faire le travail et de faire le travail,  de faire le travail et de faire le travail.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወይበልዕ ፡ ፀር ፡ እለ ፡ ኢታአምር ፡ እክለ ፡ ምድርከ ፡ ወጻማከ ፡ ወኢትክል ፡ ከሊአ ፡ ወትከውን ፡ ጽዑረ ፡ ወድንጉፀ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "S'il vous plait, vous pouvez vous faire des chansons et vous pouvez vous faire des chansons et vous avez des chansons et des chansons.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ሶበ ፡ ጸብሐ ፡ ትብል ፡ እፎ ፡ ይመሲ ፡ ወሶበ ፡ መስየ ፡ ትብል ፡ እፎ ፡ ይጸብሕ ፡ እምብዝኀተ ፡ ፍርሀት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "L'aimais, sa maqu'a k'a la bziaabir.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ለእመ ፡ ኢሰማዕከ ፡ ቃለ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1254,
+   "heard": "et il n'y a pas de sang à l'égliseur, mais de sang à l'égliseur.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወለእመ ፡ ሰሚዐ ፡ ሰማዕከ ፡ ቃለ ፡ እግዚአብሔር ፡ ስማዕ ፡ ዘይረክበከ ፡ ሠናይ ፡ እምኀበ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1242,
+   "heard": "A'gurrat sarwathwars kibra zal alam maaba eqziabhir amlak isra'il zakulu imallik",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወትኴንን ፡ አህጉረ ፡ ፀር ፡ ወትወርስ ፡ ክብረ ፡ ዘለዓለም ፡ እምኀበ ፡ እግዚኣብሔር ፡ አምላከ ፡ እስራኤል ፡ ዘኵሎ ፡ ይመልክ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1618,
+   "heard": "Le soleil est grand, il est grand et il est grand, il est grand...",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "እስመ ፡ ያከብሮ ፡ ለዘ ፡ አክበሮ ፡ ወያፈቅሮ ፡ ለዘ ፡ አፍቀሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1726,
+   "heard": "Il s'appelle Malakimut, et il va tourner.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "እስመ ፡ መላኬ ፡ ሞት ፡ ወሕይወት ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Il est à l'aise de Zouaymalk, qui a été appris à l'étranger.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ይኤዝዝ ፡ ወይመልክ ፡ ኵሎ ፡ ዓለመ ፡ በጥበቡ ፡ ወበክሂሎቱ ፡ ወበመዝራዕቱ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

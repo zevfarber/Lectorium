@@ -4415,3 +4415,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: a-fa-tarāhu (the print's fatḥa); al-ṣaghīr as the ‘lesser’ master, beside God; tahallulan as ‘with joy’; the young man with the shroud as perhaps an angel.
 - Looked up by the drafter: Qurʾān 3:106, 5:54, 83:25–28; Abū Yaḥyā as Mālik's byname; the poem credited to Dhū al-Nūn. From general knowledge: his century, nakhkhās, maymūn and mashʾūm, the seller's duty to declare faults, trays and fans of palm leaves, death in prostration as a sign of grace.
 - Nothing waits on the owner. Night 469 (from P1463L03) is next.
+
+## Night 469 (P1463L03–P1465L05, drafted and reviewed 2026-12-23, unattended)
+
+- No misprint corrected. Kept as printed, with a note or in the gloss: the verse marks in وَاَلضَّمِيْرُ, السِّرِ, خَبِيِْرُ, منْ, اَمَلً, اَصَعَبُ, وَتَمْنَحُنِيْ; الدَّوَآءُ after kāna and دَوَآءُ after lā (romanised as printed, -u); القي for القى; عن ما; words run together.
+- P1464L20 نوقد was a doubtful reading (or توقد): on the zoom the mark is one thick dot, narrower than the two dots of توقد on the next page, and ‘our oven’ asks for ‘we’. Kept.
+- Our readings: bayt as the lady's ‘room’; ẓunūnī as ‘my trust in You’; yaṭīru ‘winged with fear’; bikum taken with unādī; irtifāʿ perhaps of nearness to God.
+- Looked up by the drafter: Talmud, Kiddushin 40a and Taʿanit 24b–25a; Qurʾān 3:26, 12:23–25, 59:9, 98:8; al-Bukhārī 1962. From general knowledge: the tannūr as a clay oven with bread baked on its wall. The metres were scanned by drafter and reviewer. No author found for the three poems.
+- Nothing waits on the owner. Night 470 (from P1465L06) is next.

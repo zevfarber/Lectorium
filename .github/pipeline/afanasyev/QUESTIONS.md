@@ -475,3 +475,9 @@
 - Dialect forms keep their shape in the modern line and in the voice: узял, хфунт, посылаить, приказываить, отвечаеть, стережёть, гонить, докладають, поиман, сваво. The exception is «у(въ)», read «в» (key «увъ», with its own override for the word clip).
 - «се́мъ-ка» stays «сем-ка» (dictionaries have сём-ка); «израненые» is modernised as израненные.
 - Stresses given from the forms, not found in a dictionary: назва́нник, упутля́ть, нака́тинка, присове́тать, мудёр.
+
+## 2026-12-23 · tsarevich-i-ego-sluga-2 (no. 37, part 2) published
+- «страженіе», «вгодно», «этую», «помогнётъ», «возьметь», «кострюли», «расказнилъ» keep their shape in the modern line and in the voice; «дядиньки» → дяденьки and «свиснулъ» → свистнул are treated as spelling (as in no. 23).
+- Stresses found in no source consulted, given from the forms: страже́ние, вго́дно, слу́жбишка, э́тую, расказни́ть, назва́нник, помогнёт. Worth a listen.
+- «не было̀» (67) is printed with the accent on было̀; the voice may say не́ было.
+- Vtorov’s dates (1818–1865) in the note to unit 68 rest on general knowledge.

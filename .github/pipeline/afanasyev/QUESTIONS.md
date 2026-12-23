@@ -384,3 +384,10 @@
 - «все ровно» (unit 4) and «тоже самое» (27) keep their form in the modern line and the voice (today всё равно, то же самое), with notes.
 - The five songs keep the print’s Ukrainian and are read by the Russian voice. Worth a listen; «мого» is мого́ and may be misread.
 - The note to unit 54 (Afanasyev’s birth in Voronezh province, his childhood in Bobrov, how few tales he took down, the Ukrainian villages in the south of the province) rests on general knowledge.
+
+## 2026-12-23 · tsar-devitsa (no. 42) published
+- «въ тоже самое время», «пожалуста», «по праздничному», «окіана-моря», «энто», «Мачиха» keep their form in the modern line and the voice; «имянины» → именины, «зайдти» → зайти, «незваннаго» → незваного, «названными» → назваными.
+- «русскаго духу … а нынѣ самъ пришелъ» (47, 54, 64): the masculine fits the scent and the guest; translated of the scent, with a note.
+- Four older glossary entries had a wrong stress and were corrected, not broadened: «вѣдаю», «нескоро», «слыхала», «слыхалъ». Meaning and parse are unchanged.
+- «дѣвица» has two stresses in Russian; the print marks дѣвѝцами, so the glossary has Царь-деви́ца. The voice gets no stress marks. Worth a listen, with «окиана-моря» and «назваными».
+- The title “The Tsar-Maiden”, provisional until now, is kept. The notes on Koshchey’s egg (84), name days (87) and betrothal (11) rest on general knowledge.

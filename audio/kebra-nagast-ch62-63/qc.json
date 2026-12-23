@@ -1,0 +1,259 @@
+{
+ "story": "kebra-nagast-ch62-63",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 27,
+ "generated": "2026-12-23T08:19:48Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1622,
+   "heard": "S'assoc le étoubant entre Zeus et Musalomoun.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ወክልኤቱ ፡ በእንተ ፡ ዘአውሥኦሙ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.123,
+   "heard": "Vous avez regardé le dédicAutre?  Alors, je vais vous donner un petit moment de référence à l' αναpole.  J'ai hésité, tu l'as vu?  Oui, je l'ai fait.  Et tu as vu ce que j'ai dit?  Oui, je l'ai dit.  Je l'ai dit.  Et maintenant, je vous l'ai dit.  Et je vous l'ai dit.  Ben, le dédicaut, je l'ai dit.  Et maintenant, je vous l'ai dit.  Et maintenant, je l'ai dit.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአውሥኦሙ ፡ ሰሎሞን ፡ ንጉሥ ፡ ወይቤሎሙ ፡ ስምዑኒ ፡ ዘእነግረክሙ ፡ ኪያየ ፡ ሶበ ፡ ወሰደኒ ፡ እንዘ ፡ እጸውር ፡ ኪያሃ ፡ ምንት ፡ እምተስእኖ ፡ ለእግዚኣብሔር ፡ ወኪያክሙኒ ፡ ሶበ ፡ ይወስደክሙ ፡ ጸዊረክሙ ፡ ኪያሃ ፡ ምንት ፡ እምተስእኖ ፡ ለእግዚኣብሔር ፡ ወሶበሂ ፡ ያወርሶሙ ፡ ሀገርነ ፡ ወይሤርወነ ፡ ኪያነ ፡ ምንት ፡ እምተስእኖ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1334,
+   "heard": "Le soleil est très long et il est très long, mais il n'est pas très long et il n'est pas très long.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኵሉ ፡ ሎቱ ፡ ወአልቦ ፡ ዘየአብያ ፡ ለፈቃዱ ፡ ወአልቦ ፡ ዘይትዐደው ፡ እምትእዛዙ ፡ በሰማይ ፡ በላዕሉ ፡ ወበምድር ፡ በታሕቱ ፡ ንጉሥ ፡ ውእቱ ፡ ዘኢይሰዐር ፡ መንግሥቱ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1417,
+   "heard": "et le jour où nous avons été venus au centre de l'église",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ንሖር ፡ ንትጋነይ ፡ በውስተ ፡ ቤተ ፡ እግዚኣብሔር ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1489,
+   "heard": "Et vous voyez que si vous avez un pays de la même façon, vous allez aller dans votre maison et vous allez aller en arrière, vous allez aller dans votre maison et vous allez aller en arrière.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ሊቃውንተ ፡ እስራኤል ፡ ምስለ ፡ ንጉሦሙ ፡ ውስተ ፡ ቤተ ፡ እግዚኣብሔር ፡ ወቦኡ ፡ ውስተ ፡ ቅድስተ ፡ ቅዱሳን ፡ ወሰአሉ ፡ ወተጋነዩ ፡ ወበፅዑ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Et le monde ne peut pas s'en aller.  Le monde ne peut pas s'en aller.  Et le monde ne peut pas s'en aller.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወሰሎሞንሂ ፡ በከየ ፡ በውስተ ፡ ምንባሪሃ ፡ ለጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወበከዩ ፡ ኵሎሙ ፡ ምስሌሁ ፡ ወእምድኅረ ፡ ሕቅ ፡ አርመሙ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1389,
+   "heard": "Je vous remercie pour la fin de votre vie et je vous remercie en ce moment.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ሰሎሞን ፡ ወይቤሎሙ ፡ ኅድጉኬ ፡ ከመ ፡ ኢይትመክሑ ፡ ቈላፋን ፡ ሕዝብ ፡ ላዕሌነ ፡ ወኢይበሉነ ፡ ተነሥተ ፡ ክብሮሙ ፡ ወኀደጎሙ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et que Stoom s'adagme à la bairdanhezou.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ኢትክሥቱ ፡ እምዝ ፡ ዳግመ ፡ ለባዕዳን ፡ ሕዝብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1364,
+   "heard": "A l'heure de l'église, le combat de l'église, le combat d'un roi de la Khadir,  est en train de se réagir en un moment où les droits de l'église sont en train de se réagir.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእሉሂ ፡ አልዋሕ ፡ እለ ፡ ስሙካን ፡ ወልጹቃን ፡ ዝየ ፡ ንሢሞን ፡ ወንልብጦን ፡ በወርቅ ፡ ወናሰርግዎን ፡ በአምሳለ ፡ እግዝእትነ ፡ ጽዮን ፡ ወመጽሐፈ ፡ ሕግሂ ፡ ናንብር ፡ ውስቴታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1266,
+   "heard": "Et si nous avons le droit d'attendre le recul de l'Esprit,  nous aurons le droit d'attendre le recul de l'Esprit.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሀለወት ፡ ኀቤነ ፡ ኢየሩሳሌም ፡ አግዓዚት ፡ እንተ ፡ በሰማያት ፡ መልዕልቴነ ፡ ዘርእየ ፡ ያዕቆብ ፡ አቡነ ፡ ወእምታሕቴሃ ፡ ዛቲ ፡ ይእቲ ፡ አንቀጸ ፡ ሰማይ ፡ እንተ ፡ በምድር ፡ ኢየሩሳሌም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "L'aima d'aider a nous de se faire le pays de la honte,  L'aider a nous de faire le pays de la honte,  L'aider a nous de faire le pays de la honte,",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ለእመ ፡ ገበርነ ፡ ፈቃዶ ፡ ለእግዚኣብሔር ፡ ወሥምረቶ ፡ ይሄሉ ፡ እግዚኣብሔርኒ ፡ ምስሌነ ፡ ወያነግፈነ ፡ እምእደ ፡ ፀርነ ፡ ወእምእደ ፡ ኵሎሙ ፡ እለ ፡ ይጸልኡነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Vous avez faimé de la faute, vous avez faimé de la faute, vous avez faimé de la faute",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይኩን ፡ ፈቃዶ ፡ ለእግዚኣብሔር ፡ ወአኮ ፡ ፈቃደ ፡ ዚአነ ፡ ወይኩን ፡ ሥምረተ ፡ እግዚኣብሔር ፡ ወአኮ ፡ ሥምረተ ፡ ዚአነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Wabai Isazanana wabah tubam yirzeis ya kurir maat tubaminin wa liyaad microfie yaratin wa yarixah lbuminin",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወበይእቲሰ ፡ አሕዘነነ ፡ ወባሕቱ ፡ እምይእዜሰ ፡ ያቈርር ፡ መዐቶ ፡ እምኔነ ፡ ወኢየኀድገነ ፡ ለጸላእትነ ፡ ወኢያርሕቅ ፡ ሣህሎ ፡ እምኔነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "Je vous remercie de votre accès à l'échec de l'Abraham et de votre accès à l'échec de l'Éméritage.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ተዘኪሮ ፡ ኪዳነ ፡ ዘምስለ ፡ አበዊነ ፡ አብርሃም ፡ ወይስሐቅ ፡ ወያዕቆብ ፡ ኢይሔሱ ፡ ቃሎ ፡ ወኢይዔምፅ ፡ ኪዳኖ ፡ ከመ ፡ ኢያማስን ፡ ዘርኦሙ ፡ ለአበዊነ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1486,
+   "heard": "C'est ça où ça n'est pas bien pour les enfants de l'Asraël.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ስሳ ወሠለስቱ ፡ ኀበ ፡ ኀበሩ ፡ ዐበይተ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1182,
+   "heard": "Et je veux que l'Esprit soit bien puissant pour l'Esprit et le pays.  Je veux que l'Esprit soit bien puissant pour l'Esprit.  Et je veux que l'Esprit soit bien puissant pour l'Esprit.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አውሥእዎ ፡ መላህቅተ ፡ እስራኤል ፡ ወይቤልዎ ፡ ትኩን ፡ ሥምረትከ ፡ ወሥምረተ ፡ እግዚኣብሔር ፡ አምላክከ ፡ ወንሕነሰ ፡ አልቦ ፡ ዘንትዐደው ፡ እምቃልከ ፡ ወኢናየድዖሙ ፡ ለባዕድ ፡ አሕዛብ ፡ ከመ ፡ ተነሥአት ፡ ጽዮን ፡ እምኔነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Le gouvernement a ainsi pu s'assurer qu'il n'y a pas de problème pour les États-Unis.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወአቀሙ ፡ ዘንተ ፡ ኪዳነ ፡ በውስተ ፡ ቤተ ፡ እግዚኣብሔር ፡ መላህቅተ ፡ እስራኤል ፡ ምስለ ፡ ንጉሦሙ ፡ ሰሎሞን ፡ እስከ ፡ ይእዜ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1183,
+   "heard": "Wassalamu Rasnaab al-Mdirat a nasatsiyoun  Mam meani wa sartwaha wa dwa matawu al-Miz  Al-Atta-talibbou in fukiral qziabir wa rassatabou in bizhaafikir anist",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወሰሎሞንሰ ፡ ነበረ ፡ እምድኅረ ፡ ተነሥአት ፡ ጽዮን ፡ እምኔሁ ፡ ዐሠርቱ ፡ ወአሐዱ ፡ ዓመተ ፡ ወእምዝ ፡ አእተተ ፡ ልቦ ፡ እምፍቅረ ፡ እግዚኣብሔር ፡ ወረስዐ ፡ ጥበቦ ፡ እምብዝኀ ፡ ፍቅረ ፡ አንስት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1356,
+   "heard": "Et vous avez pu voir que vous avez appris à l'étranger, et que vous avez appris à l'étranger comme vous avez appris à l'étranger.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወአፍቀራ ፡ ፈድፋደ ፡ ለወለተ ፡ ፈርዖን ፡ ንጉሠ ፡ ግብጽ ፡ እንተ ፡ ስማ ፡ ማቅሣራ ፡ ወአእተዋ ፡ ውስተ ፡ ቤቱ ፡ ዘገብረ ፡ አምሳለ ፡ ፀሐይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ውስተ ፡ ጠፈራ ፡ ዘያበርህ ፡ ሌሊተ ፡ ከመ ፡ መዐልት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Le plus grand objectif de la débat en plus est que les gens qui ont pu s'en servir pour leur débat,  le plus grand objectif est que les gens qui ont pu s'en servir pour leur débat,  et les gens qui ont pu s'en servir pour leur débat,",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወሥረዊሁ ፡ ብርት ፡ ወተድባቡ ፡ ብሩር ፡ ወደፍዳፉ ፡ ዐረር ፡ ወመንድቀ ፡ እብኑ ፡ አፍራጽ ፡ በአስዋድ ፡ አሕማር ፡ በአብያድ ፡ አክደር ፡ ወጸፍጸፉኒ ፡ አብላቀ ፡ ሶፎር ፡ ወእብነ ፡ ሰርዴዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1414,
+   "heard": "On va voir ce que tu as fait à l'hôpital et pas de souci, ce n'est pas un problème.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወየሐውር ፡ ወይነብር ፡ ህየ ፡ በእንተ ፡ ፍቅረ ፡ ቤቱ ፡ ወብእሲቱ ፡ መቅሣራ ፡ ወለተ ፡ ፈርዖን ፡ ንጉሠ ፡ ግብጽ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "et il se batit à haute tésarouaaba aboua kama tesger l'omu.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወይእቲሰ ፡ ባቲ ፡ ጣዖታተ ፡ ዘወሀባ ፡ አቡሃ ፡ ከመ ፡ ትስግድ ፡ ሎሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1336,
+   "heard": "Vous m'avez écouté le regard des enfants de l'Ontario et les gens de l'Ontario  qui ont été rémunérés en l'Ontario.  Vous avez été rémunérés en l'Ontario et vous avez été rémunérés en l'Ontario.  Vous avez été rémunérés en l'Ontario.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወበእንተዝ ፡ እንዘ ፡ ይሬእያ ፡ እንዘ ፡ ትሠውዕ ፡ ወትሰግድ ፡ ሎሙ ፡ ኢገሠጻ ፡ ወኢኀደጋ ፡ ሰሎሞን ፡ ወበእንተዝ ፡ ተምዕዖ ፡ እግዚኣብሔር ፡ ወአርስዖ ፡ ጥበቢሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1308,
+   "heard": "Nous avons été détenus par la Chambre de l'État pour le Conseil de l'État, et nous avons été écrits par les écrits de la Chambre de l'État, et nous avons été écrits par les écrits d'Àme Atee et d'Àme Atee.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይእቲሰ ፡ አፈድፈደት ፡ ሠዊዐ ፡ ወሰጊደ ፡ ወተውኔተ ፡ በከመ ፡ እበዶሙ ፡ ለግብጻዊያን ፡ ወይሰግዱ ፡ ለጣዖት ፡ ወተምህሩ ፡ ኵሉ ፡ ሰብአ ፡ ቤታ ፡ ተውኔተ ፡ ጣዖታት ፡ ወበአስተኣድሞ ፡ ሐውዘ ፡ ተውኔቶሙ ፡ ይሰግዱ ፡ ምስሌሃ ፡ ለወለተ ፡ ፈርዖን ፡ ወኀብሩ ፡ ደቂቀ ፡ እስራኤል ፡ ምስሌሃ ፡ ወአንስት ፡ ወአእማቲሃ ፡ ኀብሩ ፡ ምስሌሃ ፡ በሰጊድ ፡ ወበተዋንዮ ፡ ለጣዖታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1609,
+   "heard": "Et je vous remercie de vous donner une bonne paix de bonheur.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወለሊሁኒ ፡ ያስተኣድም ፡ ሰሚዐ ፡ ተውኔታ ፡ ወእበዳ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1284,
+   "heard": "Je le fais pour si l'espoir, je pense que si le côté du nom et sur l'éliman sont venus le faire,  je ne veux pas que tu apprends pas de son sautage, je ne veux pas que tu as l'air comme ce que tu as fait au débat sur le sable-mètre,  je ne veux pas que tu as du jour, je ne sais pas si le côté du nom et sur l'éliman est venu dans l'éliman les deux poke,  et le premier ministre de l'Ontario,  le premier ministre de l'Ontario,  le premier ministre de l'Ontario,",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ርእየት ፡ ከመ ፡ ያፈቅር ፡ ላቲ ፡ ወይሰምዕ ፡ ወያረምም ፡ ወየሐትት ፡ ተውኔተ ፡ አማልክቲሆሙ ፡ ለግብጻዊያን ፡ ፈድፋደ ፡ ታስተጣዕም ፡ ሎቱ ፡ ወትነግሮ ፡ በጥዑም ፡ ቃል ፡ ወበድኩም ፡ ነገረ ፡ አንስት ፡ ወበአክሞስሶ ፡ ዘምስለ ፡ አርእዮ ፡ ምግባረ ፡ እኩይ ፡ በተመይጦ ፡ ገጽ ፡ ወበአሠንዮ ፡ ወበአትሕቶ ፡ ርእስ ፡ ወበዘከመዝ ፡ ታፈርስ ፡ ልቦ ፡ እምሠናይ ፡ ኅሊናሁ ፡ ወትቀጽቦ ፡ ውስተ ፡ እከየ ፡ ምግባራ ፡ ወትፈቅድ ፡ ታውርዶ ፡ ውስተ ፡ እበደ ፡ ተውኔተ ፡ ጣዖት ፡ በንዝህላል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1353,
+   "heard": "Et comme le bruit de la mer est le plus fort, le bruit de la mer est le plus fort et le plus fort.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወከመ ፡ ባሕር ፡ ዕሙቅ ፡ ዘይስሕብ ፡ ውስተ ፡ ልጐት ፡ ለዘ ፡ ኢይክል ፡ ጸቢተ ፡ እስከ ፡ የዐዝዞ ፡ ማይ ፡ ወየሀጕል ፡ ነፍሶ ፡ ከማሁ ፡ ትፈቅድ ፡ አስጥሞቶ ፡ ይእቲ ፡ ብእሲት ፡ ለሰሎሞን ፡ ንጉሥ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

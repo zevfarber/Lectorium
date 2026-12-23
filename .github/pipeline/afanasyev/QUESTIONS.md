@@ -160,3 +160,7 @@
 - The two readings agree letter for letter. They differ in two marks: «у хату, а хата» and footnote 8 «Кричитъ, шумитъ.», where the print shows a stop before a lower-case letter. Read as commas that have lost their tails, like «доню,» and several others on the same page.
 - «начала» (p. 123): the thin stroke above and between н and а is left out as stray. «пошли» (p. 122): a bar of ink, not a hyphen.
 - «посадывъ», «пересадь», «на курячій нижки» look irregular but are kept: possible speech forms, not certain misprints. No emends.
+
+## 2026-12-23 · kobylyachya-golova published
+- «оконецы» is read as the window-shutter (віконниця) and marked in the note as most likely; the form is not in Hrinchenko.
+- The tale is Ukrainian but is read by the Russian voice, as the Ukrainian passages of lisichka were; the first note and the `source` line say so. To decide: should wholly Ukrainian tales get a Ukrainian voice?

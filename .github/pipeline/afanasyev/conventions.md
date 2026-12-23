@@ -57,6 +57,10 @@ paragraph above it). `parts.json` pins `sha256` of the text blocks (`afa_lib.sou
   -ыя/-ія→-ые/-ие in adjectives, ея→её, онѣ→они, однѣ→одни, приставки на з/с (разсказъ→рассказ),
   modern word joining (съ-дуру→сдуру, ту-же→ту же). One override serves every tale: check the file
   before adding.
+- A modern form that is right in one tale only (жены = жёны ‘wives’ here, жены́ ‘of the wife’ elsewhere) goes in the
+  top-level `mtHere` of that tale's `units.json` (`{"жены": "жёны"}`). A word printed with a bracket at its very end
+  («идитя(е)») has its token («идитя(е») in the shared file as before, and the whole of it, closing bracket included,
+  in `mtHere`, so that no stray “)” is left in `say` and `tr`.
 - `mt` changes **spelling only**, never grammar or dialect: старухою, сѣрой→серой, хорошенькой stay
   as they are (the notes explain them).
 - `say` (what the voice reads) = the modern spelling without stress marks, one token per printed token.
@@ -133,3 +137,5 @@ House renderings added 2026-12-23 (no. 41, Ukrainian): кобыляча голо
 House renderings added 2026-12-23 (no. 43): старуха-говоруха "the chattering old woman"; лѣшій "the leshy" (`l` ‘forest-spirit’); избушка на курьихъ ножкахъ "a little hut on hen’s legs"; пирогомъ подперта, блиномъ накрыта "propped up with a pie, roofed with a pancake"; гусли "gusli"; гостинецъ "a gift"; подъ святые посадить "sit … down under the icons"; моя сударыня "my lady".
 
 House renderings added 2026-12-23 (no. 47, Ukrainian): панокъ "squire"; дурень "the fool"; груба "the stove" (he sits *in* it); глупа ничь "the very dead of night"; царина "the village fence"; the three horses "black as a jackdaw", "chestnut" (рыжій), "grey" (сивый); побривъ "trudged off"; the refrain полизъ у грубу спати "crept into the stove to sleep"; теремъ, чи стовпъ "a tower, or rather a pillar"; печатка "the seal"; шкапа "nag", шевлюга "old jade"; намигся на жинку "was at his wife again"; въ золотѣ та въ среблѣ "in gold and silver"; суставъ "joint"; будинки "palace"; по бородѣ текло, а въ ротѣ не було "down my beard it ran, but none got into my mouth".
+
+House renderings added 2026-12-23 (no. 55, for all three parts): Емеля "Emelya", Емельянъ "Emelyan"; дуракъ "the fool"; по щучьему велѣнью, а по моему прошенью "By the pike’s decree, and at my plea" (`l` ‘by the pike’s bidding, and by my asking’); да а вы-то что? "And what about you?"; я лѣнюсь "I don’t feel like it" (`l` ‘I am-lazy’); невѣстки "his sisters-in-law"; красной кафтанъ, красная шапка и красные сапоги "the red caftan, the red cap and the red boots"; принужденъ былъ "had no choice but to"; вёдры "buckets"; чрезвычайно "uncommonly"; the pike is ‘she’.

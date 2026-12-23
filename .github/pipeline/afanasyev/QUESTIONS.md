@@ -191,3 +191,11 @@
 - The two readings differed in one place: «посторонились» (p. 254) has a small speck over the third о. Decided: not an accent (the sure accents, «на́ возъ», «на̀ печь», are about three times as large and touch their letter).
 - «таперь» (p. 254, line 1) is over-inked; read with а (the letter has the notched left side of an а; the page before has «та(е)перь» and «таперича»). «красной, ни» (p. 254), «его, король» and «Посланной, возвратясь» (p. 261): commas that have lost their tails. «передавилъ» (p. 257) and «тому» (p. 261, line 1): specks, no accent. «едакая» (p. 258) with е, sure.
 - The print's round brackets («та(е)перь», «идитя(е)», «(то)») are Afanasyev's own and stay in the text. «содвора» (p. 257) in one word is kept as printed and not treated as a misprint.
+
+## 2026-12-23 · emelya-durak-1, draft
+- A word printed with a bracket at its very end («идитя(е)») is one token without its closing bracket, because the reader's own word splitter ends a word there. No word is lost, but the “)” stayed behind in the voice and romanisation lines. For new tales the build now takes it in through `mtHere` (conventions.md, "Modern spelling"); a rebuild of all 60 published parts gives the same files with the old and the new build. Left as they are: the published places that have the stray “)” in `say`/`tr` (nine units: morozko-a 4, morozko-b 32, lisichka-sestrichka-c 105, lisichka-sestrichka-d 18, koza 4, yorsh-shchetinnikov-a 6, yorsh-shchetinnikov-c 15 and 45, kobylyachya-golova 5), and the reader's ѣ button, which still shows “идите)” (that is `reader.html`, outside this work's files).
+- «отказаны» is taken in its old sense ‘bequeathed’; «что̀ и мущинѣ въ пору идти» as ‘such that it is hard enough even for a man to go’.
+
+## 2026-12-23 · emelya-durak-1 published
+- «что̀ и мущинѣ въ пору идти» can also mean ‘such that it is a man’s job to go’; the note gives both readings, and the translation keeps ‘hard enough even for a man’.
+- The change to the build was tested again: the 60 published parts come out the same, byte for byte, with the committed build and with the new one. In six of them a rebuild would differ from the file now published, with either build (morozko-a, lisichka-sestrichka-b, -c, -d, orel-i-vorona, puzyr-solominka-i-lapot), so the cause is older than this change; nothing was rebuilt.

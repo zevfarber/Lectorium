@@ -33,6 +33,16 @@ def main(tid):
     units = json.load(open(os.path.join(d, "units.json"), encoding="utf-8"))
     gloss = json.load(open(os.path.join(d, "gloss.json"), encoding="utf-8"))
     over = A.load("mt-overrides.json", {}) or {}
+    # Modern spellings that hold in this tale only (units.json "mtHere", same shape as mt-overrides.json): a form
+    # that is another word elsewhere (жены = жёны here, жены́ in another tale). A key that ends with a closing
+    # bracket («идитя(е)») also takes in that bracket, which the reader's word splitter leaves outside the word, so
+    # that no stray ")" reaches `say` and `tr`. The shared overrides must still hold the token itself («идитя(е»).
+    here = {A.nfc(k): v for k, v in units.pop("mtHere", {}).items()}
+    closed = [k for k in here if k.endswith(")")]
+    over.update({k: v for k, v in here.items() if k not in closed})
+    for k in closed:
+        if over.get(k[:-1]) != here[k]:
+            fail("mtHere %r: mt-overrides.json must give %r for %r" % (k, here[k], k[:-1]))
 
     # tile: walk blocks in order, consuming units
     sents, ui = [], 0
@@ -60,8 +70,11 @@ def main(tid):
             mt = [A.modern(x, over) for x in toks]
             if mt != toks:
                 out["mt"] = mt
-            out["say"] = A.spoken(t, over).replace("\n", " ")
-            out["tr"] = A.translit(A.modern_text(t, over))
+            tv = t  # what the voice and the romanisation are made from
+            for k in closed:
+                tv = tv.replace(k, k[:-1])
+            out["say"] = A.spoken(tv, over).replace("\n", " ")
+            out["tr"] = A.translit(A.modern_text(tv, over))
             # a number is a word (README, "Numbers are words"): the unit's numSay gives each figure's number
             # word. In `say` it is hyphened onto the word after it, so the token count stays that of the page.
             for fig, word in u.get("numSay", {}).items():

@@ -24,7 +24,7 @@ Two independent readings on the strongest model, 2026-12-23, compared by script 
 - None.
 
 ## Printed as it stands: misprints and places where a silent correction was tempting
-- v. 23 `जहुर्षुर्` (जहृषुर्); v. 37 `मदस्मितेन` (मंदस्मितेन, which the metre asks for); v. 61 `विरेचे`; v. 65 `ब्राह्मांड-` (ब्रह्मांड-).
+- v. 23 `जहुर्षुर्` (जहृषुर्); v. 37 `मदस्मितेन` (मंदस्मितेन, which the metre asks for); v. 65 `ब्राह्मांड-` (ब्रह्मांड-). v. 61 `विरेचे` is not a misprint but an irregular perfect of vi-rac (like pece).
 - Perhaps: v. 43 `वस्तुं`; v. 67 `-स्यासि` (-स्यापि).
 - Spacing: v. 18 `परितःपुरम्`; v. 26 `सर्वेश्वरःपरिवृतःप्रमथैः`; v. 32 `समुज्ज्व लम्`; v. 33 `कुमारःस्वगणैः`; v. 36 `-श्शशंसगिरिजां`; v. 43 `ददौतस्मै`; v. 52 `यायास्तत्र`; v. 56 `शंभोर्मुनेविष्ण्वादयस्सुराः`.
 - ब्रह्मोवाच is printed again before v. 59 though Brahmā is telling the story already.

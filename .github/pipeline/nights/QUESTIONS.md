@@ -4476,3 +4476,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words set without a visible gap are joined, as before (لايتّفق, يخطوباعا, لَارَبَّ, لاتخف, ولاتحزن, لاتحزني, السعيدان). Where the gap falls inside a word the words are given whole (وقد اعيي, فالوفد, باهى). شهر زاد and ومما يحكى are archived spaced, as earlier ones are.
 - The signature mark at the foot of p. 1479 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 474 (P1473L01–P1474L18, drafted and reviewed 2026-12-23, unattended)
+
+- `title` is the running title of p. 564, حكاية بعض الصحابة في خلافة عمر بن الخطاب; `part` shortens the tale's name to ‘The Companion in ʿUmar’s Caliphate’, to be kept in later nights.
+- P1474L06 اِمَا corrected to لِمَا (in `emend.json`). P1474L13 خطلا is kept as printed: the drafter read ختلا (khutilā, ‘were trapped’), which is likeliest and is what we translate, but خطفا (khuṭifā, ‘were snatched away’) is also possible, so the note gives both.
+- Verse marks kept as printed, the slips named in the note: صَفْوَةٌ, اَسْكَنَتْ (read uskinat), عَبِيْدهِ, لِرَبِّهمْ, بحَيْثُ.
+- Our readings: لاقياله as li-aqyālihi, ‘to his chieftains’; رأس, ‘each head’, a chief or a person; الكوامن as men in hiding; بالغيب in the last verse left open in the note.
+- From general knowledge, not looked up, by drafter and reviewer alike: ʿUmar's dates, the qīrāṭ, khumāsī, the title qayl. No author sought for the verses, no older source for the tale.
+- Nothing waits on the owner. Night 475 (from P1474L19) is next.

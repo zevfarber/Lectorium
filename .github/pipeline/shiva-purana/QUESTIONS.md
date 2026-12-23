@@ -136,3 +136,5 @@
   Print kept and translated, the likely reading only in the note: v. 7 आत्मज्ञो (आत्मज्ञैर्), v. 38 सर्वलोकसुधीर् (सर्वो लोकः सुधीर्), v. 43 सर्वकर्मा (perhaps सर्वकामान्).
   Out of place: v. 13 मुने in Śiva's speech to Dakṣa. Sense uncertain, marked "[?]": v. 14 (ब्रह्म for the god), v. 21 (the first line is cut short; 'revile him' supplied), v. 35 (तद्भेदं 'his secret'), v. 38, v. 43.
   The Bhāgavata Purāṇa was not opened (see the entry on part 021).
+- 2026-12-23 · shiva-purana-025 (Sṛṣṭi 7), vv. 42–43: the print puts the speaker line ब्रह्मोवाच inside v. 43, after its first half-line (अहं त्वां सर्वदुःखेभ्यो रक्षिष्यामि न संशयः), which is still Viṣṇu's. A block needs two lines and a number may stand only once, so that half-line
+  is set as the third line of v. 42; no word is moved, only the number's place differs from the print, and the note to v. 42 says so. Decided meanwhile; Zev may prefer another arrangement.

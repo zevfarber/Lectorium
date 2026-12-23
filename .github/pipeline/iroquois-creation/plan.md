@@ -12,8 +12,8 @@
 | iroquois-creation-06 | On the Turtle's Back | Hewitt pp. 285–290 | published |
 | iroquois-creation-07 | The Twins | Hewitt pp. 291–296 | published |
 | iroquois-creation-08 | The Visit to the Turtle | Hewitt pp. 297–302 | published |
-| iroquois-creation-09 |  | Hewitt pp. 303–308 | todo |
-| iroquois-creation-10 |  | Hewitt pp. 309–314 | todo |
+| iroquois-creation-09 | The Hidden Animals | Hewitt pp. 303–308 | established |
+| iroquois-creation-10 | The Bridge of Ice | Hewitt pp. 309–314 | established |
 | iroquois-creation-11 |  | Hewitt pp. 315–320 | todo |
 | iroquois-creation-12 |  | Hewitt pp. 321–326 | todo |
 | iroquois-creation-13 |  | Hewitt pp. 327–332 | todo |

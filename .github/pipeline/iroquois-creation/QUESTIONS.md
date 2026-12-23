@@ -39,3 +39,5 @@
   ("they made the animals"), as in part 07 unit 65; the note gives both and says it is uncertain. Nothing needed from you.
 - 2026-12-23, part 08, 298.11 (unit 21): a first letter read as e is c (tciʼtĕñʼˊăʻ, "bird"; the word stands six times in parts 09–10 with c). Corrected in the text, the story and the glossary;
   part re-pinned. The meaning does not change. Nothing needed from you.
+- 2026-12-23, part 10, 313.8: the print leaves out a closing quotation mark; added in the established text after ioⁿʻhwĕñˊdjiateʼ. (pipeline README rule 5, punctuation only); the note must say so.
+  Nothing needed from you.

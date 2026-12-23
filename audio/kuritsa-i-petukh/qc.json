@@ -1,0 +1,30 @@
+{
+ "story": "kuritsa-i-petukh",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 42,
+ "generated": "2026-12-23T02:05:18Z",
+ "status": "residue",
+ "rerolled": [
+  3,
+  13,
+  24,
+  33
+ ],
+ "failed": [
+  {
+   "wer": 0.364,
+   "cpc": 0.1092,
+   "heard": "Речка говорит, поди клипки, просили ста, тогда и дам воды.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 3,
+   "said": "Речка говорит: «поди к липке, проси листа, тогда и дам воды!»"
+  }
+ ],
+ "residuePct": 2.38
+}

@@ -1,0 +1,27 @@
+{
+ "story": "baran-kozel-volki-i-medved",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 46,
+ "generated": "2026-12-23T02:00:54Z",
+ "status": "residue",
+ "rerolled": [
+  15
+ ],
+ "failed": [
+  {
+   "wer": 0.357,
+   "cpc": 0.0782,
+   "heard": "А волки поглядывают, дораздумывают.  Иж сколько наколотил наши братьи, одних голов целый  куль.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 3,
+   "said": "А волки поглядывают, да раздумывают: «ишь сколько наколотил нашей братии! одних голов целой куль.»"
+  }
+ ],
+ "residuePct": 2.17
+}

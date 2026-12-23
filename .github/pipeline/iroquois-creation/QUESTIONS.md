@@ -10,3 +10,5 @@
   glossary is therefore part of the work here; if the next part is as bad, the glosser moves to the strongest model. Nothing needed from you.
 - 2026-12-23, parts 01 and 02: three words had been read with a first letter e that the image shows to be c (258.5, 260.14, 263.6). Corrected in the
   established text, in published part 01 and in the glossary; both parts re-pinned. Nothing needed from you.
+- 2026-12-23, part 03, 267.9: the print leaves out a closing quotation mark; added in the established text (pipeline README rule 5, punctuation only).
+  Nothing needed from you.

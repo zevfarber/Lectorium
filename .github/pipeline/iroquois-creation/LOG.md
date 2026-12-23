@@ -11,3 +11,7 @@
 2026-12-23 iroquois-creation-01 published (Hewitt pp. 255–260, "The Brother and Sister Kept Apart"): 51 units, 206 new glossary forms. Drafter and reviewers on the strongest model, glosser on Sonnet. Review of the units, two passes: 5 major, 28 minor, 9 style; the glossary had its own strongest-model review alongside pass 1 (193 of 206 entries changed: 10 major, 115 minor, 68 style). All 12 UNSURE readings are in the notes. House renderings copied into conventions.md; works.json intro added.
 
 2026-12-23 parts 01 (published) and 02 (established) corrected after pinning: c for e at the start of three words (258.5 ciiăʼkaˊʻheweʼ, 260.14 citiakoˊiĕⁿʻ, 263.6 ciiăʼkăˊʻheweʼ), looked at again on fresh crops beside căʼorʻhĕⁿʼˊneʼ (271.3); Hewitt's c is "sh". Story, glossary and pin of part 01 changed together; units 27 and 51 now show the "when" of ci-. Both parts re-pinned.
+
+2026-12-23 iroquois-creation-03 established (Hewitt pp. 267–272): 546 words, 5 paragraphs; two readers, 6 differences and 25 listed doubts settled on the image; 5 readings UNSURE (drafts/<id>/establish-log.md). 267.9: the closing quotation mark the print leaves out was added (README rule 5, punctuation only; part pinned with it).
+
+2026-12-23 iroquois-creation-04 established (Hewitt pp. 273–279.3): 519 words, 8 paragraphs; two readers, 12 differences and 41 listed doubts settled on the image; 19 readings UNSURE (p. 277 is very faint). Part 03 starts at 267.1 and part 04 at 273.1, neither indented; part 05 starts in the middle of line 279.3 (Eʼthoˊneʼ kaˊtĭʼ), not a new paragraph.

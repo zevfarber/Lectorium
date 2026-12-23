@@ -4298,3 +4298,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: P1437L07 وحدّه as ‘its bounds’; where the Prophet's words end (P1437L13–18); P1436L18 مترتبة as ‘resting upon’.
 - Looked up: the Qurʾān verses; al-Bukhārī 2035 and Muslim 2246; al-Nawawī on cursing time (islamqa 9571); ʿUzayr at 2:259, one view of several (Ibn Kathīr on quran.com); Solomon's carpet as later tradition (WikiShia); the riddle of al-Jawād; the beasts of Paradise. From general knowledge, not looked up: Duldul as a mule, Mattā as Amittai, the triplicities, faylasūf from Greek, the divorce term rājaʿa.
 - Nothing waits on the owner. Night 458 (from P1438L15) is next.
+
+## Night 458 (P1438L15–P1441L10, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1440L11 قال → قالت (the girl is answering); P1440L17 ململة → ململمة (the metre needs the syllable). Both clear on the 600 ppi scan.
+- **Archive, for the transcription side:** P1440L13 طَعْمَهُ. On the zoom the mark over the م is in two pieces, a head at the upper right and a tail at the lower left, the shape and height of the ḍamma beside it: almost certainly a broken ḍamma, طَعْمُهُ, as the grammar wants. The check holds verse to the archive's marks, so the text is published as archived, and the note and glossary tell the reader to read ṭaʿmuhu. If the archive is corrected, change `t`, `tr`, the note and the glossary key.
+- Kept, with a note: P1440L15 بحَيٍّ and بَمَيْتٍ; P1440L20 وَكُلُّ; P1441L02 دَسَّ (sense: dussa) and بَاردًا; P1439L07 مدعى as muddaʿī; P1438L17 علي for على; P1439L18 نطفه. The egg poem's rhymes are pointed -i and -u where the metre wants -ab.
+- Our readings: P1438L21 ثُلْثنا as a third of the whole flock (7 and 5: 8 and 4, or 6 and 6); P1440L10–12 the open and the closed as masnūn and mafrūḍ; P1440L09 why the sun's fire drinks; P1440L17 the parts of the inkwell. The guesses are marked as such. P1439L12 ‘the fruits’ among the five first things is clear on the scan and unexplained.
+- Looked up: Qurʾān 20:18, 20:20, 41:11, 81:18; al-Bukhārī 3364 (Hagar's girdle); the saying of Ibn ʿUmar on the four things; Moses as Kalīm and Ṭūbā as a tree (Ibn Kathīr on quran.com). From general knowledge, not looked up: Qurʾān 4:125, 5:89, 76:2; the drop-and-carcass saying; fals from follis; the staff's wonders in the tales of the prophets. The number 1,515 was not traced; a line saying that other traditions give other numbers was taken out as unchecked.
+- Nothing waits on the owner. Night 459 (from P1441L11) is next.

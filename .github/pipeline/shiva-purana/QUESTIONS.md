@@ -212,3 +212,7 @@
   v. 18 श्वेतनामा: as printed "one named White", who by v. 19 is Agni; a mountain named Śveta seems to be meant (v. 20 "its peak"). Translated as printed, told in the note.
   Irregular, told in the note: v. 9 विश्वामित्रेति, v. 28 तस्थाऽऽवानंद-, v. 30 सर्वास्ता कृत्तिकाः, v. 40 single avagraha for a + ā. Run together: vv. 11, 26.
   Sense uncertain: महोति- (vv. 5, 11, 15, 38), taken as mahā-ūti, "great play" (Monier-Williams has this sense from one place, Bhāgavata Purāṇa 8.5.44; "great help" is possible); v. 26 तच्छरणं, "their" or "his" refuge.
+- 2026-12-23 · shiva-purana-043 (Kumāra 4): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 22 तद्वह्नो → तद्वह्नौ. Probable or possible, all told in the notes and translated as printed unless said: the speaker before v. 21, ब्रह्मोवाच, where Dharma must be meant (vv. 17, 49); v. 21 रते तु तिष्ठतो → रतेरुत्तिष्ठतो; v. 37 कराक्रमम् (kept as a name) → पराक्रमम्; v. 56 कलाछन्नो → करच्छन्नो; v. 59 यथात्मानं → यथात्मा च (translated so). The emendations are ours, from the sense.
+  Wrongly divided or run together: vv. 8, 12, 15.
+  Irregular, told in the note: v. 30 पोष्य, v. 60 पंकजान्.
+  Sense uncertain, marked "[?]": v. 10 first line, v. 12 गुरुदारिकाः (not in Monier-Williams), v. 14 तत्तपं कर्म संततिम्, v. 30 वनं, v. 56, v. 64 मदंशा, v. 65 मद्भंगो. v. 51 the second सो is taken of the mountain, the last throw of the Gaṅgā.

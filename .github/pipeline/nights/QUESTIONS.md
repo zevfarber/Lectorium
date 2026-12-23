@@ -4123,3 +4123,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks and strokes not taken as marks: P1418L12 a small upright between وسلم and علّمه (well formed, but over no letter that would carry it); P1418L14 a thin upright beside the sukun of الْاِنْسَانَ; P1422L12 a dot over ورأسه; P1423L03 over the ر of مِرْوحة; P1424L01 over the ط of الاطراف; P1424L02 over the ر of والترقوة; P1424L15 over the ع of العروق; P1424L18 beside the dot of the second فيه; P1425L10 a thin line under الموضع; P1425L12 a small stroke under the ف of افنى. The small upright inside a final ى is not recorded, as before.
 - Words set without a visible gap are joined, as before (e.g. صلىالله, بينالعلماء, يومالقيٰمة, فيقوليارب, بالنارفيقول, الّاعوفي, جمعواالقرأٰن, هىالاصنام, مِنَّاوَبَرَكَاتٍ, ذافهم). In the night labels بعد الاربعمائة is archived spaced although the gap is small, as in earlier labels; فلماكانت is solid at P1418L20, P1420L13 and P1425L05. The signature at the foot of p. 1423 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 443 (P1412L01–P1413L12, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1413L09 فما → مما. The ف and its dot are clear on the scan. فيما, 'in what', with a letter fallen out, would also explain the print, but 'eat of what is next to you' (كل مما يليك) is the Prophet's fixed phrase (al-Bukhārī 5376–5378, Muslim 2022), and she names it beside the naming of God, as he does.
+- P1413L04 التسليم: the draft had 'delivery' and thought السلم might be meant. No change of word is needed: Lane, under أسلم, gives سلّم too as 'to pay in advance'. The English, the note and the glossary now say so. Compare al-Bukhārī 2240 (known measure, weight and term).
+- P1412L15 'twenty-two branches': recounted on review, twenty-three as printed. مجاهدة النفس and ومخالفتها taken as one make twenty-two. Kept as printed, with the note.
+- P1412L18–L19 حب الخليل, صدق المرسلين, خوف التبديل: the senses are uncertain and the note says so.
+- P1412L09 العاشر has a small dot over the ع, and P1413L04 القدر a thin stroke over the ر; both are taken as specks, as in the archive.
+- P1412L12 بقى مسألة (masculine verb) is kept and noted. P1413L08 خلق is read as passive, khuliqa; the note gives the other reading. P1413L10 ان تصغر … وتقلّ is read as 'that you make small … and make few'; 'that the mouthful be small and the glance be seldom' has the same letters.
+- Looked up on review, only to confirm citations: Qurʾān 3:104, 30:30; the traditions above; and the ten shares, in an online copy of al-Suyūṭī's collection (no. 231a, from Anas), where several shares are glossed differently and the tenth is obedience, not the pursuit of knowledge.
+- Nothing waits on the owner. Night 444 (from P1413L13) is next.

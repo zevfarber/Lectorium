@@ -4243,3 +4243,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1427L04, the 'four airs' as rooms of different warmth: our guess, marked 'perhaps'.
 - Looked up on review: maysir, anṣāb, azlām, qadīd and udm in the dictionaries at hawramani.com; the innate heat in Avicenna's Canon I (Würzburg Arabic–Latin corpus). By the drafter: Qurʾān 5:90 and 2:219; the sayings on the bath, tharīd, meat, sipping water and the days of cupping; Ibn al-Qayyim on the half month; daraja as four minutes; ithm as a name for wine. The metres were scanned by us.
 - Nothing waits on the owner. Night 453 (from P1428L17) is next.
+
+## Night 453 (P1428L17–P1430L14, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: the label, P1428L17 الثانية → الثالثة (the print repeats 452); P1429L17 عجوز اولوكانت → عجوزا ولوكانت; P1430L02 فاخبرينىاعن → فاخبرينى عن. All seen on the scan.
+- P1429L21 تَعَلَّمَتْ stands; the suggestion above (تَعَلَّمْتَ) is withdrawn. The kāmil needs taʿallamat, and the sense is 'she has learnt what you wish'.
+- P1429L15 ويهرَمْن is kept as pointed ('grow old'); the sense wants yuharrimna, 'make old'. See the note.
+- P1429L06, 'he said to her: speak' is given to the caliph, whom she has just addressed; the text names no one. P1429L16–17, where ʿAlī's words end is left open.
+- P1430L08–09, the bat's monthly courses: no source for the belief was found, and the note claims none.
+- Looked up on review: Avicenna, Canon I (Würzburg corpus), for summer and autumn as the dry seasons; the seed made from blood (Wikipedia, On Semen, on Aristotle and Galen); nikāḥ, utrujj and shujāʿ at hawramani.com; the 360 veins, the watīn and the brooding against our Nights 449–451. By the drafter: the sayings on cupping, the four things that kill, Qurʾān 28:76, hindabā. The verse was searched for once and not found. From memory: cold and dry as the qualities of black bile.
+- Nothing waits on the owner. Night 454 (from P1430L15) is next.

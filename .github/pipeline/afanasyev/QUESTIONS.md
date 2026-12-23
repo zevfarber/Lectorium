@@ -391,3 +391,10 @@
 - Four older glossary entries had a wrong stress and were corrected, not broadened: «вѣдаю», «нескоро», «слыхала», «слыхалъ». Meaning and parse are unchanged.
 - «дѣвица» has two stresses in Russian; the print marks дѣвѝцами, so the glossary has Царь-деви́ца. The voice gets no stress marks. Worth a listen, with «окиана-моря» and «назваными».
 - The title “The Tsar-Maiden”, provisional until now, is kept. The notes on Koshchey’s egg (84), name days (87) and betrothal (11) rest on general knowledge.
+
+## 2026-12-23 · gore-1 (no. 34, part 1 of 2) published
+- «имянинахъ», «имянинникъ» → именинах, именинник, «прійдутъ» → придут in the modern line and the voice; «на утро», «отъ того, что», «назавтрее», «родимой», «бѣдной» keep their form.
+- For gore-2, decided: «уподчивалъ» → употчевал. It is the old spelling of the same verb (потчевать), not another word, like «имянины». «подчивать», «подчиваетъ» in earlier tales were left letter for letter, and their glossary stress (подчи́вать) should be checked against Dal; not changed here.
+- «назавтрее»: the stress наза́втрее is given by analogy with наза́втра. «пропилъ», «пропили» have two accepted stresses; the glossary gives both. Worth a listen.
+- One older glossary entry had a wrong stress and was corrected: «все-таки» → всё́-таки. Meaning unchanged.
+- The title “Misery”, provisional until now, is kept. The notes on the merchant estate (2), name-days (12), the tavern (42) and Горе-Злочастіе (38) rest on general knowledge.

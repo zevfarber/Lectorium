@@ -14,18 +14,16 @@
 - Speaker `देवगणा उचुः` (before v. 53) is printed with a short उ. Kept as printed.
 - v. 5 `भवानीशिव पक्षयोः`: the print has a space before पक्षयोः, and a reader's pen arc joins the two. The space is kept as printed.
 - v. 61b repeats v. 58b word for word (`देवाः पलायितास्सर्वे गणाश्च सकलास्तदा`). Checked on the image: printed twice.
-- Footnote dropped: n0470, `शिवाज्ञप्ताः` glossing शिवाज्ञाता (v. 39, underlined in the text).
+- No footnote on n0470: the underline below शिवाज्ञाता (v. 39) and `शिवाज्ञप्ताः` under the text are a reader's handwriting in ink, not print (corrected 2026-12-23).
 - Word division as printed: `केषां चिन्मस्तकानि` (v. 15), `ब्रह्मन् त्वयैव` (v. 29), `सरमेशसुरेश्वराः` (v. 21, one word), `गणान् भिन्नाँस्तदा` (v. 25, half-nasal ँ printed).
 - Avagraha only where printed: युद्धाऽऽटोपं (double, v. 2), कर्ताऽसौ, अज्ञात्वाऽज्ञान-, बालोऽबाल-, प्रसाद्योऽयं, etc. It is absent in बालोस्मि, सोपि, ब्राह्मणोहम्.
 - Doublings as printed: कर्त्तव्यः (v. 8), घूर्ण्णा (v. 58), अभिवर्द्धय (v. 71), अंतर्द्धानं (v. 72), भवद्भिस्स्वामिनं, वीरस्संगृह्य, etc.
 
 ## Misprints kept as printed (for the drafter's notes)
 - v. 10 `विविंधान्यायुधान्येवं`: an anusvāra stands over the second वि (for विविधान्यायुधान्येवं).
-- v. 13 `ताभ्यामुत्क्षितौ`: the print has क्षि+तौ, with no प (for उत्क्षिप्तौ).
 - v. 22 `हितकाम्ययां`: a clear anusvāra dot over या (for हितकाम्यया).
 - v. 30 `सर्वैर्ऋषिवरैरयाम्` (= अयाम्, "I went"), as printed.
 - v. 72 `इत्युक्ता` for ityuktvā (as in the conventions); v. 1 `इत्युक्ता` (the gaṇas, so passive and fine).
-- v. 41 `महानासीत्रैलोक्ये`: one त only (for आसीत् त्रैलोक्ये).
 
 ## Unsure readings (3)
 1. v. 17 `भूमौ … केचिच्च विदिशो … चरणौ`: the archive watermark is printed over this stretch on n0469. It is legible under the watermark, but faint.
@@ -37,3 +35,9 @@
 
 ## Correction after publication (2026-12-23)
 - v. 72 `इत्युक्त्वा` (n0472), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0469–n0472; each place below then checked a second time by another reader. Corrected and re-pinned:
+- v. 13 `ताभ्यामुत्क्षिप्तौ` (n0469, 4x), not -क्षितौ: the प्त ligature. No misprint.
+- v. 41 `महानासीत्त्रैलोक्ये` (n0471, 4x), not -सीत्रै-: three bars, against two in त्रिलोकस्था on the same line. No misprint.
+- v. 52 `निश्श्वस्य` (n0471), not निश्वस्य.
+- v. 39: the text stands; the note no longer speaks of a printed footnote (see above).

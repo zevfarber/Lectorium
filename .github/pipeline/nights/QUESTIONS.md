@@ -3846,3 +3846,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Persons and dates: al-Mutawakkil (847–861) and al-Fatḥ's death in 861 were checked in an online encyclopaedia, Yūḥannā ibn Māsawayh (died 857, a Christian, physician to several caliphs) in a library's biographical list. The text says only 'Yūḥannā the physician', so the note calls the identification most likely. 561 AH was calculated: 7 November 1165 to 27 October 1166.
 - Library label: the third tale is called 'The Woman Preacher in Ḥamāh', after the running header حكاية المرأة الواعظة في حماة اسمها سيدة المشائخ. The story's title is the header of the one tale told whole in this night.
 - Nothing waits on the owner. Night 420 is next.
+
+## PDF 1400–1407 (pp. 1378–1385, transcribed 2026-12-23, unattended)
+- Likely misprints, kept as printed in the archive, for the publishing run to weigh: P1379L21 ويضرف (ويصرف); P1380L11 نتقوب (نتقوت); P1381L19 فاقلم (فاقام); P1382L02 فاخذو اكامل (فاخذوا كامل, the alif set with the next word); P1383L06 بسكنه (يسكنه); P1383L19 اكنب (اكتب); P1384L04 وشعمدان (وشمعدان); P1384L06 العِشاءُ (العِشاءَ).
+- Low: P1379L21 ويضرف (a small blob touches the top of the ص; read as a dot); P1380L22 الذى (one speck to the right below the bowl; could be الذي); P1381L19 فاقلم (the upright joins the م at the foot, where قام has a gap; it may be a worn فاقام); P1383L19 اكنب (one small dot; could be a worn ت); P1384L06 العِشاءُ (the last mark is thin and steep; damma, or a worn fatḥa).
+- Medium: P1379L03 واستمرّوا (the shadda stands between the م and the ر); P1381L17 نازلا (the dot of the ز has run into the letter, which looks like a و; the second reader had ناولا); P1382L17 and P1382L21 الي, P1385L09 فرأي (the dots have run into the bowl but stand out below it).
+- Specks and scratches not taken as marks: P1378L10 a cluster above the ر of والعشرون; P1378L12 a dot above معهم; P1380L18 over المصرى; P1382L15 a thin stroke high above السوق; P1383L22 over and under اليه; P1385L04 over آتيك.
+- Nothing waits on the owner.

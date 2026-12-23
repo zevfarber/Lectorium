@@ -3978,3 +3978,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1390L03–04: ʿAlī puts his father's friend in Damietta; Night 427 had him at Būlāq. The tale's own slip, kept, with a note.
 - صواني is pointed ṣawānī, with no case ending, since the print writes the ي also where Classical Arabic has ṣawānin.
 - Nothing waits on the owner. Night 432 is next.
+
+## Night 432 (P1392L01–P1394L03, drafted and reviewed 2026-12-23, unattended)
+- **Skipped under §0a (owner's ruling 2026-10-16):** P1393L13–P1393L14, two lines. They tell of the wedding night of Ḥasan, whom P1392L22 gives as fourteen years old. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the tale tells of the wedding night of a boy of fourteen." The draft had translated the sentence; the review left it out. Whole lines are left out, so the skip also takes the end of the sentence before (P1393L13) and the opening of the next, on the king's wife (P1393L14); the unit after the gap begins mid-sentence.
+- The boundary is a judgment, and reversible. Night 237 has a bare statement of the same kind about a couple who were ten a few lines earlier, and it was translated there. Published nights were not changed; the owner may want the two treated alike.
+- Kept: the contract, the king's plan to hold the wedding and bring Ḥasan in to his daughter (P1393L10), and the thirty days' celebrations. They describe no sexual act.
+- `emend.json`: P1392L07 باحضاو → باحضار (a closed head on the last letter); P1392L21 وبهحة → وبهجة (no dot); P1393L06 الوزراة → الوزارة. All three checked on the scan.
+- P1393L20 تبني is read tubnā, passive, 'be built': the edition often has ي for ى, and with no plural subject the active does not fit.
+- P1393L01 حسن الوجود is read as the princess's name, Ḥusn al-Wujūd. She is not named before this.
+- P1393L10 علي بنتي has two clear dots below; it is ʿalā, 'to'.
+- ابن with its alif before الوزير: Ḥasan keeps his tanwīn, Ḥasanin ibni al-wazīri, since al-wazīr is a title and not a father's name.
+- Nothing waits on the owner. Night 433 is next.

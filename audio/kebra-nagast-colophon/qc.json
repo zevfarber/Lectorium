@@ -1,0 +1,574 @@
+{
+ "story": "kebra-nagast-colophon",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 62,
+ "generated": "2026-12-23T13:07:58Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1411,
+   "heard": "Et après tout, je suis en train de faire une petite vidéo pour les arabes, mais je ne sais pas si c'est un grand",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ወተብህለ ፡ በክታበ ፡ ዐረቢ ፡ አውፃእናሃ ፡ እመጽሐፈ ፡ ቅብጥ ፡ ለዐረቢ ፡ እመንበረ ፡ ማርቆስ ፡ ወንጌላዊ ፡ መምህር ፡ አበ ፡ ኵልነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1308,
+   "heard": "s'envoie-t-il que ils devront s'attendre et qu'ils quittent les affaires qui se parlent d'Ethiopie.  Il peut y avoir des cas d' tätä de l' крепité et d'étude sur les bêtes.  Sous-Titres par Sous-Titrage",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአውፃእናሃ ፡ በአርባዕቱ ምእት ፡ ወተስዐቱ ፡ ዓመተ ፡ ምሕረት ፡ ውስተ ፡ ሀገረ ፡ ኢትዮጵያ ፡ በመዋዕለ ፡ ገብረ ፡ መስቀል ፡ ንጉሥ ፡ ወሰጓሁ ፡ ላሊበላ ፡ በመዋዕለ ፡ አባ ፡ ጊዮርጊስ ፡ ጳጳስ ፡ ኄር ። ወአስተተ ፡ እግዚኣብሔር ፡ አውፅኦታ ፡ ወተርጕሞታ ፡ ኀበ ፡ ነገረ ፡ ሐባሲ ። ወሶበ ፡ ኀለይኩ ፡ ዘንተ ፡ ለምንት ፡ ኢተርጐምዋ ፡ አበልዕዝ ፡ ወአበልፈረግ ፡ እለ ፡ አውፅእዋ ፡ እቤ ፡ ዘንተ ፡ እስመ ፡ ወፅአት ፡ በመዋዕለ ፡ ዛጓ ፡ ወኢተርጐምዋ ፡ እስመ ፡ ትብል ፡ ዛቲ ፡ መጽሐፍ ፡ እለሰ ፡ ይነግሡ ፡ እለ ፡ ኢኮኑ ፡ እስራኤል ፡ ተዐድዎ ፡ ሕግ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "Et on va faire de l'argent pour l'Israël.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይከውን ፡ በመንግሥተ ፡ እስራኤል ፡ እምአውፅእዋ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1994,
+   "heard": "Wattra kabbat ben Azrid",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወተረክበት ፡ በናዝሬት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et je vous remercie pour vous dire que vous avez appris à la fin de cette vidéo.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወጸልዩ ፡ ላዕሌየ ፡ ለገብርክሙ ፡ ይስሐቅ ፡ ነዳይ ፡ ወኢትሒሱኒ ፡ በእንተ ፡ ኢያርትዖ ፡ ነገረ ፡ ልሳን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Le soleil est un peu plus grand que l'éthiopie, mais il est très grand que l'éthiopie.  Le soleil est un peu plus grand que l'éthiopie.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ ብዙኀ ፡ ጻመውኩ ፡ በእንተ ፡ ክብራ ፡ ለሀገረ ፡ ኢትዮጵያ ፡ በእንተ ፡ ጸአታ ፡ ለጽዮን ፡ ሰማያዊት ፡ ወበእንተ ፡ ክብረ ፡ ንጉሠ ፡ ኢትዮጵያ ። እስመ ፡ አነሂ ፡ ተስእልክዎ ፡ ለመኰንን ፡ ርቱዕ ፡ ፍቁረ ፡ እግዚኣብሔር ፡ ያዕቢከ ፡ እግዚእ ፡ ወአፍቀረ ፡ ወይቤለኒ ፡ ግበር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1363,
+   "heard": "Le pays a un excellent dame qui est très bon et du Lots, le pays n'est pas le seulien qui l'étend de sa vie.  Il faut que l'on soit un peu plus élevé que l'autre.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወገበርኩ ፡ እንዘ ፡ እግዚኣብሔር ፡ ይረድአኒ ፡ ወኢፈደየኒ ፡ በከመ ፡ አበሳየ ። ለገብርክሙ ፡ ይስሐቅ ፡ ጸልዩ ፡ ወለእለ ፡ ፃመዉ ፡ ምስሌየ ፡ በፀአተ ፡ ዛቲ ፡ መጽሐፍ ፡ እስመ ፡ ተመንደብነ ፡ ፈድፋደ ፡ አነ ፡ ወይምሀረነ ፡ አብ ፡ ወሕዝበ ፡ ክርስቶስ ፡ ወእንድርያስ ፡ ወፊልጶስ ፡ ወመሓሪ ፡ አብ ። ይምሐሮሙ ፡ እግዚኣብሔር ፡ በመንግሥተ ፡ ሰማያት ፡ ምስለ ፡ ኵሎሙ ፡ ቅዱሳን ፡ ወሰማዕት ፡ ይጽሐፍ ፡ ስሞሙ ፡ ውስተ ፡ መጽሐፈ ፡ ሕይወት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፡ ወአሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "et on est venu de l'entraînement de la ville de Nagast.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ተወልደ ፡ መድኀኒነ ፡ እሉ ፡ ነገሥት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Bazin.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ባዜን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.184,
+   "heard": "C'est un fausse-good.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ጽንፈ ፡ አስግድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1867,
+   "heard": "Bahra Asgut",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ባሕረ ፡ አስግድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.228,
+   "heard": "girmah se ferre",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ግርማ ፡ ሰፍር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2976,
+   "heard": "Sara'adda",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ሰርዓዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.228,
+   "heard": "Qu'au Loulasséon!",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ኵሉ ፡ ለጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.288,
+   "heard": "Saragwai",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ሰርጓይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2928,
+   "heard": "Zara'ay",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ዘርአይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2832,
+   "heard": "Begammai !",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "በጋማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.207,
+   "heard": "Zan Asgut.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ዛን ፡ አስግድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2091,
+   "heard": "Sayon Hygg.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ጽዮን ፡ ሕግ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2126,
+   "heard": "Mal Bagalle",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ማአልባጋድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.186,
+   "heard": "Safarad",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ሳፍ ፡ አርዓድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2832,
+   "heard": "Agh, g'dang !",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "አግዳር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Abonnez-vous à Cebaha au Fécurant",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አብርሃ ፡ ወአጽብሐ ፡ አኀው ፡ ፍቁራን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2832,
+   "heard": "À s'faire !",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "አስፍሐ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1543,
+   "heard": "Arfe du Hamsi au",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "አርፍድ ፡ ወአምሲ ፡ አኀው ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.312,
+   "heard": "Arada.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "አርዓዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.244,
+   "heard": "Salat d'Oba",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ሰልዓዶባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.252,
+   "heard": "à la mi-da",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "አልዓሚዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.378,
+   "heard": "Tazena",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ታዜና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.318,
+   "heard": "Calais",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ካሌብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.216,
+   "heard": "Gabra Masqal",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ገብረ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.216,
+   "heard": "Qu'est-ce que c'est que ça ?",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ቈስጠንጢኖስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2688,
+   "heard": "Bez agar !",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "በዘጋር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2736,
+   "heard": "Asfa",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "አስፋሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2784,
+   "heard": "Armure.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "አርማሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.189,
+   "heard": "Gan Asfel",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ዠን ፡ አስፍሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2331,
+   "heard": "Jean Sugg good.",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ዣን ፡ ሰገድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2297,
+   "heard": "Fré-san-nai",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "ፍሬ ፡ ሠናይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.232,
+   "heard": "Adre az",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "አድርዓዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2832,
+   "heard": "Aïe Zul !",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "አይዙር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2976,
+   "heard": "Ma die.",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "ማዕዳይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2091,
+   "heard": "Calaudios !",
+   "fail": true,
+   "i": 41,
+   "rerolls": 0,
+   "said": "ከላውድዮስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.195,
+   "heard": "Gurma Asfa",
+   "fail": true,
+   "i": 42,
+   "rerolls": 0,
+   "said": "ግርማ ፡ አስፋ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.318,
+   "heard": "Zimnaz",
+   "fail": true,
+   "i": 43,
+   "rerolls": 0,
+   "said": "ዝመዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2027,
+   "heard": "Degunna Mikael",
+   "fail": true,
+   "i": 44,
+   "rerolls": 0,
+   "said": "ድግና ፡ ሚካኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.288,
+   "heard": "Ba-da-giz.",
+   "fail": true,
+   "i": 45,
+   "rerolls": 0,
+   "said": "በደግዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2832,
+   "heard": "Arma !",
+   "fail": true,
+   "i": 46,
+   "rerolls": 0,
+   "said": "አርማኅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.195,
+   "heard": "Hizbah Anani",
+   "fail": true,
+   "i": 47,
+   "rerolls": 0,
+   "said": "ሕዝበ ፡ አናኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.28,
+   "heard": "du Guiné-Nazan.",
+   "fail": true,
+   "i": 48,
+   "rerolls": 0,
+   "said": "ድግናዛን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2347,
+   "heard": "An-b-s-s-h-a-w-e-d-d-m",
+   "fail": true,
+   "i": 49,
+   "rerolls": 0,
+   "said": "አንበሳ ፡ ወድም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1954,
+   "heard": "Dill'n'aude.",
+   "fail": true,
+   "i": 50,
+   "rerolls": 0,
+   "said": "ድል ፡ ነአድ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1214,
+   "heard": "et que l'on puisse réunir ce qu'il y a de la vie de l'Israël.",
+   "fail": true,
+   "i": 51,
+   "rerolls": 0,
+   "said": "ወእምድኅሬሁ ፡ ተሀይደ ፡ መንግሥት ፡ ለሕዝብ ፡ እለ ፡ ኢኮኑ ፡ እምነገደ ፡ ዳዊት ፡ ወሕዝበ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1468,
+   "heard": "Mais il n'y a pas de problème, il n'y a pas de problème",
+   "fail": true,
+   "i": 52,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ እግዚኣብሔር ፡ አነ ፡ አቀንኦሙ ፡ በዘኢኮነ ፡ ሕዝብ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Où est-ce que tu es là ?",
+   "fail": true,
+   "i": 53,
+   "rerolls": 0,
+   "said": "ወእምድኅሬሁ ፡ አግብአ ፡ ሎሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.208,
+   "heard": "Yekunu Amlagd",
+   "fail": true,
+   "i": 54,
+   "rerolls": 0,
+   "said": "ይኵኖ ፡ አምላክ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.228,
+   "heard": "Yagba Seon",
+   "fail": true,
+   "i": 55,
+   "rerolls": 0,
+   "said": "ያግባ ፡ ጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.213,
+   "heard": "Bahre Sugged",
+   "fail": true,
+   "i": 56,
+   "rerolls": 0,
+   "said": "ባሕር ፡ ሰገድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1733,
+   "heard": "Hizbah arad",
+   "fail": true,
+   "i": 57,
+   "rerolls": 0,
+   "said": "ሕዝበ ፡ አርዓድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.21,
+   "heard": "Qu'est-ce que tu me souviens de moi ?",
+   "fail": true,
+   "i": 58,
+   "rerolls": 0,
+   "said": "ቅድመ ፡ ሰገድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2331,
+   "heard": "Jean Sugg good.",
+   "fail": true,
+   "i": 59,
+   "rerolls": 0,
+   "said": "ዣን ፡ ሰገድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1787,
+   "heard": "Wudde maraad",
+   "fail": true,
+   "i": 60,
+   "rerolls": 0,
+   "said": "ውድም ፡ አርዓድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.219,
+   "heard": "Amde Seon !",
+   "fail": true,
+   "i": 61,
+   "rerolls": 0,
+   "said": "ዓምደ ፡ ጽዮን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

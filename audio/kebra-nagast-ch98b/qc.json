@@ -1,0 +1,241 @@
+{
+ "story": "kebra-nagast-ch98b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 26,
+ "generated": "2026-12-23T12:57:17Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.143,
+   "heard": "Et si je te l'ai dit, tu n'as pas été un bonhomme et tu parles de ta faute.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ወበትረ ፡ ሙሴኒ ፡ እንተ ፡ ባቲ ፡ በዘገብረ ፡ ተኣምረ ፡ ትተረጐም ፡ ዕፀ ፡ መስቀል ፡ በዘአድኀኖ ፡ ለአዳም ፡ ወለደቂቁ ፡ እምሥቃየ ፡ አጋንንት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1492,
+   "heard": "Le riz de la situation a fait un désir que le riz de la Musée ase à l'arme.  Le riz de la Musée a été réparé par le riz de la Musée,  mais le riz de la Musée n'a pas été réparé par le riz de la Musée.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ሙሴ ፡ ዘበጠ ፡ ባቲ ፡ ማየ ፡ ተከዜ ፡ ወረሰያ ፡ ደመ ፡ ወቀተለ ፡ ዓሣቲሆሙ ፡ ከማሁ ፡ ክርስቶስኒ ፡ በመስቀሉ ፡ ቀተሎ ፡ ለሞት ፡ ወአውፅኦሙ ፡ እምውስተ ፡ ሲኦል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1265,
+   "heard": "Il a été intéressant de regarder le sable, en tout cas, pour qu'il n'y ait que de la paix, pour qu'il n'y ait qu'une seule fois de la paix, et pour que le Christ n'aie pas de répétition du Christ.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ በትረ ፡ ሙሴ ፡ ኮነ ፡ ሚጦተ ፡ ወወልጦተ ፡ በቃለ ፡ እግዚኣብሔር ፡ እንዘ ፡ ይብስት ፡ ኮነት ፡ ዘነፍስ ፡ ወካዕበ ፡ እንዘ ፡ ነፍስ ፡ ኮነት ፡ ይብስተ ፡ ወከማሁ ፡ ክርስቶስኒ ፡ በዕፀ ፡ መስቀሉ ፡ ረሰየ ፡ ሕይወተ ፡ ለሕዝበ ፡ ክርስቲያን ፡ ለእለ ፡ አምኑ ፡ ቦቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.146,
+   "heard": "Rassait-il-à-Batlim Merta-Maskal-Kamei-Sad-Dadouman-Fasa-Agan-In-Tas-S-S-M-E-T-A-Kone-Agan-In-T-Wa-Kristian?",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ረሰየ ፡ በትእምርተ ፡ መስቀል ፡ ከመ ፡ ይሰደዱ ፡ መንፈሰ ፡ አጋንንት ፡ እስመ ፡ ተውላጠ ፡ ኮኑ ፡ አጋንንት ፡ ወክርስቲያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Le gouvernement a annoncé que le gouvernement a été un peu plus fort pour les besoins de l'Etat.  Mais il a été très fort pour les besoins de l'Etat.  Et il a été très fort pour les besoins de l'Etat.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እሙንቱ ፡ እንዘ ፡ መንፈሳዊያን ፡ ኮኑ ፡ ኅሱራነ ፡ በተዐድዎ ፡ ትእዛዘ ፡ እግዚኦሙ ፡ ኮኑ ፡ ስዱዳነ ፡ በኀይለ ፡ መስቀሉ ፡ ወንሕነኒ ፡ ኮነ ፡ መንፈሳዊያነ ፡ በነሢአ ፡ ሥጋሁ ፡ ወደሙ ፡ ህየንቴሆሙ ፡ ለእለ ፡ ተሰዱ ፡ መንፈሳዊያን ፡ ወኮነ ፡ ንሕነ ፡ ሰባሕያነ ፡ እለ ፡ አመነ ፡ በመስቀሉ ፡ ወበትንሣኤሁ ፡ ቅድስት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1267,
+   "heard": "Mais vous ne pouvez pas dire que vous avez participé à ce coup et que j'ai vu que vous avez participé.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ሙሴ ፡ ዘበጠ ፡ አድባረ ፡ ወአምጽአ ፡ መቅሠፍተ ፡ በትእዛዘ ፡ እግዚኣብሔር ፡ ሰፊሖ ፡ እዴሁ ፡ ምስለ ፡ በትሩ ፡ ከማሁ ፡ ክርስቶስኒ ፡ አውፅኦሙ ፡ ለአጋንንት ፡ እምላዕለ ፡ ሰብእ ፡ በኀይለ ፡ መስቀሉ ፡ ሰፊሖ ፡ እዴሁ ፡ ዲበ ፡ ዕፀ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "Ce qui est important pour nous, c'est que nous sommes tous en train de faire le travail pour la christoise.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ሶበ ፡ ይቤሎ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ዝብጥ ፡ በበትርከ ፡ ዘንተ ፡ ብሂል ፡ ዕትብ ፡ በማዕተበ ፡ መስቀሉ ፡ ለክርስቶስ ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1286,
+   "heard": "Et on a bien entendu que la moustique a été faite.  On a vu que c'est une faute.  Mais on a vu que c'était une faute.  Et on a vu que Christos a été venu  de l'aider et de l'aider.  Et on a vu que c'était une faute.  Et on a vu que c'était une faute.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይቤሎ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ስፋሕ ፡ እዴከ ፡ ዝኒ ፡ ብሂል ፡ ከመ ፡ በስፍሐተ ፡ እዴሁ ፡ አድኀነነ ፡ ክርስቶስ ፡ እምተቀንዮ ፡ ለጸላኢ ፡ ወወሀበነ ፡ ሕይወተ ፡ እንቲአሁ ፡ በስፍሐተ ፡ እዴሁ ፡ በዲበ ፡ ዕፀ ፡ መስቀል ፡ ብሂል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1265,
+   "heard": "Le plus important pour nous, c'est que nous ayons besoin de la faute de tout l'Israël.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወአመኒ ፡ ይጸብኡ ፡ ዐማልቅ ፡ ምስለ ፡ እስራኤል ፡ ዐርገ ፡ ሙሴ ፡ ውስተ ፡ ደብር ፡ ወአሮን ፡ ምስሌሁ ፡ ዐርጉ ፡ ከመ ፡ ይጸልዩ ፡ እስመ ፡ ተኀየሉ ፡ ዐማሌቅ ፡ ወአዘዞ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ወይቤሎ ፡ ስፋሕ ፡ እዴከ ፡ እስከ ፡ ይረክቡ ፡ ኀይለ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Le plus grand est au-dessus du monde.  On a des choses à faire.  On a des choses à faire.  On a des choses à faire.  On a des choses à faire.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ በውስተ ፡ ኦሪት ፡ ኮና ፡ ርቡባተ ፡ እዴሁ ፡ ለሙሴ ፡ እስከ ፡ ዕርበተ ፡ ፀሐይ ፡ አላ ፡ ባሕቱ ፡ ክቡዳት ፡ እደዊሁ ፡ ለሙሴ ፡ ወሶበ ፡ የዐፅቦ ፡ አውረደ ፡ እዴሁ ፡ እምዘ ፡ ሰፍሐ ፡ ይትዌጽዑ ፡ እስራኤል ፡ ወይመውእዎሙ ፡ ፀሮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1279,
+   "heard": "Et le plus important, c'est que vous puissiez s'occuper de l'Etat.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ያሌዕል ፡ እዴሁ ፡ ወይሰፍሕ ፡ በርቱዕ ፡ ይትመውኡ ፡ ዐማሌቅ ፡ ወይሰድድዎሙ ፡ እስራኤል ፡ ወይመውእዎሙ ፡ ለፀሮሙ ፡ ዓማሌቅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Je vous remercie pour la fin de cette vidéo et je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ሶበ ፡ ርእዩ ፡ አሮን ፡ ወሆር ፡ ነደቁ ፡ እብነ ፡ በየማኑ ፡ ወበፀጋሙ ፡ ለሙሴ ፡ ወአፅግዑ ፡ እደወ ፡ ሙሴ ፡ ላዕለ ፡ አእባን ፡ ዘነደቁ ፡ አሮን ፡ እንተ ፡ የማኑ ፡ ወሆር ፡ እንተ ፡ ፀጋሙ ፡ ወአኀዝዎ ፡ ዲበ ፡ መታክፍቲሆሙ ፡ ከመ ፡ ኢያግብእ ፡ እዴሁ ፡ እምዘሰፍሖ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1731,
+   "heard": "Wazan ta faker lakumu",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ እፌክር ፡ ለክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "7 Amalek, c'est comme l'Israël, 7 Amalek, c'est comme l'Iran,  et c'est comme le coeur de Christ,  et c'est comme le coeur de Christ.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ፀብአ ፡ ዐማሌቅሰ ፡ ምስለ ፡ እስራኤል ፡ ፀብአ ፡ መሀይምናን ፡ ምስለ ፡ አጋንንት ፡ ውእቱ ፡ ወዘእንበለ ፡ ይሰቀል ፡ ክርስቶስ ፡ ሞእዎሙ ፡ ለቀደምት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "affecte la плоpe d'Ottawa.  SNC,",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ሰፍሐ ፡ እዴሁ ፡ ዲበ ፡ ዕፀ ፡ መስቀል ፡ በእንተ ፡ ኀጢአተ ፡ አዳም ፡ ወደቂቁ ፡ ወሶበ ፡ ሰፍሐ ፡ እዴሁ ፡ ወተቀነወ ፡ እራኁ ፡ ሞእዎሙ ፡ እለ ፡ ይትዐተቡ ፡ በመስቀሉ ፡ ለክርስቶስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Le sac à deho la mousse et interague-me.  Ce club-là est la Christos-Oiseanna de Croix-Aban Aron.  Mais aussi interague-me.  On se retrouve bientôt.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ስፍሐ ፡ እዴሁ ፡ ለሙሴ ፡ ይተረጐም ፡ ስቅለቱ ፡ ለክርስቶስ ፡ ወዘነደቁ ፡ አእባን ፡ አሮን ፡ ወሆር ፡ ይተረጐም ፡ ዕፀ ፡ መስቀል ፡ ወቅንዋት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1476,
+   "heard": "Mais il faut qu'on fasse des paroles et des paroles pour qu'on fasse des paroles et des paroles.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወአሮን ፡ ይተረጐም ፡ በፈያታዊ ፡ ዘየማን ፡ ወሆር ፡ በፈያታዊ ፡ ዘፀጋም ፡ ወዐማሌቅ ፡ ይተረጐም ፡ በአጋንንት ፡ ወንጉሦሙ ፡ ለዐማሌቅ ፡ ይተረጐም ፡ በሰይጣን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "et la mort de la mort de Christ s'est mariée la maison pour les Saints de la Guérilla  et l'affaire de l'Esprit de l'Asraïle et de l'Armée,  du plus vaste musée de la nuit est la mort de la mort  et de l'arnaissance quand la mort s'est mariée.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወአሜሃ ፡ ዘተመውኡ ፡ ውእቶሙ ፡ በትንሣኤሁ ፡ ለክርስቶስ ፡ ወበመስቀሉ ፡ ሞእናሆሙ ፡ ለአጋንንት ፡ ወለሰይጣን ። ወካዕበ ፡ አመ ፡ ይወፅኡ ፡ እስራኤል ፡ እምግብጽ ፡ ወፅኡ ፡ ውስተ ፡ ማይ ፡ መሪር ፡ ወኀጥኡ ፡ ዘይሰትዩ ፡ እምረተ ፡ ማዩ ፡ ወቀዳሚ ፡ ነጐርጓር ፡ አንጐርጐሩ ፡ በእንተ ፡ ምረተ ፡ ማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et vous êtes en train de faire le mot, vous êtes en train de faire le mot, vous êtes en train de faire le mot.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ንሣእ ፡ በትረከ ፡ ወደይ ፡ ውስቴቱ ፡ ወዕተቦ ፡ ይምነ ፡ ወፅግመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "Mais il n'y a pas de soupe, il est très fort, il est très fort.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወርኢ ፡ በዝንቱ ፡ ሶበ ፡ ይቤሎ ፡ እግዚኣብሔር ፡ ይኩን ፡ ጥዑመ ፡ እመ ፡ ኢኮነኑ ፡ ጥዑመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "Le Grand Mass, le Sénéreur de la Sainte-Mexique,  c'est le Médicin des Îles des Femmes de la Sainte-Mexique.  Alors que nous sommes à la fin de sa fête,  nous sommes sur à la fin de la Sainte-Mexique.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ያርኢ ፡ ከመ ፡ በትእምርተ ፡ መስቀል ፡ ይሤኒ ፡ ኵሉ ፡ ወማይ ፡ መሪር ፡ ይከውን ፡ ጥዑመ ፡ ወኵሉ ፡ ዘማሰነ ፡ በኀይለ ፡ መስቀሉ ፡ ለኢየሱስ ፡ ክርስቶስ ፡ ይከውን ፡ ሠናየ ፡ ወአዳመ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1472,
+   "heard": "Et après, je vais te dire que le grand grand grand de la Nébiat est en train de s'enfinir.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወባዕድኒ ፡ በዘ ፡ እነግረከ ፡ እምካልኣን ፡ ነቢያት ፡ በእንተ ፡ ስቅለቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1401,
+   "heard": "Je ne sais pas si c'est possible, mais je suis très content que ce soit possible.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ይቤ ፡ ዳዊት ፡ ቀነዉኒ ፡ እደውየ ፡ ወእገርየ ፡ ዝኒ ፡ ገሃደ ፡ አርአየ ፡ በእንተ ፡ ቅንዋተ ፡ እደዊሁ ፡ ወእገሪሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "Le combat de l'église est en train de se guider en dessous de la détente qui est en train de s'assurer que le combat soit très fort.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ አስተዩኒ ፡ ብሒአ ፡ ለጽምእየ ፡ ዘኒ ፡ ገሃደ ፡ አርአየ ፡ ከመ ፡ ሰረበ ፡ ብሒአ ፡ በእንተ ፡ ስሕተቱ ፡ ለአዳም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1285,
+   "heard": "Manfaçahi watzannaf halalihu la addam sarrababiya wa ridint asar rata' lam dirta kanna watzab al intya wa addam tatitota wa al dayata gabber nasio",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "መንፈሰ ፡ ሕይወት ፡ ዘነፍሐ ፡ ላዕሌሁ ፡ ለአዳም ፡ ሰረበ ፡ ብሒአ ፡ ወእድ ፡ እንተ ፡ ሣረረታ ፡ ለምድር ፡ ተቀነወት ፡ ዘበእንቲአሁ ፡ ለአዳም ፡ ተትሒቶ ፡ ተወልደ ፡ አያያተ ፡ ገብር ፡ ነሢኦ ፨"
+  }
+ ],
+ "residuePct": 96.15
+}

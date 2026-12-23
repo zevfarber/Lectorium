@@ -1,0 +1,79 @@
+{
+ "story": "kebra-nagast-ch99",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 7,
+ "generated": "2026-12-23T13:04:58Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.167,
+   "heard": "T'as à oua t'as à tout bien te calier tout à coup de bouddha.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወተስዐቱ ፡ በእንተ ፡ ክልኤቱ ፡ አግብርት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1529,
+   "heard": "Le soleil de la bouche, comme l'eau de la bouche, est le plus grand du monde.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "እስመ ፡ ብእሲ ፡ ንጉሥ ፡ ከመ ፡ ዘቦቱ ፡ ክልኤቱ አግብርተ ፡ አሐዱ ዕቡይ ፡ ወጽኑዕ ፡ ወአሐዱ ትሑት ፡ ወድኩም ፡ ወተኀየሎ ፡ ውእቱ ፡ ዕቡይ ፡ ለውእቱ ፡ ትሑት ፡ ወዘበጦ ፡ ወቀተሎ ፡ ወሰለቦ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1364,
+   "heard": "et le monstre  le chien en CSS  le chien du Khaba  c'est le monstre  leществ'  et le patron  qui se borne  et qui se renforce  et qui se dévualit  et qui reçoit  les emplois  et qui pegaront  les bakederins  qui sont dans lespe charges  qui sont dans lesleaderaux  et qui se lârent  et qui se portent  et encomentre  et qui s'entendent  et qui parlent  et qui parlent  et qui parlent  et qui parlent  et qui parlent  et qui parlent",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወርእዮሙ ፡ ንጉሥ ፡ እምልዑል ፡ መንበሩ ፡ ወካዕበ ፡ ውእቱ ፡ ንጉሥ ፡ ወሪዶ ፡ አኀዞ ፡ ለውእቱ ፡ ዕቡይ ፡ ወዘበጦ ፡ ወቀጥቀጦ ፡ ወአሰሮ ፡ ወወደዮ ፡ ውስተ ፡ ቤተ ፡ ጽልመት ፡ ወለውእቱሰ ፡ ትሑት ፡ ወድኩም ፡ ገብሩ ፡ አንሥኦ ፡ ወሐቀፎ ፡ ወነገፎ ፡ ጸበሎ ፡ ወኀፀቦ ፡ ወሶጠ ፡ ቅብአ ፡ ወወይነ ፡ ለቍስሉ ፡ ወጸዐኖ ፡ ዲበ ፡ አድጉ ፡ ወአብጽሖ ፡ ውስተ ፡ ሀገሩ ፡ ወአዕረጎ ፡ ዲበ ፡ መንበሩ ፡ ወአንበሮ ፡ በየማኑ ። ንጉሥሰ ፡ ክርስቶስ ፡ ውእቱ ፡ በአማን ፡ ወአግብርትኒ ፡ ዘእቤ ፡ ሰይጣን ፡ ዕቡይ ፡ ወአዳም ፡ ትሑት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Le premier ministre de la République a été dédié et a été réveillé à l'âge de la salle de la salle de la Sous-Tradie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወርእዮ ፡ ዘከመ ፡ ተኀየሎ ፡ ወአውደቆ ፡ ወረደ ፡ እምልዑል ፡ መንበሩ ፡ ወአንሥኦ ፡ ለአዳም ፡ ገብሩ ፡ ወአሰሮ ፡ ለሰይጣንሰ ፡ ውስተ ፡ ረዓደ ፡ ሲኦል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "et les Petits Molasses, les Ames et les Ames, les Ames et les Ames, les Ames et les Ames, les Ames et les Ames, les Ames et les Ames et les Ames, ça a été un grand désir.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወለሥጋ ፡ አዳም ፡ አንበሮ ፡ ዲበ ፡ መንበረ ፡ መለኮት ፡ አዕበዮ ፡ ወአልዐሎ ፡ ወአክበሮ ፡ ወተሰብሐ ፡ እምነ ፡ ኵሎሙ ፡ እለ ፡ ፈጠረ ፡ መላእክት ፡ ወሊቃነ ፡ መላእክት ፡ እልፍ ፡ አእላፋት ፡ ወትእልፊተ ፡ አእላፋት ፡ መንፈሳዊያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1336,
+   "heard": "L'librisme est étrangère et minimiste du sens실.  Ce Qui a Heutéotred persone est le clé dans l'Université.  Je me facing tout tournakage avec ma charte.  Dans la concrete, des valve stickers et l'humidité.  Je peas de la قلت Youssef oriental.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ አውደቆ ፡ ለዕቡይ ፡ ወአንሥኦ ፡ ለትሑት ፡ አኅሰሮ ፡ ለዕቡይ ፡ ወአክበሮ ፡ ለትሑት ፡ አስቆረሮ ፡ ለዕቡይ ፡ ወአፍቀሮ ፡ ለትሑት ፡ ተሀየዮ ፡ ለዝኁር ፡ ወመሐሮ ፡ ለነዳይ ፡ እምልዕልና ፡ አውደቆ ፡ ለዕቡይ ፡ ወእመሬት ፡ አንሥኦ ፡ ለምስኪን ፡ እምክብሩ ፡ ነሠቶ ፡ ለኀያል ፡ ወእሙስና ፡ አንሥኦ ፡ ለነዳይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1463,
+   "heard": "Le nom de la vieille et le grand,  la vieille et le grand,  la vieille et le grand,",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኀቤሁ ፡ ክብር ፡ ወኀሳር ፡ ለዘ ፡ ፈቀደ ፡ ያከብር ፡ ወለዘፈቀደ ፡ ያኀስር ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

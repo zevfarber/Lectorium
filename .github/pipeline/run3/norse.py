@@ -164,7 +164,7 @@ Read ../run3/norse-conventions.md ("From the print to the text") and conventions
             if c not in nums:
                 errs.append(f'chapter {c} should begin in this part, but there is no "# {c}" line')
         if work == 'poetic-edda':
-            old = re.findall(r'\b[Uu][aeiouyáéíóúýæœøǫ]\w*|\w*[aeiouyáéíóúýæœøǫ]þ\b|\w*ǽ\w*', body)
+            old = re.findall(r'\w*[Uu][aeiouyáéíóúýæœøǫ]\w*|\w*[aeiouyáéíóúýæœøǫrlng]þ[rs]?\b|\w*ǽ\w*', body)
             if old:
                 errs.append(f'the print\'s u for v, final þ for ð or ǽ left in (conventions.md): {sorted(set(old))[:12]}')
         got = letters(' '.join(b['t'] for b in bl))

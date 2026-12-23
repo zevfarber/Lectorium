@@ -134,3 +134,7 @@
 - «бычка» (p. 117): the stroke joined to the top of the к looks like a printed acute set one letter early (for «бычка́»). It is left out of the text; the stress is the ordinary one, so nothing depends on it.
 - «Устрѣ̀лили» and «ловя̀тъ»: clear graves over ѣ and я. The commas that look like stops («помахиваетъ,», «поитъ,», «примолотъ,») are narrower than the full stops of the same page and reach below the line; read as commas. The poem ends with four points, as printed.
 - titleEn "A Yarn of Old, Old Times": стародавнюю doubles the ‘old’ of старину. старина́ is also the singers' own word for an old epic song (bylina), which the note can say.
+
+## 2026-12-23 · bayka-pro-starinu published
+- Decided meanwhile, marked in the notes: «чуда» as a folk plural; «поправливаетъ» as the bear steering; «татарина мертваго» as one already dead; the mother as the shaft horse; «на сараѣ» as the hayloft; «рогозяный» as ‘of matting’ (рогожа with з, as elsewhere in Part IV).
+- Not checked in a source: the stress of the nominative запряг; the epic song in Kirsha Danilov (p. 317) to which Afanasyev refers. The note only reports his reference.

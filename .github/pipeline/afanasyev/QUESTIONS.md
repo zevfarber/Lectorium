@@ -75,3 +75,7 @@
 ## 2026-12-22 · second reading of baran-kozel-volki-i-medved
 - Second reading agrees with the first everywhere; no emends. p. 82 «накосить»: a slanting stroke high above the gap between и and т is taken as a stray mark (a displaced accent on и cannot be wholly excluded). «въ кулю» beside «въ кулѣ», «цѣлой» beside «цѣлый» are as printed.
 - baran-kozel-volki-i-medved, decided meanwhile: «Здравствуй, Козьма Микитичъ!» (no quotes or dash in the print) is given to the wolves; the goat’s name is Kozma Mikitich. The bear is «Mikhailo» here and in kot-i-lisa, but «Mikhaylo» in zimovye-zverey: one spelling should be chosen (published tale left alone).
+
+## 2026-12-23 · second reading of kuritsa-i-petukh
+- Second reading agrees with the first but for one mark. p. 86 «скуютъ ко-|су»: a thin even stroke touches the first о. Compared at 1200 dpi with the printed acutes (wedges) and with the stray stroke above «нитки» on the same page: a stray stroke, read «косу» without an accent.
+- One emend, certain at 1200 dpi: p. 85 «далъ нитки» → «дамъ». Kept as printed: «дай листу» (the only лист- form with no accent), «спышѝтъ ни сдышѝтъ» (p. 86 l. 1) and «поди, курочка къ кузнецамъ» without their commas, the first two pleas without quotation marks, and Ла́яна / Ла̀яна side by side.

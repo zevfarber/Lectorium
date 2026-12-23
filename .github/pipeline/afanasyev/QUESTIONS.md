@@ -212,3 +212,10 @@
 - «разнощики» (p. 260), usually ‘pedlars’, is read as servants who carry things about the house; the note says "it seems".
 - «кибитка» (p. 258) is translated ‘covered sledge’: that it is on runners is our inference from the winter of part 1, and the note says so.
 - The king sets out with his ministers (p. 261) and arrives «съ принцами»; kept, with a note.
+
+## 2026-12-23 · sivka-burka (no. 18), established in two parts
+- Split decided meanwhile: sivka-burka-1 (to «живо свадьбу справили.», p. 78), sivka-burka-2 (from «У того царя было два зятя» to the end). It is the only paragraph break in the print.
+- The two readings have the same text. Decided on enlargements: «ночь» (p. 74), «сдѣлано;» (p. 80) and «поросятами,» (p. 79) carry blots or ticks, not accents; «зоветъ сивку-бурку:» (p. 78) is a colon of which only the upper dot has printed.
+- Quotation marks are unbalanced in two places (pp. 75 and 76) and are kept as printed; златогривая and золотогривая, «прижогъ-припалилъ» and «прижогъ, припалилъ» stand side by side in the print and are kept.
+- The footnote on «достаньте мнѣ ее.» (p. 79) is recorded on «достаньте», because «ее» also stands in an earlier sentence of the part.
+- English titles are provisional.

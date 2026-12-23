@@ -4281,3 +4281,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words set without a visible gap are joined, as before (e.g. وَرَاهَافِي, زادالصباح, قالتنعم, ماكنا, واماكيد, موتالحيٰوة, العارالذي, الجَرادةرأسها, فلمارأى, فاذاهو, وقعدمع, عليهفلم, بقدرما, فخرّميتا, مرحبابك, مالاعظيما). السعيد ان has a gap at P1447L06. The night labels and the heading ومما يحكى (P1447L05) are archived spaced, as earlier ones are. P1448L17 ends with a lone و, kept there.
 - The signature mark at the foot of p. 1447 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 456 (P1434L19–P1436L15, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1436L07 فاخبريني → فاخبرني, the girl speaking to the astronomer. Seen on the scan.
+- Kept, with a note: P1435L15 كبار الجن, ‘the great ones of the jinn’ (clear on the scan, odd in sense); P1435L16 الندا read as ندى, ‘dew’.
+- Our readings: P1436L11 يرمي as yarmī, with God as the unnamed subject (yurmā is given in the note); P1435L04 الموت بالدم left open between bloodshed and sickness of the blood; P1435L12 الفقراء as dervishes.
+- Looked up on review: ʿUṭārid with and without tanwīn (one web search quoting the Qāmūs and the Wasīṭ; no printed page seen); our own Nights 436–455 for aḥsanta and the stake of clothes. From general knowledge, not looked up: the Coptic month dates, the Qurʾān references (67:5; 15:17–18; 37:6–10; 30:41), the order of the heavens.
+- Nothing waits on the owner. Night 457 (from P1436L16) is next.

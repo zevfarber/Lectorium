@@ -1,0 +1,142 @@
+{
+ "story": "kebra-nagast-ch112",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 16,
+ "generated": "2026-12-23T04:43:04Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "M'as-tu appris à l'attention de votre collègue et à l'attention de votre mariage?",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወክልኤቱ ፡ በእንተ ፡ ዘአርአዩ ፡ ነቢያት ፡ በሥጋሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "Waka ma huwal dake xia beir ta a-zazeh le aabuhu kona el ska l'amotet wa sa-serepab fequera sabba ta kanawet tarrakze wa kona beidzana wal dake xia beir wa milhukotu ihama  Waba ka ma ya'akob wal dufal wa n",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወከማሁ ፡ ወልደ ፡ እግዚኣብሔር ፡ ተአዛዜ ፡ ለአቡሁ ፡ ኮነ ፡ እስከ ፡ ለሞት ፡ ወተአስረ ፡ በፍቅረ ፡ ሰብእ ፡ ወተቀነወ ፡ ወተረግዘ ፡ ወኮነ ፡ ቤዛነ ፡ ወልደ ፡ እግዚኣብሔር ፡ ወመለኮቱ ፡ ኢሐመ ። ወበከመ ፡ ያዕቆብ ፡ ወልዱ ፡ ፈለሰ ፡ ምድረ ፡ ላባ ፡ ሀገረ ፡ እኅወ ፡ እሙ ፡ ምስለ ፡ በትሩ ፡ ባሕቲታ ፡ ወበህየ ፡ ገብረ ፡ ብዙኀ ፡ እንስሳ ፡ ወአጥረየ ፡ ንጹሐ ፡ ወርኩሰ ፡ ወወለደ ፡ ዐሠርቱ ወክልኤቱ ደቂቀ ፡ ወከሠተ ፡ ጥምቀተ ፡ ወገብአ ፡ ውስተ ፡ ብሔሩ ፡ ኀበ ፡ ነሥአ ፡ በረከተ ፡ እምኀበ ፡ ይስሐቅ ፡ አቡሁ ፡ ወከማሁ ፡ እግዚእነ ፡ ክርስቶስ ፡ ወረደ ፡ እምሰማያት ፡ ባሕቲታ ፡ ቃለ ፡ መለኮት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "Je vous remercie pour l'amener à la fin de la vidéo.  Je vous remercie pour la fin de la vidéo.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወበትረ ፡ ያዕቆብሰ ፡ በዘ ፡ ይሬዒ ፡ አባግዒሁ ፡ ይእቲ ፡ እግዝእትነ ፡ ማርያም ፡ መድኀኒትነ ፤ ወካዕበ ፡ ትተረጐም ፡ ዕፀ ፡ መስቀል ፡ እንተ ፡ ባቲ ፡ ተሰቂሎ ፡ አድኀነ ፡ መርዔቶ ፡ ወአጥረየነ ፡ እለ ፡ እምአይሁድ ፡ ወአረሚ ፡ ወአሕዛብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1344,
+   "heard": "Fais-tu pas la main, tu es un dame, tu l'as appris, tu es une dame, tu es un dame, tu es une dame, tu es un dame, tu es une dame, tu es une dame, tu es une dame, tu es une dame, tu as des ouverts et assez d'inspirations et d'inspirations à qui tu es.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወኀረየ ፡ ሎቱ ፡ ዐሠርቱ ወክልኤቱ ሐዋርያተ ፡ ወአእመኑ ፡ በኵሉ ፡ ምድር ፡ ወበሓውርት ፡ ወዐርገ ፡ ሰማያተ ፡ ኀበ ፡ አቡሁ ። ወበከመ ፡ ፈለሰ ፡ ሙሴ ፡ ብሔረ ፡ ምድያም ፡ ወበህየ ፡ ተናጊሮ ፡ ምስለ ፡ እግዚኣብሔር ፡ ወአእሚሮ ፡ ተምሂሮ ፡ አሚነ ፡ ዘበትንሣኤ ፡ ምዉታን ፡ ዘበአበዊሁ ፡ አብርሃም ፡ ይስሐቅ ፡ ወያዕቆብ ፡ ወበይእቲ ፡ በትሩ ፡ ተበዊሖ ፡ ከመ ፡ ይግበር ፡ ተኣምረ ፡ ወወለደ ፡ ክልኤቱ ፡ ደቂቀ ፡ ወዝኒ ፡ ያርኢ ፡ ገሃደ ፡ ከመ ፡ በሥላሴ ፡ ንድኅን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1674,
+   "heard": "Becquemannabbaafu la eczapyr an amlak abraham, zantazab, wa amlak ishaak, zantazawald, wa amlak yahqob.  Sobayy bal zantazamin fass kaddus, yar'igahadas al-lasit yuka.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "በከመ ፡ ነበበ ፡ አፉሁ ፡ ለእግዚኣብሔር ፡ አነ ፡ አምላከ ፡ አብርሃም ፤ ዘንተ ፡ ዘአብ ፤ ወአምላከ ፡ ይስሐቅ ፤ ዘንተ ፡ ዘወልድ ፤ ወአምላከ ፡ ያዕቆብ ፤ ሶበ ፡ ይብል ፡ ዘንተ ፡ ዘመንፈስ ፡ ቅዱስ ፤ ያርኢ ፡ ገሃደ ፡ ሥላሴ ፡ ጥዩቀ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "A l'époque, il n'y a plus qu'une maison, mais il n'y a qu'une maison de toute la population.  Il n'y a plus que un pays qui est un pays de la même chambre.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ኢኮንኩ ፡ አምላከ ፡ ምዉታን ፡ አላ ፡ አምላከ ፡ ሕያዋን ፡ እስመ ፡ ኵሎሙ ፡ ሕያዋን ፡ በኀቤሁ ፡ ለእግዚኣብሔር ፡ ወበዝንቱኬ ፡ ተዐውቀ ፡ ትንሣኤ ፡ ምዉታን ። ዮናስ ፡ ተገንዘ ፡ ወተወድየ ፡ ውስተ ፡ ከርሠ ፡ ዐንበሪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "Et il y a eu des villes qui ont été déclarées et qui ont été déclarées.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወወረደ ፡ መድኀኒነ ፡ ውስተ ፡ ልበ ፡ ምድር ፡ ወተንሥአ ፡ በሣልስት ፡ ዕለት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1306,
+   "heard": "a augmenté la séance d'un pays qui n'a jamais eu de l'esprit de la victime.  Ainsi, il y a maintenant eu une vie militaire qui s'appelait à l'agréable.  Il a disparu la capacité de la salle et de l'essence no Centers de Tableau de Montréal.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወዳንኤልኒ ፡ ተወድየ ፡ ውስተ ፡ ግበ ፡ አናብስት ፡ ወኀተምዋ ፡ በማኅተሞሙ ፡ ወተንሥአ ፡ ዘእንበለ ፡ ይብልዕዎ ፤ ወከማሁ ፡ እግዚእነሂ ፡ ተወድየ ፡ ውስተ ፡ መቃብር ፡ ወኀተምዎ ፡ አይሁድ ፡ በማኅተሞሙ ፡ እንዘ ፡ ይመስሎሙ ፡ ዘየኀትሙ ፡ ምሥራቀ ፡ ፀሐይ ፡ ከመ ፡ ኢይብራህ ፤ ኦአብዳን ፡ ሕቡላን ፡ ፅሩፋን ፡ ዕውራን ፡ ዕንቡዛን ፡ ትብሉኑ ፡ ከመ ፡ ኢይምጻእ ፡ ወኢይጻእ ፡ መንፈሰ ፡ ሕይወት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "Et je vous remercie de votre soutien.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወኀፍሩ ፡ አይሁድ ፡ ወወፅአ ፡ ከመ ፡ ያብርህ ፡ ለነ ፡ ለእለ ፡ አመነ ፡ ቦቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Yoisai, a l' zapé et de l'asso, a l' zapé et de l'asso, j'ai l' zapé par yhhudaa,  j'ai l' zapé par yhhduaadm wateryj, adhano mola, hayfum dan com,  bwakhir stos, adhano nane lel, ammane, botua, rasa yna mawa, arras tuhi.  And Oabba kama Yoisai, fohawin v'a ris l'awzma,  djoubia mdrr guessam, kama heu bwumahdir e al sadqan,  yon mdrr Ristzeal, noe.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ዮሴፍ ፡ ተሠይጠ ፡ በእደ ፡ አኀዊሁ ፡ ወእግዚእነ ፡ ተሠይጠ ፡ በእደ ፡ ይሁዳ ፤ ወበኀበ ፡ ተሠይጠ ፡ አድኀኖሙ ፡ ለአኀዊሁ ፡ እምረኃብ ፡ ወክርስቶስኒ ፡ አድኀነነ ፡ ለእለ ፡ አመነ ፡ ቦቱ ፡ ወረሰየነ ፡ መዋርስቲሁ ፡ ወአኀዊሁ ፤ ወበከመ ፡ ዮሴፍ ፡ ወሀቦሙ ፡ ርስተ ፡ ለአዝማዲሁ ፡ በምድረ ፡ ጌሠም ፡ ከማሁ ፡ ይሁቦሙ ፡ ማኅደረ ፡ ለጻድቃኒሁ ፡ ምድረ ፡ ርስት ፡ ዘለዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Le plus important est que l'on puisse se protéger et qu'il ne peut pas se faire de l'argent.  Le plus important est que l'on puisse se protéger et qu'il ne peut pas se protéger et qu'il ne peut pas se protéger.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ በእንተ ፡ ትንሣኤ ፡ ሙታን ፡ አነ ፡ እሁበከ ፡ ትእምርተ ፡ ከመ ፡ ታእምር ፡ ወትለቡ ፡ ወትጠይቅ ፡ በአምርሕተ ፡ ነገሩ ፡ ትሌቡ ። አብርሃም ፡ ሶበ ፡ ቦአ ፡ በምድረ ፡ ርስት ፡ አቅደመ ፡ ተሣይጦ ፡ መቃብር ፡ ኀበ ፡ ያስተጋብእ ፡ አብድንተ ፡ አዝማዲሁ ፡ ወውሉዱ ፡ ወብእሲቱ ፡ ከመ ፡ ይኅበር ፡ ተንሥኦ ፡ ምስሌሆሙ ፤ ወቀበርዋ ፡ ህየ ፡ ለሳራ ፡ ብእሲቱ ፡ ወካዕበ ፡ ለሊሁ ፡ ተቀብረ ፡ በህየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1213,
+   "heard": "Ainsi, les plus émettus, l'enjeu, le père et la fille, sont...)  à l'inquiétude de s'exprimer et pour guérir la preuve...",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሞተ ፡ ያዕቆብ ፡ በህየ ፡ በሠናይ ፡ ርሥእ ፡ ወይቤሎ ፡ ለዮሴፍ ፡ ወልዱ ፡ አምሕሎ ፡ ኣምሕለከ ፡ በሕይወተ ፡ አበውየ ፡ ወአምላኪየ ፡ ሐዳሲሃ ፡ ለሕይወትየ ፡ ከመ ፡ ኢትቅብረኒ ፡ ውስተ ፡ ዛሀገር ፡ ዘእንበለ ፡ ውስተ ፡ መቃብረ ፡ አበዊየ ፡ ከመ ፡ ይኩን ፡ ሞትየ ፡ ምስሌሆሙ ፡ ወሕይወትየ ፡ ዓዲ ፡ ምስሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1423,
+   "heard": "OK, baissez-la, je vais le faire.  On va voir ce qu'il y a,  sur l'Israël,  on va voir ce qu'il y a,  sur les lois de la ville,  on va voir ce qu'il y a,  on va voir ce qu'il y a,  on va voir ce qu'il y a,",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ዑቅኬ ፡ በዝ ፡ አያተ ፡ ነገር ። ወጾሮ ፡ ወልዱ ፡ ዮሴፍ ፡ ለእስራኤል ፡ ወቀበሮ ፡ ኀበ ፡ መቃብረ ፡ አበዊሁ ፡ እስመ ፡ ፈርሀ ፡ መሐላሁ ፡ ዘአምሐሎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "S'il vous plaît, tu as mis le bon nom sur cette place.  Encore, tu as mis le bon nom sur cette place.  Tu as mis le bon nom sur cette place.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ሶበ ፡ ሐመ ፡ ዮሴፍ ፡ በግብጽ ፡ ጸውዖሙ ፡ ለአኀዊሁ ፡ ወለደቂቁ ፡ ወአምሐሎሙ ፡ ከመ ፡ ኢይኅድጉ ፡ አዕፅምቲሁ ፡ ውስተ ፡ ምድረ ፡ ግብጽ ፤ አላ ፡ ከመ ፡ ሶበ ፡ ሐወጸክሙ ፡ እግዚኣብሔር ፡ ንሥኡ ፡ ምስሌክሙ ፡ ወደምሩ ፡ አዕፅምትየ ፡ ውስተ ፡ መቃብረ ፡ አበዊየ ፨"
+  }
+ ],
+ "residuePct": 87.5
+}

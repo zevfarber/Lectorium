@@ -1,0 +1,304 @@
+{
+ "story": "kebra-nagast-ch113-115",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 32,
+ "generated": "2026-12-23T04:49:10Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1542,
+   "heard": "Maitwa sartou wa salastouba, eintes raga lawa magrae sartou",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወሠለስቱ ፡ በእንተ ፡ ሰረገላ ፡ ወመግረሬ ፡ ፀር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Aux fonds de l'Oeuvre, le premier ministre de l'Etat a annoncé qu'il n'y a plus de soucis pour le centre de l'Etat.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ ወይቤልዎ ፡ ሊቃነ ፡ ጳጳሳት ፡ ለጎርጎርዮስ ፡ ገባሬ ፡ መንክር ፡ ናሁኬ ፡ ጠየቅነ ፡ ወአለበውከነ ፡ ከመ ፡ ከብሩ ፡ ወዐብዩ ፡ ነገሥተ ፡ ኢትዮጵያ ፡ በእንተ ፡ ጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1419,
+   "heard": "En fait, c'est le cas de l'un de mes enfants.  Ils ont été très proches et ils ont été très inscrits.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ዐብዩ ፡ ነገሥተ ፡ ሮም ፡ በእንተ ፡ ቅንዋት ፡ ዘገብረት ፡ ልጓመ ፡ እሌኒ ፡ ወኮኖ ፡ መግረሬ ፡ ፀር ፡ ለንጉሠ ፡ ሮም ፡ ወለንጉሠ ፡ ኢትዮጵያ ፡ ኮኖ ፡ ሰረገላ ፡ ወውእቱኒ ፡ ሞአ ፡ ፀሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "Et à la fin de la journée, nous avons dépassé les ménages de l'État.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ንግረነ ፡ እስከ ፡ ማእዜኑ ፡ ይነብር ፡ መግረሬ ፡ ፀር ፡ ኀበ ፡ ንጉሠ ፡ ሮም ፡ ወሰረገላ ፡ ምስለ ፡ ጽዮን ፡ ኀበ ፡ ንጉሠ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1356,
+   "heard": "Le grand nom de la ville de l'Église est le Moussé et l'Éliath.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ንግረነ ፡ እስመ ፡ ከሠተ ፡ ለከ ፡ እግዚኣብሔር ፡ ዘኮነ ፡ ወዘይከውን ፡ ራእየ ፡ ወትንቢተ ፡ ከመ ፡ ሙሴ ፡ ወኤልያስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1257,
+   "heard": "À ce moment-là, je ne vous ai pas dit qu'il ne pouvait pas s'agir.  Je ne peux pas en parler avec vous.  Je vous remercie de votre valeur.  Je sais que l'aimant s'est dit qu'il est maintenant en train d'accéder à une quelle-même.  Comme au-delà de ce qui s'est dit, il a été dit qu'il ne pouvait pas s'adapter au pays.  On peut s'adresser à la défaite de l'enfant pour que ce soit la fin de sa vie.  El est adhéré et l'a été dépassé.  On ne peut pas s'adresser à ce qu'il se soit dit.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ወይቤሎሙ ፡ አነ ፡ እከሥት ፡ ለክሙ ፡ ለንጉሠ ፡ ሮም ፡ ሶበ ፡ ተዐደወ ፡ ወአምዐዖ ፡ ለእግዚኣብሔር ፡ በውስተ ፡ ሃይማኖት ፡ ዛቲ ፡ እንተ ፡ ሠራዕነ ፡ ሃይማኖተ ፡ ሀሎ ፡ ይትዐደዋ ፡ ዘይመጽእ ፡ ንጉሥ ፡ በሮሜ ፡ ወየኀብር ፡ ምስሌሁ ፡ አሐዱ ፡ ሊቀ ፡ ጳጰሳት ፡ ወይዌልጥዋ ፡ ወይገፈትእዋ ፡ ለነገረ ፡ ዐሠርቱ ወክልኤቱ ፡ ሐዋርያት ፡ ወያፈልስዎ ፡ ውስተ ፡ ፍትወተ ፡ ልቦሙ ፡ ወይሜህሩ ፡ በፈቃዶሙ ፡ ወይመይጥዎ ፡ ለመጽሐፍ ፡ ውስተ ፡ ግዕዞሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1606,
+   "heard": "Mais il n'y a pas de problème pour lui, il n'y a pas de problème pour lui",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ሐዋርያ ፡ በዘ ፡ ለሊሆሙ ፡ አትከሉ ፡ ርእሶሙ ፡ ከመ ፡ ሰዶም ፡ ወገሞራ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Je vous remercie de ne pas vous aborder, je vous remercie pour vous, mais vous n'avez pas besoin de vos idées et de votre sens.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወእግዚእነሂ ፡ ይቤሎሙ ፡ በወንጌል ፡ ለአርዳኢሁ ፡ ተዐቅቡ ፡ እምእለ ፡ ይመጽኡ ፡ ኀቤክሙ ፡ በአልባሰ ፡ አባግዕ ፡ ወእንተ ፡ ውስጦሙሰ ፡ ተኵላት ፡ ወመሠጥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Et le jour de la mort, il n'y a pas de paix pour les enfants de l'Etat,  et les enfants de l'Etat, et les enfants de l'Etat,  et les enfants de l'Etat, et les enfants de l'Etat,",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ አዕለውዋ ፡ ለሃይማኖት ፡ ትትሀየድ ፡ እምኔሆሙ ፡ መግረሬ ፡ ፀር ፡ ወመንበረ ፡ ጴጥሮስኒ ፡ አልቦ ፡ ዘይነብር ፡ ዲቤሃ ፡ እለ ፡ ወለጡ ፡ ሃይማኖትነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1606,
+   "heard": "Le nom de la chérie est le papa de la Chambre.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይትዐረቅ ፡ አማዑቲሆሙ ፡ ለሊቃነ ፡ ጳጳሳቲሆሙ ፡ ለእመ ፡ ነበሩ ፡ በሕሡም ፡ ሃይማኖት ፡ ዲቤሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1351,
+   "heard": "Le nom du malin de la saison est Pétros Baromi et il a été choisi à l'un des gros bons banaux d'Assyriens.  Et à l'autre, il a été choisi à l'un des gros bons banaux d'Assyriens à l'autre,  qui a été choisi à l'un des gros bons banaux d'Assyriens.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይትኤዝዝ ፡ መልአከ ፡ እግዚኣብሔር ፡ ዘየዐቅባ ፡ ለመንበረ ፡ ጴጥሮስ ፡ በሮሜ ። ወመግረሬ ፡ ፀርኒ ፡ የሀይዳ ፡ እግዚኣብሔር ፡ እምኔሁ ፡ ለንጉሥ ፡ ዘኢየዐቅብ ፡ ሃይማኖተ ፡ ይፀብእዎ ፡ ፋርስ ፡ ወስሙ ፡ ይመስለኒ ፡ መርቅያኖስ ፡ ዕልወ ፡ ሃይማኖት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1429,
+   "heard": "Vous avez vu que c'est la première fois que je vis à la maison, j'ai l'impression que c'est la première fois que j'ai vu.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይከብቶ ፡ ንጉሠ ፡ ፋርስ ፡ ዘስሙ ፡ ሃሬኔዎስ ፡ ወይነሥኦ ፡ ምስለ ፡ ፈረሱ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "Et si vous avez regardé le débat de la planche de l'Hôpital, vous avez bien entendu le fait de l'hôpital.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወበፈቃደ ፡ እግዚኣብሔር ፡ ይትሀወክ ፡ ፈረስ ፡ ዘቦቱ ፡ መግረሬ ፡ ፀር ፡ ወይበውእ ፡ ውስተ ፡ ባሕር ፡ ወየኀልቅ ፡ በህየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Et à ce moment-là, il a été réveillé par le chef Christos D'Aqum,  qui a été réveillé à l'heure de sa saison.  Il a été réveillé par le chef Christos D'Aqum.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወቅንዋትሰ ፡ ታበርህ ፡ ህየ ፡ በውስተ ፡ ባሕር ፡ እስከ ፡ ይመጽእ ፡ ክርስቶስ ፡ ዳግመ ፡ በዐቢይ ፡ ስብሐት ፡ በደመና ፡ ሰማይ ፡ ምስለ ፡ ኀይል ። ዘንተኬ ፡ አርአየኒ ፡ እግዚኣብሔር ፡ በውስተ ፡ ግብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "Et vous, les gens, vous êtes le premier et le premier,  la femme, la femme et le garçon.  Je vous remercie pour vous,  et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወበእንተ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ወጽዮን ፡ መርዓተ ፡ ሰማይ ፡ ወሰረገላ ፡ በዘ ፡ ይረውጹ ፡ አነ ፡ እነግረክሙ ፡ ዘከሠተ ፡ ሊተ ፡ አምላኪየ ፡ ወአለበወኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1299,
+   "heard": "En tant que scientifique, le premier des droits de la technologie est de ne pas faire du mal à sa série de bouts,  d'être un des paraigres de la technologie et de ne pas faire du mal à sa série.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ትነብር ፡ በርትዕት ፡ ሃይማኖት ፡ እስከ ፡ ምጽአተ ፡ እግዚእነ ፡ ወአልቦ ፡ ዘትጸንን ፡ እምቃለ ፡ ሐዋርያት ፡ ወንሕነ ፡ በከመ ፡ ሠራዕነ ፡ ትሄሉ ፡ እስከ ፡ ኅልቀተ ፡ ዓለም ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Et je veux dire que ce n'est pas le cas pour moi, je ne veux pas que ce soit le cas pour moi.  Je veux que ce soit le cas pour moi, je ne veux pas que ce soit le cas pour moi.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወአውሥእዎ ፡ ለገባሬ ፡ መንክር ፡ ወይቤልዎ ፡ አመኬ ፡ ይመጽእ ፡ ሰማልያል ፡ ይትኀበልኑ ፡ ውሕኮ ፡ ሃይማኖቶሙ ፡ ለኢትዮጵያ ፡ ዘውእቱ ፡ ሐሳዌ ፡ መሲሕ ። አውሥአ ፡ ወይቤ ፡ አልቦ ፡ አኮኑ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ ኢትዮጵያ ፡ ታበጽሕ ፡ እደዊሃ ፡ ኀበ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "et le plus grand de la paix est la paix d'Aman,  et la paix de l'amnesty, et le plus grand de la paix d'Amnesty.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ዘይቤ ፡ ኢየዐልዉ ፡ ወኢይዌልጡ ፡ ዘንተ ፡ ሃይማኖትነ ፡ ወሥርዐትነ ፡ ወዘእለ ፡ እምቅድሜነ ፡ መምህራነ ፡ ሕግ ፡ ሐዋርያት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1464,
+   "heard": "Mais tu as sortu à arbaute de l'entague de ta relation.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወአርባዕቱ ፡ በእንተ ፡ ግብአታ ፡ ለጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.123,
+   "heard": "Et tout ce que vous avez fait pour moi, c'est que cette chanson est pour vous, et ce n'est pas pour vous.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወታቦተ ፡ ሕጉኒ ፡ ለእግዚኣብሔር ፡ ጽዮን ፡ ቅድስት ፡ ትነብር ፡ ህየ ፡ እስከ ፡ ውእተ ፡ አሚረ ፡ አመ ፡ ይነብር ፡ እግዚእነ ፡ ውስተ ፡ ደብረ ፡ ጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Et vous pouvez vous abonner à la chaîne et vous abonner à la chaîne pour ne pas se déranger.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወትመጽእ ፡ ጽዮን ፡ ወታስተርኢ ፡ ለኵሉ ፡ ድሉተ ፡ ወሕንጽታ ፡ በከመ ፡ ቀፈላ ፡ ሙሴ ፡ በሠለስቱ ፡ ማኅተም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Il ne peut pas être un homme qui est un homme et qui ne peut pas être un homme.  Il ne peut pas être un homme qui a une maison et qui a une maison et qui a une maison.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ በሕግ ፡ ዘብሉይ ፡ ወዘሐዲስ ፡ በስምዐ ፡ ክልኤቱ ፡ ወሠለስ ፡ ይቁም ፡ ኵሉ ፡ ነገር ። ወአሜሃ ፡ ይቤ ፡ ኢሳይያስ ፡ ነቢይ ፡ ምዉታን ፡ ይትነሥኡ ፡ ወየሐይዉ ፡ እለ ፡ ውስተ ፡ መቃብር ፡ እስመ ፡ ጠል ፡ ዘእምኀቤከ ፡ ሕይወቶሙ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "Et le plus difficile de la vie, c'est de la mort de la maire de Zaytze, qui a été la maire de la Médicine et la Médicine de la Musée.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተንሥኡ ፡ ምዉታን ፡ በጠለ ፡ ምሕረቱ ፡ ዘይሰቅያ ፡ ለምድር ፡ ይቀውሙ ፡ ቅድሜሁ ፡ ምስለ ፡ ምግባራቲሆሙ ፡ ዘገብሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1277,
+   "heard": "Et pour les autres, il faut que les gens de l'Etat puissent s'en servir pour les autres.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይመጽኡ ፡ ሄኖክ ፡ ወኤልያስ ፡ እንዘ ፡ ሕያዋን ፡ ከመ ፡ ይኩኑ ፡ ለስምዕ ፡ ወሙሴ ፡ ወአሮን ፡ እምነ ፡ ምዉታን ፡ ሐይዉ ፡ ምስለ ፡ ኵሉ ፡ ወይፈትሑ ፡ መዛግሒሃ ፡ ወያርእይዎሙ ፡ ለአይሁድ ፡ ሰቃልያን ፡ ወይወቅሥዎሙ ፡ ወይዛለፍዎሙ ፡ በእንተ ፡ ኵሉ ፡ ዘዐለዉ ፡ ቃለ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "Alors il dit qu'il doit prendre place des questions dans lequel en est les textes,  et ilint exiger des regardés�� pour l' targeting.  Donc il faut porter supZY bases dans sa vie.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይሬእዩ ፡ ዘጸሐፈ ፡ ሎሙ ፡ በእዴሁ ፡ ቃላተ ፡ ለትእዛዙ ፡ ወመና ፡ ዘከመ ፡ ሴሰዮሙ ፡ ዘእንበለ ፡ ጻማ ፡ ምስለ ፡ መስፈሩ ፡ ጎሞር ፡ ወመንፈሳዊት ፡ ጽዮን ፡ ለመድኀኒቶሙ ፡ ዘወረደት ፡ ወበትረ ፡ አሮንመ ፡ እንተ ፡ ሠረጸት ፡ በአምሳለ ፡ ማርያም ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.149,
+   "heard": "Mélite, je suis en train de faire une vidéo sur l'esprit d'Israël.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወኀምስቱ ፡ በእንተ ፡ ቅስተ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1335,
+   "heard": "Vous venez elle deaining d'être humains de verrouillage.  Il se casse de le pair de salaire, le visage, le voici, et ce qu'airstreille se veut.  coloursores του paroies de l'irt loyal et les du pennon d'affaire de l'inter discharge.  Les v teaches ne sont pas élevéeserem�데 d' Wass거나.  la somme de la somme de l'État.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወያወሥኦሙ ፡ ወይብሎሙ ፡ ለምንት ፡ ክሕድክሙኒ ፡ ወዐለውክሙኒ ፡ ወሰቀልክሙኒ ፡ ዘንተ ፡ ኵሎ ፡ ዘገበርኩ ፡ ለክሙ ፡ ወአድኀንኩክሙ ፡ ወሪድየ ፡ እምሰይጣን ፡ ወእምግብርናተ ፡ ፈርዖን ፡ ወበእንቲአክሙኒ ፡ መጻእኩ ፡ ወአንትሙሰ ፡ ርእዩ ፡ ዘከመ ፡ ቀነውክሙኒ ፡ ወረገዝክሙኒ ። ወይትነሥኡ ፡ ወይኴንንዎሙ ፡ ዐሠርቱ ወክልኤቱ ፡ ሐዋርያት ፡ እንዘ ፡ ይብልዎሙ ፡ አስማዕናክሙ ፡ ወኢሰማዕክሙ ፡ ትንቢተ ፡ ነቢያት ፡ ወስብከተነ ፡ ለነ ፡ ለሐዋርያት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "et je vais lui dire que je n'ai pas de soucis, je vais lui dire que je n'ai pas de soucis, je ne sais pas",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወይበክዩ ፡ ወይኔስሑ ፡ በኀበ ፡ ኢይበቍዕ ፡ ወየሐውሩ ፡ ውስተ ፡ ኵነኔ ፡ ዘለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1435,
+   "heard": "Le plus important est que l'on puisse se dérouler et que l'on puisse se dérouler.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ምስለ ፡ ዲያብሎስ ፡ አቡሆሙ ፡ ዘአመከሮሙ ፡ ወአጋንንቲሁ ፡ መስሕታን ፡ ይትኀተሙ ፡ ረሲዓን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1306,
+   "heard": "Et à l'heure où la chambre de la Vierge et le Béutéaise sont en train de se battre,  le Béutéaise a été réveillé à l'église de la Vierge,  et le Béutéaise a été capturé à l'église de la Vierge et le Béutéaise a été capturé à l'église de la Vierge.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወእለሰ ፡ አምኑ ፡ ወተጠምቁ ፡ ቦቱ ፡ በቅድስት ፡ ሥላሴ ፡ ወተመጠዉ ፡ ሥጋሁ ፡ ወደሞ ፡ ይከውኑ ፡ ሎቱ ፡ አግብርተ ፡ በኵሉ ፡ ልቦሙ ፡ እስመ ፡ አልቦ ፡ ዘይክል ፡ ጸሊአ ፡ ሥጋሁ ፡ ግሙራ ፡ ይጸርኅ ፡ ሥጋ ፡ ክርስቶስ ፡ በውስተ ፡ ሥጋነ ፡ ወይምሕር ፡ በእንተ ፡ ሥጋሁ ፡ ወደሙ ፡ እስመ ፡ ኮንዎ ፡ ውሉዱ ፡ ወአኀዊሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1447,
+   "heard": "et les ondes que l'on ait mis comme les nômes,  et que l'on n'a pas mis comme les nômes,  et que l'on n'a pas mis comme les nômes,",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወእመኒቦ ፡ ዘአበሱ ፡ ይትኴነኑ ፡ መጠነ ፡ አበሳሆሙ ፡ በእሳት ፡ ለዘ ፡ ቀሊል ፡ ጾሩ ፡ ቀሊል ፡ ኵነኔሁ ፡ ወለዘ ፡ ክቡድ ፡ ጾሩ ፡ ፈድፈደ ፡ ኵነኔሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "A hâti il a t'bâhâbâ xyâbîr, mâtenâ sartû alâf, amât bozâ, mâtenâ ilât, wâbô mânfâk ilât, wâbô salastû saat, zâilât wâbô, hadûsât zâilât wâbô zâilât, yâmikrô, yâs tânâ t'ômânâ bâsâô.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "አሐቲ ፡ ዕለት ፡ በኀበ ፡ እግዚኣብሔር ፡ መጠነ ፡ ዐሠርቱ አእላፍ ፡ ዓመት ፡ ቦዘ ፡ ይትኴነን ፡ መጠነ ፡ ዕለት ፡ ወቦመንፈቀ ፡ ዕለት ፡ ወቦ ሠለስቱ ፡ ሰዐት ፡ ዘዕለት ፡ ወቦ ፡ አሐዱ ሰዓት ፡ ዘዕለት ፡ ወቦዘያሜክርዎ ፡ ወያስተናጽሕዎ ፡ እምነ ፡ አበሳሁ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -1,0 +1,232 @@
+{
+ "story": "kebra-nagast-ch116-117",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 25,
+ "generated": "2026-12-23T04:57:31Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1528,
+   "heard": "Mélite, va-t-elle s'attendre à l'éthiopie de la France ?",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወስድስቱ ፡ በእንተ ፡ ሰረገላ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1445,
+   "heard": "Et je vous remercie pour votre soutien, et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአውሥእዎ ፡ ወይቤልዎ ፡ ሊቃነ ፡ ጳጳሳት ፡ ናሁኬ ፡ ነገርከነ ፡ በእንተ ፡ መግረሬ ፡ ፀር ፡ ዘሮሜ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1454,
+   "heard": "Et il se démarre de la fin du jour, quand Christ a pu se démarrer et qu'il a pu se démarrer et qu'il a pu se démarrer et qu'il a pu se démarrer.  Et il se démarre d'un moment, pour le faire.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ በእንተ ፡ ሰረገላ ፡ ዘኢትዮጵያ ፡ ወእመሂ ፡ ይነብር ፡ ደኃሪ ፡ እስከ ፡ ምጽአተ ፡ ክርስቶስ ፡ ከመ ፡ ነገርከነ ፡ በእንተ ፡ ጽዮን ፡ ወበእንተ ፡ ሃይማኖቶሙ ፡ ወከማሁ ፡ እመ ፡ ይነብር ፡ ሰረገላሆሙ ። ወይቤሎሙ ፡ አልቦ ፡ ሀለዎ ፡ ይሰወር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1275,
+   "heard": "Qu'est-ce qu'il faut que le gouvernement fasse,  et ça se passe,  pour que tout le monde JSMC  Eiheud et l'instrument de la place  de l'Université de la Ligue 10 de Marseille  est en train de se régler  pour s'envoler à la fin.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ዘንተ ፡ ስምዑኒ ፡ እንግርክሙ ፡ ሀለዎሙ ፡ ንስቲተ ፡ ያንሥኡ ፡ ርእሶሙ ፡ አይሁድ ፡ ላዕለ ፡ መሀይምናን ፡ በናግራን ፡ ወበአርማንያ ፡ እምድኅረዝ ፡ መዋዕል ፡ ወዘንተ ፡ ይገብር ፡ በፈቃዱ ፡ እግዚኣብሔር ፡ ከመ ፡ ያኅልቆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "C'est marmagne à develerum,  et à grande develer,  et tout ça.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እስመ ፡ አርማንያ ፡ ደወለ ፡ ሮም ፡ ወናግራን ፡ ደወለ ፡ ኢትዮጵያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1427,
+   "heard": "Mais, tu as sartu a sabattu belantanugusarumia wanugusaitupia.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወሰብዐቱ ፡ በእንተ ፡ ንጉሠ ፡ ሮምያ ፡ ወንጉሠ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1505,
+   "heard": "Et pour vous, le plus grand et le plus grand, vous avez le courage de vous donner le temps pour vous.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይትለአኩ ፡ ንጉሠ ፡ ሮምያ ፡ ወንጉሠ ፡ ኢትዮጵያ ፡ ወሊቀ ፡ ጳጳሳት ፡ ዘእስክንድርያ ፡ ከመ ፡ ያኅልቅዎሙ ፡ እንዘ ፡ ርቱዕ ፡ ሃይማኖቶሙ ፡ ለሰብአ ፡ ሮም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Allons voir ce que tu as fait ici et ce que je lui kat Latin mais il n'y a pas de problème pour toi pour avoir leérté que je suis très heureux que tu n'auras qu'un petit Toi que tu as mis à la vente pour un grand lendemîre !",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይትነሥኡ ፡ ፀብአ ፡ ከመ ፡ ይጽብእዎሙ ፡ ለፀረ ፡ እግዚኣብሔር ፡ አይሁድ ፡ ወያኅልቅዎሙ ፡ ንጉሠ ፡ ሮሜ ፡ ለኤንያ ፡ ወንጉሠ ፡ ኢትዮጵያ ፡ ለፊንሐስ ፡ ወያመዘብሩ ፡ ብሔሮሙ ፡ ወየሐንጹ ፡ አብያተ ፡ ክርስቲያናት ፡ በህየ ፡ ወየሐርድዎሙ ፡ ለነገሥተ ፡ አይሁድ ፡ በተፍጻሜተ ፡ ዛቲ ፡ ቀመር ፡ ዐሠርቱ ወክልኤቱ ፡ አቅማር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1266,
+   "heard": "Améa, tu t'es ammangestoumu,  L'aie, tu te ret'amangestou,  Christos, eskamisata,  Assaoui, Masi.  Wa'amuntus nagastios,  tinosnugusa,  Romei,  Wakalaib,  Nugusei,  Topea,  Etrakabu,  Kaleiho,  Moubei, Jerusalem,  Waissa, Rukur,  Banalika,  Paapasatio,  Moui,  Rebou,  Waiahabru,  Aima,  Tabafik,  Waitu,  Waabu,  Ammah,  Waissalama,  Waitu, Kaffalu,  Medre,  Amman,  Fakala,  Vakkha Bbanta,  Fikri Dimmarusim,  Mangistri Dimmaru,  Zaharyu,  Bahaymanut,  Nagastrom,  Baustis,  Azaysamai,  Mesledawit,  Wassalamun,  Abayhumu,  Kameisamai,  Nugusa,  Itopia,  Wannugusa,  Romia,  Kama,  Nugusa,  Itopia,  Wadim,  Rustis,  Azaysamai,  Mesledawit,  Wassalamun,  Bamsal,  Arbatun,  Kama,  Zemdera,  Wartu,  Aimanut,  Itmakaru,  Kama,  Iariwai,  Udwayadu,  Babauludumu.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "አሜሃ ፡ ትትፌጸም ፡ መንግሥቶሙ ፡ ለአይሁድ ፡ ወትረትዕ ፡ መንግሥተ ፡ ክርስቶስ ፡ እስከ ፡ ምጽአተ ፡ ሐሳዌ ፡ መሲሕ ። ወእሙንቱሰ ፡ ነገሥት ፡ ዮስጢኖስ ፡ ንጉሠ ፡ ሮሜ ፡ ወካሌብ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ይትራከቡ ፡ ክልኤሆሙ ፡ በኢየሩሳሌም ፡ ወይሠርዑ ፡ ቍርባነ ፡ ሊቀ ፡ ጳጳሳቲሆሙ ፡ ወይቄርቡ ፡ ወያኀብሩ ፡ ሃይማኖተ ፡ በፍቅር ፡ ወይትወሀቡ ፡ አምኃ ፡ ወሰላመ ፡ ወይትካፈሉ ፡ ምድረ ፡ እመንፈቃ ፡ ለኢየሩሳሌም ፡ በከመ ፡ ነገርነ ፡ ውስተ ፡ ርእሰ ፡ ዝንቱ ፡ መጽሐፍ ፡ ቀዳሚ ። ወካዕበ ፡ በእንተ ፡ ፍቅር ፡ ይዴመሩ ፡ ስመ ፡ መንግሥት ፡ ይዴመሩ ፡ አሐዱ ፡ ዘኀረዩ ፡ በሃይማኖት ፡ እምነገሥተ ፡ ሮም ፡ በውስተ ፡ ዕፃ ፡ ዘይሰመይ ፡ ምስለ ፡ ዳዊት ፡ ወሰሎሞን ፡ አበዊሆሙ ፡ ከመ ፡ ይሰመይ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ወንጉሠ ፡ ሮሜሂ ፡ ከማሁ ፡ ይነሥእ ፡ ስመ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ወይዴምር ፡ ውስተ ፡ ዕፃ ፡ ዘይሰመይ ፡ ምስለ ፡ ዳዊት ፡ ወሰሎሞን ፡ አበዊሆሙ ፡ በአምሳለ ፡ አርባዕቱ ፡ ወንጌላዊያን ፡ ወራብዕሰ ፡ አሐዱ ፡ ዘኀረዩ ፡ በበሀገሮሙ ። ወከመዝ ፡ እምድኅረ ፡ ኀብሩ ፡ ወአርትዑ ፡ ሃይማኖተ ፡ ይትማከሩ ፡ ከመ ፡ ኢያሕይዉ ፡ አይሁድ ፡ ወየኀድጉ ፡ ህየ ፡ በበውሉዶሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Et j'ai trouvé un autre, mon grand-mère, qui est le grand-mère de l'Israël.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንጉሠ ፡ ኢትዮጵያሰ ፡ የኀድግ ፡ ህየ ፡ ወልደ ፡ ዘበኵሩ ፡ ዘስሙ ፡ እስራኤል ፡ ወይገብእ ፡ ብሔሮ ፡ በፍሥሓ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "Je veux que la chambre de son grand-mère ne fasse pas de la chambre, mais de la chambre de son grand-mère.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ በጽሐ ፡ ቤተ ፡ መንግሥቱ ፡ ያአኵቶ ፡ ለእግዚኣብሔር ፡ ፈድፋደ ፡ ወይበጽዕ ፡ ሥጋሁ ፡ ለመሥዋዕተ ፡ ስብሐት ፡ ለአምላኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.128,
+   "heard": "Et il s'est dit que le nom de la fête de l'État a été réveillé.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወጥቀ ፡ ይትወከፎ ፡ እግዚኣብሔር ፡ እስመ ፡ ኢያረኵስ ፡ ሥጋሁ ፡ እምድኅረ ፡ ገብአ ፡ አላ ፡ የሐውር ፡ ውስተ ፡ ደብር ፡ በንጹሕ ፡ ልብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1335,
+   "heard": "Et il a repris-le à la base du cerveau, et il a été apprécié à la place de son fils, à l'extérieur de son fils.  Et il a repris à la base du cerveau, et il a été apprécié à la base du cerveau, et à l'extérieur de son fils.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወያነግሥ ፡ ወልዶ ፡ ዘይንእስ ፡ ዘስሙ ፡ ገብረ ፡ መስቀል ፡ ወውእቱሰ ፡ የዐጹ ፡ ርእሶ ። ወሶበ ፡ ነገርዎ ፡ ለንጉሠ ፡ ናግራን ፡ ወልደ ፡ ካሌብ ፡ ይመጽእ ፡ ከመ ፡ ይንግሥ ፡ ኀበ ፡ ጽዮን ፡ ወገብረ ፡ መስቀልኒ ፡ ያነሥእ ፡ ሰራዊተ ፡ ወየሐውር ፡ በሰረገላ ፡ ወይትራከቡ ፡ በኀበ ፡ መጽብበ ፡ ባሕረ ፡ ሊባ ፡ ወይትቃተሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1218,
+   "heard": "Et sur l' Volvo, des gens qui ont apporté l'exé tele-génie,  on a acheté une puissance comme aussi un petit opéraume.  Pour le petit opéraume, les gens de l'exé-génier, ils ont apporté l'exé-génier.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ በከዩ ፡ ኀቤሁ ፡ በአንብዕ ፡ ይኔጽር ፡ እግዚኣብሔር ፡ ኀበ ፡ ጸሎተ ፡ ክልኤሆሙ ፡ ወጸሎተ ፡ አቡሆሙ ፡ ንሱሕ ፡ እንዘ ፡ ይብል ፡ ውእቱኒ ፡ መልህቅ ፡ ወቆመ ፡ ከመ ፡ ይግበር ፡ ፈቃደ ፡ አቡሁ ፡ ወለውእቱኒ ፡ መንእስ ፡ አፍቀሮ ፡ አቡሁ ፡ ወጸለየ ፡ ኀበ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "Et pour lesquelles les gens ont pu s'assurer que la vie de la personne n'a pas été faite,  pour qu'ils aient pu s'assurer que la vie de l'homme n'a pas été faite.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለገብረ ፡ መስቀል ፡ ኅረይ ፡ ለከ ፡ እምሰረገላ ፡ ወእምጽዮን ፡ ወአፍተዎ ፡ ከመ ፡ ይንሣእ ፡ ጽዮንሃ ፡ ወይንገሥ ፡ ገሃደ ፡ ዲበ ፡ መንበረ ፡ አቡሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Et il ne s'est pas dit que l'Israël n'a pas pu s'occuper de tout ce qu'il a fait.  Mais il a fait des plans pour qu'il ne s'est pas dit que l'Israël n'a pas pu s'occuper de tout ce qu'il a fait.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወለእስራኤልኒ ፡ አፍተዎ ፡ ከመ ፡ ይኅረይ ፡ ሰረገላ ፡ ወይንግሥ ፡ በኅቡእ ፡ ወኢይትረአይ ፡ ወይፌንዎ ፡ ኀበ ፡ ኵሎሙ ፡ እለ ፡ ተዐደዉ ፡ ትእዛዘ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "C'est la première fois que j'ai vu un grand chien.  Je me suis dit que c'est la première fois que j'ai vu un grand chien.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወአልቦ ፡ ዘየሐንጽ ፡ አብያተ ፡ ወይነብር ፡ በደብተራት ፡ ወአልቦሙ ፡ ጻማ ፡ ዘስራሕ ፡ ወኢጻማ ፡ በፍኖት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1276,
+   "heard": "Mais il n'y a pas de monnaie.  Il n'y a pas de monnaie.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወመዋዕሊሆሙኒ ፡ ካዕበተ ፡ ሰብእ ፡ ወከመዝኬ ፡ የሀይጹ ፡ ወይዌስቁ ፡ ወይወግኡ ፡ ኀበ ፡ ዘጸልኦ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "5. Le premier défi de l'éthiopie est de l'éthiopie de la France.  Il est très important de l'éthiopie de l'éthiopie de l'éthiopie.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ከመዝ ፡ ገብረ ፡ እግዚኣብሔር ፡ ለንጉሠ ፡ ኢትዮጵያ ፡ ክብረ ፡ ወሞገሰ ፡ ወዐብየ ፡ እምኵሎሙ ፡ ነገሥተ ፡ ምድር ፡ በእንተ ፡ ዕበያ ፡ ለጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ጽዮን ፡ ሰማያዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et le plus important est que le gouvernement a un bon plan pour les pays et les pays.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወይረስየነ ፡ እግዚኣብሔር ፡ ከመ ፡ ንግበር ፡ ሥምረቶ ፡ መንፈሳዊተ ፡ ወያድኅነነ ፡ እመዐቱ ፡ ወይከፍለነ ፡ መንግሥቶ ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1486,
+   "heard": "Et je vous remercie de vous donner une bonne paix pour les enfants de la France.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአውሥኡ ፡ ወይቤልዎ ፡ በአማን ፡ ሠናየ ፡ ነበብከ ፡ እስመ ፡ ከማሁ ፡ ተከሥተ ፡ ለከ ፡ በረድኤተ ፡ መንፈስ ፡ ቅዱስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Le capitaine Saint-Germain de l'Université, qui est le seul à l'entraînement du monde, est venu d'un petit peu à l'université de l'Université de l'Université.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ነገርከነ ፡ ኵሎ ፡ ዘኮነ ፡ ወአኅበርከ ፡ ምስለ ፡ መጽሐፈ ፡ ደማቲዮስ ፡ ዘሮሜ ፡ ወተነበይከ ፡ ለነ ፡ ዘይከውንሂ ፡ ለክልኤ ፡ አህጉር ፡ መራዕወ ፡ ክርስቶስ ፡ አብያተ ፡ ክርስቲያናት ፡ ንስታስያ ፡ ወአርቃድያ ፡ ወማሬና ፡ ወኢትዮጵያ ፡ አህጉር ፡ ዐበይት ፡ ዘእግዚኣብሔር ፡ ዘበውስቴቶን ፡ መሥዋዕተ ፡ ወቍርባነ ፡ ንጹሕ ፡ ይትገበር ፡ በኵሉ ፡ ጊዜ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Nous y sommes, ici, à Gwana.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "እግዚኣብሔር ፡ ይጸግወነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1443,
+   "heard": "Barakka tomoula kulomouk al-Dusan wa al-Samat laalama alam amin  Christos n'ugosanna wabba Christos hewatina laalama alam amin wa amin",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "በረከቶሙ ፡ ለኵሎሙ ፡ ቅዱሳን ፡ ወሰማዕት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ። ክርስቶስ ፡ ንጉሥነ ፡ ወበክርስቶስ ፡ ሕይወትነ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፡ ወአሜን ፨ ፨"
+  }
+ ],
+ "residuePct": 96.0
+}

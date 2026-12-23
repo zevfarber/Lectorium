@@ -3959,3 +3959,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks and strokes not taken as marks: P1394L07 over the د of وزاد; P1394L13 over فاننا; P1395L10 over the ح of حيٰوتي; P1397L02 ايامه, L12 over the ع of طعاما, L13 over واصطد; P1398L13 over the second ذلك; P1399L14 under the second مَا; P1399L20 under وانحنى; P1400L09 over وترعرع; P1400L10 a thin stroke over والرمي; P1400L22 over فجهزه; P1401L10 a hook on the first alif of الاغاني.
 - Words set without a visible gap are joined, as before (e.g. فكبرسنه, ولديرثه, المنبروكان, وعصرهذا = وعصره ذا, and in verse بَدَارَبِيْعُ = بَدَا رَبِيْعُ).
 - Nothing waits on the owner.
+
+## Night 430 (P1387L14–P1389L19, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page; nothing added to `emend.json`.
+- P1387L18 فرؤها is the edition's spelling of فرأوها (رؤها is in Night 404, رؤا in Nights 142 and 271). Kept, read fa-raʾawhā, with a note.
+- P1387L15–16 'the men with the men' is kept; P1387L11–12 has 'the men with the merchant ʿAlī'. It may be a slip, but it makes sense; the note gives both.
+- P1388L19 حلّة is read ḥilla, 'encampment': the print sets only the shadda, and 'of the Bedouin' decides it against ḥulla, 'robe'.
+- تختروان is takhtirwān throughout this tale, as in Night 428. Night 262 has takhtarawān; both are in use, and that night was left as it is.
+- 'hādhā min faḍli rabbī' was checked against Qurʾān 27:40.
+- Nothing waits on the owner. Night 431 is next.

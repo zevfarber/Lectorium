@@ -4134,3 +4134,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1412L12 بقى مسألة (masculine verb) is kept and noted. P1413L08 خلق is read as passive, khuliqa; the note gives the other reading. P1413L10 ان تصغر … وتقلّ is read as 'that you make small … and make few'; 'that the mouthful be small and the glance be seldom' has the same letters.
 - Looked up on review, only to confirm citations: Qurʾān 3:104, 30:30; the traditions above; and the ten shares, in an online copy of al-Suyūṭī's collection (no. 231a, from Anas), where several shares are glossed differently and the tenth is obedience, not the pursuit of knowledge.
 - Nothing waits on the owner. Night 444 (from P1413L13) is next.
+
+## Night 444 (P1413L13–P1414L23, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- The reviewer is meant to translate from the Arabic before opening the draft's English. For units 1–11 that order was broken: a listing showed the draft first. Those units were then translated again and compared, but not blind.
+- `emend.json`: P1413L20 قالت → قال before احسنت, clear on the scan; the examiner speaks, as with every other احسنت on these pages.
+- P1413L17–L18 مجانبة, three times and clear on the scan: the 'opposite' of faith ought to be unbelief, not the shunning of it. Kept as printed, with a note.
+- P1413L22 الخصوصية: the draft had 'what is His alone'. Changed to 'special favour' (the standing God gives to those He chooses), which fits better between servanthood and the two handfuls. Still a guess; the note gives both.
+- P1413L22 القبضتين: a tradition of two handfuls, one for Paradise and one for the Fire, is discussed under that name in Ibn Taymiyya's collected fatwas and by al-Albānī (titles seen online, not read in full). The note says 'most likely'.
+- P1413L21 the nine parts of faith are counted as seven 'faith in' and two 'that you believe'; the text does not count them.
+- P1413L19 طهور is read ṭuhūr, 'purity'; ṭahūr, 'purifying', has the same letters.
+- Looked up, only to confirm citations: Qurʾān 78:19, 37:84, 50:33, 33:45–46, 39:22. al-Tirmidhī 3255 was looked up by the drafter. Gabriel's question and the date of Sufyān's death are from memory.
+- Nothing waits on the owner. Night 445 (from P1415L01) is next.

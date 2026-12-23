@@ -3877,3 +3877,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: P1371L17 واسخطه اباه, with a pronoun that is not needed before 'his father'. P1371L21 تعقد الدساكر is read 'great houses are raised'; villages or houses of pleasure are possible. P1371L18 ان is pointed an, the light form, since no noun follows it. P1371L11 'where are humans from the jinn': the women seem to be the jinn.
 - Marks that look wrong, kept as printed and noted: P1371L14 غنّي (the shadda over the ن, for ghaniyy); P1372L14 تَصْلِحُ (usual taṣluḥu) and لِلْوَطيِّ (for li-al-lūṭiyyi); P1373L01 لجَهْلٍ, with a tanwīn before الحكم.
 - Nothing waits on the owner. Night 423 is next; the debate goes on there and §0a may apply again.
+
+## Night 423 (P1373L04–P1374L15, drafted and reviewed 2026-12-23, unattended)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the Night 216, 381, 382, 384, 420, 421 and 422 precedents:** P1373L17–P1373L19, three of the seven lines of the poem the preacher quotes; they describe a man's night with a boy and the filth it leaves on him. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the preacher quotes crude verses about a man lying with a boy." The draft had left out the whole poem (P1373L16–P1374L01); the review narrowed the range, since §0a asks for the smallest one.
+- Kept and translated (judgment, decided meanwhile): the poem's first line (P1373L16), a pun against men who long for backsides, which names no boy; and its last three (P1373L20–P1374L01), on a night with a grown woman, ending in the judgment that the boy is not her equal. They describe nothing done with a boy. The owner may rule the range wider or narrower.
+- No corrections in `emend.json`.
+- Doubtful, kept as printed and noted: P1373L16 الْاِدْبَار is pointed idbār, 'turning back', where the play on words wants adbār, 'backsides'; the kasra is clear on the scan. The idiomatic line follows the sense. P1374L13 صنعت, 'you made', is clear on the 600 ppi scan; ṣabaghti, 'you dyed', may be meant, but the print makes sense, so it is not corrected. P1373L20 حَوْرَاءُ is printed in the nominative where one of the two nouns after bātat needs the accusative.
+- P1373L10 لذه is ladhdha with ه for ة, an edition habit; kept.
+- P1374L09 وجماعة is pointed wa-jamāʿatan, joined to the -nī of annanī; wa-jamāʿatun, after anā, is also possible.
+- Qurʾān references looked up: 9:21, 39:53, 44:54, 56:17–18, 56:22, 56:24 and 76:19. The sayings of the Prophet (women, perfume and prayer; gatherings and trust; deeds and intentions) are noted as handed down from him; the usual form of the first has no 'three'.
+- Library label: the new tale is called 'Abū Suwayd and the Old Woman', after the running header حكاية ابي سويد مع العجوز.
+- Nothing waits on the owner. Night 424 is next.

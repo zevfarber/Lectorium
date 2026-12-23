@@ -4021,3 +4021,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new tale has no heading but ومما يحكى; its title is taken from the running title of P1397.
 - The note on eating snakes was checked: the Ḥanafī, Shāfiʿī and Ḥanbalī schools forbid it, the Mālikī school allows it.
 - Nothing waits on the owner. Night 435 is next.
+
+## Night 435 (P1398L01–P1399L07, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1398L05 وشريك → وشربك, 'your drinking' (two clear dots under the letter on the scan); P1398L14 اللديذة → اللذيذة (no dot over the first ذ; the word is right at P1398L06).
+- P1398L08 الخيرات الحسان is translated 'good and fair things'; the note gives the echo of Qurʾān 55:70, where the words are used of women of Paradise, and says that the feminine plural pronouns point the same way.
+- P1398L18 ادنى هيبة is read as 'the least touch of awe', against اوفى and اتم in the next sentence.
+- P1399L01–02 the proverb (جور السلطان مائة سنة ولا جور الرعية … سنة واحدة) is 'better A than B'. The draft had 'A, and not B', which could be misread.
+- P1399L05 رقى المنبر is read raqiya, 'he mounted', with ى for ي.
+- The running title of P1399 already names the next tale (the merchant of Baghdad and his son Abū al-Ḥasan). This night does not reach it, and its title stays as in Night 434.
+- Nothing waits on the owner. Night 436 is next.

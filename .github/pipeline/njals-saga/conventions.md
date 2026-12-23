@@ -22,6 +22,12 @@ Record: `../text-sources.json`.
 | Þorgeirr Ljósvetningagoði | Þorgeirr, goði of the Ljósavatn people |
 | Víga-Hrappr | Killer-Hrappr |
 | Brennu-Flosi | Burner-Flosi |
+| Haraldr gráfeldr | Haraldr Grey-Cloak |
+| Eiríkr blóðøx | Eiríkr Blood-Axe |
+| Haraldr hárfagri | Haraldr Fair-Hair |
+| Ǫzurr tóti | Ǫzurr Tóti (meaning unknown; not Hrútr's uncle) |
+| hirð / hirðmaðr / hirðvist | court, court-man, court-lodging (`l`); retinue, retainer, a place in the retinue (`i`) |
+| lopt | loft (`l`); upper room (`i`) |
 | Sigvatr rauði | Sigvatr the Red |
 | Þorsteinn rauðr | Þorsteinn the Red |
 | Óláfr hvíti | Óláfr the White |

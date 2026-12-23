@@ -22,6 +22,19 @@ Record: `../text-sources.json`.
 | Þorgeirr Ljósvetningagoði | Þorgeirr, goði of the Ljósavatn people |
 | Víga-Hrappr | Killer-Hrappr |
 | Brennu-Flosi | Burner-Flosi |
+| Sigvatr rauði | Sigvatr the Red |
+| Þorsteinn rauðr | Þorsteinn the Red |
+| Óláfr hvíti | Óláfr the White |
+| Sigurðr ormr-í-auga | Sigurðr Snake-in-the-Eye |
+| Ragnarr loðbrók | Ragnarr Shaggy-Breeches |
+| Auðr djúpúðga | Auðr the Deep-Minded |
+| Ketill flatnefr | Ketill Flat-Nose |
+| Bjǫrn buna | Bjǫrn Buna (meaning unknown) |
+| Bjǫrn gullberi | Bjǫrn Gold-Bearer |
+| lǫgrétta | the lǫgrétta (`l`), the Law Council (`i`) |
+| Rangæingabúð | the booth of the Rangá people |
+
+Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 
 ## Do not give away
 "Brennu-" in the title and the saga's name tell the reader there is a burning. Say no more about who, when or why in any `about` or early note.

@@ -7,3 +7,4 @@
 - 2026-12-23 · njals-saga-003, 004 · clear misprints corrected in the established text (README rule 5b); the unit's note opens with the print's reading:
   13.15 `að segja` → `at segja`; 13.25 `at þá høggr stórt` → `at þú høggr stórt` (part 003); 15.8 `“Þat, vil ek,”` → `“Þat vil ek,”` (part 004).
 - 2026-12-23 · njals-saga-005 · 20.22 `eigi` is supplied by editors against the manuscripts and stands in the print without a bracket. Decided: kept; the drafter's note says so.
+- 2026-12-23 · njals-saga-001 · decided, nothing waits: Þrándargil (5.5) stands as printed; the editor's own guess, Hrútagil, is only in the note, because it is an emendation, not a misprint. "leiddi til arfs" (6.14) follows the editor, and the note says others read it differently.

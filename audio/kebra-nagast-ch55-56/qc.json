@@ -1,0 +1,268 @@
+{
+ "story": "kebra-nagast-ch55-56",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 29,
+ "generated": "2026-12-23T07:46:29Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1504,
+   "heard": "Hamsawam, Mr Belentazad, ta façade a été oublier.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ኀምሳ ወኀምስቱ ፡ በእንተ ፡ ዘተፈሥሑ ፡ ሰብአ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Et vous avez appris le nombre de gens qui ont été élevé par les élevéres et les élevéres  et qui ont été élevé par les élevéres et les élevéres.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአኀዙ ፡ ዕንዚራተ ፡ ወነፍኁ ፡ ቀርነ ፡ ወከበሮ ፡ ወብዕዛ ፡ ወበቃለ ፡ ማሕሌቶሙ ፡ ወፍሥሓሆሙ ፡ ተሀውከት ፡ ወደምፀት ፡ ፈለገ ፡ ግብጽ ፡ ወኀብሩ ፡ ምስሌሆሙ ፡ ውውዓ ፡ ወማሕሌት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1224,
+   "heard": "et le pays, comme l'Etat, a été étendu pour étudier le leur âme,  et l'Etat a été décédé pour faire le karma de sa faute,  et l'élément du pays a été étendu pour étudier le leur âme,  et l'élément du pays a été étendu pour étudier le leur âme,",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወወድቁ ፡ ጣዖታቲሆሙ ፡ ዘገብሩ ፡ በእደዊሆሙ ፡ አምሳለ ፡ ሰብእ ፡ ወከልብ ፡ ወድመት ፡ ወዓዲ ፡ ማኅፈደ ፡ ነዋኃት ፡ ወእለ ፡ ምስሌሆሙ ፡ አምሳለ ፡ አንስርት ፡ ዘወርቅ ፡ ወብሩር ፡ ወድቁ ፡ ወተቀጥቀጡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1584,
+   "heard": "L'appel de l'appel de l'aérosse n'est pas un peu mal.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ከመ ፡ ፀሐይ ፡ ታበርህ ፡ ወእምግርማሃ ፡ ይደነግፁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "Merci d'avoir regardé cette vidéo.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወአልበስዋ ፡ አልባሲሃ ፡ ወጾሩ ፡ ሞጻሃ ፡ ቅድሜሃ ፡ ወአንበርዋ ፡ ዲበ ፡ ሰረገላ ፡ ነጺፎሙ ፡ ሜላተ ፡ ታሕቴሃ ፡ ወፀፊሮሙ ፡ ሜላተ ፡ በመልዕልቴሃ ፡ ወይሔልዩ ፡ ማሕሌተ ፡ በቅድሜሃ ፡ ወበድኅሬሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1542,
+   "heard": "et n'oubliez pas de me faire partie du travail comme vous l'avez fait et que vous avez marié tout le monde.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወተንሥኡ ፡ ሰረገላትኒ ፡ ከመ ፡ ቀዲሙ ፡ ወጌሡ ፡ በጽባሕ ፡ እንዘ ፡ ይሔልዩ ፡ ላቲ ፡ ወተላዐሉ ፡ ኵሎሙ ፡ መጠነ ፡ እመት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Enzoe Astafan,  et Moussabaabih Raghibs,  a la fousbe qui a donné la fousbou et de la fousbou à la laout et de Sagad.  Et Moussabaabih Raghibs,  et Enzoe Ter-Rawth,  qui a une fousbou,",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እንዘ ፡ ያስተፋንውዎሙ ፡ ሰብአ ፡ ብሔረ ፡ ግብጽ ፡ ኀለፉ ፡ በቅድሜሆሙ ፡ ከመ ፡ ጽላሎት ፡ ወሰገዱ ፡ ሎሙ ፡ ሰብአ ፡ ብሔረ ፡ ግብጽ ፡ እስመ ፡ ርእይዋ ፡ እንዘ ፡ ትረውጽ ፡ ከመ ፡ ፀሐይ ፡ በውስተ ፡ ሰማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1497,
+   "heard": "Et que ce soit le roi et le roi, c'est que ce n'est pas un roi, mais un roi qui s'accorde à la paix.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወኵሎሙ ፡ ይረውጹ ፡ በሰረገላ ፡ እንዘ ፡ ይረውጹ ፡ በቅድሜሃ ፡ ወበድኅሬሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1188,
+   "heard": "Vous avez appris à ce que le Baha'at aéricité est un biais pour le Baha'at,  et il a une chance de faire le biais pour l'Israël.  Mais il n'a pas encore le courage de la maire de la Baha'at.  Il n'a pas le courage de la maire de la maire de la maire de la Baha'at.  Il a eu le courage de la maire de la Baha'at.  Il a eu le courage de la maire de la maire de la maire de la Baha'at.  L'israël a déjà vu cette situation.  Il a humilé.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወበጽሑ ፡ ባሕረ ፡ አልአሕመር ፡ እንተ ፡ ይእቲ ፡ ባሕረ ፡ ኢርትራ ፡ እንተ ፡ ተሠጥቀት ፡ በእደ ፡ ሙሴ ፡ ወኬዱ ፡ ደቂቀ ፡ እስራኤል ፡ ውስተ ፡ መዓምቅቲሃ ፡ ዐቀበ ፡ ወቍልቍለ ፡ እስመ ፡ ኢተውህበት ፡ አሜሃ ፡ ለሙሴ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወበእንተዝ ፡ ጠግዐ ፡ ማይ ፡ አረፍት ፡ በይምን ፡ ወአረፍት ፡ በፅግም ፡ ወአኅለፎሙ ፡ ለእስራኤል ፡ ምስለ ፡ እንስሳሆሙ ፡ ወደቂቆሙ ፡ ወአንስቲያሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.13,
+   "heard": "Et il s'agit d'enlever le maitre et de réparer le maitre.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ዐደዉ ፡ ባሕረ ፡ ተናገሮ ፡ እግዚኣብሔር ፡ ወወሀቦ ፡ ታቦተ ፡ ኪዳን ፡ ምስለ ፡ መጽሐፈ ፡ ሕግ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1235,
+   "heard": "Mais sur ce, la sœur de l'Ontahabuh est une très grande sœur, et cela va bien bien revoir les vulgarités de la sœur.  La sœur de l'Ontahabuh est une sœur qui est une sœur de la sœur, et qui est une sœur de la sœur.  La sœur de l'Ontahabuh est une sœur de la sœur, et qui est une sœur de la sœur.  et de la ville de l'Ati Bahrini.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተዐዱ ፡ ጽዮን ፡ ቅድስት ፡ ምስለ ፡ እሊአሃ ፡ አሜሃ ፡ እንተ ፡ ኀቤሃ ፡ እንዘ ፡ ይሔልዩ ፡ ማሕሌተ ፡ በመሰንቆ ፡ ወበዕንዚራት ፡ ባሕርኒ ፡ ተቀበለቶሙ ፡ እንዘ ፡ ታንፈርዕጽ ፡ መዋግዲሃ ፡ ከመ ፡ ሶበ ፡ ይትበተኩ ፡ አድባር ፡ ነዋኃት ፡ ወከመ ፡ ድምፀ ፡ አንበሳ ፡ ዘይጥሕር ፡ ከማሁ ፡ በገንሕ ፡ ትደምፅ ፡ ወከመ ፡ ነጐድጓደ ፡ ክረምተ ፡ ደማስቆ ፡ ወኢትዮጵያ ፡ ሶበ ፡ ይዘብጦን ፡ መብረቅ ፡ ለደመናት ፡ ከማሁ ፡ ታንጐደጕድ ፡ ወኀብረ ፡ ነጐድጓድ ፡ ምስለ ፡ ዕንዚራት ፡ ወሰገደት ፡ ላቲ ፡ ባሕርኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1369,
+   "heard": "Et si vous avez des points de la vie, vous pouvez vous donner des points de la vie  quand vous avez des points de la vie, vous pouvez vous donner des points de la vie",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወእንዘ ፡ ይትሀወክ ፡ መዋግዲሃ ፡ ከመ ፡ አድባር ፡ ተለዐለ ፡ ሰረገላቲሆሙ ፡ መልዕልተ ፡ መዋግድ ፡ መጠነ ፡ ሠለስቱ ፡ እመት ፡ ወበዜማ ፡ ማሕሌቶሙ ፡ መንክር ፡ ተላህያ ፡ ለባሕር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1297,
+   "heard": "« On était là à l'éthique ou à l'éthiopie !  Ce sont les étapes et les problèmes que nous chuchons,  les PA-Étapes, les Gants et les Amis !  Ce sont les idées et les Gubbs !  Nous le sommes dans les rues !  Nous avons dit que nous serons là pour les pays !  Nous avons appris à l'éthique,  et nous avons monté la portée,  et nous avons des civils !",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወኮነ ፡ ፍሥሓ ፡ ለባሕረ ፡ ኢርትራ ፡ ወለሰብአ ፡ ኢትዮጵያ ፡ ወወፅኡ ፡ ባሕረ ፡ ወተፈሥሑ ፡ ፈድፋደ ፡ እምነ ፡ እስራኤል ፡ ሶበ ፡ ይወፅኡ ፡ እምግብጽ ፡ ወበጽሑ ፡ አንጻረ ፡ ደብረ ፡ ሲና ፡ ወኀደሩ ፡ ውስተ ፡ ቃዴስ ፡ ወበህየኒ ፡ እንዘ ፡ ይሴብሑ ፡ መላእክት ፡ ወያኀብሩ ፡ ስብሐቶሙ ፡ መንፈሳዊያን ፡ ምስለ ፡ ደቂቀ ፡ መሬታዊያን ፡ በማሕሌት ፡ ወበመዝሙር ፡ በከበሮ ፡ ወበትፍሥሕት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1312,
+   "heard": "Et il faut qu'il soit en train de faire des choses et de l'inquiétation de l'Ethiopie.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወእምሂየ ፡ ጸዐኑ ፡ ሰረገላቲሆሙ ፡ ወተንሥኡ ፡ ወሖሩ ፡ ወኀለፍዋ ፡ ለብሔረ ፡ ምድያም ፡ ወበጽሑ ፡ ሀገረ ፡ ቤሎንቶስ ፡ እንተ ፡ ሀገረ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Et l'on a tué comme un p'tit roi et on a tué un grand grand-père dans l'Église de Saint-Bendien  dans lesquels on a tué le roi avec la comme un grand-père comme un grand-père à l'Église de Saint-Mémi",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወተፈሥሑ ፡ በህየኒ ፡ ወአዕረፉ ፡ እስመ ፡ ደወለ ፡ ብሔሮሙ ፡ በጽሑ ፡ በክብር ፡ ወበፍሥሓ ፡ ዘእንበለ ፡ ፃማ ፡ በፍኖት ፡ በሰረገላ ፡ ነፋስ ፡ ምስለ ፡ ኀይለ ፡ ሰማይ ፡ ወሚካኤል ፡ ሊቀ ፡ መላእክት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1424,
+   "heard": "Les sous-titres sont sous-titres pour la communauté d'Amara.org",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወተፈሥሑ ፡ ኵሎሙ ፡ አድያመ ፡ ኢትዮጵያ ፡ እስመ ፡ ታበርህ ፡ ጽዮን ፡ ኀበ ፡ በጽሐት ፡ ከመ ፡ ፀሐይ ፡ በውስተ ፡ ጽልመት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1588,
+   "heard": "J'aimerais que vous puissiez en parler avec moi.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ኀምሳ ወስድስቱ ፡ በእንተ ፡ ግብአተ ፡ ሳዶቅ ፡ ካህን ፡ ውሂቦ ፡ ሞፃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1252,
+   "heard": "Les gens de l'Assemblée de l'Ontario ont dit que les gens de l'Assemblée de l'Ontario ont une cause pour les enfants qui ont des droits, mais nous l'avons vu.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ገብአ ፡ ሳዶቅ ፡ ካህን ፡ ኀበ ፡ ሰሎሞን ፡ ንጉሥ ፡ ወረከቦ ፡ እንዘ ፡ ይቴክዝ ፡ አውሥኦ ፡ ንጉሥ ፡ ለሳዶቅ ፡ ካህን ፡ ወይቤሎ ፡ አመ ፡ ትመጽእ ፡ ንግሥት ፡ አስተርአየኒ ፡ ከመዝ ፡ በሌሊት ፡ ከመ ፡ ዘእቀውም ፡ ውስተ ፡ ቀመራ ፡ ለኢየሩሳሌም ፡ ወረደ ፡ ፀሐይ ፡ እምሰማይ ፡ ውስተ ፡ ብሔረ ፡ ይሁዳ ፡ ወአብርሃ ፡ ፈድፋደ ፡ ወጐንዲያ ፡ ዐረበት ፡ ወአብርሀት ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ወኢገብአት ፡ ዳግመ ፡ ውስተ ፡ ብሔረ ፡ ይሁዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1182,
+   "heard": "Le combat de l'Etat est en train de se dérouler et de se dérouler en plus de la France et de l'Israël.  Le combat de l'Israël est en train de se dérouler en plus de la France et de l'Israël.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ወረደ ፡ ፀሐይ ፡ እምሰማይ ፡ ውስተ ፡ ብሔረ ፡ ይሁዳ ፡ ወአብርሃ ፡ ፈድፋደ ፡ እምቀዲሙ ፡ ወተሀየይዎ ፡ እስራኤል ፡ ወፈቀዱ ፡ ይድፍኑ ፡ ብርሃኖ ፡ ወሠረቀ ፡ እንተ ፡ መትሕተ ፡ ምድር ፡ እንተ ፡ እምኀበ ፡ ኢተሐዘብዎ ፡ ወአብርሃ ፡ ለብሔረ ፡ ሮሜ ፡ ወለብሔረ ፡ ኢትዮጵያ ፡ ወእምድኅሬሁ ፡ ለኵሎሙ ፡ እለ ፡ አምኑ ፡ ቦቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Et même si il n'y a que les gens qui ont été venus, il faut bien savoir que tout ça est un des deux.  Réalisé par le programme C'est un film qui est un film qui a été réalisé par l'analyse.  Et il y a beaucoup d'entreprises qui ont été réalisées par le programme C'est un film qui a été réalisé par le programme C'est un film qui a été réalisé par l'analyse.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ሳዶቅ ፡ ካህን ፡ ወይቤ ፡ እግዚእየ ፡ ለምንት ፡ ዘኢነገርከኒ ፡ ቀዲሙ ፡ ዘከመዝ ፡ አርአያ ፡ ዘርኢከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1606,
+   "heard": "Arad khanilab rakya",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "አርዐድከኒ ፡ ለብረክየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1279,
+   "heard": "On ne peut pas dire qu'on est venu de l'Église, mais on peut dire qu'on est venu de l'Église.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ ደቂቅነ ፡ ለእመ ፡ ነሥእዋ ፡ ለእግዝእትነ ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1533,
+   "heard": "Et on peut nous dire qu'il n'y a pas de problème.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ንጉሥ ፡ ወይቤሎ ፡ ተረስዐ ፡ ጥበብነ ፡ ወተደፍነ ፡ ኅሊናነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1236,
+   "heard": "Mais on a pas de la même chose à dire, et on a un peu de la même chose à dire, mais on a un peu de la même chose à dire.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "በአማን ፡ አምሳሊሃ ፡ ለፀሐይ ፡ ጽዮን ፡ ቅድስት ፡ ዘአስተርአየኒ ፡ አሜሃ ፡ እንዘ ፡ ሀሎኩ ፡ ንዉምየ ፡ ምስለ ፡ ንግሥተ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1539,
+   "heard": "Et si vous avez des choses à dire, vous pouvez vous dire que vous avez des choses à dire.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ንግረኒ ፡ እስኩ ፡ ትማልም ፡ ሶበ ፡ ትነሥእ ፡ ልብሳ ፡ ተውንያ ፡ ዘቃማ ፡ እምላዕሌሃ ፡ ለጽዮን ፡ ኢጠየቀኑ ፡ ህላዌሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1243,
+   "heard": "Aux à Sadoq, Web Al-Burgzil, le seigneur, salastulibs, bahabiaan, sa r'gogne tala'liha, wa'al-basko' an-tawab kani wa'am s'ar'goghabik.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ሰዶቅ ፡ ወይቤ ፡ አልቦ ፡ እግዚኦ ፡ እስመ ፡ ሠለስቱ ፡ ልብስ ፡ በኀቤሃ ፡ ነሣእኩ ፡ እንተ ፡ ላዕሌሃ ፡ ወአልበስክዋ ፡ እንተ ፡ ወሀብከኒ ፡ ወአምጻእኩ ፡ ኀቤከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1427,
+   "heard": "Et il faut que ce soit le plus important pour les autres.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ሖርኬ ፡ አፍጥን ፡ ነጽሮታ ፡ ለእግዝእትነ ፡ ወርእያ ፡ ጥዩቀ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1281,
+   "heard": "A plus, on se demande de l'envoyer unfera l'accès des canons.  C'est la première fois que je suis venu sontrer pour qu'on apprécie le mode de satellite.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወነሥአ ፡ መራኁተ ፡ ሰዶቅ ፡ ካህን ፡ ወሖረ ፡ ወፈትሐ ፡ ኀዋኅወ ፡ ቤተ ፡ መቅደስ ፡ ወአፍጠነ ፡ ነጽሮ ፡ ወኀሢሠ ፡ ወአልቦ ፡ ዘረከበ ፡ ዘእንበለ ፡ ዕፀወ ፡ ለውሕ ፡ ጥጉዓን ፡ በአረፍተ ፡ ምንባሪሃ ፡ ለጽዮን ፡ ዘአስተማሰለ ፡ አዛርያስ ፨"
+  }
+ ],
+ "residuePct": 96.55
+}

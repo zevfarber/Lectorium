@@ -1,0 +1,313 @@
+{
+ "story": "kebra-nagast-ch51-52",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 33,
+ "generated": "2026-12-23T07:28:16Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.137,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ኀምሳ ወአሐዱ ፡ ኀበ ፡ ዘይቤሎ ፡ ለሳዶቅ ፡ ካህን ፡ ሑር ፡ ወአምጽእ ፡ ውእተ ፡ ልብሰ ፡ ዘላዕሌሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Le plus important est que l'on puisse se réagir pour la paix, pour qu'on ne soit pas en train de se réagir pour la paix.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለሳዶቅ ፡ ካህን ፡ ሖር ፡ አምጽእ ፡ ውእተ ፡ ልብሰ ፡ ዘላዕሌሃ ፡ ለጽዮን ፡ ወንሣእ ፡ ለከ ፡ ዘንተ ፡ ልብሰ ፡ ዘይኄይስ ፡ እምኔሁ ፡ ወአልብሳ ፡ መልዕልተ ፡ ክልኤቱ ፡ ዘታሕቴሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Et je ne sais pas comment faire de l'eau, mais je ne sais pas comment faire de l'eau.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወውእቱ ፡ ልብስ ፡ ዘዐሥቅ ፡ ወርቀ ፡ ቄፋዝ ፡ ዝብጦ ፡ ወእኑም ፡ በስህቦ ፡ ወአኮ ፡ ዘፍትሎ ፡ ዘሜላት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "Les familles qui ont été affrontées à la vie et à la fin des années,  ce sont ces familles qui ont été affrontées à la vie et qui ont été affrontées à la fin des années,",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወኀምስቱ ፡ እሞጻሃ ፡ ለጽዮን ፡ አናጹት ፡ ወዐሠርቱ ፡ አምሳለ ፡ ነፍስቶሙ ፡ ዘገብሩ ፡ ቤዛሆሙ ፡ መኳንንተ ፡ ኢሎፍሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1411,
+   "heard": "Et je vous remercie pour votre soutien et pour votre soutien.  Je vous remercie pour votre soutien et pour votre soutien.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወእምጸናጽል ፡ አምሳለ ፡ ወርቅ ፡ ዘወፅአ ፡ እምደረ ፡ ቃዴስ ፡ ዘተአዘዞ ፡ ለሙሴ ፡ በሲና ፡ ከመ ፡ ይግበር ፡ ጸናጽለ ፡ ውስተ ፡ ልብሰ ፡ አሮን ፡ እኁሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "et s'envoient et s'envoient, et s'envoient pour la première fois.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአስተጋብኦን ፡ ውስተ ፡ ልብሳ ፡ ለጽዮን ፡ ወሰድ ፡ ሎቱ ፡ ለወልድየ ፡ ዳዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1471,
+   "heard": "C'est pour ça que je veux vous dire que vous êtes dans le monde.  Je vous invite à vous parler de ce qui s'est passé.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትቤ ፡ እሙ ፡ በመልእክተ ፡ ተምሪን ፡ ገብራ ፡ ሀበነአ ፡ እምዘፈረ ፡ ልብሳ ፡ ለጽዮን ፡ ከመ ፡ ናምልካ ፡ ኪያሃ ፡ ንሕነ ፡ ወእለ ፡ እምታሕቴነ ፡ ወኵሉ ፡ መንግሥትነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Et il faut que je ne fasse pas de la faute de la femme qui est la même femme que moi.  Je ne veux pas que je fasse de la faute de la femme qui est la même femme que moi.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ሀቦ ፡ ወበሎ ፡ ንሥኣአ ፡ አምልካ ፡ ለዛቲ ፡ ልብሰ ፡ ጽዮን ፡ እስመ ፡ ለአከት ፡ እምከ ፡ በእንተዝ ፡ ወለሊከኒ ፡ ትቤ ፡ ሀበነ ፡ ዘናመልክ ፡ እምዘፈረ ፡ ልብሳ ፡ ከመ ፡ ኢናምልክ ፡ ባዕደ ፡ ከመ ፡ አሕዛብ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1356,
+   "heard": "Merci d'avoir regardé la vidéo.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወጽዮንሂ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ትኩንከ ፡ መርሐ ፡ በኀበ ፡ ሀለውከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1443,
+   "heard": "Et pour les gens qui ont le droit de se faire de l'église,  et pour vous, les gens qui vous ont le droit de se faire de l'église,",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወለነሰ ፡ ሀለወት ፡ ወትረ ፡ ኀቤነ ፡ ወኢናስተጠናቅቅ ፡ አክብሮታ ፡ ወአንትሙሰ ፡ እንዘ ፡ ኢሀለወት ፡ ኀቤክሙ ፡ ታከብርዋ ፡ በአስተጠናቅቆ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.118,
+   "heard": "Le son de la ville de Loup et l'Avegheir, c'est le poids de l'État que le prophet Amoué a évoqué,  et que le son de la ville de Loup et l'État a été connu,  et le son de la ville de Loup et l'État a été connu.  Le son de la ville de Loup et l'État a été connu.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይቤሎ ፡ እግዚኣብሔር ፡ ለኤሊ ፡ ካህን ፡ በአፈ ፡ ሳሙኤል ፡ ነቢይ ፡ አነ ፡ ፈቀድኩ ፡ ከመ ፡ ትንበሩ ፡ አንተ ፡ ወቤተ ፡ አቡከ ፡ ከመ ፡ ትዕጥኑ ፡ ታቦተ ፡ ሕግየ ፡ ወትንበሩ ፡ ቅድሜየ ፡ እስከ ፡ ለዓለም ፡ ወይእዜሰ ፡ ተነሳሕኩ ፡ እመይጥ ፡ ገጽየ ፡ እምኔከ ፡ እስመ ፡ ተዐውሮ ፡ ተዐወርከ ፡ ላዕለ ፡ መሥዋዕትየ ፡ ወአፍቀርከ ፡ ደቂቅከ ፡ እምኔየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Et puis ça fait qu'il a plu de l'hiver et de l'étranger.  Mais du coup...",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይእዜሰ ፡ ለዘ ፡ አክበረኒ ፡ ኣከብሮ ፡ ወለዘ ፡ አስተሐቀረኒ ፡ ኣስተሐቅሮ ፡ ወእስዕር ፡ ኵሎ ፡ ዘርእከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1465,
+   "heard": "Wazen t'as zayb i b'en t'as as t'a wa rooli wa uyan.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ዘይቤ ፡ በእንተ ፡ ዘአስተሐቀርዎ ፡ ሌዋውያን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1428,
+   "heard": "Et les femmes de la salle de l'amour et de l'amour sont en train de se faire entrer.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወበሎ ፡ ንሣእአ ፡ ዘንተ ፡ ልብሳ ፡ ለጽዮን ፡ ወዘንተኒ ፡ ሞጻ ፡ ይኩኖ ፡ ህየንቴሃ ፡ ለጽዮን ፡ ወአንብሮ ፡ ውስተ ፡ ደብተራከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1324,
+   "heard": "Et on va s'exprimer au nom du premier ministre de l'Etat.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወሶበኒ ፡ ትምሕል ፡ ወታምሕል ፡ መሐል ፡ ወአምሕል ፡ ባቲ ፡ ከመ ፡ ኢትዝክር ፡ አስማተ ፡ ባዕድ ፡ አማልክተ ፡ አሕዛብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1495,
+   "heard": "et le plus important c'est que vous puissiez être un joueur de la Suédois,  et que vous puissiez être un joueur de la Suédois.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወሶበኒ ፡ ትሠውዕ ፡ አንጺረከ ፡ ለኀቤነ ፡ ሡዕ ፡ ለኢየሩሳሌም ፡ ወለጽዮን ፡ ቅድስት ፡ ወሶበኒ ፡ ትጼሊ ፡ አንጺረከ ፡ ለኢየሩሳሌም ፡ ለኀቤነ ፡ ጸሊ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.174,
+   "heard": "On va voir ce qu'il y a dans la salle.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ኀምሳ ወክልኤቱ ፡ ኀበ ፡ ዘሖረ ፡ ሳዶቅ ፡ ካህን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1516,
+   "heard": "Et il a été réveillé à l'hôpital de l'Hôpital de l'Église de la Salle de l'Église.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ሳዶቅ ፡ ካህን ፡ ወወሀቦ ፡ ልብሳ ፡ ለጽዮን ፡ ወአዘዘ ፡ ኵሎ ፡ ዘነገሮ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "Et vous avez pu voir le plus grand tour de l'église,  et vous avez pu voir le plus grand tour de l'église.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወተፈሥሐ ፡ ዳዊት ፡ ወልደ ፡ ሰሎሞን ፡ በእንተዝ ፡ ወአንከረ ፡ ወአስተብፅዐ ፡ ፈድፋደ ፡ ወይቤ ፡ ዛቲ ፡ ትኩነኒ ፡ እግዝእትየ ፡ በተአምኖታ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Et au soir de la nuit, il y a des choses qui sont très importantes pour les gens.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ አዛርያስ ፡ ወይቤ ፡ በቅድመ ፡ አቡሁ ፡ ተፈሣሕከ ፡ በልብስ ፡ ወእፎ ፡ ፈድፋደ ፡ እምተፈሣሕከ ፡ በእግዝእተ ፡ ልብስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Et il faut que l'on ne se fasse pas de l'éteint et qu'on ne peut pas dire qu'on est un héros.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ አቡሁ ፡ በአማን ፡ እምተፈሥሐ ፡ በእግዝእተ ፡ ልብስ ፡ ወእምቀነየነ ፡ ለኵልነ ፡ ሶበ ፡ ኢየሐውር ፡ ብሔሮ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "Il s'est très très froid et il ne sait pas comment c'est faible que le˜l˜mʿlɜm.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለንጉሥ ፡ ሀበኒኬ ፡ ኪዳነ ፡ ከመ ፡ ተሀቦ ፡ ለዝንቱ ፡ ወልድየ ፡ ዘንተ ፡ ንዋየ ፡ እግዝእቱ ፡ ለትሕቢቱ ፡ ወምዕቅብናሁ ፡ ከመ ፡ ይትመሐፀን ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ሎቱ ፡ ወለዘርኡ ፡ እምድኅሬሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "Et le plus dur de la vie de ce pays,  est le temps de l'église et le temps de la vie de tous lesquels je veux.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወዓሥራትኒ ፡ ከመ ፡ ተሀቦ ፡ ወሀገረ ፡ ምስካይኒ ፡ ከመ ፡ የሀቦ ፡ በውስተ ፡ መንግሥትከ ፡ ወለዐሥራተ ፡ አህጉርኒ ፡ በኵሉ ፡ መንግሥቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1345,
+   "heard": "Et je ne veux pas que tu sois le maire et le grand-mère de ta vie,  et que tu sois le maire et le grand-mère de ta vie,  et que tu sois le maire et le grand-mère de ta vie,",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወውእቱኒ ፡ ከመ ፡ ይኩንከ ፡ ካህነ ፡ ወራእየ ፡ ወነቢየ ፡ ወመሃሬ ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ወቀባኤ ፡ ቅብአ ፡ መንግሥትኒ ፡ ለደቂቅከ ፡ ወለደቂቀ ፡ ደቂቅከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2434,
+   "heard": "Au revoir !",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ኦሆ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1474,
+   "heard": "Et vous avez appris à la fin de votre tournage,  vous avez appris à la fin de votre tournage,",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወተካየዱ ፡ ወነሥአ ፡ እምኀበ ፡ አቡሁ ፡ ሞጻ ፡ ወልብሳ ፡ ለጽዮን ፡ ወቃማ ፡ ዘወርቅ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1566,
+   "heard": "et ils ont aussi été venus de s'occuper de la fin de la fin.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወጸዐኑ ፡ ከመ ፡ ይሖሩ ፡ ሰረገላተ ፡ ወአፍራሰ ፡ ወአብቅልተ ፡ ወተሠርሐ ፡ ፍኖቶሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1304,
+   "heard": "Et je vous ai mis à l'enjeu pour voir ce que vous avez fait.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አርትዑ ፡ ሐዊረ ፡ እንዘ ፡ ሚካኤል ፡ መልአክ ፡ የሐውር ፡ ቅድመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1599,
+   "heard": "Le premier de la fin de l'année, le premier de la fin de l'année,  s'est annoncé en 2020.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "በባሕርኒ ፡ ስፊሖ ፡ አኬዶሙ ፡ ከመ ፡ የብስ ፡ ወበየብስኒ ፡ ሠጢቆ ፡ ደመና ፡ አንጦሊዖ ፡ ሰወሮሙ ፡ ላህበ ፡ ፀሐይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Je veux que tu aies la façon à l'honneur, mais je veux que tu aies la façon à l'honneur.  Mais quand tu es une fille, tu as une fille, tu as une femme, tu as un mari et tu as un enfant.  Et tous les enfants que tu sais, tu as le droit à l'honneur.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ሰረገላቲሆሙኒ ፡ አልቦ ፡ ዘይስሕቦ ፡ አላ ፡ የሐውር ፡ ለሊሁ ፡ በሰረገላ ፡ ተልዒሎ ፡ እምድር ፡ መጠነ ፡ እመት ፡ እመሂ ፡ ሰብእ ፡ ወእመሂ ፡ አፍራስ ፡ ወእመሂ ፡ አብቅልት ፡ ወእመሂ ፡ ራኵባት ፡ ወኵሎሙ ፡ እለ ፡ ጽዑናን ፡ ይትሌዐል ፡ እምዘባናቲሆሙ ፡ መጠነ ፡ ስዝረ ፡ ብእሲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Qu'il soit à l'aise, qu'il soit à l'aise, qu'il soit à l'aise.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ኵሉ ፡ ንዋየ ፡ ቍስቋሶሙ ፡ ዘጽዑን ፡ ወእለ ፡ ይጼዐኑ ፡ ይትሌዐሉ ፡ መጠነ ፡ ስዝረ ፡ ብእሲ ፡ ወእንስሳኒ ፡ ይትሌዐሉ ፡ መጠነ ፡ ስዝረ ፡ ብእሲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Les autres ont dit qu'il faut qu'il y ait une grosse débit de saison et qu'il ne faut pas se faire tirer à la maison.  Mais il n'a pas le droit de se faire tirer à la maison et qu'il n'a pas le droit de se faire tirer à la maison.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወኵሉ ፡ ይረውጽ ፡ በሰረገላ ፡ ከመ ፡ ሐመር ፡ በውስተ ፡ ባሕር ፡ ሶበ ፡ ያነውኃ ፡ ነፋስ ፡ ወከመ ፡ ጽግነት ፡ በውስተ ፡ አየር ፡ ሶበ ፡ ያሰርሖ ፡ ፍትወተ ፡ ከርሡ ፡ ለበሊዕ ፡ እምአብያጺሁ ፡ ወከመ ፡ ንስር ፡ ሶበ ፡ ያቀልል ፡ ሥጋሁ ፡ በመልዕልተ ፡ ነፋስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1367,
+   "heard": "C'est ce que je veux dire...  ...que je veux dire...  ...que je veux dire...",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ከማሁ ፡ ይረውጹ ፡ በሰረገላ ፡ ዘአልቦ ፡ ቅድመ ፡ ወድኅረ ፡ ዘእንበለ ፡ ተሀውኮ ፡ ይምነ ፡ ወፅግመ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

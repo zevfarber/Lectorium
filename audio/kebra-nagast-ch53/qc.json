@@ -1,0 +1,223 @@
+{
+ "story": "kebra-nagast-ch53",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 24,
+ "generated": "2026-12-23T07:34:53Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1647,
+   "heard": "Hamsa wasa las tuhabatawibba saraga lalai tyubia",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ኀምሳ ወሠለስቱ ፡ ኀበ ፡ ተውህበ ፡ ሰረገላ ፡ ለኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Et abonnez-vous pour la prochaine vidéo !",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበኀበ ፡ ኀደሩሰ ፡ ጋዛ ፡ ይእቲ ፡ ሀገረ ፡ እሙ ፡ ለንጉሥ ፡ ዘወሀባ ፡ ሶበ ፡ ትመጽእ ፡ ኀቤሁ ፡ ንጉሥ ፡ ሰሎሞን ፡ ለንግሥተ ፡ ኢትዮጽያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.13,
+   "heard": "Je suis là pour vous, pour vous, pour vous, pour vous, pour vous !",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወእምህየ ፡ በጽሑ ፡ በአሐቲ ፡ ዕለት ፡ ውስተ ፡ ደወለ ፡ ግብጽ ፡ እንተ ፡ ስማ ፡ ምስሪን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Et pour ce qu'on puisse en faire envers le pays, les Amis de l'Israël sont là, mais ils sont très tentés de faire cela.  Ils ont dit qu'ils ne peuvent pas en faire envers l'Israël, mais ils ne peuvent pas en faire envers l'Israël.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ርእዩ ፡ ደቂቀ ፡ ኀያላነ ፡ እስራኤል ፡ ከመ ፡ በአሐቲ ፡ ዕለት ፡ በጽሑ ፡ ምሕዋረ ፡ ዐሠርቱ ወሠለስቱ ፡ ዕለት ፡ ወኢደክሙ ፡ ወኢርኅቡ ፡ ወኢጸምኡ ፡ ኢሰብእ ፡ ወኢእንስሳ ፡ ወኵሎሙ ፡ ከመ ፡ ዘሶቤ ፡ ጸግቡ ፡ ወሰትዩ ፡ አእመሩ ፡ ወአምኑ ፡ እሙንቱ ፡ ደቂቀ ፡ ኀይል ፡ ከመ ፡ እምኀበ ፡ እግዚኣብሔር ፡ ኮነት ፡ ዛቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1417,
+   "heard": "Il faut que nous puissions faire des étapes pour les hommes.  Mais il faut qu'ils puissent faire des étapes pour les hommes.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወይቤልዎ ፡ ለንጉሦሙ ፡ ናውርድ ፡ ሰረገላተ ፡ እስመ ፡ በጻሕነ ፡ ማየ ፡ ኢትዮጵያ ፡ ዛቲ ፡ ይእቲ ፡ ተከዚ ፡ እንተ ፡ ትወርድ ፡ እምኢትዮጵያ ፡ ወትሰቂ ፡ ፈለገ ፡ ግብጽ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1663,
+   "heard": "et leur mariage de leur mariage, et leur mariage de leur mariage.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአውረዱ ፡ ሰረገላቲሆሙ ፡ ህየ ፡ ወተከሉ ፡ ደባትሪሆሙ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1514,
+   "heard": "Et il a été réveillé à l'heure où il a été réveillé.  Il a été réveillé pour le coup de l'Etat.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ኅቡረ ፡ ደቂቀ ፡ ኀይል ፡ ወሰደዱ ፡ ኵሎ ፡ አሕዛበ ፡ ወይቤልዎ ፡ ለንጉሦሙ ፡ ንንግርከኑ ፡ ነገረ ፡ ለእመ ፡ ትክል ፡ ተዐግሦ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Et il n'y a pas de problème, il n'y a pas de problème, il n'y a pas de problème.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይቤሎሙ ፡ እወ ፡ እክል ፡ ወለእመ ፡ ትቤሉኒ ፡ እስከ ፡ ዕለተ ፡ ሞትየ ፡ ኢያወፅእ ፡ ወኢያወሥእ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1248,
+   "heard": "Le plus grand et le plus grand des émissions de l'Etat,  l'Esprit et l'Esprit,  nous avons pu nous donner de l'argent  pour nous faire de l'argent.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወይቤልዎ ፡ ወረደት ፡ ፀሐይ ፡ እምሰማይ ፡ ወተውህበት ፡ በሲና ፡ ለእስራኤል ፡ ወኮነት ፡ መድኀኒተ ፡ ለዘመደ ፡ አዳም ፡ እምነ ፡ ሙሴ ፡ እስከ ፡ ዘርአ ፡ እሴይ ፡ ወነዋ ፡ ኀቤከ ፡ በፈቃደ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1466,
+   "heard": "...",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ እምኀቤነ ፡ ዘተገብረ ፡ ዝንቱ ፡ አላ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ወአኮ ፡ እምኀቤነ ፡ ዘተገብረ ፡ ዝንቱ ፡ አላ ፡ በፈቃደ ፡ ኬንያሃ ፡ ወገባሪሃ ፡ ኮነ ፡ ከመዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1209,
+   "heard": "Je n'ai pas entendu de vous parler de la crainte d'une éultime éknée Meterick, qui m'a église et qui est dommage.  Je n'ai pas entendu de vous parler de la crainte d'une éknée Messenger, qui m'a église et qui m'a église.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ኪያከ ፡ ኀረየ ፡ እግዚኣብሔር ፡ ወሀገርከ ፡ ሠምረ ፡ ከመ ፡ ትኩን ፡ ላእከ ፡ ለጽዮን ፡ ቅድስት ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወይእቲ ፡ ትኩንከ ፡ መርሐ ፡ እስከ ፡ ለዓለም ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ለእመ ፡ ዐቀብከ ፡ ትእዛዞ ፡ ወገበርከ ፡ ፈቃዶ ፡ ለእግዚኣብሔር ፡ አምላክከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "La parlerise de retrouver son temps,  et de la connaître le temps,  et de la parlerise de renseigner la presse,  et de la parlerise de voir sa présence.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኢትክል ፡ አንተ ፡ አግብኦታ ፡ ለእመ ፡ ፈቀድከ ፡ ወአቡከ ፡ ነሢኦታ ፡ ለእመ ፡ ፈቀደ ፡ እስመ ፡ ለሊሃ ፡ ተሐውር ፡ ኀበ ፡ ፈቀደት ፡ ወኢትትነሣእ ፡ እመንበራ ፡ ለእመ ፡ ኢፈቀደት ፡ ለሊሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "On est à la place de la province, de la ville, de la ville.  On est à la place de la ville.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወነያ ፡ ይእቲ ፡ እግዝእትነ ፡ እምነ ፡ ወመድኀኒትነ ፡ ጸወንነ ፡ ወምስካይነ ፡ ክብርነ ፡ ወመርሶ ፡ መድኀኒትነ ፡ ለእለ ፡ ናሰምክ ፡ ባቲ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1334,
+   "heard": "Le plus grand nombre de personnes qui ont été en train de se faire de l'eau et de l'eau,  et qui ont été en train de se faire de l'eau et de l'eau,",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወቀጸቦ ፡ አዛርያስ ፡ ለኤልምያኖስ ፡ ወይቤሎ ፡ ሖር ፡ አሠንያ ፡ ወአልብሳ ፡ ለእግዝእትነ ፡ ከመ ፡ ይርአያ ፡ ንጉሥነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1231,
+   "heard": "Le gouvernement a annoncé une annonce de l'économie et a annoncé une annonce de l'économie pour le gouvernement.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ሶበ ፡ ተናገረ ፡ አዛርያስ ፡ ደንገፀ ፡ ንጉሥ ፡ ዳዊት ፡ ወአንበረ ፡ ክልኤሆን ፡ እደዊሁ ፡ ውስተ ፡ ልቡ ፡ ወአስተንፈሰ ፡ ሠለስተ ፡ እስትንፋሰ ፡ ወይቤ ፡ አማንኑ ፡ እግዚኦ ፡ ትዜከረነ ፡ በሣህልከ ፡ ለግዱፋን ፡ እለ ፡ መነንከ ፡ ሕዝብ ፡ ከመ ፡ እርአያ ፡ ለማኅደርከ ፡ ንጽሕት ፡ እንተ ፡ በሰማያት ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.153,
+   "heard": "Et vous êtes tous les gens qui vous ont fait des erreurs pour nous,  et vous êtes tous les gens qui vous ont fait des erreurs pour nous,",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወምንተኑ ፡ ነዐስዮ ፡ ለእግዚኣብሔር ፡ በእንተ ፡ ኵሉ ፡ ዘገብረ ፡ ለነ ፡ ሠናያተ ፡ እንዘ ፡ ወኢምንትኒ ፡ በኀቤሁ ፡ ክብረ ፡ ወስብሐተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Je veux que tu puisses le faire, mais je veux que tu puisses le faire.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ከለለነ ፡ በጸጋሁ ፡ ከመ ፡ ናእምር ፡ በምድር ፡ ስብሐቲሁ ፡ ወንግነይ ፡ ኵልነ ፡ ለዕበየ ፡ ዚአሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1333,
+   "heard": "Il n'y a pas eu de la saison, c'est-à-dire qu'il n'y a pas de la saison.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኄር ፡ ውእቱ ፡ ለኅሩያኒሁ ፡ ወሎቱ ፡ ስብሐት ፡ እስከ ፡ ለዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1518,
+   "heard": "Et on s'en fout de la faute comme une faute d'un garçon.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ ንጉሥ ፡ እንዘ ፡ ያንፈርዕፅ ፡ ከመ ፡ ማሕስአ ፡ በግዕ ፡ ወከመ ፡ ሐርጌ ፡ ጽጉበ ፡ ሐሊበ ፡ እሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Bacca, Mafassa, Dawi, Tababu, Bacca, Dematabu, Tahagula, L'Akzia, Bihel.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "በከመ ፡ ፍሥሓ ፡ ዳዊት ፡ አበ ፡ አቡሁ ፡ በቅድመ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1568,
+   "heard": "A s'asseh s'abaggareh wa ta sayyabalabu wa ta lalabaa fuhu",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "አጽሐሰ ፡ በእገሪሁ ፡ ወተሐሠየ ፡ በልቡ ፡ ወተሀለለ ፡ በአፉሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1435,
+   "heard": "et on ne peut pas se faire de la même manière que la paix,  et on ne peut pas se faire de la même manière que la paix,",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወምንተ ፡ እብል ፡ ሚመጠነ ፡ ፍሥሓ ፡ ወሐሤት ፡ በውስተ ፡ ትዕይንተ ፡ ንጉሠ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1466,
+   "heard": "Je vous remercie pour votre soutien.  Je vous remercie pour votre soutien.  Je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ይነግሮ ፡ አሐዱ ፡ ለካልኡ ፡ ወያንፈርዕፁ ፡ ኵሎሙ ፡ ከመ ፡ ጣዕዋ ፡ ላህም ፡ ወይጠፍሑ ፡ እደዊሆሙ ፡ ወያነክሩ ፡ ወይሰፍሑ ፡ እደዊሆሙ ፡ ውስተ ፡ ሰማይ ፡ ወይሰግዱ ፡ በገጾሙ ፡ ውስተ ፡ ምድር ፡ ወያአኵትዎ ፡ ለእግዚኣብሔር ፡ በአልባቢሆሙ ፨"
+  }
+ ],
+ "residuePct": 95.83
+}

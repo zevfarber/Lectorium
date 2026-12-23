@@ -4406,3 +4406,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: jāriya as ‘young woman’; faʿālihi (fiʿālihi would fit); the unnamed feminine subject of tashwī; quwwima as a passive.
 - Looked up: Mālik ibn Dīnār's death (about 748; other dates 744–748), ʿAṭāʾ al-Salīmī, the poem credited to ʿAlī; Qurʾān 8:24, 94:5–6. From general knowledge: the other Basran ascetics and their bynames, Sindbad's island-fish, children's prayers for rain.
 - Nothing waits on the owner. Night 468 (from P1460L14) is next.
+
+## Night 468 (P1460L14–P1463L02, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on pp. 552–553, حكاية الرجل الصالح في بني اسرائيل. The `part` line names both tales. Night 349 has a different tale with a near title.
+- Misprint corrected (`emend.json`): P1461L17 لى الكلام, read فى الكلام. The لى is certain on the 600 ppi scan; بالكلام, also possible, is further from the letters and means the same.
+- Kept, with a note: P1462L19 فرأٰه with a woman as subject; P1461L11 تبريني for tubriʾanī; وايّاكم after a genitive; the verse marks in دُوْنَها, بِرَوْضَة and بِتَسْنِيْم; words run together. سرى (P1462L08) is bare in the print and pointed by us.
+- Our readings: a-fa-tarāhu (the print's fatḥa); al-ṣaghīr as the ‘lesser’ master, beside God; tahallulan as ‘with joy’; the young man with the shroud as perhaps an angel.
+- Looked up by the drafter: Qurʾān 3:106, 5:54, 83:25–28; Abū Yaḥyā as Mālik's byname; the poem credited to Dhū al-Nūn. From general knowledge: his century, nakhkhās, maymūn and mashʾūm, the seller's duty to declare faults, trays and fans of palm leaves, death in prostration as a sign of grace.
+- Nothing waits on the owner. Night 469 (from P1463L03) is next.

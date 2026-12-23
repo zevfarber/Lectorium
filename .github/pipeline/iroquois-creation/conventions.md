@@ -150,3 +150,12 @@ Decided in part 07 (2026-12-23):
 - wăʻhoñwakwataˊkoʼ · "she-took-care-of-him" · iăʻˊtĕⁿʼ "not-at-all" (l), "no, no" / "no indeed" (i) · kariʻhoñˊnĭʼ "it-makes-the-matter".
 - -oñkeni- / -oñki- · "you-and-I" where one of the two is spoken to, otherwise "the two of us".
 - koñwa- · "she … her", one person, never "them".
+
+Decided in part 08 (2026-12-23):
+- Tawiˊskaroⁿʼ, Oteroñtoñniʼˊăʻ · the twins' names, kept in Mohawk in l and i; "the Sapling" may be added in i. With a small letter oteroñtoñniʼˊăʻ is the common noun, "sapling".
+- -ʼĕñn- (marks vary) · "bow" · -iĕⁿʼĕⁿʻhaˊtieʼseʼ "go-about-shooting" · -awĕñˊrie- "wander-about" (perhaps "stir").
+- -niatar- · "lake"; kaniatarăktăˊtieʼ "along-the-lakeside" · -ʻhnek- "water".
+- thăʼtewakatoⁿʻhwĕñdjioñˊnĭʻ · "I-need-it" (l), "I do not want to" (i), with "not" · -noroⁿʻˊkhw- "hold-dear" (l), "be dear to" (i); not "love".
+- Koʻˊ · "here-it-is" · eˊthoʻ also "thus" · nioʻˊ "so-be-it" · Ioteʻhiăʻroñˊtieʻ (final breath) "let-it-go-on-growing".
+- -shakoti- · "they … them", also where Hewitt has "he" (-shako- is "he … her / them").
+- A speech inside a speech: single quotation marks in l and i; t as printed.

@@ -8,8 +8,8 @@
 - Repository size: the full Purāṇa's leaves come to about 1 GB of page images (0.86 MB a leaf). They are fetched a few
   parts ahead rather than all at once, so the repository grows with the work.
 - 2026-12-09: the pilot (001) reads सर्वेंप्यस्मदीया (v. with the gaṇas) with an anusvāra; 002–009 read the same glyph as
-  सर्वे (the blob is joined to the e-hook, unlike the free anusvāra dot). Decided meanwhile: सर्वे. 001 to be corrected
-  at its next touch.
+  सर्वे (the blob is joined to the e-hook, unlike the free anusvāra dot). Decided meanwhile: सर्वे. DONE 2026-12-23:
+  001 corrected.
 - 2026-12-09: in 002 the print numbers the two halves of one anuṣṭubh separately (vv. 40, 41); 009 v. 24 is a lone
   half-verse. Kept the edition's numbers; each such block holds its two pādas on two lines (the pin needs two lines).
 - 2026-12-09 · shiva-purana-013 · BLOCKED: the archive.org scan skips pothi page 108 verso: Satī Khaṇḍa 32 vv. 16b–38 are in no image and not in the OCR · Decided meanwhile: the part is skipped by later firings; the owner (or a session with him) resolves it and sets its status back to todo.
@@ -101,3 +101,5 @@
   verb of speaking), v. 45 दुर्लक्ष्ये (दुर्लक्ष्यो), v. 46 सुरणगस्य (सुरगणस्य, so the Nag reprint).
   Print kept and translated, the likely reading only in the note: v. 20 निर्वीर्य्यमानुषम् (निर्वीर्य्यमायुधम्), v. 26 नारायणेन्दु- (नारायणेन्द्र-), v. 43 ब्राह्मणो न (ब्राह्मणेन).
   v. 19, first line: out of place, nearly the same as v. 20, second line. Sense uncertain, marked "[?]": v. 53 second line (the Liṅga Purāṇa differs there and does not help).
+- 2026-12-23 · shiva-purana-001: clear misprints (README rule 5b), published as printed with the correction in the unit's note: v. 31 मुनिर्शादूल → मुनिशार्दूल,
+  v. 34 शिंवोहमिति → शिवोहमिति. Likely: v. 38 क्रियंते (क्रियते).

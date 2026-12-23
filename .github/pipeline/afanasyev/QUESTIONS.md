@@ -398,3 +398,9 @@
 - «назавтрее»: the stress наза́втрее is given by analogy with наза́втра. «пропилъ», «пропили» have two accepted stresses; the glossary gives both. Worth a listen.
 - One older glossary entry had a wrong stress and was corrected: «все-таки» → всё́-таки. Meaning unchanged.
 - The title “Misery”, provisional until now, is kept. The notes on the merchant estate (2), name-days (12), the tavern (42) and Горе-Злочастіе (38) rest on general knowledge.
+
+## 2026-12-23 · gore-2 (no. 34, part 2 of 2) published
+- «уподчивалъ» → употчевал, «разстаться» → расстаться, «имянины» → именины in the modern line and the voice; «посмотри-ко», «кажной», «до тла», «по старому, по прежнему» keep their form.
+- «наѣдками»: the stress нае́дками is by analogy; no dictionary consulted has the word. Worth a listen.
+- «посмотри-ко, Горе» (p. 161): the print’s mark after «ко» looks like a point and is taken as a comma, as the source file says.
+- The notes on the gold coin (16), name-days (27), mead (34), the shut-in boaster of other tales (65) and Novgorod province (69) rest on general knowledge.

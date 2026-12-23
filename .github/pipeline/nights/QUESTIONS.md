@@ -3764,3 +3764,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Medium: P1355L03 اتزوّجك; P1359L09 فى (a nick under the bowl, no dots); P1360L12 شهر زاد. Low: P1361L15 الْكَأْسَ (the mark over the hamza is broken; taken as a sukūn).
 - Stray marks not transcribed: over the ر of يقدروا P1357L03, the س of احسن P1359L01, the ف of فقال P1359L20, the alif of مَا P1361L04; the dash under the ز of وَنَازَعْتُهُ P1361L15.
 - Nothing waits on the owner.
+
+## Night 412 (P1353L08–P1354L19, drafted 2026-12-23, unattended)
+- Library label: `Night 412 · Al-Mubarrad and the Madman ends / Abū Bakr al-Anbārī and the Monk ʿAbd al-Masīḥ begins`. The Arabic title is the page headline of vol. 2 pp. 444–445 (حكاية ابي بكر بن محمد الانباري في امر العشق مع عبد المسيح الراهب). Nights 413 and 414 should use the same name.
+- Two corrections in `emend.json`, both checked on the page: P1353L10 عليها → عليه (the dead man; P1353L06 has عليه in the same words); P1353L17 نرية → قرية.
+- Kept as printed and noted: مالم and فلماقدر as one word; the second وقال after فلما (P1354L10), so that 'when' has no clear main clause.
+- Doubtful, decided meanwhile: ما حملك على ذلك (P1353L12), 'that' taken as the blunt answer which killed the man; Abū Bakr ibn Muḥammad al-Anbārī may be the scholar Abū Bakr Muḥammad ibn al-Qāsim al-Anbārī, and the note says 'may'.
+- Nothing waits on the owner. Night 413 is next.

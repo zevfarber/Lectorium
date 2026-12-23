@@ -89,3 +89,4 @@
 - 2026-12-23 raziel-intro-5: nothing corrected. Kept as printed with notes: לע״הז, דאתו, נתיבת (singular), נדבר (perhaps for נברא). Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-6: corrected: וכועד to וכו׳ עד; כשעתא to בשעתא; כדלעול to כדלעיל. Kept as printed with notes: אלף וחמש (the Zohar has 1,500 keys), אסתמר (the Zohar has אתמסרן), צרוך for צורך. ע״כ could be ע״ב; וא״י is read as ואם יאמר. Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-7: corrected: אלה זהו to אלא זהו. Kept as printed with notes: ודהבו (or ורהבו), לכון for לכוון, 'leaf 40' and the other late leaf numbers, one lower than ours. Meanwhile: as decided here.
+- 2026-12-23 raziel-intro-8: corrected: יקום to יקים; הזת to הזאת. Kept as printed with notes: שגיתי (or שניתי), וידפיסו, יונעם. Not certain: whether the judge was Isaac or his father. Meanwhile: as decided here.

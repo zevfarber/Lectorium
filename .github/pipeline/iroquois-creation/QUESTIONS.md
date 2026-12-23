@@ -67,3 +67,5 @@
 - 2026-12-23, part 14, 334.9 and 339.8: a closing ’ before ” is supplied at 334.9; at 339.8 one printed mark closes both the speech opened at 338.7 and the name opened at 339.8, and a second ” is supplied. The
   notes must say so. Nothing needed from you.
 - 2026-12-23, part 14, 339.7, UNSURE: the point is worn to a small slanted stroke; it is read as a full stop because a capital follows, and could be a comma. The note must say so. Nothing needed from you.
+- 2026-12-23, part 13, 329.4 (unit 16): the stone Flint fears is "white chert" in our English, from the word itself; Hewitt's translation makes it yellow. The note gives both. Nothing needed from you.
+- 2026-12-23, part 13, 332.8 (unit 59): the teller does not name the mountains in the west that are Flint's body; the note says the Rockies may be meant, as our guess. Nothing needed from you.

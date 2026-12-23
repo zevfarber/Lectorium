@@ -187,3 +187,10 @@ Decided in part 12 (2026-12-23):
 - otˊkoⁿʼ · "otkon", kept as a word in l and i, explained in the note · -teʻkar- "rib" · -onʻhe- + -t- "make-live", "give life" · -tkĕⁿʼse- "look over" · -năʼkeˊr- "copy" · -raˊkĕⁿ- "white" · -toñˊrĭ- "breathe".
 - -ʼshatstĕⁿʻˊser- · "strength", not Hewitt's "power" · djiˊ niˊseʼ niˊioʻt "where you so-it-is" (l), "than yours / as yours" (i) · katōˊkĕⁿʻ niˊioʻt "unchanged so-it-is" (l), "just the same" (i).
 - -hetkĕⁿʻˊ- "spoil" · -rĭʻˊsi- "undo" · -qhioⁿʻh- / -ʻhioⁿʻh- "river" · -ʻhnawĕⁿʻˊt- "go down the current" · tekiatekˊhĕⁿʻ "the two are joined"; its near twin in 327.6 has "waters" in it.
+
+Decided in part 13 (2026-12-23):
+- -toⁿʻhwĕñˊdj- · "need" · -tsaˊniʻ- / -tshaˊniʻ- "fear" · -ʻhreˊn- "cut" · -iĕⁿʻt- "strike" · -năʼkhwĕñ- "become angry" · -ʻˊsere- "chase".
+- iakoʻhreˊnăʻs · "it-cuts-one" (l), "Cuts-One" (i), the name of a marsh plant · onoˊtăʼ "cattail".
+- okarakĕñˊrăʻ onĕñˊiăʼ · "white-chert stone" (l), "white chert" (i); Hewitt's "yellow" only in the note · onaˊkarăʼ "horn" · tawĭˊskarăʼ "flint".
+- -tciĕⁿʻh- · "fire, hearth" (part 03 -djiĕⁿʻh-) · -ʻhwāˊtcĭst- "bark" · -ʻnhoⁿʻ- "side" of a house (l), "wall" (i).
+- iăʼtewatchōtˊhoʻs · "where the sun goes under" (i), here a place, not a name.

@@ -3755,3 +3755,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1352L07 مَنْ اَرَاكَ اللّٰهُ صُوْرَتَهُ: kept as printed; one expects اَرَاهُ, and the note says so.
 - Review 2026-12-23: the marks of هَرِقْل, اَرَاكَ, يَضُمُّ لَهَا, اُوَدِّعُهَا and اَنَقُضْ were confirmed on the 600 ppi scan.
 - Nothing waits on the owner. Night 412 is next.
+
+## PDF 1376–1383 (pp. 1354–1361, transcribed 2026-12-23, unattended)
+- Two readings, the second blind; a third agent settled the 28 disagreements and the listed doubts on the 600 ppi scan. 23 went to the first reading, 5 to the second; 20 were only spacing (words set without a gap are joined).
+- Spacing rule used: where the gap has slipped by one letter (فارسلو اشابا P1354L07, عمر وبن P1357L19, لوا متحنت P1358L04) the words are written with the gap in its proper place, as both readers did for the first two. The same kind of slip inside a word (شا خصا P1354L13) is not recorded.
+- Kept as printed, likely misprints for the publishing runs to consider in `emend.json`: P1355L01 الي (الى); P1360L09 البيبين (البيتين); P1361L01 جاية (جارية); P1361L11 يالجوهر (بالجوهر); P1360L11 (verse) وَيَصُدُّهُنُّ (‑هُنَّ). Also kept: P1358L05 غيره, where غيرهم is expected; P1356L07 بالمرأه; P1359L01 ترا; P1358L16 والنأيات; P1361L12 منها.
+- Worn type, read as the plain word: P1355L05 راشدا (two stray specks over the د); P1358L11 عن (the ع is closed up but has its flat foot, unlike م); P1358L15 غفلة; P1360L05 بن (medium: one spread dot, and the nick beside it is also on لابن P1360L17); P1360L20 الالحان (speck under the ح); P1361L07 بن.
+- Medium: P1355L03 اتزوّجك; P1359L09 فى (a nick under the bowl, no dots); P1360L12 شهر زاد. Low: P1361L15 الْكَأْسَ (the mark over the hamza is broken; taken as a sukūn).
+- Stray marks not transcribed: over the ر of يقدروا P1357L03, the س of احسن P1359L01, the ف of فقال P1359L20, the alif of مَا P1361L04; the dash under the ز of وَنَازَعْتُهُ P1361L15.
+- Nothing waits on the owner.

@@ -58,9 +58,9 @@
 | shiva-purana-052 |  |  | published |
 | shiva-purana-053 |  |  | published |
 | shiva-purana-054 |  |  | published |
-| shiva-purana-055 |  |  | todo |
-| shiva-purana-056 |  |  | todo |
-| shiva-purana-057 |  |  | todo |
+| shiva-purana-055 |  |  | established |
+| shiva-purana-056 |  |  | established |
+| shiva-purana-057 |  |  | established |
 | shiva-purana-058 |  |  | todo |
 | shiva-purana-059 |  |  | todo |
 | shiva-purana-060 |  |  | todo |

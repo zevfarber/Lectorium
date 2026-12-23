@@ -4505,3 +4505,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and named in the notes: verse مُدَى, مُحَتَاجُ, عْنِدَكَ, مَحَجْوُبٌ, فَرِّجَ, حَاجَتِي; joined يخطوباعا, لاتخف, ولاتحزن; النصاري.
 - Not looked up: suras 4 and 6 among the longest, ghalas, the folding-up of the earth for the friends of God. No older source found for the tale, no author for the verses.
 - Nothing waits on the owner. Night 477 (from P1478L18) is next.
+
+## Night 477 (P1478L18–P1481L06, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `part` take the new tale's name from the running title of pp. 569–571, حكاية ابراهيم بن الخوّاص مع ابنة الملك (‘ibn’, as in the tale's first line); P1480L20 has ابراهيم الخواص, the Sufi's usual name. Keep ‘Ibrāhīm ibn al-Khawwāṣ and the King’s Daughter’ in later nights.
+- P1479L04 بغسل corrected to يغسل (`emend.json`; one dot below on the scan).
+- Not misprints, though the archive's questions list them: P1479L11 وتكتف is wa-taktafi, still after lam (‘nor be content’); P1480L07 فَتَرَا أَيْنَا is fa-tarāʾaynā, ‘we saw each other’, split in two.
+- Our readings: verse صَحِ as ṣiḥi, ‘cry out!’; حَجَبَ as ḥujiba, since العاذل is pointed as a nominative; ‘the King has driven me to her’ meant of God too; al-muḥaddith and al-muqarrib as active participles, of God.
+- Kept as printed and named in the notes or glosses: verse مُطَرُ, بَاِرْبَابِ, فَقَدَ, فَصَدّكَ, فِلَيْ, سِرّ, مُحِبٌ, دَعَاَ, نَحَوْ, فَانٍى; in the hadith وَاِذَ الَقِيْتُمُوْهُمْ; prose اعيي, joined السعيدان, لاتحزني.
+- From general knowledge, not looked up: khawwāṣ as a worker in palm leaves; sura 112. No older source found for the tale, no author for the verses.
+- Nothing waits on the owner. Night 478 (from P1481L07) is next.

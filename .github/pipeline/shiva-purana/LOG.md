@@ -46,3 +46,4 @@
 - 2026-12-23: 010 compared with its leaves throughout after publication: 11 places corrected to the print (vv. 3, 16 twice, the speaker before 17, 28, 43, 46, 54, 55, 56, 63), re-pinned, notes and glossary corrected, rebuilt and validated (PASS).
 - 2026-12-23: 011 compared with its leaves throughout after publication: 8 places corrected to the print (vv. 3 twice, 5, 6, 7, 9, 10, 23), re-pinned, translation of vv. 9 and 10, notes and glossary corrected, rebuilt and validated (PASS).
 - 2026-12-23: 013 compared with its leaves throughout after publication: 9 places corrected to the print (vv. 5, 7, 12, 17, 18, 35, 55, 56, 58), re-pinned, translation of vv. 5, 12 and 58, notes and glossary corrected, rebuilt and validated (PASS).
+- 2026-12-23: 012 compared with its leaves throughout after publication: no difference; validated (PASS).

@@ -46,3 +46,5 @@ The proofreading pass against the images (n0259 ll. 7–16, n0260 all lines, n02
 
 ## Correction after publication (2026-12-23)
 - v. 36 `इत्युक्त्वाध्वरशालायाम्…` (n0261), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0259–n0261, doubtful places at 3–6x, with the Nag 1986 reprint (alt-nag n0103) as a check. No difference found; the text stands as pinned. v. 2 दक्षः has its visarga on n0259 (the reprint has दक्ष); the dot high above प्रीत्या (v. 21) is a speck; v. 17 दशनं in both printings.

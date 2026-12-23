@@ -4235,3 +4235,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks not taken as marks: over the first و of P1436L11; over the ل/ب of P1439L09 لاغلبنكِ; above the hamza of P1439L13 فهؤلاء; under the alif of P1439L11 الله; the raised spaces at P1434L10 and P1439L15. The small upright inside a final ى is not recorded, as before.
 - Words set without a visible gap are joined, as before (e.g. ويكثرالعنب, الشعيردون, علىالعدل, وطأطأرأسه, زادالصباح, والثوروالجوزاء, مغلوباثم, لَارَيْبَ, ولامنالجن, اشتراهافحلت, فحرمتعليه, قبرمشى, الّاالله, رسولالله, هوالقلم, وَيَبْدُوْلَهُ). In the night labels بعد الاربعمائة is archived spaced, as in earlier labels. P1435L18 ends with a lone و, kept there.
 - Nothing waits on the owner.
+
+## Night 452 (P1426L19–P1428L16, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1427L05 الغناء → العناء, 'toil'; the dot is clear on the scan. Decided on review: as printed the word is 'singing' or 'sufficiency', and 'little' of either makes no praise of food; العناء is one dot away, gives the sense ('little toil in it') and keeps the rhyme with النساء and الهناء. By the drafter's report another printed text has الفناء, which gives no sense either. No text that has العناء was found, so the correction rests on sense and rhyme.
+- Kept as printed, each with a note: P1427L02 نِعمْ, L19 لِلَّناس, L20 تَشْرِبُ, L21 حَقَّا, P1428L01 الْعَقْلَ, P1428L02 الكلي, L06 وتحمرّ (the sense wants تُحَمِّر).
+- P1427L04, the 'four airs' as rooms of different warmth: our guess, marked 'perhaps'.
+- Looked up on review: maysir, anṣāb, azlām, qadīd and udm in the dictionaries at hawramani.com; the innate heat in Avicenna's Canon I (Würzburg Arabic–Latin corpus). By the drafter: Qurʾān 5:90 and 2:219; the sayings on the bath, tharīd, meat, sipping water and the days of cupping; Ibn al-Qayyim on the half month; daraja as four minutes; ithm as a name for wine. The metres were scanned by us.
+- Nothing waits on the owner. Night 453 (from P1428L17) is next.

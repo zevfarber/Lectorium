@@ -418,12 +418,12 @@ def main():
         return
     elif dispatch:
         _DISPATCH_OK.update(PINNED_AUTO)
-        name = dispatch[:-5] if dispatch.endswith(".json") else dispatch
-        fn = name + ".json"
-        if os.path.exists(fn):
-            sid = story_id(fn)
-            if sid:
-                ids.append(sid)
+        for name in dispatch.split():   # one id, or several separated by spaces
+            fn = name if name.endswith(".json") else name + ".json"
+            if os.path.exists(fn):
+                sid = story_id(fn)
+                if sid:
+                    ids.append(sid)
     else:
         for f in changed_root_jsons():
             if os.path.exists(f):

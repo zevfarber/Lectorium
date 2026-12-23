@@ -419,3 +419,11 @@
 - Decided on enlargements: «нродалъ» and «накунилъ» have a cross-bar, н; «можеть» (footnote, p. 165) ends in ь, a misprint for «можетъ» (footnotes are quoted in the notes and not corrected by emend.json); no accent on «человѣкъ» (p. 239) or «деньги» (p. 238), where strokes stand over a vowel that does not carry the stress.
 - Kept as printed: «покажъ» (p. 234, as «покажъ» in no. 22); «Взяли-пополамъ раздѣлили» (p. 236) and «къ отцу-къ матери» (p. 237), hyphens probably for a dash: a correction would change the number of words, which the check refuses, so the notes say it; «Катома дядька» once without its hyphen (p. 172); «сильно, что̀ онъ» with the accent (p. 169); «не знали кого царемъ» without a comma (p. 239).
 - English titles are provisional.
+
+## 2026-12-23 · utka-s-zolotymi-yaytsami-a (no. 53 a) published
+- Taken before ivan-suchenko-2 and -3, which stand earlier in the order: it was already drafted. The order is not changed.
+- «взяли-пополамъ» (47) and «отцу-къ» (70) are single words to the reader’s splitter. The modern line has взяли пополам, отцу к; the voice line keeps the hyphen. Worth a listen.
+- «царемъ» → царём is a new override; earlier parts were published with царем and are not rebuilt.
+- «анбарахъ», «роздыхъ», «яйцы», «обѣдни» (dative), «куды», «одноё» keep their form in the modern line and the voice; «покажъ» → покажь.
+- The notes on the cast of the net (5), нужный ‘poor’ (14) and the signet ring (61) rest on general knowledge.
+- The title “The Duck with the Golden Eggs”, provisional until now, is kept, with “(first telling)”.

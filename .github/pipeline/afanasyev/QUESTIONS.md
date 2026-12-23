@@ -532,3 +532,10 @@
 - Not confirmed in a dictionary: улепётывать, поти́ше, цара́пка as a hand tool, уре́зать ‘hit hard’; крести ‘clubs’ (unit 55); the use of chalk and glue for a soldier’s kit (unit 48).
 - Worth a listen when there is audio: «неможет» (немо́жет), «баушка» (ба́ушка).
 - The provisional English title is kept.
+
+## 2026-12-23 · soldat-izbavlyaet-tsarevnu-2 (no. 43, part 2) published
+- Decided, as spelling only, modernised: влѣзитъ → влезет (the unstressed ending written by ear), изхлесталъ → исхлестал, разстегивать → расстёгивать. Kept: трожьте, недалеча, накладено, мудрёной, ведёрку; «на встрѣчу» and «право слово» stay two words.
+- «внучки» (units 6, 15) is read as внучки́ ‘grandsons’ (внучокъ), not вну́чки ‘granddaughters’. Worth a listen when there is audio, with «ѝзбу» (unit 66; the voice may say избу́).
+- Not confirmed in a dictionary: the stress букови́ще; царапка as a tool; накла́дено; ведёрка as a feminine; трожьте.
+- The older glossary entry for трещитъ has a headword without its stress mark (треща́ть); left, since old entries are not rewritten.
+- The Sonnet glosser’s work needed 17 corrections in 108 entries, mostly small (one wrong case, one wrong verb form); the reviewer’s check of every entry is needed.

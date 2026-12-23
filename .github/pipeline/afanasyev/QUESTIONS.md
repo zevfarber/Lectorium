@@ -539,3 +539,13 @@
 - Not confirmed in a dictionary: the stress букови́ще; царапка as a tool; накла́дено; ведёрка as a feminine; трожьте.
 - The older glossary entry for трещитъ has a headword without its stress mark (треща́ть); left, since old entries are not rewritten.
 - The Sonnet glosser’s work needed 17 corrections in 108 entries, mostly small (one wrong case, one wrong verb form); the reviewer’s check of every entry is needed.
+
+## 2026-12-23 · neumoyka (no. 26) established
+- No correction to the print. «король» (p. 125, once) stands beside «царь» for the same man: a slip of the teller or a trace of another telling (the variant in the footnote, p. 124, has «король»), not a misprint; kept, and said in the note.
+- Decided on enlargements: a full stop, not a colon, after «денегъ дѣвать» (p. 124; the upper dot is out of line and a capital follows; the least certain sign); «что да̀ромъ» (p. 126) with no accent on «что» (a point on the т); no hyphen in «живетъ богатѣетъ» (p. 124).
+- English title is provisional.
+- Footnote 1 belongs to «въ чистую» (both words in italics); its key in the source file is the single word «чистую», because the validator looks footnotes up by one word.
+
+## 2026-12-23 · neumoyka (no. 26) published
+- For the voice, when audio resumes, worth a listen: «въ займы» stays in two words, so it may be read за́ймы for взаймы́ (unit 34); «воза̀» may be read во́за (unit 59; the printed accent is not in `say`); «въ чистую» is чи́стую here, вчисту́ю in the dictionary (unit 1).
+- Not confirmed in a dictionary: повязаться съ ‘tie oneself to’ (unit 50), пристать ‘grow tired’ (unit 2).

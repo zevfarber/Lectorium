@@ -1,0 +1,268 @@
+{
+ "story": "kebra-nagast-ch69",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 29,
+ "generated": "2026-12-23T08:51:56Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1701,
+   "heard": "C'est ça, t'es à t'oube, et tu es à la salle de s'allumon.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ወተስዐቱ ፡ በእንተ ፡ ስእለተ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "En ce moment, vous avez appris que la mort de la personne s'est réveillée sur l'enquête et qu'elle se désuie.  Vous avez appris que vous avez appris que la mort de la personne est réveillée sur l'enquête et qu'elle se désuie.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወተመይጠ ፡ ወአንቃዕደወ ፡ ኀበ ፡ መልአክ ፡ ወሰፍሐ ፡ ክልኤሆን ፡ እደዊሁ ፡ ወይቤ ፡ እግዚኦ ፡ ቀርበኑ ፡ ምጽአቱ ፡ ለመድኅን ፡ ዘትቤ ፡ ወሚመ ፡ ርሑቅኑ ። አውሥአ ፡ መልአክ ፡ ወይቤሎ ፡ በአርብዓ ወሠለስቱ ፡ ትውልድ ፡ እምዘመድከ ፡ ወእምዘርእከ ፡ ይመጽእ ፡ ወያድኅነክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Et l'Esprit-Israël s'est demandé de la place de son pays, et il a dit que le pays n'a pas le droit de la faire et de la faire, et qu'il n'a pas le droit de la faire et de la faire.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወእስራኤልሰ ፡ ይጸልኡ ፡ መድኀኒቶሙ ፡ ወይቀንኡ ፡ ላዕሌሁ ፡ በዘገብረ ፡ ተኣምረ ፡ ወመንክረ ፡ በቅድሜሆሙ ፡ ወይሰቅልዎ ፡ ወይቀትልዎ ፡ ወይትነሣእ ፡ ወያድኅነክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.148,
+   "heard": "A l'air de ma vie, je n'ai pas le droit de l'attendre.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ መሓሪ ፡ ውእቱ ፡ ለነሳሕያን ፡ ወኄር ፡ ለኅሩያኒሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1391,
+   "heard": "Je vous remercie pour votre soutien et pour votre soutien.  Je vous remercie pour votre soutien et pour votre soutien.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወናሁ ፡ ነገርኩክሙ ፡ ጥዩቀ ፡ ከመ ፡ ኢየኀድገክሙ ፡ ውስተ ፡ ሲኦል ፡ ለዘመዱ ፡ እስራኤል ፡ እለ ፡ ተጸውረት ፡ ባሕርይ ፡ ኀቤክሙ ። ወዘንተ ፡ ብሂሎ ፡ መልአከ ፡ እግዚኣብሔር ፡ ይቤሎ ፡ ሰላም ፡ ለከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "Et il y a des choses qui sont très importantes pour les gens.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ሰሎሞን ፡ ወይቤሎ ፡ ብቍዐኒ ፡ እግዚእየ ፡ አሐተ ፡ እስአለከ ፡ ወኢትትሀየየኒ ፡ ገዓርየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1527,
+   "heard": "et à la fin de la vidéo, je vous remercie et à la prochaine.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ በል ፡ ተሰአለኒ ፡ ወአነ ፡ ኣየድዐከ ፡ ዘሰማዕኩ ፡ ወዘርኢኩ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "A la fin de semaine, les gens de l'Assemblée Saint-Saint-Mérys  se sont en train de faire des bruits pour les enfants de l'Assemblée Saint-Saint-Mérys.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ሰሎሞን ፡ ባሕቱ ፡ አሐዝን ፡ በእንተ ፡ እስራኤል ፡ ሕዝቡ ፡ እለ ፡ ኀረየ ፡ እምኵሉ ፡ በትረ ፡ ርስቱ ፡ ቀዳሜ ፡ በኵሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1488,
+   "heard": "Tu veux aller en Itafoum du Ramassamadhin ?",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ትቤለኒ ፡ ይጠፍኡ ፡ እምድኅረ ፡ መጽአ ፡ መድኅን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "Et le Mélacat de l'Aix-Ziabir a été réveillé et a été réveillé pour la fin de l'église.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አውሥኦ ፡ መልአከ ፡ እግዚኣብሔር ፡ ወይቤሎ ፡ እወ ፡ ነገርኩከ ፡ ከመ ፡ ይሰቅልዎ ፡ ለመድኅን ፡ ወሶበ ፡ ከዐዉ ፡ ደሞ ፡ በዲበ ፡ ዕፀ ፡ መስቀል ፡ ይከውኑ ፡ ዝርዋነ ፡ ውስተ ፡ ኵሉ ፡ ዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1497,
+   "heard": "Et bien salut, mon bec et mon moulahizbiya !",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ሰሎሞን ፡ እበክዮሙ ፡ ለሕዝብየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.133,
+   "heard": "A l'arrière de la ville, qu'on a vu comme un petit-mère de la ville,  qu'on a vu comme une mère de la maman,  et qu'on a vu comme un grand-mère de la ville.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አሌሎሙ ፡ ለሕዝብየ ፡ እለ ፡ ዘልፈ ፡ ያምዕዑ ፡ ፈጣሪሆሙ ፡ እምቀዳሚ ፡ ወእስከ ፡ ደኃሪ ፡ አነ ፡ ወእለ ፡ እምቅድሜየ ፡ ወኢይደሉ ፡ ከመ ፡ ይምሐሩነ ፡ በእንተ ፡ እከየ ፡ ምግባሪነ ፡ እስመ ፡ ትውልድ ፡ ዘአልብነ ፡ አሚነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1487,
+   "heard": "A l'élohme, il n'y a pas d'elle. Il n'y a pas d'hier. Il s'est plus qu'un barbeur et on a un accord de l'eau.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "አሌሎሙ ፡ እለ ፡ ይክዕዉ ፡ ደመ ፡ ንጹሐ ፡ ወእለ ፡ ይጠቅሉ ፡ ጻድቀ ፡ ወይትካፈሉ ፡ በርበራቲሁ ፡ ወኢየአምኑ ፡ በቃሉ ፡ ወኢየሐውሩ ፡ በትእዛዙ ፤"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1424,
+   "heard": "...",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወባሕቱሰ ፡ አሌላ ፡ ለነፍስየ ፡ እስመ ፡ ከበርኩ ፡ አኀስር ፡ በሞትየ ፡ ወተጠበብኩ ፡ በዲበ ፡ ምድር ፡ ወእከውን ፡ ሐመደ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "M. Tihis Nahoul a nougous lamaigab rasanaibadi bamedur mis lana dayan.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ምንት ፡ ኅይስናሁ ፡ ለንጉሥ ፡ ለእመ ፡ ኢገብረ ፡ ሠናየ ፡ በዲበ ፡ ምድር ፡ ምስለ ፡ ነዳያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1611,
+   "heard": "A'hati deka tomu usta, maka berwaati funutomu usta ma ammukt.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "አሐቲ ፡ ድቀቶሙ ፡ ውስተ ፡ መቃብር ፡ ወአሐቲ ፡ ፍኖቶሙ ፡ ውስተ ፡ መዓምቅት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1414,
+   "heard": "Nous avons mis le nom de l'Ontario et nous avons mis le nom de l'Ontario.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ምንት ፡ በቍዔትነ ፡ ለሰብእ ፡ እስመ ፡ በከ ፡ ተፈጠርነ ፡ ወእምድኅረ ፡ ንስቲት ፡ ንከውን ፡ ከመዘ ፡ ኢተፈጠርነ ፤"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1449,
+   "heard": "...",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "እስመ ፡ ጢስ ፡ እስትንፋስነ ፡ ለእመ ፡ አርመመት ፡ ሕቀ ፡ ተኀልፍ ፡ ነፍስነ ፡ ወቃለ ፡ ቀለምጽጽ ፡ ልብነ ፡ ዘይትሐወስ ፡ ውስተ ፡ ኅሊናነ ፡ እምከመ ፡ ኀለፈት ፡ ንከውን ፡ ሐመደ ፡ ወያስቆርሩነ ፡ ፍቁራኒነ ፡ ወማኅፈርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "Et lesquels nous avons été venus nous faire des choses, nous sommes en train de faire le même.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወአእምሮ ፡ ኅሊናነ ፡ ዘመልዕልተ ፡ ርእስነ ፡ እምከመ ፡ ተክዕወት ፡ ነፍስነ ፡ ንከውን ፡ ዕፄ ፡ ወጺአተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Or si on veut en tout cas qu'on ne veut pas qu'on oublie la chose, et si on l'a vu pour une fois qu'on est là, on ne le ferait pas.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወሙቀተ ፡ ሥጋነ ፡ እምከመ ፡ ኀለፈት ፡ ከመ ፡ ወኢምንትኒ ፡ ንከውን ፡ ወከመ ፡ ሳሕወ ፡ ደመና ፡ ነኀልፍ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Je vous remercie pour votre soutien et à la prochaine fois !",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ምንተኬ ፡ አብዝኆ ፡ ነቢብኒ ፡ ኢይበቍዕ ፡ ወሥነ ፡ ላሕይኒ ፡ ይትሀጐል ፡ ወጽንዐ ፡ ነገሥትኒ ፡ ይጠፍእ ፡ ወኀይለ ፡ መኳንንትኒ ፡ ይትሀጐል ፡ ወኢይትረከብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Nous avons dit que nous savions que nous n'avons pas pu faire des choses et que nous n'avons pas pu faire de la même manière.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወኵልነ ፡ ከመ ፡ ጽላሎት ፡ ነኀልፍ ፡ ወእምድኅረ ፡ ኀለፍነ ፡ በሞት ፡ ይትረሳዕ ፡ ስምነ ፡ ወኢይትረከብ ፡ አሠርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Merci d'avoir regardé le canal d'Aile Bozaïs et de vous abonner.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "እምድኅረ ፡ ሠለስቱ ፡ ትውልደ ፡ ደቂቅነ ፡ አልቦ ፡ ዘይዜክር ፡ ስምነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Et pour le moment, je ne veux pas que ce soit le grand-mère de son grand-mère,  mais je ne veux pas que ce soit le grand-mère de son grand-mère.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወሶቤሃ ፡ አንጸረ ፡ ገጾ ፡ ኀበ ፡ ዮርብዓም ፡ ወልዱ ፡ ወይቤሎ ፡ ወልድየ ፡ ተዐገሳ ፡ ለእኪት ፡ ወግበራ ፡ ለሠናይት ፡ ከመ ፡ ትርከብ ፡ ብዙኀ ፡ መዋዕለ ፡ በዲበ ፡ ምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Et si vous avez regardé l'émission de la vidéo, vous pouvez voir que vous avez regardé le jeu et que vous avez regardé le jeu, vous avez regardé le jeu et que vous avez regardé le jeu.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወኢትስግድ ፡ ለአማልክት ፡ ባዕድ ፡ ወኢታምልኮሙ ፡ አላ ፡ ባሕቱ ፡ እግዚኣብሔር ፡ ፍራህ ፡ ወአክብሮ ፡ ከመ ፡ ትማእ ፡ ፀረከ ፡ ወጸላእተከ ፡ ወበሰማያትኒ ፡ ከመ ፡ ትረስ ፡ ማኅደረ ፡ አበዊከ ፡ ወትረስ ፡ ሕይወተ ፡ ዘለዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1434,
+   "heard": "Wabis ahafu li taus tamas ahafatumar wambraus takamadir",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ጸሐፉ ፡ ሊተ ፡ ውስተ ፡ መጽሐፈ ፡ ጡማር ፡ ወአንብራ ፡ ውስተ ፡ ቀማጥር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Ce qui s'est passé à la fin de l'année, c'est qu'il a pu s'adapter au premier jour.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለሳዶቅ ፡ ካህን ፡ ቅብኦ ፡ ወአንግሦ ፡ ለወልድየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1267,
+   "heard": "Je ne peux pas faire de l'argent. Si je n'ai pas de la paix, je vais en faire une.  Je ne peux pas faire de l'argent. Si je n'ai pas de la paix, je vais en faire une.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "በከመ ፡ አንገሠኒ ፡ አቡየ ፡ ዳዊት ፡ እግዚእየ ፡ እንዘ ፡ ሕያው ፡ አነሂ ፡ ኣነግሦ ፡ ለወልድየ ፡ ኢዮርብዓም ፡ ወይኩን ፡ ዘርኡ ፡ መድኀኒትየ ፡ ሊተ ፡ ወለአበውየ ፡ እስከ ፡ ለዓለም ፡ በከመ ፡ ነገረኒ ፡ መልአከ ፡ እግዚኣብሔር ፨"
+  }
+ ],
+ "residuePct": 96.55
+}

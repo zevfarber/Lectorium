@@ -1,0 +1,160 @@
+{
+ "story": "kebra-nagast-ch68a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 18,
+ "generated": "2026-12-23T08:42:06Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1622,
+   "heard": "S'asseoir sur l'entour de la main-d'enit de la main-d'enit.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ወሰመንቱ ፡ በእንተ ፡ መድኀኒትነ ፡ ማርያም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Et vous avez été dans la ville de l'Etat,  et vous avez été dans la ville de l'Etat,  et vous avez été dans la ville de l'Etat.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይኩንከ ፡ ትእምርተ ፡ ከመ ፡ ይመጽእ ፡ መድኅን ፡ እምዘርእከ ፡ ወከመ ፡ ያድኅንከ ፡ ምስለ ፡ አበዊከ ፡ ወዘርእከ ፡ እምድኅሬከ ፡ በምጽአቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1345,
+   "heard": "On peut attendre le moment ou un moment, à l'heure où il est au stylo pour le faire.  On peut attendre le moment, à l'heure où il est au stylo pour le faire.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ፈጠራ ፡ ለሔዋን ፡ እምዐፅመ ፡ ገቦሁ ፡ ለአዳም ፡ ወይቤሎሙ ፡ ብዝኁ ፡ እምከርሠ ፡ አዳም ፡ ኢወፅአት ፡ ኀበ ፡ ቀየን ፡ ወአቤል ፡ አላ ፡ ኀበ ፡ ሣልስ ፡ ወፅአት ፡ እምከርሠ ፡ አዳም ፡ ወገብአት ፡ ውስተ ፡ ከርሡ ፡ ለሴት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Et le plus fort de la ville de l'Equipe est la chambre de la Chambre de la Chambre",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወእምኔሁ ፡ እንዘ ፡ ተሐውር ፡ ይእቲ ፡ ባሕርይ ፡ ኀበ ፡ እለ ፡ ኮኑ ፡ በኵረ ፡ በጽሐት ፡ እስከ ፡ አብርሃም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Et à plus, je vous remercie.  Je vous remercie.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወእምነ ፡ አብርሃም ፡ ኢወፅአት ፡ ውስተ ፡ በኵሩ ፡ ይስማዔል ፡ አላ ፡ ጸንሐት ፡ ወቦአት ፡ ኀበ ፡ ይስሐቅ ፡ ንጹሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1295,
+   "heard": "Et je vous remercie de vous remercier de votre question.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወእምይስሐቅኒ ፡ ኢሖረት ፡ ኀበ ፡ በኵር ፡ ዕቡይ ፡ ዔሳው ፡ አላ ፡ ቦአት ፡ ኀበ ፡ ያዕቆብ ፡ ትሑት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Et il ne faut pas que Robert Bacour s'occupe de l'embrassage.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወእምያዕቆብ ፡ ኢቦአት ፡ ኀበ ፡ ሮቤል ፡ በኵሩ ፡ ስሑት ፡ አላ ፡ ቦአት ፡ ኀበ ፡ ይሁዳ ፡ የዋህ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Et le plus grand de la population est le pays qui a été établi pour les 4 pays de la France.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእምይሁዳኒ ፡ ኢወፅአት ፡ እስከ ፡ ይትወለዱ ፡ አርባዕቱ ፡ መአብሳን ፡ አላ ፡ ቦአት ፡ ኀበ ፡ ፋሬስ ፡ መስተዐግስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Et il a été réveillé à l'hôpital de l'Aboie de Bacour  et il a été réveillé à l'hôpital de Bacour",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወእምኔሁ ፡ ይእቲ ፡ ባሕርይ ፡ ሖረት ፡ ኀበ ፡ በኵር ፡ እስከነ ፡ በጽሐት ፡ ውስተ ፡ ከርሠ ፡ እሴይ ፡ አበ ፡ አቡከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1298,
+   "heard": "Le plus important c'est que l'on se le met à la place d'un grand chef et que l'on puisse se lever à l'endroit, et qu'il y ait des choses à l'aise de tout le monde.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ጸንሐት ፡ እስከ ፡ ይትወለዱ ፡ ስድስቱ ፡ ህርቡዳን ፡ ወእምዝ ፡ ቦአት ፡ ኀበ ፡ ሳብዓይ ፡ ዳዊት ፡ አቡከ ፡ የዋህ ፡ ወትሑት ፡ እስመ ፡ እግዚኣብሔር ፡ ይጸልእ ፡ ዕቡያነ ፡ ወዝኁራነ ፡ ወያፈቅር ፡ የዋሃነ ፡ ወትሑታነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "On va tenter de le faire !  J'ai vu que tu as une mauvaise joie !  Tu as un grand déjeuner et un grand grand déjeuner !  Tu es vraiment bon !",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ጸንሐት ፡ ውስተ ፡ ሐቌ ፡ አቡከ ፡ እስከ ፡ ይትወለዱ ፡ ኀምስቱ ስሑታን ፡ ወአብዳን ፡ ወቦአት ፡ ውስተ ፡ ሐቌ ፡ ዚአከ ፡ በእንተ ፡ ጥበብከ ፡ ወልቡናከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1188,
+   "heard": "Le plan de l'Etat est un peu plus fort, mais on peut dire que le plan de l'Etat est un peu plus fort.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ጸንሐት ፡ ባሕርይ ፡ ወኢሖረት ፡ ኀበ ፡ በኵርከ ፡ እስመ ፡ ሠናያን ፡ እሙንቱ ፡ ሰብአ ፡ ሀገሩ ፡ እመ ፡ ኢክሕድዎ ፡ ወእመ ፡ ኢሰቀልዎ ፡ ከመ ፡ እስራኤል ፡ ሕዝብከ ፡ ሶበ ፡ ይሬእዩ ፡ ዘይገብር ፡ ተኣምረ ፡ ዘይትወለድ ፡ እምባሕርይ ፡ እሙንቱሰ ፡ የአምኑ ፡ ቦቱ ፡ በሰሚዐ ፡ ዜናሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1262,
+   "heard": "Le cas d'Amélie de Mabon, voilà le cas d'Amélie de Mabon,  c'est le cas que je vous ai dit,  mais ce n'est pas le cas,  parce que c'est un cas où les petites partages  sont allés au nom de la Début du Débat,  et la Détinceur de l'Ave-l-Bure est le cas.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወኀበ ፡ ዘይንእስኒ ፡ ወልድከ ፡ አድራሚ ፡ ኢሖረት ፡ እስመ ፡ እሙንቱ ፡ ሰናያን ፡ እመ ፡ ኢሰቀልዎ ፡ ወእመ ፡ ኢክሕዱ ፡ ሶበ ፡ ርእዩ ፡ ዘይገብር ፡ ተኣምረ ፡ ወመንክረ ፡ ዘይትወለድ ፡ እምባሕርይ ፡ ወበደኃሪ ፡ የአምኑ ፡ ቦቱ ፡ በአርድእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Je vous remercie de votre soutien.  Je vous remercie de votre soutien.  Je vous remercie de votre soutien.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "አላ ፡ ባሕቱ ፡ ወፅአት ፡ ባሕርይ ፡ እምከርሥከ ፡ እንተ ፡ ትከውን ፡ መድኀኒተክሙ ፡ ወቦአት ፡ ውስተ ፡ ከርሠ ፡ ኢዮርብዓም ፡ ወልድከ ፡ በእንተ ፡ እከዮሙ ፡ ለእስራኤል ፡ ሕዝብከ ፡ እስመ ፡ በክሕደቶሙ ፡ ወበ ፡ እከዮሙ ፡ ይሰቅልዎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1232,
+   "heard": "Le taz-saurat bahrivestakarskemu tedehномisla a nistyakemu  Valbozaytak wobhiminekumunabuk  Khaddam eskzeimetz izhamad k'eakim Wobhimiwan immuq  Beseitu lahaddam eskaneh wobesitu termiza  Eskatarwobesitu aminha welskabram  Wbessitu sarawwelskeisak wabesitu ribka welskehibw  Wbwbessitu lewa welskehuda  Womar-gatut-emmar welskabuk  Il y a une edge pour l'anxie, et il y a un reste pour le Kadze, sans l'alimentation.  Et il y a un consistedant pour l'anxie.  Et il y a un surplus de l'anxie, sans l'alimentation.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እለ ፡ ተጸውረት ፡ ባሕርይ ፡ ውስተ ፡ ከርሥክሙ ፡ ትድኅኑ ፡ ምስለ ፡ አንስቲያክሙ ፡ ወአልቦ ፡ ዘይትሀጐል ፡ እምኔክሙ ፡ እምአቡከ ፡ አዳም ፡ እስከ ፡ ዘይመጽእ ፡ ዘመድከ ፡ ኤያቄም ፡ ወእምሔዋን ፡ እምከ ፡ ብእሲቱ ፡ ለአዳም ፡ እስከ ፡ ኖኅ ፡ ወብእሲቱ ፡ ተርሚዛ ፡ እስከ ፡ ታራ ፡ ወብእሲቱ ፡ አሚንያ ፡ ወእስከ ፡ አብርሃም ፡ ወብእሲቱ ፡ ሳራ ፡ ወእስከ ፡ ይስሐቅ ፡ ወብእሲቱ ፡ ርብቃ ፡ ወእስከ ፡ ያዕቆብ ፡ ወብእሲቱ ፡ ልያ ፡ ወእስከ ፡ ይሁዳ ፡ ወመርዓቱ ፡ ትዕማር ፡ ወእስከ ፡ አቡከ ፡ ወብእሲቱ ፡ ቤርሳቤሕ ፡ ወእስከ ፡ ለሊከ ፡ ወተርባና ፡ ብእሲትከ ፡ ወእስከ ፡ ኢዮርብዓም ፡ ወልድከ ፡ ወአሚሳ ፡ ብእሲቱ ፡ ወእስከ ፡ ኢዮአቄም ፡ ዘይመጽእ ፡ ዘመድከ ፡ ወብእሲቱ ፡ ሐና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "Qu'est ce que vous avez fait pour vous, vous avez fait le mal à vous, vous avez fait le mal à vous, vous avez fait le mal à vous",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ኵልክሙ ፡ እለ ፡ ጾርክምዋ ፡ ለባሕርይ ፡ አልቦ ፡ ዘይትሀጐል ፡ እምኔክሙ ፡ እምተባዕትክሙ ፡ ወእስከ ፡ አንስቲያክሙ ፡ ኢትትሀጐሉ ፡ እለ ፡ ጾርክምዋ ፡ ለባሕርይ ።"
+  }
+ ],
+ "residuePct": 88.89
+}

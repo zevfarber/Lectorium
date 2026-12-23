@@ -1,0 +1,214 @@
+{
+ "story": "kebra-nagast-ch68b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 23,
+ "generated": "2026-12-23T08:46:56Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1359,
+   "heard": "On peut dire que la ville est très chouette.  Donc on peut dire qu'il est très chouette.  On peut dire que la ville est très chouette.  On peut dire qu'il est très chouette.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትጸወር ፡ ባሕርይ ፡ በተባዕት ፡ እለ ፡ ትከውኑ ፡ ጻድቃነ ፡ ወአንስትሂ ፡ እለ ፡ ጾራ ፡ ምጽዋረ ፡ ባሕርይ ፡ ኢይትሀጐላ ፡ እስመ ፡ ንጹሓተ ፡ ይከውና ፡ በይእቲ ፡ ባሕርይ ፡ እስመ ፡ ቅድስት ፡ ወንጽሕት ፡ ይእቲ ፡ ወባቲ ፡ ትትቄደሱ ፡ ወትነጽሑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1462,
+   "heard": "A demain, on se retrouve à la prochaine, à tous lesquels il y a de l'un d'entre nous.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "እስመ ፡ በእንቲአሃ ፡ ወበእንተ ፡ ጽዮን ፡ ፈጠሮ ፡ ለኵሉ ፡ ዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1248,
+   "heard": "C'est une snubberte.  Hababa Kourkawatkaon Madhani Tomu  L'hizbaitopia,  Iskallalam  Wabahri  Nita Saurat  Wusta Karsai  Wabahri  Wabahri  Nita Saurat Wusta Karsai  Wabahri  Wabahri",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ጽዮንሰ ፡ ነበረት ፡ ኀበ ፡ በኵርከ ፡ ወትከውን ፡ መድኀኒቶሙ ፡ ለሕዝበ ፡ ኢትዮጵያ ፡ እስከ ፡ ለዓለም ፡ ወባሕርይኒ ፡ ተጸውረት ፡ ውስተ ፡ ከርሠ ፡ አዮር ፡ በዓም ፡ ወልድከ ፡ ወትከውን ፡ መድኀኒት ፡ ለኵሉ ፡ ዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1335,
+   "heard": "La somme a mis le nom de l'enfant de l'enfant de l'enfant, et le nom de l'enfant a été étranger le nom de l'enfant.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ አመ ፡ በጽሐ ፡ ዕድሜሁ ፡ ትትወለድ ፡ እምዘርእከ ፡ ይእቲ ፡ ባሕርይ ፡ እስመ ፡ ንጽሕት ፡ ፈድፋደ ፡ ምስብዒተ ፡ እምነ ፡ ፀሐይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Et il ne peut pas les être enceintes et ne peut pas les être enceintes et ne peut pas les être enceintes.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወይመጽእ ፡ መድኅን ፡ እመንበረ ፡ መለኮቱ ፡ ወየኀድር ፡ ላዕሌሃ ፡ ወይለብስ ፡ ሥጋሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "Je veux que tu saches que tu es trop curieux.  Si tu es un de mes enfants, je vais te dire que tu es une dame de sauf mais il est une dame de la chambre.  Et je vais te dire que tu es une dame de sauf, mais il est une dame de sauf.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአሜሃኒ ፡ ለሊከ ፡ ትዜንዋ ፡ ይቤለኒ ፡ እግዚእየ ፡ ወእግዚእከ ። አነ ፡ ገብርኤል ፡ መልአክ ፡ ዐቃቢክሙ ፡ ለእለ ፡ ትጸውርዋ ፡ ለባሕርይ ፡ እምከርሠ ፡ አዳም ፡ ወእስከ ፡ ከርሠ ፡ ሐና ፡ ከመ ፡ እክላእክሙ ፡ እምግብርናት ፡ ወርኵስ ፡ ኀበ ፡ ተኀድር ፡ ባሕርይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1667,
+   "heard": "Et je suis très heureux de voir ce qu'il y a dans les autres épisodes.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሚካኤልኒ ፡ ተአዘዘ ፡ ኀበ ፡ ጽዮን ፡ ከመ ፡ ይመግባ ፡ በኵሉ ፡ ኀበ ፡ ሖረት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "et le plus important dans la vie de l'Université est la grandeur de l'Université.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወኡርያልኒ ፡ ይሜግብ ፡ ዕፀ ፡ ሳቤቅ ፡ እንተ ፡ ትከውን ፡ መስቀሎ ፡ ለመድኅን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1428,
+   "heard": "Et il a fait le mal à la fin de sa vie et il a fait le mal à la fin de sa vie, comme le mot de l'affrurier et de sa main.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወአመ ፡ ሰቀልዎ ፡ በቅንአቶሙ ፡ ሕዝብከ ፡ ሀለዎሙ ፡ ይድብይዎ ፡ ለመስቀሉ ፡ እምብዝኀ ፡ ተኣምራት ፡ ዘይከውን ፡ ቦቱ ፡ ወየኀፍሩ ፡ ርኢዮሙ ፡ መንክራቲሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "Et il faut qu'on n'aie pas de poignées de la mer,  et que ce soit le cas,  que ce soit le cas,  que ce soit le cas,  que ce soit le cas,  que ce soit le cas,",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወበደኃሪ ፡ ይነሥኦ ፡ ለዕፀ ፡ መስቀል ፡ ዘርአ ፡ አድራሚስ ፡ ወልድከ ፡ ሠለስቱ መድኀኒተ ፡ ዘተፈነወ ፡ ዲበ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1435,
+   "heard": "Mikaël Malak, habez-il un misle à David-Waldik,  bakur kazannas amen-baradawit-Abuq.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ሚካኤል ፡ መልአክ ፡ ኀበ ፡ ጽዮን ፡ ምስለ ፡ ዳዊት ፡ ወልድከ ፡ በኵርከ ፡ ዘነሥአ ፡ መንበረ ፡ ዳዊት ፡ አቡከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "et je suis le grand grand grand d'Arabie et de la même chose,  je suis le grand grand d'Arabie et de la même chose.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአነ ፡ ኀበ ፡ ባሕርይ ፡ ንጽሕት ፡ ለዘ ፡ ይነግሥ ፡ እስከ ፡ ለዓለም ፡ ኀበ ፡ ኢዮርብዓም ፡ ወልድከ ፡ ማእከላዊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "et le mal à l'enquête de son fils.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወኡርኤል ፡ መልአክ ፡ ኀበ ፡ አድራሚ ፡ ወልድከ ፡ ዘይንእስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "Zanta naggare koukoui tahiz illibba ka ba'anta madhanitik wa ba'anta madhanitadakik",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ዘንተ ፡ ነገርኩከ ፡ ወኢታሕዝን ፡ ልበከ ፡ በእንተ ፡ መድኀኒትከ ፡ ወበእንተ ፡ መድኀኒተ ፡ ደቂቅከ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1294,
+   "heard": "Amirizé, il y a un zinimou et tu as faq'ro, comme à hemirizé,  et le sardre beau, le soamout marier comme à hemirizé,  a faq'ro, l'amakab rkma hdar zaba afrats.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "እምይእዜሰ ፡ ኢያሐዝነኒ ፡ መዊት ፡ ወኣፈቅሮ ፡ ከመ ፡ ሕይወት ፡ እምይእዜሰ ፡ እሰርቦ ፡ ለጽዋዐ ፡ ሞት ፡ መሪር ፡ ከመ ፡ መዓር ፡ እምይእዜሰ ፡ ኣፈቅራ ፡ ለመቃብር ፡ ከመ ፡ ማኅደር ፡ ዘበ ፡ አፍራጽ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Aimani warrad kuwata warawuku stasiul bain ta'abasaya yahazzini as masamal kuk ala Zayas tafashani",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወእመኒ ፡ ወረድኩ ፡ ወተወረውኩ ፡ ውስተ ፡ ሲኦል ፡ በእንተ ፡ አበሳየ ፡ ኢያሐዝነኒ ፡ እስመ ፡ ሰማዕኩ ፡ ቃለ ፡ ዘያስተፈሥሐኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1304,
+   "heard": "Et amènez-vous et vous m'avez apprécié à l'étranger avec l'économie de la France.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወእመኒ ፡ ወረድኩ ፡ ውስተ ፡ መትሕተ ፡ ታሕቲት ፡ መዓምቅተ ፡ ሲኦል ፡ ዘበእንተ ፡ አበሳየ ፡ ሚላዕሌየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et je suis très heureux de voir ce que vous avez fait pour vous,  et je suis très heureux de voir ce que vous avez fait pour vous,",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወእመኒ ፡ ጠሰየኒ ፡ ውስተ ፡ እዴሁ ፡ ወዘረወኒ ፡ እስከ ፡ አጽናፈ ፡ ምድር ፡ ወውስተ ፡ ነፋሳት ፡ በእንተ ፡ አበሳየ ፡ ኢያሐዝነኒ ፡ እስመ ፡ ሰማዕኩ ፡ ቃለ ፡ ዘያስተፈሥሐኒ ፡ ዘኢመቈሳ ፡ ለነፍስየ ፡ እምርስተ ፡ አበዊየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1186,
+   "heard": "L' presenter de la vidéo est posé sur la description de tout ce qui se passe.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወትከውን ፡ ነፍስየ ፡ ምስለ ፡ ነፍሰ ፡ ዳዊት ፡ አቡየ ፡ ወምስለ ፡ ነፍሰ ፡ አብርሃም ፡ ወይስሐቅ ፡ ወያዕቆብ ፡ አበዊየ ፡ ወይመጽእ ፡ መድኅን ፡ ወያወፅአነ ፡ እምሲኦል ፡ ምስለ ፡ ኵሎሙ ፡ አበዊየ ፡ ወአዝማድየ ፡ ቀደምት ፡ ወደኀርት ፡ ወለደቂቅየኒ ፡ በዲበ ፡ ምድር ፡ ሠለስቱ መላእክት ፡ ኀያላን ፡ እለ ፡ የዐቅብዎሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Rekab kumangista samayat wa rekab kumangista midir.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ረከብኩ ፡ መንግሥተ ፡ ሰማያት ፡ ወረከብኩ ፡ መንግሥተ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "Je vous remercie pour cette vidéo, je vous remercie pour votre soutien et à la prochaine !",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "መኑ ፡ ከመ ፡ እግዚኣብሔር ፡ መሓሪ ፡ ዘይምሕር ፡ ወይምሕክ ፡ ተግባሮ ፡ ዘይሰሪ ፡ አበሳ ፡ ለመአብሳን ፡ ወኢያጠፍእ ፡ ዝክረ ፡ ነሳሕያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1369,
+   "heard": "Allons-y.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኵለንታሁ ፡ ስርየት ፡ ወኵለንታሁ ፡ ምሕረት ፡ ወሎቱ ፡ ይደሉ ፡ ስብሐት ፡ አሜን ፨"
+  }
+ ],
+ "residuePct": 95.65
+}

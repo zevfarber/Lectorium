@@ -328,3 +328,12 @@
 - The five doubtful words of p. 114 stand in the text with the agreed notes (units 51, 65, 69); «пребываетъ» is noted in 53 and 60. The question about the Munich copy (above) is still open.
 - Modern line and voice: «перье» → перьё (stress taken as in звѣрьё; the print has no dots), «ножемъ» → ножом; «куды», «птичее», «божіимъ», «смертію», «помочи», «морю-окіану», «куда не шелъ», «пребываетъ» keep their form.
 - «выходилъ» (unit 40) is вы́ходилъ ‘got by walking’; the voice gets no stress marks and may say выходи́лъ. Worth a listen.
+
+## 2026-12-23 · pokatigoroshek (no. 24), ivan-tsarevich-i-elena-prekrasnaya (no. 27) established
+- pokatigoroshek is in Ukrainian and follows the practice of nos. 41 and 47: text exactly as printed, translation from the Ukrainian, modern Ukrainian words in the notes, a Russian voice (the `source` line says so). Whether such tales should get a Ukrainian voice is still open (see no. 41).
+- «узяла видра» (p. 119) is kept as an accusative plural, ‘took the buckets’ (a woman carries two), though the pea jumps into one, «у видро»; it is not taken as a misprint for «видро».
+- Kept as printed: «— Изъјижъ … отыймешъ!»» (pp. 119–120), with a closing quotation mark after a reply that opens with a dash; «Винъ из’ нымъ поздоровалысь», a plural verb.
+- Split decided meanwhile: ivan-tsarevich-i-elena-prekrasnaya-1 (to «влюбилась въ голову атамана.», p. 128), -2 (from «Попросила она Ивана-царевича», p. 128, to the collection line, p. 131). The print has only one long paragraph after that point, so the second part is the longer one.
+- The editor left out words he would not print: «др....» (p. 128), «б....., п......,» and «онъ....» twice (p. 129). The points are kept as printed; nothing is filled in, and the notes should say so.
+- Kept as printed: «Какъ сшибъ … богатырь-дѣвку; она и говоритъ» (p. 130) with a semicolon, «все таки» (p. 129) beside «все-таки», the fox who appears unannounced (p. 131).
+- English titles are provisional.

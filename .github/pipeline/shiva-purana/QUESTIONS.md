@@ -218,3 +218,6 @@
   Wrongly divided or run together: vv. 8, 12, 15.
   Irregular, told in the note: v. 30 पोष्य, v. 60 पंकजान्.
   Sense uncertain, marked "[?]": v. 10 first line, v. 12 गुरुदारिकाः (not in Monier-Williams), v. 14 तत्तपं कर्म संततिम्, v. 30 वनं, v. 56, v. 64 मदंशा, v. 65 मद्भंगो. v. 51 the second सो is taken of the mountain, the last throw of the Gaṅgā.
+- 2026-12-23 · shiva-purana-033 (Pārvatī 22): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 19 तपंस्तप्तुं → तपस्तप्तुं; v. 44 स्वारोपिताच्छुभान् → स्वारोपिताञ्छुभान्; v. 45 धर्म्मस् → घर्म्मस् (heat; translated so); v. 51 मुनीम् → मुनीन् (or मुनिम्; translated as a plural); v. 53 चितयामास → चिंतयामास; v. 71 तंदा → तदा; spacing only: vv. 39, 44, 47, 49, 58.
+  Irregular, told in the note: v. 11 बध्वा, v. 23 गमनं प्रति, v. 24 विनाराध्य, v. 52 तपस्यन्त्या before c, v. 60 चिंतयती.
+  Sense uncertain, marked "[?]": v. 19 पुरा यदि (the infinitive has no verb); v. 39 समुपस्थानिके (taken as 'at the place close by'); v. 54 येन … तेन नानुयाता (taken as 'since … not visited by him'). Open choices, told in the notes: v. 6 सादरम्, v. 37 तपसः, v. 39 मनसा … सह, v. 56 -अनुभावनः, v. 58 नारदतंत्र, v. 59 शिवस्य, v. 62 सम्मताः. The colophon's पार्वतीतपोव॰ is filled out as -वर्णनम्, a guess.

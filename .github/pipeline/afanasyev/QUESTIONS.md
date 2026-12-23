@@ -585,3 +585,8 @@
 - Decided on enlargements: «на гумно» (p. 15), last letter filled in, could be е; «Ни, человиче!» (p. 7), a comma with a speck over it, not a semicolon; «лучше бъ» (p. 17) without a hyphen; the reflexives вздумаласъ, случилосъ, сдѣлаюсъ and so on really have ъ.
 - Left out: the stop after the footnote marker at «мордзвина! ²).» (p. 14), which belongs to the marker.
 - «Хохолъ», the old mocking name for a Ukrainian, and the jokes at the cost of Gypsies, Chuvash, Mordvins, Tatars and Mari (Cheremis) are translated as they stand, with a plain note.
+
+## 2026-12-23 · narodnye-anekdoty-1 published
+- For the voice, when audio resumes: a Russian voice reads Belarusian (a) and Ukrainian (b). «ѣу» is read еу, «видѣу» видеу, «билѣ» биле; the label b is read as Russian б.
+- From the sense, not confirmed: «тай не згадаймо» (unit 14), «пидъ сю штуку» ‘of this kind’ (unit 42). The Ukrainian words were checked in Hrinchenko and Zhelekhivsky (review.md lists those not found: струмена, пранцива, дробына, дурне, узлизъ as spelled). The Belarusian forms кажиць, ѣу, видѣу are uncertain: Nosovich was searched only in raw OCR.
+- The note on N. I. Vtorov and on the Ukrainian settlement of Voronezh province (unit 72) is general knowledge.

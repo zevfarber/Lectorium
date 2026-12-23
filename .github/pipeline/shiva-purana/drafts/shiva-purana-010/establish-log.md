@@ -56,3 +56,13 @@ It was re-pinned: `PINNED shiva-purana-010 26371e7d4c34`.
 
 ## Correction after publication (2026-12-23)
 - vv. 16 `इत्युक्त्वा`, 42 `इत्थमुक्त्वा`, 44 `भुक्त्वा`, 64 `दक्षमुक्त्वाध्वरे` (n0255–n0257), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0254–n0257, doubtful places at 3–6x, with the Nag 1986 reprint (alt-nag n0101–n0102) as a check. Corrected and re-pinned (these replace the entries above):
+- v. 3 `नन्दिनोऽभ्यंतरं`, not नन्दिलो-: no misprint.
+- v. 16 `विष्ण्वादीन्सकलान्`, `पृथक्पृथगवोचत्सा`; v. 28 `विष्ण्वादयोखिला`; v. 43 `विष्ण्वादिकान्`: all regular.
+- Speaker before v. 17 `सत्युवाच`: the dot over स is a speck (none in the reprint).
+- v. 46 `महद्विनिंदा`, not महद्भिर्निंदा.
+- v. 54 `तद्विचार्य`: repha only, no anusvāra (both printings; compare कार्यं elsewhere). A likely misprint for तद्विचार्यं.
+- v. 55 `कर्मर्च्छंति` (repha and anusvāra over च्छ, the shape of मार्गं), not कर्मच्छेति.
+- v. 56 `यज्ञशालासु`: the mark over ला is a speck.
+- v. 63 `हरादध्रुवम्`: no virāma under द (both printings; compare तद्द्रुतं on n0262). A misprint for हराद्ध्रुवम्.

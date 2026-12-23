@@ -85,6 +85,6 @@
   the gloss of एवमुक्ता in 009.
 - 2026-12-23 · shiva-purana-001 v. 14: the print has इत्युक्त्वा, but the speakers are the two friends (सखीभ्यां), so the sense would be plainer with इत्युक्ता. Kept as
   printed, because a loose gerund with its doer in the instrumental is possible; the note says so.
-- 2026-12-23 · shiva-purana-010 v. 16: seen in passing, NOT changed: n0255 line 6 prints विष्ण्वादीन् and पृथक्पृथग्, both regular, where our text has विष्णवादीन् and
-  पृथकपृथग् and the note calls them oddities. The note says विष्णवा- recurs in vv. 28 and 43 (n0255 last line also shows विष्ण्वा-). To be corrected, and 010 compared
-  with its leaves throughout for ण्व and क्प.
+- 2026-12-23 · shiva-purana-010 v. 16 (विष्ण्वादीन्, पृथक्पृथग्) and vv. 28, 43 (विष्ण्वा-): DONE. Corrected, and the whole part compared with its leaves; the other
+  places are in its establish-log.md. Clear misprint (README rule 5b), published as printed with the correction in the unit's note: v. 63 हरादध्रुवम् → हराद्ध्रुवम्.
+  Likely, print kept, the translation follows the guess: v. 54 तद्विचार्य (तद्विचार्यं), v. 55 कर्मर्च्छंति (कर्मर्च्छति).

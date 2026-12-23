@@ -662,6 +662,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 454 | P1430L15–P1432L17 | published 2026-12-23 (unattended), 34 sense units (no verse, 0 lines), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +151 glossary entries, 32 extended; 4 misprints corrected. Nothing skipped. Abū al-Ḥasan and the Slave-Girl Tawaddud, continued |
 | Night 455 | P1432L18–P1434L18 | published 2026-12-23 (unattended), 38 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +86 glossary entries, 25 extended; 4 misprints corrected. Nothing skipped. Abū al-Ḥasan and the Slave-Girl Tawaddud, continued |
 | Night 456 | P1434L19–P1436L15 | published 2026-12-23 (unattended), 47 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +77 glossary entries, 26 extended; 1 misprint corrected. Nothing skipped. Abū al-Ḥasan and the Slave-Girl Tawaddud, continued |
+| Night 457 | P1436L16–P1438L14 | published 2026-12-23 (unattended), 32 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +84 glossary entries, 33 extended; 1 misprint corrected. Nothing skipped. Abū al-Ḥasan and the Slave-Girl Tawaddud, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

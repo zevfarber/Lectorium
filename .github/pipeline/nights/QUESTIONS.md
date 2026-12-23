@@ -4289,3 +4289,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: P1436L11 يرمي as yarmī, with God as the unnamed subject (yurmā is given in the note); P1435L04 الموت بالدم left open between bloodshed and sickness of the blood; P1435L12 الفقراء as dervishes.
 - Looked up on review: ʿUṭārid with and without tanwīn (one web search quoting the Qāmūs and the Wasīṭ; no printed page seen); our own Nights 436–455 for aḥsanta and the stake of clothes. From general knowledge, not looked up: the Coptic month dates, the Qurʾān references (67:5; 15:17–18; 37:6–10; 30:41), the order of the heavens.
 - Nothing waits on the owner. Night 457 (from P1436L16) is next.
+
+## Night 457 (P1436L16–P1438L14, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1437L15 بسبّ → يسبّ (one dot under the first letter; clear on the 600 ppi scan).
+- Kept or re-pointed, with a note: P1437L11 لمْسُتقّرٍ read li-mustaqarrin (Qurʾān 36:38), marks set askew; P1437L16 يسبنّي read yasubbunī.
+- P1437L23 العزير: the last letter has no dot on the scan, so ʿUzayr, not العزيز. P1437L20 شمعون is clear on the scan; why he should have had no parents is unexplained, and the note says so (searched twice, nothing found).
+- Our readings: P1437L07 وحدّه as ‘its bounds’; where the Prophet's words end (P1437L13–18); P1436L18 مترتبة as ‘resting upon’.
+- Looked up: the Qurʾān verses; al-Bukhārī 2035 and Muslim 2246; al-Nawawī on cursing time (islamqa 9571); ʿUzayr at 2:259, one view of several (Ibn Kathīr on quran.com); Solomon's carpet as later tradition (WikiShia); the riddle of al-Jawād; the beasts of Paradise. From general knowledge, not looked up: Duldul as a mule, Mattā as Amittai, the triplicities, faylasūf from Greek, the divorce term rājaʿa.
+- Nothing waits on the owner. Night 458 (from P1438L15) is next.

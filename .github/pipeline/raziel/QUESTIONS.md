@@ -86,3 +86,4 @@
 - 2026-12-23 raziel-intro-2: corrected: במו to כמו. Kept as printed with notes: שהיה יודעים, עיוני, לבקשת. Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-3: nothing corrected. Kept as printed with notes: הנביאי (short for הנביאים), במקומו׳ (read as במקומות). Partly a guess: מלאות הקליפות and ומתמצותו. Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-4: nothing corrected. Kept as printed with notes: לא היה יוכלון, אוספם (Joel 2:10 has אספו), 'the lamp of God' where Proverbs 20:27 has 'the lamp of the LORD'. Meanwhile: as decided here.
+- 2026-12-23 raziel-intro-5: nothing corrected. Kept as printed with notes: לע״הז, דאתו, נתיבת (singular), נדבר (perhaps for נברא). Meanwhile: as decided here.

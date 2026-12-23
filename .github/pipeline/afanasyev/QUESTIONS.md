@@ -498,3 +498,9 @@
 - The voice may say змея́ ‘snake’ for зме́я (accusative of змей) in units 38 and 85. Worth a listen.
 - Stresses found in no source consulted, given from the forms: чёртов, цыганёнок, повы́скочить, дру́жка, при́ймутся.
 - The provisional English title is kept.
+
+## 2026-12-23 · okamenyeloe-tsarstvo (no. 40) published
+- Decided: spelling by ear that sounds the same in standard Russian is modernised (чево → чего, likewise ево, нево, тово, этаво, однаво, живова, крѣпкова, ничево; пошолъ → пошёл; Вдрукъ → вдруг; распросила → расспросила; изжок(г)ъ → изжёг, лёк(г)ъ → лёг). What sounds different keeps its shape in the modern line and the voice: думат, прибегат, подпускат, приезжат, спрашиват, забегат, опеть, кажду, ешшо, пушше, страшшили, страшняй, залезти, увидял, откудова. Older tales left «нечево», «дряннова», «пашолъ» as printed; they were not touched.
+- Stresses found in no source consulted: снопу́ха, сту́кот, осо́бливо, промоли́ться, забе́гать. Worth a listen, with «дьявола̀» (nom. pl.; the voice may say дья́вола).
+- Zyryanov’s patronymic, dates (1830–1884) and the words about him in the note to unit 37 rest on general knowledge.
+- The provisional English title is kept.

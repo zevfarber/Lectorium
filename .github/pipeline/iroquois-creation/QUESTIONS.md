@@ -44,3 +44,7 @@
 - 2026-12-23, part 09, 303.3 (unit 1): oⁿʻˊkăʼ can be "who" or "someone". We read a question the animals must settle ("who was it that would always make the roosts?"), since they are then asked one by one;
   Hewitt has the duty of roosting given to this kind of animal. The note gives both and says it is uncertain. Nothing needed from you.
 - 2026-12-23, part 09, 308.2 (unit 63): both readers had a full stop after teioʼtoⁿˊʻhāreʼ; the mark has a tail and is printed as a comma. The note says it is uncertain. Nothing needed from you.
+- 2026-12-23, part 10, name: the part was established as "The Bridge of Ice"; the Mohawk says rock (309.7 otstĕñˊrăʼ) and ice is Hewitt's explanation, so it is published as "The Bridge of Rock".
+  The notes give Hewitt's reading. Nothing needed from you.
+- 2026-12-23, part 10, 313.3–313.5 (units 41–42) and 314.11 (unit 59): how the words about the rows of the ear hang together is uncertain, and we do not follow Hewitt's "until only the cob was left"; and what the
+  grandmother "has finished" (the mortar and pestle, or her pounding) is not said. The notes say so. Nothing needed from you.

@@ -167,3 +167,9 @@ Decided in part 09 (2026-12-23):
 - -tstĕñr- "rock"; iotstĕñrăkaˊroñteʼ "a-cave-opens-in-the-rock" · -nʻhoˊt- "shut (in)" · -iăʼtisak- "look for" · -reʼsĕⁿ- "fat".
 - teioʼtoⁿˊʻhāreʼ · "din"; not Hewitt's "rumbling".
 - -tci- and -seni- · "you-two" (l) where he speaks to the animals; "you" (i).
+
+Decided in part 10 (2026-12-23):
+- -ask- / -ăʻsk- · "bridge" (root from the gloss); the bridge is of rock, ice only in the notes · -hăʻh- "road" · -tkăʼw- "leave off" where part 04 has "let go".
+- Swiwiʻkoˊwăʻ · Great Bluebird, in English as a name · tarakˊtarak "cricket" · kwēʻˊ kept as a cry.
+- -ʼwăʻ(h)r- + -k- + -he- · "come to eat meat" (l), "make their meat of" (i) · -nitsh- "thigh" (l), "leg" of the cricket (i) · -ʻnhoñˊt- "in the mouth" (l), "beak" (i).
+- -ʻser- "smell" · -skoñt- "roast" · -ʻseʻhar- "ashes" · -riʻhwăsˊt- "rebuke" · -ʻsisăʻt- "pestle", -ʼnikăʻˊt- "mortar".

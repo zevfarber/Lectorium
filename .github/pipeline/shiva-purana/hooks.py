@@ -61,7 +61,7 @@ def ready(p):
 
 
 DEV_OK = re.compile(r'^[ऀ-ॿ \n]+$')
-SPEAKER = re.compile(r'(वाच|ऊचुः|ऊचतुः|उचुः)$')
+SPEAKER = re.compile(r'(वाच|ऊचुः|ऊचतुः|ूचतुः|उचुः)$')   # ूचतुः: the dual joined by sandhi, सख्यावूचतुः (033, 2026-12-23; QUESTIONS.md)
 
 
 # ---------------------------------------------------------------- established text

@@ -3924,3 +3924,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1382L02 ولم ينج منهم الّا القليل: minhum is taken as 'of them' (the caravan); 'from them' (the robbers) is also possible, and the note says so.
 - P1382L02 فاخذو اكامل is kept as spaced in print (فاخذوا كامل); P1383L05 معمور is 'inhabited', that is, by jinn: 'haunted'. P1381L03 مؤنة is 'provision' here, not 'trouble' as in the older glossary entry, which was extended.
 - Nothing waits on the owner. Night 428 is next.
+
+## PDF 1408–1415 (pp. 1386–1393, transcribed 2026-12-23, unattended)
+- Likely misprints, kept as printed in the archive, for the publishing run to weigh: P1386L12 وحربمك (وحريمك, one dot only); P1390L11 قبات (قبلت); P1392L07 باحضاو (باحضار); P1392L21 وبهحة (وبهجة); P1393L06 الوزراة (الوزارة). P1387L15–16 has الرجال مع الرجال where P1387L11–12 has الرجال مع التاجر علي المصرى; perhaps a slip of the compositor. P1388L22 ends with a lone و whose verb نوصلكم opens L23.
+- Low: P1387L12 المصرى (a speck half the size of a dot stands over the ص; the second reader had المضرى); P1390L11 قبات (the head of the first letter is open at the left; the second reader had تبات); P1392L07 باحضاو (the last letter has the full head of the و of وامر in the same line; both readers had written ر); P1392L21 وبهحة (no dot found; it may have worn away).
+- Medium: P1386L01 الّافوق and L05 فوق (the و is small and its head is closed, so it looks like ر; it has the shape of the joined و of وبالوزارة, P1392L12); P1388L17 والذى (one speck under the bowl); P1388L18 على (one small bump), P1389L04 علي (a wide bump, two dots run into the bowl); P1393L10 علي (two dots below, and also the small upright inside the bowl); P1391L15 جهاز, L16 صواني, L21 اني (the dot has run into the letter); P1391L01 ثم; P1392L20 متأدّبا (the shadda stands between the د and the ب).
+- P1391L12 is احد (من احد الملوك), with a clear د; the first reader had اجل. P1388L08 is بان, without hamza.
+- Specks and strokes not taken as marks: P1386L02 قال, L04 فقال, L18 له; P1388L11 over صاحب; P1391L15 over امرنا; P1391L18 over ان; P1392L07 and L09 over the ح of باحضاو and فحضر; P1392L08 over يدى; P1393L06 under the ح of الحكاية; P1393L13 under وسرور; P1393L18 over الزمان; P1393L22 over فنقلوها.
+- Nothing waits on the owner.

@@ -60,3 +60,16 @@
   सक्रुद्ध (संक्रुद्ध). The established file differed from the print in six places (vv. 4, 5, 34, 38, 64, 67);
   corrected and re-pinned, see the part's establish-log.md. The press's own "(?)" after v. 62 is left out of the text and told in the note.
   Sense uncertain, marked "[?]": v. 38 second line, v. 51 मंडितः, v. 55 दक्षो, v. 62 second line.
+- 2026-12-23 · shiva-purana-019 (Satī 38): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 2 हेतुन केना → हेतुना केन; v. 13 श्रुति → श्रुतिः; spacing only: v. 57
+  मृत्युंजयाप्त सुवरो. Likely but not certain, print kept; the translation follows the guess and the note says so: v. 7 कोपाकारः (कोपकारः, i.e. ko
+  'pakāraḥ), v. 22 त्रैलोक्यं पितरं (त्रैलोक्यपितरं), v. 24 महादेवः (महादेवं), v. 25 सूरः (सूक्ष्मः), v. 28 प्रजायते (यजामहे), v. 29 सत्येनान्येन (सत्येनानेन),
+  v. 43 वज्रा स्थित्वाद् (वज्रास्थित्वम्), v. 57 हरिः (हरे), v. 60 करोति (करोमि), v. 62 सर्वयज्ञो न भूयते (सर्वयत्नेन भूपते). Noted only: v. 24 त्रिगुणेषु कृतौ
+  (त्रिगुणे प्रकृतौ?), v. 27 इन्द्रियस्य (इन्द्रस्य?), v. 29 सूक्ष्माग्रान् (मुक्षीयान्?), v. 53 second quarter two syllables short (स्तुत्वा lost before स्तुतं?).
+  Sense uncertain, marked "[?]": v. 5 कुर्वतः, v. 18 क्षुवकृद्.
+  The established file differed from the print in three places (vv. 17, 57, 63); corrected and re-pinned, see the part's establish-log.md.
+  To confirm some day: the reviewer remembers (not checked, so not in the notes) that the Liṅga Purāṇa, Pūrvabhāga 35–36, tells the same story in much the
+  same words, and that its text agrees with most of these guesses (vv. 22, 24, 25, 28, 29, 53, 60, 62).
+- 2026-12-23 · shiva-purana-018 v. 14 and shiva-purana-011 v. 27: to be looked at again. The sign read there as क्तया (शक्तया, noted as a
+  misprint in 018) looks the same as the one in 019 v. 53 भक्त्या: the half form of the क्त ligature, without its right leg, so simply क्त्या.
+  If so, 018 v. 14 (and 011 v. 27) should read शक्त्या and the misprint note should go. Not changed; checked on n0272 only, not on the leaf of 011.

@@ -24,7 +24,7 @@
 - Avagraha as printed: `यत्रावज्ञाऽभवत्` (v. 2), `पूज्योऽहं` (v. 14), and the colophon. None in `सोहमेव` (v. 13) or `शुक्रोथ` (v. 19).
 - Anusvāra spellings as printed: `त्र्यंम्बकं` (v. 22, anusvāra and म्ब both), `मंबुजगतं` (v. 34), `शिरस्सिंचंतं` (v. 34), `कुंभ-`, `हस्तांभोज-`, `सकुंभौ`, `छिंधि`, `संधयामास`, `ब्रह्मांडाधिपतिः`, `कुलंधरः`, `बंधमोक्षकरो`, `महदादिविशेषांतविकल्पः`, `सांजलिः`, `सुकृतांजलिः`, `चात्यंतपरप्रभावम्`.
   The class nasal stays where it is printed: `मन्त्रं`, `मुकुन्द-`, `इन्द्र-`, `राजेन्द्र`, `चन्द्र-`, `सन्तुष्टो`, `सम्पूज्य`.
-- v. 32 is numbered `२२` in the print (checked at 5x), a misprint for ३२. It is numbered 32 by sequence.
+- v. 32 is numbered `३२` in the print, as it should be (an earlier entry here said २२; corrected in review, n0277 l. 1 at 4x).
 - v. 35 `स्वं 'दधीचिं`: an apostrophe-like tick before द is a stray piece of type or a speck, not an avagraha, and is dropped.
 
 ## Misprints / oddities kept as printed (for the drafter's notes)
@@ -57,3 +57,16 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-019` pinned on the first run: `PINNED shiva-purana-019 9fe6c0d2635e`.
 The proofreading pass against the images (n0275 ll. 8–16, n0276, n0277 and n0278 ll. 1–11) checked the top of n0277, the speakers, the blob/anusvāra shapes, the v. 32 numbering, v. 34, the line ends at vv. 41 and 44, and the colophon, all at 2–5x. No change to the JSON was needed.
+
+## Correction at drafting (2026-12-23)
+Every line read again on n0275–n0278, doubtful places at 3–5x (the Nag 1986 reprint, alt-nag n0109, as a check). Three places in
+the established file did not match the print; corrected and re-pinned. These replace the entries above:
+- v. 17 `कुधीः`, not `क्रुधीः` (no r-stroke, unlike the क्रु of `संक्रुद्धो` on the same line; both printings): no misprint.
+- v. 57 `मृत्युंजयाप्त सुवरो`, not `मृत्युंजयात्त सुवरो` (प्त, as in `शप्तवान्`; both printings): only the space is wrong.
+- v. 63 `तथास्त्विति`, not `तथास्त्ववति` (both printings): no misprint.
+Checked and kept: v. 2 `हेतुन केना`; v. 13 `श्रुति`; v. 19 `सद्रुतम्` (द्रु: `स द्रुतम्` without the space, so unsure 1 is settled);
+v. 22 `त्रैलोक्यं पितरं`; v. 28 `प्रजायते`; v. 53 `भक्त्या` (the half form of the क्त ligature, without its right leg; compare
+`भक्तानां` v. 60); v. 54 `सखा` (स damaged in this printing, clean in Nag); v. 62 `न भूयते`.
+
+## Confirmed in review (2026-12-23)
+Every line read again on n0275–n0278 by the reviewer. vv. 17 `कुधीः`, 57 `मृत्युंजयाप्त सुवरो` and 63 `तथास्त्विति` are right as re-pinned. No other difference.

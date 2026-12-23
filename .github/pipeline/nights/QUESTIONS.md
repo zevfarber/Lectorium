@@ -3780,3 +3780,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The words at P1355L08–09 are Qurʾān 7:196, printed with vowels though in prose; the marks are kept as printed.
 - Review 2026-12-23: the letters and marks of الي, لاذهب, واخفى and Qurʾān 7:196 were confirmed on the 600 ppi scan. The print drops the small upright stroke of final ى before a word with al-, so its absence in واخفى proves nothing either way; the reading rests on the sense.
 - Nothing waits on the owner. Night 414 is next.
+
+## Night 414 (P1356L01–P1358L11, drafted and reviewed 2026-12-23, unattended)
+- Library label: `Night 414 · Abū Bakr al-Anbārī and the Monk ʿAbd al-Masīḥ ends / Abū ʿĪsā ibn al-Rashīd and Qurrat al-ʿAyn begins`. The second name follows the page headline of vol. 2 p. 447 (حكاية ابي عيسى بن الرشيد في امر العشق مع الجارية قرة العين). Nights 415 and following should use `Abū ʿĪsā ibn al-Rashīd and Qurrat al-ʿAyn`.
+- One correction in `emend.json`, checked on the page: P1356L17 فطاب → فطلب.
+- Doubtful, kept as printed and noted: فؤادك (P1358L04), printed clearly with its hamza. قوادك, 'your commanders', is probably meant, since منهم needs people to refer to, but it is a conjecture. غيره (P1358L05), where غيرهم is expected.
+- Decided meanwhile: اخرجت (P1356L06) read as 'she brought out', the abbot narrating; 'I brought out' is possible and the note says so. الجزيرة (P1357L14) taken as the land between the upper Tigris and Euphrates, with 'probably'. يتقدم … ويجذبها (P1356L22–P1357L01) read as jussives answering ان. حميد الطويل الطوسي (P1358L09) taken as probably Ḥumayd ibn ʿAbd al-Ḥamīd al-Ṭūsī, al-Maʾmūn's general; 'the Tall' is not known to us as his by-name.
+- Kept as printed and noted: السعيدان, فمارأيت, فمارأينا, امران as one word; واخفى for the command, as in Night 413; بالمرأه; نستدعى.
+- Review 2026-12-23: the whole night was read against the scan (300 ppi); no difference from the archive was found.
+- Nothing waits on the owner. Night 415 is next.

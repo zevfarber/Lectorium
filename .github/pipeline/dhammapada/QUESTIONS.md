@@ -123,3 +123,6 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 
 ## 2026-12-23 · dhammapada-026 (establish) — vv. 388, 389, 390, 401
 - Fausbøll himself withdraws four spellings of the 1855 text in his notes: v. 388 pabbājay’ → pabbājayam (p. 442), v. 389 pahāreyya → pahareyya (p. 426), v. 390 hiṃsamaṇo → hiṃsamano (p. 427, against both manuscripts), v. 401 āragger iva → āragge-r-iva (p. 429). Decided meanwhile, as in 023–025: t keeps the 1855 print; the drafter says so in the notes and follows the corrected sense in l and i. It belongs with the open question about adopting his corrigenda. Zev: keep?
+
+## 2026-12-23 · dhammapada-026 (draft) — vv. 389, 390, 396, 398
+- v. 389: nāssa is read as na + assa, "not on him" (commentary), and tato dhi as "more shame than that"; Fausbøll's Latin has "then". v. 390: l and i follow the commentary ("no small gain"; hiṃsamano, "the mind bent on harm", for the printed hiṃsamaṇo). v. 396: the v of vāhaṃ is read as va, "indeed" (or vā, "or"; 1900 cāhaṃ, "and I"). v. 398: sahanukkamaṃ is given as "with all that goes with it", after Fausbøll's own guess and the commentary (the cord with its train of anusayas, dormant tendencies). The notes tell all of this. Zev: keep?

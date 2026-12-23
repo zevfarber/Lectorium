@@ -261,3 +261,9 @@
 - Decided on enlargements: the stroke by «проси» (p. 108) is a stray, not an accent; the point in «на̀ земь» (p. 106) is not a hyphen; the smudge after «времени:» (p. 109) is a printed space, no letter is lost. The stroke by «проси» stands where the stress falls, so it could also be taken as an acute.
 - «подъ нами, — вода» (p. 107) is kept as printed. Footnote 1 of -b-1 is recorded on «съѣлъ», because «зернушко» also stands in an earlier sentence.
 - English titles are provisional.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-a-3 published
+- «опробывать» (p. 103), «колодязь» and «въ счастіи» keep their form in the modern line; only the letters are modernised. The glossary gives опробывать without a stress: none could be confirmed.
+- «не причинилъ бы зла какого» (p. 103) is read as a fear (‘I’m afraid he may …’).
+- «рѣка медовая» (p. 104) is ‘of honey’; it could be ‘of mead’, but the Water Tsar drinks сыта, honey-water.
+- «Пускай попариться!» (p. 103) is corrected as a misprint for попарится.

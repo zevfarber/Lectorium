@@ -8,7 +8,7 @@ Units, notes and glossary (drafted ahead by another helper) read against leaves 
 - v. 4 · n · minor · the rule the footnote points to (Pāṇini 2.3.14) was put loosely: the dative marks the object of the infinitive left unsaid.
 - v. 26 · i · minor · 'all that people tell of Śiva' put 'only' in the wrong place.
 - Checked and kept: v. 5 kāṅkṣatī; v. 7 second half; v. 8 tasya for tasyai; v. 12 kṛttinā; v. 18 dative; v. 28 carā, clear on the leaf, "[?]"; v. 35 hare na eva; v. 38 nirvartaya, the misprint told in the note.
-- References to chapters 19, 25 (v. 32, Śiva without guṇas) and 26 agree with those texts. Kumārasaṃbhava 5.72 and 5.73: see the review of 039.
+- References to chapters 19, 25 (v. 32, Śiva without guṇas) and 26 agree with those texts. Kumārasaṃbhava 5.72 and 5.73 were looked up in the Nirṇaya-sāgara edition (Bombay 1879, scan).
 
 ## Second pass (glossary)
 - 178 entries (4 more were already in the shared glossary from 037 and are not used) and 2 broadenings each read against its verse; the 146 known forms read for fit.

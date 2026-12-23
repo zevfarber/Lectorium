@@ -1,7 +1,7 @@
 # Draft packet — shiva-purana-025: Brahmā and Viṣṇu quarrel (Sṛṣṭi Khaṇḍa 7; story: The Pillar of Light)
 
 Model of shape and register: shiva-purana-001.json (the pilot). Conventions: conventions.md.
-331 novel tokens (novel-forms.json), 154 known (known-forms.json — reuse their readings and glosses).
+2 novel tokens (novel-forms.json), 483 known (known-forms.json — reuse their readings and glosses).
 
 ## The established text (cut your units from it by script; never retype)
 
@@ -162,7 +162,7 @@ Model of shape and register: shiva-purana-001.json (the pilot). Conventions: con
 
 [śloka 36]
 तवापराधो नास्त्यत्र त्वयिमायाकृतं मम
-शृणु सत्यं चतुर्वक्र सर्वदेवेश्वरो ह्यहम्
+शृणु सत्यं चतुर्वक्त्र सर्वदेवेश्वरो ह्यहम्
 
 [śloka 37]
 कर्ता हर्ता च भर्ता च न मयास्ति समो विभुः
@@ -173,7 +173,7 @@ Model of shape and register: shiva-purana-001.json (the pilot). Conventions: con
 अद्य दृष्टं श्रुतं सर्वं जगत्यस्मिँश्चराचरम्
 
 [śloka 39]
-तत्तद्विद्धिचतुवर्क्र सर्वं मन्मयमित्यथ
+तत्तद्विद्धिचतुवर्क्त्र सर्वं मन्मयमित्यथ
 मया सृष्टं पुराव्यक्तं चतुर्विंशतितत्त्वकम्
 
 [śloka 40]

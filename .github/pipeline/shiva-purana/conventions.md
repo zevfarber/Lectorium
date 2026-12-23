@@ -40,7 +40,7 @@ parts, four times a day; `r3.py next` hands out a part only when all its leaves 
 - Devanagari exactly as printed, letter for letter, including the print's own spellings and anusvāra-for-nasal
   (संचितं, विचिंत्य, मुर्खोसि). The press has two look-alike ligatures: क्त्वा has a small closed ring (the व) at its left, क्ता
   has none. So write इत्युक्त्वा where the ring is there and इत्युक्ता only where it is not (settled in part 020; until then इत्युक्ता was
-  wrongly given here as the print's spelling of ityuktvā). A misprint that hides the sense gets a note (n), not a silent fix.
+  wrongly given here as the print's spelling of ityuktvā). Likewise क्त्र has three strokes to the left of the stem and क्र only two: so वक्त्र, not वक्र (settled in part 025). A misprint that hides the sense gets a note (n), not a silent fix.
 - Dropped: daṇḍas and śloka numbers (the build sets daṇḍas; numbers go in `sec`), page furniture, footnotes.
 - Blocks: speaker lines (`kind: speaker`, e.g. नारद उवाच), ślokas (`sec`, two or more half-lines), and the closing
   colophon (`kind: colophon`, last). The chapter's name (`name`) is a short English title; `colophonTitle` is the

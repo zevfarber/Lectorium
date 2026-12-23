@@ -18,12 +18,15 @@ Two independent readings on the strongest model, 2026-12-23, compared and settle
 - vv. 42–43: the arrangement above.
 
 ## Printed as it stands: misprints and places where a silent correction was tempting
-- v. 6 `चतुमुर्खो` (reph over ख; चतुर्मुखो). v. 14 `क्षणमात्र` (no anusvāra). v. 21 `महाबाहु` (no anusvāra). v. 25 `सस्थितं` (no anusvāra; a dash-like speck after `मामत्र`). v. 36 `चतुर्वक्र`, v. 39 `चतुवर्क्र` (चतुर्वक्त्र). v. 41 `पंकजं`
+- v. 6 `चतुमुर्खो` (reph over ख; चतुर्मुखो). v. 14 `क्षणमात्र` (no anusvāra). v. 21 `महाबाहु` (no anusvāra). v. 25 `सस्थितं` (no anusvāra; a dash-like speck after `मामत्र`). v. 39 `चतुवर्क्त्र` (reph one letter late; चतुर्वक्त्र). v. 41 `पंकजं`
   (पंचकं?). v. 58 `तदधौ` (औ clear; तदधो). v. 24 `निद्राविक्लिन्न`. v. 43 `संभर्त्स्याब्रुवं`: the reph stands over the ā, as the press sets it in `वर्ष्माणं` (v. 57).
-- Spacing: v. 5 `आविर्भा वयामास`; v. 7 `मोहित श्चाहं`; v. 32 `क्रुद्धोरमापतिः`; v. 36 `त्वयिमायाकृतं`; v. 37 `ब्रह्मपरं`; v. 39 `तत्तद्विद्धिचतुवर्क्र`; v. 40 `प्रभावाच्चभवानंगान्य-`; v. 42 `इतिबुद्ध्वा`; v. 48 `कालान लशतोपमम्`;
+- Spacing: v. 5 `आविर्भा वयामास`; v. 7 `मोहित श्चाहं`; v. 32 `क्रुद्धोरमापतिः`; v. 36 `त्वयिमायाकृतं`; v. 37 `ब्रह्मपरं`; v. 39 `तत्तद्विद्धिचतुवर्क्त्र`; v. 40 `प्रभावाच्चभवानंगान्य-`; v. 42 `इतिबुद्ध्वा`; v. 48 `कालान लशतोपमम्`;
   v. 49 `ज्वालासहस्रेणमोहितो`; v. 51 `परीक्षावो`; v. 52 `ऊर्द्ध्वंप्रयत्नेन`, `अर्हतिसत्वरम्`; v. 58 `विचित्रांगंजैत्रं`; v. 67 `तदाकृत्वा`, `नमस्कार परायणौ`; v. 68 `रूपंयोऽसियोऽसि`, `नमोऽस्तुतेमहेशान`, `रूपंदर्शयनौत्वरन्`.
 - Specks, not anusvāras: v. 43 the two small dots left of the anusvāra of `संभर्त्स्य`; v. 52 the dot over the last न of `प्रयत्नेन`; v. 65 the dot over `अग्रतः`.
 None left unsure.
 
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-025` → `PINNED shiva-purana-025 92a185ac7718`
+
+## Correction, 2026-12-23
+vv. 36, 39: both readings had क्र; at 6x the ligature has three strokes left of the stem and is क्त्र (क्र has two: क्रोध v. 43, चक्रे v. 45). Changed to चतुर्वक्त्र and चतुवर्क्त्र and re-pinned.

@@ -3,7 +3,7 @@
 All 77 units read against the text, and the text against leaves n0133–n0136 at 1.3x. No translation of this Purāṇa was used.
 
 ## Text
-No change. Seen on the leaf as pinned: v. 6 चतुमुर्खो; v. 14 क्षणमात्र; v. 17 सुलोचनः; v. 21 महाबाहु; v. 22 प्रहर्षितः; v. 25 सस्थितं; v. 29 विष्णुसंभवम्; v. 33 अवतीर्णो (the dots over it are specks); vv. 36, 39 चतुर्वक्र, चतुवर्क्र; v. 40 अंगानि;
+Two letters changed: vv. 36 and 39 have क्त्र (three strokes left of the stem), not क्र (two, as in क्रोध, चक्रे, चक्रायुध): चतुर्वक्त्र is no misprint, and चतुवर्क्त्र only sets the reph one letter late. Found just after publication, corrected the same day. Seen on the leaf as pinned: v. 6 चतुमुर्खो; v. 14 क्षणमात्र; v. 17 सुलोचनः; v. 21 महाबाहु; v. 22 प्रहर्षितः; v. 25 सस्थितं; v. 29 विष्णुसंभवम्; v. 33 अवतीर्णो (the dots over it are specks); v. 40 अंगानि;
 v. 41 पंकजं; the speaker line inside v. 43; v. 58 तदधौ; v. 63 चांतं; v. 69 मदम्.
 
 ## The Liṅga Purāṇa

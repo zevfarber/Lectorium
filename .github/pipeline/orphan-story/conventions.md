@@ -65,3 +65,4 @@ the better answer). The run never builds audio.
 (added by publishing runs)
 
 - 01: shiyaa hazlį́į́ʼ / hooʼaʼ = I grew up (l: beneath-me it-came-to-be / space-came-to-be) · ʼádin = there-is-none (of a person: gone, dead) · jiní = they-say · lágo, lá = so-it-was · ńtʼééʼ = it-used-to-be (after a noun: who-was) · tʼah ńtʼééʼ = then-suddenly · shį́į́, daatsʼí = perhaps · tʼáá = just · tsʼídá = really · bikʼee tiʼhooshníih = suffer because-of-it · chʼį́įdiitah = among-the-ghosts (i: the place / land of the dead) · chʼééh = in-vain.
+- 02: yóóʼ = away · wónáásdóó = finally (i: in the end) · hodeeshzhiizh / hoolzhiizh = time-began-to-go-on / time-went-on · shee hazlį́į́ʼ = with-me came-to-be (I came to have) · náás = onward · -kai / -kah = go in a group · łeh = usually · ʼádaatʼéii = things-of-that-kind · ʼachʼįʼ nahwiiʼná = hardships · tsin bee kin = log house · Lókʼaiʼjígai = Lukachukai · haa, ha- = of one, one's (i: you, your).

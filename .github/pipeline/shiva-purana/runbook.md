@@ -22,3 +22,16 @@ one unit per block, `t` copied from the established blocks by a small script, ne
 **Reviewer** (strongest model), two passes, as in RUNBOOK.md.
 
 Build: `python3 ../run3/r3.py build shiva-purana <id>`, then `validate`, then `publish`. No audio.
+
+## The shared glossary is never overwritten (2026-12-23)
+`source/forms.json` is shared by all parts, and later parts add senses to it (`__broaden__`). Until this date a rebuild of
+an old part wrote that part's own `gloss.json` over the shared entries and dropped those senses. Now, in every build:
+- a form already in `forms.json` keeps its shared entry; an entry for it in the part's `gloss.json` is not used, and the
+  build prints `KEPT …` where the two differ;
+- to correct a shared entry on purpose, put the whole new entry in `gloss.json` and name every sense it drops, word for
+  word: `"__correct__": {"<token>": ["<old sense>", …]}`. All parts' broadenings are put back, except those named there;
+- the build stops, writing nothing, if any other sense, reading or lemma would be lost; `build`, `validate` and `publish`
+  all refuse if a sense that some part added is missing from `forms.json`. Restore it; never remove the check.
+When rebuilding an old part, read the `KEPT` lines: where its own `reading` differs from the shared one, the story takes the
+shared one, so broaden or correct the entry if that does not fit the verse. Never edit `forms.json` by hand to add or drop a
+sense, except to delete a form that no established text has any more.

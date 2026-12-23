@@ -14,7 +14,7 @@ Files
   source/established/<id>.json           the established text of a part (written in the establish firing)
   source/forms.json                      every printed token glossed so far: {token: {"reading", "morph": [{"lemma", "gloss"}]}}
   drafts/<id>/units.json                 the drafter's units: {"about"?, "sentences": [{"t", "l", "i"?, "n"?}]}
-  drafts/<id>/gloss.json                 the glosser's entries for novel tokens (+ "__broaden__")
+  drafts/<id>/gloss.json                 the glosser's entries for novel tokens (+ "__broaden__", "__correct__")
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -218,8 +218,136 @@ def packet(p):
               '{"<printed token, exactly as in novel-forms.json>": {"reading": "<IAST, sandhi undone, compound members hyphenated>",',
               '     "morph": [{"lemma": "<dictionary stem; verbs by root with prefixes>", "gloss": "<meaning (form; sandhi on first occurrences)>"}, …]},',
               ' "__broaden__": {"<known token>": "<added sense, appended to its last morph entry after \' · \'>"}}',
+              'A known form is not repeated: its shared entry stands and an entry for it here is not used. To put a wrong shared entry right, give',
+              'the whole new entry and name every sense it drops: "__correct__": {"<known token>": ["<old sense, word for word>", …]}.',
               'One morph entry per word or compound member inside the token, in order (गणास्ते → gaṇāḥ te: gaṇa, tad).']
     return '\n'.join(lines) + '\n'
+
+
+# ---------------------------------------------------------------- shared glosses
+# Until 2026-12-23 the build wrote every entry of the part's gloss.json over the shared entry, so rebuilding an old part
+# dropped the senses that later parts had added (31 entries had to be restored). Now the shared entry stands; see runbook.md.
+def _senses(m):
+    return [x.strip() for x in m['gloss'].split(' · ') if x.strip()]
+
+
+def _all_senses(ent):
+    return [x for m in ent['morph'] for x in _senses(m)]
+
+
+def _show(ent):
+    return ent['reading'] + ' — ' + '; '.join(m['lemma'] + ' — ' + m['gloss'] for m in ent['morph'])
+
+
+def _clean(ent):
+    return {'reading': ent['reading'].strip(),
+            'morph': [{'lemma': m['lemma'].strip(), 'gloss': m['gloss'].strip()} for m in ent['morph']]}
+
+
+def _broaden(ent, extra):
+    """ent with the senses of `extra` that it does not have yet appended to its last morph entry."""
+    have = _all_senses(ent)
+    add = [x for x in _senses({'gloss': extra}) if x not in have]
+    if not add:
+        return ent
+    last = dict(ent['morph'][-1])
+    last['gloss'] = ' · '.join([last['gloss']] + add)
+    return {'reading': ent['reading'], 'morph': ent['morph'][:-1] + [last]}
+
+
+def part_glosses(pid=None, gloss=None):
+    """[(part id, its gloss.json)] in part order; `gloss` stands in for the file of part `pid`."""
+    out, root = [], os.path.join(HERE, 'drafts')
+    for d in sorted(set(os.listdir(root)) | ({pid} if pid else set())):
+        path = os.path.join(root, d, 'gloss.json')
+        if d == pid:
+            out.append((d, gloss))
+        elif os.path.exists(path):
+            out.append((d, R.jload(path)))
+    return out
+
+
+def dropped_senses(parts):
+    """{token: senses that some part's __correct__ drops on purpose}"""
+    out = {}
+    for _, g in parts:
+        for c, senses in (g.get('__correct__') or {}).items():
+            out.setdefault(c, set()).update(x.strip() for x in senses)
+    return out
+
+
+def missing_broadenings(db, parts):
+    """Every sense any part has added must be in the shared entry, unless a __correct__ drops it by name."""
+    errs, dropped = [], dropped_senses(parts)
+    for pid, g in parts:
+        for c, extra in (g.get('__broaden__') or {}).items():
+            if c not in db:
+                errs.append(f'{pid} broadens {c!r}, which is not in forms.json')
+                continue
+            have = _all_senses(db[c])
+            for x in _senses({'gloss': extra}):
+                if x not in have and x not in dropped.get(c, ()):
+                    errs.append(f'forms.json has lost a sense of {c!r} that {pid} added: {x!r}')
+    return errs
+
+
+def merge_glosses(p, gloss):
+    """The shared glossary with this part's gloss.json merged in. A form already there keeps its shared entry, unless the
+    part's `__correct__` names it: {token: [each sense, word for word, that the correction drops]}. A corrected entry gets
+    the broadenings of all parts back, in part order, except those it drops. Stops, writing nothing, if any other sense,
+    lemma or reading of an existing entry would be lost."""
+    old = forms_db()
+    db = dict(old)
+    own = {c: ent for c, ent in gloss.items() if not c.startswith('__')}
+    broaden, correct = gloss.get('__broaden__') or {}, gloss.get('__correct__') or {}
+    if not isinstance(correct, dict) or not all(isinstance(v, list) for v in correct.values()):
+        R.die('gloss.json: __correct__ must be {token: [each sense it drops, word for word]}')
+    for c in correct:
+        if c not in own:
+            R.die(f'gloss.json: __correct__ names {c!r}, but there is no entry for it')
+    parts = part_glosses(p['id'], gloss)
+    dropped = dropped_senses(parts)
+    for c, ent in own.items():
+        ent = _clean(ent)
+        if c in old:
+            drops = {x.strip() for x in correct.get(c, ())}
+            have = _all_senses(old[c])
+            done = drops and not drops & set(have)           # the correction was made by an earlier build
+            if c not in correct or done:
+                new = [x for x in _all_senses(ent) if x not in have and x not in dropped.get(c, ())]
+                if new or ent['reading'] != old[c]['reading']:
+                    print(f'  KEPT the shared entry of {c}: {_show(old[c])}\n       not used, from gloss.json: {_show(ent)}')
+                continue
+        for _, g in parts:
+            extra = (g.get('__broaden__') or {}).get(c)
+            if extra:
+                keep = [x for x in _senses({'gloss': extra}) if x not in dropped.get(c, ())]
+                ent = _broaden(ent, ' · '.join(keep))
+        db[c] = ent
+    for c, extra in broaden.items():
+        if c not in db:
+            R.die(f'gloss.json: __broaden__ names {c!r}, which is not in the glossary')
+        keep = [x for x in _senses({'gloss': extra}) if x not in dropped.get(c, ())]
+        if keep != _senses({'gloss': extra}):
+            print(f'  NOT ADDED to {c}: a __correct__ drops this sense on purpose: {extra}')
+        db[c] = _broaden(db[c], ' · '.join(keep))
+    errs = []
+    for c, was in old.items():
+        now = db.get(c)
+        if now == was:
+            continue
+        if now is None:
+            errs.append(f'{c}: the entry would disappear')
+            continue
+        gone = [x for x in _all_senses(was) if x not in _all_senses(now) and x not in {y.strip() for y in correct.get(c, ())}]
+        if c not in correct and (now['reading'] != was['reading'] or [m['lemma'] for m in now['morph']] != [m['lemma'] for m in was['morph']]):
+            gone.append('(reading or lemmas)')
+        if gone:
+            errs.append(f'{c}: would lose {gone}\n    before: {_show(was)}\n    after:  {_show(now)}')
+    errs += missing_broadenings(db, parts)
+    if errs:
+        R.die('the shared glossary would lose glosses; nothing written:\n  ' + '\n  '.join(errs))
+    return db
 
 
 # ---------------------------------------------------------------- build
@@ -240,18 +368,7 @@ def _title(p, e):
 
 def assemble(p, units, gloss):
     e = established(p)
-    db = dict(forms_db())
-    gl = dict(gloss)
-    broaden = gl.pop('__broaden__', {}) or {}
-    for c, ent in gl.items():
-        db[c] = {'reading': ent['reading'].strip(),
-                 'morph': [{'lemma': m['lemma'].strip(), 'gloss': m['gloss'].strip()} for m in ent['morph']]}
-    for c, extra in broaden.items():
-        if c in db and db[c]['morph']:
-            last = dict(db[c]['morph'][-1])
-            if extra not in last['gloss']:
-                last['gloss'] = last['gloss'] + ' · ' + extra
-            db[c] = {'reading': db[c]['reading'], 'morph': db[c]['morph'][:-1] + [last]}
+    db = merge_glosses(p, gloss)
     blocks, us = e['blocks'], units.get('sentences', [])
     if len(us) != len(blocks):
         R.die(f'{len(us)} units for {len(blocks)} blocks: one unit per block (speaker lines and the colophon included)')
@@ -320,4 +437,5 @@ def validate(p, story):
     missing = sorted({w for s in story['sentences'] for w in s['t'].replace('।', ' ').replace('॥', ' ').split()} - have)
     if missing:
         errs.append(f'tokens without a glossary entry: {missing[:20]}')
+    errs += missing_broadenings(forms_db(), part_glosses())
     return errs, warns

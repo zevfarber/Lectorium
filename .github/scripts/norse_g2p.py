@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Old Norse -> IPA pins for build_pinned.py: the German carrier de-DE-Neural2-D under per-word pins.
+"""Old Norse -> IPA pins for build_pinned.py: the German carrier de-DE-Wavenet-B (Hávamál: de-DE-Neural2-D) under per-word pins.
 
 Written 2026-12-23 from the hand-made Hávamál reading (July 2026), whose 1,469 pins these rules reproduce:
 reconstructed classical Old Icelandic, c. 1200. hv is [hw]; ǫ is [ɔ]; f is [v] between voiced sounds; ei, ey

@@ -18,3 +18,5 @@
   out at the start of part 04. The note gives Hewitt's word. Nothing needed from you.
 - 2026-12-23, part 03, glossary: the pre-drafted entries again needed recasting (2 major errors), so for this work the glossary goes to the strongest
   model from part 04 on. Nothing needed from you.
+- 2026-12-23, part 04, 277.3–277.5 (units 42–44): three verbs with -ietchi- can mean "you all … them" or "they … you all". We follow the first, as in part 02 (she and hers call the
+  people together, share out the meat, tell them about the roofs); Hewitt's word glosses have the second. The notes to 42 and 43 say so. Nothing needed from you.

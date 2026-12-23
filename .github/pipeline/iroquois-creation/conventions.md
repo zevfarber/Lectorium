@@ -115,3 +115,11 @@ Decided in part 03 (2026-12-23):
 - -tsenĕⁿ- · "animal" one keeps (the dogs of part 04); not Hewitt's "slave".
 - kanĕⁿʻhanawĕⁿʻˊtoⁿʻ · "boiled corn" (i) · -djĭskw- "mush" · -theʼser- "meal".
 - căʼ- · "when", the same as shăʼ-.
+
+Decided in part 04 (2026-12-23):
+- -keni- / -ki- (animals, females), -ti- / -hia- / -ni- (persons) · "the-two-…" (l), never "they-two".
+- -ietchi- · "you-all … them" (l); joins "you" (more than one) with "them / her", the direction uncertain: say so in the note.
+- toˊkăʼ · "if" before a verb in aoñtā- "would have"; otherwise "perhaps".
+- -ʼwaʻr- "meat"; ioʼwăʻratˊhĕⁿʻ "dried-meat" · -ʼther- "basket" · -tkeʻt- "carrying-strap" ("strap" in i).
+- skăʻˊneʻ · "together" · shăʼtĕⁿiāwĕñˊneʼ "likewise-will-it-happen" · Oñˊwaʼ first in the sentence: "only then" (i).
+- oʼnĕⁿsteʼ · "corn"; Hewitt's "hail" only in the note.

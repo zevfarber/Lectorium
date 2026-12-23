@@ -3853,3 +3853,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Medium: P1379L03 واستمرّوا (the shadda stands between the م and the ر); P1381L17 نازلا (the dot of the ز has run into the letter, which looks like a و; the second reader had ناولا); P1382L17 and P1382L21 الي, P1385L09 فرأي (the dots have run into the bowl but stand out below it).
 - Specks and scratches not taken as marks: P1378L10 a cluster above the ر of والعشرون; P1378L12 a dot above معهم; P1380L18 over المصرى; P1382L15 a thin stroke high above السوق; P1383L22 over and under اليه; P1385L04 over آتيك.
 - Nothing waits on the owner.
+
+## Night 420 (P1367L09–P1368L21, drafted and reviewed 2026-12-23, unattended)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the Night 216, 381, 382 and 384 precedents:** P1368L09–P1368L18 — the guest's praise of beardless boys as objects of desire, above women, with a report said to come from the Prophet, a verse of Abū Nuwās and two more verses. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the preacher’s guest praises beardless boys as objects of desire and quotes verses on taking pleasure with them." Kept and translated (judgment, decided meanwhile): the preacher's argument before it (P1368L01–L08), which only mentions the boy, and the sentence after it (P1368L19–L20), that a girl is praised by being likened to a boy. The owner may rule the range wider or narrower.
+- No corrections in `emend.json`.
+- Doubtful, kept as printed and noted: P1367L11 احبب (both b's clear on the 600 ppi scan) is pointed uḥbibu, for the usual uḥibbu. P1367L22 وانطقت (the alif is clear) is read wa-unṭiqta, 'and you were made to utter'; naṭaqta, 'you spoke', may be meant.
+- The Qurʾān quotations carry the print's own marks: 4:34, 2:282 and 4:176, each a part of its verse, in the received wording. In 4:176 the print leaves the first ل of فللذكر without its vowel; it is supplied and noted.
+- Title and library label as in Night 419, after the running header; the tale runs on.
+- Nothing waits on the owner. Night 421 is next; the debate goes on there and §0a applies again.

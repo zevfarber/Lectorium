@@ -590,3 +590,7 @@
 - For the voice, when audio resumes: a Russian voice reads Belarusian (a) and Ukrainian (b). «ѣу» is read еу, «видѣу» видеу, «билѣ» биле; the label b is read as Russian б.
 - From the sense, not confirmed: «тай не згадаймо» (unit 14), «пидъ сю штуку» ‘of this kind’ (unit 42). The Ukrainian words were checked in Hrinchenko and Zhelekhivsky (review.md lists those not found: струмена, пранцива, дробына, дурне, узлизъ as spelled). The Belarusian forms кажиць, ѣу, видѣу are uncertain: Nosovich was searched only in raw OCR.
 - The note on N. I. Vtorov and on the Ukrainian settlement of Voronezh province (unit 72) is general knowledge.
+
+## 2026-12-23 · narodnye-anekdoty-2 published
+- Modern spelling: respelled where only the letters differ (шыть → шить, хошъ → хошь, чово → чего, што-нибуть → што-нибудь, подошолъ → подошёл); kept as dialect sound: толька, многа, ищо, бисъ, топерь, -цца, крычишь, што, хто, and the reflexives in -съ (случилос).
+- From the sense, not confirmed: дака = дай-ка (unit 4), шутя ‘easily’ (21), кончики as the ends of the thread (55), вынисти as an infinitive (60); the note on unblessed food and unclean spirits (41) and on the villages round Vasilsursk (72) are general knowledge.

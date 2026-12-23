@@ -145,3 +145,7 @@
 - «тёмно-париться-то!»: a hyphen, not a dash, after «тёмно»; kept as printed. «Нечего дѣлать поставила»: no comma; kept as printed.
 - «на сѣдала».»: the stop stands after the quotation mark and the footnote number; kept in that order.
 - titleEn "The Sun, the Moon and Raven Ravenovich", with the house rendering of Воронъ Вороновичъ (was "Raven Ravenson").
+
+## 2026-12-23 · solntse-mesyats-i-voron published
+- Decided meanwhile: the wrong stress of the raven (воро́н, Воро́нович) was corrected in place in four published glossary entries. Broadening would have left the wrong form standing. «пирожка» (see pribautki-c) is left for the owner's answer.
+- «сѣдала»: stress се́дало (Efremova); Dahl gives two regional forms. «тёмно» is kept as printed in the modern spelling and the voice, not changed to темно́.

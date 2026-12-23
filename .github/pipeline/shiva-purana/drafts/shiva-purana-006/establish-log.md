@@ -20,19 +20,17 @@
 - No avagraha where the print has none: `धन्योसि`, `पूज्योसि`, `बालरूपोपि`, `कोपि`, `संतुष्टोहं`, `शिवोपि` (v. 17). Where the print
   does have one, it is kept: `दुःखितोऽधुना`, `पुत्रोऽयमिति मेऽपरः`, `पुरोऽब्रवीत्`, `शिवोऽपि` (v. 70), `स्वात्मारामोऽपि`.
 - Anusvāra spellings kept as printed (`तांम्बूलैरथ` v. 11, `संप्रपद्य`, `देवदुंदुभयो` …); `ताम्बूलाद्य-` in v. 46 has no anusvāra.
-- Single त kept in `दत्वा` (v. 17), as printed.
 - The archive watermark over n0479's last line (vv. 57–58) does not hide any akṣara.
 
 ## Misprints kept as printed (for the drafter's notes)
 - v. 25 `इत्युक्ता से गणेशानो`: से stands for स.
 - v. 46 `प्रणिपत्य स्तवस्तैथा`: the ai-mātrā is printed on स्त. It stands for स्तवैस्तथा.
-- v. 77 `दुर्भगो लंभेत्`: the anusvāra is clear. It stands for लभेत्.
-- v. 79 `श्रीगणेशंप्रसादतः`: the anusvāra is clear. It stands for श्रीगणेशप्रसादतः.
-- v. 59 `प्रकर्त्तव्यो`, for -व्यं / -व्यः (the vow is to be performed), and `उदयाभिमुखेश्चैव`, probably for उदयाभिमुखैश्चैव.
-- v. 45 `प्रतिमां स्थितम्`: the gender clashes with प्रतिमां.
+- v. 59 `उदयाभिमुखेश्चैव`, probably for उदयाभिमुखैश्चैव.
+- v. 45 `स्थिातम्` for स्थिताम्.
+- v. 19 `नारादाद्यान्` for नारदाद्यान्.
+- v. 49 `व्रतसर्म्पूर्त्ति-` for व्रतसम्पूर्त्ति-.
 - v. 40 `रमा या वै चतुर्थिका`: odd. Kept.
 - v. 32 `पूजा विधिरनेकशः`: printed as two words.
-- v. 1 `किमभवतत्र` (added by review pass 2; missing from this list): one त has dropped out. It stands for किमभवत्तत्र, kim abhavat tatra. Pass 1 checked n0477: the print has it so.
 
 ## Unsure readings (4)
 1. v. 43 `नानाविधैः`: the व is damaged and could look like त्रि. The sense gives व.
@@ -43,3 +41,19 @@
 ## Correction after publication (2026-12-23)
 - vv. 13, 25 `इत्युक्त्वा`, 32 `एवमुक्त्वा`, 62 `तथेत्युक्त्वा` (n0477, n0478, n0480), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
 - v. 25 `स`, not `से`: the stroke above स is loose, does not reach the headline and lacks the thick head of the e-sign (compare णे in the next word).
+
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0477–n0481; each place below then checked a second time by another reader. Corrected and re-pinned; this replaces
+the entries above (also unsure 2) and what review.md says about these places:
+- v. 1 `किमभवत्तत्र` (n0477, 4.5x), nearly sure: the flat upper bar of त्त, against the round त of ततः on the same line. No misprint.
+- v. 16 `सन्न्यवेशयन्` (n0478), not -यत्: plural, so the translation changed with it.
+- v. 17 `दत्त्वा` (n0478, 4.5x), not दत्वा.
+- v. 19 `नारादाद्यान्` (n0478): an ā-stroke after र. A misprint, kept and noted.
+- v. 32 `कृतास्तस्मिंस्तु तत्क्षणात्` (n0478): तु had been left out.
+- v. 45 `स्थिातम्` (n0479): i-sign and ā-stroke both stand. A misprint for स्थिताम्, kept and noted; the translation changed with it.
+- v. 49 `व्रतसर्म्पूर्त्तिहेतवे` (n0479): a second repha on म्पू. A misprint, kept and noted.
+- v. 59 `प्रकर्त्तव्या` (n0479), not -व्यो: the mark above is the footnote number १ (footnote: पूजेति शेषः). The translation changed with it.
+- v. 61 `दैवतैः` (n0480, 4.8x), not देवतैः.
+- v. 77 `लभेत्` (n0480), not लंभेत्: the mark above is the footnote number १ (footnote: परस्मैपदमार्षम्).
+- v. 79 `श्रीगणेशप्रसादतः` (n0481), probable: the dot is about half the size of the anusvāra of सर्वाभीष्टं on the same line; taken as a speck.
+Printed footnote not used in the text: v. 16 गिरिशं, क्रियार्थोपपदेति चतुर्थी (n0477).

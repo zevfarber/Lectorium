@@ -1,0 +1,277 @@
+{
+ "story": "kebra-nagast-ch35",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 30,
+ "generated": "2026-12-23T06:10:46Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1413,
+   "heard": "Salâsa wa ammistuba an tazala ka n'ugus salamun malaaka ailuhab wa ldu",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሠላሳ ወኀምስቱ ፡ በእንተ ፡ ዘለአከ ፡ ንጉሥ ፡ ሰሎሞን ፡ መልአከ ፡ ኀይሉ ፡ ኀበ ፡ ወልዱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1411,
+   "heard": "Et vous n'avez pas de salamon, mais de mal.  Vous avez des salamons comme vous.  Et vous avez des salamons comme vous.  Et vous avez des salamons comme vous.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወለአከ ፡ ሰሎሞን ፡ ንጉሥ ፡ መልአከ ፡ ኀይሉ ፡ ዘያሰምክ ፡ ዲበ ፡ እዴሁ ፡ ምስለ ፡ አምኃ ፡ ወመባልዕት ፡ ወመስቴ ፡ ከመ ፡ ይትቀበሎ ፡ ለውእቱ ፡ ነጋዲ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1545,
+   "heard": "Il a dit que le homme de l'Etat a été réveillé et qu'il a été réveillé.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ምስለ ፡ ብዙኅ ፡ ሰረገላት ፡ ወበጽሐ ፡ ኀቤሁ ፡ ወአምኆ ፡ ወወሀቦ ፡ ኵሎ ፡ ዘለአከ ፡ ሎቱ ፡ ሰሎሞን ፡ ንጉሥ ፡ ወይቤሎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1297,
+   "heard": "Aftin Masia habey ismana dada l'ibbu l'anugus bafak raziaka indai zayamr lali wa ma waldu anta wa ii ma luhu anta ii kong baida amini wa bakulurai kua finot",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "አፍጥን ፡ መጺአ ፡ ኀቤየ ፡ እስመ ፡ ነደደ ፡ ልቡ ፡ ለንጉሥ ፡ በፍቅረ ፡ ዚአከ ፡ እንዳዒ ፡ ዘያአምር ፡ ለሊሁ ፡ እመ ፡ ወልዱ ፡ አንተ ፡ ወኢእመ ፡ እኁሁ ፡ አንተ ፡ ኢኮንከ ፡ ባዕደ ፡ እምኔሁ ፡ በኵሉ ፡ ራእይከ ፡ ወፍኖትከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et pour les autres, il faut que le sable soit en train de s'assurer que le sable ne se démarre pas.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ተንሥእ ፡ ፍጡነ ፡ እስመ ፡ ይቤለኒ ፡ እግዚእየ ፡ ንጉሥ ፡ አፍጥን ፡ ወአምጽኦ ፡ ኀቤየ ፡ በክብር ፡ ወበዕረፍት ፡ ወበተድላ ፡ በፍሥሓ ፡ ወበሐሤት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Le plus important de la campagne de l'Israël est qu'il n'y a que desquelles les besoins de l'Israël sont les plus importants à la campagne de l'Israël.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ውእቱ ፡ ወልድ ፡ ወይቤሎ ፡ ኣአኵቶ ፡ ለእግዚኣብሔር ፡ አምላከ ፡ እስራኤል ፡ እስመ ፡ ረከብኩ ፡ ሞገሰ ፡ እምእግዚእየ ፡ ንጉሥ ፡ ዘእንበለ ፡ እርአይ ፡ ገጾ ፡ አስተፈሥሐኒ ፡ ቃሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Et pour le pays, le pays est le pays de l'Israël.  Et pour le monde, le pays est le pays de l'Israël.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ እሴፈዎ ፡ ለአምላከ ፡ እስራኤል ፡ ከመ ፡ ያርእየኒ ፡ ኪያሁ ፡ ወያግብአኒ ፡ በዳኅን ፡ ኀበ ፡ እምየ ፡ ንግሥት ፡ ወብሔርየ ፡ ኢትዮጵያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1239,
+   "heard": "Aux ans, il y a eu un enfant qui a été délégué par le mal à l'église de Salomon.  Il a été délégué par le mal à l'église de Salomon.  Il a été délégué par le mal à l'église de Salomon.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ መልአከ ፡ ኀይሉ ፡ ለንጉሥ ፡ ሰሎሞን ፡ ወይቤሎ ፡ ለበይነ ፡ ልሕክም ፡ እግዚእየ ፡ ዝሰ ፡ ኅዳጥ ፡ ወትረክብ ፡ ዘየዐቢ ፡ እምዝ ፡ ፍሥሓ ፡ ወተድላ ፡ እምኀበ ፡ እግዚእየ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Et vous, vous avez été très heureux et vous avez été très heureux  pour lesquels vous avez été très heureux et vous n'avez pas eu de la paix",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወበእንተሰ ፡ ዘትብል ፡ እምየ ፡ ወብሔርየ ፡ እምነ ፡ እምከ ፡ ይኄይስ ፡ ሰሎሞን ፡ ንጉሥ ፡ ወእምነ ፡ ሀገርከ ፡ ትኄይስ ፡ ሀገርነ ፡ ዛቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1483,
+   "heard": "Et vous avez entendu comment la Chambre est établie, comment la Chambre est établie et comment la Chambre est établie.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሀገርከሰ ፡ ሰማዕነ ፡ ከመ ፡ ምድረ ፡ በረድ ፡ ወጊሜ ፡ ከመ ፡ ምድረ ፡ ጸዳል ፡ ወመርቄ ፡ ከመ ፡ ምድረ ፡ ደደክ ፡ ወአስሐትያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1283,
+   "heard": "Le nom de la personne qui a été annulé est le Médre Asim et qui a été réveillé par le Médre Aoul et le Médre Aoul.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እስመ ፡ ደቂቀ ፡ ኖሕ ፡ አመ ፡ ይትካፈሉ ፡ ምድረ ፡ ሴም ፡ ወካም ፡ ወያፌት ፡ ነጸርዋ ፡ በጥበብ ፡ ለሀገርከ ፡ ከመ ፡ ስፍሕት ፡ ወረሓብ ፡ ወምድረ ፡ ዐውሎ ፡ ወመርቄ ፡ ይእቲ ፡ ወወሀብዎ ፡ ለከናኦን ፡ ወልደ ፡ ካም ፡ ክፍሎ ፡ ሎቱ ፡ ወለዘርኡ ፡ እስከ ፡ ለዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1257,
+   "heard": "Au Midr, vous avezчики un poignIt.  Pop du palais, accentuée par la culotte des nazis.  Si vous souffrez de ceativa, vous faîtes leえっ ok.  A la seconde part, vous pouvez vous aidez nos enfants à cuire les夕jes des coreuses.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወምድርሰ ፡ እንቲአነ ፡ ምድረ ፡ ርስት ፡ ይእቲ ፡ ዘወሀበነ ፡ እግዚኣብሔር ፡ በከመ ፡ መሐለ ፡ ለአበዊነ ፡ ምደር ፡ እንተ ፡ ትውሕዝ ፡ ሐሊበ ፡ ወመዓረ ፡ እንተ ፡ ትከውን ፡ ሲሳየ ፡ ዘእንበለ ፡ ሐዘን ፡ እንተ ፡ ትሁብ ፡ ፍሬሃ ፡ በበ ፡ ጊዜሃ ፡ ዘእንበለ ፡ ምንዳቤ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1273,
+   "heard": "En tassel fais-je, je suis obligé de me dire que je ne suis pas obligé de me dire que je n'ai pas fait de la mienne.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "እንተ ፡ ዘልፈ ፡ ይሔውጻ ፡ እግዚኣብሔር ፡ እምዓመት ፡ እስከ ፡ ርእሰ ፡ ዐውደ ፡ ዓመት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1251,
+   "heard": "Le Seigneur de l'Etat est venu au pays,  et l'Etat a été en train de faire de l'esprit de la Hague.  Il a été venu pour l'Etat à l'Etat et il a été venu en train de faire de l'esprit de la Hague.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ መኳንንቲሁ ፡ ለነጋዲ ፡ ወይቤልዎ ፡ ትኄይስ ፡ ምድርነ ፡ እስመ ፡ ሠናይ ፡ ነፋሰ ፡ ብሔርነ ፡ ዘአልቦ ፡ ላህበ ፡ ወሐሩረ ፡ ወሠናይ ፡ ማየ ፡ ብሔርነ ፡ ወጥዑም ፡ ወይውሕዝ ፡ አፍላገ ፡ ወዓዲ ፡ አርእስተ ፡ አድባሪነኒ ፡ ይውሕዙ ፡ ማየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.126,
+   "heard": "pour cela, il faut laisser la maire de son可riac et de la mort de sa fille.  Il faut qu'elle se réunisse et qu'elle fasse quelque chose et qu'elle ne faille pas s'assurer que ce soit le cas.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ ከመ ፡ በሀገርክሙ ፡ ዘንከሪ ፡ ዐዘቅተ ፡ ነዋኅተ ፡ ለማይ ፡ ወአኮ ፡ ዘንመውት ፡ በሐሩረ ፡ ፀሐይ ፡ አላ ፡ ቀትረኒ ፡ ንንዑ ፡ አራዊተ ፡ ቶራተ ፡ ወሀየላተ ፡ ወአዕዋፈ ፡ ወእንስሳ ፡ ወክረምተኒቦ ፡ ዘይሔውጸነ ፡ እግዚኣብሔር ፡ እምዓመት ፡ እስከ ፡ ርእሰ ፡ ዐውደ ፡ ዓመት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "Wabbo...  ...bahagainy...  ...zayebalu...  ...wakallakaidoumu...  ...begir Kama Madragi...  ...psbwaluzaunie faryu...  ...sanayu wasri na'ini...  ...waasagama...  ...wakulu faraatina...  ...waransisana...  ...sanayu wamankar.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወቦ ፡ በሐጋይኒ ፡ ዘይበልዑ ፡ እክለ ፡ ከይዶሙ ፡ በእግር ፡ ከመ ፡ ምድረ ፡ ግብጽ ፡ ወዕፀውኒ ፡ ይፈርዩ ፡ ሠናየ ፡ ወሥርናየኒ ፡ ወሰገመ ፡ ወኵሉ ፡ ፍረያቲነ ፡ ወእንስሳነ ፡ ሠናይ ፡ ወመንክር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Je vous remercie et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ አሐተ ፡ ብክሙ ፡ ጥበበ ፡ እንተ ፡ ትኄይሱነ ፡ እምኔነ ፡ ወባቲ ፡ ንነግድ ፡ ኀቤክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1268,
+   "heard": "Et si on ne peut pas le faire, on ne peut pas le faire.  On peut le faire pour qu'on ne le fasse pas.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ኢዮአስ ፡ መልአከ ፡ ኀይሉ ፡ ለንጉሥ ፡ ምንት ፡ ትኄይስ ፡ እምጥበብ ፡ እስመ ፡ ጥበብ ፡ ሣረረታ ፡ ለምድር ፡ ወአጽንዐቶ ፡ ለሰማይ ፡ ወዐጸወት ፡ ልጐታተ ፡ ባሕር ፡ ከመ ፡ ኢትክድና ፡ ለምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1413,
+   "heard": "Je vous remercie pour votre soutien, et je vous remercie pour votre soutien, et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ተንሥኡ ፡ ንሖር ፡ ኀበ ፡ እግዚእየ ፡ እስመ ፡ ተነድፈት ፡ ልቡ ፡ በፍቅረ ፡ ዚአከ ፡ ወሊተሰ ፡ ፈነወኒ ፡ ከመ ፡ ኣምጽእከ ፡ አስተፋጢንየ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1363,
+   "heard": "Et il a été déclaré pour l'adaptation de son fils, et il a été réveillé pour l'adaptation de son fils.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ ወልደ ፡ ንግሥት ፡ ወአልበሶ ፡ ለኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ሠናየ ፡ አልባሰ ፡ ወለእሊአሁ ፡ ኀምሳ ፡ ዕደው ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1537,
+   "heard": "et qu'ils aient aussi le droit de le faire.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወተንሥኡ ፡ ከመ ፡ ይሖሩ ፡ ኢየሩሳሌም ፡ ኀበ ፡ ንጉሥ ፡ ሰሎሞን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Le Sopha a été venu à l'église de la France pour le déjeuner et de l'église de la Sopha.  Il a été venu à l'église de la Sopha et de l'église de la Sopha.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ አልጸቁ ፡ ቀሪበ ፡ በኀበ ፡ ምርዋጸ ፡ አፍራስ ፡ ቀደመ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ወቦአ ፡ ኀበ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወነገሮ ፡ ከመ ፡ ሠናይ ፡ ራእዩ ፡ ወአዳም ፡ ቃሉ ፡ ወይመስል ፡ ኪያሁ ፡ ወፈድፋደ ፡ ሠናይ ፡ በኵሉ ፡ ፍኖቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1526,
+   "heard": "Le plus important est que l'on puisse nous assurer que tout le monde s'en va.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ንጉሥ ፡ አይቴ ፡ ሀሎ ፡ አኮኑ ፡ ከመ ፡ ታምጽእ ፡ ኪያሁ ፡ ፍጡነ ፡ ፈነውኩከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1582,
+   "heard": "Où est-ce qu'il y a un nom de Rose qui est là ?",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ኢዮአስ ፡ ነየ ፡ አነ ፡ ኣመጽኦ ፡ ዝየ ፡ ፍጡነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1538,
+   "heard": "Et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ወይቤ ፡ ተንሥእ ፡ ኦሊቅየ ፡ ወነዓ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "et on se voit à la fin de cette vidéo.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወእንዘ ፡ ያፈጥንዎ ፡ ሐዊረ ፡ አብጽሕዎ ፡ ኀበ ፡ አንቀጸ ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "Sous-Titres de la communauté d'Amara.org",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ርእይዎ ፡ ኵሉ ፡ ተዓይን ፡ ሰገዱ ፡ ሎቱ ፡ ወይቤሉ ፡ ነዋ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወፅአ ፡ እማኅደሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Sous-titres par S.M.N.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወእለሂ ፡ ውስጠ ፡ ሶበ ፡ ይወፅኡ ፡ ያነክሩ ፡ ወይገብኡ ፡ ድኅሬሆሙ ፡ ወካዕበ ፡ ይሬእይዎ ፡ ለንጉሥ ፡ ዲበ ፡ መንበሩ ፡ ወካዕበ ፡ ያነክሩ ፡ ይወፅኡ ፡ ወይሬእይዎ ፡ በህየኒ ፡ ወየኀጥኡ ፡ ዘይብሉ ፡ ወዘይትናገሩ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1312,
+   "heard": "Et pour les autres, il faut aussi qu'on soit en train de faire des tournées,  pour que l'on puisse faire des tournées à l'étranger et de l'essayer de la réunison.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ቦአ ፡ ካዕበ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ከመ ፡ ይንግሮ ፡ ለንጉሥ ፡ ምጽአተ ፡ ዚአሁ ፡ አልቦ ፡ ዘቆመ ፡ ቅድመ ፡ ንጉሥ ፡ አላ ፡ ኵሎሙ ፡ እስራኤል ፡ ይጸዐቁ ፡ ከመ ፡ ይርአዩ ፡ ኪያሁ ፨"
+  }
+ ],
+ "residuePct": 96.67
+}

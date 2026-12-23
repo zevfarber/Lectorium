@@ -309,3 +309,17 @@
 ## 2026-12-23 · khitraya-nauka-2 published
 - «сердешная», «вить», «не при чемъ», «откуда не возьмись», «на перебой», «показалася», «земи» keep their form in the modern line; «все барышники» (p. 94) is всё ‘nothing but’; «ни-за̀-што» is ни за́ што.
 - «ничего не беретъ» (p. 94) is taken as ‘nothing has any effect on him’; ‘he gets nothing’ is possible, and the note says so.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya (no. 23), variant c established in two parts
+- Split decided meanwhile: -c-1 (to «проси сундучокъ.», p. 115), -c-2 (from «Долго-ли, коротко-ли» to the end, p. 117).
+- P. 114 (PDF 299) is smeared sideways in our scan. Not certain letter by letter: «насыпалъ» (-сып-), «закрома» (-ома), «большущіе» (-льш-), «извелъ» (the first two letters), «хлопнетъ» (-пн-). Both readers have these words, and they fit the outline and the sense; the notes of the units should say that the page is smeared there. «пребываетъ» (twice) is read with пре-, against «прибывать» on the same page; при- cannot be wholly excluded.
+- A second copy of Part V (Moscow, Grachev, 1861) is in the Bavarian State Library, bsb10036157: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10036157/manifest. Its stated terms are "No Copyright – Non-Commercial Use Only" (https://rightsstatements.org/vocab/NoC-NC/1.0/), so its pages were not opened and nothing was taken from it. For the owner: may it be looked at to check these five words?
+- Russian Wikisource's author page also lists a Google Books copy of Part V, 1861; its address could not be reached, so it is not known whether it is a third copy. Internet Archive searches found no other scan of Part V. The Russian State Library and the National Electronic Library (rusneb.ru) could not be reached from here.
+- Corrected as misprints: «свѣтъ мы мой милый» (p. 116), «сундуч а» (p. 117). Kept as printed: «миловать крѣпко» (p. 116) without the comma that p. 115 has; the closing quotation mark after «божій вижу.» (p. 115).
+- «родомъ» (p. 113) is read with a worn ъ, not as «родомь».
+- English titles are provisional.
+- Third look at p. 114, same day: the scan of the page is a 1-bit image, so contrast cannot help; the words were enlarged, the smear taken back, and the readings and their rivals rebuilt from clean letters of pp. 93–95. None is certain letter by letter. «насыпалъ», «большущіе», «извелъ» fit better than their rivals; «закрома» rests on the grammar after «три» and on «закромъ», «закромахъ» lower down; «хлопнетъ» has a real rival, «хлопаетъ».
+- Decided (README rule 5b, a doubtful reading is not a misprint): all five stay in the text, none goes into emend.json, no gap is marked, and the units' notes must say it. Wording for the drafter:
+  - «насыпалъ три закрома большущіе»: "This page is smeared in our scan; «насыпалъ», «закрома» and «большущіе» are read from their outline and the sense, not letter by letter."
+  - «извелъ»: "The page is smeared in our scan, and the first two letters of «извелъ» are not certain."
+  - «хлопнетъ»: "The page is smeared in our scan: «хлопнетъ» ‘gives one clap’ is the likelier reading, but «хлопаетъ» ‘claps’ cannot be excluded."

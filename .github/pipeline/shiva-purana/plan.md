@@ -23,7 +23,7 @@
 | shiva-purana-017 | Viṣṇu and Vīrabhadra |  | published |
 | shiva-purana-018 | Vīrabhadra destroys Dakṣa's sacrifice |  | published |
 | shiva-purana-019 | The quarrel of Kṣuva and Dadhīca |  | published |
-| shiva-purana-020 |  |  | todo |
+| shiva-purana-020 |  |  | established |
 | shiva-purana-021 |  |  | todo |
 | shiva-purana-022 |  |  | todo |
 | shiva-purana-023 |  |  | todo |

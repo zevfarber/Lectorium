@@ -1,0 +1,250 @@
+{
+ "story": "kebra-nagast-ch76a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 26,
+ "generated": "2026-12-23T10:21:31Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "S'est beau à ouest de s'y tourber entre sa main-ta-hasse, c'est...",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰብዓ ወስድስቱ ፡ በእንተ ፡ ሰማዕተ ፡ ሐሰት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Et alors, les gens de l'Esprit-Ottawa,  vous avez mis le nom de l'Esprit-Ottawa  pour le soutien de l'Israël,  et vous avez mis le nom de l'Esprit-Ottawa  pour le soutien de l'Asr.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወሀሎ ፡ አሐዱ ፡ ፀዋግ ፡ እምዘርአ ፡ ብንያም ፡ ዘስሙ ፡ ብንያስ ፡ ዘይስሕብ ፡ በቅለ ፡ ንጉሠ ፡ እስራኤል ፡ ወይሴስዮ ፡ ከርሚን ፡ ምስለ ፡ በቅለ ፡ ንጉሥ ፡ ምናሴ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1415,
+   "heard": "et que vous n'avez pas eu le respect de Carmen, si vous ne l'avez pas vu, vous n'avez pas eu le respect de Rooaz et vous n'avez pas eu le respect de Biza, vous n'avez pas eu le respect de Gilbert.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወእምጎሩ ፡ ለከርሚን ፡ ሀለዉ ፡ እለ ፡ ይቀንኡ ፡ ላዕሌሁ ፡ በእንተ ፡ ሣዕር ፡ ወዐዘቅት ፡ ወበእንተ ፡ ብዝኀ ፡ እንስሳ ፡ ወአግብርት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1427,
+   "heard": "Le nom de la chanson est « La Chanson de la Chanson »",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይእቲ ፡ ምድር ፡ ርስተ ፡ አበዊሆሙ ፡ ይእቲ ፡ ወበእንተ ፡ ዝንቱ ፡ ይፈቅዱ ፡ ያርሕቅዎ ፡ እምሀገሮሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1263,
+   "heard": "Et bien sûr, il y a une compétition qui s'est assurée et que le spectateur de l'Asraie n'a pas pu s'assurer, et que ce soit le nom de son grand-mère, et que ce soit le nom de son grand-mère.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወይዋሕይዎ ፡ በእኪት ፡ ለብንያስ ፡ ሰሓቤ ፡ በቅለ ፡ ንጉሥ ፡ ወሐመይዎ ፡ ወይቤልዎ ፡ ይፀርፍ ፡ ዝንቱ ፡ ከርሚን ፡ ፀረፈ ፡ ላዕለ ፡ ንጉሠ ፡ እስራኤል ፡ መሲሑ ፡ ለእግዚኣብሔር ፡ እንዘ ፡ ይብል ፡ ዝንቱ ፡ ንጉሥ ፡ ኢኮነ ፡ ወልደ ፡ አግዓዚት ፡ አላ ፡ ወልደ ፡ አመት ፡ አረጋዊት ፡ እንተ ፡ ተሣየጥዋ ፡ በክልኤ ፡ መስፈርተ ፡ ቆሮስ ፡ ለግብረ ፡ ማኅረጽ ፡ ወግንፋል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1489,
+   "heard": "Et vous avez appris à la fin de cette vidéo, que vous avez appris à la fin de la fin de l'Afrique.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአንተ ፡ ተዋቀሦ ፡ በኀበ ፡ ንጉሥ ፡ ወዝልፎ ፡ እስመ ፡ ንከውነከ ፡ ስምዐ ፡ በቅድመ ፡ ንጉሥ ፡ ወኢናኀፍረከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1521,
+   "heard": "Vous avez vu que les gens ne pouvaient pas entendre l'exemple de l'Otok?  Ce n'est pas possible pour vous de dire que vous avez laissé une petite paix de la cuisine et que vous avez été élevés dans une éloignée.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወአቀሙ ፡ ኪዳነ ፡ ወመሐሉ ፡ ሎቱ ፡ ከመ ፡ ይኩኑ ፡ ስምዐ ፡ ላዕሌሁ ፡ ለከርሚን ፡ በሐሰት ፡ ዘኢተናገረ ፡ በልሳኑ ፡ ወውስተ ፡ ኅሊናሁኒ ፡ ጥቀ ፡ ኢዐርገ ፡ ውእቱ ፡ ነገር ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Et le grand-mère de la ville, le petit grand-mère de la ville,",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ብንያስ ፡ ኀበ ፡ እግዚኡ ፡ ንጉሥ ፡ ወነገሮ ፡ ዘንተ ፡ ኵሎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.16,
+   "heard": "et il y a beaucoup de choses à faire.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ቦኑ ፡ ዘሰምዐ ፡ ምስሌከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "Et on a des choses à faire pour lesquelles je suis venu à l'hôpital de l'Israël.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ወይቤ ፡ እወ ፡ ሀለዉ ፡ እለ ፡ ሰምዑ ፡ ክልኤቱ ፡ ዐበይተ ፡ እስራኤል ፡ ዘእምአርማቴም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.143,
+   "heard": "Le plus fort de l'amuse est la chambre de l'amuse.  Le plus fort de l'amuse est la chambre de l'amuse.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ንጉሥ ፡ ሖርኬ ፡ አምጽኦሙ ፡ በኅቡእ ፡ ከመ ፡ ንጠይቆሙ ፡ ለእመ ፡ የኀብሩ ፡ ምስለ ፡ ቃልከ ፡ ወንምትሮ ፡ ርእሶ ። ወሖረ ፡ ወአምጽኦሙ ፡ ለዘርዮስ ፡ ወካርሜሎስ ፡ ነገደ ፡ ምነሴ ፡ እስመ ፡ ምስሌሆሙ ፡ ተካየደ ፡ ከመ ፡ ኢያኅፍርዎ ፡ በቅድመ ፡ ንጉሥ ፡ በእንተ ፡ ስምዐ ፡ ሐሰቶሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "En parlant de la part des gens qui ont le genre de l'art,  nous avons l'impression que les gens de sa faute finissent par se la-t-il sous les doigts ?  Si on est là, ça ne peut pas être de la faute à quoi nous sommes.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወበባሕቲቶሙ ፡ መከሩ ፡ በፍኖት ፡ እንዘ ፡ ይብሉ ፡ ሶበ ፡ ነገርናሁ ፡ ለንጉሥ ፡ ለእመ ፡ ተጠየቀነ ፡ በበ ፡ ባሕቲትነ ፡ ከመ ፡ ያእምር ፡ ጽድቀ ፡ ቃልነ ፡ ወይብለነ ፡ በአይቴ ፡ ሰማዕክሙ ፡ ዘንተ ፡ ቃለ ፡ ንበሎ ፡ በባሕቲትነ ፡ እንዘ ፡ ንሰቲ ፡ ወይነ ፡ ምስሌሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "Et nous sommes tous en train de faire des choses pour nous,  et de nous faire des choses pour nous.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይቤለነ ፡ ምንት ፡ ዕለቱ ፡ ንበሎ ፡ አመ ፡ ሠረቀ ፡ ወርኅ ፡ እንተ ፡ ኀለፈት ፡ ኀሙስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Et pour les autres, il faut que l'on se mette dans un moment comme le grand maquillage,  et que l'on se mette dans un moment.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይቤለነ ፡ አየ ፡ ጊዜ ፡ ንበሎ ፡ በተስዐቱ ፡ ሰዐት ፡ እንዘ ፡ ይነብር ፡ ማእከሌነ ፡ ወንሰቲ ፡ ወይነ ፡ ኅቡረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1415,
+   "heard": "Et alors, je vous remercie de vous dire que vous avez apprécié,  que vous avez apprécié, et que vous avez apprécié, et que vous avez apprécié.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተስእለነ ፡ እንዘ ፡ ይብል ፡ በምንት ፡ ሰተይክምዎ ፡ ወአይቴ ፡ ነበርክሙ ፡ ንበሎ ፡ በቀናዲል ፡ ዘወርቅ ፡ ወምንባሪነሂ ፡ ውስተ ፡ ጽርሕ ፡ ኅቡረ ፡ ውስተ ፡ ምፅንጋዕ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "et je vais vous donner une petite petite petite bouche de bouche",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወበዛቲ ፡ እኪት ፡ ምክር ፡ ኀብሩ ፡ በውስተ ፡ ፍኖት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1418,
+   "heard": "Veuillez au monde de la place de leur être picturale deXiène et de sa taille, et donc, vous pouvez d'abord dire que vous êtes sur un bruit, et que vous êtes obligés de l'accompagner.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ በጽሑ ፡ ኀበ ፡ ንጉሥ ፡ አብጽሖሙ ፡ ብንያስ ፡ ወሐተቶሙ ፡ ንጉሥ ፡ ወነገርዎ ፡ ኵሎ ፡ ምክረ ፡ ሐሰቶሙ ፡ ወተስእሎሙ ፡ በከመ ፡ መከሩ ፡ በፍኖት ፡ ጊዜሁ ፡ ወዕለቶ ፡ ወሰዐቶ ፡ ወመስቴሆሙ ፡ ወመናብርቲሆሙ ፡ ወነገርዎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Becquem a zazou eqziaabir et ta yqou feta'an agas't wa makwanin't  wa koulom wa ilnabrub alul mambar becquem a zazou eqziaabir lamoussé",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "በከመ ፡ አዘዘ ፡ እግዚኣብሔር ፡ ይጠይቁ ፡ ፍትሐ ፡ ነገሥት ፡ ወመኳንንት ፡ ወኵሎሙ ፡ እለ ፡ ይነብሩ ፡ በልዑል ፡ መንበር ፡ በከመ ፡ አዘዞ ፡ እግዚኣብሔር ፡ ለሙሴ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Il a été présenté par la somme qui l'a été avancée dans la somme de l'église de la campagne d'hier, et l'ambiance de l'église est très proche de l'église.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ሶበ ፡ ተጠየቀ ፡ ንጉሥ ፡ ጸውዖ ፡ ለሊቀ ፡ ሐራሁ ፡ ዘይቀውም ፡ ቅድሜሁ ፡ ወይቤሎ ፡ ሖር ፡ ነግሀ ፡ በጽባሕ ፡ ወዕግታ ፡ ለቤተ ፡ ካርሚን ፡ ወኢያምሥጥከ ፡ አሐዱ ፡ እምእሊአሁ ፡ ኢተባዕት ፡ ወኢአንስት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.19,
+   "heard": "Qu'est-ce que tu veux dire ?",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ቅትል ፡ በአፈ ፡ ኀጺን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "Et il n'y a pas de métaire qui le fait et qui le fait de l'épargner et de l'enlever et de l'enlever.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወለሊሁኒ ፡ ምትር ፡ ርእሶ ፡ ወአምጽእ ፡ ኵሎ ፡ ንዋዮ ፡ ወበርበሮ ፡ ወእንስሳሁ ፡ ወወርቆ ፡ ወብሩሮ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1367,
+   "heard": "Mais c'est qui qui a été construit.  On n'en est pas trop plus.  Mais on a bien mis du temps pour qu'on recrute la vie.  Et on n'en a aucune remplissie pour la vie.  Et on a le boulot classique.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወተፈሥሑ ፡ ወገብኡ ፡ እሙንቱ ፡ ሐሳውያን ፡ ውስተ ፡ ሀገሮሙ ፡ ወሖሩ ፡ ውስተ ፡ ቤተ ፡ ካርሚን ፡ ወተናገርዎ ፡ በነገረ ፡ ሰላም ፡ ወይዌድስዎ ፡ ወይስሕቁ ፡ በቅድሜሁ ፡ እንዘ ፡ ውስተ ፡ ልቦሙ ፡ እኪት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "A qui va nous faire des affaires et faire de l'embrassement,  je vais vous parler d'un sujet qui ne peut pas être cela.  Je vous dis et je vous remercie.  Je vous remercie.  Je vous remercie.  Je vous remercie.  Je vous remercie.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አሜሃኬ ፡ ተፈጸመ ፡ ላዕሌሆሙ ፡ ትንቢተ ፡ ዳዊት ፡ ዘይቤ ፡ እለ ፡ ይትናገሩ ፡ ሰላመ ፡ ምስለ ፡ ቢጾሙ ፡ ወእኩይ ፡ ውስተ ፡ ልቦሙ ፡ ሀቦሙ ፡ በከመ ፡ እከየ ፡ ምግባሮሙ ፡ ወበከመ ፡ እከየ ፡ ኅሊናሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1421,
+   "heard": "et amontoussicru, b'oustabeta, karmin, vanumuh, burram, isleu.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወእሙንቱሰ ፡ ሰክሩ ፡ በውስተ ፡ ቤተ ፡ ከርሚን ፡ ወኖሙ ፡ ኅቡረ ፡ ምስሌሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "Et donc, nous avons appris à la fin de cette vidéo,  et nous avons aussi appris à la fin de cette vidéo,  pour qu'on puisse nous apprécier à l'un des plus grands  des vidéos de la Chambre.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ኖሙ ፡ ናሁ ፡ ተፈነወ ፡ መልአከ ፡ እግዚኣብሔር ፡ ኀበ ፡ ካርሚን ፡ ወአንቅሆ ፡ ወይቤሎ ፡ ኅድግ ፡ ኵሎ ፡ ንዋየከ ፡ ወአድኅን ፡ ርእሰከ ፡ እስመ ፡ ተአዘዘ ፡ እምኀበ ፡ ምናሴ ፡ ንጉሥ ፡ ከመ ፡ ይምትሩ ፡ ርእሰከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.139,
+   "heard": "On s'est dit que le roi de la mer est un peu plus fort que le roi de la mer.  Mais après le roi de la mer, il est plus fort que le roi de la mer.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወንሣእ ፡ እምንዋይከ ፡ መጠነ ፡ ትክል ፡ ዘፈቀድከ ፡ ወጕይይ ፡ ውስተ ፡ ብሔረ ፡ ባዕድ ፡ እስመ ፡ ቀታሌ ፡ ነቢያት ፡ ወኀሣሤ ፡ ደመ ፡ ንጹሓን ፡ ውእቱ ፡ ምናሴ ።"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -1,0 +1,268 @@
+{
+ "story": "kebra-nagast-ch25-26",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 31,
+ "generated": "2026-12-23T05:40:25Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1712,
+   "heard": "As-sir'ah wa hamm astuzaqa ma bas'at'a bas'alumun n'ibuz",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ዕሥራ ወኀምስቱ ፡ ዘከመ ፡ በጽሐት ፡ ኀበ ፡ ሰሎሞን ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Vibre à l'église et à l'église  et à l'église  et à l'église",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበጽሐት ፡ ኢየሩሳሌም ፡ ወአብአት ፡ አምኃ ፡ ለንጉሥ ፡ ብዙኀ ፡ ክብረ ፡ ዘይትፈቀድ ፡ ሎቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1379,
+   "heard": "et que l'Etat de l'Ontario soit un grand grand grand,  et que l'Etat de l'Ontario soit un grand grand grand,",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወውእቱኒ ፡ አክበራ ፡ ወተፈሥሐ ፡ ወወሀባ ፡ ማኅደረ ፡ በታዕካ ፡ መንግሥት ፡ ዘቅሩብ ፡ ኀቤሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Le plus important est que l'on puisse faire une réaction de la vie et de la vie.  On peut faire une réaction de la vie et de la vie pour qu'on puisse faire une réaction de la vie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወይፌኑ ፡ ላቲ ፡ ድራረ ፡ ወምሳሐ ፡ ለለ ፡ አሐቲ ፡ ጊዜ ፡ ዐሠርቱ ወኀምስቱ ፡ በመስፈርተ ፡ ቆሪ ፡ ስንዳሌ ፡ ስሉቀ ፡ ብሱለ ፡ ምስለ ፡ ቅብእ ፡ ወመጣብቅ ፡ ብዙኅ ፡ ወሠላሳ ፡ በመስፈርተ ፡ ቆሪ ፡ ስንዳሌ ፡ ልቱመ ፡ በዘ ፡ ተገብረ ፡ ኅብስተ ፡ ሠለስቱ ምእት ወኀምሳ ፡ ምስለ ፡ ጠቢቁ ፡ በዘባድው ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1459,
+   "heard": "Ou est-ce que ce n'est pas possible pour l'amener comme vous?",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወለለ ፡ ዕለት ፡ ያለብስ ፡ በበ ፡ ዐሠርቱ ወአሐዱ ፡ ዘየሀይድ ፡ አዕይንተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1413,
+   "heard": "Vaye aurhabe Dawayath Nazaz.  Ouayathiniteahurhabeh awareegree f dominantist d cambio,  watre'eetababoe, naturelle,  waqbarookan,  intelligente  waiamann popping clean  deru",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወየሐውር ፡ ኀቤሃ ፡ ወይትናዘዝ ፡ ወይእቲኒ ፡ ተሐውር ፡ ኀቤሁ ፡ ወትትናዘዝ ፡ ወትሬኢ ፡ ጥበቦ ፡ ወፍትሖ ፡ ወክብሮ ፡ ወሞገሶ ፡ ወጣዕመ ፡ ነገሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.139,
+   "heard": "Et si vous avez des choses à faire, vous pouvez vous abonner et vous abonner.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወታነክር ፡ በልባ ፡ ወታስተአድም ፡ በኅሊናሃ ፡ ወትጤይቅ ፡ በአእምሮ ፡ ወታስተሓይጽ ፡ በአዕይንቲሃ ፡ ዘከመ ፡ መፍትው ፡ ወታስተዐጽብ ፡ ፈድፋደ ፡ በእንተ ፡ ዘርእየት ፡ ወሰምዐት ፡ በኀቤሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "Il n'y a pas de bêtises que de la banque de l'Ottawa.  Il n'y a pas de bêtises que de l'Apheur.  Il n'y a pas de bêtises que de l'Ottawa.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ከመ ፡ ፍጹም ፡ በስንኣ ፡ ወጠቢብ ፡ በኅሊና ፡ ወፍሡሕ ፡ በጸጋ ፡ ወላሕይ ፡ በግርማ ፡ ወቃሉኒ ፡ በጥይቅና ፡ ወከናፍሪሁኒ ፡ በሥእሥእና ፡ ወትእዛዙኒ ፡ በግርማ ፡ ወዘበሰላም ፡ ምስለ ፡ ፍርሀተ ፡ እግዚኣብሔር ፡ አውሥኦቶ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1414,
+   "heard": "Où est-ce que vous avez regardé le trône et que vous avez regardé le trône?  Pourquoi vous avez regardé le trône et que vous avez regardé le trône?",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ኵሎ ፡ ትሬኢ ፡ ወታስተዐጽብ ፡ እምብዝኀ ፡ ጥበቡ ፡ ወአልቦ ፡ ወኢምንትኒ ፡ ንቱገ ፡ እምቃሉ ፡ ወእምነገሩ ፡ አላ ፡ ፍጹም ፡ ኵሉ ፡ ዘተናገረ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1466,
+   "heard": "Mais il n'y a pas de temps pour le faire,  et il n'y a pas de temps pour le faire,",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወለኬነተ ፡ ነሀብትኒ ፡ ይነግሮሙ ፡ መሳፍለ ፡ ወመዋቅረ ፡ ወመጓንጵት ፡ ወለወቀርተ ፡ እብንኒ ፡ ያርእዮሙ ፡ መኣዝነ ፡ ወመንኰራኵረ ፡ ወመሳፍሐ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.151,
+   "heard": "Qu'il y ait de l'eau de la mouille et de l'eau de la bouche.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወኵሉ ፡ ይትገበር ፡ በቃሉ ፡ ወአልቦ ፡ ዘይትዐደው ፡ እምቃሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1345,
+   "heard": "On ne peut pas le dire !  On est en train de faire de l'argent !  On peut pas le dire !  On est en train de faire de l'argent !  On ne peut pas le dire !",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "እስመ ፡ ከመ ፡ ማኅቶት ፡ በውስተ ፡ ጽልመት ፡ ብርሃነ ፡ ልቡ ፡ ወከመ ፡ ኆጻ ፡ ብዝኀ ፡ ጥበቡ ፡ ወአልቦ ፡ ዘይሰወሮ ፡ እምቃለ ፡ አራዊት ፡ ወአዕዋፍ ፡ ወለአጋንንትኒ ፡ ቀነዮሙ ፡ በጥበቡ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "et tous les gâbes de Backe s'envoient à Boul-Ghziabgir,  et sauf à la salle de Boul-Ghziabgir.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወኵሎ ፡ ይገብር ፡ በኪን ፡ ዘወሀቦ ፡ እግዚኣብሔር ፡ ሶበ ፡ ሰአለ ፡ ኀቤሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "Et nous regardons l' fiery spirit pour le bataillage de Frédéricus.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኢሰአለ ፡ መዊአ ፡ ፀሩ ፡ ወኢሰአለ ፡ ብዕለ ፡ ወክብረ ፡ አላ ፡ ሰአለ ፡ ጥበበ ፡ ወአእምሮ ፡ ከመ ፡ የሀቦ ፡ በዘ ፡ ይኴንን ፡ ሕዝቦ ፡ ወበዘ ፡ የሐንጽ ፡ ቤቶ ፡ ወበዘ ፡ ያሤኒ ፡ ተግባሮ ፡ ለእግዚኣብሔር ፡ በኵሉ ፡ ዘወሀቦ ፡ ጥበበ ፡ ወአእምሮ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "Mais je ne sais pas si c'est une chose ou une autre.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ዕሥራ ወስድስቱ ፡ ኀበ ፡ ተናገረ ፡ ንጉሥ ፡ ምስለ ፡ ንግሥት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.14,
+   "heard": "Et vous avez mis la tête à l'entraînement pour voir si vous avez mis la tête à l'entraînement et si vous avez mis la tête à l'entraînement.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወትቤ ፡ ንግሥት ፡ ማክዳ ፡ ለንጉሥ ፡ ሰሎሞን ፡ ብፁዕ ፡ አንተ ፡ እግዚእየ ፡ ዘከመዝ ፡ ለከ ፡ ተውህበ ፡ ጥበብ ፡ ወአእምሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1247,
+   "heard": "va vous montrer un exemple de la phonétique  de la phonétique pour le diplôme et la phonétique  et par de la phonique.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "አንሰ ፡ እምፈተውኩ ፡ እኩን ፡ ከመ ፡ አሐቲ ፡ እንተ ፡ ትንእስ ፡ እምአእማቲከ ፡ ከመ ፡ እኅፅብ ፡ እገሪከ ፡ ወእስማዕ ፡ ጥበበከ ፡ ወእለቡ ፡ አእምሮተከ ፡ ወእግነይ ፡ ለመንግሥትከ ፡ ወእትሐሠይ ፡ በጥበብከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "Je suis turiste car je ne sais pas comment le steht-il.  Il n'est pas bien ingénieuse que lui.  Donc je l'ai fait et je l'ai mis au milieu.  Il n'est pas très quand il est venu.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ሚመጠነ ፡ አደመኒ ፡ አውሥኦትከ ፡ ወጣዕመ ፡ ቃልከ ፡ ወሠናየ ፡ ሑረትከ ፡ ወአዳም ፡ ንባብከ ፡ ወሣእሣአ ፡ ጣዕመ ፡ ቃልከ ፡ ወያስተፈሥሕ ፡ ልበ ፡ ወያጠልል ፡ አዕፅምተ ፡ ወይሜግብ ፡ አልባበ ፡ ወያጠአጥእ ፡ ወያሞግስ ፡ ከናፍረ ፡ ወያጸንዕ ፡ መከይደ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1479,
+   "heard": "et vous avez pu voir que vous avez été très heureux et que vous avez été très heureux.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአንሰ ፡ ኣአኵቶ ፡ ለዘ ፡ አብጽሐኒ ፡ ወአርአየኒ ፡ ኪያከ ፡ ወዘአኬደኒ ፡ ውስተ ፡ መድረከ ፡ ኆኃቲከ ፡ ወአስምዐኒ ፡ ቃለከ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1508,
+   "heard": "Aoutanou Guus Saloumoun,  Wbéla Tabab,  S'awalabbouna,  Ammaniki,  Sarasad.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወይቤላ ፡ ጥበብሰ ፡ ወልቡና ፡ እምኔኪ ፡ ሠረጸት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1197,
+   "heard": "L'idée du tour desquelles l'on parle de l'Israël est une des lesquelles on a l'air de l'Assemblée.  Mais le tour desquelles l'Assemblée ne fait pas qu'une seule raison pour les Américains.  Cette ironie n'est pas qu'une seule raison pour les Américains.  L'état d'Aquil, c'est une telle ironie n'est pas qu'une seule raison pour les Américains.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ሊተሰ ፡ በዘ ፡ ወሀበኒ ፡ አምላከ ፡ እስራኤል ፡ ዘሰአልኩ ፡ ወኀሠሥኩ ፡ በኀቤሁ ፡ ወአንቲሰ ፡ እንዘ ፡ ኢታአምሪ ፡ አምላከ ፡ እስራኤል ፡ ዘንተ ፡ ጥበበ ፡ ዘአሥረጽኪ ፡ እምልብኪ ፡ ከመ ፡ ትርአዪ ፡ ኪያየ ፡ ትሑተ ፡ ገብሩ ፡ ለአምላኪየ ፡ ወቀዋሚሃ ፡ ለደብተራሁ ፡ ዘእቀውም ፡ ወእትለአክ ፡ ወኣንሶሱ ፡ ለእግዝእትየ ፡ ታቦተ ፡ ሕጉ ፡ ለአምላከ ፡ እስራኤል ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1458,
+   "heard": "Encegâbreux l'amalaké oué conco, aggazé oué conco zertlak bafakadi alabafakadou.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "አንሰ ፡ ገብሩ ፡ ለአምላኪየ ፡ ወኢኮንኩ ፡ አግዓዜ ፡ ወኢኮንኩ ፡ ዘእትለአክ ፡ በፈቃድየ ፡ አላ ፡ በፈቃዱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Et à cause de ta paix, on ne peut pas faire de l'argent.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ ዘንተ ፡ ቃለ ፡ እምኀቤየ ፡ አላ ፡ ውእቱ ፡ ዘአንበበኒ ፡ እነብብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1584,
+   "heard": "Où est-ce que tu as zanié, Gabber ?",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ውእቱ ፡ ዘአዘዘኒ ፡ እገብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1504,
+   "heard": "We to the Serhani Ahau",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ውእቱ ፡ ዘሠርሐኒ ፡ አሐውር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.165,
+   "heard": "Où est-ce que tu es ma rani et t'es nague?",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ውእቱ ፡ ዘመሀረኒ ፡ እትናገር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1696,
+   "heard": "Où est-ce que tu as fait l'échéance?",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ውእቱ ፡ ዘአጥበበኒ ፡ እሌቡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1233,
+   "heard": "On est allés à l'hôpital de la hôpital et on a des hôpitales de la hôpital.  Et on est allés à la hôpital de la hôpital.  On est allés à l'hôpital de la hôpital.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "እስመ ፡ እንዘ ፡ መሬት ፡ አነ ፡ ሥጋ ፡ ረሰየኒ ፡ ወእንዘ ፡ ማይ ፡ አነ ፡ ሰብአ ፡ ርጉዐ ፡ ረሰየኒ ፡ ወእንዘ ፡ ነጠብጣብ ፡ ንስቲት ፡ ምራቅ ፡ እንተ ፡ ትተፋእ ፡ ዲበ ፡ ምድር ፡ ወትየብስ ፡ መልዕልተ ፡ ምድር ፡ በአርአያሁ ፡ ለሐኰኒ ፡ ወበአምሳሊሁ ፡ ገብረኒ ፨"
+  }
+ ],
+ "residuePct": 90.32
+}

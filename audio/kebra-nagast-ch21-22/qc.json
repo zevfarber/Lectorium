@@ -1,0 +1,214 @@
+{
+ "story": "kebra-nagast-ch21-22",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 22,
+ "generated": "2026-12-23T05:28:21Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1593,
+   "heard": "C'est la première fois que je suis venu te dire.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ዕሥራ ወአሐዱ ፡ በእንተ ፡ ንግሥተ ፡ አዜብ ።"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1409,
+   "heard": "...",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወዘከመ ፡ ተወልደሂ ፡ ውእቱ ፡ ረከብኩ ፡ ጽሑፍ ፡ ውስቴቱ ፡ ለውእቱ ፡ መጽሐፍ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Au nom de la chaleur et du pire, il n'y a pas de poignée",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "እስመ ፡ ከመዝ ፡ ዘከርዋ ፡ ወንጌላዊያን ፡ ለይእቲ ፡ ብእሲት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Et je veux que le Christ soit venu de l'Etat pour les enfants de la Jésus, pour que le Christ soit venu de l'Etat.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወእግዚእነሂ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ይቤ ፡ እንዘ ፡ ይወቅሦሙ ፡ ለሕዝበ ፡ አይሁድ ፡ ሰቃልያን ፡ እለ ፡ አሜሃ ፡ ትውልድ ፡ እንዘ ፡ ይብል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1437,
+   "heard": "Ne geste à zyp T'esnaz à m'a il a ta kunané  Waa T'attuakas wa mw wa t'attufaat wa mw watma wamoo  L'azzaat ii t'u l ldl l'ai s'amou sabkata kalia",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ንግሥተ ፡ አዜብ ፡ ትትነሣእ ፡ አመ ፡ ዕለተ ፡ ኵነኔ ፡ ወትትዋቀሦሙ ፡ ወትትፋትሖሙ ፡ ወትመውኦሙ ፡ ለዛቲ ፡ ትውልድ ፡ እለ ፡ ኢሰምዑ ፡ ስብከተ ፡ ቃልየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1463,
+   "heard": "Le nom de l'Homber-Ottawa est le nom d'Homme Al-Azib, et l'Ottawa est le nom de l'État",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ ለሊሃ ፡ መጽአት ፡ እምአጽናፈ ፡ ምድር ፡ ከመ ፡ ትስማዕ ፡ ጥበቢሁ ፡ ለሰሎሞን ። ወዘይቤ ፡ ንግሥተ ፡ አዜብ ፡ ንግሥተ ፡ ኢትዮጵያ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "Qu'est ce que vous avez fait pour vous ?",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወአጽናፈ ፡ ምድርሰ ፡ ዘተብህለ ፡ በእንተ ፡ ድካመ ፡ ፍጥረት ፡ ዘአንስት ፡ ወበእንተ ፡ ርሕቀ ፡ ፍኖት ፡ ወላህበ ፡ ፀሐይ ፡ ወበእንተ ፡ ረኃበ ፡ ፍኖት ፡ ወጽምአ ፡ ማይ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "L'enfant de l'Etat, pour le maire, pour le grand-mère, pour les enfants, pour l'aménagement de la Jésus, pour les parents et les enfants de Dieu.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይእቲሰ ፡ ንግሥተ ፡ አዜብ ፡ ሠናይት ፡ ጥቀ ፡ በራእያኒ ፡ በላሕያኒ ፡ ወበአእምሮ ፡ ወልቡና ፡ ዘወሀባ ፡ እግዚኣብሔር ፡ ከመ ፡ ትሖር ፡ ኢየሩሳሌም ፡ ከመ ፡ ትስማዕ ፡ ጥበቢሁ ፡ ለሰሎሞን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "C'est juste que le personnel de la division est né, il n'y a que de reiterate ce qu'il y a pour la crafted situation.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "እስመ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ተገብረ ፡ ዝንቱ ፡ ወኮነ ፡ ሥምረቱ ። ወይእቲሰ ፡ ባዕልት ፡ ጥቀ ፡ በዘ ፡ ወሀባ ፡ እግዚኣብሔር ፡ ክብረ ፡ ወብዕለ ፡ ወርቀ ፡ ወብሩረ ፡ ወአልባሰ ፡ ክቡረ ፡ ወአግማለ ፡ ወአግብርተ ፡ ወነጋድያነ ፡ ወይነግዱ ፡ ላቲ ፡ ባሕረ ፡ ወየብሰ ፡ ወህንደኬ ፡ ወአስዋነ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1743,
+   "heard": "Je vous remercie de vous présenter.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ዕሥራ ወክልኤቱ ፡ በእንተ ፡ ታምሪን ፡ ነጋዲ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1359,
+   "heard": "Il m'a dit que la date de son rejet a été terminée et qu'il a été connu en 17 septembre.  Il a annoncé que le rejet de son rejet de son rejet a été terminé en 17 septembre.  Je vous remercie pour vous d'avoir annoncé l'éthiopie qu'on a recueillie par la chanson de l'Otto,  qui est la chanson de l'Arabie et le chanson de la Chanson de l'Arabie.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወሀለወ ፡ አሐዱ ፡ ልብው ፡ ሊቀ ፡ ነጋድያን ፡ ዘስሙ ፡ ተምሪን ፡ ወይጽዕን ፡ ሐምስቱ ምእት ፡ ወዕሥራ ፡ አግማለ ፡ ወአሕማረኒ ፡ ቦቱ ፡ መጠነ ፡ ሰብዓ ወሠለስቱ ። ወሰሎሞን ፡ ንጉሥ ፡ አሜሃ ፡ ፈቀደ ፡ ከመ ፡ ይሕንጽ ፡ ቤተ ፡ እግዚኣብሔር ፡ ወለአከ ፡ ውስተ ፡ ኵሉ ፡ ነጋድያን ፡ ለምሥራቅ ፡ ወለምዕራብ ፡ ለደቡብ ፡ ወለሰሜን ፡ ከመ ፡ ይምጽኡ ፡ ነጋድያን ፡ ወይንሥኡ ፡ በኀቤሁ ፡ ወርቀ ፡ ወብሩረ ፡ ወውእቱኒ ፡ ይንሣእ ፡ ዘይትፈቀድ ፡ ለግብር ። ወነገርዎ ፡ በእንተ ፡ ውእቱ ፡ ነጋዲ ፡ ኢትዮጵያዊ ፡ ባዕል ፡ ወለአከ ፡ ከመ ፡ ያምጽእ ፡ ሎቱ ፡ ዘይትፈቀድ ፡ እምብሔረ ፡ ዐረብ ፡ ወርቀ ፡ ቀዪሐ ፡ ወዕፀ ፡ ዘኢይነቅዝ ፡ ጸሊመ ፡ ወሰንፔረ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1435,
+   "heard": "Et il y a des gens qui sont en train de faire des choses,  et qui ne sont pas en train de faire des choses.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ውእቱ ፡ ነጋዲ ፡ ዘስሙ ፡ ተምሪን ፡ ነጋዲሃ ፡ ለንግሥተ ፡ ኢትዮጵያ ፡ ኀበ ፡ ሰሎሞን ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "et sur un vol de l'escalade de la mangerie,  que sont-ils poursuivis dans l'ensemble des salles?  Et ce qu'il a fait c'est que les salles pandemic  se reproduisent encore pour la saison  et que la contribution de la nature d'un ins leaked  n'a pas été Beauty etunt,  d'un tr Celbine,  d'un vent Pleine et de諾,  d'un public avec le prison,  et que ce soit le cas.  Et que ce soit le cas.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወነሥአ ፡ ኵሎ ፡ ዘፈቀደ ፡ እምኔሁ ፡ ወወሀቦ ፡ ለነጋዲ ፡ ዘይፈቅድ ፡ አፈድፍዶ ፡ እምንዋዩ ። ወውእቱሰ ፡ ነጋዲ ፡ ልብው ፡ ፈድፋደ ፡ ወይሬኢ ፡ ጥበቢሁ ፡ ለሰሎሞን ፡ ወያነክር ፡ ወይትዐቀብ ፡ ከመ ፡ ይጠይቅ ፡ አውሥኦተ ፡ ቃሉ ፡ ወፍትሖ ፡ ወሣእሣአ ፡ አፉሁ ፡ ወጣዕመ ፡ ነገሩ ፡ ወሑረቶ ፡ ወንብረቶ ፡ ወተንሥኦቶ ፡ ወግብሮ ፡ ወፍቅሮ ፡ ወሥርዐቶ ፡ ወማእዶ ፡ ወሕጎ ። ወለእለኒ ፡ ይኤዝዞሙ ፡ ምስለ ፡ ትሕትና ፡ ወየውሀት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et donc, on va voir ce qu'il y a dans le monde, et on va voir ce qu'il y a dans la maison.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሶበኒ ፡ አበሱ ፡ ይምሕሮሙ ፡ እስመ ፡ በጥበብ ፡ ወበፍርሀተ ፡ እግዚኣብሔር ፡ ይሠርዕ ፡ ቤቶ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1353,
+   "heard": "V'il y a que musoumous, bayouat la abeidan,  wae sur houn, bayouat la amat,  wae kastafouha ba'amsal.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወያክሞስሶሙ ፡ በየውሀት ፡ ለአብዳን ፡ ወይሤርሖን ፡ በየውሀት ፡ ለአእማት ፡ ወይከሥት ፡ አፉሁ ፡ በአምሳል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1429,
+   "heard": "et qui a été émigré par les musées de Mar,  et qui a été émigré par les émigrés de la culture.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይጥዕም ፡ ቃሉ ፡ እምጸቃውዐ ፡ መዓር ፡ ወኵሉ ፡ ግብሩ ፡ ፍትው ፡ ወኵሉ ፡ ርእየቱ ፡ አዳም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1436,
+   "heard": "Je ne peux pas dire que vous êtes là, mais que vous êtes là pour faire de l'argent, et que vous êtes là pour faire de l'argent.  C'est le cas, vous n'êtes pas bouchons.  C'est le cas, vous êtes là pour faire de l'argent et que vous êtes là pour faire de l'argent.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትትፈቀር ፡ ጥበብ ፡ በኀበ ፡ ማእምራን ፡ ወትትሜነን ፡ በኀበ ፡ አብዳን ። ወዘንተ ፡ ኵሎ ፡ ርኢዮ ፡ ያስተዐጽብ ፡ ውእቱ ፡ ነጋዲ ፡ ወያነክር ፡ ፈድፋደ ፡ እስመ ፡ ለእለ ፡ ይሬእይዎ ፡ ኵለንታሁ ፡ መፍትው ፡ ወመምህር ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et je n'ai pas eu le temps d'éteindre et de me rassembler, mais je n'ai pas eu le temps de me rassembler.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወእለኒ ፡ በጽሑ ፡ ኀቤሁ ፡ ኢይፈቅዱ ፡ ይእትቱ ፡ ወይትገሐሡ ፡ እምኔሁ ፡ በእንተ ፡ ጥበቡ ፡ ወላሕዩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1475,
+   "heard": "Sous-titres réalisés par la communauté d'Amara.org",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወጣዕመ ፡ ነገሩ ፡ ከመ ፡ ማይ ፡ ለጽሙእ ፡ ወከመ ፡ ኅብስት ፡ ለርኁብ ፡ ወከመ ፡ ፈውስ ፡ ለድዉይ ፡ ወከመ ፡ ልብስ ፡ ለዕሩቅ ፡ ወከመ ፡ አብ ፡ ለእጓለ ፡ ማውታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "ou il va te baser de quoi il a de l'eau la gosse.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወይፈትሕ ፡ በጽድቅ ፡ ወኢያደሉ ፡ ለገጽ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Celle-ci Immé Bodsel Watching  C'est une gestion sombre en rotor  du côté triangle  habits  d'gage  plusologique  Le stare",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወቦቱ ፡ ክብረ ፡ ወብዕለ ፡ ዘወሀቦ ፡ እግዚኣብሔር ፡ ፈድፋደ ፡ ወርቀ ፡ ወብሩረ ፡ ወዕንቈ ፡ ወአልባሰ ፡ ክቡረ ፡ ወእንስሳ ፡ ወአራዊት ፡ ዘአልቦ ፡ ኆልቈ ። ወበመዋዕሊሁሰ ፡ ለሰሎሞን ፡ ንጉሥ ፡ ኮነ ፡ ወርቅ ፡ ከመ ፡ ብርት ፡ ወብሩር ፡ ከመ ፡ ዐረር ፡ ወብርትሰ ፡ ወዐረር ፡ ወኀጺን ፡ ኮነ ፡ ብዝኁ ፡ ከመ ፡ ዕፀ ፡ ባሕሩስ ፡ ወከመ ፡ ብርዐ ፡ ገዳም ፡ ወዕፀ ፡ ቄድሮስኒ ፡ ብዙኀ ፡ ኮነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Sous-titres réalisés par la communauté d'Amara.org",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "በዘ ፡ ወሀቦ ፡ እግዚኣብሔር ፡ ክብረ ፡ ወብዕለ ፡ ወጥበበ ፡ ወሞገሰ ፡ ዘኢኮኑ ፡ ከማሁ ፡ እለ ፡ እምቅድሜሁ ፡ ወኢይከውኑ ፡ እምድኅሬሁ ፡ ዘከማሁ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

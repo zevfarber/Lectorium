@@ -3702,3 +3702,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed and noted: شجرة النشاب (P1340L05, 'the arrow tree'; الشباب, 'youth', would fit the story); يشَب (P1340L02: the fatḥa is over the shīn, checked on the page, so yashab, where yashib is standard); من حد القصبة (where the feather was cut is unclear); the verse زدتما تيسيرا, read as a wish.
 - Decided: تقرّب in the church is 'take communion'; البيعة البيضاء is 'the White Church'; Hind has tanwīn (Hindun) except before bint and the father's name. Night 406 should use the same.
 - Nothing waits on the owner. Night 406 is next.
+
+## Night 406 (P1341L10–P1342L19, published 2026-12-23, unattended)
+- Two corrections in `emend.json`, both checked on the page: P1342L04 ونه → وانه; P1342L17 ثلٰت → ثلٰث (as in Night 374). Night 407 has the same ثلٰت in its third line and should be treated the same way.
+- P1342L07 احبْ: read uḥibbu; the print's sukūn over the ب is not carried into the text, and the note says so.
+- Kept as printed and noted: الحِيْره (ه for ة); وقلت (P1342L10, for وقالت, dagger alif supplied); شهر زاد in two words; من الكلام where the dawn formula usually has عن.
+- Doubtful, decided meanwhile: ترى (P1341L18) read as feminine taray; ولا تفضح (P1342L09) read as 'you will not disgrace yourself', where 'do not disgrace yourself' is possible; واصدقته read as form IV; the subject of وضمّها اليه (P1342L17) taken as the king.
+- Glossary: existing entry corrected deliberately — أَمَا said 'negative-expecting'; it now says that it expects the answer yes.
+- Local `main` was a stale shallow snapshot at the start, so `git pull` stopped on 'divergent branches'. The old tip was confirmed as an ancestor of the live `main`, and local `main` was moved to it. Nothing was lost.
+- Nothing waits on the owner. Night 407 is next.

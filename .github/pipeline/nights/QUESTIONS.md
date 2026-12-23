@@ -4358,3 +4358,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: yakhruj and yaʾkhudh as jussives after qūlū; jusūr as causeways or bridges, qanāṭir as arched bridges.
 - Looked up: Qurʾān 2:197, 6:44, 9:60, 41:21, 93:10, 99:1 (alquran.cloud); both tales, and the tradition on the destroyer of delights, in al-Ghazālī, Iḥyāʾ, the book on death (archive.org text). From general knowledge: Yazīd al-Raqāshī as a preacher of Basra; ṣifr, cipher and zero; ribāṭ; mublis and Iblīs.
 - Nothing waits on the owner. Night 464 (from P1451L08) is next.
+
+## Night 464 (P1451L08–P1453L15, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the one tale the night holds whole, from the print's running title on pp. 541–542, حكاية اسكندر ذى القرنين مع قوم ضعفاء. The `part` line names all three tales; the last is from the running title on p. 543, حكاية عدل الملك انوشروان فى مملكته.
+- One misprint corrected: P1452L09 أٰلاخرة, read الأٰخرة (in `emend.json`).
+- Kept, with a note: P1451L11 مثبوتة (Classical muthbata); P1452L19 ترى انت ايّ هذين الرأسين, with no verb; P1453L07 وامناه for وامناءه; words run together.
+- Our readings: ayyu nominative, as predicate of anta; ḥaythu innahu; uʿammirahu (form II).
+- Looked up: the older telling of the Alexander tale in al-Ghazālī, Iḥyāʾ (archive.org text). From general knowledge: Qurʾān 18:83–98, 20:75, 25:24; Khosrow I's dates; the Greek legend of Alexander and the naked sages; the ṣaʿālīk. A source for the Anūshirwān tale was not found, and the note names none.
+- Nothing waits on the owner. Night 465 (from P1453L16) is next.

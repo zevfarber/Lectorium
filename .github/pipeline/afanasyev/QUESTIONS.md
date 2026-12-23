@@ -343,3 +343,11 @@
 - Voice, unit 59: `mtHere` turns «сундуч» into «сундучк», so the modern line and the voice have «сундучк а», close to «сундучка́»; without it the voice would say «сундуч а». Worth a listen. A tap on the «а» gives the ordinary entry ‘and’.
 - «чрезъ», «на встрѣчу», «таковы», «старшо̀му», «окаянной», «лукавой» keep their form in the modern line; «съумѣешь» is сумеешь, «найдти» найти, «тоже самое» то же самое.
 - «ва̀литъ» (unit 34) is stressed on the first syllable in print; the voice gets no stress marks and will probably say вали́т.
+
+## 2026-12-23 · tsar-medved (no. 28), chudesnaya-dudka (no. 17) established
+- Split decided meanwhile: tsar-medved-1 (to «и повезъ дальше...», p. 134), -2 (from the second «Прошло ни много, ни мало времени», p. 134, to the collection line, p. 137). The print has no paragraph there: the first paragraph runs from p. 131 to p. 136.
+- The bull’s name is printed with points, «бычокъ-др....нокъ»: the editor left out letters he would not print. The points are kept (four, once five); nothing is filled in, and the notes should say so.
+- «Спустилъ орелъ Иванъ-царевича» (p. 134) is kept as printed: a misprint for «Ивана-царевича» is possible, but the undeclined first half may be the teller’s. The note should say so. «Нѣтъ близко!» (p. 135) is kept without the comma one expects after «Нѣтъ».
+- chudesnaya-dudka, p. 72: the second reader saw accents on «по̀шли» (line 2) and «жи́лейку» (first time). On enlargements the first is a round knob touching the о, the second a small detached mark; neither looks like the printer’s accents on the same page, so both are taken as dirt. Neither can be wholly excluded.
+- chudesnaya-dudka: the songs are Ukrainian («червонни» / «чорвонни», «мини», «мого̀», as printed); the notes should give the modern Ukrainian words, as in nos. 41 and 47. The voice is Russian.
+- English titles are provisional.

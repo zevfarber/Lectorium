@@ -4,8 +4,8 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| iroquois-creation-01 |  | Hewitt pp. 255–260 | todo |
-| iroquois-creation-02 |  | Hewitt pp. 261–266 | todo |
+| iroquois-creation-01 | The Brother and Sister Kept Apart | Hewitt pp. 255–260 | established |
+| iroquois-creation-02 | The Dead Father Speaks | Hewitt pp. 261–266 | established |
 | iroquois-creation-03 |  | Hewitt pp. 267–272 | todo |
 | iroquois-creation-04 |  | Hewitt pp. 273–278 | todo |
 | iroquois-creation-05 |  | Hewitt pp. 279–284 | todo |

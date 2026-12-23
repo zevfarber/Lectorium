@@ -1,3 +1,9 @@
 # The Iroquois creation story (Mohawk) — log
 
 2026-12-22 set up (attended thread "Scope the Iroquois creation story"): scan fetched (archive.org iroquoiancosmolo00hewi, LoC copy, NOT_IN_COPYRIGHT), 14 parts of ~6 printed pages, conventions and hooks written; the reader learned Hewitt's raised marks (U+02B0–02FF, U+207F) as word letters. Queued on queue.txt after Raziel.
+
+2026-12-23 iroquois-creation-01 established (Hewitt pp. 255–260): 510 words, 12 paragraphs; two readers, 11 differences and 23 listed doubts settled on the image; 12 readings UNSURE (drafts/<id>/establish-log.md).
+
+2026-12-23 iroquois-creation-02 established (Hewitt pp. 261–266): 542 words, 11 paragraphs; 11 differences and 21 listed doubts settled on the image; 10 readings UNSURE. 266.13: the closing quotation mark the print leaves out was added (README rule 5, punctuation only; part pinned with it).
+
+2026-12-23 parts 01 and 02 pinned together; before pinning, all 22 UNSURE places were looked at once more on fresh crops, and no settled reading was changed.

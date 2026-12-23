@@ -163,3 +163,6 @@
   v. 19 महादेवस् (nominative; perhaps महादेवात्): the literal line follows the print, the idiomatic line gives the fear to Smara, "[?]".
   Sense uncertain, marked "[?]": v. 9 कालदीपिका, v. 37 अध्यासात्, v. 45 पर्य्यंकासादनं. Open choices, told in the notes: v. 14 वशीशो, v. 29 विवृण्वती, v. 38 whose garment.
   v. 25 (note): the names of the five arrows (Satī 3.12) were read in the OCR only; check them on the leaf when part 083 is established.
+- 2026-12-23 · shiva-purana-030 (Pārvatī 19): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 12 शक्रादीभन्यविह्वलः → शक्रादीन्भयविह्वलः; v. 16 मेदनीं → मेदिनीं; v. 35 रत्याशोकापनोदनम् → रत्याश्शोकापनोदनम्; v. 50 सुप्रस्सन्ना → सुप्रसन्ना; spacing only: v. 2 मुदा वहाम्, v. 3 अतिततः परम्, v. 4 कृतमत्रकुकर्मिणा, v. 18 रुरुदु र्विह्वला.
+  Irregular, kept and told in the note: v. 24 विलपती (विलपंती), v. 42 नगरं with स्थेयं.
+  Sense uncertain, marked "[?]": v. 48 चांतरे ('meanwhile' or 'within'). Open choice, told in the note: v. 43 स्वकामिनीम् has no verb beside it; taken with मिलित्वा, it could go with नीत्वा in v. 44.

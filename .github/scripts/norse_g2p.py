@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Old Norse -> IPA pins for build_pinned.py: the German carrier de-DE-Neural2-D under per-word pins.
+
+Written 2026-12-23 from the hand-made Hávamál reading (July 2026), whose 1,469 pins these rules reproduce:
+reconstructed classical Old Icelandic, c. 1200. hv is [hw]; ǫ is [ɔ]; f is [v] between voiced sounds; ei, ey
+and au are [aɪ ɔʏ ou]; i before a vowel is [j]; long consonants are read short. The carrier holds only á and í
+long, so the other long vowels are told apart by quality (é [e], ó [o], ú [u], ý [y]; e [ɛ], o [ɔ], u [ʊ], y [ʏ]).
+
+Editions differ in spelling; the rules take normalized spelling with ð and v, with either i or j for the glide,
+and either ö or ǫ. Stress is on the first syllable; a one-syllable word carries no mark.
+"""
+import re
+from xml.sax.saxutils import escape
+
+WORD = re.compile(r"[^\W\d_]+")
+VOWEL = {"a": "a", "á": "aː", "e": "ɛ", "é": "e", "i": "ɪ", "í": "iː", "o": "ɔ", "ó": "o", "u": "ʊ", "ú": "u",
+         "y": "ʏ", "ý": "y", "æ": "ɛ", "ǽ": "ɛ", "œ": "œ", "ø": "œ", "ǫ": "ɔ", "ö": "ɔ"}
+DIPH = {"ei": "aɪ", "ey": "ɔʏ", "au": "ou"}
+CONS = {"þ": "θ", "ð": "ð", "z": "ts", "x": "ks", "c": "k", "j": "j", "v": "v"}
+VOICED = set("lrmnðvgj")
+# Words where f keeps its [f] after a voiced sound: it opens the second part of a compound, or the word is learned.
+LEXICON = {"þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom": "ˈsɪfjɔm"}
+
+
+def ipa(word):
+    w = word.lower()
+    if w in LEXICON:
+        return LEXICON[w]
+    w = re.sub(r"([bdfghklmnprstvþð])\1", r"\1", w)          # long consonants are read short
+    w = re.sub(r"(?<=[^aeiouyáéíóúýæǽœøǫö])tz", "z", w)       # orðtz, mantz: one [ts]
+    out, syl, i = [], 0, 0
+    while i < len(w):
+        c, two = w[i], w[i:i + 2]
+        prev, nxt = w[i - 1] if i else "", w[i + 1] if i + 1 < len(w) else ""
+        if two in DIPH:
+            out.append(DIPH[two]); syl += 1; i += 2; continue
+        if c == "i" and nxt in VOWEL and prev not in VOWEL:
+            out.append("j"); i += 1; continue
+        if c in VOWEL:
+            out.append(VOWEL[c]); syl += 1
+        elif c == "h" and nxt == "v" and i == 0:
+            out.append("hw"); i += 2; continue
+        elif c == "f" and nxt in VOWEL and (prev in VOWEL or prev in VOICED) and prev:
+            out.append("v")
+        elif c == "n" and nxt in ("g", "k"):
+            out.append("ŋ")
+        else:
+            out.append(CONS.get(c, c))
+        i += 1
+    return ("ˈ" if syl > 1 else "") + "".join(out)
+
+
+def _pin(w):
+    return '<phoneme alphabet="ipa" ph="%s">%s</phoneme>' % (escape(ipa(w), {'"': "&quot;"}), escape(w))
+
+
+def sentence_ssml(s):
+    """The printed words under their pins; a verse-line end is a 280 ms pause, as in the Hávamál reading."""
+    lines = []
+    for ln in s["t"].split("\n"):
+        out, pos = "", 0
+        for m in WORD.finditer(ln):
+            out += re.sub(r"[^\s.,;:?!—]", "", ln[pos:m.start()]) + _pin(m.group())
+            pos = m.end()
+        out += re.sub(r"[^\s.,;:?!—]", "", ln[pos:])
+        if WORD.search(ln):
+            lines.append(re.sub(r"(?: ?\.){2,}", "", out).strip())
+    return "<speak>" + '<break time="280ms"/>'.join(lines) + "</speak>"
+
+
+if __name__ == "__main__":
+    import sys
+    for x in sys.argv[1:] or "hvar hǫllo siálfom eyiar einnættom þióðlaðar".split():
+        print(x, ipa(x))

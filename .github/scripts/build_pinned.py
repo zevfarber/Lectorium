@@ -63,6 +63,9 @@ PINNED = {
     "Luwian": {"module": "luwian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     # Old Persian (Behistun), added 2026-12-15 by the phoneme check (82%; the Gemini sample gave no audio). Words-model.
     "Old Persian": {"module": "oldpersian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
+    # Old Norse (Hávamál), automatic from 2026-12-23: Zev chose the German male voice by ear in July 2026
+    # (de-DE-Neural2-D); norse_g2p.py reproduces the pins of that hand-made reading.
+    "Old Norse": {"module": "norse_g2p", "voice": "de-DE-Neural2-D", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }

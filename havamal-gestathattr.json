@@ -11,42 +11,42 @@
  "work": "Hávamál",
  "workEn": "Hávamál",
  "part": "Gestaþáttr (stanzas 1–79)",
- "source": "Gustav Neckel, Edda: Die Lieder des Codex Regius nebst verwandten Denkmälern, 1st edition (Heidelberg: Carl Winter, 1914), Hávamál, stanzas 1–79 (the Gestaþáttr), pp. 16–29. Text transcribed from Neckel's page images and reproduced in his normalization exactly — þ, ð, æ, œ, the nasal vowel ǫ, ø, acute length-marks, the -z/-az/-oz middle endings, i for j (sitia, miǫk), -om datives, þvíat as one word. Italicized (editorially emended or expanded) letters are set as plain letters; major emendations are noted. Eddic poems are cited by stanza, so the margin numbers are stanza numbers. Pronunciation convention: reconstructed classical Old Icelandic, c. 1200 — and the recorded reading follows it, within one honest limit. No Icelandic synthetic voice exists that accepts phonetic instruction, so the reading is produced by a German neural voice under per-word phonetic pinning: every sound is specified outright rather than left to a modern language's habits. This deliberately avoids the eight centuries of change that separate modern Icelandic from the poem — hv is [hw], as in English 'what', not the modern [kv]; ǫ is [ɔ], not ö; á and ó are pure vowels, not diphthongs; ll is a plain lateral, not the modern [tl]; and final -r, the nominative ending on hundreds of these words, is voiced rather than whispered. The limit: the carrier admits only two long vowels, so Old Norse's long/short contrast is carried by vowel quality (á/a, é/e, í/i, ó/o, ú/u, ý/y all stay distinct) rather than by true duration, and long consonants are read short. Translations made fresh from the original.",
- "about": "The Hávamál (‘Sayings of the High One’) survives in a single medieval manuscript, the Codex Regius (GKS 2365 4to, c. 1270); everything printed here is a modern editor's normalization of that one source, and the standard spelling itself is a scholarly convention, not something the scribe wrote consistently. The Gestaþáttr — ‘the guest's section’ — is the first and most famous part: loosely linked proverbs of hospitality, caution, drink, friendship, and conduct, voiced as if by Odin. The verse is ljóðaháttr, the chant-meter of Norse wisdom poetry. The numbers in the margin are stanza numbers, the usual way of citing Eddic verse.",
+ "source": "F. Detter and R. Heinzel, Sæmundar Edda, vol. 1: Text (Leipzig: Georg Wigand, 1903), Hávamál, stanzas 1–79, in the University of Toronto copy scanned by the Internet Archive. The text was read letter for letter from the page images. The edition stays close to the spelling of the medieval manuscript, uneven as it is, so the same word may be written in more than one way (enn and en, sítt and sít, upp and up). Four things are changed for the reader: v is printed for the edition's consonantal u; ð is printed for its þ inside and at the end of words; æ and œ are told apart where it prints one letter for both; and st. 11 has verra for a slip in the print. The stanza numbers are the usual ones, which the edition gives in brackets, and they are the numbers in the margin. Pronunciation convention: reconstructed classical Old Icelandic, c. 1200 — and the recorded reading follows it, within one honest limit. No Icelandic synthetic voice exists that accepts phonetic instruction, so the reading is produced by a German neural voice under per-word phonetic pinning: every sound is specified outright rather than left to a modern language's habits. This deliberately avoids the eight centuries of change that separate modern Icelandic from the poem — hv is [hw], as in English 'what', not the modern [kv]; ǫ is [ɔ], not ö; á and ó are pure vowels, not diphthongs; ll is a plain lateral, not the modern [tl]; and final -r, the nominative ending on hundreds of these words, is voiced rather than whispered. The limit: the carrier admits only two long vowels, so Old Norse's long/short contrast is carried by vowel quality (á/a, é/e, í/i, ó/o, ú/u, ý/y all stay distinct) rather than by true duration, and long consonants are read short. Translations made fresh from the original.",
+ "about": "The Hávamál (‘Sayings of the High One’) survives in a single medieval manuscript, the Codex Regius (GKS 2365 4to, c. 1270); everything printed here goes back to that one source. The Gestaþáttr — ‘the guest's section’ — is the first and most famous part: loosely linked proverbs of hospitality, caution, drink, friendship, and conduct, voiced as if by Odin. The verse is ljóðaháttr, the chant-meter of Norse wisdom poetry. The numbers in the margin are stanza numbers, the usual way of citing Eddic verse.",
  "glossaryFile": "havamal-glossary.json",
  "sentences": [
   {
    "p": true,
    "v": true,
    "ln": 1,
-   "t": "Gáttir allar,\náðr gangi fram,\num skoðaz skyli,\num skygnaz skyli;\nþvíat óvíst er at vita,\nhvar óvinir sitia á fleti fyrir.",
-   "l": "All the doorways,\nbefore one walks forward,\nshould be scanned,\nshould be spied out;\nfor it is uncertain to know\nwhere enemies sit on the hall-floor ahead.",
+   "t": "Gáttir allar,\náðr gangi fram,\num skoðaz skyli,\num skygnaz skyli,\nþvíat óvist er at vita,\nhvar óvinir sitia\ná fleti fyr.",
+   "l": "All the doorways,\nbefore one walks forward,\nshould be scanned,\nshould be spied out,\nfor it is uncertain to know\nwhere enemies sit\non the hall-floor ahead.",
    "i": "Before you step through any doorway, look it all over, scout it well — for you can never know for certain where enemies may be sitting in the hall ahead of you.",
-   "n": "The poem opens in ljóðaháttr, the ‘chant meter’ of Old Norse wisdom verse: paired short lines whose stressed syllables alliterate (Gáttir–gangi; skoðaz–skygnaz). skyli ‘should’ is the gnomic subjunctive of skulu — it gives proverbs their timeless ‘one should…’. skoðaz / skygnaz end in the -z middle voice (worn down from -sk ‘oneself’), roughly ‘be scanned / peer about’. um before a verb is an old, now-empty particle — ignore it in the sense. flet (dat. fleti) is the raised plank-floor along a hall's walls where people sat. Neckel prints this text in an older normalized spelling (þvíat one word, sitia for sitja, -z endings); we follow his 1914 edition exactly."
+   "n": "The poem opens in ljóðaháttr, the ‘chant meter’ of Old Norse wisdom verse: paired short lines whose stressed syllables alliterate (Gáttir–gangi; skoðaz–skygnaz). skyli ‘should’ is the gnomic subjunctive of skulu; it gives proverbs their timeless ‘one should…’. skoðaz and skygnaz end in the -z middle voice (worn down from -sk ‘oneself’), roughly ‘be scanned / be peered about’. um before a verb is an old, now-empty particle; ignore it in the sense. flet (dat. fleti) is the raised plank-floor along a hall's walls where people sat. The spelling is that of the medieval manuscript lightly tidied, so þvíat is one word, sitia stands where later books write sitja, and the same word may be spelled in more than one way."
   },
   {
    "p": true,
    "v": true,
    "ln": 2,
-   "t": "Gefendr heilir!\nGestr er inn kominn:\nhvar skal sitia siá?\nmiǫk er bráðr,\nsá er at brǫndom skal\nsíns um freista frama.",
-   "l": "Givers, hail!\nA guest is come in:\nwhere shall this one sit?\nVery hasty is he,\nwho at the fire-logs must\nmake trial of his own worth.",
+   "t": "Gefendr heilir!\ngestr er inn kominn;\nhvar skal sitia siá?\nmiǫk er bráðr,\nsá er á brǫndom skal\nsíns um freista frama.",
+   "l": "Givers, hail!\nA guest is come in:\nwhere shall this one sit?\nVery hasty is he,\nwho on the fire-logs must\nmake trial of his own worth.",
    "i": "Good health to the givers! A guest has stepped inside — where is he to sit? The man who must prove his worth at the hearth-fire stands there in an anxious hurry.",
-   "n": "A greeting to the hosts: Gefendr ‘the givers’ (of hospitality), heilir ‘hale, whole’ — the ancestor of English hail and wassail. inn is the adverb ‘in’ (gestr er inn kominn, ‘a guest has come in’); siá is the demonstrative ‘this one’ (nom.), not to be confused with sá ‘that one, he’. The letter ǫ in miǫk and brǫndom is Neckel's spelling of an open o-vowel, an a rounded by a following u (later Icelandic ö); use the ‘þ→th’ button to fold it to a plain o. The second half is debated: at brǫndom is literally ‘at the fire-logs’ (the hearth), and síns um freista frama ‘to make trial of his own worth’ — the translation keeps the literal image, and the doubt remains."
+   "n": "A greeting to the hosts: Gefendr ‘the givers’ (of hospitality), heilir ‘hale, whole’, the relative of English hail and wassail. inn is the adverb ‘in’ (gestr er inn kominn, ‘a guest has come in’); siá is the demonstrative ‘this one’ (nom.), not to be confused with sá ‘that one, he’. The letter ǫ in miǫk and brǫndom is an open o-vowel, an a rounded by a following u (later Icelandic ö); use the ‘þ→th’ button to fold it to a plain o. The second half is debated: á brǫndom is literally ‘on the brands’, which has been taken as the hearth-fire, as the firewood stacked beside it, and as the door-posts; síns um freista frama is ‘to make trial of his own worth’. The translation takes the hearth, and the doubt remains."
   },
   {
    "p": true,
    "v": true,
    "ln": 3,
-   "t": "Elz er þǫrf,\nþeims inn er kominn\nok á kné kalinn;\nmatar ok váða\ner manni þǫrf,\nþeim er hefir um fiall farit.",
+   "t": "Eldz er þǫrf,\nþeims inn er kominn\nok á kné kalinn;\nmatar ok váða\ner manne þǫrf,\nþeim er hefir um fiall farið.",
    "l": "Of fire there is need,\nfor him who is come in\nand is chilled to the knee;\nof food and clothing\nhas a man need,\nhe who has fared over the fell.",
    "i": "Fire is what a man needs when he comes in numb with cold to the knee; food and dry clothes he needs, after crossing the mountains.",
-   "n": "Elz = eld(s), genitive of eldr ‘fire’, governed by þǫrf ‘need’ (er þǫrf + genitive = ‘there is need of’). þeims = þeim es, ‘for him who’. um fiall farit: to have travelled across the highland — cold, wet, and hungry on arrival."
+   "n": "Eldz = eld(s), genitive of eldr ‘fire’, governed by þǫrf ‘need’ (er þǫrf + genitive = ‘there is need of’). þeims = þeim es, ‘for him who’. um fiall farið: to have travelled across the highland — cold, wet, and hungry on arrival."
   },
   {
    "p": true,
    "v": true,
    "ln": 4,
-   "t": "Vatz er þǫrf,\nþeim er til verðar kømr,\nþerro ok þióðlaðar,\ngóðs um œðis,\nef sér geta mætti,\norz ok endrþǫgo.",
+   "t": "Vatz er þǫrf,\nþeim er til verðar kømr,\nþerro ok þióðlaðar,\ngóðs um œðis,\nef sér geta mætti,\norðz ok endrþǫgo.",
    "l": "Of water there is need,\nfor him who comes to a meal,\nof a towel and a warm welcome,\nof a kindly disposition,\nif he could get it for himself,\nof speech and of silence in return.",
    "i": "A guest coming to a meal needs water, a towel, and a friendly welcome — a kind manner, if he can find it, a fair hearing and, in his turn, a courteous silence.",
    "n": "A quietly interpretive stanza. þióðlaðar (gen. of þióðlǫð) = a hearty invitation/welcome. góðs um œðis: ‘of good disposition’ (œði ‘temper, manner’). orz ok endrþǫgo: ‘of speech and of silence-in-return’ — the guest should be both heard and, when it is his turn to listen, silent."
@@ -55,7 +55,7 @@
    "p": true,
    "v": true,
    "ln": 5,
-   "t": "Vitz er þǫrf,\nþeim er víða ratar;\ndælt er heima hvat;\nat augabragði verðr,\nsá er ekki kann\nok með snotrom sitr.",
+   "t": "Vitz er þǫrf,\nþeim er víða ratar,\ndælt er heima hvat.\nat augabragði verðr,\nsá er ekki kann\nok með snotrom sitr.",
    "l": "Of wit there is need,\nfor him who travels widely;\neverything is easy at home;\nhe becomes a laughing-stock,\nthe man who knows nothing\nand sits among the wise.",
    "i": "A man who travels far needs his wits about him; at home anything passes, but the man who knows nothing and sits among the clever becomes a laughing-stock.",
    "n": "dælt (from dæll) ‘easy, undemanding’: heima hvat ‘anything at home’ — among your own, ignorance is not exposed. at augabragði verðr = ‘becomes (an object) of a wink/mockery’, i.e. a laughing-stock. með snotrom ‘among the wise’ (dat. pl. of snotr)."
@@ -64,7 +64,7 @@
    "p": true,
    "v": true,
    "ln": 6,
-   "t": "At hyggiandi sinni\nskylit maðr hrœsinn vera,\nheldr gætinn at geði;\nþá er horskr ok þǫgull\nkømr heimisgarða til,\nsialdan verðr víti vǫrom;\nþvíat óbrigðra vin\nfær maðr aldregi\nen manvit mikit.",
+   "t": "At hyggiandi sínni\nskylit maðr hrœsinn vera,\nheldr gætinn at geði.\nþá er horskr ok þǫgull\nkømr heimisgarða til,\nsialdan verðr víti vǫrom;\nþvíat óbrigðra vin\nfær maðr aldregi\nenn manvit mikit.",
    "l": "Of his understanding\na man should not be boastful,\nbut rather wary in mind;\nwhen a wise and silent man\ncomes to a homestead,\nharm seldom befalls the wary;\nfor a more faithful friend\na man never gets\nthan much good sense.",
    "i": "A man should not flaunt his cleverness, but keep it guarded; when a shrewd, quiet man comes to a house, misfortune rarely touches the careful — for no friend is more dependable than a good store of common sense.",
    "n": "An expanded stanza (nine lines). skylit = skyli-at, ‘should not’. hrœsinn ‘boastful’; gætinn at geði ‘guarded in mind’. vǫrom (dat. pl. of varr ‘wary’). The closing couplet is proverbial: manvit ‘mother-wit, common sense’ is the truest friend."
@@ -73,7 +73,7 @@
    "p": true,
    "v": true,
    "ln": 7,
-   "t": "Inn vari gestr,\ner til verðar kømr,\nþunno hlióði þegir,\neyrom hlýðir,\nen augom skoðar;\nsvá nýsiz fróðra hverr fyrir.",
+   "t": "Enn vari gestr,\ner til verðar kømr,\nþunno hlióði þegir,\neyrom hlýðir,\nenn augom skoðar:\nsvá nýsiz fróðra hverr fyr.",
    "l": "The wary guest,\nwho comes to a meal,\nkeeps silent with taut hearing,\nlistens with his ears,\nand looks about with his eyes;\nso every wise man scouts ahead.",
    "i": "A cautious guest at a meal keeps quiet, listening keenly and watching closely — that is how every prudent man feels his way.",
    "n": "þunno hlióði þegir: ‘is silent with thin/taut hearing’ — alert, straining to catch everything. nýsiz … fyrir ‘scouts ahead, feels the ground’ (middle voice of nýsa). Echoes the caution of stanza 1."
@@ -82,7 +82,7 @@
    "p": true,
    "v": true,
    "ln": 8,
-   "t": "Hinn er sæll,\ner sér um getr\nlof ok líknstafi;\nódælla er við þat,\ner maðr eiga skal\nannars brióstom í.",
+   "t": "Hinn er sæll,\ner sér um getr\nlof ok líknstafi;\nódælla er við þat,\ner maðr eiga skal\nannars brióstum í.",
    "l": "He is fortunate,\nwho gets for himself\npraise and words of favour;\nfar harder it is\nwith what a man must own\ninside another's breast.",
    "i": "Fortunate is the man who wins praise and goodwill by his own doing; it is a chancier thing to depend on what lives inside someone else's heart.",
    "n": "líknstafi (acc. pl. of líknstafr) ‘words/tokens of favour, kindly regard’. ódælla ‘less easy, harder’ (comparative of ódæll). The point: esteem you earn yourself is secure; what you must keep in another's breast (their goodwill) is not in your control."
@@ -91,7 +91,7 @@
    "p": true,
    "v": true,
    "ln": 9,
-   "t": "Sá er sæll,\ner siálfr um á\nlof ok vit, meðan lifir;\nþvíat ill ráð\nhefir maðr opt þegit\nannars brióstom ór.",
+   "t": "Sá er sæll,\ner siálfr um á\nlof ok vit, meðan lifir,\nþvíat ill ráð\nhefir maðr opt þegit\nannars brióstom ór.",
    "l": "He is fortunate,\nwho for himself has\npraise and wit, while he lives;\nfor ill counsel\na man has often received\nout of another's breast.",
    "i": "Happy the man who owns praise and good sense of his own while he lives — for many a man has taken bad advice out of someone else's heart.",
    "n": "A companion to stanza 8: better to carry your own judgement (vit) than to draw counsel from another's breast, which is often ill (ill ráð)."
@@ -100,7 +100,7 @@
    "p": true,
    "v": true,
    "ln": 10,
-   "t": "Byrði betri\nberrat maðr brauto at,\nen sé manvit mikit;\nauði betra\nþikkir þat í ókunnom stað,\nslíkt er válaðs vera.",
+   "t": "Byrði betri\nberrat maðr brauto at,\nenn sé manvit mikit.\nauði betra\nþikkir þat í ókunnom stað:\nslíkt er válaðs vera.",
    "l": "A better burden\na man bears not on the road\nthan much good sense;\nbetter than riches\nit seems in an unknown place,\nsuch is the refuge of the destitute.",
    "i": "No better load can a man carry on his travels than plenty of common sense; in a strange place it is worth more than wealth — it is the poor man's refuge.",
    "n": "berrat = berr-at ‘bears not’. brauto at (dat. of braut ‘road’) ‘on the way’. auði betra ‘better than wealth’ (dat. of auðr). válaðs vera: ‘the being/refuge of the destitute’ (válaðr ‘poor, wretched’) — sense is the one wealth the poor can rely on."
@@ -109,25 +109,25 @@
    "p": true,
    "v": true,
    "ln": 11,
-   "t": "Byrði betri\nberrat maðr brauto at,\nen sé manvit mikit;\nvegnest verra\nvegra hann velli at,\nen sé ofdrykkia ǫls.",
+   "t": "Byrði betri\nberrat maðr brauto at,\nenn sé manvit mikit;\nvegnest verra\nvegra hann velli at,\nenn sé ofdrykkia ǫls.",
    "l": "A better burden\na man bears not on the road\nthan much good sense;\na worse provision\nhe carries not over the field\nthan too much ale-drinking.",
    "i": "No better load can a man carry on his travels than plenty of common sense; and no worse road-provision than drinking too much ale.",
-   "n": "The first half repeats stanza 10 word for word — a deliberate repeated opening that turns to a new point. vegnest ‘journey-provisions’ (way-food). ofdrykkia ǫls ‘over-drinking of ale’ (ǫls, gen. of ǫl) — the theme of the next stanzas."
+   "n": "The first half repeats stanza 10 word for word, a deliberate repeated opening that turns to a new point. vegnest ‘journey-provisions’ (way-food), a word found only here. The 1903 edition prints vera here by a slip; its own commentary quotes the line with verra ‘worse’, as the sense requires, and so do we. ofdrykkia ǫls ‘over-drinking of ale’ (ǫls, gen. of ǫl) is the theme of the next stanzas."
   },
   {
    "p": true,
    "v": true,
    "ln": 12,
-   "t": "Era svá gott,\nsem gott kveða,\nǫl alda sonom;\nþvíat færa veit,\ner fleira drekkr,\nsíns til geðs gumi.",
+   "t": "era svá gótt,\nsem gótt kveða\nǫl alda sona;\nþvíat færa veit,\ner fleira drekkr,\nsíns til geðs gumi.",
    "l": "It is not so good,\nas it is said to be good,\nale for the sons of men;\nfor the less a man knows,\nthe more he drinks,\nof his own mind.",
    "i": "Ale is not the good thing for men that it is made out to be; for the more a man drinks, the less he keeps of his own wits.",
-   "n": "Era = er-a ‘is not’. alda sonom ‘for the sons of men’ (poetic ‘for men’). The last three lines are compressed: ‘the less (a man) knows of his own mind (geð), the more he drinks’ — drink and self-command run opposite. færa … fleira: comparatives ‘the less … the more’."
+   "n": "era = er-a ‘is not’. alda sona is a genitive plural, ‘of the sons of men’, where one expects the dative alda sonom ‘for the sons of men’; the sense is the same, and the odd form is probably a slip carried over from alda. The last three lines are compressed: ‘the less (a man) knows of his own mind (geð), the more he drinks’; drink and self-command run opposite. færa … fleira: comparatives ‘the less … the more’."
   },
   {
    "p": true,
    "v": true,
    "ln": 13,
-   "t": "Óminnis hegri heitir,\nsá er yfir ǫlðrom þrumir:\nhann stelr geði guma;\nþess fugls fiǫðrom\nek fiǫtraðr vark\ní garði Gunnlaðar.",
+   "t": "Óminnis hegri heitir,\nsá er yfir ǫlðrom þrumir:\nhann stelr geði guma.\nþess fugls fiǫðrom\nek fiǫtraðr vark\ní garði Gunnlaðar.",
    "l": "The heron of forgetfulness it is called,\nthe one that broods over ale-feasts:\nit steals a man's mind;\nwith that bird's feathers\nI was fettered\nin Gunnlǫð's court.",
    "i": "There is a bird men call the heron of oblivion, that hovers over the drinking; it steals a man's wits away. By its feathers I too was shackled, in Gunnlǫð's dwelling.",
    "n": "Óminnis hegri ‘heron of forgetfulness’ — a striking kenning for drunkenness, imagined as a bird brooding over the ǫlðr (ale-feast). The speaker is now Odin: Gunnlǫð is the giantess who guarded the mead of poetry, which Odin won (the story is told in stanzas 104–110, in the next part). ek … vark ‘I was’ (vark = var ‘was’ + -k, the pronoun ek suffixed). fiǫtraðr ‘fettered’."
@@ -136,25 +136,25 @@
    "p": true,
    "v": true,
    "ln": 14,
-   "t": "Ǫlr ek varð,\nvarð ofrǫlvi\nat ins fróða Fialars;\nþví er ǫlðr batst,\nat aptr of heimtir\nhverr sitt geð gumi.",
+   "t": "Ǫlr ek varð,\nvarð ofrǫlvi\nat ins fróða Fialars.\nþví er ǫlðr baztr,\nat aptr uf heimtir\nhverr sítt geð gumi.",
    "l": "Drunk I became,\nI became dead-drunk\nat wise Fialarr's;\nthat is the best of ale-feasts,\nwhen each man gets back\nhis own mind afterward.",
    "i": "Drunk I grew, blind drunk, at wise Fialarr's; but the best of any ale-feast is the one a man comes away from with his wits still his own.",
-   "n": "Odin's confession continues. ofrǫlvi ‘over-ale-ish, dead drunk’ (of- intensive + ǫlvi from ǫlr ‘drunk’). Fialarr: a name linked to the mead-of-poetry story. ǫlðr batst ‘the best (of) ale-feast’ (batst = superlative of vel/góðr). aptr of heimtir … sitt geð: ‘gets back his own mind’ — the moral turn after the boast."
+   "n": "Odin's confession continues. ofrǫlvi ‘over-ale-ish, dead drunk’ (of- intensive + ǫlvi from ǫlr ‘drunk’). Fialarr: a name linked to the mead-of-poetry story. ǫlðr bazt ‘the best (of) ale-feast’ (bazt = superlative of vel/góðr). aptr of heimtir … sítt geð: ‘gets back his own mind’ — the moral turn after the boast. baztr is a masculine ending where the neuter bazt 'best' would be regular."
   },
   {
    "p": true,
    "v": true,
    "ln": 15,
-   "t": "Þagalt ok hugalt\nskyli þióðans barn\nok vígdiarft vera;\nglaðr ok reifr\nskyli gumna hverr,\nunz sinn bíðr bana.",
+   "t": "Þagalt ok hugalt\nskyli þióðans barn\nok vígdiarft vera:\nglaðr ok reifr\nskyli gumna hverr,\nunnz sínn bíðr bana.",
    "l": "Reserved and thoughtful\nshould a prince's child be\nand bold in war;\nglad and cheerful\nshould every man be,\nuntil he meets his death.",
    "i": "A king's son should be discreet, thoughtful, and brave in battle; and every man should be glad and cheerful until the day he meets his death.",
-   "n": "Þagalt: ‘reserved, sparing of speech’ (a rare word; the sense ‘silent/discreet’). vígdiarft ‘war-bold’. þióðans barn ‘a prince's child’ (þióðann ‘king, lord’). unz sinn bíðr bana ‘until he meets his death’ (bíða with the accusative, ‘undergo’) — face life cheerfully to the end."
+   "n": "Þagalt: ‘reserved, sparing of speech’ (a rare word; the sense ‘silent/discreet’). vígdiarft ‘war-bold’. þióðans barn ‘a prince's child’ (þióðann ‘king, lord’). unnz sínn bíðr bana ‘until he meets his death’ (bíða with the accusative, ‘undergo’) — face life cheerfully to the end."
   },
   {
    "p": true,
    "v": true,
    "ln": 16,
-   "t": "Ósniallr maðr\nhyggz muno ey lifa,\nef hann við víg varaz;\nen elli gefr\nhánom engi frið,\nþótt hánom geirar gefi.",
+   "t": "Ósniallr maðr\nhyggz muno ey lifa,\nef hann við víg varaz.\nenn elli gefr\nhánom engi frið,\nþótt hánom geirar gefi.",
    "l": "The cowardly man\nthinks he will live forever,\nif he keeps away from war;\nbut old age gives him\nno peace,\nthough spears may spare him.",
    "i": "The coward imagines he will live forever if only he shuns battle — but old age grants him no truce, even where spears let him be.",
    "n": "Ósniallr ‘un-valiant, cowardly’. hyggz … muno ey lifa ‘thinks he will live forever’ (ey ‘ever’). The point cuts against caution taken too far: you cannot dodge death by dodging danger, for elli ‘old age’ comes regardless."
@@ -163,7 +163,7 @@
    "p": true,
    "v": true,
    "ln": 17,
-   "t": "Kópir afglapi,\ner til kynnis kømr,\nþylsk hann um eða þrumir;\nallt er senn,\nef hann sylg um getr:\nuppi er þá geð guma.",
+   "t": "Kópir afglapi,\ner til kynnis kømr:\nþylsk hann um eða þrumir.\nalt er senn,\nef hann sylg um getr:\nuppi er þá geð guma.",
    "l": "The fool gapes,\nwhen he comes visiting,\nhe mumbles to himself or broods;\nit is all at once,\nif he gets a drink:\nthen the man's mind is laid bare.",
    "i": "The fool gawps when he comes as a guest, muttering under his breath or sitting mute; but the moment he gets a drink, out it all comes — his whole mind is on show.",
    "n": "Kópir ‘gapes, stares stupidly’; afglapi ‘fool, dolt’. þylsk … um ‘mumbles to himself’ (middle of þylja); þrumir ‘sits torpid, broods’. uppi er … geð ‘the mind is up/out, exposed’ — drink undoes the fool who cannot hold his tongue."
@@ -172,16 +172,16 @@
    "p": true,
    "v": true,
    "ln": 18,
-   "t": "Sá einn veit,\ner víða ratar\nok hefir fiǫlð um farit,\nhverio geði\nstýrir gumna hverr,\nsá er vitandi er vits.",
+   "t": "Sá einn veit,\ner víða ratar\nok hefir fiǫlð um farið,\nhverio geði\nstýrir gumna hverr,\nsá er vitandi er vitz.",
    "l": "He alone knows,\nwho travels widely\nand has fared far and wide,\nwhat disposition\nevery man governs —\nhe who has understanding of his wits.",
    "i": "Only the man who has travelled widely and seen much truly knows what kind of mind each man has — the man, that is, who has his wits about him.",
-   "n": "A counterweight to stanza 5: wide travel, joined to sense, teaches how to read people. hverio geði … stýrir ‘what disposition each man steers’, i.e. what kind of mind he has (stýra takes the dative). sá er vitandi er vits ‘he who is knowing of wit’ — travel only teaches the already-shrewd."
+   "n": "A counterweight to stanza 5: wide travel, joined to sense, teaches how to read people. hverio geði … stýrir ‘what disposition each man steers’, i.e. what kind of mind he has (stýra takes the dative). sá er vitandi er vitz ‘he who is knowing of wit’ — travel only teaches the already-shrewd."
   },
   {
    "p": true,
    "v": true,
    "ln": 19,
-   "t": "Haldit maðr á keri,\ndrekki þó at hófi miǫð,\nmæli þarft eða þegi;\nókynnis þess\nvár þik engi maðr,\nat þu gangir snemma at sofa.",
+   "t": "Haldit maðr á keri,\ndrekki þó at hófi miǫð,\nmæli þarft eða þegi.\nókynnis þess\nvár þik engi maðr,\nat þú gangir snemma at sofa.",
    "l": "Let a man not cling to the cup,\nyet let him drink mead in measure,\nlet him speak what is needful or be silent;\nof discourtesy in this\nno man will blame you,\nthat you go early to sleep.",
    "i": "Don't hog the cup — but drink your share of the mead; say what needs saying or hold your peace. No one will fault you for bad manners if you go to bed early.",
    "n": "Haldit = haldi-at ‘let (him) not hold on’. at hófi ‘in moderation’ (hóf ‘measure’). mæli þarft eða þegi ‘let him speak what is useful or be silent’. vár … engi maðr ‘no man will reproach/accuse’ (vá ‘to blame’); ókynnis (gen.) ‘for discourtesy’. Leaving early sober is no rudeness."
@@ -190,8 +190,8 @@
    "p": true,
    "v": true,
    "ln": 20,
-   "t": "Gráðugr halr,\nnema geðs viti,\netr sér aldrtrega;\nopt fær hlœgis,\ner með horskom kømr,\nmanni heimskom magi.",
-   "l": "The greedy man,\nunless he minds his sense,\neats himself into lifelong grief;\noften his belly\nbrings ridicule,\nwhen he comes among the shrewd,\nupon the foolish man.",
+   "t": "Gráðugr halr,\nnema geðs viti,\netr sér aldrtrega.\nopt fær hlœgis,\ner með horskom kømr,\nmanni heimskom magi.",
+   "l": "The greedy man,\nunless he minds his sense,\neats himself into lifelong grief;\noften his belly brings ridicule,\nwhen he comes among the shrewd,\nupon the foolish man.",
    "i": "The greedy man, if he doesn't watch himself, eats his way into lasting misery; among sensible folk, a fool's belly often makes him a laughing-stock.",
    "n": "Gráðugr ‘greedy’; halr ‘man’. aldrtrega ‘lifelong grief’ (aldr ‘life’ + tregi ‘grief’). fær hlœgis ‘gets (cause for) laughter’, i.e. earns ridicule; magi ‘belly, stomach’ is the subject that shames the heimskr (foolish) man among the horskir (wise). Gluttony, like drink, exposes lack of self-command."
   },
@@ -199,7 +199,7 @@
    "p": true,
    "v": true,
    "ln": 21,
-   "t": "Hiarðir þat vito,\nnær þær heim skolo,\nok ganga þá af grasi;\nen ósviðr maðr\nkann ævagi\nsíns um mál maga.",
+   "t": "Hiarðir þat vito,\nnær þær heim skolo,\nok ganga þá af grasi.\nenn ósviðr maðr\nkann ævagi\nsíns um máls maga.",
    "l": "Herds know that,\nwhen they must go home,\nand then leave the grass;\nbut the foolish man\nnever knows\nthe measure of his own belly.",
    "i": "Cattle know when it is time to go home and quit the pasture; but a foolish man never knows the measure of his own stomach.",
    "n": "A jab at the glutton of st. 20: even beasts have the sense he lacks. mál maga 'the measure of the belly' (mál 'measure' + magi). ævagi 'never ever' (æva + emphatic -gi). ósviðr 'unwise'."
@@ -208,16 +208,16 @@
    "p": true,
    "v": true,
    "ln": 22,
-   "t": "Vesall maðr\nok illa skapi\nhlær at hvívetna;\nhitki hann veit,\ner hann vita þyrpti,\nat hann era vamma vanr.",
-   "l": "A wretched man\nand of ill temper\nlaughs at everything;\nthis he does not know,\nwhich he ought to know,\nthat he is not free of faults.",
+   "t": "Vesall maðr\nok illa skapi\nhlær at hvívetna.\nhitki hann veit,\ner hann vita þyrpti,\nat hann er vamma vanr.",
+   "l": "A wretched man\nand of ill temper\nlaughs at everything;\nthis he does not know,\nwhich he ought to know,\nthat he is [not] free of faults.",
    "i": "A miserable, ill-natured man laughs at everything; the one thing he fails to grasp — though he ought to — is that he is not without faults himself.",
-   "n": "illa skapi 'ill-disposed, of bad temper' (dat.). hlær at hvívetna 'laughs at everything' (hvívetna, dat. of hvatvetna). hitki … er 'not that … which' (hit-gi 'that-not'). vamma vanr 'lacking in faults'; era vanr 'is not lacking' = is not free of them."
+   "n": "illa skapi 'ill-disposed, of bad temper'. hlær at hvívetna 'laughs at everything' (hvívetna, dat. of hvatvetna). hitki … er 'not that … which' (hit-gi 'that-not'). vamma vanr is 'lacking in faults'. As the line stands it says 'that he is free of faults'; the sense needs a 'not', which the manuscript has lost, and the translation supplies it: he does not see that he is not free of them."
   },
   {
    "p": true,
    "v": true,
    "ln": 23,
-   "t": "Ósviðr maðr\nvakir um allar nætr\nok hyggr at hvívetna;\nþá er móðr,\ner at morni kømr:\nallt er víl, sem var.",
+   "t": "Ósviðr maðr\nvakir um allar nætr\nok hyggr at hvívetna.\nþá er móðr,\ner at morni kømr,\nalt er víl, sem var.",
    "l": "The unwise man\nlies awake all nights\nand broods over everything;\nthen he is weary,\nwhen morning comes:\nall is woe, as it was.",
    "i": "The foolish man lies awake night after night, fretting over everything; and when morning comes he is worn out — and every trouble is exactly where it was.",
    "n": "vakir 'is awake'; hyggr at 'broods over'. móðr 'weary, spent'. víl 'misery, woe'. The point: worry costs sleep and changes nothing."
@@ -226,7 +226,7 @@
    "p": true,
    "v": true,
    "ln": 24,
-   "t": "Ósnotr maðr\nhyggr sér alla vera\nviðhlæiendr vini;\nhitki hann fiðr,\nþótt þeir um hann fár lesi,\nef hann með snotrom sitr.",
+   "t": "Ósnotr maðr\nhyggr sér alla vera\nviðhlæiendr vini.\nhitki hann fiðr,\nþót þeir um hann fár lesi,\nef hann með snotrom sitr.",
    "l": "The foolish man\nthinks all are, for him,\nlaughing companions, friends;\nhe does not notice,\nthough they pick out faults about him,\nwhen he sits among the wise.",
    "i": "The foolish man imagines that everyone who laughs along with him is a friend; he never notices, even when they run him down, when he is sitting among clever folk.",
    "n": "viðhlæiendr 'those who laugh with one', i.e. flatterers (pres. part.). fiðr 'notices' (finna). fár lesi 'pick out malice' (fár 'harm, spite'; lesa 'to glean'). The fool cannot tell flattery from friendship."
@@ -235,7 +235,7 @@
    "p": true,
    "v": true,
    "ln": 25,
-   "t": "Ósnotr maðr\nhyggr sér alla vera\nviðhlæiendr vini;\nþá þat finnr,\ner at þingi kømr,\nat hann á formælendr fá.",
+   "t": "Ósnotr maðr\nhyggr sér alla vera\nviðhlæiendr vini.\nþá þat finnr,\ner at þingi kømr,\nat hann á formælendr fá.",
    "l": "The foolish man\nthinks all are, for him,\nlaughing companions, friends;\nthen he finds this,\nwhen he comes to the Thing,\nthat he has few to speak for him.",
    "i": "The foolish man thinks everyone who laughs with him is his friend — then finds, when he comes to the assembly, that he has few to plead his cause.",
    "n": "A twin of st. 24, pivoting to the test. þingi (dat. of þing) 'assembly, court'. formælendr 'advocates, spokesmen'. á … fá 'has few'. When it matters, flatterers are gone."
@@ -244,7 +244,7 @@
    "p": true,
    "v": true,
    "ln": 26,
-   "t": "Ósnotr maðr\nþikkiz allt vita,\nef hann á sér í vá vero;\nhitki hann veit,\nhvat hann skal við kveða,\nef hans freista firar.",
+   "t": "Ósnotr maðr\nþikkiz alt vita,\nef hann á sér í vá vero.\nhitki hann veit,\nhvat hann skal við kveða,\nef hans freista firar.",
    "l": "The foolish man\nthinks he knows everything,\nif he has a nook to himself;\nthis he does not know,\nwhat he shall reply,\nif men put him to the test.",
    "i": "The foolish man fancies he knows it all, safe in his own corner; but he has no idea what to say when people put him to the test.",
    "n": "þikkiz 'imagines' (middle). á sér í vá vero 'has a nook to stay in' (vá 'corner, recess'; vero 'a being, staying') — the reading of this line is uncertain. við kveða 'answer, reply'. freista firar 'men test him' (firar 'men')."
@@ -253,16 +253,16 @@
    "p": true,
    "v": true,
    "ln": 27,
-   "t": "Ósnotr maðr,\ner með aldir kømr,\nþat er batst, at hann þegi;\nengi þat veit,\nat hann ekki kann,\nnema hann mæli til mart.",
-   "l": "The foolish man,\nwhen he comes among people,\nit is best that he be silent;\nno one knows this,\nthat he knows nothing,\nunless he talks too much.",
-   "i": "When a foolish man comes among others, the best thing he can do is keep quiet; no one will know he knows nothing — unless he talks too much.",
-   "n": "A famous proverb. með aldir 'among men' (aldir 'people'). batst 'best'. mæli til mart 'speaks too much' (til mart 'too much'). Silence hides ignorance; chatter exposes it."
+   "t": "Ósnotr maðr,\ner með aldir kømr,\nþat er bazt, at hann þegi.\nengi þat veit,\nat hann ekki kann,\nnema hann mæli til mart.\nveita maðr,\nhinn er vætki veit,\nþótt hann mæli til mart.",
+   "l": "The foolish man,\nwhen he comes among people,\nit is best that he be silent.\nNo one knows this,\nthat he knows nothing,\nunless he talks too much.\nA man does not know it,\nhe who knows nothing,\neven though he talk too much.",
+   "i": "When a foolish man comes among others, the best thing he can do is keep quiet. No one will know he knows nothing, unless he talks too much. But the man who knows nothing does not know that either, that he is talking too much.",
+   "n": "A famous proverb. með aldir 'among men' (aldir 'people'). bazt 'best'. mæli til mart 'speaks too much' (til mart 'too much'). Silence hides ignorance; chatter exposes it. The last three lines are often left out as an addition, but the manuscript has them: veita is veit 'knows' with the negative -a, and vætki is 'nothing'. The fool is the one person who cannot tell how much he has given away."
   },
   {
    "p": true,
    "v": true,
    "ln": 28,
-   "t": "Fróðr sá þykkiz,\ner fregna kann\nok segia it sama;\neyvito leyna\nmego ýta sønir,\nþví er gengr um guma.",
+   "t": "Fróðr sá þykkiz,\ner fregna kann\nok segia it sama.\neyvito leyna\nmego ýta sønir,\nþví er gengr um guma.",
    "l": "He is thought wise,\nwho can ask questions\nand likewise tell;\nnothing can they hide,\nthe sons of men,\nof what goes round among people.",
    "i": "The man who can both ask and answer is reckoned wise; men can keep nothing hidden of what is said about people.",
    "n": "fregna 'to inquire'; segia it sama 'tell likewise'. eyvito 'nothing at all' (dat. of eyvit, governed by leyna 'hide'). ýta sønir 'the sons of men' (ýtar 'men'; sønir = synir). því er gengr um guma 'of what goes about among men' — gossip travels."
@@ -271,16 +271,16 @@
    "p": true,
    "v": true,
    "ln": 29,
-   "t": "Œrna mælir,\nsá er æva þegir,\nstaðlauso stafi;\nhraðmælt tunga,\nnema haldendr eigi,\nopt sér ógott um gelr.",
+   "t": "Œrna mælir,\nsá er æva þegir,\nstaðlauso stafi.\nhraðmælt tunga,\nnema haldendr eigi,\nopt sér ógótt um gelr.",
    "l": "He speaks in plenty,\nhe who is never silent,\ngroundless words;\na fast-talking tongue,\nunless it has restrainers,\noften sings itself no good.",
    "i": "The man who is never silent talks far too much, and to no purpose; a hasty tongue, unless something holds it back, often sings its owner into trouble.",
-   "n": "Œrna 'abundantly, more than enough' (adv.). æva þegir 'never is silent'. staðlauso stafi 'groundless staves/words' (staðlauss 'without foundation'; stafir 'words'). haldendr 'restrainers'. sér ógott um gelr 'crows no good for itself' (gala 'to chant, crow')."
+   "n": "Œrna 'abundantly, more than enough' (adv.). æva þegir 'never is silent'. staðlauso stafi 'groundless staves/words' (staðlauss 'without foundation'; stafir 'words'). haldendr 'restrainers'. sér ógótt um gelr 'crows no good for itself' (gala 'to chant, crow')."
   },
   {
    "p": true,
    "v": true,
    "ln": 30,
-   "t": "At augabragði\nskala maðr annan hafa,\nþótt til kynnis komi;\nmargr þá fróðr þikkiz,\nef hann freginn erat\nok nái hann þurrfiallr þruma.",
+   "t": "At augabragði\nskala maðr annan hafa,\nþótt til kynnis komi.\nmargr þá fróðr þikkiz,\nef hann freginn erat,\nok nái hann þurrfiallr þruma.",
    "l": "To a mockery\na man should not hold another,\nthough he come visiting;\nmany a one then seems wise,\nif he is not questioned\nand gets to sit dry-skinned in quiet.",
    "i": "No man should make a mockery of another guest who comes to visit; many a man passes for wise so long as no one questions him and he can sit undisturbed and dry.",
    "n": "At augabragði … hafa 'hold up to ridicule' (cf. st. 5). skala 'should not' (skal + -a). freginn erat 'is not questioned' (erat = er + -at). þurrfiallr 'dry-skinned' — snug, unexposed. þruma 'sit still, keep quiet'."
@@ -289,7 +289,7 @@
    "p": true,
    "v": true,
    "ln": 31,
-   "t": "Fróðr þikkiz,\nsá er flótta tekr,\ngestr at gest hæðinn;\nveita gǫrla,\nsá er um verði glissir,\nþótt hann með grǫmom glami.",
+   "t": "Fróðr þikkiz,\nsá er flótta tekr\ngestr at gest hæðinn.\nveita gørla,\nsá er um verði glissir,\nþótt hann með grǫmom glami.",
    "l": "He thinks himself wise,\nhe who takes to flight,\na guest mocking a guest;\nhe does not know clearly,\nhe who sneers over the meal,\nthat he chatters among the hostile.",
    "i": "The guest who jeers at another guest and then slips away thinks himself clever; but the man who sneers over dinner little knows he is baiting men who mean him ill.",
    "n": "flótta tekr 'takes flight' after mocking. gestr at gest hæðinn 'a guest scoffing at a guest'. glissir 'grins, sneers' (um verði 'over the meal'). grǫmom 'the hostile' (dat. pl. of gramr). glami 'makes noise, chatters'. The reading is somewhat uncertain."
@@ -298,34 +298,34 @@
    "p": true,
    "v": true,
    "ln": 32,
-   "t": "Gumnar margir\nerosk gagnhollir,\nen at virði vrekaz;\naldar róg\nþat mun æ vera:\nórir gestr við gest.",
+   "t": "Gumnar margir\nerosk gagnhollir,\nenn at virði rekaz.\naldar róg\nþat mun æ vera,\nœrir gestr við gest.",
    "l": "Many men\nare kind to each other,\nyet clash at the feast;\nthe strife of men\nthat will ever be:\nguest wrangles with guest.",
    "i": "Many men are friendly enough to each other and yet quarrel at table; it will always be men's way to fall out — guest against guest.",
-   "n": "erosk gagnhollir 'are mutually well-disposed' (gagnhollr; erosk = ero + reciprocal -sk). at virði vrekaz 'come to blows over the meal' (virði 'meal'; vrekaz 'clash'). aldar róg 'the strife of men'. órir 'quarrels' (reading uncertain)."
+   "n": "erosk gagnhollir 'are mutually well-disposed' (gagnhollr; erosk = ero + reciprocal -sk). at virði rekaz 'come to blows over the meal' (virði 'meal'; rekaz 'clash'). aldar róg 'the strife of men'. œrir 'quarrels' (reading uncertain)."
   },
   {
    "p": true,
    "v": true,
    "ln": 33,
-   "t": "Árliga verðar\nskyli maðr opt fáa,\nnema til kynnis komi:\nsitr ok snópir,\nlætr, sem sólginn sé,\nok kann fregna at fá.",
+   "t": "Árliga verðar\nskyli maðr opt fá,\nnema til kynnis komi:\nsitr ok snópir,\nlætr sem sólginn sé\nok kann fregna at fá.",
    "l": "His meal early\na man should often take,\nunless he come visiting:\nhe sits and mopes,\nbehaves as if starved,\nand can inquire of few things.",
    "i": "A man should usually take his meal early — unless he's going as a guest; otherwise he sits there moping, acting half-starved, and can barely ask a question.",
-   "n": "Árliga (adverb) 'early'; verðar, genitive sg. of verðr 'meal', after fáa: 'get his meal early'. snópir 'mopes, hangs about hungry'. lætr sem sólginn sé 'behaves as if famished' (sólginn 'ravenous'). fregna at fá 'ask about few things' (fá, from fár 'few'). Eat first, so hunger doesn't shame you."
+   "n": "Árliga (adverb) 'early'; verðar, genitive sg. of verðr 'meal', after fá: 'get his meal early'. snópir 'mopes, hangs about hungry'. lætr sem sólginn sé 'behaves as if famished' (sólginn 'ravenous'). fregna at fá 'ask about few things' (fá, from fár 'few'). Eat first, so hunger doesn't shame you."
   },
   {
    "p": true,
    "v": true,
    "ln": 34,
-   "t": "Afhvarf mikit\ner til illz vinar,\nþótt á brauto búi;\nen til góðs vinar\nliggia gagnvegir,\nþótt hann sé firr farinn.",
+   "t": "Afhvarf mikit\ner til illz vinar,\nþótt á brauto búi,\nenn til góðs vinar\nliggia gagnvegir,\nþót hann sé firr farrinn.",
    "l": "A great detour\nit is to a bad friend,\nthough he dwell on the road;\nbut to a good friend\nshort-cuts lie,\nthough he be gone far away.",
    "i": "Getting to a false friend is a long way round, even if he lives right on your road; but to a true friend the ways run straight, however far off he has gone.",
-   "n": "Afhvarf 'a turning-aside, detour'. til illz vinar 'to a bad friend' (illz, gen. of illr). gagnvegir 'direct ways, short-cuts'. firr farinn 'gone farther off'. A warm proverb: real friendship shortens the distance."
+   "n": "Afhvarf 'a turning-aside, detour'. til illz vinar 'to a bad friend' (illz, gen. of illr). gagnvegir 'direct ways, short-cuts'. firr farrinn 'gone farther off'. A warm proverb: real friendship shortens the distance."
   },
   {
    "p": true,
    "v": true,
    "ln": 35,
-   "t": "Ganga skal,\nskala gestr vera\ney í einom stað;\nliúfr verðr leiðr,\nef lengi sitr\nannars fletiom á.",
+   "t": "Ganga skal.\nskala gestr vera\ney í einom stað.\nliúfr verðr leiðr,\nef lengi sitr\nannars fletiom á.",
    "l": "One should go;\na guest should not be\never in one place;\nthe beloved turns loathed,\nif he sits long\non another's benches.",
    "i": "It's time to move on — a guest should not stay forever in one spot; even a welcome man turns tiresome if he lingers too long on another's benches.",
    "n": "Ganga skal 'one must go'. skala … vera 'should not be'. ey í einom stað 'ever in one place'. liúfr verðr leiðr 'the dear becomes loathsome' — a proverb on outstaying one's welcome. fletiom (dat. pl. of flet) 'benches'."
@@ -334,7 +334,7 @@
    "p": true,
    "v": true,
    "ln": 36,
-   "t": "Bú er betra,\nþótt lítit sé:\nhalr er heima hverr;\nþótt tvær geitr eigi\nok taugreptan sal:\nþat er þó betra en bœn.",
+   "t": "Bú er betra,\nþótt lítit sé,\nhalr er heima hverr.\nþótt tvær geitr eigi\nok taugreptan sal,\nþat er þó betra en bœn.",
    "l": "A household is better,\nthough it be little:\na man is master at home;\nthough he own two goats\nand a cord-raftered hall:\nthat is yet better than begging.",
    "i": "A home of your own is better, however small; a man is his own master under his own roof. Even if you have only two goats and a barn roofed with twigs, that beats begging.",
    "n": "Bú 'household, farm'. halr er heima hverr 'every man is a lord at home'. taugreptan sal 'a hall raftered with cord/withies' — humble building. bœn 'a begging, boon-asking'. Independence over dependence."
@@ -343,7 +343,7 @@
    "p": true,
    "v": true,
    "ln": 37,
-   "t": "Bú er betra,\nþótt lítit sé:\nhalr er heima hverr;\nblóðugt er hiarta,\nþeim er biðia skal\nsér í mál hvert matar.",
+   "t": "Bú er betra,\nþótt lítit sé,\nhalr er heima hverr.\nblóðugt er hiarta,\nþeim er biðia skal\nsér í mál hvert matar.",
    "l": "A household is better,\nthough it be little:\na man is master at home;\nbloody is the heart\nof him who must beg\nfood for himself at every meal.",
    "i": "A home of your own is better, however small; a man is his own master at home. It bleeds the heart to have to beg your food at every single meal.",
    "n": "A twin of st. 36. blóðugt … hiarta 'a bleeding heart' — the shame of begging. biðia … matar 'beg for food' (biðja + gen.). í mál hvert 'at every mealtime' (mál 'meal(-time)')."
@@ -352,7 +352,7 @@
    "p": true,
    "v": true,
    "ln": 38,
-   "t": "Vápnom sínom\nskala maðr velli á\nfeti ganga framarr;\nþvíat óvíst er at vita,\nnær verðr á vegom úti\ngeirs um þǫrf guma.",
+   "t": "Vápnom sínom\nskala maðr velli á\nfeti ganga framarr,\nþvíat óvist er at vita,\nnær verðr á vegom úti\ngeirs um þǫrf guma.",
    "l": "From his weapons\na man should not, on the field,\nstep a pace further off;\nfor it is uncertain to know\nwhen, out on the roads,\na man will have need of a spear.",
    "i": "A man should never move a single step from his weapons out in the open, for there's no telling when, on the road, he may suddenly need a spear.",
    "n": "Vápnom sínom 'from his weapons' (dat. of separation). skala … framarr 'should not (go) further'. feti (dat. of fet) 'by a pace'. geirs um þǫrf 'need of a spear' (geirr; þǫrf + gen.). The world is dangerous — be armed (cf. st. 1)."
@@ -361,16 +361,16 @@
    "p": true,
    "v": true,
    "ln": 39,
-   "t": "Fannka ek mildan mann\neða svá matar góðan,\nat ei væri þiggia þegit,\neða síns féar\nsvági . . . . .,\nat leið sé laun, ef þægi.",
-   "l": "I found no generous man,\nnor one so free with food,\nthat a gift was not welcome;\nnor of his own wealth\nso . . . . .,\nthat a reward were hateful, if he took one.",
+   "t": "Fanka ek mildan mann\neða svá matar góðan,\nat ei væri þiggia þegit,\neða síns fiár\nsvági . . . ,\nat leið sé laun, ef þægi.",
+   "l": "I found no man so generous,\nor so free with food,\nthat to receive was not received,\nor of his own wealth\nso . . . ,\nthat a reward were hateful, if he took one.",
    "i": "I never met a man so open-handed or so free with his food that a gift would be unwelcome to him — nor one so [indifferent] to his wealth that a return-gift was unwelcome, when he had taken one.",
-   "n": "Fannka 'I found not' (fann + -ka). at ei væri þiggia þegit 'that receiving was not received/welcome' — everyone likes to be given to. Neckel prints a lacuna (. . . . .) in line 5 where the manuscript fails. leið sé laun 'that a reward be hateful' — a return-gift is welcome too. The stanza is textually defective; we keep the gap visible."
+   "n": "Fanka 'I found not' (fann + -ka). at ei væri þiggia þegit 'that receiving was not received', i.e. welcome: everyone likes to be given to. In line 5 a word is missing after svági 'not so'. The manuscript leaves no space there, but the sentence needs an adjective such as 'free', and the gap is kept visible. leið sé laun 'that a reward be hateful': a return-gift is welcome too."
   },
   {
    "p": true,
    "v": true,
    "ln": 40,
-   "t": "Fiár síns,\ner fengit hefr,\nskylit maðr þǫrf þola:\nopt sparir leiðom,\nþats hefir liúfom hugat;\nmart gengr verr, en varir.",
+   "t": "Fiár síns,\ner fengit hefr,\nskylit maðr þǫrf þola.\nopt sparir leiðom,\nþaz hefir liúfom hugat:\nmart gengr verr, enn varir.",
    "l": "Of the wealth,\nwhich he has got,\na man should not endure want:\noften one spares for the loathed\nwhat one has meant for the dear;\nmuch goes worse than one expects.",
    "i": "A man should not go without, of the wealth he has won: too often we hoard for someone we'd hate to give it to what we meant for those we love — many things turn out worse than expected.",
    "n": "Fiár síns 'of his property' (gen.). skylit … þǫrf þola 'should not suffer need' — don't stint yourself. sparir leiðom … liúfom hugat 'saves for the hated what was meant for the dear' (leiðr 'hateful'; liúfr 'dear'; hugat 'intended'). mart gengr verr en varir 'much goes worse than one expects' — misplaced thrift."
@@ -379,7 +379,7 @@
    "p": true,
    "v": true,
    "ln": 41,
-   "t": "Vápnom ok váðom\nskolo vinir gleðiaz,\nþat er á siálfom sýnst;\nviðrgefendr ok endrgefendr\nerosk lengst vinir,\nef þat bíðr at verða vel.",
+   "t": "Vápnom ok váðom\nskolo vinir gleðiaz,\nþat er á siálfum sýnst.\nviðrgefendr ok endrgefendr\nerost lengst vinir,\nef þat bíðr at verða vel.",
    "l": "With weapons and garments\nfriends should gladden each other;\nthat is most seen on oneself;\ngivers-in-return and repayers\nstay friends the longest,\nif it is fated to go well.",
    "i": "Friends should please each other with gifts of weapons and clothes — you can see it best worn on a man himself; those who give and give back in turn stay friends the longest, if the friendship is destined to prosper.",
    "n": "gleðiaz 'gladden one another' (middle). á siálfom sýnst 'most visible on oneself' — a friend's gifts show when worn. viðrgefendr ok endrgefendr 'those who give again and repay' — mutual gift-exchange keeps friendship alive. ef þat bíðr at verða vel 'if it is fated to turn out well'."
@@ -397,7 +397,7 @@
    "p": true,
    "v": true,
    "ln": 43,
-   "t": "Vin sínom\nskal maðr vinr vera,\nþeim ok þess vin;\nen óvinar síns\nskyli engi maðr\nvinar vinr vera.",
+   "t": "Vin sínom\nskal maðr vinr vera,\nþeim ok þess vin;\nenn óvinar síns\nskyli engi maðr\nvinar vinr vera.",
    "l": "To his friend\na man should be a friend,\nto him and to his friend;\nbut of his enemy\nno man should\nbe the friend's friend.",
    "i": "Be a friend to your friend, and to his friend too; but no one should befriend his enemy's friend.",
    "n": "þeim ok þess vin 'to him and to his (friend's) friend'. óvinar síns … vinar vinr 'the friend's friend of one's enemy'. Friendship — and enmity — carries one link further."
@@ -406,16 +406,16 @@
    "p": true,
    "v": true,
    "ln": 44,
-   "t": "Veitstu, ef þú vin átt,\nþann er þú vel trúir,\nok vill þú af hánom gott geta:\ngeði skaltu við þann blanda\nok giǫfom skipta,\nfara at finna opt.",
+   "t": "Veitztu, ef þú vinn átt,\nþann er þú vel trúir,\nok vill þú af hánom gótt geta,\ngeði skaltu við þann blanda\nok giǫfom skipta,\nfara at finna opt.",
    "l": "Know, if you have a friend,\none whom you trust well,\nand you wish to get good from him:\nyou should blend minds with him\nand exchange gifts,\ngo to visit him often.",
    "i": "If you have a friend you truly trust, and want good to come of it: open your mind to him, trade gifts, and go to see him often.",
-   "n": "Veitstu 'know thou' (veizt + þú). geði … blanda 'blend minds, share thoughts'. giǫfom skipta 'exchange gifts'. fara at finna opt 'go to meet often'. Real friendship needs tending."
+   "n": "Veitztu 'know thou' (veizt + þú). geði … blanda 'blend minds, share thoughts'. giǫfom skipta 'exchange gifts'. fara at finna opt 'go to meet often'. Real friendship needs tending."
   },
   {
    "p": true,
    "v": true,
    "ln": 45,
-   "t": "Ef þú átt annan,\nþannz þú illa trúir,\nvildu af hánom þó gott geta:\nfagrt skaltu við þann mæla,\nen flátt hyggia\nok gialda lausung við lygi.",
+   "t": "Ef þú átt annan,\nþannz þú illa trúir,\nvildu af hánom þó gótt geta,\nfagrt skaltu við þann mæla,\nen flátt hyggia\nok gialda lausung við lygi.",
    "l": "If you have another,\none whom you trust ill,\nyet you wish to get good from him:\nfair shall you speak to him,\nbut think falsely,\nand repay falseness with lying.",
    "i": "But if you have another whom you scarcely trust, and still want something out of him: speak him fair while thinking otherwise, and pay his treachery back with deceit.",
    "n": "The darker counterpart to st. 44. þannz = þann es 'him whom'. fagrt … mæla … flátt hyggia 'speak fair but think crooked'. Cold pragmatism toward the untrustworthy — the poem states it without moralizing."
@@ -424,7 +424,7 @@
    "p": true,
    "v": true,
    "ln": 46,
-   "t": "Þat er enn of þann,\ner þú illa trúir\nok þér er grunr at hans geði:\nhlæia skaltu við þeim\nok um hug mæla;\nglík skolo giǫld giǫfom.",
+   "t": "Þat er enn of þann,\ner þú illa trúir\nok þér er grunr at hans geði:\nhlæia skaltu við þeim\nok um hug mæla,\nglík skolo giǫld giǫfom.",
    "l": "It is yet about the one\nwhom you trust ill\nand you suspect his disposition:\nyou shall laugh with him\nand speak against your thought;\nlike should the repayments be to the gifts.",
    "i": "As for the man you don't trust and whose intentions you suspect: laugh along with him and speak against your true mind — repayment should match the gift.",
    "n": "Continues st. 45. grunr at hans geði 'suspicion of his disposition'. um hug mæla 'speak against one's own mind', i.e. dissemble. glík skolo giǫld giǫfom 'the repayments should be like the gifts' — meet deceit with deceit."
@@ -433,79 +433,79 @@
    "p": true,
    "v": true,
    "ln": 47,
-   "t": "Ungr var ek forðom,\nfór ek einn saman;\nþá varð ek villr vega;\nauðigr þóttomz,\ner ek annan fann:\nmaðr er mannz gaman.",
+   "t": "Ungr var ek forðom,\nfór ek einn saman,\nþá varð ek villr vega;\nauðigr þóttumz,\ner ek annan fann:\nmaðr er mannz gaman.",
    "l": "Young I was once,\nI fared alone;\nthen I became lost of my ways;\nrich I thought myself,\nwhen I found another:\nman is man's delight.",
    "i": "I was young once, and travelled all alone; then I lost my way — but I felt rich when I found another person: one man is another's joy.",
-   "n": "A beloved, warm stanza. villr vega 'astray of the roads' (villr 'lost'; vega gen. pl. of vegr). þóttomz 'I thought myself' (middle). maðr er mannz gaman 'man is man's delight' — the poem's great line on companionship."
+   "n": "A beloved, warm stanza. villr vega 'astray of the roads' (villr 'lost'; vega gen. pl. of vegr). þóttumz 'I thought myself' (middle). maðr er mannz gaman 'man is man's delight' — the poem's great line on companionship."
   },
   {
    "p": true,
    "v": true,
    "ln": 48,
-   "t": "Mildir, frœknir\nmenn batst lifa,\nsialdan sút ala;\nen ósniallr maðr\nuggir hotvetna,\nsýtir æ glǫggr við giǫfom.",
+   "t": "Mildir, frœknir\nmenn bazt lifa,\nsialdan sút ala;\nen ósniallr maðr\nuggir hotvetna,\nsýtir æ gløggr við giǫfom.",
    "l": "Generous, valiant\nmen live best,\nseldom nurse sorrow;\nbut the cowardly man\ndreads everything,\nthe niggard ever grieves at giving.",
    "i": "Open-handed, brave men live best and seldom nurse grief; but the coward fears everything, and the miser is always pained at parting with a gift.",
-   "n": "Mildir, frœknir 'generous (and) bold'. sút ala 'nurse sorrow'. uggir hotvetna 'dreads everything'. sýtir … glǫggr við giǫfom 'the stingy man grieves at gifts'. Generosity and courage belong together."
+   "n": "Mildir, frœknir 'generous (and) bold'. sút ala 'nurse sorrow'. uggir hotvetna 'dreads everything'. sýtir … gløggr við giǫfom 'the stingy man grieves at gifts'. Generosity and courage belong together."
   },
   {
    "p": true,
    "v": true,
    "ln": 49,
-   "t": "Váðir mínar\ngaf ek velli at\ntveim trémǫnnom:\nrekkar þat þóttoz,\ner þeir ript hǫfðo;\nneiss er nøkkviðr halr.",
+   "t": "Váðir mínar\ngaf ek velli at\ntveim trémǫnnom.\nrekkar þat þóttuz,\ner þeir rift hǫfðo:\nneiss er nøkkviðr halr.",
    "l": "My garments\nI gave in a field\nto two wooden men:\nwarriors they seemed,\nwhen they had cloth;\nashamed is a naked man.",
    "i": "Out in a field I once gave my clothes to two wooden men; they looked like warriors once they were dressed — a naked man is a figure of shame.",
-   "n": "A vivid vignette. velli at 'out on a field'. trémǫnnom 'wooden men' (posts or figures). rekkar 'warriors, men'. ript 'cloth, garment'. neiss er nøkkviðr halr 'a naked man is disgraced' (neiss 'put to shame'; nøkkviðr 'naked'). Even dignity leans on a little clothing."
+   "n": "A vivid vignette. velli at 'out on a field'. trémǫnnom 'wooden men' (posts or figures). rekkar 'warriors, men'. rift 'cloth, garment'. neiss er nøkkviðr halr 'a naked man is disgraced' (neiss 'put to shame'; nøkkviðr 'naked'). Even dignity leans on a little clothing."
   },
   {
    "p": true,
    "v": true,
    "ln": 50,
-   "t": "Hrørnar þǫll,\nsú er stendr þorpi á,\nhlýrat henni bǫrkr né barr;\nsvá er maðr,\nsá er mangi ann:\nhvat skal hann lengi lifa?",
+   "t": "Hrørnar þǫll,\nsú er stendr þorpi á,\nhlýrat henne bǫrkr né barr.\nsvá er maðr,\nsá er manngi ann.\nhvat skal hann lengi lifa?",
    "l": "The pine withers,\nwhich stands on a mound,\nneither bark nor needle shelters it;\nso is the man,\nwhom no one loves:\nwhy should he live long?",
    "i": "A pine tree withers standing out on the bare mound, with no bark or needles to shield it; so it is with a man no one loves — why should he live long?",
-   "n": "Another famous simile. þǫll 'young fir/pine'. þorpi (dat. of þorp) here an open hillock. hlýrat 'shelters not' (hlýr + -at); bǫrkr 'bark', barr 'needles'. mangi ann 'no one loves' (unna + dat.; mangi 'no one'). Loneliness pictured as bare exposure."
+   "n": "Another famous simile. þǫll 'young fir/pine'. þorpi (dat. of þorp) here an open hillock. hlýrat 'shelters not' (hlýr + -at); bǫrkr 'bark', barr 'needles'. manngi ann 'no one loves' (unna + dat.; mangi 'no one'). Loneliness pictured as bare exposure."
   },
   {
    "p": true,
    "v": true,
    "ln": 51,
-   "t": "Eldi heitari\nbrennr með illom vinom\nfriðr fimm daga;\nen þá sloknar,\ner inn sétti kømr,\nok versnar allr vinskapr.",
+   "t": "Eldi heitara\nbrennr með illom vinom\nfriðr fimm daga;\nenn þá sloknar,\ner inn sétti kømr,\nok versnar allr vinskapr.",
    "l": "Hotter than fire\nburns among bad friends\npeace for five days;\nbut then it is quenched,\nwhen the sixth comes,\nand all the friendship worsens.",
    "i": "Among false friends, goodwill blazes hotter than fire for five days — then, on the sixth, it dies down and the whole friendship turns sour.",
-   "n": "Eldi heitari 'hotter than fire' (dat. of comparison). friðr 'peace, goodwill'. sloknar 'is quenched'. inn sétti (dagr) 'the sixth (day)'. vinskapr 'friendship'. A caution against friendship kindled too fast."
+   "n": "Eldi heitara 'hotter than fire' (dat. of comparison). friðr 'peace, goodwill'. sloknar 'is quenched'. inn sétti (dagr) 'the sixth (day)'. vinskapr 'friendship'. A caution against friendship kindled too fast."
   },
   {
    "p": true,
    "v": true,
    "ln": 52,
-   "t": "Mikit eitt\nskala manni gefa;\nopt kaupir sér í litlo lof:\nmeð hálfom hleifi\nok með hǫllo keri\nfekk ek mér félaga.",
+   "t": "Mikit eitt\nskala manne gefa:\nopt kaupir sér í lítlo lof.\nmeð hálfom hleif\nok með hǫllo keri\nfekk ek mér félaga.",
    "l": "One great thing only\none should not give a man;\noften one buys praise with little:\nwith half a loaf\nand with a tilted cup\nI got myself a companion.",
    "i": "You don't need to give lavishly to win a man; small gifts often buy goodwill — with half a loaf and a tipped-up cup I have gained a friend.",
-   "n": "Mikit eitt … skala gefa 'should not give only one big thing' — many small kindnesses beat one grand gift. í litlo 'for little'. hálfom hleifi 'half a loaf'; hǫllo keri 'a leaning/half-full cup'. fekk mér félaga 'won myself a comrade'."
+   "n": "Mikit eitt … skala gefa 'one should not give only what is great': many small kindnesses beat one grand gift. í lítlo 'with little'. með hálfom hleif 'with half a loaf'; hǫllo keri 'a tilted cup', the jug being tipped to pour. fekk ek mér félaga 'I won myself a comrade'."
   },
   {
    "p": true,
    "v": true,
    "ln": 53,
-   "t": "Lítilla sanda,\nlítilla sæva,\nlítil ero geð guma;\nþvíat allir menn\nurðot iafnspakir,\nhálf er ǫld hvar.",
-   "l": "Of little sands,\nof little seas,\nlittle are the minds of men;\nfor all men\ndid not turn out equally wise;\nthe world is half everywhere.",
-   "i": "Small are the sands, small the seas, and small the minds of men; for not everyone was made equally wise — everywhere the world is only half-and-half.",
-   "n": "An enigmatic, much-quoted stanza. lítilla sanda … sæva 'of small sands and seas' (gen.). urðot iafnspakir 'did not become equally wise' (urðot = urðu + -at). hálf er ǫld hvar 'the world is half everywhere' — wisdom and folly are always mixed."
+   "t": "Lítilla sanda,\nlítilla sæva:\nlítil ero geð guma.\nþví allir menn\nurðot iafnspakir:\nhálb er ǫld hvár.",
+   "l": "Of little sands,\nof little seas,\nlittle are the minds of men.\nTherefore all men\ndid not turn out equally wise:\nhalf is each kind of men.",
+   "i": "Small are the sands, small the seas, and small the minds of men. And so not everyone was made equally wise: of the two kinds, each is a half.",
+   "n": "An enigmatic, much-quoted stanza. lítilla sanda … sæva 'of small sands and seas' (gen.). því 'therefore', though it is hard to see how the second half follows from the first. urðot iafnspakir 'did not become equally wise' (urðot = urðu + -at). hálb er ǫld hvár: hvár is 'each of two', so the line seems to say that the two sorts of people, the wise and the foolish, each make up a half. Others read hvar 'everywhere', which gives 'the world is half everywhere'."
   },
   {
    "p": true,
    "v": true,
    "ln": 54,
-   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr séi;\nþeim er fyrða\nfegrst at lifa,\ner vel mart vito.",
+   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr sé.\nþeim er fyrða\nfegrst at lifa,\ner vel mart vito.",
    "l": "Moderately wise\nshould each of men be,\nnever let him be too wise;\nfor those of men\nit is fairest to live,\nwho know a good many things well.",
    "i": "Every man should be moderately wise — never too wise; life is pleasantest for those who know a fair amount, but not too much.",
-   "n": "The first of three twinned stanzas on moderation in wisdom. Meðalsnotr 'middling-wise'. æva til snotr séi 'let him never be too wise' (séi, subjunctive of vera). fyrða 'of men' (gen. pl. of fyrðar 'men'). vel mart 'a good deal'."
+   "n": "The first of three twinned stanzas on moderation in wisdom. Meðalsnotr 'middling-wise'. æva til snotr sé 'let him never be too wise' (sé, subjunctive of vera). fyrða 'of men' (gen. pl. of fyrðar 'men'). vel mart 'a good deal'. Taken word for word the second half praises knowing much, which sits oddly after the warning; some supply a 'not' ('fairest for those who do not know too much'). The translation reads the two halves together."
   },
   {
    "p": true,
    "v": true,
    "ln": 55,
-   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr séi;\nþvíat snotrs mannz hiarta\nverðr sialdan glatt —\nef sá er alsnotr, er á.",
+   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr sé;\nþvíat snotrs mannz hiarta\nverðr sialdan glatt,\nef sá er alsnotr, er á.",
    "l": "Moderately wise\nshould each of men be,\nnever let him be too wise;\nfor a wise man's heart\nseldom becomes glad,\nif he who owns it is all-wise.",
    "i": "Every man should be moderately wise, never too wise; for the heart of a wise man is seldom glad, if its owner is wise to a fault.",
    "n": "A twin of st. 54. snotrs mannz hiarta 'a wise man's heart' (gen.). glatt 'glad' (neut. of glaðr). alsnotr 'all-wise, too wise'. Too much wisdom breeds unhappiness."
@@ -514,17 +514,17 @@
    "p": true,
    "v": true,
    "ln": 56,
-   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr séi;\nørlǫg sín\nviti engi fyrir:\nþeim er sorgalausastr sefi.",
+   "t": "Meðalsnotr\nskyli manna hverr,\næva til snotr sé.\nørlǫg sín\nviti engi fyrir:\nþeim er sorgalausastr sevi.",
    "l": "Moderately wise\nshould each of men be,\nnever let him be too wise;\nhis fate\nlet no one know beforehand:\nhis mind is the most sorrow-free.",
    "i": "Every man should be moderately wise, never too wise; let no one foreknow his own fate — his mind will be the most free of sorrow.",
-   "n": "The third twin. ørlǫg sín 'his fate' (ørlǫg, n. pl.). viti … fyrir 'know beforehand'. sorgalausastr sefi 'the most sorrow-free mind' (sefi 'mind, heart'). Not to know one's fate is a mercy."
+   "n": "The third twin. ørlǫg sín 'his fate' (ørlǫg, n. pl.). viti … fyrir 'know beforehand'. sorgalausastr sevi 'the most sorrow-free mind' (sevi 'mind, heart'). Not to know one's fate is a mercy."
   },
   {
    "p": true,
    "v": true,
    "ln": 57,
-   "t": "Brandr af brandi\nbrenn, unz brunninn er,\nfuni kveykiz af funa;\nmaðr af manni\nverðr at máli kuðr,\nen til dœlskr af dul.",
-   "l": "A brand from a brand\nburns, until it is burnt out,\nflame is kindled from flame;\na man from a man\nbecomes known by his speech,\nbut too foolish from seclusion.",
+   "t": "Brandr af brandi brenn,\nunnz brunninn er,\nfuni kveykiz af funa.\nmaðr af manni\nverðr at máli kuðr,\nenn til dœlskr af dul.",
+   "l": "A brand from a brand burns,\nuntil it is burnt out,\nflame is kindled from flame;\na man from a man\nbecomes known by his speech,\nbut too foolish from seclusion.",
    "i": "One log takes fire from another until it is burned out, flame kindles flame; and a man is made known — and wiser — through talk with others, but grows foolish keeping to himself.",
    "n": "A fine image for learning through company (cf. st. 47). verðr at máli kuðr 'becomes known through speech' (kuðr 'known'). til dœlskr af dul 'too foolish from aloofness' (dœlskr 'silly'; dul 'concealment, keeping to oneself'). Isolation dulls a man."
   },
@@ -532,8 +532,8 @@
    "p": true,
    "v": true,
    "ln": 58,
-   "t": "Ár skal rísa,\nsá er annars vill\nfé eða fiǫr hafa;\nsialdan liggiandi úlfr\nlær um getr,\nné sofandi maðr sigr.",
-   "l": "Early should rise\nhe who wants to have\nanother's wealth or life;\nseldom does a lying wolf\nget a haunch,\nnor a sleeping man victory.",
+   "t": "Ár skal rísa,\ner annars vill\nfé eða fiǫr hafa.\nsialdan liggiandi úlfr\nlær um getr,\nné sofandi maðr sigr.",
+   "l": "Early should rise\nwho wants to have\nanother's wealth or life;\nseldom does a lying wolf\nget a haunch,\nnor a sleeping man victory.",
    "i": "A man who wants another's goods or blood must rise early; a wolf lying down rarely gets the meat, nor a sleeping man the victory.",
    "n": "Ár skal rísa 'one must rise early'. fé eða fiǫr 'property or life'. liggiandi úlfr 'a lying-down wolf'; lær 'ham, haunch of meat'. Fortune favours the early and active."
   },
@@ -541,7 +541,7 @@
    "p": true,
    "v": true,
    "ln": 59,
-   "t": "Ár skal rísa,\nsá er á yrkendr fá,\nok ganga síns verka á vit;\nmart um dvelr,\nþann er um morgin søfr,\nhálfr er auðr und hvǫtom.",
+   "t": "Ár skal rísa,\nsá er á yrkendr fá,\nok ganga síns verka á vit.\nmart um dvelr,\nþann er um morgin sefr.\nhálfr er auðr und hvǫtom.",
    "l": "Early should rise\nhe who has few workers,\nand go to look to his work;\nmuch holds back\nhim who sleeps through the morning;\nhalf of wealth is won by the vigorous.",
    "i": "A man with few hands to help must rise early and see to his work; the one who sleeps late falls behind — the quick and active are already halfway to wealth.",
    "n": "Companion to st. 58 on diligence. á yrkendr fá 'has few labourers' (yrkendr 'workers'). síns verka á vit 'to attend to his work'. mart um dvelr 'much delays (him)'. hálfr er auðr und hvǫtom 'half the wealth is at the disposal of the energetic' (hvatr 'quick, bold')."
@@ -550,25 +550,25 @@
    "p": true,
    "v": true,
    "ln": 60,
-   "t": "Þurra skíða\nok þakinna næfra,\nþess kann maðr miǫt,\nok þess viðar,\ner vinnaz megi\nmál ok misseri.",
-   "l": "Of dry logs\nand of roofing-bark,\nof that a man knows the measure,\nand of that timber\nwhich may last\na term and a season.",
+   "t": "Þurra skíða\nok þakinna næfra,\nþess kann maðr miǫt,\nþess viðar,\ner vinnaz megi\nmál ok missere.",
+   "l": "Of dry logs\nand of roofing-bark,\nof that a man knows the measure,\nof that timber\nwhich may last\na term and a season.",
    "i": "A man can reckon how much dry firewood and roofing-bark he needs, and how much timber will see him through the seasons.",
-   "n": "A homely stanza on husbandry. Þurra skíða 'of dry billets' (skíð 'split log'). þakinna næfra 'of roofing birch-bark' (næfr 'birch-bark'). miǫt 'measure, due amount'. vinnaz megi 'may suffice, last'. mál ok misseri 'a term and a half-year (season)'. Practical foresight."
+   "n": "A homely stanza on husbandry. Þurra skíða 'of dry billets' (skíð 'split log'). þakinna næfra 'of roofing birch-bark' (næfr 'birch-bark'). miǫt 'measure, due amount'. vinnaz megi 'may suffice, last'. mál ok missere 'a term and a half-year (season)'. Practical foresight."
   },
   {
    "p": true,
    "v": true,
    "ln": 61,
-   "t": "Þveginn ok mettr\nríði maðr þingi at,\nþótt hann sét væddr til vel;\nskúa ok bróka\nskammiz engi maðr,\nné hests in heldr, þótt hann hafit góðan.",
-   "l": "Washed and fed\nlet a man ride to the Thing,\nthough he be not too well clad;\nof shoes and breeches\nlet no man be ashamed,\nnor of his horse either, though he have not a good one.",
+   "t": "Þveginn ok mettr\nríði maðr þingi at,\nþót hann séð vædr til vel.\nskúa ok bróka\nskammiz engi maðr,\nné hestz in heldr,\nþót hann hafit góðan.",
+   "l": "Washed and fed\nlet a man ride to the Thing,\nthough he be not too well clad;\nof shoes and breeches\nlet no man be ashamed,\nnor of his horse either,\nthough he have not a good one.",
    "i": "A man should ride to the assembly washed and fed, even if his clothes aren't the finest; and let no one be ashamed of his shoes or breeches — or of his horse either, even a poor one.",
-   "n": "Þveginn ok mettr 'washed and fed' (þveginn, past part. of þvá). ríði … þingi at 'ride to the assembly'. sét væddr til vel 'be not too well clad' (sét = sé + -t; til vel 'too well'). skammiz 'be ashamed' (middle). hafit 'have not' (hafi + -t). Dignity is bearing, not finery."
+   "n": "Þveginn ok mettr 'washed and fed' (þveginn, past part. of þvá). ríði … þingi at 'ride to the assembly'. séð vædr til vel 'be not too well clad' (séð = sé + the negative -at; til vel 'too well'). skammiz 'be ashamed' (middle). hafit 'have not' (hafi + -t). Dignity is bearing, not finery."
   },
   {
    "p": true,
    "v": true,
    "ln": 62,
-   "t": "Snapir ok gnapir,\ner til sævar kømr,\nǫrn á aldinn mar:\nsvá er maðr,\ner með mǫrgom kømr\nok á formælendr fá.",
+   "t": "Snapir ok gnapir,\ner til sævar kømr\nǫrn á aldinn mar.\nsvá er maðr,\ner með mǫrgom kømr,\nok á formælendr fá.",
    "l": "It snaps and cranes its neck,\nwhen it comes to the sea,\nthe eagle over the ancient main;\nso is a man,\nwho comes among many\nand has few advocates.",
    "i": "An eagle snaps and cranes its neck when it reaches the sea, over the ancient ocean; so it is with a man who comes into a crowd where few will speak up for him.",
    "n": "Snapir ok gnapir 'snaps (its beak) and cranes (its neck)'. aldinn mar 'the ancient sea'. Recalls st. 25: without allies one is exposed, craning in a crowd. formælendr fá 'few advocates'."
@@ -577,55 +577,55 @@
    "p": true,
    "v": true,
    "ln": 63,
-   "t": "Fregna ok segia\nskal fróðra hverr,\nsá er vill heitinn horskr;\neinn vita,\nné annarr skal,\nþióð veit, ef þrír ero.",
+   "t": "Fregna ok segia\nskal fróðra hverr,\nsá er vill heitinn horskr.\neinn vita,\nné annarr, skal:\nþióð veit, ef þríro.",
    "l": "Ask and tell\nshould every wise man,\nwho wishes to be called shrewd;\none may know,\nand a second shall not —\nthe people knows, if three know.",
    "i": "A man who wants a name for good sense should both ask and answer; but let one man alone know a secret, not a second — once three know it, the whole world does.",
-   "n": "fróðra hverr 'every wise man'. heitinn horskr 'called shrewd'. einn vita, né annarr skal 'let one know, no second shall'. þióð veit ef þrír ero 'the people know it if three do' — a proverb on secrets."
+   "n": "fróðra hverr 'every wise man'. heitinn horskr 'called shrewd'. einn vita, né annarr, skal 'one shall know, nor a second'. þióð veit, ef þríro 'the people know it, if there are three' (þríro is þrír ero run together): a proverb on secrets."
   },
   {
    "p": true,
    "v": true,
    "ln": 64,
-   "t": "Ríki sitt\nskyli ráðsnotra hverr\ní hófi hafa:\nþá hann þat finnr,\ner með frœknom kømr,\nat engi er einna hvatastr.",
-   "l": "His power\nshould every prudent man\nkeep in moderation:\nthen he finds this,\nwhen he comes among the bold,\nthat no one is boldest of all.",
+   "t": "Ríki sít skyli\nráðsnotra hverr\ní hófi hafa.\nþá hann þat finnr,\ner með frœknom kømr,\nat engi er einna hvatazstr.",
+   "l": "His power should\nevery prudent man\nkeep in moderation:\nthen he finds this,\nwhen he comes among the bold,\nthat no one is boldest of all.",
    "i": "A prudent man should use his power with restraint; for when he comes among brave men he learns that no one is the boldest of all — there is always another.",
-   "n": "Ríki sitt 'his power' (acc.). ráðsnotra hverr 'every counsel-wise man'. í hófi 'in measure' (cf. st. 19). engi er einna hvatastr 'no one is the single boldest' — a check on self-importance."
+   "n": "Ríki sít 'his power' (acc.). ráðsnotra hverr 'every counsel-wise man'. í hófi 'in measure' (cf. st. 19). engi er einna hvatazstr 'no one is the single boldest' — a check on self-importance."
   },
   {
    "p": true,
    "v": true,
    "ln": 65,
-   "t": ". . . . .\n. . . . .;\norða þeira,\ner maðr ǫðrom segir,\nopt hann giǫld um getr.",
-   "l": ". . . . .\n. . . . .;\nfor the words,\nwhich a man says to another,\nhe often gets repayment.",
-   "i": "[The stanza's opening is lost in the manuscript.] … for the words a man speaks to others, he often gets paid back.",
-   "n": "The first half of this stanza is missing in the Codex Regius; Neckel prints the gap with dots. The surviving half warns that words have consequences: orða þeira … giǫld um getr 'he often gets repayment for those words'."
+   "t": "Orða þeira,\ner maðr ǫðrom segir,\nopt hann giǫld um getr.",
+   "l": "For the words,\nwhich a man says to another,\nhe often gets repayment.",
+   "i": "For the words a man speaks to others, he often gets paid back.",
+   "n": "A half-stanza: the poem's stanzas usually have six lines, and the manuscript gives only these three, with no sign that anything is missing. Many readers think an opening half has been lost. The warning is complete as it stands: orða þeira … giǫld um getr 'for those words he gets repayment'."
   },
   {
    "p": true,
    "v": true,
    "ln": 66,
-   "t": "Mikils til snemma\nkom ek í marga staði,\nen til síð í suma:\nǫl var drukkit,\nsumt var ólagat,\nsialdan hittir leiðr í lið.",
+   "t": "Mikilsti snemma\nkom ek í marga staði,\nenn til síð í suma.\nǫl var drukkit,\nsumt var ólagat:\nsialdan hittir leiðr í lið.",
    "l": "Much too early\nI came to many places,\nand too late to some:\nthe ale was drunk up,\nsome was not yet brewed;\nseldom does the unwelcome one hit the moment.",
    "i": "I have come to many places much too early, and to some too late — the ale was already drunk, or not yet brewed; the unwelcome guest rarely times it right.",
-   "n": "Mikils til snemma 'much too early' (til 'too'). ǫl var drukkit … ólagat 'the ale was drunk up … not yet brewed'. hittir leiðr í lið 'the unwelcome one hits the right joint/moment' (lið 'juncture'). Bad timing is the lot of the unloved guest."
+   "n": "Mikilsti snemma 'much too early' (mikilsti is mikils til 'by much' run together, found only here). ǫl var drukkit … ólagat 'the ale was drunk up … not yet brewed'. hittir leiðr í lið 'the unwelcome one hits the right joint/moment' (lið 'juncture'). Bad timing is the lot of the unloved guest."
   },
   {
    "p": true,
    "v": true,
    "ln": 67,
-   "t": "Hér ok hvar\nmyndi mér heim of boðit,\nef þyrptak at málungi mat,\neða tvau lær hengi\nat ins tryggva vinar,\nþars ek hafða eitt etit.",
+   "t": "Hér ok hvar\nmundi mér heim uf boðit,\nef þyrptak at málungi mat,\neða tvau lær hengi\nat ins tryggva vinar,\nþars ek hafða eit etið.",
    "l": "Here and there\nI would be invited home,\nif I needed no food at mealtime,\nor two hams hung\nat the trusty friend's,\nwhere I had eaten one.",
    "i": "I'd be asked home here and there — if I needed no meal when I came, or if two hams were still hanging at a loyal friend's after I'd already eaten one.",
-   "n": "myndi mér heim of boðit 'I would be invited home'. þyrptak 'if I needed' (þyrfta + -k). at málungi mat 'food at mealtime'. tvau lær hengi 'two hams should hang'. A wry point: you are most welcome when you need least."
+   "n": "mundi mér heim uf boðit 'I would be invited home'. þyrptak 'if I needed' (þyrfta + -k). at málungi mat 'food at mealtime'. tvau lær hengi 'two hams should hang'. A wry point: you are most welcome when you need least."
   },
   {
    "p": true,
    "v": true,
    "ln": 68,
-   "t": "Eldr er betstr\nmeð ýta sonom\nok sólar sýn,\nheilyndi sitt,\nef maðr hafa náir,\nán við lǫst at lifa.",
+   "t": "Eldr er beztr\nmeð ýta sonom\nok sólar sýn,\nheilindi sítt,\nef maðr hafa náir,\nán við lǫst at lifa.",
    "l": "Fire is best\namong the sons of men\nand the sight of the sun,\none's own health,\nif a man can keep it,\nto live without blame.",
    "i": "The best things for men are fire and the sight of the sun — and one's health, if a man can hold on to it, and a life lived without disgrace.",
-   "n": "A list of life's goods. ýta sonom 'the sons of men'. sólar sýn 'the sight of the sun'. heilyndi 'health'. án við lǫst at lifa 'to live without vice/blame' (lǫst, acc. of lǫstr). Simple, deep contentment."
+   "n": "A list of life's goods. ýta sonom 'the sons of men'. sólar sýn 'the sight of the sun'. heilindi 'health'. án við lǫst at lifa 'to live without vice/blame' (lǫst, acc. of lǫstr). Simple, deep contentment."
   },
   {
    "p": true,
@@ -640,16 +640,16 @@
    "p": true,
    "v": true,
    "ln": 70,
-   "t": "Betra er lifðom,\nok sællifðom:\ney getr kvikr kú;\neld sá ek upp brenna\nauðgom manni fyrir,\nen úti var dauðr fyr durom.",
-   "l": "It is better to be living,\nand to live well:\nthe living man always gets a cow;\nfire I saw blaze up\nbefore a wealthy man,\nbut outside he was dead before the doors.",
+   "t": "Betra er lifðom\nok sællifðom,\ney getr kvikr kú.\neld sá ek up brenna\nauðgom manne fyr,\nenn úti var dauðr fyr durom.",
+   "l": "It is better for the living\nand the well-living;\nthe living man always gets a cow.\nFire I saw blaze up\nbefore a wealthy man,\nbut outside he was dead before the doors.",
    "i": "Better to be alive, and to live well — a living man can always get a cow; I once saw a fire blazing for a rich man, while he himself lay dead outside his own door.",
-   "n": "The manuscript reading of lines 1–2 is disputed; Neckel prints Betra er lifðom, ok sællifðom 'better for the living, and the well-living'. ey getr kvikr kú 'the living always gets a cow' (kvikr 'alive'; kú, acc. of kýr). Wealth is useless to the dead — a stark memento vivere."
+   "n": "lifðom and sællifðom are datives, 'for one alive' and 'for one alive and well'. ey getr kvikr kú 'the living man always gets a cow' (kvikr 'alive'; kú, acc. of kýr). Wealth is useless to the dead. The second half can be read in more than one way: the fire may be the hearth burning on for a rich heir while the dead owner lies outside, or the rich man's comfort set against a poor man frozen at his door."
   },
   {
    "p": true,
    "v": true,
    "ln": 71,
-   "t": "Haltr ríðr hrossi,\nhiǫrð rekr handarvanr,\ndaufr vegr ok dugir;\nblindr er betri,\nen brendr séi:\nnýtr manngi nás.",
+   "t": "Haltr ríðr hrossi,\nhiǫrð rekr handarvanr,\ndaufr vegr ok dugir.\nblindr er betri,\nenn brendr sé:\nnýtr mangi nás.",
    "l": "A lame man rides a horse,\na handless man drives a herd,\na deaf man fights and avails;\nblind is better\nthan being burnt:\nno one has use of a corpse.",
    "i": "A lame man can ride, a one-handed man can herd, a deaf man can fight and hold his own; better blind than dead and burned — a corpse is no use to anyone.",
    "n": "On making the best of infirmity. Haltr 'lame'; handarvanr 'one-handed'; daufr 'deaf'; vegr ok dugir 'fights and avails'. blindr er betri en brendr 'blind is better than burnt (on the pyre)'. nýtr manngi nás 'no one has use of a corpse' (nás, gen. of nár). Any life beats death."
@@ -658,16 +658,16 @@
    "p": true,
    "v": true,
    "ln": 72,
-   "t": "Sonr er betri,\nþótt sé síð of alinn\nept genginn guma:\nsialdan bautasteinar\nstanda brauto nær,\nnema reisi niðr at nið.",
+   "t": "Sonr er betri,\nþótt sé síð of alinn\neptir genginn guma.\nsialdan bautarsteinar\nstanda brauto nær,\nnema reisi niðr at nið.",
    "l": "A son is better,\nthough he be born late,\nafter the man is gone;\nseldom do memorial-stones\nstand near the road,\nunless kinsman raise them for kinsman.",
    "i": "A son is a good thing, even one born late, after his father is gone; memorial stones rarely stand by the roadside unless a kinsman raises them for a kinsman.",
-   "n": "ept genginn guma 'after the departed man' (genginn 'gone, dead'). bautasteinar 'memorial-stones, standing stones'. reisi niðr at nið 'kinsman raise (a stone) for kinsman' (niðr 'kinsman'). Kin remember kin; a son keeps one's memory alive."
+   "n": "eptir genginn guma 'after the departed man' (genginn 'gone, dead'). bautarsteinar 'memorial-stones, standing stones'. reisi niðr at nið 'kinsman raise (a stone) for kinsman' (niðr 'kinsman'). Kin remember kin; a son keeps one's memory alive."
   },
   {
    "p": true,
    "v": true,
    "ln": 73,
-   "t": "Tveir ro eins heriar,\ntunga er hǫfuðs bani;\ner mér í heðin hvern\nhandar væni.",
+   "t": "Tveir ro eins heriar,\ntunga er hǫfuðs bani,\ner mér í heðin hvern\nhandar væni.",
    "l": "Two are a host against one;\nthe tongue is the head's slayer;\nunder every fur cloak\nI expect a hand.",
    "i": "Two men are an army against one; a man's own tongue is often the death of him; and under every cloak I reckon there's a fist.",
    "n": "A short, compressed four-line stanza (irregular). Tveir ro eins heriar 'two are a host against one'. tunga er hǫfuðs bani 'the tongue is the head's slayer' — rash words get men killed. í heðin hvern handar væni 'in every cloak, the likelihood of a hand (a fist/weapon)' — danger everywhere. Exact sense debated."
@@ -676,25 +676,25 @@
    "p": true,
    "v": true,
    "ln": 74,
-   "t": "Nótt verðr feginn,\nsá er nesti trúir:\nskammar ro skips rár;\nhverf er haustgríma;\nfiǫlð um viðrir\ná fimm dǫgom,\nen meira á mánaði.",
+   "t": "nótt verðr feginn,\nsá er nesti trúir.\nskammar ro skips rár.\nhverb er haustgríma.\nfiǫlð um viðrir\ná fimm dǫgom\nenn meira á mánaði.",
    "l": "Glad of night is he,\nwho trusts his stores:\nshort are a ship's yardarms;\nfickle is an autumn night;\nthe weather shifts much\nin five days,\nand more in a month.",
    "i": "The man with provisions laid by welcomes nightfall; a ship's yards are short (its quarters cramped); an autumn night is fickle, and the weather turns a great deal in five days — and far more in a month.",
-   "n": "An expanded, seafaring stanza. Nótt verðr feginn 'becomes glad of night' (feginn + dat.). nesti 'provisions'. skammar … skips rár 'short are a ship's yardarms'. hverf er haustgríma 'the autumn night is changeable' (a line Neckel brackets as an editorial insertion). fiǫlð um viðrir 'the weather changes much'. Foresight for the traveller."
+   "n": "An expanded, seafaring stanza. Nótt verðr feginn 'becomes glad of night' (feginn + dat.). nesti 'provisions'. skammar … skips rár 'short are a ship's yardarms'. hverb er haustgríma 'the autumn night is changeable' (hverb is a spelling of hverf). fiǫlð um viðrir 'the weather changes much'. Foresight for the traveller. The lines are separate sayings strung together."
   },
   {
    "p": true,
    "v": true,
    "ln": 75,
-   "t": "Veita hinn,\ner vetki veit;\nmargr verðr af ǫðrom api;\nmaðr er auðigr,\nannarr óauðigr,\nskylit þann vitka vár.",
-   "l": "He knows not,\nwho knows nothing;\nmany a one is made an ape by another;\none man is rich,\nanother not rich —\none should not blame him for that.",
-   "i": "The man who knows nothing doesn't even know it; many are made fools of by others; one man is rich and another poor — but no one should be blamed for that.",
-   "n": "A textually troubled stanza (Neckel marks it with a dagger). Veita hinn er vetki veit 'he who knows nothing does not know it' (veita = veit + -a; vetki 'nothing'). verðr af ǫðrom api 'is made an ape (fool) by another'. skylit þann vitka vár 'one should not blame him for it' — poverty is no fault. The last line's reading is uncertain."
+   "t": "Veita hinn,\ner vætki veit.\nmargr verðr af lǫðrom api.\nmaðr er auðigr,\nannarr óauðigr:\nskylit þann vítka vár.",
+   "l": "He knows not,\nwho knows nothing;\nmany a one is made an ape by wretches;\none man is rich,\nanother not rich:\none should not find fault with him for woe.",
+   "i": "The man who knows nothing doesn't even know it; many are made fools of by worthless people. One man is rich and another poor, and no one should be blamed for his misfortune.",
+   "n": "A difficult stanza. Veita hinn, er vætki veit 'he does not know it, who knows nothing' (veita = veit + -a; vætki 'nothing'). verðr af lǫðrom api 'is made an ape (a fool) by lǫðrar': the word is found nowhere else and is guessed to mean 'wretches, good-for-nothings' from related words such as lǫðrmenni. Many replace it with ǫðrom 'by others' or aurom 'by riches'. vítka is taken as a verb 'to blame', also found only here, and vár as 'woe'. Poverty is no fault."
   },
   {
    "p": true,
    "v": true,
    "ln": 76,
-   "t": "Deyr fé,\ndeyia frændr,\ndeyr siálfr it sama;\nen orztírr\ndeyr aldregi,\nhveim er sér góðan getr.",
+   "t": "Deyr fé,\ndeyia frændr,\ndeyr siálfr it sama;\nenn orztírr\ndeyr aldregi,\nhveim er sér góðan getr.",
    "l": "Cattle die,\nkinsmen die,\none dies oneself the same;\nbut glory\nnever dies,\nfor him who gets himself good repute.",
    "i": "Livestock die, kinsmen die, and you yourself will die; but one thing never dies — the good name a man leaves behind.",
    "n": "The most famous stanza of the poem, on the one thing that outlasts death: reputation. Deyr fé, deyia frændr 'cattle die, kinsmen die'. orztírr 'fame, word-glory'. deyr aldregi 'never dies'. hveim er sér góðan getr 'for whoever earns himself a good (name)'."
@@ -703,7 +703,7 @@
    "p": true,
    "v": true,
    "ln": 77,
-   "t": "Deyr fé,\ndeyia frændr,\ndeyr siálfr it sama;\nek veit einn,\nat aldri deyr:\ndómr um dauðan hvern.",
+   "t": "Deyr fé,\ndeyia frændr,\ndeyr siálfr it sama;\nek veit einn,\nat aldri deyr,\ndómr um dauðan hvern.",
    "l": "Cattle die,\nkinsmen die,\none dies oneself the same;\nI know one thing,\nthat never dies:\nthe verdict over each dead man.",
    "i": "Livestock die, kinsmen die, and you yourself will die; but I know one thing that never dies — the verdict passed on every dead man.",
    "n": "A twin of st. 76, from another angle: what survives is the dómr 'judgement, verdict' pronounced on a man once he is dead. ek veit einn, at aldri deyr 'I know one thing that never dies'. dómr um dauðan hvern 'the verdict over every dead man'. Together 76–77 are the poem's meditation on lasting fame."
@@ -712,16 +712,16 @@
    "p": true,
    "v": true,
    "ln": 78,
-   "t": "Fullar grindr\nsá ek fyr Fitiungs sonom:\nnú bera þeir vánar vǫl;\nsvá er auðr\nsem auga bragð:\nhann er valtastr vina.",
+   "t": "Fullar grindr\nsá ek fyr Fitiungs sonom:\nnú bera þeir vánar vǫl.\nsvá er auðr\nsem augabragð:\nhann er valtastr vina.",
    "l": "Full pens\nI saw before Fitiung's sons:\nnow they bear the beggar's staff;\nso is wealth\nas the blink of an eye:\nit is the most fickle of friends.",
    "i": "I once saw Fitiung's sons with pens full of cattle; now they carry the beggar's staff. Wealth is like the blink of an eye — the most fickle friend there is.",
-   "n": "Fullar grindr 'full folds/pens'. Fitiungs sonom 'the sons of Fitiung' (a name suggesting ‘the well-off’). vánar vǫl 'the staff of expectation', i.e. the beggar's staff. auðr … sem auga bragð 'wealth is as the twinkling of an eye'. valtastr vina 'the most unstable of friends'. Riches are the least reliable friend."
+   "n": "Fullar grindr 'full folds/pens'. Fitiungs sonom 'the sons of Fitiung' (a name suggesting ‘the well-off’). vánar vǫl 'the staff of expectation', i.e. the beggar's staff. auðr … sem augabragð 'wealth is as the twinkling of an eye'. valtastr vina 'the most unstable of friends'. Riches are the least reliable friend."
   },
   {
    "p": true,
    "v": true,
    "ln": 79,
-   "t": "Ósnotr maðr,\nef eignaz getr\nfé eða flióðs munoð:\nmetnaðr hánom þróaz,\nen manvit aldregi;\nfram gengr hann driúgt í dul.",
+   "t": "Ósnotr maðr\nef eignaz getr\nfé eða flióðs munoð,\nmetnaðr hánom þróaz,\nen manvit aldregi:\nfram gengr hann driúgt í dul.",
    "l": "The foolish man,\nif he gets to own\nwealth or a woman's love:\nhis pride swells,\nbut never his sense;\nhe strides on stoutly in his delusion.",
    "i": "When a foolish man comes into wealth or wins a woman's love, his conceit swells but his sense never does — and on he strides, deep in his own delusion.",
    "n": "eignaz getr 'gets to own' (eignaz middle 'to acquire'). flióðs munoð 'a woman's love/desire' (flióð 'woman'; munoð 'love'). metnaðr … þróaz 'pride swells' (þróaz 'to thrive, grow'). fram gengr … driúgt í dul 'strides on stoutly in delusion' (dul 'self-delusion'). A closing portrait of folly puffed up by fortune — a fit end to the Gestaþáttr."

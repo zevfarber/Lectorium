@@ -4187,3 +4187,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Counted again by script on a modern-spelling text: 23 kāf in Qurʾān 2:282, the most of any verse; 16 mīm in 11:48; no 'Allāh' in suras 54–56 apart from the opening formula.
 - Looked up: every Qurʾān reference in the notes; Ibn Kathīr on 5:87 (Ibn Maẓʿūn, with ʿAlī; not under al-Ḍaḥḥāk or Qatāda by name). By the drafter: al-Bukhārī 5003 and 3758, al-Baghawī on 5:116, al-Qurṭubī on 4:125. From memory: al-Ḍaḥḥāk and Qatāda as early commentators.
 - Nothing waits on the owner. Night 449 (from P1422L05) is next.
+
+## Night 449 (P1422L05–P1423L10, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page; no misprint corrected.
+- P1422L13, L16, L20 وخلق: read khalaqa, 'He created', since the numbers and duals after it are accusative; God is named only at L22.
+- P1422L18 وهي بارد يابس: masculine after a feminine. Kept, with a note. P1423L07 الباطنية and علي with dots: kept.
+- P1423L01 mukhkh: 'marrow', beside bone and skin; 'brain' is possible, and the note says so.
+- Adam's breast, head and legs from three soils: no source found, and the note claims none.
+- Looked up on review, in modern reference pages: balgham from Greek phlegma; the vital spirit in the heart and the psychical in the brain (Galen); the Kaʿba as the middle of the earth. By the drafter: the saying on the two sciences, al-Ṭabarī on 2:31, Qurʾān 86:7, Muslim 1007, Ibn al-Qayyim on the 248 bones, Ibn al-Nafīs on the six guts and the inward powers. From memory: the liver as the seat of the natural spirit.
+- Nothing waits on the owner. Night 450 (from P1423L11) is next.

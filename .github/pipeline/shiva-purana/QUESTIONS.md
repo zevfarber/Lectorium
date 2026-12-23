@@ -159,3 +159,7 @@
   v. 27 कांतासुखावहम्: a small dot over ता is taken for a speck.
   Print kept and translated, the likely reading only in the note: v. 24 देवा (देव or देवो), v. 38 देवाथ (देवार्थम्).
   Sense uncertain, marked "[?]": v. 13 विनये (the translation follows a genitive, विनयस्य), v. 17 उपकृत्कृत्रिमं (taken as two neuters said of a friend, the helper and the sham). Open choices, told in the notes: v. 4 तत्त्वं (tattvam or tat tvam), v. 12 स्त्रीणां कुलस्य, v. 21 मित्र (vocative or locative).
+- 2026-12-23 · shiva-purana-029 (Pārvatī 18): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 36 सुलावण्यानिधि- → सुलावण्यनिधि-; spacing only: vv. 2, 6, 15, 16, 19, 23, 41, colophon.
+  v. 19 महादेवस् (nominative; perhaps महादेवात्): the literal line follows the print, the idiomatic line gives the fear to Smara, "[?]".
+  Sense uncertain, marked "[?]": v. 9 कालदीपिका, v. 37 अध्यासात्, v. 45 पर्य्यंकासादनं. Open choices, told in the notes: v. 14 वशीशो, v. 29 विवृण्वती, v. 38 whose garment.
+  v. 25 (note): the names of the five arrows (Satī 3.12) were read in the OCR only; check them on the leaf when part 083 is established.

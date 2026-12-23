@@ -120,3 +120,14 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | gilla / ara | lad / charioteer | lad / charioteer |
 | fír fer | truth of-men | fair play (note: the rule of single combat) |
 | tarb / Dond Cualnge | bull / Brown-one of-Cúailnge | bull / the Brown Bull of Cúailnge |
+| omm (maith omm) | indeed | true enough / indeed |
+| rath ocus tidnacul | grace and giving | favours and gifts |
+| (ar) (ban)tincur mná | (on) goods of-a-wife / woman-goods | (living on) a wife’s own goods |
+| coibche | bride-gift | bride-gift (what the man pays; here Medb pays it) |
+| eneclann / díri | honour-price / compensation | honour-price / fine |
+| cumal | slave-woman | slave-woman (note: also a unit of value) |
+| cóiced | a fifth | province |
+| amus / rígamus | mercenary / royal-mercenary | soldier / king’s fighter |
+| findruine | findruine | findruine (left in Irish; a pale precious metal) |
+| Crúachu, Crúachan | Crúachu / Crúachan | Crúachu / Crúachan (as the line has it) |
+| maith (noun), seóit, móine, indmassa | goods; treasures, possessions, wealth | wealth; treasures, goods, riches |

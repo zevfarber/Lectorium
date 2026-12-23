@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 16:12 UTC_
+_Last changed: 2026-12-23 16:21 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 40 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 41 of 464 parts published
 
 ## The Nights run
 
@@ -62,6 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
 - **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
+- **Hávamál** (`havamal`) — 4 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
 - **The Idalion Bronze Tablet** (`idalion`) — 1 parts published
 - **The Tale of Aqhat** — 1 part(s) published; one excerpt published; the rest waits for a usable edition of the tablets
@@ -77,7 +78,6 @@ Each work needs an entry in `works.json` (see `.github/pipeline/README.md`, "Bac
 Texts whose edition or digital file is not recorded or may not be used commercially (`.github/pipeline/text-sources.json`; see the pipeline README, "Source records"). Parts that were live when the problem was found stay up until the owner decides; new parts are withheld.
 
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** — 17 part(s) live, 0 withheld: Needs the University of Tokyo's permission, or a free scan of the same printing.
-- **Hávamál** — 4 part(s) live, 0 withheld: Needs a scan of the 1914 book without a non-commercial mark.
 - **The Azatiwada Inscription (Karatepe)** — 4 part(s) live, 0 withheld: Needs the corpus editor's permission; no edition before 1930 exists.
 - **The Azatiwada Inscription (Karatepe), Phoenician** — 1 part(s) live, 0 withheld: Needs the editors' permission, or a reading from photographs we may use; no edition before 1930 exists.
 - **The Tale of Aqhat** — 1 part(s) live, 0 withheld: Needs a publisher's permission; no edition before 1930 exists.
@@ -122,7 +122,6 @@ Every other work in the library (`stories.json`), with its number of published p
 | Middle Welsh | The Four Branches of the Mabinogi | 14 |
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
-| Old Norse | Hávamál | 4 |
 | Old Persian | The Behistun Inscription of Darius | 23 |
 | Old Spanish | The Song of the Cid | 51 |
 | Pali | The Dhammapada | 27 |

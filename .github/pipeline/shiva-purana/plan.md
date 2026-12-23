@@ -25,7 +25,7 @@
 | shiva-purana-019 | The quarrel of Kṣuva and Dadhīca |  | published |
 | shiva-purana-020 |  |  | published |
 | shiva-purana-021 |  |  | published |
-| shiva-purana-022 |  |  | todo |
+| shiva-purana-022 |  |  | established |
 | shiva-purana-023 |  |  | todo |
 | shiva-purana-024 |  |  | todo |
 | shiva-purana-025 |  |  | todo |

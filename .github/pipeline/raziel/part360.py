@@ -182,7 +182,7 @@ U = [
  "sha'arei verakhot, sha'arei farnasa ve-khalkala.",
  "gates of blessings, gates of livelihood and sustenance.",
  "the gates of blessings, the gates of livelihood and sustenance.",
- "After the gifts of the spirit, the plain need to make a living. The 'gates of livelihood' are named too in a passage on the Messiah printed with the mystical book Heikhalot Rabbati (33:5 in Wertheimer's edition), where they are shut in the hard years before he appears.", {}),
+ "After the gifts of the spirit, the plain need to make a living. פרנסה is the everyday Hebrew word for making a living, and כלכלה, from the verb 'to feed, to provide for', means much the same.", {}),
 ("ותכתביני בספר החיים עם הצדיקים,",
  "וְתִכְתְּבֵינִי בְּסֵפֶר הַחַיִּים עִם הַצַּדִּיקִים",
  "Ve-tikhteveni be-sefer ha-chayyim im ha-tsaddikim,",

@@ -1,0 +1,70 @@
+{
+ "story": "kebra-nagast-ch71",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 6,
+ "generated": "2026-12-23T09:58:21Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1532,
+   "heard": "7 à Hadoob, et vous êtes Mariam et vous êtes David.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰብዓ ወአሐዱ ፡ በእንተ ፡ ማርያም ፡ ወለተ ፡ ዳዊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "Et vous avez pu voir que tu as appris le nom de Mariam,  et que tu as appris le nom de Josephine et le nom de Hulotu.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተዝኬ ፡ ተዐውቀ ፡ ከመ ፡ ማርያም ፡ ወለተ ፡ ዳዊት ፡ ይእቲ ፡ ወዮሴፍኒ ፡ ወልደ ፡ ዳዊት ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.125,
+   "heard": "Et au bout de l'heure, il n'a pas été mis à la maîtrise, et il a été mis à la maîtrise et il n'a pas été mis à la maîtrise...",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወበእንተዝ ፡ ተፍኅረት ፡ ማርያም ፡ ለዮሴፍ ፡ ዘመዳ ፡ በከመ ፡ ተብህለ ፡ በወንጌል ፡ ኦዮሴፍ ፡ ወልደ ፡ ዳዊት ፡ ኢትፍራህ ፡ ነሢኦታ ፡ ለምርያም ፡ ፍኅርትከ ፡ እስመ ፡ ዘይትወለድ ፡ እምኔሃ ፡ እመንፈስ ፡ ቅዱስ ፡ ቃለ ፡ እግዚኣብሔር ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1243,
+   "heard": "Je veux que tu puisses dire ça et tout de même que tu replacing les femmes, les enfants et les enfants avec une nee d'étrache de l'eau.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወተወልደ ፡ እምኔሃ ፡ እግዚኣብሔር ፡ ቃል ፡ ብርሃን ፡ ዘእምብርሃን ፡ አምላክ ፡ ዘእምአምላክ ፡ ወልድ ፡ እምአብ ፡ ዘመጽአ ፡ ወአድኀነ ፡ ፍጥረቶ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1359,
+   "heard": "Ammé d'Acival, Walam Saytan, Walam Utbalana,  la culine Allama Nabotu,  sahab b'Nababu,  waragana,  wstasamayat mambaroukama,  nukumawaristu.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እምእደ ፡ ሲኦል ፡ ወእምሰይጣን ፡ ወእሞት ፡ ባልሐነ ፡ ለኵልነ ፡ እለ ፡ አመነ ፡ ቦቱ ፡ ሰሐበነ ፡ ኀበ ፡ አቡሁ ፡ ወአዕረገነ ፡ ውስተ ፡ ሰማያት ፡ መንበሩ ፡ ከመ ፡ ንኩን ፡ መዋርስቲሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "As-summa wu'utum aff kare sab wu'utu walu tu y'edal usibad isqal alam amin.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ ውእቱ ፡ መፍቀሬ ፡ ሰብእ ፡ ውእቱ ፡ ወሎቱ ፡ ይደሉ ፡ ስብሐት ፡ እስከ ፡ ለዓለም ፡ አሜን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

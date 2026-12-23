@@ -1,0 +1,178 @@
+{
+ "story": "kebra-nagast-ch66",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 18,
+ "generated": "2026-12-23T09:52:25Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.161,
+   "heard": "C'est ça, les deux bains d'entretemps, Christos.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ወስድስቱ ፡ በእንተ ፡ ትንቢተ ፡ ክርስቶስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Qu'est-ce qui s'est passé ?",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "እስመ ፡ ሰሎሞን ፡ ብሂል ፡ በስዉር ፡ ነገር ፡ በፍካሬ ፡ ትንቢት ፡ ክርስቶስ ፡ ብሂል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et vous pouvez aussi les rendre à la maison avec vous, le Christ, pour que vous puissiez s'occuper de la maison de Christian.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ሰሎሞን ፡ ሐነጸ ፡ ቤተ ፡ እግዚኣብሔር ፡ ከማሁ ፡ ክርስቶስኒ ፡ አንሥአ ፡ ወረሰየ ፡ ሥጋሁ ፡ ቤተ ፡ ክርስቲያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1473,
+   "heard": "Sous-titres par Sous-Titres",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ይቤሎሙ ፡ ለአይሁድ ፡ ንሥትዎ ፡ ለዝንቱ ፡ ቤት ፡ ወበሠሉስ ፡ ዕለት ፡ አሐንጾ ፡ እስመ ፡ ይቤሎሙ ፡ በእንተ ፡ ቤተ ፡ ሥጋሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "qui s'occupe d'une somme et qu'elle ne va pas faire des choses, pour le pouvoir et la Mahaynée de l'Education donnait l'Ironie, si ça ne s'occupe pas d'une somme et qui ne va pas faire des choses, pour le pouvoir et la Mahaynée de l'Education donnait l'Ironie.  Voilà c'est tout pour tout le monde !  À bientôt !",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ሰሎሞን ፡ አብዝኀ ፡ አንስተ ፡ እምሕዝበ ፡ ነኪር ፡ በእንተ ፡ ሥኖን ፡ ወላሕዮን ፡ ወበአምስሎ ፡ አፍቅሮ ፡ ፍትወታት ፡ ከማሁ ፡ ክርስቶስኒ ፡ አስተጋብአ ፡ እምሕዝበ ፡ ነኪር ፡ እለ ፡ አልቦሙ ፡ ሕግ ፡ እለ ፡ አምኑ ፡ ቦቱ ፡ ዘአልቦ ፡ ቈላፈ ፡ ወአልቦ ፡ አረማዌ ፡ ወአልቦ ፡ ገብረ ፡ ወአይሁዳዌ ፡ ወአልቦ ፡ ነባሬ ፡ ወአግዓዜ ፡ ኵሎሙ ፡ አስተጋብአ ፡ ውስተ ፡ መንግሥተ ፡ ሰማያት ፡ በሥጋሁ ፡ ወደሙ ። ወበመሓልየ ፡ መሓልይሂ ፡ ለሊሁ ፡ ሰሎሞን ፡ ሐለየ ፡ እንዘ ፡ ይብል ፡ ዐራቱ ፡ ለሰሎሞን ፡ ስሳ ፡ ኀያላን ፡ ዐውዳ ፡ ኵሎሙ ፡ ምሁራነ ፡ ቀትል ፡ እኁዛነ ፡ አስይፍት ፡ ብእሲ ፡ ብእሲ ፡ ዲበ ፡ መንቅዕቱ ፡ ሰይፈ ፡ ያነብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1317,
+   "heard": "S'il s'est passé le jour pour lesquels il a été dévoué, il a été prudent et prudent pour lesquels il a été réveillé.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ስሳ ፡ ብሂል ፡ በኆልቈ ፡ አርእስተ ፡ አበው ፡ ጻድቃን ፡ ወነቢያት ፡ ወሐዋርያት ፡ ወሰማዕት ፡ ወመሀይምናን ፡ ወቅዱሳን ፡ ወመነኮሳት ፡ እለ ፡ የአብይዎ ፡ ለኅሊና ፡ እኩይ ፡ ፀብአ ፡ ሰይጣን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "Le pays de l'Etat a été réveillé par le pays de l'Etat,  et le pays de l'Etat a été réveillé par le pays de l'Etat.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሰይፍሂ ፡ ይተረጐም ፡ ቃለ ፡ መጻሕፍት ፡ ከመ ፡ መላጼ ፡ በሊኅ ፡ ዘርቱዕ ፡ ይመትር ፡ ቃለ ፡ እግዚኣብሔር ፡ ከማሁ ፡ ይመትሩ ፡ እምልቦሙ ፡ ድንጋፄ ፡ ለያልይ ፡ ዘሕልመ ፡ ሐሰት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1536,
+   "heard": "et la retenue de la Chambre de Salaamouna a été recueillie par la christe de Christ.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወዐራተ ፡ ሰሎሞንሰ ፡ ምስካቡ ፡ ይተረጐም ፡ በቤተ ፡ ክርስቲያኑ ፡ ለክርስቶስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et les paroles de la Chambre de l'Avec et de la Chambre de l'Avec et de l'Avec sont en train de bienvenue.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ሐለየ ፡ እንዘ ፡ ይብል ፡ መጾረ ፡ ገብረ ፡ ለርእሱ ፡ ንጉሥ ፡ ሰሎሞን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1663,
+   "heard": "Mais il n'y a pas de travail, comme Christos le psaiseur.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወዝንቱሂ ፡ ተተርጐመ ፡ ከመ ፡ ክርስቶስ ፡ ለብሰ ፡ ሥጋነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1363,
+   "heard": "Salomon Bihil, benagre le brevet en Christos Bihil.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ሰሎሞን ፡ ብሂል ፡ በነገረ ፡ ዕብራዊያን ፡ ክርስቶስ ፡ ብሂል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1277,
+   "heard": "Et vous avez bien pu voir que vous avez été très heureux pour votre enfant,  et que vous avez été très heureux pour votre enfant,  et que vous avez été très heureux pour votre enfant.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአብዳንሰ ፡ አይሁድ ፡ ያመስልዎ ፡ ለቃለ ፡ ዳዊት ፡ ዘተብህለ ፡ በእንተ ፡ ሰሎሞን ፡ ወልዱ ፡ እግዚኣብሔር ፡ ይቤለኒ ፡ ወልድየ ፡ አንተ ፡ ወአነ ፡ ዮም ፡ ወለድኩከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1245,
+   "heard": "Il est mené à séparer le farewell à lamade d'Arabien et l'al-Faisie.  Et je l'ai noirci de cette ceci.  Je l'ai mis au centre pour les uns et les autres.  Je l'ai placée au centre pour l'entre-où a credi.  Je l'ai fais au centre pour la même chose.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "እግዚኦ ፡ ኵነኔከ ፡ ሀቦ ፡ ለንጉሥ ፡ ወጽድቅከ ፡ ለወልደ ፡ ንጉሥ ፡ ከመ ፡ ይኰንኖሙ ፡ ለሕዝብከ ፡ በጽድቅ ፡ ወለነዳያኒከኒ ፡ በፍትሕ ፡ ወየሐዩ ፡ ወይሁብዎ ፡ እምወርቀ ፡ ዐረብ ፡ ወዘልፈ ፡ ይጼልዩ ፡ በእንቲአሁ ፡ ወኵሎ ፡ አሚረ ፡ ይድኅርዎ ፡ ወይከውን ፡ ምስማከ ፡ ለኵሉ ፡ ምድር ፡ ውስተ ፡ አርእስተ ፡ አድባር ፡ ወይነውኅ ፡ እምአርዝ ፡ ፍሬሁ ፡ ወይበቍል ፡ ውስተ ፡ ሀገር ፡ ከመ ፡ ሣዕረ ፡ ምድር ፡ ወይከውን ፡ ቡሩክ ፡ ስሙ ፡ ለዓለም ፡ እምቅድመ ፡ ፀሐይ ፡ ሀሎ ፡ ስሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "et le jour que vous avez croissé le nom de ma mère,  vous avez approuvé le nom de la femme qui a été à l'enquête de votre mari.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወለድኩከ ፡ እምከርሥ ፡ እምቅድመ ፡ ኮከበ ፡ ጽባሕ ፡ መሐለ ፡ እግዚኣብሔር ፡ ወኢይኔስሕ ፡ አንተ ፡ ካህኑ ፡ ለዓለም ፡ በከመ ፡ ሢመቱ ፡ ለመልከ ፡ ጼዴቅ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1267,
+   "heard": "En plus, vous avez été élu par le Christ qui est venu vous dire que vous avez été venu vous dire que vous avez été venu vous dire que vous avez été venu.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ወዘይመስሎ ፡ ትንቢት ፡ ዘበእንተ ፡ ክርስቶስ ፡ ዘተነበየ ፡ ዳዊት ፡ ይብሉ ፡ አብዳን ፡ ዕዉራነ ፡ ልብ ፡ አይሁድ ፡ ይቤ ፡ ዳዊት ፡ ውስተ ፡ ርእሰ ፡ መጽሐፉ ፡ በእንተ ፡ ሰሎሞን ፡ ወልዱ ፡ ዘተናገረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "Zantayibluayhudwaya Maslo Lakristos basalumunbama kusisimbatababawaladawit basaqaa",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ዘንተ ፡ ይብሉ ፡ አይሁድ ፡ ወያመስልዎ ፡ ለክርስቶስ ፡ በሰሎሞን ፡ በመኵሴ ፡ ስም ፡ በጥበብ ፡ ወበወልደ ፡ ዳዊት ፡ በሥጋ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1231,
+   "heard": "Et vous pouvez bien savoir que le roi de la chête est aussi dur que parce que le roi de la chête est trop dur et que la chête n'est pas très bien porté.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ እምድኅረ ፡ አእመሩ ፡ እለ ፡ እምድኅረ ፡ ዳዊት ፡ ወሰሎሞን ፡ ኤልያስ ፡ ወኤልሳዕ ፡ ጸሐፉ ፡ ኀጢአቶ ፡ ለሰሎሞን ፡ ውስተ ፡ መጽሐፈ ፡ ነገሥት ፡ ከመ ፡ ያስተኀፍርዎሙ ፡ ለአይሁድ ፡ ዕዉራነ ፡ ልብ ፡ ጸራ ፡ ለጽድቅ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1267,
+   "heard": "Il se dialecte du Monde et il y a des commandes.  Il se welda sous le nom de la Lée contre la Léonie et du Monde.  Il a créé des commandes pour la championnat fatigués au Abbas de la République.  Il s'estpellé un jour en poursuivant un combat par la Léonie sä et le Monde en Khших.  Il y a 4 cas.  Il s'estpellé un jour en poursuivant une restauration et les commandes ont been déclarés.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወሰሎሞንሰ ፡ ንጉሥ ፡ ወልደ ፡ ዳዊት ፡ ንጉሥ ፡ ወነቢይ ፡ ወለሊሁኒ ፡ ንጉሥ ፡ ወነቢይ ፡ ውእቱ ፡ ወበጥበብ ፡ ተነበየ ፡ ዘበእንተ ፡ ክርስቶስ ፡ ብዙኀ ፡ አምሳለ ፡ ወበእንተ ፡ ቤተ ፡ ክርስቲያን ፡ ወጸሐፈ ፡ አርባዕቱ ፡ መጽሐፈ ፡ ትንቢቱ ፡ ወተኆለቈ ፡ ምስለ ፡ አብርሃም ፡ ይስሐቅ ፡ ወያዕቆብ ፡ ወዳዊት ፡ አቡሁ ፡ በመንግሥተ ፡ ሰማያት ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -131,3 +131,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | findruine | findruine | findruine (left in Irish; a pale precious metal) |
 | Crúachu, Crúachan | Crúachu / Crúachan | Crúachu / Crúachan (as the line has it) |
 | maith (noun), seóit, móine, indmassa | goods; treasures, possessions, wealth | wealth; treasures, goods, riches |
+| Dond Cualnge (after its first naming) | the-Brown-one of-Cúailnge | the Brown Bull of Cúailnge, the Brown Bull (Donn Cúailnge only where the name itself is given) |
+| echlach | messenger | messenger |
+| samaisc | heifer | heifer |
+| sét | treasure | treasure |
+| ar áis / ar écin | by consent / by force | freely / by force |
+| trícha cét | thirty hundred | district (note once: thirty hundreds) |
+| carpat tri secht cumal | a chariot of-three seven slave-women | a chariot to the value of three times seven slave-women |

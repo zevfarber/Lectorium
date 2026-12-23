@@ -169,3 +169,7 @@
 - 2026-12-23 · shiva-purana-031 (Pārvatī 20): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 7 वाडवांतकमार्षं → वाडवां तमकार्षं (क and म transposed; or वाडवं तमकार्षं), our guess from the sense and vv. 8 and 16, marked "[?]"; v. 10 संतूय → संस्तूय; spacing only: v. 2 सर्वतोविफलस्, v. 10 यथा विधि.
   Probable, the translation follows the likely reading and the note says so: v. 17 क्रोधी (क्रोधो, as in vv. 14 and 18).
   Sense uncertain, marked "[?]": v. 19 नोपैति चांतरम् ('finds no way out'). Open choice, told in the note: v. 15 whether शंकरेच्छया goes with पीडितैः or with what Brahmā did.
+- 2026-12-23 · shiva-purana-032 (Pārvatī 21): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 13 अथात्ब्रवीत् → अथाब्रवीत्, वुबोध → बुबोध; v. 23 अगमंस्त्वरा → अगमस्त्वरा, त्व → त्वं; v. 28 करष्यति → करिष्यति; spacing only: v. 30 इत्याकर्ण्यवचस्ते, v. 32 श्रुतिरेषासनातनी.
+  Irregular, kept and told in the note: v. 8 शैलेशो सुतां, v. 9 मा … अरोदीः, v. 20 तदाविष्टो, v. 23 त्वरा for त्वरया, v. 41 अनूत्तमम्.
+  Sense uncertain, marked "[?]": v. 26 यदध्वंसीत् (what he destroyed is not said; perhaps her pride). Open choices, told in the notes: v. 7 ततः, v. 12 धरात्मजा, v. 18 अदीनसत्त्वा, v. 29 हठात्.
+  The `about` tells of chapters 26 to 28 from the OCR only; check it when parts 037 to 039 are established.

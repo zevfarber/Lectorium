@@ -26147,7 +26147,7 @@
    },
    {
     "lemma": "sam-ā-yā",
-    "gloss": "come (past participle samāyāta; nom. pl. m.): only the first syllable sa- is in this token, the print splitting the word"
+    "gloss": "come (past participle samāyāta; nom. pl. m.): only the first syllable sa- is in this printed word, the print splitting the word"
    }
   ]
  },
@@ -26156,7 +26156,7 @@
   "morph": [
    {
     "lemma": "sam-ā-yā",
-    "gloss": "come (past participle samāyāta; nom. pl. m.): the rest of the word begun in the previous token; print doubles s"
+    "gloss": "come (past participle samāyāta; nom. pl. m.): the rest of the word begun in the previous printed word; print doubles s"
    },
    {
     "lemma": "Sanaka",
@@ -26297,7 +26297,7 @@
    },
    {
     "lemma": "utsava",
-    "gloss": "festival: only the first syllables utsa- are in this token, the print splitting the word (utsa + va)"
+    "gloss": "festival: only the first syllables utsa- are in this printed word, the print splitting the word (utsa + va)"
    }
   ]
  },
@@ -26306,7 +26306,7 @@
   "morph": [
    {
     "lemma": "utsava",
-    "gloss": "festival: the last syllable -va of the word begun in the previous token"
+    "gloss": "festival: the last syllable -va of the word begun in the previous printed word"
    },
    {
     "lemma": "sam-yu",
@@ -26411,7 +26411,7 @@
    },
    {
     "lemma": "sūkti",
-    "gloss": "fine saying: only the first syllable sū- is in this token, the print splitting the word (sū + kti)"
+    "gloss": "fine saying: only the first syllable sū- is in this printed word, the print splitting the word (sū + kti)"
    }
   ]
  },
@@ -26420,7 +26420,7 @@
   "morph": [
    {
     "lemma": "sūkti",
-    "gloss": "well-said speech: the rest of the word begun in the previous token (first member)"
+    "gloss": "well-said speech: the rest of the word begun in the previous printed word (first member)"
    },
    {
     "lemma": "kṛt",
@@ -26559,23 +26559,6 @@
    {
     "lemma": "anu-i",
     "gloss": "filled, accompanied (past participle anvita; nom. pl. m.)"
-   }
-  ]
- },
- "प्रभुदर्शनसंतुष्टा": {
-  "reading": "prabhu-darśana-saṃtuṣṭāḥ",
-  "morph": [
-   {
-    "lemma": "prabhu",
-    "gloss": "lord (first member)"
-   },
-   {
-    "lemma": "darśana",
-    "gloss": "sight"
-   },
-   {
-    "lemma": "sam-tuṣ",
-    "gloss": "satisfied (past participle saṃtuṣṭa; nom. pl. m.; -āḥ lost before v-)"
    }
   ]
  },
@@ -27578,23 +27561,6 @@
    {
     "lemma": "atha",
     "gloss": "then, moreover"
-   }
-  ]
- },
- "त्रिवर्णरूपः": {
-  "reading": "tri-varṇa-rūpaḥ",
-  "morph": [
-   {
-    "lemma": "tri",
-    "gloss": "three (first member; the print's first letter is broken, vi- 'dis-' not quite excluded)"
-   },
-   {
-    "lemma": "varṇa",
-    "gloss": "class, colour"
-   },
-   {
-    "lemma": "rūpa",
-    "gloss": "form, appearance (nom. sg. m.)"
    }
   ]
  },
@@ -28993,19 +28959,6 @@
    }
   ]
  },
- "यंशिवं": {
-  "reading": "yaḥ śivam",
-  "morph": [
-   {
-    "lemma": "yad",
-    "gloss": "who (nom. sg. m.; the print has यं for yaḥ)"
-   },
-   {
-    "lemma": "Śiva",
-    "gloss": "Śiva (acc. sg. m.)"
-   }
-  ]
- },
  "सुरसामान्यमुद्दिश्य": {
   "reading": "sura-sāmānyam uddiśya",
   "morph": [
@@ -29488,15 +29441,6 @@
    {
     "lemma": "kula",
     "gloss": "race, family (nom. sg. m. here; -aḥ + m- → -o m-)"
-   }
-  ]
- },
- "मत्त्वा": {
-  "reading": "mattvā",
-  "morph": [
-   {
-    "lemma": "man",
-    "gloss": "having thought (gerund; the print has मत्त्वा, perhaps for matvā)"
    }
   ]
  },
@@ -76656,6 +76600,49 @@
    {
     "lemma": "prasāda-tas",
     "gloss": "through grace (-tas suffix)"
+   }
+  ]
+ },
+ "प्रभुदर्शनसंतुष्टाः": {
+  "reading": "prabhu-darśana-saṃtuṣṭāḥ",
+  "morph": [
+   {
+    "lemma": "prabhu",
+    "gloss": "lord (first member)"
+   },
+   {
+    "lemma": "darśana",
+    "gloss": "sight"
+   },
+   {
+    "lemma": "sam-tuṣ",
+    "gloss": "satisfied (past participle saṃtuṣṭa; nom. pl. m.)"
+   }
+  ]
+ },
+ "विवर्णरूपः": {
+  "reading": "vi-varṇa-rūpaḥ",
+  "morph": [
+   {
+    "lemma": "vivarṇa",
+    "gloss": "without class, base; colourless (vi- + varṇa)"
+   },
+   {
+    "lemma": "rūpa",
+    "gloss": "form, appearance (nom. sg. m.; bahuvrīhi: whose form is …)"
+   }
+  ]
+ },
+ "यश्शिवं": {
+  "reading": "yaḥ śivam",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "who (nom. sg. m.; -ḥ + ś- → -ś ś-)"
+   },
+   {
+    "lemma": "Śiva",
+    "gloss": "Śiva (acc. sg. m.)"
    }
   ]
  }

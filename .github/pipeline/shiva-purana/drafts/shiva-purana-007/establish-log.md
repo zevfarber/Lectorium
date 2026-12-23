@@ -16,7 +16,7 @@
   A real anusvāra is a separate round dot. That is why v. 35 is **वेदमार्गं**, read at 5x: the dot stands clear of the reph.
 - **Word division as printed**, including spaces that fall inside a word (as in 002's `गणाश्शैवा स्तत्रत्या`):
   v. 2 `सिद्धास्स मायातास्…`, v. 4 `तेषामुत्स वसंयुतः`, v. 5 `तत्रागात्सू क्तिकृन्मुने`, v. 23 `रुद्रो महा प्रभुः` (line-initial महा followed by a space),
-  v. 41 `वेदसृट् शिव तत्त्ववित्` (wide gap). Joined as printed: `बहवोजनाः` (v. 19), `रेरेशठ` (v. 21), `यंशिवं` (v. 37, no gap at 5x), `मनिंदंतं` (v. 41),
+  v. 41 `वेदसृट् शिव तत्त्ववित्` (wide gap). Joined as printed: `बहवोजनाः` (v. 19), `रेरेशठ` (v. 21), `मनिंदंतं` (v. 41),
   `यज्ञनिरतोयज्ञबाह्योहमेव` (v. 47), `सगणस्सययौ` (v. 51), `ब्राह्मणत्वादहंमते` (v. 31).
   The word split across the line end in v. 21 (`महा|मूढ`) is joined.
 - No avagraha, as printed: समाजोभूद्, परमोतिकृत्, लोलाक्षोति-, सोयं, शप्तोयं, -विष्टोभवन्, कोपिना, वर्णेष्वतीतोथ, ईश्वरोपि, यज्ञोहं, कोयं, सर्वोहमपि, दक्षोपि, शिवोपि, -परोभूत्.
@@ -44,3 +44,12 @@
 
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-007` → `PINNED shiva-purana-007 e8a2d400b442` (first run).
+
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0246–n0249; the places below then checked a second time by another reader. Corrected and re-pinned:
+- v. 7 `प्रभुदर्शनसंतुष्टाः` (n0247), not -संतुष्टा: a full visarga at the line end.
+- v. 18 `विवर्णरूपः` (n0247), not त्रिवर्णरूपः: the worn ring of व, unlike the त्रि of त्रिलोक- (v. 5). Unsure reading 2 is settled; the
+  translation changed, and what review.md says about tri-varṇa no longer applies.
+- v. 37 `यश्शिवं` (n0248), not यंशिवं: the श is doubled. The dot over य is about half the size of the one over वं, taken as a speck. No misprint.
+- v. 43 `मत्वा` (n0248), not मत्त्वा: a single त् and a worn व. Unsure reading 6 is settled; v. 19 does have मत्त्वा-.
+- v. 49 `निर्हृत्य`: the text stands, but the dot over नि is apart from the reph, which is complete without it: a speck, not the reph terminal.

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 13:52 UTC_
+_Last changed: 2026-12-23 13:53 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -41,7 +41,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 65 of 122 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 66 of 122 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 98 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
@@ -49,11 +49,11 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 28 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 29 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 436 nights published. Last log line: 2026-12-23T13:39Z (unattended) · Night 436 (P1399L08–P1401L04, 39 lines) · 36 units (2 verse blocks) · nothing skipped · 416 tokens · 1 slice, check_slice + val
+- **The Thousand and One Nights** — in progress: 436 nights published. Last log line: 2026-12-23T13:51Z (unattended) · Night 437 (P1401L05–P1402L20, 38 lines, 17 of them skipped) · 17 units, no verse kept · skipped under §0a: P1401L20–P1402L14 (p
 
 ## Not on any queue, not finished
 

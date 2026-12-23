@@ -4079,3 +4079,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1406L08 في الصحيح: the saying that follows is not known in these words from al-Bukhārī or Muslim, so the English is 'among the sound traditions', not the title of a book. The nearest words are the caliph ʿUmar's in Mālik's Muwaṭṭaʾ.
 - The Qurʾān references (3:97, 5:6, 6:88, 14:33, 21:73, 22:32, 24:37) were each looked up on review in an online Arabic text, used only to confirm the citations; so were the traditions in Abū Dāwūd and the Muwaṭṭaʾ.
 - Nothing waits on the owner. Night 440 is next.
+
+## Night 440 (P1406L11–P1408L07, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1407L11 الحديت → الحديث, clear on the scan. P1407L21 الوضوه → الوضوء: the last letter is a round blot without the tail that the hamza of الوضوء has elsewhere on the page. The archive reads ه; it may be a badly inked ء. The word is certain either way.
+- P1407L04–L08: she announces ten recommended practices and the list has eleven. The list agrees with Abū Shujāʿ's al-Ghāya wa-al-taqrīb, which also says ten; an online text of it, opened only to check this, lacks the wiping of the whole head (whether other copies have it was not checked). The number is kept as printed and the note says so.
+- P1407L22 ويؤمن is read yuʾammin (form II), 'makes safe'; form IV, yuʾmin, is possible with the same letters and much the same sense.
+- P1407L06 اللحيه and P1407L08 الموالاه have ه for ة: the edition's habit, kept.
+- P1407L21–L23, two sayings given as the Prophet's: the first half of the one is ʿUmar's in al-Ghazālī's Iḥyāʾ, and the other resembles a report about Moses in Ibn Abī Shayba (no. 47). Both were looked up on review and the notes say so.
+- The washing of the hands on waking is in al-Bukhārī (162) and Muslim (278), but only Muslim has 'three times'; the draft gave both without the distinction. Maymūna's report (al-Bukhārī 249) and the eight gates (Muslim 234) were looked up too.
+- The Qurʾān references (2:222, 5:6, 29:45, 114:5) were each looked up on review in an online Arabic text, used only to confirm the citations.
+- Nothing waits on the owner. Night 441 (P1408L08–P1410L05) is next, and is complete in the archive.

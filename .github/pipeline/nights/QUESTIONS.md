@@ -3906,3 +3906,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1378L06 كان صحبتهم ابليس: ṣuḥbatahum is read as an accusative used like a preposition, 'along with them', as elsewhere in the edition (وكان صحبته جماعة).
 - Qurʾān references looked up and confirmed: 3:185, 21:35, 29:57 (every soul shall taste of death); 9:129 (Lord of the mighty Throne); 73:20 (what is easy of the Qurʾān); 7:20 and 20:120 (the Devil's whispering).
 - Nothing waits on the owner. Night 426 is next.
+
+## Night 426 (P1378L10–P1380L16, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1379L21 ويضرف → ويصرف. At 600 ppi the dot touches the letter but is plain beside the undotted صرف of L16; ḍarafa gives no sense, and the spending of the money is the subject throughout.
+- `emend.json`: P1380L11 نتقوب → نتقوت. One dot below, none above; قوت stands three lines before, and Night 427 tells the same moment again with يتقوّتون به (P1380L20).
+- Kept as printed: P1379L02 ويجلى, read wa-yajlī al-surūra, 'and brings gladness to light'. The last letter is a clear undotted ى after ل, so ويجلب, 'and brings', would need more than a lost dot; the note names it as a possibility.
+- P1379L14 والقهوجيه is read al-qahwajiyya, plural, with ه for ة, a spelling habit and not a misprint.
+- Looked up: the Nilometer (octagonal column in a well, at the southern tip of al-Rawḍa) on the Egyptian monuments site and in a blog of the Berlin academy; the coming of coffee to Cairo (sixteenth century) in an online encyclopaedia. The father's words that the notes recall were checked against Night 425.
+- Nothing waits on the owner. Night 427 is next.

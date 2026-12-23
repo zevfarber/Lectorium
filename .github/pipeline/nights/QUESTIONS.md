@@ -4069,3 +4069,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks and strokes not taken as marks: P1410L07 a small ring over ان الجارية; P1411L03 a thin stroke over the م of القدوم and P1413L04 another over the ر of القدر with one below (all thinner than this type's vowels); P1414L01 a short dash over the second ايمان; P1414L02 over the ر of والقدر; P1417L07 over the ح of الْبَحْرِ. The small upright inside a final ى is not recorded, as before.
 - Words set without a visible gap are joined, as before (e.g. السعيدان, ولااقامة, زادالصباح, الّالحاجة, اميرالمؤمنين, فهوالوضوء, الفرضالمستغرق, منخوف, سُوَرالقرأن, هُوَالْغَفُوْرُ). In the night labels the gap is small in بعد الاربعمائة (P1412L01, P1415L01) and الليلة الرابعة (P1413L13); they are archived spaced, as earlier labels (see P1263L03), which `nights_index.py` also needs to read them. P1412L01 فلماكانت is solid.
 - Nothing waits on the owner.
+
+## Night 439 (P1405L06–P1406L10, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1405L16 واتياء → وايتاء (ītāʾu al-zakāti, the Qurʾān's phrase); P1405L21 فال → قال. Both are clear on the scan.
+- P1405L15 لّااله has a printed shadda on the lām: the n of an taken into it. The letters are as printed and the romanisation is an lā-ilāha.
+- P1405L19 يهد من is yahdimna, 'they pull down', divided in the wrong place: word spacing, so kept and noted, not in `emend.json`.
+- P1405L14, L17 السنن القائمة is 'the standing ordinances' as in Night 438: one English phrase for both senses, the practices he asks about and the night, day, sun and moon she answers with.
+- P1406L08 في الصحيح: the saying that follows is not known in these words from al-Bukhārī or Muslim, so the English is 'among the sound traditions', not the title of a book. The nearest words are the caliph ʿUmar's in Mālik's Muwaṭṭaʾ.
+- The Qurʾān references (3:97, 5:6, 6:88, 14:33, 21:73, 22:32, 24:37) were each looked up on review in an online Arabic text, used only to confirm the citations; so were the traditions in Abū Dāwūd and the Muwaṭṭaʾ.
+- Nothing waits on the owner. Night 440 is next.

@@ -1,0 +1,29 @@
+{
+ "story": "utka-s-zolotymi-yaytsami-b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 77,
+ "generated": "2026-12-23T18:13:19Z",
+ "status": "residue",
+ "rerolled": [
+  5,
+  46,
+  67
+ ],
+ "failed": [
+  {
+   "wer": 0.375,
+   "cpc": 0.0889,
+   "heard": "Если кто-то уточку съест, то царь будет.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 3,
+   "said": "«ежели кто ту уточку съест, тот царь будет.»"
+  }
+ ],
+ "residuePct": 1.3
+}

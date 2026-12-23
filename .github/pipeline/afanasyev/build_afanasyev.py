@@ -62,6 +62,15 @@ def main(tid):
                 out["mt"] = mt
             out["say"] = A.spoken(t, over).replace("\n", " ")
             out["tr"] = A.translit(A.modern_text(t, over))
+            # a number is a word (README, "Numbers are words"): the unit's numSay gives each figure's number
+            # word. In `say` it is hyphened onto the word after it, so the token count stays that of the page.
+            for fig, word in u.get("numSay", {}).items():
+                if out["say"].count(fig + " ") != 1:
+                    fail("unit %d: numSay figure %r must occur once, before a word" % (ui, fig))
+                out["say"] = out["say"].replace(fig + " ", word.replace(" ", "-") + "-")
+                out["tr"] = out["tr"].replace(fig + " ", A.translit(word) + " ")
+            if any(c.isdigit() for c in out["say"] + out["tr"]):
+                fail("unit %d: a figure in say/tr; give its number word in numSay" % ui)
             sents.append(out)
             ui += 1
             joined = ("\n" if b["kind"] == "verse" else " ").join(acc)

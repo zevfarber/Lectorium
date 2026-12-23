@@ -72,3 +72,6 @@ Confirmed as printed: v. 24 `यक्षेश्वरः`, `स्वकर�
 Every line read again independently on n0268–n0272. The seven corrections above are confirmed. One more difference:
 - v. 25 `नाभिचारा लौकिकाः`, not `नाभिचारा न लौकिकाः`: n0269 l. 15 ends `नाभिचारा`, l. 16 begins `लौकिकाः` (both margins checked at 2x); the Nag reprint
   has `न` there. A misprint of our printing (the pāda is a syllable short). Corrected to the print and re-pinned.
+
+## Correction after publication (2026-12-23)
+- vv. 38 `एवमुक्त्वा` (n0270), 70 `इत्युक्त्वा` (n0272), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

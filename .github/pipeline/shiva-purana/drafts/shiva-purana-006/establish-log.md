@@ -39,3 +39,7 @@
 2. v. 45 `स्थितम्`: it could be स्थिताम् if a faint ā-stroke is lost in the ink. I read what is visible.
 3. v. 71 `कार्योद्यतः`: the o-hook carries an extra stroke, which could be read as an anusvāra (कार्योंद्यतः). Read without it (see the सर्वे rule).
 4. v. 67 `मोदेतां`: a speck under द. It is taken as noise (not a halant).
+
+## Correction after publication (2026-12-23)
+- vv. 13, 25 `इत्युक्त्वा`, 32 `एवमुक्त्वा`, 62 `तथेत्युक्त्वा` (n0477, n0478, n0480), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
+- v. 25 `स`, not `से`: the stroke above स is loose, does not reach the headline and lacks the thick head of the e-sign (compare णे in the next word).

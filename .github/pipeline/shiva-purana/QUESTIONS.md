@@ -73,10 +73,18 @@
 - 2026-12-23 · shiva-purana-018 v. 14 and shiva-purana-011 v. 27: settled. Seen at 5x on n0272 and n0259, both have the half form of the क्त ligature
   (no right leg; compare the full one in भक्त on n0276, and भक्त्या on n0278), so the print reads शक्त्या and महाशक्त्या: no misprint. Both parts corrected,
   re-pinned, rebuilt; their misprint remarks are gone.
-- 2026-12-23 · gerunds misread in published parts (found while establishing 020; nothing changed yet). The print has a ligature of its own for क्त्वा (small ring
+- 2026-12-23 · gerunds misread in published parts (found while establishing 020). DONE 2026-12-23: all corrected, see the end of this entry. The print has a ligature of its own for क्त्वा (small ring
   at the left); conventions.md had taken it for क्ता. Every क्ता in the established texts that could be a gerund was looked at on the leaves. These have the ring, so
   the text should read -क्त्वा, not -क्ता; correct, re-pin, check notes, glosses and glossary, rebuild:
   001 vv. 14, 27, 33, 37, 39 (इत्युक्त्वा) · 003 v. 72 (इत्युक्त्वा) · 004 v. 37 (इत्युक्त्वाऽन्तर्हितस्तत्र) · 005 v. 40 (इत्युक्त्वा) ·
   006 vv. 13, 25 (इत्युक्त्वा), 32 (एवमुक्त्वा), 62 (तथेत्युक्त्वा) · 010 vv. 16 (इत्युक्त्वा), 42 (इत्थमुक्त्वा), 44 (भुक्त्वा), 64 (दक्षमुक्त्वाध्वरे) ·
   012 v. 36 (इत्युक्त्वाध्वरशालायाम्) · 016 v. 53 (एतदुक्त्वा) · 017 vv. 38 (एवमुक्त्वा), 70 (इत्युक्त्वा).
   Rightly -क्ता, leave: 001 v. 24, 003 v. 1, 005 v. 44, 009 vv. 18, 31, 38. In 006 v. 25 also check से, which looks like स with a speck.
+  Corrected the same day: each place looked at again on its leaf at 4x, and all 20 have the ring. Texts re-pinned, notes, glosses and glossary corrected, parts rebuilt. 006 v. 25
+  से is स with a loose stroke above it; now स. Two published parts outside the list repeated the old mistake and were put right too: the note at 002 v. 43 and
+  the gloss of एवमुक्ता in 009.
+- 2026-12-23 · shiva-purana-001 v. 14: the print has इत्युक्त्वा, but the speakers are the two friends (सखीभ्यां), so the sense would be plainer with इत्युक्ता. Kept as
+  printed, because a loose gerund with its doer in the instrumental is possible; the note says so.
+- 2026-12-23 · shiva-purana-010 v. 16: seen in passing, NOT changed: n0255 line 6 prints विष्ण्वादीन् and पृथक्पृथग्, both regular, where our text has विष्णवादीन् and
+  पृथकपृथग् and the note calls them oddities. The note says विष्णवा- recurs in vv. 28 and 43 (n0255 last line also shows विष्ण्वा-). To be corrected, and 010 compared
+  with its leaves throughout for ण्व and क्प.

@@ -53,3 +53,6 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-010` pinned on the first run (`1991260f9417`). The proofreading pass found `यज्ञशालांसु` (v. 56) and the file was corrected.
 It was re-pinned: `PINNED shiva-purana-010 26371e7d4c34`.
+
+## Correction after publication (2026-12-23)
+- vv. 16 `इत्युक्त्वा`, 42 `इत्थमुक्त्वा`, 44 `भुक्त्वा`, 64 `दक्षमुक्त्वाध्वरे` (n0255–n0257), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

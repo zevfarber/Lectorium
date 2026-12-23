@@ -44,3 +44,6 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-005` → first run `PINNED … d7cd1602af74`; after the proofreading pass
 (three fixes: v. 9 स्साप्रकृतिः, v. 10 मंत्रि, v. 51 ह्य) re-pinned `PINNED shiva-purana-005 d8098441bead`.
+
+## Correction after publication (2026-12-23)
+- v. 40 `इत्युक्त्वा` (n0476), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

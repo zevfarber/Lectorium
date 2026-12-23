@@ -66,3 +66,6 @@ established file did not match the print; corrected and re-pinned. These replace
 Confirmed as printed: v. 32 `जन्मनि जन्मानि` (a misprint not listed above; Nag has जन्मनि जन्मनि), v. 26 `तकिं` (Nag तत्किं), v. 35 `भविष्य ति`
 (Nag भविष्यति), v. 37 `शक्ति र्मम`, v. 22 `कस्समर्थोस्ति` (Nag यस्-), v. 54 `संहितं` (both), v. 48 `उद्युक्तं` (both).
 The broken व of `विधातव्या` is in v. 24, not v. 22.
+
+## Correction after publication (2026-12-23)
+- v. 53 `एतदुक्त्वा` (n0268), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

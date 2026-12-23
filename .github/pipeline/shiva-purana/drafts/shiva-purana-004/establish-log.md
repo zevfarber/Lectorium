@@ -35,3 +35,6 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-004` → `PINNED shiva-purana-004 62fbf21d13b3` on the first run.
 A final proofreading pass compared every block line by line with crops at 2.5–6x.
+
+## Correction after publication (2026-12-23)
+- v. 37 `इत्युक्त्वाऽन्तर्हितस्तत्र` (n0474), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

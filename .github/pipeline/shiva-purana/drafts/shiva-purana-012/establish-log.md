@@ -43,3 +43,6 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-012` pinned on the first run: `PINNED shiva-purana-012 b0c09ed8d682`.
 The proofreading pass against the images (n0259 ll. 7–16, n0260 all lines, n0261 ll. 1–3, with 2.5–4x checks of the doubtful spots) found no changes needed.
+
+## Correction after publication (2026-12-23)
+- v. 36 `इत्युक्त्वाध्वरशालायाम्…` (n0261), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.

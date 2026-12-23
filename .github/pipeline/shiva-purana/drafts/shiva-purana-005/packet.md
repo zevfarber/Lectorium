@@ -186,7 +186,7 @@ Model of shape and register: shiva-purana-001.json (the pilot). Conventions: con
 ब्रह्मोवाच
 
 [śloka 40]
-इत्युक्ता ऋषयस्सर्वे सुदीनंतरमाकुलाः
+इत्युक्त्वा ऋषयस्सर्वे सुदीनंतरमाकुलाः
 संतस्थिरे चंडिकाग्रे कृतांजलिपुटास्तदा
 
 [śloka 41]

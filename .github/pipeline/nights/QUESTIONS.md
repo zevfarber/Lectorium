@@ -3771,3 +3771,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and noted: مالم and فلماقدر as one word; the second وقال after فلما (P1354L10), so that 'when' has no clear main clause.
 - Doubtful, decided meanwhile: ما حملك على ذلك (P1353L12), 'that' taken as the blunt answer which killed the man; Abū Bakr ibn Muḥammad al-Anbārī may be the scholar Abū Bakr Muḥammad ibn al-Qāsim al-Anbārī, and the note says 'may'.
 - Nothing waits on the owner. Night 413 is next.
+
+## Night 413 (P1354L20–P1355L23, drafted 2026-12-23, unattended)
+- Library label: `Night 413 · Abū Bakr al-Anbārī and the Monk ʿAbd al-Masīḥ, continued`. The Arabic title is the same page headline as in Night 412. Night 414 should use the same name; the tale ends there (P1357L17).
+- No corrections in `emend.json`. P1355L01 الي for الى is kept as printed and noted: ي for ى is one of the edition's spelling habits, and the glossary already has the form.
+- Kept as printed and noted: السعيدان, لقدرحمتك, صاربي, لايمكن, مدّيده, فمارأيت as one word; اثنتى عشر with the masculine ʿashar.
+- Doubtful, decided meanwhile: واخفى (P1355L22) read as the command akhfī, 'hide!', not akhfā, 'he hid', after كلي and before حتى يراها الرهبان. The same words come back in Night 414 (P1356L03), which should read them the same way. لاذهب (P1355L05) read li-udhhiba, form IV, since it takes عبادة as its object.
+- The words at P1355L08–09 are Qurʾān 7:196, printed with vowels though in prose; the marks are kept as printed.
+- Review 2026-12-23: the letters and marks of الي, لاذهب, واخفى and Qurʾān 7:196 were confirmed on the 600 ppi scan. The print drops the small upright stroke of final ى before a word with al-, so its absence in واخفى proves nothing either way; the reading rests on the sense.
+- Nothing waits on the owner. Night 414 is next.

@@ -412,3 +412,10 @@
 - «огладала» (for оглодала) is kept as printed, with a note, not treated as a misprint. «ковета» is unexplained: Afanasyev put his own «(?)» after it.
 - The stresses Суче́нко, Поваре́нко, Царе́нко, Поля́нин are a choice; the print marks none. The voice gets no stress marks. Worth a listen.
 - The Sonnet glosser had 20 of 161 entries corrected in review (mostly the stress of the names, one invented meaning). All were caught before publishing; recent tales had the glossary written by the drafter with 0–2 corrections. If part 2 shows the same, move the role back to the strongest model (README, "Models").
+
+## 2026-12-23 · utka-s-zolotymi-yaytsami (no. 53), beznogoy-i-slepoy-bogatyri (no. 35) established
+- Split decided meanwhile: utka by its lettered texts, -a and -b; beznogoy into -1 (to «даромъ вамъ это не пройдетъ!»», p. 169), -2 (to «обѣдъ готовитъ, бѣлье моетъ.», p. 172), -3 (from «Вотъ и повадилась»). The last cut falls inside a printed paragraph, because the print has only four; part 3 therefore opens with a paragraph that the print does not have.
+- Corrected as misprints: «нродалъ», «накунилъ» (p. 238); «ни отъ роду» (p. 171); «дубовая шапка сѣлъ» without its comma (p. 173).
+- Decided on enlargements: «нродалъ» and «накунилъ» have a cross-bar, н; «можеть» (footnote, p. 165) ends in ь, a misprint for «можетъ» (footnotes are quoted in the notes and not corrected by emend.json); no accent on «человѣкъ» (p. 239) or «деньги» (p. 238), where strokes stand over a vowel that does not carry the stress.
+- Kept as printed: «покажъ» (p. 234, as «покажъ» in no. 22); «Взяли-пополамъ раздѣлили» (p. 236) and «къ отцу-къ матери» (p. 237), hyphens probably for a dash: a correction would change the number of words, which the check refuses, so the notes say it; «Катома дядька» once without its hyphen (p. 172); «сильно, что̀ онъ» with the accent (p. 169); «не знали кого царемъ» without a comma (p. 239).
+- English titles are provisional.

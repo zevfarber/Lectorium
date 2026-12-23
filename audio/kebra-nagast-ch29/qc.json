@@ -1,0 +1,205 @@
+{
+ "story": "kebra-nagast-ch29",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 21,
+ "generated": "2026-12-23T09:45:53Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1725,
+   "heard": "A sera wat assaatub an tasa lastum et at wa asar tu assamantu.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ዕሥራ ወተስዐቱ ፡ በእንተ ፡ ሠለስቱ ምእት ወዐሠርቱ ወሰመንቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "Et ne fais pas ce que je ferai comme je lui ai fait le bâin de ma mère et le fils de mon enfant  n'a pas l'air de te devenir très fort, plus fort, plus fort, plus fort, plus fort à l'âme de la famille de Dieu Christ, comme la plus fort, plus fort à l'âme de la famille de Dieu Christ, comme la plus fort, et plus fort a l'âme de la famille de la famille de Dieu Christ.\"",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወንሕነኒ ፡ ሠራዕነ ፡ ምስሌሆሙ ፡ ጠዩቀነ ፡ ዘነበቡ ፡ እለ ፡ እምቅድሜነ ፡ ሐዋርያት ፤ ንሕነ ፡ ሠለስቱ ምእት ወዐሠርቱ ወሰመንቱ ፡ አርታዕነ ፡ ወአስተራታዕነ ፡ ሃይማኖተ ፡ እንዘ ፡ እግዚእነ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ምስሌነ ፤ ወውእቱ ፡ ሠርዐ ፡ ለነ ፡ ዘከመ ፡ ንሜህር ፡ ወዘከመ ፡ ንገብር ፡ ሃይማኖተ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1367,
+   "heard": "Et je vous dis au revoir, et à la prochaine !",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ ንጉሥ ፡ ሰሎሞን ፡ ለአከ ፡ ላቲ ፡ ለንግሥት ፡ እንዘ ፡ ይብል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1231,
+   "heard": "Il n'y a pas de masque, il n'y a pas de théorisation, il n'y a pas de théorisation.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እምድኅረ ፡ መጻእኪሰ ፡ ዝየአ ፡ ለምንት ፡ ተሐውሪ ፡ ዘእንበለ ፡ ትርአዪ ፡ ሕገ ፡ መንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1499,
+   "heard": "Vous avez été écrits de l'église de la mort de l'Édouard,  et de la mort de l'Édouard, et de la mort de l'Édouard.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዘከመ ፡ ይትገበር ፡ ድራር ፡ ለኅሩያነ ፡ መንግሥትነ ፡ በአምሳለ ፡ ጻድቃን ፡ ወዘከመ ፡ ይሰደዱ ፡ አሕዛብ ፡ በአምሳለ ፡ ኃጥኣን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.176,
+   "heard": "On est au trac de ta bête !",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወእምኔሁ ፡ ትረክቢ ፡ ጥበበ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.149,
+   "heard": "Il n'est pas le seul à l'amener et à l'assurer qu'il soit bien venu au pays,  mais il n'est pas le seul à l'amener et à l'assurer qu'il soit bien venu au pays.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ንዒ ፡ በድኅሬየ ፡ ወትነብሪ ፡ በጸዳልየ ፡ በደባትር ፡ ወእፌጽም ፡ ለኪ ፡ ወታአምሪ ፡ ሕገ ፡ መንግሥትኒ ፤ እስመ ፡ አፍቀርኪያ ፡ ለጥበብ ፡ ወትነብር ፡ ምስሌኪ ፡ እስከ ፡ ደኃሪትኪ ፡ ወለዓለምኒ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1638,
+   "heard": "As-sum-me-t-imbit-yas-tereb-haba-l-issan.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትንቢት ፡ ያስተርኢ ፡ በኀበ ፡ ልሳን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1534,
+   "heard": "et que je n'ai pas de l'air de l'éloignage.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይእቲኒ ፡ ለአከት ፡ እንዘ ፡ ትብል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1174,
+   "heard": "En z'abidana komku tababa battali utababkv enza minin tom aam la kisraiel komkuhrit b'antaza tyaminot hantaw s'talbi wa mikhzis y amellk bahdaza himbaleh",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "እንዘ ፡ አብድ ፡ አነ ፡ ኮንኩ ፡ ጠባበ ፡ በተሊወ ፡ ጥበብከ ፡ ወእንዘ ፡ ምንንት ፡ እምአምላከ ፡ እስራኤል ፡ ኮንኩ ፡ ኅሪት ፡ በእንተ ፡ ዛቲ ፡ አሚኖት ፡ እንተ ፡ ውስተ ፡ ልብየ ፡ ወእምይእዜሰ ፡ ኢያመልክ ፡ ባዕደ ፡ ዘእንበሌሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et je vous remercie de vous faire confiance,  comme vous avez pu le faire,  comme vous avez pu le faire.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወበዝንቱሰ ፡ ዘትቤ ፡ ፈቀድከ ፡ ከመ ፡ ትወስከኒ ፡ ጥበበ ፡ ወክብረ ፡ ወእመጽእ ፡ በከመ ፡ ፈቀድከ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1386,
+   "heard": "Vous avez mis de la mienne une mienne de moules et des cahiers et des cahiers d'eau, mais vous avez des cahiers de moules et de moules et de moules.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወተፈሥሐ ፡ ሰሎሞን ፡ በእንተዝ ፡ ወአልበሶሙ ፡ ለኅሩያኒሃ ፡ ወወሰከ ፡ ካዕበተ ፡ ዲበ ፡ ማእዱ ፡ ወአዘዘ ፡ በአስተጠአጥኦ ፡ ኵሎ ፡ ሥርዐተ ፡ ቤቱ ፡ ወኵሎ ፡ ዕለተ ፡ እንዘ ፡ ድሉት ፡ ቤቱ ፡ ለሰሎሞን ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.147,
+   "heard": "Abonnez-vous !",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወአሜሃ ፡ አስተዳለዋ ፡ በክብር ፡ ፈድፋደ ፡ በፍሥሓ ፡ ወበሰላም ፡ በጥበብ ፡ ወበምሕረት ፡ ምስለ ፡ ኵሉ ፡ ትሕትና ፡ ወየውሀት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et je n'ai pas de soucis pour vous, mais je vous remercie.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተሠርዐ ፡ ማእድ ፡ ዘንጉሥ ፡ በከመ ፡ ሕገ ፡ መንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1379,
+   "heard": "Pour une fois, le pays n'a pas pu être confié, mais le pays a été confié dans le monde et a fait un avocat.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወንግሥትኒ ፡ ቦአት ፡ እንተ ፡ መፍልስት ፡ በጸዳል ፡ ወበክብር ፡ ወነበረት ፡ አንጻረ ፡ ድኅሬሁ ፡ ኀበ ፡ ትሬኢ ፡ ወትትኤመር ፡ ወትጤይቅ ፡ ኵሎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "Nous avons tenté d'amuser le revoir et d'arrêter la vie de l'Israël et d'assurer l'étranger de l'esprit.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወታነክር ፡ ፈድፋደ ፡ በዘ ፡ ርእየት ፡ ወበዘ ፡ ሰምዐት ፡ ወትሴብሖ ፡ በልባ ፡ ለአምላከ ፡ እስራኤል ፡ ወታስተዐጽብ ፡ ክብረ ፡ ቤተ ፡ መንግሥት ፡ ዘርእየት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1429,
+   "heard": "Le format de la lait n'est pas le cas, comme la lait est la lait, on peut l'aider à l'enlever, de l'enlever, de l'enlever, de l'enlever, de l'enlever, de l'enlever, de l'enlever, de l'enlever.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትሬኢ ፡ ለሊሃ ፡ ወላቲሰ ፡ አልቦ ፡ ዘይሬኢያ ፡ በከመ ፡ ገብረ ፡ ላቲ ፡ በጥበብ ፡ ዘአሠነየ ፡ ምንባራ ፡ ነጺፎ ፡ ሜላተ ፡ ወረቢቦ ፡ ቢሳጣተ ፡ ወገቢሮ ፡ ምስካተ ፡ ወአብላቀ ፡ ወአፍራጸ ፡ ነዚኆ ፡ ዕፍረታተ ፡ ወረቢቦ ፡ ሚዓተ ፡ ወሰሊካተ ፡ መሪጎ ፡ ቀንአተ ፡ ወስኂናተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1477,
+   "heard": "Les gens ont été animés à la fin de cette année, mais ce n'est pas possible et il n'est pas possible.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይበውእዎ ፡ ለውእቱ ፡ ማኅደር ፡ ፈድፋደ ፡ ሠናይ ፡ መዐዛሁ ፡ ወያጸግብ ፡ ዘእንበለ ፡ ይብልዑ ፡ መባልዕተ ፡ ጣዕመ ፡ ጼናሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1437,
+   "heard": "Vous avez pu voir le site de la vidéo,  et vous avez pu voir le site de votre nom,  et vous avez pu voir le site de votre âme,  et vous avez pu voir le site de votre âme.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይፌኑ ፡ ላቲ ፡ መባልዐ ፡ መጻምአ ፡ በምክር ፡ ወበጥበብ ፡ ወመሳትየ ፡ መፂፃነ ፡ ሰመከ ፡ ወፍልፍለ ፡ ጠቢቃተ ፡ ወዘንተ ፡ ይገብር ፡ ወይሁባ ፡ ለንግሥት ፡ ከመ ፡ ትብላዕ ፡ እምኔሁ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "Saut il faut avoir du temps à l'amour, qu'elle a des choses qu'elle classe,  qu'elle a de quoi faire, qu'elle ai des cartes, qu'elle a des arrêtes...  Et alors qu'elle a de quoi faire,  qu'elle a une claire, qui a des choses que elle t waupre.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተፈጸመ ፡ ሥልሰ ፡ ወስብዐ ፡ ማእደ ፡ ንጉሥ ፡ ወአተዉ ፡ መገብት ፡ ወመማክርት ፡ ወመሐዛት ፡ ወአግብርት ፡ ተንሥአ ፡ ንጉሥ ፡ ወሖረ ፡ ኀበ ፡ ንግሥት ፡ ወይቤላ ፡ በባሕቲቶሙ ፡ ተናዘዚ ፡ ዝየ ፡ በእንተ ፡ ፍቅር ፡ እስከ ፡ ነግህ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "Et si vous vous inquiétez de quoi vous avez regardé l'Israël,  vous pouvez vous dire que vous avez regardé l'Ordon de l'Ordon de l'Ordon de l'Ordon.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ መሐል ፡ ሊተ ፡ በአምላክከ ፡ አምላከ ፡ እስራኤል ፡ ከመ ፡ ኢትትኀየለኒ ፤ እመቦ ፡ ለእመ ፡ ተስሕትኩ ፡ ሕገ ፡ ሰብእ ፡ ነኣስ ፡ እወርድ ፡ ውስተ ፡ ጻማ ፡ ወሕማም ፡ ወምንዳቤ ፡ በፍኖት ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

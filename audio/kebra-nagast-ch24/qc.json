@@ -1,0 +1,295 @@
+{
+ "story": "kebra-nagast-ch24",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 32,
+ "generated": "2026-12-23T09:31:22Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.15,
+   "heard": "Le plus rapide et le plus rapide est la délouette de la haute.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ዕሥራ ወአርባዕቱ ፡ ኀበ ፡ ተደለወት ፡ ለሐዊር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et il ne s'est pas dit que tu es un homme et que tu es un homme et que tu es une femme.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወትቤሎሙ ፡ ስምዑ ፡ ቃልየ ፡ እሊአየ ፡ ወአፅምኡኒ ፡ ነገርየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "C'est un peu trop épicé, mais je n'ai pas le droit de le faire.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "እስመ ፡ አንሰ ፡ እፈቅድ ፡ ጥበበ ፡ ወልብየኒ ፡ ተኀሥሣ ፡ ለአእምሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1472,
+   "heard": "La somme est une dame de la vie, et elle est une dame de la vie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ተነደፍኩ ፡ በፍቅረ ፡ ጥበብ ፡ ወተስሕብኩ ፡ በአሕባለ ፡ አእምሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1406,
+   "heard": "Je suis Mathias Tababra Mazzgaba, work-brew.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እስመ ፡ ትኄይስ ፡ ጥበብ ፡ እመዝገበ ፡ ወርቅ ፡ ወብሩር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1544,
+   "heard": "T'abab s'attuyez-s'am'n'a'qu'ou l'ouzat ta'fat rediba midir?",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ጥበብሰ ፡ ትኄይስ ፡ እምነ ፡ ኵሉ ፡ ዘተፈጥረ ፡ ዲበ ፡ ምድር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.15,
+   "heard": "Ben, mentiq yas tamas lualat babba tahta samai.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "በምንትኬ ፡ ያስተማስልዋ ፡ ለጥበብ ፡ በታሕተ ፡ ሰማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Tu es un animal qui tu te donnes de toute la vie, tu es un agrandon, tu es un grec, tu es un gubé et tu es leuel, tu es l'admire, tu es great, tu es ma fille, tu es un grand boucle et tu es grand.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ትጥዕም ፡ እምነ ፡ መዓር ፡ ወታስተፌሥሕ ፡ እምነ ፡ ወይን ፡ ወታበርህ ፡ እምነ ፡ ፀሐይ ፡ ወትትፈቀር ፡ እምነ ፡ ዕንቍ ፡ ክቡር ፡ ወታጠልል ፡ እምነ ፡ ቅብእ ፡ ወታጸግብ ፡ እምነ ፡ መባልዕት ፡ ጥዑማት ፡ ወታከብር ፡ እምነ ፡ አእላፍ ፡ ወርቅ ፡ ወብሩር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.122,
+   "heard": "Le plus important est que l'on puisse s'occuper du pays, de l'esprit et de l'esprit, de l'esprit et de l'esprit et de l'esprit, de l'esprit et de l'esprit, de l'esprit et de l'esprit.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "መስተፈሥሒት ፡ ለልብ ፡ ወመብርሂት ፡ ለአዕይንት ፡ ወከዋው ፡ ለእግር ፡ ወድርዕ ፡ ለእንግድኣ ፡ ወጌራ ፡ ለርእስ ፡ ወብዝጋና ፡ ለክሳድ ፡ ወመቀነቲ ፡ ለሐቌያት ፡ ወመስምዒ ፡ ለአእዛን ፡ ወመጥበቢ ፡ ለአልባብ ፡ ወትምህርት ፡ ለማእምራን ፡ ወመናዘዚ ፡ ለልቡባን ፡ ወወሃቤ ፡ ክብር ፡ ለኀሣሥያን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1272,
+   "heard": "Et je veux qu'on se redefine et qu'on s'en fasse bien !",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወመንግሥትኒ ፡ ኢይቀውም ፡ ዘእንበለ ፡ ጥበብ ፡ ወብዕልኒ ፡ ኢይትዐቀብ ፡ ዘእንበለ ፡ ጥበብ ፡ ወእግርኒ ፡ ኢይጸንዕ ፡ ኀበ ፡ ኬደ ፡ ዘእንበለ ፡ ጥበብ ፡ ወልሳንኒ ፡ ኢይትፈቀር ፡ ዘተናገረ ፡ ዘእንበለ ፡ ጥበብ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1617,
+   "heard": "T'abse-t-il-est-ce-m'en'a-koulou ma zaga-bd ?",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ጥበብሰ ፡ ትኄይስ ፡ እምነ ፡ ኵሉ ፡ መዛግብት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Zazaggabawarqawabrureibakwazanbalatabab",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ዘዘገበ ፡ ወርቀ ፡ ወብሩረ ፡ ኢይበቍዕ ፡ ዘእንበለ ፡ ጥበብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1644,
+   "heard": "Wazzza zaggabatababa albou zaya'ilum minalbou",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወዘዘገበ ፡ ጥበበ ፡ አልቦ ፡ ዘየሀይዶ ፡ እምነ ፡ ልቡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Le plus important est que le patient soit en train de se déranger et de ne pas se déranger.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወዘዘገቡ ፡ አብዳን ፡ ይበልዑ ፡ ጠቢባን ፡ ወበእንተ ፡ እከዮሙ ፡ ለዐማፅያን ፡ ይትዌደሱ ፡ ጻድቃን ፡ ወበእንተ ፡ ስሐተቶሙ ፡ ለአብዳን ፡ ይትፈቀሩ ፡ ጠቢባን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1281,
+   "heard": "Gratitude pour moi ! C'était un bien imparti quand je suis allé me dire de vous !  Je peux vous dire de nous en ce moment ! Je ne suis pas là pour vous !  Je peux vous dire de nous pour lui aussi ! Je suis allé me faire des choses pour moi !",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ጥበብሰ ፡ ልዕልት ፡ ይእቲ ፡ ወብዕልት ፡ አነ ፡ ኣፈቅራ ፡ ከመ ፡ እም ፡ ወይእቲ ፡ ተሐቅፈኒ ፡ ከመ ፡ ሕፃና ፡ አነ ፡ እተሉ ፡ አሠራ ፡ ለጥበብ ፡ ወይእቲ ፡ ተዐቅበኒ ፡ እስከ ፡ ለዓለም ፡ አነ ፡ አኀሥሣ ፡ ለጥበብ ፡ ወይእቲ ፡ ትከውነኒ ፡ ለዝሉፉ ፡ እተሉ ፡ አሠራ ፡ ወኢይትገደፍ ፡ እምኔሃ ፡ ኣሰምክ ፡ ባቲ ፡ ወትከውነኒ ፡ ጥቅመ ፡ አድማስ ፡ እጸወን ፡ ባቲ ፡ ወትከውነኒ ፡ ኀይለ ፡ ወጽንዐ ፡ እትፌሣሕ ፡ ባቲ ፡ ወትከውነኒ ፡ ሞገሰ ፡ ብዙኀ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1525,
+   "heard": "Le sommeur de la ville de l'Azhar,  le nez n'est pas là pour vous,  pour vous, pour vous, pour vous.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "እስመ ፡ ርቱዕ ፡ ንትሉ ፡ አሠራ ፡ ለጥበብ ፡ ወይልካእ ፡ ሰኰናነ ፡ ውስተ ፡ መድረከ ፡ ኆኃቲሃ ፡ ለጥበብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1507,
+   "heard": "Nous sommes dans la vie, nous sommes dans la vie, nous sommes dans la vie.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ንኅሥሣ ፡ ወንረክባ ፡ ናፍቅራ ፡ ወኢትርሕቅ ፡ እምኔነ ፡ ንዴግና ፡ ወንረክባ ፡ ንስአላ ፡ ወንነሥኣ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1579,
+   "heard": "On est là pour dire que nous sommes venus de vous,  et nous sommes venus de vous,  et nous sommes venus de vous,  et nous sommes venus de vous.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ንሚጥ ፡ ልበነ ፡ ኀቤሃ ፡ ከመ ፡ ኢንርስዓ ፡ በኵሉ ፡ ጊዜ ፡ እስመ ፡ ለእመ ፡ ዘከርዋ ፡ ትዜክር ፡ ለሊሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1452,
+   "heard": "Et après avoir été venu à l'Histoire de la Côte d'Al-Roumou.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወበኀበ ፡ አብዳንሰ ፡ ኢትዘክር ፡ ጥበበ ፡ እስመ ፡ ኢያከብርዋ ፡ ወኢታፈቅሮሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1411,
+   "heard": "Wakumarasa la tabaakumarotabib wa fikrani la tabaakumarotulatabib",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወክብራሰ ፡ ለጥበብ ፡ አክብሮ ፡ ጠቢብ ፡ ወፍቅራኒ ፡ ለጥበብ ፡ አፍቅሮቱ ፡ ለጠቢብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "Aftarou le tabib ou étirak amnou wa baray ziaut ikkoun tabib",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "አፍቅሮ ፡ ለጠቢብ ፡ ወኢትርሐቅ ፡ እምኔሁ ፡ ወበራእየ ፡ ዚአሁ ፡ ትከውን ፡ ጠቢብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1321,
+   "heard": "Samaa kistafu kamaa tukum kamaa wa warimakai da agar yukamaa tamber haa bakai da hudutu aitsa sil immin yukamaa tinsa tarafata tababu.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ስማዕ ፡ መክሥተ ፡ አፉሁ ፡ ከመ ፡ ትኩን ፡ ከማሁ ፡ ወርኢ ፡ መከይደ ፡ እገሪሁ ፡ ከመ ፡ ታንብር ፡ ኀበ ፡ ኬደ ፡ ውእቱ ፡ ወኢትሰስል ፡ እምኔሁ ፡ ከመ ፡ ትንሣእ ፡ ተረፋተ ፡ ጥበቡ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "et on se passe à venir à faire comme vous l'avez vu.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወአንሰ ፡ በሰሚዕኒ ፡ አፍቀርክዎ ፡ ዘእንበለ ፡ እርአዮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1514,
+   "heard": "Les seins sont tous lesquels nous sommes venus pour lesquels nous sommes venus.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኵሉ ፡ ዜና ፡ ነገሩ ፡ በኀቤየ ፡ ኮነ ፡ ፍትወ ፡ ለልብየ ፡ ከመ ፡ ማይ ፡ ለጽሙእ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1363,
+   "heard": "Merci pour votre attention !  Merci et à bientôt !",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ ወይቤልዋ ፡ መኳንንቲሃ ፡ ወአግብርቲሃ ፡ ወአእማቲሃ ፡ ወመማክርቲሃ ፡ እግዝእትነ ፡ ጥበብሰ ፡ ኢተኀጥአ ፡ እምኔኪ ፡ ወበጥበብኪ ፡ ዘታፈቅሪ ፡ ጥበበ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1255,
+   "heard": "Et M. Tadalawitlawirbebzoukberwagrimababisinkwadilaw.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተደለወት ፡ ለሐዊር ፡ በብዙኅ ፡ ክብር ፡ ወግርማ ፡ በዐቢይ ፡ ሥንቅ ፡ ወተድላ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1478,
+   "heard": "Le soleil et le bâtiment n'ont pas été liés au rythme de l'irusalim, comme l'on le voit sur le mur.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "እስመ ፡ ፈተወ ፡ ልባ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ከመ ፡ ትሖር ፡ ኢየሩሳሌም ፡ ከመ ፡ ትስማዕ ፡ ጥበቢሁ ፡ ለሰሎሞን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1664,
+   "heard": "c'est ma saumat ou c'est le gât",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "እስመ ፡ ሰምዐት ፡ ወጽህቀት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1724,
+   "heard": "Tadalawat lahawiyu",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ተደለወት ፡ ለሐዊር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1413,
+   "heard": "Il n'y a pas de plan de base, il y a plus que 8000 vides, il y a plus que 7000 vides, et il y a plus que 7000 vides.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወተጽዕነ ፡ ራኩብ ፡ ሰብዐቱ ምእት ወተስዓ ፡ ወሰብዐቱ ፡ ወበቅልሰ ፡ ወአድግ ፡ ዘአልቦ ፡ ኆልቈ ፡ ተጽዕነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "et il s'est arrêté de faire un tour de l'eau pour le petit grand-père.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወሖረት ፡ ወአርትዐት ፡ ፍኖታ ፡ እንዘ ፡ ይትዌከል ፡ ልባ ፡ በእግዚኣብሔር ፨"
+  }
+ ],
+ "residuePct": 96.88
+}

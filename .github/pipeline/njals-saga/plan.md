@@ -4,8 +4,8 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| njals-saga-001 |  | chapters 1–2, pp. 1–7 | todo |
-| njals-saga-002 |  | chapter 3, pp. 7–11 | todo |
+| njals-saga-001 | Hrútr looks for a wife | chapters 1–2, pp. 1–7 | established |
+| njals-saga-002 | The queen’s invitation | chapter 3, pp. 7–11 | established |
 | njals-saga-003 |  | chapters 4–5, pp. 11–15 | todo |
 | njals-saga-004 |  | chapter 6, pp. 15–18 | todo |
 | njals-saga-005 |  | chapter 7, pp. 18–21 | todo |

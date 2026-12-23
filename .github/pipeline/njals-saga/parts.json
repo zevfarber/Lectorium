@@ -19,7 +19,10 @@
    ],
    "file": "njals-saga-001.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hrútr looks for a wife",
+   "closing": "ok kómu við Hernar ok sigla austr til Víkr.",
+   "sha256": "8dfd4e07b6112de20060f8d04034fca56a0df5aa61ff1e2e2f85f0c3860e55a6"
   },
   {
    "id": "njals-saga-002",
@@ -34,7 +37,11 @@
    ],
    "file": "njals-saga-002.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The queen’s invitation",
+   "after": "ok kómu við Hernar ok sigla austr til Víkr.",
+   "closing": "ok var hann með konungi um vetrinn vel metinn.",
+   "sha256": "4165a958540554dadda0acd6261120b6332789b208f8c3230b1693e404aa7994"
   },
   {
    "id": "njals-saga-003",
@@ -50,7 +57,8 @@
    ],
    "file": "njals-saga-003.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok var hann með konungi um vetrinn vel metinn."
   },
   {
    "id": "njals-saga-004",

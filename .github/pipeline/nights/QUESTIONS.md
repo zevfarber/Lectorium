@@ -4457,3 +4457,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: شدَّةٌ and نَيْل (a vowel missing), شِرْبَةٌ. Our readings: P1469L17 ترد as taridu, ‘she comes’ (taruddu, ‘she refuses’, is in the note); the note on ‘lacking in reason and in religion’, that the tale turns the phrase against the speaker.
 - Looked up by the drafter: al-Bukhārī 304, 2272; Qurʾān 3:26, 21:69, 68:49. No author found for the verses.
 - Nothing waits on the owner. Night 473 (from P1470L06) is next.
+
+## Night 473 (P1470L06–P1472L22, drafted and reviewed 2026-12-23, unattended)
+
+- `title` is the running title of pp. 561–562, حكاية الرجل العابد الذي سخّر الله له سحابة في بني اسرائيل; `titleEn` leaves off ‘among the Children of Israel’, and `part` shortens the tale's name to ‘The Devout Man and the Cloud’, to be kept in later nights.
+- No misprint corrected. Verse marks kept as printed, the slips named in the notes: اللَِّهِ, اللَّه, تَتَاحُ, وَتَأْتيْه, اَتتْهُ, اتَتْهُ, شَأءتْ; الصَّالِحْ, خَطْبكَ, بِالْبَشْرِ, الْبَيْدَ, السَّيْرِ. Joined words and امرأه as printed.
+- P1471L16 الى: the lām hardly shows on the scan. The reviewer takes it as a letter that did not ink; the text follows the archive.
+- Our readings: the last line of the first poem (what is decreed comes to a man or draws him to itself) is the least certain of the night; أتاه (P1470L21) as ātāhu, ‘granted him’; خربة as a noun, ‘a ruin’.
+- Qurʾān 2:164, 35:9, 10:62, 54:11 cited from general knowledge, by drafter and reviewer alike; not looked up. No author sought for the verses, no older source for the tale.
+- Nothing waits on the owner. Night 474 (from P1473L01) is incomplete in the archive: the next firing transcribes.

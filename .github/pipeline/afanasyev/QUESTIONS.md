@@ -125,3 +125,6 @@
 - «d.» → «b.» (emend.json): the letter is a clear d, but it heads the second of three tales, and the table of contents (PDF page 185) prints «Докучныя сказки: a. b. c.». The third tale has no letter in the print; none is added.
 - «сѣнца́»: the stroke that slants into the top of ѣ is much thinner and longer than the grave of «я(е)лѐцъ» on the same page, so it is read as a hair or scratch; the acute on the last а is clear, and so is the one of «польца́», which rhymes with it and with «конца».
 - Footnote 2, «говоришь˙ разскажи»: only the upper dot of the colon printed; read as a colon, as in the parallel phrase two lines down. A dot over the у of «докучную» is a speck.
+
+## 2026-12-23 · dokuchnye-skazki published
+- Decided meanwhile: «съ конца» (‘from the end’) is kept as printed and explained as the joke and the rhyme, not corrected to съ начала; «я(е)лѐцъ» is voiced елец (Afanasyev's bracketed letter, as before); the rhyme сѣнца́ / польца́ / конца is explained in the notes and not imitated in English.

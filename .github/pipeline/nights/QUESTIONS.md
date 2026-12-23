@@ -3688,3 +3688,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, for the publishing runs to consider (emend or note): P1338L01 المرأه; P1339L02 رؤها (for رأوها); P1339L19 اذا قبل (اذ اقبل); P1340L05 شجرة النشاب (الشباب would fit the story); P1341L17 الحِيْره; P1342L04 ونه (for وانه); P1342L07 احبْ (sukun, where a shadda is expected); P1342L10 وقلت (for وقالت); P1342L17 and L22 ثلٰت (for ثلٰث); P1342L19 من الكلام (usual formula عن); P1344L05 صديق (accusative expected); P1344L07 ادخلا; P1345L02 الحماقه.
 - Over-inked or damaged, medium confidence: P1338L20 فالقته, P1339L22 فسبقت, P1341L15 شيأ, P1345L08 وانكم (looks like والكم), and P1345L20–21 التي, اتفكّر, فبينما at the foot of the page.
 - Nothing waits on the owner.
+
+## Night 404 (P1337L11–P1339L05, published 2026-12-23, unattended)
+- Library label: `Night 404 · The Schoolmaster Who Could Not Read ends / The King and His Subject's Wife / ʿAbd al-Raḥmān al-Maghribī and the Rukh Chick begins`. The Arabic title is the page headline of vol. 2 pp. 428–429 (حكاية عبد الرحمن المغربي الصيني من فرخ الرخ). The English name of the middle tale is ours; change `part` here and in stories.json if the owner prefers another.
+- No emends. Kept as printed and noted: المرأه (P1338L01; undotted ه confirmed on the page image); رؤها (P1339L02, for رأوها, read raʾawhā); شهر زاد in two words (P1339L04); اصرفهم (form IV for ṣarafa); سافر with a direct object. Uncertain: مكمرة (as in Night 403); وقع غرض الملك فيها, read 'the king has set his desire on her'.
+- al-Ṣīnī, the traveller's nickname, is given as 'the man of China'; Night 405 should use the same.
+- A glossary key that both slices extend must be merged by hand: على was, after the review caught one addition overwriting the other.
+- Nothing waits on the owner. Night 405 is next.

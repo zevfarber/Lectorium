@@ -149,3 +149,6 @@
 ## 2026-12-23 · solntse-mesyats-i-voron published
 - Decided meanwhile: the wrong stress of the raven (воро́н, Воро́нович) was corrected in place in four published glossary entries. Broadening would have left the wrong form standing. «пирожка» (see pribautki-c) is left for the owner's answer.
 - «сѣдала»: stress се́дало (Efremova); Dahl gives two regional forms. «тёмно» is kept as printed in the modern spelling and the voice, not changed to темно́.
+
+## 2026-12-23 · second reading of vazuza-i-volga (no. 40, p. 121)
+- The second reading agrees with the first letter for letter. No emends. «потихоньку,», «ближе,», «испугалась,»: the commas have short tails; settled on an enlargement. «почету достойнѣе» beside «достойнѣе бо́льшаго почета» is kept as printed.

@@ -433,3 +433,8 @@
 - Stresses found in no source consulted, given from knowledge: сицевы́й, поня́ться, Фети́нья, Абро́сим. The stress of the man’s name Луга is not known, and the glossary says so. Worth a listen.
 - The footnote «въ-правду» (p. 237) is read as ‘really’ (he really did see a duck); Afanasyev does not explain it.
 - The notes on feeling a duck for eggs (11), поняться of marrying (21) and кавалеръ (61) rest on general knowledge.
+
+## 2026-12-23 · ivan-suchenko-2 (no. 54, part 2) published
+- «вытягайте», «отымешь», «увесь», «русска», «воня̀», «ходоромъ», «сорокопудовая» keep their form in the modern line and the voice; «Взяла-все» keeps its hyphen (взяла-всё).
+- вытяга́йте is stressed after Ukrainian витяга́ти; Russian dictionaries list only a perfective вы́тягать, which would give вы́тягайте. Worth a listen. пру́гами, сорокопудо́вый and зми́ев were found in no source consulted and are given from knowledge.
+- The notes on scattering a serpent’s ashes (25), the coarseness of дрыхнуть (55) and a kingdom rolled into an egg (64) rest on general knowledge.

@@ -574,3 +574,7 @@
 ## 2026-12-23 · skryaga (no. 3) published
 - For the voice, when audio resumes, worth a listen: «до гола̀» may be read го́ла (unit 22) and «нѐ отдалъ» loses its accent (unit 56), since the printed accents are not in `say`; «въ займы» may be read за́ймы for взаймы́ (unit 8), as in neumoyka. Folk forms kept in `mt`: богатой, бедной, всякой, хошь, горючьми, возжалел.
 - Not confirmed in a dictionary: снарядить ‘dress (the dead)’ (unit 37), горю́чьми, возжале́ть.
+
+## 2026-12-23 · ne-lyubo-ne-slushay (no. 4) published
+- For the voice, when audio resumes, worth a listen, since the printed accents are not in `say`: «Доро̀гой-то» may be read дорого́й (unit 13); «ѝзъ лѣсу» and «до́ смерти» may lose the stress on the preposition (units 32, 23); «попадали» must be попа́дали (unit 9); «медку» is медку́ (unit 40). Folk forms kept in `mt`: бойсь, испустя, просторной, колодязя, бедной, самой.
+- Not confirmed in a dictionary: натюкаться ‘get tipsy’ (unit 9), порастрясти (unit 13), валять ‘tear along’ (unit 35); all from the sense.

@@ -1,0 +1,151 @@
+{
+ "story": "kebra-nagast-ch59",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 15,
+ "generated": "2026-12-23T07:59:59Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1525,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ኀምሳ ወተስዐቱ ፡ ኀበ ፡ ሐተቶ ፡ ለግብጻዊ ፡ ገብረ ፡ ፈርዖን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1308,
+   "heard": "Et alors, je vais vous dire que vous êtes en train de faire des choses pour vous, comme vous avez fait le coup, comme vous avez fait le coup, comme vous avez fait le coup, comme vous avez fait le coup.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወኀለፈ ፡ እምህየ ፡ ወረከበ ፡ አሐዱ ፡ መኰንነ ፡ እመኳንንተ ፡ ግብጽ ፡ ዘንጉሥ ፡ ፈርዖን ፡ ዘለአኮ ፡ ኀቤሁ ፡ ምስለ ፡ አምኃ ፡ ወምሉእ ፡ ንዋይ ፡ ምስሌሁ ፡ ወበጽሐ ፡ ወሰገደ ፡ ለንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1255,
+   "heard": "Il a dit que le Monde d'un chien ne peut pas que le Monde de un chien s'occuper du Monde de un chien, mais il n'est pas capable de l'accepter.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወአፍጠኖ ፡ ሐቲተ ፡ ሰሎሞን ፡ ንጉሥ ፡ ዘእንበለ ፡ የሀብ ፡ አምኃሁ ፡ ወመልእክቶ ፡ ወይቤሎ ፡ ቦኑ ፡ ዘርኢከ ፡ ሰብአ ፡ ኢትዮጵያ ፡ እንዘ ፡ ይግዕዙ ፡ እምህየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1367,
+   "heard": "Et aussi-à-à oublie-le-malakafarouna,  la nougoushiauant nougous l'alem.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወአውሥአ ፡ ወይቤሎ ፡ መልአከ ፡ ፈርዖን ፡ ለንጉሥ ፡ ሕያው ፡ አንተ ፡ ንጉሥ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1571,
+   "heard": "L'aie n'est qu'à se faire le plus vite, mais il faut que l'on se fasse le plus vite.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ለአከኒ ፡ እግዚእየ ፡ ንጉሥ ፡ ፈርዖን ፡ እምእስክንድርያ ፡ ኀቤከ ፡ ወነዋ ፡ ኣየድዐከ ፡ ዘከመ ፡ መጻእኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "Et pour vous, les gens de l'Etat, vous avez le courage de vous dire que vous êtes en train de faire le travail.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ መጻእኩ ፡ እምእስክንድርያ ፡ ቦእኩ ፡ ቃህራ ፡ ውስተ ፡ ሀገሩ ፡ ለንጉሥ ፡ ወበብጽሐትየ ፡ በጽሑ ፡ ህየ ፡ እሉ ፡ ሰብአ ፡ ኢትዮጵያ ፡ ዘትብል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1348,
+   "heard": "Mais si tu es un peu plus de frère, tu n'es pas comme moi dans un pays où je n'ai pas de bonnes hommes comme moi.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "በጽሑ ፡ እንተ ፡ ኀለፈት ፡ ሠሉስ ፡ ውስተ ፡ ተከዚ ፡ ፈለገ ፡ ምስር ፡ እንዘ ፡ ይነፍሑ ፡ በዕንዚራት ፡ ወይረውጹ ፡ በሰረገላት ፡ ከመ ፡ ኀይለ ፡ ሰማያዊያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Alors, si tu as l'impression de nous avoir appris, tu n'as pas le droit de dire ce qu'on dirait,  tu n'as pas le droit de dire ce que tu dirais.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወእለ ፡ ርእይዎሙ ፡ ይቤልዎሙ ፡ እሉሰ ፡ እንዘ ፡ መሬታዊያን ፡ ኮኑ ፡ ሰማያዊያን ፡ መኑኬ ፡ ይጠብብ ፡ እምሰሎሞን ፡ ንጉሠ ፡ ይሁዳ ፡ ወውእቱኒ ፡ ኢሖረ ፡ በሰረገላ ፡ ነፋስ ፡ ከመዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1295,
+   "heard": "Et si vous avez des choses à dire, vous pouvez vous dire que vous avez des choses à dire et que vous avez des choses à dire.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእለ ፡ ሀለዉ ፡ ውስተ ፡ አህጉር ፡ ወማኅፈድ ፡ ስምዐ ፡ ኮኑ ፡ ከመ ፡ ሶበ ፡ ቦኡ ፡ እሉ ፡ ውስተ ፡ ብሔረ ፡ ግብጽ ፡ ወድቁ ፡ ወተሰብሩ ፡ አማልክቲነ ፡ ወአማልክተ ፡ ንጉሥ ፡ ወማኅፈደ ፡ ጣዖታትኒ ፡ ከማሁ ፡ ተቀጥቀጡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Et si tu veux te faire une vidéo, tu peux te faire une vidéo pour te faire une vidéo pour les autres.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሐተቱ ፡ ገነውተ ፡ አማልክት ፡ ማርያነ ፡ ግብጽ ፡ በእንተ ፡ ዘወድቁ ፡ አማልክቲነ ፡ ወይቤሉነ ፡ ታቦተ ፡ አምላከ ፡ እስራኤል ፡ እንተ ፡ ወረደት ፡ እምሰማይ ፡ ሀለወት ፡ ምስሌሆሙ ፡ ወትነብር ፡ ውስተ ፡ ሀገሮሙ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1414,
+   "heard": "Et vous pouvez vous aborder pour une nouvelle vidéo",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወበእንተዝኬ ፡ ሶበ ፡ ትበውእ ፡ ብሔረ ፡ ግብጽ ፡ ተቀጥቀጡ ፡ አማልክቲነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1269,
+   "heard": "Et si vous avez des choses à faire comme ça, vous pouvez vous faire des choses à la fin de la vidéo.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአንተሰ ፡ ኦንጉሥ ፡ አልቦ ፡ ዘይመስላ ፡ ለጥበብከ ፡ እምታሕተ ፡ ሰማይ ፡ ወለምንት ፡ ወሀብከ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ አምላክከ ፡ ዘአንጽሑ ፡ ለከ ፡ አበዊከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1466,
+   "heard": "Le monde est donné le nom de sa vie,  et il est réveillé à la maire de sa vie,  et il a voulu le faire,  et il a voulu l'avoir fait,  et il a voulu l'avoir fait,  et il a voulu l'avoir fait,  et il a voulu l'avoir fait,",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "እስመ ፡ ንሰምዕ ፡ ከመ ፡ ይእቲ ፡ ታድኅነክሙ ፡ እምእደ ፡ ፀርክሙ ፡ ወመንፈሰ ፡ ትንቢትኒ ፡ ባቲ ፡ ይትናገረክሙ ፡ ወአምላከ ፡ ሰማይኒአ ፡ የኀድር ፡ ውስቴታ ፡ በመንፈሱ ፡ ቅዱስ ፡ ወትሰመዩ ፡ ሰብአ ፡ ቤቱ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.153,
+   "heard": "Et nous ne pouvons pas le faire de plus en plus.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወለምንት ፡ ዘወሀብክሙ ፡ ክብርክሙ ፡ ለባዕድ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1391,
+   "heard": "Aux sauvetables saloumon,  Oubi,  Baiti ikkil nasyutak,  la ikzitina asimah,  lwotabi, nna...",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ በጥበብ ፡ ሰሎሞን ፡ ወይቤ ፡ በአይቴ ፡ ይክል ፡ ነሢኦታ ፡ ለእግዝእትነ ፡ እስመ ፡ ሀለወት ፡ ኀቤነ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -1,0 +1,313 @@
+{
+ "story": "kebra-nagast-ch61",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 35,
+ "generated": "2026-12-23T08:11:01Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1581,
+   "heard": "S'est-ce que vous avez appris à l'enquête de Salomon, Jerusalem ?",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ወአሐዱ ፡ በእንተ ፡ ግብአተ ፡ ሰሎሞን ፡ ኢየሩሳሌም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Le plus grand jour de la couture de Salaam de la Salaam,  c'est la fin de l'affaire,  et de la fin de la saison.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አተወ ፡ ሀገረ ፡ ኢየሩሳሌም ፡ ወበከየ ፡ በህየኒ ፡ ምስለ ፡ አእሩገ ፡ ኢየሩሳሌም ፡ ብካየ ፡ ዐቢየ ፡ በውስተ ፡ ቤተ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et je veux que tu puisses me dire que tu es un homme qui a une main pour toi et que tu as une main pour moi.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወእምድኅረዝ ፡ ተኣኀዙ ፡ ንጉሥ ፡ ምስለ ፡ ሰዶቅ ፡ ካህን ፡ በክሳውዲሆሙ ፡ ወበከዩ ፡ መሪረ ፡ በውስተ ፡ ምንባሪሃ ፡ ለጽዮን ፡ ወአርመሙ ፡ እምድኅረ ፡ ጕንዱይ ፡ ሰዐት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1208,
+   "heard": "Et pour lesquels nous avons pu faire des choses, nous avons pu faire des choses, mais nous avons pu faire des choses, et nous avons pu faire des choses.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወተንሥኡ ፡ መላህቅት ፡ ወተናገርዎ ፡ ለንጉሥ ፡ እንዘ ፡ ይብሉ ፡ ኢትሕዝን ፡ እግዚእነ ፡ በእንተዝ ፡ ነገር ፡ እስመ ፡ ንሕነ ፡ አእመርነ ፡ ዘእንበለ ፡ ኀበ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ኢትነብር ፡ ጽዮን ፡ እምቀዳሚ ፡ እስከ ፡ ደኃሪ ፡ ወአልቦ ፡ ዘይከውን ፡ ዘእንበለ ፡ በፈቃደ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1248,
+   "heard": "Le plus grand défi de l'Etat, le gouvernement a annoncé une réaction de l'Etat pour le défi de l'Etat.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዘበእንተ ፡ ጽዮንሂ ፡ ቀዲሙ ፡ በመዋዕለ ፡ ኤሊ ፡ ካህን ፡ ዘእንበለ ፡ ይስአሉ ፡ አበዊነ ፡ ንጉሠ ፡ ፄወውዋ ፡ ኢሎፍሊ ፡ በውስተ ፡ ትዕይንት ፡ ሶበ ፡ ተሀየዮሙ ፡ እግዚኣብሔር ፡ ለእስራኤል ፡ በውስተ ፡ ፀብእ ፡ ወወድቁ ፡ ካህናቲሃ ፡ አፍኒ ፡ ወፊናሐስ ፡ በአፈ ፡ ኀጺን ፡ ወነሥእዋ ፡ ኢሎፍሊ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወአእተውዋ ፡ ውስተ ፡ ሀገሮሙ ፡ ወወደይዋ ፡ ውስተ ፡ ቤተ ፡ አምላኮሙ ፡ ዳጎን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1498,
+   "heard": "Et il y a des choses qui se sont réveillées.  Et il y a des choses qui se sont réveillées.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወተሰብረ ፡ ወተሀጕለ ፡ ዳጎን ፡ ወኮነ ፡ ከመ ፡ ጸበል ፡ ወምድሮሙ ፡ ኮነት ፡ በድወ ፡ በአናጹት ፡ ወበልዐ ፡ ኵሎ ፡ ፍሬ ፡ ምድሮሙ ፡ ወነፍስቶሙኒ ፡ ኮነ ፡ ጸልዐ ፡ ወሕበጠ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1493,
+   "heard": "Waaas takabihuo maaareanhoomoo  Waam masagilanihoomoo  Wa-raitya kawaakibohomoo  Watasaalooomoo waebelooomoo  Kafoonu dhünyumzi sali  Waa manaddda biyza rakaabba noow wa laha gharata",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወአስተጋብኡ ፡ ማርያኒሆሙ ፡ ወመሰግላኒሆሙ ፡ ወረአይተ ፡ ከዋክብቲሆሙ ፡ ወተስእልዎሙ ፡ ወይቤልዎሙ ፡ እፎ ፡ ንድኅን ፡ እምዝጸልዕ ፡ ወምንዳቤ ፡ ዘረከበነ ፡ ለነ ፡ ወለሀገርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1472,
+   "heard": "D'ici, on peut le faire.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ኀለዩ ፡ እሙንቱ ፡ መሰግላን ፡ ተግሒሦሙ ፡ እንተ ፡ ባሕቲቶሙ ፡ ወአምጽኡ ፡ ሰገላቲሆሙ ፡ ወኀለዩ ፡ ወሐሰቡ ፡ ወመከሩ ፡ ዘከመ ፡ እፎ ፡ ይድኅኑ ፡ እምንዳቤ ፡ ሀገሮሙ ፡ ወነፍስቶሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1476,
+   "heard": "et recupons-le comme une bantacie, recupons-le comme un mou et recupons-le comme un roi.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወረከቡ ፡ ዘንተ ፡ ከመ ፡ በእንተ ፡ ጽዮን ፡ ዘረከቦሙ ፡ ዝንቱ ፡ መቅሠፍት ፡ ሎሙ ፡ ወለሀገሮሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1434,
+   "heard": "Vous avez regardé le défi et la vie de l'Union.  Vous avez regardé l'Union et vous avez regardé le défi et la vie de l'Union.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ኀበ ፡ ነገሥቶሙ ፡ ወመኳንንቲሆሙ ፡ ወይቤልዎሙ ፡ ዝንቱ ፡ ኵሉ ፡ ዘረከበክሙ ፡ በእንተ ፡ ጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1604,
+   "heard": "Et il est venu à la maison de l'homme, pour qu'il soit en train de se faire sortir de la maison.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ አእምሩ ፡ ዘከመ ፡ ታገብእዋ ፡ ውስተ ፡ ሀገራ ፡ ወብሔራ ፡ ወቤታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1306,
+   "heard": "Vous pouvez vous kleinen Russe, vous votre waar.  Si vous Queens, vous n'avez aucun use deitions auraient été parce que vous êtes siliconés,...  ... et que vous n'avez pas pu boit.  Donc periodismes s'élèvent en tout fournissant vous pour att Черwe.  Crème de présence de chimneye vousclavie vousigt l'app Archives COVID.  Pour ne madness par witness des cont现 traités.  Ils drivers les fauteurs de la lave dans leur employees.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ ዕራቃ ፡ ዘንፌንዋ ፡ አላ ፡ ሀብዋ ፡ ሞጻ ፡ ከመ ፡ ትስረይ ፡ ዛቲ ፡ ኀጢአተክሙ ፡ ወትሰስል ፡ ምንዳቤክሙ ፡ ሶበ ፡ ገብአት ፡ ጽዮን ፡ ውስተ ፡ ሀገራ ፡ ወሶበሰ ፡ ኢፈነውክምዋ ፡ ውስተ ፡ ሀገራ ፡ ኢኮነ ፡ ሠናየ ፡ አንብሮታ ፡ ኀቤክሙ ፡ አላ ፡ ትትቀሠፉ ፡ ኵልክሙ ፡ እስከ ፡ ተኀልቁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1589,
+   "heard": "Si vous avez des choses à dire, vous pouvez vous donner des conseils et vous donner des conseils.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወይቤልዎሙ ፡ ነገሥቶሙ ፡ ወመኳንንቲሆሙ ፡ ለማርያኒሆሙ ፡ ምንተኬ ፡ ዘትብሉ ፡ ዘንሁባ ፡ ሞጻ ፡ ወከመ ፡ እፎ ፡ ንፌንዋ ፡ ጠዪቀክሙ ፡ ንግሩነ ፡ ዘከመ ፡ ንሬሲ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "Le plus important est que l'on ne soit pas en train de faire des choses,  car il n'y a pas de soucis, et si on ne le fait pas,  il n'a pas de problème.  Et c'est un problème de l'échec du pays.  Je ne peux pas faire de l'échec du pays,  et je ne peux pas faire de l'échec du pays,  et je ne peux pas faire de l'échec du pays,  mais je ne peux pas faire de l'échec du pays.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወመከሩ ፡ ካዕበ ፡ ማርያነ ፡ ኢሎፍሊ ፡ ወይቤልዎሙ ፡ ለነገሥቶሙ ፡ ወለመኳንንቲሆሙ ፡ ግበሩ ፡ ላቲ ፡ በርእሰ ፡ አብያቲክሙ ፡ ወርቀ ፡ ሞጻ ፡ ስሳ ፡ አምሳለ ፡ አናጹት ፡ በከመ ፡ አጥፍኡ ፡ ሀገርክሙ ፡ ወአምሳለ ፡ ነፍስተ ፡ ብእሲ ፡ ስሳ ፡ በከመ ፡ ሐመምክሙ ፡ ነፍስተክሙ ፡ በጸልዕ ፡ ወሕበጥ ፡ እንተ ፡ ኀበ ፡ ቍልፈትክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.145,
+   "heard": "Vagabro bakcam azzazomou i'ilou fleymeet wa al-asra amosa azawarq wa wabu alas'iyun",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወገብሩ ፡ በከመ ፡ አዘዝዎሙ ፡ ኢሎፍሊ ፡ ምእት ወዕሥራ ፡ ሞጻ ፡ ዘወርቅ ፡ ወወሀብዋ ፡ ለጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1462,
+   "heard": "Et il n'y a pas de problème, il faut qu'on fasse un tour de l'eau.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤልዎሙ ፡ ዘከመ ፡ እፎ ፡ ንፌንዋ ፡ ወመኑ ፡ ትብሉ ፡ ይሰዳ ፡ ውስተ ፡ ሀገራ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Et il y a des choses qui sont très importante et qui nous permettent de faire tout ce qu'on veut.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወይቤልዎሙ ፡ ካዕበ ፡ መሰግላነ ፡ ኢሎፍሊ ፡ ያምጽኡ ፡ ክልኤ ፡ ናቃት ፡ እለ ፡ ተበኵራ ፡ በአሐቲ ፡ ጊዜ ፡ ወይርሐኑ ፡ ሰረገላተ ፡ ዲቤሆሙ ፡ ወይክልኡ ፡ እጐላቲሆሙ ፡ ወይዕጽዉ ፡ ውስተ ፡ ቤት ፡ ወይፅምድዎን ፡ ይኅድግዎን ፡ ይሖራ ፡ ኀበ ፡ ፈቀዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1586,
+   "heard": "Vagabrubah kamazazumum.  Mariana ilofli lamakwanentumum.  Wastafan wa waganayuladi.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወገብሩ ፡ በከመ ፡ አዘዝዎሙ ፡ ማርያነ ፡ ኢሎፍሊ ፡ ለመኳንንቲሆሙ ፡ ወአስተፋነውዋ ፡ ወገነዩ ፡ ላቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et il a été mis à l'amener de la fin de la fin de la Juda  et il a été réveillé pour la fin de la fin de la Juda",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አርትዓ ፡ እማንቱ ፡ አግማል ፡ ለፍኖተ ፡ ብሔረ ፡ ይሁዳ ፡ ወበጽሐአ ፡ ውስተ ፡ ዐውደ ፡ እክል ፡ ወተቀበልዋ ፡ ቤተ ፡ ዘመድከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Je ne vais pas le faire.  Je vais le faire.  Je vais le faire.  Je vais le faire.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወእለሰ ፡ ኢተቀበልዋ ፡ ሰብአ ፡ ቤተ ፡ ዳን ፡ እለ ፡ ኢገነዩ ፡ ላቲ ፡ እንዘ ፡ ይሬእይዋ ፡ አኅለቆሙ ፡ እግዚኣብሔር ፡ በመዐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Je ne veux pas qu'ils se fassent et qu'ils ne fassent pas ou qu'ils n'aiment pas les choses et les choses qui se font et les situations que je les ai mises.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወለእሙንቱሰ ፡ ዕፀወ ፡ ሰረገላ ፡ ሠፀርዎን ፡ ወለእማንቱኒ ፡ አግማል ፡ ረሰይዎን ፡ መሥዋዕተ ፡ ወገብአት ፡ ጽዮን ፡ ውስተ ፡ መካና ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Le plus important est que le gouvernement a pu s'occuper de l'économie et de l'économie et de l'économie.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወአሜሃ ፡ እንዘ ፡ ሀለወት ፡ ውስተ ፡ ቤት ፡ ተልእካ ፡ ሳሙኤል ፡ ነቢይ ፡ ወተከሥተ ፡ ሎቱ ፡ ራእይ ፡ ወትንቢት ፡ ወኮነ ፡ ዘያሠምሮ ፡ ለእግዚኣብሔር ፡ በኵሉ ፡ ግብሩ ፡ ወኰነኖሙ ፡ ለእስራኤል ፡ አርብዓ ወሰመንቱ ፡ ዓመተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.122,
+   "heard": "Mais il faut qu'il s'en fasse et qu'il n'y ait pas de mal à la fois.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወእምድኅሬሁ ፡ ሰአሉ ፡ ሕዝብነ ፡ ያንግሥ ፡ ሎሙ ፡ እግዚኣብሔር ፡ ከመ ፡ አሕዛብ ፡ እለ ፡ አውዶሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.136,
+   "heard": "Et je veux que le prophet soit au courant de la ville de l'Etat et de la ville de l'Etat.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወቀብኦ ፡ ሳሙኤል ፡ ነቢይ ፡ ለሳኦል ፡ ንጉሥ ፡ ወውእቱኒ ፡ ነግሠ ፡ አርብዓ ፡ ዓመተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1257,
+   "heard": "Et il n'y a pas de cause pour le soutien de la France, mais pour l'Israël.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወለሊሁሰ ፡ እምሕዝበ ፡ ብንያሚ ፡ እንተ ፡ ትንእስ ፡ በትር ፡ እምሕዝበ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1609,
+   "heard": "Et à la fin de cette vidéo, on se retrouve à la prochaine.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወቀብኦ ፡ ካዕበ ፡ ሳሙኤል ፡ ነቢይ ፡ ለአቡከ ፡ ዳዊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1501,
+   "heard": "et le jour de la mort de l'homme, comme l'a vu le négociation,  l'a vu le déjeuner et l'a vu le déjeuner et l'a vu le déjeuner.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተኣኀዙ ፡ ቀትለ ፡ ኢሎፍሊ ፡ ምስለ ፡ ሳኦል ፡ ንጉሥ ፡ ተመውአ ፡ ሳኦል ፡ ወሞተ ፡ ምስለ ፡ ናታን ፡ ወልዱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1597,
+   "heard": "et ne pas s'en occuper comme l'un des uns qui s'est réveillé dans la salle.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወእለ ፡ ተርፉ ፡ ደቂቁ ፡ ፈቀዱ ፡ ከመ ፡ ይንሥእዋ ፡ ለጽዮን ፡ ሶበ ፡ አእመሩ ፡ ሞተ ፡ አቡሆሙ ፡ ወእኁሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1269,
+   "heard": "Le député a été terminé et il a été réveillé au point de se faire remercier le député.  Le député a été terminé et il a été réveillé au point de se faire remercier le député.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ሶበ ፡ ፈቀዱ ፡ ኀቢኦታ ፡ ወአግዕዞታ ፡ እስከ ፡ ቈላተ ፡ ጌላቡሔ ፡ ከመ ፡ ኢይንሥኦሙ ፡ አቡከ ፡ ዳዊት ፡ ወአበየቶሙ ፡ ተነሥኦ ፡ እስከ ፡ ይመጽእ ፡ አቡከ ፡ ወይነሥኣ ፡ እምሀገሮሙ ፡ ኢበመሥዋዕት ፡ ወኢበዕጣን ፡ ወአጸንሕሖ ፡ እስመ ፡ ኢይትከሀል ፡ ነሢኦታ ፡ ለጽዮን ፡ ዘእንበለ ፡ ፈቃዳ ፡ ወፈቃደ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1219,
+   "heard": "Et le jour où l'Esprit a été réveillé, il a été réveillé.  Il a été réveillé pour le jour où il a été réveillé.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አቡከ ፡ ሶበ ፡ አርትዐ ፡ ወነግሠ ፡ ላዕለ ፡ እስራኤል ፡ ነሥኣ ፡ እምሀገረ ፡ ሰማርያ ፡ ወአብኣ ፡ ዝየ ፡ ኢየሩሳሌም ፡ እንዘ ፡ ያፅሕስ ፡ በእገሪሁ ፡ በቅድሜሃ ፡ ወይጠፍሕ ፡ በእደዊሁ ፡ በእንተ ፡ ፍሥሓሃ ፡ እስመ ፡ ተንሥአት ፡ ሎቱ ፡ ከመ ፡ ትምጻእ ፡ ሀገረ ፡ ዳዊት ፡ አቡከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Mais vous avez des choses qui n'ont pas été publiées,  si vous avez des choses à faire,  vous n'avez pas de l'eau qui est faite.  Si vous avez des choses à faire,  vous n'avez pas de l'eau qui est faite.  Si vous avez des choses à faire,",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወዝንቱሰ ፡ ዘትብል ፡ በእንተ ፡ ዘሖረት ፡ ጽዮን ፡ ሀገሮሙ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ለእመ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ወፈቀደት ፡ ለሊሃ ፡ ኢይክል ፡ ከሊኦታ ፡ ወኢአሐዱ ፡ እስመ ፡ በፈቃዳ ፡ ተሐውር ፡ ወበፈቃዳ ፡ ትገብእ ፡ ለእመ ፡ ሠምረ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1299,
+   "heard": "les gens n'ont pas pu se présenter avec l'église de sa vie,  et les gens n'ont pas pu se présenter avec l'église de sa vie.  Et pour eux, Jerusalem a été un pays qui a été utilisé.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወለእመሰ ፡ ኢገብአት ፡ ይኩን ፡ ሥምረቱ ፡ ለእግዚኣብሔር ፡ ወለነሰ ፡ ለእመ ፡ ፈቀደ ፡ እግዚኣብሔር ፡ ሀለወት ፡ ኀቤነ ፡ ኢየሩሳሌም ፡ ዘሐነጽከ ፡ ለነ ፡ ቤተ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1353,
+   "heard": "Je vous dis à bientôt de ne pas vous abonner et de vous abonner à la chaîne !",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ኢታሕዝን ፡ ልበከ ፡ ወተናዘዝ ፡ በዘ ፡ ንነግረከ ፡ ወጥበብሰ ፡ እምኀቤከ ፡ ይእቲ ፡ ሠረጸት ፡ ዘወሀበከ ፡ እግዚኣብሔር ፡ አምላከ ፡ እስራኤል ፤"
+  }
+ ],
+ "residuePct": 94.29
+}

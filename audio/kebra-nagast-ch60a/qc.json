@@ -1,0 +1,385 @@
+{
+ "story": "kebra-nagast-ch60a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 41,
+ "generated": "2026-12-23T08:03:57Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1668,
+   "heard": "S'est sa baleha wasalumul laseen",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ስሳ ፡ ኀበ ፡ ላሐዋ ፡ ሰሎሞን ፡ ለጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.139,
+   "heard": "Et vous avez le temps de vous dire que vous avez des choses à faire,  et que vous avez des choses à faire, et que vous avez des choses à faire.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወቦአ ፡ ውስተ ፡ ኀይመቱ ፡ ወበከየ ፡ ብካየ ፡ መሪረ ፡ እንዘ ፡ ይብል ፡ እግዚኦ ፡ በመዋዕልየኑ ፡ ትነሥኣ ፡ ለታቦተ ፡ ኪዳንከ ፡ እምኔነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Baha Thubim Kedem Knessia Nafsi'i Ammini Azob Amorili i T'Nasrah.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ባሕቱ ፡ እምቀደምከ ፡ ነሢአ ፡ ነፍስየ ፡ እምኔሃ ፡ ዘበመዋዕልየ ፡ ትነሥኣ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1649,
+   "heard": "Le nom de la chanson du Dieu est le nom de la chanson du Quoi-Thième du Quoi, à la fois de la chanson du Quoi-Thième du Quoi.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ አንተሰ ፡ ኢትሔሱ ፡ ቃልከ ፡ ወኢትዔምፅ ፡ ኪዳነከ ፡ ዘተካየድከ ፡ ምስለ ፡ አበዊነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Pour exemple, les gens qui ont des façons de faire des choses,  comme l'Abraham, l'État et les autres,  comme les autres,  les gens qui ont des façons de faire des choses,  comme l'Israël qui a des choses,  qui ont des choses,  qui ont des choses,  qui ont des choses,  qui ont des choses,",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ምስለ ፡ ኖኅ ፡ ገብርከ ፡ ዘዐቀባ ፡ ለጽድቅ ፡ ወምስለ ፡ አብርሃም ፡ ዘኢተዐደወ ፡ ትእዛዝከ ፡ ወምስለ ፡ ይስሐቅ ፡ ቍልዔከ ፡ ዘአንጽሐ ፡ ሥጋሁ ፡ እምርስሐተ ፡ ኀጢአት ፡ ወምስለ ፡ እስራኤል ፡ ቅዱስከ ፡ ዘአስተባዛኅከ ፡ በመንፈስ ፡ ቅዱስ ፡ ወሰመይኮ ፡ አሠረ ፡ ዚአከ ፤ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "Et comme le musée Warren Cahenatic, il ne peut pas s'en aller, et il n'a pas le temps d'en faire.  Il ne peut pas s'en aller, et il n'a pas le temps d'en faire.  Et il n'a pas le temps d'en faire.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወምስለ ፡ ሙሴ ፡ ወአሮን ፡ ካህናቲከ ፡ እለ ፡ በመዋዕሊሆሙ ፡ አውረድካ ፡ ለታቦተ ፡ ሕግ ፡ እምሰማይ ፡ ዲበ ፡ ምድር ፡ ለደቂቀ ፡ ያዕቆብ ፡ ርስትከ ፡ ምስለ ፡ ሕግከ ፡ ወትእዛዝከ ፡ በአርአያ ፡ ሥርዐተ ፡ መላእክት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "Les gens de la Sainte-Maria de l'État se sont dédiés pour les gens de la Sainte-Maria,  mais les gens de l'État de l'État ne sont pas là pour les gens de la Sainte-Maria.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ አቅደምከ ፡ ሳርሮታ ፡ ለጽዮን ፡ ለማኅደረ ፡ ስብሐቲከ ፡ ውስተ ፡ ደብረ ፡ መቅደስከ ፡ ወበዳግምሰ ፡ ወሀብኮ ፡ ለሙሴ ፡ ከመ ፡ ያሰኒ ፡ ገቢሮታ ፡ በዲበ ፡ ምድር ፡ ወያንብራ ፡ ውስተ ፡ ደብተራ ፡ ዘስምዕ ፡ ከመ ፡ አንተኒ ፡ ትምጻእ ፡ ህየ ፡ እምደብረ ፡ መቅደስከ ፡ ወታስምዖሙ ፡ ቃልከ ፡ ከመ ፡ ይሖሩ ፡ በትእዛዝከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "A'amarkoui nzika matai Krustaklam min al-Isra'il hizbaka",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "አእመርኩ ፡ ይእዜ ፡ ከመ ፡ ተሀየይከ ፡ ርስተከ ፡ እምነ ፡ እስራኤል ፡ ሕዝበከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1372,
+   "heard": "Et si vous avez des choses à faire pour que nous puissions les faire,  je vous remercie de vous en parler et je vous remercie de vous en parler.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእስከ ፡ ይእዜ ፡ ሀለወት ፡ ምስሌነ ፡ ወኢያሠነይነ ፡ ተግባራ ፡ ወበእንተዝ ፡ ተምዐዕከነ ፡ ወሜጥከ ፡ ገጸከ ፡ እምኔነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1544,
+   "heard": "Il n'est pas possible de faire ce que vous avez fait pour nous,",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "እግዚኦ ፡ ኢትነጽር ፡ ምግባረነ ፡ እኩየ ፡ አላ ፡ ነጽር ፡ ኂሩቶሙ ፡ ለአበዊነ ፡ ቀደምት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "Aboïa Dawit gabar kafa kadi hannis beta lasum mksami wa kala nabi iqzai bainu bet la mahdariya wa ainu makalam rafiakun wadduya zagab razzakului baiqziaabir razzakului malik",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "አቡየ ፡ ዳዊት ፡ ገብርከ ፡ ፈቀደ ፡ ይሕንጽ ፡ ቤተ ፡ ለስምከ ፡ ሰሚዖ ፡ ቃለ ፡ ነቢይከ ፡ ዘይቤ ፡ አይኑ ፡ ቤት ፡ ለማኅደርየ ፡ ወአይኑ ፡ መካን ፡ ለምዕራፍየ ፡ አኮኑ ፡ እደዊየ ፡ ዘገብራ ፡ ዘኵሎ ፡ ይቤ ፡ እግዚኣብሔር ፡ ዘኵሎ ፡ ይመልክ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et vous avez des choses qui ne sont pas bien réalisées  si vous avez des choses qui ne sont pas bien réalisées  c'est-à-dire que vous avez des choses qui ne sont pas bien réalisées",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ሶበ ፡ ኀለየ ፡ ትቤሎ ፡ ኢይትከሀለከ ፡ ዘዘንተ ፡ ሐነጽከ ፡ አላ ፡ ዘወፅአ ፡ እምሐቌከ ፡ የሐንጽ ፡ ሊተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "Le plus important est que vous puissiez s'occuper de votre aide.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ እግዚኦ ፡ ኢተሐሰወ ፡ ቃልከ ፡ ወሐነጽኩ ፡ ቤተከ ፡ እንዘ ፡ አንተ ፡ ረዳእየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1527,
+   "heard": "L'interprétation de l'économie est très importante pour l'économie.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ፈጸምኩ ፡ ሐኒጾ ፡ ቤትከ ፡ አባእክዋ ፡ ለታቦተ ፡ ኪዳን ፡ ውስቴታ ፡ ወሦዕኩ ፡ መሥዋዕተ ፡ ለሥላሴ ፡ ስምከ ፡ ቅዱስ ፡ ወሐወጽከ ፡ ውስቴታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1505,
+   "heard": "Et le plus important est que le pays soit le plus grand et le plus grand.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወመልአ ፡ ቤት ፡ ስብሐቲከ ፡ እንዘ ፡ ኵሉ ፡ ዓለም ፡ ምሉእ ፡ መለኮትከ ፡ ወተፈሣሕነ ፡ ሕዝብከ ፡ በነጽሮ ፡ ስብሐቲከ ፡ ውስቴታ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1314,
+   "heard": "Ça ne se fait aucun jour, il viendra en train de faire des tests et de ne pas prendre en compte la surprise que la Police s'occupe duikum.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወእምአሜሃሰ ፡ ዮም ፡ ሣልሲት ፡ ዓመታ ፡ ወመሠጥካ ፡ ለብርሃንነ ፡ እምኔነ ፡ ከመ ፡ ታብርህ ፡ ለእለ ፡ ውስተ ፡ ጽልመት ፡ ነሠትካ ፡ ለክብርነ ፡ ከመ ፡ ታክብሮሙ ፡ ለኅሱራን ፡ አጥፋእከ ፡ ግርማነ ፡ ከመ ፡ ታግርሞ ፡ ለዘ ፡ ኢኮነ ፡ ግሩመ ፡ ነሠትካ ፡ ለሕይወትነ ፡ ከመ ፡ ትሕንጾ ፡ ለዘ ፡ ርሕቀ ፡ ሕይወቱ ፡ እምኔከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1195,
+   "heard": "A l'étoile de ta mère, tu es la maire de ta mère, tu es la maire de ta mère, tu es la maire du soleil de ta mère",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "አሌሊተ ፡ አሌሊተ ፡ እበኪ ፡ በእንተ ፡ ርእስየ ፡ ተንሥእ ፡ ዳዊት ፡ አቡየ ፡ ወብኪ ፡ ምስሌየ ፡ በእንተ ፡ እግዝእትነ ፡ እስመ ፡ ተሀየየነ ፡ እግዚኣብሔር ፡ ወነሥኣ ፡ ለእግዝእትነ ፡ እምደቂቅከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "A-l-e-ta-l-e-ta sum-e-t-a-e-n-i, sahay-e-s-ve-d-g",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "አሌሊተ ፡ አሌሊተ ፡ እስመ ፡ ተሀየየኒ ፡ ፀሐየ ፡ ጽድቅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1431,
+   "heard": "On a tous des histoires de la Chambre mais on a tous des histoires de la Chambre  mais on a tous des histoires de la Chambre",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "አሌሊተ ፡ በእንተ ፡ ዘተሀየይነ ፡ ትእዛዘ ፡ አምላክነ ፡ ኮነ ፡ ኅሱራነ ፡ በዲበ ፡ ምድር ፡ ካህናትኒ ፡ ኢያሠነይነ ፡ ወነገሥትኒ ፡ ኢያርታዕነ ፡ ፍትሐ ፡ ለእጓለ ፡ ማውታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.157,
+   "heard": "A Lille, Lille, Lille, nous l'avons entendu au temps de la crise et nous avons décevé la chérie.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ እስመ ፡ ኀለፈት ፡ ርትዕ ፡ እምኔነ ፡ ወተገሠጽነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1527,
+   "heard": "A l'éloignage, le sénateur ne doit pas s'éloigner et ne doit pas s'éloigner.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ ፍሥሓነ ፡ ተመይጠት ፡ ኀበ ፡ ጸላእትነ ፡ ወሞገስነ ፡ ተረስዐት ፡ እምላዕሌነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1746,
+   "heard": "On a des choses à faire pour nous, on a des choses à faire pour nous, on a des choses à faire pour nous",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ ተመጠወ ፡ ዘባንነ ፡ ለኵናተ ፡ ፀርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1533,
+   "heard": "A LELLE LANA, A LELLE LANA, KONUH, HIBLE A DAKIKANA WASEWALA LAYHZEINA HABAL YOMU WANSEWOMU",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ ኮኑ ፡ ሕብልያ ፡ ደቂቅነ ፡ ወፄዋ ፡ ለእለ ፡ ይእዜ ፡ ነሐበልዮሙ ፡ ወንፄውዎሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1742,
+   "heard": "A l'aile l'aile l'aile, baka abiratina wa la hawadna agilina",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ በከያ ፡ አቤራቲነ ፡ ወላሐዋ ፡ ደናግሊነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1613,
+   "heard": "A l'élan, a l'élan, yohuriswanin, wa kaloofis anatinna.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ አውየዉ ፡ ርሡኣኒነ ፡ ወከልሑ ፡ ሕፃናቲነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1498,
+   "heard": "A l'illena, a l'illena, ma nixteanna, ma sanat hakarna.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ አንብዓ ፡ አንስቲያነ ፡ ወማሰነት ፡ ሀገርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "A la fin de la journée, on ne peut pas faire de la même chose.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "አሌ ፡ ለነ ፡ አሌ ፡ ለነ ፡ እምዮም ፡ እስከ ፡ ተፍጻሜተ ፡ መዋዕሊነ ፡ ምስለ ፡ ደቂቅነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "On a des choses qui sont très importantes,  si on ne peut pas faire des choses très importantes,  si on ne peut pas faire des choses très importantes.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ አሌለነ ፡ እስመ ፡ ተነሥተ ፡ ክብራ ፡ ለወለተ ፡ ጽዮን ፡ ክብርት ፡ ወዐብየ ፡ ክብራ ፡ ለወለተ ፡ ኢትዮጵያ ፡ ኅስርት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "TAMEL A ARAK ZIABIER WAMAN WISA HAL",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ተምዕዐ ፡ እግዚኣብሔር ፡ ወመኑ ፡ ይሣሀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.149,
+   "heard": "Aztarakusa Iqziabgir women we annesvel",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "አስተራኰሰ ፡ እግዚኣብሔር ፡ ወመኑ ፡ ያነጽሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "Je ne veux pas que tu fasses de la chute pour me dire que je ne veux pas que tu fasses de la chute.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "መከረ ፡ እግዚኣብሔር ፡ ወመኑ ፡ ይትቃወማ ፡ ለምክሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1449,
+   "heard": "Il a bien pu se faire croiser et qu'il ne peut pas croiser.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ፈቀደ ፡ እግዚኣብሔር ፡ ወመኑ ፡ የአብያ ፡ ለኅሊናሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.162,
+   "heard": "et bien, il y a des objets à faire et de la faire.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ይቤ ፡ እግዚኣብሔር ፡ ወኵሉ ፡ ይከውን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "A sera g'siabhir wal m'oza yaqab.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "አኅሰረ ፡ እግዚኣብሔር ፡ ወአልቦ ፡ ዘያከብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "N'essaie pas de vous abuser et de vous abonner.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ነሥአ ፡ እግዚኣብሔር ፡ ወአልቦ ፡ ዘያገብእ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1503,
+   "heard": "Salut à tous et à la prochaine !",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ጸልአ ፡ እግዚኣብሔር ፡ ወአልቦ ፡ ዘያፈቅር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1504,
+   "heard": "A l'aile n'enza qibur semine yomstaman n'enza semine",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ እንዘ ፡ ክቡር ፡ ስምነ ፡ ዮምሰ ፡ ተመነነ ፡ ስምነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "On a pu être là, on a pu s'appuyer à la maison, on a pu s'adresser à la bataille.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ እንዘ ፡ ሰብአ ፡ ቤት ፡ ንሕነ ፡ ኮነ ፡ ሰብአ ፡ አፍአ ፡ እንዘ ፡ ሰብአ ፡ ውስጥ ፡ ንሕነ ፡ ተሰደድነ ፡ በኀጢአትነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1499,
+   "heard": "Je ne sais pas comment on se voit de la faute, on se voit de la faute et on se voit de la faute.",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "እስመ ፡ እግዚኣብሔር ፡ ያፈቅር ፡ ንጽሐ ፡ ካህናትኒ ፡ አበይዋ ፡ ለንጽሕ ፡ ወአፍቀርዋ ፡ ለርኵስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1722,
+   "heard": "et le prophet a donné des histoires et des histoires pour que l'on puisse entendre.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "ወነቢያትኒ ፡ ገሠጹነ ፡ ወኢተገሠጽነ ፡ ወአስምዑነ ፡ ወኢሰማዕነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1788,
+   "heard": "A-le-l-l-n Baha tiatinatamannana baha sarinatakassafina",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "አሌለነ ፡ በኀጢአትነ ፡ ተመነነ ፡ በኀሳርነ ፡ ተቀሠፍነ ።"
+  }
+ ],
+ "residuePct": 100.0
+}

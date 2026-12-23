@@ -1,0 +1,304 @@
+{
+ "story": "kebra-nagast-ch57-58",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 32,
+ "generated": "2026-12-23T07:54:30Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.16,
+   "heard": "Je vous remercie et je vous remercie pour votre attention.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ኀምሳ ወሰብዐቱ ፡ በእንተ ፡ ውድቀተ ፡ ሳዶቅ ፡ ካህን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1486,
+   "heard": "Je n'ai pas le temps pour le faire, mais je n'ai pas le temps pour le faire.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወርእዮ ፡ ዘንተ ፡ ወድቀ ፡ በገጹ ፡ ውስተ ፡ ምድር ፡ ወተክዕወት ፡ ነፍሱ ፡ በላዕሌሁ ፡ እስመ ፡ ደንገፀ ፡ ወኮነ ፡ ከመ ፡ በድን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1278,
+   "heard": "Le plus important est que l'on puisse se réagir et se réagir.  Il faut que l'on se réagisse et qu'il y ait un bon plan pour les gens qui sont en train de se réagir.  Il faut que l'on se réagisse et qu'il y ait un bon plan pour les gens qui sont en train de se réagir.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ጐንደየ ፡ ወፂአ ፡ ለአከ ፡ ሎቱ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ወረከቦ ፡ ውዱቀ ፡ ከመ ፡ በድን ፡ ወአንሥኦ ፡ ርእሶ ፡ ወገሰሶ ፡ ልቦ ፡ ወአንፎ ፡ እመ ፡ ይረክብ ፡ ምዉቀ ፡ እስትንፋስ ፡ በላዕሌሁ ፡ ወነፍሖ ፡ ወአንሥኦ ፡ ወነገፎ ፡ ወአፅግዖ ፡ ውስተ ፡ ጠረጲዛ ፡ ወተንሥአ ፡ ወነጸረ ፡ ውስተ ፡ ምንባሪሃ ፡ ለጽዮን ፡ ወኢረከባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.135,
+   "heard": "Et vous pouvez vous dire que vous avez appris à l'étranger et que vous avez appris à l'étranger.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወወድቀ ፡ ወወደየ ፡ ሐመደ ፡ ውስተ ፡ ርእሱ ፡ ወተንሥአ ፡ ወሖረ ፡ ወከልሐ ፡ በአናቅጺሃ ፡ ለቤተ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1589,
+   "heard": "Votre somme Thadims es cabita nubus.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወተሰምዐ ፡ ድምፅ ፡ እስከ ፡ ቤተ ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1394,
+   "heard": "Les voisins de l'Assemblée Saint-Peters-Mexico sont các que la chérie de la chambre de l'État s'est créée dans la Chambre, et la Chambre est ici.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ ንጉሥ ፡ ወአዘዘ ፡ ይዑዱ ፡ ዐዋዲ ፡ ወይንፍሑ ፡ ቀርነ ፡ ፀባኢት ፡ ከመ ፡ ይሖሩ ፡ ወይስድድዎ ፡ ለሰብአ ፡ ብሔረ ፡ ኢትዮጵያ ፡ ወለእመ ፡ ረከቦሙ ፡ ከመ ፡ የአኀዞ ፡ ለወልዱ ፡ ወያግብኦ ፡ ምስለ ፡ ጽዮን ፡ ወይቅትሎሙ ፡ ለኵሎሙ ፡ በአፈ ፡ ኀጺን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1271,
+   "heard": "C'est un nom qui aоды la Muse et l'exécutitur de la ville d'Israël.  C'est un nom qui a été confisé pour tous les autres.  Le nombre de reines et les déterrits n'est pas très fort.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ በአፉሁ ፡ ነበበ ፡ ወይቤ ፡ ሕያው ፡ እግዚኣብሔር ፡ አምላከ ፡ እስራኤል ፡ ከመ ፡ ሰብአ ፡ ሞት ፡ እሙንቱ ፡ ወኢኮኑ ፡ ለሕይወት ፡ እስመ ፡ በአማን ፡ ይደልዎሙ ፡ ሞት ፡ በእንተ ፡ ዘሰረቁ ፡ ቤተ ፡ መቅደሱ ፡ ለእግዚኣብሔር ፡ ወፈቀዱ ፡ ያርኵሱ ፡ ማኅደረ ፡ ስሙ ፡ ውስተ ፡ ምድር ፡ ዘአልቦ ፡ ሕገ ፨"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1594,
+   "heard": "5.  8.  7.  8.  6.  11.  6.  4.  5.  5.  6.  7.  8.  9.  9.  7.  9.  9.  9.  9.  7.  9.  10.  10.  10.  12.  14.  15.  18.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ኀምሳ ወሰመንቱ ፡ ኀበ ፡ ተንሥአ ፡ ሰሎሞን ፡ ይቅትሎሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.148,
+   "heard": "Comme le salamon est très dur et il est difficile de faire le sourire.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ከመዝ ፡ ተናገረ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወተንሥአ ፡ በመዐት ፡ ወሖረ ፡ ከመ ፡ ይኅሥሦሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1272,
+   "heard": "Et donc, nous avons été très heureux de voir les gens qui ont été venus de l'Asraël et de l'Israël.  Et nous avons aussi été très heureux de voir les gens qui ont été venus de l'Israël et de l'Israël.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተንሥኡ ፡ ንጉሥ ፡ ወመኳንንቲሁ ፡ ወኀያላኒሁ ፡ ተጋብኡ ፡ አእሩገ ፡ እስራኤል ፡ ውስተ ፡ ቤተ ፡ እግዚኣብሔር ፡ ምስለ ፡ አቤራት ፡ ወደናግል ፡ ወበከዩ ፡ በእንተ ፡ ጽዮን ፡ እስመ ፡ ተነሥአት ፡ እምኔሆሙ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1389,
+   "heard": "Il n'est pas possible de faire la paix sur le fond de la règle de l'Esaad.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወለሰዶቅኒ ፡ እስመ ፡ ገብአ ፡ ልቡ ፡ እምድኅረ ፡ ጕንዱይ ፡ ሰዐት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1487,
+   "heard": "Où est-ce que tu as à partir d'une main, ou de prendre un tas à l'autre, pour qu'il s'applique à l'un de tous ?",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አዘዘ ፡ ንጉሥ ፡ ከመ ፡ ይሖሩ ፡ ይምነ ፡ ወፅግመ ፡ ከመ ፡ እመቦ ፡ ከመ ፡ ይትገሐሡ ፡ እምፍርሀተ ፡ ስርቅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1552,
+   "heard": "et n'est-ce que le bonheur de l'Ethiopie, qui est le plus grand et le plus grand.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወለሊሁሰ ፡ ንጉሥ ፡ ተንሥአ ፡ በአሠረ ፡ ፍኖቶሙ ፡ ለሰብአ ፡ ኢትዮጵያ ፡ ወፈነወ ፡ መባርዲን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2133,
+   "heard": "Sab'a'afras",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ሰብአ ፡ አፍራስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Je ne peux pas faire de la même chose que ça.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ከመ ፡ ያእምሩ ፡ ኀበ ፡ ሀለዉ ፡ ወይግብኡ ፡ ወይንግርዎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.133,
+   "heard": "On ne peut pas faire de l'argent pour la fin de la vie, et il y a 7 étapes comme le Bousomou et le Béthalais.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ወበጽሑ ፡ ሀገረ ፡ ምስር ፡ ኀበ ፡ ተዐየኑ ፡ ህየ ፡ ሰብአ ፡ ኢትዮጵያ ፡ ምስለ ፡ ንጉሦሙ ፡ ወኀበሂ ፡ ተሰለምዋ ፡ ለጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "Et il s'est dit que je n'ai pas le droit de faire ça.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወተፈሥሑ ፡ ወሐተቱ ፡ ኪያሆሙ ፡ ሐራ ፡ ንጉሥ ፡ ወይቤልዎሙ ፡ ሰብአ ፡ ብሔረ ፡ ግብጽ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Pécuche-vous que le Mélanie J.Bazih a pu se faire faire le tour des pays,  et que le Mélanie J.Bazih a pu faire le tour des pays, et que le Mélanie J.Bazih a pu se faire faire le tour des pays.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "እምርሑቅ ፡ መዋዕል ፡ በዝየ ፡ ኀለፉ ፡ ሰብአ ፡ ኢትዮጵያ ፡ እንዘ ፡ ይረውጹ ፡ በሰረገላ ፡ ከመ ፡ መላእክት ፡ ወይቀልሉ ፡ እምነ ፡ አንስርት ፡ በውስተ ፡ ሰማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1584,
+   "heard": "Où est-il aux moues maïsé la taille de la fourrime de Koumou ?",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይቤልዎሙ ፡ ማእዜ ፡ ዕለት ፡ ኀለፉ ፡ እምኔክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Wabail Oumu yumtaw mawaal bazaal l'afoum'nina",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወይቤልዎሙ ፡ ዮም ፡ ተሱዕ ፡ መዋዕል ፡ በዘ ፡ ኀለፉ ፡ እምኔነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Wabou amman yomu illa gabbo  wa nagarolan uguzzalumoon  kam'al'afu tow'ama wa al-imza'al'afu  b'mit sir.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወቦ ፡ እምኔሆሙ ፡ እለ ፡ ገብኡ ፡ ወነገርዎ ፡ ለንጉሥ ፡ ሰሎሞን ፡ ከመ ፡ ኀለፉ ፡ ተሱዐ ፡ መዋዕል ፡ እምዘ ፡ ኀለፉ ፡ እምስር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et il s'est dit que le jour est venu de l'épreuve de la guerre.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአብያጺነሰ ፡ ሖሩ ፡ ከመ ፡ ይኅሥሡ ፡ እስከ ፡ ባሕረ ፡ ኢርትራ ፡ ወንሕነሰ ፡ ገባእነ ፡ ከመ ፡ ንንግርከ ፡ ዘንተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.153,
+   "heard": "Ils ont dit que vous n'avez jamais entendu d'un petit maman qui a été allé à l'hôtel de sa femme, et qu'il n'y a pas encore un petit maman qui l'a eu.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "እስኩ ፡ ኀሊ ፡ ለሊከ ፡ ንጉሥ ፡ በዕለተ ፡ ሰኑይ ፡ እምከመ ፡ ወፅኡ ፡ እምኀቤከ ፡ በጽሑ ፡ በሠሉስ ፡ ኀበ ፡ ፈለገ ፡ ተከዚ ፡ ሀገረ ፡ ምስር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.156,
+   "heard": "On ne peut pas s'en faire, si nous sommes les parents de Léonid,  mais on ne peut pas s'en faire, si nous sommes les parents de Léonid.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወለነኒ ፡ ሶበ ፡ ፈነውከነ ፡ እምኢየሩሳሌም ፡ በጻሕነ ፡ በዕለተ ፡ ሰንበት ፡ ወገባእነ ፡ ኀቤከ ፡ ዮም ፡ በዕለተ ፡ ራብዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "Hâli kêbâ tâbâmâ tâneibâ zûmântu sabb.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ኀሊኬ ፡ በጥበብ ፡ መጠነ ፡ ይበጽሑ ፡ እሙንቱ ፡ ሰብእ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Et il y a des gens qui ont été élevé par la Chambre,  et qui ont été réclamés par la Chambre.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወተምዐ ፡ ንጉሥ ፡ ወይቤ ፡ አኀዝዎሙ ፡ ኀምስቲሆሙ ፡ እስከ ፡ ንረክብ ፡ ጽድቀ ፡ ቃሎሙ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "Et vous avez appris à la fin de cette vidéo, et vous avez appris à la fin de cette vidéo.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወአፍጠኑ ፡ ሐዊረ ፡ ንጉሥ ፡ ወሰራዊቱ ፡ ወበጽሑ ፡ ጋዛ ፡ ወተስእሎሙ ፡ ወይቤሎሙ ፡ ማእዜ ፡ ኀለፈ ፡ ወልድየ ፡ እምኔክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1588,
+   "heard": "Aosu waibelu halafa yati salus elad.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ ወይቤሉ ፡ ኀለፈ ፡ ይእቲ ፡ ሠሉስ ፡ ዕለት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "Je ne peux pas dire que je suis un homme qui a des hommes et qui a des hommes comme moi, mais je ne peux pas dire que je suis un homme qui a des hommes et qui a des hommes comme moi.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ጸዐኑ ፡ ሰረገላቲሆሙ ፡ አልቦ ፡ ዘየሐውር ፡ መልዕልተ ፡ ምድር ፡ አላ ፡ በሰረገላ ፡ ስቁላን ፡ መልዕልተ ፡ ነፋስ ፡ ወይቀልሉ ፡ እምነ ፡ አንስርት ፡ ዘውስተ ፡ ሰማይ ፡ ወኵሉ ፡ ንዋዮሙ ፡ የሐውር ፡ ምስሌሆሙ ፡ መልዕልተ ፡ ነፋስ ፡ በሰረገላ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et il n'y a pas de passe de poissons qui ne font pas de poissons,  mais des poissons qui ne font pas de poissons,  et que le poisson n'a pas de poissons.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወለነሰ ፡ መሰለነ ፡ ዘአንተ ፡ ረሰይከ ፡ ሎሙ ፡ በጥበብከ ፡ ከመ ፡ ይሖሩ ፡ በሰረገላ ፡ መልዕልተ ፡ ነፋስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1428,
+   "heard": "Et il faut que l'on se mette à l'enquête pour qu'on puisse les faire.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወይቤሎሙ ፡ ቦኑ ፡ ዘሀለወት ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ምስሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "et ils sont sur le buzzer",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወይቤልዎ ፡ አልቦ ፡ ዘርኢነ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

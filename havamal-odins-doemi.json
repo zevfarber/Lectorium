@@ -10,18 +10,18 @@
  "work": "Hávamál",
  "workEn": "Hávamál",
  "part": "Óðins dœmi (stanzas 80–110)",
- "source": "Gustav Neckel, Edda: Die Lieder des Codex Regius nebst verwandten Denkmälern, 1st edition (Heidelberg: Carl Winter, 1914), Hávamál, stanzas 80–110, pp. 28–33. Text transcribed from Neckel's page images and reproduced in his normalization exactly — þ, ð, æ, œ, the nasal vowel ǫ, ø, acute length-marks, the -z/-az/-oz middle endings, i for j (sitia, miǫk), -om datives, þvíat as one word. Italicized (editorially emended or expanded) letters are set as plain letters; the emendations that change the sense are noted. Neckel's raised commas marking direct speech (st. 98) are kept. In his apparatus, bold sigla are manuscripts (R = Codex Regius) and italic sigla are scholars (Mh = Müllenhoff, R = Rask, D = Dietrich, J = Finnur Jónsson, Hs = Heusler, Gv = Grundtvig, B = Bugge); the notes here follow that distinction. Eddic poems are cited by stanza, so the margin numbers are stanza numbers. Pronunciation convention: reconstructed classical Old Icelandic, c. 1200 — and the recorded reading follows it, within one honest limit. No Icelandic synthetic voice exists that accepts phonetic instruction, so the reading is produced by a German neural voice under per-word phonetic pinning: every sound is specified outright rather than left to a modern language's habits. This deliberately avoids the eight centuries of change that separate modern Icelandic from the poem — hv is [hw], as in English 'what', not the modern [kv]; ǫ is [ɔ], not ö; á and ó are pure vowels, not diphthongs; ll is a plain lateral, not the modern [tl]; and final -r, the nominative ending on hundreds of these words, is voiced rather than whispered. The limit: the carrier admits only two long vowels, so Old Norse's long/short contrast is carried by vowel quality (á/a, é/e, í/i, ó/o, ú/u, ý/y all stay distinct) rather than by true duration, and long consonants are read short. Translations made fresh from the original.",
- "about": "The second movement of the Hávamál, running from the end of the proverbs to the break Neckel prints at stanza 110. It begins in the gnomic voice of the Gestaþáttr — praise the day at evening, buy a horse lean — and then turns into something stranger. At stanza 84 begins what Karl Müllenhoff named the ‘first Odin example’: a warning against trusting women, a vast catalogue of things that cannot be relied on, and then, at 91, an admission that men's hearts are exactly as false. What follows is the speaker's own humiliation — he waits in a reed-bed for Billing's daughter and is left a dog tied to her bed — and then, from 104, the theft of the mead of poetry from Suttungr and Gunnlǫð, told by the thief, who admits he repaid her badly. The section ends in another voice altogether, accusing Óðinn of breaking an oath sworn on the sacred ring. Everything printed here is a modern editor's normalization of a single manuscript, the Codex Regius (GKS 2365 4to, c. 1270); the verse is ljóðaháttr, and the margin numbers are stanza numbers.",
+ "source": "F. Detter and R. Heinzel, Sæmundar Edda, vol. 1: Text (Leipzig: Georg Wigand, 1903), Hávamál, stanzas 80–110, in the University of Toronto copy scanned by the Internet Archive. The text was read letter for letter from the page images. The edition stays close to the spelling of the medieval manuscript, uneven as it is, so the same word may be written in more than one way (enn and en, sítt and sít, upp and up). Four things are changed for the reader: v is printed for the edition's consonantal u; ð is printed for its þ inside and at the end of words; æ and œ are told apart where it prints one letter for both; and st. 11 has verra for a slip in the print. The stanza numbers are the usual ones, which the edition gives in brackets, and they are the numbers in the margin. Pronunciation convention: reconstructed classical Old Icelandic, c. 1200 — and the recorded reading follows it, within one honest limit. No Icelandic synthetic voice exists that accepts phonetic instruction, so the reading is produced by a German neural voice under per-word phonetic pinning: every sound is specified outright rather than left to a modern language's habits. This deliberately avoids the eight centuries of change that separate modern Icelandic from the poem — hv is [hw], as in English 'what', not the modern [kv]; ǫ is [ɔ], not ö; á and ó are pure vowels, not diphthongs; ll is a plain lateral, not the modern [tl]; and final -r, the nominative ending on hundreds of these words, is voiced rather than whispered. The limit: the carrier admits only two long vowels, so Old Norse's long/short contrast is carried by vowel quality (á/a, é/e, í/i, ó/o, ú/u, ý/y all stay distinct) rather than by true duration, and long consonants are read short. Translations made fresh from the original.",
+ "about": "The second movement of the Hávamál, running from the end of the proverbs to stanza 110. It begins in the gnomic voice of the Gestaþáttr — praise the day at evening, buy a horse lean — and then turns into something stranger. At stanza 84 begins what is often called the ‘first Odin example’: a warning against trusting women, a vast catalogue of things that cannot be relied on, and then, at 91, an admission that men's hearts are exactly as false. What follows is the speaker's own humiliation — he waits in a reed-bed for Billing's daughter and is left a dog tied to her bed — and then, from 104, the theft of the mead of poetry from Suttungr and Gunnlǫð, told by the thief, who admits he repaid her badly. The section ends in another voice altogether, accusing Óðinn of breaking an oath sworn on the sacred ring. The poem survives in a single manuscript, the Codex Regius (GKS 2365 4to, c. 1270); the verse is ljóðaháttr, and the margin numbers are stanza numbers.",
  "glossaryFile": "havamal-glossary.json",
  "sentences": [
   {
    "p": true,
    "v": true,
    "ln": 80,
-   "t": "Þat er þá reynt,\ner þú at rúnom spyrr,\ninom reginkunnom,\nþeim er gørðo ginnregin\nok fáði fimbulþulr:\nþá hefir hann batst, ef hann þegir.",
-   "l": "That is then proved,\nwhen you ask after the runes,\nthe god-descended ones,\nthose which the mighty powers made\nand the great sage stained:\nthen he does best if he keeps silent.",
+   "t": "Þat er þá reynt, er þú at rúnom spyrr\nenom reginkunnom,\nþeim er gørðo ginregin\nok fáði\nfimbulþulr:\nþá hefir hann bazt, ef hann þegir.",
+   "l": "That is then proved, when you ask after the runes,\nthe god-descended ones,\nthose which the mighty powers made\nand stained\nthe great sage:\nthen he does best if he keeps silent.",
    "i": "This is the test of it, when you come asking after the runes — the runes of divine descent, that the mighty powers made and the great sage stained: a man does best then if he holds his tongue.",
-   "n": "Three of the poem's grandest words fall inside six lines: reginkunnr 'sprung from the gods', ginnregin 'the mighty powers', fimbulþulr 'the great sage' — a þulr being a reciter of lore, which is the office the whole poem speaks from. fá is the technical verb for colouring carved runes, with pigment or with blood. The last line is a genuine crux: hann has no clear antecedent, and it is usually taken as the questioner, who does best to say nothing about what he has learned. Neckel's apparatus records that Müllenhoff rearranged the order here, moving 80 up behind 77 and taking 76, 77 and 80 together as the close of the first gnomic poem; Neckel notes the proposal without following it."
+   "n": "Three of the poem's grandest words fall inside this stanza: reginkunnr 'sprung from the gods', ginregin 'the mighty powers', fimbulþulr 'the great sage', a þulr being a reciter of lore, which is the office the whole poem speaks from. fá is the technical verb for colouring carved runes, with pigment or with blood. The last line is a real difficulty: hann 'he' has no clear antecedent, and it is usually taken as the questioner, who does best to say nothing about what he has learned. The stanza's metre is irregular, and it may not have stood here originally."
   },
   {
    "p": true,
@@ -36,7 +36,7 @@
    "p": true,
    "v": true,
    "ln": 82,
-   "t": "Í vindi skal við hǫggva,\nveðri á sió róa,\nmyrkri við man spialla:\nmǫrg ero dags augo.\nÁ skip skal skriðar orka,\nen á skiǫld til hlífar,\nmæki hǫggs,\nen mey til kossa.",
+   "t": "Í vindi skal við hǫggva,\nveðri á sió róa,\nmyrkri við man spialla —\nmǫrg ero dags augo —,\ná skip skal skriðar orka,\nen á skiǫld til hlífar,\nmæki hǫggs,\nenn mey til kossa.",
    "l": "In a wind one should hew wood,\nin fair weather row out to sea,\nin the dark talk with a girl:\nmany are the day's eyes.\nOf a ship one should get speed,\nand of a shield, for cover,\nof a sword a stroke,\nand of a girl, for kisses.",
    "i": "Cut your timber in a wind, row out in fair weather, talk with a girl in the dark: the day has many eyes. Ask a ship for speed, a shield for cover, a sword for a stroke, a girl for kisses.",
    "n": "mǫrg ero dags augo — 'many are the eyes of day': daylight sees from every side. Note the trap in line 1: við here is not the preposition 'with' but viðr 'wood, timber' in the accusative, so the line is 'hew wood', not 'hew with'. veðri in line 2 is simply 'in weather'; the sense 'in fair weather' comes from what the line is for. Lines 5–8 alternate two constructions that English flattens into one: orka takes a bare genitive of what you get (skriðar 'of speed', hǫggs 'of a stroke'), but til + genitive for what a thing is for (til hlífar 'for cover', til kossa 'for kisses'). man (neuter) is a bondmaid or young woman; it returns at st. 92."
@@ -45,7 +45,7 @@
    "p": true,
    "v": true,
    "ln": 83,
-   "t": "Við eld skal ǫl drekka,\nen á ísi skríða,\nmagran mar kaupa,\nen mæki saurgan,\nheima hest feita,\nen hund á búi.",
+   "t": "Við eld skal ǫl drekka\nen á ísi skríða,\nmagran mar kaupa,\nen mæki saurgan,\nheima hest feita\nen hund á búi.",
    "l": "By the fire one should drink ale,\nand on the ice glide,\nbuy a horse lean,\nand a sword grimy,\nfatten a horse at home,\nand a dog on the farm.",
    "i": "Drink your ale by the fire and travel on the ice; buy a horse lean and a sword grimy; fatten your horse at home and your dog at the farm.",
    "n": "Shrewd advice with an edge: a lean horse and a dirty sword cannot be dressed up by a seller — you can see exactly what you are buying. skríða 'creep, glide' is the ordinary verb for going over ice, whether on bone skates (ísleggir) or on skis. Two words here look like ones you have already met and are not: mar is marr 'steed', not marr 'sea', and búi is bú 'farm, household', not the verb búa 'dwell'."
@@ -54,10 +54,10 @@
    "p": true,
    "v": true,
    "ln": 84,
-   "t": "Meyiar orðom\nskyli manngi trúa,\nné því er kveðr kona;\nþvíat á hverfanda hvéli\nvóro þeim hiǫrto skǫpoð,\nbrigð í brióst um lagið.",
+   "t": "Meyiar orðom\nskyli manngi trúa,\nné því, er kveðr kona;\nþvíat á hverfanda hvéli\nvóro þeim hiǫrto skǫpuð,\nbrigð í brióst um lagit.",
    "l": "In a maiden's words\nshould no man trust,\nnor in what a woman says;\nfor on a wheel that turns\nwere their hearts fashioned,\nfickleness laid in the breast.",
    "i": "Let no man trust a girl's words, nor anything a woman says: their hearts were fashioned on a wheel that never stops turning, and inconstancy laid in their breasts.",
-   "n": "Müllenhoff proposed that the 'first Odin example' begins here (and the second at 103), and Neckel records the division in his apparatus. It matters for how the next ten stanzas read: they are not free-standing wisdom but the boast of a speaker who is about to be made a fool of by a woman in st. 96–102. á hverfanda hvéli is often taken as a potter's wheel, though the phrase says only 'on a turning wheel'. vóro þeim hiǫrto skǫpoð is a dative of possession — 'hearts were shaped for them' — a construction Old Norse uses where English uses a possessive. The charge is answered from the other side at st. 91, where the same voice lays it on men. manngi 'no one' is maðr with the suffixed negative -gi. Lines 4–6 are the one passage in this whole section that survives outside the Codex Regius: they are quoted in Flateyiarbók and Hauksbók, which drop þvíat and vary the wording slightly."
+   "n": "The 'first Odin example' is often said to begin here (and the second at 103). It matters for how the next ten stanzas read: they are not free-standing wisdom but the boast of a speaker who is about to be made a fool of by a woman in st. 96–102. á hverfanda hvéli is often taken as a potter's wheel, though the phrase says only 'on a turning wheel'. vóro þeim hiǫrto skǫpuð is a dative of possession, 'hearts were shaped for them', a construction Old Norse uses where English uses a possessive. The charge is answered from the other side at st. 91, where the same voice lays it on men. manngi 'no one' is maðr with the suffixed negative -gi. Lines 4–6 are the one passage in this section also quoted in a saga: a Greenlander recites them in the story of the sworn brothers."
   },
   {
    "p": true,
@@ -66,13 +66,13 @@
    "t": "Brestanda boga,\nbrennanda loga,\ngínanda úlfi,\ngalandi kráko,\nrýtanda svíni,\nrótlausom viði,\nvaxanda vági,\nvellanda katli,",
    "l": "A bursting bow,\na burning flame,\na gaping wolf,\na screeching crow,\na grunting swine,\na rootless tree,\na rising wave,\na boiling kettle,",
    "i": "A bow on the point of snapping, a flame burning, a wolf with its jaws open, a crow screeching, a pig grunting, a tree with no roots, a wave rising, a kettle at the boil —",
-   "n": "Stanzas 85–89 are a single enormous sentence. Everything in this catalogue is in the dative, hanging unattached until the verb finally arrives in st. 88: trúi engi maðr 'let no man trust'. The 8 / 8 / 4 division of 85–87 is the received editorial numbering rather than anything the poem observes — the ragged line counts are the evidence — but it is the standard way of citing the poem, so it is kept. The list is built almost entirely of present participles (brestanda, brennanda, gínanda, rýtanda, vaxanda, vellanda; galandi and fallandi carry -i rather than the expected dative -anda, as Neckel prints them). Every item is caught mid-motion, and that is the argument: nothing here holds still long enough to be relied on. bresta is 'to burst, snap' — the bow is about to break, not merely creaking."
+   "n": "Stanzas 85–89 are a single enormous sentence. Everything in this catalogue is in the dative, hanging unattached until the verb finally arrives in st. 88: trúi engi maðr 'let no man trust'. The division of 85–87 into stanzas is a convention for citing the poem rather than anything the verse observes. The list is built almost entirely of present participles (brestanda, brennanda, gínanda, rýtanda, vaxanda, vellanda; galandi and fallandi end in -i). Every item is caught mid-motion, and that is the argument: nothing here holds still long enough to be relied on. bresta is 'to burst, snap': the bow is about to break, not merely creaking."
   },
   {
    "p": true,
    "v": true,
    "ln": 86,
-   "t": "fliúganda fleini,\nfallandi báro,\nísi einnættom,\normi hringlegnom,\nbrúðar beðmálom\neða brotno sverði,\nbiarnar leiki\neða barni konungs,",
+   "t": "Fliúganda fleini,\nfallandi báro,\nísi einnættom,\normi hringlegnom,\nbrúðar beðmálom\neða brotno sverði,\nbiarnar leiki\neða barni konungs,",
    "l": "a flying dart,\na falling wave,\none-night-old ice,\na ring-coiled serpent,\na bride's bed-talk\nor a broken sword,\na bear's play\nor a king's child,",
    "i": "a spear in flight, a wave falling, ice one night old, a snake lying coiled, a bride's talk in bed or a sword with a break in it, a bear at play or a king's child —",
    "n": "Two compounds attested only here: beð-mál 'bed-speech', and hring-leginn 'ring-lain', of a snake lying coiled. A bear at play is still a bear. A king's child is on the list because he will one day be a king, with a king's memory."
@@ -81,34 +81,34 @@
    "p": true,
    "v": true,
    "ln": 87,
-   "t": "siúkom kálfi,\nsiálfráða þræli,\nvǫlo vilmæli,\nval nýfeldom,",
+   "t": "Siúkom kálfi,\nsiálfráða þræli,\nvǫlo vilmæli,\nval nýfeldom,",
    "l": "a sick calf,\na self-willed thrall,\na seeress's fair words,\nthe newly slain,",
    "i": "a sick calf, a thrall who does as he pleases, a seeress's pleasing words, the freshly killed —",
-   "n": "Neckel's st. 87 runs to only four lines; the catalogue simply spills across the numbering without regard for it. val nýfeldom is the collective valr, the slain of a battlefield — do not trust a body to be a corpse until it has cooled. vilmæli is speech meant to please, the kind a vǫlva gives a client who is paying her."
+   "n": "Only four lines: the catalogue simply spills across the stanza numbers. val nýfeldom is the collective valr, the slain of a battlefield: do not trust a body to be a corpse until it has cooled. vilmæli is speech meant to please, the kind a vǫlva gives a client who is paying her."
   },
   {
    "p": true,
    "v": true,
    "ln": 88,
-   "t": "akri ársánom\ntrúi engi maðr,\nné til snemma syni —\nveðr ræðr akri,\nen vit syni,\nhætt er þeira hvárt —,",
-   "l": "a field sown early\nlet no man trust,\nnor too soon a son —\nweather rules the field,\nand wit the son,\neach of the two is chancy —,",
-   "i": "and a field sown early let no man trust, nor put his faith in a son too soon — the weather governs the one and his own wits the other, and both are a gamble.",
-   "n": "Here at last is the verb the catalogue has been waiting for since st. 85: trúi engi maðr 'let no man trust', which takes the dative — which is why every item in the list has been in the dative. ár-sáinn 'sown early in the year': sow before the frosts are finished and the field may come to nothing. A second thought is then folded in — the son who cannot be counted on until his own sense has shown itself — with the dashes marking the aside, as Neckel punctuates it."
+   "t": "akri ársánom —\ntrúi engi maðr,\nné til snemma syni.\nveðr ræðr akri,\nenn vit syni:\nhætt er þeira hvárt.",
+   "l": "a field sown early\nlet no man trust,\nnor too soon a son.\nWeather rules the field,\nand wit the son:\neach of the two is chancy.",
+   "i": "and a field sown early let no man trust, nor put his faith in a son too soon. The weather governs the one and his own wits the other, and both are a gamble.",
+   "n": "Here at last is the verb the catalogue has been waiting for since st. 85: trúi engi maðr 'let no man trust', which takes the dative; that is why every item in the list has been in the dative. ár-sáinn 'sown early in the year': sow before the frosts are finished and the field may come to nothing. A second thought is then folded in, the son who cannot be counted on until his own sense has shown itself."
   },
   {
    "p": true,
    "v": true,
    "ln": 89,
-   "t": "bróðurbana sínom,\nþótt á brauto mœti,\nhúsi hálfbrunno,\nhesti alskiótom —\nþá er iór ónýtr,\nef einn fótr brotnar —:\nverðit maðr svá tryggr,\nat þesso trúi ǫllo!",
-   "l": "his brother's slayer,\nthough he meet him on the road,\na half-burnt house,\nan all-swift horse —\nthen the steed is useless\nif one foot breaks —:\nlet a man not grow so sure\nthat he trusts in all this!",
+   "t": "Bróðurbana sínom,\nþótt á brauto mœti,\nhúsi hálfbrunno,\nhesti alskiótom —\nþá er iór ónýtr,\nef einn fótr brotnar —\nverðit maðr svá tryggr,\nat þesso trúi ǫllo.",
+   "l": "his brother's slayer,\nthough he meet him on the road,\na half-burnt house,\nan all-swift horse —\nthen the steed is useless,\nif one foot breaks —\nlet a man not grow so sure\nthat he trusts in all this!",
    "i": "— nor the man who killed his brother, though he meets him out on the road; nor a half-burnt house, nor a horse of great speed: a steed is worth nothing at all if one leg goes. Let no man grow sure enough to trust all of it.",
-   "n": "The sentence that began at st. 85 finally closes. verðit is the negated form, verða 'become' with the suffixed -t, 'let (a man) not become'; the Codex Regius was written verðr and corrected to verðit, and without the -t the line says the opposite of what it means. The same manuscript corrects alskiótan to alskiótom in line 4 — Neckel cross-references it to the parallel case at 94, 4. The half-burnt house is the sharpest thing in the list: it is still standing, and it will not stand. Note the poem's care in the first line — it does not claim the brother's killer will strike again, only that meeting him peaceably on the road proves nothing."
+   "n": "The sentence that began at st. 85 finally closes. verðit is the negated form, verði 'become' with the suffixed -t, 'let (a man) not become'; without the -t the line would say the opposite of what it means. The half-burnt house is the sharpest thing in the list: it is still standing, and it will not stand. Note the poem's care in the first line: it does not claim the brother's killer will strike again, only that meeting him peaceably on the road proves nothing."
   },
   {
    "p": true,
    "v": true,
    "ln": 90,
-   "t": "Svá er friðr kvenna,\nþeira er flátt hyggia,\nsem aki ió óbryddom\ná ísi hálom,\nteitom, tvévetrom,\nok sé tamr illa,\neða í byr óðom\nbeiti stiórnlauso,\neða skyli haltr henda\nhrein í þáfialli.",
+   "t": "Svá er friðr kvenna,\nþeira er flát hyggia,\nsem aki ió óbryddom\ná ísi hálom,\nteitom, tvévetrom,\nok sé tamr illa,\neða í byr óðom\nbeiti stiórnlauso,\neða skyli halltr henda\nhrein í þáfialli.",
    "l": "So is the love of women,\nof those who think falsely,\nas if one drove an unspiked horse\non slippery ice,\na frisky one, two winters old,\nand be badly broken in,\nor in a raging wind\na rudderless boat,\nor a lame man should catch\na reindeer on a thawing fell.",
    "i": "Such is women's love — the love of creatures who think falsely — like driving an unspiked horse over slippery ice, a frisky two-year-old and badly broken in; or handling a rudderless boat in a howling gale; or a lame man trying to run down a reindeer on a thawing mountainside.",
    "n": "Ten lines, well past the usual six of ljóðaháttr: the stanza swells because the images keep coming. óbryddr means 'not calked' — winter shoes were fitted with spikes, and without them a horse on ice has no purchase at all. In line 6 the sentence loses its grip on its own grammar: after four datives (óbryddom, hálom, teitom, tvévetrom) tamr is a nominative, an anacoluthon editors have long noticed. beiti in line 8 is taken as a poetic word for a ship, on the authority of the medieval name-lists, with the verb carried over from aki in line 3 — but aka 'drive' of a boat is odd, and the line is not certain. þá-fiall is a fell in the thaw, wet snow over mud, the worst footing there is, and the hreinn, the reindeer, is the surest-footed animal in the north."
@@ -117,16 +117,16 @@
    "p": true,
    "v": true,
    "ln": 91,
-   "t": "Bert ek nú mæli,\nþvíat ek bæði veit:\nbrigðr er karla hugr konom;\nþá vér fegrst mælom,\ner vér flást hyggiom:\nþat tælir horska hugi.",
+   "t": "Bert ek nú mæli,\nþvíat ek bæði veit:\nbrigðr er karla hugr konom.\nþá vér fegrst mælom,\ner vér flást hyggiom:\nþat tælir horska hugi.",
    "l": "Plainly I speak now,\nfor I know both:\nfickle is men's heart towards women;\nthen are we fairest of speech\nwhen we are falsest of thought:\nthat beguiles wise minds.",
    "i": "Now I speak plainly, for I know both sides of it: a man's heart is false to a woman. We speak most sweetly when we mean it least — and that is what takes in even a clever mind.",
-   "n": "The hinge of the whole section. After seven stanzas warning against women, the voice turns and lays the same charge on men — brigðr, the adjective answering the noun brigð that was laid in women's breasts at st. 84. Whether 84–90 and 91–95 were ever composed as one poem is doubted; as Neckel prints them, this is where a boast becomes a confession, and the story of the speaker's own humiliation follows at once. fegrst and flást are superlative adverbs, 'most fairly' and 'most falsely', set against each other across the caesura."
+   "n": "The hinge of the whole section. After seven stanzas warning against women, the voice turns and lays the same charge on men: brigðr is the adjective answering the noun brigð that was laid in women's breasts at st. 84. Whether 84–90 and 91–95 were ever composed as one poem is doubted; as they stand, this is where a boast becomes a confession, and the story of the speaker's own humiliation follows. fegrst and flást are superlative adverbs, 'most fairly' and 'most falsely', set against each other."
   },
   {
    "p": true,
    "v": true,
    "ln": 92,
-   "t": "Fagrt skal mæla\nok fé bióða,\nsá er vill flióðs ást fá,\nlíki leyfa\nins liósa mans:\nsá fær, er friár.",
+   "t": "Fagrt skal mæla\nok fé bióða,\nsá er vill flióðs ást fá,\nlíki leyfa\nens liósa mans:\nsá fær, er friár.",
    "l": "Fairly one must speak\nand offer wealth,\nhe who wishes to win a woman's love,\npraise the body\nof the bright girl:\nhe gets, who courts.",
    "i": "Speak fair and offer money, if you want to win a woman's love; praise the bright girl's body. The one who courts is the one who gets.",
    "n": "leyfa 'praise' comes back from st. 81, but as a tactic now rather than a verdict — and fé is money and livestock, so the advice is frankly to pay. man is the bondmaid of st. 82, not a generic girl, which gives líki leyfa its blunt sense: praise her body. sá fær, er friár is a proverb held together by sound, fær against friár, and it stands like a heading over what follows: in st. 96–102 the speaker does precisely this, and it fails completely."
@@ -135,43 +135,43 @@
    "p": true,
    "v": true,
    "ln": 93,
-   "t": "Ástar firna\nskyli engi maðr\nannan aldregi:\nopt fá á horskan,\ner á heimskan ne fá,\nlostfagrir litir.",
+   "t": "Ástar firna\nskyli engi maðr\nannan aldregi.\nopt fá á horskan,\ner á heimskan né fá,\nlostfagrir litir.",
    "l": "For love\nshould no man\never blame another:\noften they take hold of the wise\nwhich get no hold on the fool,\nlooks fair with desire.",
    "i": "No man should ever blame another for being in love: beauty that stirs desire often catches the wise man where it leaves the fool untouched.",
-   "n": "firna takes the accusative of the person and the genitive of the thing blamed, so ástar firna is 'find fault with (someone) for love'. fá á e-n is 'to get a hold on someone'. The subject is held back to the very last word: lostfagrir litir, literally 'desire-fair hues' — the look of someone who makes you want them, which English has no single word for. Neckel queries in his notes whether the fá of line 5 carries the suffixed negative -a; we follow his printed ne fá."
+   "n": "firna takes the accusative of the person and the genitive of the thing blamed, so ástar firna is 'find fault with (someone) for love'. fá á e-n is 'to get a hold on someone'; né in line 5 is 'not'. The subject is held back to the very last word: lostfagrir litir, literally 'desire-fair hues', the look of someone who makes you want them, which English has no single word for."
   },
   {
    "p": true,
    "v": true,
    "ln": 94,
-   "t": "Eyvitar firna\ner maðr annan skal,\nþess er um margan gengr guma:\nheimska ór horskom\ngørir hǫlða sono\nsá inn mátki munr.",
+   "t": "Eyvitar firna\ner maðr annan skal,\nþess er um margan gengr guma.\nheimska ór horskom\ngørir hǫlða sono\nsá inn mátki munr.",
    "l": "In nothing at all\nshall a man blame another\nfor that which comes over many a man:\nfoolish out of wise\nit makes the sons of men,\nthat mighty desire.",
    "i": "A man should blame no one at all for what comes over so many: that mighty longing turns wise men into fools.",
-   "n": "eyvitar is a genitive used as an adverb, 'not a whit'. Line 2 is a crux: the er sits awkwardly, Rask deleted it and Dietrich read ei instead; we translate Neckel's printed text, taking er as the empty particle, and it has no separate counterpart in the English. The subject is withheld to the last line again, exactly as in st. 93 — sá inn mátki munr, 'that mighty desire' — and munr, which spans 'mind, longing, delight', is the word this whole section turns on. Neckel prints the -om of horskom in italic: the Codex Regius reads horskan and the correction is Rask's. hǫlða sono 'the sons of men' is a formula for people in general."
+   "n": "eyvitar is a genitive used as an adverb, 'not a whit'. The er of line 2 sits awkwardly; it is taken as the empty particle, and has no separate counterpart in the English. The subject is withheld to the last line again, exactly as in st. 93: sá inn mátki munr, 'that mighty desire'; and munr, which spans 'mind, longing, delight', is the word this whole section turns on. hǫlða sono 'the sons of men' is a formula for people in general."
   },
   {
    "p": true,
    "v": true,
    "ln": 95,
-   "t": "Hugr einn þat veit,\ner býr hiarta nær,\neinn er hann sér um sefa:\nøng er sótt verri\nhveim snotrom manni\nen sér øngo at una.",
+   "t": "Hugr einn þat veit,\ner býr hiarta nær:\neinn er hann sér um seva.\nøng er sót verri\nhveim snotrom manne\nenn sér øngo at una.",
    "l": "The mind alone knows\nwhat has its dwelling by the heart,\nalone he is with his own soul:\nno sickness is worse\nfor any wise man\nthan to take joy in nothing.",
    "i": "Only the mind knows what lies close beside the heart; a man is alone with his own thoughts. And for a wise man there is no sickness worse than to find pleasure in nothing at all.",
-   "n": "The boasting drops away and what is left is a man alone with himself — and the very next stanza begins the story of how he was made a fool of. Do not let hugr and hiarta collapse into one word: the mind knows what lives beside the heart. una takes the dative of what one is content with, so sér øngo at una is 'to be content with nothing for oneself'. øngo is the dative of engi 'none', which Neckel spells with ø. The Codex Regius reads manni in line 5; hal is Rask's conjecture, which Neckel records but does not adopt."
+   "n": "The boasting drops away and what is left is a man alone with himself, just before the story of how he was made a fool of begins. Do not let hugr and hiarta collapse into one word: the mind knows what lives beside the heart. sér in line 3 is the reflexive 'by himself', um seva 'about his mind'. una takes the dative of what one is content with, so sér øngo at una is 'to be content with nothing for oneself'. sót is 'sickness', later spelled sótt."
   },
   {
    "p": true,
    "v": true,
    "ln": 96,
-   "t": "Þat ek þá reynda,\ner ek í reyri sat\nok vættak míns munar;\nhold ok hiarta\nvar mér in horska mær —\nþeygi ek hana at heldr hefik.",
+   "t": "Þat ek þá reynda,\ner ek í reyri sat\nok vættak míns munar.\nhold ok hiarta\nvar mér en horska mærr:\nþeygi ek hana at heldr hefik.",
    "l": "That I found out then,\nwhen I sat in the reeds\nand waited for my delight;\nflesh and heart\nwas to me the wise maiden —\nyet I have her not any the more.",
    "i": "I learned that by trying it, sitting in the reed-bed waiting for my heart's desire: flesh and heart she was to me, that clever girl — and for all of it, I do not have her.",
-   "n": "The first of the two Odin stories begins, and it begins with the verb the poem keeps using for knowledge bought dearly: reyna 'to learn by trying', the same word as st. 80's Þat er þá reynt and st. 102's þá ek þat reynda. Two verbs here carry an enclitic pronoun fused onto the end — vættak is vætta ek 'I awaited', hefik is hefi ek 'I have' — a compression Old Norse verse likes and English cannot reproduce. hold ok hiarta is a nominative predicate: she *was* flesh and heart to him, everything bodily and everything felt. The sting is the last three words, at heldr 'any the more'."
+   "n": "The first of the two Odin stories begins, and it begins with the verb the poem keeps using for knowledge bought dearly: reyna 'to learn by trying', the same word as st. 80's Þat er þá reynt and st. 102's þá ek þat reynda. Two verbs here carry a pronoun fused onto the end: vættak is vætta ek 'I awaited', hefik is hefi ek 'I have'. hold ok hiarta comes first and stands as the predicate: she was flesh and heart to him, everything bodily and everything felt. The sting is the last line: þeygi … at heldr, 'and yet not any the more'."
   },
   {
    "p": true,
    "v": true,
    "ln": 97,
-   "t": "Billings mey\nek fann beðiom á,\nsólhvíta, sofa:\niarls ynði\nþótti mér ekki vera,\nnema við þat lík at lifa.",
+   "t": "Billings mey\nek fann beðiom á\nsólhvíta sofa.\niarls ynði\nþótti mér ekki vera\nnema við þat lík at lifa.",
    "l": "Billing's maiden\nI found on the bed,\nsun-white, asleep:\nan earl's delight\nseemed to me to be nothing,\nunless to live with that body.",
    "i": "I found Billing's daughter asleep on her bed, sun-white; and an earl's whole happiness seemed to me worth nothing, if I could not live with that body.",
    "n": "Billingr is otherwise unknown — Snorri never tells this story, and the name turns up in the dwarf-list of the Vǫluspá, which may or may not be the same figure. sólhvítr 'sun-white' is barely attested outside this line: skin so pale it looks lit. lík is simply 'body' here (the word later narrows to 'corpse'), and the stanza's frankness is the point."
@@ -180,70 +180,70 @@
    "p": true,
    "v": true,
    "ln": 98,
-   "t": "‘Auk nær apni\nskaltu, Óðinn, koma,\nef þú vilt þér mæla man;\nallt ero óskǫp,\nnema einir viti\nslíkan lǫst saman.’",
-   "l": "‘And towards evening\nyou shall come, Óðinn,\nif you would bespeak a girl for yourself;\nall is ruin,\nunless two alone know\nof such a fault together.’",
+   "t": "‘Auk nær apni\nskaltu, Óðinn! koma,\nef þú vilt þér mæla man.\nalt ero óskǫp,\nnema einir viti\nslíkan lǫst saman.’",
+   "l": "‘And towards evening\nyou shall come, Óðinn,\nif you would bespeak a girl for yourself;\nall is ruin,\nunless they alone know\nof such a fault together.’",
    "i": "‘Come back towards evening, Óðinn, if you want to speak for a girl of your own. It is all ruin unless the two alone know about a shame like this.’",
-   "n": "Her answer, which Neckel marks with raised commas as direct speech. She names him — the first time in the whole poem the speaker is identified, and it is a woman saying Óðinn's name to put him off. mæla þér man is 'to bespeak a girl for yourself': the dative þér is a dative of interest pointing back at Óðinn, so the arrangement is for him, not for her. Neckel's apparatus records that the man of line 3 was corrected from mey in the Codex Regius. óskǫp is literally 'un-shapings', the opposite of what is fated or fitting: a monstrous thing. Line 5 has no expressed subject — viti is a plain 3rd plural, 'unless (people) alone know' — and the first-person reading that most translations give follows Finnur Jónsson's emendation ein vitim; we keep Neckel's text. Note what she actually objects to: not the act, but anyone else knowing of it."
+   "n": "Her answer. She names him, the first time in the whole poem the speaker is identified, and it is a woman saying Óðinn's name to put him off. mæla þér man is 'to bespeak a girl for yourself': the dative þér is a dative of interest pointing back at Óðinn, so the arrangement is for him, not for her. óskǫp is literally 'un-shapings', the opposite of what is fated or fitting: a monstrous thing. einir viti has no expressed subject, 'unless (they) alone know'; she means the two of them. Note what she actually objects to: not the act, but anyone else knowing of it."
   },
   {
    "p": true,
    "v": true,
    "ln": 99,
-   "t": "Aptr ek hvarf,\nok una þóttomz,\nvísom vilia frá;\nhitt ek hugða,\nat ek hafa mynda\ngeð hennar allt ok gaman.",
-   "l": "Back I turned,\nand thought myself content,\naway from a sure pleasure;\nthis I thought,\nthat I would have\nall her heart and her delight.",
-   "i": "I turned back, thinking myself well pleased to leave a sure pleasure behind; I thought I would have all her heart and all her joy.",
-   "n": "Neckel prints una with the n in italic — an editor's correction; the Codex Regius reads unna. þóttomz is the middle voice (later þóttumk), 'it seemed to myself'. The irony is laid on thick: he congratulates himself on giving up a certain thing for a better one. vísom vilia frá is 'away from a sure pleasure' — a sure thing, given up."
+   "t": "Aptr ek hvarf,\nok unna þóttomz,\nvísom vilia frá.\nhitt ek hugða,\nat ek hafa mynda\ngeð hennar alt ok gaman.",
+   "l": "Back I turned,\nand thought to love,\naway from a sure pleasure;\nthis I thought,\nthat I would have\nall her heart and her delight.",
+   "i": "I turned back, in love as I thought, and left a sure pleasure behind; I believed I would have all her heart and all her joy.",
+   "n": "unna þóttomz: þóttomz is the middle voice, 'I seemed to myself', and unna is 'to love', though it can also mean 'to grant' or 'to be content', and some take the phrase as 'I thought myself well content'. vísom vilia frá is 'away from a sure pleasure'; vilia can also be 'will, sense', which would give 'away from good sense', a verdict passed by the speaker on his own folly. Either way the irony is laid on thick: he gives up a certain thing for a better one that never comes."
   },
   {
    "p": true,
    "v": true,
    "ln": 100,
-   "t": "Svá kom ek næst,\nat in nýta var\nvígdrótt ǫll um vakin:\nmeð brennandom liósom\nok bornom viði,\nsvá var mér vilstígr of vitaðr.",
-   "l": "So I came the next time,\nthat the doughty\nwar-band was all roused:\nwith burning lights\nand with borne wood,\nso was a desire-path marked out for me.",
-   "i": "So I came the next time — and the whole able war-band was roused, lights burning and torches carried. So a path of desire, or of woe, was appointed for me.",
-   "n": "vilstígr is a crux, and the reading decides the tone: with vil- it is 'the path of desire', with víl- 'a path of woe'. Neckel prints vilstígr and notes that Grundtvig read vílstígr and that all the newer editors follow him. The compound is kept visible in the literal layer and both senses in the idiomatic one, because the poem may well intend the collision. of vitaðr is an agentless passive — the path was appointed, not marked out by anyone named. um vakin is the participle of the causative vekia: the war-band was *roused*, which sets up um sofin 'gone to sleep' in the next stanza. bornom viði is 'borne wood' — torches. The joke is that the household turned out in force to light his way, and being lit is exactly what defeats him."
+   "t": "Svá kom ek næst,\nat in nýta var\nvígdrót ǫll um vakin.\nmeð brennandom liósom\nok bornom viði,\nsvá var mér vílstígr of vitaðr.",
+   "l": "So I came the next time,\nthat the doughty\nwar-band was all roused:\nwith burning lights\nand with borne wood,\nso was a woe-path marked out for me.",
+   "i": "So I came the next time, and the whole able war-band was up, with lights burning and torches carried. Such was the path of woe marked out for me.",
+   "n": "vílstígr is 'a path of woe' (víl 'misery'); others read vilstígr, with vil- 'will, desire', 'the path of desire', and the poem may well intend the echo. of vitaðr is a passive with no doer named: the path was marked out. um vakin is the participle of the causative vekia: the war-band was roused, which sets up um sofin 'gone to sleep' in the next stanza. bornom viði is 'borne wood', probably torches. The joke is that the household turned out in force to light his way, and being lit is exactly what defeats him."
   },
   {
    "p": true,
    "v": true,
    "ln": 101,
-   "t": "Auk nær morni,\ner ek var enn um kominn,\nþá var saldrótt um sofin:\ngrey eitt ek þá fann\ninnar góðo kono\nbundit beðiom á.",
+   "t": "Ok nær morni,\ner ek var enn um kominn,\nþá var saldrót um sofin.\ngrey eit ek þá fann\nennar góðo kono\nbundit beðiom á.",
    "l": "And towards morning,\nwhen I had come again,\nthen the hall-troop was asleep:\na dog alone I then found\nof the good woman\nbound on the bed.",
    "i": "And towards morning, when I came back again, the household were all asleep — and all I found of the good woman was a dog tied to her bed.",
-   "n": "The punchline, delivered flat. grey (neuter) is a dog, a cur or lapdog, used contemptuously; many readers take the substitution to be pointedly a bitch, but the word itself carries no sex. innar góðo kono is genitive, 'belonging to the good woman' — the epithet is not withdrawn, which makes it worse. Neckel's apparatus records that the Codex Regius begins the stanza Ok where he prints Auk (compare st. 98), and that Hildebrand put the caesura after eitt."
+   "n": "The punchline, delivered flat. grey (neuter) is a dog, a cur or lapdog, used contemptuously; many readers take the substitution to be pointedly a bitch, but the word itself carries no sex. ennar góðo kono is genitive, 'belonging to the good woman': the epithet is not withdrawn, which makes it worse."
   },
   {
    "p": true,
    "v": true,
    "ln": 102,
-   "t": "Mǫrg er góð mær,\nef gǫrva kannar,\nhugbrigð við hali:\nþá ek þat reynda,\ner it ráðspaka\nteygða ek á flærðir flióð;\nháðungar hverrar\nleitaði mér it horska man,\nok hafða ek þess vetki vífs.",
+   "t": "Mǫrg er góð mær,\nef gørva kannar,\nhugbrigð við hali.\nþá ek þat reynda,\ner ið ráðspaka\nteygða ek á flærðir flióð.\nháðungar hverrar\nleitaði mér it horska man,\nok hafða ek þess vætki vífs.",
    "l": "Many a good maiden is,\nif one looks closely,\nfickle of heart towards men:\nthat I found out then,\nwhen the counsel-wise\nwoman I drew into deceits;\nof every humiliation\nthe clever girl sought for me,\nand I had nothing at all of that woman.",
    "i": "Many a good girl, if you look closely, is fickle-hearted towards men. I learned that when I drew the shrewd woman on into deceits: every humiliation there is the clever girl found for me, and of that woman I had nothing whatever.",
-   "n": "The moral he draws — and note that he draws it against her. He drew her on (teygia 'to entice, lead on'), she out-thought him, and the stanza still concludes that women are hugbrigð 'fickle of mind'. Every epithet he gives her, here and in the stanzas around, praises her intelligence: ráðspǫk 'wise in counsel' and horsk 'clever' in this stanza, góð in st. 101, horsk again back in st. 96. Neckel prints the final i of vetki in italic as an editor's correction; the Codex Regius reads vetkis. Nine lines."
+   "n": "The moral he draws; and note that he draws it against her. He drew her on (teygia 'to entice, lead on'), she out-thought him, and the stanza still concludes that women are hugbrigð 'fickle of mind'. Every epithet he gives her, here and in the stanzas around, praises her intelligence: ráðspǫk 'wise in counsel' and horsk 'clever' in this stanza, góð in st. 101, horsk again back in st. 96. vætki with the genitive þess vífs is 'nothing of that woman'. Nine lines."
   },
   {
    "p": true,
    "v": true,
    "ln": 103,
-   "t": "Heima glaðr gumi\nok við gesti reifr,\nsviðr skal um sik vera,\nminnigr ok málugr,\nef hann vill margfróðr vera,\nopt skal góðs geta;\nfimbulfambi\nheitir, sá er fátt kann segia:\nþat er ósnotrs aðal.",
-   "l": "A man glad at home\nand cheerful towards guests,\nprudent about himself he shall be,\nof good memory and ready of speech,\nif he wants to be much-knowing,\noften shall he speak of good;\na mighty booby\nhe is called, who knows little to say:\nthat is the nature of the unwise.",
+   "t": "Heima glaðr gumi\nok við gesti reifr,\nsviðr skal um sik vera,\nminnigr ok málugr,\nef hann vill margfróðr vera,\nopt skal góðs geta.\nFimbulfambi heitir,\nsá er fát kann segia:\nþat er ósnotrs aðal.",
+   "l": "A man glad at home\nand cheerful towards guests,\nprudent about himself he shall be,\nof good memory and ready of speech,\nif he wants to be much-knowing,\noften shall he speak of good.\nA mighty booby he is called,\nhe who knows little to say:\nthat is the nature of the unwise.",
    "i": "A man should be cheerful at home and welcoming to his guests, and shrewd about himself; a good memory and a ready tongue, if he wants to know much; and let him often speak of what is good. The man with little to say is called a mighty booby — that is what the unwise are like.",
-   "n": "This is where Müllenhoff put the start of the 'second Odin example', though the stanza itself is plain gnomic wisdom of the Gestaþáttr kind: the seam between the two stories shows. góðs geta is 'to speak of what is good' — geta with the genitive means 'mention', not 'get'. fimbulfambi 'the mighty fool' is one of the poem's best insults and is attested nowhere else — and fimbul- is the same intensifier as in fimbulþulr, the 'mighty sage' of st. 80. The great sage and the great booby are defined by the same thing, whether they can speak; but where st. 80 said a man does best to hold his tongue, this one makes silence the mark of a fool. The poem contradicts itself openly, and the next stanza takes the side of speech. Nine lines."
+   "n": "The 'second Odin example' is often said to begin here, though the stanza itself is plain gnomic wisdom of the Gestaþáttr kind: the seam between the two stories shows. góðs geta is 'to speak of what is good'; geta with the genitive means 'mention', not 'get'. fimbulfambi 'the mighty fool' is one of the poem's best insults and is attested nowhere else, and fimbul- is the same intensifier as in fimbulþulr, the 'mighty sage' of st. 80. The great sage and the great booby are defined by the same thing, whether they can speak; but where st. 80 said a man does best to hold his tongue, this one makes silence the mark of a fool. The poem contradicts itself openly, and the next stanza takes the side of speech. Nine lines."
   },
   {
    "p": true,
    "v": true,
    "ln": 104,
-   "t": "Inn aldna iǫtun ek sótta:\nnú em ek aptr um kominn;\nfátt gat ek þegiandi þar:\nmǫrgom orðom\nmælta ek í minn frama\ní Suttungs sǫlom.",
+   "t": "Enn aldna iǫtun ek sótta,\nnú em ek aptr um kominn:\nfát gat ek þegiandi þar.\nmǫrgom orðom\nmælta ek í mínn frama\ní Suttungs sǫlom.",
    "l": "The old giant I sought out:\nnow I am come back again;\nlittle I got there by keeping silent:\nwith many words\nI spoke to my own advantage\nin Suttungr's halls.",
    "i": "I went to the old giant; now I am back. I got little there by holding my tongue — I talked my way forward, with a great many words, in Suttungr's halls.",
-   "n": "The second story, and the method reverses. Everything the poem has praised so far is silence — st. 80's 'he does best if he holds his tongue', the wary guest of the Gestaþáttr — and here Óðinn says flatly that silence got him nothing. mælta ek í minn frama is 'I spoke to my own advantage'; the poem does not use the word for lying, though what follows is a theft by deception. Neckel's apparatus records that the ek of line 1 was added in the margin of the Codex Regius, and that Heusler proposed reading Sóttak inn aldna iǫtun instead."
+   "n": "The second story, and the method reverses. Everything the poem has praised so far is silence (st. 80's 'he does best if he keeps silent', the wary guest of the Gestaþáttr), and here Óðinn says flatly that silence got him nothing. mælta ek í mínn frama is 'I spoke to my own advantage'; the poem does not use the word for lying, though what follows is a theft by deception."
   },
   {
    "p": true,
    "v": true,
    "ln": 105,
-   "t": "Gunnlǫð mér um gaf\ngullnom stóli á\ndrykk ins dýra miaðar;\nill iðgiǫld\nlét ek hana eptir hafa\nsíns ins heila hugar,\nsíns ins svára sefa.",
+   "t": "Gunnlǫð mér um gaf\ngullnom stóli á\ndrykk ins dýra miaðar.\nill iðgiǫld\nlét ek hana eptir hafa\nsíns ins heila hugar,\nsíns ins svára seva.",
    "l": "Gunnlǫð gave me\non a golden seat\na drink of the precious mead;\nan ill repayment\nI let her have afterwards\nfor her whole heart,\nfor her heavy spirit.",
    "i": "Gunnlǫð gave me, on a golden seat, a drink of the precious mead. I left her an ill return for her whole heart, for her grieving spirit.",
    "n": "The one stanza in the episode that admits what it cost her, and it does not soften the admission: ill iðgiǫld 'evil repayment' is the poem's own verdict on its speaker. The two genitives síns ins heila hugar and síns ins svára sefa are what the repayment is measured against — she gave a whole heart and got that. Whether svárr here is 'heavy with grief' or 'earnest, weighty' is arguable; either way she is the injured party. Seven lines."
@@ -252,7 +252,7 @@
    "p": true,
    "v": true,
    "ln": 106,
-   "t": "Rata munn\nlétomk rúms um fá\nok um griót gnaga;\nyfir ok undir\nstóðomk iǫtna vegir:\nsvá hætta ek hǫfði til.",
+   "t": "Rata munn\nlétomk rúms um fá\nok um griót gnaga.\nyfir ok undir\nstóðomk iǫtna vegir:\nsvá hætta ek hǫfði til.",
    "l": "Rati's mouth\nI made get me room\nand gnaw through the rock;\nabove and below\nstood about me the giants' ways:\nso did I risk my head.",
    "i": "I made Rati's mouth eat me out a passage and gnaw through the stone; the roads of the giants ran above me and below. That is how I staked my head.",
    "n": "The grammar carries the point: munn is accusative, so Rati's mouth is not the actor — this is láta with an accusative and an infinitive, 'I made Rati's mouth get room and gnaw'. Óðinn is the one boring in. Rati is the auger that made the tunnel into the mountain, and it is one of the few *named* details this account shares with Snorri's telling in the Skáldskaparmál, which very likely drew on this poem. létomk and stóðomk carry the -mk middle ending, 'for myself' and 'about me'. hætta hǫfði til is 'to risk one's head on it' — the same image as the head-wagers of the wisdom contests, though the fixed formula there is veðia hǫfði."
@@ -261,37 +261,37 @@
    "p": true,
    "v": true,
    "ln": 107,
-   "t": "Vel keypts litar\nhefi ek vel notit,\nfás er fróðom vant;\nþvíat Óðrerir\ner nú upp kominn\ná alda vés iarðar.",
-   "l": "Of the well-bought shape\nI have made good use,\nlittle is wanting to the wise;\nfor Óðrerir\nis now come up\nto the earth's sanctuary of men.",
-   "i": "The shape I bought so well has served me well — little is wanting to a wise man. Óðrerir has come up now, into the earth's holy place of men.",
-   "n": "Almost nothing in this stanza is secure. litr 'hue, shape' is usually taken as the shape-changing — Óðinn got in as a snake — and vel keypts 'well bought' is then a bitter joke two stanzas after ill iðgiǫld; but Neckel's apparatus records rival readings for the word itself (Vélkeypts from the Corpus Poeticum Boreale, líðar 'of the drink' from Hildebrand, hlutar from Finnur Jónsson), and líðar would give a wholly different sense. The last line is worse: as Neckel prints it, á governs three genitives in a row and no accusative or dative, which is why five editors — Bugge, Grundtvig, Hildebrand, Finnur Jónsson and Gering — each redistribute the same handful of words differently. The rendering here is a construal of an unconstruable line, offered because something has to stand there. Óðrerir is the mead, or the vessel that holds it — the sources disagree — and the name means something like 'stirrer of the spirit'."
+   "t": "Vélkeyptz litar\nhefi ek vel notið:\nfás er fróðom vant.\nþvíat Óðrerir\ner nú upp kominn\ná alda vés iarðar.",
+   "l": "Of the guile-bought beauty\nI have made good use:\nlittle is wanting to the wise;\nfor Óðrerir\nis now come up\nto the earths of men's dwelling.",
+   "i": "The beauty I bought by guile I have used well; a wise man lacks for little. For Óðrerir has now come up here, to the lands where men live.",
+   "n": "Almost nothing in this stanza is secure. vélkeyptr is 'bought with guile' (vél 'trick') and is found only here. litr is 'hue, look, beauty': either Gunnlǫð's beauty, won by deceit (compare the lostfagrir litir of st. 93), or Óðinn's own shape, changed by trickery to get in. The last line is worse. We take iarðar as the plural 'lands, fields' after á, and alda vés as 'of the dwelling of men'; others understand vé as 'holy place'. Óðrerir is the mead of poetry, or the vessel that holds it (the sources disagree), and the name means something like 'stirrer of the spirit'."
   },
   {
    "p": true,
    "v": true,
    "ln": 108,
-   "t": "Ifi er mér á,\nat ek væra enn kominn\niǫtna gǫrðom ór,\nef ek Gunnlaðar ne nytak,\ninnar góðo kono,\nþeirar er lǫgðomk arm yfir.",
+   "t": "Ifi er mér á,\nat ek væra en kominn\niǫtna gǫrðom ór,\nef ek Gunnlaðar né nytak,\nennar góðo kono,\nþeirar er lǫgðomk arm yfir.",
    "l": "Doubt is upon me\nthat I would ever have come\nout of the giants' courts,\nif I had not had Gunnlǫð,\nthe good woman,\nwho laid her arm over me.",
    "i": "I doubt I would ever have got out of the giants' courts if I had not had Gunnlǫð, that good woman, who laid her arm across me.",
-   "n": "An admission — and the second time in eight stanzas that a woman he has wronged is called in góða kona. lǫgðomk is the -mk middle again, 'laid over me'. ne is the older negative particle (as at st. 93), and nytak is nióta 'to have the use of' in the preterite subjunctive with the enclitic -k 'I': the whole sentence is a past counterfactual. enn is 'ever, still', not 'back'. This is as close as the poem comes to gratitude, and two stanzas later the affair is called an oath-breaking."
+   "n": "An admission — and the second time in eight stanzas that a woman he has wronged is called góð kona. lǫgðomk is the -mk middle again, 'laid over me'. né is the negative, 'not' (as at st. 93), and nytak is nióta 'to have the use of' in the preterite subjunctive with the enclitic -k 'I': the whole sentence is a past counterfactual. en is 'still, yet', not 'back'. This is as close as the poem comes to gratitude, and two stanzas later the affair is called an oath-breaking."
   },
   {
    "p": true,
    "v": true,
    "ln": 109,
-   "t": "Ins hindra dags\ngengo hrímþursar\nHáva ráðs at fregna\nHáva hǫllo í:\nat Bǫlverki þeir spurðo,\nef hann væri með bǫndom kominn\neða hefði hánom Suttungr of sóit.",
+   "t": "Ens hindra dags\ngengo hrímþursar\nHáva ráðs at fregna\nHáva hǫllo í.\nat Bǫlverki þeir spurðo,\nef hann væri með bǫndom kominn,\neða hefði hánom Suttungr of sóitt.",
    "l": "On the next day\nthe frost-giants went\nto ask the High One for counsel\nin the High One's hall:\nafter Bǫlverkr they asked,\nwhether he had come among the gods\nor whether Suttungr had made away with him.",
    "i": "Next day the frost-giants went to ask the High One for counsel, in the High One's hall: they asked after Bǫlverkr — whether he had got back among the gods, or whether Suttungr had destroyed him.",
-   "n": "The joke is structural. The frost-giants come to Hávi, the High One, to ask what became of Bǫlverkr — and Bǫlverkr, 'Evil-worker', is the name Óðinn used for the theft. They are asking the thief where the thief went. The weak forms of Hávi are identical in the genitive and accusative, so Háva ráðs at fregna is either 'to ask the High One for counsel' (fregna takes the person in the accusative and the matter in the genitive) or 'to ask after the High One's counsel'; we take the first. bǫnd, literally 'the bonds', is a poetic word for the gods; sóa is 'to sacrifice, to make away with'. In the Codex Regius the last word stands as sóitt, itself corrected from sótt; Neckel prints sóit, and does not say whose hand made the correction. Háva in two successive lines is the poem's own title: Hávamál, 'the sayings of the High One'. Seven lines."
+   "n": "The joke is structural. The frost-giants come to Hávi, the High One, to ask what became of Bǫlverkr; and Bǫlverkr, 'Evil-worker', is the name Óðinn used for the theft. They are asking the thief where the thief went. The weak forms of Hávi are identical in the genitive and accusative, so Háva ráðs at fregna is either 'to ask the High One for counsel' (fregna takes the person in the accusative and the matter in the genitive) or 'to ask after the High One's counsel'; we take the first. bǫnd, literally 'the bonds', is a poetic word for the gods; sóa is 'to sacrifice, to make away with', and sóitt is its participle. Háva in two successive lines is the poem's own title: Hávamál, 'the sayings of the High One'. Seven lines."
   },
   {
    "p": true,
    "v": true,
    "ln": 110,
-   "t": "Baugeið Óðinn\nhygg ek at unnit hafi:\nhvat skal hans tryggðom trúa?\nSuttung svikinn\nhann lét sumbli frá\nok grœtta Gunnlǫðo.",
+   "t": "Baugeið Óðinn,\nhygg ek, at unnit hafi.\nhvat skal hans trygðom trúa?\nSuttung svikinn\nhann lét sumbli frá\nok grœtta Gunnlǫðo.",
    "l": "A ring-oath Óðinn,\nI think, has sworn:\nhow shall his pledges be trusted?\nSuttungr cheated\nhe let go from the ale-feast\nand Gunnlǫð in tears.",
    "i": "Óðinn, I think, has sworn an oath on the ring — how is anyone to trust his pledges? He left Suttungr cheated of the drink, and Gunnlǫð weeping.",
-   "n": "The last stanza before the break Neckel prints, and the voice changes: someone else is speaking now, and it is an accusation. A baugeiðr was sworn on the sacred arm-ring kept on the altar, the most binding oath there was, and the stanza says the god who swore it broke it. The poem does not answer the charge — it lets it stand and turns to the Loddfáfnir counsels. Both objects in the last two lines are past participles agreeing with their nouns, Suttung svikinn 'Suttungr cheated' and Gunnlǫðo grœtta 'Gunnlǫð made to weep', setting the two of them side by side as the two things he did."
+   "n": "The last stanza of this movement, and the voice changes: either someone else is speaking now, or Óðinn speaks of himself as 'he'. It is an accusation. A baugeiðr was sworn on the sacred arm-ring kept on the altar, the most binding oath there was, and the stanza says the god who swore it broke it. What exactly he swore we are not told. The poem does not answer the charge; it lets it stand and turns to the Loddfáfnir counsels. Both objects in the last two lines are past participles agreeing with their nouns, Suttung svikinn 'Suttungr cheated' and grœtta Gunnlǫðo 'Gunnlǫð made to weep', setting the two of them side by side as the two things he did."
   }
  ]
 }

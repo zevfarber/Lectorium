@@ -2,23 +2,17 @@
  "_note": "Where each work's original-language text came from: the printed edition or manuscript, and the exact digital file or scan with its terms. Read by .github/scripts/check_sources.py, which keeps a work without a passing record off the site. \"hold\" = a person found a problem; \"live\" = parts already published when the problem was found (they stay up until the owner decides). Rules: README.md, \"Source records\".",
  "works": {
   "Hávamál": {
-   "edition": "G. Neckel, Edda, 1st ed. (Heidelberg: Winter)",
-   "editionYear": 1914,
+   "edition": "F. Detter and R. Heinzel, Sæmundar Edda, vol. 1 (Leipzig: Wigand)",
+   "editionYear": 1903,
    "file": {
     "kind": "scan",
-    "name": "Bavarian State Library scan (Havamal_Neckel.pdf)",
-    "url": "https://www.digitale-sammlungen.de/en/details/bsb11023168",
-    "licence": "NC",
-    "terms": "Public-domain book; the library marks its scan NoC-NC 1.0 (non-commercial use only). Words only were read; no page image is shown."
+    "name": "University of Toronto copy, Internet Archive",
+    "url": "https://archive.org/details/saemundareddamit01dettuoft",
+    "licence": "PD",
+    "terms": "Public-domain book; the item is marked NOT_IN_COPYRIGHT and carries no limiting terms. Read from the page images (n30-n45); see .github/pipeline/havamal/transcription.txt."
    },
-   "checked": "2026-12-22",
-   "hold": "Needs a scan of the 1914 book without a non-commercial mark.",
-   "live": [
-    "havamal-gestathattr",
-    "havamal-odins-doemi",
-    "havamal-loddfafnismal",
-    "havamal-runatal-liodatal"
-   ]
+   "checked": "2026-12-23",
+   "folder": "havamal"
   },
   "Book of the Dead of Ani": {
    "folder": "ani",

@@ -202,3 +202,9 @@
   Wrongly divided: v. 1 -मति प्रेमप्रियं, v. 43 स्वान्तः पुरं, v. 58 तेषांस विष्णुः. Spacing only: vv. 22, 36, 44, colophon.
   Irregular, told in the note: v. 19 निर्विकारो, v. 20 जानामो, v. 23 सर्वदेवा चित्रे, v. 57 बहवस्समाः.
   Sense uncertain, marked "[?]" in the note: v. 32 शुभपाणिकाम् (description or name), v. 39 स (Śiva, or the niṣeka itself).
+- 2026-12-23 · shiva-purana-041 (Kumāra 2): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 23 शिं → शिवं (a letter fallen out; literal marked "[?]"). v. 44: its second half does not fit Agni's speech and nearly repeats v. 45; translated as the storyteller's words.
+  v. 13 is one half-verse in the print; its division into two lines is ours, and the note says so.
+  Wrongly divided or run together: vv. 34, 46 (speaker), 49, 58, 64, 73.
+  Irregular, told in the note: vv. 11, 21 अभक्षत्, अभक्षः; v. 15 चक्रुर् for a 2nd person; v. 25 पावकादितम्; v. 33 स्म for स्मः; vv. 38, 55, 72 a single avagraha for ā + ā.
+  Sense uncertain, told in the notes: v. 23 परं, v. 42 सुखी नात्मा, v. 53 विदाहकः, v. 61 अग्निना, v. 70 तत्र.
+  Two dots read as specks, told in the notes: vv. 38 वमनं, 56 षट्.

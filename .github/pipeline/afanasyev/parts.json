@@ -803,17 +803,52 @@
       "sha256": "73e872c2d32143c3d6d44cb8874631a8822dc4ec3373b7215b9b3a4d7faf4318"
     },
     {
-      "id": "pribautki",
+      "id": "pribautki-a",
       "titleRu": "Прибаутки",
-      "titleEn": "Jingles",
+      "titleEn": "Jingles (first part)",
       "vyp": "IV",
       "no": 36,
-      "pages": "107–",
+      "pages": "107–110",
       "scan": "source/raw/narodnyiarusski02afangoog.pdf",
       "pdfOffset": 5,
       "group": "Part IV",
-      "status": "todo",
-      "order": 51
+      "status": "established",
+      "order": 51,
+      "pdfPages": "112–115",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 36, jingles a–g, pp. 107–110 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "047b94d9abae7bc2fb5b7192ca3d46e4c2dae268c7b959f6972e59a062699186"
+    },
+    {
+      "id": "pribautki-b",
+      "titleRu": "Прибаутки",
+      "titleEn": "Jingles (second part)",
+      "vyp": "IV",
+      "no": 36,
+      "pages": "110–113",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 5,
+      "group": "Part IV",
+      "status": "established",
+      "order": 52,
+      "pdfPages": "115–118",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 36, jingles h–o, pp. 110–113 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "586003318bbdda7d9adbfeeacaf01ecd9ab3398165e63cbddd01d53e7cca0042"
+    },
+    {
+      "id": "pribautki-c",
+      "titleRu": "Прибаутки",
+      "titleEn": "Jingles (third part)",
+      "vyp": "IV",
+      "no": 36,
+      "pages": "113–115",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 5,
+      "group": "Part IV",
+      "status": "established",
+      "order": 53,
+      "pdfPages": "118–120",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ IV, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860, no. 36, jingles p–z, pp. 113–115 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "489f70f024ce5a53935c41b4aedc6c4830585f6fdf9d284c6a28ef37935c2b58"
     },
     {
       "id": "dokuchnye-skazki",
@@ -826,7 +861,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 52
+      "order": 54
     },
     {
       "id": "bayka-pro-starinu",
@@ -839,7 +874,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 53
+      "order": 55
     },
     {
       "id": "solntse-mesyats-i-voron",
@@ -852,7 +887,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 54
+      "order": 56
     },
     {
       "id": "vazuza-i-volga",
@@ -865,7 +900,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 55
+      "order": 57
     },
     {
       "id": "kobylyachya-golova",
@@ -878,7 +913,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 56
+      "order": 58
     },
     {
       "id": "starukha-govorukha",
@@ -891,7 +926,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 57
+      "order": 59
     },
     {
       "id": "chudesnye-koni",
@@ -904,7 +939,7 @@
       "pdfOffset": 5,
       "group": "Part IV",
       "status": "todo",
-      "order": 58
+      "order": 60
     }
   ]
 }

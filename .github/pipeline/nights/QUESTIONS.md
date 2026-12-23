@@ -3730,3 +3730,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and noted: طفيلا (P1346L21, perhaps for طفيليا); the odd vowels of P1346L08–09 (لِلْغَزِالَةِ, غَزَالَةِ, الْجَؤْذَر, الْمُكْحُوْل, وَمَؤَنَّثُ, مَذَكَّرِ); عَشَقْ (P1347L13); يعرفاني with one n.
 - Doubtful, decided meanwhile: شارع يعرف بالحرم read al-Ḥaram, as in Night 407; جناح taken as a balcony over the street.
 - Review 2026-12-23: the three corrections, طفيلا and the verse vowels confirmed on the 600 ppi scan; الْخَلْوَاتِ is printed with a sukūn on the ل (metrical; now noted and romanised so). جناح, Lane: a part of a house jutting out over the street. P1345L18–21 have stroke-like marks under a few ر (وطرفا, ظريفة, استقرّ, اتفكّر); not in the archive, some would be wrong as kasras, taken as worn type.
+
+## Night 409 (P1347L15–P1349L14, drafted 2026-12-23, unattended)
+- Library label: `Night 409 · Isḥāq al-Mawṣilī and the Merchant ends / Al-ʿUtbī and the Old Bedouin begins`. The Arabic title is the page headline of vol. 2 pp. 437–438 (as in Night 408); the second name comes from the headline of p. 439 (حكاية العتبي في امر العشق مع الشيخ البدوي).
+- Two corrections in `emend.json`, both checked on the page: P1348L14 ثقيم → تقيم; P1348L19 يذيه → يديه.
+- P1348L07 لأٰتيه: the small alif makes it 'I come to him', but ʿalā al-khalīfa needs atīhu, from tāha ʿalā, 'to give oneself airs with'. No letter is wrong, so the printed mark is kept in the text (لَأٰتِيهُ), read atīhu, and the note says so.
+- Doubtful, kept as printed and noted: سررت الى (P1348L12, for أسررت or ساررت, 'told in secret'); عَلَى الْبَيْنِ (P1348L01, sense uncertain); وَمُطَالِبٍ with -in at the rhyme (P1348L02); فرغ من شعره, 'he finished', in Isḥāq's own narration (P1348L03); عند احد منهم where 'of us' is expected (P1349L09).
+- Review 2026-12-23: both corrections, the small alif, سررت and the four verse lines confirmed on the 600 ppi scan.

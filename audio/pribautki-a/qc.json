@@ -1,0 +1,53 @@
+{
+ "story": "pribautki-a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 81,
+ "generated": "2026-12-23T10:21:49Z",
+ "status": "residue",
+ "rerolled": [
+  30,
+  34,
+  40,
+  41,
+  46,
+  57,
+  61,
+  65,
+  68
+ ],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.0948,
+   "heard": "70 бабушка, 70 похомовна!",
+   "fail": true,
+   "i": 1,
+   "rerolls": 3,
+   "said": "— Семьдесят, бабушка! семьдесят, Пахомовна!"
+  },
+  {
+   "wer": 0.5,
+   "cpc": 0.132,
+   "heard": "А конито где?",
+   "fail": true,
+   "i": 42,
+   "rerolls": 3,
+   "said": "«А кони-то где?»"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1183,
+   "heard": "Червисточили",
+   "fail": true,
+   "i": 53,
+   "rerolls": 3,
+   "said": "— Черви сточили."
+  }
+ ],
+ "residuePct": 3.7
+}

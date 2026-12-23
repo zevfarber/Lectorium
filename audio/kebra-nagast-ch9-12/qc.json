@@ -1,0 +1,304 @@
+{
+ "story": "kebra-nagast-ch9-12",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 32,
+ "generated": "2026-12-23T11:46:35Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1638,
+   "heard": "T'as à tuer bien ta quidane, hein ?",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዐቱ ፡ በእንተ ፡ ኪዳነ ፡ ኖሕ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Et il s'agit de l'avion qui a été réveillée par le nom de la part de l'Amérique.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ አዕረፈ ፡ ኖሕ ፡ ጻድቅ ፡ ወነግሠ ፡ ሴም ፡ በጥበብ ፡ ወበጽድቅ ፡ እስመ ፡ ተባረከ ፡ በኀበ ፡ ኖሕ ፡ እንዘ ፡ ይብል ፡ ኩን ፡ እግዚአ ፡ ለእኁከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1636,
+   "heard": "Et donc, je vous remercie.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወለካምኒ ፡ ይቤሎ ፡ ኩን ፡ ገብረ ፡ ለእኁከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Et il n'est pas possible de faire le mal à la saison.  Et il n'est pas possible de faire le mal à la saison.  Il n'est pas possible de faire le mal à la saison.  Le nom est « T'accroche le nom de la saison ».",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወለያፌትኒ ፡ ይቤሎ ፡ ተገበር ፡ ወተአዛዜ ፡ ኩን ፡ ለሴም ፡ ዋርስየ ። ወካዕበ ፡ እምድኅረ ፡ አይኅኒ ፡ ኢኀደገ ፡ ተፃርሮቶሙ ፡ ዲያብሎስ ፡ ፀርነ ፡ ለደቂቀ ፡ ኖሕ ፡ አላ ፡ አንሥኦ ፡ ለከናኦን ፡ ወልደ ፡ ካም ፡ ወኮነ ፡ መማዕልይ ፡ ዘይነፍቅ ፡ መንግሥተ ፡ እምደቂቀ ፡ ሴም ። እስመ ፡ ተካፈሉ ፡ ምድረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1365,
+   "heard": "Sous-titrage ST' 501  Merci pour votre assiste",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወአምሐሎሙ ፡ በስመ ፡ አምላኩ ፡ ከመ ፡ ኢይትዐደዉ ፡ ደወለ ፡ ቢጾሙ ፡ ወከመ ፡ ኢይብልዑ ፡ ማውታ ፡ ወብትከ ፡ ወከመ ፡ ኢይዘምዉ ፡ ዘእንበለ ፡ ሕግ ፡ ከመ ፡ ኢይትመዐዖሙ ፡ ዳግመ ፡ በአይኅ ። ወኖሕኒ ፡ ተጋነየ ፡ ወሦዐ ፡ ወጸውዐ ፡ ወገዐረ ፡ ወበከየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1749,
+   "heard": "et on se rend compte de l'exécutif.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወተናገሮ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1294,
+   "heard": "Je suis très calé pour faire ce maze.  Ce n'est que WASP.  Je suis très connu avec le 얘� d'attendre ce que c'est qui a voulu rains,  ce que c'est qui le pompe de tort Štara Nips,  je peltoi dans le mine deuins en tant qu'en mike du corus intérieur.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ኖሕ ፡ እመሰ ፡ ዳግመ ፡ ታማስና ፡ ለምድር ፡ በአይኅ ፡ ጥስየኒ ፡ ምስሌሆሙ ፡ ለእለ ፡ ኀልቁ ። ወይቤሎ ፡ እግዚኣብሔር ፡ አነ ፡ እትካየድ ፡ ምስሌከ ፡ ከመ ፡ ትንግሮሙ ፡ ለደቂቅከ ፡ ከመ ፡ ኢይብልዑ ፡ ማውታ ፡ ወብትከ ፡ ወከመ ፡ ኢይዘምዉ ፡ ዘእንበለ ፡ ሕግ ፡ ወአነሂ ፡ ከመ ፡ ኢያማስና ፡ ለምድር ፡ ዳግመ ፡ በአይኅ ፡ ወከመ ፡ እሁቦሙ ፡ ለደቂቅከ ፡ ክረምተ ፡ ወሐጋየ ፡ ዘርአ ፡ ወማእረረ ፡ ጸደየ ፡ ወመጸወ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1886,
+   "heard": "Açure 2, bain 30",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ፡ በእንተ ፡ ጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.129,
+   "heard": "Le premier conseil est de ne pas faire de l'exercice de la salle et de ne pas faire de la salle.  Il n'y a pas d'exercice pour lesquels il faut faire de l'exercice.  Il n'y a pas d'exercice pour lesquels il faut faire de l'exercice.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእምሕል ፡ በርእስየ ፡ ወበጽዮን ፡ ታቦተ ፡ ኪዳንየ ፡ እንተ ፡ ፈጠርክዋ ፡ ለምሥሃል ፡ ወለመድኀኒተ ፡ ሰብእ ፡ ወኣወርዳ ፡ በደኃሪ ፡ ለዘርእከ ፡ ወእሠምር ፡ መሥዋዕተ ፡ ደቂቅከ ፡ በዲበ ፡ ምድር ፡ ወትሄሉ ፡ ምስሌሆሙ ፡ ታቦተ ፡ ኪዳንየ ፡ ለዓለም ። ወሶበኒ ፡ መጽአ ፡ ደመና ፡ ከመ ፡ ኢይፍርሁ ፡ ወኢይምሰሎሙ ፡ አይኅ ፡ ኣወርድ ፡ እማኅደረ ፡ ጽዮን ፡ ቀስተ ፡ ኪዳንየ ፡ ዘይኬልላ ፡ ለታቦተ ፡ ሕግየ ፡ ዝውእቱ ፡ ቀስተ ፡ ደመና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1458,
+   "heard": "Et s'il vous plaît, vous avez mis la paix et vous avez bien pris la paix pour la paix et vous avez été mis à la paix et vous avez été mis à la paix.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሶበኒ ፡ በዝኀ ፡ ኀጢአቶሙ ፡ ወፈቀድኩ ፡ እትመዐዖሙ ፡ እዜከራ ፡ ለታቦተ ፡ ኪዳንየ ፡ ወእሬስያ ፡ ለቀስተ ፡ ደመና ፡ ወኣአትት ፡ መዐትየ ፡ ወእፌኑ ፡ ሣህልየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Et si vous avez des questions, vous pouvez vous remercier.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወአንሰ ፡ ኢይረስዕ ፡ ቃልየ ፡ ወኢይሔሱ ፡ ዘወፅአ ፡ እምአፉየ ፡ ወለእመኒ ፡ ኀለፈ ፡ ሰማይ ፡ ወምድር ፡ ወቃልየሰ ፡ ኢየኀልፍ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Aosu waibelu waillahi alikana pa pasat labusugur goryus.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አውሥእዎ ፡ ወይቤልዎ ፡ እለ ፡ ህየ ፡ ሊቃነ ፡ ጳጳሳት ፡ ለብፁዕ ፡ ጎርጎርዮስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1389,
+   "heard": "Vous avez vu que la salle de l'eau est très forte pour ça,  et que tout le monde a aussi de l'eau d'eau,  et que tout le monde a aussi de l'eau de l'eau,  et que tout le monde a aussi de l'eau d'eau.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ናሁኬ ፡ ይእዜ ፡ ለበውነ ፡ ጥዩቀ ፡ ከመ ፡ እምቅድመ ፡ ኵሉ ፡ ፍጥረት ፡ እመኒ ፡ መላእክት ፡ ወእምቅድመ ፡ ሰማያት ፡ ወምድር ፡ ወእምቅድመ ፡ ምጽናዓት ፡ ወልጐታተ ፡ ባሕር ፡ ዘፈጠራ ፡ ለታቦተ ፡ ኪዳን ፡ ዛቲ ፡ ይእቲ ፡ እንተ ፡ በሰማያት ፡ ታንሶሱ ፡ ዲበ ፡ ምድር ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1565,
+   "heard": "Açartou wa hadouh abehebroussalas toumedetou  Açartou wa saman turetou anehaimanout",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ወአሐዱ ፡ ኀበ ፡ ኀብሩ ፡ ሠለስቱ ምእት ወዐሠርቱ ወሰመንቱ ርቱዓነ ፡ ሃይማኖት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Et pour le moment, nous avons donné des décisions pour les parents de l'enfant et de l'enfant.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወአውሥእዎ ፡ ወይቤሉ ፡ እወ ፡ አማን ፡ ቀደመት ፡ ተፈጥሮ ፡ ታቦተ ፡ ኪዳን ፡ ወአልቦ ፡ ሐሰት ፡ ውስተ ፡ ቃልከ ፡ እሙን ፡ ወርቱዕ ፡ ወጽድቅ ፡ ውእቱ ፡ ወአልቦ ፡ ተውላጥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Le fait d'attendre la salle de la salle de l'académie est un important et important pour nous.  Nous avons pu nous remercier de la salle de l'académie et de la salle de l'académie.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "አቅዲሙሰ ፡ ለጽዮን ፡ ፈጠራ ፡ ለማኅደረ ፡ ስብሐቲሁ ፡ ወምክረ ፡ ኪዳኑሰ ፡ ዘይቤ ፡ እለብስ ፡ ሥጋ ፡ አዳም ፡ መሬታዊተ ፡ ወኣስተርኢ ፡ ለኵሉ ፡ ዘፈጠርኩ ፡ በእዴየ ፡ ወበቃልየ ። ወሶበሰ ፡ ኢወረደት ፡ ጽዮን ፡ ሰማያዊት ፡ ወሶበኒ ፡ ኢለብሰ ፡ ሥጋ ፡ አዳም ፡ እመ ፡ ኢተርእየ ፡ እግዚኣብሔር ፡ ቃል ፡ ወእመ ፡ ኢኮነ ፡ መድኀኒተነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1896,
+   "heard": "Sumoob Amsal",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ስምዑ ፡ በአምሳል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "Sion Samayawit tamas salata la walaaditamajin mariam",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ጽዮንሰ ፡ ሰማያዊት ፡ ተመሰለታ ፡ ለወላዲተ ፡ መድኅን ፡ ማርያም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "La fin de cette vidéo a été intéressée par les gens qui ont été réveillés et qui ont été réveillés.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "እስመ ፡ ሕንጽት ፡ ጽዮን ፡ ወንቡር ፡ ውስቴታ ፡ ዐሠርቱ ቃላት ፡ ዘሕግ ፡ እለ ፡ ጽሑፋት ፡ በእደዊሁ ፡ ወውስተ ፡ ከርሠ ፡ ማርያም ፡ ኀደረ ፡ ለሊሁ ፡ ፈጣሪ ፡ ዘበእንቲአሁ ፡ ኵሉ ፡ ኮነ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1752,
+   "heard": "Açartou wa kalaytou ba'anta ka'nnaan",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ዐሠርቱ ወክልኤቱ ፡ በእንተ ፡ ከናኣን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Je vous remercie de vous donner une seconde question.  Je vous remercie de vous donner une seconde question.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወከናኣንሰ ፡ ዘነፈቀ ፡ መንግሥተ ፡ እምደቂቀ ፡ ሴም ፡ ተዐዲዎ ፡ ማሕላ ፡ ዘአበዊሁ ፡ ዘአምሐሎሙ ፡ ኖሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1495,
+   "heard": "La plus importante est la sable à sable à l'étranger et de la sable à l'étranger,  qui a été poursuivie par le maire de l'Édouard.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወደቂቀ ፡ ከናኣንሰ ፡ ሰብዐቱ ጽኑዓን ፡ ወነሥአ ፡ እምድረ ፡ ሴም ፡ ሰብዐቱ አህጉረ ፡ ዐበይተ ፡ ወሤሞሙ ፡ ህየ ፡ ለደቂቁ ፡ ወከማሁ ፡ ካዕበ ፡ ክፍሉኒ ፡ ለርእሱ ፡ ገብረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Et il faut que vous puissiez faire des choses pour que vous puissiez faire des choses",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወበደኃሪ ፡ ተበቀሎሙ ፡ እግዚኣብሔር ፡ ለደቂቀ ፡ ከናኣን ፡ ወአውረሰ ፡ ምድሮሙ ፡ ለደቂቀ ፡ ሴም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Vélu-Véla t'aurasu canneun, ferzion, veyeun, quétion, amourion, veiboseun, vegergesion.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወእሉ ፡ እለ ፡ ተዋረሱ ፡ ከናኔዎን ፡ ወፌርዜዎን ፡ ወኤዌዎን ፡ ወኬጤዎን ፡ ወኣሞሬዎን ፡ ወኢያቡሴዎን ፡ ወጌርጌሴዎን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1536,
+   "heard": "Le monde entouvela taïla, cannaanem zara'asem.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "እሉ ፡ እሙንቱ ፡ እለ ፡ ተኀየለ ፡ ከናኣን ፡ እምዘርአ ፡ ሴም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1335,
+   "heard": "Il se dit éritouu taadiou mang istwabaliamahilawaben tas'tafou  azechoromuni halqaba taadiout Tamzaz  wa amlikouta utwa sageela laikon wa ma legta",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኢርቱዕ ፡ ተዐድዎ ፡ መንግሥት ፡ ወበሊዐ ፡ ማሕላ ፡ ወበእንተዝ ፡ ጠፍኡ ፡ ወዝክሮሙኒ ፡ ኀልቀ ፡ በተዐድዎ ፡ ትእዛዝ ፡ ወአምልኮ ፡ ጣዖት ፡ ወሰጊድ ፡ ለእለ ፡ ኢኮኑ ፡ አማልክተ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.155,
+   "heard": "et le rameau est assommé par le fax de fax.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ሞተ ፡ ሴም ፡ ነግሠ ፡ አልፋክስድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.156,
+   "heard": "et de la mort d'Alfaxid Nagsaq-Einan.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ሞተ ፡ አልፋክስድ ፡ ነግሠ ፡ ቃይናን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1724,
+   "heard": "et de la paix de la paix de la paix.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ሞተ ፡ ቃይናን ፡ ነግሠ ፡ ሳላ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.125,
+   "heard": "et tu es le premier ranger que tu n'en as pas de règle, tu es le seul règle qui est utile, tu es le règle d'un coup, tu es le re-bien, tu es le règle de un pire  et là tu es le premier, tu es le premier règle qui est utile, tu es le premier règle de un coup, tu es le premier, tu es le re-bien",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወእምድኅሬሁ ፡ ነግሠ ፡ እቤር ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ፋሌቅ ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ራጋው ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ሴሮሕ ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ናኮር ፡ ወእምድኅሬሁ ፡ ነግሠ ፡ ታራ ። ወእሉሰ ፡ እንዘ ፡ ያሰግሉ ፡ ጣዖታተ ፡ ወየሐውሩ ፡ ኀበ ፡ መቃብረ ፡ አበዊሆሙ ፡ ወይገብሩ ፡ ሥዕለ ፡ ዘወርቅ ፡ ወብሩር ፡ ወብርት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "Et s'il vous plait, on se fera le plus vite possible, et on se fera le plus vite possible.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወይትናገሮሙ ፡ ጋኔን ፡ በውስተ ፡ ውእቱ ፡ ሥዕለ ፡ አበዊሆሙ ፡ ወይብሎሙ ፡ እገሌ ፡ ወልድየ ፡ ሡዕ ፡ ሊተ ፡ ወልድከ ፡ ዘታፈቅር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1454,
+   "heard": "Et il faut qu'il ne s'en fasse pas à un moment où il ne peut pas s'occuper de la victime.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወይዘብሑ ፡ ደቂቆሙ ፡ ወአዋልዲሆሙ ፡ ለአጋንንት ፡ ወይክዕዉ ፡ ደመ ፡ ንጹሐ ፡ ለርኩሳን ፡ አጋንንት ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

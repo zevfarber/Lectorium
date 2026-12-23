@@ -1,0 +1,331 @@
+{
+ "story": "kebra-nagast-ch91",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 36,
+ "generated": "2026-12-23T12:04:52Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1573,
+   "heard": "9 h du zente de Zaybalouni, il est au Rkous.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወአሐዱ ፡ ዘንተ ፡ ዘይበልዑ ፡ ንጹሕ ፡ ወርኩስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1574,
+   "heard": "Mais tu ne peux pas le faire, tu ne peux pas le faire.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወዝንቱ ፡ ዘትበልዑ ፡ ንጹሕ ፡ ወዘኢኮነ ፡ ንጹሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "La haine de la ville de l'Haye-Lwé est une grande source de l'eau et de l'eau,  et tout le monde est venu de la ville, et de l'eau, et de l'eau.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ላህም ፡ በግዕ ፡ ወጠሊ ፡ ሐርጌ ፡ ሀየል ፡ ወይጠል ፡ ቶራ ፡ ድስክነ ፡ ወውዕላ ፡ ዓርጋ ፡ ወዝራት ፡ ወኵሉ ፡ እንስሳ ፡ ዘንፉቅ ፡ ሰኰናሁ ፡ ወጽፈሪሁ ፡ ብልዑ ፡ ወዘይትመሰኳዕ ፡ ብልዑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1525,
+   "heard": "Ce n'est pas un autre bruit pour le pays, ce n'est pas un autre bruit pour les pays.  Et c'est ce que je parle de ce que je parle de, et que je parle de tout le monde.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወዝንቱሰ ፡ ዘኢትበልዑ ፡ እምውስተ ፡ ዘይትመሰኳዕ ፡ ወዘንፉቅ ፡ ሰኰናሁ ፡ ገመል ፡ ወዳሲጳዳ ፡ ወካርግልዮን ፡ እስመ ፡ ይትመሰኵዑ ፡ ወኢኮነ ፡ ንፉቅ ፡ ጽፈሪሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1393,
+   "heard": "Il est né à l'étoile de l'étoile de l'étoile.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዝእብ ፡ ወሐራዊያ ፡ ኢትብልዑ ፡ እስመ ፡ ንፉቅ ፡ ሰኰናሆሙ ፡ ወኢይትመሰኵዑ ፡ ርኩሳን ፡ ኢትብልዑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Mais il n'y a pas de problème, il n'y a pas de problème.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "በውስተ ፡ ማይ ፡ ዘቦ ፡ ክንፈ ፡ ወቅሣረ ፡ ብልዑ ፡ ወእምኔሁ ፡ ርኩሰ ፡ ኢትብልዑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Et vous aussi, vous avez bien pu l'exprimer, vous avez bien pu la porter à l'extérieur, vous avez bien pu le faire, vous avez bien pu le faire, vous avez bien pu l'exprimer.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወእምነ ፡ ውስተ ፡ አዕዋፍ ፡ ኵሉ ፡ ዘንጹሕ ፡ ብልዑ ፡ ወዘኢትበልዑ ፡ ዝንቱ ፡ ንስር ፡ ጊጳ ፡ ኤልያጣን ፡ ግሪጳ ፡ ሆባይ ፡ ወዘአምሳሊሁ ፡ ቋዕ ፡ ሰገኖ ፡ ግላውቃ ፡ ለሮን ፡ አሮድዮን ፡ ቃቃኖን ፡ ኢብን ፡ ቀጣራቃጤን ፡ ጕዛ ፡ ሂጳጳ ፡ ጕጓ ፡ ወኣባጕንባሕ ፡ ወክራድዮን ፡ ጳርፋርዮና ፡ ጽግነት ፡ ዝንቱ ፡ ዘርኵስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Vous avez été invité à la part de vos enfants, à la part de vos enfants, à la part de vos enfants, à la part de vos enfants.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወዘኢትበልዑ ፡ ደገብያ ፡ ወዘአምሳሉ ፡ አቃጣን ፡ ወዘአምሳሉ ፡ አፍዮማክን ፡ ወዘአምሳሉ ፡ አንበጣ ፡ ወዘአምሳሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Il est important de se réunir les objets qui ont voulu s'en aller, pour que ceux qui sont en train de se réunir soient en train de se réunir les objets de la chaîne.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "እምነ ፡ ዘይሰርር ፡ በበክልኤቱ ፡ በበአርባዕቱ ፡ ወበበስድስቱ ፡ እግሩ ፡ ውእቱ ፡ ርኩስ ፡ ሥጋሆሙ ፡ ኢትብልዑ ፡ ወበድኖሙ ፡ ኢትግስሱ ፡ ወዘገሰሰ ፡ በድኖሙ ፡ እስከ ፡ ሰርክ ፡ ርኩስ ፡ ውእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "Je conducted la vidéo pour vous dire que si vous avez pas d' mates, vous pouvez vous préserver en commentaire.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ዘንተኬ ፡ ነገርናክሙ ፡ ከመ ፡ ትዕቀቡ ፡ ወትግበሩ ፡ ፍርሀተ ፡ እግዚኣብሔር ፡ ከመ ፡ ትትባረኩ ፡ በዛቲ ፡ ምድርክሙ ፡ እንተ ፡ ወሀበክሙ ፡ እግዚኣብሔር ፡ በእንተ ፡ ጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እስመ ፡ ተኀረይክሙ ፡ በእንቲአሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Et je vous remercie de vous aider pour nous de continuer à faire le plus important de la société.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወአበዊነሰ ፡ ተመነኑ ፡ በእንተ ፡ ዘነሥኦሙ ፡ እግዚኣብሔር ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ትዕቀብክሙ ፡ ለክሙ ፡ ወለዘርእክሙ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1284,
+   "heard": "S'il vous plaît, tu dois justement prendre ta place sur ta maison par exemple avec une voix que je ne peux pas dire à touteadhénaire.  Ne te permets pas de me dire, mais d'où devine ta place sur ta maison par exemple.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወእምሰሎሞንኒ ፡ ተዐደወ ፡ ጥበብኪ ፡ እስከ ፡ ትስሕቢ ፡ ደቂቀ ፡ ኀይለ ፡ እስራኤል ፡ ወታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ በአሕባለ ፡ አእምሮትኪ ፡ ወነሠትኪ ፡ ቤተ ፡ ጣዖቶሙ ፡ ወደምሰስኪ ፡ አምሳሊሆሙ ፡ ወአንጻሕኪ ፡ ርኵሰ ፡ እምሕዝብኪ ፡ እስመ ፡ አሰሰልኪ ፡ ዘጸልአ ፡ እግዚኣብሔር ፡ እምላዕሌሆሙ ። ወለስምኪኒ ፡ እግዚኣብሔር ፡ አስተዳለዎ ፡ ዘሰመየኪ ፡ ማክዳ ፡ ወትርጕምናሁ ፡ አኮ ፡ ከመዝ ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Nous sommes là pour vous, pour vous, pour vous, pour vous, pour vous",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ነጸርኪ ፡ በውስተ ፡ ሕዝብኪ ፡ ዘኢይሠምር ፡ እግዚኣብሔር ፡ ወትቤሊ ፡ አኮ ፡ ከመዝ ፡ ሠናይ ፡ አላ ፡ ይረትዕ ፡ ንስግድ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "Aqueau, camasanna, sagidla, sa ayaa, sagidla, gziaa biiratatibeli.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "አኮ ፡ ከመዝ ፡ ሠናይ ፡ ሰጊድ ፡ ለፀሐይ ፡ አላ ፡ ሰጊድ ፡ ለእግዚኣብሔር ፡ ይረትዕ ፡ ትቤሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1445,
+   "heard": "A qu'au commes s'annait à titre marit à la tawa club exibirie est-ce de béli",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "አኮ ፡ ከመዝ ፡ ሠናይ ፡ ሐቲተ ፡ ማሪት ፡ አላ ፡ ተወክሎ ፡ በእግዚኣብሔር ፡ ይኄይስ ፡ ትቤሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "Aqqo Kamazanayas Takasim Ossagal a la asmqobak adus israeli hei istibeli.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "አኮ ፡ ከመዝ ፡ ሠናይ ፡ አስተቃስሞ ፡ ሰገል ፡ አላ ፡ አስምኮ ፡ በቅዱሰ ፡ እስራኤል ፡ ይኄይስ ፡ ትቤሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1485,
+   "heard": "Aqqoukhamad sanay sawi laaban wa laawam ala sawi laakziab giraatatabili",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "አኮ ፡ ከመዝ ፡ ሠናይ ፡ ሠዊዕ ፡ ለአእባን ፡ ወለአዕዋም ፡ አላ ፡ ሠዊዕ ፡ ለእግዚኣብሔር ፡ ይረትዕ ፡ ትቤሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1451,
+   "heard": "Aqqouqa Madsannai t'attirouba wa fa'alata'amnubba fa'tarira t'attabeli",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "አኮ ፡ ከመዝ ፡ ሠናይ ፡ ተጠይሮ ፡ በአዕዋፍ ፡ አላ ፡ ተአምኖ ፡ በፈጣሪ ፡ ይረትዕ ፡ ትቤሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1526,
+   "heard": "et de vous emmener à la table et à la couture de ma mère.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ኀረይኪያ ፡ ለጥበብ ፡ ወኮነተኪ ፡ እመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1722,
+   "heard": "Haskia wa kunnataki mazgabe",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ኀሠሥኪያ ፡ ወኮነተኪ ፡ መዝገበ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1793,
+   "heard": "T'assois au-en-cao à qu'on n'a pas quitté comme là.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ተጸወንኪያ ፡ ወኮነተኪ ፡ ጥቅመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2013,
+   "heard": "Sahaja, wa fukarataki immakulu",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ጸሀቂያ ፡ ወአፍቀረተኪ ፡ እምኵሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1886,
+   "heard": "T'as vu que tu as vu que je t'avais dit que tu es la meilleure.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ተወከልኪያ ፡ ወሐቀፈተኪ ፡ ከመ ፡ ሕፃና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1756,
+   "heard": "On ne s'est pas d'accord avec ce qui s'est passé.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "አፍቀርኪያ ፡ ወኮነተኪ ፡ በከመ ፡ ፈቀድኪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1532,
+   "heard": "Ahas, que va-t-il faire à la maîtrise de la maîtrise de la maîtrise ?",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "አኀዝኪያ ፡ ወኢተኀድገኪ ፡ እስከ ፡ ዕለተ ፡ ሞትኪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "On tient à zanqui, mais on tient à oua s'tafsatakis ka laalam.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "አንቲ ፡ ሐዘንኪ ፡ በእንቲአሃ ፡ ወአስተፍሥሐተኪ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1423,
+   "heard": "Sama Wuki Belantiawat, Ayataki Iskall Alam",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ጸመውኪ ፡ በእንቲአሃ ፡ ወአጥዐየተኪ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1473,
+   "heard": "Réhabe-qui, bel-antiais, ouas-gabba-taki, s'c'est-ce que l'ailem !",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ረኀብኪ ፡ በእንቲአሃ ፡ ወአጽገበተኪ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1467,
+   "heard": "Sama'akila tababu'arwaitakis ka'al'alam",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ጸማእኪ ፡ ለጥበብ ፡ ወአርወየተኪ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1472,
+   "heard": "Tamman dabbiki balantia alatababu wa kunnetki fawzar iskal alam",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ተመንደብኪ ፡ በእንቲአሃ ፡ ለጥበብ ፡ ወኮነተኪ ፡ ፈውሰ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Sam, qu'est-ce que tu as fait pour lesquelles tu as mis le monde ?",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ጸመምኪ ፡ በእንቲአሃ ፡ ለጥበብ ፡ ወአስምዐተኪ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Orki, bantiah ala tabab wa brataki fad fadam minas, aisqal alam  Wa zintu quillu zakku namabak ziagei bantazaf karki ala tabab",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ዖርኪ ፡ በእንቲአሃ ፡ ለጥበብ ፡ ወአብርሀተኪ ፡ ፈድፋደ ፡ እምነ ፡ ፀሐይ ፡ እስከ ፡ ለዓለም ። ወዝንቱ ፡ ኵሉ ፡ ዘኮነ ፡ እምኀበ ፡ እግዚኣብሔር ፡ በእንተ ፡ ዘአፍቀርኪያ ፡ ለጥበብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Le soleil est à l'aise et le roi est à l'aise",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "እስመ ፡ ጥበብ ፡ ወአእምሮ ፡ ወልቡና ፡ እምኀበ ፡ እግዚኣብሔር ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1242,
+   "heard": "Comment vous acheverait Angleterre quand vous avez mis l'exécutif à l'esprit,  et que vous avezavant du coup de l'État ?  Vous helement vous avez mis le capital de l'Israël,  le capital de l'Etat et le nom de la faute honnête.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ልቡና ፡ ወአእምሮ ፡ ወቀዳሜ ፡ ጥበብሰ ፡ ፈሪሀ ፡ እግዚኣብሔር ፡ ወአእምሮ ፡ ወመኪረ ፡ ሠናይኒ ፡ ምጽዋት ፡ ወምሕረት ፡ እስከ ፡ ለዓለም ፡ እንተ ፡ ትሄሉ ፡ ዘንተ ፡ ኵሎ ፡ ረከብኪ ፡ እግዝእትየ ፡ ኀበ ፡ አምላከ ፡ እስራኤል ፡ ቅዱሰ ፡ ቅዱሳን ፡ ማእመሬ ፡ አልባብ ፡ ዘየሐትት ፡ ዘውስተ ፡ ልበ ፡ ሰብእ ፡ ዘእምኀቤሁ ፡ ኵሉ ፡ ኮነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Le plus important est que l'exécutif soit en train de faire le travail,  et d'en faire le travail, pour que le gouvernement puisse s'en faire.  Il faut que l'exécutif soit en train de faire le travail.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወዘኒ ፡ ኮነ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ኮነ ፡ ከመ ፡ ትምጻእ ፡ ጽዮን ፡ ውስተ ፡ ዛቲ ፡ ብሔረ ፡ ኢትዮጵያ ፡ ወከመ ፡ ትኩኖ ፡ መርሐ ፡ ለንጉሥነ ፡ ዳዊት ፡ መፍቀሬ ፡ እግዚኣብሔር ፡ ቀዋሚሃ ፡ ለደብተራሁ ፡ መጋቢሃ ፡ ለማኅደረ ፡ ስብሐቲሁ ፨"
+  }
+ ],
+ "residuePct": 97.22
+}

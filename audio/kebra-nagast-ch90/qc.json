@@ -1,0 +1,340 @@
+{
+ "story": "kebra-nagast-ch90",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 36,
+ "generated": "2026-12-23T11:55:16Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "T'as à avoir avec le sasa réelle, un gesto la gara",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ፡ ኀበ ፡ ወደሳ ፡ አዛርያስ ፡ ለንግሥት ፡ ወለሀገራ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1209,
+   "heard": "Et pour le bien d'avant, la même chose, c'est que l'exélete de la Chambre,  elle est une chambre de la Chambre, elle est dans une chambre.  Et alors elle est en train de prendre une chambre pour la Chambre.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ አዛርያስ ፡ ወይቤላ ፡ ለንግሥት ፡ ኦእግዝእትነ ፡ በአማን ፡ አልቦ ፡ ዘይትማሰለኪ ፡ በጥበብ ፡ ወበአእምሮ ፡ ወተውህበ ፡ ለኪ ፡ እምኀበ ፡ እግዚኣብሔር ፡ ዘእንበለ ፡ እግዚእየ ፡ ንጉሥ ፡ ዘአብጽሐነ ፡ ውስተ ፡ ዛቲ ፡ ምድር ፡ ምስለ ፡ እግዝእትነ ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1247,
+   "heard": "Nous avons appris le point que nous avons appris le point de faire des tournées à vous et nous apprenait donc après ce que vous venez de nousええ, si vous voulez faire des tournées, vous en avez le droit de dire, et vous en avez le droit de dire que vous en avez le droit de dire, hein !",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ንሕነሰ ፡ ወአበዊነ ፡ ቀደምት ፡ ንቤ ፡ አልቦ ፡ ዘኀረየ ፡ እግዚኣብሔር ፡ ዘእንበለ ፡ ቤተ ፡ ያዕቆብ ፡ ኪያነ ፡ ኀረየ ፡ ወኪያነ ፡ አብዝኀ ፡ ወኪያነ ፡ ሠምረ ፡ ወአንገሠነ ፡ ወረሰየነ ፡ ሰብአ ፡ ቤቱ ፡ ወመማክርቲሁ ፡ ለስብሐቲሁ ፡ ወለታቦተ ፡ ኪዳኑ ፡ ወሀገርኒ ፡ ንብል ፡ አልቦ ፡ ዘኀረየ ፡ ዘእንበለ ፡ ሀገርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Mais il est très important d'être venu d'être venu d'un autre pays.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወይእዜሰ ፡ ርኢነ ፡ እንተ ፡ ትኄይስ ፡ ሀገረ ፡ ኢትዮጵያ ፡ እምብሔረ ፡ ይሁዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1325,
+   "heard": "Il a visu le homelessness...",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወእምከመ ፡ በጻሕነ ፡ ውስተ ፡ ብሔርክሙ ፡ ሠነየነ ፡ ኵሉ ፡ ዘርኢነ ፡ ማይክሙኒ ፡ ሠናይ ፡ ወትሁቡ ፡ ዘእንበለ ፡ ሤጥ ፡ ወነፋስ ፡ ዘእንበለ ፡ መረዋሕት ፡ ወጸቃውዕ ፡ ከመ ፡ ጽንጕነ ፡ መርሕብ ፡ ወእንስሳ ፡ ከመ ፡ ኆጻ ፡ ባሕር ፡ ወእምዘ ፡ ርኢነ ፡ አልቦ ፡ ሕሱመ ፡ ወአልቦ ፡ ፀዋገ ፡ እምዘ ፡ ንሰምዕ ፡ ወእምዘ ፡ ንከይድ ፡ ወእምዘ ፡ ንገስስ ፡ ወእምዘ ፡ ንጥዕም ፡ በአፉነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Je suis venu vous dire que vous n'avez pas de mal à vous de la faire, mais que vous n'avez pas de mal à vous de la faire.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ እምእንተ ፡ ትኔጽር ፡ አሐቲ ፡ ሀለወት ፡ ኮንክሙ ፡ ጸሊማነ ፡ በገጽ ፡ ወዘንተ ፡ ዘእቤ ፡ በዘ ፡ ርኢኩ ፡ ወባሕቱ ፡ ለእመ ፡ አብርሀ ፡ እግዚኣብሔር ፡ አልባቢክሙ ፡ አልቦ ፡ ዘይነኪየክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "Le plus important est que l'on puisse se dérouler et qu'il ne faut pas se dérouler.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ተገሐሡ ፡ እማውታ ፡ ወደም ፡ ወብትክ ፡ ወዝሙት ፡ ወእምኵሉ ፡ ዘይጸልእ ፡ እግዚኣብሔር ፡ ከመ ፡ ንትፈሣሕ ፡ ብክሙ ፡ ሶበ ፡ ንሬኢየክሙ ፡ እንዘ ፡ ትፈርሁ ፡ እግዚኣብሔር ፡ ወእንዘ ፡ ትርዕዱ ፡ እምቃሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1658,
+   "heard": "Moi, comme mon fils, abattu, je le dis et je le dis, comme mon fils, je le dis et je le dis comme mon fils, je le dis et je le dis",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "በከመ ፡ አዘዞሙ ፡ እግዚኣብሔር ፡ ለአበዊነ ፡ ወይቤሎ ፡ ለሙሴ ፡ አዝዞሙ ፡ በኵሉ ፡ ወንግሮሙ ፡ ከመ ፡ ይዕቀቡ ፡ ሕግየ ፡ ወሥርዐትየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Et vous vous inquiétez de la fin de l'année, et de la fin de la première fois pour vous,  pour vous poursuivre les relations et la grandeur de la vie,  pour vous poursuivre les relations, et pour vous poursuivre les relations.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወኢትትገሐሡ ፡ ኢለየማን ፡ ወኢለፀጋም ፡ እምዘ ፡ ንኤዝዘክሙ ፡ ዮም ፡ ወይእዜኒ ፡ ከመ ፡ ታምልክዎ ፡ ለእግዚኣብሔር ፡ ቅዱሰ ፡ እስራኤል ፡ ወትግበሩ ፡ ሥምረቶ ፡ እስመ ፡ መነኖሙ ፡ ለሕዝብነ ፡ በከመ ፡ ተነበዩ ፡ ነቢያቲነ ፡ ወኀረየ ፡ ኪያክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1294,
+   "heard": "Aquez-vous à tous les écrans de l'Ecse-Abière,  et à tous les écrans de l'Ecse-Abière,  pour que vous puissiez ne pas vous en parler.  Et que tous les écrans de l'Ecse-Abière,  et que vous puissiez ne pas vous en parler.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "አኮኑ ፡ ለኵልክሙ ፡ እግዚኣብሔር ፡ ፈጣሪክሙ ፡ ምንተ ፡ ይሰአኖ ፡ ለእግዚኣብሔር ፡ ለእመ ፡ አፍቀረ ፡ ኪያነ ፡ ወጸልአ ፡ ኪያሆሙ ፡ እስመ ፡ ኵሉ ፡ ሎቱ ፡ ወኵሉ ፡ ተግባሩ ፡ ወአልቦ ፡ ዘይሰአኖ ፡ ለእግዚኣብሔር ፡ አምላከ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1807,
+   "heard": "mais il n'y a pas de faute.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወስምዑ ፡ እንግርክሙ ፡ ትእዛዞ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Ah ! Du état et le calvo,  Vait-il ou non ?  À la bise, pour vous,  Vait-il ou pas ?  Vait-il ou pas ?  À la bise, pour vous.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አሐዱ ፡ ኢይትኀየል ፡ ካልኦ ፡ ወኢትሂዱ ፡ ንዋየ ፡ ቢጽክሙ ፡ ወኢትትሓመዩ ፡ ወኢትትዓመፁ ፡ ወኢትትላኰዩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1333,
+   "heard": "et même si je ne sais pas comment le nom du nom de mon père et le nom de ma fille,  il ne peut même pas avoir un nom de ma fille et même si je n'ai pas un nom de ma fille,  il ne peut même pas avoir un nom de ma fille.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወለእመቦ ፡ ዘአተወ ፡ እንስሳ ፡ ምስለ ፡ ንዋይክሙ ፡ እምንዋየ ፡ ቢጽክሙ ፡ ኢትትዐወርዎ ፡ አላ ፡ አግብኡ ፡ ሎቱ ፡ ወለእመሰ ፡ ኢያእመርክሙ ፡ ባዕለ ፡ ንዋዩ ፡ አጽንዑ ፡ ሎቱ ፡ ወእምከመ ፡ ረከበ ፡ አግብኡ ፡ ሎቱ ፡ ንዋዮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1231,
+   "heard": "et il s'agit d'une façon très importante,  et qui suit la puissance de l'Etat,  et qui n'a pas été intérieure.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወእመቦ ፡ ዘወድቀ ፡ ንዋየ ፡ ቢጽክሙ ፡ ውስተ ፡ ግብ ፡ አው ፡ ውስተ ፡ ዐዘቅት ፡ አው ፡ ውስተ ፡ ቀላይ ፡ አው ፡ ውስተ ፡ ጸድፍ ፡ ኢትትዐደዉ ፡ ወኢትትኀለፉ ፡ እስከ ፡ ትነግርዎ ፡ ወታስተላዕልዎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Et à la fin de la semaine, je vous remercie de vous remercier et de vous remercier.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወእመኒቦ ፡ ዘከረየ ፡ ዐዘቅተ ፡ ወዘሐነጸ ፡ ማኅፈደ ፡ ኢይኅድግ ፡ ዘእንበለ ፡ መክደን ፡ ወተድባብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1476,
+   "heard": "Merci d'avoir regardé cette vidéo.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወለእመኒቦ ፡ ዘጾረ ፡ ጾረ ፡ ክቡደ ፡ አው ፡ ለእመኒ ፡ ቦዘጸዓነ ፡ ዘወድቆ ፡ ኢትኅልፉ ፡ ዘእንበለ ፡ ታስተላዕልዎ ፡ ወታቅልሉ ፡ ሎቱ ፡ እስመ ፡ እኁክሙ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1632,
+   "heard": "Et il t'a absoût au goût de la table, à l'alibre, mou.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወኢታብስሉ ፡ እጐልተ ፡ በሐሊበ ፡ እሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1603,
+   "heard": "et éteignent l'eau sur ta mesquine ou à la mort.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወኢትግምጹ ፡ ፍትሐ ፡ ምስኪን ፡ ወእጓለ ፡ ማውታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "et qui est à la place de la maison, et qui est à la place de la maison,  et qui est à la place de la maison.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወኢታድልዉ ፡ ለገጽ ፡ ወኢትንሥኡ ፡ ሕልያነ ፡ ለገሚጸ ፡ ፍትሕ ፡ ወለስምዐ ፡ ሐሰት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "C'est très difficile, mais je veux que vous puissiez vous donner des conseils pour les parents, et que vous puissiez vous donner des conseils pour les enfants et les parents.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ትረክቡ ፡ ዖፈ ፡ በውስተ ፡ ምድርክሙ ፡ ምስለ ፡ አፍኅርቲሃ ፡ ታሕይዉ ፡ ኪያሃ ፡ ወኢትንሥኡ ፡ ደቂቃ ፡ ከመ ፡ ይኑኅ ፡ መዋዕሊክሙ ፡ በዲበ ፡ ምድር ፡ ወይትባረኩ ፡ ዘርእክሙ ፡ ለነዋኅ ፡ መዋዕል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1306,
+   "heard": "Il faut bien en savoir qu'en parlant de la France, le soutien du coréen est utile et l'apprehensivité est facile à ister.  Est-ce que le cas de Tumei neoptique en parlant, et que tout ceci peut être sa trade?",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ተዐጽዱ ፡ ማእረረ ፡ እክልክሙ ፡ ኢትጠናቀቁ ፡ ዐጺደ ፡ ወዘወድቀሂ ፡ ኢትእርዩ ፡ ወዘረሳዕክሙ ፡ ክልስስተ ፡ ኅድጉ ፡ ተመዪጠክሙ ፡ ኢትንሥኡ ፡ አላ ፡ ኅድጉ ፡ ለግዩረ ፡ ሀገርክሙ ፡ ከመ ፡ ይባርክ ፡ እግዚኣብሔር ፡ ፍሬ ፡ ምድርክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Elle a Felix comme un grand grand poulon, et il a Thymique comme un grand poulon.  Et il a la ressentie de la faute de la vie.  Il s'est daté l'occurrence de la peinture, et il a invité l'ambiance du dragon pour l'accueillir.  Il s'est daté la faute de la peinture, et il a l'accueillie de la peinture.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወኢትግበሩ ፡ ርኩሰ ፡ ወኢትፍትሑ ፡ በአድልዎ ፡ ወኢትግበሩ ፡ ዐመፃ ፡ በኵሉ ፡ ዘትትናገሩ ፡ ከመ ፡ ትትባረኩ ፡ ወከመ ፡ ይብዛኅ ፡ ፍሬ ፡ ምድርክሙ ፡ ወከመ ፡ ትድኀኑ ፡ እመርገመ ፡ ሕግ ፡ ዘአዘዘ ፡ እግዚኣብሔር ፡ ከመ ፡ ይርግምዎ ፡ ለገባሬ ፡ እኪት ። ወጸሐፈ ፡ እንዘ ፡ ይብል ፡ ዘያስሕቶ ፡ ፍኖቶ ፡ ለዕዉር ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.16,
+   "heard": "Et s'il n'y a pas de grouves, il est tombé.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወዘይነግሮ ፡ ሕሡመ ፡ ለጽሙም ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.157,
+   "heard": "Qu'est ce que c'est que ça ?",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወዘአርኰሰ ፡ ምስካበ ፡ አቡሁ ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "Et si tu veux me faire de l'argent, je te le remercie.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወዘይዘብጥ ፡ ቢጾ ፡ በጕሕሉት ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "et comme l'eau s'est faite comme le sang de la joie de la joie",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወዘይገምጽ ፡ ፍትሐ ፡ ግዩር ፡ ከመ ፡ ይቅትል ፡ ደመ ፡ ንጹሕ ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1565,
+   "heard": "Zayas ta keabu al-murbum ule tu",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ዘያስተአኪ ፡ አቡሁ ፡ ወእሞ ፡ ርጉም ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1277,
+   "heard": "et l'un des plus grands conseils est de l'essayer de faire un bon travail pour la vie et de l'être.  Pour lesquels il faut remettre le camp d'enfance,  il faut qu'il s'agisse de l'enfance et de l'application,  et d'en prendre le moment pour que le camp de l'enfance soit au niveau de la vie et de l'enfance.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወኵሉ ፡ ዘይገብር ፡ ግልፎ ፡ ወስብኮ ፡ ዘርኩስ ፡ ግብረ ፡ እደ ፡ ሰብእ ፡ ወይሠይሞ ፡ ወየኀብኦ ፡ ውስተ ፡ ቤቱ ፡ ወይሰግድ ፡ ሎቱ ፡ ከመ ፡ አምላክ ፡ ኢአሚኖ ፡ ከመ ፡ እግዚኣብሔር ፡ ፈጣሬ ፡ ሰማያት ፡ ወምድር ፡ ዘገብሮ ፡ ለአዳም ፡ በዘ ፡ ዚአሁ ፡ አርአያ ፡ ወአምሳል ፡ ወሤሞ ፡ ላዕለ ፡ ኵሉ ፡ ዘፈጠረ ፡ ወኵልነ ፡ ተግባሩ ፡ ንሕነ ፡ ዘንተ ፡ ዘኢየአምን ፡ ርጉመ ፡ ለይኩን ፡ አሜን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1584,
+   "heard": "Et comme ça, je ne peux pas te dire que ce n'est pas possible.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወዘይሰክብ ፡ ምስለ ፡ እንስሳ ፡ ርጉመ ፡ ለይኩን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1396,
+   "heard": "et comme la paix de la paix, comme la paix de l'anastro-boum,",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወዘይሰክብ ፡ ምስለ ፡ ተባዕት ፡ ከመ ፡ ዘምስለ ፡ አንስት ፡ ርጉመ ፡ ለይኩን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "Zayyika tel nafsadam manisua ba'amas awabagulutrugum alaykun.  Wa'amkulus hitam luk ba'da amalikta l'simak kanayi yakziabir la'aytiawarou waigabru kamaz waia kawungasu la'alihumu iskaysirumu immidirhiwatumu waiatafilzikurumu iskal alam.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ዘይቀትል ፡ ነፍሰ ፡ ደመ ፡ ንጹሐ ፡ በዐመፃ ፡ ወበጕሕሉት ፡ ርጉመ ፡ ለይኩን ። ወእምኵሉሰ ፡ ኢታምልኩ ፡ ባዕደ ፡ አማልክተ ፡ እስመ ፡ ቀናኢ ፡ እግዚኣብሔር ፡ ለእለ ፡ ይትዔወርዎ ፡ ወይገብሩ ፡ ከመዝ ፡ ወያቀውም ፡ ገጾ ፡ ላዕሌሆሙ ፡ እስከ ፡ ይሤርዎሙ ፡ እምድር ፡ ሕይወቶሙ ፡ ወያጠፍእ ፡ ዝክሮሙ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1344,
+   "heard": "Mais si tu veux te parler, tu peux te parler et te parler.  Mais si tu veux te parler, tu peux te parler et te parler.  Comme tu peux te parler et te parler.  Tu n'as pas eu le temps de te parler.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ብፁዓን ፡ እለ ፡ ይሰምዑ ፡ ቃለ ፡ እግዚኣብሔር ፡ ወይገብሩ ፡ ወየዐቅቡ ፡ ወብፁዓን ፡ እለ ፡ ይትገሐሡ ፡ እምእለ ፡ ይገብሩ ፡ እኩየ ፡ ከመ ፡ ኢትርክቦሙ ፡ እምእንተ ፡ ትመጽእ ፡ መቅሠፍት ፡ ለኃጥኣን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "et même si tu n'as pas de souci pour bien te faire rire,  tu n'as pas de souci pour te faire rire.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወለእመሰ ፡ ኮንከ ፡ ዘተዐቅብ ፡ ቃለ ፡ እግዚኣብሔር ፡ ተገሐሥ ፡ እምፍኖተ ፡ ኃጥኣን ፡ ከመ ፡ ኢትዘበጥ ፡ በእንተ ፡ ተዘብጡ ፡ በበትር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Je ne sais pas ce que je veux dire, mais je ne sais pas si je veux dire ou pas.  Je ne sais pas ce que je veux dire, mais je ne sais pas ce que je veux dire.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ዳዊት ፡ አበ ፡ አቡሁ ፡ ለእግዚእነ ፡ ዳዊት ፡ እስመ ፡ ኢየኀድግ ፡ እግዚኣብሔር ፡ በትረ ፡ ኃጥኣን ፡ ዲበ ፡ መክፈልተ ፡ ጻድቃን ፡ ከመ ፡ ኢያንሥኡ ፡ እደዊሆሙ ፡ ጻድቃን ፡ በዐመፃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1348,
+   "heard": "Enfin, je vais vous dire une fois que s'il n'y a pas de la saison que vous avez mis à la maison,  et que vous êtes désignés de s'aider à vous exprimer,  que vous avez mis à la maison et que ce n'est pas temps pour vous,  et que vous avez mis à faire de l'épisode pour les autres,  et que vous avez pu leur rappeler de la saison pour l'équipe de la maison.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ለእመ ፡ ተክህሎ ፡ ለብእሲ ፡ ይግበር ፡ ሠናየ ፡ ለሊሁኒ ፡ ይዕቀብ ፡ ወለቢጹኒ ፡ ይንግር ፡ ከመ ፡ ይኩን ፡ ባዕለ ፡ ክልኤ ፡ መካልይ ፡ ወይትወሰኮ ፡ ክልኤ ፡ መካልይ ፡ ወይከውን ፡ ትርብዕተ ፡ ዐስቡ ፡ በኀበ ፡ እግዚኣብሔር ፡ እስመ ፡ ገብረ ፡ ለሊሁ ፡ ወመሀረ ፡ ለቢጹ ፡ ወበእንተዝ ፡ ይፈደፍድ ፡ ዐስቡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1365,
+   "heard": "wakababouzu an takawno la mawab koomu nuaikumu zeim baladze walqa",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ብፁዓን ፡ ትከውኑ ፡ ለእመ ፡ ወሀብክሙ ፡ ንዋይክሙ ፡ ዘእንበለ ፡ ርዴ ፡ ወልቃሕ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -181,3 +181,8 @@ Decided in part 11 (2026-12-23):
 - iăʼtewattchotˊhoʻs · "Where It Sinks Under" (the west) · tkaraʻkwiˊnekĕⁿʼs "Where The Sun Comes Out" (the east), as names; "sunset", "sunrise" elsewhere.
 - Roʻskĕⁿʼrakeʻteʼˊkowăʻ · "Great Warrior" (the sun) · Iethiʻsotˊhăʻ "Our Grandmother" (the moon) · karaʻˊkwăʼ "luminary" (l), "light" (i) only when said of the moon.
 - tĕⁿte- on a verb is "from there … will", not "again" · iăʼtateʼkĕñʼˊăʻ "they-are-brothers" (l), "his brother" (i).
+
+Decided in part 12 (2026-12-23):
+- otˊkoⁿʼ · "otkon", kept as a word in l and i, explained in the note · -teʻkar- "rib" · -onʻhe- + -t- "make-live", "give life" · -tkĕⁿʼse- "look over" · -năʼkeˊr- "copy" · -raˊkĕⁿ- "white" · -toñˊrĭ- "breathe".
+- -ʼshatstĕⁿʻˊser- · "strength", not Hewitt's "power" · djiˊ niˊseʼ niˊioʻt "where you so-it-is" (l), "than yours / as yours" (i) · katōˊkĕⁿʻ niˊioʻt "unchanged so-it-is" (l), "just the same" (i).
+- -hetkĕⁿʻˊ- "spoil" · -rĭʻˊsi- "undo" · -qhioⁿʻh- / -ʻhioⁿʻh- "river" · -ʻhnawĕⁿʻˊt- "go down the current" · tekiatekˊhĕⁿʻ "the two are joined"; its near twin in 327.6 has "waters" in it.

@@ -53,3 +53,6 @@
 - 2026-12-23, part 12, 321.6: the mark before otheˊnoⁿʼ is read as a breath mark; it could be an opening quotation mark that is never closed. The note must say so. Nothing needed from you.
 - 2026-12-23, parts 01–10: the greyscale page images of our own copy, with the Smithsonian copy (CC0), could clear readings marked UNSURE in the published parts. A job for later; nothing needed from you.
 - 2026-12-23, part 11, 316.1 (unit 12): the verb for the boat's arrival is of uncertain build; "to shore" is a guess, given in the word-for-word layer and named as one in the note. Nothing needed from you.
+- 2026-12-23, part 12, 321.5 (unit 1): published as printed, watoⁿʻhwĕñejiāˊteʼ, with the note, because the check requires the pinned text (README rule 5b). Nothing needed from you.
+- 2026-12-23, part 12, units 19, 39 and 58 (322.12, 324.9–10, 326.4–5): the Mohawk does not say whose human being is meant, whether Flint's man is "as white as" or "whiter than" the Sapling's, or which brother made
+  the second woman. The English leaves these open and the notes say so. Nothing needed from you.

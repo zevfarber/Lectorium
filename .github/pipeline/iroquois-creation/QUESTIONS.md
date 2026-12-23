@@ -69,3 +69,7 @@
 - 2026-12-23, part 14, 339.7, UNSURE: the point is worn to a small slanted stroke; it is read as a full stop because a capital follows, and could be a comma. The note must say so. Nothing needed from you.
 - 2026-12-23, part 13, 329.4 (unit 16): the stone Flint fears is "white chert" in our English, from the word itself; Hewitt's translation makes it yellow. The note gives both. Nothing needed from you.
 - 2026-12-23, part 13, 332.8 (unit 59): the teller does not name the mountains in the west that are Flint's body; the note says the Rockies may be meant, as our guess. Nothing needed from you.
+- 2026-12-23, part 14, 335.12–335.13 (unit 34): the first stranger is named "Mask". The note says that he is widely understood to be the being whom the medicine faces represent, and that the
+  Haudenosaunee ask that the masks not be shown or sold; the text itself has only the name. No image is used. Nothing needed from you.
+- 2026-12-23, part 14, unit 47 and unit 48: Thunder "ran" up into the clouds (Hewitt's gloss; "raised himself" is possible), and "it thundered" where the word gloss has "it spoke". The notes give both.
+  Nothing needed from you.

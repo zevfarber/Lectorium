@@ -194,3 +194,12 @@ Decided in part 13 (2026-12-23):
 - okarakĕñˊrăʻ onĕñˊiăʼ · "white-chert stone" (l), "white chert" (i); Hewitt's "yellow" only in the note · onaˊkarăʼ "horn" · tawĭˊskarăʼ "flint".
 - -tciĕⁿʻh- · "fire, hearth" (part 03 -djiĕⁿʻh-) · -ʻhwāˊtcĭst- "bark" · -ʻnhoⁿʻ- "side" of a house (l), "wall" (i).
 - iăʼtewatchōtˊhoʻs · "where the sun goes under" (i), here a place, not a name.
+
+Decided in part 14 (2026-12-23):
+- kaˊroʼ · "hither" (l), "over here" (i); "less" in part 07 · -kwiʼt- "move".
+- Akoñˊwărăʼ · "Mask", a name in l and i (Hewitt's gloss) · the note on the medicine faces stands once, at the name.
+- Hiʼˊnoⁿʼ · kept in l and i; "Thunder" added in i at its first appearance · wăʼkaˊweʻreʼ "it thundered" (gloss: "it spoke") · tewĕñnereʼkaraˊʻhwăʻs "it-lightens".
+- -tsaˊt- · "cloud" · -niatar- stays "lake", not Hewitt's "sea" · oʻniareʻkoˊwăʻ "great serpent".
+- Raksotˊhăʻ, oñkwăʻsotˊhăʻ · "my / our grandfather" · the root is "grandparent"; "grandfather" from the gloss.
+- Rawĕñnotaˊtieʼseʼ · "His-Voice-Goes-About" (l), "whose voice goes about" (i).
+- nikaˊkares · "so-long-the-tale-is" (l), "that is how long the tale is" (i).

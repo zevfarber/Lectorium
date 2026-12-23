@@ -120,3 +120,6 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 ## 2026-12-23 · dhammapada-025 (draft) — vv. 371, 377, 379
 - v. 371: bhavassu is 2nd person by form, but the subject seems to be cittaṃ; gilī and kandī can be 2nd or 3rd person. Decided meanwhile: l and i take bhavassu as "let your mind be" (the commentary, and Fausbøll in 1855) and gilī, kandī as "do not swallow / cry out" (his 1900 Latin; in 1855 he had the 3rd person). The note tells both, and that 1900 prints bhamassu. Zev: keep?
 - v. 377 vippamuñcetha read as 2nd plural (commentary, 1900) against Fausbøll's 3rd singular of 1855; v. 379 paṭimāse as 2nd person (1900) against his 3rd singular of 1855. Both notes give the other reading. Zev: keep?
+
+## 2026-12-23 · dhammapada-026 (establish) — vv. 388, 389, 390, 401
+- Fausbøll himself withdraws four spellings of the 1855 text in his notes: v. 388 pabbājay’ → pabbājayam (p. 442), v. 389 pahāreyya → pahareyya (p. 426), v. 390 hiṃsamaṇo → hiṃsamano (p. 427, against both manuscripts), v. 401 āragger iva → āragge-r-iva (p. 429). Decided meanwhile, as in 023–025: t keeps the 1855 print; the drafter says so in the notes and follows the corrected sense in l and i. It belongs with the open question about adopting his corrigenda. Zev: keep?

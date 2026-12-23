@@ -29,5 +29,5 @@
 | dhammapada-023 | The Elephant | Dhp 320–333 | published |
 | dhammapada-024 | Craving | Dhp 334–359 | published |
 | dhammapada-025 | The Monk | Dhp 360–382 | published |
-| dhammapada-026 | The Brahmin (I) | Dhp 383–403 | todo |
+| dhammapada-026 | The Brahmin (I) | Dhp 383–403 | established |
 | dhammapada-027 | The Brahmin (II) | Dhp 404–423 | todo |

@@ -1,0 +1,981 @@
+{
+ "work": "Egils saga",
+ "edition": "Finnur Jónsson, Egils saga Skallagrímssonar nebst den grösseren Gedichten Egils, Altnordische Saga-Bibliothek 3 (Halle: Niemeyer, 1894); scan https://archive.org/details/egilssagaskallag00finnuoft",
+ "notes": [
+  "Cut by script from the scan on 2026-12-23. \"words\" is an estimate. \"pages\" are printed pages, the last one often only a safety margin; \"starts\" and \"ends\" decide. Names, \"closing\" and the next part's \"after\" are set by the establish firing when it pins."
+ ],
+ "parts": [
+  {
+   "id": "egils-saga-001",
+   "seq": 1,
+   "pages": "1–10",
+   "cite": "chapters 1–3, pp. 1–10",
+   "words": 1228,
+   "starts": "at the start of chapter 1 on p. 1",
+   "ends": "at the end of chapter 3, just before chapter 4 on p. 10",
+   "chapters": [
+    1,
+    2,
+    3
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-001.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-002",
+   "seq": 2,
+   "pages": "10–18",
+   "cite": "chapters 4–5, pp. 10–18",
+   "words": 1328,
+   "starts": "at the start of chapter 4 on p. 10",
+   "ends": "at the end of chapter 5, just before chapter 6 on p. 18",
+   "chapters": [
+    4,
+    5
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-002.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-003",
+   "seq": 3,
+   "pages": "18–25",
+   "cite": "chapters 6–7, pp. 18–25",
+   "words": 1135,
+   "starts": "at the start of chapter 6 on p. 18",
+   "ends": "at the end of chapter 7, just before chapter 8 on p. 25",
+   "chapters": [
+    6,
+    7
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-003.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-004",
+   "seq": 4,
+   "pages": "25–29",
+   "cite": "chapter 8, pp. 25–29",
+   "words": 690,
+   "starts": "at the start of chapter 8 on p. 25",
+   "ends": "at the end of chapter 8, just before chapter 9 on p. 29",
+   "chapters": [
+    8
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-004.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-005",
+   "seq": 5,
+   "pages": "29–35",
+   "cite": "chapter 9, pp. 29–35",
+   "words": 1124,
+   "starts": "at the start of chapter 9 on p. 29",
+   "ends": "at the end of chapter 9, just before chapter 10 on p. 35",
+   "chapters": [
+    9
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-005.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-006",
+   "seq": 6,
+   "pages": "35–39",
+   "cite": "chapters 10–11, pp. 35–39",
+   "words": 766,
+   "starts": "at the start of chapter 10 on p. 35",
+   "ends": "at the end of chapter 11, just before chapter 12 on p. 39",
+   "chapters": [
+    10,
+    11
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-006.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-007",
+   "seq": 7,
+   "pages": "39–43",
+   "cite": "chapter 12, pp. 39–43",
+   "words": 1092,
+   "starts": "at the start of chapter 12 on p. 39",
+   "ends": "at the end of chapter 12, just before chapter 13 on p. 43",
+   "chapters": [
+    12
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-007.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-008",
+   "seq": 8,
+   "pages": "43–48",
+   "cite": "chapters 13–15, pp. 43–48",
+   "words": 1137,
+   "starts": "at the start of chapter 13 on p. 43",
+   "ends": "at the end of chapter 15, just before chapter 16 on p. 48",
+   "chapters": [
+    13,
+    14,
+    15
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-008.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-009",
+   "seq": 9,
+   "pages": "48–54",
+   "cite": "chapters 16–17, pp. 48–54",
+   "words": 1482,
+   "starts": "at the start of chapter 16 on p. 48",
+   "ends": "at the end of chapter 17, just before chapter 18 on p. 54",
+   "chapters": [
+    16,
+    17
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-009.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-010",
+   "seq": 10,
+   "pages": "54–61",
+   "cite": "chapters 18–19, pp. 54–61",
+   "words": 1338,
+   "starts": "at the start of chapter 18 on p. 54",
+   "ends": "at the end of chapter 19, just before chapter 20 on p. 61",
+   "chapters": [
+    18,
+    19
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-010.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-011",
+   "seq": 11,
+   "pages": "61–63",
+   "cite": "chapters 20–21, pp. 61–63",
+   "words": 532,
+   "starts": "at the start of chapter 20 on p. 61",
+   "ends": "at the end of chapter 21, just before chapter 22 on p. 63",
+   "chapters": [
+    20,
+    21
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-011.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-012",
+   "seq": 12,
+   "pages": "63–70",
+   "cite": "chapter 22, pp. 63–70",
+   "words": 1488,
+   "starts": "at the start of chapter 22 on p. 63",
+   "ends": "at the end of chapter 22, just before chapter 23 on p. 70",
+   "chapters": [
+    22
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-012.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-013",
+   "seq": 13,
+   "pages": "70–75",
+   "cite": "chapters 23–24, pp. 70–75",
+   "words": 1064,
+   "starts": "at the start of chapter 23 on p. 70",
+   "ends": "at the end of chapter 24, just before chapter 25 on p. 75",
+   "chapters": [
+    23,
+    24
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-013.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-014",
+   "seq": 14,
+   "pages": "75–80",
+   "cite": "chapter 25, pp. 75–80",
+   "words": 1319,
+   "starts": "at the start of chapter 25 on p. 75",
+   "ends": "at the end of chapter 25, just before chapter 26 on p. 80",
+   "chapters": [
+    25
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-014.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-015",
+   "seq": 15,
+   "pages": "80–86",
+   "cite": "chapters 26–27, pp. 80–86",
+   "words": 1352,
+   "starts": "at the start of chapter 26 on p. 80",
+   "ends": "at the end of chapter 27, just before chapter 28 on p. 86",
+   "chapters": [
+    26,
+    27
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-015.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-016",
+   "seq": 16,
+   "pages": "86–92",
+   "cite": "chapters 28–29, pp. 86–92",
+   "words": 1264,
+   "starts": "at the start of chapter 28 on p. 86",
+   "ends": "at the end of chapter 29, just before chapter 30 on p. 92",
+   "chapters": [
+    28,
+    29
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-016.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-017",
+   "seq": 17,
+   "pages": "92–98",
+   "cite": "chapters 30–31, pp. 92–98",
+   "words": 1019,
+   "starts": "at the start of chapter 30 on p. 92",
+   "ends": "at the end of chapter 31, just before chapter 32 on p. 98",
+   "chapters": [
+    30,
+    31
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-017.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-018",
+   "seq": 18,
+   "pages": "98–103",
+   "cite": "chapters 32–33, pp. 98–103",
+   "words": 1063,
+   "starts": "at the start of chapter 32 on p. 98",
+   "ends": "at the end of chapter 33, just before chapter 34 on p. 103",
+   "chapters": [
+    32,
+    33
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-018.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-019",
+   "seq": 19,
+   "pages": "103–109",
+   "cite": "chapters 34–36, pp. 103–109",
+   "words": 1318,
+   "starts": "at the start of chapter 34 on p. 103",
+   "ends": "at the end of chapter 36, just before chapter 37 on p. 109",
+   "chapters": [
+    34,
+    35,
+    36
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-019.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-020",
+   "seq": 20,
+   "pages": "109–115",
+   "cite": "chapters 37–39, pp. 109–115",
+   "words": 1154,
+   "starts": "at the start of chapter 37 on p. 109",
+   "ends": "at the end of chapter 39, just before chapter 40 on p. 115",
+   "chapters": [
+    37,
+    38,
+    39
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-020.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-021",
+   "seq": 21,
+   "pages": "115–121",
+   "cite": "chapters 40–41, pp. 115–121",
+   "words": 1114,
+   "starts": "at the start of chapter 40 on p. 115",
+   "ends": "at the end of chapter 41, just before chapter 42 on p. 121",
+   "chapters": [
+    40,
+    41
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-021.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-022",
+   "seq": 22,
+   "pages": "121–127",
+   "cite": "chapters 42–44, pp. 121–127",
+   "words": 1136,
+   "starts": "at the start of chapter 42 on p. 121",
+   "ends": "at the end of chapter 44, just before chapter 45 on p. 127",
+   "chapters": [
+    42,
+    43,
+    44
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-022.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-023",
+   "seq": 23,
+   "pages": "127–130",
+   "cite": "chapter 45, pp. 127–130",
+   "words": 568,
+   "starts": "at the start of chapter 45 on p. 127",
+   "ends": "at the end of chapter 45, just before chapter 46 on p. 130",
+   "chapters": [
+    45
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-023.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-024",
+   "seq": 24,
+   "pages": "130–135",
+   "cite": "chapter 46, pp. 130–135",
+   "words": 1151,
+   "starts": "at the start of chapter 46 on p. 130",
+   "ends": "at the end of chapter 46, just before chapter 47 on p. 135",
+   "chapters": [
+    46
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-024.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-025",
+   "seq": 25,
+   "pages": "135–140",
+   "cite": "chapters 47–48, pp. 135–140",
+   "words": 1049,
+   "starts": "at the start of chapter 47 on p. 135",
+   "ends": "at the end of chapter 48, just before chapter 49 on p. 140",
+   "chapters": [
+    47,
+    48
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-025.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-026",
+   "seq": 26,
+   "pages": "140–145",
+   "cite": "chapters 49–50, pp. 140–145",
+   "words": 1100,
+   "starts": "at the start of chapter 49 on p. 140",
+   "ends": "at the end of chapter 50, just before chapter 51 on p. 145",
+   "chapters": [
+    49,
+    50
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-026.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-027",
+   "seq": 27,
+   "pages": "145–152",
+   "cite": "chapters 51–52, pp. 145–152",
+   "words": 1430,
+   "starts": "at the start of chapter 51 on p. 145",
+   "ends": "at the end of chapter 52, just before chapter 53 on p. 152",
+   "chapters": [
+    51,
+    52
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-027.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-028",
+   "seq": 28,
+   "pages": "152–158",
+   "cite": "chapters 53–54, pp. 152–158",
+   "words": 1137,
+   "starts": "at the start of chapter 53 on p. 152",
+   "ends": "at the end of chapter 54, just before chapter 55 on p. 158",
+   "chapters": [
+    53,
+    54
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-028.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-029",
+   "seq": 29,
+   "pages": "158–165",
+   "cite": "chapter 55, pp. 158–165",
+   "words": 1332,
+   "starts": "at the start of chapter 55 on p. 158",
+   "ends": "at the end of chapter 55, just before chapter 56 on p. 165",
+   "chapters": [
+    55
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-029.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-030",
+   "seq": 30,
+   "pages": "165–170",
+   "cite": "chapter 56 (part 1 of 3), pp. 165–170",
+   "words": 975,
+   "starts": "at the start of chapter 56 on p. 165",
+   "ends": "in the middle of chapter 56: at the end of the last numbered sentence that begins on p. 170 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [
+    56
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-030.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-031",
+   "seq": 31,
+   "pages": "170–175",
+   "cite": "chapter 56 (part 2 of 3), pp. 170–175",
+   "words": 975,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 56 (about p. 170)",
+   "ends": "in the middle of chapter 56: at the end of the last numbered sentence that begins on p. 175 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-031.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-032",
+   "seq": 32,
+   "pages": "175–180",
+   "cite": "chapter 56 (part 3 of 3), pp. 175–180",
+   "words": 975,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 56 (about p. 175)",
+   "ends": "at the end of chapter 56, just before chapter 57 on p. 180",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-032.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-033",
+   "seq": 33,
+   "pages": "180–185",
+   "cite": "chapter 57 (part 1 of 2), pp. 180–185",
+   "words": 1061,
+   "starts": "at the start of chapter 57 on p. 180",
+   "ends": "in the middle of chapter 57: at the end of the last numbered sentence that begins on p. 185 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [
+    57
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-033.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-034",
+   "seq": 34,
+   "pages": "185–190",
+   "cite": "chapter 57 (part 2 of 2), pp. 185–190",
+   "words": 1061,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 57 (about p. 185)",
+   "ends": "at the end of chapter 57, just before chapter 58 on p. 190",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-034.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-035",
+   "seq": 35,
+   "pages": "190–193",
+   "cite": "chapter 58, pp. 190–193",
+   "words": 596,
+   "starts": "at the start of chapter 58 on p. 190",
+   "ends": "at the end of chapter 58, just before chapter 59 on p. 193",
+   "chapters": [
+    58
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-035.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-036",
+   "seq": 36,
+   "pages": "193–200",
+   "cite": "chapter 59, pp. 193–200",
+   "words": 1481,
+   "starts": "at the start of chapter 59 on p. 193",
+   "ends": "at the end of chapter 59, just before chapter 60 on p. 200",
+   "chapters": [
+    59
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-036.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-037",
+   "seq": 37,
+   "pages": "200–205",
+   "cite": "chapters 60–61, pp. 200–205",
+   "words": 938,
+   "starts": "at the start of chapter 60 on p. 200",
+   "ends": "at the end of chapter 61, just before chapter 62 on p. 205",
+   "chapters": [
+    60,
+    61
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-037.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-038",
+   "seq": 38,
+   "pages": "205–209",
+   "cite": "chapters 62–63, pp. 205–209",
+   "words": 1205,
+   "starts": "at the start of chapter 62 on p. 205",
+   "ends": "at the end of chapter 63, just before chapter 64 on p. 209",
+   "chapters": [
+    62,
+    63
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-038.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-039",
+   "seq": 39,
+   "pages": "209–213",
+   "cite": "chapter 64 (part 1 of 2), pp. 209–213",
+   "words": 800,
+   "starts": "at the start of chapter 64 on p. 209",
+   "ends": "in the middle of chapter 64: at the end of the last numbered sentence that begins on p. 213 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [
+    64
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-039.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-040",
+   "seq": 40,
+   "pages": "213–217",
+   "cite": "chapter 64 (part 2 of 2), pp. 213–217",
+   "words": 800,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 64 (about p. 213)",
+   "ends": "at the end of chapter 64, just before chapter 65 on p. 217",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-040.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-041",
+   "seq": 41,
+   "pages": "217–221",
+   "cite": "chapters 65–66, pp. 217–221",
+   "words": 809,
+   "starts": "at the start of chapter 65 on p. 217",
+   "ends": "at the end of chapter 66, just before chapter 67 on p. 221",
+   "chapters": [
+    65,
+    66
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-041.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-042",
+   "seq": 42,
+   "pages": "221–227",
+   "cite": "chapters 67–68, pp. 221–227",
+   "words": 1138,
+   "starts": "at the start of chapter 67 on p. 221",
+   "ends": "at the end of chapter 68, just before chapter 69 on p. 227",
+   "chapters": [
+    67,
+    68
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-042.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-043",
+   "seq": 43,
+   "pages": "227–233",
+   "cite": "chapters 69–70, pp. 227–233",
+   "words": 1374,
+   "starts": "at the start of chapter 69 on p. 227",
+   "ends": "at the end of chapter 70, just before chapter 71 on p. 233",
+   "chapters": [
+    69,
+    70
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-043.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-044",
+   "seq": 44,
+   "pages": "233–238",
+   "cite": "chapter 71, pp. 233–238",
+   "words": 1117,
+   "starts": "at the start of chapter 71 on p. 233",
+   "ends": "at the end of chapter 71, just before chapter 72 on p. 238",
+   "chapters": [
+    71
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-044.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-045",
+   "seq": 45,
+   "pages": "238–244",
+   "cite": "chapters 72–73, pp. 238–244",
+   "words": 1048,
+   "starts": "at the start of chapter 72 on p. 238",
+   "ends": "at the end of chapter 73, just before chapter 74 on p. 244",
+   "chapters": [
+    72,
+    73
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-045.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-046",
+   "seq": 46,
+   "pages": "244–250",
+   "cite": "chapters 74–75, pp. 244–250",
+   "words": 1466,
+   "starts": "at the start of chapter 74 on p. 244",
+   "ends": "at the end of chapter 75, just before chapter 76 on p. 250",
+   "chapters": [
+    74,
+    75
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-046.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-047",
+   "seq": 47,
+   "pages": "250–255",
+   "cite": "chapters 76–77, pp. 250–255",
+   "words": 1077,
+   "starts": "at the start of chapter 76 on p. 250",
+   "ends": "at the end of chapter 77, just before chapter 78 on p. 255",
+   "chapters": [
+    76,
+    77
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-047.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-048",
+   "seq": 48,
+   "pages": "255–261",
+   "cite": "chapter 78 (part 1 of 2), pp. 255–261",
+   "words": 986,
+   "starts": "at the start of chapter 78 on p. 255",
+   "ends": "in the middle of chapter 78: at the end of the last numbered sentence that begins on p. 261 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [
+    78
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-048.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-049",
+   "seq": 49,
+   "pages": "261–267",
+   "cite": "chapter 78 (part 2 of 2), pp. 261–267",
+   "words": 986,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 78 (about p. 261)",
+   "ends": "at the end of chapter 78, just before chapter 79 on p. 267",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-049.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-050",
+   "seq": 50,
+   "pages": "267–273",
+   "cite": "chapters 79–80, pp. 267–273",
+   "words": 1028,
+   "starts": "at the start of chapter 79 on p. 267",
+   "ends": "at the end of chapter 80, just before chapter 81 on p. 273",
+   "chapters": [
+    79,
+    80
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-050.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-051",
+   "seq": 51,
+   "pages": "273–277",
+   "cite": "chapter 81 (part 1 of 2), pp. 273–277",
+   "words": 778,
+   "starts": "at the start of chapter 81 on p. 273",
+   "ends": "in the middle of chapter 81: at the end of the last numbered sentence that begins on p. 277 and closes a scene or speech (choose the best break near the foot of that page)",
+   "chapters": [
+    81
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-051.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-052",
+   "seq": 52,
+   "pages": "277–280",
+   "cite": "chapter 81 (part 2 of 2), pp. 277–280",
+   "words": 778,
+   "starts": "right after the previous part, at the next numbered sentence of chapter 81 (about p. 277)",
+   "ends": "at the end of chapter 81, just before chapter 82 on p. 280",
+   "chapters": [],
+   "group": "The Saga",
+   "file": "egils-saga-052.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-053",
+   "seq": 53,
+   "pages": "280–284",
+   "cite": "chapters 82–83, pp. 280–284",
+   "words": 758,
+   "starts": "at the start of chapter 82 on p. 280",
+   "ends": "at the end of chapter 83, just before chapter 84 on p. 284",
+   "chapters": [
+    82,
+    83
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-053.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-054",
+   "seq": 54,
+   "pages": "284–288",
+   "cite": "chapter 84, pp. 284–288",
+   "words": 1001,
+   "starts": "at the start of chapter 84 on p. 284",
+   "ends": "at the end of chapter 84, just before chapter 85 on p. 288",
+   "chapters": [
+    84
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-054.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-055",
+   "seq": 55,
+   "pages": "288–294",
+   "cite": "chapters 85–86, pp. 288–294",
+   "words": 1134,
+   "starts": "at the start of chapter 85 on p. 288",
+   "ends": "at the end of chapter 86, just before chapter 87 on p. 294",
+   "chapters": [
+    85,
+    86
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-055.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-056",
+   "seq": 56,
+   "pages": "294–295",
+   "cite": "chapter 87, pp. 294–295",
+   "words": 500,
+   "starts": "at the start of chapter 87 on p. 294",
+   "ends": "at the end of chapter 87 on p. 295",
+   "chapters": [
+    87
+   ],
+   "group": "The Saga",
+   "file": "egils-saga-056.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-057",
+   "seq": 57,
+   "pages": "297–301",
+   "cite": "pp. 297–301",
+   "words": 876,
+   "starts": "at the start of Hǫfuðlausn on p. 297",
+   "ends": "at the end of Hǫfuðlausn, just before Sonatorrek",
+   "chapters": [],
+   "group": "Egill’s Great Poems",
+   "title": "Hǫfuðlausn",
+   "titleEn": "Hǫfuðlausn (Head-Ransom)",
+   "numbering": "stanza",
+   "file": "egils-saga-057.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-058",
+   "seq": 58,
+   "pages": "301–309",
+   "cite": "pp. 301–309",
+   "words": 1431,
+   "starts": "at the start of Sonatorrek (p. 301 or 302)",
+   "ends": "at the end of Sonatorrek, just before Arinbjarnarkviða",
+   "chapters": [],
+   "group": "Egill’s Great Poems",
+   "title": "Sonatorrek",
+   "titleEn": "Sonatorrek (The Loss of His Sons)",
+   "numbering": "stanza",
+   "file": "egils-saga-058.json",
+   "establish": true,
+   "status": "todo"
+  },
+  {
+   "id": "egils-saga-059",
+   "seq": 59,
+   "pages": "309–315",
+   "cite": "pp. 309–315",
+   "words": 1067,
+   "starts": "at the start of Arinbjarnarkviða (p. 308 or 309)",
+   "ends": "at the end of the poem on p. 315",
+   "chapters": [],
+   "group": "Egill’s Great Poems",
+   "title": "Arinbjarnarkviða",
+   "titleEn": "Arinbjarnarkviða (The Lay of Arinbjǫrn)",
+   "numbering": "stanza",
+   "file": "egils-saga-059.json",
+   "establish": true,
+   "status": "todo"
+  }
+ ]
+}

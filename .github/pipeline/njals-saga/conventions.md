@@ -1,0 +1,27 @@
+# Njáls saga — conventions
+
+Read `../run3/norse-conventions.md` first; this file adds what is particular to this work.
+
+## The edition
+Finnur Jónsson, *Brennu-Njálssaga (Njála)* (Halle: Max Niemeyer, 1908), volume 13 of the Altnordische Saga-Bibliothek. Scan: `source/raw/brennunjlssaga00finnuoft.pdf`; PDF page = printed page + 52.
+Record: `../text-sources.json`.
+
+## What this edition looks like
+- Each chapter opens with a small German heading (the editor's: leave it out) and "II, 1.". Write `# n` for the chapter and leave out the numeral.
+- The editor numbers the sentences inside a chapter (**2.**, **3.** …). Leave the numbers out of the text; they are used only to say where a part begins or ends, and in the logs.
+- The margin has the running chapter number ("Nj. II.") and sometimes a date: not text.
+- Paragraphs are the print's indents. In dialogue every speech is often its own indented line: keep it as its own paragraph.
+- The Nachtrag on pp. 423–424 is the editor's supplement: read it once and apply only what it corrects in the text.
+- Law formulas and witness lists (chapters 121–123, 141–144) are part of the story: complete, never abridged.
+
+## Names and nicknames (runs add to this list)
+| Norse | English |
+|---|---|
+| Mǫrðr gígja | Mǫrðr Fiddle |
+| Hallgerðr langbrók | Hallgerðr Long-Breeches |
+| Þorgeirr Ljósvetningagoði | Þorgeirr, goði of the Ljósavatn people |
+| Víga-Hrappr | Killer-Hrappr |
+| Brennu-Flosi | Burner-Flosi |
+
+## Do not give away
+"Brennu-" in the title and the saga's name tell the reader there is a burning. Say no more about who, when or why in any `about` or early note.

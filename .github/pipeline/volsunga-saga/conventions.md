@@ -1,0 +1,19 @@
+# Völsunga saga — conventions
+
+Read `../run3/norse-conventions.md` first; this file adds what is particular to this work.
+
+## The edition
+E. Wilken, *Die prosaische Edda im Auszuge nebst Vǫlsunga-saga und Nornagests-þáttr*, vol. 1: Text, 2nd edition (Paderborn: Ferdinand Schöningh, 1912), pp. 149–234. Scan:
+`source/raw/dieprosaischeima01padeuoft.pdf`; PDF page = printed page + 20. The saga survives in one medieval manuscript (C). Record: `../text-sources.json`.
+P. 148 is the editor's piece from the Prologue to the poems, not the saga. Druckfehler (corrections): p. 264, PDF page 284.
+
+## What this edition looks like
+- A chapter opens inside the page with a roman numeral and a raised 1 ("II¹). Þat er nú at segja"): write `# 2`, leave the numeral out. The manuscript's own chapter titles are only in the notes: not text.
+- Raised note numbers stand after many words: leave them out. *Italic* words are the editor's additions: keep them (shared conventions, "Brackets").
+- The print has very few paragraphs and no quotation marks. New paragraphs are ours: at a change of scene and, in long talks, at a change of speaker. A dash the print
+  sets between speeches ("— Ǫnnur segir:") is dropped where a new paragraph now stands. Add “ ” round speech.
+- Verses quoted from the old poems are set as verse.
+
+## Names
+Sigmundr, Signý, Sinfjǫtli, Sigurðr, Reginn, Fáfnir, Brynhildr, Guðrún, Gunnarr, Hǫgni, Atli (note once: the Hun king Attila), Grani (the horse), Gramr (the sword), as in the text; never the German or
+Wagnerian forms. Where the Poetic Edda in this library has the poem behind a chapter, the note may name it ("this retells Fáfnismál").

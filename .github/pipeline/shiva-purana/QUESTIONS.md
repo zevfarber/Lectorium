@@ -189,3 +189,6 @@
   Sense uncertain, marked "[?]": v. 48 गिरिजात्मजे. Open choices, told in the notes: v. 1 प्रीत्या, v. 7 अपि, v. 8 विधिं, v. 16 प्रेमचेतसः, v. 39 अयं.
 - 2026-12-23 · shiva-purana-037 (Pārvatī 26), established text · v. 38 वृक्षानारोपत्यपुरा makes no sense as printed (probably आरोपयत्पुरा, य and त transposed) · Decided meanwhile: kept as printed; the drafter translates the likely reading and says so in the note. v. 31 प्रैरयत is read from a line squeezed in the fold (the other reading was प्रेरयत).
   The `about` of the group (part 032) agrees with chapter 26 as established: Śiva comes himself, in matted-haired form. Chapters 27 and 28 are still to be checked with parts 038 and 039.
+- 2026-12-23 · shiva-purana-037 (Pārvatī 26): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 38 आरोपत्यपुरा → आरोपयत्पुरा (probable). Spacing only: vv. 4, 26, 27, 35, colophon.
+  Irregular, told in the note: v. 27 तदसौ, v. 37 प्राप्नुम्.
+  Sense uncertain, marked "[?]": v. 34 मेनका (nominative without a verb; 'and Menakā is her mother' supplied). Open choices, told in the notes: v. 10 प्रपदैः, v. 13 विधा, v. 22 तत्प्रभावतः, v. 24 न बुद्धं, v. 28 first half.

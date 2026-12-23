@@ -636,6 +636,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 433 | P1394L04–P1396L03 | published 2026-12-23 (unattended), 38 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +49 glossary entries (→69190), 44 extended; 1 misprint corrected. Nothing skipped. ʿAlī the Egyptian, continued |
 | Night 434 | P1396L04–P1397L22 | published 2026-12-23 (unattended), 35 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +50 glossary entries (→69240), 39 extended; 1 misprint corrected. Nothing skipped. ʿAlī the Egyptian ends / The Pilgrim and the Old Woman begins |
 | Night 435 | P1398L01–P1399L07 | published 2026-12-23 (unattended), 23 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +67 glossary entries (→69307), 49 extended; 2 misprints corrected. Nothing skipped. The Pilgrim and the Old Woman, continued |
+| Night 436 | P1399L08–P1401L04 | published 2026-12-23 (unattended), 36 sense units (2 verse blocks), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +82 glossary entries (→69389), 62 extended; no misprint corrected. Nothing skipped. The Pilgrim and the Old Woman ends / Abū al-Ḥasan and the Slave-Girl Tawaddud begins |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

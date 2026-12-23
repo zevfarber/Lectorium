@@ -4031,3 +4031,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1399L05 رقى المنبر is read raqiya, 'he mounted', with ى for ي.
 - The running title of P1399 already names the next tale (the merchant of Baghdad and his son Abū al-Ḥasan). This night does not reach it, and its title stays as in Night 434.
 - Nothing waits on the owner. Night 436 is next.
+
+## Night 436 (P1399L08–P1401L04, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page. §0a was considered for the praise of the son's looks (P1400L11–L15): his face, his walk, the red of his cheek and the first down. It is conventional praise with nothing sexual in it, and it is translated.
+- P1400L21 ولا تتبع الّامن رفدك is clear on the scan, with the alif and the shadda on the لا. It is read illā man rafadaka, 'follow no one but him who has given you help'. With المن for الامن it would be lā tutbiʿ al-manna rifdaka, 'do not let reproach follow your gift' (Qurʾān 2:262). That suits a father's advice better, but it needs a change in the letters, so the note gives it and the text is as printed.
+- P1399L14 ظَالِمِ (first) has one clear kasra, where the grammar wants ẓālimun; kept as printed verse. P1400L14 لِلْحُدَقِ has a clear damma, for the usual ḥadaq; kept.
+- P1400L10 وامورا لدين is وامور الدين divided in the wrong place: word spacing, so kept and noted, not in `emend.json`.
+- P1400L07–08 بابي الحسن is read al-Ḥasan; the letters allow al-Ḥusn.
+- The tale has no heading but ومما يحكى. The Arabic title is the running title of P1399. The English title names Tawaddud, who enters in Night 437 and is first named in the running titles of the later pages (P1404 on).
+- The romanisation has li-al- throughout, as the house rule says; Nights 432, 434 and 435 have lil- in four places.
+- Nothing waits on the owner. Night 437 is next. The print numbers it 436 again.

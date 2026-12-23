@@ -34,3 +34,4 @@
 - 2026-12-10: 013 (Satī 32, Vīrabhadra's birth and Śiva's instructions) established and pinned: 59 ślokas (v. 43 a lone half-verse).
   vv. 19 (from वाक्यं) – 39a read from the Nag 1986 photo-reprint (n103–n104), the rest from n0261–n0263; the two agree.
 - 2026-12-10: 013 published (68 units). Drafter, both reviews and the establishing on the strongest model; glosser on Sonnet. Review: pass 1 14 changes, pass 2 27 (300 new forms, 10 broadenings). The source statement names the Nag reprint for vv. 19–39a (parts.json sourceNote, read by hooks.py).
+- 2026-12-23: 014 published (Satī 33, 41 units). Drafter and both reviews on the strongest model; glosser on Sonnet (200 new forms, 4 broadenings). Review: 18 changes, 3 major (v. 21 established text corrected to the print's गणसप्तमः and re-pinned; v. 19 Samada and Dundubha; v. 34 Sahasraka no longer a name). The roll-call was checked against the same list in Sṛṣṭi 20, Pārvatī 40 and Yuddha 33.

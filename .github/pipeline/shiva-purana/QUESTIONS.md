@@ -22,3 +22,13 @@
   setting (archive.org rvPj_shri-shiva-maha-puranam-…-nag-sh, leaves n103–n104, fetched to source/alt-nag/) has the page.
   The exact gap is v. 19 (from वाक्यं) to v. 39a; n0261 in fact reaches v. 19's first word. Cross-check of the overlap:
   same setting, identical line breaks. 013 unblocked and established; gapSource in parts.json records it.
+- 2026-12-23 · shiva-purana-014 (Satī 33): clear misprints (README rule 5b). The build requires `t` to equal the established
+  text, so they are published as printed, with the correction in the unit's note: v. 7 नल्वानं → नल्वानां; v. 31 काष्ठागूढश्च
+  तुष्षष्ट्या → काष्ठागूढश्चतुष्षष्ट्या (only the space); v. 35 वीरभद्र → वीरभद्रः; v. 39 अभवस्तत्र → अभवंस्तत्र;
+  v. 19 समदज्जीमान् दुद्रभो → समदश्श्रीमान् दुन्दुभो (the same line is right in Yuddha 33 v. 12); v. 21 गणसप्तमः → गणसत्तमः
+  (the established file had silently read सत्तमः; put back to the print and re-pinned). Likely but not
+  certain, kept and marked as guesses: v. 31 चतुर्वक्रो (चतुर्वक्त्रो), v. 34 चतुःषष्ट्यां (चतुःषष्ट्या), v. 37 जटाहरोमुखाः
+  (पटहा गोमुखाः), v. 38 first line (तत, वितत, घन, सुषिर, the four classes of instruments). v. 6 किलतैर् is not a misprint
+  (kila taiḥ, printed without the space), against the establish log.
+  Also likely, not certain: v. 18 सर्वाङ्कको (सर्वान्तको), v. 33 कुलीशश्च (लकुलीशः), v. 34 सहस्रकः (सहस्रशः), from the same list in
+  Sṛṣṭi 20, Pārvatī 40 and Yuddha 33. When those chapters are drafted, compare them with this one.

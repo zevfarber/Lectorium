@@ -51,3 +51,7 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-014` pinned on the first run: `PINNED shiva-purana-014 f46a6114fa67`.
 The proofreading pass against the images (n0263 ll. 1–16 and n0264 ll. 1–14, with 3–8x checks of the doubtful spots) found no changes needed.
+
+## Correction at review (2026-12-23)
+v. 21: read गणसप्तमः, not गणसत्तमः (प्त clear against त्त in vv. 23, 28). A misprint of the print, so kept in the text and noted. Re-pinned: `37b544f5be8a`.
+v. 6 किलतैर् is kila taiḥ, not a misprint for कलितैर्.

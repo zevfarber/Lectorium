@@ -4350,3 +4350,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words set without a visible gap are joined, as before (e.g. عونالك, فخرّميتا, وانالا, لاسبيل, الّانفس, ولوعلموا, ذوالقرنين, مدّيده, فقالواله, الّاوهو, مانالها, فمرّبها, معهافي, احدالشطار, ضرباموجعا, لاتدري, ياقوم, اوصدقة, وصاريحتطب, فساربها, فساروابه, ولاتصرّ, عزّالطاعة, عزّوجل, هوفي). انوشروان (P1453L06, L11) is written as one name. The night labels and the heading ومما يحكى (P1450L15, P1451L19, P1453L05, P1454L10, P1457L08) are archived spaced, as earlier ones are. P1450L19 ends with a lone و, kept there.
 - The signature mark at the foot of p. 1455 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 463 (P1449L06–P1451L07, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on p. 540, حكاية ملك الموت مع ملك من ملوك بنى اسرائيل. The `part` line names both tales.
+- No misprint corrected. Kept, with a note or in the glossary: P1449L08 مُهنّاة; P1449L17 وجردتم عليه, read ‘draw on him’ (the note names ḥaridtum, one dot fewer, as possible); P1449L18 وتصدوه with a plain object; P1450L05 علّي with the shadda over the lām; P1450L19 و alone at the line-end; P1450L22 يقرعنى (the note names yufziʿunī); words run together.
+- Our readings: yakhruj and yaʾkhudh as jussives after qūlū; jusūr as causeways or bridges, qanāṭir as arched bridges.
+- Looked up: Qurʾān 2:197, 6:44, 9:60, 41:21, 93:10, 99:1 (alquran.cloud); both tales, and the tradition on the destroyer of delights, in al-Ghazālī, Iḥyāʾ, the book on death (archive.org text). From general knowledge: Yazīd al-Raqāshī as a preacher of Basra; ṣifr, cipher and zero; ribāṭ; mublis and Iblīs.
+- Nothing waits on the owner. Night 464 (from P1451L08) is next.

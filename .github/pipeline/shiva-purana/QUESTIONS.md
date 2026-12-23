@@ -155,3 +155,7 @@
   Irregular grammar, noted: v. 12 विमुंचताम्, v. 19 अवाप्स्यथ, v. 21 शुभाम्, v. 25 विवादम् (neuter), v. 59 अंतस्तमो. Print kept and translated, the likely reading only in the note: v. 31 योहं सोहं, v. 41 यातौ (जातौ), v. 56 मनो मम (मतो मम), "[?]".
   Sense uncertain, marked "[?]": v. 38 वस्तुवत्. The printed footnote to v. 16 (सव्यसव्याभ्यां) lies in the fold and can be read only in part.
   The Liṅga Purāṇa, Pūrvabhāga 19, was read on the page images of the Calcutta print of 1885 (pp. 76–77).
+- 2026-12-23 · shiva-purana-028 (Pārvatī 17): spacing misprints only (README rule 5b), published as printed with the right division in the unit's note, because the build requires `t` to equal the established text: v. 3 महोन्नतमना स्तात → महोन्नतमनास्तात; v. 35 मित्र वर्य्याति → मित्रवर्य्याति (mitra-varya ati); v. 24 पञ्चबलोदेवा, v. 43 परमंतपः.
+  v. 27 कांतासुखावहम्: a small dot over ता is taken for a speck.
+  Print kept and translated, the likely reading only in the note: v. 24 देवा (देव or देवो), v. 38 देवाथ (देवार्थम्).
+  Sense uncertain, marked "[?]": v. 13 विनये (the translation follows a genitive, विनयस्य), v. 17 उपकृत्कृत्रिमं (taken as two neuters said of a friend, the helper and the sham). Open choices, told in the notes: v. 4 तत्त्वं (tattvam or tat tvam), v. 12 स्त्रीणां कुलस्य, v. 21 मित्र (vocative or locative).

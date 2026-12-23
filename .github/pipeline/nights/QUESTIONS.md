@@ -3932,3 +3932,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1391L12 is احد (من احد الملوك), with a clear د; the first reader had اجل. P1388L08 is بان, without hamza.
 - Specks and strokes not taken as marks: P1386L02 قال, L04 فقال, L18 له; P1388L11 over صاحب; P1391L15 over امرنا; P1391L18 over ان; P1392L07 and L09 over the ح of باحضاو and فحضر; P1392L08 over يدى; P1393L06 under the ح of الحكاية; P1393L13 under وسرور; P1393L18 over الزمان; P1393L22 over فنقلوها.
 - Nothing waits on the owner.
+
+## Night 428 (P1383L14–P1385L15, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1383L19 اكنب → اكتب. One dot above at 600 ppi; only 'write (a deed)' makes sense.
+- Kept as printed: P1384L04 وشعمدان. Elsewhere the archive has شمعدان (five times); it may be a spoken form or a slip, and the note says so.
+- Kept as printed: P1385L09 محيطة, muḥīṭa, 'set all round'. No dot at 600 ppi; مخيطة, makhīṭa, 'sewn', may be meant, and the note says so.
+- P1384L06 العِشاءُ: the last mark is thin and steep, a damma or a worn fatha. The archive's damma is kept, though the object should have a; the note says so. The audio will read the u.
+- P1384L20–21 واتيت الى هناك is kept ('come there'); هنا, 'here', would be expected. P1384L02 منطال is read minṭāl, 'bucket'; the vowels are ours and not certain.
+- Nothing waits on the owner. Night 429 is next.

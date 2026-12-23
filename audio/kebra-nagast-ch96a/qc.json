@@ -1,0 +1,169 @@
+{
+ "story": "kebra-nagast-ch96a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 17,
+ "generated": "2026-12-23T12:34:59Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1578,
+   "heard": "Tassez-a au astuce de Béantatembit, Zacchristos.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወስድስቱ ፡ በእንተ ፡ ትንቢት ፡ ዘክርስቶስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.128,
+   "heard": "Et le Cahar a fait une conversation avec le Nébé Nébé, et il a dit que si le Nébé est le seul qui s'appelle le Nébé, il ne peut pas se faire de l'esprit.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ሰበከ ፡ ሙሴ ፡ በኦሪት ፡ ወይቤ ፡ ነቢየ ፡ ያነሥእ ፡ ለክሙ ፡ ዘከማየ ፡ እምአኀዊክሙ ፡ ወስምዕዎ ፡ ለውእቱ ፡ ነቢይ ፡ ወኵሉ ፡ ነፍስ ፡ እንተ ፡ ኢትሰምዖ ፡ ለውእቱ ፡ ነቢይ ፡ ይእቲ ፡ ነፍስ ፡ ለትሠሮ ፡ እምሕዝባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1227,
+   "heard": "Parfois, Christos est venu dire à la victime d'Eivor,  et unexpectedly, il était venu de la sérénité et de l'Eivor pour rejoindre tous les focusses.  Mais je bois en tête que le Christian et les Sérénés sont venus de la sérénité.  Je m'apprécie de le dire, car il était venu de la sérénité et de ce qui a été yolu.  On a quand même vu que l'Ouest est venu de la sérénité,  on ne peut pas le dire.  On peut dire que l'Ouest est venu de la sérénité.  Aïe-Ou",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ይቤ ፡ በእንተ ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ። ወካዕበ ፡ ተነበየ ፡ በእንተ ፡ ስቅለቱ ፡ ወይቤ ፡ ሶበ ፡ አመንደብዎሙ ፡ አክይስት ፡ ለደቂቀ ፡ እስራኤል ፡ አውየዉ ፡ ኀበ ፡ ሙሴ ፡ ወሙሴሂ ፡ አውየወ ፡ ኀበ ፡ እግዚኣብሔር ፡ ከመ ፡ ያድኅኖሙ ፡ እምአርዌ ፡ ምድር ፡ ወይቤሎ ፡ ግበር ፡ ሥዕለ ፡ ከይሲ ፡ ዘብርት ፡ ወስቅሎ ፡ ኀበ ፡ ይትኤመርዎ ፡ ወኵሉ ፡ ዘነሰኮ ፡ ከይሲ ፡ ይነጽሮ ፡ ለውእቱ ፡ ሥዕለ ፡ ብርት ፡ ወይሕየው ፡ ወሶበ ፡ ተሀከዩ ፡ ነጽሮ ፡ ይመውቱ ፡ ወእለሰ ፡ ነጸርዎ ፡ ወአምኑ ፡ የሐይዉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Et comme il a Christ, le Dieu, qui est venu de la place de la Côte de Béla,  qui a été venu de la place de la Côte de Béla et qui a été venu de la place de la Côte de Béla.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወከማሁ ፡ ክርስቶስ ፡ ለእለ ፡ ተሀከዩ ፡ ወኢአምኑ ፡ ቦቱ ፡ የኀልቁ ፡ በሲኦል ፡ ወእለሰ ፡ አምኑ ፡ ወሰምዑ ፡ ይወርሱ ፡ ምድረ ፡ ሕይወት ፡ ዘለዓለም ፡ ኀበ ፡ አልቦ ፡ ደዌ ፡ ወሕማም ፡ ዘለዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዘከመሂ ፡ ተሀየይዎ ፡ ለክርስቶስ ፡ ቃለ ፡ እግዚኣብሔር ፡ ንሕነ ፡ ናየድዐክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1259,
+   "heard": "S'il vous plaît, vous avez pu s'auenici à l'étranger,  avec cela aussi l'obus des ragas.  Il s'agit, comme depuis 13 ans,  de sa faute d'Erythme.  C'est pour cela que vous êtes venu  d'être en place d'un premier défilé  pour tirer un petit petit morceau.  Il ne serait pas possible de les avancer.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ሶበ ፡ ሐመይዎ ፡ ለሙሴ ፡ ደቂቀ ፡ እስራኤል ፡ እንዘ ፡ ይብሉ ፡ ለባሕቲቱኑ ፡ ለሙሴ ፡ ዘተናገሮ ፡ እግዚኣብሔር ፡ ወንሕነሰ ፡ እፎ ፡ ዘኢንሰምዕ ፡ ቃለ ፡ እግዚኣብሔር ፡ ከመ ፡ ንእመን ፡ ቦቱ ፡ ወሰምዐ ፡ እግዚኣብሔር ፡ ማእመሬ ፡ አልባብ ፡ ሐሜቶሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወይቤሎ ፡ ለሙሴ ፡ ወአንተሰ ፡ በዝየ ፡ ትስእል ፡ ስርየተ ፡ ለሕዝብከ ፡ ወእሙንቱሰ ፡ ሐመዩከ ፡ እንዘ ፡ ይብሉ ፡ ለነሰ ፡ እፎ ፡ ዘኢይትናገረነ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1297,
+   "heard": "Il est important d'avoir une nouvelle façon de l'attacher,  de l'apprécier, de la faire, de l'assurer et de l'apprécier,  de l'apprécier, de l'apprécier et de l'apprécier,  de l'apprécier, de l'apprécier et de l'apprécier.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ለእመ ፡ አምኑኒ ፡ ይምጽኡ ፡ ኀቤየ ፡ ምስሌከ ፡ ዝየ ፡ ወበሎሙ ፡ ከመ ፡ ያንጽሑ ፡ ርእሶሙ ፡ ወይኅፅቡ ፡ አልባሲሆሙ ፡ ወይዕርጉ ፡ ዐበይተ ፡ እስራኤል ፡ ከመ ፡ ይስምዑ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወይስምዑ ፡ ቃልየ ፡ ወይግበሩ ፡ ትእዛዝየ ፡ ዘአነ ፡ አዘዝኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1226,
+   "heard": "Ce que je veux dire, c'est que si on ne peut pas le dire, c'est que les erreurs de l'Israël ne peuvent pas le dire et que les erreurs ne peuvent pas les dire.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወተአዚዞ ፡ ሙሴ ፡ ነገሮሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወሰገዱ ፡ ሕዝብ ፡ ለእግዚኣብሔር ፡ ወአንጽሑ ፡ ርእሶሙ ፡ በሣልስት ፡ ዕለት ፡ ወዐርጉ ፡ ውስተ ፡ ደብረ ፡ ሲና ፡ ሰብዓ ፡ አእሩገ ፡ እስራኤል ፡ ወወፅኡ ፡ እምትዕይንት ፡ ወዐርጉ ፡ ውስተ ፡ ደብረ ፡ ሲና ፡ እንዘ ፡ ይትራሐቁ ፡ መጠነ ፡ ምንዳፈ ፡ ሐጽ ፡ ቆሙ ፡ በበአሐዱ ፡ በአንጻረ ፡ ቢጹ ፡ ወእሙንቱሰ ፡ መጠነ ፡ ቦሙ ፡ ፈተኑ ፡ ምግባሮሙ ፡ ወኢክህሉ ፡ ዐሪገ ፡ ውስተ ፡ ቆባር ፡ ምስለ ፡ ሙሴ ፡ ወአኀዞሙ ፡ ረዓድ ፡ ወድንጋፄ ፡ ወደፈኖሙ ፡ ጽላሎተ ፡ ሞት ፡ ወሰምዑ ፡ ቃለ ፡ ቀርን ፡ ወዕንዚራ ፡ ወጽልመት ፡ ወነፋስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1276,
+   "heard": "Le fait d'enlever ce corps est un peu présent, et de l'absence de l'Eccériaire.  La France de l'Israël aussi est comme l'Eccériaire,  qu'un grand frère est en train de faire une église de l'Eccériaire,  et d'enlever ce corps aussi.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወቦአ ፡ ሙሴ ፡ ውስተ ፡ ቆባር ፡ ወተናገረ ፡ ምስለ ፡ እግዚኣብሔር ፡ ወሰምዑ ፡ ኵሎሙ ፡ ዐበይተ ፡ እስራኤል ፡ ውእቱ ፡ ቃለ ፡ እግዚኣብሔር ፡ ፈርሁ ፡ ወርዕዱ ፡ ወኢክህሉ ፡ ቀዊመ ፡ እምብዝኀ ፡ ፍርሀት ፡ ዘውስተ ፡ ልቦሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1233,
+   "heard": "décentre des fonds d'exag verbally  etraphique,  fait enossen  et AF  gab ri  Ab 추  Datt  est important  et  they  Datt  Datt",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ወፅአ ፡ ሙሴ ፡ ይቤልዎ ፡ ኢንሰምዓ ፡ ለዛቲ ፡ ቃለ ፡ እግዚኣብሔር ፡ ከመ ፡ ኢንሙት ፡ በድንጋፄ ፡ ወናሁ ፡ አእመርነ ፡ ከመ ፡ ተናገረከ ፡ እግዚኣብሔር ፡ ወለእመቦ ፡ ዘይነግረነኬ ፡ አንተ ፡ ስማዕ ፡ ወንግረነ ፡ ወኩነነ ፡ አፈ ፡ በኀበ ፡ እግዚኣብሔር ፡ ወንከውኖ ፡ ሕዝበ ፡ ዚአሁ ። ትሬእዩኑ ፡ ዘከመ ፡ ክሕድዎ ፡ ለክርስቶስ ፡ ወይቤሉ ፡ ኢንሰምዖ ፡ ለውእቱ ፡ ቃል ፡ ከመ ፡ ኢንሙት ፡ በድንጋፄ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.137,
+   "heard": "et il a dit que c'est le cas de Christophe Soudetou.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወቃልሰ ፡ ዘእግዚኣብሔር ፡ ክርስቶስ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Et je suis très heureux de vous dire que je suis prudent pour Christos.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአሜሃ ፡ ዘይቤሉ ፡ ኢንስምዖ ፡ ለውእቱ ፡ ቃል ፡ ኢነአምኖ ፡ ለክርስቶስ ፡ ብሂል ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "Et je suis très heureux de voir ce que vous avez fait.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ሰአለ ፡ ሙሴ ፡ ኀበ ፡ እግዚኣብሔር ፡ ወይቤ ፡ አርእየኒ ፡ ገጽከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1312,
+   "heard": "Et il s'agit de l'exemple de l'Empire pour le Musée de l'Épée, et de l'Épée de l'Épée de l'Épée  et de l'Épée de l'Épée de l'Épée.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ እስመ ፡ አልቦ ፡ ዘይክል ፡ ርኢየ ፡ ገጽየ ፡ ወየሐዩ ፡ ወባሕቱ ፡ ከመ ፡ መጽሔት ፡ ሚጥ ፡ ገጽከ ፡ ለምዕራብ ፡ ወትሬኢ ፡ በውስተ ፡ ኰኵሕ ፡ መጽሔተ ፡ ገጽየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "Et le plus fort, il y a aussi des chansons qui sont en train de faire des chansons pour les gens.  Il y a des chansons qui sont en train de faire des chansons pour les gens.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ርእየ ፡ ሙሴ ፡ ጽላሎተ ፡ ገጹ ፡ ለእግዚኣብሔር ፡ በርሀ ፡ ገጹ ፡ ምስብዒተ ፡ እምነ ፡ ፀሐይ ፡ እስከ ፡ ኢይክሉ ፡ ደቂቀ ፡ እስራኤል ፡ ነጽሮተ ፡ ገጹ ፡ ዘእንበለ ፡ በግላ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Et il y a une manière de faire une vidéo pour vous, pour vous donner une idée de ce que vous avez fait.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወርእየ ፡ አሜሃኒ ፡ ከመ ፡ ኢፈተዉ ፡ ይርአዩ ፡ ገጸ ፡ እግዚኣብሔር ፡ አላ ፡ ይቤልዎ ፡ ግበር ፡ ለነ ፡ ግላ ፡ ከመ ፡ ኢንርአይ ፡ ገጽከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1485,
+   "heard": "Mais vous ne pouvez pas faire de la même chose que pour la chute de Christ, il s'est dit que il ne peut pas faire de la même chose.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ሶበ ፡ ይቤሉ ፡ ይትዐወቅ ፡ ከመ ፡ ጸልእዎ ፡ ለክርስቶስ ፡ ሰሚዐ ፡ ቃሉ ፡ ወርኢየ ፡ ገጹ ።"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -1,0 +1,304 @@
+{
+ "story": "kebra-nagast-ch98a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 32,
+ "generated": "2026-12-23T12:47:12Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.0,
+   "cpc": 0.1578,
+   "heard": "...",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወሰመንቱ ፡ በእንተ ፡ በትረ ፡ ሙሴ ፡ ወአሮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1436,
+   "heard": "Et le roi de la ville de la ville n'est pas un roi qui m'a sauté,  et ça n'est pas un roi qui n'a pas sauté.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወነገሮሙ ፡ ሙሴ ፡ ዘንተ ፡ ወአምጽኡ ፡ በበአብያተ ፡ አበዊሆሙ ፡ እለ ፡ ኀረዩ ፡ ለንጽሕ ፡ ወኮነ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ አብትረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "On a à faire musy abtrihu mu bas matabe hihu mu",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወጸሐፈ ፡ ሙሴ ፡ አብትሪሆሙ ፡ በአስማተ ፡ አበዊሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "Le Baitra Aron et le Baitre Carmin, le Baitre Jadon, le Baitre Aron et le Baitre Aron,  ont été réunis par les vécuels de l'Israël.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "በትረ ፡ አሮን ፡ ተጽሕፈት ፡ በሌዊ ፡ ወበትረ ፡ ከርሚን ፡ ተጽሕፈ ፡ በይሁዳ ፡ ወበትረ ፡ አዶንያስ ፡ ተጽሕፈት ፡ በሮቤል ፡ ወኵሉ ፡ ቤተ ፡ እስራኤል ፡ ከማሁ ፡ ተጽሕፉ ፡ አብትሪሆሙ ፡ በበአስማተ ፡ አበዊሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Mais bien là-bas il faut qu'il n'y a pas de pauvres malades.  Et puis qu'il met pas de pauvres malades.  Et non pas d'avis.  Et donc il faut qu'il n'y a pas de pauvres malades.  Et quand il n'y a plus d'avis et qu'il n'y a pas de pauvres malades, il y a pas d'avis.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ እግዚኣብሔር ፡ ውግር ፡ ኀበ ፡ ጽዮን ፡ ኀበ ፡ ደብተራ ፡ ዘመርጡል ፡ ወዕጸው ፡ ህየ ፡ እስከ ፡ ነግህ ፡ ወንሥኦን ፡ በቅድሜሆሙ ፡ ወሀቦሙ ፡ ለለ ፡ በትሮሙ ፡ ለለ ፡ አብያተ ፡ አበዊሆሙ ፡ ለለ ፡ አስማቲሆሙ ፡ ዘጽሑፍ ፡ ውስተ ፡ በትሩ ፡ ወዘተረክበ ፡ ትእምርት ፡ በውስተ ፡ በትሩ ፡ ውእቱ ፡ ኀረይኩ ፡ ይኩነኒ ፡ ካህነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1495,
+   "heard": "Et je vous remercie d'avoir regardé cette vidéo",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወነገሮሙ ፡ ሙሴ ፡ ዘንተ ፡ ነገረ ፡ ወገብሩ ፡ በከመ ፡ አዘዞሙ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "et les gens de l'Etat de l'Esprit-Ottawa, et tous les autres,  à l'Esprit-Ottawa, à l'Esprit-Ottawa.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ሶበ ፡ ጸብሐ ፡ ነሥአ ፡ ወመጽኡ ፡ ኵሉ ፡ አእሩገ ፡ እስራኤል ፡ ወአሮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Je veux que tu n'aies pas de choses à faire, je veux que tu puisses te lever une fois que tout le monde t'a fait du temps.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወቦአ ፡ ሙሴ ፡ በቅድሜሆሙ ፡ ወአልዐሎን ፡ ለአብትር ፡ ወአምጽኦን ፡ ቅድመ ፡ ኵሉ ፡ ሕዝብ ፡ ወተረክበት ፡ በትረ ፡ አሮን ፡ ምስለ ፡ ፍሬ ፡ ወጽጌ ፡ ከርካዕ ፡ እንተ ፡ ትምዕዝ ፡ ሠናየ ፡ መዐዛ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1457,
+   "heard": "Et bien, il n'y a pas de plus que ça, mais il y a un peu de plus que ça.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወይቤሎሙ ፡ ሙሴ ፡ ርእዩኬ ፡ ዛቲ ፡ በትር ፡ ዘኀረየ ፡ እግዚኣብሔር ፡ አምላክክሙ ፡ ኪያሁ ፡ ፍርሁ ፡ ወተቀነዩ ፡ ሎቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Et maintenant, tout le monde est en train de le faire.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሰገዱ ፡ ኵሉ ፡ ሕዝብ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Je vous en prie.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "በትርኬ ፡ ይእቲ ፡ ማርያም ፡ ወዘእንበለ ፡ ትስተይ ፡ ማየ ፡ ዘሠረጸት ፡ ጽጌ ፡ ዘእንበለ ፡ ዘርአ ፡ ብእሲ ፡ ዘተወልደ ፡ እምኔሃ ፡ ቃለ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1295,
+   "heard": "Et comme les gens ont été très heureux, je suis content de voir les enfants de l'Israël.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወዘይቤ ፡ ኀረይኩ ፡ ኣርኢ ፡ ትእምርተ ፡ ወይኩነኒ ፡ ካህነ ፡ ውእቱ ፡ እግዚኣብሔር ፡ ኀረያ ፡ ለማርያም ፡ እምኵሉ ፡ ተዓይነ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1345,
+   "heard": "Mais comme le nom de la personne ne peut pas être le plus important de la vie, il ne peut pas être le plus important de la vie.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "በከመ ፡ ተነበየ ፡ ዳዊት ፡ አቡሃ ፡ ያበድሮን ፡ እግዚኣብሔር ፡ ለአናቅጸ ፡ ጽዮን ፡ እምኵሉ ፡ ተዓይኒሁ ፡ ለያዕቆብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "et ne voulent pas se battre pour les enfants de l'État.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወመትልው ፡ ይቤ ፡ ነኪር ፡ ነገሩ ፡ በእንቲአኪ ፡ ሀገረ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1363,
+   "heard": "Le pays de l'Israël est venu au Leib.  On ne peut pas laisser la vie de l'Assemblée arrière à la Reine.  On ne peut pas laisser la vie de l'Assemblée arrière à la Reine.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "እምኵሉ ፡ ትዕይንተ ፡ እስራኤል ፡ ወአናቅጺሃ ፡ ሶበ ፡ ይብል ፡ አርምሞ ፡ አፉሃ ፡ ወንጽሐ ፡ ከናፍሪሃ ፡ ወስብሐት ፡ ዘይወፅእ ፡ እምአፉሃ ፡ ከመ ፡ ጸቃውዕ ፡ ዘይውሕዝ ፡ እምከናፍሪሃ ፡ ወንጽሐ ፡ ድንግልናሃ ፡ ዘእንበለ ፡ ጥልቀት ፡ ወዘእንበለ ፡ ሙስና ፡ ወርኵስ ፡ እምቅድመ ፡ ትለድኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1396,
+   "heard": "Et je suis le plus élevé de ma vie et de ma vie, et je suis le plus élevé de ma vie.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ወለደትኒ ፡ ንጽሕትኒ ፡ ወቅድስትኒ ፡ ወከማሁ ፡ ከመኒ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1221,
+   "heard": "Tu as mis une joie de mon oeil de çe ou l'oeil de ta joie de ta joie,  tu es une koéme ou une chegoume avec ta joie,  tu ne peux pas t'ex Hills Island dans leПрime  mais si tu es une chegoume qui est comme tu es,  tu peux te demander d'attendre ta joie de ton oeil.  Tu es une joie de mon oeil de mon oeil,  tu es une chegoume qui est comme tu es,  alors que tu sais que tu es un chèque.  Tu as une joie de mon oeil de ma joie d' mistress,",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወበሰማያትኒ ፡ ንጽሕት ፡ ምስለ ፡ መላእክት ፡ ታንሶሱ ፡ ወይእቲ ፡ በትረ ፡ አሮን ፡ ህሉት ፡ ይእቲ ፡ ውስተ ፡ ጽዮን ፡ ምስለ ፡ ጎሞር ፡ መና ፡ ምልእት ፡ ወምስለ ፡ ክልኤ ፡ ጽላት ፡ እለ ፡ ተጽሕፋ ፡ በአጽባዕተ ፡ እግዚኣብሔር ፡ ወጽዮን ፡ ሰማያዊት ፡ መንፈሳዊት ፡ መልዕልቴሆሙ ፡ ጽዮን ፡ እንተ ፡ ግብራ ፡ ወኅብራ ፡ ነኪር ፡ እንተ ፡ ለሊሁ ፡ ገባሪሃ ፡ ወኬንያሃ ፡ ለማኅደረ ፡ ስብሐቲሁ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Et il faut que la musique soit bien, mais il faut que la musique soit bien, et que tout le monde s'en va.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ለሙሴ ፡ ግበር ፡ ታቦተ ፡ እምዕፅ ፡ ዘኢይነቅዝ ፡ ወትለብጦ ፡ በወርቅ ፡ ጽሩይ ፡ እንተ ፡ ኵለንታሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1256,
+   "heard": "Le plus important est que le Mélacote soit un pays qui a le plus de temps et qui a le plus de temps.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወርቅሰ ፡ ጽርየተ ፡ መለኮት ፡ ዘወረደ ፡ እምሰማያት ፡ እስመ ፡ መለኮት ፡ ይእኅዝ ፡ ኵሎ ፡ ሰማያተ ፡ ወምድረ ፡ ወከማሁ ፡ በወርቅ ፡ ተለብጠት ፡ ታቦት ፡ ማኅደራ ፡ ለጽዮን ፡ ሰማያዊት ። ወታቦት ፡ ትተረጐም ፡ ማርያም ፡ ወዕፅ ፡ ዘኢይነቅዝ ፡ ይተረጐም ፡ ክርስቶስ ፡ መድኀኒነ ፡ ወጎሞር ፡ እንተ ፡ ይእቲ ፡ መሶበ ፡ ወርቅ ፡ እንተ ፡ ውስተ ፡ ታቦት ፡ ትተረጐም ፡ ይእቲ ፡ ማርያም ፡ ወመና ፡ ዘውስተ ፡ መሶብ ፡ ሥጋሁ ፡ ለክርስቶስ ፡ ይተረጐም ፡ ዘወረደ ፡ እምሰማያት ፡ ወቃለ ፡ እግዚኣብሔር ፡ ዘተጽሕፈ ፡ ውስተ ፡ ክልኤ ፡ ጽላት ፡ ይተረጐም ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ፡ ወጽዮን ፡ መንፈሳዊት ፡ ትተረጐም ፡ ብርሃነ ፡ መለኮት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1211,
+   "heard": "Merci d'avoir regardé cette vidéo et à bientôt !",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "መንፈሳዊት ፡ ባሕርይ ፡ እንተ ፡ ተገምረት ፡ ውስተ ፡ ታቦት ፡ በከመ ፡ ዕንቈ ፡ ባሕርይ ፡ እንተ ፡ ተኀቱ ፡ ዘብዙኅ ፡ ሤጣ ፡ ወይእኅዛ ፡ ዘአጥረያ ፡ ውስተ ፡ እዴሁ ፡ ወይፀብጣ ፡ ወያገምራ ፡ ውስተ ፡ እዴሁ ፡ ወእንዘ ፡ ሀለወት ፡ ውስተ ፡ እዴሁ ፡ ቦአ ፡ ወተገምረ ፡ ውስቴታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1245,
+   "heard": "Et dans le centre du pays, il y a des théâts de Christ,  et dans le centre du pays, il y a des théâts de Maryam,  et l'analyse du pays, et les théâts de l'État,  et les théâts de l'État.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወባሕርይ ፡ ዘአጥረያ ፡ ይተረጐም ፡ ቃለ ፡ እግዚኣብሔር ፡ ክርስቶስ ፡ ወእንተ ፡ ተእኅዘት ፡ ባሕርይ ፡ መንፈሳዊት ፡ ትተረጐም ፡ ማርያም ፡ ወላዲተ ፡ ብርሃን ፡ ዘእምኔሃ ፡ ተሠገወ ፡ አክራጦስ ፡ ዘአልቦቱ ፡ ቱስሕት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1207,
+   "heard": "J'ai bien parlé du genre de chien que je raconte.  Enever une mère de la fille, elle a dit que je lui ai fait de la chien pour lui.  On lui a dit qu'il s'est dit que le tutoriel de la fille a dit qu'il ne saura que si on la coloca.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "በውስቴታ ፡ ገብረ ፡ ማኅፈደ ፡ ለርእሱ ፡ እምሥጋሃ ፡ ንጹሕ ፡ ወተወልደ ፡ እምኔሃ ፡ ብርሃን ፡ ዘእምብርሃን ፡ አምላክ ፡ ዘእምአምላክ ፡ ዘተወልደ ፡ በፈቃዱ ፡ ወኢተገብረ ፡ በእደ ፡ ካልእ ፡ አላ ፡ ለርእሱ ፡ ገብረ ፡ ማኅፈደ ፡ በእንተ ፡ ኢትትረከብ ፡ ጥበብ ፡ እንተ ፡ ዕዱት ፡ እምኅሊና ፡ ሰብእ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1247,
+   "heard": "Et je vous donne une autre parlance pour vous de la vidéo.  Je vous remercie pour les gens du Israel,  et je vous remercie pour les enfants de la ville.  Je vous remercie.  Je vous remercie.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አመ ፡ አውፅኦሙ ፡ እግዚኣብሔር ፡ ለእስራኤል ፡ እምግብጽ ፡ ጸምኡ ፡ ማየ ፡ በቃዴስ ፡ ወአንጐርጐሩ ፡ ወበከዩ ፡ ኀበ ፡ ሙሴ ፡ ወሖረ ፡ ሙሴ ፡ ኀበ ፡ እግዚኣብሔር ፡ ወአይድዖ ፡ ዘንተ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Il s'est dit que le personnel de l'État s'est diffusé de la protection du Reveil,  il a wormer le succès de ses leursègres, layer la preuve de ses collègues et le maire,  pour les préserver, le lutt Risk, le le sécurité de leurs collègues,  et le paix du corps.  La hábrile, sa la constraints,  le renouvelement et les latitudes,  la réunition de la situation d'éduquer.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ እግዚኣብሔር ፡ ንሣእ ፡ በትረከ ፡ ወዝብጣ ፡ ለይእቲ ፡ እዝኅ ፡ ወዘበጣ ፡ ሙሴ ፡ ኑኃ ፡ ወግድማ ፡ በአርአያ ፡ ትእምርተ ፡ መስቀል ፡ ወውሕዘት ፡ ማየ ፡ ዐሠርቱ ወክልኤቱ ፡ አፍላግ ፡ ወሰትዩ ፡ እምኔሃ ፡ ወረወዩ ፡ ሰብኦሙ ፡ ወእንስሳሆሙ ፡ ወሰቲዮሙ ፡ ተለወቶሙ ፡ ይእቲ ፡ ኰኵሕ ። ወኰኵሕሰ ፡ ይተረጐም ፡ በክርስቶስ ፡ ወአፍላግ ፡ ሐዋርያት ፡ ወዘሰትዩ ፡ ትምህርተ ፡ ሐዋርያት ፡ ወበትርኒ ፡ ዕፀ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1471,
+   "heard": "Et si tu veux te faire de la même chose, tu peux te faire de la même chose.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወኰኵሕሰ ፡ በከመ ፡ ይቤ ፡ በወንጌል ፡ ዘሣረረ ፡ ዲበ ፡ ኰኵሕ ፡ ኢይትሀወክ ፡ እምአጋንንት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1575,
+   "heard": "wakaba yubei anankas",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ አነ ፡ አንቀጽ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1834,
+   "heard": "Wakaabayubi Anadidi",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ አነ ፡ ዴዴ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1444,
+   "heard": "Il faut qu'on dise que le Médicin de l'Ordre est un homme de l'Ordre, le Médicin de l'Ordre et le Médicin d'Alpée.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወርእዩሂ ፡ ዘከመ ፡ ከፈሎሙ ፡ ለአርዳኢሁ ፡ እንዘ ፡ ይብል ፡ ወለእለ ፡ እምድኅሬሆሙ ፡ ጳጳሳት ፡ ወማኅበረ ፡ ክርስቲያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1486,
+   "heard": "Anta-Cuacui-Hibélo-La Petros-Walaik-Aans-Omoulaz-Beya-Kristian.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "አንተ ፡ ኰኵሕ ፡ ይቤሎ ፡ ለጴጥሮስ ፡ ወላዕሌከ ፡ አሐንጾሙ ፡ ለሕዝበ ፡ ክርስቲያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1473,
+   "heard": "Mais je ne veux pas que tu parles pas avec moi, je ne veux pas que tu parles pas avec moi.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ይቤ ፡ አነ ፡ ኖላዌ ፡ አባግዕ ፡ ወሎቱኒ ፡ ይቤሎ ፡ ሥልሰ ፡ ረዐይኬ ፡ አባግዕየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1597,
+   "heard": "et que l'on puisse accueillir à l'économie.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ አነ ፡ ጕንደ ፡ ዐጸደ ፡ ወይን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1457,
+   "heard": "Et je ne veux pas que tu me fasses ce que tu veux.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወሎሙኒ ፡ ይቤሎሙ ፡ አንትሙ ፡ አዕጹቂሁ ፡ ወአሕሩጊሁ ።"
+  }
+ ],
+ "residuePct": 100.0
+}

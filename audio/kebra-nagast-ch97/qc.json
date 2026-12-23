@@ -1,0 +1,196 @@
+{
+ "story": "kebra-nagast-ch97",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 20,
+ "generated": "2026-12-23T12:41:01Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1478,
+   "heard": "9,7,  Bangor,  Israel",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወሰብዐቱ ፡ ኀበ ፡ አንጐርጐሩ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1253,
+   "heard": "Les chansons ont fait un bon tour des Israels.  On a apporté le tour du Grand Exéubire sur le terrain de l'Israël,  la Chambre de l'Israël, les États-Unis,  et les autres États-Unis.  Mais le tour de l'Israël est est le plus important.  Les autres États-Unis sont là pour le tour de la Chambre,  pour les autres États-Unis.  On a aimé le tour du Grand Exéubire.  On a apporté le tour du Grand Exéubire.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አንጐርጐሩ ፡ ደቂቀ ፡ እስራኤል ፡ በእንተ ፡ ተክህኖ ፡ ቅድመ ፡ እግዚኣብሔር ፡ እንዘ ፡ ይብሉ ፡ ንሕነሰ ፡ አኮኑ ፡ እስራኤል ፡ ንሕነ ፡ ዘርአ ፡ አብርሃም ፡ ወእፎ ፡ ዘኢንሠውዕ ፡ ንሕነ ፡ ከማሆሙ ፡ በውስተ ፡ ደብተራ ፡ ስምዕ ፡ በኀበ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ጽዮን ፡ ቅድስት ፡ በመዓጥንት ፡ ወበዕጣን ፡ ወበቅድሳት ፡ ዘእንበለ ፡ ሙሴ ፡ ወአሮን ፡ እኁሁ ፡ ወደቂቆሙ ፡ ወንሕነሰ ፡ አኮኑ ፡ ሕዝብ ፡ እለ ፡ ኀረየነ ፡ ከማሆሙ ፡ ወንገብር ፡ ፈቃዶ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1805,
+   "heard": "Et je ne peux pas faire de la même chose que ça.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሰሚዖ ፡ ሙሴ ፡ ይቤሎሙ ፡ ግበሩኬ ፡ ዘፈቀድክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1258,
+   "heard": "Si vous avez aimé une vidéo à la chaîne de l'Israël, vous pouvez vous apporter de l'accent.  Je vous invite à partager la vidéo avec votre aide et à vous abonner pour ne manquer aucune des vidéos de l'usage.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ወአግበሩ ፡ ሊቃናተ ፡ እስራኤል ፡ ሰብዓ ፡ ማዕጠንታተ ፡ በዘ ፡ የዐጥኑ ፡ ለጽዮን ፡ ወይሴብሑ ፡ ለእግዚኣብሔር ፡ ወነሥኡ ፡ እምአብያቲሆሙ ፡ ዕጣነ ፡ ወፍሕመ ፡ በማዕጠንት ፡ ወሖሩ ፡ ወቦኡ ፡ ውስተ ፡ ቅድስተ ፡ ቅዱሳን ፡ ከመ ፡ ይዕጠኑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Le Parc a été fermé à la Creuse des Ceres et que le parc a été fermé à la maquette de l'auteur.  Il n'a pas pu réveiller le parc lui-même, à l'époque, mais à un moment actuel de neuf.  Il n'a jamais pu  mais elle ne m'a pas donné hommu.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወሶቤሃ ፡ ወደዩ ፡ ዕጣነ ፡ በአሐቲ ፡ ውዝዋዜ ፡ ማዕጠንት ፡ ወፅአ ፡ ነበልባል ፡ እመዓጥኒሆሙ ፡ ወውዕዩ ፡ ሶቤሃ ፡ ወተመስዉ ፡ ከመ ፡ ሠምዕ ፡ በቅድመ ፡ ገጸ ፡ እሳት ፡ ከማሁ ፡ ተመስዉ ፡ ከመ ፡ ሣዕር ፡ ይቡስ ፡ ሶበ ፡ ይረክቦ ፡ ነበልባለ ፡ እሳት ፡ ከማሁ ፡ ውዕዩ ፡ ምስለ ፡ ንዋየ ፡ ቅድሳቲሆሙ ፡ ወአልቦ ፡ ዘተርፈ ፡ ዘእንበለ ፡ መዓጥኒሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.128,
+   "heard": "Il est très important de l'entendre pour que le maître de l'État soit un grand grand grand.  Le maître de l'État de la France et le maire de la France est un grand grand grand.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ እግዚኣብሔር ፡ ቀድስዎን ፡ ሊተ ፡ ለእሉ ፡ መዓጥንት ፡ ለደብተራየ ፡ ወይኩን ፡ ለመሥዋዕትየ ፡ እስመ ፡ ተቀደሰ ፡ በሞተ ፡ ዚአሆሙ ። ማዕጠንትሰ ፡ ማርያም ፡ ይእቲ ፡ ወፍሕምኒ ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ፡ መለኮት ፡ ውእቱ ፡ ወጼና ፡ ዕጣን ፡ መዐዛሁ ፡ ለክርስቶስ ፡ ዘበ ፡ መዐዛሁ ፡ ሐዋርያት ፡ ወነቢያት ፡ ወሰማዕታት ፡ ወፈላስያን ፡ መነኑ ፡ ዓለመ ፡ ወወረሱ ፡ መንግሥተ ፡ ሰማያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "Et cette fois-ci, je vous remercie et je vous remercie pour la première fois pour votre soutien et pour votre soutien.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወአሕባሊሃ ፡ ለመዓጥንት ፡ ሰዋስው ፡ ዘርእየ ፡ ያዕቆብ ፡ በዘ ፡ ቦቱ ፡ የዐርጉ ፡ ወይወርዱ ፡ ተእኂዞሙ ፡ ባቲ ፡ ወምስለ ፡ ጢሰ ፡ ዕጣን ፡ የዐርግ ፡ ዲበ ፡ መንበረ ፡ እግዚኣብሔር ፡ ጸሎቶሙ ፡ ለንጹሓን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1344,
+   "heard": "Ce jour, nous sommes en train de parler de ces questions,  de la question de l'adaptation, de la question de l'action, de l'application et d'envoie,  de la question de l'aménagement de la personne et de l'enfance et de l'enfance.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ አውዐዮሙ ፡ ነበልባል ፡ ለኃጥኣን ፡ ሐመይዎሙ ፡ ሕዝብ ፡ አዝማዲሆሙ ፡ ለእለ ፡ ኀልቁ ፡ ወይቤልዎሙ ፡ ለሙሴ ፡ ወለአሮን ፡ አኅለቅምዎሙ ፡ ለነ ፡ ለሊቃውንቲነ ፡ ወነሥኡ ፡ እብነ ፡ ከመ ፡ ይውግርዎሙ ፡ ለሙሴ ፡ ወለአሮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1461,
+   "heard": "Et pour les autres, l'Israël et l'Assemblée sont très fort pour les autres.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወተምዕዐ ፡ እግዚኣብሔር ፡ መዓተ ፡ ላዕለ ፡ እስራኤል ፡ ወአስቆረራ ፡ ከመ ፡ ፀርቀ ፡ ትክቶ ፡ ለምክረ ፡ ዳታን ፡ ወአቤሮን ፡ ደቂቀ ፡ ቆሬ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "Et le plus important c'est que tout le monde se met en place,  et que tout le monde se met en place, et que tout le monde se met en place.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወቀጸባ ፡ ቃለ ፡ እግዚኣብሔር ፡ ለምድር ፡ ወፈትሐት ፡ ምድር ፡ አፉሃ ፡ ወውኅጠቶሙ ፡ ምስለ ፡ ኵሉ ፡ ዘዚአሆሙ ፡ ወአንስቲያሆሙ ፡ ወደቂቆሙ ፡ ወእንስሳሆሙ ፤"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1458,
+   "heard": "وَالَّرَدُوْسْ تَسِيُ الْحَيَوْانِهُمْ وَتَهْتْمَتْ مِضْرْ بَمَلِ الْتِهُمْوُ",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወረዱ ፡ ውስተ ፡ ሲኦል ፡ ሕያዋኒሆሙ ፡ ወተኀትመት ፡ ምድር ፡ በመልዕልቴሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1498,
+   "heard": "Mais si cela se trouve, nous avons les marques du monde,  et nous avons le droit d'avoir des marques de la maison.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወለሕዝብሰ ፡ እለ ፡ ኀብሩ ፡ ምስሌሆሙ ፡ ሰሚዖሙ ፡ ሐሜተ ፡ ዚአሆሙ ፡ ፈነወ ፡ ሎሙ ፡ እግዚኣብሔር ፡ ብድብደ ፡ ወሞቱ ፡ በአሐቲ ፡ ጊዜ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Nousよしons, et nous devons nousacher de sa saison !  Nous voulons notre germen à s'adresser aux enfants,  de ne plus en scarede et à nous assurer notre bien- Geneviève !  Nous voulons nous assigne pour nous,  de ne plus en peur, de ne plus en souffrir,  de s'en propriovoir et nous allons nous appeler,  de ne plus en appeler !",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወቦኡ ፡ ሙሴ ፡ ወአሮን ፡ በዕጣን ፡ ወበማዕጠንት ፡ ወበከዩ ፡ በኀበ ፡ እግዚኣብሔር ፡ ወአስተስረዩ ፡ ለሕዝብ ፡ እንዘ ፡ ይብሉ ፡ ተዘከር ፡ እግዚኦ ፡ አብርሃምሃ ፡ ፍቁርከ ፡ ወይስሐቅ ፡ ቍልዔከ ፡ ወእስራኤል ፡ ቅዱስከ ፡ እስመ ፡ ዘርኦሙ ፡ ንሕነ ፡ ውሉደ ፡ ሕዝብከ ፡ አቍርር ፡ መዐተከ ፡ እምኔነ ፡ ወፍጡነ ፡ ስምዐነ ፡ ወኢታማስነነ ፡ ወአእትት ፡ መቅሠፍተ ፡ እምላዕለ ፡ ሕዝብከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1515,
+   "heard": "et le plus grand et le plus grand,  il est venu de lui et de lui.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወእግዚኣብሔር ፡ መሓሪ ፡ ርእየ ፡ የውሃቶ ፡ ለሙሴ ፡ ወመሐሮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et le Nouveau a dit à l'Etat que le nom du nom de la chambre est le nom de la Chambre, mais il a dit qu'il était le nom de la chambre.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወነበቦ ፡ እግዚኣብሔር ፡ ለሙሴ ፡ ወይቤሎ ፡ ንግሮሙ ፡ ለዝንቱ ፡ ሕዝብ ፡ ወበሎሙ ፡ ቀድሱ ፡ ርእሰክሙ ፡ ወአምጽኡ ፡ በበአብያተ ፡ አበዊክሙ ፡ በትረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "et les écrans de l'Etat.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወጸሐፉ ፡ ከመ ፡ ታእምሩ ፡ በትሮሙ ፡ አንተ ፡ ወአሮን ፡ እኁከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1538,
+   "heard": "et on va aller voir ce qu'il y a à faire en Batraux.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወእምቤትክሙሂ ፡ ይጽሐፍ ፡ አሮን ፡ በትሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.133,
+   "heard": "et de l'autre, le feu de la saison s'est détaillé par le feu,  et le feu de la saison s'est détaillé par le feu.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወበትርከሰ ፡ ኢትጽሐፍ ፡ እስመ ፡ ፍጽምት ፡ ትእምርት ፡ ለደቂቀ ፡ ሕዝብከ ፡ ቅስት ፡ ለዐላውያን ፡ ወለኵሎሙ ፡ እለ ፡ አምኑሰ ፡ ትእምርተ ፡ ሕይወት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.134,
+   "heard": "Vos zobac à avkz,  M'sleho m'ouibouk,  Zathis m'ttqat gabbari t'mn krebeqale,  Gzebierim,  Mebelu,  Soba Raikutam,  R'bausteta.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ጸሐፍከ ፡ ይእዜ ፡ ምስሌሆሙ ፡ ይብሉከ ፡ ዛቲሰ ፡ እምትካት ፡ ገባሪተ ፡ መንክር ፡ በቃለ ፡ እግዚኣብሔር ፡ እምይቤሉ ፡ ሶበ ፡ አርአይኩ ፡ ተኣምረ ፡ በውስቴታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1586,
+   "heard": "A l'alibi tabouk, saaf, Batra'arul.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "አላ ፡ ለቤተ ፡ አቡከ ፡ ጸሐፍ ፡ በትረ ፡ አሮን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

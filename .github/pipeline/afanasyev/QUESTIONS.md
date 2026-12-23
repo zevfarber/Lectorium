@@ -102,3 +102,8 @@
 - Doubtful, decided: p. 111 «перегребаетъ,» — a speck stands over the comma; at 1200 dpi it lies about a third lower than the dot of the semicolons on the page, so it is read as dirt. p. 112 «косой воротокъ» — the second о is clogged and looks like е; «дорогой» (p. 108) and «Корнило» (p. 113) show the same clogging. p. 112 «божатка» — the tick over it stands too high for an accent.
 - No emends. Afanasyev's note on «вереснякъ» prints «сло-аря» for «словаря» (the в fell out at the line end); it is in a footnote, so only the note's wording is concerned.
 - For the draft: the print's Latin letters (a., b., c. …) stay at the head of each jingle in the text. mt-overrides.json has forms for "a" and "b" only; the others need one for the voice, or `say` will carry Latin letters.
+
+## 2026-12-23 · pribautki-a published
+- The print's Latin labels c–g are voiced ц, д, е, ф, г (mt-overrides.json), as a, b already are а, б: Latin c, d, f, g are named цэ, дэ, эф, гэ (or жэ) in Russian, so the voice says nearly the Latin letter's name, and the romanised line shows c, d, e, f, g. Part b (h–o) needs the same: suggested h→х, k→к, l→л, m→м, n→н, o→о. A Latin x or z in part c has no single obvious letter; decide there.
+- Decided meanwhile, marked in the notes: «дѣдину полянку» as ‘grandad's glade’ (possessive adjective); «здышутъ» as ‘sigh’, following Afanasyev's own query; «ножку подломила» as the flea's own leg, most naturally; whose the sledges are is left open; «въ три ноги бьетъ» (variant footnote) as ‘beating away with three feet’, uncertain; the Perm line taken to cover d–g, the Novgorod line c only, so the origin of a and b is not stated.
+- «залетили» (и in italics, no bracket) is voiced as printed, beside летели and доспели, where Afanasyev adds the ѣ.

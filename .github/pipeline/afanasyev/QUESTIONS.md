@@ -444,3 +444,10 @@
 - Stresses found in no source consulted, given from knowledge: загля́нь, веси́льный (in Russian spelling), сорто́в, сообщена́. Worth a listen.
 - The notes on the two tubs (12), Sunday weddings (32), Cossack forelocks (65), wedding crowns (72) and Maksimovich’s dates (73) rest on general knowledge.
 - ivan-suchenko-2 went live a few minutes before its status in parts.json was set to published and its claim released; both were put right in the commit of part 3.
+
+## 2026-12-23 · beznogoy-i-slepoy-bogatyri-1 (no. 35, part 1) published
+- The title has “Hero” (provisional, from parts.json), the text “bogatyr”.
+- «балх(к)онѣ» → балконе (the print’s own bracket), «вкопаной» → вкопанной, «нарѣченной» → наречённой. «ожениться», «нѐшто», «стремено», «накладена», «промежду̀» keep their form in the modern line and the voice; «по твоему» stays two words.
+- The riddle is not explained in the tale; the note to unit 23 gives our reading and says so.
+- Stresses found in no source consulted, given from knowledge: Като́ма, раскручи́ниться, накла́дена, по́ру-вре́мячко. Worth a listen.
+- The notes on wedding crowns (42), the boyars’ council (29) and breaking in a horse (43) rest on general knowledge.

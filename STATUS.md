@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 19:46 UTC_
+_Last changed: 2026-12-23 19:57 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -27,7 +27,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Adapa and the South Wind** (`adapa`) — FINISHED: 2 of 2 parts published
 - **The Tale of the Two Brothers** (`two-brothers`) — FINISHED: 9 of 9 parts published
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — FINISHED: 406 of 406 parts published
-- **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — WORKING NOW: 13 of 14 parts published
+- **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — WORKING NOW: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — waiting in line: 0 of 5 parts published
 - **Kalīla and Dimna** (`kalila`) — waiting in line: 0 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 0 of 69 parts published
@@ -50,7 +50,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 97 of 134 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 98 of 134 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 98 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 468 nights published. Last log line: 2026-12-23T19:44Z (unattended, extra run) · Night 469 (P1463L03–P1465L05, 47 lines) · 28 units, 3 of verse · nothing skipped · 495 tokens · 1 slice, check_slice
+- **The Thousand and One Nights** — in progress: 468 nights published. Last log line: 2026-12-23T19:54Z (unattended, extra transcribing run) · PDF 1488–1495 (pp. 1466–1473) · 172 lines, 22 of verse · 18 lines differed (about 2 a page; 8 only spac
 
 ## Not on any queue, not finished
 

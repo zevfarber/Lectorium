@@ -23,6 +23,7 @@ NFC; the reader treats every one as part of the word.
 - plain letters a e h i k n o r s t w y, and the digraphs dj (as in judge), tc (as ch in church), hw (as wh in what);
 - vowels and consonants with marks exactly as Hewitt prints them (ĕ, ĭ, ŭ, ä, â, ī, ñ = ng, ç = th in health …;
   his key gives each sound); combining marks only where no precomposed letter exists;
+  Ā (capital, 291.9) and á (293.9) are printed too, once each in part 07 (added to the check 2026-12-23);
 - **ⁿ** (U+207F, superscript n) after a vowel: the vowel is nasal (eⁿ, oⁿ). Hewitt prints it as a small raised n;
 - **ʻ** (U+02BB) for Hewitt's breath mark (a raised turned comma; "an aspiration or soft emission of breath");
 - **ʼ** (U+02BC) for his glottal stop ("a sudden closure of the glottis"; a raised comma-like mark);

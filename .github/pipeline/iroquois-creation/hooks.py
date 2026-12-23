@@ -20,7 +20,7 @@ GLOSS = os.path.join(R.ROOT, 'iroquois-creation-glossary.json')
 TITLE = 'The Iroquois Creation Story'
 
 # Letters Hewitt's Mohawk may contain (conventions.md, "The letters"). Anything else in an established text is an error.
-ALLOWED = set("abcdefghijklmnopqrstuvwxyzâäăçĕéíĭīñŏŭūāēōêôöüûAÄĂÂÇĔÉÍĬĪÑŎŬŪBCDEFGHIJKLMNOPQRSTUVWXYZ"
+ALLOWED = set("abcdefghijklmnopqrstuvwxyzâäăáçĕéíĭīñŏŭūāēōêôöüûAĀÄĂÂÇĔÉÍĬĪÑŎŬŪBCDEFGHIJKLMNOPQRSTUVWXYZ"
               "ⁿʻʼˊ"                     # nasal, breath, glottal stop, stress (conventions.md)
               " .,;:?!—–-“”‘’()[]\n")
 

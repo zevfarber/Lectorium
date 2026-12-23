@@ -25,3 +25,8 @@
 - 2026-12-23, part 06, 287.9 (unit 31): Muskrat's ĕⁿwakăʻtaˊkōʼ is built like part 05's "they failed at it"; Hewitt glosses it as attempting the hopeless. We have "I too will try it, though
   it may be in vain"; the note says the sense is uncertain and gives "I too shall fail at it". Nothing needed from you.
 - 2026-12-23, part 06, p. 290 (unit 62): "she got a child, a woman the child" can also be read "the woman got the child". We follow Hewitt and part 01 ("a girl"); the note gives both. Nothing needed from you.
+- 2026-12-23, part 07, the letter check: two letters were added to the list the established-text check accepts (ALLOWED in hooks.py, and conventions.md, "The letters"): capital Ā
+  (291.9 Āioñkeniˊniăkeʼ) and á (293.9 iaʻhakoñtátieʻˊteʼ). Both readers found them in the print, and they were looked at again on the page image before the change. The decision was
+  taken by the project's coordinator during your extra runs, not by you. Nothing else in the check changed; other foreign letters are still refused, and parts 01–06 pass as before with the
+  same sha256. To reverse it: take the two letters out of ALLOWED and the line out of conventions.md, print A and a in those two words (text, units 5 and 30, glossary) with a note, and
+  pin part 07 again. Nothing needed from you unless you disagree.

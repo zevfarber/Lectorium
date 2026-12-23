@@ -4,3 +4,6 @@
   the mark (7.12), an exclamation mark after a question (6.16), `sakir: — “at` (9.3).
 - 2026-12-23 · njals-saga-002 · 9.3–9.7 stands in one pair of quotation marks, but the editor's note gives the words up to `hirðvistar` to Gunnhildr and those from `Hér eru` to Ǫgmundr.
   Decided: marks as printed; the drafter's note says who speaks.
+- 2026-12-23 · njals-saga-003, 004 · clear misprints corrected in the established text (README rule 5b); the unit's note opens with the print's reading:
+  13.15 `að segja` → `at segja`; 13.25 `at þá høggr stórt` → `at þú høggr stórt` (part 003); 15.8 `“Þat, vil ek,”` → `“Þat vil ek,”` (part 004).
+- 2026-12-23 · njals-saga-005 · 20.22 `eigi` is supplied by editors against the manuscripts and stands in the print without a bracket. Decided: kept; the drafter's note says so.

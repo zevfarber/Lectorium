@@ -6,9 +6,9 @@
 |---|---|---|---|
 | njals-saga-001 | Hrútr looks for a wife | chapters 1–2, pp. 1–7 | established |
 | njals-saga-002 | The queen’s invitation | chapter 3, pp. 7–11 | established |
-| njals-saga-003 |  | chapters 4–5, pp. 11–15 | todo |
-| njals-saga-004 |  | chapter 6, pp. 15–18 | todo |
-| njals-saga-005 |  | chapter 7, pp. 18–21 | todo |
+| njals-saga-003 | After the inheritance | chapters 4–5, pp. 11–14 | established |
+| njals-saga-004 | The queen’s ring | chapter 6, pp. 15–18 | established |
+| njals-saga-005 | Unnr speaks to her father | chapter 7, pp. 18–21 | established |
 | njals-saga-006 |  | chapters 8–9, pp. 21–25 | todo |
 | njals-saga-007 |  | chapters 10–11, pp. 25–29 | todo |
 | njals-saga-008 |  | chapter 12, pp. 29–34 | todo |

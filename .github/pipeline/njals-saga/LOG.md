@@ -2,3 +2,4 @@
 
 - 2026-12-23 · set up · 104 parts, about 107,664 words; edition and scan in ../text-sources.json
 - 2026-12-23 · njals-saga-001, 002 · established · chapters 1–3, pp. 1–11 · two independent readings from the page images: no difference in letter, accent, mark or paragraph; six and five doubtful places settled on fresh crops at zoom 8 (chiefly worn ø in tøgu 5.11) · no brackets, numerals or supplements; nothing UNSURE · pinned
+- 2026-12-23 · njals-saga-003, 004, 005 · established · chapters 4–7, pp. 11–21 · two independent readings from the page images: no difference in letter, accent, mark or paragraph; doubtful places settled on fresh crops at zoom 8 · three misprints corrected (13.15, 13.25, 15.8: QUESTIONS.md) · one editor’s supplement, unbracketed (20.22 eigi) · nothing UNSURE · pinned

@@ -299,3 +299,9 @@
 - «Мальчикъ съ-пальчикъ» (p. 89) is left without its first hyphen; the note says so.
 - «сердешной», «отсюдова», «въ четверомъ» keep their form in the modern line.
 - «рублевъ» is now рублёв in the modern line and the voice. emelya-durak-1, published earlier, still has «рублев» in both and was not rebuilt here: a rebuild would put it right, and its audio would be made again.
+
+## 2026-12-23 · khitraya-nauka-1 published
+- «покажъ» is покажь in the modern line (like рожъ → рожь), «отцемъ» is отцом.
+- «во̀ время» stays two words in the modern line; the voice gets no stress marks and may say во вре́мя (‘during’) instead of во́время (‘in time’). Worth a listen (unit 11).
+- «нѣтути», «встрѣчной-та», «одёжей», «сровняется», «на встрѣчу», «опять таки» keep their form.
+- «ударилаль» in footnote 3 is quoted in the note of unit 16 as a misprint for «ударилась».

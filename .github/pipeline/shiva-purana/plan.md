@@ -39,7 +39,7 @@
 | shiva-purana-033 |  |  | blocked |
 | shiva-purana-034 |  |  | published |
 | shiva-purana-035 |  |  | published |
-| shiva-purana-036 |  |  | todo |
+| shiva-purana-036 |  |  | established |
 | shiva-purana-037 |  |  | todo |
 | shiva-purana-038 |  |  | todo |
 | shiva-purana-039 |  |  | todo |

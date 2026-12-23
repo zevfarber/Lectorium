@@ -4102,3 +4102,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked up on review, only to confirm the citations: Qurʾān 5:6; al-Bukhārī 1454 (Abū Bakr's letter: camels and sheep) and 1459 (wariq); al-Bukhārī 1045 for the call to the eclipse prayer (seen only in an English version). That the feasts should have that call as al-Shāfiʿī's view, and that others reject it, rests on a modern fatwa page citing Ibn Qudāma, not on Ibn Qudāma himself.
 - Not looked up: the notes' general statements on the schools (the basmala as a verse, cupping, the Ḥanafī count of takbīrs). An attempt to compare her lists with Abū Shujāʿ's handbook, as in Night 440, found no usable text, so the notes claim nothing about it.
 - Nothing waits on the owner. Night 442 is next, and is complete in the archive.
+
+## Night 442 (P1410L06–P1411L23, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1410L18 قالت → قال, clear on the scan: the examiner is speaking. P1410L22 قما → فما: the mark over the first letter is as wide as the two dots of a ق, but the ink is heavy, and P1411L23 فسكتت, which the archive reads with ف, has a mark almost as wide. The word is certain either way.
+- P1411L12–L14, 'a sound Tradition from Nāfiʿ, from the Messenger of God': Ibn ʿUmar's name is missing, kept and noted. Searched on review in online Arabic texts of al-Bukhārī, Muslim, Abū Dāwūd, al-Tirmidhī, al-Nasāʾī, Ibn Mājah and the Muwaṭṭaʾ, only to confirm citations: no version from Nāfiʿ with fresh dates (ruṭab), figs or dried meat was found. His is the ban on muzābana (al-Bukhārī 2171, 2185; Muslim 1542). The ban on dried dates for fresh is Saʿd ibn Abī Waqqāṣ's (Abū Dāwūd 3359). The draft's note gave the reason without its source; corrected.
+- Also looked up: Qurʾān 2:187, 3:97, 8:65; 'the two dealers' (al-Bukhārī 2079, Muslim 1532, in the words printed here).
+- Not looked up: the notes' general statements of law (fasting in iʿtikāf recommended, not required, in al-Shāfiʿī's school; food of one kind exchanged if equal and handed over at once) and that the dictionaries give 'exerting oneself' for jihād.
+- P1411L04–L05 و / وجود: the و at the line end is 'and'; وجود has its own. Not a repeat.
+- P1411L09 التفريق, where the lawyers say التفرّق: kept as printed.
+- P1411L19 the first معنى may also have dotted ي (one blot under the letter); read ى, as in the archive.
+- The reviewer had seen the English of the first 11 units before translating them; the rest was translated from the Arabic first.
+- Nothing waits on the owner. Night 443 is next, and is complete in the archive.

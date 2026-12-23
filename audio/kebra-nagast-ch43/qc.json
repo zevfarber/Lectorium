@@ -1,0 +1,412 @@
+{
+ "story": "kebra-nagast-ch43",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 44,
+ "generated": "2026-12-23T06:54:56Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1492,
+   "heard": "4,3,000,000 d'euros de l'Israël",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወሠለስቱ ፡ ኀበ ፡ ተአዘዙ ፡ ደቂቀ ፡ ኀይለ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1495,
+   "heard": "Je vous souviens d'avoir regardé cette vidéo.  On se retrouve à la prochaine vidéo.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ሀገርሰ ፡ ተፈሥሐት ፡ በእንተ ፡ ዘአንገሠ ፡ ወልዶ ፡ ንጉሥ ፡ ወረሰዮ ፡ ንጉሠ ፡ እምደወሉ ፡ እስከ ፡ ደወለ ፡ ባዕድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1553,
+   "heard": "Et si on ne peut pas faire de l'argent, on peut aussi faire de l'argent.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ሐዘነት ፡ ሀገር ፡ እስመ ፡ አዘዘ ፡ ንጉሥ ፡ ከመ ፡ የሀቡ ፡ ደቂቆሙ ፡ እለ ፡ ተሰምዩ ፡ በኵረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "Wala ni Ami-Yuman kama hu'imbaru bak kama abeihomuyin navru m'sla nguus salomun.  Kama hu'imbaru bayyaman a wal dodawit nguus aitopya.  Wala ni Ami-Sagam kama hu'imbaru bak kama abeihomuyin navru m'sla nguus salomun.  Kama hu'imbaru basagam u la wal dodawit nguus aitopya.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወእለኒ ፡ እምየማን ፡ ከማሁ ፡ ይንበሩ ፡ በከመ ፡ አበዊሆሙ ፡ ይነብሩ ፡ ምስለ ፡ ንጉሥ ፡ ሰሎሞን ፡ ከማሁ ፡ ይንበሩ ፡ በየማነ ፡ ወልዱ ፡ ዳዊት ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ወእለኒ ፡ እምፀጋም ፡ ከማሁ ፡ ይንበሩ ፡ በከመ ፡ አበዊሆሙ ፡ ይነብሩ ፡ ምስለ ፡ ንጉሥ ፡ ሰሎሞን ፡ ከማሁ ፡ ይንበሩ ፡ በፀጋሙ ፡ ለወልዱ ፡ ዳዊት ፡ ንጉሠ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.16,
+   "heard": "Waseematumunibakama beihumu wa Asmatumunibakama beihumu",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወሢመቶሙኒ ፡ በከመ ፡ አበዊሆሙ ፡ ወአስማቲሆሙኒ ፡ በከመ ፡ አበዊሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1623,
+   "heard": "vakalu bakka ma baba sarato discute  wababa baka ma baba abayu wababa baka na milkinna  wababa bakka ma marqabu wababa baka na mukou",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወኵሉ ፡ በከመ ፡ በበሥርዐቱ ፡ ወበበ ፡ በከመ ፡ ዕበዩ ፡ ወበበ ፡ በከመ ፡ ምልክናሁ ፡ ወበበ ፡ በከመ ፡ ምርካቡ ፡ ወበበ ፡ በከመ ፡ ምኵናኑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "La reine de l'Etat a été sa saison pour l'éloignage,  pour l'éloignage de la reine de la reine de l'Etat,  pour l'éloignage de la reine de l'Etat.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ከማሁ ፡ ይኩኑ ፡ በከመ ፡ ገብረ ፡ ሰሎሞን ፡ ለመኳንንቲሁ ፡ ከማሁ ፡ ይግበር ፡ ሎሙ ፡ ዳዊትሂ ፡ ለመኳንንቲሁ ፡ ወበከመ ፡ ሠርዖሙ ፡ ሰሎሞን ፡ ለመገብቱ ፡ ወከማሁ ፡ ዳዊትሂ ፡ ይሥራዕ ፡ ሥርዐተ ፡ ቤቱ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1564,
+   "heard": "Et comme les asmades et les moules ne sont pas en train de faire le travail.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወከመዝ ፡ አስማቲሆሙ ፡ ለእለ ፡ ተሠይሙ ፡ ይትፈነዉ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "A la fin de cette vidéo, je vous remercie de vous dire que vous avez apprécié le",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "አዛርያስ ፡ ወልደ ፡ ሳዶቅ ፡ ካህን ፡ ዝውእቱ ፡ ሊቀ ፡ ካህናት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Et les as-soules, les lecs de l'Ica de l'Iacopée, les les les Messieurs de l'Ica de l'Ica de l'Ica de l'Iacopée.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወኤልያስ ፡ ወልደ ፡ አርኒ ፡ ሊቀ ፡ ዲያቆናት ፡ ወአቡሁሰ ፡ ለአርኒ ፡ ሊቀ ፡ ዲያቆናት ፡ ናታን ፡ ነቢይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et les enfants ont appris le nom de la chérie.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወአድራም ፡ ወልደ ፡ አርድሮንስ ፡ መልአከ ፡ አሕዛብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1783,
+   "heard": "Wafan kira wal dasobat sahafi'ilahim.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወፈንቄራ ፡ ወልደ ፡ ሶባ ፡ ጸሓፌ ፡ ላህም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1607,
+   "heard": "Et elle était la fille de l'enfant de Zahisang.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወአኮንሔል ፡ ወልደ ፡ ጦፌል ፡ እንዘ ፡ ሕፃን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et je vous remercie de vous remercier.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሳምንያስ ፡ ወልደ ፡ አኪታለም ፡ መዘክር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "et le roi de l'homme de la Mélanie, le roi de l'Etat, a été réveillé.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወፈቃሮስ ፡ ወልደ ፡ ንያ ፡ መልአከ ፡ ሰርዌ ፡ ዝውእቱ ፡ ሊቀ ፡ ሐራ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1449,
+   "heard": "Wali Wandous, Waldakir e Malakah an Gabud",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወሌዋንዶስ ፡ ወልደ ፡ አኪሬ ፡ መልአከ ፡ አንገቦት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1532,
+   "heard": "Vafakutin Wada Adray Malakawi, la Bahre.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወፋቁጤን ፡ ወልደ ፡ አድራይ ፡ መልአካዊ ፡ ለባሕር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "et avec le petit grand-mère de la province de Maliq Abid.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወማታን ፡ ወልደ ፡ ብንያስ ፡ መልህቀ ፡ ቤት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "Wada araz wal da krim daka sargu",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወአድዐረዝ ፡ ወልደ ፡ ኪሬም ፡ ደቀ ፡ ሰርጕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1662,
+   "heard": "Wadah lakum wal damaatrim lik ahara la afras",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወደለክም ፡ ወልደ ፡ ማትሬም ፡ ሊቀ ፡ ሐራ ፡ ለአፍራስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "et à la fin de l'économie.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወአደርዮስ ፡ ወልደ ፡ ኔድሮስ ፡ ሊቀ ፡ ሐራ ፡ ለአጋር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.16,
+   "heard": "Et l'austraie de la mère de son grand-père.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአውስጥራን ፡ ወልደ ፡ ዮዳድ ፡ ጸዋሬ ፡ ክብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1513,
+   "heard": "Où est-ce que tu es?",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወአስተርአዮን ፡ ወልደ ፡ አሳ ፡ ቃለ ፡ ታዕካ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1555,
+   "heard": "Où est-ce que tu es comme ça ?",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወኢሚ ፡ ወልደ ፡ መታትያስ ፡ ሊቀ ፡ መጽብእት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1726,
+   "heard": "Vamakri, Walde Abisafat, Tahitaka.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወማክሪ ፡ ወልደ ፡ አቢሳ ፡ ፈታሔ ፡ ታዕካ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1528,
+   "heard": "Wabi Svalda Karius Maasvi",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወአቢስ ፡ ወልደ ፡ ካርዮስ ፡ መአስሪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Leic, undius, wilden, elntius, masphinaud.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ሊቀ ፡ ውንድዮስ ፡ ወልደ ፡ ኔልንትዮስ ፡ መስፍነ ፡ ዐውድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "Et le mariage de son mari, le mariage de son mari,",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወካርሚ ፡ ወልደ ፡ ሐፃንያስ ፡ ሊቀ ፡ ገባር ፡ ዘቤተ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1622,
+   "heard": "Et le plus fort de la ville de Maghabi, Zabeta Nuguz.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወስራንያስ ፡ ወልደ ፡ አካዝኤል ፡ መጋቢ ፡ ዘቤተ ፡ ንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "L'Eau-Coulombe et la Tauhebu, la D'Avit Nougoussa et l'Opéa,  et la Salomoune Nougoussa, l'Israël.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "እሉ ፡ ኵሎሙ ፡ እለ ፡ ተውህቡ ፡ ለዳዊት ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ወልደ ፡ ሰሎሞን ፡ ንጉሠ ፡ እስራኤል ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Le plus important est que l'on puisse faire une vidéo de la fin de la vidéo et de l'étranger.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ወሀቦ ፡ አፍራሰ ፡ ወሰረገላተ ፡ ራኵባተ ፡ ወአብቅልተ ፡ ወጽዑነ ፡ ሰረገላተ ፡ ወርቀ ፡ ወብሩረ ፡ ወአልባሰ ፡ ክቡረ ፡ ቢሶሰ ፡ ወሜላተ ፡ ዕንቈ ፡ ባሕርያተ ፡ ወአፍራጸ ፡ ወኵሎ ፡ ዘይትፈቀድ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ወሀቦ ፡ ለወልዱ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1652,
+   "heard": "Où est-il que ce soit?",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተደለዉ ፡ ከመ ፡ ይሖሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.167,
+   "heard": "et nous serions dans la ville de l'Opéa.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወኮነ ፡ ፍሥሓ ፡ ለመኳንንተ ፡ ንጉሠ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1661,
+   "heard": "et nous serions là où vous êtes dans l'Israël.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወኮነ ፡ ሐዘነ ፡ ለመኳንንተ ፡ ንጉሠ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Il a dit que la salle de l'Israël est une salle de l'Israël.  Mais il a dit que l'Israël n'a pas l'air de se faire avec l'Israël.  Et il a dit que l'Israël n'a pas l'air de se faire avec l'Israël.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "እስመ ፡ በእንተ ፡ በኵሩ ፡ ለሰሎሞን ፡ ንጉሠ ፡ እስራኤል ፡ ዝውእቱ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ተውህበ ፡ በኵሮሙ ፡ ለመኳንንተ ፡ እስራኤል ፡ ከመ ፡ ይንግሡ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ ምስለ ፡ ወልደ ፡ ሰሎሞን ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1372,
+   "heard": "Je veux que les hostags et les ouvrires soient frais pour les ordres d'gger à la fin.  Il est important que la Rhône sois le plus grand comme elle est la plus grande.  J'ai aimé que la Régime soit une perfume.  J'ai laissé les lettres au niveau de moi.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተጋብኡ ፡ ወበከዩ ፡ ምስለ ፡ አበዊሆሙ ፡ ወእማቲሆሙ ፡ ወአዝማዲሆሙ ፡ ወአንጋዲሆሙ ፡ ምስለ ፡ ሕዘቢሆሙ ፡ ወበሓውርቲሆሙ ፡ ወይረግምዎ ፡ በኅቡእ ፡ ለንጉሥ ፡ ወየሐምይዎ ፡ በእንተ ፡ ዘሄደ ፡ ደቂቆሙ ፡ ዘእንበለ ፡ ፈቃዶሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1239,
+   "heard": "Wala nogosasabal woo, sanna a gabbarka bei entazis al-Sima haisata bak kama mangista al-Israile konnat labih ratiopya bafak adekhia biyeh wabbat baba zia kawakka al-Ani mangista tya gateskheun jgya biyeh wista agdekhs这么 sanna ya t щобhile il a jgya biyeh watfakd kama amalikou la amlak israel wak kama isara oota oota atummmi alam",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ወለንጉሥሰ ፡ ይብልዎ ፡ ሠናየ ፡ ገበርከ ፡ በእንተዝ ፡ እስመ ፡ ኀየሰ ፡ ጥበብከ ፡ ከመ ፡ መንግሥተ ፡ እስራኤል ፡ ኮነት ፡ ለብሔረ ፡ ኢትዮጵያ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ወበጥበበ ፡ ዚአከ ፡ ወካልኣንኒ ፡ መንግሥታት ፡ ያገብኦን ፡ እግዚኣብሔር ፡ ውስተ ፡ እዴከ ፡ እስመ ፡ ሠናየ ፡ ትኄሊ ፡ ለእግዚኣብሔር ፡ ወትፈቅድ ፡ ከመ ፡ ያምልክዎ ፡ ለአምላከ ፡ እስራኤል ፡ ወከመ ፡ ይሠረዉ ፡ ጣዖታት ፡ እምዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et il est très bien que nous puissions faire des choses,  et que nous ne devons pas faire de la même chose,  nous avons joué dans le pays,  et nous avons appris à faire des choses.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "ወይዌድስዎ ፡ ወይብልዎ ፡ ይእዜ ፡ አእመርነ ፡ ከመ ፡ በእንቲአከ ፡ ይቤሎ ፡ እግዚኣብሔር ፡ ለአቡነ ፡ አብርሃም ፡ በዘርእከ ፡ ይትባረኩ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1518,
+   "heard": "Et je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "ወያሤንዩ ፡ ገጾሙ ፡ ወይስሕቁ ፡ በቅድሜሁ ፡ ወይዌድስዎ ፡ ፈድፋደ ፡ በእንተ ፡ ጥበቡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1628,
+   "heard": "Vosobbe zantayballoo, yamurumu batabu, veitye gasomu.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ዘንተ ፡ ይብልዎ ፡ ያአምሮሙ ፡ በጥበብ ፡ ወይትዔገሶሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1589,
+   "heard": "Le nom de l'église de la fin de l'année est au courant de la fin de l'année.",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "እስመ ፡ እግዚኣብሔር ፡ ይትዔገሰነ ፡ እንዘ ፡ ያአምር ፡ ኵሎ ፡ ኀጢአተነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1334,
+   "heard": "Mange est ce que je veux faire, je ne sais pas à quel point je suis allé, je ne sais pas à quel point je suis allé.",
+   "fail": true,
+   "i": 41,
+   "rerolls": 0,
+   "said": "መንግሥትሰ ፡ ለእግዚኣብሔር ፡ ኵላ ፡ ምድር ፡ ወሰማያትኒ ፡ ወአጽናፈ ፡ ዓለም ፡ ወባሕር ፡ ወየብስ ፡ ውእቱ ፡ ይኴንን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1364,
+   "heard": "L'un des deux, ou un autre, est dans un pays de la même couleur,  et il n'y a pas de souci à l'attente.  Il n'y a pas de souci à l'attente,  et il n'y a pas de souci à l'attente.  Il n'y a pas de souci à l'attente.",
+   "fail": true,
+   "i": 42,
+   "rerolls": 0,
+   "said": "ወለንጉሠ ፡ ምድርሂ ፡ ወሀቦ ፡ እምታሕቴሁ ፡ ከመ ፡ ይኴንን ፡ ከማሁ ፡ ለእለ ፡ ይገብርዋ ፡ ለእኪት ፡ ከመ ፡ ይፍድዮሙ ፡ እኩየ ፡ ወለእለ ፡ ይገብርዋ ፡ ለሠናይት ፡ ከመ ፡ ይዕስዮሙ ፡ ሠናየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "Le nom de la venir, il faut savoir qu'il faut savoir que cela ne se fait pas, il faut dire que cela n'est pas le cas, il faut savoir que cela n'est pas le cas.",
+   "fail": true,
+   "i": 43,
+   "rerolls": 0,
+   "said": "እስመ ፡ መንፈሰ ፡ እግዚኣብሔር ፡ ያዐርፍ ፡ ውስተ ፡ ልቡ ፡ ለንጉሥ ፡ ወእደዊሁ ፡ ውስተ ፡ ኅሊናሁ ፡ ወአእምሮቱ ፡ ውስተ ፡ ልቡናሁ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

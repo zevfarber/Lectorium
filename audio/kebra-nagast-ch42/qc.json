@@ -1,0 +1,403 @@
+{
+ "story": "kebra-nagast-ch42",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 43,
+ "generated": "2026-12-23T06:47:02Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "Ariba, Wackle et Tobay, en tasse, tu calais.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወክልኤቱ ፡ በእንተ ፡ ዐሠርቱ ቃላት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et on va voir ce que l'Esprit a fait.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወስምዑ ፡ እስራኤል ፡ ዘተአዘዘ ፡ እምእግዚኣብሔር ፡ ከመ ፡ ትዕቀቡ ፡ ኪያሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Vous avez bien compris que vous avez été très bien.  Vous avez bien compris que vous avez été très bien.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ አነ ፡ ውእቱ ፡ እግዚኣብሔር ፡ አምላክከ ፡ ዘአውፃእኩከ ፡ እምነ ፡ ምድረ ፡ ግብጽ ፡ ወእምነ ፡ ቤተ ፡ ቅኔ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Ce ne sera pas plus de temps, mais ça sera plus possible pour vous.  Mais vous faites de l'worthiness un peu plus haut et la relation est de la même chose.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወኢይኩን ፡ ባዕደ ፡ አማልክተ ፡ ዘእንበሌየ ፡ ወኢትግበር ፡ አምላከ ፡ ዘግልፎ ፡ ወኢበኵሉ ፡ አምሳል ፡ ዘውስተ ፡ ሰማይ ፡ ዘላዕሉ ፡ ወኢበኵሉ ፡ ዘበ ፡ ምድር ፡ በታሕቱ ፡ ወኢዘውስተ ፡ ማይ ፡ ዘመትሕተ ፡ ምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.176,
+   "heard": "Où est-ce que le monde est venu et que l'on est venu ?",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወኢትስግድ ፡ ሎሙ ፡ ወኢታምልኮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.13,
+   "heard": "Le soleil de l'église, c'est que le soleil de l'église est un petit peu plus grand que le soleil de l'église.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እስመ ፡ አነ ፡ እግዚኣብሔር ፡ አምላክከ ፡ አምላክ ፡ ቀናኢ ፡ ዘእትፈደይ ፡ ኀጢአተ ፡ ወላዲ ፡ ላዕለ ፡ ውሉድ ፡ እስከ ፡ ሣልስ ፡ ወራብዕ ፡ ትውልድ ፡ ለእለ ፡ ይጸልኡኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1334,
+   "heard": "Et j'ai aimé la fin de ce jour, et j'ai aimé la fin de la fin.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወእገብር ፡ ምሕረተ ፡ እስከ ፡ ዐሠርቱ አእላፍ ትውልድ ፡ ለእለ ፡ ያፈቅሩኒ ፡ ወየዐቅቡ ፡ ትእዛዝየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1326,
+   "heard": "Vous avez vu que la desquelles les lesquelles les lesquelles les lesquelles les lesquelles les lesquelles l'a comme le nom",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወኢትምሐል ፡ ስመ ፡ እግዚኣብሔር ፡ አምላክከ ፡ በሐሰት ፡ እስመ ፡ ኢያነጽሕ ፡ እግዚኣብሔር ፡ ለዘ ፡ ይምሕል ፡ ስሞ ፡ በሐሰት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "Et bienvenue à la fin de cette vidéo, à la prochaine !",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወዕቀብ ፡ ዕለተ ፡ ሰንበት ፡ ከመ ፡ ትቀድሳ ፡ በከመ ፡ አዘዘ ፡ እግዚኣብሔር ፡ አምላክከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.128,
+   "heard": "S'il vous plaît.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ሰዱሰ ፡ መዋዕለ ፡ ትገብር ፡ ግብረከ ፡ ወበሳብዕት ፡ ዕለት ፡ ሰንበቱ ፡ ለእግዚኣብሔር ፡ አምላክከ ፡ ኢትግበር ፡ ባቲ ፡ ግብረ ፡ ቅኔ ፡ ኢአንተ ፡ ወኢወልድከ ፡ ወኢወለትከ ፡ ወኢገብርከ ፡ ወኢአድግከ ፡ ወኢኵሉ ፡ እንስሳከ ፡ ወኢፈላሲ ፡ ዘይነብር ፡ ኀቤከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "Le nom de la chanteur, le nom de son fils, la chanteur de son fils, n'est pas une chanteur de son fils, mais une chanteur de son fils.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እስመ ፡ በሰዱስ ፡ መዋዕል ፡ ገብረ ፡ እግዚኣብሔር ፡ ሰማየ ፡ ወምድረ ፡ ወባሕረ ፡ ወኵሎ ፡ ዘውስቴታ ፡ ወአዕረፈ ፡ አመ ፡ ዕለተ ፡ ሳብዕት ፡ ወበበይነዝ ፡ ባረካ ፡ እግዚኣብሔር ፡ ለሳብዕት ፡ ዕለት ፡ ወአጽደቃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Aque le grand de ta mère, elle ne peut pas être honnête.  Elle doit être la plus dure pour lui, pour qu'elle soit plus dure.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አክብር ፡ አባከ ፡ ወእምከ ፡ ከመ ፡ ይኩንከ ፡ ጽድቀ ፡ ብዙኀ ፡ ዕለተ ፡ ትረክብ ፡ በውስተ ፡ ምድር ፡ ዘወሀበከ ፡ እግዚኣብሔር ፡ አምላክከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1817,
+   "heard": "It war besita besi",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ኢትሖር ፡ ብእሲተ ፡ ብእሲ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1776,
+   "heard": "Et t'as eu le neuf ça.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ኢትቅትል ፡ ነፍሰ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2784,
+   "heard": "IT'S ZAMU",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ኢትዘሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.224,
+   "heard": "It's served.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ኢትስርቅ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1555,
+   "heard": "S'est-ce que tu as entendu ?",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ስምዐ ፡ በሐሰት ፡ ኢትስማዕ ፡ ላዕለ ፡ ቢጽከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1443,
+   "heard": "et qu'il a ouvert son lit à la fin pour qu'il a pu avoir le droit d'un homme,  qu'il a pu avoir le droit d'un homme, qu'il a pu avoir le droit d'un homme,  et qu'il a pu avoir le droit d'un homme.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወኢትፍትው ፡ ብእሲተ ፡ ካልእከ ፡ ኢቤቶ ፡ ወኢገራህቶ ፡ ወኢገብሮ ፡ ወኢአመቶ ፡ ወኢላህሞ ፡ ወኢብዕራዮ ፡ ወኢአድጎ ፡ ወኢእምኵሉ ፡ እንስሳሁ ፡ ዘአጥረየ ፡ አጥርዮ ፡ ካልእከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "J'ai pensé qu'il allait dire que je ne savais pas ce que je pourrais dire.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ዝነገር ፡ ዘነገረ ፡ እግዚኣብሔር ፡ ሕጎ ፡ ወሥርዐቶ ፡ ወለእለኒ ፡ ይኤብሱ ፡ ገሥጾሙ ፡ ከመ ፡ ኢይጽንዑ ፡ ውስተ ፡ ስሒት ፡ ወይትዐገሱ ፡ እምርኵስ ፡ ዘኢሠምረ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1298,
+   "heard": "Mais si tu veux te dire que tu es un homme qui te fait mal, tu peux te dire que tu es un homme qui te fait mal.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወዝንቱ ፡ ውእቱ ፡ ነገር ፡ ዘኢሠምረ ፡ እግዚኣብሔር ፡ ወርቱዕ ፡ ይትገሐሱ ፡ እምኔሁ ፡ ብእሲ ፡ ብእሲ ፡ ኀበ ፡ ይከውኖ ፡ ዘመዱ ፡ ኢይባእ ፡ ይክሥት ፡ ኀፍረቶ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1394,
+   "heard": "S'il vous plaît, vous pouvez le faire, mais vous pouvez le faire.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "እስመ ፡ አነ ፡ ውእቱ ፡ እግዚኣብሔር ፡ አምላክክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Afraite à vous, qu'aux alâmes, qu'est-ce que tu as saumé à me quitter.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ አቡከ ፡ ወእምከ ፡ ኢትክሥት ፡ እስመ ፡ እምከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Et que se passe-t-il avec cette affaire-là?",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ኢትክሥት ፡ ኀፍረተ ፡ ብእሲተ ፡ አቡከ ፡ እስመ ፡ ኀፍረተ ፡ እምከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1211,
+   "heard": "Haphra tahitik enteremmina aboukaw enteremmina lemmukit gist",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ እኅትከ ፡ እንተ ፡ እምነ ፡ አቡከ ፡ አው ፡ እንተ ፡ እምነ ፡ እምከ ፡ ኢትክሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Amani intermène-à-affaite-à-valide-à-l'autre,  Amani intermène-à-as-maa-deek-e-e-et-e-et-g-sta-f-r-t-a.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "እመኒ ፡ እንተ ፡ እምነ ፡ አፍአ ፡ ተወልደት ፡ ሎቱ ፡ ወእመኒ ፡ እንተ ፡ እምአዝማዲከ ፡ ይእቲ ፡ ኢትክሥት ፡ ኀፍረታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "Afrata Walata Walik Kit Kista Afrata Walata Walat Kit Kista Summa Afrata Kiriti",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ወለተ ፡ ወልድከ ፡ ኢትክሥት ፡ አው ፡ ኀፍረተ ፡ ወለተ ፡ ወለትከ ፡ ኢትክሥት ፡ እስመ ፡ ኀፍረትከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Afrata Walat Tabasitabuk et itkista Simahitik Walat Taram Kiriti wa itkista Afrata",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ወለተ ፡ ብእሲተ ፡ አቡከ ፡ ኢትክሥት ፡ እስመ ፡ እኅትከ ፡ ወለተ ፡ እምከ ፡ ይእቲ ፡ ወኢትክሥት ፡ ኀፍረታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1369,
+   "heard": "Haphraetahitabukit kisthimabetabukit",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ እኅተ ፡ አቡከ ፡ ኢትክሥት ፡ እስመ ፡ ቤተ ፡ አቡከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "Afra-Tah-Talim-Muq-Eat-Gh-St-S-Ma-Bi-T'alim-Muq-Eat-Ti",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ እኅተ ፡ እምከ ፡ ኢትክሥት ፡ እስመ ፡ ቤተ ፡ እምከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Aifrata Balsitaroo, l'abouk, hitkis tasy masamad kiriti.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ብእሲተ ፡ እኁሁ ፡ ለአቡከ ፡ ኢትክሥት ፡ እስመ ፡ ዘመድከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Hafreta, Belacita, Walidik, et Kustas, Sima, Belacita, Walidik, et T.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ብእሲተ ፡ ወልድከ ፡ ኢትክሥት ፡ እስመ ፡ ብእሲተ ፡ ወልድከ ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1238,
+   "heard": "Aifra tourne, c'est tout pour vous, et je vous remercie d'avoir regardé Aifra 2.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ወለትከ ፡ ወብእሲተ ፡ ወልደ ፡ እኁከ ፡ ኢትክሥት ፡ እስመ ፡ ኀፍረትከ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1295,
+   "heard": "Aufre-ta ben si ta l'héhoc hétkest sema a frata l'héhoc hétiam tani alohia alohia",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ብእሲተ ፡ እኁከ ፡ ኢትክሥት ፡ እስመ ፡ ኀፍረተ ፡ እኁከ ፡ ይእቲ ፡ አምጣነ ፡ ሀሎ ፡ ሕያው ፡ እኁከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Aifret a baisseit misle-wa-la-tait-kist-wa-iz-za-wa-la-ta-wa-la-ta-wa-iz-za-wa-la-ta-wa-la-ta-wa-la-ta-wa-it-gbarkam-a-t-kist-a-fret-pom-be-t-qw-t-wa-t-w-t-w.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ኀፍረተ ፡ ብእሲት ፡ ምስለ ፡ ወለታ ፡ ኢትክሥት ፡ ወኢዘወለተ ፡ ወልዳ ፡ ወኢዘወለተ ፡ ወለታ ፡ ኢትግበር ፡ ከመ ፡ ትክሥት ፡ ኀፍረቶን ፡ ቤትከ ፡ ውእቱ ፡ ወኀጢአት ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1335,
+   "heard": "Et vous avez vu que la réaction de l'État est très importante, et que l'économie est très importante.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወብእሲተ ፡ ምስለ ፡ እኅታ ፡ ኢታውስብ ፡ ከመ ፡ ታስተቃንዖን ፡ ወከመ ፡ ትክሥት ፡ ኀፍረቶን ፡ ለዛቲኒ ፡ ወዘእንታክቲኒ ፡ እንዘ ፡ ዓዲሃ ፡ ቀዳሚት ፡ ሕያውት ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "et il est très important de s'occuper de l'impact de la gestion de la gestion de la gestion de la gestion de l'impact.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወኀበ ፡ ብእሲት ፡ ትክት ፡ ኢትባእ ፡ እንበለ ፡ ትንጻሕ ፡ ከመ ፡ ትክሥት ፡ ኀፍረታ ፡ እንዘ ፡ ዓዲ ፡ ርኵስት ፡ ይእቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Et il faut qu'on ne s'occupe pas de tout ça, pour qu'on ne s'occupe pas de tout ça !",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ወኢትባእ ፡ ኀበ ፡ ብእሲተ ፡ ካልእከ ፡ ከመ ፡ ትስክብ ፡ ምስሌሃ ፡ ወኢትዝራእ ፡ ዘርእከ ፡ ውስቴታ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Et il faut que tu aimes bien les enfants et que tu aimes bien les enfants.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "ወኢታስተፃምድ ፡ ኀበ ፡ መልአከ ፡ ውሉድከ ፡ ከመ ፡ ኢታርኵስ ፡ ስሞ ፡ ለቅዱስ ፡ ስመ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "C'est comme si la taille s'attrape comme si l'on se mettra à l'extérieur.",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "ወምስለ ፡ ተባዕት ፡ ኢትስክብ ፡ ከመ ፡ ምስለ ፡ አንስት ፡ እስመ ፡ ርኩስ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Vous avez pu voir que le verre est très bien, et que le verre est très bien, et que le verre est très bien.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "ወኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ወኢትስክብ ፡ ከመ ፡ ታውፅእ ፡ ዘርአከ ፡ ላዕሌሁ ፡ ከመ ፡ ኢትርኰስ ፡ ቦቱ ፡ ወብእሲትኒ ፡ ኢትሖር ፡ ኀበ ፡ እንስሳ ፡ ከመ ፡ ይስክባ ፡ እስመ ፡ ርኵስ ፡ ውእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1718,
+   "heard": "Sous-titres par Sous-Titre",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "ወኢታርኵሱ ፡ ርእሰክሙ ፡ በኵሉ ፡ ዝንቱ ፡ እስመ ፡ ቦቱ ፡ ረኵሱ ፡ አሕዛብ ፡ እለ ፡ አነ ፡ አውፃእክዎሙ ፡ እምቅድሜክሙ ፡ ወበዝንቱ ፡ ኢታርኵሱ ፡ ሥጋክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1592,
+   "heard": "Vous pouvez vous dire que vous avez des choses à faire, mais vous pouvez vous dire que vous avez des choses à faire.",
+   "fail": true,
+   "i": 41,
+   "rerolls": 0,
+   "said": "ወቀድሱ ፡ ነፍሰክሙ ፡ ወሥጋክሙ ፡ ለእግዚኣብሔር ፡ እስመ ፡ ቅዱስ ፡ ውእቱ ፡ ወያፈቅሮሙ ፡ ለእለ ፡ ይቄድሱ ፡ ነፍሶሙ ፡ ወሥጋሆሙ ፡ ሎቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Le ciel est le Gorge et le Grume, le Loup, le Loup et le Mare,  et le Mastre, le Loup et le Loup, les 7 de l'Allem.",
+   "fail": true,
+   "i": 42,
+   "rerolls": 0,
+   "said": "እስመ ፡ ቅዱስ ፡ ወግሩም ፡ ወልዑል ፡ ውእቱ ፡ ወመሓሪ ፡ ወመስተሣህል ፡ ውእቱ ፡ ወሎቱ ፡ ይደሉ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

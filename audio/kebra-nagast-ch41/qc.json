@@ -1,0 +1,457 @@
+{
+ "story": "kebra-nagast-ch41",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 49,
+ "generated": "2026-12-23T06:41:02Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.159,
+   "heard": "Arba wahadub al-antabarakatan agasth",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወአሐዱ ፡ በእንተ ፡ በረከተ ፡ ነገሥት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1428,
+   "heard": "et l'on entend comme vous le vous dit,  et vous le vous dit,  et vous le vous dit,",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወስማዕሂ ፡ ዘይረክበከ ፡ ቡራኬ ፡ ለእመ ፡ ገበርከ ፡ ፈቃዶ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1513,
+   "heard": "...",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ትከውን ፡ በኵሉ ፡ ፍናዊከ ፡ ቡሩከ ፡ ትከውን ፡ በሀገር ፡ ቡሩከ ፡ ትከውን ፡ በሐቅል ፤ ቡሩከ ፡ ትከውን ፡ በቤትከ ፡ ቡሩከ ፡ ትከውን ፡ በአፍአከ ፤ ቡሩከ ፡ ይከውን ፡ ፍሬ ፡ ከርሥከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1809,
+   "heard": "Yé bé lu gougouan, amin.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ይቤሉ ፡ ጉቡኣን ፡ አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "...Bouroukikawun Faree Medirka.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ይከውን ፡ ፍሬ ፡ ምድርከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Burukikavunanketamayatik",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ይከውን ፡ አንቅዕተ ፡ ማያቲከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1491,
+   "heard": "Burukikawun Friat Keltik",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ይከውን ፡ ፍሬ ፡ አትክልቲከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.148,
+   "heard": "Pour ce qui est le cas, je vous remercie.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ይከውን ፡ ዐጸደ ፡ ላህምከ ፡ ወመራዕየ ፡ አባግዒከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1732,
+   "heard": "Bouroukikawun mazagbetik wa tarrafatik",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ይከውን ፡ መዛግብቲከ ፡ ወተረፋቲከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1664,
+   "heard": "BOUROK TO KUN BA BA'ADB",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ትከውን ፡ በበአትከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1664,
+   "heard": "Bourouk de Koun Bas'a'adk",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ቡሩከ ፡ ትከውን ፡ በፀአትከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.143,
+   "heard": "Et il n'est pas le plus important de l'esprit, il ne peut pas être le plus important de l'esprit.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወያገብኦሙ ፡ እግዚኣብሔር ፡ ለፀርከ ፡ ለእለ ፡ ይትቃወሙከ ፡ ይትቀጥቀጡ ፡ በታሕተ ፡ እገሪከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Et si vous avez des exemples de la bête de Maracca, vous avez tous les exemples de la bête !",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወይፌኑ ፡ እግዚኣብሔር ፡ ውስተ ፡ አብያቲከ ፡ በረከቶ ፡ ወውስተ ፡ ኵሉ ፡ ዘወደይከ ፡ እዴከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "il a été mis à l'objet et il a été rété, et il n'a pas été rété",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወያበዝኀከ ፡ እግዚኣብሔር ፡ ውስተ ፡ ሠናይት ፡ በውሉደ ፡ ከርሥከ ፡ ወበእክለ ፡ ምድርከ ፡ ወበተዋልዶ ፡ እንስሳከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Et je vous remercie de vous faire partie de ma vidéo.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወበምድር ፡ እንተ ፡ መሐለ ፡ ለአበዊከ ፡ ይሁበከ ፡ ከመ ፡ መዋዕለ ፡ ሰማይ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Vous avez vu le déjeuner de la paix, vous avez vu le déjeuner de la paix, vous avez vu le déjeuner de la paix",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወይፈትሕ ፡ ለከ ፡ እግዚኣብሔር ፡ መዝገበ ፡ በረከተ ፡ ሰማያት ፡ ወይሁበከ ፡ ዝናመ ፡ ቡሩከ ፡ ወይባርክ ፡ ለከ ፡ ፍሬ ፡ ተግባርከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Et vous avez appris à vous de l'accepter et à vous de l'accepter.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወትሌቅሕ ፡ አንተ ፡ ለብዙኃን ፡ አሕዛብ ፡ ወአንተሰ ፡ ኢትትሌቃሕ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1171,
+   "heard": "Ante-la-bouz-ou-an-Azab-ou-al-Qasab",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወትኴንን ፡ አንተ ፡ ለብዙኃን ፡ አሕዛብ ፡ ወለከሰ ፡ ኢይኴንኑከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1213,
+   "heard": "Mais ça ne peut pas être le cas, tu sais, tu as des choses à faire, tu sais, tu as des choses à faire.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወይሠይመከ ፡ እግዚኣብሔር ፡ ውስተ ፡ ርእስ ፡ ወአኮ ፡ ውስተ ፡ ዘነብ ፡ ወትከውን ፡ መልዕልተ ፡ ወአኮ ፡ መትሕተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.324,
+   "heard": "Amen.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "አሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1626,
+   "heard": "Et le pays n'a pas été le plus proche de l'Etat.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወታስተጋብእ ፡ እምነ ፡ ኵሉ ፡ በረከተ ፡ ምድር ፡ ለእንስሳከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1396,
+   "heard": "Et je suis très content de voir ce que vous avez fait pour vous, pour que vous puissiez voir ce que vous avez fait pour vous.",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወትነሥእ ፡ በርባረ ፡ አሕዛብ ፡ ለትዕይንትከ ፡ ወይሰግዱ ፡ ለከ ፡ ውስተ ፡ ገጸ ፡ ምድር ፡ ለመንግሥትከ ፡ በእንተ ፡ ዕበየ ፡ ክብርከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "Mélanie, le Fédéral de l'Inde est un peu arithmetic, il a des choses à lire, il a des choses à parler, il a des choses à parler...",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ወይትሌዐል ፡ ክብርከ ፡ ከመ ፡ አርዝ ፡ ወከመ ፡ ኮከበ ፡ ጽባሕ ፡ ብርሃነ ፡ ክብርከ ፡ በቅድመ ፡ ኵሉ ፡ አሕዛበ ፡ ምድር ፡ ወበቅድመ ፡ ኵሉ ፡ ነገደ ፡ ሕዝብከ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1528,
+   "heard": "C'est pas comme ça que je te dis à l'heure, je te dis que tu es un fan et que tu es un grand fan, je te dis que tu es un grand fan.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "እስመ ፡ እግዚኣብሔርኒ ፡ ይሄሉ ፡ ምስሌከ ፡ በኵሉ ፡ ፍኖትከ ፡ ወይገብር ፡ ፈቃደከ ፡ በኵሉ ፡ ዘኀለይከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1336,
+   "heard": "Qu'est-ce que ça fait ?  Je ne sais pas ce que tu as fait...",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "ወትወርስ ፡ አህጉረ ፡ ፀርከ ፡ ወይትዌደስ ፡ ዕበየ ፡ ሕዝብከ ፡ በብዝኀ ፡ ግርማከ ፡ ወበብዝኀ ፡ ሰራዊትከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.129,
+   "heard": "Je suis le plus élevé et le plus élevé, mais je ne peux pas me faire les choses.  Tu es le plus élevé et il a la laissé beaucoup d'entraînement.  Je suis le plus élevé et le plus élevé, mais je ne peux pas me faire les choses.",
+   "fail": true,
+   "i": 39,
+   "rerolls": 0,
+   "said": "ወይፈርሁከ ፡ ኵሉ ፡ እለ ፡ ኢይገብሩ ፡ ፈቃዶ ፡ ለእግዚኣብሔር ፡ እስመ ፡ አንተ ፡ ትገብር ፡ ፈቃዶ ፡ ወትትለአክ ፡ ሎቱ ፡ ወበእንተዝ ፡ ይሁበከ ፡ ግርማ ፡ ዐቢየ ፡ በቅድመ ፡ እለ ፡ ይሬእዩከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.14,
+   "heard": "Je veux que tu puisses me dire que tu es un grand grand,  mais tu n'as pas le temps de te dire que tu es un grand grand.  Je veux que tu puisses me dire que tu es un grand grand.",
+   "fail": true,
+   "i": 40,
+   "rerolls": 0,
+   "said": "በአልጕሞ ፡ አፍራሲከ ፡ ወበምጕንጳ ፡ ቀስትከ ፡ ወበአንጸብርቆ ፡ ወልታከ ፡ ይርዕድ ፡ ልቦሙ ፡ ወይሰግዱ ፡ ለከ ፡ ውስተ ፡ ገጸ ፡ ምድር ፡ እስመ ፡ ይደነግፅ ፡ ልቦሙ ፡ በርእየ ፡ ግርማከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1217,
+   "heard": "Je vous remercie de vous dire la situation dans laquelle je vous dis que si la lune vous a mis le coeur de sa vie,  si vous avez bien déçue, ou si vous avez pu le faire et que vous n'avez pas eu de l'argent,  on vous remercie, et je vous remercie pour vous dire la situation dans laquelle je vous remercie.  Je vous remercie.",
+   "fail": true,
+   "i": 41,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይሬእዩከ ፡ እምርሑቅ ፡ እለ ፡ ውስተ ፡ አድባር ፡ ይወርዱ ፡ ምድረ ፡ ወእለ ፡ ውስተ ፡ አብሕርት ፡ ወቈላት ፡ ይወፅኡ ፡ አፍአ ፡ ከመ ፡ ያግብኦሙ ፡ እግዚኣብሔር ፡ ውስተ ፡ እዴከ ፡ በእንተ ፡ ዘዐለዉ ፡ ትእዛዘ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "L'envers, le plus grand sur le monde est le pays qui est le plus important.  L'envers, le plus grand sur le monde est le pays qui est le plus important.",
+   "fail": true,
+   "i": 42,
+   "rerolls": 0,
+   "said": "ወአንተሰ ፡ ሶበ ፡ ትገብር ፡ ፈቃዶ ፡ ኵሎ ፡ ዘሰአልከ ፡ ትነሥእ ፡ በኀቤሁ ፤ እስመ ፡ ለእመ ፡ አፍቀርኮ ፡ ያፈቅረከ ፡ ወለእመ ፡ ዐቀብከ ፡ ትእዛዞ ፡ ይሁበከ ፡ ስእለተ ፡ ልብከ ፡ ወኵሎ ፡ ዘኀሠሥከ ፡ ትነሥእ ፡ በኀቤሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1353,
+   "heard": "Le soleil est un peu plus grand, mais il ne peut pas le faire.  Il n'est pas un peu plus grand, mais il ne peut pas le faire.",
+   "fail": true,
+   "i": 43,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኄር ፡ ለኄራን ፡ ወየዋህ ፡ ለየዋሃን ፡ ውእቱ ፡ ወይገብር ፡ ፈቃዶሙ ፡ ለእለ ፡ ይፈርህዎ ፡ ወይሁቦሙ ፡ ዐስበ ፡ ለእለ ፡ ይትዔገሥዎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Tâques salamates, Wadiratas, tafisa, kwaafkara, la sedkwot, fareela kahiwat.",
+   "fail": true,
+   "i": 44,
+   "rerolls": 0,
+   "said": "ተዐገሳ ፡ ለመዐት ፡ ወድኅረ ፡ ታስተፌሥሐከ ፡ ወአፍቅራ ፡ ለጽድቅ ፡ ወትፈሪ ፡ ለከ ፡ ሕይወት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "Sous-titres par S.M.S",
+   "fail": true,
+   "i": 45,
+   "rerolls": 0,
+   "said": "ኩን ፡ ኄረ ፡ ለኄራን ፡ ወመገሥጸ ፡ ለመአብሳን ፡ ወአኅድጎ ፡ እኪተ ፡ ለእኩይ ፡ በገሥጾ ፡ ወበአርትዖ ፡ ወበአርስሖ ፡ ወበአኅስሮ ፡ ለዘ ፡ ይዔምፅ ፡ ቢጾ ፡ በእኩይ ፡ በውስተ ፡ ዐውደ ፡ ቅሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1498,
+   "heard": "Et s'il n'y a pas de problème, il n'y a pas de problème.",
+   "fail": true,
+   "i": 46,
+   "rerolls": 0,
+   "said": "ወፍታሕ ፡ ለነዳይ ፡ ወለእጓለ ፡ ማውታ ፡ ወአንግፎ ፡ እምእደ ፡ ዘይዔምፆ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1419,
+   "heard": "Et je ne sais pas si c'est un oseau ou un verre, mais c'est un oseau.",
+   "fail": true,
+   "i": 47,
+   "rerolls": 0,
+   "said": "ወአድኅን ፡ ባሕታዌ ፡ ወጽኑሰ ፡ ወአንግፎ ፡ እምእደ ፡ ዘይትዔገሎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "La vie estlangue !  Alors que la vie estlangue !  Si vous n'en êtes pas s'agissons,  non sur la vie de laMomente !  L'Audition estlangue !  Et qu'elle est solide !  Et qu'elle est intense !  Et que la vie estlangue !",
+   "fail": true,
+   "i": 48,
+   "rerolls": 0,
+   "said": "ወኢትፍታሕ ፡ በአድልዎ ፡ ወበነሢአ ፡ ገጽ ፡ አላ ፡ በጽድቅ ፡ ፍታሕ ፤ ወኢታፍቅር ፡ ሕልያነ ፡ በነሢአ ፡ ፍትሕ ፡ በአድልዎ ፡ ለገጽ ፤ ወለመኳንንቲከኒ ፡ ገሥጾሙ ፡ ከመ ፡ ይኩኑ ፡ ንጹሓነ ፡ እምሕልያን ፡ ወኢያድልዉ ፡ ፍትሐ ፡ ለገጸ ፡ ፍቁራኒሆሙ ፡ ወኢለጸላኢሆሙ ፤ ወኢለአብዕልቲሆሙ ፡ ወኢለነዳያኒሆሙ ፤ አላ ፡ በጽድቅ ፡ ኵነኔ ፡ ይኴንኑ ፡ ቢጾሙ ፡ በርቱዕ ፡ ፍትሕ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

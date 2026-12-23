@@ -171,3 +171,8 @@
 
 ## 2026-12-23 · starukha-govorukha published
 - «заведенныя гусли» is read as ‘wound up’ (as a clock is); ‘struck up’ is possible. «перевертывается» is read as ‘turns about’. Both are marked in the notes as our reading.
+
+## 2026-12-23 · chudesnye-koni (no. 47, pp. 149–155) established
+- Corrected as plain misprints: «требя» (p. 153) → «треба»; «И акъ» (p. 154) → «И якъ».
+- Kept as printed: «взеливъ» (p. 152, elsewhere «звеливъ») and «составъ» (p. 153, elsewhere «суставъ»; an old word for a joint); «ничъ» beside «ничь» (p. 150); «устривъ» beside «зустривъ» (p. 153).
+- «кетують» at the head of p. 150: the first letter is damaged; к is read from the sense. «у кишеню,» (p. 153): a faint point stands over the comma; read as a comma.

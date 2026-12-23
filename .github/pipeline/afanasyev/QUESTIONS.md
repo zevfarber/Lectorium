@@ -272,3 +272,8 @@
 - Modern line and voice: «поровнялся» → поравнялся, «серебреный» → серебряный, «расчитаться» → рассчитаться (spelling only); «верстъ» → вёрст, «зернушко» → зёрнушко.
 - «камѐнья» (p. 108) is stressed каме́нья by the print, but variant c prints ка̀менья; the voice reads the line without accents. The glossary headword каменье has no stress.
 - zhuravl-i-tsaplya, unit 6: «верстъ» had no ё in the modern line and the voice; corrected to вёрст with the new override (that one word; nothing else in the file changes).
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-b-2 published
+- «чудно» (p. 109) is read as чудно́ ‘odd’; the print has no stress, and the voice may say чу́дно.
+- Modern line and voice: «перейдти» → перейти, «о̀-земь» → оземь; «осьмнадцать», «завтраму», «на встрѣчу», «На утро», «не доста̀ло», «Вдарился» keep their form.
+- The glossary gives догонщикъ and the past plural погнались without a stress: none could be confirmed.

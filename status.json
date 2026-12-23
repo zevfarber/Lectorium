@@ -26,7 +26,7 @@
 },
 "Ge'ez (Classical Ethiopic)": {
 "texts": 87,
-"clips": 2454,
+"clips": 2458,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -215,12 +215,12 @@
 ]
 },
 "Arabic": {
-"texts": 405,
-"clips": 22725,
-"checked": 22725,
-"flagged": 91,
-"texts_done": 403,
-"texts_clean": 333,
+"texts": 407,
+"clips": 22830,
+"checked": 22830,
+"flagged": 90,
+"texts_done": 405,
+"texts_clean": 336,
 "groups": [
 "listened",
 "no-audio"
@@ -238,11 +238,11 @@
 ]
 },
 "Hebrew": {
-"texts": 358,
-"clips": 3220,
-"checked": 3220,
-"flagged": 389,
-"texts_done": 355,
+"texts": 360,
+"clips": 3400,
+"checked": 3400,
+"flagged": 429,
+"texts_done": 359,
 "texts_clean": 211,
 "groups": [
 "listened",
@@ -294,7 +294,7 @@
 ]
 },
 "Pali": {
-"texts": 24,
+"texts": 25,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -305,12 +305,12 @@
 ]
 },
 "Russian": {
-"texts": 45,
-"clips": 1874,
-"checked": 1874,
-"flagged": 49,
-"texts_done": 44,
-"texts_clean": 33,
+"texts": 47,
+"clips": 1962,
+"checked": 1962,
+"flagged": 50,
+"texts_done": 46,
+"texts_clean": 34,
 "groups": [
 "listened",
 "no-audio"
@@ -717,7 +717,7 @@
 {
 "id": "kebra-nagast-ch1",
 "language": "Ge'ez (Classical Ethiopic)",
-"clips": 8,
+"clips": 11,
 "group": "no-listener"
 },
 {
@@ -765,7 +765,7 @@
 {
 "id": "kebra-nagast-ch25-26",
 "language": "Ge'ez (Classical Ethiopic)",
-"clips": 30,
+"clips": 31,
 "group": "no-listener"
 },
 {
@@ -13191,7 +13191,7 @@
 "flagged": 1,
 "broken": 0,
 "worst": 0.182,
-"mean": 0.015,
+"mean": 0.013,
 "done": true
 },
 {
@@ -13239,7 +13239,7 @@
 "flagged": 0,
 "broken": 0,
 "worst": 0.105,
-"mean": 0.019,
+"mean": 0.018,
 "done": true
 },
 {
@@ -13284,10 +13284,10 @@
 "clips": 176,
 "group": "listened",
 "checked": 176,
-"flagged": 1,
+"flagged": 0,
 "broken": 0,
-"worst": 0.434,
-"mean": 0.018,
+"worst": 0.133,
+"mean": 0.015,
 "done": true
 },
 {
@@ -17889,11 +17889,35 @@
 {
 "id": "nights-403",
 "language": "Arabic",
+"clips": 63,
+"group": "listened",
+"checked": 63,
+"flagged": 0,
+"broken": 0,
+"worst": 0.103,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-404",
+"language": "Arabic",
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 0,
+"broken": 0,
+"worst": 0.073,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-405",
+"language": "Arabic",
 "clips": 0,
 "group": "no-audio"
 },
 {
-"id": "nights-404",
+"id": "nights-406",
 "language": "Arabic",
 "clips": 0,
 "group": "no-audio"
@@ -22245,17 +22269,53 @@
 {
 "id": "raziel-349",
 "language": "Hebrew",
-"clips": 0,
-"group": "no-audio"
+"clips": 35,
+"group": "listened",
+"checked": 35,
+"flagged": 1,
+"broken": 0,
+"worst": 0.182,
+"mean": 0.049,
+"done": true
 },
 {
 "id": "raziel-350",
 "language": "Hebrew",
-"clips": 0,
-"group": "no-audio"
+"clips": 61,
+"group": "listened",
+"checked": 61,
+"flagged": 8,
+"broken": 0,
+"worst": 0.5,
+"mean": 0.067,
+"done": true
 },
 {
 "id": "raziel-351",
+"language": "Hebrew",
+"clips": 46,
+"group": "listened",
+"checked": 46,
+"flagged": 13,
+"broken": 0,
+"worst": 0.516,
+"mean": 0.104,
+"done": true
+},
+{
+"id": "raziel-352",
+"language": "Hebrew",
+"clips": 38,
+"group": "listened",
+"checked": 38,
+"flagged": 18,
+"broken": 0,
+"worst": 0.486,
+"mean": 0.167,
+"done": true
+},
+{
+"id": "raziel-353",
 "language": "Hebrew",
 "clips": 0,
 "group": "no-audio"
@@ -23016,7 +23076,7 @@
 "clips": 33,
 "group": "listened",
 "checked": 33,
-"flagged": 15,
+"flagged": 16,
 "broken": 0,
 "worst": 1.0,
 "mean": 0.193,
@@ -23076,10 +23136,10 @@
 "clips": 24,
 "group": "listened",
 "checked": 24,
-"flagged": 17,
+"flagged": 16,
 "broken": 0,
 "worst": 1.0,
-"mean": 0.249,
+"mean": 0.248,
 "done": true
 },
 {
@@ -23091,7 +23151,7 @@
 "flagged": 7,
 "broken": 0,
 "worst": 1.0,
-"mean": 0.232,
+"mean": 0.233,
 "done": true
 },
 {
@@ -23115,7 +23175,7 @@
 "flagged": 5,
 "broken": 0,
 "worst": 0.209,
-"mean": 0.141,
+"mean": 0.14,
 "done": true
 },
 {
@@ -23127,7 +23187,7 @@
 "flagged": 4,
 "broken": 0,
 "worst": 0.256,
-"mean": 0.141,
+"mean": 0.14,
 "done": true
 },
 {
@@ -23139,7 +23199,7 @@
 "flagged": 3,
 "broken": 0,
 "worst": 0.435,
-"mean": 0.174,
+"mean": 0.173,
 "done": true
 },
 {
@@ -23306,6 +23366,12 @@
 },
 {
 "id": "dhammapada-024",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-025",
 "language": "Pali",
 "clips": 0,
 "group": "no-audio"
@@ -25371,8 +25437,14 @@
 {
 "id": "baran-kozel-volki-i-medved",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 46,
+"group": "listened",
+"checked": 46,
+"flagged": 0,
+"broken": 0,
+"worst": 0.1,
+"mean": 0.009,
+"done": true
 },
 {
 "id": "sinuhe-01",
@@ -25615,6 +25687,18 @@
 "group": "no-listener"
 },
 {
+"id": "kuritsa-i-petukh",
+"language": "Russian",
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 1,
+"broken": 0,
+"worst": 0.267,
+"mean": 0.022,
+"done": true
+},
+{
 "id": "orel-i-vorona",
 "language": "Russian",
 "clips": 14,
@@ -25625,6 +25709,12 @@
 "worst": 0.036,
 "mean": 0.017,
 "done": true
+},
+{
+"id": "yorsh-shchetinnikov-a",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
 },
 {
 "id": "puzyr-solominka-i-lapot",

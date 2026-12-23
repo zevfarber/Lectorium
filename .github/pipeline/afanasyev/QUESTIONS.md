@@ -219,3 +219,9 @@
 - Quotation marks are unbalanced in two places (pp. 75 and 76) and are kept as printed; златогривая and золотогривая, «прижогъ-припалилъ» and «прижогъ, припалилъ» stand side by side in the print and are kept.
 - The footnote on «достаньте мнѣ ее.» (p. 79) is recorded on «достаньте», because «ее» also stands in an earlier sentence of the part.
 - English titles are provisional.
+
+## 2026-12-23 · sivka-burka-1 published
+- «Не я ли дуракъ?» (p. 76) and «Да не я ли дуракъ былъ?» are taken as ‘Wasn’t it me, the fool?’, since the brothers’ reply is about the horse; the note gives the other reading, ‘Am I not a fool?’.
+- «какъ листъ передъ травой»: translated word for word; the note says that the picture is not clear and what its force is.
+- «всю избу освѣтилъ» (p. 77): the tale does not say what shines; the note says that it seems to be the place where the ring struck.
+- The stress of жеребей is not settled, so its glossary entry carries none. «кличь» has the modern spelling клич.

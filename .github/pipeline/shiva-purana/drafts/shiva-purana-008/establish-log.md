@@ -35,3 +35,9 @@
 
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-008` → PINNED shiva-purana-008 ce2d9ff60d31
+
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0249–n0252; both places below then checked a second time by another reader. Corrected and re-pinned:
+- v. 7 `नुतोहं` (n0249), not द्रुतोहं: a clear नु, neither द्रु nor स्तु. The doubt is settled and the translation changed ('praised', not
+  'swiftly'); what review.md says about v. 7 no longer applies.
+- v. 11 `विष्णुना मया` (n0250), not विष्णुना सह: म and या, blotted but clear. The translation changed with it.

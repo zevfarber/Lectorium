@@ -323,3 +323,8 @@
   - «насыпалъ три закрома большущіе»: "This page is smeared in our scan; «насыпалъ», «закрома» and «большущіе» are read from their outline and the sense, not letter by letter."
   - «извелъ»: "The page is smeared in our scan, and the first two letters of «извелъ» are not certain."
   - «хлопнетъ»: "The page is smeared in our scan: «хлопнетъ» ‘gives one clap’ is the likelier reading, but «хлопаетъ» ‘claps’ cannot be excluded."
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-c-1 published
+- The five doubtful words of p. 114 stand in the text with the agreed notes (units 51, 65, 69); «пребываетъ» is noted in 53 and 60. The question about the Munich copy (above) is still open.
+- Modern line and voice: «перье» → перьё (stress taken as in звѣрьё; the print has no dots), «ножемъ» → ножом; «куды», «птичее», «божіимъ», «смертію», «помочи», «морю-окіану», «куда не шелъ», «пребываетъ» keep their form.
+- «выходилъ» (unit 40) is вы́ходилъ ‘got by walking’; the voice gets no stress marks and may say выходи́лъ. Worth a listen.

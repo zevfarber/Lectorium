@@ -57,7 +57,7 @@ def _pin(w):
 def sentence_ssml(s):
     """The printed words under their pins; a verse-line end is a 280 ms pause, as in the Hávamál reading."""
     lines = []
-    for ln in s["t"].split("\n"):
+    for ln in (s.get("say") or s["t"]).split("\n"):    # `say`: the same words with number words for Roman numerals
         out, pos = "", 0
         for m in WORD.finditer(ln):
             out += re.sub(r"[^\s.,;:?!—]", "", ln[pos:m.start()]) + _pin(m.group())

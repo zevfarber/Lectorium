@@ -78,7 +78,7 @@ U = [
  "Nalakh Yeyay Mala Chaho Nata Haa Yarat Shaa Riyyi Om Lakhav Vashar Yacho Lahach Kok Manad Ani Chaam Raha Yeyaz",
  "The seventy-two names, 21 to 40: Nalakh, Yeyay, Mala, Chaho, Nata, Haa, Yarat, Shaa, Riyyi, Om, Lakhav, Vashar, Yacho, Lahach, Kok, Manad, Ani, Chaam, Raha, Yeyaz.",
  None,
- "The print has יהו, a misprint for יחו, corrected here: ה and ח look alike. The three verses give יחו for no. 33 (the ח is from והחשך, 'and the darkness', in Exodus 14:20), and part 329 explains the name in that form; but the list in part 263 has יהו too, and there it was left as printed. ירת, no. 27, looks like a word from ירש, 'to inherit', and אני, no. 37, is the ordinary word for 'I', but here they are only letters of the verses.", {"nmw": "נלך ייי מלה חהו נתה האא ירת שאה ריי אום לכב ושר יחו להח כוק מנד אני חעם רהע ייז".split()}),
+ "The print has יהו, a misprint for יחו, corrected here: ה and ח look alike. The three verses give יחו for no. 33 (the ח is from והחשך, 'and the darkness', in Exodus 14:20), and part 329 explains the name in that form; the list in part 263 has the same misprint, corrected there too. ירת, no. 27, looks like a word from ירש, 'to inherit', and אני, no. 37, is the ordinary word for 'I', but here they are only letters of the verses.", {"nmw": "נלך ייי מלה חהו נתה האא ירת שאה ריי אום לכב ושר יחו להח כוק מנד אני חעם רהע ייז".split()}),
 ("ההה מיך וול ילה סאל ערי עשל מיה והו דני החש עמם ננא נית מבה פוי נמם ייל הרח מצר",
  "הָהָה מִיךְ וָוָל יָלָה סָאָל עָרִי עֶשָׁל מִיָּה וְהוּ דָּנִי הָחָשׁ עַמַם נַנַא נִית מְבָּה פּוֹי נַמַם יְיַל הַרַח מְצַר",
  "Haha Mikh Vaval Yala Saal Ari Eshal Miyya Vehu Dani Hachash Amam Nana Nit Mebah Poy Namam Yeyal Harach Metsar",

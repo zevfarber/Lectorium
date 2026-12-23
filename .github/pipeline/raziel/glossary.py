@@ -14947,7 +14947,7 @@ G = {
  "ויט": "וַיֵּט — and he bent, stretched out; also in Exod 14:21, 'and Moses stretched out (his hand)'",
  "וכך": "וְ + כָּךְ — and thus, and so (וְ + כָּךְ); also וָכָךְ in כך וכך, 'so and so, such and such'",
  "וראש": "וְרֹאשׁ — and head — וְ + רֹאשׁ; also וָרֹאשׁ — and beginning (ראש וסוף וראש, part 369)",
- "יחו": "יַחוֹ — one of the seventy-two three-letter names of God (no. 33; vowels a guess); in part 369 the print has יהו by mistake",
+ "יחו": "יַחוֹ — one of the seventy-two three-letter names of God (no. 33; vowels a guess); in parts 263 and 369 the print has יהו by mistake",
  "סאל": "סַאֵל — one of the seventy-two three-letter names of God (no. 45; vowels a guess); voiced סָאָל (Saal) in part 369",
  "עשל": "עַשַׁל — one of the seventy-two three-letter names of God (no. 47; vowels a guess); voiced עֶשָׁל (Eshal) in part 329",
  "מצר": "מִצַּד — read מצד, from the side; also מַצַר — one of the seventy-two three-letter names of God (no. 60; vowels a guess); voiced מְצַר (Metsar) in part 330",

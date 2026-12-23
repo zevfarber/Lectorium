@@ -3813,3 +3813,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Archive, a small mark: P1361L04, over the alif of مَا in مَا قَدْ the print has a hamza-like sign with a sukūn-like mark, which the archive leaves out. It has no meaning there; nothing was changed.
 - Kept as printed and noted: السعيدان, وابوعيسى, وارادان, واريدان, ياجارية, يارشأ joined; درارى; انثنا; القلوب without its last vowel.
 - Nothing waits on the owner. Night 417 is next.
+
+## Night 417 (P1362L12–P1363L14, drafted and reviewed 2026-12-23, unattended)
+- No corrections in `emend.json`.
+- Verse pointing that looks wrong, checked on the 600 ppi scan, clear there, kept as printed and noted: ظَعْنَ (ẓaʿana), قَبَابِهِمْ (qibābihim), اَحْفَظُ (aḥfaẓa, after كن), قُرْبُ after اَنَّ in the last verse (qurba; the verse before has it right), نَافِعِ without tanwīn. Also bare of a last vowel: خِيَام, تُرْضِيْه, لِلْوُدّ; the ب of بكلّ and بنافع. جَهَارًا has its two fatḥas apart, over the ر and over the alif; read as one tanwīn. يَشْفِ is printed active; the line is better known with the passive.
+- Decided meanwhile: اكلة read as 'curtains', a plural of killa (the usual one is kilal), after تستروا and with الديباج. الصغير after Zurzūr read as 'the Younger'; no source for this singer was found. اغيّر الكلام read as 'change the words', that is, sing another kind of poem.
+- Persons: Diʿbil's satires on the caliphs, al-Maʾmūn included, were checked in an online reference article. The verses وقد زعموا and بكلّ تداوينا were found under Ibn al-Dumayna in an online collection of his poems; a popular quotation page gives all three lines to Majnūn. The note names both.
+- Kept as printed and noted: السعيدان, ابوعيسى, اباعيسى as one word.
+- Nothing waits on the owner. Night 418 is next.

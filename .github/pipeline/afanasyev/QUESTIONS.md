@@ -578,3 +578,10 @@
 ## 2026-12-23 · ne-lyubo-ne-slushay (no. 4) published
 - For the voice, when audio resumes, worth a listen, since the printed accents are not in `say`: «Доро̀гой-то» may be read дорого́й (unit 13); «ѝзъ лѣсу» and «до́ смерти» may lose the stress on the preposition (units 32, 23); «попадали» must be попа́дали (unit 9); «медку» is медку́ (unit 40). Folk forms kept in `mt`: бойсь, испустя, просторной, колодязя, бедной, самой.
 - Not confirmed in a dictionary: натюкаться ‘get tipsy’ (unit 9), порастрясти (unit 13), валять ‘tear along’ (unit 35); all from the sense.
+
+## 2026-12-23 · narodnye-anekdoty (no. 1) established
+- Split decided meanwhile: four parts, each a run of whole anecdotes (a–b, c, d–i, k–aa); one part for each letter would give twenty-four texts, most of them two to five sentences long.
+- Corrected as misprints: «ты насъ.»» (p. 11, a closing quotation mark that nothing opened); «я со жгу» for «я сожгу» (p. 15, a hyphen lost at the line end); «кажется. дорого» for «кажется, дорого» (p. 17).
+- Decided on enlargements: «на гумно» (p. 15), last letter filled in, could be е; «Ни, человиче!» (p. 7), a comma with a speck over it, not a semicolon; «лучше бъ» (p. 17) without a hyphen; the reflexives вздумаласъ, случилосъ, сдѣлаюсъ and so on really have ъ.
+- Left out: the stop after the footnote marker at «мордзвина! ²).» (p. 14), which belongs to the marker.
+- «Хохолъ», the old mocking name for a Ukrainian, and the jokes at the cost of Gypsies, Chuvash, Mordvins, Tatars and Mari (Cheremis) are translated as they stand, with a plain note.

@@ -470,3 +470,8 @@
 - The print sets single letters in italic to mark dialect sounds («узялъ», «хфунтъ», «посылаить», «Доклада̀ють», «отвѣчаеть», «дочерю», «страженіе», «вгодно» …): these forms are kept and are not misprints; the italic itself is recorded in the source comments, not in the text.
 - Kept as printed: «накормила-напоила» at a line end (p. 182; perhaps a lost comma); «сдѣлалъ-таки-сдѣлалъ»; «тоже» for то же (p. 182); «думаетъ;» and «царицу;» in the footnote.
 - English title is provisional.
+
+## 2026-12-23 · tsarevich-i-ego-sluga-1 (no. 37, part 1)
+- Dialect forms keep their shape in the modern line and in the voice: узял, хфунт, посылаить, приказываить, отвечаеть, стережёть, гонить, докладають, поиман, сваво. The exception is «у(въ)», read «в» (key «увъ», with its own override for the word clip).
+- «се́мъ-ка» stays «сем-ка» (dictionaries have сём-ка); «израненые» is modernised as израненные.
+- Stresses given from the forms, not found in a dictionary: назва́нник, упутля́ть, нака́тинка, присове́тать, мудёр.

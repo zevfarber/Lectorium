@@ -504,3 +504,10 @@
 - Stresses found in no source consulted: снопу́ха, сту́кот, осо́бливо, промоли́ться, забе́гать. Worth a listen, with «дьявола̀» (nom. pl.; the voice may say дья́вола).
 - Zyryanov’s patronymic, dates (1830–1884) and the words about him in the note to unit 37 rest on general knowledge.
 - The provisional English title is kept.
+
+## 2026-12-23 · chudesny-yashchik (no. 41) established
+- Corrected as a misprint: p. 198 «возьми вонъ ту карету; какъ только сядешь — зашшурся. «Нашъ парень …»: the « stands where the master’s words are over, and they have no marks of their own; read «возьми … зашшурся.» Нашъ парень ….
+- Decided on enlargements: «всякѝ» (p. 198, second time) has a grave, set between к and и and given to и; the first «всяки» (p. 197) has only a speck over с; «послѣ̀дѣ» grave; «яшшичокъ» (p. 200) with шш, not щ; no dash after «началъ» (p. 199).
+- Least certain word: «шшили» (p. 199, first word), nearly a solid block of ink; read from the widths of the letters and the sense.
+- The spelling by ear is the recorder’s (Zyryanov, as in no. 40) and is kept; the bracket in «очуд(т)ился» is the print’s own. «его» once beside «ево», and «прикажетъ» (p. 199) beside «прикажите» (twice), are as printed.
+- English title is provisional.

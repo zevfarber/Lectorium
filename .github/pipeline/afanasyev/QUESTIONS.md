@@ -164,3 +164,7 @@
 ## 2026-12-23 · kobylyachya-golova published
 - «оконецы» is read as the window-shutter (віконниця) and marked in the note as most likely; the form is not in Hrinchenko.
 - The tale is Ukrainian but is read by the Russian voice, as the Ukrainian passages of lisichka were; the first note and the `source` line say so. To decide: should wholly Ukrainian tales get a Ukrainian voice?
+
+## 2026-12-23 · starukha-govorukha (no. 43, pp. 131–132) established
+- «заболитъ» (p. 131): a short stroke stands over the т, perhaps the accent of «заболи́тъ» set one letter late; left out, since it stands over no vowel.
+- «бѣжи» (p. 131): the ж is an italic letter from another fount; read as ж.

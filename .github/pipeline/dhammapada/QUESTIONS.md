@@ -126,3 +126,7 @@ Decided meanwhile: nothing published is changed (a run does not reopen a publish
 
 ## 2026-12-23 · dhammapada-026 (draft) — vv. 389, 390, 396, 398
 - v. 389: nāssa is read as na + assa, "not on him" (commentary), and tato dhi as "more shame than that"; Fausbøll's Latin has "then". v. 390: l and i follow the commentary ("no small gain"; hiṃsamano, "the mind bent on harm", for the printed hiṃsamaṇo). v. 396: the v of vāhaṃ is read as va, "indeed" (or vā, "or"; 1900 cāhaṃ, "and I"). v. 398: sahanukkamaṃ is given as "with all that goes with it", after Fausbøll's own guess and the commentary (the cord with its train of anusayas, dormant tendencies). The notes tell all of this. Zev: keep?
+
+## 2026-12-23 · dhammapada-027 (establish) — the book's end matter (1855 pp. 75–76)
+- After v. 423 and "Brāhmaṇavaggo chabbīsatimo." Fausbøll prints three verses naming the 26 chapters ("Yamakaṃ, appamadaṃ, cittaṃ …"), the line "Dhammapadaṃ niṭṭhitaṃ." ("the Dhammapada is finished") and, on p. 76, verses counting the verses of each chapter and a closing blessing. He says (p. 435) that manuscript A has them, B does not and that they are a later addition. Decided meanwhile: left out, since the part is vv. 404–423 and the chapter's closing line. Zev: add them as a short closing part?
+- Spellings Fausbøll himself withdraws in his notes: v. 407 sāsapor iva → sāsapo-r-iva (p. 430), v. 418 ca aratiñ → cāratiñ (p. 433). Decided meanwhile, as in 026: t keeps the 1855 print and the notes say so. Zev: keep?

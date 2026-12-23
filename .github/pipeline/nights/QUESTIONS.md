@@ -3989,3 +3989,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1393L10 علي بنتي has two clear dots below; it is ʿalā, 'to'.
 - ابن with its alif before الوزير: Ḥasan keeps his tanwīn, Ḥasanin ibni al-wazīri, since al-wazīr is a title and not a father's name.
 - Nothing waits on the owner. Night 433 is next.
+
+## Night 433 (P1394L04–P1396L03, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1396L03 شهرزاد → شهرزاد الصباح. The dawn formula lacks its subject and its rhyme-word; the scan has no gap and no trace of it. No other word fits, so it is supplied, and the note says so. P1397L22 (Night 435) lacks it too and should be treated the same way.
+- P1395L02 ترضو is kept, read tarḍaw: a spoken form without -na, and a missing silent alif, which is a spelling habit.
+- P1395L06 فقالو اله is a wrong word division of فقالوا له. Kept as printed, under the rule on word spacing, with a note.
+- P1394L09 فشوروا is read shūrū, a spoken command from shāra; shawwirū, form II, is possible, and the note gives it.
+- P1395L09 استرضوا عنك is read istarḍaw, 'are well pleased with you', in the sense of raḍiya ʿan. The Classical sense, 'try to please', does not fit.
+- P1395L18 فواتح سبع: the print has no alif for sabʿan, so the word is pointed sabʿa without tanwīn.
+- P1394L08 لا شاوركم is li-ushāwirakum, divided as the print divides it.
+- حسن ابن الوزير is pointed Ḥasanin ibni al-wazīri, as in Night 432 (the draft had Ḥasani). The draft of Night 434 should follow.
+- Nothing waits on the owner. Night 434 is next.

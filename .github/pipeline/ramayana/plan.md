@@ -102,9 +102,9 @@
 | ramayana-096 |  |  | published |
 | ramayana-097 |  |  | published |
 | ramayana-098 |  |  | published |
-| ramayana-099 |  |  | todo |
-| ramayana-100 |  |  | todo |
-| ramayana-101 |  |  | todo |
+| ramayana-099 |  |  | established |
+| ramayana-100 |  |  | established |
+| ramayana-101 |  |  | established |
 | ramayana-102 |  |  | todo |
 | ramayana-103 |  |  | todo |
 | ramayana-104 |  |  | todo |

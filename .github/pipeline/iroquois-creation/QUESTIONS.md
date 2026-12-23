@@ -37,3 +37,5 @@
 - 2026-12-23, part 07, 293.1–293.2 and 294.14 (units 23, 50): the Mohawk does not say outright which twin is speaking. The English leaves it open and the notes say so. Nothing needed from you.
 - 2026-12-23, part 08, 302.11 (unit 72): the verb for making the animals has -shakoti-, "they … them"; Hewitt translates "he", and the next sentence has one maker, the Sapling. We follow the form
   ("they made the animals"), as in part 07 unit 65; the note gives both and says it is uncertain. Nothing needed from you.
+- 2026-12-23, part 08, 298.11 (unit 21): a first letter read as e is c (tciʼtĕñʼˊăʻ, "bird"; the word stands six times in parts 09–10 with c). Corrected in the text, the story and the glossary;
+  part re-pinned. The meaning does not change. Nothing needed from you.

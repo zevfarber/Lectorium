@@ -103,3 +103,11 @@ Measured as in parts 04–06 (ce.py): foot of the dot above the foot of the arc 
 | 300.3 teia- (e) | 7 | 6 |
 
 General: the feet of pp. 291, 293 and 297 are faint; an inner stress mark whose space is there is supplied, a mark at the end of a word is not, unless the row above says so. The tails of commas are mostly lost in this scan; a comma is written where the lower dot is broad or tailed and the next word is lower case.
+
+## Correction after pinning: c or e
+
+Found while parts 09–10 were settled: the same word stands six times there with c. Here the first dot is small, round and detached (9 above the foot of the arc / 5 high / 3 wide), as in the c of 305.8 (9 / 5 / 4), while the e of the second syllable has 6 / 4 joined lower. Both readers had read e.
+
+| line | was | now |
+|---|---|---|
+| 298.11 | teiʼtĕñʼˊăʻ | tciʼtĕñʼˊăʻ |

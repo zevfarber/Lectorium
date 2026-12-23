@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 16:51 UTC_
+_Last changed: 2026-12-23 16:53 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -58,11 +58,11 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 44 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 45 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 457 nights published. Last log line: 2026-12-23T16:48Z (unattended, extra run) · archive correction, P1440L13 طَعْمَهُ → طَعْمُهُ: a broken ḍamma, read on a 1500 dpi zoom; pp1434-1441 gate PASS · N
+- **The Thousand and One Nights** — in progress: 459 nights published. Last log line: 2026-12-23T16:50Z (unattended, extra run) · Night 460 (P1442L14–P1444L15, 45 lines) · 32 units, 1 of verse (2 lines) · nothing skipped · 504 tokens · 1 slice, c
 
 ## Not on any queue, not finished
 

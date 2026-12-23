@@ -277,3 +277,11 @@
 - «чудно» (p. 109) is read as чудно́ ‘odd’; the print has no stress, and the voice may say чу́дно.
 - Modern line and voice: «перейдти» → перейти, «о̀-земь» → оземь; «осьмнадцать», «завтраму», «на встрѣчу», «На утро», «не доста̀ло», «Вдарился» keep their form.
 - The glossary gives догонщикъ and the past plural погнались without a stress: none could be confirmed.
+
+## 2026-12-23 · nikita-kozhemyaka (no. 20), malchik-s-palchik (no. 21), khitraya-nauka (no. 22) established
+- Split decided meanwhile: khitraya-nauka-1 (to «и пошли они себѣ домой.», p. 93), -2 (from «Шли-шли, и видятъ» to the collection line, p. 95).
+- Corrected as misprints: «отонру» (p. 89); «оставатѣся», «повыше, всѣхъ» (p. 91); «внрямь» (p. 93); «дочка сказываетъ», «Где-же», «серно» (p. 95).
+- Decided on enlargements: «отонру» and «внрямь» have a cross-bar, н; the last letter of «ѣдетъ» (p. 93) is a damaged ъ, not ѣ; the stroke by «ушла» (p. 85) is a stray, because it stands high over the л and not over the а (it could also be a displaced accent, «ушла̀»).
+- Kept as printed: «напаскудѣлъ» (p. 88); «Мальчикъ съ-пальчикъ» once without its first hyphen (p. 89: the correction would change the number of words, which the check refuses, so the note says it); «моря Кавстрійскаго» (p. 86; no sea of that name was found, and the word may be corrupt); the acute on «прохо́дить» (p. 92).
+- «ударилаль» (footnote 3 of khitraya-nauka-1) is a misprint for «ударилась»; footnotes are quoted in the notes, so the note must say so.
+- English titles are provisional.

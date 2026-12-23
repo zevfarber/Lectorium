@@ -225,3 +225,11 @@
 - «какъ листъ передъ травой»: translated word for word; the note says that the picture is not clear and what its force is.
 - «всю избу освѣтилъ» (p. 77): the tale does not say what shines; the note says that it seems to be the place where the ring struck.
 - The stress of жеребей is not settled, so its glossary entry carries none. «кличь» has the modern spelling клич.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya (no. 23), variant a established in three parts
+- Split decided meanwhile: -a-1 (to «на переднемъ дворѣ.», p. 98), -a-2 (from «Взялъ царь сундучки» to «стали пиръ пировать.», p. 102), -a-3 (to the end of the variant, p. 105). Variants b and c are listed as one part each; each is about as long as two of these, so they may be split when they are established.
+- The two readings differed in three places: «раепростился» (p. 98) and «распроеи» (p. 100) have an е in the print and are misprints for с; «дѣ̀вицей» (p. 103, first time) has a real accent.
+- Corrected as misprints: those two, «Висилиса», «Висилису» (p. 102), the turned mark in «ронишь?«» (p. 99), «Пускай попариться!» (p. 103), and the full stop for the question mark in the eagle's third «небось испужался» (p. 97). The last one could also be left as printed.
+- Decided on enlargements: «что́ старика» (p. 103) has an acute, «что̀ старца-попа» (p. 104) a grave; the tick over «берегъ» (p. 101) is a speck.
+- P. 114 of the print (PDF 299, variant c) is smeared sideways in our scan. The words that stay uncertain there must be marked when -c is established; another copy of the 1861 printing would settle them.
+- English titles are provisional.

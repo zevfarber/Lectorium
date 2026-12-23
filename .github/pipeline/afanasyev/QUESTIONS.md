@@ -368,3 +368,8 @@
 ## 2026-12-23 · tsar-medved-1 (no. 28) published
 - «Иванъ-царевича» (unit 68) is kept as printed, with a note. «въ поднебесьи», «изъ-за облакъ», «въ конецъ», «пожалуста» keep their form in the modern line; «ростутъ» → растут, «обжогъ» → обжёг.
 - «какими судьбами» (45, 61): the phrase keeps the older stress судьба́ми; the voice gets no stress marks and may say су́дьбами. «весь домъ выходилъ» (29) is вы́ходил, and the voice may say выходи́л. Worth a listen.
+
+## 2026-12-23 · tsar-medved-2 (no. 28) published
+- The editor’s cut in the bull’s name is kept: «др....нокъ» (five points in unit 14, no hyphen in unit 12). Nothing is filled in; the voice will read the two halves («др», «нок»). Worth a listen.
+- «Нѣтъ близко!» (16) without a comma, and the quotation marks that change sides (8–11), are kept. «въ заперти», «въ очью̀», «подавну», «позадь», «доселева» keep their form in the modern line; «выростетъ» → вырастет.
+- The note to unit 85 (Afanasyev’s birth in 1826 in the province of Voronezh, his childhood in Bobrov, and that he took down few tales himself) rests on general knowledge.

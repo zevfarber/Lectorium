@@ -285,3 +285,9 @@
 - Kept as printed: «напаскудѣлъ» (p. 88); «Мальчикъ съ-пальчикъ» once without its first hyphen (p. 89: the correction would change the number of words, which the check refuses, so the note says it); «моря Кавстрійскаго» (p. 86; no sea of that name was found, and the word may be corrupt); the acute on «прохо́дить» (p. 92).
 - «ударилаль» (footnote 3 of khitraya-nauka-1) is a misprint for «ударилась»; footnotes are quoted in the notes, so the note must say so.
 - English titles are provisional.
+
+## 2026-12-23 · nikita-kozhemyaka published
+- «моря Кавстрійскаго» (p. 86) is kept: the letters are clear in the print, no sea of that name is known to us, and the note says that the word may be corrupt. The glossary entry has no stress.
+- «зміиной» keeps its и in the modern line (змииной): the print’s bookish form, beside «змѣй».
+- Kiev, not Kyiv, in the English of a Russian tale of 1861; the glossary gives both.
+- Order: morskoy-tsar-i-vasilisa-premudraya-c (order 71) comes before this tale and is not yet pinned or drafted; p. 114 of the print is smeared in our scan. It was passed over in this firing, not blocked, and nothing of it is left out for the reader: the library shows the tales in the order of parts.json, so it will take its own place.

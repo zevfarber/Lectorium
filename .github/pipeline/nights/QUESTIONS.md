@@ -4433,3 +4433,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words set without a visible gap are joined, as before (عدوالله, لايخرج, اريدان, ارمنك, اذقرع, السعيدان, فمازال, ومازال, يدعولك, الّاسجادة, لاعليك, اتريدان, اوندعولك). Where the gap falls inside a word the words are given whole (قد امكن, دعا ربه, لاهل, اناسا ينتظرون, فسِرْ راشدا). The heading ومما يحكى (P1466L11) and شهر زاد are archived spaced, as earlier ones are.
 - The signature mark at the foot of p. 1471 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 470 (P1465L06–P1467L10, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on pp. 556–557, حكاية الحجاج بن يوسف مع الرجل الصالح. The `part` line names both tales.
+- No misprint corrected. Kept as printed, with a note or in the gloss: the verse marks in مَنكَ, مُنِعْتْ (a very small ring, perhaps a broken ḍamma; the metre needs muniʿtu), فُوأَدِيْ, لَحْظَةً, مُفْرِدًا; رايحة for rāʾiḥa; وتوضئا; words run together. بِغْيَتيْ is not a slip: bighya stands beside bughya.
+- Our readings: P1466L15 فامر and واحضر as passives (umira, uḥḍira); iqtiṣādī as ‘my aim’; nuqṣān as the chair's being flawed, not absent.
+- Looked up: Talmud, Taʿanit 25a (sefaria.org); Qurʾān 4:69, 7:54 (alquran.cloud). From general knowledge: al-Ḥajjāj's death in 714, ḥanūṭ, murīd and murād in Sufi use, bighya and iqtiṣād. The metre was scanned by drafter and reviewer. No author found for the poem.
+- Nothing waits on the owner. Night 471 (from P1467L11) is next.

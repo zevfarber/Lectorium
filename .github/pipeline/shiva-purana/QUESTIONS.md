@@ -233,3 +233,7 @@
   Irregular, told in the note: v. 4 समायांतं with a neuter; v. 5 the double avagraha; v. 8 जातसाध्वसाः against v. 7; v. 28 नृत्यमान-, शतशो उद्यत-; v. 30 बुभुजुः (the print's own footnote: परस्मैपदमार्षम्); v. 33 यं for यद्.
   Run together: vv. 11, 18, 30, 33.
   Sense uncertain, marked "[?]": v. 16, v. 21, v. 30 वटा- (a sort of bird in Monier-Williams).
+- 2026-12-23 · shiva-purana-047 (Kumāra 8): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 44 जघांनासुरम् → जघानासुरम्; v. 49 तश्च → तं च (most likely; translated so); v. 51 महावीरा → महावीरो. The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 2 no word for "struck"; v. 35 सुमहत्कोपं and v. 48 सिंहनादं महत्कृत्वा; v. 37 the accusative रणम् (or taṃ raṇam, "that battle"); v. 39 ह्वासीत्; v. 52 बलवानुभौ.
+  Wrongly divided or run together: vv. 10, 17, 18, 28.
+  Sense uncertain, marked "[?]" in the note: v. 24 न वाच्यस्ते, v. 26 स्वामिवर्जिताम्, v. 39 ह्वासीत्.

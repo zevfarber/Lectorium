@@ -36,7 +36,7 @@
 | shiva-purana-030 |  |  | published |
 | shiva-purana-031 |  |  | published |
 | shiva-purana-032 |  |  | published |
-| shiva-purana-033 |  |  | todo |
+| shiva-purana-033 |  |  | blocked |
 | shiva-purana-034 |  |  | todo |
 | shiva-purana-035 |  |  | todo |
 | shiva-purana-036 |  |  | todo |

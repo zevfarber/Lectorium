@@ -267,3 +267,8 @@
 - «не причинилъ бы зла какого» (p. 103) is read as a fear (‘I’m afraid he may …’).
 - «рѣка медовая» (p. 104) is ‘of honey’; it could be ‘of mead’, but the Water Tsar drinks сыта, honey-water.
 - «Пускай попариться!» (p. 103) is corrected as a misprint for попарится.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-b-1 published
+- Modern line and voice: «поровнялся» → поравнялся, «серебреный» → серебряный, «расчитаться» → рассчитаться (spelling only); «верстъ» → вёрст, «зернушко» → зёрнушко.
+- «камѐнья» (p. 108) is stressed каме́нья by the print, but variant c prints ка̀менья; the voice reads the line without accents. The glossary headword каменье has no stress.
+- zhuravl-i-tsaplya, unit 6: «верстъ» had no ё in the modern line and the voice; corrected to вёрст with the new override (that one word; nothing else in the file changes).

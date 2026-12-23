@@ -229,3 +229,7 @@
   Irregular, told in the note: v. 11 दीनानाथ, -विदब्रह्मा-; v. 12 -नाथो प्रभुः; v. 18 the genitive विघ्नकारिणाम्.
   Wrongly divided or run together: vv. 8, 14 (not in the note), 23.
   Sense uncertain, marked "[?]": v. 1 सूतिकाम् (taken as su-ūtikā, "fine play", with महोति- of 042; so too महासूतिकरो, v. 28), v. 14 सदक्षमानः (or sa dakṣamāṇaḥ), v. 15 वरार्च्यः, v. 20 निवेशसकलाऽवनः, v. 29.
+- 2026-12-23 · shiva-purana-046 (Kumāra 7): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 1 बभूबुर् → बभूवुर्; v. 2 कुर्वतो → कुर्वंतो; v. 10 -अंवुद- → -अंबुद-; v. 11 वल्गुन- → वल्गन-; v. 16 महाग्रभैः → महाप्रभैः (most likely; translated so); v. 29 असृङ्वहाः → असृग्वहाः. Perhaps: v. 9 सुरैर् of Tāraka's men; v. 21 वनोपमे → घनोपमे (translated as printed). The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 4 समायांतं with a neuter; v. 5 the double avagraha; v. 8 जातसाध्वसाः against v. 7; v. 28 नृत्यमान-, शतशो उद्यत-; v. 30 बुभुजुः (the print's own footnote: परस्मैपदमार्षम्); v. 33 यं for यद्.
+  Run together: vv. 11, 18, 30, 33.
+  Sense uncertain, marked "[?]": v. 16, v. 21, v. 30 वटा- (a sort of bird in Monier-Williams).

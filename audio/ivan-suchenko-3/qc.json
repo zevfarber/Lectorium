@@ -1,0 +1,46 @@
+{
+ "story": "ivan-suchenko-3",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 73,
+ "generated": "2026-12-23T18:25:27Z",
+ "status": "residue",
+ "rerolled": [
+  50,
+  72
+ ],
+ "failed": [
+  {
+   "wer": 0.6,
+   "cpc": 0.0862,
+   "heard": "Приходят они в четвером донары.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 3,
+   "said": "Приходят они вчетвером до норы;"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Бица",
+   "fail": true,
+   "i": 10,
+   "rerolls": 3,
+   "said": "— Биться!"
+  },
+  {
+   "wer": 0.375,
+   "cpc": 0.0715,
+   "heard": "А столько сколько нужно людям, что победно варить.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 3,
+   "said": "— А столько, сколько нужно людям, чтоб обед наварить!"
+  }
+ ],
+ "residuePct": 4.11
+}

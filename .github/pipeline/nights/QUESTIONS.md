@@ -4009,3 +4009,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks and strokes not taken as marks: P1402L02 beside the shadda of غُصْنِيَّةٌ, L03 over قَمِيْصِهَا; P1403L02 over the د of لسيدها, L12 over the first alif of واللغة, L13 over المساحة; P1404L15 over وان; P1405L02 over الخليفة, L03 after عرفت, L09 over the ب of بتأدّبه, L17 on the ط of استطاع, L19 two over the د of يهد; P1406L12 under ايها; P1407L07 over the ص of اصابع; P1409L01 on the ع of عند and over its د, L23 under اجنبية. The small upright inside a final ى is not recorded (P1402L03 عَلى), as before; P1402L06 مَضٰى has its small alif above.
 - Words set without a visible gap are joined, as before (e.g. السعيدان, فماكان, قليلاحتى, يقذفهالله, القبلةقالت, قالتالتسمية, الطاعةقالتالاعتراف, صلىالله, and in verse لَاتَفْعَلِىْ). P1402L17 ما له has a visible gap; both readers had joined it.
 - Nothing waits on the owner.
+
+## Night 434 (P1396L04–P1397L22, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1397L22 زادفسكتت → زاد الصباح فسكتت, as at the end of Night 433. The scan has no gap and no trace of the word.
+- P1397L10 وصار يسيرا is clear on the scan and kept. It stands for وسار يسيرا, 'and he went a little way', or وصار يسير, 'and he went on walking'; the first is translated, and the note gives both.
+- P1396L22 واعملوا له القراأٰت is read aʿmalū, form IV used for Classical ʿamilū, as in Night 270 (P1035L21). The draft had called it a possible slip.
+- P1396L22 رحمه is raḥma with ه for ة, kept and noted.
+- P1396L10 and P1397L01 الملك is read mulk, 'kingship', after taqlīd and istaqalla bi-; the print points neither.
+- P1396L05 الملك حسن is accusative with no alif, so Ḥasana without tanwīn. حسن ابن الوزير is Ḥasanun ibnu al-wazīri, as in Nights 432–433.
+- The new tale has no heading but ومما يحكى; its title is taken from the running title of P1397.
+- The note on eating snakes was checked: the Ḥanafī, Shāfiʿī and Ḥanbalī schools forbid it, the Mālikī school allows it.
+- Nothing waits on the owner. Night 435 is next.

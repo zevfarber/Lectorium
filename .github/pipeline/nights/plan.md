@@ -684,6 +684,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 472 | P1469L01–P1470L05 | published 2026-12-23 (unattended), 18 sense units (1 of verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +48 glossary entries, 24 extended; one misprint corrected. Nothing skipped. The Righteous Man and the Smith, continued |
 | Night 473 | P1470L06–P1472L22 | published 2026-12-23 (unattended), 38 sense units (2 of verse), drafted by the orchestrator in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +105 glossary entries, 63 extended; no misprints. Nothing skipped. The Righteous Man and the Smith ends / The Devout Man and the Cloud begins |
 | Night 474 | P1473L01–P1474L18 | published 2026-12-23 (unattended), 27 sense units (1 of verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +85 glossary entries, 22 extended; one misprint corrected. Nothing skipped. The Devout Man and the Cloud ends / The Companion in ʿUmar’s Caliphate begins |
+| Night 475 | P1474L19–P1476L17 | published 2026-12-23 (unattended), 21 sense units (2 of verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +94 glossary entries, 27 extended; four misprints corrected. Nothing skipped. The Companion in ʿUmar’s Caliphate, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

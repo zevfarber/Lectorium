@@ -4485,3 +4485,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: لاقياله as li-aqyālihi, ‘to his chieftains’; رأس, ‘each head’, a chief or a person; الكوامن as men in hiding; بالغيب in the last verse left open in the note.
 - From general knowledge, not looked up, by drafter and reviewer alike: ʿUmar's dates, the qīrāṭ, khumāsī, the title qayl. No author sought for the verses, no older source for the tale.
 - Nothing waits on the owner. Night 475 (from P1474L19) is next.
+
+## Night 475 (P1474L19–P1476L17, drafted and reviewed 2026-12-23, unattended)
+
+- Four misprints corrected, each seen again on the 600 ppi scan (`emend.json`): P1475L10 النفص, فاحبّه; P1475L22 تربك; P1476L08 بلذ. فاحبّه is the least mechanical: a masculine verb before its feminine subject is possible, but the subject follows at once and the next verb is كلفت, so we take a t to have dropped out.
+- For the transcription: P1475L04, the first فاحمله shows a dot under the ح on the scan (فاجمله), smaller than the type’s own dots on that line, on a page with many specks. The archive’s فاحمله (marked low) is kept; the sense wants it.
+- P1476L06 فقال kept (the archive’s note suggests فقالت): the girl reports the prisoner’s words inside her own speech.
+- بطارقته is ‘his captains’ here; the shared entry said ‘patriarchs’, which is how Night 90 renders it. Night 90 was not touched; the entry now carries both.
+- Kept as printed and named in the notes: verse اللَّهُ, بِوَصْلَةٍ, الْكُرْبُ, تَغَلّقٍ, فَقَلْتُ, بالرَّحِيْلِ, غَيْر.
+- Not looked up: patricius, qarīḥa as a well’s first water, the bar on a non-Muslim guardian, the origin of mīl. No older source found for the tale, no author for the verses.
+- Nothing waits on the owner. Night 476 (from P1476L18) is next.

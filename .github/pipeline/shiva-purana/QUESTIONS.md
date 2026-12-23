@@ -37,3 +37,9 @@
   Likely but not certain, print kept; the translation follows the guess with "[?]" and the note says so: v. 10 रीतैश्च (नीतश्च),
   v. 8 नेत्रकस् (नेकशस्, i.e. 'nekaśas), v. 23 हाहापि नोत्र (हा पापिनोत्र). The established file differed
   from the print in six places (vv. 3, 8, 10, 16, 21, 23); corrected and re-pinned, see the part's establish-log.md.
+- 2026-12-23 · shiva-purana-016 (Satī 35): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 26 तकिं → तत्किं; v. 32 जन्मनि जन्मानि → जन्मनि जन्मनि;
+  v. 35 भविष्य ति → भविष्यति and v. 37 शक्ति र्मम → शक्तिर्मम (only the space). Probable, print kept and noted: v. 48 उद्युक्तं (उद्युक्तः).
+  The established file differed from the print in two places (v. 7 अजानतां, v. 41 असंहृत्यैव); corrected to अजानता and असंहत्यैव and
+  re-pinned, see the part's establish-log.md.
+  Sense uncertain, marked "[?]" and explained in the notes: v. 25 किं तत्तस्य व्यतिक्रमः, v. 27 second line, v. 29 first line, v. 41 परम्.

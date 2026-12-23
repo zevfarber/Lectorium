@@ -56,3 +56,13 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-016` pinned on the first run: `PINNED shiva-purana-016 34a2f2556925`.
 The proofreading pass against the images (n0266 ll. 3–16, n0267 all lines, n0268 ll. 1–13, with 3–8x checks of every repha/anusvāra and the spacing oddities) found no changes needed.
+
+## Correction at drafting (2026-12-23)
+Every line read again on n0266–n0268, doubtful places at 2–5x (the Nag 1986 reprint, alt-nag n0105–n0106, as a check). Two places in the
+established file did not match the print; corrected and re-pinned. These replace the entries above:
+- v. 41 `असंहत्यैव`, not `असंहृत्यैव`: no ṛ-hook on ह in either printing. It makes sense as printed (a-saṃhatya, "not having struck").
+- v. 7 `तत्त्वमजानता`, not `अजानतां`: what stands above the ता is a thin broken streak, not this fount's round anusvāra, and the Nag
+  reprint has nothing there. No misprint. (Confirmed at review on a zoom: two slanting specks, no dot.)
+Confirmed as printed: v. 32 `जन्मनि जन्मानि` (a misprint not listed above; Nag has जन्मनि जन्मनि), v. 26 `तकिं` (Nag तत्किं), v. 35 `भविष्य ति`
+(Nag भविष्यति), v. 37 `शक्ति र्मम`, v. 22 `कस्समर्थोस्ति` (Nag यस्-), v. 54 `संहितं` (both), v. 48 `उद्युक्तं` (both).
+The broken व of `विधातव्या` is in v. 24, not v. 22.

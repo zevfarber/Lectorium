@@ -173,3 +173,11 @@ Decided in part 10 (2026-12-23):
 - Swiwiʻkoˊwăʻ · Great Bluebird, in English as a name · tarakˊtarak "cricket" · kwēʻˊ kept as a cry.
 - -ʼwăʻ(h)r- + -k- + -he- · "come to eat meat" (l), "make their meat of" (i) · -nitsh- "thigh" (l), "leg" of the cricket (i) · -ʻnhoñˊt- "in the mouth" (l), "beak" (i).
 - -ʻser- "smell" · -skoñt- "roast" · -ʻseʻhar- "ashes" · -riʻhwăsˊt- "rebuke" · -ʻsisăʻt- "pestle", -ʼnikăʻˊt- "mortar".
+
+Decided in part 11 (2026-12-23):
+- Takwăʼăʻˊsăʻr, Tăʻhoⁿʻtaneˊkĕⁿʼ, Tsoniˊtoʻ (marks vary) · Spider, Hare, Beaver, in English as names.
+- -ʻhoñw- · "boat", not Hewitt's "canoe" · -tiˊtă- "get in(to a boat)" · -kawe- "paddle" · -ʻnhăʼtser- "helper", not "servant" · -ʻseriˊie- "cord".
+- -wĕñˊt- + -ot- · "day-is-breaking" · -roñˊʻhi- "sky" · -tkwatoñʻhwe- "dodge" · -ʻsereʻˊ- "chase" · -raˊtăʼn- "reach, come to stand on".
+- iăʼtewattchotˊhoʻs · "Where It Sinks Under" (the west) · tkaraʻkwiˊnekĕⁿʼs "Where The Sun Comes Out" (the east), as names; "sunset", "sunrise" elsewhere.
+- Roʻskĕⁿʼrakeʻteʼˊkowăʻ · "Great Warrior" (the sun) · Iethiʻsotˊhăʻ "Our Grandmother" (the moon) · karaʻˊkwăʼ "luminary" (l), "light" (i) only when said of the moon.
+- tĕⁿte- on a verb is "from there … will", not "again" · iăʼtateʼkĕñʼˊăʻ "they-are-brothers" (l), "his brother" (i).

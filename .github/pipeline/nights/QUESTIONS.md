@@ -4367,3 +4367,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: ayyu nominative, as predicate of anta; ḥaythu innahu; uʿammirahu (form II).
 - Looked up: the older telling of the Alexander tale in al-Ghazālī, Iḥyāʾ (archive.org text). From general knowledge: Qurʾān 18:83–98, 20:75, 25:24; Khosrow I's dates; the Greek legend of Alexander and the naked sages; the ṣaʿālīk. A source for the Anūshirwān tale was not found, and the note names none.
 - Nothing waits on the owner. Night 465 (from P1453L16) is next.
+
+## Night 465 (P1453L16–P1455L15, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on pp. 544–545, حكاية المرأة الصالحة زوجة القاضي في بني اسرائيل; the English is shortened. The `part` line names both tales.
+- One printed vowel corrected: P1454L02 بالجِند, read bi-al-jundi; the note says so. The letters are the same, so `emend.json` has no entry.
+- Kept, with a note or in the glossary: P1454L01 الرهبة (raghba would also fit; at 600 dpi the letter is ه); P1454L09 مهلكته read mahluka, since the damma stands between the ه and the ل on the scan (the archive has it after the م); P1454L01–02 yaʿlamūna alladhī … ṣaḥīḥun without ‘that’; P1455L14 شفى read shufiya; words run together.
+- Our readings: qālū anna; the unnamed speaker of P1454L19 wa-qāla, the king or the brother; fa-tadʿuwa in the subjunctive.
+- Looked up: Qurʾān 2:2, 4:15, 12:23 (alquran.cloud); Deuteronomy 22:21–24 (Sefaria); the circle of justice (Darling, Mamlūk Studies Review 10); the tale type and al-Kulaynī (Marzolph, ‘Crescentia’); mahluka (Dozy, from Bocthor); ṣawmaʿa, kaffara (Lane). From general knowledge: the tradition on the prayer of the wronged (al-Bukhārī), stoning in Islamic law, raʿiyya as a flock.
+- Nothing waits on the owner. Night 466 (from P1455L16) is next; it is not yet complete in the archive.

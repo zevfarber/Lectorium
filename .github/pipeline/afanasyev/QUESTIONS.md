@@ -511,3 +511,10 @@
 - Least certain word: «шшили» (p. 199, first word), nearly a solid block of ink; read from the widths of the letters and the sense.
 - The spelling by ear is the recorder’s (Zyryanov, as in no. 40) and is kept; the bracket in «очуд(т)ился» is the print’s own. «его» once beside «ево», and «прикажетъ» (p. 199) beside «прикажите» (twice), are as printed.
 - English title is provisional.
+
+## 2026-12-23 · chudesny-yashchik (no. 41) published
+- Decided, on the rule of no. 40 (what sounds the same in standard Russian is modernised, what sounds different keeps its shape). Modernised: the genitives in -во; можотъ, когда-жо, ушолъ, превзошолъ, гостинцовъ, ключь, здравстуй, дватцеть, двѣнатцеть; збирала → сбирала, шшили → сшили; трести, потресли, трехнулъ → трясти, потрясли, тряхнул; прикажите → прикажете (future, by the sense); Неоткуда → ниоткуда. Kept: знат, думат, таскат, болтатся, вешши, яшшик, женшшин, зашшурся, выташшите, нишшу, ешшо, опеть, шопчот, скоряя, скоряй, отнимёт, всяки, другу, како-то, третей.
+- «здравстуй» does drop a sound, but is modernised so that the voice does not misread it.
+- отваживаться / отвадиться (unit 26) as ‘nurse, bring round’ rests on the sense; the dictionaries looked at give only ‘break a habit’.
+- Stresses or forms found in no dictionary consulted: после́д ‘the end’, нездра́шной, защу́риться, то-друго́, шо́пчот, наспу́сканы, вы́таскать. Worth a listen, with «дорогѝ» (unit 6; the voice may say доро́ги), «скоряя», «болтатся».
+- The provisional English title is kept.

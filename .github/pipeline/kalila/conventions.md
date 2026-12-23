@@ -1,0 +1,86 @@
+# Conventions — Kalīla wa-Dimna (Arabic)
+
+Set up 2026-12-23 (owner: "Add … Kalila to the mix/queue"; the version was left to us). The Nights' `../nights/reading-conventions.md`
+is the parent of this file for vocalising, romanising and glossing Arabic: read it too. Where the two differ, this file wins.
+
+## Which book this is
+
+ʿAbd Allāh ibn al-Muqaffaʿ (d. about 757) put the lost Middle Persian book of the physician Burzōy into Arabic; Burzōy had
+made it from Sanskrit animal tales, above all the Pañcatantra. Every later version (Syriac, Greek, Hebrew, Spanish, and the Persian of
+Naṣrallāh Munshī and the Anvār-i Suhaylī) goes back to this Arabic. Edition: A. I. Silvestre de Sacy, *Calila et Dimna* (Paris,
+1816), the first printed text. **Honesty note** (in the `about` of every chapter's first part, one sentence elsewhere): no
+manuscript is older than the thirteenth century, the copies differ widely, and de Sacy's is one late form of the text, put
+together from Paris manuscripts; the first preface (ʿAlī ibn al-Shāh, chapter 1) is a later addition.
+Why not another edition: Cheikho 1905 prints one manuscript with its gaps and slips; the Persian versions have no
+usable pre-1930 critical print, and no voice.
+
+This is **Classical Arabic prose**, not the Nights' Middle Arabic. Irregular forms still happen: vocalise what the text says and
+note it. Don't repair.
+
+## The letters (for the readers)
+
+The scan is `source/raw/desacy1816-arabic.pdf` (PDF page = printed page − 1), about 15 lines a page.
+- Write what is printed. Bare alif stays `ا`; `أ إ ؤ ئ` only where the hamza is on the page. `ي` is often printed without dots at the end of
+  a word (`فى`, `لى`, `بنىّ`): write `ى`.
+- **Final ة has two shapes** in this type: the usual one with two dots, and a swash form in which the dots run into the letter
+  (`حرفة` 78.8, `مقدمة` p. 2). Both are `ة`. A plain final `ه` has nothing above it (the title is printed `كليله ودمنه`: keep that).
+- `آ` (one character) only for a real ʾā (`للآخرة`). The old madda over a long ā before hamza (`اشيآء`, `ورآءه`) is `ا` + U+0653 + `ء`.
+- Printed vowel signs, shadda and tanwīn are transcribed; ink specks are not. Show-through from the back of the leaf is faint and reversed.
+- Long joining strokes (`قـــال`) are decoration: no kashida in the transcription. De Sacy stretches the word that opens a speech
+  or a new step of the story; it is a useful hint for cutting units.
+- The eight-pointed ornament is ` * `. The lone word under the last line is the catchword: not transcribed, but it must be the
+  next page's first word.
+
+## Establishing a part
+Two independent readers, script comparison, disagreements settled on a larger crop, everything logged: the packet gives the steps.
+
+## Corrections
+Rule 5b of the pipeline README. A correction is an entry in `emend.json` (`{"id", "ref": "92.9", "print": "<exactly as in the established
+line>", "read": "<one or more words, or empty>", "nth": 1, "why": "…"}`); the unit's note opens "The print has X, a misprint for Y,
+corrected here." (from the list below: "The print has X; the edition's own list of corrections gives Y."). Doubtful words are kept and noted.
+
+The edition's list (PDF page 286; look at the image again before using an entry), page.line · print → correction:
+3.4 يلرم → يلزم · 12.12 اذانه → أذانه · 31.8 خراين → خزاين · 47.8 لنعسه → لنفسه · 55.12 قـل → قال · 76.3 نقرضان → يقرضان · 88.9 وافرو قد → وافر وقد ·
+92.7 تعبى → تعباء · 92.9 به لك → به فاجعله لك · 102.14 فتبصىر → فتبصر · 141.15 تنظروا → تنظرون · 147.1 فاتاىم → فاتاهم · 150.5 وتلقينى → وتلقانى ·
+155.1 المصيبة → والمصيبة · 156.4 بلعة → بلغة · 164.1 قانه → فانه · 169.12 فغاث → فعاث · 199.5 وطيّتك → وطيبتك (?) · 199.10 ودركته → فادركته ·
+203.3 المحتال → المختال (?) · 237.7 من ان → مع ان · 253.7 شفقت → شققت (?)
+De Sacy's line numbers may or may not count a heading: find the word.
+
+## The text (`t`)
+- Full vocalisation of every word, ours, as in the Nights; keep every sign the page prints (except the madda of `اشيآء`: write أَشْيَاء with
+  a plain alif). The build refuses a text that does not strip back to the page.
+- **Hamza**: where the page has bare alif, write `ا` + combining U+0654 / U+0655, never `أ`/`إ`; the same for و and ى/ي. Where the page prints
+  `أ`, keep `أ`. `python3 hooks.py fix <id>` puts this right by script. Never run NFC on these files.
+- No ornament, no kashida. Light modern punctuation is not added (the page has none); say so nowhere.
+- Units: one sentence or one clear step, up to about 25 words, never over 40. `"p": true` where the ornament ends a paragraph, where a tale begins or
+  ends, and where the speaker of a long exchange changes. A chapter heading is its own unit. Verse, if any, gets `"v": true` with line breaks.
+- **Tales inside tales** are the shape of this book. The unit that opens one says in its note who tells it to whom, and the unit that closes it
+  says whose story we are back in.
+
+## The other layers
+- `tr`: simplified IJMES as in the Nights; `al-` always written and never elided (`wa-al-asadu`); full case endings.
+- `l`: structurally transparent; `i`: plain, dignified English, lightly old-fashioned, "you" never "thou". Give `i` on nearly every unit.
+- `n`: what a reader needs: who is speaking, the construction that carries the sentence, an old word, a custom. Recurring ones (إذا فجائية, ḥāl
+  clauses, "zaʿamū anna", the maṣdar as object) are explained the first few times, then only nudged. Doubt is stated.
+- Names: Dabshalīm (the king), Baydabā (the philosopher), Kalīla and Dimna (two jackals, ابن آوى), Shatraba (the ox, شتربه), Burzōy, Buzurjmihr, Kisrā
+  Anūshirwān. Don't use "Bidpai", "Pilpay" or "Schanzabeh" in the text layers. New names go in the list below when first met.
+- Animals: ابن آوى jackal; الشعهر jackal too (say so once: a rare word); الجرذ rat; السنور cat; الغيلم the male tortoise; ابن عرس weasel; البوم owls;
+  الحمامة المطوقة the ringdove; اللبوة lioness; الاسوار horseman, archer.
+- Moral sayings are the book's point: keep them pointed, never padded.
+
+## Sole source
+Only de Sacy's page, and for meaning Lane's *Arabic-English Lexicon*, Hava, Dozy. No modern translation; the old English of
+Knatchbull (1819, from this very edition) may be opened to check the sense of a hard sentence, never for wording.
+
+## Glossary
+`kalila-glossary.json`, shared by all parts, in the Nights' entry format (morphemic: `و + الـ + أَسَد — asad, lion (m., nom.); 'and the lion'`),
+keyed by the vocalised word; every vocalised form gets its own entry. Entries are general to the form and carry no part numbers.
+`hooks.py need` offers the Nights' entry for the same vocalised word as a suggestion: use it only after checking it against this sentence,
+and drop its "Also (Night …)" tails.
+
+## Voice
+Settled: the Nights' Arabic voice (`ar-XA-Chirp3-HD-Achernar`), built by the audio workflow after the push. Pronunciation: Modern Standard Arabic
+reading of the vocalised text.
+
+## House renderings (add as they are settled)
+زعموا ان — "They say that" · وكيف كان ذلك — "And how was that?" · الفيلسوف — "the philosopher" · اضرب لى مثلا — "Tell me a parable"

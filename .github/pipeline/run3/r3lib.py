@@ -196,7 +196,7 @@ def common_checks(story, p, cfg):
         if not story.get(k):
             errs.append(f'missing {k}')
     blob = json.dumps(story, ensure_ascii=False)
-    if not nfc_ok(blob):
+    if cfg.get('nfc', True) and not nfc_ok(blob):   # vocalised Arabic must NOT be NFC (nights/reading-conventions.md)
         errs.append('text is not NFC')
     for k, s in enumerate(story.get('sentences', [])):
         if not (s.get('t') or '').strip():

@@ -4090,3 +4090,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The washing of the hands on waking is in al-Bukhārī (162) and Muslim (278), but only Muslim has 'three times'; the draft gave both without the distinction. Maymūna's report (al-Bukhārī 249) and the eight gates (Muslim 234) were looked up too.
 - The Qurʾān references (2:222, 5:6, 29:45, 114:5) were each looked up on review in an online Arabic text, used only to confirm the citations.
 - Nothing waits on the owner. Night 441 (P1408L08–P1410L05) is next, and is complete in the archive.
+
+## Night 441 (P1408L08–P1410L05, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1408L09 الجا ية → الجارية, the ر fallen out and its place empty on the scan. One misprint, two entries, because the broken word is two tokens in the archive.
+- P1410L02 ولكّن: the mark over the ك is taken as a shadda, as in the archive, so the word is read wa-lākinna before a verb; ولكن (wa-lākin) is what the grammar would want. The note says so.
+- P1409L01 عندالاحرام: there is a dot over the ع and another over the د on the scan. Both are taken as specks, as in the archive; the word is certain.
+- P1409L19 المخبر is read al-mukhbar, 'the one told'; al-mukhbir, 'the one who tells', has the same letters but does not suit the sense.
+- P1410L03 الصلوة جامعة is read in the nominative, al-ṣalātu jāmiʿatun; the accusative (al-ṣalāta jāmiʿatan) is equally possible.
+- P1409L06 فيما ذا and the joined or divided words (عندالاحرام, صلىالله, ومازاد, ولااقامة, زادالصباح) are word spacing, kept.
+- Looked up on review, only to confirm the citations: Qurʾān 5:6; al-Bukhārī 1454 (Abū Bakr's letter: camels and sheep) and 1459 (wariq); al-Bukhārī 1045 for the call to the eclipse prayer (seen only in an English version). That the feasts should have that call as al-Shāfiʿī's view, and that others reject it, rests on a modern fatwa page citing Ibn Qudāma, not on Ibn Qudāma himself.
+- Not looked up: the notes' general statements on the schools (the basmala as a verse, cupping, the Ḥanafī count of takbīrs). An attempt to compare her lists with Abū Shujāʿ's handbook, as in Night 440, found no usable text, so the notes claim nothing about it.
+- Nothing waits on the owner. Night 442 is next, and is complete in the archive.

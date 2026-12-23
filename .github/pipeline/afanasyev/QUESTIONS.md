@@ -185,3 +185,9 @@
 - Order decided meanwhile: Емеля-дуракъ, then the other wonder tales (nos. 18, 23, 20, 21, 24, 22, 27, 28, 42, 34, 17, 54, 53, 35, 37, 25, 40, 41, 43, 26), then the rest as printed. English titles are provisional.
 - Long tales: Емеля-дуракъ runs from p. 250 to p. 262, probably well over 90 units, and has no lettered variants to split by (nos. 35 and 54 are long too). Suggested for the run that establishes it: cut at paragraph breaks into `<id>-1`, `<id>-2`, … with their own source files, and say so in LOG.md. Lettered tales (nos. 6, 13, 16, 23, 30, 31, 53) stand as one part each until they are established, as in Part IV.
 - Some Part V tales are not in Russian (no. 24 is in Ukrainian, no. 38 has a Belarusian title); follow the practice of nos. 41 and 47.
+
+## 2026-12-23 · emelya-durak (no. 55), established in three parts
+- Split decided meanwhile, as suggested at the set-up of wave 2: emelya-durak-1 (to «началъ скорѣе обуваться и одѣваться.»), -2 (to «опять стала на прежнемъ мѣстѣ.»), -3 (to the end).
+- The two readings differed in one place: «посторонились» (p. 254) has a small speck over the third о. Decided: not an accent (the sure accents, «на́ возъ», «на̀ печь», are about three times as large and touch their letter).
+- «таперь» (p. 254, line 1) is over-inked; read with а (the letter has the notched left side of an а; the page before has «та(е)перь» and «таперича»). «красной, ни» (p. 254), «его, король» and «Посланной, возвратясь» (p. 261): commas that have lost their tails. «передавилъ» (p. 257) and «тому» (p. 261, line 1): specks, no accent. «едакая» (p. 258) with е, sure.
+- The print's round brackets («та(е)перь», «идитя(е)», «(то)») are Afanasyev's own and stay in the text. «содвора» (p. 257) in one word is kept as printed and not treated as a misprint.

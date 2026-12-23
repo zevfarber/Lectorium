@@ -3821,3 +3821,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Persons: Diʿbil's satires on the caliphs, al-Maʾmūn included, were checked in an online reference article. The verses وقد زعموا and بكلّ تداوينا were found under Ibn al-Dumayna in an online collection of his poems; a popular quotation page gives all three lines to Majnūn. The note names both.
 - Kept as printed and noted: السعيدان, ابوعيسى, اباعيسى as one word.
 - Nothing waits on the owner. Night 418 is next.
+
+## PDF 1392–1399 (pp. 1370–1377, transcribed 2026-12-23, unattended)
+- Likely misprints, kept as printed in the archive, for the publishing run to weigh: P1371L14 قالاتثى (فالانثى); P1371L18 القضور (القصور); P1372L15 نجات (نبات); P1372L21 (verse) قَاضلُ (فَاضلُ); P1373L01 (verse) لجَهْلٍ, with tanwīn (لِجَهْلِ); P1373L17 (verse) ظَرِيْفِ (ظَرِيْفٍ) and رَِدَفَ, with both a fatḥa and a kasra on the ر; P1373L18 (verse) اَثْوَابُهَ (اَثْوَابُهُ); P1370L10 (verse) الْمُحَاسِنِ (الْمَحَاسِنِ); P1375L20 اقرغ (اقرع); P1377L18 وفهق (وشهق is possible, but فهق is also a word); P1377L21 قدفنوه (فدفنوه).
+- Low: P1371L14 the second letter of قالاتثى (a wide mark, read as two dots); P1372L05 بالجارية (a speck over the ر, smaller than a dot; the first reader had بالجازية); P1372L15 نجات (the ب/ج is a broad blob with one dot below); P1373L17 ظَرِيْفِ; P1375L20 اقرغ (the dot touches the letter).
+- Specks not taken as marks: P1376L05 a dot high above رجع; P1376L06 a speck over خلص; P1377L07 a thin stroke at the sukūn of وكُنْ; P1376L20 a speck over ولدى.
+- Final ya with only a filled bowl and no separate dots is written ى: P1371L03 واحلٰى, P1377L06 صلى.
+- Nothing waits on the owner.

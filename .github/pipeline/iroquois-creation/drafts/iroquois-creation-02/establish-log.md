@@ -49,3 +49,11 @@ A word whose marks differ from its usual form in only one place was in most case
 | 266.13 | rakeʼniˊʻhăʻ. | rakeʼniˊʻhăʻ.” | the print does not close the quotation opened in 266.12; the story resumes at 267.1. Closing mark added under pipeline README rule 5 (punctuation only) |
 
 General: the tails of commas are mostly lost in this scan; a comma is written where the lower dot is broad or tailed and the next word is lower case.
+
+## Correction after pinning: c or e
+
+Found while parts 03–04 were settled (see the "c or e" table in their logs): the dot of the first letter is small, round and high, as in the c of căʼ-, not low and tall as in the e’s. These replace the “kept” rows above.
+
+| line | was | now |
+|---|---|---|
+| 263.6 | eiiăʼkăˊʻheweʼ | ciiăʼkăˊʻheweʼ |

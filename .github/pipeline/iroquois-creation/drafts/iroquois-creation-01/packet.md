@@ -29,7 +29,7 @@ Noˊkʻ hāˊkareʼ kaˊtĭʼ nĕñˊ neˊ akaoñkweˊtăʼ wăʼoñtˊtokeʼ ne
 Noˊkʻ hāˊkareʼ nĕñˊ iăʼakoteʻniserĭˊʻheʻseʼ nĕñˊ wăʼakoksăʼtāiĕñˊtaʼneʼ, täʻhnoⁿʼˊ iakoñˊkweʻ neˊ eksaʼaʻˊ (eksāˊ). Oˊkʻ oˊnĕⁿʻ djiˊ niˊioʻt iăʻˊ thāioñthroˊrĭʼ oⁿʻˊkăʼ roʼniˊʻhăʻ.
 
 ¶9
-Noˊkʻ oʻhĕñˊtoⁿ neˊ djiˊ niioˊreʼ neˊ nĕñˊ shăʼĕñnakˊerateʼ neˊ eksaʼˊăʻ kĕⁿʼiˊkĕⁿʻ roñˊkweʻ rothoñˊteʼ ĕⁿˊs neˊ raoñkwēˊtăʼ neˊ iakothroˊrĭʻ neˊ djiˊ iakoksăʼtāiĕñtāˊsereʼ neˊ iatĕⁿnoʼsĕⁿˊʻhăʻ. Nĕñˊ neʼˊ rĕñnoⁿʻtoñˊnioⁿʻ. Hāˊkareʼ nĕñˊ toñtăˊsawĕⁿʼ nĕñˊ wăʻhonoⁿʻhwăkˊtĕⁿʼ. Neˊ oˊnĭʼ neˊ eiiăʼkaˊʻheweʼ neˊ ĕⁿʻrĕⁿʻheˊieʼ neˊ roʼnĭstĕⁿˊʻhăʻ raonakˊtăktăʼ eˊʻ iēˊteroⁿʼ, teiekanˊereʼ neˊ djiˊ ronoⁿʻhwăkˊtănĭʻ. Iăʻˊ teieiĕñteˊrĭ; iăʻˊ oˊnĭʼ noñwĕñˊtoⁿ teiakotkăʻˊthoⁿ neˊ āiakonoⁿʻhwăkˊtĕⁿʼ, aʻseʼkĕⁿʻˊ iăʻˊ seʼˊ noñwĕñˊtoⁿ oⁿʻˊkăʼ teiakawĕⁿʻheˊioⁿʻ neˊ djiˊ ratinăkˊereʼ. Neˊ kaˊtĭʼ neˊ nĕñˊ oⁿʻhwăʼˊdjok iăʼtĕⁿʻhatoñriʻseratkoñˊtĕⁿʼ nĕñˊ wăʻshakawĕⁿˊʻhăʻseʼ neˊ roʼnĭstĕⁿˊʻhăʻ, wăʻhĕñˊroⁿʼ: “Nĕñˊ oⁿʻhwăʼˊdjok ĕⁿkiˊʻheiăʼ.” Neˊ oˊnĭʼ neˊ roʼnĭstĕⁿˊʻhăʻ wăʼiˊroⁿʼ: “Oʻˊ neˊ năʻhoˊtĕⁿʼ neˊ djiˊ năʻhoˊtĕⁿʼ sāˊtoⁿʼ? Oʻˊ neʼˊ nĕⁿiāˊwĕñneʼ?” Neˊ oˊnĭʼ neˊ toñtăʻhataˊtĭʼ wăʻhĕñˊroⁿʼ: “Ĕⁿwăʻˊtkăʼweʼ neˊ djiˊ katoñrieʼˊseʼ, täʻhnoⁿʼˊ ĕⁿkawisˊtoʻteʼ neˊ kieroñˊkeʻ, nĕñˊ täʻhnoⁿʼˊ ĕⁿioʻhnirˊʻhăʼneʼ neˊ djiˊ tewăksthoñtereñˊnioⁿʼ. Neˊ oˊnĭʼ neˊ nĕñˊ ĕⁿwăʻˊtkăʼweʼ neˊ djiˊ katoñˊrieʼseʼ tĕⁿskeroñˊwekeʼ seʻsnoñˊkeʻ ĕⁿʻsatsˊteʼ. Eʼthoˊneʼ nĕñˊ tĕⁿsăʻshĕⁿˊthoʼ oˊkʻ thĕⁿtewĕñnoⁿʻˊtoⁿʼ. Noˊkʻ hoˊnĭʼ neˊ otiăʼkeʻˊshoⁿʼ neˊ kanoⁿʻˊsăkoⁿʻ ĕⁿieʼteroñˊtăkeʼ neˊ tĕⁿiekanˊerakeʼ neˊ nĕñˊ ĕⁿkiˊʻheieʼ, akweˊkoⁿ shăʼtĕⁿiāwĕñˊneʼ tĕⁿsewăʻshĕñtˊhoʼ täʻhnoⁿʼˊ ĕⁿsewăʼnikoⁿʻrăˊksĕⁿʻ.” Noˊkʻ iăʻˊ kiʼˊ otheˊnoⁿʻ neˊ roʼnĭstĕⁿˊʻhăʻ thiieiakoʼnikoⁿʻrāiĕñtăʼˊoⁿ neˊ djiˊ năʻhoˊtĕⁿʼ wăʻhĕñˊroⁿʼ. Nĕñˊ täʻhnoⁿʼˊ sĕⁿˊʻhăʼ iˊsĭʼ noñˊweʻ djiˊ năʻhoˊtĕⁿʼ wăʻshakoʻhroˊrĭʼ. Wăʻhĕñˊroⁿʼ: “Neˊ nĕñˊ ĕⁿwakiʻheˊioⁿʼ ĕⁿsewaroñtoʼtseroñˊnĭʼ, neˊ ĕⁿtisewateweiĕñˊtoⁿʼ neˊ ĕⁿʻskwāiăʼtăʻseroñˊnĭʼ, eʼthoˊneʼ nĕñˊ oroñtoʼtseraˊkoⁿʻ ĕⁿʻskwāiăʼtiˊtăʼ, noˊkʻ hoˊnĭʼ eʼthoˊneʼ ĕⁿtisewanoñˊtekeʼ, täʻhnoⁿʼˊ neˊ djiˊ tkarăʻkwiˊnekĕⁿʼs noñkāˊtĭʻ neˊ djiˊ ieionoⁿʻˊsoñteʼ, kanoⁿʻsăkoⁿʻˊ noñkaˊtĭʻ ĕⁿsewakwataˊkoʼ ēˊnekĕⁿʻ ĕⁿsewăˊrĕⁿʼ.”
+Noˊkʻ oʻhĕñˊtoⁿ neˊ djiˊ niioˊreʼ neˊ nĕñˊ shăʼĕñnakˊerateʼ neˊ eksaʼˊăʻ kĕⁿʼiˊkĕⁿʻ roñˊkweʻ rothoñˊteʼ ĕⁿˊs neˊ raoñkwēˊtăʼ neˊ iakothroˊrĭʻ neˊ djiˊ iakoksăʼtāiĕñtāˊsereʼ neˊ iatĕⁿnoʼsĕⁿˊʻhăʻ. Nĕñˊ neʼˊ rĕñnoⁿʻtoñˊnioⁿʻ. Hāˊkareʼ nĕñˊ toñtăˊsawĕⁿʼ nĕñˊ wăʻhonoⁿʻhwăkˊtĕⁿʼ. Neˊ oˊnĭʼ neˊ ciiăʼkaˊʻheweʼ neˊ ĕⁿʻrĕⁿʻheˊieʼ neˊ roʼnĭstĕⁿˊʻhăʻ raonakˊtăktăʼ eˊʻ iēˊteroⁿʼ, teiekanˊereʼ neˊ djiˊ ronoⁿʻhwăkˊtănĭʻ. Iăʻˊ teieiĕñteˊrĭ; iăʻˊ oˊnĭʼ noñwĕñˊtoⁿ teiakotkăʻˊthoⁿ neˊ āiakonoⁿʻhwăkˊtĕⁿʼ, aʻseʼkĕⁿʻˊ iăʻˊ seʼˊ noñwĕñˊtoⁿ oⁿʻˊkăʼ teiakawĕⁿʻheˊioⁿʻ neˊ djiˊ ratinăkˊereʼ. Neˊ kaˊtĭʼ neˊ nĕñˊ oⁿʻhwăʼˊdjok iăʼtĕⁿʻhatoñriʻseratkoñˊtĕⁿʼ nĕñˊ wăʻshakawĕⁿˊʻhăʻseʼ neˊ roʼnĭstĕⁿˊʻhăʻ, wăʻhĕñˊroⁿʼ: “Nĕñˊ oⁿʻhwăʼˊdjok ĕⁿkiˊʻheiăʼ.” Neˊ oˊnĭʼ neˊ roʼnĭstĕⁿˊʻhăʻ wăʼiˊroⁿʼ: “Oʻˊ neˊ năʻhoˊtĕⁿʼ neˊ djiˊ năʻhoˊtĕⁿʼ sāˊtoⁿʼ? Oʻˊ neʼˊ nĕⁿiāˊwĕñneʼ?” Neˊ oˊnĭʼ neˊ toñtăʻhataˊtĭʼ wăʻhĕñˊroⁿʼ: “Ĕⁿwăʻˊtkăʼweʼ neˊ djiˊ katoñrieʼˊseʼ, täʻhnoⁿʼˊ ĕⁿkawisˊtoʻteʼ neˊ kieroñˊkeʻ, nĕñˊ täʻhnoⁿʼˊ ĕⁿioʻhnirˊʻhăʼneʼ neˊ djiˊ tewăksthoñtereñˊnioⁿʼ. Neˊ oˊnĭʼ neˊ nĕñˊ ĕⁿwăʻˊtkăʼweʼ neˊ djiˊ katoñˊrieʼseʼ tĕⁿskeroñˊwekeʼ seʻsnoñˊkeʻ ĕⁿʻsatsˊteʼ. Eʼthoˊneʼ nĕñˊ tĕⁿsăʻshĕⁿˊthoʼ oˊkʻ thĕⁿtewĕñnoⁿʻˊtoⁿʼ. Noˊkʻ hoˊnĭʼ neˊ otiăʼkeʻˊshoⁿʼ neˊ kanoⁿʻˊsăkoⁿʻ ĕⁿieʼteroñˊtăkeʼ neˊ tĕⁿiekanˊerakeʼ neˊ nĕñˊ ĕⁿkiˊʻheieʼ, akweˊkoⁿ shăʼtĕⁿiāwĕñˊneʼ tĕⁿsewăʻshĕñtˊhoʼ täʻhnoⁿʼˊ ĕⁿsewăʼnikoⁿʻrăˊksĕⁿʻ.” Noˊkʻ iăʻˊ kiʼˊ otheˊnoⁿʻ neˊ roʼnĭstĕⁿˊʻhăʻ thiieiakoʼnikoⁿʻrāiĕñtăʼˊoⁿ neˊ djiˊ năʻhoˊtĕⁿʼ wăʻhĕñˊroⁿʼ. Nĕñˊ täʻhnoⁿʼˊ sĕⁿˊʻhăʼ iˊsĭʼ noñˊweʻ djiˊ năʻhoˊtĕⁿʼ wăʻshakoʻhroˊrĭʼ. Wăʻhĕñˊroⁿʼ: “Neˊ nĕñˊ ĕⁿwakiʻheˊioⁿʼ ĕⁿsewaroñtoʼtseroñˊnĭʼ, neˊ ĕⁿtisewateweiĕñˊtoⁿʼ neˊ ĕⁿʻskwāiăʼtăʻseroñˊnĭʼ, eʼthoˊneʼ nĕñˊ oroñtoʼtseraˊkoⁿʻ ĕⁿʻskwāiăʼtiˊtăʼ, noˊkʻ hoˊnĭʼ eʼthoˊneʼ ĕⁿtisewanoñˊtekeʼ, täʻhnoⁿʼˊ neˊ djiˊ tkarăʻkwiˊnekĕⁿʼs noñkāˊtĭʻ neˊ djiˊ ieionoⁿʻˊsoñteʼ, kanoⁿʻsăkoⁿʻˊ noñkaˊtĭʻ ĕⁿsewakwataˊkoʼ ēˊnekĕⁿʻ ĕⁿsewăˊrĕⁿʼ.”
 
 ¶10
 Toˊkĕⁿskeʼ kaˊtĭʼ neˊ nĕñˊ djiˊ iăʼthatoñrĭʻserătkoñˊtĕⁿʼ neˊ roʼnĭstĕⁿˊʻhăʻ wăʼthoñwaroñˊwekeʼ iesnoⁿʼˊkeʻ wăʼoñtsˊteʼ. Neˊ kāˊtĭʼ heˊ karăˊtieʼ wăʼtioⁿʻshĕñtˊhoʼ noˊkʻ hoˊnĭʼ neˊ otiăʼkeʻˊshoⁿʼ neˊ djiˊ niˊkoⁿʻ neˊ teiekanˊereʼ oˊkʻ shăʼtiaˊwĕñneʼ; akweˊkoⁿ wăʼtioⁿʻshĕñtˊhoʼ; neˊneʻ iăʻˊ noñwĕñˊtoⁿ teʻhatiiĕñteˊri neˊ oʻhĕñˊtoⁿʻ djiˊ niioˊreʼ neˊ eʼthoˊneʼ neˊ oⁿʻˊkăʼ oˊkʻ āiāiˊʻheieʼ neˊ tĕⁿʼˊs neˊneʻ āioⁿʻshĕñtˊhoʼ.
@@ -38,7 +38,7 @@ Toˊkĕⁿskeʼ kaˊtĭʼ neˊ nĕñˊ djiˊ iăʼthatoñrĭʻserătkoñˊtĕⁿ
 Nĕñˊ kaˊtĭʼ toˊkĕⁿskeʼ wăʻhoñwaroñtoʼtseroñˊnioⁿʼ, nĕñˊ oˊnĭʼ tāioñteweiĕñˊtoⁿʼ neˊ djiˊ wăʻhoñwāiăʼtăʻseroñˊniʼ. Eʼthoˊneʼ nĕñˊ oroñtoʼtseraˊkoⁿʻ wăʻhoñwāiăʼtiˊtăʼ. Eʼthoˊneʼ nĕñˊ neˊ djiˊ ieiotenoⁿʻˊsoñteʼ kanoⁿʻˊsăkoⁿʻ noñkaˊtĭʻ ēˊnekĕⁿʻ wăʻhatiʻˊrĕⁿʼ.
 
 ¶12
-Noˊkʻ neˊ eksaʼˊăʻ akwăʻˊ oˊkʻ skĕñˊnoⁿʼ, nĕñˊ täʻhnoⁿʼˊ ioʻsnoˊreʼ neˊ djiˊ iakoteʻhiăʻroñˊtieʼ. Noˊkʻ neˊ nĕñˊ eʻˊ eitiakoˊiĕⁿʻ neˊ nĕñˊ eˊrok teietăkˊheʼs, iakotkăʻriʼtseroñniʻhăˊtieʼseʼ, nĕñˊ oˊnĭʼ ioñtăˊtĭʻ.
+Noˊkʻ neˊ eksaʼˊăʻ akwăʻˊ oˊkʻ skĕñˊnoⁿʼ, nĕñˊ täʻhnoⁿʼˊ ioʻsnoˊreʼ neˊ djiˊ iakoteʻhiăʻroñˊtieʼ. Noˊkʻ neˊ nĕñˊ eʻˊ citiakoˊiĕⁿʻ neˊ nĕñˊ eˊrok teietăkˊheʼs, iakotkăʻriʼtseroñniʻhăˊtieʼseʼ, nĕñˊ oˊnĭʼ ioñtăˊtĭʻ.
 
 ## Establishment log (UNSURE readings must be mentioned in the notes)
 
@@ -95,4 +95,13 @@ A word whose marks differ from its usual form in only one place was in most case
 | 260.15 | ioñtăˊtĭʻ | kept | short curved mark = breve |
 
 General: the tails of commas are mostly lost in this scan; a comma is written where the lower dot is broad or tailed and the next word is lower case.
+
+## Correction after pinning: c or e
+
+Found while parts 03–04 were settled (see the "c or e" table in their logs): the dot of the first letter is small, round and high, as in the c of căʼ-, not low and tall as in the e’s. These replace the “kept” rows above.
+
+| line | was | now |
+|---|---|---|
+| 258.5 | eiiăʼkaˊʻheweʼ | ciiăʼkaˊʻheweʼ |
+| 260.14 | eitiakoˊiĕⁿʻ | citiakoˊiĕⁿʻ |
 

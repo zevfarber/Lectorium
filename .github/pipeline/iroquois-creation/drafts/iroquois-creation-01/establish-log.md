@@ -51,3 +51,12 @@ A word whose marks differ from its usual form in only one place was in most case
 | 260.15 | ioñtăˊtĭʻ | kept | short curved mark = breve |
 
 General: the tails of commas are mostly lost in this scan; a comma is written where the lower dot is broad or tailed and the next word is lower case.
+
+## Correction after pinning: c or e
+
+Found while parts 03–04 were settled (see the "c or e" table in their logs): the dot of the first letter is small, round and high, as in the c of căʼ-, not low and tall as in the e’s. These replace the “kept” rows above.
+
+| line | was | now |
+|---|---|---|
+| 258.5 | eiiăʼkaˊʻheweʼ | ciiăʼkaˊʻheweʼ |
+| 260.14 | eitiakoˊiĕⁿʻ | citiakoˊiĕⁿʻ |

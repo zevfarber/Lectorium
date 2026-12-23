@@ -176,3 +176,7 @@
 - Corrected as plain misprints: «требя» (p. 153) → «треба»; «И акъ» (p. 154) → «И якъ».
 - Kept as printed: «взеливъ» (p. 152, elsewhere «звеливъ») and «составъ» (p. 153, elsewhere «суставъ»; an old word for a joint); «ничъ» beside «ничь» (p. 150); «устривъ» beside «зустривъ» (p. 153).
 - «кетують» at the head of p. 150: the first letter is damaged; к is read from the sense. «у кишеню,» (p. 153): a faint point stands over the comma; read as a comma.
+
+## 2026-12-23 · chudesnye-koni published
+- Decided meanwhile: «взоравъ» (p. 152) must be ‘tore off’, but could stand for зорвавъ or взорвавъ, so the print is kept and the note says so; «взеливъ» and «составъ» likewise.
+- «водовоза» (p. 152) is read as the horse of the water-cart; «крайнёго пальця» as most likely the little finger; «іого жинка» (p. 154) as the tsar's wife. All three are marked in the notes.

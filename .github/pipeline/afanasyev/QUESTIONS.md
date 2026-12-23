@@ -298,7 +298,7 @@
 - «орётъ (пашетъ)» is read out with its bracket, as printed.
 - «Мальчикъ съ-пальчикъ» (p. 89) is left without its first hyphen; the note says so.
 - «сердешной», «отсюдова», «въ четверомъ» keep their form in the modern line.
-- «рублевъ» is now рублёв in the modern line and the voice. emelya-durak-1, published earlier, still has «рублев» in both and was not rebuilt here: a rebuild would put it right, and its audio would be made again.
+- «рублевъ» is now рублёв in the modern line and the voice. emelya-durak-1, published earlier, had «рублев» in both; rebuilt later the same day with рублёв (units 4, 6, 7).
 
 ## 2026-12-23 · khitraya-nauka-1 published
 - «покажъ» is покажь in the modern line (like рожъ → рожь), «отцемъ» is отцом.

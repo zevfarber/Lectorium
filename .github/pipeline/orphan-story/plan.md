@@ -4,8 +4,8 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| orphan-story-01 | When I grew up | p. 2, left column to the top of the right column | todo |
-| orphan-story-02 | I ran away to my father | p. 2, right column | todo |
-| orphan-story-03 | I learned to weave | p. 2, foot of the right column, to p. 3, left column | todo |
-| orphan-story-04 | I went looking for teaching myself | p. 3, left column to the upper right column | todo |
-| orphan-story-05 | Only by learning will we go forward | p. 3, right column | todo |
+| orphan-story-01 | When I grew up | p. 2, left column to the top of the right column | established |
+| orphan-story-02 | I ran away to my father | p. 2, right column | established |
+| orphan-story-03 | I learned to weave | p. 2, foot of the right column, to p. 3, left column | established |
+| orphan-story-04 | I went looking for teaching myself | p. 3, left column to the upper right column | established |
+| orphan-story-05 | Only by learning will we go forward | p. 3, right column | established |

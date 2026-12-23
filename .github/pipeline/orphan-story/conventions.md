@@ -41,7 +41,7 @@ logged; UNSURE readings logged and mentioned in the notes. `hooks.py` refuses a 
 - **Sole source:** the Navajo on the page. The paper's English (public domain, free, with omissions) is a meaning check,
   never wording: build `l` from the Navajo and `i` from `l`. Lexical aids must be public domain (Franciscan Fathers,
   Ethnologic Dictionary, 1910; Vocabulary, 1912). Modern dictionaries, the 1954 reprint and annotated corpora are not opened.
-- **Names** stay in Navajo in `t`; places get their usual English name in `i` (Lókʼaʼjígai = Lukachukai).
+- **Names** stay in Navajo in `t`; places get their usual English name in `i` (Lókʼaiʼjígai = Lukachukai).
 - **Glossary** (`orphan-story-glossary.json`, flat `{form: entry}`): every form, lowercased; entry = "root or stem (if
   identifiable) — meaning of the whole form (person, tense)". Say "uncertain" where it is. 100% coverage is gated.
 

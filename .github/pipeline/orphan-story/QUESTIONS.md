@@ -1,3 +1,3 @@
 # Questions for the owner
 
-(none yet)
+- 2026-12-23 · orphan-story-03 · two misprints in the paper, for the drafter (nothing for the owner to decide). (1) p. 3, left column, line 40 of the Navajo: “ʼTʼáá ʼátʼé yee…”, with a stray glottal mark before the T: read Tʼáá. (2) Same column, line 25: “Haʼ átʼéego”, one word split by a space (line 23 has haʼátʼéego): read Haʼátʼéego. The pinned text keeps the print. The work's check wants the units to match the pinned text exactly, so, by README rule 5b, they are published as printed, each with a note giving the right form. Glossary: the split halves haʼ and átʼéego and the form ʼtʼáá each need an entry that says so.

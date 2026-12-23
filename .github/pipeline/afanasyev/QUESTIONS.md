@@ -253,3 +253,4 @@
 - «милова̀ть» and «варкѝ» (p. 99) have a printed stress, but the voice reads the line without accents and may say ми́ловать, ва́рки.
 - Modern line and voice: «распроси» → расспроси, «гаркнула-свиснула» → гаркнула-свистнула, «лице» → лицо. «завтраму», «ту пору», «на встрѣчу» are left as they are.
 - The older glossary entry приговаривать gave the stress приговарива́ть; it is пригова́ривать. The correction is in its broadening.
+- sivka-burka-1, unit 55: «добраго» had no modern spelling, so the modern line and the voice had «добраго»; corrected to доброго (override added, part rebuilt).

@@ -10,8 +10,7 @@
 - 37 ślokas, numbered 1–37 by the edition with no gap. There is one speaker line (ब्रह्मोवाच, at the start). Viṣṇu (v. 12, v. 25) and Śiva (v. 22) speak with no speaker line in the print.
 
 ## Decisions
-- **सर्वे** at vv. 6 (सर्वेऽमर-) and 10 is read without an anusvāra (house rule: the blob is joined to the repha hook). The same goes for चतुर्थे in the colophon.
-- **v. 36 `देव्यै सर्वे निवेदितम्`.** This is the same glyph as above, so it is read सर्वे under the house rule. The sense needs सर्वं ("told the goddess everything"), so the drafter should note it.
+- **सर्वे** at vv. 6 (सर्वेऽमर-) and 10 is read without an anusvāra (house rule: the blob is joined to the repha hook). (The colophon has चतुर्थ, see the end.)
 - The colophon reads **श्रीशिवपुराणे**, not श्रीशिवमहापुराणे as in chs. 14–15. It is kept as printed.
 - v. 37 `इत्युक्ताऽन्तर्हितस्तत्र`: the ligature is क्त + ा, with no व (= ityuktvā). This is the print's usual spelling, as in the pilot.
 - Verse numbers 32–35 stand on the curled lines at the foot of n0473 and the head of n0474. There ३ and २ are hard to tell apart (32 and 33 look like `२२`). The run is plainly continuous (31 is clear, then 36 and 37 are clear), so they are taken as 32–35.
@@ -24,7 +23,7 @@
 - v. 11 `वीरगत्यो स्वयष्टितः`, probably for वीरगत्या (see unsure 1).
 - v. 20 `सदूतिकस्तं`: the print is clear. The sense is obscure (perhaps for a form of सद्भूति-?), so the drafter should look at it.
 - v. 6 `अभूवन् विष्णुना तेन हता यष्ट्या`: the sense wants the blows to be Gaṇeśa's. The words are clear as printed.
-- v. 36 `सर्वे` for सर्वं (see Decisions).
+- colophon `चतुर्थ` for चतुर्थे.
 
 ## Unsure readings (4)
 1. v. 11 `वीरगत्यो`: a thin slanted stroke stands detached above the ा of त्या. It has the slope of the ो-sign seen elsewhere on the line (विभो, मोह-), so it is read ो. If it is a stray mark, the word is वीरगत्या.
@@ -38,3 +37,10 @@ A final proofreading pass compared every block line by line with crops at 2.5–
 
 ## Correction after publication (2026-12-23)
 - v. 37 `इत्युक्त्वाऽन्तर्हितस्तत्र` (n0474), not -क्ता: at 4x the ligature has the small closed ring (व) at its left. Re-pinned and rebuilt; this replaces the entries above.
+
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0472–n0474; each place below then checked a second time by another reader. Corrected and re-pinned:
+- v. 24 `परिघार्द्दिताः` (n0473), not -र्दि-: द्द under the repha.
+- v. 31 `विचरितं कालं` (n0473), not विचरिते काले: two full dots, no e-stroke. An accusative of duration, so the translation changed with it.
+- v. 36 `सर्वं` (n0474, 7x), not सर्वे: repha and a separate dot. No misprint; what review.md says about sarve no longer applies.
+- colophon `चतुर्थ` (n0474), not चतुर्थे: repha only. A misprint, kept and noted.

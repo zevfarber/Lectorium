@@ -10530,7 +10530,7 @@
   "morph": [
    {
     "lemma": "mad/asmad",
-    "gloss": "my, of me (gen. sg.)"
+    "gloss": "I (gen. sg.: 'of me, to me')"
    }
   ]
  },
@@ -10818,7 +10818,7 @@
   "morph": [
    {
     "lemma": "Gaṇeśa",
-    "gloss": "Gaṇeśa (nom. sg.; -aḥ + v- → -o v-)"
+    "gloss": "Gaṇeśa (nom. sg. m.; -aḥ → -o before b-)"
    }
   ]
  },
@@ -13291,7 +13291,7 @@
   "morph": [
    {
     "lemma": "Viṣṇu",
-    "gloss": "Viṣṇu (instr. sg. m.: 'with Viṣṇu', instrumental of accompaniment) · also 'by Viṣṇu' (instrumental of the agent)"
+    "gloss": "Viṣṇu (instr. sg. m.: 'with Viṣṇu', instrumental of accompaniment)"
    }
   ]
  },
@@ -13309,7 +13309,7 @@
   "morph": [
    {
     "lemma": "saha",
-    "gloss": "together with (governs the instr.) · also adverb, 'together'"
+    "gloss": "together with (governs the instr.)"
    }
   ]
  },
@@ -13939,7 +13939,7 @@
   "morph": [
    {
     "lemma": "mahat",
-    "gloss": "great (instr. sg. n.) · also instr. sg. m."
+    "gloss": "great (instr. sg. n.)"
    }
   ]
  },
@@ -14307,7 +14307,7 @@
   "morph": [
    {
     "lemma": "han",
-    "gloss": "struck (past participle hata; nom. pl. m.; -āḥ lost before y-) · also -āḥ lost before any voiced sound"
+    "gloss": "struck (past participle hata; nom. pl. m.; -āḥ lost before y-)"
    }
   ]
  },
@@ -14329,7 +14329,7 @@
   "morph": [
    {
     "lemma": "Śiva",
-    "gloss": "Śiva (nom. sg.; -aḥ + a- → -o 'a-; avagraha not printed)"
+    "gloss": "Śiva (nom. sg. m.; -aḥ + a- → -o, printed without avagraha)"
    },
    {
     "lemma": "api",
@@ -14378,7 +14378,7 @@
   "morph": [
    {
     "lemma": "gam",
-    "gloss": "gone (past participle gata; nom. sg. m.) · also the tail -gataḥ of a word in -bhāgataḥ ('from the part': bhāga + suffix -tas) when the print splits it after bhā- (a misprint)"
+    "gloss": "gone (past participle gata; nom. sg. m.)"
    }
   ]
  },
@@ -14458,7 +14458,7 @@
   "morph": [
    {
     "lemma": "dṛś",
-    "gloss": "seen (past participle dṛṣṭa; loc. sg. m.; locative absolute)"
+    "gloss": "seen (past participle dṛṣṭa; loc. sg. m., in a locative absolute)"
    }
   ]
  },
@@ -14581,7 +14581,7 @@
   "morph": [
    {
     "lemma": "prīti",
-    "gloss": "love, affection (instr. sg. f.: 'with love') · also 'with pleasure, gladly'"
+    "gloss": "affection, gladness (instr. sg. f.)"
    }
   ]
  },
@@ -15017,7 +15017,7 @@
    },
    {
     "lemma": "prabhu",
-    "gloss": "master (acc. sg. m.: 'their own master')"
+    "gloss": "master (acc. sg. m.)"
    }
   ]
  },
@@ -15169,7 +15169,7 @@
   "morph": [
    {
     "lemma": "nija",
-    "gloss": "own (acc. sg. m.) · also nom./acc. sg. n."
+    "gloss": "own (acc. sg. m.)"
    }
   ]
  },
@@ -15541,19 +15541,6 @@
    }
   ]
  },
- "परिघार्दिताः": {
-  "reading": "parigha-arditāḥ",
-  "morph": [
-   {
-    "lemma": "parigha",
-    "gloss": "club (first member; a + a → ā)"
-   },
-   {
-    "lemma": "ard",
-    "gloss": "afflicted, battered (past participle ardita; nom. pl. m.)"
-   }
-  ]
- },
  "तस्थुस्समरे": {
   "reading": "tasthuḥ samare",
   "morph": [
@@ -15844,7 +15831,7 @@
   "morph": [
    {
     "lemma": "Viṣṇu",
-    "gloss": "Viṣṇu (dat. sg.)"
+    "gloss": "Viṣṇu (dat. sg. m.)"
    }
   ]
  },
@@ -15866,7 +15853,7 @@
   "morph": [
    {
     "lemma": "cakra",
-    "gloss": "wheel, discus (acc. sg. n.) · also nom. sg. n. as subject"
+    "gloss": "wheel, discus (acc. sg. n.)"
    }
   ]
  },
@@ -15999,15 +15986,6 @@
    {
     "lemma": "kṛ",
     "gloss": "made (past participle kṛta; nom. sg. m.)"
-   }
-  ]
- },
- "विचरिते": {
-  "reading": "vicarite",
-  "morph": [
-   {
-    "lemma": "vi-car",
-    "gloss": "gone on, passed (past participle vicarita; loc. sg. m., in a locative absolute)"
    }
   ]
  },
@@ -76656,6 +76634,46 @@
    {
     "lemma": "niḥ-śvas",
     "gloss": "having sighed, breathed out (gerund; -ḥ + ś- → -ś ś-)"
+   }
+  ]
+ },
+ "परिघार्द्दिताः": {
+  "reading": "parigha-arditāḥ",
+  "morph": [
+   {
+    "lemma": "parigha",
+    "gloss": "club (first member; a + a → ā)"
+   },
+   {
+    "lemma": "ard",
+    "gloss": "afflicted, battered (past participle ardita, printed with d doubled after r; nom. pl. m.)"
+   }
+  ]
+ },
+ "विचरितं": {
+  "reading": "vicaritam",
+  "morph": [
+   {
+    "lemma": "vi-car",
+    "gloss": "gone on, passed (past participle vicarita; acc. sg. m.)"
+   }
+  ]
+ },
+ "कालं": {
+  "reading": "kālam",
+  "morph": [
+   {
+    "lemma": "kāla",
+    "gloss": "time (acc. sg. m.; also of duration, 'for the time')"
+   }
+  ]
+ },
+ "चतुर्थ": {
+  "reading": "caturtha (printed for caturthe)",
+  "morph": [
+   {
+    "lemma": "caturtha",
+    "gloss": "fourth (loc. sg. n. caturthe, 'in the fourth', is meant; the print lacks the e-stroke)"
    }
   ]
  }

@@ -4,8 +4,8 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| kalila-016 |  | de Sacy pp. 78–82 | todo |
-| kalila-017 |  | de Sacy pp. 83–87 | todo |
+| kalila-016 | The merchant's sons, the ox in the mud, and the ape and the carpenter | de Sacy pp. 78–82 | established |
+| kalila-017 | Dimna resolves to serve the lion | de Sacy pp. 82–88 | established |
 | kalila-018 |  | de Sacy pp. 88–93 | todo |
 | kalila-019 |  | de Sacy pp. 94–98 | todo |
 | kalila-020 |  | de Sacy pp. 99–103 | todo |

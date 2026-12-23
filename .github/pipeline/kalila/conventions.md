@@ -62,7 +62,7 @@ De Sacy's line numbers may or may not count a heading: find the word.
 - `l`: structurally transparent; `i`: plain, dignified English, lightly old-fashioned, "you" never "thou". Give `i` on nearly every unit.
 - `n`: what a reader needs: who is speaking, the construction that carries the sentence, an old word, a custom. Recurring ones (إذا فجائية, ḥāl
   clauses, "zaʿamū anna", the maṣdar as object) are explained the first few times, then only nudged. Doubt is stated.
-- Names: Dabshalīm (the king), Baydabā (the philosopher), Kalīla and Dimna (two jackals, ابن آوى), Shatraba (the ox, شتربه), Burzōy, Buzurjmihr, Kisrā
+- Names: Dabshalīm (the king), Baydabā (the philosopher), Kalīla and Dimna (two jackals, ابن آوى), Shanzaba (the ox, printed شنزبه: 80.1, 80.2, 91.3, 93.2; not Shatraba), Bandaba (the other ox, بندبه), Burzōy, Buzurjmihr, Kisrā
   Anūshirwān. Don't use "Bidpai", "Pilpay" or "Schanzabeh" in the text layers. New names go in the list below when first met.
 - Animals: ابن آوى jackal; الشعهر jackal too (say so once: a rare word); الجرذ rat; السنور cat; الغيلم the male tortoise; ابن عرس weasel; البوم owls;
   الحمامة المطوقة the ringdove; اللبوة lioness; الاسوار horseman, archer.

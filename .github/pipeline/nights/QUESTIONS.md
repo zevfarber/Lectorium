@@ -4177,3 +4177,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The sayings on the sick man, the shaking Throne, the three dangers and the man at the Judgement: no source found, and the notes claim none.
 - Looked up: every Qurʾān reference in the notes; 'In Your name, O God' as the Meccan heading (the reports of al-Ḥudaybiya); 2:278 called the verse of usury (Ibn Taymiyya). By the drafter: al-Bukhārī 4922 and 4544, al-Qurṭubī on sura 1, and, through modern pages, Muslim 3024 and the reasons for the ninth sura's missing opening. From memory: twenty-three years as the usual figure.
 - Nothing waits on the owner. Night 448 (from P1420L13) is next.
+
+## Night 448 (P1420L13–P1422L04, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`, all three clear on a zoom of the scan: P1420L17 وزيدين → وزيدبن; P1421L07 قتاذة → قتادة (the dot is as large as the one on هذه in the same line, so it is printed, not a speck; the archive stands); P1421L12 لانقطاعة → لانقطاعه.
+- P1421L08–L09 عثمان بن مصعب: the commentaries have ʿUthmān ibn Maẓʿūn. Kept, with a note, as the text's own slip.
+- P1420L20 Sālim ibn ʿAbd Allāh: al-Bukhārī's Sālim is the freedman of Abū Ḥudhayfa. Kept, with a note.
+- P1421L18, the hundred and forty ʿayns: read as a pun, seventy men with two eyes each; the verse has only two letters ʿayn.
+- Counted again by script on a modern-spelling text: 23 kāf in Qurʾān 2:282, the most of any verse; 16 mīm in 11:48; no 'Allāh' in suras 54–56 apart from the opening formula.
+- Looked up: every Qurʾān reference in the notes; Ibn Kathīr on 5:87 (Ibn Maẓʿūn, with ʿAlī; not under al-Ḍaḥḥāk or Qatāda by name). By the drafter: al-Bukhārī 5003 and 3758, al-Baghawī on 5:116, al-Qurṭubī on 4:125. From memory: al-Ḍaḥḥāk and Qatāda as early commentators.
+- Nothing waits on the owner. Night 449 (from P1422L05) is next.

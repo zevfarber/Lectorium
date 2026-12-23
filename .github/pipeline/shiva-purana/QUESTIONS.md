@@ -131,3 +131,8 @@
   Probable, the translation follows the likely reading and the note says so: v. 45 प्रभोः (प्रभो). Guesses followed, marked "[?]": v. 4 वर्णमेवानुचिंतये (वर्णये नानुचिंतये; तनौ तु left out), v. 6 क्लेदनं (क्लेशनं),
   v. 9 उच्छेदनं (उच्छेषणं), v. 45 कृताश्चासुकृता (कृताश्च सुकृता). Print kept, the likely reading only in the note: v. 7 यज्ञशीर्ष्णो (दग्धशीर्ष्णो), v. 10 अश्विनौ (अश्विनोः), v. 51 सबोधः (संबोधः), त्वमेवं (त्वमेव).
   Sense uncertain, marked "[?]": v. 40 (nothing governs अमरान्). Bhāgavata Purāṇa 4.7 would probably settle vv. 1, 4, 7, 9 and 10 (see the entry on part 021: not opened, waiting for Zev's leave).
+- 2026-12-23 · shiva-purana-024 (Satī 43): clear misprint (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 33 लौकीकीं → लौकिकीं;
+  spacing only: v. 2 शंभुःकृपादृष्ट्या, v. 4 उत्तरोत्तरतःश्रेष्ठास्, v. 14 ब्रह्मचेश्वरम्, v. 21 शैवोभवेद्यदि, v. 31 सुप्रीतस्सगणोनिजम्, v. 32 शंभुस्सस्मारस्वप्रियां, v. 33 कालंनिनाय.
+  Print kept and translated, the likely reading only in the note: v. 7 आत्मज्ञो (आत्मज्ञैर्), v. 38 सर्वलोकसुधीर् (सर्वो लोकः सुधीर्), v. 43 सर्वकर्मा (perhaps सर्वकामान्).
+  Out of place: v. 13 मुने in Śiva's speech to Dakṣa. Sense uncertain, marked "[?]": v. 14 (ब्रह्म for the god), v. 21 (the first line is cut short; 'revile him' supplied), v. 35 (तद्भेदं 'his secret'), v. 38, v. 43.
+  The Bhāgavata Purāṇa was not opened (see the entry on part 021).

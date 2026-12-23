@@ -245,3 +245,7 @@
   Irregular, told in the note: v. 10 चिच्छिदुः for a dual; v. 13 सांत्वयन् with a feminine; v. 38 जिजीषवः; v. 41 an accusative with no verb ("having seen" supplied in brackets); v. 45 तुषितां.
   Run together: vv. 10 (not in the note), 15, 16, 21. Dots read as specks: vv. 15 (the least certain), 33, 36, 42.
   Sense uncertain, marked "[?]": v. 7 वैतालिकं, खेचरकं, पापं तं (taken as names of magic arts); v. 8 अन्योन्यं साधकौ.
+- 2026-12-23 · shiva-purana-050 (Kumāra 11): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 1 क्रौंच्चनामाचलो → क्रौंचनामाचलो; v. 8 शिवो → शिवं (most likely; translated so); v. 15 स्तंभेश्वराभिध लिंग → स्तंभेश्वराभिधं लिंगं; v. 27 अक्लिष्टवारिणी → अक्लिष्टकारिणी (most likely; the idiomatic line and the literal follow it). The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 2 कोट्यायुत (the print's footnote calls the long vowel ārṣa); v. 12 गिरिराड् तदा; v. 29 no avagraha; v. 30 विजयं, वधं as neuters.
+  Wrongly divided or run together: vv. 5, 6, 10, 22. Dots read as specks: vv. 4 (the one over द the least certain), 7, 10, 23.
+  Sense uncertain: v. 12 तदारातिं (tadā arātim or tad-arāti), marked "[?]"; v. 32 सुयशो as a second object or in a compound.

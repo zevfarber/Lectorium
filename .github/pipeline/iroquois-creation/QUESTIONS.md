@@ -41,3 +41,6 @@
   part re-pinned. The meaning does not change. Nothing needed from you.
 - 2026-12-23, part 10, 313.8: the print leaves out a closing quotation mark; added in the established text after ioⁿʻhwĕñˊdjiateʼ. (pipeline README rule 5, punctuation only); the note must say so.
   Nothing needed from you.
+- 2026-12-23, part 09, 303.3 (unit 1): oⁿʻˊkăʼ can be "who" or "someone". We read a question the animals must settle ("who was it that would always make the roosts?"), since they are then asked one by one;
+  Hewitt has the duty of roosting given to this kind of animal. The note gives both and says it is uncertain. Nothing needed from you.
+- 2026-12-23, part 09, 308.2 (unit 63): both readers had a full stop after teioʼtoⁿˊʻhāreʼ; the mark has a tail and is printed as a comma. The note says it is uncertain. Nothing needed from you.

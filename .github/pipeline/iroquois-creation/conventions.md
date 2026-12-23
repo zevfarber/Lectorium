@@ -159,3 +159,11 @@ Decided in part 08 (2026-12-23):
 - Koʻˊ · "here-it-is" · eˊthoʻ also "thus" · nioʻˊ "so-be-it" · Ioteʻhiăʻroñˊtieʻ (final breath) "let-it-go-on-growing".
 - -shakoti- · "they … them", also where Hewitt has "he" (-shako- is "he … her / them").
 - A speech inside a speech: single quotation marks in l and i; t as printed.
+
+Decided in part 09 (2026-12-23):
+- -athoñkăriăʼk- (marks vary) · "volunteer" (l), "offer oneself" (i) · Hewitt's scored stick only in the note.
+- -atewirakeʻnh- · "fight-for-one's-young" (l), "defend one's young" (i) · -wir- "young" · -riʻhwaksăʼt- "make-one's-matter-ugly" (l), "behave savagely" (i).
+- Oʻkwaˊriʻ, Oriˊteʼ, Tsotshotˊhoⁿʼ · Bear, Pigeon, Deer-mouse · in English as names in i, like the divers of part 06 (l may have small letters).
+- -tstĕñr- "rock"; iotstĕñrăkaˊroñteʼ "a-cave-opens-in-the-rock" · -nʻhoˊt- "shut (in)" · -iăʼtisak- "look for" · -reʼsĕⁿ- "fat".
+- teioʼtoⁿˊʻhāreʼ · "din"; not Hewitt's "rumbling".
+- -tci- and -seni- · "you-two" (l) where he speaks to the animals; "you" (i).

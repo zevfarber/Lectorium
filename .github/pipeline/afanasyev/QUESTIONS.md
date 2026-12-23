@@ -79,3 +79,4 @@
 ## 2026-12-23 · second reading of kuritsa-i-petukh
 - Second reading agrees with the first but for one mark. p. 86 «скуютъ ко-|су»: a thin even stroke touches the first о. Compared at 1200 dpi with the printed acutes (wedges) and with the stray stroke above «нитки» on the same page: a stray stroke, read «косу» without an accent.
 - One emend, certain at 1200 dpi: p. 85 «далъ нитки» → «дамъ». Kept as printed: «дай листу» (the only лист- form with no accent), «спышѝтъ ни сдышѝтъ» (p. 86 l. 1) and «поди, курочка къ кузнецамъ» without their commas, the first two pleas without quotation marks, and Ла́яна / Ла̀яна side by side.
+- kuritsa-i-petukh, decided meanwhile: the infinitives спыша́ть, сдыша́ть, сжале́ться are inferred from the printed forms and the glossary says so. The note to the last unit says the tale does not state the cock’s death; that the water came too late is given as an inference.

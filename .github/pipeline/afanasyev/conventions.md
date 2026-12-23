@@ -102,3 +102,5 @@ House renderings added 2026-12-09 (push): тянетъ-потянетъ "he heav
 House renderings added 2026-12-22: Долго ли, коротко ли "Whether it was a long time or a short"; бѣлая уточка "the little white duck"; живящая / говорящая вода "life-giving water / speaking water"; Кря, кря "Quack, quack"; думу думаемъ "we’re thinking a thought"; огни калиновые "fires of guelder-rose"; ни слѣда, ни памяти "neither trace nor memory".
 
 House renderings added 2026-12-22 (no. 26): Козьма Микитичъ "Kozma Mikitich"; студень "jellied meat"; себѣ на умѣ "knew what he was about"; по добру, по здорову "with a whole skin"; жить-поживать да лиха избывать "live on and on, and be rid of ill".
+
+House renderings added 2026-12-23 (no. 27): ни спышѝтъ, ни сдышѝтъ, ровно мертвый лежитъ "there’s not a puff in him, there’s not a breath in him, he lies there just as if he were dead"; въ тѣ-поръ "and then"; липка "the lime tree"; сѣнокосы (people) "the mowers"; Ла́яна "the Laya folk"; the bare infinitive of a cumulative chain (листъ нести къ рѣчкѣ) "the leaf must be carried to the river".

@@ -249,3 +249,7 @@
   Irregular, told in the note: v. 2 कोट्यायुत (the print's footnote calls the long vowel ārṣa); v. 12 गिरिराड् तदा; v. 29 no avagraha; v. 30 विजयं, वधं as neuters.
   Wrongly divided or run together: vv. 5, 6, 10, 22. Dots read as specks: vv. 4 (the one over द the least certain), 7, 10, 23.
   Sense uncertain: v. 12 तदारातिं (tadā arātim or tad-arāti), marked "[?]"; v. 32 सुयशो as a second object or in a compound.
+- 2026-12-23 · shiva-purana-051 (Kumāra 12): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: heading before v. 2 उचुः → ऊचुः (told in the note to v. 2); v. 3 शंकरंतात → शंकरतात; v. 53 इत्याज्ञप्तस् → इत्याज्ञप्तास्. The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 27 नानाविधिः; v. 34 शाश्वते for a dative; v. 45 आप्याय for the causative; v. 46 स्म for स्मः; v. 52 भजंतु with यूयं; vv. 20 and 47 no finite verb.
+  Run together: vv. 6 (told), 55 (told). Dots read as specks: vv. 3, 11, 12.
+  Sense uncertain, marked "[?]": v. 25 कृत्वा मूर्ध्नि (perhaps घ्रात्वा); v. 41 संयमप्रणताय. Also v. 31 सनातनम् taken with āvāhanam.

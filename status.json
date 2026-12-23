@@ -91,14 +91,15 @@
 ]
 },
 "Sanskrit": {
-"texts": 147,
-"clips": 5211,
-"checked": 5211,
-"flagged": 2310,
-"texts_done": 147,
+"texts": 169,
+"clips": 5775,
+"checked": 5775,
+"flagged": 2550,
+"texts_done": 156,
 "texts_clean": 0,
 "groups": [
-"listened"
+"listened",
+"no-audio"
 ]
 },
 "Prakrit": {
@@ -215,12 +216,12 @@
 ]
 },
 "Arabic": {
-"texts": 407,
-"clips": 22830,
-"checked": 22830,
-"flagged": 90,
-"texts_done": 405,
-"texts_clean": 336,
+"texts": 451,
+"clips": 23391,
+"checked": 23391,
+"flagged": 95,
+"texts_done": 417,
+"texts_clean": 343,
 "groups": [
 "listened",
 "no-audio"
@@ -238,12 +239,12 @@
 ]
 },
 "Hebrew": {
-"texts": 360,
-"clips": 3400,
-"checked": 3400,
-"flagged": 429,
-"texts_done": 359,
-"texts_clean": 211,
+"texts": 412,
+"clips": 3918,
+"checked": 3918,
+"flagged": 504,
+"texts_done": 376,
+"texts_clean": 214,
 "groups": [
 "listened",
 "no-audio"
@@ -294,7 +295,7 @@
 ]
 },
 "Pali": {
-"texts": 25,
+"texts": 27,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -305,12 +306,12 @@
 ]
 },
 "Russian": {
-"texts": 47,
-"clips": 1962,
-"checked": 1962,
-"flagged": 50,
-"texts_done": 46,
-"texts_clean": 34,
+"texts": 75,
+"clips": 2460,
+"checked": 2381,
+"flagged": 54,
+"texts_done": 53,
+"texts_clean": 37,
 "groups": [
 "listened",
 "no-audio"
@@ -380,6 +381,17 @@
 "texts_clean": 0,
 "groups": [
 "no-listener"
+]
+},
+"Mohawk": {
+"texts": 2,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
 ]
 }
 },
@@ -17913,11 +17925,347 @@
 {
 "id": "nights-405",
 "language": "Arabic",
+"clips": 59,
+"group": "listened",
+"checked": 59,
+"flagged": 1,
+"broken": 0,
+"worst": 0.286,
+"mean": 0.023,
+"done": true
+},
+{
+"id": "nights-406",
+"language": "Arabic",
+"clips": 50,
+"group": "listened",
+"checked": 50,
+"flagged": 0,
+"broken": 0,
+"worst": 0.103,
+"mean": 0.016,
+"done": true
+},
+{
+"id": "nights-407",
+"language": "Arabic",
+"clips": 75,
+"group": "listened",
+"checked": 75,
+"flagged": 1,
+"broken": 0,
+"worst": 0.16,
+"mean": 0.017,
+"done": true
+},
+{
+"id": "nights-408",
+"language": "Arabic",
+"clips": 64,
+"group": "listened",
+"checked": 64,
+"flagged": 1,
+"broken": 0,
+"worst": 0.158,
+"mean": 0.019,
+"done": true
+},
+{
+"id": "nights-409",
+"language": "Arabic",
+"clips": 57,
+"group": "listened",
+"checked": 57,
+"flagged": 1,
+"broken": 0,
+"worst": 0.452,
+"mean": 0.023,
+"done": true
+},
+{
+"id": "nights-410",
+"language": "Arabic",
+"clips": 48,
+"group": "listened",
+"checked": 48,
+"flagged": 0,
+"broken": 0,
+"worst": 0.056,
+"mean": 0.012,
+"done": true
+},
+{
+"id": "nights-411",
+"language": "Arabic",
+"clips": 45,
+"group": "listened",
+"checked": 45,
+"flagged": 0,
+"broken": 0,
+"worst": 0.08,
+"mean": 0.019,
+"done": true
+},
+{
+"id": "nights-412",
+"language": "Arabic",
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 0,
+"broken": 0,
+"worst": 0.135,
+"mean": 0.013,
+"done": true
+},
+{
+"id": "nights-413",
+"language": "Arabic",
+"clips": 26,
+"group": "listened",
+"checked": 26,
+"flagged": 1,
+"broken": 0,
+"worst": 0.174,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-414",
+"language": "Arabic",
+"clips": 42,
+"group": "listened",
+"checked": 42,
+"flagged": 0,
+"broken": 0,
+"worst": 0.062,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-415",
+"language": "Arabic",
+"clips": 44,
+"group": "listened",
+"checked": 44,
+"flagged": 0,
+"broken": 0,
+"worst": 0.114,
+"mean": 0.027,
+"done": true
+},
+{
+"id": "nights-416",
+"language": "Arabic",
 "clips": 0,
 "group": "no-audio"
 },
 {
-"id": "nights-406",
+"id": "nights-417",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-418",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-419",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-420",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-421",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-422",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-423",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-424",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-425",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-426",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-427",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-428",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-429",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-430",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-431",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-432",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-433",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-434",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-435",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-436",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-437",
+"language": "Arabic",
+"clips": 17,
+"group": "listened",
+"checked": 17,
+"flagged": 0,
+"broken": 0,
+"worst": 0.058,
+"mean": 0.012,
+"done": true
+},
+{
+"id": "nights-438",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-439",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-440",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-441",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-442",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-443",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-444",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-445",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-446",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-447",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-448",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-449",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-450",
 "language": "Arabic",
 "clips": 0,
 "group": "no-audio"
@@ -18077,6 +18425,54 @@
 "worst": 0.09,
 "mean": 0.05,
 "done": true
+},
+{
+"id": "raziel-intro-1",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-2",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-3",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-4",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-5",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-6",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-7",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-intro-8",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
 },
 {
 "id": "raziel-000",
@@ -21242,8 +21638,8 @@
 "checked": 4,
 "flagged": 4,
 "broken": 0,
-"worst": 0.35,
-"mean": 0.262,
+"worst": 0.375,
+"mean": 0.268,
 "done": true
 },
 {
@@ -22317,6 +22713,372 @@
 {
 "id": "raziel-353",
 "language": "Hebrew",
+"clips": 39,
+"group": "listened",
+"checked": 39,
+"flagged": 10,
+"broken": 0,
+"worst": 0.562,
+"mean": 0.112,
+"done": true
+},
+{
+"id": "raziel-354",
+"language": "Hebrew",
+"clips": 58,
+"group": "listened",
+"checked": 58,
+"flagged": 6,
+"broken": 0,
+"worst": 0.438,
+"mean": 0.072,
+"done": true
+},
+{
+"id": "raziel-355",
+"language": "Hebrew",
+"clips": 43,
+"group": "listened",
+"checked": 43,
+"flagged": 2,
+"broken": 0,
+"worst": 0.484,
+"mean": 0.037,
+"done": true
+},
+{
+"id": "raziel-356",
+"language": "Hebrew",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 19,
+"broken": 0,
+"worst": 0.471,
+"mean": 0.107,
+"done": true
+},
+{
+"id": "raziel-357",
+"language": "Hebrew",
+"clips": 39,
+"group": "listened",
+"checked": 39,
+"flagged": 4,
+"broken": 0,
+"worst": 0.25,
+"mean": 0.058,
+"done": true
+},
+{
+"id": "raziel-358",
+"language": "Hebrew",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 3,
+"broken": 0,
+"worst": 0.238,
+"mean": 0.052,
+"done": true
+},
+{
+"id": "raziel-359",
+"language": "Hebrew",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 0,
+"broken": 0,
+"worst": 0.13,
+"mean": 0.033,
+"done": true
+},
+{
+"id": "raziel-360",
+"language": "Hebrew",
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 7,
+"broken": 0,
+"worst": 0.364,
+"mean": 0.093,
+"done": true
+},
+{
+"id": "raziel-361",
+"language": "Hebrew",
+"clips": 32,
+"group": "listened",
+"checked": 32,
+"flagged": 4,
+"broken": 0,
+"worst": 0.207,
+"mean": 0.066,
+"done": true
+},
+{
+"id": "raziel-362",
+"language": "Hebrew",
+"clips": 27,
+"group": "listened",
+"checked": 27,
+"flagged": 1,
+"broken": 0,
+"worst": 0.167,
+"mean": 0.048,
+"done": true
+},
+{
+"id": "raziel-363",
+"language": "Hebrew",
+"clips": 25,
+"group": "listened",
+"checked": 25,
+"flagged": 5,
+"broken": 0,
+"worst": 0.469,
+"mean": 0.091,
+"done": true
+},
+{
+"id": "raziel-364",
+"language": "Hebrew",
+"clips": 20,
+"group": "listened",
+"checked": 20,
+"flagged": 0,
+"broken": 0,
+"worst": 0.114,
+"mean": 0.035,
+"done": true
+},
+{
+"id": "raziel-365",
+"language": "Hebrew",
+"clips": 19,
+"group": "listened",
+"checked": 19,
+"flagged": 2,
+"broken": 0,
+"worst": 0.286,
+"mean": 0.064,
+"done": true
+},
+{
+"id": "raziel-366",
+"language": "Hebrew",
+"clips": 8,
+"group": "listened",
+"checked": 8,
+"flagged": 0,
+"broken": 0,
+"worst": 0.13,
+"mean": 0.036,
+"done": true
+},
+{
+"id": "raziel-367",
+"language": "Hebrew",
+"clips": 14,
+"group": "listened",
+"checked": 14,
+"flagged": 5,
+"broken": 0,
+"worst": 0.222,
+"mean": 0.084,
+"done": true
+},
+{
+"id": "raziel-368",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-369",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-370",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-371",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-372",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-373",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-374",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-375",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-376",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-377",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-378",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-379",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-380",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-381",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-382",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-383",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-384",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-385",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-386",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-387",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-388",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-389",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-390",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-391",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-392",
+"language": "Hebrew",
+"clips": 13,
+"group": "listened",
+"checked": 13,
+"flagged": 6,
+"broken": 0,
+"worst": 0.375,
+"mean": 0.166,
+"done": true
+},
+{
+"id": "raziel-393",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-394",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-395",
+"language": "Hebrew",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "raziel-396",
+"language": "Hebrew",
+"clips": 13,
+"group": "listened",
+"checked": 13,
+"flagged": 1,
+"broken": 0,
+"worst": 0.413,
+"mean": 0.094,
+"done": true
+},
+{
+"id": "raziel-397",
+"language": "Hebrew",
 "clips": 0,
 "group": "no-audio"
 },
@@ -23377,15 +24139,27 @@
 "group": "no-audio"
 },
 {
+"id": "dhammapada-026",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "dhammapada-027",
+"language": "Pali",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "shiva-purana-001",
 "language": "Sanskrit",
 "clips": 49,
 "group": "listened",
 "checked": 49,
-"flagged": 17,
+"flagged": 16,
 "broken": 0,
 "worst": 0.27,
-"mean": 0.15,
+"mean": 0.144,
 "done": true
 },
 {
@@ -23406,7 +24180,7 @@
 "clips": 83,
 "group": "listened",
 "checked": 83,
-"flagged": 40,
+"flagged": 39,
 "broken": 0,
 "worst": 0.379,
 "mean": 0.158,
@@ -23418,10 +24192,10 @@
 "clips": 39,
 "group": "listened",
 "checked": 39,
-"flagged": 20,
+"flagged": 19,
 "broken": 0,
 "worst": 0.333,
-"mean": 0.158,
+"mean": 0.16,
 "done": true
 },
 {
@@ -23430,10 +24204,10 @@
 "clips": 72,
 "group": "listened",
 "checked": 72,
-"flagged": 18,
+"flagged": 20,
 "broken": 0,
 "worst": 1.364,
-"mean": 0.153,
+"mean": 0.154,
 "done": true
 },
 {
@@ -23442,7 +24216,7 @@
 "clips": 86,
 "group": "listened",
 "checked": 86,
-"flagged": 40,
+"flagged": 38,
 "broken": 0,
 "worst": 0.299,
 "mean": 0.142,
@@ -23457,7 +24231,7 @@
 "flagged": 28,
 "broken": 0,
 "worst": 0.4,
-"mean": 0.154,
+"mean": 0.153,
 "done": true
 },
 {
@@ -23469,7 +24243,7 @@
 "flagged": 27,
 "broken": 0,
 "worst": 0.225,
-"mean": 0.145,
+"mean": 0.144,
 "done": true
 },
 {
@@ -23490,9 +24264,9 @@
 "clips": 76,
 "group": "listened",
 "checked": 76,
-"flagged": 27,
+"flagged": 26,
 "broken": 0,
-"worst": 0.342,
+"worst": 0.351,
 "mean": 0.144,
 "done": true
 },
@@ -23502,10 +24276,10 @@
 "clips": 34,
 "group": "listened",
 "checked": 34,
-"flagged": 16,
+"flagged": 14,
 "broken": 0,
-"worst": 0.274,
-"mean": 0.151,
+"worst": 0.271,
+"mean": 0.147,
 "done": true
 },
 {
@@ -23517,7 +24291,7 @@
 "flagged": 14,
 "broken": 0,
 "worst": 0.357,
-"mean": 0.131,
+"mean": 0.132,
 "done": true
 },
 {
@@ -23526,11 +24300,197 @@
 "clips": 68,
 "group": "listened",
 "checked": 68,
-"flagged": 31,
+"flagged": 30,
 "broken": 0,
 "worst": 0.364,
+"mean": 0.152,
+"done": true
+},
+{
+"id": "shiva-purana-014",
+"language": "Sanskrit",
+"clips": 41,
+"group": "listened",
+"checked": 41,
+"flagged": 20,
+"broken": 0,
+"worst": 0.284,
+"mean": 0.155,
+"done": true
+},
+{
+"id": "shiva-purana-015",
+"language": "Sanskrit",
+"clips": 30,
+"group": "listened",
+"checked": 30,
+"flagged": 15,
+"broken": 0,
+"worst": 0.385,
+"mean": 0.154,
+"done": true
+},
+{
+"id": "shiva-purana-016",
+"language": "Sanskrit",
+"clips": 62,
+"group": "listened",
+"checked": 62,
+"flagged": 21,
+"broken": 0,
+"worst": 0.273,
+"mean": 0.135,
+"done": true
+},
+{
+"id": "shiva-purana-017",
+"language": "Sanskrit",
+"clips": 90,
+"group": "listened",
+"checked": 90,
+"flagged": 43,
+"broken": 0,
+"worst": 1.182,
+"mean": 0.181,
+"done": true
+},
+{
+"id": "shiva-purana-018",
+"language": "Sanskrit",
+"clips": 70,
+"group": "listened",
+"checked": 70,
+"flagged": 35,
+"broken": 0,
+"worst": 0.278,
+"mean": 0.158,
+"done": true
+},
+{
+"id": "shiva-purana-019",
+"language": "Sanskrit",
+"clips": 78,
+"group": "listened",
+"checked": 78,
+"flagged": 31,
+"broken": 0,
+"worst": 0.293,
+"mean": 0.148,
+"done": true
+},
+{
+"id": "shiva-purana-020",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-021",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-022",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-023",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-024",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-025",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-026",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-027",
+"language": "Sanskrit",
+"clips": 75,
+"group": "listened",
+"checked": 75,
+"flagged": 33,
+"broken": 0,
+"worst": 1.455,
+"mean": 0.167,
+"done": true
+},
+{
+"id": "shiva-purana-028",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-029",
+"language": "Sanskrit",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 24,
+"broken": 0,
+"worst": 0.28,
 "mean": 0.153,
 "done": true
+},
+{
+"id": "shiva-purana-030",
+"language": "Sanskrit",
+"clips": 69,
+"group": "listened",
+"checked": 69,
+"flagged": 25,
+"broken": 0,
+"worst": 0.246,
+"mean": 0.141,
+"done": true
+},
+{
+"id": "shiva-purana-031",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-032",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-034",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-035",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-036",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
 },
 {
 "id": "kolobok",
@@ -25713,8 +26673,38 @@
 {
 "id": "yorsh-shchetinnikov-a",
 "language": "Russian",
-"clips": 0,
-"group": "no-audio"
+"clips": 52,
+"group": "listened",
+"checked": 52,
+"flagged": 0,
+"broken": 0,
+"worst": 0.147,
+"mean": 0.026,
+"done": true
+},
+{
+"id": "yorsh-shchetinnikov-b",
+"language": "Russian",
+"clips": 61,
+"group": "listened",
+"checked": 61,
+"flagged": 0,
+"broken": 0,
+"worst": 0.086,
+"mean": 0.02,
+"done": true
+},
+{
+"id": "yorsh-shchetinnikov-c",
+"language": "Russian",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 1,
+"broken": 0,
+"worst": 0.646,
+"mean": 0.034,
+"done": true
 },
 {
 "id": "puzyr-solominka-i-lapot",
@@ -25727,6 +26717,210 @@
 "worst": 0.014,
 "mean": 0.003,
 "done": true
+},
+{
+"id": "griby",
+"language": "Russian",
+"clips": 12,
+"group": "listened",
+"checked": 12,
+"flagged": 0,
+"broken": 0,
+"worst": 0.062,
+"mean": 0.016,
+"done": true
+},
+{
+"id": "pribautki-a",
+"language": "Russian",
+"clips": 81,
+"group": "listened",
+"checked": 81,
+"flagged": 1,
+"broken": 0,
+"worst": 0.529,
+"mean": 0.024,
+"done": true
+},
+{
+"id": "pribautki-b",
+"language": "Russian",
+"clips": 48,
+"group": "listened",
+"checked": 48,
+"flagged": 1,
+"broken": 0,
+"worst": 0.211,
+"mean": 0.036,
+"done": true
+},
+{
+"id": "pribautki-c",
+"language": "Russian",
+"clips": 48,
+"group": "listened",
+"checked": 48,
+"flagged": 1,
+"broken": 0,
+"worst": 0.24,
+"mean": 0.021,
+"done": true
+},
+{
+"id": "dokuchnye-skazki",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "bayka-pro-starinu",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "solntse-mesyats-i-voron",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "vazuza-i-volga",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kobylyachya-golova",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "starukha-govorukha",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "chudesnye-koni",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "emelya-durak-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "emelya-durak-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "emelya-durak-3",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "sivka-burka-1",
+"language": "Russian",
+"clips": 69,
+"group": "listened",
+"checked": 68,
+"flagged": 0,
+"broken": 0,
+"worst": 0.064,
+"mean": 0.008,
+"done": false
+},
+{
+"id": "sivka-burka-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-a-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+"language": "Russian",
+"clips": 78,
+"group": "listened",
+"checked": 0,
+"flagged": 0,
+"broken": 0,
+"worst": null,
+"mean": null,
+"done": false
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-a-3",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-b-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-b-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "morskoy-tsar-i-vasilisa-premudraya-c-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nikita-kozhemyaka",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "malchik-s-palchik",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "khitraya-nauka-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-01",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-02",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "khitraya-nauka-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
 }
 ]
 }

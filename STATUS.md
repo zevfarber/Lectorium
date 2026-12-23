@@ -4,15 +4,15 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 407 | 22830 | 22830 | 90 | 405 | 336 |
+| Arabic | listened, no-audio | 451 | 23391 | 23391 | 95 | 417 | 343 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
-| Sanskrit | listened | 147 | 5211 | 5211 | 2310 | 147 | 0 |
-| Hebrew | listened, no-audio | 360 | 3400 | 3400 | 429 | 359 | 211 |
+| Sanskrit | listened, no-audio | 169 | 5775 | 5775 | 2550 | 156 | 0 |
+| Hebrew | listened, no-audio | 412 | 3918 | 3918 | 504 | 376 | 214 |
+| Russian | listened, no-audio | 75 | 2460 | 2381 | 54 | 53 | 37 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2458 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
-| Russian | listened, no-audio | 47 | 1962 | 1962 | 50 | 46 | 34 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
 | Old English | phoneme | 44 | 1385 | 0 | 0 | 0 | 0 |
 | French | listened | 9 | 759 | 759 | 2 | 9 | 7 |
@@ -32,9 +32,10 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Classical K'iche' | no-audio | 39 | 0 | 0 | 0 | 0 | 0 |
 | Classical Tibetan | no-audio | 13 | 0 | 0 | 0 | 0 | 0 |
 | Middle Persian (Pahlavi) | no-audio | 29 | 0 | 0 | 0 | 0 | 0 |
-| Pali | no-audio | 25 | 0 | 0 | 0 | 0 | 0 |
+| Pali | no-audio | 27 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Middle Babylonian) | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
 | Hittite | no-audio | 18 | 0 | 0 | 0 | 0 | 0 |
 | Akkadian (Standard Babylonian) | no-audio | 17 | 0 | 0 | 0 | 0 | 0 |
 | Late Egyptian | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
 | Arcado-Cypriot Greek | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
+| Mohawk | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |

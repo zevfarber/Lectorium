@@ -55,3 +55,6 @@ The proofreading pass against the images (n0263 ll. 1–16 and n0264 ll. 1–14,
 ## Correction at review (2026-12-23)
 v. 21: read गणसप्तमः, not गणसत्तमः (प्त clear against त्त in vv. 23, 28). A misprint of the print, so kept in the text and noted. Re-pinned: `37b544f5be8a`.
 v. 6 किलतैर् is kila taiḥ, not a misprint for कलितैर्.
+
+## Correction, 2026-12-23
+v. 31: the text had शतकोटीभिश्चतुर्वक्रो; on n0264 at 4x the ligature has three strokes left of the stem and is क्त्र (क्र has two: वक्रा in chapter 34, v. 6). Changed to शतकोटीभिश्चतुर्वक्त्रो and re-pinned (2ff99b21dcac).

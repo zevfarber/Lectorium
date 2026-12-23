@@ -27,7 +27,7 @@
   तुष्षष्ट्या → काष्ठागूढश्चतुष्षष्ट्या (only the space); v. 35 वीरभद्र → वीरभद्रः; v. 39 अभवस्तत्र → अभवंस्तत्र;
   v. 19 समदज्जीमान् दुद्रभो → समदश्श्रीमान् दुन्दुभो (the same line is right in Yuddha 33 v. 12); v. 21 गणसप्तमः → गणसत्तमः
   (the established file had silently read सत्तमः; put back to the print and re-pinned). Likely but not
-  certain, kept and marked as guesses: v. 31 चतुर्वक्रो (चतुर्वक्त्रो), v. 34 चतुःषष्ट्यां (चतुःषष्ट्या), v. 37 जटाहरोमुखाः
+  certain, kept and marked as guesses: v. 34 चतुःषष्ट्यां (चतुःषष्ट्या), v. 37 जटाहरोमुखाः
   (पटहा गोमुखाः), v. 38 first line (तत, वितत, घन, सुषिर, the four classes of instruments). v. 6 किलतैर् is not a misprint
   (kila taiḥ, printed without the space), against the establish log.
   Also likely, not certain: v. 18 सर्वाङ्कको (सर्वान्तको), v. 33 कुलीशश्च (लकुलीशः), v. 34 सहस्रकः (सहस्रशः), from the same list in
@@ -143,8 +143,8 @@
   spacing only: vv. 5, 7, 32, 36, 37, 39, 40, 42, 48, 49, 51, 52, 58, 67, 68.
   Print kept and translated, the likely reading only in the note: v. 29 विष्णुसंभवम् (विश्वसंभवम्), "[?]"; v. 38 अद्य (यद्यद्); v. 40 प्रभावात् … अंगानि (प्रसादात् … अण्डानि), "[?]"; v. 61 अरिसूदन (अरिसूदनः); v. 63 चांतं (श्रांतः);
   v. 69 मदम् (perhaps दमम्, a guess). The Liṅga Purāṇa, Pūrvabhāga 17, was read on the page images of the Calcutta print of 1885.
-- 2026-12-23 · क्त्र and क्र: the press's क्त्र has three strokes to the left of the stem, its क्र two; earlier readings mixed them up. Part 025 vv. 36, 39 is corrected (चतुर्वक्त्र is what the leaf has). Part 014 (Satī 33), v. 31 चतुर्वक्रो is also
-  चतुर्वक्त्रो on leaf n0264 (seen at 6x): its established text, note and glossary entry still have the wrong letter and need the same correction. Part 015, v. 6 -द्वक्रा is right.
+- 2026-12-23 · क्त्र and क्र: the press's क्त्र has three strokes to the left of the stem, its क्र two; earlier readings mixed them up. Part 025 vv. 36, 39 is corrected (चतुर्वक्त्र is what the leaf has). Part 014 (Satī 33), v. 31 is also
+  चतुर्वक्त्रो on leaf n0264: established text, note, translation (Caturvaktra) and glossary entry corrected and rebuilt the same day. DONE for parts 001–024: every word with वक्र or वक्त्र was looked at on its leaf. Part 015, v. 6 -द्वक्रा has two strokes and is right; part 005, v. 57 गजवक्त्र has three and is right (its note had left it open; the doubt is taken out).
 - 2026-12-23 · shiva-purana-026 (Sṛṣṭi 8): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 6 सूयेमंडल → सूर्यमंडल; v. 9 स बाह्यभ्यंतरे → सबाह्याभ्यंतरं;
   v. 26 ब्रह्म न्नित्याहुः → ब्रह्मन्नित्याहुः; v. 33 ऊकारों → ऊकारो; v. 34 मूकारो → मॄकारो (Ū for Ṝ); v. 35 ओकरश् → ओकारश्; v. 46 लेहितम् → लोहितम्; spacing only: vv. 10, 11, 33, 41, 47, 52.
   Probable, print kept, the likely reading only in the note: v. 24 ककाराख्यश् (त्वकाराख्यश्); v. 43 सहितं (हरितं); v. 44 चतुष्कालम् (चतुष्कलम्), पंचसितं (अथर्वमसितं); v. 45 प्रायस्त्रिंशच् (त्रयस्त्रिंशच्), पञ्चविंशच् (पञ्चत्रिंशच्); v. 47 एकाधिकाः (षडधिकाः); v. 50 पुरुषाख्यं (पुरुषास्यं); v. 51 सर्वगुह्यं, वामपादं (वामगुह्यं, सद्यःपादं).

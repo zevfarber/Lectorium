@@ -37,3 +37,6 @@ misplaced (the Nag reprint has चतुष्षष्ट्या joined). v. 
 ## Pass 2 (glossary)
 Changed: कोटिभिर्गणसप्तमः (new key), समदज्जीमान्, दुद्रभोष्टाभिरेव, षड्भिस्सर्वाङ्कको, कपालीशः, कुलीशश्च, सहस्रकः. Added broadening:
 वीरभद्र (printed for the nominative). पर्पटा, चटका, शिपिविष्टे, जटाहरोमुखाश्चैव are right as marked (obscure / uncertain).
+
+## Correction, 2026-12-23
+v. 31 · t, l, i, n, glossary · major · the leaf has चतुर्वक्त्रो: the name is Caturvaktra, 'four-faced', not Caturvakra. This replaces the v. 31 entry above.

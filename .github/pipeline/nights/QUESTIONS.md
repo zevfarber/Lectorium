@@ -4449,3 +4449,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: the verses are the prisoner's; a-wa mā ʿalimta as a question. Looked up by the drafter: Qurʾān 7:54, 12:32; al-Bukhārī 2272. No author found for the verses, no older source for the tale.
 - Night 469: هذه الابيات after taqūlu was vowelled as a genitive; now accusative, as its romanisation already was.
 - Nothing waits on the owner.
+
+## Night 472 (P1469L01–P1470L05, drafted and reviewed 2026-12-23, unattended)
+
+- Corrected: P1470L04 يكفي, read بكفي (in the note and in `emend.json`).
+- P1469L11 الحيل: the scan has a dot over the ح, as if الخيل, ‘the horses’. The archive takes it as a speck; the sense wants ḥiyal, ‘shifts’, and the text follows the archive.
+- Kept as printed: شدَّةٌ and نَيْل (a vowel missing), شِرْبَةٌ. Our readings: P1469L17 ترد as taridu, ‘she comes’ (taruddu, ‘she refuses’, is in the note); the note on ‘lacking in reason and in religion’, that the tale turns the phrase against the speaker.
+- Looked up by the drafter: al-Bukhārī 304, 2272; Qurʾān 3:26, 21:69, 68:49. No author found for the verses.
+- Nothing waits on the owner. Night 473 (from P1470L06) is next.

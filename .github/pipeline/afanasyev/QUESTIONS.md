@@ -254,3 +254,10 @@
 - Modern line and voice: «распроси» → расспроси, «гаркнула-свиснула» → гаркнула-свистнула, «лице» → лицо. «завтраму», «ту пору», «на встрѣчу» are left as they are.
 - The older glossary entry приговаривать gave the stress приговарива́ть; it is пригова́ривать. The correction is in its broadening.
 - sivka-burka-1, unit 55: «добраго» had no modern spelling, so the modern line and the voice had «добраго»; corrected to доброго (override added, part rebuilt).
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya (no. 23), variant b established in two parts
+- Split decided meanwhile: -b-1 (to «Сказалъ и улетѣлъ.», p. 109), -b-2 (from «Мужикъ долго крѣпился» to the collection line, p. 111).
+- Corrected as misprints: «стоѝтъ», мѣдный городъ» (p. 107), «съ серебреными, ключиками» (p. 108), «съ свою избу» (p. 109).
+- Decided on enlargements: the stroke by «проси» (p. 108) is a stray, not an accent; the point in «на̀ земь» (p. 106) is not a hyphen; the smudge after «времени:» (p. 109) is a printed space, no letter is lost. The stroke by «проси» stands where the stress falls, so it could also be taken as an acute.
+- «подъ нами, — вода» (p. 107) is kept as printed. Footnote 1 of -b-1 is recorded on «съѣлъ», because «зернушко» also stands in an earlier sentence.
+- English titles are provisional.

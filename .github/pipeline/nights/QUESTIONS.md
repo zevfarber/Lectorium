@@ -4441,3 +4441,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: P1466L15 فامر and واحضر as passives (umira, uḥḍira); iqtiṣādī as ‘my aim’; nuqṣān as the chair's being flawed, not absent.
 - Looked up: Talmud, Taʿanit 25a (sefaria.org); Qurʾān 4:69, 7:54 (alquran.cloud). From general knowledge: al-Ḥajjāj's death in 714, ḥanūṭ, murīd and murād in Sufi use, bighya and iqtiṣād. The metre was scanned by drafter and reviewer. No author found for the poem.
 - Nothing waits on the owner. Night 471 (from P1467L11) is next.
+
+## Night 471 (P1467L11–P1468L22, drafted and reviewed 2026-12-23, unattended)
+
+- `title` is the running title of p. 559 (p. 558 lacks مع); `titleEn` renders it, and `part` shortens the tale's name to ‘The Righteous Man and the Smith’, to be kept in later nights.
+- P1467L21 تعد وعليه kept as spaced and read taʿdū ʿalayhi, ‘does him no harm’: the least certain reading of the night. Verse marks and joined words (اريدان, ارمنك, اذقرع) as printed. No misprint corrected.
+- Our readings: the verses are the prisoner's; a-wa mā ʿalimta as a question. Looked up by the drafter: Qurʾān 7:54, 12:32; al-Bukhārī 2272. No author found for the verses, no older source for the tale.
+- Night 469: هذه الابيات after taqūlu was vowelled as a genitive; now accusative, as its romanisation already was.
+- Nothing waits on the owner.

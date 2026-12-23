@@ -549,3 +549,20 @@
 ## 2026-12-23 · neumoyka (no. 26) published
 - For the voice, when audio resumes, worth a listen: «въ займы» stays in two words, so it may be read за́ймы for взаймы́ (unit 34); «воза̀» may be read во́за (unit 59; the printed accent is not in `say`); «въ чистую» is чи́стую here, вчисту́ю in the dictionary (unit 1).
 - Not confirmed in a dictionary: повязаться съ ‘tie oneself to’ (unit 50), пристать ‘grow tired’ (unit 2).
+
+## 2026-12-23 · gusak (no. 2) established
+- No correction to the print. The missing comma in footnote 2, «говоритъ мужикъ выбирай дерево» (p. 20), is probably a slip, but it stands in a footnote, which is only translated; kept.
+- Decided on enlargements: a semicolon, not a colon, after «съ сѣномъ» (footnote 1, p. 19; the least certain sign); one grave only on «на̀крѣпко» (p. 20; the stroke above к and р is dirt).
+- The keys of the footnotes in the source file are «попомнишь» and «защемилъ», not «гусака» and «руку»: the validator looks for the first unit with the word, and these two occur once.
+- English title is provisional.
+
+## 2026-12-23 · skryaga (no. 3) established
+- No correction to the print.
+- Decided on enlargements: one dash and a speck in «послужу ему — хоть» (p. 22); no accent on «алтарь» (p. 22; the stroke stands high over the р); a full stop before the dash in «бѣдной. — Эхъ» (p. 23).
+- English title is provisional.
+
+## 2026-12-23 · ne-lyubo-ne-slushay (no. 4) established
+- No correction to the print. The title is printed «СЛУШАИ», without the breve on the last letter (p. 23); it is kept so in the source file, and titleRu has «слушай».
+- «упряжъ-то» (p. 24) is printed with ъ where the word now has ь (упряжь): a spelling, not corrected; the modern spelling gives «упряжь-то».
+- Decided on enlargements: an acute, not a grave, in «до́ смерти» (p. 23; the only acute of the tale, and the least certain sign); «ноги!» with an exclamation mark whose point is worn away (p. 23).
+- English title is provisional.

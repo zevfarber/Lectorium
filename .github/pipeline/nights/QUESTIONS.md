@@ -4158,3 +4158,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1415L04 عيي: the one worn out is taken to be the jurist. P1415L21 اشهد is read ushhidu, 'I call to witness'; ashhadu has the same letters.
 - Looked up on review: Qurʾān 3:7 and al-Qurṭubī on the counts (Arabic Wikisource). The other traditions, the schools on circumcision and the number of prostrations were looked up by the drafter, partly in modern summaries.
 - Nothing waits on the owner. Night 446 (from P1416L16) is next.
+
+## Night 446 (P1416L16–P1418L19, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1417L01 اسهمن → اسمهن, clear on the scan.
+- P1417L11 يَدْخُلَ: pointed so in the print; the usual reading of Qurʾān 70:38 is yudkhala. Kept, with a note.
+- Kept with a note: بايَّ, الخَفَّاش, وهو for وهي, الملائكه, يَأٰمُرُ.
+- P1418L07 'Nāfiʿ from his father': taken as Nāfiʿ ibn Jubayr ibn Muṭʿim, not the reader. Ibn Ḥanbal's Musnad gives this same prayer from him and his father.
+- P1417L19 لنفسه is ambiguous ('of' or 'for Himself'); the note gives both.
+- Looked up on review: every Qurʾān reference in the notes; Ibn Kathīr on sura 1, for the ruling on seeking refuge and for Ibn ʿAbbās's report, whose chain he calls weak. From memory: the date of Nāfiʿ of Medina's death, and that some held Joseph's brothers to have become prophets.
+- Nothing waits on the owner. Night 447 (from P1418L20) is next.

@@ -518,3 +518,10 @@
 - отваживаться / отвадиться (unit 26) as ‘nurse, bring round’ rests on the sense; the dictionaries looked at give only ‘break a habit’.
 - Stresses or forms found in no dictionary consulted: после́д ‘the end’, нездра́шной, защу́риться, то-друго́, шо́пчот, наспу́сканы, вы́таскать. Worth a listen, with «дорогѝ» (unit 6; the voice may say доро́ги), «скоряя», «болтатся».
 - The provisional English title is kept.
+
+## 2026-12-23 · soldat-izbavlyaet-tsarevnu (no. 43) established
+- Split decided meanwhile: -1 (to «Спокойно, государь-батюшка!», p. 208) and -2 (from «На другую ночь», p. 208), at a paragraph end of the print.
+- Corrected as a misprint: «чуть было солдатъ до̀ смерти ни убилъ» (p. 209), for «не убилъ».
+- Decided on enlargements: «давай, говоритъ» (p. 207) has a comma with a speck above it, not a semicolon; «выскочатъ» (p. 211) has no accent (the stroke over о is much thinner than the printed accents): these two are the least certain; «ку̀баремъ» (p. 208) has a short grave; the slanting stroke over «проводила» (p. 208) is no accent.
+- Kept as printed: «Кто йдетъ?» with й (a sentry’s call as it sounds after a vowel); «неможетъ» ‘is ill’ in one word; «чугунной» and «чугунный прутъ»; «пожалуста»; «То то!» without a hyphen.
+- titleEn changed from “The Soldier Rescues the Tsarevna” to “The Soldier Rescues the Princess (part 1, 2)”: царевна is “the princess” in the house renderings. Provisional.

@@ -119,3 +119,9 @@
 - «у̀тро(ѣ)сь» is voiced у́тресь and «жи(у)равли» журавли (Afanasyev's bracketed letter, as with «и(ѣ)сть»); «инова», «свинова» are spelled иного, свиного.
 - Uncertain, hedged in the notes: «изварецъ» (‘brew’) and whether the impossible orders of jingle r are a riddle; «творѝла» (Afanasyev glosses a noun, we read a verb); «выпадали» (stress); «Курошинскимъ» (place not identified, stress a guess); «съ торгу»; «нашивали» (‘stitched’, or ‘used to carry’); «считается» (‘squaring accounts with’); «мудрость» (‘wonder’). The Vologda line is taken to cover jingle r only.
 - The published glossary entry «пирожка» prints the Ukrainian stress as пирі́жок; it should be пиріжо́к. Left as it is, since entries are broadened, never rewritten. To decide: may such a stress be corrected in place?
+
+## 2026-12-23 · second reading of dokuchnye-skazki (no. 37, p. 116)
+- The second reading agrees with the first letter for letter, footnotes included.
+- «d.» → «b.» (emend.json): the letter is a clear d, but it heads the second of three tales, and the table of contents (PDF page 185) prints «Докучныя сказки: a. b. c.». The third tale has no letter in the print; none is added.
+- «сѣнца́»: the stroke that slants into the top of ѣ is much thinner and longer than the grave of «я(е)лѐцъ» on the same page, so it is read as a hair or scratch; the acute on the last а is clear, and so is the one of «польца́», which rhymes with it and with «конца».
+- Footnote 2, «говоришь˙ разскажи»: only the upper dot of the colon printed; read as a colon, as in the parallel phrase two lines down. A dot over the у of «докучную» is a speck.

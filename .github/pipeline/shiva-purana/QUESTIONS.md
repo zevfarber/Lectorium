@@ -106,3 +106,12 @@
 - 2026-12-23 · shiva-purana-004, 005, 006 (compared with the leaves): clear misprints (README rule 5b), published as printed with the correction in the unit's note:
   004 colophon चतुर्थ → चतुर्थे; 005 v. 51 भवताद्भवशेषितम् → भवता ह्यवशेषितम्; 006 v. 19 नारादाद्यान् → नारदाद्यान्, v. 45 स्थिातम् → स्थिताम्, v. 49 व्रतसर्म्पूर्त्ति- → व्रतसम्पूर्त्ति-.
   Misprints earlier noted in 004 v. 36, 005 vv. 10, 30, 39, 40 and 006 vv. 1, 77, 79 are not in the print; notes gone.
+- 2026-12-23 · shiva-purana-021 (Satī 40): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build
+  requires `t` to equal the established text: v. 4 विषेशेण → विशेषेण, कार्त्स्येन → कार्त्स्न्येन; v. 13 सुरा सर्वे → सुराः सर्वे; v. 28 गगया → गंगया; v. 30 तस्समीपे → तत्समीपे; spacing only:
+  v. 32 सरिता वतिपावने, v. 35 पादोन विटपाय तम्, v. 40 वात्सल्याद्वि श्वसुहृदं, v. 45 विष्ण्वादि भिश्शिवः.
+  Probable, the translation follows the likely reading or leaves the word out, and the note says so: v. 6 सुरः (left out; perhaps पुनः), v. 33 अवगूह्य (अवरुह्य).
+  Probable, print kept and translated, the likely reading only in the note: v. 28 स्थान- (स्नान-), v. 31 तन्नाद- (तन्नाम-), vv. 45, 46 विष्णुं (विष्णुः; in v. 46 chapter 41 opens with the gods'
+  speech, not Śiva's). Guesses only, in the note: v. 14 अपरप्रसादं (परप्रसादं), v. 22 स्वधिष्ण्यनिलयं (स्वधिष्ण्यान्निलयं), v. 42 बाहु- (बाहुं).
+  Sense uncertain, marked "[?]": vv. 12, 14, 19 (परं मूढं विरोधिनम्), 28, 31, 42, 46. v. 26 रमणैर्विहरंतीनां is a restoration of broken type, and the note says so.
+  The Bhāgavata Purāṇa 4.6 tells the same scene and would probably settle most of these. It is not among the aids named in conventions.md, so it was not opened;
+  if Zev allows it (a public-domain Sanskrit print, no translation), compare vv. 6, 12, 14, 19, 22, 28, 31, 33, 42, 45, 46.

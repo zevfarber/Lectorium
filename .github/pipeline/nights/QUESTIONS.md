@@ -4262,3 +4262,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, found nowhere else, each marked in its note: P1430L22 لا كفاية as 'without its keep'; P1431L03 ويعضّ as a passive; P1430L21 الدهر as 'in an age'; P1431L07 على as ʿalayya, after Night 443; P1431L15 the springs of the sun's rising, and the 180 as its yearly round. How a button 'prays' the text does not say.
 - Looked up on review: buṭayn, dhirāʿ, nathra, zubānā, niḍāl, awlaja, jawzāʾ, ābiq, kifāya, ʿurwa at hawramani.com; the abjad order (Wikipedia, Abjad numerals); al-Jalālayn on Qurʾān 70:40 (lā as an extra word) and 3:7; the scholars stripped before the physician, against our Nights 443, 445 and 448. By the drafter: the Qurʾān verses, the names and order of the mansions, and al-Qurṭubī on 36:39 for their shares among the signs.
 - Nothing waits on the owner. Night 455 (from P1432L18) is next.
+
+## Night 455 (P1432L18–P1434L18, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1432L22 وايي → واين (badly blotted); P1433L04 تمكث → يمكث, of the moon; P1433L15 ييته → بيته; P1433L23 قال → قالت, the girl speaking. All seen on the scan.
+- P1434L04 نَفْسً is read نَفْسٌ, as the Qurʾān has it (the mark is a blot); P1434L03 ذَاتَكْسبُ gets the kasra it lacks and keeps its spacing. The note says both.
+- The text's slips in astrology stand, each with a note: the sun's fall in Aquarius (Libra); Jupiter's detriment with Leo (Virgo); Venus's fall in Libra (Virgo); Mercury's detriment in Taurus (Sagittarius and Pisces); Mars ten months in a sign.
+- Our readings: P1432L22 المجلس ضيق as 'the sitting is short'; P1433L22 ان اذن with the caliph as subject; P1434L07 تجاريب as 'men have put them to the test'.
+- Looked up on review: al-Qabīṣī's Introduction (Würzburg Arabic–Latin corpus) for the sun lucky in aspect and unlucky in conjunction, the aspects, the detriment and the sun's fall in Libra; al-Tahānawī on taqwīm, the dictionaries on zindīq and Lane on wakham (hawramani.com); Zandik (Wikipedia); the planets' stay in a sign (a popular article on hackernoon.com). By the drafter: Qurʾān 31:34; al-Bukhārī 1039; houses, falls and detriments (Wikipedia, Essential dignity); the Coptic months; the weekday forecasts (Wikipedia, Kalandologion).
+- Nothing waits on the owner. Night 456 (from P1434L19) is next.

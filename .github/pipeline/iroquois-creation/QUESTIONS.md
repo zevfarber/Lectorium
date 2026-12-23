@@ -61,3 +61,9 @@
   taken by the project's coordinator during your extra runs, not by you. Nothing else in the check changed; other foreign letters are still refused, and parts 01–12 pass as before with the
   same sha256. To reverse it: take the two letters out of ALLOWED and the line out of conventions.md, print a and ĭ in those two words (text, units and glossary) with a note, and
   pin part 14 again. Nothing needed from you unless you disagree.
+- 2026-12-23, part 13, 330.6: the closing quotation mark after saseʻhwātcĭstoñtˊhoʻ. is missing in the print and is supplied; the note says so. Nothing needed from you.
+- 2026-12-23, part 13, 329.4 and 329.6: oʻksĕñnoñtoⁿʼˊ (ks for sk; 329.8 and 332.1 have oʻskĕñ-) and Oteroñniʼˊăʻ (for Oteroñtoñniʼˊăʻ) are misprints, kept in the text with a note, because the check
+  requires the pinned text (README rule 5b). Nothing needed from you.
+- 2026-12-23, part 14, 334.9 and 339.8: a closing ’ before ” is supplied at 334.9; at 339.8 one printed mark closes both the speech opened at 338.7 and the name opened at 339.8, and a second ” is supplied. The
+  notes must say so. Nothing needed from you.
+- 2026-12-23, part 14, 339.7, UNSURE: the point is worn to a small slanted stroke; it is read as a full stop because a capital follows, and could be a comma. The note must say so. Nothing needed from you.

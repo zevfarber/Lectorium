@@ -16,5 +16,5 @@
 | iroquois-creation-10 | The Bridge of Rock | Hewitt pp. 309–314 | published |
 | iroquois-creation-11 | The Sun Brought Back | Hewitt pp. 315–320 | published |
 | iroquois-creation-12 | The First Man and Woman | Hewitt pp. 321–326 | published |
-| iroquois-creation-13 |  | Hewitt pp. 327–332 | todo |
-| iroquois-creation-14 |  | Hewitt pp. 333–339 | todo |
+| iroquois-creation-13 | The Two Brothers Fight | Hewitt pp. 327–332 | established |
+| iroquois-creation-14 | The Mountain and the Thunder | Hewitt pp. 333–339 | established |

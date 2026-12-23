@@ -3805,3 +3805,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Worn type, read as the plain word: P1367L10 بقوله (the dot of the ب is gone); P1369L20 اَقَامَ (the alif touches the ق and looks like لقام, but its foot runs below the line as an alif's does); P1367L22 لا لك (a stray stroke under لا).
 - Medium: P1363L08 جَهَارًا (two separate fatḥas, over ر and over the alif, taken as one tanwīn); P1363L09 وُدِّ (the kasra is a little thick, but thinner than the tanwīn of وَاشٍ in the same line); P1368L18 فِي. Low: P1363L18 فَكْفكَفَ (four marks for five letters; the third stands between the second ف and the second ك, and is taken with the ك). Low: P1367L16 اِخْوَةً (only a broken fragment of the last mark is left).
 - Nothing waits on the owner.
+
+## Night 416 (P1360L14–P1362L11, drafted and reviewed 2026-12-23, unattended)
+- Two corrections in `emend.json`, both checked on the page: P1361L01 جاية → جارية; P1361L11 يالجوهر → بالجوهر.
+- Doubtful, kept as printed and noted: الرفاق (P1361L19, verse), printed clearly; الزفاف, 'the bridal procession', would suit the line but is a conjecture. منها (P1361L12), where منهن is used of the other companies.
+- Decided meanwhile: الطريقة قديمة read as 'the tune is an old one', since it stands where the other singers name a composer. على خده read as 'looking on his cheek'. اِنْعَمْ is pointed as form I and kept, in the sense of form IV.
+- Archive, a small mark: P1361L04, over the alif of مَا in مَا قَدْ the print has a hamza-like sign with a sukūn-like mark, which the archive leaves out. It has no meaning there; nothing was changed.
+- Kept as printed and noted: السعيدان, وابوعيسى, وارادان, واريدان, ياجارية, يارشأ joined; درارى; انثنا; القلوب without its last vowel.
+- Nothing waits on the owner. Night 417 is next.

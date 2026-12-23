@@ -1,0 +1,241 @@
+{
+ "story": "kebra-nagast-ch80",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 25,
+ "generated": "2026-12-23T10:50:21Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1604,
+   "heard": "Samania, berantinugusai lofli",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰማንያ ፡ በእንተ ፡ ንጉሠ ፡ ኢሎፍሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1506,
+   "heard": "et nous avons eu le plaisir à Samsung pour lesquels nous sommes.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወናሁ ፡ ኢሎፍሊ ፡ ዘርአ ፡ ሳምሶን ፡ ይነግሡ ፡ ላዕሌሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1333,
+   "heard": "Et c'est ce que j'ai fait pour vous.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወሰምሶንሰ ፡ እምዐሠርቱ ወክልኤቱ ፡ ደቂቀ ፡ ያዕቆብ ፡ ዘርአ ፡ ዳን ፡ ውእቱ ፡ ወልደ ፡ አመት ፡ እምያዕቆብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.167,
+   "heard": "Où est-ce que Samson n'a également pas vu ?",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ውእቱሰ ፡ ሳምሶን ፡ ናየድዐክሙ ፡ ዘከመ ፡ ኮነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1282,
+   "heard": "A Staraya Malaka, le instinctif, a été d'allemander entre le 21 et 12 ans,  puis deув le courage pouraitre à faire de la chute de sa mère en Nasser,  et de partner pour l'esprit, pour les filles et les enfants du MEDHAN,  et les enfants du MEDHAN, les Matins, mais même les parents de la famille,  et même la nourriture à sel de la anticap reports.  A Staraya Malaka, le instinctif, a été d'allemander entre le 21 et 12 ans,  puis deuter le courage pour la chute de sa mère,  et deuter le courage pour la chute de sa mère II.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "አስተርአያ ፡ መልአከ ፡ እግዚኣብሔር ፡ ለእሙ ፡ ለሰምሶን ፡ ወይቤላ ፡ ተዐቀቢ ፡ እምኵሉ ፡ ርኩስ ፡ ወኢትቅረቢ ፡ ዘእንበለ ፡ ኀበ ፡ ምትኪ ፡ እስመ ፡ ዘይትወለድ ፡ እምኔኪ ፡ ናዝራዊ ፡ ቅዱሱ ፡ ለእግዚኣብሔር ፡ ወይከውን ፡ መድኀኒቶሙ ፡ ለእስራኤል ፡ እምእደ ፡ ኢሎፍሊ ። ወእምዝ ፡ ወለደቶ ፡ ወካዕበ ፡ አስተርአያ ፡ ወይቤላ ፡ ኢታዕርጊ ፡ መላጼ ፡ ዲበ ፡ ርእሱ ፡ ወኢይብላዕ ፡ ሥጋ ፡ ወኢወይነ ፡ ወኢያውስብ ፡ እምባዕድ ፡ ፈጥረት ፡ ዘእንበለ ፡ እምዘመዱ ፡ ወቤተ ፡ አቡሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1373,
+   "heard": "Vous avez vu ce que j'ai fait pour vous, vous avez vu ce que j'ai fait pour vous",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወዘከመ ፡ ወሀቦ ፡ እግዚኣብሔር ፡ ኀይለ ፡ ሰማዕክሙ ፡ በውስተ ፡ መጽሐፈ ፡ መሳፍንት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1328,
+   "heard": "Il s'est dit qu'il s'est dit qu'il s'est dit que le deer entre la fiche et le de girer.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወተዐደወ ፡ ትእዛዘ ፡ እግዚኣብሔር ፡ ወቦአ ፡ ወአውሰበ ፡ ውስተ ፡ አዋልደ ፡ ኢሎፍሊ ፡ ቈላፋን ፡ ወበእንተዝ ፡ ተምዕዖ ፡ እግዚኣብሔር ፡ ወመጠዎ ፡ ውስተ ፡ እደዊሆሙ ፡ ለሰብአ ፡ ኢሎፍሊ ፡ ቈላፋን ፡ ወአዖርዎ ፡ አዕይንቲሁ ፡ ወረሰይዎ ፡ መስተዛውዐ ፡ በውስተ ፡ ቤተ ፡ ንጉሦሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Et à la fin de la vidéo, je vous remercie.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወአፍረሰ ፡ መልዕልቶሙ ፡ ወቀተሎሙ ፡ ሰብዓ ትእልፊት ፡ ወበሕይወቱሰ ፡ ቀተሎሙ ፡ ሰብዓ ትእልፊት ፡ ወክልኤቱ ትእልፊት ፡ በኀጺን ፡ ወበእብን ፡ ወበበትር ፡ ወበመንከሰ ፡ አድግ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "Le nom de la chambre de l'Israël n'est pas le nom de l'Israël.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "እስመ ፡ ብዝኆሙ ፡ ከመ ፡ አንበጣ ፡ እስከ ፡ አኅደጎሙ ፡ ለእስራኤል ፡ እምግብርናተ ፡ ኢሎፍሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1449,
+   "heard": "ux émises en Nise de la Lille à l'Eme de Samson  et des insétyrités moutent de Samson  m'asselles à Bailou Fli",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ፀንሰት ፡ ደሊላ ፡ እምሳምሶን ፡ ወእንዘ ፡ ፅንስት ፡ ይእቲ ፡ ሞተ ፡ ሳምሶን ፡ ምስለ ፡ ሰብአ ፡ ኢሎፍሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1485,
+   "heard": "Et les enfants de la vie et de l'Église et de l'Église sont de leur vie et de leur vie.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወወለደት ፡ ወልደ ፡ ደሊላ ፡ ወሰመየቶ ፡ ምናሔም ፡ ዘርአ ፡ ኀያል ፡ ብሂል ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1553,
+   "heard": "et le plus important est que l'on puisse se dérouler.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወደሊላሰ ፡ እኅታ ፡ ይእቲ ፡ ለመክሳባ ፡ ብእሲተ ፡ ንጉሠ ፡ ኢሎፍሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "Et il a été déçue par le chien de sa mère, et il a été déçue par le chien de sa mère.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ቀተሎ ፡ ሰምሶን ፡ ለንጉሠ ፡ ኢሎፍሊ ፡ በውስተ ፡ ቤት ፡ ምስለ ፡ ሕዝቡ ፡ ወለሊሁኒ ፡ ሞተ ፡ ምስሌሁ ፡ ወገብአት ፡ ደሊላ ፡ ኀበ ፡ እኅታ ፡ ንግሥተ ፡ ኢሎፍሊ ፡ መክሳባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1263,
+   "heard": "Le nom de la chambre est une grande part de l'histoire de Dieu.  En effet, le nom de la chambre est une grande part de l'histoire de Dieu.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "እስመ ፡ ክልኤሆን ፡ ላሕያት ፡ እማንቱ ፡ ወአልቦን ፡ ውሉደ ፡ ወባሕቱ ፡ ፅኑሳት ፡ ህየ ፡ ስድስቱ ፡ አውራኅ ፡ መክሳባ ፡ እምዘ ፡ ፀንሰት ፡ እምኀበ ፡ ቈላሶን ፡ ንጉሠ ፡ ኢሎፍሊ ፡ ወደሊላ ፡ አርባዕቱ ፡ አውራኅ ፡ እሙንቱ ፡ እምዘ ፡ ፀንሰት ፡ እምሳምሶን ፡ ወሞቱ ፡ አምታቲሆን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Et il faut qu'il ne fasse pas de l'invasion du monde et de l'invasion du monde.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወይትፋቀራ ፡ ፈድፋደ ፡ ወፍቅሮንሂ ፡ አኮ ፡ ከመ ፡ አኃት ፡ አላ ፡ ከመ ፡ እም ፡ ለሕፃና ፡ ወከመ ፡ ሕፃን ፡ ለእም ፡ ከማሁ ፡ ፍቅሮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "et le nom de la chameule de la Chameule.  On ne peut pas le dire,  c'est parce que l'on ne peut pas le dire.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወነበራ ፡ ክልኤሆን ፡ ኅቡረ ፡ ወመንግሥትሰ ፡ ውስተ ፡ እዴሃ ፡ ለመክሳባ ፡ እምእለ ፡ ተርፉ ፡ እምቀትለ ፡ ሰምሶን ፡ በውስተ ፡ ቤተ ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1428,
+   "heard": "Si tu veux te parler de ce que tu veux, tu peux te parler de ce que tu veux.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እስመ ፡ አልቦ ፡ ዘተርፈ ፡ እምደቂቀ ፡ ኀይለ ፡ መንግሥተ ፡ ኢሎፍሊ ፡ ወበእንተዝ ፡ ነግሠት ፡ ላዕለ ፡ እለ ፡ ተርፉ ፡ መክሳባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "La personne n'est pas là pour lui et il n'est pas là pour lui, et il n'est pas là pour lui",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይብልዋ ፡ ነግሀ ፡ ወሰርከ ፡ አልብነ ፡ ንጉሠ ፡ ዘእንበሌኪ ፡ ካልአ ፡ ወዘእንበለ ፡ ዘወፅአ ፡ እምከርሥኪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1467,
+   "heard": "La maçonnée de la maison de son fils est la maçonnée de son père  et la maçonnée de son fils est la maçonnée de son fils",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ለእመ ፡ አሠነየ ፡ ለነ ፡ እግዚእነ ፡ ዳጎን ፡ ይከውን ፡ ወልደ ፡ ዘውስተ ፡ ከርሥኪ ፡ ዘያነሥኦ ፡ ለአምላክነ ፡ ዳጎን ፡ ወዘይነግሥ ፡ ላዕሌነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1632,
+   "heard": "et ne fais pas attention à l'église,  pour qu'il soit de l'air et de l'air,  et ne fait pas attention à l'église.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወእመሂ ፡ ኮነት ፡ ወለተ ፡ ናነግሣ ፡ ላዕሌነ ፡ ከመ ፡ ይኩን ፡ ስምኪ ፡ ወስመ ፡ ቈላሶን ፡ እግዚእነ ፡ ላዕሌነ ፡ ዝክርክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Mais waveforms comme des pierres et de la pique, il n'y a pas besoin d'un diamètre en ce moment, c'est Mars.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ወለደት ፡ ተባዕተ ፡ ወተፈሥሑ ፡ ኵሎሙ ፡ ሰብአ ፡ ኢሎፍሊ ፡ ወገነዩ ፡ ላቲ ፡ ወሐለዩ ፡ እንዘ ፡ ይብሉ ፡ ዳጎን ፡ ወቤል ፡ አክበርዋ ፡ ወአፍቀርዋ ፡ ለመክሳባ ፡ ወተረክበ ፡ ዘርአ ፡ ቈላሶን ፡ እምኔሃ ፡ ለመክሳባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1544,
+   "heard": "Et c'est pour moi que l'on se dévise et qu'on se dévise et qu'on se dévise.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወደሊላኒ ፡ ወለደት ፡ ወልደ ፡ ወሐፀናሆሙ ፡ በብዙኅ ፡ ክብር ፡ ለደቂቆን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.156,
+   "heard": "Vosobhakona lo muhammustuamataybalu waite waanayubakatmihun.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ኮነ ፡ ሎሙ ፡ ኀምስቱ ፡ ዓመተ ፡ ይበልዑ ፡ ወይትዋነዩ ፡ በቅድሜሆን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Et je vous dis à bientôt pour une nouvelle vidéo !  Et à bientôt !",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወገብራ ፡ ሎሙ ፡ ዐስቀ ፡ ዘዲባጋት ፡ ወሰዋትለ ፡ ውስተ ፡ ሐቌያቲሆሙ ፡ ወአዕኑገ ፡ ውስተ ፡ ክሳውዲሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1411,
+   "heard": "Le rassaillement de l'amortisseur a été réveillé.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወረሰይዎ ፡ ንጉሠ ፡ ለወልደ ፡ መክሳባ ፡ ውስተ ፡ መንበረ ፡ አቡሁ ፡ ላዕለ ፡ ኢሎፍሊ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

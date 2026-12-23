@@ -1,0 +1,241 @@
+{
+ "story": "kebra-nagast-ch81",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 25,
+ "generated": "2026-12-23T10:56:25Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1488,
+   "heard": "Samania Wahaduza Kama Katalu,  Wolda Samsola Wolda Nubusei Lofli.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰማንያ ወአሐዱ ፡ ዘከመ ፡ ቀተሎ ፡ ወልደ ፡ ሳምሶን ፡ ለወልደ ፡ ንጉሠ ፡ ኢሎፍሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.124,
+   "heard": "Wouss, au sable d'a accordé leWebless sans la police !",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ ወልድ ፡ አከምሔል ፡ ወልደ ፡ ሳምሶን ፡ ወይቤላ ፡ ለእሙ ፡ ደሊላ ፡ ለምንት ፡ አነ ፡ ኢይነግሥ ፡ ወኢይነብር ፡ ላዕለ ፡ ዝንቱ ፡ መንበር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1482,
+   "heard": "Et il s'est dit qu'il était un peu malade et qu'il était bien joué.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ እሙ ፡ ኅድግ ፡ ወልድየ ፡ ኢኮነት ፡ ዛቲ ፡ መንበር ፡ ዘአቡከ ፡ ወኢኮነ ፡ ዝየ ፡ ሀገሩ ፡ ለአቡከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Et vous avez le droit de vous dire le bonheur de votre père.  Et vous avez le droit de vous dire le bonheur de votre mère.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወአንተሰ ፡ ለእመ ፡ አልሀቀከ ፡ አምላከ ፡ አበዊከ ፡ ተሐውር ፡ ኀበ ፡ መንበረ ፡ አቡከ ። ወይቤላ ፡ ወልዳ ፡ አልቦ ፡ ኢየኀድግ ፡ ኪያኪ ፡ እምየ ፡ ወመክሳባ ፡ እምየ ፡ ወእነግሥ ፡ በዝየ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Et pour les gens qui ont pu s'occuper de la somme, il faut s'occuper de la somme.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወአሐተ ፡ ዕለተ ፡ ሰክሩ ፡ ክልኤሆሙ ፡ እምድኅረ ፡ ኀለፈ ፡ ምሳሕ ፡ ወተዐጽወ ፡ ኀዋኅው ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Je vous souviens que le gouvernement de l'Ontario a su que le gouvernement de l'Ontario est obligé de le faire, et que le gouvernement de l'Ontario a un accord de l'Ontario.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወሀለዋ ፡ ይነብራ ፡ ክልኤሆን ፡ ከመ ፡ ይብልዓ ፡ ሥጋ ፡ ወእሙንቱኒ ፡ ደቂቅ ፡ ይትዋነዩ ፡ ቅድሜሆን ፡ ወይበልዑ ፡ ምስሌሆን ፡ ወአሐቲ ፡ አመት ፡ ትእኅዝ ፡ መጽብኀ ፡ በማእከሌሆን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Et les gens qui ont des enfants,  nous sommes prêts à les faire.  Nous sommes là pour vous,  pour vous, pour vous, pour vous.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወነሥአ ፡ አኬሜሔል ፡ ወልደ ፡ ደሊላ ፡ ሥጋ ፡ ምልአ ፡ ክልኤሆን ፡ እደዊሁ ፡ እምነ ፡ መጽብኅ ፡ ወተፍእመ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "et la faute de la faute de la faute de son fils, le plus fort de la faute de la faute de la faute de son fils.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወዘአትረፈ ፡ እምአፉሁ ፡ ጠለፎ ፡ ወልደ ፡ መክሳባ ፡ ጥብሬሌስ ፡ ንጉሠ ፡ ኢሎፍሊ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Et je veux que tu puisses le faire, et que tu puisses le faire avec ta mère.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወአውፅአ ፡ ሰይፎ ፡ አኬሜሔል ፡ ወአውቀዮ ፡ ርእሶ ፡ ወወድቀት ፡ ውስተ ፡ መጽብኅ ፡ ዘእንበለ ፡ የኀጥ ፡ እንተ ፡ ሄደ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "Merci d'avoir regardé la vidéo !",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወሥጋሁኒ ፡ ወድቀ ፡ ውስተ ፡ ጸፍጸፈ ፡ ቤት ፡ ወአንቀጥቀጠ ፡ እዴሁ ፡ ወእገሪሁ ፡ ወተፈጸመ ፡ ሶቤሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et si vous avez appris le nom de la chambre, vous avez le droit de faire le bon travail.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወእማንቱሰ ፡ እማቲሆሙ ፡ አኀዞን ፡ ፍርሀት ፡ ወድንጋፄ ፡ ወኢነገራ ፡ ወኢለመኑሂ ፡ እስመ ፡ ፈርሃ ፡ ወውኅጣ ፡ ዘውስተ ፡ አፉሆን ፡ ወተናጸራ ፡ እስመ ፡ ኢያእመራ ፡ ዘይገብራ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.139,
+   "heard": "Mais il semble que la faute de l'Éménagement et la faute de l'Éménagement ne sont pas assis à la plus grande faute de l'Éménagement.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይእቲሰ ፡ አመት ፡ ተንሥአት ፡ እምኔሆን ፡ ወነሥአት ፡ ርእሶ ፡ እምነ ፡ መጽብኅ ፡ ወአስተጣግዐት ፡ ዲበ ፡ ክሳዱ ፡ ወከደነቶ ፡ ልብሳ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1259,
+   "heard": "et l'échec de la mort de la mère a été réveillé comme un échec de la chameule.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወተንሥአት ፡ ደሊላ ፡ ወመልኀት ፡ ሰይፈ ፡ ምውት ፡ ወልደ ፡ እኅታ ፡ ወሖረት ፡ ከመ ፡ ትቅትሎ ፡ ለኣኬሜሔል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.133,
+   "heard": "Et il s'est fait un petit tour de l'armée et il est là pour vous.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ ተጸወነ ፡ ኀበ ፡ ምስዋረ ፡ ዐምድ ፡ ወተደለወ ፡ ለቀትለ ፡ እሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Et il n'y a pas eu de problème si on l'a dit.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወተንሥአት ፡ እኅታ ፡ ወአኀዘታ ፡ እንዘ ፡ ትብል ፡ ለምንት ፡ ተሀጐልነ ፡ እምካልኣኒሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "et s'étauerait au point qu'ils n'aient pas des appréciations s'y transmettre.  Et à la fin de l'année, au bout du haut, à l'âge des vels,  ils ne sont même pas là, c'est pour ça qu'ils ont atteint la vue de la joie.  Ils ne sont sûrs que de l'aide de ces victimes du Mur de l'Est.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወዝንቱሰ ፡ ዘጕንዱ ፡ እኩይ ፡ ኢይክል ፡ ፈሪየ ፡ ሠናየ ፡ ንዒ ፡ እኅትየ ፡ ኪያኪኒ ፡ ኢያህጕልኪ ። ወነሥአት ፡ እምእዴሃ ፡ ሰይፈ ፡ ወአንሥአት ፡ እምትርኣሲሃ ፡ ልብሰ ፡ ሠናየ ፡ ዘሜላት ፡ ዘይለብሱ ፡ ነገሥት ፡ ወወሀበቶ ፡ ወየውሀቶ ፡ በጥዑም ፡ ቃል ፡ እንዘ ፡ ትብል ፡ ንሣእ ፡ ወልድየ ፡ ልብሰ ፡ ወትነብር ፡ አንተ ፡ ዲበ ፡ መንበረ ፡ መንግሥተ ፡ ኢሎፍሊ ። ወውእቱሰ ፡ ኮነ ፡ ፀዋገ ፡ ከመ ፡ ድብ ፡ እስመ ፡ ፈቀደ ፡ ይቅትሎን ፡ ለክልኤሆን ፡ እስከ ፡ የኀድጋ ፡ ቤተ ፡ ወወፅኣ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Oumz-soobayadganasawalabsamilatawwasa'afa",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ሶበ ፡ የኀድጋ ፡ ነሥአ ፡ ወለብሰ ፡ ሜላተ ፡ ወወፅአ ፡ አፍአ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1657,
+   "heard": "Et je vous remercie pour votre soutien et pour votre soutien.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወእማንቱኒ ፡ ቦኣ ፡ ወገነዛ ፡ በድኖ ፡ ወቀበራሁ ፡ በጽምሚት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1424,
+   "heard": "et le jour où il y a des gens qui ont été réclamés et qui ont été réclamés et qui ont été réclamés et réclamés.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ኮነ ፡ ጊዜ ፡ ድራር ፡ ኀሠሥዎ ፡ ወኢረከብዎ ፡ ወተስእልዎ ፡ መሐዛት ፡ ወመገብት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Et vous devez les appeler et les entendre,  en attendant que vous puissiez les rencontrer,  et que vous ne puissiez pas les ramener.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወትቤሎሙ ፡ እሙ ፡ እስመ ፡ ሐመ ፡ ውእቱ ፡ ንጉሥክሙ ፡ ወዝንቱ ፡ ይነብር ፡ ህየንቴሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1449,
+   "heard": "et les gens et les gens qui ont été éloignés et qui ont été éloignés.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወነሥእዎ ፡ ወአንበርዎ ፡ ወሠርዑ ፡ ማእደ ፡ ወተፈሥሑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1489,
+   "heard": "Les parents de l'aimant de la mère de la mère de la mère de l'enfant de Samsung ne sont pas là pour le pour Meunalbouz et l'aimant de l'Azalou.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወእምአሜሃ ፡ ነግሠ ፡ ወልደ ፡ ሳምሶን ፡ ላዕሌሆሙ ፡ ወአልቦ ፡ ዘተዐደወ ፡ እምትእዛዙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1526,
+   "heard": "On ne peut pas faire de la même chose.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "እምዘ ፡ ኀምስቱ ፡ ክረምት ፡ ዘተወልደ ፡ ዘንተ ፡ ገብረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1477,
+   "heard": "et que nous n'avons pas besoin de l'eau.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወኮነት ፡ መንግሥተ ፡ ኢሎፍሊ ፡ ሎቱ ፡ ወለዘርኡ ፡ እምድኅሬሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Non, ok, t'as au cœur quand même un geste de flingue qui est un peu plus de l'entraînement.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ናሁኬ ፡ ተዐውቀ ፡ ከመ ፡ መንግሥተ ፡ ኢሎፍሊኒ ፡ ከመ ፡ ዘኮነ ፡ ለዘርአ ፡ ሴም ፡ ውእቱ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

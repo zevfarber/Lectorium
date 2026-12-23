@@ -1,0 +1,268 @@
+{
+ "story": "kebra-nagast-ch77",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 28,
+ "generated": "2026-12-23T10:38:26Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.0,
+   "cpc": 0.18,
+   "heard": "7, 7, 2, 1, 2, 2, 1, 2, 8, 9, 9, 10, 11, 12, 14, 15, 18, 19, 20, 23, 25, 26, 27, 3, 28, 30, 30, 36, 29, 30, 40, 40, 40, 41...",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰብዓ ወሰብዐቱ ፡ በእንተ ፡ ንጉሠ ፡ ፋርስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1427,
+   "heard": "On est en train de faire une vidéo pour vous, et je vous souhaite une bonne journée !",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወንጉሠ ፡ ፋርስኒ ፡ ዘርአ ፡ ሴም ፡ ውእቱ ፡ ወዘበእንቲአሁ ፡ ናየድዐክሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1379,
+   "heard": "Et qui ne peut pas m'occuper de ce qu'il fait.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወለደ ፡ ይሁዳ ፡ ክልኤ ፡ ደቂቀ ፡ ወአእተወ ፡ ሎቱ ፡ ትዕማርሃ ፡ ለዘ ፡ ይልህቅ ፡ ወልዱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1386,
+   "heard": "et morta oufannou lazainis oualdoa be'akamayakam lazhouhou zaraa habab al-situahou.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወሞተ ፡ ወፈነዎ ፡ ለዘ ፡ ይንእስ ፡ ወልዱ ፡ ኀቤሃ ፡ ከመ ፡ ያቅም ፡ ለእኁሁ ፡ ዘርአ ፡ ኀበ ፡ ብእሲቱ ፡ እኁሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1245,
+   "heard": "ou atouni gabra zayi sali eqzi abir waifakada kama yakam zara alahu bakam  azazu abu yuhuda wausso baisek mas la tdammaryawas  zar ou usta midir kama ita kourusta karsazia waisa me zarahu",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወውእቱኒ ፡ ገብረ ፡ ዘይጸልእ ፡ እግዚኣብሔር ፡ ወኢፈቀደ ፡ ከመ ፡ ያቅም ፡ ዘርአ ፡ ለእኁሁ ፡ በከመ ፡ አዘዞ ፡ አቡሁ ፡ ይሁዳ ፡ ወውእቱሰ ፡ ሶበ ፡ ይሰክብ ፡ ምስለ ፡ ትዕማር ፡ ያወፅእ ፡ ዘርኦ ፡ ውስተ ፡ ምድር ፡ ከመ ፡ ኢይትዐቈር ፡ ውስተ ፡ ከርሠ ፡ ዚአሃ ፡ ወኢይሰመይ ፡ ዘርአ ፡ እኁሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "A la vie faquette, comme y'a qu'un zara'al ambilistique, basse ma zia'hu.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "አላ ፡ ይፈቅድ ፡ ከመ ፡ ያቅም ፡ ዘርአ ፡ እምብእሲቱ ፡ በስመ ፡ ዚአሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Il n'y a pas de problème de la paix, mais il n'y a pas de problème.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወርእዮ ፡ እግዚኣብሔር ፡ እከየ ፡ ምግባሪሁ ፡ ሜጠ ፡ ገጾ ፡ እምኔሁ ፡ ወቀተሎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Et pour les gens qui ont eu la chance de se faire des choses, il faut que l'Israël soit en train de se faire des choses.  Et il faut que l'Isaab soit en train de se faire des choses.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወአግብኣ ፡ ይሁዳ ፡ ሐሙሃ ፡ ለትዕማር ፡ ወአእተዋ ፡ ውስተ ፡ ቤተ ፡ አቡሃ ፡ ወይቤሎሙ ፡ ለአዝማዲሃ ፡ ዕቀብዋ ፡ ለዛቲ ፡ እስራኤላዊት ፡ ወኢታርኵስዋ ፡ ኀበ ፡ ባዕድ ፡ እስመ ፡ ብየ ፡ ንኡሰ ፡ ሕፃነ ፡ ለእመ ፡ አልሀቆ ፡ እግዚኣብሔር ፡ እሁቦ ፡ ኪያሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1346,
+   "heard": "Et si le pouvoir de la France est un état à l'échec,  et le pouvoir de la France est un état à l'échec,  et la France est un état à l'échec,",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእንዘ ፡ ትነብር ፡ ምዕስብት ፡ ውስተ ፡ ቤተ ፡ አቡሃ ፡ ናሁ ፡ መጽአ ፡ ይሁዳ ፡ ሐሙሃ ፡ ውስተ ፡ መራዕየ ፡ አዕጻዳተ ፡ አባግዒሁ ፡ ከመ ፡ ይቅርጽ ፡ ፀምረ ፡ ምስለ ፡ ብዙኅ ፡ ፍግዓ ፡ ወተድላ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1398,
+   "heard": "Vous vousações de l'enseignement de marchations comme le corsage de bienvenue et d'enseignement de la faute.  Vous avez été convainc par le campagnes, vous avez été mis un nightmare.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወትዕማርሰ ፡ ሶበ ፡ ሰምዐት ፡ ከመ ፡ መጽአ ፡ ሐሙሃ ፡ ገደፈት ፡ እምላዕሌሃ ፡ አልባሰ ፡ ምዕስብና ፡ ወተረሰየት ፡ በአልባሰ ፡ ክብር ፡ ወተገልበበት ፡ በአምሳለ ፡ ዘማት ፡ ወሖረት ፡ እንተ ፡ ድኅሬሁ ፡ ወነበረት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.148,
+   "heard": "Walaakhaabehaanzeybuilifakribahabegi",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወለአከ ፡ ኀቤሃ ፡ እንዘ ፡ ይብል ፡ እፈቅድ ፡ እባእ ፡ ኀቤኪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1617,
+   "heard": "et de la même manière, je me suis rendu compte.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ ምንተ ፡ ትሁበኒ ፡ ዐስብየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1614,
+   "heard": "et les deux à l'aise, mais les deux à l'aise, mais les deux à l'aise...",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወይቤላ ፡ እፌኑ ፡ ለኪ ፡ ነግሀ ፡ በጽባሕ ፡ ማሕስአ ፡ ጠሊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.168,
+   "heard": "et les autres sont dans la salle de la salle de la salle de Talita.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ ሀበኒ ፡ አኅዘ ፡ እስከ ፡ ትሁበኒ ፡ ጠሊተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Et vous avez des choses à faire pour que vous puissiez être un peu plus d'inquiétude.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወወሀባ ፡ በትረ ፡ ወሕልቀተ ፡ ወቆብዐ ፡ እንተ ፡ መትሕተ ፡ አክሊሉ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1514,
+   "heard": "Wa-bouahabihawa n'asat wa hurratus tabi'ta wa fannawilati bas-battali.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወቦአ ፡ ኀቤሃ ፡ ወነሥአት ፡ ወሖረት ፡ ውስተ ፡ ቤታ ፡ ወፈነወ ፡ ላቲ ፡ በጽባሕ ፡ ጠሌ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Et les plus grands et les plus belles, les plus belles, et les plus belles, et les plus belles.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወተስእሉ ፡ አግብርቲሁ ፡ ወይቤሉ ፡ አይቴ ፡ ውእቱ ፡ ቤተ ፡ ዘማት ፡ ወይቤልዎሙ ፡ አልቦ ፡ ውስተ ፡ ሀገርነ ፡ ዘማት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1488,
+   "heard": "Wajabou Wusta'garroumou wana'garou kamalbou Wusta'garroumou zamaat.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወገብኡ ፡ ውስተ ፡ ሀገሮሙ ፡ ወነገርዎ ፡ ከመ ፡ አልቦ ፡ ውስተ ፡ ሀገሮሙ ፡ ዘማት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "Mais mais y'a pas hâte de voir ce qu'il y a d'autres.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ይሁዳ ፡ ኅድጉአ ፡ ፈቃደ ፡ እግዚኣብሔር ፡ ለይኩን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1468,
+   "heard": "et on ne peut pas l'assurer et on ne peut pas l'assurer",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ፀንሰት ፡ ትዕማር ፡ ወነገርዎ ፡ ለሐሙሃ ፡ ከመ ፡ ፀንሰት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1226,
+   "heard": "Et il s'est réunit à la maison de l'Israël, et il s'est réunit à la maison de l'Israël.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ወነሥአ ፡ መላህቅተ ፡ እስራኤል ፡ ኀበ ፡ አቡሃ ፡ ለትዕማር ፡ ወይቤሎ ፡ አቅርብ ፡ ሊተ ፡ ወለትከ ፡ ፅንስተ ፡ ከመ ፡ ንውግራ ፡ በአእባን ፡ በከመ ፡ አዘዘ ፡ ሙሴ ፡ እስመ ፡ አኅሰረት ፡ ቤተ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1466,
+   "heard": "et le pays de la ville de Marabou a été réveillé.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወነገርዋ ፡ ለትዕማር ፡ አቡሃ ፡ ወአዝማዲሃ ፡ ከመ ፡ ከመዝ ፡ ይቤ ፡ ሐሙሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Mais si tu n'es pas au courant de ta femme et tu n'es pas reçue, tu dois être resté à l'héement et me laisser de l'argent.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወአውፅአት ፡ ሕልቀተ ፡ ወበትረ ፡ ወቆብዐ ፡ ወወሀበት ፡ ለአቡሃ ፡ ወለአዝማዲሃ ፡ ወትቤሎሙ ፡ ባዕለ ፡ ዝንቱአ ፡ ዘአስሐተኒ ፡ ወይውግሩኒ ፡ ምስሌሁ ፡ በአእባን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Je ne sais pas si vous avez compris ou pas, mais je ne sais pas si vous avez compris ou pas.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ርእየ ፡ ይሁዳ ፡ ንዋዮ ፡ አእመረ ፡ ወይቤ ፡ ጸድቀት ፡ ትዕማር ፡ እምኔየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1957,
+   "heard": "Waha Daga wa Tawabitwo",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወኀደጋ ፡ ወአተወ ፡ ቤቶ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1635,
+   "heard": "et l'un des plus importants de l'éthique, le pharese et le zara.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወወለደት ፡ ትዕማር ፡ መንታ ፡ ክልኤተ ፡ ሕዝበ ፡ ፋሬስ ፡ ወዛራ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1283,
+   "heard": "Et le nom de la foule de Faris et de Naxe est le nom de la foule de la foule de Faris et de Naxe.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወተሐንጸት ፡ ፋርስ ፡ በስመ ፡ ፋሬስ ፡ ወነግሠ ፡ ላዕሌሃ ፡ ውእቱ ፡ ወዘርኡ ፡ እምድኅሬሁ ፡ ወተሰምዩ ፡ ፈረሳዊያን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1556,
+   "heard": "Je vous remercie pour cette vidéo.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ናሁኬ ፡ ተዐውቀ ፡ ንጉሠ ፡ ፋርስ ፡ ከመ ፡ ዘርአ ፡ ሴም ፡ ውእቱ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

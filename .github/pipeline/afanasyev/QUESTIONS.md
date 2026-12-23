@@ -438,3 +438,9 @@
 - «вытягайте», «отымешь», «увесь», «русска», «воня̀», «ходоромъ», «сорокопудовая» keep their form in the modern line and the voice; «Взяла-все» keeps its hyphen (взяла-всё).
 - вытяга́йте is stressed after Ukrainian витяга́ти; Russian dictionaries list only a perfective вы́тягать, which would give вы́тягайте. Worth a listen. пру́гами, сорокопудо́вый and зми́ев were found in no source consulted and are given from knowledge.
 - The notes on scattering a serpent’s ashes (25), the coarseness of дрыхнуть (55) and a kingdom rolled into an egg (64) rest on general knowledge.
+
+## 2026-12-23 · ivan-suchenko-3 (no. 54, part 3) published
+- «въ-четверомъ» → вчетвером; «да-й», «покличь», «заглянь», «весильномъ», «шматья» keep their form in the modern line and the voice. «па̀ра» (steam) is read like пара ‘pair’, which is right.
+- Stresses found in no source consulted, given from knowledge: загля́нь, веси́льный (in Russian spelling), сорто́в, сообщена́. Worth a listen.
+- The notes on the two tubs (12), Sunday weddings (32), Cossack forelocks (65), wedding crowns (72) and Maksimovich’s dates (73) rest on general knowledge.
+- ivan-suchenko-2 went live a few minutes before its status in parts.json was set to published and its claim released; both were put right in the commit of part 3.

@@ -107,3 +107,9 @@
 - The print's Latin labels c–g are voiced ц, д, е, ф, г (mt-overrides.json), as a, b already are а, б: Latin c, d, f, g are named цэ, дэ, эф, гэ (or жэ) in Russian, so the voice says nearly the Latin letter's name, and the romanised line shows c, d, e, f, g. Part b (h–o) needs the same: suggested h→х, k→к, l→л, m→м, n→н, o→о. A Latin x or z in part c has no single obvious letter; decide there.
 - Decided meanwhile, marked in the notes: «дѣдину полянку» as ‘grandad's glade’ (possessive adjective); «здышутъ» as ‘sigh’, following Afanasyev's own query; «ножку подломила» as the flea's own leg, most naturally; whose the sledges are is left open; «въ три ноги бьетъ» (variant footnote) as ‘beating away with three feet’, uncertain; the Perm line taken to cover d–g, the Novgorod line c only, so the origin of a and b is not stated.
 - «залетили» (и in italics, no bracket) is voiced as printed, beside летели and доспели, where Afanasyev adds the ѣ.
+
+## 2026-12-23 · pribautki-b published
+- Uncertain words, translated with the doubt stated in the notes: «понаплетка» (‘gossip’), «полтиною замѣчать» (“mark it”, where one expects ‘bolt’), «взорятъ» (‘watch’), «трубица гороховая», «Сёмъ-пересёмъ», «капустникъ» (cabbage patch, or a cabbage pie), «заходъ» (‘yard’), «порняй» (‘more briskly’, or ‘stronger’ of the brew).
+- «типунъ … не судья»: the note suggests, as our guess, that an older тіунъ / тивунъ ‘steward and judge’ lies behind типунъ ‘the pip’. The text and the English keep the pip.
+- The glossary entry себѣ still lacks the prepositional (о себѣ): it is 257 characters long, the limit is 260, and entries are broadened, never rewritten. The unit's note explains the form. To decide: may a full entry be shortened so that a new use fits?
+- Labels h–o voiced х, к, л, м, н, о, as suggested under pribautki-a.

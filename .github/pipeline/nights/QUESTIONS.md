@@ -3711,3 +3711,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Glossary: existing entry corrected deliberately — أَمَا said 'negative-expecting'; it now says that it expects the answer yes.
 - Local `main` was a stale shallow snapshot at the start, so `git pull` stopped on 'divergent branches'. The old tip was confirmed as an ancestor of the live `main`, and local `main` was moved to it. Nothing was lost.
 - Nothing waits on the owner. Night 407 is next.
+
+## Night 407 (P1342L20–P1345L11, drafted 2026-12-23, unattended)
+- Library label: `Night 407 · Hind bint al-Nuʿmān and ʿAdī ibn Zayd ends / Diʿbil al-Khuzāʿī, the Woman and Muslim ibn al-Walīd / Isḥāq al-Mawṣilī and the Merchant begins`. The names of the two new tales are the page headlines of vol. 2 pp. 433–435 (حكاية دعبل الخزاعي مع المرأة ومسلم بن الوليد; حكاية اسحق بن ابراهيم الموصلي مع الرجل التاجر). The night's own title is the Diʿbil tale, which stands whole in it, not the seven lines of the tale that begins last.
+- Two corrections in `emend.json`, both checked on the page: P1342L22 ثلٰت → ثلٰث (as in Night 406); P1345L02 شديدا جد → شديد اجد (misplaced space, entered as two lines).
+- Kept as printed and noted: قَلِيْلً (P1343L11, low confidence in the archive); طَاهِرٌ (P1344L17); مَنَاف without its last vowel (P1344L19); صديق after كان (P1344L05); نفقت for انفقت (P1344L22); الحماقه.
+- Doubtful, decided meanwhile: شارع يعرف بالحرم read al-Ḥaram (Night 408 should use the same); what height Manāf means; عِطْفُ taken as ʿaṭf, 'sympathy'.

@@ -34,7 +34,7 @@
 | shiva-purana-028 |  |  | published |
 | shiva-purana-029 |  |  | published |
 | shiva-purana-030 |  |  | published |
-| shiva-purana-031 |  |  | todo |
+| shiva-purana-031 |  |  | established |
 | shiva-purana-032 |  |  | todo |
 | shiva-purana-033 |  |  | todo |
 | shiva-purana-034 |  |  | todo |

@@ -199,3 +199,9 @@
 ## 2026-12-23 · emelya-durak-1 published
 - «что̀ и мущинѣ въ пору идти» can also mean ‘such that it is a man’s job to go’; the note gives both readings, and the translation keeps ‘hard enough even for a man’.
 - The change to the build was tested again: the 60 published parts come out the same, byte for byte, with the committed build and with the new one. In six of them a rebuild would differ from the file now published, with either build (morozko-a, lisichka-sestrichka-b, -c, -d, orel-i-vorona, puzyr-solominka-i-lapot), so the cause is older than this change; nothing was rebuilt.
+
+## 2026-12-23 · emelya-durak-2 published
+- «Емели» (p. 256, «не велѣлъ сказывать Емели») stands where the dative Емелѣ is needed. Decided: kept as printed, since -и for -ѣ is also a popular ending; the note says so. If it is taken for a misprint, it goes in `emend.json`.
+- «двор(ецъ)» (p. 257) is read as дворецъ, by the rule for bracketed readings.
+- The second footnote belongs to «изъ городу домой» (unit 18). The validator wants it at the first unit with the word, so unit 13 gives it too and says where it belongs.
+- The old glossary entries велѣлъ and велитъ give the dictionary form as вели́ть; it is веле́ть. Old entries are not rewritten, so the correction is in the broadening.

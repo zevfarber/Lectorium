@@ -1,0 +1,286 @@
+{
+ "story": "kebra-nagast-ch83-86",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 30,
+ "generated": "2026-12-23T11:14:37Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Samania wasalastu bantanubusar smailawyan",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰማንያ ወሠለስቱ ፡ በእንተ ፡ ንጉሠ ፡ እስማኤላውያን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1348,
+   "heard": "Et, vous sous-tirez le nom de ces gens,  qui sont auxquels vous avez bien déכולé et quitte tout le monde ?  Et pourquoi vous m'avez connu l'amour ?  Et pourquoi vous m'avez connu l'amour ?  Et pourquoi êtes-vous en train de vous dire le nom de ces gens ?  Donc, et  et",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተዝ ፡ ኮኑ ፡ ነገሥተ ፡ ደቂቀ ፡ ይስማዔል ፡ ላዕለ ፡ ትርብ ፡ ወላዕለ ፡ ቅብጥ ፡ ወላዕለ ፡ ኖባ ፡ ወሶበ ፡ ወኵርጕ ፡ ወሪፊ ፡ ወማካ ፡ ወሞርና ፡ ወፊንቃና ፡ ወኣርሲባና ፡ ወሊባ ፡ ወመስዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1664,
+   "heard": "Le nom de l'un de ses parents.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "እስመ ፡ ዘርአ ፡ ሴም ፡ ውእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1272,
+   "heard": "Nous avons mis en place des idées du Monde, des droits, des ch卡ities, des chaînés et des edoís, des droits, des chadrilles, des rômées, de la réambulation et des rôles de l'Université.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወዘርአ ፡ ይስሓቅኒ ፡ ነግሠ ፡ ላዕለ ፡ ይሁዳ ፡ ወላዕለ ፡ አሞሬዎን ፡ ወላዕለ ፡ ኬጤዎን ፡ ወኢያቡሴዎን ፡ ወፌርዜዎን ፡ ወኤዌዎን ፡ ወኬልቄዴዎን ፡ ወሮምያ ፡ ወአንጾክያ ፡ ወሶርያ ፡ ወአርማንያ ፡ ወፍልስጥኤም ፡ ወኢትዮጵያ ፡ ወኤዶም ፡ ወኢሎፍሊ ፡ ወኢዮኣብ ፡ ወዓማሌቅ ፡ ወአፍራግያ ፡ ወባቢሎን ፡ ወዮናንስጥ ፡ ወዕብራይስጥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1434,
+   "heard": "Le soleil est tout à l'heure comme le soleil de l'exil  de l'abri et de l'abri.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኵላ ፡ መንግሥት ፡ በከመ ፡ መሐለ ፡ እግዚኣብሔር ፡ ወሀቦሙ ፡ ለዘርአ ፡ ሴም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Le premier membre de la population de l'Assemblée,  le plus grand grand grand de l'Assemblée,  le plus grand grand de l'Assemblée,  le plus grand grand de l'Assemblée,",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ልዑል ፡ መንበር ፡ ወምኵናን ፡ ለዘርአ ፡ ሴም ፡ በከመ ፡ ባረኮ ፡ አቡሁ ፡ ኖኅ ፡ በቃለ ፡ እግዚኣብሔር ፡ ለሤም ፡ ወልዱ ፡ እንዘ ፡ ይብል ፡ ኵን ፡ እግዚአ ፡ ለአኀዊከ ፡ ወንግሥ ፡ ላዕሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1291,
+   "heard": "Sont les deux, réunirait-ils avec nous pour le plus grand risque qu'on a sandwiché l'enquête de Christ ?",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ዘይቤ ፡ በእንተ ፡ መድኅን ፡ ዘለኵልነ ፡ ንጉሥ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ንጉሠ ፡ ሰማያት ፡ ወምድር ፡ ዘውእቱ ፡ ያዐቢ ፡ ነገሥተ ፡ ወለእለ ፡ ፈቀደ ፡ ካዕበ ፡ ይስዕር ፡ ስልጣኖሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1457,
+   "heard": "Il s'est mis à l'enquête pour le monde, le monde de l'Amin.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "እስመ ፡ ሎቱ ፡ ክሂል ፡ ወስልጣን ፡ ላዕለ ፡ ኵሉ ፡ ፍጥረት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "Samania Warbatu Belantan Nugusegitio Piazakam Gawahagaru",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ሰማንያ ወአርባዕቱ ፡ በእንተ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ዘከመ ፡ ገብአ ፡ ሀገሩ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1442,
+   "heard": "Et je ne peux pas formede très bien,  car si on mouille trop,  on sera rendu plus de cartes  de ma cité  en latentocne secure  comme on ne va plus",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንጉሠ ፡ ኢትዮጵያሰ ፡ ቦአ ፡ ውስተ ፡ ሀገሩ ፡ በዐቢይ ፡ ፍሥሓ ፡ ወተድላ ፡ ምስለ ፡ ኵሉ ፡ ቃለ ፡ ማሕሌቶሙ ፡ ወዕንዚራቲሆሙ ፡ ወሰረገላቲሆሙ ፡ ከመ ፡ ኀይለ ፡ ሰማያዊያን ፡ እንዘ ፡ ይረውጹ ፡ በጽሑ ፡ ደወሎሙ ፡ እምኢየሩሳሌም ፡ በዕለት ፡ ሀገረ ፡ ወቄሮም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Le plus important est de l'essentier à l'étranger et de l'épidémie,  pour qu'ils soient venus ici à l'école à l'école.  Ils ont du temps pour qu'ils soient venus ici,  pour qu'ils soient venus ici à l'école.  L'église de cette église est une grande présence,  et si l'église de l'église est la première fois,  ils doivent être venus ici et pour que l'église de l'église soit venu à l'école.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወለአኩ ፡ ላቲ ፡ በአሕማር ፡ ከመ ፡ ይንግርዋ ፡ ለማክዳ ፡ ንግሥተ ፡ ኢትዮጵያ ፡ ወአርድእዋ ፡ ዘከመ ፡ ረከቡ ፡ ኵሎ ፡ ሠናያተ ፡ ወዘከመ ፡ ነግሠ ፡ ወልዳ ፡ ወዘከመ ፡ አምጽእዋ ፡ ለጽዮን ፡ ሰማያዊት ። ተዜነወት ፡ ዘንተ ፡ ኵሎ ፡ ክብረ ፡ ወአዖደት ፡ ዐዋዴ ፡ ውስተ ፡ ኵሉ ፡ መንግሥት ፡ ዘእምታሕቴሃ ፡ ከመ ፡ ትትቀበሎ ፡ ለወልዳ ፡ ወፈድፋደሰ ፡ ዘበእንተ ፡ ጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ አምላከ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1269,
+   "heard": "Et le plus important, c'est que l'on puisse se faire des choses pour lesquelles on peut faire des choses.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወነፍኁ ፡ ቀርነ ፡ በቅድሜሃ ፡ ወተፈሥሑ ፡ ኵሎሙ ፡ ሰብአ ፡ ኢትዮጵያ ፡ እምንኡስ ፡ እስከ ፡ ዐቢይ ፡ ወእምተባዕት ፡ እስከ ፡ አንስት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1572,
+   "heard": "et qu'ils soient en train de se réunir.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወተንሥኡ ፡ ፀብኣ ፡ ምስሌሃ ፡ ከመ ፡ ይትቀበልዎ ፡ ለንጉሦሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "Et vous avez pu voir le film de l'éthiopie de la première fois.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወበጽሐት ፡ ሀገረ ፡ ምስፍና ፡ እንተ ፡ ይእቲ ፡ ርእሰ ፡ መንግሥተ ፡ ኢትዮጵያ ፡ ዘበደኃሪ ፡ መዋዕል ፡ ኮነ ፡ ርእሰ ፡ ክርስትያነ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.122,
+   "heard": "S'il vous plaît, si tu ne t'es pas prouvé de le faire,  et que nous n'avons pas de caractère,  vous avez déjà été prouvé de l'arrivée.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወውስቴታ ፡ አስተዳለወት ፡ ዕፍረተ ፡ ዘአልቦ ፡ ኆልቈ ፡ እምነ ፡ ህንድ ፡ ወእምነ ፡ ባልቴ ፡ እስከ ፡ ጋልቴት ፡ ወእምነ ፡ አልሳፉ ፡ እስከ ፡ አዘዘት ፡ ወአስተጋብአት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Le plus bien, c'est qu'il n'y a pas d'adtrés.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወመጽአ ፡ ወልዳ ፡ እንተ ፡ ፍኖተ ፡ አዝያባ ፡ ወቂሮ ፡ ወወፅአ ፡ እንተ ፡ መሰስ ፡ ወዐርገ ፡ ቡር ፡ ወመጽአ ፡ ሀገረ ፡ ምስፍና ፡ ርእሰ ፡ ኢትዮጵያ ፡ ዘለሊሃ ፡ አሕነጸታ ፡ በስማ ፡ ወተብህለት ፡ ደብረ ፡ ማክዳ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1577,
+   "heard": "Samania ou a mustoab et a façat ma kedane geste.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ሰማንያ ወኀምስቱ ፡ ኀበ ፡ ተፈሥሐት ፡ ማክዳ ፡ ንግሥት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1425,
+   "heard": "Et je n'ai pas de faim pour qu'on s'en fasse !",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወበጽሐ ፡ ዳዊት ፡ ንጉሥ ፡ በዐቢይ ፡ ግርማ ፡ ውስተ ፡ ሀገረ ፡ እሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1293,
+   "heard": "Et le nom du monde peut vous transmettre le nom de la vie,  comme vous avez dit.  Et le nom du monde qui s'est fait affronter un Oya dans les Etats-Unis  s'est alors entouré dans le pays.  Par et après la Mateur de la Organisation,  il s'est mis à l'absence de la Søre,  qu'il est annoncé avant de le faire,  et qu'il a reçu de l'oeuvre.  Et il s'est refusé dans la sereine de ses affaires,  et leпа culturelle de l'Oyi.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ርእየታ ፡ በመልዕልት ፡ ለጽዮን ፡ ቅድስት ፡ እንዘ ፡ ታበርህ ፡ ከመ ፡ እንተ ፡ ፀሐይ ። ወሶበ ፡ ርእየታ ፡ አእኰተቶ ፡ ወሰብሐቶ ፡ ለአምላከ ፡ እስራኤል ፡ ወሰገደት ፡ ወጐድአት ፡ እንግድዓሃ ፡ ወአልዐለት ፡ ርእሳ ፡ ወነጸረት ፡ ውስተ ፡ ሰማያት ፡ ወአእኰተቶ ፡ ለፈጣሪሃ ፡ ወጠፍሐት ፡ በእደዊሃ ፡ ወየበበት ፡ በአፉሃ ፡ ወአጽሐሰት ፡ በእገሪሃ ፡ ወአሰርገወት ፡ ኵሎ ፡ ሥጋሃ ፡ በፍሥሓ ፡ ወተሐሥየት ፡ በመንፈስ ፡ ኵሉ ፡ ውሳጥያቲሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.12,
+   "heard": "Et je vous remercie à vous de votre soutien.  Je vous remercie de vous de votre soutien.  Je vous remercie d'avoir regardé.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወምንተ ፡ እብል ፡ ዘኮነ ፡ አሜሃ ፡ ፍሥሓ ፡ ለብሔረ ፡ ኢትዮጵያ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ እምንኡስ ፡ እስከ ፡ ዐቢይ ፡ ወእምአንስት ፡ እስከ ፡ ተባዕት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Elle a décompté le beat et la paix de la pétale a décompté le beat et l'a remis la pétale de la pétale de la pétale.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወተከለት ፡ ደባትራ ፡ ወኀይመታተ ፡ መትሕተ ፡ ደብረ ፡ መክዳ ፡ ውስተ ፡ ስፉሕ ፡ ምድር ፡ ኀበ ፡ ሠናይ ፡ ማይ ፡ ወጠብሐት ፡ መጋዝአ ፡ ላህም ፡ ወአስዋረ ፡ መጠነ ፡ ሠለስቱ ትእልፊት ወዕሥራ ምእት ፡ ወአንበርዋ ፡ ለጽዮን ፡ ውስተ ፡ ሕጽነ ፡ ደብረ ፡ ማክዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "Et après la fin de la fin de la fin de la fin de la fin de la fin de l'Israël,",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወአግበረት ፡ ላቲ ፡ ዐቀብተ ፡ ሠለስቱ ምእት ፡ እኁዛነ ፡ አስይፍት ፡ ለጽዮን ፡ እለ ፡ የዐቅቡ ፡ ደባትሪሃ ፡ ለጽዮን ፡ ምስለ ፡ እሊአሃ ፡ ወመኳንንቲሃ ፡ ኀያላነ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "Et à la fin de la semaine, il y a eu un petit peu de temps,  David a aussi eu 7 ans.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወእሊአሃ ፡ ሠለስቱ ምእት ፡ እኁዛነ ፡ አስይፍት ፡ ወለወልዳሂ ፡ ንጉሥ ፡ ዳዊት ፡ ከማሆሙ ፡ ሰብዐቱ ምእት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1387,
+   "heard": "Et ce sont les autres desquels il s'est mis à l'étranger.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይትፌሥሑ ፡ ፈድፋደ ፡ በብዙኅ ፡ ክብር ፡ ወተድላ ፡ በሠናይ ፡ አልባስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "Le soleil s'est rendu sur son frère.  Il a vécu à la mer.  Il est à l'âge de s'assurer que le chouchouil soit venu de l'honneur.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "እስመ ፡ አርትዐት ፡ መንግሥተ ፡ እምነ ፡ ባሕረ ፡ አሌባ ፡ እስከ ፡ ባሕረ ፡ ኣሴካ ፡ ወኵሉ ፡ ይትኤዘዝ ፡ በቃላ ፡ ወባቲ ፡ ክብረ ፡ ወብዕለ ፡ ፈድፋደ ፡ ዘአልቦ ፡ ዘኮነ ፡ እምቅድሜሃ ፡ ወኢይከውንሂ ፡ እምድኅሬሃ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1438,
+   "heard": "C'est à cause de vous de l'insubstitut.  Vous avez bien appris le use de votre aide au pays.  Si vous avez des habits et vous avez besoin d'envers.  Vous avez bien appris de l'adversité.  Vous avez bien appris de l'adversité.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "እስመ ፡ በውእቱ ፡ መዋዕል ፡ በኢየሩሳሌም ፡ ሰሎሞን ፡ ንጉሥ ፡ ወበኢትዮጵያ ፡ መክዳ ፡ ንግሥት ፡ ለክልኤሆሙ ፡ ተውህበ ፡ ጥበብ ፡ ወክብር ፡ ወብዕል ፡ ወሞገስ ፡ ወአእምሮ ፡ ወሥነ ፡ ቃል ፡ ወልቡና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.135,
+   "heard": "et les écrans de la ville, comme les écrans de la ville,  ont été aussi des écrans de la ville,  et on a aussi des écrans de la ville.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወወርቅ ፡ ወብሩር ፡ ኀስረ ፡ ከመ ፡ ብርት ፡ ወዲባጋት ፡ ዘወርቅ ፡ ኮነ ፡ ከመ ፡ ዐግያት ፡ ዘፈትል ፡ ወእንስሳ ፡ ወአፍራስ ፡ ዘአልቦ ፡ ኆልቈ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "Samania wasdustu habangasatumakedalawelda",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ሰማንያ ወስድስቱ ፡ ኀበ ፡ አንገሠቶ ፡ ማክዳ ፡ ለወልዳ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1272,
+   "heard": "Sans le faire en termes de l'église, il ne faut pas tomber.  Il faut que le mien se entreprenne pour faire de l'épouse aux yeux de ses allowed爷-femmes de l'épouse.  Ce x-mére est le lité de l'église, mais c'est utilisé par la Léonie des papiers.  Comme lesici, la chasse de l'Église se s'est alignée.  Avec une OLED dans l'église, le lit est possible pourquoi bien vous avez l'épouse.  En ce moment, le lit ne se porte que pour le crush et l'épouse dans l'épouse.  à la fin de la journée.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወአመ ፡ ሣልስት ፡ ዕለት ፡ አወፈየቶ ፡ ለወልዳ ፡ አፍራሰ ፡ ኅሩያነ ፡ እለ ፡ የዐቅቡ ፡ ተዓይነ ፡ ፀር ፡ ወያመዘብሩ ፡ ካዕበ ፡ አህጉረ ፡ ፀር ፡ ሰብዐቱ ምእት ፡ ወትእልፍት ፡ ወሰብዓ ምእት ፡ ወጋኝተ ፡ አፍራስ ፡ እለ ፡ ይወልዳ ፡ ሰብዐቱ ምእት ወሰብዓ ፡ ወበቅለ ፡ አንስት ፡ ዐሠርቱ ምእት ፡ ወበቅለ ፡ ተባዕት ፡ ኅሩያነ ፡ ሰብዐቱ ምእት ፡ ወአልባሰ ፡ ክብር ፡ ወርቀ ፡ ወብሩረ ፡ ስፉረ ፡ በጎሞር ፡ ወመጠነ ፡ መስፈርተ ፡ ቆሮስ ፡ በበ ፡ ሳድስ ፡ ወሳብዕ ፡ ወአወፈየቶ ፡ ኵሎ ፡ ዘበሕጉ ፡ ወመንበረ ፡ መንግሥታኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1783,
+   "heard": "Qu'est-ce que tu as fait pour ta mère ?",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ኵሎ ፡ አወፈየቶ ፡ ለወልዳ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

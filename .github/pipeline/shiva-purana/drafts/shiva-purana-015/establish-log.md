@@ -47,3 +47,14 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-015` pinned on the first run: `PINNED shiva-purana-015 5f6b71c07a5d`.
 The proofreading pass against the images (n0264 ll. 14–16, n0265 all lines, n0266 ll. 1–2) found no changes needed.
+
+## Correction at drafting (2026-12-23)
+Every line read again on n0264–n0266 at 3–5x (the Nag 1986 reprint, alt-nag n0105, as a check). Six places in the established file
+did not match the print; corrected and re-pinned. These replace the entries above:
+- v. 3 `समजायंत`, not `समजायत`: the anusvāra is clear in this print (the Nag reprint has `समजायत`). A misprint, kept and noted.
+- v. 8 `तदाउल्कावृष्टि-`: a full initial उ, no avagraha (the Nag reprint: `तदा ॥ उल्का-`). Line 2 now begins `उल्का`.
+- v. 10 `रूर्द्ध्वं`: रू + द् with virāma + ध्वं with the repha, that is ऊर्द्ध्वं, the ordinary doubled spelling. No misprint, no extra syllable.
+- v. 16 `विष्ण्वादिकास्`: the conjunct is there; no misprint.
+- v. 21 `एतस्मिंन्नतरे`, not `एतस्मिन्नंतरे`: the anusvāra stands over स्मि, none over न्न. A misprint, kept and noted.
+- v. 23 one `ये`, not two.
+Also: v. 15 `असृग्ववर्ष` is regular (asṛk vavarṣa), no extra व.

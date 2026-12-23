@@ -32,3 +32,8 @@
   (kila taiḥ, printed without the space), against the establish log.
   Also likely, not certain: v. 18 सर्वाङ्कको (सर्वान्तको), v. 33 कुलीशश्च (लकुलीशः), v. 34 सहस्रकः (सहस्रशः), from the same list in
   Sṛṣṭi 20, Pārvatī 40 and Yuddha 33. When those chapters are drafted, compare them with this one.
+- 2026-12-23 · shiva-purana-015 (Satī 34): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 3 समजायंत → समजायत; v. 21 एतस्मिंन्नतरे → एतस्मिन्नंतरे.
+  Likely but not certain, print kept; the translation follows the guess with "[?]" and the note says so: v. 10 रीतैश्च (नीतश्च),
+  v. 8 नेत्रकस् (नेकशस्, i.e. 'nekaśas), v. 23 हाहापि नोत्र (हा पापिनोत्र). The established file differed
+  from the print in six places (vv. 3, 8, 10, 16, 21, 23); corrected and re-pinned, see the part's establish-log.md.

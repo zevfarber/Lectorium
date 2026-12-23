@@ -4049,3 +4049,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1401L12 سقط في يديه is pointed suqiṭa, the set phrase of Qurʾān 7:149. The و before it stands alone at the end of L11, as printed.
 - P1401L15 وفضأيل is kept as printed, with the hamza on the alif, for faḍāʾil.
 - Nothing waits on the owner. Night 438 is next; the examination of Tawaddud begins there.
+
+## Night 438 (P1403L01–P1405L05, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page. §0a was considered for P1403L21 (Tawaddud says that her singing bewitches and her adornment slays). It is one stock phrase with nothing sexual in it, and it is translated.
+- P1404L15 امرد ينها is امر دينها, 'the matter of her religion', divided in the wrong place: word spacing, so kept and noted, not in `emend.json`, as with وامورا لدين in Night 436.
+- P1403L18 علم الحكمة is translated 'the science of wisdom'. ḥikma can be philosophy, or in later usage medicine; philosophy has just been named, and physicians are among her examiners, but the text does not decide. The note says so. The draft had 'natural science', a guess.
+- P1404L06 وامره is wa-amarahu, 'and he ordered him'. 'Him' is taken as the governor, who gets the letter, though Ibrāhīm is the last man named; the note says so.
+- P1404L19 كتاب الله العزيز: al-ʿazīz is taken with kitāb, as in Qurʾān 41:41 (kitāb ʿazīz); it could also go with 'God', and the note says so.
+- P1404L21 السنن القائمة is 'the standing ordinances', the wording of the draft of Night 439, where she gives the words another sense.
+- al-Naẓẓām's death is given as between about 835 and 845; the reference works differ (the Encyclopedia of Religion's heading has 782–c. 840). He was only a young man under Hārūn (786–809).
+- The Qurʾān references (3:7, 4:11–12, 4:162, 4:176, 5:48, 6:25, 24:35, 38:29, 41:41, 49:10) were each looked up on review in an online Arabic text of the Qurʾān (used only to confirm the citations), as were 7:149 (Night 437) and 2:262 (Night 436); all are right.
+- The romanisation has li-al- and li-Allāhi throughout, as the house rule says.
+- Nothing waits on the owner. Night 439 is next.

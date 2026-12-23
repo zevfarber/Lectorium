@@ -1,0 +1,115 @@
+{
+ "story": "kebra-nagast-ch101",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 11,
+ "generated": "2026-12-23T03:46:46Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1771,
+   "heard": "Maitou a hadoube anthe l'awai kulle hei",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወአሐዱ ፡ በእንተ ፡ ህላዌ ፡ ኵለሄ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1262,
+   "heard": "Je vous remercie d'avoir regardé cette vidéo et de vous remercie de vous aussi.  Je vous remercie d'avoir regardé votre vidéo et de vous aussi.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤሎ ፡ ግበር ፡ ላቲ ፡ ዐጸደ ፡ ቀዳሚ ፡ ዴዴ ፡ ከመ ፡ ኢይባእ ፡ ህየ ፡ ሥኡብ ፡ ወርኩስ ፡ ወዘኢኮነ ፡ ንጹሐ ፡ እስመ ፡ አነ ፡ እሄሉ ፡ ኀቤሃ ፡ ወአኮ ፡ ህየ ፡ ባሕቲታ ፡ አላ ፡ ኀበ ፡ ኵሉ ፡ አምሳሊሃ ፡ ኀበ ፡ ይጼዋዕ ፡ ስምየ ፡ በንጽሕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1319,
+   "heard": "Alloqumusla Daniel Wustagibw, Alloqumusla Jonas Wustakarsambari, Alloqumusla Josef Wustagibw, Alloqumusla Irmias Wustazak, T'amam",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ሀሎኩ ፡ ምስለ ፡ ዳንኤል ፡ ውስተ ፡ ግብ ፡ ወሀሎኩ ፡ ምስለ ፡ ዮናስ ፡ ውስተ ፡ ከርሠ ፡ ዐንበሪ ፡ ወሀሎኩ ፡ ምስለ ፡ ዮሴፍ ፡ ውስተ ፡ ግብ ፡ ወሀሎኩ ፡ ምስለ ፡ ኤርምያስ ፡ ውስተ ፡ ዐዘቅተ ፡ ዐምዐም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1184,
+   "heard": "J'ai vu tout ça et j'ai vu tout ça  J'avais pu aller tout faire  J'aurai pu voir  Et on va voir  J'ai vu tout ça et j'ai vu tout ça  J'ai vu tout ça et j'ai vu tout ça  C'est maстановique  Au revoir.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ሀሎኩ ፡ አዐምድ ፡ ታሕተ ፡ መትሕተ ፡ ታሕቲት ፡ ከመ ፡ ኢይሰጠሙ ፡ አድባር ፡ መትሕተ ፡ ማያት ፡ ወሀሎኩ ፡ መትሕተ ፡ ማያት ፡ ከመ ፡ ኢይሰጠሙ ፡ ላዕለ ፡ እሳት ፡ ወተይ ፡ ሀሎኩ ፡ አዐምድ ፡ መትሕተ ፡ እሳት ፡ ወተይ ፡ ከመ ፡ ኢይሰጠሙ ፡ መልዕልተ ፡ ነፋሳት ፡ ወዛሕል ፡ ሀሎኩ ፡ መትሕተ ፡ ነፋሳት ፡ ወዛሕል ፡ ከመ ፡ ኢይሰጠሙ ፡ መትሕተ ፡ ጽልመት ፡ ወመትሕቴሃኒ ፡ ለጽልመት ፡ ወለቀላያት ፡ አነ ፡ አዐምድ ፡ ወኀቤየ ፡ ያሰምክ ፡ ኵሉ ፡ ፍጥረት ፡ ወኪያየ ፡ ይጸወን ፡ ኵሉ ፡ ዘፈጠርኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1447,
+   "heard": "Alloqumalil tamidir wa aluqwatna fa'alam saffin kulu",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ሀሎኩ ፡ መልዕልተ ፡ ምድር ፡ ወሀሎኩ ፡ አጽናፈ ፡ ዓለም ፡ እሰፍን ፡ ኵሎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1425,
+   "heard": "Je vous ai dit que je ne suis pas venu à l'université de la ville et que je suis venu à l'université de l'Unité de l'Unité de l'Unité de l'Unité de l'Unité de l'Unité de l'Unité.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ሀሎኩ ፡ በአየር ፡ ማኅደርየ ፡ ወሀሎኩ ፡ መልዕልተ ፡ ሰረገላ ፡ ኪሩቤል ፡ እሴባሕ ፡ ወትረ ፡ እምኵሉ ፡ መላእክት ፡ ወሰብእ ፡ ቅዱሳን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Et ce n'est pas de l'éloignage, mais de l'ensemble.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሀሎኩ ፡ መልዕልተ ፡ አርያም ፡ እመልእ ፡ ኵለሄ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Allo Kuma le le tassabatou samayat reikulu wa fatin kulu wa albouzei wa raminie",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ሀሎኩ ፡ መልዕልተ ፡ ሰብዐቱ ሰማያት ፡ እሬኢ ፡ ኵሎ ፡ ወእፈትን ፡ ኵሎ ፡ ወአልቦ ፡ ዘይሴወር ፡ እምኔየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1456,
+   "heard": "On n'en a pas encore un.  On n'en a pas encore un.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "አነ ፡ ህልው ፡ ውስተ ፡ ኵሉ ፡ መካን ፡ ወአልቦ ፡ ባዕደ ፡ አምላከ ፡ ዘእንበሌየ ፡ በሰማይ ፡ በላዕሉ ፡ ወበምድር ፡ በታሕቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "Albo, ça y est, mais c'est le cas, y'est bien, y'est bien.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "አልቦ ፡ ዘይመስል ፡ ኪያየ ፡ ይቤ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "C'est ce que j'ai vu pour la première fois et je n'ai pas entendu ça comme ça.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እዴየ ፡ ሣረረታ ፡ ለምድር ፡ ወየማንየ ፡ አጽንዐታ ፡ ለሰማይ ፡ አነ ፡ ምስለ ፡ ወልድየ ፡ ወመንፈስ ፡ ቅዱስ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

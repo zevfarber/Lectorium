@@ -1,0 +1,205 @@
+{
+ "story": "kebra-nagast-ch100a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 24,
+ "generated": "2026-12-23T03:34:00Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.0,
+   "cpc": 0.1471,
+   "heard": "1,2,3,4,5",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ፡ በእንተ ፡ እለ ፡ ተዐደዉ ፡ መላእክት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1557,
+   "heard": "Wawawabu Samayni Kama Taabu Zinnama Wamdurni Kama Taabu Friata",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወወሀቦ ፡ ሰማይኒ ፡ ከመ ፡ ተሀቦ ፡ ዝናመ ፡ ወምድርኒ ፡ ከመ ፡ ተሀቦ ፡ ፍረያተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "Et vous avez mis le bonheur et le bonheur,  comme vous avez mis le bonheur et le bonheur,  comme vous avez mis le bonheur.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ፀሐየ ፡ ወወርኀ ፡ ወሀቦ ፡ ፀሐይኒ ፡ ከመ ፡ ያብርህ ፡ ሎቱ ፡ በመዐልት ፡ ወወርኅኒ ፡ ከመ ፡ ያብርህ ፡ ሎቱ ፡ በሌሊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1405,
+   "heard": "Laha Kobas abli wa fattaru baam sali wa saamu wa nafa la luh manfasa wa twebelu wa liya bakkuri wa fkuriya.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ለሐኮ ፡ በአጻብዒሁ ፡ ወፈጠሮ ፡ በአምሳሊሁ ፡ ወሰዐሞ ፡ ወነፍሐ ፡ ላዕሌሁ ፡ መንፈሰ ፡ ሕይወት ፡ ወይቤሎ ፡ ወልድየ ፡ በኵርየ ፡ ወፍቁርየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "Vous avez appris à la Grande Cône de l'Ontario de la Grande Cône, il est très tôt et il s'est réveillé.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወሤሞ ፡ ውስተ ፡ ገነት ፡ ከመ ፡ ይብላዕ ፡ ወይትፈጋዕ ፡ ዘእንበለ ፡ ደዌ ፡ ወሕማም ፡ ዘእንበለ ፡ ጻማ ፡ ወስራሕ ፡ ወአዘዞ ፡ ከመ ፡ ኢይብላዕ ፡ እምአሐቲ ፡ ዕፅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "Vous avez pu faire de l'argent et de l'argent, et vous avez pu faire de l'argent et de l'argent.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ኵሎ ፡ እምድኅረ ፡ አወፈዮ ፡ ተዐደወ ፡ ወበልዐ ፡ እምይእቲ ፡ ዕፅ ፡ ወኮነ ፡ ጽሉአ ፡ ወምኑነ ፡ ወሰደዶ ፡ እምገነት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Ammi Hizyisqab s'attache à sa faute et à sa faute et à sa faute.  Je vais vous dire que la faute de l'Ama et le sang de l'Ama  n'est pas la faute de l'Ama et la faute de l'Ama  et la faute de l'Ama et la faute de l'Ama.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "እምይእዜሰ ፡ ቀብጸ ፡ ተስፋሁ ፡ እስመ ፡ ተዐደወ ፡ ትእዛዘ ፡ ፈጣሪሁ ። ወአውሥኦሙ ፡ እግዚኣብሔር ፡ ለመላእክት ፡ እለ ፡ ሐመይዎ ፡ ከመዝ ፡ ለአዳም ፡ ወይቤሎሙ ፡ ለምንት ፡ ከመዝ ፡ ተሐምይዎ ፡ ለአዳም ፡ እስመ ፡ ሥጋ ፡ ወደም ፡ ውእቱ ፡ ወሐመድ ፡ ወመሬት ፡ ውእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1308,
+   "heard": "Et vous avez des malades et vous avez des boulots à vous donner à l'enjeu.  Et vous avez des boulots à vous donner à l'enjeu.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወአውሥኡ ፡ መላእክት ፡ ወይቤልዎ ፡ ንንብብኑ ፡ ቅድሜከ ፡ እግዚኦ ፡ ኀጢአቶ ፡ ለአዳም ። ወይቤሎሙ ፡ እግዚኣብሔር ፡ ንብቡ ፡ ወእሰምዐክሙ ፡ አነሂ ፡ ወአወሥአክሙ ፡ በእንተ ፡ አዳም ፡ ገብርየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1353,
+   "heard": "Le soleil de la main est très bien, mais il est très dur pour le soleil de la main.  Vous vous demandez de la preuve d'un centaine de maisons et de ce qu'est le law de l'anéthénie de la soutenance du Brésilien!  C'est la relance et la sagoe de la Création de l'Ottawa!",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "እስመ ፡ ተኬነወ ፡ እግዚኣብሔር ፡ በእንተ ፡ አዳም ፡ እስመ ፡ ይቤ ፡ ፈጠርክዎ ፡ እመሬት ፡ ወኢይገድፎ ፡ ለልሕኵትየ ፡ አምጻእክዎ ፡ እምኀበ ፡ ኢሀሎ ፡ ወኢይሬስዮ ፡ ስላተ ፡ ጸላኢሁ ፡ ለግብረ ፡ እደዊየ ። ወይቤሉ ፡ እሙንቱ ፡ መላእክት ፡ ስብሐት ፡ ለከ ፡ እግዚኦ ፡ እስመ ፡ አእመርከነ ፡ ማእምረ ፡ አልባብ ፡ ከመ ፡ ሐመይናሁ ፡ ለአዳም ፡ በእንተ ፡ ዘተዐደወ ፡ ትእዛዘ ፡ ዚአከ ፡ ከመ ፡ ኢይብላዕ ፡ እምአሐቲ ፡ ዕፅ ፡ እምድኅረ ፡ አመስፈንኮ ፡ ላዕለ ፡ ኵሉ ፡ ዘፈጠርከ ፡ ወሤምኮ ፡ ላዕለ ፡ ኵሉ ፡ ግብረ ፡ እደዊከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1393,
+   "heard": "A la taille de la paix, le nom de la paix est le nom de la paix.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "አላ ፡ አጠየቆ ፡ ቃለከ ፡ ወትቤሎ ፡ እመ ፡ በሊዐ ፡ ትበልዕ ፡ እምዝንቱ ፡ ዕፅ ፡ ሞተ ፡ ትመውት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.139,
+   "heard": "Ousim de Ressentat Abou Abdelhaa",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ እምድኅረ ፡ ሰምዐ ፡ ዘንተ ፡ ጠብዐ ፡ ወበልዐ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Le jour de sa prière férérée est tout à l'heure le plus important en Corse.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ኢያኅጣእኮ ፡ ዘይበልዕ ፡ ጥዑመ ፡ ፍረያተ ፡ እምነ ፡ ገነት ፡ ወኢያኅጣእኮ ፡ ዘይናዝዞ ፡ ወቢጸ ፡ ዘይረድኦ ፡ ከማሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Je vous remercie et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ንቤ ፡ ወአእመርከነ ፡ ወከሠትነ ፡ ለከ ፡ ከመ ፡ ተዐደወ ፡ ትእዛዝከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Aux sommeux maharis,  et de la pensée de la vie,  vous avez été aidés pour vous  pour le faire,  pour les enfants et les enfants,  et pour vous,  pour les enfants et les enfants.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "አውሥኦሙ ፡ መሓሪ ፡ ወመፍቀሬ ፡ ምሕረት ፡ ህየንተ ፡ አዳም ፡ ወይቤሎሙ ፡ አንትሙሰ ፡ አሐዱ ፡ ኅሊና ፡ ፈጠርኩክሙ ፡ ለስብሐት ፡ እምእሳት ፡ ወነፋስ ፡ ወሎቱሰ ፡ ፈጠርክዎ ፡ ምክዕቢተ ፡ ዚአክሙ ፡ እመሬት ፡ ወእማይ ፡ እምነፋስ ፡ ወእሳት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.194,
+   "heard": "et nous serons comme nous.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወኮነ ፡ ዘሥጋ ፡ ወደም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "Vous êtes en train de faire une question.  Après ce que nous allons faire,  nous allons faire une question.  Nous allons faire une question.  Nous allons faire une question.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወአንትሙሰ ፡ አልብክሙ ፡ ባዕደ ፡ ኅሊና ፡ ዘእንበለ ፡ ስብሐትየ ፡ ዘእንበለ ፡ ውእቱ ፡ ዕቡይ ፡ ዘአሥረጻ ፡ ለእከይ ፡ ወኮነ ፡ እኩየ ፡ ወተስዕረ ፡ እማኅበርክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1625,
+   "heard": "et à la fin de l'année, à la fin de l'année, à la fin de l'année.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወአንትሙኒ ፡ ለምንት ፡ ትትዔበዩ ፡ ላዕለ ፡ አዳም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Je vous remercie et je vous remercie de vous dire que je vous remercie et je vous remercie.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ኮንክሙ ፡ ከማሁ ፡ ወፈጠርኩክሙ ፡ እማይ ፡ ወመሬት ፡ እምኮንክሙ ፡ ሥጋ ፡ ወደም ፡ ወእምአፈድፈድክሙ ፡ እምኔሁ ፡ ዐሊወ ፡ ትእዛዝየ ፡ ወክሒደ ፡ ቃልየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1503,
+   "heard": "et le sabaat de la caractéristique.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወይቤልዎ ፡ ስብሐት ፡ ለከ ፡ እግዚኦ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "As-s-la-na e ta-dhout rizas, qui e n'a-louq' علا كرسمانهنه منفصوοι الله وتو宿مر طويل ابد",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ሐሰ ፡ ለነ ፡ ኢንትዐደው ፡ ትእዛዝከ ፡ ወኢነዐሉ ፡ ቃለከ ፡ እስመ ፡ ንሕነ ፡ መንፈሳዊያን ፡ ለሕይወት ፡ ወውእቱሰ ፡ መሬታዊ ፡ ለእበድ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1598,
+   "heard": "Je veux que tu puisses me dire que tu es un homme et que tu n'as pas de la même âme que moi.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ እመ ፡ ንክል ፡ ጥዩቀ ፡ ፍትነነ ፡ ወአመክረነ ፡ ከመ ፡ ታእምር ፡ ለእመ ፡ ንክል ፡ ዐቂበ ፡ ቃልከ ።"
+  }
+ ],
+ "residuePct": 87.5
+}

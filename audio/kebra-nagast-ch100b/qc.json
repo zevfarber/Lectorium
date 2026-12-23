@@ -1,0 +1,232 @@
+{
+ "story": "kebra-nagast-ch100b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 28,
+ "generated": "2026-12-23T03:40:03Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1478,
+   "heard": "et il n'y a pas de masque qui va te faire couper et te faire couper  pour que tu puisses me faire couper et te faire couper",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወለእመሰ ፡ ጥዩቀ ፡ ዐቀብክሙ ፡ ቃልየ ፡ ወገበርክሙ ፡ ትእዛዝየ ፡ ትነብሩ ፡ በየማንየ ፡ ወበፀጋምየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1597,
+   "heard": "C'est ce que l'on doit faire à la place de tous les pays.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኵሉ ፡ ዘሞአ ፡ ኀየለ ፡ ወዘሰ ፡ ተመውአ ፡ ተኀየለ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1243,
+   "heard": "c'est le nom de la cubedee  que c'est du nom de la cubedee  Mais elle boit le nom de la cube  et ça qu'on parle d'exercice  et ça s'est mis à l'autre côté  et c'est le nom de cette clown  C'est le nom de ce poitier  qui a été mis en oeuvre  et qui a été mis en oeuvre  et j'ai appris la débit  et j'ai essayé de se prie  et j'ai lancer la Théorie",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ሰይጣንሂ ፡ አልቦ ፡ ኀይለ ፡ ዘእንበለ ፡ ዳእሙ ፡ ዘያሠርጽ ፡ ውስተ ፡ ኅሊና ፡ ወኢይኤዝዝ ፡ ወኢያጌብር ፡ ወኢይዘብጥ ፡ ወኢይስሕብ ፡ ወኢይእኅዝ ፡ ወኢይትዋሣእ ፡ አላ ፡ በጽምሚት ፡ ያሠርጽ ፡ ውስተ ፡ ኅሊና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1413,
+   "heard": "et que ce soit le plus grand et le plus grand du monde.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዘተሠጥዎ ፡ ለኅሊና ፡ እኩይ ፡ ይሬስዮ ፡ ለሀጕል ፡ ወእመሰ ፡ ሞኦ ፡ ለኅሊና ፡ እኩይ ፡ ረከበ ፡ ሞገሰ ፡ ወይከውኖ ፡ ምዝጋና ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "ou les re toothbrushes de la tête qui se met sur la crème,  et que ce soit en l'huile ou la crème,  et que cela poursuit avec sa main sans 관련 de l'huile.  Et que les militants de la couturent et de toutes les femme et les hommes  qui buenent et qui font beaucoup de risque à leur collège.  Ainsi, on dirait que le plus rapide de la religion,  la plus mal-conservable de notre pays,  est la plus rapide de notre pays.  Et quand ces guerres ne sont pas fermés,",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአንትሙኒ ፡ በከመ ፡ ፈቀድክሙ ፡ ይኩን ፡ ላዕሌክሙ ፡ ኅሊና ፡ ሰብእ ፡ ወሥጋ ፡ ሰብእ ፡ ወባሕቱ ፡ ዑቁ ፡ ርእስክሙ ፡ ኢትትዐደዉ ፡ እምቃልየ ፡ ወኢትዕልዉ ፡ ትእዛዝየ ፡ ወኢታርኵሱ ፡ ርእስክሙ ፡ ኢበመብልዕ ፡ ወኢበመስቴ ፡ ወኢበዝሙት ፡ ወኢበዘኮነ ፡ ኢትዕድዉ ፡ እምቃልየ ። ወሶቤሃ ፡ ተውህቦሙ ፡ ምስለ ፡ ቃሉ ፡ ሥጋ ፡ ወደም ፡ ወልበ ፡ እጓለ ፡ እመሕያው ፡ ወተሠርሙ ፡ እመልዕልተ ፡ ሰማይ ፡ ወወረዱ ፡ ምድረ ፡ ኀበ ፡ እበደ ፡ ዘፍኖሙ ፡ ለደቂቀ ፡ ቀየን ፡ ምስለ ፡ ኵሉ ፡ ኪኖሙ ፡ ዘተኬነዉ ፡ በእበደ ፡ ዝሙቶሙ ፡ ወማሕሌቶሙ ፡ በከበሮ ፡ ወበመሰንቆ ፡ ወበዕንዚራ ፡ ወበረዓም ፡ ብዙኅ ፡ ምስለ ፡ ይባቤ ፡ ወማሕሌት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Et les enfants de l'Etat, si vous ne vous en avez pas vu,  vous avez mis le sang de la mort,  et vous avez mis le sang de la mort, et vous avez mis le sang de la mort.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወአዋልዲሆሙኒ ፡ ህየ ፡ ሀለዋ ፡ ወይትዋነያ ፡ ዘእንበለ ፡ ኀፍረት ፡ እስመ ፡ ተምዕዛ ፡ ሎሙ ፡ ወአደማሆሙ ፡ ወሆካ ፡ ኅሊናሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1389,
+   "heard": "Et il y a des choses qui ont été mises en place pour les gens qui ont été mises en place.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወኢተዐገሱ ፡ አሐተ ፡ ሰዐተ ፡ አላ ፡ ነሥኡ ፡ ሎሙ ፡ ለርእሶሙ ፡ እምኔሆን ፡ ዘዘ ፡ ኀረዩ ፡ አንስትያ ፡ ወአበሱ ፡ ምስሌሆን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1344,
+   "heard": "à la fin de l'analyse, il n'y a que la saison, il a la saison et la saison de la saison.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "እስመ ፡ እግዚኣብሔር ፡ ኢያዐርፍ ፡ ውስተ ፡ ልበ ፡ ዕቡያን ፡ ወሐማይያን ፡ አላ ፡ ያዐርፍ ፡ ውስተ ፡ ልበ ፡ ትሑታን ፡ ወየዋሃን ፡ ወበወንጌልሂ ፡ ነገረ ፡ እንዘ ፡ ይብል ፡ አሌሎሙ ፡ ለእለ ፡ ያጸድቁ ፡ ርእሶሙ ፡ ወይሜንኑ ፡ ቢጾሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1461,
+   "heard": "Le nom de l'exécutif est de l'exécutif, il s'est retrouvé à la suite du nom du déjeuner, et le nom de l'exécutif est de l'exécutif, et du nom de l'exécutif, et du nom de l'exécutif, et du nom de l'exécutif,",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ እስመ ፡ እግዚኣብሔር ፡ ያፈቅሮሙ ፡ ለትሑታን ፡ ወያኀስሮሙ ፡ ለእለ ፡ ያዐብዩ ፡ ርእሶሙ ። ወሶቤሃ ፡ ተምዕዖሙ ፡ እግዚኣብሔር ፡ ወአሰሮሙ ፡ ውስተ ፡ ረዓደ ፡ ሲኦል ፡ እስከ ፡ ዕለተ ፡ ፍዳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Becquemaye be'hawar e'a l'malaq t'u'abisom t'eq'ima'kom wa'law ustad'in anbarom wa'taasul e'lat abay.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ሐዋርያ ፡ ለመላእክቲሁ ፡ አቢሶሙ ፡ ጥቀ ፡ ኢመሐኮሙ ፡ አላ ፡ ውስተ ፡ ደይን ፡ አንበሮሙ ፡ ወተአስሩ ፡ ለዕለት ፡ ዐባይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1334,
+   "heard": "Mouaq a l'exie à berzatakina, balikotu addam, wattamawillahammaw, wattassalakulalihul addam.  Wa la satasitu boton, mala'aqtawal dakayin, s'ansawasinna walida, wamutawelaw, stakarsoni bolamutu wa bolawasusatikomu, karsamumu waswantahembrihon.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ሞአ ፡ ቃለ ፡ እግዚኣብሔር ፡ ዘተኬነወ ፡ በልሕኵቱ ፡ አዳም ፡ ወተመውኡ ፡ እለ ፡ ሐመይዎ ፡ ወተሳለቁ ፡ ላዕሌሁ ፡ ለአዳም ። ወእለሰ ፡ ተስሕቱ ፡ ቦቶን ፡ መላእክት ፡ አዋልደ ፡ ቀየን ፡ ፀንሳ ፡ ወስእና ፡ ወሊደ ፡ ወሞታ ፡ ወእለ ፡ ውስተ ፡ ከርሦንሂ ፡ ቦእለ ፡ ሞቱ ፡ ወቦእለ ፡ ወፅኡ ፡ ሠጢቆሙ ፡ ከርሠ ፡ እሞሙ ፡ ወፅኡ ፡ እንተ ፡ ሕንብርቲሆን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et bienvenue à tous les gens qui ont été venus de nous, et à tous les gens qui ont été venus de nous.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወአኅለቆሙ ፡ በማየ ፡ አይኅ ፡ ሎሙኒ ፡ ወለኵሎሙ ፡ ኃጥኣን ፡ እለ ፡ አልቦሙ ፡ አሚነ ፡ በቃለ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1245,
+   "heard": "Il n'a pas pu rester avec eux et ils ont fait le mal à leur part.  Ils ont fait le mal à leur part.  Ils ont fait le mal à leur part.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወእለሰ ፡ አምኑ ፡ በቃለ ፡ አበዊሆሙ ፡ ወገብሩ ፡ ፈቃዶ ፡ አልቦ ፡ ዘረከቦሙ ፡ እኩይ ፡ እምውእቱ ፡ አይኅ ፡ አላ ፡ አድኀኖሙ ፡ እንዘ ፡ ይብል ፡ ለእመ ፡ አመንከ ፡ ቃልየ ፡ ትክል ፡ ድኂነ ፡ እምአይኅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.138,
+   "heard": "Et je ne sais pas si tu veux me dire une chose.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ኖሕ ፡ አመንኩ ፡ እግዚኦ ፡ ቃልከ ፡ ወአይድዐኒ ፡ በዘ ፡ እድኅን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "veillez l'auberge de lui en main.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ በዕፅ ፡ ትድኅን ፡ እማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1772,
+   "heard": "Way be a full xiii",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ እፎ ፡ እግዚእየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1502,
+   "heard": "On a tout vu, on a tout vu, c'est la fin de cette vidéo.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ግበር ፡ ታቦተ ፡ ርብዕት ፡ ወጽርባ ፡ ወግበር ፡ ላቲ ፡ ሠለስቱ ፡ ውሣጥያተ ፡ ወባእ ፡ ውስቴታ ፡ ምስለ ፡ ኵሉ ፡ ቤትከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1528,
+   "heard": "Et on s'en va, et on va s'en passer.  Et on va s'en passer, et on va s'en passer.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወአምነ ፡ በቃለ ፡ እግዚኣብሔር ፡ ወገብረ ፡ ወድኅነ ። ወበእንተ ፡ ዝ ፡ ስምዑኒ ፡ እፈክር ፡ ለክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "Et il faut que tu puisses faire comme ça, mais ça ne peut pas être un pays qui est un peu plus grand.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ዘንተ ፡ አእምሩ ፡ ከመ ፡ ሠምረ ፡ እግዚኣብሔር ፡ በዕፅ ፡ ዘተቀደሰ ፡ ኮነ ፡ መድኀኒተ ፡ ፍጥረቱ ፡ እሉ ፡ ታቦት ፡ ወዕፀ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Je veux que tu puisses me dire que tu es un grand chien et que tu as le droit de te faire croire que tu es un grand chien.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ይቤሎ ፡ ግበር ፡ በዘ ፡ ትድኅን ፡ ዛቲኬ ፡ ታቦት ፡ ዘቤተ ፡ ክርስቲያን ፡ ወሶበኒ ፡ ይቤሎ ፡ ግበር ፡ ርብዕተ ፡ ያርኢ ፡ ዝኒ ፡ ከመ ፡ በርባዔ ፡ ትእምርተ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.147,
+   "heard": "A re-ba-tou ma-z-ni-a-le-ta-bout-z-gu-li-t-ou-ak-rin-t-m-s-wa",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "አርባዕቱ መኣዝኒሃ ፡ ለታቦት ፡ ዝውእቱ ፡ አቅርንተ ፡ ምሥዋዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1556,
+   "heard": "Becquem a zazoula musique bertabota  Amis zayinakiz",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "በከመ ፡ አዘዞ ፡ ለሙሴ ፡ ይግበር ፡ ታቦተ ፡ እምዕፅ ፡ ዘኢይነቅዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.129,
+   "heard": "Le premier ministre de la République a dit que le gouvernement a annoncé une réaction de l'économie et de la réaction de la France.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወአነ ፡ እቄድሶ ፡ ለከ ፡ በይእቲ ፡ ግብረ ፡ እዴየ ፡ ሰማያዊት ፡ መንፈሳዊት ፡ ወአንተኒ ፡ ቀድስ ፡ ርእሰከ ፡ እምግምንና ፡ ወርኵስ ፡ ወዝሙት ፡ ወቂም ፡ ወሐሰት ፡ ምስለ ፡ እኁከ ፡ ወቤትከ ፡ ወንጹሕ ፡ በንጹሕ ፡ ሡዕ ፡ ሊተ ፡ ወአነ ፡ እትዌከፍ ፡ ለከ ፡ እምድኅረ ፡ ቀደስከ ፡ ርእሰከ ፡ ወቤትከ ፡ አዝዞሙ ፡ ለኵሉ ፡ ሕዝብ ፡ ይቀድሱ ፡ ርእሶሙ ፡ እስመ ፡ ቅድሳትየ ፡ በቅዱሳን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et tu as un unique esprit et tu as un grand-mère comme un bâtard.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወትከውኑኒ ፡ ሕዝብየ ፡ ወእከውነክሙ ፡ አምላክክሙ ፡ በጽድቅ ፨"
+  }
+ ],
+ "residuePct": 85.71
+}

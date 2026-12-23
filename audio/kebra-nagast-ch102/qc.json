@@ -1,0 +1,358 @@
+{
+ "story": "kebra-nagast-ch102",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 39,
+ "generated": "2026-12-23T03:48:41Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1667,
+   "heard": "Mérite-toi, Calieto, par entre cadami.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወክልኤቱ ፡ በእንተ ፡ ቀዳሚ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "et les droits de l'Ontario.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "በከመ ፡ ዳዊት ፡ ተነበየ ፡ በአፈ ፡ መንፈስ ፡ ቅዱስ ፡ እንዘ ፡ ይብል ፡ ምስሌከ ፡ ቀዳማዊ ፡ በዕለተ ፡ ኀይል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1608,
+   "heard": "Merci d'avoir regardé la vidéo !",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ማእዜ ፡ ይእቲ ፡ ዕለተ ፡ ኀይል ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1477,
+   "heard": "Aucun ou un meuf à travers Christos, c'est à l'âme de Samaïe et Médre.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "አኮኑ ፡ አመ ፡ ፈጠረ ፡ ክርስቶስ ፡ ቃለ ፡ አብ ፡ ሰማየ ፡ ወምድረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Je suis très heureux de voir ce que vous avez fait pour nous, et je suis très content de voir ce que vous avez fait.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይቤ ፡ ሙሴ ፡ ውስተ ፡ ርእሰ ፡ መጽሐፉ ፡ በቀዳሚ ፡ ገብረ ፡ እግዚኣብሔር ፡ ሰማየ ፡ ወምድረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1437,
+   "heard": "Le plus important est que le Christ soit le plus important de la Région.  Le Christ est le plus important de la Région.  Le Christ est le plus important de la Région.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ለብዉኬ ፡ በቀዳሚ ፡ ብሂል ፡ በክርስቶስ ፡ ብሂል ፡ ቀዳሚ ፡ ትርጓሜሁ ፡ ክርስቶስ ። ይቤ ፡ ዮሐንስ ፡ ወልደ ፡ ዘብዴዎስ ፡ ሐዋርያ ፡ በእንተ ፡ ክርስቶስ ፡ ዝውእቱ ፡ ቀዳሚ ፡ ዘሰማዕነ ፡ ወዘርኢነ ፡ ወዘጠየቅነ ፡ ወዘገሰሳ ፡ እደዊነ ፡ ወንዜንወክሙ ፡ ከመ ፡ ኮነ ፡ ክፍልነ ፡ ምስሌሁ ፡ ወአንትሙኒ ፡ እለ ፡ አመንክሙ ፡ በቃልነ ፡ ትከውኑ ፡ ክፍለ ፡ ምስሌነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1399,
+   "heard": "Et le plus grand de la vie de la Chambre est le grand chien Christos, qui a été venu de l'Etat.  Et le grand chien Christos, qui a été venu de l'Etat, a été venu de l'Etat.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ይቤ ፡ ሉቃስ ፡ ረድእ ፡ በግብረ ፡ ሐዋርያት ፡ ቀዳሚሁ ፡ ለነገር ፡ ገበርነ ፡ በእንተ ፡ ኵሉ ፡ ወዘንተ ፡ ዘይቤ ፡ ክርስቶስ ፡ ኮነ ፡ ቤዛ ፡ ኵሉ ፡ ወንሕነኒ ፡ አመነ ፡ ቦቱ ። ወማርቆስ ፡ ወንጌላዊ ፡ ውስተ ፡ ርእሰ ፡ መጽሐፉ ፡ ጸሐፈ ፡ ወይቤ ፡ ቀዳሚሁ ፡ ለወንጌል ፡ ኢየሱስ ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1321,
+   "heard": "et que le Christ s'est donné à la chanteuse et à la chanteuse de la chanteuse.  Et que le Christ se met à la chanteuse et à la chanteuse de la chanteuse.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወዝንቱኒ ፡ ብሂል ፡ ክርስቶስ ፡ ስብከትኒ ፡ ለነቢያት ፡ ወሐዋርያት ፡ ወኀበርነ ፡ በጸጋሁ ። ወካዕበ ፡ ዮሐንስ ፡ ወንጌላዊ ፡ ጸሐፈ ፡ እንዘ ፡ ይብል ፡ ቀዳሚሁ ፡ ቃል ፡ ውእቱ ፡ ወውእቱ ፡ ቃል ፡ ኀበ ፡ እግዚኣብሔር ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "et pour vous, vous avez appris la fin de votre annonceur et vous êtes venu à la fin de votre annonceur.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወዳግመ ፡ አጠየቀ ፡ ቃሎ ፡ ወይቤ ፡ ወከማሁ ፡ ቀዳሚሁ ፡ እግዚኣብሔር ፡ ውእቱ ፡ ቃል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1548,
+   "heard": "Yé zénie ké tai yé kamewé tue ka laab christos wé tue baza boutou gabra samaye wa mdra wa kuloo fitreta",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ይእዜኒ ፡ ኬ ፡ ጠይቅ ፡ ከመ ፡ ውእቱ ፡ ቃለ ፡ አብ ፡ ክርስቶስ ፡ ውእቱ ፡ በዘ ፡ ቦቱ ፡ ገብረ ፡ ሰማየ ፡ ወምድረ ፡ ወኵሎ ፡ ፍጥረተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et étouffent la révision de l'État de Zakon et de l'État de l'État.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ውእቱ ፡ ፈጠረ ፡ ወዘእንበሌሁሰ ፡ አልቦ ፡ ዘኮነ ፡ ወኢምንተኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1474,
+   "heard": "Il ne peut pas être et être délicieux et le grand chien ne peut pas s'en occuper.  Il n'est pas un bon chien pour lui.  Et il n'est pas un bon chien.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ይቤ ፡ ወኮኑ ፡ ወውእቱ ፡ አዘዘ ፡ ወተፈጥሩ ፡ ወሣልስ ፡ ክብር ፡ ስማዕ ፡ ወበእስትንፋሰ ፡ አፉሁ ፡ ኵሉ ፡ ኀይሎሙ ፡ ዝኒ ፡ ያርኢ ፡ ለመንፈስ ፡ ቅዱስ ፡ ዘተብህለ ፡ ጥዩቀ ። ወምንተ ፡ ንብል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1443,
+   "heard": "Nous ne pourrons pas dire que nous ne pourrions pas dire que nous sommes d'accord.  Nous n'avons pas de problème.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ንብኪዮሙ ፡ አሌሆሙ ፡ ለአይሁድ ፡ ወለአረሚ ፡ እለ ፡ ዐውከኩ ፡ እምጽድቅ ፡ ወአበዩ ፡ ገኒየ ፡ ለፍቅረ ፡ እግዚኣብሔር ፡ እንተ ፡ አፍቀሮ ፡ ለሰብእ ፡ በኂሩቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1427,
+   "heard": "Le nom de l'anime de l'Homéatiste de l'Homéatisme est un peu plus important alors que le nom de l'Homéatisme est un peu plus important.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "እስመ ፡ እምድኅረ ፡ ተገድፈ ፡ አዳም ፡ በዕልወቱ ፡ አድኀኖ ፡ በዕበየ ፡ ምሕረቱ ፡ ተሰቂሎ ፡ ዲበ ፡ ዕፀ ፡ መስቀል ፡ ወተቀኒዎ ፡ በቅንዋተ ፡ እደዊሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "S'il vous plaît, il faut que vous portez la nourriture de l'Essouffle, et que vous puissiez avoir une nourriture de l'Essouffle.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ሰፊሖ ፡ እራሑ ፡ በትሕትና ፡ አጽኒኖ ፡ ርእሶ ፡ በእንቲአነ ፡ ሐመ ፡ ዘኢይደልዎ ፡ ሕማም ፡ በዕበየ ፡ መለኮቱ ፡ ዘለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "Moute-e-s'a-mais s'arroula-moute-d'ac-m'ac-m'a-ac-n'oul-ed-cum-m'ar-e-t-a-oui.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ሞተ ፡ ከመ ፡ ይስዐሮ ፡ ለሞት ፡ ደክመ ፡ ከመ ፡ ያጽንዖ ፡ ለድኩም ፡ መሬታዊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Sommi, au saribou, biatakalilouaklillasoukifarrawehaffarassarawasilatawamraqazarkusanayhud",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ጸሚኦ ፡ ሰሪቦ ፡ ብሒአ ፡ ተከሊሎ ፡ አክሊለ ፡ ሦክ ፡ ኢፈርሀ ፡ ወኢኀፈረ ፡ ኀሳረ ፡ ወጽዕለተ ፡ ወምራቀ ፡ ዘርኩሳን ፡ አይሁድ ፤"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1425,
+   "heard": "…",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ተጸፍዐ ፡ ተኰርዐ ፡ ተረግዘ ፡ ተቀነወ ፡ ተፀርፈ ፡ ተጽዕለ ፡ እንዘ ፡ አምላክ ፡ ውእቱ ፡ ወመላኬ ፡ ሞት ፡ ወወሃቤ ፡ ክብር ፡ ወበእንተዝኬ ፡ ተዐገሰ ፡ ኵሎ ፡ ኀሳረ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1504,
+   "heard": "D'eux-mêmes, sur le sujet de la Sousa, il n'y a pas de question,  il n'y a pas de question, il n'y a pas d'églice.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ድኩምሰ ፡ ወኅሱር ፡ ያሐዝኖ ፡ ሶበ ፡ መነንዎ ፡ ወጸዐልዎ ፡ ወለጽኑዕሰ ፡ ወለክቡር ፡ ምንተ ፡ ያሐዝኖ ፡ ለእመ ፡ ሐሰዉ ፡ ላዕሌሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1648,
+   "heard": "Isma l'alihu ya amr me l'akoto wa ya amr kaburo wa ya amr iso",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "እስመ ፡ ለሊሁ ፡ ያአምር ፡ መለኮቶ ፡ ወያአምር ፡ ክብሮ ፡ ወያአምር ፡ ርእሶ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1656,
+   "heard": "Et ne t'en fais pas comme le nom de mon grand-père.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወሎቱሰ ፡ አልቦ ፡ ዘያአምሮ ፡ እስመ ፡ ገባሬ ፡ ኵሉ ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et s'est rendu compte que les sondages n'ont pas été réveillés.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወሶበሰ ፡ አእመሩ ፡ እመ ፡ ኢሰቀልዎ ፡ ለእግዚአ ፡ ስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1547,
+   "heard": "Et il est venu de l'éloigner et de l'éloigner comme un grand grand.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ በምሕረቱ ፡ ስረይ ፡ ሎሙ ፡ አባ ፡ እስመ ፡ ዘኢያአምሩ ፡ ይገብሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.13,
+   "heard": "Confesse, il n'y a jamais de fauteuil pour lui, et mec qui se fait pas de fauteuil.  Il se lit les seins d'une fauteuil comme ça, et il ne regrette pas la vie.  Est-ce que c'est une fauteuil ou ce n'est pas une fauteuil ?  Suis-vous prêts pour l'ompêche ?  Suis-vous prêts pour le paix de Dieu Christ ?",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ፈጣሪሆሙ ፡ በፍጥረት ፡ ያመስሉ ፡ ወቀተሉ ፡ ፈላሴ ፡ ዘኢኮነ ፡ እምፍጥረተ ፡ መዋቲ ፡ ወኢኮነ ፡ እምዘ ፡ ተገብረ ፡ በእድ ፡ አላ ፡ ውእቱሰ ፡ ለሊሁ ፡ ገባሪ ፡ ወለሊሁ ፡ ፈጣሪ ፡ ብርሃን ፡ ዘእምብርሃን ፡ አምላክ ፡ ዘእምአምላክ ፡ ወልድ ፡ ዘእምአብ ፡ ኢየሱስ ፡ ክርስቶስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1461,
+   "heard": "L'alimentation est la même chose, l'alimentation est la même chose.  Et ils ont voulu le faire, c'est possible que le roi soit un peu plus fort.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ለሊሁ ፡ ምስካይ ፡ ለሊሁ ፡ መሴስይ ፡ ለሊሁ ፡ መጋቢ ፡ ውእቱ ፡ ዘሀገሩ ፡ ላዕለ ፡ ዘልዑል ፡ መልዕልተ ፡ ኵሉ ፡ ተትሕተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Mais comme il s'agit de l'Ottawa, il a aussi des droits de la France,  qui s'appelle le Quim de Paris, qui ont fait l'ambiance de l'État.  Et cela ne va pas être une dénouvelie, mais plutôt une source de l'espion.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ኢሳይያስ ፡ በሊኀ ፡ ቃል ፡ እምነቢያት ፡ ትሑት ፡ ብእሲሁ ፡ ወራእዩ ፡ ምኑን ፡ ከመ ፡ ሥርው ፡ በምድር ፡ ጽምእት ፡ ተሰዊሮ ፡ መጽአ ፡ በሥጋ ፡ ምድራዊት ፡ አኃዜ ፡ ኵሉ ፡ ወመድኀኔ ፡ ኵሉ ። ወዳዊትሰ ፡ ያስተሴንዮ ፡ እንዘ ፡ ይብል ፡ በስንከ ፡ ወበላሕይከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1583,
+   "heard": "Et je vous remercie pour la prochaine fois.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ይሤኒ ፡ ላሕዩ ፡ እምውሉደ ፡ እጓለ ፡ እመሕያው ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1738,
+   "heard": "Wakaabaibe taklu wa moga samu kanafrika",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ተክዕወ ፡ ሞገስ ፡ እምከናፍሪከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1306,
+   "heard": "Et vous pouvez vous dire que vous avez des choses à faire.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ አርትዕ ፡ ታሰራሕ ፡ ወንገሥ ፡ በእንተ ፡ ጽድቅ ፡ ወርትዕ ፡ ወየውሃት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1323,
+   "heard": "Vacaba est une robe d'érosse au soleil de l'affaire de l'Hiphalese,  qui les a apportées du Sur à la hygiène de l'érosse,  et qui l'a recueillie par des droits de la suite.  Vacaba est une robe d'érosse au soleil de l'Hiphalese,  qui s'est lancée, qui les a apportée,  et qui est la petite robe de lereau de la château.  Vacaba est une robe de la château,  et que le monde soit en train de s'enlever et de s'enlever.  Et que le monde soit en train de se faire croire et de se faire croire et de se faire croire.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ በእንተ ፡ አይሁድ ፡ ፀራ ፡ ለጽድቅ ፡ አሕፃከ ፡ ስሑል ፡ ኀያል ፡ ውስተ ፡ ልቦሙ ፡ ለጸላእተ ፡ ንጉሥ ፡ ውስተ ፡ ልቦሙሰ ፡ ይረትዕ ፡ ይርግዝዎሙ ፡ ይቤ ፡ ለእለ ፡ ኢይፈቅዱ ፡ ያንግሡኒ ፡ ያምጽእዎሙ ፡ ቅድሜየ ፡ ወይርግዝዎሙ ። ወካዕበ ፡ ይቤ ፡ ኢሳይያስ ፡ በእንተ ፡ አይሁድ ፡ ኀሠሥክዎሙ ፡ ወኢረከብክዎሙ ፡ ጸዋዕክዎሙ ፡ ወኢተሰጥዉኒ ፡ ኣፍቀርክዎሙ ፡ ወጸልኡኒ ። ወካዕበ ፡ ዳዊትኒ ፡ ይቤ ፡ ፈደዩኒ ፡ እኪተ ፡ ህየንተ ፡ ሠናይት ፡ ወጸልኡኒ ፡ ህየንተ ፡ ዘኣፍቀርክዎሙ ። ወካዕበ ፡ ይቤ ፡ ኢሳይያስ ፡ በአፉሆሙ ፡ ያፈቅሩኒ ፡ ወበልቦሙሰ ፡ ነዋኀ ፡ ይርሕቁ ፡ እምኔየ ፡ ወከንቶ ፡ ያመልኩኒ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "aére  aére  aére  aére",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ይቤ ፡ ሙሴ ፡ እሙንቱ ፡ አምዕዑኒ ፡ በአማልክቲሆሙ ፡ ወአነ ፡ ኣቀንኦሙ ፡ በዘ ፡ ኢኮነ ፡ ሕዝበ ፡ እስመ ፡ ሕዝብ ፡ ህጉላነ ፡ ምክር ፡ እሙንቱ ። ወእለሰ ፡ ይብሉ ፡ አልብነ ፡ ሕገ ፡ ተውህቦሙ ፡ ሕግ ፡ እስመ ፡ ለኵሉ ፡ ወሃቤ ፡ ሕግ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1298,
+   "heard": "On ne peut pas le faire comme on peut le faire  comme on peut le faire.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወፈደዮሙ ፡ እግዚኣብሔር ፡ በከመ ፡ እከዮሙ ፡ ለአይሁድ ፡ ወገብረ ፡ ሎሙ ፡ እግዚኣብሔር ፡ በከመ ፡ የውሃቶሙ ፡ ለአሕዛብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Le Cabe Bouss de 7 fêtes, 7 ans et même un an,  il est possible de faire un tour de la ville,  il est possible de faire un tour de la ville,  de la ville, de la ville, de la ville.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ በውስተ ፡ ሰብዓ ፡ ፈድፋደ ፡ ሰብዐቱ ፡ እምኔሆሙ ፡ እለ ፡ ተኀርዩ ፡ ለግብር ፡ ምስለ ፡ ዐሠርቱ ወክልኤቱ ፡ ሐዋርያት ፡ ለግብረ ፡ መልእክት ፡ ምስለ ፡ ሲላስ ፡ ወበርናባስ ፡ ወማርቆስ ፡ ወሉቃስ ፡ ወጳውሎስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.135,
+   "heard": "Et alors tu es le divorce, tu ne seras plus un homme, tu ne seras plus une femme, tu seras un homme, tu ne seras plus une femme, tu ne seras plus un homme, on est pas comme toi, tu es déjàándé comme vous, mais le plus vite que j'ai eu, tu es toujours si bon !",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወውእቱ ፡ እስጢፋኖስ ፡ ይቤሎሙ ፡ ለአይሁድ ፡ እንዘ ፡ ይቀውም ፡ ለስምዕ ፡ እንዘ ፡ ይቀትልዎ ፡ ይቤሎሙ ፡ ለአይሁድ ፡ እንዘ ፡ ያርእዮሙ ፡ እበዶሙ ፡ በእንተ ፡ ዘኢዐቀቡ ፡ ትእዛዘ ፡ እግዚኣብሔር ፡ ነሢአክሙ ፡ ኦሪተ ፡ በሥርዐተ ፡ መላእክት ፡ ኢዐቀብክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1973,
+   "heard": "Ouai bii baggable",
+   "fail": true,
+   "i": 35,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ በግብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1308,
+   "heard": "Mais il faut qu'il y ait des gens qui ont le temps de faire des choses.  Mais il faut que tu aies le temps de faire des choses.  Si tu n'es pas un homme, tu n'es pas un homme.  Tu es un homme qui n'a pas le temps de faire des choses.",
+   "fail": true,
+   "i": 36,
+   "rerolls": 0,
+   "said": "ሰሚዖሙ ፡ ዘንተ ፡ አብዱ ፡ ወሐቀዩ ፡ ስነኒሆሙ ። አፅምኡኒኬ ፡ በእንተ ፡ ዘይቤ ፡ ሥርዐተ ፡ መላእክት ፡ ኦሪተ ፡ ኢዐቀብክሙ ፡ አርአያሃ ፡ ወጽላሎታ ፡ ለእንተ ፡ በሰማይ ፡ እንተ ፡ በሰማይሰ ፡ ኢየሩሳሌም ፡ አግዓዚት ፡ ማኅደሩ ፡ ለልዑል ፡ እንተ ፡ ኢትትዐወቅ ፡ ኅብራ ፡ ወግብራ ፡ በልበ ፡ መዋቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Si vous avez la chance de vous aborder les 4 sujets de L'Europe,  cela signifie que vous pouvez vousjorer tout pour les autres.  Ce genre de aluminium est impossible d'obtenir.  Vous n'avez pas besoin de tout à l'heure.",
+   "fail": true,
+   "i": 37,
+   "rerolls": 0,
+   "said": "ወውስቴታ ፡ መንበሩ ፡ ለልዑል ፡ በእሳት ፡ ክሉል ፡ ወአርባዕተ ፡ እንስሳ ፡ ይጸውሩ ፡ በውስተ ፡ መካኖሙ ፡ ዘውእቱ ፡ ሳድስ ፡ ሰማይ ፡ ወየዐርግ ፡ መንበር ፡ ለሳብዕ ፡ ሰማይ ፡ ማኅደረ ፡ አብ ፡ ወህየ ፡ ይነብር ፡ ዘሀሎ ፡ ምስለ ፡ አቡሁ ፡ ወመንፈሱ ፡ ቅዱስ ፡ ማሕየዌ ፡ ኵሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "Je vous remercie pour la fin de cette vidéo. Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 38,
+   "rerolls": 0,
+   "said": "ወአምሳለ ፡ መንበር ፡ ዘቅድስት ፡ ኢየሩሳሌም ፡ ዛቲ ፡ ይእቲ ፡ ታቦት ፡ ዘቤተ ፡ ክርስቲያን ፡ ወአምሳለ ፡ ኢየሩሳሌም ፡ እንተ ፡ በሰማያት ፡ ዛቲ ፡ ይእቲ ፡ ቤተ ፡ ክርስቲያን ፡ እንተ ፡ አሕዛብ ፨"
+  }
+ ],
+ "residuePct": 97.44
+}

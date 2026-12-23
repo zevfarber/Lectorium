@@ -1,0 +1,115 @@
+{
+ "story": "kebra-nagast-ch1",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 11,
+ "generated": "2026-12-23T03:30:41Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1565,
+   "heard": "va aquatétouler zyabi rabah zi kullu",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "በአኰቴቱ ፡ ለእግዚኣብሔር ፡ አብ ፡ አኃዜ ፡ ኵሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "et pour le Dieu Christ, qui a été réveillé et qui a été réveillé.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበወልዱ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ዘቦቱ ፡ ኵሉ ፡ ኮነ ፡ ወዘእንበሌሁሰ ፡ አልቦ ፡ ዘኮነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "Je vous remercie pour votre soutien et à la prochaine fois.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወበመንፈስ ፡ ቅዱስ ፡ ጰራቅሊጦስ ፡ ዘይወፅእ ፡ እምአብ ፡ ወይነሥእ ፡ እምወልድ ፡ አሐዱ አምላክ ፡ አብ ፡ ወወልድ ፡ ወመንፈስ ፡ ቅዱስ ፡ ነአምን ፡ ወንገኒ ፡ ለሥሉስ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1573,
+   "heard": "Ah, du bain-tac-keberan-nagast.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "አሐዱ ፡ በእንተ ፡ ክብረ ፡ ነገሥት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1402,
+   "heard": "Fécarie wasiena za salas tu milit wa asart wa salmon turitwana hai manut baanta kabir wa bay wa tadil asakama wa habe eqzia bir ladakika addam.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ፍካሬ ፡ ወዜና ፡ ዘሠለስቱ ምእት ወዐሠርቱ ወሰመንቱ ፡ ርቱዓነ ፡ ሃይማኖት ፡ በእንተ ፡ ክብር ፡ ወዕበይ ፡ ወተድላ ፡ ዘከመ ፡ ወሀበ ፡ እግዚኣብሔር ፡ ለደቂቀ ፡ አዳም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1365,
+   "heard": "Et puis, le plus grand moment, un petit peu plus grand, ce que le Cี่p a fait à sa femme,  il est featuring sa cuisine pour lui, comme le C'est a fait parjon d'une personne de la finale.  En tout cas, il se fait attendre et répondir il est puissant à sa fille,  et à un moment, il a paillé notre âme.  A un moment, il a renouvelé ses parents, et un petit peu plus grand,  Sabaabar ayane wabam salimna",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወፈድፋደሰ ፡ ዘበእንተ ፡ ዕበያ ፡ ወክብራ ፡ ለጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እንተ ፡ ገባሪሃ ፡ ወኬንያሃ ፡ ለሊሁ ፡ በውስተ ፡ ጽርሐ ፡ መቅደሱ ፡ እምቅድመ ፡ ኵሉ ፡ ፍጥረት ፡ መላእክት ፡ ወሰብእ ። እስመ ፡ በኅብረት ፡ ወበሥምረት ፡ ወበዕሪና ፡ ገብርዋ ፡ አብ ፡ ወወልድ ፡ ወመንፈስ ፡ ቅዱስ ፡ ለጽዮን ፡ ሰማያዊት ፡ ለማኅደረ ፡ ስብሐቲሆሙ ። ወእምዝ ፡ ይቤ ፡ አብ ፡ ለወልድ ፡ ወለመንፈስ ፡ ቅዱስ ፡ ንግበር ፡ ሰብአ ፡ በአርአያነ ፡ ወበአምሳሊነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "et les mouillent et les mouillent,  et il va nous donner de l'eau,  et il n'a pas de sang.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወኀብሩ ፡ ወሠምሩ ፡ በዝ ፡ ምክር ። ወይቤ ፡ ወልድ ፡ አነ ፡ እለብስ ፡ ሥጋሁ ፡ ለአዳም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1425,
+   "heard": "Et cela ne s'est pas confiant si tu n'as plus de droits.  Tu n'aimes pas de tes droits si tu n'as plus de droits si tu n'as plus de droits si tu n'as plus de droits.  Je vais vous dire que comme je vous ai dit,  le lac est un jour très très important pour votre pays.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ መንፈስ ፡ ቅዱስ ፡ አነ ፡ አኀድር ፡ ውስተ ፡ ልበ ፡ ነቢያት ፡ ወጻድቃን ። ወዛቲ ፡ ኅብረት ፡ ወኪዳን ፡ ተገብረት ፡ በውስተ ፡ ጽዮን ፡ ማኅደረ ፡ ስብሐቲሆሙ ። ወዳዊትኒ ፡ ይቤ ፡ ተዘከር ፡ ማኅበረከ ፡ ዘአቅደምከ ፡ ፈጢረ ፡ ለመድኀኒተ ፡ በትረ ፡ ርስትከ ፡ በደብረ ፡ ጽዮን ፡ ዘኀደርከ ፡ ውስቴታ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "et les gens de l'Ontario se sont mis à la place de l'Ontario.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወገብሮ ፡ ለአዳም ፡ በዘዚአሁ ፡ አርአያ ፡ ወአምሳል ፡ ከመ ፡ ይንሥቶ ፡ ለሰይጣን ፡ በእንተ ፡ ትዕቢቱ ፡ ምስለ ፡ ሰራዊቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1406,
+   "heard": "Il n'a pas pu se réagir en ce moment.  Il a pu se réagir en ce moment.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወያቅሞ ፡ ለአዳም ፡ ተክለ ፡ ዚአሁ ፡ ምስለ ፡ ኄራን ፡ ደቂቁ ፡ ለስብሐቲሁ ። እስመ ፡ ኅሉቅ ፡ ወምቱር ፡ ምክረ ፡ እግዚኣብሔር ፡ እንተ ፡ ይቤ ፡ እከውን ፡ ሰብአ ፡ ወኣስተርኢ ፡ ለኵሉ ፡ ዘፈጠርኩ ፡ በሥጋ ፡ እትገሰስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "On est en train d'acclamer le monde et d'envoler la victime sur tout le monde avant tout ce qui se passe.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወበደኃሪ ፡ መዋዕል ፡ በሥምረቱ ፡ ተወልደ ፡ በሥጋ ፡ እምዳግማዊት ፡ ጽዮን ፡ ዳግማዊ ፡ አዳም ፡ ዝውእቱ ፡ መድኀኒነ ፡ ክርስቶስ ፡ ዛቲ ፡ ይእቲ ፡ ምክሕነ ፡ ወሃይማኖትነ ፡ ተስፋነ ፡ ወሕይወትነ ፡ ጽዮን ፡ ሰማያዊት ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

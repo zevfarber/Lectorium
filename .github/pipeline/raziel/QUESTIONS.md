@@ -87,3 +87,4 @@
 - 2026-12-23 raziel-intro-3: nothing corrected. Kept as printed with notes: הנביאי (short for הנביאים), במקומו׳ (read as במקומות). Partly a guess: מלאות הקליפות and ומתמצותו. Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-4: nothing corrected. Kept as printed with notes: לא היה יוכלון, אוספם (Joel 2:10 has אספו), 'the lamp of God' where Proverbs 20:27 has 'the lamp of the LORD'. Meanwhile: as decided here.
 - 2026-12-23 raziel-intro-5: nothing corrected. Kept as printed with notes: לע״הז, דאתו, נתיבת (singular), נדבר (perhaps for נברא). Meanwhile: as decided here.
+- 2026-12-23 raziel-intro-6: corrected: וכועד to וכו׳ עד; כשעתא to בשעתא; כדלעול to כדלעיל. Kept as printed with notes: אלף וחמש (the Zohar has 1,500 keys), אסתמר (the Zohar has אתמסרן), צרוך for צורך. ע״כ could be ע״ב; וא״י is read as ואם יאמר. Meanwhile: as decided here.

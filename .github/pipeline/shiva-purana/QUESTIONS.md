@@ -237,3 +237,7 @@
   Irregular, told in the note: v. 2 no word for "struck"; v. 35 सुमहत्कोपं and v. 48 सिंहनादं महत्कृत्वा; v. 37 the accusative रणम् (or taṃ raṇam, "that battle"); v. 39 ह्वासीत्; v. 52 बलवानुभौ.
   Wrongly divided or run together: vv. 10, 17, 18, 28.
   Sense uncertain, marked "[?]" in the note: v. 24 न वाच्यस्ते, v. 26 स्वामिवर्जिताम्, v. 39 ह्वासीत्.
+- 2026-12-23 · shiva-purana-048 (Kumāra 9): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 23 रसाख्यके → रमाख्यके, "called Rāma" (most likely; the idiomatic line follows it, the literal has "Rasa"); v. 26 एव → एवं (most likely; translated so); v. 43 उद्यस्य → उद्यम्य (most likely; translated so). The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 7 महावीरो before t; v. 51 सगणश् for a plural; v. 54 yāvat twice.
+  Run together or wrongly divided: vv. 10, 14, 26, 29, 32, 36, 42, 43, 44, 46, 50, 52 (not all told in the notes).
+  Sense uncertain: v. 33 second line, marked "[?]" (the print's footnote supplies पापीयान्); v. 13 question or statement; v. 32 the reach of न.

@@ -17,7 +17,7 @@ Two independent readings on the strongest model, 2026-12-23, compared by script 
 - None.
 
 ## Printed as it stands: misprints and places where a silent correction was tempting
-- v. 23 `रसाख्यके` (most likely रमाख्यके); v. 26 `एव` (most likely एवं); v. 43 `उद्यस्य` (उद्यम्य).
+- v. 23 `रसाख्यके`, v. 26 `एव`, v. 43 `उद्यस्य`: most likely रमाख्यके, एवं, उद्यम्य.
 - Irregular: v. 7 `महावीरो` before त; v. 51 `सगणश्`.
 
 ## Pin

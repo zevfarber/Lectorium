@@ -138,3 +138,10 @@
 ## 2026-12-23 · bayka-pro-starinu published
 - Decided meanwhile, marked in the notes: «чуда» as a folk plural; «поправливаетъ» as the bear steering; «татарина мертваго» as one already dead; the mother as the shaft horse; «на сараѣ» as the hayloft; «рогозяный» as ‘of matting’ (рогожа with з, as elsewhere in Part IV).
 - Not checked in a source: the stress of the nominative запряг; the epic song in Kirsha Danilov (p. 317) to which Afanasyev refers. The note only reports his reference.
+
+## 2026-12-23 · second reading of solntse-mesyats-i-voron (no. 39, pp. 119–120)
+- The second reading agrees with the first letter for letter, footnotes included. No emends. The doubtful places were looked at a third time, enlarged.
+- «какъ-бы́» (three times): clear acutes over the ы; the extra tick on the third is a speck.
+- «тёмно-париться-то!»: a hyphen, not a dash, after «тёмно»; kept as printed. «Нечего дѣлать поставила»: no comma; kept as printed.
+- «на сѣдала».»: the stop stands after the quotation mark and the footnote number; kept in that order.
+- titleEn "The Sun, the Moon and Raven Ravenovich", with the house rendering of Воронъ Вороновичъ (was "Raven Ravenson").

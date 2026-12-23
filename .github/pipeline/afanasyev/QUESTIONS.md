@@ -351,3 +351,8 @@
 - chudesnaya-dudka, p. 72: the second reader saw accents on «по̀шли» (line 2) and «жи́лейку» (first time). On enlargements the first is a round knob touching the о, the second a small detached mark; neither looks like the printer’s accents on the same page, so both are taken as dirt. Neither can be wholly excluded.
 - chudesnaya-dudka: the songs are Ukrainian («червонни» / «чорвонни», «мини», «мого̀», as printed); the notes should give the modern Ukrainian words, as in nos. 41 and 47. The voice is Russian.
 - English titles are provisional.
+
+## 2026-12-23 · pokatigoroshek (no. 24, Ukrainian) published
+- Kept as printed, each with a note: the dash with a closing quotation mark (unit 62), the plural verb «Винъ из’ нымъ поздоровалысь» (55), the accusative «якъ давъ змія» (85).
+- Units 81 and 84 cite Afanasyev’s own notes on the serpent’s floor (Part VIII, p. 366). They were read in the OCR file only: we have no scan of Part VIII. Worth a check when that scan comes.
+- For Zev, still open: whether the Ukrainian tales (nos. 24, 41, 47) should get a Ukrainian voice.

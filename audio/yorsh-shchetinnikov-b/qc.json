@@ -1,0 +1,17 @@
+{
+ "story": "yorsh-shchetinnikov-b",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 61,
+ "generated": "2026-12-23T11:36:43Z",
+ "status": "clean",
+ "rerolled": [
+  57
+ ],
+ "failed": [],
+ "residuePct": 0.0
+}

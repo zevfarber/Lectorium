@@ -1,0 +1,27 @@
+{
+ "story": "yorsh-shchetinnikov-c",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 49,
+ "generated": "2026-12-23T11:44:06Z",
+ "status": "residue",
+ "rerolled": [
+  43
+ ],
+ "failed": [
+  {
+   "wer": 0.556,
+   "cpc": 0.0974,
+   "heard": "1729 года месяца. Сентября 16 числа.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 3,
+   "said": "тысяча-семьсот-двадцать-девятого-года месяца сентября шестнадцатого-числа"
+  }
+ ],
+ "residuePct": 2.04
+}

@@ -1,0 +1,277 @@
+{
+ "story": "kebra-nagast-ch109-110",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 29,
+ "generated": "2026-12-23T04:31:18Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1604,
+   "heard": "M'ai-t-o'a-t'a sa''to' b'en t'a-s'e-c'-la-t'o' ?",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወተስዓቱ ፡ በእንተ ፡ ስቅለቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1495,
+   "heard": "et la chanteuse du grand grand grand s'est offert pour Christ.  Et puis, dans l'âge de la chanteuse de Moussée,  il est présent et le grand grand s'est remis pour quitter la chanteuse  de la chanteuse qui a été offert pour le grand grand.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበዩ ፡ ነቢያት ፡ በእንተ ፡ ስቅለቱ ፡ ለክርስቶስ ። ወበከመ ፡ ተነበየ ፡ ሙሴ ፡ ቍልዔሁ ፡ ለእግዚኣብሔር ፡ ወይቤ ፡ ትሬእዩ ፡ መድኀኒትክሙ ፡ ስቁለ ፡ ዲበ ፡ ዕፅ ፡ ወኢተአምኑ ፡ ቦቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Je suis très content de vous donner une petite vidéo sur ce que je vous ai dit et je vous invite à vous abonner pour ne pas me déranger et de me faire confiance en ce que je vous dise.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ አኀዙኒ ፡ ከለባት ፡ ብዙኃን ፡ ወቀነዉኒ ፡ እደዊየ ፡ ወእገርየ ፡ ወኆለቁ ፡ ኵሎ ፡ አዕፅምትየ ፡ እሙንቱሰ ፡ ጠዪቆሙ ፡ ተዐወሩኒ ፡ ወተካፈሉ ፡ አልባስየ ፡ ለርእሶሙ ፡ ወተዓፀዉ ፡ ዲበ ፡ ዐራዝየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Et vous aussi, mes amis et mes amis, vous êtes un des meilleurs de la Chambre de Christ, et vous êtes un des meilleurs de la Chambre de Christ, et vous êtes un des meilleurs de la Chambre de Christ.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ በእንተ ፡ ትስብእቱ ፡ ወስቅለቱ ፡ ለክርስቶስ ፡ ወይቤ ፡ እግዚኦ ፡ መኑ ፡ የአምነነ ፡ ቃልነ ፡ ወለመኑ ፡ ተከሥተ ፡ መዝራዕተ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "On a mis le boulah et le boulah en place et le boulah est le boulah et le boulah.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወነገርነ ፡ ከመ ፡ ሕፃን ፡ በቅድሜሁ ፡ ወከመ ፡ ሥርው ፡ በውስተ ፡ ምድር ፡ ጽምእት ፡ አልቦ ፡ ላሕየ ፡ ወአልቦ ፡ ራእየ ፡ ወራእዩሂ ፡ ምኑን ፡ ወትሑት ፡ እምኵሉ ፡ ሰብእ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1454,
+   "heard": "Il a été réveillé par le maire de l'Ottawa.  Il a été réveillé par le maire de l'Ottawa.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ብእሲሁ ፡ ቅሡፍ ፡ ውእቱ ፡ ወሕሙም ፡ እስመ ፡ ሜጠ ፡ ገጾ ፡ ወአስተሐቀርዎ ፡ ወኢተሓሰብዎ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወይቤ ፡ ንቅትሎ ፡ ለጻድቅ ፡ እስመ ፡ ክቡድ ፡ ለነ ፡ ይትቃወሞን ፡ ለምግባሪነ ፡ መዝለፌ ፡ ኮነነ ፡ ለኅሊናነ ፡ ወሰቆራረ ፡ ኮነ ፡ ሎቱ ፡ በኀጣውኢነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "En fait, l'avenir est très fort.  S'il n'y a pas de problème,  il faut qu'il soit bien sûr que l'on puisse se définir.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ደገመ ፡ ወይቤ ፡ ወልድየ ፡ ኢያስሕቱከ ፡ ሰብእ ፡ ረሲዓን ፡ ለእመ ፡ ይቤሉከ ፡ ነዓ ፡ ምስሌነ ፡ ተሳተፍ ፡ ንድፍን ፡ ደመ ፡ ንጹሐ ፡ ወንንሣእ ፡ በርባሮ ፡ ወይኩነነ ፡ አሐደ ፡ ቍናመተ ፡ ለኵልነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1397,
+   "heard": "Arrégie-le, et laissez-le, et laissez-le, et laissez-le, et laissez-le !",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "አግሕሥ ፡ ርእሰከ ፡ እምአሠሮሙ ፡ እስመ ፡ አኮ ፡ በከ ፡ ዘይረብቡ ፡ ለአዕዋፍ ፡ መሥገርተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Je vous remercie et je vous remercie de vous donner de la couture de la maison.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ ወወደዩ ፡ ሐሞተ ፡ ውስተ ፡ መብልዕየ ፡ ወአስተዩኒ ፡ ብሒአ ፡ ለጽምእየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Sous-titres réalisés par la communauté d'Amara.org",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ ውእቱ ፡ ነሥአ ፡ ደዌነ ፡ ወጾረ ፡ ሕማመነ ፡ ወበቍስለ ፡ ዚአሁ ፡ ሐየውነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Si vous avez des points de la montagne, vous avez le droit de voir le lieu et de la chute.  Et si vous avez de la chute, vous avez le droit de voir le lieu et de la chute.  Vous avez le droit de voir le lieu et de la chute.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወርኢናሁ ፡ ሕሙመ ፡ ወቍሱለ ፡ በሕማም ፡ ወውእቱሰ ፡ ኢከሠተ ፡ አፉሁ ፡ በሕማሙ ፡ ወመጽአ ፡ ይጠባሕ ፡ ከመ ፡ በግዕ ፡ በቅድመ ፡ ዘይቀርጾ ፡ ከማሁ ፡ ኢከሠተ ፡ አፉሁ ፡ በሕማሙ ፡ እስከ ፡ ይነሥእዋ ፡ ለነፍሱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1957,
+   "heard": "Où est-il amoureux à la Lédéto ?",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወኢየአምርዋ ፡ ለልደቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "L'homme a dit qu'il s'est appelé à l'homme et qu'il ne pouvait pas se faire.  Et alors, le son a dit qu'il ne pouvait pas faire pour la personne.  Parce que, lui, il a dit qu'il ne pouvait pas faire pour la personne.  Il a dit qu'il avait le choix de faire ça en plus.  Et alors, il a dit que c'est pour les autres.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "በኀጢአተ ፡ ሕዝብየ ፡ በጻሕኩ ፡ እስከ ፡ ለሞት ። ወበከመ ፡ ተነበየ ፡ ኤርምያስ ፡ ነቢይ ፡ ወይቤ ፡ ወነሥኡ ፡ ሤጦ ፡ ለክቡር ፡ ሠላሳ ብሩረ ፡ ዘአክበርዎ ፡ እምደቂቀ ፡ እስራኤል ፡ ወይቤለኒ ፡ እግዚኣብሔር ፡ ደዮ ፡ ውስተ ፡ ሕንቅርት ፡ ወፍትኖ ፡ ለእመ ፡ ኮነ ፡ ንጹሐ ፡ ወወሀብዎ ፡ ለገራህተ ፡ ለብሓዊ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Je veux que tu aimes l' SheriffIyne à un jour ?  Je veux qu'il aille à l'âge de son frère,  et qu'il aille à la ville de sa mosquette.  Je veux que tu aides le frère à l'âge de son frère,  et qu'il aille a encore une maison.  Je veux que tu aules l'aparbe de son frère,  et qu'il aille à le nom de son frère,",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "በከመ ፡ አዘዘኒ ፡ እግዚኣብሔር ፡ እንብብ ። ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ ኆለቍዎ ፡ ምስለ ፡ ኃጥኣን ፡ ወአግብእዎ ፡ ለሞት ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ በዝኁ ፡ እለ ፡ ይጸልኡኒ ፡ በዐመፃ ፡ ወፈደዩኒ ፡ እኪተ ፡ ህየንተ ፡ ሠናይት ። ወበከመ ፡ ተነበየ ፡ ዘካርያስ ፡ ነቢይ ፡ ወይቤ ፡ ወሀለዎሙ ፡ ይርአይዎ ፡ ለዘሰቀልዎ ፡ ወወግእዎ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et à l'heure où les rues et les rues sont réunies,  s'il y a un chancel de chocs,  la chocs se déroule et les renforts,  la chocs se déroule et les renforts,  le chocs se déroule et la chocs se déroule.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወብዙኀ ፡ ዘእምተነግረ ፡ ወተዘመረ ፡ ትንቢተ ፡ ነቢያት ፡ በእንተ ፡ ምጽአቱ ፡ ወስቅለቱ ፡ ወሞቱ ፡ ወትንሣኤሁ ፡ ወዕርገቱ ፡ ወዳግም ፡ ምጽአቱ ፡ በስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1603,
+   "heard": "Qu'est-ce que tu as dit pour moi?  Je suis d'accord, c'est pour ça que tu as dit pour moi.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ኅዳጠ ፡ ዘከርነ ፡ ትንቢተ ፡ ነቢያት ፡ ለእለ ፡ ትሰምዑ ፡ ወተአምኑ ፡ ወትሌብዉ ፡ ንሕነ ፡ በበ አሐዱ ዘከርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.151,
+   "heard": "Bekka Matabhila, Baawariat, Bawangil, Marakana, Wabanabiat, Aziz, Kana",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "በከመ ፡ ተብህለ ፡ በሐዋርያት ፡ በወንጌል ፡ መራሕከነ ፡ ወበነቢያት ፡ ናዘዝከነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1614,
+   "heard": "Le nom de la chanson est le nom de la chanson de l'Haiiman.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "እስመ ፡ ነገረ ፡ ነቢያት ፡ ያረትዕ ፡ ሃይማኖተ ፡ ኑፉቃን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1572,
+   "heard": "Mélite, où as-tu été, quand tu as oublié ?",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ፡ በእንተ ፡ ትንሣኤሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Et pour les personnes qui ont été souhaitées, nous allons vous donner des conseils pour les personnes qui ont été souhaitées.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ በእንተ ፡ ትንሣኤሁ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ ይእዜ ፡ እትነሣእ ፡ ይቤ ፡ እግዚኣብሔር ፡ እሬሲ ፡ መድኀኒተ ፡ ወኣግህድ ፡ ቦቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Vaka bebe, tansi eqzi wa wakwa ni nna lam dir, sema anta tu wa rsbakulu wa zab.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ተንሥእ ፡ እግዚኦ ፡ ወኰንና ፡ ለምድር ፡ እስመ ፡ አንተ ፡ ትወርስ ፡ በኵሉ ፡ አሕዛብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1387,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ተንሥእ ፡ እግዚኦ ፡ ርድአነ ፡ ወአድኅነነ ፡ በእንተ ፡ ስምከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "Et donc, on va nous parler de ce qu'il y a à la maison.  On va nous parler de ce qu'il y a à la maison.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወደገመ ፡ ወይቤ ፡ ይትነሣእ ፡ እግዚኣብሔር ፡ ወይዘረዉ ፡ ፀሩ ፡ ወይጕየዩ ፡ ጸላእቱ ፡ እምቅድመ ፡ ገጹ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Je vous remercie de vous donner des informations et de vous donner des informations sur les réseaux sociaux.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ወተንሥአ ፡ እግዚኣብሔር ፡ ከመ ፡ ዘንቃህ ፡ እምንዋም ፡ ወከመ ፡ ኀያል ፡ ወኅዳገ ፡ ወይን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "Et vous aussi, le grand grand-père de la Sainte-Méry, vous avez été un grand grand-père de la Sainte-Méry.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ያእትት ፡ ሕማመ ፡ እምነፍሱ ፡ እስመ ፡ ኢገብረ ፡ ኀጢአተ ፡ ወኢተረክበ ፡ ሐሰት ፡ ውስተ ፡ አፉሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1396,
+   "heard": "Et alors, le jour où les gens ont été en train de faire des choses,  ils ont été en train de faire des choses et de faire des choses.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወያርእዮ ፡ ብርሃነ ፡ ወያጸድቆ ፡ ለዘ ፡ ይትቀነይ ፡ ለጽድቅ ፡ ወለሠናይ ፡ ወለብዙኃን ፡ ኀጢአቶሙ ፡ ውእቱ ፡ ይደመስስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1571,
+   "heard": "C'est le nom de mon collègue, le nom de mon collègue.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኢገብረ ፡ ኀጢአተ ፡ ወኢተረክበ ፡ ሐሰት ፡ ውስተ ፡ አፉሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Vabba Kama Tanabbe Yadavit Nabi Ywebe Ismai Tadgawustas Yulal Nafsia",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ እስመ ፡ ኢተኀድጋ ፡ ውስተ ፡ ሲኦል ፡ ለነፍስየ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Et vous aussi, le grand-mère de la sœur, vous avez été venu à l'hôpital.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ ወይትሌዐል ፡ ፀሐየ ፡ ጽድቅ ፡ ወይምነ ፡ የዐውድ ፡ ወይገብእ ፡ ውስተ ፡ መካኑ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

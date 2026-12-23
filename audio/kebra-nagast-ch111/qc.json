@@ -1,0 +1,178 @@
+{
+ "story": "kebra-nagast-ch111",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 19,
+ "generated": "2026-12-23T04:38:13Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1469,
+   "heard": "Mais tu as sortu à adouer entre-gâtes au-delà de mes âtes.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወዐሠርቱ ወአሐዱ ፡ በእንተ ፡ ዕርገቱ ፡ ወዳግም ፡ ምጽአቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Et vous, les filles, vous avez été prêts pour les déjeuners et les déjeuners de l'Ontario.  Vous avez été prêts pour les déjeuners et les déjeuners de l'Ontario.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበዩ ፡ ነቢያት ፡ ኵሎሙ ፡ ወአበው ፡ ቀደምት ፡ ብዙኀ ፡ በእንተ ፡ ዕርገቱ ፡ ወዳግም ፡ ምጽአቱ ፡ ይኰንን ፡ ሕያዋነ ፡ ወሙታነ ። ወዳዊትኒ ፡ ይቤ ፡ በእንተ ፡ ዕርገቱ ፡ ዐረገ ፡ ውስተ ፡ አርያም ፡ ፄዊወከ ፡ ፄዋ ፡ ወወሀብከ ፡ ጸጋከ ፡ ለእጓለ ፡ እመሕያው ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Et je suis très heureux de voir ce que tu as fait.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ እግዚኣብሔር ፡ ወፂእየ ፡ እገብእ ፡ ወእትመየጥ ፡ እንተ ፡ ቀላየ ፡ ባሕር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1447,
+   "heard": "C'est le cas d'Al-Zarghous",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ዘምሩ ፡ ለእግዚኣብሔር ፡ ዘዐርገ ፡ ውስተ ፡ ሰማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1731,
+   "heard": "samai zaman gelat sabah",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ሰማይ ፡ ዘመንገለ ፡ ጽባሕ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Moi je ne l'ai jamais fait, je n'ai pas pu faire de la malade  mais je n'ai rien fait pour moi  Parce que je suis un grand maire  et je n'ai pas le droit de l'aider",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ አሞጽ ፡ ነቢይ ፡ ወይቤ ፡ መሲሕ ፡ ዘይገብር ፡ ጊዜ ፡ በጽሐ ፡ ወይትሌዐል ፡ እምድር ፡ ውስተ ፡ አርያም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "et tu as pu faire du mal à ce Parleur.  Tu as fondé un petit dictier à la Chambre du Père et donc tu peux me conclure le fait que tu es un du premier.  Tu as fondé un petit petit dictier à la Chambre du Père et donc tu peux me conclure le fait que tu es un du premier.  Les gens de l'Ontario ne pouvaient pas quitter les bouchons au moment de la conférence,  sauf que les gens de l'Ontario ne pouvaient pas quitter les bouchons au moment de la conférence,  sauf quitter les bouchons au moment de l'Ontario.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወእግዚኣብሔር ፡ ስሙ ፡ ዘኵሎ ፡ ይመልክ ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ተለዐልከ ፡ እግዚኦ ፡ በኀይልከ ፡ ንሴብሕ ፡ ወንዜምር ፡ ለጽንዕከ ። ወበከመ ፡ ተነበየ ፡ ዘካርያስ ፡ ነቢይ ፡ ወይቤ ፡ ወይቀውማ ፡ እገሪሁ ፡ ውስተ ፡ ደብረ ፡ ዘይት ፡ ጽባሒሃ ፡ ለኢየሩሳሌም ፡ ወተጽዕነ ፡ ላዕለ ፡ ኪሩቤል ፡ ወሰረረ ፡ በክነፈ ፡ ነፋስ ። ወበከመ ፡ ይቤ ፡ ዳዊት ፡ አርኅዉ ፡ ኆኃተ ፡ መኳንንት ፡ ወይትረኀዋ ፡ ኆኃት ፡ እለ ፡ እምፍጥረት ፡ ወይባእ ፡ ንጉሠ ፡ ስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1668,
+   "heard": "Manouvre-tu-s'en-tounes-goussa-se-bahaad ?",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "መኑ ፡ ውእቱ ፡ ዝንቱ ፡ ንጉሠ ፡ ስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1257,
+   "heard": "C'est un peu de la vie, mais c'est un peu de la vie.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "እግዚኣብሔር ፡ ኀያል ፡ ወጽኑዕ ፡ እግዚኣብሔር ፡ ኀያል ፡ በውስተ ፡ ፀብእ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Et je vous remercie de vous donner de la paix de votre aide à la paix,  au moins, je vous remercie de vous donner de la paix.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አጠየቀ ፡ ወይቤ ፡ አርኅዉ ፡ ኆኃተ ፡ መኳንንት ፡ ወይትረኀዋ ፡ ኆኃት ፡ እለ ፡ እምፍጥረት ፡ ወይባእ ፡ ንጉሠ ፡ ስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1668,
+   "heard": "Manouvre-tu-zintounogoussa-se-bahad ?",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "መኑ ፡ ውእቱ ፡ ዝንቱ ፡ ንጉሠ ፡ ስብሐት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1419,
+   "heard": "Il n'y a pas de problème, il est très important de s'occuper de l'église.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "እግዚኣብሔር ፡ አምላከ ፡ ኀያላን ፡ ውእቱ ፡ ዝንቱ ፡ ንጉሠ ፡ ስብሐት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1311,
+   "heard": "et si ce n'est pas la même chose,  la même chose,  ce n'est pas la même chose.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወበእንተ ፡ ምጽአቱ ፡ ዳግመ ፡ ይኴንን ፡ ሕያዋነ ፡ ወሙታነ ፡ ዘሎቱ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1459,
+   "heard": "Et pour vous, le grand-mère, le grand-mère de la Bible,  nous en sommes dans l'humilité de la Bible.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዘካርያስ ፡ ነቢይ ፡ ውእተ ፡ አሚረ ፡ ይመጽእ ፡ እግዚኣብሔር ፡ አምላኪየ ፡ ወኵሎሙ ፡ ቅዱሳኒሁ ፡ ምስሌሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1384,
+   "heard": "Et vous aussi, le grand grand grand, vous êtes comme vous l'avez entendu.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ምዕረ ፡ ነበበ ፡ እግዚኣብሔር ፡ ወዘንተ ፡ ክመ ፡ ሰማዕኩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1314,
+   "heard": "En tout cas, vous pouvez essayer de le faire à la means de votre vie, et en tout cas, prenez votre vie.  Vous pouvez aussi vous entendre leony de si le prophet a voulu, et que le musée fasse des défis.  Si ce n'est pas le cas, se lèvent lesρs, il faut être un à l'œil, et que tout soit en train de la dire, il faut que tout soit en train d'être en train de s'effetter de la vie.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "እስመ ፡ ዘእግዚኣብሔር ፡ ሣህል ፡ ወዚአከ ፡ እግዚኦ ፡ ኀይል ፡ እስመ ፡ አንተ ፡ ትፈድዮ ፡ ለኵሉ ፡ በከመ ፡ ምግባሩ ። ወበከመ ፡ ተነበየ ፡ ዳንኤል ፡ ነቢይ ፡ ወይቤ ፡ ርኢኩ ፡ በራእየ ፡ ሌሊት ፡ ወናሁ ፡ መጽአ ፡ ከመ ፡ ወልደ ፡ እጓለ ፡ እመሕያው ፡ ኀበ ፡ ብሉየ ፡ መዋዕል ፡ ወተውህበ ፡ ሎቱ ፡ ምኵናን ፡ ወክብር ፡ ወመንግሥት ፡ ወኵሎሙ ፡ አሕዛብ ፡ ወነገድ ፡ ወበሓውርት ፡ ተቀንዩ ፡ ሎቱ ፡ ወምኵናኑኒ ፡ ዘአልቦ ፡ ማኅለቅተ ፡ እስከ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1392,
+   "heard": "on a des choses qui font de la paix et de la paix  mais on ne peut pas voir des choses comme ça  et si on ne connaît pas ces choses  et qu'on a des choses qui font de la paix  on va voir les choses qui sont les plus grandes",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ በቃል ፡ ባሕቲቱ ፡ ዘተነበዩ ፡ ወዘተናገሩ ፡ አላ ፡ በሥጋሆሙኒ ፡ አርአዩ ፡ ዘምስለ ፡ ትንቢት ። ወኮነ ፡ ረኃብ ፡ ምድረ ፡ ኮናአን ፡ ወወረደ ፡ አቡነ ፡ አብርሃም ፡ ግብጸ ፡ ወገብአ ፡ ምስለ ፡ ብዙኅ ፡ ብዕል ፡ ወክብር ፡ ዘእንበለ ፡ ጥልቀት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1444,
+   "heard": "Monsieur le Président, je vous remercie pour les",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወከማሁ ፡ ወረደ ፡ መድኀኒነ ፡ ወአድኀነ ፡ ቤተ ፡ ክርስቲያኑ ፡ ማኅበረ ፡ አሕዛብ ፡ ወዐርገ ፡ ነሢኦ ፡ ክብረ ፡ ወስብሐተ ፨"
+  }
+ ],
+ "residuePct": 94.74
+}

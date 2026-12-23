@@ -1,0 +1,151 @@
+{
+ "story": "kebra-nagast-ch107",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 15,
+ "generated": "2026-12-23T04:22:05Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "107, et vous êtes les messieurs de Jerusalem.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወሰብዐቱ ፡ በእንተ ፡ በአቱ ፡ ኢየሩሳሌም ፡ በስብሐት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "Vabba, tu es Moltachem et components de��s comme le 14 de cuális, controlled par inter  Vabba, tu esовые et le neuf, t'as le plural pumps, pas le tweque  Le fin d'un crochet de aye qui est chantier en tant que maillet de l'acébat est bien compressor du sac à l'épicier de sa faute.  Le fin du crochet d'un coup de braque continuera de faire de plus en plus de 5 milliers de dollars,  et le fin de le crochet de foret sera encore plus petit, si la plage de bouchons pour les pieds qui ont la faute et les pieds.  C'est la fin de la vie de la regarde et de la charsie.  C'est la fin de la vie de la charsie, du texte de la prophet Elивалé en plus.  C'est la fin de la vie de la charsie, du texte de la prophet Elavalé en plus.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተ ፡ በአቱ ፡ ኢየሩሳሌም ፡ በስብሐት ፡ ተነበዩ ፡ ነቢያት ፡ እንዘ ፡ ይብል ፡ ኢሳይያስ ፡ ነቢይ ፡ አብርሂ ፡ አብርሂ ፡ ኢየሩሳሌም ፡ በጽሐ ፡ ብርሃንኪ ፡ ወስብሐተ ፡ እግዚኣብሔር ፡ ሠረቀ ፡ ላዕሌኪ ። ወበከመ ፡ ተነበየ ፡ ዘካርያስ ፡ ነቢይ ፡ ወይቤ ፡ ተፈሥሒ ፡ ተፈሥሒ ፡ ወለተ ፡ ጽዮን ፡ ወየብቢ ፡ ኢየሩሳሌም ፡ በፍሥሓ ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ እምአፈ ፡ ደቂቅ ፡ ወሕፃናት ፡ አስተዳሎከ ፡ ስብሐተ ፡ በእንተ ፡ ጸላኢ ፡ ከመ ፡ ትንሥቶ ፡ ለጸላኢ ፡ ወለገፋዒ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወይቤ ፡ ደቂቅከ ፡ ምሁራን ፡ በኀበ ፡ እግዚኣብሔር ፡ ወይትፌሥሑ ፡ አሕዛብ ፡ በውስቴትኪ ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ አቡሁ ፡ ወይቤ ፡ ንፍኁ ፡ ቀርነ ፡ በጽዮን ፡ በዕለተ ፡ ሠርቅ ፡ በእምርት ፡ ዕለት ፡ በዓልነ ፡ እስመ ፡ ሥርዐቱ ፡ ለእስራኤል ፡ ውእቱ ። ወበከመ ፡ ተነበየ ፡ ዕዝራ ፡ ጸሓፊ ፡ ወይቤ ፡ ፃኡ ፡ ግበሩ ፡ በዓለ ፡ በትፍሥሕት ፡ ወበልዋ ፡ ለወለተ ፡ ጽዮን ፡ ተፈሥሒ ፡ ነዋ ፡ ንጉሥኪ ፡ በጽሐ ። ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ ተፈሥሒ ፡ ኢየሩሳሌም ፡ ተፈሥሒ ፡ ነዋ ፡ ንጉሥኪ ፡ በጽሐ ፡ እንዘ ፡ ይጼዐን ፡ ዲበ ፡ እድግት ፡ ዘዕሴቱ ፡ ምስሌሁ ፡ ወምግባሩ ፡ ቅድመ ፡ ገጹ ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ቡሩክ ፡ ዘይመጽእ ፡ በስመ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1368,
+   "heard": "Je vous remercie pour votre soutien et pour votre soutien.  Je vous remercie pour votre soutien et pour votre soutien.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ያዕቆብ ፡ ወልደ ፡ ይስሐቅ ፡ ወይቤ ፡ ይሁዳ ፡ ሰብሑከ ፡ አኀዊከ ፡ እደዊከ ፡ ላዕለ ፡ ዘባኖሙ ፡ ለጸላእትከ ፡ ወይሰግዱ ፡ ለከ ፡ ደቂቀ ፡ እምከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et il a dit que la Mme Huda a été déçue et qu'elle a été déçue,  et qu'elle a été déçue et qu'elle a été déçue et qu'elle a été déçue.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወኢየሐጽጽ ፡ ምልክና ፡ እምይሁዳ ፡ ወምስፍና ፡ እምአባሉ ፡ እስከ ፡ አመ ፡ ይረክብ ፡ ዘጽኑሕ ፡ ሎቱ ፡ ወውእቱ ፡ ተስፋሆሙ ፡ ለአሕዛብ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "Le combat de la France est très important, il faut que le combat soit en train de se dévier et de se dévier.  Le combat de la France est comme le jeu de l'Etat, mais il est très important de se dévier et de se dévier.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ጸዐዳ ፡ ስነኒሁ ፡ ከመ ፡ ዘበረድ ፡ ወፍሡሓት ፡ አዕይንቲሁ ፡ ከመ ፡ ወይን ፡ ወየኀፅብ ፡ በወይን ፡ ልብሶ ፡ ወበደመ ፡ አስካል ፡ ሶንዶኖ ። ወካዕበ ፡ ተነበየ ፡ እንዘ ፡ ይብል ፡ ይሁዳ ፡ ወልደ ፡ አንበሳ ፡ ሰከብከ ፡ ወኖምከ ፡ አልቦ ፡ ዘያነቅሆ ፡ አላ ፡ ለሊሁ ፡ እስከ ፡ ይረክብ ፡ ዘነዐወ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Le Mme Zahat-e-Kirk,  le Mme Baraq,  n'a pas été réveillé pour le déjeuner.  Il est en train de faire le même chose que le Mme Nek,  pour qu'il soit bien réveillé.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "እምሕዛእትከ ፡ ዕርግ ። ወካዕበ ፡ ባረኮ ፡ ለይሁዳ ፡ ወልዱ ፡ ያዕቆብ ፡ ወይቤሎ ፡ ሀሎ ፡ ንጉሥ ፡ ዘይወፅእ ፡ እምኔከ ፡ ዘየኀፅብ ፡ በወይን ፡ ልብሶ ፡ ወክቡር ፡ ምዕራፊሁ ፡ ለፍቁር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1478,
+   "heard": "et Fakour Béil Christos Behil.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወፍቁር ፡ ብሂል ፡ ክርስቶስ ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "et le Christ et le Jésus et le Média.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወመሲሕ ፡ ብሂል ፡ ክርስቶስ ፡ ብሂል ፡ ወኢየሱስ ፡ ብሂል ፡ መድኀኔ ፡ ሕዝብ ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "Le neveu a été réveillé par la christoise de la christoise.  Il a été réveillé par la christoise de la christoise de la christoise de la christoise.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወነቢያትሰ ፡ ይሰምይዎ ፡ በሥውር ፡ ለክርስቶስ ፡ ወይብልዎ ፡ ፍቁር ። ወይቤ ፡ ኢሳይያስ ፡ ኀበ ፡ ዕርገቱ ፡ በትንቢት ፡ ውእተ ፡ አሚረ ፡ ይወርድ ፡ ፍቁር ፡ እምሰማይ ፡ ወየኀሪ ፡ ሎቱ ፡ ዐሠርቱ ወክልኤቱ ፡ ሐዋርያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1375,
+   "heard": "Le nom de l'Anthéâme de l'Homme est l'Homme de l'Etat.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ርኢኩ ፡ ዕርገቶ ፡ ለፍቁር ፡ ወልድ ፡ እስከ ፡ ሳብዕ ፡ ሰማይ ፡ ወእንዘ ፡ ይትቄበልዎ ፡ መላእክት ፡ ወሊቃነ ፡ መላእክት ፡ እንዘ ፡ ይትሌዐል ፡ ፈድፋደ ፡ እምኔሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1576,
+   "heard": "et de la Ville de l'État, de la Ville de l'État, de la Ville de l'État.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወዳዊትኒ ፡ ይቤ ፡ ወፍቁርሰ ፡ ከመ ፡ ወልድ ፡ ዘአሐዱ ቀርኑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1552,
+   "heard": "et le combat de l'Etat, de l'économie et de l'État.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ወእምአቅርንት ፡ ዘአሐዱ ቀርኑ ፡ ለብሕቱትየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1357,
+   "heard": "Le carnet n'a jamais été sauvé.  Il n'a jamais été sauvé et sauvé depuis l'époque.  Ce n'est pas à l'époque qu'il a été sauvé.  Il n'a jamais été sauvé.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ወይትሌዐል ፡ ቀርንየ ፡ ከመ ፡ ዘአሐዱ ቀርኑ ። አቅርንትሰ ፡ ይተረጐም ፡ መንግሥታተ ፡ ዓለም ፡ ወዘይትበሀልሂ ፡ ዘአሐዱ ቀርኑ ፡ ለመንግሥቱ ፡ አልቦ ፡ ዘይትቃረኖ ፡ እስመ ፡ መላኬ ፡ ነገሥት ፡ ውእቱ ፡ ለዘ ፡ ፈቀደ ፡ ይስዕር ፡ ወለዘፈቀደ ፡ ይሠይም ። በከመ ፡ ይቤ ፡ ዳዊት ፡ ወእምክቡዳነ ፡ አቅርንት ፡ ዘእምኔሆሙ ፡ ኣስተፈሥሐከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1414,
+   "heard": "Et l'entourage de la campagne de l'Amérique a été placé par le grand-père de l'État.  Et comme ça, le grand-père de l'Amérique a été placé par le grand-père de l'Amérique.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወዝንቱ ፡ ዘተብህለ ፡ እምክቡራን ፡ ነገሥት ፡ አንተ ፡ ትከብር ፡ ወትትፌሣሕ ፡ ብሂል ። ወበከመ ፡ ተነበየ ፡ እንባቆም ፡ እንዘ ፡ ይብል ፡ አቅርንት ፡ ውስተ ፡ እደዊሁ ፡ ወረሰየ ፡ ፍቁረ ፡ በጽንዐ ፡ ኀይሉ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Et vous avez appris à nous de l'enquête de la fin de cette vidéo,  et de l'enquête de la fin de cette vidéo,  et de l'enquête de la fin de cette vidéo,  mais nous n'avons pas de la chance de vous en parler.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወዘንተኒ ፡ ብሂል ፡ አኃዜ ፡ ስልጣነ ፡ ነገሥት ፡ በቅንዋት ፡ ተቀነወ ፡ እራኁ ፡ ዘሕይወተ ፡ ኵሉ ፡ ውስቴቶን ፡ እኁዝ ፡ ዘገብረ ፡ ክርስቶስ ፡ በጽንዐ ፡ ኀይሉ ፡ ፍቁር ፡ ብሂል ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

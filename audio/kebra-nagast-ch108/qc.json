@@ -1,0 +1,178 @@
+{
+ "story": "kebra-nagast-ch108",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 19,
+ "generated": "2026-12-23T04:26:29Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "Maitwa Samantuba, Antaqe, Yehuda, Alloo.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወሰመንቱ ፡ በእንተ ፡ እከየ ፡ ይሁዳ ፡ ዕልው ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1426,
+   "heard": "Et ce que l'on le fait, c'est que le gouvernement de la République n'a pas le droit de faire le travail.  Et ce que l'on le fait, c'est que le gouvernement de la République n'a pas le droit de faire le travail.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተ ፡ እከዩ ፡ ለይሁዳ ፡ ረሲዕ ፡ ተነበዩ ፡ ነቢያት ። ወይቤ ፡ ዳዊት ፡ በእንቲአሁ ፡ ለብእሲ ፡ ዐማፂ ፡ ይንዕዎ ፡ እኪት ፡ ለአማስኖ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Vous avez pu voir que l'on est venu de l'un des deux.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ወይገብእ ፡ ጻማሁ ፡ ዲበ ፡ ርእሱ ፡ ወትወርድ ፡ ዐመፃሁ ፡ ዲበ ፡ ድማሑ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "pour le plus grand nombre d'enfants qui ont été s'engagé pour les pays de l'Asie et de l'Asie,  nous avons évoqué un grand nombre d'enfants sur le terrain et nous avons appris le plus grand nombre de personnes  qui ont été évoquées et qui ont été évoquées et qui ont été évoquées pour les pays de l'Asie et de l'Asie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ ብእሲ ፡ አብድ ፡ ወዐማፂ ፡ የሐውር ፡ ፍናዋተ ፡ ዘኢኮነ ፡ ርቱዓተ ፡ ወውእቱሰ ፡ ይቀጽብ ፡ በዐይን ፡ ወይዴምር ፡ በእግር ፡ ወይሁብ ፡ ትእምርተ ፡ በቅጽበተ ፡ አጻብዕ ፡ ወበአጽንኖ ፡ ከናፍር ፡ ወዕሉት ፡ ልቡ ፡ ትኄሊ ፡ እኪተ ፡ በኵሉ ፡ ጊዜ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Le plus important est que le pays soit le plus important pour les autres.  Et le plus important est que le pays soit le plus important pour les autres.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ዘከመዝ ፡ ብእሲ ፡ ያመጽእ ፡ ሀከከ ፡ ወቀትለ ፡ ወክዒወ ፡ ደም ፡ በዐመፃ ፡ ወኢያመሥጥ ፡ እምደይን ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ አቡሁ ፡ ወይቤ ፡ ነገረ ፡ ጌጋይ ፡ አውፅኡ ፡ ላዕሌየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "Pour tenter de le faire, il faut qu'on aille à la fin de la saison pour qu'il n'y ait pas de femmes.  Ce n'est pas de faire de la saison pour qu'il n'y ait pas de femmes.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ዘኖመሰ ፡ ኢይነቅህኑ ፡ እንጋ ፡ ብእሴ ፡ ሰላምየ ፡ ዘኪያሁ ፡ እትአመን ፡ ዘይሴሰይ ፡ እክልየ ፡ አንሥአ ፡ ሰኰናሁ ፡ ላዕሌየ ። ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ አሌሎቱ ፡ ለውእቱ ፡ ብእሲ ፡ ዐማፂ ፡ ዘያመጽእ ፡ ለመንሱት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1247,
+   "heard": "Et je veux que tu me donnes des choses pour que tu me donnes des choses pour que tu me donnes des choses",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ያአትትዎ ፡ ለኃጥእ ፡ ከመ ፡ ኢይርአይ ፡ ስብሐተ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "...  Et vous aussi, le grand grand grand,  vous avez fait le travail de la vie de l'Israël  et vous avez fait le travail de la vie de l'Israël.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ይነብብ ፡ ኃጥእ ፡ በዘ ፡ ያስሕት ፡ ርእሶ ፡ ወአልቦ ፡ ፍርሀተ ፡ እግዚኣብሔር ፡ ቅድመ ፡ አዕይንቲሁ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ ፀዋግ ፡ ብእሲ ፡ ሀከከ ፡ ያመጽእ ፡ ለሀገር ፡ ወያመጽእ ፡ በእንቲአሁ ፡ ተሀጕሎተ ፡ ወዝብጠተ ፡ ወቅጥቃጤ ፡ ዘኢየሐዩ ፡ እስመ ፡ ይትፌሣሕ ፡ በኵሉ ፡ ዘይጸልእ ፡ እግዚኣብሔር ። ወበከመ ፡ ተነበየ ፡ ሙሴ ፡ ነቢይ ፡ ወይቤ ፡ ኢይፈቅድ ፡ እግዚኣብሔር ፡ ይስረይ ፡ ሎቱ ፡ ዘእንበለ ፡ ዘያፈደፍድ ፡ በቀለ ፡ ላዕሌሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Et encore une fois, vous avez appris qu'il y a une maire de plus en plus de temps, et vous avez pu le dire et que vous avez appris un peu.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወያነብር ፡ መቅሠፍተ ፡ ዲቤሁ ፡ ወይከውን ፡ ላዕሌሁ ፡ ዘጽሑፍ ፡ ውስተ ፡ ዝንቱ ፡ መጽሐፍ ፡ መርገም ፡ ወይደመሰስ ፡ ስሙ ፡ እምታሕተ ፡ ሰማይ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "Wabba Kamata nabba ya Dawit Nabi y waib e tobu l'bula kathil.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ጥቡዕ ፡ ልቡ ፡ ለቀቲል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "Abเดrah le margumbot miswohabbaya labba rakat wa treek amminiho  Wabba kama t'annabbayyirumias nabiye ba intyaahu waibaye belsees awagi ta koel ba enta fikrabruruwaye silmatea ba enta GuHuLu tou  Wabba kama t'annabbayyop waibaye ba intyaahu izaroo masa niyofattaarewweibserih Wabta tihu waite nagafsigh jaye ba maluteh dowaaray t'afamidir zikuru waerekizamuna waah",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "አብደራ ፡ ለመርገም ፡ ወትምጽኦ ፡ አበያ ፡ ለበረከት ፡ ወትርሕቅ ፡ እምኔሁ ። ወበከመ ፡ ተነበየ ፡ ኤርምያስ ፡ ነቢይ ፡ በእንቲአሁ ፡ ወይቤ ፡ ብእሲ ፡ ፀዋግ ፡ ይትሀጐል ፡ በእንተ ፡ ፍቅረ ፡ ብሩር ፡ ወይሬኢ ፡ ጽልመተ ፡ በእንተ ፡ ጕሕሉቱ ። ወበከመ ፡ ተነበየ ፡ ኢዮብ ፡ ወይቤ ፡ በእንቲአሁ ፡ ይዘርዎ ፡ መሠንዮ ፡ ፈጣሪሁ ፡ ወይየብስ ፡ ሥረዊሁ ፡ በታሕቴሁ ፡ ወይትነገፍ ፡ ጽጌ ፡ በመልዕልቴሁ ፡ ወይጠፍእ ፡ እምድር ፡ ዝክሩ ፡ ወይርሕቅ ፡ ስሙ ፡ ነዋኀ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "et il y a aussi une faute de l'aéroport, comme l'aéroport, qui ne peut pas s'attendre à la paix.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወያፈልስዎ ፡ ውስተ ፡ ጽልመት ፡ ከመ ፡ ኢይርአይ ፡ ብርሃነ ፡ ለብእሲ ፡ ዐማፂ ፡ ይጠፍእ ፡ ቤቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1249,
+   "heard": "Et pour tout ce qu'on peut voir, il faut s'attraper à la connaissance d'Al-Israël sur le nom de l'Estebic, sur le nom de l'Estaciel, sur le nom de la Mu'ra'aie et sur le nom de l'Estebique",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ሆሴዕ ፡ ወይቤ ፡ በእንቲአሁ ፡ ስምዑኒ ፡ ደቂቀ ፡ እስራኤል ፡ እስመ ፡ አልቦ ፡ ጽድቀ ፡ ወአልቦ ፡ ምሕረተ ፡ ወአልቦ ፡ ፍርሀተ ፡ እግዚኣብሔር ፡ ውስተ ፡ ልቡ ፡ ዘእንበለ ፡ ሐሰት ፡ ወስርቅ ፡ ወቀትል ፡ ወዝሙት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1573,
+   "heard": "Wabba Kamatana Baye Dawit Nabi Ywebe Saitan Yukumba Yamanu",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ሰይጣን ፡ ይቁም ፡ በየማኑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1535,
+   "heard": "et que le combat de l'Etat est un peu plus fort.  Et Moussen, je vous remercie de vous tous,  et je vous remercie de vous aussi.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ ወሢመቶሂ ፡ ይንሣእ ፡ ባዕድ ። ወሙሴኒ ፡ ረገመ ፡ በሕግ ፡ ወይቤ ፡ ርጉም ፡ ለይኩን ፡ ኵሉ ፡ ዘይነሥእ ፡ ሕልያነ ፡ ከመ ፡ ይቅትል ፡ ደመ ፡ ንጹሐ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "et que tout le monde soit bien et bien.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይበል ፡ ኵሉ ፡ ሕዝብ ፡ አሜን ፡ ወአሜን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Vabba Kama Tanabbeya Dawit Nabi Ywebe Ireiha Tawitama Waiaki San Nani Waitmasaw",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ይሬኢ ፡ ኃጥእ ፡ ወይትመዐዕ ፡ ወየሐቂ ፡ ስነኒሁ ፡ ወይትመሰው ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Et vous aussi, le grand-mère de l'Etat, vous avez été venu à l'Eglise pour le remettre à l'Eglise.  Et vous aussi, le grand-mère de l'Etat, vous avez été venu à l'Eglise pour le remettre à l'Eglise.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ ጽሉእ ፡ በኀበ ፡ እግዚኣብሔር ፡ መዳልወ ፡ ዐመፃ ። ወበከመ ፡ ተነበየ ፡ ኤርምያስ ፡ ነቢይ ፡ ወይቤ ፡ በእንተ ፡ ይሁዳ ፡ ድልው ፡ ሊተ ፡ ዐስብየ ፡ ሠላሳ ብሩር ፨"
+  }
+ ],
+ "residuePct": 94.74
+}

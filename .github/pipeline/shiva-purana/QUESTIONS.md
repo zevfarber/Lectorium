@@ -103,3 +103,6 @@
   v. 19, first line: out of place, nearly the same as v. 20, second line. Sense uncertain, marked "[?]": v. 53 second line (the Liṅga Purāṇa differs there and does not help).
 - 2026-12-23 · shiva-purana-001: clear misprints (README rule 5b), published as printed with the correction in the unit's note: v. 31 मुनिर्शादूल → मुनिशार्दूल,
   v. 34 शिंवोहमिति → शिवोहमिति. Likely: v. 38 क्रियंते (क्रियते).
+- 2026-12-23 · shiva-purana-004, 005, 006 (compared with the leaves): clear misprints (README rule 5b), published as printed with the correction in the unit's note:
+  004 colophon चतुर्थ → चतुर्थे; 005 v. 51 भवताद्भवशेषितम् → भवता ह्यवशेषितम्; 006 v. 19 नारादाद्यान् → नारदाद्यान्, v. 45 स्थिातम् → स्थिताम्, v. 49 व्रतसर्म्पूर्त्ति- → व्रतसम्पूर्त्ति-.
+  Misprints earlier noted in 004 v. 36, 005 vv. 10, 30, 39, 40 and 006 vv. 1, 77, 79 are not in the print; notes gone.

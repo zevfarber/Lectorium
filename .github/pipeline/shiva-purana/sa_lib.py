@@ -31,6 +31,8 @@ def to_iast(s):
             continue
         if ch in VOW:
             out.append(VOW[ch])
+        elif ch in MAT:                    # a second vowel sign on one letter (a misprint kept as printed)
+            out.append(MAT[ch])
         elif ch in SIGN:
             out.append(SIGN[ch])
         elif ch in '०१२३४५६७८९':

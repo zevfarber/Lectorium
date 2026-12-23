@@ -1,0 +1,58 @@
+# raziel-366: scan p. 81 lines 41-42 (fol. 41a) and p. 82 lines 1-4 (fol. 41b by the parts' count), two whole paragraphs:
+# large words השבעתי and אשבעית. Ends at the colon after באותה שנה.
+# The oath on Metatron goes on: by the seven angels who stand before God, and by the princes of the four seasons.
+# על at the foot of p. 81 is the catchword, not text.
+# t = the print, letter for letter (unpointed), with editor's punctuation; no corrections.
+# In this type ד and ר are nearly alike, and are read by sense.
+EMEND = []
+
+U = [
+("השבעתי עליך, השר מטטר״ון, בשם אלהי ישראל, אלהי אברהם יצחק ויעקב,",
+ "הִשְׁבַּעְתִּי עָלֶיךָ הַשַּׂר מֵטַטְרוֹן בְּשֵׁם אֱלֹהֵי יִשְׂרָאֵל אֱלֹהֵי אַבְרָהָם יִצְחָק וְיַעֲקֹב",
+ "Hishba'ti alekha, ha-sar Metatron, be-shem Elohei Yisra'el, Elohei Avraham Yitschak ve-Ya'akov,",
+ "I have laid an oath upon you, the prince Metatron, by the name of the God of Israel, the God of Abraham, Isaac and Jacob,",
+ "I lay an oath upon you, prince Metatron, by the name of the God of Israel, the God of Abraham, Isaac and Jacob,",
+ "השבעתי is the large word in the margin. The oath of part 365 goes on, still in the rite of the dream question. The past tense, 'I have laid an oath', does the thing it says. The God of Abraham, Isaac and Jacob is how God names Himself to Moses at the burning bush (Exodus 3:6, 15), the scene the oath called on in part 365.", {"p": True, "nmw": ["מטטר״ון"]}),
+("בשם המלאכים דקיימין קדם אלהא רבא.",
+ "בְּשֵׁם הַמַּלְאָכִים דְּקָיְמִין קֳדָם אֱלָהָא רַבָּא",
+ "be-shem ha-mal'akhim de-kaymin kodam Elaha rabba.",
+ "by the name of the angels who stand before the great God.",
+ None,
+ "Aramaic. The sentence begins in Hebrew and slips into Aramaic after המלאכים, 'the angels'. דקיימין is ד, 'who', and קיימין, 'stand'. אלהא רבא, 'the great God', is also what the Aramaic of Ezra calls Him (5:8).", {}),
+("ואלו הם המלאכים שבעה: מיכא״ל, גברי״אל, רפא״ל, ענא״ל, יצוריא״ל, טריא״ל, עזיא״ל.",
+ "וְאֵלּוּ הֵם הַמַּלְאָכִים שִׁבְעָה מִיכָאֵל גַּבְרִיאֵל רְפָאֵל עֲנָאֵל יְצוּרִיאֵל טְרִיאֵל עֻזִּיאֵל",
+ "Ve-elu hem ha-mal'akhim shiv'a: Mikha'el, Gavri'el, Refa'el, Ana'el, Yetsuri'el, Tri'el, Uzzi'el.",
+ "And these are the angels, seven: Michael, Gabriel, Raphael, Anael, Yetsuriel, Triel, Uzziel.",
+ "These are the seven angels: Michael, Gabriel, Raphael, Anael, Yetsuriel, Triel and Uzziel.",
+ "Seven angels who stand before God are an old idea: in the Book of Tobit, Raphael says that he is one of them (12:15). Lists of their names differ. The first three are well known. Anael is set over Venus elsewhere in this book (part 340). Uzziel, 'God is my strength', is a man's name in the Bible (Exodus 6:18); the letters could also be read Aziel. The vowels of Yetsuriel and Triel are a guess, and what the names mean is not known.", {"nmw": ["מיכא״ל", "גברי״אל", "רפא״ל", "ענא״ל", "יצוריא״ל", "טריא״ל", "עזיא״ל"]}),
+("על שמך ועל אמתך, שמך חנון ורחום שמך, בשכ״מלו:",
+ "עַל שִׁמְךָ וְעַל אֲמִתְּךָ שִׁמְךָ חַנּוּן וְרַחוּם שְׁמֶךָ בָּרוּךְ־שֵׁם־כְּבוֹד־מַלְכוּתוֹ־לְעוֹלָם־וָעֶד",
+ "Al shimkha ve-al amittekha, shimkha channun ve-rachum shemekha, barukh shem kevod malkhuto le-olam va-ed:",
+ "For Your name and for Your truth; Your name is gracious, and merciful is Your name; blessed be the name of the glory of His kingdom for ever and ever.",
+ "For the sake of Your name and Your truth: gracious is Your name, and merciful is Your name. Blessed be the name of His glorious kingdom for ever and ever.",
+ "The scan page turns before על. The speaker now seems to turn from Metatron to God, for 'gracious and merciful' is said of God in the Bible, חנון ורחום ה׳ (Psalm 145:8). על שמך ועל אמתך sounds like Psalm 138:2, 'I will thank Your name, על חסדך ועל אמתך, for Your kindness and for Your truth', and Psalm 115:1. How the words hang on the list of angels before them is not clear; על can also mean 'over', as if the angels were set over God's name and truth. בשכ״מלו is made of the first letters of ברוך שם כבוד מלכותו לעולם ועד, the response said quietly after the first line of the Shema.", {}),
+("אשבעית עליך, השר מטטר״ון, בשם השרים הממונים על ארבע תקופות השנה.",
+ "אַשְׁבַּעִית עָלֶיךָ הַשַּׂר מֵטַטְרוֹן בְּשֵׁם הַשָּׂרִים הַמְּמֻנִּים עַל אַרְבַּע תְּקוּפוֹת הַשָּׁנָה",
+ "Ashba'it alekha, ha-sar Metatron, be-shem ha-sarim ha-memunnim al arba tekufot ha-shana.",
+ "I have laid an oath upon you, the prince Metatron, by the name of the princes who are appointed over the four seasons of the year.",
+ "I lay an oath upon you, prince Metatron, by the name of the princes set over the four seasons of the year.",
+ "אשבעית, the large word in the margin, is the Aramaic for השבעתי, 'I have laid an oath', the word that opened the paragraph before; the rest of the sentence is Hebrew. תקופה, 'season', is one quarter of the year, counted from a solstice or an equinox. The angels of the four seasons fill the opening parts of this book (parts 4 to 8). The print has a dot and a wide space after this sentence.", {"p": True, "nmw": ["מטטר״ון"]}),
+("ראשונה: נוריא״ל, צדקיא״ל. שנייה: עזיא״ל, סמא״ל, ענא״ל.",
+ "רִאשׁוֹנָה נוּרִיאֵל צִדְקִיאֵל שְׁנִיָּה עֻזִּיאֵל סַמָּאֵל עֲנָאֵל",
+ "Rishona: Nuri'el, Tsidki'el. Sheniyya: Uzzi'el, Samma'el, Ana'el.",
+ "First: Nuriel, Tsidkiel. Second: Uzziel, Samael, Anael.",
+ "The first season: Nuriel and Tsidkiel. The second: Uzziel, Samael and Anael.",
+ "The word 'season' is left out in the Hebrew, but 'first' and 'second' are feminine to agree with it. The names are not the same as in the earlier lists: in part 6, Samael and Anael serve in the first season, and Tsadkiel, with Anael again, in the second. Nuriel comes from the Aramaic נור, 'fire'; Tsidkiel from צדק, 'righteousness'. Samael is elsewhere the angel of death.", {"nmw": ["נוריא״ל", "צדקיא״ל", "עזיא״ל", "סמא״ל", "ענא״ל"]}),
+("ושלישית: זבדיא״ל, סמני״אל. רביעית: גבריא״ל, רפא״ל, אשביר״ה השר״ון,",
+ "וּשְׁלִישִׁית זַבְדִּיאֵל סַמְנִיאֵל רְבִיעִית גַּבְרִיאֵל רְפָאֵל אַשְׁבִּירָה הַשָּׂרוֹן",
+ "U-shelishit: Zavdi'el, Samni'el. Revi'it: Gavri'el, Refa'el, Ashbira ha-Saron,",
+ "And third: Zavdiel, Samniel. Fourth: Gabriel, Raphael, Ashbira ha-Saron (?),",
+ "The third: Zavdiel and Samniel. The fourth: Gabriel, Raphael and Ashbira ha-Saron (?).",
+ "Zavdiel is a man's name in the Bible, usually written Zabdiel (Nehemiah 11:14), and seems to mean 'God is my gift'. Samniel is not explained. אשביר״ה השר״ון is not understood; it is taken here as one name, and the vowels are a guess. The letters of השרון are those of שרהון, 'their prince', in another order, and in part 6 the list for a season usually closes with the name of 'their prince'. So the line may once have said 'and Ashbira is their prince'. This is only a guess, and the print is kept.", {"nmw": ["זבדיא״ל", "סמני״אל", "גבריא״ל", "רפא״ל", "אשביר״ה", "השר״ון"]}),
+("שליטין בכל תקופה ותקופה באותה שנה:",
+ "שַׁלִּיטִין בְּכָל תְּקוּפָה וּתְקוּפָה בְּאוֹתָהּ שָׁנָה",
+ "shallitin be-khol tekufa u-tekufa be-ota shana:",
+ "ruling in every season and season in that year:",
+ "These rule, season by season, through that year.",
+ "שליטין, 'ruling, having power', has the Aramaic plural ending ־ין. It is read here of all the princes in the list. 'That year' is probably the year in which the rite is done. The noun said twice, תקופה ותקופה, means 'each and every season'. The paragraph ends here. The next one opens with the same large word, אשבעית.", {}),
+]

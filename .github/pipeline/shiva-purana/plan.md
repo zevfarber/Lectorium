@@ -26,7 +26,7 @@
 | shiva-purana-020 |  |  | published |
 | shiva-purana-021 |  |  | published |
 | shiva-purana-022 |  |  | published |
-| shiva-purana-023 |  |  | todo |
+| shiva-purana-023 |  |  | established |
 | shiva-purana-024 |  |  | todo |
 | shiva-purana-025 |  |  | todo |
 | shiva-purana-026 |  |  | todo |

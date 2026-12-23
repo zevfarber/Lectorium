@@ -122,3 +122,5 @@
   vv. 17–21a are nearly the same hymn there). Guesses followed, marked "[?]": v. 8 यशस् (यज्ञास्), v. 10 त्वच्च (त्वन्न).
   Print kept and translated: v. 41 शोकाय (perhaps अशोकाय), "[?]". Sense uncertain, marked "[?]": v. 7 (स्वपरं तु मुखे, हितं मिश्रं).
   Bhāgavata Purāṇa 4.6 would probably settle vv. 7, 8 and 10 (see the entry on part 021: not opened, waiting for Zev's leave).
+- 2026-12-23 · shiva-purana-023 (Satī 42), speaker line before v. 42: the print has ब्रह्मोबाच (ब for व, a clear misprint). The pin check accepts only speaker lines ending in वाच / ऊचुः and refused it; the check was
+  left as it is, and the established text has ब्रह्मोवाच. This is the one place where the established text departs from the leaf.

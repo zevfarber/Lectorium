@@ -205,3 +205,10 @@
 - «двор(ецъ)» (p. 257) is read as дворецъ, by the rule for bracketed readings.
 - The second footnote belongs to «изъ городу домой» (unit 18). The validator wants it at the first unit with the word, so unit 13 gives it too and says where it belongs.
 - The old glossary entries велѣлъ and велитъ give the dictionary form as вели́ть; it is веле́ть. Old entries are not rewritten, so the correction is in the broadening.
+
+## 2026-12-23 · emelya-durak-3 published
+- «непримѣнно» (p. 258) is kept as printed: an irregular spelling, not a clear misprint (p. 261 has непремѣнно twice); the voice and the modern spelling have непременно, and the note says so.
+- «лицемъ» is given the modern spelling лицом; «замужство» is kept as an older form of замужество.
+- «разнощики» (p. 260), usually ‘pedlars’, is read as servants who carry things about the house; the note says "it seems".
+- «кибитка» (p. 258) is translated ‘covered sledge’: that it is on runners is our inference from the winter of part 1, and the note says so.
+- The king sets out with his ministers (p. 261) and arrives «съ принцами»; kept, with a note.

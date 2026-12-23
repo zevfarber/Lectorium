@@ -131,3 +131,12 @@ Decided in part 05 (2026-12-23):
 - oʻshoñˊwăkoⁿʻ · "into-the-hole" · not Hewitt's "abyss".
 - akaoñkweˊtăʼ / raoñkweˊtăʼ · "her-people" / "his-people" (part 01's "her-own-person" is the one relative) · Taˊ "so" · aʼnioʻˊ "seemingly" · -(i)etchisewa- "he … you all".
 - -tci- · "again".
+
+Decided in part 06 (2026-12-23):
+- Tcoñniatarĕñˊtoⁿʼ, Teʻkaˊʻhoʼ, Djiĕñniˊtoʻ, Tawiˊneʻ, Anōˊkiĕⁿʻ · Loon, Bittern, Beaver, Otter, Muskrat · used as names in i, without "the"; identified by Hewitt's glosses only, and the notes say so. Raniăʻtĕⁿʻˊkowăʻ (marks vary) · "the Great Turtle".
+- -ʼnow- · "shell" (of the beaver, "back"); not Hewitt's "carapace" · -kerăʻkw- "float (up)" · -ʻthoñro- "dive" · -ʻthoñri- "breath".
+- onawāˊtstaʼ · "mud" · oⁿʻhwĕñˊdjiăʼ "earth" (l), "earth" or "land" (i) · -kwir- "shrub" (l), "bush" or "shrub" (i).
+- kanoñˊwăkoⁿʻ · "in-the-deep-water" · eˊthoʻ / heʼˊthoʻ also "enough" · niiăʼte-…-keʻ "every kind of".
+- -riˊʻhwes- · "a long time" (literally "long matter") · Toʻˊsăʼ "do not" · Niaˊreʻkweʼ "first" · oˊnĭʼ năʼˊ neʼˊ "also that that" (l), "he too" (i).
+- rawĕⁿʻheioⁿʻhăˊtieʼ · "he-comes-along-dead" · ĕⁿwakăʻtaˊkōʼ "I-will-try-it-in-vain", uncertain.
+- -koñti- "they" of animals and females (the ducks in flight); the council and the divers have the -hati- / -hoñ- of persons.

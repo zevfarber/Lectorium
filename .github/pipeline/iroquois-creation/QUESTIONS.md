@@ -22,3 +22,6 @@
   people together, share out the meat, tell them about the roofs); Hewitt's word glosses have the second. The notes to 42 and 43 say so. Nothing needed from you.
 - 2026-12-23, part 05, 280.9–280.10 (unit 14): "their people were married": raoñnoñkweˊtăʼ looks like "their people", Hewitt's gloss has "his kindred". We follow the form; the note says
   that whose people are meant is uncertain. Nothing needed from you.
+- 2026-12-23, part 06, 287.9 (unit 31): Muskrat's ĕⁿwakăʻtaˊkōʼ is built like part 05's "they failed at it"; Hewitt glosses it as attempting the hopeless. We have "I too will try it, though
+  it may be in vain"; the note says the sense is uncertain and gives "I too shall fail at it". Nothing needed from you.
+- 2026-12-23, part 06, p. 290 (unit 62): "she got a child, a woman the child" can also be read "the woman got the child". We follow Hewitt and part 01 ("a girl"); the note gives both. Nothing needed from you.

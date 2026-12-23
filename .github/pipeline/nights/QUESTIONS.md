@@ -3695,3 +3695,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - al-Ṣīnī, the traveller's nickname, is given as 'the man of China'; Night 405 should use the same.
 - A glossary key that both slices extend must be merged by hand: على was, after the review caught one addition overwriting the other.
 - Nothing waits on the owner. Night 405 is next.
+
+## Night 405 (P1339L06–P1341L09, published 2026-12-23, unattended)
+- Library label: `Night 405 · ʿAbd al-Raḥmān al-Maghribī and the Rukh Chick ends / Hind bint al-Nuʿmān and ʿAdī ibn Zayd begins`. The Arabic title is the page headline of vol. 2 p. 430 (حكاية هند بنت النعمان مع عدي بن زيد). Night 406 continues the tale.
+- One correction, entered as two lines in `emend.json`: P1339L19 اذا قبل → اذ اقبل (misplaced space, checked on the page).
+- Doubtful, kept as printed and noted: شجرة النشاب (P1340L05, 'the arrow tree'; الشباب, 'youth', would fit the story); يشَب (P1340L02: the fatḥa is over the shīn, checked on the page, so yashab, where yashib is standard); من حد القصبة (where the feather was cut is unclear); the verse زدتما تيسيرا, read as a wish.
+- Decided: تقرّب in the church is 'take communion'; البيعة البيضاء is 'the White Church'; Hind has tanwīn (Hindun) except before bint and the father's name. Night 406 should use the same.
+- Nothing waits on the owner. Night 406 is next.

@@ -247,3 +247,9 @@
 - «домъ красной» (p. 98): ‘red’, from the fire; красной could also be ‘fine’. The note gives both.
 - The full stop of the eagle’s third question (p. 97) is corrected to a question mark; it could also be left as printed.
 - The old glossary entry смиловался gave the stress смилова́ться; it is сми́ловаться. Old entries are not rewritten, so the correction is in the broadening.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-a-2 published
+- «колпица» (p. 100) is translated ‘spoonbill’; words of this family were also used of a swan, and the note says so. The glossary gives no stress for it, nor for варокъ (pl. «варкѝ», p. 99): neither could be confirmed.
+- «милова̀ть» and «варкѝ» (p. 99) have a printed stress, but the voice reads the line without accents and may say ми́ловать, ва́рки.
+- Modern line and voice: «распроси» → расспроси, «гаркнула-свиснула» → гаркнула-свистнула, «лице» → лицо. «завтраму», «ту пору», «на встрѣчу» are left as they are.
+- The older glossary entry приговаривать gave the stress приговарива́ть; it is пригова́ривать. The correction is in its broadening.

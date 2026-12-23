@@ -337,3 +337,9 @@
 - The editor left out words he would not print: «др....» (p. 128), «б....., п......,» and «онъ....» twice (p. 129). The points are kept as printed; nothing is filled in, and the notes should say so.
 - Kept as printed: «Какъ сшибъ … богатырь-дѣвку; она и говоритъ» (p. 130) with a semicolon, «все таки» (p. 129) beside «все-таки», the fox who appears unannounced (p. 131).
 - English titles are provisional.
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-c-2 published
+- FOR ZEV, the same case as yorsh-shchetinnikov-c: «сундуч а» (p. 117), where the letter к has fallen out and left a gap, is a clear misprint for «сундучка», but validate_afanasyev.py counts words and cannot pass a correction that makes one word of two. The check was left alone: the entry was withdrawn from emend.json, the words are published as printed, and the note of unit 59 opens with the correction.
+- Voice, unit 59: `mtHere` turns «сундуч» into «сундучк», so the modern line and the voice have «сундучк а», close to «сундучка́»; without it the voice would say «сундуч а». Worth a listen. A tap on the «а» gives the ordinary entry ‘and’.
+- «чрезъ», «на встрѣчу», «таковы», «старшо̀му», «окаянной», «лукавой» keep their form in the modern line; «съумѣешь» is сумеешь, «найдти» найти, «тоже самое» то же самое.
+- «ва̀литъ» (unit 34) is stressed on the first syllable in print; the voice gets no stress marks and will probably say вали́т.

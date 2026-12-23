@@ -3737,3 +3737,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1348L07 لأٰتيه: the small alif makes it 'I come to him', but ʿalā al-khalīfa needs atīhu, from tāha ʿalā, 'to give oneself airs with'. No letter is wrong, so the printed mark is kept in the text (لَأٰتِيهُ), read atīhu, and the note says so.
 - Doubtful, kept as printed and noted: سررت الى (P1348L12, for أسررت or ساررت, 'told in secret'); عَلَى الْبَيْنِ (P1348L01, sense uncertain); وَمُطَالِبٍ with -in at the rhyme (P1348L02); فرغ من شعره, 'he finished', in Isḥāq's own narration (P1348L03); عند احد منهم where 'of us' is expected (P1349L09).
 - Review 2026-12-23: both corrections, the small alif, سررت and the four verse lines confirmed on the 600 ppi scan.
+
+## Night 410 (P1349L15–P1351L06, published 2026-12-23, unattended)
+- Library label: `Night 410 · Al-ʿUtbī and the Old Bedouin ends / Al-Qāsim ibn ʿAdī and the Two Lovers begins`. The Arabic title is the page headline of vol. 2 p. 439 (حكاية العتبي في امر العشق مع الشيخ البدوي). The second tale's headline (pp. 440–441) is حكاية قاسم بن عدي في امر العشق; 'the Two Lovers' is ours. Night 411 should use the same name.
+- Three corrections in `emend.json`, all checked on the page: P1350L02 قاجتمعنا → فاجتمعنا; P1350L08 صرتا → صرنا; P1351L02 قاحسّ → فاحسّ.
+- Kept as printed and noted: وَلَاسَيِّمَا (sayyimā, joined), مَرَضْتُ, تُرى where turay is expected after لَكِ, يُنُهْنِهُنِي, جنازه with ه for ة, تأذني without -na, طي for طيئ.
+- Doubtful, decided meanwhile: فرأيت بفريقين, the bi- taken as adding nothing; اَبُخْلٌ بِالْمَلِيْحَةِ read as the girl's own meanness, with 'do they grudge me the fair one?' given in the note.
+- Review 2026-12-23: a small extra mark on the alif of الَيْكِ (P1350L20: a hamza, a fatḥa or a blot) is not in the archive; left alone.
+- Drafted by the run itself as one slice (34 lines), then reviewed by a separate agent, as for Nights 407–409.
+- Nothing waits on the owner. Night 411 is next.

@@ -1,0 +1,8 @@
+{
+ "note": "Irish pages (every second page image) for the next parts, fetched by the runner a few parts ahead of the run (fetch_run3.py). r3.py hands out a part only once all its pages are here. The facing German pages are not fetched: their text is in source/raw/windisch1905-ocr.txt.",
+ "ahead": 12,
+ "step": 2,
+ "item": "diealtirischehel00wind",
+ "url": "https://archive.org/download/{item}/page/n{leaf}.jpg",
+ "dest": ".github/pipeline/tain/source/pages/n{leaf:04d}.jpg"
+}

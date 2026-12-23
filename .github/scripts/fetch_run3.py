@@ -55,7 +55,7 @@ def rolling():
             a, b = (int(x) for x in p[field].replace("-", "–").split("–"))
             item = p.get("item") or spec["item"]
             item_dir = (item + "/") if spec.get("per_item_dirs") else ""
-            for leaf in range(a, b + 1):
+            for leaf in range(a, b + 1, int(spec.get("step", 1))):   # step 2: only every second page (facing translation)
                 out.append({"url": spec["url"].format(item=item, leaf=leaf),
                             "dest": spec["dest"].format(item=item, item_dir=item_dir, leaf=leaf),
                             "note": f"rolling fetch for {p['id']}"})

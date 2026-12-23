@@ -1,0 +1,122 @@
+# Táin Bó Cúailnge — conventions
+
+Set up 2026-12-23 at the owner's request (thread "Queue the Táin Bó Cúailnge"). These rules hold for every part until a
+published part or the owner changes them; copy new house renderings in at the end.
+
+## The edition
+- **Version:** the Book of Leinster (LL; written about 1160), the one full, continuous telling, from the Pillow Talk to the fight of
+  the bulls. The older version (Lebor na hUidre, Yellow Book of Lecan) is not used, not even to mend a line, except where
+  Windisch himself prints it in his text.
+- **Edition:** Ernst Windisch, *Die altirische Heldensage Táin bó Cúalnge nach dem Buch von Leinster* (Leipzig: S. Hirzel,
+  1905). The Irish is on the odd pages 3–911, 6,212 numbered lines; his German faces it on the even pages. Page 435 is
+  only his preface to the fight with Fer Diad. Record: `../text-sources.json`.
+- **Pages:** `source/pages/nNNNN.jpg`, n = printed page + 101 (1882 × 3115 pixels). `source/raw/windisch1905-ocr.txt` is the
+  machine-read text of pp. 1–1120, German, notes and word-list included.
+- **Passages not from LL.** LL has lost a leaf after its p. 74 (Windisch pp. 299–315) and lacks shorter stretches (among
+  them parts of pp. 551–561, 637–639 and 787–821). Windisch prints these from later copies, mostly the Stowe manuscript (St.), in later
+  spelling (dh, gh, bh, agus). The running head names the manuscript: where it has no "LL.", check the notes. We print
+  what he prints. The first unit of such a stretch says so in its note ("A leaf is missing here from the Book of Leinster;
+  these lines come from a later copy, in later spelling"), and the first unit after it says that LL resumes.
+
+## The text (print → established text)
+- Only the large type above the short rule. Drop the running head, line numbers, small raised note numbers, manuscript page
+  references in brackets, "(I.)"-style section and paragraph numbers, and headings that stand wholly in parentheses (Windisch's own).
+  Headings without parentheses ("Incipit Táin bó Cualnge.", "Comrád chindcherchaille.") are in the manuscript: keep each as
+  its own paragraph.
+- Letter for letter otherwise: length marks where printed (they are irregular; that is not an error), æ and ǽ, dotted ḟ and
+  ṡ, ṅ with its dot, capitals and punctuation as printed. No dotless ı. Italics (letters Windisch supplied for the scribe's
+  abbreviations) are not shown.
+- **7 → ocus** (Ocus at the start of a sentence), **.i. → idón**: written out, because the reader taps and says words. In the stretches from later
+  copies, where the print's own spelled-out word is agus, 7 → agus.
+- **( )** letters or words Windisch adds: keep them, drop the brackets. **[ ]** what he strikes out: leave it out. Log both; a whole
+  word added or struck is mentioned in the unit's note.
+- Line-end hyphens are joined; hyphens inside a word are kept (n-oen, t-sluag, lat-su). A hyphen at a line end before an
+  emphatic ending (-sa, -su, -som, -si) or after n-, t-, h- is a real hyphen: keep it.
+- **Speech** gets our “ ”, outside the comma or stop as the sense needs: “Fírbriathar, a ingen,” bar Ailill, “is maith ben ben dagfir.”
+  No other punctuation is added, except by pipeline README rule 5 (a mark clearly dropped).
+- **Verse:** each printed verse line is a line; a stanza is a block. The word or letter after a poem's last line that only repeats its
+  opening ("D." for Damb-ró, "Cinnus.") is the scribe's sign that the poem is over: leave it out and log it.
+- **Numbers.** Roman numerals (xx., .l., c.) stay as printed letters without their points; the unit's note and the glossary entry give the
+  number word in Irish (e.g. "l — coíca 'fifty'"). Never write an Arabic figure.
+- Clear misprints: pipeline README rule 5b.
+
+### Windisch's corrections (pp. 1113–1115; images source/raw/windisch1905-p1113.jpg … p1115.jpg)
+He compared his printed text with the manuscript facsimile again. Apply these silently in the established text (they are the edition's own final readings)
+and log them. Check the wording on the image; a dotted letter is easy to miss.
+- 223 slúag · 245 da tá · 264 do banchuireo · 440 airríg · 442 tricha · 482 ardat tágadar · 495 and 689 reman stays (not struck out) ·
+  711 furri · 717 Ailill · 747 di a íarthur (di goes with tarlaic) · 748 trian · 898 and 906 Follomain · 900 ecraiscid (one word) ·
+  976 liathroite · 1039 do thíctu · 1064 gabail · 1098 na harm · 1119 don trescarput · 1169 a phopa Conaill · 1306 cechtar ·
+  1318 innili · 1343 iarum · 1416 a gillai · 1459 and 1461 fri · 1490 foclassa búrach · 1495 daig ar dot-roset ·
+  1617 and 1625 ócthigerna · 1646 ocus for is "and" · 1677 cidam · 1884 Ḟergusa · 1885 itúsa · 1944 Is and (for Ocus and) · 2009 co mor ·
+  2076 d'ḟúapairt · 2149 mac Ḟir bend · 2447 inn aidchi sin · 2592 cach n-alt · 2734 barruachtur · 2751 cathetarnaid ·
+  2894 Ailella ocus Medba · 2972 i n-dúnud · 2983 Ailella · 3053 and 3721 noco · 3231 mac ṅ-Damain · 3242 see image · 3250 rachúaid ·
+  3254 and 3266 rapad · 3713 rapa · 3380 anaill · 3452 in fáth (f without dot) · 3725 srebraide · 3775 Ó thánic ·
+  3807 ff. gora, goro (one word) · 3963 da rochar · 4334 and 4380 oac féinne · 4342 dá lámaib · 4428 atrácht · 4523 one N only: Niamglonnaig struck out ·
+  4552 básed · 4563 Gárig · 4618 ra gabastar · 4665 miḟurtacht · 4950 first ḟeinne without length mark · 5017 ar Maig ǽ · 5054 a Ḟergais ·
+  5253 rí fosta Fernmaige · 5285 na laim · 5531 (mac) tri m-brugad · 5669 comair · 5905 trí · 5969 atbert-sum · 6012 trí bhithin ·
+  6060 remum-sa · 6184 Cruachna ǽ.
+- Lines 11, 24, 31, 53, 57, 87, 122, 130, 217: hErend (not hErenn). Line 288 Cuchulaind, 3744 Conculaind.
+- No length mark, though printed: cet 169, 436–442, 518, 1063; no 667–699, 773; Cuchulaind 672, 681, 683, 785; Cualnge 403; bo C. 1066;
+  in t-ṡluaig 2005; sluagad 414; gabail 431.
+- Only "perhaps", so NOT applied (mention in a note if it helps): 200, 1388, 3820, 5066. Lines 2963, 1803 and 4202 only describe the manuscript.
+- His line count skips 397–399 and has one line too many at 830–835: do not look for missing text there.
+
+## Establishing a part
+Two readers who see neither each other nor the OCR (A strongest model, B Sonnet), then a three-way comparison with the OCR; every
+difference settled on an enlarged crop and logged. Length marks and dots are where readers slip: look at them on the crop,
+do not reason them out from a dictionary. Where another line spells the word differently, that is the scribe, not an error.
+
+## Units and translation
+- **Unit:** in prose a sentence (a speech with its "bar Ailill" is one unit); a long chain is cut at its strongest pause, at about thirty
+  words. In verse a stanza of four short lines is one unit; a longer stanza is cut in half at the sense. Catalogues (the muster, the place-names,
+  the arming) are cut into natural groups, never abridged.
+- **`l` (literal):** Irish order as far as English bears it: verb first where it can be heard ("Went-they then"), "is" fronting kept ("It-is he who…"),
+  possession as "is at/with", conjugated prepositions unpacked ("to-him", "on-her"), compounds hyphenated ("pillow-talk"). Never gibberish.
+- **`i` (idiomatic):** on every unit. Strong, plain storytelling English, a little old-fashioned, with the teller's dry humour. The
+  heaped-up alliterating adjectives are the style: keep the heap in `i`, thinned only where English would collapse. Verse in `i` keeps its lines, without rhyme.
+- **Never bowdlerize:** beheadings, wounds, Medb's offers of her own body, the warp-spasm. Translate what is there.
+- **`n` (notes):** what a tutor would point at, briefly: changes at the front of a word (lenition, the n- and h- before vowels), verb-first order,
+  the copula is against atá, infixed pronouns, verbs built with ro/ra, old and new forms side by side (Middle Irish mixes them). "You'll see
+  this constantly" the first few times, then a nudge. Culture: cumal (a slave-woman as a unit of value), geis, fosterage, single combat at the
+  ford, the Ulstermen's pangs, ogam, the síd. Place-names that the story explains: say what the name means.
+- **Uncertain words** are many (the scribe himself was guessing at some). Say "meaning uncertain; perhaps …" and never hide it. The chanted obscure
+  passages (rosc) are translated as far as they go, with a note.
+- **Sole source:** the Irish. Aids: Windisch's word-list (pp. 913–1104) and German (meaning check only); the dictionaries of the Royal Irish
+  Academy for meanings; Thurneysen's Handbuch (1909) for grammar. No English translation of the Táin is opened, old or new, while drafting
+  (Dunn, Faraday, Hull, Gregory; O'Rahilly, Kinsella, Carson). Several are famous: if an English phrase arrives fully formed, rebuild it.
+- **Glossary** (`tain-glossary.json`, flat `{form: entry}`): every form, lowercased, hyphenated forms whole; entry = "dictionary form — meaning
+  (case/tense/person; what the changed first letter shows)". 100% coverage is gated. Where a form has two uses in the text, give both.
+
+## Names
+In `t` as printed. In `l` and `i` one form throughout, the usual Old Irish one:
+Cú Chulainn · Medb · Ailill · Fergus (mac Róich) · Conchobar · Fer Diad · Láeg · Findabair · Lugaid · Cormac Cond Longas · Dubthach ·
+Conall Cernach · Lóegaire · Súaltaim · Deichtire · Scáthach · Aífe · the Morrígan · Lug · Etarcomol · Nath Crantail · Fer Báeth · Lóch ·
+Cethern · Fíngin · Mac Roth · Dáire mac Fiachna · Findbennach (the White-horned) · Donn Cúailnge (the Brown Bull of Cúailnge) ·
+Ulster / the Ulstermen (Ulaid) · Connacht · the men of Ireland (fir hÉrenn) · Emain Macha · Crúachan · Cúailnge · Mag Muirthemne.
+On a name's first appearance its note gives a rough modern-letter pronunciation, marked "roughly" (Medb: roughly "Methv", th as in *this*).
+Epithets are translated in the note (Cú Chulainn "the Hound of Culann").
+
+## Honesty note (part 001, in `about`)
+Two or three sentences: the tale is far older than this copy; this is the version one scribe wrote into the Book of Leinster about 1160, as
+printed in 1905; the spelling is irregular and some words are best guesses. Mention that the scribe ends (part 069) by saying in Irish that it is to be kept
+exactly, and in Latin that he himself does not believe a good deal of it.
+
+## Pronunciation and audio
+One convention: the spelling read with the sounds of early Irish (Thurneysen 1909), stress on the first syllable. `langCode` is null. No audio yet;
+when the owner wants it, choose the voice by the phoneme check (`phone_score.py`). The run never builds audio.
+
+## House renderings (fixed before drafting; runs add to them)
+| Irish | `l` | `i` |
+|---|---|---|
+| bar / ar X | said X | said X |
+| fir hErend | the men of-Ireland | the men of Ireland |
+| ocus | and | and (or nothing) |
+| iar sin / and-sin | after that / then | then |
+| comrád chindcherchaille | pillow-talk (cherchaill = pillow) | the pillow talk |
+| ces Ulad / noenden | sickness of-the-Ulstermen | the pangs of the Ulstermen |
+| riastrad | contortion | the warping (never "warp-spasm") |
+| gae bulga | gae bulga | the gae bulga (left in Irish; what it means is unknown) |
+| láech / curad | warrior / champion | warrior / champion |
+| gilla / ara | lad / charioteer | lad / charioteer |
+| fír fer | truth of-men | fair play (note: the rule of single combat) |
+| tarb / Dond Cualnge | bull / Brown-one of-Cúailnge | bull / the Brown Bull of Cúailnge |

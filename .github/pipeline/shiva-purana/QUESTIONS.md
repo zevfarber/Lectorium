@@ -88,3 +88,4 @@
 - 2026-12-23 · shiva-purana-010 v. 16 (विष्ण्वादीन्, पृथक्पृथग्) and vv. 28, 43 (विष्ण्वा-): DONE. Corrected, and the whole part compared with its leaves; the other
   places are in its establish-log.md. Clear misprint (README rule 5b), published as printed with the correction in the unit's note: v. 63 हरादध्रुवम् → हराद्ध्रुवम्.
   Likely, print kept, the translation follows the guess: v. 54 तद्विचार्य (तद्विचार्यं), v. 55 कर्मर्च्छंति (कर्मर्च्छति).
+- 2026-12-23 · shiva-purana-011: the misprints earlier noted in vv. 3, 5, 6, 7 (stray dots) and 9 (two syllables too many) are not in the print; corrected, notes gone.

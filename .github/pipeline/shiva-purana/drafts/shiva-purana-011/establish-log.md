@@ -49,3 +49,9 @@ It was re-pinned: `PINNED shiva-purana-011 177890454b37`.
 ## Correction after publication (2026-12-23)
 - v. 27 `महाशक्त्या`, not `महाशक्तया` (n0259 l. 2 at 5x): the sign is the half form of the क्त ligature, without its right leg (compare the full form in
 भक्त, n0276 l. 1). No misprint. Re-pinned and rebuilt; this replaces the entries above.
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0257–n0259, doubtful places at 3–6x, with the Nag 1986 reprint (alt-nag n0102–n0103) as a check. Corrected and re-pinned (these replace the entries above):
+- Specks taken for anusvāras: v. 3 `जलमाचम्य`, `समाविशत्`; v. 5 `अनिंदिता-`; v. 6 `दग्धे`; v. 7 `योगमार्गनिविष्टधीः`.
+- v. 9 `चित्रस्सुरादीनां`, not चित्रस्सुरासुरादीनां: the line has its sixteen syllables.
+- v. 10 `दैवतमस्य` (daivatam asya), not देवतमस्य.
+- v. 23 `यज्ञघ्नघ्नेन`, not यज्ञघ्नेन.

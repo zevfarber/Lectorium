@@ -10,8 +10,8 @@
 | iroquois-creation-04 | The Dogs and the Basket of Meat | Hewitt pp. 273–278 | published |
 | iroquois-creation-05 | The Uprooted Tree | Hewitt pp. 279–284 | published |
 | iroquois-creation-06 | On the Turtle's Back | Hewitt pp. 285–290 | published |
-| iroquois-creation-07 |  | Hewitt pp. 291–296 | todo |
-| iroquois-creation-08 |  | Hewitt pp. 297–302 | todo |
+| iroquois-creation-07 | The Twins | Hewitt pp. 291–296 | established |
+| iroquois-creation-08 | The Visit to the Turtle | Hewitt pp. 297–302 | established |
 | iroquois-creation-09 |  | Hewitt pp. 303–308 | todo |
 | iroquois-creation-10 |  | Hewitt pp. 309–314 | todo |
 | iroquois-creation-11 |  | Hewitt pp. 315–320 | todo |

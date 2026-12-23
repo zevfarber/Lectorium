@@ -30,3 +30,5 @@
   taken by the project's coordinator during your extra runs, not by you. Nothing else in the check changed; other foreign letters are still refused, and parts 01–06 pass as before with the
   same sha256. To reverse it: take the two letters out of ALLOWED and the line out of conventions.md, print A and a in those two words (text, units 5 and 30, glossary) with a note, and
   pin part 07 again. Nothing needed from you unless you disagree.
+- 2026-12-23, part 07, 295.15, and part 08, 300.12: the print leaves out a closing quotation mark; added in the established text after watoⁿʻhwĕñdjiaˊteʼ, and after kheiĕñʼˊăʻ.
+  (pipeline README rule 5, punctuation only); the notes say so. Nothing needed from you.

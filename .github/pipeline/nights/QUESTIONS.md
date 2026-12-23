@@ -3968,3 +3968,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - تختروان is takhtirwān throughout this tale, as in Night 428. Night 262 has takhtarawān; both are in use, and that night was left as it is.
 - 'hādhā min faḍli rabbī' was checked against Qurʾān 27:40.
 - Nothing waits on the owner. Night 431 is next.
+
+## Night 431 (P1389L20–P1391L23, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1390L11 قبات → قبلت, 'I accept'. The alif is clear at 600 ppi and not joined to the ت; no other word fits.
+- P1390L10 الشبه is read al-shubah, plural of shubha, and kept. Nights 425 and 426 have شبهات in the same phrase, so a dropped ت is possible, but the plural is a good one.
+- P1391L05 كم ملك is a question, where Classical Arabic has malikan. The print has no alif, so it is pointed malikin (and wāḥidin at L19), with a note.
+- P1390L22 واحسن ما به تكلم is read as a verb, aḥsana, as in Night 294; Night 4's note takes it as 'the best of'. The note here gives both.
+- P1390L03–04: ʿAlī puts his father's friend in Damietta; Night 427 had him at Būlāq. The tale's own slip, kept, with a note.
+- صواني is pointed ṣawānī, with no case ending, since the print writes the ي also where Classical Arabic has ṣawānin.
+- Nothing waits on the owner. Night 432 is next.

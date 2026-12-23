@@ -378,3 +378,9 @@
 - tsar-devitsa, p. 202, «толкать; но»: the second reader had a comma. A thin tick stands exactly where the upper point of a semicolon would be; read as a broken semicolon. It could be dirt over a comma; the sense is the same.
 - gore, p. 161, «посмотри-ко, Горе,»: the print shows a point after «ко», read as a comma without its tail.
 - gore split decided meanwhile: gore-1 (to «ни на себѣ, ни на женѣ!», p. 161), gore-2 (from «Поутру проснулось Горе», the print’s own new paragraph). «Горе» is a neuter noun and a person: the notes should say so. The English titles «The Tsar-Maiden» and «Misery» are provisional.
+
+## 2026-12-23 · chudesnaya-dudka (no. 17) published
+- Taken before tsar-devitsa and gore-1, -2, which stand earlier in the order: it was already drafted. Order is not changed; tsar-devitsa comes next.
+- «все ровно» (unit 4) and «тоже самое» (27) keep their form in the modern line and the voice (today всё равно, то же самое), with notes.
+- The five songs keep the print’s Ukrainian and are read by the Russian voice. Worth a listen; «мого» is мого́ and may be misread.
+- The note to unit 54 (Afanasyev’s birth in Voronezh province, his childhood in Bobrov, how few tales he took down, the Ukrainian villages in the south of the province) rests on general knowledge.

@@ -356,3 +356,6 @@
 - Kept as printed, each with a note: the dash with a closing quotation mark (unit 62), the plural verb «Винъ из’ нымъ поздоровалысь» (55), the accusative «якъ давъ змія» (85).
 - Units 81 and 84 cite Afanasyev’s own notes on the serpent’s floor (Part VIII, p. 366). They were read in the OCR file only: we have no scan of Part VIII. Worth a check when that scan comes.
 - For Zev, still open: whether the Ukrainian tales (nos. 24, 41, 47) should get a Ukrainian voice.
+
+## 2026-12-23 · ivan-tsarevich-i-elena-prekrasnaya-1 (no. 27) published
+- «др....» (unit 27) is kept with its points, and nothing is filled in; the voice will say «др». Worth a listen.

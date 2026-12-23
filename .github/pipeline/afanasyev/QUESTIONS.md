@@ -427,3 +427,9 @@
 - «анбарахъ», «роздыхъ», «яйцы», «обѣдни» (dative), «куды», «одноё» keep their form in the modern line and the voice; «покажъ» → покажь.
 - The notes on the cast of the net (5), нужный ‘poor’ (14) and the signet ring (61) rest on general knowledge.
 - The title “The Duck with the Golden Eggs”, provisional until now, is kept, with “(first telling)”.
+
+## 2026-12-23 · utka-s-zolotymi-yaytsami-b (no. 53 b) published
+- «севодни», «нѣкіимъ», «кланятися», «всеё», «счастіе», «здоровьи», «вороты» keep their form in the modern line and the voice; «придти» → прийти, «прикащикъ» → приказчик. «на яву» stays two words (today наяву), because the number of words may not change.
+- Stresses found in no source consulted, given from knowledge: сицевы́й, поня́ться, Фети́нья, Абро́сим. The stress of the man’s name Луга is not known, and the glossary says so. Worth a listen.
+- The footnote «въ-правду» (p. 237) is read as ‘really’ (he really did see a duck); Afanasyev does not explain it.
+- The notes on feeling a duck for eggs (11), поняться of marrying (21) and кавалеръ (61) rest on general knowledge.

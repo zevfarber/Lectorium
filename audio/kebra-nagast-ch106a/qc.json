@@ -1,0 +1,142 @@
+{
+ "story": "kebra-nagast-ch106a",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 14,
+ "generated": "2026-12-23T04:11:47Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1455,
+   "heard": "Mais tu as destructé-mais, bain, ta mise à-tout la Christos.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወስድስቱ ፡ ትንቢት ፡ በእንተ ፡ ምጽአቱ ፡ ለክርስቶስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "L'idée de la Constitution est assez belle, et je ne vais plus pas aller dans le chargé de ce truc.  L'idée de le chargé de la Constitution est très belle, et je ne vais plus pas aller dans le chargé.  Je ne vais pas aller dans les âmes avec le chargé de l'État.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተሰ ፡ ምጽአቱ ፡ ስማዕ ፡ ዘከመ ፡ ተነበዩ ፡ አሐዱ አሐዱ ዘአዳም ፡ ለሰሚዖት ። በእንተ ፡ ምጽአቱ ፡ ተነበየ ፡ ኢሳይያስ ፡ ወይቤ ፡ ወልድ ፡ ተወልደ ፡ ለነ ፡ ሕፃን ፡ ተውህበ ፡ ለነ ፡ ስልጣን ፡ ጽሑፍ ፡ ዲበ ፡ መትከፍቱ ፡ ውእቱ ፡ አምላክ ፡ ጽኑዐ ፡ ምኵናን ፡ ንጉሥ ፡ ዐቢየ ፡ ምክር ፡ ስሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et le plus fort de la population est la chambre, il n'y a que des bâtiments qui ont été mis en place dans la chambre des deux.  Et le plus grand de la population est la chambre, il n'y a que des bâtiments qui ont été mis en place dans la chambre des deux.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወትርጓሜሁ ፡ ዘንተ ፡ ይብል ፡ ገሃደ ፡ ወልደ ፡ እግዚኣብሔር ፡ ተወልደ ፡ ዘመንግሥቱ ፡ ጽሑፍ ፡ እምቅድመ ፡ ዓለም ፡ ወይጠብብ ፡ እምነ ፡ ኵሉ ፡ ይብለከ ። ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ኢሳይያስ ፡ ናሁ ፡ ቍልዔየ ፡ ዘኀረይኩ ፡ ዘሠምረት ፡ ነፍስየ ፡ ዲቤሁ ፡ ወይትዌከሉ ፡ አሕዛብ ፡ ቦቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1291,
+   "heard": "Et le",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ዝኒ ፡ ያሌብወነ ፡ ከመ ፡ መንፈሰ ፡ እግዚኣብሔር ፡ ውእቱ ፡ ክርስቶስ ፡ ቃለ ፡ አብ ፡ ዘለብሰ ፡ ሥጋነ ፡ ወተወልደ ፡ ለነ ፡ ወአምኑ ፡ ቦቱ ፡ አሕዛበ ፡ ሮሜ ፡ ወኢትዮጵያ ፡ ወባዕድኒ ፡ ኵሉ ፡ አሕዛብ ። ወለእስራኤልሰ ፡ ሕዝብ ፡ ይብሎሙ ፡ ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ብዙኃን ፡ ይተልዉከ ፡ ድኅሬከ ፡ እንዘ ፡ ቅኑታን ፡ ሐቌሆሙ ፡ ወእሱራን ፡ ድኅሪተ ፡ በሰናስል ፡ ወይጼልዩ ፡ ኀቤከ ፡ ወይሰግዱ ፡ ለከ ፡ እስመ ፡ እግዚኣብሔር ፡ አንተ ፡ ወኢያእመርናከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "Ce n'est pas d'avion ce que vous avez vu ici, mais vous avez vu comment je l'ai dit.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወዘንተኒ ፡ በእንተ ፡ ሰማዕት ፡ ወእለ ፡ ይከውኑ ፡ ገዳማዊያን ፡ ወፈላስያን ፡ እለ ፡ እሱራን ፡ አልባቢሆሙ ፡ በትእዛዙ ፡ ወይጼልዩ ፡ ሎቱ ፡ እስመ ፡ ድልው ፡ ዐስቦሙ ፡ ለክልኤሆሙ ፡ ሰማዕት ፡ ወፈላስያን ፡ ብሂል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1518,
+   "heard": "Nous avons appris à la fin de l'épreuve de l'Israël et de l'Etat.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወኢያእመርናከሰ ፡ እስመ ፡ ተዐወርዎ ፡ እስራኤል ፡ ወሰቀልዎ ፡ ወአበዩ ፡ ሐዊረ ፡ በጽድቁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1294,
+   "heard": "Vak'abatanabbe yawebe ekze abgiri mas ahwaitu ekalu wa yaamru ahzab wasentani mas a kristo suabi wa aihada wa ammubut wa ahzab bheel.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ እግዚኣብሔር ፡ ይመጽእ ፡ ወይትዌከሉ ፡ ወያአምሩ ፡ አሕዛብ ፡ ወዘንተኒ ፡ መጽአ ፡ ክርስቶስ ፡ ወአበይዎ ፡ አይሁድ ፡ ወአምኑ ፡ ቦቱ ፡ አሕዛብ ፡ ብሂል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Le gouvernement a annoncé un plan pour le déploiement de la France et le déploiement de l'Université des États-Unis.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ ወይቤ ፡ ጽንዑ ፡ እደው ፡ ድኩማን ፡ ወብረከ ፡ ፅቡሳን ፡ ወተፈሥሑ ፡ ዕንቡዛነ ፡ ልብ ፡ እስመ ፡ እግዚኣብሔር ፡ መጽአ ፡ ዘይፈዲ ፡ ዕዳነ ፡ ወያድኅነነ ፡ ወይከሥት ፡ አዕይንተ ፡ ዕውራን ፡ ወያሰምዕ ፡ እዝነ ፡ ጽሙማን ፡ ወያረውጽ ፡ እግረ ፡ ሐንካሳን ፡ ወያነብብ ፡ ልሳነ ፡ በሃማን ፡ ይነቡ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1443,
+   "heard": "Sous-Titres et Sous-Titres",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወዘንተኒ ፡ ዘተብህለ ፡ እለ ፡ ተስሕቱ ፡ በሰጊድ ፡ ለጣዖት ፡ ወእለ ፡ ምዉታን ፡ በኀጢአት ፡ ወእለ ፡ ተጸለለ ፡ ልብክሙ ፡ ወኢታአምሩ ፡ ዘፈጠረክሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1433,
+   "heard": "Tafesou yom mas azeif adyate adam raseo idaziahu tasakiluza imbal hatiat katalu lamut bamutu.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ተፈሥሑ ፡ ዮም ፡ መጽአ ፡ ዘይፈዲ ፡ ኀጢአተ ፡ አዳም ፡ ረሲዮ ፡ ዕዳ ፡ ዚአሁ ፡ ተሰቂሎ ፡ ዘእንበለ ፡ ኀጢአት ፡ ቀተሎ ፡ ለሞት ፡ በሞቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1417,
+   "heard": "parce que vous avez des émergements d'un jurent et d'une pune de l'abiver des émergements ou par la pire de la pire de la pire et de la pire du Aram.  Vous voyez que pour vous, le gouvernement est prévu de�� que vous devez mettre de l'esprit d'un jurent et d'unrogen comme ça.  Vous voyez que pour vous, l'Avec, vous devez mettre de l'esprit d'unrogen comme ça.  Vous devez mettre d'unrogen comme ça pour vous devez mettre d'unrogen comme ça !  Je vous remercie et je vous remercie et je ne vous remercie pas.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወርእዩ ፡ ዕዉራን ፡ ወሖሩ ፡ ሐንካሳን ፡ ወሰምዑ ፡ ጽሙማን ፡ ወተናገሩ ፡ ርቱዐ ፡ በሃማን ፡ ወዓዲ ፡ ተንሥኡ ፡ ምዉታን ፡ ብሂል ። በከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ እግዚኣብሔርሰ ፡ ገሃደ ፡ ይመጽእ ፡ ወአምላክነሂ ፡ ኢያረምም ። በከመ ፡ ተነበየ ፡ ኤርምያስ ፡ ወይቤ ፡ ይወርድ ፡ እግዚኣብሔር ፡ ዲበ ፡ ምድር ፡ ወያንሶሱ ፡ ምስለ ፡ ሰብእ ፡ ከማነ ። በከመ ፡ ተነበየ ፡ ሕዝቅኤል ፡ ነቢይ ፡ ወይቤ ፡ እመጽእ ፡ አነ ፡ አምላኮሙ ፡ ወኣንሶሱ ፡ ማእከሎሙ ፡ ወያአምሩኒ ፡ ከመ ፡ አምላኮሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Je vous remercie pour la fin de cette vidéo.  Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ ቡሩክ ፡ ዘይመጽእ ፡ በስመ ፡ እግዚኣብሔር ፡ ባረክናክሙ ፡ በስመ ፡ እግዚኣብሔር ። በከመ ፡ ተነበየ ፡ እንባቆም ፡ ወይቤ ፡ እግዚኣብሔርሰ ፡ እምቴማን ፡ ይመጽእ ፡ ወቅዱስኒ ፡ እምደብረ ፡ ፋራን ፡ ወእምአህጉረ ፡ ይሁዳ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Je suis désolé, mais je n'ai pas le temps pour le poursuivre !  Je suis désolé, mais je n'ai pas le temps pour le poursuivre !  Je suis désolé pour l'employeur de la société de l' groupe Saint-Amelie de la Métroïde.  Je suis désolé pour l'employeur de la Métroïde.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "በከመ ፡ ተነበየ ፡ ኤልያስ ፡ ነቢይ ፡ ወይቤ ፡ በሐዲስ ፡ ሥርዐት ፡ ይመጽእ ፡ እግዚአብሔር ፡ ኀቤነ ። በከመ ፡ ተነበየ ፡ ኢዩኤል ፡ ነቢይ ፡ ወይቤ ፡ አማኑኤል ፡ ሰማያዊ ፡ ይመጽእ ፡ ወያድኅን ፡ ተግባሮ ፡ ዘለሐኰ ፡ በእዴሁ ፡ እምእደ ፡ ዲያብሎስ ፡ ተዐጋሊ ፡ ወአጋንንቲሁ ፡ መስሕታን ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ያስተርኢ ፡ አምላከ ፡ አማልክት ፡ በጽዮን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1358,
+   "heard": "Et que ce soit le plus important pour son main,  que sa mère soit rejoignée,  que sa mère se gak cause pour ses enfants,  et que sa mère,  son papa,  sa mère et son père sera comme son papa,  comme son grand-papa.  Et que sa mère,  son grand-papa s'apprête comme son grand-papa,  comme son grand-papa.  Comme son grand-papa s'accorte à ma mère.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤ ፡ እምነ ፡ ጽዮን ፡ ይብል ፡ ሰብእ ፡ ወብእሲ ፡ ተወልደ ፡ በውስቴታ ፡ ወውእቱ ፡ ልዑል ፡ ሣረራ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ አማን ፡ ይሄሉ ፡ እግዚኣብሔር ፡ ምስለ ፡ ሰብእ ፡ ወያንሶሱ ፡ ዲበ ፡ ምድር ። ወበከመ ፡ ተነበየ ፡ አቡሁ ፡ ዳዊት ፡ ወይቤ ፡ ይወርድ ፡ ከመ ፡ ጠል ፡ ውስተ ፡ ፀምር ፡ ወከመ ፡ ነጠብጣብ ፡ ዘያንጠበጥብ ፡ ዲበ ፡ ምድር ፡ ወይሠርጽ ፡ ጽድቅ ፡ በመዋዕሊሁ ።"
+  }
+ ],
+ "residuePct": 100.0
+}

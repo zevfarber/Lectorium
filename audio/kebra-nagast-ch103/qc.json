@@ -1,0 +1,115 @@
+{
+ "story": "kebra-nagast-ch103",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 12,
+ "generated": "2026-12-23T03:58:27Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1507,
+   "heard": "Maitwa salastuba entaigrenta miswa.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወሠለስቱ ፡ በእንተ ፡ አቅርንተ ፡ ምሥዋዕ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1396,
+   "heard": "La salle de la Sainte-Maiswab, qui est en train de s'attendre à l'église de la Sainte-Maiswab,  a été réglée par le patron de la sainte-maiswab.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ታቦትሰ ፡ አቅርንተ ፡ ምሥዋዕ ፡ ውእቱ ፡ ኀበ ፡ ይሠውዑ ፡ ቅዱሳን ፡ ካህናት ፡ ወዘያነብሩ ፡ ዲቤሁ ፡ ጠረጲዛ ፡ አምሳለ ፡ ኀበ ፡ ተቀብረ ፡ በውስተ ፡ ጎልጎታ ፡ መቃብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1351,
+   "heard": "Nous avons pu faire des tests pour les gens de la santé,  et nous avons pu faire des tests pour les gens de la santé.  Nous avons pu faire des tests pour les gens de la santé.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወዘመልዕልተ ፡ ጠረጲዛ ፡ ጵርስፎራ ፡ አምሳለ ፡ አጰርጌ ፡ ዘውእቱ ፡ ሥጋሁ ፡ ለአማኑኤል ፡ አክራጦስ ፡ ንጹሕ ፡ ዘአልቦቱ ፡ ቱስሕተ ፡ እንተ ፡ ነሥአ ፡ መድኀኒነ ፡ እማርያም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1304,
+   "heard": "Comme nous ne sommes pas dans la vie de l'on, le plus grand de cette force est la chance de se faire pousser à nous.  Comme nous n'avons pas besoin de nous, il y a un monde qui est dans la vie de l'on et qui est dans la vie de l'on.  Il y a un monde qui a pu se faire pousser à nous et on a été dans la vie.  Et nous on ne peut plus jouer à l'enquêt de la vie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ዘይቤሎሙ ፡ ለሐዋርያቲሁ ፡ ቅዱሳን ፡ ብልዑ ፡ ሥጋየ ፡ ወዘሰ ፡ ኢበልዐ ፡ ሥጋየ ፡ አልቦ ፡ ክፍለ ፡ ምስሌየ ፡ ወአልቦ ፡ ሕይወተ ፡ ዘለዓለም ፡ ወዘሰ ፡ በልዐ ፡ ሥጋየ ፡ እመኒ ፡ ሞተ ፡ የሐዩ ፡ ለዓለም ፡ ወተሳተፈ ፡ ሥጋየ ፡ ወደምየ ፡ ወኮነ ፡ መዋርስትየ ፡ ወይብሎ ፡ ለአቡየ ፡ አንተ ፡ አቡነ ፡ ዘበሰማያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1431,
+   "heard": "Et je vais te faire un petit tour pour voir ce que tu as fait.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወአብኒ ፡ ይሰጠዎ ፡ እንዘ ፡ ይብሎ ፡ ወልድየ ፡ አንተ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1256,
+   "heard": "En profondant de la Chanson, il au-delà de cette chanson dienne Debordé le Christ au travers de la troisième et au-delà de son cœur, il au-delà de sa chanson transm dwa qu wal deux et qu hère le Christ au-delà du Christ au-delà de son cœur et des sphères au revoir, il au-delà de la chanson, il au-delà d'un billet au-delà d'un mur, il au-delà de sa chanson qui est la Chanson de Décavus dans le zéro et elle au-delà de sa chanson.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ይብል ፡ ካህን ፡ ፈኑ ፡ መንፈሰ ፡ ቅዱሰ ፡ ይትፌነው ፡ መንፈስ ፡ ቅዱስ ፡ ወይከውን ፡ ሥጋሁ ፡ ለእግዚእነ ፡ ፍጹመ ፡ ወሶበ ፡ ተመጠውነ ፡ ንከውን ፡ ሱቱፋነ ፡ ለሥጋ ፡ ወደም ፡ ለእግዚእነ ፡ ወመድኀኒነ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ፡ ሕያው ፡ ወመንፈስ ፡ ቅዱስ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Je ne sais pas comment cela se passe, mais...",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወንግሩኬ ፡ ለለ ፡ አሐዱ አሐዱ ፡ ከመ ፡ ኢይትመክሑ ፡ ላዕሌነ ፡ ዕዉራነ ፡ ልብ ፡ አይሁድ ፡ ፀርነ ፡ ወፀረ ፡ እግዚኣብሔር ፡ አምላክነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Laissez-vous de mettre l'exemple de la Léonide, la Léonide et ce qui va prendre le temps pourally pour l'éloignement de la Léonide et vous devez avoir le temps de se faire le plus vite possible.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወይብሉ ፡ ብዙኅ ፡ አማልክቲሆሙ ፡ ወይሰግዱ ፡ ለዕፀው ፡ ወይብሉ ፡ ተዘሚሮሙ ፡ ኀበ ፡ ነገረ ፡ ኢሳይያስ ፡ ነቢይ ፡ ለመንፈቁ ፡ ትሰግዱ ፡ ወበመንፈቁ ፡ ትጠብሱ ፡ ሥጋ ፡ ወትበልዑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1472,
+   "heard": "Il veut essayer, comme à ce moment-là,  qu'ils ne savent pas l'entraînement.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ይብል ፡ ኢሳይያስ ፡ ከመዝ ፡ በእንተ ፡ እለ ፡ ይሰግዱ ፡ ለግልፎ ፡ ወለጣዖት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "Je vous remercie pour tous lesquels on a profité et on s'est mis à l'aise d'une petite salle et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይብሉ ፡ እሉ ፡ አማልክቲነ ፡ ወፈጠሩነ ፡ ይብልዎሙ ፡ ወይሰግዱ ፡ ሎሙ ፡ ከመ ፡ እግዚኣብሔር ፡ አምላኮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1361,
+   "heard": "L'Église de la France, qui est la entrée dans son maitre,  a évoqué une preuve plus forte que sa de l'Église.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "እሉኬ ፡ እለ ፡ ያስሕትዎሙ ፡ አጋንንት ፡ በእከዮሙ ፡ ወዳዊትኒ ፡ ይቤ ፡ በእንቲአሆሙ ፡ አማልክቲሆሙ ፡ ለአሕዛብ ፡ አጋንንት ፡ ወእግዚኣብሔርሰ ፡ ሰማያተ ፡ ገብረ ፡ አሚን ፡ ወሠናይት ፡ ቅድሜሁ ፨"
+  }
+ ],
+ "residuePct": 91.67
+}

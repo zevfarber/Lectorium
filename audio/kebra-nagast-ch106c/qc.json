@@ -1,0 +1,115 @@
+{
+ "story": "kebra-nagast-ch106c",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 12,
+ "generated": "2026-12-23T04:16:53Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1275,
+   "heard": "Je vous remercie de tous les infos et de tous les préoccupants,  pour la première fois pour le tout.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ እንዘ ፡ ይብል ፡ በእንተ ፡ ሕዝበ ፡ ክርስቲያን ፡ በልዎሙ ፡ ለአሕዛብ ፡ ከመ ፡ እግዚኣብሔር ፡ ነግሠ ፡ ወአጽንዓ ፡ ለዓለም ፡ ከመ ፡ ኢታንቀልቅል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.125,
+   "heard": "Et s'il s'agit d'une victoire au plus grand, est-ce qu'il peut s'adapter au plus grand pour s'adapter à sa victoire à son fils ?  Bien sûr que ce n'est pas possible pour sa victoire.  Et s'il s'agit d'une victoire au plus grand, est-ce qu'il peut s'adapter au plus grand pour sa victoire à son fils ?",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ተነበየ ፡ በእንተ ፡ ምጽአቱ ፡ ኀበ ፡ አሕዛብ ፡ ወይቤ ፡ እምቅድመ ፡ ገጹ ፡ ለእግዚኣብሔር ፡ እስመ ፡ ይመጽእ ፡ ይመጽእ ፡ ወይኴንና ፡ ለምድር ፡ ወይኴንና ፡ ለዓለም ፡ በጽድቅ ፡ ወለአሕዛብኒ ፡ በርትዕ ። ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ እግዚኣብሔር ፡ ጸባኦት ፡ መከረ ፡ ይስዐር ፡ ጽዕለቶሙ ፡ ለአሕዛብ ፡ ወያኅስሮሙ ፡ ለክቡራን ፡ ዐበይተ ፡ ምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1429,
+   "heard": "Et je ne peux pas le faire, je ne peux pas le faire.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ አትለወ ፡ ትንቢቶ ፡ ወይቤ ፡ ይመጽእ ፡ ወየሐንጽ ፡ ቤቶ ፡ ወያድኅን ፡ ሕዝቦ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1324,
+   "heard": "steau  mais  je  Mais vous êtes dans le monde de la ville de Manuel,  et vous êtes en train de vous donner de la vie,  de la vie de l'Etat et de l'Etat,  de la vie de la province et de l'Etat,  de la vie de la province et de l'Etat.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ወሰከ ፡ ወይቤ ፡ ወውእተ ፡ አሚረ ፡ ይሠርጽ ፡ እምሥርወ ፡ እሴይ ፡ ዘተሠይመ ፡ መልአከ ፡ አሕዛብ ፡ ወይትዌከሉ ፡ ቦቱ ፡ አሕዛብ ፡ ወይከውን ፡ ክብረ ፡ ምዕራፊሁ ፡ ለዓለም ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ወይቤ ፡ ዘምሩ ፡ ለእግዚኣብሔር ፡ ዘየኀድር ፡ ውስተ ፡ ጽዮን ፡ ወንግርዎሙ ፡ ለአሕዛብ ፡ ምግባሮ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ በእንተ ፡ መድኀኒነ ፡ አማኑኤል ፡ ፀሐየ ፡ ጽድቅ ፡ እምቅድመ ፡ አውግር ፡ ወለደኒ ፡ ወእምቅድመ ፡ ይጠአጣእ ፡ ወይግበር ፡ በሓውርተ ፡ ወእምቅድመ ፡ ዓለም ፡ ሣረረኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "...  Je suis content d'avoir appris le condensedur de ce que vous croyiez et que vous m'avez tardé jusqu'à ce point.  Aujourd'hui, je me suis indiqué que vous avez fabriqué une petite conférence de dégattement dans votre pays.  Et je remercie Kedemars Aiberhan.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ አቡሁ ፡ ዳዊት ፡ ወይቤ ፡ እምቅድመ ፡ ፀሐይ ፡ ሀሎ ፡ ስሙ ፡ ወእምቅድመ ፡ ወርኅ ፡ ለትውልደ ፡ ትውልድ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወልዱ ፡ ወይቤ ፡ አመ ፡ ጽኑዐ ፡ ይገብር ፡ መልዕልተ ፡ ደመናት ፡ ወአመ ፡ ያነብር ፡ ምንባረ ፡ አረፋተ ፡ አጽናፈ ፡ ሰማያት ፡ ወአመ ፡ ያነብራ ፡ ለባሕር ፡ በዐቅማ ፡ ወእምቅድመ ፡ ይሣርር ፡ መንበሮ ፡ መልዕልተ ፡ ነፋሳት ፡ ወአመ ፡ ጽኑዐ ፡ ይገብር ፡ መሠረታተ ፡ ምድር ፡ ሀሎኩ ፡ ምስሌሁ ፡ ኣስተዋድድ ፡ አነ ፡ ውእቱ ፡ ለእንተ ፡ ይትፌሣሕ ፡ ወትረ ፡ እንተ ፡ ጸብሐት ፡ ወእትሐሠይ ፡ ምስሌሁ ፡ በኵሉ ፡ ጊዜ ፡ በቅድመ ፡ ገጹ ። ወበከመ ፡ ተነበየ ፡ ኢዮብ ፡ ነቢይ ፡ ወይቤ ፡ ዘውእቱ ፡ ገጸ ፡ አምላኪየ ፡ ምሥራቅ ፡ ወእምቅድመ ፡ ፀሐይ ፡ ብርሃኑ ፡ ወይትዌከሉ ፡ አሕዛብ ፡ በስሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1256,
+   "heard": "Dans la salle du Père Saint-Père, il s'agit d'un casque d'église de l'Alut, qui se trove à la relève de l'Église de l'Église.  Et le poignet de l'Église de l'Église, qui se trove à la relève de l'Église, qui se trove à la relève de l'Église, se trove à l'Église de l'Église.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ኢሳይያስ ፡ ነቢይ ፡ ወይቤ ፡ ኢትዝከሩ ፡ ዘትካት ፡ ወኢተኀልዩ ፡ ዘቀዲሙ ፡ ናሁ ፡ አነ ፡ እገብር ፡ ሐዲሰ ፡ ዘይእዜ ፡ ይሠርቅ ፡ ወከመ ፡ ታእምሩ ፡ እገብር ፡ ፍኖተ ፡ ውስተ ፡ በድው ፡ ወኣውሕዝ ፡ ማየ ፡ ውስተ ፡ ገዳም ፡ ወይድኅሩኒ ፡ አራዊተ ፡ ገዳም ፡ ወእጓለ ፡ አዕዋፍ ፡ ወሴሬኔሲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1347,
+   "heard": "Asama ou Abu Kumaïa, s'est beaké en couche et s'en criait,  même dans la normale.  Avec sa jambe de mouillage, le pauvre grand des enfants avait pu partir et l'église.  Il a aussi pendu la saison de Nabaïa,  il a dû tirer une petite bouche qui était très rapide,  il a essayé de rester en calme,  il a aussi shooté un arme,  il a tout choqué sa main,  il a évoqué dans la bulle,  il a la mienne, il l'a des couches,  il est allé les couches et il s'est rendu.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "እስመ ፡ ወሀብኩ ፡ ማየ ፡ ውስተ ፡ በድው ፡ ወአውሐዝኩ ፡ ውስተ ፡ ገዳም ፡ ከመ ፡ ኣስትዮሙ ፡ ለሕዝብየ ፡ ወለኅሩያንየ ፡ እለ ፡ አጥረይኩ ፡ ከመ ፡ ይንግሩ ፡ ስብሐትየ ፡ ወይግበሩ ፡ ትእዛዝየ ። ወበከመ ፡ ተነበየ ፡ ሰሎሞን ፡ ወይቤ ፡ መኑ ፡ ዐርገ ፡ ውስተ ፡ ሰማይ ፡ ወወረደ ፡ ወመኑ ፡ አስተጋብአ ፡ ነፋሳተ ፡ ውስተ ፡ ሕፅኑ ፡ ወመኑ ፡ ዘዐቈረ ፡ ማያተ ፡ በልብሱ ፡ ወመኑ ፡ ሰፈረ ፡ ማየ ፡ ባሕር ፡ በሕፍኑ ፡ ወሰማየኒ ፡ በስዝሩ ፡ ወመኑ ፡ ስሙ ፡ ወመኑ ፡ ስመ ፡ ወልዱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1225,
+   "heard": "Wabba kama tanabbaya mikya asnabi waiba lu mu  la ihu deisam rbkumu ibe iqziabir zakuloyi malliq  waeisam rmsuatakum waeitmataukur  bananam ike musim al-misraqa  sahai iskaa rabis ebaasmiya bawustakulu  azaab wabba kulu baha urtitirab itan  la sumiabi ibawustakulu  azaab ibe iqziabir zakulu i'malliq  Wakka baybe mikya asnabiya hadis  sraat yaas tari dabra iqziabir  waidi lu wutustar ista adbar  waeit alial mal iqtau gir waeibulu nuun irgusta  dabra iqziabir",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ተነበየ ፡ ሚኪያስ ፡ ነቢይ ፡ ወይቤሎሙ ፡ ለአይሁድ ፡ ኢይሠምር ፡ ብክሙ ፡ ይቤ ፡ እግዚኣብሔር ፡ ዘኵሎ ፡ ይመልክ ፡ ወኢይሠምር ፡ ምሥዋዕተክሙ ፡ ወኢይትመጠው ፡ ቍርባነ ፡ እምእዴክሙ ፡ እስመ ፡ እምሥራቀ ፡ ፀሐይ ፡ እስከ ፡ ዐረብ ፡ ይሴባሕ ፡ ስምየ ፡ በውስተ ፡ ኵሉ ፡ አሕዛብ ፡ ወበኵሉ ፡ በሓውርት ፡ ይትቄረብ ፡ ዕጣን ፡ ለስምየ ፡ ዐቢይ ፡ በውስተ ፡ ኵሉ ፡ አሕዛብ ፡ ይቤ ፡ እግዚኣብሔር ፡ ዘኵሎ ፡ ይመልክ ። ወካዕበ ፡ ይቤ ፡ ሚኪያስ ፡ ነቢይ ፡ ሐዲስ ፡ ሥርዐት ፡ ያስተርኢ ፡ ደብረ ፡ እግዚኣብሔር ፡ ወድልውት ፡ ውስተ ፡ አርእስተ ፡ አድባር ፡ ወይትሌዐል ፡ መልዕልተ ፡ አውግር ፡ ወይብሉ ፡ ንዑ ፡ ንዕርግ ፡ ውስተ ፡ ደብረ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "il faut que la population de l'H'rebeu soit au point d'edraliser la vie et que l'Etat puisse trouver le succès de l'Hareu.  Il faut que le prophète de L'Etat soit au point de le réclamé du Mrecié de l'Etat et qu'il soit le main des État.  Je vais leur dire que la annexation de l'Etat est bien faite, et le prophète du Mrecié de l'Etat est faite.  Il faut que le prophète du Mrecié d'Etat soit au point de l'élection de l'Hareu.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወየሐውሩ ፡ ኀቤሁ ፡ ብዙኃን ፡ አሕዛብ ፡ ወይብሉ ፡ ንዑ ፡ ንዕርግ ፡ ውስተ ፡ ደብረ ፡ እግዚኣብሔር ፡ ወይንግሩነ ፡ ፍኖቶ ፡ ወንሖር ፡ ባቲ ። ወበከመ ፡ ተነበየ ፡ ዳዊት ፡ ነቢይ ፡ ወይቤ ፡ ስምዐኒ ፡ ሕዝብየ ፡ ወእንግርከ ፡ እስራኤል ፡ ኣሰምዕ ፡ ለከ ፡ አምላክከሰ ፡ አምላክ ፡ አነ ፡ ውእቱ ። ወበከመ ፡ ተነበየ ፡ ሙሴ ፡ ነቢይ ፡ ወይቤ ፡ በእንተ ፡ ሥላሴ ፡ ስማዕ ፡ እስራኤል ፡ አሐዱ ውእቱ ፡ እግዚኣብሔር ፡ አምላክከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1319,
+   "heard": "On ne peut pas prendre place à ces familles, il n'y a que de l' perfort et l'experiment de la 대aise et d'alors.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወዘንተሰ ፡ ይትፌከር ፡ አብ ፡ ወወልድ ፡ ወመንፈስ ፡ ቅዱስ ፡ አሐዱ ውእቱ ፡ አምላክ ፡ ዘአሐቲ ፡ መንግሥቶሙ ፡ ወአሐቲ ፡ ስልጣኖሙ ፡ ወአሐተ ፡ ይሰግዱ ፡ ሎሙ ፡ በሰማይ ፡ ወበምድር ፡ በባሕር ፡ ወበቀላያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1582,
+   "heard": "Walotu sebaat lalama alam amin.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወሎቱ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  }
+ ],
+ "residuePct": 91.67
+}

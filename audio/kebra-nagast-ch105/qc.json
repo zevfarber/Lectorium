@@ -1,0 +1,79 @@
+{
+ "story": "kebra-nagast-ch105",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 8,
+ "generated": "2026-12-23T04:09:34Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.152,
+   "heard": "M'ai-t-oua'am, sto'ba'a'am ta'amin, abro'ham.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ምእት ወሐምስቱ ፡ በእንተ ፡ አሚነ ፡ አብርሃም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1299,
+   "heard": "Et vous allez aller voir comment il se fait de l'accès,  comment il a été élevé et qu'il a été nourri par les filles,  et que ce soit le cas que vous avez fait pour le petit grand-mère.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወአንተሰ ፡ ኢትሌቡ ፡ ከመ ፡ በአሚን ፡ ይጸድቁ ፡ ከመ ፡ አብርሃም ፡ ወዳዊት ፡ ወኵሎሙ ፡ ነቢያት ፡ በበ ፡ መትልው ፡ እለ ፡ ተነበዩ ፡ በእንተ ፡ ምጽአቱ ፡ ለወልደ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1408,
+   "heard": "Et il va être bien, il va être bien, il va être bien.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ አብርሃም ፡ በመዋዕልየኑ ፡ እግዚኦ ፡ ትፌኑ ፡ ቃልከ ፡ ዲበ ፡ ምድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1213,
+   "heard": "Vous pouvez voir il y a des études là aussi que l'aie d'imprimer le savoir,  et pour tous les gens qui ont été observés en Julie,  et qu'il est venu sur le Glen, et qu'il a été invité,  et que tout ceci soit bien agréable.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ እግዚኣብሔር ፡ አልቦ ፡ ኢበጽሐ ፡ ጊዜሁ ፡ አላ ፡ ኣርእየከ ፡ አምሳለ ፡ ምጽአቱ ፡ ወባሕቱ ፡ ዕዱ ፡ ዮርዳኖስ ፡ ወተጠመቅ ፡ እንዘ ፡ ተዐዱ ፡ ወብጻሕ ፡ ሀገረ ፡ ሳሌም ፡ ወትረክቦ ፡ ለመልከ ፡ ጼዴቅ ፡ ወአነ ፡ እኤዝዞ ፡ ያርኢከ ፡ ተኣምሪሁ ፡ ወአምሳሊሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1658,
+   "heard": "Je vous remercie de votre expérience et de votre honnête.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "በተአምኖኬ ፡ ከመ ፡ ተፈሥሐ ፡ ርኢ ፡ ወበተአምኖ ፡ ጸድቀ ፡ ርኢ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Pourquoi tu as vu un verre dans la bucle de la maison,  car tu as vu un verre dans la bucle de la cuisine,  c'est un verre.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ኦአይሁዳዊ ፡ ዕዉር ፡ እንዘ ፡ ብከ ፡ አዕይንተ ፡ ኢትሬኢ ፡ ወእንዘ ፡ ብከ ፡ እዝነ ፡ ኢትሰምዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1592,
+   "heard": "Mais comme il est en train de faire le travail de son prophète et de sa vision et de la question de son âme, comme il est en train de faire le travail de son âme.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ በእንቲአክሙ ፡ ኢሳይያስ ፡ ነቢይ ፡ ዖሩ ፡ አዕይንቲሆሙ ፡ ወተጸለለ ፡ ልቦሙ ፡ ከመ ፡ ኢይለብዉ ፡ ወኢይሣሀሎሙ ፨"
+  }
+ ],
+ "residuePct": 87.5
+}

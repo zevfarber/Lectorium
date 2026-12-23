@@ -43,3 +43,11 @@
   The established file differed from the print in two places (v. 7 अजानतां, v. 41 असंहृत्यैव); corrected to अजानता and असंहत्यैव and
   re-pinned, see the part's establish-log.md.
   Sense uncertain, marked "[?]" and explained in the notes: v. 25 किं तत्तस्य व्यतिक्रमः, v. 27 second line, v. 29 first line, v. 41 परम्.
+- 2026-12-23 · shiva-purana-017 (Satī 36): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 3 मकारारूढो → मकरारूढो; v. 25 नाभिचारा लौकिकाः → नाभिचारा न लौकिकाः; v. 46 वराणम् → वारणम्; v. 65 परीक्षाथंमित्युक्तं →
+  परीक्षार्थमित्युक्तं; spacing only: v. 43 योद्धु कामो, v. 49 त्वमसिको वा ते रक्ष कोस्ति, v. 52 दक्षयज्ञेस्मि न्नवदानार्थम्. Likely but not certain, print
+  kept; the translation follows the guess and the note says so: v. 25 अमंत्रौषधयः (न मंत्रौषधयः), v. 30 सदाद्य (सहाद्य), v. 50 यज्ञपातात्त्वं
+  (यज्ञपाता त्वं), v. 24 स्वकर्त्तुः (अकर्तुः, as in Bhāgavata Purāṇa 10.24.14). Print kept and translated: v. 24 यक्षेश्वरः, v. 27 स्वज्ञेयो (सुज्ञेयो?),
+  v. 56 नेष्यामि पुनरावृत्तिं (नेष्याम्यपुनरावृत्तिं?). The established file differed from
+  the print in eight places (vv. 3, 25, 30, 37 twice, 46, 52, 65); corrected and re-pinned, see the part's establish-log.md.
+  Sense uncertain, marked "[?]": vv. 24, 25, 50, 56 (पुनरावृत्तिं), 67 second line.

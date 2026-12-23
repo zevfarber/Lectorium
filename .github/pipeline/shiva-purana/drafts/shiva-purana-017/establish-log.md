@@ -55,3 +55,20 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-017` pinned on the first run: `PINNED shiva-purana-017 0cd6c3d87e67`.
 Proofreading pass: n0269 all lines and n0270 ll. 1–3 re-read against the JSON, with spot zooms (vv. 5, 7, 10, 11, 14, 19); no changes needed.
+
+## Correction at drafting (2026-12-23)
+Every line read again on n0268–n0272, doubtful places at 3–6x (the Nag 1986 reprint, alt-nag n0106–n0107, as a check). Seven places in
+the established file did not match the print; corrected and re-pinned. These replace the entries above:
+- v. 3 `मकारारूढो`, not `मकरारूढो` (Nag has मकरारूढो: a misprint of our printing).
+- v. 30 `सदाद्य`, not `सहाद्य` (both printings).
+- v. 37 `है विचक्षणाः`, not `हे` (two strokes over ह; Nag हे); `आतृप्त्याद्यासतां`, not `-घ्यासतां` (both; the log above already read द्य).
+- v. 46 `वराणम्`, not `वारणम्` (Nag वारणम्: a misprint of our printing).
+- v. 52 `दक्षयज्ञेस्मि न्नवदानार्थमागतः`, not `ह्यवदान-` (Nag दक्षयज्ञेस्मिन्नवदान-).
+- v. 65 `भावपरीक्षाथंमित्युक्तं`, a round anusvāra and no repha over थ (Nag परीक्षार्थमि-).
+Read as specks: the dot over the first स् of `रुद्रतेजस्स्वरूपो` (v. 61), the second dot over `यूयं` (v. 37), marks by `सार्द्धम-` (v. 69).
+Confirmed as printed: v. 24 `यक्षेश्वरः`, `स्वकर्त्तुः`; v. 25 `अमंत्रौषधयः`; v. 27 `स्वज्ञेयो`; v. 50 `यज्ञपातात्त्वं` (both printings).
+
+## Correction at review (2026-12-23)
+Every line read again independently on n0268–n0272. The seven corrections above are confirmed. One more difference:
+- v. 25 `नाभिचारा लौकिकाः`, not `नाभिचारा न लौकिकाः`: n0269 l. 15 ends `नाभिचारा`, l. 16 begins `लौकिकाः` (both margins checked at 2x); the Nag reprint
+  has `न` there. A misprint of our printing (the pāda is a syllable short). Corrected to the print and re-pinned.

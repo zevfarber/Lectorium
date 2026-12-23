@@ -481,3 +481,14 @@
 - Stresses found in no source consulted, given from the forms: страже́ние, вго́дно, слу́жбишка, э́тую, расказни́ть, назва́нник, помогнёт. Worth a listen.
 - «не было̀» (67) is printed with the accent on было̀; the voice may say не́ было.
 - Vtorov’s dates (1818–1865) in the note to unit 68 rest on general knowledge.
+
+## 2026-12-23 · zmey-i-tsygan (no. 25) established
+- Decided on enlargements: no accent in «ну давить» (p. 121), where a flat stroke stands high over the у; «готовъ» (p. 123) with a broken ъ, not ь; the worn dots in «Что-жъ», «неужли-жъ», «длинную-длинную» are hyphens; the specks between «въ» and «избу» (p. 122) and before «голые» (p. 123) are not signs.
+- Kept as printed: «ждалъ ждалъ» without a hyphen the first time (p. 122); «Брешишь»; «свиснуть» and its forms; «повыскочутъ»; «пріймутся».
+- English title is provisional.
+
+## 2026-12-23 · okamenyeloe-tsarstvo (no. 40) established
+- Corrected as a misprint: the collector’s line (p. 197) has its closing bracket but no opening one; «(» supplied before «Записана».
+- Decided on enlargements: «стоѝтъ» (p. 196) grave, «стои́тъ» and «уви́дялъ» (p. 197) acute, kept as they stand; no accent on «страшняй», «оживился» or «сказка» (specks, damage).
+- The spelling by ear («чево», «ево», «пошолъ», «Вдрукъ», «думатъ», «ешшо», «пушше», «страшшили» …) is the recorder’s and is kept; the brackets in «изжок(г)ъ», «лёк(г)ъ» are the print’s own.
+- English title is provisional.

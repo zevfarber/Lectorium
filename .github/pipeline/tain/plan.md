@@ -6,9 +6,9 @@
 |---|---|---|---|
 | tain-001 | The Pillow Talk | Windisch pp. 3–9 | established |
 | tain-002 | The Cause of the Raid | Windisch pp. 11–21 | established |
-| tain-003 |  | Windisch pp. 21–25 | todo |
-| tain-004 |  | Windisch pp. 27–37 | todo |
-| tain-005 |  | Windisch pp. 39–45 | todo |
+| tain-003 | The Muster of Connacht | Windisch pp. 21–27 | established |
+| tain-004 | The Prophecy of Feidelm | Windisch pp. 27–39 | established |
+| tain-005 | The Route of the Raid | Windisch pp. 39–47 | established |
 | tain-006 |  | Windisch pp. 47–57 | todo |
 | tain-007 |  | Windisch pp. 59–69 | todo |
 | tain-008 |  | Windisch pp. 71–79 | todo |

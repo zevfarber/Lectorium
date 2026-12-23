@@ -12,7 +12,7 @@
 - **सर्वे, not सर्वें.** Every सर्वे in this chapter (vv. 5, 6, 10 सर्वेपि, 16, 23, 27, 34, 37, 38, 53, 54, 55, 57, 62) has a dark blob at the end of the
   repha hook. At 5–7x it is the closed terminal of the repha, joined to the hook. A real anusvāra in the same lines (शिवं, संभर्त्सिता)
   is a separate round dot. Read सर्वे throughout. The same goes for चतुर्थे in the colophon, कार्यो (v. 61), and पप्रच्छुर्गिरि (v. 1).
-  NB: the pilot (001) has `सर्वेंप्यस्मदीया…` twice, apparently reading this terminal as an anusvāra. One of the two parts should be harmonised; worth a look.
+  The pilot (001) had read this terminal as an anusvāra twice; it was corrected on 2026-12-23.
 - **vv. 40 and 41 are half-verses.** The print numbers each half of one anuṣṭubh separately:
   `अहो क्षणं स्थिता तत्र शिवेच्छावशतस्सती ॥ ४० ॥ मनस्युवाच सा भूत्वा मानिनी पार्वती तदा ॥ ४१ ॥`. The count then carries on with 42.
   The edition's numbers are kept. The pin requires two lines per śloka, so each of these two blocks gives its two pādas on two lines
@@ -45,3 +45,9 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-002` → `PINNED shiva-purana-002 b42401c2d611`. The first run refused vv. 40/41
 (one line each). It passed after the pāda layout described above.
+
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0463–n0466 and n0469; both places below then checked a second time by another reader. Corrected and re-pinned:
+- v. 36 `तर्ह्यायान्तु` (n0465, 4x), not तद्यायान्तु: ह्य, with the r-hook on the ा. It is tarhi āyāntu, a regular form, so the translation changed with it; what review.md says
+  about yāyāntu no longer applies.
+- v. 38 `तस्माद्देवि` (n0465, also the second scan n0467), not तस्मादेवि: the द्द ligature.

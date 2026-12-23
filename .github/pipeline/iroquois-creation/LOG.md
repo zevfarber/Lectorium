@@ -15,3 +15,5 @@
 2026-12-23 iroquois-creation-03 established (Hewitt pp. 267–272): 546 words, 5 paragraphs; two readers, 6 differences and 25 listed doubts settled on the image; 5 readings UNSURE (drafts/<id>/establish-log.md). 267.9: the closing quotation mark the print leaves out was added (README rule 5, punctuation only; part pinned with it).
 
 2026-12-23 iroquois-creation-04 established (Hewitt pp. 273–279.3): 519 words, 8 paragraphs; two readers, 12 differences and 41 listed doubts settled on the image; 19 readings UNSURE (p. 277 is very faint). Part 03 starts at 267.1 and part 04 at 273.1, neither indented; part 05 starts in the middle of line 279.3 (Eʼthoˊneʼ kaˊtĭʼ), not a new paragraph.
+
+2026-12-23 iroquois-creation-02 published (Hewitt pp. 261–266, "The Dead Father Speaks"): 59 units, 183 new glossary forms. Pre-drafted (units and glossary) before part 01 was out, then reviewed against the page images and matched to part 01. Review: 6 major; the rest minor or style (drafts/<id>/review.md); all glossary entries recast in part 01's form. All UNSURE readings are in the notes.

@@ -12,3 +12,5 @@
   established text, in published part 01 and in the glossary; both parts re-pinned. Nothing needed from you.
 - 2026-12-23, part 03, 267.9: the print leaves out a closing quotation mark; added in the established text (pipeline README rule 5, punctuation only).
   Nothing needed from you.
+- 2026-12-23, part 02, 263.10 and 265.11: "her father" is printed once with roñwă- and otherwise with ro-. Both are kept and the note says the reason
+  is uncertain. Nothing needed from you.

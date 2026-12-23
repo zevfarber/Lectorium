@@ -98,3 +98,11 @@ Decided in part 01 (2026-12-23):
 - tkaraʻkwiˊnekĕⁿʼs · "where the sun comes out" (l), "sunrise" (i) · structure is clear.
 - eksaʼaʻˊ, eksaʼˊăʻ · "child" (l), "girl" / "little girl" (i) · e- is the feminine-indefinite prefix; also used of the expectant mother.
 - Particles in l: neˊ "the" · neˊneʻ "that / those who" · kaˊtĭʼ "so then" · nĕñˊ "now" · täʻhnoⁿʼˊ "and besides" · noˊkʻ "and" (i: "and" or "but") · eʼthoˊneʼ "at that time" · eʻˊ "there / thus" · ĕⁿˊs "usually" · djiˊ "where" · oˊkʻ "just" · oˊnĭʼ "also" · iăʻˊ "not" · hāˊkareʼ "after a while".
+
+Decided in part 02 (2026-12-23):
+- rawĕⁿʻheˊioⁿʻ · "he-has-died" (l), "the dead man" (i) · he is called her father only where the text does.
+- eiăʼtaseʼˊăʻ, eiăʼˊtăseʼ · "young woman" · literally "new-bodied".
+- ioñtkeʻˊtats āʼtˊhereʼ, ioñtkeʻtatsˊthăʼ aʼtˊhereʼ · "pack-basket" · carried by a strap across the forehead.
+- kiʼˊ · "it-seems" in l; often left out in i.
+- okˊsăʼ, aˊreʼ, noñˊwăʼ, toˊkăʼ in l · "at-once", "again", "this-time", "perhaps".
+- ci- / căʼ- (c is "sh") and shăʼ- · "when" in front of a verb.

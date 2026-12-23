@@ -3941,3 +3941,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1384L06 العِشاءُ: the last mark is thin and steep, a damma or a worn fatha. The archive's damma is kept, though the object should have a; the note says so. The audio will read the u.
 - P1384L20–21 واتيت الى هناك is kept ('come there'); هنا, 'here', would be expected. P1384L02 منطال is read minṭāl, 'bucket'; the vowels are ours and not certain.
 - Nothing waits on the owner. Night 429 is next.
+
+## Night 429 (P1385L16–P1387L13, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1386L12 وحربمك → وحريمك. One dot below at 600 ppi; only 'and your household' makes sense, and حريم follows several times.
+- Kept as printed: P1387L01 وضويه, read ḍawiyya, 'torch-bearers' (from ḍawʾ, 'light'), with ه for ة. The letters are clear; the vowels are ours and not certain, and the note says so.
+- P1385L22 فلمارأه has no small alif in the print (L18 has one). It is pointed with a dagger alif, as the house rule has it for رأه.
+- P1387L04–05: the baggage-men meant to come in 'yesterday' and then waited four days. Kept, with a note; 'yesterday' may be loose for 'the other day'.
+- P1386L17 تختروان is takhtirwān, as in Night 428.
+- Nothing waits on the owner. Night 430 is next.

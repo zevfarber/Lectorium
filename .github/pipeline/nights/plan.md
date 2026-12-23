@@ -627,6 +627,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 426 | P1378L10–P1380L16 | published 2026-12-23 (unattended), 38 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +60 glossary entries (→68800), 35 extended; 2 misprints corrected. Nothing skipped. ʿAlī the Egyptian continues and runs on into Night 427 |
 | Night 427 | P1380L17–P1383L13 | published 2026-12-23 (unattended), 41 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +75 glossary entries (→68875), 41 extended; 2 misprints corrected. Nothing skipped. ʿAlī the Egyptian continues and runs on into Night 428 |
 | Night 428 | P1383L14–P1385L15 | published 2026-12-23 (unattended), 41 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +61 glossary entries (→68936), 31 extended; 1 misprint corrected. ʿAlī the Egyptian, continued |
+| Night 429 | P1385L16–P1387L13 | published 2026-12-23 (unattended), 30 sense units, no verse, drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +58 glossary entries (→68994), 38 extended; 1 misprint corrected. Nothing skipped. ʿAlī the Egyptian, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

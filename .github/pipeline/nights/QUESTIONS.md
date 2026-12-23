@@ -4206,3 +4206,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks not taken as marks: under the ح of P1433L12 الحمل and P1433L22 فضحك (narrower than this page's dots of ج); over the second alif of P1430L02; over the alif of P1433L21 فقالت. The small upright inside a final ى is not recorded, as before.
 - Words set without a visible gap are joined, as before (e.g. صلىالله, اذاكان, اشدّضررا, مااشتكى, حلالالي, لالولد, وَلَااللَّيْلُ, السعيدان, اريدان, and اميرالمؤمنين at P1433L19, L20 and the first in L22); وما ذا at P1426L01 has a gap. In the night labels بعد الاربعمائة is archived spaced, as in earlier labels.
 - Nothing waits on the owner.
+
+## Night 450 (P1423L11–P1425L04, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1424L17 والمتخرين → والمنخرين; two dots, clear on a zoom of the scan.
+- P1425L03 وتحقف: on the zoom the tooth has two dots, so the archive's reading stands, not وتحنف. The form is not in the dictionaries seen; the sense 'bending' is taken from iḥqawqafa. The note's suggestion that الظهر, 'back', was once الظفر, 'nail', is our own guess, marked 'perhaps'; an online search found no Arabic text to support it. The text is not changed.
+- The bones, added up again on review: head 57, trunk 53, arms 2 × 32, legs 2 × 30, in all 234, against the 240 she states. The note says so.
+- P1423L16, the bones of the ear as a sign that the lesson is late: malleus and incus were first described in writing by Berengario da Carpi, 1521; some credit Achillini, a little earlier, with the discovery.
+- P1424L17 منشقين: manshaq, vocalised so in Tāj al-ʿarūs ('the nose').
+- P1424L23, whose hands are felt is left open, and the note says so. P1423L14 الرأس with a feminine verb: kept, with a note.
+- Looked up on review: the ear-bones, 'hyoid' and 'dragoman', raḍfa, kuʿbura, ḥarqafa, iḥqawqafa. By the drafter: Qurʾān 69:46 and al-Qurṭubī on it, Ibn al-Jawzī's forgeries, al-Bukhārī 52, Hippocrates, Prognostic 17. From memory: pelvis as 'basin'; the plain senses of qaṣaba, shaẓiyya and zand; three ear-bones counted now.
+- Nothing waits on the owner. Night 451 (from P1425L05) is next.

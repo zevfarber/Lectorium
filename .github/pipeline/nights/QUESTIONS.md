@@ -4146,3 +4146,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1413L19 طهور is read ṭuhūr, 'purity'; ṭahūr, 'purifying', has the same letters.
 - Looked up, only to confirm citations: Qurʾān 78:19, 37:84, 50:33, 33:45–46, 39:22. al-Tirmidhī 3255 was looked up by the drafter. Gabriel's question and the date of Sufyān's death are from memory.
 - Nothing waits on the owner. Night 445 (from P1415L01) is next.
+
+## Night 445 (P1415L01–P1416L15, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`, both P1415L16 and both clear on the scan: ابتدء → ابتداء (printed in full at P1415L11), and لا الله → لا اله in the confession of faith.
+- P1416L12, 79,439 words: kept as printed, with a note. تسعة is clear on the scan. al-Qurṭubī's introduction gives 77,439 from ʿAṭāʾ ibn Yasār, so سبعة may have been meant; but the letters she gives (323,670) are not ʿAṭāʾ's either (323,015), so the print's figure cannot be called a certain misprint.
+- P1416L07 نبّي: the shadda stands over the ب, one letter early. Kept there, as with غنّي in Night 422; the romanisation gives nabiyyin. The machine voice may stumble on it.
+- P1416L11 عشر واحد وعشرون: no 'and' before واحد. Kept, with a note.
+- The six riddles (P1415L10–L20): no source found, and the notes claim none. She announces two questions; that faith is the first and the six riddles the second is our reading, and the note says 'seem'.
+- عُشْر as a group of ten verses is our reading; 621 tens would be 6,210 verses, and she gives 6,236.
+- P1415L04 عيي: the one worn out is taken to be the jurist. P1415L21 اشهد is read ushhidu, 'I call to witness'; ashhadu has the same letters.
+- Looked up on review: Qurʾān 3:7 and al-Qurṭubī on the counts (Arabic Wikisource). The other traditions, the schools on circumcision and the number of prostrations were looked up by the drafter, partly in modern summaries.
+- Nothing waits on the owner. Night 446 (from P1416L16) is next.

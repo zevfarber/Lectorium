@@ -141,3 +141,12 @@ Decided in part 06 (2026-12-23):
 - -riˊʻhwes- · "a long time" (literally "long matter") · Toʻˊsăʼ "do not" · Niaˊreʻkweʼ "first" · oˊnĭʼ năʼˊ neʼˊ "also that that" (l), "he too" (i).
 - rawĕⁿʻheioⁿʻhăˊtieʼ · "he-comes-along-dead" · ĕⁿwakăʻtaˊkōʼ "I-will-try-it-in-vain", uncertain.
 - -koñti- "they" of animals and females (the ducks in flight); the council and the divers have the -hati- / -hoñ- of persons.
+
+Decided in part 07 (2026-12-23):
+- shāiāˊtăʻ (marks vary) · "the-one" (l), "the one" / "the other" (i) · one word for either twin; the note says so where the speaker is not plain.
+- ranekĕⁿʻˊteroⁿʼ · "young-man" · tawĭˊskarăʼ "flint", a common noun here; the name only in Hewitt's footnote.
+- -riʻhwakeʻˊn- · "dispute-the-matter" · -riʻhwatkweˊnĭ- "win one's point" · -athoñˊtăt- "consent" · sheñˊt "go-first".
+- -ieroñt- · "flesh" (l), "body" of the dead woman (i) · -ʻshwathe- / -ʻswathe- "give light" · -ateriʻhōñˊt- / -riʻhoñt- "have / give a task".
+- wăʻhoñwakwataˊkoʼ · "she-took-care-of-him" · iăʻˊtĕⁿʼ "not-at-all" (l), "no, no" / "no indeed" (i) · kariʻhoñˊnĭʼ "it-makes-the-matter".
+- -oñkeni- / -oñki- · "you-and-I" where one of the two is spoken to, otherwise "the two of us".
+- koñwa- · "she … her", one person, never "them".

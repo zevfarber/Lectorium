@@ -32,3 +32,6 @@
   pin part 07 again. Nothing needed from you unless you disagree.
 - 2026-12-23, part 07, 295.15, and part 08, 300.12: the print leaves out a closing quotation mark; added in the established text after watoⁿʻhwĕñdjiaˊteʼ, and after kheiĕñʼˊăʻ.
   (pipeline README rule 5, punctuation only); the notes say so. Nothing needed from you.
+- 2026-12-23, part 07, 296.5 (unit 65): the old woman gives "her", one person, the task of giving light (koñwa-, "she … her"); Hewitt translates "them", the sun and the moon. We follow the form
+  ("that one"); the note gives Hewitt's reading. Nothing needed from you.
+- 2026-12-23, part 07, 293.1–293.2 and 294.14 (units 23, 50): the Mohawk does not say outright which twin is speaking. The English leaves it open and the notes say so. Nothing needed from you.

@@ -4,3 +4,7 @@
   established text after rakeʼniˊʻhăʻ. (pipeline README rule 5, punctuation only). Nothing needed from you.
 - 2026-12-23, part 02, 261.13: the print seems to read teioⁿʻshĕñtˊheʻs where 261.14 and 262.4 have -hoʻs. It may be a
   misprint or only a broken o, so it is kept as read and the note will say so. Nothing needed from you.
+- 2026-12-23, part 01, units 18 and 20 (257.7–257.10): the verb "asked her" can mean "she asked her" or "they asked her". Hewitt's word-for-word
+  gloss has "she", his free translation "they". We follow "she" (the mother asks) and the note to unit 18 says so. Nothing needed from you.
+- 2026-12-23, part 01, glossary: Sonnet's entries needed heavy correction (10 major: invented or wrong stems). A strongest-model review of the
+  glossary is therefore part of the work here; if the next part is as bad, the glosser moves to the strongest model. Nothing needed from you.

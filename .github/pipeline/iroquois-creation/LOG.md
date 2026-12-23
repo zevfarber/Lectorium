@@ -7,3 +7,5 @@
 2026-12-23 iroquois-creation-02 established (Hewitt pp. 261–266): 542 words, 11 paragraphs; 11 differences and 21 listed doubts settled on the image; 10 readings UNSURE. 266.13: the closing quotation mark the print leaves out was added (README rule 5, punctuation only; part pinned with it).
 
 2026-12-23 parts 01 and 02 pinned together; before pinning, all 22 UNSURE places were looked at once more on fresh crops, and no settled reading was changed.
+
+2026-12-23 iroquois-creation-01 published (Hewitt pp. 255–260, "The Brother and Sister Kept Apart"): 51 units, 206 new glossary forms. Drafter and reviewers on the strongest model, glosser on Sonnet. Review of the units, two passes: 5 major, 28 minor, 9 style; the glossary had its own strongest-model review alongside pass 1 (193 of 206 entries changed: 10 major, 115 minor, 68 style). All 12 UNSURE readings are in the notes. House renderings copied into conventions.md; works.json intro added.

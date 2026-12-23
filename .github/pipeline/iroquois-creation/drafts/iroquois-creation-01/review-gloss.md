@@ -1,0 +1,203 @@
+# Glossary review — iroquois-creation-01
+
+Every one of the 206 entries checked against all its places in the text and Hewitt's printed gloss (pp. 255–260; p. 261 for later uses). Changed: 193 (10 major, 115 minor, 68 style). Unchanged: 13.
+
+Rules applied throughout: “house”, “coffin”, “family”, “kept apart” as in house.md; “stay, live” for “abide”; “variant marking of” replaced by “elsewhere / also printed”; “(masculine)” put as “men, or a mixed company” and “(indefinite)” as “one / she / people”; a stem is given only where its letters stand in the form (stress marks aside), except -iteroⁿ- “stay, live”, whose i- merges with the prefix in some forms (ieˊteroⁿʼ, rĕñˊteroⁿʼ).
+
+Still uncertain, and said so in the entry: the build of teʻhninōˊtătoⁿʼ, thĕⁿtewĕñnoⁿʻˊtoⁿʼ and eitiakoˊiĕⁿʻ; the verb in nitiotenoⁿʻsāierăʼtăˊnioⁿʼ; the exact force of neʼˊ-kĕⁿʻ and ăʼnioʻˊ; the stem cuts for “close the eyes”, “arrive” (eiiăʼkaˊʻheweʼ) and “plaything”.
+
+form · severity · what was wrong · what was done
+
+- ratinakˊereʼ · style · “marks they (masculine)” jargon; rati- also covers mixed groups · now: -nakˊere- “dwell” — they dwell, live (men, or a mixed company)
+- ēˊnekĕⁿ · minor · invented stem without its first vowel · now: ēˊnekĕⁿ — above; up high; the place above
+- neˊneʻ · minor · meaning too narrow; matched to house “that / those who” · now: neˊneʻ — the one(s) who; that which; that
+- iaˊʻ · style · jargon “variant marking” · now: iaˊʻ — not (usually iăʻˊ)
+- deʻhatiiĕñtēˊriʻ · minor · entry differed from the same word at teʻhatiiĕñteˊri; now alike · now: -iĕñtēri- “know” — they know it (men, or a mixed company); with “not”: they do not know it
+- āioⁿʻshĕñtˊhoʼ · minor · “that one … should” misleads: the prefix is indefinite and the form is “would” (house, units) · now: -shĕñtˊho- “weep” — one would weep, someone would weep
+- noˊkʻ · style · house order · now: noˊkʻ — and; but
+- āiāiˊʻheieʼ · minor · same fault as the “weep” form; stem lacked its breath mark · now: -ʻhei- “die” — one would die, someone would die
+- djiˊ · minor · “how” missing (djiˊ niˊioʻt “how it was”) · now: djiˊ — where; how; that, as (turns what follows into “the place where”, “the way that”)
+- rotinoⁿʻsoˊtoⁿʼ · style · house rendering: “house”, not “lodge” · now: -noⁿʻs- “house” — their houses stand here and there
+- skaʻhwădjiratˊshoⁿʼ · minor · house rendering is “family”; opening s- is “one” · now: -ʻhwădjir- “family” (the line of kin through the mothers) — one family each; each single family
+- kanoⁿʻsowaˊnĕⁿʻ · style · “lodge” · now: -noⁿʻs- “house”, -owanĕⁿ- “big” — it is a big house; the house is big
+- täʻhnoⁿʼˊ · style · matched to house “and besides” · now: täʻhnoⁿʼˊ — and besides; moreover
+- ĕⁿˊs · style · matched to house “usually” · now: ĕⁿˊs — usually; as a custom
+- kanoⁿʻseˊs · style · “lodge” · now: -noⁿʻs- “house” — it is a long house; the house is long
+- ratiˊteroⁿʼ · style · “abide”; stem now the same in all entries (shown in the units’ notes) · now: -iteroⁿ- “stay, live” — they stay, live there (men, or a mixed company)
+- ieʻhwădjirowaˊnĕⁿs · minor · house “family”; second stem missing · now: -ʻhwădjir- “family” (the line of kin through the mothers), -owanĕⁿ- “big” — people’s families are big
+- eⁿˊs · style · variants glossed alike · now: eⁿˊs — usually; as a custom (elsewhere printed ĕⁿˊs)
+- skanoⁿʻsăʻˊneʻ · style · “lodge” · now: -noⁿʻs- “house” — in one house (s- is “one”)
+- ieˊteroⁿʼ · style · “abide”; plain wording of the indefinite · now: -iteroⁿ- “stay, live” — people stay, live there; one stays; she stays
+- kāˊtĭʼ · style · variants glossed alike · now: kāˊtĭʼ — so then (elsewhere printed kaˊtĭʼ)
+- djiʼ · style · variants glossed alike · now: djiʼ — where; how; that, as (elsewhere printed djiˊ)
+- nikanāˊtăʼ · minor · root is not uncertain: gloss and use agree · now: -nāt- “village” — so big is the village; the whole extent of the village
+- skanoⁿʻˊsăʻ · style · “lodge” · now: -noⁿʻs- “house” — one house (s- is “one”)
+- iakaoñkweˊtāiĕⁿʼ · minor · stem cut wrongly; plain wording · now: -oñkwet- “person”, -iĕⁿ- “have” — one has people; people belong to it (to the house)
+- roñˊkweʻ · minor · house: ordinary “man”, not “male being”; stem lacked o- · now: -oñkwe- “person” — a man (r- is “he”)
+- iakoñˊkweʻ · minor · house: ordinary “woman”; “female” needed where it is said of the baby · now: -oñkwe- “person” — a woman; female (iak- is “she”)
+- iatĕⁿnoʼsĕⁿˊʻhăʻ · minor · missed the use for “his sister” (258.3) · now: iatĕⁿnoʼsĕⁿˊʻhăʻ — the two are brother and sister; also his sister, her brother
+- teʻhninōˊtătoⁿʼ · minor · house: not “down-fended”; “ritual” is not in the source · now: teʻhninōˊtătoⁿʼ — the two of them are kept apart from everyone, hidden away by custom (two men, or a man and a woman); how the word is built is uncertain
+- kaˊtĭʼ · style · house rendering · now: kaˊtĭʼ — so then
+- wăʻhatikhwĕñˊtăʼneʼ · minor · noun is certain; needless doubt removed · now: -khw- “food” — they finished eating (men, or a mixed company)
+- eʼthoˊneʼ · style · house order · now: eʼthoˊneʼ — at that time; then
+- wăʼeiakĕñˊseroñʼ · minor · root is certain (same root in tĕⁿtkāiāˊkĕⁿʼneʼ) · now: -iakĕñ- “go out” — people went out, one after another
+- kĕⁿʼiˊkĕⁿʻ · style · plain English · now: kĕⁿʼiˊkĕⁿʻ — this; this one; these
+- tkaraʻkwiˊnekĕⁿʼs · style · matched to house · now: -raʻkw- “sun” — where the sun comes out; sunrise, the east
+- iăʼtewatchotˊhoʻs · style · said plainly; “west” was missing · now: iăʼtewatchotˊhoʻs — where it (the sun) goes down; sunset, the west
+- nitiotenoⁿʻsāierăʼtăˊnioⁿʼ · minor · garbled; “lodge” · now: -noⁿʻs- “house” — that way their houses face, each of them (the verb of facing is uncertain)
+- kĕⁿʼiˊkĕⁿ · style · variants glossed alike · now: kĕⁿʼiˊkĕⁿ — this; this one; these (elsewhere printed kĕⁿʼiˊkĕⁿʻ)
+- teʻhninoˊtătoⁿʼ · minor · as the other spelling · now: teʻhninoˊtătoⁿʼ — the two of them are kept apart from everyone, hidden away by custom (elsewhere printed teʻhninōˊtătoⁿʼ)
+- noñˊweʻ · style · plainer · now: noñˊweʻ — the place; the place where
+- teʻhniˊteroⁿʼ · style · “abide” · now: -iteroⁿ- “stay, live” — the two of them stay, live there (two men, or a man and a woman)
+- ieionoⁿʻˊsoñteʼ · minor · garbled “has it attached”; house rendering · now: -noⁿʻs- “house” — a room is attached there; a side room (literally a house joined to the house)
+- ĕⁿtiēʻˊkeʻ · minor · stem lacked its first vowel · now: -ĕⁿtiēʻ- “midday” — at the south (literally at midday)
+- năʼkanoⁿʻˊsătĭʻ · minor · “such a side” unclear; “lodge” · now: -noⁿʻs- “house” — on that side of the house
+- niieˊteroⁿʼ · minor · n- with noñˊweʻ is “where”; “abide” · now: -iteroⁿ- “stay, live” — where she stays, lives
+- othoreˊkeʻ · style · plainer, matches the south entry · now: -thore- “cold” — at the north (literally at the cold)
+- noñkaˊtĭʻ · minor · “the side of it” does not fit all six places · now: noñkaˊtĭʻ — side; on that side, toward that side
+- rĕñˊteroⁿʼ · minor · mixed tenses in one entry · now: -iteroⁿ- “stay, live” — he stays, lives there
+- wăʼeiakĕñˊseroⁿʼ · minor · as the other spelling · now: -iakĕñ- “go out” — people went out, one after another (also printed wăʼeiakĕñˊseroñʼ)
+- toñtakanhoʻhiˊiăʼkeʼ · minor · the noun inside was not shown · now: -nhoʻh- “door” — from there she crossed the threshold (ka- is “she”)
+- kanoⁿʻsowanĕñˊneʻ · minor · “lodge”; the ending means both “in” and “into” · now: -noⁿʻs- “house”, -owanĕñ- “big” — in or into the big house, the large main room
+- iăʻhoñtaˊweiăʼteʼ · minor · stem missing; same stem as iĕñsewataˊweiăʼteʼ · now: -taweiăʼt- “enter” — she went in there
+- thĕñˊteroⁿʼ · style · “abide” · now: -iteroⁿ- “stay, live” — there he stays; where he stays
+- iăʻhokerothiˊieʼ · minor · root is confirmed by rokerothiˊiăʻs and the print · now: -kerothi- “do the hair” — she went and did his hair (ho- is “she … him”)
+- niioˊreʼ · minor · “how long” is not a sense of the form; use with djiˊ explained · now: niioˊreʼ — so far, in distance or time; with djiˊ: until, as far as
+- wăʼkăʻˊsăʼ · style · prefix explained · now: wăʼkăʻˊsăʼ — she finished it (ka- is “she”)
+- tĕⁿtkāiāˊkĕⁿʼneʼ · minor · stem missing; “feminine or animal” unhelpful · now: -iāˊkĕⁿʼ- “go out” — she will come out from there (ka- is “she”)
+- täʻhnoⁿˊ · style · variants glossed alike · now: täʻhnoⁿˊ — and besides; moreover (elsewhere printed täʻhnoⁿʼˊ)
+- iĕñsewataˊweiăʼteʼ · minor · stem missing · now: -taˊweiăʼt- “enter” — she will go back in there (-s- is “again, back”)
+- aˊoñʻhăʼ · minor · “her own” is not in the form · now: aˊoñʻhăʼ — she herself; herself
+- tiioˊnăkteʼ · minor · “there is her own mat” unclear; units say “bed” · now: -năkt- “bed, sleeping mat” — her own bed or place is there
+- niˊioʻt · minor · tense and the use with djiˊ · now: niˊioʻt — so it is; so it was; with djiˊ: how it is, the way it is
+- niiaʼteweʻniʻseraˊkeʻ · minor · stem began with w-, which is not part of it · now: -eʻniʻser- “day” — every day (literally so many days as there are)
+- teʻhoˊsnieʻ · style · stem added · now: -snie- “look after” — she looks after him (ho- is “she … him”)
+- rokerothiˊiăʻs · minor · root is certain; -s habit shown · now: -kerothi- “do the hair” — she does his hair, regularly
+- hāˊkareʼ · style · house rendering · now: hāˊkareʼ — after a while
+- akaoñkweˊtăʼ · minor · wrong stem cut; “indefinite” wording obscure; “parent” is the use here · now: -oñkwet- “person” — her own person, the one she belongs to; here her parent
+- wăʼoñtˊtokeʼ · style · jargon removed · now: wăʼoñtˊtokeʼ — she noticed it
+- neʼˊ-kĕⁿʻ · minor · uncertainty was not said · now: neʼˊ-kĕⁿʻ — that is it (exact force uncertain)
+- ăʼnioʻˊ · minor · uncertainty was not said · now: ăʼnioʻˊ — indeed (exact force uncertain)
+- skĕñˊnoⁿʼ · minor · “quietly” has no support; house gives “peace” · now: skĕñˊnoⁿʼ — well, in good health; at peace
+- teʼiakoˊnʻheʼ · minor · stem lacked its vowels; doubt needless · now: -onʻhe- “live, be alive” — she is not living (teʼ- goes with “not”); with skĕñˊnoⁿʼ: she is not well
+- akoiĕñʼˊăʻ · style · plainer · now: akoiĕñʼˊăʻ — her child
+- ĕⁿiakoksăʼtăiĕñˊtăʼneʼ · minor · second stem missing · now: -ksăʼt- “child”, -iĕñtăʼ- “come to have” — she will have a child
+- wăʼkoñwariʻhwanoñˊtoⁿʼseʼ · major · the stem given, “-ʻwhanoñtoⁿ-”, does not exist in the word · now: -riʻhw- “matter, affair”, -noñtoⁿ- “ask” — she asked her about it; they asked her (-koñwa- is “she, or they … her”)
+- oⁿʻˊkăʼ · style · with “not” it is “anyone” · now: oⁿʻˊkăʼ — who; anyone, someone
+- nikanaˊtăʼ · minor · as the other spelling · now: -nat- “village” — so big is the village; the whole extent of the village (also printed nikanāˊtăʼ)
+- ratiteroñˊtoⁿʼ · style · “abide” · now: -iteroñ- “stay, live” — they stay, live, each in their own place (men, or a mixed company)
+- rotiksăʼtāiĕñtaˊsereʼ · minor · “masculine” misleads: the plural takes in the unknown father · now: -ksăʼt- “child” — they are going to have a child (men, or a mixed company)
+- skawĕñˊnăʻ · style · shown for the reader · now: -wĕñn- “word” — one word (s- is “one”)
+- thaoñtaioñtaˊtĭʼ · major · stem “-atˊtĭ-” wrong (stress mark misplaced); a “would” form was given as a past · now: -taˊtĭ- “speak” — she would answer, speak back; with “not”: she would not answer
+- eksaʼaʻˊ · minor · house “child” / “girl” · now: -ksaʼ- “child” — child; girl (e- is “she”)
+- oiăʼ · style · order of senses · now: oiăʼ — other, another; at another time
+- skoñwariʻhwanoñtoñˊnĭʻ · major · non-existent stem “-ʻwhanoñtoⁿ-” · now: -riʻhw- “matter, affair”, -noñtoñ- “ask” — she asks her again and again; they keep asking her
+- otheˊnoⁿʼ · style · plainer · now: otheˊnoⁿʼ — anything, something; with “not”: nothing
+- thakĕñˊroⁿʼ · minor · a “would” form was given as a past · now: -ĕñˊroⁿ- “say” — she would say it; with “not”: she would not say
+- iăʼakoteʻniserĭˊʻheʻseʼ · minor · stem cut short; meaning said plainly · now: -eʻniser- “day” — her day arrived for her, her time came
+- wăʼakoksăʼtāiĕñˊtaʼneʼ · minor · second stem missing · now: -ksăʼt- “child”, -iĕñˊtaʼ- “come to have” — she got a child, gave birth
+- eksāˊ · minor · matched to the full form · now: eksāˊ — child; girl (a short everyday form of eksaʼaʻˊ)
+- oˊnĕⁿʻ · style · plainer · now: oˊnĕⁿʻ — now
+- thāioñthroˊrĭʼ · minor · alike with the other “would” forms · now: -throˊrĭ- “tell” — she would tell it; with “not”: she would not tell
+- roʼniˊʻhăʻ · major · stem had the breath mark for the glottal stop, and the form was tied to “her” only · now: -ʼni- “be father to” — he is father to him or her; the father of someone
+- oʻhĕñˊtoⁿ · style · plainer · now: oʻhĕñˊtoⁿ — before, earlier; in front
+- shăʼĕñnakˊerateʼ · minor · root is certain; prefix explained · now: -nakˊerat- “be born” — when she was born (shăʼ- is “when”)
+- eksaʼˊăʻ · minor · variants glossed alike; “the” is not in the word · now: -ksaʼ- “child” — child; girl (elsewhere printed eksaʼaʻˊ)
+- rothoñˊteʼ · style · plainer · now: -thoñˊte- “hear” — he hears it; he heard it
+- raoñkwēˊtăʼ · style · stem cut wrongly · now: -oñkwēt- “person” — his people, his relatives
+- iakothroˊrĭʻ · minor · the prefix is also “she” · now: -throˊrĭ- “tell” — people tell it, are telling it; she tells it
+- iakoksăʼtāiĕñtāˊsereʼ · minor · alike with rotiksăʼtāiĕñtaˊsereʼ · now: -ksăʼt- “child” — she is going to have a child
+- neʼˊ · style · plainer · now: neʼˊ — that; that is the one
+- rĕñnoⁿʻtoñˊnioⁿʻ · minor · stem lacked its first vowel; repeated action shown · now: -ĕñnoⁿʻtoñ- “think” — he keeps thinking it over; he was thinking it over
+- toñtăˊsawĕⁿʼ · style · stem and wording · now: -ăˊsawĕⁿ- “begin” — it began, from then on
+- wăʻhonoⁿʻhwăkˊtĕⁿʼ · minor · three stem shapes for one root made one · now: -noⁿʻhwăkˊt- “be ill” — it made him ill; he fell ill (-ho- is “him”)
+- eiiăʼkaˊʻheweʼ · minor · sense given literally as “brought it”; root added · now: -ʻhewe- “arrive” (uncertain division) — the time came for it; it came to that
+- ĕⁿʻrĕⁿʻheˊieʼ · minor · stem lacked its breath mark; “is about to” is not in the form · now: -ʻheˊi- “die” — he will die
+- roʼnĭstĕⁿˊʻhăʻ · major · stem lacked its glottal stop; parallel to “father” · now: -ʼnĭstĕⁿ- “be mother to” — his mother (literally she is mother to him)
+- raonakˊtăktăʼ · style · order of senses · now: -nakˊt- “bed, sleeping mat” — beside his bed
+- eˊʻ · style · variants glossed alike · now: eˊʻ — there; thus (elsewhere printed eʻˊ)
+- iēˊteroⁿʼ · minor · same word as ieˊteroⁿʼ, now glossed alike · now: -iteroⁿ- “stay, live” — she stays, stayed there; people stay there (also printed ieˊteroⁿʼ)
+- teiekanˊereʼ · minor · plain English for “indefinite” · now: -kanˊere- “look at” — she looks at it, watches it; people look at it, watch it
+- ronoⁿʻhwăkˊtănĭʻ · minor · same root, same stem · now: -noⁿʻhwăkˊt- “be ill” — he is ill (literally it makes him ill)
+- teieiĕñteˊrĭ · minor · alike with the other “know” forms · now: -iĕñteˊrĭ- “know” — she knows it; with “not”: she does not know it
+- teiakotkăʻˊthoⁿ · minor · stem printed with an a that the form lacks · now: -tkăʻˊtho- “look at, see” — she has seen it; with “not”: she has never seen it
+- āiakonoⁿʻhwăkˊtĕⁿʼ · minor · same root, same stem · now: -noⁿʻhwăkˊt- “be ill” — it would make one ill; one would be ill
+- seʼˊ · minor · senses joined as in the units · now: seʼˊ — indeed, after all
+- teiakawĕⁿʻheˊioⁿʻ · minor · same root, same stem · now: -ʻheˊi- “die” — one has died, someone has died; with “not”: no one has died
+- ratinăkˊereʼ · style · variants glossed alike · now: -năkˊere- “dwell” — they dwell, live (men, or a mixed company; elsewhere printed ratinakˊereʼ)
+- oⁿʻhwăʼˊdjok · style · units’ wording · now: oⁿʻhwăʼˊdjok — soon, very soon
+- iăʼtĕⁿʻhatoñriʻseratkoñˊtĕⁿʼ · minor · the noun is “breath”; Hewitt “will remain away” · now: -toñriʻser- “breath” — his breath will go away and not come back
+- wăʻshakawĕⁿˊʻhăʻseʼ · style · pronoun explained · now: wăʻshakawĕⁿˊʻhăʻseʼ — he spoke to her (-shaka- is “he … her”)
+- wăʻhĕñˊroⁿʼ · minor · stem missing · now: -ĕñˊroⁿ- “say” — he said; he said it
+- ĕⁿkiˊʻheiăʼ · minor · same root, same stem · now: -ʻhei- “die” — I shall die (k- is “I”; also printed ĕⁿkiˊʻheieʼ)
+- wăʼiˊroⁿʼ · minor · stem missing · now: -iˊroⁿ- “say” — she said; she said it
+- oʻˊ · style · plainer · now: oʻˊ — what?
+- năʻhoˊtĕⁿʼ · minor · relative use (“what he said”) missing · now: năʻhoˊtĕⁿʼ — what kind of thing; the kind of thing, what
+- sāˊtoⁿʼ · minor · stem missing · now: -toⁿ- “say” — you are saying it (s- is “you”, one person)
+- nĕⁿiāˊwĕñneʼ · minor · stem missing · now: -āˊwĕñ- “happen” — so it will happen; in a question: what will happen
+- toñtăʻhataˊtĭʼ · major · stem “-atˊtĭ-” wrong (stress mark misplaced) · now: -taˊtĭ- “speak” — he answered, spoke back
+- ĕⁿwăʻˊtkăʼweʼ · minor · stem missing · now: -tkăʼw- “let go, leave off” — it will leave off, stop
+- katoñrieʼˊseʼ · style · general to the form · now: -toñrie- “breathe” — I breathe, am breathing (k- is “I”)
+- ĕⁿkawisˊtoʻteʼ · minor · sense that fits the sentence put first · now: -wisˊto- “cold” — it will grow cold; it will make it cold
+- kieroñˊkeʻ · minor · stem missing · now: -ieroñ- “body, flesh” — on my body (k- is “my”)
+- ĕⁿioʻhnirˊʻhăʼneʼ · style · plainer · now: -ʻhnir- “hard” — it will become hard, stiff
+- tewăksthoñtereñˊnioⁿʼ · major · the stem given, “-ksthoñt-”, took in the k of the pronoun -wăk- “I” · now: -sthoñter- “joint” — I am jointed, in many places; all my joints
+- katoñˊrieʼseʼ · style · variants glossed alike · now: -toñˊrie- “breathe” — I breathe, am breathing (k- is “I”; also printed katoñrieʼˊseʼ)
+- tĕⁿskeroñˊwekeʼ · minor · stem missing; “must” only from context · now: -roñˊwek- “close the eyes” (uncertain division) — you will close my eyes (-sk- is “you … me”)
+- seʻsnoñˊkeʻ · minor · the ending does not mark one hand · now: -ʻsnoñ- “hand” — on or with your hand or hands (se- is “your”)
+- ĕⁿʻsatsˊteʼ · minor · stem missing; “must” only from context · now: -tsˊt- “use” — you will use it (one person)
+- tĕⁿsăʻshĕⁿˊthoʼ · minor · alike with the other “weep” forms · now: -shĕⁿˊtho- “weep” — you will weep (one person)
+- thĕⁿtewĕñnoⁿʻˊtoⁿʼ · minor · uncertainty was not said · now: thĕⁿtewĕñnoⁿʻˊtoⁿʼ — it will come of itself (how it is built is uncertain)
+- hoˊnĭʼ · style · “compare” unhelpful · now: hoˊnĭʼ — also, too (after noˊkʻ; otherwise oˊnĭʼ)
+- otiăʼkeʻˊshoⁿʼ · style · plainer · now: otiăʼkeʻˊshoⁿʼ — the others, the various others
+- kanoⁿʻˊsăkoⁿʻ · style · “lodge” · now: -noⁿʻs- “house” — inside the house
+- ĕⁿieʼteroñˊtăkeʼ · minor · “abide”; continuing sense shown · now: -teroñ- “stay, live” — they will be staying there; people will be there
+- tĕⁿiekanˊerakeʼ · minor · plain English for “indefinite” · now: -kanˊera- “look at” — they will be watching it; people will be looking at it
+- ĕⁿkiˊʻheieʼ · minor · variants glossed alike · now: -ʻhei- “die” — I shall die (k- is “I”; also printed ĕⁿkiˊʻheiăʼ)
+- shăʼtĕⁿiāwĕñˊneʼ · minor · stem missing · now: -āwĕñˊ- “happen” — the same will happen, it will happen likewise
+- tĕⁿsewăʻshĕñtˊhoʼ · style · “you (several)” put plainly · now: -shĕñtˊho- “weep” — you all will weep
+- ĕⁿsewăʼnikoⁿʻrăˊksĕⁿʻ · major · stem had the breath mark for the glottal stop; house rendering · now: -ʼnikoⁿʻr- “mind”, -ăˊks- “bad” — your minds will be sorrowful (literally will be bad; “your” of several people)
+- kiʼˊ · minor · “indeed” has no support · now: kiʼˊ — it seems, I think
+- otheˊnoⁿʻ · style · variants glossed alike · now: otheˊnoⁿʻ — anything, something; with “not”: nothing (also printed otheˊnoⁿʼ)
+- thiieiakoʼnikoⁿʻrāiĕñtăʼˊoⁿ · major · stem had the breath mark for the glottal stop; tense; second stem missing · now: -ʼnikoⁿʻr- “mind”, -iĕñtăʼˊ- “come to have” — she has understood it; with “not”: she has not understood
+- sĕⁿˊʻhăʼ · minor · “somewhat” weakens it · now: sĕⁿˊʻhăʼ — more, further
+- iˊsĭʼ · style · plainer · now: iˊsĭʼ — yonder, over there; farther off
+- wăʻshakoʻhroˊrĭʼ · style · pronoun explained · now: -ʻhroˊrĭ- “tell” — he told her (-shako- is “he … her”)
+- ĕⁿwakiʻheˊioⁿʼ · minor · “caused me to die” is not English for this form · now: -ʻheˊi- “die” — I shall have died, shall be dead
+- ĕⁿsewaroñtoʼtseroñˊnĭʼ · minor · house “coffin”; second stem missing · now: -roñtoʼtser- “coffin”, -oñˊnĭ- “make” — you all will make a coffin
+- ĕⁿtisewateweiĕñˊtoⁿʼ · minor · stem missing · now: -teweiĕñˊtoⁿ- “do with care” — you all will do it with care
+- ĕⁿʻskwāiăʼtăʻseroñˊnĭʼ · minor · doublet removed; pronoun explained · now: -iăʼt- “body” — you all will dress my body finely (-skwā- is “you all … me”)
+- oroñtoʼtseraˊkoⁿʻ · style · house “coffin” · now: -roñtoʼtser- “coffin” — in the coffin
+- ĕⁿʻskwāiăʼtiˊtăʼ · minor · pronoun explained · now: -iăʼt- “body” — you all will put my body in it (-skwā- is “you all … me”)
+- ĕⁿtisewanoñˊtekeʼ · minor · stem missing · now: -noñˊtek- “cover” — you all will cover it
+- tkarăʻkwiˊnekĕⁿʼs · style · variants glossed alike · now: -răʻkw- “sun” — where the sun comes out; sunrise, the east (elsewhere printed tkaraʻkwiˊnekĕⁿʼs)
+- noñkāˊtĭʻ · style · variants glossed alike · now: noñkāˊtĭʻ — side; on that side, toward that side (elsewhere printed noñkaˊtĭʻ)
+- kanoⁿʻsăkoⁿʻˊ · style · variants glossed alike · now: -noⁿʻs- “house” — inside the house; here in the room (elsewhere printed kanoⁿʻˊsăkoⁿʻ)
+- ĕⁿsewakwataˊkoʼ · minor · “well” is Hewitt’s addition · now: ĕⁿsewakwataˊkoʼ — you all will make it ready
+- ēˊnekĕⁿʻ · minor · variants glossed alike; invented stem · now: ēˊnekĕⁿʻ — above; up high; the place above (also printed ēˊnekĕⁿ)
+- ĕⁿsewăˊrĕⁿʼ · minor · link shown · now: ĕⁿsewăˊrĕⁿʼ — you all will put it up there (same verb as wăʻhatiʻˊrĕⁿʼ)
+- toˊkĕⁿskeʼ · style · plainer · now: toˊkĕⁿskeʼ — truly, sure enough
+- iăʼthatoñrĭʻserătkoñˊtĕⁿʼ · minor · the noun is “breath”; alike with the future form · now: -toñrĭʻser- “breath” — his breath went away and did not come back
+- wăʼthoñwaroñˊwekeʼ · minor · stem missing · now: -roñˊwek- “close the eyes” (uncertain division) — she closed his eyes (-hoñwa- is “she, or they … him”)
+- iesnoⁿʼˊkeʻ · minor · stem doublet with the “your hands” entry made alike · now: -snoⁿʼ- “hand” — on or with her hands
+- wăʼoñtsˊteʼ · minor · stem missing; jargon · now: -tsˊt- “use” — she used it
+- heˊ · minor · the pair forms one phrase · now: heˊ — there; with karăˊtieʼ: right along with it
+- karăˊtieʼ · style · plainer · now: karăˊtieʼ — it goes along with it; at the same moment
+- wăʼtioⁿʻshĕñtˊhoʼ · minor · plain English for “indefinite” · now: -shĕñtˊho- “weep” — she wept; people wept, they wept
+- shăʼtiaˊwĕñneʼ · minor · stem missing; alike with the future form · now: -aˊwĕñ- “happen” — the same happened, it happened likewise
+- teʻhatiiĕñteˊri · minor · alike with deʻhatiiĕñtēˊriʻ · now: -iĕñteˊri- “know” — they know it (men, or a mixed company); with “not”: they do not know it
+- oʻhĕñˊtoⁿʻ · style · variants glossed alike · now: oʻhĕñˊtoⁿʻ — before, earlier; in front (elsewhere printed oʻhĕñˊtoⁿ)
+- wăʻhoñwaroñtoʼtseroñˊnioⁿʼ · minor · house “coffin”; pronoun · now: -roñtoʼtser- “coffin”, -oñˊni- “make” — they made him a coffin (-hoñwa- is “she, or they … him”)
+- tāioñteweiĕñˊtoⁿʼ · minor · stem missing · now: -teweiĕñˊtoⁿ- “do with care” — they did it with care
+- wăʻhoñwāiăʼtăʻseroñˊniʼ · minor · pronoun · now: -iăʼt- “body” — they dressed his body finely (-hoñwā- is “she, or they … him”)
+- wăʻhoñwāiăʼtiˊtăʼ · minor · “in” missing; pronoun · now: -iăʼt- “body” — they put his body in (-hoñwā- is “she, or they … him”)
+- ieiotenoⁿʻˊsoñteʼ · minor · “lodge”; alike with the shorter form · now: -noⁿʻs- “house” — a room is attached there; a side room (a longer form of ieionoⁿʻˊsoñteʼ)
+- wăʻhatiʻˊrĕⁿʼ · minor · alike with ĕⁿsewăˊrĕⁿʼ · now: wăʻhatiʻˊrĕⁿʼ — they put it up there (men, or a mixed company)
+- akwăʻˊ · style · unchanged sense · now: akwăʻˊ — very; quite
+- ioʻsnoˊreʼ · style · stem added · now: -ʻsnoˊre- “quick” — it is quick, fast
+- iakoteʻhiăʻroñˊtieʼ · minor · stem missing; wordy doublet · now: -teʻhiăʻroñ- “grow” — she goes on growing
+- eitiakoˊiĕⁿʻ · minor · uncertainty was not said · now: eitiakoˊiĕⁿʻ — she has come to that point, reached that stage (how it is built is uncertain)
+- eˊrok · style · “here and there” is weaker than the word · now: eˊrok — everywhere
+- teietăkˊheʼs · minor · stem missing · now: -tăkˊhe- “run” — she runs about
+- iakotkăʻriʼtseroñniʻhăˊtieʼseʼ · minor · stems missing · now: -tkăʻriʼtser- “plaything, amusement” (uncertain division), -oñni- “make” — she goes about playing, making playthings for herself
+- ioñtăˊtĭʻ · major · stem “-atˊtĭ-” wrong (stress mark misplaced) · now: -tăˊtĭ- “speak” — she talks, is talking

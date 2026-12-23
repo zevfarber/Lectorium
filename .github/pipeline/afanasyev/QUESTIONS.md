@@ -364,3 +364,7 @@
 - The editor’s cuts are kept: «б....., п......,» (unit 6), «онъ....» (13, 19). Nothing is filled in; the note to unit 6 says what the two verbs most likely are. The voice will say the letters «б», «п». Worth a listen.
 - «извести» / «известь», «яйцы», «дошедчи», «вышедчи», «привесть», «смертію» (смертию) keep their form in the modern line; «все таки» (32) is without its hyphen, as printed.
 - «Послѣ начала̀» (72): the voice gets no stress marks and may say нача́ла (‘after the beginning’) for начала́ (‘afterwards she began’). Worth a listen.
+
+## 2026-12-23 · tsar-medved-1 (no. 28) published
+- «Иванъ-царевича» (unit 68) is kept as printed, with a note. «въ поднебесьи», «изъ-за облакъ», «въ конецъ», «пожалуста» keep their form in the modern line; «ростутъ» → растут, «обжогъ» → обжёг.
+- «какими судьбами» (45, 61): the phrase keeps the older stress судьба́ми; the voice gets no stress marks and may say су́дьбами. «весь домъ выходилъ» (29) is вы́ходил, and the voice may say выходи́л. Worth a listen.

@@ -4314,3 +4314,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: P1442L05 قَوْلِ مُخْتَصَرِ as ‘the words of a digest’ (the pointing is passive, and mukhtaṣar is the usual word for a digest); P1442L04 ‘all the saying is in Saqar’ as filling; the links of the chain in P1441L14–16 in the nominative; hubūṭ, ṣuʿūd, istiwāʾ in apposition to alf.
 - Looked up: Qurʾān 36:82, 15:44, 70:15, 104:4, 74:26, 101:9, 4:10, 79:36; fa-yakūna as a received reading (quran.com; the readers were not confirmed, so none is named); Muslim 183 on the Bridge (islamqa.info 235464, which knows no basis for the thousand years); the fish and the rock (Ibn Kathīr on 68:1); mukhtaṣar (Hava). The metres were scanned by us.
 - Nothing waits on the owner. Night 460 (from P1442L14) is next.
+
+## Night 460 (P1442L14–P1444L15, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: P1443L03 قارجع → فارجع (two dots for one, clear at 600 dpi).
+- Kept, with a note or in the glossary: P1442L17 ثلت; P1442L16 صلي; P1443L08 كثيره, L12 فرحه; P1443L13 يداوي for yudāwā; P1444L03 سؤ; P1444L10 خذيهم and فيهم of clothes; P1443L06 ʿadhbu madhāqihā as pointed; words run together.
+- Our readings: P1443L07 baʿda al-ʿaṣr as the breaking of the fast, with a play on ʿaṣr, ‘pressing’ (Lane), which the note offers as likely; P1442L20–21 al-Naẓẓām as narrator for one sentence (the sukūn on فعلمتْ is printed); P1443L16 وهو ينزع ثيابه as the caliph’s words; P1443L11 jumuʿa as a week; P1444L01 qalb as also the stomach. P1443L22, why a bad son is ‘the prison of the grave’, is unexplained and the note says so.
+- Looked up: three intercessions (binbaz.org.sa 6637); ʿAlī’s age at Islam (hadithunlocked history:714); the locust and ten beasts (al-Waṭwāṭ, shamela 771/109); kanjafa (Iranica); the evil eye (Muslim 2188); a bride’s seven days (al-Bukhārī 5213); nūra as quicklime with arsenic (Lane); shiṭranj and nard as Persian (Lisān, Lane); the Abbasids’ descent from al-ʿAbbās. From general knowledge, not looked up: chess reaching Persia from India; the Sunnī and Shīʿī dispute over the first believer. The three days of the nūra are our guess, marked as such.
+- Nothing waits on the owner. Night 461 (from P1444L16) is next.

@@ -525,3 +525,10 @@
 - Decided on enlargements: «давай, говоритъ» (p. 207) has a comma with a speck above it, not a semicolon; «выскочатъ» (p. 211) has no accent (the stroke over о is much thinner than the printed accents): these two are the least certain; «ку̀баремъ» (p. 208) has a short grave; the slanting stroke over «проводила» (p. 208) is no accent.
 - Kept as printed: «Кто йдетъ?» with й (a sentry’s call as it sounds after a vowel); «неможетъ» ‘is ill’ in one word; «чугунной» and «чугунный прутъ»; «пожалуста»; «То то!» without a hyphen.
 - titleEn changed from “The Soldier Rescues the Tsarevna” to “The Soldier Rescues the Princess (part 1, 2)”: царевна is “the princess” in the house renderings. Provisional.
+
+## 2026-12-23 · soldat-izbavlyaet-tsarevnu-1 (no. 43, part 1) published
+- Decided, as spelling only, modernised: солдацки → солдатски, щолкнетъ → щёлкнет, распрашивать → расспрашивать, расчету → расчёту, войдти → войти. Kept: йдёт, неможет, баушка, спокою, завтраму, отворену, пожалуста, завсегда. «На утро», «По солдацки», «То то» stay two words.
+- «баушка» is stressed ба́ушка in the glossary (from ба́бушка), against the online Dahl’s бау́шка.
+- Not confirmed in a dictionary: улепётывать, поти́ше, цара́пка as a hand tool, уре́зать ‘hit hard’; крести ‘clubs’ (unit 55); the use of chalk and glue for a soldier’s kit (unit 48).
+- Worth a listen when there is audio: «неможет» (немо́жет), «баушка» (ба́ушка).
+- The provisional English title is kept.

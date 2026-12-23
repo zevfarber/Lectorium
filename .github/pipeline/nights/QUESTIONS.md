@@ -4331,3 +4331,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: P1445L05 ʿaqada ʿaqdan of chessmen guarding one another (a guess, and the note says so); P1445L06 she queens a pawn against him; P1444L19 uṭammiʿuki, verb II; P1446L04 a play on the grammar terms iʿrāb and laḥn.
 - Looked up: chess odds, the firzān and shāh māt (Wikipedia); firzān, baydhaq, ḥaṭīṭa, darj, raṭana, shurrāba (Lane); the twelve modes (Wikipedia, Ṣafī al-Dīn al-Urmawī). No poet was found for the two lute poems. From general knowledge: sarāwīl and dībāj as Persian, lute from al-ʿūd, mukhmal from khaml, the nadīm as a paid post.
 - Nothing waits on the owner. Night 462 (from P1446L16) is next.
+
+## Night 462 (P1446L16–P1449L05, drafted and reviewed 2026-12-23, unattended)
+
+- Three tales in one night. As in Nights 419 and 424, `title` and `titleEn` are those of the first new tale: the print's running title on pp. 537–539, حكاية ملك الموت مع ملك من الملوك, ‘The Angel of Death and a Certain King’. The running title covers the next tale as well, so its English name in the `part` line, ‘The Angel of Death and the King in His New Palace’, is ours.
+- Emend (emend.json, 1): P1447L01–02 ان set twice over the page-line break; the second dropped (both seen on the scan).
+- Kept, with a note or in the glossary: P1446L18 الي; P1446L19 جارية تودد without the article; P1447L14 علي; P1448L17 و alone at the line-end; P1449L04 مُهنّاة; words run together.
+- Our readings: P1447L12 al-ṭawq, the king's collar or the horse's (the note gives both); P1449L04 muhannāt for muhannaʾa, of the soul; P1447L19 bi-ʿināni with amsakta, though darā can also take bi-.
+- Looked up: both tales in al-Ghazālī, Iḥyāʾ, the book on death (archive.org text); Qurʾān 2:34, 4:86, 7:34, 9:72, 32:11; al-Bukhārī 6507 and Muslim 482 (sunnah.com, search results); Luke 12:19–20; khayl without a singular (Lane). From general knowledge: the fall of Baghdad in 1258, al-Ghazālī's death in 1111, muruwwa from marʾ, khuyalāʾ and khayl of one root.
+- Nothing waits on the owner. Night 463 begins at P1449L06; it is not yet complete in the archive.

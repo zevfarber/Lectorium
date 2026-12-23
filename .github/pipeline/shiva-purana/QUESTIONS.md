@@ -89,3 +89,6 @@
   places are in its establish-log.md. Clear misprint (README rule 5b), published as printed with the correction in the unit's note: v. 63 हरादध्रुवम् → हराद्ध्रुवम्.
   Likely, print kept, the translation follows the guess: v. 54 तद्विचार्य (तद्विचार्यं), v. 55 कर्मर्च्छंति (कर्मर्च्छति).
 - 2026-12-23 · shiva-purana-011: the misprints earlier noted in vv. 3, 5, 6, 7 (stray dots) and 9 (two syllables too many) are not in the print; corrected, notes gone.
+- 2026-12-23 · shiva-purana-013: compared with the leaves; nine places corrected (establish-log.md). Clear misprints (README rule 5b), published as printed with the
+  correction in the unit's note: v. 7 दक्षेन → दक्षेण, v. 18 वृतं → वृत्तं. The misprints earlier noted in vv. 17, 35, 55 and 56 (ज्वांलया) are not in the print; notes gone.
+  Sense uncertain, marked "[?]": v. 12 दयमानभवाद्भयात्. Doubtful letter, kept: v. 56 विश्वाद्या, whose last ा is not clear at the line end in either printing.

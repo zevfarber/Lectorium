@@ -67,3 +67,15 @@ Differences are all in ink and dots, not in the text. Where they differed I foll
 
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-013` pinned on the first run: `PINNED shiva-purana-013 8aff55156a0b`. 59 numbered blocks, 8 speaker blocks, colophon.
+## Compared with the leaves throughout (2026-12-23)
+Every line read again on n0261–n0263 and alt-nag n0103–n0104, doubtful places at 3–6x, with the Nag 1986 reprint (the same pages, for vv. 1–19 and 39–59) as a check. Corrected and re-pinned (these replace the entries above):
+- v. 5 `सर्वं निवेदयामासू` (repha and free dot, like सर्वं v. 15), not सर्वे.
+- v. 7 `महेशानदक्षेन`, with न for ण (both printings).
+- v. 12 `नस्तस्माद्दयमानभवाद्भयात्` (द्द + य, not ह्य; both printings).
+- v. 17 `वार्त्तां`, with the anusvāra (both printings).
+- v. 18 `वृतं`, one त (the reprint, the only witness here; compare वृत्तं v. 14).
+- v. 35 `महत्कार्यमयत्नतः`: no dot; the word runs over the line end.
+- v. 55 `ससारांश्च` (both printings), not ससाराश्च.
+- v. 56 `ज्वालया`: the tick over वा is a speck (none in the reprint).
+- v. 58 `दक्षं नु`, not तु (both printings).
+Left as it was, doubtful: v. 56 `विश्वाद्या`: at the line end neither printing shows the last ा clearly (a trace on n0262); the grammar needs it.

@@ -152,3 +152,6 @@
 
 ## 2026-12-23 · second reading of vazuza-i-volga (no. 40, p. 121)
 - The second reading agrees with the first letter for letter. No emends. «потихоньку,», «ближе,», «испугалась,»: the commas have short tails; settled on an enlargement. «почету достойнѣе» beside «достойнѣе бо́льшаго почета» is kept as printed.
+
+## 2026-12-23 · vazuza-i-volga published
+- Decided meanwhile, marked in the note: the Volga's «зимній сонъ» is taken as the river ice; the tale does not explain it.

@@ -124,3 +124,5 @@ House renderings added 2026-12-23 (no. 37): докучная сказка "tires
 House renderings added 2026-12-23 (no. 38): байка "yarn"; старина стародавняя "old, old times"; То вамъ не чудо, не диковинка "That’s no wonder for you, that’s nothing strange"; Я видалъ чуда чуднѣе того "I have seen wonders more wondrous than that"; чисто поле "the open field" (`l` ‘clear field’); по поднебесью "high up under heaven"; заѣзокъ "weir"; осѣкъ "stake fence"; мутовка "whisk" (`l` ‘stirring-stick’); рогозяный "of matting"; насъ молодцевъ "us good lads"; тороватый "open-handed".
 
 House renderings added 2026-12-23 (no. 39): Солнышко "the Sun" (`l` ‘the dear-Sun’; he), Мѣсяцъ "the Moon" (he); крупка "groats"; Чѣмъ тебя подчивать? "What shall I treat you to?"; оладьи "pancakes"; Нечего дѣлать / Дѣлать нечего "There was nothing for it"; и самъ туда-жъ "must needs do the same"; знай + verb "just keeps …ing"; перстикъ "a small finger"; сѣдала "the roost"; лучина "splint".
+
+House renderings added 2026-12-23 (no. 40): Волга, Вазуза "the Volga", "the Vazuza" (both she); море Хвалынское "the Khvalynsk Sea" (the Caspian); почетъ "honour"; какъ слѣдуетъ "just as one should".

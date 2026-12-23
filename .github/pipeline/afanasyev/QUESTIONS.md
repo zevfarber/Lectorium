@@ -492,3 +492,9 @@
 - Decided on enlargements: «стоѝтъ» (p. 196) grave, «стои́тъ» and «уви́дялъ» (p. 197) acute, kept as they stand; no accent on «страшняй», «оживился» or «сказка» (specks, damage).
 - The spelling by ear («чево», «ево», «пошолъ», «Вдрукъ», «думатъ», «ешшо», «пушше», «страшшили» …) is the recorder’s and is kept; the brackets in «изжок(г)ъ», «лёк(г)ъ» are the print’s own.
 - English title is provisional.
+
+## 2026-12-23 · zmey-i-tsygan (no. 25) published
+- «Брешишь» → брешешь, «свисн-» → свистн-, «всего-на́-всего» → всего-навсего are treated as spelling; «какой-такой», «повыскочутъ», «наклали», «пріймутся», «неужли», «нѐшто» keep their form in the modern line and the voice; «по своему», «по твоему», «на встрѣчу» stay two words.
+- The voice may say змея́ ‘snake’ for зме́я (accusative of змей) in units 38 and 85. Worth a listen.
+- Stresses found in no source consulted, given from the forms: чёртов, цыганёнок, повы́скочить, дру́жка, при́ймутся.
+- The provisional English title is kept.

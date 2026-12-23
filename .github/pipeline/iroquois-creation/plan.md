@@ -14,7 +14,7 @@
 | iroquois-creation-08 | The Visit to the Turtle | Hewitt pp. 297–302 | published |
 | iroquois-creation-09 | The Hidden Animals | Hewitt pp. 303–308 | published |
 | iroquois-creation-10 | The Bridge of Rock | Hewitt pp. 309–314 | published |
-| iroquois-creation-11 |  | Hewitt pp. 315–320 | todo |
-| iroquois-creation-12 |  | Hewitt pp. 321–326 | todo |
+| iroquois-creation-11 | The Sun Brought Back | Hewitt pp. 315–320 | established |
+| iroquois-creation-12 | The First Man and Woman | Hewitt pp. 321–326 | established |
 | iroquois-creation-13 |  | Hewitt pp. 327–332 | todo |
 | iroquois-creation-14 |  | Hewitt pp. 333–339 | todo |

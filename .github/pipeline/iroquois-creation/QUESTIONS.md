@@ -48,3 +48,7 @@
   The notes give Hewitt's reading. Nothing needed from you.
 - 2026-12-23, part 10, 313.3–313.5 (units 41–42) and 314.11 (unit 59): how the words about the rows of the ear hang together is uncertain, and we do not follow Hewitt's "until only the cob was left"; and what the
   grandmother "has finished" (the mortar and pestle, or her pounding) is not said. The notes say so. Nothing needed from you.
+- 2026-12-23, part 12, 327.2: kaʻhoñˊwako[ⁿ]ʻ: the small raised ⁿ is missing in both copies we have (its space is left empty) and is supplied in the established text (README rule 5b, dropped letter); the note must say so. Nothing needed from you.
+- 2026-12-23, part 12, 321.5: watoⁿʻhwĕñejiāˊteʼ is a misprint (e for d). It is kept in the established text; the drafter corrects it in the reading text under README rule 5b if the checks allow, otherwise prints it with a note. Nothing needed from you.
+- 2026-12-23, part 12, 321.6: the mark before otheˊnoⁿʼ is read as a breath mark; it could be an opening quotation mark that is never closed. The note must say so. Nothing needed from you.
+- 2026-12-23, parts 01–10: the greyscale page images of our own copy, with the Smithsonian copy (CC0), could clear readings marked UNSURE in the published parts. A job for later; nothing needed from you.

@@ -305,3 +305,7 @@
 - «во̀ время» stays two words in the modern line; the voice gets no stress marks and may say во вре́мя (‘during’) instead of во́время (‘in time’). Worth a listen (unit 11).
 - «нѣтути», «встрѣчной-та», «одёжей», «сровняется», «на встрѣчу», «опять таки» keep their form.
 - «ударилаль» in footnote 3 is quoted in the note of unit 16 as a misprint for «ударилась».
+
+## 2026-12-23 · khitraya-nauka-2 published
+- «сердешная», «вить», «не при чемъ», «откуда не возьмись», «на перебой», «показалася», «земи» keep their form in the modern line; «все барышники» (p. 94) is всё ‘nothing but’; «ни-за̀-што» is ни за́ што.
+- «ничего не беретъ» (p. 94) is taken as ‘nothing has any effect on him’; ‘he gets nothing’ is possible, and the note says so.

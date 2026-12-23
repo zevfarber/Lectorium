@@ -4396,3 +4396,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: ibtalā with God as subject; P1456L15 al-ḥaqqu, ‘the Truth’, as a name of God (the note gives wa-yuẓhiru al-ḥaqqa as possible); P1457L17 hālat of a sea that surges; the judge knowing her only by eyes, voice and bearing.
 - Looked up: Qurʾān 3:26, 12:58, 59:23 (alquran.cloud); iḥtasaba, niqāb (Lane); khaṭṭa, hāla (Dozy), all through arabiclexicon.hawramani.com. From general knowledge: raghiba with fī, ʿan and ilā; ḥanīn of a camel; amat Allāh as an address; ʿamdan in law; sayyid as a descendant of the Prophet.
 - Nothing waits on the owner. Night 467 (from P1458L01) is next.
+
+## Night 467 (P1458L01–P1460L13, drafted and reviewed 2026-12-23, unattended)
+
+- `title` and `titleEn` are those of the new tale, from the print's running title on pp. 549–550, حكاية مالك بن دينار مع العبد الاسود الصالح. The `part` line names both tales.
+- Misprints corrected (`emend.json`): P1458L09 فالج, read فالح; P1460L08 ووكوعه, read وركوعه.
+- Kept, with a note: P1459L22 نستقى and P1460L03 واستقينا for istasqā (the print has it twice); P1460L01 نجي البكاء, probably Yaḥyā al-Bakkāʾ; P1460L02 المزني, probably al-Murrī; P1459L22 السلمي, pointed al-Sulamī (the biographies have al-Salīmī); the verse marks in رَبَِّي, الذَِّكِيّ and بالْوَاحَدِ; words run together.
+- P1458L10 اخادعه: seen on the scan, the ع closed up; the sense confirms it.
+- Our readings: jāriya as ‘young woman’; faʿālihi (fiʿālihi would fit); the unnamed feminine subject of tashwī; quwwima as a passive.
+- Looked up: Mālik ibn Dīnār's death (about 748; other dates 744–748), ʿAṭāʾ al-Salīmī, the poem credited to ʿAlī; Qurʾān 8:24, 94:5–6. From general knowledge: the other Basran ascetics and their bynames, Sindbad's island-fish, children's prayers for rain.
+- Nothing waits on the owner. Night 468 (from P1460L14) is next.

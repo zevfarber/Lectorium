@@ -240,3 +240,10 @@
 - «карги» (p. 78): Afanasyev’s footnote gives ‘crows’. The glossary has the headword карга́; the stress of the plural is not marked.
 - «пока на мелкія части изломаются» (p. 80) is taken as ‘until they break’, without the не of today.
 - Two inferences are marked "it seems" in the notes: the gloves hide the cut hands (p. 81), and the company in the carriage sees the fool change (p. 81).
+
+## 2026-12-23 · morskoy-tsar-i-vasilisa-premudraya-a-1 published
+- «что̀ всю скотину пріѣлъ» (p. 96): the accent stands on what is plainly the conjunction ‘that’; kept, and the note says so.
+- «зачѣмъ тебя не примала» (p. 98) is read as ‘for the reason that she did not receive you’, a reproach.
+- «домъ красной» (p. 98): ‘red’, from the fire; красной could also be ‘fine’. The note gives both.
+- The full stop of the eagle’s third question (p. 97) is corrected to a question mark; it could also be left as printed.
+- The old glossary entry смиловался gave the stress смилова́ться; it is сми́ловаться. Old entries are not rewritten, so the correction is in the broadening.

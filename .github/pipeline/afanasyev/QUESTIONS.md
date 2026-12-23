@@ -373,3 +373,8 @@
 - The editor’s cut in the bull’s name is kept: «др....нокъ» (five points in unit 14, no hyphen in unit 12). Nothing is filled in; the voice will read the two halves («др», «нок»). Worth a listen.
 - «Нѣтъ близко!» (16) without a comma, and the quotation marks that change sides (8–11), are kept. «въ заперти», «въ очью̀», «подавну», «позадь», «доселева» keep their form in the modern line; «выростетъ» → вырастет.
 - The note to unit 85 (Afanasyev’s birth in 1826 in the province of Voronezh, his childhood in Bobrov, and that he took down few tales himself) rests on general knowledge.
+
+## 2026-12-23 · tsar-devitsa (no. 42), gore (no. 34) established
+- tsar-devitsa, p. 202, «толкать; но»: the second reader had a comma. A thin tick stands exactly where the upper point of a semicolon would be; read as a broken semicolon. It could be dirt over a comma; the sense is the same.
+- gore, p. 161, «посмотри-ко, Горе,»: the print shows a point after «ко», read as a comma without its tail.
+- gore split decided meanwhile: gore-1 (to «ни на себѣ, ни на женѣ!», p. 161), gore-2 (from «Поутру проснулось Горе», the print’s own new paragraph). «Горе» is a neuter noun and a person: the notes should say so. The English titles «The Tsar-Maiden» and «Misery» are provisional.

@@ -149,3 +149,9 @@
   v. 26 ब्रह्म न्नित्याहुः → ब्रह्मन्नित्याहुः; v. 33 ऊकारों → ऊकारो; v. 34 मूकारो → मॄकारो (Ū for Ṝ); v. 35 ओकरश् → ओकारश्; v. 46 लेहितम् → लोहितम्; spacing only: vv. 10, 11, 33, 41, 47, 52.
   Probable, print kept, the likely reading only in the note: v. 24 ककाराख्यश् (त्वकाराख्यश्); v. 43 सहितं (हरितं); v. 44 चतुष्कालम् (चतुष्कलम्), पंचसितं (अथर्वमसितं); v. 45 प्रायस्त्रिंशच् (त्रयस्त्रिंशच्), पञ्चविंशच् (पञ्चत्रिंशच्); v. 47 एकाधिकाः (षडधिकाः); v. 50 पुरुषाख्यं (पुरुषास्यं); v. 51 सर्वगुह्यं, वामपादं (वामगुह्यं, सद्यःपादं).
   All from the Liṅga Purāṇa, Pūrvabhāga 17, page images of the Calcutta print of 1885. v. 27 मंत्रं is translated as a plural after it. v. 11 repeats Sṛṣṭi 7.51 and is out of place; translated as printed. Sense uncertain, marked "[?]": vv. 4, 9, 12, 21, 27, 43, 44, 46, 51.
+- 2026-12-23 · shiva-purana-027 (Sṛṣṭi 9): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 3 नीलगल → नीलगलः; v. 21 प्रभुग्ताभ्यां → प्रभुस्ताभ्यां; v. 45 तथांऽशो → तथांशो;
+  spacing only: vv. 1, 9, 12, 14, 26, 28, 42, 46, 51, 53.
+  Print kept in the text, the translation follows the likely reading and the note says so: v. 10 शिवः (शिव; the visarga is damaged), v. 26 कृतांजलिपुटः (-पुटं, so the Liṅga Purāṇa 19.10), "[?]".
+  Irregular grammar, noted: v. 12 विमुंचताम्, v. 19 अवाप्स्यथ, v. 21 शुभाम्, v. 25 विवादम् (neuter), v. 59 अंतस्तमो. Print kept and translated, the likely reading only in the note: v. 31 योहं सोहं, v. 41 यातौ (जातौ), v. 56 मनो मम (मतो मम), "[?]".
+  Sense uncertain, marked "[?]": v. 38 वस्तुवत्. The printed footnote to v. 16 (सव्यसव्याभ्यां) lies in the fold and can be read only in part.
+  The Liṅga Purāṇa, Pūrvabhāga 19, was read on the page images of the Calcutta print of 1885 (pp. 76–77).

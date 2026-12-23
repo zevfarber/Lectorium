@@ -58,3 +58,16 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-018` pinned on the first run (`PINNED shiva-purana-018 5ae04bf39eee`).
 The proofreading pass against the images (n0272 vv. 10–15) found one error: v. 14 `शक्त्या` → `शक्तया` as printed. Re-pinned: `PINNED shiva-purana-018 db682c6011b2`.
+
+## Correction at drafting (2026-12-23)
+Every line read again on n0272–n0275, doubtful places at 3–5x (the Nag 1986 reprint, alt-nag n0107–n0108, as a check). Six places in
+the established file did not match the print; corrected and re-pinned. These replace the entries above:
+- v. 4 `तच्छ्रुत्वा`, not `तच्छुत्वा` (the same glyph as in ch. 36 v. 68 on the same leaf): no misprint.
+- v. 5 `युद्धञ्चक्रुस्`, not `युद्धश्चक्रुस्` (ञ्च, unlike the श्च of `विष्णुश्चापि`): no misprint.
+- v. 34 `पुनरुत्त्थाय`, not `पुनरुत्थाय` (doubled त, both printings).
+- v. 38 `यज्वोपमंत्रण-`, not `यज्ञोपमंत्रण-` (ज्व, unlike the ज्ञ of v. 44; both printings).
+- v. 64 `दग्धान्दृष्ट्वा`, not `दग्धा दृष्ट्वा`: n0275 l. 4 ends `दग्धा`, l. 5 begins `न्दृष्ट्वा`: no misprint.
+- v. 67 `विनाशितदृढध्वांतो`, not `-हृद्ध्वांतो` (both printings).
+Not in the established text: the press's own bracketed question mark `(?)` after v. 62 (both printings).
+v. 47 `अरिष्टनेमिनं`: ष्ट did not print (a gap with a trace at the foot, both printings); kept as restored, and noted.
+v. 66 `गंधवहाः`: a loose speck inside the व (Nag clean). v. 63 `दीताग्निश्` confirmed (Nag दीप्ताग्निश्). v. 58 `वीरभद्रेः`, v. 47 `बहुपत्र-`, vv. 29, 37 `भाषता` confirmed.

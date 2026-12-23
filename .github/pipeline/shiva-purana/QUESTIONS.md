@@ -51,3 +51,12 @@
   v. 56 नेष्यामि पुनरावृत्तिं (नेष्याम्यपुनरावृत्तिं?). The established file differed from
   the print in eight places (vv. 3, 25, 30, 37 twice, 46, 52, 65); corrected and re-pinned, see the part's establish-log.md.
   Sense uncertain, marked "[?]": vv. 24, 25, 50, 56 (पुनरावृत्तिं), 67 second line.
+- 2026-12-23 · shiva-purana-018 (Satī 37): clear misprints (README rule 5b), published as printed with the correction in the unit's
+  note, because the build requires `t` to equal the established text: v. 14 शक्तया → शक्त्या; v. 47 बहुपत्र- → बहुपुत्र- (the same list in this
+  edition's Vāyavīya Saṃhitā has बहुपुत्रं); v. 58 वीरभद्रेः → वीरभद्रः; v. 63 दीताग्निश् → दीप्ताग्निश्; colophon द्वितियायां → द्वितीयायां; spacing only: v. 5
+  वीरभद्र गणैस्, v. 12 महालोकोगणाग्रणीः, v. 43 पुत्र शोकेन. v. 47 अरिष्टनेमिनं: ष्ट failed to print, restored. Likely but not certain, print kept and
+  noted: vv. 29, 37 भाषता (भासता or भास्वता; the translation follows the guess), v. 27 सुघोर (सुघोरं), v. 33 यज्ञोद्भुतं (यज्ञोद्भूतं), v. 55 स दक्षोक्ष्णा
+  (सदस्थोक्ष्णा, after the nearly identical Bhāgavata Purāṇa 4.5.20, checked in review) and असूसुचत (असूसुचत्; a syllable too many), v. 22
+  सक्रुद्ध (संक्रुद्ध). The established file differed from the print in six places (vv. 4, 5, 34, 38, 64, 67);
+  corrected and re-pinned, see the part's establish-log.md. The press's own "(?)" after v. 62 is left out of the text and told in the note.
+  Sense uncertain, marked "[?]": v. 38 second line, v. 51 मंडितः, v. 55 दक्षो, v. 62 second line.

@@ -3861,3 +3861,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān quotations carry the print's own marks: 4:34, 2:282 and 4:176, each a part of its verse, in the received wording. In 4:176 the print leaves the first ل of فللذكر without its vowel; it is supplied and noted.
 - Title and library label as in Night 419, after the running header; the tale runs on.
 - Nothing waits on the owner. Night 421 is next; the debate goes on there and §0a applies again.
+
+## Night 421 (P1369L01–P1371L03, drafted and reviewed 2026-12-23, unattended)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the Night 216, 381, 382, 384 and 420 precedents:** P1369L05–P1370L09, 25 lines — a verse likening a girl's body to a boy's, the guest's prose on how compliant boys are, and five love poems on youths with their first down, with the short lines that introduce them. The lines between the poems only name the next poet, so they go with the poems and the gap is one range. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the preacher’s guest goes on praising boys as objects of desire and quotes love poems about them." Kept and translated (judgment, decided meanwhile): the guest's reason before it (P1369L02–L04) and his closing sentence after it (P1370L10–L11), which claim a merit for boys and describe nothing. The owner may rule the range wider or narrower.
+- No corrections in `emend.json`.
+- Doubtful, kept as printed and noted: P1370L19 وحَدّ (no dot over the ح on the scan; fatḥa and shadda clear) is wa-ḥaddin, 'and an edge', and the text does not say which part of her it means. The idiomatic line has 'a profile', after the common likeness of a straight nose to a sword's edge. khadd, 'cheek', is unlikely, since her cheek comes two lines earlier.
+- The portrait of the young woman (P1370L15–P1371L03) is conventional praise of a grown woman's looks and is translated plainly.
+- P1370L13 echoes Qurʾān 12:51 (al-āna ḥaṣḥaṣa al-ḥaqqu) with qad added; it is noted as an echo, not marked as a quotation.
+- Nothing waits on the owner. Night 422 is next; the preacher's answer goes on there.

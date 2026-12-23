@@ -45,3 +45,7 @@
 ## Pin
 `python3 ../run3/r3.py pin shiva-purana shiva-purana-011` pinned on the first run (`7f45d6afded2`). The proofreading pass corrected v. 10 `अहादसूनु` to `अहादसून्`.
 It was re-pinned: `PINNED shiva-purana-011 177890454b37`.
+
+## Correction after publication (2026-12-23)
+- v. 27 `महाशक्त्या`, not `महाशक्तया` (n0259 l. 2 at 5x): the sign is the half form of the क्त ligature, without its right leg (compare the full form in
+भक्त, n0276 l. 1). No misprint. Re-pinned and rebuilt; this replaces the entries above.

@@ -28,3 +28,5 @@ by an arrow (v. 46) is in vv. 36–37 there. Cross-references to chs. 33 and 36 
 ## Pass 2 (glossary)
 Changed: प्रवीरैस्सक्रुद्ध-, द्रुतक्रोधः, अरिष्टनेमिनं, तद्भयाद्बलात्, दक्षोक्ष्णा, यश्शपंतमसूसुचत, योगप्रभावतः. Broadened besides the glosser's nine: वीरभद्र (compound member),
 प्रीत्या ('with pleasure'), ध्रुवम् ('firmly'). The forms the glosser was unsure of (नीरस्तंभनकारकम्, यज्वोपमंत्रणमना, रणाक्षसंवर्ताः, बुभुक्षुः) are right as given.
+
+Correction after publication (2026-12-23): v. 14 is शक्त्या in the print, so it is no misprint and only v. 55 has a syllable too many.

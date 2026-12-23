@@ -71,3 +71,7 @@ the established file did not match the print; corrected and re-pinned. These rep
 Not in the established text: the press's own bracketed question mark `(?)` after v. 62 (both printings).
 v. 47 `अरिष्टनेमिनं`: ष्ट did not print (a gap with a trace at the foot, both printings); kept as restored, and noted.
 v. 66 `गंधवहाः`: a loose speck inside the व (Nag clean). v. 63 `दीताग्निश्` confirmed (Nag दीप्ताग्निश्). v. 58 `वीरभद्रेः`, v. 47 `बहुपत्र-`, vv. 29, 37 `भाषता` confirmed.
+
+## Correction after publication (2026-12-23)
+- v. 14 `शक्त्या`, not `शक्तया` (n0272, last line but one, at 5x): the sign is the half form of the क्त ligature, without its right leg (compare the full form in
+भक्त, n0276 l. 1). No misprint. Re-pinned and rebuilt; this replaces the entries above.

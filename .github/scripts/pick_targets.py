@@ -37,12 +37,16 @@ GEMINI_LANGUAGES = {"Arcado-Cypriot Greek", "Classical K'iche'", 'Classical Tibe
 # Order of the daily "missing" sweep (2026-10-04). Audio must stay inside Google's free monthly
 # allowance, which holds only part of the backlog each month, so the sweep takes stories in the order
 # Zev asked for them ("Odyssey first"); anything not listed comes after, alphabetically.
-MISSING_PRIORITY = ["odyssey-", "slovo-", "aesop-", "ovid-met-", "pyramus-thisbe"]
+MISSING_PRIORITY = ["odyssey-", "slovo-", "aesop-"]
+# Taken after everything else: the rest of the Ovid re-voicing (Zev's US$20 limit, 2026-12-23: new texts first).
+MISSING_LAST = ("ovid-met-", "pyramus-thisbe")
 # Works whose new parts are built the moment they are pushed, ahead of the sweep (Zev, 2026-10-04).
 BUILD_ON_PUSH = ("odyssey-", "hammurabi-", "beowulf-")   # Hammurabi added 2026-10-11, Beowulf 2026-10-12
 
 
 def _priority(sid):
+    if sid.startswith(MISSING_LAST):
+        return len(MISSING_PRIORITY) + 1
     return next((n for n, p in enumerate(MISSING_PRIORITY) if sid.startswith(p)), len(MISSING_PRIORITY))
 
 
@@ -50,7 +54,7 @@ def _priority(sid):
 # takes up to REVOICE_PER_RUN stories of these works whose recorded clip texts differ from what the pins give
 # now; build_pinned.py re-makes only the changed clips, within the monthly budget and the daily pace. Empty the
 # list once the sweep reports none stale.
-REVOICE = ("odyssey-", "aesop-")
+REVOICE = ()   # paused 2026-12-23 for the US$20 limit; was ("odyssey-", "aesop-")
 REVOICE_PER_RUN = 30
 
 

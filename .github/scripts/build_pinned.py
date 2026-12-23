@@ -12,7 +12,7 @@ for the popup and as the aligner's reference), voice.txt, then runs align_wordre
 
 Usage: python3 build_pinned.py <story-id>     Env: GOOGLE_TTS_KEY
 """
-import calendar
+import calendar, datetime, zoneinfo
 import json, os, re, shutil, subprocess, sys, time, base64, urllib.request, urllib.error
 from xml.sax.saxutils import escape
 
@@ -65,7 +65,9 @@ PINNED = {
     "Old Persian": {"module": "oldpersian_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     # Old Norse (Hávamál), automatic from 2026-12-23: Zev chose the German male voice by ear in July 2026
     # (de-DE-Neural2-D); norse_g2p.py reproduces the pins of that hand-made reading.
-    "Old Norse": {"module": "norse_g2p", "voice": "de-DE-Neural2-D", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
+    # 2026-12-23: new Norse texts use de-DE-Wavenet-B, a quarter of the price (Zev). Hávamál keeps the voice in
+    # its voice.txt.
+    "Old Norse": {"module": "norse_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }
@@ -85,13 +87,15 @@ USAGE_FILE = "audio/_tts-usage.json"
 FAMILIES = ("Chirp", "Neural2", "Wavenet", "Standard")
 FREE_CHARS = {"Chirp": 1000000, "Neural2": 1000000, "Wavenet": 4000000, "Standard": 4000000}
 USD_PER_MILLION = {"Chirp": 30.0, "Neural2": 16.0, "Wavenet": 4.0, "Standard": 4.0}   # Wavenet $4/M: matches the Oct and Nov 2026 bills (Zev chose the fix, 2026-12-06)
-MONTHLY_BUDGET_USD = 40.0   # Zev, 2026-10-13: US$40 a month from November 2026
-BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 105.0}   # Oct 2026 $75 (Zev, 10-18); Dec 2026 $75 to catch up (Zev, 12-06), $105 to also re-voice all Greek (Zev, 12-06 evening)
+# Zev, 2026-12-23: at most US$20 a month on the bill. Bills run about 8% above this count (tax), and a cancelled
+# run's characters are never counted, so the count stops at $17. Raise it only on Zev's word.
+MONTHLY_BUDGET_USD = 17.0
+BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 98.0}   # Dec 2026: closed at what was already spent when voicing was paused on 12-23
 # Pacing starts in November 2026: October's raise to $75 is meant to be spent at once on the backlog.
 PACED_FROM = "2026-11"
 
 # DAILY PACING (Zev, 2026-10-13): "I don't want to publish things for 3 days and then be frozen out
-# for the rest of the month." The pinned voices (Neural2 + WaveNet, both $16/M past the free tier)
+# for the rest of the month." The pinned voices (Neural2 + WaveNet)
 # get a month's capacity of their free characters plus what the budget buys, released evenly by day:
 # by day d of a D-day month, at most capacity * d / D characters may have been sent. Unused allowance
 # carries forward within the month. A story that does not fit today is skipped and recorded under
@@ -108,11 +112,11 @@ def budget(m=None):
 # pace runs this many days ahead of the calendar in the months listed. December's 10 days let the
 # ~19M-character backlog finish in about a week and still leave a quarter of the month's capacity for
 # new texts after it. Months not listed keep the plain even pace.
-PACE_LEAD_DAYS = {"2026-12": 10}
+PACE_LEAD_DAYS = {}
 
 
 def paced_allowance():
-    t = time.gmtime()
+    t = _now()
     days = calendar.monthrange(t.tm_year, t.tm_mon)[1]
     cap = sum(FREE_CHARS[f] for f in PACED_FAMILIES) + budget() * 1e6 / USD_PER_MILLION["Wavenet"]
     return int(cap * min(1.0, (t.tm_mday + PACE_LEAD_DAYS.get(_month(), 0)) / days))
@@ -133,8 +137,13 @@ def _family(voice):
     return next((f for f in FAMILIES if f in voice), voice)
 
 
+def _now():
+    """Google's billing months and free allowances turn over at midnight Pacific time, not UTC."""
+    return datetime.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles")).timetuple()
+
+
 def _month():
-    return time.strftime("%Y-%m", time.gmtime())
+    return time.strftime("%Y-%m", _now())
 
 
 def _usage():
@@ -145,7 +154,7 @@ def _usage():
 
 
 def _charge(voice, n):
-    u = _usage(); m = time.strftime("%Y-%m", time.gmtime())
+    u = _usage(); m = _month()
     fam = u.setdefault(_family(voice), {}); fam[m] = fam.get(m, 0) + n
     os.makedirs(os.path.dirname(USAGE_FILE), exist_ok=True)
     json.dump(u, open(USAGE_FILE, "w", encoding="utf-8"), indent=1, sort_keys=True)

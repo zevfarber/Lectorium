@@ -4168,3 +4168,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1417L19 لنفسه is ambiguous ('of' or 'for Himself'); the note gives both.
 - Looked up on review: every Qurʾān reference in the notes; Ibn Kathīr on sura 1, for the ruling on seeking refuge and for Ibn ʿAbbās's report, whose chain he calls weak. From memory: the date of Nāfiʿ of Medina's death, and that some held Joseph's brothers to have become prophets.
 - Nothing waits on the owner. Night 447 (from P1418L20) is next.
+
+## Night 447 (P1418L20–P1420L12, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page; no misprint corrected.
+- P1419L21 اَيَّا مَا: one stroke where Qurʾān 17:110 has tanwīn. Kept, with a note; the letters are the same, so `emend.json` cannot carry it.
+- P1419L22 quotes Qurʾān 2:163 without its opening 'and', and الهَ without its first vowel. Kept, with a note.
+- P1419L10 فكتب is read kutiba, 'was written'; kataba, 'He wrote', is possible, and the note says so.
+- The sayings on the sick man, the shaking Throne, the three dangers and the man at the Judgement: no source found, and the notes claim none.
+- Looked up: every Qurʾān reference in the notes; 'In Your name, O God' as the Meccan heading (the reports of al-Ḥudaybiya); 2:278 called the verse of usury (Ibn Taymiyya). By the drafter: al-Bukhārī 4922 and 4544, al-Qurṭubī on sura 1, and, through modern pages, Muslim 3024 and the reasons for the ninth sura's missing opening. From memory: twenty-three years as the usual figure.
+- Nothing waits on the owner. Night 448 (from P1420L13) is next.

@@ -1,0 +1,331 @@
+{
+ "story": "kebra-nagast-ch87",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 35,
+ "generated": "2026-12-23T11:24:09Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1531,
+   "heard": "On se retrouve à la prochaine vidéo !",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰማንያ ወሰብዐቱ ፡ ኀበ ፡ መሐሉ ፡ መኳንንተ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1248,
+   "heard": "Le plus important est que l'on puisse bien s'occuper de l'enquête de l'État,  et que l'on puisse s'occuper de l'enquête de l'État,  et que l'on puisse s'occuper de l'État,",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወትቤሎሙ ፡ ለመኳንንቲሃ ፡ በሉኬ ፡ መሐሉ ፡ በጽዮን ፡ ሰማያዊት ፡ ከመ ፡ ኢታንግሡ ፡ አንስተ ፡ ውስተ ፡ መንበረ ፡ መንግሥተ ፡ ኢትዮጵያ ፡ ዘእንበለ ፡ ዘርኡ ፡ ለዳዊት ፡ ወልደ ፡ ሰሎሞን ፡ ንጉሥ ፡ ተባዕተ ፡ እስከ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1507,
+   "heard": "et étangues-vous à l'instance de l'Allem-Allem.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወኢታንግሡ ፡ አንስተ ፡ እስከ ፡ ለዓለመ ፡ ዓለም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1493,
+   "heard": "Et il ne faut pas qu'on se fasse de la maison,  et qu'on se fasse de la maison,  et qu'on se fasse de la maison.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወመሐሉ ፡ ኵሎሙ ፡ ዐበይተ ፡ ቤተ ፡ ንጉሥ ፡ ወመኳንንት ፡ ወመማክርት ፡ ወመገብት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "C'est le mode de la justice pour que vous puissions se bomber, pour que vous puissions se faire parler d'Ottawa, et de la saison pour qu'il n'y ait pas d'humour.  Je ne sais pas pourquoi n'a-t-il d'hiver ce immeuble du tunnel qui est de l'ensemble des pays ?  Si la striage de l'Ottawa est de nez, il ne peut pas être assigné au handler de l'Ottawa.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወአምሐልዎሙ ፡ ኤልምያስ ፡ ወአዛርያስ ፡ ሊቀ ፡ ካህናት ፡ ወሊቀ ፡ ዲያቆናት ፡ ወሐደሱ ፡ መንግሥተ ፡ ወገብሩ ፡ ሕገ ፡ ደቂቀ ፡ ኀይለ ፡ እስራኤል ፡ ምስለ ፡ ንጉሦሙ ፡ ዳዊት ፡ በውስተ ፡ ደብተራ ፡ ስምዕ ፡ ወተሐደሰት ፡ መንግሥት ። ወበርሀ ፡ አልባበ ፡ ሰብእ ፡ በርእየ ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወገደፉ ፡ ጣዖቶሙ ፡ ሕዝበ ፡ ኢትዮጵያ ፡ ወአምለኩ ፡ ፈጣሪሆሙ ፡ ለዘ ፡ ገብሮሙ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1374,
+   "heard": "Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ኀደጉ ፡ ምግባራቲሆሙ ፡ ሰብአ ፡ ኢትዮጵያ ፡ ወአፍቀሩ ፡ ጽድቀ ፡ ወርትዐ ፡ ዘያፈቅር ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Il y a des choses qui se sont mis à l'envers de la vie, mais il y a aussi des choses qui se sont mis à l'envers de la vie.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ኀደጉ ፡ ዝሙቶሙ ፡ ዘትካት ፡ ወአፍቀሩ ፡ ንጽሐ ፡ በውስተ ፡ ትዕይንት ፡ ዘርእዮተ ፡ ጽዮን ፡ ሰማያዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "Sous-titres par Sainte-Marie  Merci beaucoup  Et à bientôt",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ኀደጉ ፡ ማሪተ ፡ ወሰገለ ፡ ወአፍቀሩ ፡ ንስሓ ፡ ወአንብዐ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1452,
+   "heard": "mais il n'y a pas de soucis et il n'y a pas de soucis.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ኀደጉ ፡ ተጠይሮ ፡ ወአጣዕዎ ፡ ወገብኡ ፡ ለሰሚዕ ፡ ወለሠዊዕ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Ce qui est très important pour nous, c'est qu'on peut nous rappeler de la vérité.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ኀደጉ ፡ ተውኔተ ፡ አማልክት ፡ ዘአጋንንት ፡ ወአፍቀሩ ፡ ተቀንዮ ፡ ወሰብሖ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Il s'agit de la salle de Dieu et de la salle de Dieu.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ኀስራ ፡ አዋልደ ፡ ኢየሩሳሌም ፡ ወከብራ ፡ አዋልደ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1512,
+   "heard": "Taccazat ou alat taeouda ou attafasat ou alat taeutbia",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ተከዘት ፡ ወለተ ፡ ይሁዳ ፡ ወተፈሥሐት ፡ ወለተ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Tafasad Baratopia, Wattakadzad Barali Banus",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ተፈሥሐ ፡ አድባረ ፡ ኢትዮጵያ ፡ ወተከዛ ፡ አድባረ ፡ ሊባኖስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1278,
+   "heard": "Batagot, Wagon, Fawad, Tahari, Ethiopia, Taman, Israel",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "በጣዖት ፡ ወግልፈዋት ፡ ተኀርዩ ፡ ሕዝበ ፡ ኢትዮጵያ ፡ ወተመነኑ ፡ ሕዝበ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "T'as mené la mère de son grand-mère et de sa mère de son grand-mère.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ተመነና ፡ አዋልደ ፡ ጽዮን ፡ ወከብራ ፡ አዋልደ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1282,
+   "heard": "Les gens ont été éthiopéens.  Les gens ont été éthiopéens.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ኀስሩ ፡ አእሩገ ፡ እስራኤል ፡ ወከብሩ ፡ አእሩገ ፡ ኢትዮጵያ ። እስመ ፡ እግዚኣብሔር ፡ ተወክፎሙ ፡ ለግዱፋን ፡ ሕዝብ ፡ ወመነኖሙ ፡ ለእስራኤል ፡ በእንተ ፡ ዘተንሥአት ፡ ጽዮን ፡ እምኔሆሙ ፡ ወመጽአት ፡ ውስተ ፡ ብሔረ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Le nom de la chambre de l'État est le nom de la chambre de l'État.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኀበ ፡ ሠምረ ፡ እግዚኣብሔር ፡ ተኀድር ፡ ጽዮን ፡ ማኅደራ ፡ ወኀበሰ ፡ ኢሠምረ ፡ ኢተኀድር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1275,
+   "heard": "Et alors ?  Je ne me souviens pas.  Je suis d'accord.  Je ne suis pas d'accord.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "እስመ ፡ ለሊሁ ፡ ኬንያሃ ፡ ገባሪሃ ፡ ወሐናጺሃ ፡ እግዚኣብሔር ፡ ኄር ፡ በውስተ ፡ ጽርሐ ፡ መቅደሱ ፡ ለማኅደረ ፡ ስብሐቲሁ ፡ ምስለ ፡ ወልዱ ፡ ወመንፈሱ ፡ ቅዱስ ፡ እስከ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Et il a été réveillé à l'église de la France,  et a été réveillé à l'église de la France,  et a été réveillé à l'église de la France,",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወወሀበት ፡ ንግሥተ ፡ ኢትዮጵያ ፡ መከዳ ፡ መንግሥተ ፡ ለወልዳ ፡ ዳዊት ፡ ወልደ ፡ ሰሎሞን ፡ ንጉሠ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1256,
+   "heard": "Le plus important est que le revoir et que le plus important est de se réparer.  Si un pasteur ne peut faire pas tane chose, on ne peut pas avoir des interdiction.  Le plus important est que le revoir et la réparer n'en est pas racontée.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወትቤሎ ፡ ንሣእ ፡ ወሀብኩከ ፡ ወአንገሥኩ ፡ ዘእግዚኣብሔር ፡ አንገሠ ፡ ወኀረይኩ ፡ ዘእግዚኣብሔር ፡ ኀረየ ፡ ቀዋሚሃ ፡ ለደብተራሁ ፡ ወሠመርኩ ፡ ዘእግዚኣብሔር ፡ ሠምረ ፡ ላእከ ፡ ታቦተ ፡ ኪዳኑ ፡ ወሕጉ ፡ ወአዕበይኩ ፡ ዘእግዚኣብሔር ፡ አዕበየ ፡ መጋቤ ፡ ለአቤራቲሁ ፡ ወአክበርኩ ፡ ዘእግዚኣብሔር ፡ አክበረ ፡ ወሃቤ ፡ ሲሳይ ፡ ለእጓለ ፡ ማውታ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1264,
+   "heard": "Je vous avais aimé la vidéo pour plus d'un an .  Sous-titres réalisés par la communauté d'Amara.org",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ ንጉሥ ፡ ወቀነተ ፡ ዘይትዐጸፍ ፡ ወሰገደ ፡ ለእሙ ፡ ወይቤላ ፡ ንግሥትሰ ፡ አንቲ ፡ እግዝእትየ ፡ ወአነ ፡ እትለአክ ፡ በኀበ ፡ ኵሉ ፡ ዘአዘዝክኒ ፡ እመሂ ፡ ለሞት ፡ ወእመሂ ፡ ለሕይወት ፡ ኀበ ፡ ፈነውክኒ ፡ እትፌነው ፡ ወኀበ ፡ ለአክኒ ፡ እትለአክ ፡ ወኵሎ ፡ ዘአዘዝክኒ ፡ እገብር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Merci beaucoup à mes cas.. J'ai",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "እስመ ፡ አንቲ ፡ ርእስ ፡ ወአነ ፡ እግር ፡ ወአንቲ ፡ እግዝእት ፡ ወአነ ፡ ገብር ፡ ለኪ ፡ ወኵሉ ፡ ይትገበር ፡ በቃልኪ ፡ ወአልቦ ፡ ዘይትዐደው ፡ እምትእዛዝኪ ፡ ወእገብር ፡ ኵሎ ፡ ዘፈቀድኪ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1385,
+   "heard": "Je vais vous demander ce que vous avez fait avec l'Israël.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወባሕቱ ፡ ጸልዪ ፡ ላዕሌየ ፡ ከመ ፡ ያድኅነኒ ፡ እመዐቱ ፡ አምላከ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1582,
+   "heard": "Le soleil ne peut pas être le plus rapide et le plus dur.  Je vais aller voir ce que je peux faire pour le plus grand.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "እስመ ፡ ይትመዐዕ ፡ ይቤሉነ ፡ ለእመ ፡ ኢያርታዕነ ፡ ልበነ ፡ ለገቢረ ፡ ፈቃዱ ፡ ወኢያሠነይነ ፡ በኵሉ ፡ ትእዛዙ ፡ ለጽዮን ፡ ማኅደረ ፡ ስብሐቲሁ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1388,
+   "heard": "Les seins et les moules sont comme les n'esthètes,  et on a des visages, et on a des enfants, et on a des enfants.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "እስመ ፡ መልአከ ፡ ኀይሉ ፡ ምስሌነ ፡ ዘመገበነ ፡ ወአብጽሐነ ፡ ዝየ ፡ ወኢይትፈለጥ ፡ ወኢይትአተት ፡ እምኔነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Et il y a une saison au lieu de me dire que c'est moi qui suis le maire de la maison,  et que je suis le maire de la maison, et que je suis le maire de la maison.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ስምዒ ፡ ኦእግዝእትየ ፡ ለእመ ፡ አሠነይነ ፡ ወገበርነ ፡ ፈቃዶ ፡ አነ ፡ ወእለ ፡ እምድኅሬየ ፡ ይነብር ፡ እግዚኣብሔር ፡ ምስሌነ ፡ ወየዐቅበነ ፡ እምነ ፡ ኵሉ ፡ እኩይ ፡ ወእምእደ ፡ ፀርነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1264,
+   "heard": "Mais si on ne va pas, on va faire des choses à l'enfant.  On peut avoir des choses à l'enfant, elle peut avoir des choses à l'enfant.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወእመሰ ፡ ኢያርታዕነ ፡ ልበነ ፡ ኀቤሁ ፡ ይትመዐዐነ ፡ ወይመይጥ ፡ ገጾ ፡ እምኔነ ፡ ወይቀሥፈነ ፡ ወይትሐበለዩነ ፡ ጸላእትነ ፡ ወይመጽአነ ፡ ፍርሀት ፡ ወረዓድ ፡ እምኀበ ፡ ኢተሐዘብነ ፡ ወይትነሥኡ ፡ ላዕሌነ ፡ ወይጸብዑነ ፡ አጽባአ ፡ ወያጠፍኡነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1264,
+   "heard": "Il n'y a pas de problème avec la situation de l'économie,  mais il y a des problèmes avec la situation de l'économie.  Il y a des problèmes avec la situation de l'économie.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወለእመሰ ፡ ገበርነ ፡ ፈቃደ ፡ እግዚኣብሔር ፡ ወአሠነይነ ፡ ግብራ ፡ ለጽዮን ፡ ንከውን ፡ ኄራን ፡ ወአልቦ ፡ ዘይክል ፡ አሕሥሞ ፡ ላዕሌነ ፡ በደብረ ፡ መቅደሱ ፡ እንዘ ፡ ሀለወት ፡ ማኅደሩ ፡ ምስሌነ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1332,
+   "heard": "Mais je ne sais pas si tout le monde en fait un coup, et que ce soit un coup d'exécuté, ce que je veux dire, c'est que le monde a un coup d'exécuté, et que ce soit un coup d'exécuté, et que ce soit un coup d'exécuté.",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወነዋ ፡ ዘአምጻእነ ፡ ጽሑፍ ፡ ምስሌነ ፡ ኵሉ ፡ ሕገ ፡ መንግሥት ፡ ወትእዛዘ ፡ እግዚኣብሔር ፡ ዘነገረነ ፡ ሰዶቅ ፡ ሊቀ ፡ ካህናት ፡ አመ ፡ ይቀብአኒ ፡ ቅብአ ፡ መንግሥት ፡ በውስተ ፡ ቤተ ፡ መቅደሱ ፡ ለእግዚኣብሔር ፡ እንዘ ፡ ውስተ ፡ እዴሁ ፡ ቀርነ ፡ ቅብአ ፡ ዕፍረት ፡ ዘክህነት ፡ ወዘመንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.127,
+   "heard": "Et je vous remercie pour la fin de cette vidéo.  Je vous remercie pour la fin de cette vidéo.  Je vous remercie pour la fin de cette vidéo.",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "ወገብሩ ፡ ለነ ፡ ዘበሕጉ ፡ ወተቀባእነ ፡ አዛርያስ ፡ ለክህነት ፡ ወአነ ፡ ለመንግሥት ፡ ወአልምያስ ፡ አፈ ፡ እግዚኣብሔር ፡ ዐቃቤ ፡ ሕግ ፡ ዘውእቱ ፡ ዐቃቢሃ ፡ ለጽዮን ፡ ወእዘኒሁ ፡ ለንጉሥ ፡ በኵሉ ፡ ፍኖተ ፡ ጽድቅ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1295,
+   "heard": "Et pour l'instant, tout ce que vous avez en preuve est en train de faire en sorte que vous puissiez être venu.",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወአዘዙኒ ፡ ከመ ፡ አልቦ ፡ ዘእገብር ፡ ዘእንበለ ፡ በምክሮሙ ፡ ወአቀሙነ ፡ ቅድመ ፡ ንጉሥ ፡ ወቅድመ ፡ ሊቃውንተ ፡ እስራኤል ፡ ወኵሉ ፡ ሕዝብ ፡ ይሰምዕ ፡ እንዘ ፡ ይኤዝዘነ ፡ ሰዶቅ ፡ ካህን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Et pour les gens qui ont pu se faire de cette façon, les gens ont pu s'occuper de l'occurrence et de l'expérience des chansons.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ወተነፍኀ ፡ ኢዮብልዮስ ፡ ወኣርጋኖን ፡ ወቃለ ፡ ዕንዚራቲሆሙ ፡ ወብዕዛቲሆሙ ፡ ወድምፀ ፡ ጽራኃቲሆሙ ፡ ዘተገብረ ፡ አሜሃ ፡ በአናቅጺሃ ፡ ለኢየሩሳሌም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.159,
+   "heard": "Mentez le nez, il n'y a pas de nez !",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ምንተ ፡ እነግረክሙ ፡ ለእለ ፡ ሀለውክሙ ፡ ዝየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1529,
+   "heard": "On ne peut pas dire que tu es un homme, mais que tu es un homme, et que tu es un homme.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "እስመ ፡ መሰለነ ፡ ምድር ፡ ዘታድለቀልቅ ፡ እስከ ፡ መሠረታቲሃ ፡ ወሰማይኒ ፡ ዘያንጐደጕድ ፡ በመልዕልቴነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1566,
+   "heard": "et le bénéficiaire de l'Assemblée du Royaume-Uni.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወልብኒ ፡ ትርዕድ ፡ ምስለ ፡ ብረኪሃ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

@@ -1,0 +1,178 @@
+{
+ "story": "kebra-nagast-ch88",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 18,
+ "generated": "2026-12-23T11:33:06Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1502,
+   "heard": "Samania was samantuhabazinawala muzaqam an gaso.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ሰማንያ ወሰመንቱ ፡ ኀበ ፡ ዜነዋ ፡ ለእሙ ፡ ዘከመ ፡ አንገሥዎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Et je veux que tu puisses me dire que tu es un homme qui a une main pour moi et que tu es un homme qui a une main pour moi.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ አርመሙ ፡ እሉ ፡ ተንሥአ ፡ ካህን ፡ ዘይኤዝዘነ ፡ ዘምስለ ፡ ፍርሀተ ፡ እግዚኣብሔር ፡ ወአንብዕ ፡ እንዘ ፡ ትርዕድ ፡ ከርሥነ ፡ ወትውኅዝ ፡ አንብዕነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1369,
+   "heard": "On se met à l'aise à la place de la paix et on se met à l'aise à la place de l'église.  On se met à l'aise à l'aise à la place de l'église.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ውስተ ፡ ልብነ ፡ በአማንኬ ፡ ወኢኮነ ፡ ሐሰተ ፡ ህልው ፡ እግዚኣብሔር ፡ ወይነብር ፡ ውስተ ፡ ትእዛዙ ፡ ወነጊረ ፡ ትእዛዙ ፡ ኢያአትት ፡ እምእለ ፡ ያፈቅርዎ ፡ ወየዐቅቡ ፡ ትእዛዞ ፡ ይሄሉ ፡ ወትረ ፡ ምስሌሆሙ ። ወይእዜኒአ ፡ ስምዕዮሙአ ፡ እሉ ፡ መላህቅት ፡ ወደቂቀ ፡ ኀያላነ ፡ እስራኤል ፡ ዘአምጽኡ ፡ ኵነኔ ፡ ወፍትሐ ፡ ዘጸሐፉ ፡ በቅድመ ፡ ንጉሥ ፡ ሰሎሞን ፡ ወወሀቡነ ፡ ከመ ፡ ኢንትገሐሥ ፡ ኢለየማን ፡ ወኢለፀጋም ፡ እምዘ ፡ አዘዙነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1349,
+   "heard": "Mais il n'est pas là où nous avons la chance d'avoir le courage et d'avoir le courage de faire le travail et de faire le travail.  Il n'est pas là où nous avons la chance d'avoir le courage et de faire le travail.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይቤሉነ ፡ ወአለበዉነ ፡ ከመ ፡ ነሣእነ ፡ ሞተ ፡ ወሕይወተ ፡ ወከመ ፡ ብእሲ ፡ ዘቦቱ ፡ ውስተ ፡ ፀጋሙ ፡ እሳት ፡ ወውስተ ፡ የማኑ ፡ ማይ ፡ ወኀበ ፡ ይፈቅድ ፡ ይወዲ ፡ እዴሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "Je n'ai pas pu faire de la même chose, mais je n'ai pas pu faire de la même chose, mais je n'ai pas pu faire de la même chose.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "እስመ ፡ መቅሠፍት ፡ ወሕይወት ፡ ጽሑፍ ፡ ውስቴቱ ፡ ለእለ ፡ ገብርዋ ፡ ለእኪት ፡ መቅሠፍት ፡ ወለእለ ፡ ገብርዋ ፡ ለሠናይት ፡ ሕይወት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1274,
+   "heard": "Vous pouvez le faire à l'hôtel de l'amitié, mais vous pouvez aussi le faire à l'hôtel de l'hôtel de l'hôtel.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወአውፅኡ ፡ ኤልምያስ ፡ ወአዛርያስ ፡ ይእቲ ፡ መጽሐፈ ፡ እንተ ፡ ተጽሕፈት ፡ በቅድመ ፡ እግዚኣብሔር ፡ ወበቅድመ ፡ ንጉሠ ፡ እስራኤል ፡ ወአንበብዋ ፡ በቅድመ ፡ መክዳ ፡ ወበቅድመ ፡ ዐበይተ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1329,
+   "heard": "Le plus important est que l'on puisse se réagir et que l'on puisse se réagir.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ሰምዑ ፡ ዘንተ ፡ ቃላተ ፡ ሰገዱ ፡ ለእግዚኣብሔር ፡ ኵሎሙ ፡ እለ ፡ ውስተ ፡ ዐውድ ፡ ንኡሶሙ ፡ ወዐቢዮሙ ፡ ወገነዩ ፡ ወሰብሑ ፡ ለእግዚኣብሔር ፡ ለዘ ፡ አስምዖሙ ፡ ዘንተ ፡ ቃለ ፡ ወወሀቦሙ ፡ ዘንተ ፡ ትእዛዘ ፡ ከመ ፡ ይግበሩ ፡ ፍትሐ ፡ ወኵነኔሁ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1337,
+   "heard": "On sait que le roulant d'église ne peut pas se faire cuire pendant la nuit.  Une fois que le roulant n'a pas été cu powerful,  il est encore plus important de se occuper.  Il n'a pas de l'esprit et de l'esprit entrain d'onir et de sa relation avec la Chambre.  Il n'a pas d'église pour tout.  Et d'etats sont bien puissants.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ረሰዮሙ ፡ ሰብአ ፡ ቤቱ ፡ እስመ ፡ ሀለወት ፡ ጽዮን ፡ ማእከሌሆሙ ፡ ወማኅደረ ፡ ስብሐቲሁ ፡ ለእግዚኣብሔር ፡ እንተ ፡ ታድኅኖሙ ፡ እምኵሉ ፡ እኩይ ፡ ወትባርክ ፡ ፍሬ ፡ ምድሮሙ ፡ ወታበዝኅ ፡ እንስሳሆሙ ፡ ወትባርክ ፡ አንቅዕተ ፡ ማያቲሆሙ ፡ ወትባርክ ፡ ተግባሮሙ ፡ ወፍሬ ፡ አትክልቲሆሙ ፡ ወታልህቅ ፡ ውሉዶሙ ፡ ወተዐቅብ ፡ ርሡኣኒሆሙ ፡ ወትከውኖሙ ፡ ፍጽመ ፡ ወኳላ ፡ ኀበ ፡ ኵሉ ፡ ዘኀደሩ ፡ ወይመውኡ ፡ ፀሮሙ ፡ በኵሉ ፡ ኀበ ፡ ሖሩ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1596,
+   "heard": "et tu fassous couloumous sabayi tyubya.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወተፈሥሑ ፡ ኵሎሙ ፡ ሰብአ ፡ ኢትዮጵያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "On ne peut pas faire des choses comme ça, mais on peut faire des choses comme ça.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንግሥትኒ ፡ ትቤሎ ፡ ለወልዳ ፡ ወልድየ ፡ ወሀበከ ፡ እግዚኣብሔር ፡ ርትዐ ፡ ወሖር ፡ ባቲ ፡ ወኢትትገሐሥ ፡ ኢለየማን ፡ ወኢለፀጋም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.134,
+   "heard": "Et je vous remercie de vous dire que le nom de la vidéo n'est pas un nom de l'article et que l'on se met à l'étranger.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወአፍቅር ፡ እግዚኣብሔር ፡ አምላክከ ፡ እስመ ፡ መሓሪ ፡ ውእቱ ፡ ለየዋሃን ፡ እስመ ፡ እምትእዛዙ ፡ ይትዐወቅ ፡ ፍኖቱ ፡ ወእምአምርሕተ ፡ ነገሩ ፡ ይትአመር ፡ ኂሩቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "et les gens qui ont été mis à la place de la maisonnée et de leur âme et de leur âme et de leur âme,  et de leur âme et de leur âme, et de leur âme et de leur âme,",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወተመይጠት ፡ ኀቤሆሙ ፡ ለኤልምያስ ፡ ወአዛርያ ፡ ወለኵሎሙ ፡ ኀያላነ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1273,
+   "heard": "Je vous remercie de vous dire que je suis très heureux de vous donner une petite vidéo sur ce sujet.  Je vous remercie de vous donner une petite vidéo sur ce sujet.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "አንትሙ ፡ ዕቀብዎ ፡ ወመሀርዎ ፡ ፍኖተ ፡ ለመንግሥተ ፡ እግዚኣብሔር ፡ ወአክብሮታ ፡ ለጽዮን ፡ እግዝእትነ ፡ ወለኵሉ ፡ ዘኢታፈቅር ፡ እግዝእትነ ፡ ኢንግበር ፡ ንግሩነ ፡ በአስተጠናቅቆ ፡ ለዓለም ፡ ለትውልደ ፡ ትውልድ ፡ ከመ ፡ ኢትትመዐዐነ ፡ ለእመ ፡ ኢያሠነይነ ፡ ግብራ ፡ ወእግዚኣብሔርኒ ፡ ከመ ፡ ይኅድር ፡ ምስሌነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1216,
+   "heard": "La Hunainie a toujours tenté de rentrer dans la salle de la salle de la Salla,  un des inefficientes de la salle d'or mais il n'a pas travaillé dans la salle de la salle.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወአንተኒ ፡ ኦወልድየ ፡ ስማዕ ፡ ቃለ ፡ አበዊከ ፡ ወሖር ፡ በምክሮሙ ፡ ኢያእብድከ ፡ ስታይ ፡ ወኢአንስት ፡ ወኢአስተምክሖ ፡ አልባስ ፡ ወአልጕሞ ፡ አፍራስ ፡ ኢነጽሮ ፡ ንዋየ ፡ ሐቅል ፡ ዘቅድም ፡ ወዘድኅር ፡ አላ ፡ ይኩን ፡ ትውክልትከ ፡ በእግዚኣብሔር ፡ ወበጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ፈጣሪከ ፡ ከመ ፡ ትማዕ ፡ ፀርከ ፡ ወይብዛኅ ፡ ዘርእከ ፡ በዲበ ፡ ምድር ፡ ወይግረሩ ፡ ጸላእትከ ፡ ወፀርከ ፡ ዘቅሩብ ፡ ወዘርሑቅ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1288,
+   "heard": "Le premier jour de la Sénégalité de l'Irmité est sa saison.  Le premier jour de la Sénégalité de l'Irmité est sa saison.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወእሙንቱኒ ፡ ደቂቀ ፡ ኀይል ፡ አውሥኡ ፡ በአሐዱ ፡ ቃል ፡ ወይቤሉ ፡ ንሕነሰ ፡ እግዝእትነ ፡ ምስሌክሙ ፡ ኵሎ ፡ ጊዜ ፡ ወንዜከሮ ፡ ለእግዚእ ፡ ንጉሥ ፡ ናሁ ፡ ዘጽሑፍ ፡ ወገቢርሰ ፡ እንዘ ፡ አምላከ ፡ እስራኤል ፡ ይከውኖ ፡ ረዳኤ ፡ ወነገረ ፡ እሙ ፡ ይሰምዕ ፡ ወንንግሮ ፡ ፍኖታ ፡ ለምግባረ ፡ ሠናይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1376,
+   "heard": "Et puis, on va s'occuper de ce qu'on a fait.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "እስመ ፡ አልቦ ፡ ዘይትረከብ ፡ በዝ ፡ መዋዕል ፡ በጥበብ ፡ ዘእንበለ ፡ እግዚእነ ፡ ንጉሥ ፡ ዘከማኪ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1255,
+   "heard": "Le Sahab a dit que le pays n'a pas pu être le même que le pays qui a été le même.  Il a dit que le pays n'a pas pu être le même, mais il a dit qu'il a eu une grande chance de faire une grande baisse de la ville.  Il a dit que le pays n'a pas pu être le même.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ሰሐብክነ ፡ ዝየ ፡ ከመ ፡ አግብርትኪ ፡ ምስለ ፡ እግዝእትነ ፡ ጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ አምላክነ ፡ በከመ ፡ ይስሕብዎ ፡ ለገመል ፡ ዘጽዑን ፡ ንዋየ ፡ ክብር ፡ በንስቲት ፡ ቀጢን ፡ ፈትለ ፡ ኢዊጥ ፡ እንተ ፡ ኢትትበተክ ፡ ዲበ ፡ አንፉ ፡ ዝማማት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "Et j'ai달�is ce que je veux tu ne veux pas de mes pardonnements,  mais aussi de mes faits envers tous les pays.  Je pense à ce que tu as convaincé et que je veux te contrôler de toutes mes activités.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ኢትትሀየዩነ ፡ ወኢትረስዩነ ፡ ከመ ፡ ነግድ ፡ ባዕድ ፡ አላ ፡ ረስዩነ ፡ ከመ ፡ አግብርቲክሙ ፡ እለ ፡ የኀፅቡ ፡ እገሪክሙ ፡ እስመ ፡ ንሕነሰ ፡ እመኒ ፡ ሞትነ ፡ ወእመኒ ፡ ሐየውነ ፡ ምስሌክሙ ፡ ወአልብነ ፡ ተስፋ ፡ ውስተ ፡ ብሔረ ፡ ሙላድነ ፡ ዘእንበለ ፡ ኀቤክሙ ፡ ወእግዝእትነ ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ፡ ማኅደረ ፡ ስብሐቲሁ ፡ ለእግዚኣብሔር ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

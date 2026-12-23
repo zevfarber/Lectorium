@@ -241,3 +241,7 @@
   Irregular, told in the note: v. 7 महावीरो before t; v. 51 सगणश् for a plural; v. 54 yāvat twice.
   Run together or wrongly divided: vv. 10, 14, 26, 29, 32, 36, 42, 43, 44, 46, 50, 52 (not all told in the notes).
   Sense uncertain: v. 33 second line, marked "[?]" (the print's footnote supplies पापीयान्); v. 13 question or statement; v. 32 the reach of न.
+- 2026-12-23 · shiva-purana-049 (Kumāra 10): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 1 पदाम्वुजौ → पदाम्बुजौ; v. 36 कुंमारस्य → कुमारस्य; v. 39 मुंनीश्वर → मुनीश्वर; v. 52 जगामाथं → जगामाथ; colophon चतुर्थ → चतुर्थे. The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 10 चिच्छिदुः for a dual; v. 13 सांत्वयन् with a feminine; v. 38 जिजीषवः; v. 41 an accusative with no verb ("having seen" supplied in brackets); v. 45 तुषितां.
+  Run together: vv. 10 (not in the note), 15, 16, 21. Dots read as specks: vv. 15 (the least certain), 33, 36, 42.
+  Sense uncertain, marked "[?]": v. 7 वैतालिकं, खेचरकं, पापं तं (taken as names of magic arts); v. 8 अन्योन्यं साधकौ.

@@ -1,0 +1,49 @@
+{
+ "story": "zmey-i-tsygan",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 89,
+ "generated": "2026-12-23T20:02:44Z",
+ "status": "residue",
+ "rerolled": [
+  28,
+  35,
+  36,
+  54,
+  69
+ ],
+ "failed": [
+  {
+   "wer": 0.5,
+   "cpc": 0.1377,
+   "heard": "Эй, Кайты! Много затеваешь?",
+   "fail": true,
+   "i": 61,
+   "rerolls": 3,
+   "said": "«Экой ты! много затеваешь!"
+  },
+  {
+   "wer": 0.4,
+   "cpc": 0.0928,
+   "heard": "Что покопать, надо много времени.",
+   "fail": true,
+   "i": 62,
+   "rerolls": 3,
+   "said": "Чтоб окопать, надо много времени.»"
+  },
+  {
+   "wer": 0.6,
+   "cpc": 0.1244,
+   "heard": "Змеи из повозки добежать",
+   "fail": true,
+   "i": 87,
+   "rerolls": 3,
+   "said": "Змей из повозки да бежать;"
+  }
+ ],
+ "residuePct": 3.37
+}

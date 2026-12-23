@@ -56,3 +56,8 @@
 - 2026-12-23, part 12, 321.5 (unit 1): published as printed, watoⁿʻhwĕñejiāˊteʼ, with the note, because the check requires the pinned text (README rule 5b). Nothing needed from you.
 - 2026-12-23, part 12, units 19, 39 and 58 (322.12, 324.9–10, 326.4–5): the Mohawk does not say whose human being is meant, whether Flint's man is "as white as" or "whiter than" the Sapling's, or which brother made
   the second woman. The English leaves these open and the notes say so. Nothing needed from you.
+- 2026-12-23, part 14, the letter check: two letters were added to the list the established-text check accepts (ALLOWED in hooks.py, and conventions.md, "The letters"): à
+  (333.5 àˊtatoⁿʻ) and î (339.6, the second kāˊtîʼ). Both readers found them in the print, and they were looked at again on the page images of both copies before the change. The decision was
+  taken by the project's coordinator during your extra runs, not by you. Nothing else in the check changed; other foreign letters are still refused, and parts 01–12 pass as before with the
+  same sha256. To reverse it: take the two letters out of ALLOWED and the line out of conventions.md, print a and ĭ in those two words (text, units and glossary) with a note, and
+  pin part 14 again. Nothing needed from you unless you disagree.

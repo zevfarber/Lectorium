@@ -4495,3 +4495,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and named in the notes: verse اللَّهُ, بِوَصْلَةٍ, الْكُرْبُ, تَغَلّقٍ, فَقَلْتُ, بالرَّحِيْلِ, غَيْر.
 - Not looked up: patricius, qarīḥa as a well’s first water, the bar on a non-Muslim guardian, the origin of mīl. No older source found for the tale, no author for the verses.
 - Nothing waits on the owner. Night 476 (from P1476L18) is next.
+
+## Night 476 (P1476L18–P1478L17, drafted and reviewed 2026-12-23, unattended)
+
+- `part` says ‘continued’, not ‘ends’: Night 477 opens by repeating the feast and closes the tale (P1478L19–P1479L07).
+- P1477L08 نعِمْ (kasra under the ʿayn and sukūn over the m, both plain on the scan) is read niʿma, ‘how good is what you said’; naʿam, ‘yes’, is named in the note. The word comes again at P1481L13.
+- Our readings: تبع النصاري as tabaʿ, a noun, ‘the Christians’ pursuit’; that the horses heard were the angels’ (the text does not say so, and the note says ‘it seems’); خفيفة of a sura as ‘short’.
+- The dawn prayer is prayed twice, and ‘when dawn broke’ has no main clause: said in the note.
+- Kept as printed and named in the notes: verse مُدَى, مُحَتَاجُ, عْنِدَكَ, مَحَجْوُبٌ, فَرِّجَ, حَاجَتِي; joined يخطوباعا, لاتخف, ولاتحزن; النصاري.
+- Not looked up: suras 4 and 6 among the longest, ghalas, the folding-up of the earth for the friends of God. No older source found for the tale, no author for the verses.
+- Nothing waits on the owner. Night 477 (from P1478L18) is next.

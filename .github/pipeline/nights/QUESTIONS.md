@@ -4041,3 +4041,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The tale has no heading but ومما يحكى. The Arabic title is the running title of P1399. The English title names Tawaddud, who enters in Night 437 and is first named in the running titles of the later pages (P1404 on).
 - The romanisation has li-al- throughout, as the house rule says; Nights 432, 434 and 435 have lil- in four places.
 - Nothing waits on the owner. Night 437 is next. The print numbers it 436 again.
+
+## Night 437 (P1401L05–P1402L20, drafted and reviewed 2026-12-23, unattended)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the Night 432 precedent:** P1401L20–P1402L14, 17 lines, prose and three pieces of verse praising the slave-girl's body as an object of desire; the passage itself gives her age as fourteen. The range was checked line by line on review. Before it, L17–L19 compare only her brow, eyes, nose, cheek and mouth, in stock terms, and are translated; L20 is the first line that goes on to the body. Inside it, the age (P1402L04–L07) stands between two descriptions of the body, so the gap is not split. After it, L15 speaks only of her smile and glance and leads into her eloquence, and is translated.
+- `emend.json`: P1401L05 السادسة → السابعة (the print numbers this night 436 again; the next is 438); P1401L16 و dropped, set again at the head of L17 (والعمل). Both are clear on the scan.
+- P1402L17 ما له is read mā lahu, 'what was his', as the archive divides it. The gap proves little: the same line sets حا له and L15 جما لها with gaps just like it. One word, mālihi, 'his money', would rhyme with ḥālihi, and the note says so.
+- P1401L12 سقط في يديه is pointed suqiṭa, the set phrase of Qurʾān 7:149. The و before it stands alone at the end of L11, as printed.
+- P1401L15 وفضأيل is kept as printed, with the hamza on the alif, for faḍāʾil.
+- Nothing waits on the owner. Night 438 is next; the examination of Tawaddud begins there.

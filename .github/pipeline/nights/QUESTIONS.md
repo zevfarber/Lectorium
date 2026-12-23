@@ -4253,3 +4253,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1430L08–09, the bat's monthly courses: no source for the belief was found, and the note claims none.
 - Looked up on review: Avicenna, Canon I (Würzburg corpus), for summer and autumn as the dry seasons; the seed made from blood (Wikipedia, On Semen, on Aristotle and Galen); nikāḥ, utrujj and shujāʿ at hawramani.com; the 360 veins, the watīn and the brooding against our Nights 449–451. By the drafter: the sayings on cupping, the four things that kill, Qurʾān 28:76, hindabā. The verse was searched for once and not found. From memory: cold and dry as the qualities of black bile.
 - Nothing waits on the owner. Night 454 (from P1430L15) is next.
+
+## Night 454 (P1430L15–P1432L17, drafted and reviewed 2026-12-23, unattended)
+- Nothing skipped; no missing page.
+- `emend.json`: وثلت → وثلث, 'and a third', at P1432L09, L10, L13 and L16; two dots each on the scan.
+- P1432L03 والزُبَانيَا: read on review as zubānayā, the dual 'two claws' (al-Ṣiḥāḥ and Lane have zubānayā al-ʿaqrab), where the draft had zubāniyā.
+- P1432L04 بلُعَ is read bulaʿa and L03 والغفَر al-ghafr: the letters stand and only a printed vowel is moved, which `emend.json` cannot list. The note says so.
+- Our readings, found nowhere else, each marked in its note: P1430L22 لا كفاية as 'without its keep'; P1431L03 ويعضّ as a passive; P1430L21 الدهر as 'in an age'; P1431L07 على as ʿalayya, after Night 443; P1431L15 the springs of the sun's rising, and the 180 as its yearly round. How a button 'prays' the text does not say.
+- Looked up on review: buṭayn, dhirāʿ, nathra, zubānā, niḍāl, awlaja, jawzāʾ, ābiq, kifāya, ʿurwa at hawramani.com; the abjad order (Wikipedia, Abjad numerals); al-Jalālayn on Qurʾān 70:40 (lā as an extra word) and 3:7; the scholars stripped before the physician, against our Nights 443, 445 and 448. By the drafter: the Qurʾān verses, the names and order of the mansions, and al-Qurṭubī on 36:39 for their shares among the signs.
+- Nothing waits on the owner. Night 455 (from P1432L18) is next.

@@ -155,3 +155,8 @@
 
 ## 2026-12-23 · vazuza-i-volga published
 - Decided meanwhile, marked in the note: the Volga's «зимній сонъ» is taken as the river ice; the tale does not explain it.
+
+## 2026-12-23 · second reading of kobylyachya-golova (no. 41, pp. 121–123)
+- The two readings agree letter for letter. They differ in two marks: «у хату, а хата» and footnote 8 «Кричитъ, шумитъ.», where the print shows a stop before a lower-case letter. Read as commas that have lost their tails, like «доню,» and several others on the same page.
+- «начала» (p. 123): the thin stroke above and between н and а is left out as stray. «пошли» (p. 122): a bar of ink, not a hyphen.
+- «посадывъ», «пересадь», «на курячій нижки» look irregular but are kept: possible speech forms, not certain misprints. No emends.

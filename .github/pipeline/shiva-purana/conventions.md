@@ -45,6 +45,8 @@ parts, four times a day; `r3.py next` hands out a part only when all its leaves 
 - Blocks: speaker lines (`kind: speaker`, e.g. नारद उवाच), ślokas (`sec`, two or more half-lines), and the closing
   colophon (`kind: colophon`, last). The chapter's name (`name`) is a short English title; `colophonTitle` is the
   colophon's own title word.
+- The end of a khaṇḍa (first met in part 024): the lines the print adds after the last chapter's colophon (श्रीः, समाप्तोयं …खण्डो …, the dedication) are not in the
+  established text; the note to the colophon quotes and translates them.
 
 ## Draft
 - l / i / n as in every Lectorium text; speaker units get l only ("Nārada said."). The first chapter of each story

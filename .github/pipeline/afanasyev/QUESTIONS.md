@@ -180,3 +180,8 @@
 ## 2026-12-23 · chudesnye-koni published
 - Decided meanwhile: «взоравъ» (p. 152) must be ‘tore off’, but could stand for зорвавъ or взорвавъ, so the print is kept and the note says so; «взеливъ» and «составъ» likewise.
 - «водовоза» (p. 152) is read as the horse of the water-cart; «крайнёго пальця» as most likely the little finger; «іого жинка» (p. 154) as the tsar's wife. All three are marked in the notes.
+
+## 2026-12-23 · wave 2 (Part V) set up
+- Order decided meanwhile: Емеля-дуракъ, then the other wonder tales (nos. 18, 23, 20, 21, 24, 22, 27, 28, 42, 34, 17, 54, 53, 35, 37, 25, 40, 41, 43, 26), then the rest as printed. English titles are provisional.
+- Long tales: Емеля-дуракъ runs from p. 250 to p. 262, probably well over 90 units, and has no lettered variants to split by (nos. 35 and 54 are long too). Suggested for the run that establishes it: cut at paragraph breaks into `<id>-1`, `<id>-2`, … with their own source files, and say so in LOG.md. Lettered tales (nos. 6, 13, 16, 23, 30, 31, 53) stand as one part each until they are established, as in Part IV.
+- Some Part V tales are not in Russian (no. 24 is in Ukrainian, no. 38 has a Belarusian title); follow the practice of nos. 41 and 47.

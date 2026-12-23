@@ -456,3 +456,9 @@
 - «съ просонокъ» and «въ припрыжку» stay two words in the modern line (today спросонок, вприпрыжку), because the number of words may not change. «неужли», «милостина», «прыскучему», «замѣсто», «смертію» (смертию) keep their form.
 - Stresses found in no source consulted, given from knowledge: прыску́чий, сильномогу́чий, богода́нный, жела́ться, убо́женький, ми́лостина, короле́внин. Worth a listen.
 - «названная» is read на́званная by its modern spelling; songs and tales say назва́ная. The glossary gives both.
+
+## 2026-12-23 · beznogoy-i-slepoy-bogatyri-3 (no. 35, part 3) published
+- «въ мигъ» stays two words in the modern line (today вмиг); «ажно», «пособляетъ», «волоса», «одёжу», «колодезь», «привесть» keep their form. «Катома дядька» stands once without its hyphen, as printed.
+- The voice may misread «спа̀ла» (спа́ла ‘fell’, not спала́ ‘slept’), «на̀ тебѣ» (на́), «за̀ косы» (за́ косы) and «погоню» in unit 43 (погоню́ ‘I shall drive’, not пого́ню ‘pursuit’). Worth a listen.
+- Stresses found in no source consulted, given from knowledge: сграба́стать, целю́щий, живу́щий, сми́рненько, спа́ла, волоса́, уве́дать, возмоли́ться.
+- The notes on searching the head for lice (8), scattering a witch’s ashes (20) and dead and living water in other tales (22) rest on general knowledge.

@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Writes units.json for pribautki-c. Rerunnable: `t` is always cut from afa_lib.emended(), never typed.
+Each entry = (start, l, i, n). `start` is only a marker: how the unit begins, looked for from the previous cut on.
+Usage: python3 make_units.py"""
+import json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+import afa_lib as A
+
+TID = "pribautki-c"
+ENTS = [
+ # p
+ ("p. Была рѣпа",
+  "p. Was a turnip important, marvelled old-woman every!",
+  "p. There was a turnip, a mighty fine one, and every old woman marvelled, every one!",
+  "The last part opens with the jingle marked p. This is the Latin letter p, not the Russian р that looks just like it, and the voice reads п. важный is ‘important, grave’, and in folk speech also ‘splendid, first-rate’. «кажная» is the folk form of каждая ‘each, every’, and here it is needed to rhyme with «важная». The adjectives stand after their nouns, the free word order of a told rhyme."),
+ ("однимъ днёмъ",
+  "in-one day around not you-will-go; and of-that turnip a half we with the family a whole week ate, and the other half the other week;",
+  "You couldn’t walk round it in a day; and half of that turnip my family and I ate for one whole week, and the other half for another;",
+  "Tall-tale arithmetic. «не обойдешь» (обойдёшь) is a perfective future in the ‘you’ form with a general sense: ‘you won’t manage to get round it’, whoever you are. «однимъ днёмъ» is the instrumental, ‘within one day’. «мы съ семьей», ‘we with the family’, is the regular Russian way of saying ‘my family and I’. The time a thing takes up stands in the plain accusative: «цѣлую недѣлю»."),
+ ("корку навалили",
+  "the rind they-loaded and the mare overstrained and the cart broke-down.",
+  "then we loaded up the peel, and we foundered the mare and we broke down the cart.",
+  "Even the peel is a cartload too heavy for the horse. «навалили» is ‘heaped on, loaded up’; надсадить is to injure an animal (or oneself) by too heavy a load; обломить is ‘to break by weight’. «навалили» / «надсадили» / «обломили» rhyme as verb endings do. The past plural shows no person; after «мы» we take it as ‘we’."),
+ ("Вотъ какая была мудрость",
+  "Here what-a was wisdom recently in-the-morning!",
+  "That’s the kind of wonder there was, one morning not long ago!",
+  "Afanasyev’s own footnote on «у̀тро(ѣ)сь»: «Утромъ», ‘in the morning’. The print puts a ѣ in brackets beside the о of the word: we take it that the teller said у́трось and that the bracket, as elsewhere in these jingles, gives the more regular form, у́трѣсь, which the voice reads. The accent is printed. мудрость is ‘wisdom’; here it seems to mean ‘something tricky, hard to believe’, as in мудрёный ‘puzzling’. The first person «мы» and the ‘not long ago’ are the liar’s guarantee that it all happened."),
+ # q
+ ("q. Было два брата",
+  "q. Were two brothers, Khoma and Yeryoma; thought-up-and-guessed-out the honest brothers fish to-catch.",
+  "q. There were two brothers, Foma and Yeryoma; the good honest brothers put their heads together and thought they’d go fishing.",
+  "The two bunglers of Russian folk song and tale, who fail at everything together. «Хома» is Ѳома (Фома, Thomas): village speech often turned the foreign sound ф into х. We call him Foma, as in the tale that has the brothers for its heroes. Ерёма is a folk form of Еремѣй (Jeremiah); the two names chime in -ома / -ёма, though the stress differs (Хома́, Ерёма). «сдумали-сгадали» is a paired verb, like думать-гадать ‘to think and wonder’. братаны is a folk word for brothers. «Было» is neuter singular, as is usual before a number. The voice reads the Latin q by its Russian name, ку."),
+ ("Лодка была",
+  "Boat was at them broken, the dugout without a bottom; three days they-were-drowning, but drown not could, good people pulled-[them]-out.",
+  "Their boat was all holes, and their dugout had no bottom; three days they were drowning, and couldn’t get drowned, till some good people pulled them out.",
+  "Two of Afanasyev’s own footnotes, both from the dictionary of regional Russian. On «ро́зна» (p. 192): «Изломана, дырява», ‘broken, full of holes’; it is a short feminine adjective, with the accent printed. On «ботникъ» (p. 14): ‘a dugout, a small boat hollowed out of one tree’. The joke is in the pair of aspects: «тонули» (imperfective) ‘were drowning, sinking’, «потонуть» (perfective) ‘to get drowned, go under for good’. «три дни» is an older plural form; the standard language has три дня. «у нихъ» ‘at them’ is ‘they had’."),
+ ("Сѣли братаны",
+  "Sat-down the brothers on the little-bank, take-sniffs-of dear-tobacco.",
+  "The brothers sat down on the bank, and they sit there taking snuff.",
+  "After the past «сѣли» comes a present, «понюхиваютъ»: the picture is suddenly before our eyes. The prefix по- with the suffix -ива- makes ‘to do a little, now and then’: ‘they take a sniff, and another sniff’. табачокъ, a fond form of табакъ, is here snuff. «бережокъ» / «табачокъ» rhyme."),
+ ("Вздумали они торговать",
+  "Took-into-[their]-heads they to-trade: bought-up linens, drove-off to Rostov, and exchanged the linens for pigs’ tails, and here [too] failure!",
+  "They took it into their heads to be traders: they bought up linen, rode off to Rostov, and bartered the linen for tails of swine, and that went wrong as well!",
+  "холстъ is plain home-woven linen. Two rhymes run the business: «холстовъ» / «Ростовъ» and «холсты» / «хвосты». The Rostov meant is probably the old town north-east of Moscow, known for its fair, but the rhyme is reason enough. промѣнять … на + accusative: ‘to exchange for’, usually a bad bargain. вздумать + infinitive is ‘to take it into one’s head to’; it opens the next venture too."),
+ ("Вздумали землю пахать",
+  "Took-into-[their]-heads the land to-plough: sowed rye and oats;",
+  "They took it into their heads to plough the land: they sowed rye and they sowed oats;",
+  "The third trade, after fishing and selling. The print spells «рожъ» with ъ, as it did in an earlier jingle; the standard spelling, old and new, is рожь, a feminine noun. The feminine «не выникла» in the next line shows that the teller’s word is feminine too."),
+ ("рожъ-то не выникла",
+  "the rye-then not came-up, and the oats-then not sprouted, from that they the plough and the harrow into the fire, the horse across the throat with-a-knife, and themselves from the field at-a-run!",
+  "but the rye never showed, and the oats never sprouted, so they took the plough and the harrow and into the fire! took a knife to the horse’s throat! and themselves off the field at a run!",
+  "-то picks out each crop in turn, ‘as for the rye …, as for the oats …’. выникнуть is ‘to come out, show itself’; взойти is ‘to come up’ of seed, and also of the sun. «съ того» is ‘because of that’. After it there is not one verb: accusatives, an instrumental and an adverb tell how the plough was burnt, the horse killed and the brothers gone. соха is the light wooden peasant plough. Afanasyev’s own footnote on «бѣгомъ»: «Смотри № 49», ‘See no. 49’. That is The Tale of the Brothers Foma and Yeryoma in this same volume, where the pair have a skiff without a bottom, cannot drown either, and end by running off the field."),
+ # r
+ ("r. Стоитъ градъ",
+  "r. Stands a town empty, and in the town a bush; in the bush sits an old-man and boils a brew;",
+  "r. There stands a town, an empty town, and in the town there’s a bush; in the bush sits an old man, boiling a brew;",
+  "«градъ» is the Church Slavonic form of городъ ‘town’, at home in solemn songs and spells; «во» before two consonants keeps its о. «пустъ» is a short adjective and rhymes with «кустъ». старецъ is an old man, often a holy one, a hermit or a monk. «изварецъ» is not a word we can vouch for elsewhere: it comes from изварить, варить ‘to boil’, so ‘something boiled up’, and it is shaped to rhyme with «старецъ»."),
+ ("и прибѣжалъ",
+  "and came-running to him the squint-eyed hare and asks-for the brew.",
+  "and the squint-eyed hare came running up to him, and asks for some of the brew.",
+  "косой ‘squinting, slanting’ is the fixed epithet of the hare, whose eyes sit at the sides of its head. «заяцъ» half rhymes with «изварецъ», on the unstressed ending. After the past «прибѣжалъ» the present «проситъ» makes the scene live. просить takes the thing asked for in the genitive or, as here, in the accusative."),
+ ("И приказалъ старецъ",
+  "And ordered the old-man the legless-one to-run, and the armless-one to-seize, and the naked-one into the bosom to-put.",
+  "And the old man gave his orders: the man with no legs was to run, and the man with no arms was to catch, and the naked man was to tuck it away in his shirt.",
+  "приказать takes the person in the dative and the deed in the infinitive: «безногому бѣжать». The adjectives stand alone as nouns. пазуха is the space between the chest and the shirt, where things were carried; a naked man has none. So all three orders are impossible. It is not said what is to be caught: the hare, most naturally, though it could be the brew. The verses sound like a riddle, but the print gives no answer; perhaps it is only a tall tale, or a way of telling the hare that he will get nothing. That is a guess."),
+ ("(Эта прибаутка",
+  "(This jingle [was] written-down in Vologda province.)",
+  "(This jingle was recorded in Vologda province.)",
+  "The collector’s line. This time it is singular, «Эта прибаутка», so it speaks only for the jingle just before it, r; for p and q the print names no place. Vologda province lay in the forested north of European Russia. The line does not name the collector."),
+ # s
+ ("s. Теща про зятя",
+  "s. Mother-in-law for son-in-law a pie baked, mixed-dough and kneaded-in three osminas of-flour, of-salt and of-groats for four roubles, of-butter and of-eggs for eight roubles, a ham of-pork and a piglet year-old.",
+  "s. A mother-in-law baked a pie for her son-in-law: she mixed it and kneaded it, three great sacks of flour, four roubles’ worth of salt and groats, eight roubles’ worth of butter and eggs, a ham of pork and a yearling piglet.",
+  "теща (тёща) is the wife’s mother, зять the daughter’s husband. «про зятя» is ‘for the son-in-law’: in folk speech про can mean ‘for’, where the standard language has для. осьмина, ‘an eighth’, is an old measure of grain, about 105 litres, so there are over 300 litres of flour here; ‘three great sacks’ is a loose rendering. «на четыре рубли» (standard рубля) is ‘four roubles’ worth’. Afanasyev’s own footnote on «творѝла»: ‘The noun «твори́ло», from the verb творить, to mix flour in warm water.’ So he connects the word with a noun, but in the line it reads as a verb, paired with «вмѣсѝла» ‘kneaded in’, and we translate it so. «свиной» / «годовой» rhyme."),
+ ("Этого пирожка",
+  "This little-pie for-seven not to-carry-off, and though seven should-lift [it], still by-ten not to-eat-up.",
+  "Seven men couldn’t carry that little pie, and if seven did lift it, ten of them couldn’t eat it.",
+  "«пирожка» is the diminutive, said with a straight face. Dative + не + perfective infinitive means that a thing cannot be done: «семерымъ не снесть», ‘it is not for seven to carry’. семеро is ‘a group of seven’; «десяткомъ» is the instrumental of десятокъ ‘a ten’, ‘in a party of ten’. «снесть» (standard снести) rhymes with «съѣсть». «подымутъ» is a colloquial form of поднимутъ. «хоть …, такъ …» is ‘even if …, still …’."),
+ ("А зятёкъ сѣлъ",
+  "But the dear-son-in-law sat-down, at a sitting everything ate-up.",
+  "But the son-in-law sat down, and he ate the whole of it at one sitting.",
+  "Afanasyev’s own footnote on «прися̀дку»: «За присѣстъ», ‘at one sitting’. The word is an accusative, while у normally takes the genitive, so у seems to stand here for въ, as it does in some southern dialects; въ прися́дку is otherwise the squatting step of a dance. «сѣлъ» / «съѣлъ» differ by one sound: the ъ keeps the с apart from the vowel, s-yel. все is всё ‘everything’; the old print does not mark ё here."),
+ ("Теща по полу",
+  "Mother-in-law about the floor paces-to-and-fro, askance at son-in-law keeps-glancing: “dear son-in-law! not has-[it]-bloated whether you?”",
+  "The mother-in-law walks up and down the floor, and casts sidelong looks at her son-in-law: “Dear son-in-law! You’re not blown up, are you?”",
+  "«похаживаетъ», «поглядываетъ» are like «понюхиваютъ» above: по- … -ыва-/-ива-, ‘a little at a time, again and again’. They rhyme. «ско́са», from косой ‘slanting’, is ‘sideways, out of the corner of the eye’. «одуло» is impersonal: a neuter verb with no subject, and the person in the accusative, for something that simply happens to one’s body. We take одуть as ‘to swell up, to bloat’."),
+ ("— Ласкова теща",
+  "— Kind mother-in-law! not will-you-add whether still if-only a sieve of-pancakes, a riddle of-pies?",
+  "“Kind mother-in-law! Couldn’t you add just a sieveful of pancakes, and a basketful of pies?”",
+  "The answer comes after a dash alone, as so often in this print. «Ласкова» is a short adjective used in address, a habit of song. «не … ли» makes a polite request, ‘wouldn’t you …?’. сито is a fine sieve for flour, рѣшето a coarser one with larger holes; food could be carried and served in them, and here they are measures of his appetite. A riddle in the literal line is just such a coarse sieve."),
+ ("«Что тебя, зятюшко",
+  "“Why you, dear-son-in-law, not [it]-burst?”",
+  "“How is it, son-in-law dear, that you haven’t burst?”",
+  "The same impersonal pattern as «одуло»: «тебя … разорвало», ‘it has torn you apart’, is the Russian for ‘you have burst’. «Что» here is ‘why, how is it that’. «ро̀зорвало» has the prefix роз- with the stress on it, a folk form; the standard is разорва́ло. зятюшко is a fond form of зять. Her sweet words and what she means are now quite far apart."),
+ ("Вотъ зять идетъ",
+  "Here the son-in-law goes by-the-road, and the big-belly by-the-side;",
+  "So the son-in-law goes walking down the road, and his belly goes along by the roadside;",
+  "The belly is so big that it travels on its own. Both places are in the instrumental, the case for the way one goes: «дорогой» ‘along the road’, «стороной» ‘by the side, off the road’; and they rhyme. брюшина in medicine is the lining of the belly; here it is a coarse big word for the belly itself (брюхо)."),
+ ("на встрѣчу ему",
+  "toward him — a passer-by asks: “what this for a marvel? where I not have-been, nowhere not have-seen!”",
+  "a man comes by the other way and asks: “What sort of a wonder is this? Wherever I’ve been, I’ve never seen the like!”",
+  "«на встрѣчу ему» is ‘towards him’ (today one word, навстречу); the dash stands where ‘comes’ would be. «что это за диво?»: что за + nominative is ‘what sort of’, and за loses its usual meaning. «гдѣ я не бывалъ, нигдѣ не видалъ» is, word for word, ‘where have I not been, nowhere have I seen (it)’. бывать, видать are ‘to have been, to have seen at one time or another’. «бывалъ» / «видалъ» rhyme."),
+ ("— Какое это диво",
+  "— What-sort-of this [is] marvel! the son-in-law’s big-belly.",
+  "“What’s so wonderful about that? It’s the son-in-law’s belly!”",
+  "«Какое это диво!» is scornful: ‘call that a wonder!’. «зятева» is the possessive adjective of зять, ‘the son-in-law’s’, feminine to agree with «брюшина». The print does not say who answers. Most likely it is the man himself."),
+ # t
+ ("t. «Бабушка Арина",
+  "t. “Granny Arina, where-to you went?”",
+  "t. “Granny Arina, where have you been?”",
+  "The usual game of question and answer. «ходила» with куда ‘where to’ means there and back: she has been somewhere and come home. Арина is the folk form of Ирина. Questions have quotation marks, answers only a dash."),
+ ("— Въ новую деревню",
+  "— To the new village.",
+  "“To the new village.”",
+  "въ + accusative for the place one goes to; in the next question въ + prepositional («въ новой деревнѣ») for the place where things are. The pair is worth learning by heart."),
+ ("«Ну, что въ новой",
+  "“Well, what in the new village?”",
+  "“Well, and what’s doing in the new village?”",
+  None),
+ ("— Утка въ юбкѣ",
+  "— A duck in a skirt, a drake in a caftan, a cow in bast-matting — there-is-not than-her dearer.",
+  "“A duck in a skirt, and a drake in a caftan, and a cow wrapped in matting, and there’s none dearer than she!”",
+  "A village seen by a liar. кафтанъ is a man’s long coat. рогожа is coarse matting woven of bast, used for sacks and to cover loads. «дороже» is the comparative of дорогой, ‘dear’ in both senses, costly and beloved; what it is compared with stands in the genitive, «ея» (now её), ‘than her’. After «нѣтъ» the ‘none’ is left unsaid: ‘there is (none) dearer than she’. «рогожѣ» / «дороже» rhyme, and «утка» / «юбка» nearly do."),
+ ("Это присказка",
+  "This [is] the patter, the tale will-be ahead.",
+  "That’s the patter; the tale is still to come.",
+  "The storyteller’s formula. A присказка is the nonsense patter that warms up the listeners before the сказка, the tale proper. More often it goes «сказка вся впереди». Here no tale comes at all, only more patter. The print does not say whether Granny is still speaking."),
+ ("Кудель, кудель",
+  "Tow, tow! where-to you were-flying, onto a little-bush sat-down, onto a little-bush sat-down — like-a-nightingale burst-into-song?",
+  "Flax-tuft, flax-tuft, where were you flying? Did you light on a bush, did you light on a bush, and strike up like a nightingale?",
+  "кудель is flax or hemp combed out and ready for spinning, a soft, light tuft; it is feminine, hence «летѣла», «сѣла», «запѣла», which rhyme. A bit of it blown onto a bush does look like a bird. «соловьемъ» (соловьёмъ) is the instrumental of comparison: ‘as a nightingale, like a nightingale’. за- in «запѣла» marks the beginning: ‘burst into song’."),
+ ("У насъ не такъ",
+  "At us not so, as at you: even tow sings like-a-nightingale!",
+  "It’s not the same with us as it is with you: with us even the flax-tuft sings like a nightingale!",
+  "«у насъ» ‘at us’ is ‘in our parts, where we live’. и before the noun is ‘even’. This boast rounds off the jingle, in place of the tale that was promised."),
+ # u
+ ("u. Наташка, Наташка",
+  "u. Natashka, Natashka! nice-and-sweet [is] the little-malt-pudding, sweet, honeyed, in the oven not has-been, heat not has-seen.",
+  "u. Natashka, Natashka! Sweet is the malt pudding, sweet as honey; it’s never been in the oven, it’s never known the heat.",
+  "Наташка is a homely, offhand form of Наталья, and it calls up its rhyme «кулажка». Afanasyev’s own footnote on «кулажка»: «Кула́га», ‘rye malt mixed with rye flour and boiled in the oven’ (citing the Ethnographic Collection, part 1, p. 134). So the dish that by his recipe is cooked in the oven has here never seen it: either a joke, or another way of making it. «жару» is the genitive of жаръ ‘heat’ after a negated verb. «бывала» / «видала» rhyme."),
+ ("Заиграли утки",
+  "Struck-up the ducks on pipes, the cranes went to-dance, [their] long legs to-put-out, [their] long necks to-stretch-out.",
+  "The ducks struck up a tune on their pipes, and the cranes went off to dance, kicking out their long legs, stretching out their long necks.",
+  "To play an instrument is играть въ + accusative or на + prepositional; дудка is a simple pipe, and «утки» / «дудки» rhyme. «жи(у)равли» is printed so: the teller said жиравли, and Afanasyev puts the usual у in brackets; the voice reads журавли. пойти + infinitive is ‘to set off to do something’. «долги» is the short plural adjective of song for долгія, ‘long’. «протягать» is a folk form of протягивать. «плясать», «выставлять», «протягать» rhyme. Cranes really do dance, bowing and leaping."),
+ # x
+ ("x. Межъ долами",
+  "x. Between dales, between hills, sits a woman with pies, inexpensively sells: all for a half-kopeck the pie.",
+  "x. In among the valleys, in among the hills, there sits a woman with pies to sell, and she sells them cheap: a half-kopeck a pie, every one.",
+  "The print goes from u to x: there is no jingle v or w. The voice reads the Latin letter’s Russian name, икс. межъ ‘between, among’ is the short form of между, here with the instrumental. «горами» / «пирогами» rhyme. баба is a married peasant woman, with nothing rude in it. денежка is a half-kopeck piece; distributive по, ‘at … each’, takes the dative: «по денежкѣ». «все» is taken as всё ‘all the time, always’, the same price for each."),
+ ("Она вѣкъ-отъ",
+  "She lifetime-the her-own trades, walks barefoot: stockings [are] new, heels bare, toes have-fallen-out.",
+  "She’s been trading all the days of her life, and she goes about barefoot: her stockings are new, but the heels are bare, and the toes have dropped out.",
+  "«вѣкъ-отъ»: -отъ is the same little word as -то, stuck on behind the noun; in northern speech it can change with the gender, -отъ for a masculine like вѣкъ, -та, -то for the others, rather like an article. «вѣкъ … свой» in the accusative is ‘her whole life long’. The ‘new’ stockings are the joke, for there is nothing left to cover heel or toe. «носки» is here the toe ends of the stockings, from носокъ ‘little nose, tip’; it also means ‘socks’. «выпадали» may be ‘kept falling out’ or, with the stress on the first syllable, ‘have all fallen out’; the print has no accent. «новы» / «голы» half rhyme."),
+ ("Призакаялась молодка",
+  "Swore-off the young-wife in-pies to-trade, pies to-bake, to market to-carry.",
+  "She’s sworn off it now, has the young wife: no more trading in pies, no more baking of pies, no more carting them to market.",
+  "закаяться is ‘to vow never to do a thing again’, from каяться ‘to repent’, and it takes the imperfective infinitive with no не: the ‘not’ is inside the verb. The extra при- is a colouring of folk speech, hard to weigh. молодка is a young married woman. торговать ‘to trade in’ takes the goods in the instrumental, «пирогами». «печи» here is not the noun ‘stoves’ but the folk infinitive печи́ (standard печь) ‘to bake’, and it rhymes with «везти»."),
+ ("Курошинскимъ-то ребятамъ",
+  "To-the-Kuroshino-then lads now [it]-has-lived-well, has-grown-rich; they from the market flour took, flour for malt exchanged, often dear-beer brewed, home-brew tipsy, home-brew heady.",
+  "And the lads of Kuroshino, they’ve been doing well of late, they’ve come into money; they took flour from the market, they bartered the flour for malt, and often and often they brewed their beer, and home brew to make you tipsy, and home brew to go to your head.",
+  "A new paragraph with new heroes, still under x. We cannot place them: «Курошинскимъ» looks like an adjective from a village name such as Курошино. «по́жилось», «прибогатилось» are impersonal, with the people in the dative: ‘it lived itself well to the lads’. солодъ is malt, sprouted and dried grain, the stuff of beer. «на́ солодъ», with the accent printed, throws the stress back on the preposition. «піушко» is пивушко, a fond form of пиво ‘beer’, with the в lost between vowels. бражка is home brew; «пьяненькую», «хмѣльненькую», from пьяный ‘drunk’ and хмѣль ‘hops, tipsiness’, are praise. «съ торгу» could also be ‘out of what they made by trade’."),
+ ("Они пили, пировали",
+  "They drank, feasted, themselves all came-to-ruin, little-purses sewed-up and pack-baskets plaited, round the farmyards trudged-off.",
+  "They drank and they feasted, and the whole lot of them came to ruin; they stitched themselves pouches, they plaited themselves pack-baskets, and off they trudged from door to door.",
+  "The end of the good life. Afanasyev’s own footnotes, two of them. On «проистощали»: «Поразорились», ‘went broke, one and all’. On «пестери»: «Песте́рь», ‘a knapsack plaited from bast or birchbark; a basket’ (the regional dictionary, p. 157). кошелечки (now кошелёчки) are little pouches. These are a beggar’s outfit, and «по дворамъ», ‘round the yards’, means going from house to house for alms, as Sidor Karpovich’s children were to do in the first jingle. «нашивали» is taken as ‘sewed a good many’; the verb can also mean ‘used to wear’. «наплели» / «побрели» rhyme."),
+ # y
+ ("y. Не бѣлая",
+  "y. Not a white dear-birch in the field sways, the scabby-one with the bald-one squares-accounts:",
+  "y. It’s no white birch tree swaying in the field, it’s a scabby-head squaring accounts with a baldpate:",
+  "The voice reads the Latin letter’s Russian name, игрек. The opening is a figure of folk song, the comparison by denial: ‘it is not a birch that sways, but …’. After so lovely a line comes a quarrel of two ugly heads. шолудивый (now spelled шелудивый), ‘scabby, mangy’, is said of someone whose scalp is covered with scabs; плѣшивый is ‘bald’. считаться съ + instrumental is ‘to settle accounts, to argue out who owes what’; we take it as two people measuring themselves against each other. «шатается» / «считается» rhyme."),
+ ("«хороши твои кудри",
+  "“fine [are] your curls, fine [are] your light-brown-ones, only not have-grown!”",
+  "“Fine are your curls, and fine your fair locks, only they never grew!”",
+  "«русы» is the short plural of русый, the light brown or dark blond of Russian hair; in songs русы кудри, ‘fair curls’, are a handsome lad’s. Here it stands almost as a noun. «да не выросли» turns the compliment over: да is ‘but’. It is most likely the scabby one who speaks, and he has little reason to laugh himself. The short adjective «хороши» is the usual form for ‘is fine’ in the predicate."),
+ # z
+ ("z. Была старая",
+  "z. Was an old sow, not went nowhere by-day from the yard; night came — the sow from the yard went-off.",
+  "z. There was an old sow who never went out of the yard by day; night came, and out of the yard went the sow.",
+  "The last jingle; the voice reads the Latin letter’s Russian name, зет. It is really a little tale in rhyme, a near relation of The Sow and the Wolf in this same volume. «не ходила никуда»: Russian piles up its negatives. «днемъ» (днёмъ) is the instrumental of day, ‘by day’. «со двора» … «пришла» … «сошла» rhyme. Дворъ is the farmyard with its fence and sheds."),
+ ("Хозяйскую полосу",
+  "[Her] master’s strip she-passed-by, into the neighbour’s found-her-way; the little-flowers tore-off, the dear-straw threw-about.",
+  "She went on past her master’s strip, and into the neighbour’s she found her way; she nipped off the flowers, she tossed the straw about.",
+  "полоса is a peasant’s strip of ploughland in the open village fields; one man’s lay next to another’s. A noun is left out after «сосѣдскую». хозяйскій is ‘belonging to the хозяинъ’, the master of the farm. In all four phrases the verb comes last, which makes the rhymes: «миновала», «попадала», «срывала», «бросала»."),
+ ("Откуль взялся",
+  "From-where took-himself an old great-old-man, a grey great-wolf, raised [his] great-tail, to-the-sow [a bow with] the brow gave: “greetings, dear wife, pregnant sow!",
+  "Out of nowhere came a great old greybeard, a great grey wolf; he lifted his great tail, and he bowed low to the sow: “Good day to you, dear wife, sow big with young!",
+  "«Откуль» is a folk form of откуда ‘from where’; откуда взялся, ‘where did he spring from?’, is said of anyone who turns up suddenly. The suffix -ище makes everything huge, and rhymes: «старичище», «волчище», «хвостище». «старой», «сѣрой» have the folk ending -ой (standard старый, сѣрый). челомъ is the instrumental of чело, an old word for ‘forehead’; «челомъ отдалъ», like бить челомъ, is ‘to bow to the ground, to greet with respect’. «супоросная» is the farmer’s word for a sow in pig (compare поросёнокъ ‘piglet’). «жена» / «свинья» rhyme; he calls her wife only to be charming."),
+ ("зачѣмъ шляешься",
+  "why do-you-gad-about and roam? here the wolf eats-up sheep.”",
+  "Why do you gad about and roam? Around here the wolf eats sheep.”",
+  "The wolf’s speech goes on. шляться is a scolding word, ‘to hang about, to traipse around’; скитаться is ‘to wander homeless’. He speaks of ‘the wolf’ as though it were somebody else. «овецъ» is the genitive plural of овца, used as the accusative because sheep are living things; it rhymes with «конецъ» in the next sentence."),
+ ("Приходитъ свиньѣ",
+  "Comes to-the-sow the end.",
+  "And now the sow’s end is upon her.",
+  "The dative shows whose end it is: конецъ ему ‘it is the end of him’. The present makes it happen as we listen."),
+ ("«Не ѣшь меня",
+  "“Not eat me, dear-wolfie, not eat me, dear-grey-one! I to-you will-bring a herd of-piglets.”",
+  "“Don’t eat me, wolfie dear, don’t eat me, little grey one! I’ll bring you a whole herd of piglets.”",
+  "«волчинька», «сѣринькой» are coaxing forms, with the suffix now spelled -еньк-; the little hare was called «сѣринькой» too. She is in pig, so it must be her own litter she offers. To ask someone not to do a thing, Russian uses не with the imperfective imperative: «не ѣшь»."),
+ ("— Не хочу",
+  "— Not I-want meat other, want meat swine’s.",
+  "“I don’t want meat of another kind: swine’s meat’s the meat I have in mind.”",
+  "мясцо is a relishing diminutive of мясо, ‘a nice bit of meat’. хотѣть takes the genitive for ‘some of’ a thing. «инова», «свинова» are genitives written as they are said, with в: the standard spelling was инаго, свинаго (Afanasyev prints «свинаго» in another tale), now иного, свиного. The wolf makes his choice in a perfect rhyme."),
+ ("Взялъ волкъ свинку",
+  "Took the wolf the little-sow by the white little-back, by the black little-bristle; carried-off the wolf the little-sow behind a stump, behind a log, behind a white birch,",
+  "The wolf took the little sow by her little white back, by her little black bristles; the wolf carried the little sow off behind a stump, behind a log, behind a white birch tree,",
+  "«свинку» / «спинку» / «щетинку» rhyme, and the diminutives make it sound like a nursery rhyme. за + accusative does two jobs: ‘by’ the part one grabs («за спинку»), and ‘to behind’ a place («за пень»), again and again as he goes deeper into the wood. колода is a felled trunk or thick log. «чорную» is now чёрную. The birch, which only pretended to sway in the last jingle, stands here in earnest."),
+ ("сталъ свиныя",
+  "began the sow’s little-bones to-gnaw, the sow’s parents to-commemorate.",
+  "and there he set to gnawing the sow’s little bones, and keeping the memorial feast for the sow’s forebears.",
+  "поминать родителей is to remember the dead of one’s family with prayers and a meal, often at the grave; in folk speech родители, ‘parents’, are all the dead forebears. The wolf holds the feast for the sow’s family, and the sow is what is served. «глодать» / «поминать» rhyme. The print has «свиныя» for the feminine plural and «свиныхъ» in the accusative, which for living beings is the same as the genitive. Afanasyev’s own footnote on «поминать»: «См. вып. III, № 21 и въ этомъ выпускѣ № 14», ‘See part III, no. 21, and in this part no. 14’. The second is The Sow and the Wolf, where a sow also goes into a strange strip of field and is torn by a wolf."),
+]
+
+src, _ = A.emended(TID)
+sents, ei = [], 0
+for b in src["blocks"]:
+    text, starts = b["text"], []
+    pos = 0
+    # entries whose marker is found, in order, in this block
+    while ei < len(ENTS):
+        at = text.find(ENTS[ei][0], pos)
+        if at < 0:
+            break
+        starts.append((at, ei)); pos = at + 1; ei += 1
+    if not starts or starts[0][0] != 0:
+        raise SystemExit("block does not open with a unit: %r" % text[:60])
+    for k, (at, e) in enumerate(starts):
+        end = starts[k + 1][0] if k + 1 < len(starts) else len(text)
+        u = {"t": text[at:end].rstrip(" "), "l": ENTS[e][1], "i": ENTS[e][2]}
+        if ENTS[e][3]:
+            u["n"] = ENTS[e][3]
+        sents.append(u)
+if ei != len(ENTS):
+    raise SystemExit("marker not found: %r" % ENTS[ei][0])
+
+out = {
+ "title": "Прибаутки",
+ "titleEn": "Jingles (third part)",
+ "about": "Tale 36 of the fourth part of Afanasyev’s collection, under its printed title Прибаутки: twenty-two short jingles, of which this last part gives p to z (the print has no v or w). A turnip breaks down a cart, Foma and Yeryoma fail at every trade, a son-in-law eats a pie that ten men could not finish, a seller of pies walks barefoot, and a sow who goes out by night meets a very polite wolf. The 1860 spelling is kept exactly (ѣ, і, the final ъ); the ѣ→е button shows each word as Russian has been spelled since 1918.",
+ "sayNames": ["кажная", "утресь", "Хома", "Ерёма", "сдумали-сгадали", "братаны", "розна", "ботник", "выникла", "изварец", "осьмины", "снесть", "присядку", "одуло", "зятюшко", "розорвало", "зятева", "кудель", "кулажка", "протягать", "век-от", "призакаялась", "Курошинским-то", "пожилось", "прибогатилось", "пиушко", "проистощали", "пестери", "шелудивый", "откуль", "старичище", "волчище", "супоросная", "волченька"],
+ "sentences": sents,
+}
+json.dump(out, open(os.path.join(HERE, "units.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(len(sents), "units")

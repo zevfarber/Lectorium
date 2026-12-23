@@ -113,3 +113,9 @@
 - «типунъ … не судья»: the note suggests, as our guess, that an older тіунъ / тивунъ ‘steward and judge’ lies behind типунъ ‘the pip’. The text and the English keep the pip.
 - The glossary entry себѣ still lacks the prepositional (о себѣ): it is 257 characters long, the limit is 260, and entries are broadened, never rewritten. The unit's note explains the form. To decide: may a full entry be shortened so that a new use fits?
 - Labels h–o voiced х, к, л, м, н, о, as suggested under pribautki-a.
+
+## 2026-12-23 · pribautki-c published
+- The Latin labels p–z are voiced п, ку, р, с, т, у, икс, игрек, зет: a letter where one matches, else the letter's Russian name.
+- «у̀тро(ѣ)сь» is voiced у́тресь and «жи(у)равли» журавли (Afanasyev's bracketed letter, as with «и(ѣ)сть»); «инова», «свинова» are spelled иного, свиного.
+- Uncertain, hedged in the notes: «изварецъ» (‘brew’) and whether the impossible orders of jingle r are a riddle; «творѝла» (Afanasyev glosses a noun, we read a verb); «выпадали» (stress); «Курошинскимъ» (place not identified, stress a guess); «съ торгу»; «нашивали» (‘stitched’, or ‘used to carry’); «считается» (‘squaring accounts with’); «мудрость» (‘wonder’). The Vologda line is taken to cover jingle r only.
+- The published glossary entry «пирожка» prints the Ukrainian stress as пирі́жок; it should be пиріжо́к. Left as it is, since entries are broadened, never rewritten. To decide: may such a stress be corrected in place?

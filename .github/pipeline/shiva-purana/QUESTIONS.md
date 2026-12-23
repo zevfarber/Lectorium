@@ -225,3 +225,7 @@
   v. 17 is one half-verse in the print; its division into two lines is ours, and the note says so.
   Wrongly divided or run together: vv. 18, 26, 32, 33, 36, 43, 52, 56. Irregular, told in the note: v. 2 मनोयायि with a masculine; v. 61 विरेचे (a perfect of vi-rac like pece).
   Sense uncertain, marked "[?]": v. 36 लीलयाकृतिम्, v. 43 वस्तुं, v. 64 वासयामास संग्रहम्, v. 67. v. 34 ऐकपद्येन taken as "together". v. 47: a second gift of a club, with no giver of its own.
+- 2026-12-23 · shiva-purana-045 (Kumāra 6): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 2 वै वै → वै; v. 7 काम → कामं; v. 15 विवुध- → विबुध-; v. 16 गणपस्याऽऽग- → गणयस्याऽऽग- (probable, from the sense; translated so); v. 19 साधुनां → साधूनां, यज्ञ → यज्ञं; v. 33 स्वामी वचनं → स्वामिवचनं. Perhaps: v. 29 श्रम → अश्रम (the opposite sense: the goat not tired). The emendations are ours; no other text was opened.
+  Irregular, told in the note: v. 11 दीनानाथ, -विदब्रह्मा-; v. 12 -नाथो प्रभुः; v. 18 the genitive विघ्नकारिणाम्.
+  Wrongly divided or run together: vv. 8, 14 (not in the note), 23.
+  Sense uncertain, marked "[?]": v. 1 सूतिकाम् (taken as su-ūtikā, "fine play", with महोति- of 042; so too महासूतिकरो, v. 28), v. 14 सदक्षमानः (or sa dakṣamāṇaḥ), v. 15 वरार्च्यः, v. 20 निवेशसकलाऽवनः, v. 29.

@@ -208,3 +208,7 @@
   Irregular, told in the note: vv. 11, 21 अभक्षत्, अभक्षः; v. 15 चक्रुर् for a 2nd person; v. 25 पावकादितम्; v. 33 स्म for स्मः; vv. 38, 55, 72 a single avagraha for ā + ā.
   Sense uncertain, told in the notes: v. 23 परं, v. 42 सुखी नात्मा, v. 53 विदाहकः, v. 61 अग्निना, v. 70 तत्र.
   Two dots read as specks, told in the notes: vv. 38 वमनं, 56 षट्.
+- 2026-12-23 · shiva-purana-042 (Kumāra 3): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 15 दिव्यज्ञांनम् → दिव्यज्ञानम्. Almost certain: v. 27 गृहात् → गुहात् (translated so; literal as printed, marked "[?]"). Perhaps: v. 34 पुत्रक → पुत्रकः.
+  v. 18 श्वेतनामा: as printed "one named White", who by v. 19 is Agni; a mountain named Śveta seems to be meant (v. 20 "its peak"). Translated as printed, told in the note.
+  Irregular, told in the note: v. 9 विश्वामित्रेति, v. 28 तस्थाऽऽवानंद-, v. 30 सर्वास्ता कृत्तिकाः, v. 40 single avagraha for a + ā. Run together: vv. 11, 26.
+  Sense uncertain: महोति- (vv. 5, 11, 15, 38), taken as mahā-ūti, "great play" (Monier-Williams has this sense from one place, Bhāgavata Purāṇa 8.5.44; "great help" is possible); v. 26 तच्छरणं, "their" or "his" refuge.

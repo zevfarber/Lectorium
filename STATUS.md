@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-23 23:44 UTC_
+_Last changed: 2026-12-23 23:47 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -30,7 +30,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
 - **Kalīla and Dimna** (`kalila`) — WORKING NOW: 0 of 58 parts published
-- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 0 of 69 parts published
+- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 1 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 0 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — waiting in line: 0 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — waiting in line: 0 of 47 parts published
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 473 nights published. Last log line: 2026-12-23T23:18Z (unattended) · Night 474 (P1473L01–P1474L18, 40 lines) · 27 units, 1 of verse (3 lines) · nothing skipped · 407 tokens · 1 slice, check_slice 
+- **The Thousand and One Nights** — in progress: 475 nights published. Last log line: 2026-12-23T23:45Z (unattended) · Night 476 (P1476L18–P1478L17, 43 lines) · 23 units, 1 of verse (5 lines) · nothing skipped · 437 tokens · 1 slice, check_slice 
 
 ## Not on any queue, not finished
 

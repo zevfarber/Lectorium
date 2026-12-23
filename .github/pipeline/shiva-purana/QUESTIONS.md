@@ -253,3 +253,8 @@
   Irregular, told in the note: v. 27 नानाविधिः; v. 34 शाश्वते for a dative; v. 45 आप्याय for the causative; v. 46 स्म for स्मः; v. 52 भजंतु with यूयं; vv. 20 and 47 no finite verb.
   Run together: vv. 6 (told), 55 (told). Dots read as specks: vv. 3, 11, 12.
   Sense uncertain, marked "[?]": v. 25 कृत्वा मूर्ध्नि (perhaps घ्रात्वा); v. 41 संयमप्रणताय. Also v. 31 सनातनम् taken with āvāhanam.
+- 2026-12-23 · shiva-purana-052 (Yuddha 1): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 5 सनत्कुमारं → सनत्कुमारः (sense); v. 15 बुभूवुर् → बभूवुर्; v. 27 प्रसंन्नो → प्रसन्नो; v. 34 पचभिर् → पंचभिर्; v. 48 पुष्प संस्थिते → most likely पुष्यसंस्थिते; v. 54 एवमस्तीति → perhaps एवमस्त्विति; v. 55 कुत्र → most likely कुरु; v. 56 नारकपुत्राणां → तारकपुत्राणां; v. 60 पुत्रत्रयं → most likely पुरत्रयं; v. 66 फलाद्यैः → perhaps फलाढ्यैः. The emendations are ours; no other text was opened. The translation follows the corrected word in vv. 5, 15, 34, 48, 55, 56, 60; it follows the print in vv. 54, 66.
+  Irregular, told in the note: v. 19 कर्षयामासुः with ṣ for ś; v. 27 मुने in Brahmā's speech; v. 32 समृत्यवः for an accusative; v. 39 स with तपः; v. 59 तेभ्यो सुरेभ्यश्च read as तेभ्योऽसुरेभ्यश्च.
+  Wrongly divided: vv. 44, 48, 54, 65; run together: vv. 15, 23, 45, 58, 72, 75 (all told).
+  Sense uncertain, marked "[?]": v. 17 आसाद्य देहं क्षौमेण (perhaps आच्छाद्य); v. 31 पांतु नः परिपंथिनः; v. 39 तद्गतं read as two words; v. 41 second line; v. 49 लीलाभ्रसंस्थिते; v. 51 मे कुहेलया; v. 68 समयादिशिकैः.
+  `about` speaks of the chariot (chapter 8) and the burning (chapter 10) from the OCR only: read again when those chapters are established.

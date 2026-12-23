@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scan tools for Sefer Raziel (run from this folder).
 
-  python3 page.py next                      -> the next part to do (first in parts.json not published; raziel-intro last)
+  python3 page.py next                      -> the next part to do (first in parts.json not published; the preface is raziel-intro-1 ... -8, seq -8 ... -1)
   python3 page.py tiles <scanpage> [outdir]  -> fetches the page image and cuts it into overlapping tiles,
                                                right half (R) and left half (L), ~5 lines each, to read one by one
   python3 page.py zoom <scanpage> x0 y0 x1 y1 [out.png]  -> a crop of the page image (for doubtful letters)

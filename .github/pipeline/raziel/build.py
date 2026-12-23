@@ -112,8 +112,8 @@ json.dump(story, open(os.path.join(ROOT, "raziel-%s.json" % num), "w", encoding=
 json.dump(dict(sorted(glo.items())), open(gpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 # library entry (stories.json), placed after the last raziel- entry, ordered by seq
 sp = os.path.join(ROOT, "stories.json"); raw = open(sp, encoding="utf-8").read(); D = json.loads(raw); S = D["stories"]
-seq = {"intro": -1}.get(num, None)
-seq = int(num) if seq is None else seq
+# the preface parts intro-1 ... intro-8 stand before part 000, in order: seq -8 ... -1
+seq = int(num[len("intro-"):]) - 9 if re.fullmatch(r"intro-[1-8]", num) else int(num)
 ent = {"id": story["id"], "title": story["title"], "titleEn": story["titleEn"], "language": "Hebrew",
        "work": story["work"], "workEn": story["workEn"], "part": story["part"], "file": "raziel-%s.json" % num, "seq": seq}
 S[:] = [s for s in S if s["id"] != ent["id"]]

@@ -2,8 +2,104 @@
  "work": "Sefer Raziel HaMalakh",
  "edition": "Amsterdam 1701 (Moshe ben Avraham Mendes Coutinho), copy at the University of Pennsylvania Libraries",
  "source": "Penn Libraries scan, public domain: fetch pages with page.py (source/penn-pages.json). Scan page numbers here are the ones page.py takes (p. 1 title page; pp. 2-3 printer's preface; pp. 4-92 the book). Scan page 5 = fol. 3a (leaf letter ג at top right); the running head is ספר רזיאל המלאך / ספר רזיאל.",
- "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. raziel-intro (the printer's preface) is done last.",
+ "boundaryRule": "One part ≈ one scan page (scanPages is a first guess). Each part starts exactly where the previous published part's `end` stops, and ends at the last paragraph end (or, failing that, the last sentence end) on its page; record the real `start`, `end` and pages. If a page is too dense for one firing (over ~70 units), stop at a paragraph end and let the next part continue. If the book's text is not finished when raziel-089 is published, append raziel-090, raziel-091… with the same shape. The preface (scan pp. 2-3) is done last, as raziel-intro-1 ... raziel-intro-8 (seq -8 ... -1, so that it stands before raziel-000).",
  "parts": [
+  {
+   "id": "raziel-intro-1",
+   "seq": -8,
+   "scanPages": [
+    2,
+    2
+   ],
+   "name": "The corrector's preface 1: The book and its copies",
+   "status": "todo",
+   "start": "scan p. 2 line 1: לשם יחוד הקב״ה",
+   "end": "scan p. 2, inside line 16: ספר שאינו מוגהה בביתו"
+  },
+  {
+   "id": "raziel-intro-2",
+   "seq": -7,
+   "scanPages": [
+    2,
+    2
+   ],
+   "name": "The corrector's preface 2: What the book is for",
+   "status": "todo",
+   "start": "scan p. 2, inside line 16: וגם מצאתי בו תועלת",
+   "end": "scan p. 2, inside line 25: הנקרא בשמי וגו׳"
+  },
+  {
+   "id": "raziel-intro-3",
+   "seq": -6,
+   "scanPages": [
+    2,
+    2
+   ],
+   "name": "The corrector's preface 3: Why the secrets were lost",
+   "status": "todo",
+   "start": "scan p. 2, inside line 25: וגם ראיתי אחר רואי",
+   "end": "scan p. 2 line 34, its end: צרור וחתם במקומו׳ הללו"
+  },
+  {
+   "id": "raziel-intro-4",
+   "seq": -5,
+   "scanPages": [
+    2,
+    3
+   ],
+   "name": "The corrector's preface 4: The lamp and the torch",
+   "status": "todo",
+   "start": "scan p. 2 line 35: ויש מהם אומרים שנתחלפו",
+   "end": "scan p. 3, inside line 2: שיכל לדבק בהקב״ה"
+  },
+  {
+   "id": "raziel-intro-5",
+   "seq": -4,
+   "scanPages": [
+    3,
+    3
+   ],
+   "name": "The corrector's preface 5: This world and the next",
+   "status": "todo",
+   "start": "scan p. 3, inside line 2: וידוע כי חלק הנגלה",
+   "end": "scan p. 3 line 13, end of paragraph: מה פעל אל :"
+  },
+  {
+   "id": "raziel-intro-6",
+   "seq": -3,
+   "scanPages": [
+    3,
+    3
+   ],
+   "name": "The corrector's preface 6: Adam's book",
+   "status": "todo",
+   "start": "scan p. 3 line 14: ראה זה ספר תולדת אדם",
+   "end": "scan p. 3 line 30, end of paragraph: אבל בטהרה :"
+  },
+  {
+   "id": "raziel-intro-7",
+   "seq": -2,
+   "scanPages": [
+    3,
+    3
+   ],
+   "name": "The corrector's preface 7: What is in the book",
+   "status": "todo",
+   "start": "scan p. 3 line 31: באו וראו שבח זה הספר",
+   "end": "scan p. 3, inside line 43: שצריך לכון ולא לדבר :"
+  },
+  {
+   "id": "raziel-intro-8",
+   "seq": -1,
+   "scanPages": [
+    3,
+    3
+   ],
+   "name": "The corrector's preface 8: The ban and the signature",
+   "status": "todo",
+   "start": "scan p. 3, inside line 43: גם זה צריך להודיע",
+   "end": "scan p. 3 line 50, the end of the preface: דיין דק״ק אמשטרדם :"
+  },
   {
    "id": "raziel-000",
    "seq": 0,
@@ -4934,19 +5030,6 @@
    "start": "scan p. 92 line 36 (fol. 46b), the paragraph with the large words שקו צית: הוא טוב לאדם הלובש בגדי שק ואפר על ראשו; the last part, to the book's close and the typesetter's colophon (line 45)",
    "end": "scan p. 92 line 43 (fol. 46b), the end of the book's text: ברוך ה׳ לעולם אמן אמן : (lines 44-45, the typesetter's colophon, are given in the last note)",
    "file": "raziel-397.json"
-  },
-  {
-   "id": "raziel-intro",
-   "seq": -1,
-   "scanPages": [
-    2,
-    3
-   ],
-   "name": "The printer's preface (הקדמה דבעל המגיה)",
-   "status": "todo",
-   "start": "top of scan p. 2",
-   "end": "end of scan p. 3",
-   "last": true
   }
  ]
 }

@@ -124,3 +124,10 @@
   Bhāgavata Purāṇa 4.6 would probably settle vv. 7, 8 and 10 (see the entry on part 021: not opened, waiting for Zev's leave).
 - 2026-12-23 · shiva-purana-023 (Satī 42), speaker line before v. 42: the print has ब्रह्मोबाच (ब for व, a clear misprint). The pin check accepts only speaker lines ending in वाच / ऊचुः and refused it; the check was
   left as it is, and the established text has ब्रह्मोवाच. This is the one place where the established text departs from the leaf.
+- 2026-12-23 · shiva-purana-023 (Satī 42): clear misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text:
+  v. 8 दद्भियर्ज्ञ- → दद्भिर्यज्ञ-; v. 11 संम्राट् → सम्राट्; v. 13 ससामंत्र्य → समामंत्र्य; v. 31 प्रणतोः → प्रणतो; v. 33 शंकरमानतोमि → शंकरमानतोस्मि; v. 38 द्विजा → द्विजान्; v. 42 लोकशकरम् → लोकशंकरम्;
+  v. 43 वाश्प- → बाष्प-; speaker before v. 44 विष्णुवाच → विष्णुरुवाच; v. 47 त्वंद्गणेन → त्वद्गणेन, कृत → कृतं; spacing only: v. 12 संप्रोचुःपरितुष्टाः, v. 26 सवनी यपशोः, v. 29 हर महाद्वेष-, शिवावलोक नात्,
+  चन्द्रइव, v. 35 तत्त्वंमया. The speaker line before v. 42 is the one set right in the text (entry above); its note gives the print's ब्रह्मोबाच.
+  Probable, the translation follows the likely reading and the note says so: v. 45 प्रभोः (प्रभो). Guesses followed, marked "[?]": v. 4 वर्णमेवानुचिंतये (वर्णये नानुचिंतये; तनौ तु left out), v. 6 क्लेदनं (क्लेशनं),
+  v. 9 उच्छेदनं (उच्छेषणं), v. 45 कृताश्चासुकृता (कृताश्च सुकृता). Print kept, the likely reading only in the note: v. 7 यज्ञशीर्ष्णो (दग्धशीर्ष्णो), v. 10 अश्विनौ (अश्विनोः), v. 51 सबोधः (संबोधः), त्वमेवं (त्वमेव).
+  Sense uncertain, marked "[?]": v. 40 (nothing governs अमरान्). Bhāgavata Purāṇa 4.7 would probably settle vv. 1, 4, 7, 9 and 10 (see the entry on part 021: not opened, waiting for Zev's leave).

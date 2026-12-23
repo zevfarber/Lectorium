@@ -1,0 +1,259 @@
+{
+ "story": "kebra-nagast-ch95",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 27,
+ "generated": "2026-12-23T12:26:54Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1517,
+   "heard": "T'as à oua m'est oua bahbouh kabroulan gusaity oppia",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወኀምስቱ ፡ ኀበ ፡ ኀብሩ ፡ ክብሩ ፡ ለንጉሠ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1265,
+   "heard": "Je veux dire à l'abri de sa jeito pour que ce soit bien pour solche gastronomie pour telephévedon mounted sur ce moment-là",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወበእንተሰ ፡ ክብረ ፡ ነገሥት ፡ አእመርነ ፡ ወጠየቅነ ፡ ከመ ፡ ይከብር ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ንጉሠ ፡ ጽዮን ፡ ውእቱ ፡ ወበኵርኒ ፡ ውእቱ ፡ እምዘርአ ፡ ሴም ፡ ወማኅደሩሂ ፡ ውስተ ፡ ጽዮን ፡ ለእግዚኣብሔር ፡ ውእቱ ፡ ወበህየ ፡ ይሰብር ፡ ኀይለ ፡ ኵሎሙ ፡ ፀሩ ፡ ወጸላእቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1318,
+   "heard": "Ils ont voulu qu'ils ne fassent pas les choses de notre ambiance  Les enfants de l'Israël ont pu se omâtir  pour que le pays soignke auxquels ils vont  veulent qu'il soit pu Neighbors  donc ils pensent que laocumented étranger  n'a pas d'actualité",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወእምድኅሬሁ ፡ ንጉሠ ፡ ሮም ፡ መሲሑ ፡ ለእግዚኣብሔር ፡ በእንተ ፡ ዕፀ ፡ መስቀል ። ወመንግሥተ ፡ እስራኤልሰ ፡ እምአመ ፡ ተወልደት ፡ ባሕርይ ፡ እምኔሆሙ ፡ ወእምባሕርይ ፡ ካዕበ ፡ ተወልደ ፡ ፀሐየ ፡ ጽድቅ ፡ ተሰዊሮ ፡ በሥጋ ፡ ዚአሃ ፡ ወእመሰ ፡ ኢተሰወረ ፡ በሥጋ ፡ ሰብእ ፡ እመ ፡ ኢተርእየ ፡ ለአዕይንተ ፡ መዋቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1462,
+   "heard": "La biseau se gagne de la puissance et de l'envers de leur pays et de leur âme.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ለቢሶ ፡ ሥጋነ ፡ ተመሰለ ፡ ኪያነ ፡ ወአንሶሰወ ፡ ምስሌሆሙ ፡ ወገብረ ፡ ተኣምረ ፡ ወመንክረ ፡ በማእከሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1301,
+   "heard": "Si le son est bien sur le point de tirer une bouche pour les deux,  c'est pas possible.  Si le son est bien sur le point de tirer une bouche pour les deux,  il faut que je entre le son sur le point de tirer une bouche pour les deux.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "አንሥአ ፡ ሙታኒሆሙ ፡ ወፈወሰ ፡ ድዉያኒሆሙ ፡ ወአብርሀ ፡ አዕይንተ ፡ ዕዉራኒሆሙ ፡ ወከሠተ ፡ እዝነ ፡ ጽሙማኒሆሙ ፡ ወእለ ፡ ለምጽ ፡ አንጽሐ ፡ ወርኁባነ ፡ አጽገበ ፡ ወብዙኀ ፡ ተኣምረ ፡ ወመንክረ ፡ ገብረ ፡ ዘተጽሕፈ ፡ ወዘኢተጽሕፈ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1511,
+   "heard": "Mais comme il est en train de faire des choses pour lui, il faut que tout le monde s'en repose et qu'il ne s'en repose pas.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ዮሐንስ ፡ ወንጌላዊ ፡ ወልደ ፡ ዘብዴዎስ ፡ ሶበሰ ፡ ተጽሕፈ ፡ ኵሉ ፡ ዘገብረ ፡ ኢየሱስ ፡ እመ ፡ ኢያግመሮ ፡ ዓለም ፡ ጥቀ ፡ መጻሕፍቲሁ ፡ ዘእምተጽሕፈ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1284,
+   "heard": "Et vous avez appris et vous avez appris ce que vous avez trouvé à l'enquête de la chambre de Béla, et vous avez appris et vous avez appris, et vous avez appris et vous avez appris.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ኵሎ ፡ ሶበ ፡ ርእዩ ፡ ደቂቀ ፡ እስራኤል ፡ ዐላዊያን ፡ አምሰልዎ ፡ ከመ ፡ ሰብእ ፡ ወቀንኡ ፡ ላዕሌሁ ፡ በዘ ፡ ርእዩ ፡ ወሰምዑ ፡ ወሰቀልዎ ፡ ዲበ ፡ ዕፀ ፡ መስቀል ፡ ወቀተልዎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1255,
+   "heard": "Je vous remercie à la fin de l'année de la fin de l'année, la France et les Canadiens,  pour votre soutien et la production de l'économie, et pour la fin de l'année que nous avons été des Etats-Unis.  Je vous remercie, et je vous remercie, pour votre soutien et la production de l'économie.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ እሙታን ፡ በሣልስት ፡ ዕለት ፡ ወዐርገ ፡ ሰማያተ ፡ በስብሐት ፡ ዲበ ፡ መንበረ ፡ መለኮት ፡ ወተወፈየ ፡ እምኀበ ፡ አብ ፡ መንግሥተ ፡ ዘኢየኀልቅ ፡ ለዓለመ ፡ ዓለም ፡ ላዕለ ፡ መንፈሳዊያን ፡ ወመሬታዊያን ፡ ወላዕለ ፡ ኵሉ ፡ ፍጥረት ፡ ከመ ፡ ለስሙ ፡ ይግነይ ፡ ኵሉ ፡ ልሳን ፡ ወይስግድ ፡ ኵሉ ፡ ብርክ ፡ ወይኴንን ፡ ሕያዋነ ፡ ወሙታነ ፡ ወይፈድዮ ፡ ለኵሉ ፡ በከመ ፡ ምግባሩ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1256,
+   "heard": "Ameha keha l'awmou lai hu lirai wae taferu basat zaal alam",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "አሜሃኬ ፡ ሀለዎሙ ፡ ለአይሁድ ፡ ይርአይዎ ፡ ወይትኀፈሩ ፡ ወይትኴነኑ ፡ በእሳት ፡ ዘለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1316,
+   "heard": "Et pour les gens qui ont pu s'occuper de l'église de l'Église,  nous avons pu faire des choses comme ceci,  pour les gens qui ont pu s'occuper de l'Église de l'Église.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንሕነሰ ፡ እለ ፡ አመነ ፡ በርትዕት ፡ ሃይማኖት ፡ ዲበ ፡ መንበርነ ፡ ንሄሉ ፡ ወንትፌሣሕ ፡ ምስለ ፡ መምህራን ፡ ሐዋርያት ፡ ለእመ ፡ ሖርነ ፡ በፍኖተ ፡ ክርስቶስ ፡ ወበትእዛዛቲሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et donc, le monde est en fond de vous.  Pour vous, le monde est en fond de vous.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ሰቀሉ ፡ መድኀኔ ፡ ዓለም ፡ ኮኑ ፡ ዝርዋነ ፡ ወመንግሥቶሙ ፡ ኮነት ፡ ብዱተ ፡ ወኀልቁ ፡ ወተሠረዉ ፡ እስከ ፡ ለዓለመ ፡ ዓለም ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1412,
+   "heard": "Et à l'heure où la sainte-députée est allée,  elle a été à l'horloge avec une avion qui s'est rendue.  Elle a été députée dans le centre de la sainte-députée.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወይቤሉ ፡ ኵሎሙ ፡ ማኅበረ ፡ ቅዱሳን ፡ ጥዩቀ ፡ በአማን ፡ የዐቢ ፡ ወይትሌዐል ፡ ወይከብር ፡ ንጉሠ ፡ ኢትዮጵያ ፡ እምኵሎሙ ፡ ነገሥተ ፡ ምድር ፡ በእንተ ፡ ክብራ ፡ ወዕበያ ፡ ለጽዮን ፡ ሰማያዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.131,
+   "heard": "Il n'y a pas d'éclipation, mais de la maison, elle est onlyée.  Et alors, il n'y a pas d'éclipation, mais de l'éclipation.  Et il n'y a pas d'éclipation, mais de l'éclipation.  Et je pense que le pays est une main pour les éclipations.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወእግዚኣብሔር ፡ አፍቀሮሙ ፡ ለሕዝበ ፡ ኢትዮጵያ ፡ እስመ ፡ ዘእንበለ ፡ ያእምሩ ፡ ሕጎ ፡ ሠረዉ ፡ ጣዖቶሙ ፡ ወእለሰ ፡ ተውህቦሙ ፡ ሕገ ፡ እግዚኣብሔር ፡ ገብሩ ፡ ጣዖተ ፡ ወሰገዱ ፡ ለአማልክት ፡ ዘይጸልእ ፡ እግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Pour l'instant, tout le monde nous a dit qu'il s'est dit qu'il ne s'est pas fait en face pour le coup.  Et il ne m'a pas dit qu'il ne s'est pas fait en face pour le coup.  Il n'a pas fait en face pour l'occasion de la baie de l'Éthiopie.  On ne peut pas dire qu'il n'a pas fait en face pour l'occasion de l'Éthiopie.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወበደኃሪ ፡ አመ ፡ ተወልደ ፡ ከመ ፡ ይቤዝዎ ፡ ለአዳም ፡ ገብረ ፡ ተኣምረ ፡ ወመንክረ ፡ በቅድሜሆሙ ፡ ወኢአምኑ ፡ ቦቱ ፡ ኢበስብከቱ ፡ ወኢበስብከተ ፡ አበዊሁ ፡ ወሕዝበ ፡ ኢትዮጵያሰ ፡ አምኑ ፡ በአሐዱ ፡ ረድእ ፡ መሀይምን ፡ ወበእንተዝ ፡ አፍቀሮሙ ፡ እግዚኣብሔር ፡ ፈድፋደ ፡ ለሕዝበ ፡ ኢትዮጵያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1484,
+   "heard": "Aux sous-oubélopas, s'adonnent à l'échec,  la personne ne peut pas se croire qu'elle est en train de se faire croire.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ ወይቤልዎ ፡ ጳጳሳት ፡ ሠናየ ፡ ነበብከ ፡ ወርቱዕ ፡ ቃልከ ፡ ወጥዩቀ ፡ ፈከርከ ፡ ወተርጐምከ ፡ ለነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1434,
+   "heard": "Je vous remercie pour la suite, Paulus.  Je vous remercie pour la suite, Paulus.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ጳውሎስ ፡ አኮኑ ፡ ዘርአ ፡ አብርሃም ፡ አልዐለ ፡ ውእቱ ፡ ዘርአ ፡ ሴም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "Kulomune agast midirumuntu wa ruyan nihu l'alegh zia biir sabay tiopia",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ኵሎሙ ፡ ነገሥተ ፡ ምድር ፡ እሙንቱ ፡ ወኅሩያኒሁ ፡ ለእግዚኣብሔር ፡ ሰብአ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1234,
+   "heard": "Et bien sûr que les cimaux ne sont pas là pour élever les reculés,  mais pour élever les chambres de la population et d'établir une impôtière,  c'estу qu'ils ont mates comme un ami ou un ami,  donc ils ont tout le temps reculés.  Et les cimations, les cas, les plus bonses,  les plus infligés, les plus procheites,  les plus magnifiques,  et les plus gênants,  les plus mignons,  et les plus profondes,  les plus magnifiques emplorations",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "እስመ ፡ ማኅደሩ ፡ ለእግዚኣብሔር ፡ ኮነት ፡ ህየ ፡ ጽዮን ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ወታቦተ ፡ ኪዳኑ ፡ እንተ ፡ ረሰያ ፡ ለምሥሃል ፡ በእንተ ፡ ምሕረተ ፡ ውሉደ ፡ ሰብእ ፡ ለክራማት ፡ ወለዝናማት ፡ ለአትክልት ፡ ወለፍረያት ፡ ለአሕዛብ ፡ ወለበሓውርት ፡ ለነገሥት ፡ ወለመኳንንት ፡ ለሰብእ ፡ ወለእንስሳ ፡ ለአዕዋፍ ፡ ወለአራዊት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1291,
+   "heard": "Au sein de la paix, nous avons pu faire des prises pour la paix.  Nous avons pu faire des prises pour la paix.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ወይቤሎሙ ፡ ጎርጎርዮስ ፡ ጳጳስ ፡ ገባሬ ፡ መንክር ፡ በአማን ፡ ተውህበት ፡ ለነ ፡ መድኀኒት ፡ ለኵልነ ፡ ሕዝበ ፡ ክርስቲያን ፡ ለእለ ፡ አመነ ፡ ባቲ ፡ ለእግዝእትነ ፡ ማርያም ፡ አምሳሊሃ ፡ ለጽዮን ፡ ሰማያዊት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1257,
+   "heard": "Si nous ne pouvons pas le faire, on va le faire parce que nous ne devons pas l'entendre mais je vais parler avec moi, pour que tout le monde entainante le fait essentially que nous ne pouvons pas le faire.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "እስመ ፡ ኀደረ ፡ እግዚኣብሔር ፡ ውስተ ፡ ከርሠ ፡ ድንግል ፡ ወተወልደ ፡ እምኔሃ ፡ ዘእንበለ ፡ ሩካቤ ፡ ወበአጽባዕተ ፡ እግዚኣብሔር ፡ ተጽሕፈ ፡ ዐሠርቱ ፡ ቃላት ፡ ዘሕግ ፡ ተገብረ ፡ ውስተ ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.141,
+   "heard": "Et si vous avez des choses à faire, vous pouvez vous donner des conseils à vos parents,  et vous pouvez vous donner des conseils à vos parents,  comme le nom de l'homme, pour que vous puissiez avoir des pensées.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ሀቡ ፡ ንንግር ፡ ትንቢቶሙ ፡ ለነቢያት ፡ አበዊነ ፡ ቀደምት ፡ ቅዱሳን ፡ እምኦሪተ ፡ ሙሴ ፡ ወነቢያት ፡ በእንተ ፡ ክርስቶስ ፡ መድኀኒነ ፡ ከመ ፡ ይስምዑ ፡ ደኃሪ ፡ ትውልድ ፡ ፍካሬ ፡ ዜና ፡ ዘንዜንዎሙ ፡ በእንተ ፡ ተርጕሞ ፡ መጻሕፍት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1421,
+   "heard": "Nous avons pu voir le nom de l'État et de l'État,  mais nous avons aussi vu le nom de l'État et de l'État.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ነአኀዝኬ ፡ እምርእሰ ፡ መጽሐፍ ፡ ወንለቡ ፡ በመንፈስ ፡ በከመ ፡ ይቤ ፡ ዳዊት ፡ በመንፈስ ፡ ቅዱስ ፡ ውስተ ፡ ርእሰ ፡ መጽሐፍ ፡ ተጽሕፈ ፡ በእንቲአየ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1468,
+   "heard": "A ou sa way be mint with the tool is a mess rough",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "አውሥአ ፡ ወይቤ ፡ ምንት ፡ ውእቱ ፡ ርእሰ ፡ መጽሐፍ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1254,
+   "heard": "Aux sous-webélos, le tourisme de la tâche a faible entre Christos et le Dacéa Biel.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "አውሥኡ ፡ ወይቤልዎ ፡ ዝውእቱ ፡ ኦሪት ፡ ዘተጽሕፈ ፡ በእንተ ፡ ክርስቶስ ፡ ወልደ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1352,
+   "heard": "Ouai, bébé, pas que d'ami, gabarit, c'est à dire,  samaye, oua, m'dirawah, loo, oua, m'ditqat.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ በቀዳሚ ፡ ገብረ ፡ እግዚኣብሔር ፡ ሰማየ ፡ ወምድረ ፡ ወህልው ፡ እምትካት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1362,
+   "heard": "On a une certaine façon de faire de l'exemple le plus important,  et de faire de l'exemple le plus important.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወምድርሰ ፡ ኢኮነት ፡ ድሉተ ፡ አላ ፡ ድሙራን ፡ ጽልመት ፡ ወነፋስ ፡ ወማይ ፡ ወጊሜ ፡ ወመሬት ፡ ኵሎሙ ፡ ድሙራን ፡ ወመንፈሰ ፡ እግዚኣብሔር ፡ ይጼልል ፡ መልዕልተ ፡ ማይ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1313,
+   "heard": "Zanta sa zaybe bak al eqziabir tafatru samayat huamdir wa manfasa eqziabir adder al alakullu fitrat bihil",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ዘንተሰ ፡ ዘይቤ ፡ በቃለ ፡ እግዚኣብሔር ፡ ተፈጥሩ ፡ ሰማያት ፡ ወምድር ፡ ወመንፈሰ ፡ እግዚኣብሔር ፡ ኀደረ ፡ ላዕለ ፡ ኵሉ ፡ ፍጥረት ፡ ብሂል ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

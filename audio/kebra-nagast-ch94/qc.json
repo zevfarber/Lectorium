@@ -1,0 +1,160 @@
+{
+ "story": "kebra-nagast-ch94",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 16,
+ "generated": "2026-12-23T12:21:50Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1551,
+   "heard": "T'assoir, Bartou, Kadami, Sabane, Nugusa, Itopia.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወአርባዕቱ ፡ ቀዳሚ ፡ ፀብአ ፡ ንጉሠ ፡ ኢትዮጵያ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1185,
+   "heard": "et que ce soit le plus important pour les enfants.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተንሥኡ ፡ ለፀብእ ፡ እምድኅረ ፡ ሠለስቱ ፡ አውራኅ ፡ እምነ ፡ ሀገረ ፡ ምስፍና ፡ ምስለ ፡ ማክዳ ፡ እሙ ፡ ወጽዮን ፡ እግዝእቱ ፡ ወሌዋዊያን ፡ ይጸውርዋ ፡ ለታቦተ ፡ ሕግ ፡ ምስለ ፡ ንዋየ ፡ ሐቢቶሙ ፡ ወእንዘ ፡ የሐውሩ ፡ በብዙኅ ፡ ግርማ ፡ ከመ ፡ አሜሃ ፡ በደብረ ፡ ሲና ፡ አመ ፡ ያወርዳ ፡ እግዚኣብሔር ፡ እምሰማያት ፡ ለጽዮን ፡ በቅድስና ፡ ኀበ ፡ ሙሴ ፡ ወአሮን ፡ ወከማሁ ፡ ይጸውርዋ ፡ ለታቦተ ፡ ሕግ ፡ አዛርያስ ፡ ወኤልሚያስ ፡ ወባዕዳን ፡ ደቂቀ ፡ ኀይለ ፡ እስራኤል ፡ እንዘ ፡ የሐውሩ ፡ በየማና ፡ ወበፀጋማ ፡ በገቦሃ ፡ በፍጽማ ፡ ወበኳላሃ ፡ እንዘ ፡ ይሴብሑ ፡ ወይዜምሩ ፡ እንዘ ፡ መሬታዊያን ፡ ከመ ፡ ኀይለ ፡ ሰማያዊያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1406,
+   "heard": "Je n'ai pas le droit de dire que je suis un homme qui ne me dévise pas.  Mais je n'ai pas le droit de dire que je suis un homme qui ne dévise pas.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወወሀቦሙ ፡ እግዚኣብሔር ፡ ቃለ ፡ ሠናየ ፡ ወዜማ ፡ መንክረ ፡ እስመ ፡ ሠምረ ፡ እግዚኣብሔር ፡ ከመ ፡ ይሴባሕ ፡ ቦሙ ። ወበጽሑ ፡ እምሀገረ ፡ ምስፍና ፡ ተዐየኑ ፡ በማየ ፡ አበው ፡ ወበነግህ ፡ አጥፍእዋ ፡ ለብሔረ ፡ ዛዉ ፡ ምስለ ፡ ሐድያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1509,
+   "heard": "Le soleil a pu être comme le corps et les vis, et le corps est comme le corps et les vis de la vie.  Et le corps est un peu plus grand, et le corps est comme le corps et les vis de la vie.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "እስመ ፡ ጋእዘ ፡ ባ ፡ ምስሌሆሙ ፡ እምቀዳሚ ፡ ወእምዝ ፡ አጥፍእዎሙ ፡ ወቀተልዎሙ ፡ በአፈ ፡ ኀጺን ። ወተኃለፉ ፡ እምህየ ፡ ወተዐየኑ ፡ ጌርሳ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1351,
+   "heard": "Je suis un jeune homme et il n'est pas venu megged pour ça.  Je suis venu meody gière et il n'a pas pu être connu.  J'ai fait le surplus du tout pour la sorte de congestions.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ አጥፍኡ ፡ ሀገረ ፡ ሰባድዕት ፡ እለ ፡ ገጾሙ ፡ ሰብእ ፡ ወዘነበ ፡ አድግ ፡ ውስተ ፡ ሐቌሆሙ ። ወገብአት ፡ ወተዐየነት ፡ ውስተ ፡ ሀገረ ፡ ጽዮን ፡ ወነበሩ ፡ ባቲ ፡ እስከ ፡ ሠለስቱ ፡ አውራኅ ፡ ወአንሥኡ ፡ ሰረገላቲሆሙ ፡ ወበጽሑ ፡ ሀገረ ፡ ምስፍና ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.136,
+   "heard": "Et il faut qu'ils soient en train de se dévisser et de se dévisser,  pour qu'ils ne soient pas en train de se dévisser et de se dévisser.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወእምህየ ፡ በአሐቲ ፡ ዕለት ፡ በጽሑ ፡ ሀገረ ፡ ሳባ ፡ ወአጥፍእዋ ፡ ለኖባ ፡ ወእምህየ ፡ ተዐየኑ ፡ ሳባ ፡ ወአጥፍኡ ፡ እስከ ፡ ደወለ ፡ ግብጽ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1338,
+   "heard": "Et si on ne peut pas faire de l'argent, on peut faire de l'argent.  Et si on ne peut pas faire de l'argent, on peut faire de l'argent.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወኮነ ፡ ግርማ ፡ ዐቢይ ፡ ለንጉሠ ፡ ኢትዮጵያ ፡ እስከ ፡ ያመጽኡ ፡ አምኃ ፡ ንጉሠ ፡ ምድያም ፡ ወንጉሠ ፡ ግብጽ ። ወበጽሑ ፡ ውስተ ፡ ሀገረ ፡ ምስፍና ፡ ወእምህየ ፡ ተዐየኑ ፡ አብዓት ፡ ወፀብኡ ፡ ውስተ ፡ ባሕረ ፡ ህንደኬ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et vous avez le droit de l'assurer pour que vous puissiez s'occuper de tout ce que vous avez fait.  Et vous avez le droit de l'assurer pour que vous puissiez s'occuper de tout ce que vous avez fait.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወአብአ ፡ ንጉሠ ፡ ህንደኬ ፡ አምኃ ፡ ወጋዳ ፡ ወሰገደ ፡ ለሊሁ ፡ ለንጉሠ ፡ ኢትዮጵያ ። ወኀበ ፡ ኵሉ ፡ ዘፈቀደ ፡ ወፀብአ ፡ አልቦ ፡ ዘይመውኦ ፡ ዘእንበለ ፡ ዘይመውእ ፡ ለሊሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1435,
+   "heard": "Et il n'y a pas de problème, mais il y a des choses qui sont très importantes pour nous.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወእለ ፡ ያስተሓይጽዎ ፡ በውስተ ፡ ትዕይንቱ ፡ ከመ ፡ ይስምዑ ፡ ዜና ፡ ወይንግሩ ፡ ለሀገሮሙ ፡ ወኢይክሉ ፡ ረዊጸ ፡ በሰረገላ ፡ እስመ ፡ ለሊሃ ፡ ጽዮን ፡ ታደክም ፡ ኀይሎሙ ፡ ለፀር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1287,
+   "heard": "Le monde est en train de s'occuper de la sœur de la sœur de la sœur de la sœur de la sœur et de l'amélioration du monde.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወንጉሥሰ ፡ ዳዊት ፡ ምስለ ፡ ሰራዊቱ ፡ ወሰራዊተ ፡ ሰራዊቱ ፡ ወኵሎሙ ፡ እለ ፡ ይትኤዘዙ ፡ በቃሉ ፡ ይረውጹ ፡ በሰረገላ ፡ ዘእንበለ ፡ ደዌ ፡ ወሕማም ፡ ዘእንበለ ፡ ረኃብ ፡ ወጽምእ ፡ ዘእንበለ ፡ ሃፍ ፡ ወድካም ፡ ይበጽሑ ፡ በአሐቲ ፡ ዕለት ፡ መጠነ ፡ ምሕዋረ ፡ ሠለስቱ ፡ አውራኅ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1292,
+   "heard": "Le maison de la France n'est pas le seul à le faire.  Mais il est la première à le faire.  Il n'est pas le seul à le faire.  Il n'est pas le seul à le faire.  Il n'est pas le seul à le faire.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወአልቦ ፡ ወኢምንተኒ ፡ ዘየኀጥኡ ፡ እምዘ ፡ ሰአሉ ፡ በኀበ ፡ እግዚኣብሔር ፡ በውስተ ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እስመ ፡ ለሊሁ ፡ ይነብር ፡ ምስሌሃ ፡ ወመልአኩ ፡ ይሜግባ ፡ ወማኅደሩ ፡ ለሊሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1453,
+   "heard": "La salle de l'alcool ne peut pas être prête pour la salle de l'alcool,  mais les verres sont très proches,  ils sont bien plus élevés,  il faut que les gens se souviennent de leur voie,  leurs droits sont très proches,  ils sont bien plus élevés,  ils ont le plus beau.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወለንጉሥ ፡ ዘይትለአክ ፡ ኀበ ፡ ደብተራሁ ፡ ለእመ ፡ ሖረ ፡ በኵሉ ፡ ፍኖቱ ፡ ወበገቢረ ፡ ፈቃዱ ፡ ይትገበር ፡ ኵሉ ፡ ዘፈቀደ ፡ ወዘኀለየ ፡ በልቡ ፡ ወዘአንጸረ ፡ በአጽባዕቱ ፡ ኵሉ ፡ ይትገበር ፡ በቃሉ ፡ ወኵሉ ፡ ይፈርሆ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1246,
+   "heard": "Vous pouvez le faire dans la salle.  Vous pouvez le faire en bas.  Vous pouvez le faire dans la salle.  Vous pouvez le faire dans le salle.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወውእቱሰ ፡ አልቦ ፡ ዘይፈርህ ፡ እስመ ፡ እደ ፡ እግዚኣብሔር ፡ ምስሌሁ ፡ እንተ ፡ ተዐቅቦ ፡ ሌሊተ ፡ ወመዐልተ ፡ እስመ ፡ ገብረ ፡ ፈቃዶ ፡ ወውእቱኒ ፡ ይገብር ፡ ሎቱ ፡ ወየዐቅቦ ፡ እምኵሉ ፡ እኩይ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1556,
+   "heard": "Zenta rakhab kubamats aftzebeta sofya zaku stintenya",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ዘንተ ፡ ረከብኩ ፡ እመጻሕፍት ፡ ዘቤተ ፡ ሶፍያ ፡ ዘቍስጥንጥንያ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1407,
+   "heard": "Je ne sais pas si vous avez vu ce qu'il y a, mais je suis content de voir vous.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወይቤልዎ ፡ እለ ፡ ህየ ፡ ሊቃነ ፡ ጳጳሳት ፡ አማንኬ ፡ ዝንቱ ፡ ዘተጽሕፈ ፡ እመዋዕለ ፡ ሰሎሞን ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.132,
+   "heard": "Et il est bien sûr que ce qui est en train de faire le travail,  est qu'il n'a pas de faute pour les salamons,  et il n'a pas de faute pour les salamons,  et il n'a pas de faute pour les salamons.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ድማትዮስ ፡ ዘአንጾኪያ ፡ እወ ፡ ይመስል ፡ እስከ ፡ ዕለተ ፡ ሞቱ ፡ ለሰሎሞን ፡ ዘተጽሕፈ ፡ ወእምድኅረ ፡ ሞቱሰ ፡ ለሰሎሞን ፡ እምባዕዳን ፡ ነቢያት ፡ ዘተጽሕፈ ፡ አምሳሉ ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

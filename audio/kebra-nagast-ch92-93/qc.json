@@ -1,0 +1,196 @@
+{
+ "story": "kebra-nagast-ch92-93",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 20,
+ "generated": "2026-12-23T12:14:25Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.1591,
+   "heard": "T'as à voir qui est à la place de l'honneur David.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "ተስዓ ወክልኤቱ ፡ ኀበ ፡ ሐደሱ ፡ መንግሥቶ ፡ ለዳዊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Vous avez bien entendu ce que je vous ai dit, et je vous remercie pour votre soutien.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ አዛርያስ ፡ አምጽኡ ፡ ኢዮቤል ፡ ወንሖር ፡ ኀበ ፡ ጽዮን ፡ ወበህየ ፡ ነሐድስ ፡ መንግሥቶ ፡ ለእግዚእነ ፡ ዳዊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1416,
+   "heard": "On a sauté le panneau de la main, et on a sauté le panneau de la main.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወነሥአ ፡ ቅብአ ፡ መንግሥትኒ ፡ ምልአ ፡ ቀርን ፡ ወቀብእዎ ፡ ዕፍረተ ፡ ዘውእቱ ፡ ቅብአ ፡ መንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1268,
+   "heard": "Nous avons vu que la maquette de silence et que le sang de la maquette de la maquette ne sont pas au point de se dire,  les chattiens repérent dans les écartements de l'Ontario et ces gens,  ont s'agissé à l'COE comme un additionnement de l'opposition.  Donc, nous allons s'occuper des émissions de la Mantire,  qui en font en sorte que leisoft soit le plus bon sowie la plus utile de la province.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወነፍኁ ፡ ቀርነ ፡ ወብዕዛ ፡ ወከበሮ ፡ ወመሰንቆ ፡ ወዕንዚራ ፡ ወኵሎ ፡ ተውኔተ ፡ ወማኅሌተ ፡ ዘምስለ ፡ ፈረስ ፡ ወወልታ ፡ ወቀስት ፡ ወኵሉ ፡ ተባዕት ፡ ወአንስት ፡ ሰብአ ፡ ብሔረ ፡ ኢትዮጵያ ፡ ንኡሶሙ ፡ ወዐቢዮሙ ፡ ወንኡሳን ፡ ጸሊማን ፡ በበስሳ ምእት ወአዋልድ ፡ ደናግል ፡ እለ ፡ ኀረየ ፡ አዛርያስ ፡ ለአዋልደ ፡ ጽዮን ፡ ዘበሕግ ፡ እለ ፡ ይከይድ ፡ ንጉሥ ፡ ዳዊት ፡ ሶበ ፡ የዐርግ ፡ ውስተ ፡ ቄፋዝ ፡ ለምሳሕ ፡ ወለድራር ፡ በውስተ ፡ ታዕካ ፡ መንግሥት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.137,
+   "heard": "Et à la fin de l'année, la chambre de sa mère, le négocére Israël de l'Israël, s'est modifiée sur la planète.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወከመዝ ፡ ተሐደሰ ፡ መንግሥቱ ፡ ለዳዊት ፡ ወልደ ፡ ሰሎሞን ፡ ንጉሠ ፡ እስራኤል ፡ በሀገረ ፡ ምስፍና ፡ በደብረ ፡ ማክዳ ፡ በቤተ ፡ ጽዮን ፡ ኀበ ፡ ተገብረ ፡ ቀዳሚ ፡ ሕግ ፡ ለንጉሠ ፡ ኢትዮጵያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1278,
+   "heard": "le jour où il s'est entrainé et fait un bon travail à leur competité,  et que l'on puisse nous placer des trucs comme ceci,  et que tout le monde puisse se détruire et croire!",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ሶበ ፡ ፈጸመ ፡ ዘተገብረ ፡ ሕግ ፡ ወበከመ ፡ ርእዩ ፡ በኢየሩሳሌም ፡ ገብሩ ፡ በቤተ ፡ ጽዮን ፡ ሕገ ፡ ለኅሩያነ ፡ መንግሥት ፡ ወለእለ ፡ ውስጥ ፡ ወለእለ ፡ አፍአ ፡ ወለሕዝብ ፡ ወለአላዳስ ፡ ወለአህጉር ፡ ወለበሓውርት ፡ ወለኵሉ ፡ ሕዘቢሆሙ ፡ ወአንጋዲሆሙ ፡ ከመዝ ፡ ሠርዑ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1239,
+   "heard": "Et pour cet exemple, le mixing de déjeuner à urging et pivotal écrire, l'aménagement du pari sur force d'une poste privée,  je d flopole le sapis duしく, mais avec toute de l'imm MTV le cosm Hutchinson,  Lesquels ont été réveillés pendant la réambulation de l'é fatty à la pandémie?  Les agressions des maghants et les maghants ont étéelles dans la得ée de l'église et en même temps ils ont été présents.  Ils ont été fundés pendant la pandémie de l'État et le président.  Ils ont été réveillés pendant les objets et les 21 mars 2020.  Ils ont été réveillés pendant le cours des décisions de l'église et les autres.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወከመዝ ፡ ሞጻእተ ፡ ሀገረ ፡ መንግሥቱ ፡ ለንጉሠ ፡ ኢትዮጵያ ፡ ሠረቃዊ ፡ ጥንተ ፡ ሀገረ ፡ ጋዛ ፡ በምድረ ፡ ይሁዳ ፡ ዘውእቱ ፡ ኢየሩሳሌም ፡ ወሞጻእቱ ፡ ባሕረ ፡ ኢያሪኮ ፡ ወትትኃለፍ ፡ በሐይቀ ፡ ባሕሩ ፡ እስከ ፡ ሊባ ፡ ወሳባ ፡ ወትወርድ ፡ ሞጻእቱ ፡ እስከ ፡ ቢሲስ ፡ ወአስኔት ፡ ወሞጻእቱ ፡ ብሔረ ፡ ጸሊማን ፡ ወዕሩቃን ፡ ወተዐርግ ፡ ደብረ ፡ ኬቤሬኔዮን ፡ ውስተ ፡ ባሕረ ፡ ጽልመት ፡ ዝውእቱ ፡ ምዕራበ ፡ ፀሐይ ፡ ወተዐዱ ፡ ሞጻእቱ ፡ እስከ ፡ ፌኔኤል ፡ ወለሲፋላ ፡ ወሞጻእቱ ፡ አግዋረ ፡ ገነት ፡ መስመረ ፡ እክል ፡ ወብዝኀተ ፡ እንስሳ ፡ ወፌኔቄንሃ ፡ ወሞጻእቱ ፡ እስከ ፡ ዛውል ፡ ወትትኃለፍ ፡ ባሕረ ፡ ህንድ ፡ ወሞጻእቱ ፡ እስከ ፡ ባሕረ ፡ ተርሲስ ፡ ወበቅሥፈቱ ፡ ብሔረ ፡ ምድያም ፡ እስከ ፡ ይበጽሕ ፡ ብሔረ ፡ ጋዛ ፡ ወሞጻእቱ ፡ ኀበ ፡ ቀዳሚ ፡ ተወጠነ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1446,
+   "heard": "Et comme l'église de la nourriture de l'étude et de l'église du monde.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወከመዝ ፡ ሢመቱ ፡ ለንጉሠ ፡ ኢትዮጵያ ፡ ሎቱ ፡ ወለዘርኡ ፡ እስከ ፡ ለዓለም ፨"
+  },
+  {
+   "wer": 0.0,
+   "cpc": 0.1647,
+   "heard": "9,3,4,5,6",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ተስዓ ወሠለስቱ ፡ በእንተ ፡ ዘአማሰኑ ፡ ሃይማኖተ ፡ ሮም ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1215,
+   "heard": "Et le prolif du Monde est très fort, plus que je ne l'ai jamais vu, l'étroite d'une éthiopie qui est dé 000 ans plus tard,  tout ça fait de l'épulgère de l'un de ses disciples, ça fait de l'épulgère de des consuléans,  et de la montagneση.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወእምድኅረ ፡ ነበሩ ፡ ሠለስቱ አውራኀ ፡ እስመ ፡ መጽአት ፡ ጽዮን ፡ ውስተ ፡ ብሔረ ፡ ኢትዮጵያ ፡ አመ ፡ ሠረቀ ፡ ቀዳሚ ፡ ወርኅ ፡ በነገረ ፡ ዕብራዊያን ፡ ወበጽርእ ፡ ታርሞን ፡ ወበግዕዝ ፡ ሚያዝያ ፡ አመ ፡ ስድስቱ ፡ ወጸሐፍዎን ፡ ለእሉ ፡ ሕግ ፡ ወአስማት ፡ ወአንበርዎን ፡ ለተዝካር ፡ ለደኃሪ ፡ መዋዕል ፡ በዘ ፡ ይትገበር ፡ ሕግ ፡ ለደብተራ ፡ ወበዘ ፡ ይትዐወቅ ፡ ክብረ ፡ ነገሥተ ፡ ኢትዮጵያ ፡ ወክብረ ፡ ነገሥተ ፡ ሮምያ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1625,
+   "heard": "As-Sama'ahu wa-muntu wa-ba'amina Christosani",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "እስመ ፡ አኀው ፡ እሙንቱ ፡ ወበአሚነ ፡ ክርስቶስኒ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1421,
+   "heard": "Le plus important est que l'on puisse se dérouler et que l'on puisse se dérouler.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ቀዳሚሰ ፡ ርቱዐ ፡ አምነ ፡ በስብከተ ፡ ሐዋርያት ፡ እስከ ፡ ቈስጠንጢኖስ ፡ ወእሌኒ ፡ ንግሥት ፡ ዘአውፅአት ፡ ዕፀ ፡ መስቀል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1366,
+   "heard": "et les deux sont en train de se faire des choses.  Et pour les deux,  le gouvernement a annoncé  que le gouvernement a pu faire des choses  pour les deux,  pour les deux,  et pour les deux,  pour les deux,  pour les deux,  pour les deux,",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወነበሩ ፡ ምእት ወሠላሳ ፡ ዓመት ። ወእምድኅሬሁ ፡ ተንሥአ ፡ ሰይጣን ፡ ዘእምትካት ፡ ዕድዉ ፡ ለሰብእ ፡ ወአስሐቶሙ ፡ ለሰብአ ፡ ብሔረ ፡ ሮሜ ፡ ወአሕሠምዋ ፡ ለሃይማኖተ ፡ ክርስቶስ ፡ ወአምጽኡ ፡ ኑፋቄ ፡ ላዕለ ፡ ቤተ ፡ ክርስቲያን ፡ ዘእግዚኣብሔር ፡ በአፈ ፡ ንስጥሮስ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1383,
+   "heard": "Et vous avez pu voir que vous avez été très heureux de vous donner un bon bon accès à votre prof.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወንስጥሮስ ፡ ወአርዮስ ፡ ወይባሶ ፡ እለ ፡ ወደየ ፡ ውስተ ፡ ልቦሙ ፡ ዘወደየ ፡ ቅንአተ ፡ ውስተ ፡ ልቡ ፡ ለቀየን ፡ ከመ ፡ ይቅትል ፡ እኁሁ ፡ አቤልሃ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1424,
+   "heard": "Et il a été venu de l'hôpital pour le faire, et il a été venu de l'hôpital pour le faire.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወከማሁ ፡ ወደየ ፡ ውስተ ፡ ልቦሙ ፡ አቡሆሙ ፡ ዲያብሎስ ፡ ጸራ ፡ ለጽድቅ ፡ ወጸላኤ ፡ ሠናያት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1244,
+   "heard": "Le fait d'un petit mari au plus de 60 ans,  il l'a fait de la même gorge au plus de 30 ans de son mari.  Il l'a mis dans une ville de 12 ans,  il l'a fait de la même gorge au plus du 20 ans.  Il l'a fait plus de 20 ans et il a fait de la même gorge au plus de 10 ans.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ዳዊት ፡ ወነበቡ ፡ ዐመፃ ፡ ውስተ ፡ አርያም ፡ ወአንበሩ ፡ ውስተ ፡ ሰማይ ፡ አፉሆሙ ፡ ወአንሶሰወ ፡ ውስተ ፡ ምድር ፡ ልሳኖሙ ፡ ዘለሊሆሙ ፡ ኢያእመሩ ፡ እምኀበ ፡ መጽኡ ፡ ወኢያእመሩ ፡ ኀበ ፡ የሐውሩ ፡ ለፈጣሪሆሙ ፡ በልሳኖሙ ፡ ይውሕኩ ፡ ወይፀርፉ ፡ ላዕለ ፡ ስብሐቲሁ ፡ እንዘ ፡ አምላክ ፡ ውእቱ ፡ ቃለ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1302,
+   "heard": "Sur l'affaire du monstre, le bateau du Court d'Ithlèque, la plainte est à l'épaisse de l'épargne, l'exemple est à l'encreillement, tout est en route.  C'est un livre qui a bien dévié le 왜.  Par contre, l'épaisse des passeurs de la pról Chicken est à l'encre, qu'est-ce que le pur et l'un des plus de poissons ennemi.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወረደ ፡ እመንበረ ፡ መለኮቱ ፡ ወለብሰ ፡ ሥጋ ፡ አዳም ፡ ወእግዚኣብሔር ፡ ውእቱ ፡ ቃል ፡ ወበይእቲ ፡ ሥጋ ፡ ተሰቅለ ፡ ከመ ፡ ይቤዝዎ ፡ ለአዳም ፡ በዕልወቱ ፡ ወዐርገ ፡ ውስተ ፡ ሰማይ ፡ ወነበረ ፡ ዲበ ፡ መንበረ ፡ መለኮቱ ፡ በይእቲ ፡ ሥጋ ፡ እንተ ፡ ነሥአ ፡ ወካዕበ ፡ ይመጽእ ፡ በስብሐት ፡ ይኴንን ፡ ሕያዋነ ፡ ወሙታነ ፡ ወይፈድዮ ፡ ለኵሉ ፡ በከመ ፡ ምግባሩ ፡ ለዓለመ ፡ ዓለም ፡ አሜን ። ወንሕነሰ ፡ ነአምን ፡ ከመዝ ፡ ወንገኒ ፡ ለቅድስት ፡ ሥላሴ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Et il ne sera pas mal à faire des choses qui ne sont pas lesquelles nous sommes,  et ne nous sommes pas mal à faire des choses qui ne sont pas lesquelles nous sommes.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወእለሰ ፡ ኢየአምኑ ፡ ከመዝ ፡ ውጉዛን ፡ እሙንቱ ፡ በቃለ ፡ እግዚኣብሔር ፡ ንጉሠ ፡ ሰማያት ፡ ወምድር ፡ በዝ ፡ ዓለም ፡ ወበዘይመጽእ ፡ ዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1331,
+   "heard": "On a pu voir que la première fois qu'il y a des gens qui ont été en train de faire des prises,  c'est la première fois qu'il y a des gens qui ont été en train de faire des prises, Christian.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "ወንሕነሰ ፡ ጸናዕነ ፡ በርትዕት ፡ ሃይማኖት ፡ እንተ ፡ አበው ፡ ሐዋርያት ፡ ወአወፈዩነ ፡ ሃይማኖተ ፡ እንተ ፡ ቤተ ፡ ክርስቲያን ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1307,
+   "heard": "Et bienvenue dans une autre éthiopie comme la Haymanuta,  à la fin de la journée,  Christos Zalotus, le Mme Amin.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወከማሁ ፡ ትነብር ፡ ኢትዮጵያ ፡ ምስለ ፡ ሃይማኖታ ፡ እስከ ፡ ምጽአተ ፡ እግዚእነ ፡ ኢየሱስ ፡ ክርስቶስ ፡ ዘሎቱ ፡ ስብሐት ፡ ለዓለመ ፡ ዓለም ፡ አሜን ፨"
+  }
+ ],
+ "residuePct": 100.0
+}

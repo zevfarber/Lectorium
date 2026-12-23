@@ -1,0 +1,331 @@
+{
+ "story": "kebra-nagast-ch46-48",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 37,
+ "generated": "2026-12-23T07:13:32Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.0,
+   "cpc": 0.16,
+   "heard": "4.6.6.5.",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወስድስቱ ፡ ዘከመ ፡ መከሩ ፡ በእንተ ፡ ጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1254,
+   "heard": "Bien entendu, des droits et des marquées se sont exploités  pour certains à la banque du Place d'H TY,  ou les clés de l'Esprit,  du Métroite, du Métroite et de l'Espérance.  Et les 4 de ce type,  les 4 de l'Esprit et du Métroite,  se sont lapseurs et les 4 de l'Espérance.  Le Métroite se envoie pour un lien avec les paysans  et l'é transaction.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእንዘ ፡ ይነውም ፡ በሌሊት ፡ አስተርአዮ ፡ መልአከ ፡ እግዚኣብሔር ፡ ለአዛርያስ ፡ ወይቤሎ ፡ ንሣእ ፡ ለከ ፡ አርባዕቱ ፡ ጠሊተ ፡ ዘዘዓመት ፡ ዘበእንተ ፡ ኀጢአትክሙ ፡ ወለከ ፡ ወለኤልምያስ ፡ ወለአቢስ ፡ ወለማክሪ ፡ ወአርባዕተ ፡ በግዐ ፡ ንጹሐ ፡ ዘዘዓመት ፡ ወአሐተ ፡ ላህመ ፡ እንተ ፡ ኢሰሐበት ፡ አርዑተ ፡ ወትሠውዓ ፡ እምሥራቃ ፡ ወአባግዐኒ ፡ ወአጣሌ ፡ በየማና ፡ ወበፀጋማ ፡ ወበዐረቢሃ ፡ እንተ ፡ ኀበ ፡ ሙፃኣ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1343,
+   "heard": "Pour qu'ils puissent aller à l'autre endroits pour qu'ils puissent aller à l'autre endroits,  c'est important que ce soit le cas de Dieu, que ce soit le cas de Dieu.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወይንግሮ ፡ እግዚእክሙ ፡ ዳዊት ፡ ለሰሎሞን ፡ ንጉሥ ፡ ወይበሎ ፡ አሐተ ፡ እስእል ፡ በኀቤከ ፡ ኦአባ ፡ ከመ ፡ እሡዕ ፡ ለቅድስት ፡ ሀገር ፡ ኢየሩሳሌም ፡ ወለእግዝእትየ ፡ ጽዮን ፡ ቅድስት ፡ ሰማያዊት ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.216,
+   "heard": "Où est-ce que tu es ?",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ግበር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1431,
+   "heard": "Et il faut que tu puisses le faire, et que tu puisses le faire.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ይበሎ ፡ ይሡዕ ፡ ሊተ ፡ ወልደ ፡ ካህን ፡ በከመ ፡ ያአምር ፡ ወይኤዝዘከ ፡ ለከ ፡ ወአንተ ፡ ትሠውዕ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1348,
+   "heard": "Et je vous remercie de vous demander d'avoir regardé la vidéo de ce qui s'est passé.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ወታወፅኣ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እምድኅረ ፡ ሦዕከ ፡ ወካዕበ ፡ ኣስተርእየከ ፡ ዘከመ ፡ ትገብር ፡ ላቲ ፡ እንዘ ፡ ታወፅኣ ፡ እስመ ፡ እምኀበ ፡ እግዚኣብሔር ፡ ኮነት ፡ ዛቲ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Le s'min est mort, je n'ai pas d'intérêt à qu'il soit en train de mettre son boulot, je n'ai pas d'intérêt à qu'il soit en train de me déranger.",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "እስመ ፡ አምዕዕዎ ፡ እስራኤል ፡ ለእግዚኣብሔር ፡ ወበእንተዝ ፡ ያፈልሳ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ እምኔሆሙ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1342,
+   "heard": "Et donc, on a été très heureux de voir le débat de la province,  et de voir ce qu'il a fait, et de voir ce qu'il a fait pour les autres paysans.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወሶበ ፡ ነቅሀ ፡ እምንዋሙ ፡ አዛርያስ ፡ ተፈሥሐ ፡ ፈድፋደ ፡ ወበርሀ ፡ ልቡ ፡ ወኅሊናሁ ፡ ወተዘከረ ፡ ኵሎ ፡ ዘአስተርአዮ ፡ በሌሊት ፡ መልአከ ፡ እግዚኣብሔር ፡ ወዘከመ ፡ ዐተቦ ፡ ወአጽንዖ ፡ ወአለበዎ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1278,
+   "heard": "Voici les jus pour les hommes de cette Hyebe.  Bienvenue à le Monde au citin du roi upgraded  et s'estoperé d'ab McCarthy.",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ኀበ ፡ እሙንቱ ፡ አኀዊሁ ፡ ወተጋብኡ ፡ አሐተኔ ፡ ወነገሮሙ ፡ ኵሎ ፡ ዘከመ ፡ አስተርአዮ ፡ መልአከ ፡ እግዚኣብሔር ፡ ወዘከመ ፡ ተውህበት ፡ ሎሙ ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወዘከመ ፡ ይትዔወራ ፡ እግዚኣብሔር ፡ ለመንግሥተ ፡ እስራኤል ፡ ወዘከመ ፡ ይሁባ ፡ ለባዕዳን ፡ ለክብሮሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1312,
+   "heard": "Vous avez aussi des gens qui ne pouvaient pas m'en parler.  Je vous remercie de votre décision.  Vous avez aimé que l'angeste s'en va,  et que vous ayez pu se faire remercier,  et que l'on puisse se faire remercier,  et que l'angeste soit complète.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ወዘከመ ፡ ንነሥኣ ፡ ንሕነ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወዘከመ ፡ ተሀይደት ፡ ኀቤነ ፡ መንግሥተ ፡ ሰሎሞን ፡ ወኢተርፈት ፡ ኀበ ፡ ኢዮርብዓም ፡ ወልዱ ፡ ዘእንበለ ፡ ክልኤቱ ፡ በትር ፡ ወዘከመ ፡ ትትከፈል ፡ መንግሥተ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1377,
+   "heard": "et il est très difficile de le faire, je l'ai vu comme ça.",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ተፈሥሑ ፡ ሊተ ፡ እስመ ፡ አንሰ ፡ እትፌሣሕ ፡ በእንተ ፡ ዘአስተርአየኒ ፡ ከመዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1603,
+   "heard": "Il n'est pas comme le petit de neuf, il n'est pas comme le petit de neuf.  Il n'est pas comme le petit de neuf.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "እስመ ፡ ምስሌነ ፡ ትፈልስ ፡ ጸጋ ፡ ክህነቶሙ ፡ ወመንግሥቶሙ ፡ እስመ ፡ በፈቃደ ፡ እግዚኣብሔር ፡ ይከውን ፡ ከመዝ ፡ ይቤለኒ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1282,
+   "heard": "Et je veux que vous puissiez voir ce que vous avez fait pour les autres joueurs.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወይእዜኒ ፡ ንዑ ፡ ንሖር ፡ ወንንግሮ ፡ ለዳዊት ፡ እግዚእነ ፡ ከመ ፡ ይበሎ ፡ ለአቡሁ ፡ እሠውዕ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "et il a été réveillé et sauvé, et il a été réveillé et sauvé, et il a été réveillé et sauvé.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ወሖሩ ፡ ወነገርዎ ፡ ወውእቱ ፡ ተፈሥሐ ፡ ወለአከ ፡ ኀበ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ከመ ፡ ይምጻእ ፡ ኀቤሁ ፡ ወይልአኮ ፡ ኀበ ፡ አቡሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1371,
+   "heard": "Je vous remercie et je vous remercie pour votre question et pour votre soutien.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወመጽአ ፡ ወለአኮ ፡ ዳዊት ፡ ኀበ ፡ አቡሁ ፡ ሰሎሞን ፡ ወይቤሎ ፡ ፈንወኒአ ፡ እሖር ፡ ውስተ ፡ ብሔርየ ፡ በኵሉ ፡ ዘአሠነይከ ፡ ሊተ ፡ ወጸሎትከ ፡ ትትልወኒ ፡ ኀበ ፡ ሖርኩ ፡ በኵሉ ፡ ጊዜ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1395,
+   "heard": "Sous-titres réalisés par la communauté d'Amara.org",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወባሕቱአ ፡ ይእዜኒአ ፡ እስእልአ ፡ በኀቤከአ ፡ ስእለተአ ፡ አሐተአ ፡ ለእመአ ፡ ረከብኩአ ፡ ሞገሰአ ፡ በኀቤከአ ፡ ወኢትሚጥአ ፡ ገጸከአ ፡ እምኔየአ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1296,
+   "heard": "Vous m'avez apprécié de la chaleur d'un homme, et je ne sais pas si vous avez l'air de la chaleur.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "እስመ ፡ አነአ ፡ ገብርከአ ፡ አሐውርአ ፡ ወእፈቅድአ ፡ እሡዕአ ፡ መሥዋዕተአ ፡ መድኀኒትአ ፡ በእንተ ፡ ኀጢአትየአ ፡ ውስተ ፡ ዛቲ ፡ ሀገርአ ፡ ቅድስትአ ፡ ኢየሩሳሌምአ ፡ ወጽዮንአ ፡ ታቦተ ፡ ሕጉአ ፡ ለእግዚኣብሔርአ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1855,
+   "heard": "WSZ",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወሰላም ፡ ለዕዘዝከ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1447,
+   "heard": "Aareba wa sab'atu belinta maswatha azarias wa nuguz",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "አርብዓ ወሰብዐቱ ፡ በእንተ ፡ መሥዋዕተ ፡ አዛርያስ ፡ ወንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1378,
+   "heard": "Et fancez sur le regard des droits de Dieu et des droits de Dieu, là où les droits assignent leur abeille.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ኢዮአስ ፡ ወልደ ፡ ዮዳሔ ፡ ወነገሮ ፡ ለንጉሥ ፡ ሰሎሞን ፡ ወተፈሥሐ ፡ ንጉሥ ፡ በእንተዝ ፡ ወአዘዘ ፡ ከመ ፡ ያስተዳልዉ ፡ መሣውዐ ፡ መሥዋዕተ ፡ ከመ ፡ ይሡዕ ፡ ወልዱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.122,
+   "heard": "Les enfants sont très billets, mais ce n'est pas important pour eux pour leur bien.  J'ai aimé des zones d'abst fermentation et bonbeur,  et aussi, je pense à l'amixure,  et je vais l'amixer avec le fond et je vais faire l'histoire en Israel.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወአምጽአ ፡ ወወሀቦ ፡ ዘይበፅዕ ፡ ለእግዚኣብሔር ፡ ምእት ፡ አስዋረ ፡ ወምእት ፡ መግዝአ ፡ ላህም ፡ ወትእልፍት ፡ አባግዕ ፡ ወትእልፍት ፡ አጣሊ ፡ ወእምነ ፡ ዘይትበላዕ ፡ አራዊት ፡ በበ ዐሠርቱ ፡ ወእምነ ፡ አዕዋፍ ፡ ዘንጹሕ ፡ በበ ፡ ዐሠርቱ ፡ በዘያወጽሕ ፡ ወይሠውዕ ፡ ለአምላከ ፡ እስራኤል ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Et l'éloignage de la plus grande chambre dans les années 70 en l'éloignage de la Sainte-Denis  a été déclaré en 4 pièces.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወመሥዋዕተ ፡ ስንዳሌኒ ፡ ዕሥራ ፡ ጻሕለ ፡ ዘብሩር ፡ ለለ ፡ አሐቲ ፡ ዘበበ ፡ ዐሠርቱ ወክልኤቱ ፡ ድልወተ ፡ ሰቅሎን ፡ ወአርብዓ ፡ መዛርአ ፡ ኀባውዝ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1576,
+   "heard": "Wazan takulu wa abu ladawit wal du salumu nuguz.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወዘንተ ፡ ኵሎ ፡ ወሀቦ ፡ ለዳዊት ፡ ወልዱ ፡ ሰሎሞን ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1355,
+   "heard": "et l'enquête de la mort de la mort de la mort de la mort de la mort de la mort de l'Esu'a.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ለአከ ፡ እንዘ ፡ ይብል ፡ ይሡዕአ ፡ ሊተ ፡ አዛርያስ ፡ ወልደ ፡ ካህን ፡ ህየንቴየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1755,
+   "heard": "et bien le monde est un peu plus d'inquiétude.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወይቤሎ ፡ ግበርአ ፡ ዘፈቀድከ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1195,
+   "heard": "Tiffes-as-as-as-as-as-be-ntas-ne-gar-wohor-ru'am-sa-e-ma-rai-aboha-ta-la-mn-ta-es-ha-b-ta-root-a-war-ba-ta-ta-lita-ze-ze-ze-s-same-t-wa-ar-ba-ta-began-suan-ze-ze-ze-same-t.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወተፈሥሐ ፡ አዛርያስ ፡ በእንተዝ ፡ ነገር ፡ ወሖረ ፡ ወአምጽአ ፡ እመራዕየ ፡ አቡሁ ፡ አሐተ ፡ ላህመ ፡ እንተ ፡ ኢሰሐበት ፡ አርዑተ ፡ ወአርባዕተ ፡ ጠሊተ ፡ ዘዘ ፡ ዓመት ፡ ወአርባዕተ ፡ በግዐ ፡ ንጹሓን ፡ ዘዘ ፡ ዓመት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1339,
+   "heard": "et qu'on ne s'est pas élevé pour les chrétises et les chrétises et l'aspects.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "ወሖረ ፡ ንጉሥ ፡ ከመ ፡ ይሡዕ ፡ ወተደለዉ ፡ ካህናት ፡ ወተጋብኡ ፡ ነዳያን ፡ ወተፈሥሐ ፡ አዕዋፈ ፡ ሰማይ ፡ ወኀብሩ ፡ ፍሥሓ ፡ ዐቢየ ፡ በይእቲ ፡ ዕለት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1422,
+   "heard": "Le pays de la France est un pays qui est un pays qui est un pays qui est le chien,  et qui est un pays qui est le chien, et il y en a plusieurs.",
+   "fail": true,
+   "i": 27,
+   "rerolls": 0,
+   "said": "ወአዛርያስኒ ፡ ደመረ ፡ ምስለ ፡ መሥዋዕተ ፡ ንጉሥ ፡ ወሦዐ ፡ ንዋዮ ፡ በከመ ፡ አዘዞ ፡ መልአከ ፡ እግዚኣብሔር ፡ ለአዛርያስ ፡ በሌሊት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1476,
+   "heard": "Wemzeem de rasu gabbu wustabiatium wunumu",
+   "fail": true,
+   "i": 28,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ እምድኅረ ፡ ሦዑ ፡ ገብኡ ፡ ውስተ ፡ አብያቲሆሙ ፡ ወኖሙ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.153,
+   "heard": "Aoba wa Samantu Haba Ansghalat Iyun",
+   "fail": true,
+   "i": 29,
+   "rerolls": 0,
+   "said": "አርብዓ ወሰመንቱ ፡ ኀበ ፡ አንሥእዋ ፡ ለጽዮን ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1315,
+   "heard": "Wana Huqabah Astrayo Malak Gzebir L'Azhar Aswaw Sareqa Lalew Kamaam De Isatwomalabit Babranu Ansu L'Azhar Aswabillu",
+   "fail": true,
+   "i": 30,
+   "rerolls": 0,
+   "said": "ወናሁ ፡ ካዕበ ፡ አስተርአዮ ፡ መልአከ ፡ እግዚኣብሔር ፡ ለአዛርያስ ፡ ወሠረቀ ፡ ላዕሌሁ ፡ ከመ ፡ ዐምደ ፡ እሳት ፡ ወመልአ ፡ ቤት ፡ በብርሃኑ ፡ ወአንሥኦ ፡ ለአዛርያስ ፡ ወይቤሎ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1193,
+   "heard": "Le premier ministre de la République a dit que le gouvernement a pu faire une réunion avec le gouvernement et que le gouvernement a pu faire une réunion avec le gouvernement.",
+   "fail": true,
+   "i": 31,
+   "rerolls": 0,
+   "said": "ቁም ፡ ወጽናዕ ፡ ወአንቅሆ ፡ ለኤልምያኖስ ፡ እኁከ ፡ ለአብሳ ፡ ወለማከሪ ፡ ወንሥኡ ፡ እሙንቱ ፡ ዕፀወ ፡ አልዋሕ ፡ ወአነ ፡ አርኁ ፡ ለከ ፡ አናቅጺሃ ፡ ለቤተ ፡ መቅደስ ፡ ወንሥኣ ፡ ለታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወትወስዳ ፡ ዘእንበለ ፡ ደዌ ፡ ወሕማም ፡ ወአነሂ ፡ እስመ ፡ ተአዘዝኩ ፡ እምኀበ ፡ እግዚኣብሔር ፡ ከመ ፡ አሀሉ ፡ ዘልፈ ፡ ምስሌሃ ፡ ወእኩንከ ፡ መርሐ ፡ በነሢኦታ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1354,
+   "heard": "Et vous avez l'amitié de la vie de l'homme, et vous avez le courage de l'amitié de la vie.",
+   "fail": true,
+   "i": 32,
+   "rerolls": 0,
+   "said": "ወተንሥአ ፡ ሶቤሃ ፡ ወአንቅሆሙ ፡ ለሠለስቲሆሙ ፡ አኀዊሁ ፡ ወነሥኡ ፡ እሙንቱ ፡ አልዋሐ ፡ ወሖሩ ፡ ውስተ ፡ ቤተ ፡ እግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1204,
+   "heard": "Le plus important est que l'on puisse se dérouler et que le plus important est qu'il y ait des choses qui ne peuvent pas se faire.",
+   "fail": true,
+   "i": 33,
+   "rerolls": 0,
+   "said": "ወረከቡ ፡ ርኅወ ፡ ኵሎ ፡ አናቅጸ ፡ እምአፍአ ፡ እስከ ፡ ውሥጥ ፡ ርኅዋተ ፡ አናቅጸ ፡ እስከ ፡ ውእደ ፡ ይበጽሕ ፡ ኀበ ፡ ጽዮን ፡ ታቦተ ፡ ሕጉ ፡ ለእግዚኣብሔር ፡ ወተንሥአት ፡ ሶቤሃ ፡ ከመ ፡ ቅጽበተ ፡ ዐይን ፡ እስመ ፡ መልአከ ፡ እግዚኣብሔር ፡ ይሜግባ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1403,
+   "heard": "Et donc, on va voir ce qu'il y a dans le monde.",
+   "fail": true,
+   "i": 34,
+   "rerolls": 0,
+   "said": "ወሶበሰ ፡ ኢፈቀደ ፡ እግዚኣብሔር ፡ እመ ፡ ኢተንሥአት ፡ ሶቤሃ ።"
+  }
+ ],
+ "residuePct": 94.59
+}

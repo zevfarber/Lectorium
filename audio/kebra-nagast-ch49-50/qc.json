@@ -1,0 +1,232 @@
+{
+ "story": "kebra-nagast-ch49-50",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 27,
+ "generated": "2026-12-23T07:22:21Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 0.0,
+   "cpc": 0.1634,
+   "heard": "4,9,1,1,1,1,1",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወተስዐቱ ፡ ኀበ ፡ ባረኮ ፡ አቡሁ ፡ ለወልዱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1387,
+   "heard": "Et il a pu voir qu'il s'est reçu un petit peu de l'eau et qu'il a reçu un petit peu de l'eau.",
+   "fail": true,
+   "i": 1,
+   "rerolls": 0,
+   "said": "ወእምዝ ፡ ተንሥአ ፡ ንጉሠ ፡ ኢትዮጵያ ፡ ከመ ፡ ይሖር ፡ ብሔሮ ፡ ወቦአ ፡ ኀበ ፡ አቡሁ ፡ ከመ ፡ ይጸሊ ፡ ሎቱ ፡ ወይቤሎ ፡ ባርከኒ ፡ አባ ፡ ወሰገደ ፡ ሎቱ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.165,
+   "heard": "On se voit au revoir à quoi a-t-il sort de son bébé.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ወአንሥኦ ፡ ወባረኮ ፡ ወአኀዞ ፡ ርእሶ ፡ ወይቤ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1289,
+   "heard": "Bonne soirée !",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ቡሩክ ፡ እግዚኣብሔር ፡ አምላኪየ ፡ ዘባረኮ ፡ ለአቡየ ፡ ዳዊት ፡ ወዘባረኮ ፡ ለአቡነ ፡ አብርሃም ፡ የሀሉ ፡ ምስሌከ ፡ በኵሉ ፡ ጊዜ ፡ ወይባርክ ፡ ዘርእከ ፡ በከመ ፡ ባረኮ ፡ ለያዕቆብ ፡ ወአብዝኀ ፡ ዘርኦ ፡ ከመ ፡ ኮከበ ፡ ሰማይ ፡ ወከመ ፡ ኆጻ ፡ ባሕር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1303,
+   "heard": "Je vous remercie pour la Paleur de Vraiment de nous-mêmes.  Pour le dernier film de l'inconvénient.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ወበከመ ፡ ባረኮ ፡ አብርሃም ፡ ለይስሐቅ ፡ አቡየ ፡ ከማሁ ፡ ይኩን ፡ በረከትከ ፡ እምጠለ ፡ ሰማይ ፡ ወእምስፍሓ ፡ ለምድር ፡ ወይትአዘዝ ፡ ለከ ፡ ኵሉ ፡ እንስሳ ፡ ወአዕዋፈ ፡ ሰማይ ፡ ወአራዊተ ፡ ገዳም ፡ ወዓሣተ ፡ ባሕር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1348,
+   "heard": "Et il a été réveillé pour la paix pour lesquels il a été réveillé",
+   "fail": true,
+   "i": 6,
+   "rerolls": 0,
+   "said": "ወይፍርሁከ ፡ ፀር ፡ ወይግረሩ ፡ ለከ ፡ ጸላእትከ ፡ ታሕተ ፡ መከይደ ፡ እገሪከ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1872,
+   "heard": "Wata baraka wassagada wa hurra",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ወተባረከ ፡ ወሰገደ ፡ ወሖረ ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.144,
+   "heard": "Hamza a betoffé un noeud et un noeud et un noeud.",
+   "fail": true,
+   "i": 9,
+   "rerolls": 0,
+   "said": "ኀምሳ ፡ ኀበ ፡ ተፋነዉ ፡ ምስለ ፡ አቡሁ ፡ ወላሐወት ፡ ሀገር ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.2136,
+   "heard": "W'tafannu wa Urou",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ወተፋነዉ ፡ ወሖሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1579,
+   "heard": "Et si vous avez des choses à faire, vous pouvez vous faire des choses à l'aide de vos parents,  de votre aide à la construction de la maison, de votre aide à la construction de la maison,  et de votre aide à la construction de la maison.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ወአቅደሙ ፡ ጽዒኖታ ፡ ለጽዮን ፡ በሌሊት ፡ ውስተ ፡ ሰረገላ ፡ በኅሱራት ፡ ንዋያት ፡ ወርሱሓት ፡ አልባስ ፡ ምስለ ፡ ንዋየ ፡ ቍስቋሳት ፤ ወተጽዕኑ ፡ ኵሉ ፡ ሰረገላት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1444,
+   "heard": "Et vous pouvez vous dire que vous avez pu faire des choses pour vous, mais vous n'avez pas le temps de vous dire.",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወተንሥኡ ፡ ሊቃናት ፡ ወተነፍሐ ፡ ቀርን ፡ ወደምፀት ፡ ሀገር ፡ ወወውዑ ፡ መሐዛት ፡ ወከለላ ፡ ግርማ ፡ ወዖዳ ፡ ጸጋ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1386,
+   "heard": "A ouya ou ressoan, wakal ou wis'anat, wabba ka abirat wal awa, danagil ba'intaza tan suudakika maqwan entium ulha yalana Israel.",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "አውየዉ ፡ ርሡኣን ፡ ወከልሑ ፡ ሕፃናት ፡ ወበከያ ፡ አቤራት ፡ ወላሐዋ ፡ ደናግል ፡ በእንተ ፡ ዘተንሥኡ ፡ ደቂቀ ፡ መኳንንቲሆሙ ፡ ለኀያላነ ፡ እስራኤል ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1327,
+   "heard": "Et si tu veux te dire que tu es un homme, tu peux te dire que tu es un homme.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወአኮ ፡ ባሕቲቶሙ ፡ በእንቲአሆሙ ፡ ዘትበኪ ፡ ሀገር ፡ አላ ፡ እስመ ፡ ተሀይደ ፡ ግርማሃ ፡ ለሀገር ፡ ምስሌሆሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.124,
+   "heard": "J'ai pensé que je me disais qu'en ce moment, le son de l'anniversaire est un ennemi d'une femme.  Je ne pouvais pas le dire, je n'ai pas le droit d'y prendre.  Je ne suis pas en train de le faire de la vie avec toi.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወሶበኒ ፡ ኢያእመሩ ፡ ገሃደ ፡ ከመ ፡ ተነሥአት ፡ ጽዮን ፡ እምኔሆሙ ፡ በልቦሙሰ ፡ ኢስሕቱ ፡ ወይበክዩ ፡ መሪረ ፡ ከመ ፡ አመ ፡ ቀተለ ፡ እግዚኣብሔር ፡ በኵሮሙ ፡ ለግብጽ ፡ ከማሁ ፡ ኮኑ ፡ ወአልቦ ፡ ቤተ ፡ ኀበ ፡ አልቦ ፡ አውያተ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ ከለባትኒ ፡ የአወይዉ ፡ ወአእዱግኒ ፡ ይንህቁ ፡ ወኵሎሙ ፡ ኅቡረ ፡ ያውሕዙ ፡ አንብዖሙ ፡ እለ ፡ ተረፉ ፡ ህየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1276,
+   "heard": "L'attention de la maîtrise et de la maîtrise de l'onite a été bien annoncée par la maîtrise et de l'attention de l'onite.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ከመ ፡ ዘዐገትዋ ፡ መላእክተ ፡ ፀር ፡ ጽኑዓን ፡ ለዐባይ ፡ ሀገር ፡ ወሮድዋ ፡ ወማህረክዋ ፡ ወፄወውዋ ፡ ወቀተልዋ ፡ በአፈ ፡ ኀጺን ፡ ከማሁ ፡ ኮነት ፡ ሀገረ ፡ ጽዮን ፡ ይእቲ ፡ ኢየሩሳሌም ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1432,
+   "heard": "Et si vous avez des choses à faire, vous pouvez vous faire des choses à la fin de l'année.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወደንገፀ ፡ ንጉሥኒ ፡ ሰሎሞን ፡ በእንተ ፡ ብካይ ፡ ወጽራኀ ፡ ሀገር ፡ ወሐወጸ ፡ እንተ ፡ ታዕካ ፡ ቤተ ፡ መንግሥት ፡ ቀልዐ ፡ ዘቤተ ፡ ንጉሥ ፡ ወርእየ ፡ ኵላ ፡ ሀገር ፡ እንዘ ፡ ትበኪ ፡ ትተልዎሙ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1409,
+   "heard": "Et le monde s'est resté en train de se faire rire, et de ne pas se faire rire, et de ne pas se faire rire.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "ወሰሎሞንሂ ፡ ተሀውከ ፡ ወርዕደ ፡ ሶበ ፡ ርእየ ፡ ግርማሆሙ ፡ ለእለ ፡ ሖሩ ፡ ወተሀውከ ፡ አማዕዋቲሁ ፡ ወአንብዑ ፡ ታንጠበጥብ ፡ ዲበ ፡ ልብሱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1254,
+   "heard": "Il faut qu'on aille de la faire de l'eau à l'eau et de la faire à l'eau !  Je veux que tu ailles les chiens !  Je veux que tu ailles les chiens de l'eau et je vais les entendre !",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወይቤ ፡ ሴልየ ፡ እስመ ፡ ኀለፈት ፡ ክብርየ ፡ ወወድቀት ፡ አክሊለ ፡ ምክሕየ ፡ ወውዕየት ፡ ከርሥየ ፡ በእንተ ፡ ዘሖረ ፡ ዝንቱ ፡ ወልድየ ፡ ወነሠተ ፡ ግርማሃ ፡ ለሀገርየ ፡ ወግዕዙ ፡ ደቂቀ ፡ ኀይልየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1314,
+   "heard": "Et il faut que l'on soit plus élevé et qu'il soit bien réveillé.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወእምይእዜሰ ፡ ኀለፈት ፡ ክብርነ ፡ ወተሀይደት ፡ መንግሥትነ ፡ ውስተ ፡ ሕዝብ ፡ ነኪር ፡ እለ ፡ ኢያአምርዎ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1419,
+   "heard": "Mais il n'y a pas de soucis, il n'y a pas de soucis, il n'y a pas de soucis.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "በከመ ፡ ይቤ ፡ ነቢይ ፡ ሕዝብ ፡ እለ ፡ ኢኀሠሡኒ ፡ ረከቡኒ ፡ እምይእዜሰ ፡ ይትወሀቦሙ ፡ ሕግ ፡ ወጥበብ ፡ ወአእምሮ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1436,
+   "heard": "Et il a bien pu se faire de l'envers de la ville de l'Éthiopie et de la salle de l'Homme.",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወአቡየኒ ፡ ተነበየ ፡ በእንቲአሆሙ ፡ እንዘ ፡ ይብል ፡ ይገንዩ ፡ ቅድሜሁ ፡ ኢትዮጵያ ፡ ወጸላእቱሂ ፡ ሐመደ ፡ ይቀምሑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1309,
+   "heard": "Et je ne veux pas que ce soit un autre type de boulot, mais je ne veux pas que ce soit un autre type de boulot.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወበካልእኒ ፡ ይብል ፡ ኢትዮጵያ ፡ ትሜጥዎ ፡ እደዊሃ ፡ ለእግዚኣብሔር ፡ ወውእቱኒ ፡ ይትሜጠዋ ፡ በክብር ፡ ወነገሥተ ፡ ምድርኒ ፡ ይሴብሕዎ ፡ ለእግዚኣብሔር ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1305,
+   "heard": "Sous-titres par la communauté d'Amara.org",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወበሣልስኒ ፡ ይቤ ፡ ናሁ ፡ ኢሎፍሊ ፡ ወጢሮስ ፡ ወሕዝበ ፡ ኢትዮጵያ ፡ እለ ፡ ተወልዱ ፡ ዘእንበለ ፡ ሕግ ፡ ይትወሀቦሙ ፡ ሕግ ፡ ወይብልዋ ፡ ለጽዮን ፡ እምነ ፡ በእንተ ፡ ብእሲ ፡ ዘተወልደ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1336,
+   "heard": "Ben t'as entendu mon grand-mère en gaz à tout.",
+   "fail": true,
+   "i": 26,
+   "rerolls": 0,
+   "said": "በእንተ ፡ ዝንቱኑ ፡ ወልድየ ፡ እንጋ ፡ ዘተወልደ ፡ እምኔየ ፨"
+  }
+ ],
+ "residuePct": 88.89
+}

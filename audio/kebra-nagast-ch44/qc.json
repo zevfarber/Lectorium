@@ -1,0 +1,223 @@
+{
+ "story": "kebra-nagast-ch44",
+ "model": "faster-whisper small int8 (cpu)",
+ "threshold": 0.34,
+ "cpcRange": [
+  0.03,
+  0.14
+ ],
+ "units": 27,
+ "generated": "2026-12-23T07:02:21Z",
+ "status": "residue",
+ "rerolled": [],
+ "failed": [
+  {
+   "wer": 1.0,
+   "cpc": 0.156,
+   "heard": "Arba, arba tu kamayy maftouham yannuguz",
+   "fail": true,
+   "i": 0,
+   "rerolls": 0,
+   "said": "አርብዓ ወአርባዕቱ ፡ ከመ ፡ ኢመፍትው ፡ ሐምየ ፡ ንጉሥ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1824,
+   "heard": "Im'aftou wa yekona sanaya hamayotu lanugus.",
+   "fail": true,
+   "i": 2,
+   "rerolls": 0,
+   "said": "ኢመፍትው ፡ ወኢኮነ ፡ ሠናየ ፡ ሐሚዮቱ ፡ ለንጉሥ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1481,
+   "heard": "La maquette de la saison a été élevé par le maquette de la saison.",
+   "fail": true,
+   "i": 3,
+   "rerolls": 0,
+   "said": "ለእመ ፡ ገብረ ፡ ሠናየ ፡ ኢያሀጕል ፡ እምሠለስቱ መንግሥት ፡ አሐዱ ፡ ያገርር ፡ ሎቱ ፡ ፀሮ ፡ ወኢያገብኦ ፡ ውስተ ፡ እደ ፡ ጸላኢሁ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1538,
+   "heard": "Je veux que tu sois le plus bien et que tu sois le plus bien et que tu sois le plus bien.",
+   "fail": true,
+   "i": 4,
+   "rerolls": 0,
+   "said": "ክልኤቱ ፡ ወበሰማያትኒ ፡ ያነግሦ ፡ ምስሌሁ ፡ ምስለ ፡ ጻድቃኒሁ ፡ ወያነብሮ ፡ በየማኑ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1617,
+   "heard": "Salastu Badi Bama Mirny, yannaksoba, kabirweba fissawayaratilotumangstu, weyagirrazabatatgalgarihu.",
+   "fail": true,
+   "i": 5,
+   "rerolls": 0,
+   "said": "ሠለስቱ ፡ በዲበ ፡ ምድርኒ ፡ ያነግሦ ፡ በክብር ፡ ወበፍሥሓ ፡ ወያረትዕ ፡ ሎቱ ፡ መንግሥቶ ፡ ወያገርር ፡ አሕዛበ ፡ ታሕተ ፡ እገሪሁ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1486,
+   "heard": "Je vous remercie pour votre soutien et à vous de vous donner une bonne paix.",
+   "fail": true,
+   "i": 7,
+   "rerolls": 0,
+   "said": "ወበዲበ ፡ ምድርኒ ፡ ዘእንበለ ፡ ጥዒና ፡ ወፍሥሓ ፡ ልብ ፡ ምስለ ፡ ድንጋፄ ፡ ወፍርሀት ፡ ዘእንበለ ፡ ሰላም ፡ በሁከት ፨"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1382,
+   "heard": "Il faut que nous puissions s'en aller,  il n'y a pas de faute,  il n'y a pas de faute,  il n'y a pas de faute,  il n'y a pas de faute,",
+   "fail": true,
+   "i": 8,
+   "rerolls": 0,
+   "said": "ኢኮነ ፡ ሠናየ ፡ ሐሚዮቱ ፡ ለንጉሥ ፡ እምሕዝብ ፡ እለ ፡ እምታሕቴሁ ፡ እስመ ፡ ፍዳ ፡ ለእግዚኣብሔር ፡ ውእቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1404,
+   "heard": "Surafililatafatruimisatzaykluhzamistiratzeimbalabagutatat",
+   "fail": true,
+   "i": 10,
+   "rerolls": 0,
+   "said": "ሱራፌል ፡ እለ ፡ ተፈጥሩ ፡ እምእሳት ፡ ዘኢይክሉ ፡ እኂዘ ፡ ምሥጢራት ፡ ዘእንበለ ፡ በጕጠታት ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1536,
+   "heard": "Le carnet s'amélo-mousse-eau.",
+   "fail": true,
+   "i": 11,
+   "rerolls": 0,
+   "said": "ለካህናትሰ ፡ ሰመዮሙ ፡ ፄወ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1596,
+   "heard": "Wadi lakanat samayumumahudda",
+   "fail": true,
+   "i": 12,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ለካህናት ፡ ሰመዮሙ ፡ ማኅቶተ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1604,
+   "heard": "Kaaba Sameyoumou Brhanulalem",
+   "fail": true,
+   "i": 13,
+   "rerolls": 0,
+   "said": "ካዕበ ፡ ሰመዮሙ ፡ ብርሃኖ ፡ ለዓለም ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1364,
+   "heard": "Wakaab somme yomous aiaz aiyabbar,  celematan zakristos aiaz adkwas talbabi homo.",
+   "fail": true,
+   "i": 14,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ሰመዮሙ ፡ ፀሐየ ፡ ዘያበርህ ፡ ጽልመተ ፡ እንዘ ፡ ክርስቶስ ፡ ፀሐየ ፡ ጽድቅ ፡ ውስተ ፡ አልባቢሆሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.153,
+   "heard": "et que ce soit le plus important dans la vie.",
+   "fail": true,
+   "i": 15,
+   "rerolls": 0,
+   "said": "ወካህንሰ ፡ ዘቦቱ ፡ ልቡና ፡ ይገሥጾ ፡ ለንጉሥ ፡ በእንተ ፡ ምግባራተ ፡ ዘርእየ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1417,
+   "heard": "et comme ça, je vais le faire et je vais le faire.",
+   "fail": true,
+   "i": 16,
+   "rerolls": 0,
+   "said": "ወዘኢርእየሰ ፡ እግዚኣብሔር ፡ ይፈትን ፡ ወአልቦ ፡ ዘይወቅሶ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1448,
+   "heard": "et à l'émerger de l'émerger et de l'émerger de l'émerger.",
+   "fail": true,
+   "i": 17,
+   "rerolls": 0,
+   "said": "ወዓዲ ፡ ኢይሕምይዎሙ ፡ አሕዛብ ፡ ለጳጳሳት ፡ ወለካህናት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1498,
+   "heard": "Le Sommet de l'Église et de l'Église est à la fin du monde.",
+   "fail": true,
+   "i": 18,
+   "rerolls": 0,
+   "said": "እስመ ፡ ደቂቀ ፡ እግዚኣብሔር ፡ ወሰብአ ፡ ቤቱ ፡ እሙንቱ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.163,
+   "heard": "Mais en tout cas, vous êtes un homme et vous êtes un homme et vous êtes un homme.",
+   "fail": true,
+   "i": 19,
+   "rerolls": 0,
+   "said": "በእንተ ፡ ዘገሠጽዎሙ ፡ በእንተ ፡ ኀጢአቶሙ ፡ ወጌጋዮሙ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1381,
+   "heard": "Et vous avez pu voir que l'Université de l'Afrique a été réveillée.",
+   "fail": true,
+   "i": 20,
+   "rerolls": 0,
+   "said": "ወአንተኒ ፡ ኦካህን ፡ ለእመ ፡ ርኢከ ፡ ዕዉቀ ፡ ኀጢአቶ ፡ ለብእሲ ፡ ኢትኅፈር ፡ ገሥጾቶ ፡ ኢያፍርህከ ፡ ሰይፍ ፡ ወኢስደት ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1394,
+   "heard": "On s'est dit que le nom de la chambre n'est pas le nom de la chambre, mais le nom de la chambre est le nom de la chambre.",
+   "fail": true,
+   "i": 21,
+   "rerolls": 0,
+   "said": "ወስማዕ ፡ ዘከመ ፡ ተምዕዖ ፡ እግዚኣብሔር ፡ ለኢሳይያስ ፡ በእንተ ፡ ዖዝያን ፡ ንጉሥ ፡ እስመ ፡ ኢገሠጾ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1465,
+   "heard": "Et que le chien de l'Etat, le chien de l'Etat, le chien de l'Etat, le chien de l'Etat, et la chienne de l'Etat, se soit réunie.",
+   "fail": true,
+   "i": 22,
+   "rerolls": 0,
+   "said": "ወካዕበ ፡ ስማዕ ፡ በእንተ ፡ ሳሙኤል ፡ ነቢይ ፡ ዘከመ ፡ ገሠጾ ፡ ለሳኦል ፡ ንጉሥ ፡ እንዘ ፡ ኢየኀፍሮ ፡ ወሠጠጠ ፡ መንግሥቶ ፡ በነገሩ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1625,
+   "heard": "et à la prochaine fois !",
+   "fail": true,
+   "i": 23,
+   "rerolls": 0,
+   "said": "ወኤልያስኒ ፡ ለአከአብ ፤"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1415,
+   "heard": "et à l'autre part, il faut s'occuper de la mer.",
+   "fail": true,
+   "i": 24,
+   "rerolls": 0,
+   "said": "ወአንተኒ ፡ ኢትኅፈር ፡ ገሥጾ ፡ ወመሀሮ ፡ ለዘ ፡ ይኤብስ ።"
+  },
+  {
+   "wer": 1.0,
+   "cpc": 0.1462,
+   "heard": "Et l'Israël s'est mis en place de la vie de sa mère et de sa mère et de sa mère.",
+   "fail": true,
+   "i": 25,
+   "rerolls": 0,
+   "said": "ወእስራኤልሰ ፡ እምትካት ፡ የሐምዩ ፡ ንጉሦሙ ፡ ወያምዕዑ ፡ ነቢያቲሆሙ ፡ ወድኅረሰ ፡ ሰቀሉ ፡ መድኀኒሆሙ ፤"
+  }
+ ],
+ "residuePct": 85.19
+}

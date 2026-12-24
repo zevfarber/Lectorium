@@ -218,3 +218,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | frithalter | he-is-met | he is met and seen to |
 | óic Ulad | the-young-warriors of-the-Ulstermen | the young warriors of Ulster |
 | mac imlesan; tibre | son-of-iris; tibre | pupil; spot (uncertain) |
+| in Mórrigu | the Morrígan | the Morrígan |
+| robud; fatchius | warning; caution | warning; be on (one's) guard |
+| taball | sling | sling |
+| dofuit la / fri | falls with / against | falls by (his hand) |
+| crutti cáinbili | the-Harpers Cáinbili | the Cáinbili harpers |
+| togmall | togmall | togmall (left in Irish; which animal is uncertain) |

@@ -37,3 +37,5 @@
 - 2026-12-24 · kalila-037 to 040 · Left alone though doubtful: 188.4 the imperative before بنا اليه; 189.6 يمقت بما سوى; 190.9 خرفت; 193.12 مثلَ; 202.6 حرّصهنّ. Decided meanwhile: the print is kept, and the notes say what it may have been.
 - 2026-12-24 · kalila-036 · Not settled: 181.2 لك ولك (a word may be missing or doubled), 181.14 حامين عنه (sense guessed). Decided meanwhile: the print is kept, and the notes state the doubt.
 - 2026-12-24 · kalila-041 · Left alone though doubtful: 205.12 المتضرّع in a list of a king’s strengths; 206.4 طولُ after انّ; 208.3 عن ورق. Decided meanwhile: the print is kept, and the notes state the doubt.
+- 2026-12-24 · kalila-042 to 045 · Misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 214.14 ذكّرت → ذكرت; 221.12 رائه → رأيه; 222.6 ضنق → ضنك; 225.4 والاضدقآءُ → والاصدقآءُ.
+- 2026-12-24 · kalila-042 to 046 · Left alone though doubtful: 214.11 الضعف النوبة; 215.6 كذلك الحمار; 217.4 مستلقًى; 230.9 لم يكن اجتزيت. Decided meanwhile: the print is kept, and the notes say what it may have been.

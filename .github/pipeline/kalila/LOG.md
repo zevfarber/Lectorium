@@ -124,3 +124,6 @@ Doubt stated in the notes: 199.2 اشبهك, 200.5 جرم, 200.14 جحرى, 202.
 2026-12-24 · kalila-041 · PUBLISHED · de Sacy pp. 203.4–208.8, end of the chapter · 73 units, 303 new glossary entries, 15 broadened. Drafted by one helper; two passes by a second, who did not publish; one complete pass by a third.
 Third helper's pass: 5 low in the units, 2 low in the glossary; the earlier passes are summed up in review.md. Not checked: any dictionary; the images not letter by letter; the glossary read once in that pass.
 Doubt stated in the notes: 204.13 استطاب له, 205.12 المتضرّع, 206.4 طولُ, 206.11–12, 207.11 استقلّها, 208.3 عن ورق; 206.13 ومسآءً is our correction.
+2026-12-24 · kalila-042 to 046 · ESTABLISHED · two blind readings each from the page images; compared by script, 11 lines differ, settled on fresh crops with the chief doubts; the pages were not gone over a third time.
+042 = 209.1–215.14, 043 = 216.1–219.9 (whole chapters), 044 = 220.1–223.14, 045 = 223.14–227.7 (end of the chapter), 046 = 228.1–232.9; 047 starts at 232.9; pages in parts.json changed to match.
+Unsure: 218.11, 221.1, 221.2, 224.14 burrow(s) (the type does not tell them from stone(s)); 221.14 a faint stroke under مجهوده; 225.2 and 227.3 a small dot over the د, taken as a speck. In emend.json, all ours: 214.14, 221.12, 222.6, 225.4.

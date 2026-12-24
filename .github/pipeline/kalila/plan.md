@@ -30,11 +30,11 @@
 | kalila-039 | The owl king’s counsellors: the merchant’s thief, the thief and the devil, the carpenter | de Sacy pp. 194–198 | published |
 | kalila-040 | The mouse who was made a girl, and the burning of the owls | de Sacy pp. 198–203 | published |
 | kalila-041 | The black snake and the frogs, and the crow’s last counsel | de Sacy pp. 203–208 | published |
-| kalila-042 | The Ape and the Tortoise | de Sacy pp. 209–215 | todo |
-| kalila-043 | The Ascetic and the Weasel | de Sacy pp. 216–219 | todo |
-| kalila-044 |  | de Sacy pp. 220–223 | todo |
-| kalila-045 |  | de Sacy pp. 224–227 | todo |
-| kalila-046 |  | de Sacy pp. 228–231 | todo |
+| kalila-042 | The Ape and the Tortoise | de Sacy pp. 209–215 | established |
+| kalila-043 | The Ascetic and the Weasel | de Sacy pp. 216–219 | established |
+| kalila-044 | The rat’s bargain with the cat in the snare | de Sacy pp. 220–223 | established |
+| kalila-045 | The last knot, and the friendship kept at a distance | de Sacy pp. 223–227 | established |
+| kalila-046 | The bird Fanza and the king’s son | de Sacy pp. 228–232 | established |
 | kalila-047 |  | de Sacy pp. 232–235 | todo |
 | kalila-048 |  | de Sacy pp. 236–241 | todo |
 | kalila-049 |  | de Sacy pp. 242–246 | todo |

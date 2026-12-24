@@ -8,12 +8,12 @@
 | prose-edda-02 | The journey north | pp. 6–10 | published |
 | prose-edda-03 | Gylfi’s questions | pp. 11–17 | published |
 | prose-edda-04 | Ymir and the making of the world | pp. 18–23 | established |
-| prose-edda-05 |  | pp. 24–30 | todo |
-| prose-edda-06 |  | pp. 31–37 | todo |
-| prose-edda-07 |  | pp. 38–43 | todo |
-| prose-edda-08 |  | pp. 44–50 | todo |
-| prose-edda-09 |  | pp. 51–55 | todo |
-| prose-edda-10 |  | pp. 56–61 | todo |
+| prose-edda-05 | The sun, the rainbow bridge and the ash tree | pp. 24–33 | established |
+| prose-edda-06 | The life of the tree and the halls of heaven | pp. 33–38 | established |
+| prose-edda-07 | Odin’s names, Thor, Baldr and Njörðr | pp. 38–44 | established |
+| prose-edda-08 | The gods, from Freyr to Loki | pp. 44–49 | established |
+| prose-edda-09 |  | pp. 49–54 | todo |
+| prose-edda-10 |  | pp. 54–62 | todo |
 | prose-edda-11 |  | pp. 62–67 | todo |
 | prose-edda-12 |  | pp. 68–73 | todo |
 | prose-edda-13 |  | pp. 74–78 | todo |

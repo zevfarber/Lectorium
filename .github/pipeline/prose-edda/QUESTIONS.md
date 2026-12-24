@@ -2,3 +2,5 @@
 - 2026-12-24 · corrected in the established text (README rule 5b); the unit's note opens with the print's reading: prose-edda-02, 7.9 `þeím` → `þeim`, 7.10 `Og` → `Ok`; prose-edda-03, 16.25 `Elivágar` → `Élivágar` (so 18.5 and the edition's register). Decided, nothing waits.
 - 2026-12-24 · speech: the print's dash between speakers is kept beside the added “ ”; a cut goes after the dash, which stays with the sentence before it. Names: `Hárr`, `Jafnhárr` as printed; conventions.md had Hár, Jafnhár and was corrected.
 - 2026-12-24 · prose-edda-03, 13.1 (Þjóðólfr): the text prints `léku`, the editor's own explanation (PDF page 381) writes `létu`. Published as printed, the note says so. Decided, nothing waits.
+- 2026-12-24 · prose-edda-05, 30.1: the print has no comma after `Dólgþvari`; supplied (a mark clearly dropped), the unit's note says so. Decided, nothing waits.
+- 2026-12-24 · prose-edda-07 to 09: Hárr's one long speech crosses the part ends; each part closes and reopens its “ ”. Verses that a character speaks inside a speech stand in ‘ ’ (38.25, 43.19, 43.26). Decided, nothing waits.

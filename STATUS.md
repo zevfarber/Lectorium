@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 03:26 UTC_
+_Last changed: 2026-12-24 03:59 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -29,15 +29,15 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — FINISHED: 406 of 406 parts published
 - **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
-- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 10 of 58 parts published
+- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 12 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 17 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 21 of 104 parts published
-- **The Poetic Edda** (`poetic-edda`) — waiting in line: 5 of 30 parts published
+- **The Poetic Edda** (`poetic-edda`) — waiting in line: 7 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — waiting in line: 0 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 0 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 0 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 0 of 70 parts published
-- **Völsunga saga** (`volsunga-saga`) — waiting in line: 3 of 28 parts published
+- **Völsunga saga** (`volsunga-saga`) — waiting in line: 4 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -50,7 +50,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 121 of 144 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 123 of 144 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 118 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 498 nights published. Last log line: 2026-12-24T03:22Z (unattended, extra run) · Night 499 (P1528L18–P1531L04) · 26 units, no verse · nothing skipped · 589 tokens · check_slice + validate_night PAS
+- **The Thousand and One Nights** — in progress: 500 nights published. Last log line: 2026-12-24T03:57Z (unattended, extra run) · Night 501 (P1533L01–P1535L08) · 27 units, no verse · nothing skipped · 575 tokens · check_slice + validate_night PAS
 
 ## Not on any queue, not finished
 

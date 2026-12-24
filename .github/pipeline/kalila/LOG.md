@@ -53,3 +53,7 @@ notes were read in full once, not twice. Doubt stated in the notes: غلظت (10
 2026-12-24 · kalila-023 · PUBLISHED · de Sacy pp. 114.3–119.4 · 65 units, 340 new glossary entries, 9 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 5 low in the units, 5 medium and 4 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any word at a larger zoom, any dictionary; the glossary and most notes were
 read in full once, not twice. Doubt stated in the notes: وإطلاعك (114.9), فظنه (115.8), الموجدة (116.1), يخاف (116.9), بطرا (116.12), المحضر (116.13), عند ما تعتريه (117.13), واعلم (118.15).
+
+2026-12-24 · kalila-024 · PUBLISHED · de Sacy pp. 119.4–124.9 · 74 units, 310 new glossary entries, 11 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 3 medium and 5 low in the units, 9 medium and 5 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any word at a larger zoom, any dictionary; the glossary and most
+notes were read in full once, not twice. Corrections said in the notes: 121.7, 124.7 (both ours). Doubt stated: العشب (120.8), له (120.15), ويسفه … ويبين (122.3), خيرة (122.7), احقر (124.8).

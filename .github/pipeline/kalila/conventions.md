@@ -93,3 +93,4 @@ Settled in kalila-020: العلجوم — “the heron” · السرطان — 
 Settled in kalila-021: حازم — “prudent” (resolute in `l`) · عاجز — “helpless” (incapable in `l`) · كيّس — “shrewd” · اللئيم — “the base man” · قرين, plural قراين — “those about him” · the fish are “she”.
 Settled in kalila-022: القملة, البرغوث — “the louse” (she), “the flea” (he) · ذمّة — “pledge” · غدر — “treachery, betray” · السلاطين — “rulers” · السلامة — “well-being” in `l`.
 Settled in kalila-023: ريب — “misgiving” · موجدة — “anger” · الفضل — “excellence” · القضاء والقدر — “decree and destiny” · الورطة — “strait” · الحين — “doom” · الصفح — “passing over”.
+Settled in kalila-024: وكيل البحر — “the warden of the sea” (agent in `l`) · الطيطوى — “the sandpiper” · ذمّة also “protection”, آمن — “give safety” · طاب نفسا — “give gladly” · الورع — “the scrupulous man”.

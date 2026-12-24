@@ -4700,3 +4700,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1518L08 أدم: the sign over the alif is a slanting stroke, hamza or madda; read Ādama either way.
 - Our reading: the vowels of Barākhiyā. The Qurʾān references (7:11–18, 38:71–78) were checked at their first and last verses in the Arabic text.
 - Nothing waits on the owner.
+
+## Night 495 (P1520L01–P1522L17, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Corrected (both P1521L13, seen again on the page image): الأٰغر for الأٰخر; بهذاللوح for بهذا اللوح.
+- Kept as printed: بماجرى, ماجرى, ماادخل, مالك, واحدامنهم, تغفرلكل as one word; the dotted ي of وبكي, علي, جري.
+- Our readings: mā laka ʿahdun, ‘there is no keeping faith in you’; the four nouns قبض وبسط وطي ونشر (P1522L07) taken of the angel’s hands; qabḍatuhā (P1522L14), which could also be the verb qabaḍtuhā, ‘I hold it’; the vowels of Mikhāyīl.
+- Qurʾān 20:115 and 3:26 were checked in the Arabic text. Ezekiel 1:10, the bearers of the Throne and the forty mornings of Adam’s clay stand on general knowledge, not looked up again.
+- Nothing waits on the owner.

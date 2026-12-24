@@ -21,7 +21,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Norse | English |
 |---|---|
 | Kveldúlfr | Kveldúlfr (note: "Evening-Wolf") |
-| Skalla-Grímr | Skalla-Grímr (note: "Bald Grímr") |
+| Skallagrímr | Skallagrímr, in one word as the edition prints it (note: "Bald Grímr") |
 | Haraldr hárfagri | Haraldr Fairhair |
 | Eiríkr blóðøx | Eiríkr Blood-Axe |
 | Úlfr enn óargi | Úlfr the Fearless |
@@ -68,6 +68,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Vestfold, Hísing, Byrða, Foldin, Líðandisnes | as in the Norse nominative (Foldin: the Oslo Fjord) |
 | á Eyri, Eyrarfloti | Eyrr, the Eyrr fleet |
 | í Víkinni, í Vík | the Vík |
+| Bera, Yngvarr | Bera, Yngvarr |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -174,3 +175,8 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | etja kappi við | pit zeal against | match oneself against |
 | halda til jafns við | hold to even against | be a match for |
 | at skǫpuðu | by the-shaped | in the course of nature |
+| taka af lífi, ráða af lífi | take from life | put to death |
+| sœkja heim at | seek home at | attack at home |
+| vel at sér gǫrr | well at himself made | accomplished |
+| hálft annat hundrað | half the-second hundred | a hundred and fifty (note: 180 in long hundreds) |
+| temja við skaplyndi sitt | tame to temper his | train to his own temper |

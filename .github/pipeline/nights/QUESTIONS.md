@@ -4568,3 +4568,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The readers’ other doubts are blots and specks on which they agree; p. 1503 is the worst.
 - Words set without a visible gap are joined, as before (اريدان, السعيدان in P1503L13, يابلوقيا, ماخلق, ارضالان, لاجنة, لانارا, لايعلم, لايقدر, عشباكل, لايؤذي, لاتبتل). هذ االامر (P1505L21) is given هذا الامر. شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1503 are not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1528–1533 (pp. 1506–1511, transcribed 2026-12-24, unattended)
+- Six pages, not eight, because two readers had read that far. 135 lines, no verse; the readers differed on 4 lines.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1506L13 قالت لها (قالت لهما); P1506L15 يجصل (يحصل; a clear third dot under the ح); P1507L16 وبلوقيان (وبلوقيا) and دهنّا (دهنا); P1508L07 اقرأه (اقرأ); P1508L11 الحتة, the second time (الحية; two dots above the tooth, none below); P1509L07 بجصول (بحصول; a second dot, under the ح).
+- Low: P1509L07 الحيٰوة (the small upright stands between the ي and the و; the second reader had الحيوٰة).
+- P1506L03 ماءه: the sign after ما is the hamza on the line, filled in, as in P1504L18; the first reader had ماوه. P1507L21 and L23 فرايا have no hamza, though L23 also has رأيا; شاطىء (P1509L14, P1511L19) has no dots, شاطيء (P1511L01) has them.
+- The readers’ other doubts are blots and specks on which they agree; P1508L19–22 and P1510L01–04 are the worst.
+- Words set without a visible gap are joined, as before (مدّيده, وارادان in P1508L15 and P1511L08, السعيدان in P1508L20 and P1511L16, ماكان in P1508L17, صاريبكي, داريتفرج, لايموت, ماجرى, ماحصل). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1511 are not transcribed.
+- Nothing waits on the owner.

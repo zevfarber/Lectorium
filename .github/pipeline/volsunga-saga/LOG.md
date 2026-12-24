@@ -5,3 +5,4 @@
 - 2026-12-24 · volsunga-saga-01 · published · chapters 1–2, pp. 149–152 · 47 units, 439 glossary forms (new glossary) · review by a second helper: 2 major, 4 middle, the rest minor · background intro and Editions line added · no audio (paused)
 - 2026-12-24 · volsunga-saga-02 · published · chapters 3–5, pp. 152–156 · 73 units, 426 new glossary forms · review by a second helper: 3 middle, the rest minor · no audio (paused)
 - 2026-12-24 · volsunga-saga-03 · published · chapters 6–7, pp. 156–158 · 37 units, 146 new glossary forms · review by a second helper: 2 middle, the rest minor · no audio (paused)
+- 2026-12-24 · volsunga-saga-04, 05, 06, 07 · established · chapters 8–11, pp. 158–169 (04 ends and 05 begins at 160.24) · two independent readings from the page images: one difference (162.28), settled on a fresh crop at zoom 12; doubtful places at zoom 7 · corrections in QUESTIONS.md · nothing UNSURE · pinned

@@ -70,7 +70,7 @@
    "seq": 4,
    "pages": "158–160",
    "cite": "chapter 8 (part 1 of 2), pp. 158–160",
-   "words": 919,
+   "words": 559,
    "starts": "at the start of chapter 8 on p. 158",
    "ends": "in the middle of chapter 8: at a full stop near the foot of p. 160 where a scene, speech or poem-like passage closes",
    "chapters": [
@@ -78,28 +78,35 @@
    ],
    "file": "volsunga-saga-04.json",
    "establish": true,
-   "status": "todo",
-   "after": "en eigi hlýddi honum at eta þat né drekka."
+   "status": "established",
+   "after": "en eigi hlýddi honum at eta þat né drekka.",
+   "name": "The wolf skins",
+   "closing": "þau þat ráð, at þeir leitaði til fǫðurhefnda, er náttaði.",
+   "sha256": "6fe4113a998d4ca852b1f1e49a0f7bc4f9e42d075d33c019f6a26dd0bbbdea85"
   },
   {
    "id": "volsunga-saga-05",
    "seq": 5,
    "pages": "160–163",
    "cite": "chapter 8 (part 2 of 2), pp. 160–163",
-   "words": 919,
+   "words": 886,
    "starts": "right after the previous part, in chapter 8 (about p. 160)",
    "ends": "at the end of chapter 8, just before chapter 9 on p. 163",
    "chapters": [],
    "file": "volsunga-saga-05.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Fire in King Siggeirr’s hall",
+   "closing": "en Sinfjǫtli var fenginn til með honum, ok réðu báðir liði.",
+   "after": "þau þat ráð, at þeir leitaði til fǫðurhefnda, er náttaði.",
+   "sha256": "c268502e72e431e808509731b44bc634b51c8193b4feaa94e9cb4108ba7744d8"
   },
   {
    "id": "volsunga-saga-06",
    "seq": 6,
    "pages": "163–166",
    "cite": "chapter 9, pp. 163–166",
-   "words": 1029,
+   "words": 1057,
    "starts": "at the start of chapter 9 on p. 163",
    "ends": "at the end of chapter 9, just before chapter 10 on p. 166",
    "chapters": [
@@ -107,14 +114,18 @@
    ],
    "file": "volsunga-saga-06.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Helgi and Sigrún",
+   "closing": "ok er hann hér ekki síðan við þessa sǫgu.",
+   "after": "en Sinfjǫtli var fenginn til með honum, ok réðu báðir liði.",
+   "sha256": "1eff7340a912a90e949241db0f602303f0cf2e06f3f6dd04accf4e67f9fe4454"
   },
   {
    "id": "volsunga-saga-07",
    "seq": 7,
    "pages": "166–169",
    "cite": "chapters 10–11, pp. 166–169",
-   "words": 1041,
+   "words": 980,
    "starts": "at the start of chapter 10 on p. 166",
    "ends": "at the end of chapter 11, just before chapter 12 on p. 169",
    "chapters": [
@@ -123,7 +134,11 @@
    ],
    "file": "volsunga-saga-07.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The poisoned horn and the broken sword",
+   "closing": "mágr hans í ǫndverðri fylkingu ok mestr hluti liðs hans.",
+   "after": "ok er hann hér ekki síðan við þessa sǫgu.",
+   "sha256": "278cc8ada82b46a26f99abe632c1ea4d5fb34493e77489b7b6b3c92200342d33"
   },
   {
    "id": "volsunga-saga-08",
@@ -139,7 +154,8 @@
    ],
    "file": "volsunga-saga-08.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "mágr hans í ǫndverðri fylkingu ok mestr hluti liðs hans."
   },
   {
    "id": "volsunga-saga-09",

@@ -7,10 +7,10 @@
 | volsunga-saga-01 | From Sigi to Vǫlsungr | chapters 1–2, pp. 149–152 | published |
 | volsunga-saga-02 | The sword in the tree | chapters 3–5, pp. 152–156 | published |
 | volsunga-saga-03 | The house under the ground | chapters 6–7, pp. 156–158 | published |
-| volsunga-saga-04 |  | chapter 8 (part 1 of 2), pp. 158–160 | todo |
-| volsunga-saga-05 |  | chapter 8 (part 2 of 2), pp. 160–163 | todo |
-| volsunga-saga-06 |  | chapter 9, pp. 163–166 | todo |
-| volsunga-saga-07 |  | chapters 10–11, pp. 166–169 | todo |
+| volsunga-saga-04 | The wolf skins | chapter 8 (part 1 of 2), pp. 158–160 | established |
+| volsunga-saga-05 | Fire in King Siggeirr’s hall | chapter 8 (part 2 of 2), pp. 160–163 | established |
+| volsunga-saga-06 | Helgi and Sigrún | chapter 9, pp. 163–166 | established |
+| volsunga-saga-07 | The poisoned horn and the broken sword | chapters 10–11, pp. 166–169 | established |
 | volsunga-saga-08 |  | chapters 12–13, pp. 169–173 | todo |
 | volsunga-saga-09 |  | chapters 14–16, pp. 173–176 | todo |
 | volsunga-saga-10 |  | chapter 17, pp. 176–178 | todo |

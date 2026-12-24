@@ -22,3 +22,5 @@
   Decided meanwhile: shown as “…”, not filled from another copy; the note will say so. Nothing needed from you.
 - 2026-12-24, tain-025 and tain-026 (pp. 299–317): the Book of Leinster breaks off here, and Windisch fills the gap from the Stowe copy, in later spelling. On p. 317 he gives the wounding of Lóch twice, from both copies, the second time in brackets.
   Decided meanwhile: the Stowe text stays in its own spelling; the bracketed second wording is left out and the unit’s note will mention it. Nothing needed from you.
+- 2026-12-24, tain-030 (p. 385): Windisch prints the names of the dead in three columns, from three manuscripts, one name to a line and without punctuation.
+  Decided meanwhile: only the Book of Leinster's column, as one running list; the commas between the names and the stop at the end are ours. Nothing needed from you.

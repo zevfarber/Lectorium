@@ -31,9 +31,9 @@
 | tain-025 | Fer Báeth and Láríne | Windisch pp. 291–307 | published |
 | tain-026 | Lóch at the Ford | Windisch pp. 307–321 | published |
 | tain-027 | The Morrígan Healed | Windisch pp. 323–337 | published |
-| tain-028 |  | Windisch pp. 337–349 | todo |
-| tain-029 |  | Windisch pp. 351–371 | todo |
-| tain-030 |  | Windisch pp. 373–385 | todo |
+| tain-028 | The Boy-Troop of Ulster Falls | Windisch pp. 337–351 | established |
+| tain-029 | The Scythed Chariot | Windisch pp. 351–373 | established |
+| tain-030 | The Great Slaughter | Windisch pp. 373–385 | established |
 | tain-031 |  | Windisch pp. 387–403 | todo |
 | tain-032 |  | Windisch pp. 405–419 | todo |
 | tain-033 |  | Windisch pp. 421–435 | todo |

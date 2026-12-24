@@ -103,3 +103,6 @@ Doubt stated in the notes: 170.14 غيبتى, باعدائ; 171.12 اهوج; 172
 2026-12-24 · kalila-035 · PUBLISHED · de Sacy pp. 175.1–179.13 (end of the chapter of the Ringdove) · 52 units, 288 new glossary entries, 14 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 2 medium and 12 low in the units and the about, 9 medium and 10 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 175.8 فغاضت, 175.15 شيخًا, 176.14 and 177.4 اجحار, 179.3 المتطلّع.
+2026-12-24 · kalila-037 to 041 · ESTABLISHED · two blind readings each from the page images; compared by script, 9 lines differ (one only in the order of typing a tanwin), settled on fresh crops with the chief doubts; the pages were not gone over a third time.
+037 = 184.8–189.10, 038 = 189.11–194.1, 039 = 194.1–198.7, 040 = 198.7–203.4, 041 = 203.4–208.8 (end of the chapter); pages in parts.json changed to match.
+Unsure: 185.12 اجحارهنّ and 200.14 وجحرى (burrows; the type does not tell them from stones), 188.4 the form meant by the imperative before بنا اليه. In emend.json: 199.5, 199.10, 203.3 from the edition's list; 184.14, 194.8, 206.13 ours.

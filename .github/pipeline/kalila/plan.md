@@ -25,11 +25,11 @@
 | kalila-034 | The rat without his money, and the tortoise’s answer | de Sacy pp. 170–175 | published |
 | kalila-035 | The gazelle, the hunter and the four friends | de Sacy pp. 175–179 | published |
 | kalila-036 | The night raid, and the counsel of the five crows | de Sacy pp. 180–184 | established |
-| kalila-037 |  | de Sacy pp. 184–189 | todo |
-| kalila-038 |  | de Sacy pp. 190–193 | todo |
-| kalila-039 |  | de Sacy pp. 194–198 | todo |
-| kalila-040 |  | de Sacy pp. 199–203 | todo |
-| kalila-041 |  | de Sacy pp. 204–208 | todo |
+| kalila-037 | The cranes who wanted a king: the hare and the elephants, and the pious cat | de Sacy pp. 184–189 | established |
+| kalila-038 | How the enmity began, and the crow among the owls | de Sacy pp. 189–194 | established |
+| kalila-039 | The owl king’s counsellors: the merchant’s thief, the thief and the devil, the carpenter | de Sacy pp. 194–198 | established |
+| kalila-040 | The mouse who was made a girl, and the burning of the owls | de Sacy pp. 198–203 | established |
+| kalila-041 | The black snake and the frogs, and the crow’s last counsel | de Sacy pp. 203–208 | established |
 | kalila-042 | The Ape and the Tortoise | de Sacy pp. 209–215 | todo |
 | kalila-043 | The Ascetic and the Weasel | de Sacy pp. 216–219 | todo |
 | kalila-044 |  | de Sacy pp. 220–223 | todo |

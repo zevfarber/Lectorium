@@ -310,3 +310,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | teichid re | flees before | runs from |
 | Ferchu Loṅgsech; Cinnit Ferchon | Ferchú the-Exile; the-Cinnit of-Ferchú | Ferchú the Exile; the Cinnit of Ferchú (left in Irish) |
 | ac fostúd ocus ac immḟuirech | at holding and at delaying | holding and delaying |
+| Comrac Clainne Calatín | the-Combat of-the-Clan of-Calatín | the Combat of the Clan of Calatín |
+| neim | venom | poison |
+| ria cind nómaide | before the-end of-nine-days | before nine days are out |
+| intiuch Bhodbha | sheath of-Bodb | sheath of the Bodb |
+| ell chondailbi | surge of-kin-love | surge of love for his own kin |
+| Fiachu, Fiacho, Fiacha mac Firaba | Fiachu son of-Firaba | Fiachu son of Firaba |
+| fiach (Glas's cry; Medb, Fergus) | Fiach; debt | Fiach; debt |
+| Fuil Iairn | Fuil Iairn | Fuil Iairn (note: Blood of Iron) |

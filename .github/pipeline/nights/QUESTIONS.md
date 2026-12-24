@@ -4668,3 +4668,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source: fawākih mithl al-ṣabr as aloes, or perhaps prickly pears; the notes on Sharāhiyā and on Ṣakhr, which rest on general knowledge.
 - Our readings: hiya allatī taybasu, ‘must be the ones that dry’; ghabara ʿāqida, ‘thick dust’.
 - Nothing waits on the owner. Night 492 (from P1514L08) is next.
+
+## PDF 1544–1553 (pp. 1522–1531, transcribed 2026-12-24, unattended)
+- Ten pages, not eight, because two readers had read that far. 225 lines, no verse; the readers differed on 30 lines, 23 of them only in where words are parted. The third reader checked the disputed lines and most of the readers’ doubtful words on zooms, not every word; the marks on prose words rest on the two readers’ agreement except where zoomed.
+- P1528L07 احدىٰنا (‘one of us’): the first tooth has no dot and an upright stands above it; the first reader had احد ننا.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1522L20 للمك (للملك); P1523L01 اكلم (اكلهم); P1523L02 صلى لله (صلى الله); P1524L05 بارب (يارب); P1524L15 الصباج (الصباح) and P1525L13 التسبيج (التسبيح), both with a full dot in the ح; P1524L20 حلق (خلق); P1525L10 لها (لهما); P1526L09 وهدا (وهذا); P1527L05 الجزيره and P1531L11 باقامه (ة; no dots seen); P1527L17 عليه سلم (عليه وسلم).
+- Low: P1522L07 اذ اقبل (set as الامرا ذا قبل; divided by the sense); P1525L10 رائح (a dot in the ح, smaller than the printed dots, taken as a speck); P1525L15 ندري, P1522L06 علي, P1522L11 جري, P1524L21 اوحي, P1526L11 فحكي (a thickening below, taken as fused dots); P1526L16 على (an upright inside, but specks below).
+- Broken or specked, read by both readers alike: P1522L01 بحقك and وبجاه, P1522L08 اتيت, P1527L05 and L21 بلوقيا, P1528L22 and P1529L11 طيغموس, P1530L10 قصدي, P1530L19 الملك, P1531L13 والقِسّيسين.
+- Words set without a visible gap are joined, as before (السعيدان in P1522L19, P1524L18, P1527L05 and P1528L19, تغفرلكل, حرنار, ارضاكل, الثورحوتا, هورأس, شرركبار, انظرايّ, ماداخله, وقالواله, فقالواله, اريدان, ساعةفرأى, شديداحتى, يمليخافلما, لهاثم, جالسابين, ولوطلب, ذكرامليحا). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1527 are not transcribed.
+- Nothing waits on the owner.

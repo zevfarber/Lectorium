@@ -5463,3 +5463,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the sense of ḥaraka in P1658L23 (note); yabānu, pointed as everyday Arabic; maʿādin as “precious metals” in one place and “precious stones” in another.
 - The killings are translated in full. The night has an advisory of one sentence saying so, as Nights 551 and 553 have for their matter. Zev may prefer to drop all three.
 - Nothing waits on the owner.
+
+## Night 555 (P1660L01–P1662L08, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more; the English was not changed, one glossary extension that repeated Night 549 was dropped. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed.
+- Enlarged by the publisher in our scan and the Toronto copy: P1660L08 التفاته and P1661L19 المرافقه, both with a plain final ه, kept as printed (notes); P1661L08 الجزيزة, a misprint for الجزيرة, corrected.
+- Not settled: who ṣāḥib al-māl, “the owner of the goods”, is at P1661L04, the captain or a merchant on board (note).
+- No advisory: nobody is killed in this night, and the cave is only mentioned.
+- Nothing waits on the owner.

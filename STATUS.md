@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 17:44 UTC_
+_Last changed: 2026-12-24 17:47 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -33,9 +33,9 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 45 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 60 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 5 of 47 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 6 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 9 of 59 parts published
-- **Grettis saga** (`grettis-saga`) — waiting in line: 3 of 70 parts published
+- **Grettis saga** (`grettis-saga`) — waiting in line: 4 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 2 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — waiting in line: 22 of 28 parts published
 

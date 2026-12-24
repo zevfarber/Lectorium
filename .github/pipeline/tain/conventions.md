@@ -268,3 +268,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | mallacht a chommaind … fair | a-curse of-his fellowship … on-him | the curse of his fellowship … be on him |
 | gaibes láim for a chuit | takes a-hand on his share | has a hand in serving his food |
 | atáthar ag a rádha fri | they-are at its saying to | they are telling |
+| ulcha smertha | beard of-smearing | smeared beard |
+| ascid | boon | boon |
+| teilg traigid | let-go a-foot | draw back a foot |
+| sod, saidhi | bitch | bitch |
+| Áth Traiged | the-Ford of-the-Foot | Áth Traiged, the Ford of the Foot |

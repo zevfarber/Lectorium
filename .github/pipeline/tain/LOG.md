@@ -54,3 +54,4 @@
 - 2026-12-24 · tain-023 published (55 units, 128 new forms) · reviewed by one helper, two passes; 2 imprecise units, 2 notes and 2 glossary entries corrected; validator PASS; no audio.
 - 2026-12-24 · tain-024 published (47 units, 111 new forms) · reviewed by one helper, two passes; 1 wrong and 4 imprecise places corrected; validator PASS; no audio.
 - 2026-12-24 · tain-025 published (115 units, 308 new forms) · reviewed by one helper, two passes; one speech mark moved and the text re-pinned; 1 wrong and 6 imprecise places corrected; validator PASS; no audio.
+- 2026-12-24 · tain-026 published (51 units, 200 new forms) · reviewed by one helper, two passes; 1 imprecise place corrected; validator PASS; no audio.

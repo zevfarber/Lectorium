@@ -242,6 +242,14 @@ Record: `../text-sources.json`.
 | tǫrguskjǫldr | targe-shield (`l`); small round shield (`i`) |
 | sax | short-sword (`l`); short sword (`i`) |
 | berskjaldaðr | bare-shielded (`l`); without one's shield up (`i`) |
+| selja sǫk | hand over a suit (`l`); make over a suit (`i`) |
+| legorðssǫk | seduction-suit (`l`); suit for seduction (`i`) |
+| óhelgi | un-hallowedness (`l`); being outside the protection of the law (`i`) |
+| helga e-n | hallow (`l`); put under the protection of the law (`i`) |
+| fjǫrráð | life-plot (`l`); plotting against someone's life (`i`) |
+| vættvangsbúar | field-of-battle-neighbours (`l`); neighbours of the place of the fight (`i`) |
+| málatilbúnaðr | lawsuit-preparation (`l`); preparing a suit (`i`) |
+| Þríhyrningshálsar, Berjanes, Trǫllaskógr, Dalr | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

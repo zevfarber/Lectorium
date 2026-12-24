@@ -24,3 +24,35 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Skalla-Grímr | Skalla-Grímr (note: "Bald Grímr") |
 | Haraldr hárfagri | Haraldr Fairhair |
 | Eiríkr blóðøx | Eiríkr Blood-Axe |
+| Úlfr enn óargi | Úlfr the Fearless |
+| Hallbjǫrn hálftrǫll | Hallbjǫrn Half-Troll |
+| Ketill hæingr | Ketill Salmon (note: a male salmon with a hooked jaw) |
+| Berðlu-Kári | Berðlu-Kári (note: Kári of Berðla) |
+| Eyvindr lambi | Eyvindr Lamb |
+| Ǫlvir hnúfa | Ǫlvir Hnúfa (sense uncertain) |
+| Atli enn mjóvi | Atli the Slender |
+| Sólveig en fagra | Sólveig the Fair |
+| Hálfdan svarti | Hálfdan the Black |
+| Haraldr lúfa | Haraldr Tangle-Hair |
+| Sǫlvi klofi | Sǫlvi the Splitter |
+
+Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
+
+## House renderings (runs add to this list)
+| Norse | `l` | `i` |
+|---|---|---|
+| þeir / þau + a name | they-and-X | he (she) and X; Kveldúlfr and his wife |
+| liggja í víkingu, fara í víking | lie in, go into raiding | be out, go raiding |
+| lendr maðr | landed man | landed man (note once) |
+| lausir aurar | loose monies | movable goods |
+| hamrammr | shape-strong | (great) shape-changer |
+| skǫrungr | person-of-mark | man, woman of great spirit |
+| kappsmaðr | man-of-zeal | ambitious; man of spirit |
+| húskarl | house-man | farmhand |
+| gera sér títt um | make to-himself about (her) much | fall in love with |
+| strengja heit | bind fast a vow | make a solemn vow |
+| eignaz | make one's own | get, make himself master of |
+| herǫr | war-arrow | war-arrow |
+| at ǫðrum kosti | at the-other choice | otherwise |
+| hamingja | luck | luck (note: almost a being) |
+| ofsi ok ójafnaðr | arrogance and injustice | arrogance and injustice |

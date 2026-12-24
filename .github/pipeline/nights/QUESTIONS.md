@@ -4899,3 +4899,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: ḍaḥika sinnuhu (P1555L18–19) as a laugh that shows the teeth is our own reading, and the note says 'we take it'. ṣaddaqa yamīnahā (P1556L09), 'believed her oath', is kept; ṣadaqa, 'proved true', is possible.
 - Kept as printed: اتزوج in the middle of the reported oath (P1556L07, note); تقتلني for the feminine (note); the closed-up words.
 - Nothing waits on the owner. Night 513 (P1556L13) is next.
+
+## Night 513 (P1556L13–P1558L13, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- Corrected (emend.json): P1556L18 اننا, read انني (اننا نريد is possible too); P1557L02 وسدّا ذنيك, read وسدّ اذنيك.
+- P1557L08: the archive has جوى. The letter after the j is thick, with a blot over the word; the text reads جرى by the sense, and the note says the letter is unclear. The print may simply have جرى.
+- P1557L20: the archive has علي. Zoomed again at 510 ppi: the last letter has the small stroke of the print's usual على, with a blot under it. The note now says so. For the archive's keeper: this is probably على.
+- Read once by the reviewer and once more by the publisher against the page images (whole pages, 170–200 ppi). Nobody compared the archive letter by letter.
+- Kept as printed: أُأْمره, الجّو, لم يزل for two, واعطاها لها (notes).
+- Nothing waits on the owner. Night 514 (P1558L14) is next.

@@ -18,3 +18,6 @@ Not done: no closer zoom on any place; no dictionary and no translation opened. 
 u1, u4 (henni), u9 (the news told three times: checked in part 024), u14, u20–21 (verse; the unsure words are named in the notes), u33, u36, u41 (the doubled at), u50 (the comma outside the mark).
 Not from the editor or the text: the mound as a chamber and the dead living on in it (about), the raven as Odin's bird is the editor's, the turf roofs (u39, u46) are not; the etymologies.
 Build: 52 units. Validator: PASS.
+
+## After publication (same day, same helper)
+u9, note: the draft said that the news told three times in chapter 40 was of “another strange event”. When the first version of this record was written, the passage in part 024 had been looked for but not seen (the search printed nothing). It has now been read: it is news of a killing. The note is corrected, the part built and validated again (PASS).

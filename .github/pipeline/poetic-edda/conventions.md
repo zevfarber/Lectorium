@@ -114,6 +114,13 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | Rínar málmr | the Rhine's metal | the metal of the Rhine |
 | Freys vinr | Frey's friend | the same |
 | herbaldr | war-Baldr | god of battle |
+| Eino því Hǫgni annsvǫr veitti (Sig. sk. 17, 45) | With-one-thing to-that Hǫgni an-answer gave | Hǫgni had one answer to that |
+| langrar gǫngo letia | hold-back from-the-long walk | hold back from the long walk |
+| menskǫgul / mǫrk menia | the necklace-Skǫgul / the forest of-necklaces | the lady of the necklace(s) |
+| þióðkonungr | king-of-peoples | great king |
+| dátt (Sig. sk. 26) | left in Norse, meaning uncertain | left out, "…" |
+| salkona | hall-woman | woman of the hall |
+| Giúkungar | sons-of-Giúki | sons of Giúki |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

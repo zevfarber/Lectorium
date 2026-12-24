@@ -346,3 +346,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | á dorblas na matne muche go tráth funid nóna | from the-half-light of-the morning early till the-hour of-setting of-evening | from the half-light of early morning till the hour of evening sunset |
 | i n-oenscur; ic oentenid | in one-paddock; at one-fire | in one paddock; at one fire |
 | murniucha, murnecha (unknown) | left in Irish | … |
+| tortbullecha (first half uncertain) | mighty-striking | hard-smiting |
+| lomthru | bare-doomed | utterly doomed |
+| comall ṅ-gáith (uncertain) | fulfilment of-the-wise | fulfilment of the wise |
+| leborscíath | long-shield | long shield |

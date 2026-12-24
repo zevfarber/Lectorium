@@ -76,10 +76,10 @@
 | shiva-purana-070 |  |  | published |
 | shiva-purana-071 |  |  | established |
 | shiva-purana-072 |  |  | established |
-| shiva-purana-073 |  |  | todo |
-| shiva-purana-074 |  |  | todo |
-| shiva-purana-075 |  |  | todo |
-| shiva-purana-076 |  |  | todo |
+| shiva-purana-073 |  |  | established |
+| shiva-purana-074 |  |  | established |
+| shiva-purana-075 |  |  | established |
+| shiva-purana-076 |  |  | established |
 | shiva-purana-077 |  |  | todo |
 | shiva-purana-078 |  |  | todo |
 | shiva-purana-079 |  |  | todo |

@@ -41,5 +41,9 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | stokkr (that holds the brothers) | log | the stocks, the log |
 | ylgr | she-wolf | she-wolf |
 | fjǫlkyngi | sorcery | sorcery |
+| jarðhús | earth-house | the house under the ground |
+| seiðkona | seiðr-woman | witch |
+| skipta hǫmum / litum | exchange shapes / looks | change shapes / looks |
+| systkin | the siblings | brother and sister |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

@@ -4,3 +4,4 @@
 - 2026-12-24 · volsunga-saga-01, 02, 03 · established · chapters 1–7, pp. 149–158 · two independent readings from the page images: no difference in letter, accent, mark or paragraph; doubtful places settled on fresh crops at zoom 7 · six misprints corrected (QUESTIONS.md) · nothing UNSURE · pinned
 - 2026-12-24 · volsunga-saga-01 · published · chapters 1–2, pp. 149–152 · 47 units, 439 glossary forms (new glossary) · review by a second helper: 2 major, 4 middle, the rest minor · background intro and Editions line added · no audio (paused)
 - 2026-12-24 · volsunga-saga-02 · published · chapters 3–5, pp. 152–156 · 73 units, 426 new glossary forms · review by a second helper: 3 middle, the rest minor · no audio (paused)
+- 2026-12-24 · volsunga-saga-03 · published · chapters 6–7, pp. 156–158 · 37 units, 146 new glossary forms · review by a second helper: 2 middle, the rest minor · no audio (paused)

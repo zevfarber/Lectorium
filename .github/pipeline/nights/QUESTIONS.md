@@ -5361,3 +5361,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1646L02 جاءنا هنا: a small mark before the ه, perhaps meant for هٰهنا, is not recorded; read hunā. P1645L17 ولقيت is kept, with a note (perhaps والقيت).
 - No outside source is used in the notes, and none was looked up.
 - Nothing waits on the owner.
+
+## Night 550 (P1646L12–P1648L19, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan at 300 dpi before opening the draft's English: no difference from the archive. The second reader saw four doubtful words in the Toronto copy as well.
+- A third helper, who publishes it, read the text, the literal and free English, the notes and the new glossary entries through once more, and looked over pp. 37–39 of our scan at 150 dpi: no difference seen. Only P1648L14 الاباحة was enlarged. Older glossary entries were read only in their first 250 to 270 characters. The reading changed nothing in the text or English; it added one glossary sense.
+- Misprint corrected: P1646L15 فعندك ذلك (فعند ذلك), in both copies.
+- Doubtful, kept as printed: P1648L14 الاباحة, clear on the page. The note offers bāḥa, "a great body of water" (Johnson's dictionary), as a possibility only; the first vowel is a guess. Lane's lexicon could not be opened.
+- Kept with a plain ه: P1647L12 مائه, P1648L11 مده (notes).
+- Nothing waits on the owner.

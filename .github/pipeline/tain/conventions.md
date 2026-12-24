@@ -377,3 +377,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | tri díríme na tána | three uncountable-things of-the Cattle-Raid | three uncounted things of the Cattle-Raid |
 | cró cotaig; cath cró | fold of-covenant; battle-fold | a fold of covenant; the battle-fold |
 | aided | violent-death | death |
+| fuil, pl. fuli / fuile (Cethern) | bloody-wound(s) | bloody wound(s) |
+| fáthliaig | seer-doctor | seer-doctor |
+| leiges, liaig | doctoring, doctor | to doctor, doctor |
+| derglomnocht (Cethern) | red-bare-naked | red and stark naked |
+| cned, crécht, álad | stab, cut, wound | stab, cut, wound |

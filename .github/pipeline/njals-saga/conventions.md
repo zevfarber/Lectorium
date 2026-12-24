@@ -163,6 +163,14 @@ Record: `../text-sources.json`.
 | Gizurr hvíti | Gizurr the White |
 | Geirr goði | Geirr goði (`l`); Geirr the goði (`i`) |
 | Hlíð (Geirr's farm) | as in the Norse |
+| Kirkjubœr, Grímsnes, Síða | as in the Norse |
+| Hallbjǫrn hvíti | Hallbjǫrn the White |
+| Naddaðr enn færeyski | Naddaðr the Faroese |
+| fala | ask to buy |
+| tillagaillr | bad-in-his-counsels (`l`); giving bad advice (`i`) |
+| útibúr | storehouse |
+| þjófsnautr | thief's-partner (`l`); thief's partner (`i`) |
+| kinnhestr | cheek-horse (`l`); slap in the face (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

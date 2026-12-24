@@ -54,5 +54,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | forstofa | fore-room | entrance room |
 | vǫlva | seeress | seeress |
 | nafnfestr | name-fastening | the gift that goes with a name |
+| merki | standard | standard, banner |
+| skjaldmær | shield-maiden | shield-maiden |
+| valkyrja | valkyrie | valkyrie |
+| konungs dóttir (in address) | king's daughter | princess |
+| var við sjálft, at | was at the-point, that | was on the very point of |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

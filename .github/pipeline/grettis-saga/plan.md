@@ -20,12 +20,12 @@
 | grettis-saga-014 | The leaking ship | chapter 17 (part 2 of 2), pp. 58–62 | published |
 | grettis-saga-015 | The mound on the headland | chapter 18, pp. 62–68 | published |
 | grettis-saga-016 | Berserks at Yule | chapter 19 (part 1 of 2), pp. 68–75 | published |
-| grettis-saga-017 |  | chapter 19 (part 2 of 2), pp. 75–79 | todo |
-| grettis-saga-018 |  | chapter 20, pp. 79–82 | todo |
-| grettis-saga-019 |  | chapter 21, pp. 82–88 | todo |
-| grettis-saga-020 |  | chapters 22–23, pp. 88–93 | todo |
-| grettis-saga-021 |  | chapter 24, pp. 93–98 | todo |
-| grettis-saga-022 |  | chapters 25–26, pp. 98–102 | todo |
+| grettis-saga-017 | The spear over the bed | chapter 19 (part 2 of 2), pp. 75–79 | established |
+| grettis-saga-018 | Þorfinnr comes home | chapter 20, pp. 79–82 | established |
+| grettis-saga-019 | The bear in the cliff | chapter 21, pp. 82–88 | established |
+| grettis-saga-020 | The meeting at Gartar | chapters 22–23, pp. 88–93 | established |
+| grettis-saga-021 | Before the jarl in Túnsberg | chapter 24, pp. 93–98 | established |
+| grettis-saga-022 | The whale on the Almenningar | chapters 25–26, pp. 98–102 | established |
 | grettis-saga-023 |  | chapter 27, pp. 102–106 | todo |
 | grettis-saga-024 |  | chapter 28, pp. 106–111 | todo |
 | grettis-saga-025 |  | chapters 29–30, pp. 111–116 | todo |

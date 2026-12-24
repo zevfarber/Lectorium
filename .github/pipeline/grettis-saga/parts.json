@@ -321,8 +321,11 @@
    "chapters": [],
    "file": "grettis-saga-017.json",
    "establish": true,
-   "status": "todo",
-   "after": "rekr aptr húsit ok setr lás fyrir."
+   "status": "established",
+   "after": "rekr aptr húsit ok setr lás fyrir.",
+   "name": "The spear over the bed",
+   "closing": "unz Þorfinns var heim ván.",
+   "sha256": "959d6dc54d6cbce134b7514dd01e6cafe7434b4796c61a03c6a47af2f3f71987"
   },
   {
    "id": "grettis-saga-018",
@@ -337,7 +340,11 @@
    ],
    "file": "grettis-saga-018.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þorfinnr comes home",
+   "closing": "þenna vetr í góðu yfirlæti.",
+   "after": "unz Þorfinns var heim ván.",
+   "sha256": "2666d1d3576ab3dac39288fade90a9dda3a612b285b64b76c6dd7d8dadf3942c"
   },
   {
    "id": "grettis-saga-019",
@@ -352,7 +359,11 @@
    ],
    "file": "grettis-saga-019.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The bear in the cliff",
+   "closing": "Ok váru þeir þar um vetrinn.",
+   "after": "þenna vetr í góðu yfirlæti.",
+   "sha256": "88be2811ca7a3ebcaa9854a2691ecd864c26d60fdca094f7f7ae1bb316a46244"
   },
   {
    "id": "grettis-saga-020",
@@ -368,7 +379,11 @@
    ],
    "file": "grettis-saga-020.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The meeting at Gartar",
+   "closing": "Leið nú svá fram á várit.",
+   "after": "Ok váru þeir þar um vetrinn.",
+   "sha256": "a9a5a8e39c7ab093ef7579abfd77ab7d9ae675a7ee47b6a54576d58a2db561d4"
   },
   {
    "id": "grettis-saga-021",
@@ -383,7 +398,11 @@
    ],
    "file": "grettis-saga-021.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Before the jarl in Túnsberg",
+   "closing": "ef hann kœmi aptr til Nóregs.",
+   "after": "Leið nú svá fram á várit.",
+   "sha256": "d0d85358ea9a14ea06f97d10da395085e9d555b971132a0361d9fefe25bcb7f0"
   },
   {
    "id": "grettis-saga-022",
@@ -399,7 +418,11 @@
    ],
    "file": "grettis-saga-022.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The whale on the Almenningar",
+   "closing": "sátu í Ljárskógum margar nætr.",
+   "after": "ef hann kœmi aptr til Nóregs.",
+   "sha256": "cf19775bfa7041b2e448f9222e5d877f803ed27aaaeea45f925ae7a1de400886"
   },
   {
    "id": "grettis-saga-023",
@@ -414,7 +437,8 @@
    ],
    "file": "grettis-saga-023.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "sátu í Ljárskógum margar nætr."
   },
   {
    "id": "grettis-saga-024",

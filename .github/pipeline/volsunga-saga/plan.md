@@ -22,8 +22,8 @@
 | volsunga-saga-16 | The ride through the fire | chapter 27, pp. 198–200 | published |
 | volsunga-saga-17 | Two queens at the river | chapter 28, pp. 200–203 | published |
 | volsunga-saga-18 | The hall full of grief | chapter 29 (part 1 of 2), pp. 203–205 | published |
-| volsunga-saga-19 |  | chapter 29 (part 2 of 2), pp. 205–207 | todo |
-| volsunga-saga-20 |  | chapter 30, pp. 207–210 | todo |
+| volsunga-saga-19 | The bursting mail shirt | chapter 29 (part 2 of 2), pp. 205–207 | established |
+| volsunga-saga-20 | The brother who swore no oath | chapter 30, pp. 207–210 | established |
 | volsunga-saga-21 |  | chapters 31–32, pp. 210–215 | todo |
 | volsunga-saga-22 |  | chapters 33–34, pp. 215–219 | todo |
 | volsunga-saga-23 |  | chapters 35–36, pp. 219–221 | todo |

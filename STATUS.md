@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 22:45 UTC_
+_Last changed: 2026-12-24 22:51 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -30,13 +30,13 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
 - **Kalīla and Dimna** (`kalila`) — FINISHED: 58 of 58 parts published
-- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — WORKING NOW: 54 of 69 parts published
-- **Njáls saga** (`njals-saga`) — waiting in line: 73 of 104 parts published
+- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — WORKING NOW: 56 of 69 parts published
+- **Njáls saga** (`njals-saga`) — waiting in line: 75 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 17 of 47 parts published
-- **Egils saga** (`egils-saga`) — waiting in line: 19 of 59 parts published
-- **Grettis saga** (`grettis-saga`) — waiting in line: 14 of 70 parts published
-- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 12 of 70 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 18 of 47 parts published
+- **Egils saga** (`egils-saga`) — waiting in line: 21 of 59 parts published
+- **Grettis saga** (`grettis-saga`) — waiting in line: 16 of 70 parts published
+- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 14 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 559 nights published. Last log line: 2026-12-24T22:44Z (unattended, extra run) · PDF 1762–1769 (pp. 1740–1747) · 178 lines, no verse · two readings by two helpers, the second made without sight of 
+- **The Thousand and One Nights** — in progress: 561 nights published. Last log line: 2026-12-24T22:47Z (unattended, extra run) · Night 562 (P1679L07–P1681L22) · 40 units, no verse · nothing skipped · 640 words · check_slice + validate_night PASS
 
 ## Not on any queue, not finished
 

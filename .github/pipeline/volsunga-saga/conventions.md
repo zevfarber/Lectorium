@@ -59,5 +59,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | valkyrja | valkyrie | valkyrie |
 | konungs dóttir (in address) | king's daughter | princess |
 | var við sjálft, at | was at the-point, that | was on the very point of |
+| erfi | funeral-feast | funeral feast |
+| mannfall | man-fall | slaughter, losses |
+| spádís | prophecy-dís | guardian spirit |
+| heill (n. pl.) | luck | luck |
+| gjǫróttr / flærðr (drykkr) | cloudy / falsified | cloudy / tampered with |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

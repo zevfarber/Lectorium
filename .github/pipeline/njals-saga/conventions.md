@@ -531,6 +531,13 @@ Record: `../text-sources.json`.
 | tíðir | hours (`l`); the service (`i`) |
 | nýlunda | new-thing (`l`); something unusual (`i`) |
 | fǫr ok flaugun | going and stirring (`l`); on the move (`i`) |
+| náttmál | night-meal (`l`); nine in the evening (`i`) |
+| hlað (before a house) | paving (`l`); yard (`i`) |
+| dyrr | doorway, a singular in `l` and `i` though the Norse is plural |
+| hyrna (of an axe) | horn (`l`); point (`i`) |
+| laundyrr | secret doors |
+| bera e-n ráðum | bear down with counsels (`l`); overrule (`i`) |
+| ábyrgðarhlutr | responsibility-matter (`l`); a grave thing to answer for (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

@@ -95,3 +95,4 @@ Settled in kalila-022: القملة, البرغوث — “the louse” (she), �
 Settled in kalila-023: ريب — “misgiving” · موجدة — “anger” · الفضل — “excellence” · القضاء والقدر — “decree and destiny” · الورطة — “strait” · الحين — “doom” · الصفح — “passing over”.
 Settled in kalila-024: وكيل البحر — “the warden of the sea” (agent in `l`) · الطيطوى — “the sandpiper” · ذمّة also “protection”, آمن — “give safety” · طاب نفسا — “give gladly” · الورع — “the scrupulous man”.
 Settled in kalila-025: الذكر, الانثى (the sandpipers) — “the cock”, “the hen” (male, female in `l`) · العنقاء — “the ʿAnqāʾ” (she) · السلحفاة — “the tortoise” (she) · اليراعة — “the firefly” · القردة — “the apes” · الخبّ — “trickery”.
+Settled in kalila-026: الخَبّ (the man) — “the rogue”, الخِبّ (the quality) — “trickery” · المغفّل — “the simpleton” · منّ — “hundredweight” for a hundred (mann in `l`) · الجرذان — “the rats” · البازى — “the falcon”.

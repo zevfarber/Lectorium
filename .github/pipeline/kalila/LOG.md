@@ -61,3 +61,7 @@ notes were read in full once, not twice. Corrections said in the notes: 121.7, 1
 2026-12-24 · kalila-025 · PUBLISHED · de Sacy pp. 124.9–129.7 · 77 units, 295 new glossary entries, 10 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 1 medium and 2 low in the units, 6 medium and 4 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any word at a larger zoom, any dictionary; the glossary and most
 notes were read in full once, not twice. Correction said in the notes: 125.15 (ours). Doubt stated: ذهب (126.3), ملكها (126.10), ترأت (126.11), اتهمه (127.4), ينظر (127.6), بلغ منه ما بلغ (128.5).
+
+2026-12-24 · kalila-026 · PUBLISHED · de Sacy pp. 129.7–134.14 (end of the chapter of the lion and the ox) · 80 units, 351 new glossary entries, 17 broadened. Drafted by one helper; both review
+passes by a second one (strongest model; no Sonnet glosser). Pass 1: 1 medium (the summary) and 1 low in the text, 7 medium and 10 low in the glossary; pass 2: 1 low; none in the Arabic. Not checked: any
+word at a larger zoom, any dictionary; the glossary and most notes were read in full once, not twice. Corrections said in the notes: 132.9, 134.4 (both ours). Doubt stated: احتجت (130.4), the rider (131.5), the end of the saying (132.5), الغنى (134.9).

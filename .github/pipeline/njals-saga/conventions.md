@@ -480,6 +480,15 @@ Record: `../text-sources.json`.
 | hǫfðingjaefni | chieftain-stuff (`l`); promising chieftain (`i`) |
 | þingreið | thing-ride (`l`); riding to the Althing (`i`) |
 | Helgafell, Hvammsfjǫrðr, Sælingsdalstunga, Sólheimar, Kirkjubœr (at Síða) | as in the Norse; explained in the note |
+| ǫndugi / hásæti | the high-seat / a high-seat (`l`); high seat (`i`) |
+| dagverðr | day-meal (`l`); morning meal (`i`) |
+| taka laugar | take hand-water (`l`); wash one's hands (`i`) |
+| níðingr | shame-man (`l`); man without honour (`i`) |
+| kraptar (Krists) | mighty works |
+| forað | monster |
+| Gunnsteinn berserkjabani | Gunnsteinn Berserks'-Killer (`l`); the Killer of Berserks (`i`) |
+| fédrengr | money-drengr (`l`); generous with one's money (`i`) |
+| Forsárskógar, Holtsvað, Keldur | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

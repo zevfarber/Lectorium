@@ -342,3 +342,5 @@
 - 2026-12-24 · shiva-purana-087 (Satī 7): the colophon names the chapter only by its number. The field `colophonTitle` must be filled, so it holds those words, सप्तमोऽध्यायः, which are not a title. The colophon itself stands as printed; the English chapter name is ours.
 - 2026-12-24 · shiva-purana-081 (Satī 1): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 11 धर्मः स्मृतस् → धर्मस्मृतस् [?]; v. 13 अहमाकार्षं → अहमकार्षं; v. 15 अवोधयत् → अबोधयत्; v. 40 विश्वादिभिः → विष्ण्वादिभिः [?]. The emendations are ours; no other text was opened.
   Read by sense: v. 20 सूतिकृत्तया [?] (सूतिकृत् तया; भूतिकृत् is possible), बहुविमोहो.
+- 2026-12-24 · shiva-purana-082 (Satī 2): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 25 रोमराजीवराजितः → रोमराजीविराजितः; v. 34 अभिमानं → अभिधानं [?]; v. 35 चांतिविस्मितः → चातिविस्मितः. The emendations are ours; no other text was opened.
+  Read by sense: v. 5 वाकाशमागता [?]; v. 20 दिवःक्षांता, जपंतिका [?] (जयंतिका is possible); v. 24 कांचनीकृतजाताभः [?]; v. 33, second line [?]; v. 38 न क्षमास्त्यवलंबने [?] (क्षमा अस्ति अवलंबने).

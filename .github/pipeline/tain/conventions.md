@@ -257,3 +257,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | máidim … fri | boasting against | taunt with |
 | táthbéim | side-blow | side-blow (uncertain) |
 | rót n-urchair | a-length of-a-cast | a full cast |
+| clettín | little-dart | little dart |
+| certgæ | short-spear | short spear |
+| cáinte | satirist | satirist |
+| Áth Sólomṡét | the-Ford of-Quick-Treasure | Áth Sólomṡét, the Ford of the Quick Treasure |

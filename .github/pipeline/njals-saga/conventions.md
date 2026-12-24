@@ -508,6 +508,14 @@ Record: `../text-sources.json`.
 | Digr-Ketill | Digr-Ketill (“Stout Ketill”; the note explains) |
 | einmælt | one-spoken (`l`); agreed by everyone (`i`) |
 | láta af hǫndum | let from hands (`l`); give up (`i`) |
+| fésætt / fésekð | money-settlement / money-penalty (`l`); payment / fine (`i`) |
+| þrenn manngjǫld | triple man-payments (`l`); triple wergild (`i`) |
+| segja upp gerð | say up the award (`l`); announce the award (`i`) |
+| silkislœður | silk trailing-gown (`l`); long silk gown (`i`) |
+| meðalpallr | the middle bench |
+| Svínfellsáss | the Svínafell-god (`l`); the spirit of Svínafell (`i`) |
+| ógæfumaðr | un-luck-man (`l`); man of ill luck (`i`) |
+| eitt skal yfir oss ganga | one (thing) shall over us go (`l`); the same thing shall happen to us (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

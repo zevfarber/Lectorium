@@ -5013,3 +5013,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: Shaykh Naṣr as the speaker of 'take care'; laʿalla aḥadun; aflāk 'spheres'; the vowels of Badrī and Taknī.
 - The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh. The old glossary entries were not read again by the publisher.
 - Nothing waits on the owner. Night 523 (P1577L21) is next.
+
+## Night 523 (P1577L21–P1579L15, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- Misprints corrected (emend.json, 2), in both copies of the edition: P1579L08 العكازه (العكازة), P1579L12 انكاهن (الكاهن).
+- Kept as printed, with notes: P1579L06 والجبال, 'and the mountains' (والجان, the jinn, stands in the like list above); P1579L10 ويتلوا.
+- P1578L23–P1579L01: 'he held me captive' is taken as Solomon; it could be the monk. The note says so.
+- Our readings, no dictionary checked: aqsām 'conjurations, spells'; the vowels of Shammākh and Yaghmūs; Dayr al-Mās, 'Monastery of Diamond'.
+- The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh.
+- Nothing waits on the owner. Night 524 (P1579L16) is next.

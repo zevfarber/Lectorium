@@ -4908,3 +4908,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Read once by the reviewer and once more by the publisher against the page images (whole pages, 170–200 ppi). Nobody compared the archive letter by letter.
 - Kept as printed: أُأْمره, الجّو, لم يزل for two, واعطاها لها (notes).
 - Nothing waits on the owner. Night 514 (P1558L14) is next.
+
+## PDF 1614–1623 (pp. 1592–1601, transcribed 2026-12-24, unattended)
+- 225 lines, two of verse (P1592L04–05). The readers differed on 35 lines, 17 of them only in where words are parted. The third reader looked at the disputed letters and thirteen of the readers’ other doubtful words on zooms, not at every word and not at the verse; the word spacing follows the first reader, and all else rests on the two readers’ agreement.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1592L20 واعطه (واعطته; a gap after the ط, the ت is lost); P1593L19 المقطب (المقطم); P1594L03 باوقيالما (بلوقيا لما); P1596L12 الدبن (الدين, one dot only); P1598L06 قرأٰه (فرأٰه; the mark is wide and runs into the alif before it, so it may be a blotted ف); P1601L08 الامراه (الامراء; the last letter is a square blob); P1601L11 ينزغ (ينزع, the dot is clear).
+- Low: P1594L04 حتى, P1594L16 على, P1596L15 فى, P1596L19 مشى (each has a lump under the bowl that may be run-in dots, so ي is possible; رأى at P1594L17 has the same lump); P1597L02 استقرّ (a stroke above the dots of the ت); P1597L04 اصحاب (no dot below, a knob above); P1598L12 رقبتي (specks close the head of the ر; reader 2 has وقبتي); P1598L19 وساروا (specks, looks like وشيلروا); P1598L20 بحاسب (no dot seen; could be لحاسب); P1599L14 ورحب (the ر has a closed head; reader 2 has ووحب); P1601L15 واقامه (two knobs on the last letter; reader 2 has واقامة); P1593L01 عندها (the ع is filled, a speck above).
+- Page 1599 is badly blotted: besides the above, P1599L03 بمجيئك, P1599L05 حيوٰته, P1599L13 هيئة (reader 2 has هيبة) and P1599L22 نعطيك were zoomed; its other words were not re-checked by the third reader. Read it against the image again before Nights 533 and 534 are published.
+- A shadda set beside its letter is given to the letter that carries it (دقّه, عليّ, نبيّ, اليّ, وكّلت, تسودّ).
+- Words set without a visible gap are joined, as before (طائفافى, بماجرى, السعيدان, قداقبل, وارادان, ياسيدي, اثراوادرك, ماجرى, ياحاسب, اودّلو, لوكنت, ولارأيتها, يأتينابها, ولمافرغ). شهر زاد is archived spaced. The signature at the foot of p. 1599 is not transcribed.
+- Nothing waits on the owner.

@@ -769,3 +769,7 @@
 - «торгъ-торговать» (p. 151): the hyphen stands at a line end; no. 32 (p. 156) prints the phrase without one. Kept with the hyphen.
 - «горбыль(?)» (p. 151): what creature is meant is unknown, and Afanasyev’s query is kept; rendered “humpback”.
 - Not looked up: Ranenburg = Chaplygin, Yakushkin’s walks. Stress uncertain: собралися, посмотръ, раніенбургскомъ.
+
+## 2026-12-24 · dobroe-slovo-b (no. 31 b) published
+- 37: «поспорилъ» may be ‘made a bet’; “fell into an argument” kept, since the stake is settled only in unit 40.
+- Not looked up: the weight of the zolotnik (about 4.27 g). Not found in a dictionary: the stress of зубцовскомъ (given after Зубцо́въ).

@@ -78,6 +78,23 @@ Record: `../text-sources.json`.
 | Breiðfirðinga-dómr | the Breiðfirðingar's court (`l`); the court of the Breiðafjǫrðr people (`i`) |
 | hefnaz e-m | be avenged on (`l`); have to pay for (`i`) |
 | Bláskógaheiðr, Haukadalr, Haukadalsskarð, Hjarðarholt, Holtavǫrðuheiðr, Øxará | as in the Norse |
+| Valgarðr enn grái | Valgarðr the Grey |
+| Úlfr aurgoði | Úlfr Aur-goði (`l`); Úlfr, the goði of Aurar (`i`) |
+| Hrafn heimski | Hrafn the Foolish |
+| Vémundr orðlokarr | Vémundr Word-Plane |
+| Þórólfr váganef | Þórólfr Vágar-Nose |
+| Haraldr hilditǫnn | Haraldr War-Tooth |
+| Hrœrekr sløngvanbaugi | Hrœrekr Ring-Slinger |
+| Ívarr víðfaðmi | Ívarr Wide-Embracer |
+| Hálfdan enn snjalli | Hálfdan the Valiant |
+| Sæmundr enn fróði, Kolbeinn ungi | Sæmundr the Learned, Kolbeinn the Young |
+| Oddaverjar | the Oddi-people (`l`); the people of Oddi (`i`) |
+| Ásgrímr Elliða-Grímsson | Ásgrímr Elliða-Grímr's-son (`l`); Ásgrímr Elliða-Grímsson (`i`) |
+| Ǫndóttr kráka | Ǫndóttr Crow |
+| Ketilbjǫrn enn gamli | Ketilbjǫrn the Old |
+| Þórðr skeggi | Þórðr Beard |
+| Víkinga-Kári | Viking-Kári |
+| Hof, Rangá, Keldur, Djúpárbakki, Mosfell, Tunga, Þjórsá | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

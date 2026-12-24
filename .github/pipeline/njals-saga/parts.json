@@ -851,8 +851,11 @@
    ],
    "file": "njals-saga-043.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok var hann mǫrgum mǫnnum harmdauði."
+   "status": "established",
+   "after": "ok var hann mǫrgum mǫnnum harmdauði.",
+   "name": "The song in the mound",
+   "closing": "en þó tók hann sjálfdœmi um síðir.",
+   "sha256": "125cfd49ab0c975b4e9ac82715f1718f2f253c01230e6c6bed75bf69de2e5cc8"
   },
   {
    "id": "njals-saga-044",
@@ -869,7 +872,11 @@
    ],
    "file": "njals-saga-044.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þráinn and the jarl’s ship",
+   "closing": "ok var hann með honum eptir.",
+   "after": "en þó tók hann sjálfdœmi um síðir.",
+   "sha256": "b1d6b4f85b6b1271cf17d03ea1c41143f5f50cd1a4769c347bba093853e0cb18"
   },
   {
    "id": "njals-saga-045",
@@ -885,7 +892,11 @@
    ],
    "file": "njals-saga-045.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kári Sǫlmundarson",
+   "closing": "Eptir þat leggja þeir skipin ǫll út undir eyjar.",
+   "after": "ok var hann með honum eptir.",
+   "sha256": "4e718a9202bd60f3a7508878b8264c9036dcff55bc65d247180cd8aeca6a9c20"
   },
   {
    "id": "njals-saga-046",
@@ -901,13 +912,17 @@
    ],
    "file": "njals-saga-046.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "With the jarl of Orkney",
+   "closing": "sigldu til Nóregs ok kómu við Þrándheim.",
+   "after": "Eptir þat leggja þeir skipin ǫll út undir eyjar.",
+   "sha256": "e273795a93bab18ee2d3bd35350e62e15df7256206885c388e909f35ee6d24f6"
   },
   {
    "id": "njals-saga-047",
    "seq": 47,
-   "pages": "187–190",
-   "cite": "chapter 87 (part 1 of 2), pp. 187–190",
+   "pages": "187–191",
+   "cite": "chapter 87 (part 1 of 2), pp. 187–191",
    "words": 783,
    "starts": "at the start of chapter 87 on p. 187",
    "ends": "in the middle of chapter 87: at the end of the last numbered sentence that begins on p. 190 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -916,20 +931,28 @@
    ],
    "file": "njals-saga-047.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hrappr takes passage",
+   "closing": "Hrappr høggr í sundr í honum hrygginn.",
+   "after": "sigldu til Nóregs ok kómu við Þrándheim.",
+   "sha256": "139cfd0006b3715db2b1768423b47d81d4897c8bad4e58239cdc419b14f6e760"
   },
   {
    "id": "njals-saga-048",
    "seq": 48,
-   "pages": "190–193",
-   "cite": "chapter 87 (part 2 of 2), pp. 190–193",
+   "pages": "191–192",
+   "cite": "chapter 87 (part 2 of 2), pp. 191–192",
    "words": 783,
    "starts": "right after the previous part, at the next numbered sentence of chapter 87 (about p. 190)",
    "ends": "at the end of chapter 87, just before chapter 88 on p. 193",
    "chapters": [],
    "file": "njals-saga-048.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hrappr in the forest",
+   "closing": "at taka hann, er hann fór svá óvarliga.",
+   "after": "Hrappr høggr í sundr í honum hrygginn.",
+   "sha256": "18bff0fe38946f3fdc53a12a7c8c4dbd42ec66462614d36bb53df4269a337969"
   },
   {
    "id": "njals-saga-049",
@@ -944,7 +967,8 @@
    ],
    "file": "njals-saga-049.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "at taka hann, er hann fór svá óvarliga."
   },
   {
    "id": "njals-saga-050",

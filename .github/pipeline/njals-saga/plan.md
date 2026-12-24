@@ -46,12 +46,12 @@
 | njals-saga-040 | The award at the assembly | chapters 73–74, pp. 160–164 | published |
 | njals-saga-041 | “Fair is the hillside” | chapters 75–76, pp. 164–168 | published |
 | njals-saga-042 | Gunnarr defends his house | chapter 77, pp. 168–172 | established |
-| njals-saga-043 |  | chapters 78–79, pp. 172–176 | todo |
-| njals-saga-044 |  | chapters 80–82, pp. 176–181 | todo |
-| njals-saga-045 |  | chapters 83–84, pp. 181–184 | todo |
-| njals-saga-046 |  | chapters 85–86, pp. 184–187 | todo |
-| njals-saga-047 |  | chapter 87 (part 1 of 2), pp. 187–190 | todo |
-| njals-saga-048 |  | chapter 87 (part 2 of 2), pp. 190–193 | todo |
+| njals-saga-043 | The song in the mound | chapters 78–79, pp. 172–176 | established |
+| njals-saga-044 | Þráinn and the jarl’s ship | chapters 80–82, pp. 176–181 | established |
+| njals-saga-045 | Kári Sǫlmundarson | chapters 83–84, pp. 181–184 | established |
+| njals-saga-046 | With the jarl of Orkney | chapters 85–86, pp. 184–187 | established |
+| njals-saga-047 | Hrappr takes passage | chapter 87 (part 1 of 2), pp. 187–191 | established |
+| njals-saga-048 | Hrappr in the forest | chapter 87 (part 2 of 2), pp. 191–192 | established |
 | njals-saga-049 |  | chapter 88 (part 1 of 2), pp. 193–196 | todo |
 | njals-saga-050 |  | chapter 88 (part 2 of 2), pp. 196–199 | todo |
 | njals-saga-051 |  | chapter 89, pp. 199–203 | todo |

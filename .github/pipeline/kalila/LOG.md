@@ -65,3 +65,7 @@ notes were read in full once, not twice. Correction said in the notes: 125.15 (o
 2026-12-24 · kalila-026 · PUBLISHED · de Sacy pp. 129.7–134.14 (end of the chapter of the lion and the ox) · 80 units, 351 new glossary entries, 17 broadened. Drafted by one helper; both review
 passes by a second one (strongest model; no Sonnet glosser). Pass 1: 1 medium (the summary) and 1 low in the text, 7 medium and 10 low in the glossary; pass 2: 1 low; none in the Arabic. Not checked: any
 word at a larger zoom, any dictionary; the glossary and most notes were read in full once, not twice. Corrections said in the notes: 132.9, 134.4 (both ours). Doubt stated: احتجت (130.4), the rider (131.5), the end of the saying (132.5), الغنى (134.9).
+
+2026-12-24 · kalila-027 · PUBLISHED · de Sacy pp. 135.1–139.4 (first part of the chapter of the inquiry) · 55 units, 246 new glossary entries, 17 broadened. Drafted by one helper; both review passes by a
+second one (strongest model; no Sonnet glosser). Pass 1: 3 medium and 6 low in the units, 10 medium and 8 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any dictionary; words at a larger
+zoom except 136.4, 137.5, 138.2, 138.4; the glossary and most notes were read in full once, not twice. Doubt stated: فكان (136.4), ان اشدّ ما شهد (137.5), the joins of 137.15–138.3, معارهم (138.2), فاُدخلوا (138.4), علمهم (138.11).

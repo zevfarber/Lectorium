@@ -129,5 +129,9 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | meintregi | pain-grief | sorrow |
 | hollvinr lofða | loyal-friend of-men | the loyal friend of warriors |
 | Sigurðarkviða | Sigurðr's-lay | the Lay of Sigurðr |
+| úlfhvelpr | wolf-cub | wolf cub |
+| hýnski konungr | Hunnish king | king of the Huns |
+| skǫp | fate | fate |
+| viðfiskr | wood-fish | the fish of the wood |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

@@ -5391,3 +5391,20 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words closed up in print stay joined, as P1700L09 بناحكم, P1707L04 السعيدان.
 - The signature at the foot of p. 1706 (ش) is not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1730–1737 (pp. 1708–1715, vol. 3 pp. 99–106, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened). A program compared them: 16 places differed. The second reader settled these on enlarged crops of our scan beside the Toronto copy; there was no third reader. All the verse was read enlarged by both.
+- The first reading was changed in four places: P1709L21 تلْقٰي, P1711L16 فمازالوا (closed up), P1715L08 الْامَلُ, P1715L10 اِلْاَسِرَّةُ. In the other twelve it stands.
+- Likely misprints, kept as printed: P1708L06 بقذرته (بقدرته); P1708L07 التفاته (التفاتة); P1708L20 اَمْرَ (اَمْرُ); P1709L20 وَالْنُوْبَ; P1709L21 تلْقٰي (تَلْقٰى); P1710L21 الي (الى); P1711L09 الامير له موسى (له الامير موسى); P1713L06 بجيع (بجميع); P1713L17 المفاتيخ (المفاتيح); P1713L20 واشتبشراو (واستبشروا); P1714L01 امير موسى without ال; P1714L16 ونوافح (ونوافج); P1714L21 ذِلك; P1715L10 اِلْاَسِرَّةُ, with a kasra under the first alif in both copies (الْاَسِرَّةُ).
+- Still open:
+  - P1709L02 الهىٰك: a tooth without dots.
+  - P1709L10 الْمَنَاعُ: a second small mark beside the damma in both copies, perhaps a tanwīn.
+  - P1709L21 تلْقٰي: the dots are run together in both copies.
+  - P1710L08 وثِقْ: the mark is blotted, sukun or shadda.
+  - P1710L14 لِلْكَرَامَةِ: one kasra only, set under the ك.
+  - P1715L03 دائره: the dots of a ة may be blurred.
+  - P1715L13 فَاَصْبَحُوْا: the first mark is blotted, one fatha or two.
+- Our copy is faint or pencilled at P1710L03–L05, P1711L09, P1714L11 and P1715L21; these words were read from the Toronto copy. English pencil notes on p. 1712 are left out.
+- Words closed up in print stay joined, as P1708L05 لاتغيره, P1712L13 السعيدان, P1712L19 ارادان.
+- The signature at the foot of p. 1714 (ص) is not transcribed.
+- Nothing waits on the owner.

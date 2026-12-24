@@ -42,22 +42,30 @@ jobs:
             /STATUS.md
             /.github/
           sparse-checkout-cone-mode: false
-      - name: Build progress.json
-        run: python3 .github/scripts/build_progress.py
-      - name: Build sizes.json (text lengths for reading progress and goals)
-        run: python3 .github/scripts/build_sizes.py
-      - name: Build STATUS.md (what is finished and what is left; read this, not notes)
-        run: python3 .github/scripts/build_status.py
-      - name: Commit if changed
+      # Rebuilds from the newest main on every attempt and pushes straight away. Until 2026-12-24 a
+      # refused push was followed by pull, THEN a wait of 5-25 s, then push: in a busy hour main had
+      # always moved again during the wait, so all five attempts failed. The wait now comes before the
+      # fetch. Rebuilding (rather than rebasing) also means the lists always describe the main they
+      # land on, and cannot conflict with a copy someone else committed.
+      # progress.json: "in progress" marks. sizes.json: text lengths for reading progress and goals.
+      # STATUS.md: what is finished and what is left; read this, not notes.
+      - name: Build the lists and commit if changed
         run: |
+          set -e
           git config user.name "lectorium-progress-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add progress.json sizes.json STATUS.md
-          if git diff --cached --quiet; then echo "No change."; exit 0; fi
-          git commit -m "Update in-progress list [skip ci]"
-          for attempt in 1 2 3 4 5; do
-            if git push; then exit 0; fi
-            git pull --rebase origin main || exit 1
-            sleep $((attempt * 5))
+          for attempt in $(seq 1 15); do
+            git fetch -q --depth=1 origin main
+            git reset -q --hard FETCH_HEAD
+            python3 .github/scripts/build_progress.py
+            python3 .github/scripts/build_sizes.py
+            python3 .github/scripts/build_status.py
+            git add progress.json sizes.json STATUS.md
+            if git diff --cached --quiet; then echo "No change."; exit 0; fi
+            git commit -q -m "Update in-progress list [skip ci]"
+            if git push origin HEAD:main; then echo "Pushed on attempt $attempt."; exit 0; fi
+            echo "main moved during attempt $attempt; starting again from the newest main."
+            sleep $((3 + RANDOM % 10))
           done
+          echo "Could not push after 15 attempts."
           exit 1

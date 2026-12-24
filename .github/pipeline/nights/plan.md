@@ -759,6 +759,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 533 | P1596L01–P1599L16 | published 2026-12-24 (unattended), 57 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +64 glossary entries, 21 extended; one misprint corrected. Nothing skipped. Ḥāsib Leaves the Queen of the Serpents. |
 | Night 534 | P1599L17–P1603L18 | published 2026-12-24 (unattended), 63 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +96 glossary entries, 15 extended; three misprints corrected. Nothing skipped. Ḥāsib and the Vizier Shamhūr. |
 | Night 535 | P1603L19–P1607L18 | published 2026-12-24 (unattended), 59 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +73 glossary entries, 11 extended; two misprints corrected. Nothing skipped. The Death of the Vizier Shamhūr. |
+| Night 536 | P1607L19–P1609L14 | published 2026-12-24 (unattended), 25 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +31 glossary entries, 3 extended; no misprint corrected. Nothing skipped. Ḥāsib Becomes Vizier. End of vol. 2. |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

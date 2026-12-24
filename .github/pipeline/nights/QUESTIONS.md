@@ -5136,3 +5136,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Night 536 (P1607L19–P1609L14) ends volume 2, and nothing is left to transcribe in the scan we have. `nights_index.py --next` never offers Night 536, because no later heading is archived.
 - **For Zev:** may we use the archive.org scans of volumes 3 and 4 (Night 537 opens volume 3)? Scans exist, but their records state no terms, and the pipeline README puts scans without stated terms off limits.
 - Until Zev answers, no run should create `DONE`, although runbook step 0.2 says to at PDF 1631. A run with nothing to transcribe or publish simply stops.
+
+## Night 536 (P1607L19–P1609L14, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- No misprint corrected.
+- Published by hand: nights_index.py --next cannot offer this night, because no later heading is archived. The text ends at P1609L14; P1609L15 is the printer’s colophon and is left out (precedent: Night 219, the end of vol. 1).
+- DONE is not written: volumes 3–4 wait for Zev’s answer about the rights of the scans (see the entry above).
+- Title: the running title of pp. 697–699; the part label is ours. ḍabaṭa, ‘secured it’, rests on the context only.
+- Kept as printed: P1608L20 والكمياء without the long ī; P1609L10 حاسب without its alif.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
+- Vol. 2 is finished. The question about volumes 3–4 waits on Zev.

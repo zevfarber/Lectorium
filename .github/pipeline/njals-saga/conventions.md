@@ -361,6 +361,18 @@ Record: `../text-sources.json`.
 | Rimmugýgr | Rimmugýgr (not translated; the note explains) |
 | gǫngukona | walking-woman (`l`); beggar woman (`i`) |
 | leysa út (með gjǫfum) | loose out (`l`); send off with gifts (`i`) |
+| Þórðr Freysgoði | Þórðr Freyr's-goði (`l`); Þórðr, the goði of Freyr (`i`) |
+| Hámundr heljarskinn | Hámundr Hel-Skin |
+| Hjǫrleifr enn kvennsami | Hjǫrleifr the Women-Loving |
+| Hálfsrekkar | Hálfr's-warriors (`l`); Hálfr's Warriors (`i`) |
+| Helgi enn magri | Helgi the Lean |
+| Herjólfr enn hvíti | Herjólfr the White |
+| Síðu-Hallr, Hallr á Síðu | Síðu-Hallr, Hallr at Síða (`l`); Hallr of Síða (`i`) |
+| Ketill þrymr, Þórir þiðrandi | Ketill Þrymr, Þórir Þiðrandi (not translated) |
+| Þorsteinn breiðmagi | Þorsteinn Broad-Belly |
+| Hildiguðr | Hildiguðr (another form of Hildigunnr) |
+| kvánarmundr | bride-price |
+| Svínafell, Espihóll, Njarðvík, Veradalr | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

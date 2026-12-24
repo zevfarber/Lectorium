@@ -35,3 +35,4 @@
 - 2026-12-24 · kalila-035 · Not settled: 175.8 فغاضت (فغاصت expected), 175.15 شيخًا (شبحًا possible), 176.14 and 177.4 اجحار or احجار, 179.3 المتطلّع (المتظلّع, “limping”, possible). Decided meanwhile: the print is kept, and the notes state the doubt.
 - 2026-12-24 · kalila-037 to 041 · Misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 184.14 انّ → ان; 194.8 ينحزه → ينجزه; 206.13 ومسآءٍ → ومسآءً.
 - 2026-12-24 · kalila-037 to 040 · Left alone though doubtful: 188.4 the imperative before بنا اليه; 189.6 يمقت بما سوى; 190.9 خرفت; 193.12 مثلَ; 202.6 حرّصهنّ. Decided meanwhile: the print is kept, and the notes say what it may have been.
+- 2026-12-24 · kalila-036 · Not settled: 181.2 لك ولك (a word may be missing or doubled), 181.14 حامين عنه (sense guessed). Decided meanwhile: the print is kept, and the notes state the doubt.

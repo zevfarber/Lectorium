@@ -340,3 +340,5 @@
   Read by sense: v. 7 त्रैलोक्याम्; v. 17 वाहः as a name [?]; v. 21 देवेशं [?]; v. 22 सर्वेशः as a name [?]; v. 28 °गणैर् (गुणैर् [?]); v. 52 मित्रतागमनं [?].
 - 2026-12-24 · shiva-purana-086 (Satī 6), v. 7: a single half-line with its own number in the print. The number is kept and the half-verse is set on two lines (as in 028 v. 24). No letter is changed.
 - 2026-12-24 · shiva-purana-087 (Satī 7): the colophon names the chapter only by its number. The field `colophonTitle` must be filled, so it holds those words, सप्तमोऽध्यायः, which are not a title. The colophon itself stands as printed; the English chapter name is ours.
+- 2026-12-24 · shiva-purana-081 (Satī 1): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 11 धर्मः स्मृतस् → धर्मस्मृतस् [?]; v. 13 अहमाकार्षं → अहमकार्षं; v. 15 अवोधयत् → अबोधयत्; v. 40 विश्वादिभिः → विष्ण्वादिभिः [?]. The emendations are ours; no other text was opened.
+  Read by sense: v. 20 सूतिकृत्तया [?] (सूतिकृत् तया; भूतिकृत् is possible), बहुविमोहो.

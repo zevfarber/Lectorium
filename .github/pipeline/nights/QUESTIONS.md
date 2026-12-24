@@ -4524,3 +4524,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The readers’ other doubts are blots and specks on which they agree. Pages 1484, 1486, 1492 and 1493 are full of small dots, taken as specks.
 - Words set without a visible gap are joined, as before (السعيدان, اريدان, يارب, لايأوي, ومادام, وهولا, وبقيامدة, لارجوان); هوا حب is given هو احب. شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1487 are not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1516–1521 (pp. 1494–1499, transcribed 2026-12-24, unattended)
+- Six pages, not eight, because two readers had read that far. 135 lines, no verse; the readers differed on 9 lines.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1495L02 ذلك المطرة (تلك المطرة); P1495L14 يقع عندده (يقعد عنده); P1496L03 الجيمع (الجميع); P1496L23 ملأٰنا (ملأٰن); P1497L06 قاخذ (فاخذ); P1497L09 تلَّا (تلًّا); P1497L22 فزغ (فزع); P1498L12 وسلطانتهم (وسلطانتهنّ); P1498L22 وحطتيه (وحطته); P1499L01 الجُبّ العسل (جُبّ العسل).
+- Low: P1497L09 تلَّا (one thick stroke over the shadda; the first reader took it as two, تلًّا); P1498L22 وحطتيه (a clear extra tooth before the ه, two small marks under it and a speck above; the first reader had وحطته); P1499L20 ففارق (the first letter is a tall blot and could be ل).
+- The readers’ other doubts are blots and specks on which they agree; pp. 1498 and 1499 are the worst.
+- Words set without a visible gap are joined, as before (السعيدان, وهولم, لاحول, امرامه). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1495 are not transcribed.
+- Nothing waits on the owner.

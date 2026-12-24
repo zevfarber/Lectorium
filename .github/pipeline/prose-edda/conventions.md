@@ -41,6 +41,7 @@ Part 15: Hymir and the ox Himinhrjóðr stay. High (not Third) tells this story;
 Part 16: Baldr the Good, Hermóðr the Swift, Hyrrokkin, Hringhorni, Litr, Gullinbursti, Slíðrugtanni, Draupnir, Gjöll, Gjallarbrú (`l` Gjallar-bridge), Móðguðr and Þökk stay. mistilteinn is mistletoe (`l` with a capital, as printed). Hel is both the person and the place, also where the print has helju. Loki Laufeyjarson as before.
 Part 17: the print writes raknarökr here; `l` and `i` keep Ragnarøkr. Kvasir, Fránangrsfors, Hrymr, Vígríðr, Gungnir, Gnipahellir, Jörmungandr, Hveðrungr, Hlöðyn, Hlín stay; fimbulvetr stays (the note explains it); the Fenris-wolf in `l`, the wolf Fenrir in `i`. Váli and Nari or Narfi are sons of Loki here. Verses also found in Völuspá follow the renderings of poetic-edda-02 and -03 where the wording is the same; Surtr ferr sunnan follows part 03.
 Part 18: Brimir, Ókólnir, Sindri, Niðafjöll, Nástrandir (Náströnd in verse), Móði, Magni, Vingnir, Hoddmímisholt (Hoddmímir's wood in verse), Líf, Lífþrasir, Álfröðull, Iðavöllr and Surtalogi stay; regin is “the powers”. The print's small fenrir is Fenrir in `l` and `i`.
+Part 19: Ægir (also Hlér) and Bragi are the speakers of Skáldskaparmál; Hlésey, Ölvaldi, Iði, Gangr stay. Ásgrindr is “the gates of Asgard” in `i`. Here Iðunn has epli “apples”; the story is told in the past in `i`, though the Norse moves between past and present. The dash between speakers stays, as in Gylfaginning.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -225,3 +226,13 @@ Part 18: Brimir, Ókólnir, Sindri, Niðafjöll, Nástrandir (Náströnd in vers
 | vígþrot | battle-exhaustion | (when the) fighting is over |
 | aldarfar | world's-course | story of the world |
 | ráða ráðum sínum | take counsel | take counsel together |
+| gildi | feast | feast |
+| valshamr | falcon-shape | falcon shape |
+| arnarhamr | eagle-shape | eagle shape, the shape of an eagle |
+| seyðir | cooking-fire | fire (for cooking) |
+| yfirbœtr, yfirbót | compensation | compensation, amends |
+| sætt | settlement | peace |
+| munntal | mouth-count | mouth-count (note: tal is ‘count’ and ‘talk’) |
+| rún (what is hidden in names) | secrets | secret lore |
+| lokarspánn | plane-shaving | wood shaving |
+| bera saman | carry together | compare |

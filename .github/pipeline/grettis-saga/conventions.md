@@ -50,6 +50,12 @@ Record: `../text-sources.json`.
 | Eiríkr ǫlfúss | Eiríkr Ale-Eager |
 | Hallsteinn hestr | Hallsteinn Horse |
 | Auðun geit | Auðun Goat |
+| Eiríkr snara | Eiríkr Snare |
+| Þorbjǫrn jarlakappi | Þorbjǫrn Jarls'-Champion |
+| Auðr en djúpúðga | Auðr the Deep-Minded |
+| Óláfr feilan | Óláfr Feilan (left) |
+| Sviðukári | Kári of-the-Burning (`l`), of the Burning (`i`) |
+| Skagi, Strandaflói, Suðrstrandir, Innstrandir, Strandir, Drangar, Árnes, Ingólfsfjǫrðr, Ófœra, Veiðileysa, Kaldbakr, Byrgisvík, Kolbeinsvík, Kaldbaksvík, Kaldbakskleif, Reykjarfjǫrðr, Reykjanes, Grettisgeil, Hæll, Hvammr, Kjalarnessþing, Alþingi | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -89,4 +95,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | lendr maðr | landed man | landed man (note once) |
 | taka hús á (+ dat.) | take house upon | surprise in his house |
 | lopt | loft | upper room |
+| húskarl | house-man | farmhand |
+| reki | drift | driftage |
+| landnám | land-taking | settlement |
+| bú | household | farm |
+| eptirmál | after-suit | case for the killing |
+| gǫrð | arbitration | arbitration |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

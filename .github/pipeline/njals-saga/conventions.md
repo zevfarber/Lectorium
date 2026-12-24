@@ -107,6 +107,10 @@ Record: `../text-sources.json`.
 | grið | truce (`l`); mercy, safety (`i`) |
 | Elfr | the Elfr (`l`); the river (`i`), the Göta älv |
 | Smálǫnd, Rafali, Eysýsla | as in the Norse; today's names in the note |
+| Haraldr Gormsson | Haraldr Gormr's-son (`l`); Haraldr Gormsson (`i`) |
+| Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
+| Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
+| tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

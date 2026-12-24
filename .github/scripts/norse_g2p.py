@@ -36,7 +36,7 @@ LEXICON = {"berfœttr": "ˈbɛrfœtr", "ófús": "ˈofus", "ófœran": "ˈofœra
            "hjúskaparfar": "ˈhjuskaparfar", "sóttarfar": "ˈsotarfar",
            "gráfeldr": "ˈgraːfɛldr", "gráfeldar": "ˈgraːfɛldar", "hárfagra": "ˈhaːrfagra", "vararfeldi": "ˈvararfɛldɪ",
            "fjárfari": "ˈfjaːrfarɪ", "útanferð": "ˈutanfɛrð",
-           "mannfall": "ˈmanfal", "herfang": "ˈhɛrfaŋg",
+           "mannfall": "ˈmanfal", "staðfestaz": "ˈstaðfɛstats",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}
 
 

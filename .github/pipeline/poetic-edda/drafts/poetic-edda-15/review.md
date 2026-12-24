@@ -14,6 +14,8 @@ One reviewer (not the drafter), two passes: first `l`, `i`, `n` and the glossary
 | 2 | i | minor | biðia is "ask for", not "win" |
 | 19 | n | minor | the remark on um, a wrong count of lines |
 
+Added after publication: málfán (u3) to LEXICON, where the g2p read its f as v; the review had missed it.
+
 ## Left open, and said in the notes
 u2 vega; u4 the grammar; u5 svelti; u7 ísa ok iǫkla, friá; u12 sveip; u13 árar títt; u17 the last four lines.
 

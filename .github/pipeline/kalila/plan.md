@@ -55,10 +55,10 @@
 | kalila-006 | The making of Kalīla and Dimna | de Sacy pp. 27–31 | established |
 | kalila-007 | Burzōy sent to India, and his Indian friend | de Sacy pp. 31–36 | established |
 | kalila-008 | The secret kept, the books copied, and Burzōy’s reward | de Sacy pp. 37–41 | established |
-| kalila-009 |  | de Sacy pp. 41–45 | todo |
-| kalila-010 |  | de Sacy pp. 45–49 | todo |
-| kalila-011 |  | de Sacy pp. 50–55 | todo |
-| kalila-012 |  | de Sacy pp. 56–60 | todo |
-| kalila-013 |  | de Sacy pp. 61–66 | todo |
-| kalila-014 |  | de Sacy pp. 67–71 | todo |
-| kalila-015 |  | de Sacy pp. 72–77 | todo |
+| kalila-009 | Burzōy’s wish, and Buzurjmihr’s chapter | de Sacy pp. 41–45 | established |
+| kalila-010 | How the book is to be read, and three who missed the good of it | de Sacy pp. 45–49 | established |
+| kalila-011 | What a man should seek, the thief’s shirt, and the partner who robbed himself | de Sacy pp. 49–56 | established |
+| kalila-012 | The three brothers, the fisherman’s pearl, and the table of chapters | de Sacy pp. 56–60 | established |
+| kalila-013 | Burzōy’s youth, his talk with his soul, and the thief on the moonbeam | de Sacy pp. 61–65 | established |
+| kalila-014 | The search among the faiths, the jeweller’s harper, and the ascetic’s life weighed | de Sacy pp. 65–71 | established |
+| kalila-015 | Man’s pains from the womb, the evil age, and the man in the well | de Sacy pp. 71–77 | established |

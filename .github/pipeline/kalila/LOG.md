@@ -180,3 +180,6 @@ Doubt stated in the notes: 266.6 من غيره, 266.11 اعتفرتهم الاخ
 2026-12-24 · kalila-055 · PUBLISHED · de Sacy pp. 270–271 (the ascetic and his guest, with the crow and the partridge; a whole chapter) · 23 units, 69 new glossary entries, 2 broadened. Drafted by one helper; both review passes by a second one, who translated the part before opening the draft's units.
 Pass 1: 2 medium and 2 low in the text, 2 low in the glossary; pass 2: 3 low in the text. No vowelling changed in review. Not checked: any dictionary; the images not letter by letter; the glossary and the notes were read once.
 Doubt stated in the notes: 270.4 حيرانا, 270.5 الكرخ, 270.7 فليس, 270.8 وان, 270.10 حليما, 271.8 اشرّهم.
+2026-12-24 · kalila-009 to 015 · ESTABLISHED · two blind readings each from the page images; compared by script, 10 lines differ, settled on fresh crops with the chief doubts; the pages were not gone over a third time.
+009 = 41.13–45.4, 010 = 45.5–49.15, 011 = 49.15–56.1, 012 = 56.2–60.15, 013 = 61.1–65.15, 014 = 65.15–71.13, 015 = 71.13–77.7; pages in parts.json changed to match. With these every part of the book is established.
+Unsure: 54.12 the madda of the cry; 56.2, 57.8 filled marks taken as shadda and sukūn; 75.15 اجحارهنّ or احجارهنّ. In emend.json: 47.8, 76.3 (the edition's list), 42.11, 44.13, 62.7, 74.9 (ours).

@@ -4802,3 +4802,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Notes checked: Hughes, Dictionary of Islam, for ghouls, ifrits, marids and the encircling sea; Qurʾān 27:17–18 for the Valley of the Ants; Spiro (1895) for the spoken use of baqiya and the plural ʿawāmīd.
 - The night stops in mid-sentence (P1539L08).
 - Nothing waits on the owner. Night 504 (P1539L10) is next.
+
+## Night 504 (P1539L10–P1541L02, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprint corrected (emend.json), seen on the page image: P1540L07 سبيله, read سبيلنا (the speaker says 'we'; Night 257 has the same phrase with سبيلنا).
+- Read once against the page images at 170 ppi; no word was zoomed.
+- Kept as printed: القرودهم, القرودان, اريدان as one word; ورائهم; وتضربه (singular after القرود, note).
+- Readings: جحود juḥūd, 'deniers', rhyming with yahūd; الامارة al-amāra, 'the sign'; وقتل من النمل (P1540L20) passive.
+- Notes: Herodotus 3.102 for the ants; Josephus, Jewish War 7.5.1, for the Sabbath river. Pliny's river was taken from Whiston's footnote to Josephus, not from Pliny himself. The name Sambation and the lost tribes were in the draft's note and are left out.
+- Nothing waits on the owner. Night 505 (P1541L03) is next.

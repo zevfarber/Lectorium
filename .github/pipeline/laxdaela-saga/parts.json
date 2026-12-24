@@ -98,14 +98,17 @@
    ],
    "file": "laxdaela-saga-005.json",
    "establish": true,
-   "status": "todo",
-   "after": "er hann hefir fengit slíkrar konu, sem Þorgerðr var."
+   "status": "established",
+   "after": "er hann hefir fengit slíkrar konu, sem Þorgerðr var.",
+   "name": "Hǫskuldr and his household",
+   "closing": "því at hvárki skal hann ræna mik mǫnnum né fé.”",
+   "sha256": "5f51e3893e496251fc456a18261975b82e6e71f28cc3c7c7be8a9d23c6f4cbaa"
   },
   {
    "id": "laxdaela-saga-006",
    "seq": 6,
-   "pages": "21–26",
-   "cite": "chapters 11–12, pp. 21–26",
+   "pages": "21–25",
+   "cite": "chapters 11–12, pp. 21–25",
    "words": 1438,
    "starts": "at the start of chapter 11 on p. 21",
    "ends": "at the end of chapter 12, just before chapter 13 on p. 26",
@@ -115,7 +118,11 @@
    ],
    "file": "laxdaela-saga-006.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "At the fair in Brenneyjar",
+   "closing": "ok svá skal enn vera”.",
+   "after": "því at hvárki skal hann ræna mik mǫnnum né fé.”",
+   "sha256": "7682160a8f3cb6888ad3643946cb998b15294c3f6bd72e38d07540e00d1fade7"
   },
   {
    "id": "laxdaela-saga-007",
@@ -130,7 +137,11 @@
    ],
    "file": "laxdaela-saga-007.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hǫskuldr comes home",
+   "closing": "fyrir vænleiks sakir ok kurteisi.",
+   "after": "ok svá skal enn vera”.",
+   "sha256": "6047669ee51d8f6c39ad2b9da8d238e6bb3625342978995cbd7278aeb20229d5"
   },
   {
    "id": "laxdaela-saga-008",
@@ -145,7 +156,11 @@
    ],
    "file": "laxdaela-saga-008.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A guest at Goddastaðir",
+   "closing": "ok var stund til dags.",
+   "after": "fyrir vænleiks sakir ok kurteisi.",
+   "sha256": "777a9dd6876ddae3f74679181a6a10261a561c3f2374702c946a586374cae552"
   },
   {
    "id": "laxdaela-saga-009",
@@ -160,7 +175,11 @@
    ],
    "file": "laxdaela-saga-009.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ice on the Laxá",
+   "closing": "ok unir illa við sína ferð.",
+   "after": "ok var stund til dags.",
+   "sha256": "b5027bb5359c9a610711aa28074563a68ad18c312914a13981fbcde289a8bbc6"
   },
   {
    "id": "laxdaela-saga-010",
@@ -176,7 +195,11 @@
    ],
    "file": "laxdaela-saga-010.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Óláfr goes to Goddastaðir",
+   "closing": "ok þó enn hraustasti ok vel hress.",
+   "after": "ok unir illa við sína ferð.",
+   "sha256": "bd8e6adb0bd54d3211126249bedbc0e202b2c990098e6253f334b6436b9f60cb"
   },
   {
    "id": "laxdaela-saga-011",
@@ -191,7 +214,8 @@
    ],
    "file": "laxdaela-saga-011.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok þó enn hraustasti ok vel hress."
   },
   {
    "id": "laxdaela-saga-012",

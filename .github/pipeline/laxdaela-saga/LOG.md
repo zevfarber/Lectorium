@@ -7,3 +7,4 @@
 - 2026-12-24 · laxdaela-saga-003 · established text corrected at 10.20 (Auðar → Unnar, by the editor's instruction on p. XIII; seen on a 400 dpi crop) and pinned again
 - 2026-12-24 · laxdaela-saga-003 · published · 27 units; drafted by one helper, reviewed by another in two passes against pp. 10–11; 88 new glossary forms; one LEXICON entry (sauðafellslǫnd)
 - 2026-12-24 · laxdaela-saga-004 · published · 78 units; drafted by one helper, reviewed by another in two passes against pp. 11–16; 309 new glossary forms; two LEXICON entries (tilfanga, eyfirðingar)
+- 2026-12-24 · laxdaela-saga-005, 006, 007, 008, 009, 010 · established · chapters 8–17, pp. 16–40 · two independent readings from the page images: one difference, a point or comma at 38.3; the doubtful places settled on fresh crops, the pages compared once more at reading speed · corrected: 21.10, 22.16, 28.30, 34.24, 35.20, 36.15–16, 39.11 (QUESTIONS.md) · pinned

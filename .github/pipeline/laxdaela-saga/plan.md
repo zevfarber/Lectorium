@@ -8,12 +8,12 @@
 | laxdaela-saga-002 | Unnr sails to Iceland | chapters 4–5, pp. 6–9 | published |
 | laxdaela-saga-003 | Unnr shares out the land | chapter 6, pp. 10–11 | published |
 | laxdaela-saga-004 | The wedding feast at Hvammr | chapter 7, pp. 11–16 | published |
-| laxdaela-saga-005 |  | chapters 8–10, pp. 16–21 | todo |
-| laxdaela-saga-006 |  | chapters 11–12, pp. 21–26 | todo |
-| laxdaela-saga-007 |  | chapter 13, pp. 26–29 | todo |
-| laxdaela-saga-008 |  | chapter 14, pp. 29–33 | todo |
-| laxdaela-saga-009 |  | chapter 15, pp. 33–36 | todo |
-| laxdaela-saga-010 |  | chapters 16–17, pp. 36–40 | todo |
+| laxdaela-saga-005 | Hǫskuldr and his household | chapters 8–10, pp. 16–21 | established |
+| laxdaela-saga-006 | At the fair in Brenneyjar | chapters 11–12, pp. 21–25 | established |
+| laxdaela-saga-007 | Hǫskuldr comes home | chapter 13, pp. 26–29 | established |
+| laxdaela-saga-008 | A guest at Goddastaðir | chapter 14, pp. 29–33 | established |
+| laxdaela-saga-009 | Ice on the Laxá | chapter 15, pp. 33–36 | established |
+| laxdaela-saga-010 | Óláfr goes to Goddastaðir | chapters 16–17, pp. 36–40 | established |
 | laxdaela-saga-011 |  | chapter 18, pp. 40–44 | todo |
 | laxdaela-saga-012 |  | chapter 19 (part 1 of 2), pp. 44–47 | todo |
 | laxdaela-saga-013 |  | chapter 19 (part 2 of 2), pp. 47–50 | todo |

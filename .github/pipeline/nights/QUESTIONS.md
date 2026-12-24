@@ -5491,3 +5491,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined, as P1732L18 عادالى, P1735L03 ذوالراي, P1735L09 توجهواالى, P1736L09 السعيدان, P1737L18 ايهاالملك.
 - The signature at the foot of p. 1738 (ظ) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 557 (P1665L01–P1667L08, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more; one supplied vowel was changed (mithla al-qatīl, not mithlu, P1665L05), the English was not changed. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1666L21 فأشارت, a misprint for فأشار, corrected; P1666L18 وسددت, blotted in ours, clear in Toronto; P1665L05 فقمت, kept (note: perhaps for فنمت, “I slept”).
+- Not confirmed in a dictionary: nashʾa for nashwa (P1666L23); yanhazu, “jogs” (P1667L04, note); tuqawwī rather than taqwā (P1666L21).
+- No advisory: nobody is killed in this night. The old man’s fouling of Sindbad is translated in full.
+- Nothing waits on the owner.

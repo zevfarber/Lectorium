@@ -787,6 +787,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 554 | P1657L01–P1659L22 | published 2026-12-24 (unattended), 35 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +73 glossary, 9 extended; three misprints corrected; advisory (killings). Nothing skipped. The Fourth Voyage, continued |
 | Night 555 | P1660L01–P1662L08 | published 2026-12-24 (unattended), 26 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +41 glossary, 11 extended; one misprint corrected. Nothing skipped. The Fourth Voyage ends |
 | Night 556 | P1662L09–P1664L22 | published 2026-12-24 (unattended), 31 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +65 glossary, 11 extended; four misprints corrected. Nothing skipped. The Fifth Voyage begins |
+| Night 557 | P1665L01–P1667L08 | published 2026-12-24 (unattended), 29 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +46 glossary, 7 extended; one misprint corrected. Nothing skipped. The Fifth Voyage, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

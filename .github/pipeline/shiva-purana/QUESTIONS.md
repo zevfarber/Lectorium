@@ -332,3 +332,5 @@
   Read by sense: v. 11 संततो [?]; v. 27 पररूपाय [?]; v. 34 सर्वविष्णुना [?]; v. 40 सुरा देवी [?].
 - 2026-12-24 · shiva-purana-077 (Sṛṣṭi 17): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 12 दीक्षितायिनीम् → दीक्षितायनीम्; v. 52 संपृछे → संपृच्छे; v. 53 ब्रूयान्नथेदानीं → ब्रूया नाथेदानीं [?]. The emendations are ours; no other text was opened.
   Read by sense: v. 8 अष्टौ [?]; v. 24 first half and किन्नः [?]; v. 35 स वारदारैः as सवारदारैः [?]; v. 38 परिज्ञातो [?]; v. 40 [?]; v. 42 शृंगार° [?]; v. 55 त्रिपटी [?].
+- 2026-12-24 · shiva-purana-078 (Sṛṣṭi 18): misprint (README rule 5b), published as printed with the correction in the unit's note: v. 17 पक्वान्न → पक्वान्नं. The emendation is ours; no other text was opened.
+  Read by sense: v. 5 कर्मानुसंधयेत् [?]; v. 20 समागत्य without a subject [?]; v. 30 first half [?]; v. 55 द्विजः as an address [?]; v. 67 सर्वदेवशिवेन [?].

@@ -70,5 +70,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | mundr | bride-price | bride-price |
 | ormr / dreki | worm / dragon | serpent / dragon |
 | ótta | the last of the night | just before dawn |
+| fors / Andvarafors | waterfall / Andvari's-fall | waterfall / Andvari's Fall |
+| Andvaranautr | Andvari's-gift | Andvaranautr |
+| Æsir | the Æsir | the gods |
+| gjald, gjǫld | payment | fine, price |
+| orlǫg, forlǫg | fates | fate |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

@@ -78,3 +78,6 @@ Unsure: 147.1 فاتاهم (blot), 152.8 تلمنى (run together), 154.14 وب�
 2026-12-24 · kalila-028 · PUBLISHED · de Sacy pp. 139.5–144.13 · 69 units, 329 new glossary entries, 16 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet glosser).
 Pass 1: 1 medium and 5 low in the units, 10 medium and 6 low in the glossary; pass 2: 1 low; none in the Arabic. Not checked: any dictionary; no word at a larger zoom; the glossary and the notes were read in full once, not twice.
 Doubt stated: متراى (139.12), فتواعدها (140.10), هواء (140.14), وانّ محالك (142.10), the mother's words on the learned (142.13), الغلطة (143.3), امرت به لوقته (144.4), يدافع بذنب (144.6), the vowels of Jawwāsh (144.8).
+2026-12-24 · kalila-029 · PUBLISHED · de Sacy pp. 144.13–150.4 · 68 units, 349 new glossary entries, 10 broadened. Drafted by one helper (two units by another); both review passes by a further one (strongest model; no Sonnet glosser).
+Pass 1: 4 medium and 8 low in the units, 7 medium and 3 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any dictionary; no word at a larger zoom; the glossary and the notes were read in full once, not twice.
+Doubt stated: خاسر النفس (145.2), سيّدكم (145.9), واحذروا (145.10), مرواتهم (146.1), ذا اخطار (146.10), اثق احدا (146.15), وتخبرون (148.3), who asks (148.13).

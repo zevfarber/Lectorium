@@ -24,3 +24,4 @@
 - 2026-12-24 · kalila-030, 031 · Misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 151.9 رجائ → رجائى; 153.13 والمسئون → والمسيئون; 154.15 والبالايا → والبلايا; 156.6 حطوة → حظوة; 158.11 القيامه → القيامة.
 - 2026-12-24 · kalila-030, 031 · Left alone though doubtful: 151.2 وقالوا وقال; 154.14 والقليلوا; 158.7 تزيين. Decided meanwhile: the print is kept, and the notes say what it may have been.
 - 2026-12-24 · kalila-028 · Sense not settled: 142.13 العلمآء منكم من قضى حاجته فيه. Decided meanwhile: translated as a push to the company to finish with Dimna, with the doubt in the note.
+- 2026-12-24 · kalila-029 · Left alone though doubtful: 145.2 خاسر النفس, where خاثر is the common phrase; 146.1 مرواتهم; 146.10 ذا اخطار. Decided meanwhile: the print is kept, and the notes say so.

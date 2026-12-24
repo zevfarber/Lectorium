@@ -5521,3 +5521,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the notes on yāqūt, the signs of mourning and the washing of the dead (general knowledge); the vowels of sayyāḥūn and qamārī.
 - No advisory: the companions die of hunger and sickness, nobody is killed.
 - Nothing waits on the owner.
+
+## PDF 1762–1769 (pp. 1740–1747, vol. 3 pp. 131–138, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened; the second reader knew beforehand only the numbers of the night labels and that there is no verse). A program compared them: 15 places differed. The second reader settled all 15 on enlarged crops of our scan beside the Toronto copy, and looked at seven more words on which both agreed; there was no third reader.
+- The first reading was changed in two places: P1742L07 وما زال (apart, as the gaps in both copies show); P1746L21 علي (a stroke in the bowl and a smudged mark below in both copies, read as dots; على is meant).
+- The second reader had gone wrong at P1741L15 (read زواج; both copies print زواح), P1744L15 (read الي; the marks below are a smear on our copy, Toronto has الى) and P1745L08 (put on اصاب a fatha that belongs to the line below). The other differences were word spacing, and the first reading stands: P1741L05 لا والرأي, P1741L06 ها هنا, P1742L02 الّارجل, P1743L15 الّاعادت, P1744L21 شهرزاد (archive spelling; printed with a gap), P1745L14 يرذكره, P1745L15 الّامثل, P1746L02 الّاشيء, P1747L22 للعجوزيا.
+- Likely misprints, kept as printed: P1740L03 الغيره and P1740L06 الجاريه (no dots); P1741L12 الااسرار (a second alif); P1741L15 زواح (زواج); P1742L19 طرفه عين (طرفة); P1743L10 الي (dots in both copies); P1744L06 ثلت (ثلث); P1746L11 هووا ياها (هو واياها); P1746L16 وتعالى (وتعالي is meant).
+- Still open:
+  - P1745L03 اسألك: the ل is broken in both copies and looks like a tooth without a dot.
+  - P1744L01 عنه: the last letter is blotted in both copies.
+  - P1747L14 وتتغدى: the last letter is blotted in both copies.
+  - P1745L21 الي: the mark below is run together in both copies.
+- P1742L18: hatched bars stand around لابن in our copy only (the first reader compared Toronto); taken as the printer's spacing and left out.
+- Other words closed up in print stay joined, as P1740L09 وقرّعينا, P1741L08 بماجرى, P1742L18 السعيدان, P1744L05 وطاربه, P1744L17 وزيرابيه, P1745L07 ماالدهر, P1745L20 وتحضرلي.
+- For the drafters: Night 584 holds a bawdy tale (the bath-keeper's wife, from P1745L10) that ends in the husband's suicide.
+- Nothing waits on the owner.

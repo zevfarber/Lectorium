@@ -5272,3 +5272,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1628L17: Qurʾān 2:156, with the print's own vowel signs as they stand.
 - Not looked up in a source: qāma ʿalā ḥaylihi, the "blower of fire" phrase, rasaynā, hamma fī. The jar saying was not found in a proverb collection.
 - Nothing waits on the owner.
+
+## PDF 1690–1705 (pp. 1668–1683, vol. 3 pp. 59–74, archived 2026-12-24, unattended)
+- Two batches of eight pages, archived in one run. **One reader transcribed each; a second reader compared every line with our scan, but with the first reading in view.** So this was not the runbook's independent second pass, and there was no adjudicator. Part of the doubtful places were enlarged beside the Toronto copy. The helper who archived them was the second reader of the second batch only; the first batch was not read again.
+- The second reader changed one place in each batch: P1668L04 اكتافك (was اكتسافك); P1681L22 المباخ (was المباح; a misprint for المباح, as in P1656L23).
+- Likely misprints, kept as printed: P1669L03 المدينه (المدينة); P1669L18 يستعين (تستعين); P1670L16 عتدك (عندك); P1671L01 فبنيما (فبينما); P1673L10 نفيسه (نفيسة); P1673L18 مذينة, the second (مدينة); P1674L02 باجماعة (يا جماعة); P1674L07 علي (على); P1676L10 الجزيره (الجزيرة); P1677L15 تَجْدِ (تَجِدْ); P1677L18 مُهَمٍّ (مُهِمّ); P1678L02, P1678L10, P1682L20 علي (على); P1681L07 للمدينة (المدينة); P1681L12 واعر (وامر); P1683L12 هائله (هائلة).
+- Still open:
+  - P1669L07 بين: blotted in the middle in both copies.
+  - P1671L17 والفلفل: the broken top of the alif looks like a hamza in both copies; written bare.
+  - P1675L12 فيبيعونه: the dots run together in both copies.
+  - P1676L14 وسفرى: perhaps a dot under the last letter in both copies.
+  - P1677L16 اِنْتهَاهَا: no kasra is printed under the ت in either copy.
+  - P1679L08 لما: the foot of the ل is broken in both copies and it looks like اما; read by the sense. So also P1680L04 وارسلها (looks like وارساها).
+  - P1681L11 وبماجرى: specks like dots under the last letter in our copy, none in the Toronto copy.
+- Set loosely in print, written as words: P1676L02 واحدا بعد; P1676L15 الّا واقاسي; P1676L21 صغيرا على; P1679L13 وقد ادخلوني; P1680L02 بعدله. Words closed up in print stay joined.
+- The signatures at the foot of pp. 1674 (ذ) and 1682 (ر) are not transcribed.
+- Nothing waits on the owner.

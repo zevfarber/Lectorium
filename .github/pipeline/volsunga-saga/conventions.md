@@ -161,5 +161,12 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | Hýnir | the Huns | the Huns |
 | bandingi | bound-man | prisoner |
 | hafa at minnum | have in memory | remember |
+| svǫrfun | tumult | disorder |
+| riddari | knight | knight |
+| grið | quarter | quarter |
+| hirð | household-troop | the king's men, household |
+| steinþró | stone-coffin | stone coffin |
+| ofrhugi | man-of-daring | very daring man |
+| himintungl | heaven-stars | the lights of heaven |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

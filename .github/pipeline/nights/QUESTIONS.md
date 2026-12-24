@@ -4989,3 +4989,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: fī ḥaẓẓihi 'at his ease' (P1571L20); yuhawwinu … bi-dhālika al-tājir, 'make it easy for me to meet the merchant' (P1572L16); al-khiyara (P1572L18); the vowels of Fāqūn.
 - Read once against the page images; besides the places above, four words filled with ink were zoomed.
 - Nothing waits on the owner. Night 521 (P1573L20) is next.
+
+## Night 521 (P1573L20–P1576L03, drafted and reviewed 2026-12-24 by three helpers, unattended)
+
+- Misprints corrected (emend.json, 2), zoomed at 510 ppi: P1573L21 قانت, P1574L01 البرراي.
+- P1574L12 وقالو اما (for وقالوا ما) is kept as the print spaces it, with a note, as in Night 433. Night 519 corrected a like case (قدا قبل) through emend.json; the two treatments differ, and one rule for both would be better.
+- P1575L21 ادّلك: the print's shadda stands by the d; the reading text has it on the l (adullaka), and the note says so.
+- Our readings, no dictionary checked: tuwaṣṣilu, 'leads' (P1576L02; tūṣilu is as possible); fa-ʿaddā minhu, 'crossed it' (P1574L19); ʿanān al-samāʾ (P1575L16); the vowels of Mazraqān and Shamʿūn.
+- Read once against the page images; besides the misprints a few other places were zoomed.
+- Nothing waits on the owner. Night 522 (P1576L04) is next.

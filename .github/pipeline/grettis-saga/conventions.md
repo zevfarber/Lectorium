@@ -46,6 +46,11 @@ Record: `../text-sources.json`.
 | Bót | Bót (note: Bute) |
 | Bjarni enn spaki | Bjarni the Wise |
 | Hrútafjǫrðr, Súgandafjǫrðr, Skálavík, Stigi, Eyrar, Gnúpverjahreppr, Þverá, Kálfá, Bálkastaðir, Ófeigsstaðir, Steinsholt, Skaptaholt, Þrándarholt, Hjalli | left, in the nominative (the note explains) |
+| Ingjaldr tryggvi | Ingjaldr Trusty (`l`), the Trusty (`i`) |
+| Eiríkr ǫlfúss | Eiríkr Ale-Eager |
+| Hallsteinn hestr | Hallsteinn Horse |
+| Auðun geit | Auðun Goat |
+| Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
 
@@ -79,3 +84,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | eitt gengr yfir þá báða | one goes over them both | the same thing happens to them both |
 | goði | goði | goði (note once: chieftain-priest) |
 | heita (+ dat.) | promise | promise |
+| ármaðr | steward | steward |
+| jarl | jarl | jarl (note once: next below the king) |
+| lendr maðr | landed man | landed man (note once) |
+| taka hús á (+ dat.) | take house upon | surprise in his house |
+| lopt | loft | upper room |
+| skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

@@ -179,3 +179,23 @@ Built Dec 13: the two switches in the Learning-mode desk panel, "Words from toda
 reader's own taps that day, with "One line to try" from an English peek; opens on "Done for today"
 or when a part is finished), and milestones on Home ("✓ Book 1 finished"). "Previously" waits on
 the recaps; next step is writing them for one work (the Iliad) in the pipeline.
+
+
+## 2026-12-24: Learning redesigned (supersedes the Learning parts above)
+
+Zev: Learning "does not work"; it should work like an app that stores what you study, opens at the
+exact place, and reviews and quizzes. He approved a clickable model and chose "Build it for the whole
+library". Library is unchanged apart from one quiet line under the title.
+
+- Code: `learn.js` and `learn.css` (header comment in `learn.js` documents the stored records).
+- Pages: Today (one text, exact sentence, Continue), My texts (parts and place), Words (review).
+- A sitting: due words, the story so far, about a page of reading, a short quiz.
+- What counts as one text: a whole work; but each tale of Grimm, Aesop, Perrault, Struwwelpeter and
+  Afanasyev is its own text, and so is each group of the Poetic Edda and the Upanishads. (Treating all
+  of Grimm as one text is why Zev lost his place in The Frog King.)
+- The Learning place and the Library place are separate; neither moves the other.
+- No pictures per text (Zev: too much work). The text's own title in its script is shown instead.
+- Word and sentence quizzes come from the glossary and translations, so every text has them. Story
+  questions need a recap file: `recaps/index.json` maps the work to a file. Optional fields: `name`
+  (scene name; scenes then set where sittings stop) and `o` (wrong answers, which make the question
+  multiple choice). Done: the Iliad (no `o` yet) and The Frog King.

@@ -5536,3 +5536,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined, as P1740L09 وقرّعينا, P1741L08 بماجرى, P1742L18 السعيدان, P1744L05 وطاربه, P1744L17 وزيرابيه, P1745L07 ماالدهر, P1745L20 وتحضرلي.
 - For the drafters: Night 584 holds a bawdy tale (the bath-keeper's wife, from P1745L10) that ends in the husband's suicide.
 - Nothing waits on the owner.
+
+## Night 561 (P1676L07–P1679L06, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more and changed nothing. The publisher did not compare every prose line with the scan again, and did not read the older glossary entries that were not changed, except the beginnings of nineteen long ones.
+- Seen enlarged by the publisher in our scan and the Toronto copy: the five couplets (P1677L14–L18), most of their marks as archived; P1678L02 and P1678L10 علي, so in both, corrected in the text, with one note for both; P1677L21 ودخلت الفلك, read “the raft went in” (note).
+- Verse pointing kept as printed against the grammar books: تَجْدِ, لِحَادَثَةِ, مُهَمٍّ (note).
+- Not confirmed in a source: the note on al-ḥabasha and the metre.
+- No advisory: Sindbad digs his own grave, but nobody dies in this night.
+- Nothing waits on the owner.

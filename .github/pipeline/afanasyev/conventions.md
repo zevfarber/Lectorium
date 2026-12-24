@@ -244,3 +244,5 @@ House renderings added 2026-12-24 (no. 16 of Part V, first telling): Морок�
 House renderings added 2026-12-24 (no. 16 of Part V, second telling): матросъ "sailor"; трактирщикъ "tavern keeper", половой "waiter"; ваше превосходительство "Your Excellency"; на водку "for a drink"; подпасокъ "herd-boy"; не ровёнъ часъ "you never know".
 
 House renderings added 2026-12-24 (no. 19 of Part V): Шемякинъ судъ "Shemyaka’s Judgment"; праведный судія "the righteous judge"; убогой "the poor brother"; извощикъ "carrier"; лубочная сказка "chapbook tale".
+
+House renderings added 2026-12-24 (no. 29 of Part V): Твоя воля! "As you will!"; грозное слово "a dreadful word"; изгубить "do away with"; мужичка "a peasant"; уборы "robes".

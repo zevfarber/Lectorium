@@ -742,3 +742,6 @@
 ## 2026-12-24 · shemyakin-sud (no. 19) published
 - General knowledge, not looked up: the proverb and the comic tale of the judge Shemyaka (1), the usual end of the chapbook tale (40), мѣра as about 26 litres (2).
 - Uncertain: the stress of всего́ in всего-на̀-всего (4); only the accent on на̀ is printed.
+
+## 2026-12-24 · doch-pastukha (no. 29) published
+- General knowledge, not looked up: the tale as a form of the Griselda story, the last tale of the Decameron (40).

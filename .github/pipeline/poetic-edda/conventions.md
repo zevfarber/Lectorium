@@ -172,6 +172,12 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | bǫrr skialdar | the-tree of-the-shield | bearer of the shield |
 | kvað at orði | spoke in words | spoke up / spoke |
 | Bera, Snævarr, Sólarr, Orkningr, Limi | as in the Norse, nominative | the same; fiǫrðr Lima: Limi's fiord |
+| þeir Atli | they-and-Atli | Atli and his men |
+| orð kvað (þá, hitt) … (Atlam. 37, 39) | words said … | said |
+| mægð | marriage-kinship | family one has married into |
+| hvergætir | cauldron-keeper | keeper of the cauldron |
+| hǫgom vér hálft yrkiom (Atlam. 58) | let-us-hew we half let-us-work | left out, "…" |
+| Beiti, Vingi | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

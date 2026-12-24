@@ -71,12 +71,12 @@
 | njals-saga-065 | Both sides ride to the Althing | chapters 117–118, pp. 266–270 | published |
 | njals-saga-066 | From booth to booth | chapter 119 (part 1 of 2), pp. 270–273 | established |
 | njals-saga-067 | More booths, more answers | chapter 119 (part 2 of 2), pp. 273–276 | established |
-| njals-saga-068 |  | chapter 120, pp. 276–280 | todo |
-| njals-saga-069 |  | chapters 121–122, pp. 280–284 | todo |
-| njals-saga-070 |  | chapter 123, pp. 284–288 | todo |
-| njals-saga-071 |  | chapter 124, pp. 288–293 | todo |
-| njals-saga-072 |  | chapters 125–127, pp. 293–296 | todo |
-| njals-saga-073 |  | chapter 128, pp. 296–299 | todo |
+| njals-saga-068 | Skarpheðinn and Þorkell hákr | chapter 120, pp. 276–280 | established |
+| njals-saga-069 | The case goes to arbitration | chapters 121–122, pp. 280–283 | established |
+| njals-saga-070 | The award and the silk gown | chapter 123, pp. 284–288 | established |
+| njals-saga-071 | Flosi’s plan; Sæunn and the chickweed stack | chapter 124, pp. 288–292 | established |
+| njals-saga-072 | Signs and warnings | chapters 125–127, pp. 293–296 | established |
+| njals-saga-073 | Flosi comes to Bergþórshváll | chapter 128, pp. 296–299 | established |
 | njals-saga-074 |  | chapter 129, pp. 299–303 | todo |
 | njals-saga-075 |  | chapter 130 (part 1 of 2), pp. 303–306 | todo |
 | njals-saga-076 |  | chapter 130 (part 2 of 2), pp. 306–309 | todo |

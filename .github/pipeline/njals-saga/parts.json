@@ -1339,14 +1339,17 @@
    ],
    "file": "njals-saga-068.json",
    "establish": true,
-   "status": "todo",
-   "after": "við hvern sem hann átti."
+   "status": "established",
+   "after": "við hvern sem hann átti.",
+   "name": "Skarpheðinn and Þorkell hákr",
+   "closing": "Ásgrímr sagði síðan Njáli.",
+   "sha256": "23fc92073e5a820a6c51db0886e1e9367675c92e33bc197626604cbccfe0294c"
   },
   {
    "id": "njals-saga-069",
    "seq": 69,
-   "pages": "280–284",
-   "cite": "chapters 121–122, pp. 280–284",
+   "pages": "280–283",
+   "cite": "chapters 121–122, pp. 280–283",
    "words": 1063,
    "starts": "at the start of chapter 121 on p. 280",
    "ends": "at the end of chapter 122, just before chapter 123 on p. 284",
@@ -1356,7 +1359,11 @@
    ],
    "file": "njals-saga-069.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The case goes to arbitration",
+   "closing": "en allir aðrir gengi í braut.",
+   "after": "Ásgrímr sagði síðan Njáli.",
+   "sha256": "ea736d74ac810f23df3cc66270360b9014ef28e1cf667b43816c6219b2d22c50"
   },
   {
    "id": "njals-saga-070",
@@ -1371,13 +1378,17 @@
    ],
    "file": "njals-saga-070.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The award and the silk gown",
+   "closing": "Gengu menn þá til búða sinna.",
+   "after": "en allir aðrir gengi í braut.",
+   "sha256": "860c027faeccf026562c18a73a4e2d885157c8c8599235d61ef9c3fbec2c9a2d"
   },
   {
    "id": "njals-saga-071",
    "seq": 71,
-   "pages": "288–293",
-   "cite": "chapter 124, pp. 288–293",
+   "pages": "288–292",
+   "cite": "chapter 124, pp. 288–292",
    "words": 1276,
    "starts": "at the start of chapter 124 on p. 288",
    "ends": "at the end of chapter 124, just before chapter 125 on p. 293",
@@ -1386,7 +1397,11 @@
    ],
    "file": "njals-saga-071.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi’s plan; Sæunn and the chickweed stack",
+   "closing": "ok fórz þat fyrir.",
+   "after": "Gengu menn þá til búða sinna.",
+   "sha256": "a077c9b7edfd34b0b769f101a0277fce4c0e1e01f2987e713c6d0b76289c4cc2"
   },
   {
    "id": "njals-saga-072",
@@ -1403,7 +1418,11 @@
    ],
    "file": "njals-saga-072.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Signs and warnings",
+   "closing": "ok vera vara um sik.",
+   "after": "ok fórz þat fyrir.",
+   "sha256": "708f53b7f1a678ca5cd37d38147b8d68b6afe4cdaa2b0af3349c0f154a59b1b5"
   },
   {
    "id": "njals-saga-073",
@@ -1418,7 +1437,11 @@
    ],
    "file": "njals-saga-073.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi comes to Bergþórshváll",
+   "closing": "sem skjótast.”",
+   "after": "ok vera vara um sik.",
+   "sha256": "901e9b0b632d24328ea123eed1c7ed7682207ab894ca7993aa7c68b95790ec08"
   },
   {
    "id": "njals-saga-074",
@@ -1433,7 +1456,8 @@
    ],
    "file": "njals-saga-074.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "sem skjótast.”"
   },
   {
    "id": "njals-saga-075",

@@ -4692,3 +4692,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1516L02 قالت: the alif and the lām nearly touch on the scan; read as archived.
 - Our readings: the vowels of Khalīt and Malīt. The Qurʾān references in the notes were checked against the Arabic text of the verses.
 - Nothing waits on the owner.
+
+## Night 494 (P1518L06–P1519L22, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- الّاان امرنا (P1518L13): the draft read illā an, ‘unless’; changed in review to illā in, ‘except if’, which is what a perfect verb asks for.
+- Kept as printed: السعيدان, مانقدر, الّاان as one word; فجاؤا; the masculine فوقف الفرس before عنها; صخر without its final alif as an object.
+- P1518L08 أدم: the sign over the alif is a slanting stroke, hamza or madda; read Ādama either way.
+- Our reading: the vowels of Barākhiyā. The Qurʾān references (7:11–18, 38:71–78) were checked at their first and last verses in the Arabic text.
+- Nothing waits on the owner.

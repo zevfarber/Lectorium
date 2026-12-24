@@ -328,3 +328,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | cluiche na n-átha | the-game of-the fords | the game of the fords |
 | ma-ra-batar dó | for-which-they-were to-him | what they wanted him for |
 | ail ocus anim ocus athis | blame and blemish and disgrace | blame and blemish and disgrace |
+| cathrói | battlefield | battlefield |
+| trommchoblach (uncertain) | heavy-voice | heavy voice |
+| is suail nach fatha conais | it-is little that-not a-cause of-strife | it is very nearly a cause of strife |
+| locherthair | will-be-mangled | will be mangled |

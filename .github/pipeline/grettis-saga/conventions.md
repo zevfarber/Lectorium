@@ -42,6 +42,8 @@ Record: `../text-sources.json`.
 | Ǫndóttr kráka | Ǫndóttr Crow |
 | Kolbjǫrn sneypir | Kolbjǫrn Sneypir (left; its sense is uncertain) |
 | Helgi enn magri | Helgi the Lean |
+| Vígbjóðr, Vestmarr | Vígbjóðr, Vestmarr (Hebridean vikings) |
+| Bót | Bót (note: Bute) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
 
@@ -64,3 +66,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | gefa heiman | give from home | give as a dowry |
 | sitja í festum | sit in betrothal | be betrothed |
 | mágr | in-law | kinsman by marriage |
+| sund | sound | sound |
+| hamarr | cliff | cliff |
+| láta síga á hǫmlu | let sink on the-oar-strap | back water |
+| ganga vel fram | go well forward | fight well |
+| ráða til uppgǫngu | turn to going-up | make to board |
+| rannsaka valinn | search the-slain | search the fallen |

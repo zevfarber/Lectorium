@@ -4615,3 +4615,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: daʿayna lahā is ‘called blessings on her’; bi-lughātihā ‘in their own languages’; wa-ṭalaʿa fī al-jubbi ‘climbed up in the pit’; of the scorpion, Ḥāsib is the one who kills.
 - The running title of p. 588 is حكاية حاسب كريم الدين مع ملكة الحيات and that of p. 589 حكاية ملكة الحيات قدام حاسب كريم الدين قصة بلوقيا: Night 486 begins the story of Bulūqiyā, and its `title` and `part` should say so.
 - Nothing waits on the owner. Night 486 (from P1499L09) is next.
+
+## PDF 1534–1543 (pp. 1512–1521, transcribed 2026-12-24, unattended)
+- Ten pages, not eight, because two readers had read that far. 225 lines, no verse; the readers differed on 18 lines, 17 of them only in where words are parted. The third reader checked those lines and most of the readers’ doubtful words on zooms, not every word; the marks on prose words rest on the two readers’ agreement except where zoomed.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1513L23 ومال (ورمال; a loose mark stands after the و); P1517L19 فتوالد (فتولد); P1517L23 سبعه (سبعة; no dots seen on the ه); P1520L21 وبكي (وبكى); P1521L13 الأٰغر (perhaps الأٰخر or another word; the غ is clear) and بهذاللوح (بهذا اللوح; one alif only).
+- Low: P1512L09 وتصير اكسيرا (the alif stands free between the two words; the second reader had وتصيرا كسيرا); P1512L22 حتى (thick below, but with the small upright of a final ى; the second reader had حتي); P1514L17 آٰدم (madda, with an upright above it); P1518L08 أدم (the slanted sign may be a madda).
+- P1515L07 وراى has no hamza. P1521L15 مخاييل is clear. P1512L18 ورأى, P1512L23 بلوقيا, P1515L10 ساروا, P1515L12 مرصع, P1519L02 وسار, P1520L03 سافرت, P1520L11 تأمري and P1521L05 شيء ابيض are blotted, and both readers agree on them.
+- Words set without a visible gap are joined, as before (فمدّيده, السعيدان in P1514L09, P1516L02 and P1518L07, but السعيد ان in P1520L02; وصاروايتعجبون, ومالنا, لايعلم, ساروابه, فاذاهي, دخلوابه, اتواقدام, امران, يدخلوابه, فدخلوابه, صخراحك, بماجرى, ماجرى, جملامسلوقة, وبعضهافيه, اريدان, ويتناكحاثاني, مانقدر, الّاان, ماادخل, واحدامنهم). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1519 are not transcribed.
+- Nothing waits on the owner.

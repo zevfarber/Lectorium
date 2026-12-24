@@ -4757,6 +4757,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - By the readers’ report, an alif that touches the next letter and looks like ل: P1543L18 التاجر, P1544L06 الجارية, P1545L21 عال, P1548L07 الفاخرة.
 - Words set without a visible gap are joined, as before (يرفيها, السعيدان in P1542L21 and P1548L19, ماجرى, لاتبك, اريدان, لاحول, ماكان, وصاردائرا, وشمالاوفتح, ياترى, مايكون, فلابدّلي, بدّان, مدّيده, الزبرجدالاخضر, واذاهبّ, وانهاروفي, ويابساوكل, للطيوران, يرعنده). شهر زاد is archived spaced. Rules that stretch a word and the signatures at the foot of pp. 1543 and 1551 are not transcribed.
 - Nothing waits on the owner.
+
 ## Night 500 (P1531L05–P1532L23, drafted and reviewed 2026-12-24 by two helpers, unattended)
 
 - Misprint corrected (emend.json), seen on the page image: P1532L06 ان مات, read وان مات.
@@ -4765,3 +4766,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Notes: shāh ‘king’ and jān ‘soul, life’ are in Johnson’s Persian dictionary; mamluks as slave-soldiers in Hughes, Dictionary of Islam. The words ‘of the time before Islam’ were cut from the note on the monks and priests, since the letter does not say it.
 - The young man’s story runs on into Night 501; its closing quotation mark is set before the dawn formula.
 - Nothing waits on the owner. Night 501 (P1533L01) is next.
+
+## Night 501 (P1533L01–P1535L08, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), seen on the page images: P1533L16 من ابن, read عن ابن (zoomed: the first letter is م); P1534L14 اذا قبل, read اذ اقبل; P1534L15 ختى, read حتى.
+- P1534L17 هرب: a small dot stands over the ر on the zoom, smaller than the printed dots; taken as a speck, as in the archive.
+- Kept as printed: عزاه and تايهين (notes); اريدان, بماجرى as one word; the dotted ي of علي (P1534L10) and ورمي (P1533L20); فى, وبقى.
+- Notes: naṭṭa, ‘to jump’, is in Spiro’s vocabulary of colloquial Egyptian Arabic (1895); the streams of Paradise in Qurʾān 2:25. That ʿazāh without hamza is a spoken form was not found in a source, so the note says only that the hamza is not printed.
+- The young man’s story runs on into Night 502; its closing quotation mark is set before the dawn formula.
+- Nothing waits on the owner. Night 502 (P1535L09) is next.

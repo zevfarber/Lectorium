@@ -815,3 +815,5 @@
 - 2026-12-24 · dve-doli (no. 51), provisional: the English title “Two Lots in Life”; Счастье as a person is “Luck” in the tale, while Доля in the print’s footnote is “Lot”; «деньгя» (p. 229) is taken as a misprint for деньги, the letter being blotted.
 
 - 2026-12-24 · durak-i-bereza (no. 52), decided meanwhile: the question mark in «и тотъ худой?» (p. 230) and the missing closing quotation mark after «посмотри!» are kept as printed; «нріѣхали» (p. 231) is taken as a misprint, though a clogged п is not excluded; несполна́ as one word was not found in the dictionaries consulted.
+
+- 2026-12-24 · the work is DONE as far as our scan goes (Parts IV and V). Parts I–III and VI–VIII need their scans fetched; the run cannot fetch. source/raw/ holds only OCR and metadata of some of them, no page images. Per the entry of 2026-12-08, scans of Parts I–III (narodnyiarusski01afangoog, iii-1860) and VIII (narodnyiarusski00afangoog) are at the Internet Archive, and none had been found for VI–VII; this was not checked again. To go on: the scans, new entries in parts.json, and DONE deleted.

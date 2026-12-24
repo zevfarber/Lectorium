@@ -32,13 +32,13 @@
 | njals-saga-026 | What the wandering women said | chapter 44, pp. 98–101 | published |
 | njals-saga-027 | Morning on the slope | chapters 45–46, pp. 101–105 | established |
 | njals-saga-028 | Otkell and Skamkell | chapters 47–48, pp. 105–109 | established |
-| njals-saga-029 |  | chapter 49, pp. 109–113 | todo |
-| njals-saga-030 |  | chapters 50–51, pp. 113–118 | todo |
-| njals-saga-031 |  | chapters 52–54, pp. 118–123 | todo |
-| njals-saga-032 |  | chapters 55–56, pp. 123–130 | todo |
-| njals-saga-033 |  | chapters 57–58, pp. 130–134 | todo |
-| njals-saga-034 |  | chapters 59–61, pp. 134–139 | todo |
-| njals-saga-035 |  | chapters 62–63, pp. 139–143 | todo |
+| njals-saga-029 | The knife on the path | chapter 49, pp. 109–113 | established |
+| njals-saga-030 | Skamkell rides to Mosfell | chapters 50–51, pp. 113–118 | established |
+| njals-saga-031 | Otkell’s two horses | chapters 52–54, pp. 118–123 | established |
+| njals-saga-032 | The suits at the assembly | chapters 55–56, pp. 123–130 | established |
+| njals-saga-033 | A horse-fight is offered | chapters 57–58, pp. 130–133 | established |
+| njals-saga-034 | The horse-fight | chapters 59–61, pp. 134–139 | established |
+| njals-saga-035 | Gunnarr’s dream | chapters 62–63, pp. 139–143 | established |
 | njals-saga-036 |  | chapters 64–65, pp. 143–146 | todo |
 | njals-saga-037 |  | chapters 66–67, pp. 146–151 | todo |
 | njals-saga-038 |  | chapters 68–70, pp. 151–156 | todo |

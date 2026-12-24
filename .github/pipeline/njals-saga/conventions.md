@@ -75,6 +75,9 @@ Record: `../text-sources.json`.
 | handseldr (of a suit) | handed over (`l`); made over (`i`) |
 | stefna (máli) | summon for (`l`); speak the summons in, give a summons (`i`) |
 | Norðrárdalr, Hrútafjǫrðr, Eyjafjǫrðr | as in the Norse |
+| Breiðfirðinga-dómr | the Breiðfirðingar's court (`l`); the court of the Breiðafjǫrðr people (`i`) |
+| hefnaz e-m | be avenged on (`l`); have to pay for (`i`) |
+| Bláskógaheiðr, Haukadalr, Haukadalsskarð, Hjarðarholt, Holtavǫrðuheiðr, Øxará | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

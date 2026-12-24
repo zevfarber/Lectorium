@@ -35,7 +35,7 @@
 | kalila-044 | The rat’s bargain with the cat in the snare | de Sacy pp. 220–223 | published |
 | kalila-045 | The last knot, and the friendship kept at a distance | de Sacy pp. 223–227 | published |
 | kalila-046 | The bird Fanza and the king’s son | de Sacy pp. 228–232 | published |
-| kalila-047 |  | de Sacy pp. 232–235 | todo |
+| kalila-047 | The bird takes leave of the king | de Sacy pp. 232–235 | established |
 | kalila-048 |  | de Sacy pp. 236–241 | todo |
 | kalila-049 |  | de Sacy pp. 242–246 | todo |
 | kalila-050 |  | de Sacy pp. 247–251 | todo |

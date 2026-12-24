@@ -142,3 +142,4 @@ Doubt stated in the notes: 224.13 who is bewildered, 224.14 الاجحار, 225.
 2026-12-24 · kalila-046 · PUBLISHED · de Sacy pp. 228.1–232.9 (opens the chapter of the King and the Bird Fanza) · 68 units, 253 new glossary entries, 22 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 3 low in the units, 3 medium and 12 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: the vowels of فنزة and بريدون; 228.10 نشوهما, 229.1 قبحا بالملوك, 229.6 يرتكبون به, 229.13 يخطه, 230.9 لم يكن اجتزيت, 230.14 whose heart, 231.9 اللعّابين.
+2026-12-24 · kalila-047 · ESTABLISHED · two blind readings from the page images; compared by script, 3 lines differ (one question: a barb of type at لكن, not a vowel), settled on fresh crops with the chief doubts; no corrections. Nothing ran on Sonnet.

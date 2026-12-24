@@ -4637,3 +4637,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1502L23 فاقرئه is read as fa-aqriʾhu (verb IV, ‘give him my greeting’), as in the entry already in the glossary.
 - Our readings: P1502L01–02 kulla ḥayyatin law ʿabara … takes akbaru mā fīnā, ‘the biggest of us’, as the subject and anfihā as the great serpent’s nose; ayyu shayʾin jawābuki is ‘what answer did you give?’; al-rūḥānī is the science of spirits.
 - Nothing waits on the owner. Night 488 (from P1503L12) is next.
+
+## Night 488 (P1503L12–P1506L17, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), each seen again on a zoom of the scan: P1504L14 قاني, read فاني; P1506L13 لها, read لهما (a judgement: the queen speaks to two men, and the line before has the dual); P1506L15 يجصل, read يحصل.
+- Doubtful, kept: P1505L22 وقال لنا. The zoom shows لنا plainly; the sense would rather have انا, ‘I am the herb which …’. The note says so.
+- Kept as printed: السعيدان, لايقدر, عشباكل, لايؤذي, لاتبتل and لايموت as one word; مقصود كما as two; مدينه without dots; ملأٰ; وندقَّه with the printed a; فيها of the two bowls (P1505L07); السبعة ابحر.
+- Qurʾān 38:35 (P1506L11–12) keeps the print’s own marks; the tale leaves out the verse’s ighfir lī.
+- Our readings: mā lakumā wa-dhālika al-khātama, with the accusative after the wa- of company; fīhā fakhkhan is the island, fīhi the cage or trap; māʾ of a plant is ‘juice’.
+- Nothing waits on the owner. Night 489 (from P1506L18) is next.

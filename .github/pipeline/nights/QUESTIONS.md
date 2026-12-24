@@ -5378,3 +5378,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the vowels of nārajīl and fulful; ʿarāyā as a plural of ʿuryān.
 - The cannibalism is translated in full. The night has an advisory of one sentence saying so, as Ovid's Lycaon has; no earlier night has one for anything but a skipped passage. Zev may prefer to drop it.
 - Nothing waits on the owner.
+
+## PDF 1722–1729 (pp. 1700–1707, vol. 3 pp. 91–98, archived 2026-12-24, unattended)
+- **One reader transcribed the pages; a second reader compared every line with our scan, but with the first reading in view.** So this was not the runbook's independent second pass, and there was no adjudicator. The first reader enlarged about 34 places beside the Toronto copy, the second 12; the second read the verse at page-third size only. No change. The helper who archived the batch ran the gate and did not read these pages again.
+- Likely misprints, kept as printed: P1700L01 قاخذتنا (فاخذتنا); P1700L02 حتي (حتى); P1700L06 قامرتهم (فامرتهم); P1700L07–08 ويعتقلوالرماح (one alif for two); P1701L05 دَخَرْتُهُ (ذخرته); P1701L08 لِلْوَرَِى, a fatha and a kasra on the ر; P1702L01 نايّ (فايّ); P1702L07 سائررن (سائرون), بعيده (بعيدة); P1704L11 سمغ (سمع); P1705L18 يميني (يمين); P1706L01 يا بني (يا نبي); P1707L13 موسي; P1707L15 علي (على); P1707L16 تجدّ (يجدّ).
+- Odd in print, kept: P1702L04 بلغني الملك without ايها; P1703L14 للسوأل; P1704L04 سُلَيْمَانَ (the sense wants سليمانُ); P1704L05 لَنَصْرِكْ (لِنَصْرِكْ); P1706L07 قضأ (قضاء). آصف / أٰصف and برخياء / برخيا vary.
+- Still open:
+  - P1700L22 الْوَرٰى: the small upright stands at the edge of the line.
+  - P1701L09 الرَّهِيْنُ: the kasra is printed further left, under the ن.
+  - P1701L11 الامير: a dot above the tooth of the ي in both copies, not recorded.
+  - P1704L04 بِقدْرِكْ and كَسْركْ: marks missing, as written.
+- Words closed up in print stay joined, as P1700L09 بناحكم, P1707L04 السعيدان.
+- The signature at the foot of p. 1706 (ش) is not transcribed.
+- Nothing waits on the owner.

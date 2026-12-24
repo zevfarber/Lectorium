@@ -738,3 +738,7 @@
 ## 2026-12-24 · moroka-b (no. 16) published
 - Uncertain: the stress of раскутишься (14); общество̀ (47), taken as a printed folk stress.
 - General knowledge, not looked up: яликъ and English ‘yawl’ (34), the value of the грошъ (42).
+
+## 2026-12-24 · shemyakin-sud (no. 19) published
+- General knowledge, not looked up: the proverb and the comic tale of the judge Shemyaka (1), the usual end of the chapbook tale (40), мѣра as about 26 litres (2).
+- Uncertain: the stress of всего́ in всего-на̀-всего (4); only the accent on на̀ is printed.

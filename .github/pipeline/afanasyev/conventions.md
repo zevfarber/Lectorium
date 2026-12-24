@@ -242,3 +242,5 @@ House renderings added 2026-12-24 (no. 15 of Part V): землянка "earth hu
 House renderings added 2026-12-24 (no. 16 of Part V, first telling): Морока "The Illusion"; бурлакъ "the barge-hauler"; полати "the sleeping-shelf"; берлога "den"; голодъ не тётка "hunger’s no kind aunt"; чорна немочь "plague take you" (`l` ‘black sickness’); Какая твоя! "Yours, indeed!"; ай да … "Bravo, …!".
 
 House renderings added 2026-12-24 (no. 16 of Part V, second telling): матросъ "sailor"; трактирщикъ "tavern keeper", половой "waiter"; ваше превосходительство "Your Excellency"; на водку "for a drink"; подпасокъ "herd-boy"; не ровёнъ часъ "you never know".
+
+House renderings added 2026-12-24 (no. 19 of Part V): Шемякинъ судъ "Shemyaka’s Judgment"; праведный судія "the righteous judge"; убогой "the poor brother"; извощикъ "carrier"; лубочная сказка "chapbook tale".

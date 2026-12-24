@@ -1,6 +1,6 @@
 # poetic-edda-05 — review, 2026-12-24
 
-One reviewer (not the drafter). The stanzas were read on the page images before the draft was opened, but no separate translation was written down; the draft was then checked against the Norse stanza by stanza. Text compared with the page images of pp. 98–100: agrees with the established text. All 28 units, the about, the 241 new and the broadened glossary entries read, and the older entries for every other form in the part. The i lines were checked for remembered English in the same reading, from memory: no translation opened. Volume 2 (the commentary) not opened. Units count from 0.
+One reviewer (not the drafter). The page images and the draft were opened together, so this was not a blind translation and none was written down; the draft was checked against the Norse stanza by stanza. Text compared with the page images of pp. 98–100: agrees with the established text. All 28 units, the about, the 241 new and the broadened glossary entries read, and the older entries for every other form in the part. The i lines were checked for remembered English in the same reading, from memory: no translation opened. Volume 2 (the commentary) not opened. Units count from 0.
 
 ## Changed
 | unit | field | severity | what |

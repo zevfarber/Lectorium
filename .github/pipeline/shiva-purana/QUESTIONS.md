@@ -285,3 +285,5 @@
   Read by sense: v. 2 शीर्षं स्थानकम् [?]; v. 9 केचिदित्थं; vv. 22–23 given to the gods; v. 22 मीनातु [?]; v. 24 °विधिभिः as Brahmā [?]; v. 27 विमलापहः [?]; v. 32 [?]; v. 41 [?]; v. 43 [?].
 - 2026-12-24 · shiva-purana-062 (Yuddha 11): misprints (README rule 5b), published as printed with the correction in the unit's note, because the build requires `t` to equal the established text: v. 2 दग्धो → perhaps दग्धाः [?]; v. 7 महामयंकरं → महाभयंकरं; v. 18 तदाप्यपुरुषाय → the name Tatpuruṣa is wanted (translated so) [?]. The emendations are ours; no other text was opened.
   Read by sense: v. 14 ॐकाराय … आकारपरतारक [?]; v. 15 वरणप्रिय [?]; vv. 39–40 Śiva's words, not marked in the print.
+- 2026-12-24 · shiva-purana-063 (Yuddha 12): misprints, as above: v. 5 ज्योतीरूपो → ज्योतीरूप; v. 28 शिववासा → perhaps शिवदासा [?]; v. 30 मतमेतं → मतमेतद्; v. 32 संग्रहीष्यति → संग्रहीष्यंति; v. 38 निवृतिं → निर्वृतिं. The emendations are ours; no other text was opened.
+  Read by sense: v. 24 नो as naḥ, 'our' [?]; v. 31 °भावान्ममाज्ञया as °bhāvāt mama; v. 36 प्राकारो [?].

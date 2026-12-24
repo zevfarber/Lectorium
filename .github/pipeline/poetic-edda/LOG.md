@@ -9,3 +9,4 @@
 - 2026-12-24 · poetic-edda-06 · pinned · p. 101 of source/raw/ocr.txt (PDF 123 only) replaced by raw Tesseract output, read column by column; established text, check and threshold unchanged (QUESTIONS.md)
 - 2026-12-24 · poetic-edda-04 · published · Frá dauða Sinfiǫtla and Grípisspá 1–12 (Bugge), pp. 95–97 · 46 units, 283 new glossary forms · one review by a second helper: 3 kinds of medium correction in glossary and grammar notes, the rest minor (review.md) · without audio (paused)
 - 2026-12-24 · poetic-edda-05 · published · Grípisspá 13–40 (Bugge), pp. 98–100 · 28 units, 241 new glossary forms · one review by a second helper: 5 kinds of medium correction, the rest minor (review.md) · without audio (paused)
+- 2026-12-24 · poetic-edda-06 · published · Grípisspá 41–53 (Bugge), pp. 101–102: the poem is complete · 13 units, 99 new glossary forms · one review by a second helper: 2 kinds of medium correction, the rest minor (review.md) · without audio (paused)

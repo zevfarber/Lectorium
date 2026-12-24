@@ -60,6 +60,9 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | Verst hyggiom því (B. 24, 40) | Worst think-we of-that | I like that least of all |
 | at sógoro | with things-so | like this |
 | litr, lit (when they change places) | shape | looks |
+| hers oddviti | of-the-host leader | leader of armies |
+| hamr | shape | shape |
+| skǫp / munat skǫpom vinna | fates / One-will-not the fates beat | fate / No one can win against fate |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

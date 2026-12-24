@@ -8,7 +8,7 @@
 ## Glossary: 131 new entries and 15 broadenings read, and the existing entries for the other words
 - Broadened as well: заложилъ (‘harnessed’), ходъ (‘way’), вертитъ (with the instrumental), свѣту (‘out of the world’), дворъ (‘a lord’s house and yard’).
 - обливную: sense as in unit 11. черепенники: the stress is marked in the Russian Wiktionary, “uncertain” taken out.
-- Every stressed form of the new entries was looked up by script in Dahl and Ushakov (gufo.me) and in the Russian Wiktionary. Not seen there, and marked in the entry: громотня́. чанамъ and мягки are given with two stresses.
+- Every stressed form of the new entries was looked up by script in Dahl and Ushakov (gufo.me) and in the Russian Wiktionary; the script finds a form anywhere on the page, and the pages were not read one by one. Not seen there, and marked in the entry: громотня́. чанамъ and мягки are given with two stresses.
 - The glossary was written by the drafter, not by a separate glosser.
 
 ## Modern spelling: 9 additions read, 0 changed, none missing.

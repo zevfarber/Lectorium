@@ -724,3 +724,8 @@
 ## 2026-12-24 · zlaya-zhena-2 (no. 14, part 2) published
 - Uncertain: «щуку обливную» (11), taken as a pike with a dressing poured over it (Dahl has обливная говядина, not the pike); «откупомъ вертитъ» (19); «бѣдами качаетъ» (30); the stress of громотня; the ending of «овиномъ» (35), as noted when the text was established.
 - General knowledge, not looked up: the vodka tax-farm and its end in 1863 (16), the clay mould of the черепенникъ (27), barshchina (41), the distance of Tula (48), the shrewish wife and the devil as an old jest (40).
+
+## 2026-12-24 · doch-i-padcheritsa (no. 15) published
+- Uncertain: шафурка (18), not in Dahl: sense from the context, stress a guess; the stress of ѣжою, гада, разбай, шавчонка, позадула; «въ ночь» (15), taken as ‘in the night’; «злой дѣ̀вицѣ живой не быть!» (30), taken as a doom.
+- Kept as printed: the bear’s speech is not closed (14), with a note.
+- General knowledge, not looked up: striking fire with steel and flint (3), the game with the bell (10), примакъ (37), other tales with the foretelling dog (17).

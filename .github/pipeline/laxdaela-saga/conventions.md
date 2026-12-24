@@ -79,6 +79,7 @@ Record: `../text-sources.json`.
 | Sauðeyjar, Bjarneyjar | left; the note explains |
 | Dalir | Dalir (note: “the Dales”) |
 | Sauðafell | left (note: “sheep's hill”) |
+| Hvammverjar | the Hvammr-men (`l`); the people of Hvammr (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -155,5 +156,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | jartegnir | tokens | tokens |
 | taka við (+ dat.) | take with | receive, take in |
 | léttbrúnn | light-browed | (his) face cleared |
+| segja skilit við | say parted with | declare oneself divorced from |
+| fóstr | fostering | fostering |
+| handsǫl | hand-agreements | agreement by handshake |
+| ganga aptr / aptrganga | walk back / after-walking | walk again / walking |
+| hjón | household-folk | servants (man and wife, where that is meant) |
+| eldhús | fire-house | kitchen |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -45,11 +45,11 @@
 | tain-039 | Do Not Come to Me | Windisch pp. 503–513 | published |
 | tain-040 | Two Days at the Ford | Windisch pp. 513–525 | established |
 | tain-041 | The Third Day | Windisch pp. 525–533 | established |
-| tain-042 |  | Windisch pp. 533–549 | todo |
-| tain-043 |  | Windisch pp. 551–561 | todo |
-| tain-044 |  | Windisch pp. 563–573 | todo |
-| tain-045 |  | Windisch pp. 575–587 | todo |
-| tain-046 |  | Windisch pp. 589–597 | todo |
+| tain-042 | The Fourth Day | Windisch pp. 533–549 | established |
+| tain-043 | The Friends from the Síd | Windisch pp. 551–563 | established |
+| tain-044 | The Death of Fer Diad | Windisch pp. 563–575 | established |
+| tain-045 | The Brooch of Gold | Windisch pp. 575–583 | established |
+| tain-046 | Cú Chulainn’s Lament | Windisch pp. 585–599 | established |
 | tain-047 |  | Windisch pp. 599–611 | todo |
 | tain-048 |  | Windisch pp. 613–629 | todo |
 | tain-049 |  | Windisch pp. 631–639 | todo |

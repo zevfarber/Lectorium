@@ -26,3 +26,5 @@
   Decided meanwhile: only the Book of Leinster's column, as one running list; the commas between the names and the stop at the end are ours. Nothing needed from you.
 - 2026-12-24, tain-031 (pp. 397–405): one stanza of Fergus’s poem (the sixth) lacks its first line in the Book of Leinster, and Windisch prints a row of points.
   Decided meanwhile: the line is shown as “…” and not filled from the other copies; the unit’s note will say so. Nothing needed from you.
+- 2026-12-24, tain-036 and tain-037: p. 473 ends in the middle of a stanza.
+  Decided meanwhile: tain-036 runs on to the end of the poem on p. 475 (line 3281), and tain-037 begins with the prose after it. Nothing needed from you.

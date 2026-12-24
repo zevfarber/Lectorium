@@ -37,10 +37,10 @@
 | tain-031 | Cú Chulainn Shows His True Shape | Windisch pp. 387–405 | published |
 | tain-032 | The Misthrow, the Fool and the Wooden Sword | Windisch pp. 405–421 | published |
 | tain-033 | The Clan of Calatín | Windisch pp. 421–433 | established |
-| tain-034 |  | Windisch pp. 437–451 | todo |
-| tain-035 |  | Windisch pp. 453–461 | todo |
-| tain-036 |  | Windisch pp. 463–473 | todo |
-| tain-037 |  | Windisch pp. 475–487 | todo |
+| tain-034 | Medb Buys a Champion | Windisch pp. 437–451 | established |
+| tain-035 | Fer Diad Is Won, and Fergus Goes to Warn | Windisch pp. 453–463 | established |
+| tain-036 | Fergus’s Warning, and the Night before the Ford | Windisch pp. 463–475 | established |
+| tain-037 | The Sound of the Chariot | Windisch pp. 475–487 | established |
 | tain-038 |  | Windisch pp. 489–499 | todo |
 | tain-039 |  | Windisch pp. 501–511 | todo |
 | tain-040 |  | Windisch pp. 513–523 | todo |

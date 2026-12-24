@@ -36,6 +36,11 @@ Record: `../text-sources.json`.
 | Kjallakr enn gamli | Kjallakr the Old |
 | Víga-Styrr | Killer-Styrr |
 | Þórólfr blǫðruskalli | Þórólfr Bladder-Skull |
+| Þorsteinn rauðr | Þorsteinn the Red |
+| Ari enn fróði | Ari the Learned |
+| Óláfr feilan | Óláfr Feilan (probably Celtic, sense uncertain) |
+| Torf-Einarr | Torf-Einarr (note: “Turf-”) |
+| Gǫtuskeggjar | the Gǫtuskeggjar (left; the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -56,5 +61,13 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | misseri | half-year; season | time of year |
 | fiskastǫð / veiðistǫð | fishing-place / catching-place | fishing / fishing station |
 | ǫndvegissúlur | high-seat-pillars | high-seat pillars |
+| X jarl | X the-jarl | Jarl X |
+| mikils verðr | of-much worth | of great worth |
+| á fund e-s | to a-meeting of | to see |
+| lítilmenni / stórmenska | little-man / great-mannishness | small man / generosity |
+| heiman fylgja | follow from home | be given as a dowry |
+| setja bú saman | set house together | set up house |
+| við tíunda mann | with a-tenth man | with nine others |
+| enn mesti (+ noun) | the most … | a very great … |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

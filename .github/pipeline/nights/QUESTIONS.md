@@ -5539,8 +5539,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 
 ## Night 561 (P1676L07–P1679L06, prepared 2026-12-24, unattended)
 - Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more and changed nothing. The publisher did not compare every prose line with the scan again, and did not read the older glossary entries that were not changed, except the beginnings of nineteen long ones.
-- Seen enlarged by the publisher in our scan and the Toronto copy: the five couplets (P1677L14–L18), most of their marks as archived; P1678L02 and P1678L10 علي, so in both, corrected in the text, with one note for both; P1677L21 ودخلت الفلك, read “the raft went in” (note).
+- Seen enlarged by the publisher in our scan and the Toronto copy: the five couplets (P1677L14–L18), the marks agreeing with the archive as far as the crops show them (the tops of L14 and the feet of L17 were cut off); P1678L02 and P1678L10 علي, so in both, corrected in the text, with one note for both; P1677L21 ودخلت الفلك, read “the raft went in” (note).
 - Verse pointing kept as printed against the grammar books: تَجْدِ, لِحَادَثَةِ, مُهَمٍّ (note).
 - Not confirmed in a source: the note on al-ḥabasha and the metre.
 - No advisory: Sindbad digs his own grave, but nobody dies in this night.
+- Nothing waits on the owner.
+
+## Night 562 (P1679L07–P1681L22, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed, except the beginnings of ten long ones and the entries of a few single words.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1681L12 واعر, an open letter that looks like ع where م belongs, the same in both, read وامر (note); P1681L22 المباخ, so in both, corrected (note); P1679L10 سألوه عن خبرهم بقصته, plain in both: some words have probably fallen out in print; the Arabic is kept, the English supplies the sense (note).
+- Not confirmed: ʿazza as verb I with maʿazza (not found in a dictionary; which ones were tried is not recorded); ṭallaʿtu, with a supplied shadda; the note on dār al-salām (general knowledge). The phrase “I loaded my loads” is pointed ḥamaltu here and ḥammaltu in Night 559; both are possible.
+- No advisory: nobody is killed in this night.
 - Nothing waits on the owner.

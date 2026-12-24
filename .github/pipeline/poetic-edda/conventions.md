@@ -91,6 +91,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | várar | pledges | word, promises |
 | vargdropi | wolf-drop | the outlaw's son (the note explains) |
 | auðstafir, dólgviðir | wealth-staves, battle-trees | men, fighting men |
+| vel skolot (skoloð) nióta (B. 8, 10) | well shall-you have-joy | May you have much joy of |
+| Giúka dóttir, Buðla dóttir | Giúki's daughter, Buðli's daughter | the same |
+| herglǫtuðr | host-destroyer | destroyer of armies |
+| Gothormr, Niflungar, Guðrúnarkviða, Atli | as in the Norse, nominative | the same |
+| Gotar / Rín | Goths / the Rhine | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

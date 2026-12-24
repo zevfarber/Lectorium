@@ -14,3 +14,5 @@
   Decided meanwhile: the tale itself has no outer quotation marks; only the speeches in it, and the tellers’ opening and closing words, have them. Nothing needed from you.
 - 2026-12-24, tain-016, line 1343 (p. 165): the print has [iarum], struck out; the correction list (p. 1113) names the word again, without saying whether to keep it.
   Decided meanwhile: left out, as his note on p. 165 calls it senseless there. Nothing needed from you.
+- 2026-12-24, tain-018 (pp. 187–189): Windisch prints the Morrígan's dark poem in three columns, from three manuscripts, because none of them is clear.
+  Decided meanwhile: only the Book of Leinster's column, as everywhere; the line it lacks is not filled in, and the note will say so. Nothing needed from you.

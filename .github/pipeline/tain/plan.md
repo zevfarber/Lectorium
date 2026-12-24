@@ -21,9 +21,9 @@
 | tain-015 | The Sons of Nechta | Windisch pp. 149–161 | published |
 | tain-016 | The Deer and the Swans | Windisch pp. 161–171 | published |
 | tain-017 | The Holly Shafts | Windisch pp. 173–185 | published |
-| tain-018 |  | Windisch pp. 187–199 | todo |
-| tain-019 |  | Windisch pp. 201–215 | todo |
-| tain-020 |  | Windisch pp. 217–229 | todo |
+| tain-018 | The Bull’s Virtues | Windisch pp. 187–201 | established |
+| tain-019 | The Terms at Glenn Focháine | Windisch pp. 201–215 | established |
+| tain-020 |  | Windisch pp. 217–231 | todo |
 | tain-021 |  | Windisch pp. 231–253 | todo |
 | tain-022 |  | Windisch pp. 255–263 | todo |
 | tain-023 |  | Windisch pp. 265–273 | todo |

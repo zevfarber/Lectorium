@@ -708,3 +708,7 @@
 - Uncertain: the sense of «ушла — куда знала» (16), taken as ‘went where she would’.
 - Kept as printed: Truth, feminine throughout, is given the tsar’s daughter (30), with a note.
 - General knowledge, not looked up: bogs as the home of devils (18), the end of spirits’ power at cockcrow (25), the village clerk (4).
+
+## 2026-12-24 · pravda-i-krivda-c (no. 13, third telling) published
+- Uncertain: «въ противную сторону» (28), taken as deciding for the one who was wrong; the stress of отлились and запрудитъ; «плотину» and the ending of «Волконидинымъ» (p. 59), as noted when the text was established.
+- General knowledge, not looked up: dew as healing (29), the sense of the closing proverb (48), what a volost was (49), баринъ from бояринъ (46).

@@ -659,3 +659,10 @@
 - Uncertain: «не докуль» (48, the note says so); «буры да коуры» as the sound of bubbling (63).
 - Not confirmed: the stress of семигривенникъ, скашлялъ, убѣгомъ (marked uncertain).
 - General knowledge, not looked up: Cossacks as town police (7), носить of a laying hen (15), weddings убѣгомъ (54).
+
+## 2026-12-24 · fomka-shut, batrak, durachok (nos. 8–10) established
+- Split decided meanwhile: batrak-1 (to «изъ него и духъ вонъ!», p. 45) and batrak-2 (from «Плохо дѣло», p. 45), inside the one printed paragraph.
+- Corrected as a misprint: «замѣето» (p. 46), for «замѣсто»; both readers saw е.
+- «на болото» (p. 40): a mark like an acute stands clear above the а. It is left out as a speck, since every accent of that tale is a grave; the stress на́ болото is possible. Least certain sign of fomka-shut.
+- Settled on enlargements where the readers differed: «на̀мъ этотъ» (p. 41, accent kept), «шажкомъ» (footnote, p. 43), «вотъ и послали» (p. 47, the least certain letter of durachok).
+- Kept as printed: «Торговаться-торговаться» (p. 42), «сидитъ-не ворохнется» (p. 46, a hyphen for a dash), «здравствуй, купецъ!» without quotation marks (p. 43).

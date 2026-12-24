@@ -22,6 +22,12 @@ Record: `../text-sources.json`.
 | Þorgeirr Ljósvetningagoði | Þorgeirr, goði of the Ljósavatn people |
 | Víga-Hrappr | Killer-Hrappr |
 | Brennu-Flosi | Burner-Flosi |
+| Úlfr óþveginn | Úlfr the Unwashed |
+| Hákon Aðalsteinsfóstri | Hákon Athelstan's Foster-Son |
+| Lǫgrinn | the Lǫgr (Lake Mälaren) |
+| Gautland, Jamtaland, Eyrasund, Stokkssund | as in the Norse; today's names in the note |
+| gestir / gestahǫfðingi | guests, guests'-chief (`l`); the Guests, captain of the Guests (`i`) |
+| feðgar | father and son |
 | Haraldr gráfeldr | Haraldr Grey-Cloak |
 | Eiríkr blóðøx | Eiríkr Blood-Axe |
 | Haraldr hárfagri | Haraldr Fair-Hair |

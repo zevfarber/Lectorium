@@ -156,6 +156,13 @@ Record: `../text-sources.json`.
 | taðskegglingar | little-dung-beards (`l`); the Little Dung-Beards (`i`) |
 | reka réttar | drive one's right (`l`); take one's right (`i`) |
 | lokrekkja | lock-bed (`l`); bed-closet (`i`) |
+| flím / níð | lampoon / shame-verse (`l`); lampoon / verses to shame someone (`i`) |
+| falla í móðurætt | fall into the mother-direction (`l`); fall to mother earth (`i`) |
+| óbœttr | unpaid-for (`l`); with no payment made (`i`) |
+| Þingskálaþing | the Þingskálar-thing (`l`); the Þingskálar assembly (`i`) |
+| Gizurr hvíti | Gizurr the White |
+| Geirr goði | Geirr goði (`l`); Geirr the goði (`i`) |
+| Hlíð (Geirr's farm) | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

@@ -304,3 +304,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | foendelach | wanderer | wanderer |
 | cathetarnaid | ambush | ambush |
 | Carpat serda connice sin | The Chariot Scythed as-far-as that | The Scythed Chariot, as far as that |
+| Imroll Belaig Eoin | the-Misthrow of-Belach Eóin | the Misthrow of Belach Eóin |
+| Tuige im Thamon; Áth Tamuin | a-Covering about Tamun; the-Ford of-Tamun | the Covering of Tamun; Áth Tamuin, the Ford of Tamun |
+| cimbid | prisoner | victim |
+| teichid re | flees before | runs from |
+| Ferchu Loṅgsech; Cinnit Ferchon | Ferchú the-Exile; the-Cinnit of-Ferchú | Ferchú the Exile; the Cinnit of Ferchú (left in Irish) |
+| ac fostúd ocus ac immḟuirech | at holding and at delaying | holding and delaying |

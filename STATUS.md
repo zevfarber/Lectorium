@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 16:40 UTC_
+_Last changed: 2026-12-24 17:00 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -29,13 +29,13 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — FINISHED: 406 of 406 parts published
 - **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
-- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 36 of 58 parts published
-- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 39 of 69 parts published
-- **Njáls saga** (`njals-saga`) — waiting in line: 54 of 104 parts published
+- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 38 of 58 parts published
+- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 41 of 69 parts published
+- **Njáls saga** (`njals-saga`) — waiting in line: 56 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — waiting in line: 3 of 47 parts published
-- **Egils saga** (`egils-saga`) — waiting in line: 7 of 59 parts published
-- **Grettis saga** (`grettis-saga`) — waiting in line: 0 of 70 parts published
+- **Egils saga** (`egils-saga`) — waiting in line: 9 of 59 parts published
+- **Grettis saga** (`grettis-saga`) — waiting in line: 1 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 0 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — waiting in line: 20 of 28 parts published
 
@@ -58,11 +58,11 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 93 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 95 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 538 nights published. Last log line: 2026-12-24T16:37Z (unattended) · Night 539 (P1618L21–P1621L11) · 35 units, no verse · nothing skipped · 658 words · check_slice + validate_night PASS · drafted 
+- **The Thousand and One Nights** — in progress: 540 nights published. Last log line: 2026-12-24T16:56Z (unattended, extra run) · PDF 1682–1689 (pp. 1660–1667) · 178 lines, no verse · one reader; a second reader compared every line with our scan 
 
 ## Not on any queue, not finished
 

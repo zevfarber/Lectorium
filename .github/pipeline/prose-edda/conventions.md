@@ -20,3 +20,22 @@ for the drafter. Record: `../text-sources.json`.
 - **Kennings** (Skáldskaparmál) are the subject itself: `l` keeps the picture ("Ymir's skull"), `i` keeps it too and says what it means ("Ymir's skull, that is, the sky"). Lists of names are given in full; where a name is transparent
   the glossary says what it means.
 - Háttatal's prose names the parts of verse (hending, stuðlar, höfuðstafr): one English word for each, fixed at first use and listed here.
+
+## Names (runs add to this list)
+Bible and map names in English: Adam, Eve, Noah, Africa, Europe, Asia, Troy, Thrace (Trákíá), Turkey (Tyrkland), the Mediterranean, Priam. Odin, Thor, Sif, Frigg in English form.
+The Prologue's other foreign names stand as printed, in the nominative where the print shows it (Múnón or Mennón, Tróán, Trór, Lóríkus, Lórá or Glórá, Síbil, Vóden, Frígíðá, Athra, Annan, Bjár); Norse names in the Norse nominative (Skjöldr, Friðleifr, Þrúðheimr).
+
+## House renderings (runs add to this list)
+| Norse | `l` | `i` |
+|---|---|---|
+| er vér köllum X | whom we call X | We call him (her, it) X |
+| himintungl | lights-of-heaven | the lights of heaven |
+| höfuðskepna | chief-element | element |
+| eðli, náttúra | nature | nature, property |
+| spekð | understanding, wisdom | understanding, wisdom |
+| kykvendi, kvikendi | living-thing | living thing, creature |
+| hálfa, heimsálfa | region, world's-region | part (of the world) |
+| ætt | family | family |
+| um fram | beyond | surpass, more than |
+| fóstri | foster-father, foster-son | foster-father, foster-son |
+| fá + genitive of a woman | get | marry |

@@ -777,3 +777,7 @@
 ## 2026-12-24 · tri-kopeechki (no. 32) published
 - 35: the tale does not say why Yerakhta fails; the note offers the lit kopeck as our inference.
 - Uncertain: the stress of Ерахта, наймывается; of изхлещемъ, given after the simple verb (хле́щемъ). Not looked up: the remarks on candles and icons (9).
+
+## 2026-12-24 · divo-divnoe (no. 33) published
+- Uncertain: the stress of сольнувшись (35), in no dictionary consulted; of некупленое, given after ку́пленный.
+- «на встрѣчу» (7) is left as two words in the voice line. Not looked up: поучить as the word for a husband’s beating (37).

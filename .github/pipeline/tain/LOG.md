@@ -45,3 +45,4 @@
 - 2026-12-24 · tain-022 established (pp. 255–263, lines 1941–2005) · two blind readings without a difference; the open places settled on the page images; corrections at 1944 and 2005; [con tarlaic] left out; six words supplied in the verse; 0 unsure.
 - 2026-12-24 · tain-023 established (pp. 265–275, lines 2007–2074) · two blind readings without a difference; the open places settled on the page images; the part ends on p. 275 (parts.json corrected); the gap at 2009 shown as …; correction at 2009; descaid stays obscure; 0 unsure.
 - 2026-12-24 · tain-020 published (97 units, 172 new forms) · reviewed by one helper, two passes (units 1–6 not blind); 2 wrong and 10 imprecise places corrected; validator PASS; no audio.
+- 2026-12-24 · tain-021 published (134 units, 314 new forms) · reviewed by one helper, two passes; 4 wrong places and some 30 imprecise ones corrected; validator PASS; no audio.

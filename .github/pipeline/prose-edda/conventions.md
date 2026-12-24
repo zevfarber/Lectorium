@@ -25,6 +25,7 @@ for the drafter. Record: `../text-sources.json`.
 Bible and map names in English: Adam, Eve, Noah, Africa, Europe, Asia, Troy, Thrace (Trákíá), Turkey (Tyrkland), the Mediterranean, Priam. Odin, Thor, Sif, Frigg in English form.
 The Prologue's other foreign names stand as printed, in the nominative where the print shows it (Múnón or Mennón, Tróán, Trór, Lóríkus, Lórá or Glórá, Síbil, Vóden, Frígíðá, Athra, Annan, Bjár); Norse names in the Norse nominative (Skjöldr, Friðleifr, Þrúðheimr).
 Part 02: Saxony (Saxland), East Saxony, Westphalia (Vestfál), the land of the Franks (`l` Frankland), Jutland, Sweden, Norway, Denmark, England; Reiðgotaland, Sigtún and Háleygjatal stay. Families in the Norse plural: the Völsungar, Skjöldungar, Ynglingar, Æsir. Heingestr, Svipdagr, Fróði; Gave as printed.
+Part 03: Hárr, Jafnhárr, Þriði are High, Just-as-High, Third in `l` and `i`; Gangleri stays, and Gylfi is so called in the narrative. Hávi is the High One. Odin's other names stay in Norse (Alföðr, Herjan, Sváfnir …). Asgard, Valhalla, Hel in English form; Jötunheimar, Niflheimr, Niflhel, Múspell, Múspellsheimr, Ginnungagap, Hvergelmir, Élivágar, Gimlé, Selund, Lögrinn and the rivers stay. Bragi the Old, Þjóðólfr of Hvinir.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -45,3 +46,13 @@ Part 02: Saxony (Saxland), East Saxony, Westphalia (Vestfál), the land of the F
 | ríkismenn | powerful-men | great men |
 | ár ok friðr | a (good) year and peace | good harvests and peace |
 | ráða fyrir | rule over | rule over |
+| hrímþurs | frost-giant | frost-giant |
+| jötunn | giant | giant |
+| hásæti | high-seat | high seat |
+| sjónhverfing | sight-turning | illusion |
+| völva | seeress | seeress |
+| vitki | wizard | wizard |
+| seiðr | seiðr | seiðr |
+| hrím | rime | rime |
+| eitr | poison | poison |
+| önd | breath | soul |

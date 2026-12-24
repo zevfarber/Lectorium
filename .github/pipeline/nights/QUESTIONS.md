@@ -5112,3 +5112,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: P1597L21 قم هنا; P1596L18 على وجه من سطح.
 - The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
 - Nothing waits on the owner. Night 534 (P1599L17) is next.
+
+## Night 534 (P1599L17–P1603L18, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- Misprints corrected (emend.json, 3): P1601L11 ينزغ (ينزع), P1603L09 فخدها (فخذها), P1603L10 قاذا (فاذا).
+- Title: the running title of pp. 690–691; the part label is ours.
+- Our readings, no source: yatadakhkhalūna ʿalā, ‘plead with’; maʿādin, ‘precious stones’ (as in Night 500); P1599L22 وكلما read wa-kulla mā.
+- Kept as printed, with notes: P1602L09 والتفت and P1602L18 وقال, masculine for a woman; P1602L16 ليمسك without its object.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
+- Nothing waits on the owner. Night 535 (P1603L19) is next.

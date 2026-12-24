@@ -150,6 +150,14 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hringbroti / bauga deilir / sverða deilir | ring-breaker / rings' sharer / swords' sharer | breaker of rings / giver of rings / who gave out swords |
 | linnvengis Bil | snake-field's Bil | lady of gold (the note explains) |
 | Borgný, Oddrún, Heiðrekr, Vilmundr, Geirmundr, Hlésey; Mornaland | as in the Norse, nominative | the same |
+| áringreypr (Atlakv. 1, 3, 16) | hearth-gripping | around the hearth (benches), tight (helmets); the note explains |
+| mélgreypr | bit-gripping | that champs its bit |
+| valhǫll (Atlakv. 2, 14) | the-slain-hall | the great hall (the note explains) |
+| Myrkviðr | as in the Norse, nominative | the forest of Myrkviðr |
+| dafar / dafa darraðr, þref | left in Norse, meaning uncertain | left out, "…" |
+| liðskiálfar | left in Norse, meaning uncertain | left out, "…" |
+| meðr (for menn) | men | people |
+| Fiǫrnir, Kiárr, Danpr, Gnitaheiðr | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

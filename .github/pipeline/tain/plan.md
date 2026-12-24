@@ -58,10 +58,10 @@
 | tain-052 | The Warning of Súaltaim | Windisch pp. 667–679 | published |
 | tain-053 | The Muster of Ulster | Windisch pp. 681–691 | published |
 | tain-054 | The Muster Goes On | Windisch pp. 691–699 | established |
-| tain-055 |  | Windisch pp. 699–709 | todo |
-| tain-056 |  | Windisch pp. 711–723 | todo |
-| tain-057 |  | Windisch pp. 725–737 | todo |
-| tain-058 |  | Windisch pp. 739–751 | todo |
+| tain-055 | Three Poems in the Night | Windisch pp. 699–709 | established |
+| tain-056 | The Mist on the Plain | Windisch pp. 711–723 | established |
+| tain-057 | The First Company | Windisch pp. 725–737 | established |
+| tain-058 |  | Windisch pp. 737–751 | todo |
 | tain-059 |  | Windisch pp. 753–769 | todo |
 | tain-060 |  | Windisch pp. 771–785 | todo |
 | tain-061 |  | Windisch pp. 787–799 | todo |

@@ -4585,3 +4585,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: al-masjida, the first word after the gap, has a guessed case; yaḥrusūna may have had its object on the lost page; يصنع is passive yuṣnaʿu, with yaṣnaʿu named in the note; al-ʿAqaba is a halt on the Mecca road, which one is not said.
 - `title` is that of the second tale, from the running title of p. 580, because its own heading is lost.
 - Nothing waits on the owner. Night 482 (from P1490L14) is next.
+
+## Night 482 (P1490L14–P1493L09, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), all in verse, each seen again on a zoom of the scan: P1492L05 فاليسه, read فانيسه; P1492L07 وبفضلة, read وبفضله; P1492L16 وتراج, read وتراح (pointed turāḥu; the print has an a on the t).
+- Kept as printed: P1490L18 حرمته (good Arabic, though Night 481 has حرمت), and the wrong vowels of the two poems, each in the note or its gloss.
+- Our readings: ʿaṭṭala al-jabbāru, ‘the tyrant comes to nothing’, though the print’s verb is active; bi-faḍlihi in the sixth couplet is the poor man’s, not God’s; al-madīna is Medina; junūd, of the sage, is ‘followers’.
+- `title` is that of the new tale, Ḥāsib Karīm al-Dīn (running title of p. 583); keep the name in the nights that follow.
+- Nothing waits on the owner. Night 483 (from P1493L10) is next.

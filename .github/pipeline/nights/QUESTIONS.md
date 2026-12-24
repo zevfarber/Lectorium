@@ -5044,3 +5044,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: aḥraqa qalbahu, active (uḥriqa qalbuhu is as possible); the vowels of Qarmūs and Shahlān have no source.
 - The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common particles were read only in part.
 - Nothing waits on the owner. Night 526 (P1583L13) is next.
+
+## Night 526 (P1583L13–P1585L11, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- No misprint corrected: P1584L15 لم, listed as a likely misprint, is ام in the second copy (archive corrected the same day). Kept as printed: P1585L09 لاقلّ من فيهم, read li-aqalli man fīhim, ‘the least of those among them’.
+- Our readings, no dictionary checked: urkibahā as a passive (P1583L19); ʿāṣūna ʿalā, ‘rebels against’ (P1585L01). zabarjad is ‘chrysolite’, as elsewhere in the glossary; Johnson gives emerald or topaz.
+- The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common particles were read only in part.
+- Nothing waits on the owner. Night 527 (P1585L12) is next.

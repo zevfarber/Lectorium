@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 15:58 UTC_
+_Last changed: 2026-12-24 16:00 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -32,7 +32,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Kalīla and Dimna** (`kalila`) — WORKING NOW: 35 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 37 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 51 of 104 parts published
-- **The Poetic Edda** (`poetic-edda`) — waiting in line: 29 of 30 parts published
+- **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — waiting in line: 1 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 3 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 0 of 70 parts published
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 536 nights published. Last log line: 2026-12-24T15:56Z (unattended, extra transcribing run) · PDF 1642–1649 (pp. 1620–1627, vol. 3 pp. 11–18) · 179 lines, no verse · Tesseract draft corrected on ou
+- **The Thousand and One Nights** — in progress: 537 nights published. Last log line: 2026-12-24T15:56Z (unattended, extra transcribing run) · PDF 1642–1649 (pp. 1620–1627, vol. 3 pp. 11–18) · 179 lines, no verse · Tesseract draft corrected on ou
 
 ## Not on any queue, not finished
 
@@ -131,6 +131,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Navajo | The Story of an Orphan (Navajo) | 5 |
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
+| Old Norse | The Poetic Edda | 30 |
 | Old Persian | The Behistun Inscription of Darius | 23 |
 | Old Spanish | The Song of the Cid | 51 |
 | Pali | The Dhammapada | 27 |

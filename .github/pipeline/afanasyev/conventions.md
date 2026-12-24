@@ -228,3 +228,5 @@ House renderings added 2026-12-24 (no. 11 of Part V): Ѳома Беренник�
 House renderings added 2026-12-24 (no. 12 of Part V, Ukrainian): золоты постольци, серебраны волока "golden shoes and silver laces"; Проминявъ за … "I swapped it for …", Проминяй мини "Swap me"; у Бога "With God"; пастухъ "horse-herd" / "shepherd"; чередникъ "the herdsman"; дидусю "my dear old man", старенька "my dear old wife"; пилъ "the sleeping bench"; коробейникъ "pedlar".
 
 House renderings added 2026-12-24 (no. 13 of Part V, for all its parts): Правда "Truth", Кривда "Falsehood" (men in the first telling); жить правдою / кривдою "live by truth / by falsehood"; много-ль, мало-ль "a long way or a short"; жаръ-цвѣтъ "the fire-flower"; чертенята "little devils"; заварить кашу "cook up porridge" (‘stir up trouble’, in the note); лядащій "sorriest".
+
+House renderings added 2026-12-24 (no. 13 of Part V, second telling): Правда, Кривда are "she" here; писарь "the clerk"; невѣрная сила "the powers of evil"; на́большой "the chief"; въ самую полночь "on the stroke of midnight".

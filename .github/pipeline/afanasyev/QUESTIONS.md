@@ -703,3 +703,8 @@
 - Uncertain: whether человѣка in «Я сомустилъ человѣка убить» (23) is the man incited or the victim (the note gives both); the stress of палей.
 - Kept as printed: «пока ни забьютъ» (22), «сколь не далече» (9), with notes.
 - General knowledge, not looked up: the hollow under the stove (17), the church ban on cousins marrying (21), the fern flower (25), Kireevsky’s dates (37).
+
+## 2026-12-24 · pravda-i-krivda-b (no. 13, second telling) published
+- Uncertain: the sense of «ушла — куда знала» (16), taken as ‘went where she would’.
+- Kept as printed: Truth, feminine throughout, is given the tsar’s daughter (30), with a note.
+- General knowledge, not looked up: bogs as the home of devils (18), the end of spirits’ power at cockcrow (25), the village clerk (4).

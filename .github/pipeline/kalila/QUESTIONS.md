@@ -23,3 +23,4 @@
 - 2026-12-24 · kalila-028 · Left alone though doubtful: 140.10 فتواعدها for فتوعّدها; 140.14 هواء for هوى; 142.10–11 وانّ محالك هذا ينفعك, where a negative may be missing. Decided meanwhile: the print is kept, and the notes say so.
 - 2026-12-24 · kalila-030, 031 · Misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 151.9 رجائ → رجائى; 153.13 والمسئون → والمسيئون; 154.15 والبالايا → والبلايا; 156.6 حطوة → حظوة; 158.11 القيامه → القيامة.
 - 2026-12-24 · kalila-030, 031 · Left alone though doubtful: 151.2 وقالوا وقال; 154.14 والقليلوا; 158.7 تزيين. Decided meanwhile: the print is kept, and the notes say what it may have been.
+- 2026-12-24 · kalila-028 · Sense not settled: 142.13 العلمآء منكم من قضى حاجته فيه. Decided meanwhile: translated as a push to the company to finish with Dimna, with the doubt in the note.

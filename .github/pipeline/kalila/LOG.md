@@ -75,3 +75,6 @@ zoom except 136.4, 137.5, 138.2, 138.4; the glossary and most notes were read in
 2026-12-24 · kalila-029, 030, 031 · ESTABLISHED · two blind readings each from the page images; compared by script, 5 lines differ (151.9, 153.1, 153.3, 154.15 in 030; 158.11 in 031), settled on fresh crops with the doubts; the pages were not gone over a third time.
 029 = 144.13–150.4 (from the pinned end of 028), 030 = 150.4–155.5, 031 = 155.5–159.7 (end of the chapter); pages in parts.json changed to match.
 Unsure: 147.1 فاتاهم (blot), 152.8 تلمنى (run together), 154.14 وبخطائها (place of the hamza). In emend.json: 150.5, 155.1 from the edition's list; 151.9, 153.13, 154.15, 156.6, 158.11 ours.
+2026-12-24 · kalila-028 · PUBLISHED · de Sacy pp. 139.5–144.13 · 69 units, 329 new glossary entries, 16 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet glosser).
+Pass 1: 1 medium and 5 low in the units, 10 medium and 6 low in the glossary; pass 2: 1 low; none in the Arabic. Not checked: any dictionary; no word at a larger zoom; the glossary and the notes were read in full once, not twice.
+Doubt stated: متراى (139.12), فتواعدها (140.10), هواء (140.14), وانّ محالك (142.10), the mother's words on the learned (142.13), الغلطة (143.3), امرت به لوقته (144.4), يدافع بذنب (144.6), the vowels of Jawwāsh (144.8).

@@ -25,12 +25,12 @@
 | egils-saga-019 | The painted ship | chapters 34–36, pp. 103–109 | published |
 | egils-saga-020 | The axe from the king | chapters 37–39, pp. 109–115 | published |
 | egils-saga-021 | Egill at play | chapters 40–41, pp. 115–121 | published |
-| egils-saga-022 |  | chapters 42–44, pp. 121–127 | todo |
-| egils-saga-023 |  | chapter 45, pp. 127–130 | todo |
-| egils-saga-024 |  | chapter 46, pp. 130–135 | todo |
-| egils-saga-025 |  | chapters 47–48, pp. 135–140 | todo |
-| egils-saga-026 |  | chapters 49–50, pp. 140–145 | todo |
-| egils-saga-027 |  | chapters 51–52, pp. 145–152 | todo |
+| egils-saga-022 | The feast on Atley | chapters 42–44, pp. 121–127 | established |
+| egils-saga-023 | The search for Egill | chapter 45, pp. 127–130 | established |
+| egils-saga-024 | A raid in Kúrland | chapter 46, pp. 130–135 | established |
+| egils-saga-025 | Lund and the jarl’s feast | chapters 47–48, pp. 135–140 | established |
+| egils-saga-026 | Eyvindr skreyja; the king of England | chapters 49–50, pp. 140–145 | established |
+| egils-saga-027 | War in England | chapters 51–52, pp. 145–152 | established |
 | egils-saga-028 |  | chapters 53–54, pp. 152–158 | todo |
 | egils-saga-029 |  | chapter 55, pp. 158–165 | todo |
 | egils-saga-030 |  | chapter 56 (part 1 of 3), pp. 165–170 | todo |

@@ -12,13 +12,13 @@
 | prose-edda-06 | The life of the tree and the halls of heaven | pp. 33–38 | published |
 | prose-edda-07 | Odin’s names, Thor, Baldr and Njörðr | pp. 38–44 | published |
 | prose-edda-08 | The gods, from Freyr to Loki | pp. 44–49 | established |
-| prose-edda-09 |  | pp. 49–54 | todo |
-| prose-edda-10 |  | pp. 54–62 | todo |
-| prose-edda-11 |  | pp. 62–67 | todo |
-| prose-edda-12 |  | pp. 68–73 | todo |
-| prose-edda-13 |  | pp. 74–78 | todo |
-| prose-edda-14 |  | pp. 79–83 | todo |
-| prose-edda-15 |  | pp. 84–88 | todo |
+| prose-edda-09 | The binding of the wolf | pp. 49–54 | established |
+| prose-edda-10 | The goddesses, Freyr and Gerðr, and the feast in Valhalla | pp. 54–61 | established |
+| prose-edda-11 | The goat, the doors of Valhalla and the builder of the wall | pp. 61–68 | established |
+| prose-edda-12 | Thor’s goats and the giant in the forest | pp. 68–75 | established |
+| prose-edda-13 | The contests at Útgarðr | pp. 75–82 | established |
+| prose-edda-14 | Útgarða-Loki tells the truth | pp. 82–85 | established |
+| prose-edda-15 |  | pp. 85–89 | todo |
 | prose-edda-16 |  | pp. 89–94 | todo |
 | prose-edda-17 |  | pp. 95–99 | todo |
 | prose-edda-18 |  | pp. 100–107 | todo |

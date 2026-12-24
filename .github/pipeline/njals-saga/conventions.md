@@ -171,6 +171,13 @@ Record: `../text-sources.json`.
 | útibúr | storehouse |
 | þjófsnautr | thief's-partner (`l`); thief's partner (`i`) |
 | kinnhestr | cheek-horse (`l`); slap in the face (`i`) |
+| ostkista | cheese-chest (`l`); cheese mould (`i`) |
+| ofreflismaðr | overpowering-man (`l`); powerful man (`i`) |
+| vinsæll / óvinsæll | friend-blessed / un-friend-blessed (`l`); well liked / not liked (`i`) |
+| skipa um | arrange about (`l`); decide, act as arbitrator (`i`) |
+| víkja máli undir e-n | turn a case under (`l`); leave a case to (`i`) |
+| mannamunr | man-difference (`l`); difference between men (`i`) |
+| engavinr | bosom-friend |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

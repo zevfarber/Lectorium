@@ -27,10 +27,10 @@
 | tain-021 | Etarcomol Goes to Look | Windisch pp. 231–255 | published |
 | tain-022 | Nath Crantail | Windisch pp. 255–263 | published |
 | tain-023 | The Bull Is Taken | Windisch pp. 265–275 | established |
-| tain-024 |  | Windisch pp. 275–289 | todo |
-| tain-025 |  | Windisch pp. 291–305 | todo |
-| tain-026 |  | Windisch pp. 307–321 | todo |
-| tain-027 |  | Windisch pp. 323–335 | todo |
+| tain-024 | The Death of Cúr | Windisch pp. 275–289 | established |
+| tain-025 | Fer Báeth and Láríne | Windisch pp. 291–307 | established |
+| tain-026 | Lóch at the Ford | Windisch pp. 307–321 | established |
+| tain-027 | The Morrígan Healed | Windisch pp. 323–337 | established |
 | tain-028 |  | Windisch pp. 337–349 | todo |
 | tain-029 |  | Windisch pp. 351–371 | todo |
 | tain-030 |  | Windisch pp. 373–385 | todo |

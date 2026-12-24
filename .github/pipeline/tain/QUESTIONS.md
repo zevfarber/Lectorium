@@ -20,3 +20,5 @@
   Decided meanwhile: left out, like the marginal variant on p. 217 that he gives only in his notes; the units’ notes mention them. Nothing needed from you.
 - 2026-12-24, tain-023 (p. 265): the print has three points in one sentence, where the manuscript makes no sense to Windisch.
   Decided meanwhile: shown as “…”, not filled from another copy; the note will say so. Nothing needed from you.
+- 2026-12-24, tain-025 and tain-026 (pp. 299–317): the Book of Leinster breaks off here, and Windisch fills the gap from the Stowe copy, in later spelling. On p. 317 he gives the wounding of Lóch twice, from both copies, the second time in brackets.
+  Decided meanwhile: the Stowe text stays in its own spelling; the bracketed second wording is left out and the unit’s note will mention it. Nothing needed from you.

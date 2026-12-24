@@ -396,6 +396,21 @@ Record: `../text-sources.json`.
 | skilgetinn | lawfully begotten (`l`); born in marriage (`i`) |
 | lǫgeggjan | law-egging (`l`); the law's own urging (`i`) |
 | Sámsstaðir | as in the Norse; explained in the note |
+| veiðr (of a man) | hunting (`l`); game (`i`) |
+| við enn sétta mann | with the sixth man (`l`); with five others (`i`) |
+| afroð | payment (`l`); heavy price (`i`) |
+| heraðssekr | district-outlawed (`l`); an outlaw from the district (`i`) |
+| telja á | reproach |
+| siðaskipti / átrúnaðr | change of faith / belief |
+| Vestrlǫnd | the West-lands (`l`); the western lands (`i`) |
+| Hjaltland | Hjaltland (`l`); Shetland (`i`) |
+| Þangbrandr | as in the Norse |
+| Úlfr enn skjálgi, Hǫgni enn hvíti | Úlfr the Squinter, Hǫgni the White |
+| Hjǫrleifr enn kvennsami | Hjǫrleifr the Woman-Lover |
+| Hallr af Síðu | Hallr of Síða |
+| fylgjuengill | attendant-angel (`l`); guardian angel (`i`) |
+| hjú | household |
+| Rimul, Gaulardalr, Berunes, Þváttá, Álptafjǫrðr | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

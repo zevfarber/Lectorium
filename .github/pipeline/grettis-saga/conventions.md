@@ -31,6 +31,17 @@ Record: `../text-sources.json`.
 | Geirmundr heljarskinn | Geirmundr Hel-Skin |
 | Eyvindr austmaðr | Eyvindr East-Man (note: a man from the east) |
 | Hallvarðr súgandi | Hallvarðr Súgandi (left; its sense is uncertain) |
+| Ófeigr grettir | Ófeigr Grettir (left; the note explains) |
+| Ǫlvir barnakarl | Ǫlvir Children's-Man |
+| Óleifr breiðr | Óleifr Broad (`l`), the Broad (`i`) |
+| Þormóðr skapti | Þormóðr Skapti (left) |
+| Þorbjǫrn laxakarl | Þorbjǫrn Salmon-Man |
+| Álfdís en barreyska | Álfdís the Barra-Woman |
+| Ketill enn einhendi | Ketill the One-Handed |
+| Ásmundr skegglauss | Ásmundr Beardless (`l`), the Beardless (`i`) |
+| Ǫndóttr kráka | Ǫndóttr Crow |
+| Kolbjǫrn sneypir | Kolbjǫrn Sneypir (left; its sense is uncertain) |
+| Helgi enn magri | Helgi the Lean |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
 
@@ -46,3 +57,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | stafnbúi | stem-dweller | stem-man |
 | sǫx | the bows | the bows |
 | óvígr | un-fighting | out of the fight |
+| hersir | hersir | hersir (note: local chieftain in Norway) |
+| landvǫrn | land-defence | the defence of the country |
+| ór helju heimta | fetch out of Hel | get back from the dead |
+| lausafé | movable-property | movable goods |
+| gefa heiman | give from home | give as a dowry |
+| sitja í festum | sit in betrothal | be betrothed |
+| mágr | in-law | kinsman by marriage |

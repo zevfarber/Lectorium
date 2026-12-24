@@ -4917,3 +4917,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - A shadda set beside its letter is given to the letter that carries it (دقّه, عليّ, نبيّ, اليّ, وكّلت, تسودّ).
 - Words set without a visible gap are joined, as before (طائفافى, بماجرى, السعيدان, قداقبل, وارادان, ياسيدي, اثراوادرك, ماجرى, ياحاسب, اودّلو, لوكنت, ولارأيتها, يأتينابها, ولمافرغ). شهر زاد is archived spaced. The signature at the foot of p. 1599 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 514 (P1558L14–P1560L12, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Corrected (emend.json, two entries for one misplaced letter): P1560L10 والذي فقك, read الذي وفقك, as P1560L15 prints it. Zoomed at 510 ppi: the wāw stands before الذي in the print.
+- Read once against the page images at 170 ppi. Also zoomed: بايّ (P1558L19), الكراني (P1558L21), وَنزلوا (P1559L16), ومازالوا (P1559L20), جمعتِ (P1560L10), الأٰخر (P1560L08), all as archived.
+- The meadow الكراني: the consonants are clear; the vowels, al-Karānī, are a guess, and the place is not identified (note). If a source for the name turns up, the text, the notes and the glossary of Night 514 change together.
+- Kept as printed: عرفوا without an object (P1559L16, note); الكأسات beside الكاسات (note); the closed-up words.
+- Qurʾān 27:16 and 37:60 were looked up by the drafter; the reviewer knew the verses but did not look them up again.
+- Glossary, older entries put right: intashara was called Form VII in four entries (فانتشر, وانتشرت, وانتشرله, انتشرت); it is Form VIII.
+- Nothing waits on the owner. Night 515 (P1560L13) is next.

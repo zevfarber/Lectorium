@@ -141,5 +141,11 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | stafr, stafir (runes) | stave, staves | letter, letters |
 | lyngfiskr | heath-fish | heath-fish |
 | samvista | life-together | life together |
+| fyrir (of a dream) | for | mean |
+| vargshár | wolf's-hair | wolf's hair |
+| úlfshugr | wolf's-mind | wolf's mind |
+| hamr | shape | shape |
+| hásæti | high-seat | high seat |
+| skǫrungr (a woman) | outstanding-person | fine and strong-minded woman |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

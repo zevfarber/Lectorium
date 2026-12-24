@@ -373,3 +373,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | Oenḟer Aife | the-One-Man of-Aífe | the One Man of Aífe |
 | fadbaigid | strips | strips |
 | gat im ganem | a-withe about sand | a withe tied round sand |
+| Cluchi cach gáine cach, go roich Fer diad issin n-áth | a-game each, a-sport each, till came Fer Diad into-the ford | A game was each, a sport was each, till Fer Diad came into the ford |
+| tri díríme na tána | three uncountable-things of-the Cattle-Raid | three uncounted things of the Cattle-Raid |
+| cró cotaig; cath cró | fold of-covenant; battle-fold | a fold of covenant; the battle-fold |
+| aided | violent-death | death |

@@ -59,6 +59,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Kirjálar, Kirjálaland | Kirjálar, Kirjálaland (note: Karelia) |
 | Kilir | Kilir (note: “the Keels”) |
 | Vefsni | Vefsnir |
+| Vágum | Vágar (note: in the Lofoten islands) |
+| Hǫrðalandi | Hǫrðaland |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -144,3 +146,14 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | óvinr | un-friend | enemy |
 | róg, rœgja | slander | slander |
 | hlutskipti | share, share-dealing | (share of the) spoils |
+| hafa fyrir sǫnnu | have for true | hold guilty |
+| komaz at keyptu | come at bought | pay dearly for it |
+| nafngipt | name-gift | title |
+| sveit, sveitungi | company, company-man | company; my men |
+| láta af hendi | let from hand | give up |
+| kasta eigu sinni á | cast ownership his on | take possession of |
+| frelsingi | freedman | freedman |
+| sýslumaðr | stewardship-man | (king's) officer |
+| fjárdráttr | property-drawing | carrying off wealth |
+| knǫrr, kaupskip | cargo-ship, trade-ship | trading ship |
+| halda til njósn | hold to spying | have a watch kept |

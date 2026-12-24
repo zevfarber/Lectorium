@@ -96,11 +96,11 @@
 | shiva-purana-090 |  |  | published |
 | shiva-purana-091 |  |  | published |
 | shiva-purana-092 |  |  | established |
-| shiva-purana-093 |  |  | todo |
-| shiva-purana-094 |  |  | todo |
-| shiva-purana-095 |  |  | todo |
-| shiva-purana-096 |  |  | todo |
-| shiva-purana-097 |  |  | todo |
+| shiva-purana-093 |  |  | established |
+| shiva-purana-094 |  |  | established |
+| shiva-purana-095 |  |  | established |
+| shiva-purana-096 |  |  | established |
+| shiva-purana-097 |  |  | established |
 | shiva-purana-098 |  |  | todo |
 | shiva-purana-099 |  |  | todo |
 | shiva-purana-100 |  |  | todo |

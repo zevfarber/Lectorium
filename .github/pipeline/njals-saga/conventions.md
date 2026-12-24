@@ -505,6 +505,18 @@ Record: `../text-sources.json`.
 | Burstakollr | Bristle-Head |
 | jarðarmen | earth-necklace (`l`); strip of turf (`i`) |
 | framkvæmdarmaðr | man-of-action (`l`); a man who gets much done (`i`) |
+| Hafr enn auðgi | Hafr the Rich |
+| Eiríkr ǫrðigskeggi | Eiríkr Bristle-Beard |
+| Ásbjǫrn Myrkárskalli | Ásbjǫrn Myrká-Baldhead |
+| Eydís járnsaxa | Eydís Iron-Knife |
+| mjólki | milk-drinker (`l`); milksop (`i`) |
+| Þorkell hákr | Þorkell hákr (`l`); Þorkell Hákr (`i`): not translated, explained in the note |
+| Sørkvir karl | Sørkvir old-man (`l`); Sørkvir the Old (`i`) |
+| illmæli | slander |
+| finngálkn | finngálkn (not translated; the note explains) |
+| lokhvíla | lock-bed (`l`); bed-closet (`i`) |
+| Skagfirðingar, Mǫðrvellingar, Ljósvetningar | the-… (`l`); the people of Skagafjǫrðr, of Mǫðruvellir, of Ljósavatn (`i`) |
+| Goðdalir, Sóknardalr, Jamtaskógr, Bálagarðssíða, Aðalsýsla | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

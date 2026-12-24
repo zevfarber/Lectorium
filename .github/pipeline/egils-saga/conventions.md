@@ -69,6 +69,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | á Eyri, Eyrarfloti | Eyrr, the Eyrr fleet |
 | í Víkinni, í Vík | the Vík |
 | Bera, Yngvarr | Bera, Yngvarr |
+| Skarnssund, Beitsjór, Eldueið | as in the Norse; explained in the note |
+| Álǫst | Álǫst (the island of Sandnes) |
+| Fiðr / Finnr enn skjálgi | Fiðr / Finnr the Squinter (one man, two forms of the name) |
+| Eyvindr skáldaspillir | Eyvindr Skald-Spoiler |
+| Sighvatr rauði | Sighvatr the Red |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -180,3 +185,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | vel at sér gǫrr | well at himself made | accomplished |
 | hálft annat hundrað | half the-second hundred | a hundred and fifty (note: 180 in long hundreds) |
 | temja við skaplyndi sitt | tame to temper his | train to his own temper |
+| fararmungát | journey-ale | ale for his farewell |
+| slá mannhring | strike a man-ring | draw a ring of men round |
+| skjaldborg | shield-fort | shield-wall |
+| láta skeika at skǫpuðu | let swing by the-shaped | let things go as they are fated to |
+| nauðungarsætt | need-settlement | forced settlement |
+| húsfreyja | housewife | mistress of the house |
+| bautasteinn | memorial-stone | memorial stone |
+| málstofa | speech-room | council room |

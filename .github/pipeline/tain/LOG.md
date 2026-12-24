@@ -74,3 +74,4 @@
 - 2026-12-24 · tain-033 published (78 units, 176 new forms) · reviewed by one helper, two passes; 3 wrong and 5 imprecise places and 3 glossary entries corrected, 20 known forms broadened; validator PASS; no audio.
 - 2026-12-24 · tain-034 published (33 units, 149 new forms) · reviewed by one helper, two passes; 3 wrong and 7 imprecise places and 1 glossary entry corrected, 4 known forms broadened; validator PASS; no audio.
 - 2026-12-24 · tain-035 published (36 units, 147 new forms) · the text went to main (97231ce6ba) before its review record existed; reviewed again afterwards by one other helper, one full pass; 3 small places and 3 glossary entries corrected (review.md); validator PASS; no audio.
+- 2026-12-24 · tain-036 published (39 units, 112 new forms) · reviewed by one helper, one full pass, on a draft with an earlier reviewer’s unrecorded corrections in it; 6 small places and 6 glossary entries corrected (review.md); validator PASS; no audio.

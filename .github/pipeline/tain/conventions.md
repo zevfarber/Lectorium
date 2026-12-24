@@ -418,3 +418,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | carpdech n-imrindi | of-chariot-fighters bristling-with-points | chariot-fighters, bristling with points |
 | issin matin-sea mon airther | in-the morning-this about-the morrow | on this morning that is coming |
 | Feidilmid Nóchruthach | Feidlimid Nine-shaped | Feidlimid of the Nine Shapes |
+| glaschéo; cíach; fánglenn | grey-mist; mist; steep-glen | grey mist; mist; steep glen |
+| tulmoṅga maige Mide | the-forehead-hairs of-the-plain of-Meath | the forelocks of the plain of Meath |
+| Act ciatberam-ni and-so | but though-say-we-we here | but whatever we say here |
+| rímechlach / primechlach | chief-messenger | the chief of the messengers |
+| acallaim Ulad | addressing of-the-Ulstermen | to talk with the men of Ulster (meeting them in battle) |

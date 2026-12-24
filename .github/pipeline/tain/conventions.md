@@ -146,3 +146,5 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | síd | síd | síd (left in Irish) |
 | Mane (print) | Maine | Maine |
 | lorg | troop | troop |
+| place-names (the route, 005) | the clear parts translated; a name whose meaning is uncertain stays Irish | the Irish name (English only for the Shannon, Slane, north and south) |
+| Slechta | the-Hewings | Slechta, the Hewings |

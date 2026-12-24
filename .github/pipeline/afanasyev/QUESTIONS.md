@@ -756,3 +756,7 @@
 
 ## 2026-12-24 · rasskazy-o-mertvetsakh-c (no. 30 c) published
 - Uncertain: «пора домой идти?» (8), whose question mark is kept as printed; the stress of пьютъ-гуляютъ as a pair, taken from its two verbs.
+
+## 2026-12-24 · rasskazy-o-mertvetsakh-d (no. 30 d) published
+- Uncertain: the stress of добудится (27) and of the noun in на отмашъ (46).
+- General knowledge, not looked up: aspen as the wood with power over the dead (35), the староста as an elected head (63), the грошъ as half a kopeck (47).

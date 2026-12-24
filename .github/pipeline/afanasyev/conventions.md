@@ -274,3 +274,5 @@ House renderings added 2026-12-24 (no. 49 of Part V): Сосватанныя д�
 House renderings added 2026-12-24 (no. 50 of Part V): Дока на доку "One Master Against Another"; колдунъ "the sorcerer"; поѣздъ "the wedding train", поѣзжане "the wedding party"; гдѣ ни взялася "from out of nowhere" (`l` ‘where-ever it took itself’); усомъ не мигнетъ "never turned a hair"; Не дури "No tricks"; страхи напускать "send terrors"; законъ принимать "be married" (`l` ‘receive the law’).
 
 House renderings added 2026-12-24 (no. 51 of Part V): Двѣ доли "Two Lots in Life"; Счастье "Luck" (it), Доля "Lot"; Горе "Misery" (it, as in no. 34); мой верхъ "the last word ought to be mine" (`l` ‘my top’); мѣщане "townsman" (the lower order of townspeople); записаться въ купцы "be entered as a merchant"; до послѣдней нитки "down to the last thread".
+
+House renderings added 2026-12-24 (no. 52 of Part V): Дуракъ и береза "The Fool and the Birch Tree"; землякъ "neighbour" (`l` ‘countryman’); простота! "you simpleton!"; завтраками подчивать "feed on tomorrows"; дьячокъ "sexton"; Сказкѣ конецъ, а мнѣ меду корецъ "The tale has its end, and I have a dipper of mead".

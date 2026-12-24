@@ -813,3 +813,5 @@
 - 2026-12-24 · doka-na-doku (no. 50), provisional: the English title “One Master Against Another” (дока is a master of his trade, in Dahl at times a wizard); «чѣмъ будетъ сухари грызть» is taken as impersonal, ‘what will there be to gnaw rusks with’.
 
 - 2026-12-24 · dve-doli (no. 51), provisional: the English title “Two Lots in Life”; Счастье as a person is “Luck” in the tale, while Доля in the print’s footnote is “Lot”; «деньгя» (p. 229) is taken as a misprint for деньги, the letter being blotted.
+
+- 2026-12-24 · durak-i-bereza (no. 52), decided meanwhile: the question mark in «и тотъ худой?» (p. 230) and the missing closing quotation mark after «посмотри!» are kept as printed; «нріѣхали» (p. 231) is taken as a misprint, though a clogged п is not excluded; несполна́ as one word was not found in the dictionaries consulted.

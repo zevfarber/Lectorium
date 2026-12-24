@@ -184,6 +184,14 @@ Record: `../text-sources.json`.
 | kveða upp | say up (`l`); speak out (`i`) |
 | mannfýla | man-foulness (`l`); filthy wretch (`i`) |
 | gera til saka við | do to offences against (`l`); do wrong to (`i`) |
+| Dalr, Geilastofnar | as in the Norse |
+| bleikálóttr | pale-dun-striped (`l`); dun with a dark stripe (`i`) |
+| smalamaðr | shepherd |
+| Ǫlvisnautr | Ǫlvir's-Gift (`l`); Ǫlvir's Gift (`i`) |
+| ríða á e-n ofan | ride on someone down (`l`); ride someone down (`i`) |
+| orðsjúkr | word-sick (`l`); touchy about words (`i`) |
+| eiga hendr sínar at verja | have one's hands to defend (`l`); have to defend oneself (`i`) |
+| þykkja mikit fyrir | seem much before (`l`); find hard, a burden (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

@@ -27,3 +27,5 @@ The dates of Bragi and Þjóðólfr, Mälaren and Vänern, Hvinir, Múspell in t
 u8 (óðla with auka, as the editor's prose order seems to have it), u16 (the print has léku, the editor's explanation létu: the note says so; QUESTIONS.md), u25 (höfðingja þeira, two readings given), u32 (`say` neuter ordinals, with nafn), u47 (valtíva with sól or with sverði), u58 (trúi þér with two accusatives). The misprint note stands at unit 49 (Elivágar).
 Compounds in f-: ásafólk and ófœrr are in the LEXICON additions; mannfólkit, framaverka and fjölkunnigr were run through norse_g2p.ipa and are right.
 Build: 63 units. Validator: PASS.
+
+Correction after publication, 2026-12-24 (another helper): the “about” row above was wrong. Vafþrúðnismál is not in the library (checked in stories.json); the about now names Völuspá and Hávamál only. Rebuilt, validator PASS.

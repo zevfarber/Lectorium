@@ -5498,3 +5498,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a dictionary: nashʾa for nashwa (P1666L23); yanhazu, “jogs” (P1667L04, note); tuqawwī rather than taqwā (P1666L21).
 - No advisory: nobody is killed in this night. The old man’s fouling of Sindbad is translated in full.
 - Nothing waits on the owner.
+
+## Night 558 (P1667L09–P1671L09, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more; a stray quotation mark was removed from one literal line, the English was not changed. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed, except five that the build listed.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1669L17 يستعين, P1670L16 عتدك, P1671L01 فبنيما, so in both, corrected in the text and given in the notes; P1669L07 بين, its dots run together in both, kept (note).
+- Not confirmed: arfaqa, “to put in the company of” (vowels supplied, no dictionary opened); the geography in the note on bilād al-sūdān is general knowledge; what is to be sold and what kept at P1670L13–L16 (note).
+- Advisory set by the publisher, in the manner of Nights 551, 553 and 554: Sindbad kills the sleeping old man with a stone (unit 4). Nothing is skipped.
+- Nothing waits on the owner.

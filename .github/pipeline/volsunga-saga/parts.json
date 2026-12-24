@@ -10,7 +10,7 @@
    "seq": 1,
    "pages": "149–152",
    "cite": "chapters 1–2, pp. 149–152",
-   "words": 1118,
+   "words": 1083,
    "starts": "at the start of chapter 1 on p. 149",
    "ends": "at the end of chapter 2, just before chapter 3 on p. 152",
    "chapters": [
@@ -19,14 +19,17 @@
    ],
    "file": "volsunga-saga-01.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "From Sigi to Vǫlsungr",
+   "closing": "en leggrinn stóð niðr í hǫllina, ok kǫlluðu þeir þat barnstokk.",
+   "sha256": "16ef459941062c298e27e130d5b825cf48a6d99f97a8f5823dc32d2ce34c7bc4"
   },
   {
    "id": "volsunga-saga-02",
    "seq": 2,
    "pages": "152–156",
    "cite": "chapters 3–5, pp. 152–156",
-   "words": 1270,
+   "words": 1677,
    "starts": "at the start of chapter 3 on p. 152",
    "ends": "at the end of chapter 5, just before chapter 6 on p. 156",
    "chapters": [
@@ -36,14 +39,18 @@
    ],
    "file": "volsunga-saga-02.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The sword in the tree",
+   "closing": "ok hafi hón brugðit á sik þessu líki fyrir trollskapar sakir ok fjǫlkyngi.",
+   "after": "en leggrinn stóð niðr í hǫllina, ok kǫlluðu þeir þat barnstokk.",
+   "sha256": "5624a04d8e6494f5ef0cec44940a80f6115f3db4d3ade19a95ec4c8f718acb91"
   },
   {
    "id": "volsunga-saga-03",
    "seq": 3,
    "pages": "156–158",
    "cite": "chapters 6–7, pp. 156–158",
-   "words": 778,
+   "words": 824,
    "starts": "at the start of chapter 6 on p. 156",
    "ends": "at the end of chapter 7, just before chapter 8 on p. 158",
    "chapters": [
@@ -52,7 +59,11 @@
    ],
    "file": "volsunga-saga-03.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The house under the ground",
+   "closing": "en eigi hlýddi honum at eta þat né drekka.",
+   "after": "ok hafi hón brugðit á sik þessu líki fyrir trollskapar sakir ok fjǫlkyngi.",
+   "sha256": "1e155c98166c23d061b762df5f7af92d3c25480f0ea7ec03fdd1e43fff40bc46"
   },
   {
    "id": "volsunga-saga-04",
@@ -67,7 +78,8 @@
    ],
    "file": "volsunga-saga-04.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "en eigi hlýddi honum at eta þat né drekka."
   },
   {
    "id": "volsunga-saga-05",

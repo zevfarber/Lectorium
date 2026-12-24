@@ -4,9 +4,9 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| volsunga-saga-01 |  | chapters 1–2, pp. 149–152 | todo |
-| volsunga-saga-02 |  | chapters 3–5, pp. 152–156 | todo |
-| volsunga-saga-03 |  | chapters 6–7, pp. 156–158 | todo |
+| volsunga-saga-01 | From Sigi to Vǫlsungr | chapters 1–2, pp. 149–152 | established |
+| volsunga-saga-02 | The sword in the tree | chapters 3–5, pp. 152–156 | established |
+| volsunga-saga-03 | The house under the ground | chapters 6–7, pp. 156–158 | established |
 | volsunga-saga-04 |  | chapter 8 (part 1 of 2), pp. 158–160 | todo |
 | volsunga-saga-05 |  | chapter 8 (part 2 of 2), pp. 160–163 | todo |
 | volsunga-saga-06 |  | chapter 9, pp. 163–166 | todo |

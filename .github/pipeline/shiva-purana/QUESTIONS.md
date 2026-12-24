@@ -306,3 +306,6 @@
   v. 50 published धर्मे, read धर्मं: the mark over र्म is shorter than the one in तद्धर्मे (v. 51, same line), but the line is flattened. Less certain.
   v. 61 published प्राप्स्यमि, read प्राप्स्यसि with a worn स. Less certain; the letter does look like म.
   Suggested: look at vv. 14 and 10 once more on the leaf, correct the established text and the two notes, and rebuild. Left for a decision, because the part is published and was not this firing's to rebuild.
+- 2026-12-24 · shiva-purana-071 (Sṛṣṭi 11), vv. 24 and 63, and shiva-purana-072 (Sṛṣṭi 12), v. 9: single half-lines with their own numbers in the print. The printed numbers are kept and each half-verse is set on two lines (as in 028 v. 24). No word is moved. 072 v. 8 repeats a half-line of v. 7; it is kept.
+- 2026-12-24 · shiva-purana-072 (Sṛṣṭi 12), v. 82: तिष्ठे° is read, not तिष्टे°; the two readers differed and the letter is worn, so it is not quite certain. Look at it again when the part is drafted.
+- 2026-12-24 · shiva-purana-071 and 072: leaves n0146–n0152 were read from page images fetched from archive.org, because the repository's own copies had not arrived. Compare when they do.

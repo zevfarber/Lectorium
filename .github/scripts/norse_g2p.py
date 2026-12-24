@@ -38,7 +38,7 @@ LEXICON = {"mannfalli": "ˈmanfalɪ", "veiðifǫngin": "ˈvaɪðɪfɔŋgɪn", "h
            "fjárfari": "ˈfjaːrfarɪ", "útanferð": "ˈutanfɛrð",
            "mannfall": "ˈmanfal", "staðfestaz": "ˈstaðfɛstats",
            "vinfengi": "ˈvɪnfɛŋgɪ",
-           "sigfússon": "ˈsɪgfusɔn", "sigfússynir": "ˈsɪgfusʏnɪr", "eggjanarfífl": "ˈɛgjanarfiːfl", "áfátt": "ˈaːfaːt", "klyfjabandit": "ˈklʏvjabandɪt", "mannfýlan": "ˈmanfylan", "guðfinnu": "ˈgʊðfɪnʊ", "hornafirði": "ˈhɔrnafɪrðɪ", "sigfússonar": "ˈsɪgfusɔnar", "sendifǫr": "ˈsɛndɪfɔr", "áfast": "ˈaːfast", "sigfússyni": "ˈsɪgfusʏnɪ", "fǫðurfǫður": "ˈfɔðʊrfɔðʊr",
+           "sigfússon": "ˈsɪgfusɔn", "sigfússynir": "ˈsɪgfusʏnɪr", "eggjanarfífl": "ˈɛgjanarfiːfl", "áfátt": "ˈaːfaːt", "klyfjabandit": "ˈklʏvjabandɪt", "mannfýlan": "ˈmanfylan", "guðfinnu": "ˈgʊðfɪnʊ", "hornafirði": "ˈhɔrnafɪrðɪ", "sigfússonar": "ˈsɪgfusɔnar", "sendifǫr": "ˈsɛndɪfɔr", "áfast": "ˈaːfast", "sigfússyni": "ˈsɪgfusʏnɪ", "fǫðurfǫður": "ˈfɔðʊrfɔðʊr", "málaferli": "ˈmaːlafɛrlɪ", "stefnufǫr": "ˈstɛfnʊfɔr", "mannfýla": "ˈmanfyla",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}
 
 

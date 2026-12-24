@@ -178,6 +178,12 @@ Record: `../text-sources.json`.
 | víkja máli undir e-n | turn a case under (`l`); leave a case to (`i`) |
 | mannamunr | man-difference (`l`); difference between men (`i`) |
 | engavinr | bosom-friend |
+| stefnufǫr | summons-journey (`l`); riding out to give a summons (`i`) |
+| stefnudagar | summons-days (`l`); the days for giving a summons (`i`) |
+| gerð (of an arbitrator) | the making (`l`); award (`i`) |
+| kveða upp | say up (`l`); speak out (`i`) |
+| mannfýla | man-foulness (`l`); filthy wretch (`i`) |
+| gera til saka við | do to offences against (`l`); do wrong to (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

@@ -4593,3 +4593,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: ʿaṭṭala al-jabbāru, ‘the tyrant comes to nothing’, though the print’s verb is active; bi-faḍlihi in the sixth couplet is the poor man’s, not God’s; al-madīna is Medina; junūd, of the sage, is ‘followers’.
 - `title` is that of the new tale, Ḥāsib Karīm al-Dīn (running title of p. 583); keep the name in the nights that follow.
 - Nothing waits on the owner. Night 483 (from P1493L10) is next.
+
+## Night 483 (P1493L10–P1495L06, drafted and reviewed 2026-12-24, unattended)
+
+- No misprint corrected. Kept as printed: ذلك المطرة (P1495L02), a masculine demonstrative with a feminine noun, in the note; وهولم as one word; الخمس ورقات.
+- Our readings: احضرت is passive uḥḍirat, because المنجمون has the subject ending; nāẓirahu is taken of the stars in aspect to the ascendant; li-yudārū anfusahum is ‘to shelter themselves’, an everyday sense of dārā.
+- Nothing waits on the owner. Night 484 (from P1495L07) is next.

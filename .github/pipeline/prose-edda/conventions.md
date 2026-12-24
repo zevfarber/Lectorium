@@ -37,6 +37,7 @@ Part 11: Heiðrún, Læraðr, Eikþyrnir, the rivers, Skíðblaðnir, Naglfar, H
 Part 12: Driving Thor and Thor of the Æsir as before; Þjálfi, Röskva, Skrýmir, Útgarðr and Útgarða-Loki stay (Útgarða-Loki is not the Loki who travels with Thor). Third's story is told in the past in `i`, though the Norse moves between past and present.
 Part 13: Logi, Hugi and Elli stay in `l` and `i`; what the words mean (flame, thought, old age) stands only in the glossary, because the story explains it in part 14. Útgarða-Loki stays.
 Part 14: Logi, Hugi and Elli stay in `l` and `i`; the text now says what they were, so `villieldr`, `hugr minn` and `elli` are translated (wildfire, my thought, old age) and the notes give the pun. Þrúðvangar stays. Where the text says fjörur: ebb tide (`l` ebb-tides).
+Part 15: Hymir and the ox Himinhrjóðr stay. High (not Third) tells this story; it is told in the past in `i`.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -164,3 +165,15 @@ Part 14: Logi, Hugi and Elli stay in `l` and `i`; the text now says what they we
 | skjótfœri | fleetness | speed |
 | þurðr | decrease | (have) lowered |
 | ráða fyrir sér | resolve for oneself | make up one's mind |
+| leiðrétta | put right | make up for |
+| frœðimaðr | learned-man | scholar |
+| austrrúm | bailing-place | bailing place |
+| nökkvi | boat | boat |
+| vöst | fishing-ground | fishing ground |
+| snertiróðr | spurt-of-rowing | hard spell of rowing |
+| vaðr | fishing-line | line |
+| öngull | hook | hook |
+| litverpr | colour-changed | changed colour |
+| agnsax | bait-knife | bait knife |
+| umsjár | surrounding-sea | the sea that surrounds the world |
+| ginna | fool | fool |

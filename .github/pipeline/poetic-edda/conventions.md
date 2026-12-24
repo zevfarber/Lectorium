@@ -141,6 +141,9 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | iórbiúg (Guðr. II 24) | horse-bent | left out, "…" |
 | lyngfiskr | heather-fish | fish of the heather (the note explains) |
 | Grímildr, Hálfr, Valdarr, Iarizleifr, Eymóðr, Iarizskárr, Hlǫðvér, Haddingi, Fívi, Vinbiǫrg, Valbiǫrg | as in the Norse, nominative | the same |
+| iarl | jarl | jarl |
+| iarknasteinn | precious-stone | precious stone |
+| Herkia, Saxi | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

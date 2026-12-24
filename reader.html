@@ -813,51 +813,9 @@
   .modeSw button.active { background: var(--accent); color: #fff; opacity: 1; }
   .modeSw button.active small { color: rgba(255,255,255,.82); }
   @media (max-width: 760px) { .modeSw { order: -1; flex-basis: 100%; } .modeSw button { flex: 1; justify-content: center; } header .title { order: -2; flex-basis: 100%; } }
-  body.learningMode { --bg: #eef3f0; --accent: #2e5e50; --accent-soft: #dbe9e3; --focus-bg: #dfece6; --border: #cbdad3; --note-bg: #f0f6f2; --note-border: #c3d8cd; --muted: #6f807a; }
-  body.learningMode header { background: #1f4339; border-bottom-color: #1f4339; color: #f2f7f4; }
-  body.learningMode header > button, body.learningMode header .readGroup, body.learningMode header #rateWrap { color: #f2f7f4; }
-  body.learningMode header > button:not(.active), body.learningMode header .readGroup > button:not(.active), body.learningMode header .readGroup .spellSeg > button:not(.active) { background: rgba(255,255,255,.08); color: #f2f7f4; border-color: rgba(255,255,255,.28); }
-  body.learningMode header > button:hover, body.learningMode header .readGroup button:hover { background: rgba(255,255,255,.18); }
-  body.learningMode header .readGroup { border-color: rgba(255,255,255,.28); }
-  body.learningMode .modeSw { border-color: #cfe5dc; background: rgba(255,255,255,.06); }
-  body.learningMode .modeSw button { color: #f2f7f4; }
-  body.learningMode .modeSw button + button { border-left-color: #cfe5dc; }
-  body.learningMode .modeSw button.active { background: #f2f7f4; color: #1f4339; }
-  body.learningMode .modeSw button.active small { color: #2e5e50; }
-  body.learningMode .modeSw button:not(.active):hover { background: rgba(255,255,255,.14); }
-  body.learningMode .modeSw .mTxt small { color: rgba(242,247,244,.75); }
-  body.learningMode #rdStrip { background: var(--panel); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 10px; padding: 12px 16px 14px; margin: 4px 0 22px; font-size: .88rem; }
-  .rdRv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--border); }
-  .rdRvLbl { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-right: 2px; }
-  .rdChip { font: inherit; font-size: .78rem; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
-  .rdChip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-  .prevCard { margin-top: 10px; padding: 12px 14px; border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
-  .prevHd { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 700; margin-bottom: 4px; }
-  .prevHd span { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--muted); margin-left: 4px; }
-  .prevCard p { margin: 4px 0 8px; font-family: Georgia, 'Noto Serif', serif; font-size: .98rem; line-height: 1.5; }
-  .prevQ { font-size: .88rem; margin: 6px 0 10px; }
-  .prevQl { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 2px; }
-  .prevA { margin-top: 6px; color: var(--accent); }
-  .prevGo { font-family: system-ui, sans-serif; font-size: .9rem; padding: 7px 16px; border-radius: 6px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
-  .rdRvNote { margin-top: 6px; font-size: .8rem; color: var(--muted); }
-  .wftBox { font-family: system-ui, 'Noto Sans', sans-serif; }
-  .wftW { display: block; width: 100%; text-align: left; padding: 9px 12px; margin: 0 0 7px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); cursor: pointer; font: inherit; }
-  .wftTop { display: flex; align-items: baseline; gap: 10px; }
-  .wftTop b { font-family: Georgia, 'Noto Serif', serif; font-size: 1.15rem; font-weight: 600; }
-  .wftM { display: none; color: var(--accent); font-size: .88rem; }
-  .wftTap { margin-left: auto; font-size: .72rem; color: var(--muted); }
-  .wftW.open .wftM { display: inline; } .wftW.open .wftTap { display: none; }
-  .wftCtx { display: block; margin-top: 3px; font-family: Georgia, 'Noto Serif', serif; font-size: .88rem; color: var(--muted); }
-  .wftCtx mark { background: var(--accent-soft); color: var(--ink); padding: 0 2px; border-radius: 3px; }
-  .wftTryBox { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
-  .wftTryBox h4 { margin: 0 0 4px; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
-  .wftTryHint { font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
-  .wftTryLine { font-family: Georgia, 'Noto Serif', serif; font-size: 1.05rem; margin-bottom: 10px; }
-  .wftLn { font-family: system-ui, sans-serif; font-size: .75rem; color: var(--muted); }
-  .rdDeskLbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
-  body.learningMode .rdBar { height: 6px; border-radius: 3px; }
-  body.learningMode .rdOffer { border-left-width: 0; padding: 0; background: transparent; margin-top: 8px; }
+  #rdStrip:not(:empty) { font-size: .9rem; margin: 0 0 18px; }
   .hmContinue .hcModes { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+  .hmContinue .hcModes:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
   .hcModeGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
   @media (max-width: 640px) { .hcModeGrid { grid-template-columns: 1fr; } }
   .hcMode { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
@@ -865,24 +823,13 @@
   .hcMode.lrn { border-color: #2e5e50; }
   .hcMode.lrn .hcModeName { color: #1f4339; }
   .hcMode.lrn.on { background: #dbe9e3; }
-  .hcMode.lrn .hmBtn:not(.hmGhost) { background: #1f4339; border-color: #1f4339; color: #fff; }
+  .hcMode.lrn .hmBtn { background: #1f4339; border-color: #1f4339; color: #fff; }
   .hcModeName .mIco { margin-right: 6px; }
   .hcModeName { font-size: 1.08rem; font-weight: 600; }
   .hcModeName span { font-family: system-ui, sans-serif; font-size: .72rem; font-weight: 600; color: var(--accent); margin-left: 6px; }
   .hcMode p { margin: 6px 0 10px; line-height: 1.45; font-size: .95rem; }
-  .hcText { padding: 10px 0; border-bottom: 1px solid var(--border); }
-  .hcText .hmBtn { margin-top: 6px; }
   .hcTextTop { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; }
   .hcTextTop span { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
-  .hcAdd { margin-top: 12px; }
-  .hcMile { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--accent); margin: 2px 0; }
-  .rdPick { padding: 8px 10px; border: 1px solid var(--accent); border-radius: 8px; background: var(--panel); }
-  .rdOffer { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--ink); }
-  .rdOfferQ { margin-bottom: 9px; line-height: 1.45; }
-  .rdOfferBtns { display: flex; flex-wrap: wrap; gap: 8px; }
-  .rdOfferBtns button { font: inherit; font-size: .8rem; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--accent); background: transparent; color: var(--ink); cursor: pointer; }
-  .rdOfferBtns button span { color: var(--muted); }
-  .rdOfferBtns button.rdNo { border-color: var(--border); color: var(--muted); }
   .glOpts { display: flex; flex-direction: column; gap: 10px; font-family: system-ui, sans-serif; font-size: .92rem; margin: 6px 0 8px; }
   .glOpts input[type=date], .glOpts input[type=number] { font: inherit; padding: 4px 6px; border: 1px solid var(--border); border-radius: 4px; }
   .glOpts input[type=number] { width: 5.5em; }
@@ -898,11 +845,15 @@
   .hmContinue .hmBtn { margin-top: 10px; }
   .advGate p { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .84rem; color: var(--muted); margin: 0 0 14px; }
 </style>
+<link rel="stylesheet" href="learn.css?v=20261224">
+<script>try { if (localStorage.getItem('lectMode') === 'learning' && !/\/test\.html$/.test(location.pathname)) document.documentElement.classList.add('lrBoot'); } catch(e) {}</script>
 </head>
 <body>
+<div id="lr"></div>
 <header>
+  <div id="lrBarIn"></div>
   <span class="title"><img src="icons/favicon-48.png" width="22" height="22" alt="">Lectorium</span>
-  <span id="modeSw" class="modeSw" role="group" aria-label="Mode"><button type="button" data-mode="library" title="Library mode: look around freely, nothing tracked"><span class="mIco" aria-hidden="true">🏛️</span><span class="mTxt"><b>Library</b><small>wander freely</small></span></button><button type="button" data-mode="learning" title="Learning mode: work through the texts you choose, with progress and a pace"><span class="mIco" aria-hidden="true">📖</span><span class="mTxt"><b>Learning</b><small>your texts, your pace</small></span></button></span>
+  <span id="modeSw" class="modeSw" role="group" aria-label="Mode"><button type="button" data-mode="library" title="Library: look around freely, nothing tracked"><span class="mIco" aria-hidden="true">🏛️</span><span class="mTxt"><b>Library</b><small>wander freely</small></span></button><button type="button" data-mode="learning" title="Learning: the texts you are studying, at the place where you stopped"><span class="mIco" aria-hidden="true">📖</span><span class="mTxt"><b>Learning</b><small>your texts, your pace</small></span></button></span>
   <select id="workSel" title="Choose a work"></select>
   <select id="storySel" title="Choose a text within the work"></select>
   <input id="storyFilter" type="search" placeholder="Filter…" title="Filter texts in this work by title or number" style="display:none">
@@ -980,10 +931,13 @@
   <div id="text"></div>
 </main>
 
+<div id="lrFoot"></div>
+
 <div id="pop">
   <button class="pclose" onclick="hidePop()">✕</button>
   <div class="pw" id="popW"></div>
   <div class="pg" id="popG"></div>
+  <div id="popLr" aria-live="polite"></div>
   <div class="pbtns">
     <button id="popSay" onclick="speakPop(0.92, this)">🔊 Say it</button>
     <button id="popSlow" onclick="speakPop(0.5, this)">🐢 Slowly</button>
@@ -1147,20 +1101,10 @@
       <label id="glChRow"><input type="radio" name="glKind" value="parts"> Read <input type="number" id="glChN" min="1" step="1" value="1"> <span id="glChNoun">chapter</span> a <select id="glChEvery"><option value="day">day</option><option value="week">week</option></select></label>
     </div>
     <div class="glCalc" id="glCalc"></div>
-    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><button id="glStop" class="fixCopy">Stop working on this text</button><span id="glMsg" class="fixMsg"></span></div>
+    <div class="fixBtns"><button id="glSave" class="fixSend">Save goal</button><button id="glRemove" class="fixCopy">Remove goal</button><span id="glMsg" class="fixMsg"></span></div>
     <p class="glNote">A goal never locks anything, and there are no streaks to keep. If you miss a day, what is left is simply spread over the days that remain.</p>
     <p class="glNote" id="glSync"></p>
     <div class="glOthers" id="glOthers"></div>
-  </div>
-</div>
-<div id="wftModal" class="signModal">
-  <div class="smBox wftBox">
-    <button class="pclose" onclick="closeWft()">✕</button>
-    <h3 class="smTitle">Words from today</h3>
-    <div class="smSub" id="wftSub"></div>
-    <div id="wftList"></div>
-    <div id="wftTryBox" class="wftTryBox"><h4>One line to try</h4><div class="wftTryHint">You opened the English for this line. Would you like to try it yourself?</div><div id="wftTryLine" class="wftTryLine"></div><button type="button" id="wftTry" class="fixSend">✍ Try it</button></div>
-    <div class="fixBtns"><button type="button" class="fixCopy" onclick="closeWft()">Done</button></div>
   </div>
 </div>
 <div id="feedbackModal" class="signModal">
@@ -1181,6 +1125,7 @@
   </div>
 </div>
 
+<script src="learn.js?v=20261224"></script>
 <script>
 /* Lectorium — hierarchical library build (language → work → text) */
 const STORIES = [];   // runtime cache of fully-loaded story objects
@@ -6259,6 +6204,7 @@ function showWordPop(wordEl){
   const se = wordEl.closest('.sent'); if (!se) return;
   const w = ((story.sentences[+se.dataset.i] || {}).words || [])[+wordEl.dataset.wi];
   if (!w) return;
+  try { lrTap('w', w, +se.dataset.i); } catch(e) {}
   const sg = signGlossaryFor(story) || {};
   popWord = '';
   if (story.script === 'cuneiform') {
@@ -7001,6 +6947,7 @@ function render(){
     if (ins && (ins.ar || ins.en)) box.appendChild(buildInsertEl(ins));
   });
   previewDecorate();
+  if (LR) lrApply();
 }
 
 function escapeHtml(t){ const d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
@@ -7038,6 +6985,7 @@ function renderArtifactFigs(){
 
 /* ---------- interactions ---------- */
 function focusSent(i, scroll){
+  if (LR && (LR.again ? i < LR.from || i >= LR.to : i > LR.cur || i < LR.start - 1)) return;   // Learning shows one stretch only
   document.querySelectorAll('.sent.focused').forEach(el => el.classList.remove('focused'));
   focusedIdx = i;
   if (i > visitFurthest) visitFurthest = i;
@@ -7045,6 +6993,7 @@ function focusSent(i, scroll){
   if (!el) return;
   el.classList.add('focused');
   if (scroll) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  if (LR) return;   // the Library's place is its own
   try { localStorage.setItem('pos:' + story.id, i); } catch(e) {}
   rpSetPos(i);
 }
@@ -7211,7 +7160,7 @@ function rdDropClips(keepFrom){
   });
 }
 
-function rdAvailable(){ return !!(story && story.audio && story.sentences && story.sentences.length); }
+function rdAvailable(){ return !LR && !!(story && story.audio && story.sentences && story.sentences.length); }
 function rdPaused(){ return rdOn && rdNext < 0 && (!audioEl || audioEl.paused); }
 function rdHook(){
   if (rdHooked) return; rdHooked = true;
@@ -7364,7 +7313,6 @@ $('rdSlow').addEventListener('change', ev => {
 function toggleEN(i){
   const el = sentEl(i); if (!el) return;
   const on = el.classList.toggle('showEN');
-  if (on) try { rvPeek(i); } catch(e) {}
   const b = sentBtn(i, 'en');
   if (b) b.textContent = on ? 'hide EN' : 'EN';
 }
@@ -7456,6 +7404,7 @@ $('text').addEventListener('click', (ev) => {
 
 document.addEventListener('keydown', (ev) => {
   if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'SELECT' || ev.target.tagName === 'TEXTAREA') return;
+  if (learning() && !LR && ev.key !== 'Escape') return;   // Learning's own pages scroll and type as usual
   const n = story ? story.sentences.length : 0;
   if (ev.key === 'Escape') { rdHalt(); stopSpeech(); if (speakingIdx >= 0) setSpeakingIdx(-1); hidePop(); closeSigns(); closeFix(); }
   else if (ev.key === 'ArrowDown' || ev.key === 'j') { ev.preventDefault(); focusSent(Math.min(focusedIdx + 1, n - 1), true); }
@@ -7583,7 +7532,7 @@ function showPop(wEl){
   const key = wEl.dataset.w || popWord.toLowerCase();
   const gloss = glossFor(key);
   $('popW').textContent = popWord;
-  try { rvTap(key, popWord, gloss, popSent); } catch(e) {}
+  try { lrTap('t', key === wordKey(popWord) ? popWord : key, popSent); } catch(e) {}
   $('popG').innerHTML = gloss ? escapeHtml(gloss)
     : '<span class="pmiss">Not in this story’s glossary — ask the 🎓 tutor.</span>';
   // per-word audio: play the word's OWN isolated clip (audio/<id>/w/<n>.mp3) when the
@@ -7741,7 +7690,7 @@ function offerOf(id){
 function previewGoPlans(){ openWelcome(); setTimeout(() => { const el = $('hmPlans'); if (el) el.scrollIntoView({ block: 'start' }); }, 60); }
 function previewForthcoming(m){
   stopSpeech();
-  rpCtx = null; rpRender();
+  rpCtx = null; $('rdStrip').style.display = 'none';
   $('stTitle').textContent = m.titleEn || m.title || '';
   if ($('stSub')) { $('stSub').textContent = ''; $('stSub').style.display = 'none'; }
   if ($('stLang')) { $('stLang').textContent = [m.language, m.workEn || m.work].filter(Boolean).join(' \u00b7 '); $('stLang').style.display = ''; }
@@ -7892,7 +7841,7 @@ async function shopPaid(){
   }
   if (msg()) msg().textContent = 'Your payment went through, and it is taking longer than usual to show here. Reload the page in a minute. If it still does not show, write to connect@lectorium.guide.';
 }
-function reloadCurrent(){ try { if (!MANIFEST.length) return; let i = +$('storySel').value; if (!(i >= 0) || !MANIFEST[i]) i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1; if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } catch(e) {} }
+function reloadCurrent(){ try { if (learning()) { lrRender(); if (LR || !$('lr').querySelector('.lrHd')) return; } if (!MANIFEST.length) return; let i = +$('storySel').value; if (!(i >= 0) || !MANIFEST[i]) i = story ? MANIFEST.findIndex(x => x.id === story.id) : -1; if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } catch(e) {} }
 function unlockLibrary(){ document.body.classList.remove('locked'); if (typeof wlSyncDoor === 'function') wlSyncDoor(); }
 function wlSyncDoor(){ const lk = document.body.classList.contains('locked'); if ($('hmEnter')) $('hmEnter').textContent = lk ? 'Enter invite code' : 'Open the library'; }
 function openWelcome(){ const m = $('welcomeModal'); const was = m.classList.contains('open'); m.classList.add('open'); wlSyncDoor(); hmContinueRender();
@@ -7914,7 +7863,7 @@ function wlDemoLabel(){ $('wdListen').textContent = !wlAudio || wlAudio.ended ||
 function wlDemoStop(){ if (wlAudio) { wlAudio.pause(); wlAudio.currentTime = 0; } cancelAnimationFrame(wlRaf); document.querySelectorAll('#wlDemo .wdW.now').forEach(el => el.classList.remove('now')); if ($('wdListen')) wlDemoLabel(); }
 (function(){
   const demo = $('wlDemo'); if (!demo) return;
-  $('hmEnter').onclick = () => { if (document.body.classList.contains('locked')) { $('hmDoor').scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => $('codeIn').focus({ preventScroll: true }), 350); } else closeWelcome(); };
+  $('hmEnter').onclick = () => { if (document.body.classList.contains('locked')) { $('hmDoor').scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => $('codeIn').focus({ preventScroll: true }), 350); } else { closeWelcome(); if (learning()) setMode2(false); } };
   document.querySelector('header .title').onclick = openWelcome;
   demo.querySelectorAll('.wdW').forEach(el => { el.onkeydown = (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); el.click(); } }; el.onclick = () => {
     const d = WL_WORDS[+el.dataset.i];
@@ -8043,9 +7992,7 @@ function sendVisit(){
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendVisit(); });
 $('glSave').onclick = saveGoal; $('glRemove').onclick = removeGoal;
-$('wftModal').addEventListener('click', e => { if (e.target === $('wftModal')) closeWft(); });
-document.querySelectorAll('#modeSw button').forEach(b => b.onclick = () => { const on = b.dataset.mode === 'learning'; if (on === learning()) return; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
-$('glStop').onclick = () => { if (RP.g[goalWk] && !RP.g[goalWk].del) RP.g[goalWk] = { del: 1, made: Date.now() }; closeGoals(); setThrough(goalWk, false); };
+document.querySelectorAll('#modeSw button').forEach(b => b.onclick = () => { const on = b.dataset.mode === 'learning'; if (on !== learning()) setMode2(on); });
 ['glDate', 'glPer', 'glChN', 'glChEvery'].forEach(id => $(id).addEventListener(id === 'glChEvery' ? 'change' : 'input', () => { document.querySelector('input[name=glKind][value=' + (id === 'glDate' ? 'date' : id === 'glPer' ? 'pace' : 'parts') + ']').checked = true; glChNoun(); glHint(); }));
 document.querySelectorAll('input[name=glKind]').forEach(r => r.addEventListener('change', glHint));
 $('goalModal').addEventListener('click', e => { if (e.target === $('goalModal')) closeGoals(); });
@@ -8571,31 +8518,36 @@ function openParallel(par){
   });
 }
 
-async function loadEntryByIndex(i){
-  const m = MANIFEST[i];
-  if (!m) return;
-  if (gated()) { await offerReady(); if (offerOf(m.id) === 'soon') { previewForthcoming(m); return; } }
+async function getStory(m){
   let s = STORIES.find(x => x.id === m.id);
   if (!s) {
     if (m.story) { s = m.story; STORIES.push(s); }   // ad-hoc (file-loaded) entry carries its object
     else {
-      try {
-        const r = await fetch(m.file, { cache: 'no-cache' });
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        s = await r.json();
-        if (!s.sentences) throw new Error('missing sentences');
-        s.id = s.id || m.id;
-        STORIES.push(s);
-      } catch(e) {
-        $('stTitle').textContent = 'Could not load “' + (m.titleEn || m.title) + '”';
-        $('stSub').textContent = 'Story files load only over the live site. Please open the hosted reader.';
-        return;
-      }
+      const r = await fetch(m.file, { cache: 'no-cache' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      s = await r.json();
+      if (!s.sentences) throw new Error('missing sentences');
+      s.id = s.id || m.id;
+      const had = STORIES.find(x => x.id === m.id); if (had) s = had; else STORIES.push(s);
     }
   }
   await ensureGlossary(s);
   await loadOwnerInserts(s);
   await probeAudio(s);
+  return s;
+}
+async function loadEntryByIndex(i){
+  const m = MANIFEST[i];
+  if (!m) return;
+  if (gated()) { await offerReady(); if (offerOf(m.id) === 'soon') { previewForthcoming(m); return; } }
+  let s;
+  try { s = await getStory(m); }
+  catch(e) {
+    $('stTitle').textContent = 'Could not load \u201c' + (m.titleEn || m.title) + '\u201d';
+    $('stSub').textContent = 'Story files load only over the live site. Please open the hosted reader.';
+    return;
+  }
+  if (LR) return;   // the reader went into Learning while this was loading
   if (gated() && openingOnly(m) && s.sentences.length > PREVIEW_N) s = Object.assign({}, s, { sentences: s.sentences.slice(0, PREVIEW_N), _full: s.sentences.length });
   loadStory(s);
 }
@@ -8787,7 +8739,7 @@ function loadStory(s){
   rpOnStory(s);
   const pos = rpPosOf(s.id);
   focusSent(Math.max(0, Math.min(pos, s.sentences.length - 1)), pos > 0);
-  try { localStorage.setItem('story', s.id); } catch(e) {}
+  if (!LR) try { localStorage.setItem('story', s.id); } catch(e) {}
 }
 
 /* ---------- reading progress and goals (Zev, 2026-12-06) ----------
@@ -8809,9 +8761,8 @@ let rpSyncTimer = 0, rpSyncOff = false, rpDirty = false;
 setTimeout(modeRender, 0);
 
 function rpRead(){ let o = null; try { o = JSON.parse(localStorage.getItem(RP_KEY) || 'null'); } catch(e) {} return rpFix(o && o.s ? o : null); }
-/* Modes (Zev, 2026-12-07): every text is browsed by default; "Read this through" switches one work
-   on (th[work] = {on, t}), and only then do progress, goals and the goal suggestions show. A work
-   that already had a goal before modes existed counts as switched on. */
+/* th[work] = {on, t}: a work with a goal or chosen in the first Learning mode; learn.js carries these over
+   into its own list once. Everything else in th belongs to learn.js. */
 function rpFix(o){
   o = Object.assign({ v: 1, s: {}, d: {}, g: {}, off: {}, th: {}, last: null }, o || {});
   if (!o.th) o.th = {};
@@ -8819,23 +8770,27 @@ function rpFix(o){
   return o;
 }
 function thOn(wk){ const t = RP.th && RP.th[wk]; return !!(t && t.on); }
-/* Library mode and Learning mode (Zev, 2026-12-08). Library: look around freely, nothing tracked on
-   screen. Learning: choose the texts you are working on; they are tracked, can carry a pace, and
-   will offer the optional language and content reviews once built. App-wide, kept in th._mode
-   ({on: 1} = Learning), which the service already merges by newest choice. Readers who already
-   chose a text to read through start in Learning mode. */
-function learning(){ const t = RP.th && RP.th._mode; if (t) return !!t.on; return Object.keys(RP.th || {}).some(k => k[0] !== '_' && thOn(k)); }
+/* Library and Learning (Zev, 2026-12-24): two places, not one page with a strip. Which one is open belongs
+   to this device; before 2026-12-24 it was th._mode, read once as a starting point. Learning is learn.js. */
+const MODE_KEY = (TESTING ? 't_' : '') + 'lectMode';
+let modeNow = null;
+function learning(){
+  if (modeNow == null) { let m = null; try { m = localStorage.getItem(MODE_KEY); } catch(e) {} modeNow = m ? m === 'learning' : !!(RP.th._mode && RP.th._mode.on); }
+  return modeNow;
+}
 function workingOn(wk){ return learning() && thOn(wk); }
 function myTexts(){ return Object.keys(RP.th || {}).filter(k => k[0] !== '_' && thOn(k) && workOfKey(k)); }
 function setMode2(on){
-  if (!$('welcomeModal').classList.contains('open')) try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e) {}
-  RP.th._mode = { on: on ? 1 : 0, t: Date.now() }; rpSave(); modeRender(); rpRender(); hmContinueRender(); refreshPartMarks();
+  modeNow = !!on; try { localStorage.setItem(MODE_KEY, on ? 'learning' : 'library'); } catch(e) {}
+  rdHalt(); stopSpeech(); hidePop();
+  modeRender(); if (on) lrEnter(); else { lrLeave(); rpRender(); }
+  hmContinueRender(); refreshPartMarks();
 }
 function modeRender(){
+  document.documentElement.classList.remove('lrBoot');
+  document.body.classList.toggle('lrOn', learning() && !LR);
   document.querySelectorAll('#modeSw button').forEach(b => { const on = (b.dataset.mode === 'learning') === learning(); b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-  document.body.classList.toggle('learningMode', learning());
 }
-function setThrough(wk, on){ RP.th[wk] = { on: on ? 1 : 0, t: Date.now() }; if (on) delete RP.off[wk]; rpSave(); rpRender(); hmContinueRender(); refreshPartMarks(); }
 function rpWrite(){ try { localStorage.setItem(RP_KEY, JSON.stringify(RP)); } catch(e) {} }
 function rpSave(){ rpWrite(); rpDirty = true; rpSyncSoon(20000); }
 function dayKey(d){ d = d || new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
@@ -8980,6 +8935,7 @@ function goalState(wk){
 
 /* ---- the open text ---- */
 function rpOnStory(s){
+  if (LR) { rpCtx = null; return; }   // Learning keeps its own place (learn.js)
   const m = manifestOf(s.id);
   if (!m) { rpCtx = null; rpRender(); return; }
   const units = sentUnitsAll(s.sentences || [], s.numbering);
@@ -9011,7 +8967,7 @@ function rpMarkRead(i){
   st.r = bmSet(st.r || '', i); st.n = (st.n || 0) + 1;
   const ws = workStats(rpCtx.wk), add = ws && ws.lines ? rpCtx.units[i] : 1;
   st.u = (st.u || 0) + rpCtx.units[i]; st.t = Date.now();
-  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) { st.f = dayKey(); if (workingOn(rpCtx.wk) && rvOn(rpCtx.wk, 1) && wftList(rpCtx.wk).length) setTimeout(() => openWft(rpCtx.wk, true), 1200); }   // the day this part was finished
+  const z = SIZES[rpCtx.id]; if (!st.f && z && st.n >= z[0] * 0.95) { st.f = dayKey(); }   // the day this part was finished
   const d = RP.d[dayKey()] || (RP.d[dayKey()] = {});
   d[rpCtx.wk] = (d[rpCtx.wk] || 0) + add;
   rpSave();
@@ -9023,7 +8979,7 @@ function rpMarkRead(i){
    read after about a second per 30 characters (2 to 15 seconds). The sentence across the 40% line
    is where you are. Fast scrolling past text counts nothing. */
 setInterval(() => {
-  if (!rpCtx || !story || document.hidden || $('welcomeModal').classList.contains('open')) return;
+  if (learning() || !rpCtx || !story || document.hidden || $('welcomeModal').classList.contains('open')) return;
   const els = document.querySelectorAll('#text .sent[data-i]'); if (!els.length) return;
   const H = window.innerHeight, top = H * 0.2, bot = H * 0.85, mark = H * 0.4;
   let here = -1, best = 1e9, focusIn = false;
@@ -9047,155 +9003,15 @@ function refreshPartMarks(){
   const ss = $('storySel'); if (!ss) return;
   Array.from(ss.options).forEach(o => { const m = MANIFEST[+o.value]; if (!m) return; const t = storyLabel(m) + (offerOf(m.id) === 'soon' ? ' \u00b7 forthcoming' : '') + partMark(m.id); if (o.textContent !== t) o.textContent = t; });
 }
-let rpPick = false;   // the reader chose "Choose a text to read through" on Home
-/* ---- the reading strip under the title ---- */
+/* ---- the line under the title: this text in Learning ---- */
 function cap(t){ return t.charAt(0).toUpperCase() + t.slice(1); }
-function rpRender(light){
-  const box = $('rdStrip'); if (!box) return;
-  if (!rpCtx) { box.style.display = 'none'; box.innerHTML = ''; return; }
-  const ws = workStats(rpCtx.wk);
-  if (!ws || !ws.total) { box.style.display = 'none'; return; }
-  const pct = Math.min(100, 100 * ws.read / ws.total), gs = goalState(rpCtx.wk);
-  const label = ws.w.label;
-  const line = escapeHtml(label) + ': ' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') + ' read (' + fmtN(ws.read) + ' of ' + fmtN(ws.total) + ' ' + ws.unit + ')' : fmtN(ws.total) + ' ' + ws.unit + (ws.parts > 1 ? ' in ' + ws.parts + ' parts' : ''));
-  if (light && box.dataset.wk === rpCtx.wk && box.querySelector('.rdStat')) {
-    box.querySelector('.rdBar span').style.width = pct + '%';
-    box.querySelector('.rdStat').innerHTML = line;
-    const gl = box.querySelector('.rdGoal'); if (gl) gl.textContent = gs ? gs.text : '';
-    return;
-  }
-  box.dataset.wk = rpCtx.wk;
-  box.style.display = '';
-  const m = manifestOf(rpCtx.id);
-  if (!learning()) { box.style.display = 'none'; box.innerHTML = ''; box.dataset.wk = ''; return; }   // Library mode: nothing tracked on screen
-  if (!thOn(rpCtx.wk)) {   // Learning mode, a text not (yet) among yours
-    box.dataset.wk = '';
-    const mine = myTexts();
-    box.innerHTML = '<div class="rdDeskLbl">Learning mode</div><div class="rdOffer"><div class="rdOfferQ">' + (mine.length ? 'Is ' + escapeHtml(label) + ' another text you want to work on?' : 'Choose the text you want to work on. Is it ' + escapeHtml(label) + '? If not, pick another in the menus above.') +
-      ' Lectorium will track your progress, help you keep a pace, and offer optional language and content reviews (coming soon).</div>' +
-      '<div class="rdOfferBtns"><button type="button" id="rdThBtn">Work on ' + escapeHtml(label) + '</button>' +
-      '<button type="button" class="rdNo" id="rdLibBtn">Switch to Library mode</button></div></div>';
-    $('rdThBtn').onclick = () => { rpPick = false; setThrough(rpCtx.wk, true); };
-    $('rdLibBtn').onclick = () => setMode2(false);
-    return;
-  }
-  const long = ws.total >= 200 || ws.parts >= 3;
-  const offer = !gs && long && !RP.off[rpCtx.wk] && !(m && gated() && openingOnly(m)) && ws.read < ws.total;
-  let h = '<div class="rdDeskLbl">Learning mode \u00b7 your text</div><div class="rdBar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
-    '<div class="rdLine"><span class="rdStat">' + line + '</span>' +
-    '<button type="button" class="rdBtn" id="rdGoalBtn">' + (gs ? 'Goal' : 'Set a goal') + '</button></div>' +
-    (gs ? '<div class="rdGoal">' + escapeHtml(gs.text) + '</div>' : '') +
-    '<div class="rdRv"><span class="rdRvLbl">Reviews</span>' +
-      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 1) ? ' on' : '') + '" data-rv="1" title="After you read: the words you looked up today">' + (rvOn(rpCtx.wk, 1) ? '\u2713 ' : '') + 'Words from today</button>' +
-      '<button type="button" class="rdChip' + (rvOn(rpCtx.wk, 2) ? ' on' : '') + '" data-rv="2" title="Before you read: a short recap of where the story is">' + (rvOn(rpCtx.wk, 2) ? '\u2713 ' : '') + 'Previously</button>' +
-      (rvOn(rpCtx.wk, 1) ? '<button type="button" class="rdBtn" id="rdDone">Done for today</button>' : '') + '</div>' +
-    (rvOn(rpCtx.wk, 2) ? prevHtml(rpCtx.wk) : '');
-  if (offer) {
-    const left = ws.total - ws.read, a = Math.ceil(left / 30), b = Math.ceil(left / 91), C = workChapters(rpCtx.wk);
-    h += '<div class="rdOffer"><div class="rdOfferQ">Would you like a pace for ' + escapeHtml(label) + '? A goal turns a long text into a path you can finish.</div>' +
-      '<div class="rdOfferBtns"><button type="button" data-g="30">Finish in a month <span>(about ' + fmtN(a) + ' ' + ws.unit + ' a day)</span></button>' +
-      '<button type="button" data-g="91">Finish in three months <span>(about ' + fmtN(b) + ' a day)</span></button>' +
-      (C && C.list.length >= 3 ? '<button type="button" data-g="ch-day">' + cap(aN(1, C.noun)) + ' a day</button><button type="button" data-g="ch-week">' + cap(aN(1, C.noun)) + ' a week</button>' : '') +
-      '<button type="button" data-g="other">Something else…</button>' +
-      '<button type="button" data-g="no" class="rdNo">No goal for now</button></div></div>';
-  }
-  box.innerHTML = h;
-  $('rdGoalBtn').onclick = () => openGoals(rpCtx.wk);
-  box.querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { const bit = +b.dataset.rv, k = '_rv|' + rpCtx.wk, cur = (RP.th[k] && RP.th[k].on) || 0; RP.th[k] = { on: cur ^ bit, t: Date.now() }; rpSave(); rpRender(); });
-  if ($('rdDone')) $('rdDone').onclick = () => openWft(rpCtx.wk, false);
-  if ($('prevAns')) $('prevAns').onclick = () => { $('prevA').style.display = ''; $('prevAns').style.display = 'none'; };
-  if ($('prevGo')) $('prevGo').onclick = () => { RP.off['_prev|' + rpCtx.wk] = Date.now(); rpSave(); rpRender(); };
-  if ($('prevAgain')) $('prevAgain').onclick = () => { delete RP.off['_prev|' + rpCtx.wk]; rpSave(); rpRender(); };
-  box.querySelectorAll('.rdOffer button').forEach(b => b.onclick = () => {
-    const v = b.dataset.g;
-    if (v === 'no') { RP.off[rpCtx.wk] = Date.now(); rpSave(); rpRender(); return; }
-    if (v === 'other') { openGoals(rpCtx.wk); return; }
-    if (v === 'ch-day' || v === 'ch-week') { RP.g[rpCtx.wk] = { kind: 'parts', per: 1, every: v === 'ch-day' ? 'day' : 'week', made: Date.now() }; rpSave(); rpRender(); return; }
-    RP.g[rpCtx.wk] = { kind: 'date', end: dayAdd(dayKey(), +v - 1), made: Date.now() }; rpSave(); rpRender();
-  });
-}
+function rpRender(light){ const box = $('rdStrip'); if (!box || light || learning()) return; lrStudyLine(box); }
 
-/* ---- Learning-mode reviews (Zev, 2026-12-13) ----
-   Off by default; each text in Learning mode can switch on "Words from today" (language, after
-   reading) and "Previously" (content, before reading; recaps are written ahead in the pipeline).
-   Stored as th['_rv|<work>'] = {on: bits (1 words, 2 previously), t}. Taps and English peeks are
-   kept in this browser only (lectTaps: {day: {work: {w: {key: [word, gloss, story, sentence]}, en: [[story, sentence]]}}}),
-   two weeks at most. Nothing is scored: a word shows its meaning when tapped, that is all. */
-const TAP_KEY = (TESTING ? 't_' : '') + 'lectTaps';
-function rvOn(wk, bit){ const t = RP.th && RP.th['_rv|' + wk]; return !!(t && (t.on & bit)); }
-function tapsRead(){ try { return JSON.parse(localStorage.getItem(TAP_KEY) || '{}') || {}; } catch(e) { return {}; } }
-function tapsWrite(o){ const days = Object.keys(o).sort(); while (days.length > 14) delete o[days.shift()]; try { localStorage.setItem(TAP_KEY, JSON.stringify(o)); } catch(e) {} }
-function tapDay(wk){ const o = tapsRead(), d = dayKey(); o[d] = o[d] || {}; o[d][wk] = o[d][wk] || { w: {}, en: [] }; return [o, o[d][wk]]; }
-function rvTap(key, word, gloss, i){
-  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
-  const [o, t] = tapDay(rpCtx.wk); if (!t.w[key]) t.w[key] = [word, gloss || '', story.id, i]; tapsWrite(o);
-}
-function rvPeek(i){
-  if (!rpCtx || !story || !learning() || !thOn(rpCtx.wk)) return;
-  const [o, t] = tapDay(rpCtx.wk); t.en = t.en.filter(x => !(x[0] === story.id && x[1] === i)); t.en.push([story.id, i]); if (t.en.length > 30) t.en.shift(); tapsWrite(o);
-}
-function wftList(wk){ const t = (tapsRead()[dayKey()] || {})[wk]; return t ? Object.keys(t.w).map(k => ({ key: k, word: t.w[k][0], gloss: t.w[k][1], id: t.w[k][2], i: t.w[k][3] })) : []; }
-function wftLine(id, i, word){
-  const s = STORIES.find(x => x.id === id), sn = s && s.sentences && s.sentences[i]; if (!sn) return '';
-  let t = String(sn.t || '').replace(/\n/g, ' / '); const at = t.indexOf(word);
-  if (t.length > 110) { const a = Math.max(0, (at < 0 ? 0 : at) - 45); t = (a ? '\u2026' : '') + t.slice(a, a + 105) + (a + 105 < t.length ? '\u2026' : ''); }
-  const e = escapeHtml(t), we = escapeHtml(word); return at < 0 ? e : e.replace(we, '<mark>' + we + '</mark>');
-}
-function openWft(wk, finished){
-  const ws = workStats(wk), list = wftList(wk);
-  const t = (tapsRead()[dayKey()] || {})[wk] || { en: [] };
-  const peek = (t.en || []).slice().reverse().find(x => story && x[0] === story.id && story.sentences[x[1]]);
-  $('wftSub').textContent = (finished ? 'You finished a part. ' : '') + (ws ? ws.w.label + ' \u00b7 ' : '') +
-    (list.length ? list.length + (list.length === 1 ? ' word' : ' words') + ' you looked up today. Tap a word to recall what it means.' : 'You did not look anything up today.');
-  $('wftList').innerHTML = list.slice(0, 15).map((x, n) => '<button type="button" class="wftW" data-n="' + n + '"><span class="wftTop"><b>' + escapeHtml(x.word) + '</b><span class="wftM">' + escapeHtml(x.gloss || 'see the glossary') + '</span><span class="wftTap">tap to recall</span></span>' +
-    '<span class="wftCtx">' + wftLine(x.id, x.i, x.word) + '</span></button>').join('');
-  $('wftList').querySelectorAll('.wftW').forEach(b => b.onclick = () => b.classList.toggle('open'));
-  const tb = $('wftTry');
-  if (peek) {
-    const sn = story.sentences[peek[1]];
-    $('wftTryBox').style.display = '';
-    $('wftTryLine').innerHTML = escapeHtml(String(sn.t || '').replace(/\n/g, ' / ')) + (Number.isInteger(sn.ln) ? ' <span class="wftLn">(' + (story.numbering === 'stanza' ? 'stanza ' : story.numbering === 'clause' ? '\u00a7' : 'line ') + sn.ln + ')</span>' : '');
-    tb.onclick = () => { closeWft(); focusSent(peek[1], true); setTimeout(() => { try { toggleTry(peek[1]); } catch(e) {} }, 400); };
-  } else $('wftTryBox').style.display = 'none';
-  $('wftModal').classList.add('open');
-}
-function closeWft(){ $('wftModal').classList.remove('open'); }
-
-/* "Previously" (content, before reading). Recaps are written ahead in the pipeline, one file per
-   work (recaps/index.json maps work -> file); each part has segments, each covering its part up to
-   a sentence index. Only segments the reader has already passed are shown (no spoilers): the last
-   two, with the last one's optional question. Shown once a day per text; "Start reading" puts it
-   away until the next day, and "Previously" brings it back. */
-let RECAP_IDX = null; const RECAPS = {};
+/* Recaps are written ahead in the pipeline, one file per work (recaps/index.json maps work -> file). Each
+   segment covers its part up to sentence index upTo; learn.js shows only those the reader has passed.
+   A segment with a name marks a scene, and o gives the wrong answers for its question. */
+let RECAP_IDX = null;
 const recapIdxP = fetch('recaps/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { RECAP_IDX = d || {}; }).catch(() => { RECAP_IDX = {}; });
-function recapFor(wk){
-  const w = workOfKey(wk); if (!w || !RECAP_IDX) return null;
-  const f = RECAP_IDX[w.label]; if (!f) return null;
-  if (RECAPS[f] === undefined) { RECAPS[f] = null; fetch(f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { RECAPS[f] = d || false; if (rpCtx && rpCtx.wk === wk) rpRender(); }).catch(() => { RECAPS[f] = false; }); }
-  return RECAPS[f];
-}
-function prevSegments(wk){
-  const R = recapFor(wk), w = workOfKey(wk); if (!R || !R.parts || !w || !story) return [];
-  const cur = w.indices.findIndex(i => MANIFEST[i].id === story.id), pos = rpPosOf(story.id), out = [];
-  w.indices.forEach((mi, k) => { if (k > cur) return; (R.parts[MANIFEST[mi].id] || []).forEach(g => { if (k < cur || g.upTo <= pos) out.push(g); }); });
-  return out.slice(-2);
-}
-function prevEnd(a, b){ const e = b.lines.split('\u2013').pop(), bk = s => s.lines.split('.')[0]; return (!e.includes('.') && bk(a) !== bk(b)) ? bk(b) + '.' + e : e; }
-function prevHtml(wk){
-  const w = workOfKey(wk);
-  if (RECAP_IDX && w && !RECAP_IDX[w.label]) return '<div class="rdRvNote">Previously: the short recaps for this text are still being written. They will appear here before you read once they are ready.</div>';
-  const R = recapFor(wk); if (!R) return '';
-  const segs = prevSegments(wk);
-  if (!segs.length) return '<div class="rdRvNote">Previously: once you have read a little, a short recap of where the story stands will appear here before you read.</div>';
-  const off = RP.off['_prev|' + wk];
-  if (off && dayKey(new Date(off)) === dayKey()) return '<div class="rdRvNote"><button type="button" class="rdBtn" id="prevAgain">Show Previously</button></div>';
-  const last = segs[segs.length - 1];
-  return '<div class="prevCard"><div class="prevHd">Previously' + (segs[0].lines ? ' <span>' + escapeHtml(segs[0].lines.split('\u2013')[0] + (segs.length > 1 || segs[0].lines.includes('\u2013') ? '\u2013' + prevEnd(segs[0], last) : '')) + '</span>' : '') + '</div>' +
-    segs.map(g => '<p>' + escapeHtml(g.text) + '</p>').join('') +
-    (last.q ? '<div class="prevQ"><span class="prevQl">One question to settle in (optional)</span> ' + escapeHtml(last.q) +
-      ' <button type="button" class="rdBtn" id="prevAns">Show answer</button><div class="prevA" id="prevA" style="display:none">' + escapeHtml(last.a || '') + '</div></div>' : '') +
-    '<button type="button" class="hmBtn prevGo" id="prevGo">Start reading</button></div>';
-}
 
 /* ---- the goal panel ---- */
 let goalWk = null;
@@ -9223,9 +9039,8 @@ function openGoals(wk){
     const s = goalState(k); return s ? '<li><b>' + escapeHtml(s.ws.w.label) + '</b> — ' + escapeHtml(s.text) + ' <button type="button" class="rdBtn" data-open="' + escapeHtml(k) + '">Open</button></li>' : '';
   }).join('');
   $('glOthers').innerHTML = others ? '<h4>Your other goals</h4><ul>' + others + '</ul>' : '';
-  $('glOthers').querySelectorAll('button[data-open]').forEach(b => b.onclick = () => { closeGoals(); openWork(b.dataset.open); });
+  $('glOthers').querySelectorAll('button[data-open]').forEach(b => b.onclick = () => { closeGoals(); lrSit(b.dataset.open, true); });
   $('glSync').textContent = (SERVICE_URL && inviteCode()) ? 'Your progress and goals are saved to your account, so they follow you to your other devices.' : 'Your progress and goals are saved in this browser. Sign in from Home to keep them on all your devices.';
-  $('glStop').style.display = workingOn(goalWk) ? '' : 'none';
   $('goalModal').classList.add('open');
 }
 function glHint(){
@@ -9256,17 +9071,9 @@ function saveGoal(){
     RP.g[goalWk] = { kind: 'pace', per: p, made: Date.now() };
   }
   if (!thOn(goalWk)) RP.th[goalWk] = { on: 1, t: Date.now() };
-  if (!learning()) RP.th._mode = { on: 1, t: Date.now() };
-  rpSave(); closeGoals(); rpRender(); hmContinueRender(); refreshPartMarks();
+  rpSave(); closeGoals(); lrRender();
 }
-function removeGoal(){ RP.g[goalWk] = { del: 1, made: Date.now() }; RP.off[goalWk] = Date.now(); rpSave(); closeGoals(); rpRender(); hmContinueRender(); }
-/* Open a work where the reader last was in it. */
-function openWork(wk){
-  const w = workOfKey(wk); if (!w) return;
-  let best = w.indices[0], bt = -1;
-  w.indices.forEach(i => { const st = RP.s[MANIFEST[i].id]; if (st && (st.t || 0) > bt) { bt = st.t; best = i; } });
-  fillLibrary(best); loadEntryByIndex(best);
-}
+function removeGoal(){ RP.g[goalWk] = { del: 1, made: Date.now() }; RP.off[goalWk] = Date.now(); rpSave(); closeGoals(); lrRender(); }
 function lastInWork(wi){
   const w = WORKS[wi]; if (!w) return null;
   let best = null, bt = 0;
@@ -9281,50 +9088,21 @@ function hmContinueRender(){
   const L = learning(), l = RP.last, m = l && manifestOf(l.id);
   /* The two modes, explained on Home, with the reader's current one marked. */
   let h = '<div class="hcModes"><span class="hcLabel">Two ways to use Lectorium</span><div class="hcModeGrid">' +
-    '<div class="hcMode' + (L ? '' : ' on') + '"><div class="hcModeName"><span class="mIco">🏛️</span>Library mode' + (L ? '' : ' <span>✓ on</span>') + '</div>' +
-      '<p>Wander the shelves. Open any text, read as much or as little as you like, and move on. Nothing is tracked on screen and nothing is asked of you.</p>' +
-      (L ? '<button type="button" class="hmBtn hmGhost" data-setmode="library">Use Library mode</button>' : '') + '</div>' +
-    '<div class="hcMode lrn' + (L ? ' on' : '') + '"><div class="hcModeName"><span class="mIco">📖</span>Learning mode' + (L ? ' <span>✓ on</span>' : '') + '</div>' +
-      '<p>Choose the text you are working on, perhaps the Iliad or the Tao Te Ching. Lectorium tracks how far you have come, helps you keep a pace (a book a week, finish by spring), and will offer optional language and content reviews.</p>' +
-      (L ? '' : '<button type="button" class="hmBtn" data-setmode="learning">Use Learning mode</button>') + '</div></div></div>';
-  if (L) {
-    const mine = myTexts();
-    if (!mine.length) h += '<div class="hcWhere"><span class="hcLabel">Your texts</span>You have not chosen a text yet.</div><button type="button" class="hmBtn" id="hcPick">Choose a text to work on</button>';
-    else {
-      h += '<span class="hcLabel">Your texts</span>';
-      mine.forEach(wk => {
-        const ws = workStats(wk), gs = goalState(wk); if (!ws) return;
-        const pct = ws.total ? Math.min(100, 100 * ws.read / ws.total) : 0;
-        h += '<div class="hcText"><div class="hcTextTop"><b>' + escapeHtml(ws.w.label) + '</b><span>' + (ws.read ? (pct < 1 ? 'under 1%' : Math.floor(pct) + '%') : 'not started') + '</span></div>' +
-          '<div class="rdBar"><span style="width:' + pct + '%"></span></div>' +
-          '<div class="hcGoal">' + escapeHtml(gs ? gs.text : 'No pace set.') + '</div>' + hcMilestones(wk) +
-          '<button type="button" class="hmBtn" data-openwk="' + escapeHtml(wk) + '">Continue</button></div>';
-      });
-      h += '<button type="button" class="rdBtn hcAdd" id="hcPick">Add another text</button>';
-    }
-  } else if (m) {
+    '<div class="hcMode' + (L ? '' : ' on') + '"><div class="hcModeName"><span class="mIco">🏛️</span>Library</div>' +
+      '<p>Wander the shelves. Open any text, read as much or as little as you like, and move on. Nothing is asked of you.</p>' +
+      (L ? '<button type="button" class="hmBtn hmGhost" data-setmode="library">Go to the Library</button>' : '') + '</div>' +
+    '<div class="hcMode lrn' + (L ? ' on' : '') + '"><div class="hcModeName"><span class="mIco">📖</span>Learning</div>' +
+      '<p>Choose the texts you want to study. Learning opens at the sentence where you stopped, brings back the words you looked up, and asks a few questions about what you read.</p>' +
+      '<button type="button" class="hmBtn" data-setmode="learning">' + (L ? 'Back to Learning' : 'Go to Learning') + '</button></div></div></div>';
+  if (!L && m) {
     h += '<div class="hcWhere"><span class="hcLabel">Where you left off</span> ' + escapeHtml(m.workEn || m.work || m.titleEn || m.title || '') +
       (m.part && (m.workEn || m.work) ? ' · ' + escapeHtml(m.part) : '') + (l.at ? ', ' + escapeHtml(l.at) : '') + '</div>' +
       '<button type="button" class="hmBtn" id="hcGo">Continue reading</button>';
   }
   box.innerHTML = h; box.style.display = '';
-  box.querySelectorAll('[data-setmode]').forEach(b => b.onclick = () => { const on = b.dataset.setmode === 'learning'; setMode2(on); if (on && !myTexts().length) hcPickGo(); });
-  box.querySelectorAll('[data-openwk]').forEach(b => b.onclick = () => { closeWelcome(); openWork(b.dataset.openwk); });
-  if ($('hcPick')) $('hcPick').onclick = hcPickGo;
+  box.querySelectorAll('[data-setmode]').forEach(b => b.onclick = () => { const on = b.dataset.setmode === 'learning'; closeWelcome(); if (on !== learning()) setMode2(on); });
   if ($('hcGo')) $('hcGo').onclick = () => { closeWelcome(); if (!story || story.id !== l.id) { const i = MANIFEST.findIndex(x => x.id === l.id); if (i >= 0) { fillLibrary(i); loadEntryByIndex(i); } } };
 }
-/* Choosing a text: close Home on the current text, where Learning mode asks "Work on …?",
-   with the work menu ready to pick another. */
-/* Quiet milestones (Learning mode only): what is finished, never points or streaks. */
-function hcMilestones(wk){
-  const C = workChapters(wk); if (!C) return '';
-  const done = C.list.filter(c => chState(c).fin);
-  if (!done.length) return '';
-  const names = done.length <= 2 ? done.map(c => c.label).join(' and ') : fmtN(done.length) + ' ' + C.nouns;
-  return '<div class="hcMile">\u2713 ' + escapeHtml(names) + ' finished</div>';
-}
-function hcPickGo(){ rpPick = true; closeWelcome(); rpRender(); setTimeout(() => { try { $('rdStrip').scrollIntoView({ block: 'center' }); $('workSel').focus({ preventScroll: true }); } catch(e) {} }, 80); }
-
 /* ---- keeping a signed-in reader's devices in step ---- */
 function rpSyncSoon(ms){ clearTimeout(rpSyncTimer); rpSyncTimer = setTimeout(() => rpSyncNow(false), ms); }
 function rpSyncNow(keepalive){
@@ -9335,9 +9113,9 @@ function rpSyncNow(keepalive){
   rpDirty = false;
   svcPost('/progress', body, keepalive).then(d => {
     if (!d || !d.data) return;
-    RP = rpFix(rpMerge(RP, d.data)); rpWrite(); refreshPartMarks(); modeRender();
+    RP = rpFix(rpMerge(RP, d.data)); rpWrite(); refreshPartMarks();
     if (story && rpCtx) { const st = RP.s[story.id]; if (st && st.r) { let n = 0, u = 0; rpCtx.units.forEach((x, i) => { if (bmHas(st.r, i)) { n++; u += x; } }); if (!story._full) { st.n = n; st.u = u; } } }
-    rpRender(); hmContinueRender();
+    rpRender(); hmContinueRender(); if (learning() && !LR && $('lr').querySelector('.lrHd') && !(document.activeElement && document.activeElement.id === 'lrFind')) lrRender();
   }).catch(e => { if (/not found|404/i.test(String(e && e.message))) rpSyncOff = true; else rpDirty = true; });
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && rpDirty) rpSyncNow(true); });
@@ -9370,11 +9148,11 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
       if (MANIFEST.length && gated()) {
         offerReady().then(() => {
           if (last == null || offerOf(MANIFEST[idx].id) === 'soon') { let j = MANIFEST.findIndex(x => x.id === 'odyssey-001' && offerOf(x.id) !== 'soon'); if (j < 0) j = MANIFEST.findIndex(x => offerOf(x.id) !== 'soon'); if (j >= 0) idx = j; }
-          fillLibrary(idx); loadEntryByIndex(idx);
+          fillLibrary(idx); loadEntryByIndex(idx); if (learning()) lrEnter();
         });
       }
       else if (MANIFEST.length) { fillLibrary(idx); loadEntryByIndex(idx); }
-      if (MANIFEST.length) { hmContinueRender(); rpSyncSoon(800); }
+      if (MANIFEST.length) { hmContinueRender(); rpSyncSoon(800); if (learning() && WORKS.length) lrEnter(); }
       else { fillLibrary(null); $('stTitle').textContent = 'No stories found'; $('stSub').textContent = ''; }
     })
     .catch(() => {

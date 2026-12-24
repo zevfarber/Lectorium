@@ -283,3 +283,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | thromthoirthim cotulta | heavy-fit of-sleep | heavy fit of sleep |
 | rothnúall corcra (uncertain) | a-wheel-ball crimson | one round crimson ball |
 | a trí comlín | their three equal-numbers | three times their own number |
+| carpat serda | the chariot bladed | the scythed chariot |
+| catha ocus comraic ocus comlaind | of-battle and of-combat and of-contest | of battle and combat and contest (keep the order of the line) |
+| teora búada araidechta | three victories of-charioteering | the three mastering feats of charioteering |
+| innell chró Bodba | the instrument of-the-pen of-Bodb | the engine of the Bodb’s fold |
+| colg dét | sword of-tooth | tooth-hilted sword |
+| fúathbróc, fúathróc | apron | apron |
+| riastarda | was-contorted | warping, was warped |
+| cuach cera (meaning unknown) | a-cup cera | cuach cera (left in Irish) |

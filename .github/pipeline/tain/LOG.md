@@ -60,3 +60,4 @@
 - 2026-12-24 · tain-029 established (pp. 351–373, lines 2509–2607) · two blind readings compared by script; the open places settled on the page images; from p. 351, line 1, to p. 373, line 1 (parts.json corrected); four supplied words or word groups and two struck letters logged; 0 unsure.
 - 2026-12-24 · tain-030 established (pp. 373–385, lines 2607–2698) · two blind readings compared by script; the open places settled on the page images; from p. 373, line 1; the names of the dead on p. 385 from the Book of Leinster column only, set as a running list; 0 unsure.
 - 2026-12-24 · tain-028 published (59 units, 172 new forms) · reviewed by one helper, two passes; 1 wrong, 3 unsupported and some 11 imprecise places and 3 glossary entries corrected; validator PASS; no audio.
+- 2026-12-24 · tain-029 published (83 units, 290 new forms) · reviewed by one helper, two passes; 3 wrong and 5 imprecise places and 1 glossary entry corrected; validator PASS; no audio.

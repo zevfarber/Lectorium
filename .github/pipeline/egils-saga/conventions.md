@@ -74,6 +74,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Fiðr / Finnr enn skjálgi | Fiðr / Finnr the Squinter (one man, two forms of the name) |
 | Eyvindr skáldaspillir | Eyvindr Skald-Spoiler |
 | Sighvatr rauði | Sighvatr the Red |
+| Hæingr (alone, of Ketill the younger) | Hæingr (note: the nickname “Salmon” used as his name) |
+| Ormr enn sterki | Ormr the Strong |
+| Vetrliði skáld | Vetrliði the Skald |
+| Ófeigr grettir | Ófeigr Grettir (sense uncertain) |
+| Rangá en ýtri / en eystri | the outer / the eastern Rangá |
+| Hof, Hrafntoptir, Fljótshlíð, Merkiá, Breiðabólstaðr, Hlíðarendi, Hváll, Stórólfsvǫllr, Hválslœkr, Brekkur, Vǫllr, Þverá, Hildisey, Móeiðarhváll | as in the Norse |
+| Valdres, Vors | Valdres, Vors (note: Voss) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -193,3 +200,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | húsfreyja | housewife | mistress of the house |
 | bautasteinn | memorial-stone | memorial stone |
 | málstofa | speech-room | council room |
+| nema land | take land | take land |
+| landnámamaðr | land-taking-man | settler |
+| lǫgsǫgumaðr | law-speaker | lawspeaker |
+| landkostir | land-choices | what the land has to offer |
+| telja fyrir e-m | talk before him | try to put heart into him |
+| leggjaz í kǫr | lay-oneself in sickbed | take to a sickbed |
+| á grúfu | on face | face down |
+| mannsómi | man-honour | mark of honour |

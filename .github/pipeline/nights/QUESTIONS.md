@@ -4792,3 +4792,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Queen breaks in at P1536L12 and from P1536L14 tells the young man's story herself; the quotation marks follow this, also in the next nights.
 - Notes: the locusts of Qurʾān 54:7 were checked. A note on the servants' posture was not found in a source and is left out.
 - Nothing waits on the owner. Night 503 (P1537L06) is next.
+
+## Night 503 (P1537L06–P1539L09, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprint corrected (emend.json), seen on the page image: P1538L02 كان, read كانت.
+- P1537L16 جانب: a mark stands over the ب (zoomed at 500 ppi), perhaps a ḍamma. The archive does not have it; our pointing jānibun agrees with a ḍamma. The rest was read once at 170 ppi without zooming.
+- Kept as printed: السعيدان, مكتوبافيه as one word; the dotted ي of يتأتي; وادى; رؤس.
+- Readings: الاربعة وزراء الرؤساء (P1537L13), 'the four viziers, the chiefs'; وعدوه (P1538L20) ʿaddawhu, 'they crossed it'; اطلعوا (P1538L17) aṭliʿū, 'bring out'.
+- Notes checked: Hughes, Dictionary of Islam, for ghouls, ifrits, marids and the encircling sea; Qurʾān 27:17–18 for the Valley of the Ants; Spiro (1895) for the spoken use of baqiya and the plural ʿawāmīd.
+- The night stops in mid-sentence (P1539L08).
+- Nothing waits on the owner. Night 504 (P1539L10) is next.

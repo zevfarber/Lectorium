@@ -36,11 +36,11 @@
 | kalila-045 | The last knot, and the friendship kept at a distance | de Sacy pp. 223–227 | published |
 | kalila-046 | The bird Fanza and the king’s son | de Sacy pp. 228–232 | published |
 | kalila-047 | The bird takes leave of the king | de Sacy pp. 232–235 | established |
-| kalila-048 |  | de Sacy pp. 236–241 | todo |
-| kalila-049 |  | de Sacy pp. 242–246 | todo |
-| kalila-050 |  | de Sacy pp. 247–251 | todo |
-| kalila-051 |  | de Sacy pp. 252–256 | todo |
-| kalila-052 |  | de Sacy pp. 257–260 | todo |
+| kalila-048 | The lion’s ascetic steward, and the hidden meat | de Sacy pp. 236–241 | established |
+| kalila-049 | The jackal accused and cleared | de Sacy pp. 241–246 | established |
+| kalila-050 | The eight dreams of King Bilādh, and the Brahmans’ plot | de Sacy pp. 247–251 | established |
+| kalila-051 | Īrākht’s counsel, and Kibāriyūn’s reading of the dreams | de Sacy pp. 251–256 | established |
+| kalila-052 |  | de Sacy pp. 256–260 | todo |
 | kalila-053 |  | de Sacy pp. 261–265 | todo |
 | kalila-054 | The Lioness, the Horseman and the Jackal | de Sacy pp. 266–269 | todo |
 | kalila-055 | The Ascetic and His Guest | de Sacy pp. 270–271 | todo |

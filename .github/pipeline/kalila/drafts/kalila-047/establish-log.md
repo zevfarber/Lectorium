@@ -12,3 +12,5 @@ Doubtful sense, not a doubtful reading: 233.1 والاحتراس من المكا
 The edition's own list of corrections has nothing on these pages, and no correction of ours is made.
 Page joins: catchwords الحازم, اذا, النبل match the next pages; باب opens the next chapter.
 Boundary: starts 232.9 قال الملك, after عليك السلام (046); ends with the closing formula, 235.10.
+
+Corrected later the same day: 233.1 المكان → المكاره (the joined ره of this type, as in بفجوره 239.1 and كاره 238.10); part pinned again. See LOG.md.

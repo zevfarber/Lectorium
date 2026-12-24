@@ -197,6 +197,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | á tái | on the-path | on the path before the house |
 | Goððióð | the-Goth-people | the people of the Goths |
 | hvǫt | urging | urging |
+| Hróðrglǫð | as in the Norse, nominative | the same |
+| trýtti æ trǫno hvǫt (Hamð. 17) | trýtti ever of-the-crane the-urging | left out, "…" |
+| brǫnga (Hamð. 20), hléð (Hamð. 22) | left in Norse, meaning uncertain | left out, "…" |
+| kvistskæða (Hamð. 5) | the twig-harming-one | the one who hurts the branches |
+| grey norna | the-dogs of-the-norns | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

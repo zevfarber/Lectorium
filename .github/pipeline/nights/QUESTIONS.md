@@ -5423,3 +5423,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words closed up in print stay joined, as P1717L20 السعيدان, P1719L09 فطافوابه, P1721L14 صاربين.
 - The signature at the foot of p. 1722 (ض) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 552 (P1651L18–P1654L08, prepared 2026-12-24, unattended)
+- Drafted by the publisher, with pp. 42–45 of our scan open at 200 dpi; reviewed once by a separate agent, who compared every line with the scan: no difference from the archive. The Toronto copy was not opened.
+- Doubtful, kept as printed: P1652L14 مدينة, where المدينة or مدينته is expected (note). P1652L20 لم تركب is read lam tarkab, "you did not ride", which makes sense after لاي شيء, so it is not treated as a misprint for لم لا تركب (note).
+- P1653L03 شريحته: "girth" is a guess from the sense, and the note says so.
+- Not looked up in a source: ḥaẓẓ as "pleasure", barrada "to file", aʿraḍa for ʿaraḍa, rikāb for the pair of stirrups.
+- Nothing waits on the owner.

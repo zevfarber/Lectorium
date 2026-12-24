@@ -56,6 +56,12 @@ Record: `../text-sources.json`.
 | Óláfr feilan | Óláfr Feilan (left) |
 | Sviðukári | Kári of-the-Burning (`l`), of the Burning (`i`) |
 | Skagi, Strandaflói, Suðrstrandir, Innstrandir, Strandir, Drangar, Árnes, Ingólfsfjǫrðr, Ófœra, Veiðileysa, Kaldbakr, Byrgisvík, Kolbeinsvík, Kaldbaksvík, Kaldbakskleif, Reykjarfjǫrðr, Reykjanes, Grettisgeil, Hæll, Hvammr, Kjalarnessþing, Alþingi | left, in the nominative (the note explains) |
+| Þorgrímr hærukollr | Þorgrímr Grey-Head |
+| Þorgeirr flǫskubakr | Þorgeirr Flask-Back |
+| Auðun skǫkull | Auðun Skǫkull (left; the note explains) |
+| Miðfjarðar-Skeggi | Miðfjarðar-Skeggi (left; the note explains) |
+| Kaldbeklingar | Kaldbakr-people (`l`), the people of Kaldbakr (`i`) |
+| Gnúpr, Miðfjǫrðr, Tréfótshaugr, Víðidalr, Ásgeirsá, Eyvindarfjǫrðr, Víkin | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -101,4 +107,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | bú | household | farm |
 | eptirmál | after-suit | case for the killing |
 | gǫrð | arbitration | arbitration |
+| naust | boat-house | boat-house |
+| áskilnaðr | dissension | dissension |
+| sundrþykki | discord | discord |
+| sættir | settlement | settlement |
+| til hǫfuðs (+ dat.) | to the-head | to take (someone's) life |
+| mikill fyrir sér | great for himself | of great weight |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

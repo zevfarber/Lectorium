@@ -61,6 +61,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Vefsni | Vefsnir |
 | Vágum | Vágar (note: in the Lofoten islands) |
 | Hǫrðalandi | Hǫrðaland |
+| Sigtryggr snarfari | Sigtryggr Quick-Farer |
+| Hallvarðr harðfari | Hallvarðr Hard-Farer |
+| Þórir þruma | Þórir Þruma (also the name of the royal farm) |
+| Gautelfr, Elfina | Gautelfr, the Elfr (note: Göta älv) |
+| Vestfold, Hísing, Byrða, Foldin, Líðandisnes | as in the Norse nominative (Foldin: the Oslo Fjord) |
+| á Eyri, Eyrarfloti | Eyrr, the Eyrr fleet |
+| í Víkinni, í Vík | the Vík |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -157,3 +164,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | fjárdráttr | property-drawing | carrying off wealth |
 | knǫrr, kaupskip | cargo-ship, trade-ship | trading ship |
 | halda til njósn | hold to spying | have a watch kept |
+| sendiferð | errand-journey | mission |
+| heimferð (hostile) | home-journey | attack at home |
+| þjóðleið, útleið | people-way, outer-way | main route, outer course |
+| ármaðr | steward | steward |
+| nesnám, strandhǫgg | ness-taking, strand-hewing | plundering headlands, slaughtering cattle on the shore |
+| manngarðr | man-ring | ring of men |
+| gæfa | luck | luck |
+| etja kappi við | pit zeal against | match oneself against |
+| halda til jafns við | hold to even against | be a match for |
+| at skǫpuðu | by the-shaped | in the course of nature |

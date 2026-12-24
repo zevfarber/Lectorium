@@ -91,3 +91,4 @@ Settled in kalila-019: الناسك — “the ascetic” · الحجّام — 
 Settled in kalila-020: العلجوم — “the heron” · السرطان — “the crab” · الاسود — “the black snake” (black-snake in `l`) · اجمة — “reedy marsh” where it holds water · الحرمان, الفتنة, الهوى, الفظاظة, الزمان, الخرق —
 “deprivation, strife, passion, harshness, the times, ineptitude” · حلى — “jewellery” · غداء — “dinner” · القرعة — “the lot” · اراح من — “rid of” · جبّ — “well” · animals are “he” (the hare “she”).
 Settled in kalila-021: حازم — “prudent” (resolute in `l`) · عاجز — “helpless” (incapable in `l`) · كيّس — “shrewd” · اللئيم — “the base man” · قرين, plural قراين — “those about him” · the fish are “she”.
+Settled in kalila-022: القملة, البرغوث — “the louse” (she), “the flea” (he) · ذمّة — “pledge” · غدر — “treachery, betray” · السلاطين — “rulers” · السلامة — “well-being” in `l`.

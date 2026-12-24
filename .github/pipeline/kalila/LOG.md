@@ -45,3 +45,7 @@ Unsure: 125.15 فقاء (place of the hamza), 126.10 مِلْكها (sukūn), 12
 2026-12-24 · kalila-021 · PUBLISHED · de Sacy pp. 105.6–109.14 · 77 units, 343 new glossary entries, 15 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 5 low in the units, 7 medium and 8 low in the glossary; pass 2: 3 low; none in the Arabic. Not checked: 108.5 and 109.3 at a larger zoom, any dictionary; the glossary and most notes were
 read in full once, not twice. Correction said in the notes: 109.13 (ours). Doubt stated: الا (105.11), المصروع (106.15), وامان (107.8), سوء (108.11), القوم … ويروح (109.11–12), آخذهم (109.12).
+
+2026-12-24 · kalila-022 · PUBLISHED · de Sacy pp. 109.15–114.3 · 60 units, 271 new glossary entries, 20 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 3 medium and 4 low in the units, 8 medium and 12 low in the glossary; pass 2: 4 low; none in the Arabic. Not checked: 111.10 at a larger zoom, any dictionary; the glossary and most
+notes were read in full once, not twice. Doubt stated in the notes: غلظت (109.15), اكره (111.10), يعلن (112.3), خبرا (112.13), يصب (113.14).

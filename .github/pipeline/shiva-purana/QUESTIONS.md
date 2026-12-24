@@ -336,3 +336,5 @@
   Read by sense: v. 5 कर्मानुसंधयेत् [?]; v. 20 समागत्य without a subject [?]; v. 30 first half [?]; v. 55 द्विजः as an address [?]; v. 67 सर्वदेवशिवेन [?].
 - 2026-12-24 · shiva-purana-079 (Sṛṣṭi 19): no misprints in letters; two words are divided in print (v. 11 °सहस्रां शु°, v. 29 अब्रवीद्या ज्ञदत्तिं), told in the notes.
   Read by sense: v. 5 शिवैकादशम् [?]; vv. 6–7 what the accusatives hang on [?]; v. 8 अयुतं शतम् [?]; v. 20 कुरु त्वं मे तपःप्रभाम् [?]; v. 23 अधिवर्णयेत् [?]; v. 33 पुरम् [?].
+- 2026-12-24 · shiva-purana-080 (Sṛṣṭi 20): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 4 ब्रह्मनिष्फलः → ब्रह्मनिष्कलः [?]; v. 43 सिंहाससने → सिंहासने, विराजाधिकं → रराजाधिकं [?]; v. 49 स्वस्थानश्च → स्वस्थानञ्च; v. 54 उवाच → उवास. The emendations are ours; no other text was opened.
+  Read by sense: v. 7 त्रैलोक्याम्; v. 17 वाहः as a name [?]; v. 21 देवेशं [?]; v. 22 सर्वेशः as a name [?]; v. 28 °गणैर् (गुणैर् [?]); v. 52 मित्रतागमनं [?].

@@ -26,3 +26,22 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 - Völuspá: many words are disputed (the names of the dwarfs, ginnungagap, the end of the poem). Say so in the note; give the literal picture in `l`. Its opening and its Ragnarok stanzas are famous in English: fix our renderings from the grammar before drafting, record them here.
 - The dwarf list is translated as a list of names; the glossary gives the sense where it is clear.
 - Names as in Völsunga saga's conventions; Vǫluspá is "Völuspá" in English text.
+
+## House renderings (fixed with part 01, from the grammar)
+| Norse | `l` | `i` |
+|---|---|---|
+| Hlióðs bið ek allar helgar kindir | A hearing ask I all holy kindreds | I ask all the holy families for silence |
+| Þá gengo regin ǫll á rǫkstóla, ginnheilog goð, ok um þat gættuz (refrain) | Then went the powers all to the judgment-seats, the most-holy gods, and about that took-counsel | Then all the powers, the high and holy gods, went to their seats of judgment and considered |
+| Valfǫðr | Valfather | the Father of the Slain |
+| regin / goð / æsir | the powers / gods / æsir | the powers / gods / the Æsir |
+| iǫtunn / þurs | giant | giant |
+| heimr (nío heima) | home | world |
+| miǫtviðr | measure-tree | tree of measure |
+| gap ginnunga | gap … of-ginnungar | a vast empty gap (the note explains) |
+| ørlǫg | fate | fate |
+| ǫnd, óðr, litr | breath, spirit, colour | the same |
+| íviði, lá | left in Norse, meaning unknown | the same |
+| Iðavǫllr, Yggdrasill, Urðr, Verðandi, Skuld, Hœnir, Lóðurr, Burr, Ymir, Brimir | as in the Norse, nominative | the same |
+
+Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.
+Cross-references in notes use Bugge's numbers, the ones in the margin.

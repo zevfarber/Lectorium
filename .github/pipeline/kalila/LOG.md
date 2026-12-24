@@ -150,3 +150,6 @@ Unsure: 240.1 a mark under امرى; 240.15 a third dot over جرت; 243.3 a blo
 2026-12-24 · kalila-047 · PUBLISHED · de Sacy pp. 232.9–235.10 (closes the chapter of the King and the Bird Fanza) · 46 units, 157 new glossary entries, 26 broadened. Drafted by one helper; both review passes by a second one; read through once more by a third, who published.
 Pass 1: 2 medium and 6 low in the units, 3 medium and 11 low in the glossary; pass 2 and the last reading: no change. Not checked: any dictionary; the images not letter by letter; the published entries of known forms not read again in the last reading.
 Doubt stated in the notes: 232.10 the endings of صغير ولا كثير, 232.14 تؤاخذ, 234.15 الريب.
+2026-12-24 · kalila-048 · PUBLISHED · de Sacy pp. 236.1–241.15 (opens the chapter of the Lion and the Ascetic Jackal) · 74 units, 261 new glossary entries, 23 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 2 medium and 3 low in the units, 4 low in the glossary; pass 2: 2 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 236.6 ظلم, 239.2 فلا يخلط, 239.9 وابلغ, 240.15 ان جرت, 241.3 فان, 241.8 الخلايق, 241.15 عيونه; 237.7 مع ان follows the edition's list, 240.12 استطابه is our correction.

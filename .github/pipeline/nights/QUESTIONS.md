@@ -5408,3 +5408,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words closed up in print stay joined, as P1708L05 لاتغيره, P1712L13 السعيدان, P1712L19 ارادان.
 - The signature at the foot of p. 1714 (ص) is not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1738–1745 (pp. 1716–1723, vol. 3 pp. 107–114, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened). A program compared them: 28 places differed. Thirteen were only convention (the sign for a hamza after و or ي, شهرزاد, عبد الصمد) and follow the first reading without a new crop. The second reader settled the other 15 on enlarged crops of our scan beside the Toronto copy; there was no third reader. The verse was read enlarged by both.
+- The first reading was changed in seven places. Five are words closed up in print: P1719L06 لناعشب, P1719L14 نظروافي, P1719L15 مكتوبافيه, P1720L06 اماترى, P1723L21 ووضعوهافيها. In two both readers had read a final ي with dots, but the Toronto copy has none, so the dots are taken for blots of our copy: P1718L08 وعلى, P1719L07 على.
+- Likely misprints, kept as printed: P1716L17 راوا without hamza; P1717L16 مشرتة (مشرقة; the dots are uneven in the Toronto copy); P1718L01 اّيتها, with the shadda over the alif; P1718L01 شانك; P1718L14 عملت (علمت); P1718L20 ذو الرتب (ذوو); P1718L22 قدمو (قدموا); P1719L02 واعدلت (وعدلت); P1719L17 تَرَغَبُ (تَرْغَبُ); P1719L20 قُبُوْرِ with one kasra; P1720L11 ابن فرعون (اين); P1720L12 اقرضهم (قرضهم); P1721L11 و at the end of the line, هو on the next; P1722L23 امير موسى without ال; P1723L11 موسي (موسى); P1723L18 والشياطبن (والشياطين).
+- Still open:
+  - P1719L01 ترمز: a name.
+  - P1719L18 يرُدُّ: the first damma stands between ي and ر in both copies (يُرَدُّ or يَرُدُّ).
+  - P1719L21 كَانَّمَا: one fatha only at the beginning.
+  - P1720L01 حِلٌّ: the tanwīn is blotted.
+  - P1721L04 املاؤها: the sign over the و looks like a damma in both copies; read as a hamza.
+  - P1722L17–L19, the creed, is prose with printed vowels: اِلهَ and عَلى have one fatha, كُلّ and قَديْرٌ no kasra.
+- Words closed up in print stay joined, as P1717L20 السعيدان, P1719L09 فطافوابه, P1721L14 صاربين.
+- The signature at the foot of p. 1722 (ض) is not transcribed.
+- Nothing waits on the owner.

@@ -4623,3 +4623,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1515L07 وراى has no hamza. P1521L15 مخاييل is clear. P1512L18 ورأى, P1512L23 بلوقيا, P1515L10 ساروا, P1515L12 مرصع, P1519L02 وسار, P1520L03 سافرت, P1520L11 تأمري and P1521L05 شيء ابيض are blotted, and both readers agree on them.
 - Words set without a visible gap are joined, as before (فمدّيده, السعيدان in P1514L09, P1516L02 and P1518L07, but السعيد ان in P1520L02; وصاروايتعجبون, ومالنا, لايعلم, ساروابه, فاذاهي, دخلوابه, اتواقدام, امران, يدخلوابه, فدخلوابه, صخراحك, بماجرى, ماجرى, جملامسلوقة, وبعضهافيه, اريدان, ويتناكحاثاني, مانقدر, الّاان, ماادخل, واحدامنهم). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1519 are not transcribed.
 - Nothing waits on the owner.
+## Night 486 (P1499L09–P1501L09, drafted and reviewed 2026-12-24, unattended)
+
+- Misprint corrected (emend.json), seen on the page image: P1500L13 خرانة, read خزانة.
+- The Queen of the Serpents begins the story of Bulūqiyā, so `title` is now the running title of pp. 589–593 (حكاية ملكة الحيات قدام حاسب كريم الدين قصة بلوقيا) and `part` names The Story of Bulūqiyā; keep both while the running title lasts.
+- Kept as printed: اريدان as one word; markab feminine; the old spelling التورىٰة.
+- Our readings: the name بلوقيا has no marks in the print and is given as Bulūqiyā; wa-qad kāna istakhrajahu … (P1500L12–14) is taken as the teller’s words, though it could close Bulūqiyā’s speech, and the note says so.
+- Nothing waits on the owner. Night 487 (from P1501L10) is next.

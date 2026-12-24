@@ -9,3 +9,4 @@
 - 2026-12-23 · njals-saga-005 · 20.22 `eigi` is supplied by editors against the manuscripts and stands in the print without a bracket. Decided: kept; the drafter's note says so.
 - 2026-12-23 · njals-saga-001 · decided, nothing waits: Þrándargil (5.5) stands as printed; the editor's own guess, Hrútagil, is only in the note, because it is an emendation, not a misprint. "leiddi til arfs" (6.14) follows the editor, and the note says others read it differently.
 - 2026-12-23 · njals-saga-002 · decided, nothing waits: "sem ek grípa gulli á við þá" (9.3) is obscure; the translation follows the editor, and the note gives the older reading and says that he doubts it.
+- 2026-12-24 · njals-saga-007, 008, 010 · decided, nothing waits: kept as printed: `hón` (27.16) and `vóru` (39.22), odd spellings but no clear misprints; `lét` (31.1, participle of ljá) and `sé` (32.3, past of síga) are correct old forms.

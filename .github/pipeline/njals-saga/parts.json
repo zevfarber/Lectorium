@@ -115,8 +115,11 @@
    ],
    "file": "njals-saga-006.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok kom aldri vestr þar síðan."
+   "status": "established",
+   "after": "ok kom aldri vestr þar síðan.",
+   "name": "The claim at the Law Rock",
+   "closing": "ok reið heim við svá búit.",
+   "sha256": "23ff789c8ffca393af16c78bdd47eaec05c3f36d201840b08b8030176c007584"
   },
   {
    "id": "njals-saga-007",
@@ -132,7 +135,11 @@
    ],
    "file": "njals-saga-007.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hallgerðr’s wedding",
+   "closing": "ok hafði hann þegar bana.",
+   "after": "ok reið heim við svá búit.",
+   "sha256": "8878da42d066d636e289f01ab575a0903d723663ba842f2852459a9e4e78bae0"
   },
   {
    "id": "njals-saga-008",
@@ -147,7 +154,11 @@
    ],
    "file": "njals-saga-008.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Fog on the ridge",
+   "closing": "Fé Hallgerðar gekk fram ok gerðiz mikit.",
+   "after": "ok hafði hann þegar bana.",
+   "sha256": "3a127dc06925231aa5943eedee931a78f8fae75d02d31aabe064cc1443ef0aa3"
   },
   {
    "id": "njals-saga-009",
@@ -162,7 +173,11 @@
    ],
    "file": "njals-saga-009.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Glúmr’s errand",
+   "closing": "Er nú kyrt, þar til er menn ríða til boðs.",
+   "after": "Fé Hallgerðar gekk fram ok gerðiz mikit.",
+   "sha256": "a446f1170a5b457365e393f4051a76bf2f3aec7df2fcc4063ddafc23dc4c19fd"
   },
   {
    "id": "njals-saga-010",
@@ -179,7 +194,11 @@
    ],
    "file": "njals-saga-010.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The farm at Varmalœkr",
+   "closing": "Hann gekk í braut ok glotti við.",
+   "after": "Er nú kyrt, þar til er menn ríða til boðs.",
+   "sha256": "ae7541aeef2ec0555d4bca4b39fc778fcc653438dd6458dfb3b38ed755268513"
   },
   {
    "id": "njals-saga-011",
@@ -196,7 +215,8 @@
    ],
    "file": "njals-saga-011.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Hann gekk í braut ok glotti við."
   },
   {
    "id": "njals-saga-012",

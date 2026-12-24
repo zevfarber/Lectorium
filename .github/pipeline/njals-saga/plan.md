@@ -9,11 +9,11 @@
 | njals-saga-003 | After the inheritance | chapters 4–5, pp. 11–14 | published |
 | njals-saga-004 | The queen’s ring | chapter 6, pp. 15–18 | published |
 | njals-saga-005 | Unnr speaks to her father | chapter 7, pp. 18–21 | published |
-| njals-saga-006 |  | chapters 8–9, pp. 21–25 | todo |
-| njals-saga-007 |  | chapters 10–11, pp. 25–29 | todo |
-| njals-saga-008 |  | chapter 12, pp. 29–34 | todo |
-| njals-saga-009 |  | chapter 13, pp. 34–38 | todo |
-| njals-saga-010 |  | chapters 14–16, pp. 38–42 | todo |
+| njals-saga-006 | The claim at the Law Rock | chapters 8–9, pp. 21–25 | established |
+| njals-saga-007 | Hallgerðr’s wedding | chapters 10–11, pp. 25–29 | established |
+| njals-saga-008 | Fog on the ridge | chapter 12, pp. 29–34 | established |
+| njals-saga-009 | Glúmr’s errand | chapter 13, pp. 34–38 | established |
+| njals-saga-010 | The farm at Varmalœkr | chapters 14–16, pp. 38–42 | established |
 | njals-saga-011 |  | chapters 17–19, pp. 42–47 | todo |
 | njals-saga-012 |  | chapters 20–21, pp. 47–51 | todo |
 | njals-saga-013 |  | chapter 22, pp. 51–54 | todo |

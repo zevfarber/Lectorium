@@ -4868,3 +4868,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: ايها before women (note); بابَ after الى, read bābi (note); the verse, with its missing or odd vowels (note).
 - Notes: malakūt checked in Johnson's Persian dictionary (1852); the unsourced remarks on spoken Arabic (labisna) and on the usual form of 'they swam' were cut. Qurʾān 2:60 and 2:74 were looked up by the drafter, not again by the reviewer. The metre, ṭawīl, was scanned by both.
 - Nothing waits on the owner. Night 510 (P1550L15) is next.
+
+## Night 510 (P1550L15–P1552L15, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), zoomed at 510 ppi on the page images: P1550L17 العطريه, read العطرية; P1551L04 قلما, read فلما (the two dots run together).
+- Read once against the page images at 170 ppi. Also zoomed: ماجرى (P1551L06, the last letter blotted), بماجرى (P1551L07) and بكي (P1551L16), all as archived.
+- Kept as printed: بكي; يعينك where the jussive would be expected (note); the closed-up words; the verse, with its missing vowels and الْخَيَالُ after ليت (note).
+- Notes: khayāl is 'phantom, vision' in Johnson's Persian dictionary (1852); that it is the beloved's image, coming by night, is our reading and the note says so. ḥubāb 'serpent' was looked up in Johnson by the drafter, not again by the reviewer. The metres, ṭawīl and basīṭ, were scanned by both.
+- Nothing waits on the owner. Night 511 (P1552L16) is next.

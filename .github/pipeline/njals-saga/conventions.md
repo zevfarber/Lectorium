@@ -108,6 +108,10 @@ Record: `../text-sources.json`.
 | Elfr | the Elfr (`l`); the river (`i`), the Göta älv |
 | Smálǫnd, Rafali, Eysýsla | as in the Norse; today's names in the note |
 | Haraldr Gormsson | Haraldr Gormr's-son (`l`); Haraldr Gormsson (`i`) |
+| Rangæingar, Mosfellingar, Dalamenn | the Rangæingar, the Mosfellingar, the Dalir-men (`l`); the people of Rangá, Mosfell, Dalir (`i`) |
+| Hákonarnautr | Hákon's-Gift (`l`); Hákon's Gift (`i`) |
+| blandinn (of a person) | mixed (`l`); of a mixed nature (`i`) |
+| jafnræði | even-match (`l`); equal match (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

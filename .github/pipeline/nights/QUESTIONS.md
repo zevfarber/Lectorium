@@ -4516,6 +4516,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From general knowledge, not looked up: khawwāṣ as a worker in palm leaves; sura 112. No older source found for the tale, no author for the verses.
 - Nothing waits on the owner. Night 478 (from P1481L07) is next.
 
+## Night 478 (P1481L07–P1482L19, drafted and reviewed 2026-12-24, unattended)
+
+- P1481L13 نعِمْ: at 900 dpi the sukūn stands over the ʿayn and the kasra under the join of ن and ع, so the print reads نِعْم, niʿma. The archive puts the marks one letter too far on. The archive is unchanged (a publishing run does not edit it); the reading text has نِعْمَ. The same archived form at P1477L08 (Night 476, whose note calls ‘yes’ possible) was not checked on the scan: a transcribing or attended run should look at both.
+- `title` and `part` take the new tale's name from the running title of pp. 572–573, حكاية نبي من الانبياء: ‘One of the Prophets’. The tale goes on into Night 479 with verses; keep the name.
+- P1482L07 وارِدَ is not a misprint: an accusative of state in construct, wārida al-ʿayni.
+- Our readings: ‘Leave me’ in the last verse is given to the physician; the print does not show the speaker, and the note says so.
+- Kept as printed and named in the note: verse بِالْطَّبِيْبِ, سَفُوْحِ, وَلِا, سِرُّ, يُدْرَكَ, فَكَيْفُ, اَحْكَمُ; prose علي (P1482L10), joined السعيدان, يارب.
+- Nothing waits on the owner. Night 479 (from P1482L20) is next.
+
 ## PDF 1504–1515 (pp. 1482–1493, transcribed 2026-12-23, unattended)
 - PDF 1510–1511 (vol. 2 pp. 578–579, archive pp. 1488–1489) are placeholders and have no lines. Ten real pages were taken in this run, because two readers had already read that far. The gap falls inside Night 481 (P1487L18–P1490L13): the end of the Israelite’s family story and the heading and opening of Abū al-Ḥasan and the leper are lost. The next label printed is 482, so no label is missing and `LOST_OPENINGS` stays as it is. The night is published with the gap marked after P1487L22 (publish-runbook, last section).
 - Likely misprints, kept as printed, for the publishing runs to weigh: P1482L07 وارِدَ (وارد); P1483L04 تَعبَا (تَعِبَا); P1483L13 في وجه (ذي وجه or في وجهه); P1483L20 قادفعهن (فادفعهن); P1485L01 وَصِلِ (وَصِلْ); P1485L02 سِوَىَ (سِوَى); P1485L18 تَجْزِعَنَّ (تَجْزَعَنَّ); P1485L19 الْمُلّكِ (الْمُلْكِ); P1486L02 حزيرة (جزيرة); P1486L06 خرجا (خرج); P1487L06 مَنَ (مَنْ); P1487L09 وكلّه (وكّله); P1487L12 تحق (تحف); P1487L15 عقاتير (عقاقير); P1487L21 الي (الى); P1490L13 فسكثت (فسكتت); P1490L18 حرمته (حرمت); P1490L22 بُلطْفٍ (بِلُطْفٍ); P1492L02 الْفَقِيْرُ (الْفَقِيْرِ), تَبْتُّلٌ (تَبَتُّلٌ); P1492L03 تَتَزَيَّنَ (تَتَزَيَّنُ); P1492L04 وَدُمُوْعُهَ (وَدُمُوْعُهُ); P1492L05 فَاَلِيْسُهُ (فَاَنِيْسُهُ); P1492L07 وَبفَضْلِةِ (وَبِفَضْلِهِ); P1492L09 الْمُشْفقَ (الْمُشْفِقُ); P1492L11 الْاَوْزَارْ (الْاَوْزَارُ); P1492L15 الْاَقُدَارُ (الْاَقْدَارُ); P1492L16 وَتَرَاج (وَتُرَاح); P1492L17 الْوَاحُدِ (الْوَاحِدُ).

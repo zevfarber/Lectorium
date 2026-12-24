@@ -689,3 +689,8 @@
 - Least certain readings: «прусскаго» (p. 50, second time) and «плотину» (p. 59, line 5), where filled ink makes с look like е and п like н, both read as the sense wants; the hyphen in «въ-вечери» (p. 52), a blot; the ending of «Волконидинымъ» (p. 59), smeared.
 - «Илья Поповичъ-младъ» (p. 50), where the tale means Алёша, is kept as printed: it may be the teller’s slip. The draft should say so in a note. «пока ни забьютъ» (p. 55, for не) is also kept.
 - myena is one part though it has about 100 very short sentences (627 words): the questions and answers can be grouped in the draft.
+
+## 2026-12-24 · pro-fomu-berennikova (no. 11) published
+- Uncertain: «прусскаго» (p. 50, second time), looked at again on a larger enlargement and kept; the sense of попрыска (13); the stress of Беренников, попрыска, меляный, зелены.
+- Kept as printed: «Илья Поповичъ-младъ» (37), with a note.
+- General knowledge, not looked up: Ilya Muromets and Alyosha Popovich in the epic songs, the inscribed posts there, Yakushkin’s dates, Likhvin as the present Chekalin.

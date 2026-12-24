@@ -292,6 +292,16 @@ Record: `../text-sources.json`.
 | leigulǫnd | rent-lands (`l`); lands let to tenants (`i`) |
 | vápnaþing | weapon-thing (`l`); weapon-assembly (`i`) |
 | alsætti | full settlement (`l`); full compensation (`i`) |
+| standaz á endum | stand at ends (`l`); be set one against the other (`i`) |
+| Vetrliði skáld | Vetrliði skald (`l`); Vetrliði the Skald (`i`) |
+| Einarr hjaltlendingr | Einarr the Shetlander; Hjaltland = Shetland (`i`) |
+| Sveinn tjúguskegg | Sveinn Forkbeard |
+| riddari | rider (`l`); knight (`i`) |
+| Miklagarðr, Hálogaland, Hlaðir, Fold, Ljóðhús, Helsingjaborg, Gautelfr | as in the Norse; today's names in the note |
+| Væringjalið | the Varangian-troop (`l`); the Varangian guard (`i`) |
+| Ásmundr eskisíða | Ásmundr Ash-Side |
+| Hallvarðr sóti | Hallvarðr Sóti (perhaps to do with soot; not translated) |
+| Gammr (ship) | Gammr (`l`); the Griffin (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

@@ -208,3 +208,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | Fertais Locha Echtrand | Fertais Locha Echtrann | Fertais Locha Echtrann |
 | co brunni ṁ-brátha | till the-breast of-doom | until doomsday |
 | Meic Nechtain Scene | the-Sons of-Nechta Scéne | the sons of Nechta Scéne |
+| mairg atbir ón | woe that-you-say that | it is an evil thing you say |
+| cóir duit arechus dúin | right for-you heed for-us | you ought to be on your guard with that man |
+| midlachda tánac | cowardly I-came | you have come like a coward |
+| deil cliss; manáis; crúisech neme | rod of-the-feat; broad-spear; spear of-venom | feat-rod; broad spear; spear of venom |
+| rothmol corcarda / corcra | a-wheel-ball crimson | one round crimson ball |

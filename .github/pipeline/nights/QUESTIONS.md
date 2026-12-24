@@ -5470,3 +5470,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not settled: who ṣāḥib al-māl, “the owner of the goods”, is at P1661L04, the captain or a merchant on board (note).
 - No advisory: nobody is killed in this night, and the cave is only mentioned.
 - Nothing waits on the owner.
+
+## Night 556 (P1662L09–P1664L22, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read pp. 53–55 on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1662L18 علي, P1663L13 عليم, P1663L19 وضارا, P1663L21 واطلبو, all four so in both copies, corrected in the text and given in the notes.
+- Not confirmed: naẓẓartu, “I set to oversee” (P1662L20, note); the vowels of shabaṭtu, “I clung” (P1664L10).
+- No advisory: nothing is skipped and nobody is killed in this night.
+- Nothing waits on the owner.

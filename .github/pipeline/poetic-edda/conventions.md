@@ -126,6 +126,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | borg (Sig. sk. 65, 66) | stronghold | pyre |
 | inn húnski | the Hunnish-man | the man of the Huns |
 | Svanhildr, Oddrún, Iónakr, Bikki, Jǫrmunrekkr, Menia | as in the Norse, nominative | the same |
+| helvegr | the Hel-road | the road to Hel |
+| ef þik vita lystir (Helr. 2, 5, 6) | if you to-know it-pleases | if you want to know it |
+| brúðr ór steini / Vár gullz | bride out-of stone / Vár of-gold | woman of the rock / lady of gold |
+| her allz viðar | the host of-all wood | the destroyer of every tree |
+| Hlymdalir, Skatalundr, Valland, Hildr | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

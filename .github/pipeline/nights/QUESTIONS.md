@@ -4660,3 +4660,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: السعيدان, صاريبكي, ماحصل and وارادان as one word; شاطىء and شاطيء; الحيٰوة; الجأٰذر; the masculine ريح عظيم.
 - Our readings, vowels or sense uncertain: ʿabhar as jasmine; qamārī and qāqullī aloeswood; ḥāliya ‘sweet’; ḥāṭim ʿalayhi ‘charging at him’; raṭba wa-yābisa ‘green and dry’.
 - Nothing waits on the owner.
+
+## Night 491 (P1511L15–P1514L07, drafted and reviewed 2026-12-24, unattended)
+
+- Misprint corrected (emend.json), looked at on the scan: P1513L23 ومال, read ورمال (the print shows only a speck where the r should stand).
+- Kept as printed: السعيدان, داريتفرج and فمدّيده as one word; كرؤس with one wāw; نيأ, شيأ; وقسى; شاطىء and شاطيء; مَنْ with the print’s marks.
+- Not checked in a source: fawākih mithl al-ṣabr as aloes, or perhaps prickly pears; the notes on Sharāhiyā and on Ṣakhr, which rest on general knowledge.
+- Our readings: hiya allatī taybasu, ‘must be the ones that dry’; ghabara ʿāqida, ‘thick dust’.
+- Nothing waits on the owner. Night 492 (from P1514L08) is next.

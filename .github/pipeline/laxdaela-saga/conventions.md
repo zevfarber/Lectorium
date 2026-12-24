@@ -59,6 +59,14 @@ Record: `../text-sources.json`.
 | Snorri goði | Snorri the Goði |
 | Þórarinn Ragabróðir | Þórarinn Ragi's-Brother (`l`); Ragi's Brother (`i`) |
 | Eyfirðingar | Eyfirðingar (`l`); the people of Eyjafjǫrðr (`i`) |
+| Hákon Aðalsteinsfóstri | Hákon Athelstan's Foster-Son |
+| Hallgerðr langbrók | Hallgerðr Long-Breeches |
+| Véleifr enn gamli | Véleifr the Old |
+| Hólmgǫngu-Bersi | Holmgang-Bersi |
+| Víga-Hrappr | Killer-Hrappr |
+| Þorkell trefill | Þorkell Trefill (note: “fibre, fringe”) |
+| Rauðabjarnarson | Rauða-Bjǫrn's son (note: bog iron) |
+| Strandamenn | the Strandir men; his kin from Strandir |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -100,5 +108,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | skǫrungr | person-of-mark | outstanding man, woman |
 | skǫruligr | splendid; impressive | splendid; impressive |
 | fara utan | go abroad | go abroad |
+| hirðmaðr | court-man | retainer |
+| kostr (marriage) | match | match |
+| bónorð | marriage-proposal | proposal; the question of marriage |
+| samfarar | joint-goings | married life |
+| jafnaðarmaðr | man-of-fairness; match | man easy to deal with; equal |
+| ódæll | hard-to-deal-with | hard to deal with |
+| láta sinn hlut | let-go his share | give way |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -272,3 +272,5 @@ House renderings added 2026-12-24 (no. 48 of Part V): Неосторожное �
 House renderings added 2026-12-24 (no. 49 of Part V): Сосватанныя дѣти "The Betrothed Children"; плёнка "snare"; задомъ наперёдъ "back to front"; ударить по рукамъ "shake hands on it" (`l` ‘strike on hands’); кринка "crock"; коврига "round loaf"; лукошко "basket"; гостинцы "presents".
 
 House renderings added 2026-12-24 (no. 50 of Part V): Дока на доку "One Master Against Another"; колдунъ "the sorcerer"; поѣздъ "the wedding train", поѣзжане "the wedding party"; гдѣ ни взялася "from out of nowhere" (`l` ‘where-ever it took itself’); усомъ не мигнетъ "never turned a hair"; Не дури "No tricks"; страхи напускать "send terrors"; законъ принимать "be married" (`l` ‘receive the law’).
+
+House renderings added 2026-12-24 (no. 51 of Part V): Двѣ доли "Two Lots in Life"; Счастье "Luck" (it), Доля "Lot"; Горе "Misery" (it, as in no. 34); мой верхъ "the last word ought to be mine" (`l` ‘my top’); мѣщане "townsman" (the lower order of townspeople); записаться въ купцы "be entered as a merchant"; до послѣдней нитки "down to the last thread".

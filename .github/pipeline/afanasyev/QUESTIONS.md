@@ -811,3 +811,5 @@
 - 2026-12-24 · sosvatannye-deti (no. 49), decided meanwhile: the riddles are explained in the notes as our own reading (sea = milk, moon = loaf, stars = eggs; spring and winter = grass and hay); the print does not explain them.
 
 - 2026-12-24 · doka-na-doku (no. 50), provisional: the English title “One Master Against Another” (дока is a master of his trade, in Dahl at times a wizard); «чѣмъ будетъ сухари грызть» is taken as impersonal, ‘what will there be to gnaw rusks with’.
+
+- 2026-12-24 · dve-doli (no. 51), provisional: the English title “Two Lots in Life”; Счастье as a person is “Luck” in the tale, while Доля in the print’s footnote is “Lot”; «деньгя» (p. 229) is taken as a misprint for деньги, the letter being blotted.

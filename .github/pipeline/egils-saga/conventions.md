@@ -38,6 +38,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Hákon Hlaðajarl | Jarl Hákon of Hlaðir |
 | Staðr | Staðr (the headland of Stad) |
 | Fjǫrðu, Fjǫrðum | Firðir (= Firðafylki) |
+| Bjǫrgólfr gamli | old Bjǫrgólfr (not a fixed nickname: the editor) |
+| Hildiríðarsynir | the sons of Hildiríðr |
+| Finnar, finn- | the Sámi (`l` Finn-) |
+| Torgum, Torgar | Torgar |
+| Leku | Leka |
+| á Sandnesi | Sandnes |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -69,3 +75,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | annat hvárt … eða | one-or-the-other … or | one of two things |
 | feðgar | father-and-sons | he and his son(s) |
 | láta vera kyrrt | let be quiet | let the matter rest |
+| ganga á hǫnd e-m | go into the hand to-him | submit to him |
+| mér segir (býðr) hugr um | says (offers) to-me the-mind about it | my mind tells (foretold) me |
+| hirð / hirðmaðr | court / court-man | retinue / retainer |
+| handgenginn | hand-gone | his man |
+| hlutgengr | share-able | able to hold one's own |
+| lausabrullaup | loose-wedding | loose wedding (note) |
+| tvímenningr | pair-drinking | drinking in pairs |
+| kostr (marriage) | match | match |
+| finnferð, finnskattr | Finn-journey, Finn-tax | journey among the Sámi, the tax from them |
+| hafa uppi orð sín | have up words his | make one's proposal |

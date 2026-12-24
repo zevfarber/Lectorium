@@ -89,6 +89,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Grímr (alone, of Skallagrímr) | Grímr, as the saga has it |
 | Ostrarfjǫrðu | Ostrarfirðir |
 | Sólundir | Sólundir (note: the Sula islands) |
+| Gutthormr | Gutthormr |
+| Sigurðr hjǫrtr | Sigurðr Hart |
+| Vestrfold, Austragðir, Hringaríki, Túnsberg | as in the Norse (notes: Ringerike, Tønsberg) |
+| Sognsæ | Sognsær (note: the mouth of the Sognefjord) |
+| Ketill kjǫlfari | Ketill Keel-Farer (note: the mountains Kjǫlr) |
+| Reykjanes, Borgarfjǫrðr, Gufá | as in the Norse |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -228,3 +234,17 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | bregða búi | break up household | give up one's farm |
 | um framm | over forth | besides |
 | ríki (= ofríki) | power | power (note: tyranny) |
+| hertogi | army-leader | commander |
+| sendifǫr | errand-journey | mission |
+| bryggjusporðr | gangway-end | end of the gangway |
+| skutbryggja / frammbryggja | stern-gangway / fore-gangway | stern gangway / forward gangway |
+| bryntrǫll | mail-troll | (great) axe (note) |
+| lypting | raised-deck | raised deck |
+| hamaz | shape-change oneself | go into a shape-changer's frenzy |
+| hamremmi | shape-frenzy | frenzy |
+| berserksgangr | berserk's-going | berserk frenzy |
+| hrjóða skip | clear a ship | clear a ship |
+| grið | quarter | quarter |
+| kviðlingr | little-verse | little verse |
+| kista | chest | coffin |
+| nema þar land | take there land | take land there |

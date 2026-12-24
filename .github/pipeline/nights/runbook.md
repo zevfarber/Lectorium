@@ -10,6 +10,11 @@ nights the site actually serves. Two jobs, one firing each; step 0 chooses.
 
 ## 0. Which job this run does
 
+**Hold, 2026-12-24.** Volumes 1 and 2 are transcribed and published to the end (Night 536, p. 1609 of the
+archive). Volumes 3 and 4 wait for the owner's answer about the rights of their scans (see `QUESTIONS.md`).
+Until that is answered: if `--next` prints nothing, stop, commit nothing, and do **not** write `DONE`,
+because the work is not finished. Remove this paragraph when the scans of volume 3 are in the repository.
+
 Changed 2026-09-18. Transcription alone builds an archive nobody can read, and at eight pages a
 run the unreadable backlog grew faster than anyone would ever clear it. The owner's rule now: the
 reading edition never falls more than about one night behind the transcription.

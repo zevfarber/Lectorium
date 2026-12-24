@@ -6,3 +6,4 @@
 - Size: 648 sargas, two firings each. On Run 3 after Afanasyev it will run for months.
 - 2026-12-09 · ramayana-022 śl. 5 · a reader's pencil stroke covers the vowel sign under व in पुष्पवृष्टिर्; the printed sign cannot be read in the scan (it may lack the ृ). Decided meanwhile: t keeps वृ (the only reading the sense allows; a misprint, if there is one, is corrected per rule 5b) and the note tells the reader. A second copy of vol. I would settle it.
 - 2026-12-23 · ramayana-099 śl. 28 · the print has उद्धतं ("raised up, haughty"), a misprint for उद्धृतं ("drawn", of water). The build takes t only as established, so (README rule 5b) the part goes out as printed, with the correction in the note.
+- 2026-12-24 · ramayana-111 śl. 49 · न is plainly printed in न धारयस्व; it may be a misprint for स ("so hold back"). Decided meanwhile: t and the translation keep न, and the note says so.

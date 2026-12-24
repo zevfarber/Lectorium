@@ -67,6 +67,12 @@ Record: `../text-sources.json`.
 | Þorkell trefill | Þorkell Trefill (note: “fibre, fringe”) |
 | Rauðabjarnarson | Rauða-Bjǫrn's son (note: bog iron) |
 | Strandamenn | the Strandir men; his kin from Strandir |
+| Þórðr goddi | Þórðr Goddi (sense unknown) |
+| Þórólfr rauðnefr | Þórólfr Red-Nose |
+| Þorbjǫrn skrjúpr | Þorbjǫrn Skrjúpr (perhaps “frail”) |
+| Gilli enn gerzki, enn auðgi | Gilli the Russian, the Rich |
+| Víkin | the Vík |
+| Bjǫrgvin | Bjǫrgvin (note: Bergen) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -115,5 +121,14 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | jafnaðarmaðr | man-of-fairness; match | man easy to deal with; equal |
 | ódæll | hard-to-deal-with | hard to deal with |
 | láta sinn hlut | let-go his share | give way |
+| hetja | hero | very brave man |
+| brautargengi | backing | support |
+| rausn | splendour | state, grand living |
+| stefnuleiðangr | meeting-levy | levy … to a meeting |
+| kaupstefna | market-meeting | market |
+| búð | booth | booth |
+| ambátt | slave-woman | slave woman |
+| mǫrk silfrs | mark of-silver | mark of silver |
+| drengiliga | like-a-drengr | honourably |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

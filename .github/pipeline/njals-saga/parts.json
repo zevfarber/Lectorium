@@ -1225,8 +1225,11 @@
    ],
    "file": "njals-saga-062.json",
    "establish": true,
-   "status": "todo",
-   "after": "Veðr var gott ok sól upp komin."
+   "status": "established",
+   "after": "Veðr var gott ok sól upp komin.",
+   "name": "The cornfield at Ossabœr",
+   "closing": "ok ætlaði hann þar til liðveizlu.",
+   "sha256": "446880da7152f9c7695bfa4c2c24ec01de979a67ae448bb70351a488685b870d"
   },
   {
    "id": "njals-saga-063",
@@ -1242,7 +1245,11 @@
    ],
    "file": "njals-saga-063.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Snorri goði; Flosi hears the news",
+   "closing": "Flosi reið þaðan í Ossabœ.",
+   "after": "ok ætlaði hann þar til liðveizlu.",
+   "sha256": "47333dc213565ea8ccd03d04c5397659edb27cefacce7f3dfcfd6f8b7e86c2c1"
   },
   {
    "id": "njals-saga-064",
@@ -1257,7 +1264,11 @@
    ],
    "file": "njals-saga-064.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi and Hildiguðr",
+   "closing": "ok þaðan til þings.”",
+   "after": "Flosi reið þaðan í Ossabœ.",
+   "sha256": "a1f08e7fd3a42ad282b9493ada6ddd44b6e45a0522b19f30816634d2ca0b41d9"
   },
   {
    "id": "njals-saga-065",
@@ -1273,7 +1284,11 @@
    ],
    "file": "njals-saga-065.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Both sides ride to the Althing",
+   "closing": "ok tjalda búðir sínar.",
+   "after": "ok þaðan til þings.”",
+   "sha256": "cca9ae45f89759edf7a2f17cc357a6e708c0c7c218eb637b30f44f9cfbe3b4d9"
   },
   {
    "id": "njals-saga-066",
@@ -1288,7 +1303,11 @@
    ],
    "file": "njals-saga-066.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "From booth to booth",
+   "closing": "ekki við slíku reiðaz.”",
+   "after": "ok tjalda búðir sínar.",
+   "sha256": "aa8c2473506815bc0f41a1f645b0aedb77026413264a4b6f76b2ad24ee4e1527"
   },
   {
    "id": "njals-saga-067",
@@ -1301,7 +1320,11 @@
    "chapters": [],
    "file": "njals-saga-067.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "More booths, more answers",
+   "closing": "við hvern sem hann átti.",
+   "after": "ekki við slíku reiðaz.”",
+   "sha256": "7969d21d4bf996d31bbd17dd3163128ca6a2e7eed22b59cb81bf16e1076eface"
   },
   {
    "id": "njals-saga-068",
@@ -1316,7 +1339,8 @@
    ],
    "file": "njals-saga-068.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "við hvern sem hann átti."
   },
   {
    "id": "njals-saga-069",

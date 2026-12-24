@@ -65,12 +65,12 @@
 | njals-saga-059 | The new faith made law | chapters 103–105, pp. 242–247 | published |
 | njals-saga-060 | Ámundi the blind; Valgarðr’s counsel | chapters 106–108, pp. 247–251 | published |
 | njals-saga-061 | Mǫrðr carries tales | chapters 109–110, pp. 251–255 | established |
-| njals-saga-062 |  | chapters 111–113, pp. 255–260 | todo |
-| njals-saga-063 |  | chapters 114–115, pp. 260–263 | todo |
-| njals-saga-064 |  | chapter 116, pp. 263–266 | todo |
-| njals-saga-065 |  | chapters 117–118, pp. 266–270 | todo |
-| njals-saga-066 |  | chapter 119 (part 1 of 2), pp. 270–273 | todo |
-| njals-saga-067 |  | chapter 119 (part 2 of 2), pp. 273–276 | todo |
+| njals-saga-062 | The cornfield at Ossabœr | chapters 111–113, pp. 255–260 | established |
+| njals-saga-063 | Snorri goði; Flosi hears the news | chapters 114–115, pp. 260–263 | established |
+| njals-saga-064 | Flosi and Hildiguðr | chapter 116, pp. 263–266 | established |
+| njals-saga-065 | Both sides ride to the Althing | chapters 117–118, pp. 266–270 | established |
+| njals-saga-066 | From booth to booth | chapter 119 (part 1 of 2), pp. 270–273 | established |
+| njals-saga-067 | More booths, more answers | chapter 119 (part 2 of 2), pp. 273–276 | established |
 | njals-saga-068 |  | chapter 120, pp. 276–280 | todo |
 | njals-saga-069 |  | chapters 121–122, pp. 280–284 | todo |
 | njals-saga-070 |  | chapter 123, pp. 284–288 | todo |

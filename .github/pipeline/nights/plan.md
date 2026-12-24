@@ -698,6 +698,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 482 | P1490L14–P1493L09 | published 2026-12-24 (unattended), 27 sense units (two of verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +164 glossary entries, 46 extended; three misprints corrected. Nothing skipped. Abū al-Ḥasan al-Darrāj and Abū Jaʿfar the Leper ends; Ḥāsib Karīm al-Dīn begins |
 | Night 483 | P1493L10–P1495L06 | published 2026-12-24 (unattended), 30 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +53 glossary entries, 36 extended; no misprint. Nothing skipped. Ḥāsib Karīm al-Dīn |
 | Night 484 | P1495L07–P1497L11 | published 2026-12-24 (unattended), 39 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +56 glossary entries, 16 extended; three misprints corrected. Nothing skipped. Ḥāsib Karīm al-Dīn |
+| Night 485 | P1497L12–P1499L08 | published 2026-12-24 (unattended), 33 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +28 glossary entries, 20 extended; two misprints corrected. Nothing skipped. Ḥāsib Karīm al-Dīn |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

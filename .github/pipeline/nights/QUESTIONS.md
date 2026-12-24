@@ -4607,3 +4607,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: ومالنا, لاحول and امرامه as one word; حاسب without its alif after anna (P1495L08); ملأٰنا with tanwin; لنتداري with dots; Ḥāsib Karīm without al-Dīn (P1496L09).
 - Our readings: taʿīshu raʾsuki fī ibniki is a formula of condolence, raʾs feminine; ḥaqq is ‘price’, ẓurūf ‘skins’, khilāl ‘cracks’, ṭāqa ‘window’.
 - Nothing waits on the owner. Night 485 (from P1497L12) is next.
+
+## Night 485 (P1497L12–P1499L08, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), each seen again on a zoom of the scan: P1497L22 فزغ, read فزع; P1498L22 وحطتيه, read وحطته (an extra tooth before the ه; its dots are faint).
+- Kept as printed: السعيدان as one word; Ḥāsib Karīm without al-Dīn (P1497L13); the masculine يأتوا, رفعوا and وسلطانتهم of the serpents beside هنّ and جلسن; ودعين for دعون; الجبّ العسل and الباب الحديد as two nouns side by side.
+- Our readings: daʿayna lahā is ‘called blessings on her’; bi-lughātihā ‘in their own languages’; wa-ṭalaʿa fī al-jubbi ‘climbed up in the pit’; of the scorpion, Ḥāsib is the one who kills.
+- The running title of p. 588 is حكاية حاسب كريم الدين مع ملكة الحيات and that of p. 589 حكاية ملكة الحيات قدام حاسب كريم الدين قصة بلوقيا: Night 486 begins the story of Bulūqiyā, and its `title` and `part` should say so.
+- Nothing waits on the owner. Night 486 (from P1499L09) is next.

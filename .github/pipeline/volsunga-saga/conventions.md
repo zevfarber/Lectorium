@@ -75,5 +75,9 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | Æsir | the Æsir | the gods |
 | gjald, gjǫld | payment | fine, price |
 | orlǫg, forlǫg | fates | fate |
+| dreki (a ship) | dragon | dragon ship |
+| Hundingssynir | the Hundingr's-sons | the sons of Hundingr |
+| herboð | war-summons | call to arms |
+| landherr | land-army | the army of the country |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

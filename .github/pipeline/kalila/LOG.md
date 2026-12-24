@@ -97,3 +97,6 @@ Doubt stated: see QUESTIONS.md. Added to emend.json: 162.11 ابدأ.
 2026-12-24 · kalila-033 · PUBLISHED · de Sacy pp. 165.5–170.8 · 53 units, 288 new glossary entries, 20 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 1 medium and 14 low in the units, 13 medium and 8 low in the glossary; pass 2: 2 low in the units. Not checked: any dictionary; the glossary was read once; tr and notes not read a second time.
 Doubt stated in the notes: 166.4 بذلك, 167.5 ماداورت, 168.1 بيدى.
+2026-12-24 · kalila-034 · PUBLISHED · de Sacy pp. 170.9–175.1 · 47 units, 271 new glossary entries, 13 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 1 medium and 9 low in the units, 6 medium and 7 low in the glossary; pass 2: nothing further. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 170.14 غيبتى, باعدائ; 171.12 اهوج; 172.6 يقظانًا.

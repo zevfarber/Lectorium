@@ -24,6 +24,7 @@ LEXICON = {"fóstrfaðir": "ˈfostrfaðɪr", "kjǫlfara": "ˈkjɔlfara", "ófeig
            "meðalfellsstrǫnd": "ˈmɛðalfɛlstrɔnd", "breiðafirði": "ˈbraɪðafɪrðɪ", "kvánfang": "ˈkvaːnfaŋg",
            "bjarnarfirði": "ˈbjarnarfɪrðɪ",
            "niðrfall": "ˈnɪðrfal",
+           "sauðafelli": "ˈsouðafɛlɪ", "skemtanarfǫr": "ˈskɛmtanarfɔr", "meinfanga": "ˈmaɪnfaŋga", "guðvefjarklæðum": "ˈgʊðvɛvjarklɛðʊm",
            "borgarfirði": "ˈbɔrgarfɪrðɪ",
            "langfeðgatǫlu": "ˈlaŋgfɛðgatɔlʊ",
            "þverfells": "ˈθvɛrfɛls", "þverfelli": "ˈθvɛrfɛlɪ", "lausafé": "ˈlousafe",

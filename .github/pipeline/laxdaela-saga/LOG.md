@@ -10,3 +10,4 @@
 - 2026-12-24 · laxdaela-saga-005, 006, 007, 008, 009, 010 · established · chapters 8–17, pp. 16–40 · two independent readings from the page images: one difference, a point or comma at 38.3; the doubtful places settled on fresh crops, the pages compared once more at reading speed · corrected: 21.10, 22.16, 28.30, 34.24, 35.20, 36.15–16, 39.11 (QUESTIONS.md) · pinned
 - 2026-12-24 · laxdaela-saga-005 · published · 66 units; drafted by one helper, reviewed by another in two passes against pp. 16–21; 203 new glossary forms; two LEXICON entries (móðurfaðir, breiðfirzkum)
 - 2026-12-24 · laxdaela-saga-006 · published · 72 units; drafted by one helper, reviewed by another in two passes against pp. 21–25; 229 new glossary forms; four LEXICON entries (sauðafelli, skemtanarfǫr, meinfanga, guðvefjarklæðum)
+- 2026-12-24 · laxdaela-saga-006 · its four LEXICON entries went in one commit after the part: a failed step while the rebase conflict was being settled had left them out

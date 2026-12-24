@@ -5036,3 +5036,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misreadings of our transcription, not misprints, caused by ink spread on our copy: P1582L01 وراه is وراء; P1582L08 للبنات is البنات; P1584L15 في is فى, and لم is ام; P1586L15 ويوصي is ويوصى. Earlier helpers found them on the 600 ppi scan and the second copy; the publisher looked at crops of all of them in both copies.
 - They answer three of the "likely misprints" listed under PDF 1604–1613. The lines belong to Nights 525–527, not yet published when this was done.
 - Nothing waits on the owner.
+
+## Night 525 (P1581L15–P1583L12, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- No misprint corrected. Kept as printed, with a note: P1582L07 بالقلعة, clear in both copies, where the usual wording is بقلعة.
+- One word for ʿawn, a jinn who serves a king: ‘guard’. Night 524 had ‘jinn servant’, ‘demon-servant’ and ‘helper’; two of its sentences, one note and one glossary entry were changed to match, and it was validated again (PASS).
+- Our readings: aḥraqa qalbahu, active (uḥriqa qalbuhu is as possible); the vowels of Qarmūs and Shahlān have no source.
+- The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common particles were read only in part.
+- Nothing waits on the owner. Night 526 (P1583L13) is next.

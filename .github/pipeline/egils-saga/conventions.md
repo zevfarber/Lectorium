@@ -44,6 +44,9 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Torgum, Torgar | Torgar |
 | Leku | Leka |
 | á Sandnesi | Sandnes |
+| Auðun illskælda | Auðun the Bad Poet |
+| Þorbjǫrn hornklofi | Þorbjǫrn Hornklofi (sense unexplained) |
+| Bárðr hvíti, Bárðr sterki | Bárðr the White, Bárðr the Strong |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -85,3 +88,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | kostr (marriage) | match | match |
 | finnferð, finnskattr | Finn-journey, Finn-tax | journey among the Sámi, the tax from them |
 | hafa uppi orð sín | have up words his | make one's proposal |
+| veizlur (of a landed man) | revenues | revenues (note once: feasts) |
+| veizla | feast | feast |
+| annat ǫndvegi | the-other high-seat | the second high seat |
+| gestaskáli | guest-hall | guest-hall |
+| snekkja, langskip | longship | fast longship, longship |
+| jartegnir | tokens | proof; tokens |
+| vitja ráðs | see-to match | complete the marriage |
+| konungssýsla | king's-stewardship | the king's business |
+| þeir X báðir | they-and-X both | he and X; and X with him |

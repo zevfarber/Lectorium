@@ -8,7 +8,7 @@ Lines whose recorded request differs from today's pins are left out. Writes OUT/
 Usage: python3 voice_trial.py --lang "Old Norse" --voice en-US-Wavenet-D,is-IS-Wavenet-B --stories a,b --sample 30 --out DIR
 Env: GOOGLE_TTS_KEY
 """
-import argparse, collections, json, os, random, statistics, sys
+import argparse, collections, json, os, random, statistics, sys, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "scripts"))
@@ -56,7 +56,16 @@ def main():
                 pool.append((sid, i, x))
     random.Random(11).shuffle(pool)
     os.makedirs(a.out, exist_ok=True)
-    rows, sent, voices = [], 0, a.voice.split(",")
+    rows, sent, voices = [], 0, []
+    for v in a.voice.split(","):
+        if v.count("-") == 1:                    # a bare language code: Google's cheap voices for it, first male
+            url = "https://texttospeech.googleapis.com/v1/voices?languageCode=%s&key=%s" % (v, os.environ["GOOGLE_TTS_KEY"])
+            names = [(x["ssmlGender"] != "MALE", "Wavenet" not in x["name"], x["name"])
+                     for x in json.load(urllib.request.urlopen(url, timeout=60)).get("voices", [])]
+            print("voices for %s: %s" % (v, ", ".join(sorted(n for _, _, n in names)) or "none"))
+            voices += [n for _, _, n in sorted(names) if "Wavenet" in n or "Standard" in n][:1]
+        else:
+            voices.append(v)
     for sid, i, x in pool[:a.sample]:
         rows.append({"clip": "%s/%d" % (sid, i), "pins": P.request_words(x["ssml"]),
                      "files": {"current": "audio/%s/%d.mp3" % (sid, i)}, "scores": {}, "input": x})

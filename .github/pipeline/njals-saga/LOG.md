@@ -51,3 +51,4 @@
 - 2026-12-24 · njals-saga-040 · published · 45 units; 49 new forms; reviewed by one helper against pp. 160–164; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-041 · published · 64 units; 88 new forms; reviewed by one helper against pp. 164–168; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-043, 044, 045, 046, 047, 048 · established · chapters 78–87, pp. 172–192 · two independent readings from the page images: no letter different; 175.25–26, 176.13, 177.1 and 183.22 settled on fresh crops, pp. 172–176 and 182–192 read a third time, pp. 177–181 not · one misprint corrected (177.1; QUESTIONS.md) · chapter 87 divided after 191.2 · pinned
+- 2026-12-24 · njals-saga-042 · published · 57 units; 113 new forms; reviewed by one helper against pp. 168–172; validator PASS; no audio (paused)

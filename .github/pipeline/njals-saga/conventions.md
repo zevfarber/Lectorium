@@ -280,6 +280,12 @@ Record: `../text-sources.json`.
 | tún | home-field (`l`); hay-meadow, home-field (`i`) |
 | hverfa til e-s | turn to (`l`); embrace (in leave-taking) (`i`) |
 | traðir / geilar | lanes (`l`); walled lane, lane (`i`) |
+| skáli | hall |
+| Þorkell elfaraskáld | Þorkell the Elfr-poet (`l`); the Elfr-Poet (`i`) |
+| Þorvaldr enn veili | Þorvaldr the Ailing |
+| brenna inni | burn inside (`l`); burn in the house (`i`) |
+| vera uppi (of fame) | be up (`l`); be remembered (`i`) |
+| Kjǫlr, Oddi, Hestlœkr | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

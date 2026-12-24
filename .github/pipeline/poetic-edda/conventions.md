@@ -86,6 +86,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | stafir (blunn-, líkn-) | staves | runes, letters |
 | hrælundir | corpse-groves | the same (the note explains) |
 | Vanir, Heiddraupnir, Hoddrofnir, Rungnir, Árvakr, Alsvinnr, Gungnir, Auða | as in the Norse, nominative | the same |
+| Þat ræð ek þér it fiórða (B. 22–37) | That counsel I you as-the fourth | My fourth piece of advice for you: |
+| með bleyði borinn | with cowardice born | a born coward |
+| várar | pledges | word, promises |
+| vargdropi | wolf-drop | the outlaw's son (the note explains) |
+| auðstafir, dólgviðir | wealth-staves, battle-trees | men, fighting men |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

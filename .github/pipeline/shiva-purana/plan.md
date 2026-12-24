@@ -124,7 +124,7 @@
 | shiva-purana-118 |  |  | todo |
 | shiva-purana-119 |  |  | todo |
 | shiva-purana-120 |  |  | todo |
-| shiva-purana-121 |  |  | todo |
+| shiva-purana-121 |  |  | established |
 | shiva-purana-122 |  |  | todo |
 | shiva-purana-123 |  |  | todo |
 | shiva-purana-124 |  |  | todo |

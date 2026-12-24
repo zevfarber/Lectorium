@@ -235,3 +235,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ócthigern | young-lord | lordling |
 | crantabaill | staff-sling | sling |
 | ar galaib oenḟir | in feats of-one-man | in single combat |
+| celi-siu, chéli-se | vassal | (whose) man |
+| blechtach / sescach | milch-stock / dry-stock | milch cattle / dry cattle |
+| caincomrac | fair-meeting | friendship |
+| torandchless | thunder-feat | thunder-feat |
+| cumala ocus banmogaid | slave-women and woman-slaves | slave-women and bondmaids |
+| cuir, glinni, ratha, trebairi | contracts, guarantees, bonds, sureties | contracts, guarantees, bonds, sureties |
+| ceist didiu (standing alone) | question then | that is the question, then |

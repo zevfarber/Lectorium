@@ -5226,3 +5226,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprint corrected: P1622L10 بجيمع (بجميع), in both copies.
 - Not looked up in a source: the remarks on the water buffalo, on the fixed length of a life, and on al-ḥamdu li-Allāhi ʿalā al-salāma.
 - Nothing waits on the owner.
+
+## Night 541 (P1623L04–P1624L17, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with the draft's English in view (not a blind translation), who compared every line with our scan and with the Toronto copy: no difference in ours. A third helper, who publishes it, read the text, all three layers, the notes and every glossary entry through once more against the archived Arabic; that helper did not open the page images.
+- P1623L11 كاسل, an island: the Toronto copy has كابل. Ours is followed; the note gives the other.
+- P1623L12: a thick upright stroke after الدفوف in both copies, taken as loose type, not a letter.
+- الشاكرية: no Indian name is given for it; the note says it is uncertain. Ibn Khurradādhbih's list was read in Elliot and Dowson, vol. 1.
+- P1624L10 ولكن الله: pointed wa-lākinna Allāha, as in the same phrase in Night 539.
+- Misprints corrected: P1623L13 اضحاب (اصحاب), P1623L22 الركمب (المركب), in both copies.
+- Not looked up in a source: the grammar remarks (ithnayn, miʾatay, alladhī nazaltu), wadīʿa and rizq.
+- Nothing waits on the owner.

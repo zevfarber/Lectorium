@@ -95,6 +95,16 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Sognsæ | Sognsær (note: the mouth of the Sognefjord) |
 | Ketill kjǫlfari | Ketill Keel-Farer (note: the mountains Kjǫlr) |
 | Reykjanes, Borgarfjǫrðr, Gufá | as in the Norse |
+| Grímr enn háleyski | Grímr of Hálogaland (`l` the Háleygr) |
+| Borg, Mýrar, Álptanes, Hvanneyrr, Akrar, Hvítá and the other places named in the settlement | as in the Norse, nominative; explained in the note |
+| Ǫnundr sjóni | Ǫnundr Sjóni (note: from “sight”) |
+| Tungu-Oddr | Tungu-Oddr (note: Oddr of Tunga) |
+| Þórdís stǫng | Þórdís Pole |
+| Oddr einbúi | Oddr Lone-Dweller |
+| Óleifr (Oleifr) hjalti | Óleifr Hjalti (note: from “sword hilt”; not translated) |
+| Þórarinn Ragabróðir | Þórarinn Ragi's Brother |
+| Oláfr feilan | Óláfr Feilan (note: probably Irish) |
+| Þórðr gellir | Þórðr Gellir (note: “bellower”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -248,3 +258,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | kviðlingr | little-verse | little verse |
 | kista | chest | coffin |
 | nema þar land | take there land | take land there |
+| verða fyrir e-m | become before | come upon, lie in one's way |
+| kenna við | name after | name after |
+| kvikfé | livestock | livestock |
+| iðjumaðr | work-man | hard-working man |
+| fagnafundr | joy-meeting | glad meeting |
+| útróðr | out-rowing | rowing out to fish |
+| taka lǫgsǫgu | take law-speaking | become lawspeaker |

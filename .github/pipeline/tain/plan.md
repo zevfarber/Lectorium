@@ -55,9 +55,9 @@
 | tain-049 | Cethern’s Hard Fight | Windisch pp. 631–639 | published |
 | tain-050 | Fintan, Menn and Rochad | Windisch pp. 641–653 | published |
 | tain-051 | Iliach and Amargin | Windisch pp. 653–667 | published |
-| tain-052 |  | Windisch pp. 667–679 | todo |
-| tain-053 |  | Windisch pp. 681–689 | todo |
-| tain-054 |  | Windisch pp. 691–697 | todo |
+| tain-052 | The Warning of Súaltaim | Windisch pp. 667–679 | established |
+| tain-053 | The Muster of Ulster | Windisch pp. 681–691 | established |
+| tain-054 | The Muster Goes On | Windisch pp. 691–699 | established |
 | tain-055 |  | Windisch pp. 699–709 | todo |
 | tain-056 |  | Windisch pp. 711–723 | todo |
 | tain-057 |  | Windisch pp. 725–737 | todo |

@@ -43,3 +43,4 @@
 - 2026-12-24 · volsunga-saga-26 · published · chapters 40–42, pp. 227–230 · 58 units, 109 new glossary forms · two review passes, both by one helper, not the drafter: minor corrections only · text still without a blind second reading (QUESTIONS.md) · PASS · no audio (paused)
 - 2026-12-24 · volsunga-saga-27 · published · chapter 43, first part, pp. 230–232 · 38 units, 76 new glossary forms · two review passes, both by one helper, not the drafter: minor corrections only · text still without a blind second reading (QUESTIONS.md) · PASS · no audio (paused)
 - 2026-12-24 · volsunga-saga-28 · published · chapter 43, second part, pp. 232–234, the end of the saga · 27 units, 47 new glossary forms · two review passes, both by one helper, not the drafter: minor corrections only · text still without a blind second reading (QUESTIONS.md) · PASS · no audio (paused)
+- 2026-12-24 · DONE · all 28 parts published; the run moves to the next work in its queue

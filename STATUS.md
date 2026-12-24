@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 15:26 UTC_
+_Last changed: 2026-12-24 15:58 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -29,11 +29,11 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Sefer Raziel HaMalakh (The Book of the Angel Raziel)** (`raziel`) — FINISHED: 406 of 406 parts published
 - **The Iroquois Creation Story (Mohawk)** (`iroquois-creation`) — FINISHED: 14 of 14 parts published
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
-- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 34 of 58 parts published
-- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 36 of 69 parts published
+- **Kalīla and Dimna** (`kalila`) — WORKING NOW: 35 of 58 parts published
+- **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — waiting in line: 37 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 51 of 104 parts published
-- **The Poetic Edda** (`poetic-edda`) — waiting in line: 28 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 0 of 47 parts published
+- **The Poetic Edda** (`poetic-edda`) — waiting in line: 29 of 30 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 1 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 3 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 0 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 0 of 70 parts published
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 536 nights published. Last log line: 2026-12-24T12:34Z (unattended) · Night 537 (P1613L15–P1616L02), first of vol. 3 · 36 units, 1 verse · preface left out · 554 tokens · check_slice + validate_nig
+- **The Thousand and One Nights** — in progress: 536 nights published. Last log line: 2026-12-24T15:56Z (unattended, extra transcribing run) · PDF 1642–1649 (pp. 1620–1627, vol. 3 pp. 11–18) · 179 lines, no verse · Tesseract draft corrected on ou
 
 ## Not on any queue, not finished
 

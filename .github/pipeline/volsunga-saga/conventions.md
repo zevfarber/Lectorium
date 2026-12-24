@@ -181,5 +181,8 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | vínlaukr | wine-leek | wine-leek |
 | set | bench | bench |
 | bygghlaða | barley-barn | barley barn |
+| kvánríki | wife-rule | (was) ruled by his wife |
+| Kráka | Kráka | Kráka (‘Crow’, in the note) |
+| hǫttr (the girl's) | hood | hood |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

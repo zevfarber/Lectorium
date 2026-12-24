@@ -84,6 +84,9 @@ Record: `../text-sources.json`.
 | Haraldr Gunnhildarson | Haraldr, son-of-Gunnhildr (`l`); Haraldr, the son of Gunnhildr (`i`); note: Grey-Cloak |
 | Laxdœlir | the Laxárdalr-men (`l`); the men of Laxárdalr (`i`) |
 | Breiðasund, Orrostudalr | left; the note explains |
+| Mǫrðr gígja | Mǫrðr Fiddle (as in njals-saga) |
+| Fljótshlíðingar | the Fljótshlíð-men (`l`); the men of Fljótshlíð (`i`) |
+| Hrútsstaðir, Trollaskeið | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -174,5 +177,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | móðurarfr | mother-inheritance | inheritance from one's mother |
 | grið | quarter | quarter |
 | við tólfta mann | with twelfth man | with eleven men |
+| hornungr | bastard | (one) kept from, like a bastard |
+| sitja yfir hlut e-s | sit over someone's lot | press hard on someone's rights |
+| taka upp frændsemi | take up kinship | live as good kinsmen |
+| hof | temple | temple |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

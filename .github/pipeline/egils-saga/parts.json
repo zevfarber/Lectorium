@@ -207,8 +207,11 @@
    "group": "The Saga",
    "file": "egils-saga-010.json",
    "establish": true,
-   "status": "todo",
-   "after": "en hér kunnu engir í móti at mæla."
+   "status": "established",
+   "after": "en hér kunnu engir í móti at mæla.",
+   "name": "The king takes a ship",
+   "closing": "ok hafði fjǫlmenni eigi minna, en ena fyrri vetr.",
+   "sha256": "4dcb1327d553e9d7b81a177d0a8808e8dc1b25ea05d07ae58353e702b605e83a"
   },
   {
    "id": "egils-saga-011",
@@ -225,7 +228,11 @@
    "group": "The Saga",
    "file": "egils-saga-011.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The brothers ask for leave",
+   "closing": "en þat er andviðri norðr með landi.",
+   "after": "ok hafði fjǫlmenni eigi minna, en ena fyrri vetr.",
+   "sha256": "4a6477f4d3eb9c17db39d3bb3124998e932917abc23046329be04e6a272c0f10"
   },
   {
    "id": "egils-saga-012",
@@ -241,7 +248,11 @@
    "group": "The Saga",
    "file": "egils-saga-012.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fire at Sandnes",
+   "closing": "meðan þeir lifðu báðir.",
+   "after": "en þat er andviðri norðr með landi.",
+   "sha256": "01e74d00da7e19615fc91527ba5fcb9a2b39d0d33aa70fa6df7b19db90594f15"
   },
   {
    "id": "egils-saga-013",
@@ -258,7 +269,11 @@
    "group": "The Saga",
    "file": "egils-saga-013.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The news reaches Kveldúlfr",
+   "closing": "fór þá Ǫlvir fyrst á brott ok til konungs.",
+   "after": "meðan þeir lifðu báðir.",
+   "sha256": "5bd43951d80924bbdebc30c6daa18a5591a9f8bc7d5c33fdf72fed3abf4d9193"
   },
   {
    "id": "egils-saga-014",
@@ -274,7 +289,11 @@
    "group": "The Saga",
    "file": "egils-saga-014.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Skallagrímr before the king",
+   "closing": "at þar munu fáir menn vita allar hafnir.",
+   "after": "fór þá Ǫlvir fyrst á brott ok til konungs.",
+   "sha256": "0e54973689fd943bc6d798bde3143bd24793a0ce5b42c594b76a96de91fc0f14"
   },
   {
    "id": "egils-saga-015",
@@ -291,7 +310,11 @@
    "group": "The Saga",
    "file": "egils-saga-015.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The voyage to Iceland",
+   "closing": "settu hana þar niðr ok hlóðu at grjóti.",
+   "after": "at þar munu fáir menn vita allar hafnir.",
+   "sha256": "1a4a5dcb0b7efc5ca65822ef7b1d4f353a2b986b96644267d9025eb15e7f4594"
   },
   {
    "id": "egils-saga-016",
@@ -308,7 +331,8 @@
    "group": "The Saga",
    "file": "egils-saga-016.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "settu hana þar niðr ok hlóðu at grjóti."
   },
   {
    "id": "egils-saga-017",

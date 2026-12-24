@@ -13,12 +13,12 @@
 | egils-saga-007 | What Hárekr tells the king | chapter 12, pp. 39–43 | published |
 | egils-saga-008 | The tax from the north | chapters 13–15, pp. 43–48 | published |
 | egils-saga-009 | Þórólfr before the king | chapters 16–17, pp. 48–53 | published |
-| egils-saga-010 |  | chapters 18–19, pp. 54–61 | todo |
-| egils-saga-011 |  | chapters 20–21, pp. 61–63 | todo |
-| egils-saga-012 |  | chapter 22, pp. 63–70 | todo |
-| egils-saga-013 |  | chapters 23–24, pp. 70–75 | todo |
-| egils-saga-014 |  | chapter 25, pp. 75–80 | todo |
-| egils-saga-015 |  | chapters 26–27, pp. 80–86 | todo |
+| egils-saga-010 | The king takes a ship | chapters 18–19, pp. 54–61 | established |
+| egils-saga-011 | The brothers ask for leave | chapters 20–21, pp. 61–63 | established |
+| egils-saga-012 | The fire at Sandnes | chapter 22, pp. 63–70 | established |
+| egils-saga-013 | The news reaches Kveldúlfr | chapters 23–24, pp. 70–75 | established |
+| egils-saga-014 | Skallagrímr before the king | chapter 25, pp. 75–80 | established |
+| egils-saga-015 | The voyage to Iceland | chapters 26–27, pp. 80–86 | established |
 | egils-saga-016 |  | chapters 28–29, pp. 86–92 | todo |
 | egils-saga-017 |  | chapters 30–31, pp. 92–98 | todo |
 | egils-saga-018 |  | chapters 32–33, pp. 98–103 | todo |

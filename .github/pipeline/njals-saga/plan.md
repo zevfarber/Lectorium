@@ -77,12 +77,12 @@
 | njals-saga-071 | Flosi’s plan; Sæunn and the chickweed stack | chapter 124, pp. 288–292 | published |
 | njals-saga-072 | Signs and warnings | chapters 125–127, pp. 293–296 | published |
 | njals-saga-073 | Flosi comes to Bergþórshváll | chapter 128, pp. 296–299 | published |
-| njals-saga-074 |  | chapter 129, pp. 299–303 | todo |
-| njals-saga-075 |  | chapter 130 (part 1 of 2), pp. 303–306 | todo |
-| njals-saga-076 |  | chapter 130 (part 2 of 2), pp. 306–309 | todo |
-| njals-saga-077 |  | chapter 131, pp. 309–311 | todo |
-| njals-saga-078 |  | chapter 132, pp. 311–316 | todo |
-| njals-saga-079 |  | chapter 133, pp. 316–318 | todo |
+| njals-saga-074 | The burning of Bergþórshváll | chapter 129, pp. 299–303 | established |
+| njals-saga-075 | Skarpheðinn at the gable wall | chapter 130 (part 1 of 2), pp. 303–306 | established |
+| njals-saga-076 | Flosi and Ingjaldr at the Rangá | chapter 130 (part 2 of 2), pp. 307–309 | established |
+| njals-saga-077 | The search for Flosi | chapter 131, pp. 309–311 | established |
+| njals-saga-078 | The bones are brought to the church | chapter 132, pp. 311–316 | established |
+| njals-saga-079 | Flosi’s dream | chapter 133, pp. 316–318 | established |
 | njals-saga-080 |  | chapter 134, pp. 318–324 | todo |
 | njals-saga-081 |  | chapter 135, pp. 324–329 | todo |
 | njals-saga-082 |  | chapters 136–137, pp. 329–333 | todo |

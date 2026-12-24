@@ -1456,8 +1456,11 @@
    ],
    "file": "njals-saga-074.json",
    "establish": true,
-   "status": "todo",
-   "after": "sem skjótast.”"
+   "status": "established",
+   "after": "sem skjótast.”",
+   "name": "The burning of Bergþórshváll",
+   "closing": "ok er þat síðan kǫlluð Káragróf.",
+   "sha256": "032612412fe969695c98aab1452a3d9efd473c291a2137abc6c040c0cd9ef9b7"
   },
   {
    "id": "njals-saga-075",
@@ -1472,20 +1475,28 @@
    ],
    "file": "njals-saga-075.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Skarpheðinn at the gable wall",
+   "closing": "undgengen spjǫr dunþo.",
+   "after": "ok er þat síðan kǫlluð Káragróf.",
+   "sha256": "2b7f91d9c7da2fbe476d86857a25405255f52f516ef3cdb347f006e7aa94ad21"
   },
   {
    "id": "njals-saga-076",
    "seq": 76,
-   "pages": "306–309",
-   "cite": "chapter 130 (part 2 of 2), pp. 306–309",
+   "pages": "307–309",
+   "cite": "chapter 130 (part 2 of 2), pp. 307–309",
    "words": 842,
    "starts": "right after the previous part, at the next numbered sentence of chapter 130 (about p. 306)",
    "ends": "at the end of chapter 130, just before chapter 131 on p. 309",
    "chapters": [],
    "file": "njals-saga-076.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi and Ingjaldr at the Rangá",
+   "closing": "Þeir gera nú svá.",
+   "after": "undgengen spjǫr dunþo.",
+   "sha256": "5482179ebaba6cd03facf4797e5380871461a9e8b14e1330cea5263fae789794"
   },
   {
    "id": "njals-saga-077",
@@ -1500,7 +1511,11 @@
    ],
    "file": "njals-saga-077.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The search for Flosi",
+   "closing": "fram um jól.",
+   "after": "Þeir gera nú svá.",
+   "sha256": "b22b93dd854225cc777953687eb06b06a727f3527a066d4cbc01ecd80d68fd08"
   },
   {
    "id": "njals-saga-078",
@@ -1515,7 +1530,11 @@
    ],
    "file": "njals-saga-078.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The bones are brought to the church",
+   "closing": "aldri heitaðiz hann við þá.",
+   "after": "fram um jól.",
+   "sha256": "24fb3a12036fc1749ed593b4ea758b19c50e90d1ba8b48595c94babe3797aa75"
   },
   {
    "id": "njals-saga-079",
@@ -1530,7 +1549,11 @@
    ],
    "file": "njals-saga-079.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi’s dream",
+   "closing": "lokit er þessum málum.”",
+   "after": "aldri heitaðiz hann við þá.",
+   "sha256": "1ae90ede63bdd65cd93eb39ef54816eb8c2824c271ca370b05b3cab8b901c852"
   },
   {
    "id": "njals-saga-080",
@@ -1545,7 +1568,8 @@
    ],
    "file": "njals-saga-080.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "lokit er þessum málum.”"
   },
   {
    "id": "njals-saga-081",

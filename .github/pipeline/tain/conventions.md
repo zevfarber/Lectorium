@@ -177,3 +177,13 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | dalta | foster-son | foster-son |
 | doilig, dulgium | hard, harder | troublesome |
 | serrite | sprite | sprite |
+| maccrad | boy-troop | boy-troop |
+| mac bec | the boy little | the little boy |
+| fáesam, commairge | protection, safeguard (“on”) | protection, safeguard (“under”) |
+| airmirt | ban | ban |
+| ánruth | champion | champion |
+| bunsach | staff | toy spear |
+| faidche | green | green |
+| ataimem | we grant it | we agree to it |
+| no-bar-beraid fóe | carry-yourselves under-him | go for him |
+| the closing sentence of the boyhood tales (011, 64–67) | as in 011 | keep the wording of 011 |

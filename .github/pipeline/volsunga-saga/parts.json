@@ -304,7 +304,7 @@
    "seq": 16,
    "pages": "198–200",
    "cite": "chapter 27, pp. 198–200",
-   "words": 541,
+   "words": 714,
    "starts": "at the start of chapter 27 on p. 198",
    "ends": "at the end of chapter 27, just before chapter 28 on p. 200",
    "chapters": [
@@ -312,15 +312,18 @@
    ],
    "file": "volsunga-saga-16.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok Sigurði, ok eru allir fýsandi."
+   "status": "established",
+   "after": "ok Sigurði, ok eru allir fýsandi.",
+   "name": "The ride through the fire",
+   "closing": "sátu við skemtan ok drukku gott vín.",
+   "sha256": "0ac86fdc2cda02a55369bc7f1c8159abb6f432b64f8a3d23c5db5d9e034ec66b"
   },
   {
    "id": "volsunga-saga-17",
    "seq": 17,
    "pages": "200–203",
    "cite": "chapter 28, pp. 200–203",
-   "words": 984,
+   "words": 742,
    "starts": "at the start of chapter 28 on p. 200",
    "ends": "at the end of chapter 28, just before chapter 29 on p. 203",
    "chapters": [
@@ -328,7 +331,11 @@
    ],
    "file": "volsunga-saga-17.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Two queens at the river",
+   "closing": "ok þar af varð þeira viðrœða.",
+   "after": "sátu við skemtan ok drukku gott vín.",
+   "sha256": "f9b73187a3a1e0fcebb50daa2dce851d84b8be5e945a8b25ec8fb6052f374d61"
   },
   {
    "id": "volsunga-saga-18",
@@ -343,7 +350,8 @@
    ],
    "file": "volsunga-saga-18.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok þar af varð þeira viðrœða."
   },
   {
    "id": "volsunga-saga-19",

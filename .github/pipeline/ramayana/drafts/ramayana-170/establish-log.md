@@ -5,6 +5,7 @@ Two blind readings (r1, r2) from the page images, compared by script: they agree
 27 ślokas: 1–26 anuṣṭubh, 27 of 12 syllables. No brackets, no numbered halves.
 
 ## As printed
+- 2 समन्तः, a misprint for समन्ततः (one syllable short), in both copies (q2913 n0215, q2923 n207). Both readers had written समन्ततः; corrected to the print by the drafter of 170, 24 Dec 2026.
 - 4 संच्छादयामास, anusvāra with च्छ.
 
 ## Doubtful places

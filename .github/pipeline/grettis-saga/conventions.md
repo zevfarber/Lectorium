@@ -79,6 +79,10 @@ Record: `../text-sources.json`.
 | Keingála, Bleikála | Keingála, Bleikála (a mare; left, the note explains) |
 | Bandamanna saga | the-saga of-Bandamenn (`l`), Bandamanna saga (`i`) |
 | Skriðinsenni, Melar | left, in the nominative (the note explains) |
+| Torfustaðir, Melr, Auðunarstaðir, Miðfjarðarvatn, Vestrhóp, Vatnsnes | left, in the nominative (the note explains) |
+| Skáldtorfa | Skáldtorfa (left; the note explains) |
+| Oddr ómagaskáld | Oddr Pauper-Poet |
+| Miðfirðingar, Víðdœlar | Miðfjǫrðr-men, Víðidalr-men (`l`), men from Miðfjǫrðr, from Víðidalr (`i`) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -150,4 +154,6 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | bera af (+ dat.) | bear off | get the better of |
 | geyma | watch-over | look after |
 | hríð (weather) | storm | snowstorm |
+| knattleikr, knattgildra | ball-game, ball-bat | ball game, bat |
+| eigaz við | deal with-each-other | contend, keep at it |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

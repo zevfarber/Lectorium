@@ -29,6 +29,6 @@
 | volsunga-saga-23 | The voyage to Atli’s hall | chapters 35–36, pp. 219–221 | published |
 | volsunga-saga-24 | The harp in the snake pit | chapter 37, pp. 221–224 | established |
 | volsunga-saga-25 | Guðrún’s revenge | chapters 38–39, pp. 224–227 | established |
-| volsunga-saga-26 |  | chapters 40–42, pp. 227–230 | todo |
-| volsunga-saga-27 |  | chapter 43 (part 1 of 2), pp. 230–232 | todo |
-| volsunga-saga-28 |  | chapter 43 (part 2 of 2), pp. 232–234 | todo |
+| volsunga-saga-26 | The brothers no iron could bite | chapters 40–42, pp. 227–230 | established |
+| volsunga-saga-27 | The girl in the harp | chapter 43 (part 1 of 2), pp. 230–232 | established |
+| volsunga-saga-28 | The guest in the barley barn | chapter 43 (part 2 of 2), pp. 232–234 | established |

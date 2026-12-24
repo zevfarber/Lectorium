@@ -423,6 +423,20 @@ Record: `../text-sources.json`.
 | Skáld-Refr | Skald-Refr (`l`); Skáld-Refr (`i`) |
 | Visundr (ship) | Visundr (`l`); the Bison (`i`) |
 | Lónsheiðr, Stafafell, Borgarhǫfn, Fellshverfi, Kálfafell, Breiðá, Skógahverfi, Hǫfðabrekka, Kerlingardalr, Arnarstakksheiðr, Búlandsnes, Barðastrǫnd | as in the Norse; explained in the note |
+| vígja (eld) | hallow |
+| gera e-m kosti | make terms to (`l`); offer terms (`i`) |
+| Járnmeis (ship) | Járnmeis (`l`); Járnmeis, the Iron Basket (`i`) |
+| goðgá | gods-mockery (`l`); mocking the gods (`i`) |
+| Þorkell langr | Þorkell the Long |
+| Þorkell enn svarti | Þorkell the Black |
+| Ormr tǫskubak | Ormr bag-back (`l`); Ormr Bag-Back (`i`) |
+| Hlenni enn gamli | Hlenni the Old |
+| Þórir snepill, Ketill brimill, Grímr loðinkinni, Ketill hœingr, Hallbjǫrn hálftrǫll | Þórir Ear-Lobe, Ketill Seal, Grímr Hairy-Cheek, Ketill Salmon, Hallbjǫrn Half-Troll |
+| Mosfellingabúð | the-Mosfellingar's-booth (`l`); the booth of the people of Mosfell (`i`) |
+| segja upp lǫg | say up the law (`l`); proclaim the law (`i`) |
+| lǫgsǫgumaðr | law-saying-man (`l`); lawspeaker (`i`) |
+| fjǫrbaugssǫk | life-ring-guilt (`l`); (a case with) lesser outlawry as its penalty (`i`) |
+| Hagi, Eyrar, Reyðarmúli, Vellandkatla, Gjábakki, Ljósavatn, Hleiðrargarðr, Saurbœr, Hrafnista | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

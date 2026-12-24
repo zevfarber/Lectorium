@@ -4,10 +4,10 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| laxdaela-saga-001 |  | chapters 1–3, pp. 1–6 | todo |
-| laxdaela-saga-002 |  | chapters 4–5, pp. 6–10 | todo |
-| laxdaela-saga-003 |  | chapter 6, pp. 10–11 | todo |
-| laxdaela-saga-004 |  | chapter 7, pp. 11–16 | todo |
+| laxdaela-saga-001 | Ketill Flat-Nose and his children | chapters 1–3, pp. 1–6 | established |
+| laxdaela-saga-002 | Unnr sails to Iceland | chapters 4–5, pp. 6–9 | established |
+| laxdaela-saga-003 | Unnr shares out the land | chapter 6, pp. 10–11 | established |
+| laxdaela-saga-004 | The wedding feast at Hvammr | chapter 7, pp. 11–16 | established |
 | laxdaela-saga-005 |  | chapters 8–10, pp. 16–21 | todo |
 | laxdaela-saga-006 |  | chapters 11–12, pp. 21–26 | todo |
 | laxdaela-saga-007 |  | chapter 13, pp. 26–29 | todo |

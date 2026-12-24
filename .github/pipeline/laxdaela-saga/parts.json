@@ -20,13 +20,16 @@
    ],
    "file": "laxdaela-saga-001.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ketill Flat-Nose and his children",
+   "closing": "Frá þeim Helga ok Þórunni er komit Eyfirðingakyn.",
+   "sha256": "15d89ae956f0bfd7212ec7912dd1849c32dc0d0e545195576459d06cf219bb0b"
   },
   {
    "id": "laxdaela-saga-002",
    "seq": 2,
-   "pages": "6–10",
-   "cite": "chapters 4–5, pp. 6–10",
+   "pages": "6–9",
+   "cite": "chapters 4–5, pp. 6–9",
    "words": 1058,
    "starts": "at the start of chapter 4 on p. 6",
    "ends": "at the end of chapter 5, just before chapter 6 on p. 10",
@@ -36,7 +39,11 @@
    ],
    "file": "laxdaela-saga-002.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Unnr sails to Iceland",
+   "closing": "Þeira son var Hǫskuldr.",
+   "after": "Frá þeim Helga ok Þórunni er komit Eyfirðingakyn.",
+   "sha256": "88d9976fcfa34689f0df8c80f01dd07a84051845f8a4b442d145f5a0c7235850"
   },
   {
    "id": "laxdaela-saga-003",
@@ -51,7 +58,11 @@
    ],
    "file": "laxdaela-saga-003.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Unnr shares out the land",
+   "closing": "Þaðan eru komnir Hǫfðamenn í Eyjafirði.",
+   "after": "Þeira son var Hǫskuldr.",
+   "sha256": "3bbc0e5e75783e50eac7033649b8d66ad071ebe0880e1a27f94b1c34db377f17"
   },
   {
    "id": "laxdaela-saga-004",
@@ -66,7 +77,11 @@
    ],
    "file": "laxdaela-saga-004.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The wedding feast at Hvammr",
+   "closing": "er hann hefir fengit slíkrar konu, sem Þorgerðr var.",
+   "after": "Þaðan eru komnir Hǫfðamenn í Eyjafirði.",
+   "sha256": "d718b01bc15a601c2841ab8289b85699e1426deb84b236c666e3adbc143a04fc"
   },
   {
    "id": "laxdaela-saga-005",
@@ -83,7 +98,8 @@
    ],
    "file": "laxdaela-saga-005.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "er hann hefir fengit slíkrar konu, sem Þorgerðr var."
   },
   {
    "id": "laxdaela-saga-006",

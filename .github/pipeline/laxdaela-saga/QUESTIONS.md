@@ -1,1 +1,3 @@
 # Laxdæla saga — questions and decisions
+- 2026-12-24 · corrected in the established text (README rule 5b); the unit's note opens with the print's reading: laxdaela-saga-002, 8.5 `Olof` → `Ólof` (the editor's form at 87.18 in his list of corrections; this place is not in the list); laxdaela-saga-004, 12.1 `Alfdísar` → `Álfdísar` (in the list, p. 275).
+- 2026-12-24 · decided for the whole work, nothing waits: the places the editor's list of corrections (pp. 275–276) names are corrected; his general wish for nn in derivatives of mann names no places and is a matter of spelling, so words such as `stórmensku` (9.3) and `allfjǫlment` (12.7) stay as printed.

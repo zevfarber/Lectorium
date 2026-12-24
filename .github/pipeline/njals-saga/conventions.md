@@ -437,6 +437,13 @@ Record: `../text-sources.json`.
 | lǫgsǫgumaðr | law-saying-man (`l`); lawspeaker (`i`) |
 | fjǫrbaugssǫk | life-ring-guilt (`l`); (a case with) lesser outlawry as its penalty (`i`) |
 | Hagi, Eyrar, Reyðarmúli, Vellandkatla, Gjábakki, Ljósavatn, Hleiðrargarðr, Saurbœr, Hrafnista | as in the Norse; explained in the note |
+| Ámundi enn blindi | Ámundi the blind (`l`); Ámundi the Blind (`i`) |
+| annat hvárt | one-or-other |
+| leggja mál í gørð | lay into arbitration (`l`); put to arbitration (`i`) |
+| rœgja saman | slander together (`l`); set against each other with slander (`i`) |
+| segja sik ór þingi | say oneself out of the thing (`l`); leave a goði's assembly (`i`) |
+| fimtardómslǫg | Fifth-Court's-law (`l`); the law of the Fifth Court (`i`) |
+| drekka erfi | drink the funeral-ale |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

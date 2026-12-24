@@ -5454,3 +5454,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the vowels of salaba, “rope”; jawāmik as “stipends”.
 - The night has an advisory of one sentence, that living men are lowered into a burial pit, as Night 551 has one for its cannibals. Zev may prefer to drop both.
 - Nothing waits on the owner.
+
+## Night 554 (P1657L01–P1659L22, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed.
+- Changed by the publisher, in the free English only: the mountain is now “a barrier between the two seas, and between the island and the city” (qāṭiʿ bayna … wa-bayna), where the draft had it cut off the seas from the island and the city; and Sindbad puts on some of the dead men's clothes “other than what I was wearing” (ghayra), where the draft had “in place of”.
+- Misprints corrected, each enlarged by the publisher in our scan and the Toronto copy: P1657L14 وسرت (وصرت), P1657L20 وضرت (وصرت), P1659L12 ثيات (ثياب). The first is the least certain: sirtu, “I went on”, is just possible, and the note says so.
+- Still open: P1657L20 الطريين has a small mark over the second ي in both copies, perhaps a hamza (الطريئين). Archive and text are left as they are.
+- Not confirmed in a source: the sense of ḥaraka in P1658L23 (note); yabānu, pointed as everyday Arabic; maʿādin as “precious metals” in one place and “precious stones” in another.
+- The killings are translated in full. The night has an advisory of one sentence saying so, as Nights 551 and 553 have for their matter. Zev may prefer to drop all three.
+- Nothing waits on the owner.

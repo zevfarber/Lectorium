@@ -5022,3 +5022,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: aqsām 'conjurations, spells'; the vowels of Shammākh and Yaghmūs; Dayr al-Mās, 'Monastery of Diamond'.
 - The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh.
 - Nothing waits on the owner. Night 524 (P1579L16) is next.
+
+## Night 524 (P1579L16–P1581L14, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- Misprints corrected (emend.json, two misprints in 3 entries), in both copies of the edition: P1580L10 بني (نبي), P1580L15 اذا قبلت (اذ اقبلت).
+- Kept as printed, with notes: P1580L05 راهب without the article; P1580L16 يسألونهم, plural for two people.
+- Not checked in a source: the Hāshimī cubit (the note says only that it is the name of a cubit); ʿawn as a jinn in service; the vowels of al-Qalʿ, Ṭamshūn and Shahlān.
+- The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh.
+- Nothing waits on the owner. Night 525 (P1581L15) is next.

@@ -250,3 +250,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | siabarda | devilish | devilish |
 | ar bith t'imdegla | because of your protecting | to protect you |
 | assec cona thasséc | restoring with its giving-back | with every restoring goes the giving back |
+| bir culind | spit of-holly | spit of holly |
+| i rói madma ocus techid | in a-way of-breaking and of-flight | in rout and in flight |
+| fíal, féile | seemly, seemlier | seemly, seemlier |
+| cian gar | far near | for as long or as short |
+| máidim … fri | boasting against | taunt with |
+| táthbéim | side-blow | side-blow (uncertain) |
+| rót n-urchair | a-length of-a-cast | a full cast |

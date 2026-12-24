@@ -30,3 +30,6 @@ The last sentence that begins on p. 91 runs on to p. 93, l. 2; the part ends the
   though 89.14 addresses "a Ḟerguis" and 89.9–16 sound like Ailill's or Medb's question. Say so in the note.
 
 Speech marks are ours. 7 → ocus and .i. → idón. (LL. p. …), (||), raised numbers and running heads left out. Paragraphs, stanzas as printed.
+
+2026-12-24, at the review: one change to our own speech marks, at 91.8 (line 745): “… i traiti se.” “Ba córu …”. Ailill's speech ends there and Fergus answers
+(so Windisch's German, and “ar Fergus” in St.). No letter and no printed mark changed; pinned again.

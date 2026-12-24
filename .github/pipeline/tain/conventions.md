@@ -163,3 +163,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | mesc | confused | muddled |
 | búaid + gen. | victory of-X | best in X |
 | rígnia | royal-warrior | royal champion |
+| gabul; benn | fork; point | fork; prong (in the lay also point) |
+| clár clé | left board | left side-board |
+| coscur | trophy | trophy |
+| geiss | taboo | forbidden |
+| co bráth | till doom | until doomsday |
+| minbruan ocus minscomart | small-crumbs and small-smashing | splinters and smithereens |

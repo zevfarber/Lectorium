@@ -356,6 +356,11 @@ Record: `../text-sources.json`.
 | belgr (rauðr, grár) | skin (red, grey) |
 | leggja verst til e-s | lay worst to (`l`); speak worst of (`i`) |
 | Eyrar, Dyrhólmar, Mýdalr | as in the Norse; explained in the note |
+| hǫfuðísar / spǫng, smáspengr | head-ices / (small-)ice-bridge(s) (`l`); broad shelves of ice / (small) ice bridge(s) (`i`) |
+| svell | ice-sheet (`l`); sheet of ice (`i`) |
+| Rimmugýgr | Rimmugýgr (not translated; the note explains) |
+| gǫngukona | walking-woman (`l`); beggar woman (`i`) |
+| leysa út (með gjǫfum) | loose out (`l`); send off with gifts (`i`) |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

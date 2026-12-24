@@ -5570,3 +5570,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: iqlīm from Greek klima, in a source; muḥḍara (muḥaḍḍara is possible); shiʿb as ‘reef’ is taken from the context, as Lane does.
 - No advisory: the ship’s company drowns, told in one line; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 564 (P1684L15–P1687L13, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the seven extended ones through once more and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not extended.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1684L19 ظمعي (the archive had silently طمعي; corrected there, and the misprint corrected in the night, note), P1687L08 حتي (corrected, note), P1686L21 وجواره without ي (kept, note), P1685L11 العال, P1687L09 تنظر (a stray mark on our copy only).
+- Not confirmed: jawārahu as a form without ي. al-ʿāl is read as the spoken word ‘first rate’ (Spiro 1895, opened by the reviewer); Lane has ‘high-priced’.
+- No advisory: nothing is skipped.
+- Nothing waits on the owner.

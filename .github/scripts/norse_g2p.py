@@ -38,7 +38,7 @@ LEXICON = {"nafnfesti": "ˈnafnfɛstɪ", "hróðrfúsa": "ˈhroðrfusa", "andvar
            "fjárfari": "ˈfjaːrfarɪ", "útanferð": "ˈutanfɛrð",
            "mannfall": "ˈmanfal", "staðfestaz": "ˈstaðfɛstats",
            "vinfengi": "ˈvɪnfɛŋgɪ",
-           "sigfússon": "ˈsɪgfusɔn", "sigfússynir": "ˈsɪgfusʏnɪr", "eggjanarfífl": "ˈɛgjanarfiːfl", "áfátt": "ˈaːfaːt", "klyfjabandit": "ˈklʏvjabandɪt", "mannfýlan": "ˈmanfylan", "guðfinnu": "ˈgʊðfɪnʊ", "hornafirði": "ˈhɔrnafɪrðɪ",
+           "sigfússon": "ˈsɪgfusɔn", "sigfússynir": "ˈsɪgfusʏnɪr", "eggjanarfífl": "ˈɛgjanarfiːfl", "áfátt": "ˈaːfaːt", "klyfjabandit": "ˈklʏvjabandɪt", "mannfýlan": "ˈmanfylan", "guðfinnu": "ˈgʊðfɪnʊ", "hornafirði": "ˈhɔrnafɪrðɪ", "sigfússonar": "ˈsɪgfusɔnar",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}
 
 

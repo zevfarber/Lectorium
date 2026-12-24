@@ -145,6 +145,10 @@ Record: `../text-sources.json`.
 | feigr | death-bound (`l`); doomed to die, close to death (`i`) |
 | láta segja sér | let say to oneself (`l`); have it told to one (`i`) |
 | Hornafjǫrðr, Eyjafjǫll | as in the Norse |
+| gefaz upp | give oneself up |
+| einvígi | single-fight (`l`); fight man to man (`i`) |
+| drengr (Gunnarr, by Njáll) | drengr (`l`); honourable man (`i`) |
+| tvenn manngjǫld | double man-payments (`l`); double wergild (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

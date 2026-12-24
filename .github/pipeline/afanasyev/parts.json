@@ -1747,17 +1747,52 @@
       "sha256": "e866a551296e119ccb4897c1506658710dc42b8167f67140777258d058fa908e"
     },
     {
-      "id": "vor",
-      "titleRu": "Воръ (a, b, c)",
-      "titleEn": "The Thief",
+      "id": "vor-a",
+      "titleRu": "Воръ",
+      "titleEn": "The Thief (first telling)",
       "vyp": "V",
       "no": 6,
-      "pages": "27",
+      "pages": "27–30",
       "scan": "source/raw/narodnyiarusski02afangoog.pdf",
       "pdfOffset": 185,
       "group": "Part V",
-      "status": "todo",
-      "order": 110
+      "status": "established",
+      "order": 110,
+      "pdfPages": "212–215",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ V, Moscow, Gracheva i Komp., 1861, no. 6a, pp. 27–30 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1861 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "741e1ef93fa9c19282175fd0a0339802729abe693492310125f9e1f7d3854f48"
+    },
+    {
+      "id": "vor-b",
+      "titleRu": "Воръ",
+      "titleEn": "The Thief (second telling)",
+      "vyp": "V",
+      "no": 6,
+      "pages": "30–33",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 185,
+      "group": "Part V",
+      "status": "established",
+      "order": 111,
+      "pdfPages": "215–218",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ V, Moscow, Gracheva i Komp., 1861, no. 6b, pp. 30–33 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1861 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "60fadbb6ba4711ed5b215fc4b0527596e98c019e623a1a608c57958952fc05ed"
+    },
+    {
+      "id": "vor-c",
+      "titleRu": "Воръ",
+      "titleEn": "The Thief (third telling)",
+      "vyp": "V",
+      "no": 6,
+      "pages": "33–34",
+      "scan": "source/raw/narodnyiarusski02afangoog.pdf",
+      "pdfOffset": 185,
+      "group": "Part V",
+      "status": "established",
+      "order": 112,
+      "pdfPages": "218–219",
+      "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ V, Moscow, Gracheva i Komp., 1861, no. 6c, pp. 33–34 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski02afangoog). Transcribed from the page images; the 1861 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly; misprints are corrected and noted. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+      "sha256": "a325b8706ea4cd95d780ba786a12617ddd955bdf3c0dd1e16d4ae2a4e15ac0a0"
     },
     {
       "id": "shut",
@@ -1770,7 +1805,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 111
+      "order": 113
     },
     {
       "id": "fomka-shut",
@@ -1783,7 +1818,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 112
+      "order": 114
     },
     {
       "id": "batrak",
@@ -1796,7 +1831,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 113
+      "order": 115
     },
     {
       "id": "durachok",
@@ -1809,7 +1844,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 114
+      "order": 116
     },
     {
       "id": "pro-fomu-berennikova",
@@ -1822,7 +1857,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 115
+      "order": 117
     },
     {
       "id": "myena",
@@ -1835,7 +1870,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 116
+      "order": 118
     },
     {
       "id": "pravda-i-krivda",
@@ -1848,7 +1883,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 117
+      "order": 119
     },
     {
       "id": "zlaya-zhena",
@@ -1861,7 +1896,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 118
+      "order": 120
     },
     {
       "id": "doch-i-padcheritsa",
@@ -1874,7 +1909,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 119
+      "order": 121
     },
     {
       "id": "moroka",
@@ -1887,7 +1922,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 120
+      "order": 122
     },
     {
       "id": "shemyakin-sud",
@@ -1900,7 +1935,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 121
+      "order": 123
     },
     {
       "id": "doch-pastukha",
@@ -1913,7 +1948,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 122
+      "order": 124
     },
     {
       "id": "rasskazy-o-mertvetsakh",
@@ -1926,7 +1961,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 123
+      "order": 125
     },
     {
       "id": "dobroe-slovo",
@@ -1939,7 +1974,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 124
+      "order": 126
     },
     {
       "id": "tri-kopeechki",
@@ -1952,7 +1987,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 125
+      "order": 127
     },
     {
       "id": "divo-divnoe",
@@ -1965,7 +2000,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 126
+      "order": 128
     },
     {
       "id": "roga",
@@ -1978,7 +2013,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 127
+      "order": 129
     },
     {
       "id": "masenzhny-dzyadok",
@@ -1991,7 +2026,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 128
+      "order": 130
     },
     {
       "id": "kupecheskaya-doch-i-sluzhanka",
@@ -2004,7 +2039,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 129
+      "order": 131
     },
     {
       "id": "gorshechnik",
@@ -2017,7 +2052,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 130
+      "order": 132
     },
     {
       "id": "vdova-i-bes",
@@ -2030,7 +2065,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 131
+      "order": 133
     },
     {
       "id": "bezstrashnoy",
@@ -2043,7 +2078,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 132
+      "order": 134
     },
     {
       "id": "skripach-v-adu",
@@ -2056,7 +2091,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 133
+      "order": 135
     },
     {
       "id": "neostorozhnoe-slovo",
@@ -2069,7 +2104,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 134
+      "order": 136
     },
     {
       "id": "sosvatannye-deti",
@@ -2082,7 +2117,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 135
+      "order": 137
     },
     {
       "id": "doka-na-doku",
@@ -2095,7 +2130,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 136
+      "order": 138
     },
     {
       "id": "dve-doli",
@@ -2108,7 +2143,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 137
+      "order": 139
     },
     {
       "id": "durak-i-bereza",
@@ -2121,7 +2156,7 @@
       "pdfOffset": 185,
       "group": "Part V",
       "status": "todo",
-      "order": 138
+      "order": 140
     }
   ]
 }

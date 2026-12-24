@@ -613,3 +613,11 @@
 - For the voice, when audio resumes: «муку» must be му́ку (unit 29); на́ поле, на́ воду, мо́лодец lose the printed accent in `say` (27, 33, 38, 55); «здорово» is здоро́во (62); «к....» (47) is a bare letter. строютъ, кажной, доброй, цѣлой, всякой keep their folk forms; «по пусту», «на лицо» stay two words.
 - Not confirmed: the stress of Лутоня, Лутонюшка and ужище. The word cut by the print, «к....» (unit 47), is taken as a term of abuse and is not guessed at.
 - General knowledge, not looked up: the autumn slaughter (2), the artel (49), the greeting at table (51).
+
+## 2026-12-24 · vor (no. 6) established
+- parts.json gave p. 27 only; the tale runs to p. 34. Split at the print's own letters a, b, c.
+- No correction to the print.
+- Decided on enlargements: «тутъ какъ тутъ, стащилъ» (p. 27) has a comma worn to a slanting dot, not a full stop (the least certain sign); «просонокъ» (p. 33): the к is a blot, read by its outline and the sense (the least certain letter).
+- «дороги на лежняхъ» (p. 33) is printed without a space, «дорогина»; the space is supplied in the source file, not in emend.json. The reviewer may prefer it there.
+- Kept as printed: «плетей?»» (p. 29); «Слушаю-съ! отвѣчаетъ Иванъ, то̀тчасъ» (p. 28); «прикажите» for «прикажете» (p. 27); «осѣдланаго» with one н (p. 29); «лѣзитъ» (p. 30); то́тчасъ once with an acute, once with a grave; «с..... сынъ» with five points (p. 34).
+- English titles “The Thief (first, second, third telling)” are provisional.

@@ -106,6 +106,14 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | Herians dís | Herian's dís | Odin's maiden (the note explains) |
 | misseri (siau) | half-years (seven) | three and a half years |
 | Guðrúnarkviða / Sigurðarkviða in skamma | the lay of-Guðrún / the short lay of-Sigurðr | The Lay of Guðrún / the Short Lay of Sigurðr |
+| Ár var, þatz (opening formula) | Early it-was, that | It was long ago. |
+| eiða svarna, unnar trygðir (Sig. sk. 17, 20) | oaths sworn, made pledges | the oaths that were sworn and the pledges that were made |
+| Guðthormr | Gothormr | Gothormr (as in Brot) |
+| sofa lífi | sleep life | sleep one's life away |
+| svelta | die | die |
+| Rínar málmr | the Rhine's metal | the metal of the Rhine |
+| Freys vinr | Frey's friend | the same |
+| herbaldr | war-Baldr | god of battle |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

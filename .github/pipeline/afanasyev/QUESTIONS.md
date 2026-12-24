@@ -626,3 +626,8 @@
 - For the voice, when audio resumes: `say` loses the printed accents, so listen for уса́ (4–7), работа́ть (11), на́ сторону (25), замка́ми (39), плачу́ (40), замко́в (45), на́ спину (65). барской, любимой, ощипанной, всякой, керженской keep their folk endings.
 - «прикажите» (11) is read as прикажете, with the question; the text keeps the print.
 - Not confirmed: the stress of плугатарь and рогозинный. General knowledge, not looked up in the review: serfdom (9), the Old Believers, their preceptors and the anathema (54, 73).
+
+## 2026-12-24 · narodnye-anekdoty-4 published
+- Modern spelling: извощикъ → извозчик, утонишь → утонешь, батинька → батенька, въ-потьмахъ → впотьмах; солонницы keeps its form. For the voice, when audio resumes: the label aa is read «аа», the collector’s «k—z» «к—зет»; the printed accents of на́ реку, на́ спину, за́ волосы are not in `say`.
+- Not confirmed in a dictionary: набузовать ‘cram full’ (unit 89; Dahl has ‘beat’), the stress of солонница and of Volkonidin’s name, the Ukrainian words. The word cut by the print, «к......» (unit 2), is taken as an insult to the mother and cut in the English too.
+- General knowledge, not looked up: Russians and Ukrainians round Chorny Yar (88), the ring of the shaft bow (85), the measures in litres (62–64).

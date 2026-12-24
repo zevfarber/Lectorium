@@ -411,6 +411,18 @@ Record: `../text-sources.json`.
 | fylgjuengill | attendant-angel (`l`); guardian angel (`i`) |
 | hjú | household |
 | Rimul, Gaulardalr, Berunes, Þváttá, Álptafjǫrðr | as in the Norse; explained in the note |
+| prímsigning | prime-signing |
+| taka við trú | take with the faith (`l`); take the faith (`i`) |
+| Hildir enn gamli | Hildir the Old |
+| Ketill enn fíflski | Ketill the Foolish |
+| Galdra-Heðinn | Spell-Heðinn |
+| Þorkell Háeyjartyrðill | Þorkell Háey's-dung-beetle (`l`); Þorkell the Dung-Beetle of Háey (`i`) |
+| efla blót | perform a sacrifice (`l`); hold a sacrifice (`i`) |
+| ginningarfífl | duping-fool (`l`); a fool to be duped (`i`) |
+| langfeðgar | father-and-sons (`l`); from father to son (`i`) |
+| Skáld-Refr | Skald-Refr (`l`); Skáld-Refr (`i`) |
+| Visundr (ship) | Visundr (`l`); the Bison (`i`) |
+| Lónsheiðr, Stafafell, Borgarhǫfn, Fellshverfi, Kálfafell, Breiðá, Skógahverfi, Hǫfðabrekka, Kerlingardalr, Arnarstakksheiðr, Búlandsnes, Barðastrǫnd | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

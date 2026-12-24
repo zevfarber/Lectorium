@@ -5336,3 +5336,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1637L14 وفواكهها: very thin strokes over some letters look like a reader's pen, not print; left out, as in the archive.
 - Not looked up in a source: ḍarfa, jarm, tārīkhuhu as "the present date", ʿasafa bi-.
 - Nothing waits on the owner.
+
+## Night 547 (P1638L09–P1641L08, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough translation from the Arabic before opening the draft's English and compared every line with our scan: no difference from the archive. The Toronto copy was looked at only for P1640L18 واتكأنا.
+- A third helper, who publishes it, read the text, all three layers, the notes and the new glossary entries through once more, with pp. 29–32 of our scan open at 170 dpi: no difference seen. Older glossary entries were read in full up to 300 characters, the longer ones only at their beginning and end.
+- Changed at that reading: the bench is pointed miṣṭaba, as in Nights 537 and 546, where the draft had maṣṭaba; P1639L05 باقى pointed bāqiya (object); "as he had the first time" in the English; the part label.
+- Misprints corrected, both seen on our page: P1639L13 الجزيزة (الجزيرة), P1640L01 ونقتلة (ونقتله). P1640L16 حتي is kept.
+- The note on the drowned as martyrs rests on al-Bukhārī no. 2829, whose Arabic text the reviewer read.
+- Not looked up in a source by the reviewers: khārūf as the spoken form, dāra ʿalā "to look for".
+- Nothing waits on the owner.

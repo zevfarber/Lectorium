@@ -269,6 +269,11 @@ Record: `../text-sources.json`.
 | benrǫgn | wound-rain |
 | ljósta upp (kvitt) | strike up (a rumour) (`l`); spread (a rumour) (`i`) |
 | Þorgeirsvað | as in the Norse; "Þorgeirr's ford" in the note |
+| skógarmaðr | forest-man (`l`); full outlaw (`i`) |
+| (lǫgmætt) frumhlaup | (lawful) first-assault (`l`); assault (punishable by law) (`i`) |
+| holundarsár | body-cavity-wound (`l`); internal wound (`i`) |
+| bjargkviðr | saving-verdict (`l`); verdict for the defence (`i`) |
+| dræpr | killable (`l`); who may lawfully be killed (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

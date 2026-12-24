@@ -4541,3 +4541,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The readers’ other doubts are blots and specks on which they agree; pp. 1498 and 1499 are the worst.
 - Words set without a visible gap are joined, as before (السعيدان, وهولم, لاحول, امرامه). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1495 are not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1522–1527 (pp. 1500–1505, transcribed 2026-12-24, unattended)
+- Six pages, not eight, because two readers had read that far. 136 lines, no verse; the readers differed on 6 lines.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1500L13 خرانة (خزانة; no dot on the ر); P1504L02 مدينه (مدينة); P1504L14 قاني (فاني); P1505L07 فيها (perhaps فيهما).
+- Low: P1500L06 سيد (the first letter is a filled blob with a mark over it, and could be read شيد or قيد); P1503L18 خلقه (a thin dash over the last letter, unlike the thick pairs of dots on these pages; the second reader had خلقة); P1504L18 ماءه (the sign after ما matches the hamza of ماء on L21; the first reader had ماوه).
+- P1502L10 شاطئ has its hamza above and after the ى, as elsewhere in the archive. P1504L21 الحيٰوة: the small upright stands before the و.
+- The readers’ other doubts are blots and specks on which they agree; p. 1503 is the worst.
+- Words set without a visible gap are joined, as before (اريدان, السعيدان in P1503L13, يابلوقيا, ماخلق, ارضالان, لاجنة, لانارا, لايعلم, لايقدر, عشباكل, لايؤذي, لاتبتل). هذ االامر (P1505L21) is given هذا الامر. شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1503 are not transcribed.
+- Nothing waits on the owner.

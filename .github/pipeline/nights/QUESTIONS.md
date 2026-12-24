@@ -5157,3 +5157,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Page 360 of volume 2 is not among them: we have it (archive p. 1270). In the Halle copy, too, its number is misprinted as 365.
 - The opening of the Sindbad tale (vol. 3 p. 4) stands before the label of Night 537. Decided meanwhile: it is published with Night 537 (`publish-runbook.md`, "Volumes 3 and 4").
 - Nothing waits on the owner. Next to transcribe: PDF 1634–1641 (vol. 3 pp. 3–10).
+
+## PDF 1634–1641 (pp. 1612–1619, vol. 3 pp. 3–10, transcribed 2026-12-24, unattended)
+- 166 lines, 10 of verse. **Read by one helper only; the runbook's independent second reader and adjudicator were not used.** The helper read every line on our scan, read every line again on a second printed copy (Toronto), and enlarged about 25 doubtful places and the verse. The Tesseract draft was compared with the finished text and changed nothing. The publishing runs should read these pages against the image with this in mind.
+- Likely misprints, kept as printed (both copies): P1614L12 سجانك (سبحانك); P1614L17 اخسن (احسن); P1616L11 ياشيدي (ياسيدي; the dots are small); P1616L15 تؤاخدني (تؤاخذني); P1616L21 المنكا (المتكأ); P1616L14 الجمال (الحمال); P1614L15 عمأتفعل (عما تفعل).
+- Marks as printed in the verse, against grammar: P1615L01 يُنَعَّمُّ فَىْ, وَظلِّ without a kasra on the ظ; P1615L04 بَبَسْطٍ; P1617L21 يِالسِّيَادَةِ (two dots, for ب); P1617L22 غَيْرٍ (the two strokes have run together).
+- Low: P1618L16 رسيت (two dots in our copy, one in the Toronto copy: رسبت); P1615L18 الجوارى (no clear dots under the last letter); P1614L19 في (dots clear only in the Toronto copy); P1616L14 الابَيات (the fatha is only in our copy).
+- Our copy has a reader's pencil marks (English glosses and vowel signs). P1613L17 رجلا and باجرته carry signs there that the Toronto copy lacks: left out as pencil. P1614L20: the Toronto copy has a raised dot after عليهم, ours has none: left out.
+- The signatures at the foot of pp. 1612 (1) and 1618 (ب) are not transcribed.
+- Nothing waits on the owner.

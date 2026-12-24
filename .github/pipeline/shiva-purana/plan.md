@@ -68,10 +68,10 @@
 | shiva-purana-062 |  |  | published |
 | shiva-purana-063 |  |  | published |
 | shiva-purana-064 |  |  | published |
-| shiva-purana-065 |  |  | todo |
-| shiva-purana-066 |  |  | todo |
-| shiva-purana-067 |  |  | todo |
-| shiva-purana-068 |  |  | todo |
+| shiva-purana-065 |  |  | established |
+| shiva-purana-066 |  |  | established |
+| shiva-purana-067 |  |  | established |
+| shiva-purana-068 |  |  | established |
 | shiva-purana-069 |  |  | todo |
 | shiva-purana-070 |  |  | todo |
 | shiva-purana-071 |  |  | todo |

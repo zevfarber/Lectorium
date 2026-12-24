@@ -805,3 +805,5 @@
 - 2026-12-24 · gorshechnik (no. 44): the stress of черепье was not found in a dictionary; the modern line keeps «черепье» without ё.
 
 - 2026-12-24 · nos. 48–52, doubtful readings, decided meanwhile: «вѣки-пропащимъ» (p. 222): a short stroke at the height of a hyphen, with space on both sides; both readers left it out, given as a hyphen. «деньгя» (p. 229): the last letter is rounded at the upper left and runs out at the lower left like я; both readers wrote деньги; read я and corrected (a damaged и is possible). «крѣнко» (p. 227) and «нріѣхали» (p. 231) read with н and corrected; a п clogged with ink is possible.
+
+- 2026-12-24 · kupecheskaya-doch-i-sluzhanka-2, decided meanwhile: похрани, похранилъ, схранена are taken as (по/с)хоронить ‘bury’, not хранить ‘keep’; «въ-живи» as въ живыхъ; «въ по́ля» as the singular поле; «въ золоти водилъ» as dressing her in gold.

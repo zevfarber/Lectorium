@@ -260,3 +260,5 @@ House renderings added 2026-12-24 (no. 39 of Part V, for both parts): купеч
 House renderings added 2026-12-24 (no. 44 of Part V): хозяинъ (of a workman) "the master"; чертенята "imps" (`l` ‘little-devils’); видимо-невидимо "in numbers past all counting"; старой хрѣнъ "you old horseradish"; черепье "shards"; закрестить "make the sign of the cross over".
 
 House renderings added 2026-12-24 (no. 45 of Part V): бѣсъ "demon" (in this tale, after its title); безперечь "without a break"; отчитывать "read prayers over"; покойной мужъ "late husband"; правда моя "I am right".
+
+House renderings added 2026-12-24 (no. 39 of Part V, second half): размыкать "drag to pieces over the open plain"; въ золотѣ водить "dress in gold"; Казачья Слобода "Kazachya Sloboda"; назёмъ, навозъ "dung (heap)"; жить да поживать, добра наживать "lived and prospered".

@@ -4956,3 +4956,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Specks taken as dirt, not as dots: P1603L12 صلبي, P1604L01 يصير, P1604L02 بيت.
 - The raised dot is given as * at P1607L06 and P1609L06. The signature at the foot of p. 1607 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 517 (P1565L15–P1567L18, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json, 6), all zoomed at 510 ppi: P1566L12 والابطل, P1566L13 ونفح, P1567L06 رأيات, P1567L07 الحزير, P1567L15 ابزرالى, P1567L17 الصباج.
+- P1566L16 واديقال is واد and يقال set close together, not one y doing duty for two: the draft's note, vowels (now wādin) and glossary entry were put right.
+- Our readings, no dictionary checked: tatajārā as spoken for tajarraʾa, 'make bold'; ʿāmil 'officer'; 'to tear the veils' of the women's quarters; the vowels of Zahrān and Kafīd.
+- Read once against the page images. The heading has the masculine ʿashar and is kept.
+- Nothing waits on the owner. Night 518 (P1567L19) is next.

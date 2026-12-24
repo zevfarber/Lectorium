@@ -125,6 +125,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ketill blundr, Blund-Ketill, Þorgeirr blundr, Þóroddr hrísablundr | `l` slumber; `i` Ketill Blundr, Blund-Ketill, Þorgeirr Blundr, Þóroddr Hrísablundr (note: “slumber”) |
 | Geirr enn auðgi | Geirr the Rich |
 | Flókadalr, Reykjadalr, Rauðsgil, Þrándarholt, Geirshlíð, Reykir, Hrísar | as in the Norse nominative |
+| Þórðr Granason, Heggr, Kvígr | Þórðr, Grani's son; Heggr, Kvígr |
+| Þorgerðr brák | Þorgerðr Brák; Brák (sense uncertain) |
+| Mýramenn, Borgarmenn | the men of Mýrar, the men of Borg |
+| Hvítárvellir, Heggsstaðir, Laxfit, Sandvík, Brákarsund | as in the Norse nominative |
+| Bjǫrn hǫlðr | Bjǫrn Hǫlðr (note: a free farmer of the highest rank) |
+| Arinbjǫrn | Arinbjǫrn |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -321,3 +327,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | hurðáss | door-beam | beam over the door |
 | ráðaz til ferðar | decide oneself to a journey | join a journey |
 | koma út | come out | come out here (to Iceland) |
+| knattleikr, knatttré | ball-game, ball-bat | ball game, bat |
+| skeggøx | beard-axe | bearded axe |
+| víkingsefni | viking-stuff | the makings of a viking |
+| mikill fyrir sér | great for oneself | a person of great force |
+| láta sér fátt um finnaz | let little be found about it | show little interest |
+| verkstjórn ok fjárforráð | work-direction and property-control | charge of the work and the property |
+| sveitarbót | company-betterment | an ornament to the company |

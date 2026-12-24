@@ -84,3 +84,5 @@ reading of the vocalised text.
 
 ## House renderings (add as they are settled)
 زعموا ان — "They say that" · وكيف كان ذلك — "And how was that?" · الفيلسوف — "the philosopher" · اضرب لى مثلا — "Tell me a parable"
+Settled in kalila-016: دستاوند Dastāwand · ميون Mayyūn (both vowelled by guess; say so) · المحتال — "schemer" · المتحابّان — "two friends" · قطع بينهما — "part them" ·
+على باب الملك — "at the king's gate" · تكلّف — "take upon himself" · القرد — "the ape". Names in final ه (شنزبه, كليله, دمنه) take diptote endings on the ه: -u, -a, -a.

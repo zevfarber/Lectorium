@@ -5121,3 +5121,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, with notes: P1602L09 والتفت and P1602L18 وقال, masculine for a woman; P1602L16 ليمسك without its object.
 - The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
 - Nothing waits on the owner. Night 535 (P1603L19) is next.
+
+## Night 535 (P1603L19–P1607L18, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- Misprints corrected (emend.json, 2): P1604L19 تخرح (تخرج), P1606L09 شمهرر (شمهور).
+- Title: the running title of pp. 695–696; the part label is ours.
+- Our readings: istakhāra as ‘choose’ (Steingass has only the prayer for good); kusūf as the eclipse of the sun; P1605L20 الفرج, ‘relief’ (الفرح, ‘joy’, is possible).
+- P1607L06: the raised dot of our copy is not in the second copy and is left out of the text.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; one American spelling was changed (shrivelled).
+- Nothing waits on the owner. Night 536 (P1607L19) is next.
+
+## Do not write DONE: volumes 3–4 wait for Zev (2026-12-24)
+
+- Night 536 (P1607L19–P1609L14) ends volume 2, and nothing is left to transcribe in the scan we have. `nights_index.py --next` never offers Night 536, because no later heading is archived.
+- **For Zev:** may we use the archive.org scans of volumes 3 and 4 (Night 537 opens volume 3)? Scans exist, but their records state no terms, and the pipeline README puts scans without stated terms off limits.
+- Until Zev answers, no run should create `DONE`, although runbook step 0.2 says to at PDF 1631. A run with nothing to transcribe or publish simply stops.

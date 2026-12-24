@@ -444,6 +444,13 @@ Record: `../text-sources.json`.
 | segja sik ór þingi | say oneself out of the thing (`l`); leave a goði's assembly (`i`) |
 | fimtardómslǫg | Fifth-Court's-law (`l`); the law of the Fifth Court (`i`) |
 | drekka erfi | drink the funeral-ale |
+| heimboð | home-bidding (`l`); invitation, feast (`i`) |
+| vanfoli | flawed foal (`l`); faulty colt (`i`) |
+| leiðmót | autumn-meeting (`l`); district meeting in autumn (`i`) |
+| láta laust | let loose (`l`); let go (`i`) |
+| fáleikar | coldnesses (`l`); coldness (`i`) |
+| lagamaðr | law-man (`l`); man of law (`i`) |
+| Skaptafell | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

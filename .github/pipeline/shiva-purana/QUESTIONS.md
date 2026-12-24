@@ -374,3 +374,4 @@
 - 2026-12-24 · shiva-purana-098 (Satī 18): v. 6 the sense of the second line [?]; v. 26 श्रेष्ठं without a place in the sentence [?]; v. 27 परिवार्य … यथा [?].
 - 2026-12-24 · shiva-purana-099 (Satī 19): v. 31 न रागतः taken as a question; v. 44 यस्याभिलाषस्सन् probably a misprint for यस्साभिलाषस्सन्, kept; v. 59 पूर्वान्ते read as pūrvāṃ te; v. 73 सगुणो of uncertain sense [?].
 - 2026-12-24 · shiva-purana-100 (Satī 20): v. 43 उवाच probably for उवास, kept and noted; v. 12 शुध्यर्थं kept; v. 18, v. 26 and v. 57 सूतिकृत् of uncertain sense [?].
+- 2026-12-24 · shiva-purana-101 (Satī 21): vv. 23 यास्यत्व°, 36 °चर्चित्सु, 38 प्रमत्वानीक्ष्यतेक्षाश्च give no sense as printed [?]; v. 39 ननिषारास् perhaps for निस्तुषारास्; v. 16 पावकेन probably for यावकेन; v. 27 क्षममपि for क्षणमपि; v. 41 lacks a negation; v. 44 सपतीव° unclear [?]. All kept as printed and noted.

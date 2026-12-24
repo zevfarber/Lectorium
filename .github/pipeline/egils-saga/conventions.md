@@ -116,6 +116,15 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Eiríkr blóðøx | Eiríkr Blood-Axe |
 | Útsteinn, Ǫgvaldsnes, Fitjar, Álreksstaðir, Lygra, Sæheimr | as in the Norse nominative; modern names in the note |
 | Austrvegr | the East-way; the Baltic |
+| Bjarmaland, Vína | as in the Norse (note: by the White Sea; the Dvina) |
+| Gunnhildr, daughter of Ǫzurr Tóti | Gunnhildr; Ǫzurr Tóti (sense uncertain) |
+| Þorgeirr þyrnifótr | Þorgeirr Thorn-Foot |
+| Atli enn skammi | Atli the Short |
+| Erlingr enn auðgi, Ostr | Erlingr the Rich of Ostr |
+| Fenhring, á Aski | Fenhringr, Askr (note: Askøy) |
+| Ketill blundr, Blund-Ketill, Þorgeirr blundr, Þóroddr hrísablundr | `l` slumber; `i` Ketill Blundr, Blund-Ketill, Þorgeirr Blundr, Þóroddr Hrísablundr (note: “slumber”) |
+| Geirr enn auðgi | Geirr the Rich |
+| Flókadalr, Reykjadalr, Rauðsgil, Þrándarholt, Geirshlíð, Reykir, Hrísar | as in the Norse nominative |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -304,3 +313,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | dagráð | right-time | the right moment |
 | ofsamaðr | arrogance-man | arrogant man |
 | á legg kominn | on leg come | grown up |
+| yfirsókn | stewardship | (be) in charge of a district |
+| fjǫlkunnigr | much-knowing | skilled in magic |
+| blótmaðr | sacrifice-man | great man for sacrifices |
+| konungsnautr, konungsgjǫf | king's-gift | the king's gift |
+| eldahús | fire-house | fire-hall |
+| hurðáss | door-beam | beam over the door |
+| ráðaz til ferðar | decide oneself to a journey | join a journey |
+| koma út | come out | come out here (to Iceland) |

@@ -80,6 +80,7 @@ Record: `../text-sources.json`.
 | Dalir | Dalir (note: “the Dales”) |
 | Sauðafell | left (note: “sheep's hill”) |
 | Hvammverjar | the Hvammr-men (`l`); the people of Hvammr (`i`) |
+| Kolkistustraumr, Guðmundareyjar | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -162,5 +163,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ganga aptr / aptrganga | walk back / after-walking | walk again / walking |
 | hjón | household-folk | servants (man and wife, where that is meant) |
 | eldhús | fire-house | kitchen |
+| skírsla | ordeal | ordeal |
+| jarðarmen | earth-necklace | “necklace of earth” (first); strip of turf |
+| várþing | spring-thing | spring assembly |
+| taka arf eptir | take inheritance after | inherit from |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

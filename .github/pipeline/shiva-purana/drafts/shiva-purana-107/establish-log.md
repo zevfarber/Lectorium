@@ -13,3 +13,9 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Printed as it stands (both readings agree; not seen again)
 - v. 19 °न्दण्ड करं: gap; v. 20 सद्वयुनो°; v. 33 the first quarter has nine syllables; v. 39 धन्यासुता close; v. 40 °वासिनीं.
+
+## Read once more by the first reviewer (24 Dec 2026)
+The whole chapter was read on enlarged strips of n0292 – n0294 against the established text: no difference.
+- v. 23 साध्वस्तास्: zoomed; ध्व with no य. For साध्व्यस्तास्. समूचूर्न°: zoomed; both मू and चू carry the long sign. मू is regular (sam + ūcuḥ), चू is a misprint for चु.
+- v. 13 देवाद्याँल्लोकवन्दितान्, v. 19 °न्दण्ड करं ददन् and v. 40 °वासिनीं (dot clear above the ी): zoomed, as established.
+- v. 11 °ज्ञया: faint specks after it on the leaf, not a visarga.

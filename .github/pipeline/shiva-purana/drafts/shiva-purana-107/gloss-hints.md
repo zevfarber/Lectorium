@@ -1,0 +1,131 @@
+# Gloss hints: shiva-purana-107
+
+## Novel forms (verse · token · split · parse)
+- 1 मेनोत्पत्तिं · menā-utpattim · acc. sg. f. (ā + u → o)
+- 1 संदेहभंजनम् · saṃdeha-bhañjanam · acc. sg. n., 'the breaking of doubt'
+- 2 वक्ष्येहं · vakṣye aham · vac, fut. middle 1st sg.; no avagraha printed
+- 2 सुतवर्य्य महाबुध · suta-varya, mahā-budha · both voc. sg. m.
+- 3 दक्षनामा · dakṣa-nāmā · bahuvrīhi, nom. sg. m. (nāman)
+- 3 कथितो · kathitaḥ · nom. sg. m., 'told of' (kath)
+- 3 षष्टिप्रमितास्सृष्टिकारणाः · ṣaṣṭi-pramitāḥ sṛṣṭi-kāraṇāḥ · both nom. pl. f., with sutāḥ 'daughters'; kāraṇa is a neuter noun, here a compound adjective made feminine
+- 4 विवाहमकरोत्स · vivāham akarot saḥ · akarot impf. 3rd sg.
+- 4 वरैः · instr. pl. m., vara 'bridegroom' (not 'boon')
+- 4 कश्यपादिभिः · kaśyapa-ādibhiḥ · instr. pl. m.
+- 4 तत्प्रस्तुतं · tat prastutam · two words, clause break between: tat (nom. sg. n.) ends 'all that is known to you'; prastutam (acc. sg. n.) is the object of śṛṇu
+- 5 स्वधानाम्नीं · svadhā-nāmnīm · acc. sg. f.
+- 5 पितृभ्यो · pitṛbhyaḥ · dat. pl. m. (not abl.)
+- 5 दत्तवान्सुताम् · dattavān sutām · dattavat, past active participle nom. sg. m.; sutām acc. sg. f.
+- 5 तिस्रोभवन्सुतास्तस्यास्सुभगा · tisraḥ abhavan sutāḥ tasyāḥ subhagāḥ · nom. pl. f. except tasyāḥ (gen. sg. f., Svadhā); abhavan impf. 3rd pl.
+- 5 धर्ममूर्तयः · dharma-mūrtayaḥ · nom. pl. f.
+- 6 पावनानि, विघ्नहराण्येव (vighna-harāṇi eva), महामंगलदानि (mahā-maṅgala-dāni) · nom. pl. n., with nāmāni
+- 7 मेनानाम्नी · menā-nāmnī · nom. sg. f.
+- 7 मध्या 'the middle one', अन्त्या 'the last' · nom. sg. f. (antyā then etāḥ: no contraction printed)
+- 7 एतास्सुतास्सर्वाः · etāḥ sutāḥ sarvāḥ · nom. pl. f.
+- 7 पितॄणाम्मानसोद्भवाः · pitṝṇām mānasa-udbhavāḥ · gen. pl. m.; nom. pl. f.
+- 8 अयोनिजाः · a-yoni-jāḥ · nom. pl. f.
+- 8 स्वधायाश्च · svadhāyāḥ ca · gen. sg. f.
+- 8 लोकतस्तत्सुता · lokataḥ tat-sutāḥ · lokataḥ adverb in -tas, 'in the usage of the world'; tat-sutāḥ nom. pl. f., tat = Svadhā
+- 8 मताः · nom. pl. f., man, 'held to be'
+- 8 आसाम्प्रोच्य · āsām procya · āsām gen. pl. f. of idam; procya gerund of pra-vac
+- 8 सुनामानि · su-nāmāni · acc. pl. n., object of procya
+- 8 सर्वान्कामाञ्जनो · sarvān kāmān janaḥ · acc. pl. m. ×2; janaḥ nom. sg. m., subject of labhet
+- 9 जगद्वंद्याः · jagat-vandyāḥ · nom. pl. f., gerundive
+- 9 परमोददाः · para-moda-dāḥ (para 'highest', moda 'joy', da 'giving') · nom. pl. f.
+- 9 ज्ञाननिधानास्तास्त्रिलोकगाः · jñāna-nidhānāḥ tāḥ tri-loka-gāḥ · nom. pl. f.
+- 10, 14, 42 तिस्रो · tisraḥ · nom. pl. f. of tri
+- 10 भगिन्यस्ता · bhaginyaḥ tāḥ · nom. pl. f. (-āḥ lost before m-)
+- 10 जग्मुर्दर्शनहेतवे · jagmuḥ darśana-hetave · perf. 3rd pl.; hetu dat. sg. m., 'for the sake of seeing'
+- 11 तस्थुस्तदाज्ञया · tasthuḥ tat-ājñayā (tat = Viṣṇu's), NOT tadā · perf. 3rd pl. of sthā, 'stayed'; instr. sg. f.; the same token in v. 12
+- 11 सुसमाजो · su-samājaḥ · nom. sg. m.
+- 12 सनकाद्यास्तु · sanaka-ādyāḥ tu · nom. pl. m.; ब्रह्मसुता · brahma-sutāḥ · nom. pl. m., 'sons of Brahmā'
+- 13 सनकाद्यान्मुनीन्दृष्ट्वोत्तस्थुस्ते · sanaka-ādyān munīn dṛṣṭvā uttasthuḥ te · te nom. pl. m., the assembly; uttasthuḥ perf. 3rd pl. of ud-sthā (ud + sthā → utthā-/uttasth-)
+- 13 तत्रस्थान्संस्थितान्नत्वा · tatra-sthān saṃsthitān natvā · acc. pl. m. ×2, objects of natvā
+- 13 देवाद्याँल्लोकवन्दितान् · deva-ādyān loka-vanditān · acc. pl. m. (-n + l- → -ṃl l-); 'the gods and the rest', reading uncertain, see the note
+- 14 भगिन्यस्तांस्तत्र · bhaginyaḥ tān tatra · tān acc. pl. m., the sages
+- 14 नोत्तस्थुर्मोहिता · na uttasthuḥ mohitāḥ · mohitāḥ nom. pl. f.
+- 14 दैवविवशाश्शङ्करस्य · daiva-vivaśāḥ śaṅkarasya · nom. pl. f.; gen. sg. m., with māyayā
+- 15 गरीयसी · nom. sg. f., comparative of guru
+- 15 प्रकीर्त्यते · pra-kīrt, pres. passive 3rd sg.
+- 16 तन्नामानि · tat-nāmāni · tat = 'her'; nom. pl. n.
+- 17 तद्वशगास्ता · tat-vaśa-gāḥ tāḥ · nom. pl. f.; tat = the māyā
+- 17 चक्रुरपि · cakruḥ api · perf. 3rd pl.; तन्नतिम् · tat-natim · acc. sg. f., 'a bow to them'
+- 17 विस्मितास्सम्प्रदृश्यैव · vismitāḥ sampradṛśya eva · nom. pl. f.; gerund
+- 17 संस्थितास्तत्र · saṃsthitāḥ tatra · nom. pl. f., 'remained'
+- 18 ज्ञानिनोऽपि · jñāninaḥ api · nom. pl. m. (not gen. sg.)
+- 19 शिवेच्छामोहितस्तत्र · śiva-icchā-mohitaḥ tatra · nom. sg. m.
+- 19 सक्रोधस्ता · sa-krodhaḥ tāḥ · nom. sg. m.; tāḥ acc. pl. f., object of uvāca
+- 19 योगीशश्शापन्दण्ड · yogi-īśaḥ śāpam daṇḍa- · śāpam acc. sg. m.; daṇḍa- is the first member of daṇḍa-karam, printed apart
+- 19 ददन् · dā, pres. participle nom. sg. m.; for the regular dadat
+- 20 सद्वयुनोज्झिताः · sat-vayuna-ujjhitāḥ · nom. pl. f.; ujjh 'to leave'
+- 20 अज्ञातश्रुतितत्त्वा · ajñāta-śruti-tattvāḥ · bahuvrīhi, nom. pl. f.
+- 20 पितृकन्या · pitṛ-kanyāḥ · nom. pl. f.
+- 21 यन्नमस्कारोपि · yat namaskāraḥ api · yat 'since'; nom. sg. m.
+- 21 गर्वतः · ablative adverb in -tas
+- 21 नरभावत्वात्स्वर्गाद्दूरा · nara-bhāva-tvāt svargāt dūrāḥ · abl. sg. n.; abl. sg. m. with dūra; dūrāḥ nom. pl. f.
+- 22 नरस्त्रियः · nara-striyaḥ · nom. pl. f., predicate
+- 22 सम्भवन्तु · sam-bhū, imper. 3rd pl., said to 'you'
+- 22 ज्ञानमोहिताः · jñāna-mohitāḥ · nom. pl. f.
+- 22 लभध्वं · labh, imper. middle 2nd pl.
+- 23 साध्वस्तास्तिस्रोऽपि · sādhvas (print, for sādhvyaḥ) tāḥ tisraḥ api · nom. pl. f. of sādhvī
+- 23 समूचूर्नतमस्तकाः · samūcuḥ (print -ūr) nata-mastakāḥ · sam-vac, perf. 3rd pl.; bahuvrīhi nom. pl. f.
+- before 24 पितृतनया · pitṛ-tanayāḥ · nom. pl. f.
+- 24 चाधुना · ca adhunā; त्वत्प्रणामं · tvat-praṇāmam · acc. sg. m., 'a bow to you'
+- 24 कुर्महे · kṛ, pres. middle 1st pl., past with sma; भावतः · adverb in -tas, 'with true feeling'
+- 25 कुरुष्वात्र · kuruṣva atra · imper. middle 2nd sg.
+- 25 लभेम · labh, optative active 1st pl.; स्वर्गतिम्पुनः · svar-gatim punaḥ (svar 'heaven', not sva 'own') · acc. sg. f.
+- 26 शापोद्धारं · śāpa-uddhāram · acc. sg. m.
+- 27 पितॄणांतनयास्तिस्रः · pitṝṇām tanayāḥ tisraḥ · voc. (= nom.) pl. f.; printed close
+- 27 शोकघ्नं · śoka-ghnam · acc. sg. n., with vacanam
+- 28 विष्णोरंशस्य · viṣṇoḥ aṃśasya · gen. sg. ×2; aṃśasya, शैलस्य and हिमाधारस्य (hima-ādhārasya) all = Himālaya, with kāminī
+- 28 तत्कन्या · tat-kanyā · nom. sg. f.
+- 29 तस्याःकन्या · tasyāḥ kanyā · gen. sg. f. (Dhanyā); printed close
+- 29 महालक्ष्मीर्नाम्ना · mahā-lakṣmīḥ nāmnā · nom. sg. f.; instr. sg. n.
+- 30 कनिष्टा · print for kaniṣṭhā · nom. sg. f.
+- 30 तत्सुता · tat-sutā · nom. sg. f. (singular; in v. 8 it is plural)
+- 30 द्वापरान्ततः · dvāpara-antataḥ · adverb in -tas, 'at the end of the Dvāpara'
+- 31 परम्पदम् · param padam · acc. sg. n., in apposition to kailāsam
+- 32 सीरध्वजो · sīra-dhvajaḥ · nom. sg. m., name; जीवन्मुक्तो · jīvat-muktaḥ · nom. sg. m. (v. 33 जीवन्मुक्ता nom. sg. f.)
+- 33 कौतुकात्कन्यया · kautukāt kanyayā · abl. sg. n.; instr. sg. f. with saha; kautuka 'eagerness, delight', uncertain
+- 34 विपत्तिं · acc. sg. f. with vinā; सुकर्मिणां · su-karmin, gen. pl. m.; दुःखे · loc. sg. n., loc. absolute with gate
+- 34 प्रभवेद्दुर्लभं · prabhavet durlabham · optative 3rd sg.; nom. sg. n.
+- 35 तनयास्सर्वास्स्वर्गविलासिकाः · tanayāḥ sarvāḥ svarga-vilāsikāḥ · nom. pl. f. (vilāsaka)
+- 35 कर्मक्षयश्च · karma-kṣayaḥ ca · nom. sg. m.
+- 35 युष्माकमभवद्विष्णुदर्शनात् · yuṣmākam abhavat viṣṇu-darśanāt · gen. pl.; impf. 3rd sg.; abl. sg. n.
+- 36 पुनरप्याह · punaḥ api āha · āha 'said', perf. 3rd sg.
+- 36 ज्ञानदं · jñāna-dam · acc. sg. m., with śivam
+- 37 अपरं · acc. sg. n.; मद्वचस्सुखदं · mat-vacaḥ sukha-dam · acc. sg. n.
+- 37 शिवप्रीता · śiva-prītāḥ, मान्याः · nom. pl. f.; ह्यभीक्ष्णशः · hi abhīkṣṇaśaḥ, adverb
+- 38 मेनायास्तनया · menāyāḥ tanayā · gen. sg. f.; nom. sg. f.
+- 38 शम्भोस्तपः · śambhoḥ tapaḥ · gen. sg. m. (with priyā); acc. sg. n. (with kṛtvā)
+- 39 धन्यासुता · dhanyā-sutā · nom. sg. f. compound, 'Dhanyā's daughter'
+- 39 लौकिकाचारमाश्रित्य · laukika-ācāram āśritya · acc. sg. m.; gerund
+- 40 साक्षाद्गोलोकवासिनीं · sākṣāt goloka-vāsinīm · acc. sg. f. as printed, for nom. vāsinī
+- 40 गुप्तस्नेहनिबद्धा · gupta-sneha-nibaddhā · nom. sg. f.
+- 41 मुनिर्भ्रातृभिस्सह · muniḥ bhrātṛbhiḥ saha · nom. sg.; instr. pl. m.; संस्तुतः nom. sg. m. (sam-stu, passive participle)
+- 41 भगवाँस्तत्रैवान्तर्हितोऽभवत् · bhagavān tatra eva antarhitaḥ abhavat · antar-dhā, participle, nom. sg. m.
+- 42 भगिन्यस्तास्तात · bhaginyaḥ tāḥ tāta · nom. pl. f.; tāta voc. sg. m.
+- 42 मानसीः · mānasī 'mind-born', with sutāḥ: form of the acc. pl. f., used as nom. pl. (regular mānasyaḥ)
+- 42 गतपापास्सुखं · gata-pāpāḥ sukham · nom. pl. f. bahuvrīhi; acc. sg. n., object of prāpya
+- 42 प्रययुर्द्रुतम् · prayayuḥ drutam · pra-yā, perf. 3rd pl.
+- colophon पूर्वगतिवर्णनं · pūrva-gati-varṇanam · nom. sg. n.
+
+## Known forms to broaden (`__broaden__`)
+- जाताः (3): also nom. pl. f., 'born', of daughters
+- धन्या (7, 29, 32; 37): also Dhanyā, the name of the second daughter of the Fathers (nom. sg. f.); also dhanyāḥ, nom. pl. f., 'blessed' (v. 37)
+- परमा (9): also paramāḥ, nom. pl. f. (-āḥ lost before a voiced sound)
+- प्रारब्धं (16): also prārabdha as a noun, 'fate': past deeds whose fruit has begun to ripen (nom. sg. n.)
+- प्रोच्यते (16): also 'is called'
+- तद्गतिं (18): also 'their conduct' (tad- for a plural; gati 'way of acting')
+- करं (19): also -karam, 'making', last member of daṇḍa-karam, 'punishing', printed apart (acc. sg. m.; kara from kṛ)
+- मूढाः (20, 24): also nom. pl. f.
+- मोहिता (21): also nom. pl. f.
+- भवन्तु (21): also said to people addressed as 'you': 'be!'
+- फलमीदृशम् (22): also acc. sg. n. (both words)
+- चकिता (23): also cakitāḥ, nom. pl. f. (-āḥ lost before a voiced sound)
+- तत्फलं (25): also nom. sg. n.
+- जनकस्य (29): also Janaka, king of Mithilā, Sītā's father (gen. sg. m.)
+- पत्या (31): also 'with the husband' (instr. sg. m. of company)
+- सीतया (32): also 'with Sītā' (instr. of company, without saha)
+- केषां (34): also a plain question, 'of whom? whose?'
+- गते (34): also loc. sg. n., with a neuter noun in a locative absolute (gate duḥkhe, 'when sorrow has gone')
+- पूज्या (37): also pūjyāḥ, nom. pl. f. (-āḥ lost before a voiced sound)

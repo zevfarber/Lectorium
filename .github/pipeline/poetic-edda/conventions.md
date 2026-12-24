@@ -42,6 +42,15 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | ǫnd, óðr, litr | breath, spirit, colour | the same |
 | íviði, lá | left in Norse, meaning unknown | the same |
 | Iðavǫllr, Yggdrasill, Urðr, Verðandi, Skuld, Hœnir, Lóðurr, Burr, Ymir, Brimir | as in the Norse, nominative | the same |
+| vitoð ér en(n) eða hvat? (refrain) | Know you yet, or what? | Do you know yet? Or what? |
+| Geyr (nú) Garmr miǫk fyr Gnipahelli, festr mun slitna, enn freki renna (refrain, B. 44, 49, 58) | Barks (now) Garmr much before Gnipahellir, the rope will tear, and the greedy-one run | (Now) Garmr barks loudly in front of Gnipahellir. The rope will tear and the greedy one will run. |
+| fiǫlð veit hón frœða, fram sé ek lengra um ragna rǫk, rǫm sigtíva | Much knows she of-lores, forward see I further about the powers' fate, the strong, of-the-victory-gods | She knows many old things. I see further ahead, to the powers' last fate, the hard one, of the gods of victory. |
+| Herfǫðr, Heriafǫðr / Sigfǫðr | Host-father / Victory-father | the Father of Hosts / the Father of Victory |
+| Herian, Hárr, Hroptr, Fimbultýr | as in the Norse, nominative | the same; Fimbultýr: the Mighty God |
+| seiðr (síða) | seiðr-work | work magic (the note explains) |
+| gandr | wand | wand |
+| læ | harm | harm, ruin |
+| tívorr | left in Norse, meaning unknown | the same |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.
 Cross-references in notes use Bugge's numbers, the ones in the margin.

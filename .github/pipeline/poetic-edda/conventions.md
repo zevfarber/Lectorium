@@ -158,6 +158,13 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | liðskiálfar | left in Norse, meaning uncertain | left out, "…" |
 | meðr (for menn) | men | people |
 | Fiǫrnir, Kiárr, Danpr, Gnitaheiðr | as in the Norse, nominative | the same |
+| óneiss (Atlakv. 12, 17) | without-shame | blameless, without reproach |
+| rosmofiǫll | the-rosmo-mountains | the … mountains (the note explains) |
+| rógmálmr / rógþorn | strife-metal / strife-thorn | the metal over which men fight / spear |
+| eyrskár, sigtífa (Atlakv. 29, 31) | eyrskár left in Norse; of-the-victory-gods | left out, "…" |
+| hvílbeðiar hulkvir | the-steed of-the-rest-bed | the horse of the bed of rest (the note explains) |
+| fiarghús | temple-houses | temples |
+| Hialli, Sigtýr, Ullr, Glaumr, Myrkheimr, Buðlungar | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

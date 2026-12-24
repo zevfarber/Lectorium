@@ -178,6 +178,13 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hvergætir | cauldron-keeper | keeper of the cauldron |
 | hǫgom vér hálft yrkiom (Atlam. 58) | let-us-hew we half let-us-work | left out, "…" |
 | Beiti, Vingi | as in the Norse, nominative | the same |
+| dagmegir (Atlam. 65) | the-day-lads | the men of the household |
+| ilkvistir | sole-twigs | toes |
+| stórhuguð, kapsvinna | great-minded, violently-wise | proud, of fierce purpose |
+| manni (Atlam. 70) | with-bondwomen | with serving women |
+| dylia mun(k) þik eigi, dóttir Grímil(l)dar (Atlam. 80, 91) | hide-from will-I you not, (the) daughter of-Grímhildr | will not hide it from you; Grímhildr's daughter |
+| sem þú sízt skyldir (Atlam. 82, 85) | as you least should | as you least of all should have done |
+| Hniflungr | Hniflung | the young Hniflung |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

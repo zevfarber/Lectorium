@@ -136,3 +136,6 @@ Doubt stated in the notes: 216.6 ودودًا, 217.4 مستلقًى, 218.11 اح
 2026-12-24 · kalila-044 · PUBLISHED · de Sacy pp. 220.1–223.14 (opens the chapter of the Rat and the Cat) · 52 units, 169 new glossary entries, 10 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 4 low in the units, 5 medium and 5 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 220.13 فنجيا, 221.1 and 221.2 جحر, 221.12 يفرق, 221.14 مجهوده, 222.4 خلاف; 221.12 رأيه and 222.6 ضنك are our corrections.
+2026-12-24 · kalila-045 · PUBLISHED · de Sacy pp. 223.14–227.7 (closes the chapter of the Rat and the Cat) · 50 units, 161 new glossary entries, 13 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 4 low in the units, 2 medium and 6 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 224.13 who is bewildered, 224.14 الاجحار, 225.14 تتابع, 226.10 ولا الثقة, 227.3 وبعد; 225.4 والاصدقآء is our correction.

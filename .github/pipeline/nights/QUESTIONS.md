@@ -5211,3 +5211,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Set loosely in print, written as words: P1636L11 كثير اهل; P1637L02 وقد احاطوا; P1637L23, P1639L16 قد ارتجت; P1642L14 شدا وثيقا. Words closed up in print stay joined.
 - The signatures at the foot of pp. 1634 (ث) and 1642 (ج) are not transcribed.
 - Nothing waits on the owner.
+
+## Night 539 (P1618L21–P1621L11, published 2026-12-24, unattended)
+- All 59 lines were compared with our scan by a separate helper: no wrong word, no misprint. The Toronto copy was not looked at.
+- P1620L09 من (وقال لي من انت): a faint stroke over the م may be a printed fatḥa or a reader's pencil. Not in the archive, which was not changed; the published word is مَنْ either way.
+- P1619L17 خدلا: read khadalan, 'numbness', as a variant of khadar. Not looked up in a dictionary; the note says it is uncertain.
+- Not looked up either: rayyis as a by-form of raʾīs, and the link between the name Mihrajān and mahārāja (the note says 'may').
+- P1621L01 عند القمر, 'at the moon': the text does not say which phase; the note says so.
+- Nothing waits on the owner.

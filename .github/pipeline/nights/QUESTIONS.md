@@ -5219,3 +5219,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not looked up either: rayyis as a by-form of raʾīs, and the link between the name Mihrajān and mahārāja (the note says 'may').
 - P1621L01 عند القمر, 'at the moon': the text does not say which phase; the note says so.
 - Nothing waits on the owner.
+
+## Night 540 (P1621L12–P1623L03, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with the draft's English in view (not a blind translation), who compared every line with our scan and with the Toronto copy: no difference from the archive. A third helper, who publishes it, read the text, all three layers, the notes and every glossary entry through once more against the archived Arabic; that helper did not open the page images.
+- Aligned with the published Night 539: part label, the king's name in the literal layer.
+- Misprint corrected: P1622L10 بجيمع (بجميع), in both copies.
+- Not looked up in a source: the remarks on the water buffalo, on the fixed length of a life, and on al-ḥamdu li-Allāhi ʿalā al-salāma.
+- Nothing waits on the owner.

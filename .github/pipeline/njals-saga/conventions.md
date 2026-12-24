@@ -546,6 +546,13 @@ Record: `../text-sources.json`.
 | þekja / ræfr | the-roof / the-roof (the outer covering / the timbers; the note explains) |
 | hvíla, rekkja, rúm | bed |
 | Káragróf | as in the Norse; explained in the note |
+| gaflað | gable-wall (`l`); gable wall (`i`) |
+| minjagripr | keepsake |
+| stórvirki / illvirki | great-work / evil-work (`l`); mighty deed / evil deed (`i`) |
+| Þórðr leysingi | Þórðr the-freedman (`l`); Þórðr the Freedman (`i`) |
+| Fjǫrsváfnir | as in the Norse (Kári's sword); explained in the note |
+| brennumenn | burning-men (`l`); those who were at the burning (`i`) |
+| setugrið | sitting-peace (`l`); peace to sit at home (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

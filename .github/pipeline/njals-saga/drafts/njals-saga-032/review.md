@@ -1,6 +1,6 @@
 # njals-saga-032 — review, 2026-12-24
 
-Done by one helper, not the drafter, in two passes: the whole part against the page images of pp. 123–130 (1000 px width), then the idiomatic English alone, read in sequence. No difference from the established text seen at this size; no place was looked at on a zoom. All 96 units, the 115 new, the broadened and the known glossary entries read, and the editor's notes under the rule. No translation opened. The drafter's English was seen before the page images, so this is a check of the draft and not a second, independent translation. Units count from 0.
+Done by one helper, not the drafter, in two passes: the whole part against the page images of pp. 123–130 (1000 px width), then the idiomatic English alone, read in sequence. No difference from the established text seen at this size; no place was looked at on a zoom. All 96 units, the 115 new and the broadened glossary entries read, and the editor's notes under the rule. Correction, made after publishing: the known glossary entries had been read only in part before publishing (each cut off at 110 characters); the rest of them was read afterwards, and nothing needed changing. No translation opened. The drafter's English was seen before the page images, so this is a check of the draft and not a second, independent translation. Units count from 0.
 
 ## Changed
 | unit | field | severity | what |

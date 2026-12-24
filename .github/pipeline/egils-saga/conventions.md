@@ -51,6 +51,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Kjǫtvi enn auðgi | Kjǫtvi the Rich |
 | Hafrsfirði | Hafrsfjǫrðr |
 | Ǫgðum | Agðir |
+| Kylfingar | Kylfingar (a people from the east; sense uncertain) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -111,3 +112,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | frillusonr | concubine's-son | concubine's son |
 | aðalborinn / arfborinn | noble-born / inheritance-born | of lawful birth / born to inherit |
 | dual (vit, þit) | we-two, you-two | we, you (two) |
+| sýslumaðr | business-man | the king's officer |
+| makendi | ease | peace and quiet |
+| við svá búit | with (it) so arranged | with matters standing so |
+| síldver, selver, eggver | herring-, seal-, egg-ground | grounds |
+| frelsingi | freedman | freedman |
+| hundrað | hundred | hundred (note: long hundred, 120) |
+| et øfra ok et fremra | the upper and the more-forward | inner and outer part of the room |
+| útleizla | leading-out | farewell gift, send-off |
+| dreki | dragon | dragon ship |

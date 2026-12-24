@@ -101,6 +101,12 @@ Record: `../text-sources.json`.
 | Austrvegr | the East-way (`l`); the Baltic (`i`) |
 | fara í hernað | go into raiding (`l`); go raiding (`i`) |
 | Arnarbœlisóss, Garðaríki, Bjarmaland, Túnsberg, Hísing | as in the Norse; today's names in the note |
+| atgeirr | atgeirr (not translated; the note explains) |
+| víkingr | viking |
+| leggja at | lay at (`l`); attack, bring a ship alongside (`i`) |
+| grið | truce (`l`); mercy, safety (`i`) |
+| Elfr | the Elfr (`l`); the river (`i`), the Göta älv |
+| Smálǫnd, Rafali, Eysýsla | as in the Norse; today's names in the note |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

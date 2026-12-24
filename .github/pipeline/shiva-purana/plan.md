@@ -109,11 +109,11 @@
 | shiva-purana-103 |  |  | established |
 | shiva-purana-104 |  |  | established |
 | shiva-purana-105 |  |  | established |
-| shiva-purana-106 |  |  | todo |
-| shiva-purana-107 |  |  | todo |
-| shiva-purana-108 |  |  | todo |
-| shiva-purana-109 |  |  | todo |
-| shiva-purana-110 |  |  | todo |
+| shiva-purana-106 |  |  | established |
+| shiva-purana-107 |  |  | established |
+| shiva-purana-108 |  |  | established |
+| shiva-purana-109 |  |  | established |
+| shiva-purana-110 |  |  | established |
 | shiva-purana-111 |  |  | todo |
 | shiva-purana-112 |  |  | todo |
 | shiva-purana-113 |  |  | todo |

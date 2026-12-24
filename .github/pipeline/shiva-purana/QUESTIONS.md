@@ -381,3 +381,8 @@
 - 2026-12-24 · shiva-purana-103 (Satī 23): v. 8 यं न (for येन), v. 17 भक्त्या हीनस्° (for भक्त्याधीनस्°, as in v. 46) and v. 28, whose second half repeats that of v. 27, kept as printed; v. 54 is numbered 45 in print.
 - 2026-12-24 · shiva-purana-104 (Satī 24): v. 33 ज्येष्टं (for ज्येष्ठं) kept as printed; v. 40 the visarga of अवतीर्णः very faint.
 - 2026-12-24 · shiva-purana-105 (Satī 25): v. 39 रघूद्वहः read from a broken joined letter; v. 15 विण्णुर् (for विष्णुर्) and v. 52 स्वगिरि (for स्वगिरिं; two flecks above, not read as a dot) kept as printed.
+- 2026-12-24 · shiva-purana-106 (Pārvatī 1): v. 1 वभूव (for बभूव), v. 17 सिह° (for सिंह°) and v. 5 अनिर्भरा (sense uncertain) kept as printed; v. 10 a tick over कृत्वा not read as a dot.
+- 2026-12-24 · shiva-purana-107 (Pārvatī 2): v. 30 कनिष्टा (for कनिष्ठा) and v. 40 °वासिनीं kept as printed.
+- 2026-12-24 · shiva-purana-108 (Pārvatī 3): v. 18 शृण्व स्मद्° (gap), v. 33 °कर्तणां (for °कर्तॄणां), v. 37 निवीतही ना (gap, sense unclear), v. 38 प्रसीदंतु (for प्रसीदतु) kept as printed; v. 36 तमोमयी read with a stroke beside the o-sign taken as a fleck; v. 22 is a single half-line in print.
+- 2026-12-24 · shiva-purana-109 (Pārvatī 4): v. 28 °तीरष्यामि (for °तरिष्यामि) and v. 31 ऽनारदं (for ऽनादरं) kept as printed.
+- 2026-12-24 · shiva-purana-110 (Pārvatī 5): v. 50 °स्तयोः: a small dot over त taken as a fleck; v. 14 प्रत्यक्षंतां and v. 48 °न्द्रैकधिष्ठितम् kept as printed.

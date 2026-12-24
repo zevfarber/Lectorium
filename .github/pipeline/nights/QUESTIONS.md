@@ -5353,3 +5353,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1642L13 محاط بي, said of the wood: the note is our own reading of the grammar, no source.
 - The two notes on the serpents and on the island al-Salāhiṭa rest on Lane's notes 43 and 44 (his Nights, vol. 3), read on the page images. al-Idrīsī and al-Qazwīnī themselves were not looked at.
 - Nothing waits on the owner.
+
+## Night 549 (P1643L18–P1646L11, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough English version from the Arabic before opening the draft and read pp. 34–37 once in the Toronto copy: no difference from the archive.
+- A third helper, who publishes it, read the text, the literal and free English, the notes and the new glossary entries through once more, and looked over pp. 34–37 of our scan at 150 dpi: no difference seen. Nothing was enlarged at that reading. Older glossary entries were read only in their first 260 to 300 characters. The reading changed nothing in the text or English; it added three glossary senses.
+- Misprints corrected, both seen on our page and in the Toronto copy: P1643L21 السند (السندباد), P1646L04 اجتماعة (اجتماعه).
+- P1646L02 جاءنا هنا: a small mark before the ه, perhaps meant for هٰهنا, is not recorded; read hunā. P1645L17 ولقيت is kept, with a note (perhaps والقيت).
+- No outside source is used in the notes, and none was looked up.
+- Nothing waits on the owner.

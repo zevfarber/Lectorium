@@ -773,3 +773,7 @@
 ## 2026-12-24 · dobroe-slovo-b (no. 31 b) published
 - 37: «поспорилъ» may be ‘made a bet’; “fell into an argument” kept, since the stake is settled only in unit 40.
 - Not looked up: the weight of the zolotnik (about 4.27 g). Not found in a dictionary: the stress of зубцовскомъ (given after Зубцо́въ).
+
+## 2026-12-24 · tri-kopeechki (no. 32) published
+- 35: the tale does not say why Yerakhta fails; the note offers the lit kopeck as our inference.
+- Uncertain: the stress of Ерахта, наймывается; of изхлещемъ, given after the simple verb (хле́щемъ). Not looked up: the remarks on candles and icons (9).

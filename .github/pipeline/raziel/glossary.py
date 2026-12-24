@@ -14829,7 +14829,7 @@ G = {
  "למדני": "לַמְּדֵנִי — teach me! (Pi'el imperative of למד + 1s suffix)",
  "חקיך": "חֻקֶּיךָ — Your statutes (pl. of חֹק + 2ms suffix)",
  "הנתפרש": "הַ + נִּתְפָּרֵשׁ — that is explained, made explicit (Nitpa'el of פרש)",
- "והמעילה": "וְ + הַ + מְּעִילָה — not understood here; as a noun 'trespass'; perhaps a damaged form of והמעולה, 'and the exalted'",
+ "והמעולה": "וְ + הַ + מְעֻלֶּה — and the exalted, excellent (Pu'al participle of עלה)",
  "ומעולה": "וּ + מְעֻלֶּה — and exalted, excellent (Pu'al participle of עלה)",
  "ומשביע": "וּ + מַשְׁבִּיעַ — and (I) adjure, put under oath (Hif'il participle of שבע)",
  "המרע״יש": "הַ + מַּרְעִישׁ — who makes quake, shakes (Hif'il participle of רעש), printed with strokes",

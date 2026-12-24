@@ -4,7 +4,7 @@
 # t = the print, letter for letter (unpointed), with editor's punctuation; corrections listed in EMEND.
 # In this type ד and ר are nearly alike, and are read by sense; ה and ח are distinct (ה has a gap at the upper left).
 # הנתפרש: hairs of ink cross the gap of its ה, but the short left leg is that of a ה; read so, no correction.
-EMEND = [(14, "חוא", "הוא"), (18, "ומקצפי", "ומקצפו")]
+EMEND = [(14, "חוא", "הוא"), (16, "והמעילה", "והמעולה"), (18, "ומקצפי", "ומקצפו")]
 
 U = [
 ("שאלת חלום בדוק ומנוסה:",
@@ -97,12 +97,12 @@ U = [
  "Blessed are You, LORD; teach me Your statutes.",
  None,
  "Psalm 119:12, ברוך אתה ה׳ למדני חקיך. The first three words are shortened to their first letters, with י for God's name. The verse asks God to teach, and so it suits a man who is waiting for an answer.", {"nm": [0]}),
-("בשם הנתפרש בע׳ לשון, והמעילה בשבעים לשון, ומעולה בשבעים שמות,",
- "בְּשֵׁם הַנִּתְפָּרֵשׁ בְּשִׁבְעִים לָשׁוֹן וְהַמְּעִילָה בְּשִׁבְעִים לָשׁוֹן וּמְעֻלֶּה בְּשִׁבְעִים שֵׁמוֹת",
- "Be-shem ha-nitparesh be-shiv'im lashon, ve-ha-me'ila be-shiv'im lashon, u-me'ulle be-shiv'im shemot,",
- "By the name that is explained in seventy tongue[s], and the me'ila (?) in seventy tongue[s], and exalted by seventy names,",
- "By the Name that is explained in seventy languages, and is ... (?) in seventy languages, and is exalted by seventy names,",
- "ע׳ is 70, read שבעים. The rabbis count seventy languages in the world; at Sinai each word of God was divided into seventy languages (Shabbat 88b). והמעילה is not understood. As it stands it is a noun that means 'trespass', which does not fit. It may be a damaged form of והמעולה, 'and the exalted', the word that follows; the phrase may even have been set twice. The 'seventy names' could be God's. The Hebrew Book of Enoch gives Metatron seventy names too.", {}),
+("בשם הנתפרש בע׳ לשון, והמעולה בשבעים לשון, ומעולה בשבעים שמות,",
+ "בְּשֵׁם הַנִּתְפָּרֵשׁ בְּשִׁבְעִים לָשׁוֹן וְהַמְעֻלֶּה בְּשִׁבְעִים לָשׁוֹן וּמְעֻלֶּה בְּשִׁבְעִים שֵׁמוֹת",
+ "Be-shem ha-nitparesh be-shiv'im lashon, ve-ha-me'ulle be-shiv'im lashon, u-me'ulle be-shiv'im shemot,",
+ "By the name that is explained in seventy tongue[s], and the exalted in seventy tongue[s], and exalted by seventy names,",
+ "By the Name that is explained in seventy languages, is exalted in seventy languages, and is exalted by seventy names,",
+ "ע׳ is 70, read שבעים. The rabbis count seventy languages in the world; at Sinai each word of God was divided into seventy languages (Shabbat 88b). The print has והמעילה, a scribal error for והמעולה, 'and the exalted', corrected here. מעילה cannot be right: it is a noun, 'trespass', the term for misusing what is sacred (Leviticus 5:15), and an offence makes no sense in a list of God's praises. Nor does it fit the sentence, which needs a word describing the Name, to match הנתפרש, 'that is explained', before it. מעולה does this, and it is the very word used in the next phrase. The two words differ by one letter, and י is easily written for ו. The 'seventy names' could be God's. The Hebrew Book of Enoch gives Metatron seventy names too.", {}),
 ("ומשביע אותך בשם המרע״יש את העולם.",
  "וּמַשְׁבִּיעַ אוֹתְךָ בְּשֵׁם הַמַּרְעִישׁ אֶת הָעוֹלָם",
  "u-mashbia otekha be-shem ha-mar'ish et ha-olam.",

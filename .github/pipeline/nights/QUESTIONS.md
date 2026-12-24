@@ -4757,3 +4757,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - By the readers’ report, an alif that touches the next letter and looks like ل: P1543L18 التاجر, P1544L06 الجارية, P1545L21 عال, P1548L07 الفاخرة.
 - Words set without a visible gap are joined, as before (يرفيها, السعيدان in P1542L21 and P1548L19, ماجرى, لاتبك, اريدان, لاحول, ماكان, وصاردائرا, وشمالاوفتح, ياترى, مايكون, فلابدّلي, بدّان, مدّيده, الزبرجدالاخضر, واذاهبّ, وانهاروفي, ويابساوكل, للطيوران, يرعنده). شهر زاد is archived spaced. Rules that stretch a word and the signatures at the foot of pp. 1543 and 1551 are not transcribed.
 - Nothing waits on the owner.
+## Night 500 (P1531L05–P1532L23, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprint corrected (emend.json), seen on the page image: P1532L06 ان مات, read وان مات.
+- Kept as printed: باقامه (P1531L11, no dots on the last letter); ذكرامليحا, خيراكثيرا, وصارابوه as one word; the dotted ي of علي (P1532L21); فى, وهى.
+- Our readings: the vowels of Jānshāh; halaka ḍidduhu and ʿaẓuma saʿduhu as part of what follows ‘if he lived’; farsh, the laying of carpets; maʿādin, ‘precious stones’; nāẓir, the star in aspect.
+- Notes: shāh ‘king’ and jān ‘soul, life’ are in Johnson’s Persian dictionary; mamluks as slave-soldiers in Hughes, Dictionary of Islam. The words ‘of the time before Islam’ were cut from the note on the monks and priests, since the letter does not say it.
+- The young man’s story runs on into Night 501; its closing quotation mark is set before the dawn formula.
+- Nothing waits on the owner. Night 501 (P1533L01) is next.

@@ -4630,3 +4630,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: اريدان as one word; markab feminine; the old spelling التورىٰة.
 - Our readings: the name بلوقيا has no marks in the print and is given as Bulūqiyā; wa-qad kāna istakhrajahu … (P1500L12–14) is taken as the teller’s words, though it could close Bulūqiyā’s speech, and the note says so.
 - Nothing waits on the owner. Night 487 (from P1501L10) is next.
+
+## Night 487 (P1501L10–P1503L11, drafted and reviewed 2026-12-24, unattended)
+
+- No misprint corrected. Kept as printed: يابلوقيا, ماخلق, ولاجنة, ولانارا, ارضالان and لايعلم, each as one word; والي for والى (P1502L18); حاسب without the accusative alif (P1502L15); المُقَدَّس with the print’s own marks (P1503L02).
+- P1502L23 فاقرئه is read as fa-aqriʾhu (verb IV, ‘give him my greeting’), as in the entry already in the glossary.
+- Our readings: P1502L01–02 kulla ḥayyatin law ʿabara … takes akbaru mā fīnā, ‘the biggest of us’, as the subject and anfihā as the great serpent’s nose; ayyu shayʾin jawābuki is ‘what answer did you give?’; al-rūḥānī is the science of spirits.
+- Nothing waits on the owner. Night 488 (from P1503L12) is next.

@@ -51,6 +51,8 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | gandr | wand | wand |
 | læ | harm | harm, ruin |
 | tívorr | left in Norse, meaning unknown | the same |
+| valtívar | slain-gods | gods of the slain |
+| Gimlé, Niðafiǫll, Iðavǫllr | as in the Norse | the same |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.
 Cross-references in notes use Bugge's numbers, the ones in the margin.

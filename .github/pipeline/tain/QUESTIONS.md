@@ -32,3 +32,5 @@
   Decided meanwhile: tain-038 runs on to the end of the poem on p. 503 (line 3480); tain-041 stops at the end of the third evening on p. 533 (line 3716), and tain-042 begins with the paragraph after it. Nothing needed from you.
 - 2026-12-24, tain-043 to tain-046: the planned page limits cut the Stowe stretch (p. 563), Cú Chulainn's prose lament (p. 573–575) and a poem (p. 587–589) in two.
   Decided meanwhile: tain-043 ends at p. 563, line 7; tain-044 at p. 575, line 11; tain-045 at the end of p. 583; tain-046 runs from p. 585 to the end of the section. Nothing needed from you.
+- 2026-12-24, tain-047, 048, 050, 051: the planned page limits cut Cethern's first wound (p. 611–613) and the closing sentence of Rochad's story (p. 653) off from their stories.
+  Decided meanwhile: tain-047 ends at p. 611, line 12; tain-050 at p. 653, line 6. The heading on p. 603 is Windisch's (his own note says so) and is left out. Nothing needed from you.

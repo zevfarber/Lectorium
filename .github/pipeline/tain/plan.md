@@ -50,11 +50,11 @@
 | tain-044 | The Death of Fer Diad | Windisch pp. 563–575 | published |
 | tain-045 | The Brooch of Gold | Windisch pp. 575–583 | published |
 | tain-046 | Cú Chulainn’s Lament | Windisch pp. 585–599 | published |
-| tain-047 |  | Windisch pp. 599–611 | todo |
-| tain-048 |  | Windisch pp. 613–629 | todo |
-| tain-049 |  | Windisch pp. 631–639 | todo |
-| tain-050 |  | Windisch pp. 641–651 | todo |
-| tain-051 |  | Windisch pp. 653–665 | todo |
+| tain-047 | Cethern Comes Alone | Windisch pp. 599–611 | established |
+| tain-048 | The Wounds of Cethern | Windisch pp. 611–629 | established |
+| tain-049 | Cethern’s Hard Fight | Windisch pp. 631–639 | established |
+| tain-050 | Fintan, Menn and Rochad | Windisch pp. 641–653 | established |
+| tain-051 | Iliach and Amairgin | Windisch pp. 653–667 | established |
 | tain-052 |  | Windisch pp. 667–679 | todo |
 | tain-053 |  | Windisch pp. 681–689 | todo |
 | tain-054 |  | Windisch pp. 691–697 | todo |

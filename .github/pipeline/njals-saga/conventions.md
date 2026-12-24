@@ -132,6 +132,14 @@ Record: `../text-sources.json`.
 | ragr | unmanly (`l`); coward (`i`); the note explains |
 | leita á e-n | go at (`l`); scold, find fault with (`i`) |
 | misseri (pl.) | half-years (`l`); year (`i`) |
+| Brynjólfr rósti | Brynjólfr rósti (`l`); Brynjólfr the Brawler (`i`) |
+| Þórðr leysingjason | Þórðr freedman's-son (`l`); Þórðr Freedman's-Son (`i`) |
+| fár (of a person) | few (`l`); of few words, cool (`i`) |
+| frýja | taunt |
+| mannhefnd | man-revenge (`l`); blood-revenge (`i`) |
+| lýsa vígi á hǫnd sér | declare the killing on hand to oneself (`l`); declare oneself the killer (`i`) |
+| vígamaðr | killing-man (`l`); killer, fighter (`i`) |
+| Akratunga | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

@@ -37,6 +37,13 @@ Record: `../text-sources.json`.
 | boð (at a marriage) | the bidding (`l`); the wedding (`i`) |
 | húskarl | house-man (`l`); farmhand, man (`i`) |
 | Svanshóll, Bjarnarfjǫrðr, Steingrímsfjǫrðr | as in the Norse |
+| Ljótr enn svarti | Ljótr the Black |
+| gera um / gerð | make about / the making (`l`); decide (arbitrate) / the award (`i`) |
+| manngjǫld / sonarbœtr | man-payments / son-amends (`l`); wergild / payment for a son (`i`) |
+| handsala | pledge by hand |
+| taka við e-m báðum hǫndum | take with someone with both hands (`l`); receive with open arms (`i`) |
+| fylgja | fetch (attendant spirit) |
+| Reykjanes, Ljótárdalr, Selárdalr, Breiðafjarðardalir | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

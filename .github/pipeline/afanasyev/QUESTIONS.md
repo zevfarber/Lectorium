@@ -794,3 +794,7 @@
 - To check by someone with Nosovich’s Belarusian dictionary (1870), which was not to be had: упадзилося, падлащися, пѣсцицца, страциць, начинё, взашоу, вабрауся, and the 20 stresses marked in the glossary.
 - «и прасиу, какъ яму̀ памогъ» (34): какъ may be a slip for кабъ; kept as printed, with a note.
 - For the voice, when audio resumes: a Russian voice reads the Belarusian; ў is printed and read у.
+
+## 2026-12-24 · masenzhny-dzyadok-2 (no. 38, second half) published
+- Readings from the sense, not confirmed: паслаць ‘make up a bed’ (27), яблыка as a plural (36), whose death is meant in «ажъ да смерци» (44). Nosovich (1870) was not consulted; 15 stresses are marked in the glossary.
+- «стражъ(у)» (31) is read стражу in the voice line.

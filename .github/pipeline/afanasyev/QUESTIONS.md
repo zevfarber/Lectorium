@@ -734,3 +734,7 @@
 - Least certain sign: a slanting stroke between о and в of «совсѣмъ» (p. 70, telling b), taken as a speck, not as the accent of «со̀всѣмъ»; both readers agree.
 - Uncertain: «напередъ сяду» (17), taken as ‘at the front’ (the note gives ‘first’ too); the stress of чорна and выбѣги, taken from чёрная and вы́бежать.
 - General knowledge, not looked up: tumbling over something as a way of changing shape in the tales (19).
+
+## 2026-12-24 · moroka-b (no. 16) published
+- Uncertain: the stress of раскутишься (14); общество̀ (47), taken as a printed folk stress.
+- General knowledge, not looked up: яликъ and English ‘yawl’ (34), the value of the грошъ (42).

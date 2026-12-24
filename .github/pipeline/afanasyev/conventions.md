@@ -240,3 +240,5 @@ House renderings added 2026-12-24 (no. 14 of Part V, part 2): подрядчик
 House renderings added 2026-12-24 (no. 15 of Part V): землянка "earth hut"; въ жмурку играть "play blind man’s buff"; дѣушка (address) "girlie"; дѣ̀вица "maiden"; тяфъ-тяфъ-тяфъ "Yap, yap, yap"; шафурка "cur", шавчонка "mongrel"; Экая важность! "Is that all!".
 
 House renderings added 2026-12-24 (no. 16 of Part V, first telling): Морока "The Illusion"; бурлакъ "the barge-hauler"; полати "the sleeping-shelf"; берлога "den"; голодъ не тётка "hunger’s no kind aunt"; чорна немочь "plague take you" (`l` ‘black sickness’); Какая твоя! "Yours, indeed!"; ай да … "Bravo, …!".
+
+House renderings added 2026-12-24 (no. 16 of Part V, second telling): матросъ "sailor"; трактирщикъ "tavern keeper", половой "waiter"; ваше превосходительство "Your Excellency"; на водку "for a drink"; подпасокъ "herd-boy"; не ровёнъ часъ "you never know".

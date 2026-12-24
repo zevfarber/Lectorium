@@ -4646,3 +4646,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 38:35 (P1506L11–12) keeps the print’s own marks; the tale leaves out the verse’s ighfir lī.
 - Our readings: mā lakumā wa-dhālika al-khātama, with the accusative after the wa- of company; fīhā fakhkhan is the island, fīhi the cage or trap; māʾ of a plant is ‘juice’.
 - Nothing waits on the owner. Night 489 (from P1506L18) is next.
+
+## Night 489 (P1506L18–P1508L18, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), each looked at on the scan: P1507L16 وبلوقيان, read وبلوقيا; P1508L07 اقرأه, plainly printed so, read اقرأ (a judgement: the object هذه الاقسام follows at once); P1508L11 الحتة, read الحية.
+- Kept as printed: دهنّا with the shadda on the n (the note says it may belong on the h); اولا (aw lā, twice), ماجرى, ومدّيده, وارادان and ماكان as one word; يحصى and تشتّى with final ى; السبعة بحور beside السبعة ابحر.
+- Our readings: idhā kāna waṣalā, a singular kāna before a dual; aqsām as ‘conjurations’; nafīs al-maʿādin as ‘precious stones’.
+- Nothing waits on the owner.

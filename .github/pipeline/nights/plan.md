@@ -703,6 +703,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 486 | P1499L09–P1501L09 | published 2026-12-24 (unattended), 36 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +39 glossary entries, 10 extended; one misprint corrected. Nothing skipped. Ḥāsib Karīm al-Dīn, continued / The Story of Bulūqiyā begins |
 | Night 487 | P1501L10–P1503L11 | published 2026-12-24 (unattended), 35 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +55 glossary entries, 15 extended; no misprint. Nothing skipped. The Story of Bulūqiyā, continued |
 | Night 488 | P1503L12–P1506L17 | published 2026-12-24 (unattended), 51 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +98 glossary entries, 30 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā, continued |
+| Night 489 | P1506L18–P1508L18 | published 2026-12-24 (unattended), 33 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +55 glossary entries, 17 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

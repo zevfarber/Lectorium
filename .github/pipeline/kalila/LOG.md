@@ -133,3 +133,6 @@ Doubt stated in the notes: 210.3 سوء, 210.11 حيائ, 211.2 الطافك, 21
 2026-12-24 · kalila-043 · PUBLISHED · de Sacy pp. 216.1–219.9 (the whole chapter of the Ascetic and the Weasel) · 50 units, 191 new glossary entries, 10 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 4 low in the units, 8 medium and 4 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 216.6 ودودًا, 217.4 مستلقًى, 218.11 احجار (read as burrows), 218.15 يسترو, 219.7 the speaker.
+2026-12-24 · kalila-044 · PUBLISHED · de Sacy pp. 220.1–223.14 (opens the chapter of the Rat and the Cat) · 52 units, 169 new glossary entries, 10 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 4 low in the units, 5 medium and 5 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 220.13 فنجيا, 221.1 and 221.2 جحر, 221.12 يفرق, 221.14 مجهوده, 222.4 خلاف; 221.12 رأيه and 222.6 ضنك are our corrections.

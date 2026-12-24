@@ -414,3 +414,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | inber; tochur | river-mouth; causeway | river-mouth; causeway |
 | Bolg, Builg (without Fir) | Bolg | the Bolg (note: the Fir Bolg) |
 | briugu; costud a ríg | hospitaller; the-gathering of-their king | hospitaller; to gather to their king |
+| Áth Féinne | the-Ford of-the-War-Band | Áth Féinne, the Ford of the War-Band |
+| carpdech n-imrindi | of-chariot-fighters bristling-with-points | chariot-fighters, bristling with points |
+| issin matin-sea mon airther | in-the morning-this about-the morrow | on this morning that is coming |
+| Feidilmid Nóchruthach | Feidlimid Nine-shaped | Feidlimid of the Nine Shapes |

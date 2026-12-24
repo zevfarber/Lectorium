@@ -88,5 +88,12 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | igða | nuthatch | small bird |
 | fuglarǫdd | bird-speech | the speech of birds |
 | herbergi (Fáfnir's) | dwelling | dwelling |
+| skjaldborg | shield-fort | wall of shields |
+| Frakkland | Frakkland | the land of the Franks |
+| svefnþorn | sleep-thorn | sleep-thorn |
+| strengja heit | bind fast a vow | make a solemn vow |
+| sigrúnar, brimrúnar, málrúnar, ǫlrúnar, bjargrúnar, limrúnar, hugrúnar | victory-, surf-, speech-, ale-, help-, limb-, mind-runes | victory, surf, speech, ale, helping, branch, mind runes |
+| vettrim, valbǫst | left in Norse, meaning uncertain | the same |
+| dísir (who help) | dísir | dísir |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

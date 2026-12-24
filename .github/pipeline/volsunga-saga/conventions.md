@@ -17,3 +17,21 @@ P. 148 is the editor's piece from the Prologue to the poems, not the saga. Druck
 ## Names
 Sigmundr, Signý, Sinfjǫtli, Sigurðr, Reginn, Fáfnir, Brynhildr, Guðrún, Gunnarr, Hǫgni, Atli (note once: the Hun king Attila), Grani (the horse), Gramr (the sword), as in the text; never the German or
 Wagnerian forms. Where the Poetic Edda in this library has the poem behind a chapter, the note may name it ("this retells Fáfnismál").
+
+## House renderings (fixed with part 01, from the grammar)
+| Norse | `l` | `i` |
+|---|---|---|
+| Vǫlsungr (the man) / Vǫlsungar (the family) | Vǫlsungr / the Vǫlsungar | Vǫlsungr / the Vǫlsungs |
+| Húnaland | Húnaland | the land of the Huns |
+| mikill fyrir sér | great for himself | powerful, a man of weight |
+| Þat er nú at segja | That is now to say | Now it must be told |
+| Svá er sagt | So is said | It is said |
+| þræll | thrall | slave |
+| vargr í véum | a wolf in sanctuaries | a wolf in holy places |
+| óskmey | wish-maiden | wish-maiden |
+| geriz | becomes, makes-himself | became |
+| eiga … á samt / samfarar | together / dealings-together | the same / lived with each other |
+| barnstokkr | barnstokkr | the Child-Trunk |
+| Breðafǫnn | Breðafǫnn | Breði's Drift |
+
+A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

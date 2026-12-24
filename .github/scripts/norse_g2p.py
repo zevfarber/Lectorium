@@ -19,7 +19,7 @@ DIPH = {"ei": "aɪ", "ey": "ɔʏ", "au": "ou"}
 CONS = {"þ": "θ", "ð": "ð", "z": "ts", "x": "ks", "c": "k", "j": "j", "v": "v"}
 VOICED = set("lrmnðvgj")
 # Words where f keeps its [f] after a voiced sound: it opens the second part of a compound, or the word is learned.
-LEXICON = {"þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom": "ˈsɪfjɔm",
+LEXICON = {"breðafǫnn": "ˈbrɛðafɔn", "herfang": "ˈhɛrfaŋg", "herfǫrum": "ˈhɛrfɔrʊm", "þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom": "ˈsɪfjɔm",
            "samfarar": "ˈsamfarar", "heimanfylgju": "ˈhaɪmanfʏlgjʊ",
            "meðalfellsstrǫnd": "ˈmɛðalfɛlstrɔnd", "breiðafirði": "ˈbraɪðafɪrðɪ", "kvánfang": "ˈkvaːnfaŋg",
            "bjarnarfirði": "ˈbjarnarfɪrðɪ",

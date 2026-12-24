@@ -35,6 +35,9 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Hálfdan svarti | Hálfdan the Black |
 | Haraldr lúfa | Haraldr Tangle-Hair |
 | Sǫlvi klofi | Sǫlvi the Splitter |
+| Hákon Hlaðajarl | Jarl Hákon of Hlaðir |
+| Staðr | Staðr (the headland of Stad) |
+| Fjǫrðu, Fjǫrðum | Firðir (= Firðafylki) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -56,3 +59,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | at ǫðrum kosti | at the-other choice | otherwise |
 | hamingja | luck | luck (note: almost a being) |
 | ofsi ok ójafnaðr | arrogance and injustice | arrogance and injustice |
+| leggja undir sik | lay under oneself | bring under one's rule |
+| ganga til handa e-m | go to the hands for-him | enter his service |
+| á fund e-s | to a-meeting of | to see |
+| taka hús á e-m | take the-house upon | surprise in the house |
+| brenna inni | burn inside | burn to death in the house |
+| óðal | inherited-land | inherited land |
+| eignaz ǫll óðul | make-his-own | take possession of |
+| annat hvárt … eða | one-or-the-other … or | one of two things |
+| feðgar | father-and-sons | he and his son(s) |
+| láta vera kyrrt | let be quiet | let the matter rest |

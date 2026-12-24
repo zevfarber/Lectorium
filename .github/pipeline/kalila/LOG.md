@@ -162,3 +162,6 @@ Doubt stated in the notes: 247.4 احقّ الملك, 247.9 متعبّدا نا�
 2026-12-24 · kalila-052 to 056 · ESTABLISHED · two blind readings each from the page images; compared by script, 9 lines differ, settled on fresh crops with the chief doubts; the pages were not gone over a third time.
 052 = 256.13–260.15, 053 = 260.15–265.7 (end of the chapter), 054 = 266.1–269.14, 055 = 270.1–271.11, 056 = 272.1–277.8 (each a whole chapter); pages in parts.json changed to match.
 Unsure: 258.5 a thin mark under وثنآءَه; 273.14 a thin bar over the د of نوادرخت. In emend.json: 262.1 (ours).
+2026-12-24 · kalila-051 · PUBLISHED · de Sacy pp. 251.6–256.13 (Īrākht and the king; Kibāriyūn explains the dreams) · 69 units, 251 new glossary entries, 12 broadened. Drafted by one helper; both review passes by a second one, who translated the part before opening the draft.
+Pass 1: 2 medium and 13 low in the text, 4 low in the glossary; pass 2: 1 medium and 2 low in the text. No vowelling changed in review. Not checked: any dictionary; the images not letter by letter; the glossary was read once.
+Doubt stated in the notes: 252.2 علمت, 252.13 لنا نحزن, 254.1 تثق الى, 254.4 تلقيه, 254.14 فسرج, 256.2 the stroke in حلّة ارجوان, 256.9 ذلك اليوم; the vowels of the place names. 253.7 شققت is from the edition's list.

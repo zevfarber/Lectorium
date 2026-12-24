@@ -264,3 +264,5 @@ House renderings added 2026-12-24 (no. 45 of Part V): бѣсъ "demon" (in this 
 House renderings added 2026-12-24 (no. 39 of Part V, second half): размыкать "drag to pieces over the open plain"; въ золотѣ водить "dress in gold"; Казачья Слобода "Kazachya Sloboda"; назёмъ, навозъ "dung (heap)"; жить да поживать, добра наживать "lived and prospered".
 
 House renderings added 2026-12-24 (no. 46 of Part V): безстрашной "the fearless man"; страсть (folk) "terror", with the print’s «(страху)» kept as "(fear)"; работникъ "workman"; за тридевять земель "beyond thrice nine lands"; бѣлужина "beluga"; ершъ "ruff".
+
+House renderings added 2026-12-24 (no. 47 of Part V): ненаши "the Not-Ours" (`l` ‘the-not-ours’; the print’s footnote: devils), ненашъ "the Not-Ours", one of them; нечистой "one of the unclean ones"; Господи благослови! "Lord, give Thy blessing!"; нищая братія "the poor" (`l` ‘the-beggar brotherhood’); на томъ свѣтѣ "in the other world"; адъ кромѣшный "the blackest pit of hell"; бунтъ (of strings) "hank".

@@ -174,5 +174,12 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | borgarhlið | castle-gate | castle gate |
 | frýjuorð | taunt-words | taunts |
 | aldrlag | life's-end | death |
+| Hlymdalir | Hlymdalir | Hlymdalir |
+| Norðrlǫnd | the North-lands | the North |
+| karl, kerling (Áki, Gríma) | the-man, the-old-woman | husband, man; wife, woman |
+| stafkarl | beggar | beggar |
+| vínlaukr | wine-leek | wine-leek |
+| set | bench | bench |
+| bygghlaða | barley-barn | barley barn |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

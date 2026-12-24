@@ -20,5 +20,41 @@ Record: `../text-sources.json`.
 | Ketill flatnefr | Ketill Flat-Nose |
 | Unnr en djúpúðga | Unnr the Deep-Minded |
 | Óláfr pái | Óláfr Peacock |
+| Bjǫrn buna | Bjǫrn Buna (perhaps “jet of water”) |
+| Ketill veðr | Ketill Wether |
+| Bjǫrn enn austrœni | Bjǫrn the Easterner (note: the Norwegian) |
+| Helgi bjólan | Helgi Bjólan (Celtic, sense uncertain) |
+| Þórunn hyrna | Þórunn Hyrna (sense uncertain) |
+| Helgi enn magri | Helgi the Lean |
+| Eyvindr austmaðr | Eyvindr East-Man |
+| Rafǫrtu, Kjarvals | Rafarta, Kjarvalr |
+| Óláfr hvíti | Óláfr the White |
+| Fróði enn frœkni | Fróði the Brave |
+| Jórunn manvitsbrekka | Jórunn Manvitsbrekka (sense uncertain) |
+| Ketill enn fiskni | Ketill the Fishing-Lucky (`l`); the Lucky Fisher (`i`) |
+| Haraldr enn hárfagri | Haraldr the Fair-haired (`l`); Haraldr Fairhair (`i`) |
+| Kjallakr enn gamli | Kjallakr the Old |
+| Víga-Styrr | Killer-Styrr |
+| Þórólfr blǫðruskalli | Þórólfr Bladder-Skull |
+
+Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
+
+## House renderings (runs add to this list)
+| Norse | `l` | `i` |
+|---|---|---|
+| hersir | hersir | hersir (note once) |
+| kynstórr | kin-great | of high birth |
+| eiga (a wife, a husband) | have | be married to |
+| nema land | take land | settle |
+| óbœttr | unpaid-for | with no payment made |
+| þing (of a family) | a thing | meeting |
+| boð | feast | feast; wedding |
+| mágr | in-law | the exact relation, where it is known |
+| halda skipi, halda til | hold | sail |
+| koma skipi sínu | come with-ship his | bring his ship |
+| vestr um haf | west over the-sea | west over the sea (note: the British Isles) |
+| misseri | half-year; season | time of year |
+| fiskastǫð / veiðistǫð | fishing-place / catching-place | fishing / fishing station |
+| ǫndvegissúlur | high-seat-pillars | high-seat pillars |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

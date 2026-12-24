@@ -799,3 +799,4 @@
 - Readings from the sense, not confirmed: паслаць ‘make up a bed’ (27), яблыка as a plural (36), whose death is meant in «ажъ да смерци» (44). Nosovich (1870) was not consulted; 15 stresses are marked in the glossary.
 - «стражъ(у)» (31) is read стражу in the voice line.
 - 2026-12-24 · kupecheskaya-doch-i-sluzhanka-1, -2 (no. 39), doubtful readings, decided meanwhile: «эавяла́» read with э and corrected (an over-inked з is possible); «ста́ла» (p. 193) and «Пла́калъ» (p. 194) kept with an acute that could be dirt; the grave over the с of «услыхала» (p. 195) left out as stray; «зельемъ,» (p. 192) with a comma.
+- 2026-12-24 · kupecheskaya-doch-i-sluzhanka-1, decided meanwhile: «уходилась» is taken as ‘drowned’ (Dahl: Arkhangelsk, Tambov); «изымѣлъ … слово» was not found in Dahl or Ushakov, its sense is from the context; «островъ» is ‘island’, though a hunters’ ‘small wood’ is possible; plain «ни» for не stays «ни» in the modern line and the voice.

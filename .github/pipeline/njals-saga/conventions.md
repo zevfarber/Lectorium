@@ -22,6 +22,10 @@ Record: `../text-sources.json`.
 | Þorgeirr Ljósvetningagoði | Þorgeirr, goði of the Ljósavatn people |
 | Víga-Hrappr | Killer-Hrappr |
 | Brennu-Flosi | Burner-Flosi |
+| Dalir, Vestfirðir | as in the Norse (not "the Dales", "the West Fjords", except in a note) |
+| samfarar | intercourse (`l`); life as man and wife (`i`) |
+| eiga fǫr / ferð | have a journey (`l`); have to make a journey (`i`) |
+| heimanfylgja | dowry |
 | Úlfr óþveginn | Úlfr the Unwashed |
 | Hákon Aðalsteinsfóstri | Hákon Athelstan's Foster-Son |
 | Lǫgrinn | the Lǫgr (Lake Mälaren) |

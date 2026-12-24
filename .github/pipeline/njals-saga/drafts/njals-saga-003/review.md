@@ -17,4 +17,4 @@ Text compared with the page images of pp. 11–14: agrees with the established t
 
 ## Looked at and kept
 u8 Fari þér (plural after þú: "presumably" the crew); u20 gefr vel (editor); u29 borit saman, impersonal, and the editor's sense of the threat; u45 Þeir Sóti fóruz hjá; u45–56 who is meant by hann and þeim (editor); u52 plain and unsoftened; u54 óf (editor's derivation).
-Glossary: no entry changed. Compounds in f-: jafnfram, skipaflotanum, ófreistat, Aðalsteinsfóstri come out right; nothing added to norse_g2p.py.
+Glossary: no entry changed. Compounds in f-: jafnfram, skipaflotanum, ófreistat, Aðalsteinsfóstri come out right; the genitive gráfeldar did not (found with part 004) and was added to norse_g2p.py then.

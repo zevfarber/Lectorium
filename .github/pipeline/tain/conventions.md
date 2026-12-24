@@ -194,3 +194,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | dálaid (dális, dalastar, ra dál) | appoints | tells to come after / is to come after |
 | dún, dúnad; cathair (the smith's house) | fort; city | stronghold; city |
 | na gabtib rointi | in-his pieces divided | in scattered pieces |
+| popa (to Culann, Conchobar) | master | father |
+| breith brithe (rucais, bertha) | to give judgement | to give judgement |
+| gasced / airm do gabail | take arms | take arms |
+| Féne | the Féni | the Féni |
+| diṅgbail | my match | what is fit for me |
+| fulgetar dó, ro ḟulṅgetar dó | held-out for-him | held out for him |
+| fergeilt | grass-pasture | grass |
+| buaid n-eṅgnama | victory of-prowess | best in feats of arms |

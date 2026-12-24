@@ -94,3 +94,6 @@ Unsure: 165.11 ويعطى, 166.4 بذلك, 170.4 جحرى (dots), 176.14 and 177
 Pass 1: 14 medium (13 of them the one reading العقد) and 14 low in the units; pass 2: 2 low in the units, 3 medium and 15 low in the glossary. Not checked: any dictionary; the glossary was not read again after its corrections.
 Doubt stated: see QUESTIONS.md. Added to emend.json: 162.11 ابدأ.
 2026-12-24 · kalila-034, 035 · encoding only: one-character آ (U+0622) written as ا + U+0653 (conventions.md, “The letters”) at 171.14, 173.14, 174.1; 176.14, 178.12; no letter read anew; sha256 in parts.json and packets renewed. 032 162.11 was dealt with in emend.json when it was drafted.
+2026-12-24 · kalila-033 · PUBLISHED · de Sacy pp. 165.5–170.8 · 53 units, 288 new glossary entries, 20 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 1 medium and 14 low in the units, 13 medium and 8 low in the glossary; pass 2: 2 low in the units. Not checked: any dictionary; the glossary was read once; tr and notes not read a second time.
+Doubt stated in the notes: 166.4 بذلك, 167.5 ماداورت, 168.1 بيدى.

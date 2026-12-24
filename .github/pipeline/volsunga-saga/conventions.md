@@ -103,5 +103,12 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | skemma (a woman's) | bower | house (of her own) |
 | borði | tapestry | tapestry |
 | með miklum blóma | with great bloom | in great glory |
+| Gjúkungar | the Gjúkungs | the family of Gjúki |
+| ráða draum | read a dream | explain a dream |
+| hjǫrtr / dýr | stag / animal | stag / deer |
+| meinblandinn mjǫðr | harm-mixed mead | mead with something evil mixed in it |
+| misseri | half-year | half a year |
+| drekka brúðlaup til | drink a wedding to | celebrate a wedding with |
+| brœðralag | brotherhood | (sworn) brotherhood |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

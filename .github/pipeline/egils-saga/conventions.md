@@ -81,6 +81,14 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Rangá en ýtri / en eystri | the outer / the eastern Rangá |
 | Hof, Hrafntoptir, Fljótshlíð, Merkiá, Breiðabólstaðr, Hlíðarendi, Hváll, Stórólfsvǫllr, Hválslœkr, Brekkur, Vǫllr, Þverá, Hildisey, Móeiðarhváll | as in the Norse |
 | Valdres, Vors | Valdres, Vors (note: Voss) |
+| Þorbjǫrn krummr, Þórðr beigaldi | Þorbjǫrn Krummr, Þórðr Beigaldi (notes: “bent”; a pig's name) |
+| Þórǫrnusynir | the sons of Þórarna |
+| Þórir þurs | Þórir the Giant |
+| Þorgeirr jarðlangr | Þorgeirr Earth-Long |
+| Gríss lausingi | Gríss the Freedman |
+| Grímr (alone, of Skallagrímr) | Grímr, as the saga has it |
+| Ostrarfjǫrðu | Ostrarfirðir |
+| Sólundir | Sólundir (note: the Sula islands) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -208,3 +216,15 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | leggjaz í kǫr | lay-oneself in sickbed | take to a sickbed |
 | á grúfu | on face | face down |
 | mannsómi | man-honour | mark of honour |
+| kolbítr | coal-biter | coal-biter (note) |
+| lausingi | freedman | freedman |
+| kunna aufúsu | know thanks | be thankful |
+| at sér gǫrr | at himself made | accomplished, endowed |
+| ganga í hirðlǫg | go into the-court-law | enter the retinue |
+| mér er vant (+ gen.) | is lacking to-me | I lack, fall short in |
+| úlfúð | wolf-mind | a wolf's hatred |
+| skalli | baldhead | baldhead |
+| uppreist | raising-up | redress |
+| bregða búi | break up household | give up one's farm |
+| um framm | over forth | besides |
+| ríki (= ofríki) | power | power (note: tyranny) |

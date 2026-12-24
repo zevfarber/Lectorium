@@ -45,5 +45,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | seiðkona | seiðr-woman | witch |
 | skipta hǫmum / litum | exchange shapes / looks | change shapes / looks |
 | systkin | the siblings | brother and sister |
+| úlfahamr | wolf-skin | wolf skin |
+| úlfsrǫdd, vargsrǫdd | wolf's-voice | howl |
+| óskǫp | evil-spells | evil spell |
+| fǫðurhefnd | father-vengeance | vengeance for a father |
+| þeir Sigmundr | They Sigmundr | Sigmundr and Sinfjǫtli |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

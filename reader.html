@@ -845,7 +845,7 @@
   .hmContinue .hmBtn { margin-top: 10px; }
   .advGate p { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .84rem; color: var(--muted); margin: 0 0 14px; }
 </style>
-<link rel="stylesheet" href="learn.css?v=20261224">
+<link rel="stylesheet" href="learn.css?v=20261224b">
 <script>try { if (localStorage.getItem('lectMode') === 'learning' && !/\/test\.html$/.test(location.pathname)) document.documentElement.classList.add('lrBoot'); } catch(e) {}</script>
 </head>
 <body>
@@ -1125,7 +1125,7 @@
   </div>
 </div>
 
-<script src="learn.js?v=20261224"></script>
+<script src="learn.js?v=20261224b"></script>
 <script>
 /* Lectorium — hierarchical library build (language → work → text) */
 const STORIES = [];   // runtime cache of fully-loaded story objects
@@ -8781,9 +8781,10 @@ function learning(){
 function workingOn(wk){ return learning() && thOn(wk); }
 function myTexts(){ return Object.keys(RP.th || {}).filter(k => k[0] !== '_' && thOn(k) && workOfKey(k)); }
 function setMode2(on){
+  const came = !!on && !learning();   // from the Library: Learning may ask about the text open there
   modeNow = !!on; try { localStorage.setItem(MODE_KEY, on ? 'learning' : 'library'); } catch(e) {}
   rdHalt(); stopSpeech(); hidePop();
-  modeRender(); if (on) lrEnter(); else { lrLeave(); rpRender(); }
+  modeRender(); if (on) lrEnter(came); else { lrLeave(); rpRender(); }
   hmContinueRender(); refreshPartMarks();
 }
 function modeRender(){

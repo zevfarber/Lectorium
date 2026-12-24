@@ -278,3 +278,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | gæ Aife | the spear of-Aífe | the spear of Aífe |
 | Áth Cró | the-Ford of-Gore | Áth Cró, the Ford of Gore |
 | cuillend (uncertain) | destruction | destruction |
+| Breslech Maige Murthemne; in Breslech Mór | the-Slaughter of-Mag Muirthemne; the Slaughter great | the Slaughter of Mag Muirthemne; the Great Slaughter |
+| geniti glinni | spectres of-valley | the spectres of the valley |
+| thromthoirthim cotulta | heavy-fit of-sleep | heavy fit of sleep |
+| rothnúall corcra (uncertain) | a-wheel-ball crimson | one round crimson ball |
+| a trí comlín | their three equal-numbers | three times their own number |

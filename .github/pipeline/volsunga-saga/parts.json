@@ -437,7 +437,7 @@
    "seq": 23,
    "pages": "219–221",
    "cite": "chapters 35–36, pp. 219–221",
-   "words": 540,
+   "words": 980,
    "starts": "at the start of chapter 35 on p. 219",
    "ends": "at the end of chapter 36, just before chapter 37 on p. 221",
    "chapters": [
@@ -446,15 +446,18 @@
    ],
    "file": "volsunga-saga-23.json",
    "establish": true,
-   "status": "todo",
-   "after": "þessu tali."
+   "status": "established",
+   "after": "þessu tali.",
+   "name": "The voyage to Atli’s hall",
+   "closing": "er þér gengr illa.”",
+   "sha256": "ca4e828330c29f2dabd666d66deb40943e837a7969d2aecc08e311e376b5d3a8"
   },
   {
    "id": "volsunga-saga-24",
    "seq": 24,
    "pages": "221–224",
    "cite": "chapter 37, pp. 221–224",
-   "words": 976,
+   "words": 688,
    "starts": "at the start of chapter 37 on p. 221",
    "ends": "at the end of chapter 37, just before chapter 38 on p. 224",
    "chapters": [
@@ -462,14 +465,18 @@
    ],
    "file": "volsunga-saga-24.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "er þér gengr illa.”",
+   "name": "The harp in the snake pit",
+   "closing": "með mikilli hreysti.",
+   "sha256": "e0d8bd578b5e24f0ba4ee8e6c0b5d42f14258719df4842cf902e535339f381ea"
   },
   {
    "id": "volsunga-saga-25",
    "seq": 25,
    "pages": "224–227",
    "cite": "chapters 38–39, pp. 224–227",
-   "words": 1080,
+   "words": 1037,
    "starts": "at the start of chapter 38 on p. 224",
    "ends": "at the end of chapter 39, just before chapter 40 on p. 227",
    "chapters": [
@@ -478,7 +485,11 @@
    ],
    "file": "volsunga-saga-25.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "með mikilli hreysti.",
+   "name": "Guðrún’s revenge",
+   "closing": "þar upp fœdd.",
+   "sha256": "6f1144ff896550c26ddbab8cfe10e0fd4aca8a661a7b23f095c80a7caa495802"
   },
   {
    "id": "volsunga-saga-26",
@@ -495,7 +506,8 @@
    ],
    "file": "volsunga-saga-26.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þar upp fœdd."
   },
   {
    "id": "volsunga-saga-27",

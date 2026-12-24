@@ -26,9 +26,9 @@
 | volsunga-saga-20 | The brother who swore no oath | chapter 30, pp. 207–210 | published |
 | volsunga-saga-21 | The pyre and the drink of forgetting | chapters 31–32, pp. 210–215 | published |
 | volsunga-saga-22 | Runes and bad dreams | chapters 33–34, pp. 215–219 | published |
-| volsunga-saga-23 |  | chapters 35–36, pp. 219–221 | todo |
-| volsunga-saga-24 |  | chapter 37, pp. 221–224 | todo |
-| volsunga-saga-25 |  | chapters 38–39, pp. 224–227 | todo |
+| volsunga-saga-23 | The voyage to Atli’s hall | chapters 35–36, pp. 219–221 | established |
+| volsunga-saga-24 | The harp in the snake pit | chapter 37, pp. 221–224 | established |
+| volsunga-saga-25 | Guðrún’s revenge | chapters 38–39, pp. 224–227 | established |
 | volsunga-saga-26 |  | chapters 40–42, pp. 227–230 | todo |
 | volsunga-saga-27 |  | chapter 43 (part 1 of 2), pp. 230–232 | todo |
 | volsunga-saga-28 |  | chapter 43 (part 2 of 2), pp. 232–234 | todo |

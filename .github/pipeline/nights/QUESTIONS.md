@@ -5551,3 +5551,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: ʿazza as verb I with maʿazza (the drafter opened no dictionary, the reviewer had no confirmation from one); ṭallaʿtu, with a supplied shadda; the note on dār al-salām (general knowledge). The phrase “I loaded my loads” is pointed ḥamaltu here and ḥammaltu in Night 559; both are possible.
 - No advisory: nobody is killed in this night.
 - Nothing waits on the owner.
+
+## PDF 1770–1777 (pp. 1748–1755, vol. 3 pp. 139–146, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened). A program compared them: 11 places differed. The second reader settled 10 on enlarged crops of our scan beside the Toronto copy; the eleventh, P1751L07 هؤلاء, was only the encoding of the hamza and follows the archive. The second reader also looked at twelve more words on which both agreed. There was no third reader.
+- The first reading was changed in five places, all words closed up in both copies: P1751L16 يزورهفلما, P1751L19 صورةفي, P1751L20 صوّرهاالمصوّر, P1752L04 كتابايشكون, P1755L11 ايهاالملك.
+- The second reader had silently corrected two misprints that the first had caught; both copies confirm the first: P1748L18 غلى (على) and P1755L06 مغك (منك). The first reading also stands at P1749L07 الظهرتحضر (closed up), P1751L13 الراؤن and P1751L06 القيٰمة (the small alif stands between ي and م; placed as elsewhere in the archive).
+- Likely misprints, kept as printed, looked at in both copies: P1748L18 غليها (عليها); P1749L12 بخاطرة and P1749L13 خاطرة (خاطره; dots in both copies); P1750L02 زوح (زوج); P1750L20 المرأه (no dots); P1751L09 ماجري and P1753L13 علي (dots in both copies); P1751L16 يكشو (يشكو).
+- Others, read alike by both readers, not looked at again by the second: P1749L15 العجوزا حضري (العجوز احضري); P1749L16 اعزما; P1751L12 فراى and P1752L21 وراى without hamza; P1752L16 انجّر, the shadda over the ج; P1752L20 اعلا; P1754L21 واعطنى; P1755L19 اذهب.
+- Still open:
+  - P1750L15 مسلمين: marks run together over the س in both copies, perhaps the three dots of ش (مشلمين); read as a worn س.
+- Other words closed up in print stay joined, as P1748L07 فعملوالهاسحرا, P1749L10 دنانيرفرجعت, P1749L15 الّامني, P1750L17 العجوزان, P1751L02 السعيدان, P1751L20 تنظرو, P1752L21 كلواحدة, P1755L05 غداقف, P1755L12 ذامال.
+- The signature at the foot of p. 1754 (غ) is not transcribed.
+- Nothing waits on the owner.

@@ -497,6 +497,11 @@ Record: `../text-sources.json`.
 | þingmaðr | thing-man (`l`); thingman (`i`) |
 | sekðir | outlawries (`l`); sentences of outlawry (`i`) |
 | Laxárbakki | Laxá's-bank (`l`); the bank of the Laxá (`i`) |
+| Einarr þveræingr | Einarr of Þverá |
+| tǫrgubuklari | targe-buckler (`l`); small round shield (`i`) |
+| silkihlað | silk band |
+| bónleiðr | prayer-weary (`l`); tired of begging (`i`) |
+| Búit arki at auðnu | Let things go as fate will have them |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

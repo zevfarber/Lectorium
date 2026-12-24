@@ -451,6 +451,23 @@ Record: `../text-sources.json`.
 | fáleikar | coldnesses (`l`); coldness (`i`) |
 | lagamaðr | law-man (`l`); man of law (`i`) |
 | Skaptafell | as in the Norse; explained in the note |
+| Flosanautr | Flosi's-Gift (`l`); Flosi's Gift (`i`) |
+| málaspell | case-spoiling (`l`); flaw that ruins a suit (`i`) |
+| Guðmundr enn ríki | Guðmundr the Mighty |
+| Auðunn rotinn | Auðunn the Hairless |
+| Þórólfr smjǫr | Þórólfr Butter |
+| Þorsteinn skrofi, Grímr kamban, Þórunn hyrna | Þorsteinn Skrofi, Grímr Kamban, Þórunn Hyrna (meanings uncertain; not translated) |
+| Þóroddr hjálmr | Þóroddr Helmet |
+| Sæmundr enn suðreyski | Sæmundr the Hebridean |
+| Jórunn en óborna | Jórunn the Unborn |
+| Eyvindr austmaðr | Eyvindr East-Man (`l`); Eyvindr the Norwegian (`i`) |
+| Atli enn rammi | Atli the Strong |
+| Eilífr ǫrn, Ketill refr | Eilífr Eagle, Ketill Fox |
+| Bjǫrn byrðusmjǫr | Bjǫrn Butter-Chest |
+| Bjǫrn járnsíða | Bjǫrn Ironside |
+| Sigurðr hringr | Sigurðr Ring |
+| Hvammverjar, Fljótamenn | the Hvammr-people, the Fljót-men (`l`); the people of Hvammr, of Fljót (`i`) |
+| Mǫðruvellir, Sæmundarhlíð, Hálogaland, Áll, Hǫfði | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

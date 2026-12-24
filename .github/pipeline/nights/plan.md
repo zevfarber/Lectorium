@@ -183,6 +183,7 @@ scan anomaly turns up later in the volume.
 | done (2026-12-24, unattended) | 1614–1623 | 1592–1601 (vol. 2 pp. 682–691) | `archive/pp1592-1601.json` | Jānshāh’s tale ends; Bulūqiyā goes on to the island of the bird of Paradise and al-Khiḍr carries him home to Egypt; the Queen lets Ḥāsib go on his oath never to enter a bath; he is rich among the woodcutters, is made to bathe, and is brought to the sick King Karazdān; the vizier Shamhūr forces him to show the way to the Queen, and begins his spells at the well; breaks off mid-sentence (P1601L23). Night labels on own centred lines (h): P1592L08 (531), P1594L12 (532), P1596L01 (533), P1599L17 (534, open). Verse: P1592L04–05. All joins continuous incl. 1613→1614. 225 lines. |
 | done (2026-12-24, unattended) | 1624–1631 | 1602–1609 (vol. 2 pp. 692–699, the end of the volume) | `archive/pp1602-1609.json` | The Queen of the Serpents comes out of the well, tells Ḥāsib what to do with the two flasks and is killed by Shamhūr; Shamhūr drinks the wrong flask and dies; Ḥāsib drinks the other, gains all knowledge, heals King Karazdān and is made vizier; he reads the five leaves his father Dāniyāl left; end of the tale (P1609L13–14) and printer’s colophon of vol. 2 (P1609L15). Night labels on own centred lines (h): P1603L19 (535), P1607L19 (536). No verse. All joins continuous incl. 1623→1624. 174 lines. |
 | done (2026-12-24, unattended) | 1634–1641 | 1612–1619 (vol. 3 pp. 3–10) | `archive/pp1612-1619.json` | Volume 3 opens: preface (P1612L01–P1613L14), the heading قالت بلغني (h, P1613L15) and the opening of Sindbad the Sailor and Sindbad the Porter, before the label of Night 537 (P1614L01, h); 538 (P1616L03, h); الحكاية الاولى (h, P1617L04); 539 (P1618L21, h). Verse on pp. 1615 and 1617. All joins continuous. 166 lines. |
+| done (2026-12-24, unattended) | 1642–1649 | 1620–1627 (vol. 3 pp. 11–18) | `archive/pp1620-1627.json` | Sindbad: end of the first voyage, opening of the second (حكاية السفرة الثانية, h, P1626L20). Night labels (h) P1621L12 (540), P1623L04 (541), P1624L18 (542), P1627L01 (543). No verse. All joins continuous. 179 lines. |
 | … | … | … | … | one archive per run |
 | end | ~933–938 (offset now −20; recheck near the end) | ~913–920 | | then create `DONE` |
 
@@ -818,6 +819,6 @@ Halle copy, files from archive.org alf-lila-w-lila-calactta2-alwan01; details in
 | 3 (1840) | 1634–2294 | 3–663 | 1612–2272 | PDF 1632–1633, half-title |
 | 4 (1842) | 2297–3026 | 3–732 (732 = colophon) | 2275–3004 | PDF 2295–2296, half-title |
 
-- Printed = PDF − 22 still holds. Last PDF page done: 1641. Next batch: PDF 1642–1649 (archive pp. 1620–1627). 1,383 pages left, about 173 transcribing runs of eight pages.
+- Printed = PDF − 22 still holds. Last PDF page done: 1649. Next batch: PDF 1650–1657 (archive pp. 1628–1635). 1,375 pages left, about 172 transcribing runs of eight pages.
 - Eleven pages missing from volume 2 are in `source/calcutta2-vol2-supplement.pdf`, still to be transcribed and
   joined (`QUESTIONS.md`, 2026-12-24).

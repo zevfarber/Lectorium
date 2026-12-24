@@ -5175,3 +5175,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
   - P1614L17 اخسن: the mark over the second letter may be a blot or a damaged sort and not a dot. Then the print has احسن, and the `emend.json` entry and the misprint note go. The published word, احسن, is right either way.
 - P1614L09 فتقدم الى ذلك, 'he went up to that': a noun may have dropped out. Kept, with a note.
 - Nothing waits on the owner.
+
+## PDF 1642–1649 (pp. 1620–1627, vol. 3 pp. 11–18, transcribed 2026-12-24, unattended)
+- **Read by one helper only; no independent second reader and no adjudicator.** The helper corrected the Tesseract draft on our scan, looked at every page again in the Toronto copy, and enlarged 24 places in both. The publishing runs should read these pages against the image with this in mind.
+- **The two copies differ:** P1623L11 has كاسل in our copy and كابل in the Toronto copy, with the line spaced differently (a correction at press). Ours is recorded.
+- Likely misprints, kept as printed (both copies): P1622L10 بجيمع (بجميع); P1623L13 اضحاب (اصحاب); P1623L22 الركمب (المركب); P1626L22 شهرا زد (شهرزاد).
+- Low: P1621L22 الي (dots run into the bowl); P1626L09 في (dots faint in the Toronto copy); P1627L15 الجزيره (no separate dots seen).
+- Left out as specks or pencil of our copy, absent in the Toronto copy: a stroke on من P1620L09, dots at احدا P1621L04 and P1622L20, a dot on يصيح P1621L21, a blot on فردوا P1623L02, a mark on نبيعها P1624L02, a dot on السعيدان P1624L19.
+- Small raised strokes in both copies, taken as loose type and left out: P1620L03 عملت, P1623L14 طولها, P1624L21 ولا.
+- The signature ت at the foot of p. 1626 is not transcribed.
+- Nothing waits on the owner.

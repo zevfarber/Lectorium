@@ -5563,3 +5563,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined, as P1748L07 فعملوالهاسحرا, P1749L10 دنانيرفرجعت, P1749L15 الّامني, P1750L17 العجوزان, P1751L02 السعيدان, P1751L20 تنظرو, P1752L21 كلواحدة, P1755L05 غداقف, P1755L12 ذامال.
 - The signature at the foot of p. 1754 (غ) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 563 (P1682L01–P1684L14, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English and the notes through once more and changed nothing in them; two glossary extensions (صلى, وعدت) were dropped because the entries already said the same. The publisher read the new glossary entries in shortened form only, looked at the beginnings of the older entries for units 1–15 and not at the older entries after that, and did not compare every line with the scan again.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1682L20 علي and P1684L02 فا اذا (both corrected, notes); P1683L12 هائله without dots and P1683L22 جاأٰنا (kept); P1682L14 محضرة, P1684L03 شعب, P1684L05 عمت (as in the archive).
+- Not confirmed: iqlīm from Greek klima, in a source; muḥḍara (muḥaḍḍara is possible); shiʿb as ‘reef’ is taken from the context, as Lane does.
+- No advisory: the ship’s company drowns, told in one line; nothing is skipped.
+- Nothing waits on the owner.

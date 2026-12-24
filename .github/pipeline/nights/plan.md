@@ -793,6 +793,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 560 | P1673L15–P1676L06 | published 2026-12-24 (unattended), 41 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +71 glossary, 9 extended; two misprints corrected. Nothing skipped. The Sixth Voyage, continued |
 | Night 561 | P1676L07–P1679L06 | published 2026-12-24 (unattended), 40 sense units (1 of verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +73 glossary, 15 extended; two misprints corrected. Nothing skipped. The Sixth Voyage, continued |
 | Night 562 | P1679L07–P1681L22 | published 2026-12-24 (unattended), 40 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +34 glossary, 9 extended; two corrections, one of them perhaps only a broken letter. Nothing skipped. The Sixth Voyage ends |
+| Night 563 | P1682L01–P1684L14 | published 2026-12-24 (unattended), 41 sense units (no verse), drafted by one helper (check_slice PASS) + 1 review by a second helper + 1 reading through by the publisher; +69 glossary, 10 extended; two misprints corrected. Nothing skipped. The Seventh Voyage begins |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

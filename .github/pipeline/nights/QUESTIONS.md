@@ -5071,3 +5071,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, from the context only: inharasha, ‘to be mangled’; iqtalaʿa bi-, ‘to lift off with’. The vowels of Qarāṭish have no source.
 - The reviewer read it once against the images of our copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common words were read only in part.
 - Nothing waits on the owner. Night 529 (P1589L03) is next.
+
+## Night 529 (P1589L03–P1590L14, published 2026-12-24, unattended)
+
+- Misprint corrected: P1589L22 ايسلموا is read ليسلموا, 'to greet'; seen on our page image, and noted earlier in the second copy too.
+- Kept as printed, with a note: P1589L15 مغشية, feminine, where the other nights have the masculine maghshiyyan ʿalayhā even of a woman; P1590L14 اسوء.
+- Our reading: the vowels of Shamwāl have no source.
+- The night is short (34 lines), so one drafter did it in one slice, not four or five.
+- Nothing waits on the owner. Night 530 (P1590L15) is next.

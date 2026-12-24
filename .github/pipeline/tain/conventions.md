@@ -341,3 +341,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ga gasced ar a ragam | what weapon on which we-shall-go | to what weapons shall we go |
 | airigthi gascid | choice-feats of-weapons | choice feats of arms |
 | Srubdaire, Srub Dare | Srub Daire | Srub Daire |
+| scurem de ṡodain badesta | let-us-stop from that now | let us stop that now |
+| scurem ám écin, ma thanic a thrath | let-us-stop indeed surely, if has-come its time | let us stop, to be sure, if the time has come |
+| á dorblas na matne muche go tráth funid nóna | from the-half-light of-the morning early till the-hour of-setting of-evening | from the half-light of early morning till the hour of evening sunset |
+| i n-oenscur; ic oentenid | in one-paddock; at one-fire | in one paddock; at one fire |
+| murniucha, murnecha (unknown) | left in Irish | … |

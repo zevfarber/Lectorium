@@ -5288,3 +5288,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Set loosely in print, written as words: P1676L02 واحدا بعد; P1676L15 الّا واقاسي; P1676L21 صغيرا على; P1679L13 وقد ادخلوني; P1680L02 بعدله. Words closed up in print stay joined.
 - The signatures at the foot of pp. 1674 (ذ) and 1682 (ر) are not transcribed.
 - Nothing waits on the owner.
+
+## Night 544 (P1629L12–P1632L07, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough translation from the Arabic before opening the draft's English and compared every line with our scan at 300 dpi: no difference. The Toronto copy was not looked at for this night.
+- A third helper, who publishes it, read the text, all three layers, the notes and the new glossary entries through once more against the archived Arabic, and the older entries only in their first 240 to 330 characters. That helper did not open the page images.
+- Changed at that reading: "be-He-exalted" in the literal layer, as in the nights before; two glossary extensions taken out that repeated what the entries already said (الرُّخِّ, وَلَّى).
+- Misprints corrected: P1629L16 رأيتهأ (رأيتها); P1631L19 الزامان (الزمان).
+- P1631L20–L21 ولكن التجار يجلبونه يعملون: read "who fetch it", with alladhīna left out (note).
+- P1631L13 واقمت رأسي: the exact sense is uncertain (note).
+- Not looked up in a source: "roc" in older English books, mās from adamas, al-qudra, ṣadr of a room, iqtalaʿa.
+- Nothing waits on the owner.

@@ -148,3 +148,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | lorg | troop | troop |
 | place-names (the route, 005) | the clear parts translated; a name whose meaning is uncertain stays Irish | the Irish name (English only for the Shannon, Slane, north and south) |
 | Slechta | the-Hewings | Slechta, the Hewings |
+| Galian | the Galian | the Galian |
+| slúagad | hosting | march (sometimes hosting) |
+| airrí | under-king | under-king |
+| mairg | woe | it is an evil thing / woe |
+| mac n-Usnig | the sons of-Usnech | the sons of Usnech |

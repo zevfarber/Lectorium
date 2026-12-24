@@ -87,3 +87,6 @@ Doubt stated: the vowels of شعهر and روزبه, وقالوا وقال (151.
 2026-12-24 · kalila-031 · PUBLISHED · de Sacy pp. 155.5–159.7 (end of the chapter) · 48 units, 247 new glossary entries, 17 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet glosser).
 Pass 1: 1 medium and 9 low in the units, 8 medium and 10 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any dictionary; words at a larger zoom except seven lines; the glossary and the notes were read in full once, not twice.
 Doubt stated: a question without a sign (157.6), للاسد (157.13), تزيين (158.7), اخطئ (158.11), لا يوجب (159.2).
+2026-12-24 · kalila-032 to 036 · ESTABLISHED · two blind readings each from the page images; compared by script, 16 lines differ (five only in the order of typing a tanwin), settled on fresh crops with the doubts; the pages were not gone over a third time.
+032 = 160.1–165.5, 033 = 165.5–170.8, 034 = 170.9–175.1, 035 = 175.1–179.13 (end of the chapter), 036 = 180.1–184.8; pages in parts.json changed to match; 037 starts at 184.8 قال الملك (pp. 184–189).
+Unsure: 165.11 ويعطى, 166.4 بذلك, 170.4 جحرى (dots), 176.14 and 177.4 اجحار (burrows; the type does not tell it from احجار, stones). In emend.json: 164.1, 169.12 from the edition's list; ten more ours.

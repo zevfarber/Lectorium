@@ -20,12 +20,12 @@
 | kalila-029 | The false physician, and the ploughman’s two wives | de Sacy pp. 144–150 | published |
 | kalila-030 | The death of Kalīla, and Dimna before the judge again | de Sacy pp. 150–155 | published |
 | kalila-031 | The falconer and the two parrots, and the end of Dimna | de Sacy pp. 155–159 | published |
-| kalila-032 |  | de Sacy pp. 160–164 | todo |
-| kalila-033 |  | de Sacy pp. 165–169 | todo |
-| kalila-034 |  | de Sacy pp. 170–174 | todo |
-| kalila-035 |  | de Sacy pp. 175–179 | todo |
-| kalila-036 |  | de Sacy pp. 180–184 | todo |
-| kalila-037 |  | de Sacy pp. 185–189 | todo |
+| kalila-032 | The doves in the net, and the crow and the rat | de Sacy pp. 160–165 | established |
+| kalila-033 | The rat’s story: the ascetic, his guest and the husked sesame | de Sacy pp. 165–170 | established |
+| kalila-034 | The rat without his money, and the tortoise’s answer | de Sacy pp. 170–175 | established |
+| kalila-035 | The gazelle, the hunter and the four friends | de Sacy pp. 175–179 | established |
+| kalila-036 | The night raid, and the counsel of the five crows | de Sacy pp. 180–184 | established |
+| kalila-037 |  | de Sacy pp. 184–189 | todo |
 | kalila-038 |  | de Sacy pp. 190–193 | todo |
 | kalila-039 |  | de Sacy pp. 194–198 | todo |
 | kalila-040 |  | de Sacy pp. 199–203 | todo |

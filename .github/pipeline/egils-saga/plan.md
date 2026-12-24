@@ -8,11 +8,11 @@
 | egils-saga-002 | King Haraldr takes the land | chapters 4–5, pp. 10–18 | published |
 | egils-saga-003 | Þórólfr chooses the king | chapters 6–7, pp. 18–25 | published |
 | egils-saga-004 | Þórólfr at the king’s court | chapter 8, pp. 25–29 | established |
-| egils-saga-005 |  | chapter 9, pp. 29–35 | todo |
-| egils-saga-006 |  | chapters 10–11, pp. 35–39 | todo |
-| egils-saga-007 |  | chapter 12, pp. 39–43 | todo |
-| egils-saga-008 |  | chapters 13–15, pp. 43–48 | todo |
-| egils-saga-009 |  | chapters 16–17, pp. 48–54 | todo |
+| egils-saga-005 | The battle in Hafrsfjǫrðr | chapter 9, pp. 29–35 | established |
+| egils-saga-006 | The king comes to the feast | chapters 10–11, pp. 35–38 | established |
+| egils-saga-007 | What Hárekr tells the king | chapter 12, pp. 39–43 | established |
+| egils-saga-008 | The tax from the north | chapters 13–15, pp. 43–48 | established |
+| egils-saga-009 | Þórólfr before the king | chapters 16–17, pp. 48–53 | established |
 | egils-saga-010 |  | chapters 18–19, pp. 54–61 | todo |
 | egils-saga-011 |  | chapters 20–21, pp. 61–63 | todo |
 | egils-saga-012 |  | chapter 22, pp. 63–70 | todo |

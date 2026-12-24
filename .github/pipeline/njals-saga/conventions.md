@@ -334,6 +334,11 @@ Record: `../text-sources.json`.
 | leiga (for a passage) | hire (`l`); fare (`i`) |
 | fífla | beguile (`l`); seduce (`i`) |
 | Breiðdalr, Gautavík, Agðanes | as in the Norse; explained in the note |
+| mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
+| illmenni | evil-man (`l`); bad man (`i`) |
+| segja til e-s | say to (`l`); inform on (`i`) |
+| leggja fé til hǫfuðs e-m | lay money to head for (`l`); put a price on someone's head (`i`) |
+| sitja um e-n | sit about (`l`); lie in wait for (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

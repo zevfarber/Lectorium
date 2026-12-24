@@ -364,27 +364,30 @@
   {
    "id": "poetic-edda-19",
    "seq": 19,
-   "pages": "132–135",
-   "cite": "Guðrúnarkviða II, pp. 132–134",
-   "words": 894,
+   "pages": "132–133",
+   "cite": "Guðrúnarkviða II, opening prose, p. 132",
+   "words": 191,
    "starts": "at the prose Dráp Niflunga on p. 132 (its title and all of it), which leads into the poem",
-   "ends": "at the end of the last stanza that begins on p. 134 (it may run over onto p. 135)",
+   "ends": "at the end of the prose on p. 132 (“hón sagði hónom ok kvað:”), before the title of the poem",
    "chapters": [],
    "group": "The Sigurðr Poems",
    "title": "Guðrúnarkviða II",
    "titleEn": "The Second Lay of Guðrún",
    "file": "poetic-edda-19.json",
    "establish": true,
-   "status": "todo",
-   "after": "søkstu, gýgiar kyn”!"
+   "status": "established",
+   "after": "søkstu, gýgiar kyn”!",
+   "name": "After Brynhildr’s burning",
+   "closing": "sagði hónom ok kvað:",
+   "sha256": "0c0f47576998dd0faa378d7aec244386ef937c503ad99fa8dd9f5d46dd81ff51"
   },
   {
    "id": "poetic-edda-20",
    "seq": 20,
-   "pages": "135–137",
-   "cite": "Guðrúnarkviða II, pp. 135–137",
-   "words": 877,
-   "starts": "right after the previous part, with the first stanza that begins after p. 134",
+   "pages": "132–137",
+   "cite": "Guðrúnarkviða II, pp. 132–137",
+   "words": 979,
+   "starts": "with the first stanza of the poem on p. 132 (“Mær var ek meyia”): the whole poem is one speech of Guðrún’s and stays in one part",
    "ends": "at the end of the poem and of its closing prose (about p. 137), just before Guðrúnarkviða III",
    "chapters": [],
    "group": "The Sigurðr Poems",
@@ -392,14 +395,18 @@
    "titleEn": "The Second Lay of Guðrún",
    "file": "poetic-edda-20.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "sagði hónom ok kvað:",
+   "name": "What Guðrún told Þióðrekr",
+   "closing": "…”",
+   "sha256": "320b9047023264d80c02dbceb5ecfdf4f92572f15121b31f5b57bba6a46ed34c"
   },
   {
    "id": "poetic-edda-21",
    "seq": 21,
    "pages": "137–139",
    "cite": "Guðrúnarkviða III, pp. 137–139",
-   "words": 898,
+   "words": 265,
    "starts": "at the title of the poem on p. 137, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the poem and of its closing prose (about p. 139), just before Oddrúnargrátr",
    "chapters": [],
@@ -408,14 +415,18 @@
    "titleEn": "The Third Lay of Guðrún",
    "file": "poetic-edda-21.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "…”",
+   "name": "The boiling cauldron",
+   "closing": "sínna harma.",
+   "sha256": "2f37e534303979806b120a50a5e2bf63f231c0e655712c4aff628f47a440517f"
   },
   {
    "id": "poetic-edda-22",
    "seq": 22,
    "pages": "139–142",
    "cite": "Oddrúnargrátr, pp. 139–142",
-   "words": 1170,
+   "words": 771,
    "starts": "at the title of the poem on p. 139, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the poem and of its closing prose (about p. 142), just before Atlakviða",
    "chapters": [],
@@ -424,14 +435,18 @@
    "titleEn": "Oddrún’s Lament",
    "file": "poetic-edda-22.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "sínna harma.",
+   "name": "Oddrún rides to help",
+   "closing": "grátr Oddrúnar”.",
+   "sha256": "db1c98410f78643670b650895b20d3785c7423c7b0f3231765e6b4d95d638bd5"
   },
   {
    "id": "poetic-edda-23",
    "seq": 23,
    "pages": "142–145",
    "cite": "Atlakviða, pp. 142–144",
-   "words": 895,
+   "words": 512,
    "starts": "at the title of the poem on p. 142, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the last stanza that begins on p. 144 (it may run over onto p. 145)",
    "chapters": [],
@@ -440,7 +455,11 @@
    "titleEn": "Atlakviða (The Lay of Atli)",
    "file": "poetic-edda-23.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "grátr Oddrúnar”.",
+   "name": "The messenger from Atli",
+   "closing": "ykr um fólginn”.",
+   "sha256": "fa051a7922b518ffa71f53ed43027616edeb02812ceeb590f2da8a58e570e8f6"
   },
   {
    "id": "poetic-edda-24",
@@ -456,7 +475,8 @@
    "titleEn": "Atlakviða (The Lay of Atli)",
    "file": "poetic-edda-24.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ykr um fólginn”."
   },
   {
    "id": "poetic-edda-25",

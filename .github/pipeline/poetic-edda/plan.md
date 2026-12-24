@@ -22,11 +22,11 @@
 | poetic-edda-16 | The laughter in the hall | Sigurðarkviða in skamma, pp. 125–128 | published |
 | poetic-edda-17 | Brynhildr’s last words | Sigurðarkviða in skamma, pp. 128–130 | published |
 | poetic-edda-18 | The giantess by the road | Helreið Brynhildar, pp. 130–132 | published |
-| poetic-edda-19 |  | Guðrúnarkviða II, pp. 132–134 | todo |
-| poetic-edda-20 |  | Guðrúnarkviða II, pp. 135–137 | todo |
-| poetic-edda-21 |  | Guðrúnarkviða III, pp. 137–139 | todo |
-| poetic-edda-22 |  | Oddrúnargrátr, pp. 139–142 | todo |
-| poetic-edda-23 |  | Atlakviða, pp. 142–144 | todo |
+| poetic-edda-19 | After Brynhildr’s burning | Guðrúnarkviða II, opening prose, p. 132 | established |
+| poetic-edda-20 | What Guðrún told Þióðrekr | Guðrúnarkviða II, pp. 132–137 | established |
+| poetic-edda-21 | The boiling cauldron | Guðrúnarkviða III, pp. 137–139 | established |
+| poetic-edda-22 | Oddrún rides to help | Oddrúnargrátr, pp. 139–142 | established |
+| poetic-edda-23 | The messenger from Atli | Atlakviða, pp. 142–144 | established |
 | poetic-edda-24 |  | Atlakviða, pp. 145–147 | todo |
 | poetic-edda-25 |  | Atlamál, pp. 147–150 | todo |
 | poetic-edda-26 |  | Atlamál, pp. 151–153 | todo |

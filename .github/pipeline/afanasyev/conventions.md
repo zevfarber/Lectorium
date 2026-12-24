@@ -266,3 +266,5 @@ House renderings added 2026-12-24 (no. 39 of Part V, second half): размык�
 House renderings added 2026-12-24 (no. 46 of Part V): безстрашной "the fearless man"; страсть (folk) "terror", with the print’s «(страху)» kept as "(fear)"; работникъ "workman"; за тридевять земель "beyond thrice nine lands"; бѣлужина "beluga"; ершъ "ruff".
 
 House renderings added 2026-12-24 (no. 47 of Part V): ненаши "the Not-Ours" (`l` ‘the-not-ours’; the print’s footnote: devils), ненашъ "the Not-Ours", one of them; нечистой "one of the unclean ones"; Господи благослови! "Lord, give Thy blessing!"; нищая братія "the poor" (`l` ‘the-beggar brotherhood’); на томъ свѣтѣ "in the other world"; адъ кромѣшный "the blackest pit of hell"; бунтъ (of strings) "hank".
+
+House renderings added 2026-12-24 (no. 48 of Part V): Неосторожное слово "The Careless Word"; взойти въ совершенныя лѣта "come of age"; нечистый, нечистой "the Unclean One", нечистые "the unclean ones"; одна въ одну "as like as can be"; суженая "destined bride"; нарѣченной женихъ "my betrothed"; чтобъ тебя черти побрали! "May the devils take you!"; чортъ возьми! "The devil take it!"; шутка ли "no wonder" (`l` ‘a joke is it’).

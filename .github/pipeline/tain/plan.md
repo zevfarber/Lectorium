@@ -41,11 +41,11 @@
 | tain-035 | Fer Diad Is Won, and Fergus Goes to Warn | Windisch pp. 453–463 | published |
 | tain-036 | Fergus’s Warning, and the Night before the Ford | Windisch pp. 463–475 | published |
 | tain-037 | The Sound of the Chariot | Windisch pp. 475–487 | established |
-| tain-038 |  | Windisch pp. 489–499 | todo |
-| tain-039 |  | Windisch pp. 501–511 | todo |
-| tain-040 |  | Windisch pp. 513–523 | todo |
-| tain-041 |  | Windisch pp. 525–533 | todo |
-| tain-042 |  | Windisch pp. 535–549 | todo |
+| tain-038 | The Meeting at the Ford | Windisch pp. 489–503 | established |
+| tain-039 | Do Not Come against Me | Windisch pp. 503–513 | established |
+| tain-040 | Two Days at the Ford | Windisch pp. 513–525 | established |
+| tain-041 | The Third Day | Windisch pp. 525–533 | established |
+| tain-042 |  | Windisch pp. 533–549 | todo |
 | tain-043 |  | Windisch pp. 551–561 | todo |
 | tain-044 |  | Windisch pp. 563–573 | todo |
 | tain-045 |  | Windisch pp. 575–587 | todo |

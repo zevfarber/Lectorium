@@ -28,3 +28,5 @@
   Decided meanwhile: the line is shown as “…” and not filled from the other copies; the unit’s note will say so. Nothing needed from you.
 - 2026-12-24, tain-036 and tain-037: p. 473 ends in the middle of a stanza.
   Decided meanwhile: tain-036 runs on to the end of the poem on p. 475 (line 3281), and tain-037 begins with the prose after it. Nothing needed from you.
+- 2026-12-24, tain-038 to tain-042: the planned page limits cut a poem (p. 499–501) and the arming of Fer Diad (p. 533–535) in two.
+  Decided meanwhile: tain-038 runs on to the end of the poem on p. 503 (line 3480); tain-041 stops at the end of the third evening on p. 533 (line 3716), and tain-042 begins with the paragraph after it. Nothing needed from you.

@@ -385,6 +385,17 @@ Record: `../text-sources.json`.
 | Melmannagoðorð, Laufæsingagoðorð | the-Melmenn's-, the-Laufæsingar's-goðorð (`l`); that of the people of Melr, of Laufáss (`i`) |
 | Norðlendingafjórðungr | the-Norðlendingar's-quarter (`l`); the North Quarter (`i`) |
 | Ossabœr, Hvítanes, Miðfjǫrðr | as in the Norse; explained in the note |
+| Hǫskuldr Njálsson / Hǫskuldr Þráinsson | Hǫskuldr Njáll's-son (`l`); Hǫskuldr Njálsson (`i`): two men, the note says which |
+| hafa boð inni | have a bidding in-doors (`l`); hold a feast (`i`) |
+| um garð | by the yard (`l`); past the house (`i`) |
+| óeirðarmaðr | un-peace-man (`l`); quarrelsome man (`i`) |
+| ofláti | show-off |
+| akfœri / vagar | driving-gear / sledge (`l`); sledge (`i`) |
+| nábjargir | corpse-helpings (`l`); the last service (`i`) |
+| elja | rival |
+| skilgetinn | lawfully begotten (`l`); born in marriage (`i`) |
+| lǫgeggjan | law-egging (`l`); the law's own urging (`i`) |
+| Sámsstaðir | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

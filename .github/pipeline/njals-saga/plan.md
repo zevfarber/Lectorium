@@ -25,13 +25,13 @@
 | njals-saga-019 | The woman in the scarlet cloak | chapter 33, pp. 72–74 | published |
 | njals-saga-020 | The wedding and the seat | chapters 34–35, pp. 75–79 | published |
 | njals-saga-021 | The wood at Rauðaskriður | chapter 36, pp. 79–84 | published |
-| njals-saga-022 |  | chapter 37, pp. 84–87 | todo |
-| njals-saga-023 |  | chapters 38–39, pp. 87–91 | todo |
-| njals-saga-024 |  | chapters 40–41, pp. 91–95 | todo |
-| njals-saga-025 |  | chapters 42–43, pp. 95–98 | todo |
-| njals-saga-026 |  | chapter 44, pp. 98–101 | todo |
-| njals-saga-027 |  | chapters 45–46, pp. 101–105 | todo |
-| njals-saga-028 |  | chapters 47–48, pp. 105–109 | todo |
+| njals-saga-022 | Atli goes looking for Kolr | chapter 37, pp. 84–86 | established |
+| njals-saga-023 | Brynjólfr from Bjarnarfjǫrðr | chapters 38–39, pp. 87–91 | established |
+| njals-saga-024 | Sigmundr and Skjǫldr | chapters 40–41, pp. 91–95 | established |
+| njals-saga-025 | Þórðr rides from Þórólfsfell | chapters 42–43, pp. 95–98 | established |
+| njals-saga-026 | What the wandering women said | chapter 44, pp. 98–101 | established |
+| njals-saga-027 | Morning on the slope | chapters 45–46, pp. 101–105 | established |
+| njals-saga-028 | Otkell and Skamkell | chapters 47–48, pp. 105–109 | established |
 | njals-saga-029 |  | chapter 49, pp. 109–113 | todo |
 | njals-saga-030 |  | chapters 50–51, pp. 113–118 | todo |
 | njals-saga-031 |  | chapters 52–54, pp. 118–123 | todo |

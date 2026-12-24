@@ -27,3 +27,4 @@
 - 2026-12-24 · njals-saga-019 · published · 47 units; 52 new forms; reviewed by one helper against pp. 72–74; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-020 · published · 61 units; 104 new forms; two verse lines; reviewed by one helper against pp. 75–79; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-021 · published · 81 units; 98 new forms; reviewed by one helper against pp. 79–84; validator PASS; no audio (paused)
+- 2026-12-24 · njals-saga-022, 023, 024, 025, 026, 027, 028 · established · chapters 37–48, pp. 84–109 · two independent readings from the page images: one difference (103.15 komr / kømr), settled on a fresh crop, as were 94.31, 96.16, 107.11, 107.15; pp. 84–91 looked over at page view, the other pages not read a third time · one misprint corrected (107.11), one lost bar supplied (103.15; QUESTIONS.md) · pinned

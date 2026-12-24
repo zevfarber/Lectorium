@@ -121,3 +121,6 @@ Doubt stated in the notes: 194.3 عدد, 196.13 المحال, 197.4 الممرق
 2026-12-24 · kalila-040 · PUBLISHED · de Sacy pp. 198.7–203.4 · 69 units, 240 new glossary entries, 11 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 1 medium and 4 low in the units and the about, 9 medium and 2 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 199.2 اشبهك, 200.5 جرم, 200.14 جحرى, 202.6 حرّصهنّ; the edition's own corrections followed at 199.5, 199.10, 203.3.
+2026-12-24 · kalila-041 · PUBLISHED · de Sacy pp. 203.4–208.8, end of the chapter · 73 units, 303 new glossary entries, 15 broadened. Drafted by one helper; two passes by a second, who did not publish; one complete pass by a third.
+Third helper's pass: 5 low in the units, 2 low in the glossary; the earlier passes are summed up in review.md. Not checked: any dictionary; the images not letter by letter; the glossary read once in that pass.
+Doubt stated in the notes: 204.13 استطاب له, 205.12 المتضرّع, 206.4 طولُ, 206.11–12, 207.11 استقلّها, 208.3 عن ورق; 206.13 ومسآءً is our correction.

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-24 06:48 UTC_
+_Last changed: 2026-12-24 06:50 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -50,7 +50,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 134 of 151 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 135 of 151 parts published
 - **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 128 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 513 nights published. Last log line: 2026-12-24T06:46Z (unattended, extra run) · Night 514 (P1558L14–P1560L12) · 31 units, no verse · nothing skipped · 456 tokens · check_slice + validate_night PAS
+- **The Thousand and One Nights** — in progress: 514 nights published. Last log line: 2026-12-24T06:48Z (unattended, extra run) · Night 515 (P1560L13–P1562L12) · 30 units, one poem of 2 lines · nothing skipped · 466 tokens · check_slice + validat
 
 ## Not on any queue, not finished
 

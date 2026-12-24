@@ -694,3 +694,7 @@
 - Uncertain: «прусскаго» (p. 50, second time), looked at again on a larger enlargement and kept; the sense of попрыска (13); the stress of Беренников, попрыска, меляный, зелены.
 - Kept as printed: «Илья Поповичъ-младъ» (37), with a note.
 - General knowledge, not looked up: Ilya Muromets and Alyosha Popovich in the epic songs, the inscribed posts there, Yakushkin’s dates, Likhvin as the present Chekalin.
+
+## 2026-12-24 · myena (no. 12) published
+- Uncertain: the stress of серебраны, поздраствовались, устричу; волока as a plural (12); «нихто и не згадае» (7). Most of the other new stresses were not looked up in the review.
+- General knowledge, not looked up: the earth floor of a cottage (5), Maksimovich’s dates and rectorship (71).

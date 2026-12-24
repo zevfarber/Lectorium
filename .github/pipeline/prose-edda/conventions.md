@@ -29,6 +29,7 @@ Part 03: Hárr, Jafnhárr, Þriði are High, Just-as-High, Third in `l` and `i`;
 Part 04: Night, Day, Earth in English when they are persons (Nótt, Dagr, Jörð; the note gives the Norse); Thor of the Æsir (Ása-Þórr). Búri, Borr, Bestla, Bölþorn, Vili, Vé, Auðumla, Bergelmir, Askr, Embla, Fjörgvinn, Nörfi or Narfi, Naglfari, Auðr, Ánarr, Dellingr, Hliðskjálf, Hrímfaxi, Skinfaxi and the dwarfs of the four quarters stay. Midgard in English form.
 Part 05: Moon and Sun in English when they are persons (Máni, Sól; the note gives the Norse); Baldr, Thor. Járnviðr (`i` the first time with "the Iron Wood"), Bifröst, Ásbrú, Iðavöllr, Glaðsheimr, Vingólf, Yggdrasill, Mímisbrunnr, Urðarbrunnr, Gjallarhorn, Níðhöggr, the norns Urðr, Verðandi, Skuld, the wolves, horses, rivers and dwarfs stay; Fenrir; the sons of Múspell. Valföðr stays.
 Part 06: Ljósálfar, Dökkálfar (`l`), the Light Elves, the Dark Elves (`i`); Summer, Winter in English when they are persons (Sumarr, Vetr). Ratatoskr, Veðrfölnir, the stags and serpents, Álfheimr, Breiðablik, Glitnir, Himinbjörg, Valaskjálf, Andlangr, Víðbláinn, Surtalogi, Hræsvelgr, Svásuðr, Vindljóni, Vindsvalr, Vásaðr stay.
+Part 07: Loki, Loptr, Njörðr, Skaði, Þjazi, Hœnir, the Vanir, Einherjar, Þrúðvangar, Bilskirnir, Mjölnir, Tanngnjóstr, Tanngrisnir, Nóatún, Vanaheimr, Þrymheimr, King Geirröðr stay. Öku-Þórr is Driving Thor (`l` Driving-Thor). Odin's names stay in the list, also Hárr, Jafnhárr, Þriði there (the note says who they are).
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -81,3 +82,13 @@ Part 06: Ljósálfar, Dökkálfar (`l`), the Light Elves, the Dark Elves (`i`); 
 | höfuðstaðr | chief-place | chief place |
 | hamr | shape | shape |
 | hunangfall | honey-fall | honeydew |
+| áss (one) | Áss | god, one of the Æsir |
+| ásynja | Ásynja | goddess |
+| óskasonr | wish-son | adopted son |
+| heita á | call on | call on |
+| atburðr | event, cause | event, reason |
+| gripr, kostgripr | treasure | treasure |
+| megingjarðar | strength-girdles | belt of strength |
+| ásmegin | god-strength | divine strength |
+| lausafé | loose-property | goods |
+| öndurgoð, öndurdís | ski-goddess, ski-lady | ski-goddess, ski-lady |

@@ -4708,3 +4708,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: mā laka ʿahdun, ‘there is no keeping faith in you’; the four nouns قبض وبسط وطي ونشر (P1522L07) taken of the angel’s hands; qabḍatuhā (P1522L14), which could also be the verb qabaḍtuhā, ‘I hold it’; the vowels of Mikhāyīl.
 - Qurʾān 20:115 and 3:26 were checked in the Arabic text. Ezekiel 1:10, the bearers of the Throne and the forty mornings of Adam’s clay stand on general knowledge, not looked up again.
 - Nothing waits on the owner.
+
+## Night 496 (P1522L18–P1524L16, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Corrected (each seen again on the page image): P1522L20 للمك for للملك; P1523L01 اكلم for اكلهم; P1523L02 لله for الله; P1524L05 بارب for يارب; P1524L15 الصباج for الصباح.
+- Kept as printed: السعيدان, حرنار, ارضاكل, ماهو, ولايعرفون, لايعلم, الثورحوتا, هورأس, يارب as one word; the dotted ي of الي (P1524L01); ilā ummati where li- is expected.
+- Our readings: al-barad, ‘hail’ (al-bard, ‘cold’, is given in the note); the vowels of Falaq; taʿajjaba (P1524L09) taken of Jesus.
+- The note on falaq (Qurʾān 113:1) as the name of a place in Hell was checked in al-Ṭabarī’s commentary. The remark on the angel, rock, bull and fish as popular cosmology stands on general knowledge.
+- Nothing waits on the owner. Night 497 (P1524L17) is next.

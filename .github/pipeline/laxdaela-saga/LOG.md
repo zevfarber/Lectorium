@@ -21,3 +21,4 @@
 - 2026-12-24 · laxdaela-saga-013 · published · 34 units; drafted by one helper, reviewed by another in two passes against pp. 47–50; 95 new glossary forms; no LEXICON entry
 - 2026-12-24 · laxdaela-saga-014 · published · 40 units; drafted by one helper, reviewed by another in two passes against pp. 50–53; 90 new glossary forms; one LEXICON entry (tannfé)
 - 2026-12-24 · laxdaela-saga-015 · published · 76 units; drafted by one helper, reviewed by another in two passes against pp. 53–58; 182 new glossary forms; no LEXICON entry
+- 2026-12-24 · laxdaela-saga-016 · published · 57 units; drafted by one helper, reviewed by another in two passes against pp. 58–61; 113 new glossary forms; no LEXICON entry

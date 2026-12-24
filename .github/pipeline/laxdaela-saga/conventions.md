@@ -90,6 +90,7 @@ Record: `../text-sources.json`.
 | Sleitu-Bjǫrn | left; the note explains |
 | Borðeyrr, Lambastaðir, Hǫfði | left; the note explains |
 | Írar | the Irish |
+| Dyflinn | Dublin |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -194,5 +195,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | vágrek | wave-wreck | wreck |
 | at óreyndu | at untried | without a struggle |
 | skipsforingi | ship's-leader | leader on the ship |
+| ættarbragð | family-look | family likeness |
+| ganga við frændsemi | go with kinship | acknowledge as a kinsman |
+| mannraun | trial-of-a-man | test of courage |
+| vestrlǫnd | west-lands | lands of the west (note: Britain and Ireland) |
+| úthlaupsmenn | raiders | raiders |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

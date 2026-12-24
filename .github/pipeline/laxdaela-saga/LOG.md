@@ -4,3 +4,4 @@
 - 2026-12-24 · laxdaela-saga-001, 002, 003, 004 · established · chapters 1–7, pp. 1–16 · two independent readings from the page images: no letter different; the doubtful places settled on fresh crops, the pages looked over once more at reading speed · two misprints corrected (8.5, 12.1; QUESTIONS.md) · pinned
 - 2026-12-24 · laxdaela-saga-001 · published · 43 units; drafted by one helper, reviewed by another in two passes against pp. 1–6; background intro corrected (date, span); editions.html line added; 373 glossary forms; two LEXICON entries
 - 2026-12-24 · laxdaela-saga-002 · published · 50 units; drafted by one helper, reviewed by another in two passes against pp. 6–9; 219 new glossary forms; one LEXICON entry (þorfinnr)
+- 2026-12-24 · laxdaela-saga-003 · established text corrected at 10.20 (Auðar → Unnar, by the editor's instruction on p. XIII; seen on a 400 dpi crop) and pinned again

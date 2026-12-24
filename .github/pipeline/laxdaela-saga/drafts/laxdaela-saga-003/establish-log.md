@@ -8,7 +8,8 @@ The settler looked over pp. 1–16 once against the text on page images at 130�
 |---|---|---|---|---|
 | 11.9 | end | end | end after í Eyjafirði. | chapter 7 begins at 11.10 |
 | 10.9 | ǫmbun | ǫmbun | ǫmbun | the last letter looks like u; the scan does not tell n from u, the word does |
+| 10.20 | Auðar | Auðar | **Unnar** | the print has Auðar. The editor says in his introduction (p. XIII) that this form got into his text at chapter 6, 9 with a sentence taken from the younger manuscripts and must be changed to the name Unnr: corrected by his own instruction, in the genitive the sentence needs (later the same day, pinned again) |
 
-As printed: 10.4 Ásbjǫrn auðgi without the article; 10.20 Auðar, the other name of Unnr (editor, note to 2.4).
+As printed: 10.4 Ásbjǫrn auðgi without the article.
 Changed by the conventions: „ “ to “ ”; line-end hyphens joined; editor's headings, chapter and sentence numbers and margin matter left out.
-No brackets, italics or numerals in the text. No misprint corrected.
+No brackets, italics or numerals in the text. One correction by the editor carried out: Auðar → Unnar (10.20).

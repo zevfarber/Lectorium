@@ -397,7 +397,7 @@
    "seq": 21,
    "pages": "210–215",
    "cite": "chapters 31–32, pp. 210–215",
-   "words": 1356,
+   "words": 1562,
    "starts": "at the start of chapter 31 on p. 210",
    "ends": "at the end of chapter 32, just before chapter 33 on p. 215",
    "chapters": [
@@ -406,15 +406,18 @@
    ],
    "file": "volsunga-saga-21.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok sína frændr.”"
+   "status": "established",
+   "after": "ok sína frændr.”",
+   "name": "The pyre and the drink of forgetting",
+   "closing": "þeira samvista.",
+   "sha256": "d2528d93f47030ecdb74e9f5dee01b849af25949a1c28b87d3bfa4738d7720af"
   },
   {
    "id": "volsunga-saga-22",
    "seq": 22,
    "pages": "215–219",
    "cite": "chapters 33–34, pp. 215–219",
-   "words": 1402,
+   "words": 1085,
    "starts": "at the start of chapter 33 on p. 215",
    "ends": "at the end of chapter 34, just before chapter 35 on p. 219",
    "chapters": [
@@ -423,7 +426,11 @@
    ],
    "file": "volsunga-saga-22.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "þeira samvista.",
+   "name": "Runes and bad dreams",
+   "closing": "þessu tali.",
+   "sha256": "0b8b6de4e408499804c67e0b583b7b8d0601f8a1ec134d0a73453a3eb537ca48"
   },
   {
    "id": "volsunga-saga-23",
@@ -439,7 +446,8 @@
    ],
    "file": "volsunga-saga-23.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þessu tali."
   },
   {
    "id": "volsunga-saga-24",

@@ -711,8 +711,11 @@
    ],
    "file": "njals-saga-036.json",
    "establish": true,
-   "status": "todo",
-   "after": "“Svá væri þat,” segir Starkaðr."
+   "status": "established",
+   "after": "“Svá væri þat,” segir Starkaðr.",
+   "name": "Njáll’s advice on the suits",
+   "closing": "ok Ǫnundr ór Trǫllaskógi.",
+   "sha256": "0317fa799a1a6476f8a17d990eb7bfcab8e41908c4f0c32381470f92e3f54d87"
   },
   {
    "id": "njals-saga-037",
@@ -728,7 +731,11 @@
    ],
    "file": "njals-saga-037.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The suits answered",
+   "closing": "at með þessa ráðagørð skyldi þeir af hljóði fara.",
+   "after": "ok Ǫnundr ór Trǫllaskógi.",
+   "sha256": "92657cce8c649e843fac074669e264c7c195b8473a754d589ee7bda67d1f05fc"
   },
   {
    "id": "njals-saga-038",
@@ -745,7 +752,11 @@
    ],
    "file": "njals-saga-038.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The two Þorgeirrs",
+   "closing": "Sitr Gunnarr nú heima nǫkkura hríð, ok er kyrt.",
+   "after": "at með þessa ráðagørð skyldi þeir af hljóði fara.",
+   "sha256": "5900e73ae8826b27b499d64b3677ea7bd9c607c3fc4bba1ebc3c9b04adde49b7"
   },
   {
    "id": "njals-saga-039",
@@ -761,7 +772,11 @@
    ],
    "file": "njals-saga-039.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þorgeirr Otkelsson at the ford",
+   "closing": "en ek ætla, at gott myni af leiða.”",
+   "after": "Sitr Gunnarr nú heima nǫkkura hríð, ok er kyrt.",
+   "sha256": "7e08b0e31b0e177a39949ceef03a856b27acb6d03bda41bf60657510828ee3ed"
   },
   {
    "id": "njals-saga-040",
@@ -777,7 +792,11 @@
    ],
    "file": "njals-saga-040.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The award at the assembly",
+   "closing": "at hann fœri útan ok ætti þeir við annan at deila fyrst.",
+   "after": "en ek ætla, at gott myni af leiða.”",
+   "sha256": "8ae5550fae8dd17b0df04dfeaf49a70bea6f9bc80d3aee919dbf45f575eec505"
   },
   {
    "id": "njals-saga-041",
@@ -793,7 +812,11 @@
    ],
    "file": "njals-saga-041.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "“Fair is the hillside”",
+   "closing": "svá at þat þótti þeim með ódœmum miklum vera.",
+   "after": "at hann fœri útan ok ætti þeir við annan at deila fyrst.",
+   "sha256": "aa6afa4239b2c4e06bd062211387d1822c6bf99e72d042bdb6ef392eaca38f60"
   },
   {
    "id": "njals-saga-042",
@@ -808,7 +831,11 @@
    ],
    "file": "njals-saga-042.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Gunnarr defends his house",
+   "closing": "ok var hann mǫrgum mǫnnum harmdauði.",
+   "after": "svá at þat þótti þeim með ódœmum miklum vera.",
+   "sha256": "63bf77c302039edc6ac67f572deba92accfbbd23e95f3531390eebc563172fee"
   },
   {
    "id": "njals-saga-043",
@@ -824,7 +851,8 @@
    ],
    "file": "njals-saga-043.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok var hann mǫrgum mǫnnum harmdauði."
   },
   {
    "id": "njals-saga-044",

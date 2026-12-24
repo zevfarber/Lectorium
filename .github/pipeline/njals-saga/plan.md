@@ -39,13 +39,13 @@
 | njals-saga-033 | A horse-fight is offered | chapters 57–58, pp. 130–133 | published |
 | njals-saga-034 | The horse-fight | chapters 59–61, pp. 134–139 | published |
 | njals-saga-035 | Gunnarr’s dream | chapters 62–63, pp. 139–143 | established |
-| njals-saga-036 |  | chapters 64–65, pp. 143–146 | todo |
-| njals-saga-037 |  | chapters 66–67, pp. 146–151 | todo |
-| njals-saga-038 |  | chapters 68–70, pp. 151–156 | todo |
-| njals-saga-039 |  | chapters 71–72, pp. 156–160 | todo |
-| njals-saga-040 |  | chapters 73–74, pp. 160–164 | todo |
-| njals-saga-041 |  | chapters 75–76, pp. 164–168 | todo |
-| njals-saga-042 |  | chapter 77, pp. 168–172 | todo |
+| njals-saga-036 | Njáll’s advice on the suits | chapters 64–65, pp. 143–146 | established |
+| njals-saga-037 | The suits answered | chapters 66–67, pp. 146–151 | established |
+| njals-saga-038 | The two Þorgeirrs | chapters 68–70, pp. 151–156 | established |
+| njals-saga-039 | Þorgeirr Otkelsson at the ford | chapters 71–72, pp. 156–160 | established |
+| njals-saga-040 | The award at the assembly | chapters 73–74, pp. 160–164 | established |
+| njals-saga-041 | “Fair is the hillside” | chapters 75–76, pp. 164–168 | established |
+| njals-saga-042 | Gunnarr defends his house | chapter 77, pp. 168–172 | established |
 | njals-saga-043 |  | chapters 78–79, pp. 172–176 | todo |
 | njals-saga-044 |  | chapters 80–82, pp. 176–181 | todo |
 | njals-saga-045 |  | chapters 83–84, pp. 181–184 | todo |

@@ -42,3 +42,4 @@
 - 2026-12-24 · njals-saga-032 · published · 96 units; 115 new forms; reviewed by one helper against pp. 123–130; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-033 · published · 77 units; 89 new forms; reviewed against pp. 130–133 by one helper and then in full by a second (see review.md); validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-034 · published · 136 units; 97 new forms; reviewed by one helper against pp. 134–139; validator PASS; no audio (paused)
+- 2026-12-24 · njals-saga-036, 037, 038, 039, 040, 041, 042 · established · chapters 64–77, pp. 143–172 · two independent readings from the page images: one letter different (146.1); 146.1, 152.1, 154.19–20, 156.8, 164.1, 167.24, 168.10, 169.15–16, 171.11 and the verse 171.13–20 settled on fresh crops, the rest not read a third time · five misprints corrected (152.1, 156.8, 164.1, 167.24, 171.11; QUESTIONS.md) · pinned

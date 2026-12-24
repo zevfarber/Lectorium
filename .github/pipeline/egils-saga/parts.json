@@ -460,8 +460,11 @@
    "group": "The Saga",
    "file": "egils-saga-022.json",
    "establish": true,
-   "status": "todo",
-   "after": "en heldr var fátt með þeim brœðrum."
+   "status": "established",
+   "after": "en heldr var fátt með þeim brœðrum.",
+   "name": "The feast on Atley",
+   "closing": "skulum vér rannsaka alla eyna ok drepa þá manninn”.",
+   "sha256": "fe02aa32fd6a9714209d5fd40efc57ca1deb818b2d5e22e319ca999f13ad81cd"
   },
   {
    "id": "egils-saga-023",
@@ -477,7 +480,11 @@
    "group": "The Saga",
    "file": "egils-saga-023.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The search for Egill",
+   "closing": "en Þórir galt allt; fór hann þá heim.",
+   "after": "skulum vér rannsaka alla eyna ok drepa þá manninn”.",
+   "sha256": "b371e13fd31532b75f16450b005ac768b352e3baa09cf8f599327b993569f090"
   },
   {
    "id": "egils-saga-024",
@@ -493,7 +500,11 @@
    "group": "The Saga",
    "file": "egils-saga-024.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A raid in Kúrland",
+   "closing": "ræntu þar, er þeir kómuz við.",
+   "after": "en Þórir galt allt; fór hann þá heim.",
+   "sha256": "082b2840c90ba960b13a97ec68f970863d5cda251db8d6db3c802950056e60f2"
   },
   {
    "id": "egils-saga-025",
@@ -510,7 +521,11 @@
    "group": "The Saga",
    "file": "egils-saga-025.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Lund and the jarl’s feast",
+   "closing": "sagði þeim brœðrum orð konungs ok drótningar.",
+   "after": "ræntu þar, er þeir kómuz við.",
+   "sha256": "3d9f1bb9a14aa83a4f326381830ea7ebc1d603a73fe9d323d18aba4353c5ea99"
   },
   {
    "id": "egils-saga-026",
@@ -527,7 +542,11 @@
    "group": "The Saga",
    "file": "egils-saga-026.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Eyvindr skreyja; the king of England",
+   "closing": "þeir hǫfðu þar þrjú hundruð sinna manna, þeira, er mála tóku af konungi.",
+   "after": "sagði þeim brœðrum orð konungs ok drótningar.",
+   "sha256": "71abb2c85059f7e0be11ac43254718acc0d1b4c6eb1f85a5ad468fc986f475d2"
   },
   {
    "id": "egils-saga-027",
@@ -544,7 +563,11 @@
    "group": "The Saga",
    "file": "egils-saga-027.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "War in England",
+   "closing": "Staðfestu þeir þetta ráð ok luku svá stefnunni.",
+   "after": "þeir hǫfðu þar þrjú hundruð sinna manna, þeira, er mála tóku af konungi.",
+   "sha256": "fc8d40d7fb4038e483fd33857784c62cf86ebdbd09c2ea44bea7179aaecba852"
   },
   {
    "id": "egils-saga-028",
@@ -561,7 +584,8 @@
    "group": "The Saga",
    "file": "egils-saga-028.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Staðfestu þeir þetta ráð ok luku svá stefnunni."
   },
   {
    "id": "egils-saga-029",

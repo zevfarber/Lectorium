@@ -21,6 +21,7 @@ VOICED = set("lrmnðvgj")
 # Words where f keeps its [f] after a voiced sound: it opens the second part of a compound, or the word is learned.
 LEXICON = {"þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom": "ˈsɪfjɔm",
            "samfarar": "ˈsamfarar", "heimanfylgju": "ˈhaɪmanfʏlgjʊ",
+           "hjúskaparfar": "ˈhjuskaparfar", "sóttarfar": "ˈsotarfar",
            "gráfeldr": "ˈgraːfɛldr", "gráfeldar": "ˈgraːfɛldar", "hárfagra": "ˈhaːrfagra", "vararfeldi": "ˈvararfɛldɪ",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}
 

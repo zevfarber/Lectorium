@@ -26,6 +26,10 @@ Record: `../text-sources.json`.
 | samfarar | intercourse (`l`); life as man and wife (`i`) |
 | eiga fǫr / ferð | have a journey (`l`); have to make a journey (`i`) |
 | heimanfylgja | dowry |
+| segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
+| nefna vátta | name witnesses |
+| Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |
+| karldyrr | the men's-doors (`l`); the main door (`i`) |
 | Úlfr óþveginn | Úlfr the Unwashed |
 | Hákon Aðalsteinsfóstri | Hákon Athelstan's Foster-Son |
 | Lǫgrinn | the Lǫgr (Lake Mälaren) |

@@ -202,3 +202,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | fulgetar dó, ro ḟulṅgetar dó | held-out for-him | held out for him |
 | fergeilt | grass-pasture | grass |
 | buaid n-eṅgnama | victory of-prowess | best in feats of arms |
+| airm co n-gab sút; sed écin | arms has-taken that-one?; it-is necessity | is it arms that he has taken, that one there?; he has, to be sure |
+| foraire; Áth na Foraire | watch; the-Ford of-the Watch | watch; Áth na Foraire, the Ford of the Watch |
+| maccáin | laddie | laddie |
+| Fertais Locha Echtrand | Fertais Locha Echtrann | Fertais Locha Echtrann |
+| co brunni ṁ-brátha | till the-breast of-doom | until doomsday |
+| Meic Nechtain Scene | the-Sons of-Nechta Scéne | the sons of Nechta Scéne |

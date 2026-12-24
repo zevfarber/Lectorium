@@ -538,6 +538,14 @@ Record: `../text-sources.json`.
 | laundyrr | secret doors |
 | bera e-n ráðum | bear down with counsels (`l`); overrule (`i`) |
 | ábyrgðarhlutr | responsibility-matter (`l`); a grave thing to answer for (`i`) |
+| verða vel við | become well at (it) (`l`); bear it well (`i`) |
+| útganga | going-out (`l`); leave to go out (`i`) |
+| eitt skal ganga yfir okkr | one-thing shall go over us-two (`l`); the same thing shall happen to us both (`i`) |
+| bryti | steward |
+| þvertré | cross-beam |
+| þekja / ræfr | the-roof / the-roof (the outer covering / the timbers; the note explains) |
+| hvíla, rekkja, rúm | bed |
+| Káragróf | as in the Norse; explained in the note |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

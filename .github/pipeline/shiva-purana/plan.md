@@ -80,10 +80,10 @@
 | shiva-purana-074 |  |  | published |
 | shiva-purana-075 |  |  | established |
 | shiva-purana-076 |  |  | established |
-| shiva-purana-077 |  |  | todo |
-| shiva-purana-078 |  |  | todo |
-| shiva-purana-079 |  |  | todo |
-| shiva-purana-080 |  |  | todo |
+| shiva-purana-077 |  |  | established |
+| shiva-purana-078 |  |  | established |
+| shiva-purana-079 |  |  | established |
+| shiva-purana-080 |  |  | established |
 | shiva-purana-081 |  |  | todo |
 | shiva-purana-082 |  |  | todo |
 | shiva-purana-083 |  |  | todo |

@@ -704,6 +704,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 487 | P1501L10–P1503L11 | published 2026-12-24 (unattended), 35 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +55 glossary entries, 15 extended; no misprint. Nothing skipped. The Story of Bulūqiyā, continued |
 | Night 488 | P1503L12–P1506L17 | published 2026-12-24 (unattended), 51 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +98 glossary entries, 30 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā, continued |
 | Night 489 | P1506L18–P1508L18 | published 2026-12-24 (unattended), 33 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +55 glossary entries, 17 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā, continued |
+| Night 490 | P1508L19–P1511L14 | published 2026-12-24 (unattended), 45 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate agent; +80 glossary entries, 13 extended; one misprint corrected. Nothing skipped. The Story of Bulūqiyā, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

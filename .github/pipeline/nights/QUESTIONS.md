@@ -4653,3 +4653,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: دهنّا with the shadda on the n (the note says it may belong on the h); اولا (aw lā, twice), ماجرى, ومدّيده, وارادان and ماكان as one word; يحصى and تشتّى with final ى; السبعة بحور beside السبعة ابحر.
 - Our readings: idhā kāna waṣalā, a singular kāna before a dual; aqsām as ‘conjurations’; nafīs al-maʿādin as ‘precious stones’.
 - Nothing waits on the owner.
+
+## Night 490 (P1508L19–P1511L14, drafted and reviewed 2026-12-24, unattended)
+
+- Misprint corrected (emend.json), looked at on the scan: P1509L07 بجصول, read بحصول.
+- Kept as printed: السعيدان, صاريبكي, ماحصل and وارادان as one word; شاطىء and شاطيء; الحيٰوة; الجأٰذر; the masculine ريح عظيم.
+- Our readings, vowels or sense uncertain: ʿabhar as jasmine; qamārī and qāqullī aloeswood; ḥāliya ‘sweet’; ḥāṭim ʿalayhi ‘charging at him’; raṭba wa-yābisa ‘green and dry’.
+- Nothing waits on the owner.

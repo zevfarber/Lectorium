@@ -261,3 +261,6 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | certgæ | short-spear | short spear |
 | cáinte | satirist | satirist |
 | Áth Sólomṡét | the-Ford of-Quick-Treasure | Áth Sólomṡét, the Ford of the Quick Treasure |
+| ubullchless, foenchless, tétchless, rothchless | apple-feat, slant-feat, rope-feat, wheel-feat | apple-feat, slanted shield-feat, rope-feat, wheel-feat |
+| ích n-errid | salmon-leap of-a-chariot-warrior | hero’s salmon-leap |
+| ic folmaisi gona | at attempting of-wounding | trying to kill |

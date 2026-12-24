@@ -287,3 +287,4 @@
   Read by sense: v. 14 ॐकाराय … आकारपरतारक [?]; v. 15 वरणप्रिय [?]; vv. 39–40 Śiva's words, not marked in the print.
 - 2026-12-24 · shiva-purana-063 (Yuddha 12): misprints, as above: v. 5 ज्योतीरूपो → ज्योतीरूप; v. 28 शिववासा → perhaps शिवदासा [?]; v. 30 मतमेतं → मतमेतद्; v. 32 संग्रहीष्यति → संग्रहीष्यंति; v. 38 निवृतिं → निर्वृतिं. The emendations are ours; no other text was opened.
   Read by sense: v. 24 नो as naḥ, 'our' [?]; v. 31 °भावान्ममाज्ञया as °bhāvāt mama; v. 36 प्राकारो [?].
+- 2026-12-24 · shiva-purana-064 (Sṛṣṭi 1): the print opens the Rudra Saṃhitā with श्रीगणेशाय नमः ॥ श्रीगौरीशंकराभ्यां नमः ॥ अथ द्वितीया रुद्रसंहिता प्रारभ्यते, before v. 1. Left out of the text, as the same salutations were at the head of the Yuddha Khaṇḍa (052); conventions.md does not speak of openings. The invocation verses 1–3 are in. For the reviewer: say if the note to v. 1 should quote them.

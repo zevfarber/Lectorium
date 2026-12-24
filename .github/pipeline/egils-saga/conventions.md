@@ -112,6 +112,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Hjaltland, Orkneyjar, Suðreyjar, Dyflinn | Shetland, Orkney, the Hebrides, Dublin |
 | Mósey, Móseyjarborg | as in the Norse; note: Mousa, the fort of Mósey |
 | Bjarnartǫður | as in the Norse; note: “Bjǫrn's hayfields” |
+| Ásgerðr | as in the Norse |
+| Eiríkr blóðøx | Eiríkr Blood-Axe |
+| Útsteinn, Ǫgvaldsnes, Fitjar, Álreksstaðir, Lygra, Sæheimr | as in the Norse nominative; modern names in the note |
+| Austrvegr | the East-way; the Baltic |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -291,3 +295,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | tún | home-field | home field |
 | búð | booth | booth |
 | forbeini | help | help |
+| ganga við | go with | admit |
+| fóstra | foster-child | foster-child (Ásgerðr) |
+| fyrirtǫlur | persuasions | arguing |
+| karfi | galley | galley |
+| konungsson | king's-son | the king's son; prince (in address) |
+| þungr hugr | heavy mind | ill will |
+| dagráð | right-time | the right moment |
+| ofsamaðr | arrogance-man | arrogant man |
+| á legg kominn | on leg come | grown up |

@@ -7,11 +7,11 @@
 | poetic-edda-01 | How the world was made | Vǫluspá, pp. 1–3 | published |
 | poetic-edda-02 | The seeress looks ahead | Vǫluspá, pp. 4–7 | published |
 | poetic-edda-03 | The end and after | Vǫluspá, pp. 8–9 | published |
-| poetic-edda-04 |  | Grípisspá, pp. 95–97 | todo |
-| poetic-edda-05 |  | Grípisspá, pp. 98–100 | todo |
-| poetic-edda-06 |  | Grípisspá, pp. 101–102 | todo |
-| poetic-edda-07 |  | Reginsmál, pp. 102–104 | todo |
-| poetic-edda-08 |  | Reginsmál, pp. 105–106 | todo |
+| poetic-edda-04 | Sinfiǫtli’s death, and Grípir’s hall | Grípisspá, pp. 95–97 | established |
+| poetic-edda-05 | Grípir is made to go on | Grípisspá, pp. 98–100 | established |
+| poetic-edda-06 | The end of the prophecy | Grípisspá, pp. 101–102 | todo |
+| poetic-edda-07 | The otter’s ransom | Reginsmál, pp. 102–104 | established |
+| poetic-edda-08 | The sword, the ship and the stranger | Reginsmál, pp. 105–106 | established |
 | poetic-edda-09 |  | Fáfnismál, pp. 106–109 | todo |
 | poetic-edda-10 |  | Fáfnismál, pp. 110–112 | todo |
 | poetic-edda-11 |  | Sigrdrífumál, pp. 112–114 | todo |

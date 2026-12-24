@@ -67,9 +67,9 @@
   {
    "id": "poetic-edda-04",
    "seq": 4,
-   "pages": "95–98",
+   "pages": "95–97",
    "cite": "Grípisspá, pp. 95–97",
-   "words": 1049,
+   "words": 663,
    "starts": "at the prose Frá dauða Sinfjǫtla on p. 95 (its title and all of it), which leads into Grípisspá",
    "ends": "at the end of the last stanza that begins on p. 97 (it may run over onto p. 98)",
    "chapters": [],
@@ -78,14 +78,17 @@
    "titleEn": "Grípisspá (Grípir’s Prophecy)",
    "file": "poetic-edda-04.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Sinfiǫtli’s death, and Grípir’s hall",
+   "closing": "æfi mínnar”?",
+   "sha256": "ec3c662667d570a758f61c790241059e82732fd74c80c21e6db5fb62176086bb"
   },
   {
    "id": "poetic-edda-05",
    "seq": 5,
-   "pages": "98–101",
+   "pages": "98–100",
    "cite": "Grípisspá, pp. 98–100",
-   "words": 854,
+   "words": 650,
    "starts": "right after the previous part, with the first stanza that begins after p. 97",
    "ends": "at the end of the last stanza that begins on p. 100 (it may run over onto p. 101)",
    "chapters": [],
@@ -94,14 +97,18 @@
    "titleEn": "Grípisspá (Grípir’s Prophecy)",
    "file": "poetic-edda-05.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Grípir is made to go on",
+   "closing": "er ek œzta veitk”.",
+   "after": "æfi mínnar”?",
+   "sha256": "39215e97e988e923c9407662b509dd8739f698ca60fb7099b760ce61a000b448"
   },
   {
    "id": "poetic-edda-06",
    "seq": 6,
    "pages": "101–102",
    "cite": "Grípisspá, pp. 101–102",
-   "words": 661,
+   "words": 307,
    "starts": "right after the previous part, with the first stanza that begins after p. 100",
    "ends": "at the end of the poem and of its closing prose (about p. 102), just before Reginsmál",
    "chapters": [],
@@ -110,14 +117,17 @@
    "titleEn": "Grípisspá (Grípir’s Prophecy)",
    "file": "poetic-edda-06.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "name": "The end of the prophecy",
+   "closing": "ef þú mættir þat”.",
+   "after": "er ek œzta veitk”."
   },
   {
    "id": "poetic-edda-07",
    "seq": 7,
    "pages": "102–105",
    "cite": "Reginsmál, pp. 102–104",
-   "words": 1066,
+   "words": 681,
    "starts": "at the title of the poem on p. 102, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the last stanza that begins on p. 104 (it may run over onto p. 105)",
    "chapters": [],
@@ -126,14 +136,18 @@
    "titleEn": "Reginsmál (The Lay of Reginn)",
    "file": "poetic-edda-07.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The otter’s ransom",
+   "closing": "ørlǫgsímo.”",
+   "after": "ef þú mættir þat”.",
+   "sha256": "58e69a28bd67d3bd674c7a07ccaf95a7af638cb0a351eedad402daa975cd1dcb"
   },
   {
    "id": "poetic-edda-08",
    "seq": 8,
    "pages": "105–106",
    "cite": "Reginsmál, pp. 105–106",
-   "words": 677,
+   "words": 418,
    "starts": "right after the previous part, with the first stanza that begins after p. 104",
    "ends": "at the end of the poem and of its closing prose (about p. 106), just before Fáfnismál",
    "chapters": [],
@@ -142,7 +156,11 @@
    "titleEn": "Reginsmál (The Lay of Reginn)",
    "file": "poetic-edda-08.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The sword, the ship and the stranger",
+   "closing": "til at vega Fáfni.",
+   "after": "ørlǫgsímo.”",
+   "sha256": "a26ee743416ed017d973d2afe40219e312ffafac7100ef10863343b4fff0843f"
   },
   {
    "id": "poetic-edda-09",

@@ -26,3 +26,7 @@ Two independent readings, 2026-12-24, compared by script; the difference and the
 
 ## Pin
 PINNED shiva-purana-121 984b20a8986d
+
+## Added in the draft firing, 2026-12-24
+- The whole established text was read against the leaves (n0326–n0328) once more, with zooms of vv. 6, 12, 13, 19, 34, 35, 45, 46: no difference.
+- v. 35 विधध्वं: the correction above (विदध्वं) is wrong. The regular form is विधद्ध्वम्; विधध्वं has only lost one letter of the double consonant, and विदध्वं in v. 30 (and संविदध्व° in v. 24) is the less regular spelling. The text stays as printed.

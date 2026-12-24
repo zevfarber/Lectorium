@@ -397,3 +397,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | gæ for renn ocus gæ for erlond | a-spear on the-point and a-spear on the-butt | a head at the point and a head at the butt |
 | nar bad athis do X dunad ocus longphort d’ḟalmugud dó | that-not would-be a-disgrace to X camp and quarters to-empty for-him | that it would be no disgrace to X if the camp and quarters were emptied for him |
 | for Gárig ocus Ilgarig | on Gárech and Irgárech | on Gárech and Irgárech |
+| Mellgleo n-Íliach (mell “lump, ball”) | the-Lump-Fight of-Iliach | the Lump-Fight of Iliach |
+| Oislige / Ossligi Amargin (uncertain) | the-Oislige of-Amargin | the Oislige of Amargin |
+| clocha ocus corthi ocus táthlecca | stones, standing-stones, flagstones | stones and standing stones and great flagstones |
+| diburgun (with stones) | throwing | throwing (shooting, with weapons and slings) |
+| Cú rúi, gen. Chonruí; Amairgin / Amargin; Cruthni | Cú Rúi; Amargin; the-Cruthin | Cú Rúi; Amargin; the Cruthin |
+| scuir; miḟurtacht | stop!; harm-help | stop!; the reverse of help |

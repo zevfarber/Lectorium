@@ -232,3 +232,5 @@ House renderings added 2026-12-24 (no. 13 of Part V, for all its parts): Пра�
 House renderings added 2026-12-24 (no. 13 of Part V, second telling): Правда, Кривда are "she" here; писарь "the clerk"; невѣрная сила "the powers of evil"; на́большой "the chief"; въ самую полночь "on the stroke of midnight".
 
 House renderings added 2026-12-24 (no. 13 of Part V, third telling): нечистой духъ "unclean spirit", нечистой "the Unclean One", нечистые "the unclean ones", чортъ "devil"; товарищъ "partner"; баринъ "gentleman"; чья правда? "who is right"; утро вечера мудренѣе "The morning is wiser than the evening"; волостной писарь "the volost clerk".
+
+House renderings added 2026-12-24 (no. 14 of Part V): Антипъ, Антипка, Антипушка "Antip", "Antipka", "Antipushka"; бѣсёнокъ, чертёнокъ "imp" (`l` ‘little-devil’, ‘imp’); житья не стало "life was not worth living"; лобанчики "gold pieces"; хлѣбъ-соль водить "sit down to bread and salt with".

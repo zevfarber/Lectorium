@@ -716,3 +716,7 @@
 ## 2026-12-24 · zlaya-zhena-1, -2 and doch-i-padcheritsa (nos. 14, 15) established
 - Least certain signs: the stops in «потряхиваетъ.» (p. 61), «славные,» and «рысака,» (p. 63); a mark over «имъ» (p. 60), left out as a speck; the hyphen of «Объ-вечеру» (p. 66), only a dot in the print.
 - Kept as printed: the closing » missing after «возъ добра.» (p. 65).
+
+## 2026-12-24 · zlaya-zhena-1 (no. 14, part 1) published
+- Uncertain: «тройчатаго» (12) as an oak of three trunks; the sense of еванто (15), from the context; малолѣтокъ (22) as acc. pl.; «на корень посажу» (34).
+- General knowledge, not looked up: the lengths of an arshin and a vershok (25, 28).

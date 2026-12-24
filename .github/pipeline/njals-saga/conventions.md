@@ -274,6 +274,12 @@ Record: `../text-sources.json`.
 | holundarsár | body-cavity-wound (`l`); internal wound (`i`) |
 | bjargkviðr | saving-verdict (`l`); verdict for the defence (`i`) |
 | dræpr | killable (`l`); who may lawfully be killed (`i`) |
+| Hǫgni enn hvíti, Bárðr svarti | Hǫgni the White, Bárðr the Black |
+| Arnfinnr enn víkverski | Arnfinnr the Vík-man (`l`); Arnfinnr of Vík (`i`) |
+| Elda, Almannagjá, Trǫllaskógr | as in the Norse |
+| tún | home-field (`l`); hay-meadow, home-field (`i`) |
+| hverfa til e-s | turn to (`l`); embrace (in leave-taking) (`i`) |
+| traðir / geilar | lanes (`l`); walled lane, lane (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

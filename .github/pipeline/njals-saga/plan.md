@@ -14,11 +14,11 @@
 | njals-saga-008 | Fog on the ridge | chapter 12, pp. 29–34 | published |
 | njals-saga-009 | Glúmr’s errand | chapter 13, pp. 34–38 | published |
 | njals-saga-010 | The farm at Varmalœkr | chapters 14–16, pp. 38–42 | published |
-| njals-saga-011 |  | chapters 17–19, pp. 42–47 | todo |
-| njals-saga-012 |  | chapters 20–21, pp. 47–51 | todo |
-| njals-saga-013 |  | chapter 22, pp. 51–54 | todo |
-| njals-saga-014 |  | chapters 23–24, pp. 54–59 | todo |
-| njals-saga-015 |  | chapters 25–27, pp. 59–63 | todo |
+| njals-saga-011 | The sheep on the mountain | chapters 17–19, pp. 42–47 | established |
+| njals-saga-012 | Unnr’s kinsman | chapters 20–21, pp. 47–50 | established |
+| njals-saga-013 | Njáll’s instructions | chapter 22, pp. 51–54 | established |
+| njals-saga-014 | The big man with the smith’s wares | chapters 23–24, pp. 54–59 | established |
+| njals-saga-015 | Njáll’s sons | chapters 25–27, pp. 59–63 | established |
 | njals-saga-016 |  | chapters 28–29, pp. 63–66 | todo |
 | njals-saga-017 |  | chapter 30, pp. 66–69 | todo |
 | njals-saga-018 |  | chapters 31–32, pp. 69–72 | todo |

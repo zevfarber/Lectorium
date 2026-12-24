@@ -11,11 +11,11 @@
 | volsunga-saga-05 | Fire in King Siggeirr’s hall | chapter 8 (part 2 of 2), pp. 160–163 | published |
 | volsunga-saga-06 | Helgi and Sigrún | chapter 9, pp. 163–166 | published |
 | volsunga-saga-07 | The poisoned horn and the broken sword | chapters 10–11, pp. 166–169 | published |
-| volsunga-saga-08 |  | chapters 12–13, pp. 169–173 | todo |
-| volsunga-saga-09 |  | chapters 14–16, pp. 173–176 | todo |
-| volsunga-saga-10 |  | chapter 17, pp. 176–178 | todo |
-| volsunga-saga-11 |  | chapter 18, pp. 178–181 | todo |
-| volsunga-saga-12 |  | chapter 19, pp. 181–183 | todo |
+| volsunga-saga-08 | The queen in a servant’s clothes | chapters 12–13, pp. 169–173 | established |
+| volsunga-saga-09 | The otter’s ransom and the mended sword | chapters 14–16, pp. 173–176 | established |
+| volsunga-saga-10 | The voyage against Hundingr’s sons | chapter 17, pp. 176–178 | established |
+| volsunga-saga-11 | The dragon on the heath | chapter 18, pp. 178–181 | established |
+| volsunga-saga-12 | What the birds said | chapter 19, pp. 181–183 | established |
 | volsunga-saga-13 |  | chapter 20, pp. 183–189 | todo |
 | volsunga-saga-14 |  | chapters 21–24, pp. 189–194 | todo |
 | volsunga-saga-15 |  | chapters 25–26, pp. 194–198 | todo |

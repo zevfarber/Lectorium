@@ -59,12 +59,12 @@
 | njals-saga-053 | The ice on Markarfljót | chapter 92, pp. 208–213 | published |
 | njals-saga-054 | Hǫskuldr Þráinsson | chapters 93–96, pp. 213–218 | published |
 | njals-saga-055 | The Fifth Court | chapter 97, pp. 218–224 | established |
-| njals-saga-056 |  | chapter 98, pp. 224–228 | todo |
-| njals-saga-057 |  | chapters 99–100, pp. 228–233 | todo |
-| njals-saga-058 |  | chapters 101–102, pp. 233–242 | todo |
-| njals-saga-059 |  | chapters 103–105, pp. 242–247 | todo |
-| njals-saga-060 |  | chapters 106–108, pp. 247–251 | todo |
-| njals-saga-061 |  | chapters 109–110, pp. 251–255 | todo |
+| njals-saga-056 | Lýtingr of Sámsstaðir | chapter 98, pp. 224–228 | established |
+| njals-saga-057 | By the Rangá; Þangbrandr comes | chapters 99–100, pp. 228–233 | established |
+| njals-saga-058 | Þangbrandr’s mission | chapters 101–102, pp. 233–241 | established |
+| njals-saga-059 | The new faith made law | chapters 103–105, pp. 242–247 | established |
+| njals-saga-060 | Ámundi the blind; Valgarðr’s counsel | chapters 106–108, pp. 247–251 | established |
+| njals-saga-061 | Mǫrðr carries tales | chapters 109–110, pp. 251–255 | established |
 | njals-saga-062 |  | chapters 111–113, pp. 255–260 | todo |
 | njals-saga-063 |  | chapters 114–115, pp. 260–263 | todo |
 | njals-saga-064 |  | chapter 116, pp. 263–266 | todo |

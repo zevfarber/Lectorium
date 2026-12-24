@@ -1102,8 +1102,11 @@
    ],
    "file": "njals-saga-056.json",
    "establish": true,
-   "status": "todo",
-   "after": "Ferr svá lengi fram."
+   "status": "established",
+   "after": "Ferr svá lengi fram.",
+   "name": "Lýtingr of Sámsstaðir",
+   "closing": "ok var þar um nóttina.",
+   "sha256": "acb498e9ea4b372b4a1bfb59a2c41b7f5628affd6be54f6c75d744257a581526"
   },
   {
    "id": "njals-saga-057",
@@ -1119,13 +1122,17 @@
    ],
    "file": "njals-saga-057.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "By the Rangá; Þangbrandr comes",
+   "closing": "Tók Hallr þá skírn ok ǫll hjú hans.",
+   "after": "ok var þar um nóttina.",
+   "sha256": "c654f32d404e735106cfddf68a94ef74b41d1e410b6480281dc0e3610303bada"
   },
   {
    "id": "njals-saga-058",
    "seq": 58,
-   "pages": "233–242",
-   "cite": "chapters 101–102, pp. 233–242",
+   "pages": "233–241",
+   "cite": "chapters 101–102, pp. 233–241",
    "words": 1353,
    "starts": "at the start of chapter 101 on p. 233",
    "ends": "at the end of chapter 102, just before chapter 103 on p. 242",
@@ -1135,7 +1142,11 @@
    ],
    "file": "njals-saga-058.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þangbrandr’s mission",
+   "closing": "ok fóru þeir vestr til Barðastrandar.",
+   "after": "Tók Hallr þá skírn ok ǫll hjú hans.",
+   "sha256": "f72587bca90c770051bd287d229b5a742c8c06b8797fd547499a03dbe2bf7d4a"
   },
   {
    "id": "njals-saga-059",
@@ -1152,7 +1163,11 @@
    ],
    "file": "njals-saga-059.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The new faith made law",
+   "closing": "Fara menn við þat heim af þingi.",
+   "after": "ok fóru þeir vestr til Barðastrandar.",
+   "sha256": "48677095b90f48664b4049738618a1a95537e802b7de3618978e991c62810dbf"
   },
   {
    "id": "njals-saga-060",
@@ -1169,7 +1184,11 @@
    ],
    "file": "njals-saga-060.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ámundi the blind; Valgarðr’s counsel",
+   "closing": "sem hann myndi vilja.”",
+   "after": "Fara menn við þat heim af þingi.",
+   "sha256": "0f8a4a10d05b71c87fc9fc5e9416f7bb1e9690894147b4b5abe23919844a7871"
   },
   {
    "id": "njals-saga-061",
@@ -1185,7 +1204,11 @@
    ],
    "file": "njals-saga-061.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Mǫrðr carries tales",
+   "closing": "Veðr var gott ok sól upp komin.",
+   "after": "sem hann myndi vilja.”",
+   "sha256": "c35f5a88fdd805b60ae703f085ad823e07b5be5bf33f2156f425930c3d1ad70b"
   },
   {
    "id": "njals-saga-062",
@@ -1202,7 +1225,8 @@
    ],
    "file": "njals-saga-062.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Veðr var gott ok sól upp komin."
   },
   {
    "id": "njals-saga-063",

@@ -144,6 +144,12 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | iarl | jarl | jarl |
 | iarknasteinn | precious-stone | precious stone |
 | Herkia, Saxi | as in the Norse, nominative | the same |
+| hléz (Oddr. 4) | left in Norse, meaning unknown | left out, "…" |
+| moldvegr | earth-road | road, ground |
+| óskmær | wish-maiden | wish-maiden (the note explains) |
+| hringbroti / bauga deilir / sverða deilir | ring-breaker / rings' sharer / swords' sharer | breaker of rings / giver of rings / who gave out swords |
+| linnvengis Bil | snake-field's Bil | lady of gold (the note explains) |
+| Borgný, Oddrún, Heiðrekr, Vilmundr, Geirmundr, Hlésey; Mornaland | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

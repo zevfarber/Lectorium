@@ -90,3 +90,6 @@ Doubt stated: a question without a sign (157.6), للاسد (157.13), تزيين
 2026-12-24 · kalila-032 to 036 · ESTABLISHED · two blind readings each from the page images; compared by script, 16 lines differ (five only in the order of typing a tanwin), settled on fresh crops with the doubts; the pages were not gone over a third time.
 032 = 160.1–165.5, 033 = 165.5–170.8, 034 = 170.9–175.1, 035 = 175.1–179.13 (end of the chapter), 036 = 180.1–184.8; pages in parts.json changed to match; 037 starts at 184.8 قال الملك (pp. 184–189).
 Unsure: 165.11 ويعطى, 166.4 بذلك, 170.4 جحرى (dots), 176.14 and 177.4 اجحار (burrows; the type does not tell it from احجار, stones). In emend.json: 164.1, 169.12 from the edition's list; ten more ours.
+2026-12-24 · kalila-032 · PUBLISHED · de Sacy pp. 160.1–165.5 (opens the chapter of the Ringdove) · 74 units, 301 new glossary entries, 25 broadened. Drafted by two helpers on disjoint halves; glossary by two Sonnet helpers; both review passes by a further one (strongest model).
+Pass 1: 14 medium (13 of them the one reading العقد) and 14 low in the units; pass 2: 2 low in the units, 3 medium and 15 low in the glossary. Not checked: any dictionary; the glossary was not read again after its corrections.
+Doubt stated: see QUESTIONS.md. Added to emend.json: 162.11 ابدأ.

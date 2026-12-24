@@ -524,6 +524,13 @@ Record: `../text-sources.json`.
 | leysa ór skógi | loose out of the forest (`l`); save from outlawry (`i`) |
 | arfasáta | chickweed-stack (`l`); stack of chickweed (`i`) |
 | gamalœrr | old-raver (`l`); crazy old thing (`i`) |
+| Reykir á Skeiðum, Skeið, Fiskivǫtn, Hólar | Reykir in Skeið; as in the Norse, explained in the note |
+| Sandr (= Lómagnúpssandr) | Sandr (`l`); the Sand (`i`) |
+| gandreið | witch-ride |
+| nónskeið | none-time (`l`); about three o'clock (`i`) |
+| tíðir | hours (`l`); the service (`i`) |
+| nýlunda | new-thing (`l`); something unusual (`i`) |
+| fǫr ok flaugun | going and stirring (`l`); on the move (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

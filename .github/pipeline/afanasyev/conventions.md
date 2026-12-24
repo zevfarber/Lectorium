@@ -252,3 +252,5 @@ House renderings added 2026-12-24 (no. 30 of Part V): Разсказы о мер
 House renderings added 2026-12-24 (no. 31 of Part V): Доброе слово "A Good Word (first telling)", "(second telling)"; Иванъ Безсчастной "Ivan the Luckless", Иванъ Несчастной "Ivan the Unlucky"; Судьбина "Fate"; морской горбыль "humpback of the sea".
 
 House renderings added 2026-12-24 (no. 36): батракъ "farmhand"; зубочистка "tooth-picking" (a blow in the teeth); сапоги-самоходы "walking boots", коверъ-самолётъ "flying carpet", скатерть-самобранка "the tablecloth (that lays itself)"; дѣвка-чернавка "serving girl"; была такова "that was the last of her".
+
+House renderings added 2026-12-24 (no. 38, Belarusian, for both parts): масенжны дзядокъ "the little old man of brass" (`l` ‘the brass little-old-man’); круль and кароль both "the king"; кралевичъ "the prince", кралеуна "the princess" (`l` ‘king’s-son’, ‘king’s-daughter’); кухцикъ "the kitchen boy", кухаръ "the cook"; свины кажушокъ "pigskin coat"; падлащися "coax"; у парозѣ "by the door" (`l` ‘on the-threshold’); усе непріяцельскае войско "the whole enemy army".

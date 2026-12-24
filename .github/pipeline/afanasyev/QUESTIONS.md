@@ -789,3 +789,8 @@
 ## 2026-12-24 · roga (no. 36) published
 - Stresses not confirmed in a dictionary: отподчивать (Dahl has по́дчивать, Ushakov отпо́тчевать), поровня́ться, самохо́ды, малоарха́нгельскій.
 - Footnote 1 stands in the print at «сапоги-самоходы» on p. 177 (unit 38); its note is at unit 27, the first unit with the word, as the validator requires.
+
+## 2026-12-24 · masenzhny-dzyadok-1 (no. 38, first half) published
+- To check by someone with Nosovich’s Belarusian dictionary (1870), which was not to be had: упадзилося, падлащися, пѣсцицца, страциць, начинё, взашоу, вабрауся, and the 20 stresses marked in the glossary.
+- «и прасиу, какъ яму̀ памогъ» (34): какъ may be a slip for кабъ; kept as printed, with a note.
+- For the voice, when audio resumes: a Russian voice reads the Belarusian; ў is printed and read у.

@@ -5058,3 +5058,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: takht as ‘litter’ where it is carried (‘throne’ where the king sits on it); intakhaba, ‘he chose’ (P1586L09), taken of King Shahlān.
 - The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries (all but one, ʿan, in full), without the page images; one literal gloss was changed (‘couch’ to ‘litter’).
 - Nothing waits on the owner. Night 528 (P1587L03) is next.
+
+## Three archive lines corrected (P1587, P1591, 2026-12-24, unattended)
+
+- Blemishes of our copy, not misprints of the edition: P1587L11 ونواج is ونواح; P1587L12 قي is في; P1591L06 مثلٰثين is ثلٰثين. An earlier helper compared the 600 ppi scan with the second copy; the publisher looked at all three in the second copy only.
+- They answer three of the "likely misprints" listed under PDF 1604–1613. P1589L22 ايسلموا stands: the drafter found it in the second copy too.
+- Nothing waits on the owner.

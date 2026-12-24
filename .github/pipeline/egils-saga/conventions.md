@@ -105,6 +105,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Þórarinn Ragabróðir | Þórarinn Ragi's Brother |
 | Oláfr feilan | Óláfr Feilan (note: probably Irish) |
 | Þórðr gellir | Þórðr Gellir (note: “bellower”) |
+| Leirulœkr, Straumfjǫrðr, Raufarnes, Miðfjarðareyjar | as in the Norse; explained in the note |
+| Egill, Þórólfr (Skallagrímr's sons), Sæunnr, Þórunnr | as in the Norse nominative |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -265,3 +267,14 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | fagnafundr | joy-meeting | glad meeting |
 | útróðr | out-rowing | rowing out to fish |
 | taka lǫgsǫgu | take law-speaking | become lawspeaker |
+| leggja eigu sína á | lay ownership his on | take possession of |
+| lausaeyrir | loose-property | movable goods |
+| hafskip | sea-ship | seagoing ship |
+| útbú | out-farm | outlying farm |
+| rauðablástr | red-blast | smelting of bog iron |
+| ausa vatni | sprinkle with water | sprinkle with water (note: a heathen custom) |
+| íþróttamaðr | accomplishments-man | skilled in many things |
+| liðfœrr | troop-able | fit to take one's place among men |
+| illr viðreignar | bad of-dealing | hard to deal with |
+| ǫlteiti | ale-cheer | entertainment over the ale |
+| skáldskaparlaun, bragarlaun | poetry-rewards | reward for poetry, for the poem |

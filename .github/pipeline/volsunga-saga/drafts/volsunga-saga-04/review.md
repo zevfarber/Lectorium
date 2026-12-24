@@ -1,7 +1,7 @@
 # volsunga-saga-04 — review, 2026-12-24
 
 Done by one helper, not the drafter. Text compared with the page images of pp. 158–160 (enlarged half pages): agrees with the established text and its one logged correction (úlfsrǫdd).
-Each of the 32 units was set against the Norse; all new glossary entries and the known forms used here read; the editor's notes under the rule read on the images; the English read once more alone.
+Each of the 32 units was set against the Norse; all new glossary entries and the known forms used here read; the editor's notes under the rule read on the images. One pass only: the separate second reading of the English alone was not done.
 No translation opened. Units count from 0.
 
 ## Changed

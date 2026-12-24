@@ -594,3 +594,10 @@
 ## 2026-12-23 · narodnye-anekdoty-2 published
 - Modern spelling: respelled where only the letters differ (шыть → шить, хошъ → хошь, чово → чего, што-нибуть → што-нибудь, подошолъ → подошёл); kept as dialect sound: толька, многа, ищо, бисъ, топерь, -цца, крычишь, што, хто, and the reflexives in -съ (случилос).
 - From the sense, not confirmed: дака = дай-ка (unit 4), шутя ‘easily’ (21), кончики as the ends of the thread (55), вынисти as an infinitive (60); the note on unblessed food and unclean spirits (41) and on the villages round Vasilsursk (72) are general knowledge.
+
+## 2026-12-24 · narodnye-anekdoty-3 published
+- «я со жгу тебя» (unit 76) is plainly сожгу with a hyphen lost at the line end, but the validator counts words and refuses two words read as one. Published as printed, with a note; the emend.json entry is withdrawn.
+- Not verified: the stress of поко́ле (поколи, unit 35; Dahl’s online copy marks only поко́ль); the stress of обручик, бигемета, усья харесья, коргешки, жерьбій, дѣвуку.
+- From the sense, not confirmed: «не замъ» as a clipped не замай (73), «жити» as an infinitive (65), «сдѣлаюсъ съ» ‘settle with’ (9, 76), усья харесья as Іисусе Христе (20). The notes on the Mordvins, the Mari, Cosmas and Damian and the casting of lots are general knowledge.
+- Modern spelling: respelled where only the letters differ (рош(ж)ъ → рожь, вёсъ → вёз, лёкъ → лёг, лошать → лошадь, русскова → русского); kept as dialect sound: дз, ц, лутчи, таво, яго, -си, -са, -съ.
+- The jokes laugh at Tatars, Mordvins and Mari; translated as they stand, with a plain note.

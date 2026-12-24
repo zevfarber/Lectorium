@@ -206,3 +206,5 @@ House renderings added 2026-12-23 (no. 4 of Part V): Не любо-не слуш
 House renderings added 2026-12-23 (no. 1 of Part V, part 1; a Belarusian, b Ukrainian): хохолъ "a Ukrainian" (`l` ‘khokhol’, with a note); цыганъ "the Gypsy"; человиче "man"; Эге! "Aye!"; сонъ снывся "I had a dream"; порося "the (roast) pig"; панъ Богъ "the Lord God"; ажъ "and there …" (`l` ‘lo’); цуръ тоби, пекъ тоби "keep off, keep away from me".
 
 House renderings added 2026-12-23 (no. 1 of Part V, part 2): швецъ "the tailor"; чувашка "the woman" / "the Chuvash woman"; Чуваша "the Chuvash country"; квашня "the dough tub"; батъ, баитъ "says"; староста "the (village) elder"; шутовка "she-devil"; матка "mother"; дядюшка "uncle"; Правда твоя "You’re right there"; взялъ да и "up and …".
+
+House renderings added 2026-12-24 (no. 1 of Part V, part 3): мордвинъ "the Mordvin", мордзвинушка "Mordvin my friend"; татаринъ "the Tatar"; церемисинъ "Cheremis"; шайтанка "the shaitan"; мышиный огонь "fox-fire" (`l` ‘mouse fire’); за коргешками "pick-a-back"; Кузьма-Дзимъянъ "Kuzma-Demyan"; цушиньки "piggies"; дуралей "simpleton"; алла бигемета, усья харесья kept, transcribed; нука, давай "set to".

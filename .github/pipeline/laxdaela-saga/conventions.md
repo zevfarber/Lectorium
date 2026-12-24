@@ -73,6 +73,8 @@ Record: `../text-sources.json`.
 | Gilli enn gerzki, enn auðgi | Gilli the Russian, the Rich |
 | Víkin | the Vík |
 | Bjǫrgvin | Bjǫrgvin (note: Bergen) |
+| Mýrkjartan | Mýrkjartan (note: Irish Muirchertach) |
+| Melkorkustaðir, Búðardalr, Laxáróss | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -130,5 +132,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ambátt | slave-woman | slave woman |
 | mǫrk silfrs | mark of-silver | mark of silver |
 | drengiliga | like-a-drengr | honourably |
+| frilla | mistress | mistress; the woman |
+| húsfreyja | housewife | wife |
+| afbragð | surpasser | one who surpasses |
+| hróf | ship-shed | shed |
+| tún | homefield | homefield |
+| hertekinn | war-taken | carried off as a captive |
+| kynjamaðr | freak-person | strange person |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

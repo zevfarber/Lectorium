@@ -11,3 +11,4 @@
 - 2026-12-24 · laxdaela-saga-005 · published · 66 units; drafted by one helper, reviewed by another in two passes against pp. 16–21; 203 new glossary forms; two LEXICON entries (móðurfaðir, breiðfirzkum)
 - 2026-12-24 · laxdaela-saga-006 · published · 72 units; drafted by one helper, reviewed by another in two passes against pp. 21–25; 229 new glossary forms; four LEXICON entries (sauðafelli, skemtanarfǫr, meinfanga, guðvefjarklæðum)
 - 2026-12-24 · laxdaela-saga-006 · its four LEXICON entries went in one commit after the part: a failed step while the rebase conflict was being settled had left them out
+- 2026-12-24 · laxdaela-saga-007 · published · 53 units; drafted by one helper, reviewed by another in two passes against pp. 26–29; 165 new glossary forms; two LEXICON entries (snæfellsnes, vistafari)

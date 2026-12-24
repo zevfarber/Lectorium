@@ -5051,3 +5051,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: urkibahā as a passive (P1583L19); ʿāṣūna ʿalā, ‘rebels against’ (P1585L01). zabarjad is ‘chrysolite’, as elsewhere in the glossary; Johnson gives emerald or topaz.
 - The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common particles were read only in part.
 - Nothing waits on the owner. Night 527 (P1585L12) is next.
+
+## Night 527 (P1585L12–P1587L02, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- No misprint corrected. Kept as printed, with a note: P1586L02 اصبر, masculine, said to the lady Shamsa.
+- Our readings: takht as ‘litter’ where it is carried (‘throne’ where the king sits on it); intakhaba, ‘he chose’ (P1586L09), taken of King Shahlān.
+- The reviewer read it once against the page images and the second copy. The publisher read text and English through once more and the extended glossary entries (all but one, ʿan, in full), without the page images; one literal gloss was changed (‘couch’ to ‘litter’).
+- Nothing waits on the owner. Night 528 (P1587L03) is next.

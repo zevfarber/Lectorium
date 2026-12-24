@@ -192,6 +192,22 @@ Record: `../text-sources.json`.
 | orðsjúkr | word-sick (`l`); touchy about words (`i`) |
 | eiga hendr sínar at verja | have one's hands to defend (`l`); have to defend oneself (`i`) |
 | þykkja mikit fyrir | seem much before (`l`); find hard, a burden (`i`) |
+| knérunnr | kin-line (`l`); family line (`i`) |
+| Þormóðr skapti | Þormóðr Skapti (perhaps "shaft"; not translated) |
+| Óleifr breiðr | Óleifr Broad (`l`); Óleifr the Broad (`i`) |
+| Ǫlvir barnakarl | Ǫlvir Children's-Man |
+| Hlíðverjar | the Hlíð-people (`l`); the people of Fljótshlíð (`i`) |
+| Kiðjaberg | as in the Norse |
+| vígsǫk | killing-charge (`l`); suit for the killing (`i`) |
+| búar / kviðr | neighbours / verdict (`l`, `i`) |
+| ruðning | clearing (`l`); challenges to the jury (`i`) |
+| aðili | plaintiff (`l`); rightful plaintiff (`i`) |
+| óhelga | un-hallow (`l`); declare outside the protection of the law (`i`) |
+| (laga)lýritr | (law-)ban (`l`); lawful ban (`i`) |
+| fjǫrbaugsmaðr | life-ring-man (`l`); (liable to) the lesser outlawry (`i`) |
+| skóggangr | outlawry (`l`); full outlawry (`i`) |
+| leggja í gerð | lay into the making (`l`); put to arbitration (`i`) |
+| tryggðir | pledges (`l`); pledges of peace (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

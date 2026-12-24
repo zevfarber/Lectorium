@@ -5298,3 +5298,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1631L13 واقمت رأسي: the exact sense is uncertain (note).
 - Not looked up in a source: "roc" in older English books, mās from adamas, al-qudra, ṣadr of a room, iqtalaʿa.
 - Nothing waits on the owner.
+
+## Night 545 (P1632L08–P1634L22, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough translation from the Arabic before opening the draft's English and compared every line with our scan at 300 dpi: no difference. The Toronto copy was looked at only for P1634L12–L16.
+- A third helper, who publishes it, read the text, all three layers, the notes and the new glossary entries through once more against the archived Arabic, and the older entries only in their first 290 to 300 characters. That helper did not open the page images.
+- Changed at that reading: P1634L09 ان after قال pointed inna, where the draft had anna; "do-not grieve" for لا تجزع in the literal layer; two repeated glossary extensions taken out (وَحَطَّ, مَجِيءِ).
+- Misprint corrected: P1634L14 ويزرقّهم (ويزقّهم). **Open:** our copy has a clear but paler ر there, the Toronto copy a gap and no ر. If the ر is a blemish of our copy, it is no misprint of the edition; the untreated scan was not checked. The archive keeps the ر as our copy shows it, and the note mentions the second copy.
+- P1634L06 العلق is doubtful: read al-ʿalaq, what cattle eat from trees (Lane); it could be a misprint for al-ʿalaf, "fodder" (note).
+- P1632L20 عظيمه stands without dots and is kept.
+- Not looked up in a source: hannā without hamza, wā … āh, naqqā "pick out", yaʿqidu "sets".
+- Nothing waits on the owner.

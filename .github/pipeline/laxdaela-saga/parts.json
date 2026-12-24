@@ -214,8 +214,11 @@
    ],
    "file": "laxdaela-saga-011.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok þó enn hraustasti ok vel hress."
+   "status": "established",
+   "after": "ok þó enn hraustasti ok vel hress.",
+   "name": "Þorsteinn Surtr moves house",
+   "closing": "leggjaz upp á Hrappsstǫðum.",
+   "sha256": "ccff421d203e598c17405d24c07684cd89fb516bb6f75b4fcbd767f28c2f86f2"
   },
   {
    "id": "laxdaela-saga-012",
@@ -230,7 +233,11 @@
    ],
    "file": "laxdaela-saga-012.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hrútr comes for his inheritance",
+   "closing": "Síðan lét Hrútr af hǫggva féit.",
+   "after": "leggjaz upp á Hrappsstǫðum.",
+   "sha256": "02baf821c59967272157b51b74e43ed1d0b02c1473ba6581b79fc031c895230b"
   },
   {
    "id": "laxdaela-saga-013",
@@ -243,7 +250,11 @@
    "chapters": [],
    "file": "laxdaela-saga-013.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The counsel of Jórunn",
+   "closing": "allir váru gerviligir synir hans.",
+   "after": "Síðan lét Hrútr af hǫggva féit.",
+   "sha256": "c150fecd92e5693a6c45d4482254efd690c7d457d8118f009da390b5a37b747a"
   },
   {
    "id": "laxdaela-saga-014",
@@ -258,13 +269,17 @@
    ],
    "file": "laxdaela-saga-014.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Melkorka and her son",
+   "closing": "ok sigla þeir þegar í haf.",
+   "after": "allir váru gerviligir synir hans.",
+   "sha256": "9628719904f1d2a1f03ccb9edf151a3dbca80020bfaee7fc82967c2484f5a876"
   },
   {
    "id": "laxdaela-saga-015",
    "seq": 15,
-   "pages": "53–57",
-   "cite": "chapter 21 (part 1 of 2), pp. 53–57",
+   "pages": "53–58",
+   "cite": "chapter 21 (part 1 of 2), pp. 53–58",
    "words": 1144,
    "starts": "at the start of chapter 21 on p. 53",
    "ends": "in the middle of chapter 21: at the end of the last numbered sentence that begins on p. 57 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -273,20 +288,28 @@
    ],
    "file": "laxdaela-saga-015.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "West over the sea",
+   "closing": "er þar var skipsforingi.",
+   "after": "ok sigla þeir þegar í haf.",
+   "sha256": "5ac987f8fc9fb1e81083d4ddf31fed7833f1acf11df71e042e42f832a4dd3349"
   },
   {
    "id": "laxdaela-saga-016",
    "seq": 16,
-   "pages": "57–61",
-   "cite": "chapter 21 (part 2 of 2), pp. 57–61",
+   "pages": "58–61",
+   "cite": "chapter 21 (part 2 of 2), pp. 58–61",
    "words": 1144,
    "starts": "right after the previous part, at the next numbered sentence of chapter 21 (about p. 57)",
    "ends": "at the end of chapter 21, just before chapter 22 on p. 61",
    "chapters": [],
    "file": "laxdaela-saga-016.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "King Mýrkjartan",
+   "closing": "með sínu fǫruneyti.",
+   "after": "er þar var skipsforingi.",
+   "sha256": "bebc0609ef7ac1d91f29cb2a178632efda3251ed59a498f107d0fdf7f7f92040"
   },
   {
    "id": "laxdaela-saga-017",
@@ -301,7 +324,8 @@
    ],
    "file": "laxdaela-saga-017.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "með sínu fǫruneyti."
   },
   {
    "id": "laxdaela-saga-018",

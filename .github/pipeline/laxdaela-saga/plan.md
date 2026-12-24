@@ -14,12 +14,12 @@
 | laxdaela-saga-008 | A guest at Goddastaðir | chapter 14, pp. 29–33 | published |
 | laxdaela-saga-009 | Ice on the Laxá | chapter 15, pp. 33–36 | published |
 | laxdaela-saga-010 | Óláfr goes to Goddastaðir | chapters 16–17, pp. 36–40 | published |
-| laxdaela-saga-011 |  | chapter 18, pp. 40–44 | todo |
-| laxdaela-saga-012 |  | chapter 19 (part 1 of 2), pp. 44–47 | todo |
-| laxdaela-saga-013 |  | chapter 19 (part 2 of 2), pp. 47–50 | todo |
-| laxdaela-saga-014 |  | chapter 20, pp. 50–53 | todo |
-| laxdaela-saga-015 |  | chapter 21 (part 1 of 2), pp. 53–57 | todo |
-| laxdaela-saga-016 |  | chapter 21 (part 2 of 2), pp. 57–61 | todo |
+| laxdaela-saga-011 | Þorsteinn Surtr moves house | chapter 18, pp. 40–44 | established |
+| laxdaela-saga-012 | Hrútr comes for his inheritance | chapter 19 (part 1 of 2), pp. 44–47 | established |
+| laxdaela-saga-013 | The counsel of Jórunn | chapter 19 (part 2 of 2), pp. 47–50 | established |
+| laxdaela-saga-014 | Melkorka and her son | chapter 20, pp. 50–53 | established |
+| laxdaela-saga-015 | West over the sea | chapter 21 (part 1 of 2), pp. 53–58 | established |
+| laxdaela-saga-016 | King Mýrkjartan | chapter 21 (part 2 of 2), pp. 58–61 | established |
 | laxdaela-saga-017 |  | chapter 22, pp. 61–65 | todo |
 | laxdaela-saga-018 |  | chapter 23, pp. 65–68 | todo |
 | laxdaela-saga-019 |  | chapter 24, pp. 68–72 | todo |

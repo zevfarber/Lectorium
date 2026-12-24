@@ -4845,3 +4845,34 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The opening sentence (P1544L21–22, lammā khāṭa …) has no main clause; the note says so.
 - The two Qurʾān references in the note (12:39, 13:16) were looked up by the drafter, not again by the reviewer.
 - Nothing waits on the owner. Night 508 (P1546L16) is next.
+
+## PDF 1594–1603 (pp. 1572–1581, transcribed 2026-12-24, unattended)
+- Ten pages, not eight, because two readers had read that far. 225 lines, no verse; the readers differed on 43 lines, 32 of them only in where words are parted. The third reader checked the disputed letters and about seventeen of the readers’ other doubtful words on zooms, not every word; the word spacing follows the first reader, and the other marks rest on the two readers’ agreement except where zoomed.
+- Likely misprints, kept as printed, for the publishing runs to weigh: P1572L08 خيمة (خيمته); P1573L13 ليالي (ليال); P1573L19 المتاح (المباح; two dots over the tooth, a smudge under the line); P1573L21 قانت (قالت); P1574L01 البرراي (البراري); P1574L12 وقالو اما (وقالوا ما); P1577L02 القعلة (القلعة); P1577L05 وطربقها (وطريقها); P1577L06 فتقطع (perhaps فتقع) and وسدّاذنيك (وسدّ اذنيك); P1579L10 ويتلوا (ويتلو); P1579L12 انكاهن (الكاهن); P1580L05 راهب (الراهب); P1580L10 بني (نبي); P1580L15 اذا قبلت (اذ اقبلت); P1580L20 الجوجاء (الجو جاء). P1572L03 ثلٰثه has no dots on the last letter. In P1575L10–L18 the horse (الفرس) is first هذا, then feminine.
+- Low: P1574L01 البرراي (the head of the first ر is blotted and could be و; a speck over the second ر); P1577L12 اروح (a small speck in the bowl; reader 2 took it as اروج); P1578L09 وحْش (a blot over the ح, sukun or a speck; the page is full of specks); P1579L01 اسرني (the teeth are filled, so that it looks like امرني; both readers have س); P1579L19 بالهاشمي (two small bumps before the alif, so that it looks like بالهساشمي); P1580L11 بن (one wide stroke below; reader 2 took it as ين) and داوُد (damma; reader 2 took it as hamza); P1576L16 وقدمُتُّ (the second mark is a lump); P1573L07 والوزراء (the head of the last alif is thick, perhaps a madda); P1579L13 يغموس (the م is small, with a tooth after it); P1579L22 بختيتين (the first letters are smeared); P1581L19 وامك (the head of the alif is thickened); P1577L19 نسألها (by reader 1’s report the dot is flat; not confirmed). P1576L22 تعّلم and P1575L21 ادّلك: the shadda stands to the right of its letter. P1581L08 وَكرْ: the sukun stands over the ر.
+- Words set without a visible gap are joined, as before (بماجرى, وسارالى, السعيدان, سرمعنا, صاريسأل, ووصفواله, وفرحوابه, قالواله, الغددار, عندناشغل, مرحبابك, وساراحتى, ومهمارأيته, ارادان, وشركثيروها, وقدمُتُّ, الّاايام, وارادان, اواصل, ماجرى, فمامضى غيرساعة, كبيرفى, الطيوروالوحوش, ديرالماس, ولابد, سبعةايام, الطيراريد, الطيراركب, ياجانشاه). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1575 are not transcribed.
+- Nothing waits on the owner.
+
+## Night 508 (P1546L16–P1548L17, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), zoomed at 510 ppi on the page images: P1547L08 قي, read في; P1547L10 حالفتني, read خالفتني; P1547L16 المقصوره, read المقصورة.
+- Read once against the page images at 170 ppi; no other word was settled on a zoom.
+- Kept as printed: علي (P1546L19); فرآى and شيأ; Naṣr without the accusative alif; the closed-up words, each noted.
+- The note on 'the moist and the dry' was replaced: it now points to Qurʾān 6:59, looked up at alquran.cloud. Sale's note on Solomon's carpet was read again (Gutenberg 7440). Qurʾān 27:16 was looked up by the drafter, not again by the reviewer.
+- Nothing waits on the owner. Night 509 (P1548L18) is next.
+
+## Night 509 (P1548L18–P1550L14, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), zoomed at 510 ppi on the page images: P1549L03 اذا قبل, read اذ اقبل; P1549L10 قلما, read فلما; P1550L03 غيونه, read عيونه; P1550L06 حانشاه, read جانشاه; P1550L08 جاوت, read جاءت (it could also stand for the spoken جابت; 'fate brought him' either way).
+- Read once against the page images at 170 ppi. Also zoomed: البحيرة (P1549L06, a speck over the ح), شَكُوْتُ and بابَ, both as archived.
+- Kept as printed: ايها before women (note); بابَ after الى, read bābi (note); the verse, with its missing or odd vowels (note).
+- Notes: malakūt checked in Johnson's Persian dictionary (1852); the unsourced remarks on spoken Arabic (labisna) and on the usual form of 'they swam' were cut. Qurʾān 2:60 and 2:74 were looked up by the drafter, not again by the reviewer. The metre, ṭawīl, was scanned by both.
+- Nothing waits on the owner. Night 510 (P1550L15) is next.
+
+## Night 510 (P1550L15–P1552L15, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), zoomed at 510 ppi on the page images: P1550L17 العطريه, read العطرية; P1551L04 قلما, read فلما (the two dots run together).
+- Read once against the page images at 170 ppi. Also zoomed: ماجرى (P1551L06, the last letter blotted), بماجرى (P1551L07) and بكي (P1551L16), all as archived.
+- Kept as printed: بكي; يعينك where the jussive would be expected (note); the closed-up words; the verse, with its missing vowels and الْخَيَالُ after ليت (note).
+- Notes: khayāl is 'phantom, vision' in Johnson's Persian dictionary (1852); that it is the beloved's image, coming by night, is our reading and the note says so. ḥubāb 'serpent' was looked up in Johnson by the drafter, not again by the reviewer. The metres, ṭawīl and basīṭ, were scanned by both.
+- Nothing waits on the owner. Night 511 (P1552L16) is next.

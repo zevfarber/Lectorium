@@ -80,6 +80,22 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hǫfði skemra láti hann (B. 34, 38) | By-a-head shorter let he | He should make … a head shorter |
 | Yggr, Hindarfiall, Sigrdrífa, Vingskornir | as in the Norse, nominative | the same |
 | fólkvítr / hǫrgefn / lindar váði | battle-wight / flax-Gefn / the linden's harm | warrior maiden / the lady in linen / the enemy of the linden tree |
+| sigrúnar, ǫlrúnar, biargrúnar, brimrúnar, limrúnar, málrúnar, hugrúnar | victory-, ale-, help-, surf-, limb-, speech-, mind-runes | victory, ale, helping, surf, branch, speech, mind runes |
+| skaltu kunna / rísta | shall-you know / carve | Learn … / Cut … |
+| vetrim, valbǫst | left in Norse, meaning uncertain | the same |
+| stafir (blunn-, líkn-) | staves | runes, letters |
+| hrælundir | corpse-groves | the same (the note explains) |
+| Vanir, Heiddraupnir, Hoddrofnir, Rungnir, Árvakr, Alsvinnr, Gungnir, Auða | as in the Norse, nominative | the same |
+| Þat ræð ek þér it fiórða (B. 22–37) | That counsel I you as-the fourth | My fourth piece of advice for you: |
+| með bleyði borinn | with cowardice born | a born coward |
+| várar | pledges | word, promises |
+| vargdropi | wolf-drop | the outlaw's son (the note explains) |
+| auðstafir, dólgviðir | wealth-staves, battle-trees | men, fighting men |
+| vel skolot (skoloð) nióta (B. 8, 10) | well shall-you have-joy | May you have much joy of |
+| Giúka dóttir, Buðla dóttir | Giúki's daughter, Buðli's daughter | the same |
+| herglǫtuðr | host-destroyer | destroyer of armies |
+| Gothormr, Niflungar, Guðrúnarkviða, Atli | as in the Norse, nominative | the same |
+| Gotar / Rín | Goths / the Rhine | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

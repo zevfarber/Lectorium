@@ -145,7 +145,7 @@
    "seq": 8,
    "pages": "169–173",
    "cite": "chapters 12–13, pp. 169–173",
-   "words": 1448,
+   "words": 1377,
    "starts": "at the start of chapter 12 on p. 169",
    "ends": "at the end of chapter 13, just before chapter 14 on p. 173",
    "chapters": [
@@ -154,15 +154,18 @@
    ],
    "file": "volsunga-saga-08.json",
    "establish": true,
-   "status": "todo",
-   "after": "mágr hans í ǫndverðri fylkingu ok mestr hluti liðs hans."
+   "status": "published",
+   "after": "mágr hans í ǫndverðri fylkingu ok mestr hluti liðs hans.",
+   "name": "The queen in a servant’s clothes",
+   "closing": "Sigurðr mælti: “lát mik heyra!”",
+   "sha256": "c75fdb8383c79b1db5989dc1f27aa247b18f3905325e54317b76b5131c003fb3"
   },
   {
    "id": "volsunga-saga-09",
    "seq": 9,
    "pages": "173–176",
    "cite": "chapters 14–16, pp. 173–176",
-   "words": 905,
+   "words": 1002,
    "starts": "at the start of chapter 14 on p. 173",
    "ends": "at the end of chapter 16, just before chapter 17 on p. 176",
    "chapters": [
@@ -172,14 +175,18 @@
    ],
    "file": "volsunga-saga-09.json",
    "establish": true,
-   "status": "todo"
+   "status": "published",
+   "name": "The otter’s ransom and the mended sword",
+   "closing": "er þar fellu í þeiri orrostu.”",
+   "after": "Sigurðr mælti: “lát mik heyra!”",
+   "sha256": "085886f2018f9b03dbb333fdcbd99c41e111436dee2b83abe7823fa38ed64255"
   },
   {
    "id": "volsunga-saga-10",
    "seq": 10,
    "pages": "176–178",
    "cite": "chapter 17, pp. 176–178",
-   "words": 527,
+   "words": 643,
    "starts": "at the start of chapter 17 on p. 176",
    "ends": "at the end of chapter 17, just before chapter 18 on p. 178",
    "chapters": [
@@ -187,14 +194,18 @@
    ],
    "file": "volsunga-saga-10.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The voyage against Hundingr’s sons",
+   "closing": "ok ekki fellr oss þat ór minni.”",
+   "after": "er þar fellu í þeiri orrostu.”",
+   "sha256": "f67c20fccd79c4e96ff037924bb9295829ee497c950df4446b3793954141515f"
   },
   {
    "id": "volsunga-saga-11",
    "seq": 11,
    "pages": "178–181",
    "cite": "chapter 18, pp. 178–181",
-   "words": 1062,
+   "words": 927,
    "starts": "at the start of chapter 18 on p. 178",
    "ends": "at the end of chapter 18, just before chapter 19 on p. 181",
    "chapters": [
@@ -202,14 +213,18 @@
    ],
    "file": "volsunga-saga-11.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The dragon on the heath",
+   "closing": "þar er þik Hel hafi!” — ok þá deyr Fáfnir.",
+   "after": "ok ekki fellr oss þat ór minni.”",
+   "sha256": "5d7fdfb1523fa4aaf75782424fb1849f05258a4c98af14f61a8ceda5c02f2774"
   },
   {
    "id": "volsunga-saga-12",
    "seq": 12,
    "pages": "181–183",
    "cite": "chapter 19, pp. 181–183",
-   "words": 658,
+   "words": 621,
    "starts": "at the start of chapter 19 on p. 181",
    "ends": "at the end of chapter 19, just before chapter 20 on p. 183",
    "chapters": [
@@ -217,7 +232,11 @@
    ],
    "file": "volsunga-saga-12.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "What the birds said",
+   "closing": "ok rennr sjá hestr, sem lauss væri.",
+   "after": "þar er þik Hel hafi!” — ok þá deyr Fáfnir.",
+   "sha256": "53a7753dd417640a5a37d1b599a7dc14100b3d1c789228b299555a6e333cbee0"
   },
   {
    "id": "volsunga-saga-13",
@@ -232,7 +251,8 @@
    ],
    "file": "volsunga-saga-13.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok rennr sjá hestr, sem lauss væri."
   },
   {
    "id": "volsunga-saga-14",

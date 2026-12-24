@@ -238,3 +238,5 @@ House renderings added 2026-12-24 (no. 14 of Part V): Антипъ, Антипк
 House renderings added 2026-12-24 (no. 14 of Part V, part 2): подрядчикъ "contractor"; откупщикъ "tax-farmer", откупъ "tax-farm"; нечистая сила "the unclean power"; чертогонъ "chaser of devils"; барщина "labour dues"; вино (in a village tale) "vodka"; боярской дворъ "the boyar’s house"; прикащикъ on an estate "steward".
 
 House renderings added 2026-12-24 (no. 15 of Part V): землянка "earth hut"; въ жмурку играть "play blind man’s buff"; дѣушка (address) "girlie"; дѣ̀вица "maiden"; тяфъ-тяфъ-тяфъ "Yap, yap, yap"; шафурка "cur", шавчонка "mongrel"; Экая важность! "Is that all!".
+
+House renderings added 2026-12-24 (no. 16 of Part V, first telling): Морока "The Illusion"; бурлакъ "the barge-hauler"; полати "the sleeping-shelf"; берлога "den"; голодъ не тётка "hunger’s no kind aunt"; чорна немочь "plague take you" (`l` ‘black sickness’); Какая твоя! "Yours, indeed!"; ай да … "Bravo, …!".

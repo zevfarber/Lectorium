@@ -242,3 +242,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | cumala ocus banmogaid | slave-women and woman-slaves | slave-women and bondmaids |
 | cuir, glinni, ratha, trebairi | contracts, guarantees, bonds, sureties | contracts, guarantees, bonds, sureties |
 | ceist didiu (standing alone) | question then | that is the question, then |
+| popa (to Fergus) | master | master |
+| buanbach | buanbach | buanbach (left in Irish; a board game) |
+| fotalbéim, faebarbéim, muadalbéim | long-blow, edge-blow, middle-blow | long blow, edge-blow, middle-blow |
+| do duit i fecht sa | off to-you in time this | off with you now |
+| do choscur ocus do chommaidim | your trophy and your boasting | the trophy of you and the boast of you |
+| siabarda | devilish | devilish |
+| ar bith t'imdegla | because of your protecting | to protect you |
+| assec cona thasséc | restoring with its giving-back | with every restoring goes the giving back |

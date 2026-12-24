@@ -119,12 +119,13 @@ jobs:
               exit 0
             fi
             echo "push rejected on attempt $attempt — main moved under this run; rebasing onto it"
+            # wait BEFORE pulling, never between the pull and the push: main moves again during the wait
+            sleep $((attempt * 5))
             if ! git pull --rebase --autostash -X ours origin main; then
               git rebase --abort
               echo "REBASE FAILED — refusing to force. The audio is committed locally on the runner only."
               exit 1
             fi
-            sleep $((attempt * 5))
           done
           echo "could not push after 5 attempts — main is moving faster than this job can land."
           exit 1

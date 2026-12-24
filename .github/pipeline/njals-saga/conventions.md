@@ -140,6 +140,11 @@ Record: `../text-sources.json`.
 | lýsa vígi á hǫnd sér | declare the killing on hand to oneself (`l`); declare oneself the killer (`i`) |
 | vígamaðr | killing-man (`l`); killer, fighter (`i`) |
 | Akratunga | as in the Norse |
+| Lambason | Lambi's-son (`l`); son of Lambi (`i`) |
+| félagi | fellow (`l`); partner (`i`) |
+| feigr | death-bound (`l`); doomed to die, close to death (`i`) |
+| láta segja sér | let say to oneself (`l`); have it told to one (`i`) |
+| Hornafjǫrðr, Eyjafjǫll | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

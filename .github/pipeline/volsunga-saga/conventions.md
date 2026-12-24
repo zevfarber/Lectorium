@@ -121,5 +121,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | launmæli | secret-talk | secret talk |
 | heiptyrði, heiptarorð | hate-words | words of hate |
 | grimt ǫl | grim ale | cruel ale |
+| Gjúkungar (spoken to) | ye Gjúkungs | you sons of Gjúki |
+| skemmumær | bower-maid | maid |
+| harmtǫlur | grief-speeches | cries of grief |
+| goða reiði | gods' wrath | the anger of the gods |
+| hamingja | fortune | luck |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

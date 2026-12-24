@@ -93,3 +93,4 @@
 - 2026-12-24 · njals-saga-074 · published · 85 units, 99 new forms · chapter 129 · reviewed in two passes by one helper, not the drafter: small corrections (review.md) · validator PASS · no audio (paused)
 - 2026-12-24 · njals-saga-075 · published · 51 units, 77 new forms · chapter 130 (part 1 of 2) · reviewed in two passes by one helper, not the drafter: small corrections (review.md) · validator PASS · no audio (paused)
 - 2026-12-24 · njals-saga-076 · published · 45 units, 26 new forms · chapter 130 (part 2 of 2) · reviewed in two passes by one helper, not the drafter: small corrections (review.md) · validator PASS · no audio (paused)
+- 2026-12-24 · njals-saga-077 · published · 56 units, 31 new forms · chapter 131 · reviewed in two passes by one helper, not the drafter: small corrections (review.md) · validator PASS · no audio (paused)

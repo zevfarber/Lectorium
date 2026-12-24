@@ -557,6 +557,10 @@ Record: `../text-sources.json`.
 | et fremra / et øfra (of roads) | the more-forward / the upper (`l`); by the lower road / by the upper road (`i`) |
 | skeina | scratch |
 | heillaleysi | luck-lessness (`l`); luckless (`i`) |
+| brœðrungr | father's-brother's-son (`l`); cousin (`i`) |
+| taka upp bú | take up the farm (`l`); plunder the farm (`i`) |
+| almenningr | the general levy; kveðja upp almenning “call out” it |
+| Fiskivǫtn, Holt, Sandr (part 077, inland; not Lómagnúpssandr) | as in the Norse; explained in the note |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

@@ -666,3 +666,8 @@
 - «на болото» (p. 40): a mark like an acute stands clear above the а. It is left out as a speck, since every accent of that tale is a grave; the stress на́ болото is possible. Least certain sign of fomka-shut.
 - Settled on enlargements where the readers differed: «на̀мъ этотъ» (p. 41, accent kept), «шажкомъ» (footnote, p. 43), «вотъ и послали» (p. 47, the least certain letter of durachok).
 - Kept as printed: «Торговаться-торговаться» (p. 42), «сидитъ-не ворохнется» (p. 46, a hyphen for a dash), «здравствуй, купецъ!» without quotation marks (p. 43).
+
+## 2026-12-24 · fomka-shut (no. 8) published
+- Uncertain: «Торговаться-торговаться» (56) as a lively infinitive; the note says “may be”.
+- Not confirmed: the stress of живилка (marked uncertain).
+- General knowledge, not looked up: bladders as bags for liquids (48).

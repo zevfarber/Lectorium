@@ -729,3 +729,8 @@
 - Uncertain: шафурка (18), not in Dahl: sense from the context, stress a guess; the stress of ѣжою, гада, разбай, шавчонка, позадула; «въ ночь» (15), taken as ‘in the night’; «злой дѣ̀вицѣ живой не быть!» (30), taken as a doom.
 - Kept as printed: the bear’s speech is not closed (14), with a note.
 - General knowledge, not looked up: striking fire with steel and flint (3), the game with the bell (10), примакъ (37), other tales with the foretelling dog (17).
+
+## 2026-12-24 · moroka-a, -b (no. 16) established; moroka-a published
+- Least certain sign: a slanting stroke between о and в of «совсѣмъ» (p. 70, telling b), taken as a speck, not as the accent of «со̀всѣмъ»; both readers agree.
+- Uncertain: «напередъ сяду» (17), taken as ‘at the front’ (the note gives ‘first’ too); the stress of чорна and выбѣги, taken from чёрная and вы́бежать.
+- General knowledge, not looked up: tumbling over something as a way of changing shape in the tales (19).

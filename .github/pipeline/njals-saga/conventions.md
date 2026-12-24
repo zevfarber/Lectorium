@@ -312,6 +312,17 @@ Record: `../text-sources.json`.
 | Moddan, Melkólfr Skotakonungr | Moddan; Melkólfr, king of the Scots |
 | leggja at (at sea), atlaga | lay at, attack |
 | segja til sín | give one's name |
+| Sigurðr jarl, Hákon jarl | Sigurðr jarl, in his word order (`l`); Jarl Sigurðr (`i`) |
+| Þorfinnr hausakljúfr | Þorfinnr Skull-splitter |
+| Torf-Einarr, Eysteinn glumra | Torf-Einarr; Eysteinn Glumra |
+| Mœrr, Hrossey, Straumey, Katanes, Þrasvík, Dungalsgnípa, Mýræfi, Syðri-lǫnd, Dalir, Mǫn | as in the Norse; today's names in the note |
+| Péttlandsfjǫrðr | the-Péttland-fjord (`l`); Péttlandsfjǫrðr (`i`); the Pentland Firth in the note |
+| Skotar | the Scots |
+| sýslumaðr | steward |
+| forspár | foreseeing (`l`); having foresight (`i`) |
+| takaz á hendr | take on oneself |
+| koma í opna skjǫldu | come in open shields (`l`); come upon from behind (`i`) |
+| reka flóttann | drive the flight (`l`); pursue the fleeing men (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

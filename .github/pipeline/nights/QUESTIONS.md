@@ -5477,3 +5477,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: naẓẓartu, “I set to oversee” (P1662L20, note); the vowels of shabaṭtu, “I clung” (P1664L10).
 - No advisory: nothing is skipped and nobody is killed in this night.
 - Nothing waits on the owner.
+
+## PDF 1754–1761 (pp. 1732–1739, vol. 3 pp. 123–130, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened; the second reader knew beforehand only the numbers of the night labels, that there is no verse, and that P1739L10–L11 quote the Quran). A program compared them: 26 places differed. Seven were only the place of the shadda in الّا and follow the archive's spelling. The second reader settled the other 19 on enlarged crops of our scan beside the Toronto copy; there was no third reader.
+- The first reading was changed in five places besides الّا, all word spacing: P1732L18 فوجدالعجوز ومعهاالرغيفان, P1733L01 عليهاان, P1734L16 زوجهاذهب, P1737L17 الجاريةفقد closed up; P1736L18 ما لى apart.
+- The second reader had gone wrong at worn or broken dots, where the crops confirm the first: P1732L12 وزير, P1733L20 فقام, P1736L17 الجارية, P1738L07 قرية; and at P1739L17 ولدك (the join of the ل is broken in both copies, so it looks like والدك).
+- Likely misprints, kept as printed: P1732L16 تبيعها (تبيعهما); P1733L04 فأٰخذ (فآخذ is meant); P1734L21 الثالت (الثالث) and P1738L06 الزياث (الزيات), both looked at again in both copies; P1735L03 الراي without hamza; P1735L11 فاقاموا تلك الارض, without في; P1735L16 امسي (dots in both copies); P1732L05 دبرّه, the shadda between ر and ه.
+- Still open:
+  - P1734L13 رأيثَ: over the last letter both copies show an arched mark, perhaps three dots run together, and a fatha; رأيتَ is meant. The second reader had read رأيت.
+  - P1739L06 بالقذر: a small mark on top of the د in both copies, read by both readers as a dot; the sense wants بالقدر, as in L01–L02.
+  - P1733L05 واَجْعلهُ: the damma stands between ل and ه.
+  - P1734L06 لزوجته ما: printed without a gap, but with the final form of ه; written apart, since joined it would be another word.
+- Other words closed up in print stay joined, as P1732L18 عادالى, P1735L03 ذوالراي, P1735L09 توجهواالى, P1736L09 السعيدان, P1737L18 ايهاالملك.
+- The signature at the foot of p. 1738 (ظ) is not transcribed.
+- Nothing waits on the owner.

@@ -95,6 +95,12 @@ Record: `../text-sources.json`.
 | Þórðr skeggi | Þórðr Beard |
 | Víkinga-Kári | Viking-Kári |
 | Hof, Rangá, Keldur, Djúpárbakki, Mosfell, Tunga, Þjórsá | as in the Norse |
+| Hallvarðr hvíti | Hallvarðr the White |
+| Álof árbót | Álof Year's-Betterment |
+| Snæúlfr enn gamli | Snæúlfr the Old |
+| Austrvegr | the East-way (`l`); the Baltic (`i`) |
+| fara í hernað | go into raiding (`l`); go raiding (`i`) |
+| Arnarbœlisóss, Garðaríki, Bjarmaland, Túnsberg, Hísing | as in the Norse; today's names in the note |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

@@ -13,3 +13,4 @@
 - 2026-12-24 · kalila-020 · Two misprints corrected in the reading text (emend.json), each to be said in its note: 102.14 فتبصىر → فتبصر (the edition's own list); 104.15 تعصبنّيه → تغصبنّيه (ours: a dot too few).
 - 2026-12-24 · kalila-021 · One misprint corrected (ours): 109.13 يلتقت → يلتفت. Left alone though doubtful: 109.11 القوم, where النوم, "sleep", would suit better. Decided meanwhile: the print is
   kept, and the note says what it may have been.
+- 2026-12-24 · kalila-020 · 104.7 تامرنّ is printed with a shadda where the feminine plural wants تأمرن. Decided meanwhile: the shadda is kept (taʾmurunna) and the note says it may be a slip.

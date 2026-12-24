@@ -88,3 +88,5 @@ Settled in kalila-016: دستاوند Dastāwand · ميون Mayyūn (both vowel
 على باب الملك — "at the king's gate" · تكلّف — "take upon himself" · القرد — "the ape". Names in final ه (شنزبه, كليله, دمنه) take diptote endings on the ه: -u, -a, -a.
 Settled in kalila-018: وما مثل ذلك — “And what is the parable of that?” · الرعية — “the subjects” · الخوار — “bellowing” (lowing in `l`) · الامان — “assurance” · الثعلب — “the fox”.
 Settled in kalila-019: الناسك — “the ascetic” · الحجّام — “the barber” (cupper in `l`) · الاسكاف — “the cobbler” · وعل — “ibex” · الاحتيال — “contriving”.
+Settled in kalila-020: العلجوم — “the heron” · السرطان — “the crab” · الاسود — “the black snake” (black-snake in `l`) · اجمة — “reedy marsh” where it holds water · الحرمان, الفتنة, الهوى, الفظاظة, الزمان, الخرق —
+“deprivation, strife, passion, harshness, the times, ineptitude” · حلى — “jewellery” · غداء — “dinner” · القرعة — “the lot” · اراح من — “rid of” · جبّ — “well” · animals are “he” (the hare “she”).

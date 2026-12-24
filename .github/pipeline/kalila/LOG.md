@@ -31,3 +31,7 @@ was read in full once, not twice. Corrections said in the notes: 88.9, 92.7, 92.
 2026-12-24 · kalila-019 · PUBLISHED · de Sacy pp. 94–99.1 · 74 units, 382 new glossary entries, 14 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 4 medium and 10 low in the units, 5 medium and 10 low in the glossary; pass 2: 1 medium, 2 low; none in the Arabic. Not checked: any dictionary; the glossary and most notes were
 read in full once, not twice. Doubt stated in the notes: استقلّا (95.1), وتعرّف (95.9), وربطتك (95.15), عليه (98.2), ما كانت حالى (98.3). جذع for جدع kept (QUESTIONS.md).
+
+2026-12-24 · kalila-020 · PUBLISHED · de Sacy pp. 99.2–105.6 · 88 units, 441 new glossary entries, 41 broadened. Two drafters on disjoint halves and two separate reviewers, one per pass (strongest model); glossers
+on Sonnet (two slices). Pass 1: 4 medium and 20 low in the units; pass 2: 2 medium and 2 low in the units, 13 medium and 41 low in the glossary; none in the Arabic. Not checked: the page images again, any dictionary.
+Corrections said in the notes: 102.14 (the edition's list), 104.15 (ours). Doubt stated: يحرم (99.4), فافقؤها (100.9), سوا (102.7), وتكون (102.12), فتبصر (102.14), امنتنا (104.2), تامرنّ (104.7).

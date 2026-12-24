@@ -4998,3 +4998,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: tuwaṣṣilu, 'leads' (P1576L02; tūṣilu is as possible); fa-ʿaddā minhu, 'crossed it' (P1574L19); ʿanān al-samāʾ (P1575L16); the vowels of Mazraqān and Shamʿūn.
 - Read once against the page images; besides the misprints a few other places were zoomed.
 - Nothing waits on the owner. Night 522 (P1576L04) is next.
+
+## Four archive misreadings corrected (P1577–P1580, 2026-12-24, unattended)
+
+- Misreadings of our transcription, not misprints: P1577L05 وطربقها is وطريقها (one dot is lost in our copy); P1577L10 من البلاد is عن البلاد; P1578L09 وحْش is وحش (dirt, not a sukūn); P1580L11 داوُد is داؤد (a hamza). One helper found them on the 600 ppi scan and the second copy; the publisher looked at all four again in the second copy only.
+- The lines belong to Nights 522–524, not yet published when this was done.
+- Nothing waits on the owner.

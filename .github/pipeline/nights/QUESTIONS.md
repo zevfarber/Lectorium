@@ -4819,3 +4819,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - By the readers’ report many letters on pp. 1568–1569 are filled with ink and were read by shape and sense.
 - Words set without a visible gap are joined, as before (الامرببناء, العمودالذي, بهاثم, واحضروزراءه, قالواله, بهااحد, وامران, لايوجد, كفيدوله, الّاوقد, ثأرنامنه, ايهاالملك, السعيدان in P1565L16 and P1569L20, لايعلمهم, اننانخرج, وسارالملك, ومازال, واديقال, ولوكنتَ, وساربه, واتوابه, لابدّ, بمارأٰه, لايحصى, زاران, الوزيرغطرفان, عليناومعه, زاررجع, فكملواخمسة, فلمارأى, تستهزأبي, الّاضجة). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1567 are not transcribed.
 - Nothing waits on the owner.
+## Night 505 (P1541L03–P1542L19, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json), seen on the page images: P1541L07 يميتا, read يمينا; P1541L08 ترد, read قرد (zoomed at 510 ppi); P1542L15 بلاد, read بلادا.
+- Read once against the page images at 170 ppi; no word but ترد was zoomed.
+- Kept as printed: النمل … فقسمها (P1541L11, note); فمدّيده and يرفيها as one word.
+- Readings: وقطعه (P1541L18) qaṭṭaʿahu, 'dashed him to pieces'; لا تبعد (P1542L16) as a question, the note gives the statement.
+- Nothing waits on the owner. Night 506 (P1542L20) is next.

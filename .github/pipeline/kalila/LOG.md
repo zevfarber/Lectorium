@@ -69,3 +69,6 @@ word at a larger zoom, any dictionary; the glossary and most notes were read in 
 2026-12-24 · kalila-027 · PUBLISHED · de Sacy pp. 135.1–139.4 (first part of the chapter of the inquiry) · 55 units, 246 new glossary entries, 17 broadened. Drafted by one helper; both review passes by a
 second one (strongest model; no Sonnet glosser). Pass 1: 3 medium and 6 low in the units, 10 medium and 8 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any dictionary; words at a larger
 zoom except 136.4, 137.5, 138.2, 138.4; the glossary and most notes were read in full once, not twice. Doubt stated: فكان (136.4), ان اشدّ ما شهد (137.5), the joins of 137.15–138.3, معارهم (138.2), فاُدخلوا (138.4), علمهم (138.11).
+
+2026-12-24 · kalila-028 · ESTABLISHED · de Sacy pp. 139.5–144.13 · two blind readings from the page images; 99 lines compared, no difference; every page looked at once more (not letter by letter).
+029 begins in the middle of line 144.13 (pages in parts.json changed to match). Unsure: 142.14 دمنه (a dot taken as a speck). In emend.json: 141.15 (the edition's own list); ours, 141.9 حياتك for حيائك. No role on Sonnet.

@@ -16,8 +16,8 @@
 | kalila-025 | The sandpiper and the sea, and the death of the ox | de Sacy pp. 124–129 | published |
 | kalila-026 | The rogue and the simpleton, the iron-eating rats, and the lion’s regret | de Sacy pp. 129–134 | published |
 | kalila-027 | The leopard overhears, and Dimna is brought before the lion | de Sacy pp. 135–139 | published |
-| kalila-028 |  | de Sacy pp. 139–144 | todo |
-| kalila-029 |  | de Sacy pp. 145–149 | todo |
+| kalila-028 | The painter’s cloak, the quarrel with the lion’s mother, and Kalīla at the prison | de Sacy pp. 139–144 | established |
+| kalila-029 |  | de Sacy pp. 144–149 | todo |
 | kalila-030 |  | de Sacy pp. 150–154 | todo |
 | kalila-031 |  | de Sacy pp. 155–159 | todo |
 | kalila-032 |  | de Sacy pp. 160–164 | todo |

@@ -19,3 +19,7 @@ answer over the page to 99.1, so its pages are now 94–99 and 020 starts at 99.
 2026-12-24 · kalila-020, 021, 022 · ESTABLISHED · two blind readings each from the page images; 227 lines, 2 differences (109.13, 114.2), both settled on fresh crops, and a third reading of every
 page. The readers cut the parts at different places; settled at the ends of tales and speeches: 020 = 99.2–105.6, 021 = 105.6–109.14, 022 = 109.15–114.3 (pages in parts.json changed to match).
 Unsure: 100.5, 102.15, 103.5 جحر (form), 105.3 فاطّلع, 108.5 تنجح (form), 109.3 يثقل, 111.10 اكره. In emend.json: 102.14 (the edition's own list); ours, 104.15 تعصبنّيه for تغصبنّيه, 109.13 يلتقت for يلتفت.
+
+2026-12-24 · kalila-017 · PUBLISHED · de Sacy pp. 82–88 · 70 units, 449 new glossary entries, 12 broadened. Drafter and two review passes, by separate helpers on the strongest model (no Sonnet glosser);
+a last read-through before publishing. Pass 1: small corrections in 11 units, 14 gloss entries rewritten; pass 2: 5 units and 20 gloss entries (3 medium, the rest low), none in the Arabic.
+Not checked: 83.15 التى at a larger zoom, any dictionary. Doubt stated in the notes: يحطّ (84.1, 84.4), باكرم الشجر (85.6), 85.9–10, فرفقت after لو.

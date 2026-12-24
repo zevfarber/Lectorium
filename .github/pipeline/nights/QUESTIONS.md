@@ -4783,3 +4783,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1558L15 has no السعيد after الملك. P1556L21 أُأْمره has a small tail on its first alif.
 - Words set without a visible gap are joined, as before (السعيدان in P1552L17, P1555L02 and P1556L14, مختفيالنا, انكان, استتربه, ماجرى, بماجرى, بمارأٰه, مغرمابي, مادمت, فلمارأت, لاقالت, ومازال, ومازالوا, يأتوابخيمة, ففعلواماامرهم, تريدان). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1559 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 502 (P1535L09–P1537L05, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- No misprint found. Read once through against the page images at 170 ppi; no word was zoomed.
+- Kept as printed: مايكلّ, فمارأوا, بمارأوه, بدلي, اتواالى, لمارأوا, ومافعل as one word; the dotted ي of علي (P1535L15).
+- صوان is read ṣawānin, 'trays'; قطعوا is read qaṭṭaʿū.
+- The Queen breaks in at P1536L12 and from P1536L14 tells the young man's story herself; the quotation marks follow this, also in the next nights.
+- Notes: the locusts of Qurʾān 54:7 were checked. A note on the servants' posture was not found in a source and is left out.
+- Nothing waits on the owner. Night 503 (P1537L06) is next.

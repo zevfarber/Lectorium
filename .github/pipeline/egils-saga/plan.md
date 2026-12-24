@@ -4,10 +4,10 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| egils-saga-001 |  | chapters 1–3, pp. 1–10 | todo |
-| egils-saga-002 |  | chapters 4–5, pp. 10–18 | todo |
-| egils-saga-003 |  | chapters 6–7, pp. 18–25 | todo |
-| egils-saga-004 |  | chapter 8, pp. 25–29 | todo |
+| egils-saga-001 | Kveldúlfr and his sons | chapters 1–3, pp. 1–10 | established |
+| egils-saga-002 | King Haraldr takes the land | chapters 4–5, pp. 10–18 | established |
+| egils-saga-003 | Þórólfr chooses the king | chapters 6–7, pp. 18–25 | established |
+| egils-saga-004 | Þórólfr at the king’s court | chapter 8, pp. 25–29 | established |
 | egils-saga-005 |  | chapter 9, pp. 29–35 | todo |
 | egils-saga-006 |  | chapters 10–11, pp. 35–39 | todo |
 | egils-saga-007 |  | chapter 12, pp. 39–43 | todo |

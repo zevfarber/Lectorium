@@ -21,7 +21,10 @@
    "group": "The Saga",
    "file": "egils-saga-001.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kveldúlfr and his sons",
+   "closing": "en Kveldúlfr sat heima at búm sínum.",
+   "sha256": "8f1d94e8ac07128367956b193fd30c0cbff30917602e7fce8aa2915ad6803529"
   },
   {
    "id": "egils-saga-002",
@@ -38,7 +41,11 @@
    "group": "The Saga",
    "file": "egils-saga-002.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "King Haraldr takes the land",
+   "closing": "bjóz hann at fara norðr til Þrándheims.",
+   "after": "en Kveldúlfr sat heima at búm sínum.",
+   "sha256": "1c630ff02faa39f7e6eda3a66b9aa60d2be2f53f69fba9537d47eee342e870e7"
   },
   {
    "id": "egils-saga-003",
@@ -55,7 +62,11 @@
    "group": "The Saga",
    "file": "egils-saga-003.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þórólfr chooses the king",
+   "closing": "skyldi þá Bárðr sœkja norðr þangat ráðit.",
+   "after": "bjóz hann at fara norðr til Þrándheims.",
+   "sha256": "28da187a94851c56088abafb8aea7ffc1c80a4061a7e5ddf4805a6d5e7d02bf4"
   },
   {
    "id": "egils-saga-004",
@@ -71,7 +82,11 @@
    "group": "The Saga",
    "file": "egils-saga-004.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þórólfr at the king’s court",
+   "closing": "Þórólfr var með konungi ok hafði þar virðingar miklar.",
+   "after": "skyldi þá Bárðr sœkja norðr þangat ráðit.",
+   "sha256": "82e5f1315ab745c22230c88a4520b502dc7a9ec42e45057f020a3af5feff6182"
   },
   {
    "id": "egils-saga-005",
@@ -87,7 +102,8 @@
    "group": "The Saga",
    "file": "egils-saga-005.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Þórólfr var með konungi ok hafði þar virðingar miklar."
   },
   {
    "id": "egils-saga-006",

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Two voices, same pins: does a cheaper voice say the sounds as well? (2026-12-24, Old Norse)
+"""Several voices, same pins: which one says the sounds best? (2026-12-24, Old Norse)
 
 Takes a random sample of lines that already have clips in the current voice, synthesizes the same SSML in the
-other voice, and scores both against the pins with two phone recognizers (phoneme_check.py's broad classes).
+other voices, and scores them all against the pins with two phone recognizers (phoneme_check.py's broad classes).
 Lines whose recorded request differs from today's pins are left out. Writes OUT/trial.json and the new clips.
 
-Usage: python3 voice_trial.py --lang "Old Norse" --voice de-DE-Wavenet-B --stories a,b --sample 30 --out DIR
+Usage: python3 voice_trial.py --lang "Old Norse" --voice en-US-Wavenet-D,is-IS-Wavenet-B --stories a,b --sample 30 --out DIR
 Env: GOOGLE_TTS_KEY
 """
 import argparse, collections, json, os, random, statistics, sys
@@ -16,6 +16,26 @@ import phoneme_check as P                       # noqa: E402
 import build_pinned as BP                       # noqa: E402
 
 MODELS = ["facebook/wav2vec2-xlsr-53-espeak-cv-ft", "facebook/wav2vec2-lv-60-espeak-cv-ft"]
+
+
+def pairs(ref, hyp):
+    """(wanted sound, heard sound) for each wanted sound, "-" when it is missing."""
+    n, m = len(ref), len(hyp)
+    D = [[i + j if not i * j else 0 for j in range(m + 1)] for i in range(n + 1)]
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            D[i][j] = min(D[i - 1][j - 1] + (ref[i - 1] != hyp[j - 1]), D[i - 1][j] + 1, D[i][j - 1] + 1)
+    out, i, j = [], n, m
+    while i:
+        if j and D[i][j] == D[i - 1][j - 1] + (ref[i - 1] != hyp[j - 1]):
+            out.append((ref[i - 1], hyp[j - 1]))
+            i, j = i - 1, j - 1
+        elif D[i][j] == D[i - 1][j] + 1:
+            out.append((ref[i - 1], "-"))
+            i -= 1
+        else:
+            j -= 1
+    return out
 
 
 def main():
@@ -36,39 +56,47 @@ def main():
                 pool.append((sid, i, x))
     random.Random(11).shuffle(pool)
     os.makedirs(a.out, exist_ok=True)
-    rows, sent = [], 0
+    rows, sent, voices = [], 0, a.voice.split(",")
     for sid, i, x in pool[:a.sample]:
-        mp3 = os.path.join(a.out, "%s-%d.mp3" % (sid, i))
-        open(mp3, "wb").write(BP.synth_input(x, dict(cfg, voice=a.voice), os.environ["GOOGLE_TTS_KEY"]))
-        sent += BP.input_cost(x)
         rows.append({"clip": "%s/%d" % (sid, i), "pins": P.request_words(x["ssml"]),
-                     "files": {"current": "audio/%s/%d.mp3" % (sid, i), "trial": mp3}, "scores": {}})
+                     "files": {"current": "audio/%s/%d.mp3" % (sid, i)}, "scores": {}, "input": x})
+    for v in list(voices):
+        try:
+            for n, r in enumerate(rows):
+                mp3 = os.path.join(a.out, "%s-%s.mp3" % (v, r["clip"].replace("/", "-")))
+                c = dict(cfg, voice=v, lang="-".join(v.split("-")[:2]))
+                open(mp3, "wb").write(BP.synth_input(r["input"], c, os.environ["GOOGLE_TTS_KEY"]))
+                sent += BP.input_cost(r["input"])
+                r["files"][v] = mp3
+        except Exception as e:  # noqa: BLE001
+            print("%s refused: %s" % (v, str(e)[:300]))
+            voices.remove(v)
+            for r in rows:
+                r["files"].pop(v, None)
     print("characters sent: %d" % sent)
     for model in MODELS:
         P.MODEL = model
         L = P.Listener()
-        wrong = {"current": collections.Counter(), "trial": collections.Counter()}
-        for r in rows:
-            for tag, f in r["files"].items():
-                heard = L.hear(f)
-                fl, _ = P.flagged_words(r["pins"], heard, a.lang)
-                r["scores"].setdefault(model, {})[tag] = {"err": P.score(r["pins"], heard)[0], "heard": heard,
-                                                          "flagged": [r["pins"][k] for k in fl]}
-                wrong[tag].update(r["pins"][k] for k in fl)
-        cur = [r["scores"][model]["current"]["err"] for r in rows]
-        new = [r["scores"][model]["trial"]["err"] for r in rows]
         print("== %s, %d lines, %d words" % (model, len(rows), sum(len(r["pins"]) for r in rows)))
-        print("sounds heard as intended: current %.1f%%  trial %.1f%%" % (100 - 100 * statistics.mean(cur), 100 - 100 * statistics.mean(new)))
-        print("lines where the trial is better / worse / same: %d / %d / %d" % (
-            sum(n < c - .01 for c, n in zip(cur, new)), sum(n > c + .01 for c, n in zip(cur, new)),
-            sum(abs(n - c) <= .01 for c, n in zip(cur, new))))
-        for tag in wrong:
-            print("words clearly misheard, %s: %d  %s" % (tag, sum(wrong[tag].values()), wrong[tag].most_common(12)))
-        worst = sorted(rows, key=lambda r: r["scores"][model]["current"]["err"] - r["scores"][model]["trial"]["err"])[:4]
-        for r in worst:
-            print("  %s\n    pins    %s" % (r["clip"], " ".join(r["pins"])))
-            for tag in ("current", "trial"):
-                print("    %-7s %.2f %s" % (tag, r["scores"][model][tag]["err"], r["scores"][model][tag]["heard"]))
+        for tag in ["current"] + voices:
+            errs, wrong, sounds = [], collections.Counter(), collections.defaultdict(collections.Counter)
+            for r in rows:
+                heard = L.hear(r["files"][tag])
+                fl, _ = P.flagged_words(r["pins"], heard, a.lang)
+                err = P.score(r["pins"], heard)[0]
+                r["scores"].setdefault(model, {})[tag] = {"err": err, "heard": heard,
+                                                          "flagged": [r["pins"][k] for k in fl]}
+                errs.append(err)
+                wrong.update(r["pins"][k] for k in fl)
+                for x, y in pairs(P.broad(" ".join(r["pins"])), P.broad(heard)):
+                    sounds[x][y] += 1
+            print("%s: %.1f%% of sounds as intended; words clearly misheard %d %s" % (
+                tag, 100 - 100 * statistics.mean(errs), sum(wrong.values()), wrong.most_common(8)))
+            print("   " + "; ".join("%s %d%% (%s)" % (x, 100 * c[x] / sum(c.values()),
+                                    " ".join("%s:%d" % y for y in c.most_common(3)))
+                                    for x, c in sorted(sounds.items()) if sum(c.values()) >= 25))
+            print("   first line heard: " + rows[0]["scores"][model][tag]["heard"])
+    print("pins of the first line: " + " ".join(rows[0]["pins"]))
     json.dump(rows, open(os.path.join(a.out, "trial.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

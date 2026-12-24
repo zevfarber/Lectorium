@@ -1,8 +1,8 @@
 name: Voice trial
 
-# Scores a cheaper voice against the current one on a small sample (.github/listen/voice_trial.py).
+# Scores other voices against the current one on a small sample (.github/listen/voice_trial.py).
 # Runs only when the script or this file changes on a claude/ branch, or by hand. Sends about 35,000
-# characters to Google (under US$0.20 on WaveNet), which the monthly count does not include.
+# characters a voice to Google (about US$0.15 each on WaveNet), which the monthly count does not include.
 
 on:
   push:
@@ -42,7 +42,7 @@ jobs:
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
         run: >
-          python3 .github/listen/voice_trial.py --lang "Old Norse" --voice de-DE-Wavenet-B
+          python3 .github/listen/voice_trial.py --lang "Old Norse" --voice en-US-Wavenet-D,en-GB-Wavenet-B,is-IS-Wavenet-B
           --stories havamal-gestathattr,havamal-odins-doemi --sample 30 --out out
       - uses: actions/upload-artifact@v4
         with:

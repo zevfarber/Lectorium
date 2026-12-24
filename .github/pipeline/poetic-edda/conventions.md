@@ -185,6 +185,10 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | dylia mun(k) þik eigi, dóttir Grímil(l)dar (Atlam. 80, 91) | hide-from will-I you not, (the) daughter of-Grímhildr | will not hide it from you; Grímhildr's daughter |
 | sem þú sízt skyldir (Atlam. 82, 85) | as you least should | as you least of all should have done |
 | Hniflungr | Hniflung | the young Hniflung |
+| Lýgr þú nú (Atlam. 97, 102) | Lie you now | Now you are lying |
+| hersir | chieftain | chieftain |
+| inn húnski (Atlam. 100) | the Hunnish-man | the man of the Huns |
+| þrámæli | defiant-talk | defiant words |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

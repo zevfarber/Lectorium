@@ -41,6 +41,14 @@ Record: `../text-sources.json`.
 | Óláfr feilan | Óláfr Feilan (probably Celtic, sense uncertain) |
 | Torf-Einarr | Torf-Einarr (note: “Turf-”) |
 | Gǫtuskeggjar | the Gǫtuskeggjar (left; the note explains) |
+| Ásbjǫrn auðgi | Ásbjǫrn the Rich |
+| Miðfjarðar-Skeggi | Skeggi of Miðfjǫrðr |
+| Illugi enn svarti | Illugi the Black |
+| Gunnlaugr ormstunga | Gunnlaugr Snake-Tongue |
+| Dala-Álfr, Álfr í Dǫlum | Álfr of the Dales (`l` Dala-Álfr where the text has it) |
+| Þorsteinn surtr enn spaki | Þorsteinn Surtr the Wise |
+| Úlfr enn skjálgi | Úlfr the Squinting (`l`); the Squinter (`i`) |
+| Gilsbekkingar, Reyknesingar, Hǫfðamenn | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -69,5 +77,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | setja bú saman | set house together | set up house |
 | við tíunda mann | with a-tenth man | with nine others |
 | enn mesti (+ noun) | the most … | a very great … |
+| landnám | land-taking | settlement |
+| merkismaðr | man-of-mark | distinguished man |
+| kynsæll | kin-blessed | (one) of whom good people came |
+| þræll / lausingi | slave / freedman | slave / freedman |
+| telja kyn til | count kin to | trace one's family back to |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -211,8 +211,11 @@
    ],
    "file": "grettis-saga-011.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok var fátalaðr lengstum."
+   "status": "established",
+   "after": "ok var fátalaðr lengstum.",
+   "name": "The ball game on the ice",
+   "closing": "ekki til sundrþykkis fleira.",
+   "sha256": "1bbd87058832dbcba93c6b97c23f437bec5362a530165190214b411fedfc42f0"
   },
   {
    "id": "grettis-saga-012",
@@ -227,7 +230,11 @@
    ],
    "file": "grettis-saga-012.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The lost food bag",
+   "closing": "hann óeirðarmann verða mundu.",
+   "after": "ekki til sundrþykkis fleira.",
+   "sha256": "b7335f96a7dfbed7af3939188d7a35b00d3ea1e73ac27913e53e0d09c835ea6d"
   },
   {
    "id": "grettis-saga-013",
@@ -242,20 +249,28 @@
    ],
    "file": "grettis-saga-013.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A sword from his mother",
+   "closing": "þótt fyrst sé eigi allfǫgr.”",
+   "after": "hann óeirðarmann verða mundu.",
+   "sha256": "36eb1aca2e02e5764b4e1ce4175d30684af43765e9bd4e6140f72555f1443f0e"
   },
   {
    "id": "grettis-saga-014",
    "seq": 14,
-   "pages": "57–62",
-   "cite": "chapter 17 (part 2 of 2), pp. 57–62",
+   "pages": "58–62",
+   "cite": "chapter 17 (part 2 of 2), pp. 58–62",
    "words": 784,
    "starts": "right after the previous part, at the next numbered sentence of chapter 17 (about p. 57)",
    "ends": "at the end of chapter 17, just before chapter 18 on p. 62",
    "chapters": [],
    "file": "grettis-saga-014.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The leaking ship",
+   "closing": "þar var ok lends manns ból.",
+   "after": "þótt fyrst sé eigi allfǫgr.”",
+   "sha256": "6fbe33e7f6ba7a8ab60b5ad9bc0e833a52fa6465ac5951d7c0c8bd751a4b3621"
   },
   {
    "id": "grettis-saga-015",
@@ -270,13 +285,17 @@
    ],
    "file": "grettis-saga-015.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The mound on the headland",
+   "closing": "ekki bar fleira til frásagna.",
+   "after": "þar var ok lends manns ból.",
+   "sha256": "d8cb805b9f75d43146cddf794a7c9fe5ee1636f699efa97fc17d1deb8e551721"
   },
   {
    "id": "grettis-saga-016",
    "seq": 16,
-   "pages": "68–74",
-   "cite": "chapter 19 (part 1 of 2), pp. 68–74",
+   "pages": "68–75",
+   "cite": "chapter 19 (part 1 of 2), pp. 68–75",
    "words": 1280,
    "starts": "at the start of chapter 19 on p. 68",
    "ends": "in the middle of chapter 19: at the end of the last numbered sentence that begins on p. 74 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -285,20 +304,25 @@
    ],
    "file": "grettis-saga-016.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Berserks at Yule",
+   "closing": "rekr aptr húsit ok setr lás fyrir.",
+   "after": "ekki bar fleira til frásagna.",
+   "sha256": "20dbf0371c7e08a8d228d0d330ab6999621ec130f55cd66386e434b3af6d5085"
   },
   {
    "id": "grettis-saga-017",
    "seq": 17,
-   "pages": "74–79",
-   "cite": "chapter 19 (part 2 of 2), pp. 74–79",
+   "pages": "75–79",
+   "cite": "chapter 19 (part 2 of 2), pp. 75–79",
    "words": 1280,
    "starts": "right after the previous part, at the next numbered sentence of chapter 19 (about p. 74)",
    "ends": "at the end of chapter 19, just before chapter 20 on p. 79",
    "chapters": [],
    "file": "grettis-saga-017.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "rekr aptr húsit ok setr lás fyrir."
   },
   {
    "id": "grettis-saga-018",

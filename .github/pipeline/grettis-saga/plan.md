@@ -14,13 +14,13 @@
 | grettis-saga-008 | The whale at Rifsker | chapter 12, pp. 29–34 | published |
 | grettis-saga-009 | Ásmundr Grey-Locks | chapter 13, pp. 35–38 | published |
 | grettis-saga-010 | Grettir as a boy | chapter 14, pp. 38–46 | published |
-| grettis-saga-011 |  | chapter 15, pp. 46–48 | todo |
-| grettis-saga-012 |  | chapter 16, pp. 48–53 | todo |
-| grettis-saga-013 |  | chapter 17 (part 1 of 2), pp. 53–57 | todo |
-| grettis-saga-014 |  | chapter 17 (part 2 of 2), pp. 57–62 | todo |
-| grettis-saga-015 |  | chapter 18, pp. 62–68 | todo |
-| grettis-saga-016 |  | chapter 19 (part 1 of 2), pp. 68–74 | todo |
-| grettis-saga-017 |  | chapter 19 (part 2 of 2), pp. 74–79 | todo |
+| grettis-saga-011 | The ball game on the ice | chapter 15, pp. 46–48 | established |
+| grettis-saga-012 | The lost food bag | chapter 16, pp. 48–53 | established |
+| grettis-saga-013 | A sword from his mother | chapter 17 (part 1 of 2), pp. 53–57 | established |
+| grettis-saga-014 | The leaking ship | chapter 17 (part 2 of 2), pp. 58–62 | established |
+| grettis-saga-015 | The mound on the headland | chapter 18, pp. 62–68 | established |
+| grettis-saga-016 | Berserks at Yule | chapter 19 (part 1 of 2), pp. 68–75 | established |
+| grettis-saga-017 |  | chapter 19 (part 2 of 2), pp. 75–79 | todo |
 | grettis-saga-018 |  | chapter 20, pp. 79–82 | todo |
 | grettis-saga-019 |  | chapter 21, pp. 82–88 | todo |
 | grettis-saga-020 |  | chapters 22–23, pp. 88–93 | todo |

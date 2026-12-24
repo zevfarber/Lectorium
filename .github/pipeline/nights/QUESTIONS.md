@@ -4525,6 +4525,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and named in the note: verse بِالْطَّبِيْبِ, سَفُوْحِ, وَلِا, سِرُّ, يُدْرَكَ, فَكَيْفُ, اَحْكَمُ; prose علي (P1482L10), joined السعيدان, يارب.
 - Nothing waits on the owner. Night 479 (from P1482L20) is next.
 
+## Night 479 (P1482L20–P1486L04, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), both seen again on the scan: P1483L20 قادفعهن, read فادفعهن; P1486L02 حزيرة, read جزيرة.
+- Doubtful, kept with a note: P1483L13 في وجه مشرق (ذي وجه or في وجهه). Kept as printed and named in the notes: verse تَعبَا, سِرَّا, كَدَرٍ, وَصُدْ وَصِلِ, سِوَىَ, قَوَامٌ, تَجْزِعَنَّ, مِنْ الْبِعَادِ, الْمُلّكِ.
+- `title` is that of the second tale, the only one whole in this night (running title of p. 574); `part` names all three. The Israelite tale is ‘The Pious Israelite’s Son’: keep the name in Nights 480–481.
+- Our readings: in the first poem God’s answer starts at ‘The money belonged’; in the second the lover turns to God at ‘If passion has made’, and P1484L21 and P1485L01 are translated as they stand, though the sense is hard.
+- The likeness to the Midrash of the Ten Commandments was checked in an encyclopaedia article and a retelling only; the Hebrew was not opened. From general knowledge: the belief in a fixed number of hidden saints, the debtor’s oath, the Sufi senses of maqām and ḥuẓūẓ, the metres.
+- The source line of Night 478 lacks the clause on misprints that the other nights have; not changed.
+- Nothing waits on the owner. Night 480 (from P1486L05) is next.
+
 ## PDF 1504–1515 (pp. 1482–1493, transcribed 2026-12-23, unattended)
 - PDF 1510–1511 (vol. 2 pp. 578–579, archive pp. 1488–1489) are placeholders and have no lines. Ten real pages were taken in this run, because two readers had already read that far. The gap falls inside Night 481 (P1487L18–P1490L13): the end of the Israelite’s family story and the heading and opening of Abū al-Ḥasan and the leper are lost. The next label printed is 482, so no label is missing and `LOST_OPENINGS` stays as it is. The night is published with the gap marked after P1487L22 (publish-runbook, last section).
 - Likely misprints, kept as printed, for the publishing runs to weigh: P1482L07 وارِدَ (وارد); P1483L04 تَعبَا (تَعِبَا); P1483L13 في وجه (ذي وجه or في وجهه); P1483L20 قادفعهن (فادفعهن); P1485L01 وَصِلِ (وَصِلْ); P1485L02 سِوَىَ (سِوَى); P1485L18 تَجْزِعَنَّ (تَجْزَعَنَّ); P1485L19 الْمُلّكِ (الْمُلْكِ); P1486L02 حزيرة (جزيرة); P1486L06 خرجا (خرج); P1487L06 مَنَ (مَنْ); P1487L09 وكلّه (وكّله); P1487L12 تحق (تحف); P1487L15 عقاتير (عقاقير); P1487L21 الي (الى); P1490L13 فسكثت (فسكتت); P1490L18 حرمته (حرمت); P1490L22 بُلطْفٍ (بِلُطْفٍ); P1492L02 الْفَقِيْرُ (الْفَقِيْرِ), تَبْتُّلٌ (تَبَتُّلٌ); P1492L03 تَتَزَيَّنَ (تَتَزَيَّنُ); P1492L04 وَدُمُوْعُهَ (وَدُمُوْعُهُ); P1492L05 فَاَلِيْسُهُ (فَاَنِيْسُهُ); P1492L07 وَبفَضْلِةِ (وَبِفَضْلِهِ); P1492L09 الْمُشْفقَ (الْمُشْفِقُ); P1492L11 الْاَوْزَارْ (الْاَوْزَارُ); P1492L15 الْاَقُدَارُ (الْاَقْدَارُ); P1492L16 وَتَرَاج (وَتُرَاح); P1492L17 الْوَاحُدِ (الْوَاحِدُ).

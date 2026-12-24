@@ -502,6 +502,12 @@ Record: `../text-sources.json`.
 | silkihlað | silk band |
 | bónleiðr | prayer-weary (`l`); tired of begging (`i`) |
 | Búit arki at auðnu | Let things go as fate will have them |
+| Rangæingadómr | the Rangæingar's-court (`l`); the court of the Rangá people (`i`) |
+| gerðarmaðr | making-man (`l`); arbitrator (`i`) |
+| dómendr | judges (also of the arbitrators) |
+| Digr-Ketill | Digr-Ketill (“Stout Ketill”; the note explains) |
+| einmælt | one-spoken (`l`); agreed by everyone (`i`) |
+| láta af hǫndum | let from hands (`l`); give up (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

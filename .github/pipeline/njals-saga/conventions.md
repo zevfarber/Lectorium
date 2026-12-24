@@ -334,6 +334,13 @@ Record: `../text-sources.json`.
 | leiga (for a passage) | hire (`l`); fare (`i`) |
 | fífla | beguile (`l`); seduce (`i`) |
 | Breiðdalr, Gautavík, Agðanes | as in the Norse; explained in the note |
+| goðahús | gods'-house (`l`); temple (`i`) |
+| Þorgerðr Hǫlgabrúðr | Þorgerðr Hǫlgi's-Bride (`l`); Þorgerðr, Hǫlgi's Bride (`i`) |
+| Irpa | Irpa |
+| til ólífis | to un-life (`l`); mortally (`i`) |
+| Valhǫll | Valhalla |
+| langskip / kaupskip | longship / trading-ship (`l`), merchant ship (`i`) |
+| henda reiður á | take heed on (`l`); take notice of (`i`) |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

@@ -44,6 +44,12 @@ Record: `../text-sources.json`.
 | taka við e-m báðum hǫndum | take with someone with both hands (`l`); receive with open arms (`i`) |
 | fylgja | fetch (attendant spirit) |
 | Reykjanes, Ljótárdalr, Selárdalr, Breiðafjarðardalir | as in the Norse |
+| Þórarinn Ragabróðir | Þórarinn Ragi's-Brother (`l`); Ragi's Brother (`i`) |
+| Óleifr hjalti | Óleifr Hjalti (perhaps "the Shetlander"; not translated) |
+| lǫgsaga / lǫgmaðr | law-speaking / lawman (`l`); lawspeaker / man of law (`i`) |
+| skǫrungr | woman (man) of mark (`l`); woman of spirit, outstanding (`i`) |
+| falla óheilagr | fall un-holy (`l`); be killed with no payment due (`i`) |
+| Varmalœkr, Engey, Laugarnes, Borgarfjǫrðr | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

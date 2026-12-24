@@ -641,3 +641,10 @@
 - Not confirmed: the stress of Каныга, Лыга, лежняхъ and побѣгли (marked uncertain in the glossary).
 - For the voice, when audio resumes: `say` has no accents, so listen for the printed stresses «вперѐди» (unit 11), «подхо̀де» (12), «поза̀ди» (17). «с..... сынъ» (25) has one bare letter.
 - General knowledge, not looked up: who N. I. Vtorov was (30), ф for хв in southern speech (4).
+
+## 2026-12-24 · shut (no. 7) established
+- Split decided meanwhile: -1 (to «поѣхалъ.», p. 37) and -2 (from «Вотъ ѣдётъ шутъ», p. 37), at a paragraph end of the print.
+- Corrected as a misprint: «епускай, братъ» (p. 39), for «спускай, братъ». The first letter is a closed е on the enlargement; one of the two readers took it for с. It is the least certain letter of the tale.
+- Decided on enlargements: no accent on «ѣхать» (p. 34, a stroke fused with the а; the least certain sign), «пятой» (p. 38, a thin hair) or «доплелись».
+- Kept as printed: the dialect letters in italics are listed in the headers of the source files; letters in round brackets are the print’s own; «чево-жо», «што» and «ево» beside «чего» and «что».
+- English titles “The Jester (part 1, 2)” are provisional.

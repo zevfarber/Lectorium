@@ -84,3 +84,6 @@ Doubt stated: خاسر النفس (145.2), سيّدكم (145.9), واحذروا 
 2026-12-24 · kalila-030 · PUBLISHED · de Sacy pp. 150.4–155.5 · 64 units, 316 new glossary entries, 19 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet glosser).
 Pass 1: 4 medium and 9 low in the units, 12 medium and 7 low in the glossary; pass 2: 1 medium (a helping vowel in our vocalisation, unit 16) and 1 low. Not checked: any dictionary; words at a larger zoom except 151.9 and 154.14; the glossary and the notes were read in full once, not twice.
 Doubt stated: the vowels of شعهر and روزبه, وقالوا وقال (151.2), القيام (151.5), الدفع بالمظلومين (153.6), three days (153.8), قبح (154.3), من اهله (154.11), وبخطائها (154.14), إنّك (155.1).
+2026-12-24 · kalila-031 · PUBLISHED · de Sacy pp. 155.5–159.7 (end of the chapter) · 48 units, 247 new glossary entries, 17 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet glosser).
+Pass 1: 1 medium and 9 low in the units, 8 medium and 10 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any dictionary; words at a larger zoom except seven lines; the glossary and the notes were read in full once, not twice.
+Doubt stated: a question without a sign (157.6), للاسد (157.13), تزيين (158.7), اخطئ (158.11), لا يوجب (159.2).

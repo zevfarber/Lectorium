@@ -44,6 +44,8 @@ Record: `../text-sources.json`.
 | Helgi enn magri | Helgi the Lean |
 | Vígbjóðr, Vestmarr | Vígbjóðr, Vestmarr (Hebridean vikings) |
 | Bót | Bót (note: Bute) |
+| Bjarni enn spaki | Bjarni the Wise |
+| Hrútafjǫrðr, Súgandafjǫrðr, Skálavík, Stigi, Eyrar, Gnúpverjahreppr, Þverá, Kálfá, Bálkastaðir, Ófeigsstaðir, Steinsholt, Skaptaholt, Þrándarholt, Hjalli | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
 
@@ -72,3 +74,8 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | ganga vel fram | go well forward | fight well |
 | ráða til uppgǫngu | turn to going-up | make to board |
 | rannsaka valinn | search the-slain | search the fallen |
+| nema land | take land | take land |
+| fara út, koma út | go out, come out | go to, come to land in (Iceland) |
+| eitt gengr yfir þá báða | one goes over them both | the same thing happens to them both |
+| goði | goði | goði (note once: chieftain-priest) |
+| heita (+ dat.) | promise | promise |

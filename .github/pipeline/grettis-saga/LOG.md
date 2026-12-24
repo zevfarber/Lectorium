@@ -5,3 +5,4 @@
 - 2026-12-24 · grettis-saga-001 · published · 38 units; drafted by one helper, reviewed by another in two passes against pp. 1–5; background intro corrected (date, years of outlawry); editions.html line added; six LEXICON entries
 - 2026-12-24 · grettis-saga-002 · published · 44 units; drafted by one helper, reviewed by another in two passes against pp. 5–9; four LEXICON entries
 - 2026-12-24 · grettis-saga-003 · published · 42 units; drafted by one helper, reviewed by another in two passes against pp. 9–12 (the reviewer had seen the draft's English first, so no independent translation; see review.md); two LEXICON entries
+- 2026-12-24 · grettis-saga-004 · published · 36 units; drafted by one helper, reviewed by another in two passes against pp. 12–16 (own translation made first for units 24–35 only; see review.md); three LEXICON entries

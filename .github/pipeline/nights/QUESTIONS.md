@@ -5185,3 +5185,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Small raised strokes in both copies, taken as loose type and left out: P1620L03 عملت, P1623L14 طولها, P1624L21 ولا.
 - The signature ت at the foot of p. 1626 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 538 (P1616L03–P1618L20, published 2026-12-24, unattended)
+- **Drafted, glossed and reviewed by one helper**, the review as a separate pass after the draft. No second person read it. The helper looked at the three pages on our scan, and at their lower halves only on the Toronto copy.
+- Five misprints corrected (`emend.json`): P1616L11 ياشيدي, P1616L15 الجمال and تؤاخدني, P1616L21 المنكا, P1617L21 يِالسِّيَادَةِ (verse).
+- The transcribing run's list gives الجمال as P1616L14; it stands in P1616L15.
+- P1618L16 رسيت: two dots are clear in our copy, the Toronto copy shows one (رسبت, 'sank, settled'). Kept, with a note.
+- P1617L17 أٰثار may be meant for اثاث, 'furnishings'. Kept, with a note.
+- P1616L14 الابَيات: the printed fatḥa stands over the ب in our copy only and is not in the Toronto copy, so it is probably a reader's pencil mark. The published word is pointed الْأَبْيَات.
+- Not looked up: the derivation of سقالة from Italian scala, and the metre of the verse (wāfir).
+- Nothing waits on the owner.

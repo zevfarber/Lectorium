@@ -749,3 +749,7 @@
 ## 2026-12-24 · rasskazy-o-mertvetsakh-a (no. 30 a) published
 - Uncertain: лакомогузки (3), not in Dahl, sense and stress; the stress of абы, погуторить, спужались.
 - идеть and отнесеть are voiced with ё, by the drafter’s choice; the print shows no ё.
+
+## 2026-12-24 · rasskazy-o-mertvetsakh-b (no. 30 b) published
+- Uncertain: the stress of уморены, искрошу, моршанскомъ.
+- General knowledge, not looked up: the aspen stake as the usual remedy (28), where Morshansk lies (30).

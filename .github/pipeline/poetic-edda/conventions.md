@@ -80,6 +80,12 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hǫfði skemra láti hann (B. 34, 38) | By-a-head shorter let he | He should make … a head shorter |
 | Yggr, Hindarfiall, Sigrdrífa, Vingskornir | as in the Norse, nominative | the same |
 | fólkvítr / hǫrgefn / lindar váði | battle-wight / flax-Gefn / the linden's harm | warrior maiden / the lady in linen / the enemy of the linden tree |
+| sigrúnar, ǫlrúnar, biargrúnar, brimrúnar, limrúnar, málrúnar, hugrúnar | victory-, ale-, help-, surf-, limb-, speech-, mind-runes | victory, ale, helping, surf, branch, speech, mind runes |
+| skaltu kunna / rísta | shall-you know / carve | Learn … / Cut … |
+| vetrim, valbǫst | left in Norse, meaning uncertain | the same |
+| stafir (blunn-, líkn-) | staves | runes, letters |
+| hrælundir | corpse-groves | the same (the note explains) |
+| Vanir, Heiddraupnir, Hoddrofnir, Rungnir, Árvakr, Alsvinnr, Gungnir, Auða | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

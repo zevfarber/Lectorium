@@ -138,3 +138,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ar áis / ar écin | by consent / by force | freely / by force |
 | trícha cét | thirty hundred | district (note once: thirty hundreds) |
 | carpat tri secht cumal | a chariot of-three seven slave-women | a chariot to the value of three times seven slave-women |
+| ces (noínden) | sickness (of-childbed-days) | the pangs |
+| banḟáid | woman-seer | seeress |
+| forderg / ruad | very-red / red | deep red / blood-red |
+| cia ḟacci ar slúag | how see-you our host? | how does our army look to you? |
+| ríastarde | the contorted-one | the Warped One |
+| síd | síd | síd (left in Irish) |
+| Mane (print) | Maine | Maine |
+| lorg | troop | troop |

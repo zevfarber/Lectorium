@@ -40,6 +40,7 @@ Part 14: Logi, Hugi and Elli stay in `l` and `i`; the text now says what they we
 Part 15: Hymir and the ox Himinhrjóðr stay. High (not Third) tells this story; it is told in the past in `i`.
 Part 16: Baldr the Good, Hermóðr the Swift, Hyrrokkin, Hringhorni, Litr, Gullinbursti, Slíðrugtanni, Draupnir, Gjöll, Gjallarbrú (`l` Gjallar-bridge), Móðguðr and Þökk stay. mistilteinn is mistletoe (`l` with a capital, as printed). Hel is both the person and the place, also where the print has helju. Loki Laufeyjarson as before.
 Part 17: the print writes raknarökr here; `l` and `i` keep Ragnarøkr. Kvasir, Fránangrsfors, Hrymr, Vígríðr, Gungnir, Gnipahellir, Jörmungandr, Hveðrungr, Hlöðyn, Hlín stay; fimbulvetr stays (the note explains it); the Fenris-wolf in `l`, the wolf Fenrir in `i`. Váli and Nari or Narfi are sons of Loki here. Verses also found in Völuspá follow the renderings of poetic-edda-02 and -03 where the wording is the same; Surtr ferr sunnan follows part 03.
+Part 18: Brimir, Ókólnir, Sindri, Niðafjöll, Nástrandir (Náströnd in verse), Móði, Magni, Vingnir, Hoddmímisholt (Hoddmímir's wood in verse), Líf, Lífþrasir, Álfröðull, Iðavöllr and Surtalogi stay; regin is “the powers”. The print's small fenrir is Fenrir in `l` and `i`.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -213,3 +214,14 @@ Part 17: the print writes raknarökr here; `l` and `i` keep Ragnarøkr. Kvasir, 
 | véurr | hallower | the one who hallows |
 | niðfölr | dark-pale | dark and pale (note: uncertain) |
 | nepr | hardly-able | hardly able to walk (note: uncertain) |
+| vist | dwelling | place to live |
+| allgott er til | very-good is for | there is plenty of |
+| siðlátr | well-behaved | decent |
+| vandahús | wattle-house | house of wattle |
+| morðvargr | murder-wolf | murderer |
+| eiðrofi | oath-breaker | oath-breaker |
+| gulltafla | gold-piece | golden game piece |
+| rúnar | secrets | secret lore |
+| vígþrot | battle-exhaustion | (when the) fighting is over |
+| aldarfar | world's-course | story of the world |
+| ráða ráðum sínum | take counsel | take counsel together |

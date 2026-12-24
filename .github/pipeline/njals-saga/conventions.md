@@ -489,6 +489,14 @@ Record: `../text-sources.json`.
 | Gunnsteinn berserkjabani | Gunnsteinn Berserks'-Killer (`l`); the Killer of Berserks (`i`) |
 | fédrengr | money-drengr (`l`); generous with one's money (`i`) |
 | Forsárskógar, Holtsvað, Keldur | as in the Norse; explained in the note |
+| harðsnúinn | hard-twisted (`l`); set on (`i`) |
+| rekja drauma | trace dreams (`l`); puzzle over dreams (`i`) |
+| mórendr | brown-striped |
+| kast (garment) | cloak |
+| þófahǫttr | felt hat |
+| þingmaðr | thing-man (`l`); thingman (`i`) |
+| sekðir | outlawries (`l`); sentences of outlawry (`i`) |
+| Laxárbakki | Laxá's-bank (`l`); the bank of the Laxá (`i`) |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

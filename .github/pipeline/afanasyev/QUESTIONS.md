@@ -671,3 +671,8 @@
 - Uncertain: «Торговаться-торговаться» (56) as a lively infinitive; the note says “may be”.
 - Not confirmed: the stress of живилка (marked uncertain).
 - General knowledge, not looked up: bladders as bags for liquids (48).
+
+## 2026-12-24 · batrak-1 (no. 9, part 1) published
+- Afanasyev’s footnote on the title is a whole variant tale: its content is spread over the notes of both parts, not translated whole.
+- Not confirmed: the stress of примайся, полутче (marked uncertain).
+- General knowledge, not looked up: the cock with its head under its wing (18).

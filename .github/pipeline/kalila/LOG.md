@@ -93,3 +93,4 @@ Unsure: 165.11 ويعطى, 166.4 بذلك, 170.4 جحرى (dots), 176.14 and 177
 2026-12-24 · kalila-032 · PUBLISHED · de Sacy pp. 160.1–165.5 (opens the chapter of the Ringdove) · 74 units, 301 new glossary entries, 25 broadened. Drafted by two helpers on disjoint halves; glossary by two Sonnet helpers; both review passes by a further one (strongest model).
 Pass 1: 14 medium (13 of them the one reading العقد) and 14 low in the units; pass 2: 2 low in the units, 3 medium and 15 low in the glossary. Not checked: any dictionary; the glossary was not read again after its corrections.
 Doubt stated: see QUESTIONS.md. Added to emend.json: 162.11 ابدأ.
+2026-12-24 · kalila-034, 035 · encoding only: one-character آ (U+0622) written as ا + U+0653 (conventions.md, “The letters”) at 171.14, 173.14, 174.1; 176.14, 178.12; no letter read anew; sha256 in parts.json and packets renewed. 032 162.11 was dealt with in emend.json when it was drafted.

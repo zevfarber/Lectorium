@@ -684,3 +684,8 @@
 ## 2026-12-24 · durachok (no. 10) published
 - Uncertain: the о of «вотъ» (p. 47), clogged; веселка said весёлка (Ushakov) or весе́лка (Dahl).
 - General knowledge, not looked up: Karp as a peasant name, the wedding crowns, the verst posts, the place of Chorny Yar.
+
+## 2026-12-24 · nos. 11–13 of Part V established
+- Least certain readings: «прусскаго» (p. 50, second time) and «плотину» (p. 59, line 5), where filled ink makes с look like е and п like н, both read as the sense wants; the hyphen in «въ-вечери» (p. 52), a blot; the ending of «Волконидинымъ» (p. 59), smeared.
+- «Илья Поповичъ-младъ» (p. 50), where the tale means Алёша, is kept as printed: it may be the teller’s slip. The draft should say so in a note. «пока ни забьютъ» (p. 55, for не) is also kept.
+- myena is one part though it has about 100 very short sentences (627 words): the questions and answers can be grouped in the draft.

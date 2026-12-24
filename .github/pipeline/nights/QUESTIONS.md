@@ -5308,3 +5308,22 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1632L20 عظيمه stands without dots and is kept.
 - Not looked up in a source: hannā without hamza, wā … āh, naqqā "pick out", yaʿqidu "sets".
 - Nothing waits on the owner.
+
+## PDF 1706–1721 (pp. 1684–1699, vol. 3 pp. 75–90, archived 2026-12-24, unattended)
+- Two batches of eight pages, archived in one run. **One reader transcribed each; a second reader compared every line with our scan, but with the first reading in view.** So this was not the runbook's independent second pass, and there was no adjudicator. Part of the doubtful places were enlarged beside the Toronto copy; the second reader looked at all the verse enlarged in our scan. No change in either batch. The helper who archived them ran the gate and did not read these pages again.
+- P1692L04 وبلغني ايضا is marked as a heading: the Sindbad tale ends at P1692L03 and the City of Brass begins there, inside Night 566.
+- Likely misprints, kept as printed: P1684L02 فا اذا (فاذا); P1687L08 حتي (حتى); P1689L19 مضيبة, the first (مصيبة); P1690L16 توأخذني (تؤاخذني) and ففي (perhaps فاني; a small upright stands after the first ف); P1691L08 نزلتُ (perhaps نزلتْ); P1691L10 زيح (ريح); P1693L18 الخلقه (الخلقة); P1694L09 لاشتهي; P1694L17 الرأية (الراية); P1695L07 شهل (سهل); P1696L19 الي (الى); P1696L21 منقوشه (منقوشة); P1697L06 فبكي (فبكى); P1697L12 مَلِهِمَ (مَالِهِمْ); P1697L14 بكأ (بكاء); P1697L16 دوره; P1698L04 الَمَمَاتِ, three fathas; P1698L19 وَاَنْظُرْ, two fathas; P1699L02 قاذا (فاذا).
+- Still open:
+  - P1685L19 الى and P1691L03 وليس: the ل is short and looks like ا in both copies.
+  - P1685L21 واردت: the د is odd in shape in both copies.
+  - P1688L02 امر: the م is open like ع, as in P1681L12.
+  - P1690L19 وهنّتني: the dots are taken as نّت.
+  - P1691L18 بالسلامة: no dot under the ب in either copy.
+  - P1694L06 بِالْخِلَافَةِ: the ف is broken in both copies.
+  - P1696L02 الامير: a small stroke under the ر, taken as stray and not recorded.
+  - P1696L10 جليلا: the end is broken in both copies; read by the sense.
+  - P1697L11 نَزَلُوْا: a thick stroke under the ز, its tail or a kasra.
+  - P1699L16 نواهد: a small stroke over the last letter in both copies, perhaps نواهذ.
+- Set loosely in print, written as words: P1684L01 وقد اهوى; P1689L07 الشهر اسأل; P1689L14 الاملاك; P1691L23 يزالوا في. Words closed up in print stay joined, as P1686L09 التّياررموا.
+- The signatures at the foot of pp. 1690 (ز) and 1698 (س) are not transcribed.
+- Nothing waits on the owner.

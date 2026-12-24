@@ -1,7 +1,9 @@
-"""pagemap.py — the scan-to-printed page map for both volumes (added 2026-11-20, volume 2).
+"""pagemap.py — the scan-to-printed page map for all four volumes (added 2026-11-20, volume 2;
+volumes 3 and 4 added 2026-12-24).
 
 Printed page = absolute PDF page - 22 throughout. Volume 2's printed page n is archived as
-page 910 + n (so vol. 2 p. 5 is P915), at absolute PDF page 932 + n. source/pagemap.json lists the
+page 910 + n (so vol. 2 p. 5 is P915), at absolute PDF page 932 + n. Volume 3's
+page n is archived as 1609 + n (PDF 1631 + n), volume 4's as 2272 + n (PDF 2294 + n). source/pagemap.json lists the
 PDF pages that are never transcribed: the volume-2 title leaves, and placeholder pages standing
 in for pages missing from the only scan."""
 import json, os, re
@@ -14,6 +16,8 @@ LAST_PDF = _PM['last_pdf']
 PDF_TO_PRINTED = -22
 VOL2_OFFSET = 910
 VOL1_LAST_PDF = 932
+# (volume, first PDF page, last PDF page, archive page = printed page + this) for each volume
+VOLUMES = [(v['vol'], v['first_pdf'], v['last_pdf'], v['printed_offset']) for v in _PM['volumes']]
 
 
 def excluded(pdf_page):
@@ -45,12 +49,17 @@ def missing_printed():
 
 
 def volume(pdf_page):
-    return 1 if pdf_page <= VOL1_LAST_PDF else 2
+    return next((v for v, _a, b, _o in VOLUMES if pdf_page <= b), VOLUMES[-1][0])
+
+
+def volume_offset(archive_page):
+    """What was added to the printed page number of this archived page's volume (0, 910, 1609, 2272)."""
+    return max(o for _v, _a, _b, o in VOLUMES if archive_page > o)
 
 
 def header_number(archive_page):
     """The page number the print itself shows at the top of this archived page."""
-    return archive_page - VOL2_OFFSET if archive_page > VOL2_OFFSET else archive_page
+    return archive_page - volume_offset(archive_page)
 
 
 def archive_key(name):

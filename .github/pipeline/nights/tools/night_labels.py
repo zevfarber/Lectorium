@@ -20,9 +20,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NIGHTS = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import nights_index as NI
-from pagemap import excluded
+from pagemap import excluded, LAST_PDF
 
-LAST_PDF_PAGE = 1631
+LAST_PDF_PAGE = LAST_PDF   # the end of volume 4 (source/pagemap.json, 2026-12-24)
 NIGHT_WORD = re.compile(r"^(الليلة|الليله|اللية|الميلة|اليلة|الليلت|الليلہ)$")
 
 

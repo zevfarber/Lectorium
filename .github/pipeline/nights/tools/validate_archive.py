@@ -20,7 +20,8 @@ from pagemap import missing_printed, EXCLUDE, PDF_TO_PRINTED  # vol. 2 pages abs
 
 def skippable():
     """Archive pages that never hold text: vol. 2 pages missing from the scan, and the excluded
-    PDF pages (vol. 2 title leaves, PDF 933-935 = archive 911-913). Added 2026-11-27."""
+    PDF pages (vol. 2 title leaves, PDF 933-935 = archive 911-913; the half-titles of vols. 3 and 4).
+    Added 2026-11-27."""
     return missing_printed() | {p + PDF_TO_PRINTED for p in EXCLUDE}
 
 MARKS = set('ًٌٍَُِّْٰ')

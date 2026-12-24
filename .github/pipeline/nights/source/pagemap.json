@@ -1,5 +1,5 @@
 {
- "about": "How the scan's PDF pages map to the printed pages, for both volumes. Written 2026-11-20 when volume 2 was connected. Printed page (as used in archive refs P<page>L<line> and archive file names) = absolute PDF page - 22 throughout. Volume 1 is printed pp. 1-910 (PDF 23-932; its last text page, p. 910, is the colophon). Volume 2 continues the numbering: its printed page n is archived as page 910+n, at absolute PDF page 932+n. So a volume-2 page whose header reads n is archived as P(910+n).",
+ "about": "How the scan's PDF pages map to the printed pages, for all four volumes. Written 2026-11-20 when volume 2 was connected; volumes 3 and 4 added 2026-12-24. Printed page (as used in archive refs P<page>L<line> and archive file names) = absolute PDF page - 22 throughout. Volume 1 is printed pp. 1-910 (PDF 23-932; its last text page, p. 910, is the colophon). Volume 2 continues the numbering: its printed page n is archived as page 910+n, at absolute PDF page 932+n. So a volume-2 page whose header reads n is archived as P(910+n). Volume 3's printed page n is archived as page 1609+n, at absolute PDF page 1631+n; volume 4's printed page n as page 2272+n, at absolute PDF page 2294+n. Volume 3's printed page n is archived as page 1609+n, at absolute PDF page 1631+n; volume 4's printed page n as page 2272+n, at absolute PDF page 2294+n.",
  "volumes": [
   {
    "vol": 1,
@@ -16,6 +16,22 @@
    "printed_offset": 910,
    "scan": "archive.org aliflailaorbook02unkngoog (Google scan of the University of Virginia copy, 600 ppi bilevel), re-ordered into reading order: Google scanned the book back to front, with three spreads scanned twice. Each page is set at its true size, so a 300 dpi render matches volume 1.",
    "chunks": "source/calcutta2-vol2-p<A>-<B>.pdf"
+  },
+  {
+   "vol": 3,
+   "first_pdf": 1632,
+   "last_pdf": 2294,
+   "printed_offset": 1609,
+   "scan": "copy of the Deutsche Morgenländische Gesellschaft (kept at the university library in Halle). Files taken from archive.org item alf-lila-w-lila-calactta2-alwan01, file alf-lila-w-lila-calactta2-alwan03.pdf, a private upload; the library's own record is https://opendata.uni-halle.de/handle/1981185920/100071. That it is the Halle scan rests on the library stamp in the file (seen in vols. 2 and 4) and on one item holding all four volumes as one set; the files were not compared with a download from Halle. Page n of the print is page n+17 of that file. Each page is set at its true size, so a 300 dpi render matches volume 1.",
+   "chunks": "source/calcutta2-vol3-p<A>-<B>.pdf"
+  },
+  {
+   "vol": 4,
+   "first_pdf": 2295,
+   "last_pdf": 3026,
+   "printed_offset": 2272,
+   "scan": "copy of the Deutsche Morgenländische Gesellschaft (kept at the university library in Halle). Files taken from archive.org item alf-lila-w-lila-calactta2-alwan01, file alf-lila-w-lila-calactta2-alwan04.pdf, a private upload; the library's own record is https://opendata.uni-halle.de/handle/1981185920/100072. That it is the Halle scan rests on the library stamp in the file (seen in vols. 2 and 4) and on one item holding all four volumes as one set; the files were not compared with a download from Halle. Page n of the print is page n+3 of that file. Each page is set at its true size, so a 300 dpi render matches volume 1.",
+   "chunks": "source/calcutta2-vol4-p<A>-<B>.pdf"
   }
  ],
  "first_text_pdf_vol2": 936,
@@ -32,7 +48,11 @@
   "1318": "vol. 2 p. 386: not in the scan (placeholder page)",
   "1319": "vol. 2 p. 387: not in the scan (placeholder page)",
   "1510": "vol. 2 p. 578: not in the scan (placeholder page)",
-  "1511": "vol. 2 p. 579: not in the scan (placeholder page)"
+  "1511": "vol. 2 p. 579: not in the scan (placeholder page)",
+  "1632": "vol. 3 half-title (p. 1)",
+  "1633": "vol. 3 p. 2, blank verso",
+  "2295": "vol. 4 half-title (p. 1)",
+  "2296": "vol. 4 p. 2, blank verso"
  },
  "missing_printed_vol2": [
   20,
@@ -47,5 +67,73 @@
   579
  ],
  "uncertain": "PDF 1291-1298 (vol. 2 pp. 359-366): the scan's leaves here are out of order and two pages seem to be absent (360 and 365 as best read). The order used is by the header numbers as read: 359, [360 missing], 361, 362, 363, 364, [365 missing], 366. The header of 362 is smudged (could be 360 or 365). Read the text across these pages: if a page join shows that two pages are in the wrong order or that the page called missing is in fact present under another number, record it in QUESTIONS.md and archive in the order the text runs.",
- "last_pdf": 1631
+ "last_pdf": 3026,
+ "first_text_pdf_vol3": 1634,
+ "first_text_pdf_vol4": 2297,
+ "supplement_vol2": {
+  "file": "source/calcutta2-vol2-supplement.pdf",
+  "about": "Pages of volume 2 that the main scan lacks, from the Halle copy (same archive.org item, file alf-lila-w-lila-calactta2-alwan02.pdf, page n of the print = page n+9 of the file). Not yet transcribed or joined to the published nights (QUESTIONS.md, 2026-12-24). They have no absolute PDF number: exclude_pdf and missing_printed_vol2 stay as they are until the pages are transcribed.",
+  "pages": [
+   {
+    "page": 1,
+    "printed": 3,
+    "archive_page": 913
+   },
+   {
+    "page": 2,
+    "printed": 20,
+    "archive_page": 930
+   },
+   {
+    "page": 3,
+    "printed": 21,
+    "archive_page": 931
+   },
+   {
+    "page": 4,
+    "printed": 42,
+    "archive_page": 952
+   },
+   {
+    "page": 5,
+    "printed": 43,
+    "archive_page": 953
+   },
+   {
+    "page": 6,
+    "printed": 364,
+    "archive_page": 1274
+   },
+   {
+    "page": 7,
+    "printed": 365,
+    "archive_page": 1275
+   },
+   {
+    "page": 8,
+    "printed": 386,
+    "archive_page": 1296
+   },
+   {
+    "page": 9,
+    "printed": 387,
+    "archive_page": 1297
+   },
+   {
+    "page": 10,
+    "printed": 578,
+    "archive_page": 1488
+   },
+   {
+    "page": 11,
+    "printed": 579,
+    "archive_page": 1489
+   }
+  ]
+ },
+ "header_misprints": {
+  "3": "printed 206 reads 606; 229 reads 269; 381 lacks its last figure",
+  "4": "printed 727 (PDF 3021) reads 728 and 728 (PDF 3022) reads 727: the text runs on correctly in file order"
+ },
+ "colophon_vol4": "PDF 3026 (vol. 4 p. 732, archive page 3004): the printer's colophon, headed خاتمة الطبع. The story text ends on PDF 3025 (p. 731)."
 }

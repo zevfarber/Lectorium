@@ -32,7 +32,7 @@ import argparse, base64, datetime, glob, json, os, re, sys, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 NIGHTS = os.path.dirname(HERE)
 VDIR = os.path.join(NIGHTS, 'vision')
-LAST_PDF_PAGE = 1631         # end of vol. 2 (source/pagemap.json, 2026-11-20); vol. 1 ends at 932
+LAST_PDF_PAGE = json.load(open(os.path.join(NIGHTS, 'source', 'pagemap.json'), encoding='utf-8'))['last_pdf']   # end of vol. 4 (2026-12-24)
 AHEAD = 120                  # pages fetched ahead of the transcription (~15 runs of 8)
 MONTHLY_CAP = 2000         # owner 2026-11-12: Nights may fire every 2 h (~1,100 pages/month); pages past Google's free 1,000 cost about $1.50 per thousand
 

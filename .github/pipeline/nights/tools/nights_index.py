@@ -258,7 +258,11 @@ SKIPPED_IN_PRINT = {261}
 LOST_OPENINGS = {"P914L01": 220, "P932L01": 231, "P954L01": 240, "P1276L01": 378, "P1298L01": 386}
 # Archived lines that belong to no night: a night ends before them (2026-11-27). The vol. 1
 # colophon: the "rest of the tale is in the second quarter" heading and the editor's afterword.
-NOT_STORY = {"P909L06": "end of vol. 1: continuation heading and editor's colophon, P909L06-P910L21"}
+NOT_STORY = {"P909L06": "end of vol. 1: continuation heading and editor's colophon, P909L06-P910L21",
+             # (2026-12-24) Night 536 ends at P1609L14. What follows it up to the label of Night 537 (P1614L01) is
+             # the printer's line and the opening of vol. 3; the start of the Sindbad tale there is published
+             # with Night 537 (runbook, "Volumes 3 and 4").
+             "P1609L15": "end of vol. 2: printer's line; then the preface and tale opening of vol. 3, P1612-P1613"}
 
 
 def _page(ref):
@@ -269,8 +273,9 @@ def _scan_missing():
     """Archive page numbers of vol. 2 pages absent from the scan (910 + printed page)."""
     try:  # pagemap.missing_printed carries the 2026-12-16 correction (p. 364 missing, not p. 360)
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from pagemap import missing_printed
-        return missing_printed()
+        from pagemap import missing_printed, EXCLUDE, PDF_TO_PRINTED
+        # the half-title leaves of vols. 3 and 4 are never archived either (2026-12-24)
+        return missing_printed() | {p + PDF_TO_PRINTED for p in EXCLUDE}
     except Exception:
         try:
             with open(os.path.join(os.path.dirname(ARCHIVE), "source", "pagemap.json"), encoding="utf-8") as fh:

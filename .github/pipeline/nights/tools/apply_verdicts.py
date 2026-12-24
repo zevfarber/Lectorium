@@ -18,7 +18,7 @@ every low-confidence verdict, for the LOG.
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pagemap import excluded, volume, printed  # vol. 2, its excluded pages (2026-11-20), reading-order overrides (2026-12-16)
+from pagemap import excluded, volume, printed, VOLUMES  # vol. 2, its excluded pages (2026-11-20), reading-order overrides (2026-12-16)
 
 PDF_TO_PRINTED = -22  # from PDF 460 on (vol. 1 scan has three duplicate leaves; check each header)
 
@@ -59,11 +59,16 @@ def main():
             for k in ('v', 'h'):
                 if L.get(k): e[k] = True
             lines.append(e)
-    v2 = volume(p0) == 2
-    arch = {'edition': f'Macnaghten, Alif Laila vol. {2 if v2 else 1}, Calcutta 1839 (Calcutta II)'
-                       + (' — vol. 2 pages are archived as 910 + the printed page number' if v2 else ''),
-            'scan': 'archive.org aliflailaorbook02unkngoog, 600 ppi bilevel, re-ordered (source/pagemap.json)' if v2
-                    else 'archive.org aliflailaorbooko01macn, 300 ppi',
+    vol = volume(p0)
+    off = next(o for v, _a, _b, o in VOLUMES if v == vol)
+    year = {1: 1839, 2: 1839, 3: 1840, 4: 1842}[vol]   # volumes 3 and 4: 2026-12-24
+    scan = {1: 'archive.org aliflailaorbooko01macn, 300 ppi',
+            2: 'archive.org aliflailaorbook02unkngoog, 600 ppi bilevel, re-ordered (source/pagemap.json)'}.get(
+        vol, 'copy of the Deutsche Morgenländische Gesellschaft (Halle), files from archive.org '
+             f'alf-lila-w-lila-calactta2-alwan01, vol. {vol} (source/pagemap.json)')
+    arch = {'edition': f'Macnaghten, Alif Laila vol. {vol}, Calcutta {year} (Calcutta II)'
+                       + (f' — vol. {vol} pages are archived as {off} + the printed page number' if off else ''),
+            'scan': scan,
             'pages': f'printed pp. {min(printed(q) for q in pages)}-{max(printed(q) for q in pages)} (PDF pages {p0}-{p1})',
             'method': 'Tesseract draft (tools/td/calc.traineddata) corrected against 2x line crops and page bands by one agent; independent second full transcription; disagreements adjudicated by a third agent against the images. Prose is the bare rasm as printed; verse carries the edition\'s vowel marks, hemistichs separated by " * " (v); headings and night labels marked h; trailing filler written "—".',
             'lines': lines}

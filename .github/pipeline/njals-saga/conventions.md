@@ -119,6 +119,13 @@ Record: `../text-sources.json`.
 | ganga um beina | go about hospitality (`l`); serve the guests (`i`) |
 | innar / útar frá | further-in / further-out from (`l`); on the inner / outer side of (`i`) |
 | Grjótá, Mǫrk, Holt | as in the Norse |
+| Rauðaskriður | as in the Norse |
+| verkstjóri | work-foreman (`l`); overseer (`i`) |
+| sjálfdœmi | self-judgment (`l`); the right to set the terms (`i`) |
+| mannráð | man-plots (`l`); plotting men's deaths (`i`) |
+| telja á e-n | reproach |
+| taka við e-m (into service) | take with someone (`l`); take someone in (`i`) |
+| eyrir / aurar | ounce, ounces (of silver) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

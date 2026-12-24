@@ -4535,6 +4535,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The source line of Night 478 lacks the clause on misprints that the other nights have; not changed.
 - Nothing waits on the owner. Night 480 (from P1486L05) is next.
 
+## Night 480 (P1486L05–P1487L17, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), seen again on the scan: P1486L06 خرجا, read خرج; P1487L12 تحق, read تحف; P1487L15 عقاتير, read عقاقير.
+- Printed marks not followed, letters the same, named in the notes: P1487L06 مَنَ, read man; P1487L09 وكلّه, read wakkalahu.
+- Kept as printed: أئتمنها, هذٰه, joined لايأوي, وهولا, وبقيامدة, and the three stars in the prose of P1487L01–02.
+- Our readings: وانا لنسوق is innā, ‘We’, God or those He sends; عمرت is ʿamirat (ʿumirat possible); تردّد is taraddadu for tataraddadu; the figures from the sea are left unnamed, as in the text; that the woman is the merchant’s steward and not his wife is inferred.
+- Nothing waits on the owner. Night 481 (from P1487L18) is next; it has the gap of the two pages missing from the scan.
+
 ## PDF 1504–1515 (pp. 1482–1493, transcribed 2026-12-23, unattended)
 - PDF 1510–1511 (vol. 2 pp. 578–579, archive pp. 1488–1489) are placeholders and have no lines. Ten real pages were taken in this run, because two readers had already read that far. The gap falls inside Night 481 (P1487L18–P1490L13): the end of the Israelite’s family story and the heading and opening of Abū al-Ḥasan and the leper are lost. The next label printed is 482, so no label is missing and `LOST_OPENINGS` stays as it is. The night is published with the gap marked after P1487L22 (publish-runbook, last section).
 - Likely misprints, kept as printed, for the publishing runs to weigh: P1482L07 وارِدَ (وارد); P1483L04 تَعبَا (تَعِبَا); P1483L13 في وجه (ذي وجه or في وجهه); P1483L20 قادفعهن (فادفعهن); P1485L01 وَصِلِ (وَصِلْ); P1485L02 سِوَىَ (سِوَى); P1485L18 تَجْزِعَنَّ (تَجْزَعَنَّ); P1485L19 الْمُلّكِ (الْمُلْكِ); P1486L02 حزيرة (جزيرة); P1486L06 خرجا (خرج); P1487L06 مَنَ (مَنْ); P1487L09 وكلّه (وكّله); P1487L12 تحق (تحف); P1487L15 عقاتير (عقاقير); P1487L21 الي (الى); P1490L13 فسكثت (فسكتت); P1490L18 حرمته (حرمت); P1490L22 بُلطْفٍ (بِلُطْفٍ); P1492L02 الْفَقِيْرُ (الْفَقِيْرِ), تَبْتُّلٌ (تَبَتُّلٌ); P1492L03 تَتَزَيَّنَ (تَتَزَيَّنُ); P1492L04 وَدُمُوْعُهَ (وَدُمُوْعُهُ); P1492L05 فَاَلِيْسُهُ (فَاَنِيْسُهُ); P1492L07 وَبفَضْلِةِ (وَبِفَضْلِهِ); P1492L09 الْمُشْفقَ (الْمُشْفِقُ); P1492L11 الْاَوْزَارْ (الْاَوْزَارُ); P1492L15 الْاَقُدَارُ (الْاَقْدَارُ); P1492L16 وَتَرَاج (وَتُرَاح); P1492L17 الْوَاحُدِ (الْوَاحِدُ).

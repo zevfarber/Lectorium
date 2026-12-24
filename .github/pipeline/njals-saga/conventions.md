@@ -71,6 +71,10 @@ Record: `../text-sources.json`.
 | Þorgrímr enn mikli | Þorgrímr the Big |
 | Holta-Þórir, Skorargeirr, Bergþórshváll, Landeyjar, Þórólfsfell, Markarfljót | as in the Norse |
 | fjárheimta | money-claim (`l`); claim for money (`i`) |
+| Kaupa-Heðinn | Trader-Heðinn |
+| handseldr (of a suit) | handed over (`l`); made over (`i`) |
+| stefna (máli) | summon for (`l`); speak the summons in, give a summons (`i`) |
+| Norðrárdalr, Hrútafjǫrðr, Eyjafjǫrðr | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

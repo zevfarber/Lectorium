@@ -297,3 +297,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | caindle bodba; circul ṁ-bodba | candles, circle of-the-Bodb | the candles, the circle of the Bodb |
 | birchruadib | hard-spits | hard points |
 | dírime na tána | uncountable-thing of-the Cattle-Raid | the uncounted things of the Cattle-Raid |
+| úaburdelb drúidechta | the-proud-shape of-druidry | the haughty shape of druidry |
+| damdabach scíath | a-vat of-shields | roof of shields |
+| dillat óenaig | clothing of-assembly | festival clothes |
+| Dubthach Dael / Dóel; Dóelteṅga | Dubthach Dael; Beetle-Tongue | Dubthach Dael / Dóel (as the line has it); Beetle-Tongue |
+| foendelach | wanderer | wanderer |
+| cathetarnaid | ambush | ambush |
+| Carpat serda connice sin | The Chariot Scythed as-far-as that | The Scythed Chariot, as far as that |

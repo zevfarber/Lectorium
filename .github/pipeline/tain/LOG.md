@@ -65,3 +65,4 @@
 - 2026-12-24 · tain-032 established (pp. 405–421, lines 2813–2901) · two blind readings compared by script; the open places settled on the page images; the part ends inside the second line of p. 421 (parts.json corrected); three headings of the manuscript kept; 0 unsure.
 - 2026-12-24 · tain-033 established (pp. 421–433, lines 2901–2999) · two blind readings compared by script; the open places settled on the page images; from p. 421, line 2, to p. 433 (parts.json corrected; pp. 434–435 have no Irish text); one struck word left out; correction at 2972; 0 unsure.
 - 2026-12-24 · tain-030 published (63 units, 181 new forms) · reviewed by one helper, two passes; 2 wrong and 8 imprecise places and 4 glossary entries corrected; validator PASS; no audio.
+- 2026-12-24 · tain-031 published (53 units, 234 new forms) · reviewed by one helper, two passes; 2 wrong and 3 imprecise places and 3 glossary entries corrected, 14 known forms broadened; validator PASS; no audio.

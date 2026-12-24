@@ -27,6 +27,7 @@ The Prologue's other foreign names stand as printed, in the nominative where the
 Part 02: Saxony (Saxland), East Saxony, Westphalia (Vestfál), the land of the Franks (`l` Frankland), Jutland, Sweden, Norway, Denmark, England; Reiðgotaland, Sigtún and Háleygjatal stay. Families in the Norse plural: the Völsungar, Skjöldungar, Ynglingar, Æsir. Heingestr, Svipdagr, Fróði; Gave as printed.
 Part 03: Hárr, Jafnhárr, Þriði are High, Just-as-High, Third in `l` and `i`; Gangleri stays, and Gylfi is so called in the narrative. Hávi is the High One. Odin's other names stay in Norse (Alföðr, Herjan, Sváfnir …). Asgard, Valhalla, Hel in English form; Jötunheimar, Niflheimr, Niflhel, Múspell, Múspellsheimr, Ginnungagap, Hvergelmir, Élivágar, Gimlé, Selund, Lögrinn and the rivers stay. Bragi the Old, Þjóðólfr of Hvinir.
 Part 04: Night, Day, Earth in English when they are persons (Nótt, Dagr, Jörð; the note gives the Norse); Thor of the Æsir (Ása-Þórr). Búri, Borr, Bestla, Bölþorn, Vili, Vé, Auðumla, Bergelmir, Askr, Embla, Fjörgvinn, Nörfi or Narfi, Naglfari, Auðr, Ánarr, Dellingr, Hliðskjálf, Hrímfaxi, Skinfaxi and the dwarfs of the four quarters stay. Midgard in English form.
+Part 05: Moon and Sun in English when they are persons (Máni, Sól; the note gives the Norse); Baldr, Thor. Járnviðr (`i` the first time with "the Iron Wood"), Bifröst, Ásbrú, Iðavöllr, Glaðsheimr, Vingólf, Yggdrasill, Mímisbrunnr, Urðarbrunnr, Gjallarhorn, Níðhöggr, the norns Urðr, Verðandi, Skuld, the wolves, horses, rivers and dwarfs stay; Fenrir; the sons of Múspell. Valföðr stays.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -63,3 +64,13 @@ Part 04: Night, Day, Earth in English when they are persons (Nótt, Dagr, Jörð
 | borg | stronghold | stronghold |
 | regin | powers | powers |
 | goðkunnigr | god-born | of divine descent |
+| tungl | moon | moon (note: any light of heaven) |
+| gýgr, tröllkona | giantess, troll-woman | giantess, troll-woman |
+| hof | temple | temple |
+| hörgr | sanctuary | sanctuary |
+| brunnr | spring | spring |
+| rökstóll | judgment-seat | seat of judgment |
+| ørlög | fates | fates |
+| norn | norn | norn |
+| skapa aldr | shape a lifetime | shape someone's life |
+| Vituð ér enn, eða hvat? | Know you yet, or what? | Do you know yet? Or what? |

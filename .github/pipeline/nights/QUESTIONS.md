@@ -5505,3 +5505,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: arfaqa, “to put in the company of” (vowels supplied, no dictionary opened); the geography in the note on bilād al-sūdān is general knowledge; what is to be sold and what kept at P1670L13–L16 (note).
 - Advisory set by the publisher, in the manner of Nights 551, 553 and 554: Sindbad kills the sleeping old man with a stone (unit 4). Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 559 (P1671L10–P1673L14, prepared 2026-12-24, unattended)
+- Drafted by the publisher; reviewed once by a separate agent, who compared every line with our scan (no letter differs). The Toronto copy was not opened. Of the review's 12 points, the ones calling for a change were applied except one of taste: the notes on units 24 and 25 both say that the sentence runs into the heading, as in Night 556.
+- Doubtful, kept as printed: P1671L18 وتلقى, read talqā, though tulqī is possible (note); P1671L21 العسرات, an unknown island, vowels a guess (note); P1671L22 مسيرتها, the length of the island or the distance to it (note); P1672L04 معاطن, perhaps for معادن (note).
+- P1672L01 الصيني: the reviewer recalls, unchecked, that the old geographers praise a Ṣanfī (Champa) aloeswood above the Qamārī, so the word may go back to الصنفي. Left as printed, and not mentioned to the reader.
+- P1673L10 نفيسه, with a plain final ه, kept as printed (note).
+- No advisory: nobody is killed in this night.
+- Nothing waits on the owner.

@@ -5236,3 +5236,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected: P1623L13 اضحاب (اصحاب), P1623L22 الركمب (المركب), in both copies.
 - Not looked up in a source: the grammar remarks (ithnayn, miʾatay, alladhī nazaltu), wadīʿa and rizq.
 - Nothing waits on the owner.
+
+## PDF 1666–1689 (pp. 1644–1667, vol. 3 pp. 35–58, archived 2026-12-24, unattended)
+- Three batches of eight pages, archived in one run. **One reader transcribed each; a second reader compared every line with our scan, but with the first reading in view.** So this was not the runbook's independent second pass, and there was no adjudicator. Part of the doubtful places were enlarged beside the Toronto copy. The helper who archived them ran the gate and did not read these pages again.
+- The second reader changed three places in the first batch, one in the second and none in the third: P1644L23 الىّ (was اليّ), P1650L06 صوت (was صرت; a misprint for صرت), P1651L04 رؤس (was روؤس), P1659L12 ثيات (was ثياب; a misprint for ثياب).
+- Likely misprints, kept as printed: P1646L04 اجتماعة (اجتماعه); P1646L15 فعندك ذلك (فعند ذلك); P1647L12 مائه (مائة); P1648L11 مده (مدة); P1649L01 يارجلنا (بارجلنا); P1650L11 قلما (فلما); P1652L14 مدينة (المدينة); P1652L20 لم تركب (لم لا تركب); P1656L23 المباخ (المباح); P1657L14 وسرت and P1657L20 وضرت (وصرت); P1660L08 التفاته (التفاتة); P1661L08 الجزيزة (الجزيرة); P1663L13 عليم (عليهم); P1663L19 وضارا (وصارا); P1663L21 واطلبو (واطلبوا); P1664L11 اقدف (اقذف); P1666L21 فأشارت لي (فأشار لي).
+- Still open:
+  - P1646L02 جاءنا هنا: a small mark over the ه in both copies, perhaps meant for هٰهنا; not recorded.
+  - P1652L18 اصاغرها: the ص is broken in both copies, read by the sense.
+  - P1656L09 قلائل: could be تلائل, even in the Toronto copy.
+  - P1657L20 الطريين: a small mark over the second ي in both copies, perhaps الطريئين; not recorded.
+  - P1655L12 وخرجوا: a small stroke by the dot of the خ and a broken ر in both copies; not recorded.
+  - P1667L15 رأسه: the mark over the alif looks more like a fatḥa than a hamza in both copies; kept as رأسه.
+- Blotted and looked at in our copy only: P1649L17 ذلك, P1651L17 شهرزاد الصباح, P1644L16–L18.
+- Set loosely in print, written as words: P1649L14 شيأ دون; P1656L09 اياما قلائل; P1658L16 وأٰخذ اكله; P1664L04 وقد اخطأها; P1666L19 خمرا صرفا; P1667L02 ان اناوله. Words closed up in print stay joined.
+- The signatures at the foot of pp. 1650 (ح), 1658 (خ) and 1666 (د) are not transcribed.
+- Nothing waits on the owner.

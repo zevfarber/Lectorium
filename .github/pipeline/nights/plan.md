@@ -186,6 +186,9 @@ scan anomaly turns up later in the volume.
 | done (2026-12-24, unattended) | 1642–1649 | 1620–1627 (vol. 3 pp. 11–18) | `archive/pp1620-1627.json` | Sindbad: end of the first voyage, opening of the second (حكاية السفرة الثانية, h, P1626L20). Night labels (h) P1621L12 (540), P1623L04 (541), P1624L18 (542), P1627L01 (543). No verse. All joins continuous. 179 lines. |
 | done (2026-12-24, unattended) | 1650–1657 | 1628–1635 (vol. 3 pp. 19–26) | `archive/pp1628-1635.json` | Sindbad: the second voyage. Night labels (h) P1629L12 (544), P1632L08 (545), P1635L01 (546). No verse. All joins continuous. 179 lines. |
 | done (2026-12-24, unattended) | 1658–1665 | 1636–1643 (vol. 3 pp. 27–34) | `archive/pp1636-1643.json` | Sindbad: the third voyage (حكاية السفرة الثالثة, h, P1636L01). Night labels (h) P1638L09 (547), P1641L09 (548), P1643L18 (549). No verse. All joins continuous. 180 lines. |
+| done (2026-12-24, unattended) | 1666–1673 | 1644–1651 (vol. 3 pp. 35–42) | `archive/pp1644-1651.json` | Sindbad: end of the third voyage; the fourth opens (الحكاية الرابعة, h, P1647L21). Night labels (h) P1646L12 (550), P1648L20 (551), P1651L18 (552). No verse. All joins continuous. 180 lines. |
+| done (2026-12-24, unattended) | 1674–1681 | 1652–1659 (vol. 3 pp. 43–50) | `archive/pp1652-1659.json` | Sindbad: the fourth voyage. Night labels (h) P1654L09 (553), P1657L01 (554). No verse. All joins continuous. 181 lines. |
+| done (2026-12-24, unattended) | 1682–1689 | 1660–1667 (vol. 3 pp. 51–58) | `archive/pp1660-1667.json` | Sindbad: end of the fourth voyage; the fifth opens (الحكاية الخامسة, h, P1662L12). Night labels (h) P1660L01 (555), P1662L09 (556), P1665L01 (557), P1667L09 (558). No verse. All joins continuous. 178 lines. |
 | … | … | … | … | one archive per run |
 | end | ~933–938 (offset now −20; recheck near the end) | ~913–920 | | then create `DONE` |
 
@@ -825,6 +828,6 @@ Halle copy, files from archive.org alf-lila-w-lila-calactta2-alwan01; details in
 | 3 (1840) | 1634–2294 | 3–663 | 1612–2272 | PDF 1632–1633, half-title |
 | 4 (1842) | 2297–3026 | 3–732 (732 = colophon) | 2275–3004 | PDF 2295–2296, half-title |
 
-- Printed = PDF − 22 still holds. Last PDF page done: 1665. Next batch: PDF 1666–1673 (archive pp. 1644–1651). 1,359 pages left, about 170 transcribing runs of eight pages.
+- Printed = PDF − 22 still holds. Last PDF page done: 1689. Next batch: PDF 1690–1697 (archive pp. 1668–1675). 1,335 pages left, about 167 transcribing runs of eight pages.
 - Eleven pages missing from volume 2 are in `source/calcutta2-vol2-supplement.pdf`, still to be transcribed and
   joined (`QUESTIONS.md`, 2026-12-24).

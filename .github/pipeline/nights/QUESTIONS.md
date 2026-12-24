@@ -5103,3 +5103,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The note on the four leaves gives no source for the legend: none was found.
 - The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; one missing hyphen was put into the literal English.
 - Nothing waits on the owner. Night 533 (P1596L01) is next.
+
+## Night 533 (P1596L01–P1599L16, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- Misprint corrected (emend.json, 1): P1596L12 الدبن (الدين).
+- Title: the running title changes inside this night (p. 686 still Bulūqiyā; pp. 687–688 Ḥāsib’s leaving the Queen; p. 689 Ḥāsib before the vizier Shamhūr). We take that of pp. 687–688.
+- Our readings: the vowels of Karazdān and Shamhūr have no source; gharīm al-sulṭān (P1598L17) as ‘wanted by the Sultan’, literally ‘debtor’.
+- Kept as printed: P1597L21 قم هنا; P1596L18 على وجه من سطح.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
+- Nothing waits on the owner. Night 534 (P1599L17) is next.

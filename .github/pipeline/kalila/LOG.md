@@ -153,3 +153,6 @@ Doubt stated in the notes: 232.10 the endings of صغير ولا كثير, 232.1
 2026-12-24 · kalila-048 · PUBLISHED · de Sacy pp. 236.1–241.15 (opens the chapter of the Lion and the Ascetic Jackal) · 74 units, 261 new glossary entries, 23 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 2 medium and 3 low in the units, 4 low in the glossary; pass 2: 2 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 236.6 ظلم, 239.2 فلا يخلط, 239.9 وابلغ, 240.15 ان جرت, 241.3 فان, 241.8 الخلايق, 241.15 عيونه; 237.7 مع ان follows the edition's list, 240.12 استطابه is our correction.
+2026-12-24 · kalila-049 · PUBLISHED · de Sacy pp. 241.15–246.11 (closes the chapter of the Lion and the Ascetic Jackal) · 69 units, 212 new glossary entries, 26 broadened. Drafted by one helper; glossary by two Sonnet helpers; both review passes by one separate reviewer (strongest model).
+Pass 1: 2 medium and 4 low in the units; pass 2: 1 low in the units, 2 medium and 19 low in the glossary. No vowelling changed in review. Not checked: any dictionary; the page images again.
+Doubt stated in the notes: 242.13 واعجب, 243.3 يؤخّروه, 243.14 يطّلع, 244.2 ولتعلم, 244.12 يعاقبهم, 244.13 يراجع, 245.1 يبلغ, 245.13 هواه, 246.2 the whole sentence; 243.7 التؤدة is our correction.

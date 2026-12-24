@@ -712,3 +712,7 @@
 ## 2026-12-24 · pravda-i-krivda-c (no. 13, third telling) published
 - Uncertain: «въ противную сторону» (28), taken as deciding for the one who was wrong; the stress of отлились and запрудитъ; «плотину» and the ending of «Волконидинымъ» (p. 59), as noted when the text was established.
 - General knowledge, not looked up: dew as healing (29), the sense of the closing proverb (48), what a volost was (49), баринъ from бояринъ (46).
+
+## 2026-12-24 · zlaya-zhena-1, -2 and doch-i-padcheritsa (nos. 14, 15) established
+- Least certain signs: the stops in «потряхиваетъ.» (p. 61), «славные,» and «рысака,» (p. 63); a mark over «имъ» (p. 60), left out as a speck; the hyphen of «Объ-вечеру» (p. 66), only a dot in the print.
+- Kept as printed: the closing » missing after «возъ добра.» (p. 65).

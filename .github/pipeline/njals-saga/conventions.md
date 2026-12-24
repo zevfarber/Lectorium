@@ -516,6 +516,14 @@ Record: `../text-sources.json`.
 | Svínfellsáss | the Svínafell-god (`l`); the spirit of Svínafell (`i`) |
 | ógæfumaðr | un-luck-man (`l`); man of ill luck (`i`) |
 | eitt skal yfir oss ganga | one (thing) shall over us go (`l`); the same thing shall happen to us (`i`) |
+| Þorsteinn enn fagri, Þórðr illugi | Þorsteinn the Fair, Þórðr Illugi (not translated) |
+| Mǫrtunga, Lómagnúpssandr, Skaptártunga, Eyjafjallajǫkull, Goðaland, Þríhyrningshálsar | as in the Norse; explained in the note |
+| fyrir gera fé ok fjǫrvi | forfeit money and life (`l`); property and life (`i`) |
+| dróttinsdagr | Sunday |
+| miðr aptann | mid evening (`l`); six o'clock (`i`) |
+| leysa ór skógi | loose out of the forest (`l`); save from outlawry (`i`) |
+| arfasáta | chickweed-stack (`l`); stack of chickweed (`i`) |
+| gamalœrr | old-raver (`l`); crazy old thing (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

@@ -3,7 +3,7 @@
 One reviewer (one helper, an AI), not the drafter, who had made one drafting pass and no reread of the whole.
 
 ## What was done
-- Before opening the draft's English, the reviewer made a quick running translation of the whole part from the established text (kept outside the repository). The drafter's notes for the reviewer had been seen by then.
+- Before opening the draft's English, the reviewer made a quick running translation of the whole part from the established text (kept outside the repository). The drafter's notes for the reviewer, the about and the first words of unit 0 had been seen by then.
 - Pass 1: the page images of pp. 284–288 line 12 (170 dpi, reading speed) with the editor's notes; all 62 units (`l`, `i`, note) and the about; the glossary: the 52 new entries, the broadened ones, and the known ones that part 069 does not have, printed whole and read quickly.
 - Pass 2: the idiomatic English alone, read in sequence; then larger crops (230 dpi) of the text of the same pages.
 - No difference between text and page was seen.

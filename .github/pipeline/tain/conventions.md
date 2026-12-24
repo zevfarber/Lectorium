@@ -187,3 +187,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ataimem | we grant it | we agree to it |
 | no-bar-beraid fóe | carry-yourselves under-him | go for him |
 | the closing sentence of the boyhood tales (011, 64–67) | as in 011 | keep the wording of 011 |
+| cerd | smith | smith |
+| árchú | slaughter-hound | slaughter-hound |
+| cluiche puill | the-game of-the-hole | the hole game |
+| slichtlorg | track | track |
+| dálaid (dális, dalastar, ra dál) | appoints | tells to come after / is to come after |
+| dún, dúnad; cathair (the smith's house) | fort; city | stronghold; city |
+| na gabtib rointi | in-his pieces divided | in scattered pieces |

@@ -653,3 +653,9 @@
 - «есь таки законы» (50) is read as такіе ‘such’; the particle ‘after all’ is possible.
 - Not confirmed: the stress of пресница, повѣтриться, зарабливать (marked uncertain).
 - General knowledge, not looked up: groomsmen and charms at weddings (43, 44).
+
+## 2026-12-24 · shut-2 (no. 7, part 2) published
+- «(в)скочи» (28) leaves a stray “(” before вскочи in `say` and `tr`: mtHere takes in only a closing bracket, and the build was not changed.
+- Uncertain: «не докуль» (48, the note says so); «буры да коуры» as the sound of bubbling (63).
+- Not confirmed: the stress of семигривенникъ, скашлялъ, убѣгомъ (marked uncertain).
+- General knowledge, not looked up: Cossacks as town police (7), носить of a laying hen (15), weddings убѣгомъ (54).

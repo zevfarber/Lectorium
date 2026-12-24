@@ -17,10 +17,10 @@
 | tain-011 | The Boy Goes to Emain Macha | Windisch pp. 107–117 | published |
 | tain-012 | The Smith’s Hound | Windisch pp. 119–129 | published |
 | tain-013 | The Taking of Arms | Windisch pp. 129–139 | published |
-| tain-014 |  | Windisch pp. 139–147 | todo |
-| tain-015 |  | Windisch pp. 149–159 | todo |
-| tain-016 |  | Windisch pp. 161–171 | todo |
-| tain-017 |  | Windisch pp. 173–185 | todo |
+| tain-014 | The Ford of the Watch | Windisch pp. 139–149 | established |
+| tain-015 | The Sons of Nechta | Windisch pp. 149–161 | established |
+| tain-016 | The Deer and the Swans | Windisch pp. 161–171 | established |
+| tain-017 | The Holly Shafts | Windisch pp. 173–185 | established |
 | tain-018 |  | Windisch pp. 187–199 | todo |
 | tain-019 |  | Windisch pp. 201–215 | todo |
 | tain-020 |  | Windisch pp. 217–229 | todo |

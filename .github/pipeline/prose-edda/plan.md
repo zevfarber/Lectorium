@@ -4,10 +4,10 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| prose-edda-01 |  | pp. 1–5 | todo |
-| prose-edda-02 |  | pp. 6–10 | todo |
-| prose-edda-03 |  | pp. 11–17 | todo |
-| prose-edda-04 |  | pp. 18–23 | todo |
+| prose-edda-01 | From the Creation to Troy | pp. 1–5 | established |
+| prose-edda-02 | The journey north | pp. 6–10 | established |
+| prose-edda-03 | Gylfi’s questions | pp. 11–17 | established |
+| prose-edda-04 | Ymir and the making of the world | pp. 18–23 | established |
 | prose-edda-05 |  | pp. 24–30 | todo |
 | prose-edda-06 |  | pp. 31–37 | todo |
 | prose-edda-07 |  | pp. 38–43 | todo |

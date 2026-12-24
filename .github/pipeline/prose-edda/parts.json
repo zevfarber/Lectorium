@@ -19,7 +19,10 @@
    "titleEn": "Prose Edda: Prologue",
    "file": "prose-edda-01.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "From the Creation to Troy",
+   "closing": "er vér köllum Frigg.",
+   "sha256": "db43f2ddc30488c7aa9c017e1744d86ca27ebe37ea2c6d4a16c2f9cdb828e691"
   },
   {
    "id": "prose-edda-02",
@@ -35,7 +38,11 @@
    "titleEn": "Prose Edda: Prologue",
    "file": "prose-edda-02.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The journey north",
+   "closing": "eru gefin en þessi.",
+   "after": "er vér köllum Frigg.",
+   "sha256": "cb93441b6705790c88a83622077e9d40412fb2f79a8c6c12a29ba3fc1888b9af"
   },
   {
    "id": "prose-edda-03",
@@ -51,7 +58,11 @@
    "titleEn": "Gylfaginning (The Tricking of Gylfi)",
    "file": "prose-edda-03.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Gylfi’s questions",
+   "closing": "hann köllum vér Ymi.”",
+   "after": "eru gefin en þessi.",
+   "sha256": "b233512c7b20147f8afae24acedf99068179e656d90c2fb0ce39138a550b7b83"
   },
   {
    "id": "prose-edda-04",
@@ -67,7 +78,11 @@
    "titleEn": "Gylfaginning (The Tricking of Gylfi)",
    "file": "prose-edda-04.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ymir and the making of the world",
+   "closing": "alt lopt ok jörðina af faxi hans.”",
+   "after": "hann köllum vér Ymi.”",
+   "sha256": "e37c84d0ad895b29f27facbf5e76d740453e902aab9c3ddf68964669796f4355"
   },
   {
    "id": "prose-edda-05",
@@ -83,7 +98,8 @@
    "titleEn": "Gylfaginning (The Tricking of Gylfi)",
    "file": "prose-edda-05.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "alt lopt ok jörðina af faxi hans.”"
   },
   {
    "id": "prose-edda-06",

@@ -208,6 +208,23 @@ Record: `../text-sources.json`.
 | skóggangr | outlawry (`l`); full outlawry (`i`) |
 | leggja í gerð | lay into the making (`l`); put to arbitration (`i`) |
 | tryggðir | pledges (`l`); pledges of peace (`i`) |
+| Bǫrkr blátannarskegg | Bǫrkr Bluetooth-Beard |
+| Þorkell bundinfóti | Þorkell Bound-Foot |
+| Þorsteinn titlingr | Þorsteinn Sparrow |
+| Eyvindr karfi | Eyvindr Karfi (a kind of ship or a fish; not translated) |
+| Móðólfr enn spaki | Móðólfr the Wise |
+| Hildigunnr læknir | Hildigunnr physician (`l`); Hildigunnr the Physician (`i`) |
+| Óttarr bǫllr | Óttarr Ball |
+| Halli enn sterki | Halli the Strong |
+| Ketill enn sléttmáli | Ketill the Smooth-Spoken |
+| Guðrún náttsól | Guðrún Night-Sun |
+| Þríhyrningr, Stotalœkr, Reyðarvatn, Trǫllaskógr, Sandgil | as in the Norse |
+| sitja yfir hlut manna | sit over the lot of men (`l`); keep people from their rights (`i`) |
+| ójafnaðarmaðr | man-of-injustice (`l`); unjust man (`i`) |
+| etja (hestum) | incite (`l`); match (a horse) (`i`) |
+| hestaat / hestavíg | horse-fight |
+| gipta | luck (`l`); good luck (`i`) |
+| seinþreyttr til vandræða | slow-provoked to troubles (`l`); slow to be drawn into trouble (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

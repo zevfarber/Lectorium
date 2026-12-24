@@ -57,3 +57,7 @@ read in full once, not twice. Doubt stated in the notes: وإطلاعك (114.9),
 2026-12-24 · kalila-024 · PUBLISHED · de Sacy pp. 119.4–124.9 · 74 units, 310 new glossary entries, 11 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 3 medium and 5 low in the units, 9 medium and 5 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any word at a larger zoom, any dictionary; the glossary and most
 notes were read in full once, not twice. Corrections said in the notes: 121.7, 124.7 (both ours). Doubt stated: العشب (120.8), له (120.15), ويسفه … ويبين (122.3), خيرة (122.7), احقر (124.8).
+
+2026-12-24 · kalila-025 · PUBLISHED · de Sacy pp. 124.9–129.7 · 77 units, 295 new glossary entries, 10 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 1 medium and 2 low in the units, 6 medium and 4 low in the glossary; pass 2: 2 low; none in the Arabic. Not checked: any word at a larger zoom, any dictionary; the glossary and most
+notes were read in full once, not twice. Correction said in the notes: 125.15 (ours). Doubt stated: ذهب (126.3), ملكها (126.10), ترأت (126.11), اتهمه (127.4), ينظر (127.6), بلغ منه ما بلغ (128.5).

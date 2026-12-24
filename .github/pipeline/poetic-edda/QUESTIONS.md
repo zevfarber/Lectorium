@@ -12,3 +12,8 @@
 - 2026-12-24 · poetic-edda-11, 12 · decided, nothing waits: the boundary moved by one stanza (B. 20 now ends 11), because the speech that begins at B. 5 closes there; no word or mark changed.
 - 2026-12-24 · poetic-edda-12 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: B. 32.4 `þeygiat` → `teygiat`.
 - 2026-12-24 · poetic-edda-10 · clear misprint corrected in the established text (README rule 5b); the unit's note opens with the print's reading: B. 41.8 `mundi kauþa` → `mundi kaupa`. Not in the editors' own list; pinned again.
+- 2026-12-24 · poetic-edda-15 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: st. 18.11 `áttomgóþa` → `áttom góða`.
+- 2026-12-24 · poetic-edda-15 · dropped quotation mark supplied before `við skolom Guðthorm` (B. 20): the print closes this speech but does not open it; the unit's note says so.
+- 2026-12-24 · poetic-edda-16 · decided, nothing waits: `að þér góðs viti` (B. 31.6) kept as printed (aþ, everywhere else at): the same word in another spelling; the note says so.
+- 2026-12-24 · poetic-edda-16, 17 · decided, nothing waits: the boundary moved back to the end of B. 50, because the speech that begins in B. 51 closes only with the poem; no word or mark changed.
+- 2026-12-24 · poetic-edda-17 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: B. 51.2 `hǫrskrydd` → `hǫrskrýdd`.

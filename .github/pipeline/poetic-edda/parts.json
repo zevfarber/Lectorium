@@ -267,7 +267,7 @@
    "seq": 14,
    "pages": "119–122",
    "cite": "Guðrúnarkviða I, pp. 119–122",
-   "words": 1145,
+   "words": 706,
    "starts": "at the title of the poem on p. 119, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the poem and of its closing prose (about p. 122), just before Sigurðarkviða in skamma",
    "chapters": [],
@@ -276,14 +276,17 @@
    "titleEn": "The First Lay of Guðrún",
    "file": "poetic-edda-14.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The women beside Guðrún",
+   "closing": "í Sigurðarkviðo inni skǫmmo.",
+   "sha256": "efa2f5cc2363ebcbca3a349023c72aa87344625c3509fc5ae01eb60d395777c9"
   },
   {
    "id": "poetic-edda-15",
    "seq": 15,
    "pages": "122–125",
    "cite": "Sigurðarkviða in skamma, pp. 122–124",
-   "words": 870,
+   "words": 541,
    "starts": "at the title of the poem on p. 122, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the last stanza that begins on p. 124 (it may run over onto p. 125)",
    "chapters": [],
@@ -292,31 +295,39 @@
    "titleEn": "The Short Lay of Sigurðr",
    "file": "poetic-edda-15.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "í Sigurðarkviðo inni skǫmmo.",
+   "name": "What Brynhildr asked for",
+   "closing": "flaut í dreyra.",
+   "sha256": "25f01be3bd7deaf7d32e681088c09af4dbd6c2e4e11fffcfb86296a77c37edd5"
   },
   {
    "id": "poetic-edda-16",
    "seq": 16,
-   "pages": "125–129",
+   "pages": "125–128",
    "cite": "Sigurðarkviða in skamma, pp. 125–128",
-   "words": 1072,
+   "words": 595,
    "starts": "right after the previous part, with the first stanza that begins after p. 124",
-   "ends": "at the end of the last stanza that begins on p. 128 (it may run over onto p. 129)",
+   "ends": "at the end of Bugge’s stanza 50 at the top of p. 128 (“sœmð at vinna”)",
    "chapters": [],
    "group": "The Sigurðr Poems",
    "title": "Sigurðarkviða in skamma",
    "titleEn": "The Short Lay of Sigurðr",
    "file": "poetic-edda-16.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "flaut í dreyra.",
+   "name": "The laughter in the hall",
+   "closing": "sœmð at vinna”,",
+   "sha256": "715c4e18286e1b9346bd648b6a5906e89fae3ab7576c0ea24b4a3cab2d182fd1"
   },
   {
    "id": "poetic-edda-17",
    "seq": 17,
-   "pages": "129–130",
-   "cite": "Sigurðarkviða in skamma, pp. 129–130",
-   "words": 610,
-   "starts": "right after the previous part, with the first stanza that begins after p. 128",
+   "pages": "128–130",
+   "cite": "Sigurðarkviða in skamma, pp. 128–130",
+   "words": 446,
+   "starts": "right after the previous part, with Bugge’s stanza 51 on p. 128 (“Unnz af hyggiandi”), which leads into Brynhildr’s last speech",
    "ends": "at the end of the poem and of its closing prose (about p. 130), just before Helreið Brynhildar",
    "chapters": [],
    "group": "The Sigurðr Poems",
@@ -324,14 +335,18 @@
    "titleEn": "The Short Lay of Sigurðr",
    "file": "poetic-edda-17.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "sœmð at vinna”,",
+   "name": "Brynhildr’s last words",
+   "closing": "svá mun ek láta”.",
+   "sha256": "0fdf80901162162338bfba9234224cd7f8ac6724e516e49372759087e44f9830"
   },
   {
    "id": "poetic-edda-18",
    "seq": 18,
    "pages": "130–132",
    "cite": "Helreið Brynhildar, pp. 130–132",
-   "words": 1001,
+   "words": 355,
    "starts": "at the title of the poem on p. 130, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the poem and of its closing prose (about p. 132), just before Dráp Niflunga",
    "chapters": [],
@@ -340,7 +355,11 @@
    "titleEn": "Brynhildr’s Ride to Hel",
    "file": "poetic-edda-18.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "after": "svá mun ek láta”.",
+   "name": "The giantess by the road",
+   "closing": "søkstu, gýgiar kyn”!",
+   "sha256": "0553aa1a31793e68ae753bc29c70c9d1ace25ddd97511b5705309252640a4386"
   },
   {
    "id": "poetic-edda-19",
@@ -356,7 +375,8 @@
    "titleEn": "The Second Lay of Guðrún",
    "file": "poetic-edda-19.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "søkstu, gýgiar kyn”!"
   },
   {
    "id": "poetic-edda-20",

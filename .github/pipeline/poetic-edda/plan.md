@@ -17,11 +17,11 @@
 | poetic-edda-11 | The sleeper on the mountain | Sigrdrífumál, pp. 112–115 | published |
 | poetic-edda-12 | Eleven counsels | Sigrdrífumál, pp. 115–116 | published |
 | poetic-edda-13 | The broken oaths | Brot af Sigurðarkviðu, pp. 116–119 | published |
-| poetic-edda-14 |  | Guðrúnarkviða I, pp. 119–122 | todo |
-| poetic-edda-15 |  | Sigurðarkviða in skamma, pp. 122–124 | todo |
-| poetic-edda-16 |  | Sigurðarkviða in skamma, pp. 125–128 | todo |
-| poetic-edda-17 |  | Sigurðarkviða in skamma, pp. 129–130 | todo |
-| poetic-edda-18 |  | Helreið Brynhildar, pp. 130–132 | todo |
+| poetic-edda-14 | The women beside Guðrún | Guðrúnarkviða I, pp. 119–122 | established |
+| poetic-edda-15 | What Brynhildr asked for | Sigurðarkviða in skamma, pp. 122–124 | established |
+| poetic-edda-16 | The laughter in the hall | Sigurðarkviða in skamma, pp. 125–128 | established |
+| poetic-edda-17 | Brynhildr’s last words | Sigurðarkviða in skamma, pp. 128–130 | established |
+| poetic-edda-18 | The giantess by the road | Helreið Brynhildar, pp. 130–132 | established |
 | poetic-edda-19 |  | Guðrúnarkviða II, pp. 132–134 | todo |
 | poetic-edda-20 |  | Guðrúnarkviða II, pp. 135–137 | todo |
 | poetic-edda-21 |  | Guðrúnarkviða III, pp. 137–139 | todo |

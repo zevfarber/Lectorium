@@ -4980,3 +4980,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: istawā laḥmuhu bi-laḥmi al-fīl (P1570L19), sammarat al-dirʿa fīhi (P1570L21), yakhūru 'bellowing' (P1570L22), al-ʿūd al-ḥadīd 'iron rod'; the vowels of Barkīk, Kamkhīl and Fāqūn.
 - Read once against the page images; apart from the misprints no letter was zoomed.
 - Nothing waits on the owner. Night 520 (P1571L18) is next.
+
+## Night 520 (P1571L18–P1573L19, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprint corrected (emend.json, 1), zoomed at 510 ppi: P1573L19 المتاح.
+- Kept as printed, with notes: P1572L03 ثلٰثه without its dots, P1572L08 خيمة ('his tent' may be meant), P1573L13 ليالي. The first two were zoomed.
+- The review changed anna to inna after yaqūlūna (P1572L19) and after ḥattā (P1572L12), the usual form in the nights before; the print has only ان and انه.
+- Our readings, no dictionary checked: fī ḥaẓẓihi 'at his ease' (P1571L20); yuhawwinu … bi-dhālika al-tājir, 'make it easy for me to meet the merchant' (P1572L16); al-khiyara (P1572L18); the vowels of Fāqūn.
+- Read once against the page images; besides the places above, four words filled with ink were zoomed.
+- Nothing waits on the owner. Night 521 (P1573L20) is next.

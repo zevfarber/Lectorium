@@ -5166,3 +5166,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our copy has a reader's pencil marks (English glosses and vowel signs). P1613L17 رجلا and باجرته carry signs there that the Toronto copy lacks: left out as pencil. P1614L20: the Toronto copy has a raised dot after عليهم, ours has none: left out.
 - The signatures at the foot of pp. 1612 (1) and 1618 (ب) are not transcribed.
 - Nothing waits on the owner.
+
+## Night 537 (P1613L15–P1616L02, published 2026-12-24, unattended)
+- The night begins at the heading قالت بلغني (P1613L15), before its own label, as `publish-runbook.md` says. **The editors' preface of volume 3 (P1612L01–P1613L14) is left out** of the reading edition; it stays in the archive.
+- Four misprints corrected (`emend.json`): P1614L12 سجانك, P1614L15 عمأتفعل, P1614L17 اخسن, and P1615L16 الاطمعة for الاطعمة, which the transcribing run had not listed.
+- The reviewer read every line of the night against our scan (this batch had only one reader): no wrong word. Two marks are doubtful, for a transcribing run to look at; the archive was not changed:
+  - P1615L18 الجوارى: two merged dots seem to stand under the last letter, so probably الجواري. Published with ى.
+  - P1614L17 اخسن: the mark over the second letter may be a blot or a damaged sort and not a dot. Then the print has احسن, and the `emend.json` entry and the misprint note go. The published word, احسن, is right either way.
+- P1614L09 فتقدم الى ذلك, 'he went up to that': a noun may have dropped out. Kept, with a note.
+- Nothing waits on the owner.

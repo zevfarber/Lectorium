@@ -24,6 +24,7 @@ for the drafter. Record: `../text-sources.json`.
 ## Names (runs add to this list)
 Bible and map names in English: Adam, Eve, Noah, Africa, Europe, Asia, Troy, Thrace (Trákíá), Turkey (Tyrkland), the Mediterranean, Priam. Odin, Thor, Sif, Frigg in English form.
 The Prologue's other foreign names stand as printed, in the nominative where the print shows it (Múnón or Mennón, Tróán, Trór, Lóríkus, Lórá or Glórá, Síbil, Vóden, Frígíðá, Athra, Annan, Bjár); Norse names in the Norse nominative (Skjöldr, Friðleifr, Þrúðheimr).
+Part 02: Saxony (Saxland), East Saxony, Westphalia (Vestfál), the land of the Franks (`l` Frankland), Jutland, Sweden, Norway, Denmark, England; Reiðgotaland, Sigtún and Háleygjatal stay. Families in the Norse plural: the Völsungar, Skjöldungar, Ynglingar, Æsir. Heingestr, Svipdagr, Fróði; Gave as printed.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -39,3 +40,8 @@ The Prologue's other foreign names stand as printed, in the nominative where the
 | um fram | beyond | surpass, more than |
 | fóstri | foster-father, foster-son | foster-father, foster-son |
 | fá + genitive of a woman | get | marry |
+| tunga (language) | tongue | language |
+| langfeðr | forefathers | forefathers |
+| ríkismenn | powerful-men | great men |
+| ár ok friðr | a (good) year and peace | good harvests and peace |
+| ráða fyrir | rule over | rule over |

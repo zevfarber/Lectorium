@@ -8,9 +8,9 @@
   {
    "id": "poetic-edda-01",
    "seq": 1,
-   "pages": "1–4",
+   "pages": "1–3",
    "cite": "Vǫluspá, pp. 1–3",
-   "words": 1100,
+   "words": 454,
    "starts": "at the title of the poem on p. 1, or at the prose that leads into it under the marginal name",
    "ends": "at the end of the last stanza that begins on p. 3 (it may run over onto p. 4)",
    "chapters": [],
@@ -19,14 +19,17 @@
    "titleEn": "Völuspá (The Seeress’s Prophecy)",
    "file": "poetic-edda-01.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "How the world was made",
+   "closing": "Skuld ena þriðio.",
+   "sha256": "20169740e96bb09ef8e28f5ee646f537cb565a3d2a9b973d644955ad25e58be9"
   },
   {
    "id": "poetic-edda-02",
    "seq": 2,
    "pages": "4–8",
    "cite": "Vǫluspá, pp. 4–7",
-   "words": 1389,
+   "words": 753,
    "starts": "right after the previous part, with the first stanza that begins after p. 3",
    "ends": "at the end of the last stanza that begins on p. 7 (it may run over onto p. 8)",
    "chapters": [],
@@ -35,14 +38,18 @@
    "titleEn": "Völuspá (The Seeress’s Prophecy)",
    "file": "poetic-edda-02.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The seeress looks ahead",
+   "closing": "en himinn klofnar.",
+   "after": "Skuld ena þriðio.",
+   "sha256": "da7a946fb8f09e5868262a4680e77dce03c981c40cf0bf2753425cae5d906cb9"
   },
   {
    "id": "poetic-edda-03",
    "seq": 3,
    "pages": "8–9",
    "cite": "Vǫluspá, pp. 8–9",
-   "words": 727,
+   "words": 267,
    "starts": "right after the previous part, with the first stanza that begins after p. 7",
    "ends": "at the end of the poem and of its closing prose (about p. 9), just before Hávamál",
    "chapters": [],
@@ -51,7 +58,11 @@
    "titleEn": "Völuspá (The Seeress’s Prophecy)",
    "file": "poetic-edda-03.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The end and after",
+   "closing": "nú mun hón søkkvaz.",
+   "after": "en himinn klofnar.",
+   "sha256": "d7ae7d83323ae72138f420d2c1d81e9902efaf671f49877fd49d726714907bf1"
   },
   {
    "id": "poetic-edda-04",

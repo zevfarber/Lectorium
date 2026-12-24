@@ -4,9 +4,9 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| poetic-edda-01 |  | Vǫluspá, pp. 1–3 | todo |
-| poetic-edda-02 |  | Vǫluspá, pp. 4–7 | todo |
-| poetic-edda-03 |  | Vǫluspá, pp. 8–9 | todo |
+| poetic-edda-01 | How the world was made | Vǫluspá, pp. 1–3 | established |
+| poetic-edda-02 | The seeress looks ahead | Vǫluspá, pp. 4–7 | established |
+| poetic-edda-03 | The end and after | Vǫluspá, pp. 8–9 | established |
 | poetic-edda-04 |  | Grípisspá, pp. 95–97 | todo |
 | poetic-edda-05 |  | Grípisspá, pp. 98–100 | todo |
 | poetic-edda-06 |  | Grípisspá, pp. 101–102 | todo |

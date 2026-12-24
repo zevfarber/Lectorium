@@ -50,6 +50,11 @@ Record: `../text-sources.json`.
 | skǫrungr | woman (man) of mark (`l`); woman of spirit, outstanding (`i`) |
 | falla óheilagr | fall un-holy (`l`); be killed with no payment due (`i`) |
 | Varmalœkr, Engey, Laugarnes, Borgarfjǫrðr | as in the Norse |
+| Sigurðr Fáfnisbani | Sigurðr Fáfnir's-Killer (`l`); Sigurðr the Killer of Fáfnir (`i`) |
+| húskarl / þræll | house-man / slave (`l`); farmhand / slave (`i`) |
+| sitja á sér | sit on oneself (`l`); keep oneself in check (`i`) |
+| mæla eptir e-m / eptirmæli | speak after / after-speech (`l`); speak up for (`i`) |
+| Veiðilausa, Kaldbakr, Kaldbakshorn | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

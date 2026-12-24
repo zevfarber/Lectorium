@@ -5577,3 +5577,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: jawārahu as a form without ي. al-ʿāl is read as the spoken word ‘first rate’ (Spiro 1895, opened by the reviewer); Lane has ‘high-priced’.
 - No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 565 (P1687L14–P1690L06, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the ten extended ones through once more and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not extended.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1689L19 مضيبة (corrected, note); P1688L18 فاحضروهم (an upright on our copy only, a blemish); P1689L07 اسأل and L13 على (as in the archive).
+- Not confirmed in a source: tadākhala ʿalā ‘to press’ (from the context; Lane ‘solicit’); that ‘I have sold it and taken the price’ is the formula of the bargain (our reading of the passage); amlāk as a plural of malak.
+- **No advisory, decided by the publisher under publish-runbook §0a:** the old man marries his daughter, ‘young in years’ (ṣaghīrat al-sinn, no age given), to Sindbad. The text describes no sexual act, so nothing is skipped, and that section ties the advisory to a skipped passage. Nights 551, 553, 554 and 558 have one without a skip, for killings and burial alive; the owner may want one here too.
+- Nothing waits on the owner.

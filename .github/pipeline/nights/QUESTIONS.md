@@ -5430,3 +5430,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1653L03 شريحته: "girth" is a guess from the sense, and the note says so.
 - Not looked up in a source: ḥaẓẓ as "pleasure", barrada "to file", aʿraḍa for ʿaraḍa, rikāb for the pair of stirrups.
 - Nothing waits on the owner.
+
+## PDF 1746–1753 (pp. 1724–1731, vol. 3 pp. 115–122, archived 2026-12-24, unattended)
+- **Two readings by two helpers, the second blind** (written before the first was opened; the second reader knew beforehand only where the night labels and the new tale stand). A program compared them: 24 places differed. Four were only the place of the shadda in الّا and follow the archive's spelling. The second reader settled the other 20 on enlarged crops of our scan beside the Toronto copy; there was no third reader.
+- The first reading was changed in eight places besides الّا. Seven are only word spacing: P1724L07 هوالى, P1724L08 آخرما, P1726L02 لامحاله, P1726L13 هومختل, P1728L14 الوزيرهوخاتم, P1729L22 مدةايام closed up, P1729L03 بما جرى apart. In P1727L17 both readers had ended the word for "cushion" in ة, but neither copy has the dots: الوساده.
+- The second reader had passed over three misprints that the first had caught; the crops of both copies confirm the first: P1728L09 فاهذيتها (فاهديتها), P1730L13 نغرق (فغرق), P1731L12 ليستريج (ليستريح).
+- Other likely misprints, kept as printed: P1724L07 المومنين without hamza; P1724L08 علي and P1725L04 متي (dots in both copies); P1727L17 الوساده (الوسادة, as in L21); P1728L16 أبائي; P1728L21 الدره; P1729L01 التأجر (التاجر); P1730L02 امرأه; P1731L01 وزج (زوج).
+- Still open:
+  - P1729L02 فتكرمه: in both copies the letter before the final ه looks like a small د (فتكرده); read as a worn م, as in L04.
+  - P1726L14 رأَها: a flat stroke over the hamza (fatha, or a flat madda).
+  - P1729L12 بمِرْوحة: the sukun stands between ر and و.
+  - P1730L10–L11 ولم ينهه ولده, where the sense wants والده.
+- Words closed up in print stay joined, as P1724L02 السعيدان, P1724L03 لمارأى, P1728L17 وطاعةثم, P1731L17 وارادان.
+- The signature at the foot of p. 1730 (ط) is not transcribed.
+- Nothing waits on the owner.

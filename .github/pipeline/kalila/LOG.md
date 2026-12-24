@@ -109,3 +109,6 @@ Unsure: 185.12 اجحارهنّ and 200.14 وجحرى (burrows; the type does no
 2026-12-24 · kalila-036 · PUBLISHED · de Sacy pp. 180.1–184.8 (opens the chapter of the Owls and the Crows) · 49 units, 253 new glossary entries, 11 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 2 medium and 7 low in the units, 9 medium and 5 low in the glossary; pass 2: nothing. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 181.2 لك ولك, 181.14 حامين عنه, 184.1 صحيح ما أوتى.
+2026-12-24 · kalila-037 · PUBLISHED · de Sacy pp. 184.8–189.10 · 71 units, 308 new glossary entries, 18 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 1 medium and 3 low in the units and the about, 13 medium and 7 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 185.12 اجحارهنّ, 188.4 فاستعدّ and the imperative before بنا اليه, 189.6 يمقت بما, and which bird الصفرد is.

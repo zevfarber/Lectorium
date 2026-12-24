@@ -114,11 +114,11 @@
 | shiva-purana-108 |  |  | established |
 | shiva-purana-109 |  |  | established |
 | shiva-purana-110 |  |  | established |
-| shiva-purana-111 |  |  | todo |
-| shiva-purana-112 |  |  | todo |
-| shiva-purana-113 |  |  | todo |
-| shiva-purana-114 |  |  | todo |
-| shiva-purana-115 |  |  | todo |
+| shiva-purana-111 |  |  | established |
+| shiva-purana-112 |  |  | established |
+| shiva-purana-113 |  |  | established |
+| shiva-purana-114 |  |  | established |
+| shiva-purana-115 |  |  | established |
 | shiva-purana-116 |  |  | todo |
 | shiva-purana-117 |  |  | todo |
 | shiva-purana-118 |  |  | todo |

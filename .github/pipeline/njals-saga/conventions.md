@@ -468,6 +468,18 @@ Record: `../text-sources.json`.
 | Sigurðr hringr | Sigurðr Ring |
 | Hvammverjar, Fljótamenn | the Hvammr-people, the Fljót-men (`l`); the people of Hvammr, of Fljót (`i`) |
 | Mǫðruvellir, Sæmundarhlíð, Hálogaland, Áll, Hǫfði | as in the Norse; explained in the note |
+| Snorri goði | Snorri goði (`l`, `i`) |
+| Þorsteinn þorskabítr | Þorsteinn Cod-Biter |
+| Þórólfr mostrarskegg | Þórólfr Mostr-Beard |
+| Ǫrnólfr fiskreki | Ǫrnólfr Fish-Driver |
+| Ari enn fróði | Ari the Learned |
+| Þorgils reyðarsíða | Þorgils Whale-Side |
+| Óleifr feilan | Óleifr Feilan (not translated) |
+| Ǫnundr tǫskubak | Ǫnundr Bag-Back |
+| Þorgrímr skrauti, Þorkell enn fagri | Þorgrímr the Showy, Þorkell the Fair |
+| hǫfðingjaefni | chieftain-stuff (`l`); promising chieftain (`i`) |
+| þingreið | thing-ride (`l`); riding to the Althing (`i`) |
+| Helgafell, Hvammsfjǫrðr, Sælingsdalstunga, Sólheimar, Kirkjubœr (at Síða) | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

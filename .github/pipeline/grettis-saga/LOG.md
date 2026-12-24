@@ -2,3 +2,4 @@
 
 - 2026-12-23 · set up · 70 parts, about 67,487 words; edition and scan in ../text-sources.json
 - 2026-12-24 · grettis-saga-001, 002, 003, 004 · established · chapters 1–6, pp. 1–16 · two independent readings from the page images: no letter different; the doubtful places settled on fresh crops, pp. 1–5 read a third time, the rest not · one misprint corrected (12.1; QUESTIONS.md) · the book's own list of corrections (p. LI) has nothing for the text of these pages · pinned
+- 2026-12-24 · grettis-saga-001 · published · 38 units; drafted by one helper, reviewed by another in two passes against pp. 1–5; background intro corrected (date, years of outlawry); editions.html line added; six LEXICON entries

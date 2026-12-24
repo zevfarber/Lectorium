@@ -21,3 +21,28 @@ Record: `../text-sources.json`.
 | Ásmundr hærulangr | Ásmundr Grey-Locks |
 | Þorbjǫrn ǫngull | Þorbjǫrn Hook |
 | Þorsteinn drómundr | Þorsteinn Drómundr (left; its sense is doubtful) |
+| Ófeigr burlufótr | Ófeigr Clumsy-Foot |
+| Ívarr beytill | Ívarr Beytill (left; its sense is uncertain) |
+| Guðbrandr kúla | Guðbrandr Hump |
+| Óláfr enn helgi | Óláfr the Holy |
+| Haraldr lúfa | Haraldr Tangle-Hair |
+| Kjǫtvi enn auðgi | Kjǫtvi the Rich |
+| Þórir haklangr | Þórir Long-Chin |
+| Geirmundr heljarskinn | Geirmundr Hel-Skin |
+| Eyvindr austmaðr | Eyvindr East-Man (note: a man from the east) |
+| Hallvarðr súgandi | Hallvarðr Súgandi (left; its sense is uncertain) |
+
+Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
+
+## House renderings (runs add to this list)
+| Norse | `l` | `i` |
+|---|---|---|
+| þeir / þau + a name | they-and-X | X and his men; he (she) and X |
+| vestr um haf | west over the-sea | west over the sea (note once: the British Isles) |
+| leggja at | lay at | attack (at sea) |
+| á annat borð skipi | on one side to-the-ship | alongside the ship |
+| félagi | partner | partner |
+| berserkr / úlfheðnar | berserk / wolf-skins | berserk / Wolf-Skins |
+| stafnbúi | stem-dweller | stem-man |
+| sǫx | the bows | the bows |
+| óvígr | un-fighting | out of the fight |

@@ -373,6 +373,18 @@ Record: `../text-sources.json`.
 | Hildiguðr | Hildiguðr (another form of Hildigunnr) |
 | kvánarmundr | bride-price |
 | Svínafell, Espihóll, Njarðvík, Veradalr | as in the Norse; explained in the note |
+| mannaforráð | men's-rule (`l`); authority over men (`i`) |
+| fimtardómr | the-fifth-court (`l`); the Fifth Court (`i`) |
+| tylft, tylpt | twelve, twelves |
+| vefangsmál / vefengja | divided-court-case / divide on (`l`); case of a divided court / not agree (`i`) |
+| ljúgvitni / ljúgkviðr | false witness / false verdict |
+| nefna ór (dómi) | name out of (the court) |
+| sœkjandi / verjandi | prosecutor / defender (`l`); plaintiff / defendant (`i`) |
+| taka upp (goðorð) | take up (`l`); set up (`i`) |
+| Hǫskuldr Hvítanessgoði | Hǫskuldr Hvítanes-goði (`l`); Hǫskuldr, the goði of Hvítanes (`i`) |
+| Melmannagoðorð, Laufæsingagoðorð | the-Melmenn's-, the-Laufæsingar's-goðorð (`l`); that of the people of Melr, of Laufáss (`i`) |
+| Norðlendingafjórðungr | the-Norðlendingar's-quarter (`l`); the North Quarter (`i`) |
+| Ossabœr, Hvítanes, Miðfjǫrðr | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

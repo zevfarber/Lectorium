@@ -5195,3 +5195,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1616L14 الابَيات: the printed fatḥa stands over the ب in our copy only and is not in the Toronto copy, so it is probably a reader's pencil mark. The published word is pointed الْأَبْيَات.
 - Not looked up: the derivation of سقالة from Italian scala, and the metre of the verse (wāfir).
 - Nothing waits on the owner.
+
+## PDF 1650–1665 (pp. 1628–1643, vol. 3 pp. 19–34, archived 2026-12-24, unattended)
+- Two batches of eight pages, archived in one run. **One reader transcribed each; a second reader compared every line with our scan, but with the first reading in view.** So this was not the runbook's independent second pass, and there was no adjudicator. Doubtful places were enlarged beside the Toronto copy. The helper who archived them ran the gate and did not read the pages again.
+- The second reader changed four places in the first batch and none in the second: P1629L16 رأيتهأ (clear hamza on the last alif in both copies; a misprint for رأيتها), and three word divisions, P1633L16 ودعا لي, P1634L17 وحملوها لي, P1634L20 اقمنا بها (the last is the least sure).
+- Likely misprints, kept as printed (both copies): P1631L19 الزامان (الزمان); P1632L20 عظيمه (عظيمة); P1635L14 بمائه (بمائة); P1639L13 الجزيزة (الجزيرة); P1640L01 ونقتلة (ونقتله); P1640L16 حتي (حتى); P1643L04 التفاته (التفاتة); P1643L21 السند البحري (السندباد).
+- Still open:
+  - P1634L14 ويزرقّهم: a paler ر after the ز in our copy, only a gap in the Toronto copy; the sense is ويزقّهم.
+  - P1633L21 and, less doubtful, P1628L18 في: the dots run into the bowl; may be فى.
+  - P1632L22 الذبيحة: very faint in our copy, not looked at in the Toronto copy.
+  - P1642L15 امسي: a blob under the bowl in both copies; may be امسى.
+  - P1638L06 خوفنا: broken in both copies, read by the sense.
+  - P1638L20 فاعجبه: the dot looks double in our copy, single in the Toronto copy.
+  - P1643L21: a short stroke before اليّ in both copies, a raised spacer or a kasra; not recorded.
+- Set loosely in print, written as words: P1636L11 كثير اهل; P1637L02 وقد احاطوا; P1637L23, P1639L16 قد ارتجت; P1642L14 شدا وثيقا. Words closed up in print stay joined.
+- The signatures at the foot of pp. 1634 (ث) and 1642 (ج) are not transcribed.
+- Nothing waits on the owner.

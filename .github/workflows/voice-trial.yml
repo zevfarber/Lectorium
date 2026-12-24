@@ -1,0 +1,50 @@
+name: Voice trial
+
+# Scores a cheaper voice against the current one on a small sample (.github/listen/voice_trial.py).
+# Runs only when the script or this file changes on a claude/ branch, or by hand. Sends about 35,000
+# characters to Google (under US$0.20 on WaveNet), which the monthly count does not include.
+
+on:
+  push:
+    branches: ['claude/**']
+    paths:
+      - '.github/listen/voice_trial.py'
+      - '.github/workflows/voice-trial.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /.github/scripts/
+            /.github/listen/
+            /havamal-*.json
+            /audio/havamal-gestathattr/
+            /audio/havamal-odins-doemi/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          python3 -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
+          python3 -m pip install --quiet transformers phonemizer numpy
+      - name: Trial
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: >
+          python3 .github/listen/voice_trial.py --lang "Old Norse" --voice de-DE-Wavenet-B
+          --stories havamal-gestathattr,havamal-odins-doemi --sample 30 --out out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-trial
+          path: out

@@ -72,3 +72,6 @@ zoom except 136.4, 137.5, 138.2, 138.4; the glossary and most notes were read in
 
 2026-12-24 · kalila-028 · ESTABLISHED · de Sacy pp. 139.5–144.13 · two blind readings from the page images; 99 lines compared, no difference; every page looked at once more (not letter by letter).
 029 begins in the middle of line 144.13 (pages in parts.json changed to match). Unsure: 142.14 دمنه (a dot taken as a speck). In emend.json: 141.15 (the edition's own list); ours, 141.9 حياتك for حيائك. No role on Sonnet.
+2026-12-24 · kalila-029, 030, 031 · ESTABLISHED · two blind readings each from the page images; compared by script, 5 lines differ (151.9, 153.1, 153.3, 154.15 in 030; 158.11 in 031), settled on fresh crops with the doubts; the pages were not gone over a third time.
+029 = 144.13–150.4 (from the pinned end of 028), 030 = 150.4–155.5, 031 = 155.5–159.7 (end of the chapter); pages in parts.json changed to match.
+Unsure: 147.1 فاتاهم (blot), 152.8 تلمنى (run together), 154.14 وبخطائها (place of the hamza). In emend.json: 150.5, 155.1 from the edition's list; 151.9, 153.13, 154.15, 156.6, 158.11 ours.

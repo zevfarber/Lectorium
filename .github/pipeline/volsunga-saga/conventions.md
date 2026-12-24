@@ -116,5 +116,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | jáyrði | yes-word | consent |
 | frumverr | first-husband | first husband |
 | Garðakonungr | king-of-Garðar | the king of Garðar |
+| snildarverk | deed-of-skill | brave deed |
+| hlýri (in verse) | brother | brother |
+| launmæli | secret-talk | secret talk |
+| heiptyrði, heiptarorð | hate-words | words of hate |
+| grimt ǫl | grim ale | cruel ale |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

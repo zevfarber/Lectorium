@@ -341,6 +341,11 @@ Record: `../text-sources.json`.
 | Valhǫll | Valhalla |
 | langskip / kaupskip | longship / trading-ship (`l`), merchant ship (`i`) |
 | henda reiður á | take heed on (`l`); take notice of (`i`) |
+| bera e-n undan | carry someone away-from (it) (`l`); clear someone (`i`) |
+| níðaz á e-m | act basely to / towards |
+| búlki | the cargo |
+| Mǫrðr órœkja | Mǫrðr Careless (`l`); Mǫrðr the Careless (`i`) |
+| Hrappstaðir, Gautavík, Berufjǫrðr | as in the Norse |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

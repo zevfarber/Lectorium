@@ -386,3 +386,4 @@
 - 2026-12-24 · shiva-purana-108 (Pārvatī 3): v. 18 शृण्व स्मद्° (gap), v. 33 °कर्तणां (for °कर्तॄणां), v. 37 निवीतही ना (gap, sense unclear), v. 38 प्रसीदंतु (for प्रसीदतु) kept as printed; v. 36 तमोमयी read with a stroke beside the o-sign taken as a fleck; v. 22 is a single half-line in print.
 - 2026-12-24 · shiva-purana-109 (Pārvatī 4): v. 28 °तीरष्यामि (for °तरिष्यामि) and v. 31 ऽनारदं (for ऽनादरं) kept as printed.
 - 2026-12-24 · shiva-purana-110 (Pārvatī 5): v. 50 °स्तयोः: a small dot over त taken as a fleck; v. 14 प्रत्यक्षंतां and v. 48 °न्द्रैकधिष्ठितम् kept as printed.
+- 2026-12-24 · shiva-purana-103 (Satī 23): v. 18 does not say plainly which kind of devotion is the higher, and the first half of v. 28 is translated in part by guess; both marked [?] in the English. v. 43 the object of अन्वजयं is supplied (the Sun).

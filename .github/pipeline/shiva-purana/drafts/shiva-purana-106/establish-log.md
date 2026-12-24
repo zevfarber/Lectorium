@@ -13,3 +13,4 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 - v. 10 `कृत्वा`: a thin upright tick stands over the व; the dot of शिवं on the same line is broader. Taken as a fleck, not as कृत्वां.
 - v. 5 °रनिर्भरा; v. 7 °यिषुस्तदा; v. 17 सिह° without a dot; v. 21 °बर्द्धन° with ब: so printed.
 - v. 24 ताम्विवाह्य: a worn व like त्र. v. 16 स्थितोहि, speaker देवाऊचुः before v. 23: close.
+- v. 21 °हितेच्छया (seen when the draft was reviewed, on a zoom): a second, shorter stroke stands over ते beside the e-sign, so that it can look like तै. Kept as ते, the only word that fits.

@@ -394,3 +394,4 @@
 - 2026-12-24 · shiva-purana-113 (Pārvatī 8): v. 13 °कंर्ण्य° (for °कर्ण्य°), v. 23 कुलिपेरपि and °स्त्वकप्रदः, v. 31 सुर्णाभा (for सुवर्णाभा), v. 35 तस्त्वं kept as printed; v. 44 a dot over स्त not read.
 - 2026-12-24 · shiva-purana-114 (Pārvatī 9): v. 2 किममवत्तात (for किमभवत्तात) kept as printed; v. 11 सर्वं read, not सर्वे.
 - 2026-12-24 · shiva-purana-115 (Pārvatī 10): v. 7 स्वगिरि read where the arch of the second i-sign is not printed (it looks like स्वगिार), without a dot, for स्वगिरिं; v. 3 °शिवादो (for °विवादो) kept as printed.
+- 2026-12-24 · shiva-purana-106 (Pārvatī 1): v. 5 sarvarddhibhir anirbharā marked [?] ("never sated, for all her riches" is a guess); v. 26 अपरवचः kept, with अमरवचः told as a possibility in the note; v. 21 °हितेच्छया read where a second short stroke stands over ते.

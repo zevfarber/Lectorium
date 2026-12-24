@@ -17,3 +17,7 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Pin
 `PINNED shiva-purana-068 c4673ca99839` (tried in a scratch copy)
+
+## Added by the reviewer of 066 and 067, 2026-12-24
+- The whole established text was read against the leaves (n0128–n0130) once more: no difference.
+- Two misprints that the list above leaves out, looked at on a zoom: v. 16 ध्यायच्छिवम् (ध्यायञ्छिवम्; the same line has पश्यञ्छिव° with a clear ञ्); v. 23 श्रुतवाहनम्, clear in the print (perhaps श्रुतवानहम्, 'I have heard' [?]). The text stays as printed.

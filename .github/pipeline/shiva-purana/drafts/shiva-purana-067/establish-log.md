@@ -25,3 +25,6 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Pin
 `PINNED shiva-purana-067 4f337d7d4fde` (tried in a scratch copy)
+
+## Added at the review, 2026-12-24
+- v. 9 विष्णोविशेषतः need not be a misprint: it reads as viṣṇo (vocative) viśeṣataḥ.

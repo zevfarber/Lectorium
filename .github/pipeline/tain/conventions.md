@@ -410,3 +410,6 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | stúaga urchuill (uncertain) | hoops of-hindrance | hoops of hindrance |
 | dunadgnuis; tulmong | fort-face; forehead-hair | wide face; forelock (of the earth, the world) |
 | Findchad Fer bend uma | Findchad Man of-Horns of-bronze | Findchad, the Man with Horns of Bronze |
+| co X co a Y (the muster, 053–054) | to X to his Y | to X at his Y |
+| inber; tochur | river-mouth; causeway | river-mouth; causeway |
+| Bolg, Builg (without Fir) | Bolg | the Bolg (note: the Fir Bolg) |

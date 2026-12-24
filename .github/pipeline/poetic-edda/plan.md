@@ -32,5 +32,5 @@
 | poetic-edda-26 | The fight at Atli’s house | Atlamál, pp. 151–153 | published |
 | poetic-edda-27 | Guðrún’s revenge | Atlamál, pp. 154–156 | published |
 | poetic-edda-28 | Atli’s last words | Atlamál, pp. 156–158 | published |
-| poetic-edda-29 |  | Guðrúnarhvǫt, pp. 158–161 | todo |
-| poetic-edda-30 |  | Hamðismál, pp. 161–164 | todo |
+| poetic-edda-29 | Guðrún sends out her sons | Guðrúnarhvǫt, pp. 158–161 | established |
+| poetic-edda-30 | The sons of Iónakr | Hamðismál, pp. 161–164 | established |

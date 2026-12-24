@@ -4740,3 +4740,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: الجزيره without dots; السعيدان, ساعةفرأى, شديداحتى, لايعد, ولايحصى, لايكون, يمليخافلما, لهاثم, جالسابين as one word.
 - Our readings: Yamlīkhā; wa-khallafahu, ‘left him behind’ (the note now gives wa-khalafahu, ‘he succeeded him’, as the other reading); the Queen’s telling from P1528L13 without quotation marks.
 - Nothing waits on the owner.
+
+## Night 499 (P1528L18–P1531L04, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- No misprint corrected. Kept as printed: السعيدان, لاتعد, ولايكون, ولايحصى, ولوطلب as one word; the dotted ي of علي (P1530L18); فى, يرزقنى.
+- P1530L04 واني: the draft read wa-annī; changed in review to wa-innī, since it opens a new statement after wa-hā anā.
+- Our readings: the vowels of Ṭayghamūs, Shahlān, ʿAyn Zār and Bahrawān; nāẓirahu, ‘the star in aspect to it’; maʿādin, ‘precious stones’; wa-al-ḥadhara, the accusative of warning.
+- Notes checked in old books: the ascendant and the aspects in the Encyclopaedia Britannica of 1911 (Astrology); bahlawān as Persian in Johnson’s Persian dictionary (pahlawān, hero, champion); the marriage contract by offer and acceptance in Hughes, Dictionary of Islam. That a groom may name a proxy was not found there, so the note now says only what the letter says.
+- The young man’s story runs on into Night 500; its closing quotation mark is set before the dawn formula.
+- Nothing waits on the owner. Night 500 (P1531L05) is next.

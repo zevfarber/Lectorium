@@ -110,5 +110,11 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | misseri | half-year | half a year |
 | drekka brúðlaup til | drink a wedding to | celebrate a wedding with |
 | brœðralag | brotherhood | (sworn) brotherhood |
+| bónorð | wooing | proposal |
+| gullspori | gold-spur | golden spur |
+| vafrlogi | wavering-flame | ring of fire |
+| jáyrði | yes-word | consent |
+| frumverr | first-husband | first husband |
+| Garðakonungr | king-of-Garðar | the king of Garðar |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

@@ -25,3 +25,4 @@
 - 2026-12-24 · volsunga-saga-15 · published · chapters 25–26, pp. 194–198 · 79 units, 176 new glossary forms · two review passes, both by one helper, not the drafter: one moderate correction, the rest minor · PASS · no audio (paused)
 - 2026-12-24 · volsunga-saga-16 · established · chapter 27, pp. 198–200 · two readings from the page images: no difference; the settler looked through the pages once on half-page images · one correction in QUESTIONS.md · nothing UNSURE · pinned
 - 2026-12-24 · volsunga-saga-17 · established · chapter 28, pp. 200–202 · two readings from the page images: no difference; the settler looked through the pages once on half-page images · corrections in QUESTIONS.md · nothing UNSURE · pinned
+- 2026-12-24 · volsunga-saga-16 · published · chapter 27, pp. 198–200 · 47 units, 88 new glossary forms · two review passes, both by one helper, not the drafter: all corrections minor · PASS · no audio (paused)

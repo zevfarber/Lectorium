@@ -50,5 +50,9 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | óskǫp | evil-spells | evil spell |
 | fǫðurhefnd | father-vengeance | vengeance for a father |
 | þeir Sigmundr | They Sigmundr | Sigmundr and Sinfjǫtli |
+| haugr | mound | mound |
+| forstofa | fore-room | entrance room |
+| vǫlva | seeress | seeress |
+| nafnfestr | name-fastening | the gift that goes with a name |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

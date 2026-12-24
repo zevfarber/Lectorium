@@ -28,6 +28,7 @@ Part 02: Saxony (Saxland), East Saxony, Westphalia (Vestfál), the land of the F
 Part 03: Hárr, Jafnhárr, Þriði are High, Just-as-High, Third in `l` and `i`; Gangleri stays, and Gylfi is so called in the narrative. Hávi is the High One. Odin's other names stay in Norse (Alföðr, Herjan, Sváfnir …). Asgard, Valhalla, Hel in English form; Jötunheimar, Niflheimr, Niflhel, Múspell, Múspellsheimr, Ginnungagap, Hvergelmir, Élivágar, Gimlé, Selund, Lögrinn and the rivers stay. Bragi the Old, Þjóðólfr of Hvinir.
 Part 04: Night, Day, Earth in English when they are persons (Nótt, Dagr, Jörð; the note gives the Norse); Thor of the Æsir (Ása-Þórr). Búri, Borr, Bestla, Bölþorn, Vili, Vé, Auðumla, Bergelmir, Askr, Embla, Fjörgvinn, Nörfi or Narfi, Naglfari, Auðr, Ánarr, Dellingr, Hliðskjálf, Hrímfaxi, Skinfaxi and the dwarfs of the four quarters stay. Midgard in English form.
 Part 05: Moon and Sun in English when they are persons (Máni, Sól; the note gives the Norse); Baldr, Thor. Járnviðr (`i` the first time with "the Iron Wood"), Bifröst, Ásbrú, Iðavöllr, Glaðsheimr, Vingólf, Yggdrasill, Mímisbrunnr, Urðarbrunnr, Gjallarhorn, Níðhöggr, the norns Urðr, Verðandi, Skuld, the wolves, horses, rivers and dwarfs stay; Fenrir; the sons of Múspell. Valföðr stays.
+Part 06: Ljósálfar, Dökkálfar (`l`), the Light Elves, the Dark Elves (`i`); Summer, Winter in English when they are persons (Sumarr, Vetr). Ratatoskr, Veðrfölnir, the stags and serpents, Álfheimr, Breiðablik, Glitnir, Himinbjörg, Valaskjálf, Andlangr, Víðbláinn, Surtalogi, Hræsvelgr, Svásuðr, Vindljóni, Vindsvalr, Vásaðr stay.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -74,3 +75,9 @@ Part 05: Moon and Sun in English when they are persons (Máni, Sól; the note gi
 | norn | norn | norn |
 | skapa aldr | shape a lifetime | shape someone's life |
 | Vituð ér enn, eða hvat? | Know you yet, or what? | Do you know yet? Or what? |
+| hjörtr | hart | stag |
+| ormr | serpent | serpent |
+| aurr | mud | mud |
+| höfuðstaðr | chief-place | chief place |
+| hamr | shape | shape |
+| hunangfall | honey-fall | honeydew |

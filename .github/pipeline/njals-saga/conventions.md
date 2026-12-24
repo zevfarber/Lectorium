@@ -112,6 +112,13 @@ Record: `../text-sources.json`.
 | Hákonarnautr | Hákon's-Gift (`l`); Hákon's Gift (`i`) |
 | blandinn (of a person) | mixed (`l`); of a mixed nature (`i`) |
 | jafnræði | even-match (`l`); equal match (`i`) |
+| Þórhildr skáldkona | Þórhildr poet-woman (`l`); Þórhildr the Poetess (`i`) |
+| Hafr enn spaki | Hafr the Wise |
+| Sigfússynir | the Sigfússynir (`l`); the sons of Sigfúss (`i`) |
+| pallr | platform (`l`); the women's platform (`i`) |
+| ganga um beina | go about hospitality (`l`); serve the guests (`i`) |
+| innar / útar frá | further-in / further-out from (`l`); on the inner / outer side of (`i`) |
+| Grjótá, Mǫrk, Holt | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

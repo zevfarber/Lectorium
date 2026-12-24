@@ -37,7 +37,8 @@ LEXICON = {"fullfastliga": "ˈfʊlfastlɪga", "sinfiǫtli": "ˈsɪnfjɔtlɪ", "s
            "gráfeldr": "ˈgraːfɛldr", "gráfeldar": "ˈgraːfɛldar", "hárfagra": "ˈhaːrfagra", "vararfeldi": "ˈvararfɛldɪ",
            "fjárfari": "ˈfjaːrfarɪ", "útanferð": "ˈutanfɛrð",
            "mannfall": "ˈmanfal", "staðfestaz": "ˈstaðfɛstats",
-           "vinfengi": "ˈvɪnfɛŋgɪ", "áfátt": "ˈaːfaːt",
+           "vinfengi": "ˈvɪnfɛŋgɪ",
+           "sigfússon": "ˈsɪgfusɔn", "sigfússynir": "ˈsɪgfusʏnɪr", "eggjanarfífl": "ˈɛgjanarfiːfl", "áfátt": "ˈaːfaːt",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}
 
 

@@ -24,7 +24,7 @@ LEXICON = {"fjárforráð": "ˈfjaːrfɔraːð", "ófylgjusamr": "ˈofʏlgjʊsam
            "meðalfellsstrǫnd": "ˈmɛðalfɛlstrɔnd", "breiðafirði": "ˈbraɪðafɪrðɪ", "kvánfang": "ˈkvaːnfaŋg",
            "bjarnarfirði": "ˈbjarnarfɪrðɪ",
            "niðrfall": "ˈnɪðrfal",
-           "sauðafelli": "ˈsouðafɛlɪ", "snæfellsnes": "ˈsnɛfɛlsnɛs", "vistafari": "ˈvɪstafarɪ", "veiðifang": "ˈvaɪðɪfaŋg", "veiðifangs": "ˈvaɪðɪfaŋgs", "breiðfirzkr": "ˈbraɪðfɪrtskr", "óyfirfœrilig": "ˈoːʏvɪrfœrɪlɪg", "sauðafells": "ˈsouðafɛls", "mannaferðir": "ˈmanafɛrðɪr", "lǫgfundum": "ˈlɔgfʊndʊm", "skemtanarfǫr": "ˈskɛmtanarfɔr", "meinfanga": "ˈmaɪnfaŋga", "guðvefjarklæðum": "ˈgʊðvɛvjarklɛðʊm",
+           "sauðafelli": "ˈsouðafɛlɪ", "snæfellsnes": "ˈsnɛfɛlsnɛs", "vistafari": "ˈvɪstafarɪ", "veiðifang": "ˈvaɪðɪfaŋg", "veiðifangs": "ˈvaɪðɪfaŋgs", "breiðfirzkr": "ˈbraɪðfɪrtskr", "óyfirfœrilig": "ˈoːʏvɪrfœrɪlɪg", "sauðafells": "ˈsouðafɛls", "mannaferðir": "ˈmanafɛrðɪr", "lǫgfundum": "ˈlɔgfʊndʊm", "tannfé": "ˈtanfe", "skemtanarfǫr": "ˈskɛmtanarfɔr", "meinfanga": "ˈmaɪnfaŋga", "guðvefjarklæðum": "ˈgʊðvɛvjarklɛðʊm",
            "borgarfirði": "ˈbɔrgarfɪrðɪ",
            "langfeðgatǫlu": "ˈlaŋgfɛðgatɔlʊ",
            "þverfells": "ˈθvɛrfɛls", "þverfelli": "ˈθvɛrfɛlɪ", "lausafé": "ˈlousafe",

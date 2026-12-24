@@ -87,6 +87,8 @@ Record: `../text-sources.json`.
 | Mǫrðr gígja | Mǫrðr Fiddle (as in njals-saga) |
 | Fljótshlíðingar | the Fljótshlíð-men (`l`); the men of Fljótshlíð (`i`) |
 | Hrútsstaðir, Trollaskeið | left; the note explains |
+| Sleitu-Bjǫrn | left; the note explains |
+| Borðeyrr, Lambastaðir, Hǫfði | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -181,5 +183,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | sitja yfir hlut e-s | sit over someone's lot | press hard on someone's rights |
 | taka upp frændsemi | take up kinship | live as good kinsmen |
 | hof | temple | temple |
+| umsjá | oversight | care, help in looking after |
+| ambáttarsonr | slave-woman's-son | son of a slave woman |
+| fingrgull | finger-gold | gold ring |
+| tannfé | tooth-money | gift for the first tooth |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -15,3 +15,5 @@ One reviewer, not the drafter, two passes: first text, English, notes and glossa
 - 3 new entries corrected or made fuller: विदूरतः, खल्वात्मना, अस्मद्व्यपेक्षान्सौमित्रे. 2 known entries broadened in the review: उपास्य ('having worshipped'), रामस्य (genitive for dative). 3 more were broadened before it, all checked.
 
 Not confirmed: (a)vidūrataḥ (17); ātmakṛta and ātmanā (23); prahitā with vanam (2); what saumitriṇā sārdham goes with (14); sa sārathiḥ or sasārathiḥ (33); the sense of darśanāt (34). The notes say so.
+
+After publishing: the closing quotation marks missing in l of 10 and 23 were added (24 Dec, with part 124); built and validated again: PASS.

@@ -5261,3 +5261,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1625L13 الّي: the shadda stands over the lam-ya; read ilayya, as at P1622L14.
 - Not looked up in a source: munāfiq as a word of the Qur'an, and the remarks on hannaw-, al-sabʿ safarāt and ṣafā.
 - Nothing waits on the owner.
+
+## Night 543 (P1627L01–P1629L11, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough translation from the Arabic before opening the draft and compared every line with our scan at 300 dpi: no difference. The Toronto copy was looked at only for P1627L15, P1628L01 and P1628L17.
+- A third helper, who publishes it, read the text, all three layers, the notes and the new glossary entries through once more against the archived Arabic, and the older entries only in their first 260 to 420 characters. That helper did not open the page images.
+- Changed at that reading: the part label (as in Nights 539–542), "be-He-exalted" in the literal layer, P1628L07 ما كل مرة pointed kulla (adverbial, "every time") where the draft had kullu, and one doubled glossary extension taken out (فَلَاحَ).
+- No misprint. P1627L15 الجزيره stands without dots in both copies and is kept.
+- P1628L13 مهني is uncertain: read mahnī, the note names the other possibility.
+- P1629L03 فعلمت: read ʿallamtu, "I marked".
+- P1628L17: Qurʾān 2:156, with the print's own vowel signs as they stand.
+- Not looked up in a source: qāma ʿalā ḥaylihi, the "blower of fire" phrase, rasaynā, hamma fī. The jar saying was not found in a proverb collection.
+- Nothing waits on the owner.

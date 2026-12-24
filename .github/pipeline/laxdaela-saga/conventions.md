@@ -89,6 +89,7 @@ Record: `../text-sources.json`.
 | Hrútsstaðir, Trollaskeið | left; the note explains |
 | Sleitu-Bjǫrn | left; the note explains |
 | Borðeyrr, Lambastaðir, Hǫfði | left; the note explains |
+| Írar | the Irish |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -187,5 +188,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ambáttarsonr | slave-woman's-son | son of a slave woman |
 | fingrgull | finger-gold | gold ring |
 | tannfé | tooth-money | gift for the first tooth |
+| hamingja | luck | good luck (note) |
+| hafvilla | sea-bewilderment | losing one's bearings at sea |
+| stafn / skutstafn | stem / stern-stem | prow, stem / stern |
+| vágrek | wave-wreck | wreck |
+| at óreyndu | at untried | without a struggle |
+| skipsforingi | ship's-leader | leader on the ship |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

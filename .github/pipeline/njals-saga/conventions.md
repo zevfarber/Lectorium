@@ -235,6 +235,13 @@ Record: `../text-sources.json`.
 | sitja fyrir / fyrirsát | sit before, fore-sitting (`l`); lie in wait, ambush (`i`) |
 | austmaðr | east-man (`l`); Norwegian (`i`) |
 | varr um sik | wary about himself (`l`); on his guard (`i`) |
+| mik dreymir | (it) dreams me (`l`); I dream (`i`) |
+| koma (vápni) við | come with (a weapon) against (`l`); use (a weapon) (`i`) |
+| vígi | defence-place (`l`); place to defend (`i`) |
+| ráðamaðr | counsel-man (`l`); steward (`i`) |
+| tǫrguskjǫldr | targe-shield (`l`); small round shield (`i`) |
+| sax | short-sword (`l`); short sword (`i`) |
+| berskjaldaðr | bare-shielded (`l`); without one's shield up (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

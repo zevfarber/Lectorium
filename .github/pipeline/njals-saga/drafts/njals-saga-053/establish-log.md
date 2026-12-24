@@ -12,3 +12,6 @@ The settler looked only at the places in the table on fresh crops. Before pinnin
 As printed: 209.6 hina; 209.7 Gunnarr at Hlíðarenda, síz; 209.23–24 two speeches in a row by the same women; 210.2, 210.6, 212.5 øx, øxi; 211.12 a small letter after vilja?; 211.14 get ek at þó, no comma; 212.2 af fram; 212.3 fogl; 212.4 høggr beside 212.7 hǫggvi; 213.12 gørst.
 Changed by the conventions: „ “ to “ ”; line-end hyphens joined; editor's headings, chapter and sentence numbers and margin matter left out.
 No brackets, italics or numerals in the text. One misprint corrected: Skarpheðin → Skarpheðinn (212.4).
+
+## Changed again, 2026-12-24: 212.4 as printed
+The correction Skarpheðin → Skarpheðinn (212.4) is taken back. The page (a 350 dpi image) has Skarpheðin, one n, plainly. bera at “come up, arrive” is used without a subject and with the accusative, so the printed form makes sense and is no clear misprint (README rule 5b does not apply). This rests on the drafter's and the later helper's knowledge of the idiom; the editor has no note on it and no dictionary was opened. Text pinned again. No misprint is corrected in this part now.

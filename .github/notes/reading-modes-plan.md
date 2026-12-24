@@ -199,3 +199,10 @@ library". Library is unchanged apart from one quiet line under the title.
   questions need a recap file: `recaps/index.json` maps the work to a file. Optional fields: `name`
   (scene name; scenes then set where sittings stop) and `o` (wrong answers, which make the question
   multiple choice). Done: the Iliad (no `o` yet) and The Frog King.
+
+Later the same day (Zev): going to Learning must not take over the passage open in the Library.
+Learning opens on the reader's own queue. If the Library's text is not in it, Learning asks "Do you
+want to add X to your reading queue?", then where to start: the beginning (first choice), a certain
+part (that part alone, e.g. for a class, or from there on), or the Library's place. "Not now" is
+remembered for the day on that device. An added text waits behind the one being studied. Texts carried
+over from the old Learning mode never open by themselves.

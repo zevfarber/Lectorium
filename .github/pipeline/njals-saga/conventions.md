@@ -286,6 +286,12 @@ Record: `../text-sources.json`.
 | brenna inni | burn inside (`l`); burn in the house (`i`) |
 | vera uppi (of fame) | be up (`l`); be remembered (`i`) |
 | Kjǫlr, Oddi, Hestlœkr | as in the Norse |
+| vegskarð | honour-notch (`l`); damage to honour (`i`) |
+| verpa haug | throw a mound (`l`); raise a mound (`i`) |
+| fyrirburðr | apparition |
+| leigulǫnd | rent-lands (`l`); lands let to tenants (`i`) |
+| vápnaþing | weapon-thing (`l`); weapon-assembly (`i`) |
+| alsætti | full settlement (`l`); full compensation (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

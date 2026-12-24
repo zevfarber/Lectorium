@@ -26,6 +26,9 @@ LEXICON = {"þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom
            "niðrfall": "ˈnɪðrfal",
            "borgarfirði": "ˈbɔrgarfɪrðɪ",
            "langfeðgatǫlu": "ˈlaŋgfɛðgatɔlʊ",
+           "þverfells": "ˈθvɛrfɛls", "þverfelli": "ˈθvɛrfɛlɪ", "lausafé": "ˈlousafe",
+           "sandhólaferju": "ˈsandholafɛrjʊ", "vinfastr": "ˈvɪnfastr", "óforsjál": "ˈofɔrsjaːl",
+           "sigfúsdóttir": "ˈsɪgfusdotɪr", "réttnefjaðr": "ˈretnɛvjaðr",
            "hjúskaparfar": "ˈhjuskaparfar", "sóttarfar": "ˈsotarfar",
            "gráfeldr": "ˈgraːfɛldr", "gráfeldar": "ˈgraːfɛldar", "hárfagra": "ˈhaːrfagra", "vararfeldi": "ˈvararfɛldɪ",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}

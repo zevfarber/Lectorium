@@ -55,6 +55,15 @@ Record: `../text-sources.json`.
 | sitja á sér | sit on oneself (`l`); keep oneself in check (`i`) |
 | mæla eptir e-m / eptirmæli | speak after / after-speech (`l`); speak up for (`i`) |
 | Veiðilausa, Kaldbakr, Kaldbakshorn | as in the Norse |
+| segja víg | say a killing (`l`); tell of the killing of (`i`) |
+| kenna við | name after |
+| vera (ekki) við sǫgu | be (not) with the saga (`l`); (not) come into the saga (`i`) |
+| Ormr enn sterki | Ormr the Strong |
+| Ormr skógarnef | Ormr Wood-Nose |
+| Hróarr Tungugoði | Hróarr Tunga-goði (`l`); Hróarr, the goði of Tunga (`i`) |
+| Uni enn óborni | Uni the Unborn |
+| Hámundr halti | Hámundr the Lame |
+| Hlíðarendi, Fljótshlíð, Gunnarsholt, Sandhólaferja, Reykjardalr | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

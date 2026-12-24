@@ -803,3 +803,5 @@
 - 2026-12-24 · skripach-v-adu (no. 47), doubtful readings, decided meanwhile: «цѣнами» (p. 218) and «занѣли» (p. 219) read with н and corrected; a п clogged with ink is possible. No closing quotation mark after «раздать.» (p. 219), kept as printed.
 
 - 2026-12-24 · gorshechnik (no. 44): the stress of черепье was not found in a dictionary; the modern line keeps «черепье» without ё.
+
+- 2026-12-24 · nos. 48–52, doubtful readings, decided meanwhile: «вѣки-пропащимъ» (p. 222): a short stroke at the height of a hyphen, with space on both sides; both readers left it out, given as a hyphen. «деньгя» (p. 229): the last letter is rounded at the upper left and runs out at the lower left like я; both readers wrote деньги; read я and corrected (a damaged и is possible). «крѣнко» (p. 227) and «нріѣхали» (p. 231) read with н and corrected; a п clogged with ink is possible.

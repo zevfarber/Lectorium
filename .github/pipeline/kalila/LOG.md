@@ -139,3 +139,6 @@ Doubt stated in the notes: 220.13 فنجيا, 221.1 and 221.2 جحر, 221.12 ي�
 2026-12-24 · kalila-045 · PUBLISHED · de Sacy pp. 223.14–227.7 (closes the chapter of the Rat and the Cat) · 50 units, 161 new glossary entries, 13 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 4 low in the units, 2 medium and 6 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 224.13 who is bewildered, 224.14 الاجحار, 225.14 تتابع, 226.10 ولا الثقة, 227.3 وبعد; 225.4 والاصدقآء is our correction.
+2026-12-24 · kalila-046 · PUBLISHED · de Sacy pp. 228.1–232.9 (opens the chapter of the King and the Bird Fanza) · 68 units, 253 new glossary entries, 22 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 3 low in the units, 3 medium and 12 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: the vowels of فنزة and بريدون; 228.10 نشوهما, 229.1 قبحا بالملوك, 229.6 يرتكبون به, 229.13 يخطه, 230.9 لم يكن اجتزيت, 230.14 whose heart, 231.9 اللعّابين.

@@ -753,3 +753,6 @@
 ## 2026-12-24 · rasskazy-o-mertvetsakh-b (no. 30 b) published
 - Uncertain: the stress of уморены, искрошу, моршанскомъ.
 - General knowledge, not looked up: the aspen stake as the usual remedy (28), where Morshansk lies (30).
+
+## 2026-12-24 · rasskazy-o-mertvetsakh-c (no. 30 c) published
+- Uncertain: «пора домой идти?» (8), whose question mark is kept as printed; the stress of пьютъ-гуляютъ as a pair, taken from its two verbs.

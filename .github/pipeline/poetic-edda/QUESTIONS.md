@@ -7,3 +7,7 @@
 - 2026-12-24 · poetic-edda-07 · decided, nothing waits: `Lyngeiðr` (before st. 11) is kept as printed beside `Lyngheiðr`.
 - 2026-12-24 · poetic-edda-08 · decided, nothing waits: `œgishiálm` with œ (print ǽ), by the word's history.
 - 2026-12-24 · poetic-edda-06 · settled: `pin` had refused it (54 %, 60 % wanted), because p. 101 of the archive's machine-read text ran across both columns. That one page (PDF 123) of source/raw/ocr.txt was replaced by the raw output of Tesseract 5.3.4 (Icelandic model, `--psm 6`), run on our scan at 400 dpi in four crops: head, left column, right column, notes. Nothing in it was edited by hand, its misreadings stand; the established text, the check and its threshold were not touched. It then passed. The archive's page is in git history before this commit.
+- 2026-12-24 · poetic-edda-09 · decided, nothing waits: `fnæsta` and `fræs` with æ (print ǽ), though both are often written with œ; `œgishiálmr` as in 08.
+- 2026-12-24 · poetic-edda-11 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: 113.6–7 `strengdak` → `strengðak` (their strengþak).
+- 2026-12-24 · poetic-edda-11, 12 · decided, nothing waits: the boundary moved by one stanza (B. 20 now ends 11), because the speech that begins at B. 5 closes there; no word or mark changed.
+- 2026-12-24 · poetic-edda-12 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: B. 32.4 `þeygiat` → `teygiat`.

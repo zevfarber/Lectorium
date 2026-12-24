@@ -12,11 +12,11 @@
 | poetic-edda-06 | The end of the prophecy | Grípisspá, pp. 101–102 | published |
 | poetic-edda-07 | The otter’s ransom | Reginsmál, pp. 102–104 | published |
 | poetic-edda-08 | The sword, the ship and the stranger | Reginsmál, pp. 105–106 | published |
-| poetic-edda-09 |  | Fáfnismál, pp. 106–109 | todo |
-| poetic-edda-10 |  | Fáfnismál, pp. 110–112 | todo |
-| poetic-edda-11 |  | Sigrdrífumál, pp. 112–114 | todo |
-| poetic-edda-12 |  | Sigrdrífumál, pp. 115–116 | todo |
-| poetic-edda-13 |  | Brot af Sigurðarkviðu, pp. 116–119 | todo |
+| poetic-edda-09 | The dragon’s last words | Fáfnismál, pp. 106–109 | established |
+| poetic-edda-10 | What the birds said | Fáfnismál, pp. 110–112 | established |
+| poetic-edda-11 | The sleeper on the mountain | Sigrdrífumál, pp. 112–115 | established |
+| poetic-edda-12 | Eleven counsels | Sigrdrífumál, pp. 115–116 | established |
+| poetic-edda-13 | The broken oaths | Brot af Sigurðarkviðu, pp. 116–119 | established |
 | poetic-edda-14 |  | Guðrúnarkviða I, pp. 119–122 | todo |
 | poetic-edda-15 |  | Sigurðarkviða in skamma, pp. 122–124 | todo |
 | poetic-edda-16 |  | Sigurðarkviða in skamma, pp. 125–128 | todo |

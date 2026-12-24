@@ -273,3 +273,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | teilg traigid | let-go a-foot | draw back a foot |
 | sod, saidhi | bitch | bitch |
 | Áth Traiged | the-Ford of-the-Foot | Áth Traiged, the Ford of the Foot |
+| fírbreth | true-judgement | true ruling |
+| dee ocus andee | gods and not-gods | gods and not-gods |
+| gæ Aife | the spear of-Aífe | the spear of Aífe |
+| Áth Cró | the-Ford of-Gore | Áth Cró, the Ford of Gore |
+| cuillend (uncertain) | destruction | destruction |

@@ -967,8 +967,11 @@
    ],
    "file": "njals-saga-049.json",
    "establish": true,
-   "status": "todo",
-   "after": "at taka hann, er hann fór svá óvarliga."
+   "status": "established",
+   "after": "at taka hann, er hann fór svá óvarliga.",
+   "name": "The temple of the jarl",
+   "closing": "“Meiri sœmðir skalt þú nú hafa,” segir jarl.",
+   "sha256": "e10f3b4ce07c7a43aeacd33ebe1683fb6ecb720b6e52b7e8c52209efeb4c3ad3"
   },
   {
    "id": "njals-saga-050",
@@ -981,7 +984,11 @@
    "chapters": [],
    "file": "njals-saga-050.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hidden on the ship",
+   "closing": "Allir frændr Þráins heldu nú hann fyrir hǫfðingja.",
+   "after": "“Meiri sœmðir skalt þú nú hafa,” segir jarl.",
+   "sha256": "46b59425db918d160c48a51a073e42df52358b790bfb53e2842a5324d435cbfd"
   },
   {
    "id": "njals-saga-051",
@@ -996,7 +1003,11 @@
    ],
    "file": "njals-saga-051.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The jarl and Njáll’s sons",
+   "closing": "Fór hann þá í Suðreyjar.",
+   "after": "Allir frændr Þráins heldu nú hann fyrir hǫfðingja.",
+   "sha256": "18fa784c5be9034483ed3700b15a10cec7d550264819007b9af418353c5c1ed5"
   },
   {
    "id": "njals-saga-052",
@@ -1012,7 +1023,11 @@
    ],
    "file": "njals-saga-052.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Words at Grjótá",
+   "closing": "allir feðgar ok Kári.",
+   "after": "Fór hann þá í Suðreyjar.",
+   "sha256": "bb18152d645885747b743caca3b0466750f8aba99c15e8e341f28bb68b749862"
   },
   {
    "id": "njals-saga-053",
@@ -1027,7 +1042,11 @@
    ],
    "file": "njals-saga-053.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The ice on Markarfljót",
+   "closing": "ok var hann þar heygðr.",
+   "after": "allir feðgar ok Kári.",
+   "sha256": "15f886536014e2f93bcc6a9ef08d0127775604a808df37afc7ff525a49fa0946"
   },
   {
    "id": "njals-saga-054",
@@ -1045,7 +1064,11 @@
    ],
    "file": "njals-saga-054.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hǫskuldr Þráinsson",
+   "closing": "ok Þorgrímr enn mikli.",
+   "after": "ok var hann þar heygðr.",
+   "sha256": "d5183bda93db0937be933694c9bb2ff7569d11178663263986295589196aec6a"
   },
   {
    "id": "njals-saga-055",
@@ -1060,7 +1083,11 @@
    ],
    "file": "njals-saga-055.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The Fifth Court",
+   "closing": "Ferr svá lengi fram.",
+   "after": "ok Þorgrímr enn mikli.",
+   "sha256": "c5e0bc57f26c9c1fdf589e37a21c7935e45c2c0633aa28d4087388fafb488a72"
   },
   {
    "id": "njals-saga-056",
@@ -1075,7 +1102,8 @@
    ],
    "file": "njals-saga-056.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Ferr svá lengi fram."
   },
   {
    "id": "njals-saga-057",

@@ -52,13 +52,13 @@
 | njals-saga-046 | With the jarl of Orkney | chapters 85–86, pp. 184–187 | published |
 | njals-saga-047 | Hrappr takes passage | chapter 87 (part 1 of 2), pp. 187–191 | published |
 | njals-saga-048 | Hrappr in the forest | chapter 87 (part 2 of 2), pp. 191–192 | established |
-| njals-saga-049 |  | chapter 88 (part 1 of 2), pp. 193–196 | todo |
-| njals-saga-050 |  | chapter 88 (part 2 of 2), pp. 196–199 | todo |
-| njals-saga-051 |  | chapter 89, pp. 199–203 | todo |
-| njals-saga-052 |  | chapters 90–91, pp. 203–208 | todo |
-| njals-saga-053 |  | chapter 92, pp. 208–213 | todo |
-| njals-saga-054 |  | chapters 93–96, pp. 213–218 | todo |
-| njals-saga-055 |  | chapter 97, pp. 218–224 | todo |
+| njals-saga-049 | The temple of the jarl | chapter 88 (part 1 of 2), pp. 193–196 | established |
+| njals-saga-050 | Hidden on the ship | chapter 88 (part 2 of 2), pp. 196–199 | established |
+| njals-saga-051 | The jarl and Njáll’s sons | chapter 89, pp. 199–203 | established |
+| njals-saga-052 | Words at Grjótá | chapters 90–91, pp. 203–208 | established |
+| njals-saga-053 | The ice on Markarfljót | chapter 92, pp. 208–213 | established |
+| njals-saga-054 | Hǫskuldr Þráinsson | chapters 93–96, pp. 213–218 | established |
+| njals-saga-055 | The Fifth Court | chapter 97, pp. 218–224 | established |
 | njals-saga-056 |  | chapter 98, pp. 224–228 | todo |
 | njals-saga-057 |  | chapters 99–100, pp. 228–233 | todo |
 | njals-saga-058 |  | chapters 101–102, pp. 233–242 | todo |

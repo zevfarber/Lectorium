@@ -16,7 +16,7 @@
 | volsunga-saga-10 | The voyage against Hundingr’s sons | chapter 17, pp. 176–178 | published |
 | volsunga-saga-11 | The dragon on the heath | chapter 18, pp. 178–181 | published |
 | volsunga-saga-12 | What the birds said | chapter 19, pp. 181–183 | published |
-| volsunga-saga-13 |  | chapter 20, pp. 183–189 | todo |
+| volsunga-saga-13 | The sleeper behind the shields | chapter 20, pp. 183–189 | established |
 | volsunga-saga-14 |  | chapters 21–24, pp. 189–194 | todo |
 | volsunga-saga-15 |  | chapters 25–26, pp. 194–198 | todo |
 | volsunga-saga-16 |  | chapter 27, pp. 198–200 | todo |

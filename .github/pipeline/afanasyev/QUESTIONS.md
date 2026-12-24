@@ -720,3 +720,7 @@
 ## 2026-12-24 · zlaya-zhena-1 (no. 14, part 1) published
 - Uncertain: «тройчатаго» (12) as an oak of three trunks; the sense of еванто (15), from the context; малолѣтокъ (22) as acc. pl.; «на корень посажу» (34).
 - General knowledge, not looked up: the lengths of an arshin and a vershok (25, 28).
+
+## 2026-12-24 · zlaya-zhena-2 (no. 14, part 2) published
+- Uncertain: «щуку обливную» (11), taken as a pike with a dressing poured over it (Dahl has обливная говядина, not the pike); «откупомъ вертитъ» (19); «бѣдами качаетъ» (30); the stress of громотня; the ending of «овиномъ» (35), as noted when the text was established.
+- General knowledge, not looked up: the vodka tax-farm and its end in 1863 (16), the clay mould of the черепенникъ (27), barshchina (41), the distance of Tula (48), the shrewish wife and the devil as an old jest (40).

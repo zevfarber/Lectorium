@@ -234,3 +234,5 @@ House renderings added 2026-12-24 (no. 13 of Part V, second telling): Правд
 House renderings added 2026-12-24 (no. 13 of Part V, third telling): нечистой духъ "unclean spirit", нечистой "the Unclean One", нечистые "the unclean ones", чортъ "devil"; товарищъ "partner"; баринъ "gentleman"; чья правда? "who is right"; утро вечера мудренѣе "The morning is wiser than the evening"; волостной писарь "the volost clerk".
 
 House renderings added 2026-12-24 (no. 14 of Part V): Антипъ, Антипка, Антипушка "Antip", "Antipka", "Antipushka"; бѣсёнокъ, чертёнокъ "imp" (`l` ‘little-devil’, ‘imp’); житья не стало "life was not worth living"; лобанчики "gold pieces"; хлѣбъ-соль водить "sit down to bread and salt with".
+
+House renderings added 2026-12-24 (no. 14 of Part V, part 2): подрядчикъ "contractor"; откупщикъ "tax-farmer", откупъ "tax-farm"; нечистая сила "the unclean power"; чертогонъ "chaser of devils"; барщина "labour dues"; вино (in a village tale) "vodka"; боярской дворъ "the boyar’s house"; прикащикъ on an estate "steward".

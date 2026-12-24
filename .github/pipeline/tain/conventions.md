@@ -361,3 +361,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | indell / indioll in gæ bulga | the-setting of-the gae bulga | setting, making ready the gae bulga |
 | tre ladhair a choisi | through the-fork of-his foot | in the fork of the toes of his foot |
 | a indioll ar n-dul ón gæ bulga | its setting after going from-the gae bulga | that the gae bulga had lost its setting |
+| béim din scíath | a-stroke of-the shield | thrust his shield |
+| iar n-assu | after ease | too late |
+| (go m-bad) ra áth a tuáid; aníar | with-the ford from-the north; from-the-west | on the north side of the ford; on the west side |
+| mórmenma, menma mór | great-spirit, spirit great | high spirit |
+| ac écáine ocus ac airchisecht | at lamenting and at grieving | lamenting and grieving |
+| ba dirsan / dursan dait | was sad for-you | it was sad for you |
+| go brunni ṁ-brátha ocus betha | till the-breast of-doom and of-life | until doomsday and the end of life |

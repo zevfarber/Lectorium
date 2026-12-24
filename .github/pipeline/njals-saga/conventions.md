@@ -497,6 +497,14 @@ Record: `../text-sources.json`.
 | þingmaðr | thing-man (`l`); thingman (`i`) |
 | sekðir | outlawries (`l`); sentences of outlawry (`i`) |
 | Laxárbakki | Laxá's-bank (`l`); the bank of the Laxá (`i`) |
+| Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
+| Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
+| á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |
+| fjórir menn ganga fyrir | whom four men go before (`l`); with four men walking ahead of him (`i`) |
+| ógæfusamligr | luckless-looking |
+| Burstakollr | Bristle-Head |
+| jarðarmen | earth-necklace (`l`); strip of turf (`i`) |
+| framkvæmdarmaðr | man-of-action (`l`); a man who gets much done (`i`) |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

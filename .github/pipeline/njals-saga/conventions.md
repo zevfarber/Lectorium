@@ -302,6 +302,16 @@ Record: `../text-sources.json`.
 | Ásmundr eskisíða | Ásmundr Ash-Side |
 | Hallvarðr sóti | Hallvarðr Sóti (perhaps to do with soot; not translated) |
 | Gammr (ship) | Gammr (`l`); the Griffin (`i`) |
+| Óláfr elda | Óláfr Elda |
+| Kári Sǫlmundarson | Kári Sǫlmundr's-son where he names himself (`l`); Kári, son of Sǫlmundr (`i`) |
+| kaupmenn | merchants |
+| stýrimaðr | steersman (`l`); ship's master (`i`) |
+| Suðreyjar | the Southern-Isles (`l`); the Hebrides (`i`) |
+| Eyjar, Orkneyjar | the Isles, Orkney |
+| Dungalsbœr | as in the Norse; Duncansby in the note |
+| Moddan, Melkólfr Skotakonungr | Moddan; Melkólfr, king of the Scots |
+| leggja at (at sea), atlaga | lay at, attack |
+| segja til sín | give one's name |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

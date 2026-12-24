@@ -4972,3 +4972,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: wa-ṣammat al-ādhān, 'ears went deaf' (P1569L15; the print has no madda and no shadda); fa-kamalū khamsata ʿashara (P1569L07); the note on the curse by the sun; the vowels of Ghaṭrafān.
 - Read once against the page images. Many letters on p. 1568 are filled with ink; nothing was found that differs from the archive, but not every filled letter was zoomed.
 - Nothing waits on the owner. Night 519 (P1569L19) is next.
+
+## Night 519 (P1569L19–P1571L17, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json, two misprints in 3 entries), zoomed at 510 ppi: P1569L21 خسمة, P1570L05 قدا قبل.
+- P1571L15 الى الملك يقال له is kept, with a note: one looks for ملك, 'a king'.
+- Our readings, no dictionary checked: istawā laḥmuhu bi-laḥmi al-fīl (P1570L19), sammarat al-dirʿa fīhi (P1570L21), yakhūru 'bellowing' (P1570L22), al-ʿūd al-ḥadīd 'iron rod'; the vowels of Barkīk, Kamkhīl and Fāqūn.
+- Read once against the page images; apart from the misprints no letter was zoomed.
+- Nothing waits on the owner. Night 520 (P1571L18) is next.

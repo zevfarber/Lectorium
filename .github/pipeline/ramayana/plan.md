@@ -109,10 +109,10 @@
 | ramayana-103 |  |  | published |
 | ramayana-104 |  |  | published |
 | ramayana-105 |  |  | published |
-| ramayana-106 |  |  | todo |
-| ramayana-107 |  |  | todo |
-| ramayana-108 |  |  | todo |
-| ramayana-109 |  |  | todo |
+| ramayana-106 |  |  | established |
+| ramayana-107 |  |  | established |
+| ramayana-108 |  |  | established |
+| ramayana-109 |  |  | established |
 | ramayana-110 |  |  | todo |
 | ramayana-111 |  |  | todo |
 | ramayana-112 |  |  | todo |

@@ -30,3 +30,6 @@ The derivations of the names (Fensalir, Sökkvabekkr, Mardöll, Gefn, Hófvarpni
 Uncertain, and said to be so in the notes: Sökkvabekkr, hleinir, Sýr, whether Gerðr opens or closes the door (`l` and `i` have “shut” and “closed”).
 
 The speech marks are ours; so are the ‘ ’ round the verses spoken by characters. Build: 68 units. Validator: PASS.
+
+## Added after publication, 2026-12-24
+While part 11 was reviewed, bergrisi was found to be “rock-giant” in parts 05, 07 and 08, but “mountain giant” in this part. Corrected in unit 33 (`l`, `i`), in two glossary entries (bergrisa, Aurboða) and in the house renderings. Validator again: PASS.

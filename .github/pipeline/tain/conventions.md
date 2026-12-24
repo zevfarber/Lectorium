@@ -318,3 +318,13 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | Fiachu, Fiacho, Fiacha mac Firaba | Fiachu son of-Firaba | Fiachu son of Firaba |
 | fiach (Glas's cry; Medb, Fergus) | Fiach; debt | Fiach; debt |
 | Fuil Iairn | Fuil Iairn | Fuil Iairn (note: Blood of Iron) |
+| Comrac Ḟir Diad | the-Combat of-Fer Diad | the Combat of Fer Diad |
+| Fir Domnann | the-Men of-Domnann | the Fir Domnann (left in Irish) |
+| oenmumme | one-foster-mother | the same foster-mother |
+| coṅganchnessach | horn-skinned | (had) a skin of horn |
+| áer; glám dícend | satire; reviling dícend | satire; glám dícend (left in Irish) |
+| árach; ráth; cor (Fer Diad's bargain) | bond; surety; guarantor | bond; surety; guarantor |
+| lám (in a bargain) | hand | surety |
+| cluiche na n-átha | the-game of-the fords | the game of the fords |
+| ma-ra-batar dó | for-which-they-were to-him | what they wanted him for |
+| ail ocus anim ocus athis | blame and blemish and disgrace | blame and blemish and disgrace |

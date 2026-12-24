@@ -601,3 +601,15 @@
 - From the sense, not confirmed: «не замъ» as a clipped не замай (73), «жити» as an infinitive (65), «сдѣлаюсъ съ» ‘settle with’ (9, 76), усья харесья as Іисусе Христе (20). The notes on the Mordvins, the Mari, Cosmas and Damian and the casting of lots are general knowledge.
 - Modern spelling: respelled where only the letters differ (рош(ж)ъ → рожь, вёсъ → вёз, лёкъ → лёг, лошать → лошадь, русскова → русского); kept as dialect sound: дз, ц, лутчи, таво, яго, -си, -са, -съ.
 - The jokes laugh at Tatars, Mordvins and Mari; translated as they stand, with a plain note.
+
+## 2026-12-23 · lutonyushka (no. 5) established
+- No correction to the print. parts.json gave p. 24 only; the tale runs to p. 26.
+- Decided on enlargements: no accent on «Знаешь» (p. 25) or on «мужикъ совсѣмъ потонулъ» (p. 26). The marks there are twice as thick as the print’s accents, stand higher and do not taper; one of the two readers took them for an acute and a grave. They are the least certain signs of the tale.
+- «сколько не считаемъ» (p. 26) stands beside «сколько ни считали» a line before: an old spelling, not a misprint; kept.
+- «вы всѣ на лицо!»» (p. 26) closes a guillemet that was never opened; kept.
+- English title is provisional.
+
+## 2026-12-24 · lutonyushka (no. 5) published
+- For the voice, when audio resumes: «муку» must be му́ку (unit 29); на́ поле, на́ воду, мо́лодец lose the printed accent in `say` (27, 33, 38, 55); «здорово» is здоро́во (62); «к....» (47) is a bare letter. строютъ, кажной, доброй, цѣлой, всякой keep their folk forms; «по пусту», «на лицо» stay two words.
+- Not confirmed: the stress of Лутоня, Лутонюшка and ужище. The word cut by the print, «к....» (unit 47), is taken as a term of abuse and is not guessed at.
+- General knowledge, not looked up: the autumn slaughter (2), the artel (49), the greeting at table (51).

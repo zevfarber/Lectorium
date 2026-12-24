@@ -65,7 +65,7 @@
 | shiva-purana-059 |  |  | published |
 | shiva-purana-060 |  |  | published |
 | shiva-purana-061 |  |  | published |
-| shiva-purana-062 |  |  | todo |
+| shiva-purana-062 |  |  | established |
 | shiva-purana-063 |  |  | todo |
 | shiva-purana-064 |  |  | todo |
 | shiva-purana-065 |  |  | todo |

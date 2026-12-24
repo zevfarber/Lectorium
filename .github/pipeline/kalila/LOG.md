@@ -27,3 +27,7 @@ Not checked: 83.15 التى at a larger zoom, any dictionary. Doubt stated in th
 2026-12-24 · kalila-018 · PUBLISHED · de Sacy pp. 88–93 · 77 units, 440 new glossary entries, 12 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
 glosser). Pass 1: 7 medium and 11 low in the units, 2 medium and 12 low in the glossary; pass 2: 1 medium, 5 low; none in the Arabic. Not checked: 88.13 at a larger zoom, any dictionary; the glossary
 was read in full once, not twice. Corrections said in the notes: 88.9, 92.7, 92.9 (the edition's list), 91.11 (ours). Doubt stated: مثلَ (88.13), من بعد (89.8), يلج (89.10), حيث (91.4), ينعشه (91.9).
+
+2026-12-24 · kalila-019 · PUBLISHED · de Sacy pp. 94–99.1 · 74 units, 382 new glossary entries, 14 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 4 medium and 10 low in the units, 5 medium and 10 low in the glossary; pass 2: 1 medium, 2 low; none in the Arabic. Not checked: any dictionary; the glossary and most notes were
+read in full once, not twice. Doubt stated in the notes: استقلّا (95.1), وتعرّف (95.9), وربطتك (95.15), عليه (98.2), ما كانت حالى (98.3). جذع for جدع kept (QUESTIONS.md).

@@ -11,3 +11,11 @@ Unsure, the word the same either way: 80.10 خوف (perhaps a worn fatḥa), 83.
 2026-12-24 · kalila-016 · PUBLISHED · de Sacy pp. 78–82 · 68 units, 541 new glossary entries (the first part: glossary file and works.json intro created). Drafter and
 reviewer on the strongest model, glosser on Sonnet (three slices). Review pass 1: 0 high, 8 medium, 9 low, none in the Arabic; pass 2: 3 low in the units, 173 gloss
 entries corrected or made uniform (18 medium). Doubt stated in the notes: منفوعه (79.2), والاخر genitive (80.2), فيتبعه (80.4), خوف (80.10), الكلاء (81.10), Dastāwand, Mayyūn.
+
+2026-12-24 · kalila-018, 019 · ESTABLISHED · two blind readings each from the page images; 163 lines, no difference of letter or mark, one of extent (019 follows Kalīla's
+answer over the page to 99.1, so its pages are now 94–99 and 020 starts at 99.2). A third reading against the images agreed. Unsure: 88.13 مثلَ, 95.15 وربطتِك, 96.12 وردّ,
+97.3 فاتته. From the edition's own list, in emend.json: 88.9, 92.7, 92.9; and one misprint of ours, 91.11 حزبا for حربا. جذع for جدع (019, six times) is kept as the edition's spelling.
+
+2026-12-24 · kalila-020, 021, 022 · ESTABLISHED · two blind readings each from the page images; 227 lines, 2 differences (109.13, 114.2), both settled on fresh crops, and a third reading of every
+page. The readers cut the parts at different places; settled at the ends of tales and speeches: 020 = 99.2–105.6, 021 = 105.6–109.14, 022 = 109.15–114.3 (pages in parts.json changed to match).
+Unsure: 100.5, 102.15, 103.5 جحر (form), 105.3 فاطّلع, 108.5 تنجح (form), 109.3 يثقل, 111.10 اكره. In emend.json: 102.14 (the edition's own list); ours, 104.15 تعصبنّيه for تغصبنّيه, 109.13 يلتقت for يلتفت.

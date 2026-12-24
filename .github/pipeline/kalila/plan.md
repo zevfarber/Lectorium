@@ -6,11 +6,11 @@
 |---|---|---|---|
 | kalila-016 | The merchant's sons, the ox in the mud, and the ape and the carpenter | de Sacy pp. 78–82 | published |
 | kalila-017 | Dimna resolves to serve the lion | de Sacy pp. 82–88 | established |
-| kalila-018 |  | de Sacy pp. 88–93 | todo |
-| kalila-019 |  | de Sacy pp. 94–98 | todo |
-| kalila-020 |  | de Sacy pp. 99–103 | todo |
-| kalila-021 |  | de Sacy pp. 104–108 | todo |
-| kalila-022 |  | de Sacy pp. 109–113 | todo |
+| kalila-018 | The fox and the drum, and the ox at the lion's court | de Sacy pp. 88–93 | established |
+| kalila-019 | The ascetic, the thief and the barber's wife | de Sacy pp. 94–99 | established |
+| kalila-020 | The crow and the snake, the heron and the crab, and the hare and the lion | de Sacy pp. 99–105 | established |
+| kalila-021 | Dimna accuses the ox, and the tale of the three fish | de Sacy pp. 105–109 | established |
+| kalila-022 | The louse and the flea, and Dimna goes to the ox | de Sacy pp. 109–114 | established |
 | kalila-023 |  | de Sacy pp. 114–118 | todo |
 | kalila-024 |  | de Sacy pp. 119–124 | todo |
 | kalila-025 |  | de Sacy pp. 125–129 | todo |

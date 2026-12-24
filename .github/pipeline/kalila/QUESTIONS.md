@@ -6,3 +6,10 @@
 - 2026-12-23 · Editions page: add Kalīla and Dimna (a run cannot edit editions.html).
 - 2026-12-24 · kalila-016 · The page gives the place-names without vowels: دستاوند and ميون are read Dastāwand and Mayyūn, said in the notes to be only likely.
   الذياب ("wolves", for الذئاب) is kept with y, dhiyāb, as printed, and noted.
+- 2026-12-24 · kalila-018 · Three places corrected in the reading text from the edition's own list (emend.json), each to be said in its note: 88.9 وافرو قد → وافر وقد;
+  92.7 تعبى → تعباء; 92.9 به لك → به فاجعله لك. One more is ours: 91.11 حزبا → حربا (one dot too many; the sentence sets سِلم, peace, against war).
+- 2026-12-24 · kalila-019 · "To cut off (a nose)" is printed جذع, with ذ, all six times on pp. 96–97; the dictionaries have جدع. Decided meanwhile: kept as the edition's
+  spelling, with a note at the first place.
+- 2026-12-24 · kalila-020 · Two misprints corrected in the reading text (emend.json), each to be said in its note: 102.14 فتبصىر → فتبصر (the edition's own list); 104.15 تعصبنّيه → تغصبنّيه (ours: a dot too few).
+- 2026-12-24 · kalila-021 · One misprint corrected (ours): 109.13 يلتقت → يلتفت. Left alone though doubtful: 109.11 القوم, where النوم, "sleep", would suit better. Decided meanwhile: the print is
+  kept, and the note says what it may have been.

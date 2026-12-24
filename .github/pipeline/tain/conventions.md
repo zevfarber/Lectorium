@@ -392,3 +392,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | dergleges | red-healing | red healing |
 | imscing (for imscimm) | mantle | mantle |
 | Caladgleo Cethirn | the-Calad-Fight of-Cethern | the Hard Fight of Cethern |
+| Fiacalgleo Fintain; Ruadrucce Mind; Bángleo Rochada | the-Tooth-Fight of-Fintan; the-Red-Shame of-Menn; the-White-Fight of-Rochad | the Tooth-Fight of Fintan; the Red Shame of Menn; the White Fight of Rochad |
+| Airecur n-arad (uncertain) | the-Airecur of-the-charioteers | the Airecur of the Charioteers |
+| gæ for renn ocus gæ for erlond | a-spear on the-point and a-spear on the-butt | a head at the point and a head at the butt |
+| nar bad athis do X dunad ocus longphort d’ḟalmugud dó | that-not would-be a-disgrace to X camp and quarters to-empty for-him | that it would be no disgrace to X if the camp and quarters were emptied for him |
+| for Gárig ocus Ilgarig | on Gárech and Irgárech | on Gárech and Irgárech |

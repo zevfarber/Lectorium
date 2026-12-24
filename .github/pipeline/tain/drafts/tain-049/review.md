@@ -3,7 +3,7 @@
 One helper, not the drafter, made two passes before publication.
 
 ## First pass
-- Own translation of all 49 units written from the Irish before the draft's English was opened. The page images, Windisch's German, the establish log and the list of note topics in LESSONS.md had been read before that. Then the draft was compared unit by unit.
+- Own translation of all 49 units (24, which repeats 22, in short form) written from the Irish before the draft's English was opened. The page images, Windisch's German, the establish log and the list of note topics in LESSONS.md had been read before that. Then the draft was compared unit by unit.
 - Established text against the page images of pp. 631–639, at reduced size, two pages to a sheet. No difference seen.
 - All 141 new glossary entries; the draft's broadenings, long ones only in part; the known forms not broadened only in their first 330–420 signs.
 - Statements in the notes about parts 032, 033, 036, 041, 022 and 047 looked up in those parts, and those about Windisch and the other copies in the OCR of his footnotes.

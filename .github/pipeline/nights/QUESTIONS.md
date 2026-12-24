@@ -4599,3 +4599,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No misprint corrected. Kept as printed: ذلك المطرة (P1495L02), a masculine demonstrative with a feminine noun, in the note; وهولم as one word; الخمس ورقات.
 - Our readings: احضرت is passive uḥḍirat, because المنجمون has the subject ending; nāẓirahu is taken of the stars in aspect to the ascendant; li-yudārū anfusahum is ‘to shelter themselves’, an everyday sense of dārā.
 - Nothing waits on the owner. Night 484 (from P1495L07) is next.
+
+## Night 484 (P1495L07–P1497L11, drafted and reviewed 2026-12-24, unattended)
+
+- Misprints corrected (emend.json), each seen again on a zoom of the scan: P1495L14 يقع عندده, read يقعد عنده; P1496L03 الجيمع, read الجميع; P1497L06 قاخذ, read فاخذ.
+- P1495L14 اقعد: the second letter stands rather like a ت on the scan (the loop is filled in); the archive’s اقعد is kept, and the sense allows nothing else.
+- Kept as printed: ومالنا, لاحول and امرامه as one word; حاسب without its alif after anna (P1495L08); ملأٰنا with tanwin; لنتداري with dots; Ḥāsib Karīm without al-Dīn (P1496L09).
+- Our readings: taʿīshu raʾsuki fī ibniki is a formula of condolence, raʾs feminine; ḥaqq is ‘price’, ẓurūf ‘skins’, khilāl ‘cracks’, ṭāqa ‘window’.
+- Nothing waits on the owner. Night 485 (from P1497L12) is next.

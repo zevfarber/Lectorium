@@ -38,6 +38,7 @@ Part 12: Driving Thor and Thor of the Æsir as before; Þjálfi, Röskva, Skrým
 Part 13: Logi, Hugi and Elli stay in `l` and `i`; what the words mean (flame, thought, old age) stands only in the glossary, because the story explains it in part 14. Útgarða-Loki stays.
 Part 14: Logi, Hugi and Elli stay in `l` and `i`; the text now says what they were, so `villieldr`, `hugr minn` and `elli` are translated (wildfire, my thought, old age) and the notes give the pun. Þrúðvangar stays. Where the text says fjörur: ebb tide (`l` ebb-tides).
 Part 15: Hymir and the ox Himinhrjóðr stay. High (not Third) tells this story; it is told in the past in `i`.
+Part 16: Baldr the Good, Hermóðr the Swift, Hyrrokkin, Hringhorni, Litr, Gullinbursti, Slíðrugtanni, Draupnir, Gjöll, Gjallarbrú (`l` Gjallar-bridge), Móðguðr and Þökk stay. mistilteinn is mistletoe (`l` with a capital, as printed). Hel is both the person and the place, also where the print has helju. Loki Laufeyjarson as before.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -177,3 +178,19 @@ Part 15: Hymir and the ox Himinhrjóðr stay. High (not Third) tells this story;
 | agnsax | bait-knife | bait knife |
 | umsjár | surrounding-sea | the sea that surrounds the world |
 | ginna | fool | fool |
+| grið | peace | safety |
+| svardagi | oath | oath |
+| saka (+ acc.) | harm | hurt |
+| viðarteinungr | tree-shoot | shoot of wood |
+| mannhringr | ring-of-men | ring of men |
+| fallask (orðtök, hendr) | fail | be unable to speak, to move |
+| helvegr | Hel-road | road to Hel |
+| útlausn | ransom | ransom |
+| bálför | pyre-journey | funeral |
+| hlunnr | roller | roller |
+| höggormr | viper | viper |
+| reiði (a horse's) | harness | harness |
+| lýsigull | shining-gold | shining gold |
+| fylki | troop | troop |
+| öndugi | high-seat | high seat |
+| gráta ór helju | weep out-of Hel | weep out of Hel |

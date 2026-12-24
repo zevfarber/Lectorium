@@ -257,6 +257,13 @@ Record: `../text-sources.json`.
 | sonarbœtr (land) | son-amends (`l`); compensation for a son (`i`) |
 | Sunnlendingafjórðungr | the Sunnlendingar's-quarter (`l`); the South Quarter (`i`) |
 | Móeiðarhváll, Þjórsárdalr | as in the Norse |
+| nafni | namesake |
+| segja fyrir | say before (`l`); give orders (`i`) |
+| klektunarmaðr | man-to-be-cowed (`l`); man to be trifled with (`i`); meaning not certain |
+| liðsamnaðr | band-gathering (`l`); gathering men (`i`) |
+| mæla fyrir (tryggðum) | speak before (`l`); speak the words for them (`i`) |
+| fyrirmenn (of an attack) | fore-men (`l`); leaders (`i`) |
+| Mýrkjartan, Sámr | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

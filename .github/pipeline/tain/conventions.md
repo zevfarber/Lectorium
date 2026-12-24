@@ -158,3 +158,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | id | ring | ring |
 | coirthe | pillar-stone | standing stone |
 | bandáil, comdáil, herus | woman-tryst, meeting, tryst | tryst, meeting |
+| sáraigid / sárugud | slight / slighting | slight |
+| ardmes, airdmes | estimate | reckoning |
+| mesc | confused | muddled |
+| búaid + gen. | victory of-X | best in X |
+| rígnia | royal-warrior | royal champion |

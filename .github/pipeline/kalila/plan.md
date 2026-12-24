@@ -11,12 +11,12 @@
 | kalila-020 | The crow and the snake, the heron and the crab, and the hare and the lion | de Sacy pp. 99–105 | published |
 | kalila-021 | Dimna accuses the ox, and the tale of the three fish | de Sacy pp. 105–109 | established |
 | kalila-022 | The louse and the flea, and Dimna goes to the ox | de Sacy pp. 109–114 | established |
-| kalila-023 |  | de Sacy pp. 114–118 | todo |
-| kalila-024 |  | de Sacy pp. 119–124 | todo |
-| kalila-025 |  | de Sacy pp. 125–129 | todo |
-| kalila-026 |  | de Sacy pp. 130–134 | todo |
-| kalila-027 |  | de Sacy pp. 135–139 | todo |
-| kalila-028 |  | de Sacy pp. 140–144 | todo |
+| kalila-023 | Dimna warns the ox, and the ox looks for his fault | de Sacy pp. 114–119 | established |
+| kalila-024 | The lion's companions and the camel | de Sacy pp. 119–124 | established |
+| kalila-025 | The sandpiper and the sea, and the death of the ox | de Sacy pp. 124–129 | established |
+| kalila-026 | The rogue and the simpleton, the iron-eating rats, and the lion’s regret | de Sacy pp. 129–134 | established |
+| kalila-027 | The leopard overhears, and Dimna is brought before the lion | de Sacy pp. 135–139 | established |
+| kalila-028 |  | de Sacy pp. 139–144 | todo |
 | kalila-029 |  | de Sacy pp. 145–149 | todo |
 | kalila-030 |  | de Sacy pp. 150–154 | todo |
 | kalila-031 |  | de Sacy pp. 155–159 | todo |

@@ -35,3 +35,9 @@ read in full once, not twice. Doubt stated in the notes: استقلّا (95.1), 
 2026-12-24 · kalila-020 · PUBLISHED · de Sacy pp. 99.2–105.6 · 88 units, 441 new glossary entries, 41 broadened. Two drafters on disjoint halves and two separate reviewers, one per pass (strongest model); glossers
 on Sonnet (two slices). Pass 1: 4 medium and 20 low in the units; pass 2: 2 medium and 2 low in the units, 13 medium and 41 low in the glossary; none in the Arabic. Not checked: the page images again, any dictionary.
 Corrections said in the notes: 102.14 (the edition's list), 104.15 (ours). Doubt stated: يحرم (99.4), فافقؤها (100.9), سوا (102.7), وتكون (102.12), فتبصر (102.14), امنتنا (104.2), تامرنّ (104.7).
+2026-12-24 · kalila-023, 024 · ESTABLISHED · two blind readings each from the page images; 158 lines, 3 differences (116.1, 119.1, 124.7), all settled on fresh crops, and a third reading of every
+page. Cut at the ends of speeches, before the question that opens a tale: 023 = 114.3–119.4, 024 = 119.4–124.9; 025 begins in the middle of line 124.9 (pages in parts.json changed to match).
+Unsure: 114.9 وإطلاعك (a second mark), 116.1 المَوجِدة (seat of the fatḥa), 124.5 وتمحّل (form), 124.7 خيلة (dot). In emend.json, both ours: 121.7 مهدور for مهدورا, 124.7 خيلة for حيلة.
+2026-12-24 · kalila-025, 026, 027 · ESTABLISHED · two blind readings each from the page images; 219 lines compared, 3 differences, all in 026 (130.4, 132.9, 134.4), settled on fresh crops; every page looked at once more (not blind, not letter by letter).
+025 = 124.9–129.7, 026 = 129.7–134.14 (end of the chapter), 027 = 135.1–139.4; 028 begins at 139.5 (pages in parts.json changed to match).
+Unsure: 125.15 فقاء (place of the hamza), 126.10 مِلْكها (sukūn), 127.6 ينظر (dots), 130.4 احتجتُ (blotted ḍamma), 136.4 فكان (dot), 138.4 فاُدخلوا (ḍamma). In emend.json, all ours: 125.15 فقاء for فقأ, 132.9 بمسنتكَر for بمستنكَر, 134.4 مجاورةّ for مجاورة.

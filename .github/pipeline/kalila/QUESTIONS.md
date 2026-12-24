@@ -14,3 +14,7 @@
 - 2026-12-24 · kalila-021 · One misprint corrected (ours): 109.13 يلتقت → يلتفت. Left alone though doubtful: 109.11 القوم, where النوم, "sleep", would suit better. Decided meanwhile: the print is
   kept, and the note says what it may have been.
 - 2026-12-24 · kalila-020 · 104.7 تامرنّ is printed with a shadda where the feminine plural wants تأمرن. Decided meanwhile: the shadda is kept (taʾmurunna) and the note says it may be a slip.
+- 2026-12-24 · kalila-024 · Two misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 121.7 مهدور → مهدورا (final alif missing); 124.7 خيلة → حيلة (a dot too many).
+- 2026-12-24 · kalila-023, 024 · Left alone though doubtful: 116.12 بطَرًا, where نظرًا would suit better; 115.8 فظنّه for فظنّته; 124.8 احقر for احتقر. Decided meanwhile: the print is kept, and the notes say what it may have been.
+- 2026-12-24 · kalila-025, 026 · Three misprints corrected in the reading text (emend.json; ours, not in the edition's own list), each to be said in its note: 125.15 فقاء → فقأ (hamza misplaced); 132.9 بمسنتكَر → بمستنكَر (dots exchanged); 134.4 مجاورةّ → مجاورة (a shadda with no sense).
+- 2026-12-24 · kalila-025, 026, 027 · Left alone though doubtful: 126.11 فترأت for فتراءت; 134.4 مجاورة, where محاورة would suit better; 134.5 اذا for اذ; 138.2 معارهم; 138.3 فاستدعى after فلمّا. Decided meanwhile: the print is kept, and the notes say what it may have been.

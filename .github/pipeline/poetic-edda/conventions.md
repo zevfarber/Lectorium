@@ -165,6 +165,13 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hvílbeðiar hulkvir | the-steed of-the-rest-bed | the horse of the bed of rest (the note explains) |
 | fiarghús | temple-houses | temples |
 | Hialli, Sigtýr, Ullr, Glaumr, Myrkheimr, Buðlungar | as in the Norse, nominative | the same |
+| Atlamál in grœnlenzko | the-Atli-speeches the Greenlandic | the Greenland Atlamál |
+| þau Hǫgni | they-and-Hǫgni | she and Hǫgni |
+| hugða ek, hugðak (Atlam. 14–28) | thought I | I dreamt that |
+| munn os mǫrg hefði, yrða ek þik kvikvan, við Gunnarr (Atlam. 17, 21, 22) | word for word | the note says what is uncertain |
+| bǫrr skialdar | the-tree of-the-shield | bearer of the shield |
+| kvað at orði | spoke in words | spoke up / spoke |
+| Bera, Snævarr, Sólarr, Orkningr, Limi | as in the Norse, nominative | the same; fiǫrðr Lima: Limi's fiord |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

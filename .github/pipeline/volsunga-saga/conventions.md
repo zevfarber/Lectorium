@@ -155,5 +155,11 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | skothríð | shooting-storm | storm of arrows and spears |
 | ófriðr | unpeace | war |
 | sætt | settlement | settlement |
+| mannspell | loss-of-men | loss of life |
+| ráðgjafi | counsellor | adviser |
+| Rín | the Rhine | the Rhine |
+| Hýnir | the Huns | the Huns |
+| bandingi | bound-man | prisoner |
+| hafa at minnum | have in memory | remember |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

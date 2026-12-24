@@ -79,5 +79,10 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | Hundingssynir | the Hundingr's-sons | the sons of Hundingr |
 | herboð | war-summons | call to arms |
 | landherr | land-army | the army of the country |
+| ægishjálmr | terror-helm | helm of terror |
+| ormrinn (Fáfnir) | the serpent | the serpent |
+| gǫfugt dýr | noble beast | the noble beast |
+| fjǫrbrot | life-breakings | death throes |
+| Hel | Hel | Hel |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

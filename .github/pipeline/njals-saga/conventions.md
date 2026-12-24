@@ -149,6 +149,13 @@ Record: `../text-sources.json`.
 | einvígi | single-fight (`l`); fight man to man (`i`) |
 | drengr (Gunnarr, by Njáll) | drengr (`l`); honourable man (`i`) |
 | tvenn manngjǫld | double man-payments (`l`); double wergild (`i`) |
+| ógiptumaðr | un-luck-man (`l`); ill-fated man (`i`) |
+| farandkonur | faring-women (`l`); wandering women (`i`) |
+| dyngja | women's-room (`l`); women's room (`i`) |
+| karl enn skegglausi | old-man the beardless (`l`); Old Beardless (`i`) |
+| taðskegglingar | little-dung-beards (`l`); the Little Dung-Beards (`i`) |
+| reka réttar | drive one's right (`l`); take one's right (`i`) |
+| lokrekkja | lock-bed (`l`); bed-closet (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

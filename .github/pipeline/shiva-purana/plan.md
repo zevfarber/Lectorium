@@ -101,11 +101,11 @@
 | shiva-purana-095 |  |  | published |
 | shiva-purana-096 |  |  | published |
 | shiva-purana-097 |  |  | published |
-| shiva-purana-098 |  |  | todo |
-| shiva-purana-099 |  |  | todo |
-| shiva-purana-100 |  |  | todo |
-| shiva-purana-101 |  |  | todo |
-| shiva-purana-102 |  |  | todo |
+| shiva-purana-098 |  |  | established |
+| shiva-purana-099 |  |  | established |
+| shiva-purana-100 |  |  | established |
+| shiva-purana-101 |  |  | established |
+| shiva-purana-102 |  |  | established |
 | shiva-purana-103 |  |  | todo |
 | shiva-purana-104 |  |  | todo |
 | shiva-purana-105 |  |  | todo |

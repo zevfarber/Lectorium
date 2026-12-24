@@ -331,8 +331,11 @@
    "group": "The Saga",
    "file": "egils-saga-016.json",
    "establish": true,
-   "status": "todo",
-   "after": "settu hana þar niðr ok hlóðu at grjóti."
+   "status": "established",
+   "after": "settu hana þar niðr ok hlóðu at grjóti.",
+   "name": "The land at Borg",
+   "closing": "hann átti Þórdísi, dóttur Oláfs feilans, systur Þórðar gellis.",
+   "sha256": "4e65c15610fc9e1423d4604a2ace8fd8b479431d9e7087434ce40e6c642db0ea"
   },
   {
    "id": "egils-saga-017",
@@ -349,7 +352,11 @@
    "group": "The Saga",
    "file": "egils-saga-017.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Egill at the feast",
+   "closing": "fór Egill heim með Skallagrími.",
+   "after": "hann átti Þórdísi, dóttur Oláfs feilans, systur Þórðar gellis.",
+   "sha256": "be23a6bbeccbc11939253a7e4595f0465767aeefdf6b09a873352f4e4c554902"
   },
   {
    "id": "egils-saga-018",
@@ -366,7 +373,11 @@
    "group": "The Saga",
    "file": "egils-saga-018.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Bjǫrn and Þóra",
+   "closing": "hann hafði aldri færi menn með sér en sex tigu vígra karla.",
+   "after": "fór Egill heim með Skallagrími.",
+   "sha256": "cd0c2efce895c25974bfaeffad18b15269c4916a2957d6d41e37a49f70353f14"
   },
   {
    "id": "egils-saga-019",
@@ -384,7 +395,11 @@
    "group": "The Saga",
    "file": "egils-saga-019.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The painted ship",
+   "closing": "en um vetrum váru þeir með Brynjólfi, en stundum með Þóri.",
+   "after": "hann hafði aldri færi menn með sér en sex tigu vígra karla.",
+   "sha256": "976faac2914ff2d0d32165daece2f0af27d90cbe42abf32a4edfb8ac4d3f1972"
   },
   {
    "id": "egils-saga-020",
@@ -402,7 +417,11 @@
    "group": "The Saga",
    "file": "egils-saga-020.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The axe from the king",
+   "closing": "þriði var Þóroddr hrísablundr, er fyrstr bjó í Hrísum.",
+   "after": "en um vetrum váru þeir með Brynjólfi, en stundum með Þóri.",
+   "sha256": "f38b258b1ee0e5f04a09aaf0271b2dc1aeaff1e5f50aa53d30a1703a462f67db"
   },
   {
    "id": "egils-saga-021",
@@ -419,7 +438,11 @@
    "group": "The Saga",
    "file": "egils-saga-021.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Egill at play",
+   "closing": "en heldr var fátt með þeim brœðrum.",
+   "after": "þriði var Þóroddr hrísablundr, er fyrstr bjó í Hrísum.",
+   "sha256": "bae02f272dc16d37844c4a812206ed39a8a0b76c8a8ac807bf39131d690fd990"
   },
   {
    "id": "egils-saga-022",
@@ -437,7 +460,8 @@
    "group": "The Saga",
    "file": "egils-saga-022.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "en heldr var fátt með þeim brœðrum."
   },
   {
    "id": "egils-saga-023",

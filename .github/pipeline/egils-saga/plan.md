@@ -19,12 +19,12 @@
 | egils-saga-013 | The news reaches Kveldúlfr | chapters 23–24, pp. 70–75 | published |
 | egils-saga-014 | Skallagrímr before the king | chapter 25, pp. 75–80 | published |
 | egils-saga-015 | The voyage to Iceland | chapters 26–27, pp. 80–86 | published |
-| egils-saga-016 |  | chapters 28–29, pp. 86–92 | todo |
-| egils-saga-017 |  | chapters 30–31, pp. 92–98 | todo |
-| egils-saga-018 |  | chapters 32–33, pp. 98–103 | todo |
-| egils-saga-019 |  | chapters 34–36, pp. 103–109 | todo |
-| egils-saga-020 |  | chapters 37–39, pp. 109–115 | todo |
-| egils-saga-021 |  | chapters 40–41, pp. 115–121 | todo |
+| egils-saga-016 | The land at Borg | chapters 28–29, pp. 86–92 | established |
+| egils-saga-017 | Egill at the feast | chapters 30–31, pp. 92–98 | established |
+| egils-saga-018 | Bjǫrn and Þóra | chapters 32–33, pp. 98–103 | established |
+| egils-saga-019 | The painted ship | chapters 34–36, pp. 103–109 | established |
+| egils-saga-020 | The axe from the king | chapters 37–39, pp. 109–115 | established |
+| egils-saga-021 | Egill at play | chapters 40–41, pp. 115–121 | established |
 | egils-saga-022 |  | chapters 42–44, pp. 121–127 | todo |
 | egils-saga-023 |  | chapter 45, pp. 127–130 | todo |
 | egils-saga-024 |  | chapter 46, pp. 130–135 | todo |

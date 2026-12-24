@@ -323,6 +323,17 @@ Record: `../text-sources.json`.
 | takaz á hendr | take on oneself |
 | koma í opna skjǫldu | come in open shields (`l`); come upon from behind (`i`) |
 | reka flóttann | drive the flight (`l`); pursue the fleeing men (`i`) |
+| Kolbeinn Arnljótarson | Kolbeinn, son of Arnljót (his mother) |
+| Ǫrgumleiði, Geirólfr gerpir | Ǫrgumleiði; Geirólfr Gerpir |
+| Vápnfirðingar | the-Vápnfirðingar (`l`); the people of Vápnafjǫrðr (`i`) |
+| vera til eptirmáls | be to the-after-case (`l`); have the right to take up the killing (`i`) |
+| Guðbrandr í Dǫlum | Guðbrandr in Dalir (Norway) |
+| hof | temple |
+| lánardróttinn | lord |
+| gæfumaðr | luck-man (`l`); man who brings good luck (`i`) |
+| leiga (for a passage) | hire (`l`); fare (`i`) |
+| fífla | beguile (`l`); seduce (`i`) |
+| Breiðdalr, Gautavík, Agðanes | as in the Norse; explained in the note |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

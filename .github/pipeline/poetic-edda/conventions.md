@@ -189,6 +189,14 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | hersir | chieftain | chieftain |
 | inn húnski (Atlam. 100) | the Hunnish-man | the man of the Huns |
 | þrámæli | defiant-talk | defiant words |
+| Iǫrmunrekkr, Iǫrmunrekr | Jǫrmunrekkr | the same |
+| Hamðir, Sǫrli, Randvér, Erpr (son of Iónakr) | as in the Norse, nominative | the same |
+| inn hugomstóri | the great-of-mind | proud (Hamðir) |
+| hvítom ok svǫrtom á hervegi, grám, gangtǫmom, Gotna hrossom (Guðrhv. 2, Hamð. 3) | with-white and black on the-army-road, grey, tame-in-gait, horses of-the-Goths | order of the English free; hervegr: army road |
+| bœkr inar bláhvíto (Guðrhv. 4, Hamð. 7) | coverlets the blue-white | coverlets, white and blue |
+| á tái | on the-path | on the path before the house |
+| Goððióð | the-Goth-people | the people of the Goths |
+| hvǫt | urging | urging |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

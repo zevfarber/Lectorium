@@ -75,6 +75,9 @@ Record: `../text-sources.json`.
 | Bjǫrgvin | Bjǫrgvin (note: Bergen) |
 | Mýrkjartan | Mýrkjartan (note: Irish Muirchertach) |
 | Melkorkustaðir, Búðardalr, Laxáróss | left; the note explains |
+| Ingjaldr Sauðeyjargoði | Ingjaldr Sauðeyjar-goði (`l`); Ingjaldr, the Goði of Sauðeyjar (`i`) |
+| Sauðeyjar, Bjarneyjar | left; the note explains |
+| Dalir | Dalir (note: “the Dales”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -139,5 +142,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | tún | homefield | homefield |
 | hertekinn | war-taken | carried off as a captive |
 | kynjamaðr | freak-person | strange person |
+| fang, fengi, veiðifang | catch | catch; fishing |
+| hǫggjárn | hewing-iron | iron gaff (note) |
+| mæla eptir | speak after | seek redress for |
+| gefa upp sakir | give up charges | drop the charges |
+| bjǫrg | help | help |
+| ásjá | protection | protection |
+| óhappamaðr | ill-luck-man | unlucky man |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -106,9 +106,9 @@
 | shiva-purana-100 |  |  | published |
 | shiva-purana-101 |  |  | published |
 | shiva-purana-102 |  |  | published |
-| shiva-purana-103 |  |  | todo |
-| shiva-purana-104 |  |  | todo |
-| shiva-purana-105 |  |  | todo |
+| shiva-purana-103 |  |  | established |
+| shiva-purana-104 |  |  | established |
+| shiva-purana-105 |  |  | established |
 | shiva-purana-106 |  |  | todo |
 | shiva-purana-107 |  |  | todo |
 | shiva-purana-108 |  |  | todo |

@@ -382,3 +382,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | leiges, liaig | doctoring, doctor | to doctor, doctor |
 | derglomnocht (Cethern) | red-bare-naked | red and stark naked |
 | cned, crécht, álad | stab, cut, wound | stab, cut, wound |
+| Fecha latt dam in fuil-seo no, a mo phopa Fingin | look with-you for-me the bloody-wound this too, O my master Fíngin | Look at this bloody wound for me too, master Fíngin |
+| Ra-ta-fetammar in dís sain ale | we-know-them the pair that then | we know those two, then |
+| ba buaid ocus coscur ocus commaidium leo, gea dofæthaiste-su da lamaib | was a-victory and a-trophy and a-boast with-them, though you-should-fall by-their hands | they would have thought it a victory and a trophy and a boast if you had fallen by their hands |
+| ba duthracht leo, gea … | was a-wish with-them, though … | it was their wish that you should fall … |
+| sainmuntir | special-household | household troop |
+| Fuli tana | The-Bloody-Wounds of-the-Cattle-Raid | The Bloody Wounds of the Cattle-Raid |

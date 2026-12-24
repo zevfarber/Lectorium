@@ -13,3 +13,4 @@
 - 2026-12-24 · laxdaela-saga-006 · its four LEXICON entries went in one commit after the part: a failed step while the rebase conflict was being settled had left them out
 - 2026-12-24 · laxdaela-saga-007 · published · 53 units; drafted by one helper, reviewed by another in two passes against pp. 26–29; 165 new glossary forms; two LEXICON entries (snæfellsnes, vistafari)
 - 2026-12-24 · laxdaela-saga-008 · published · 65 units; drafted by one helper, reviewed by another in two passes against pp. 29–33; 213 new glossary forms; three LEXICON entries (veiðifang, veiðifangs, breiðfirzkr)
+- 2026-12-24 · laxdaela-saga-009 · published · 54 units; drafted by one helper, reviewed by another in two passes against pp. 33–36, not blind (the draft had been seen before the reviewer translated); 122 new glossary forms; two LEXICON entries (óyfirfœrilig, sauðafells)

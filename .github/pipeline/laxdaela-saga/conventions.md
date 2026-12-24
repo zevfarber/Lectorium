@@ -78,6 +78,7 @@ Record: `../text-sources.json`.
 | Ingjaldr Sauðeyjargoði | Ingjaldr Sauðeyjar-goði (`l`); Ingjaldr, the Goði of Sauðeyjar (`i`) |
 | Sauðeyjar, Bjarneyjar | left; the note explains |
 | Dalir | Dalir (note: “the Dales”) |
+| Sauðafell | left (note: “sheep's hill”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -149,5 +150,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | bjǫrg | help | help |
 | ásjá | protection | protection |
 | óhappamaðr | ill-luck-man | unlucky man |
+| þeir X (ok fǫrunautar) | they X | X and his men; X and Y |
+| ódrengiliga | un-drengr-like | dishonourably |
+| jartegnir | tokens | tokens |
+| taka við (+ dat.) | take with | receive, take in |
+| léttbrúnn | light-browed | (his) face cleared |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

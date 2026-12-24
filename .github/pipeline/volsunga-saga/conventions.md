@@ -133,5 +133,13 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | hýnski konungr | Hunnish king | king of the Huns |
 | skǫp | fate | fate |
 | viðfiskr | wood-fish | the fish of the wood |
+| ormgarðr | snake-yard | pit of snakes |
+| bál | pyre | pyre |
+| hjón | spouses | husband and wife |
+| leizla | funeral-train | funeral train |
+| meinsamligr drykkr | harmful drink | harmful drink |
+| stafr, stafir (runes) | stave, staves | letter, letters |
+| lyngfiskr | heath-fish | heath-fish |
+| samvista | life-together | life together |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

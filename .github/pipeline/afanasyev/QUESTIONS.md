@@ -764,3 +764,8 @@
 ## 2026-12-24 · rasskazy-o-mertvetsakh-e (no. 30 e) published
 - Uncertain: the stress of пріймусь (49).
 - General knowledge, not looked up: «много будешь знать, скоро состарѣешься» as a proverb still in use (41).
+
+## 2026-12-24 · dobroe-slovo-a (no. 31 a) published
+- «торгъ-торговать» (p. 151): the hyphen stands at a line end; no. 32 (p. 156) prints the phrase without one. Kept with the hyphen.
+- «горбыль(?)» (p. 151): what creature is meant is unknown, and Afanasyev’s query is kept; rendered “humpback”.
+- Not looked up: Ranenburg = Chaplygin, Yakushkin’s walks. Stress uncertain: собралися, посмотръ, раніенбургскомъ.

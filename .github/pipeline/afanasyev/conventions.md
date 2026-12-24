@@ -248,3 +248,5 @@ House renderings added 2026-12-24 (no. 19 of Part V): Шемякинъ судъ 
 House renderings added 2026-12-24 (no. 29 of Part V): Твоя воля! "As you will!"; грозное слово "a dreadful word"; изгубить "do away with"; мужичка "a peasant"; уборы "robes".
 
 House renderings added 2026-12-24 (no. 30 of Part V): Разсказы о мертвецахъ "Stories of Dead Men (first story)" and so on to the fifth; лежа̀ка "lie-abed"; попрядухи "spinning party", "spinners"; саванъ "shroud".
+
+House renderings added 2026-12-24 (no. 31 of Part V): Доброе слово "A Good Word (first telling)", "(second telling)"; Иванъ Безсчастной "Ivan the Luckless", Иванъ Несчастной "Ivan the Unlucky"; Судьбина "Fate"; морской горбыль "humpback of the sea".

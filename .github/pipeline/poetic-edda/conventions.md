@@ -121,6 +121,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | dátt (Sig. sk. 26) | left in Norse, meaning uncertain | left out, "…" |
 | salkona | hall-woman | woman of the hall |
 | Giúkungar | sons-of-Giúki | sons of Giúki |
+| aldri týna (Sig. sk. 51, 62) | life to-lose | lose one's life |
+| neit, hlunnblik (Sig. sk. 52, 69) | left in Norse, meaning uncertain | left out, "…" |
+| borg (Sig. sk. 65, 66) | stronghold | pyre |
+| inn húnski | the Hunnish-man | the man of the Huns |
+| Svanhildr, Oddrún, Iónakr, Bikki, Jǫrmunrekkr, Menia | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

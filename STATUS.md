@@ -4,13 +4,13 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 451 | 23391 | 23391 | 95 | 417 | 343 |
+| Arabic | listened, no-audio | 479 | 23617 | 23617 | 95 | 423 | 349 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
-| Sanskrit | listened, no-audio | 169 | 5775 | 5775 | 2550 | 156 | 0 |
+| Sanskrit | listened, no-audio | 194 | 6222 | 6222 | 2744 | 163 | 0 |
 | Hebrew | listened, no-audio | 412 | 3918 | 3918 | 504 | 376 | 214 |
-| Russian | listened, no-audio | 75 | 2460 | 2381 | 54 | 53 | 37 |
+| Russian | listened, no-audio | 106 | 2821 | 2821 | 57 | 60 | 41 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2458 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Akkadian (Old Babylonian) | no-audio, phoneme | 26 | 376 | 0 | 0 | 0 | 0 |
 | Old Persian | no-listener | 23 | 246 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |
-| Old Norse | no-listener | 4 | 164 | 0 | 0 | 0 | 0 |
+| Old Norse | no-audio, no-listener | 8 | 164 | 0 | 0 | 0 | 0 |
 | Middle Egyptian | no-audio, no-listener | 58 | 42 | 0 | 0 | 0 | 0 |
 | Ugaritic | no-listener | 1 | 25 | 0 | 0 | 0 | 0 |
 | Prakrit | no-audio | 32 | 0 | 0 | 0 | 0 | 0 |
@@ -38,4 +38,6 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Akkadian (Standard Babylonian) | no-audio | 17 | 0 | 0 | 0 | 0 | 0 |
 | Late Egyptian | no-audio | 9 | 0 | 0 | 0 | 0 | 0 |
 | Arcado-Cypriot Greek | no-audio | 1 | 0 | 0 | 0 | 0 | 0 |
-| Mohawk | no-audio | 2 | 0 | 0 | 0 | 0 | 0 |
+| Mohawk | no-audio | 14 | 0 | 0 | 0 | 0 | 0 |
+| Navajo | no-audio | 5 | 0 | 0 | 0 | 0 | 0 |
+| Middle Irish | no-audio | 4 | 0 | 0 | 0 | 0 | 0 |

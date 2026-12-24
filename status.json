@@ -2,14 +2,15 @@
 "flag_line": 0.15,
 "languages": {
 "Old Norse": {
-"texts": 4,
+"texts": 8,
 "clips": 164,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
 "texts_clean": 0,
 "groups": [
-"no-listener"
+"no-listener",
+"no-audio"
 ]
 },
 "Middle Egyptian": {
@@ -91,11 +92,11 @@
 ]
 },
 "Sanskrit": {
-"texts": 169,
-"clips": 5775,
-"checked": 5775,
-"flagged": 2550,
-"texts_done": 156,
+"texts": 194,
+"clips": 6222,
+"checked": 6222,
+"flagged": 2744,
+"texts_done": 163,
 "texts_clean": 0,
 "groups": [
 "listened",
@@ -216,12 +217,12 @@
 ]
 },
 "Arabic": {
-"texts": 451,
-"clips": 23391,
-"checked": 23391,
+"texts": 479,
+"clips": 23617,
+"checked": 23617,
 "flagged": 95,
-"texts_done": 417,
-"texts_clean": 343,
+"texts_done": 423,
+"texts_clean": 349,
 "groups": [
 "listened",
 "no-audio"
@@ -306,12 +307,12 @@
 ]
 },
 "Russian": {
-"texts": 75,
-"clips": 2460,
-"checked": 2381,
-"flagged": 54,
-"texts_done": 53,
-"texts_clean": 37,
+"texts": 106,
+"clips": 2821,
+"checked": 2821,
+"flagged": 57,
+"texts_done": 60,
+"texts_clean": 41,
 "groups": [
 "listened",
 "no-audio"
@@ -384,7 +385,29 @@
 ]
 },
 "Mohawk": {
-"texts": 2,
+"texts": 14,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Navajo": {
+"texts": 5,
+"clips": 0,
+"checked": 0,
+"flagged": 0,
+"texts_done": 0,
+"texts_clean": 0,
+"groups": [
+"no-audio"
+]
+},
+"Middle Irish": {
+"texts": 4,
 "clips": 0,
 "checked": 0,
 "flagged": 0,
@@ -18271,6 +18294,204 @@
 "group": "no-audio"
 },
 {
+"id": "nights-451",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-452",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-453",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-454",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-455",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-456",
+"language": "Arabic",
+"clips": 47,
+"group": "listened",
+"checked": 47,
+"flagged": 0,
+"broken": 0,
+"worst": 0.075,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-457",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-458",
+"language": "Arabic",
+"clips": 41,
+"group": "listened",
+"checked": 41,
+"flagged": 0,
+"broken": 0,
+"worst": 0.092,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "nights-459",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-460",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-461",
+"language": "Arabic",
+"clips": 30,
+"group": "listened",
+"checked": 30,
+"flagged": 0,
+"broken": 0,
+"worst": 0.098,
+"mean": 0.018,
+"done": true
+},
+{
+"id": "nights-462",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-463",
+"language": "Arabic",
+"clips": 34,
+"group": "listened",
+"checked": 34,
+"flagged": 0,
+"broken": 0,
+"worst": 0.083,
+"mean": 0.012,
+"done": true
+},
+{
+"id": "nights-464",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-465",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-466",
+"language": "Arabic",
+"clips": 36,
+"group": "listened",
+"checked": 36,
+"flagged": 0,
+"broken": 0,
+"worst": 0.089,
+"mean": 0.011,
+"done": true
+},
+{
+"id": "nights-467",
+"language": "Arabic",
+"clips": 38,
+"group": "listened",
+"checked": 38,
+"flagged": 0,
+"broken": 0,
+"worst": 0.073,
+"mean": 0.013,
+"done": true
+},
+{
+"id": "nights-468",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-469",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-470",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-471",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-472",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-473",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-474",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-475",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-476",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-477",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -24475,6 +24696,18 @@
 "group": "no-audio"
 },
 {
+"id": "shiva-purana-033",
+"language": "Sanskrit",
+"clips": 83,
+"group": "listened",
+"checked": 83,
+"flagged": 34,
+"broken": 0,
+"worst": 0.4,
+"mean": 0.146,
+"done": true
+},
+{
 "id": "shiva-purana-034",
 "language": "Sanskrit",
 "clips": 0,
@@ -24488,6 +24721,168 @@
 },
 {
 "id": "shiva-purana-036",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-037",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-038",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-039",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-040",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-041",
+"language": "Sanskrit",
+"clips": 95,
+"group": "listened",
+"checked": 95,
+"flagged": 28,
+"broken": 0,
+"worst": 0.359,
+"mean": 0.136,
+"done": true
+},
+{
+"id": "shiva-purana-042",
+"language": "Sanskrit",
+"clips": 49,
+"group": "listened",
+"checked": 49,
+"flagged": 25,
+"broken": 0,
+"worst": 1.5,
+"mean": 0.203,
+"done": true
+},
+{
+"id": "shiva-purana-043",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-044",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-045",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-046",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-047",
+"language": "Sanskrit",
+"clips": 56,
+"group": "listened",
+"checked": 56,
+"flagged": 33,
+"broken": 0,
+"worst": 0.364,
+"mean": 0.158,
+"done": true
+},
+{
+"id": "shiva-purana-048",
+"language": "Sanskrit",
+"clips": 59,
+"group": "listened",
+"checked": 59,
+"flagged": 24,
+"broken": 0,
+"worst": 0.261,
+"mean": 0.144,
+"done": true
+},
+{
+"id": "shiva-purana-049",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-050",
+"language": "Sanskrit",
+"clips": 38,
+"group": "listened",
+"checked": 38,
+"flagged": 16,
+"broken": 0,
+"worst": 1.4,
+"mean": 0.17,
+"done": true
+},
+{
+"id": "shiva-purana-051",
+"language": "Sanskrit",
+"clips": 67,
+"group": "listened",
+"checked": 67,
+"flagged": 34,
+"broken": 0,
+"worst": 0.5,
+"mean": 0.155,
+"done": true
+},
+{
+"id": "shiva-purana-052",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-053",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-054",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-055",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-056",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-057",
 "language": "Sanskrit",
 "clips": 0,
 "group": "no-audio"
@@ -25963,6 +26358,24 @@
 "done": true
 },
 {
+"id": "ramayana-099",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ramayana-100",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ramayana-101",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "morozko-b",
 "language": "Russian",
 "clips": 34,
@@ -26831,12 +27244,12 @@
 "language": "Russian",
 "clips": 69,
 "group": "listened",
-"checked": 68,
+"checked": 69,
 "flagged": 0,
 "broken": 0,
 "worst": 0.064,
-"mean": 0.008,
-"done": false
+"mean": 0.009,
+"done": true
 },
 {
 "id": "sivka-burka-2",
@@ -26855,12 +27268,12 @@
 "language": "Russian",
 "clips": 78,
 "group": "listened",
-"checked": 0,
+"checked": 78,
 "flagged": 0,
 "broken": 0,
-"worst": null,
-"mean": null,
-"done": false
+"worst": 0.119,
+"mean": 0.011,
+"done": true
 },
 {
 "id": "morskoy-tsar-i-vasilisa-premudraya-a-3",
@@ -26887,19 +27300,25 @@
 "group": "no-audio"
 },
 {
-"id": "nikita-kozhemyaka",
+"id": "morskoy-tsar-i-vasilisa-premudraya-c-2",
 "language": "Russian",
 "clips": 0,
 "group": "no-audio"
+},
+{
+"id": "nikita-kozhemyaka",
+"language": "Russian",
+"clips": 38,
+"group": "listened",
+"checked": 38,
+"flagged": 1,
+"broken": 0,
+"worst": 0.213,
+"mean": 0.019,
+"done": true
 },
 {
 "id": "malchik-s-palchik",
-"language": "Russian",
-"clips": 0,
-"group": "no-audio"
-},
-{
-"id": "khitraya-nauka-1",
 "language": "Russian",
 "clips": 0,
 "group": "no-audio"
@@ -26917,8 +27336,374 @@
 "group": "no-audio"
 },
 {
+"id": "iroquois-creation-03",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-04",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-05",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-06",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-07",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-08",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-09",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-10",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-11",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-12",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-13",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "iroquois-creation-14",
+"language": "Mohawk",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "pokatigoroshek",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "khitraya-nauka-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "khitraya-nauka-2",
 "language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ivan-tsarevich-i-elena-prekrasnaya-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ivan-tsarevich-i-elena-prekrasnaya-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tsar-medved-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tsar-medved-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tsar-devitsa",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "gore-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "gore-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "chudesnaya-dudka",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ivan-suchenko-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ivan-suchenko-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ivan-suchenko-3",
+"language": "Russian",
+"clips": 73,
+"group": "listened",
+"checked": 73,
+"flagged": 0,
+"broken": 0,
+"worst": 0.047,
+"mean": 0.008,
+"done": true
+},
+{
+"id": "utka-s-zolotymi-yaytsami-a",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "utka-s-zolotymi-yaytsami-b",
+"language": "Russian",
+"clips": 77,
+"group": "listened",
+"checked": 77,
+"flagged": 1,
+"broken": 0,
+"worst": 0.235,
+"mean": 0.019,
+"done": true
+},
+{
+"id": "beznogoy-i-slepoy-bogatyri-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "beznogoy-i-slepoy-bogatyri-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "beznogoy-i-slepoy-bogatyri-3",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tsarevich-i-ego-sluga-1",
+"language": "Russian",
+"clips": 84,
+"group": "listened",
+"checked": 84,
+"flagged": 0,
+"broken": 0,
+"worst": 0.146,
+"mean": 0.015,
+"done": true
+},
+{
+"id": "tsarevich-i-ego-sluga-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "zmey-i-tsygan",
+"language": "Russian",
+"clips": 89,
+"group": "listened",
+"checked": 89,
+"flagged": 1,
+"broken": 0,
+"worst": 0.154,
+"mean": 0.017,
+"done": true
+},
+{
+"id": "okamenyeloe-tsarstvo",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "chudesny-yashchik",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "soldat-izbavlyaet-tsarevnu-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "orphan-story-01",
+"language": "Navajo",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "orphan-story-02",
+"language": "Navajo",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "orphan-story-03",
+"language": "Navajo",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "orphan-story-04",
+"language": "Navajo",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "orphan-story-05",
+"language": "Navajo",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "soldat-izbavlyaet-tsarevnu-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "neumoyka",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "narodnye-anekdoty-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "narodnye-anekdoty-2",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "gusak",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tain-001",
+"language": "Middle Irish",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tain-002",
+"language": "Middle Irish",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tain-003",
+"language": "Middle Irish",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "tain-004",
+"language": "Middle Irish",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "njals-saga-001",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "njals-saga-002",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "njals-saga-003",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "njals-saga-004",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "skryaga",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "ne-lyubo-ne-slushay",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "kalila-016",
+"language": "Arabic",
 "clips": 0,
 "group": "no-audio"
 }

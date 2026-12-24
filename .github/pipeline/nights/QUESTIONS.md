@@ -4891,3 +4891,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Low: P1582L01 وراه (the last letter is a filled blob); P1582L08 الثلٰث (the last dots are run into one flat blob; reader 2 took it as ت); P1582L14 لاعوانه (a flat mark over the ع, so that it looks like لاغوانه); P1582L23 شمسة and P1584L07 الى (badly blotted); P1584L15 في, P1586L15 ويوصي, P1591L02 تكني and P1591L16 واتي (the dots, if printed, are run into the bowl); P1587L05 شمْسة (a filled round mark over the م, sukun or a blot); P1587L08 حيلة (the tall letter does not quite touch the ة; reader 1 took it as حياة); P1587L11 وصارت (a small dot over the ص, taken as a speck; reader 2 has وضارت); P1589L02 زاد (the dot is run into the head of the ز); P1590L20 هذا (the dot is run into the letter); P1591L02 اوفاه (the dot is wide, so that it looks like اوقاه); P1588L20 فينهرش (one small dot-group); P1591L22 منك (a stroke by the bar of the ك); P1591L23 مت (lumps under the letters).
 - Words set without a visible gap are joined, as before (لماهربت, بماجرى, فلماسمع, السعيدان, ولاتحمل, مرحبابك, بمافعلتْ, اريدان, ماجرى, ومارأٰه, صارفرحا, بعدذلك, وقدركب, سائرامعهم, وينزلوابه, فاتوابه, امرعونا, ولماعلمت, ومازالوا). شهر زاد is archived spaced. Rules that stretch a word and the signatures at the feet of pp. 1583 and 1591 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 512 (P1555L01–P1556L12, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- Misprints corrected (emend.json): P1555L07 سمعت, read سمع; P1555L15 وطربرا, read وطربوا; P1556L01 عظيمه, read عظيمة, and فبالل, read فبالله; P1556L05 صادقا, read صادقة. The reviewer zoomed all five at 500 ppi.
+- Read once by the reviewer and once more by the publisher against the page images (whole pages, 170–200 ppi). Nobody compared the archive letter by letter.
+- Not confirmed: ḍaḥika sinnuhu (P1555L18–19) as a laugh that shows the teeth is our own reading, and the note says 'we take it'. ṣaddaqa yamīnahā (P1556L09), 'believed her oath', is kept; ṣadaqa, 'proved true', is possible.
+- Kept as printed: اتزوج in the middle of the reported oath (P1556L07, note); تقتلني for the feminine (note); the closed-up words.
+- Nothing waits on the owner. Night 513 (P1556L13) is next.

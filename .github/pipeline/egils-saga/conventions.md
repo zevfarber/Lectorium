@@ -53,6 +53,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ǫgðum | Agðir |
 | Kylfingar | Kylfingar (a people from the east; sense uncertain) |
 | Háleygjafylki | Háleygjafylki (note: Hálogaland) |
+| Þorgils gjallandi | Þorgils the Yeller |
+| Finnmǫrk | Finnmǫrk (the forest land of the Sámi) |
+| Kvænir, Kvænland | Kvænir, Kvænland |
+| Kirjálar, Kirjálaland | Kirjálar, Kirjálaland (note: Karelia) |
+| Kilir | Kilir (note: “the Keels”) |
+| Vefsni | Vefsnir |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -130,3 +136,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | haldinorðr | held-worded | close-mouthed |
 | fara í svig við | go in a-curve toward | go by roundabout ways and meet |
 | búnir ok boðnir | ready and offered | ready and willing |
+| heimamaðr | home-man | man of the household |
+| stafnbúi ok merkismaðr | stem-dweller and banner-man | man at the stem and banner-bearer |
+| bjórskinn, safali | beaver-skin, sable | beaver skin, sable |
+| askraki | askraki | askraki (note: animal unknown) |
+| grávara | grey-wares | furs |
+| óvinr | un-friend | enemy |
+| róg, rœgja | slander | slander |
+| hlutskipti | share, share-dealing | (share of the) spoils |

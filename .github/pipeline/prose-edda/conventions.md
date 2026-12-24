@@ -32,6 +32,7 @@ Part 06: Ljósálfar, Dökkálfar (`l`), the Light Elves, the Dark Elves (`i`); 
 Part 07: Loki, Loptr, Njörðr, Skaði, Þjazi, Hœnir, the Vanir, Einherjar, Þrúðvangar, Bilskirnir, Mjölnir, Tanngnjóstr, Tanngrisnir, Nóatún, Vanaheimr, Þrymheimr, King Geirröðr stay. Öku-Þórr is Driving Thor (`l` Driving-Thor). Odin's names stay in the list, also Hárr, Jafnhárr, Þriði there (the note says who they are).
 Part 08: Freyr, Freyja, Týr, Bragi, Iðunn, Heimdallr, Höðr, Víðarr, Áli / Váli, Rindr, Ullr, Sif, Forseti, Nanna, Nepr, Fárbauti, Laufey, Nál, Býleistr, Helblindi, Sigyn, Nari / Narfi, Fólkvangr (Folkvangr in verse), Sessrúmnir, Gleipnir, Gjallarhorn, Hallinskíði, Gullintanni, Ragnarøkr stay. Fenrisúlfr is the wolf Fenrir (`l` Fenris-wolf).
 Part 09: Midgard Serpent (Miðgarðsormr), Hel. Angrboða, Jörmungandr, Éljúðnir, Ganglati, Ganglöt, the fetters Lœðingr, Drómi and Gleipnir (nominative in `l` and `i`), Gelgja, Gjöll, Þviti, Ámsvartnir, Lyngvi, Svartálfaheimr, Skírnir, the river Ván stay. Hel's belongings with a meaning are translated (Hunger, Famine, Falling Peril, Sickbed, Gleaming Bale).
+Part 10: Freyja, Freyr, Gefjun and the other goddesses stay in Norse (Sága, Eir, Fulla, Sjöfn, Lofn, Vár, Vör, Syn, Hlín, Snotra, Gná), Frigg, Sun and Earth in English form; the note gives the word High derives from each name. The valkyries' names stay, and Hnoss, Óðr, Fensalir, Sökkvabekkr, Brísingamen, Vanadís, Hófvarpnir, Hamskerpir, Garðrofa, Gymir, Aurboða, Gerðr, Beli, Barrey, Andhrímnir, Eldhrímnir, Sæhrímnir, Geri, Freki, Huginn, Muninn. Herjaföðr: Father of Armies in `i`; Hrafnaguð: the Raven God.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -111,3 +112,12 @@ Part 09: Midgard Serpent (Miðgarðsormr), Hel. Angrboða, Jörmungandr, Éljú�
 | griðastaðr | peace-place | sanctuary |
 | at veði | as pledge | as a pledge |
 | mikill fyrir sér | great of himself | powerful |
+| valkyrja | valkyrie | valkyrie |
+| mær | maiden | virgin (note) |
+| feigð | death (fated) | who are to die |
+| skósveinn | shoe-boy | servant |
+| bergrisi | mountain-giant | mountain giant |
+| biðja (konu) til handa | ask for … for hands | ask for her hand for |
+| þing | assembly | assembly |
+| dögurðarmál | breakfast-time | breakfast time |
+| kjósa val | choose the-slain | choose the slain |

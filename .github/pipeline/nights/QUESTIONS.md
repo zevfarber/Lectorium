@@ -5513,3 +5513,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1673L10 نفيسه, with a plain final ه, kept as printed (note).
 - No advisory: nobody is killed in this night.
 - Nothing waits on the owner.
+
+## Night 560 (P1673L15–P1676L06, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries that were not changed, except the beginnings of seventeen long ones.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1673L18 مذينة and P1674L07 علي, so in both, corrected in the text and given in the notes; P1674L21 على, with a small blot under it in both, left as على.
+- P1674L02 was archived as باجماعة and is now ياجماعة: our scan has a second, badly inked dot, the Toronto copy shows one dot only.
+- Not confirmed in a source: the notes on yāqūt, the signs of mourning and the washing of the dead (general knowledge); the vowels of sayyāḥūn and qamārī.
+- No advisory: the companions die of hunger and sickness, nobody is killed.
+- Nothing waits on the owner.

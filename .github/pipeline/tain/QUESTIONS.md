@@ -10,3 +10,5 @@
   brackets. Decided meanwhile: only the Book of Leinster's own words, as one running list. Nothing needed from you.
 - 2026-12-24, tain-007 (pp. 59–65): beside the stanzas of the two poems Windisch prints M. and F. for the speakers, Medb and Fergus, partly in brackets as his own.
   Decided meanwhile: the letters are left out of the Irish, and the notes say who speaks. Nothing needed from you.
+- 2026-12-24, tain-011 to 013 (pp. 107–139): the boyhood tales are told aloud by the Ulster exiles, with many speeches inside them.
+  Decided meanwhile: the tale itself has no outer quotation marks; only the speeches in it, and the tellers’ opening and closing words, have them. Nothing needed from you.

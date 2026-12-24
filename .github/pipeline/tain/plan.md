@@ -13,10 +13,10 @@
 | tain-007 | The Hoop at Ard Cuillenn | Windisch pp. 59–69 | published |
 | tain-008 | The Ogam and the Snow | Windisch pp. 71–81 | published |
 | tain-009 | The Fork in the Ford | Windisch pp. 81–93 | published |
-| tain-010 |  | Windisch pp. 93–105 | todo |
-| tain-011 |  | Windisch pp. 107–117 | todo |
-| tain-012 |  | Windisch pp. 119–127 | todo |
-| tain-013 |  | Windisch pp. 129–137 | todo |
+| tain-010 | Who Set Up the Fork? | Windisch pp. 93–107 | established |
+| tain-011 | The Boy Goes to Emain Macha | Windisch pp. 107–117 | established |
+| tain-012 | The Smith’s Hound | Windisch pp. 119–129 | established |
+| tain-013 | The Taking of Arms | Windisch pp. 129–139 | established |
 | tain-014 |  | Windisch pp. 139–147 | todo |
 | tain-015 |  | Windisch pp. 149–159 | todo |
 | tain-016 |  | Windisch pp. 161–171 | todo |

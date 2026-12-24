@@ -27,10 +27,10 @@
 | poetic-edda-21 | The boiling cauldron | Guðrúnarkviða III, pp. 137–139 | published |
 | poetic-edda-22 | Oddrún rides to help | Oddrúnargrátr, pp. 139–142 | published |
 | poetic-edda-23 | The messenger from Atli | Atlakviða, pp. 142–144 | established |
-| poetic-edda-24 |  | Atlakviða, pp. 145–147 | todo |
-| poetic-edda-25 |  | Atlamál, pp. 147–150 | todo |
-| poetic-edda-26 |  | Atlamál, pp. 151–153 | todo |
-| poetic-edda-27 |  | Atlamál, pp. 154–156 | todo |
-| poetic-edda-28 |  | Atlamál, pp. 157–158 | todo |
+| poetic-edda-24 | The hearts and the hall | Atlakviða, pp. 145–147 | established |
+| poetic-edda-25 | The warnings before the journey | Atlamál, pp. 147–150 | established |
+| poetic-edda-26 | The fight at Atli’s house | Atlamál, pp. 151–153 | established |
+| poetic-edda-27 | Guðrún’s revenge | Atlamál, pp. 154–156 | established |
+| poetic-edda-28 | Atli’s last words | Atlamál, pp. 156–158 | established |
 | poetic-edda-29 |  | Guðrúnarhvǫt, pp. 158–161 | todo |
 | poetic-edda-30 |  | Hamðismál, pp. 161–164 | todo |

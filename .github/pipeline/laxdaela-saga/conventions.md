@@ -49,6 +49,16 @@ Record: `../text-sources.json`.
 | Þorsteinn surtr enn spaki | Þorsteinn Surtr the Wise |
 | Úlfr enn skjálgi | Úlfr the Squinting (`l`); the Squinter (`i`) |
 | Gilsbekkingar, Reyknesingar, Hǫfðamenn | left; the note explains |
+| Dala-Kollr | Dala-Kollr (note: Kollr of the Dales) |
+| Þórðr gellir | Þórðr Gellir (note: “bellower”) |
+| Eyjólfr grái | Eyjólfr the Grey |
+| Þórarinn fylsenni, Þorkell kuggi | Þórarinn Fylsenni, Þorkell Kuggi (sense uncertain) |
+| Þorsteinn þorskabítr | Þorsteinn Cod-Biter |
+| Þórólfr Mostrarskegg | Þórólfr Mostr-Beard |
+| Bǫrkr enn digri | Bǫrkr the Stout |
+| Snorri goði | Snorri the Goði |
+| Þórarinn Ragabróðir | Þórarinn Ragi's-Brother (`l`); Ragi's Brother (`i`) |
+| Eyfirðingar | Eyfirðingar (`l`); the people of Eyjafjǫrðr (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -82,5 +92,13 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | kynsæll | kin-blessed | (one) of whom good people came |
 | þræll / lausingi | slave / freedman | slave / freedman |
 | telja kyn til | count kin to | trace one's family back to |
+| atgervimaðr | man-of-accomplishment | man of accomplishments |
+| skáli | hall | hall |
+| erfi | funeral-feast | funeral feast |
+| lendr maðr | landed man | landed man (note once) |
+| lǫgsǫgumaðr | law-saying-man | lawspeaker |
+| skǫrungr | person-of-mark | outstanding man, woman |
+| skǫruligr | splendid; impressive | splendid; impressive |
+| fara utan | go abroad | go abroad |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -6,3 +6,4 @@
 - 2026-12-24 · laxdaela-saga-002 · published · 50 units; drafted by one helper, reviewed by another in two passes against pp. 6–9; 219 new glossary forms; one LEXICON entry (þorfinnr)
 - 2026-12-24 · laxdaela-saga-003 · established text corrected at 10.20 (Auðar → Unnar, by the editor's instruction on p. XIII; seen on a 400 dpi crop) and pinned again
 - 2026-12-24 · laxdaela-saga-003 · published · 27 units; drafted by one helper, reviewed by another in two passes against pp. 10–11; 88 new glossary forms; one LEXICON entry (sauðafellslǫnd)
+- 2026-12-24 · laxdaela-saga-004 · published · 78 units; drafted by one helper, reviewed by another in two passes against pp. 11–16; 309 new glossary forms; two LEXICON entries (tilfanga, eyfirðingar)

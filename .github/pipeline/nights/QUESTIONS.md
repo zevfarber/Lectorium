@@ -5327,3 +5327,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Set loosely in print, written as words: P1684L01 وقد اهوى; P1689L07 الشهر اسأل; P1689L14 الاملاك; P1691L23 يزالوا في. Words closed up in print stay joined, as P1686L09 التّياررموا.
 - The signatures at the foot of pp. 1690 (ز) and 1698 (س) are not transcribed.
 - Nothing waits on the owner.
+
+## Night 546 (P1635L01–P1638L08, prepared 2026-12-24, unattended)
+- Drafted by the publisher in one slice; reviewed once by a separate helper, who read the Arabic before the draft's English and compared every line with our scan at 300 dpi: no letter differs. The Toronto copy was not looked at. All the reviewer's corrections were applied.
+- No misprint corrected.
+- Doubtful, kept as printed: P1638L05 الجرمين, read al-jarmayn, "two barges"; it could be a misprint for الجرنين, "two mortars" (note). P1637L18 and L21 حضير, probably for ḥaẓīr(a), "enclosure" (note).
+- P1635L07 هنى: a grey smudge above the ى in our scan could be a badly inked hamza (هنىٔ). The archive has none; a second copy would settle it.
+- P1637L14 وفواكهها: very thin strokes over some letters look like a reader's pen, not print; left out, as in the archive.
+- Not looked up in a source: ḍarfa, jarm, tārīkhuhu as "the present date", ʿasafa bi-.
+- Nothing waits on the owner.

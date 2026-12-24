@@ -10,3 +10,4 @@
 - 2026-12-24 · grettis-saga-005 · published · 52 units; drafted by one helper, reviewed by another in two passes against pp. 16–21 after an own translation of the whole part; one LEXICON entry
 - 2026-12-24 · grettis-saga-006 · published · 38 units; drafted by one helper, reviewed by another in two passes against pp. 21–25 after an own translation of the whole part; two LEXICON entries
 - 2026-12-24 · grettis-saga-007 · published · 44 units; drafted by one helper, reviewed by another in two passes against pp. 26–29 after an own translation of the whole part; three LEXICON entries
+- 2026-12-24 · grettis-saga-008 · published · 86 units; drafted by one helper, reviewed by another in two passes against pp. 29–34 after an own translation of the whole part; two LEXICON entries

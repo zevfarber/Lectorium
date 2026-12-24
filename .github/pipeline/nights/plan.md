@@ -185,7 +185,7 @@ scan anomaly turns up later in the volume.
 | … | … | … | … | one archive per run |
 | end | ~933–938 (offset now −20; recheck near the end) | ~913–920 | | then create `DONE` |
 
-**Last PDF page done: 1631 (archive p. 1609 = vol. 2 p. 699, the last of the scans). Archive pp. 1274–1275, 1296–1297 and 1488–1489 (vol. 2 pp. 364–365, 386–387, 578–579) are missing from the scan; pp. 360–363 are present (reading order corrected 2026-12-16, see QUESTIONS.md). Volume 1 complete (archive ends at printed p. 910, the colophon). Next: nothing left to transcribe; Nights 516–536 are still to be published, so `DONE` is not written yet (see QUESTIONS.md on Night 536). Lines archived: 35181 (2026-12-24, counted from the archives). calc.traineddata last
+**Last PDF page done: 1631 (archive p. 1609 = vol. 2 p. 699, the last of the scans). Archive pp. 1274–1275, 1296–1297 and 1488–1489 (vol. 2 pp. 364–365, 386–387, 578–579) are missing from the scan; pp. 360–363 are present (reading order corrected 2026-12-16, see QUESTIONS.md). Volume 1 complete (archive ends at printed p. 910, the colophon). Next: nothing left to transcribe; Nights 517–536 are still to be published, so `DONE` is not written yet (see QUESTIONS.md on Night 536). Lines archived: 35181 (2026-12-24, counted from the archives). calc.traineddata last
 successfully retrained 2026-09-19/20 (still the committed model — the 2026-09-26 pp.119-126 retrain
 attempt regressed (CER 8.64%→10.40%, discarded); a second 2026-09-26 attempt, from 140 new
 verified line pairs (pp. 127-131, 133-134 prose only, verse/heading excluded; p. 132 excluded, its

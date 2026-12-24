@@ -388,3 +388,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ba duthracht leo, gea … | was a-wish with-them, though … | it was their wish that you should fall … |
 | sainmuntir | special-household | household troop |
 | Fuli tana | The-Bloody-Wounds of-the-Cattle-Raid | The Bloody Wounds of the Cattle-Raid |
+| smirammair | marrow-vat | vat of marrow |
+| dergleges | red-healing | red healing |
+| imscing (for imscimm) | mantle | mantle |
+| Caladgleo Cethirn | the-Calad-Fight of-Cethern | the Hard Fight of Cethern |

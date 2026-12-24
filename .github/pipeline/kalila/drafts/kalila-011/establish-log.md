@@ -8,3 +8,4 @@ The settler looked at the differing and the chief doubtful places on fresh crops
 53.3 وتستوضح: enlarged, so printed.
 Kept as printed: 50.1 اقتناوه; 55.7, 55.8 مملؤة.
 Boundary: from 49.15 وعلى العالم ان to 56.1 وتقديم جهله, the end of the tale of the two partners.
+53.6 A and B يحَكّها. Corrected at drafting to يحكّها: on a 720 dpi crop the stroke above the word is the detached upper arm of the kāf (the letter shows no other arm), not a fatḥa. Re-pinned.

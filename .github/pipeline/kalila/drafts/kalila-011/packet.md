@@ -55,7 +55,7 @@ The established text (pinned), printed line by printed line. ` * ` is the printe
 53.3 فى الخطا اذا التبس عليه امره حتى يتبيّن له الصواب وتستوضح له
 53.4 الحقيقة ولا يكون كالرجل الذى يجور عن الطريق فيستمرّ على
 53.5 الضلال فلا يزداد فى السير الا جهدا وعن القصد الا بعدا
-53.6 وكالرجل الذى تقذى عينه فلا يزال يحَكّها حتى ربّما كان ذلك
+53.6 وكالرجل الذى تقذى عينه فلا يزال يحكّها حتى ربّما كان ذلك
 53.7 الحكّ سببا لذهابها ويجب على العاقل ان يصدّق بالقضاء
 53.8 والقدر وياخذ بالحزم ويحبّ للناس ما يحبّ لنفسه ولا يلتمس
 53.9 صلاح نفسه بفساد غيره فانه من فعل ذلك كان خليقا ان يصيبه
@@ -109,4 +109,5 @@ The settler looked at the differing and the chief doubtful places on fresh crops
 53.3 وتستوضح: enlarged, so printed.
 Kept as printed: 50.1 اقتناوه; 55.7, 55.8 مملؤة.
 Boundary: from 49.15 وعلى العالم ان to 56.1 وتقديم جهله, the end of the tale of the two partners.
+53.6 A and B يحَكّها. Corrected at drafting to يحكّها: on a 720 dpi crop the stroke above the word is the detached upper arm of the kāf (the letter shows no other arm), not a fatḥa. Re-pinned.
 

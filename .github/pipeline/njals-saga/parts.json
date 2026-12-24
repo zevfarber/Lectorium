@@ -315,8 +315,11 @@
    ],
    "file": "njals-saga-016.json",
    "establish": true,
-   "status": "todo",
-   "after": "Njáll kendi honum lǫg, svá at hann varð mestr lǫgmaðr á Íslandi."
+   "status": "established",
+   "after": "Njáll kendi honum lǫg, svá at hann varð mestr lǫgmaðr á Íslandi.",
+   "name": "Gunnarr goes abroad",
+   "closing": "þeir gengu fyrir Ǫlvi ok þǫkkuðu honum, en hann bað þá fara varliga fyrir þeim brœðrum.",
+   "sha256": "f58f37a6dc18116975a0264ed395b35af31cc4a77526f270e10dd37f5c694c6b"
   },
   {
    "id": "njals-saga-017",
@@ -331,7 +334,11 @@
    ],
    "file": "njals-saga-017.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fight for the atgeirr",
+   "closing": "ok hefi ek hér verit síðan.”",
+   "after": "þeir gengu fyrir Ǫlvi ok þǫkkuðu honum, en hann bað þá fara varliga fyrir þeim brœðrum.",
+   "sha256": "5b4dfd84ce74ffd9f23da9e9fa811a806fe82be37683c5172f2d6f15dff99c00"
   },
   {
    "id": "njals-saga-018",
@@ -347,13 +354,17 @@
    ],
    "file": "njals-saga-018.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Two rulers’ gifts, and home",
+   "closing": "ok bauð at ríða til þings með þeim.",
+   "after": "ok hefi ek hér verit síðan.”",
+   "sha256": "f8044a4a3ab0a94e2a413b04d167b87f808ec43f7aa1ae2f3a31f61671e22230"
   },
   {
    "id": "njals-saga-019",
    "seq": 19,
-   "pages": "72–75",
-   "cite": "chapter 33, pp. 72–75",
+   "pages": "72–74",
+   "cite": "chapter 33, pp. 72–74",
    "words": 839,
    "starts": "at the start of chapter 33 on p. 72",
    "ends": "at the end of chapter 33, just before chapter 34 on p. 75",
@@ -362,7 +373,11 @@
    ],
    "file": "njals-saga-019.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The woman in the scarlet cloak",
+   "closing": "ok reið um heraðit at bjóða mǫnnum.",
+   "after": "ok bauð at ríða til þings með þeim.",
+   "sha256": "5edb47c59ccaf318274c77f3398e1bbab7ca8ce277c02d277fffa3af66e87130"
   },
   {
    "id": "njals-saga-020",
@@ -378,7 +393,11 @@
    ],
    "file": "njals-saga-020.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The wedding and the seat",
+   "closing": "Líðr nú á sumarit ok til alþingis.",
+   "after": "ok reið um heraðit at bjóða mǫnnum.",
+   "sha256": "8dd91f69e536c352a7fc47a79e3194747cce360c04e30b3b4a8230f2ab3cdc23"
   },
   {
    "id": "njals-saga-021",
@@ -393,7 +412,11 @@
    ],
    "file": "njals-saga-021.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The wood at Rauðaskriður",
+   "closing": "“Koma mun þat til nǫkkurs,” sagði Skarpheðinn ok glotti við.",
+   "after": "Líðr nú á sumarit ok til alþingis.",
+   "sha256": "d3b296bb4b60e367ab3164a3f824572126856fa222161729decf9e245cc830e1"
   },
   {
    "id": "njals-saga-022",
@@ -408,7 +431,8 @@
    ],
    "file": "njals-saga-022.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "“Koma mun þat til nǫkkurs,” sagði Skarpheðinn ok glotti við."
   },
   {
    "id": "njals-saga-023",

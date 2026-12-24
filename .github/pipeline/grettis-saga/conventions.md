@@ -75,6 +75,10 @@ Record: `../text-sources.json`.
 | Ketill raumr | Ketill Raumr (left; its sense is uncertain) |
 | Vatnsdœlir | the-Vatnsdalr-people (`l`), the people of Vatnsdalr (`i`) |
 | Bjarg, Ásmundargnúpr, Þingeyrasveit, Húnavatn, Vatnsdalr, Mársstaðir, Kárnsá, Lœkjamót | left, in the nominative (the note explains) |
+| Þórhallr Vindlendingr | Þórhallr Vindlendingr (left; the note explains) |
+| Keingála, Bleikála | Keingála, Bleikála (a mare; left, the note explains) |
+| Bandamanna saga | the-saga of-Bandamenn (`l`), Bandamanna saga (`i`) |
+| Skriðinsenni, Melar | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -139,4 +143,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | fararefni | travel-means | means to travel |
 | útkváma | out-coming | coming to Iceland |
 | prímsignaz | prime-sign-oneself | have oneself marked with the sign of the cross |
+| leysa af hendi | loose off hand | do, carry out |
+| lǫðrmannligr | wretch-like | (a job) for a wretch |
+| eldaskáli | fire-hall | fire-hall |
+| húsfreyja | housewife | his wife, his mother, the lady of the house |
+| bera af (+ dat.) | bear off | get the better of |
+| geyma | watch-over | look after |
+| hríð (weather) | storm | snowstorm |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

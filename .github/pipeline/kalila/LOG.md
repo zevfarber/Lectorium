@@ -41,3 +41,7 @@ Unsure: 114.9 وإطلاعك (a second mark), 116.1 المَوجِدة (seat of 
 2026-12-24 · kalila-025, 026, 027 · ESTABLISHED · two blind readings each from the page images; 219 lines compared, 3 differences, all in 026 (130.4, 132.9, 134.4), settled on fresh crops; every page looked at once more (not blind, not letter by letter).
 025 = 124.9–129.7, 026 = 129.7–134.14 (end of the chapter), 027 = 135.1–139.4; 028 begins at 139.5 (pages in parts.json changed to match).
 Unsure: 125.15 فقاء (place of the hamza), 126.10 مِلْكها (sukūn), 127.6 ينظر (dots), 130.4 احتجتُ (blotted ḍamma), 136.4 فكان (dot), 138.4 فاُدخلوا (ḍamma). In emend.json, all ours: 125.15 فقاء for فقأ, 132.9 بمسنتكَر for بمستنكَر, 134.4 مجاورةّ for مجاورة.
+
+2026-12-24 · kalila-021 · PUBLISHED · de Sacy pp. 105.6–109.14 · 77 units, 343 new glossary entries, 15 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 5 low in the units, 7 medium and 8 low in the glossary; pass 2: 3 low; none in the Arabic. Not checked: 108.5 and 109.3 at a larger zoom, any dictionary; the glossary and most notes were
+read in full once, not twice. Correction said in the notes: 109.13 (ours). Doubt stated: الا (105.11), المصروع (106.15), وامان (107.8), سوء (108.11), القوم … ويروح (109.11–12), آخذهم (109.12).

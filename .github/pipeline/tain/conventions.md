@@ -413,3 +413,4 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | co X co a Y (the muster, 053–054) | to X to his Y | to X at his Y |
 | inber; tochur | river-mouth; causeway | river-mouth; causeway |
 | Bolg, Builg (without Fir) | Bolg | the Bolg (note: the Fir Bolg) |
+| briugu; costud a ríg | hospitaller; the-gathering of-their king | hospitaller; to gather to their king |

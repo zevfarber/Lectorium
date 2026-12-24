@@ -9,7 +9,7 @@
 | poetic-edda-03 | The end and after | Vǫluspá, pp. 8–9 | published |
 | poetic-edda-04 | Sinfiǫtli’s death, and Grípir’s hall | Grípisspá, pp. 95–97 | established |
 | poetic-edda-05 | Grípir is made to go on | Grípisspá, pp. 98–100 | established |
-| poetic-edda-06 | The end of the prophecy | Grípisspá, pp. 101–102 | todo |
+| poetic-edda-06 | The end of the prophecy | Grípisspá, pp. 101–102 | established |
 | poetic-edda-07 | The otter’s ransom | Reginsmál, pp. 102–104 | established |
 | poetic-edda-08 | The sword, the ship and the stranger | Reginsmál, pp. 105–106 | established |
 | poetic-edda-09 |  | Fáfnismál, pp. 106–109 | todo |

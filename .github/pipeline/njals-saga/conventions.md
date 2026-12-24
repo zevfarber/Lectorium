@@ -126,6 +126,12 @@ Record: `../text-sources.json`.
 | telja á e-n | reproach |
 | taka við e-m (into service) | take with someone (`l`); take someone in (`i`) |
 | eyrir / aurar | ounce, ounces (of silver) |
+| Víga-Kolr | Killer-Kolr |
+| þrælsgjǫld | slave-payment(s) (`l`); a slave's wergild (`i`) |
+| ógildr | un-paid-for (`l`); with no wergild due (`i`) |
+| ragr | unmanly (`l`); coward (`i`); the note explains |
+| leita á e-n | go at (`l`); scold, find fault with (`i`) |
+| misseri (pl.) | half-years (`l`); year (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

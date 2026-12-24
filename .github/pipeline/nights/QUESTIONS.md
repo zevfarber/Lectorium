@@ -4836,3 +4836,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Reading: the two who drink and play in P1544L04–05 are taken as the merchant and Jānshāh (note).
 - Source of the note on jank: Johnson's Persian dictionary (1852), looked up by the drafter, not again by the reviewer.
 - Nothing waits on the owner. Night 507 (P1544L20) is next.
+
+## Night 507 (P1544L20–P1546L15, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprint corrected (emend.json), zoomed on the page image: P1545L22 بايه, read بابه.
+- Read once against the page images at 170 ppi; no other word was zoomed.
+- Kept as printed: اعلا; بعد الثلثة ايام (P1545L13, note); لاحول, ماجرى, بماجرى as one word.
+- The opening sentence (P1544L21–22, lammā khāṭa …) has no main clause; the note says so.
+- The two Qurʾān references in the note (12:39, 13:16) were looked up by the drafter, not again by the reviewer.
+- Nothing waits on the owner. Night 508 (P1546L16) is next.

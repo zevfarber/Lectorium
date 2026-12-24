@@ -5030,3 +5030,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source: the Hāshimī cubit (the note says only that it is the name of a cubit); ʿawn as a jinn in service; the vowels of al-Qalʿ, Ṭamshūn and Shahlān.
 - The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh.
 - Nothing waits on the owner. Night 525 (P1581L15) is next.
+
+## Four archive lines corrected (P1582–P1586, 2026-12-24, unattended)
+
+- Misreadings of our transcription, not misprints, caused by ink spread on our copy: P1582L01 وراه is وراء; P1582L08 للبنات is البنات; P1584L15 في is فى, and لم is ام; P1586L15 ويوصي is ويوصى. Earlier helpers found them on the 600 ppi scan and the second copy; the publisher looked at crops of all of them in both copies.
+- They answer three of the "likely misprints" listed under PDF 1604–1613. The lines belong to Nights 525–527, not yet published when this was done.
+- Nothing waits on the owner.

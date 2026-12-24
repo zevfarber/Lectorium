@@ -117,11 +117,11 @@
 | ramayana-111 |  |  | published |
 | ramayana-112 |  |  | published |
 | ramayana-113 |  |  | published |
-| ramayana-114 |  |  | todo |
-| ramayana-115 |  |  | todo |
-| ramayana-116 |  |  | todo |
-| ramayana-117 |  |  | todo |
-| ramayana-118 |  |  | todo |
+| ramayana-114 |  |  | established |
+| ramayana-115 |  |  | established |
+| ramayana-116 |  |  | established |
+| ramayana-117 |  |  | established |
+| ramayana-118 |  |  | established |
 | ramayana-119 |  |  | todo |
 | ramayana-120 |  |  | todo |
 | ramayana-121 |  |  | todo |

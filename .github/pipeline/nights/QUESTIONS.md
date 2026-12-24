@@ -4732,3 +4732,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings: uwaddiʿa (shadda printed) for ‘deposit’; aktharu, ‘bigger’; al-māʾ (P1526L13) taken of the herb’s juice, which the tale names in Nights 488–491; ʿiẓamihim, ‘their great size’.
 - Notes checked in old books: al-Amīn as Gabriel, and the lightning that snatches the sight, in al-Ṭabarī (on Qurʾān 26:193 and 2:20); the offices of Isrāfīl and ʿIzrāʾīl in Sale’s Koran, Preliminary Discourse; the gathering of the dead in Hughes, Dictionary of Islam (Hashr).
 - Nothing waits on the owner.
+
+## Night 498 (P1527L04–P1528L17, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- The running title changes at vol. 2 p. 617 to قصة بلوقيا مع جانشاه (seen on pp. 617–621), so `title` and `part` change from this night. The vowels of Jānshāh are ours.
+- Corrected (seen again on the page image): P1527L17 عليه سلم for عليه وسلم.
+- Kept as printed: الجزيره without dots; السعيدان, ساعةفرأى, شديداحتى, لايعد, ولايحصى, لايكون, يمليخافلما, لهاثم, جالسابين as one word.
+- Our readings: Yamlīkhā; wa-khallafahu, ‘left him behind’ (the note now gives wa-khalafahu, ‘he succeeded him’, as the other reading); the Queen’s telling from P1528L13 without quotation marks.
+- Nothing waits on the owner.

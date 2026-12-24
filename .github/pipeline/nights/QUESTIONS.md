@@ -5064,3 +5064,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Blemishes of our copy, not misprints of the edition: P1587L11 ونواج is ونواح; P1587L12 قي is في; P1591L06 مثلٰثين is ثلٰثين. An earlier helper compared the 600 ppi scan with the second copy; the publisher looked at all three in the second copy only.
 - They answer three of the "likely misprints" listed under PDF 1604–1613. P1589L22 ايسلموا stands: the drafter found it in the second copy too.
 - Nothing waits on the owner.
+
+## Night 528 (P1587L03–P1589L02, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- No misprint corrected. Kept as printed, with a note: P1588L16 اب جانشاه, without the long ī of the classical abī.
+- Our readings, from the context only: inharasha, ‘to be mangled’; iqtalaʿa bi-, ‘to lift off with’. The vowels of Qarāṭish have no source.
+- The reviewer read it once against the images of our copy. The publisher read text and English through once more and the extended glossary entries in full, without the page images; the long entries of common words were read only in part.
+- Nothing waits on the owner. Night 529 (P1589L03) is next.

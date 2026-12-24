@@ -250,3 +250,5 @@ House renderings added 2026-12-24 (no. 29 of Part V): Твоя воля! "As you
 House renderings added 2026-12-24 (no. 30 of Part V): Разсказы о мертвецахъ "Stories of Dead Men (first story)" and so on to the fifth; лежа̀ка "lie-abed"; попрядухи "spinning party", "spinners"; саванъ "shroud".
 
 House renderings added 2026-12-24 (no. 31 of Part V): Доброе слово "A Good Word (first telling)", "(second telling)"; Иванъ Безсчастной "Ivan the Luckless", Иванъ Несчастной "Ivan the Unlucky"; Судьбина "Fate"; морской горбыль "humpback of the sea".
+
+House renderings added 2026-12-24 (no. 36): батракъ "farmhand"; зубочистка "tooth-picking" (a blow in the teeth); сапоги-самоходы "walking boots", коверъ-самолётъ "flying carpet", скатерть-самобранка "the tablecloth (that lays itself)"; дѣвка-чернавка "serving girl"; была такова "that was the last of her".

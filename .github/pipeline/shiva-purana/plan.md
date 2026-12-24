@@ -72,7 +72,7 @@
 | shiva-purana-066 |  |  | published |
 | shiva-purana-067 |  |  | published |
 | shiva-purana-068 |  |  | published |
-| shiva-purana-069 |  |  | todo |
+| shiva-purana-069 |  |  | established |
 | shiva-purana-070 |  |  | todo |
 | shiva-purana-071 |  |  | todo |
 | shiva-purana-072 |  |  | todo |

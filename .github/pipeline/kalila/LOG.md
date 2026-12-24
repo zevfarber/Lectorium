@@ -112,3 +112,6 @@ Doubt stated in the notes: 181.2 لك ولك, 181.14 حامين عنه, 184.1 ص
 2026-12-24 · kalila-037 · PUBLISHED · de Sacy pp. 184.8–189.10 · 71 units, 308 new glossary entries, 18 broadened. Drafted by one helper; both review passes by a second one.
 Pass 1: 1 medium and 3 low in the units and the about, 13 medium and 7 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
 Doubt stated in the notes: 185.12 اجحارهنّ, 188.4 فاستعدّ and the imperative before بنا اليه, 189.6 يمقت بما, and which bird الصفرد is.
+2026-12-24 · kalila-038 · PUBLISHED · de Sacy pp. 189.11–194.1 · 58 units, 227 new glossary entries, 12 broadened. Drafted by one helper; both review passes by a second one.
+Pass 1: 4 medium and 4 low in the units and the about, 9 medium and 3 low in the glossary; pass 2: 1 low in the units. Not checked: any dictionary; the glossary was read once; the notes not read a second time.
+Doubt stated in the notes: 190.9 خرفت, 191.4 مستقبل الامر, 193.12 مثلَ.

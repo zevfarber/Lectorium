@@ -1,6 +1,6 @@
 # Review — kalila-037
 
-Drafted by one helper, who had not opened the page images; both passes made by a second helper, the same one for both, on 24 Dec. Units are numbered from 0, 71 units.
+Drafted by one helper, who had opened the page images only at a few places; both passes made by a second helper, the same one for both, on 24 Dec. Units are numbered from 0, 71 units.
 
 ## Checked
 - Pages 184.8–189.10 read by eye on whole-page images beside source/established/kalila-037.txt: no difference found. No place was looked at again at a larger size. Vocalised text against the established text by script (hooks.py fix, PASS).

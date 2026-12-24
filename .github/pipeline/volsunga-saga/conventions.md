@@ -95,5 +95,13 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | sigrúnar, brimrúnar, málrúnar, ǫlrúnar, bjargrúnar, limrúnar, hugrúnar | victory-, surf-, speech-, ale-, help-, limb-, mind-runes | victory, surf, speech, ale, helping, branch, mind runes |
 | vettrim, valbǫst | left in Norse, meaning uncertain | the same |
 | dísir (who help) | dísir | dísir |
+| spekiráð, heilræði | wisdom-counsels, wholesome-counsels | wise advice, good advice |
+| vættr | wight | spirit |
+| mágar | in-laws | in-laws |
+| Væringjar | Varangians | the Varangians |
+| kurteisi | courtesy | courtly manners |
+| skemma (a woman's) | bower | house (of her own) |
+| borði | tapestry | tapestry |
+| með miklum blóma | with great bloom | in great glory |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

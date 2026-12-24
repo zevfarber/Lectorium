@@ -676,3 +676,7 @@
 - Afanasyev’s footnote on the title is a whole variant tale: its content is spread over the notes of both parts, not translated whole.
 - Not confirmed: the stress of примайся, полутче (marked uncertain).
 - General knowledge, not looked up: the cock with its head under its wing (18).
+
+## 2026-12-24 · batrak-2 (no. 9, part 2) published
+- Uncertain: in the footnote’s variant, whether «поминай, какъ звали» is said of the merchant and his wife (so the note, 39) or of the hired man.
+- General knowledge, not looked up: devils in mill pools (3).

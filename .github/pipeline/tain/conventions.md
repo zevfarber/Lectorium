@@ -336,3 +336,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | forbhfer frithalma | serving-man of-attendance | serving-man in attendance |
 | maccáemi | youths | youths |
 | crua; airrthe; aillsiu; conugud (unknown) | left in Irish | crua; otherwise … |
+| na tair chucum | not come towards-me | do not come to me |
+| lat-su do roga gascid chaidchi (indiu) | with-you your choice of-weapons till-night (today) | the choice of weapons is yours until night (today) |
+| ga gasced ar a ragam | what weapon on which we-shall-go | to what weapons shall we go |
+| airigthi gascid | choice-feats of-weapons | choice feats of arms |
+| Srubdaire, Srub Dare | Srub Daire | Srub Daire |

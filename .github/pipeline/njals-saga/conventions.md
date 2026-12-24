@@ -553,6 +553,10 @@ Record: `../text-sources.json`.
 | Fjǫrsváfnir | as in the Norse (Kári's sword); explained in the note |
 | brennumenn | burning-men (`l`); those who were at the burning (`i`) |
 | setugrið | sitting-peace (`l`); peace to sit at home (`i`) |
+| sá allr einn | that-one all one (`l`); the very same man (`i`) |
+| et fremra / et øfra (of roads) | the more-forward / the upper (`l`); by the lower road / by the upper road (`i`) |
+| skeina | scratch |
+| heillaleysi | luck-lessness (`l`); luckless (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

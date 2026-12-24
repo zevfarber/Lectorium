@@ -387,3 +387,4 @@
 - 2026-12-24 · shiva-purana-109 (Pārvatī 4): v. 28 °तीरष्यामि (for °तरिष्यामि) and v. 31 ऽनारदं (for ऽनादरं) kept as printed.
 - 2026-12-24 · shiva-purana-110 (Pārvatī 5): v. 50 °स्तयोः: a small dot over त taken as a fleck; v. 14 प्रत्यक्षंतां and v. 48 °न्द्रैकधिष्ठितम् kept as printed.
 - 2026-12-24 · shiva-purana-103 (Satī 23): v. 18 does not say plainly which kind of devotion is the higher, and the first half of v. 28 is translated in part by guess; both marked [?] in the English. v. 43 the object of अन्वजयं is supplied (the Sun).
+- 2026-12-24 · shiva-purana-104 (Satī 24): v. 5 चितौ marked [?]. Kept as printed, with the reading followed told in the note: v. 4 स्वपतश् (for स्वपतेश्), v. 39 गौरवर्णौ (for गौरवर्णो), v. 59 शमलं (read शम् अलम्). v. 27 वराधीनं is referred to Śiva against its case; v. 29 सतीं and v. 40 सृतिकरः uncertain.

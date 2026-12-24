@@ -5252,3 +5252,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Set loosely in print, written as words: P1649L14 شيأ دون; P1656L09 اياما قلائل; P1658L16 وأٰخذ اكله; P1664L04 وقد اخطأها; P1666L19 خمرا صرفا; P1667L02 ان اناوله. Words closed up in print stay joined.
 - The signatures at the foot of pp. 1650 (ح), 1658 (خ) and 1666 (د) are not transcribed.
 - Nothing waits on the owner.
+
+## Night 542 (P1624L18–P1626L22, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who made a rough translation from the Arabic before opening the draft and compared every line with our scan at 300 dpi: no difference. The Toronto copy was looked at only for P1624L19, P1625L13, P1626L10 and P1626L22.
+- A third helper, who publishes it, read the text, all three layers, the notes and the new glossary entries through once more against the archived Arabic, and the older entries only in their first 260 to 420 characters. That helper did not open the page images.
+- Changed at that reading: the part label (as in Nights 539–541), "be-He-exalted" in the literal layer, and the English of P1626L08 اكثر ماكنت, where the draft said "lived even more freely", which the text does not say.
+- Misprint corrected: P1626L22 شهرا زد (شهر زاد), in both copies.
+- P1625L13 الّي: the shadda stands over the lam-ya; read ilayya, as at P1622L14.
+- Not looked up in a source: munāfiq as a word of the Qur'an, and the remarks on hannaw-, al-sabʿ safarāt and ṣafā.
+- Nothing waits on the owner.

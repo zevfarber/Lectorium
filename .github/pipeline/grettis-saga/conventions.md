@@ -89,6 +89,10 @@ Record: `../text-sources.json`.
 | Kárr enn gamli | Kárr the Old |
 | Vindheimr | left, in the nominative (the note explains) |
 | Jǫkulsnautr | Jǫkulsnautr (a sword; left, the note explains) |
+| Þórir þǫmb | Þórir Þǫmb (left; the note explains) |
+| Ǫgmundr illi | Ǫgmundr the Bad |
+| Knútr enn ríki | Knútr the Mighty |
+| Slysfjǫrðr | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -176,4 +180,7 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | leysa sínar hendr | loose his hands | do what he owes |
 | haugbúi | mound-dweller | mound-dweller |
 | sax | short-sword | short sword |
+| hólmganga, skora á hólm | duel, challenge to island | duel, challenge to single combat |
+| ganga berserksgang | go berserk's-going | go into the berserk frenzy |
+| fatabúr | clothes-store | clothes-store |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

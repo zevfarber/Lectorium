@@ -631,3 +631,8 @@
 - Modern spelling: извощикъ → извозчик, утонишь → утонешь, батинька → батенька, въ-потьмахъ → впотьмах; солонницы keeps its form. For the voice, when audio resumes: the label aa is read «аа», the collector’s «k—z» «к—зет»; the printed accents of на́ реку, на́ спину, за́ волосы are not in `say`.
 - Not confirmed in a dictionary: набузовать ‘cram full’ (unit 89; Dahl has ‘beat’), the stress of солонница and of Volkonidin’s name, the Ukrainian words. The word cut by the print, «к......» (unit 2), is taken as an insult to the mother and cut in the English too.
 - General knowledge, not looked up: Russians and Ukrainians round Chorny Yar (88), the ring of the shaft bow (85), the measures in litres (62–64).
+
+## 2026-12-24 · vor-b (no. 6, second telling) published
+- For the voice, when audio resumes: `say` has no accents, so listen for попа́дали (unit 40), слегу and слеги (58, 64), повода́ (50, 59), на́ пол and на́ лошадь (40, 61). «пріймемъ» stays приймем, a folk form.
+- Not confirmed in a dictionary: the stress of слегу and of the plural of слега. The dialect word «рыльи» (footnote 1) is kept in Russian and explained only by the print’s own рель, качели.
+- General knowledge, not looked up: «Рады стараться» as the soldiers’ answer (57), міръ beside миръ (12), the devil pictured with horns and a beard (39), Maloarkhangelsk (74).

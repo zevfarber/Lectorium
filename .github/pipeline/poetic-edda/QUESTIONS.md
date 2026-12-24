@@ -11,3 +11,4 @@
 - 2026-12-24 · poetic-edda-11 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: 113.6–7 `strengdak` → `strengðak` (their strengþak).
 - 2026-12-24 · poetic-edda-11, 12 · decided, nothing waits: the boundary moved by one stanza (B. 20 now ends 11), because the speech that begins at B. 5 closes there; no word or mark changed.
 - 2026-12-24 · poetic-edda-12 · misprint corrected in the established text from the editors’ own Berichtigungen; the unit's note opens with the print's reading: B. 32.4 `þeygiat` → `teygiat`.
+- 2026-12-24 · poetic-edda-10 · clear misprint corrected in the established text (README rule 5b); the unit's note opens with the print's reading: B. 41.8 `mundi kauþa` → `mundi kaupa`. Not in the editors' own list; pinned again.

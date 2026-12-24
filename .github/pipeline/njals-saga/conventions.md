@@ -26,6 +26,12 @@ Record: `../text-sources.json`.
 | samfarar | intercourse (`l`); life as man and wife (`i`) |
 | eiga fǫr / ferð | have a journey (`l`); have to make a journey (`i`) |
 | heimanfylgja | dowry |
+| lýsa (sǫk) | declare (`l`); give notice of (`i`) |
+| skora á hólm / hólmganga | challenge to the islet, islet-going (`l`); challenge to single combat, duel (`i`) |
+| mundr | bride-price |
+| drengskapr | drengr-ship (`l`); honour, honourable conduct (`i`) |
+| fjórðungsdómr | quarter court |
+| Bjarneyjar, Meðalfellsstrǫnd, Breiðifjǫrðr | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

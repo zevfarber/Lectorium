@@ -5004,3 +5004,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misreadings of our transcription, not misprints: P1577L05 وطربقها is وطريقها (one dot is lost in our copy); P1577L10 من البلاد is عن البلاد; P1578L09 وحْش is وحش (dirt, not a sukūn); P1580L11 داوُد is داؤد (a hamza). One helper found them on the 600 ppi scan and the second copy; the publisher looked at all four again in the second copy only.
 - The lines belong to Nights 522–524, not yet published when this was done.
 - Nothing waits on the owner.
+
+## Night 522 (P1576L04–P1577L20, drafted, reviewed and published 2026-12-24 by three helpers, unattended)
+
+- Misprint corrected (emend.json, 1): P1577L02 القعلة (القلعة). Both copies of the edition have it.
+- P1576L05 توصل is now tuwaṣṣilu (verb II), as in the same sentence at the end of Night 521; the draft had tūṣilu. Either is possible.
+- P1577L06 فتقطع is kept (fa-tuqaṭṭaʿa, 'and be cut to pieces'), with a note; فتقع, 'and fall', may be meant.
+- Our readings, no dictionary checked: Shaykh Naṣr as the speaker of 'take care'; laʿalla aḥadun; aflāk 'spheres'; the vowels of Badrī and Taknī.
+- The reviewer read it once against the page images and the second copy; the publisher read text and English through once more, with the second copy open, and did not translate afresh. The old glossary entries were not read again by the publisher.
+- Nothing waits on the owner. Night 523 (P1577L21) is next.

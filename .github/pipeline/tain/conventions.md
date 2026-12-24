@@ -356,3 +356,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | a ṡiriti ṡiabarthi bic | O sprite bewitched little | you bewitched little sprite |
 | colg dét | sword of-teeth | tooth-hilted sword |
 | fuathbróic; muadchloich | apron; noble-stone | apron; noble stone |
+| sidhchairdi, carait ṡídhchaire | síd-friends | friends of the síd |
+| féth fiada | féth fiada | left in Irish (the spell of invisibility) |
+| indell / indioll in gæ bulga | the-setting of-the gae bulga | setting, making ready the gae bulga |
+| tre ladhair a choisi | through the-fork of-his foot | in the fork of the toes of his foot |
+| a indioll ar n-dul ón gæ bulga | its setting after going from-the gae bulga | that the gae bulga had lost its setting |

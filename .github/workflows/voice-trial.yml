@@ -1,15 +1,13 @@
 name: Voice trial
 
 # Scores other voices against the current one on a small sample (.github/listen/voice_trial.py).
-# Runs only when the script or this file changes on a claude/ branch, or by hand. Sends about 35,000
+# Runs only by hand. Sends about 35,000
 # characters a voice to Google (about US$0.15 each on WaveNet), which the monthly count does not include.
+#
+# 2026-12-24, Old Norse, sounds heard as intended: German carrier 80% (de-DE-Wavenet-B and de-DE-Neural2-D are
+# the same voice), is-IS-Standard-B 70%, en-US-Wavenet-D 68%, es-ES-Wavenet-E 44%, en-GB-Wavenet-B 42%.
 
 on:
-  push:
-    branches: ['claude/**']
-    paths:
-      - '.github/listen/voice_trial.py'
-      - '.github/workflows/voice-trial.yml'
   workflow_dispatch:
 
 permissions:

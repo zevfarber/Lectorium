@@ -344,3 +344,5 @@
   Read by sense: v. 20 सूतिकृत्तया [?] (सूतिकृत् तया; भूतिकृत् is possible), बहुविमोहो.
 - 2026-12-24 · shiva-purana-082 (Satī 2): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 25 रोमराजीवराजितः → रोमराजीविराजितः; v. 34 अभिमानं → अभिधानं [?]; v. 35 चांतिविस्मितः → चातिविस्मितः. The emendations are ours; no other text was opened.
   Read by sense: v. 5 वाकाशमागता [?]; v. 20 दिवःक्षांता, जपंतिका [?] (जयंतिका is possible); v. 24 कांचनीकृतजाताभः [?]; v. 33, second line [?]; v. 38 न क्षमास्त्यवलंबने [?] (क्षमा अस्ति अवलंबने).
+- 2026-12-24 · shiva-purana-083 (Satī 3): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 13 विधे → विधेः [?]; v. 16 संचित्य → संचिंत्य; v. 17 बलयाकारं → वलयाकारं; v. 26 धर्माभिपूरित → घर्माभिपूरित [?]; v. 42 विगटितं → विघटितं; v. 46 ब्रीडया → व्रीडया; v. 47 कारूपिणीम् → कामरूपिणीम् [?]; v. 65 अक्षयं → अशपं [?]; v. 69 °त्कृत → °त्कृतं. The emendations are ours; no other text was opened.
+  Read by sense: v. 4 तत्त्वं [?]; v. 10 क्रांताभा [?]; v. 15 first line [?]; v. 20 संहितो [?]; v. 29 स्वभुवा [?]; v. 58 कव्यवाट् स समंततः [?].

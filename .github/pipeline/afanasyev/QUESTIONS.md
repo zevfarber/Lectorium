@@ -636,3 +636,8 @@
 - For the voice, when audio resumes: `say` has no accents, so listen for попа́дали (unit 40), слегу and слеги (58, 64), повода́ (50, 59), на́ пол and на́ лошадь (40, 61). «пріймемъ» stays приймем, a folk form.
 - Not confirmed in a dictionary: the stress of слегу and of the plural of слега. The dialect word «рыльи» (footnote 1) is kept in Russian and explained only by the print’s own рель, качели.
 - General knowledge, not looked up: «Рады стараться» as the soldiers’ answer (57), міръ beside миръ (12), the devil pictured with horns and a beard (39), Maloarkhangelsk (74).
+
+## 2026-12-24 · vor-c (no. 6, third telling) published
+- Not confirmed: the stress of Каныга, Лыга, лежняхъ and побѣгли (marked uncertain in the glossary).
+- For the voice, when audio resumes: `say` has no accents, so listen for the printed stresses «вперѐди» (unit 11), «подхо̀де» (12), «поза̀ди» (17). «с..... сынъ» (25) has one bare letter.
+- General knowledge, not looked up: who N. I. Vtorov was (30), ф for хв in southern speech (4).

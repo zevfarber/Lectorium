@@ -372,3 +372,4 @@
 - 2026-12-24 · shiva-purana-102 (Satī 22): v. 53 न in न चिरात् is broken and read by sense.
 - 2026-12-24 · shiva-purana-100 (Satī 20): v. 12 पापं and v. 16 मानुषो have broken letters and are read partly by sense; v. 58 °स्वायंभुवान्त is a syllable short in print and kept.
 - 2026-12-24 · shiva-purana-098 (Satī 18): v. 6 the sense of the second line [?]; v. 26 श्रेष्ठं without a place in the sentence [?]; v. 27 परिवार्य … यथा [?].
+- 2026-12-24 · shiva-purana-099 (Satī 19): v. 31 न रागतः taken as a question; v. 44 यस्याभिलाषस्सन् probably a misprint for यस्साभिलाषस्सन्, kept; v. 59 पूर्वान्ते read as pūrvāṃ te; v. 73 सगुणो of uncertain sense [?].

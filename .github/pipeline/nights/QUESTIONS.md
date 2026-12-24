@@ -5444,3 +5444,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Words closed up in print stay joined, as P1724L02 السعيدان, P1724L03 لمارأى, P1728L17 وطاعةثم, P1731L17 وارادان.
 - The signature at the foot of p. 1730 (ط) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 553 (P1654L09–P1656L23, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan. The publisher read the vocalised text, romanization, literal and free English, the notes and the changed glossary entries through once more, and changed nothing. The publisher did not compare every line with the scan again. Older glossary entries that were not changed were read by the reviewer only (about 200 characters each, a few in full), not by the publisher.
+- Enlarged by the publisher in our scan and the Toronto copy: P1655L03, P1655L12, P1656L09, P1656L23.
+- Archive corrected: P1655L03 تعد مني is one word, تعدمني (taʿdamunī, “you will lose me”); after د both copies leave the same space inside other words.
+- Misprint corrected: P1656L23 المباخ (المباح); the dot is in both copies.
+- Still open, not recorded in the archive: P1655L12 وخرجوا, with a small stroke by the خ and one under the ر in both copies. P1656L09 قلائل could be read تلائل.
+- Not confirmed in a source: the vowels of salaba, “rope”; jawāmik as “stipends”.
+- The night has an advisory of one sentence, that living men are lowered into a burial pit, as Night 551 has one for its cannibals. Zev may prefer to drop both.
+- Nothing waits on the owner.

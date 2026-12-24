@@ -334,3 +334,5 @@
   Read by sense: v. 8 अष्टौ [?]; v. 24 first half and किन्नः [?]; v. 35 स वारदारैः as सवारदारैः [?]; v. 38 परिज्ञातो [?]; v. 40 [?]; v. 42 शृंगार° [?]; v. 55 त्रिपटी [?].
 - 2026-12-24 · shiva-purana-078 (Sṛṣṭi 18): misprint (README rule 5b), published as printed with the correction in the unit's note: v. 17 पक्वान्न → पक्वान्नं. The emendation is ours; no other text was opened.
   Read by sense: v. 5 कर्मानुसंधयेत् [?]; v. 20 समागत्य without a subject [?]; v. 30 first half [?]; v. 55 द्विजः as an address [?]; v. 67 सर्वदेवशिवेन [?].
+- 2026-12-24 · shiva-purana-079 (Sṛṣṭi 19): no misprints in letters; two words are divided in print (v. 11 °सहस्रां शु°, v. 29 अब्रवीद्या ज्ञदत्तिं), told in the notes.
+  Read by sense: v. 5 शिवैकादशम् [?]; vv. 6–7 what the accusatives hang on [?]; v. 8 अयुतं शतम् [?]; v. 20 कुरु त्वं मे तपःप्रभाम् [?]; v. 23 अधिवर्णयेत् [?]; v. 33 पुरम् [?].

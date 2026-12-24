@@ -67,6 +67,9 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | linar logi | water's flame | bright fire of the water (the note explains) |
 | dís | dís | woman, or dís (plural dísir) for the beings |
 | hét (names in prose) | was-called | was named |
+| heill at sverða svipon | omens at the swinging of-swords | signs of luck when swords swing |
+| Hnikarr, Fengr, Fiǫlnir; Huginn; Gramr | as in the Norse, nominative | the same |
+| ship kennings (seglvigg, vágmarr, sætré, hlunnvigg) | sail-steed, wave-horse, sea-tree, roller-steed | the picture kept (the note explains) |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

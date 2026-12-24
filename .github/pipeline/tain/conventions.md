@@ -332,3 +332,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | trommchoblach (uncertain) | heavy-voice | heavy voice |
 | is suail nach fatha conais | it-is little that-not a-cause of-strife | it is very nearly a cause of strife |
 | locherthair | will-be-mangled | will be mangled |
+| pupall (of a chariot) | tent | canopy |
+| forbhfer frithalma | serving-man of-attendance | serving-man in attendance |
+| maccáemi | youths | youths |
+| crua; airrthe; aillsiu; conugud (unknown) | left in Irish | crua; otherwise … |

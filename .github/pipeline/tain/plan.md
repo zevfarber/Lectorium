@@ -34,9 +34,9 @@
 | tain-028 | The Boy-Troop of Ulster Falls | Windisch pp. 337–351 | published |
 | tain-029 | The Scythed Chariot | Windisch pp. 351–373 | published |
 | tain-030 | The Great Slaughter | Windisch pp. 373–385 | established |
-| tain-031 |  | Windisch pp. 387–403 | todo |
-| tain-032 |  | Windisch pp. 405–419 | todo |
-| tain-033 |  | Windisch pp. 421–435 | todo |
+| tain-031 | Cú Chulainn Shows His True Shape | Windisch pp. 387–405 | established |
+| tain-032 | The Misthrow, the Fool and the Wooden Sword | Windisch pp. 405–421 | established |
+| tain-033 | The Clan of Calatín | Windisch pp. 421–433 | established |
 | tain-034 |  | Windisch pp. 437–451 | todo |
 | tain-035 |  | Windisch pp. 453–461 | todo |
 | tain-036 |  | Windisch pp. 463–473 | todo |

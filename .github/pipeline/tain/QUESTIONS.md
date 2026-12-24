@@ -24,3 +24,5 @@
   Decided meanwhile: the Stowe text stays in its own spelling; the bracketed second wording is left out and the unit’s note will mention it. Nothing needed from you.
 - 2026-12-24, tain-030 (p. 385): Windisch prints the names of the dead in three columns, from three manuscripts, one name to a line and without punctuation.
   Decided meanwhile: only the Book of Leinster's column, as one running list; the commas between the names and the stop at the end are ours. Nothing needed from you.
+- 2026-12-24, tain-031 (pp. 397–405): one stanza of Fergus’s poem (the sixth) lacks its first line in the Book of Leinster, and Windisch prints a row of points.
+  Decided meanwhile: the line is shown as “…” and not filled from the other copies; the unit’s note will say so. Nothing needed from you.

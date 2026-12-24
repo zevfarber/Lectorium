@@ -31,6 +31,7 @@ Part 05: Moon and Sun in English when they are persons (Máni, Sól; the note gi
 Part 06: Ljósálfar, Dökkálfar (`l`), the Light Elves, the Dark Elves (`i`); Summer, Winter in English when they are persons (Sumarr, Vetr). Ratatoskr, Veðrfölnir, the stags and serpents, Álfheimr, Breiðablik, Glitnir, Himinbjörg, Valaskjálf, Andlangr, Víðbláinn, Surtalogi, Hræsvelgr, Svásuðr, Vindljóni, Vindsvalr, Vásaðr stay.
 Part 07: Loki, Loptr, Njörðr, Skaði, Þjazi, Hœnir, the Vanir, Einherjar, Þrúðvangar, Bilskirnir, Mjölnir, Tanngnjóstr, Tanngrisnir, Nóatún, Vanaheimr, Þrymheimr, King Geirröðr stay. Öku-Þórr is Driving Thor (`l` Driving-Thor). Odin's names stay in the list, also Hárr, Jafnhárr, Þriði there (the note says who they are).
 Part 08: Freyr, Freyja, Týr, Bragi, Iðunn, Heimdallr, Höðr, Víðarr, Áli / Váli, Rindr, Ullr, Sif, Forseti, Nanna, Nepr, Fárbauti, Laufey, Nál, Býleistr, Helblindi, Sigyn, Nari / Narfi, Fólkvangr (Folkvangr in verse), Sessrúmnir, Gleipnir, Gjallarhorn, Hallinskíði, Gullintanni, Ragnarøkr stay. Fenrisúlfr is the wolf Fenrir (`l` Fenris-wolf).
+Part 09: Midgard Serpent (Miðgarðsormr), Hel. Angrboða, Jörmungandr, Éljúðnir, Ganglati, Ganglöt, the fetters Lœðingr, Drómi and Gleipnir (nominative in `l` and `i`), Gelgja, Gjöll, Þviti, Ámsvartnir, Lyngvi, Svartálfaheimr, Skírnir, the river Ván stay. Hel's belongings with a meaning are translated (Hunger, Famine, Falling Peril, Sickbed, Gleaming Bale).
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -102,3 +103,11 @@ Part 08: Freyr, Freyja, Týr, Bragi, Iðunn, Heimdallr, Höðr, Víðarr, Áli /
 | vé | holy place | holy place |
 | rógberi | slander-bearer | slanderer |
 | vélræði | trick-counsels | tricks |
+| fjöturr | fetter | fetter |
+| spádómr, spá | prophecy | prophecy |
+| þat veit trúa mín | that knows my faith | by my faith |
+| ofrefli | overpowering-force | too strong for |
+| frýja hugar | question courage | question courage |
+| griðastaðr | peace-place | sanctuary |
+| at veði | as pledge | as a pledge |
+| mikill fyrir sér | great of himself | powerful |

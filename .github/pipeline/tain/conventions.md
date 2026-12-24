@@ -224,3 +224,14 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | dofuit la / fri | falls with / against | falls by (his hand) |
 | crutti cáinbili | the-Harpers Cáinbili | the Cáinbili harpers |
 | togmall | togmall | togmall (left in Irish; which animal is uncertain) |
+| búada (of the bull) | virtues | virtues |
+| crandord | humming | deep music |
+| airtraig (uncertain) | shores | shores |
+| amdabach | roof of shields | roof of shields |
+| dunad ocus longphort | camp and quarters | camp and quarters |
+| les, lías, machad | enclosure, byre, yard | fold, byre, yard |
+| coma | terms | terms |
+| imdentar / imdenta | let-be-assessed | set the price |
+| ócthigern | young-lord | lordling |
+| crantabaill | staff-sling | sling |
+| ar galaib oenḟir | in feats of-one-man | in single combat |

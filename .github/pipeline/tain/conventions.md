@@ -213,3 +213,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | midlachda tánac | cowardly I-came | you have come like a coward |
 | deil cliss; manáis; crúisech neme | rod of-the-feat; broad-spear; spear of-venom | feat-rod; broad spear; spear of venom |
 | rothmol corcarda / corcra | a-wheel-ball crimson | one round crimson ball |
+| pettai no aigi chena | pets or deer only | pets, or only deer |
+| ceird bic / máir | a-feat little / great | a small / great feat |
+| frithalter | he-is-met | he is met and seen to |
+| óic Ulad | the-young-warriors of-the-Ulstermen | the young warriors of Ulster |
+| mac imlesan; tibre | son-of-iris; tibre | pupil; spot (uncertain) |

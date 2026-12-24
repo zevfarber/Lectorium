@@ -8,12 +8,12 @@
 | grettis-saga-002 | Ǫnundr looks for a match | chapter 3, pp. 5–9 | published |
 | grettis-saga-003 | The fight in the sound | chapter 4, pp. 9–12 | published |
 | grettis-saga-004 | The brothers and the inheritance | chapters 5–6, pp. 12–16 | published |
-| grettis-saga-005 |  | chapters 7–8, pp. 16–21 | todo |
-| grettis-saga-006 |  | chapters 9–10, pp. 21–26 | todo |
-| grettis-saga-007 |  | chapter 11, pp. 26–29 | todo |
-| grettis-saga-008 |  | chapter 12, pp. 29–35 | todo |
-| grettis-saga-009 |  | chapter 13, pp. 35–38 | todo |
-| grettis-saga-010 |  | chapter 14, pp. 38–46 | todo |
+| grettis-saga-005 | The sons of Ǫndóttr | chapters 7–8, pp. 16–21 | established |
+| grettis-saga-006 | Land at Kaldbakr | chapters 9–10, pp. 21–25 | established |
+| grettis-saga-007 | The axe and the flask | chapter 11, pp. 26–29 | established |
+| grettis-saga-008 | The whale at Rifsker | chapter 12, pp. 29–34 | established |
+| grettis-saga-009 | Ásmundr Grey-Locks | chapter 13, pp. 35–38 | established |
+| grettis-saga-010 | Grettir as a boy | chapter 14, pp. 38–46 | established |
 | grettis-saga-011 |  | chapter 15, pp. 46–48 | todo |
 | grettis-saga-012 |  | chapter 16, pp. 48–53 | todo |
 | grettis-saga-013 |  | chapter 17 (part 1 of 2), pp. 53–57 | todo |

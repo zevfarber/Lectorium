@@ -23,10 +23,10 @@
 | tain-017 | The Holly Shafts | Windisch pp. 173–185 | published |
 | tain-018 | The Bull’s Virtues | Windisch pp. 187–201 | published |
 | tain-019 | The Terms at Glenn Focháine | Windisch pp. 201–215 | published |
-| tain-020 |  | Windisch pp. 217–231 | todo |
-| tain-021 |  | Windisch pp. 231–253 | todo |
-| tain-022 |  | Windisch pp. 255–263 | todo |
-| tain-023 |  | Windisch pp. 265–273 | todo |
+| tain-020 | One Man a Day | Windisch pp. 217–231 | established |
+| tain-021 | Etarcomol Goes to Look | Windisch pp. 231–255 | established |
+| tain-022 | Nath Crantail | Windisch pp. 255–263 | established |
+| tain-023 | The Bull Is Taken | Windisch pp. 265–275 | established |
 | tain-024 |  | Windisch pp. 275–289 | todo |
 | tain-025 |  | Windisch pp. 291–305 | todo |
 | tain-026 |  | Windisch pp. 307–321 | todo |

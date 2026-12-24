@@ -16,3 +16,7 @@
   Decided meanwhile: left out, as his note on p. 165 calls it senseless there. Nothing needed from you.
 - 2026-12-24, tain-018 (pp. 187–189): Windisch prints the Morrígan's dark poem in three columns, from three manuscripts, because none of them is clear.
   Decided meanwhile: only the Book of Leinster's column, as everywhere; the line it lacks is not filled in, and the note will say so. Nothing needed from you.
+- 2026-12-24, tain-020 and tain-021 (pp. 225, 249): Windisch puts two short variants into his text in brackets, saying that they stand above the line and in the margin of the manuscript (“or: to the hosts”, “or: what you said”).
+  Decided meanwhile: left out, like the marginal variant on p. 217 that he gives only in his notes; the units’ notes mention them. Nothing needed from you.
+- 2026-12-24, tain-023 (p. 265): the print has three points in one sentence, where the manuscript makes no sense to Windisch.
+  Decided meanwhile: shown as “…”, not filled from another copy; the note will say so. Nothing needed from you.

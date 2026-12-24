@@ -250,6 +250,13 @@ Record: `../text-sources.json`.
 | vættvangsbúar | field-of-battle-neighbours (`l`); neighbours of the place of the fight (`i`) |
 | málatilbúnaðr | lawsuit-preparation (`l`); preparing a suit (`i`) |
 | Þríhyrningshálsar, Berjanes, Trǫllaskógr, Dalr | as in the Norse |
+| Þorgeirr Otkelsson / Þorgeirr Starkaðarson | Þorgeirr Otkell's-son, Starkaðr's-son (`l`); Þorgeirr Otkelsson, Starkaðarson (`i`): two men |
+| friðhelga | peace-hallow (`l`); declare protected by law (`i`) |
+| jafnaðardómr | even-ness-court (`l`); fair settlement (`i`) |
+| griðníðingr | truce-shame-man (`l`); truce-breaker (`i`) |
+| sonarbœtr (land) | son-amends (`l`); compensation for a son (`i`) |
+| Sunnlendingafjórðungr | the Sunnlendingar's-quarter (`l`); the South Quarter (`i`) |
+| Móeiðarhváll, Þjórsárdalr | as in the Norse |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

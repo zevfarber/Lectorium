@@ -15,7 +15,8 @@
 - 2 broadenings added: по̀ ‘to fetch’, посадывъ ‘planted’.
 - поломъ: Hrinchenko has піл, по́лу, which supports по́лом; the remark “from knowledge” taken out.
 - Marked uncertain: the stress of поздраствовались and of устричу (no entry устріч in Hrinchenko); серебраны already was.
-- Opened in Hrinchenko (r2u.org.ua) in this review: горошина, міна, голка, постіл, піл, волока. Not found there: устріч, вибіжати, іголка. The stresses of the other new entries were not looked up by the reviewer; the drafter looked up some of them.
+- Opened in Hrinchenko (r2u.org.ua) in this review: горошина, міна, голка, постіл, піл, волока. Not found there: устріч, вибіжати, іголка.
+- Opened there after publication, the same morning, stress as in our entries: котитися, посадити, вкинути, середа, цілий, заснути, стрючок, проміняти, перелазити, загубити, вибігти, дідусь, гостинець, принести, лізти, базар, коробейник, волик, золотий, згадати. No own head with a stress mark was seen for ніколи, вродитися, рясно, стерегти, увечері, вставати, вранці, нема, продавати, трохи, старенький, шило, коник, кінь: those stresses are from knowledge.
 - The glossary was written by the drafter, not by a separate glosser.
 
 ## Modern spelling: no additions needed; 0 changed.

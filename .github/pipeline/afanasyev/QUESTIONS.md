@@ -696,5 +696,10 @@
 - General knowledge, not looked up: Ilya Muromets and Alyosha Popovich in the epic songs, the inscribed posts there, Yakushkin’s dates, Likhvin as the present Chekalin.
 
 ## 2026-12-24 · myena (no. 12) published
-- Uncertain: the stress of серебраны, поздраствовались, устричу; волока as a plural (12); «нихто и не згадае» (7). Most of the other new stresses were not looked up in the review.
+- Uncertain: the stress of серебраны, поздраствовались, устричу; волока as a plural (12); «нихто и не згадае» (7). The stresses not seen in Hrinchenko are listed in the tale’s review.md.
 - General knowledge, not looked up: the earth floor of a cottage (5), Maksimovich’s dates and rectorship (71).
+
+## 2026-12-24 · pravda-i-krivda-a (no. 13, first telling) published
+- Uncertain: whether человѣка in «Я сомустилъ человѣка убить» (23) is the man incited or the victim (the note gives both); the stress of палей.
+- Kept as printed: «пока ни забьютъ» (22), «сколь не далече» (9), with notes.
+- General knowledge, not looked up: the hollow under the stove (17), the church ban on cousins marrying (21), the fern flower (25), Kireevsky’s dates (37).

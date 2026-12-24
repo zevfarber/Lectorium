@@ -264,6 +264,11 @@ Record: `../text-sources.json`.
 | mæla fyrir (tryggðum) | speak before (`l`); speak the words for them (`i`) |
 | fyrirmenn (of an attack) | fore-men (`l`); leaders (`i`) |
 | Mýrkjartan, Sámr | as in the Norse |
+| Ǫnundr fagri | Ǫnundr the Fair |
+| Ǫgmundr flóki | Ǫgmundr Tuft |
+| benrǫgn | wound-rain |
+| ljósta upp (kvitt) | strike up (a rumour) (`l`); spread (a rumour) (`i`) |
+| Þorgeirsvað | as in the Norse; "Þorgeirr's ford" in the note |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

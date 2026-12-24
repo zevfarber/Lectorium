@@ -368,3 +368,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ac écáine ocus ac airchisecht | at lamenting and at grieving | lamenting and grieving |
 | ba dirsan / dursan dait | was sad for-you | it was sad for you |
 | go brunni ṁ-brátha ocus betha | till the-breast of-doom and of-life | until doomsday and the end of life |
+| Dursan a éo óir | sad, O brooch of-gold | Sad it is, O brooch of gold |
+| trecun | abandoning | forsaking |
+| Oenḟer Aife | the-One-Man of-Aífe | the One Man of Aífe |
+| fadbaigid | strips | strips |
+| gat im ganem | a-withe about sand | a withe tied round sand |

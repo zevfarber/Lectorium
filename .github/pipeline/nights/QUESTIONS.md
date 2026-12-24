@@ -5087,3 +5087,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The marks of the verse (P1592L04–05) and of قَرْش (P1591L13) were compared with the second copy: the same there.
 - The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
 - Nothing waits on the owner. Night 531 (P1592L08) is next.
+
+## Night 531 (P1592L08–P1594L11, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- Misprints corrected (emend.json, 4): P1592L20 واعطه (واعطته), P1593L06 قال (قالت), P1593L19 المقطب (المقطم), P1594L03 باوقيالما (بلوقيالما).
+- Our readings: the vowels of Shumūkh have no source; ‘she’ who carries the letter on (P1592L17–19) is taken as the daughter of Shumūkh; وهذا الذي اخبرني (P1594L01), masculine, is taken as ‘and that is how I came to hear of this’.
+- Kept as printed: awṣilihi without its long ī (P1593L18).
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
+- Nothing waits on the owner. Night 532 (P1594L12) is next.

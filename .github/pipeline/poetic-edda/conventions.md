@@ -76,6 +76,10 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | ráða (three senses) | counsel / betray / own, rule | advise / betray / have |
 | hvatr, óblauðr | bold, un-soft | bold, brave |
 | Óskopnir, Bilrǫst, Riðill | as in the Norse, nominative | the same |
+| igða, igðor / Ǫnnur:, Þriðia:, Fiórða: | igða, igðor / The second:, … | bird, birds / The second bird:, … |
+| hǫfði skemra láti hann (B. 34, 38) | By-a-head shorter let he | He should make … a head shorter |
+| Yggr, Hindarfiall, Sigrdrífa, Vingskornir | as in the Norse, nominative | the same |
+| fólkvítr / hǫrgefn / lindar váði | battle-wight / flax-Gefn / the linden's harm | warrior maiden / the lady in linen / the enemy of the linden tree |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

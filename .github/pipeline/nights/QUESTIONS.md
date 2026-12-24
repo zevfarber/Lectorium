@@ -5095,3 +5095,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: awṣilihi without its long ī (P1593L18).
 - The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
 - Nothing waits on the owner. Night 532 (P1594L12) is next.
+
+## Night 532 (P1594L12–P1595L23, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- No misprint corrected.
+- Our reading: the vowels al-Khiḍr. The last unit joins the end of the story and the dawn formula, because the print closes up the words.
+- The note on the four leaves gives no source for the legend: none was found.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; one missing hyphen was put into the literal English.
+- Nothing waits on the owner. Night 533 (P1596L01) is next.

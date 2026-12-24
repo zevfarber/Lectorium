@@ -64,5 +64,11 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | spádís | prophecy-dís | guardian spirit |
 | heill (n. pl.) | luck | luck |
 | gjǫróttr / flærðr (drykkr) | cloudy / falsified | cloudy / tampered with |
+| ambátt | slave-woman | slave woman |
+| fóstri (the teacher) | foster-father | foster-father |
+| ausa vatni | sprinkle with water | sprinkle with water |
+| mundr | bride-price | bride-price |
+| ormr / dreki | worm / dragon | serpent / dragon |
+| ótta | the last of the night | just before dawn |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

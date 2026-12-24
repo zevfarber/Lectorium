@@ -53,6 +53,11 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | tívorr | left in Norse, meaning unknown | the same |
 | valtívar | slain-gods | gods of the slain |
 | Gimlé, Niðafiǫll, Iðavǫllr | as in the Norse | the same |
+| Frakland, Frakkland | Frakland | the land of the Franks |
+| fylkir / gramr / hilmir / iǫfurr / þengill | ruler / lord / prince / prince / prince | king, prince, as the English needs |
+| leið at huga ok lengi (lengra) seg: hvat mun enn (meirr) vera æfi mínnar? | Lead to mind and at-length (longer) say: what will still (more) be of-my life? | Think carefully and tell me more: what else will there be in my life? |
+| verða at bana (+ dat.) | become as killer | be the death of |
+| Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.
 Cross-references in notes use Bugge's numbers, the ones in the margin.

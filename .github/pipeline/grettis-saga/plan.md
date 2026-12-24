@@ -4,10 +4,10 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| grettis-saga-001 |  | chapters 1–2, pp. 1–5 | todo |
-| grettis-saga-002 |  | chapter 3, pp. 5–9 | todo |
-| grettis-saga-003 |  | chapter 4, pp. 9–12 | todo |
-| grettis-saga-004 |  | chapters 5–6, pp. 12–16 | todo |
+| grettis-saga-001 | Ǫnundr at Hafrsfjǫrðr | chapters 1–2, pp. 1–5 | established |
+| grettis-saga-002 | Ǫnundr looks for a match | chapter 3, pp. 5–9 | established |
+| grettis-saga-003 | The fight in the sound | chapter 4, pp. 9–12 | established |
+| grettis-saga-004 | The brothers and the inheritance | chapters 5–6, pp. 12–16 | established |
 | grettis-saga-005 |  | chapters 7–8, pp. 16–21 | todo |
 | grettis-saga-006 |  | chapters 9–10, pp. 21–26 | todo |
 | grettis-saga-007 |  | chapter 11, pp. 26–29 | todo |

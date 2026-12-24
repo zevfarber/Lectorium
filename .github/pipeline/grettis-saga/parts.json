@@ -19,7 +19,10 @@
    ],
    "file": "grettis-saga-001.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ǫnundr at Hafrsfjǫrðr",
+   "closing": "meðan hann lifði.",
+   "sha256": "6b080c31478d44fd154200aaa11dde60004c6ebdf26f532f79c7d87b5722feb2"
   },
   {
    "id": "grettis-saga-002",
@@ -34,7 +37,11 @@
    ],
    "file": "grettis-saga-002.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ǫnundr looks for a match",
+   "closing": "en váru í Barreyjum á vetrum.",
+   "after": "meðan hann lifði.",
+   "sha256": "bfc5627820c2f831df4b5c983efc2567671aa402330a35cd395bc94724d9c570"
   },
   {
    "id": "grettis-saga-003",
@@ -49,7 +56,11 @@
    ],
    "file": "grettis-saga-003.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fight in the sound",
+   "closing": "ok fóru aptr í Barreyjar um haustit.",
+   "after": "en váru í Barreyjum á vetrum.",
+   "sha256": "4ec7e5aa54bac66681463942433e8c3f79fcdb546c63793910525bf2057dcba0"
   },
   {
    "id": "grettis-saga-004",
@@ -65,7 +76,11 @@
    ],
    "file": "grettis-saga-004.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The brothers and the inheritance",
+   "closing": "þat er fyrir vestan Þjórsá.",
+   "after": "ok fóru aptr í Barreyjar um haustit.",
+   "sha256": "90cf7e1e062278828eea8667a4c1df9b42b62c6df4d1b972315e7ec226638408"
   },
   {
    "id": "grettis-saga-005",
@@ -81,7 +96,8 @@
    ],
    "file": "grettis-saga-005.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þat er fyrir vestan Þjórsá."
   },
   {
    "id": "grettis-saga-006",

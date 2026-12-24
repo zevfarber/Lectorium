@@ -96,6 +96,16 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | herglǫtuðr | host-destroyer | destroyer of armies |
 | Gothormr, Niflungar, Guðrúnarkviða, Atli | as in the Norse, nominative | the same |
 | Gotar / Rín | Goths / the Rhine | the same |
+| Þeygi Guðrún gráta mátti … (refrain, Guðr. I 2, 5, 11) | Yet-not Guðrún to-weep was-able | Even so Guðrún could not weep |
+| hrør fylkis | the corpse of-the-ruler | the king's body |
+| at + accusative (at iǫfur dauðan) | after | now that … is dead, after …'s death |
+| Giaflaug, Herborg, Gullrǫnd, Herian | as in the Norse, nominative | the same; Herian: Odin |
+| Húnaland, húnskr | Húnaland, Hunnish | the land of the Huns, Hunnish |
+| tresk | left in Norse, meaning unknown | left out, "…" |
+| málvinr | speech-friend | the friend I used to talk with |
+| Herians dís | Herian's dís | Odin's maiden (the note explains) |
+| misseri (siau) | half-years (seven) | three and a half years |
+| Guðrúnarkviða / Sigurðarkviða in skamma | the lay of-Guðrún / the short lay of-Sigurðr | The Lay of Guðrún / the Short Lay of Sigurðr |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

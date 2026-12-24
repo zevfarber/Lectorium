@@ -40,11 +40,11 @@
 | kalila-049 | The jackal accused and cleared | de Sacy pp. 241–246 | published |
 | kalila-050 | The eight dreams of King Bilādh, and the Brahmans’ plot | de Sacy pp. 247–251 | published |
 | kalila-051 | Īrākht’s counsel, and Kibāriyūn’s reading of the dreams | de Sacy pp. 251–256 | established |
-| kalila-052 |  | de Sacy pp. 256–260 | todo |
-| kalila-053 |  | de Sacy pp. 261–265 | todo |
-| kalila-054 | The Lioness, the Horseman and the Jackal | de Sacy pp. 266–269 | todo |
-| kalila-055 | The Ascetic and His Guest | de Sacy pp. 270–271 | todo |
-| kalila-056 | The Traveller and the Goldsmith | de Sacy pp. 272–277 | todo |
+| kalila-052 | The dish of rice, and the tale of the two doves | de Sacy pp. 256–260 | established |
+| kalila-053 | The king’s regret, and Īrākht given back | de Sacy pp. 260–265 | established |
+| kalila-054 | The Lioness, the Horseman and the Jackal | de Sacy pp. 266–269 | established |
+| kalila-055 | The Ascetic and His Guest | de Sacy pp. 270–271 | established |
+| kalila-056 | The Traveller and the Goldsmith | de Sacy pp. 272–277 | established |
 | kalila-057 |  | de Sacy pp. 278–281 | todo |
 | kalila-058 |  | de Sacy pp. 282–286 | todo |
 | kalila-001 |  | de Sacy pp. 2–6 | todo |

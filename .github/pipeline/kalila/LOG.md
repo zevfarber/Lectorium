@@ -159,3 +159,6 @@ Doubt stated in the notes: 242.13 واعجب, 243.3 يؤخّروه, 243.14 يط�
 2026-12-24 · kalila-050 · PUBLISHED · de Sacy pp. 247.1–251.6 (opens the chapter of Īlādh, Bilādh and Īrākht) · 63 units, 247 new glossary entries, 12 broadened. Drafted by one helper; both review passes by a second one, who translated the part before opening the draft.
 Pass 1: 1 medium and 7 low in the text, 7 low in the glossary; pass 2: 1 low in the glossary. No vowelling changed in review. Not checked: any dictionary; the images not letter by letter; the glossary and the notes were read once.
 Doubt stated in the notes: 247.4 احقّ الملك, 247.9 متعبّدا ناسكا, 248.3 نغلظ, 248.15 لننتقم, 249.9 يغصب, 249.14 تخلينا, 250.7 وتأخذ; the vowels of the names. 251.5 الجواد is our correction.
+2026-12-24 · kalila-052 to 056 · ESTABLISHED · two blind readings each from the page images; compared by script, 9 lines differ, settled on fresh crops with the chief doubts; the pages were not gone over a third time.
+052 = 256.13–260.15, 053 = 260.15–265.7 (end of the chapter), 054 = 266.1–269.14, 055 = 270.1–271.11, 056 = 272.1–277.8 (each a whole chapter); pages in parts.json changed to match.
+Unsure: 258.5 a thin mark under وثنآءَه; 273.14 a thin bar over the د of نوادرخت. In emend.json: 262.1 (ours).

@@ -22,6 +22,7 @@ VOICED = set("lrmnðvgj")
 LEXICON = {"þurrfiallr": "ˈθʊrfjalr", "þáfialli": "ˈθaːfjalɪ", "sifiom": "ˈsɪfjɔm",
            "samfarar": "ˈsamfarar", "heimanfylgju": "ˈhaɪmanfʏlgjʊ",
            "meðalfellsstrǫnd": "ˈmɛðalfɛlstrɔnd", "breiðafirði": "ˈbraɪðafɪrðɪ", "kvánfang": "ˈkvaːnfaŋg",
+           "bjarnarfirði": "ˈbjarnarfɪrðɪ",
            "hjúskaparfar": "ˈhjuskaparfar", "sóttarfar": "ˈsotarfar",
            "gráfeldr": "ˈgraːfɛldr", "gráfeldar": "ˈgraːfɛldar", "hárfagra": "ˈhaːrfagra", "vararfeldi": "ˈvararfɛldɪ",
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr"}

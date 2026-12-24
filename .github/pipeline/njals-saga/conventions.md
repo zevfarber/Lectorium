@@ -32,6 +32,11 @@ Record: `../text-sources.json`.
 | drengskapr | drengr-ship (`l`); honour, honourable conduct (`i`) |
 | fjórðungsdómr | quarter court |
 | Bjarneyjar, Meðalfellsstrǫnd, Breiðifjǫrðr | as in the Norse |
+| ráð (of a marriage) | match |
+| fjǫlkunnigr | much-knowing (`l`); skilled in magic (`i`) |
+| boð (at a marriage) | the bidding (`l`); the wedding (`i`) |
+| húskarl | house-man (`l`); farmhand, man (`i`) |
+| Svanshóll, Bjarnarfjǫrðr, Steingrímsfjǫrðr | as in the Norse |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

@@ -9,10 +9,10 @@
 | tain-003 | The Muster of Connacht | Windisch pp. 21–27 | published |
 | tain-004 | The Prophecy of Feidelm | Windisch pp. 27–39 | published |
 | tain-005 | The Route of the Raid | Windisch pp. 39–47 | published |
-| tain-006 |  | Windisch pp. 47–57 | todo |
-| tain-007 |  | Windisch pp. 59–69 | todo |
-| tain-008 |  | Windisch pp. 71–79 | todo |
-| tain-009 |  | Windisch pp. 81–91 | todo |
+| tain-006 | The Men of the Galian | Windisch pp. 47–57 | established |
+| tain-007 | The Hoop at Ard Cuillenn | Windisch pp. 59–69 | established |
+| tain-008 | The Ogam and the Snow | Windisch pp. 71–81 | established |
+| tain-009 | The Fork in the Ford | Windisch pp. 81–93 | established |
 | tain-010 |  | Windisch pp. 93–105 | todo |
 | tain-011 |  | Windisch pp. 107–117 | todo |
 | tain-012 |  | Windisch pp. 119–127 | todo |

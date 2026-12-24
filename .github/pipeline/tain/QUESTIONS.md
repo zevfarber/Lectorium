@@ -8,3 +8,5 @@
 - 2026-12-23, tain-002 (p. 13): one faint mark over the n of "andsain" may be a damaged dot. Decided meanwhile: read without it; the sense is the same. Nothing needed from you.
 - 2026-12-23, tain-005 (pp. 39–47): the host's route is a list of 66 places, which Windisch numbers and sets one to a line, with the other copies' spellings in
   brackets. Decided meanwhile: only the Book of Leinster's own words, as one running list. Nothing needed from you.
+- 2026-12-24, tain-007 (pp. 59–65): beside the stanzas of the two poems Windisch prints M. and F. for the speakers, Medb and Fergus, partly in brackets as his own.
+  Decided meanwhile: the letters are left out of the Irish, and the notes say who speaks. Nothing needed from you.

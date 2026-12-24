@@ -648,3 +648,8 @@
 - Decided on enlargements: no accent on «ѣхать» (p. 34, a stroke fused with the а; the least certain sign), «пятой» (p. 38, a thin hair) or «доплелись».
 - Kept as printed: the dialect letters in italics are listed in the headers of the source files; letters in round brackets are the print’s own; «чево-жо», «што» and «ево» beside «чего» and «что».
 - English titles “The Jester (part 1, 2)” are provisional.
+
+## 2026-12-24 · shut-1 (no. 7, part 1) published
+- «есь таки законы» (50) is read as такіе ‘such’; the particle ‘after all’ is possible.
+- Not confirmed: the stress of пресница, повѣтриться, зарабливать (marked uncertain).
+- General knowledge, not looked up: groomsmen and charms at weddings (43, 44).

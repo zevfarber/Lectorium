@@ -10,3 +10,5 @@
 - 2026-12-24 · prose-edda-13: 81.7 and 81.10, closing marks printed the wrong way round, set right; 76.16, a question mark after a statement, kept as printed; the units’ notes say so. Decided, nothing waits.
 - 2026-12-24 · prose-edda-17: misprints corrected: 97.26 Bræðr → Brœðr, 98.10 mönnnm → mönnum, 101.18 œsir → æsir; the units’ notes will say so. Decided, nothing waits.
 - 2026-12-24 · prose-edda-16, 89.17: a question with a full stop, and prose-edda-18, 106.22: fenrir with a small f, both kept as printed. Decided, nothing waits.
+- 2026-12-24 · prose-edda-19 to 24: misprints corrected: 109.4 met → með, 111.18 Asgarð → Ásgarð, 112.10 hlœgia → hlœgja, 137.6 Asgarði → Ásgarði, 137.25 að → at; 150.23 mugðu → mýgðu by the edition’s own list. Each unit’s note will say so. Decided, nothing waits.
+- 2026-12-24 · prose-edda-19, 113.3 munntal and 113.4 eða í, 21, 120.27 faðmbyggvi, 24, 144.27 illr: worn print, read by the traces and the sense; not certain from the print alone. Decided, nothing waits.

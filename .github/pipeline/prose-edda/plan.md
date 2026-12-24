@@ -22,12 +22,12 @@
 | prose-edda-16 | The death of Baldr | pp. 88–94 | published |
 | prose-edda-17 | The binding of Loki and Ragnarøkr | pp. 94–104 | published |
 | prose-edda-18 | After Ragnarøkr, and the end of Gangleri’s visit | pp. 104–107 | published |
-| prose-edda-19 |  | pp. 108–113 | todo |
-| prose-edda-20 |  | pp. 114–119 | todo |
-| prose-edda-21 |  | pp. 120–129 | todo |
-| prose-edda-22 |  | pp. 130–137 | todo |
-| prose-edda-23 |  | pp. 138–144 | todo |
-| prose-edda-24 |  | pp. 145–152 | todo |
+| prose-edda-19 | Ægir’s feast, and Iðunn’s apples | pp. 108–113 | established |
+| prose-edda-20 | The mead of poetry | pp. 113–118 | established |
+| prose-edda-21 | Kennings for Odin and for poetry | pp. 119–128 | established |
+| prose-edda-22 | Kennings for Thor and the other gods | pp. 128–136 | established |
+| prose-edda-23 | Thor’s duel with Hrungnir | pp. 136–143 | established |
+| prose-edda-24 | Thor’s journey to Geirröðr, and Þórsdrápa | pp. 143–152 | established |
 | prose-edda-25 |  | pp. 153–162 | todo |
 | prose-edda-26 |  | pp. 163–169 | todo |
 | prose-edda-27 |  | pp. 170–175 | todo |

@@ -55,12 +55,13 @@ def _archive_key(name):
 # 20 never became "complete", --next returned nothing for five days of firings (every one fell
 # through to transcribing), and once Night 30's one-word-looking formula arrived Nights 20–29
 # would have been published as a single "Night 20". Hence the parsed-ordinal check below.
-MARKER = re.compile(r"كانت\s+(?P<w>الليلة|الليله|اللية|الميلة|اليلة)\s+(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قات|قال|قلت)\b")   # فالت: P658L16 misprint (2026-11-17); اليلة: P923L03 misprint (2026-11-27)
+MARKER = re.compile(r"كانت\s+(?P<w>الليلة|الليله|اللية|الميلة|اليلة)\s+(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قانت|قات|قال|قلت)\b")   # فالت: P658L16 misprint (2026-11-17); اليلة: P923L03 misprint (2026-11-27)
 FIRST = re.compile(r"الليلة\s+الاولى\s+قالت")
 # The print sometimes drops the word الليلة: P1088L19 "فلما كانت السادسة والتسعون بعد المائتين"
 # (Night 296, PDF 1110; confirmed on the image 2026-12-05). Accepted only after فلما كانت and only
 # when the words before the tag parse as an ordinal, so narrative "فلما كانت ساعة قال" never matches.
-MARKER_BARE = re.compile(r"فلما\s+كانت\s+(?P<w>)(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قات|قال|قلت)\b")
+# قانت: misprint for قالت after the label of Night 521 (P1573L21, 2026-12-24); without it the label was missed.
+MARKER_BARE = re.compile(r"فلما\s+كانت\s+(?P<w>)(?P<o>(?:\S+\s+){1,4}?)(?:قالت|فالت|قانت|قات|قال|قلت)\b")
 
 # Longest night published so far is 248 lines (Night 18). A unit over this many lines almost
 # certainly contains a formula the regex missed; refuse to publish it.

@@ -4876,3 +4876,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: بكي; يعينك where the jussive would be expected (note); the closed-up words; the verse, with its missing vowels and الْخَيَالُ after ليت (note).
 - Notes: khayāl is 'phantom, vision' in Johnson's Persian dictionary (1852); that it is the beloved's image, coming by night, is our reading and the note says so. ḥubāb 'serpent' was looked up in Johnson by the drafter, not again by the reviewer. The metres, ṭawīl and basīṭ, were scanned by both.
 - Nothing waits on the owner. Night 511 (P1552L16) is next.
+
+## Night 511 (P1552L16–P1554L23, drafted by the run and reviewed by a helper 2026-12-24, unattended)
+
+- Misprint corrected (emend.json, two entries), zoomed at 510 ppi: P1553L08 اذا قبل, read اذ اقبل, the same wrong word division as at P1549L03.
+- Kept as printed: دموعها (P1554L20, 'her tears'; only Jānshāh has been said to weep, so دموعه is possible; note); علي for على (P1554L20, note); the closed-up words (notes). Both words and بمارأٰه were zoomed.
+- P1552L22 بالوصية has a faint speck over the ص, taken as dirt; the reading is al-waṣiyya either way.
+- **Night 521 was invisible to `tools/nights_index.py`**: its label (P1573L20) is followed by قانت, a misprint for قالت (P1573L21), so 520 and 521 ran together and every later night showed a MISMATCH. قانت was added to the two label patterns, as فالت and قات were before. The table now runs clean to 525; no earlier unit moved.
+- Nothing waits on the owner. Night 512 (P1555L01) is next.

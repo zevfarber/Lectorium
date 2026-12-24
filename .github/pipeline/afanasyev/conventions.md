@@ -262,3 +262,5 @@ House renderings added 2026-12-24 (no. 44 of Part V): хозяинъ (of a workm
 House renderings added 2026-12-24 (no. 45 of Part V): бѣсъ "demon" (in this tale, after its title); безперечь "without a break"; отчитывать "read prayers over"; покойной мужъ "late husband"; правда моя "I am right".
 
 House renderings added 2026-12-24 (no. 39 of Part V, second half): размыкать "drag to pieces over the open plain"; въ золотѣ водить "dress in gold"; Казачья Слобода "Kazachya Sloboda"; назёмъ, навозъ "dung (heap)"; жить да поживать, добра наживать "lived and prospered".
+
+House renderings added 2026-12-24 (no. 46 of Part V): безстрашной "the fearless man"; страсть (folk) "terror", with the print’s «(страху)» kept as "(fear)"; работникъ "workman"; за тридевять земель "beyond thrice nine lands"; бѣлужина "beluga"; ершъ "ruff".

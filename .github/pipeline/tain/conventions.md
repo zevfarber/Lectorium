@@ -291,3 +291,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | fúathbróc, fúathróc | apron | apron |
 | riastarda | was-contorted | warping, was warped |
 | cuach cera (meaning unknown) | a-cup cera | cuach cera (left in Irish) |
+| Seisrech bresslige | the-Six-Bed of-the-Slaughter | the Six-Bed of the Slaughter |
+| Imṡlige Glennamnach | the-Hewing of-Glennamnach | the Hewing of Glennamnach |
+| in Cath for Gáric ocus Irgáirich | the Battle on Gárech and Irgárech | the Battle on Gárech and Irgárech |
+| caindle bodba; circul ṁ-bodba | candles, circle of-the-Bodb | the candles, the circle of the Bodb |
+| birchruadib | hard-spits | hard points |
+| dírime na tána | uncountable-thing of-the Cattle-Raid | the uncounted things of the Cattle-Raid |

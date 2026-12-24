@@ -728,6 +728,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 505 | P1541L03–P1542L19 | published 2026-12-24 (unattended), 28 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +29 glossary entries, 6 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā with Jānshāh, continued |
 | Night 506 | P1542L20–P1544L19 | published 2026-12-24 (unattended), 29 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +19 glossary entries, 15 extended; one misprint corrected. Nothing skipped. The Story of Bulūqiyā with Jānshāh, continued |
 | Night 507 | P1544L20–P1546L15 | published 2026-12-24 (unattended), 29 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +19 glossary entries, 8 extended; one misprint corrected. Nothing skipped. The Story of Bulūqiyā with Jānshāh, continued |
+| Night 508 | P1546L16–P1548L17 | published 2026-12-24 (unattended), 28 sense units (no verse), drafted in one slice (check_slice PASS) + 1 whole-night review by a separate helper; +46 glossary entries, 19 extended; three misprints corrected. Nothing skipped. The Story of Bulūqiyā with Jānshāh, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

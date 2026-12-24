@@ -4677,3 +4677,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Broken or specked, read by both readers alike: P1522L01 بحقك and وبجاه, P1522L08 اتيت, P1527L05 and L21 بلوقيا, P1528L22 and P1529L11 طيغموس, P1530L10 قصدي, P1530L19 الملك, P1531L13 والقِسّيسين.
 - Words set without a visible gap are joined, as before (السعيدان in P1522L19, P1524L18, P1527L05 and P1528L19, تغفرلكل, حرنار, ارضاكل, الثورحوتا, هورأس, شرركبار, انظرايّ, ماداخله, وقالواله, فقالواله, اريدان, ساعةفرأى, شديداحتى, يمليخافلما, لهاثم, جالسابين, ولوطلب, ذكرامليحا). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1527 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 492 (P1514L08–P1515L23, drafted and reviewed 2026-12-24, unattended)
+
+- No misprint found; both pages were looked at on the scan.
+- Kept as printed: السعيدان, وصاروايتعجبون, لايعلم, ومالنا, ساروابه, فاذاهي, دخلوابه, اتواقدام, امران, يدخلوابه, فدخلوابه, صخراحك, بماجرى and ماجرى as one word; آٰدم beside أٰدم and آدم; شىء beside شيء; خمسة وسبعين سنة.
+- Our readings: صخر after inna (P1515L19) is read Ṣakhra, since the print has no final alif for Ṣakhran; the king’s second ‘bringing in’ of Bulūqiyā (P1515L14) is kept, and the note offers an explanation as a guess.
+- Nothing waits on the owner. Night 493 (from P1516L01) is next.

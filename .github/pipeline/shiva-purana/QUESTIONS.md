@@ -338,3 +338,5 @@
   Read by sense: v. 5 शिवैकादशम् [?]; vv. 6–7 what the accusatives hang on [?]; v. 8 अयुतं शतम् [?]; v. 20 कुरु त्वं मे तपःप्रभाम् [?]; v. 23 अधिवर्णयेत् [?]; v. 33 पुरम् [?].
 - 2026-12-24 · shiva-purana-080 (Sṛṣṭi 20): misprints (README rule 5b), published as printed with the correction in the unit's note: v. 4 ब्रह्मनिष्फलः → ब्रह्मनिष्कलः [?]; v. 43 सिंहाससने → सिंहासने, विराजाधिकं → रराजाधिकं [?]; v. 49 स्वस्थानश्च → स्वस्थानञ्च; v. 54 उवाच → उवास. The emendations are ours; no other text was opened.
   Read by sense: v. 7 त्रैलोक्याम्; v. 17 वाहः as a name [?]; v. 21 देवेशं [?]; v. 22 सर्वेशः as a name [?]; v. 28 °गणैर् (गुणैर् [?]); v. 52 मित्रतागमनं [?].
+- 2026-12-24 · shiva-purana-086 (Satī 6), v. 7: a single half-line with its own number in the print. The number is kept and the half-verse is set on two lines (as in 028 v. 24). No letter is changed.
+- 2026-12-24 · shiva-purana-087 (Satī 7): the colophon names the chapter only by its number. The field `colophonTitle` must be filled, so it holds those words, सप्तमोऽध्यायः, which are not a title. The colophon itself stands as printed; the English chapter name is ours.

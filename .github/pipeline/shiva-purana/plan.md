@@ -88,10 +88,10 @@
 | shiva-purana-082 |  |  | established |
 | shiva-purana-083 |  |  | established |
 | shiva-purana-084 |  |  | established |
-| shiva-purana-085 |  |  | todo |
-| shiva-purana-086 |  |  | todo |
-| shiva-purana-087 |  |  | todo |
-| shiva-purana-088 |  |  | todo |
+| shiva-purana-085 |  |  | established |
+| shiva-purana-086 |  |  | established |
+| shiva-purana-087 |  |  | established |
+| shiva-purana-088 |  |  | established |
 | shiva-purana-089 |  |  | todo |
 | shiva-purana-090 |  |  | todo |
 | shiva-purana-091 |  |  | todo |

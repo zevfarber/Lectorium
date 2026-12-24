@@ -4684,3 +4684,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: السعيدان, وصاروايتعجبون, لايعلم, ومالنا, ساروابه, فاذاهي, دخلوابه, اتواقدام, امران, يدخلوابه, فدخلوابه, صخراحك, بماجرى and ماجرى as one word; آٰدم beside أٰدم and آدم; شىء beside شيء; خمسة وسبعين سنة.
 - Our readings: صخر after inna (P1515L19) is read Ṣakhra, since the print has no final alif for Ṣakhran; the king’s second ‘bringing in’ of Bulūqiyā (P1515L14) is kept, and the note offers an explanation as a guess.
 - Nothing waits on the owner. Night 493 (from P1516L01) is next.
+
+## Night 493 (P1516L01–P1518L05, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- The list of Hell’s storeys gives the sixth to the Jews and the Christians. Translated as it stands (the conventions: never bowdlerize), with a note that the sharing out is popular lore, not the Qurʾān’s, and that the lists differ. The coupling of the two tails is translated plainly. No advisory, nothing skipped. Say if you would rather have an advisory here.
+- Kept as printed: السعيدان, جملامسلوقة, وبعضهافيه, اريدان, ويتناكحاثاني as one word; سبعه for سبعة; فتوالد (good Arabic); صخر without its final alif.
+- P1516L02 قالت: the alif and the lām nearly touch on the scan; read as archived.
+- Our readings: the vowels of Khalīt and Malīt. The Qurʾān references in the notes were checked against the Arabic text of the verses.
+- Nothing waits on the owner.

@@ -86,3 +86,4 @@ reading of the vocalised text.
 زعموا ان — "They say that" · وكيف كان ذلك — "And how was that?" · الفيلسوف — "the philosopher" · اضرب لى مثلا — "Tell me a parable"
 Settled in kalila-016: دستاوند Dastāwand · ميون Mayyūn (both vowelled by guess; say so) · المحتال — "schemer" · المتحابّان — "two friends" · قطع بينهما — "part them" ·
 على باب الملك — "at the king's gate" · تكلّف — "take upon himself" · القرد — "the ape". Names in final ه (شنزبه, كليله, دمنه) take diptote endings on the ه: -u, -a, -a.
+Settled in kalila-018: وما مثل ذلك — “And what is the parable of that?” · الرعية — “the subjects” · الخوار — “bellowing” (lowing in `l`) · الامان — “assurance” · الثعلب — “the fox”.

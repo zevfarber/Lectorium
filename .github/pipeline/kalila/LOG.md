@@ -23,3 +23,7 @@ Unsure: 100.5, 102.15, 103.5 جحر (form), 105.3 فاطّلع, 108.5 تنجح (
 2026-12-24 · kalila-017 · PUBLISHED · de Sacy pp. 82–88 · 70 units, 449 new glossary entries, 12 broadened. Drafter and two review passes, by separate helpers on the strongest model (no Sonnet glosser);
 a last read-through before publishing. Pass 1: small corrections in 11 units, 14 gloss entries rewritten; pass 2: 5 units and 20 gloss entries (3 medium, the rest low), none in the Arabic.
 Not checked: 83.15 التى at a larger zoom, any dictionary. Doubt stated in the notes: يحطّ (84.1, 84.4), باكرم الشجر (85.6), 85.9–10, فرفقت after لو.
+
+2026-12-24 · kalila-018 · PUBLISHED · de Sacy pp. 88–93 · 77 units, 440 new glossary entries, 12 broadened. Drafted by one helper; both review passes by a second one (strongest model; no Sonnet
+glosser). Pass 1: 7 medium and 11 low in the units, 2 medium and 12 low in the glossary; pass 2: 1 medium, 5 low; none in the Arabic. Not checked: 88.13 at a larger zoom, any dictionary; the glossary
+was read in full once, not twice. Corrections said in the notes: 88.9, 92.7, 92.9 (the edition's list), 91.11 (ours). Doubt stated: مثلَ (88.13), من بعد (89.8), يلج (89.10), حيث (91.4), ينعشه (91.9).

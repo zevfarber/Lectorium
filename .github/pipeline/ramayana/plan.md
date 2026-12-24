@@ -113,10 +113,10 @@
 | ramayana-107 |  |  | published |
 | ramayana-108 |  |  | published |
 | ramayana-109 |  |  | established |
-| ramayana-110 |  |  | todo |
-| ramayana-111 |  |  | todo |
-| ramayana-112 |  |  | todo |
-| ramayana-113 |  |  | todo |
+| ramayana-110 |  |  | established |
+| ramayana-111 |  |  | established |
+| ramayana-112 |  |  | established |
+| ramayana-113 |  |  | established |
 | ramayana-114 |  |  | todo |
 | ramayana-115 |  |  | todo |
 | ramayana-116 |  |  | todo |

@@ -5079,3 +5079,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our reading: the vowels of Shamwāl have no source.
 - The night is short (34 lines), so one drafter did it in one slice, not four or five.
 - Nothing waits on the owner. Night 530 (P1590L15) is next.
+
+## Night 530 (P1590L15–P1592L07, drafted, reviewed and published 2026-12-24 by separate helpers, unattended)
+
+- No misprint corrected.
+- Our readings: الرّضي (P1592L04) as al-raḍī, since the print has only the shadda and the metre (basīṭ, our own scansion) wants the short form; the vowels of Taknī and Shahlān are supplied.
+- The marks of the verse (P1592L04–05) and of قَرْش (P1591L13) were compared with the second copy: the same there.
+- The reviewer read the draft once (one pass) against the page images; it was not translated afresh. The publisher read the Arabic, the literal and running English, the notes and the new and extended glossary senses through once, without the page images and without re-reading the transliteration; nothing was changed.
+- Nothing waits on the owner. Night 531 (P1592L08) is next.

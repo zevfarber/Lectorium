@@ -5369,3 +5369,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Doubtful, kept as printed: P1648L14 الاباحة, clear on the page. The note offers bāḥa, "a great body of water" (Johnson's dictionary), as a possibility only; the first vowel is a guess. Lane's lexicon could not be opened.
 - Kept with a plain ه: P1647L12 مائه, P1648L11 مده (notes).
 - Nothing waits on the owner.
+
+## Night 551 (P1648L20–P1651L17, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read every line on our scan at 300 dpi before opening the draft's English: no difference from the archive.
+- A third helper, who publishes it, read the text, the literal and free English, the notes and the new glossary entries through once more, and looked over pp. 39–42 of our scan at 150 dpi. Enlarged: P1649L01, P1650L06 and P1650L11. Older glossary entries were read only in their first 230 characters. The text and English were not changed; one note was.
+- Misprints corrected, both clear when enlarged: P1649L01 يارجلنا (بارجلنا), P1650L11 قلما (فلما).
+- Not settled: P1650L06. The first transcriber read صرت, the second صوت, the reviewer صوت after seeing the Toronto copy. The publisher enlarged it in both copies: the letter is thick and could be either. The archive keeps صوت; the reading text has صرت, which the sense needs, and the note now says the letter is doubtful where the draft called it a misprint.
+- Not confirmed in a source: the vowels of nārajīl and fulful; ʿarāyā as a plural of ʿuryān.
+- The cannibalism is translated in full. The night has an advisory of one sentence saying so, as Ovid's Lycaon has; no earlier night has one for anything but a skipped passage. Zev may prefer to drop it.
+- Nothing waits on the owner.

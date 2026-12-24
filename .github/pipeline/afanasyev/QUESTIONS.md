@@ -781,3 +781,7 @@
 ## 2026-12-24 · divo-divnoe (no. 33) published
 - Uncertain: the stress of сольнувшись (35), in no dictionary consulted; of некупленое, given after ку́пленный.
 - «на встрѣчу» (7) is left as two words in the voice line. Not looked up: поучить as the word for a husband’s beating (37).
+
+## 2026-12-24 · roga, masenzhny-dzyadok-1, -2 (nos. 36, 38) established
+- The ink of no. 38 is heavy. Least certain signs: the dot before «Кухцикъ» (p. 188, taken as a speck) and the comma of «грошай, кольки» (p. 190, could be a semicolon).
+- «яблоко» in note 2 of no. 36 (p. 177) is a filled letter without the opening of an е; one reader read «яблоке».

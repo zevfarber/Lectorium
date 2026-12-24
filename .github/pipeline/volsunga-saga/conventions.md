@@ -33,5 +33,13 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | eiga … á samt / samfarar | together / dealings-together | the same / lived with each other |
 | barnstokkr | barnstokkr | the Child-Trunk |
 | Breðafǫnn | Breðafǫnn | Breði's Drift |
+| hafa heitit (new person) | has … been-called | There was … called |
+| Gautland | Gautland | Gautland |
+| ráðahagr | match | marriage |
+| mágr | in-law | father-in-law, kinsman by marriage |
+| einmæli | one-speech | a talk alone |
+| stokkr (that holds the brothers) | log | the stocks, the log |
+| ylgr | she-wolf | she-wolf |
+| fjǫlkyngi | sorcery | sorcery |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

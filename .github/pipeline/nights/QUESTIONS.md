@@ -4577,6 +4577,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The readers’ other doubts are blots and specks on which they agree; P1508L19–22 and P1510L01–04 are the worst.
 - Words set without a visible gap are joined, as before (مدّيده, وارادان in P1508L15 and P1511L08, السعيدان in P1508L20 and P1511L16, ماكان in P1508L17, صاريبكي, داريتفرج, لايموت, ماجرى, ماحصل). شهر زاد is archived spaced. Rules that stretch a word and the signature at the foot of p. 1511 are not transcribed.
 - Nothing waits on the owner.
+
 ## Night 481 (P1487L18–P1490L13, drafted and reviewed 2026-12-24, unattended)
 
 - **Gap:** vol. 2 pp. 578–579 (archive pp. 1488–1489, PDF 1510–1511) are not in the only scan. The night is published with the gap: unit 4 ends at P1487L22 with […] and the standard note; unit 5 begins mid-sentence at P1490L01, and its note, the `about` line and `source` tell the reader that the two pages are missing. The lost text is not supplied. If another copy of these pages is found, the night can be completed.

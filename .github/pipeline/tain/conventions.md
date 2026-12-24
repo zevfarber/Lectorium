@@ -306,7 +306,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | Carpat serda connice sin | The Chariot Scythed as-far-as that | The Scythed Chariot, as far as that |
 | Imroll Belaig Eoin | the-Misthrow of-Belach Eóin | the Misthrow of Belach Eóin |
 | Tuige im Thamon; Áth Tamuin | a-Covering about Tamun; the-Ford of-Tamun | the Covering of Tamun; Áth Tamuin, the Ford of Tamun |
-| cimbid | prisoner | victim |
+| cimbid (the man sent to the ford to die) | prisoner | victim |
 | teichid re | flees before | runs from |
 | Ferchu Loṅgsech; Cinnit Ferchon | Ferchú the-Exile; the-Cinnit of-Ferchú | Ferchú the Exile; the Cinnit of Ferchú (left in Irish) |
 | ac fostúd ocus ac immḟuirech | at holding and at delaying | holding and delaying |
@@ -423,3 +423,15 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | Act ciatberam-ni and-so | but though-say-we-we here | but whatever we say here |
 | rímechlach / primechlach | chief-messenger | the chief of the messengers |
 | acallaim Ulad | addressing of-the-Ulstermen | to talk with the men of Ulster (meeting them in battle) |
+| cimbid (men to be taken alive); dán cimbeda | prisoner; the-lot of-a-prisoner | prisoner; a prisoner’s lot |
+| iss ed mod (nar) (uncertain with nar) | it-is scarcely | scarcely |
+| dunibuali urslocthi (make-up uncertain) | a-fold-of-men opened | an open fold of men |
+| bar cind Ulad | ahead of-the-Ulstermen | ahead of the men of Ulster |
+| cliathbernadach cét | hurdle-breachers of-hundreds | breachers of hundreds |
+| buden (each company Mac Roth describes) | company | company (“band” only in “each band round its leader”) |
+| Óclach (opening a portrait) | a-young-warrior | a warrior |
+| ulcha degablach | a-beard forked | a forked beard |
+| gelscíath go tuagmilaib (uncertain) | a-white-shield with animal-shapes | a white shield with animal-shapes |
+| bha dergintliud do dergór fria gelchness | under red-ornament of red-gold against-his white-skin | with red-worked ornament of red gold, next to his white skin |
+| gossarda (unknown) | gossarda | gossarda (left in Irish) |
+| Dessid in læch sin … dessetar a buden imbe | sat the warrior that … sat his company about-him | that warrior sat down …, and his company sat down about him |

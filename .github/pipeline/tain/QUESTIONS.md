@@ -36,3 +36,5 @@
   Decided meanwhile: tain-047 ends at p. 611, line 12; tain-050 at p. 653, line 6. The heading on p. 603 is Windisch's (his own note says so) and is left out. Nothing needed from you.
 - 2026-12-24, tain-053 and tain-054: the list of names on pp. 683–697 is one long sentence, so the planned rule gives no place to cut.
   Decided meanwhile: tain-053 ends after the first line of p. 691 ("co Cualṅge,"), which gives the place of the three men named just before it. Nothing needed from you.
+- 2026-12-24, tain-057 (p. 731): “Iss ed mod nar bo thornocht in talam” can be read as “the ground was scarcely bare” or, with Windisch, “in this way the ground was not uncovered”.
+  Decided meanwhile: “scarcely bare”, as the same words were read in tain-029 and tain-030; the unit's note marks it uncertain and gives his reading. Nothing needed from you.

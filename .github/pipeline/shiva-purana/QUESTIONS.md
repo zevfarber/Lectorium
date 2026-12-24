@@ -360,3 +360,4 @@
 - 2026-12-24 · shiva-purana-094 (Satī 14): vv. 8 and 15 are half-verses with their own number, set on two lines (as 028 v. 24).
 - 2026-12-24 · shiva-purana-095 (Satī 15): v. 48 likewise. v. 54 a small dot over दे taken as a fleck, not quite certain; v. 7 परमेश्वेरीम्, v. 23 आंषाढस्य, v. 39 निर्विकारीं kept as printed.
 - 2026-12-24 · shiva-purana-097 (Satī 17): v. 17 विदर्द्धंनान् kept as printed (for विवर्द्धनान्).
+- 2026-12-24 · shiva-purana-092 (Satī 12): v. 4 अपाद्यष्टुं is no word, translated 'to worship' (यष्टुं) [?]; v. 7 चिंतयन्तां taken as चिंतयंस्तां; v. 37 दक्षेपि as दक्षोपि; v. 31 दूतिका unexplained [?]; v. 23 केवलं, 'only', left out of the English [?]: the text stands as printed (README rule 5b).

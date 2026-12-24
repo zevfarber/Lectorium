@@ -169,3 +169,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | geiss | taboo | forbidden |
 | co bráth | till doom | until doomsday |
 | minbruan ocus minscomart | small-crumbs and small-smashing | splinters and smithereens |
+| briscbruan ocus minscomart | brittle-crumbs and small-smashing | matchwood and smithereens |
+| brathlecc bidbad | the slab-of-doom of enemies | the judgement stone of enemies |
+| cath dobérad dóib, reme no maissed, ocus ní fair no ráinfithe | battle he-would-give to-them, before-him it-would-break, and not on-him would-be-routed | he would give them battle, and they would break before him, and the rout would not be his |
+| ceist didiu | question then | the question is, then: |
+| liach a écnach na écmais | a-grief his reviling in-his absence | it is a pity to speak ill of him when he is not here |
+| dalta | foster-son | foster-son |
+| doilig, dulgium | hard, harder | troublesome |
+| serrite | sprite | sprite |

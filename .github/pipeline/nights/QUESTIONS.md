@@ -4964,3 +4964,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our readings, no dictionary checked: tatajārā as spoken for tajarraʾa, 'make bold'; ʿāmil 'officer'; 'to tear the veils' of the women's quarters; the vowels of Zahrān and Kafīd.
 - Read once against the page images. The heading has the masculine ʿashar and is kept.
 - Nothing waits on the owner. Night 518 (P1567L19) is next.
+
+## Night 518 (P1567L19–P1569L18, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- Misprints corrected (emend.json, 4), all zoomed at 510 ppi: P1568L07 ويأخذه and قارس (two dots run together, not one), P1568L13 لصبح, P1569L05 فد.
+- P1568L16 نصفنا: now naṣafnā (verb I, 'to reach the middle of'); the draft had verb II. From general knowledge, no dictionary opened.
+- Our readings, no dictionary checked: wa-ṣammat al-ādhān, 'ears went deaf' (P1569L15; the print has no madda and no shadda); fa-kamalū khamsata ʿashara (P1569L07); the note on the curse by the sun; the vowels of Ghaṭrafān.
+- Read once against the page images. Many letters on p. 1568 are filled with ink; nothing was found that differs from the archive, but not every filled letter was zoomed.
+- Nothing waits on the owner. Night 519 (P1569L19) is next.

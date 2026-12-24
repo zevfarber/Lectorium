@@ -57,3 +57,4 @@
 - 2026-12-24 · njals-saga-045 · published · 50 units; 64 new forms; reviewed by one helper against pp. 181–184; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-046 · published · 43 units; 72 new forms; reviewed by one helper against pp. 184–187; validator PASS; no audio (paused)
 - 2026-12-24 · njals-saga-047 · published · 45 units; 58 new forms; reviewed by one helper against pp. 187–191; validator PASS; no audio (paused)
+- 2026-12-24 · njals-saga-047 · reviewed again after publication (published at 0b527d56d3 without its review.md) · 10 units, 3 glossary entries and one house rendering corrected; validator PASS; review.md written now

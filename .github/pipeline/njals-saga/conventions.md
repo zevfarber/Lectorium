@@ -330,7 +330,7 @@ Record: `../text-sources.json`.
 | Guðbrandr í Dǫlum | Guðbrandr in Dalir (Norway) |
 | hof | temple |
 | lánardróttinn | lord |
-| gæfumaðr | luck-man (`l`); man who brings good luck (`i`) |
+| gæfumaðr | luck-man (`l`); man of good luck (`i`) |
 | leiga (for a passage) | hire (`l`); fare (`i`) |
 | fífla | beguile (`l`); seduce (`i`) |
 | Breiðdalr, Gautavík, Agðanes | as in the Norse; explained in the note |

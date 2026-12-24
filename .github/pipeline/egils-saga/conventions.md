@@ -107,6 +107,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Þórðr gellir | Þórðr Gellir (note: “bellower”) |
 | Leirulœkr, Straumfjǫrðr, Raufarnes, Miðfjarðareyjar | as in the Norse; explained in the note |
 | Egill, Þórólfr (Skallagrímr's sons), Sæunnr, Þórunnr | as in the Norse nominative |
+| Bjǫrn, Brynjólfr (of Aurland), Þóra hlaðhǫnd | as in the Norse; Þóra Hlaðhǫnd (note: “braid-hand”) |
+| Þórir Hróaldsson | Þórir Hróaldsson, the chieftain (Skallagrímr's foster-brother) |
+| Hjaltland, Orkneyjar, Suðreyjar, Dyflinn | Shetland, Orkney, the Hebrides, Dublin |
+| Mósey, Móseyjarborg | as in the Norse; note: Mousa, the fort of Mósey |
+| Bjarnartǫður | as in the Norse; note: “Bjǫrn's hayfields” |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -278,3 +283,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | illr viðreignar | bad of-dealing | hard to deal with |
 | ǫlteiti | ale-cheer | entertainment over the ale |
 | skáldskaparlaun, bragarlaun | poetry-rewards | reward for poetry, for the poem |
+| hersir | chieftain | chieftain |
+| dyngja | bower | women's house |
+| sætt ok yfirbœtr | settlement and compensation | settlement, with compensation |
+| óaufúsa | displeasure | what one would like least |
+| réttr (at sea) | drifting | being driven about |
+| tún | home-field | home field |
+| búð | booth | booth |
+| forbeini | help | help |

@@ -84,6 +84,7 @@ Record: `../text-sources.json`.
 | Oddr ómagaskáld | Oddr Pauper-Poet |
 | Miðfirðingar, Víðdœlar | Miðfjǫrðr-men, Víðidalr-men (`l`), men from Miðfjǫrðr, from Víðidalr (`i`) |
 | Tvídœgra, Fljótstunga, Áss, Sleðaáss, Grettishaf | left, in the nominative (the note explains) |
+| Reyðarfell, Hvítársíða, Hvítá | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -162,4 +163,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | lǫgskil | law-duties | the duties of the law |
 | æja, áivangr | rest, grazing-place | stop to graze the horses, grazing |
 | handsal | handshaking | (give) one's hand on it |
+| níð, níða, níðvísa | libel, to libel, libel-verse | shaming verses, make shaming verses on |
+| kviðlingr | ditty | mocking verse |
+| réttr | storm-drift | being driven by a storm |
+| austr | bailing | bailing |
+| kaupmenn | merchants | merchants (the travellers on a trading ship) |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

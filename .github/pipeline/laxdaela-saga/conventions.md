@@ -81,6 +81,9 @@ Record: `../text-sources.json`.
 | Sauðafell | left (note: “sheep's hill”) |
 | Hvammverjar | the Hvammr-men (`l`); the people of Hvammr (`i`) |
 | Kolkistustraumr, Guðmundareyjar | left; the note explains |
+| Haraldr Gunnhildarson | Haraldr, son-of-Gunnhildr (`l`); Haraldr, the son of Gunnhildr (`i`); note: Grey-Cloak |
+| Laxdœlir | the Laxárdalr-men (`l`); the men of Laxárdalr (`i`) |
+| Breiðasund, Orrostudalr | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -167,5 +170,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | jarðarmen | earth-necklace | “necklace of earth” (first); strip of turf |
 | várþing | spring-thing | spring assembly |
 | taka arf eptir | take inheritance after | inherit from |
+| húskarl | house-carl | farmhand |
+| móðurarfr | mother-inheritance | inheritance from one's mother |
+| grið | quarter | quarter |
+| við tólfta mann | with twelfth man | with eleven men |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

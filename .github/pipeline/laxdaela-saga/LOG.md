@@ -17,3 +17,4 @@
 - 2026-12-24 · laxdaela-saga-010 · published · 61 units; drafted by one helper, reviewed by another in two passes against pp. 36–40; 149 new glossary forms; one LEXICON entry (mannaferðir)
 - 2026-12-24 · laxdaela-saga-011, 012, 013, 014, 015, 016 · established · chapters 18–21, pp. 40–61 · two independent readings from the page images: no letter or mark different, only the break between 015 and 016; the doubtful places settled on fresh crops, the pages compared once more at reading speed · corrected: 49.10 (QUESTIONS.md) · pinned
 - 2026-12-24 · laxdaela-saga-011 · published · 53 units; drafted by one helper, reviewed by another in two passes against pp. 40–44; 152 new glossary forms; no LEXICON entry
+- 2026-12-24 · laxdaela-saga-012 · published · 45 units; drafted by one helper, reviewed by another in two passes against pp. 44–47; 108 new glossary forms; one LEXICON entry (lǫgfundum)

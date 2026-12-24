@@ -45,16 +45,16 @@
 | kalila-054 | The Lioness, the Horseman and the Jackal | de Sacy pp. 266–269 | established |
 | kalila-055 | The Ascetic and His Guest | de Sacy pp. 270–271 | established |
 | kalila-056 | The Traveller and the Goldsmith | de Sacy pp. 272–277 | established |
-| kalila-057 |  | de Sacy pp. 278–281 | todo |
-| kalila-058 |  | de Sacy pp. 282–286 | todo |
-| kalila-001 |  | de Sacy pp. 2–6 | todo |
-| kalila-002 |  | de Sacy pp. 7–11 | todo |
-| kalila-003 |  | de Sacy pp. 12–16 | todo |
-| kalila-004 |  | de Sacy pp. 17–21 | todo |
-| kalila-005 |  | de Sacy pp. 22–26 | todo |
-| kalila-006 |  | de Sacy pp. 27–31 | todo |
-| kalila-007 |  | de Sacy pp. 31–35 | todo |
-| kalila-008 |  | de Sacy pp. 36–40 | todo |
+| kalila-057 | The day’s wage, and what beauty and wit are worth | de Sacy pp. 278–281 | established |
+| kalila-058 | The king’s son made king, and the end of the book | de Sacy pp. 281–286 | established |
+| kalila-001 | The preface: Alexander in India | de Sacy pp. 2–7 | established |
+| kalila-002 | Dabshalīm’s tyranny, and the lark and the elephant | de Sacy pp. 7–12 | established |
+| kalila-003 | Baydabā before the king, and the sayings of the wise | de Sacy pp. 12–17 | established |
+| kalila-004 | Baydabā’s rebuke, his prison, and his robe of office | de Sacy pp. 17–22 | established |
+| kalila-005 | The king asks for a book of his own | de Sacy pp. 22–27 | established |
+| kalila-006 | The making of Kalīla and Dimna | de Sacy pp. 27–31 | established |
+| kalila-007 | Burzōy sent to India, and his Indian friend | de Sacy pp. 31–36 | established |
+| kalila-008 | The secret kept, the books copied, and Burzōy’s reward | de Sacy pp. 37–41 | established |
 | kalila-009 |  | de Sacy pp. 41–45 | todo |
 | kalila-010 |  | de Sacy pp. 45–49 | todo |
 | kalila-011 |  | de Sacy pp. 50–55 | todo |

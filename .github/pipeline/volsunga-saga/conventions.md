@@ -168,5 +168,11 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | steinþró | stone-coffin | stone coffin |
 | ofrhugi | man-of-daring | very daring man |
 | himintungl | heaven-stars | the lights of heaven |
+| sendifǫr | errand | errand |
+| lypting | raised-deck | raised deck at the stern |
+| frilla | mistress | mistress |
+| borgarhlið | castle-gate | castle gate |
+| frýjuorð | taunt-words | taunts |
+| aldrlag | life's-end | death |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

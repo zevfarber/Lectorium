@@ -18,10 +18,10 @@
 | prose-edda-12 | Thor’s goats and the giant in the forest | pp. 68–75 | published |
 | prose-edda-13 | The contests at Útgarðr | pp. 75–82 | published |
 | prose-edda-14 | Útgarða-Loki tells the truth | pp. 82–85 | published |
-| prose-edda-15 |  | pp. 85–89 | todo |
-| prose-edda-16 |  | pp. 89–94 | todo |
-| prose-edda-17 |  | pp. 95–99 | todo |
-| prose-edda-18 |  | pp. 100–107 | todo |
+| prose-edda-15 | Thor goes fishing for the Midgard Serpent | pp. 85–88 | established |
+| prose-edda-16 | The death of Baldr | pp. 88–94 | established |
+| prose-edda-17 | The binding of Loki and Ragnarøkr | pp. 94–104 | established |
+| prose-edda-18 | After Ragnarøkr, and the end of Gangleri’s visit | pp. 104–107 | established |
 | prose-edda-19 |  | pp. 108–113 | todo |
 | prose-edda-20 |  | pp. 114–119 | todo |
 | prose-edda-21 |  | pp. 120–129 | todo |

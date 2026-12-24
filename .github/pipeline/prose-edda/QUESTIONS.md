@@ -8,3 +8,5 @@
 - 2026-12-24 · prose-edda-11, 65.10: Freyju; or Freyju, — the upper dot is worn; read as a semicolon, not certain. Decided, nothing waits.
 - 2026-12-24 · prose-edda-09: the speeches of the wolf and the gods have no marks in the print; ‘ ’ added. Decided, nothing waits.
 - 2026-12-24 · prose-edda-13: 81.7 and 81.10, closing marks printed the wrong way round, set right; 76.16, a question mark after a statement, kept as printed; the units’ notes say so. Decided, nothing waits.
+- 2026-12-24 · prose-edda-17: misprints corrected: 97.26 Bræðr → Brœðr, 98.10 mönnnm → mönnum, 101.18 œsir → æsir; the units’ notes will say so. Decided, nothing waits.
+- 2026-12-24 · prose-edda-16, 89.17: a question with a full stop, and prose-edda-18, 106.22: fenrir with a small f, both kept as printed. Decided, nothing waits.

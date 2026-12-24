@@ -86,6 +86,9 @@ Record: `../text-sources.json`.
 | Tvídœgra, Fljótstunga, Áss, Sleðaáss, Grettishaf | left, in the nominative (the note explains) |
 | Reyðarfell, Hvítársíða, Hvítá | left, in the nominative (the note explains) |
 | Sunnmœrr, Háramarsey | left, in the nominative (the note explains) |
+| Kárr enn gamli | Kárr the Old |
+| Vindheimr | left, in the nominative (the note explains) |
+| Jǫkulsnautr | Jǫkulsnautr (a sword; left, the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -171,4 +174,6 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | kaupmenn | merchants | merchants (the travellers on a trading ship) |
 | skipverjar, skipmenn | the-crew, the-ship-men | the crew |
 | leysa sínar hendr | loose his hands | do what he owes |
+| haugbúi | mound-dweller | mound-dweller |
+| sax | short-sword | short sword |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

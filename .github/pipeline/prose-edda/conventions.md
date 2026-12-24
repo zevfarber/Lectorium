@@ -34,6 +34,7 @@ Part 08: Freyr, Freyja, Týr, Bragi, Iðunn, Heimdallr, Höðr, Víðarr, Áli /
 Part 09: Midgard Serpent (Miðgarðsormr), Hel. Angrboða, Jörmungandr, Éljúðnir, Ganglati, Ganglöt, the fetters Lœðingr, Drómi and Gleipnir (nominative in `l` and `i`), Gelgja, Gjöll, Þviti, Ámsvartnir, Lyngvi, Svartálfaheimr, Skírnir, the river Ván stay. Hel's belongings with a meaning are translated (Hunger, Famine, Falling Peril, Sickbed, Gleaming Bale).
 Part 10: Freyja, Freyr, Gefjun and the other goddesses stay in Norse (Sága, Eir, Fulla, Sjöfn, Lofn, Vár, Vör, Syn, Hlín, Snotra, Gná), Frigg, Sun and Earth in English form; the note gives the word High derives from each name. The valkyries' names stay, and Hnoss, Óðr, Fensalir, Sökkvabekkr, Brísingamen, Vanadís, Hófvarpnir, Hamskerpir, Garðrofa, Gymir, Aurboða, Gerðr, Beli, Barrey, Andhrímnir, Eldhrímnir, Sæhrímnir, Geri, Freki, Huginn, Muninn. Herjaföðr: Father of Armies in `i`; Hrafnaguð: the Raven God.
 Part 11: Heiðrún, Læraðr, Eikþyrnir, the rivers, Skíðblaðnir, Naglfar, Hábrók, Garmr, Svaðilfari, Sleipnir, Ívaldi and Loki Laufeyjarson (`l` Laufey's-son) stay. The builder (smiðr) is “the smith” in `l`, “the builder” in `i`; the text gives him no name.
+Part 12: Driving Thor and Thor of the Æsir as before; Þjálfi, Röskva, Skrýmir, Útgarðr and Útgarða-Loki stay (Útgarða-Loki is not the Loki who travels with Thor). Third's story is told in the past in `i`, though the Norse moves between past and present.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -132,3 +133,13 @@ Part 11: Heiðrún, Læraðr, Eikþyrnir, the rivers, Skíðblaðnir, Naglfar, H
 | af kaupinu | off the bargain | lose his payment |
 | berja tröll | beat trolls | fight trolls |
 | svá njóta trú minnar | so may-I-enjoy my faith | by my faith |
+| hafrstaka | goat-skin | goatskin |
+| ótta | last-part-of-night | last hours before day |
+| hjón, hjún | household | household, people |
+| náttverðr, nótturðr | supper | supper |
+| at öðrum kosti | by the-other choice | otherwise |
+| afhús | off-house | side room |
+| nestbaggi | food-bag | bag of food |
+| verða bilt | become failing | heart fails |
+| hamarsmuðr | hammer's-face | face of the hammer |
+| kögursveinn | baby-in-wrappings | little baby |

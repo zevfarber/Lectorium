@@ -153,3 +153,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | airrí | under-king | under-king |
 | mairg | woe | it is an evil thing / woe |
 | mac n-Usnig | the sons of-Usnech | the sons of Usnech |
+| gérmenma | sharp-thought | sharp thought |
+| popa | master | father (Súaltach); old friend (to Láeg) |
+| id | ring | ring |
+| coirthe | pillar-stone | standing stone |
+| bandáil, comdáil, herus | woman-tryst, meeting, tryst | tryst, meeting |

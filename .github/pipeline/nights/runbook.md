@@ -10,10 +10,9 @@ nights the site actually serves. Two jobs, one firing each; step 0 chooses.
 
 ## 0. Which job this run does
 
-**Hold, 2026-12-24.** Volumes 1 and 2 are transcribed and published to the end (Night 536, p. 1609 of the
-archive). Volumes 3 and 4 wait for the owner's answer about the rights of their scans (see `QUESTIONS.md`).
-Until that is answered: if `--next` prints nothing, stop, commit nothing, and do **not** write `DONE`,
-because the work is not finished. Remove this paragraph when the scans of volume 3 are in the repository.
+**State, 2026-12-24.** Volumes 1 and 2 are transcribed and published (to Night 536, archive p. 1609).
+Volumes 3 and 4 are in `source/` since today: the next page to transcribe is **PDF 1634** (vol. 3 p. 3).
+The work ends with volume 4 (PDF 3026). An empty answer from `--next` does not mean the work is finished.
 
 Changed 2026-09-18. Transcription alone builds an archive nobody can read, and at eight pages a
 run the unreadable backlog grew faster than anyone would ever clear it. The owner's rule now: the
@@ -59,8 +58,21 @@ so. Nothing here needs the owner, and the ratio needs no tuning.
      archive name and `pages` field from the first and last real page, and say in the LOG which
      pages were skipped. The page join across a missing page will not read as one sentence; that
      is expected — note it, do not hunt for a lost line.
-   - Volume 2 ends at PDF 1631. If Y = 1631, the Nights are done as far as the scans go: create
-     the empty marker `DONE`, append a LOG line, commit, push, stop.
+   - **A batch never crosses the end of volume 2 or volume 3 either.** Volume 2 ends at PDF 1631 and
+     volume 3's text starts at **PDF 1634**; volume 3 ends at PDF 2294 and volume 4's text starts at
+     **PDF 2297**. The two half-title leaves between them are never transcribed.
+   - **Volume 4 ends at PDF 3026.** The story ends on PDF 3025 (vol. 4 p. 731); PDF 3026 (p. 732, headed
+     خاتمة الطبع) is the printer's colophon: transcribe it, but it belongs to no night, so add its
+     first line to `NOT_STORY` in `tools/nights_index.py`. If Y = 3026 there is nothing left to
+     transcribe. Create the empty marker `DONE` only when Night 1001 (label on PDF 3021) is
+     **published** too: `--next` never offers the last night, because no later label follows it, so
+     publish it by hand first. Then `DONE`, a LOG line, commit, push, stop.
+
+   **Volumes 3 and 4: page numbers.** Volume 3's page *n* is archived as page 1609 + *n*, volume 4's as
+   2272 + *n*; printed = PDF − 22 still holds everywhere. `header_number()` in `tools/pagemap.py` gives
+   the number the page itself should show. Five pages carry a wrong number in print
+   (`header_misprints` in `pagemap.json`): vol. 3 pp. 206, 229, 381, and vol. 4 pp. 727–728, whose
+   numbers are exchanged while the text runs on correctly.
 
    **Volume 2's page numbers.** Archive page numbers carry on from volume 1: a volume-2 page
    whose own header reads *n* is archived as page 910 + *n* (refs `P915L01` for its p. 5), and
@@ -97,8 +109,8 @@ draft is empty — the correction agents then transcribe from the crops alone. T
 more attention, not correctness.
 
 The scan is split into 50-page chunks in `source/`: `calcutta2-vol1-p<A>-<B>.pdf` and, for
-volume 2, `calcutta2-vol2-p<A>-<B>.pdf` hold absolute PDF pages A–B (volume 2's numbering
-continues volume 1's: its chunks start at 933). Pass `--offset A-1` so output folders carry absolute page numbers. A batch that straddles two
+the other volumes, `calcutta2-vol2-…`, `-vol3-…` and `-vol4-p<A>-<B>.pdf` hold absolute PDF pages A–B (the
+numbering runs on: volume 2 starts at 933, volume 3 at 1632, volume 4 at 2295). Pass `--offset A-1` so output folders carry absolute page numbers. A batch that straddles two
 chunks is run as two calls into the same `--out` folder.
 
     python3 tools/nights_ocr.py --pdf source/calcutta2-vol1-p001-050.pdf --pages 31-38 --offset 0 \

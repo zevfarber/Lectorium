@@ -805,3 +805,17 @@ to front and scanned three spreads twice; it was re-ordered into reading order, 
   missing page (as a WARN); `apply_verdicts.py` skips excluded pages and writes the vol. 2 edition
   and scan; `vision_draft.py` reads both volumes' chunks and never sends an excluded page.
 - At eight pages a transcribing run, volume 2 is about 87 transcribing runs.
+
+## Volumes 3 and 4 — connected 2026-12-24
+
+Halle copy, files from archive.org alf-lila-w-lila-calactta2-alwan01; details in `source/pagemap.json`, rights in
+`../text-sources.json`.
+
+| volume | text, PDF pages | printed pp. | archive pp. | left out |
+|---|---|---|---|---|
+| 3 (1840) | 1634–2294 | 3–663 | 1612–2272 | PDF 1632–1633, half-title |
+| 4 (1842) | 2297–3026 | 3–732 (732 = colophon) | 2275–3004 | PDF 2295–2296, half-title |
+
+- Printed = PDF − 22 still holds. Next batch: PDF 1634–1641. 1,391 pages, about 174 transcribing runs of eight pages.
+- Eleven pages missing from volume 2 are in `source/calcutta2-vol2-supplement.pdf`, still to be transcribed and
+  joined (`QUESTIONS.md`, 2026-12-24).

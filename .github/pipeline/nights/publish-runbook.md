@@ -257,3 +257,20 @@ already has a note), and start the next unit at the first line after the missing
 if that is where the page begins. There are no lines to put in `omit.json` (the archive has none),
 no `gap` field, no `gaps.json` entry and no `advisory`. `check_slice.py` gates exactly as usual,
 because the archive simply has no lines there. Say in the LOG which page is missing.
+
+## Volumes 3 and 4 (from 2026-12-24)
+
+Archive pages 1610–2272 are volume 3 (Calcutta **1840**, printed page = archive page − 1609); pages 2273–3004
+are volume 4 (Calcutta **1842**, printed page = archive page − 2272). In `source` name the volume, its own
+year and its own printed pages. The scan is the copy of the Deutsche Morgenländische Gesellschaft in Halle,
+with the files taken from archive.org alf-lila-w-lila-calactta2-alwan01.
+
+**The opening of each volume stands before its first night label, and the index gives it to no night.**
+- Volume 3: p. 3 and the upper part of p. 4 (P1612–P1613) are a preface by the editors; then, under the heading
+  قالت بلغني, the tale of Sindbad begins and runs to a dawn formula at the foot of p. 4. The label of Night 537
+  is the first line of p. 5 (P1614L01). `--next` offers Night 537 from there, which would lose the start of the
+  tale. Publish the start together with Night 537: begin at the heading on p. 4, say so in a note, and leave the
+  preface out, with a line in `QUESTIONS.md`.
+- Volume 4 is the same: a new tale opens on p. 3 (P2275), and the label of Night 779 stands on p. 4 (P2276). When
+  volume 3's last pages are archived, add its closing lines to `NOT_STORY` in `tools/nights_index.py`, as was done
+  for P1609L15, so that Night 778 ends where its story ends.

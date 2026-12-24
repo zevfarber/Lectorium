@@ -147,5 +147,13 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | hamr | shape | shape |
 | hásæti | high-seat | high seat |
 | skǫrungr (a woman) | outstanding-person | fine and strong-minded woman |
+| vígtǫnn | war-tooth | tusk |
+| góðr tími | good time | good luck |
+| gálgi, gálgatré | gallows, gallows-tree | gallows |
+| øxarhamarr | axe-hammer | the back of an axe |
+| níðingsverk | villain's-deed | shameful deed |
+| skothríð | shooting-storm | storm of arrows and spears |
+| ófriðr | unpeace | war |
+| sætt | settlement | settlement |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

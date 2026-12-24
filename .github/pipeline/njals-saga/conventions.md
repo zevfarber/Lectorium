@@ -64,6 +64,13 @@ Record: `../text-sources.json`.
 | Uni enn óborni | Uni the Unborn |
 | Hámundr halti | Hámundr the Lame |
 | Hlíðarendi, Fljótshlíð, Gunnarsholt, Sandhólaferja, Reykjardalr | as in the Norse |
+| lǫgmaðr | man of law |
+| Þorgeirr gollnir | Þorgeirr Gollnir (meaning unknown) |
+| Áskell enn ómálgi | Áskell the Unspeaking (`l`); Áskell the Silent (`i`) |
+| Þorleifr krákr | Þorleifr Raven |
+| Þorgrímr enn mikli | Þorgrímr the Big |
+| Holta-Þórir, Skorargeirr, Bergþórshváll, Landeyjar, Þórólfsfell, Markarfljót | as in the Norse |
+| fjárheimta | money-claim (`l`); claim for money (`i`) |
 | segja skilit við | declare (it) parted with (`l`); declare oneself (her) divorced from (`i`) |
 | nefna vátta | name witnesses |
 | Lǫgberg | Lǫgberg (`l`); the Law Rock (`i`) |

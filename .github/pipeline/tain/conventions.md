@@ -403,3 +403,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | diburgun (with stones) | throwing | throwing (shooting, with weapons and slings) |
 | Cú rúi, gen. Chonruí; Amairgin / Amargin; Cruthni | Cú Rúi; Amargin; the-Cruthin | Cú Rúi; Amargin; the Cruthin |
 | scuir; miḟurtacht | stop!; harm-help | stop!; the reverse of help |
+| Sírrobud Sualtaim | the-Long-Warning of-Súaltaim | the Long Warning of Súaltaim |
+| Fir gontair, mna berdair, bæ aegdair, a Ultu | men are-struck-down, women are-carried-off, cows are-driven, O Ulstermen | Men are being struck down, women borne off, cows driven away, you men of Ulster! |
+| ba leór leis | was enough with-him | what would content him |
+| lecc na n-gíall | the-flagstone of-the hostages | the Stone of the Hostages |
+| stúaga urchuill (uncertain) | hoops of-hindrance | hoops of hindrance |
+| dunadgnuis; tulmong | fort-face; forehead-hair | wide face; forelock (of the earth, the world) |
+| Findchad Fer bend uma | Findchad Man of-Horns of-bronze | Findchad, the Man with Horns of Bronze |

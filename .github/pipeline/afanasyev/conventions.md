@@ -246,3 +246,5 @@ House renderings added 2026-12-24 (no. 16 of Part V, second telling): матро
 House renderings added 2026-12-24 (no. 19 of Part V): Шемякинъ судъ "Shemyaka’s Judgment"; праведный судія "the righteous judge"; убогой "the poor brother"; извощикъ "carrier"; лубочная сказка "chapbook tale".
 
 House renderings added 2026-12-24 (no. 29 of Part V): Твоя воля! "As you will!"; грозное слово "a dreadful word"; изгубить "do away with"; мужичка "a peasant"; уборы "robes".
+
+House renderings added 2026-12-24 (no. 30 of Part V): Разсказы о мертвецахъ "Stories of Dead Men (first story)" and so on to the fifth; лежа̀ка "lie-abed"; попрядухи "spinning party", "spinners"; саванъ "shroud".

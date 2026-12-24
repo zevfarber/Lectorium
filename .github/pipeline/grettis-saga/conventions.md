@@ -85,6 +85,7 @@ Record: `../text-sources.json`.
 | Miðfirðingar, Víðdœlar | Miðfjǫrðr-men, Víðidalr-men (`l`), men from Miðfjǫrðr, from Víðidalr (`i`) |
 | Tvídœgra, Fljótstunga, Áss, Sleðaáss, Grettishaf | left, in the nominative (the note explains) |
 | Reyðarfell, Hvítársíða, Hvítá | left, in the nominative (the note explains) |
+| Sunnmœrr, Háramarsey | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -168,4 +169,6 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | réttr | storm-drift | being driven by a storm |
 | austr | bailing | bailing |
 | kaupmenn | merchants | merchants (the travellers on a trading ship) |
+| skipverjar, skipmenn | the-crew, the-ship-men | the crew |
+| leysa sínar hendr | loose his hands | do what he owes |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

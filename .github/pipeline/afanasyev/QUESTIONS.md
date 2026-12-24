@@ -621,3 +621,8 @@
 - «дороги на лежняхъ» (p. 33) is printed without a space, «дорогина»; the space is supplied in the source file, not in emend.json. The reviewer may prefer it there.
 - Kept as printed: «плетей?»» (p. 29); «Слушаю-съ! отвѣчаетъ Иванъ, то̀тчасъ» (p. 28); «прикажите» for «прикажете» (p. 27); «осѣдланаго» with one н (p. 29); «лѣзитъ» (p. 30); то́тчасъ once with an acute, once with a grave; «с..... сынъ» with five points (p. 34).
 - English titles “The Thief (first, second, third telling)” are provisional.
+
+## 2026-12-24 · vor-a (no. 6, first telling) published
+- For the voice, when audio resumes: `say` loses the printed accents, so listen for уса́ (4–7), работа́ть (11), на́ сторону (25), замка́ми (39), плачу́ (40), замко́в (45), на́ спину (65). барской, любимой, ощипанной, всякой, керженской keep their folk endings.
+- «прикажите» (11) is read as прикажете, with the question; the text keeps the print.
+- Not confirmed: the stress of плугатарь and рогозинный. General knowledge, not looked up in the review: serfdom (9), the Old Believers, their preceptors and the anathema (54, 73).

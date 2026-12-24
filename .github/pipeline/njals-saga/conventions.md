@@ -350,6 +350,12 @@ Record: `../text-sources.json`.
 | Ǫngulseyjar, Bretland | Anglesey; Bretland (`l`), Wales (`i`) |
 | merkismaðr | banner-man (`l`); standard-bearer (`i`) |
 | hrakning | ill-treatment |
+| skapdeildarmaðr | man of even temper |
+| vel til e-s (vera) | be well to (`l`); be kind, friendly to (`i`) |
+| anddyri | porch |
+| belgr (rauðr, grár) | skin (red, grey) |
+| leggja verst til e-s | lay worst to (`l`); speak worst of (`i`) |
+| Eyrar, Dyrhólmar, Mýdalr | as in the Norse; explained in the note |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

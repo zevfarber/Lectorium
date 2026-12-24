@@ -64,3 +64,4 @@
 - 2026-12-24 · njals-saga-050 · published · 55 units, 51 new forms · chapter 88, second half · reviewed in two passes by one helper, not the drafter: small corrections, mostly in the notes (review.md) · validator PASS · no audio (paused)
 - 2026-12-24 · njals-saga-051 · published · 66 units, 59 new forms · chapter 89 · reviewed in two passes by one helper, not the drafter: small corrections (review.md) · validator PASS · no audio (paused)
 - 2026-12-24 · njals-saga-053 · the correction at 212.4 (Skarpheðin → Skarpheðinn) taken back: the printed accusative goes with impersonal bera at · text pinned again (QUESTIONS.md)
+- 2026-12-24 · njals-saga-052 · published · 65 units, 72 new forms · chapters 90–91 · read by two reviewers in turn, neither the drafter; the first one's record was refused by the permission system and nothing was published then; the second read the whole part again in two passes: small corrections (review.md) · validator PASS · no audio (paused)

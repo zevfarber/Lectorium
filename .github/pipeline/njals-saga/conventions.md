@@ -225,6 +225,16 @@ Record: `../text-sources.json`.
 | hestaat / hestavíg | horse-fight |
 | gipta | luck (`l`); good luck (`i`) |
 | seinþreyttr til vandræða | slow-provoked to troubles (`l`); slow to be drawn into trouble (`i`) |
+| Óláfr pái | Óláfr Peacock (`l`); Óláfr the Peacock (`i`) |
+| Sigurðr svínhǫfði | Sigurðr Swine-Head |
+| Úlfr Uggason | Úlfr Uggi's-son (`l`); Úlfr Uggason (`i`) |
+| Knafahólar | as in the Norse |
+| hestastafr | horse-staff |
+| keyra (hest) | drive (a horse) |
+| hávaðamaðr | man-of-loud-ways (`l`); noisy, quarrelsome man (`i`) |
+| sitja fyrir / fyrirsát | sit before, fore-sitting (`l`); lie in wait, ambush (`i`) |
+| austmaðr | east-man (`l`); Norwegian (`i`) |
+| varr um sik | wary about himself (`l`); on his guard (`i`) |
 | Heiðabœr, Þrándheimr | as in the Norse; today's names in the note |
 | Norðrlǫnd | the North-lands (`l`); the northern countries (`i`) |
 | tígnarklæði | clothes-of-rank (`l`); fine clothes (`i`) |

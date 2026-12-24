@@ -809,3 +809,5 @@
 - 2026-12-24 · kupecheskaya-doch-i-sluzhanka-2, decided meanwhile: похрани, похранилъ, схранена are taken as (по/с)хоронить ‘bury’, not хранить ‘keep’; «въ-живи» as въ живыхъ; «въ по́ля» as the singular поле; «въ золоти водилъ» as dressing her in gold.
 
 - 2026-12-24 · sosvatannye-deti (no. 49), decided meanwhile: the riddles are explained in the notes as our own reading (sea = milk, moon = loaf, stars = eggs; spring and winter = grass and hay); the print does not explain them.
+
+- 2026-12-24 · doka-na-doku (no. 50), provisional: the English title “One Master Against Another” (дока is a master of his trade, in Dahl at times a wizard); «чѣмъ будетъ сухари грызть» is taken as impersonal, ‘what will there be to gnaw rusks with’.

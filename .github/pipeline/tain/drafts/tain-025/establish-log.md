@@ -25,3 +25,6 @@ The settler looked again on the page images at the text of pp. 275, 277 (to line
 
 Speech marks are ours. Every change of speaker compared with Windisch's German (OCR text). 7 → ocus and .i. → idón; ocus and agus otherwise as printed.
 (LL. p. …), (St. p. …), (||), raised numbers, section, paragraph and stanza numbers and running heads left out. Paragraphs as printed.
+
+## Correction at the review (24 Dec 2026)
+- 293.17–295.2: our closing speech mark moved from after “láech anaill.” to after “dom ḟuapairt,”: Windisch's German gives “ar ba messu … láech anaill” to the teller. No letter changed; re-pinned.

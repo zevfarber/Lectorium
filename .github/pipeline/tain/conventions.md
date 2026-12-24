@@ -264,3 +264,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ubullchless, foenchless, tétchless, rothchless | apple-feat, slant-feat, rope-feat, wheel-feat | apple-feat, slanted shield-feat, rope-feat, wheel-feat |
 | ích n-errid | salmon-leap of-a-chariot-warrior | hero’s salmon-leap |
 | ic folmaisi gona | at attempting of-wounding | trying to kill |
+| command, caratrad, comaltas, cairdes | fellowship, friendship, fosterage, alliance | fellowship, friendship, fosterage, alliance |
+| mallacht a chommaind … fair | a-curse of-his fellowship … on-him | the curse of his fellowship … be on him |
+| gaibes láim for a chuit | takes a-hand on his share | has a hand in serving his food |
+| atáthar ag a rádha fri | they-are at its saying to | they are telling |

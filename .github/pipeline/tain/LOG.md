@@ -53,3 +53,4 @@
 - 2026-12-24 · tain-027 established (pp. 323–337, lines 2341–2429) · two blind readings compared by script; the open places settled on the page images; the part ends on p. 337 (parts.json corrected); two doubled words left out; one difference between the readings settled (327.3); 0 unsure.
 - 2026-12-24 · tain-023 published (55 units, 128 new forms) · reviewed by one helper, two passes; 2 imprecise units, 2 notes and 2 glossary entries corrected; validator PASS; no audio.
 - 2026-12-24 · tain-024 published (47 units, 111 new forms) · reviewed by one helper, two passes; 1 wrong and 4 imprecise places corrected; validator PASS; no audio.
+- 2026-12-24 · tain-025 published (115 units, 308 new forms) · reviewed by one helper, two passes; one speech mark moved and the text re-pinned; 1 wrong and 6 imprecise places corrected; validator PASS; no audio.

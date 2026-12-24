@@ -47,6 +47,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Auðun illskælda | Auðun the Bad Poet |
 | Þorbjǫrn hornklofi | Þorbjǫrn Hornklofi (sense unexplained) |
 | Bárðr hvíti, Bárðr sterki | Bárðr the White, Bárðr the Strong |
+| Þórir haklangr | Þórir Long-Chin |
+| Kjǫtvi enn auðgi | Kjǫtvi the Rich |
+| Hafrsfirði | Hafrsfjǫrðr |
+| Ǫgðum | Agðir |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -97,3 +101,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | vitja ráðs | see-to match | complete the marriage |
 | konungssýsla | king's-stewardship | the king's business |
 | þeir X báðir | they-and-X both | he and X; and X with him |
+| leiðangr | levy | levy |
+| stafn / sǫx | stem / the-bows | stem / bows |
+| stafnbúi, frambyggi | stem-dweller, bow-dweller | man of the stem, stationed forward |
+| skipstjórnarmaðr | ship-steering-man | ship's captain |
+| umbúnaðr | laying-out | laying out of the dead |
+| merkismaðr | man-of-mark | distinguished man (but also “banner-man”) |
+| kvánfang, gjaforð | marriage, match | wife, match |
+| frillusonr | concubine's-son | concubine's son |
+| aðalborinn / arfborinn | noble-born / inheritance-born | of lawful birth / born to inherit |
+| dual (vit, þit) | we-two, you-two | we, you (two) |

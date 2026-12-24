@@ -4938,3 +4938,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not looked up again by the reviewer: sanābik in Johnson, the bridal procession in Lane.
 - Glossary, older entry put right: ولدها no longer begins with 'and'.
 - Nothing waits on the owner. Night 516 (P1562L13) is next.
+
+## Night 516 (P1562L13–P1565L14, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- **Archive corrected, two misreadings:** P1557L20 and P1561L07 علي are على on the scan (510 ppi). Both have the small upright stroke inside the last letter that this type gives to على, the same as in على ظهرها on the next line (P1557L21); the mark under the letter is a blot in the first and one stray speck in the second. The published Nights 513 and 515 now read عَلَى, and their two notes on the dots are taken out.
+- Misprints corrected (emend.json, 5): P1563L05 شمسه, P1564L05 لملك, P1564L10 قسألوا, P1565L08 اموالتا, P1565L13 وفقتله. Zoomed, except لملك, which was read at 170 ppi only.
+- The names Jawhar Taknī and Kafīd: the print gives no vowels and no source was found or searched for; the notes say the vowels are ours.
+- Our readings: ḥubbi ibnihi (unit 29) as the son's love for Shamsa, with the other reading in the note; the loose sentence yaʾtū ibnahu … bi-mā (unit 20) by its sense.
+- Read once against the page images. Not looked up again by the reviewer: Qurʾān 36:78, and sanṭīr in Johnson and Lane.
+- Nothing waits on the owner. Night 517 (P1565L15) is next.

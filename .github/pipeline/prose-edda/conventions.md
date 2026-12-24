@@ -35,6 +35,7 @@ Part 09: Midgard Serpent (Miðgarðsormr), Hel. Angrboða, Jörmungandr, Éljú�
 Part 10: Freyja, Freyr, Gefjun and the other goddesses stay in Norse (Sága, Eir, Fulla, Sjöfn, Lofn, Vár, Vör, Syn, Hlín, Snotra, Gná), Frigg, Sun and Earth in English form; the note gives the word High derives from each name. The valkyries' names stay, and Hnoss, Óðr, Fensalir, Sökkvabekkr, Brísingamen, Vanadís, Hófvarpnir, Hamskerpir, Garðrofa, Gymir, Aurboða, Gerðr, Beli, Barrey, Andhrímnir, Eldhrímnir, Sæhrímnir, Geri, Freki, Huginn, Muninn. Herjaföðr: Father of Armies in `i`; Hrafnaguð: the Raven God.
 Part 11: Heiðrún, Læraðr, Eikþyrnir, the rivers, Skíðblaðnir, Naglfar, Hábrók, Garmr, Svaðilfari, Sleipnir, Ívaldi and Loki Laufeyjarson (`l` Laufey's-son) stay. The builder (smiðr) is “the smith” in `l`, “the builder” in `i`; the text gives him no name.
 Part 12: Driving Thor and Thor of the Æsir as before; Þjálfi, Röskva, Skrýmir, Útgarðr and Útgarða-Loki stay (Útgarða-Loki is not the Loki who travels with Thor). Third's story is told in the past in `i`, though the Norse moves between past and present.
+Part 13: Logi, Hugi and Elli stay in `l` and `i`; what the words mean (flame, thought, old age) stands only in the glossary, because the story explains it in part 14. Útgarða-Loki stays.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -143,3 +144,14 @@ Part 12: Driving Thor and Thor of the Æsir as before; Þjálfi, Röskva, Skrým
 | verða bilt | become failing | heart fails |
 | hamarsmuðr | hammer's-face | face of the hammer |
 | kögursveinn | baby-in-wrappings | little baby |
+| íþrótt | accomplishment | skill |
+| sveinstauli | boy-stripling | little fellow |
+| skeið | stretch | race, track |
+| láta leikinn | let the game | lose the game |
+| kólfskot | bolt-shot | bolt-shot |
+| skutilsveinn | cup-bearer | cup-bearer |
+| vítishorn | penalty-horn | penalty horn |
+| drykkr (at the horn) | drink | draught |
+| erendi (at the horn) | breath | breath |
+| beranda borð | carrying rim | could be carried without spilling |
+| taka fang við | take hold with | wrestle with |

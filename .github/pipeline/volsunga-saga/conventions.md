@@ -126,5 +126,8 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | harmtǫlur | grief-speeches | cries of grief |
 | goða reiði | gods' wrath | the anger of the gods |
 | hamingja | fortune | luck |
+| meintregi | pain-grief | sorrow |
+| hollvinr lofða | loyal-friend of-men | the loyal friend of warriors |
+| Sigurðarkviða | Sigurðr's-lay | the Lay of Sigurðr |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

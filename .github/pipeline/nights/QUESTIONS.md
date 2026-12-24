@@ -4927,3 +4927,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 27:16 and 37:60 were looked up by the drafter; the reviewer knew the verses but did not look them up again.
 - Glossary, older entries put right: intashara was called Form VII in four entries (فانتشر, وانتشرت, وانتشرله, انتشرت); it is Form VIII.
 - Nothing waits on the owner. Night 515 (P1560L13) is next.
+
+## Night 515 (P1560L13–P1562L12, drafted and reviewed 2026-12-24 by two helpers, unattended)
+
+- No misprint corrected.
+- Read once against the page images at 170 ppi. Zoomed at 510 ppi: the two lines of verse, على (P1561L07) and قاسياه (P1561L03).
+- P1561L07: the archive has علي. The last letter has the small stroke of the print's usual على, with one dot or speck under it; the note says so. For the archive's keeper: probably على.
+- The verse is as printed, with annahu, and no vowel under the j of سَجيَّةً (note). The metre, kāmil, was scanned again on the first line only. The draft said the couplet stands in Nights 24 and 205; Night 24 has only its first line, and the note now says so.
+- 'The story steps back here' (P1562L02) is our reading of the order of events: the palace is said to be finished, and then the hiding of the dress in its foundations is told.
+- Not looked up again by the reviewer: sanābik in Johnson, the bridal procession in Lane.
+- Glossary, older entry put right: ولدها no longer begins with 'and'.
+- Nothing waits on the owner. Night 516 (P1562L13) is next.

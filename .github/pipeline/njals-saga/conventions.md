@@ -346,6 +346,10 @@ Record: `../text-sources.json`.
 | búlki | the cargo |
 | Mǫrðr órœkja | Mǫrðr Careless (`l`); Mǫrðr the Careless (`i`) |
 | Hrappstaðir, Gautavík, Berufjǫrðr | as in the Norse |
+| Langey, Saltíri, Kola | as in the Norse; Kintyre, Coll in the note |
+| Ǫngulseyjar, Bretland | Anglesey; Bretland (`l`), Wales (`i`) |
+| merkismaðr | banner-man (`l`); standard-bearer (`i`) |
+| hrakning | ill-treatment |
 | mágsemð | in-law-ship (`l`); being a son-in-law (`i`) |
 | illmenni | evil-man (`l`); bad man (`i`) |
 | segja til e-s | say to (`l`); inform on (`i`) |

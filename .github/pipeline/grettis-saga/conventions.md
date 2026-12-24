@@ -69,6 +69,12 @@ Record: `../text-sources.json`.
 | Víkrmenn | the-Vík-men (`l`), the men of Vík (`i`) |
 | Trékyllir | Tree-Sack (a ship) |
 | Rifsker, Gjǫgr, Hóll, Bjarnarfjǫrðr, Ófeigsfjǫrðr, Rosmhvalanes, Kambr, Øxarfjǫrðr | left, in the nominative (the note explains) |
+| Þorkell krafla | Þorkell Krafla (left; the note explains) |
+| Þorgrímr Kárnsárgoði | Þorgrímr the-goði-of-Kárnsá (`l`), Þorgrímr, the goði of Kárnsá (`i`) |
+| Ingimundr enn gamli | Ingimundr the Old |
+| Ketill raumr | Ketill Raumr (left; its sense is uncertain) |
+| Vatnsdœlir | the-Vatnsdalr-people (`l`), the people of Vatnsdalr (`i`) |
+| Bjarg, Ásmundargnúpr, Þingeyrasveit, Húnavatn, Vatnsdalr, Mársstaðir, Kárnsá, Lœkjamót | left, in the nominative (the note explains) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, Hǫrðaland, Hafrsfjǫrðr, Barreyjar); Suðreyjar is “the Hebrides” in `i`.
@@ -128,4 +134,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | lǫgsaga | law-speaking | the lawspeaker's office |
 | ógildr | un-paid-for | no compensation is to be paid for him |
 | fjǫrráð | life-plot | plot against his life |
+| búsýslumaðr | farm-work-man | man for running a farm |
+| kvennkostr | woman-choice | match |
+| fararefni | travel-means | means to travel |
+| útkváma | out-coming | coming to Iceland |
+| prímsignaz | prime-sign-oneself | have oneself marked with the sign of the cross |
 | skorþo skær | the-horse of-the-ship-prop | the horse of the prop (note: a ship) |

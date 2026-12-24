@@ -350,3 +350,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | lomthru | bare-doomed | utterly doomed |
 | comall ṅ-gáith (uncertain) | fulfilment of-the-wise | fulfilment of the wise |
 | leborscíath | long-shield | long shield |
+| cluchi inn átha | the-game of-the ford | the game of the ford |
+| ba sé dlús n-imaric daronsatar | was it the-closeness of-fighting they-made | they fought at such close quarters |
+| do thetarrachtain a chind do bualad | to reach his head to strike | trying to get at his head, to strike it |
+| a ṡiriti ṡiabarthi bic | O sprite bewitched little | you bewitched little sprite |
+| colg dét | sword of-teeth | tooth-hilted sword |
+| fuathbróic; muadchloich | apron; noble-stone | apron; noble stone |

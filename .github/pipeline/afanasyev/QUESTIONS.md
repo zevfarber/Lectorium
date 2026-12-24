@@ -680,3 +680,7 @@
 ## 2026-12-24 · batrak-2 (no. 9, part 2) published
 - Uncertain: in the footnote’s variant, whether «поминай, какъ звали» is said of the merchant and his wife (so the note, 39) or of the hired man.
 - General knowledge, not looked up: devils in mill pools (3).
+
+## 2026-12-24 · durachok (no. 10) published
+- Uncertain: the о of «вотъ» (p. 47), clogged; веселка said весёлка (Ushakov) or весе́лка (Dahl).
+- General knowledge, not looked up: Karp as a peasant name, the wedding crowns, the verst posts, the place of Chorny Yar.

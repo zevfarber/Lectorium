@@ -16,3 +16,4 @@
 - 2026-12-24 · volsunga-saga-09 · published · chapters 14–16, pp. 173–176 · 57 units, 203 new glossary forms · two review passes, both by one helper, not the drafter: all corrections minor · PASS · no audio (paused)
 - 2026-12-24 · volsunga-saga-10 · published · chapter 17, pp. 176–178 · 32 units, 106 new glossary forms · two review passes, both by one helper, not the drafter: all corrections minor · PASS · no audio (paused)
 - 2026-12-24 · volsunga-saga-11 · published · chapter 18, pp. 178–181 · 44 units, 143 new glossary forms · two review passes, both by one helper, not the drafter: one middle (a glossary entry and its note), the rest minor · PASS · no audio (paused)
+- 2026-12-24 · volsunga-saga-12 · published · chapter 19, pp. 181–183 · 29 units, 90 new glossary forms · two review passes, both by one helper, not the drafter: all corrections minor · PASS · no audio (paused)

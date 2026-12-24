@@ -84,5 +84,9 @@ Wagnerian forms. Where the Poetic Edda in this library has the poem behind a cha
 | gǫfugt dýr | noble beast | the noble beast |
 | fjǫrbrot | life-breakings | death throes |
 | Hel | Hel | Hel |
+| Hindarfjall | Hindarfjall | Hindarfjall |
+| igða | nuthatch | small bird |
+| fuglarǫdd | bird-speech | the speech of birds |
+| herbergi (Fáfnir's) | dwelling | dwelling |
 
 A gap in the print is "…" in all three lines, and the note tells the reader what is lost.

@@ -70,6 +70,12 @@ Kept: -om and -o endings, i for j (sitia, miǫk), -z middles, er / es as printed
 | heill at sverða svipon | omens at the swinging of-swords | signs of luck when swords swing |
 | Hnikarr, Fengr, Fiǫlnir; Huginn; Gramr | as in the Norse, nominative | the same |
 | ship kennings (seglvigg, vágmarr, sætré, hlunnvigg) | sail-steed, wave-horse, sea-tree, roller-steed | the picture kept (the note explains) |
+| ið gialla gull ok ið glóðrauða fé, þér verða þeir baugar at bana (B. 9, 20) | the ringing gold and the ember-red treasure, to-you become those rings to death | the ringing gold and the treasure as red as embers, those rings will be the death of you |
+| allz þik fróðan kveða ok vel mart vita (B. 12, 14) | since you wise they-call and well much to-know | since people say that you are wise and know a great deal |
+| fara til heliar heðan (B. 10, 34, 39) | fare to Hel from-here | go from here to Hel |
+| ráða (three senses) | counsel / betray / own, rule | advise / betray / have |
+| hvatr, óblauðr | bold, un-soft | bold, brave |
+| Óskopnir, Bilrǫst, Riðill | as in the Norse, nominative | the same |
 | Sigurðr of himself in the third person | kept | kept where English bears it, else "I, me" |
 
 Dwarf names: `l` gives the English sense where it is fairly clear, `i` keeps the Norse form; the glossary explains.

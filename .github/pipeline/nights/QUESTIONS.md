@@ -5866,3 +5866,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; of the older ones only those that the draft extends. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 586 (P1751L01–P1753L08, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader.
+- No difference of sense was found. Changed: one English phrase (P1751L06, 'the guilt of my death' for 'the guilt for me') and two glossary extensions added (صاحبهم 'their friend', منقوشة of a painted picture).
+- No page was read whole by the publisher; the drafter looked at pp. 142–144 once. The publisher saw seven lines in crops of both copies; the rest of the text rests on the archive.
+- Corrected and noted, each seen in both copies: P1751L09 ماجري (ماجرى), P1751L16 يكشو (يشكو).
+- P1752L14 ساحر: the first letter is small and worn, and looks almost like ش in both copies when enlarged; read as in the archive, not noted for the reader. P1752L16 انجّر: the shadda is printed over the ج, a little towards the ر; we set it on the ر, where the form needs it.
+- Kept as printed: P1751L07 وزرائك, noted; P1751L13 الراؤن. P1753L07 وفي حسبك is read ḥasab, 'honour'; not looked up in a dictionary.
+- The new glossary entries were read; the older ones in shortened form. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

@@ -6056,3 +6056,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Glossary entries corrected: لأم and وصبحت said the shadda is printed, which is true only of an earlier night.
 - No dictionary was opened: the notes on taʿrīṣ, on the rosary and on scenting clothes rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 602 (P1791L11–P1794L14, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 11 points were all applied.
+- Misprints corrected (emend.json, 3): P1792L06 بلفني (بلغني), P1793L06 يصير (يصبر), P1794L12 نقال (فقال). All were seen in our scan. The second was not in the transcription notes above: the two dots are clear on the page, but only ṣabara ʿan, 'to bear being without', fits the sentence.
+- P1793L10 لانتظر, listed above as odd, is read li-antaẓira, 'so that I may wait for', which fits as printed. P1793L21 وعلوا لارتقاء is read as wa-ʿuluwwi al-irtiqāʾ wrongly divided; the print's spacing is kept and noted.
+- Not certain, kept as printed and noted: P1794L07 الاصلاح (الصلاح or الاصلح would be expected); P1793L13 تحسب له, 'for it' or 'for him'.
+- No dictionary was opened: the notes on nuql, on ahl al-bayt for 'wife', on taking back a divorced wife and on the ascendant rest on general knowledge. The part label is ours.
+- No advisory: nothing is skipped, and the girl's threat to the prince is told as briefly as in the frame story, which has none.
+- Nothing waits on the owner.

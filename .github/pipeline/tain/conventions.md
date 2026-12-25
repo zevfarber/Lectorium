@@ -483,3 +483,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | crislach na Craebruade | the-inmost-ring of-the-Cráebrúad | the inmost ring of the Cráebrúad |
 | na tri Mæla Mide | the three Bald-Ones of-Meath | the three Máela of Meath |
 | ráeib, á ái, sethracha, aicclech, anchellach (unknown or damaged, 066) | as in the Irish | left in Irish (craum- and bhius in `l` only) |
+| tuaga; bacca (over the wounds) | hoops; hooks | hoops; hooks |
+| scíath díten dar éis | the-shield of-protection on the-track of | the shield of guarding in the rear of |
+| gondnoim-sea (uncertain) | I-guard-it-I | I will guard it |
+| Áth Mór; na trí Máeláin Átha Lúain | the-Ford Great; the three Bald-Ones of-Áth Lúain | Áth Mór; the three Maeláin of Áth Lúain |
+| boga, dét “food” (unknown or uncertain, 067) | as in the Irish | left in Irish |

@@ -161,6 +161,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Sygnafylki, Hǫrðafylki | as in the Norse |
 | Álof, wife of Bjǫrn hǫlðr | Álof |
 | Askmaðr (Álfr) | Askmaðr (note: the queen’s brother Álfr) |
+| Sauðungssund, Steinsund | as in the Norse; explained in the note |
+| Ketill hauðr | Ketill Hauðr (sense uncertain) |
+| Rǫgnir, Sýr (in verse) | as in the Norse; explained in the note |
+| Freyr, Njǫrðr, Óðinn (Óþenn) | Freyr, Njǫrðr, Odin |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
@@ -414,6 +418,9 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | níðingr | níðingr | níðingr (note) |
 | hertekinn, hernuminn | war-taken | taken by force |
 | lausir aurar | loose goods | movable goods |
+| skúta | cutter | cutter |
+| lypting | stern-deck | stern deck |
+| húsþing | house-assembly | council |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

@@ -5711,3 +5711,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: P1788L12 يحتجن and P1793L21 وعلوا are odd in sense or grammar; P1794L05 شديدا زائدا is printed شديد ازائدا, and P1795L22 ليظفروا به is printed ليظفرو ابه, both divided by sense.
 - P1792L20 has a small stroke under the ن of من ساعتك in both copies; not transcribed. The signature at the foot of p. 1794 (م) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 574 (P1712L12–P1715L15, 2026-12-25, unattended)
+- Drafted by the publisher in one slice; reviewed once by a separate helper against our scan. Of 17 points, 15 were applied in whole or part. The Toronto copy was not opened in this run.
+- Corrected and noted: P1713L06 بجيع (بجميع); P1713L17 المفاتيخ (المفاتيح), where the dot is only a faint speck in our scan and the note says "seems to have"; P1713L20 واشتبشراو (واستبشروا).
+- Kept as printed: P1714L16 ونوافح for ونوافج, as in Nights 39 and 378, noted; P1714L01 امير موسى without the article, noted; P1714L21 ذِلك, noted; P1715L09 وَاسْتَنْزَلُوْا (the passive is wanted) and P1715L10 اِلْاَسِرَّةُ, both noted.
+- Not confirmed: P1713L08 المكلفة, read 'costly' (noted); P1713L10 رقيقة of locks, 'fine-wrought' (perhaps وثيقة, 'firm'; not noted for the reader); P1715L11 والمثل, perhaps for والكلل, 'canopies' (noted; the suggestion is from memory). The Qurʾān places (12:33–34, 2:273) are from memory and were not opened.
+- The poem of ten lines is set as two units of five. The part title 'Inside the City of Brass' is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

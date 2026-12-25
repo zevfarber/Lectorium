@@ -5642,3 +5642,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: the vowels of Kūsh (ours); P1699L15 ودارا, odd beside the thousands, kept and noted; the metre beyond the first lines.
 - No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 570 (P1702L03–P1705L02, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the fourteen extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again, nor reread the old glossary entries.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1702L07 بعيده and سائررن, P1704L11 سمغ (corrected and noted); the verse P1704L04 and L05, kept as pointed.
+- Not confirmed: the vowels of Dāhish and al-Aʿmash (ours) and of al-Dimiryāṭ; P1702L15 لما رأوا, read ‘when’, could be ‘at what’; P1703L11 فوصفتها, read ‘I described her’, strange but noted; the metre.
+- P1702L04 lacks ايها: not supplied, noted. P1705L01 سائرين after a nominative subject is kept without a note.
+- No advisory: nothing is skipped.
+- Nothing waits on the owner.

@@ -5635,3 +5635,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: the vowels of al-Ṣamūdī and Dārān (ours); why the road is first two years and months and then four months (the note's explanation is a guess); amānin, ‘wishes’, at P1698L03; the sense of bayyantu at P1698L02; the metres beyond the first lines.
 - No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 569 (P1699L06–P1702L02, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the ten extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again, nor reread the old glossary entries.
+- Seen by the publisher in crops: P1700L01 قاخذتنا, P1700L02 حتي, P1700L07 قامرتهم and P1701L05 ودخرته in our scan and the Toronto copy, P1702L01 ناي in the Toronto copy only (all corrected and noted); P1699L16 نواهد in both copies, kept.
+- Not confirmed: the vowels of Kūsh (ours); P1699L15 ودارا, odd beside the thousands, kept and noted; the metre beyond the first lines.
+- No advisory: nothing is skipped.
+- Nothing waits on the owner.

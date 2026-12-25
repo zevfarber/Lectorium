@@ -5930,3 +5930,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: P1837L10 ياتيني and P1841L06 شان, without hamza; P1837L17 انكان, twice; P1838L12 عن (no dot on the ن in either copy); P1840L20, the star is a small thick ring. The final ه and the dots of final ى and ي were not all checked enlarged.
 - The signature at the foot of p. 1842 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 590 (P1760L06–P1762L11, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by a separate helper, whose nine points were all applied (one note reworded). No third reader.
+- Corrected and noted: P1762L07 ودفنو (ودفنوه), seen by the publisher in a crop of our scan.
+- P1761L10 وعملت الولائم وجمعت العساكر is read as passive ("banquets were held and the troops were gathered"). It could also be active, with the queen as subject; the reader is not told.
+- P1761L07 فلما حضروا وكلّهن has no main clause; the narrator starts again with قال فلما حضرن. Kept as printed, with a note.
+- Only the upper part of p. 1762 was looked at in the scan; the rest rests on the archive. No dictionary was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

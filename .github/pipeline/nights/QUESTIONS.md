@@ -5762,3 +5762,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the Qurʾān place in a note (12:23–30) and the name 'The Seven Viziers' are from the drafter's own knowledge.
 - The title The City of Brass is kept for this night, which ends that tale; the new title starts with Night 579. The part label is ours. No advisory: an attempted seduction and a false accusation; nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1826–1833 (pp. 1804–1811, vol. 3 pp. 195–202, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 25 lines differed, all but four only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at a few words marked as unsure (named below). The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the first reader, closed up in both copies: P1805L20 مماجرى, P1806L02 لمادخل, P1806L18 ياجودر, P1807L04 لايكون, P1807L05 فعدّله, P1807L06 ماكان and P1807L06 يعتدزله, P1807L07 لوكنت, P1807L08 غدلم, P1807L12 ارادان, P1807L16 ياسيدي and P1807L16 ياجودر, P1807L18 ياسيدي, P1808L15 السعيدان, P1809L03 ارادان, P1810L11 ياجودر, P1810L13 فادارله, P1811L02 السعيدان, P1811L11 يقدرله, P1811L17 ارادان, P1811L19 لايقدر and P1811L19 ارادان, P1811L21 لوجرّد; and P1807L22 واجذ بنى, printed with a full gap (واجذبني is meant).
+- Settled for the second reader: P1805L01 زَمَاناً (the mark stands over the last alif) and P1805L01 لِانْتِقِام (a kasra under the ق, probably meant for the م, which has none); P1805L02 بَغى (one fatha only); P1811L18 والمُكْحُلَة (one sukun, on the ك).
+- P1806L17 مزدحمين, also from the second reader: in both copies a thin broken upright stands between the ز and the د, and a gap follows the د. Taken as a risen space, not an alif, since a like mark stands after يلتفت in the same line. The first reader wrote مزاد حمين.
+- Looked at and confirmed: P1809L12 رجلاه (the first letter is a ر in Toronto; its head is thick in ours).
+- Likely misprints, kept as printed, looked at again in both copies: P1811L02 جوذرا (جودرا), P1807L06 يعتدزله (يعتذر له, the dot on the wrong letter), P1807L11 الحاله (الحالة).
+- P1808L20 خذوا كلوا, so written by both readers by sense, is printed with the gap before وا: it may be read خذ واكلوا.
+- From the readers' notes, not looked at again: likely misprints which both saw in both copies, P1806L09 ايبيعه (يبيعه), P1806L20 خد (خذ), P1810L05 الثالت (الثالث), P1810L16 يذ (يد), P1810L21 اخرح (اخرج), P1806L06 الشبكه and P1809L17 مائه without dots; P1811L03 الذين غرقا and P1810L20 هذين السمكتين are odd in grammar; P1809L07 احدا خوفا is printed احد اخوفا, and P1811L03 جودر اعلم is printed جودرا علم, both written by sense.
+- Final ه: only part of the separate ones were enlarged by the readers.
+- The signature at the foot of p. 1810 (و) is not transcribed.
+- Nothing waits on the owner.

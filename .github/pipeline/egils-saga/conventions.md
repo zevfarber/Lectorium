@@ -149,6 +149,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ragnarr loðbrók | Ragnarr Loðbrók (note: “shaggy breeches”) |
 | Vínheiðr, Vínuskógar | as in the Norse |
 | Áleifr, Alsteinn (in verse) | as in the Norse; note: Óláfr, Aðalsteinn |
+| Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
+| Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -385,6 +387,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | hirðstjóri | retinue-commander | commander of the retinue |
 | skillingr silfrs, mǫrk | shilling of silver, mark | silver penny (editor), mark |
 | halda land af | hold a land from | hold a land from |
+| fylking | battle-line | (battle) line |
+| brjóst (fylkingar) | breast | the front of the line |
+| brynþvari | mail-borer | mail-borer (note) |
+| koma í opna skjǫldu | come into the open shields | take on the unshielded side (note) |
+| sigróp | victory-cry | shout of victory |
+| herbúðir, landtjald | war-booths, land-tent | camp, tent |
+| frammganga | forward-going | attack, courage in the attack |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

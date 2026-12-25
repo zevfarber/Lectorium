@@ -674,6 +674,9 @@ Record: `../text-sources.json`.
 | unna e-m eigi e-s (of harm) | grant not (`l`); not wish on (`i`) |
 | (Illa / Vel) er yðr (þér) farit | (Badly / Well) is with-you gone (`l`); You are a bad lot / a man of fine qualities (`i`) |
 | gjárbakki | rift's-bank (`l`); edge of the rift (`i`) |
+| orðfall | word-fall (`l`); words failed him (`i`) |
+| hǫfuðbani | head-bane (`l`); the death of (`i`) |
+| varnargǫgn | defence-means (`l`); means of defence (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

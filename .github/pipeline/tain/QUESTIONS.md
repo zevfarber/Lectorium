@@ -44,3 +44,5 @@
   Decided meanwhile: tain-062 ends at p. 809, line 3, before that company, so it is short and tain-063 is long; tain-064 runs to the end of the poem (p. 841, line 4). On p. 811, line 5, an abbreviation Windisch could not solve (d, and n with a stroke) is shown as “…”; the note will give it, with “two cubits” from the other copies. Nothing needed from you.
 - 2026-12-25, tain-060 (p. 779): two of the names Fergus gives Menn (“acci lómnach”, “lumne léitmenach”) are damaged or unknown words.
   Decided meanwhile: the literal line keeps them in Irish; the idiomatic line has “the flying eagle” (the later copies' reading) and “the daring spear” (Windisch's guess), and the note says so. Nothing needed from you.
+- 2026-12-25, tain-065 to tain-067: the planned limit between tain-066 and tain-067 cut the scene in which Cormac turns Fergus's sword aside, and the list of names on pp. 851–857 is one sentence.
+  Decided meanwhile: tain-065 ends with the list (p. 857, line 12); tain-066 runs from there to the three hills of Meath (p. 873, line 10). Nothing needed from you.

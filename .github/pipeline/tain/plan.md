@@ -68,8 +68,8 @@
 | tain-062 | The Little Boy from Tara | Windisch pp. 801–809 | published |
 | tain-063 | The Three Wheeled Towers | Windisch pp. 809–829 | established |
 | tain-064 | The Morrígan Between the Camps | Windisch pp. 829–841 | established |
-| tain-065 |  | Windisch pp. 841–853 | todo |
-| tain-066 |  | Windisch pp. 855–869 | todo |
-| tain-067 |  | Windisch pp. 871–889 | todo |
-| tain-068 |  | Windisch pp. 891–899 | todo |
+| tain-065 | The Rising of the Ulstermen | Windisch pp. 841–857 | established |
+| tain-066 | The Sword of Fergus | Windisch pp. 857–873 | established |
+| tain-067 | Cú Chulainn Goes to the Battle | Windisch pp. 873–891 | established |
+| tain-068 | The Two Bulls | Windisch pp. 891–901 | established |
 | tain-069 |  | Windisch pp. 901–911 | todo |

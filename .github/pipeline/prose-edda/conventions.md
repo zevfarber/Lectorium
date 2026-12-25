@@ -54,6 +54,7 @@ Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, 
 Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr (Jörmunrekr in the verse; `l` and `i` keep Jörmunrekkr), Randvér, Bikki, Áslaug, Heimir, Hlymdalir, Sinfjötli, Ragnarr loðbrók, Litr (here a giant), Leifi, Rær, Hergautr and Foglhildr stay. Sigurðr sveinn is young Sigurðr (`l` Sigurðr the-boy). The story is told in the past in `i`; Bragi's stanzas are in plain prose, with the meaning of a kenning beside its picture.
 Part 30: Skjöldr, Friðleifr, Fróði, the Skjöldungar, Gotland (here old Denmark), Jalangrsheiðr, Fjölnir (a king), Fenja, Menja, Grótti, Hengikjöptr, Mýsingr, Gróttasöngr, Hrungnir, Þjazi, Iði, Aurnir, Gotthormr, Knúi, Hleiðr, Yrsa, Hálfdan, Grafvitnir stay; the Emperor Augustus, Christ. Fróðafriðr is the Peace of Fróði (`l` Fróði's-peace), Fróða mjöl Fróði's meal. The poem is set line by line in `i`; from stanza 166 the giantesses speak without quotation marks, as printed.
 Part 31: Hrólfr kraki (kraki “pole” kept as a name), Vöggr, Hleiðr, Aðils, Yrsa, Áli (here a king of Norway), Uppsala, Böðvar-Bjarki, Hjalti the Stout-hearted, Hvítserkr the Bold, Vöttr, Véseti, Svipdagr, Beiguðr, Hildisvín, Hildigöltr, Finnsleif, Svíagríss, Slöngvir, Hrafn (a horse), Fýri, Fýrisvellir, Hölgi, Þorgerðr Hölgabrúðr, Hálogaland, Reifnir, Svölð, Bjarkamál, Órun, Niflungar stay; Væni (a lake) stays; the Saxons, Norway, Lund, the Rhine are English. Þorleikr fagri is Þorleikr the Fair, Þórðr Mœraskáld stays.
+Part 32: poets with their by-names as before (Óttarr the Black, Gunnlaugr ormstunga, Hallfrøðr vandræðaskáld as printed here, Hornklofi, Bersi, Tindr, Grettir, Hallarsteinn, Steinarr, Hallvarðr); Viðblindi, Billingr, Hrist, Bil, Syn, Hildr, Hlökk, Göndul, Skögul, Gunnr (valkyries), Hárr (also Háarr), Hangi, Viðurr, Hangatýr, Hroptr, Gautr, Rögnir (Odin), Róði, Ræfill (sea-kings), Hamðir, Sörli, Egill (the archer), Búi, Sigvaldi, Hrafnketill, Þrúðr, Gríðr, Urðr, Hjaðningar, Hörðar stay; Rygir are the men of Rogaland; Thor, Odin, Midgard Serpent in English form.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -407,3 +408,19 @@ Part 31: Hrólfr kraki (kraki “pole” kept as a name), Vöggr, Hleiðr, Aðil
 | men | neck-ring | neck-ring |
 | héla | rime | hoarfrost |
 | hauka fjöll | hawks' mountains | mountains of hawks, the arms |
+| selja (kenning) | giver | giver (note: also willow) |
+| lág (f.) | felled-tree, log | lág, log |
+| meiðr | beam | beam |
+| reynir | trier | trier (note: also rowan) |
+| runnr | bush | bush |
+| börr | tree | tree, börr |
+| veðr (of battle) | weather, storm | storm |
+| drífa | snowstorm | snowstorm |
+| leygr | flame, fire | flame, fire |
+| þinull | edge-rope | edge-rope, rope |
+| skjaldborg | shield-wall | shield-wall |
+| valmær | slain-maiden | valkyrie |
+| ræfr | roof | roof |
+| grand (of a shield, helmet) | harm | harm |
+| lofkvæði | praise-poem | poem of praise |
+| þengill | prince | prince |

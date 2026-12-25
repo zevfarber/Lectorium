@@ -50,6 +50,7 @@ Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l`
 Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as before; Fjörgynn, Fulla, Fensalir, Hnoss, Sessrúmnir, Járnsaxa, Þjazi (Þjatsi in verse), Hœnir, Meili, Rögnir, Fárbauti, Vár, Mörn, Sigyn, Hymir, Brunnakr, Níðuðr, Ingvi-Freyr, Gefn, Veiðr, Greip, Ónarr, Auðr, Báleygr, Rán, Ægir's nine daughters, Gymir, Grotti, Amlóði, Mundilfari, Glenr stay, and the sea-kings Heiti, Rakni, Beiti. Finnr is “Finn” in `l` and `i`. Knútr is Canute, Míkáll Michael; Barreyjar-skáld is the poet of Barrey, Hallfreðr vandræðaskáld Hallfreðr the Troublesome Poet. In the lists the genitives are “of …”. God is named in `i` beside the picture where a verse is Christian.
 Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Víðarr, Gefjun, Skaði as before; Fornjótr, Hálfr, Vindsvalr, Svásuðr, Þrándheimr, Fimafengr, Eldir, Glasir, Fýrisvellir, Hölgi, Sigtýr, Brokkr, Sindri, the sons of Ívaldi, Vartari, Norðrsetudrápa stay. The puns stand in `i` with the Norse word in brackets: reynir, viðr, selja, lóg. svartálfar are the dark elves. The story of the treasures is told in the past in `i`.
 Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Odin), Róði and Gautrekr (sea-kings), Áli, Hœnir, Svartálfaheimr stay; Hreiðmarr, Fáfnir, Reginn, Otr and Andvari as in Reginsmál. Vanabrúðr is the bride of the Vanir. Bragi the poet and Einarr Skúlason as before. The story of the otter is told in the past in `i`, though the Norse moves between past and present.
+Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, Eylimi, Hjálprekr, Gjúki, Grímhildr, Gunnarr, Högni, Guðrún, Guðný, Gotthormr, Brynhildr (also Hildr), Atli Buðlason, Svanhildr, the Gjúkungar and Niflungar, the horses Grani and Goti, the swords Hrotti, Refill and Gramr, Gnitaheiðr, Hindafjall, Þjóð and Andvaranautr (`l` Andvari's-possession where the word is explained) stay; Rín is the Rhine. The story is told in the past in `i`; verses in simple metres line by line.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -347,3 +348,19 @@ Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Od
 | rógmálmr | strife-metal | the metal of strife |
 | hróðrbarn | glory-child | famous child |
 | grátr Freyju | weeping of-Freyja | Freyja's weeping |
+| sonargjöld, bróðurgjöld | son's-payment, brother's-payment | payment for a son, for a brother |
+| óráð | ill-counsel | wicked decision |
+| œgishjálmr | terror-helmet | helmet of terror |
+| ból (of a serpent) | lair | lair |
+| ormslíki | snake's-shape | the shape of a serpent |
+| igða | nuthatch | nuthatch |
+| spillir bauga | spoiler of-rings | breaker of rings |
+| fjörsegi | life-muscle | muscle of life |
+| bölvasmiðr | evils'-smith | smith of evil |
+| vafrlogi | flickering-flame | flickering flame |
+| strengja heit | make a vow | make a vow |
+| skipta litum | exchange colours | exchange shapes |
+| línfé | linen-fee | morning gift (note) |
+| eiðsvari | oath-sworn | bound by oath |
+| ormgarðr | snake-yard | snake pit |
+| leggja sverði | lay with-sword | thrust a sword through |

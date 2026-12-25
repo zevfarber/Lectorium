@@ -435,3 +435,11 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | bha dergintliud do dergór fria gelchness | under red-ornament of red-gold against-his white-skin | with red-worked ornament of red gold, next to his white skin |
 | gossarda (unknown) | gossarda | gossarda (left in Irish) |
 | Dessid in læch sin … dessetar a buden imbe | sat the warrior that … sat his company about-him | that warrior sat down …, and his company sat down about him |
+| Tanic buiden aile and dana isin tulaig cetna i Slemuin Mide (058 on) | came a-company other there moreover into-the hill same in Slemain of-Meath | another company came there too, on to the same hill in Slemain of Meath |
+| Cia sút ale; Ra-ta-fetammar ám ale | who that-yonder then; we-know-him indeed then | Who is that yonder, then?; We know him indeed, then |
+| cach / cách thanic and | each that-came there | is the man who has come there |
+| X … atúaid and-sain (closing an answer) | X … from-the-north there | It is X, …, in the north |
+| Caindell rígthaige; Ture rígthige | a-candle, a-pillar of-a-royal-house | a candle, the pillar of a king’s house (note: a shining or huge spear) |
+| cur lám for debaid / ugra | a-putting of-hands on strife / conflict | a laying of hands to a quarrel / conflict |
+| fethana; fonasca | windings; bands | windings; bands |
+| bhaloss, manáisech, caiclámach, bhachuaslae, threbraid (of clothes; uncertain) | as in the Irish | left in Irish |

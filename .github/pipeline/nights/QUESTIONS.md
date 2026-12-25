@@ -5855,3 +5855,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Final ه: one reader enlarged 72 separate ones; the other did not check them so.
 - The signature at the foot of p. 1826 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 585 (P1748L13–P1750L23, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader.
+- No difference of sense was found. Changed: one English sentence (P1749L04, 'feigned ignorance' for 'pretended not to understand'), and two needless glossary extensions dropped.
+- No page was read whole by the publisher; the drafter looked at the pages. The publisher saw eight lines in crops of both copies; the rest of the text rests on the archive.
+- Corrected and noted, each seen in both copies: P1748L18 غليها (عليها) and غلى (على), P1749L12 بخاطرة (بخاطره), P1749L13 خاطرة (خاطره), P1750L02 زوح (زوج).
+- Kept as printed: P1749L03 ولاتخل, the form used to a man, noted; P1749L15 العجوزا حضري, wrongly divided, noted; P1749L20 لم اخل, noted; P1750L20 المرأه. P1749L15 لا تعرفي حضوره الّامني is read 'set it down to me'; the other sense is in the note.
+- Two verbs could also be first person: P1749L19 فعلته (read 'she has made'), P1750L09 فاوقعتك (read 'she made you fall').
+- The new glossary entries were read; of the older ones only those that the draft extends. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

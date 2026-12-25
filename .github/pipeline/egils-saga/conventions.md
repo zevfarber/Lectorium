@@ -135,6 +135,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Listi, Hel, Hlǫkk (verse) | Norway (Lista láþ), Hel, battle; explained in the note |
 | Kúrland, Kúrir | Kúrland, the Kúrir (note: Courland) |
 | Áki | Áki |
+| Lundr, Eyrarsund, Halland, Brenneyjar, Jótland | `l` Lundr, `i` Lund; Eyrarsund, Halland, Brenneyjar; Jutland |
+| Þorvaldr ofsi, Þorfiðr strangi | Þorvaldr the Arrogant, Þorfiðr the Hard |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -353,6 +355,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | eldaskáli | fire-hall | fire-hall |
 | mjǫðdrekka | mead-jar | mead jar |
 | afnámsfé | off-taking-property | share before the division |
+| ganga um gólf at minnum | go across the floor at toasts | cross the floor at every toast (note) |
+| ádrykkja | toast-drinking | being drinking partner |
+| vetrgrið | winter-quarters | winter lodging |
+| fara herskildi | go with war-shield | come as enemies (note) |
+| friðland | peace-land | keep the peace in a country |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

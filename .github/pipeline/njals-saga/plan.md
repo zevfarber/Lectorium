@@ -89,7 +89,7 @@
 | njals-saga-083 | Flosi looks for a lawyer | chapter 138 (part 1 of 2), pp. 333–336 | published |
 | njals-saga-084 | Eyjólfr and the gold ring | chapter 138 (part 2 of 2), pp. 337–339 | published |
 | njals-saga-085 | Ásgrímr asks for support | chapter 139, pp. 339–343 | published |
-| njals-saga-086 |  | chapters 140–141, pp. 343–348 | todo |
+| njals-saga-086 | The suits are declared at the Law Rock | chapters 140–141, pp. 343–348 | established |
 | njals-saga-087 |  | chapter 142 (part 1 of 3), pp. 348–352 | todo |
 | njals-saga-088 |  | chapter 142 (part 2 of 3), pp. 352–355 | todo |
 | njals-saga-089 |  | chapter 142 (part 3 of 3), pp. 355–359 | todo |

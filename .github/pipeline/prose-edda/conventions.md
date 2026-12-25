@@ -43,6 +43,7 @@ Part 17: the print writes raknarökr here; `l` and `i` keep Ragnarøkr. Kvasir, 
 Part 18: Brimir, Ókólnir, Sindri, Niðafjöll, Nástrandir (Náströnd in verse), Móði, Magni, Vingnir, Hoddmímisholt (Hoddmímir's wood in verse), Líf, Lífþrasir, Álfröðull, Iðavöllr and Surtalogi stay; regin is “the powers”. The print's small fenrir is Fenrir in `l` and `i`.
 Part 19: Ægir (also Hlér) and Bragi are the speakers of Skáldskaparmál; Hlésey, Ölvaldi, Iði, Gangr stay. Ásgrindr is “the gates of Asgard” in `i`. Here Iðunn has epli “apples”; the story is told in the past in `i`, though the Norse moves between past and present. The dash between speakers stays, as in Gylfaginning.
 Part 20: Kvasir, Fjalarr, Galarr, Gillingr, Suttungr, Gunnlöð, Baugi, Bölverkr, Óðrerir (here the kettle), Són, Boðn, Hnitbjörg and the auger Rati stay in Norse. Suttunga-mjöðr is Suttungr's mead. Kenning stays as a word; names in -týr are “Týr of …” in `i`, where the note says that týr there means “god”. The story is told in the past in `i`.
+Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvindr skáldaspillir, Einarr skálaglamm, Þorvaldr blönduskáld; Hávarðr halti is Hávarðr the Lame). Odin's names stay (Alföðr, Hangatýr, Farmatýr, Sigtýr, Gautatýr, Hroptatýr, Hertýr, Valgautr, Þriði, Yggr, Hroptr, Hárr, Rögnir, Þundr, Viðurr, Grímnir, Aldaföðr), but Hangagoð is the God of the Hanged, Hrafnáss the Raven God, Hrafnfreistuðr the Raven-Tester. Skaldic verse: `l` line by line in the printed order, `i` in plain prose, the note gives the prose order and the kennings; verses in simple metres are set line by line in `i` too. Svá kvað X: “So spoke X” (`l`), “X said” (`i`).
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -252,3 +253,13 @@ Part 20: Kvasir, Fjalarr, Galarr, Gillingr, Suttungr, Gunnlöð, Baugi, Bölverk
 | höfuðskáld | chief-poet | great poet |
 | frœðamaðr | learned-man | scholar |
 | fengr, fundr, gjöf (of poetry) | catch, find, gift | catch, find, gift |
+| brim (in kennings) | surf | surf |
+| lögr (poetry) | liquid | liquid |
+| hverlögr | kettle-liquid | kettle-brew |
+| gálgafarmr | gallows'-cargo | the gallows' load |
+| goðjaðarr | gods'-chief | chief of the gods |
+| grjót-öld | stone-people | stone people |
+| líð | líð; ale | líð (note: ‘ale’ and ‘ship’); ale |
+| valr (the dead) | the-slain | the slain |
+| jarl | jarl | jarl |
+| fles, sker | skerry | skerry |

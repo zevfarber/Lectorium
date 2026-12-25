@@ -149,6 +149,9 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ragnarr loðbrók | Ragnarr Loðbrók (note: “shaggy breeches”) |
 | Vínheiðr, Vínuskógar | as in the Norse |
 | Áleifr, Alsteinn (in verse) | as in the Norse; note: Óláfr, Aðalsteinn |
+| Aþgils, Aþalsteinn (in verse) | as in the Norse; note: Aðils, Aðalsteinn |
+| Naðr (Egill’s sword), Vína (the river) | `l` and `i` Adder; Vína |
+| Þundr, Hǫþr, Ella (in verse) | as in the Norse; explained in the note |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
@@ -387,6 +390,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | hirðstjóri | retinue-commander | commander of the retinue |
 | skillingr silfrs, mǫrk | shilling of silver, mark | silver penny (editor), mark |
 | halda land af | hold a land from | hold a land from |
+| sonargjǫld, bróðurgjǫld | son-payment, brother-payment | payment for his son, for your brother |
+| drápa, stef | drápa, refrain | drápa, refrain (note) |
+| bragarlaun | poem-reward | reward for the poem |
+| staðfesta | a fixed home | make one’s home |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

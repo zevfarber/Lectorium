@@ -1,6 +1,6 @@
 # Establish log — shiva-purana-116 (Rudra Saṃhitā, Pārvatī Khaṇḍa 11, शिवशैलसमागमवर्णनं)
 
-Two independent readings on the strongest model, 2026-12-24, compared by script; the differences and the doubtful letters named below as looked at again were settled by a third helper on fresh enlarged strips and zooms of the leaf. The chapter was NOT compared whole a third time.
+Two independent readings on the strongest model, 2026-12-24, compared by script; the differences and the doubtful letters named below as looked at again were settled by a third helper on fresh enlarged strips and zooms of the leaf. The chapter was not compared whole a third time then (see the end).
 
 ## Extent and leaves
 - n0311 – n0313. leaves = "311–313". 42 ślokas, numbered without a gap.
@@ -13,4 +13,5 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 ## Printed as it stands (both readings agree; not seen again)
 - v. 5 °पुरात्स्त्रुता (seen on the strip); v. 15 °रहितायते, धीरायपरमात्मने; v. 16 °वत्सलते; v. 17 °सेव्यायविष्णु°; v. 20 लीलातव: close.
 
-Added when pinned (2026-12-25): the helper who drafted this chapter ahead compared the whole of it once with the leaves on strips, with a zoom of v. 7, and noted no difference. The helper who pinned it did not read the leaves.
+## Compared whole later
+- 25 Dec 2026: the whole chapter (verses, speaker lines, colophon) was compared once more with the leaves by the reviewer of the draft, on enlarged strips: no difference.

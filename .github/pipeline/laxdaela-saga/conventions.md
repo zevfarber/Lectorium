@@ -154,6 +154,7 @@ Record: `../text-sources.json`.
 | Breiðár-Skeggi | Breiðá-Skeggi |
 | Þrœndir | the Þrœndir (left; note: the people of Þrándheimr) |
 | Nið, Eyrar (at Niðaróss) | left; the note explains |
+| Þórr, Óðinn | Thor, Odin |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -337,5 +338,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | brenna inni | burn in | burn (someone) in his house |
 | afarkostir | harsh-terms | very hard treatment |
 | lítilmannligt | unmanly | a poor thing |
+| meta við e-n | leave with | leave it to |
+| handgenginn | hand-gone | (his) sworn man |
+| hvítaváðir | white-clothes | white clothes (note: worn after baptism) |
+| halda undir skírn | hold under baptism | stand godfather to |
+| jól | Yule | Yule |
+| ágætismaðr | man-of-excellence | outstanding man |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

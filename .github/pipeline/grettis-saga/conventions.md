@@ -248,6 +248,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | tíðamenn | service-men | churchgoers |
 | trǫllahendr | troll-hands | the hands of trolls |
 | óvættr | evil-creature | evil creature |
+| hurðarflaki | hurdle-door | makeshift door |
+| þverþili, þvertré | cross-boarding, cross-beam | partition, cross-beam |
+| anddyri | entrance | entrance |
+| lokrekkja | lock-bed | bed-closet |
+| glámsýni | Glámr-sight | Glámr's sight |
+| Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

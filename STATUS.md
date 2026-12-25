@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-25 10:37 UTC_
+_Last changed: 2026-12-25 10:50 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -50,8 +50,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — FINISHED: 153 of 153 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — WORKING NOW: 210 of 648 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 153 of 265 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 210 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
@@ -140,7 +140,6 @@ Every other work in the library (`stories.json`), with its number of published p
 | Pali | The Dhammapada | 27 |
 | Phoenician | The Azatiwada Inscription (Karatepe), Phoenician | 1 |
 | Prakrit | The Kalpasūtra | 32 |
-| Russian | Afanasyev’s Russian Fairy Tales | 153 |
 | Sanskrit | The Bhagavad Gītā | 18 |
 | Sanskrit | The Upanishads | 18 |
 | Sumerian | Sumerian King List | 9 |

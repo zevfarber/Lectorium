@@ -15,3 +15,5 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 ## Looked at again on strips
 - v. 17 मत्त्वा; v. 34 त्वन्तस्वरूपा; v. 36 भवैकरूपा; v. 38 प्रसीदंतु; v. 39 सुप्रेयमनसः: so printed.
 - v. 6 °विवाहन्तुकृत्वागच्छद्°, v. 25 मनसास्थित्वा and °तत्रतुष्टुवुः, speaker देवाऊचुः before v. 26, v. 38 यातिसुभगा: close.
+
+Added 2026-12-25: the whole text was compared with the leaves again on strips by the helper who drafted the part and by the helper who reviewed it in scratch: no difference. v. 36 तमोमयी was zoomed again by the drafter and kept.

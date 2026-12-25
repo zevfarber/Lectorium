@@ -401,3 +401,4 @@
 - 2026-12-24 · shiva-purana-118 (Pārvatī 13): v. 9 इत्त्युक्ता (not certain), v. 51 कारिष्यति (for करिष्यति), v. 58 किश्चित्तं kept as printed; v. 55 a dot over सु not read.
 - 2026-12-24 · shiva-purana-119 (Pārvatī 14): v. 13 तद्व्रतस्य read, not तद्वतस्य; v. 38 a dot over व of वचः not read (not certain); v. 39 वहुवर्षं, v. 41 दृष्ट्रवा (for दृष्ट्वा) kept as printed.
 - 2026-12-24 · shiva-purana-120 (Pārvatī 15): v. 53 यद्द्रव्यं read, not यद्रव्यं; v. 5 कंतवो (for केतवो) kept as printed.
+- 2026-12-25 · shiva-purana-108 (Pārvatī 3): marked [?]: v. 23 सादरम् (sa ca translated for the printed na ca), v. 34 त्वन्तस्वरूपा (taken as tvaṃ tat-svarūpā), v. 36 (obscure; rajaḥ-prapañcāt as one compound), v. 37 निवीतही ना (nivīta-hīnā), v. 38 जगती भवानां (as one compound). Told in the note without a mark: v. 39 सुप्रेयमनसः (or suprema-).

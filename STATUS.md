@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-25 05:34 UTC_
+_Last changed: 2026-12-25 05:40 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -33,10 +33,10 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — WORKING NOW: 68 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 79 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 34 of 47 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 35 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 35 of 59 parts published
-- **Grettis saga** (`grettis-saga`) — waiting in line: 32 of 70 parts published
-- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 32 of 70 parts published
+- **Grettis saga** (`grettis-saga`) — waiting in line: 34 of 70 parts published
+- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 34 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)
@@ -58,11 +58,11 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 129 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 131 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 585 nights published. Last log line: 2026-12-25T04:58Z (unattended, extra run) · Night 586 (P1751L01–P1753L08) · 32 units, no verse · nothing skipped · 576 words · check_slice + validate_night PASS
+- **The Thousand and One Nights** — in progress: 588 nights published. Last log line: 2026-12-25T05:38Z (unattended, extra run) · PDF 1850–1857 (pp. 1828–1835) · 180 lines, one of verse · two readings by two helpers, each blind to the other; comp
 
 ## Not on any queue, not finished
 

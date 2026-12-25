@@ -258,6 +258,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | handgenginn | retainer | taken into the king's service |
 | Melmenn | the-Melr-men (`l`), the men of Melr (`i`) |
 | hǫfðingjaskipti | chieftain-change | change of rulers |
+| Garðr (Þórir's), Aðaldalr, Kelduhverfi, Keldunes, Fiskilœkr, Staðr | left, in the nominative (the note explains) |
+| knǫrr | trading-ship | trading ship |
+| sæluhús | shelter-house | shelter |
+| brenna inni | burn inside | burn in the house |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

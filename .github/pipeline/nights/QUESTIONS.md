@@ -5802,3 +5802,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not opened in a source: owl and raven as birds of ill omen; the phrase 'to free a believing soul'.
 - The part label is ours. No advisory: adultery is told in plain words; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 582 (P1736L08–P1742L16, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader. Changed: inna for anna after qulnā (P1738L21); 'grieving' for 'making a show of grief' (P1740L23), since the Arabic does not say the vizier pretends; 'that mountain' for 'the mountain' (P1740L15); one glossary extension added (وَعَرَضَ, 'offered').
+- No page was read whole by the publisher; the drafter looked at pp. 127–133 once. The publisher saw 18 lines in crops of both copies and the lines beside them; the rest of the text rests on the archive.
+- Corrected and noted, each seen in both copies: P1738L06 الزياث (الزيات), P1739L06 بالقذر (بالقدر), P1741L12 الااسرار (الاسرار), P1741L15 زواح (زواج).
+- Kept as printed: P1737L02 فادعوه and P1737L10 يَصْفون, noted; P1737L15 برأى, P1740L03 الغيره, P1740L06 الجاريه, P1740L09 اب, P1740L16 بالزهرا, P1742L12 تبرء, all seen in both copies. P1739L10 كيد كن is divided in the print and read kaydakunna.
+- Night 581's extension of أَشْرَفَ is taken out again: the entry already had the sense 'came in sight of'.
+- The new glossary entries were read; the older entries mostly in shortened form. Checked at api.alquran.cloud by the publisher: Qurʾān 12:28 and 4:76; by the drafter only: 12:44 and 21:5. 'Cool of eye' for tears of joy was not opened in a source.
+- The part label is ours. No advisory: killings and a seduction in plain words; nothing is skipped.
+- Nothing waits on the owner.

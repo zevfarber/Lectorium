@@ -125,10 +125,10 @@
 | shiva-purana-119 |  |  | established |
 | shiva-purana-120 |  |  | established |
 | shiva-purana-121 |  |  | published |
-| shiva-purana-122 |  |  | todo |
-| shiva-purana-123 |  |  | todo |
-| shiva-purana-124 |  |  | todo |
-| shiva-purana-125 |  |  | todo |
+| shiva-purana-122 |  |  | established |
+| shiva-purana-123 |  |  | established |
+| shiva-purana-124 |  |  | established |
+| shiva-purana-125 |  |  | established |
 | shiva-purana-126 |  |  | todo |
 | shiva-purana-127 |  |  | todo |
 | shiva-purana-128 |  |  | todo |

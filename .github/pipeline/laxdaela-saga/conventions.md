@@ -160,6 +160,7 @@ Record: `../text-sources.json`.
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
 | Þórðr Freysgoði | Þórðr Freyr's-goði (`l`); Þórðr, the goði of Freyr (`i`) |
 | Álptafjǫrðr, Þváttá, Dalr, Eyjafjǫll | left; the note explains |
+| Vestmannaeyjar | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -354,5 +355,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | blótmaðr | sacrifice-man | great sacrificer |
 | gísl | hostage | hostage |
 | tíðendalaust | without tidings | nothing worth telling |
+| fullboðit | fully-offered | a match (one) deserves; well matched |
+| motr | headcloth | headcloth (note) |
+| bekkjargjǫf | bench-gift | wedding gift (note) |
+| vetrnætr | winter-nights | the Winter Nights |
+| gíslingar | hostageships | being held as hostages |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -165,6 +165,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ketill hauðr | Ketill Hauðr (sense uncertain) |
 | Rǫgnir, Sýr (in verse) | as in the Norse; explained in the note |
 | Freyr, Njǫrðr, Óðinn (Óþenn) | Freyr, Njǫrðr, Odin |
+| Haugasund, Vitar, Aldi, Herðla, Herðluver | as in the Norse nominative; explained in the note |
+| Fróði; Rǫgnvaldr (the king’s son) | as in the Norse |
+| Skeggþórir | Skeggþórir (note: “Beard-Þórir”) |
+| Víkverjar, Þrœndir | `l` as in the Norse; `i` the men of the Vík, of Trondheim |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
@@ -421,6 +425,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | skúta | cutter | cutter |
 | lypting | stern-deck | stern deck |
 | húsþing | house-assembly | council |
+| yfirkonungr | over-king | high king |
+| dræpr | killable | whom any man may kill |
+| mannsefni | man-stuff | promising (note: the makings of a man) |
+| hǫggspjót | hewing-spear | hewing-spear |
+| eptirbátr | after-boat | ship’s boat |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

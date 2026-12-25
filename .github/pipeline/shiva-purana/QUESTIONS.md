@@ -421,3 +421,4 @@
 - 2026-12-25 · shiva-purana-129 (Pārvatī 36): v. 29 a dot over च्यो of प्रोच्यो not read (not certain); v. 33 ससाधयिष्यन्ति (for संसाध°) kept as printed.
 - 2026-12-25 · shiva-purana-118 (Pārvatī 13): v. 9 इत्त्युक्ता is now read with confidence; v. 7 परमेणेव (for परमेणैव), v. 30 एव मुक्तो (for एवम् उक्तो), v. 55 सुस्थितम् kept as printed; the number 47 is not printed; v. 48 तप्तेन, "by reason of his penance", is partly a guess, marked [?].
 - 2026-12-25 · shiva-purana-119 (Pārvatī 14): v. 3 भस्भीचकार (for भस्मी°), v. 21 अत्याजयंस् (for अत्याजयम्), v. 24 वे (for वै), v. 28 दैत्यस्य (for दैत्यः स?) kept as printed and told in the notes; v. 38 the dot over वचः measured, less than half an anusvāra, not read; v. 42 स्वमातुर्मे can be taken in two ways.
+- 2026-12-25 · shiva-purana-120 (Pārvatī 15): v. 51 खिलाः (taken as अखिलाः) and v. 55 देवयोनिस् (for देवयोनीस्) kept as printed; v. 1 तत्पुरादरात् is divided tat purā ādarāt, the sense of tat uncertain.

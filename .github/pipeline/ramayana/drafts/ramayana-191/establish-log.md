@@ -1,7 +1,7 @@
 # Establish log — ramayana-191 (Ayodhyākāṇḍa 114)
 
 Pages: n0241 (printed p. 228; heading चतुर्दशोत्तरशततमः सर्गः at the top; ślokas 1–29), n0242 (p. 229; 30–31, colophon ॥ ११४ ॥; sarga 115 follows). "241–242".
-Two blind readings (r1, r2) from the page images, compared by script: they agree in every letter. The settler looked over the text once beside the whole pages at reduced size, counted the syllables of every half by script, and looked at the doubtful places on enlarged crops of q2913. The second copy (ksu.q2923) was not consulted for this part.
+Two blind readings (r1, r2) from the page images, compared by script: they agree in every letter. The settler looked over the text once beside the whole pages at reduced size, counted the syllables of every half by script, and looked at the doubtful places on enlarged crops of q2913. The second copy (ksu.q2923) was not consulted by the settler for this part; it was opened later for 7 (see below).
 31 ślokas: 1–30 anuṣṭubh, 31 of 12 syllables. 24 has three halves. The numbers of 1–9 are cut off at the page edge, the second figures of 10–17 in part (counted). No brackets, no numbered halves.
 
 ## As printed
@@ -9,7 +9,7 @@ Two blind readings (r1, r2) from the page images, compared by script: they agree
 
 ## Doubtful places
 - 3 राहु-: thick under the footnote number 1; read हु.
-- 7 -मारुतोद्धातां: द्धा, the same ligature as in 12 -नद्धां.
+- 7 -मारुतोद्घातां: द्घ, with an open ring at the left, in both copies (q2913 n0241, q2923 n233), as in 137.19 -द्घुष्ट-; the द्ध of 12 -नद्धां, 17 युद्ध- and 19 प्रतिषिद्ध- has a point there. Both readers and the settler had written द्धा; found by the reviewer of 191, who also made the comparison with 137.19; seen again by the publisher on new enlarged crops of both copies (beside 12 and 17) and corrected and pinned again, 25 Dec 2026.
 - 14 हतशौण्डाम्: ह without ृ (the footnote has हत- too).
 - 17 निक्षिप्तभाण्डाम्: the ring over प्त is the zero of the footnote number 10.
 - 27 सासारेवार्जुनी: the marks above are the footnote numbers 11 and 12.

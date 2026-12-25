@@ -833,3 +833,8 @@
 
 ## 2026-12-25 · Parts VI and VII added
 - The scan (Google Books s60OAAAAQAAJ) was downloaded with the owner's approval and is in `source/raw/`; this settles the last point of the wave 3 entry. Every page of both parts is there, in order (VI pp. 5–368, VII pp. 1–338).
+
+## 2026-12-25 · finist-yasny-sokol-2 (Part VIII no. 1, second half)
+- Decided meanwhile, from knowledge and the earlier tales, no dictionary opened: «грядка» in «губы на грядкѣ» is a pole or shelf high up in the hut; «такъ тяжело мнѣ было» is a bodily heaviness; брилльянт- is брильянт- in the modern line; the stress of «въ очью» is given as в о́чью, after воо́чию (the print marks none).
+- The published glossary entry «просвиры» gives its lemma as просви́ра; the standard stress is просвира́. The broadened entry now says so, the old half is unchanged. Decide whether to correct it.
+- The published glossary entry «то» gives «то и дѣло» as "every now and then", too weak for "again and again"; there is no room to broaden it. The note of unit 37 has the right sense.

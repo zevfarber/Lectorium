@@ -553,8 +553,11 @@
    ],
    "file": "grettis-saga-029.json",
    "establish": true,
-   "status": "todo",
-   "after": "líkaði hvárigum annars spár."
+   "status": "established",
+   "after": "líkaði hvárigum annars spár.",
+   "name": "The fight with Glámr",
+   "closing": "sat heima um vetrinn.",
+   "sha256": "ed430ecb74b0eec96b12b8e019ce7b8e6dea607117912ad6700f8f0823f1218b"
   },
   {
    "id": "grettis-saga-030",
@@ -570,13 +573,17 @@
    ],
    "file": "grettis-saga-030.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þorbjǫrn Travel-Long",
+   "closing": "fara á konungs fund.",
+   "after": "sat heima um vetrinn.",
+   "sha256": "4c300fa772a265b2f66fbf8f8b36cb0f508f2803fd8407752b02792469980b0a"
   },
   {
    "id": "grettis-saga-031",
    "seq": 31,
-   "pages": "143–148",
-   "cite": "chapter 38, pp. 143–148",
+   "pages": "143–147",
+   "cite": "chapter 38, pp. 143–147",
    "words": 1207,
    "starts": "at the start of chapter 38 on p. 143",
    "ends": "at the end of chapter 38, just before chapter 39 on p. 148",
@@ -585,7 +592,11 @@
    ],
    "file": "grettis-saga-031.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fire across the sound",
+   "closing": "at ganga á konungs fund.",
+   "after": "fara á konungs fund.",
+   "sha256": "3f4e294b24071b7c496b2074575ef0dc95d6cf539c5a96fc8e78fb842e970cfb"
   },
   {
    "id": "grettis-saga-032",
@@ -601,7 +612,11 @@
    ],
    "file": "grettis-saga-032.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The ordeal, and the berserk",
+   "closing": "er gǫrt er.”",
+   "after": "at ganga á konungs fund.",
+   "sha256": "667e620db597e5ee43aa2eba05bce63dc4cc1e974e13e03ea7149506937d71cc"
   },
   {
    "id": "grettis-saga-033",
@@ -618,7 +633,11 @@
    ],
    "file": "grettis-saga-033.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Atli at Bjarg",
+   "closing": "glaumr mikill um vetrinn.",
+   "after": "er gǫrt er.”",
+   "sha256": "a7d9f3787755006f640d59fd2d8aa1fc3b5a0158271442bf558b53373f1cf428"
   },
   {
    "id": "grettis-saga-034",
@@ -634,7 +653,11 @@
    ],
    "file": "grettis-saga-034.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The spear at the door",
+   "closing": "um kyrt í búi sínu.",
+   "after": "glaumr mikill um vetrinn.",
+   "sha256": "ee15bf6c4e54f59ecbee770d3f2015950c3a334b630bb183dce4017352406e86"
   },
   {
    "id": "grettis-saga-035",
@@ -649,7 +672,8 @@
    ],
    "file": "grettis-saga-035.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "um kyrt í búi sínu."
   },
   {
    "id": "grettis-saga-036",

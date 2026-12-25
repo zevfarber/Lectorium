@@ -32,12 +32,12 @@
 | grettis-saga-026 | Barði goes without Grettir | chapter 31, pp. 116–120 | published |
 | grettis-saga-027 | Glámr the shepherd | chapter 32, pp. 120–127 | published |
 | grettis-saga-028 | The dead man on the roofs | chapters 33–34, pp. 127–132 | established |
-| grettis-saga-029 |  | chapter 35, pp. 132–139 | todo |
-| grettis-saga-030 |  | chapters 36–37, pp. 139–143 | todo |
-| grettis-saga-031 |  | chapter 38, pp. 143–148 | todo |
-| grettis-saga-032 |  | chapters 39–40, pp. 148–154 | todo |
-| grettis-saga-033 |  | chapters 41–43, pp. 154–159 | todo |
-| grettis-saga-034 |  | chapters 44–45, pp. 159–164 | todo |
+| grettis-saga-029 | The fight with Glámr | chapter 35, pp. 132–139 | established |
+| grettis-saga-030 | Þorbjǫrn Travel-Long | chapters 36–37, pp. 139–143 | established |
+| grettis-saga-031 | The fire across the sound | chapter 38, pp. 143–147 | established |
+| grettis-saga-032 | The ordeal, and the berserk | chapters 39–40, pp. 148–154 | established |
+| grettis-saga-033 | Atli at Bjarg | chapters 41–43, pp. 154–159 | established |
+| grettis-saga-034 | The spear at the door | chapters 44–45, pp. 159–164 | established |
 | grettis-saga-035 |  | chapter 46, pp. 164–165 | todo |
 | grettis-saga-036 |  | chapter 47, pp. 165–173 | todo |
 | grettis-saga-037 |  | chapter 48, pp. 173–177 | todo |

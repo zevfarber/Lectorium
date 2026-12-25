@@ -133,6 +133,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Arinbjǫrn | Arinbjǫrn |
 | Sauðey | Sauðey (note: “Sheep Island”, near Atley) |
 | Listi, Hel, Hlǫkk (verse) | Norway (Lista láþ), Hel, battle; explained in the note |
+| Kúrland, Kúrir | Kúrland, the Kúrir (note: Courland) |
+| Áki | Áki |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -344,6 +346,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | festa | pledge | pledge (note: a binding promise) |
 | fésekð | money-penalty | fine |
 | láta vel yfir | let well over | speak well of |
+| uppganga, ofanganga | landing, down-going | going ashore; coming down to the ships |
+| kví | pen | pen (note: only one way in) |
+| skjaldþili | board-partition | partition of boards |
+| lopt | loft | loft |
+| eldaskáli | fire-hall | fire-hall |
+| mjǫðdrekka | mead-jar | mead jar |
+| afnámsfé | off-taking-property | share before the division |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

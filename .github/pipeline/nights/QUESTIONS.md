@@ -6008,3 +6008,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The label is a real one with a misprint, السارسة for السادسة, ‘the sixth’, seen in our scan and the Toronto copy. No label is missing: 595, 596 and 597 follow one another.
 - The publishing helper did not change the tool or the archive, and released the claim. The night is drafted and reviewed once, outside the repository.
 - Settled the same day: `tools/nights_index.py` now reads السارسة as 6, in the way the label misprints of Nights 80, 316 and 363 were added. The archive keeps the printed spelling. `--next` offers Night 596.
+
+## Night 596 (P1774L14–P1777L05, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with a translation of their own made before the draft's English was read. The publisher, a third helper, then read the Arabic against the archive lines, the literal and the free English, the notes and the new glossary entries through once and changed nothing. The publisher did not look at the pages and did not read the older glossary entries.
+- Misprints corrected (emend.json, 4): P1774L14 السارسة (السادسة), P1775L15 يبقي (يبقى), P1776L11 زاهذة (زاهدة), P1776L18 واخد (واخذ). The second helper saw all four in both copies.
+- Not certain: P1775L03 فارسل منهم seems to lack كل, ‘each’ (noted; the English supplies it); P1776L15 واحرسيه has a poor third letter in both copies.
+- The notes on the Night of Power and on the gourd bottle rest on general knowledge; no source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

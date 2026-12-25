@@ -2,12 +2,16 @@
 
 Two independent readings on the strongest model, 2026-12-24, compared by script; the differences and the doubtful letters named below as looked at again were settled by a third helper on enlarged strips and zooms of the leaf. Of the rest, vv. 1, 2, 11 to 19 and 36 were seen again on strips; the other verses were NOT read again beside the leaves.
 
+Added 2026-12-25 (UTC), by the reviewer: the whole chapter was then compared with the leaves on enlarged strips. One correction, see v. 27; the text must be pinned again.
+
 ## Extent and leaves
 - n0308 – n0310. leaves = "308–310". 36 ślokas, numbered without a gap. The colophon has the abbreviation स्वप्नवर्ण्णनपू॰, kept.
 
 ## The readings do not differ in the text. Looked at again on zooms
 - v. 2 `किममवत्तात`: a whole म, twice alike, not a broken भ. For किमभवत्तात, kept.
 - v. 11 `सर्वं`: a separate square dot stands at the left of the r-hook, as in सर्वं, 111 v. 36; the e-sign of सर्वे, 111 vv. 22 and 23, is a long slanting stroke. The curve of the leaf presses the line flat.
+
+- v. 27 `वुध्यस्व` (corrected; first established as बुध्यस्व): the loop is open, where बुद्धं, v. 5, and बुबुधे, v. 15, have the cross-stroke of ब. For बुध्यस्व, kept as printed. Both readers had written ब.
 
 ## Looked at again on strips
 - v. 17 the sign over °मुहूर्तके is the footnote number 1. v. 19 सुता दृष्टम्°: gap. v. 36 परंदिव्यं: close.

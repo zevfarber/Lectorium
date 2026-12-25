@@ -29,6 +29,7 @@
   @font-face { font-family: 'Noto Sans Ugaritic'; src: url('fonts/NotoSansUgaritic-Regular.woff2') format('woff2'); font-display: swap; }
   @font-face { font-family: 'Noto Sans Cypriot'; src: url('fonts/NotoSansCypriot-Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+10100-1013F, U+10800-1083F; }
   @font-face { font-family: 'Noto Sans Phoenician'; src: url('fonts/NotoSansPhoenician-Regular.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Noto Sans Avestan'; src: url('fonts/NotoSansAvestan-Regular.woff2') format('woff2'); font-display: swap; }
   @font-face { font-family: 'SantakkuM'; src: url('fonts/SantakkuM.woff') format('woff'); font-display: swap; }
   @font-face { font-family: 'Santakku';  src: url('fonts/Santakku.woff')  format('woff'); font-display: swap; }
   @font-face { font-family: 'Noto Sans Old Persian'; src: url('fonts/NotoSansOldPersian-Regular.woff2') format('woff2'); font-display: swap; }
@@ -89,7 +90,7 @@
     font-family: system-ui, 'Noto Sans', sans-serif; }
   .storyDialect { color: var(--muted); font-size: .85rem; line-height: 1.45; margin: -12px 0 18px; max-width: 42em;
     font-family: system-ui, 'Noto Sans', sans-serif; }
-  .storySub .tOrig { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, serif; color: var(--ink); font-size: 1.25rem; }
+  .storySub .tOrig { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, serif; color: var(--ink); font-size: 1.25rem; }
   .storySub .tRead { color: var(--muted); font-style: italic; }
   .storySub .tSep { color: var(--muted); margin: 0 .5em; }
   .storyMeta { color: var(--muted); font-size: .85rem; font-family: system-ui, 'Noto Sans', sans-serif; margin-bottom: 24px; }
@@ -219,7 +220,7 @@
   .sent.rtlsent .translit { direction: ltr; text-align: left; }
   .sent.rtlsent .en, .sent.rtlsent .note, .sent.rtlsent .lit { direction: ltr; text-align: left; }
   /* the line-number / night marker belongs on the right in an RTL line */
-  .de.rtl .lineno { margin-right: 0; margin-left: 10px; }
+  .de.rtl .lineno { direction: ltr; unicode-bidi: isolate; margin-right: 0; margin-left: 10px; }
   body[data-script="arabic"] .de.rtl,
   body[data-script="arabic"] #popW {
     font-family: 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Times New Roman', serif; }
@@ -241,9 +242,15 @@
      square letters, so the stack carries a Hebrew face too. */
   body[data-script="phoenician"] .de.rtl,
   body[data-script="phoenician"] #popW {
-    font-family: 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Serif Hebrew', 'SBL Hebrew', 'Times New Roman', serif; }
+    font-family: 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Serif Hebrew', 'SBL Hebrew', 'Times New Roman', serif; }
   body[data-script="phoenician"] .de.rtl { font-size: 1.6rem; line-height: 2; }
   body[data-script="phoenician"] #popW { font-size: 1.9rem; line-height: 1.6; direction: rtl; }
+  /* Avestan (Videvdad): right to left, unjoined letters, a stop after every word */
+  body[data-script="avestan"] .de.rtl,
+  body[data-script="avestan"] #popW { font-family: 'Noto Sans Avestan', 'Times New Roman', serif; }
+  body[data-script="avestan"] .storySub .tOrig { font-family: Georgia, 'Noto Serif', serif; }
+  body[data-script="avestan"] .de.rtl { font-size: 1.5rem; line-height: 2; }
+  body[data-script="avestan"] #popW { font-size: 1.9rem; line-height: 1.6; direction: rtl; }
   /* bilingual monuments: a quiet link from a unit to the same passage in the other language */
   .parlink { display: inline-block; margin-top: 6px; font-size: .78rem; font-family: system-ui, 'Noto Sans', sans-serif;
     color: var(--muted, #8a7f6a); background: none; border: 1px solid var(--note-border); border-radius: 999px;
@@ -381,7 +388,7 @@
   #pop .pbtns button { font-size: .8rem; padding: 4px 10px; border-radius: 999px; }
   #pop .pclose { position: absolute; top: 6px; right: 10px; border: none; background: none; color: var(--muted); font-size: 1rem; padding: 2px 6px; }
   #pop .pmiss { color: var(--muted); font-style: italic; }
-  #popW { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; }
+  #popW { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; }
   /* vertical stories: the looked-up word shows UPRIGHT in the popup, in its natural shape */
   body.vtext #pop .pw { font-family: 'Noto Sans Mongolian', 'Mongolian Baiti', serif;
     font-size: 1.5rem; font-weight: 400; writing-mode: vertical-lr; max-height: 7em; margin: 0 auto 2px; }
@@ -392,7 +399,7 @@
   /* selected: light fill + brown ring, so role-coloured glyphs (purple determinatives,
      green suffixes) stay legible instead of vanishing on a dark fill (accessibility). */
   .stack.wsel { background: var(--focus-bg); box-shadow: 0 0 0 2px var(--accent); }
-  .gl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; font-size: 1.95rem; line-height: 1.05; }
+  .gl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', Georgia, 'Noto Serif', serif; font-size: 1.95rem; line-height: 1.05; }
   /* cuneiform signs vary in height (numerals span two registers); relax the tight line-height so tall signs don't collide with the transcription below */
   body[data-script="cuneiform"] .gl, body[data-script="cuneiform"] .qgl { line-height: 1.75; }
   /* Han script: a CJK serif, a shade larger than the Latin body, with room for the pinyin row.
@@ -534,7 +541,7 @@
   .quadblock .qh { display: inline-flex; flex-direction: row; align-items: center; gap: 1px; }
   .quadblock .qv { display: inline-flex; flex-direction: column; align-items: center; gap: 0; line-height: .82; }
   .quadblock .stack { padding: 0; }
-  .qgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.7rem; line-height: 1; }
+  .qgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.7rem; line-height: 1; }
   .qv .qgl { font-size: 1.18rem; }
   .qh .qgl { font-size: 1.35rem; }
   .qtr { font-family: system-ui, 'Noto Sans', sans-serif; font-size: .72rem; color: var(--muted); margin-top: 2px; letter-spacing: .02em; }
@@ -555,9 +562,9 @@
   .pdet { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--border); font-size: .93em; }
   .pdet .pdrow { display: block; margin: 2px 0; }
   .pdet .pdg { color: #6b4a9e; }
-  .pdet .pdgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; margin-right: 5px; }
+  .pdet .pdgl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; margin-right: 5px; }
   /* sign popup + reference browser */
-  .signGl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.5rem; margin-right: 6px; }
+  .signGl { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size: 1.5rem; margin-right: 6px; }
   .spTag { display:inline-block; font-size:.58rem; font-weight:600; text-transform:uppercase; letter-spacing:.05em;
            padding:1px 7px; border-radius:10px; margin-left:6px; vertical-align:middle; background:#efe7fb; color:#6b4a9e; }
   .spRow { margin-top: 7px; }
@@ -575,7 +582,7 @@
   .smGroup h4 { margin:0 0 8px; font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); }
   .smGrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; }
   .smCell { display:flex; align-items:center; gap:9px; border:1px solid var(--border); border-radius:9px; padding:7px 9px; }
-  .smCell .cgl { font-family:'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size:1.7rem; line-height:1; }
+  .smCell .cgl { font-family:'Noto Sans Egyptian Hieroglyphs', 'Noto Sans Anatolian Hieroglyphs', 'Noto Sans Ugaritic', 'Noto Sans Cypriot', 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Sans Cuneiform', serif; font-size:1.7rem; line-height:1; }
   .smCell .cbody { font-family:system-ui,'Noto Sans',sans-serif; font-size:.78rem; line-height:1.25; }
   .smCell .cval { font-weight:600; }
   .smCell .cname { color:var(--muted); }
@@ -613,7 +620,8 @@
   table.abc.ko td.f.nm, table.abc.ko td.f.sm { font-size:1rem; }
   table.abc.ko td.abcn, .abcNote.ko { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR','Noto Sans KR','Source Han Sans K',system-ui,sans-serif; }
   table.abc.ko td.f .from { display:block; font-size:.62rem; color:var(--muted); font-family:system-ui,'Noto Sans',sans-serif; line-height:1.1; }
-  @media (max-width:560px){ table.abc td.abcn { display:none; } }
+  table.abc.ph td.f { writing-mode:horizontal-tb; height:auto; font-size:1.8rem; line-height:1.3; }
+  @media (max-width:560px){ table.abc:not(.av) td.abcn { display:none; } }
   table.abc.ki td.f { writing-mode:horizontal-tb; height:auto; font-family:Georgia,'Noto Serif',serif; font-size:1.15rem;
     line-height:1.3; min-width:0; white-space:normal; width:3.6em; }
   table.abc.ki td.kin { font-family:system-ui,'Noto Sans',sans-serif; font-size:.8rem; color:var(--ink); text-align:left; line-height:1.4; }
@@ -1236,6 +1244,9 @@ const WORD_CLASS = 'A-Za-zÀ-ÖØ-öø-ÿ\\u0100-\\u024F\\u0300-\\u036F\\u1E00-\
      the high surrogate D802 and the low DD00-DD1B both sit in the class. The word divider U+1091F
      (low DD1F) stays out. */
   + '\\uD802\\uDD00-\\uDD1B'
+  /* Avestan (U+10B00-10B35, astral): the same high surrogate, lows DF00-DF35. The printed stops
+     U+10B39-10B3F stay out. */
+  + '\\uDF00-\\uDF35'
   /* Hangul (Korean, 2026-11-22): modern syllables, the conjoining jamo that spell old syllables such as
      ᄒᆞ (arae-a) letter by letter, their Extended-A/B blocks, the compatibility letters, and the repeat
      mark 〻 (U+303B), which the Jeonju prints set INSIDE a word (계〻승〻 = 계계승승). */
@@ -1243,7 +1254,8 @@ const WORD_CLASS = 'A-Za-zÀ-ÖØ-öø-ÿ\\u0100-\\u024F\\u0300-\\u036F\\u1E00-\
 /* Han characters: no spaces are written, and in Classical Chinese the character IS the word,
    so each one tokenizes on its own (a run must NOT collapse into a single token). */
 const HAN_CLASS = '\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF';
-const WORD_RE = new RegExp('[' + HAN_CLASS + ']|[' + WORD_CLASS + ']+(?:[-\\[\\]()][' + WORD_CLASS + ']+)*', 'g');
+/* the lookahead: the Avestan stops share the letters' high surrogate, which must not match on its own */
+const WORD_RE = new RegExp('[' + HAN_CLASS + ']|(?!\\uD802[\\uDF36-\\uDF3F])[' + WORD_CLASS + ']+(?:[-\\[\\]()][' + WORD_CLASS + ']+)*', 'g');
 // glossary key for a token: editorial brackets/parens stripped, lowercased (eorl[as] → eorlas).
 // Mongolian free-variation selectors and the MVS (U+180B–180E) are invisible shaping controls —
 // stripping them here (and authoring glossary keys without them) means an unseeable character
@@ -5817,6 +5829,20 @@ SIGN_GLOSSARIES["phoenician"] = { type: "alphabet", letters: [
  ["qōp","\u{10912}","ק","q","k made far back"],["rōš","\u{10913}","ר","r","'head'; easily confused with d"],["šīn","\u{10914}","ש","š","sh"],
  ["tāw","\u{10915}","ת","t","'mark'"]] };
 
+/* Avestan (Videvdad, 2026-12-25): the letters that occur in the published chapters. */
+SIGN_GLOSSARIES["avestan"] = { type: "alphabet", groups: [["Vowels", [["𐬀", "a", "a"], ["𐬁", "ā", "a in father"], ["𐬃", "ā̊", "aw in awe, long"], ["𐬄", "ą", "a said through the nose"], ["𐬆", "ə", "a in about"], ["𐬇", "ə̄", "the same, held longer"], ["𐬈", "e", "e in bed"], ["𐬉", "ē", "ay in day, without the glide"], ["𐬊", "o", "o in hot"], ["𐬋", "ō", "o in go, without the glide"], ["𐬌", "i", "i in bit; doubled (ii), y"], ["𐬍", "ī", "ee in see"], ["𐬎", "u", "u in put; doubled (uu), w or v"], ["𐬏", "ū", "oo in moon"]]], ["Consonants", [["𐬐", "k", "k"], ["𐬑", "x", "ch in Scottish loch"], ["𐬒", "x́", "a softer x; only in the old hymn language"], ["𐬔", "g", "g in go"], ["𐬖", "γ", "a soft g made far back"], ["𐬗", "c", "ch in church"], ["𐬘", "j", "j"], ["𐬙", "t", "t"], ["𐬝", "t̰", "a t cut short, at the end of a word"], ["𐬛", "d", "d"], ["𐬜", "δ", "th in this"], ["𐬚", "θ", "th in thin"], ["𐬞", "p", "p"], ["𐬠", "b", "b"], ["𐬡", "β", "a v made with both lips"], ["𐬟", "f", "f"], ["𐬢", "ŋ", "ng in sing"], ["𐬥", "n", "n"], ["𐬧", "ṇ", "n before another consonant"], ["𐬨", "m", "m"], ["𐬫", "y", "y, at the start of a word"], ["𐬬", "v", "v, at the start of a word"], ["𐬭", "r", "r, tapped"], ["𐬯", "s", "s"], ["𐬰", "z", "z"], ["𐬱", "š", "sh"], ["𐬴", "ṣ̌", "sh; once a separate sound"], ["𐬲", "ž", "s in measure"], ["𐬵", "h", "h"]]]] };
+function renderAvestanAlphabet(sg){
+  let h = '<div class="abcNote">This alphabet was made in Sasanian Iran to write down scripture that had been handed on by heart, and it '
+    + 'records the sound of the recitation closely: unlike most of its neighbours it writes every vowel. It runs right to left, the '
+    + 'letters do not join, and a stop follows every word. <b>ii</b> and <b>uu</b> inside a word are y and w.</div>';
+  sg.groups.forEach(g => {
+    h += '<div class="smGroup"><h4>' + escapeHtml(g[0]) + '</h4><table class="abc ph av"><tr><th>letter</th><th></th><th class="abcn" style="text-align:left">sound</th></tr>'
+      + g[1].map(a => '<tr><td class="f" style="font-family:\'Noto Sans Avestan\',serif">' + escapeHtml(a[0]) + '</td><td class="snd">' + escapeHtml(a[1])
+        + '</td><td class="abcn">' + escapeHtml(a[2]) + '</td></tr>').join('') + '</table></div>';
+  });
+  return h;
+}
+
 function renderKicheAlphabet(sg){
   const a = sg.groups;
   const row = r => '<tr><td class="f">' + escapeHtml(r[0]) + '</td><td class="f">' + escapeHtml(r[1])
@@ -5856,7 +5882,7 @@ function renderPhoenicianAlphabet(sg){
     + 'ancestor of Greek and Latin and the same twenty-two letters, in the same order, as Hebrew — the square Hebrew '
     + 'script is a later shape of the same letters, which is why the <b>𐤀→א</b> switch can swap them one for one. '
     + 'The vowels in the line under each section are a modern reconstruction.</div>';
-  h += '<div class="smGroup"><table class="abc">'
+  h += '<div class="smGroup"><table class="abc ph">'
      + '<tr><th>name</th><th>letter</th><th>Hebrew</th><th>value</th><th class="abcn" style="text-align:left">notes</th></tr>';
   sg.letters.forEach(a => {
     h += '<tr><td class="snd">' + escapeHtml(a[0]) + '</td><td class="f" style="font-family:\'Noto Sans Phoenician\',serif">'
@@ -6449,6 +6475,13 @@ function openSigns(){
     $('smTitle').textContent = 'The Phoenician alphabet';
     $('smSub').textContent = 'Twenty-two letters, consonants only, right to left — the same alphabet, letter for letter, as Hebrew.';
     $('smBody').innerHTML = renderPhoenicianAlphabet(sg);
+    $('signModal').classList.add('open');
+    return;
+  }
+  if (story.script === 'avestan'){
+    $('smTitle').textContent = 'The Avestan alphabet';
+    $('smSub').textContent = 'Right to left, a letter for every sound, vowels included.';
+    $('smBody').innerHTML = renderAvestanAlphabet(sg);
     $('signModal').classList.add('open');
     return;
   }
@@ -8720,7 +8753,7 @@ function loadStory(s){
   if (sb){
     sb.style.display = signGlossaryFor(s) ? '' : 'none';
     sb.textContent = (s.script === 'ethiopic') ? '📜 Fidäl'
-                   : (s.script === 'mongol' || s.script === 'devanagari' || s.script === 'arabic' || s.script === 'kiche' || s.script === 'phoenician' || s.script === 'tibetan' || s.script === 'hangul') ? '📜 Alphabet' : '📜 Signs';
+                   : (s.script === 'mongol' || s.script === 'devanagari' || s.script === 'arabic' || s.script === 'kiche' || s.script === 'phoenician' || s.script === 'avestan' || s.script === 'tibetan' || s.script === 'hangul') ? '📜 Alphabet' : '📜 Signs';
     sb.title = (s.script === 'tibetan') ? 'Alphabet — the Tibetan letters, and how the spelling is said'
       : (s.script === 'hangul') ? 'Alphabet — the Korean letters, the old letters in this book, and how the spelling is said'
       : (s.script === 'kiche') ? 'Alphabet — how to pronounce the K\u2019iche\u2019 letters'

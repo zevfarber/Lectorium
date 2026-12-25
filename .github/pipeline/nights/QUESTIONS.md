@@ -5948,3 +5948,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form, by the second helper. No dictionary was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 592 (P1764L17–P1767L04, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once by a second, who wrote a translation of their own from the archive's lines first; the publisher, a third, read the whole English once against the Arabic and changed nothing in it. The second helper changed inna for anna after yaqūlu (three times) and one word of the literal line. The publisher dropped one needless glossary extension (الزَّوْجُ).
+- The publisher saw eleven lines in crops of our scan and the Toronto copy, among them those of all five misprints, and no page whole; the helpers before looked at pp. 155–157 whole. The rest rests on the archive.
+- Corrected and noted, each seen in both copies: P1764L20 الحارية (الجارية) and فاخدت (فاخذت), P1765L10 الليله (الليلة), P1765L14 واعر (وامر), P1766L04 ناحيه (ناحية).
+- P1766L20 وركبها is read as an imperative, "help her up"; "and he mounted her on it" is possible, and the reader is not told. P1767L01 بكائها is kept as printed, with a note.
+- The new glossary entries were read; the older ones in shortened form, by the second helper. No dictionary was opened.
+- The part label is ours. No advisory: the crow's last saying is bawdy but plain, and nothing is skipped.
+- Nothing waits on the owner.

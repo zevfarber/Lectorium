@@ -47,6 +47,7 @@ Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvi
 Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before; Magni, Móði, Þrúðr, Vingnir and Hlóra, the giants and giantesses (Hrungnir, Geirröðr, Þrívaldi, Leikn, Starkeðr, Gjálp, Keila, Kjallandi, Lútr, Leiði, Búseyra, Hengjankjapta, Svívör), Vimur, Geirröðargarðar, Vágasker, Singasteinn, Vindlér, Vánargandr stay, and the poets with their by-names (Ölvir hnúfa, Eysteinn Valdason, Gamli, Þorbjörn dísar-skáld, Vetrliði, Þórðr Sjáreksson). Lists of names: genitives with “of” in `i`; compounds in -áss are “the … god” (`l` “…-Áss”). Fenrisúlfr as before (the Fenris-wolf / the wolf Fenrir), Úlfr alone the Wolf. Goðrún is so spelt here.
 Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, Mökkurkálfi, Járnsaxa, Gróa, Aurvandill (hinn frœkni: the Bold), Haustlöng, Meili, Haki, Svölnir, Beli, Geitir, Einriði, Þórleifr stay; Grjótúnagarðar stays (Grjótún in the stanzas). Aurvandils-tá is Aurvandill's Toe, Hrungnishjarta “Hrungnir's heart”. Jörð and Grund as Thor's mother are Earth and Ground. Ása-Þórr is Thor of the Æsir. The story is told in the past in `i`; the meaning of a kenning stands beside its picture.
 Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l` Gríðr's-staff), Gjálp, Greip, Vimur, Víðarr the Silent, Þórsdrápa stay. In the poem Þóarr is Thor, Þriði is Third (Odin); Gautr, Gauti, Rögnir, Grímnir, Jólnir (Odin), Iði, Ymsi, Þorn, Gangr, Mörn, Glaumr, Ella, Endill, Hrekkmímir, Hrímnir, Gandvík, Feðja, Listi, Þröng (Freyja), Atli (Thor) stay. Peoples that stand for giants: Scots, Danes, Welsh (Kumrar), Britons, Sweden in English; Hörðar and Rygir stay. Gammleið is “Vulture-way”. Words the editor calls unintelligible are left out of `i`, and the note says so.
+Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as before; Fjörgynn, Fulla, Fensalir, Hnoss, Sessrúmnir, Járnsaxa, Þjazi (Þjatsi in verse), Hœnir, Meili, Rögnir, Fárbauti, Vár, Mörn, Sigyn, Hymir, Brunnakr, Níðuðr, Ingvi-Freyr, Gefn, Veiðr, Greip, Ónarr, Auðr, Báleygr, Rán, Ægir's nine daughters, Gymir, Grotti, Amlóði, Mundilfari, Glenr stay, and the sea-kings Heiti, Rakni, Beiti. Finnr is “Finn” in `l` and `i`. Knútr is Canute, Míkáll Michael; Barreyjar-skáld is the poet of Barrey, Hallfreðr vandræðaskáld Hallfreðr the Troublesome Poet. In the lists the genitives are “of …”. God is named in `i` beside the picture where a verse is Christian.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -308,3 +309,16 @@ Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l`
 | þrjótr | defier | defier |
 | ekkja (in verse) | widow | woman |
 | knátti (in verse) | did | (past tense only) |
+| elja | rival | rival (note) |
+| sværa | mother-in-law | mother-in-law |
+| ellilyf | old-age-cure | cure for old age |
+| grátfagr | weeping-fair | beautiful in tears |
+| ástaguð | love-god | god of love |
+| snót | lady | lady |
+| tívi | god | god |
+| þollr | tree | tree |
+| ginnregin | great-powers | mighty gods |
+| flotnar | seamen | seamen |
+| ræsir | prince | prince |
+| tyggi | king | king |
+| baugskerðir, menþverrir | ring-harmer, necklace-lessener | the man who breaks up rings, makes necklaces fewer |

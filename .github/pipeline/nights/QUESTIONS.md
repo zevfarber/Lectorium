@@ -5614,3 +5614,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Our reading, not certain: P1695L03 والركاب as rukkāb, ‘riders’ (rikāb, ‘riding-camels’, is possible; note).
 - From general knowledge, not looked up in a source: that the two verses are close to al-Nābigha's own ode on Solomon; the date of his death; white as the Umayyad colour.
 - No advisory: nothing is skipped.
+
+## PDF 1786–1793 (pp. 1764–1771, vol. 3 pp. 155–162, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 13 places differed. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and in the same way looked at the separate final ه or ة of the text (70 words; three more, P1767L10 امرأة, P1767L10 مكيدة and P1769L14, fell outside the crops) and at six more words marked as unsure or unusual. The rest of the text, on which the two agreed, was not read a third time.
+- **Final ه.** The first reader took ten of them for ة with the two dots run together. They are ه: this type's ه has a notched top, the same in all these words, while a real ة has two dots standing clear above the letter (P1764L02 مدة, P1764L19 العادة). So P1764L01 قصره, P1764L04 عنده, P1764L08 احملوه فحملوه, P1764L19 قصره, P1765L10 وجهزه, P1765L20 اكلوه, P1767L01 ولده, P1769L01 اليه, P1771L21 فهذه.
+- For the same reason the archive of the batch before is corrected: P1762L05 اخذه (it had اخذة). P1763L14 هذة was looked at again and stays: its two dots are clear in both copies.
+- The other three differences settled for the second reader: P1765L14 واعر (one open letter before the ر in both copies; وامر is meant), P1767L09 اِنّ (no fatha printed), P1770L21 اروج (a small dot inside the last letter in both copies; اروح is meant). For the first reader: P1769L04 استرلي, closed up in both copies (استر لي).
+- Likely misprints, kept as printed: P1764L20 الحارية (الجارية), P1764L20 فاخدت (فاخذت); P1765L10 الليله (الليلة); P1766L04 ناحيه (ناحية); P1767L01 بكائها (بكاءها); P1771L13 زوحي (زوجي); P1771L20 زرقا (زرقاء).
+- Still open (the reading given is the better one, not a certain one):
+  - P1764L03 ابن: the dot is long in both copies and could be the two of اين.
+  - P1767L08 ونور: the last letter is short in both copies and could be د.
+  - P1769L12 جاء: the hamza is closed and larger than usual in both copies, like a small و.
+- Other words closed up in print stay joined: P1766L15 مالسيدتك, P1766L16 وماردها, P1767L06 السعيدان, P1768L01 فلماقرأ, P1768L14 معناساعة, P1769L11 فانكان, P1769L19 السعيدان, P1770L04 انكان, P1770L22 بدالك, P1771L07 مدّيده.
+- The signature at the foot of p. 1770 (ق) is not transcribed.
+- Nothing waits on the owner.

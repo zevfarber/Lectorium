@@ -271,6 +271,13 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Snæfellsnes, Nes (= Snæfellsnes), Haukadalsskarð, Bitra, Eyrr | left, in the nominative (the note explains) |
 | lest | pack-train | pack-train |
 | skreið | dried-fish | dried fish |
+| Húnavatnsþing | the-Húnavatn-assembly | the Húnavatn assembly |
+| Sǫlvi enn prúði | Sǫlvi the Splendid |
+| Haraldr hringr | Haraldr Ring |
+| Ambáttará, Þverá (on Vatnsnes), Bjargaóss, Bjǫrg, Gilsbakki, Horn | left, in the nominative (the note explains) |
+| heraðssekð, útanferð | district-outlawry, out-journey | banishment from the district, going abroad |
+| vinnumaðr, verkmaðr | work-man | workman |
+| fjaðraspjót | feather-spear | feather-spear |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

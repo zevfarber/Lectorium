@@ -129,6 +129,10 @@ Record: `../text-sources.json`.
 | Ljá, Laxá | left; the note explains |
 | Garpsdalr, Gilsfjǫrðr, Króksfjǫrðr, Skálmarnes, Hallsteinsnes, Þorskafjǫrðr | left; the note explains |
 | Garpsdalsgoði | the Garpsdalr-goði (`l`); the goði of Garpsdalr (`i`) |
+| Hallbjǫrn slíkisteinsauga | Hallbjǫrn Whetstone-Eye |
+| Urðir, Skálmarfjǫrðr, Bláskógaheiðr, Hvammsdalr, Lambadalr | left; the note explains |
+| Bróka-Auðr | Breeches-Auðr |
+| Hólsmenn, Laugamenn | the Hóll-men, the Laugar-men (`l`); the people of Hóll, of Laugar (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -281,5 +285,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | kinnhestr | cheek-horse | slap in the face |
 | brautgangs hǫfuðsmátt | head-opening of divorce | neck-opening low enough for a divorce |
 | féskipti | property-division | division of property |
+| seiðmaðr | seiðr-man | sorcerer (note: seiðr, a kind of magic) |
+| setgeiri | seat-gore | gore in the seat (of breeches) |
+| brautgangssǫk | cause of divorce | ground for divorce |
+| karlkona | man-woman | masculine woman |
+| vetrhús | winter-houses | the farm itself (as against the shieling) |
+| hvílugólf | bed-floor | bed-closet |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

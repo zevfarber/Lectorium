@@ -1387,6 +1387,8 @@ function simplifyConfig(story){
   // Old Norse: same þ/ð/æ letterforms plus the nasal vowel ǫ and the ligature œ; keep acute length marks.
   if ((story.language && /norse/i.test(story.language)) || /[ǫœǪŒ]/.test(txt))
     return { label: 'þ→th', title: 'Plain letters — þ→th, ð→d, æ→ae, ǫ→o, œ→oe (accents kept)', fn: plainLettersON };
+  // Kurdish (Yazidi prayer): the line beneath already gives today's plain spelling
+  if (/^Kurdish/.test(story.language || '')) return null;
   // Old English letterforms (þ ð æ) or vowel-length macrons → the plain-letters view
   if (/[þðæÞÐÆ]/.test(txt) || /̄/.test(txt.normalize('NFD')))
     return { label: 'þ→th', title: 'Plain letters — þ, ð → th, æ → ae, length marks hidden', fn: plainLetters };

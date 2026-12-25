@@ -45,3 +45,4 @@
 - 2026-12-25 · grettis-saga-035 · published · 15 units; drafted by one helper, reviewed by another in two passes against pp. 164–165 after an own translation of the whole part; no LEXICON entry
 - 2026-12-25 · grettis-saga-036 · published · 80 units; drafted by one helper, reviewed by another in two passes against pp. 165–173 after an own translation of the whole part; no LEXICON entry
 - 2026-12-25 · grettis-saga-037 · published · 53 units; drafted by one helper, reviewed by another in two passes against pp. 173–177 after an own translation of the whole part; no LEXICON entry
+- 2026-12-25 · grettis-saga-038 · published · 30 units; drafted by one helper, reviewed by another in two passes against pp. 177–179 after an own translation of the whole part; LEXICON: miðfitjum, vistaferli

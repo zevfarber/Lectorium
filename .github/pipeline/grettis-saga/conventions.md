@@ -290,6 +290,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | klyf | pack | half-load (note: one side of a pack-horse's load) |
 | geirnagli | spear-nail | spear-nail |
 | buklari | buckler | buckler |
+| Spjótsmýrr, Miðfitjar, Vestfirðir, Sámsstaðir, Tunga (Snorri goði's farm), Reykjanes (by Reykjahólar) | left, in the nominative (the note explains) |
+| Snorri goði | Snorri goði (`l`), Snorri the goði (`i`) |
+| málfriðr | case-peace | truce from lawsuits |
+| málaferli | case-dealings | lawsuits |
+| vistaferli | lodging-matters | place to stay |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

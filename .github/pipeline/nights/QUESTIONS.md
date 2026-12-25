@@ -5694,3 +5694,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: P1707L15 قصر, read qiṣar, 'lowness' (qaṣr, 'palace', is possible, noted); P1708L19 ما ردت, translated as printed; P1709L02 قديم الازل, taken as God; P1709L08 لذاك and به, unclear what they point to; P1709L10 manāʿ for manīʿ, not found in a dictionary; the metres.
 - The part title 'The Tablets above the City of Brass' is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 573 (P1709L13–P1712L11, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry (shortened form) and the six extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1710L21 الي (corrected and noted); P1709L20 and P1709L21, P1710L04 يوم خيره (faint in ours, clear in Toronto), P1711L09 الامير له موسى and P1711L18 المجرِّب, as archived. P1710L21 موسى: something thickens the foot of the last letter in both copies, but no separate dots are seen; the archive is left.
+- Not confirmed: P1709L20 استقاد, 'made submit', by the sense, not found in a dictionary; P1710L04, a short clause that may be damaged (noted); P1710L11 مشيدها, taken as a noun; the metres. The Qurʾān places and Lane's note on the Verses of Safety were opened by the drafter, not again by the publisher.
+- The part title 'The Ladder to the Wall' is ours. No advisory: twelve bewitched men throw themselves from the wall (P1711L09-L18), translated in full; nothing is skipped.
+- Nothing waits on the owner.

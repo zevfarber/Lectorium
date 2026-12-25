@@ -58,6 +58,7 @@ Part 32: poets with their by-names as before (Óttarr the Black, Gunnlaugr ormst
 Part 33: Hjaðningar, Heðinn Hjarrandason, Högni, Hildr, Dáinsleif, Háey (Hoy, in the note), Svölnir, Viðrir (Odin), Þrúðr, Rán, Sif, Hveðra, Hjarrandi, Reifnir, Geitir, Sveiði, Sölsi, Gylfi, Meiti, Heiti (sea-kings), Siggja, Aumar, Körmt, Agðir, Listi, Garðar, Ragnarøkr, Urðarbrunnr (`l` Urðr's-spring) stay; Hjaðningavíg in `i`. Poets with their by-names (Víga-Glúmr, Erringar-Steinn, Þórðr Sjáreksson, Máni, Refr, Eyjólfr dáðaskáld, Styrkárr Oddason, Skapti Þóroddsson, Eilífr kúlnasveinn, who is not Eilífr Guðrúnarson, Sigvatr). Orkney, Sicily, Jerusalem, the Jordan, Greece, Rome, Mary, White Christ in English form.
 Part 34: Miklagarðr is Constantinople, Jórsalir Jerusalem, Saxland Saxony, Mön the Isle of Man; Gautar, Hörðar, Farmatýr, Öglói, Sýr, Hilditönn, Torf-Einarr, Jarizleifr (Jaroslav, in the note), Þorfinnr, Rögnvaldr (the Old), Viðurr, Gautr, Yggr, Móði stay. hersar and hölðar stay in the chapter that defines the ranks (hersir is “chieftain” elsewhere). bragr, hróðr, óðr, mærð, lof stay where they are listed as names of poetry. Poets as before (Glúmr Geirason, Arnórr jarlaskáld, Kormákr, Snæbjörn, Þórðr Kolbeinsson, Úlfr Uggason, Bragi the Old).
 Part 35: the lists of names (heaven, sun, moon, bear, stag, horses, oxen, serpents, wind, raven, eagle) keep the Norse words in `i`, and the notes explain those that can be explained; cattle, sheep and swine are in English where English has a word. bönd, höpt, rögn, jólnar, díar stay where they are listed as names of the gods. Hlöðyn, Fjörgyn, Eldir, Danr, Geri, Freki, Vitnir, Gjálp, Huginn, Muninn, Hlökk, Járnsaxa, Haddingjar, Veiga, Agðir, Körmt, Elfr, Þorgrímsþula, Kálfsvísa, Alsvinnsmál (Alvíssmál in the note) stay; Ginnungagap as before. Horses and riders stand in the nominative in `l` and `i`. Poets as before (Illugi, Hallr, Völu-Steinn, Víga-Glúmr, Skúli Þorsteinsson, Hallvarðr).
+Part 36: the names for the sea, for fire and for kings are given in Norse where the chapter lists them (marr, lögr, haf, logi, bál, allvaldr, fylkir …), and translated in the verses. Ægir and Rán stay, with their daughters; ægir “sea” is a common word. The months keep their Norse names in `i`, with the meaning beside them at the first mention. Viðrir, Yggr (Odin), Þrúðr, Lofn, Hlökk, Skögul, Þórir (for Thor), Gusir, Glammi, Haki, Hrund, Hísing, Nið, Raumar, Heinir, Eydanir (the Danes of the islands), Sigtúnir, Jóm, Alsvinnsmál stay; Man, Shetland, Norway, the Danes, the Finns are English. Poets with their by-names (Hornklofi, Refr, Bölverkr, Brennu-Njáll, Valgarðr, Ormr, Þorleikr the Fair, Markús, Grani, Atli, Haldórr, Gizurr).
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -456,3 +457,13 @@ Part 35: the lists of names (heaven, sun, moon, bear, stag, horses, oxen, serpen
 | heiðingi | heath-goer | heath-goer (the wolf) |
 | blóðorri | blood-grouse | blood-grouse (the raven) |
 | grœðir | sea | sea |
+| allvaldr | all-ruler | ruler, ruler of all |
+| fylkir | host-leader | leader of the host |
+| vísi | prince | prince |
+| harri | lord | lord |
+| hertogi | army-leader | duke; hertogi where the word is explained |
+| landreki | land-ruler | ruler of the land |
+| mæringr | famous-man | famous man, famous prince |
+| hyrr, funi, brími, leygr | fire, flame | fire, flame |
+| jafndœgr | even-day | equinox |
+| fardagar | moving-days | moving days |

@@ -473,3 +473,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | is mithig dóib a thechta | it-is high-time for-them its going | it is high time for them to go to it |
 | ríg Macha; comeirget | the-kings of-Macha; let-arise | the kings of Macha; let … rise up |
 | scritha, minardini, ebhlatt / eblait, gonben (unknown, 064) | as in the Irish | left in Irish |
+| nert don t-ṡeón ocus don t-ṡolud | strength to-the omen and to-the good-sign | strength … to the sign and to the omen |
+| túath-themracha (damaged: tuaidibrecha) | look-out-mounds | look-out mounds |
+| slaide, slechtad, tóchtad, tinme, airlech, essargain | hewing, cutting-down, hacking, lopping, slaughtering, smiting | to hew and to cut down, to hack and to lop, to slaughter and to smite |
+| noecharptig; ferchutredaig | nine-chariot-fighters; ferchutredaig | the nine chariot-fighters; ferchutredaig (left in Irish; a kind of bodyguard) |

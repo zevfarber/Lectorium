@@ -229,6 +229,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Þórhallr Vínlendingr | Þórhallr, the Vínlendingr (left; the note explains; Vindlendingr in chapter 14) |
 | hestaþing | horse-meeting | horse-fight |
 | tvímánuðr | two-month | tvímánuðr (the note explains) |
+| Þórarinn enn spaki | Þórarinn the Wise |
+| Sæmundr enn suðreyski | Sæmundr the Hebridean |
+| Þóreyjargnúpr | left, in the nominative (the note explains) |
+| Heiðarvígin | the-Heath-Killings | the Killings on the Heath |
+| þeir Barði (with those with him) | Barði-and-his-men | Barði and his men |
+| ójafnaðr | injustice | overbearing ways |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

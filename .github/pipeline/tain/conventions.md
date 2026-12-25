@@ -459,3 +459,6 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | dét, colg dét (of a sword) | of-tooth | tooth-hilted |
 | iallacranna; aráidi; ferbolg | sandals; cloaks; bag (sheath, of a sword) | sandals; cloaks; bag (sheath) |
 | uainecda, faol, morglindidhe, airdcenn, treabarda, brefecha, temerdha, engacha, fetha, daimthinn (unknown or uncertain, 061) | as in the Irish | left in Irish |
+| tuachles; all Bodhba; bruth biasta (names of Conall, 062) | cunning-feat; cliff of-the-Bodb; rage of-a-monster | cunning; the cliff of the Bodb; the rage of a monster |
+| blæ (garment); imalta; nímo carat anairich; i fathad / i fotha (uncertain, 062) | as in the Irish | blæ; hilt-pieces; left in Irish; left out, with a note |
+| sról ríg | satin of-kings | kings’ satin |

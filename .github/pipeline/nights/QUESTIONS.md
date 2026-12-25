@@ -5843,3 +5843,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The publisher read the new glossary entries and the ten extensions; older entries were read by the second helper, in shortened form. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped, and the persons of the tale are adults.
 - Nothing waits on the owner.
+
+## PDF 1842–1849 (pp. 1820–1827, vol. 3 pp. 211–218, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 19 lines differed, all but three only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at seven more words (named below). The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the first reader: P1820L05 الكفوز (a closed loop with one dot in both copies; الكنوز is meant); P1824L12 في (dotted).
+- Settled for the second reader: P1821L09 ضربوني (the two dots have run into the tail as one thick blot, in both copies).
+- Settled for the first reader, closed up in both copies: P1820L10 ياولدي, P1820L11 ومدّيده, P1820L17 اماهذا, P1822L01 ولاتظن, P1822L06 ياولدي, P1822L21 وصارلك, P1823L03 مايفيدك, P1823L08 تمدّيدك, P1824L03 ياولدي, P1825L01 لابدان, P1825L04 يمديده, P1825L09 امديدي, P1825L22 لابدانها, P1826L10 السعيدان, P1826L22 الاتسأل, P1827L22 مانابه.
+- Looked at and confirmed, probably misprints, no dot in or under the ح in either copy: P1823L04 محبور (مجبور), P1823L04 والخرح (والخرج), P1826L12 الخرح (الخرج).
+- Also looked at and kept: P1825L13 طلب (no ت in either copy; the sense wants طلبت); P1825L15 الرصد (the last letter is damaged in both copies); P1825L17 وابقيه (the last letter is worn in both); P1827L13 اَلَا (a small tick left of the second fatha in both copies is not written).
+- From the readers' notes, not looked at again: P1827L18 علي (dotted; على is meant); P1824L09 شي without hamza; final ه without dots in P1820L15 الحاله, P1821L19 الخيمه, P1824L19 والكنافه, P1825L14 الاطعمه, P1826L16 الاطعمه.
+- Final ه: one reader enlarged 72 separate ones; the other did not check them so.
+- The signature at the foot of p. 1826 is not transcribed.
+- Nothing waits on the owner.

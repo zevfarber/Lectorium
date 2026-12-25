@@ -626,6 +626,19 @@ Record: `../text-sources.json`.
 | Bjǫrn gullberi | Bjǫrn Gold-Bearer |
 | lǫgrétta | the lǫgrétta (`l`), the Law Council (`i`) |
 | Rangæingabúð | the booth of the Rangá people |
+| Þorkell fullspakr | Þorkell full-wise (`l`); Þorkell the Full-Wise (`i`): grandfather and grandson |
+| Þiðrandi enn spaki | Þiðrandi the Wise |
+| Spak-Bersi | Wise-Bersi |
+| Brodd-Helgi | Brodd-Helgi (not translated; broddr “spike” in the note) |
+| Øxna-Þórir, Graut-Atli | Oxen-Þórir, Porridge-Atli |
+| Þorsteinn enn hvíti | Þorsteinn the White |
+| kvánríki | wife-rule (`l`); being ruled by one's wife (`i`) |
+| góðar viðtǫkur | good receptions (`l`); a good welcome (`i`) |
+| samþingisgoði | fellow-thing-goði (`l`); goði of the same assembly (`i`) |
+| standa undir (nauðsyn) | stand under (`l`); take up (someone's need) (`i`) |
+| loklausa / geip | nonsense / babble |
+| fémúta | bribe |
+| Knappavǫllr, Bjarnanes, Lón, Geitahellur, Heydalir, Breiðdalsheiðr, Hrafnkelsstaðir, Bersastaðir, Valþjófsstaðir, Lagarfljót, Hof (in Vápnafjǫrðr), Krossavík, Fljótsdalr, Fljótsdalsherað, Øxarhraun, Sviðinhornadalr | as in the Norse; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

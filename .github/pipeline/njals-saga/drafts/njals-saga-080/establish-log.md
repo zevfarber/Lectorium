@@ -10,4 +10,4 @@ The settler looked at the place in the table on fresh crops and read pp. 318–3
 
 As printed: 321.23 hánum beside 321.21 honum; Sigfúss- with three s 323.20, 324.3; the by-names þryms and þiðranda with small letters (321.10–11, 322.8); 321.12 Þorkels dóttir in two words; 320.1 speech after a dash inside reported speech.
 Changed by the conventions: „ “ to “ ”; line-end hyphens joined; editor's headings, chapter and sentence numbers and margin matter left out.
-No brackets, italics or numerals in the text. No misprint corrected.
+No brackets, italics or numerals in the text. Misprint corrected (README rule 5b; found in review, 2026-12-25): 324.3 `konur sínur` → `sínar`; the readers had it as printed. Re-pinned.

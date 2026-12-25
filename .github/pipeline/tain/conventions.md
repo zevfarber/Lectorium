@@ -447,3 +447,10 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | tailc ocus tarbech forrópartatar / forḟópartatar | strongly and stormily they-attacked | with strength and storm they fell upon |
 | fodb (cutting tool) | a-fodb (a-tool in 042) | an axe |
 | anisc, forlomma, galiud, i fadi, brainech, dubartacha, hitte / itte, cuncan (unknown or damaged, 059) | as in the Irish | left in Irish |
+| tilach, boccóit (of a shield) | a-hill; a-grey-boss (líathboccóit) | a hill; a grey boss |
+| roth creda | a-wheel of-tin | a wheel of tin |
+| iurn athlegtha | iron re-melted | twice-melted iron |
+| bánargait | white-silver | white silver |
+| ruadderg | blood-red | blood-red |
+| dásachtach | frenzied | frenzied |
+| oenmuntind, thuidmechtaid, bláriud, threbnaid, dírna, cruimmthir, rigthi, luirg, ruitte, inchoisc, fachaslái (unknown or uncertain, 060) | as in the Irish | left in Irish |

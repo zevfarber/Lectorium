@@ -42,3 +42,5 @@
   Decided meanwhile: tain-058 ends at p. 753, line 8; tain-059 at p. 769, line 11; tain-060 at p. 785, line 8; tain-061 at p. 801, line 7, each at the end of a company. Nothing needed from you.
 - 2026-12-25, tain-062 to tain-064: the planned limit cut the description of the three wheeled towers (pp. 809–821) in two, and Láeg's poem ran over on to p. 841.
   Decided meanwhile: tain-062 ends at p. 809, line 3, before that company, so it is short and tain-063 is long; tain-064 runs to the end of the poem (p. 841, line 4). On p. 811, line 5, an abbreviation Windisch could not solve (d, and n with a stroke) is shown as “…”; the note will give it, with “two cubits” from the other copies. Nothing needed from you.
+- 2026-12-25, tain-060 (p. 779): two of the names Fergus gives Menn (“acci lómnach”, “lumne léitmenach”) are damaged or unknown words.
+  Decided meanwhile: the literal line keeps them in Irish; the idiomatic line has “the flying eagle” (the later copies' reading) and “the daring spear” (Windisch's guess), and the note says so. Nothing needed from you.

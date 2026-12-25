@@ -143,6 +143,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Elfráðr enn ríki, Játvarðr | Elfráðr the Mighty, Játvarðr (notes: Alfred the Great, Edward) |
 | Aðalsteinn, enn sigrsæli, enn trúfasti | Aðalsteinn (note: Athelstan), the Victorious, the Faithful |
 | Hákon enn góði | Hákon the Good |
+| Óláfr rauði, Skotakonungr | Óláfr the Red, king of the Scots |
+| Skotland; Norðimbraland, Jórvík, Bretland | Scotland; as in the Norse (notes: Northumbria, York, Wales) |
+| Álfgeirr, Goðrekr; Hringr, Aðils | as in the Norse |
+| Ragnarr loðbrók | Ragnarr Loðbrók (note: “shaggy breeches”) |
+| Vínheiðr, Vínuskógar | as in the Norse |
+| Áleifr, Alsteinn (in verse) | as in the Norse; note: Óláfr, Aðalsteinn |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -372,6 +378,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | ganga á mála | go into pay | take service for pay |
 | prímsignaz | be prime-signed | be marked with the cross (note) |
 | landvǫrn, landvarnarmaðr | land-defence, -man | defence, defender of the land |
+| hasla vǫll | hazel a field | mark out a field (with hazel rods) |
+| skattkonungr, undirkonungr | tribute-king, under-king | tributary king, king under another |
+| fara herskildi | go with war-shield | go harrying |
+| sveitarhǫfðingi | company-chief | company leader |
+| hirðstjóri | retinue-commander | commander of the retinue |
+| skillingr silfrs, mǫrk | shilling of silver, mark | silver penny (editor), mark |
+| halda land af | hold a land from | hold a land from |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

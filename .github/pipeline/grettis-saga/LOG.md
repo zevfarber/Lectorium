@@ -23,3 +23,4 @@
 - 2026-12-24 · grettis-saga-017 to 022 · established · chapters 19 (second part) to 26, pp. 75–102 · two independent readings from the page images: no letter different; the doubtful places settled on crops; pp. 75–79, 82, 87–89, 93, 97, 98 and 102 seen once more, the rest not · four misprints corrected (75.4; 77.1, 95.9 and 98.4 from the book’s own list; QUESTIONS.md) · pinned
 - 2026-12-25 · grettis-saga-017 · published · 71 units; drafted by one helper, reviewed by another in two passes against pp. 75–79 after an own translation of the whole part; no LEXICON entry
 - 2026-12-25 · grettis-saga-018 · published · 56 units; drafted by one helper, reviewed by another in two passes against pp. 79–82 after an own translation of the whole part; one LEXICON entry
+- 2026-12-25 · grettis-saga-019 · published · 99 units; drafted by one helper, reviewed by another in two passes against pp. 82–88 after an own translation of the whole part; no LEXICON entry

@@ -94,6 +94,7 @@ Record: `../text-sources.json`.
 | Knútr enn ríki | Knútr the Mighty |
 | Slysfjǫrðr | left, in the nominative (the note explains) |
 | Vágar, Sálfti | left, in the nominative (the note explains) |
+| Bjǫrn | Bjǫrn (a man; the note says that the word means ‘bear’); bessi is “Bruin” in `l`, “the bear” in `i` |
 | Háleygir | the-Hálogaland-men (`l`), the men from Hálogaland (`i`) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
@@ -188,6 +189,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | hverfa til (+ gen.) | turn to | embrace |
 | skotsilfr | spending-silver | something to spend |
 | byrðingr | cargo-ship | cargo ship |
+| híð, híðbjǫrn | den, den-bear | den, brown bear |
+| einstigi | a-one-path, the-path | narrow path |
+| feldr | cloak | cloak |
+| manngjǫld | man-payments | the full price of a man |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

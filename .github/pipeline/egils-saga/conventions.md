@@ -158,6 +158,9 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Langárfors, Langá, Álptá, Þverárhlíð, Hólmr | as in the Norse nominative |
 | Bersi goðlauss, Bjǫrn Hitdœlakappi, Illugi svarti, Þuríðr dylla | Bersi the Godless, Bjǫrn, Champion of the Hitdœlir, Illugi the Black, Þuríðr Dylla |
 | Gulaþing | the Gulaþing |
+| Sygnafylki, Hǫrðafylki | as in the Norse |
+| Álof, wife of Bjǫrn hǫlðr | Álof |
+| Askmaðr (Álfr) | Askmaðr (note: the queen’s brother Álfr) |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
@@ -405,6 +408,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | fjárheimta | property-claim | claim to property |
 | þýborinn, ambátt | slave-born, slave-woman | slave-born, slave |
 | skjóta máli til | shoot a matter to | refer to |
+| vébǫnd | holy-bonds | the holy bonds |
+| dómandi | judge | judge |
+| hólmganga | holm-going | duel |
+| níðingr | níðingr | níðingr (note) |
+| hertekinn, hernuminn | war-taken | taken by force |
+| lausir aurar | loose goods | movable goods |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

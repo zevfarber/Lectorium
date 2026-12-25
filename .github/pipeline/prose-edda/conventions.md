@@ -51,6 +51,7 @@ Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as be
 Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Víðarr, Gefjun, Skaði as before; Fornjótr, Hálfr, Vindsvalr, Svásuðr, Þrándheimr, Fimafengr, Eldir, Glasir, Fýrisvellir, Hölgi, Sigtýr, Brokkr, Sindri, the sons of Ívaldi, Vartari, Norðrsetudrápa stay. The puns stand in `i` with the Norse word in brackets: reynir, viðr, selja, lóg. svartálfar are the dark elves. The story of the treasures is told in the past in `i`.
 Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Odin), Róði and Gautrekr (sea-kings), Áli, Hœnir, Svartálfaheimr stay; Hreiðmarr, Fáfnir, Reginn, Otr and Andvari as in Reginsmál. Vanabrúðr is the bride of the Vanir. Bragi the poet and Einarr Skúlason as before. The story of the otter is told in the past in `i`, though the Norse moves between past and present.
 Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, Eylimi, Hjálprekr, Gjúki, Grímhildr, Gunnarr, Högni, Guðrún, Guðný, Gotthormr, Brynhildr (also Hildr), Atli Buðlason, Svanhildr, the Gjúkungar and Niflungar, the horses Grani and Goti, the swords Hrotti, Refill and Gramr, Gnitaheiðr, Hindafjall, Þjóð and Andvaranautr (`l` Andvari's-possession where the word is explained) stay; Rín is the Rhine. The story is told in the past in `i`; verses in simple metres line by line.
+Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr (Jörmunrekr in the verse; `l` and `i` keep Jörmunrekkr), Randvér, Bikki, Áslaug, Heimir, Hlymdalir, Sinfjötli, Ragnarr loðbrók, Litr (here a giant), Leifi, Rær, Hergautr and Foglhildr stay. Sigurðr sveinn is young Sigurðr (`l` Sigurðr the-boy). The story is told in the past in `i`; Bragi's stanzas are in plain prose, with the meaning of a kenning beside its picture.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -364,3 +365,15 @@ Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, 
 | eiðsvari | oath-sworn | bound by oath |
 | ormgarðr | snake-yard | snake pit |
 | leggja sverði | lay with-sword | thrust a sword through |
+| erfi | funeral-feast | funeral feast |
+| borðker | table-vessel | drinking cup |
+| skjóta eldi í | shoot fire into | set fire to |
+| haddblik | hair-bleaching | bleaching her hair |
+| leggja ráð fyrir | lay counsel before | give a plan |
+| heiptyrði | hate-words | words of hatred |
+| hirðmaðr | household-man | man of the household |
+| berja grjóti | beat with-stones | stone |
+| þáttr (of a story) | part | episode |
+| drápa | drápa | drápa |
+| sóknar álfr | elf of attack | elf of attack (the warrior) |
+| barmi | brother | brother |

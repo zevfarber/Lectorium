@@ -125,6 +125,8 @@ Record: `../text-sources.json`.
 | Þórðr Ingunnarson | Þórðr Ingunn's-son (`l`); Þórðr Ingunnarson (`i`) |
 | Barðastrǫnd, Hagi, Þykkvaskógr | left; the note explains |
 | Sælingsdalslaug | Sælingsdalr's-pool (`l`); Sælingsdalslaug (`i`) |
+| Þórðr enn lági | Þórðr the Low (`l`); the Short (`i`) |
+| Ljá, Laxá | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -268,5 +270,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ráða draum | read a dream | explain (read) a dream |
 | girndaráð | love-match | the match one would have wished for |
 | siðaskipti | change-of-faith | change of faith |
+| œgishjálmr | helm-of-terror | “hold in awe” (note) |
+| mestr fyrir sér | greatest for himself | most outstanding |
+| standa yfir hǫfuðsvǫrðum e-s | stand over the scalp of | stand over (someone's) dead body (note: be his killer) |
+| hǫfuðbani | head-slayer | (his own) death |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -33,3 +33,4 @@
 - 2026-12-25 · laxdaela-saga-023 · published · 45 units; drafted by one helper, reviewed by another in two passes against pp. 84–87; 64 new glossary forms; four LEXICON entries (samfǫrum, húðfati, húðfatit, rifjum)
 - 2026-12-25 · laxdaela-saga-024 · published · 69 units; drafted by one helper, reviewed by another in two passes against pp. 87–91; 132 new glossary forms; four LEXICON entries (þorfinna, ófalastr, selfǫr, steingrímr); the notes at 87.18, 88.7, 89.15, 89.16 and 91.1 give the print's reading
 - 2026-12-25 · laxdaela-saga-025 · published · 50 units; drafted by one helper, reviewed by another in two passes against pp. 91–95; 119 new glossary forms; one LEXICON entry (vangeymslu)
+- 2026-12-25 · laxdaela-saga-026 · published · 37 units; drafted by one helper, reviewed by another in two passes against pp. 95–97; 55 new glossary forms; no LEXICON entry; the note at 96.1 gives the print's reading

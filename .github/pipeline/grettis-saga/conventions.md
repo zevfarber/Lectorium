@@ -242,6 +242,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | vetrnætr | the-winter-nights | the Winter Nights |
 | traðkr | trampled-ground | trampled place |
 | ríða húsum | ride the-houses | ride the roofs |
+| Víga-Barði (print: Vígabarði) | Víga-Barði (left; the note explains) |
+| Tunga (in Vatnsdalr) | left, in the nominative (the note explains) |
+| aptrgangr, aptrgǫngur, reimleikar | walking-again; ghosts, hauntings; hauntings | haunting; ghosts, hauntings; hauntings |
+| tíðamenn | service-men | churchgoers |
+| trǫllahendr | troll-hands | the hands of trolls |
+| óvættr | evil-creature | evil creature |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

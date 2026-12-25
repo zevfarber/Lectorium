@@ -5887,3 +5887,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form, by the second helper only. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 588 (P1755L18–P1757L22, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader.
+- No difference of sense was found. Changed: one needless glossary extension dropped (الصباح). The English was left as drafted.
+- No page was read whole by the publisher; the drafter looked at pp. 146–148 once. The publisher saw eight lines in crops of both copies (P1756L22, P1757L09, L11, L16, L17, L19–L21); the rest rests on the archive.
+- Corrected and noted, seen in both copies: P1757L21 الضباح (الصباح).
+- P1757L17 فاني: enlarged beside اطيق in the same line. The Toronto copy has one clear dot; the spur on ours is a flaw of our copy. ف stands; this word is settled.
+- Our readings, not noted for the reader: P1756L22 الملّون, shadda printed over the ل, set on the و; P1757L18 يبلي read yubliya (verb IV); P1757L20 لكونك تندم read as the reason for the warning.
+- The new glossary entries were read; the older ones in shortened form. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

@@ -93,6 +93,7 @@ Record: `../text-sources.json`.
 | Ǫgmundr illi | Ǫgmundr the Bad |
 | Knútr enn ríki | Knútr the Mighty |
 | Slysfjǫrðr | left, in the nominative (the note explains) |
+| Vágar, Sálfti | left, in the nominative (the note explains) |
 | Háleygir | the-Hálogaland-men (`l`), the men from Hálogaland (`i`) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
 
@@ -184,6 +185,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | hólmganga, skora á hólm | duel, challenge to island | duel, challenge to single combat |
 | ganga berserksgang | go berserk's-going | go into the berserk frenzy |
 | fatabúr | clothes-store | clothes-store |
+| hverfa til (+ gen.) | turn to | embrace |
+| skotsilfr | spending-silver | something to spend |
+| byrðingr | cargo-ship | cargo ship |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

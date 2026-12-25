@@ -5977,3 +5977,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again, probably misprints: P1845L04 وسطانا (وسلطانا); P1846L23 وقبلو (وقبلوا); P1847L18 الارية (الجارية); P1848L12 والفوأد (والفؤاد); P1849L17, P1851L01 and P1851L14 مرادس (مرداس); P1850L06 مردلس (مرداس) and غربب (غريب); P1851L11 لذيد (لذيذ); P1851L20 اغرف (اعرف). P1851L08: the star stands after ولما. The final ه and the dots of final ى and ي were not all checked enlarged, nor were the four verse lines looked at by the third helper.
 - The signature at the foot of p. 1850 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 594 (P1769L18–P1772L08, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with a translation of their own made before the draft's English was read. The publisher, a third helper, then read the Arabic, the literal and the free English and the notes through once and changed nothing. The publisher did not read the glossary entries again.
+- Pages looked at whole by the second helper, not letter by letter against the archive. Seen by the publisher in crops of our scan and the Toronto copy: the three misprints corrected and noted, P1770L21 اروج, P1771L13 زوحي, P1772L04 الثالثه; and P1770L03, P1771L05.
+- Open, and the reader is not told: P1770L05 يحضر بالخزانة is read ‘bring the cupboard’; P1771L11 ترجع is read as turjiʿ, ‘send back’ (tarjiʿ is possible).
+- No dictionary was opened: the notes on the garments (ghilāla, qināʿ, ṭurṭūr), mashmūm and khāzindār are from general knowledge.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

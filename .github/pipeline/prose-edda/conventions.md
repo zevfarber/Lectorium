@@ -55,6 +55,7 @@ Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr
 Part 30: Skjöldr, Friðleifr, Fróði, the Skjöldungar, Gotland (here old Denmark), Jalangrsheiðr, Fjölnir (a king), Fenja, Menja, Grótti, Hengikjöptr, Mýsingr, Gróttasöngr, Hrungnir, Þjazi, Iði, Aurnir, Gotthormr, Knúi, Hleiðr, Yrsa, Hálfdan, Grafvitnir stay; the Emperor Augustus, Christ. Fróðafriðr is the Peace of Fróði (`l` Fróði's-peace), Fróða mjöl Fróði's meal. The poem is set line by line in `i`; from stanza 166 the giantesses speak without quotation marks, as printed.
 Part 31: Hrólfr kraki (kraki “pole” kept as a name), Vöggr, Hleiðr, Aðils, Yrsa, Áli (here a king of Norway), Uppsala, Böðvar-Bjarki, Hjalti the Stout-hearted, Hvítserkr the Bold, Vöttr, Véseti, Svipdagr, Beiguðr, Hildisvín, Hildigöltr, Finnsleif, Svíagríss, Slöngvir, Hrafn (a horse), Fýri, Fýrisvellir, Hölgi, Þorgerðr Hölgabrúðr, Hálogaland, Reifnir, Svölð, Bjarkamál, Órun, Niflungar stay; Væni (a lake) stays; the Saxons, Norway, Lund, the Rhine are English. Þorleikr fagri is Þorleikr the Fair, Þórðr Mœraskáld stays.
 Part 32: poets with their by-names as before (Óttarr the Black, Gunnlaugr ormstunga, Hallfrøðr vandræðaskáld as printed here, Hornklofi, Bersi, Tindr, Grettir, Hallarsteinn, Steinarr, Hallvarðr); Viðblindi, Billingr, Hrist, Bil, Syn, Hildr, Hlökk, Göndul, Skögul, Gunnr (valkyries), Hárr (also Háarr), Hangi, Viðurr, Hangatýr, Hroptr, Gautr, Rögnir (Odin), Róði, Ræfill (sea-kings), Hamðir, Sörli, Egill (the archer), Búi, Sigvaldi, Hrafnketill, Þrúðr, Gríðr, Urðr, Hjaðningar, Hörðar stay; Rygir are the men of Rogaland; Thor, Odin, Midgard Serpent in English form.
+Part 33: Hjaðningar, Heðinn Hjarrandason, Högni, Hildr, Dáinsleif, Háey (Hoy, in the note), Svölnir, Viðrir (Odin), Þrúðr, Rán, Sif, Hveðra, Hjarrandi, Reifnir, Geitir, Sveiði, Sölsi, Gylfi, Meiti, Heiti (sea-kings), Siggja, Aumar, Körmt, Agðir, Listi, Garðar, Ragnarøkr, Urðarbrunnr (`l` Urðr's-spring) stay; Hjaðningavíg in `i`. Poets with their by-names (Víga-Glúmr, Erringar-Steinn, Þórðr Sjáreksson, Máni, Refr, Eyjólfr dáðaskáld, Styrkárr Oddason, Skapti Þóroddsson, Eilífr kúlnasveinn, who is not Eilífr Guðrúnarson, Sigvatr). Orkney, Sicily, Jerusalem, the Jordan, Greece, Rome, Mary, White Christ in English form.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -424,3 +425,12 @@ Part 32: poets with their by-names as before (Óttarr the Black, Gunnlaugr ormst
 | grand (of a shield, helmet) | harm | harm |
 | lofkvæði | praise-poem | poem of praise |
 | þengill | prince | prince |
+| rekit (kenning) | driven | driven |
+| goti, fákr, marr | horse, steed | horse, steed |
+| stafr (kenning) | staff, stave | stave |
+| hoddvönuðr, hoddsviptir | hoard-lessener, hoard-scatterer | lessener / scatterer of hoards |
+| mildingr | gracious-prince | gracious prince |
+| hersir | chieftain | chieftain |
+| laukr (of a ship) | leek | leek |
+| vetrliði, íugtanni, bersi | bear | bear (named in the note) |
+| hirð | household | household |

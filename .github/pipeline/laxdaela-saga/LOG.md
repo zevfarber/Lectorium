@@ -23,3 +23,4 @@
 - 2026-12-24 · laxdaela-saga-015 · published · 76 units; drafted by one helper, reviewed by another in two passes against pp. 53–58; 182 new glossary forms; no LEXICON entry
 - 2026-12-24 · laxdaela-saga-016 · published · 57 units; drafted by one helper, reviewed by another in two passes against pp. 58–61; 113 new glossary forms; no LEXICON entry
 - 2026-12-25 · laxdaela-saga-017, 018, 019, 020, 021, 022 · established · chapters 22–29, pp. 61–84 · two independent readings from the page images: no letter or mark different; the doubtful places settled on fresh crops; only pp. 61–65 compared once more with the page · corrected: 72.1, 72.20, 72.22, 75.20 (QUESTIONS.md) · pinned
+- 2026-12-25 · laxdaela-saga-017 · published · 71 units; drafted by one helper, reviewed by another in two passes against pp. 61–65; 73 new glossary forms; two LEXICON entries (kvánfangit, hugfest)

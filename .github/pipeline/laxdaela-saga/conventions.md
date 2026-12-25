@@ -91,6 +91,8 @@ Record: `../text-sources.json`.
 | Borðeyrr, Lambastaðir, Hǫfði | left; the note explains |
 | Írar | the Irish |
 | Dyflinn | Dublin |
+| Hrútafjǫrðr, Borg, Borgarfjǫrðr | left; the note explains |
+| Mýramenn | the Mýramenn (left; the note explains) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -200,5 +202,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | mannraun | trial-of-a-man | test of courage |
 | vestrlǫnd | west-lands | lands of the west (note: Britain and Ireland) |
 | úthlaupsmenn | raiders | raiders |
+| knǫrr | knǫrr | knǫrr (note: large trading ship) |
+| skarlat | scarlet | scarlet (note: a fine woollen cloth) |
+| ráðakostr | position | position |
+| mægðir | in-lawship | marriage tie |
+| tjalda búð | tent a booth | roof a booth |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

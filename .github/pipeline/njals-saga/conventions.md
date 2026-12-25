@@ -566,6 +566,11 @@ Record: `../text-sources.json`.
 | blóðbogi | blood-arch (`l`); jet of blood (`i`) |
 | brennumál | burning-case(s) (`l`); suit(s) for the burning (`i`) |
 | styrkr (in a lawsuit) | strength (`l`); help (`i`) |
+| Lómagnúpr | as in the Norse; explained in the note |
+| Járngrímr | as in the Norse; “iron” + Grímr in the note |
+| Grímr enn rauði | Grímr the red (`l`); Grímr the Red (`i`) |
+| hugboð | foreboding |
+| liðsbón | help-asking (`l`); asking for help (`i`) |
 | Dalverjabúð | the-Dalverjar's-booth (`l`); the booth of the people of Dalr (`i`) |
 | Ǫlfusingar | the-Ǫlfusingar (`l`); the people of Ǫlfus (`i`) |
 | á mútr mæla | speak in mutters (`l`); speak of in a mutter (`i`) |

@@ -44,6 +44,7 @@ Part 18: Brimir, Ókólnir, Sindri, Niðafjöll, Nástrandir (Náströnd in vers
 Part 19: Ægir (also Hlér) and Bragi are the speakers of Skáldskaparmál; Hlésey, Ölvaldi, Iði, Gangr stay. Ásgrindr is “the gates of Asgard” in `i`. Here Iðunn has epli “apples”; the story is told in the past in `i`, though the Norse moves between past and present. The dash between speakers stays, as in Gylfaginning.
 Part 20: Kvasir, Fjalarr, Galarr, Gillingr, Suttungr, Gunnlöð, Baugi, Bölverkr, Óðrerir (here the kettle), Són, Boðn, Hnitbjörg and the auger Rati stay in Norse. Suttunga-mjöðr is Suttungr's mead. Kenning stays as a word; names in -týr are “Týr of …” in `i`, where the note says that týr there means “god”. The story is told in the past in `i`.
 Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvindr skáldaspillir, Einarr skálaglamm, Þorvaldr blönduskáld; Hávarðr halti is Hávarðr the Lame). Odin's names stay (Alföðr, Hangatýr, Farmatýr, Sigtýr, Gautatýr, Hroptatýr, Hertýr, Valgautr, Þriði, Yggr, Hroptr, Hárr, Rögnir, Þundr, Viðurr, Grímnir, Aldaföðr), but Hangagoð is the God of the Hanged, Hrafnáss the Raven God, Hrafnfreistuðr the Raven-Tester. Skaldic verse: `l` line by line in the printed order, `i` in plain prose, the note gives the prose order and the kennings; verses in simple metres are set line by line in `i` too. Svá kvað X: “So spoke X” (`l`), “X said” (`i`).
+Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before; Magni, Móði, Þrúðr, Vingnir and Hlóra, the giants and giantesses (Hrungnir, Geirröðr, Þrívaldi, Leikn, Starkeðr, Gjálp, Keila, Kjallandi, Lútr, Leiði, Búseyra, Hengjankjapta, Svívör), Vimur, Geirröðargarðar, Vágasker, Singasteinn, Vindlér, Vánargandr stay, and the poets with their by-names (Ölvir hnúfa, Eysteinn Valdason, Gamli, Þorbjörn dísar-skáld, Vetrliði, Þórðr Sjáreksson). Lists of names: genitives with “of” in `i`; compounds in -áss are “the … god” (`l` “…-Áss”). Fenrisúlfr as before (the Fenris-wolf / the wolf Fenrir), Úlfr alone the Wolf. Goðrún is so spelt here.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -263,3 +264,22 @@ Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvi
 | valr (the dead) | the-slain | the slain |
 | jarl | jarl | jarl |
 | fles, sker | skerry | skerry |
+| kenna (a god) | name | name (in kennings) |
+| Hvernig skal kenna X? | How shall (one) name X? | How should X be named? |
+| dólgr | enemy | enemy |
+| verr (of a goddess) | husband | husband |
+| Viðris arfi | Viðrir's heir | Viðrir's heir (note: Thor) |
+| seiðr (fish) | coalfish | fish (note) |
+| gramr | lord | lord |
+| Vana-guð | god-of-the-Vanir | god of the Vanir |
+| Vana-niðr | descendant-of-the-Vanir | descendant of the Vanir |
+| Vanr | Vanr | the Vanr |
+| fégjafi | wealth-giver | giver of wealth |
+| árguð | harvest-god | god of good harvests |
+| mjötuðr | bane | bane |
+| mensœkir | seeker of the necklace | the one who went after the necklace |
+| sinni | companion | companion |
+| sessi | bench-mate | bench-mate |
+| hefniáss | avenging-Áss | avenger |
+| föðurtoptir | father's-homesteads | his father's home |
+| ráðbani | contriver-of-the-death | the one who planned the death |

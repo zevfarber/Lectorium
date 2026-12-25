@@ -5680,3 +5680,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1787L19 امك راقدة is printed امكرا قدة and divided by sense (readers' note).
 - The signature at the foot of p. 1786 (ل) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 571 (P1705L03–P1707L02, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the ten extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1705L20 يميني and P1706L01 بني (corrected and noted); P1705L07 وقرّ, P1706L16 ضعفتُ وخذلتْ, P1707L02 تروني, as archived.
+- Not confirmed: P1705L07 وقرّ, read qirra, 'acknowledge', not found in a dictionary; P1706L16 خذلت, read as a passive (only its last sukūn is printed). The Qurʾān places were opened by the drafter, not again by the publisher; the note on shihāb is from the drafter's memory.
+- No advisory: nothing is skipped (a battle; birds pluck out eyes and beasts tear men, P1706L21-L22).
+- Nothing waits on the owner.

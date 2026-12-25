@@ -129,10 +129,10 @@
 | shiva-purana-123 |  |  | established |
 | shiva-purana-124 |  |  | established |
 | shiva-purana-125 |  |  | established |
-| shiva-purana-126 |  |  | todo |
-| shiva-purana-127 |  |  | todo |
-| shiva-purana-128 |  |  | todo |
-| shiva-purana-129 |  |  | todo |
+| shiva-purana-126 |  |  | established |
+| shiva-purana-127 |  |  | established |
+| shiva-purana-128 |  |  | established |
+| shiva-purana-129 |  |  | established |
 | shiva-purana-130 |  |  | todo |
 | shiva-purana-131 |  |  | todo |
 | shiva-purana-132 |  |  | todo |

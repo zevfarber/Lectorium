@@ -49,6 +49,7 @@ Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, M
 Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l` Gríðr's-staff), Gjálp, Greip, Vimur, Víðarr the Silent, Þórsdrápa stay. In the poem Þóarr is Thor, Þriði is Third (Odin); Gautr, Gauti, Rögnir, Grímnir, Jólnir (Odin), Iði, Ymsi, Þorn, Gangr, Mörn, Glaumr, Ella, Endill, Hrekkmímir, Hrímnir, Gandvík, Feðja, Listi, Þröng (Freyja), Atli (Thor) stay. Peoples that stand for giants: Scots, Danes, Welsh (Kumrar), Britons, Sweden in English; Hörðar and Rygir stay. Gammleið is “Vulture-way”. Words the editor calls unintelligible are left out of `i`, and the note says so.
 Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as before; Fjörgynn, Fulla, Fensalir, Hnoss, Sessrúmnir, Járnsaxa, Þjazi (Þjatsi in verse), Hœnir, Meili, Rögnir, Fárbauti, Vár, Mörn, Sigyn, Hymir, Brunnakr, Níðuðr, Ingvi-Freyr, Gefn, Veiðr, Greip, Ónarr, Auðr, Báleygr, Rán, Ægir's nine daughters, Gymir, Grotti, Amlóði, Mundilfari, Glenr stay, and the sea-kings Heiti, Rakni, Beiti. Finnr is “Finn” in `l` and `i`. Knútr is Canute, Míkáll Michael; Barreyjar-skáld is the poet of Barrey, Hallfreðr vandræðaskáld Hallfreðr the Troublesome Poet. In the lists the genitives are “of …”. God is named in `i` beside the picture where a verse is Christian.
 Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Víðarr, Gefjun, Skaði as before; Fornjótr, Hálfr, Vindsvalr, Svásuðr, Þrándheimr, Fimafengr, Eldir, Glasir, Fýrisvellir, Hölgi, Sigtýr, Brokkr, Sindri, the sons of Ívaldi, Vartari, Norðrsetudrápa stay. The puns stand in `i` with the Norse word in brackets: reynir, viðr, selja, lóg. svartálfar are the dark elves. The story of the treasures is told in the past in `i`.
+Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Odin), Róði and Gautrekr (sea-kings), Áli, Hœnir, Svartálfaheimr stay; Hreiðmarr, Fáfnir, Reginn, Otr and Andvari as in Reginsmál. Vanabrúðr is the bride of the Vanir. Bragi the poet and Einarr Skúlason as before. The story of the otter is told in the past in `i`, though the Norse moves between past and present.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -336,3 +337,13 @@ Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Ví�
 | veðfé | wager-money | stake |
 | otrgjöld | otter's-payment | otter's ransom |
 | svartálfar | dark-elves | dark elves |
+| fjörlausn (for the Æsir) | life-ransom | ransom for their lives |
+| otrbelgr | otter-skin | otter skin |
+| náttstaðr | night-place | lodging for the night |
+| taka höndum | take with hands | seize, catch |
+| höfuðsbani | head's-killer | the death of |
+| formáli | pronouncement | pronouncement |
+| granahár | whisker-hair | whisker |
+| rógmálmr | strife-metal | the metal of strife |
+| hróðrbarn | glory-child | famous child |
+| grátr Freyju | weeping of-Freyja | Freyja's weeping |

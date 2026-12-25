@@ -38,12 +38,12 @@
 | laxdaela-saga-032 | Kári, son of Hrútr | chapter 37 (part 2 of 2), pp. 111–113 | established |
 | laxdaela-saga-033 | Stígandi | chapters 38–39, pp. 114–118 | established |
 | laxdaela-saga-034 | Kjartan and Kálfr | chapter 40 (part 1 of 3), pp. 118–121 | established |
-| laxdaela-saga-035 |  | chapter 40 (part 2 of 3), pp. 121–125 | todo |
-| laxdaela-saga-036 |  | chapter 40 (part 3 of 3), pp. 125–128 | todo |
-| laxdaela-saga-037 |  | chapter 41, pp. 128–132 | todo |
-| laxdaela-saga-038 |  | chapters 42–43, pp. 132–137 | todo |
-| laxdaela-saga-039 |  | chapter 44, pp. 137–139 | todo |
-| laxdaela-saga-040 |  | chapter 45, pp. 139–143 | todo |
+| laxdaela-saga-035 | The king's cloak | chapter 40 (part 2 of 3), pp. 122–125 | established |
+| laxdaela-saga-036 | At Yule in Trondheim | chapter 40 (part 3 of 3), pp. 125–128 | established |
+| laxdaela-saga-037 | The hostages | chapter 41, pp. 128–131 | established |
+| laxdaela-saga-038 | Bolli goes home | chapters 42–43, pp. 132–137 | established |
+| laxdaela-saga-039 | Kjartan comes home | chapter 44, pp. 137–139 | established |
+| laxdaela-saga-040 | Hrefna | chapter 45, pp. 139–143 | established |
 | laxdaela-saga-041 |  | chapter 46, pp. 143–148 | todo |
 | laxdaela-saga-042 |  | chapter 47, pp. 148–152 | todo |
 | laxdaela-saga-043 |  | chapter 48, pp. 152–155 | todo |

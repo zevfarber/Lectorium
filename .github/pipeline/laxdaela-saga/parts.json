@@ -654,16 +654,19 @@
   {
    "id": "laxdaela-saga-035",
    "seq": 35,
-   "pages": "121–125",
-   "cite": "chapter 40 (part 2 of 3), pp. 121–125",
+   "pages": "122–125",
+   "cite": "chapter 40 (part 2 of 3), pp. 122–125",
    "words": 944,
    "starts": "right after the previous part, at the next numbered sentence of chapter 40 (about p. 121)",
-   "ends": "in the middle of chapter 40: at the end of the last numbered sentence that begins on p. 125 and closes a scene or speech (choose the best break near the foot of that page)",
+   "ends": "in the middle of chapter 40: at the end of sentence 55, of the paragraph and of Kjartan's speech (125.18)",
    "chapters": [],
    "file": "laxdaela-saga-035.json",
    "establish": true,
-   "status": "todo",
-   "after": "eigi taka við sið þeim, er hann bauð."
+   "status": "established",
+   "after": "eigi taka við sið þeim, er hann bauð.",
+   "name": "The king's cloak",
+   "closing": "en hér máttu þann sjá.”",
+   "sha256": "e6b8804c5626118f66f4bc699782ba8acd00a92d8a5a0925d2e4bb2f02764f27"
   },
   {
    "id": "laxdaela-saga-036",
@@ -676,13 +679,17 @@
    "chapters": [],
    "file": "laxdaela-saga-036.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "At Yule in Trondheim",
+   "closing": "búaz menn ferða sinna, svá hverr sem ætlaði.",
+   "after": "en hér máttu þann sjá.”",
+   "sha256": "475c8fc7f9e29b33d0470120f2f90077656d42b20da02b327522d2b43b14ba0e"
   },
   {
    "id": "laxdaela-saga-037",
    "seq": 37,
-   "pages": "128–132",
-   "cite": "chapter 41, pp. 128–132",
+   "pages": "128–131",
+   "cite": "chapter 41, pp. 128–131",
    "words": 1172,
    "starts": "at the start of chapter 41 on p. 128",
    "ends": "at the end of chapter 41, just before chapter 42 on p. 132",
@@ -691,7 +698,11 @@
    ],
    "file": "laxdaela-saga-037.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The hostages",
+   "closing": "bera skaltu frændum várum kveðju mína ok svá vinum.”",
+   "after": "búaz menn ferða sinna, svá hverr sem ætlaði.",
+   "sha256": "a7c8c5af08868434978b975c29b8816a07b70bef11ee52a542072605c7eef22c"
   },
   {
    "id": "laxdaela-saga-038",
@@ -707,7 +718,11 @@
    ],
    "file": "laxdaela-saga-038.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Bolli goes home",
+   "closing": "mun óhœgt vera atgerða við forlǫgum þeira.”",
+   "after": "bera skaltu frændum várum kveðju mína ok svá vinum.”",
+   "sha256": "ccd9d342cc145dbff1b71c0285dab3cd8c6004f8484c685ea348b492991d9eff"
   },
   {
    "id": "laxdaela-saga-039",
@@ -722,7 +737,11 @@
    ],
    "file": "laxdaela-saga-039.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kjartan comes home",
+   "closing": "var þar mikit fjǫlmenni fyrir.",
+   "after": "mun óhœgt vera atgerða við forlǫgum þeira.”",
+   "sha256": "f69022f4e00a7b3c16039de0df0d98d102d105d4f0ad4cb4add7f2bc6080ad74"
   },
   {
    "id": "laxdaela-saga-040",
@@ -737,7 +756,11 @@
    ],
    "file": "laxdaela-saga-040.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hrefna",
+   "closing": "Tókuz góðar ástir með þeim Kjartani ok Hrefnu.",
+   "after": "var þar mikit fjǫlmenni fyrir.",
+   "sha256": "34eda95a20197510cdc0ca8a9016cb853aafd9018cc982fa4f47a47df1ff99be"
   },
   {
    "id": "laxdaela-saga-041",
@@ -752,7 +775,8 @@
    ],
    "file": "laxdaela-saga-041.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Tókuz góðar ástir með þeim Kjartani ok Hrefnu."
   },
   {
    "id": "laxdaela-saga-042",

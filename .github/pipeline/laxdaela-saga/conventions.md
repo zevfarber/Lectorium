@@ -159,6 +159,9 @@ Record: `../text-sources.json`.
 | Hjarðhyltingar | Hjarðarholt-people (`l`); the people of Hjarðarholt (`i`) |
 | Miðfjǫrðr, Vatnsnes, Vatnsdalr, Langidalr | left; the note explains |
 | Norðlendingafjórðungr | the-Northlanders'-quarter (`l`); the North Quarter (`i`) |
+| Ljárskógar, Skógar | left; the note explains |
+| Sverðskelda | left (note: “Sword's Bog”) |
+| Sælingsdalstunga | left (note: the farm Tunga in Sælingsdalr) |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -370,5 +373,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | línfé | linen-gift | bridal gift (note) |
 | langafasta | long-fast | Lent |
 | fasta þurt | fast dry | keep a dry fast (note) |
+| umgjǫrð | scabbard | scabbard (note: with its fittings) |
+| guðvefjarpoki | fine-cloth-bag | bag of costly cloth |
+| ǫndvegi | high-seat | high seat |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

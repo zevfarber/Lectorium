@@ -133,6 +133,8 @@ Record: `../text-sources.json`.
 | Urðir, Skálmarfjǫrðr, Bláskógaheiðr, Hvammsdalr, Lambadalr | left; the note explains |
 | Bróka-Auðr | Breeches-Auðr |
 | Hólsmenn, Laugamenn | the Hóll-men, the Laugar-men (`l`); the people of Hóll, of Laugar (`i`) |
+| Sælingsdalsheiðr, Tjaldanes | left; the note explains |
+| Kjalarey, Skjaldarey, Haugsnes | left (notes: “keel island”, “shield island”, “mound headland”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -291,5 +293,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | karlkona | man-woman | masculine woman |
 | vetrhús | winter-houses | the farm itself (as against the shieling) |
 | hvílugólf | bed-floor | bed-closet |
+| lokrekkja | lock-bed | bed-closet |
+| sax | short-sword | short sword |
+| skóggangr | outlawry | outlawry (note: full outlawry) |
+| seiðhjallr | seiðr-platform | platform for sorcery |
+| galdrar | spells | spells |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

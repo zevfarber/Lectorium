@@ -127,6 +127,8 @@ Record: `../text-sources.json`.
 | Sælingsdalslaug | Sælingsdalr's-pool (`l`); Sælingsdalslaug (`i`) |
 | Þórðr enn lági | Þórðr the Low (`l`); the Short (`i`) |
 | Ljá, Laxá | left; the note explains |
+| Garpsdalr, Gilsfjǫrðr, Króksfjǫrðr, Skálmarnes, Hallsteinsnes, Þorskafjǫrðr | left; the note explains |
+| Garpsdalsgoði | the Garpsdalr-goði (`l`); the goði of Garpsdalr (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -274,5 +276,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | mestr fyrir sér | greatest for himself | most outstanding |
 | standa yfir hǫfuðsvǫrðum e-s | stand over the scalp of | stand over (someone's) dead body (note: be his killer) |
 | hǫfuðbani | head-slayer | (his own) death |
+| máldagi | contract | terms, contract |
+| tvímánuðr | double-month | late summer (note: the fifth month of summer) |
+| kinnhestr | cheek-horse | slap in the face |
+| brautgangs hǫfuðsmátt | head-opening of divorce | neck-opening low enough for a divorce |
+| féskipti | property-division | division of property |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

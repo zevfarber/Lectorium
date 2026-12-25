@@ -57,6 +57,7 @@ Part 31: Hrólfr kraki (kraki “pole” kept as a name), Vöggr, Hleiðr, Aðil
 Part 32: poets with their by-names as before (Óttarr the Black, Gunnlaugr ormstunga, Hallfrøðr vandræðaskáld as printed here, Hornklofi, Bersi, Tindr, Grettir, Hallarsteinn, Steinarr, Hallvarðr); Viðblindi, Billingr, Hrist, Bil, Syn, Hildr, Hlökk, Göndul, Skögul, Gunnr (valkyries), Hárr (also Háarr), Hangi, Viðurr, Hangatýr, Hroptr, Gautr, Rögnir (Odin), Róði, Ræfill (sea-kings), Hamðir, Sörli, Egill (the archer), Búi, Sigvaldi, Hrafnketill, Þrúðr, Gríðr, Urðr, Hjaðningar, Hörðar stay; Rygir are the men of Rogaland; Thor, Odin, Midgard Serpent in English form.
 Part 33: Hjaðningar, Heðinn Hjarrandason, Högni, Hildr, Dáinsleif, Háey (Hoy, in the note), Svölnir, Viðrir (Odin), Þrúðr, Rán, Sif, Hveðra, Hjarrandi, Reifnir, Geitir, Sveiði, Sölsi, Gylfi, Meiti, Heiti (sea-kings), Siggja, Aumar, Körmt, Agðir, Listi, Garðar, Ragnarøkr, Urðarbrunnr (`l` Urðr's-spring) stay; Hjaðningavíg in `i`. Poets with their by-names (Víga-Glúmr, Erringar-Steinn, Þórðr Sjáreksson, Máni, Refr, Eyjólfr dáðaskáld, Styrkárr Oddason, Skapti Þóroddsson, Eilífr kúlnasveinn, who is not Eilífr Guðrúnarson, Sigvatr). Orkney, Sicily, Jerusalem, the Jordan, Greece, Rome, Mary, White Christ in English form.
 Part 34: Miklagarðr is Constantinople, Jórsalir Jerusalem, Saxland Saxony, Mön the Isle of Man; Gautar, Hörðar, Farmatýr, Öglói, Sýr, Hilditönn, Torf-Einarr, Jarizleifr (Jaroslav, in the note), Þorfinnr, Rögnvaldr (the Old), Viðurr, Gautr, Yggr, Móði stay. hersar and hölðar stay in the chapter that defines the ranks (hersir is “chieftain” elsewhere). bragr, hróðr, óðr, mærð, lof stay where they are listed as names of poetry. Poets as before (Glúmr Geirason, Arnórr jarlaskáld, Kormákr, Snæbjörn, Þórðr Kolbeinsson, Úlfr Uggason, Bragi the Old).
+Part 35: the lists of names (heaven, sun, moon, bear, stag, horses, oxen, serpents, wind, raven, eagle) keep the Norse words in `i`, and the notes explain those that can be explained; cattle, sheep and swine are in English where English has a word. bönd, höpt, rögn, jólnar, díar stay where they are listed as names of the gods. Hlöðyn, Fjörgyn, Eldir, Danr, Geri, Freki, Vitnir, Gjálp, Huginn, Muninn, Hlökk, Járnsaxa, Haddingjar, Veiga, Agðir, Körmt, Elfr, Þorgrímsþula, Kálfsvísa, Alsvinnsmál (Alvíssmál in the note) stay; Ginnungagap as before. Horses and riders stand in the nominative in `l` and `i`. Poets as before (Illugi, Hallr, Völu-Steinn, Víga-Glúmr, Skúli Þorsteinsson, Hallvarðr).
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -447,3 +448,11 @@ Part 34: Miklagarðr is Constantinople, Jórsalir Jerusalem, Saxland Saxony, Mö
 | ókendr | unnamed | without a kenning |
 | óðr | song | song |
 | mærð | glory, praise | praise |
+| þula | list | list of names in verse; -þula in names |
+| kenna við | name by | name by, make a kenning with |
+| sigðr Gauts | sickle of-Gautr | Gautr's sickle, the sword |
+| víðir | sea | sea |
+| gylðir | howler | howler (the wolf) |
+| heiðingi | heath-goer | heath-goer (the wolf) |
+| blóðorri | blood-grouse | blood-grouse (the raven) |
+| grœðir | sea | sea |

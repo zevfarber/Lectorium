@@ -300,6 +300,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | vika (at sea) | sea-mile | sea-mile |
 | hár | thole | thole |
 | fyrirrúm | fore-room | amidships (note once) |
+| Þorgils Arason; Þórir ór Garði | Þorgils Arason; Þórir from Garðr (`l`), Þórir of Garðr (`i`) |
+| sykn, sýkn (adj.) | free | free (of outlawry) |
+| gerðarmenn | arbitration-men | arbitrators |
+| skógarmaðr | forest-man | outlaw (note: a full outlaw) |
+| standaz á | stand on each other | be set off against each other |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

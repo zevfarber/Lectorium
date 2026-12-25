@@ -13,3 +13,4 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 ## Printed as it stands
 - v. 1 सत्सर्वं (for तत्सर्वं); v. 38 मत्त्वा (for मत्वा). v. 23 °प्रभेदेना वाभ्यां: gap. v. 42 a fleck over नारद, not read.
 - Close: v. 21 °भिःपरमात्म°, v. 22 चाधुनादेवि, v. 24 सगुणानिर्गुणापि, v. 25 °मात्मासुमध्यमे, v. 28 तथाकुरु, v. 40 तम्वैपरमानन्द°.
+- 25 Dec, when drafted and reviewed: the whole chapter compared again with the leaves on enlarged strips, once by the drafter and twice by the reviewer: no difference. v. 6: a dot like the one over खा stands over यदि on the same line, where an anusvāra is impossible, so a fleck is likely; still not certain.

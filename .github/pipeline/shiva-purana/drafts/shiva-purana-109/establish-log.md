@@ -7,3 +7,5 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Printed as it stands (both readings agree; not seen again)
 - v. 14 °मकंमहत् close; v. 15 वालभद्दुःखं; v. 28 °तीरष्यामि (°तरिष्यामि in v. 43); v. 31 ऽनारदं (for ऽनादरं); v. 34 योग्यभूत्; v. 36 अन्यछृणुत, हेविष्णो close; v. 45 भव भजत; v. 48 no daṇḍa after मुदान्विताः.
+
+Added 2026-12-25: the whole text was compared with the leaves again on strips, without zooms, by the helper who drafted the part and by the helper who reviewed it in scratch: no difference.

@@ -6002,3 +6002,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain: P1772L19 وعدت خدمتك is read as a polite ‘you’ (‘I promised Your Majesty this meeting’); the note gives the other sense.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 596 (P1774L14–P1777L05): not published, 2026-12-25, unattended
+- `nights_index.py --next` stops here: "MISMATCH at night 596 (السارسة والتسعون بعد الخمسمائة): ordinal not understood — fix nights_index.py or the archive before publishing; record it in QUESTIONS.md".
+- The label is a real one with a misprint, السارسة for السادسة, ‘the sixth’, seen in our scan and the Toronto copy. No label is missing: 595, 596 and 597 follow one another.
+- The publishing helper did not change the tool or the archive, and released the claim. The night is drafted and reviewed once, outside the repository.
+- To decide: whether the tool should be taught this spelling, as was done for the label misprints of Nights 80, 316 and 363. Until then Nights 596 and later wait.

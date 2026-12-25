@@ -253,6 +253,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | anddyri | entrance | entrance |
 | lokrekkja | lock-bed | bed-closet |
 | glámsýni | Glámr-sight | Glámr's sight |
+| haustboð | autumn-feast | autumn feast |
+| Nesjar, Gásar, Gáseyrr | left, in the nominative (the note explains) |
+| handgenginn | retainer | taken into the king's service |
+| Melmenn | the-Melr-men (`l`), the men of Melr (`i`) |
+| hǫfðingjaskipti | chieftain-change | change of rulers |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

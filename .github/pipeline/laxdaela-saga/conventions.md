@@ -139,6 +139,10 @@ Record: `../text-sources.json`.
 | Dalaheiðr, Leiðólfsstaðir | left; the note explains |
 | Eldgrímsstaðir, Grímsdalr, Eldgrímsholt | left; the note explains |
 | Haukadalr, Skrattavarði | left; the note explains |
+| Hundadalr, Knarrarnes (near Kambsnes), Gautland | left; the note explains |
+| Á Brennu | Brenna (`l`); Á Brennu (`i`); note: “At the Burning” |
+| Þorkell skalli | Þorkell Baldhead |
+| Breiðafjarðardalir | Breiðafjǫrðr-dales (`l`); the Breiðafjǫrðr Dales (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -311,5 +315,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | dys | stone-heap | heap of stones (over a body) |
 | mæla um, atkvæði | speak about, utterance | lay a curse, curse |
 | missari (pl.) | half-years | year |
+| útilegumaðr | outlaw-in-the-wilds | outlaw in the wilds |
+| kasa | heap-bury | bury under stones |
+| jafnræði | even-match | equal match; well matched |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -650,6 +650,15 @@ Record: `../text-sources.json`.
 | leggja líf við annars líf | lay life with the-other's life (`l`); stake one's life for the other's (`i`) |
 | fótarmein | foot-ailment (`l`); a bad foot (`i`) |
 | orðstiltr / bráðskapaðr | word-moderate / hasty-minded (`l`); measured in one's speech / hot-tempered (`i`) |
+| troða illsakar við | tread ill-matters with (`l`); pick a quarrel with (`i`) |
+| forsæti | front-seats (`l`); front seats (`i`) |
+| handlaugar | hand-water (`l`); water for washing the hands (`i`) |
+| boløx | wood-axe (`l`); wood axe (`i`) |
+| pallstokkr | platform-beam (`l`); the beam at the edge of the platform (`i`) |
+| taka til óspiltra mála | take to unspoilt matters (`l`); take up the whole matter in earnest (`i`) |
+| vellir enir øfri | the upper fields |
+| Austfirðingar | the-Austfirðingar (`l`); the people of the Austfirðir (`i`) |
+| Laugarvatn, Beitivellir, Byrgisbúð, Brúará, Byskupstunga, Reykir (in Byskupstunga; not Reykir in Skeið) | as in the Norse; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

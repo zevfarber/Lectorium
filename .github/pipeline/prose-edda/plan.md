@@ -42,10 +42,10 @@
 | prose-edda-36 | Names for the sea, fire, the hours, and rulers | pp. 241–251 | published |
 | prose-edda-37 | Hálfdan the Old and the names for kings and men | pp. 251–259 | published |
 | prose-edda-38 | Counting men, and the names for women and the body | pp. 259–263 | published |
-| prose-edda-39 |  | pp. 264–278 | todo |
-| prose-edda-40 |  | pp. 279–294 | todo |
-| prose-edda-41 |  | pp. 295–302 | todo |
-| prose-edda-42 |  | pp. 303–309 | todo |
+| prose-edda-39 | Words with two meanings, and the name-lists: sea-kings, giants, gods, people, swords | pp. 264–279 | established |
+| prose-edda-40 | The name-lists: weapons, sea and ships, earth and beasts, the heavens | pp. 280–294 | established |
+| prose-edda-41 | The metres begin: rhyme, kenning, and the poet’s licences | pp. 295–302 | established |
+| prose-edda-42 | Metres of long and short words, and of opposites | pp. 303–311 | established |
 | prose-edda-43 |  | pp. 310–316 | todo |
 | prose-edda-44 |  | pp. 317–324 | todo |
 | prose-edda-45 |  | pp. 325–333 | todo |

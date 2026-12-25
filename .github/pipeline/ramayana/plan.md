@@ -192,10 +192,10 @@
 | ramayana-186 |  |  | established |
 | ramayana-187 |  |  | established |
 | ramayana-188 |  |  | established |
-| ramayana-189 |  |  | todo |
-| ramayana-190 |  |  | todo |
-| ramayana-191 |  |  | todo |
-| ramayana-192 |  |  | todo |
+| ramayana-189 |  |  | established |
+| ramayana-190 |  |  | established |
+| ramayana-191 |  |  | established |
+| ramayana-192 |  |  | established |
 | ramayana-193 |  |  | todo |
 | ramayana-194 |  |  | todo |
 | ramayana-195 |  |  | todo |

@@ -468,3 +468,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | costudach; coscarach | following-rich; triumphant | rich in followers; triumphant |
 | ri fót fóenlige i Fiurt Sciach | with the-length of-lying-flat in Fert Sciach | wearied with the length of his lying in Fert Sciach |
 | fáschúi ocus fásguba | empty-weeping and empty-wailing | weeping and wailing falsely |
+| toilg, tolg (in a battle-line); láith gaile | a-breach; warriors of-valour | a breach; warriors of valour |
+| Cossan archena a Chucuc; ni tár dot gasciud, ní haisc dot inchaib | contend further, O Cúcuc; not disgrace to-your arms, not reproach to-your honour | Fight on, Cúcuc; it is no disgrace to your feats of arms and no reproach to your honour |
+| is mithig dóib a thechta | it-is high-time for-them its going | it is high time for them to go to it |
+| ríg Macha; comeirget | the-kings of-Macha; let-arise | the kings of Macha; let … rise up |
+| scritha, minardini, ebhlatt / eblait, gonben (unknown, 064) | as in the Irish | left in Irish |

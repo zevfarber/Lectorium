@@ -12,7 +12,8 @@ model of shape, register and depth. **Read it before drafting.** Decided 2026-12
   (part, printing, publisher, year, tale number, pages, scan). Part IV = 2nd printing (изданіе 2-е
   К. Солдатенкова и Н. Щепкина), Moscow, Gracheva, 1860: `source/raw/narodnyiarusski02afangoog.pdf`
   (Parts IV and V; PDF page = printed page + 5 in Part IV, + 185 in Part V). Part V = Выпускъ V,
-  Moscow, Gracheva i Komp., 1861 (its title page names no second printing).
+  Moscow, Gracheva i Komp., 1861 (its title page names no second printing). Parts I–II (3rd printing, 1863),
+  III (2nd printing, 1860) and VIII (1863): scans, offsets and `source` wording in `runbook.md`, "End of a wave".
 - **Never** take the words from the OCR text (`*_djvu.txt`), Wikisource, or any modern edition (the
   1984 Nauka edition on Wikisource is modern-spelled and editorially re-punctuated). The OCR is only a
   finding aid. The text is read **letter by letter from the page images** (`pdftoppm -r 400`), and

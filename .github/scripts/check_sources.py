@@ -49,17 +49,17 @@ def problems(rec):
     year = rec.get('editionYear')
     if not (isinstance(year, int) and year < 1930) and not rec.get('editionException'):
         out.append('the edition is not dated before 1930 and no exception is recorded')
-    f = rec.get('file') or {}
-    if f.get('kind') not in ('scan', 'typed', 'photo'):
-        out.append('the digital file is not described (scan, typed or photo)')
-    if not str(f.get('url') or '').startswith(('http://', 'https://')):
-        out.append('the link to the digital file is not recorded')
-    if not f.get('terms'):
-        out.append("the digital file's terms are not recorded")
-    if f.get('licence') not in ALLOWED:
-        out.append(f"the digital file's terms do not allow commercial use ({f.get('licence') or 'none recorded'})")
-    if f.get('licence') == 'PERMISSION' and not f.get('permission'):
-        out.append('permission is claimed but not recorded (who gave it, when)')
+    for f in [rec.get('file') or {}] + rec.get('moreFiles', []):   # moreFiles: other volumes or copies, same rules
+        if f.get('kind') not in ('scan', 'typed', 'photo'):
+            out.append('the digital file is not described (scan, typed or photo)')
+        if not str(f.get('url') or '').startswith(('http://', 'https://')):
+            out.append('the link to the digital file is not recorded')
+        if not f.get('terms'):
+            out.append("the digital file's terms are not recorded")
+        if f.get('licence') not in ALLOWED:
+            out.append(f"the digital file's terms do not allow commercial use ({f.get('licence') or 'none recorded'})")
+        if f.get('licence') == 'PERMISSION' and not f.get('permission'):
+            out.append('permission is claimed but not recorded (who gave it, when)')
     if not re.fullmatch(r'\d{4}-\d\d-\d\d', str(rec.get('checked') or '')):
         out.append('no date on which the terms were checked')
     return out
@@ -67,7 +67,7 @@ def problems(rec):
 
 def unrecorded_sources(rec, source):
     """Digital texts the part's own source line names that its record does not."""
-    known = json.dumps([rec.get('file'), rec.get('witnesses')], ensure_ascii=False).lower()
+    known = json.dumps([rec.get('file'), rec.get('moreFiles'), rec.get('witnesses')], ensure_ascii=False).lower()
     return [name.split('|')[0] for name, pat in KNOWN.items()
             if re.search(pat, source or '', re.I) and not re.search(name, known)]
 

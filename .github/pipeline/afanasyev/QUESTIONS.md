@@ -817,3 +817,10 @@
 - 2026-12-24 · durak-i-bereza (no. 52), decided meanwhile: the question mark in «и тотъ худой?» (p. 230) and the missing closing quotation mark after «посмотри!» are kept as printed; «нріѣхали» (p. 231) is taken as a misprint, though a clogged п is not excluded; несполна́ as one word was not found in the dictionaries consulted.
 
 - 2026-12-24 · the work is DONE as far as our scan goes (Parts IV and V). Parts I–III and VI–VIII need their scans fetched; the run cannot fetch. source/raw/ holds only OCR and metadata of some of them, no page images. Per the entry of 2026-12-08, scans of Parts I–III (narodnyiarusski01afangoog, iii-1860) and VIII (narodnyiarusski00afangoog) are at the Internet Archive, and none had been found for VI–VII; this was not checked again. To go on: the scans, new entries in parts.json, and DONE deleted.
+
+## 2026-12-25 · wave 3 (Parts I, II, III, VIII) set up
+- Every page of the tales was checked to be in the scans, in order (Part I pp. 19–95, II 183–297, III 5–108, VIII 1–250).
+- Part VIII pp. 1–2 (finist-yasny-sokol) have an ink blot over a few words; clean images of both pages from a second copy are in `source/alt/`.
+- Parts I–II are read in their 3rd printing (1863, «дополненное»), the only one with a scan we may use; the first printings are of 1855–56.
+- Several tales are tellings of ones already published from Parts IV–V, under the same title; ids ending in -v1, -v2, -v3, -v8 name the part. Give their English titles a distinguishing word if two would look the same in the library.
+- Parts VI–VII: a complete free scan exists at Google Books (id s60OAAAAQAAJ, Oxford copy, 1861 and 1863, 724 pages). It is not at the Internet Archive and Google refuses the download from the cloud machine; the owner has been asked. Add it to `moreFiles` in text-sources.json before any of its tales is started.

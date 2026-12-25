@@ -70,10 +70,19 @@ if `main` moved, `git pull --rebase` and push again; never force. The audio work
 itself after the push (it reads `say`). Do not touch `reader.html`, `index.html`, audio, or other works.
 
 ## End of a wave
-Wave 1 is Part IV. When every Part IV tale is `published` or `blocked`: if Part V (same scan, printed
-1861; its table of contents is at the end of the scan) is not yet in `parts.json`, read its table of
-contents from the page images and append its tales (famous ones first: Емеля-дуракъ and the other
-wonder tales, then the rest in order) with `pdfOffset` found from one page, `group: "Part V"`; commit, and
-take the first of them. When Part V is also done, write `DONE` (with a line in `LOG.md`; blocked parts count as finished, README
-rule 7), and note in `QUESTIONS.md` that Parts I–III and VI–VIII need their scans fetched (the run cannot
-fetch; `source/raw/` holds OCR of some of them).
+Waves 1 and 2 (Parts IV and V) are finished. Wave 3 is Parts I, II, III and VIII; its tales are all in `parts.json`.
+The scan and `pdfOffset` of each tale are in its own entry. In the `source` line name the part and printing exactly:
+- Part I or II: `Выпуски I и II, 3rd printing (изданіе 3-е, дополненное, К. Солдатенкова), Moscow, Gracheva i Komp., 1863`
+  (Oxford copy, digitized by Google; Internet Archive narodnyiarusski01afangoog).
+- Part III: `Выпускъ III, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva i Komp., 1860` (same scan).
+- Part VIII: `Выпускъ VIII, изданіе К. Солдатенкова, Moscow, Gracheva i Komp., 1863` (Harvard copy, digitized by Google;
+  Internet Archive narodnyiarusski00afangoog).
+Confirm the wording on the title page (PDF 8, 420 and 11 of the scans) when the first tale of each part is established.
+Afanasyev's own notes on Parts I–III are at the end of those parts, and on III–VIII in Part VIII from p. 251: useful
+for the notes, not part of the tales.
+
+When every wave 3 tale is `published` or `blocked`: if Parts VI–VII are not in `parts.json` and their scan is in
+`source/raw/`, read their tables of contents from the page images, append the tales (`pdfOffset` found from one page,
+`group: "Part VI"` / `"Part VII"`, famous ones first), commit, and take the first. If the scan is not there, or those
+parts are done too, write `DONE` (with a line in `LOG.md`; blocked parts count as finished, README rule 7) and say in
+`QUESTIONS.md` what is missing.

@@ -5939,3 +5939,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Only the upper part of p. 1762 was looked at in the scan; the rest rests on the archive. No dictionary was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 591 (P1762L12–P1764L16, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once by a second, who wrote a translation of their own from the archive's lines first; the publisher, a third, read the whole English once against the Arabic and changed nothing. The second helper changed one phrase of the English ("the most precious place you have") and added one glossary entry that was missing.
+- The publisher saw nine lines in crops of our scan and the Toronto copy (P1762L13, L14, L16, P1763L09, L10, L13, L14, L19, P1764L03) and no page whole; the helpers before looked at pp. 153–155. The rest rests on the archive.
+- Corrected and noted, each seen in both copies: P1763L10 ضار (صار), P1763L14 هذة (هذه), P1763L19 تأخد (تأخذ).
+- P1762L16 وتَرْعِ: the vowels are printed, with the kasra; kept and noted. P1763L13 فقالت الجارية من جواريها is kept, with "to one" supplied; the note says that لجارية may be meant. P1763L19 لا ربط (li-arbiṭa) is kept divided and noted. P1764L03 ابن stays open, as before.
+- The new glossary entries were read; the older ones in shortened form, by the second helper. No dictionary was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

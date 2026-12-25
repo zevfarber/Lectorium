@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-25 07:28 UTC_
+_Last changed: 2026-12-25 07:31 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -36,7 +36,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Prose Edda** (`prose-edda`) — waiting in line: 41 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 36 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 40 of 70 parts published
-- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 41 of 70 parts published
+- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 42 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)

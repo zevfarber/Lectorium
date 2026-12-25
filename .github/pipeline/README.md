@@ -140,7 +140,8 @@ notice, a non-commercial licence, or no stated terms is off limits, also when "o
 Every work has a record in `text-sources.json` in this folder, keyed by `workEn`: `folder`, `edition`,
 `editionYear` (before 1930, or `editionException` saying why not), `file` (`kind` scan / typed / photo,
 `name`, `url`, `licence`, `terms`), `checked` (the date the terms were read) and `witnesses` (other texts
-it was compared with). `licence` is one of `PD`, `PDM`, `CC0`, `CC-BY`, `CC-BY-SA`, `PG`, or `PERMISSION`
+it was compared with). A work read from several scans lists the others in `moreFiles`, each described like
+`file` and held to the same rules. `licence` is one of `PD`, `PDM`, `CC0`, `CC-BY`, `CC-BY-SA`, `PG`, or `PERMISSION`
 with a `permission` line; anything else is refused. Open the page that states the terms; do not assume
 them (Internet Archive, HebrewBooks and university libraries all have items that forbid commercial use).
 

@@ -672,8 +672,11 @@
    ],
    "file": "grettis-saga-035.json",
    "establish": true,
-   "status": "todo",
-   "after": "um kyrt í búi sínu."
+   "status": "established",
+   "after": "um kyrt í búi sínu.",
+   "name": "The sentence at the Althing",
+   "closing": "fram yfir miðsumar.",
+   "sha256": "fdbb521cc94a6ecc053e05dde96f83f25aa9e6f514c92a53aa3f708b7c2f81aa"
   },
   {
    "id": "grettis-saga-036",
@@ -688,7 +691,11 @@
    ],
    "file": "grettis-saga-036.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The ride on Sǫðulkolla",
+   "closing": "eptir túnannir.",
+   "after": "fram yfir miðsumar.",
+   "sha256": "260675c4a77f69fe93ea3eb25b663e92e5fc1615344611bdad5e9c4ce040294b"
   },
   {
    "id": "grettis-saga-037",
@@ -703,7 +710,11 @@
    ],
    "file": "grettis-saga-037.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "In the hay-meadow",
+   "closing": "lengi um haustit.",
+   "after": "eptir túnannir.",
+   "sha256": "8905befa972171b5e0290fa32fa7263933747930681a07891d47def12923c784"
   },
   {
    "id": "grettis-saga-038",
@@ -718,7 +729,11 @@
    ],
    "file": "grettis-saga-038.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Snorri’s counsel",
+   "closing": "hurfu þar aptr.",
+   "after": "lengi um haustit.",
+   "sha256": "0ef7397b9ddba5b71842db82da2bd8b81045b41b8d3bcc9eb7ec7b1ef05bc202"
   },
   {
    "id": "grettis-saga-039",
@@ -733,7 +748,11 @@
    ],
    "file": "grettis-saga-039.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The winter at Reykjahólar",
+   "closing": "vestr yfir heiðar.",
+   "after": "hurfu þar aptr.",
+   "sha256": "3d84ed728f32f203cb726c279ab92fd395624bbc586f14dd62eff65075a839ba"
   },
   {
    "id": "grettis-saga-040",
@@ -748,7 +767,11 @@
    ],
    "file": "grettis-saga-040.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A price on Grettir’s head",
+   "closing": "riðu heim af þinginu.",
+   "after": "vestr yfir heiðar.",
+   "sha256": "5e25962ef177a50032073b3b60b7c180cd387533d27095a94184349e5f9e7765"
   },
   {
    "id": "grettis-saga-041",
@@ -763,7 +786,8 @@
    ],
    "file": "grettis-saga-041.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "riðu heim af þinginu."
   },
   {
    "id": "grettis-saga-042",

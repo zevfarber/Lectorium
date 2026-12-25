@@ -38,12 +38,12 @@
 | grettis-saga-032 | The ordeal, and the berserk | chapters 39–40, pp. 148–154 | published |
 | grettis-saga-033 | Atli at Bjarg | chapters 41–43, pp. 154–159 | published |
 | grettis-saga-034 | The spear at the door | chapters 44–45, pp. 159–164 | published |
-| grettis-saga-035 |  | chapter 46, pp. 164–165 | todo |
-| grettis-saga-036 |  | chapter 47, pp. 165–173 | todo |
-| grettis-saga-037 |  | chapter 48, pp. 173–177 | todo |
-| grettis-saga-038 |  | chapter 49, pp. 177–179 | todo |
-| grettis-saga-039 |  | chapter 50, pp. 179–183 | todo |
-| grettis-saga-040 |  | chapter 51, pp. 183–186 | todo |
+| grettis-saga-035 | The sentence at the Althing | chapter 46, pp. 164–165 | established |
+| grettis-saga-036 | The ride on Sǫðulkolla | chapter 47, pp. 165–173 | established |
+| grettis-saga-037 | In the hay-meadow | chapter 48, pp. 173–177 | established |
+| grettis-saga-038 | Snorri’s counsel | chapter 49, pp. 177–179 | established |
+| grettis-saga-039 | The winter at Reykjahólar | chapter 50, pp. 179–183 | established |
+| grettis-saga-040 | A price on Grettir’s head | chapter 51, pp. 183–186 | established |
 | grettis-saga-041 |  | chapter 52 (part 1 of 2), pp. 186–190 | todo |
 | grettis-saga-042 |  | chapter 52 (part 2 of 2), pp. 190–194 | todo |
 | grettis-saga-043 |  | chapters 53–54, pp. 194–199 | todo |

@@ -25,3 +25,4 @@
 - 2026-12-25 · laxdaela-saga-017, 018, 019, 020, 021, 022 · established · chapters 22–29, pp. 61–84 · two independent readings from the page images: no letter or mark different; the doubtful places settled on fresh crops; only pp. 61–65 compared once more with the page · corrected: 72.1, 72.20, 72.22, 75.20 (QUESTIONS.md) · pinned
 - 2026-12-25 · laxdaela-saga-017 · published · 71 units; drafted by one helper, reviewed by another in two passes against pp. 61–65; 73 new glossary forms; two LEXICON entries (kvánfangit, hugfest)
 - 2026-12-25 · laxdaela-saga-018 · published · 63 units; drafted by one helper, reviewed by another in two passes against pp. 65–68; 85 new glossary forms; one LEXICON entry (borgfirðingar)
+- 2026-12-25 · laxdaela-saga-019 · published · 78 units; drafted by one helper, reviewed by another in two passes against pp. 68–72; 139 new glossary forms; no LEXICON entry; the notes at 72.1 and 72.20 open with the print's reading

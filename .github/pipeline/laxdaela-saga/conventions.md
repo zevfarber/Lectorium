@@ -94,6 +94,9 @@ Record: `../text-sources.json`.
 | Hrútafjǫrðr, Borg, Borgarfjǫrðr | left; the note explains |
 | Mýramenn | the Mýramenn (left; the note explains) |
 | Borgfirðingar | the Borgarfjǫrðr-men (`l`); the men of Borgarfjǫrðr (`i`) |
+| Án enn hvíti, Án svarti | Án the White, Án the Black |
+| Beinir enn sterki | Beinir the Strong |
+| Hjarðarholt, Drafnarnes, Haugsgarðr | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -211,5 +214,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | pallr | dais | dais (note once) |
 | Mýrkjartansnautr | Mýrkjartan's-gift | (the sword) that had been Mýrkjartan's |
 | festar | betrothal | betrothal |
+| fara bygðum | go with-dwellings | move house |
+| geldneyti / kúneyti | dry-cattle / cows | dry cattle / cows |
+| orðheill | word-luck | words of good luck |
+| dysja | cairn-bury | bury under stones |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -5995,3 +5995,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again, probably misprints: P1852L09 العمالقه; P1853L05 مائه; P1853L14 مرادس (مرداس, and so in several later lines); P1855L16 تعالي and وأاخذ. The و at the end of P1858L03 is printed again at the start of P1858L04. P1853L05 قتله and P1853L23 اركبوا are worn in both. The final ه and the dots of final ى and ي were not all checked enlarged.
 - The signature at the foot of p. 1858 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 595 (P1772L09–P1774L13, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with a translation of their own made before the draft's English was read. The publisher, a third helper, then read the Arabic, the literal and the free English and the notes through once and changed nothing. The publisher did not read the glossary entries again.
+- Pages looked at whole by the second helper, not letter by letter against the archive. Seen by the publisher in crops of our scan and the Toronto copy: the two misprints corrected and noted, P1773L02 ففتحه and P1773L14 علي; and P1772L18–L19, P1773L03, P1774L10.
+- Not certain: P1772L19 وعدت خدمتك is read as a polite ‘you’ (‘I promised Your Majesty this meeting’); the note gives the other sense.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

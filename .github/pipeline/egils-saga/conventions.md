@@ -131,6 +131,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Hvítárvellir, Heggsstaðir, Laxfit, Sandvík, Brákarsund | as in the Norse nominative |
 | Bjǫrn hǫlðr | Bjǫrn Hǫlðr (note: a free farmer of the highest rank) |
 | Arinbjǫrn | Arinbjǫrn |
+| Sauðey | Sauðey (note: “Sheep Island”, near Atley) |
+| Listi, Hel, Hlǫkk (verse) | Norway (Lista láþ), Hel, battle; explained in the note |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -339,6 +341,9 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | láta sér fátt um finnaz | let little be found about it | show little interest |
 | verkstjórn ok fjárforráð | work-direction and property-control | charge of the work and the property |
 | sveitarbót | company-betterment | an ornament to the company |
+| festa | pledge | pledge (note: a binding promise) |
+| fésekð | money-penalty | fine |
+| láta vel yfir | let well over | speak well of |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

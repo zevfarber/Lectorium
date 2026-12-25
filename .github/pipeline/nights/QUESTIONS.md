@@ -5687,3 +5687,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: P1705L07 وقرّ, read qirra, 'acknowledge', not found in a dictionary; P1706L16 خذلت, read as a passive (only its last sukūn is printed). The Qurʾān places were opened by the drafter, not again by the publisher; the note on shihāb is from the drafter's memory.
 - No advisory: nothing is skipped (a battle; birds pluck out eyes and beasts tear men, P1706L21-L22).
 - Nothing waits on the owner.
+
+## Night 572 (P1707L03–P1709L12, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry (shortened form) and the six extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1707L14 موسي, P1707L15 علي, P1707L16 تجدّ, P1708L06 بقذرته, P1708L07 التفاته (all corrected and noted); P1709L02 الهىٰك, as archived; P1709L10 المناع, where two marks seem to stand over the ع (a damma twice, or a tanwin) and the archive has one: left.
+- Not confirmed: P1707L15 قصر, read qiṣar, 'lowness' (qaṣr, 'palace', is possible, noted); P1708L19 ما ردت, translated as printed; P1709L02 قديم الازل, taken as God; P1709L08 لذاك and به, unclear what they point to; P1709L10 manāʿ for manīʿ, not found in a dictionary; the metres.
+- The part title 'The Tablets above the City of Brass' is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

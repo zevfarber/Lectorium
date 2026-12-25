@@ -5628,3 +5628,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined: P1766L15 مالسيدتك, P1766L16 وماردها, P1767L06 السعيدان, P1768L01 فلماقرأ, P1768L14 معناساعة, P1769L11 فانكان, P1769L19 السعيدان, P1770L04 انكان, P1770L22 بدالك, P1771L07 مدّيده.
 - The signature at the foot of p. 1770 (ق) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 568 (P1695L06–P1699L05, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the ten extensions through once more beside the archive's lines and changed nothing. The publisher did not compare every line with the scan again, nor reread the old glossary entries.
+- Seen by the publisher in crops of our scan and the Toronto copy: the six misprints corrected and noted, P1695L07 شهل, P1696L19 الي, P1696L21 منقوشه, P1697L06 فبكي, P1697L12 ملهم, P1699L02 قاذا; and P1698L15 يغثني, kept as pointed.
+- Not confirmed: the vowels of al-Ṣamūdī and Dārān (ours); why the road is first two years and months and then four months (the note's explanation is a guess); amānin, ‘wishes’, at P1698L03; the sense of bayyantu at P1698L02; the metres beyond the first lines.
+- No advisory: nothing is skipped.
+- Nothing waits on the owner.

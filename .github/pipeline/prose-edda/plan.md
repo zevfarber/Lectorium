@@ -38,10 +38,10 @@
 | prose-edda-32 | Kennings for men and women, battle and weapons | pp. 204–215 | published |
 | prose-edda-33 | The battle of the Hjaðningar, and kennings for ships and Christ | pp. 215–223 | published |
 | prose-edda-34 | Kings, earls and their men, and the plain names of poetry | pp. 223–232 | published |
-| prose-edda-35 |  | pp. 231–240 | todo |
-| prose-edda-36 |  | pp. 241–249 | todo |
-| prose-edda-37 |  | pp. 250–257 | todo |
-| prose-edda-38 |  | pp. 258–263 | todo |
+| prose-edda-35 | Names for the gods, heaven and earth, beasts and birds | pp. 232–241 | established |
+| prose-edda-36 | Names for the sea, fire, the hours, and rulers | pp. 241–251 | established |
+| prose-edda-37 | Hálfdan the Old and the names for kings and men | pp. 251–259 | established |
+| prose-edda-38 | Counting men, and the names for women and the body | pp. 259–263 | established |
 | prose-edda-39 |  | pp. 264–278 | todo |
 | prose-edda-40 |  | pp. 279–294 | todo |
 | prose-edda-41 |  | pp. 295–302 | todo |

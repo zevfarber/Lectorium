@@ -6074,3 +6074,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed, no dictionary opened: P1796L08 يَقِيد as the spoken form of يوقد; P1797L08 النصب as 'swindling'; P1797L11 الغالبة والمغلوبة, taken of a plea (noted).
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 604 (P1797L13–P1799L19, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 13 points were all applied.
+- Misprints corrected (emend.json, 2): P1797L20 جلمة (جملة), P1797L22 بماحرى (بماجرى). Both were seen in our scan.
+- P1798L01 اشترى, listed above as odd (باع may be meant), fits as printed: the speaker is the man who bought the sandalwood.
+- Kept as printed and noted: P1798L02 مليء for ملء; P1798L11 كل without the alif of the accusative; P1799L08 اعدائه where the accusative اعداءه is due.
+- Not certain: P1799L17 رجع له صندله, read 'his sandalwood came back to him' ('he gave him back his sandalwood' is possible; noted); P1799L09 وانصرف, taken of the cobbler (noted).
+- Glossary entry corrected: ناولني was called a feminine imperative; it is masculine, in this and the three earlier nights that use it.
+- The literal English says 'sandalwood' throughout, to keep the wood apart from the cobbler's 'sandal'; Night 603 has 'sandal' for both.
+- No dictionary was opened: the notes on markūb, 'shoe', and on diya rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

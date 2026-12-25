@@ -834,6 +834,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 601 | P1789L01–P1791L10 | published 2026-12-25 (unattended), 42 sense units (no verse), drafted by the publisher (check_slice PASS) + 1 review by an independent helper; +60 glossary, 31 extended; two misprints corrected. Nothing skipped. The girl stays seven days with the young man, and the old woman then plots to give her back to her husband |
 | Night 602 | P1791L11–P1794L14 | published 2026-12-25 (unattended), 54 sense units (no verse), drafted by the publisher + 1 independent review (11 points, all applied); +69 glossary entries, 47 extended; emend 3. The Old Woman and the Merchant’s Son ends; The King’s Son and the Ifrit’s Captive; The Prince Speaks |
 | Night 603 | P1794L15–P1797L12 | published 2026-12-25 (unattended), 50 sense units (no verse), drafted by the publisher + 1 independent review (12 points, 11 applied); +79 glossary entries, 27 extended; emend 1. The Kite and the Milk; The Sandalwood Merchant begins |
+| Night 604 | P1797L13–P1799L19 | published 2026-12-25 (unattended), 51 sense units (no verse), drafted by the publisher + 1 independent review (13 points, all applied); +58 glossary entries, 47 extended, 1 corrected; emend 2. The Sandalwood Merchant ends |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

@@ -31,12 +31,12 @@
 | egils-saga-025 | Lund and the jarl’s feast | chapters 47–48, pp. 135–140 | published |
 | egils-saga-026 | Eyvindr skreyja; the king of England | chapters 49–50, pp. 140–145 | published |
 | egils-saga-027 | War in England | chapters 51–52, pp. 145–152 | published |
-| egils-saga-028 |  | chapters 53–54, pp. 152–158 | todo |
-| egils-saga-029 |  | chapter 55, pp. 158–165 | todo |
-| egils-saga-030 |  | chapter 56 (part 1 of 3), pp. 165–170 | todo |
-| egils-saga-031 |  | chapter 56 (part 2 of 3), pp. 170–175 | todo |
-| egils-saga-032 |  | chapter 56 (part 3 of 3), pp. 175–180 | todo |
-| egils-saga-033 |  | chapter 57 (part 1 of 2), pp. 180–185 | todo |
+| egils-saga-028 | The battle on the heath | chapters 53–54, pp. 152–158 | established |
+| egils-saga-029 | Egill and King Aðalsteinn | chapter 55, pp. 158–164 | established |
+| egils-saga-030 | Ásgerðr’s inheritance | chapter 56 (part 1 of 3), pp. 165–170 | established |
+| egils-saga-031 | The Gulaþing | chapter 56 (part 2 of 3), pp. 171–175 | established |
+| egils-saga-032 | The king’s pursuit | chapter 56 (part 3 of 3), pp. 175–180 | established |
+| egils-saga-033 | Egill among the islands | chapter 57 (part 1 of 2), pp. 180–185 | established |
 | egils-saga-034 |  | chapter 57 (part 2 of 2), pp. 185–190 | todo |
 | egils-saga-035 |  | chapter 58, pp. 190–193 | todo |
 | egils-saga-036 |  | chapter 59, pp. 193–200 | todo |

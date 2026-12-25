@@ -584,14 +584,17 @@
    "group": "The Saga",
    "file": "egils-saga-028.json",
    "establish": true,
-   "status": "todo",
-   "after": "Staðfestu þeir þetta ráð ok luku svá stefnunni."
+   "status": "established",
+   "after": "Staðfestu þeir þetta ráð ok luku svá stefnunni.",
+   "name": "The battle on the heath",
+   "closing": "fekk Aðalsteinn konungr þar allmikinn sigr.",
+   "sha256": "72a50bf38c7649bfcf340f023cc7c2906befa750fe8958df36e4bc766b57e3ba"
   },
   {
    "id": "egils-saga-029",
    "seq": 29,
-   "pages": "158–165",
-   "cite": "chapter 55, pp. 158–165",
+   "pages": "158–164",
+   "cite": "chapter 55, pp. 158–164",
    "words": 1332,
    "starts": "at the start of chapter 55 on p. 158",
    "ends": "at the end of chapter 55, just before chapter 56 on p. 165",
@@ -601,7 +604,11 @@
    "group": "The Saga",
    "file": "egils-saga-029.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Egill and King Aðalsteinn",
+   "closing": "en Arinbjǫrn tók við Agli við tólfta mann, ok var með honum um vetrinn.",
+   "after": "fekk Aðalsteinn konungr þar allmikinn sigr.",
+   "sha256": "cc4ead5cd88a298e0f5ba1a8c62f2fe505d93bda35651c7c5463c265343b4a9a"
   },
   {
    "id": "egils-saga-030",
@@ -617,13 +624,17 @@
    "group": "The Saga",
    "file": "egils-saga-030.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ásgerðr’s inheritance",
+   "closing": "ef þú heldr hann til þess, at hann gangi á vini mína”.",
+   "after": "en Arinbjǫrn tók við Agli við tólfta mann, ok var með honum um vetrinn.",
+   "sha256": "1109cfa8d77228354c2b890f0e259e3d4a42cb03a4328db43bcf097fded2620c"
   },
   {
    "id": "egils-saga-031",
    "seq": 31,
-   "pages": "170–175",
-   "cite": "chapter 56 (part 2 of 3), pp. 170–175",
+   "pages": "171–175",
+   "cite": "chapter 56 (part 2 of 3), pp. 171–175",
    "words": 975,
    "starts": "right after the previous part, at the next numbered sentence of chapter 56 (about p. 170)",
    "ends": "in the middle of chapter 56: at the end of the last numbered sentence that begins on p. 175 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -631,7 +642,11 @@
    "group": "The Saga",
    "file": "egils-saga-031.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The Gulaþing",
+   "closing": "leitið þá á fund várn, hvat sem í kann at geraz með yðr konungi”.",
+   "after": "ef þú heldr hann til þess, at hann gangi á vini mína”.",
+   "sha256": "e00c7c380bf68de463dbf36b7dee55b63ba2681fd8be0d29b186293354153951"
   },
   {
    "id": "egils-saga-032",
@@ -645,7 +660,11 @@
    "group": "The Saga",
    "file": "egils-saga-032.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The king’s pursuit",
+   "closing": "landǫ́ss, þanns vé grandar.",
+   "after": "leitið þá á fund várn, hvat sem í kann at geraz með yðr konungi”.",
+   "sha256": "ca63b32d1d228cbc316c08da57aade8aa3e139aa123204e6395de68ce769e8b1"
   },
   {
    "id": "egils-saga-033",
@@ -661,7 +680,11 @@
    "group": "The Saga",
    "file": "egils-saga-033.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Egill among the islands",
+   "closing": "hvar bjǫrninn er, en ek verð at skynda heim”.",
+   "after": "landǫ́ss, þanns vé grandar.",
+   "sha256": "12d1adea80ce7f2daf11fa98891c5ac36b0af621e0c72cbecd31950fbc3c1725"
   },
   {
    "id": "egils-saga-034",
@@ -675,7 +698,8 @@
    "group": "The Saga",
    "file": "egils-saga-034.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "hvar bjǫrninn er, en ek verð at skynda heim”."
   },
   {
    "id": "egils-saga-035",

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-25 05:40 UTC_
+_Last changed: 2026-12-25 05:42 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -33,7 +33,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — WORKING NOW: 68 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 79 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 35 of 47 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 36 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 35 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 34 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 34 of 70 parts published
@@ -58,7 +58,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 131 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 132 of 464 parts published
 
 ## The Nights run
 

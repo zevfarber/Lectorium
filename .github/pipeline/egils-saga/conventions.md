@@ -170,6 +170,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Skeggþórir | Skeggþórir (note: “Beard-Þórir”) |
 | Borr, Gestell (in verse) | as in the Norse; explained in the note |
 | Lambastaðir, Krumskelda, Naustanes, Digranes | as in the Norse nominative; explained in the note |
+| Hákon Aðalsteinsfóstri | Hákon, Aðalsteinn’s Foster-Son (= Hákon enn góði) |
+| Arnfinnr, Ragnhildr (Eiríkr’s daughter), Bragi | as in the Norse |
+| Skotar, Írar | the Scots, the Irish |
+| Humra | as in the Norse nominative (note: the Humber) |
+| Íva (in verse) | `l` Íva; explained in the note |
 | Víkverjar, Þrœndir | `l` as in the Norse; `i` the men of the Vík, of Trondheim |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
@@ -440,6 +445,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | set | bench | bench |
 | nábjargir | corpse-help | what is done for the dead (note) |
 | hǫfðahlutr, fótahlutr | head-part, foot-part | head and shoulders, feet |
+| seiðr, seiða | seiðr, work by seiðr | seiðr (note: a kind of magic) |
+| fœra e-m hǫfuð sitt | bring head | offer one’s head |
+| taka um fót e-m | take about the foot | take hold of his foot (note) |
+| náttvíg, morðvíg | night-killing, murder-killing | killing by night, murder |
+| níðingsverk | níðingr’s-deed | shameful deed |
+| lofkvæði | praise-poem | poem of praise |
+| hamhleypa | shape-leaper | shape-changer (note) |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

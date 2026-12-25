@@ -677,6 +677,17 @@ Record: `../text-sources.json`.
 | orðfall | word-fall (`l`); words failed him (`i`) |
 | hǫfuðbani | head-bane (`l`); the death of (`i`) |
 | varnargǫgn | defence-means (`l`); means of defence (`i`) |
+| lǫgvarnir | law-defences (`l`); points of law for the defence (`i`) |
+| torsóttr | hard-sought (`l`); hard to win over (`i`) |
+| mjǫlkýll | meal-bag (`l`); meal bag (`i`) |
+| óskaplíkr | unlike-in-temper (`l`); not of the same temper (`i`) |
+| almælt tíðendi | commonly-spoken tidings (`l`); general news (`i`) |
+| vináttubragð | friendship-deed (`l`); act of friendship (`i`) |
+| frændalát | kinsman-loss (`l`); death of kinsmen (`i`) |
+| verða forviða | become overpowered (`l`); be overpowered (`i`) |
+| láta slá | let strike (`l`); fall back (`i`) |
+| vasaz í | mix oneself in (`l`); get mixed up in (`i`) |
+| heraðsvist | district-dwelling (`l`); home in one's district (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-25 02:31 UTC_
+_Last changed: 2026-12-25 02:34 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -33,7 +33,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — WORKING NOW: 62 of 69 parts published
 - **Njáls saga** (`njals-saga`) — waiting in line: 79 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
-- **The Prose Edda** (`prose-edda`) — waiting in line: 27 of 47 parts published
+- **The Prose Edda** (`prose-edda`) — waiting in line: 28 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 29 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 25 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 24 of 70 parts published
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — FINISHED: 153 of 153 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — WORKING NOW: 188 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — WORKING NOW: 189 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 

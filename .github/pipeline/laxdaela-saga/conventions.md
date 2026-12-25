@@ -157,6 +157,8 @@ Record: `../text-sources.json`.
 | Þórr, Óðinn | Thor, Odin |
 | Hvítá (in Borgarfjǫrðr) | left; the note explains |
 | Hjarðhyltingar | Hjarðarholt-people (`l`); the people of Hjarðarholt (`i`) |
+| Miðfjǫrðr, Vatnsnes, Vatnsdalr, Langidalr | left; the note explains |
+| Norðlendingafjórðungr | the-Northlanders'-quarter (`l`); the North Quarter (`i`) |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -365,5 +367,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | falda sér | headdress oneself | put on (as a headdress) |
 | litklæði | coloured-clothes | coloured clothes |
 | á þriðja tigi | on the third ten | between twenty and thirty |
+| línfé | linen-gift | bridal gift (note) |
+| langafasta | long-fast | Lent |
+| fasta þurt | fast dry | keep a dry fast (note) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

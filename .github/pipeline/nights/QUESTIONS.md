@@ -5812,3 +5812,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older entries mostly in shortened form. Checked at api.alquran.cloud by the publisher: Qurʾān 12:28 and 4:76; by the drafter only: 12:44 and 21:5. 'Cool of eye' for tears of joy was not opened in a source.
 - The part label is ours. No advisory: killings and a seduction in plain words; nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1834–1841 (pp. 1812–1819, vol. 3 pp. 203–210, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 20 lines differed, all but five only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at two more words (named below). The rest of the text, on which the two agreed, was not read a third time.
+- Open: P1819L19 مقلد. The last letter is damaged in both copies: a thick, broken upright on a wide bowl. The bowl is that of the joined final د elsewhere in this print (P1817L18 احد), so the first reader's word is kept (متقلد is meant); the second reader saw مقلث.
+- Settled for the first reader, closed up in both copies: P1814L16 يامسكين, P1814L21 ولاطباخ, P1814L23 مرحبابك, P1815L02 ولازال, P1815L05 مرصودله, P1815L10 ماقطعنا, P1815L19 ولازال, P1816L02 الحمدلله, P1816L09 مرحبابك, P1816L10 مدّيده, P1816L15 السعيدان, P1816L22 ولاعيشا, P1817L18 لايفتح and P1817L18 ولايقدر, P1818L09 فمدله, P1818L21 السعيدان.
+- Also for the first reader: P1813L01 ويرِميه (the ر itself did not print in either copy, only a kasra stands in its gap); P1819L06 والأخَر (the fatha stands over the خ; the first alif is nearly gone in ours, clear in Toronto).
+- Settled for the second reader: P1812L22 أذا (a small mark on the alif in both copies; اذا is meant); P1813L09 عليّ (the shadda stands to the left of the ل, over the join with the ي).
+- Looked at and confirmed: P1815L17 يطلبه (one upright after the ط); P1813L15 محبور (no dot under the second letter in either copy; probably a misprint for مجبور).
+- From the readers' notes, not looked at again: P1812L22 بركه without dots; P1819L10 ولى (ولي); P1819L14 تجمع (the sense wants تخلع); P1814L03 هذا الالف is odd in grammar.
+- Final ه: one reader enlarged about 50 separate ones; the other did not check them so.
+- The signature at the foot of p. 1818 is not transcribed; p. 206 of the volume is numbered 606 in print.
+- Nothing waits on the owner.

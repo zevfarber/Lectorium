@@ -5877,3 +5877,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 587 (P1753L09–P1755L17, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, with a translation of their own written first; read through once more by the publisher, the English against the Arabic. The publisher changed nothing in the text.
+- The second helper looked at pp. 144–146 whole; the publisher saw only six lines, in crops of both copies (P1753L13, L18, P1754L18, L22, P1755L05, L06). The rest rests on the archive; no letter-by-letter collation.
+- Corrected and noted, each seen in both copies: P1753L13 علي (على), P1755L06 مغك (منك).
+- P1753L18 مكنسة: the sukūn is printed over the ن; we set it on the ك (miknasa), where the form needs it; said in the glossary only.
+- P1753L20 رفصتني is noted as the spoken form of rafasa; no dictionary was opened. P1753L17 مغلوقا is kept, not noted.
+- The new glossary entries were read; the older ones in shortened form, by the second helper only. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

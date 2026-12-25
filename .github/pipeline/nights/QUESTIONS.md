@@ -5665,3 +5665,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined: P1772L17 احدان, P1773L18 النجاسةفرفع, P1774L15 السعيدان, P1775L13 ارادان, P1777L07 السعيدان, P1778L22 يريدان, P1779L21 وارادان.
 - The signature at the foot of p. 1778 (ك) is not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1802–1809 (pp. 1780–1787, vol. 3 pp. 171–178, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 15 places differed. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at a few words marked as unsure or unusual (named below). The rest of the text, on which the two agreed, was not read a third time; the separate final ه was enlarged by the second reader only.
+- Settled for the first reader, closed up in both copies: P1780L01 اكثرايامها, P1783L17 تهزؤبي, P1783L18 الّاحقا, P1783L19 الّاجمعة, P1785L02 ضُرّايوب, P1786L22 الّاخوف.
+- Settled for the second reader: P1780L13 للسعيدان (السعيد ان is meant); P1780L15 بغد (بعد); P1783L11 مغ (مع); all three so in both copies, probably misprints. False gaps in the print, divided by sense: P1780L10 يرتعش, P1782L22 لابلغك, P1783L02 لاتفرج.
+- Settled for the second reader, but still open (the reading given is the better one, not a certain one):
+  - P1780L22 كفت: a small open loop with one dot above in both copies; كنت is meant.
+  - P1783L20 ولدني: a dot stands low between the د and the ي in both copies; ولدي is meant.
+  - P1784L20 ذاخله: a short slanting stroke stands above the first letter in both copies; داخله is meant.
+- Also open: P1787L01 فاني and P1787L06 فانظري have a wide blob for the dot of the ف in both copies, so ق is possible; ف is kept.
+- Looked at and confirmed in both copies: P1780L05 ووصى and P1787L16 متى (no dots in the Toronto copy); P1785L06 فلم; P1782L14 تعهرته (odd in sense); P1782L07 وخلع الرسل (a على may be missing); P1784L04 واسكنها (وسكنها may be meant).
+- Other likely misprints, kept as printed: P1781L06 الشيح (الشيخ) and P1782L04 الدتما (الدتمى, or الست), both looked at again; from the readers' notes, not looked at again: P1781L09 منرلهن (منزلهن), P1782L21 اتمني (اتمنى), P1785L14 وعاملين (وعامليني), P1786L07 اربد (اريد).
+- P1787L19 امك راقدة is printed امكرا قدة and divided by sense (readers' note).
+- The signature at the foot of p. 1786 (ل) is not transcribed.
+- Nothing waits on the owner.

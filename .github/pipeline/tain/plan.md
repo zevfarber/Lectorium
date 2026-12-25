@@ -72,4 +72,4 @@
 | tain-066 | The Sword of Fergus | Windisch pp. 857–873 | published |
 | tain-067 | Cú Chulainn Goes to the Battle | Windisch pp. 873–891 | published |
 | tain-068 | The Two Bulls | Windisch pp. 891–901 | published |
-| tain-069 |  | Windisch pp. 901–911 | todo |
+| tain-069 | The End of the Brown Bull | Windisch pp. 901–911 | established |

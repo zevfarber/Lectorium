@@ -5719,3 +5719,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: P1713L08 المكلفة, read 'costly' (noted); P1713L10 رقيقة of locks, 'fine-wrought' (perhaps وثيقة, 'firm'; not noted for the reader); P1715L11 والمثل, perhaps for والكلل, 'canopies' (noted; the suggestion is from memory). The Qurʾān places (12:33–34, 2:273) are from memory and were not opened.
 - The poem of ten lines is set as two units of five. The part title 'Inside the City of Brass' is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 575 (P1715L16–P1717L18, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who looked at the pages on our scan beside the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, the new glossary entries and the nine extensions through once and changed nothing. The publisher did not compare every line with the scan again, and did not read the older glossary entries used in this night.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1717L16 مشرتة (corrected to مشرقة and noted); P1715L18 واربع, P1716L08 الخِطَّية, P1716L22 براقع and P1717L03 مسقول, as archived and kept.
+- Not confirmed: al-Khaṭṭ and Khwārazm in the note on the arms are from the drafter's own knowledge, no source opened; جهات as 'alcoves' and براقع as 'hangings' are by the sense (both noted). The Qurʾān places (21:80, 27:44) were opened by the drafter, not again by the publisher.
+- The part title 'The Palace of the City of Brass' is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

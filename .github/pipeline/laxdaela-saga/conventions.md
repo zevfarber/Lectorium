@@ -143,6 +143,15 @@ Record: `../text-sources.json`.
 | Á Brennu | Brenna (`l`); Á Brennu (`i`); note: “At the Burning” |
 | Þorkell skalli | Þorkell Baldhead |
 | Breiðafjarðardalir | Breiðafjǫrðr-dales (`l`); the Breiðafjǫrðr Dales (`i`) |
+| Ásgeirr œðikollr | Ásgeirr Œðikollr (left; note: probably “hothead”) |
+| Auðun skǫkull | Auðun Skǫkull (left; the note explains) |
+| Þorgrímr hærukollr | Þorgrímr Grey-Head |
+| Eyjólfr enn halti | Eyjólfr the Lame |
+| Víðidalr, Ásgeirsá, Gufuáróss, Norðrárdalr, Fellshverfi | left; the note explains |
+| Þrándheimr, Agðanes, Niðaróss | left; today's names in the note |
+| Brandr enn ǫrvi | Brandr the Open-Handed |
+| Hallfreðr vandræðaskáld | Hallfreðr Vandræðaskáld (left; the note explains) |
+| Breiðár-Skeggi | Breiðá-Skeggi |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -318,5 +327,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | útilegumaðr | outlaw-in-the-wilds | outlaw in the wilds |
 | kasa | heap-bury | bury under stones |
 | jafnræði | even-match | equal match; well matched |
+| helmingarfélag | half-partnership | equal partnership |
+| hǫfðingjaskipti | change-of-rulers | change of rulers |
+| farbann | voyage-ban | ban on sailing |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

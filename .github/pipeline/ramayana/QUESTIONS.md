@@ -22,3 +22,4 @@
 - 2026-12-24 · ramayana-170 śl. 2 · the print has समन्तः, one syllable short, for समन्ततः ("on all sides"), in both copies. As before (README rule 5b) the part goes out as printed, with the correction in the note.
 - 2026-12-24 · ramayana-183 śl. 22 · the print has त्यक्तुर्महसि for त्यक्तुमर्हसि ("you ought to give up"): the r-hook stands one letter too early. As before (README rule 5b) the part goes out as printed, with the correction in the note.
 - 2026-12-24 · ramayana-190 śl. 9 · the print has अब्रघीत् for अब्रवीत् ("he said"), a घ for a व, in both copies. As before (README rule 5b) the part goes out as printed, with the correction in the note.
+- 2026-12-25 · ramayana-193 śl. 25 · the print has स्वनियलयम् for स्वनिलयम् ("his own dwelling"), a य too many, which also breaks the metre. As before (README rule 5b) the part goes out as printed, with the correction in the note.

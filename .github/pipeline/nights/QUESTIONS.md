@@ -5824,3 +5824,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Final ه: one reader enlarged about 50 separate ones; the other did not check them so.
 - The signature at the foot of p. 1818 is not transcribed; p. 206 of the volume is numbered 606 in print.
 - Nothing waits on the owner.
+
+## Night 583 (P1742L17–P1744L22, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader. No difference of sense was found and nothing was changed.
+- No page was read whole by the publisher; the drafter looked at pp. 133–135 once. The publisher saw 12 lines in crops of both copies; the rest of the text rests on the archive.
+- Corrected and noted, each seen in both copies: P1742L19 طرفه (طرفة), P1743L10 الي (الى), P1744L06 ثلت (ثلث).
+- Kept as printed: P1742L20 هم of two riders, noted; P1743L14 فقال لها, read 'he said: to it (is said)', noted. P1743L01 ملك may be 'kingship' (so read) or 'king', noted. P1743L21 راجز: the vowels are ours.
+- The new glossary entries were read; the older entries mostly in shortened form. Two words (تبرء, علتك) keep the entries made for Night 582. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

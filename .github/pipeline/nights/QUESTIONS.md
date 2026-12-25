@@ -5920,3 +5920,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: P1828L10 يذه (يده); P1833L01 وفال (وقال); P1833L06 والجراهر (والجواهر); P1833L10 يخرح, P1833L14 وخرح, P1834L12 والخرح (no dot under the ح); P1834L19 جمعيه (جميعه); P1830L04 فقال, said of the mother; و twice at P1833L09–L10.
 - The signature at the foot of p. 1834 is not transcribed.
 - Nothing waits on the owner.
+
+## PDF 1858–1865 (pp. 1836–1843, vol. 3 pp. 227–234, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 27 lines differed, all but four only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at ten more places from the readers' notes. The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the second reader: P1837L09 ويأتوني (a plain tooth with one dot, no loop); P1841L04 بخرج (one dot under the first letter in both copies; يخرج is meant); P1842L12 وايس (the second letter has no foot and stands apart in both, perhaps a broken ل; وليس is meant); P1842L17 يزوّجك (the shadda stands over the و); P1838L16 ما كان and P1839L03 ولا زال (a real gap in both).
+- Settled for the first reader, closed up in both copies: P1836L05 ولانقبت, P1836L06 ولاكسرت, P1836L10 السعيدان, P1837L05 بماجرى, P1837L13 الاميران, P1837L15 دبّرلي, P1837L16 الودوا سأله (الود واسأله is meant), P1837L20 الّابه, P1838L01 عبداين, P1838L05 وارادان, P1838L10 ولازالوا, P1838L14 السعيدان, P1840L05 ماشأنك, P1840L12 ومافيه, P1841L02 السعيدان, P1841L02 لمادخل, P1841L05 ماكان, P1841L07 لاتؤاخذني, P1841L13 ولازال, P1841L17 ولاينصب, P1841L17 الّافي. In some of them the gap is only narrow. Kept apart, with a small gap: P1839L23 فما ذا, P1841L08 ولو لا.
+- Looked at and confirmed, probably misprints: P1836L13 قانقهر (فانقهر); P1839L23 ضيافنه (ضيافته); P1842L11 فنطرها (فنظرها); P1842L20 يريذ (يريد).
+- Also looked at and kept: P1839L23 لتأكل (two faint dots in ours, one in the other); P1839L23 فنزل (the ن is a blot in both); P1841L22 يقتلك (a dot above the first letter as well as two below, in both; not written); P1842L14 واٰلهيام (a small alif over the first alif, in both); the two verse lines, P1841L11 (no mark on the م of سَمحَ) and P1841L12 (no kasra on the first word).
+- From the readers' notes, not looked at again: P1837L10 ياتيني and P1841L06 شان, without hamza; P1837L17 انكان, twice; P1838L12 عن (no dot on the ن in either copy); P1840L20, the star is a small thick ring. The final ه and the dots of final ى and ي were not all checked enlarged.
+- The signature at the foot of p. 1842 is not transcribed.
+- Nothing waits on the owner.

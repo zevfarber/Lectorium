@@ -235,6 +235,13 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Heiðarvígin | the-Heath-Killings | the Killings on the Heath |
 | þeir Barði (with those with him) | Barði-and-his-men | Barði and his men |
 | ójafnaðr | injustice | overbearing ways |
+| Þórhallsstaðir, Forsæludalr, Sylgsdalir, Ármannsfell, Goðaskógr | left, in the nominative (the note explains) |
+| Skapti Þóroddsson | left; the lawspeaker, not Þormóðr Skapti |
+| betrfeðrungr | better-than-his-father | ‘Better than his Father’ |
+| meinvættr | evil-creature | evil creature |
+| vetrnætr | the-winter-nights | the Winter Nights |
+| traðkr | trampled-ground | trampled place |
+| ríða húsum | ride the-houses | ride the roofs |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

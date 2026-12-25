@@ -152,6 +152,8 @@ Record: `../text-sources.json`.
 | Brandr enn ǫrvi | Brandr the Open-Handed |
 | Hallfreðr vandræðaskáld | Hallfreðr Vandræðaskáld (left; the note explains) |
 | Breiðár-Skeggi | Breiðá-Skeggi |
+| Þrœndir | the Þrœndir (left; note: the people of Þrándheimr) |
+| Nið, Eyrar (at Niðaróss) | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -330,5 +332,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | helmingarfélag | half-partnership | equal partnership |
 | hǫfðingjaskipti | change-of-rulers | change of rulers |
 | farbann | voyage-ban | ban on sailing |
+| bœjarmaðr (in Norway) | townsman | townsman |
+| íþrótt (sport) | skill | skill |
+| brenna inni | burn in | burn (someone) in his house |
+| afarkostir | harsh-terms | very hard treatment |
+| lítilmannligt | unmanly | a poor thing |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

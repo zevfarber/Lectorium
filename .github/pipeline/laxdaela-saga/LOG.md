@@ -44,3 +44,4 @@
 - 2026-12-25 · laxdaela-saga-032 · published · 35 units; drafted by one helper, reviewed by another in two passes against pp. 111–113; 61 new glossary forms; no LEXICON entry; the note at 113.10 gives the print's reading
 - 2026-12-25 · laxdaela-saga-033 · published · 84 units; drafted by one helper, reviewed by another in two passes against pp. 114–118; 99 new glossary forms; one LEXICON entry (utanferðar); the notes at 116.28 and 116.30 give the print's reading
 - 2026-12-25 · laxdaela-saga-034 · published · 58 units; drafted by one helper, reviewed by another in two passes against pp. 118–121; 76 new glossary forms; one LEXICON entry (utanferð); the notes at 120.16, 120.31 and 121.3–14 give the print's reading
+- 2026-12-25 · laxdaela-saga-035 · published · 64 units; drafted by one helper, reviewed by another in two passes against pp. 122–125; 111 new glossary forms; no LEXICON entry; the notes at 124.5 and 125.2 give the print's reading

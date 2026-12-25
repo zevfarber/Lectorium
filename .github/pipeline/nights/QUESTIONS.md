@@ -6065,3 +6065,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on nuql, on ahl al-bayt for 'wife', on taking back a divorced wife and on the ascendant rest on general knowledge. The part label is ours.
 - No advisory: nothing is skipped, and the girl's threat to the prince is told as briefly as in the frame story, which has none.
 - Nothing waits on the owner.
+
+## Night 603 (P1794L15–P1797L12, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper: 12 points, 11 applied. Not applied: P1795L15 كثير الاموال stays accusative (predicate of kāna), which the reviewer also thought defensible.
+- Misprint corrected (emend.json, 1): P1795L12 بحديت (بحديث), seen in our scan.
+- Kept as printed: P1797L11 حجه for حجة, listed above as a likely misprint, treated here as the edition's ه for ة and noted; P1795L04 مودب, pointed with its hamza supplied.
+- P1796L12 ازرق العينين, 'blue of the two eyes', is said of a one-eyed man; P1798L07 says it of the merchant. Kept and noted.
+- Not confirmed, no dictionary opened: P1796L08 يَقِيد as the spoken form of يوقد; P1797L08 النصب as 'swindling'; P1797L11 الغالبة والمغلوبة, taken of a plea (noted).
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

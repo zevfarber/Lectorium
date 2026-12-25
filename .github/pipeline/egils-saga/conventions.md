@@ -169,6 +169,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Fróði; Rǫgnvaldr (the king’s son) | as in the Norse |
 | Skeggþórir | Skeggþórir (note: “Beard-Þórir”) |
 | Borr, Gestell (in verse) | as in the Norse; explained in the note |
+| Lambastaðir, Krumskelda, Naustanes, Digranes | as in the Norse nominative; explained in the note |
 | Víkverjar, Þrœndir | `l` as in the Norse; `i` the men of the Vík, of Trondheim |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
@@ -435,6 +436,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | formáli | formula | formula, words spoken over an act |
 | landvéttir | land-spirits | guardian spirits of the land (note) |
 | hermannliga | warrior-like | like men of war |
+| skot | passage | passage (round the fire-hall) |
+| set | bench | bench |
+| nábjargir | corpse-help | what is done for the dead (note) |
+| hǫfðahlutr, fótahlutr | head-part, foot-part | head and shoulders, feet |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

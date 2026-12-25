@@ -155,6 +155,8 @@ Record: `../text-sources.json`.
 | Þrœndir | the Þrœndir (left; note: the people of Þrándheimr) |
 | Nið, Eyrar (at Niðaróss) | left; the note explains |
 | Þórr, Óðinn | Thor, Odin |
+| Hvítá (in Borgarfjǫrðr) | left; the note explains |
+| Hjarðhyltingar | Hjarðarholt-people (`l`); the people of Hjarðarholt (`i`) |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -360,5 +362,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | bekkjargjǫf | bench-gift | wedding gift (note) |
 | vetrnætr | winter-nights | the Winter Nights |
 | gíslingar | hostageships | being held as hostages |
+| falda sér | headdress oneself | put on (as a headdress) |
+| litklæði | coloured-clothes | coloured clothes |
+| á þriðja tigi | on the third ten | between twenty and thirty |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

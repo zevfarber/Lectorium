@@ -155,6 +155,11 @@ Record: `../text-sources.json`.
 | Þrœndir | the Þrœndir (left; note: the people of Þrándheimr) |
 | Nið, Eyrar (at Niðaróss) | left; the note explains |
 | Þórr, Óðinn | Thor, Odin |
+| Gizorr hvíti | Gizorr the White |
+| Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
+| Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
+| Þórðr Freysgoði | Þórðr Freyr's-goði (`l`); Þórðr, the goði of Freyr (`i`) |
+| Álptafjǫrðr, Þváttá, Dalr, Eyjafjǫll | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -344,5 +349,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | halda undir skírn | hold under baptism | stand godfather to |
 | jól | Yule | Yule |
 | ágætismaðr | man-of-excellence | outstanding man |
+| hirðprestr | court-priest | court priest |
+| goðgá | gods-mockery | mocking the gods |
+| blótmaðr | sacrifice-man | great sacrificer |
+| gísl | hostage | hostage |
+| tíðendalaust | without tidings | nothing worth telling |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

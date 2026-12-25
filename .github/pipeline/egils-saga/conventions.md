@@ -131,6 +131,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Hvítárvellir, Heggsstaðir, Laxfit, Sandvík, Brákarsund | as in the Norse nominative |
 | Bjǫrn hǫlðr | Bjǫrn Hǫlðr (note: a free farmer of the highest rank) |
 | Arinbjǫrn | Arinbjǫrn |
+| Ǫlvir (Þórir's steward) | Ǫlvir |
+| Atley | as in the Norse nominative (note: an island off Sunnfjord) |
+| Atleyjar-Bárðr | Bárðr of Atley |
+| Bárøþr (in verse) | Bárøþr (the older form of Bárðr) |
+| Hǫ́arr | Hǫ́arr (note: Óðinn) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -334,3 +339,18 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | láta sér fátt um finnaz | let little be found about it | show little interest |
 | verkstjórn ok fjárforráð | work-direction and property-control | charge of the work and the property |
 | sveitarbót | company-betterment | an ornament to the company |
+| brúðmenn | bride-men | the wedding party |
+| ráðamaðr | manager | manager |
+| féhirðir | treasurer | (have) charge of the money |
+| landskyldir | land-dues | rents |
+| buklari | buckler | buckler |
+| kesja | thrusting-spear | thrusting spear |
+| flœðarmál | tide-mark | the reach of the tide |
+| skyr | curds | skyr |
+| dísablót | dísir-sacrifice | sacrifice to the dísir |
+| minni | memorial-cup | toast to the dead |
+| brautfararminni | departure-cup | parting cup |
+| full | cup | cup |
+| ǫlselja | ale-woman | the woman who served the ale |
+| flimtun | mockery | mockery |
+| stofa, forstofa | main-room, entrance-room | main room, entrance room |

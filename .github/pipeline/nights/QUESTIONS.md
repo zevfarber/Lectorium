@@ -5701,3 +5701,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: P1709L20 استقاد, 'made submit', by the sense, not found in a dictionary; P1710L04, a short clause that may be damaged (noted); P1710L11 مشيدها, taken as a noun; the metres. The Qurʾān places and Lane's note on the Verses of Safety were opened by the drafter, not again by the publisher.
 - The part title 'The Ladder to the Wall' is ours. No advisory: twelve bewitched men throw themselves from the wall (P1711L09-L18), translated in full; nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1810–1817 (pp. 1788–1795, vol. 3 pp. 179–186, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 12 places differed. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at a few words marked as unsure or unusual (named below). The rest of the text, on which the two agreed, was not read a third time; the separate final ه was enlarged by the second reader only.
+- Settled for the first reader: P1790L18 سيذي (سيدي is meant): a dot stands above the third letter in both copies. Closed up in both copies: P1789L19 فلابأس, P1791L02 ماالخبر, P1791L21 فقالوالي, P1792L04 لايدري, P1792L10 اذراى, P1793L06 ولايكاد, P1793L22 وماتفعله, P1794L09 لمارأيت, P1794L20 اذمرّت, P1795L08 يامولانا.
+- Settled for the second reader: P1792L06 بلفني (heading; بلغني is meant): a round loop in both copies, unlike the flat-headed letter of the heading P1795L14 بلغني.
+- Looked at and confirmed in both copies: P1788L20 الي (two dots below); P1791L20 سالت and P1791L21 وسالت (no hamza); P1793L10 لانتظر (closed up; لا ننتظر or لا تنتظر may be meant); P1793L05 علّي (the shadda stands over the ل).
+- Likely misprints, kept as printed, looked at again in both copies: P1788L21 منرل (منزل), P1788L22 المباج (المباح; the speck above the last letter in our copy is not in the Toronto copy), P1789L14 تعريصك (تعريضك), P1790L02 عضبانة (غضبانة), P1794L12 نقال (فقال), P1795L04 مودب (مؤدب), P1795L12 بحديت (بحديث).
+- From the readers' notes, not looked at again: P1788L12 يحتجن and P1793L21 وعلوا are odd in sense or grammar; P1794L05 شديدا زائدا is printed شديد ازائدا, and P1795L22 ليظفروا به is printed ليظفرو ابه, both divided by sense.
+- P1792L20 has a small stroke under the ن of من ساعتك in both copies; not transcribed. The signature at the foot of p. 1794 (م) is not transcribed.
+- Nothing waits on the owner.

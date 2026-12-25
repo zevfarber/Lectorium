@@ -824,3 +824,9 @@
 - Parts I–II are read in their 3rd printing (1863, «дополненное»), the only one with a scan we may use; the first printings are of 1855–56.
 - Several tales are tellings of ones already published from Parts IV–V, under the same title; ids ending in -v1, -v2, -v3, -v8 name the part. Give their English titles a distinguishing word if two would look the same in the library.
 - Parts VI–VII: a complete free scan exists at Google Books (id s60OAAAAQAAJ, Oxford copy, 1861 and 1863, 724 pages). It is not at the Internet Archive and Google refuses the download from the cloud machine; the owner has been asked. Add it to `moreFiles` in text-sources.json before any of its tales is started.
+
+## 2026-12-25 · finist-yasny-sokol (Part VIII no. 1)
+- Split into two parts at the print's second paragraph end (about 2,080 words, no lettered variants), as with sivka-burka. Part 1 is published, part 2 established.
+- Doubtful places in the print, decided on the images and named in the source files: «на̀ вечеръ» (p. 4) without a hyphen; «сахарныя,» (p. 8) with a comma; «желѣзная» (p. 6) without an accent.
+- The shared glossary entry «промежъ», already published, has the stress про́меж; the reviewer says it should be проме́ж. Not changed: published entries are only broadened, and no dictionary was opened. Decide whether to correct it.
+- For the voice, when audio is resumed: «начало свѣтать» in part 1 is the verb начало́, not the noun нача́ло.

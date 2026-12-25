@@ -5605,3 +5605,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up in print stay joined, as P1756L07 اريدان, P1758L02 السعيدان, P1758L03 احذران, P1758L10 تذكرما, P1758L12 وانظراي, P1759L20 برزمن, P1760L14 اوراجل, P1761L20 العسكرامامه, P1763L15 ذكرلها.
 - The signature at the foot of p. 1762 (ف) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 567 (P1692L15–P1695L05, published 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by a separate helper, who compared all 56 lines with our scan and found no misreading in the archive. The Toronto copy was not opened.
+- **Title, decided meanwhile:** the print sets no title over this tale (it opens with وبلغني ايضا inside Night 566). The story is titled حديث مدينة النحاس, ‘The City of Brass’, from the tale's own closing words. The page headings differ from page to page. The owner may prefer another title; later nights of the tale should use the same one.
+- Corrected: P1694L17 الرأية to الراية (the print has الرايات without the hamza at P1695L02).
+- Kept as printed: موسى بن نصر (Mūsā ibn Nuṣayr in the histories), also in the page headings, with a note; P1693L18 الخلقه.
+- Our reading, not certain: P1695L03 والركاب as rukkāb, ‘riders’ (rikāb, ‘riding-camels’, is possible; note).
+- From general knowledge, not looked up in a source: that the two verses are close to al-Nābigha's own ode on Solomon; the date of his death; white as the Umayyad colour.
+- No advisory: nothing is skipped.

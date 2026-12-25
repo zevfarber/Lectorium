@@ -688,6 +688,18 @@ Record: `../text-sources.json`.
 | láta slá | let strike (`l`); fall back (`i`) |
 | vasaz í | mix oneself in (`l`); get mixed up in (`i`) |
 | heraðsvist | district-dwelling (`l`); home in one's district (`i`) |
+| Þorsteinn holmuðr | Þorsteinn Hollow-Mouth |
+| Einarr Konálsson | Einarr Konáll's-son (`l`); Einarr, son of Konáll (`i`): not Einarr of Þverá |
+| Leiðólfr enn sterki | Leiðólfr the Strong |
+| Austfirðingadómr / Norðlendingadómr | the-Austfirðingar's- / the-Norðlendingar's-court (`l`); the court of the people of the Austfirðir / of the north (`i`) |
+| fimtardómsmál | Fifth-Court's-case (`l`); a suit before the Fifth Court (`i`) |
+| segjaz í þing með | declare oneself into the thing with (`l`); declare oneself a thingman of (`i`) |
+| manna forræði | authority of men (`l`); authority over someone's men (`i`) |
+| lítilmannliga / lítilmannligt | small-man-like (`l`); like a small man / a small man's way (`i`) |
+| á fára manna vitorði | on few men's knowledge (`l`); only a few people knew (`i`) |
+| at síðasta kosti | at the last choice (`l`); as a last resort (`i`) |
+| mikill rómr | a great voice (`l`); loud approval (`i`) |
+| mann sekjan, skógarmann / sekjan skógarmann | a man guilty, a forest-man / a guilty forest-man (`l`); a guilty man, a full outlaw / a full outlaw (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

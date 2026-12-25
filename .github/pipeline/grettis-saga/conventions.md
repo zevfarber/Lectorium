@@ -262,6 +262,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | knǫrr | trading-ship | trading ship |
 | sæluhús | shelter-house | shelter |
 | brenna inni | burn inside | burn in the house |
+| bera járn | carry iron | carry the iron (note: the ordeal by hot iron) |
+| skírsla | ordeal | ordeal |
+| undanfœrsla, fœraz undan | proof-of-innocence, bring oneself from-under | clear oneself |
+| ógæfumaðr | ill-luck-man | man of ill luck |
+| Jaðarr | left, in the nominative (the note explains) |
+| markamenn | forest-men | outlaws (note: men of the forests) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

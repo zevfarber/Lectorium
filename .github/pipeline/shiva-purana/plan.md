@@ -137,10 +137,10 @@
 | shiva-purana-131 |  |  | established |
 | shiva-purana-132 |  |  | established |
 | shiva-purana-133 |  |  | established |
-| shiva-purana-134 |  |  | todo |
-| shiva-purana-135 |  |  | todo |
-| shiva-purana-136 |  |  | todo |
-| shiva-purana-137 |  |  | todo |
+| shiva-purana-134 |  |  | established |
+| shiva-purana-135 |  |  | established |
+| shiva-purana-136 |  |  | established |
+| shiva-purana-137 |  |  | established |
 | shiva-purana-138 |  |  | todo |
 | shiva-purana-139 |  |  | todo |
 | shiva-purana-140 |  |  | todo |

@@ -428,3 +428,7 @@
 - 2026-12-25 · shiva-purana-131 (Pārvatī 38): vv. 31-34, 36 विरेचे five times (for विरचे?), v. 14 गताः (for गता), v. 18 स्थितौ (for स्थितो), v. 20 भेदमानौ, v. 24 °पार्षदेस् (for °पार्षदैस्) kept as printed.
 - 2026-12-25 · shiva-purana-132 (Pārvatī 39): v. 3 शङ्करस्सपरात्मनः, v. 6 सम्यस्वीचकार, v. 33 परमोद्भुतः, v. 43 सुरपक्ष° kept as printed; v. 52 a dot over म of जमदग्निः taken as a fleck (not certain).
 - 2026-12-25 · shiva-purana-133 (Pārvatī 40): v. 43 सिद्धाश्च read from a broken द्ध (by shape near द्र; not certain); v. 7 दुन्दुभोष्टाभिः, v. 19 यज्वाशश्, v. 26 महोत्सवेः, v. 35 सुंभयावहा, v. 37 °सयुक्ता, v. 49 °सोत्कण्ठ kept as printed.
+- 2026-12-25 · shiva-purana-134 (Pārvatī 41): v. 5 हिमाद्रे, v. 11 °स्सवरातकः, v. 34 तथान्यऽखिल°, v. 35 तेनुस्मृत्या kept as printed.
+- 2026-12-25 · shiva-purana-135 (Pārvatī 42): v. 3 भक्त्युद्रुत° kept as printed; v. 24 °युग्घिम° on a squeezed line, घ by sense, a dot over म taken as a fleck (not certain).
+- 2026-12-25 · shiva-purana-136 (Pārvatī 43): v. 7 an avagraha before सामान्यं is written by hand and left out; v. 21 ततोऽषि (for ततोऽपि), v. 45 रुद्रोऽद्भुतोतिकारकः, v. 49 इत्युक्त्वा (for इत्युक्ता?) kept as printed.
+- 2026-12-25 · shiva-purana-137 (Pārvatī 44): v. 65 गरन्तीव्रं read from a broken ी (not certain); v. 1 लब्धा, v. 18 गृहन्तु, v. 31 दत्तावाञ्, v. 33 समुद्यतः, v. 37 इत्युक्त्वा तैस्, v. 38 °घातयिऽष्येहं and शंकरायतांम्, v. 60 कर्णणा, v. 69 गुहं, v. 83 पिलप्य, v. 87 °सयुंता, v. 100 °बुद्धा kept as printed; v. 43 the footnote is read partly by sense.

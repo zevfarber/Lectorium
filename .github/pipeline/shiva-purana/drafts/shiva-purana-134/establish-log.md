@@ -12,3 +12,6 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 - v. 5 हिमाद्रे (visarga lost before r); v. 11 °स्सवरातकः; v. 34 तथान्यऽखिल°; v. 35 तेनुस्मृत्या.
 - v. 33 the ब of °विद्याबलेनैव is broken; vv. 37-39 stand at the fold.
 - Gap: v. 23 विष्ण्वादीना न्दिवौकसाम्. Close: v. 28 नकिंचिद°, v. 29 कृतामाया, v. 39 किंनु.
+
+## Read again while drafting (2026-12-25 UTC, by the drafter)
+- The whole text was compared once by eye with the leaves n0390 to n0392 on enlarged strips, without zooms: no difference; pin unchanged. A line under v. 51 is drawn by hand.

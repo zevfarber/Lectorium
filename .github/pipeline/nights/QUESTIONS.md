@@ -5754,3 +5754,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: the vowels of الكركر are supplied; al-Khiḍr and the night of Friday in the notes are from the drafter's own knowledge. The Qurʾān place (97:4) was opened by the drafter, not again by the publisher.
 - The part title 'The Return of the Emir Mūsā' is ours, from the running title of printed p. 114. No advisory: Ṭālib is killed, translated in full; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 578 (P1724L01–P1727L23, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who looked at the pages on our scan beside the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, the new glossary entries (long ones shortened) and the extensions through once. The text was left unchanged; two glossary extensions (وَإِنْ, وَأَنَّهُ) were dropped, because the older entries already give the sense. The publisher did not compare every line with the scan again; of the older glossary entries only the extended ones were read.
+- Seen by the publisher in crops of our scan and the Toronto copy, as archived and kept: P1724L08 علي, P1725L04 متي (dotted), P1726L10 كيد هن, P1726L13 مختل, P1727L17 الوساده.
+- Decided by the sense: P1726L01-L02 وان قتله يندم is read as a condition, 'if he kills him he will regret it'. P1725L04-L05 is taken of speaking within the seven days, with a note. jāriya is 'young woman' for the vizier's wife and 'slave-girl' for the king's concubine.
+- Not confirmed in a source: the Qurʾān place in a note (12:23–30) and the name 'The Seven Viziers' are from the drafter's own knowledge.
+- The title The City of Brass is kept for this night, which ends that tale; the new title starts with Night 579. The part label is ours. No advisory: an attempted seduction and a false accusation; nothing is skipped.
+- Nothing waits on the owner.

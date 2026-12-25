@@ -119,11 +119,11 @@
 | shiva-purana-113 |  |  | established |
 | shiva-purana-114 |  |  | established |
 | shiva-purana-115 |  |  | established |
-| shiva-purana-116 |  |  | todo |
-| shiva-purana-117 |  |  | todo |
-| shiva-purana-118 |  |  | todo |
-| shiva-purana-119 |  |  | todo |
-| shiva-purana-120 |  |  | todo |
+| shiva-purana-116 |  |  | established |
+| shiva-purana-117 |  |  | established |
+| shiva-purana-118 |  |  | established |
+| shiva-purana-119 |  |  | established |
+| shiva-purana-120 |  |  | established |
 | shiva-purana-121 |  |  | published |
 | shiva-purana-122 |  |  | todo |
 | shiva-purana-123 |  |  | todo |

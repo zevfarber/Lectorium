@@ -5746,3 +5746,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Decided by the sense: the print does not say where Mūsā's speech ends (P1720L13); it is closed before اعلم ايها الواصل and the rest given to the dead girl, with a note. The vowels of her name, ترمز, are supplied. The proverb of ʿayn and athar and the note on the Amalekites are from the drafter's own knowledge. The Qurʾān places and Lane's translation were opened by the drafter, not again by the publisher.
 - The part title 'The Dead Girl and Her Tablet' is ours. No advisory: a dead body is described; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 577 (P1721L01–P1723L23, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who looked at the pages on our scan beside the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, the new glossary entries and the three extensions through once and changed nothing. The publisher did not compare every line with the scan again; of the older glossary entries only the one the assembler left unchanged (نَتَقَرَّبُ) and the three extended ones were read.
+- Seen by the publisher in crops of our scan and the Toronto copy: P1723L18 والشياطبن (corrected to والشياطين and noted); P1721L04 املاؤها, P1722L14 استحوا and P1723L11 موسي (dotted), as archived and kept.
+- Kept as printed: P1722L23 امير موسى without the article, noted. P1723L10 ضيافتكم is taken of the days past, with the other reading in the note. 'The blacks' for al-sūdān has a note.
+- Not confirmed: the vowels of الكركر are supplied; al-Khiḍr and the night of Friday in the notes are from the drafter's own knowledge. The Qurʾān place (97:4) was opened by the drafter, not again by the publisher.
+- The part title 'The Return of the Emir Mūsā' is ours, from the running title of printed p. 114. No advisory: Ṭālib is killed, translated in full; nothing is skipped.
+- Nothing waits on the owner.

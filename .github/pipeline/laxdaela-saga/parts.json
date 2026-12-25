@@ -775,8 +775,11 @@
    ],
    "file": "laxdaela-saga-041.json",
    "establish": true,
-   "status": "todo",
-   "after": "Tókuz góðar ástir með þeim Kjartani ok Hrefnu."
+   "status": "established",
+   "after": "Tókuz góðar ástir með þeim Kjartani ok Hrefnu.",
+   "name": "The king's sword",
+   "closing": "Tóku synir hans þar við búi ok fé.",
+   "sha256": "164e4bea21bf25de965ba7500dfa1a92cb2ae875b0c473b3ee3039d7ea38529c"
   },
   {
    "id": "laxdaela-saga-042",
@@ -791,7 +794,11 @@
    ],
    "file": "laxdaela-saga-042.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The land at Tunga",
+   "closing": "því at hann var vanr at þegja eða mæla í móti.",
+   "after": "Tóku synir hans þar við búi ok fé.",
+   "sha256": "1dc402469e6d2b9811cfc3d5d9c6c8a36cb9df3a20d0759e2d8ed7965bf8ec27"
   },
   {
    "id": "laxdaela-saga-043",
@@ -806,7 +813,11 @@
    ],
    "file": "laxdaela-saga-043.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Án's dream",
+   "closing": "Síðan riðu þeir brœðr vestr aptr.",
+   "after": "því at hann var vanr at þegja eða mæla í móti.",
+   "sha256": "cc94d4759c4171d3f8eebdb85309e8e0b3c6d9ec24ffc51daf6243557878dda7"
   },
   {
    "id": "laxdaela-saga-044",
@@ -821,7 +832,11 @@
    ],
    "file": "laxdaela-saga-044.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Svínadalr",
+   "closing": "ok þótti þeira ferð allskǫrulig vera.",
+   "after": "Síðan riðu þeir brœðr vestr aptr.",
+   "sha256": "59a1c3158aaacd8f2a332d93cc38d6a66fa84cfc64e62cc67e07fbff43d88a8e"
   },
   {
    "id": "laxdaela-saga-045",
@@ -837,7 +852,11 @@
    ],
    "file": "laxdaela-saga-045.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Óláfr's settlement",
+   "closing": "ok þótti sár fóstrlaunin.",
+   "after": "ok þótti þeira ferð allskǫrulig vera.",
+   "sha256": "af1abf0d02f595e2ee159a1bd7414065a5d243aa88d418b4d5dcfdd81df76e21"
   },
   {
    "id": "laxdaela-saga-046",
@@ -853,7 +872,11 @@
    ],
    "file": "laxdaela-saga-046.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þorgerðr rides west",
+   "closing": "Barði þar um sumarit, þat sem eptir var.",
+   "after": "ok þótti sár fóstrlaunin.",
+   "sha256": "bc0caf5621ad5da6a67cb9c8d1821ea73dd8c742ed9993f7cebc0bc77c7dad6b"
   },
   {
    "id": "laxdaela-saga-047",
@@ -868,7 +891,8 @@
    ],
    "file": "laxdaela-saga-047.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Barði þar um sumarit, þat sem eptir var."
   },
   {
    "id": "laxdaela-saga-048",

@@ -44,12 +44,12 @@
 | laxdaela-saga-038 | Bolli goes home | chapters 42–43, pp. 132–137 | established |
 | laxdaela-saga-039 | Kjartan comes home | chapter 44, pp. 137–139 | established |
 | laxdaela-saga-040 | Hrefna | chapter 45, pp. 139–143 | established |
-| laxdaela-saga-041 |  | chapter 46, pp. 143–148 | todo |
-| laxdaela-saga-042 |  | chapter 47, pp. 148–152 | todo |
-| laxdaela-saga-043 |  | chapter 48, pp. 152–155 | todo |
-| laxdaela-saga-044 |  | chapter 49, pp. 155–159 | todo |
-| laxdaela-saga-045 |  | chapters 50–51, pp. 159–163 | todo |
-| laxdaela-saga-046 |  | chapters 52–53, pp. 163–166 | todo |
+| laxdaela-saga-041 | The king's sword | chapter 46, pp. 143–148 | established |
+| laxdaela-saga-042 | The land at Tunga | chapter 47, pp. 148–152 | established |
+| laxdaela-saga-043 | Án's dream | chapter 48, pp. 152–155 | established |
+| laxdaela-saga-044 | Svínadalr | chapter 49, pp. 155–159 | established |
+| laxdaela-saga-045 | Óláfr's settlement | chapters 50–51, pp. 159–163 | established |
+| laxdaela-saga-046 | Þorgerðr rides west | chapters 52–53, pp. 163–166 | established |
 | laxdaela-saga-047 |  | chapter 54, pp. 166–168 | todo |
 | laxdaela-saga-048 |  | chapter 55, pp. 168–172 | todo |
 | laxdaela-saga-049 |  | chapters 56–57, pp. 172–176 | todo |

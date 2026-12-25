@@ -17,3 +17,6 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 ## Printed as it stands
 - v. 10 लभिष्यति: the sign over ल is the footnote number 1 (इडत्रार्षः). v. 35 °थिमपूर्वकम्; v. 38 हिमागेन; v. 41 घटिकीं वृतिम् (one त). v. 42 सर्व गामी: gap.
 - Close: v. 31 सभगवा°, v. 40 कोभवानिति, colophon तृतीयेपार्वतीखण्डे.
+
+## Read again when the draft was reviewed (2026-12-25, UTC)
+- The reviewer of the draft compared the whole text with n0363 – n0366 on strips, by eye: no difference. Zoomed: v. 11 तिष्ठतु beside तिष्ठतु of v. 16 (the same sign, ष्ठ), vv. 2–3 and 43–44 in the squeezed top lines (as established), v. 53 इत्युक्त्वा (the closed ring is there).

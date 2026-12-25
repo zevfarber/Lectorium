@@ -61,13 +61,13 @@
 | tain-055 | Three Poems in the Night | Windisch pp. 699–709 | published |
 | tain-056 | The Mist on the Plain | Windisch pp. 711–723 | published |
 | tain-057 | The First Company | Windisch pp. 725–737 | published |
-| tain-058 |  | Windisch pp. 737–751 | todo |
-| tain-059 |  | Windisch pp. 753–769 | todo |
-| tain-060 |  | Windisch pp. 771–785 | todo |
-| tain-061 |  | Windisch pp. 787–799 | todo |
-| tain-062 |  | Windisch pp. 801–813 | todo |
-| tain-063 |  | Windisch pp. 815–827 | todo |
-| tain-064 |  | Windisch pp. 829–839 | todo |
+| tain-058 | The Spear of Cuscraid | Windisch pp. 737–753 | established |
+| tain-059 | The White Warrior | Windisch pp. 755–769 | established |
+| tain-060 | The Three Sons of Fiachna | Windisch pp. 769–785 | established |
+| tain-061 | Poets, Druids and Healers | Windisch pp. 785–801 | established |
+| tain-062 | The Little Boy from Tara | Windisch pp. 801–809 | established |
+| tain-063 | The Three Wheeled Towers | Windisch pp. 809–829 | established |
+| tain-064 | The Morrígan Between the Camps | Windisch pp. 829–841 | established |
 | tain-065 |  | Windisch pp. 841–853 | todo |
 | tain-066 |  | Windisch pp. 855–869 | todo |
 | tain-067 |  | Windisch pp. 871–889 | todo |

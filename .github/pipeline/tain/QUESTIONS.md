@@ -38,3 +38,7 @@
   Decided meanwhile: tain-053 ends after the first line of p. 691 ("co Cualṅge,"), which gives the place of the three men named just before it. Nothing needed from you.
 - 2026-12-24, tain-057 (p. 731): “Iss ed mod nar bo thornocht in talam” can be read as “the ground was scarcely bare” or, with Windisch, “in this way the ground was not uncovered”.
   Decided meanwhile: “scarcely bare”, as the same words were read in tain-029 and tain-030; the unit's note marks it uncertain and gives his reading. Nothing needed from you.
+- 2026-12-25, tain-058 to tain-061: every planned page limit cut the description of one company in two.
+  Decided meanwhile: tain-058 ends at p. 753, line 8; tain-059 at p. 769, line 11; tain-060 at p. 785, line 8; tain-061 at p. 801, line 7, each at the end of a company. Nothing needed from you.
+- 2026-12-25, tain-062 to tain-064: the planned limit cut the description of the three wheeled towers (pp. 809–821) in two, and Láeg's poem ran over on to p. 841.
+  Decided meanwhile: tain-062 ends at p. 809, line 3, before that company, so it is short and tain-063 is long; tain-064 runs to the end of the poem (p. 841, line 4). On p. 811, line 5, an abbreviation Windisch could not solve (d, and n with a stroke) is shown as “…”; the note will give it, with “two cubits” from the other copies. Nothing needed from you.

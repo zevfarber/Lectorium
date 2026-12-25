@@ -48,6 +48,7 @@ Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before;
 Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, Mökkurkálfi, Járnsaxa, Gróa, Aurvandill (hinn frœkni: the Bold), Haustlöng, Meili, Haki, Svölnir, Beli, Geitir, Einriði, Þórleifr stay; Grjótúnagarðar stays (Grjótún in the stanzas). Aurvandils-tá is Aurvandill's Toe, Hrungnishjarta “Hrungnir's heart”. Jörð and Grund as Thor's mother are Earth and Ground. Ása-Þórr is Thor of the Æsir. The story is told in the past in `i`; the meaning of a kenning stands beside its picture.
 Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l` Gríðr's-staff), Gjálp, Greip, Vimur, Víðarr the Silent, Þórsdrápa stay. In the poem Þóarr is Thor, Þriði is Third (Odin); Gautr, Gauti, Rögnir, Grímnir, Jólnir (Odin), Iði, Ymsi, Þorn, Gangr, Mörn, Glaumr, Ella, Endill, Hrekkmímir, Hrímnir, Gandvík, Feðja, Listi, Þröng (Freyja), Atli (Thor) stay. Peoples that stand for giants: Scots, Danes, Welsh (Kumrar), Britons, Sweden in English; Hörðar and Rygir stay. Gammleið is “Vulture-way”. Words the editor calls unintelligible are left out of `i`, and the note says so.
 Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as before; Fjörgynn, Fulla, Fensalir, Hnoss, Sessrúmnir, Járnsaxa, Þjazi (Þjatsi in verse), Hœnir, Meili, Rögnir, Fárbauti, Vár, Mörn, Sigyn, Hymir, Brunnakr, Níðuðr, Ingvi-Freyr, Gefn, Veiðr, Greip, Ónarr, Auðr, Báleygr, Rán, Ægir's nine daughters, Gymir, Grotti, Amlóði, Mundilfari, Glenr stay, and the sea-kings Heiti, Rakni, Beiti. Finnr is “Finn” in `l` and `i`. Knútr is Canute, Míkáll Michael; Barreyjar-skáld is the poet of Barrey, Hallfreðr vandræðaskáld Hallfreðr the Troublesome Poet. In the lists the genitives are “of …”. God is named in `i` beside the picture where a verse is Christian.
+Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Víðarr, Gefjun, Skaði as before; Fornjótr, Hálfr, Vindsvalr, Svásuðr, Þrándheimr, Fimafengr, Eldir, Glasir, Fýrisvellir, Hölgi, Sigtýr, Brokkr, Sindri, the sons of Ívaldi, Vartari, Norðrsetudrápa stay. The puns stand in `i` with the Norse word in brackets: reynir, viðr, selja, lóg. svartálfar are the dark elves. The story of the treasures is told in the past in `i`.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -322,3 +323,16 @@ Part 25: Frigg, Odin, Thor, Baldr, Earth, Night, Day, Moon in English form as be
 | ræsir | prince | prince |
 | tyggi | king | king |
 | baugskerðir, menþverrir | ring-harmer, necklace-lessener | the man who breaks up rings, makes necklaces fewer |
+| grand | destruction | destruction |
+| hríðmál | storm-time | time of storms |
+| karlkendr, kvenkendr | masculine, feminine | masculine, feminine |
+| steinasörfi | stone-necklace | stone necklace |
+| nýgörvingar | new-makings | new making |
+| haddr | hair | hair (note) |
+| afl (m.) | forge | forge |
+| blása (at the forge) | blow | work the bellows, blow |
+| kroppa | pick | sting |
+| segja skyn á | tell the sense on | explain what is special about |
+| veðfé | wager-money | stake |
+| otrgjöld | otter's-payment | otter's ransom |
+| svartálfar | dark-elves | dark elves |

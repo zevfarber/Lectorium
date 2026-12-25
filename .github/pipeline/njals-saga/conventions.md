@@ -639,6 +639,17 @@ Record: `../text-sources.json`.
 | loklausa / geip | nonsense / babble |
 | fémúta | bribe |
 | Knappavǫllr, Bjarnanes, Lón, Geitahellur, Heydalir, Breiðdalsheiðr, Hrafnkelsstaðir, Bersastaðir, Valþjófsstaðir, Lagarfljót, Hof (in Vápnafjǫrðr), Krossavík, Fljótsdalr, Fljótsdalsherað, Øxarhraun, Sviðinhornadalr | as in the Norse; explained in the note |
+| Reykdœlir, Øxfirðingar | the-Reykdœlir, the-Øxfirðingar (`l`); the people of Reykjadalr, of Øxarfjǫrðr (`i`) |
+| í þat vætti, at … | to that witness, that … (`l`); to witness that … (`i`) |
+| sóknargǫgn / gǫgn | prosecution-means / means (`l`); means of proof (`i`) |
+| heilundarsár / mergundarsár | brain-wound / marrow-wound (`l`); a wound to the brain / to the marrow (`i`) |
+| búakviðr | neighbours'-verdict (`l`); neighbours' verdict (`i`) |
+| lǫgkvǫð / lǫglýsing | lawful-calling / lawful-declaration (`l`); lawful call / lawful notice (`i`) |
+| selja sǫk með lǫgum | hand over with law (`l`); make over by law (`i`) |
+| til ǫndverðs þings | to the-beginning-of the-thing (`l`); (to) the opening, the start of the assembly (`i`) |
+| leggja líf við annars líf | lay life with the-other's life (`l`); stake one's life for the other's (`i`) |
+| fótarmein | foot-ailment (`l`); a bad foot (`i`) |
+| orðstiltr / bráðskapaðr | word-moderate / hasty-minded (`l`); measured in one's speech / hot-tempered (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

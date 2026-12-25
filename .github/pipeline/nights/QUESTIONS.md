@@ -5898,3 +5898,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 589 (P1758L01–P1760L05, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader.
+- No difference of sense was found and nothing in the draft was changed.
+- No page was read whole by the publisher; the drafter looked at pp. 149–151 once. The publisher saw a dozen lines in crops of both copies (P1758L04, L11, L16, L19, P1759L08, L13, L17, L18, L21–L23, P1760L01); the rest rests on the archive.
+- Corrected and noted, each seen in both copies: P1758L16 علي (على), P1758L19 اتي (اتى).
+- The two Qurʾān references in the notes were checked against the Arabic text (api.alquran.cloud): 3:14 has والخيل المسومة, 12:44 has أضغاث أحلام. Both are right.
+- P1758L05 وهو مختوم على ما فيه is taken of the place; the note says it could point to the young man. P1759L22 راكب is left in the nominative, not noted. P1759L08 وتّوجته: shadda printed over the ت, set on the و; in the glossary only.
+- The new glossary entries were read; the older ones in shortened form. No dictionary was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

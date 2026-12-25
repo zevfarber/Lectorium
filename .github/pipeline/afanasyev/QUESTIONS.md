@@ -830,3 +830,6 @@
 - Doubtful places in the print, decided on the images and named in the source files: «на̀ вечеръ» (p. 4) without a hyphen; «сахарныя,» (p. 8) with a comma; «желѣзная» (p. 6) without an accent.
 - The shared glossary entry «промежъ», already published, has the stress про́меж; the reviewer says it should be проме́ж. Not changed: published entries are only broadened, and no dictionary was opened. Decide whether to correct it.
 - For the voice, when audio is resumed: «начало свѣтать» in part 1 is the verb начало́, not the noun нача́ло.
+
+## 2026-12-25 · Parts VI and VII added
+- The scan (Google Books s60OAAAAQAAJ) was downloaded with the owner's approval and is in `source/raw/`; this settles the last point of the wave 3 entry. Every page of both parts is there, in order (VI pp. 5–368, VII pp. 1–338).

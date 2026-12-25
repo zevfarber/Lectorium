@@ -107,6 +107,9 @@ Record: `../text-sources.json`.
 | Vaðill | left; the note explains |
 | Fótbítr | Foot-biter |
 | Húsdrápa | House-drápa (`l`); the House Drápa (`i`) |
+| Gróa Geirmundardóttir | Gróa (accusative Gró) |
+| Øxney | left; the note explains |
+| Staðr (Norway) | Staðr (note: now Stad) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -240,5 +243,7 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | fóstbróðir | foster-brother | foster-brother |
 | eldhús (at Hjarðarholt) | fire-house | hall (note: not a kitchen) |
 | víkingr | viking | viking |
+| húðfat | hide-sack | sleeping-bag |
+| samningarmaðr | man-of-agreement | peaceable man |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

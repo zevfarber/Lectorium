@@ -203,6 +203,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | ólífismaðr | un-life-man | man who has forfeited his life |
 | sætt (against grið) | reconciliation | reconciliation |
 | hirð | retinue | retainers |
+| Skálaholt, Hornstrandir, Almenningar, Ljárskógar, Hvammssveit, Hǫfði | left, in the nominative (the note explains) |
+| fóstbrœðr | sworn-brothers | sworn brothers |
+| Kolbrúnarskáld, Kuggi, Gellir, Œðikollr, Fýlsenni (by-names) | left (the note or glossary explains) |
+| aðili | rightful-party | rightful plaintiff |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

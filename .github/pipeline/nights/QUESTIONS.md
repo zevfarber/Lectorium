@@ -6033,3 +6033,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Glossary entries corrected: أولم (a wa- that is not in the word), الحلي nom. and acc. (said its vowels are printed, true only of an earlier night).
 - An advisory was added: the prince forces himself on the princess, told in one short sentence. Nothing is skipped. The part label is ours.
 - Nothing waits on the owner.
+
+## Night 599 (P1783L08–P1786L11, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose six points were all applied.
+- Misprints corrected (emend.json, 5): P1783L11 مغ (مع), P1783L20 ولدني (ولدي), P1784L20 ذاخله (داخله), P1785L14 وعاملين (وعامليني), P1786L07 اربد (اريد). All five were seen enlarged in our scan only.
+- Not certain, kept as printed and noted: P1783L09 ابن الملك, 'the king's son', where the merchant's son is meant; P1784L04 واسكنها (وسكنها is meant); P1784L14 هل لا (perhaps هلا); P1785L02 واورثه (perhaps واورثته); the vowels of the name قيدام.
+- No dictionary was opened: the notes on ghaḍā wood, on clearing the road (a saying of the Prophet) and on lapis lazuli rest on general knowledge.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

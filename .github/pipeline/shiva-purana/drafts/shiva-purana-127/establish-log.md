@@ -14,3 +14,6 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 ## Printed as it stands
 - v. 7 सुवरानयनायसः; v. 26 °बालाँश्च. Colophon: °चरित्वर्णनं with a virāma under त (for चरितवर्णनं); पार्वतीखण्डेऽनरण्य°, so colophonTitle restores the lost अ (as in 108).
 - Close: v. 4 पद्मालयासमा, v. 14 प्रार्थ्यमानानृप°, v. 28 दातव्याकन्यका, v. 35 सर्वेपरे.
+
+## Read again by the reviewer, 2026-12-25
+- The whole text was compared once more with the leaves n0373–0375 on enlarged strips, by eye, without separate zooms: no difference. v. 5 ततोऽधिकः: a speck over क, taken as a fleck, not an anusvāra.

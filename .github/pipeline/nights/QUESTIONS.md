@@ -5584,3 +5584,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: tadākhala ʿalā ‘to press’ (from the context; Lane ‘solicit’); that ‘I have sold it and taken the price’ is the formula of the bargain (our reading of the passage); amlāk as a plural of malak.
 - **No advisory, decided by the publisher under publish-runbook §0a:** the old man marries his daughter, ‘young in years’ (ṣaghīrat al-sinn, no age given), to Sindbad. The text describes no sexual act, so nothing is skipped, and that section ties the advisory to a skipped passage. Nights 551, 553, 554 and 558 have one without a skip, for killings and burial alive; the owner may want one here too.
 - Nothing waits on the owner.
+
+## Night 566 (P1690L07–P1692L14, prepared 2026-12-24, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who read the pages on our scan against the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, every new glossary entry and the ten extensions through once more and changed nothing. The publisher did not compare every line with the scan again.
+- Seen enlarged by the publisher in our scan and the Toronto copy: P1690L16 فاني (alif broken; archive corrected, note), P1691L08 نزلتُ (damma printed), P1691L10 زيح (corrected, note), P1692L13 يالرصاص (archive corrected, then corrected in the night, note).
+- Not confirmed: that Sindbad of the Land's apology refers to his verses in Night 537 (our reading; the note says ‘it seems’). بدمشق الشام is pointed -a, as in most earlier nights; some have -i.
+- No advisory: nothing is skipped.
+- Nothing waits on the owner.

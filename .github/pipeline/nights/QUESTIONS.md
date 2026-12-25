@@ -5793,3 +5793,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not opened in a source: the Qurʾān places in the notes (2:156, 2:229, 2:231) and the rule on taking a wife back; no dictionary was opened for akila.
 - The part label is ours. No advisory: a husband beats his wife and means to kill her, and is stopped; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 581 (P1733L09–P1736L07, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed in one pass by a second, who wrote their own translation first (two units had been seen before by accident); the publisher, a third helper, then read all 35 units against the archive's lines and changed nothing. New glossary entries and extensions read by both; the publisher did not read the older entries again.
+- Pages 124–127 were looked at whole by the reviewer, not letter by letter; the publisher saw only crops of five places, in both copies.
+- Corrected and noted, seen in both copies: P1734L13 رأيث (رأيت; the mark over the last letter is arched, where the line above has two plain dots), P1734L21 الثالت (الثالث).
+- Kept as printed: P1735L11 فاقاموا تلك الارض without في, noted; P1735L16 امسي. P1734L07 اعتقت is read 'you have freed'; 'I have freed' is possible. P1736L03 التميمة and الطياخ: the vowels are ours, and whether the second 'daughter' is the girl or her mother is open.
+- Not opened in a source: owl and raven as birds of ill omen; the phrase 'to free a believing soul'.
+- The part label is ours. No advisory: adultery is told in plain words; nothing is skipped.
+- Nothing waits on the owner.

@@ -13,3 +13,5 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Printed as it stands (both readings agree; not seen again)
 - v. 6 शिवेनसा; v. 10 कदा चिज्°, v. 12 सप्त विंशति°, v. 23 भक्त शोक°: gaps; v. 13 पुरतःपरमेश्वरी, v. 26 सात्वं close; v. 14 प्रत्यक्षंतां; v. 20 शिवम्; v. 33 no daṇḍa after भवाम्बिके.
+
+Added 2026-12-25: the whole text was compared with the leaves again on strips by the helper who drafted the part and by the helper who reviewed it in scratch: no difference. v. 50 °स्तयोः was zoomed again by both: the dot over त is small, and one of the same size stands over व of शिवाशिवपद° on the line above, where it can have no meaning. The reading without a dot is kept, not proved.

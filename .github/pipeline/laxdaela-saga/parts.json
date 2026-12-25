@@ -440,8 +440,11 @@
    ],
    "file": "laxdaela-saga-023.json",
    "establish": true,
-   "status": "todo",
-   "after": "Þótti Óláfr vaxit hafa af þessi veizlu."
+   "status": "established",
+   "after": "Þótti Óláfr vaxit hafa af þessi veizlu.",
+   "name": "Three winters",
+   "closing": "ok lýkr þar frá Geirmundi at segja.",
+   "sha256": "a4afbc1440b9a46cbdd36326590204d896ea535b3fadc2efbb267775f4a4d9ae"
   },
   {
    "id": "laxdaela-saga-024",
@@ -457,13 +460,17 @@
    ],
    "file": "laxdaela-saga-024.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The ox Harri",
+   "closing": "síðan Þórðr kom til ráða með þeim.",
+   "after": "ok lýkr þar frá Geirmundi at segja.",
+   "sha256": "44c8dcb2c9346923da09c9c0ea706f461bc14d3f022b33ec35393f49fe4704ed"
   },
   {
    "id": "laxdaela-saga-025",
    "seq": 25,
-   "pages": "91–94",
-   "cite": "chapter 33 (part 1 of 2), pp. 91–94",
+   "pages": "91–95",
+   "cite": "chapter 33 (part 1 of 2), pp. 91–95",
    "words": 898,
    "starts": "at the start of chapter 33 on p. 91",
    "ends": "in the middle of chapter 33: at the end of the last numbered sentence that begins on p. 94 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -472,20 +479,28 @@
    ],
    "file": "laxdaela-saga-025.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The dreams of Guðrún",
+   "closing": "er á þeim ráðahag hafa verit.”",
+   "after": "síðan Þórðr kom til ráða með þeim.",
+   "sha256": "37df07df30c142b2bdd66895225f9e22db9dcb21d12ff80527cbbf57a45ebd64"
   },
   {
    "id": "laxdaela-saga-026",
    "seq": 26,
-   "pages": "94–97",
-   "cite": "chapter 33 (part 2 of 2), pp. 94–97",
+   "pages": "95–97",
+   "cite": "chapter 33 (part 2 of 2), pp. 95–97",
    "words": 898,
    "starts": "right after the previous part, at the next numbered sentence of chapter 33 (about p. 94)",
    "ends": "at the end of chapter 33, just before chapter 34 on p. 97",
    "chapters": [],
    "file": "laxdaela-saga-026.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fourth dream",
+   "closing": "ok er kyrt þingit.",
+   "after": "er á þeim ráðahag hafa verit.”",
+   "sha256": "4544eeeebfaeacc9fa7d0530fd12d8cd1872ac105b610f93293d53563ebe73d9"
   },
   {
    "id": "laxdaela-saga-027",
@@ -500,7 +515,11 @@
    ],
    "file": "laxdaela-saga-027.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þorvaldr of Garpsdalr",
+   "closing": "var ríkr maðr ok meðallagi vinsæll.",
+   "after": "ok er kyrt þingit.",
+   "sha256": "559ba6048502e0a08def0c093c59d23e03159bdeec522044b8896851a22e8081"
   },
   {
    "id": "laxdaela-saga-028",
@@ -515,7 +534,11 @@
    ],
    "file": "laxdaela-saga-028.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kotkell and his household",
+   "closing": "Smalasveinn gerði, sem hon bauð.",
+   "after": "var ríkr maðr ok meðallagi vinsæll.",
+   "sha256": "5d3d02c436efb5663d15728f584cd3755b4a52146b6e25cf999bf7b50a302cb5"
   },
   {
    "id": "laxdaela-saga-029",
@@ -528,7 +551,8 @@
    "chapters": [],
    "file": "laxdaela-saga-029.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Smalasveinn gerði, sem hon bauð."
   },
   {
    "id": "laxdaela-saga-030",

@@ -26,12 +26,12 @@
 | laxdaela-saga-020 | The sons of Hǫskuldr | chapters 25–26, pp. 72–76 | published |
 | laxdaela-saga-021 | Brothers and foster-sons | chapters 27–28, pp. 77–80 | published |
 | laxdaela-saga-022 | Timber from Norway | chapter 29, pp. 81–84 | published |
-| laxdaela-saga-023 |  | chapter 30, pp. 84–87 | todo |
-| laxdaela-saga-024 |  | chapters 31–32, pp. 87–91 | todo |
-| laxdaela-saga-025 |  | chapter 33 (part 1 of 2), pp. 91–94 | todo |
-| laxdaela-saga-026 |  | chapter 33 (part 2 of 2), pp. 94–97 | todo |
-| laxdaela-saga-027 |  | chapter 34, pp. 97–99 | todo |
-| laxdaela-saga-028 |  | chapter 35 (part 1 of 2), pp. 99–102 | todo |
+| laxdaela-saga-023 | Three winters | chapter 30, pp. 84–87 | established |
+| laxdaela-saga-024 | The ox Harri | chapters 31–32, pp. 87–91 | established |
+| laxdaela-saga-025 | The dreams of Guðrún | chapter 33 (part 1 of 2), pp. 91–95 | established |
+| laxdaela-saga-026 | The fourth dream | chapter 33 (part 2 of 2), pp. 95–97 | established |
+| laxdaela-saga-027 | Þorvaldr of Garpsdalr | chapter 34, pp. 97–99 | established |
+| laxdaela-saga-028 | Kotkell and his household | chapter 35 (part 1 of 2), pp. 99–102 | established |
 | laxdaela-saga-029 |  | chapter 35 (part 2 of 2), pp. 102–105 | todo |
 | laxdaela-saga-030 |  | chapter 36, pp. 105–107 | todo |
 | laxdaela-saga-031 |  | chapter 37 (part 1 of 2), pp. 107–111 | todo |

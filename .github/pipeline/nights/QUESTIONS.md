@@ -5440,7 +5440,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
   - P1729L02 فتكرمه: in both copies the letter before the final ه looks like a small د (فتكرده); read as a worn م, as in L04.
   - P1726L14 رأَها: a flat stroke over the hamza (fatha, or a flat madda).
   - P1729L12 بمِرْوحة: the sukun stands between ر and و.
-  - P1730L10–L11 ولم ينهه ولده, where the sense wants والده.
+  - P1730L10–L11 ولم ينهه ولده, where the sense wants والده. (Closed 2026-12-25: corrected to والده in Night 579, with a note.)
 - Words closed up in print stay joined, as P1724L02 السعيدان, P1724L03 لمارأى, P1728L17 وطاعةثم, P1731L17 وارادان.
 - The signature at the foot of p. 1730 (ط) is not transcribed.
 - Nothing waits on the owner.
@@ -5774,4 +5774,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: likely misprints which both saw in both copies, P1806L09 ايبيعه (يبيعه), P1806L20 خد (خذ), P1810L05 الثالت (الثالث), P1810L16 يذ (يد), P1810L21 اخرح (اخرج), P1806L06 الشبكه and P1809L17 مائه without dots; P1811L03 الذين غرقا and P1810L20 هذين السمكتين are odd in grammar; P1809L07 احدا خوفا is printed احد اخوفا, and P1811L03 جودر اعلم is printed جودرا علم, both written by sense.
 - Final ه: only part of the separate ones were enlarged by the readers.
 - The signature at the foot of p. 1810 (و) is not transcribed.
+- Nothing waits on the owner.
+
+## Night 579 (P1728L01–P1730L15, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who looked at the pages on our scan beside the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, the new glossary entries and the extensions (older parts shortened) through once and changed nothing. The publisher did not compare every line with the scan again; of the older glossary entries only the extended ones were read.
+- Corrected and noted, each seen by the publisher in crops of our scan and the Toronto copy: P1728L09 فاهذيتها (فاهديتها), P1729L01 التأجر (التاجر), P1730L11 ولده (والده), P1730L13 نغرق (فغرق).
+- P1730L11, listed as open under PDF 1746–1753, is closed: the next lines say that his father saw the swimmer go under, so the one who did not forbid him is the father.
+- Still open: P1729L02 فتكرمه. In both copies the letter before the final ه looks like a small د; the archive's reading is kept, because the same word stands clearly in L04 and nothing else gives sense.
+- Not confirmed in a source: the Qurʾān place in a note (12:28) is from the drafter's own knowledge.
+- The title, new from this night, is the running title of printed pp. 115–116 (its vowels are ours); the part label is ours. No advisory: the merchant kills his wife, told in one clause; nothing is skipped.
 - Nothing waits on the owner.

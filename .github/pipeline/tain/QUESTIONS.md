@@ -46,3 +46,5 @@
   Decided meanwhile: the literal line keeps them in Irish; the idiomatic line has “the flying eagle” (the later copies' reading) and “the daring spear” (Windisch's guess), and the note says so. Nothing needed from you.
 - 2026-12-25, tain-065 to tain-067: the planned limit between tain-066 and tain-067 cut the scene in which Cormac turns Fergus's sword aside, and the list of names on pp. 851–857 is one sentence.
   Decided meanwhile: tain-065 ends with the list (p. 857, line 12); tain-066 runs from there to the three hills of Meath (p. 873, line 10). Nothing needed from you.
+- 2026-12-25, tain-068 (pp. 891–899): six words have no certain meaning here (resse, firend, gúasacht, díiṅg, thoilg, meirbflech).
+  Decided meanwhile: each has a best guess in the English, and the unit's note says that it is uncertain and gives Windisch's view. “Ni rap sét …” is read as a statement (“has been no lasting, famous treasure”), not as the later copies' wish. Nothing needed from you.

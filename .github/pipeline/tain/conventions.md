@@ -488,3 +488,16 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | gondnoim-sea (uncertain) | I-guard-it-I | I will guard it |
 | Áth Mór; na trí Máeláin Átha Lúain | the-Ford Great; the three Bald-Ones of-Áth Lúain | Áth Mór; the three Maeláin of Áth Lúain |
 | boga, dét “food” (unknown or uncertain, 067) | as in the Irish | left in Irish |
+| Findbennach Aí / Ái | the Findbennach of-Aí | Findbennach of Aí, the White-horned (then: the White-horned) |
+| resse gémmend (uncertain, 068) | speeches [?] of-bellowings | speeches of bellowing |
+| tuargab a chend go díiṅg (uncertain) | raised-he his head fiercely [?] | he threw up his head fiercely |
+| Bricriu mac Garbada | Bricriu son of-Carbad | Bricriu son of Carbad |
+| foclassa búrach dóib | was-dug a-digging by-them | they dug a digging |
+| brissis búrach fair | he-broke a-raging on-him | got the better of him in the raging |
+| fer (fidchell piece) | man | man (note: a gaming-piece) |
+| dam (of the two bulls) | ox | bull |
+| gleicc na tarb | the-wrestling of-the bulls | (see) the bulls wrestle |
+| blascbeim brátha | a-crashing-blow of-doom | a crashing blow of doom |
+| meirbflech a astair (uncertain) | the-weariness [?] of-his journey | the weariness of his journey |
+| fogeist | spear-shaft | spear-shaft |
+| conid aided X and-sain | so-that-it-is the-violent-death of-X there | and that is the death of X |

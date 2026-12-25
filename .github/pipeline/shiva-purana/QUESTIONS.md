@@ -419,3 +419,4 @@
 - 2026-12-25 · shiva-purana-127 (Pārvatī 34): v. 36 तप्त्वाति शंकरम् divided at the line end, by sense; colophon °चरित्वर्णनं (for चरितवर्णनं) kept as printed.
 - 2026-12-25 · shiva-purana-128 (Pārvatī 35): the speaker before v. 5, printed वसि॰, is written out as वसिष्ठ उवाच (the pin check takes no abbreviation); v. 21 °श्चतम्, v. 45 पविव्रते (for पतिव्रते), v. 57 कुरुषं, v. 60 °संसृष्टऽसद्° kept as printed.
 - 2026-12-25 · shiva-purana-129 (Pārvatī 36): v. 29 a dot over च्यो of प्रोच्यो not read (not certain); v. 33 ससाधयिष्यन्ति (for संसाध°) kept as printed.
+- 2026-12-25 · shiva-purana-118 (Pārvatī 13): v. 9 इत्त्युक्ता is now read with confidence; v. 7 परमेणेव (for परमेणैव), v. 30 एव मुक्तो (for एवम् उक्तो), v. 55 सुस्थितम् kept as printed; the number 47 is not printed; v. 48 तप्तेन, "by reason of his penance", is partly a guess, marked [?].

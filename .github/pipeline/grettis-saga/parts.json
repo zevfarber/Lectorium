@@ -437,8 +437,11 @@
    ],
    "file": "grettis-saga-023.json",
    "establish": true,
-   "status": "todo",
-   "after": "sátu í Ljárskógum margar nætr."
+   "status": "established",
+   "after": "sátu í Ljárskógum margar nætr.",
+   "name": "Þorgeirr is outlawed",
+   "closing": "sem síðar bar raun á.",
+   "sha256": "708855a4d48bf21fcc7d10186a309fca98678aa917a5d0e15e6efdfb42becb3c"
   },
   {
    "id": "grettis-saga-024",
@@ -453,7 +456,11 @@
    ],
    "file": "grettis-saga-024.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The wrestling at Auðunarstaðir",
+   "closing": "en Barði til bús síns.",
+   "after": "sem síðar bar raun á.",
+   "sha256": "0a32f6b5ccc4dccce16ffc49088bf470b0285d5bdf179d26c42c0602bb54aed5"
   },
   {
    "id": "grettis-saga-025",
@@ -469,7 +476,11 @@
    ],
    "file": "grettis-saga-025.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The horse-fight on Langafit",
+   "closing": "svá at þess sé getit.",
+   "after": "en Barði til bús síns.",
+   "sha256": "45c1bfd8cc0ed684c4235bed2f609349be6d43cc81ef644658a2aa63e0ca0484"
   },
   {
    "id": "grettis-saga-026",
@@ -484,7 +495,11 @@
    ],
    "file": "grettis-saga-026.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Barði goes without Grettir",
+   "closing": "er hann mætti við fáz.",
+   "after": "svá at þess sé getit.",
+   "sha256": "3dea76833126274a55b2e5e22504d283b11c4c0a8df93bae9000cbfd5c254894"
   },
   {
    "id": "grettis-saga-027",
@@ -499,7 +514,11 @@
    ],
    "file": "grettis-saga-027.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Glámr the shepherd",
+   "closing": "mikit mein at þessu.",
+   "after": "er hann mætti við fáz.",
+   "sha256": "10c59a83fc501f93fa1b92d8964a42fd8c0d49682721212880c17789b4e45165"
   },
   {
    "id": "grettis-saga-028",
@@ -515,7 +534,11 @@
    ],
    "file": "grettis-saga-028.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The dead man on the roofs",
+   "closing": "líkaði hvárigum annars spár.",
+   "after": "mikit mein at þessu.",
+   "sha256": "d0cd4a81bffdf53a24be7b228b74e19f693e4836ca0de8cfd2668ade30b2b81a"
   },
   {
    "id": "grettis-saga-029",
@@ -530,7 +553,8 @@
    ],
    "file": "grettis-saga-029.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "líkaði hvárigum annars spár."
   },
   {
    "id": "grettis-saga-030",

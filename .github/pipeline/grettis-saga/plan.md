@@ -26,12 +26,12 @@
 | grettis-saga-020 | The meeting at Gartar | chapters 22–23, pp. 88–93 | published |
 | grettis-saga-021 | Before the jarl in Túnsberg | chapter 24, pp. 93–98 | published |
 | grettis-saga-022 | The whale on the Almenningar | chapters 25–26, pp. 98–102 | published |
-| grettis-saga-023 |  | chapter 27, pp. 102–106 | todo |
-| grettis-saga-024 |  | chapter 28, pp. 106–111 | todo |
-| grettis-saga-025 |  | chapters 29–30, pp. 111–116 | todo |
-| grettis-saga-026 |  | chapter 31, pp. 116–120 | todo |
-| grettis-saga-027 |  | chapter 32, pp. 120–127 | todo |
-| grettis-saga-028 |  | chapters 33–34, pp. 127–132 | todo |
+| grettis-saga-023 | Þorgeirr is outlawed | chapter 27, pp. 102–106 | established |
+| grettis-saga-024 | The wrestling at Auðunarstaðir | chapter 28, pp. 106–111 | established |
+| grettis-saga-025 | The horse-fight on Langafit | chapters 29–30, pp. 111–116 | established |
+| grettis-saga-026 | Barði goes without Grettir | chapter 31, pp. 116–120 | established |
+| grettis-saga-027 | Glámr the shepherd | chapter 32, pp. 120–127 | established |
+| grettis-saga-028 | The dead man on the roofs | chapters 33–34, pp. 127–132 | established |
 | grettis-saga-029 |  | chapter 35, pp. 132–139 | todo |
 | grettis-saga-030 |  | chapters 36–37, pp. 139–143 | todo |
 | grettis-saga-031 |  | chapter 38, pp. 143–148 | todo |

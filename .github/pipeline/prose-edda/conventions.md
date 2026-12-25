@@ -52,6 +52,7 @@ Part 26: Ægir, Rán, Loki Laufeyjarson, Skíðblaðnir, Gungnir, Draupnir, Ví�
 Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Odin), Róði and Gautrekr (sea-kings), Áli, Hœnir, Svartálfaheimr stay; Hreiðmarr, Fáfnir, Reginn, Otr and Andvari as in Reginsmál. Vanabrúðr is the bride of the Vanir. Bragi the poet and Einarr Skúlason as before. The story of the otter is told in the past in `i`, though the Norse moves between past and present.
 Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, Eylimi, Hjálprekr, Gjúki, Grímhildr, Gunnarr, Högni, Guðrún, Guðný, Gotthormr, Brynhildr (also Hildr), Atli Buðlason, Svanhildr, the Gjúkungar and Niflungar, the horses Grani and Goti, the swords Hrotti, Refill and Gramr, Gnitaheiðr, Hindafjall, Þjóð and Andvaranautr (`l` Andvari's-possession where the word is explained) stay; Rín is the Rhine. The story is told in the past in `i`; verses in simple metres line by line.
 Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr (Jörmunrekr in the verse; `l` and `i` keep Jörmunrekkr), Randvér, Bikki, Áslaug, Heimir, Hlymdalir, Sinfjötli, Ragnarr loðbrók, Litr (here a giant), Leifi, Rær, Hergautr and Foglhildr stay. Sigurðr sveinn is young Sigurðr (`l` Sigurðr the-boy). The story is told in the past in `i`; Bragi's stanzas are in plain prose, with the meaning of a kenning beside its picture.
+Part 30: Skjöldr, Friðleifr, Fróði, the Skjöldungar, Gotland (here old Denmark), Jalangrsheiðr, Fjölnir (a king), Fenja, Menja, Grótti, Hengikjöptr, Mýsingr, Gróttasöngr, Hrungnir, Þjazi, Iði, Aurnir, Gotthormr, Knúi, Hleiðr, Yrsa, Hálfdan, Grafvitnir stay; the Emperor Augustus, Christ. Fróðafriðr is the Peace of Fróði (`l` Fróði's-peace), Fróða mjöl Fróði's meal. The poem is set line by line in `i`; from stanza 166 the giantesses speak without quotation marks, as printed.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -377,3 +378,17 @@ Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr
 | drápa | drápa | drápa |
 | sóknar álfr | elf of attack | elf of attack (the warrior) |
 | barmi | brother | brother |
+| mjöl Fróða | meal of-Fróði | Fróði's meal |
+| kvern | mill | mill |
+| lúðr (of a mill) | mill-box | mill-box |
+| ambátt | bondwoman | slave woman |
+| man (n.) | slaves, household | slaves, servants |
+| dönsk tunga | Danish tongue | Danish tongue |
+| sækonungr | sea-king | sea-king |
+| framvíss | foreknowing | who sees the future |
+| snúðgasteinn | whirling-stone | whirling stone |
+| hallr | slab | slab |
+| meldr | milling, meal | milling, meal |
+| dólgs sjötull | strife's settler | calmer of strife (note: the mill) |
+| viti (a fire) | beacon | beacon |
+| stýrir bragar | poetry's steerer | steerer of poetry |

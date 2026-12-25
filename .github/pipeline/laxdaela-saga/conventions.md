@@ -162,6 +162,7 @@ Record: `../text-sources.json`.
 | Ljárskógar, Skógar | left; the note explains |
 | Sverðskelda | left (note: “Sword's Bog”) |
 | Sælingsdalstunga | left (note: the farm Tunga in Sælingsdalr) |
+| Hvítadalr, Svínadalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -376,5 +377,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | umgjǫrð | scabbard | scabbard (note: with its fittings) |
 | guðvefjarpoki | fine-cloth-bag | bag of costly cloth |
 | ǫndvegi | high-seat | high seat |
+| landkaup | land-purchase | purchase of land |
+| handsala | handsel | make over by handshake |
+| vaðmál | homespun | homespun (note: used as money) |
+| fimtadagr | fifth-day | Thursday (note) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -278,6 +278,8 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | heraðssekð, útanferð | district-outlawry, out-journey | banishment from the district, going abroad |
 | vinnumaðr, verkmaðr | work-man | workman |
 | fjaðraspjót | feather-spear | feather-spear |
+| sykn (noun, = sykna) | acquittal | being cleared |
+| leggja fé til hǫfuðs (+ dat.) | lay money to the head of | put a price on the head of |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

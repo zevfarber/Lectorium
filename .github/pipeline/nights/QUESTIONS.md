@@ -5726,3 +5726,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: al-Khaṭṭ and Khwārazm in the note on the arms are from the drafter's own knowledge, no source opened; جهات as 'alcoves' and براقع as 'hangings' are by the sense (both noted). The Qurʾān places (21:80, 27:44) were opened by the drafter, not again by the publisher.
 - The part title 'The Palace of the City of Brass' is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1818–1825 (pp. 1796–1803, vol. 3 pp. 187–194, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 20 lines differed, all but three only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at a few words marked as unsure or unusual (named below). The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the first reader, closed up in both copies: P1796L05 فاننالم, P1796L22 مافعل, P1797L03 ماجرى, P1797L05 ارجوبه, P1798L10 لواراد, P1799L01 لواراد, P1799L07 التاجران (التاجر ان), P1799L15 الّاملأه, P1799L21 السعيدان, P1800L07 لامزيد, P1800L10 ولايعرف, P1800L12 مايبكيك, P1801L17 ذكرلي, P1801L22 السعيدان, P1802L12 ذكرلي, P1803L03 ماتشاء, P1803L18 ولاعند and P1803L18 فاذامت لايقع.
+- Settled for the second reader: P1797L22 بماحرى (the first of the two; بما جرى is meant): no dot below in the Toronto copy, only specks above in ours; P1800L10 لا يفهم and P1800L14 ما يبكيك, which show a gap; P1802L13 عليّ, where the shadda stands to the left of the ل.
+- Changed against both readers: P1802L15 اها (لها is meant): in both copies the first letter is a straight stroke standing free, unlike the joined ل of لها in P1802L13. Both readers had noticed it and written the word that is meant.
+- Not certain: P1799L15 أٰخذ: over the alif stand a slanted stroke with a speck above it and a small alif, in both copies; taken as a worn hamza (first reader), but it may be a fatha (second reader).
+- Looked at and confirmed: P1800L05 فاذنت (a wide dot in ours, one dot in Toronto); P1798L20 انه (the same) and P1798L20 أَخَذ; P1802L04 علّي (the shadda stands over the ل).
+- Likely misprints, kept as printed, looked at again in both copies: P1797L11 حجه (حجة), P1797L20 جلمة (جملة), P1803L04 المك (الملك).
+- From the readers' notes, not looked at again: P1803L21 الصباج (الصباح), which both readers saw in both copies; P1798L01 اشترى (باع may be meant), P1799L08 اعدائه, P1800L01 رجل فاسق, P1801L14 لم تعطيه are odd in sense or grammar; P1799L10 التاجر اقلع is printed التاجرا قلع, P1803L10 صاروا رجالا is printed صارو ارجالا, and P1800L12 اغرفي is printed اغر في, all written by sense.
+- The signature at the foot of p. 1802 (ن) is not transcribed.
+- Nothing waits on the owner.

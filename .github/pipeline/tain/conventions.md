@@ -501,3 +501,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | meirbflech a astair (uncertain) | the-weariness [?] of-his journey | the weariness of his journey |
 | fogeist | spear-shaft | spear-shaft |
 | conid aided X and-sain | so-that-it-is the-violent-death of-X there | and that is the death of X |
+| Taul Tairb | Taul Tairb | Taul Tairb, the Bull’s Forehead |
+| lón, luan; tromm; láraic; clíathach (069) | hip; liver; thighs; rib-side | hip; liver; thighs; ribs |
+| ina ascarnaig (uncertain, 069) | in-his ascarnach [?] | all in pieces |
+| cnómaidm (of a heart) | a-nut-burst | cracked like a nut |
+| ús | tale | story |
+| praestrigia demonum | tricks of-demons | the tricks of demons |

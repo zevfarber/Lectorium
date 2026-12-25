@@ -462,3 +462,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | tuachles; all Bodhba; bruth biasta (names of Conall, 062) | cunning-feat; cliff of-the-Bodb; rage of-a-monster | cunning; the cliff of the Bodb; the rage of a monster |
 | blæ (garment); imalta; nímo carat anairich; i fathad / i fotha (uncertain, 062) | as in the Irish | blæ; hilt-pieces; left in Irish; left out, with a note |
 | sról ríg | satin of-kings | kings’ satin |
+| roth nét; caistél; cathbúaile, cúalgae (063) | wheel of-combat; castle; battle-pen | war-wheel; castle; battle-pen (cualgæ left in Irish) |
+| dorblasta (uncertain) | dusky-gleaming | darkly gleaming |
+| trethnasa, asoilecthi, mosach, treth, eochraidi, irúatha (unknown or uncertain, 063) | as in the Irish | left in Irish (docairt and aurraindi in `l` only) |
+| costudach; coscarach | following-rich; triumphant | rich in followers; triumphant |
+| ri fót fóenlige i Fiurt Sciach | with the-length of-lying-flat in Fert Sciach | wearied with the length of his lying in Fert Sciach |
+| fáschúi ocus fásguba | empty-weeping and empty-wailing | weeping and wailing falsely |

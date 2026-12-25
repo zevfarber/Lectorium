@@ -6048,3 +6048,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, kept as printed and noted: P1788L09 لا تحمل, said to a girl (لا تحملي is the rule); P1788L01 فانكرت منها, taken as 'she would not own to anything'; P1788L12 يحتجن (feminine plural) beside انتظارهما (dual).
 - No dictionary was opened. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 601 (P1789L01–P1791L10, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 12 points were all applied.
+- Misprints corrected (emend.json, 2): P1790L02 عضبانة (غضبانة), P1790L18 سيذي (سيدي). Both were seen in our scan.
+- Not certain, kept as printed and noted: P1789L14 تعريصك, read as taʿrīṣ, a coarse everyday word for pandering, which fits the sentence; the transcription notes above list it as a likely misprint for تعريضك.
+- Glossary entries corrected: لأم and وصبحت said the shadda is printed, which is true only of an earlier night.
+- No dictionary was opened: the notes on taʿrīṣ, on the rosary and on scenting clothes rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

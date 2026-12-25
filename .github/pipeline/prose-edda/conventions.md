@@ -46,6 +46,7 @@ Part 20: Kvasir, Fjalarr, Galarr, Gillingr, Suttungr, Gunnlöð, Baugi, Bölverk
 Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvindr skáldaspillir, Einarr skálaglamm, Þorvaldr blönduskáld; Hávarðr halti is Hávarðr the Lame). Odin's names stay (Alföðr, Hangatýr, Farmatýr, Sigtýr, Gautatýr, Hroptatýr, Hertýr, Valgautr, Þriði, Yggr, Hroptr, Hárr, Rögnir, Þundr, Viðurr, Grímnir, Aldaföðr), but Hangagoð is the God of the Hanged, Hrafnáss the Raven God, Hrafnfreistuðr the Raven-Tester. Skaldic verse: `l` line by line in the printed order, `i` in plain prose, the note gives the prose order and the kennings; verses in simple metres are set line by line in `i` too. Svá kvað X: “So spoke X” (`l`), “X said” (`i`).
 Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before; Magni, Móði, Þrúðr, Vingnir and Hlóra, the giants and giantesses (Hrungnir, Geirröðr, Þrívaldi, Leikn, Starkeðr, Gjálp, Keila, Kjallandi, Lútr, Leiði, Búseyra, Hengjankjapta, Svívör), Vimur, Geirröðargarðar, Vágasker, Singasteinn, Vindlér, Vánargandr stay, and the poets with their by-names (Ölvir hnúfa, Eysteinn Valdason, Gamli, Þorbjörn dísar-skáld, Vetrliði, Þórðr Sjáreksson). Lists of names: genitives with “of” in `i`; compounds in -áss are “the … god” (`l` “…-Áss”). Fenrisúlfr as before (the Fenris-wolf / the wolf Fenrir), Úlfr alone the Wolf. Goðrún is so spelt here.
 Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, Mökkurkálfi, Járnsaxa, Gróa, Aurvandill (hinn frœkni: the Bold), Haustlöng, Meili, Haki, Svölnir, Beli, Geitir, Einriði, Þórleifr stay; Grjótúnagarðar stays (Grjótún in the stanzas). Aurvandils-tá is Aurvandill's Toe, Hrungnishjarta “Hrungnir's heart”. Jörð and Grund as Thor's mother are Earth and Ground. Ása-Þórr is Thor of the Æsir. The story is told in the past in `i`; the meaning of a kenning stands beside its picture.
+Part 24: Geirröðr (the giant), Geirröðargarðar, Gríðr, Gríðarvölr (`l` Gríðr's-staff), Gjálp, Greip, Vimur, Víðarr the Silent, Þórsdrápa stay. In the poem Þóarr is Thor, Þriði is Third (Odin); Gautr, Gauti, Rögnir, Grímnir, Jólnir (Odin), Iði, Ymsi, Þorn, Gangr, Mörn, Glaumr, Ella, Endill, Hrekkmímir, Hrímnir, Gandvík, Feðja, Listi, Þröng (Freyja), Atli (Thor) stay. Peoples that stand for giants: Scots, Danes, Welsh (Kumrar), Britons, Sweden in English; Hörðar and Rygir stay. Gammleið is “Vulture-way”. Words the editor calls unintelligible are left out of `i`, and the note says so.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -299,3 +300,11 @@ Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, M
 | bönd (gods) | gods | gods (note: bonds) |
 | dísir | ladies | ladies (note) |
 | yrkja, hafa ort | make verse | make verse |
+| fjörlausn | life's-ransom | to save his life |
+| járngreipr | iron-gloves | iron gloves |
+| sía | glowing-iron | glowing iron |
+| reynir er björg Þórs | the rowan is Thor's rescue | the rowan is Thor's rescue |
+| leikar | games | games |
+| þrjótr | defier | defier |
+| ekkja (in verse) | widow | woman |
+| knátti (in verse) | did | (past tense only) |

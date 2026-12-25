@@ -412,3 +412,4 @@
 - 2026-12-25 · shiva-purana-123 (Pārvatī 30): v. 7 °मैनक° and v. 28 गणे (for ऽङ्गणे?) kept as printed.
 - 2026-12-25 · shiva-purana-124 (Pārvatī 31): v. 2 निर्वाणता (for निर्वाणतां), v. 11 गुरौ (for गुरो), v. 16 मुतां (for सुतां), v. 41 वृतिम् kept as printed; v. 11 तिष्ठतु has a blurred ष्ठ; ब्रह्मोवाच stands a second time after v. 20.
 - 2026-12-25 · shiva-purana-125 (Pārvatī 32): v. 34 प्रबोधय, v. 49 बिविधानि, v. 61 धन्या kept as printed; v. 60 the first word of the footnote (हस्तमिति शेषः) is not certain.
+- 2026-12-25 · shiva-purana-115 (Pārvatī 10): v. 10 दर्शनम्प्राप्य कुत्रापि, sense uncertain (a "not" may be wanted; none is printed), marked [?]; v. 14 प्रभो र्ललाट° (gap in the wrong place) and v. 18 क्रोडयां (for क्रोडायां) kept as printed. Told in the notes: v. 3 शिवादो (for विवादो), v. 22 श्रमक ("sweat"), v. 23 कुदाता ("giver of land").

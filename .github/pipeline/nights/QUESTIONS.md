@@ -6025,3 +6025,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on kissing the head, the freedman and the damp grain rest on general knowledge; no source was opened. Old glossary entries were read in shortened form.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 598 (P1780L12–P1783L07, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 21 points were all applied (mostly old glossary entries extended for their use here).
+- Misprints corrected (emend.json, 6): P1780L13 للسعيدان (السعيدان), P1780L15 بغد (بعد), P1780L22 كفت (كنت), P1781L06 الشيح (الشيخ), P1781L09 منرلهن (منزلهن), P1782L21 اتمني (اتمنى). The last two were seen in our scan only.
+- Not certain, kept as printed and noted: P1782L14 تعهرته (تعهدته may be meant); P1782L02 قرب من, read qurba min (the verb qaruba is possible); P1782L07 وخلع الرسل (a على may be missing).
+- Glossary entries corrected: أولم (a wa- that is not in the word), الحلي nom. and acc. (said its vowels are printed, true only of an earlier night).
+- An advisory was added: the prince forces himself on the princess, told in one short sentence. Nothing is skipped. The part label is ours.
+- Nothing waits on the owner.

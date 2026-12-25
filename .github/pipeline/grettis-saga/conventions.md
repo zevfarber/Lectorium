@@ -285,6 +285,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Sǫðulkolluvísur | Sǫðulkolla-verses | the Sǫðulkolla verses |
 | kufl | cowl | cowl |
 | túnannir | home-field-work | work on the home field |
+| Reykir (in Hrútafjǫrðr), Laxárdalsheiðr | left, in the nominative (the note explains) |
+| engiteigr, teigr | meadow-strip, strip | strip of meadow, meadow |
+| klyf | pack | half-load (note: one side of a pack-horse's load) |
+| geirnagli | spear-nail | spear-nail |
+| buklari | buckler | buckler |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

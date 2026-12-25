@@ -268,6 +268,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | ógæfumaðr | ill-luck-man | man of ill luck |
 | Jaðarr | left, in the nominative (the note explains) |
 | markamenn | forest-men | outlaws (note: men of the forests) |
+| Snæfellsnes, Nes (= Snæfellsnes), Haukadalsskarð, Bitra, Eyrr | left, in the nominative (the note explains) |
+| lest | pack-train | pack-train |
+| skreið | dried-fish | dried fish |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

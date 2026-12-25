@@ -14,3 +14,7 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 ## Printed as it stands
 - Seen: v. 3 भक्त्युद्रुत° (for °उद्द्रुत°), °श्शैलःप्रशंसन् close; v. 2 °सम्भार स्सम्भाषां, gap; v. 4 विस्मयंगतः close; v. 26 संचख्युस्तेचायान्तीति close.
 - As both readers give it: v. 17 शिवस्याति प्रियौ, gap.
+
+## Read again while drafting and reviewing (2026-12-25 UTC)
+- The drafter compared the whole text once with the leaves n0392 to n0394, and so did the reviewer (all but vv. 1 and 2 twice): no difference; pin unchanged.
+- v. 24 `°युग्घिम°`, enlarged and stretched: the letter after ग् looks like च, व or a worn घ; घ stays by sense, not certain. The dot over म is taken as a fleck.

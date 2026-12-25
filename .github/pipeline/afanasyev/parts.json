@@ -1,6 +1,6 @@
 {
   "work": "Народныя русскія сказки (Afanasyev, 1st ed.)",
-  "note": "Wave 1 = Part IV (2nd printing, 1860), famous tales first. titleRu and pages come from the OCR of the table of contents: confirm both from the page images when establishing the tale. Part V (1861) is in the same scan and is wave 2 (see runbook): titleRu and the start page read from the page images of its table of contents (PDF 448–449), PDF page = printed page + 185; English titles are provisional. Wave 3 (2026-12-25) = Parts I–II (3rd printing, 1863) and III (2nd printing, 1860), scan narodnyiarusski01afangoog (PDF page = printed + 5 in I–II, + 417 in III), and Part VIII (1863), scan narodnyiarusski00afangoog (PDF page = printed + 12): famous tales first, then printed order; titles and start pages read from the page images of the tables of contents, English titles provisional. An id ending in -v1, -v2, -v3 or -v8 names the part of the edition, where another part has a tale of the same title.",
+  "note": "Wave 1 = Part IV (2nd printing, 1860), famous tales first. titleRu and pages come from the OCR of the table of contents: confirm both from the page images when establishing the tale. Part V (1861) is in the same scan and is wave 2 (see runbook): titleRu and the start page read from the page images of its table of contents (PDF 448–449), PDF page = printed page + 185; English titles are provisional. Wave 3 (2026-12-25) = Parts I–II (3rd printing, 1863) and III (2nd printing, 1860), scan narodnyiarusski01afangoog (PDF page = printed + 5 in I–II, + 417 in III), and Part VIII (1863), scan narodnyiarusski00afangoog (PDF page = printed + 12): famous tales first, then printed order; titles and start pages read from the page images of the tables of contents, English titles provisional. An id ending in -v1, -v2, -v3 or -v8 names the part of the edition, where another part has a tale of the same title. Parts VI (1861) and VII (1863) added the same day, scan google-s60OAAAAQAAJ.pdf (PDF page = printed + 6 in VI, + 382 in VII); their thirty famous tales stand right after those of wave 3, the rest at the end.",
   "parts": [
     {
       "id": "kolobok",
@@ -2860,6 +2860,396 @@
       "order": 184
     },
     {
+      "id": "zhar-ptitsa-i-sery-volk",
+      "titleRu": "Сказка объ Иванѣ-царевичѣ, Жаръ-птицѣ и о сѣромъ волкѣ",
+      "titleEn": "The Tale of Ivan Tsarevich, the Firebird and the Grey Wolf",
+      "vyp": "VII",
+      "no": 11,
+      "pages": "121",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 185
+    },
+    {
+      "id": "gusi-lebedi",
+      "titleRu": "Гуси-лебеди",
+      "titleEn": "The Swan-Geese",
+      "vyp": "VI",
+      "no": 19,
+      "pages": "118",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 186
+    },
+    {
+      "id": "po-shchuchyemu-velenyu",
+      "titleRu": "По щучьему велѣнью",
+      "titleEn": "At the Pike’s Command",
+      "vyp": "VII",
+      "no": 31,
+      "pages": "228",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 187
+    },
+    {
+      "id": "kroshechka-khavroshechka",
+      "titleRu": "Крошечка-Хаврошичка",
+      "titleEn": "Little Khavroshichka",
+      "vyp": "VI",
+      "no": 54,
+      "pages": "270",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 188
+    },
+    {
+      "id": "letuchiy-korabl",
+      "titleRu": "Летучій корабль",
+      "titleEn": "The Flying Ship",
+      "vyp": "VI",
+      "no": 27,
+      "pages": "137",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 189
+    },
+    {
+      "id": "nesmeyana-tsarevna",
+      "titleRu": "Несмѣяна-царевна",
+      "titleEn": "The Tsarevna Who Never Laughed",
+      "vyp": "VI",
+      "no": 58,
+      "pages": "283",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 190
+    },
+    {
+      "id": "tereshichka",
+      "titleRu": "Терешичка",
+      "titleEn": "Tereshichka",
+      "vyp": "VI",
+      "no": 20,
+      "pages": "119",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 191
+    },
+    {
+      "id": "zhar-ptitsa-i-vasilisa-tsarevna",
+      "titleRu": "Жаръ-птица и Василиса-царевна",
+      "titleEn": "The Firebird and Vasilisa Tsarevna",
+      "vyp": "VII",
+      "no": 12,
+      "pages": "134",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 192
+    },
+    {
+      "id": "vedma-i-solntseva-sestra",
+      "titleRu": "Вѣдьма и Солнцева сестра",
+      "titleEn": "The Witch and the Sun’s Sister",
+      "vyp": "VI",
+      "no": 57,
+      "pages": "279",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 193
+    },
+    {
+      "id": "tsarevna-lyagushka-v7",
+      "titleRu": "Царевна-лягушка",
+      "titleEn": "The Frog Tsarevna",
+      "vyp": "VII",
+      "no": 17,
+      "pages": "168",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 194
+    },
+    {
+      "id": "finist-yasny-sokol-v7",
+      "titleRu": "Перушко Финиста-ясна сокола",
+      "titleEn": "The Feather of Finist the Bright Falcon",
+      "vyp": "VII",
+      "no": 1,
+      "pages": "1",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 195
+    },
+    {
+      "id": "volshebnoe-zerkaltso",
+      "titleRu": "Волшебное зеркальцо",
+      "titleEn": "The Magic Mirror",
+      "vyp": "VII",
+      "no": 2,
+      "pages": "8",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 196
+    },
+    {
+      "id": "nochnye-plyaski",
+      "titleRu": "Ночныя пляски",
+      "titleEn": "The Night Dances",
+      "vyp": "VI",
+      "no": 56,
+      "pages": "276",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 197
+    },
+    {
+      "id": "po-koleno-nogi-v-zolote",
+      "titleRu": "По колѣно ноги въ золотѣ, по локоть руки въ серебрѣ",
+      "titleEn": "Legs Golden to the Knee, Arms Silver to the Elbow",
+      "vyp": "VI",
+      "no": 68,
+      "pages": "336",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 198
+    },
+    {
+      "id": "tsar-morskoy-i-vasilisa-premudraya-v6",
+      "titleRu": "Царь Морской и Василиса Премудрая",
+      "titleEn": "The Sea Tsar and Vasilisa the Wise",
+      "vyp": "VI",
+      "no": 48,
+      "pages": "205",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 199
+    },
+    {
+      "id": "volshebnoe-koltso",
+      "titleRu": "Волшебное кольцо",
+      "titleEn": "The Magic Ring",
+      "vyp": "VII",
+      "no": 38,
+      "pages": "262",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 200
+    },
+    {
+      "id": "ptichiy-yazyk",
+      "titleRu": "Птичій языкъ",
+      "titleEn": "The Language of the Birds",
+      "vyp": "VI",
+      "no": 46,
+      "pages": "196",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 201
+    },
+    {
+      "id": "svinoy-chekhol",
+      "titleRu": "Свиной чехолъ",
+      "titleEn": "The Pigskin Coat",
+      "vyp": "VI",
+      "no": 28,
+      "pages": "143",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 202
+    },
+    {
+      "id": "buryonushka",
+      "titleRu": "Бурёнушка",
+      "titleEn": "Buryonushka the Red Cow",
+      "vyp": "VI",
+      "no": 55,
+      "pages": "273",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 203
+    },
+    {
+      "id": "baba-yaga-v7",
+      "titleRu": "Баба яга",
+      "titleEn": "Baba Yaga",
+      "vyp": "VII",
+      "no": 30,
+      "pages": "224",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 204
+    },
+    {
+      "id": "sol",
+      "titleRu": "Соль",
+      "titleEn": "Salt",
+      "vyp": "VII",
+      "no": 23,
+      "pages": "199",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 205
+    },
+    {
+      "id": "ivan-bykovich",
+      "titleRu": "Иванъ-Быковичъ",
+      "titleEn": "Ivan Bykovich",
+      "vyp": "VII",
+      "no": 3,
+      "pages": "24",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 206
+    },
+    {
+      "id": "elena-premudraya",
+      "titleRu": "Елена Премудрая",
+      "titleEn": "Elena the Wise",
+      "vyp": "VII",
+      "no": 41,
+      "pages": "298",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 207
+    },
+    {
+      "id": "khrustalnaya-gora",
+      "titleRu": "Хрустальная гора",
+      "titleEn": "The Crystal Mountain",
+      "vyp": "VII",
+      "no": 25,
+      "pages": "209",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 208
+    },
+    {
+      "id": "verlioka",
+      "titleRu": "Верліока",
+      "titleEn": "Verlioka",
+      "vyp": "VII",
+      "no": 18,
+      "pages": "174",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 209
+    },
+    {
+      "id": "alyosha-popovich",
+      "titleRu": "Алёша Поповичъ",
+      "titleEn": "Alyosha Popovich",
+      "vyp": "VI",
+      "no": 59,
+      "pages": "285",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 210
+    },
+    {
+      "id": "zolotoy-bashmachok",
+      "titleRu": "Золотой башмачокъ",
+      "titleEn": "The Golden Slipper",
+      "vyp": "VI",
+      "no": 29,
+      "pages": "150",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 211
+    },
+    {
+      "id": "dva-ivana-dva-soldatskikh-syna",
+      "titleRu": "Два Ивана, два солдатскихъ сына",
+      "titleEn": "Two Ivans, Two Soldier’s Sons",
+      "vyp": "VII",
+      "no": 39,
+      "pages": "277",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 212
+    },
+    {
+      "id": "ivanko-medvedko",
+      "titleRu": "Иванко-Медвѣдко",
+      "titleEn": "Ivanko the Bear’s Son",
+      "vyp": "VI",
+      "no": 11,
+      "pages": "89",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 213
+    },
+    {
+      "id": "koshchey-bezsmertnoy-v7",
+      "titleRu": "Кощей Безсмертной",
+      "titleEn": "Koshchey the Deathless",
+      "vyp": "VII",
+      "no": 6,
+      "pages": "72",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 214
+    },
+    {
       "id": "lisa-na-povoye",
       "titleRu": "Лиса на повоѣ",
       "titleEn": "The Fox as Midwife",
@@ -2870,7 +3260,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 185
+      "order": 215
     },
     {
       "id": "lisa-placheya-v1",
@@ -2883,7 +3273,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 186
+      "order": 216
     },
     {
       "id": "vedma",
@@ -2896,7 +3286,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 187
+      "order": 217
     },
     {
       "id": "razboyniki",
@@ -2909,7 +3299,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 188
+      "order": 218
     },
     {
       "id": "zlaya-zhena-v1",
@@ -2922,7 +3312,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 189
+      "order": 219
     },
     {
       "id": "pravda-i-krivda-v1",
@@ -2935,7 +3325,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 190
+      "order": 220
     },
     {
       "id": "vasily-buslavich",
@@ -2948,7 +3338,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 191
+      "order": 221
     },
     {
       "id": "marko-bogatoy-i-vasily-bezschastnoy",
@@ -2961,7 +3351,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 192
+      "order": 222
     },
     {
       "id": "fedor-tugarin-i-anastasiya-prekrasnaya",
@@ -2974,7 +3364,7 @@
       "pdfOffset": 5,
       "group": "Part I",
       "status": "todo",
-      "order": 193
+      "order": 223
     },
     {
       "id": "kochet-i-kuritsa",
@@ -2987,7 +3377,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 194
+      "order": 224
     },
     {
       "id": "volk-v2",
@@ -3000,7 +3390,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 195
+      "order": 225
     },
     {
       "id": "kot-petukh-i-lisa-v2",
@@ -3013,7 +3403,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 196
+      "order": 226
     },
     {
       "id": "volk-i-koza-v2",
@@ -3026,7 +3416,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 197
+      "order": 227
     },
     {
       "id": "mizgir",
@@ -3039,7 +3429,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 198
+      "order": 228
     },
     {
       "id": "ne-lyubo-ne-slushay-v2",
@@ -3052,7 +3442,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 199
+      "order": 229
     },
     {
       "id": "lutonyushka-v2",
@@ -3065,7 +3455,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 200
+      "order": 230
     },
     {
       "id": "nabitoy-durak",
@@ -3078,7 +3468,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 201
+      "order": 231
     },
     {
       "id": "myena-v2",
@@ -3091,7 +3481,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 202
+      "order": 232
     },
     {
       "id": "demyan-muzhichok",
@@ -3104,7 +3494,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 203
+      "order": 233
     },
     {
       "id": "golovikha",
@@ -3117,7 +3507,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 204
+      "order": 234
     },
     {
       "id": "russkoy-i-mordvin",
@@ -3130,7 +3520,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 205
+      "order": 235
     },
     {
       "id": "russkoy-i-tatarin",
@@ -3143,7 +3533,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 206
+      "order": 236
     },
     {
       "id": "o-popove-rabotnike",
@@ -3156,7 +3546,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 207
+      "order": 237
     },
     {
       "id": "vorozheya",
@@ -3169,7 +3559,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 208
+      "order": 238
     },
     {
       "id": "gorshechnik-v2",
@@ -3182,7 +3572,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 209
+      "order": 239
     },
     {
       "id": "dvoe-iz-sumy",
@@ -3195,7 +3585,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 210
+      "order": 240
     },
     {
       "id": "kon-skatert-i-rozhok",
@@ -3208,7 +3598,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 211
+      "order": 241
     },
     {
       "id": "zagadki",
@@ -3221,7 +3611,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 212
+      "order": 242
     },
     {
       "id": "ivan-tsarevich-i-marfa-tsarevna",
@@ -3234,7 +3624,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 213
+      "order": 243
     },
     {
       "id": "frolka-siden",
@@ -3247,7 +3637,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 214
+      "order": 244
     },
     {
       "id": "sem-semionov-v2",
@@ -3260,7 +3650,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 215
+      "order": 245
     },
     {
       "id": "molodets-udalets-molodilnye-yabloki",
@@ -3273,7 +3663,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 216
+      "order": 246
     },
     {
       "id": "tsarevich-kozlenochek",
@@ -3286,7 +3676,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 217
+      "order": 247
     },
     {
       "id": "ivan-popyalov",
@@ -3299,7 +3689,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 218
+      "order": 248
     },
     {
       "id": "tsarevna-v-podzemnom-tsarstve",
@@ -3312,7 +3702,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 219
+      "order": 249
     },
     {
       "id": "muzhik-medved-i-lisa-v2",
@@ -3325,7 +3715,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 220
+      "order": 250
     },
     {
       "id": "marko-bogatoy",
@@ -3338,7 +3728,7 @@
       "pdfOffset": 5,
       "group": "Part II",
       "status": "todo",
-      "order": 221
+      "order": 251
     },
     {
       "id": "katigoroshek",
@@ -3351,7 +3741,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 222
+      "order": 252
     },
     {
       "id": "volk-i-lisa",
@@ -3364,7 +3754,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 223
+      "order": 253
     },
     {
       "id": "lisa-i-zhban",
@@ -3377,7 +3767,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 224
+      "order": 254
     },
     {
       "id": "kon-s-zlato-serebrenoy-sherstkoy",
@@ -3390,7 +3780,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 225
+      "order": 255
     },
     {
       "id": "zhena-bez-ruk",
@@ -3403,7 +3793,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 226
+      "order": 256
     },
     {
       "id": "chudesnye-malchiki",
@@ -3416,7 +3806,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 227
+      "order": 257
     },
     {
       "id": "korolevna-i-razboyniki",
@@ -3429,7 +3819,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 228
+      "order": 258
     },
     {
       "id": "schastye-i-neschastye",
@@ -3442,7 +3832,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 229
+      "order": 259
     },
     {
       "id": "nadzey-popov-vnuk",
@@ -3455,7 +3845,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 230
+      "order": 260
     },
     {
       "id": "ilya-muromets-v3",
@@ -3468,7 +3858,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 231
+      "order": 261
     },
     {
       "id": "sudnoe-delo-u-leshcha-s-yershom",
@@ -3481,7 +3871,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 232
+      "order": 262
     },
     {
       "id": "medved-v3",
@@ -3494,7 +3884,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 233
+      "order": 263
     },
     {
       "id": "kot-i-baran",
@@ -3507,7 +3897,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 234
+      "order": 264
     },
     {
       "id": "kot-kozel-i-baran",
@@ -3520,7 +3910,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 235
+      "order": 265
     },
     {
       "id": "lisa-i-dyatel",
@@ -3533,7 +3923,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 236
+      "order": 266
     },
     {
       "id": "svinya-i-volk-petukh-i-lisa",
@@ -3546,7 +3936,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 237
+      "order": 267
     },
     {
       "id": "lisa-volk-medved-i-zayats",
@@ -3559,7 +3949,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 238
+      "order": 268
     },
     {
       "id": "ovtsa-lisa-i-volk",
@@ -3572,7 +3962,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 239
+      "order": 269
     },
     {
       "id": "volk-kobyla-sobaka-lisa-i-muzhik",
@@ -3585,7 +3975,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 240
+      "order": 270
     },
     {
       "id": "udaloy-batrak",
@@ -3598,7 +3988,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 241
+      "order": 271
     },
     {
       "id": "zhena-sporshchitsa",
@@ -3611,7 +4001,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 242
+      "order": 272
     },
     {
       "id": "kak-muzh-otuchil-zhenu-ot-skazok",
@@ -3624,7 +4014,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 243
+      "order": 273
     },
     {
       "id": "khorosho-da-khudo",
@@ -3637,7 +4027,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 244
+      "order": 274
     },
     {
       "id": "malorossiyskie-anekdoty",
@@ -3650,7 +4040,7 @@
       "pdfOffset": 417,
       "group": "Part III",
       "status": "todo",
-      "order": 245
+      "order": 275
     },
     {
       "id": "medvedko-usynya-gorynya-i-dubynya",
@@ -3663,7 +4053,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 246
+      "order": 276
     },
     {
       "id": "tri-tsarstva-v8",
@@ -3676,7 +4066,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 247
+      "order": 277
     },
     {
       "id": "ivan-krestyansky-syn-i-muzhichok",
@@ -3689,7 +4079,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 248
+      "order": 278
     },
     {
       "id": "neznayko",
@@ -3702,7 +4092,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 249
+      "order": 279
     },
     {
       "id": "kuplennaya-zhena",
@@ -3715,7 +4105,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 250
+      "order": 280
     },
     {
       "id": "zakoldovannaya-korolevna",
@@ -3728,7 +4118,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 251
+      "order": 281
     },
     {
       "id": "oklevetannaya-kupecheskaya-doch",
@@ -3741,7 +4131,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 252
+      "order": 282
     },
     {
       "id": "rasskazy-o-vedmakh",
@@ -3754,7 +4144,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 253
+      "order": 283
     },
     {
       "id": "tsarevna-sera-utitsa",
@@ -3767,7 +4157,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 254
+      "order": 284
     },
     {
       "id": "korolevich-i-dyadka",
@@ -3780,7 +4170,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 255
+      "order": 285
     },
     {
       "id": "neostorozhnoe-slovo-v8",
@@ -3793,7 +4183,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 256
+      "order": 286
     },
     {
       "id": "tri-kopeechki-v8",
@@ -3806,7 +4196,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 257
+      "order": 287
     },
     {
       "id": "dobroe-slovo-v8",
@@ -3819,7 +4209,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 258
+      "order": 288
     },
     {
       "id": "divo",
@@ -3832,7 +4222,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 259
+      "order": 289
     },
     {
       "id": "beznogoy-i-slepoy-bogatyri-v8",
@@ -3845,7 +4235,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 260
+      "order": 290
     },
     {
       "id": "skoroy-gonets",
@@ -3858,7 +4248,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 261
+      "order": 291
     },
     {
       "id": "roga-v8",
@@ -3871,7 +4261,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 262
+      "order": 292
     },
     {
       "id": "chudesnaya-kuritsa",
@@ -3884,7 +4274,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 263
+      "order": 293
     },
     {
       "id": "mudraya-devitsa-i-sem-razboynikov",
@@ -3897,7 +4287,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 264
+      "order": 294
     },
     {
       "id": "bezstrashnoy-v8",
@@ -3910,7 +4300,7 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 265
+      "order": 295
     },
     {
       "id": "veshchiy-son",
@@ -3923,7 +4313,1190 @@
       "pdfOffset": 12,
       "group": "Part VIII",
       "status": "todo",
-      "order": 266
+      "order": 296
+    },
+    {
+      "id": "narodnye-anekdoty-v6",
+      "titleRu": "Народные анекдоты",
+      "titleEn": "Folk Anecdotes",
+      "vyp": "VI",
+      "no": 1,
+      "pages": "5",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 297
+    },
+    {
+      "id": "ne-lyubo-ne-slushay-v6",
+      "titleRu": "Не любо — не слушай",
+      "titleEn": "If You Don’t Like It, Don’t Listen",
+      "vyp": "VI",
+      "no": 2,
+      "pages": "40",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 298
+    },
+    {
+      "id": "khorosho-da-khudo-v6",
+      "titleRu": "Хорошо да худо",
+      "titleEn": "Good, but Bad",
+      "vyp": "VI",
+      "no": 3,
+      "pages": "55",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 299
+    },
+    {
+      "id": "soldatskaya-zagadka",
+      "titleRu": "Солдатская загадка",
+      "titleEn": "The Soldier’s Riddle",
+      "vyp": "VI",
+      "no": 4,
+      "pages": "58",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 300
+    },
+    {
+      "id": "vorovatoy-muzhik",
+      "titleRu": "Вороватой мужикъ",
+      "titleEn": "The Thievish Peasant",
+      "vyp": "VI",
+      "no": 5,
+      "pages": "60",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 301
+    },
+    {
+      "id": "vor-v6",
+      "titleRu": "Воръ",
+      "titleEn": "The Thief",
+      "vyp": "VI",
+      "no": 6,
+      "pages": "64",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 302
+    },
+    {
+      "id": "mertvoe-telo",
+      "titleRu": "Мертвое тѣло",
+      "titleEn": "The Dead Body",
+      "vyp": "VI",
+      "no": 7,
+      "pages": "74",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 303
+    },
+    {
+      "id": "yeryoma-durak",
+      "titleRu": "Ерёма-дуракъ",
+      "titleEn": "Yeryoma the Fool",
+      "vyp": "VI",
+      "no": 8,
+      "pages": "77",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 304
+    },
+    {
+      "id": "ivanushko-durachok",
+      "titleRu": "Иванушко-дурачокъ",
+      "titleEn": "Ivanushko the Little Fool",
+      "vyp": "VI",
+      "no": 9,
+      "pages": "82",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 305
+    },
+    {
+      "id": "shabarsha",
+      "titleRu": "Шабарша",
+      "titleEn": "Shabarsha",
+      "vyp": "VI",
+      "no": 10,
+      "pages": "85",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 306
+    },
+    {
+      "id": "nabitoy-durak-v6",
+      "titleRu": "Набитой дуракъ",
+      "titleEn": "The Utter Fool",
+      "vyp": "VI",
+      "no": 12,
+      "pages": "92",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 307
+    },
+    {
+      "id": "foma-berennikov-v6",
+      "titleRu": "Ѳома Беренниковъ",
+      "titleEn": "Foma Berennikov",
+      "vyp": "VI",
+      "no": 13,
+      "pages": "93",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 308
+    },
+    {
+      "id": "myena-v6",
+      "titleRu": "Мѣна",
+      "titleEn": "The Exchange",
+      "vyp": "VI",
+      "no": 14,
+      "pages": "97",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 309
+    },
+    {
+      "id": "pravda-i-krivda-v6",
+      "titleRu": "Правда и Кривда",
+      "titleEn": "Truth and Falsehood",
+      "vyp": "VI",
+      "no": 15,
+      "pages": "100",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 310
+    },
+    {
+      "id": "zlaya-zhena-v6",
+      "titleRu": "Злая жена",
+      "titleEn": "The Wicked Wife",
+      "vyp": "VI",
+      "no": 16,
+      "pages": "106",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 311
+    },
+    {
+      "id": "vedma-v6",
+      "titleRu": "Вѣдьма",
+      "titleEn": "The Witch",
+      "vyp": "VI",
+      "no": 17,
+      "pages": "109",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 312
+    },
+    {
+      "id": "knyaz-danila-govorila",
+      "titleRu": "Князь Данила-Говорила",
+      "titleEn": "Prince Danila-Govorila",
+      "vyp": "VI",
+      "no": 18,
+      "pages": "113",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 313
+    },
+    {
+      "id": "moroka-v6",
+      "titleRu": "Морока",
+      "titleEn": "The Illusion",
+      "vyp": "VI",
+      "no": 21,
+      "pages": "122",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 314
+    },
+    {
+      "id": "znakhar",
+      "titleRu": "Знахарь",
+      "titleEn": "The Wise Man",
+      "vyp": "VI",
+      "no": 22,
+      "pages": "126",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 315
+    },
+    {
+      "id": "vorozheya-v6",
+      "titleRu": "Ворожея",
+      "titleEn": "The Fortune-Teller",
+      "vyp": "VI",
+      "no": 23,
+      "pages": "128",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 316
+    },
+    {
+      "id": "sleptsy",
+      "titleRu": "Слѣпцы",
+      "titleEn": "The Blind Men",
+      "vyp": "VI",
+      "no": 24,
+      "pages": "129",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 317
+    },
+    {
+      "id": "chudesnaya-dudka-v6",
+      "titleRu": "Чудесная дудка",
+      "titleEn": "The Wondrous Pipe",
+      "vyp": "VI",
+      "no": 25,
+      "pages": "133",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 318
+    },
+    {
+      "id": "tsarevna-elena-prekrasnaya",
+      "titleRu": "Царевна Елена Прекрасная",
+      "titleEn": "Tsarevna Elena the Beautiful",
+      "vyp": "VI",
+      "no": 26,
+      "pages": "135",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 319
+    },
+    {
+      "id": "chernushka",
+      "titleRu": "Чернушка",
+      "titleEn": "Chernushka",
+      "vyp": "VI",
+      "no": 30,
+      "pages": "152",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 320
+    },
+    {
+      "id": "sem-simionov-v6",
+      "titleRu": "Семь Симіоновъ",
+      "titleEn": "The Seven Simeons",
+      "vyp": "VI",
+      "no": 31,
+      "pages": "154",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 321
+    },
+    {
+      "id": "emelya-durak-v6",
+      "titleRu": "Емеля-дуракъ",
+      "titleEn": "Emelya the Fool",
+      "vyp": "VI",
+      "no": 32,
+      "pages": "158",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 322
+    },
+    {
+      "id": "smert-skupago",
+      "titleRu": "Смерть скупаго",
+      "titleEn": "The Miser’s Death",
+      "vyp": "VI",
+      "no": 33,
+      "pages": "161",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 323
+    },
+    {
+      "id": "soldat-i-razboynik",
+      "titleRu": "Солдатъ и разбойникъ",
+      "titleEn": "The Soldier and the Robber",
+      "vyp": "VI",
+      "no": 34,
+      "pages": "161",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 324
+    },
+    {
+      "id": "zhena-dokashchitsa",
+      "titleRu": "Жена-докащица",
+      "titleEn": "The Tell-Tale Wife",
+      "vyp": "VI",
+      "no": 35,
+      "pages": "162",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 325
+    },
+    {
+      "id": "eshche-zhena-dokashchitsa",
+      "titleRu": "Еще жена-докащица",
+      "titleEn": "Another Tell-Tale Wife",
+      "vyp": "VI",
+      "no": 36,
+      "pages": "166",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 326
+    },
+    {
+      "id": "muzh-da-zhena",
+      "titleRu": "Мужъ да жена",
+      "titleEn": "Husband and Wife",
+      "vyp": "VI",
+      "no": 37,
+      "pages": "168",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 327
+    },
+    {
+      "id": "veshchiy-dub",
+      "titleRu": "Вѣщій дубъ",
+      "titleEn": "The Prophetic Oak",
+      "vyp": "VI",
+      "no": 38,
+      "pages": "169",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 328
+    },
+    {
+      "id": "mizgir-v6",
+      "titleRu": "Мизгирь",
+      "titleEn": "Mizgir the Spider",
+      "vyp": "VI",
+      "no": 39,
+      "pages": "171",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 329
+    },
+    {
+      "id": "lisa-i-petukh-v6",
+      "titleRu": "Лиса и пѣтухъ",
+      "titleEn": "The Fox and the Cock",
+      "vyp": "VI",
+      "no": 40,
+      "pages": "172",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 330
+    },
+    {
+      "id": "zagadki-v6",
+      "titleRu": "Загадки",
+      "titleEn": "Riddles",
+      "vyp": "VI",
+      "no": 41,
+      "pages": "174",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 331
+    },
+    {
+      "id": "mudraya-deva",
+      "titleRu": "Мудрая дѣва",
+      "titleEn": "The Wise Maiden",
+      "vyp": "VI",
+      "no": 42,
+      "pages": "177",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 332
+    },
+    {
+      "id": "tsarevich-naydenysh",
+      "titleRu": "Царевичъ-найденышъ",
+      "titleEn": "The Foundling Tsarevich",
+      "vyp": "VI",
+      "no": 43,
+      "pages": "182",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 333
+    },
+    {
+      "id": "mudrye-otvety",
+      "titleRu": "Мудрые отвѣты",
+      "titleEn": "Wise Answers",
+      "vyp": "VI",
+      "no": 44,
+      "pages": "182",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 334
+    },
+    {
+      "id": "khitraya-nauka-v6",
+      "titleRu": "Хитрая наука",
+      "titleEn": "The Cunning Craft",
+      "vyp": "VI",
+      "no": 45,
+      "pages": "184",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 335
+    },
+    {
+      "id": "okhotnik-i-ego-zhena",
+      "titleRu": "Охотникъ и его жена",
+      "titleEn": "The Hunter and His Wife",
+      "vyp": "VI",
+      "no": 47,
+      "pages": "203",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 336
+    },
+    {
+      "id": "ivan-syn-kupecheskoy-i-vasilisa-premudraya",
+      "titleRu": "Иванъ-сынъ купеческой и Василиса Премудрая",
+      "titleEn": "Ivan the Merchant’s Son and Vasilisa the Wise",
+      "vyp": "VI",
+      "no": 49,
+      "pages": "233",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 337
+    },
+    {
+      "id": "pro-soplivago-kozla",
+      "titleRu": "Сказка про сопливаго козла",
+      "titleEn": "The Tale of the Snotty Goat",
+      "vyp": "VI",
+      "no": 50,
+      "pages": "239",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 338
+    },
+    {
+      "id": "knyaz-knyazhevich-ivan-korolevich",
+      "titleRu": "Князь-княжевичъ Иванъ-королевичъ",
+      "titleEn": "Prince Ivan the King’s Son",
+      "vyp": "VI",
+      "no": 51,
+      "pages": "241",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 339
+    },
+    {
+      "id": "zverinoe-moloko",
+      "titleRu": "Звѣриное молоко",
+      "titleEn": "The Milk of Wild Beasts",
+      "vyp": "VI",
+      "no": 52,
+      "pages": "244",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 340
+    },
+    {
+      "id": "pritvornaya-bolezn",
+      "titleRu": "Притворная болѣзнь",
+      "titleEn": "The Feigned Illness",
+      "vyp": "VI",
+      "no": 53,
+      "pages": "260",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 341
+    },
+    {
+      "id": "danilo-bezschastnoy",
+      "titleRu": "Данило Безсчастной",
+      "titleEn": "Danilo the Luckless",
+      "vyp": "VI",
+      "no": 60,
+      "pages": "289",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 342
+    },
+    {
+      "id": "vasily-tsarevich-i-elena-prekrasnaya",
+      "titleRu": "Василій-царевичъ и Елена Прекрасная",
+      "titleEn": "Vasily Tsarevich and Elena the Beautiful",
+      "vyp": "VI",
+      "no": 61,
+      "pages": "295",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 343
+    },
+    {
+      "id": "baldak-borisyevich",
+      "titleRu": "Балдакъ Борисьевичъ",
+      "titleEn": "Baldak Borisyevich",
+      "vyp": "VI",
+      "no": 62,
+      "pages": "301",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 344
+    },
+    {
+      "id": "pro-mamaya-bezbozhnago",
+      "titleRu": "Про Мамая-безбожнаго",
+      "titleEn": "About Mamai the Godless",
+      "vyp": "VI",
+      "no": 63,
+      "pages": "308",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 345
+    },
+    {
+      "id": "ob-aleksandre-makedonskom",
+      "titleRu": "Сказаніе объ Александрѣ Македонскомъ",
+      "titleEn": "The Legend of Alexander of Macedon",
+      "vyp": "VI",
+      "no": 64,
+      "pages": "319",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 346
+    },
+    {
+      "id": "rasskazy-o-mertvetsakh-v6",
+      "titleRu": "Разсказы о мертвецахъ",
+      "titleEn": "Stories of Dead Men",
+      "vyp": "VI",
+      "no": 65,
+      "pages": "320",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 347
+    },
+    {
+      "id": "nechistoy",
+      "titleRu": "Нечистой",
+      "titleEn": "The Unclean One",
+      "vyp": "VI",
+      "no": 66,
+      "pages": "326",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 348
+    },
+    {
+      "id": "chudesnoe-koltso",
+      "titleRu": "Чудесное кольцо",
+      "titleEn": "The Wondrous Ring",
+      "vyp": "VI",
+      "no": 67,
+      "pages": "331",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 349
+    },
+    {
+      "id": "poyushchee-derevo-i-ptitsa-govorunya",
+      "titleRu": "Поющее дерево и птица-говорунья",
+      "titleEn": "The Singing Tree and the Talking Bird",
+      "vyp": "VI",
+      "no": 69,
+      "pages": "358",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 350
+    },
+    {
+      "id": "ubogoy",
+      "titleRu": "Убогой",
+      "titleEn": "The Poor Man",
+      "vyp": "VI",
+      "no": 70,
+      "pages": "366",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 6,
+      "group": "Part VI",
+      "status": "todo",
+      "order": 351
+    },
+    {
+      "id": "poydi-tuda-ne-znayu-kuda-v7",
+      "titleRu": "Поди туда — не знаю куда, принеси то — не знаю что",
+      "titleEn": "Go I Know Not Where, Bring I Know Not What",
+      "vyp": "VII",
+      "no": 4,
+      "pages": "38",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 352
+    },
+    {
+      "id": "molozhavye-yabloki-v7",
+      "titleRu": "Моложавыя яблоки, мертвая и живая вода",
+      "titleEn": "The Apples of Youth, the Water of Death and the Water of Life",
+      "vyp": "VII",
+      "no": 5,
+      "pages": "62",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 353
+    },
+    {
+      "id": "ivan-tsarevich-i-beloy-polyanin",
+      "titleRu": "Иванъ-царевичъ и Бѣлой Полянинъ",
+      "titleEn": "Ivan Tsarevich and Beloy Polyanin",
+      "vyp": "VII",
+      "no": 7,
+      "pages": "84",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 354
+    },
+    {
+      "id": "zorka-vechorka-i-polunochka",
+      "titleRu": "Зорька, Вечорка и Полуночка",
+      "titleEn": "Dawn, Evening and Midnight",
+      "vyp": "VII",
+      "no": 8,
+      "pages": "91",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 355
+    },
+    {
+      "id": "tri-tsarstva-v7",
+      "titleRu": "Три царства мѣдное, серебреное и золотое",
+      "titleEn": "The Three Tsardoms, Copper, Silver and Golden",
+      "vyp": "VII",
+      "no": 9,
+      "pages": "97",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 356
+    },
+    {
+      "id": "neznayko-v7",
+      "titleRu": "Незнайко",
+      "titleEn": "Neznayko (Know-Nothing)",
+      "vyp": "VII",
+      "no": 10,
+      "pages": "111",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 357
+    },
+    {
+      "id": "kuplennaya-zhena-v7",
+      "titleRu": "Купленная жена",
+      "titleEn": "The Bought Wife",
+      "vyp": "VII",
+      "no": 13,
+      "pages": "143",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 358
+    },
+    {
+      "id": "gusli-samogudy",
+      "titleRu": "Гусли-самогуды",
+      "titleEn": "The Self-Playing Gusli",
+      "vyp": "VII",
+      "no": 14,
+      "pages": "150",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 359
+    },
+    {
+      "id": "zaklyatoy-tsarevich",
+      "titleRu": "Заклятой царевичъ",
+      "titleEn": "The Tsarevich under a Spell",
+      "vyp": "VII",
+      "no": 15,
+      "pages": "153",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 360
+    },
+    {
+      "id": "zakoldovannaya-korolevna-v7",
+      "titleRu": "Заколдованная королевна",
+      "titleEn": "The Enchanted Princess",
+      "vyp": "VII",
+      "no": 16,
+      "pages": "155",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 361
+    },
+    {
+      "id": "oklevetannaya-kupecheskaya-doch-v7",
+      "titleRu": "Оклеветанная купеческая дочь",
+      "titleEn": "The Slandered Merchant’s Daughter",
+      "vyp": "VII",
+      "no": 19,
+      "pages": "179",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 362
+    },
+    {
+      "id": "schastlivoe-ditya",
+      "titleRu": "Счастливое дитя",
+      "titleEn": "The Lucky Child",
+      "vyp": "VII",
+      "no": 20,
+      "pages": "183",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 363
+    },
+    {
+      "id": "tsaritsa-guslyar",
+      "titleRu": "Царица-гусляръ",
+      "titleEn": "The Tsaritsa Who Played the Gusli",
+      "vyp": "VII",
+      "no": 21,
+      "pages": "186",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 364
+    },
+    {
+      "id": "mudraya-zhena",
+      "titleRu": "Мудрая жена",
+      "titleEn": "The Wise Wife",
+      "vyp": "VII",
+      "no": 22,
+      "pages": "188",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 365
+    },
+    {
+      "id": "zolotaya-gora",
+      "titleRu": "Золотая гора",
+      "titleEn": "The Golden Mountain",
+      "vyp": "VII",
+      "no": 24,
+      "pages": "205",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 366
+    },
+    {
+      "id": "chudesnaya-rubashka",
+      "titleRu": "Чудесная рубашка",
+      "titleEn": "The Wondrous Shirt",
+      "vyp": "VII",
+      "no": 26,
+      "pages": "212",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 367
+    },
+    {
+      "id": "arys-pole",
+      "titleRu": "Арысь-поле",
+      "titleEn": "Arys-Pole",
+      "vyp": "VII",
+      "no": 27,
+      "pages": "218",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 368
+    },
+    {
+      "id": "zhadnaya-starukha",
+      "titleRu": "Жадная старуха",
+      "titleEn": "The Greedy Old Woman",
+      "vyp": "VII",
+      "no": 28,
+      "pages": "219",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 369
+    },
+    {
+      "id": "otets-i-doch",
+      "titleRu": "Отецъ и дочь",
+      "titleEn": "Father and Daughter",
+      "vyp": "VII",
+      "no": 29,
+      "pages": "222",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 370
+    },
+    {
+      "id": "soldat-i-tsar-v-lesu",
+      "titleRu": "Солдатъ и царь въ лѣсу",
+      "titleEn": "The Soldier and the Tsar in the Forest",
+      "vyp": "VII",
+      "no": 32,
+      "pages": "233",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 371
+    },
+    {
+      "id": "leshiy",
+      "titleRu": "Лѣшій",
+      "titleEn": "The Forest Spirit",
+      "vyp": "VII",
+      "no": 33,
+      "pages": "237",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 372
+    },
+    {
+      "id": "chort-i-soldat",
+      "titleRu": "Чортъ и солдатъ",
+      "titleEn": "The Devil and the Soldier",
+      "vyp": "VII",
+      "no": 34,
+      "pages": "239",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 373
+    },
+    {
+      "id": "ivan-kupecheskoy-syn-otchityvaet-tsarevnu",
+      "titleRu": "Иванъ-купеческой сынъ отчитываетъ царевну",
+      "titleEn": "Ivan the Merchant’s Son Reads Prayers over the Tsarevna",
+      "vyp": "VII",
+      "no": 35,
+      "pages": "240",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 374
+    },
+    {
+      "id": "rasskazy-o-vedmakh-v7",
+      "titleRu": "Разсказы о вѣдьмахъ",
+      "titleEn": "Stories of Witches",
+      "vyp": "VII",
+      "no": 36,
+      "pages": "244",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 375
+    },
+    {
+      "id": "vor-v7",
+      "titleRu": "Воръ",
+      "titleEn": "The Thief",
+      "vyp": "VII",
+      "no": 37,
+      "pages": "254",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 376
+    },
+    {
+      "id": "veshchiy-son-v7",
+      "titleRu": "Вѣщій сонъ",
+      "titleEn": "The Prophetic Dream",
+      "vyp": "VII",
+      "no": 40,
+      "pages": "290",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 377
+    },
+    {
+      "id": "volshebnoy-kon",
+      "titleRu": "Волшебной конь",
+      "titleEn": "The Magic Horse",
+      "vyp": "VII",
+      "no": 42,
+      "pages": "311",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 378
+    },
+    {
+      "id": "tsarevna-zmeya",
+      "titleRu": "Царевна-змѣя",
+      "titleEn": "The Tsarevna Turned Snake",
+      "vyp": "VII",
+      "no": 43,
+      "pages": "318",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 379
+    },
+    {
+      "id": "begloy-soldat-i-chort",
+      "titleRu": "Бѣглой солдатъ и чортъ",
+      "titleEn": "The Runaway Soldier and the Devil",
+      "vyp": "VII",
+      "no": 44,
+      "pages": "321",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 380
+    },
+    {
+      "id": "klad",
+      "titleRu": "Кладъ",
+      "titleEn": "The Buried Treasure",
+      "vyp": "VII",
+      "no": 45,
+      "pages": "326",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 381
+    },
+    {
+      "id": "anekdot-o-nemtse",
+      "titleRu": "Анекдотъ о нѣмцѣ",
+      "titleEn": "An Anecdote of a German",
+      "vyp": "VII",
+      "no": 46,
+      "pages": "329",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 382
+    },
+    {
+      "id": "tsygan-i-chumak",
+      "titleRu": "Цыганъ и чумакъ",
+      "titleEn": "The Gypsy and the Carter",
+      "vyp": "VII",
+      "no": 47,
+      "pages": "330",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 383
+    },
+    {
+      "id": "dorogaya-kozha",
+      "titleRu": "Дорогая кожа",
+      "titleEn": "The Costly Hide",
+      "vyp": "VII",
+      "no": 48,
+      "pages": "331",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 384
+    },
+    {
+      "id": "krest-poruka",
+      "titleRu": "Крестъ-порука",
+      "titleEn": "The Cross as Surety",
+      "vyp": "VII",
+      "no": 49,
+      "pages": "334",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 385
+    },
+    {
+      "id": "ob-ottse-nikolae",
+      "titleRu": "Объ отцѣ Николаѣ",
+      "titleEn": "About Father Nicholas",
+      "vyp": "VII",
+      "no": 50,
+      "pages": "336",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 386
+    },
+    {
+      "id": "lubok",
+      "titleRu": "Лубокъ",
+      "titleEn": "The Sheet of Bark",
+      "vyp": "VII",
+      "no": 51,
+      "pages": "337",
+      "scan": "source/raw/google-s60OAAAAQAAJ.pdf",
+      "pdfOffset": 382,
+      "group": "Part VII",
+      "status": "todo",
+      "order": 387
     }
   ]
 }

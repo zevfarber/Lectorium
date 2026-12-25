@@ -7,4 +7,5 @@ other wonder tales first, then the rest in printed order).
 Wave 2 was finished on 2026-12-24.
 Wave 3 (set up 2026-12-25) = Parts I, II, III and VIII: 112 tales, orders 154–265, thirty famous ones first (Финистъ,
 Царевна-лягушка, Марья-Моревна, Баба-яга …), then the rest in printed order.
-Wave 4 = Parts VI–VII, once their scan is in `source/raw/` (see `QUESTIONS.md`, 2026-12-25). See `runbook.md`.
+Parts VI and VII (121 tales) were added to wave 3 the same day: their thirty famous tales follow the thirty above, the
+rest stand at the end. All eight parts of the first edition are now in `parts.json`. See `runbook.md`.

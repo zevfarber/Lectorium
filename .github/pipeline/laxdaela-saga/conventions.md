@@ -110,6 +110,19 @@ Record: `../text-sources.json`.
 | Gróa Geirmundardóttir | Gróa (accusative Gró) |
 | Øxney | left; the note explains |
 | Staðr (Norway) | Staðr (note: now Stad) |
+| Þorbjǫrg digra | Þorbjǫrg the Stout |
+| Vatnsfirðingar | left; the note explains |
+| Þorsteinn Kuggason | Þorsteinn Kuggi's-son (`l`); Þorsteinn Kuggason (`i`) |
+| Smið-Sturla | Smith-Sturla |
+| Harri (the ox) | Harri |
+| Gǫngu-Hrólfr | Gǫngu-Hrólfr (`l`); Hrólfr the Walker (`i`) |
+| Øxna-Þórir | Oxen-Þórir |
+| Laugar, Sælingsdalr, Tunga (in Sælingsdalr) | left; the note explains |
+| Þjóðólfr lági | Þjóðólfr the Low (`l`); the Short (`i`) |
+| Þórhalla en málga | Þórhalla the Talkative |
+| Þórir sælingr | Þórir Sælingr (note: “the wealthy man”) |
+| Þorkell hvelpr | Þorkell Whelp |
+| Þórðr Ingunnarson | Þórðr Ingunn's-son (`l`); Þórðr Ingunnarson (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -245,5 +258,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | víkingr | viking | viking |
 | húðfat | hide-sack | sleeping-bag |
 | samningarmaðr | man-of-agreement | peaceable man |
+| brunnvaka | well-waker | ice-breaker |
+| selfǫr | shieling-goings | (use of a) shieling |
+| sakamaðr | man-of-lawsuits | man given to lawsuits |
+| mágr (relation not said) | in-law | man related by marriage |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

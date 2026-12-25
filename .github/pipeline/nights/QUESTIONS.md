@@ -5985,3 +5985,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on the garments (ghilāla, qināʿ, ṭurṭūr), mashmūm and khāzindār are from general knowledge.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1874–1881 (pp. 1852–1859, vol. 3 pp. 243–250, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 15 lines differed, 13 of them only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at ten more places from the readers' notes. The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the second reader: P1853L12 فىّ (the shadda stands over the last letter); P1858L12 أٰخرة (one dot over the last letter in both copies, a second perhaps lost; أٰخره is meant).
+- Settled for the first reader, as spaced in both copies: P1852L11 هوو ابطاله (هو وابطاله is meant; there is a gap before له too), P1852L15 مافعل, P1852L17 ماكان, P1853L03 ولاتعلمني, P1853L22 بعيد اعن (بعيدا عن is meant), P1854L06 السعيدان, P1854L11 الخيلا لشاردة (الخيل الشاردة is meant), P1855L04 يأخذلي, P1855L07 فسارمن, P1855L22 ياامي, P1856L19 ياابني, P1857L03 لااحتسب, P1857L05 لاالٰه. In P1852L15 and P1852L17 there is a narrow gap.
+- Looked at and kept, still open: P1852L05 ليقتلوه (specks over the ه in our scan, a blot in the Toronto copy; ليقتلوة could be read); P1858L15 أٰماق (the م is open on one side in both and looks like ع); P1858L16 له (a dot over the ل in both, like نه); P1858L22 فاخبرته (a small tip over the first alif in both, perhaps a broken hamza; not written).
+- Looked at and kept, clear in both copies, probably misprints: P1855L21 بغثك (بعثك); P1856L21 قكذّبوة (فكذّبوه) and فاهلكم (فاهلكهم); P1859L11 طنتّ (طنّت). Also kept: P1852L23 صار (a speck on the ص in our scan only); P1856L03 مائتا (the first alif is worn in our scan, plainer in the Toronto copy).
+- From the readers' notes, not looked at again, probably misprints: P1852L09 العمالقه; P1853L05 مائه; P1853L14 مرادس (مرداس, and so in several later lines); P1855L16 تعالي and وأاخذ. The و at the end of P1858L03 is printed again at the start of P1858L04. P1853L05 قتله and P1853L23 اركبوا are worn in both. The final ه and the dots of final ى and ي were not all checked enlarged.
+- The signature at the foot of p. 1858 is not transcribed.
+- Nothing waits on the owner.

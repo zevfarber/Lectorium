@@ -5784,3 +5784,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed in a source: the Qurʾān place in a note (12:28) is from the drafter's own knowledge.
 - The title, new from this night, is the running title of printed pp. 115–116 (its vowels are ours); the part label is ours. No advisory: the merchant kills his wife, told in one clause; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 580 (P1730L16–P1733L08, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader. Changed: 'You there' to 'So-and-so' (P1731L06), and the note on taking a divorced wife back now says 'for a time'. The new glossary entries and the extensions were read in full, the older entries mostly in their first words only.
+- Read whole beside the archive's text: printed pp. 122 (our scan) and 123 (the Toronto copy). Of pp. 121 and 124 the publisher saw most lines in crops of both copies, not P1730L18–L20.
+- Corrected and noted, seen in both copies: P1731L01 وزج (زوج), P1731L12 ليستريج (ليستريح).
+- Kept as printed: P1732L16 تبيعها, listed as a likely misprint for تبيعهما; it is read as a spoken form addressed to a woman, with a note. P1733L04 فأٰخذ is read fa-ākhudhu, 'and I take'. P1732L05 دبرّه: the shadda is put on the bāʾ.
+- Not opened in a source: the Qurʾān places in the notes (2:156, 2:229, 2:231) and the rule on taking a wife back; no dictionary was opened for akila.
+- The part label is ours. No advisory: a husband beats his wife and means to kill her, and is stopped; nothing is skipped.
+- Nothing waits on the owner.

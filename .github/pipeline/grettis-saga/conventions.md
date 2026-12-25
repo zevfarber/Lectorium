@@ -94,6 +94,8 @@ Record: `../text-sources.json`.
 | Knútr enn ríki | Knútr the Mighty |
 | Slysfjǫrðr | left, in the nominative (the note explains) |
 | Vágar, Sálfti | left, in the nominative (the note explains) |
+| Gartar, Steinker, Túnsberg | left, in the nominative (the note gives the modern name) |
+| Þrándheimr | Trondheim |
 | Bjǫrn | Bjǫrn (a man; the note says that the word means ‘bear’); bessi is “Bruin” in `l`, “the bear” in `i` |
 | Háleygir | the-Hálogaland-men (`l`), the men from Hálogaland (`i`) |
 | Sóknadalr, Hvinir, Agðir, Súrnadalr, Langanes, Eyjafjǫrðr, Hrísey, Kræklingahlíð, Glerá | left, in the nominative (the note explains) |
@@ -193,6 +195,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | einstigi | a-one-path, the-path | narrow path |
 | feldr | cloak | cloak |
 | manngjǫld | man-payments | the full price of a man |
+| bera í sjóði | bear in a purse | carry in his purse (note: take payment for a dead kinsman) |
+| garðsbóndi | yard-householder | owner of a house and yard |
+| fébœtr | money-compensation | compensation |
+| landsvist | land-stay | leave to stay in the country |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

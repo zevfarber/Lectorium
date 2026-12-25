@@ -324,8 +324,11 @@
    ],
    "file": "laxdaela-saga-017.json",
    "establish": true,
-   "status": "todo",
-   "after": "með sínu fǫruneyti."
+   "status": "established",
+   "after": "með sínu fǫruneyti.",
+   "name": "Home from the kings",
+   "closing": "Hann var vel búinn at vápnum ok klæðum.",
+   "sha256": "9235cfbaff65cb4d58676caa5c2342bcc0e741e00f4699d3eed7ef4941d88599"
   },
   {
    "id": "laxdaela-saga-018",
@@ -340,7 +343,11 @@
    ],
    "file": "laxdaela-saga-018.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The daughter of Egill",
+   "closing": "ok fara menn heim.",
+   "after": "Hann var vel búinn at vápnum ok klæðum.",
+   "sha256": "866063904fba2206e9075d6e29dc9b99efa3283ed927065918dc0c790d7227e5"
   },
   {
    "id": "laxdaela-saga-019",
@@ -355,13 +362,17 @@
    ],
    "file": "laxdaela-saga-019.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The new farm",
+   "closing": "at aptrgǫngu Hrapps.",
+   "after": "ok fara menn heim.",
+   "sha256": "1881f226488535bdbbdc1074032d388136bb211b5951437cfe51c5bad8a752a3"
   },
   {
    "id": "laxdaela-saga-020",
    "seq": 20,
-   "pages": "72–77",
-   "cite": "chapters 25–26, pp. 72–77",
+   "pages": "72–76",
+   "cite": "chapters 25–26, pp. 72–76",
    "words": 1271,
    "starts": "at the start of chapter 25 on p. 72",
    "ends": "at the end of chapter 26, just before chapter 27 on p. 77",
@@ -371,13 +382,17 @@
    ],
    "file": "laxdaela-saga-020.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The sons of Hǫskuldr",
+   "closing": "vel ok kurteisliga.",
+   "after": "at aptrgǫngu Hrapps.",
+   "sha256": "ac891efe8a6add830de6269c66124801c005402ad3207e3ed6aae8dc96e58489"
   },
   {
    "id": "laxdaela-saga-021",
    "seq": 21,
-   "pages": "77–81",
-   "cite": "chapters 27–28, pp. 77–81",
+   "pages": "77–80",
+   "cite": "chapters 27–28, pp. 77–80",
    "words": 1006,
    "starts": "at the start of chapter 27 on p. 77",
    "ends": "at the end of chapter 28, just before chapter 29 on p. 81",
@@ -387,7 +402,11 @@
    ],
    "file": "laxdaela-saga-021.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Brothers and foster-sons",
+   "closing": "svá at vetrum skipti eigi allfám.",
+   "after": "vel ok kurteisliga.",
+   "sha256": "9e120998c5939dedd9f74dbb9abb9c67ad07baec977821a7188e211545f6c22b"
   },
   {
    "id": "laxdaela-saga-022",
@@ -402,7 +421,11 @@
    ],
    "file": "laxdaela-saga-022.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Timber from Norway",
+   "closing": "Þótti Óláfr vaxit hafa af þessi veizlu.",
+   "after": "svá at vetrum skipti eigi allfám.",
+   "sha256": "1d0e571e6d84fa77be5624c2a2242f8a78f284c3685b6044040d77bf881ec8ff"
   },
   {
    "id": "laxdaela-saga-023",
@@ -417,7 +440,8 @@
    ],
    "file": "laxdaela-saga-023.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Þótti Óláfr vaxit hafa af þessi veizlu."
   },
   {
    "id": "laxdaela-saga-024",

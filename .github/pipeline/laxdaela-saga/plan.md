@@ -20,12 +20,12 @@
 | laxdaela-saga-014 | Melkorka and her son | chapter 20, pp. 50–53 | published |
 | laxdaela-saga-015 | West over the sea | chapter 21 (part 1 of 2), pp. 53–58 | published |
 | laxdaela-saga-016 | King Mýrkjartan | chapter 21 (part 2 of 2), pp. 58–61 | published |
-| laxdaela-saga-017 |  | chapter 22, pp. 61–65 | todo |
-| laxdaela-saga-018 |  | chapter 23, pp. 65–68 | todo |
-| laxdaela-saga-019 |  | chapter 24, pp. 68–72 | todo |
-| laxdaela-saga-020 |  | chapters 25–26, pp. 72–77 | todo |
-| laxdaela-saga-021 |  | chapters 27–28, pp. 77–81 | todo |
-| laxdaela-saga-022 |  | chapter 29, pp. 81–84 | todo |
+| laxdaela-saga-017 | Home from the kings | chapter 22, pp. 61–65 | established |
+| laxdaela-saga-018 | The daughter of Egill | chapter 23, pp. 65–68 | established |
+| laxdaela-saga-019 | The new farm | chapter 24, pp. 68–72 | established |
+| laxdaela-saga-020 | The sons of Hǫskuldr | chapters 25–26, pp. 72–76 | established |
+| laxdaela-saga-021 | Brothers and foster-sons | chapters 27–28, pp. 77–80 | established |
+| laxdaela-saga-022 | Timber from Norway | chapter 29, pp. 81–84 | established |
 | laxdaela-saga-023 |  | chapter 30, pp. 84–87 | todo |
 | laxdaela-saga-024 |  | chapters 31–32, pp. 87–91 | todo |
 | laxdaela-saga-025 |  | chapter 33 (part 1 of 2), pp. 91–94 | todo |

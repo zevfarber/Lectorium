@@ -37,9 +37,9 @@
 | egils-saga-031 | The Gulaþing | chapter 56 (part 2 of 3), pp. 171–175 | published |
 | egils-saga-032 | The king’s pursuit | chapter 56 (part 3 of 3), pp. 175–180 | published |
 | egils-saga-033 | Egill among the islands | chapter 57 (part 1 of 2), pp. 180–185 | published |
-| egils-saga-034 |  | chapter 57 (part 2 of 2), pp. 185–190 | todo |
-| egils-saga-035 |  | chapter 58, pp. 190–193 | todo |
-| egils-saga-036 |  | chapter 59, pp. 193–200 | todo |
+| egils-saga-034 | The scorn-pole | chapter 57 (part 2 of 2), pp. 185–190 | established |
+| egils-saga-035 | Skallagrímr’s silver | chapter 58, pp. 190–193 | established |
+| egils-saga-036 | Egill in York | chapter 59, pp. 193–200 | established |
 | egils-saga-037 |  | chapters 60–61, pp. 200–205 | todo |
 | egils-saga-038 |  | chapters 62–63, pp. 205–209 | todo |
 | egils-saga-039 |  | chapter 64 (part 1 of 2), pp. 209–213 | todo |

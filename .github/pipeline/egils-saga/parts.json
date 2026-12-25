@@ -698,8 +698,11 @@
    "group": "The Saga",
    "file": "egils-saga-034.json",
    "establish": true,
-   "status": "todo",
-   "after": "hvar bjǫrninn er, en ek verð at skynda heim”."
+   "status": "established",
+   "after": "hvar bjǫrninn er, en ek verð at skynda heim”.",
+   "name": "The scorn-pole",
+   "closing": "tók Egill þá til fjárforráða ok bús varðveizlu.",
+   "sha256": "15ddc87f92cbf75f8551f5656f2d8d742f3719bf1133348679fde3d64f3f7cdc"
   },
   {
    "id": "egils-saga-035",
@@ -715,7 +718,11 @@
    "group": "The Saga",
    "file": "egils-saga-035.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Skallagrímr’s silver",
+   "closing": "þar var með Agli Þórdís, dóttir Þórólfs ok Ásgerðar.",
+   "after": "tók Egill þá til fjárforráða ok bús varðveizlu.",
+   "sha256": "b203bb8c830adf1879b608eb4572799b1f1a6f2b98da82aa1376b7d775083b12"
   },
   {
    "id": "egils-saga-036",
@@ -731,7 +738,11 @@
    "group": "The Saga",
    "file": "egils-saga-036.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Egill in York",
+   "closing": "þeir heldu vǫrð á, nær tími mundi vera, at hitta konung.",
+   "after": "þar var með Agli Þórdís, dóttir Þórólfs ok Ásgerðar.",
+   "sha256": "cafd97b939305389d53c065b3641e7cd91d8f3794f57c8aa0987480e8bde42ca"
   },
   {
    "id": "egils-saga-037",
@@ -748,7 +759,8 @@
    "group": "The Saga",
    "file": "egils-saga-037.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þeir heldu vǫrð á, nær tími mundi vera, at hitta konung."
   },
   {
    "id": "egils-saga-038",

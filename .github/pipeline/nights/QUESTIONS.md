@@ -5909,3 +5909,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form. No dictionary was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1850–1857 (pp. 1828–1835, vol. 3 pp. 219–226, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 20 lines differed, all but three only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at fifteen more words, most of them from the readers' notes. The rest of the text, on which the two agreed, was not read a third time.
+- Settled for the second reader: P1831L08 علي (two dots under it in both copies; على is meant); P1832L04 عندة (two clear dots in both; عنده is meant); P1834L14 وجاو (the last sign is a small و with a closed loop in both; وجاء is meant).
+- Settled for the first reader, closed up in both copies: P1828L21 ماعندنا, P1829L03 مرحبابكم, P1829L10 وخرجوابه, P1829L13 السعيدان, P1829L16 ماكان, P1829L17 ماكان, P1830L15 لاينقسم, P1831L05 ماكان, P1831L06 ماكان, P1831L18 السعيدان, P1832L02 مرحبابك, P1832L17 يارعد, P1832L18 بمافي, P1833L02 وطاربه, P1833L22 السعيدان, P1834L05 لاتؤاخذنا, P1834L05 لماكنا, P1834L11 ولاتبق. In some of them the gap is only narrow.
+- Looked at and confirmed, probably misprints: P1829L14 ارشلوه (ارسلوه); P1831L05 الخرايات (الجرايات; pen strokes on it in our copy, a plain خ in the other); P1834L16 الموصود (المرصود).
+- Also looked at and kept: P1828L16 اعزمهم (the ع is broken in both); P1828L17 باخوتي (no dot under the ب in either; the last letter not settled); P1829L10 والعقلة (the ل is worn in ours); P1831L03 فأقّرا; P1832L03 سيدي (only one dot is clear under the first ي); P1833L07 علي and P1833L19 اتسلي (dotted); P1834L21 الاحجار (blot on the first alif in both); P1835L10 فملؤها.
+- P1829L10 وحملوه, P1829L14 ارشلوه, P1832L18 فأمره, P1833L19 رموه: the final letter has a notched top, with no dots clear of it; read ه, as elsewhere.
+- From the readers' notes, not looked at again: P1828L10 يذه (يده); P1833L01 وفال (وقال); P1833L06 والجراهر (والجواهر); P1833L10 يخرح, P1833L14 وخرح, P1834L12 والخرح (no dot under the ح); P1834L19 جمعيه (جميعه); P1830L04 فقال, said of the mother; و twice at P1833L09–L10.
+- The signature at the foot of p. 1834 is not transcribed.
+- Nothing waits on the owner.

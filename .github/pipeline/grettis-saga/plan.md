@@ -44,12 +44,12 @@
 | grettis-saga-038 | Snorri’s counsel | chapter 49, pp. 177–179 | published |
 | grettis-saga-039 | The winter at Reykjahólar | chapter 50, pp. 179–183 | published |
 | grettis-saga-040 | A price on Grettir’s head | chapter 51, pp. 183–186 | published |
-| grettis-saga-041 |  | chapter 52 (part 1 of 2), pp. 186–190 | todo |
-| grettis-saga-042 |  | chapter 52 (part 2 of 2), pp. 190–194 | todo |
-| grettis-saga-043 |  | chapters 53–54, pp. 194–199 | todo |
-| grettis-saga-044 |  | chapters 55–56, pp. 199–204 | todo |
-| grettis-saga-045 |  | chapter 57, pp. 204–208 | todo |
-| grettis-saga-046 |  | chapter 58, pp. 208–210 | todo |
+| grettis-saga-041 | Taken asleep | chapter 52 (part 1 of 2), pp. 186–191 | established |
+| grettis-saga-042 | The lady of Vatnsfjǫrðr | chapter 52 (part 2 of 2), pp. 191–193 | established |
+| grettis-saga-043 | The man on Kjǫlr | chapters 53–54, pp. 194–199 | established |
+| grettis-saga-044 | On Arnarvatnsheiðr | chapters 55–56, pp. 199–204 | established |
+| grettis-saga-045 | The cleft in the rock | chapter 57, pp. 204–207 | established |
+| grettis-saga-046 | The hole through the mountain | chapter 58, pp. 208–210 | established |
 | grettis-saga-047 |  | chapter 59 (part 1 of 2), pp. 210–214 | todo |
 | grettis-saga-048 |  | chapter 59 (part 2 of 2), pp. 214–217 | todo |
 | grettis-saga-049 |  | chapter 60, pp. 217–220 | todo |

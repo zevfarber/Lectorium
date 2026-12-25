@@ -776,9 +776,9 @@
   {
    "id": "grettis-saga-041",
    "seq": 41,
-   "pages": "186–190",
-   "cite": "chapter 52 (part 1 of 2), pp. 186–190",
-   "words": 790,
+   "pages": "186–191",
+   "cite": "chapter 52 (part 1 of 2), pp. 186–191",
+   "words": 952,
    "starts": "at the start of chapter 52 on p. 186",
    "ends": "in the middle of chapter 52: at the end of the last numbered sentence that begins on p. 190 and closes a scene or speech (choose the best break near the foot of that page)",
    "chapters": [
@@ -786,21 +786,28 @@
    ],
    "file": "grettis-saga-041.json",
    "establish": true,
-   "status": "todo",
-   "after": "riðu heim af þinginu."
+   "status": "established",
+   "after": "riðu heim af þinginu.",
+   "name": "Taken asleep",
+   "closing": "hœlðuz við hann.",
+   "sha256": "eb320f926a4e6b4662978f88f5e7558aa78ca8d09d224d481b5fbe0a76e76cb7"
   },
   {
    "id": "grettis-saga-042",
    "seq": 42,
-   "pages": "190–194",
-   "cite": "chapter 52 (part 2 of 2), pp. 190–194",
-   "words": 790,
+   "pages": "191–193",
+   "cite": "chapter 52 (part 2 of 2), pp. 191–193",
+   "words": 378,
    "starts": "right after the previous part, at the next numbered sentence of chapter 52 (about p. 190)",
    "ends": "at the end of chapter 52, just before chapter 53 on p. 194",
    "chapters": [],
    "file": "grettis-saga-042.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The lady of Vatnsfjǫrðr",
+   "closing": "tók við honum.",
+   "after": "hœlðuz við hann.",
+   "sha256": "82d70f007a5a3f470e5125057ccb8f08aad783a2fb55bac94b9b82eba046a497"
   },
   {
    "id": "grettis-saga-043",
@@ -816,7 +823,11 @@
    ],
    "file": "grettis-saga-043.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The man on Kjǫlr",
+   "closing": "svá gerði hann.",
+   "after": "tók við honum.",
+   "sha256": "80272ec61eb1d1dd5c04ba850b1e2799e7a08c69dce4d6dccde9c12130dd8487"
   },
   {
    "id": "grettis-saga-044",
@@ -832,14 +843,18 @@
    ],
    "file": "grettis-saga-044.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "On Arnarvatnsheiðr",
+   "closing": "einn saman vera.",
+   "after": "svá gerði hann.",
+   "sha256": "b625e0d078e0a55467e9a5f9e4f8b3221eb8822e6adad1a3c828acc095056c83"
   },
   {
    "id": "grettis-saga-045",
    "seq": 45,
-   "pages": "204–208",
-   "cite": "chapter 57, pp. 204–208",
-   "words": 1206,
+   "pages": "204–207",
+   "cite": "chapter 57, pp. 204–207",
+   "words": 602,
    "starts": "at the start of chapter 57 on p. 204",
    "ends": "at the end of chapter 57, just before chapter 58 on p. 208",
    "chapters": [
@@ -847,7 +862,11 @@
    ],
    "file": "grettis-saga-045.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The cleft in the rock",
+   "closing": "Mýrar um haustit.",
+   "after": "einn saman vera.",
+   "sha256": "1c81c655ba9be3d34a9ac37bddffc69d2aac8c6ca3f9b9fc97a24f5b1c80fc91"
   },
   {
    "id": "grettis-saga-046",
@@ -862,7 +881,11 @@
    ],
    "file": "grettis-saga-046.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The hole through the mountain",
+   "closing": "næstir honum váru.",
+   "after": "Mýrar um haustit.",
+   "sha256": "9021c9e2bc88719f43b3a70b610da83350eff09fc187fe6f9f8ce3e119db39e8"
   },
   {
    "id": "grettis-saga-047",
@@ -877,7 +900,8 @@
    ],
    "file": "grettis-saga-047.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "næstir honum váru."
   },
   {
    "id": "grettis-saga-048",

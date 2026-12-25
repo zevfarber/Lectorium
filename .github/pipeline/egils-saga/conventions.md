@@ -137,6 +137,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Áki | Áki |
 | Lundr, Eyrarsund, Halland, Brenneyjar, Jótland | `l` Lundr, `i` Lund; Eyrarsund, Halland, Brenneyjar; Jutland |
 | Þorvaldr ofsi, Þorfiðr strangi | Þorvaldr the Arrogant, Þorfiðr the Hard |
+| Eyvindr skreyja, Álfr | Eyvindr Skreyja (not translated), Álfr |
+| Fjǫlum | Fjalir |
+| Frísland, Saxland, Flæmingjaland | as in the Norse (notes: Frisia, northern Germany, Flanders) |
+| Elfráðr enn ríki, Játvarðr | Elfráðr the Mighty, Játvarðr (notes: Alfred the Great, Edward) |
+| Aðalsteinn, enn sigrsæli, enn trúfasti | Aðalsteinn (note: Athelstan), the Victorious, the Faithful |
+| Hákon enn góði | Hákon the Good |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
 | Atley | as in the Norse nominative (note: an island off Sunnfjord) |
 | Atleyjar-Bárðr | Bárðr of Atley |
@@ -360,6 +366,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | vetrgrið | winter-quarters | winter lodging |
 | fara herskildi | go with war-shield | come as enemies (note) |
 | friðland | peace-land | keep the peace in a country |
+| blót, hǫfuðhof, hofshelgi | sacrifice, chief-temple, temple-sanctity | sacrifice, temple, peace of the temple |
+| sveitardrykkja | company-drinking | drinking as one company (note) |
+| vargr (í véum) | wolf (in the sanctuary) | outlaw (note) |
+| ganga á mála | go into pay | take service for pay |
+| prímsignaz | be prime-signed | be marked with the cross (note) |
+| landvǫrn, landvarnarmaðr | land-defence, -man | defence, defender of the land |
 | brúðmenn | bride-men | the wedding party |
 | ráðamaðr | manager | manager |
 | féhirðir | treasurer | (have) charge of the money |

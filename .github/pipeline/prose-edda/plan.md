@@ -33,11 +33,11 @@
 | prose-edda-27 | Freyja’s tears and the otter’s ransom | pp. 171–176 | established |
 | prose-edda-28 | Fáfnir’s gold, Sigurðr and Brynhildr | pp. 176–183 | established |
 | prose-edda-29 | Guðrún’s revenge and the fall of her sons | pp. 183–188 | established |
-| prose-edda-30 |  | pp. 188–197 | todo |
-| prose-edda-31 |  | pp. 198–204 | todo |
-| prose-edda-32 |  | pp. 205–214 | todo |
-| prose-edda-33 |  | pp. 215–222 | todo |
-| prose-edda-34 |  | pp. 223–230 | todo |
+| prose-edda-30 | Fróði’s mill and Gróttasöngr | pp. 188–196 | established |
+| prose-edda-31 | Hrólfr kraki’s seed, and more kennings for gold | pp. 197–204 | established |
+| prose-edda-32 | Kennings for men and women, battle and weapons | pp. 204–215 | established |
+| prose-edda-33 | The battle of the Hjaðningar, and kennings for ships and Christ | pp. 215–223 | established |
+| prose-edda-34 | Kings, earls and their men, and the plain names of poetry | pp. 223–232 | established |
 | prose-edda-35 |  | pp. 231–240 | todo |
 | prose-edda-36 |  | pp. 241–249 | todo |
 | prose-edda-37 |  | pp. 250–257 | todo |

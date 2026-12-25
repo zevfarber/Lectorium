@@ -53,6 +53,7 @@ Part 27: Fulla, Freyja, Hnoss, Óðr, Mardöll, Hörn, Gefn, Gautr, Váfuðr (Od
 Part 28: Fáfnir, Reginn, Hreiðmarr, Sigurðr, Sigmundr, Völsungr, Hjördís, Eylimi, Hjálprekr, Gjúki, Grímhildr, Gunnarr, Högni, Guðrún, Guðný, Gotthormr, Brynhildr (also Hildr), Atli Buðlason, Svanhildr, the Gjúkungar and Niflungar, the horses Grani and Goti, the swords Hrotti, Refill and Gramr, Gnitaheiðr, Hindafjall, Þjóð and Andvaranautr (`l` Andvari's-possession where the word is explained) stay; Rín is the Rhine. The story is told in the past in `i`; verses in simple metres line by line.
 Part 29: Guðrún, Atli, Jónakr, Sörli, Hamðir, Erpr, Svanhildr, Jörmunrekkr (Jörmunrekr in the verse; `l` and `i` keep Jörmunrekkr), Randvér, Bikki, Áslaug, Heimir, Hlymdalir, Sinfjötli, Ragnarr loðbrók, Litr (here a giant), Leifi, Rær, Hergautr and Foglhildr stay. Sigurðr sveinn is young Sigurðr (`l` Sigurðr the-boy). The story is told in the past in `i`; Bragi's stanzas are in plain prose, with the meaning of a kenning beside its picture.
 Part 30: Skjöldr, Friðleifr, Fróði, the Skjöldungar, Gotland (here old Denmark), Jalangrsheiðr, Fjölnir (a king), Fenja, Menja, Grótti, Hengikjöptr, Mýsingr, Gróttasöngr, Hrungnir, Þjazi, Iði, Aurnir, Gotthormr, Knúi, Hleiðr, Yrsa, Hálfdan, Grafvitnir stay; the Emperor Augustus, Christ. Fróðafriðr is the Peace of Fróði (`l` Fróði's-peace), Fróða mjöl Fróði's meal. The poem is set line by line in `i`; from stanza 166 the giantesses speak without quotation marks, as printed.
+Part 31: Hrólfr kraki (kraki “pole” kept as a name), Vöggr, Hleiðr, Aðils, Yrsa, Áli (here a king of Norway), Uppsala, Böðvar-Bjarki, Hjalti the Stout-hearted, Hvítserkr the Bold, Vöttr, Véseti, Svipdagr, Beiguðr, Hildisvín, Hildigöltr, Finnsleif, Svíagríss, Slöngvir, Hrafn (a horse), Fýri, Fýrisvellir, Hölgi, Þorgerðr Hölgabrúðr, Hálogaland, Reifnir, Svölð, Bjarkamál, Órun, Niflungar stay; Væni (a lake) stays; the Saxons, Norway, Lund, the Rhine are English. Þorleikr fagri is Þorleikr the Fair, Þórðr Mœraskáld stays.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -392,3 +393,17 @@ Part 30: Skjöldr, Friðleifr, Fróði, the Skjöldungar, Gotland (here old Denm
 | dólgs sjötull | strife's settler | calmer of strife (note: the mill) |
 | viti (a fire) | beacon | beacon |
 | stýrir bragar | poetry's steerer | steerer of poetry |
+| sáð Kraka | seed of-Kraki | Kraki's seed |
+| nafnfestr | name-fastening | (gift with) the giving of a name |
+| máli (wages) | pay | pay |
+| kostgripr | treasure | treasure |
+| mágr | kinsman | kinsman by marriage; stepson (Hrólfr to Aðils) |
+| griðalauss | truce-less | without a promise of safety |
+| haugr | mound | mound |
+| fló (f.) | layer | layer |
+| gullsheiti | gold's-name | name for gold |
+| digull | crucible | crucible |
+| lauð | lauð | lauð (note: sense uncertain) |
+| men | neck-ring | neck-ring |
+| héla | rime | hoarfrost |
+| hauka fjöll | hawks' mountains | mountains of hawks, the arms |

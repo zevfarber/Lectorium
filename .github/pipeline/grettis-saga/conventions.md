@@ -207,6 +207,14 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | fóstbrœðr | sworn-brothers | sworn brothers |
 | Kolbrúnarskáld, Kuggi, Gellir, Œðikollr, Fýlsenni (by-names) | left (the note or glossary explains) |
 | aðili | rightful-party | rightful plaintiff |
+| Reykjahólar, Dalir, Norðrá, Borgarfjǫrðr, Márskelda, Hundadalr | left, in the nominative (the note explains) |
+| Atli enn rauði | Atli the Red |
+| Úlfr enn skjálgi | Úlfr the Squint-Eyed |
+| Bǫggul-Torfi | Bǫggul-Torfi (left; the note explains) |
+| Þorgeirsdrápa | Þorgeirsdrápa (left; the note explains) |
+| sýkn | free | free (of outlawry) |
+| lǫgmaðr (= lǫgsǫgumaðr) | law-man | lawspeaker |
+| einhleypingr | single-runner | man without a home of his own |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

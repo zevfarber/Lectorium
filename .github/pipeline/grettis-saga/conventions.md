@@ -199,6 +199,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | garðsbóndi | yard-householder | owner of a house and yard |
 | fébœtr | money-compensation | compensation |
 | landsvist | land-stay | leave to stay in the country |
+| skera ok skapa | cut and shape | cut and shape the terms |
+| ólífismaðr | un-life-man | man who has forfeited his life |
+| sætt (against grið) | reconciliation | reconciliation |
+| hirð | retinue | retainers |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

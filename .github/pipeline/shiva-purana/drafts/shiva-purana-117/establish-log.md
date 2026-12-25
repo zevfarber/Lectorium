@@ -15,3 +15,7 @@ Two independent readings on the strongest model, 2026-12-24, compared by script;
 
 ## Printed as it stands (both readings agree; not seen again)
 - v. 8 °पीनौदृढौस्तनौ, v. 31 °वरोबुधः: close.
+
+## Compared whole later
+- 25 Dec 2026: the whole chapter (verses, speaker lines, colophon) was compared once more with the leaves (n0313, n0316, n0317) by the reviewer of the draft, on enlarged strips: no difference. v. 35 `°चिद्व्या°` zoomed again beside द्व in तद्वत् (same line), द्व्या of v. 18 and द्ध of निर्बद्ध (v. 10): its foot at the left is a closed ring as in द्व, where द्ध has an open hook higher up. द्व्या is the likelier by shape too, but still NOT certain.
+- v. 14 `प्राप ददीनसत्त्वः` is प्रापद् अदीनसत्त्वः divided in the wrong place, not a wrong letter.

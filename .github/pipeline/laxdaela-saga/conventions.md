@@ -102,6 +102,11 @@ Record: `../text-sources.json`.
 | Hjaltasynir | the sons of Hjalti |
 | Kjartan | Kjartan (note: from Mýrkjartan) |
 | Saurbœr, Tunga | left; the note explains |
+| Geirmundr gnýr | Geirmundr Din |
+| Hákon jarl enn ríki | Jarl Hákon the Powerful |
+| Vaðill | left; the note explains |
+| Fótbítr | Foot-biter |
+| Húsdrápa | House-drápa (`l`); the House Drápa (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -233,5 +238,7 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | virðingamaðr | man-of-honour | man of rank |
 | íþróttir | accomplishments | skills |
 | fóstbróðir | foster-brother | foster-brother |
+| eldhús (at Hjarðarholt) | fire-house | hall (note: not a kitchen) |
+| víkingr | viking | viking |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

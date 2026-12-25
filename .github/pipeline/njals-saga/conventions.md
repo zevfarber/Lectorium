@@ -659,6 +659,21 @@ Record: `../text-sources.json`.
 | vellir enir øfri | the upper fields |
 | Austfirðingar | the-Austfirðingar (`l`); the people of the Austfirðir (`i`) |
 | Laugarvatn, Beitivellir, Byrgisbúð, Brúará, Byskupstunga, Reykir (in Byskupstunga; not Reykir in Skeið) | as in the Norse; explained in the note |
+| Eyjólfr enn grái | Eyjólfr the Grey |
+| Þórðr gellir | Þórðr Gellir (“bellower” in the note; not translated) |
+| Miðfjarðar-Skeggi | Miðfjarðar-Skeggi (`l`); Skeggi of Miðfjǫrðr (`i`) |
+| Víga-Skúta | Killer-Skúta |
+| Áskell goði | Áskell goði (`l`); Áskell the goði (`i`) |
+| Vestfirðingafjórðungr | the-Vestfirðingar's-quarter (`l`); the West Quarter (`i`) |
+| Otradalr, Hlaðbúð | as in the Norse; explained in the note |
+| lǫgskil | law-business (`l`); legal business (`i`) |
+| hrakning (Skarpheðinn's words, part 083) | ill-treatment (`l`); insult (`i`) |
+| skotspánn (hafa at skotspæni) | shooting-chip (`l`); target (put up as a target) (`i`) |
+| hafa í brigzlum við e-n | have in reproaches against (`l`); taunt with (`i`) |
+| fara undan | go away-from (it) (`l`); put off (`i`) |
+| unna e-m eigi e-s (of harm) | grant not (`l`); not wish on (`i`) |
+| (Illa / Vel) er yðr (þér) farit | (Badly / Well) is with-you gone (`l`); You are a bad lot / a man of fine qualities (`i`) |
+| gjárbakki | rift's-bank (`l`); edge of the rift (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

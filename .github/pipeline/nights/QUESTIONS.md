@@ -6016,3 +6016,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on the Night of Power and on the gourd bottle rest on general knowledge; no source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 597 (P1777L06–P1780L11, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by the publisher, another helper, in one pass, with a translation of their own made from the archive lines before the draft's English was read (the draft's notes for the reviewer had been seen). No second reviewer. No difference of sense was found; changed: the literal ordinal in the heading, the wording of the note on the brand (now ‘probably’), four glossary extensions added.
+- Misprint corrected (emend.json, 1): P1779L06 الي (الى).
+- Seen by the publisher in crops of our scan and the Toronto copy: P1777L11, L17, P1778L09, L13, L16–L18, P1779L06, L10, L14, L17, L21, P1780L02, L04. The pages were not collated whole.
+- Not certain: P1777L11 محدق به, water round the palace or round the king (noted); P1777L17 لم تدخل after an oath, read ‘would never enter’ (noted); P1778L09 جوار without its last letter, kept (noted); the vowels of the name الدتما, al-Datmā (noted); P1778L18 وتوسمهم is read as verb IV, verb II is also possible.
+- The notes on kissing the head, the freedman and the damp grain rest on general knowledge; no source was opened. Old glossary entries were read in shortened form.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

@@ -454,3 +454,8 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | ruadderg | blood-red | blood-red |
 | dásachtach | frenzied | frenzied |
 | oenmuntind, thuidmechtaid, bláriud, threbnaid, dírna, cruimmthir, rigthi, luirg, ruitte, inchoisc, fachaslái (unknown or uncertain, 060) | as in the Irish | left in Irish |
+| Tainic buiden ele isin telaigh i Slemain Midi (later copies, 061) | came a-company other into-the hill in Slemain of-Meath | another company came on to the hill in Slemain of Meath |
+| Cia sud; Ro fetar-sa sin (later copies) | who that-yonder; I-know that | Who is that yonder; I know that |
+| dét, colg dét (of a sword) | of-tooth | tooth-hilted |
+| iallacranna; aráidi; ferbolg | sandals; cloaks; bag (sheath, of a sword) | sandals; cloaks; bag (sheath) |
+| uainecda, faol, morglindidhe, airdcenn, treabarda, brefecha, temerdha, engacha, fetha, daimthinn (unknown or uncertain, 061) | as in the Irish | left in Irish |

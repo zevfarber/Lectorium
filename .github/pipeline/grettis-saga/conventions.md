@@ -220,6 +220,15 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | sel | shieling | shieling |
 | tún | home-field | home field |
 | ójafnaðarmaðr | un-evenness-man | overbearing man |
+| Langafit, Reykir, Þóroddsstaðir, Bakki, Bǫðvarshólar, Borðeyrr, Fagrabrekka, Haukadalr, Skarð, Norðrárdalr, Búrfell, Tunga, Hrútafjarðarháls | left, in the nominative (the note explains) |
+| Þorbjǫrn øxnamegin | Þorbjǫrn Oxen-Might |
+| Þorbjǫrn ferðalangr | Þorbjǫrn Travel-Long |
+| Þóroddr drápustúfr | Þóroddr Poem-Stump |
+| Arnórr hýnefr | Arnórr Down-Nose |
+| Sleitu-Helgi | Sleitu-Helgi (left; the note explains) |
+| Þórhallr Vínlendingr | Þórhallr, the Vínlendingr (left; the note explains; Vindlendingr in chapter 14) |
+| hestaþing | horse-meeting | horse-fight |
+| tvímánuðr | two-month | tvímánuðr (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

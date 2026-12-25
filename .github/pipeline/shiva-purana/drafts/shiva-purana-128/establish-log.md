@@ -15,3 +15,6 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 - v. 21 °श्चतम् (for च तम्? or शतम्?); v. 53 दत्वा (one त). v. 26 a colon-like fleck after तव, not read; vv. 26, 27 a worn व like त्र.
 - v. 57 पार्वतीमी श्वराय: gap. Colophon: the ī of पार्वतीखण्डे is broken, only a dot-like rest.
 - Close: v. 21 यःस्त्रिया, v. 22 दानतःकिम्वा, v. 58 चन्द्रेस्वतनयान्विते.
+
+## Read again by the reviewer of the draft (25 Dec, UTC)
+The whole text compared with the leaves n0375 to n0378 on enlarged strips: no difference, text and pin unchanged. Enlarged further: vv. 20, 23, 24, 25, 36, 48, 55, 57. ब in vv. 25, 36, 48, 57 has the cross-stroke. v. 21 °श्चतम् is ca tam, not a misprint. v. 24 धृत्वा: the half त् is blotted at its left; compared with कृत्वा (v. 23) and तत्त्वं (v. 57) it is nearer to a single त्; not certain.

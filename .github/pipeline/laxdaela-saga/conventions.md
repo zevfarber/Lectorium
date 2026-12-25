@@ -97,6 +97,8 @@ Record: `../text-sources.json`.
 | Án enn hvíti, Án svarti | Án the White, Án the Black |
 | Beinir enn sterki | Beinir the Strong |
 | Hjarðarholt, Drafnarnes, Haugsgarðr | left; the note explains |
+| Hrýtlingar | Hrútr's-people (`l`); Hrútr and his people (`i`) |
+| Hákonarnautr / konungsnautr | Hákon's Gift / King's Gift (names of the ring and the sword) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -218,5 +220,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | geldneyti / kúneyti | dry-cattle / cows | dry cattle / cows |
 | orðheill | word-luck | words of good luck |
 | dysja | cairn-bury | bury under stones |
+| farmaðr | seafaring-trader | seafaring trader |
+| skilgetinn / eðliborinn | lawfully-begotten / lawfully-born | born in wedlock |
+| leiða til arfs | lead to inheritance | admit to the inheritance |
+| eyrir, aurar | ounce, ounces | ounce, ounces |
+| gipta | luck | good luck |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

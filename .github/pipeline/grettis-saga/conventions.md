@@ -295,6 +295,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | málfriðr | case-peace | truce from lawsuits |
 | málaferli | case-dealings | lawsuits |
 | vistaferli | lodging-matters | place to stay |
+| Óláfseyjar, Hvalshaushólmr, Hafraklettr, Titlingsstaðir, Hellishólar, Þorskafjǫrðr | left, in the nominative (the note explains) |
+| vetrvist | winter-lodging | winter lodging |
+| vika (at sea) | sea-mile | sea-mile |
+| hár | thole | thole |
+| fyrirrúm | fore-room | amidships (note once) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

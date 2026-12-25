@@ -12,3 +12,4 @@
 - 2026-12-24 · prose-edda-16, 89.17: a question with a full stop, and prose-edda-18, 106.22: fenrir with a small f, both kept as printed. Decided, nothing waits.
 - 2026-12-24 · prose-edda-19 to 24: misprints corrected: 109.4 met → með, 111.18 Asgarð → Ásgarð, 112.10 hlœgia → hlœgja, 137.6 Asgarði → Ásgarði, 137.25 að → at; 150.23 mugðu → mýgðu by the edition’s own list. Each unit’s note will say so. Decided, nothing waits.
 - 2026-12-24 · prose-edda-19, 113.3 munntal and 113.4 eða í, 21, 120.27 faðmbyggvi, 24, 144.27 illr: worn print, read by the traces and the sense; not certain from the print alone. Decided, nothing waits.
+- 2026-12-25 · prose-edda-25: corrected: 153.12 glamma → glammi and 157.13 halti → balti by the edition’s own list; misprints 153.17 tifum → tívum, 157.28 Ssvá em → Svá sem, 158.14 dyrri → dýrri. Each unit’s note will say so. Decided, nothing waits.

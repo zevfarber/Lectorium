@@ -28,11 +28,11 @@
 | prose-edda-22 | Kennings for Thor and the other gods | pp. 128–136 | published |
 | prose-edda-23 | Thor’s duel with Hrungnir | pp. 136–143 | published |
 | prose-edda-24 | Thor’s journey to Geirröðr, and Þórsdrápa | pp. 143–152 | established |
-| prose-edda-25 |  | pp. 153–162 | todo |
-| prose-edda-26 |  | pp. 163–169 | todo |
-| prose-edda-27 |  | pp. 170–175 | todo |
-| prose-edda-28 |  | pp. 176–181 | todo |
-| prose-edda-29 |  | pp. 182–187 | todo |
+| prose-edda-25 | Iðunn’s abduction in Haustlöng, and kennings for the world | pp. 152–163 | established |
+| prose-edda-26 | Kennings for gold, and how the gods’ treasures were made | pp. 163–171 | established |
+| prose-edda-27 | Freyja’s tears and the otter’s ransom | pp. 171–176 | established |
+| prose-edda-28 | Fáfnir’s gold, Sigurðr and Brynhildr | pp. 176–183 | established |
+| prose-edda-29 | Guðrún’s revenge and the fall of her sons | pp. 183–188 | established |
 | prose-edda-30 |  | pp. 188–197 | todo |
 | prose-edda-31 |  | pp. 198–204 | todo |
 | prose-edda-32 |  | pp. 205–214 | todo |

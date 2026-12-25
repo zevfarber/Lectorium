@@ -5833,3 +5833,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older entries mostly in shortened form. Two words (تبرء, علتك) keep the entries made for Night 582. No outside source was opened.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 584 (P1745L01–P1748L12, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by a second, who wrote a translation of their own first; then read through once by the publisher, who changed nothing.
+- The second helper looked at pp. 136–139 whole; the publisher saw only five lines, enlarged in both copies: P1745L21, P1746L11, P1746L16, P1746L21, P1747L14. The rest of the text rests on the archive.
+- CORRECTION to the list of likely misprints under pp. 1740–1747: P1746L11 هووا ياها is not a misprint. It has every letter of هو واياها and is only divided wrongly, so its spacing stays as printed, with a note, and there is no entry in emend.json.
+- Corrected and noted, each seen in both copies: P1745L21 الي (الى), P1746L21 علي (على, a blurred mark below).
+- Kept as printed: P1746L16 وتعالى, the command to a woman without the dots of its last letter, noted; P1747L14 وتتغدى, the last letter blotted.
+- The publisher read the new glossary entries and the ten extensions; older entries were read by the second helper, in shortened form. No outside source was opened.
+- The part label is ours. No advisory: nothing is skipped, and the persons of the tale are adults.
+- Nothing waits on the owner.

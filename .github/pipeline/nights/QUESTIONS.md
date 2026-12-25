@@ -5591,3 +5591,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not confirmed: that Sindbad of the Land's apology refers to his verses in Night 537 (our reading; the note says ‘it seems’). بدمشق الشام is pointed -a, as in most earlier nights; some have -i.
 - No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1778–1785 (pp. 1756–1763, vol. 3 pp. 147–154, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 24 places differed. A third helper settled them on enlarged crops of our scan beside the Toronto copy, with the archive's spelling where only spacing or the seat of a hamza was in question, and looked at five more words that both readers had marked as unsure. The rest of the text, on which the two agreed, was not read a third time.
+- The first reading was changed in nine places. Closed up in both copies: P1756L06 فيهافقال, P1756L19 متقابلةوقاعات, P1758L15 واذابه, P1758L18 وطاربه, P1760L19 واذاهي, P1761L17 وطاربه. Hamza as elsewhere in the archive: P1758L16 شاطئ, P1758L17 الشاطئ. Dots: P1762L05 اخذة (two dots run together over the last letter; اخذه is meant).
+- The first reading stands in the other fifteen: P1758L16 علي (two dots and the small alif in both copies; على is meant), P1761L13 لولا (printed with a gap), and thirteen where يا, ما or لا stands close to the next word and is written apart.
+- Likely misprints, kept as printed: P1757L21 الضباح (الصباح); P1762L07 ودفنو (ودفنوه); P1763L10 ضار (صار); P1763L14 هذة (هذه); P1763L19 تأخد (تأخذ).
+- Still open (the reading given is the better one, not a certain one):
+  - P1757L17 فاني, P1762L02 فاكثر, P1763L20 فرمت: the dot over the first letter is wide or has a spur in both copies and could be the two dots of ق; ف is what the sense wants.
+  - P1758L19 اتي: the mark below the tail is run together in both copies, read as two dots (اتى is meant).
+  - P1761L04 بين: the dot of the last letter is missing in both copies; written with it.
+- P1760L17: a stray mark like a sukun between two words in both copies is left out (seen by the first reader).
+- Other words closed up in print stay joined, as P1756L07 اريدان, P1758L02 السعيدان, P1758L03 احذران, P1758L10 تذكرما, P1758L12 وانظراي, P1759L20 برزمن, P1760L14 اوراجل, P1761L20 العسكرامامه, P1763L15 ذكرلها.
+- The signature at the foot of p. 1762 (ف) is not transcribed.
+- Nothing waits on the owner.

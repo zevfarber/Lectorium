@@ -45,6 +45,7 @@ Part 19: Ægir (also Hlér) and Bragi are the speakers of Skáldskaparmál; Hlé
 Part 20: Kvasir, Fjalarr, Galarr, Gillingr, Suttungr, Gunnlöð, Baugi, Bölverkr, Óðrerir (here the kettle), Són, Boðn, Hnitbjörg and the auger Rati stay in Norse. Suttunga-mjöðr is Suttungr's mead. Kenning stays as a word; names in -týr are “Týr of …” in `i`, where the note says that týr there means “god”. The story is told in the past in `i`.
 Part 21: the poets stay in Norse, with their by-names (Arnórr jarlaskáld, Eyvindr skáldaspillir, Einarr skálaglamm, Þorvaldr blönduskáld; Hávarðr halti is Hávarðr the Lame). Odin's names stay (Alföðr, Hangatýr, Farmatýr, Sigtýr, Gautatýr, Hroptatýr, Hertýr, Valgautr, Þriði, Yggr, Hroptr, Hárr, Rögnir, Þundr, Viðurr, Grímnir, Aldaföðr), but Hangagoð is the God of the Hanged, Hrafnáss the Raven God, Hrafnfreistuðr the Raven-Tester. Skaldic verse: `l` line by line in the printed order, `i` in plain prose, the note gives the prose order and the kennings; verses in simple metres are set line by line in `i` too. Svá kvað X: “So spoke X” (`l`), “X said” (`i`).
 Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before; Magni, Móði, Þrúðr, Vingnir and Hlóra, the giants and giantesses (Hrungnir, Geirröðr, Þrívaldi, Leikn, Starkeðr, Gjálp, Keila, Kjallandi, Lútr, Leiði, Búseyra, Hengjankjapta, Svívör), Vimur, Geirröðargarðar, Vágasker, Singasteinn, Vindlér, Vánargandr stay, and the poets with their by-names (Ölvir hnúfa, Eysteinn Valdason, Gamli, Þorbjörn dísar-skáld, Vetrliði, Þórðr Sjáreksson). Lists of names: genitives with “of” in `i`; compounds in -áss are “the … god” (`l` “…-Áss”). Fenrisúlfr as before (the Fenris-wolf / the wolf Fenrir), Úlfr alone the Wolf. Goðrún is so spelt here.
+Part 23: Thor, Odin, Sleipnir, Valhalla, Asgard as before; Hrungnir, Gullfaxi, Mökkurkálfi, Járnsaxa, Gróa, Aurvandill (hinn frœkni: the Bold), Haustlöng, Meili, Haki, Svölnir, Beli, Geitir, Einriði, Þórleifr stay; Grjótúnagarðar stays (Grjótún in the stanzas). Aurvandils-tá is Aurvandill's Toe, Hrungnishjarta “Hrungnir's heart”. Jörð and Grund as Thor's mother are Earth and Ground. Ása-Þórr is Thor of the Æsir. The story is told in the past in `i`; the meaning of a kenning stands beside its picture.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -283,3 +284,18 @@ Part 22: Thor, Odin, Earth, Hel, Midgard Serpent, Sif in English form as before;
 | hefniáss | avenging-Áss | avenger |
 | föðurtoptir | father's-homesteads | his father's home |
 | ráðbani | contriver-of-the-death | the one who planned the death |
+| ofrmæli, ofryrði | big-talk, over-words | boasting |
+| stórfetaðr | long-striding | with a long stride |
+| ásmóðr | god's-rage | divine rage |
+| hundvíss | hound-wise | cunning (note) |
+| hólmganga | island-going | duel (note) |
+| hólmstefna | island-meeting | duel |
+| einvígi | single-combat | single combat |
+| níðingsskapr | villainy | coward's crime (note) |
+| ristubragð | carved-figure | carved sign |
+| jartegn | proof | proof |
+| ljósta í hel | strike into Hel | strike dead |
+| mágr (Thor and Ullr) | kinsman | stepfather (note: kinsman by marriage) |
+| bönd (gods) | gods | gods (note: bonds) |
+| dísir | ladies | ladies (note) |
+| yrkja, hafa ort | make verse | make verse |

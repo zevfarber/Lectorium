@@ -18,3 +18,6 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 - v. 7 °मानापिऽनाबुधत् (avagraha after पि); v. 28 हिमागस्य; vv. 35, 36 ब्राह्म° (for बाह्य°?); v. 53 त्वा; v. 61 त्वमप्येव. v. 19 वाक्यम स्माकं: gap. v. 31 the virāma of °सुन्दरम् is worn.
 - v. 25 the sign over च्छा is the footnote number 1; the footnote: दातुमिति शेषः ("supply: to give").
 - Close: v. 25 स्वांसुतामहम्, v. 33 सत्यसारंहितकरं, v. 63 नृपश्चसः.
+
+## Read again by the reviewer (25 Dec 2026)
+- The whole text was compared with n0369 to n0373 on strips: no difference. Enlarged: v. 7 °नाबुधत्, v. 17 इत्युक्त्वा (the joined क्त्वा with the closed ring; compared with क्त in vv. 1 and 31), v. 31 सुबुद्धिर्वक्ति, v. 35 ब्राह्म°. The gap in v. 52 देव प्रार्थितेन and the join in v. 48 यास्यत्यदास्यसि are as printed.

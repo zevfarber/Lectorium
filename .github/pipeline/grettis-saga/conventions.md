@@ -280,6 +280,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | fjaðraspjót | feather-spear | feather-spear |
 | sykn (noun, = sykna) | acquittal | being cleared |
 | leggja fé til hǫfuðs (+ dat.) | lay money to the head of | put a price on the head of |
+| Þingnes, Bakki (in Borgarfjǫrðr), Vellir, Bœr, Flókadalsá, Kálfanes, Kroppr, Deildartunga | left, in the nominative (the note explains) |
+| Sǫðulkolla | Sǫðulkolla (a mare; left, the note explains) |
+| Sǫðulkolluvísur | Sǫðulkolla-verses | the Sǫðulkolla verses |
+| kufl | cowl | cowl |
+| túnannir | home-field-work | work on the home field |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

@@ -38,3 +38,4 @@
 - 2026-12-25 · laxdaela-saga-027 · published · 33 units; drafted by one helper, reviewed by another in two passes against pp. 97–99; 53 new glossary forms; one LEXICON entry (óharðfœrliga)
 - 2026-12-25 · laxdaela-saga-028 · published · 49 units; drafted by one helper, reviewed by another in two passes against pp. 99–102; 85 new glossary forms; three LEXICON entries (skálmarfirði, samfǫr, vingjarnliga)
 - 2026-12-25 · laxdaela-saga-029 · published · 52 units; drafted by one helper, reviewed by another in two passes against pp. 102–105; 96 new glossary forms; no LEXICON entry; the note at 103.19 gives the print's reading
+- 2026-12-25 · laxdaela-saga-030 · published · 33 units; drafted by one helper, reviewed by another in two passes against pp. 105–107; 63 new glossary forms; one LEXICON entry (barnfóstr); the sense of slæz (107.3) not confirmed (QUESTIONS.md)

@@ -135,6 +135,8 @@ Record: `../text-sources.json`.
 | Hólsmenn, Laugamenn | the Hóll-men, the Laugar-men (`l`); the people of Hóll, of Laugar (`i`) |
 | Sælingsdalsheiðr, Tjaldanes | left; the note explains |
 | Kjalarey, Skjaldarey, Haugsnes | left (notes: “keel island”, “shield island”, “mound headland”) |
+| Þórðr kǫttr | Þórðr Cat |
+| Dalaheiðr, Leiðólfsstaðir | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -298,5 +300,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | skóggangr | outlawry | outlawry (note: full outlawry) |
 | seiðhjallr | seiðr-platform | platform for sorcery |
 | galdrar | spells | spells |
+| ólífismaðr | not-life-man | one who does not deserve to live |
+| barnfóstr | child-fostering | fostering of a child |
+| stóðhross | stud-horse | stud horse |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

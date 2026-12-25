@@ -93,6 +93,7 @@ Record: `../text-sources.json`.
 | Dyflinn | Dublin |
 | Hrútafjǫrðr, Borg, Borgarfjǫrðr | left; the note explains |
 | Mýramenn | the Mýramenn (left; the note explains) |
+| Borgfirðingar | the Borgarfjǫrðr-men (`l`); the men of Borgarfjǫrðr (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -207,5 +208,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ráðakostr | position | position |
 | mægðir | in-lawship | marriage tie |
 | tjalda búð | tent a booth | roof a booth |
+| pallr | dais | dais (note once) |
+| Mýrkjartansnautr | Mýrkjartan's-gift | (the sword) that had been Mýrkjartan's |
+| festar | betrothal | betrothal |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

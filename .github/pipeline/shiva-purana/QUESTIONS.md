@@ -432,3 +432,7 @@
 - 2026-12-25 · shiva-purana-135 (Pārvatī 42): v. 3 भक्त्युद्रुत° kept as printed; v. 24 °युग्घिम° on a squeezed line, घ by sense, a dot over म taken as a fleck (not certain).
 - 2026-12-25 · shiva-purana-136 (Pārvatī 43): v. 7 an avagraha before सामान्यं is written by hand and left out; v. 21 ततोऽषि (for ततोऽपि), v. 45 रुद्रोऽद्भुतोतिकारकः, v. 49 इत्युक्त्वा (for इत्युक्ता?) kept as printed.
 - 2026-12-25 · shiva-purana-137 (Pārvatī 44): v. 65 गरन्तीव्रं read from a broken ी (not certain); v. 1 लब्धा, v. 18 गृहन्तु, v. 31 दत्तावाञ्, v. 33 समुद्यतः, v. 37 इत्युक्त्वा तैस्, v. 38 °घातयिऽष्येहं and शंकरायतांम्, v. 60 कर्णणा, v. 69 गुहं, v. 83 पिलप्य, v. 87 °सयुंता, v. 100 °बुद्धा kept as printed; v. 43 the footnote is read partly by sense.
+- 2026-12-25 · shiva-purana-138 (Pārvatī 45): speaker line बह्मोवाच and v. 18 गायन्तोप्यग्र तस्तस्य (gap) kept as printed.
+- 2026-12-25 · shiva-purana-139 (Pārvatī 46): v. 26 °स्सार्द्धं read from a broken sign (not certain); v. 9 सर्वस्व°, the second व worn (very likely); v. 7 °शौचेनांतुलेन, v. 18 देवीमूचुः, v. 22 परपुच्छां, v. 32 सत्याकृतिं kept as printed.
+- 2026-12-25 · shiva-purana-140 (Pārvatī 47): v. 32 तथैवं (for तथैव), v. 2 विवेशान्तर्गृहं, v. 6 विलसन्त्याधिकं, v. 8 शुशुभेति, v. 49 °स्समाध्रे° (a syllable short) kept as printed; v. 12 a flat mark over स taken as a fleck.
+- 2026-12-25 · shiva-purana-141 (Pārvatī 48): v. 9 °यक्षणगण°, v. 28 सत्त्यं, v. 31 एतच्छ्रुत्त्वा and गिरिश्वरः, v. 42 कोदादिति kept as printed.

@@ -141,10 +141,10 @@
 | shiva-purana-135 |  |  | established |
 | shiva-purana-136 |  |  | established |
 | shiva-purana-137 |  |  | established |
-| shiva-purana-138 |  |  | todo |
-| shiva-purana-139 |  |  | todo |
-| shiva-purana-140 |  |  | todo |
-| shiva-purana-141 |  |  | todo |
+| shiva-purana-138 |  |  | established |
+| shiva-purana-139 |  |  | established |
+| shiva-purana-140 |  |  | established |
+| shiva-purana-141 |  |  | established |
 | shiva-purana-142 |  |  | todo |
 | shiva-purana-143 |  |  | todo |
 | shiva-purana-144 |  |  | todo |

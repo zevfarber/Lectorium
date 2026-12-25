@@ -99,6 +99,9 @@ Record: `../text-sources.json`.
 | Hjarðarholt, Drafnarnes, Haugsgarðr | left; the note explains |
 | Hrýtlingar | Hrútr's-people (`l`); Hrútr and his people (`i`) |
 | Hákonarnautr / konungsnautr | Hákon's Gift / King's Gift (names of the ring and the sword) |
+| Hjaltasynir | the sons of Hjalti |
+| Kjartan | Kjartan (note: from Mýrkjartan) |
+| Saurbœr, Tunga | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -225,5 +228,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | leiða til arfs | lead to inheritance | admit to the inheritance |
 | eyrir, aurar | ounce, ounces | ounce, ounces |
 | gipta | luck | good luck |
+| lǫgberg | law-rock | the Law Rock |
+| goðorðsmaðr | goðorð-man | (one) who holds a goðorð |
+| virðingamaðr | man-of-honour | man of rank |
+| íþróttir | accomplishments | skills |
+| fóstbróðir | foster-brother | foster-brother |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -27,3 +27,4 @@
 - 2026-12-25 · laxdaela-saga-018 · published · 63 units; drafted by one helper, reviewed by another in two passes against pp. 65–68; 85 new glossary forms; one LEXICON entry (borgfirðingar)
 - 2026-12-25 · laxdaela-saga-019 · published · 78 units; drafted by one helper, reviewed by another in two passes against pp. 68–72; 139 new glossary forms; no LEXICON entry; the notes at 72.1 and 72.20 open with the print's reading
 - 2026-12-25 · laxdaela-saga-020 · published · 68 units; drafted by one helper, reviewed by another in two passes against pp. 72–76; 109 new glossary forms; two LEXICON entries (breiðfirzkrar, kyngóð); the notes at 72.22 and 75.20 open with the print's reading
+- 2026-12-25 · laxdaela-saga-021 · published · 64 units; drafted by one helper, reviewed by another in two passes against pp. 77–80; 113 new glossary forms; two LEXICON entries (jafngamlir, allfám)

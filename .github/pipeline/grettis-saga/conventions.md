@@ -215,6 +215,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | sýkn | free | free (of outlawry) |
 | lǫgmaðr (= lǫgsǫgumaðr) | law-man | lawspeaker |
 | einhleypingr | single-runner | man without a home of his own |
+| Skagafjǫrðr, Ásbjarnarnes | left, in the nominative (the note explains) |
+| skyr, skyrkyllir | skyr, skyr-bag | skyr, skyr-bag (note once) |
+| sel | shieling | shieling |
+| tún | home-field | home field |
+| ójafnaðarmaðr | un-evenness-man | overbearing man |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |
 | dysja | cover with stones | bury under stones |

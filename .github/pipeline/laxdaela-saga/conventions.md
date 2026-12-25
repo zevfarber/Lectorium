@@ -138,6 +138,7 @@ Record: `../text-sources.json`.
 | Þórðr kǫttr | Þórðr Cat |
 | Dalaheiðr, Leiðólfsstaðir | left; the note explains |
 | Eldgrímsstaðir, Grímsdalr, Eldgrímsholt | left; the note explains |
+| Haukadalr, Skrattavarði | left; the note explains |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -307,5 +308,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | bryntroll | mail-troll | halberd (note once) |
 | seiðr | seiðr | sorcery (note: a kind of magic worked with chanting) |
 | lítilmenni | little-man | man of no account |
+| dys | stone-heap | heap of stones (over a body) |
+| mæla um, atkvæði | speak about, utterance | lay a curse, curse |
+| missari (pl.) | half-years | year |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

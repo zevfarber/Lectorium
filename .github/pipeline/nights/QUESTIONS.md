@@ -5650,3 +5650,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1702L04 lacks ايها: not supplied, noted. P1705L01 سائرين after a nominative subject is kept without a note.
 - No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1794–1801 (pp. 1772–1779, vol. 3 pp. 163–170, archived 2026-12-25, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 8 places differed. A third helper settled them on enlarged crops of our scan beside the Toronto copy, and looked in the same way at a few words marked as unsure or unusual (named below). The rest of the text, on which the two agreed, was not read a third time; the separate final ه was enlarged by the two readers, not again by the third.
+- Settled for the first reader: P1773L14 علي before رأس القاضي and P1779L06 الي before الميدان (dots under the last letter in both copies; على and الى are meant); P1777L13 الملكان, closed up in both copies (الملك ان); P1776L15 واحرسيه (see below).
+- Settled for the second reader, all closed up in both copies: P1774L10 رجالاتئنّ (رجالا تئنّ), P1778L09 مامعك (ما معك), P1779L11 مالم (ما لم).
+- One from both: P1775L11 كّبرْلي, closed up as the second reader has it, the shadda standing over the ك as the first has it (كبّر لي is meant).
+- Still open (the reading given is the better one, not a certain one):
+  - P1776L15 واحرسيه: the letter after the ر shows teeth with a short flat bar over them in both copies, and ours has a speck above. It is not the round loop of this type's ص (compare P1776L18 تصلي). The sense asks for واحرصي عليه or واحرسيه, "guard it".
+  - P1772L15 البسته: a small dot stands above the last letter in both copies; ة has two, so ه is kept.
+- P1772L10 قالت was marked as unsure for a low ل; it is clear in our scan.
+- Likely misprints, kept as printed: P1772L04 الثالثه (الثالثة); P1773L02 ففتحه (ففتحته; so in both copies); P1774L14 السارسة (السادسة); P1775L12 ضرف (ظرف; so in both copies); P1776L11 زاهذة (زاهدة); P1776L18 واخد (واخذ; so in both copies). In P1775L03 فارسل منهم a كل may be missing before منهم; both copies have it so.
+- The misprint P1774L14 السارسة stands in the label of Night 596, so `nights_index.py` prints "ordinal not understood" for that night. No label is missing: 595, 596 and 597 follow one another (P1772L09, P1774L14, P1777L06).
+- Other words closed up in print stay joined: P1772L17 احدان, P1773L18 النجاسةفرفع, P1774L15 السعيدان, P1775L13 ارادان, P1777L07 السعيدان, P1778L22 يريدان, P1779L21 وارادان.
+- The signature at the foot of p. 1778 (ك) is not transcribed.
+- Nothing waits on the owner.

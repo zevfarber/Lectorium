@@ -6041,3 +6041,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on ghaḍā wood, on clearing the road (a saying of the Prophet) and on lapis lazuli rest on general knowledge.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 600 (P1786L12–P1788L22, prepared 2026-12-25, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 15 points were all applied.
+- Misprints corrected (emend.json, 2): P1788L21 منرل (منزل), P1788L22 المباج (المباح). Both were seen enlarged in our scan; the notes to pp. 1788–1795 above record the Toronto copy.
+- Not certain, kept as printed and noted: P1788L09 لا تحمل, said to a girl (لا تحملي is the rule); P1788L01 فانكرت منها, taken as 'she would not own to anything'; P1788L12 يحتجن (feminine plural) beside انتظارهما (dual).
+- No dictionary was opened. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

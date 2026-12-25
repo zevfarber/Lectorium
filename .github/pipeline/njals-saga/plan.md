@@ -83,12 +83,12 @@
 | njals-saga-077 | The search for Flosi | chapter 131, pp. 309–311 | published |
 | njals-saga-078 | The bones are brought to the church | chapter 132, pp. 311–316 | established |
 | njals-saga-079 | Flosi’s dream | chapter 133, pp. 316–318 | established |
-| njals-saga-080 |  | chapter 134, pp. 318–324 | todo |
-| njals-saga-081 |  | chapter 135, pp. 324–329 | todo |
-| njals-saga-082 |  | chapters 136–137, pp. 329–333 | todo |
-| njals-saga-083 |  | chapter 138 (part 1 of 2), pp. 333–336 | todo |
-| njals-saga-084 |  | chapter 138 (part 2 of 2), pp. 336–339 | todo |
-| njals-saga-085 |  | chapter 139, pp. 339–343 | todo |
+| njals-saga-080 | Flosi’s journey to the East Fjords | chapter 134, pp. 318–324 | established |
+| njals-saga-081 | Mǫrðr takes up the case | chapter 135, pp. 324–329 | established |
+| njals-saga-082 | Flosi at Tunga | chapters 136–137, pp. 329–333 | established |
+| njals-saga-083 | Flosi looks for a lawyer | chapter 138 (part 1 of 2), pp. 333–336 | established |
+| njals-saga-084 | Eyjólfr and the gold ring | chapter 138 (part 2 of 2), pp. 337–339 | established |
+| njals-saga-085 | Ásgrímr asks for support | chapter 139, pp. 339–343 | established |
 | njals-saga-086 |  | chapters 140–141, pp. 343–348 | todo |
 | njals-saga-087 |  | chapter 142 (part 1 of 3), pp. 348–352 | todo |
 | njals-saga-088 |  | chapter 142 (part 2 of 3), pp. 352–355 | todo |

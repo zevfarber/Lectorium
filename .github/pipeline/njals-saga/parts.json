@@ -1568,8 +1568,11 @@
    ],
    "file": "njals-saga-080.json",
    "establish": true,
-   "status": "todo",
-   "after": "lokit er þessum málum.”"
+   "status": "established",
+   "after": "lokit er þessum málum.”",
+   "name": "Flosi’s journey to the East Fjords",
+   "closing": "ok sumarit allt til þings framan.",
+   "sha256": "8f8a6e41b95a47a9f08df3a8a64d3976ef4a6511164c22a4b06e6f16e4bf0054"
   },
   {
    "id": "njals-saga-081",
@@ -1584,7 +1587,11 @@
    ],
    "file": "njals-saga-081.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Mǫrðr takes up the case",
+   "closing": "ok tjǫlduðu búðir ok bjogguz vel um.",
+   "after": "ok sumarit allt til þings framan.",
+   "sha256": "6477f1b9eac3881db788e6725df5dd0f5d4ec02fa1218e89d4e94202da4c5bc4"
   },
   {
    "id": "njals-saga-082",
@@ -1600,7 +1607,11 @@
    ],
    "file": "njals-saga-082.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi at Tunga",
+   "closing": "svá at menn mynði.",
+   "after": "ok tjǫlduðu búðir ok bjogguz vel um.",
+   "sha256": "97f48173f7ec1da89b90ccad6592f27342b8fc86fd3d337457793e6478c7cfaa"
   },
   {
    "id": "njals-saga-083",
@@ -1615,20 +1626,28 @@
    ],
    "file": "njals-saga-083.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Flosi looks for a lawyer",
+   "closing": "ofan af enni øfri gjánni.",
+   "after": "svá at menn mynði.",
+   "sha256": "d1acd7bb01195add857d84561bc6f64277f98149e5d2b5d8dc8791a5195db96e"
   },
   {
    "id": "njals-saga-084",
    "seq": 84,
-   "pages": "336–339",
-   "cite": "chapter 138 (part 2 of 2), pp. 336–339",
+   "pages": "337–339",
+   "cite": "chapter 138 (part 2 of 2), pp. 337–339",
    "words": 783,
    "starts": "right after the previous part, at the next numbered sentence of chapter 138 (about p. 336)",
    "ends": "at the end of chapter 138, just before chapter 139 on p. 339",
    "chapters": [],
    "file": "njals-saga-084.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Eyjólfr and the gold ring",
+   "closing": "Gekk Eyjólfr þá til búðar sinnar.",
+   "after": "ofan af enni øfri gjánni.",
+   "sha256": "bb2a74d8fef54b1cc1fe9b3741d03a1b17c635f0f7ebeb23ca022a45a6c90393"
   },
   {
    "id": "njals-saga-085",
@@ -1643,7 +1662,11 @@
    ],
    "file": "njals-saga-085.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Ásgrímr asks for support",
+   "closing": "Fóru þeir þá þangat.",
+   "after": "Gekk Eyjólfr þá til búðar sinnar.",
+   "sha256": "d851e4eca05727f3342a33b86b9258e97dd651c65883315923de655263d9ffe7"
   },
   {
    "id": "njals-saga-086",
@@ -1659,7 +1682,8 @@
    ],
    "file": "njals-saga-086.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Fóru þeir þá þangat."
   },
   {
    "id": "njals-saga-087",

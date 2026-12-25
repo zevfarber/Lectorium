@@ -443,3 +443,7 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | cur lám for debaid / ugra | a-putting of-hands on strife / conflict | a laying of hands to a quarrel / conflict |
 | fethana; fonasca | windings; bands | windings; bands |
 | bhaloss, manáisech, caiclámach, bhachuaslae, threbraid (of clothes; uncertain) | as in the Irish | left in Irish |
+| cetherlethan (uncertain); sond catha | four-broad; a-stake of-battle | foursquare; a stake set up for battle |
+| tailc ocus tarbech forrópartatar / forḟópartatar | strongly and stormily they-attacked | with strength and storm they fell upon |
+| fodb (cutting tool) | a-fodb (a-tool in 042) | an axe |
+| anisc, forlomma, galiud, i fadi, brainech, dubartacha, hitte / itte, cuncan (unknown or damaged, 059) | as in the Irish | left in Irish |

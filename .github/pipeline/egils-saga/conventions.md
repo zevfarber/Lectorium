@@ -152,6 +152,12 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Aþgils, Aþalsteinn (in verse) | as in the Norse; note: Aðils, Aðalsteinn |
 | Naðr (Egill’s sword), Vína (the river) | `l` and `i` Adder; Vína |
 | Þundr, Hǫþr, Ella (in verse) | as in the Norse; explained in the note |
+| Bergǫnundr, Ǫnundr | Bergǫnundr, Ǫnundr (one man) |
+| Gunnhildr, daughter of Bjǫrn hǫlðr | Gunnhildr (note: not the queen) |
+| Þorfinnr / Þorfiðr strangi | Þorfinnr / Þorfiðr the Hard (one man) |
+| Langárfors, Langá, Álptá, Þverárhlíð, Hólmr | as in the Norse nominative |
+| Bersi goðlauss, Bjǫrn Hitdœlakappi, Illugi svarti, Þuríðr dylla | Bersi the Godless, Bjǫrn, Champion of the Hitdœlir, Illugi the Black, Þuríðr Dylla |
+| Gulaþing | the Gulaþing |
 | Langr, Naðr (swords) | Langr, Naðr (notes: “Long”, “Adder”) |
 | Jarlsnes, Valland | as in the Norse (note: France) |
 | Ǫlvir (Þórir's steward) | Ǫlvir |
@@ -394,6 +400,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | drápa, stef | drápa, refrain | drápa, refrain (note) |
 | bragarlaun | poem-reward | reward for the poem |
 | staðfesta | a fixed home | make one’s home |
+| mansǫngr | love-song | love verses |
+| hefja bónorð | raise a proposal | make a proposal of marriage |
+| fjárheimta | property-claim | claim to property |
+| þýborinn, ambátt | slave-born, slave-woman | slave-born, slave |
+| skjóta máli til | shoot a matter to | refer to |
 | fylking | battle-line | (battle) line |
 | brjóst (fylkingar) | breast | the front of the line |
 | brynþvari | mail-borer | mail-borer (note) |

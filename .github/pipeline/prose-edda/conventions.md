@@ -63,6 +63,7 @@ Part 37: the sons of Hálfdan the Old (Þengill, Ræsir, Gramr, Gylfi, Hilmir, J
 Part 38: the lists of names for troops, kinsmen, friends, enemies, women and the mind keep the Norse words in `l` and `i`, explained in the notes; the parts of the body are in English where they are simply counted up (elbow, wrist, thigh …), and the pictures of the kennings are in English. viðkenning (printed viðrkenning once), sannkenning, fornafn stay as terms; ókendr, kenna við and nýgörving as in the table (‘new making’ in `i`). Heimdallr stays.
 Part 39: the name-lists (nafnaþulur) stand line by line in `l` and `i`, every name kept in Norse in the nominative (Rýgr, Rifingafla, Bragi for the accusatives) and explained in the notes and the glossary as far as it can be; Thor, Odin, Frigg, Earth and Sun in English form as before. The words for women, men, kinsmen, battle and swords stay in Norse too; names of swords have small letters, as printed. ofljóst stays as a term, explained in its note. Geirrøðr is so printed here. Ítreks-jóð is “the child of Ítrekr”; Ölrøðar-nautr `l` Ölrøðr's-possession, `i` Ölrøðarnautr.
 Part 40: the name-lists as in part 39: line by line, the Norse words kept in the nominative and with small letters as printed; only the word that opens a list with a colon (Skjöldr:, Sær:) or as subject (Kýr heitir) is translated. gusissmíðis and Jólfs-smíði are “the work of Gusir”, “the work of Jólfr”; Dvalins-leika “the plaything of Dvalinn”; Fenna stays as printed (sense uncertain). The names of the heavens stay as in part 35; enn nezta, enn fjórða, enn sétta “the lowest, the fourth, the sixth”.
+Part 41 (Háttatal): the teacher and the pupil have no names; the dash between them stays at the end of the unit before. Hákun (so printed) is King Hákon in `about` and notes; Jarl Skúli. Elfr is “the Göta river” in `i`; Gandvík, Hamðir, Hlökk, Vindhlér, Mímr stay. The labels Rekit: and Stuðningar: are units of their own. The terms of verse are in the table of house renderings; sannkenning and tvíriðit stay in Norse.
 
 ## House renderings (runs add to this list)
 | Norse | `l` | `i` |
@@ -483,3 +484,23 @@ Part 40: the name-lists as in part 39: line by line, the Norse words kept in the
 | X er tvent, tvíkent | X is twofold, two-ways-named | X has two meanings |
 | á lesti | at last | last of all |
 | Hropts höttr | Hroptr's hat | Hroptr's hat (note: Odin's hat, the helmet) |
+| setning | setting | rule, what is laid down |
+| fyrirboðning | forbidding | what is forbidden |
+| málsgrein, hljóðsgrein | speech-distinction, sound-distinction | distinction of speech, of sound |
+| stafasetning | letter-setting | placing of letters |
+| samstafa, samstöfun | syllable | syllable |
+| vísuorð | verse-line | line |
+| orð (of verse) | word | line (note) |
+| fjórðungr | quarter | quarter (two lines) |
+| stafr (of sound) | stave | letter |
+| höfuðstafr | head-stave | head-stave |
+| stuðlar | props | props |
+| hljóðstafr, samhljóðandi | vowel, consonant | vowel, consonant |
+| hending | rhyme | rhyme |
+| skothending, aðalhending | skothending, aðalhending | skothending “half rhyme”, aðalhending “full rhyme” |
+| frumhending, viðrhending, oddhending, hluthending | the same | the same (notes) |
+| dróttkvæðr háttr | dróttkvætt verse-form | court metre |
+| kveðandi | the-sound-of-verse | sound of the verse |
+| tvíkent (of a kenning) | twofold-named | doubled |
+| stuðning | support | support |
+| nykrat | nykrat | nykrat (note: made like a water-horse) |

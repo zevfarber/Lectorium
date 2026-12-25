@@ -5738,3 +5738,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: P1803L21 الصباج (الصباح), which both readers saw in both copies; P1798L01 اشترى (باع may be meant), P1799L08 اعدائه, P1800L01 رجل فاسق, P1801L14 لم تعطيه are odd in sense or grammar; P1799L10 التاجر اقلع is printed التاجرا قلع, P1803L10 صاروا رجالا is printed صارو ارجالا, and P1800L12 اغرفي is printed اغر في, all written by sense.
 - The signature at the foot of p. 1802 (ن) is not transcribed.
 - Nothing waits on the owner.
+
+## Night 576 (P1717L19–P1720L22, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed by a second in one pass, who looked at the pages on our scan beside the archive. The publisher read the vocalised text, romanization, literal and free English, the notes, the new glossary entries (long ones shortened) and the fifteen extensions through once and changed nothing. The publisher did not compare every line with the scan again; of the older glossary entries only the eight that the assembler left unchanged and the extended ones were read.
+- Corrected and noted, each seen by the publisher in crops of our scan and the Toronto copy: P1718L14 عملت (علمت), P1718L20 ذو (ذوو), P1718L22 قدمو (قدموا), P1720L11 ابن (اين).
+- Kept as printed and noted; the publisher saw P1719L02 واعدلت and P1719L17 تَرَغَبُ in both copies, the others were seen by the reviewer: P1719L16 بَنِيَّ (translated as bunayya), P1720L12 اقرضهم.
+- Decided by the sense: the print does not say where Mūsā's speech ends (P1720L13); it is closed before اعلم ايها الواصل and the rest given to the dead girl, with a note. The vowels of her name, ترمز, are supplied. The proverb of ʿayn and athar and the note on the Amalekites are from the drafter's own knowledge. The Qurʾān places and Lane's translation were opened by the drafter, not again by the publisher.
+- The part title 'The Dead Girl and Her Tablet' is ours. No advisory: a dead body is described; nothing is skipped.
+- Nothing waits on the owner.

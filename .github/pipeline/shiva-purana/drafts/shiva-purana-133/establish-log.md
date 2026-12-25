@@ -15,3 +15,8 @@ Two independent readings on the strongest model, 2026-12-25 (UTC), compared by s
 ## Printed as it stands
 - v. 7 दुन्दुभोष्टाभिः; v. 19 यज्वाशश्; v. 24 °चतुषष्ट्या; v. 26 महोत्सवेः; v. 35 सुंभयावहा (full-size dot); v. 37 °सयुक्ता; v. 53 पत्नयो.
 - Gaps: v. 18 गणे शानो°, v. 38 बहुश स्तथा, v. 42 नाश येन्°, v. 49 °सोत्कण्ठ श्शिव°. Close: v. 3 स्वंस्वं, v. 17 °पिंगश्चकोकिलः, v. 49 बहवश्चाते, v. 50 वेतालाब्रह्म°, तथान्येप्रमथा°, v. 56 महेशोबहुशो°, colophon रुद्रसंहितायांतृतीये.
+
+## Read again while drafting (2026-12-25 UTC, by the drafter)
+- The whole text was compared once by eye with the leaves n0387 to n0390 on enlarged strips: no difference; pin unchanged.
+- v. 18 `चतुर्वक्त्रः`, zoomed again: three strokes at the left of the stem, so क्त्र.
+- v. 43 `°सिद्धाश्च`, zoomed again beside °सिद्धै° (v. 47), शुद्ध° (v. 54) and रुद्र° (v. 40): the tail runs down to the right as a straight stroke, as in द्ध; in द्र of रुद्र° it curls at the end. The left part is broken and a gap stands before it. Kept as a broken द्ध; likely, not certain.

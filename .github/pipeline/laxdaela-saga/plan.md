@@ -32,12 +32,12 @@
 | laxdaela-saga-026 | The fourth dream | chapter 33 (part 2 of 2), pp. 95–97 | published |
 | laxdaela-saga-027 | Þorvaldr of Garpsdalr | chapter 34, pp. 97–99 | established |
 | laxdaela-saga-028 | Kotkell and his household | chapter 35 (part 1 of 2), pp. 99–102 | established |
-| laxdaela-saga-029 |  | chapter 35 (part 2 of 2), pp. 102–105 | todo |
-| laxdaela-saga-030 |  | chapter 36, pp. 105–107 | todo |
-| laxdaela-saga-031 |  | chapter 37 (part 1 of 2), pp. 107–111 | todo |
-| laxdaela-saga-032 |  | chapter 37 (part 2 of 2), pp. 111–114 | todo |
-| laxdaela-saga-033 |  | chapters 38–39, pp. 114–118 | todo |
-| laxdaela-saga-034 |  | chapter 40 (part 1 of 3), pp. 118–121 | todo |
+| laxdaela-saga-029 | Auðr's ride | chapter 35 (part 2 of 2), pp. 102–105 | established |
+| laxdaela-saga-030 | The stud horses | chapter 36, pp. 105–107 | established |
+| laxdaela-saga-031 | Eldgrímr's errand | chapter 37 (part 1 of 2), pp. 107–111 | established |
+| laxdaela-saga-032 | Kári, son of Hrútr | chapter 37 (part 2 of 2), pp. 111–113 | established |
+| laxdaela-saga-033 | Stígandi | chapters 38–39, pp. 114–118 | established |
+| laxdaela-saga-034 | Kjartan and Kálfr | chapter 40 (part 1 of 3), pp. 118–121 | established |
 | laxdaela-saga-035 |  | chapter 40 (part 2 of 3), pp. 121–125 | todo |
 | laxdaela-saga-036 |  | chapter 40 (part 3 of 3), pp. 125–128 | todo |
 | laxdaela-saga-037 |  | chapter 41, pp. 128–132 | todo |

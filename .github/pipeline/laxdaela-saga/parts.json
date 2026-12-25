@@ -551,8 +551,11 @@
    "chapters": [],
    "file": "laxdaela-saga-029.json",
    "establish": true,
-   "status": "todo",
-   "after": "Smalasveinn gerði, sem hon bauð."
+   "status": "established",
+   "after": "Smalasveinn gerði, sem hon bauð.",
+   "name": "Auðr's ride",
+   "closing": "þar er síðan heitir Haugsnes.",
+   "sha256": "42b492cfdce7d205b6a1cba07eeb9508c092a51a7f311e414adcdaf1a8b186b2"
   },
   {
    "id": "laxdaela-saga-030",
@@ -567,7 +570,11 @@
    ],
    "file": "laxdaela-saga-030.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The stud horses",
+   "closing": "at raska kosti þeira fyrir Þorleiki.",
+   "after": "þar er síðan heitir Haugsnes.",
+   "sha256": "51428d29cac8d4a94d1fde5c54cb0a300b6e15111328680123b25c10f9a20c1b"
   },
   {
    "id": "laxdaela-saga-031",
@@ -576,26 +583,34 @@
    "cite": "chapter 37 (part 1 of 2), pp. 107–111",
    "words": 1001,
    "starts": "at the start of chapter 37 on p. 107",
-   "ends": "in the middle of chapter 37: at the end of the last numbered sentence that begins on p. 111 and closes a scene or speech (choose the best break near the foot of that page)",
+   "ends": "in the middle of chapter 37: at the end of the paragraph and of Hrútr's speech (111.22)",
    "chapters": [
     37
    ],
    "file": "laxdaela-saga-031.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Eldgrímr's errand",
+   "closing": "ok mun oss þá ekki til saka, ef svá er með farit.”",
+   "after": "at raska kosti þeira fyrir Þorleiki.",
+   "sha256": "bc6711febddfa490cfdb564fc341d9081dc7b5086de2d8596087b762bf2bad02"
   },
   {
    "id": "laxdaela-saga-032",
    "seq": 32,
-   "pages": "111–114",
-   "cite": "chapter 37 (part 2 of 2), pp. 111–114",
-   "words": 1001,
+   "pages": "111–113",
+   "cite": "chapter 37 (part 2 of 2), pp. 111–113",
+   "words": 536,
    "starts": "right after the previous part, at the next numbered sentence of chapter 37 (about p. 111)",
    "ends": "at the end of chapter 37, just before chapter 38 on p. 114",
    "chapters": [],
    "file": "laxdaela-saga-032.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kári, son of Hrútr",
+   "closing": "Ok sitja menn um kyrt þau missari.",
+   "after": "ok mun oss þá ekki til saka, ef svá er með farit.”",
+   "sha256": "e575e5d1ab3fe12f102551ce43380d0693c14cc68aba1d29d0ebd3b388ea04be"
   },
   {
    "id": "laxdaela-saga-033",
@@ -611,7 +626,11 @@
    ],
    "file": "laxdaela-saga-033.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Stígandi",
+   "closing": "Líða nú þau missari.",
+   "after": "Ok sitja menn um kyrt þau missari.",
+   "sha256": "add2340857ccd99798309f66c9e97fe6c0c8c93b7708433a188e4c7b794044d7"
   },
   {
    "id": "laxdaela-saga-034",
@@ -626,7 +645,11 @@
    ],
    "file": "laxdaela-saga-034.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Kjartan and Kálfr",
+   "closing": "eigi taka við sið þeim, er hann bauð.",
+   "after": "Líða nú þau missari.",
+   "sha256": "665913dc95d32cf0dd211306b190b597dcabebc3bb83c16ed83608be2fba142c"
   },
   {
    "id": "laxdaela-saga-035",
@@ -639,7 +662,8 @@
    "chapters": [],
    "file": "laxdaela-saga-035.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "eigi taka við sið þeim, er hann bauð."
   },
   {
    "id": "laxdaela-saga-036",

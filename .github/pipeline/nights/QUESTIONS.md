@@ -5957,3 +5957,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The new glossary entries were read; the older ones in shortened form, by the second helper. No dictionary was opened.
 - The part label is ours. No advisory: the crow's last saying is bawdy but plain, and nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 593 (P1767L05–P1769L17, prepared 2026-12-25, unattended)
+- Drafted by one helper; reviewed once, in one pass, by the publisher, another helper, who wrote a translation of their own from the archive's lines before opening the draft's English. No third reader.
+- No difference of sense was found. Changed: "handsome" to "elegant" (ظريفا), and four needless glossary extensions dropped.
+- The publisher looked at pp. 158–160 whole in our scan, not letter by letter against the archive, and at some fifteen lines in crops of both copies.
+- Corrected and noted, seen in both copies: P1767L15 وتحبها (ويحبها).
+- P1767L08 ونور: the last letter looks like د in both copies (ونود); kept as archived, still open, and the reader is not told. P1769L12 جاء: the hamza is large, like a small و, in both; kept. P1769L01 اليه (the second): there seem to be dots over the ه in our scan, none in the Toronto copy; the archive is right.
+- P1768L15–L16: the judge speaks of money the brother owes, though none was mentioned; not noted. P1769L09 رشقته is read with the woman as subject.
+- The Qurʾān words (12:28) were not looked up again; Night 582 quotes the same verse. The metre was scanned by ear. The new glossary entries were read; the older ones in shortened form. No dictionary was opened.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

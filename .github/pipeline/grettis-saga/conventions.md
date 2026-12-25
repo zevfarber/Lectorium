@@ -305,6 +305,15 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | gerðarmenn | arbitration-men | arbitrators |
 | skógarmaðr | forest-man | outlaw (note: a full outlaw) |
 | standaz á | stand on each other | be set off against each other |
+| Vermundr enn mjóvi | Vermundr the Slender | Vermundr the Slender |
+| Víga-Styrr | left (the note explains) |
+| Óláfr pái | Óláfr Peacock | Óláfr Peacock |
+| Þorbjǫrg en digra | Þorbjǫrg the Stout | Þorbjǫrg the Stout |
+| Þorskafjarðarheiðr, Langadalr, Vatnsfjǫrðr, Vatnsfjarðardalr, Laugaból, Gervidalr, Eyrr (on Ísafjǫrðr), Ísafjǫrðr | left, in the nominative (the note explains) |
+| Ísfirðingar | Ísafjǫrðr-men | men of Ísafjǫrðr |
+| Grettisfœrsla | left (note: ‘the moving of Grettir’) |
+| þingmenn | assembly-men | assembly-men (note: a chieftain's followers) |
+| lítilmenni | small-man | man of no account |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

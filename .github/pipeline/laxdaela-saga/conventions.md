@@ -123,6 +123,8 @@ Record: `../text-sources.json`.
 | Þórir sælingr | Þórir Sælingr (note: “the wealthy man”) |
 | Þorkell hvelpr | Þorkell Whelp |
 | Þórðr Ingunnarson | Þórðr Ingunn's-son (`l`); Þórðr Ingunnarson (`i`) |
+| Barðastrǫnd, Hagi, Þykkvaskógr | left; the note explains |
+| Sælingsdalslaug | Sælingsdalr's-pool (`l`); Sælingsdalslaug (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, Breiðafjǫrðr, Bjarnarhǫfn, Eyrr, Kjalarnes, Eyjafjǫrðr).
 
@@ -262,5 +264,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | selfǫr | shieling-goings | (use of a) shieling |
 | sakamaðr | man-of-lawsuits | man given to lawsuits |
 | mágr (relation not said) | in-law | man related by marriage |
+| faldr, krókfaldr | headdress, hook-headdress | headdress, tall curved headdress |
+| ráða draum | read a dream | explain (read) a dream |
+| girndaráð | love-match | the match one would have wished for |
+| siðaskipti | change-of-faith | change of faith |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

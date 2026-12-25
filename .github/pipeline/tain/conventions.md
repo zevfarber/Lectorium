@@ -477,3 +477,9 @@ when the owner wants it, choose the voice by the phoneme check (`phone_score.py`
 | túath-themracha (damaged: tuaidibrecha) | look-out-mounds | look-out mounds |
 | slaide, slechtad, tóchtad, tinme, airlech, essargain | hewing, cutting-down, hacking, lopping, slaughtering, smiting | to hew and to cut down, to hack and to lop, to slaughter and to smite |
 | noecharptig; ferchutredaig | nine-chariot-fighters; ferchutredaig | the nine chariot-fighters; ferchutredaig (left in Irish; a kind of bodyguard) |
+| Caladbolg; in Ócháin | Caladbolg; the Ócháin | Caladbolg; the Ócháin (Conchobar’s shield; its “ears” are ears) |
+| bráthbémmenda Bodba | doom-blows of-the-Bodb | doom-blows of the Bodb |
+| tái do lám go fæn | turn your hand flatly | turn your hand flat |
+| crislach na Craebruade | the-inmost-ring of-the-Cráebrúad | the inmost ring of the Cráebrúad |
+| na tri Mæla Mide | the three Bald-Ones of-Meath | the three Máela of Meath |
+| ráeib, á ái, sethracha, aicclech, anchellach (unknown or damaged, 066) | as in the Irish | left in Irish (craum- and bhius in `l` only) |

@@ -14,3 +14,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gaps: v. 19 कोटि दानव°, v. 25 °तनुत्र वरभूषणाः. Close: v. 4 °सैन्यंदेवांश्च, v. 20 चलंतिस्म, v. 32 °संसृत्ययुयुधु°.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference. Nothing was zoomed.
+- V. 23 गर्जतो before रणे is the regular join of garjatoḥ (genitive dual, with सैन्ययोः): no misprint.

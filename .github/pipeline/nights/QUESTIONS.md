@@ -6766,3 +6766,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: the Qurʾān echoes (20:47, 6:103, 39:5, 3:21, 55:19), from memory only; aslim taslam, Hūd and Ṣāliḥ, the age of a qāriḥ.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 649 (P1913L08–P1915L12, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Five misprints corrected: P1913L10 ظائفة > طائفة; P1914L02 والكندز > والكندر (as الكندر, P1888L05); P1914L13 نقال > فقال; P1914L22 المديفة > المدينة; P1915L05 بغضهم > بعضهم.
+- P1915L10 وصادروهم: 'confronted them', a guess from the sense; perhaps a slip for وصادموهم, 'clashed with them'. Kept as printed (noted).
+- P1914L01 ما حملك: read ḥamluka, 'your load'; could be ḥamalaka, 'what drove you' (noted). P1914L08 ورمى بيننا: taken as an idiom for sowing discord (noted).
+- P1914L02 نبهّه: the print sets the shadda over the first ه; it stands on the ب in our text, where the word needs it (not told in the note).
+- Changed in review: one English sentence, one note and one glossary entry (all about صادروهم).
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1913L10, P1914L02, L13, L22, P1915L05, L10.
+- Qurʾān 82:13–14 was compared with the text of the verses.
+- Not checked in a source by the reviewer: kundur as the antidote to banj; ṣādara in the sense 'confront'.
+- Advisory weighed: none; ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

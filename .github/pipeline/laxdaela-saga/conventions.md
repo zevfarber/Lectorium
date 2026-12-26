@@ -193,6 +193,8 @@ Record: `../text-sources.json`.
 | Bolli enn prúði | Bolli the Splendid |
 | Hegranes, Hella, Háls, Heljardalsheiðr | left; the note explains |
 | Hellu-Narfi | Hellu-Narfi (left; the note explains) |
+| Hellu-Narfason | Hellu-Narfi's-son (`l`); the son of Hellu-Narfi (`i`) |
+| Svarfaðardalr, Skeið | left; the note explains |
 | Magnús enn góði | Magnús the Good |
 | Arnórr jarlaskáld | Arnórr jarls'-poet (`l`); Arnórr Jarls'-Poet (`i`) |
 | Ari enn sterki | Ari the Strong |
@@ -532,6 +534,14 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | sekja | outlaw | have (someone) outlawed |
 | vinganar mál | friendship's speeches | friendly words |
 | járna | shoe | shoe (a horse) |
+| hefja upp stefnu | raise up a summons | begin a summons |
+| láta varða (+ acc.) | let be-liable-to | declare (outlawry) to be the penalty |
+| heygarðr | hay-yard | hay-yard |
+| des | rick | rick |
+| æja | rest-horses | rest, graze one's horses |
+| verðgangr | begging | vagrancy (note) |
+| brekráð | grasping-plot | trying to extort (note) |
+| skelmir | rogue | rogue |
 | nauðleytamenn | kinsfolk-men | those closely bound (to him) |
 | staðr (of a church) | church-place | church estate |
 | einsetukona | hermitess | anchoress |

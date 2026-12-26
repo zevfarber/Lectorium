@@ -21,3 +21,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gaps: v. 4 °स्तस्यानु ययु°, v. 25 भृङ्गी रिटिः. Close: v. 15 गणपोवृतः, v. 20 नवत्यादेवेशः, v. 29 तथासद्भस्म°, v. 30 प्रवीणायुद्ध°.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 23 तु-षष्ट्या, v. 46 कूष्माण्डा and v. 49 °नदीतीरे zoomed: as settled; the mark in v. 46 and the hooked stroke in v. 49 stay open to doubt.

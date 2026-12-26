@@ -15,3 +15,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnote of the print (n0543), not in the text
 - 1, over व (v. 15): युष्माभिरित्यर्थे वसादेश आर्षः.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0542 to n0544 on enlarged strips (r1/strips130.py), at reading speed: no difference. V. 32 was looked at on a closer crop: the mark over व is small, a fleck. The Padma Purāṇa (Uttara Khaṇḍa 102, sa.wikisource) has tāvac chivena in the same place, which goes with tāvad eva.

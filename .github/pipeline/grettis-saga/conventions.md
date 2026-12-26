@@ -392,6 +392,8 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | trygðir | pledges | pledges |
 | griðníðingr | truce-breaker | truce-breaker |
 | goðorðsmaðr | goðorð-man | holder of a goðorð |
+| Þorbjǫrn ǫngull | Þorbjǫrn Hook | Þorbjǫrn Hook (note once: ‘fish-hook’) |
+| trygðamál | pledge-words | pledge |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

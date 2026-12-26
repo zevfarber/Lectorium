@@ -926,4 +926,12 @@
 - molozhavye-yabloki-i-zhivaya-voda-a: «нриставилъ» (p. 45) is read with н, a misprint for «приставилъ»; a п filled with ink cannot be quite excluded. The corrected text is the same either way.
 - zhar-ptitsa-i-sery-volk-4: «Тогда-Василій-царевичъ» (p. 132) has a stray hyphen after «Тогда»; kept as printed, because the validator refuses a correction that makes two words of one. The modern line should separate them, and the unit’s note should say so.
 - zhar-ptitsa-i-sery-volk-1: «онѝ» (p. 123) has a mark thinner than the other accents of the page; given as an accent, probable only.
-- molozhavye-yabloki-i-zhivaya-voda-c: «краса-черная» (p. 67): the second letter is damaged; read as е with a broken cross-stroke, against a reader who took it for о («чорная»).
+- molozhavye-yabloki-i-zhivaya-voda-e (first entered as -c): «краса-черная» (p. 67): the second letter is damaged; read as е with a broken cross-stroke, against a reader who took it for о («чорная»).
+
+## 2026-12-26 · molozhavye-yabloki-i-zhivaya-voda: five tellings, not three; b, c, d established
+- Correction: pp. 66–69 were established earlier today as molozhavye-yabloki-i-zhivaya-voda-c, and the printed letter «е.» recorded as a misprint for c. That was wrong: pp. 45–65 had not been read. They hold three tellings, lettered b, c and d in the print, so «е.» is right. The part is now called -e; its text and sha256 are unchanged. No draft or published file used the old name.
+- molozhavye-yabloki-i-zhivaya-voda-b-1: «полъ» (p. 46) has a first letter filled with ink that could pass for н; read as п by its closed top, not wholly certain. The sense is the same either way.
+- molozhavye-yabloki-i-zhivaya-voda-c-3, -d: «пріѣзжаетъ» (p. 59), «опять» (p. 63), «пошелъ», «плечу», «пора» (p. 64) have the same filled letter; one reader had н in all but the last. Read as п by the closed top. «ней» (p. 59) is read as н with a lost cross-stroke, against «пей». Probable, not certain; if they were misprints, the corrected text would be the same.
+- molozhavye-yabloki-i-zhivaya-voda-c-1: the mark on «во̀инъ» (p. 55) is thin and grown into the letter; given as an accent, probable only. A similar tick on «вода» (p. 54) is taken for a speck.
+- molozhavye-yabloki-i-zhivaya-voda-c-1, -c-2: two closing quotation marks that nothing opened (pp. 53, 56) are taken out, as in zhar-ptitsa-i-sery-volk. The one on p. 53 ends a speech that began with a dash.
+- By the same test «нриставилъ» in molozhavye-yabloki-i-zhivaya-voda-a (p. 45) may also be a filled п; left as it was established, since the corrected text is the same.

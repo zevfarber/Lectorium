@@ -52,3 +52,4 @@
 - 2026-12-25 · grettis-saga-041 · published · 56 units; drafted by one helper, reviewed by another in two passes against pp. 186–191 after an own translation of the whole part; LEXICON: mannfundrinn
 - 2026-12-26 · grettis-saga-042 · published · 27 units; drafted by one helper, reviewed by another in two passes against pp. 191–193 after an own translation of the whole part; the established text corrected at 192.11 (lofgrœnn → lofgróenn, after the editor’s own note; QUESTIONS.md) and pinned again; no LEXICON entry
 - 2026-12-26 · grettis-saga-043 · published · 54 units; drafted by one helper, reviewed by another in two passes against pp. 194–199 after an own translation of the whole part; LEXICON: ófælenn, borgfirþinga
+- 2026-12-26 · grettis-saga-044 · published · 76 units; drafted by one helper, reviewed by another in two passes against pp. 199–204 after an own translation of the whole part; no LEXICON entry

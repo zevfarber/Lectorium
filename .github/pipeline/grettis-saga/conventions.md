@@ -321,6 +321,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | plagg | gear | gear |
 | myrkfælni | dark-fear | fear of the dark |
 | útlegðarmaðr | outlawry-man | outlaw |
+| Þórir rauðskeggr | Þórir Red-Beard | Þórir Red-Beard |
+| skáli (Grettir's on the heath) | hall | hut |
+| sitja um (+ acc.) | sit about | lie in wait for |
+| dáðleysi | villainy | villainy |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

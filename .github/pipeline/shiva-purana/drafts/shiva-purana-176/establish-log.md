@@ -15,3 +15,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gap: v. 1 मूर्च्छा मापुश्च. Close: v. 8 पुनःपुनः, v. 18 मृत्युःपाशु°, v. 20 रौद्रेणवारयामास, v. 26 शंखचूडःप्रलया°. The colophon is abbreviated: द्वि॰ रुद्रसं॰पं॰युद्धखंडे.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 32 °निर्माणविमानं zoomed: the mark over ण is flat and stands clearly higher than the dot of नं; taken as a speck, as settled; not certain.

@@ -868,3 +868,10 @@
 - baba-yaga-v1-b, decided meanwhile, from knowledge, no dictionary opened: «быки» is "bulls" (the word can also mean oxen; the note says so); that the teller said «вечины» is inferred only from the bracket in «ве(т)чины», and the note says "it seems"; the dialect forms «убѣжи» and «разстрѣлилъ» stay in the modern line (убежи, расстрелил), their stress not marked in the print.
 - The glossary entry «ней» is too long to broaden for «въ ней» ‘in it’; the note of the unit with «Стоитъ хатка» explains it.
 - For the voice, when audio is resumed: «красна» (the loom, twice) is красна́, not кра́сна.
+
+## 2026-12-26 · five tales established (settler): lisichka-sestrichka-i-volk, poydi-tuda-ne-znayu-kuda, vasilisa-popovna, koshchey-bezsmertnoy-v2, likho-odnoglazoe
+- lisichka-sestrichka-i-volk: the print heads no. 1 with ЛИСА for all its tellings; «Лисичка-сестричка» is the name in the table of contents (p. 411). Decided meanwhile: the contents’ name stays as the title, so that the tellings can be told apart. «нечего..» (p. 19) is kept with two points; the second may be a speck.
+- vasilisa-popovna: «писала» (p. 56) begins with a letter that shows a bar like н; read as a blotted п, no correction.
+- koshchey-bezsmertnoy-v2-1: «въ зяйцѣ» (p. 249) is corrected to «въ зайцѣ» («заяцъ» just before, «зайца» and «зайцомъ» after); a dialect form is not wholly excluded.
+- likho-odnoglazoe: a closing quotation mark (p. 60) and two commas (pp. 60, 61) are supplied. The footnote that names N. I. Vtorov as the source hangs on the tale before (no. 13).
+- poydi-tuda-ne-znayu-kuda: «понасть», «поготь», «Тарабаповъ», «вымолвялъ» are clear on the page and corrected; «нечего не умѣетъ» (p. 32) is corrected to «ничего»; three marks are supplied (pp. 28, 29, 38). The filled first letters of «пашпорта» (p. 34) and «подъ» (p. 39) are read п. Kept: «гдѣ она живетъ;» with a semicolon (p. 27), «это ты Бездольной!» without a comma (p. 36).

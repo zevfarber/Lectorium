@@ -398,6 +398,8 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | griðkona, griðka | servant-woman | servant woman |
 | rótartré | root-tree | stump of a tree root, the wood |
 | fóstra (Þorbjǫrn Hook's) | foster-mother | foster-mother |
+| Goðdalir | Guðdalir (one form, as in chapter 70; the note explains) |
+| eptirmálsmaðr | after-suit-man | man to take up the case for a killing |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

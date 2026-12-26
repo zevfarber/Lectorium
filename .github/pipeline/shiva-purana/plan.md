@@ -173,11 +173,11 @@
 | shiva-purana-167 |  |  | established |
 | shiva-purana-168 |  |  | established |
 | shiva-purana-169 |  |  | established |
-| shiva-purana-170 |  |  | todo |
-| shiva-purana-171 |  |  | todo |
-| shiva-purana-172 |  |  | todo |
-| shiva-purana-173 |  |  | todo |
-| shiva-purana-174 |  |  | todo |
+| shiva-purana-170 |  |  | established |
+| shiva-purana-171 |  |  | established |
+| shiva-purana-172 |  |  | established |
+| shiva-purana-173 |  |  | established |
+| shiva-purana-174 |  |  | established |
 | shiva-purana-175 |  |  | todo |
 | shiva-purana-176 |  |  | todo |
 | shiva-purana-177 |  |  | todo |

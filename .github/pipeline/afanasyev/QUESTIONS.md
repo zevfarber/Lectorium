@@ -972,3 +972,11 @@
 
 ## 2026-12-26 · tsarevna-lyagushka-v7: published
 - «жены» is ‘wives’ (said жёны) in units 11, 20 and 44, and ‘of a wife’ (жены́) in 36. `mtHere` holds one modern form for a whole tale, so the modern line and `say` have «жены» everywhere; the notes to 11, 36 and 44 say which is which. To be settled before this tale is voiced.
+
+## 2026-12-26 · po-koleno-nogi-v-zolote-a, -b-1, -b-2, -c: established
+- The print's title is «ПО КОЛѢНА НОГИ …», with -а; titleRu had «колѣно» and now follows the print. The ids keep `koleno`.
+- a: «придумываютъ-пригадываютъ» (p. 338) has only two specks where the hyphen should stand, and one reader left it out; given with the hyphen, probable only. A light slanting stroke over «третій» (p. 338) is taken for a speck.
+- b-1: «Здорово» (p. 340) has a small light fleck over the first о, which one reader took for an acute; not written, since the real accents of the page are much heavier, but a worn acute cannot be excluded. If it is one, the voice should say здо́рово and not здоро́во.
+- b-1: «Возьми меня.» (p. 342): the last letter is damaged and looks like а; given as я.
+- a, b-1, c: one misprint («съ бочкѣ» for «въ бочкѣ», p. 338) and four quotation marks (one not closed on p. 342, one on p. 345, two closed on p. 346 that nothing opened) are corrected through emend.json. «посовѣтуемъ».» (p. 340), with the point outside, is kept.
+- The second telling is one printed paragraph of 1,341 words; it is divided for length inside that paragraph (p. 343).

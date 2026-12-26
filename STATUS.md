@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 17:43 UTC_
+_Last changed: 2026-12-26 17:46 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -36,7 +36,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Prose Edda** (`prose-edda`) — FINISHED: 47 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 36 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — waiting in line: 51 of 70 parts published
-- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 52 of 70 parts published
+- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 53 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 624 nights published. Last log line: 2026-12-26T17:42Z (unattended, extra run) · Night 625 (P1848L10–P1851L05) · 45 units, four of verse · nothing skipped · 640 words · check_slice + validate_night
+- **The Thousand and One Nights** — in progress: 625 nights published. Last log line: 2026-12-26T17:43Z (unattended, extra run) · Night 626 (P1851L06–P1854L04) · 44 units, no verse · nothing skipped · 737 words · check_slice + validate_night PASS
 
 ## Not on any queue, not finished
 

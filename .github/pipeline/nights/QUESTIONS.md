@@ -6876,3 +6876,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: li-llāhi darruh and ikhsaʾ, explained from general knowledge.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 656 (P1928L13–P1930L15, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English (units 1-2 excepted). A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1929L15 يروج > يروح (the dot is plain in both copies).
+- P1929L07 مادامت الملوك تصيب وتصاب: read ‘as long as there are kings, they strike and are struck’; it may be an unfinished sentence (noted).
+- P1929L23 يشفي: read as a passive, yushfā; the everyday yashfī, ‘gets well’, is possible.
+- P1928L16–L18: one of a pair of flying horses is given to Gharīb, where Night 655 spoke of two given to him (noted). Suhaym's illness comes without warning (noted).
+- P1930L02 مدينه and P1930L04 مائه without the dots of the tāʾ: kept.
+- Changed in review: the English of three sentences (‘asked for’ Barqān, twice; ‘the ifrit flew up’), a note on kuʾūs, two glossary extensions.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1929L08, L15.
+- Qurʾān 14:29 and 14:48 were compared with the text of the verses.
+- Not checked in a source by the reviewer: the other places of 'the One, the All-conquering' in the Qurʾān, from memory.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

@@ -384,6 +384,14 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Þórðarsynir | the-sons-of-Þórðr | the sons of Þórðr (Hjalti and Þorbjǫrn Hook) |
 | hnettafl, halatafl | hnettafl, tail-game | hnettafl, set with pegs to the pieces |
 | vargr (an outlaw) | wolf | wolf |
+| Hegranessþing | the-Hegranes-assembly | the Hegranes assembly |
+| Hegranes, Stífla, Tunguá (in Fljót), Knappstaðir | left, in the nominative (the note explains) |
+| Þórðr knappr | Þórðr Knappr (left; ‘knob, button’) |
+| lǫgrétta (at a spring assembly) | law-court | law court (the note explains) |
+| segja fyrir griðum | say forth the-truce | recite the truce |
+| trygðir | pledges | pledges |
+| griðníðingr | truce-breaker | truce-breaker |
+| goðorðsmaðr | goðorð-man | holder of a goðorð |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

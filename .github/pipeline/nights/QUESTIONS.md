@@ -6304,3 +6304,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on amān, sarāya, mahr and Āsiya rest on general knowledge. The part label is ours.
 - Advisory weighed: none. Jūdar falls in love at the sight of the king's daughter; no age is given and nothing sexual is described. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 623 (P1843L03–P1844L22, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- No misprint corrected.
+- P1844L07 سليم weighed: clear in both copies. The house is Sālim's, so the names may have been confused; but the words can also mean that Salīm went along with them. As more than one reading is possible, the print is kept, with a note.
+- The note on the quarter al-Jūdariyya was checked and rewritten: Ibn ʿAbd al-Ẓāhir (al-Rawḍa al-bahiyya, read in the machine-made text of the OpenITI corpus, not on a page) derives it from the Jawdhariyya, four hundred men named after Jawdhar, servant of al-Mahdī. The draft's unnamed 'historians' and 'soldiers' are gone.
+- The quarter al-Bunduqāniyyīn is named as a place in Cairo by the same author and by al-Maqrīzī (draft of the Khiṭaṭ, same corpus). That bunduqānī is a crossbow-maker was not looked up.
+- P1843L05 جودر without the object ending: kept, noted. The first letter of يريد there shows one clear dot in our scan and two in the Toronto copy: read يريد.
+- Changed in review: the notes on al-Jūdariyya, Shaykh al-Islām and P1844L07; three more older glossary entries extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1843L04, L05, L14, L15, L16, P1844L07, L08, L12, L18, L19.
+- The other notes (jāmiʿ and awqāf, ʿuqūd, maqʿad, baqiya) rest on general knowledge. The part label is ours.
+- Advisory weighed: none. A poisoning and a murder, briefly told; nothing is skipped.
+- Nothing waits on the owner.

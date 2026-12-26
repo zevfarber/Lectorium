@@ -6170,3 +6170,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From the readers' notes, not looked at again: P1867L06 شلّتْ.
 - The signature at the foot of p. 1866 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 613 (P1816L14–P1818L19, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprint corrected (emend.json): P1818L02 متي (متى), two dots in both copies.
+- Changed in review: 'only through his fortune' (P1817L18), as Night 611 has it; 'if you disobey him' (P1818L12), as in the lines that follow.
+- Looked at enlarged in both copies: P1817L16, P1818L02–L03. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1817L16 فقال, singular where two are speaking; P1817L17 جودر without the accusative ending; P1816L17 فقل لنا على ما تشتهي.
+- No dictionary was opened: the notes on ʿazīma, amān, qaṣaba and ādamī rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

@@ -7246,3 +7246,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages; three lines of p. 367 and P1977L01–L15 except L06 beside the Toronto copy.
 - From memory only: ālāʾ in Sura 55; Kisrā = Khosrow; the night phantom as a theme of love poetry. Metre scanned by hand on most lines, not all.
 - Nothing waits on the owner.
+
+## Night 681 (P1977L16–P1981L19, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **Title:** ʿUtba's tale, with which the night opens, as in 566, 578, 606 and 624; the tale of Hind and al-Ḥajjāj begins at P1981L01 and gives 682 its title. The part name has both.
+- Misprints corrected (emend.json, 7): P1977L18 عنذ (عند); P1979L11 فلنا (قلنا), المنذز (المنذر); P1979L12 and L14 نقال (فقال); P1981L05 ظويلة (طويلة); P1981L15 وهذة (وهذه).
+- al-Jabbān, ʿUtba's father, is as printed throughout, with guessed vowels; al-Ḥubāb ibn al-Mundhir is probably meant (noted).
+- Verse is as printed. Taken against the printed marks, and noted: P1978L10 تَرَاكُمْ (turākum), L11 وَعِنْدُكُم, L21 غَشِيْتُ (ʿashītu), P1981L07 تَجَلِلَّهَا (tajallalahā). P1978L20 بِكَوْرِهَا is translated as printed; bukūruhā was perhaps meant.
+- Other guesses, noted: P1977L20 نعمت (naʿimta, a greeting); P1980L01 اكرشة ('bags').
+- P1979L21 قلِت is written qulti (noted). P1978L04 اتعبدّ is written ataʿabbadu: the print has the shadda too late (not noted for the reader). P1978L08 علي: dotted, kept (noted).
+- P1979L19 اقسمت has a faint mark over the teeth in both copies (perhaps اقشمت); kept as archived.
+- Kept joined: عبدالله, فماراعني, ماضمنه, مالي, اَنَّهَابِكَ, وَلَوْاَنْصَفَتْ.
+- Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
+- From memory only: the proverb of the two leaf-gatherers; al-Ḥubāb; the Mosque of the Confederates; Hajar; al-Samāwa; wars; the dowry 'of the like'; the dates of al-Ḥajjāj, ʿAbd al-Malik and ʿAbd Allāh ibn Ṭāhir.
+- Nothing waits on the owner.

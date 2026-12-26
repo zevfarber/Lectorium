@@ -25,3 +25,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 1 मदांधै (without visarga); v. 10 प्रह्राद° (v. 23 प्रह्लाद°); v. 17 °पद्ममम् and निर्देशम्; the speaker lines मंत्रिणा ऊचुः (before v. 39), मंत्रिण उचुः (before v. 63), सनत्कुार उवाच (before v. 70); v. 51 तृणीर°; v. 55 तव एव; v. 69 त्वंम्; colophon श्रीशिमहावपुराणे.
 - Gap: v. 5 सुरा सुरैर्. Close: v. 13 योनप्रविष्टो, v. 39 गुहांतरेध्यान°, v. 42 °मुखःकरालः, v. 66 क्वच, v. 68 नते तेनसहात्र.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference.
+- Zoomed: v. 9 °स्तं (the letter before तं has lost its bar; like र in shape, taken as स् by the sense): as settled, not proved by the letter alone. v. 21 °सिद्ध°: the mark over सि is flat and lies lower than the dot of सं: as settled. v. 60 एतर्हि°: a short mark with a thin foot over हि, not a round dot: as settled, still not certain. v. 48 विहार° looks like त्रि at reading size; enlarged it is a worn व whose loop is open at the left.

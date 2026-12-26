@@ -855,3 +855,8 @@
 - Decided meanwhile, from knowledge, no dictionary opened: «хоботъ» of a serpent (footnote, p. 101) is its tail; «догонь» is stressed дого́нь, after вдого́нку; the stress of «мучуюсь» is left open.
 - Three glossary entries, «на», «то» and «что̀», are too long to broaden for the uses here («покидаетъ на Ивана-царевича», «и то поспѣемъ», «за твою доброту, что̀ водой меня напоилъ»).
 - For the voice, when audio is resumed: «милуетъ» in unit 43 is ми́лует, not милу́ет; про́шел (unit 17) and до́пьяну (unit 78) have a folk stress that `say` does not show.
+
+## 2026-12-26 · marya-morevna-2 (Part VIII no. 8, second half)
+- Decided meanwhile, from knowledge, no dictionary opened: «чубурахъ» is stressed чубура́х, after чебура́хнуть; «чудной конь» is чу́дный ‘wondrous’, not чудно́й ‘odd’; «поршивой» is given as паршивой in the modern line (a spelling only); «разсыптесь» stays рассыптесь there, the note giving the standard рассы́пьтесь.
+- The glossary entry «на» is too long to broaden for the uses of time here («на закатѣ», «на утро»).
+- For the voice, when audio is resumed: «чудной» in unit 61 is чу́дной, not чудно́й.

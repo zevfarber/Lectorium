@@ -863,4 +863,5 @@
 
 ## 2026-12-26 · baba-yaga-v1-a, -b (Part I no. 3)
 - «нрипасти» (p. 31), «нерейдетъ» and the second «нлемянушка» (p. 33) show a clear н and are corrected as misprints. In «по усамъ» (p. 34) the first letter is filled with ink: decided meanwhile, read as п, no correction.
-- The letters in italics («топерь», «пришодчи», «убѣжи», «разстрѣлилъ») mark dialect forms, as elsewhere in the print; they are kept and are not misprints.
+- The letters in italics («топерь», «пришодчи», «убѣжи», «разстрѣлилъ») mark dialect forms, as elsewhere in the print; they are kept and are not misprints.- baba-yaga-v1-a, decided meanwhile, from knowledge, no dictionary opened: «пришодчи» is given as пришёдчи in the modern line (after ш a spelling only; the stress on that vowel is inferred); «топерь» and «тоё» stay as printed; «добренько» is read ‘something good’, from the context.
+- The glossary entry «то» is too long to broaden for «то тоё …, то другую» ‘now …, now …’; the note of unit 38 explains it.

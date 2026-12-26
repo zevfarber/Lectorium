@@ -15,3 +15,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - v. 30 इत्युक्त्वा: the joined sign with the ring (Z). v. 37 सस्त्रियम्: broken स्त्रि, read by sense (Z).
 
 No footnotes on this chapter.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0521 to n0523 on enlarged strips: no difference. Zoomed again: v. 16 ब्रह्मााब्रवीद्° (two ā-strokes) and v. 20 पाथो धौ सं (full dot).

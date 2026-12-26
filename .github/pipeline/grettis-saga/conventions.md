@@ -358,6 +358,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Áss (in Borgarfjǫrðr) | left, in the nominative (the note explains) |
 | Hallmundarkviða | Hallmundarkviða | the Lay of Hallmundr |
 | hamarsbúi | cliff-dweller | cliff-dweller |
+| Mǫðrudalsheiðr, Reykjaheiðr, Eyjardalsá, Bárðardalr, Sandhaugar | left, in the nominative (the note explains) |
+| Þorsteinn hvíti | Þorsteinn White (`l`), the White (`i`) |
+| Gestr (Grettir's name at Sandhaugar) | left (note: ‘Guest’) |
+| trǫllagangr | trolls'-walking | trolls walking |
+| bálkr (in a room) | partition | barrier |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

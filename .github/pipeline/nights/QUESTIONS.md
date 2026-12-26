@@ -6463,3 +6463,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The small alif over a final ى is not written, as before.
 - The running heads (two lines on p. 1923) and the signature at the foot of p. 1922 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 630 (P1863L11–P1866L02, prepared 2026-12-26, scheduled)
+- Drafted by the publisher; reviewed once by an independent helper, whose nine points were all applied (one wrong vowelling, al-farsh for al-furush; the rest glossary entries and wording). The scan was not looked at again: the doubtful places had been settled at transcription.
+- Misprints corrected (emend.json): P1863L20 واضفر (واصفر), P1865L09 ونادي (ونادى), P1865L14 علي (على).
+- P1865L18 سِيْمَتُهَا: kept, 'their mark'; شيمتها, 'their nature', is possible and is named in the note.
+- P1864L09 لَهَيْبُ and P1865L17 وَلَمَ: verse vowels kept as printed; the romanisation gives lahību and wa-lam, and the notes say so.
+- P1865L22 والعديد: kept, 'lamenting', the mourners' word. P1864L21 لاسقينهم: kept, la-asqiyannahum. P1865L12 اسبانير: vowelled Isbānīr; the vowels are ours.
+- The Qurʾān references (55:48, 55:52, 56:30–32) and the notes on Asbānbar and the Daylamites rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

@@ -404,6 +404,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | hǫsmagi (the ram) | Grey-Belly |
 | Ósland, Grettisbúr | left, in the nominative (the note explains) |
 | níðingsverk | villain's-work | villain's deed |
+| Skeggi skammhǫndungr | Skeggi Short-Hand |
+| féránsdómr | confiscation-court | court of confiscation |
+| gagnsǫk | counter-suit | counter-charge |
+| Sandr, Grettisþúfa, Reykjastrǫnd | left, in the nominative (the note explains) |
+| forneskjumaðr | man-of-the-old-lore | man who practises the old craft |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

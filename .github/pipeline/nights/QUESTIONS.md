@@ -7513,3 +7513,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json, 6 entries), seen in both copies: P2022L03 اجدا حدا (اجد احدا), P2022L08 فقلث (فقلت), P2022L11 اَفْصَدَ (اَقْصَدَ), P2023L14 قدا هدي (قد اهدي).
 - Doubtful, noted: P2022L01 ملاحظتهما and فاظللن; P2022L15 وامسكت; P2024L02 اجلاء; which al-Nāṣir is meant.
 - Nothing waits on the owner.
+
+## Night 698 (P2024L06–P2026L17, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- **Skipped under §0a (owner's ruling 2026-10-16), following the precedents of Nights 420, 421 and 697:** P2024L15–P2025L05, twelve lines, on the vizier's desire for the slave he gave away in Night 697: the informer's charge, a letter in the slave's voice, its delivery and the verses that answer it. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which a man’s desire for a young slave, whose age the tale does not give, is told, with a love letter in the slave’s name."
+- Why: as in Night 697; a judgment, decided meanwhile, with the stricter reading taken in doubt. The delivery of the letter and the verses go with it, as the lines between the poems did in Night 421. Whole lines are left out, so the unit before the gap breaks off after 'that he had'. The owner may rule the range narrower or wider.
+- Kept: the verses sent with the slave-girl (P2024L11–L13), where the slave is only 'the full moon', and the end of the tale (P2025L06–L08).
+- The tale of Abū ʿĀmir ends (P2025L08); a new tale begins under the heading P2025L09, named from the page heading.
+- Misprints corrected (emend.json, 3 entries), seen in both copies: P2025L11 ضاحبا (صاحبا), P2025L14 لكلو احد (لكل واحد).
+- Doubtful, noted: P2025L16 درك البر; P2025L18 رسمِ; P2026L02 مناصف; P2024L11 الْقَمَرِانِ (kept as printed).
+- Nothing waits on the owner.

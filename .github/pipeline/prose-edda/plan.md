@@ -46,8 +46,8 @@
 | prose-edda-40 | The name-lists: weapons, sea and ships, earth and beasts, the heavens | pp. 280–294 | published |
 | prose-edda-41 | The metres begin: rhyme, kenning, and the poet’s licences | pp. 295–302 | published |
 | prose-edda-42 | Metres of long and short words, and of opposites | pp. 303–311 | published |
-| prose-edda-43 |  | pp. 310–316 | todo |
-| prose-edda-44 |  | pp. 317–324 | todo |
-| prose-edda-45 |  | pp. 325–333 | todo |
-| prose-edda-46 |  | pp. 334–341 | todo |
-| prose-edda-47 |  | pp. 342–351 | todo |
+| prose-edda-43 | More metres of opposites, echoed words, and the first changes of the court metre | pp. 311–317 | established |
+| prose-edda-44 | Changes of rhyme in the court metre, up to the full rhyme | pp. 317–325 | established |
+| prose-edda-45 | Repeated rhymes, cut-short lines, the metres of the old skalds, and the first long lines | pp. 325–334 | established |
+| prose-edda-46 | Lines of eight syllables and of four: the flowing metres and the short metres of praise | pp. 334–342 | established |
+| prose-edda-47 | End-rhyme, and the old metres to the end of the poem | pp. 342–351 | established |

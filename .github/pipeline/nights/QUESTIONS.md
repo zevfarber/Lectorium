@@ -7407,3 +7407,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Verse, odd marks kept: P2020L15 اِبْلِيسَ; P2020L16 تَاَه (the second stroke is over the alif) and أٰدَمَ (hamza and small upright); P2023L21 بمُهْجَتِهِ (no kasra under the ب); P2024L11 الْقَمَرِانِ (a kasra under the ر, in both copies); P2025L04 يَدّعِيْهِ and الْحَسْدِ; P2025L05 فَانْ, رُوْحيْ, الرُّوح (a sukun stands between it and the next word and is given to اِنْ) and جَسْدِيْ. Missing marks are not supplied.
 - The running heads and the signature at the foot of p. 2026 are not transcribed. Headings, all وحكي ايضا: P2020L17 (inside Night 696), P2023L13 (inside 697), P2025L09 (inside 698). Night 699 is still open at P2027L23.
 - Nothing waits on the owner.
+
+## Night 690 (P2003L11–P2005L13, published 2026-12-26, unattended)
+- One tale, Hārūn al-Rashīd and Jamīl ibn Maʿmar, continued. Title kept from Night 689; the page heading here is حكاية جميل قدام هارون الرشيد عن فتى من بني عذرة.
+- Misprints corrected (emend.json, 2), seen in our scan: P2003L15 ببصية (بصبية), P2004L03 الغرب (العرب).
+- P2004L19 وخلالى: kept, read khilālī, 'my friends'; خلاني (khullānī) may be meant, noted.
+- P2004L01 غيره: kept, read as ghayra, 'jealousy', with ه for ة, noted.
+- P2004L21 هي قريب: read of the tents ('they are near'); 'she is near' is possible, noted.
+- P2005L04 الغيرة: taken as anger for the honour of a kinsman, noted.
+- The Qurʾān references (8:42, 8:44, 12:80, 4:97, 39:10) and the notes on the Banū ʿUdhra and the three days of hospitality are from memory, the publisher's and the reviewer's.
+- Nothing waits on the owner.

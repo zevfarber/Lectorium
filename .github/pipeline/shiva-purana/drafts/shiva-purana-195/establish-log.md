@@ -21,3 +21,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 6 उद्र्ध्व°; v. 9 °र्मुर्द्ध°; v. 12 नंक्ष्यत्यन्यथा (singular with लोका); v. 37 °द्धना; v. 38 विश्वास°; v. 43 सोरं (सोऽरं); v. 50 मन्यमाना; v. 52 अंधकारे (one word); v. 60 °मंडनाम्.
 - Gaps: v. 9 °श्चाग्ने र्मुर्द्ध°, v. 21 देवा सुर°, v. 25 °ककुबेकराड् विषयान्. Close: v. 2 सुखंययुः, v. 4 तपोर्थंगतवान्, प्रीत्यातताप, v. 16 °द्देवंस, v. 28 °क्लेशदुर्मतिः, v. 34 जहित्वं, v. 69 काशीस्थाःप्रमथास्.
+
+## Added at the review (26 Dec, scratch)
+- Zoomed once more: vv. 37 °द्धना, 40 नोह्यते, 50 मन्यमाना, 60 °मंडनाम्, 61 °निधेस्ततः: as settled. v. 40 is a further likely misprint (नोज्झ्यते), and v. 61 °निधेस् (°निधिस्): so the Kāśī Khaṇḍa of the Skanda Purāṇa, 68.9 and 68.23 (typed text on Sanskrit Wikisource, looked at to confirm only).
+- The footnote on v. 41 zoomed again: विकत्थत fits what is left of the letters; it stays NOT CERTAIN.

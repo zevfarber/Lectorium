@@ -7284,3 +7284,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; two lines and part of a third beside the Toronto copy.
 - From memory only: ballāna, a bath-attendant.
 - Nothing waits on the owner.
+
+## Night 683 (P1983L10–P1985L22, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **Title:** a new tale begins with this night, without a heading of its own; the name is that of the running title (pp. 374–376).
+- No misprint corrected.
+- P1984L10 اقيلك: two dots in both copies; read uqīluka, 'let you off', and kept (noted). One dot fewer would give aqbaluka, 'accept you'.
+- P1985L18 يؤخذ … كفيلا: accusative after a passive, kept (noted). فوجد (L19) is read active, 'Khuzayma found'.
+- P1984L15 فاخبرت: read passive, 'she was told'. P1984L01 موافيا: the sense 'one who keeps faith' is approximate.
+- P1983L10 الثالثه: no dots in either copy, kept. Kept joined: اوسرية, لابد, مالي.
+- Looked at by the reviewer: all the pages, half a page at a time; eight lines beside the Toronto copy.
+- From memory only: Sulaymān's dates (715–717) and governorship of Palestine; Rabaʿī as 'of Rabīʿa'; Qurʾān 20:72.
+- Nothing waits on the owner.

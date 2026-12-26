@@ -179,6 +179,8 @@ Record: `../text-sources.json`.
 | Skǫfnungr | Skǫfnungr (left; the note explains) |
 | Haukadalsá, Hǫfði (crag), Lœkjarskógr, Skógarstrǫnd | left; the note explains |
 | Skorradalr | left; the note explains |
+| Vatnshorn, Sarpr | left; the note explains |
+| Sópandaskarð, Langavatnsdalr, Eyjarvað, Bakkavað, Norðrá, Bœr, Reykjardalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -448,6 +450,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | frýja fǫðurhefnda | taunt with-father-vengeance | reproach with not having avenged one's father |
 | berserkr (of Helgi) | berserk | berserk (note: mighty fighter) |
 | veita heimferð | grant home-going | attack in (his) home |
+| leið (assembly) | the leið | (district) assembly (note) |
+| flokkstjóri | band-leader | leader |
+| váskufl | foul-weather-cowl | rain-cloak (note) |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

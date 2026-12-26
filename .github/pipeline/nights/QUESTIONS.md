@@ -6931,3 +6931,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1935L13, L16, P1936L03, L18–L19.
 - From memory only: the Daylam as a people south of the Caspian, 'a blower of a fire' for 'nobody', and the sea-horse as a wonder of the Nights.
 - Nothing waits on the owner.
+
+## Night 660 (P1937L09–P1939L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Four misprints corrected, all seen in both copies: P1937L12 المسلين > المسلمين; P1938L04 ادغ > ادع; P1938L08 اعبتر > اعتبر; P1939L01 برازله > برزله (kept as one word).
+- P1938L09 الزَرافات: 'giraffes', the a printed. The word can also mean 'companies of men'; beside 'on horses' the animal is likelier (noted).
+- P1938L10–L13 تخت: 'howdah' on an elephant; تخوت السلاح, 'howdahs of war'.
+- P1938L15 وساروا: a small mark over the س in both copies; ساروا is the only word that fits.
+- P1938L19 الملك غريب without the final alif, P1938L13 ثمان رجال, and P1937L16 'you' then 'we': kept and noted. P1939L15 مائه without dots: kept.
+- P1938L06 ومثّل بهم: 'make an example of them'; 'mutilate' is noted.
+- P1939L04 شلح, 'robber', and P1939L10 جلباب ذراعه, 'the sleeve of his arm': guesses, as in Nights 644 and 646 (noted).
+- Ṭarkanān: vowels ours (noted). Raʿd Shāh and Baṭṭāsh: vowels ours too, by the evident words.
+- Changed in review: one line of the English, two notes, one glossary entry; nothing in the text.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1937L11–L12, P1938L04, L08, L15, P1939L01.
+- From memory only: zarāfāt as 'companies', that giraffes are not known as mounts of war, the raṭl as roughly a pound, and al-birāz as the dictionary form.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

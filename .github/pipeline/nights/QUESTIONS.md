@@ -6123,3 +6123,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1807L12 بركة قارون is taken as the pool in old Cairo, not the lake of the Fayyūm (noted).
 - No dictionary was opened: the notes on niṣf, ṣīra, ṭābūna, the Fātiḥa as a seal of agreement and the Pool of Qārūn rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 609 (P1808L14–P1810L23, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 10 points were all applied.
+- Misprints corrected (emend.json, 3): P1810L05 الثالت (الثالث), P1810L16 يذ (يد), P1810L21 اخرح (اخرج). All were seen in our scan.
+- Not certain, kept as printed and noted: P1809L08 ساغه, perhaps a slip for وسعه (compare P1204L04 فما وسعني الانكار); P1809L17 قدم, read qaddim, 'come forward'; P1810L11 ووعْدَه, an accusative, as the printed fatḥa requires.
+- The page headings of pp. 200–201 name the second Maghribi عبد الاحد and the third عبد الصمد. The text of this night does not name them, so neither does the story.
+- No dictionary was opened: the notes on sāgha, on fī dāhiya, on al-ʿāqiba lak and on taʿīshu raʾsuka rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

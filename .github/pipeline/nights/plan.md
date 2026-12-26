@@ -839,6 +839,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 606 | P1801L21–P1803L21 | published 2026-12-26 (unattended), 52 sense units (no verse; 2 headings), drafted by the publisher + 1 independent review (10 points, all applied); +48 glossary entries, 40 extended; 3 emends (اها→لها, المك→الملك, الصباج→الصباح). The Purse and the Garden-Keeper ends; The King and His Son ends / Jūdar and His Brothers begins |
 | Night 607 | P1804L01–P1805L22 | published 2026-12-26 (unattended), 46 sense units (1 verse block, copied as printed), drafted by the publisher + 1 independent review (11 points, all applied); +95 glossary entries, 31 extended; no emends. Jūdar and His Brothers, continued |
 | Night 608 | P1806L01–P1808L13 | published 2026-12-26 (unattended), 57 sense units (no verse), drafted by the publisher + 1 independent review (17 points, 16 applied); +71 glossary entries, 33 extended; 3 emends (ايبيعه→يبيعه, خد→خذ, يعتدزله→يعتذرله). Jūdar and His Brothers, continued |
+| Night 609 | P1808L14–P1810L23 | published 2026-12-26 (unattended), 57 sense units (no verse), drafted by the publisher + 1 independent review (10 points, all applied); +54 glossary entries, 28 extended; 3 emends (الثالت→الثالث, يذ→يد, اخرح→اخرج). Jūdar and His Brothers, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

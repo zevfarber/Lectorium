@@ -20,3 +20,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 31 ततश्शंभु–स्त्रिशूलेन with a long dash that fills the line, left out; v. 33 बाहूनागयुतं (the sense wants बाहूनामयुतं); v. 34 °रुत्तमैद्रुतम्; v. 38 °मायांते (the sense wants °मायांतं).
 - Gaps: v. 14 शंखचूड श्चक्रं, v. 44 देव मर्दकान्. Close: v. 2 शंकरःपरमेश्वरः, vv. 26, 39 तिष्ठतिष्ठेति, v. 29 धरणीद्यौश्च, v. 34 क्रुद्धोरुद्रो.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- Zoomed: v. 31 असह्याशु with the footnote number over स, and the footnote, which can be read as "१ ल्यबार्षः ।" but is pressed flat; v. 34 °रुत्तमैद्रुतम् (no r-hook); v. 41 चखादोग्रं under the stamp. As settled.
